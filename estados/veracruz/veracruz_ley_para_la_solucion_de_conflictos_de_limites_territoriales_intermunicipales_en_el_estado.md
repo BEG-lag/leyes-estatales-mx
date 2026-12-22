@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2018-09-11'
 ---
 
 # Ley para la Solución de Conflictos de Límites Territoriales Intermunicipales en el Estado de Veracruz de Ignacio de la Llave
@@ -350,7 +351,7 @@ Martha Lilia Chávez González Diputada secretaria Rúbrica.
 
 Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/001528 de los diputados presidente y secretaria de la Sexagésima Segunda Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento.
 
-Residencia del Poder Ejecutivo Estatal, a los once días del mes de julio del año dos mil trece. A t e n t a m e n t e Sufragio efectivo. No reelección Dr. Javier Duarte de Ochoa Gobernador del Estado Rúbrica.
+Residencia del Poder Ejecutivo Estatal, a los once días del mes de julio del año dos mil trece. Atentamente Sufragio efectivo. No reelección Dr. Javier Duarte de Ochoa Gobernador del Estado Rúbrica.
 
 folio 1121 N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMA A LA PRESENTE LEY.
 

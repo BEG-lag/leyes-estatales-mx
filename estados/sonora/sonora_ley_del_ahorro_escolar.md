@@ -3,7 +3,7 @@ title: Ley del Ahorro Escolar
 slug: sonora_ley_del_ahorro_escolar
 kind: ley
 jurisdiction: Sonora
-last_reform: '2007-03-02'
+last_reform: '1952-02-09'
 articles: 20
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/CKWrVba5Pim3PIdsUinonkLc2YRd_Cx2.doc
 publisher: H. Congreso del Estado de Sonora
@@ -119,7 +119,7 @@ A P E N D I C E
 
 LEY 117.- B. O. No. 12, de fecha 9 de febrero de 1952.
 
-I N D I C E
+INDICE
 
 LEY DEL AHORRO ESCOLAR 1
 
@@ -135,4 +135,4 @@ CAPITULO III 3
 
 SANCIONES 3
 
-T R A N S I T O R I O S 3
+TRANSITORIOS 3

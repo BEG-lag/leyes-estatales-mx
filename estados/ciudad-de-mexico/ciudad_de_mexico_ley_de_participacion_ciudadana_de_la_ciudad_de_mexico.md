@@ -8,11 +8,25 @@ articles: 205
 source: https://www.congresocdmx.gob.mx/archivo-b7d55d876669172b04ba6c152735a12e30d05483.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2022-10-27'
+pending_reforms:
+- published: '2026-07-13'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-14'
+  articles:
+  - '123'
+  - '124'
+  - '164'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 13-07-2026 que este texto no incluye.
 ---
 
 # Ley de Participación Ciudadana de la Ciudad de México
+
+### TÍTULO PRIMERO
+
+#### CAPÍTULO ÚNICO · Generalidades
 
 ###### Artículo 1.
 
@@ -212,11 +226,9 @@ VIII. Parlamento Abierto.
 
 Las autoridades a las que se hace referencia en el artículo 14 de esta Ley se asegurarán que los mecanismos e instrumentos, en sus modalidades presencial y digital, sigan parámetros internacionales de accesibilidad con el objeto de garantizar la participación de todas las personas.
 
-T Í T U L O S E G U N D O
+### TÍTULO SEGUNDO · DE LAS PERSONAS HABITANTES, VECINAS Y CIUDADANAS DE LA CIUDAD DE MÉXICO
 
-D E L A S P E R S O N A S H A B I T A N T E S , V E C I N A S Y C I U D A D A N A S D E L A C I U D A D D E M É X I C O
-
-C A P Í T U L O I D e l a s P e r s o n a s H a b i t a n t e s , V e c i n o s y C i u d a d a n o s
+#### CAPÍTULO I · De las Personas Habitantes, Vecinos y Ciudadanos
 
 ###### Artículo 9.
 
@@ -230,9 +242,7 @@ II. Personas vecinas: quienes residan por más de seis meses en la unidad territ
 
 IV. Personas ciudadanas: las personas que reúnan los requisitos constitucionales y posean, además, la calidad de persona vecina u originaria de la Ciudad.
 
-C A P Í T U L O I I
-
-D e l o s D e r e c h o s y D e b e r e s d e l a s P e r s o n a s V e c i n a s y H a b i t a n t e s
+#### CAPÍTULO II · De los Derechos y Deberes de las Personas Vecinas y Habitantes
 
 ###### Artículo 10.
 
@@ -272,7 +282,7 @@ IV. Respetar las decisiones que se adopten en los mecanismos de democracia direc
 
 V. Las demás que en materia de participación ciudadana les impongan esta y otras leyes.
 
-C A P Í T U L O I I I D e l o s D e r e c h o s y D e b e r e s d e l a C i u d a d a n í a
+#### CAPÍTULO III · De los Derechos y Deberes de la Ciudadanía
 
 ###### Artículo 12.
 
@@ -320,9 +330,9 @@ IV. Ejercer sus derechos; y
 
 V. Las demás que establezcan esta y otras Leyes.
 
-T Í T U L O T E R C E R O
+### TÍTULO TERCERO
 
-C A P Í T U L O Ú N I C O D e l a s A u t o r i d a d e s
+#### CAPÍTULO ÚNICO · De las Autoridades
 
 ###### Artículo 14.
 
@@ -360,11 +370,9 @@ V. Difusión y conocimiento de los mecanismos e instrumentos de participación c
 
 VI. Las demás que establezca la presente Ley.
 
-T Í T U L O C U A R T O
+### TÍTULO CUARTO · DE LA DEMOCRACIA DIRECTA Y PARTICIPATIVA EN LA CIUDAD
 
-D E L A D E M O C R A C I A D I R E C T A Y P A R T I C I P A T I V A E N L A C I U D A D
-
-C A P Í T U L O Ú N I C O D e l o s T i p o s d e D e m o c r a c i a
+#### CAPÍTULO ÚNICO · De los Tipos de Democracia
 
 ###### Artículo 16.
 
@@ -378,9 +386,9 @@ La democracia participativa es aquella que reconoce el derecho de la participaci
 
 La democracia representativa es aquella mediante la cual el ejercicio del poder público se da a través de representantes electos por voto libre y secreto, los cuales fungen como portavoces de los intereses generales, dentro de un marco de reglas y mecanismos institucionales.
 
-T Í T U L O Q U I N T O D E L O S M E C A N I S M O S D E D E M O C R A C I A D I R E C T A
+### TÍTULO QUINTO · DE LOS MECANISMOS DE DEMOCRACIA DIRECTA
 
-C A P Í T U L O I R e g l a s C o m u n e s
+#### CAPÍTULO I · Reglas Comunes
 
 ###### Artículo 19.
 
@@ -470,7 +478,7 @@ De todos los actos desplegados en la organización de los mecanismos de democrac
 
 En la organización de los mecanismos de democracia directa y de participación ciudadana, el Instituto Electoral atenderá el principio de austeridad y racionalidad económica en la organización de los mismos. Lo anterior, sin menoscabar el derecho de la ciudadanía al sufragio.
 
-C A P Í T U L O I I D e l a I n i c i a t i v a C i u d a d a n a
+#### CAPÍTULO II · De la Iniciativa Ciudadana
 
 ###### Artículo 28.
 
@@ -520,7 +528,7 @@ No podrán ser objeto de iniciativa ciudadana la materia penal, tributaria y que
 
 Las y los ciudadanos podrán proponer modificaciones a las iniciativas ciudadanas y legislativas que sean presentadas ante el pleno del Congreso y publicadas en la Gaceta Parlamentaria. Dichas propuestas de modificación deberán ser presentadas ante la Mesa Directiva dentro de los diez días hábiles siguientes conforme a lo dispuesto a la Ley Orgánica del Congreso de la Ciudad de México.
 
-C A P Í T U L O I I I D e l R e f e r é n d u m
+#### CAPÍTULO III · Del Referéndum
 
 ###### Artículo 37.
 
@@ -564,7 +572,7 @@ Las decisiones legislativas en las materias de derechos humanos, penal o tributa
 
 La Sala Constitucional de la Ciudad de México será competente para sustanciar y resolver sobre las impugnaciones que se presenten con motivo del referéndum.
 
-C A P Í T U L O I V D e l P l e b i s c i t o
+#### CAPÍTULO IV · Del Plebiscito
 
 ###### Artículo 44.
 
@@ -606,7 +614,7 @@ La persona titular de la Jefatura de Gobierno o de la Alcaldía podrá auxiliars
 
 No podrán someterse a plebiscito, los actos de autoridad de la Jefatura de Gobierno o de las Alcaldías, relativos a materias de carácter penal, tributario, fiscal y ninguna que contravenga los derechos humanos y las demás que determinen las leyes.
 
-C A P Í T U L O V D e l a C o n s u l t a C i u d a d a n a
+#### CAPÍTULO V · De la Consulta Ciudadana
 
 ###### Artículo 50.
 
@@ -636,7 +644,7 @@ La convocatoria para la consulta ciudadana deberá expedirse por lo menos 30 dí
 
 Los resultados de la consulta ciudadana se difundirán en el ámbito en que haya sido realizada, en un plazo no mayor de quince días naturales contados a partir de su celebración.
 
-C A P Í T U L O V I D e l a C o n s u l t a P o p u l a r
+#### CAPÍTULO VI · De la Consulta Popular
 
 ###### Artículo 53.
 
@@ -702,7 +710,7 @@ Las personas ciudadanas de la Ciudad de México que residan en el extranjero o e
 
 No podrán ser objeto de consulta popular las decisiones en materia de derechos humanos, penal, tributaria y fiscal.
 
-C A P Í T U L O V I I D e l a R e v o c a c i ó n d e M a n d a t o
+#### CAPÍTULO VII · De la Revocación de Mandato
 
 ###### Artículo 61.
 
@@ -812,11 +820,9 @@ Tanto la persona sujeta a revocación de mandato como las personas promotoras po
 
 Los resultados del proceso de consulta de revocación del mandato serán vinculantes siempre que participe al menos el cuarenta por ciento de las personas inscritas en el Listado Nominal de Electores del ámbito respectivo y que de éstas el sesenta por ciento se manifieste a favor de la revocación.
 
-T Í T U L O S E X T O
+### TÍTULO SEXTO · DE LOS INSTRUMENTOS DE LA DEMOCRACIA PARTICIPATIVA
 
-D E L O S I N S T R U M E N T O S D E L A D E M O C R A C I A P A R T I C I P A T I V A
-
-C A P Í T U L O I D e l a C o l a b o r a c i ó n C i u d a d a n a
+#### CAPÍTULO I · De la Colaboración Ciudadana
 
 ###### Artículo 73.
 
@@ -838,7 +844,7 @@ Deberá identificarse en el presupuesto y/o registro administrativo correspondie
 
 El origen de los recursos económicos o materiales deberá ser identificable en la fuente de financiamiento de los recursos públicos y será sujeto de auditoría obligatoria al año siguiente de la finalización del proyecto.
 
-C A P Í T U L O I I D e l a A s a m b l e a C i u d a d a n a
+#### CAPÍTULO II · De la Asamblea Ciudadana
 
 ###### Artículo 76.
 
@@ -852,7 +858,7 @@ También podrán participar las personas congregadas por razón de intereses tem
 
 Respecto a las personas con discapacidad se adoptarán las medidas necesarias para salvaguardar integralmente el ejercicio de su derecho a la participación ciudadana plena y efectiva, el respeto a su voluntad, garantizando en todo momento los principios de inclusión y accesibilidad, en especial de la información, comunicación, infraestructura y de las tecnologías de la información, considerando el diseño universal y los ajustes razonables.
 
-S e c c i ó n P r i m e r a D e l a O r g a n i z a c i ó n y F u n c i o n e s d e l a A s a m b l e a C i u d a d a n a
+##### Sección Primera · De la Organización y Funciones de la Asamblea Ciudadana
 
 ###### Artículo 77.
 
@@ -916,9 +922,9 @@ Las personas integrantes de las Comisiones de Participación Comunitaria deberá
 
 El personal del Instituto Electoral y del Gobierno de la Ciudad de México, incluidas las demarcaciones, y representantes populares, podrán estar presentes en las Asambleas Ciudadanas.
 
-C A P Í T U L O I I I D e l a s C o m i s i o n e s d e P a r t i c i p a c i ó n C o m u n i t a r i a
+#### CAPÍTULO III · De las Comisiones de Participación Comunitaria
 
-S e c c i ó n P r i m e r a D e l Á m b i t o y s u s A t r i b u c i o n e s
+##### Sección Primera · Del Ámbito y sus Atribuciones
 
 ###### Artículo 83.
 
@@ -1004,9 +1010,7 @@ Las reuniones de la Comisión de Participación Comunitaria se efectuarán por l
 
 El registro de propuestas y de toma de decisiones, así como de las reuniones y su documentación deberán darse a conocer por medio de la Plataforma del Instituto Electoral. Dichas Comisiones tendrán la obligación de proporcionar la información oportuna para que el Instituto Electoral realice las acciones conducentes.
 
-S e c c i ó n T e r c e r a
-
-D e l o s D e r e c h o s y O b l i g a c i o n e s d e l a s P e r s o n a s I n t e g r a n t e s
+##### Sección Tercera · De los Derechos y Obligaciones de las Personas Integrantes
 
 ###### Artículo 90.
 
@@ -1070,7 +1074,7 @@ Dichos supuestos serán motivo de remoción del cargo, de acuerdo con lo que est
 
 Las controversias que se susciten al interior y entre la Comisiones de Participación Comunitaria serán sustanciadas y resueltas por el Instituto Electoral y en segunda instancia por el Tribunal Electoral.
 
-S e c c i ó n C u a r t a D e l a E l e c c i ó n
+##### Sección Cuarta · De la Elección
 
 ###### Artículo 95.
 
@@ -1200,9 +1204,7 @@ De acuerdo con la gravedad de la falta acreditada, el Tribunal Electoral podrá 
 
 Las personas integrantes de la Comisión de Participación Comunitaria electas de manera extraordinaria terminarán sus funciones en la misma fecha que las electas de manera ordinaria.
 
-C A P Í T U L O I V
-
-D e l a P a r t i c i p a c i ó n C o l e c t i v a y l a s O r g a n i z a c i o n e s C i u d a d a n a s
+#### CAPÍTULO IV · De la Participación Colectiva y las Organizaciones Ciudadanas
 
 ###### Artículo 109.
 
@@ -1262,7 +1264,7 @@ VIII. Los demás que se consideren necesarios.
 
 Las organizaciones ciudadanas tendrán la obligación de refrendar su registro de manera bianual ante el Instituto Electoral. De no hacerlo, perderán el mismo.
 
-C A P Í T U L O V D e l a C o o r d i n a d o r a d e P a r t i c i p a c i ó n C o m u n i t a r i a
+#### CAPÍTULO V · De la Coordinadora de Participación Comunitaria
 
 ###### Artículo 113.
 
@@ -1296,7 +1298,7 @@ IX. Solicitar la presencia de personas servidoras públicas de la Alcaldía dura
 
 X. Las demás que establezca la presente Ley y otras disposiciones legales.
 
-C A P Í T U L O V I D e l P r e s u p u e s t o P a r t i c i p a t i v o
+#### CAPÍTULO VI · Del Presupuesto Participativo
 
 ###### Artículo 116.
 
@@ -1546,9 +1548,9 @@ Las personas Contraloras Ciudadanas de la red de Contralorías Ciudadanas que co
 
 Las inconformidades sobre el presupuesto participativo serán resueltas por la Secretaría de la Contraloría General y la Secretaría de Administración y Finanzas, según sea el caso.
 
-T Í T U L O S É P T I M O
+### TÍTULO SÉPTIMO
 
-C A P Í T U L O Ú N I C O D e l o s M e d i o s d e I m p u g n a c i ó n y N u l i d a d e s
+#### CAPÍTULO ÚNICO · De los Medios de Impugnación y Nulidades
 
 ###### Artículo 135.
 
@@ -1600,11 +1602,9 @@ Los medios de impugnación en materia de participación ciudadana a que se refie
 
 La Defensoría Pública de Participación Ciudadana y Procesos Democráticos proporcionará asesoría y defensa de manera gratuita, para promover los medios de impugnación en materia de participación ciudadana previstos en esta ley y la normatividad aplicable.
 
-T Í T U L O O C T A V O
+### TÍTULO OCTAVO · DE LOS INSTRUMENTOS DE GESTIÓN, EVALUACIÓN Y CONTROL DE LA FUNCIÓN PÚBLICA
 
-D E L O S I N S T R U M E N T O S D E G E S T I Ó N , E V A L U A C I Ó N Y C O N T R O L D E L A F U N C I Ó N P Ú B L I C A
-
-C A P Í T U L O I D e l a A u d i e n c i a P ú b l i c a
+#### CAPÍTULO I · De la Audiencia Pública
 
 ###### Artículo 137.
 
@@ -1686,7 +1686,7 @@ De ser necesaria la realización de subsecuentes reuniones entre la autoridad y 
 
 Para cada Audiencia llevada a cabo se efectuará un registro público en la plataforma digital del Gobierno de la Ciudad. Los responsables de la publicación de la información en la plataforma digital tutelarán la protección de datos personales en términos de lo que establece la Ley en la materia.
 
-C A P Í T U L O I I D e l a C o n s u l t a P ú b l i c a
+#### CAPÍTULO II · De la Consulta Pública
 
 ###### Artículo 145.
 
@@ -1722,7 +1722,9 @@ De dicho ejercicio, la autoridad convocante informará a las personas consultada
 
 ###### Artículo 148.
 
-El proceso deberá incluir mecanismos deliberativos en sus etapas, así como incorporar las opiniones de la ciudadanía sobre el tema a tratar. Lo anterior deberá reflejarse de manera física y en la plataforma digital del Gobierno de la Ciudad para dar a conocer tanto las fechas, horas y lugares para los encuentros deliberativos, así como el registro y opinión de propuestas o encuestas de los mismos. C A P Í T U L O I I I D e l a D i f u s i ó n P ú b l i c a
+El proceso deberá incluir mecanismos deliberativos en sus etapas, así como incorporar las opiniones de la ciudadanía sobre el tema a tratar. Lo anterior deberá reflejarse de manera física y en la plataforma digital del Gobierno de la Ciudad para dar a conocer tanto las fechas, horas y lugares para los encuentros deliberativos, así como el registro y opinión de propuestas o encuestas de los mismos.
+
+#### CAPÍTULO III · De la Difusión Pública
 
 ###### Artículo 149.
 
@@ -1740,7 +1742,7 @@ En las obras que impliquen más de una demarcación territorial, así como las q
 
 La difusión se realizará a través de los medios informativos que permitan a las personas habitantes de la Ciudad o Demarcación tener acceso a la información respectiva. Esta disposición también aplicará para cuando se trate de obras o actos que pudieran afectar el normal desarrollo de las actividades en una zona determinada o de quienes circulen por la misma.
 
-C A P Í T U L O I V D e l a R e n d i c i ó n d e C u e n t a s
+#### CAPÍTULO IV · De la Rendición de Cuentas
 
 ###### Artículo 153.
 
@@ -1780,7 +1782,7 @@ Los diputados, diputadas que integran el Congreso y la persona Titular de la Jef
 
 En la plataforma digital del Gobierno de la Ciudad se pondrá a disposición de la ciudadanía un mecanismo para evaluar, a través de un sondeo, desempeño de las autoridades mencionadas en la presente Ley.
 
-C A P Í T U L O V D e l o s O b s e r v a t o r i o s C i u d a d a n o s
+#### CAPÍTULO V · De los Observatorios Ciudadanos
 
 ###### Artículo 160.
 
@@ -1812,7 +1814,7 @@ Los Observatorios Ciudadanos reportarán al órgano electoral los medios de fina
 
 El Instituto Electoral llevará un registro en su Plataforma de los Observatorios Ciudadanos, con los datos de sus miembros necesarios para su identificación. Se deberá actualizar en forma permanente. El registro será público, con las restricciones de la Ley en materia de transparencia y protección de datos personales.
 
-C A P Í T U L O V I D e l o s R e c o r r i d o s B a r r i a l e s
+#### CAPÍTULO VI · De los Recorridos Barriales
 
 ###### Artículo 165.
 
@@ -1828,7 +1830,7 @@ Las medidas que como resultado del recorrido acuerde la persona Titular de la Al
 
 El instrumento de recorridos barriales no podrá realizarse durante los procesos electorales constitucionales.
 
-C A P Í T U L O V I I D e l a R e d d e C o n t r a l o r í a s C i u d a d a n a s
+#### CAPÍTULO VII · De la Red de Contralorías Ciudadanas
 
 ###### Artículo 167.
 
@@ -2012,7 +2014,7 @@ Sin perjuicio de la terminación de los efectos del nombramiento de las personas
 
 Para efectos de lo establecido en el artículo 206 de la Ley Orgánica de Alcaldías de la Ciudad de México, la Contraloría Ciudadana será coordinada y organizada por la Secretaría de la Contraloría General, a través de la Unidad Administrativa competente.
 
-C A P Í T U L O V I I I D e l a S i l l a C i u d a d a n a
+#### CAPÍTULO VIII · De la Silla Ciudadana
 
 ###### Artículo 182.
 
@@ -2026,7 +2028,7 @@ En caso de ser varias las solicitudes, en función de la naturaleza de la agenda
 
 El reglamento del Cabildo de la Ciudad y de las Alcaldías regulará lo relativo a la Silla Ciudadana.
 
-C A P Í T U L O I X D e l P a r l a m e n t o A b i e r t o
+C A P Í T U L O I X Del Parlamento Abierto
 
 *Reforma publicada en la GOCDMX el 27 de Octubre de 2022*
 
@@ -2046,9 +2048,9 @@ IV. Uso de la tecnología y datos abiertos.
 
 Las personas ciudadanas, vecinas y habitantes de la Ciudad de México tendrán derecho a monitorear las acciones legislativas del Congreso de la Ciudad de México.
 
-T Í T U L O N O V E N O D E L A C O N S T R U C C I Ó N D E C I U D A D A N Í A
+### TÍTULO NOVENO · DE LA CONSTRUCCIÓN DE CIUDADANÍA
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 184.
 
@@ -2086,9 +2088,9 @@ Es derecho de las niñas, niños, adolescentes y personas jóvenes participar en
 
 El Instituto garantizará el derecho de las niñas, niños, adolescentes y personas jóvenes como parte de su educación cívica, a la observación y entendimiento de los mecanismos e instrumentos de participación ciudadana.
 
-T Í T U L O D É C I M O D E L A S P L A T A F O R M A S D E P A R T I C I P A C I Ó N
+### TÍTULO DÉCIMO · DE LAS PLATAFORMAS DE PARTICIPACIÓN
 
-C A P Í T U L O I D e l a s C a r a c t e r í s t i c a s C o m u n e s d e l a s P l a t a f o r m a s
+#### CAPÍTULO I · De las Características Comunes de las Plataformas
 
 ###### Artículo 188.
 
@@ -2132,7 +2134,7 @@ Dichas autoridades podrán donar plataformas existentes de participación digita
 
 Las plataformas deberán ser desarrolladas con tecnologías que respeten los principios de austeridad y eficiencia en el ejercicio de recursos públicos y los mecanismos e instrumentos que se lleven a cabo en las plataformas, y que tengan un componente de votación, deberán permitir la auditoría del proceso de votación por parte del Comité Técnico referido en el Artículo 192 de esta Ley. Asimismo el Comité podrá publicar reportes de dichas auditorías.
 
-C A P Í T U L O I I D e l a P l a t a f o r m a d e P a r t i c i p a c i ó n d e l I n s t i t u t o
+#### CAPÍTULO II · De la Plataforma de Participación del Instituto
 
 ###### Artículo 194.
 
@@ -2150,9 +2152,7 @@ El Instituto Electoral deberá de proveer la infraestructura tecnológica para e
 
 El Instituto Electoral garantizará a las autoridades responsables establecidas en esta Ley el acceso y permisos correspondientes para el cumplimiento de sus obligaciones.
 
-C A P Í T U L O I I I
-
-D e l a P l a t a f o r m a d e P a r t i c i p a c i ó n d e l G o b i e r n o d e l a C i u d a d d e M é x i c o
+#### CAPÍTULO III · De la Plataforma de Participación del Gobierno de la Ciudad de México
 
 ###### Artículo 198.
 
@@ -2250,7 +2250,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los doce días del m
 
 Con fundamento en lo dispuesto por los artículos 122, Apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7, 10 fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los doce días del mes de agosto del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA EL ARTÍCULO TRANSITORIO VIGÉSIMO A LA LEY DE PARTICIPACIÓN CIUDADANA DE LA CIUDAD DE MÉXICO Y EL ARTÍCULO DÉCIMO NOVENO AL DECRETO POR EL QUE SE EXPIDE EL PRESUPUESTO DE EGRESOS PARA LA CIUDAD DE MÉXICO PARA EL EJERCICIO FISCAL 2020, PUBLICADO EL 29 DE JULIO DE 2020 EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA EL ARTÍCULO TRANSITORIO VIGÉSIMO A LA LEY DE PARTICIPACIÓN CIUDADANA DE LA CIUDAD DE MÉXICO Y EL ARTÍCULO DÉCIMO NOVENO AL DECRETO POR EL QUE SE EXPIDE EL PRESUPUESTO DE EGRESOS PARA LA CIUDAD DE MÉXICO PARA EL EJERCICIO FISCAL 2020, PUBLICADO EL 29 DE JULIO DE 2020 EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO.**
 
 Primero. Publíquese en la Gaceta Oficial de la Ciudad de México.
 
@@ -2262,7 +2262,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veinticuatro dí
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintiocho días del mes de julio del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA. EL SECRETARIO DE GOBIERNO, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN LOS ARTÍCULOS TRANSITORIOS VIGÉSIMO PRIMERO Y VIGÉSIMO SEGUNDO A LA LEY DE PARTICIPACIÓN CIUDADANA DE LA CIUDAD DE MÉXICO Y SE ADICIONAN LOS ARTÍCULOS TRANSITORIOS DÉCIMO OCTAVO Y DÉCIMO NOVENO AL DECRETO POR EL QUE SE EXPIDE EL PRESUPUESTO DE EGRESOS DE LA CIUDAD DE MÉXICO PARA EL EJERCICIO FISCAL 2021, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 18 DE AGOSTO DE 2021.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN LOS ARTÍCULOS TRANSITORIOS VIGÉSIMO PRIMERO Y VIGÉSIMO SEGUNDO A LA LEY DE PARTICIPACIÓN CIUDADANA DE LA CIUDAD DE MÉXICO Y SE ADICIONAN LOS ARTÍCULOS TRANSITORIOS DÉCIMO OCTAVO Y DÉCIMO NOVENO AL DECRETO POR EL QUE SE EXPIDE EL PRESUPUESTO DE EGRESOS DE LA CIUDAD DE MÉXICO PARA EL EJERCICIO FISCAL 2021, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 18 DE AGOSTO DE 2021.**
 
 Primero. Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2278,7 +2278,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los doce días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los diecisiete días del mes de agosto del año dos mil veintiuno.-LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICAN LAS FRACCIONES VI Y VII Y SE ADICIONA LA FRACCIÓN VIII AL INCISO C DEL ARTÍCULO 7; ASÍ COMO UN CAPÍTULO IX AL TÍTULO OCTAVO; TODOS DE LA LEY DE PARTICIPACIÓN CIUDADANA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE OCTUBRE DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICAN LAS FRACCIONES VI Y VII Y SE ADICIONA LA FRACCIÓN VIII AL INCISO C DEL ARTÍCULO 7; ASÍ COMO UN CAPÍTULO IX AL TÍTULO OCTAVO; TODOS DE LA LEY DE PARTICIPACIÓN CIUDADANA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE OCTUBRE DE 2022.**
 
 PRIMERO.- Remítase a la persona Titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México;
 

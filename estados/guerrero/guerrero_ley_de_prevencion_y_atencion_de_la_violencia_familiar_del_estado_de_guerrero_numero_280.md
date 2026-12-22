@@ -3,16 +3,13 @@ title: Ley de Prevención y Atención de la Violencia Familiar del Estado de Gue
 slug: guerrero_ley_de_prevencion_y_atencion_de_la_violencia_familiar_del_estado_de_guerrero_numero_280
 kind: ley
 jurisdiction: Guerrero
-last_reform: '2024-02-07'
-articles: 33
+last_reform: '2023-12-15'
+articles: 34
 source: https://congresogro.gob.mx/legislacion/ordinarias/ARCHI/ley-de-prevencion-y-atencion-de-la-violencia-familiar-del-estado-de-guerrero-numero-280-07-02-2024.pdf
 publisher: H. Congreso del Estado de Guerrero
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Ley de Prevención y Atención de la Violencia Familiar del Estado de Guerrero Número 280
@@ -167,7 +164,9 @@ El Consejo contará con la asesoría de un equipo técnico integrado por experto
 
 *REFORMADO PÁRRAFO PRIMERO P. O. No. 97 ALCANCE I, DE FECHA 03 DE DICIEMBRE DE 2010*
 
-.ARTICULO 10.- El Consejo Estatal para la Prevención y Atención de la Violencia Familiar tendrá las atribuciones siguientes:
+###### ARTICULO 10.
+
+El Consejo Estatal para la Prevención y Atención de la Violencia Familiar tendrá las atribuciones siguientes:
 
 *REFORMADA P. O. No. 97 ALCANCE I, DE FECHA 03 DE DICIEMBRE DE 2010*
 

@@ -3,16 +3,14 @@ title: Ley Electoral del Estado de San Luis Potosi
 slug: san_luis_potosi_ley_electoral_del_estado_de_san_luis_potosi
 kind: ley
 jurisdiction: San Luis Potosí
-last_reform: '2026-11-20'
-articles: 472
+last_reform: '2026-08-12'
+articles: 510
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/11/Ley%20Electoral%20del%20Estado%20%28al%2012%20de%20agosto%20de%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 8
-  duplicated: 0
+congress_last_reform: '2026-08-12'
 ---
 
 # Ley Electoral del Estado de San Luis Potosi
@@ -27,7 +25,7 @@ La presente Ley es de orden público y de interés general, y tiene por objeto:
 
 *REFORMADA EL 19 DICIEMBRE DE 2024*
 
-I. Regular la preparación, el desarrollo y la vigilancia de los procesos electorales ordinarios y extraordinarios de elección de, Gobernador o Gobernadora del Estado; diputadas y diputados; y ayuntamientos dentro de su circunscripción política; y de las personas juzgadoras del Poder Judicial del Estado, dentro del marco geográfico que corresponda;
+I. Regular la preparación, el desarrollo y la vigilancia de los procesos electorales ordinarios y extraordinarios de elección de, Gobernador o Gobernadora del Estado; diputadas y diputados; y ayuntamientos dentro de su circunscripción política; y de las personas juzgadoras del Poder Judicial del Estado, dentro del marco geográfico que corresponda;
 
 II.-Regular el ejercicio de las obligaciones y los derechos políticos de las y los ciudadanos;
 
@@ -65,7 +63,9 @@ El Consejo, en el ámbito de sus atribuciones, dispondrá lo necesario para aseg
 
 *REFORMADA EN EL P.O, EL 19 DICIEMBRE DE 2024*
 
-ARTÍCULO 3°. La organización, preparación, desarrollo y vigilancia de los procesos electorales ordinarios y extraordinarios de elección de Gobernador o Gobernadora del Estado; diputadas y diputados; ayuntamientos y personas juzgadoras del Poder Judicial del Estado, estará a cargo del Consejo, y del Instituto Nacional Electoral, de conformidad con lo establecido por la Constitución Política de los Estados Unidos Mexicanos, la Ley General de Instituciones y Procedimientos Electorales, el Reglamento de Elecciones, y la presente Ley en los términos siguientes:
+###### ARTÍCULO 3°.
+
+La organización, preparación, desarrollo y vigilancia de los procesos electorales ordinarios y extraordinarios de elección de Gobernador o Gobernadora del Estado; diputadas y diputados; ayuntamientos y personas juzgadoras del Poder Judicial del Estado, estará a cargo del Consejo, y del Instituto Nacional Electoral, de conformidad con lo establecido por la Constitución Política de los Estados Unidos Mexicanos, la Ley General de Instituciones y Procedimientos Electorales, el Reglamento de Elecciones, y la presente Ley en los términos siguientes:
 
 I. Corresponderá al Instituto:
 
@@ -103,7 +103,7 @@ i). Expedir las constancias de mayoría y declarar la validez de la elección a 
 
 *REFORMADO EN EL P.O. EL 19 DICIEMBRE DE 2024*
 
-j) Efectuar el cómputo de la elección de Gobernador o Gobernadora del Estado, y personas juzgadoras del Poder Judicial del Estado, debiendo observar los lineamientos y medidas de seguridad que para tal efecto establezca el Consejo General.
+j) Efectuar el cómputo de la elección de Gobernador o Gobernadora del Estado, y personas juzgadoras del Poder Judicial del Estado, debiendo observar los lineamientos y medidas de seguridad que para tal efecto establezca el Consejo General.
 
 k).- Implementar y operar el Programa de Resultados Electorales Preliminares de las elecciones que se lleven a cabo en la Entidad, de conformidad con las reglas, lineamientos, criterios y formatos que para el efecto emita el Instituto Nacional Electoral.
 
@@ -237,7 +237,7 @@ XXXVIII. Periódico Oficial: el Periódico Oficial del Estado “Plan de San Lui
 
 XXXIX. Personas juzgadoras del Poder Judicial del Estado: los magistrados, magistradas del Supremo Tribunal de Justicia, las personas magistradas del Tribunal de Disciplina Judicial, y las personas juzgadoras de Primera Instancia del Poder Judicial del Estado de San Luis Potosí, y
 
-XL. Plebiscito: el mecanismo de participación ciudadana mediante el cual se consulta a las y los ciudadanos del Estado para que expresen su opinión afirmativa o negativa, respecto de un acto de los poderes, Ejecutivo, y Legislativo, o de los ayuntamientos, que sean considerados como acción trascendente para la vida pública del Estado o de los municipios, según sea el caso, o para la formación, supresión o fusión de municipios;
+XL. Plebiscito: el mecanismo de participación ciudadana mediante el cual se consulta a las y los ciudadanos del Estado para que expresen su opinión afirmativa o negativa, respecto de un acto de los poderes, Ejecutivo, y Legislativo, o de los ayuntamientos, que sean considerados como acción trascendente para la vida pública del Estado o de los municipios, según sea el caso, o para la formación, supresión o fusión de municipios;
 
 XLI. Precampaña: el conjunto de actividades que realizan los partidos políticos, sus militantes, las y los precandidatos a candidaturas a cargos de elección popular, debidamente registrados por cada partido;
 
@@ -349,7 +349,7 @@ Asimismo, se efectuará la elección extraordinaria respectiva en los términos 
 
 *ADICIONADO EN EL P.O DEL EDO EL 19 DICIEMBRE DE 2024*
 
-Cuando se declare nula la elección de personas juzgadoras del Poder Judicial del Estado, el cargo será ocupado por quien haya obtenido más votos en orden de prelación.
+Cuando se declare nula la elección de personas juzgadoras del Poder Judicial del Estado, el cargo será ocupado por quien haya obtenido más votos en orden de prelación.
 
 ###### ARTÍCULO 16.
 
@@ -427,7 +427,9 @@ Las y los ministros de culto no podrán asociarse con fines políticos, ni reali
 
 *REFORMADO EN EL P.O DEL EDO, EL 19 DICIEMBRE 2024*
 
-ARTÍCULO 28. Son elegibles para ocupar el cargo de Gobernador o Gobernadora del Estado, diputaciones, y miembros de los ayuntamientos, las personas que reúnan los requisitos y no tengan los impedimentos que la Constitución Federal, y la particular del Estado precisan para cada cargo, esta Ley, y en lo conducente, la Ley Orgánica del Municipio.
+###### ARTÍCULO 28.
+
+Son elegibles para ocupar el cargo de Gobernador o Gobernadora del Estado, diputaciones, y miembros de los ayuntamientos, las personas que reúnan los requisitos y no tengan los impedimentos que la Constitución Federal, y la particular del Estado precisan para cada cargo, esta Ley, y en lo conducente, la Ley Orgánica del Municipio.
 
 *ADICIONADO P.O. DEL 29 DE JUNIO DE 2026*
 
@@ -443,7 +445,7 @@ La presentación del escrito, la práctica de las evaluaciones o la exhibición 
 
 *ADICIONADO EN EL P.O DEL EDO, EL 19 DICIEMBRE 2024*
 
-Asimismo, son elegibles para ocupar el cargo de persona juzgadora del Poder Judicial del Estado, las personas que reúnan los requisitos y no tengan los impedimentos que señala la Constitución del Estado.
+Asimismo, son elegibles para ocupar el cargo de persona juzgadora del Poder Judicial del Estado, las personas que reúnan los requisitos y no tengan los impedimentos que señala la Constitución del Estado.
 
 ###### ARTÍCULO 29.
 
@@ -657,13 +659,13 @@ i) Expedir las constancias relativas a la asignación de diputadas y diputados e
 
 *REFORMADO EN EL P.O. DEL EDO EL 19 DICIEMBRE DE 2024*
 
-j) Expedir la constancia de mayoría de votos en el caso de la elección de Gobernador o Gobernadora, así como de la elección de personas juzgadoras del Poder Judicial del Estado.
+j) Expedir la constancia de mayoría de votos en el caso de la elección de Gobernador o Gobernadora, así como de la elección de personas juzgadoras del Poder Judicial del Estado.
 
 k) Resolver los recursos que legalmente le competen.
 
 *REFORMADO EN EL P.O. DEL EDO EL 19 DICIEMBRE DE 2024*
 
-l) Declarar la validez, de las elecciones de Gobernador o Gobernadora del Estado, de diputaciones por ambos principios, de ayuntamientos, y de personas juzgadoras del Poder Judicial del Estado, en los términos de la presente Ley; así como ordenar la publicación de la declaratoria correspondiente, en el Periódico Oficial.
+l) Declarar la validez, de las elecciones de Gobernador o Gobernadora del Estado, de diputaciones por ambos principios, de ayuntamientos, y de personas juzgadoras del Poder Judicial del Estado, en los términos de la presente Ley; así como ordenar la publicación de la declaratoria correspondiente, en el Periódico Oficial.
 
 m) En coordinación con el Ejecutivo del Estado, una vez declarada válida la elección de Gobernadora o Gobernador electo, en el mes de septiembre del año que corresponda, instrumentar lo relativo para la publicación del Bando Solemne, el que deberá estar publicado, a más tardar, tres días antes de la respectiva formal protesta
 
@@ -1849,7 +1851,7 @@ XV. Lo demás que le sea conferido por esta Ley, el pleno de la comisión y su p
 
 ###### ARTÍCULO 115.
 
-Los comités municipales electorales son organismos dependientes del Consejo, encargados de preparar, desarrollar y vigilar el proceso de elección para ayuntamientos en sus respectivos ámbitos, así como el proceso de elección de personas juzgadoras del Poder Judicial del Estado, conforme lo señala la presente Ley.
+Los comités municipales electorales son organismos dependientes del Consejo, encargados de preparar, desarrollar y vigilar el proceso de elección para ayuntamientos en sus respectivos ámbitos, así como el proceso de elección de personas juzgadoras del Poder Judicial del Estado, conforme lo señala la presente Ley.
 
 Habrá un comité municipal electoral durante el proceso electoral, que tenga domicilio, preferentemente en cada una de las cabeceras de los municipios de la Entidad.
 
@@ -6217,31 +6219,37 @@ Para efectos de responsabilidad de servidoras y servidores públicos, tienen ese
 
 *ADICIONADO CON LOS CAPÍTULOS QUE LO INTEGRAN EN EL P.O DEL EDO EL 19 DICIEMBRE DE 2024*
 
-TÍTULO DÉCIMO SÉPTIMO De la Integración del Poder Judicial del Estado
+### TÍTULO DÉCIMO SÉPTIMO · De la Integración del Poder Judicial del Estado
 
-CAPÍTULO I
+#### CAPÍTULO I · Disposiciones Generales
 
-Disposiciones Generales
+###### ARTÍCULO 473.
 
-ARTÍCULO 473. Las personas juzgadoras del Poder Judicial del Estado de San Luis Potosí, serán electas por mayoría relativa y voto directo de la ciudadanía conforme las bases, procedimientos y requisitos establecidos en la Constitución Política del Estado de San Luis Potosí y esta ley.
+Las personas juzgadoras del Poder Judicial del Estado de San Luis Potosí, serán electas por mayoría relativa y voto directo de la ciudadanía conforme las bases, procedimientos y requisitos establecidos en la Constitución Política del Estado de San Luis Potosí y esta ley.
 
-La elección ordinaria de las personas juzgadoras del Poder Judicial del Estado, se llevará a cabo el primer domingo de junio del año que corresponda de manera concurrente con los procesos electorales en que se renueve cualquiera de las Cámaras del Congreso de la Unión.
+La elección ordinaria de las personas juzgadoras del Poder Judicial del Estado, se llevará a cabo el primer domingo de junio del año que corresponda de manera concurrente con los procesos electorales en que se renueve cualquiera de las Cámaras del Congreso de la Unión.
 
-El Consejo Estatal Electoral y de Participación Ciudadana, será la autoridad responsable de la organización del proceso electivo, su jornada electoral y los cómputos de los resultados electorales del proceso de elección de personas juzgadoras del Poder Judicial del Estado.
+El Consejo Estatal Electoral y de Participación Ciudadana, será la autoridad responsable de la organización del proceso electivo, su jornada electoral y los cómputos de los resultados electorales del proceso de elección de personas juzgadoras del Poder Judicial del Estado.
 
-ARTÍCULO 474. Las personas juzgadoras del Poder Judicial del Estado, serán electas dentro del marco geográfico que corresponda, considerando la información proporcionada por el Órgano de Administración Judicial.
+###### ARTÍCULO 474.
 
-ARTÍCULO 475. En caso de ausencia de disposición expresa dentro de este Título, se aplicará supletoriamente lo dispuesto para los procesos electorales en esta Ley.
+Las personas juzgadoras del Poder Judicial del Estado, serán electas dentro del marco geográfico que corresponda, considerando la información proporcionada por el Órgano de Administración Judicial.
 
-En ningún caso los medios de impugnación, constitucionales o legales, producirán efectos suspensivos sobre la resolución o el acto impugnado.
+###### ARTÍCULO 475.
 
-CAPÍTULO II
+En caso de ausencia de disposición expresa dentro de este Título, se aplicará supletoriamente lo dispuesto para los procesos electorales en esta Ley.
 
-Disposiciones Generales
+En ningún caso los medios de impugnación, constitucionales o legales, producirán efectos suspensivos sobre la resolución o el acto impugnado.
 
-ARTÍCULO 476. El proceso electoral de las personas juzgadoras del Poder Judicial del Estado, es el conjunto de actos, ordenados por la Constitución del Estado y esta ley, realizado por las autoridades electorales, los Poderes del Estado y la ciudadanía, con el objeto de renovar periódicamente a las personas juzgadoras que integran el Poder Judicial del Estado.
+#### CAPÍTULO II · Disposiciones Generales
 
-ARTÍCULO 477. Para los efectos de esta ley, el proceso de elección de las personas juzgadoras del Poder Judicial del Estado, comprende las siguientes etapas:
+###### ARTÍCULO 476.
+
+El proceso electoral de las personas juzgadoras del Poder Judicial del Estado, es el conjunto de actos, ordenados por la Constitución del Estado y esta ley, realizado por las autoridades electorales, los Poderes del Estado y la ciudadanía, con el objeto de renovar periódicamente a las personas juzgadoras que integran el Poder Judicial del Estado.
+
+###### ARTÍCULO 477.
+
+Para los efectos de esta ley, el proceso de elección de las personas juzgadoras del Poder Judicial del Estado, comprende las siguientes etapas:
 
 *REFORMADA P.O. DEL 12 DE AGOSTO DE 2026*
 
@@ -6257,23 +6265,23 @@ IV. Cómputos y sumatoria, inicia con la remisión de la documentación y los ex
 
 V. Asignación de cargos, inicia con la identificación por el Consejo de las candidaturas que hayan obtenido el mayor número de votos y la asignación de estas en cada cargo, en función de su especialización por materia y alternando entre mujeres y hombres, y concluye con la entrega por el Consejo de las constancias de mayoría de las candidaturas que resulten ganadoras, y
 
-VI. Entrega de constancias de mayoría y declaración de validez de la elección, inicia al resolverse el último de los medios de impugnación que se hubiesen interpuesto en contra de las elecciones respectivas o cuando se tenga constancia de que no se presentó ninguno, y concluye con la emisión de la declaración de validez respectiva.
+VI. Entrega de constancias de mayoría y declaración de validez de la elección, inicia al resolverse el último de los medios de impugnación que se hubiesen interpuesto en contra de las elecciones respectivas o cuando se tenga constancia de que no se presentó ninguno, y concluye con la emisión de la declaración de validez respectiva.
 
 *ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 19 DE DICIEMBRE DE 2024*
 
-CAPÍTULO III
-
-De la Convocatoria y Postulación de Candidaturas
+#### CAPÍTULO III · De la Convocatoria y Postulación de Candidaturas
 
 *ADICIONADO, P.O. 19 DE DICIEMBRE DE 2024*
 
-ARTÍCULO 478. Durante el mes de diciembre del año anterior al de la elección que corresponda, el Congreso del Estado emitirá́ la convocatoria dirigida a los titulares de los Poderes del Estado para integrar los comités de evaluación.
+###### ARTÍCULO 478.
 
-La convocatoria deberá́ observar los procedimientos y requisitos que establece la Constitución del Estado.
+Durante el mes de diciembre del año anterior al de la elección que corresponda, el Congreso del Estado emitirá la convocatoria dirigida a los titulares de los Poderes del Estado para integrar los comités de evaluación.
 
-Para la emisión de la convocatoria, el órgano de administración judicial comunicará de manera oportuna al Congreso del Estado los cargos sujetos a elección y el número de vacantes a cubrir, la especialización por materia, el distrito judicial respectivo, la región y demás información que se requiera.
+La convocatoria deberá observar los procedimientos y requisitos que establece la Constitución del Estado.
 
-En caso de que el órgano de administración judicial no remita oportunamente la información a que se refiere el párrafo anterior, el Congreso del Estado lo integrará con la información pública que disponga.
+Para la emisión de la convocatoria, el órgano de administración judicial comunicará de manera oportuna al Congreso del Estado los cargos sujetos a elección y el número de vacantes a cubrir, la especialización por materia, el distrito judicial respectivo, la región y demás información que se requiera.
+
+En caso de que el órgano de administración judicial no remita oportunamente la información a que se refiere el párrafo anterior, el Congreso del Estado lo integrará con la información pública que disponga.
 
 *REFORMADO EN EL P.O. DEL 22 DE DICIEMBRE 2024*
 
@@ -6283,7 +6291,7 @@ Es derecho de la ciudadanía a participar en igualdad de condiciones en los proc
 
 *ADICIONADO, P.O. 19 DE DICIEMBRE DE 2024*
 
-El Congreso del Estado, emitirá́ una convocatoria dirigida a los poderes del Estado para que, dentro de los cinco días naturales posteriores a su publicación integren su propio comité́ de evaluación, que deberá́ conformarse con tres personas con conocimientos técnicos, jurídicos y experiencia necesarios, distinguidos por su honestidad, competencia y antecedentes académicos y profesionales en el ejercicio de la actividad jurídica.
+El Congreso del Estado, emitirá una convocatoria dirigida a los poderes del Estado para que, dentro de los cinco días naturales posteriores a su publicación integren su propio comité de evaluación, que deberá conformarse con tres personas con conocimientos técnicos, jurídicos y experiencia necesarios, distinguidos por su honestidad, competencia y antecedentes académicos y profesionales en el ejercicio de la actividad jurídica.
 
 *ADICIONADO, P.O. 19 DE DICIEMBRE DE 2024*
 
@@ -6291,7 +6299,7 @@ Dichos comités emitirán las reglas para su funcionamiento y podrán celebrar c
 
 *ADICIONADO, P.O. 19 DE DICIEMBRE DE 2024*
 
-Una vez que los comités de evaluación haya emitido sus reglas de funcionamiento, emitirán cada uno dentro de los cinco días naturales siguientes, su propia convocatoria dirigida a profesionales del derecho en el Estado de San Luis Potosí, interesados en participar en la evaluación y selección de postulaciones para la elección de personas juzgadoras del Poder Judicial del Estado y deberá́ señalar los cargos a elegir, requisitos, documentos para acreditarlos, el ámbito territorial que corresponda y fechas de cumplimiento, asegurándose que se cumpla con la paridad de género y que sea ampliamente difundida entre los profesionales del derecho en las cuatro regiones del Estado de San Luis Potosí.
+Una vez que los comités de evaluación haya emitido sus reglas de funcionamiento, emitirán cada uno dentro de los cinco días naturales siguientes, su propia convocatoria dirigida a profesionales del derecho en el Estado de San Luis Potosí, interesados en participar en la evaluación y selección de postulaciones para la elección de personas juzgadoras del Poder Judicial del Estado y deberá señalar los cargos a elegir, requisitos, documentos para acreditarlos, el ámbito territorial que corresponda y fechas de cumplimiento, asegurándose que se cumpla con la paridad de género y que sea ampliamente difundida entre los profesionales del derecho en las cuatro regiones del Estado de San Luis Potosí.
 
 Los comités de evaluación en lo particular, en términos de la convocatoria que cada uno emita, recibirán los expedientes de las personas aspirantes, evaluarán el cumplimiento de los requisitos constitucionales y legales, e identificaran a las personas mejor evaluadas que cuenten con los conocimientos técnicos y jurídicos y experiencia necesarios para el desempeño del cargo y se hayan distinguido por su honestidad, competencia y antecedentes académicos y profesionales en el ejercicio de la actividad jurídica.
 
@@ -6303,17 +6311,23 @@ Los comités de evaluación, en lo particular integrarán, un listado de acuerdo
 
 Cada Comité de Evaluación, remitirá los listados de candidatos y candidatas de personas juzgadoras del Poder Judicial del Estado a la autoridad que represente a cada Poder de la Entidad para su aprobación, debiendo ser remitidas directamente al Consejo, para que lleve a cabo la organización de la elección de las personas juzgadoras del Poder Judicial del Estado.
 
-ARTÍCULO 480. En caso de fallecimiento, incapacidad, inhabilitación o declinación de alguna de las personas postuladas, podrá́ realizar la sustitución de la persona candidata hasta antes del inicio de la impresión de las boletas electorales, sobre el listado de las personas finalistas que no fueron seleccionadas para la candidatura del cargo que se trate.
+###### ARTÍCULO 480.
 
-CAPÍTULO IV De la Organización de la Elección
+En caso de fallecimiento, incapacidad, inhabilitación o declinación de alguna de las personas postuladas, podrá realizar la sustitución de la persona candidata hasta antes del inicio de la impresión de las boletas electorales, sobre el listado de las personas finalistas que no fueron seleccionadas para la candidatura del cargo que se trate.
 
-ARTÍCULO 481. El Consejo es la autoridad responsable de la organización, desarrollo y cómputo de la elección de personas juzgadoras del Poder Judicial del Estado. En el cumplimiento de sus atribuciones, garantizará la observancia de los principios de certeza, legalidad, independencia, imparcialidad, máxima publicidad y objetividad y paridad de género.
+#### CAPÍTULO IV · De la Organización de la Elección
+
+###### ARTÍCULO 481.
+
+El Consejo es la autoridad responsable de la organización, desarrollo y cómputo de la elección de personas juzgadoras del Poder Judicial del Estado. En el cumplimiento de sus atribuciones, garantizará la observancia de los principios de certeza, legalidad, independencia, imparcialidad, máxima publicidad y objetividad y paridad de género.
 
 *REFORMADO P.O. DEL 12 DE AGOSTO DE 2026*
 
-La etapa de preparación de la elección iniciará con la primera sesión que el Consejo General celebre el quince de noviembre del año inmediato anterior a la elección.
+La etapa de preparación de la elección iniciará con la primera sesión que el Consejo General celebre el quince de noviembre del año inmediato anterior a la elección.
 
-ARTÍCULO 482. Corresponde al Consejo:
+###### ARTÍCULO 482.
+
+Corresponde al Consejo:
 
 I. Aprobar el modelo de la boleta, documentación y materiales electorales, en términos de lo previsto en esta ley y en los lineamientos
 
@@ -6327,7 +6341,7 @@ IV. Llevar a cabo la elección a nivel local, por distrito judicial, de conformi
 
 V. Realizar la sumatoria de los cómputos de la elección;
 
-VI. Solicitar al Instituto, la asignación de tiempos de radio y televisión que se requieran, así como aprobar los proyectos de distribución de los mismos;
+VI. Solicitar al Instituto, la asignación de tiempos de radio y televisión que se requieran, así como aprobar los proyectos de distribución de los mismos;
 
 VII. Organizar y desarrollar, en su caso, foros de debate entre las personas candidatas y establecer las bases para que las instituciones del sector público, privado o social puedan brindar dichos espacios de manera gratuita, vigilando su adecuado desarrollo y la participación de las personas candidatas que lo deseen en condiciones de equidad;
 
@@ -6335,91 +6349,107 @@ VIII. Vigilar que ninguna persona candidata reciba financiamiento público o pri
 
 IX. Determinar los topes máximos de gastos personales de campaña aplicables para cada candidatura;
 
-X. Supervisar que ningún partido político o persona servidora pública realice actos de proselitismo o posicionamientos a favor o en contra de candidatura alguna;
+X. Supervisar que ningún partido político o persona servidora pública realice actos de proselitismo o posicionamientos a favor o en contra de candidatura alguna;
 
-XI. Garantizar la equidad en el desarrollo de las campañas entre las personas candidatas;
+XI. Garantizar la equidad en el desarrollo de las campañas entre las personas candidatas;
 
-XII. Emitir los acuerdos necesarios para coadyuvar en la difusión equitativa de las propuestas de personas candidatas y promover la participación ciudadana en el proceso electivo, y
+XII. Emitir los acuerdos necesarios para coadyuvar en la difusión equitativa de las propuestas de personas candidatas y promover la participación ciudadana en el proceso electivo, y
 
-XIII. Dictar los acuerdos necesarios para hacer efectivas las atribuciones establecidas en este párrafo y las demás que establezcan las leyes.
+XIII. Dictar los acuerdos necesarios para hacer efectivas las atribuciones establecidas en este párrafo y las demás que establezcan las leyes.
 
 *ADICIONADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 19 DE DICIEMBRE DE 2024*
 
-CAPÍTULO V
+#### CAPÍTULO V · De la Propaganda
 
-De la Propaganda
+###### ARTÍCULO 483.
 
-ARTÍCULO 483. Durante el tiempo que comprendan las campañas electorales, las personas candidatas a cargos de elección del Poder Judicial del Estado, podrán difundir su trayectoria profesional, méritos y visiones acerca de la función jurisdiccional y la impartición de justicia, así como propuestas de mejora o cualquier otra manifestación amparada bajo el derecho al ejercicio de la libertad de expresión, siempre que no excedan o contravengan los parámetros constitucionales y legales aplicables.
+Durante el tiempo que comprendan las campañas electorales, las personas candidatas a cargos de elección del Poder Judicial del Estado, podrán difundir su trayectoria profesional, méritos y visiones acerca de la función jurisdiccional y la impartición de justicia, así como propuestas de mejora o cualquier otra manifestación amparada bajo el derecho al ejercicio de la libertad de expresión, siempre que no excedan o contravengan los parámetros constitucionales y legales aplicables.
 
-Se entiende por propaganda al conjunto de escritos, publicaciones, imágenes, grabaciones, proyecciones y expresiones que difundan las personas candidatas durante el periodo de campaña con el objeto de dar a conocer a la ciudadanía su trayectoria profesional, méritos y visiones acerca de la función jurisdiccional y la impartición de justicia, así como propuestas de mejora o cualquier otra manifestación amparada por la libertad de expresión.
+Se entiende por propaganda al conjunto de escritos, publicaciones, imágenes, grabaciones, proyecciones y expresiones que difundan las personas candidatas durante el periodo de campaña con el objeto de dar a conocer a la ciudadanía su trayectoria profesional, méritos y visiones acerca de la función jurisdiccional y la impartición de justicia, así como propuestas de mejora o cualquier otra manifestación amparada por la libertad de expresión.
 
-ARTÍCULO 484. Los partidos políticos y las personas servidoras públicas no podrán realizar ningún acto de proselitismo o manifestarse públicamente a favor o en contra de candidatura alguna. Queda prohibido el uso de recursos públicos para fines de promoción y propaganda relacionados con los procesos de elección de personas integrantes del Poder Judicial, de conformidad con lo dispuesto por el artículo 134 de la Constitución Federal.
+###### ARTÍCULO 484.
 
-Las personas juzgadoras en funciones que sean candidatas a un cargo de elección deberán actuar con imparcialidad, objetividad y profesionalismo en los asuntos que conozcan, por lo que deberán abstenerse de utilizar los recursos materiales, humanos y financieros a su cargo con fines electorales.
+Los partidos políticos y las personas servidoras públicas no podrán realizar ningún acto de proselitismo o manifestarse públicamente a favor o en contra de candidatura alguna. Queda prohibido el uso de recursos públicos para fines de promoción y propaganda relacionados con los procesos de elección de personas integrantes del Poder Judicial, de conformidad con lo dispuesto por el artículo 134 de la Constitución Federal.
 
-Cualquier servidor público que se encuentre en funciones y que se postule a un cargo de persona juzgadora del Poder Judicial del Estado, no será necesario que solicite licencia a su encargo, pero deberá abstenerse de utilizar recursos públicos con fines electorales.
+Las personas juzgadoras en funciones que sean candidatas a un cargo de elección deberán actuar con imparcialidad, objetividad y profesionalismo en los asuntos que conozcan, por lo que deberán abstenerse de utilizar los recursos materiales, humanos y financieros a su cargo con fines electorales.
 
-ARTÍCULO 485. Queda estrictamente prohibida la entrega de cualquier tipo de material en el que se oferte o entregue algún beneficio directo, indirecto, mediato o inmediato, en especie o efectivo, a través de cualquier sistema que implique la entrega de un bien o servicio, ya sea por sí o interpósita persona. Dichas conductas serán sancionadas de conformidad con esta Ley y se presumirá como indicio de presión al electorado para obtener su voto.
+Cualquier servidor público que se encuentre en funciones y que se postule a un cargo de persona juzgadora del Poder Judicial del Estado, no será necesario que solicite licencia a su encargo, pero deberá abstenerse de utilizar recursos públicos con fines electorales.
 
-ARTÍCULO 486. La difusión de propaganda electoral solo será impresa en papel, la cual deberá ser reciclable, fabricada con materiales biodegradables que no contengan sustancias tóxicas o nocivas para la salud o el medio ambiente, atendiendo el periodo legal de las campañas y deberá suspenderse o retirarse tres días antes de la jornada electoral.
+###### ARTÍCULO 485.
 
-ARTÍCULO 487. Queda prohibida la contratación por sí o por interpósita persona de tiempos de radio y televisión para fines de promoción de las personas candidatas, así como de espacios publicitarios y de promoción personal en medios de comunicación impresos o digitales.
+Queda estrictamente prohibida la entrega de cualquier tipo de material en el que se oferte o entregue algún beneficio directo, indirecto, mediato o inmediato, en especie o efectivo, a través de cualquier sistema que implique la entrega de un bien o servicio, ya sea por sí o interpósita persona. Dichas conductas serán sancionadas de conformidad con esta Ley y se presumirá como indicio de presión al electorado para obtener su voto.
 
-Las personas candidatas podrán hacer uso de redes sociales o medios digitales para promocionar sus candidaturas, siempre y cuando no impliquen erogaciones para potenciar o amplificar sus contenidos.
+###### ARTÍCULO 486.
 
-CAPÍTULO VI
+La difusión de propaganda electoral solo será impresa en papel, la cual deberá ser reciclable, fabricada con materiales biodegradables que no contengan sustancias tóxicas o nocivas para la salud o el medio ambiente, atendiendo el periodo legal de las campañas y deberá suspenderse o retirarse tres días antes de la jornada electoral.
 
-Encuestas y Sondeos de Opinión
+###### ARTÍCULO 487.
 
-ARTÍCULO 488. El Consejo verificará el cumplimiento de las reglas, lineamientos y criterios que las personas físicas o morales deberán adoptar para realizar encuestas o sondeos de opinión que en el marco del proceso de elección de personas juzgadoras emita el Instituto.
+Queda prohibida la contratación por sí o por interpósita persona de tiempos de radio y televisión para fines de promoción de las personas candidatas, así como de espacios publicitarios y de promoción personal en medios de comunicación impresos o digitales.
 
-Durante los tres días previos a la elección y hasta la hora de cierre de las casillas, queda estrictamente prohibido publicar, difundir o dar a conocer por cualquier medio de comunicación, los resultados de las encuestas o sondeos de opinión, que tengan como fin dar a conocer las preferencias electorales.
+Las personas candidatas podrán hacer uso de redes sociales o medios digitales para promocionar sus candidaturas, siempre y cuando no impliquen erogaciones para potenciar o amplificar sus contenidos.
 
-Las personas físicas o morales que difundan encuestas o sondeos de opinión deberán presentar al Consejo, un informe sobre los recursos aplicados en su realización en los términos que disponga la autoridad electoral.
+#### CAPÍTULO VI · Encuestas y Sondeos de Opinión
 
-Queda prohibida la contratación, por parte de personas candidatas y de los partidos políticos, por sí o por interpósita persona, de personas físicas o morales que realicen y difundan encuestas o sondeos de opinión.
+###### ARTÍCULO 488.
 
-La metodología, costos, personas responsables y resultados de las encuestas o sondeos serán difundidas por el Consejo en su página de Internet.
+El Consejo verificará el cumplimiento de las reglas, lineamientos y criterios que las personas físicas o morales deberán adoptar para realizar encuestas o sondeos de opinión que en el marco del proceso de elección de personas juzgadoras emita el Instituto.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
+Durante los tres días previos a la elección y hasta la hora de cierre de las casillas, queda estrictamente prohibido publicar, difundir o dar a conocer por cualquier medio de comunicación, los resultados de las encuestas o sondeos de opinión, que tengan como fin dar a conocer las preferencias electorales.
 
-CAPÍTULO VII De la Elección por Distritos Judiciales
+Las personas físicas o morales que difundan encuestas o sondeos de opinión deberán presentar al Consejo, un informe sobre los recursos aplicados en su realización en los términos que disponga la autoridad electoral.
 
-ARTÍCULO 489. De conformidad con los listados e información de los candidatos y candidatas a personas juzgadoras del Poder Judicial del Estado que remitan los comités de evaluación, el Consejo, elaborará un plan de coordinación en materia de organización electoral, en el cual indicará los Comités Municipales Electorales que coadyuvarán en la organización de la elección, así como en la respectiva etapa de cómputos de las elecciones.
+Queda prohibida la contratación, por parte de personas candidatas y de los partidos políticos, por sí o por interpósita persona, de personas físicas o morales que realicen y difundan encuestas o sondeos de opinión.
 
-El Consejo aprobará el plan de coordinación y llevará a cabo la instalación de los Comités Municipales Electorales estrictamente indispensables para la realización de la elección que corresponda, teniendo las mismas atribuciones a que se refiere esta Ley.
-
-En el caso de los procesos de elección de personas juzgadoras del Poder Judicial Federal, el Consejo podrá coadyuvar en las tareas que determine el Instituto.
+La metodología, costos, personas responsables y resultados de las encuestas o sondeos serán difundidas por el Consejo en su página de Internet.
 
 *ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
 
-CAPÍTULO VIII De las Mesas Directivas de Casilla
+#### CAPÍTULO VII · De la Elección por Distritos Judiciales
 
-ARTÍCULO 490. La integración, ubicación y designación de las personas integrantes de las mesas directivas de casillas para la recepción de la votación, así como la capacitación de las personas funcionarias de casilla, se realizará en los términos dispuestos por la LGIPE y por los acuerdos que emitan el Instituto y el Consejo.
+###### ARTÍCULO 489.
+
+De conformidad con los listados e información de los candidatos y candidatas a personas juzgadoras del Poder Judicial del Estado que remitan los comités de evaluación, el Consejo, elaborará un plan de coordinación en materia de organización electoral, en el cual indicará los Comités Municipales Electorales que coadyuvarán en la organización de la elección, así como en la respectiva etapa de cómputos de las elecciones.
+
+El Consejo aprobará el plan de coordinación y llevará a cabo la instalación de los Comités Municipales Electorales estrictamente indispensables para la realización de la elección que corresponda, teniendo las mismas atribuciones a que se refiere esta Ley.
+
+En el caso de los procesos de elección de personas juzgadoras del Poder Judicial Federal, el Consejo podrá coadyuvar en las tareas que determine el Instituto.
 
 *ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
 
-CAPÍTULO IX De las Boletas y Materiales Electorales
+#### CAPÍTULO VIII · De las Mesas Directivas de Casilla
 
-ARTÍCULO 491. El Consejo aprobará el modelo de boletas electorales, la documentación y los materiales que serán utilizados en el proceso de elección de las personas integrantes del Poder Judicial del Estado, conforme a lo dispuesto por la LGIPE, esta ley y los acuerdos generales del Instituto.
+###### ARTÍCULO 490.
 
-El Consejo será responsable de la producción y distribución de la documentación y materiales electorales que se emplearán en el proceso de elección, en términos de los lineamientos que al efecto emita el Instituto.
+La integración, ubicación y designación de las personas integrantes de las mesas directivas de casillas para la recepción de la votación, así como la capacitación de las personas funcionarias de casilla, se realizará en los términos dispuestos por la LGIPE y por los acuerdos que emitan el Instituto y el Consejo.
 
-No habrá modificación a las boletas en caso de sustitución de una o más candidaturas si éstas ya estuvieran impresas.
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
 
-ARTÍCULO 492. Las boletas para las elecciones de personas juzgadoras contendrán como mínimo:
+#### CAPÍTULO IX · De las Boletas y Materiales Electorales
 
-I. El municipio y sección electoral que corresponda;
+###### ARTÍCULO 491.
 
-II. La fecha de la elección;
+El Consejo aprobará el modelo de boletas electorales, la documentación y los materiales que serán utilizados en el proceso de elección de las personas integrantes del Poder Judicial del Estado, conforme a lo dispuesto por la LGIPE, esta ley y los acuerdos generales del Instituto.
+
+El Consejo será responsable de la producción y distribución de la documentación y materiales electorales que se emplearán en el proceso de elección, en términos de los lineamientos que al efecto emita el Instituto.
+
+No habrá modificación a las boletas en caso de sustitución de una o más candidaturas si éstas ya estuvieran impresas.
+
+###### ARTÍCULO 492.
+
+Las boletas para las elecciones de personas juzgadoras contendrán como mínimo:
+
+I. El municipio y sección electoral que corresponda;
+
+II. La fecha de la elección;
 
 III. Cargo para el que se postula la persona candidata;
 
-IV. El nombre completo y apellidos de las personas candidatas, numerados y distribuidos por orden alfabético y progresivo, distinguiendo la autoridad postulante y las candidaturas de las personas juzgadoras que estén en funciones en los cargos a renovar. Las boletas podrán incluir, además, el sobrenombre con el que se conoce públicamente a las personas candidatas en su caso;
+IV. El nombre completo y apellidos de las personas candidatas, numerados y distribuidos por orden alfabético y progresivo, distinguiendo la autoridad postulante y las candidaturas de las personas juzgadoras que estén en funciones en los cargos a renovar. Las boletas podrán incluir, además, el sobrenombre con el que se conoce públicamente a las personas candidatas en su caso;
 
 V. Los nombres y firmas impresas de la presidenta o presidente, y de la secretaria o secretario ejecutivo del Consejo;
 
-VI. Las boletas electorales deberán elaborarse utilizando los mecanismos de seguridad aprobados por el Instituto;
+VI. Las boletas electorales deberán elaborarse utilizando los mecanismos de seguridad aprobados por el Instituto;
 
 VII. El distrito judicial, y
 
@@ -6427,81 +6457,105 @@ VIII. Especialidad por materia a la que se postula cada persona candidata.
 
 *ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
 
-CAPÍTULO X De la Observación Electoral
+#### CAPÍTULO X · De la Observación Electoral
 
-ARTÍCULO 493. La ciudadanía podrá ejercitar sus derechos como persona observadora electoral en términos de lo dispuesto por el artículo 217 de la LGIPE, conforme a los acuerdos que al efecto emita el Instituto.
+###### ARTÍCULO 493.
 
-Las personas observadoras acreditadas deberán conducirse conforme a los principios de imparcialidad, objetividad, certeza y legalidad. Podrán participar como personas observadoras las personas físicas o agrupaciones acreditadas ante el Instituto, con excepción de aquellas personas que sean representantes o militantes de partidos políticos.
+La ciudadanía podrá ejercitar sus derechos como persona observadora electoral en términos de lo dispuesto por el artículo 217 de la LGIPE, conforme a los acuerdos que al efecto emita el Instituto.
 
-Las organizaciones a las que pertenezcan las personas observadoras acreditadas serán responsables de supervisar las actividades que realicen, así como del cumplimiento de los requisitos y obligaciones que establece esta Ley. Las organizaciones que tengan conocimiento de alguna falta, omisión o irregularidad de una de sus personas observadoras en el desarrollo de sus funciones deberán solicitar al Consejo el retiro de su acreditación. La falta de supervisión imputable a la organización respectiva será causa para que se niegue o retire la acreditación a la organización participante.
+Las personas observadoras acreditadas deberán conducirse conforme a los principios de imparcialidad, objetividad, certeza y legalidad. Podrán participar como personas observadoras las personas físicas o agrupaciones acreditadas ante el Instituto, con excepción de aquellas personas que sean representantes o militantes de partidos políticos.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
-
-CAPÍTULO XI Del acceso a los Tiempos en Radio y Televisión
-
-ARTÍCULO 494. El Consejo aprobará los proyectos de distribución de los tiempos de radio y televisión, así como su distribución durante el lapso legal de campaña.
-
-Los monitoreos y mecanismos para verificar el cumplimiento de los tiempos de radio y televisión estarán a cargo del Consejo.
-
-ARTÍCULO 495. El Consejo pondrá a disposición de las personas candidatas espacios digitales para difundir mensajes en redes sociales o Internet.
+Las organizaciones a las que pertenezcan las personas observadoras acreditadas serán responsables de supervisar las actividades que realicen, así como del cumplimiento de los requisitos y obligaciones que establece esta Ley. Las organizaciones que tengan conocimiento de alguna falta, omisión o irregularidad de una de sus personas observadoras en el desarrollo de sus funciones deberán solicitar al Consejo el retiro de su acreditación. La falta de supervisión imputable a la organización respectiva será causa para que se niegue o retire la acreditación a la organización participante.
 
 *ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
 
-CAPÍTULO XII De las Campañas Electorales
+#### CAPÍTULO XI · Del acceso a los Tiempos en Radio y Televisión
 
-ARTÍCULO 496. La campaña electoral, para los efectos de este Título, es el conjunto de actividades llevadas a cabo por las personas candidatas a juzgadoras para la obtención del voto por parte de la ciudadanía.
+###### ARTÍCULO 494.
 
-Se entiende por actos de campaña las actividades que realicen las personas candidatas dirigidas al electorado para promover sus candidaturas, sujetas a las reglas de propaganda y a los límites dispuestos por la Constitución Federal, y la LGIPE.
+El Consejo aprobará los proyectos de distribución de los tiempos de radio y televisión, así como su distribución durante el lapso legal de campaña.
 
-ARTÍCULO 497. Las personas candidatas podrán participar durante el periodo de campañas en entrevistas de carácter noticioso y foros de debate organizados y brindados gratuitamente por el sector público, privado o social en condiciones de equidad, observando al efecto las directrices y acuerdos que al efecto emitan el Instituto y el Consejo, en observancia a lo dispuesto en esta Ley.
+Los monitoreos y mecanismos para verificar el cumplimiento de los tiempos de radio y televisión estarán a cargo del Consejo.
 
-ARTÍCULO 498. Las campañas electorales para la promoción de las candidaturas de personas juzgadoras del Poder Judicial del Estado, no podrán durar más de treinta días naturales, debiendo concluir el miércoles previo al día de la elección.
+###### ARTÍCULO 495.
 
-ARTÍCULO 499. Las personas candidatas podrán erogar recursos con la finalidad de cubrir gastos personales, viáticos y traslados dentro del ámbito territorial que corresponda a su candidatura dentro del periodo de campaña.
-
-Los topes de gastos personales, por cada persona candidata, serán determinados por el Consejo en función del tipo de elección que se trate.
-
-La fiscalización de dichos gastos será realizada conforme a lo dispuesto por la LGIPE.
-
-Queda prohibido que las personas candidatas, por sí o interpósita persona, hagan erogaciones de recursos públicos o privados para promocionar sus candidaturas.
+El Consejo pondrá a disposición de las personas candidatas espacios digitales para difundir mensajes en redes sociales o Internet.
 
 *ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
 
-CAPÍTULO XIII De las Actividades en Materia Registral y del Listado Nominal
+#### CAPÍTULO XII · De las Campañas Electorales
 
-ARTÍCULO 500. Durante la jornada electoral se utilizará la lista nominal de electores con fotografía, de forma física o digital, conforme lo determine el Instituto.
+###### ARTÍCULO 496.
 
-El corte definitivo del estadístico de la lista nominal de electores con fotografía aprobado por el Instituto, será el insumo para el procedimiento de integración y determinación del número de mesas directivas de casilla a emplearse en la elección. La aprobación de la lista nominal de electores con fotografía y su verificación se realizará bajo los procedimientos y disposiciones contenidas en la LGIPE y en los acuerdos que se emitan sobre el particular.
+La campaña electoral, para los efectos de este Título, es el conjunto de actividades llevadas a cabo por las personas candidatas a juzgadoras para la obtención del voto por parte de la ciudadanía.
+
+Se entiende por actos de campaña las actividades que realicen las personas candidatas dirigidas al electorado para promover sus candidaturas, sujetas a las reglas de propaganda y a los límites dispuestos por la Constitución Federal, y la LGIPE.
+
+###### ARTÍCULO 497.
+
+Las personas candidatas podrán participar durante el periodo de campañas en entrevistas de carácter noticioso y foros de debate organizados y brindados gratuitamente por el sector público, privado o social en condiciones de equidad, observando al efecto las directrices y acuerdos que al efecto emitan el Instituto y el Consejo, en observancia a lo dispuesto en esta Ley.
+
+###### ARTÍCULO 498.
+
+Las campañas electorales para la promoción de las candidaturas de personas juzgadoras del Poder Judicial del Estado, no podrán durar más de treinta días naturales, debiendo concluir el miércoles previo al día de la elección.
+
+###### ARTÍCULO 499.
+
+Las personas candidatas podrán erogar recursos con la finalidad de cubrir gastos personales, viáticos y traslados dentro del ámbito territorial que corresponda a su candidatura dentro del periodo de campaña.
+
+Los topes de gastos personales, por cada persona candidata, serán determinados por el Consejo en función del tipo de elección que se trate.
+
+La fiscalización de dichos gastos será realizada conforme a lo dispuesto por la LGIPE.
+
+Queda prohibido que las personas candidatas, por sí o interpósita persona, hagan erogaciones de recursos públicos o privados para promocionar sus candidaturas.
 
 *ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
 
-CAPÍTULO XIV De la Promoción de la Participación Ciudadana
+#### CAPÍTULO XIII · De las Actividades en Materia Registral y del Listado Nominal
 
-ARTÍCULO 501. El Consejo promoverá la participación ciudadana en el proceso de elección, privilegiando el uso de las tecnologías de la información, y observando al efecto los principios de austeridad, eficacia y eficiencia del gasto público y de conformidad con la metodología aprobada por el Instituto.
+###### ARTÍCULO 500.
 
-El Consejo a través de un micrositio en su página oficial informará a la ciudadanía sobre el proceso electoral y las candidaturas registradas, difundiendo la identidad, perfil e información curricular de las personas candidatas, así como información relativa al proceso electoral.
+Durante la jornada electoral se utilizará la lista nominal de electores con fotografía, de forma física o digital, conforme lo determine el Instituto.
 
-La información deberá estar disponible de manera clara, completa y accesible a más tardar en la fecha de inicio del periodo de campañas y hasta el día de la jornada electoral.
+El corte definitivo del estadístico de la lista nominal de electores con fotografía aprobado por el Instituto, será el insumo para el procedimiento de integración y determinación del número de mesas directivas de casilla a emplearse en la elección. La aprobación de la lista nominal de electores con fotografía y su verificación se realizará bajo los procedimientos y disposiciones contenidas en la LGIPE y en los acuerdos que se emitan sobre el particular.
 
-Para la difusión de actividades y promoción de la participación ciudadana en el proceso de elección de personas juzgadoras del Poder Judicial del Estado, se privilegiará el uso de medios electrónicos, entre ellos, la página de Internet del Consejo, medios electrónicos o digitales institucionales, y periódicos de mayor circulación, y cobertura en el Estado.
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
+
+#### CAPÍTULO XIV · De la Promoción de la Participación Ciudadana
+
+###### ARTÍCULO 501.
+
+El Consejo promoverá la participación ciudadana en el proceso de elección, privilegiando el uso de las tecnologías de la información, y observando al efecto los principios de austeridad, eficacia y eficiencia del gasto público y de conformidad con la metodología aprobada por el Instituto.
+
+El Consejo a través de un micrositio en su página oficial informará a la ciudadanía sobre el proceso electoral y las candidaturas registradas, difundiendo la identidad, perfil e información curricular de las personas candidatas, así como información relativa al proceso electoral.
+
+La información deberá estar disponible de manera clara, completa y accesible a más tardar en la fecha de inicio del periodo de campañas y hasta el día de la jornada electoral.
+
+Para la difusión de actividades y promoción de la participación ciudadana en el proceso de elección de personas juzgadoras del Poder Judicial del Estado, se privilegiará el uso de medios electrónicos, entre ellos, la página de Internet del Consejo, medios electrónicos o digitales institucionales, y periódicos de mayor circulación, y cobertura en el Estado.
 
 *ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
 
 De la Jornada Electoral
 
-ARTÍCULO 502. La jornada electoral se desarrollará en los términos establecidos en esta Ley. La documentación que llenarán las personas funcionarias de las mesas directivas de casilla, se realizará de conformidad con la estrategia de integración y lineamientos que al efecto se emitan por la autoridad electoral.
+###### ARTÍCULO 502.
 
-ARTÍCULO 503. Para determinar la validez o nulidad de los votos, se observarán las reglas siguientes:
+La jornada electoral se desarrollará en los términos establecidos en esta Ley. La documentación que llenarán las personas funcionarias de las mesas directivas de casilla, se realizará de conformidad con la estrategia de integración y lineamientos que al efecto se emitan por la autoridad electoral.
 
-I. Se contará un voto válido por la marca o asiento que realice la persona votante en un recuadro de una misma boleta en favor de una candidatura claramente identificable, con independencia de que puedan emitirse dos o más votos por diversas candidaturas contenidas en una misma boleta;
+###### ARTÍCULO 503.
 
-II. El Consejo determinará la cantidad de votos válidos que pueda emitir cada persona votante en una misma boleta, en función del tipo de elección y el número de candidaturas a elegir, y
+Para determinar la validez o nulidad de los votos, se observarán las reglas siguientes:
 
-III. Se contará como nulo cualquier voto depositado en la urna sin haber marcado o asentado alguna opción, o se realice de tal forma que no permita identificar el sentido de un voto.
+I. Se contará un voto válido por la marca o asiento que realice la persona votante en un recuadro de una misma boleta en favor de una candidatura claramente identificable, con independencia de que puedan emitirse dos o más votos por diversas candidaturas contenidas en una misma boleta;
+
+II. El Consejo determinará la cantidad de votos válidos que pueda emitir cada persona votante en una misma boleta, en función del tipo de elección y el número de candidaturas a elegir, y
+
+III. Se contará como nulo cualquier voto depositado en la urna sin haber marcado o asentado alguna opción, o se realice de tal forma que no permita identificar el sentido de un voto.
 
 *REFORMADO P.O. DEL 22 DE DICIEMBRE DE 2024*
 
-ARTÍCULO 504. El escrutinio y cómputo de las votaciones en casilla para los cargos de elección del Poder Judicial del Estado, se realizará de forma simultánea a los cómputos a que se refiere el artículo 336 de esta Ley, en el orden siguiente:
+###### ARTÍCULO 504.
+
+El escrutinio y cómputo de las votaciones en casilla para los cargos de elección del Poder Judicial del Estado, se realizará de forma simultánea a los cómputos a que se refiere el artículo 336 de esta Ley, en el orden siguiente:
 
 I. Las personas Magistradas del Supremo Tribunal de Justicia del Estado;
 
@@ -6511,33 +6565,41 @@ III. Las personas juzgadoras de Primera Instancia.
 
 *ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
 
-CAPÍTULO XVI De los Cómputos y Sumatoria
+#### CAPÍTULO XVI · De los Cómputos y Sumatoria
 
-ARTÍCULO 505. Los comités municipales electorales realizarán el cómputo de la elección de personas juzgadoras del Poder Judicial del Estado, a partir de la llegada del primer paquete y concluirá hasta que se reciba y compute el último paquete.
+###### ARTÍCULO 505.
 
-El Consejo emitirá los lineamientos que regulen esta etapa.
+Los comités municipales electorales realizarán el cómputo de la elección de personas juzgadoras del Poder Judicial del Estado, a partir de la llegada del primer paquete y concluirá hasta que se reciba y compute el último paquete.
 
-ARTÍCULO 506. El comité municipal levantará un acta en la que consignará el cómputo de cada elección, mismo que deberá ser remitido al Consejo para que proceda a realizar la sumatoria final por tipo de elección.
+El Consejo emitirá los lineamientos que regulen esta etapa.
 
-*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
+###### ARTÍCULO 506.
 
-CAPÍTULO XVII De la Asignación de Cargos
-
-ARTÍCULO 507. Una vez que el Consejo realice la sumatoria final, procederá a asignar los cargos por materia de especialización entre las candidaturas que hayan obtenido el mayor número de votos y observando la alternancia de mujeres y hombres.
-
-Deberá darse máxima publicidad a los resultados de la elección y ser publicados en el Periódico Oficial. El resguardo de los paquetes electorales se realizará conforme a lo dispuesto en esta Ley.
+El comité municipal levantará un acta en la que consignará el cómputo de cada elección, mismo que deberá ser remitido al Consejo para que proceda a realizar la sumatoria final por tipo de elección.
 
 *ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
 
-CAPÍTULO XVIII
+#### CAPÍTULO XVII · De la Asignación de Cargos
 
-Entrega de Constancias de Mayoría y Declaración de Validez de la Elección.
+###### ARTÍCULO 507.
 
-ARTÍCULO 508. El Consejo hará entrega de las constancias de mayoría a las candidaturas que resulten ganadoras y emitirá la declaración de validez respectiva.
+Una vez que el Consejo realice la sumatoria final, procederá a asignar los cargos por materia de especialización entre las candidaturas que hayan obtenido el mayor número de votos y observando la alternancia de mujeres y hombres.
 
-Una vez que ya no exista medio de impugnación por resolver, el Consejo, emitirá la declaratoria de validez de la elección de personas juzgadoras del Poder Judicial del Estado, y comunicará los resultados al Supremo Tribunal de Justicia del Estado y al Congreso del Estado.
+Deberá darse máxima publicidad a los resultados de la elección y ser publicados en el Periódico Oficial. El resguardo de los paquetes electorales se realizará conforme a lo dispuesto en esta Ley.
 
-ARTÍCULO 509. Las personas juzgadoras del Poder Judicial del Estado electas, deberán tomar protesta ante el Congreso del Estado el quince de septiembre del año de la elección que corresponda.
+*ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 19 DE DICIEMBRE DE 2024*
+
+#### CAPÍTULO XVIII · Entrega de Constancias de Mayoría y Declaración de Validez de la Elección.
+
+###### ARTÍCULO 508.
+
+El Consejo hará entrega de las constancias de mayoría a las candidaturas que resulten ganadoras y emitirá la declaración de validez respectiva.
+
+Una vez que ya no exista medio de impugnación por resolver, el Consejo, emitirá la declaratoria de validez de la elección de personas juzgadoras del Poder Judicial del Estado, y comunicará los resultados al Supremo Tribunal de Justicia del Estado y al Congreso del Estado.
+
+###### ARTÍCULO 509.
+
+Las personas juzgadoras del Poder Judicial del Estado electas, deberán tomar protesta ante el Congreso del Estado el quince de septiembre del año de la elección que corresponda.
 
 ## TRANSITORIOS
 
@@ -6605,17 +6667,17 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 P.O DEL 19 DICIEMBRE DE 2024
 
-PRIMERO. El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
+PRIMERO. El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
 
-SEGUNDO. Por única ocasión, el período de función del cargo de magistrados y magistradas del Supremo Tribunal de Justicia del Estado, que resulten electos en el proceso electoral local extraordinario 2025, será de once años, para efecto de que el proceso electoral se homologue al proceso electoral ordinario.
+SEGUNDO. Por única ocasión, el período de función del cargo de magistrados y magistradas del Supremo Tribunal de Justicia del Estado, que resulten electos en el proceso electoral local extraordinario 2025, será de once años, para efecto de que el proceso electoral se homologue al proceso electoral ordinario.
 
-TERCERO. Por única ocasión, el período de función del cargo de Magistrado o Magistrada del Tribunal Unitario de Disciplina Judicial que resulte electo o electa en el proceso electoral local extraordinario 2025, será de cinco años, para efecto de que el proceso electivo se homologue al proceso electoral ordinario.
+TERCERO. Por única ocasión, el período de función del cargo de Magistrado o Magistrada del Tribunal Unitario de Disciplina Judicial que resulte electo o electa en el proceso electoral local extraordinario 2025, será de cinco años, para efecto de que el proceso electivo se homologue al proceso electoral ordinario.
 
-CUARTO. Por única ocasión, el período de función del cargo de Juez o Jueza de Primera Instancia del Poder Judicial del Estado que resulten electas en el proceso electoral local extraordinario 2025, será de ocho años, para efecto de que el proceso electivo se homologue al proceso electoral ordinario.
+CUARTO. Por única ocasión, el período de función del cargo de Juez o Jueza de Primera Instancia del Poder Judicial del Estado que resulten electas en el proceso electoral local extraordinario 2025, será de ocho años, para efecto de que el proceso electivo se homologue al proceso electoral ordinario.
 
-QUINTO. Se faculta al Consejo Estatal Electoral y de Participación Ciudadana del Estado de San Luis Potosí para emitir los acuerdos, lineamientos y disposiciones de carácter general que sean necesarios para regular las situaciones no previstas en el presente Decreto a efecto de implementar el proceso electoral local extraordinario 2025.
+QUINTO. Se faculta al Consejo Estatal Electoral y de Participación Ciudadana del Estado de San Luis Potosí para emitir los acuerdos, lineamientos y disposiciones de carácter general que sean necesarios para regular las situaciones no previstas en el presente Decreto a efecto de implementar el proceso electoral local extraordinario 2025.
 
-Dichos acuerdos deberán garantizar el cumplimiento de los principios de certeza, legalidad, independencia, imparcialidad, máxima publicidad, objetividad y equidad que rigen los procesos electorales, y estarán vigentes durante el proceso electoral local extraordinario 2025.
+Dichos acuerdos deberán garantizar el cumplimiento de los principios de certeza, legalidad, independencia, imparcialidad, máxima publicidad, objetividad y equidad que rigen los procesos electorales, y estarán vigentes durante el proceso electoral local extraordinario 2025.
 
 SEXTO. Se derogan todas aquellas disposiciones que se opongan al presente Decreto.
 
@@ -6645,7 +6707,7 @@ CUARTO. Para efectos exclusivos del proceso electoral local ordinario 2027 y de 
 
 QUINTO. Toda vez que, tratándose de reformas o adiciones ordenadas por la Constitución Política de los Estados Unidos Mexicanos, que deban constar en la Constitución local, únicamente se requerirá la aprobación de cuando menos las dos terceras partes del número total de las y los diputados, para que éstas formen parte de la misma, este Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado "Plan de San Luis"; de conformidad con el último párrafo del artículo 138 de la Constitución Política del Estado Libre y Soberano de San Luis Potosí P.O. DEL 12 DE AGOSTO DE 2026
 
-PRIMERO. El presente Decreto entrará en vigor al día de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
+PRIMERO. El presente Decreto entrará en vigor al día de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
 
 SEGUNDO. El Consejo Estatal Electoral y de Participación Ciudadana deberá adecuar su normatividad conforme a los parámetros del presente Decreto, respecto al plazo de precampaña para el cargo de gubernatura, diputaciones y ayuntamientos, dentro de los noventa días naturales siguientes a la entrada en vigor del presente Decreto.
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2018-09-11'
 ---
 
 # Ley para el fomento de la Lectura y el Libro para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave
@@ -228,7 +229,7 @@ Dada en el salón de sesiones de la LC Legislatura del Honorable Congreso del Es
 
 Por lo tanto en atención a los dispuesto por el artículo 49 fracción II de la Constitución Política del Estado y en cumplimiento del oficio SG/000498 de los diputados presidente y secretario de la Sexagésima Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los veintidós días del mes de mayo del año dos mil siete.
 
-A t e n t a m e n t e Sufragio efectivo, No reelección
+Atentamente Sufragio efectivo, No reelección
 
 Licenciado Fidel Herrera Beltrán, Gobernador del Estado.- Rúbrica.
 

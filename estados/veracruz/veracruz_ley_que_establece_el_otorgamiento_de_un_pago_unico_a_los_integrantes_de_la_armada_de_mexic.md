@@ -8,7 +8,7 @@ articles: 12
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/LEOPUIAM141118.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2018-11-14'
 ---
@@ -105,7 +105,7 @@ Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la
 
 Residencia del Poder Ejecutivo Estatal, a los treintaiún días del mes de octubre del año dos mil dieciocho.
 
-A t e n t a m e n t e
+Atentamente
 
 Miguel Ángel Yunes Linares Gobernador del Estado Rúbrica.
 

@@ -3,6 +3,7 @@ title: Ley Estatal de Justicia Cívica
 slug: chihuahua_ley_estatal_de_justicia_civica
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2025-10-29'
 articles: 108
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1445.docx
 publisher: H. Congreso del Estado de Chihuahua

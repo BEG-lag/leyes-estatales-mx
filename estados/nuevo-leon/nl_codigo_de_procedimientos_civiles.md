@@ -13,6 +13,9 @@ captured: '2026-10-13'
 audit: coincide
 audit_date: '2026-12-19'
 superseded_by: CNPCF
+numbering_gaps:
+  missing: 2
+  duplicated: 89
 ---
 
 # Código de Procedimientos Civiles del Estado de Nuevo León

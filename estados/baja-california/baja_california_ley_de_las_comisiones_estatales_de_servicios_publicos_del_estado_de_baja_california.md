@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-04-24'
 ---
 
 # Ley de las Comisiones Estatales de Servicios Públicos del Estado de Baja California
@@ -476,7 +477,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 257, POR EL QUE SE APRUEBA LA REFORMA AL ARTÍCULO 2; PUBLICADO EN EL PERIÓDICO OFICIAL No. 23, SECCIÓN II, DE FECHA 24 DE ABRIL DE 2026, TOMO CXXXIII; EXPEDIDO POR LA H. XXV LEGISLATURA, SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- Las presentes reformas entrarán en vigor el día siguiente de su publicación en el Periódico Oficial del Estado.
 

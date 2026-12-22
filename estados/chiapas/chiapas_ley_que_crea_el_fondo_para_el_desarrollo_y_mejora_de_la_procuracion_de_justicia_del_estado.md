@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2012-10-03'
 ---
 
 # Ley que Crea el Fondo para el Desarrollo y Mejora de la Procuración de Justicia del Estado
@@ -456,7 +457,7 @@ De conformidad con la fracción I, del artículo 42 de la Constitución Politica
 
 Juan Sabines Guerrero, Gobernador del Estado.- Noe Castañón León, Secretario de Gobierno.- rubricas.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo Primero.- El presente Decreto entrará en vigor al siguiente día de su publicación en el Periódico Oficial del Estado.
 

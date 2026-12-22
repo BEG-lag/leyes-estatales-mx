@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-05-07'
 ---
 
 # Ley de Pesca y Acuacultura Sustentables para el Estado de Baja California
@@ -828,7 +829,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 416, POR EL QUE SE APRUEBA LA REFORMA A LOS ARTÍCULOS 17, 18, 19, 20, 21, 22 Y 23; PUBLICADO EN EL PERIÓDICO OFICIAL No. 23, DE FECHA 07 DE MAYO DE 2024, ÍNDICE, TOMO CXXXI, EXPEDIDO POR LA H. XXIV LEGISLATURA, SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 

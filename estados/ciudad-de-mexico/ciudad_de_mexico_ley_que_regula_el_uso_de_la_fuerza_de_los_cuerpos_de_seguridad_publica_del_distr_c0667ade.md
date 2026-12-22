@@ -9,10 +9,15 @@ source: https://www.congresocdmx.gob.mx/archivo-5652a4a547f3d9ea6ffdc71aa72bf17f
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: publicado
-audit_date: '2026-12-19'
+audit_date: '2026-12-22'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley que Regula el Uso de la Fuerza de los Cuerpos de Seguridad Pública del Distrito Federal- Publicada en la Gocdmx el 22 de Abril de 2008
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 1.
 
@@ -56,9 +61,9 @@ Todo Policía tiene derecho a la protección de su vida e integridad física, al
 
 La Secretaría de Seguridad Pública, la Procuraduría General de Justicia, ambas del Distrito Federal y las Delegaciones Políticas están obligadas a contratar los servicios profesionales de personas morales especializadas para brindar apoyo, asesoría y representación jurídica a los policías que por motivo del cumplimiento de su deber se vean involucrados en averiguaciones previas o procedimientos judiciales.
 
-T Í T U L O S E G U N D O C L A S I F I C A C I Ó N D E A R M A S
+### TÍTULO SEGUNDO · CLASIFICACIÓN DE ARMAS
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 5.
 
@@ -88,9 +93,9 @@ a. Armas de fuego.
 
 Los cuerpos de seguridad pública conforme a las características que se establezcan en el Reglamento deberán contar con una base de datos que contenga el registro detallado de las huellas y las características que impriman a los proyectiles u ojivas, las estrías o rayado helicoidal de las armas de fuego bajo su resguardo; así como de las armas y equipo asignado a cada Policía.
 
-T Í T U L O T E R C E R O U S O D E L A F U E R Z A
+### TÍTULO TERCERO · USO DE LA FUERZA
 
-C A P Í T U L O P R I M E R O D e l o s P r i n c i p i o s G e n e r a l e s
+#### CAPÍTULO PRIMERO · De los Principios Generales
 
 ###### Artículo 8.
 
@@ -160,7 +165,7 @@ El Policía sólo empleará armas de fuego en defensa propia o de otras personas
 
 La persuasión o disuasión verbal realizada por el Policía en cumplimiento de sus funciones, de conformidad con lo establecido en la Ley y demás disposiciones aplicables, no constituyen provocación dolosa.
 
-C A P Í T U L O S E G U N D O D e l a s R e g l a s p a r a l a D e t e n c i ó n
+#### CAPÍTULO SEGUNDO · De las Reglas para la Detención
 
 ###### Artículo 13.
 
@@ -274,9 +279,7 @@ El uso de armas letales será siempre la última y extrema posibilidad, cuando n
 
 Para el uso de las armas letales, la Policía deberá determinar de forma racional que no se estaba en posibilidad de otra opción y que se encontraba en grave peligro la vida o seguridad de terceros o la del Policía.
 
-C A P Í T U L O T E R C E R O
-
-D e l a s r e g l a s p a r a m a n t e n e r l a p a z p ú b l i c a y l a s e g u r i d a d c i u d a d a n a
+#### CAPÍTULO TERCERO · De las reglas para mantener la paz pública y la seguridad ciudadana
 
 ###### Artículo 24.
 
@@ -336,9 +339,9 @@ IV. Las acciones secundarias para el reforzamiento de la seguridad y las garant�
 
 V. Las demás operaciones policiales necesarias para restablecer la paz pública y la seguridad ciudadana en caso de resistencia violenta. En este caso, se deberán evitar las tácticas provocadoras y en todo momento, se deberán adoptar estrategias de protección a las libertades y derechos humanos, mismas que deberán ser humanitarias, eficaces y rápidas.
 
-T Í T U L O C U A R T O L O S I N F O R M E S S O B R E E L U S O D E L A F U E R Z A
+### TÍTULO CUARTO · LOS INFORMES SOBRE EL USO DE LA FUERZA
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 29.
 
@@ -364,9 +367,9 @@ b. Identificar el número de disparos; y
 
 c. Especificar las lesiones, las personas lesionadas y los daños materiales causados.
 
-T Í T U L O Q U I N T O C A P A C I T A C I Ó N Y P R O F E S I O N A L I Z A C I Ó N
+### TÍTULO QUINTO · CAPACITACIÓN Y PROFESIONALIZACIÓN
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 31.
 
@@ -394,9 +397,9 @@ El manual correspondiente determinará el contenido de las prácticas que el Pol
 
 El entrenamiento para el uso de las armas permitidas comprenderá técnicas de solución pacífica de conflictos, tales como la negociación y la mediación, así como de comportamiento de multitudes y otros medios lícitos que limiten al máximo el uso de la fuerza en sus niveles de utilización de armas incapacitantes no letales y utilización de armas de fuego.
 
-T Í T U L O S E X T O C O O R D I N A C I Ó N D E L O S C U E R P O S D E S E G U R I D A D P Ú B L I C A
+### TÍTULO SEXTO · COORDINACIÓN DE LOS CUERPOS DE SEGURIDAD PÚBLICA
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 36.
 
@@ -416,9 +419,9 @@ VI. El servidor público que coordinará la puesta a disposición de los detenid
 
 Podrán determinarse perímetros de acción en los que se generarán responsables por cada uno de ellos.
 
-T Í T U L O S É P T I M O D E L A I N D E M N I Z A C I Ó N P O R E L U S O I L Í C I T O D E L A F U E R Z A
+### TÍTULO SÉPTIMO · DE LA INDEMNIZACIÓN POR EL USO ILÍCITO DE LA FUERZA
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 37.
 

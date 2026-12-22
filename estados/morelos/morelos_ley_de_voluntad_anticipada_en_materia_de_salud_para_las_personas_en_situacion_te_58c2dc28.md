@@ -3,7 +3,7 @@ title: Ley de Voluntad Anticipada en Materia de Salud para las Personas en Situa
 slug: morelos_ley_de_voluntad_anticipada_en_materia_de_salud_para_las_personas_en_situacion_te_58c2dc28
 kind: ley
 jurisdiction: Morelos
-last_reform: '2025-06-02'
+last_reform: '2024-09-27'
 articles: 33
 source: https://marcojuridico.morelos.gob.mx/documentos/2861/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

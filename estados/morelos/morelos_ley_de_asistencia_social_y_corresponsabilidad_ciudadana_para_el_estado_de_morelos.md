@@ -8,7 +8,7 @@ articles: 71
 source: https://marcojuridico.morelos.gob.mx/documentos/2738/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2026-10-07'
 ---
@@ -29,9 +29,9 @@ Para los efectos de lo mencionado en el párrafo anterior, el gobierno del Estad
 
 *NOTA:*
 
-*REFORMA VIGENTE.- Se Reforma el Artículo 2 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 1229, publicado en el Periódico Oficial “Tierra y Libertad” No. 6235, de fecha 2023/09/27. Vigencia: 2023/09/28. Antes decía: ARTÍCULO \*2.- …*
+*REFORMA VIGENTE.- Se Reforma el Artículo 2 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 1229, publicado en el Periódico Oficial “Tierra y Libertad” No. 6235, de fecha 2023/09/27. Vigencia: 2023/09/28. Antes decía: ARTÍCULO 2.- …*
 
-Para los efectos de lo mencionado en el párrafo anterior, el gobierno del Estado y los Municipios, procurarán proporcionar a los beneficiarios de esta Ley los servicios básicos en materia de asistencia social de acuerdo a los recursos disponibles, para lo cual deberán observar la normatividad técnica que emita la Secretaría de Salud del Estado de Morelos, en el ámbito de su competencia.
+*Para los efectos de lo mencionado en el párrafo anterior, el gobierno del Estado y los Municipios, procurarán proporcionar a los beneficiarios de esta Ley los servicios básicos en materia de asistencia social de acuerdo a los recursos disponibles, para lo cual deberán observar la normatividad técnica que emita la Secretaría de Salud del Estado de Morelos, en el ámbito de su competencia.*
 
 ###### ARTÍCULO 2 BIS.
 
@@ -71,31 +71,31 @@ X.- Población en situación de calle: A aquellas personas que viven desvinculad
 
 *NOTA:*
 
-*REFORMA VIGENTE.- Se adiciona la fracción X por ARTÍCULO ÚNICO del Decreto No. 1089, publicado en el Periódico Oficial “Tierra y Libertad”, número 6562, de fecha 2026/05/27. Vigencia: 2026/05/28. Antes decía: ARTÍCULO \*3.- …*
+*REFORMA VIGENTE.- Se adiciona la fracción X por ARTÍCULO ÚNICO del Decreto No. 1089, publicado en el Periódico Oficial “Tierra y Libertad”, número 6562, de fecha 2026/05/27. Vigencia: 2026/05/28. Antes decía: ARTÍCULO 3.- …*
 
-I. a la. VII. …
+*I. a la. VII. …*
 
-VIII.- Sistema: El Sistema para el Desarrollo Integral de la Familia del Estado de Morelos; y
+*VIII.- Sistema: El Sistema para el Desarrollo Integral de la Familia del Estado de Morelos; y*
 
-IX.- Ley: La Ley de Asistencia Social y Corresponsabilidad Ciudadana.
+*IX.- Ley: La Ley de Asistencia Social y Corresponsabilidad Ciudadana.*
 
-*REFORMA VIGENTE.- Se reforman las fracciones I, II, V y VII, por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO \*3.- …*
+*REFORMA VIGENTE.- Se reforman las fracciones I, II, V y VII, por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO 3.- …*
 
-I.- Asistencia social: Conjunto de acciones tendientes a modificar y mejorar las circunstancias de carácter social que impidan el desarrollo integral del individuo, así como a la protección física, mental y social de personas en estado de necesidad, abandono, indefensión, desventaja física y mental, hasta lograr su incorporación a una vida plena y productiva.
+*I.- Asistencia social: Conjunto de acciones tendientes a modificar y mejorar las circunstancias de carácter social que impidan el desarrollo integral del individuo, así como a la protección física, mental y social de personas en estado de necesidad, abandono, indefensión, desventaja física y mental, hasta lograr su incorporación a una vida plena y productiva.*
 
-…
+*…*
 
-II.- Familia: Agrupación natural de personas, relacionadas a través de lazos consanguíneos, conyugales o parentales con funciones orientadas hacia el desarrollo integral de sus miembros y el bien común de la sociedad;
+*II.- Familia: Agrupación natural de personas, relacionadas a través de lazos consanguíneos, conyugales o parentales con funciones orientadas hacia el desarrollo integral de sus miembros y el bien común de la sociedad;*
 
-III. y IV. …
+*III. y IV. …*
 
-V.- Adulto Mayor: Toda persona mayor de 60 años;
+*V.- Adulto Mayor: Toda persona mayor de 60 años;*
 
-VI. …
+*VI. …*
 
-VII.- Violencia Familiar, al acto de poder u omisión, intencional dirigido a dominar, someter, controlar o agredir de manera física, verbal, psicológica y emocional, sexual, patrimonial o económica a cualquier miembro de la familia, dentro o fuera del domicilio familiar, con quien tenga parentesco consanguíneo, por afinidad o civil, por vínculo de matrimonio, concubinato y que tiene por efecto causar daño o sufrimiento a la víctima.
+*VII.- Violencia Familiar, al acto de poder u omisión, intencional dirigido a dominar, someter, controlar o agredir de manera física, verbal, psicológica y emocional, sexual, patrimonial o económica a cualquier miembro de la familia, dentro o fuera del domicilio familiar, con quien tenga parentesco consanguíneo, por afinidad o civil, por vínculo de matrimonio, concubinato y que tiene por efecto causar daño o sufrimiento a la víctima.*
 
-VIII. y IX. …
+*VIII. y IX. …*
 
 *REFORMA VIGENTE.- Se reforma la fracción VI por artículo único del Decreto número mil seiscientos noventa y cinco por el que se reforman diversas disposiciones de la Ley de Asistencia Social y Corresponsabilidad Ciudadana para el Estado de Morelos, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia 2024/02/29. Antes decía: VI.- Persona con discapacidad: Todo ser humano que tiene una carencia o disminución congénita o adquirida de alguna aptitud o capacidad funcional de tipo sensorial, psicomotora o mental, de manera parcial o total que le impida o dificulte su desarrollo e integración al medio que le rodea, por un periodo de tiempo definido o indefinido y de manera transitoria o permanente.*
 
@@ -109,11 +109,11 @@ Tienen derecho a la asistencia social las personas y familias que por sus condic
 
 *NOTA:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 1089, publicado en el Periódico Oficial “Tierra y Libertad”, número 6562, de fecha 2026/05/27. Vigencia: 2026/05/28. Antes decía: ARTÍCULO \*4.- Tienen derecho a la asistencia social las personas y familias que, por sus condiciones físicas, mentales, jurídicas o sociales, requieran de servicios especializados para su protección y su plena integración al bienestar; en especial, aquellas que pertenezcan a grupos en condiciones de vulnerabilidad, particularmente tratándose de mujeres, niñas y niños, adultos mayores, personas con discapacidad, población indígena y afromexicana.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 1089, publicado en el Periódico Oficial “Tierra y Libertad”, número 6562, de fecha 2026/05/27. Vigencia: 2026/05/28. Antes decía: ARTÍCULO 4.- Tienen derecho a la asistencia social las personas y familias que, por sus condiciones físicas, mentales, jurídicas o sociales, requieran de servicios especializados para su protección y su plena integración al bienestar; en especial, aquellas que pertenezcan a grupos en condiciones de vulnerabilidad, particularmente tratándose de mujeres, niñas y niños, adultos mayores, personas con discapacidad, población indígena y afromexicana.*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO \*4.- Tienen derecho a la asistencia social las personas y familias que por sus condiciones físicas, mentales, jurídicas o sociales, requieran de servicios especializados para su protección y su plena integración al bienestar; en especial, aquellas que pertenezcan a grupos en condiciones de vulnerabilidad, particularmente tratándose de mujeres, niñas y niños, adultos mayores, personas con discapacidad y población indígena.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO 4.- Tienen derecho a la asistencia social las personas y familias que por sus condiciones físicas, mentales, jurídicas o sociales, requieran de servicios especializados para su protección y su plena integración al bienestar; en especial, aquellas que pertenezcan a grupos en condiciones de vulnerabilidad, particularmente tratándose de mujeres, niñas y niños, adultos mayores, personas con discapacidad y población indígena.*
 
-*REFORMA VIGENTE.- Se reforma por artículo único del Decreto número mil seiscientos noventa y cinco por el que se reforman diversas disposiciones de la Ley de Asistencia Social y Corresponsabilidad Ciudadana para el Estado de Morelos, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia 2024/02/29. Antes decía: ARTÍCULO \*4.- Tienen derecho a la asistencia social las personas y familias que por sus condiciones físicas, mentales, jurídicas o sociales, requieran de servicios especializados para su protección y su plena integración al bienestar; en especial, aquellas que pertenezcan a grupos en condiciones de vulnerabilidad, particularmente tratándose de mujeres, niñas y niños, adultos mayores y población indígena.*
+*REFORMA VIGENTE.- Se reforma por artículo único del Decreto número mil seiscientos noventa y cinco por el que se reforman diversas disposiciones de la Ley de Asistencia Social y Corresponsabilidad Ciudadana para el Estado de Morelos, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia 2024/02/29. Antes decía: ARTÍCULO 4.- Tienen derecho a la asistencia social las personas y familias que por sus condiciones físicas, mentales, jurídicas o sociales, requieran de servicios especializados para su protección y su plena integración al bienestar; en especial, aquellas que pertenezcan a grupos en condiciones de vulnerabilidad, particularmente tratándose de mujeres, niñas y niños, adultos mayores y población indígena.*
 
 *REFORMA VIGENTE.- Reformado por artículo segundo del Decreto No. 470, publicado en el Periódico Oficial “Tierra y Libertad” No. 5738 Alcance, de fecha 2019/08/28. Vigencia: 2019/08/29. Antes decía: Tienen derecho a la asistencia social las personas y familias que por sus condiciones físicas, mentales, jurídicas o sociales, requieran de servicios especializados para su protección y su plena integración al bienestar. Es especial, aquellas que pertenezcan a grupos en condiciones de vulnerabilidad, particularmente tratándose de mujeres, niñas y niños, adultos mayores y población indígena.*
 
@@ -131,9 +131,9 @@ III.- Recibir los servicios sin discriminación alguna.
 
 *NOTA:*
 
-*REFORMA VIGENTE.- Se Reforma el Artículo 5 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 1229, publicado en el Periódico Oficial “Tierra y Libertad” No. 6235, de fecha 2023/09/27. Vigencia: 2023/09/28. Antes decía: ARTÍCULO \*5.- Los sujetos de atención de la asistencia social tendrán derecho a:*
+*REFORMA VIGENTE.- Se Reforma el Artículo 5 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 1229, publicado en el Periódico Oficial “Tierra y Libertad” No. 6235, de fecha 2023/09/27. Vigencia: 2023/09/28. Antes decía: ARTÍCULO 5.- Los sujetos de atención de la asistencia social tendrán derecho a:*
 
-I.- a la III.- …
+*I.- a la III.- …*
 
 #### CAPÍTULO III · DEL SISTEMA ESTATAL DE ASISTENCIA SOCIAL
 
@@ -161,19 +161,19 @@ III.- Establecer y llevar a cabo conjuntamente programas interinstitucionales qu
 
 *NOTA:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO \*9.- Los integrantes del Sistema Estatal de Asistencia Social contribuirán al logro de los siguientes objetivos:*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO 9.- Los integrantes del Sistema Estatal de Asistencia Social contribuirán al logro de los siguientes objetivos:*
 
-I.- a la III.- …
+*I.- a la III.- …*
 
 *OBSERVACIÓN GENERAL.- En el ARTÍCULO ÚNICO del Decreto No. 534, precisa la reforma integral del presente artículo; sin embargo, dentro del cuerpo de dicho Decreto, se observa que únicamente se reforma el párrafo inicial. Sin que a la fecha exista fe de erratas al respecto.*
 
-*REFORMA VIGENTE.- Se Reforma la fracción II del Artículo 9 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 1229, publicado en el Periódico Oficial “Tierra y Libertad” No. 6235, de fecha 2023/09/27. Vigencia: 2023/09/28. Antes decía: ARTÍCULO \*9.- …*
+*REFORMA VIGENTE.- Se Reforma la fracción II del Artículo 9 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 1229, publicado en el Periódico Oficial “Tierra y Libertad” No. 6235, de fecha 2023/09/27. Vigencia: 2023/09/28. Antes decía: ARTÍCULO 9.- …*
 
-I.- …
+*I.- …*
 
-II.- Definir criterios de distribución de universos de usuarios, de regionalización, de escalonamiento de los servicios, así como de universalización de cobertura, y
+*II.- Definir criterios de distribución de universos de usuarios, de regionalización, de escalonamiento de los servicios, así como de universalización de cobertura, y*
 
-III.- …
+*III.- …*
 
 ###### ARTÍCULO 10.
 
@@ -249,29 +249,29 @@ Los servicios de asistencia social a que se refiere la presente Ley deberán pre
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforman las fracciones II, III, IV, V y XI, por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO \*13.- …*
+*REFORMA VIGENTE.- Se reforman las fracciones II, III, IV, V y XI, por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO 13.- …*
 
-I.- …
+*I.- …*
 
-II.- La atención a menores, adultos mayores y mujeres en estado de abandono o desamparo, personas con discapacidad sin recursos y receptores de violencia familiar, en establecimientos especializados;
+*II.- La atención a menores, adultos mayores y mujeres en estado de abandono o desamparo, personas con discapacidad sin recursos y receptores de violencia familiar, en establecimientos especializados;*
 
-III.- La promoción del bienestar del adulto mayor y el desarrollo de acciones de preparación para una senectud digna;
+*III.- La promoción del bienestar del adulto mayor y el desarrollo de acciones de preparación para una senectud digna;*
 
-IV.- El ejercicio de la tutela de los menores, en los términos de las disposiciones legales aplicables;
+*IV.- El ejercicio de la tutela de los menores, en los términos de las disposiciones legales aplicables;*
 
-V.- La prestación de servicios de asistencia jurídica, alimentaría, atención psicológica, orientación familiar y social, especialmente a los sujetos de asistencia social;
+*V.- La prestación de servicios de asistencia jurídica, alimentaría, atención psicológica, orientación familiar y social, especialmente a los sujetos de asistencia social;*
 
-VI.- a la X.- …
+*VI.- a la X.- …*
 
-XI.- La colaboración con las autoridades laborales competentes en la vigilancia y aplicación de la legislación laboral aplicable a los menores, y
+*XI.- La colaboración con las autoridades laborales competentes en la vigilancia y aplicación de la legislación laboral aplicable a los menores, y*
 
-XII.- …
+*XII.- …*
 
-…
+*…*
 
 *REFORMA VIGENTE.- Se reforman las fracciones I y II por artículo único del Decreto número mil seiscientos noventa y cinco por el que se reforman diversas disposiciones de la Ley de Asistencia Social y Corresponsabilidad Ciudadana para el Estado de Morelos, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia 2024/02/29. Antes decía: I.- La atención a personas que por sus carencias económicas o problemas de discapacidad, se vean impedidas para satisfacer sus requerimientos básicos de subsistencia y desarrollo;*
 
-II.- La atención a menores, adultos mayores y mujeres en estado de abandono o desamparo, discapacitados sin recursos y receptores de violencia familiar en establecimientos especializados;
+*II.- La atención a menores, adultos mayores y mujeres en estado de abandono o desamparo, discapacitados sin recursos y receptores de violencia familiar en establecimientos especializados;*
 
 *REFORMA VIGENTE.- Adicionado un último párrafo por artículo tercero del Decreto No. 14, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5695 Alcance, de fecha 2019/04/10. Vigencia 2019/04/11.*
 
@@ -291,9 +291,9 @@ El Sistema podrá celebrar convenios con los Sistemas municipales para el Desarr
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO \*15.- El Poder Ejecutivo del Estado contará con un organismo público descentralizado, con personalidad jurídica y patrimonio propio, que se denominará Sistema para el Desarrollo Integral de la Familia del Estado de Morelos, el cual será el organismo rector de la asistencia social en la Entidad, y tendrá como objetivos, la prestación de servicios en ese campo, promoción de la asistencia social y el incremento de las acciones coordinadas que en la materia lleven a cabo las instituciones públicas y privadas, así como la realización de las demás acciones que establece esta Ley, con la finalidad de fortalecer a la familia, mediante consensos ciudadanos y políticas públicas que permitan concretar el desarrollo comunitario y familiar en todos los municipios de la entidad.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO 15.- El Poder Ejecutivo del Estado contará con un organismo público descentralizado, con personalidad jurídica y patrimonio propio, que se denominará Sistema para el Desarrollo Integral de la Familia del Estado de Morelos, el cual será el organismo rector de la asistencia social en la Entidad, y tendrá como objetivos, la prestación de servicios en ese campo, promoción de la asistencia social y el incremento de las acciones coordinadas que en la materia lleven a cabo las instituciones públicas y privadas, así como la realización de las demás acciones que establece esta Ley, con la finalidad de fortalecer a la familia, mediante consensos ciudadanos y políticas públicas que permitan concretar el desarrollo comunitario y familiar en todos los municipios de la entidad.*
 
-…
+*…*
 
 *OBSERVACIÓN GENERAL.- En el ARTÍCULO ÚNICO del Decreto No. 534, precisa la reforma integral del presente artículo; sin embargo, dentro del cuerpo de dicho Decreto, se observa que únicamente se reforma el párrafo inicial. Sin que a la fecha exista fe de erratas al respecto.*
 
@@ -301,19 +301,19 @@ El Sistema podrá celebrar convenios con los Sistemas municipales para el Desarr
 
 *REFORMA VIGENTE.- Reformado por artículo segundo del Decreto No. 3248, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5611, de fecha 2018/07/11. Vigencia: 2018/07/12. Antes decía: El Poder Ejecutivo del Estado, contará con un organismo público descentralizado, con personalidad jurídica y patrimonio propio, que se denominará Sistema para el Desarrollo Integral de la Familia del Estado de Morelos el cual será el organismo rector de la asistencia social en la Entidad, y tendrá como objetivos, la prestación de servicios en ese campo, promoción de la asistencia social y el incremento de las acciones coordinadas que en la materia lleven a cabo las instituciones públicas y privadas, así como la realización de las demás acciones que establece esta Ley, con la finalidad de fortalecer a la familia, mediante consensos ciudadanos y políticas públicas que permitan concretar el desarrollo comunitario y familiar en todos los municipios de la entidad.*
 
-El Sistema podrá celebrar convenios con los Sistemas municipales para el Desarrollo Integral de la Familia del Estado de Morelos, con el fin de crear delegaciones regionales y municipales de la Procuraduría de la Defensa del Menor y la Familia
+*El Sistema podrá celebrar convenios con los Sistemas municipales para el Desarrollo Integral de la Familia del Estado de Morelos, con el fin de crear delegaciones regionales y municipales de la Procuraduría de la Defensa del Menor y la Familia*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo único del Decreto No. 2423, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5298, de fecha 2015/06/17. Vigencia: 2015/06/17. Antes decía: El Gobierno del Estado contará con un organismo público descentralizado, con personalidad jurídica y patrimonio propio, que se denominará Sistema para el Desarrollo Integral de la Familia del Estado de Morelos, sectorizado a la Secretaría de Desarrollo Humano y Social; el cual será el organismo rector de la asistencia social y tendrá como objetivos la promoción de la asistencia social, la prestación de servicios en ese campo, el incremento de la interrelación sistemática de acciones que en la materia lleven a cabo las instituciones públicas y privadas, así como la realización de las demás acciones que establece esta Ley y las disposiciones legales aplicables.*
 
-El sistema Deberá actuar fortaleciendo la perspectiva de familia, a través de generar consensos ciudadanos e implementar políticas públicas que permitan concretar el desarrollo comunitario, y lograr el posicionamiento del desarrollo integral en los municipios del Estado.
+*El sistema Deberá actuar fortaleciendo la perspectiva de familia, a través de generar consensos ciudadanos e implementar políticas públicas que permitan concretar el desarrollo comunitario, y lograr el posicionamiento del desarrollo integral en los municipios del Estado.*
 
-El Sistema podrá celebrar convenios con los Sistemas municipales para el Desarrollo Integral de la Familia de los Estados, con el fin de crear delegaciones regionales y municipales de la Procuraduría de la Defensa del Menor y la Familia.
+*El Sistema podrá celebrar convenios con los Sistemas municipales para el Desarrollo Integral de la Familia de los Estados, con el fin de crear delegaciones regionales y municipales de la Procuraduría de la Defensa del Menor y la Familia.*
 
 *OBSERVACIÓN GENERAL.- De conformidad con lo dispuesto por los artículo 47 y 50 de la Ley Orgánica de la Administración Pública del Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5030 de fecha 2012/09/28, y en relación con el artículo 5 del Acuerdo de Sectorización de Diversas Entidades de la Administración Pública Paraestatal del Estado de Morelos publicado en el Periódico Oficial “Tierra y Libertad” No. 5048 Alcance de fecha 2012/12/05, el organismo público que se crea se sectoriza a la Secretaría de Salud.*
 
 *REFORMA SIN VIGENCIA: Se reforma el presente artículo por Artículo Segundo del Decreto No. 1144 publicado en el Periódico Oficial “Tierra y Libertad” No. 4666 de fecha 288/12/12. Antes decía: El Gobierno del Estado contará con un organismo público descentralizado, con personalidad jurídica y patrimonio propio, que se denominará Sistema para el Desarrollo Integral de la Familia del Estado de Morelos, el cual será el organismo rector de la asistencia social y tendrá como objetivos la promoción de la asistencia social, la prestación de servicios en ese campo, el incremento de la interrelación sistemática de acciones que en la materia lleven a cabo las instituciones públicas y privadas, así como la realización de las demás acciones que establece esta Ley y las disposiciones legales aplicables.*
 
-El Sistema podrá establecer delegaciones en las regiones y los municipios que así lo requieran conforme a lo establecido en su presupuesto.
+*El Sistema podrá establecer delegaciones en las regiones y los municipios que así lo requieran conforme a lo establecido en su presupuesto.*
 
 ###### Artículo 16.
 
@@ -381,155 +381,155 @@ XXIX.- Las demás que establezcan las disposiciones aplicables en la materia
 
 *REFORMA VIGENTE.- Se reforma la fracción XVI, por ARTÍCULO ÚNICO del Decreto No. 1089, publicado en el Periódico Oficial “Tierra y Libertad”, número 6562, de fecha 2026/05/27. Vigencia: 2026/05/28. Antes decía: Artículo 16. …*
 
-I.- a la XV.- …
+*I.- a la XV.- …*
 
-XVI.- Llevar a cabo acciones de alimentación complementaria a personas de escasos recursos y población de zonas marginadas;
+*XVI.- Llevar a cabo acciones de alimentación complementaria a personas de escasos recursos y población de zonas marginadas;*
 
-XVII.- a la XXIX.- …
+*XVII.- a la XXIX.- …*
 
-*REFORMA VIGENTE.- Se reforman las fracciones IV, VII, VIII, IX, XIII, XXI, XXII, XXIII y XXIV, por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO \*16.- El Sistema, para el logro de sus objetivos, realizará las siguientes funciones:*
+*REFORMA VIGENTE.- Se reforman las fracciones IV, VII, VIII, IX, XIII, XXI, XXII, XXIII y XXIV, por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO 16.- El Sistema, para el logro de sus objetivos, realizará las siguientes funciones:*
 
-I.- a la III.- …
+*I.- a la III.- …*
 
-IV.- Promover la responsabilidad ciudadana que tiene cada individuo con la asistencia social;
+*IV.- Promover la responsabilidad ciudadana que tiene cada individuo con la asistencia social;*
 
-V.- y VI.- …
+*V.- y VI.- …*
 
-VII.- Realizar acciones de apoyo educativo en la equidad y los derechos humanos para la integración familiar, social y de capacitación para el trabajo a los beneficiarios de esta ley;
+*VII.- Realizar acciones de apoyo educativo en la equidad y los derechos humanos para la integración familiar, social y de capacitación para el trabajo a los beneficiarios de esta ley;*
 
-VIII.- Realizar estudios y diagnósticos que permitan conocer la situación real de los sujetos de asistencia social;
+*VIII.- Realizar estudios y diagnósticos que permitan conocer la situación real de los sujetos de asistencia social;*
 
-IX.- Participar en acciones interinstitucionales que promuevan e impulsen el sano desarrollo físico, mental y social de los menores, de forma especial a aquellos que se encuentren en situación vulnerable;
+*IX.- Participar en acciones interinstitucionales que promuevan e impulsen el sano desarrollo físico, mental y social de los menores, de forma especial a aquellos que se encuentren en situación vulnerable;*
 
-X.- a la XII.- …
+*X.- a la XII.- …*
 
-XIII.- Operar establecimientos de asistencia social en beneficio de menores en estado de abandono o maltrato, de adultos mayores desamparados, personas con discapacidad y mujeres receptoras de violencia familiar;
+*XIII.- Operar establecimientos de asistencia social en beneficio de menores en estado de abandono o maltrato, de adultos mayores desamparados, personas con discapacidad y mujeres receptoras de violencia familiar;*
 
-XIV.- a la XX.- …
+*XIV.- a la XX.- …*
 
-XXI.- Prestar servicios de asistencia psicológica, representación jurídica y de orientación social a menores, personas receptoras de violencia familiar y víctimas de delitos sexuales, adultos mayores y personas con discapacidad sin recursos;
+*XXI.- Prestar servicios de asistencia psicológica, representación jurídica y de orientación social a menores, personas receptoras de violencia familiar y víctimas de delitos sexuales, adultos mayores y personas con discapacidad sin recursos;*
 
-XXII.- Fomentar acciones de paternidad responsable que propicien la preservación de los derechos de los menores a la satisfacción de sus necesidades y a la salud física y mental;
+*XXII.- Fomentar acciones de paternidad responsable que propicien la preservación de los derechos de los menores a la satisfacción de sus necesidades y a la salud física y mental;*
 
-XXIII.- Apoyar el ejercicio de la tutela de los incapaces, que corresponda al Estado, en los términos del Código Familiar para el Estado Libre y Soberano de Morelos;
+*XXIII.- Apoyar el ejercicio de la tutela de los incapaces, que corresponda al Estado, en los términos del Código Familiar para el Estado Libre y Soberano de Morelos;*
 
-XXIV.- Poner a disposición del Ministerio Público los elementos a su alcance en la protección de incapaces en los procedimientos civiles y familiares que les afecten, de acuerdo con las disposiciones legales correspondientes;
+*XXIV.- Poner a disposición del Ministerio Público los elementos a su alcance en la protección de incapaces en los procedimientos civiles y familiares que les afecten, de acuerdo con las disposiciones legales correspondientes;*
 
-XXV.- a la XXIX.- …
+*XXV.- a la XXIX.- …*
 
 *REFORMA VIGENTE.- Se reforma la fracción XIII por artículo único del Decreto número mil seiscientos noventa y cinco por el que se reforman diversas disposiciones de la Ley de Asistencia Social y Corresponsabilidad Ciudadana para el Estado de Morelos, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia 2024/02/29. Antes decía: XIII.- Operar establecimientos de asistencia social en beneficio de menores en estado de abandono o maltrato, de adultos mayores desamparados, personas con discapacidad mental o física y mujeres receptoras de violencia familiar.*
 
 *REFORMA VIGENTE.- Reformado por artículo segundo del Decreto No. 242, publicado en el Periódico Oficial “Tierra y Libertad” No. 5707, de fecha 2019/05/22. Vigencia: 2019/05/23. Antes decía: XIII.- Derogada.*
 
-XIV.- Procurar, de acuerdo con los programas y recursos disponibles, mantener en permanente funcionamiento los establecimientos del Sistema, tales como: Centros de Desarrollo, Guarderías, Centros de Bienestar Familiar, Centros de Atención al Adulto Mayor y demás que se pongan en operación;
+*XIV.- Procurar, de acuerdo con los programas y recursos disponibles, mantener en permanente funcionamiento los establecimientos del Sistema, tales como: Centros de Desarrollo, Guarderías, Centros de Bienestar Familiar, Centros de Atención al Adulto Mayor y demás que se pongan en operación;*
 
-XVIII.- Promover, realizar y certificar la capacitación de recursos humanos para la asistencia social;
+*XVIII.- Promover, realizar y certificar la capacitación de recursos humanos para la asistencia social;*
 
-XIX.- Operar el Sistema Estatal de Información en Materia de Asistencia Social a que se refiere la fracción VI del Artículo 12 de esta Ley;
+*XIX.- Operar el Sistema Estatal de Información en Materia de Asistencia Social a que se refiere la fracción VI del Artículo 12 de esta Ley;*
 
-XX.- Prestar servicios de asistencia psicológica, representación jurídica y de orientación social a menores, personas receptoras de violencia familiar y víctimas de delitos sexuales, adultos mayores y personas con discapacidad sin recursos;
+*XX.- Prestar servicios de asistencia psicológica, representación jurídica y de orientación social a menores, personas receptoras de violencia familiar y víctimas de delitos sexuales, adultos mayores y personas con discapacidad sin recursos;*
 
-XXI.- Fomentar acciones de paternidad responsable que propicie la preservación de los derechos de los menores a la satisfacción de sus necesidades y a la salud física y mental;
+*XXI.- Fomentar acciones de paternidad responsable que propicie la preservación de los derechos de los menores a la satisfacción de sus necesidades y a la salud física y mental;*
 
-XXII.- Apoyar el ejercicio de la tutela de los incapaces, que corresponda al Estado, en los términos del Código Familiar para el Estado Libre y Soberano de Morelos;
+*XXII.- Apoyar el ejercicio de la tutela de los incapaces, que corresponda al Estado, en los términos del Código Familiar para el Estado Libre y Soberano de Morelos;*
 
-XXIII.- Poner a disposición del Ministerio Público los elementos a su alcance en la protección de incapaces en los procedimientos civiles y familiares que les afecten, de acuerdo con las disposiciones legales correspondientes;
+*XXIII.- Poner a disposición del Ministerio Público los elementos a su alcance en la protección de incapaces en los procedimientos civiles y familiares que les afecten, de acuerdo con las disposiciones legales correspondientes;*
 
-XXIV.- Realizar estudios e investigaciones en materia de prevención, atención y rehabilitación de discapacidad;
+*XXIV.- Realizar estudios e investigaciones en materia de prevención, atención y rehabilitación de discapacidad;*
 
-XXV.- Participar en programas de rehabilitación y educación especial;
+*XXV.- Participar en programas de rehabilitación y educación especial;*
 
-XXVI.- Proponer a las autoridades correspondientes la adaptación y readaptación del espacio urbano que fuere necesario para satisfacer los requerimientos de autonomía de las personas con discapacidad;
+*XXVI.- Proponer a las autoridades correspondientes la adaptación y readaptación del espacio urbano que fuere necesario para satisfacer los requerimientos de autonomía de las personas con discapacidad;*
 
-XXVII.- Elaborar y proponer los reglamentos que se requieran en la materia, observando su estricto cumplimiento, y
+*XXVII.- Elaborar y proponer los reglamentos que se requieran en la materia, observando su estricto cumplimiento, y*
 
-XXVIII.- DEROGADA.
+*XXVIII.- DEROGADA.*
 
-XXIX.- Las demás que establezcan las disposiciones aplicables en la materia.
+*XXIX.- Las demás que establezcan las disposiciones aplicables en la materia.*
 
 *REFORMA SIN VIGENCIA.- Derogada la fracción XIII por artículo segundo del Decreto 3450, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5628 de fecha 2018/08/30. Vigencia 2018/08/31. Antes decía: XIII.- Operar establecimientos de asistencia social en beneficio de menores en estado de abandono o maltrato, de adultos mayores desamparados, personas con discapacidad mental o física y mujeres receptoras de violencia familiar, sin perjuicio de la competencia a cargo de la Fiscalía General del Estado de Morelos conforme a lo previsto en esta Ley;*
 
-XIV.- Procurar, de acuerdo a los programas y recursos disponibles, mantener en permanente funcionamiento los establecimientos del Sistema, tales como: Centros de Desarrollo, Guarderías, y demás que se pongan en operación, en términos de la normativa aplicable;
+*XIV.- Procurar, de acuerdo a los programas y recursos disponibles, mantener en permanente funcionamiento los establecimientos del Sistema, tales como: Centros de Desarrollo, Guarderías, y demás que se pongan en operación, en términos de la normativa aplicable;*
 
-XV.- Llevar a cabo acciones en materia de prevención de la discapacidad y de rehabilitación de personas con discapacidad con sujeción a las disposiciones aplicables en materia de salud;
+*XV.- Llevar a cabo acciones en materia de prevención de la discapacidad y de rehabilitación de personas con discapacidad con sujeción a las disposiciones aplicables en materia de salud;*
 
-XVI.- Llevar a cabo acciones de alimentación complementaria a personas de escasos recursos y población de zonas marginadas;
+*XVI.- Llevar a cabo acciones de alimentación complementaria a personas de escasos recursos y población de zonas marginadas;*
 
-XVII.- Realizar estudios e investigaciones sobre asistencia social, con la participación en su caso, de las autoridades asistenciales del Gobierno del Estado, de los Municipios y organizaciones de la sociedad civil;
+*XVII.- Realizar estudios e investigaciones sobre asistencia social, con la participación en su caso, de las autoridades asistenciales del Gobierno del Estado, de los Municipios y organizaciones de la sociedad civil;*
 
-XVIII.- Promover, realizar y certificar la capacitación de recursos humanos para la asistencia social;
+*XVIII.- Promover, realizar y certificar la capacitación de recursos humanos para la asistencia social;*
 
-XIX.- Operar el Sistema Estatal de Información en Materia de Asistencia Social a que se refiere la fracción VI del Artículo 12 de esta Ley;
+*XIX.- Operar el Sistema Estatal de Información en Materia de Asistencia Social a que se refiere la fracción VI del Artículo 12 de esta Ley;*
 
-XX.- Realizar estudios e investigaciones en materia de prevención, atención y rehabilitación de discapacidad;
+*XX.- Realizar estudios e investigaciones en materia de prevención, atención y rehabilitación de discapacidad;*
 
-XXI.- Participar en programas de rehabilitación y educación especial;
+*XXI.- Participar en programas de rehabilitación y educación especial;*
 
-XXII.- Proponer a las autoridades correspondientes la adaptación y readaptación del espacio urbano que fuere necesario para satisfacer los requerimientos de autonomía de las personas con discapacidad;
+*XXII.- Proponer a las autoridades correspondientes la adaptación y readaptación del espacio urbano que fuere necesario para satisfacer los requerimientos de autonomía de las personas con discapacidad;*
 
-XXIII.- Elaborar y proponer los reglamentos que se requieran en la materia, observando su estricto cumplimiento, y
+*XXIII.- Elaborar y proponer los reglamentos que se requieran en la materia, observando su estricto cumplimiento, y*
 
-XXIV.- Las demás que establezcan las disposiciones aplicables en la materia.
+*XXIV.- Las demás que establezcan las disposiciones aplicables en la materia.*
 
 *OBSERVACIÓN GENERAL.- El artículo segundo del Decreto No. 3450 arriba mencionado establece que se deroga la fracción XIII del presente artículo; sin embargo dentro del cuerpo del mismo, también se aplican reformas a las fracciones XIV, XX, XXI, XXII, XXIII y XXIV. En ese sentido, en el cuerpo del Decreto se pretende adicionar y derogar fracciones que ya no se encontraban vigentes dada la reforma publicada en el Periódico Oficial “Tierra y Libertad”, No. 5611 Alcance, de fecha 2018/07/11. Vigencia: 2018/07/12; en ese sentido, si la intención del legislador fue adicionar alguna disposición al presente instrumento, debió señalarse de manera específica en el citado instrumento legislativo. No encontrándose fe de erratas a la fecha*
 
 *REFORMA SIN VIGENCIA.- Reformado de manera integral por artículo segundo del Decreto No. 3248, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5611 Alcance, de fecha 2018/07/11. Vigencia: 2018/07/12. Antes decía: El Sistema, para el logro de sus objetivos, realizará las siguientes funciones: I.- Vigilar el estricto cumplimiento de la presente Ley;*
 
-II.- Promover y prestar servicios de asistencia social;
+*II.- Promover y prestar servicios de asistencia social;*
 
-III.- Apoyar y promover el desarrollo integral de la familia y de la comunidad;
+*III.- Apoyar y promover el desarrollo integral de la familia y de la comunidad;*
 
-IV.- Promover la responsabilidad ciudadana que tiene cada individuo con la asistencia social;
+*IV.- Promover la responsabilidad ciudadana que tiene cada individuo con la asistencia social;*
 
-V.- Promover acciones y programas de orientación y fortalecimiento familiar;
+*V.- Promover acciones y programas de orientación y fortalecimiento familiar;*
 
-VI.- Promover acciones para el desarrollo de la familia y mejoramiento de la comunidad;
+*VI.- Promover acciones para el desarrollo de la familia y mejoramiento de la comunidad;*
 
-VII.- Realizar acciones de apoyo educativo en la equidad y los derechos humanos para la integración familiar, social y de capacitación para el trabajo a los beneficiarios de esta ley;
+*VII.- Realizar acciones de apoyo educativo en la equidad y los derechos humanos para la integración familiar, social y de capacitación para el trabajo a los beneficiarios de esta ley;*
 
-VIII.- Realizar estudios y diagnósticos que permitan conocer la situación real de los sujetos de asistencia social;
+*VIII.- Realizar estudios y diagnósticos que permitan conocer la situación real de los sujetos de asistencia social;*
 
-IX.- Participar en acciones interinstitucionales que promuevan e impulsen el sano desarrollo físico, mental y social de los menores, de forma especial a aquellos que se encuentren en situación vulnerable;
+*IX.- Participar en acciones interinstitucionales que promuevan e impulsen el sano desarrollo físico, mental y social de los menores, de forma especial a aquellos que se encuentren en situación vulnerable;*
 
-X.- Coordinar las funciones relacionadas con la beneficencia pública y la beneficencia privada en el Estado, así como proponer programas de asistencia social que contribuyan al uso eficiente de los bienes que la componen;
+*X.- Coordinar las funciones relacionadas con la beneficencia pública y la beneficencia privada en el Estado, así como proponer programas de asistencia social que contribuyan al uso eficiente de los bienes que la componen;*
 
-XI.- Llevar a cabo todas las funciones inherentes a la autorización, inspección, supervisión, vigilancia y demás señaladas en esta Ley respecto de la constitución, funcionamiento y extinción de las instituciones de beneficencia privada;
+*XI.- Llevar a cabo todas las funciones inherentes a la autorización, inspección, supervisión, vigilancia y demás señaladas en esta Ley respecto de la constitución, funcionamiento y extinción de las instituciones de beneficencia privada;*
 
-XII.- Fomentar, apoyar, coordinar, evaluar y supervisar las actividades que lleven a cabo las instituciones o asociaciones civiles y todo tipo de entidades privadas, cuyo objeto sea la prestación de servicios de asistencia social, sin perjuicio de las atribuciones que al efecto correspondan a otras dependencias;
+*XII.- Fomentar, apoyar, coordinar, evaluar y supervisar las actividades que lleven a cabo las instituciones o asociaciones civiles y todo tipo de entidades privadas, cuyo objeto sea la prestación de servicios de asistencia social, sin perjuicio de las atribuciones que al efecto correspondan a otras dependencias;*
 
-XIII.- Operar establecimientos de asistencia social en beneficio de menores en estado de abandono o maltrato, de adultos mayores desamparados, personas con discapacidad mental o física y mujeres receptoras de violencia familiar;
+*XIII.- Operar establecimientos de asistencia social en beneficio de menores en estado de abandono o maltrato, de adultos mayores desamparados, personas con discapacidad mental o física y mujeres receptoras de violencia familiar;*
 
-XIV.- Procurar, de acuerdo a los programas y recursos disponibles, mantener en permanente funcionamiento los establecimientos del Sistema, tales como: Centros de Desarrollo, Guarderías, Centros de Bienestar Familiar, Centros de Atención al Adulto Mayor, albergues, y demás que se pongan en operación;
+*XIV.- Procurar, de acuerdo a los programas y recursos disponibles, mantener en permanente funcionamiento los establecimientos del Sistema, tales como: Centros de Desarrollo, Guarderías, Centros de Bienestar Familiar, Centros de Atención al Adulto Mayor, albergues, y demás que se pongan en operación;*
 
-XV.- Llevar a cabo acciones en materia de prevención de la discapacidad y de rehabilitación de personas con discapacidad con sujeción a las disposiciones aplicables en materia de salud;
+*XV.- Llevar a cabo acciones en materia de prevención de la discapacidad y de rehabilitación de personas con discapacidad con sujeción a las disposiciones aplicables en materia de salud;*
 
-XVI.- Llevar a cabo acciones de alimentación complementaria a personas de escasos recursos y población de zonas marginadas;
+*XVI.- Llevar a cabo acciones de alimentación complementaria a personas de escasos recursos y población de zonas marginadas;*
 
-XVII.- Realizar estudios e investigaciones sobre asistencia social, con la participación en su caso, de las autoridades asistenciales del Gobierno del Estado, de los Municipios y organizaciones de la sociedad civil;
+*XVII.- Realizar estudios e investigaciones sobre asistencia social, con la participación en su caso, de las autoridades asistenciales del Gobierno del Estado, de los Municipios y organizaciones de la sociedad civil;*
 
-XVIII.- Elaborar y proponer los reglamentos que se requieran en la materia, observando su estricto cumplimiento;
+*XVIII.- Elaborar y proponer los reglamentos que se requieran en la materia, observando su estricto cumplimiento;*
 
-XIX.- Promover, realizar y certificar la capacitación de recursos humanos para la asistencia social;
+*XIX.- Promover, realizar y certificar la capacitación de recursos humanos para la asistencia social;*
 
-XX.- Operar el Sistema Estatal de Información en Materia de Asistencia Social a que se refiere la fracción VI del Artículo 12 de esta Ley;
+*XX.- Operar el Sistema Estatal de Información en Materia de Asistencia Social a que se refiere la fracción VI del Artículo 12 de esta Ley;*
 
-XXI.- Prestar servicios de asistencia psicológica, representación jurídica y de orientación social a menores, personas receptoras de violencia familiar y víctimas de delitos sexuales, adultos mayores y personas con discapacidad sin recursos;
+*XXI.- Prestar servicios de asistencia psicológica, representación jurídica y de orientación social a menores, personas receptoras de violencia familiar y víctimas de delitos sexuales, adultos mayores y personas con discapacidad sin recursos;*
 
-XXII.- Fomentar acciones de paternidad responsable que propicien la preservación de los derechos de los menores a la satisfacción de sus necesidades y a la salud física y mental;
+*XXII.- Fomentar acciones de paternidad responsable que propicien la preservación de los derechos de los menores a la satisfacción de sus necesidades y a la salud física y mental;*
 
-XXIII.- Apoyar el ejercicio de la tutela de los incapaces, que corresponda al Estado, en los términos del Código Familiar para el Estado Libre y Soberano de Morelos;
+*XXIII.- Apoyar el ejercicio de la tutela de los incapaces, que corresponda al Estado, en los términos del Código Familiar para el Estado Libre y Soberano de Morelos;*
 
-XXIV.- Poner a disposición del Ministerio Público los elementos a su alcance en la protección de incapaces en los procedimientos civiles y familiares que les afecten, de acuerdo con las disposiciones legales correspondientes;
+*XXIV.- Poner a disposición del Ministerio Público los elementos a su alcance en la protección de incapaces en los procedimientos civiles y familiares que les afecten, de acuerdo con las disposiciones legales correspondientes;*
 
-XXV.- Realizar estudios e investigaciones en materia de prevención, atención y rehabilitación de discapacidad;
+*XXV.- Realizar estudios e investigaciones en materia de prevención, atención y rehabilitación de discapacidad;*
 
-XXVI.- Participar en programas de rehabilitación y educación especial;
+*XXVI.- Participar en programas de rehabilitación y educación especial;*
 
-XXVII- Proponer a las autoridades correspondientes la adaptación y readaptación del espacio urbano que fuere necesario para satisfacer los requerimientos de autonomía de las personas con discapacidad;
+*XXVII- Proponer a las autoridades correspondientes la adaptación y readaptación del espacio urbano que fuere necesario para satisfacer los requerimientos de autonomía de las personas con discapacidad;*
 
-XXVIII.- Los servicios de representación jurídica que para los efectos de esta Ley se requieran, serán prestados por la Procuraduría de la Defensa del Menor y la Familia; y
+*XXVIII.- Los servicios de representación jurídica que para los efectos de esta Ley se requieran, serán prestados por la Procuraduría de la Defensa del Menor y la Familia; y*
 
-XXIX.- Las demás que establezcan las disposiciones aplicables en la materia.
+*XXIX.- Las demás que establezcan las disposiciones aplicables en la materia.*
 
 ###### ARTÍCULO 17.
 
@@ -575,11 +575,11 @@ La vigilancia de la operación del Sistema quedará a cargo de una persona con e
 
 *REFORMA VIGENTE.- Se reforma la fracción IV y último párrafo, por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO 20.- …*
 
-I.- a la III.- …
+*I.- a la III.- …*
 
-IV.- Un Director General, que es el representante legal y administrador del Sistema.
+*IV.- Un Director General, que es el representante legal y administrador del Sistema.*
 
-La vigilancia de la operación del Sistema quedará a cargo de un Comisario.
+*La vigilancia de la operación del Sistema quedará a cargo de un Comisario.*
 
 ###### ARTÍCULO 21.
 
@@ -615,103 +615,103 @@ La Junta de Gobierno contará con una Secretaría Técnica, y la persona titular
 
 *REFORMA VIGENTE. Se reforman las fracciones III y V, se deroga la fracción IV del articulo 21; por ARTÍCULO ÚNICO del DECRETO No.1180, publicado en el Periódico Oficial “Tierra y Libertad” número 6611 de fecha 2026/10/07. Vigencia: 2026/10/08. Antes Decía: Artículo 21. …*
 
-I.- … A la II.- …
+*I.- … A la II.- …*
 
-III.- La persona titular de la Secretaría de Hacienda del Poder Ejecutivo Estatal;
+*III.- La persona titular de la Secretaría de Hacienda del Poder Ejecutivo Estatal;*
 
-IV.- La persona titular de la Secretaría de Administración del Poder Ejecutivo Estatal;
+*IV.- La persona titular de la Secretaría de Administración del Poder Ejecutivo Estatal;*
 
-V.- La persona titular de la Secretaría de la Contraloría del Poder Ejecutivo Estatal;
+*V.- La persona titular de la Secretaría de la Contraloría del Poder Ejecutivo Estatal;*
 
-VI.- … A la VIII.- …
+*VI.- … A la VIII.- …*
 
-…
+*…*
 
-…
+*…*
 
-…
+*…*
 
-…
+*…*
 
-…
+*…*
 
-*REFORMA VIGENTE.- Se reforma el párrafo inicial, las fracciones I y VII, y se adiciona una fracción VIII, por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO \*21.- La Junta de Gobierno es la máxima autoridad del Sistema, constituye un órgano colegiado que se integra por el número de servidores públicos que requiera la naturaleza y actividades del Sistema, atento a lo establecido en la Ley Orgánica de la Administración Pública del Estado de Morelos. Son integrantes de la Junta de Gobierno:*
+*REFORMA VIGENTE.- Se reforma el párrafo inicial, las fracciones I y VII, y se adiciona una fracción VIII, por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO 21.- La Junta de Gobierno es la máxima autoridad del Sistema, constituye un órgano colegiado que se integra por el número de servidores públicos que requiera la naturaleza y actividades del Sistema, atento a lo establecido en la Ley Orgánica de la Administración Pública del Estado de Morelos. Son integrantes de la Junta de Gobierno:*
 
-I.- La persona titular del Poder Ejecutivo Estatal quien la presidirá por sí o por el representante que designe al efecto;
+*I.- La persona titular del Poder Ejecutivo Estatal quien la presidirá por sí o por el representante que designe al efecto;*
 
-II.- a la VI.- …
+*II.- a la VI.- …*
 
-VII.- La persona titular de la Secretaría de Turismo y Cultura.
+*VII.- La persona titular de la Secretaría de Turismo y Cultura.*
 
-El Presidente o Presidenta, el Director General y el Comisario Público del Sistema, participarán en las sesiones de la Junta de Gobierno con derecho a voz pero sin voto.
+*El Presidente o Presidenta, el Director General y el Comisario Público del Sistema, participarán en las sesiones de la Junta de Gobierno con derecho a voz pero sin voto.*
 
-El desempeño del cargo en la Junta de Gobierno es honorifico, en consecuencia no se percibirá salario, compensación, emolumento o remuneración alguna por el desempeño del mismo.
+*El desempeño del cargo en la Junta de Gobierno es honorifico, en consecuencia no se percibirá salario, compensación, emolumento o remuneración alguna por el desempeño del mismo.*
 
-Las personas integrantes de la Junta de Gobierno podrán designar suplentes para que los representen en las sesiones a que fueren convocados, quienes deberán cuando menos tener el nivel de Dirección General, enviando para tal efecto oficio que contenga la designación del representante, dicho oficio será dirigido a la persona que presida dicho cuerpo colegiado.
+*Las personas integrantes de la Junta de Gobierno podrán designar suplentes para que los representen en las sesiones a que fueren convocados, quienes deberán cuando menos tener el nivel de Dirección General, enviando para tal efecto oficio que contenga la designación del representante, dicho oficio será dirigido a la persona que presida dicho cuerpo colegiado.*
 
-…
+*…*
 
-…
+*…*
 
 *OBSERVACIÓN GENERAL.- El ARTÍCULO ÚNICO del Decreto No. 534, únicamente prevé la reforma al párrafo inicial, a las fracciones I y VII, y la adición de la fracción VIII; sin embargo, dentro del cuerpo de dicho Decreto, se observa también la reforma al párrafo segundo, tercero y cuarto. Sin que a la fecha exista fe de erratas al respecto.*
 
-*REFORMA VIGENTE.- Se Reforman los párrafos quinto, sexto y séptimo del Artículo 21 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 1229, publicado en el Periódico Oficial “Tierra y Libertad” No. 6235, de fecha 2023/09/27. Vigencia: 2023/09/28. Antes decía: Artículo \*21.- …*
+*REFORMA VIGENTE.- Se Reforman los párrafos quinto, sexto y séptimo del Artículo 21 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 1229, publicado en el Periódico Oficial “Tierra y Libertad” No. 6235, de fecha 2023/09/27. Vigencia: 2023/09/28. Antes decía: Artículo 21.- …*
 
-I a VII.- …
+*I a VII.- …*
 
-…
+*…*
 
-…
+*…*
 
-Los Integrantes de la Junta de Gobierno podrán designar suplentes para que los representen en las sesiones a que fueren convocados, quienes deberán cuando menos tener el nivel de Director General, enviando para tal efecto oficio que contenga la designación del presentante, dicho oficio será dirigido al Presidente de dicho cuerpo colegiado.
+*Los Integrantes de la Junta de Gobierno podrán designar suplentes para que los representen en las sesiones a que fueren convocados, quienes deberán cuando menos tener el nivel de Director General, enviando para tal efecto oficio que contenga la designación del presentante, dicho oficio será dirigido al Presidente de dicho cuerpo colegiado.*
 
-Para el caso de que el representante que designe la persona titular del Poder Ejecutivo Estatal para fungir como Presidente de la Junta de Gobierno, sea un integrante de ésta última, en términos del presente artículo; dicho integrante deberá designar a su vez a la persona que lo supla, a fin de evitar la concentración de votos en una sola, en la toma de decisiones.
+*Para el caso de que el representante que designe la persona titular del Poder Ejecutivo Estatal para fungir como Presidente de la Junta de Gobierno, sea un integrante de ésta última, en términos del presente artículo; dicho integrante deberá designar a su vez a la persona que lo supla, a fin de evitar la concentración de votos en una sola, en la toma de decisiones.*
 
-La Junta de Gobierno contará con un Secretario Técnico, designado por la misma a propuesta de su Presidente, en términos de lo dispuesto en el Estatuto Orgánico del Sistema.
+*La Junta de Gobierno contará con un Secretario Técnico, designado por la misma a propuesta de su Presidente, en términos de lo dispuesto en el Estatuto Orgánico del Sistema.*
 
 *REFORMA VIGENTE.- Reformada la fracción VII por artículo segundo del Decreto No. 470, publicado en el Periódico Oficial “Tierra y Libertad” No. 5738 Alcance, de fecha 2019/08/28. Vigencia: 2019/08/29. Antes decía: VII.- La persona titular de la Secretaría de Cultura del Poder Ejecutivo Estatal.*
 
 *REFORMA VIGENTE.- Reformadas las fracciones I, II, III, IV, V, VI y VII (SIN VIGENCIA), así como el párrafo quinto por artículo tercero del Decreto No. 14, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5695 Alcance, de fecha 2019/04/10. Vigencia 2019/04/11. Antes decía: I.- El Gobernador Constitucional del estado de Morelos quien la presidirá por sí o por el representante que designe al efecto;*
 
-II.- El titular de la Secretaría de Salud del Poder Ejecutivo Estatal;
+*II.- El titular de la Secretaría de Salud del Poder Ejecutivo Estatal;*
 
-III.- El titular de la Secretaría de Hacienda del Poder Ejecutivo Estatal;
+*III.- El titular de la Secretaría de Hacienda del Poder Ejecutivo Estatal;*
 
-IV.- El titular de la Secretaría de Administración del Poder Ejecutivo Estatal;
+*IV.- El titular de la Secretaría de Administración del Poder Ejecutivo Estatal;*
 
-V.- El titular de la Secretaría de la Contraloría del Poder Ejecutivo Estatal;
+*V.- El titular de la Secretaría de la Contraloría del Poder Ejecutivo Estatal;*
 
-VI.- El titular de la Secretaría de Educación del Poder Ejecutivo Estatal, y
+*VI.- El titular de la Secretaría de Educación del Poder Ejecutivo Estatal, y*
 
-VII.- El titular de la Secretaría de Cultura del Poder Ejecutivo Estatal.
+*VII.- El titular de la Secretaría de Cultura del Poder Ejecutivo Estatal.*
 
-Para el caso de que el representante que designe el Gobernador del Estado para fungir como Presidente de la Junta de Gobierno, sea un integrante de ésta última, en términos del presente artículo; dicho integrante deberá designar a su vez a la persona que lo supla, a fin de evitar la concentración de votos en una sola persona en la toma de decisiones.
+*Para el caso de que el representante que designe el Gobernador del Estado para fungir como Presidente de la Junta de Gobierno, sea un integrante de ésta última, en términos del presente artículo; dicho integrante deberá designar a su vez a la persona que lo supla, a fin de evitar la concentración de votos en una sola persona en la toma de decisiones.*
 
 *REFORMA VIGENTE.- Reformado (SIN VIGENCIA LAS FRACCIONES I, II, III, IV, V, VI y VII y PÁRRAFO QUINTO) por artículo único del Decreto No. 2423, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5298, de fecha 2015/06/17. Vigencia: 2015/06/17. Antes decía: La Junta de Gobierno estará integrada por:*
 
-I.- El Presidente o la Presidenta del Sistema, nombrado por el Gobernador del Estado, como máxima autoridad, quien la presidirá;
+*I.- El Presidente o la Presidenta del Sistema, nombrado por el Gobernador del Estado, como máxima autoridad, quien la presidirá;*
 
-II.- El Secretario de Desarrollo Humano y Social, como titular de la dependencia coordinadora del sector;
+*II.- El Secretario de Desarrollo Humano y Social, como titular de la dependencia coordinadora del sector;*
 
-III.- El Secretario de Salud;
+*III.- El Secretario de Salud;*
 
-IV.- El Secretario de Finanzas y Planeación de Gobierno del Estado;
+*IV.- El Secretario de Finanzas y Planeación de Gobierno del Estado;*
 
-V.- El Secretario de Obras Públicas;
+*V.- El Secretario de Obras Públicas;*
 
-VI.- El Secretario de Educación del Estado, y
+*VI.- El Secretario de Educación del Estado, y*
 
-VII.- El Titular de la Oficialía Mayor del Estado.
+*VII.- El Titular de la Oficialía Mayor del Estado.*
 
-VIII.- El Órgano de Vigilancia.
+*VIII.- El Órgano de Vigilancia.*
 
-Por cada miembro de la Junta de Gobierno se nombrará un suplente que para el efecto designen los titulares de la misma.
+*Por cada miembro de la Junta de Gobierno se nombrará un suplente que para el efecto designen los titulares de la misma.*
 
-Para que tengan validez los acuerdos de la Junta de Gobierno será indispensable que sesionen cuando menos la mitad más uno de sus integrantes. Los acuerdos se tomarán por mayoría de votos, y en caso de empate el Presidente o la Presidenta tendrá el voto de calidad.
+*Para que tengan validez los acuerdos de la Junta de Gobierno será indispensable que sesionen cuando menos la mitad más uno de sus integrantes. Los acuerdos se tomarán por mayoría de votos, y en caso de empate el Presidente o la Presidenta tendrá el voto de calidad.*
 
-La Junta de Gobierno contará con un Secretario Técnico, designado por la misma.
+*La Junta de Gobierno contará con un Secretario Técnico, designado por la misma.*
 
-En las sesiones de la Junta la participación del Director General, y del Comisario será con voz pero sin voto.
+*En las sesiones de la Junta la participación del Director General, y del Comisario será con voz pero sin voto.*
 
 *REFORMA SIN VIGENCIA: Se reforma la fracción II y se adiciona la fracción III a éste último, recorriéndose en su orden las subsiguientes del presente artículo por Artículo Segundo del Decreto No. 1144 publicado en el Periódico Oficial “Tierra y Libertad” No. 4666 de fecha 2008/12/12. Antes decía: II. El Secretario de Salud, como titular de la dependencia coordinadora del sector.*
 
@@ -771,57 +771,57 @@ El Estatuto Orgánico contendrá las disposiciones generales a la organización 
 
 *REFORMA VIGENTE. -Se reforma la fracción V del artículo 22 por ARTÍCULO ÚNICO del DECRETO No.1180, publicado en el Periódico Oficial “Tierra y Libertad” número 6611 de fecha 2026/10/07. Vigencia: 2026/10/08. Antes Decía Articulo 22. …*
 
-I. a la IV. …
+*I. a la IV. …*
 
-V.- Designar y remover, a propuesta de la persona titular de la Presidencia del Sistema, a las personas servidoras públicas de mando superior del Sistema, aprobar sus sueldos y prestaciones, en armonía con el catálogo de puestos y tabulador de salarios aprobado por las Secretarías de Hacienda y de Administración del Poder Ejecutivo del estado de Morelos, y las demás establecidas en su Estatuto, así como concederles las licencias que procedan;
+*V.- Designar y remover, a propuesta de la persona titular de la Presidencia del Sistema, a las personas servidoras públicas de mando superior del Sistema, aprobar sus sueldos y prestaciones, en armonía con el catálogo de puestos y tabulador de salarios aprobado por las Secretarías de Hacienda y de Administración del Poder Ejecutivo del estado de Morelos, y las demás establecidas en su Estatuto, así como concederles las licencias que procedan;*
 
-VI. a la XXIV. …
+*VI. a la XXIV. …*
 
-…
+*…*
 
-*REFORMA VIGENTE.- Se reforma la fracción V, por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO \*22.- LA JUNTA DE GOBIERNO DEL SISTEMA TENDRÁ LAS ATRIBUCIONES SIGUIENTES:*
+*REFORMA VIGENTE.- Se reforma la fracción V, por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO 22.- LA JUNTA DE GOBIERNO DEL SISTEMA TENDRÁ LAS ATRIBUCIONES SIGUIENTES:*
 
-I.- a la IV.- …
+*I.- a la IV.- …*
 
-V.- Designar y remover, a propuesta del Presidente o Presidenta del Sistema, a los servidores públicos de mando superior del Sistema, aprobar sus sueldos y prestaciones, en armonía con el catálogo de puestos y tabulador de salarios aprobado por las Secretarías de Hacienda y de Administración del Poder Ejecutivo del estado de Morelos, y las demás establecidas en su Estatuto, así como concederles las licencias que procedan;
+*V.- Designar y remover, a propuesta del Presidente o Presidenta del Sistema, a los servidores públicos de mando superior del Sistema, aprobar sus sueldos y prestaciones, en armonía con el catálogo de puestos y tabulador de salarios aprobado por las Secretarías de Hacienda y de Administración del Poder Ejecutivo del estado de Morelos, y las demás establecidas en su Estatuto, así como concederles las licencias que procedan;*
 
-VI.- a la XXIV.- …
+*VI.- a la XXIV.- …*
 
-…
+*…*
 
 *OBSERVACIÓN GENERAL.- En el ARTÍCULO ÚNICO del Decreto No. 534, únicamente prevé la reforma de la fracción V; sin embargo, dentro del cuerpo de dicho Decreto, se observa también la reforma al párrafo inicial. Sin que a la fecha exista fe de erratas al respecto.*
 
-*REFORMA VIGENTE.- Se Reforman las fracciones VI, VII, XIV y XV del Artículo 22 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 1229, publicado en el Periódico Oficial “Tierra y Libertad” No. 6235, de fecha 2023/09/27. Vigencia: 2023/09/28. Antes decía: Artículo \*22.- …*
+*REFORMA VIGENTE.- Se Reforman las fracciones VI, VII, XIV y XV del Artículo 22 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 1229, publicado en el Periódico Oficial “Tierra y Libertad” No. 6235, de fecha 2023/09/27. Vigencia: 2023/09/28. Antes decía: Artículo 22.- …*
 
-I. a la V.- …
+*I. a la V.- …*
 
-VI.- Conocer los informes, dictámenes y recomendaciones del Comisario y del Auditor Externo;
+*VI.- Conocer los informes, dictámenes y recomendaciones del Comisario y del Auditor Externo;*
 
-VII.- Autorizar la contratación de créditos;
+*VII.- Autorizar la contratación de créditos;*
 
-VIII. a la XIII.- …
+*VIII. a la XIII.- …*
 
-XIV.- Examinar y, en su caso, aprobar, los informes periódicos que presente el Director General con la intervención que al Órgano de Vigilancia le corresponda;
+*XIV.- Examinar y, en su caso, aprobar, los informes periódicos que presente el Director General con la intervención que al Órgano de Vigilancia le corresponda;*
 
-XV.- Designar y cambiar, a propuesta del Presidente de la Junta de Gobierno, al Secretario Técnico;
+*XV.- Designar y cambiar, a propuesta del Presidente de la Junta de Gobierno, al Secretario Técnico;*
 
-XVI. a la XXIV.- …
+*XVI. a la XXIV.- …*
 
 *REFORMA VIGENTE.- Reformado el párrafo inicial y las fracciones I, IV, V, VIII, XIV (SIN VIGENCIA), XV (SIN VIGENCIA) y XVIII, y se adiciona un último párrafo, por artículo único del Decreto No. 2423, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5298, de fecha 2015/06/17. Vigencia: 2015/06/17. Antes decía: La Junta de Gobierno tendrá las siguientes facultades:*
 
-I.- Representar al Sistema con las facultades que establezcan las Leyes para actos de dominio, de administración y para pleitos y cobranzas;
+*I.- Representar al Sistema con las facultades que establezcan las Leyes para actos de dominio, de administración y para pleitos y cobranzas;*
 
-IV.- Aprobar el Reglamento Interior, la organización general del Sistema y los Manuales de Procedimientos y de Servicios al Público;
+*IV.- Aprobar el Reglamento Interior, la organización general del Sistema y los Manuales de Procedimientos y de Servicios al Público;*
 
-V.- Designar y remover, a propuesta del Presidente o Presidenta del Sistema, a los servidores públicos de nivel superior;
+*V.- Designar y remover, a propuesta del Presidente o Presidenta del Sistema, a los servidores públicos de nivel superior;*
 
-VIII.- Aprobar la aceptación de herencias, legados, donaciones y demás liberalidades;
+*VIII.- Aprobar la aceptación de herencias, legados, donaciones y demás liberalidades;*
 
-XIV.- Examinar y aprobar en su caso, los informes periódicos que presente el Director General con la intervención que a los comisarios corresponda;
+*XIV.- Examinar y aprobar en su caso, los informes periódicos que presente el Director General con la intervención que a los comisarios corresponda;*
 
-XV.- Designar y cambiar a propuesta del Director General al secretario técnico;
+*XV.- Designar y cambiar a propuesta del Director General al secretario técnico;*
 
-XVIII.- Cuando haya excedentes económicos, proponer la creación de reservas y su aplicación para someterlas al acuerdo de la dependencia coordinadora;
+*XVIII.- Cuando haya excedentes económicos, proponer la creación de reservas y su aplicación para someterlas al acuerdo de la dependencia coordinadora;*
 
 ###### ARTÍCULO 23.
 
@@ -829,7 +829,7 @@ La Junta de Gobierno sesionará de manera ordinaria cada dos meses, y de manera 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se Reforma el Artículo 23 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 1229, publicado en el Periódico Oficial “Tierra y Libertad” No. 6235, de fecha 2023/09/27. Vigencia: 2023/09/28. Antes decía: ARTÍCULO \*23.- La Junta de Gobierno sesionará de manera ordinaria cada dos meses, y de manera extraordinaria cuando por la urgencia del asunto de que se trate sean convocados sus integrantes por el Presidente o, en su caso, por el Secretario Técnico.*
+*REFORMA VIGENTE.- Se Reforma el Artículo 23 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 1229, publicado en el Periódico Oficial “Tierra y Libertad” No. 6235, de fecha 2023/09/27. Vigencia: 2023/09/28. Antes decía: ARTÍCULO 23.- La Junta de Gobierno sesionará de manera ordinaria cada dos meses, y de manera extraordinaria cuando por la urgencia del asunto de que se trate sean convocados sus integrantes por el Presidente o, en su caso, por el Secretario Técnico.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo único del Decreto No. 2423, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5298, de fecha 2015/06/17. Vigencia: 2015/06/17. Antes decía: La Junta de Gobierno celebrará sesiones ordinarias bimestrales y las extraordinarias que se requieran a citación expresa del Presidente o Presidenta, del Director General o a petición de la mayoría de sus integrantes.*
 
@@ -841,9 +841,9 @@ La persona que presida el Sistema también presidirá el Patronato, y se designa
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se Reforma el Artículo 24 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 1229, publicado en el Periódico Oficial “Tierra y Libertad” No. 6235, de fecha 2023/09/27. Vigencia: 2023/09/28. Antes decía: ARTÍCULO \*24.- El Patronato del Sistema estará integrado por el Presidente o Presidenta y el Director General del mismo, quienes representarán a la Junta de Gobierno y por ocho miembros designados y removidos libremente por el Gobernador del Estado de Morelos.*
+*REFORMA VIGENTE.- Se Reforma el Artículo 24 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 1229, publicado en el Periódico Oficial “Tierra y Libertad” No. 6235, de fecha 2023/09/27. Vigencia: 2023/09/28. Antes decía: ARTÍCULO 24.- El Patronato del Sistema estará integrado por el Presidente o Presidenta y el Director General del mismo, quienes representarán a la Junta de Gobierno y por ocho miembros designados y removidos libremente por el Gobernador del Estado de Morelos.*
 
-El Presidente o Presidenta del Sistema presidirá el Patronato, y se designarán de entre los integrantes de éste a un vicepresidente, un secretario de sesiones, un tesorero y Vocales. Los cargos de miembros del Patronato del Sistema serán honoríficos y se seleccionarán de entre los sectores público, social y privado que hayan tenido experiencia en actividades de asistencia social.
+*El Presidente o Presidenta del Sistema presidirá el Patronato, y se designarán de entre los integrantes de éste a un vicepresidente, un secretario de sesiones, un tesorero y Vocales. Los cargos de miembros del Patronato del Sistema serán honoríficos y se seleccionarán de entre los sectores público, social y privado que hayan tenido experiencia en actividades de asistencia social.*
 
 ###### ARTÍCULO 25.
 
@@ -853,7 +853,7 @@ El Presidente o Presidenta del Sistema presidirá el Patronato, y se designarán
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO 25.- El Patronato del Sistema celebrará sesiones ordinarias cada tres meses y las extraordinarias que se requieran a citación expresa del Presidente o Presidenta del Patronato del Sistema o a petición de la mayoría de sus miembros.*
 
-Las asambleas deberán contar con la asistencia de cuando menos la mitad más uno de los miembros del Patronato y las resoluciones que se tomen deberán ser por mayoría de votos de los asistentes, teniendo el Presidente o Presidenta del Patronato del Sistema voto de calidad, en caso de empate.
+*Las asambleas deberán contar con la asistencia de cuando menos la mitad más uno de los miembros del Patronato y las resoluciones que se tomen deberán ser por mayoría de votos de los asistentes, teniendo el Presidente o Presidenta del Patronato del Sistema voto de calidad, en caso de empate.*
 
 ###### ARTÍCULO 26.
 
@@ -889,13 +889,13 @@ XIII.- Las demás que sean necesarias para el ejercicio de las facultades anteri
 
 *REFORMA VIGENTE.- Se Reforman las fracciones V y VI del Artículo 26 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 1229, publicado en el Periódico Oficial “Tierra y Libertad” No. 6235, de fecha 2023/09/27. Vigencia: 2023/09/28. Antes decía: Artículo 26.- …*
 
-I. a la V.- …
+*I. a la V.- …*
 
-V.- Designar al Vicepresidente y al Secretario de Sesiones;
+*V.- Designar al Vicepresidente y al Secretario de Sesiones;*
 
-VI.- Designar al Tesorero;
+*VI.- Designar al Tesorero;*
 
-VII. a la XIII.- …
+*VII. a la XIII.- …*
 
 ###### ARTÍCULO 27.
 
@@ -903,7 +903,7 @@ La persona que presida el Sistema será la máxima autoridad del mismo, designad
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se Reforma el Artículo 27 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 1229, publicado en el Periódico Oficial “Tierra y Libertad” No. 6235, de fecha 2023/09/27. Vigencia: 2023/09/28. Antes decía: ARTÍCULO \*27. El Presidente o Presidenta del Sistema será la máxima autoridad del mismo, designado y removido por el Gobernador del Estado, el cual tendrá la representación oficial del Sistema, así como la responsabilidad de dictar la política general en materia de Asistencia Social; ocupará un cargo honorífico por lo que no recibirá retribución, emolumento o compensación alguna.*
+*REFORMA VIGENTE.- Se Reforma el Artículo 27 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 1229, publicado en el Periódico Oficial “Tierra y Libertad” No. 6235, de fecha 2023/09/27. Vigencia: 2023/09/28. Antes decía: ARTÍCULO 27. El Presidente o Presidenta del Sistema será la máxima autoridad del mismo, designado y removido por el Gobernador del Estado, el cual tendrá la representación oficial del Sistema, así como la responsabilidad de dictar la política general en materia de Asistencia Social; ocupará un cargo honorífico por lo que no recibirá retribución, emolumento o compensación alguna.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo único del Decreto No. 2423, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5298, de fecha 2015/06/17. Vigencia: 2015/06/17. Antes decía: El Presidente o Presidenta del Sistema será la máxima autoridad del mismo, designado y removido por el Gobernador del Estado, tendrá la representación oficial del Sistema así como la responsabilidad de dictar la política general en materia de Asistencia Social, ocupará un cargo honorífico por lo que no recibirá retribución, emolumento o compensación alguna.*
 
@@ -943,41 +943,41 @@ XV.-Las demás que le confieran los ordenamientos legales y la Junta de Gobierno
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma la fracción VII y se recorren las fracciones subsecuentes, por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO \*28. Corresponde al Presidente o Presidenta del Sistema las actividades y funciones siguientes:*
+*REFORMA VIGENTE.- Se reforma la fracción VII y se recorren las fracciones subsecuentes, por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO 28. Corresponde al Presidente o Presidenta del Sistema las actividades y funciones siguientes:*
 
-I.- a la VI.- …
+*I.- a la VI.- …*
 
-VII.- Rendir un informe anual de las actividades realizadas por el Sistema, ante los miembros del Patronato, de la Junta de Gobierno y funcionarios del Sistema;
+*VII.- Rendir un informe anual de las actividades realizadas por el Sistema, ante los miembros del Patronato, de la Junta de Gobierno y funcionarios del Sistema;*
 
-VI.- Representar al Sistema ante instituciones públicas o privadas;
+*VI.- Representar al Sistema ante instituciones públicas o privadas;*
 
-VII.- Representar al Sistema en los actos sociales, culturales, benéficos o de cualquier otra índole en que tenga intervención;
+*VII.- Representar al Sistema en los actos sociales, culturales, benéficos o de cualquier otra índole en que tenga intervención;*
 
-VIII.- Proponer a la Junta de Gobierno la designación y remoción de los servidores públicos superiores y de mandos medios;
+*VIII.- Proponer a la Junta de Gobierno la designación y remoción de los servidores públicos superiores y de mandos medios;*
 
-IX.- Representar al Sistema ante Instituciones públicas o privadas y en los actos sociales, culturales, benéficos o de cualquier otra índole en que tenga intervención;
+*IX.- Representar al Sistema ante Instituciones públicas o privadas y en los actos sociales, culturales, benéficos o de cualquier otra índole en que tenga intervención;*
 
-X.- Solicitar asesoría de cualquier naturaleza a las personas o Instituciones que estime conveniente;
+*X.- Solicitar asesoría de cualquier naturaleza a las personas o Instituciones que estime conveniente;*
 
-XI.- Informar a la Junta de Gobierno sobre la existencia de herencias, legados o donaciones que se otorguen al Sistema;
+*XI.- Informar a la Junta de Gobierno sobre la existencia de herencias, legados o donaciones que se otorguen al Sistema;*
 
-XII.- Proponer al Gobernador del Estado los miembros que integren el Patronato del Sistema, y
+*XII.- Proponer al Gobernador del Estado los miembros que integren el Patronato del Sistema, y*
 
-XIII.- Las demás que le confieran los ordenamientos legales y la Junta de Gobierno.
+*XIII.- Las demás que le confieran los ordenamientos legales y la Junta de Gobierno.*
 
 *OBSERVACIÓN GENERAL.- En el ARTÍCULO ÚNICO del Decreto No. 534, prevé la reforma de la fracción VII y se recorren las fracciones subsecuentes; sin embargo, dentro del cuerpo de dicho Decreto, se observa también la reforma al párrafo inicial y la adecuación de la numeración de las subsecuentes fracciones. Sin que a la fecha exista fe de erratas al respecto.*
 
 *REFORMA VIGENTE.- Reformado el párrafo primero y las fracciones IV, VI, VIII y IX, así como derogada la fracción II por artículo único del Decreto No. 2423, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5298, de fecha 2015/06/17. Vigencia: 2015/06/17. Antes decía: Corresponden al Presidente o Presidenta del Sistema, las siguientes facultades:*
 
-II.- Presidir la Junta de Gobierno;
+*II.- Presidir la Junta de Gobierno;*
 
-IV.- Ejecutar o en su caso delegar los acuerdos de la Junta de Gobierno al Director General del Sistema o en las personas que para tal efecto elija indicando el tiempo y alcances de tales facultades;
+*IV.- Ejecutar o en su caso delegar los acuerdos de la Junta de Gobierno al Director General del Sistema o en las personas que para tal efecto elija indicando el tiempo y alcances de tales facultades;*
 
-VI.- Proponer a la Junta de Gobierno el reglamento interno así como sus modificaciones;
+*VI.- Proponer a la Junta de Gobierno el reglamento interno así como sus modificaciones;*
 
-VIII.- Proponer la designación y remoción de los servidores públicos superiores;
+*VIII.- Proponer la designación y remoción de los servidores públicos superiores;*
 
-IX.- Proponer la designación y remoción de los funcionarios de mandos medios, así como sus sueldos, prestaciones y demás establecidas en sus estatutos;
+*IX.- Proponer la designación y remoción de los funcionarios de mandos medios, así como sus sueldos, prestaciones y demás establecidas en sus estatutos;*
 
 *OBSERVACIÓN.- En el Decreto No. 2423 menciona que se reforma de manera integral el presente artículo; sin embargo, de la lectura se observa que se trata de una reforma al párrafo inicial y fracciones IV, VI,VIII y IX.*
 
@@ -1003,43 +1003,43 @@ Cuando exista cambio de la persona titular del Poder Ejecutivo, procederá el no
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma la fracción II y último párrafo, y se adiciona una fracción VI, por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO \*29.- La persona titular del Poder Ejecutivo del Estado nombrará a quien será titular de la Dirección General, o previo acuerdo con la Coordinación del Sector, dicha designación quedará a cargo de la Junta de Gobierno.*
+*REFORMA VIGENTE.- Se reforma la fracción II y último párrafo, y se adiciona una fracción VI, por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO 29.- La persona titular del Poder Ejecutivo del Estado nombrará a quien será titular de la Dirección General, o previo acuerdo con la Coordinación del Sector, dicha designación quedará a cargo de la Junta de Gobierno.*
 
-Para ser titular de la Dirección General del Sistema se deberán de satisfacer los requisitos siguientes:
+*Para ser titular de la Dirección General del Sistema se deberán de satisfacer los requisitos siguientes:*
 
-I.- …
+*I.- …*
 
-II.- Estar en pleno ejercicio de sus derechos y no tener alguno de los impedimentos señalados en las fracciones II, III y IV, del Artículo 81 de la Ley Orgánica de la Administración Pública del Estado de Morelos;
+*II.- Estar en pleno ejercicio de sus derechos y no tener alguno de los impedimentos señalados en las fracciones II, III y IV, del Artículo 81 de la Ley Orgánica de la Administración Pública del Estado de Morelos;*
 
-III.- …
+*III.- …*
 
-IV.- …
+*IV.- …*
 
-V.- …
+*V.- …*
 
-Cuando exista cambio de titular del Poder Ejecutivo, procederá el nombramiento de quien será titular de la Dirección General, excepto en el caso de que, quien se encuentre en el cargo, sea nombrado por un periodo más, de acuerdo con los requisitos que preceden.
+*Cuando exista cambio de titular del Poder Ejecutivo, procederá el nombramiento de quien será titular de la Dirección General, excepto en el caso de que, quien se encuentre en el cargo, sea nombrado por un periodo más, de acuerdo con los requisitos que preceden.*
 
 *OBSERVACIÓN GENERAL.- En el ARTÍCULO ÚNICO del Decreto No. 534, únicamente se prevé la reforma de la fracción II y al último párrafo, y adición de la fracción VI; sin embargo, dentro del cuerpo de dicho Decreto, se observa también la reforma al párrafo primero y segundo. Sin que a la fecha exista fe de erratas al respecto.*
 
-*REFORMA VIGENTE.- Se Reforman el primer y segundo párrafo, fracción I, y último párrafo del Artículo 29 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 1229, publicado en el Periódico Oficial “Tierra y Libertad” No. 6235, de fecha 2023/09/27. Vigencia: 2023/09/28. Antes decía: ARTÍCULO \*29.- El Gobernador del Estado nombrará al Director General, o previo acuerdo con el Coordinador del Sector, dicha designación quedará a cargo de la Junta de Gobierno.*
+*REFORMA VIGENTE.- Se Reforman el primer y segundo párrafo, fracción I, y último párrafo del Artículo 29 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 1229, publicado en el Periódico Oficial “Tierra y Libertad” No. 6235, de fecha 2023/09/27. Vigencia: 2023/09/28. Antes decía: ARTÍCULO 29.- El Gobernador del Estado nombrará al Director General, o previo acuerdo con el Coordinador del Sector, dicha designación quedará a cargo de la Junta de Gobierno.*
 
-Para ser Director General del Sistema se deberán de satisfacer los requisitos siguientes:
+*Para ser Director General del Sistema se deberán de satisfacer los requisitos siguientes:*
 
-I.- Ser ciudadano mexicano, preferentemente morelense por nacimiento o por residencia; en este último caso, haber residido en la Entidad un mínimo de diez años anteriores a la fecha del nombramiento;
+*I.- Ser ciudadano mexicano, preferentemente morelense por nacimiento o por residencia; en este último caso, haber residido en la Entidad un mínimo de diez años anteriores a la fecha del nombramiento;*
 
-II. a la V.- …
+*II. a la V.- …*
 
-Cuando exista cambio de titular del Poder Ejecutivo, procederá el nombramiento de un nuevo Director General, excepto en el caso de que, quien se encuentre en el cargo, sea nombrado por un periodo más, de acuerdo con los requisitos que proceden.
+*Cuando exista cambio de titular del Poder Ejecutivo, procederá el nombramiento de un nuevo Director General, excepto en el caso de que, quien se encuentre en el cargo, sea nombrado por un periodo más, de acuerdo con los requisitos que proceden.*
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 2423, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5298, de fecha 2015/06/17. Vigencia: 2015/06/17. Antes decía: Al frente del Sistema habrá un Director General designado y removido, libremente por el Gobernador del Estado, el cual deberá de reunir los siguientes requisitos:*
 
-I.- Ser ciudadano mexicano, en pleno goce de sus derechos;
+*I.- Ser ciudadano mexicano, en pleno goce de sus derechos;*
 
-II.- Poseer título profesional a nivel licenciatura;
+*II.- Poseer título profesional a nivel licenciatura;*
 
-III.- Contar con experiencia en materia administrativa y de asistencia social, y
+*III.- Contar con experiencia en materia administrativa y de asistencia social, y*
 
-IV.- Tener cuando menos treinta años de edad al día de su nombramiento.
+*IV.- Tener cuando menos treinta años de edad al día de su nombramiento.*
 
 ###### ARTÍCULO 30.
 
@@ -1075,83 +1075,83 @@ XIII.- Las demás que les confieran esta Ley, la Ley Orgánica de la Administrac
 
 *REFORMA VIGENTE. -Se reforma la fracción XIII del artículo 30 por ARTÍCULO ÚNICO del DECRETO No.1180, publicado en el Periódico Oficial “Tierra y Libertad” número 6611 de fecha 2026/10/07. Vigencia: 2026/10/08. Antes Decía: Artículo 30. …*
 
-I.a la XII.- …
+*I.a la XII.- …*
 
-XIII.- Las demás que les confieran esta Ley, la Ley Orgánica de la Administración Pública para el Estado Libre y Soberano de Morelos, el Estatuto Orgánico y la Junta de Gobierno.
+*XIII.- Las demás que les confieran esta Ley, la Ley Orgánica de la Administración Pública para el Estado Libre y Soberano de Morelos, el Estatuto Orgánico y la Junta de Gobierno.*
 
-*REFORMA VIGENTE.- Se reforma el párrafo inicial y las fracciones VI, X, XI y XIII, por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO \*30.- La persona titular de la Dirección General, además de las atribuciones que se señalan en el artículo 84 de la Ley Orgánica de la Administración Pública del Estado de Morelos, tendrá las siguientes:*
+*REFORMA VIGENTE.- Se reforma el párrafo inicial y las fracciones VI, X, XI y XIII, por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO 30.- La persona titular de la Dirección General, además de las atribuciones que se señalan en el artículo 84 de la Ley Orgánica de la Administración Pública del Estado de Morelos, tendrá las siguientes:*
 
-I.- a la V.- …
+*I.- a la V.- …*
 
-VI.- Acordar con el Presidente o la Presidenta los nombramientos, cambios y licencias de los funcionarios de mandos medios, así como sus sueldos y demás prestaciones, de acuerdo a las asignaciones globales de presupuesto de gasto corriente aprobado por el mismo órgano;
+*VI.- Acordar con el Presidente o la Presidenta los nombramientos, cambios y licencias de los funcionarios de mandos medios, así como sus sueldos y demás prestaciones, de acuerdo a las asignaciones globales de presupuesto de gasto corriente aprobado por el mismo órgano;*
 
-VII.- a la IX.- …
+*VII.- a la IX.- …*
 
-X.- Estructurar y aplicar los mecanismos de evaluación que hagan sobresalir la eficiencia y eficacia con las cuales desarrolla sus actividades el Sistema, y presentar a la Junta de Gobierno, cuando menos dos veces al año, la evaluación de gestión en la forma detallada que haya acordado con la misma y atendiendo las recomendaciones del Comisario Público;
+*X.- Estructurar y aplicar los mecanismos de evaluación que hagan sobresalir la eficiencia y eficacia con las cuales desarrolla sus actividades el Sistema, y presentar a la Junta de Gobierno, cuando menos dos veces al año, la evaluación de gestión en la forma detallada que haya acordado con la misma y atendiendo las recomendaciones del Comisario Público;*
 
-XI.- Suscribir, cuando así lo requiera el régimen laboral del propio Sistema, los contratos individuales y colectivos que rijan las relaciones de trabajo de este con sus trabajadores;
+*XI.- Suscribir, cuando así lo requiera el régimen laboral del propio Sistema, los contratos individuales y colectivos que rijan las relaciones de trabajo de este con sus trabajadores;*
 
-XII.- …
+*XII.- …*
 
-XIII.- Las demás que les confieran esta Ley, la Ley Orgánica de la Administración Pública para el Estado Libre y Soberano de Morelos, el Estatuto Orgánico y la Junta de Gobierno.
+*XIII.- Las demás que les confieran esta Ley, la Ley Orgánica de la Administración Pública para el Estado Libre y Soberano de Morelos, el Estatuto Orgánico y la Junta de Gobierno.*
 
-*REFORMA VIGENTE.- Se Reforma el Artículo 30 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 1229, publicado en el Periódico Oficial “Tierra y Libertad” No. 6235, de fecha 2023/09/27. Vigencia: 2023/09/28. Antes decía: ARTÍCULO \*30.- El Director General, además de las atribuciones que se señalan en el artículo 84 de la Ley Orgánica de la Administración Pública del Estado de Morelos, tendrá las siguientes:*
+*REFORMA VIGENTE.- Se Reforma el Artículo 30 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 1229, publicado en el Periódico Oficial “Tierra y Libertad” No. 6235, de fecha 2023/09/27. Vigencia: 2023/09/28. Antes decía: ARTÍCULO 30.- El Director General, además de las atribuciones que se señalan en el artículo 84 de la Ley Orgánica de la Administración Pública del Estado de Morelos, tendrá las siguientes:*
 
-I. a la XIII.- …
+*I. a la XIII.- …*
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 2423, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5298, de fecha 2015/06/17. Vigencia: 2015/06/17. Antes decía: El Director tendrá las siguientes facultades y obligaciones:*
 
-I.- Ejecutar los acuerdos y disposiciones de la Junta de Gobierno, y dictar las medidas necesarias para su cumplimiento, e informarle sobre su avance;
+*I.- Ejecutar los acuerdos y disposiciones de la Junta de Gobierno, y dictar las medidas necesarias para su cumplimiento, e informarle sobre su avance;*
 
-II.- Presentar a la Junta de Gobierno, los informes y estados financieros bimestrales, acompañados de los comentarios que estime pertinentes a los reportes, informes y recomendaciones que al efecto formule el Comisario;
+*II.- Presentar a la Junta de Gobierno, los informes y estados financieros bimestrales, acompañados de los comentarios que estime pertinentes a los reportes, informes y recomendaciones que al efecto formule el Comisario;*
 
-III.- Someter a aprobación de la Junta de Gobierno, los planes de trabajo, los presupuestos de egresos e ingresos, y los estados financieros anuales del Sistema;
+*III.- Someter a aprobación de la Junta de Gobierno, los planes de trabajo, los presupuestos de egresos e ingresos, y los estados financieros anuales del Sistema;*
 
-IV.- Presentar ante la Junta de Gobierno el informe anual de actividades;
+*IV.- Presentar ante la Junta de Gobierno el informe anual de actividades;*
 
-V.- Proponer a la Junta de Gobierno la designación y remoción de los servidores públicos superiores con acuerdo del Presidente o Presidenta del Sistema;
+*V.- Proponer a la Junta de Gobierno la designación y remoción de los servidores públicos superiores con acuerdo del Presidente o Presidenta del Sistema;*
 
-VI.- Fijar y ajustar los precios de bienes y servicios que produzcan o preste el Sistema, con autorización de la dependencia correspondiente;
+*VI.- Fijar y ajustar los precios de bienes y servicios que produzcan o preste el Sistema, con autorización de la dependencia correspondiente;*
 
-VII.- Cumplir y hacer cumplir la legislación, Estatuto Orgánico y las demás disposiciones aplicables al Sistema;
+*VII.- Cumplir y hacer cumplir la legislación, Estatuto Orgánico y las demás disposiciones aplicables al Sistema;*
 
-VIII.- Expedir o autorizar la expedición de nombramientos del personal y llevar las relaciones laborales de acuerdo con las disposiciones legales;
+*VIII.- Expedir o autorizar la expedición de nombramientos del personal y llevar las relaciones laborales de acuerdo con las disposiciones legales;*
 
-IX.- Presentar ante la Junta de Gobierno las modificaciones al Estatuto Orgánico y la organización general del Sistema para su aprobación;
+*IX.- Presentar ante la Junta de Gobierno las modificaciones al Estatuto Orgánico y la organización general del Sistema para su aprobación;*
 
-X.- Designar y remover, previo acuerdo con el Presidente o la Presidenta a los funcionarios de mandos medios, aprobar sus sueldos y prestaciones, y las demás establecidas en sus estatutos, así como concederles las licencias que procedan;
+*X.- Designar y remover, previo acuerdo con el Presidente o la Presidenta a los funcionarios de mandos medios, aprobar sus sueldos y prestaciones, y las demás establecidas en sus estatutos, así como concederles las licencias que procedan;*
 
-XI.- Proporcionar a la instancia de control las facilidades y el apoyo técnico administrativo que requiera para su eficiente funcionamiento;
+*XI.- Proporcionar a la instancia de control las facilidades y el apoyo técnico administrativo que requiera para su eficiente funcionamiento;*
 
-XII.- Administrar, planear, dirigir y controlar el funcionamiento del Sistema;
+*XII.- Administrar, planear, dirigir y controlar el funcionamiento del Sistema;*
 
-XIII.- Celebrar los convenios, contratos y actos jurídicos que sean indispensables para el cumplimiento de los objetivos del Sistema;
+*XIII.- Celebrar los convenios, contratos y actos jurídicos que sean indispensables para el cumplimiento de los objetivos del Sistema;*
 
-XIV.- Coordinar y supervisar que las adquisiciones se hagan en el ámbito de su competencia conforme a la normatividad aplicable, atendiendo el origen de los recursos;
+*XIV.- Coordinar y supervisar que las adquisiciones se hagan en el ámbito de su competencia conforme a la normatividad aplicable, atendiendo el origen de los recursos;*
 
-XV.- Representar al organismo descentralizado ante toda clase de autoridades y personas de derecho público o privado, con todas las facultades, aún aquellas que requieran autorización especial, que corresponden a los apoderados generales para pleitos y cobranzas, actos de administración y de riguroso dominio en los términos del Artículo 2008 del Código Civil para el Estado Libre y Soberano de Morelos;
+*XV.- Representar al organismo descentralizado ante toda clase de autoridades y personas de derecho público o privado, con todas las facultades, aún aquellas que requieran autorización especial, que corresponden a los apoderados generales para pleitos y cobranzas, actos de administración y de riguroso dominio en los términos del Artículo 2008 del Código Civil para el Estado Libre y Soberano de Morelos;*
 
-XVI.- Otorgar, sustituir y revocar poderes generales y especiales, con todas las facultades, aún las que requieran cláusula especial, los cuales deberán inscribirse en el registro público de organismos descentralizados;
+*XVI.- Otorgar, sustituir y revocar poderes generales y especiales, con todas las facultades, aún las que requieran cláusula especial, los cuales deberán inscribirse en el registro público de organismos descentralizados;*
 
-XVII.- Resolver los recursos administrativos que conforme a las disposiciones legales y reglamentarias les correspondan;
+*XVII.- Resolver los recursos administrativos que conforme a las disposiciones legales y reglamentarias les correspondan;*
 
-XVIII.- Participar con voz y voto en las sesiones del Consejo Estatal para la Prevención y Asistencia contra la Violencia Intrafamiliar;
+*XVIII.- Participar con voz y voto en las sesiones del Consejo Estatal para la Prevención y Asistencia contra la Violencia Intrafamiliar;*
 
-XIX.- Coordinar, organizar y delegar funciones en el programa “Fuerza de Tarea Popocatépetl”;
+*XIX.- Coordinar, organizar y delegar funciones en el programa “Fuerza de Tarea Popocatépetl”;*
 
-XX.- Implementar y aplicar los controles necesarios para asegurar la calidad de los programas y de la prestación de los servicios que ofrece el Sistema;
+*XX.- Implementar y aplicar los controles necesarios para asegurar la calidad de los programas y de la prestación de los servicios que ofrece el Sistema;*
 
-XXI.- Suscribir, otorgar y endosar títulos de crédito;
+*XXI.- Suscribir, otorgar y endosar títulos de crédito;*
 
-XXII.- Presentar denuncias y formular querellas y otorgar perdón; ejercitar y desistirse de acciones judiciales aún las del juicio de amparo, y formular y absolver posiciones;
+*XXII.- Presentar denuncias y formular querellas y otorgar perdón; ejercitar y desistirse de acciones judiciales aún las del juicio de amparo, y formular y absolver posiciones;*
 
-XXIII.- Emitir opinión ante otras dependencias sobre la expedición de permisos licencias o autorizaciones que soliciten personas físicas o morales cuya actividad u objeto sea la asistencia social;
+*XXIII.- Emitir opinión ante otras dependencias sobre la expedición de permisos licencias o autorizaciones que soliciten personas físicas o morales cuya actividad u objeto sea la asistencia social;*
 
-XXIV.- Emitir constancias de acreditación de funciones a instituciones de asistencia social privada, y
+*XXIV.- Emitir constancias de acreditación de funciones a instituciones de asistencia social privada, y*
 
-XXV.- Las demás que confieran las disposiciones legales aplicables.
+*XXV.- Las demás que confieran las disposiciones legales aplicables.*
 
-Para el mejor desarrollo de sus funciones, el Director General podrá delegar facultades en funcionarios subalternos, sin que implique la pérdida de su ejercicio directo. Son facultades indelegables, las contenidas en las fracciones I, VII, IX, XI, XII, XIV, XVIII, XIX, XX y XXII del artículo que antecede.
+*Para el mejor desarrollo de sus funciones, el Director General podrá delegar facultades en funcionarios subalternos, sin que implique la pérdida de su ejercicio directo. Son facultades indelegables, las contenidas en las fracciones I, VII, IX, XI, XII, XIV, XVIII, XIX, XX y XXII del artículo que antecede.*
 
 ###### ARTÍCULO 31.
 
@@ -1163,51 +1163,51 @@ Las funciones de la persona titular de la Comisaría Pública serán las de eval
 
 *REFORMA VIGENTE.- Se reforma el artículo 31 por ARTÍCULO ÚNICO del DECRETO No.1180, publicado en el Periódico Oficial “Tierra y Libertad” número 6611 de fecha 2026/10/07. Vigencia: 2026/10/08. Antes Decía: Articulo 31. El Sistema tendrá un órgano de vigilancia, el cual estará integrado por una persona titular de la Comisaría Pública, propietaria y una suplente, designadas por la Secretaría de la Contraloría del Poder Ejecutivo del Estado de Morelos, en términos de lo aplicable por el capítulo tercero, título cuarto de la Ley Orgánica de la Administración Pública para el Estado Libre y Soberano de Morelos.*
 
-Las funciones de la persona titular de la Comisaría Pública serán las de evaluar, vigilar y dar seguimiento a las actividades administrativas del organismo, realizar los estudios sobre la eficiencia con la cual se ejerzan los recursos financieros del Sistema, para ello solicitará la información necesaria; lo anterior, sin menoscabo de las tareas específicas que le asigne la Secretaría de la Contraloría del Poder Ejecutivo del estado de Morelos, así como las demás que establezca el Reglamento Interior de dicha Secretaría.
+*Las funciones de la persona titular de la Comisaría Pública serán las de evaluar, vigilar y dar seguimiento a las actividades administrativas del organismo, realizar los estudios sobre la eficiencia con la cual se ejerzan los recursos financieros del Sistema, para ello solicitará la información necesaria; lo anterior, sin menoscabo de las tareas específicas que le asigne la Secretaría de la Contraloría del Poder Ejecutivo del estado de Morelos, así como las demás que establezca el Reglamento Interior de dicha Secretaría.*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO \*31.- El Sistema tendrá un órgano de vigilancia, el cual estará integrado por una persona titular de la Comisaría Pública, propietaria y una suplente, designadas por la Secretaría de la Contraloría del Poder Ejecutivo del Estado de Morelos, en términos del artículo 67 de la Ley Orgánica de la Administración Pública del Estado de Morelos.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO 31.- El Sistema tendrá un órgano de vigilancia, el cual estará integrado por una persona titular de la Comisaría Pública, propietaria y una suplente, designadas por la Secretaría de la Contraloría del Poder Ejecutivo del Estado de Morelos, en términos del artículo 67 de la Ley Orgánica de la Administración Pública del Estado de Morelos.*
 
-…
+*…*
 
 *OBSERVACIÓN GENERAL.- En el ARTÍCULO ÚNICO del Decreto No. 534, precisa la reforma integral del presente artículo; sin embargo, dentro del cuerpo de dicho Decreto, se observa que únicamente se reforma el párrafo inicial. Sin que a la fecha exista fe de erratas al respecto.*
 
-*REFORMA VIGENTE.- Se Reforma el Artículo 31 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 1229, publicado en el Periódico Oficial “Tierra y Libertad” No. 6235, de fecha 2023/09/27. Vigencia: 2023/09/28. Antes decía: Artículo \*31.- El Sistema tendrá un órgano de vigilancia, el cual estará integrado por un Comisario Público propietario y un suplente, designados por la Secretaría de la Contraloría del Poder Ejecutivo del Estado de Morelos, en términos del artículo 67 de la Ley Orgánica de la Administración Pública del Estado de Morelos.*
+*REFORMA VIGENTE.- Se Reforma el Artículo 31 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 1229, publicado en el Periódico Oficial “Tierra y Libertad” No. 6235, de fecha 2023/09/27. Vigencia: 2023/09/28. Antes decía: Artículo 31.- El Sistema tendrá un órgano de vigilancia, el cual estará integrado por un Comisario Público propietario y un suplente, designados por la Secretaría de la Contraloría del Poder Ejecutivo del Estado de Morelos, en términos del artículo 67 de la Ley Orgánica de la Administración Pública del Estado de Morelos.*
 
-Las funciones de Comisario Público serán las de evaluar, vigilar y dar seguimiento a las actividades administrativas del organismo, realizar los estudios sobre la eficiencia con la cual se ejerzan los recursos financieros del Sistema, para ello solicitará la información necesaria; lo anterior, sin menoscabo de las tareas específicas que le asigne la Secretaría de la Contraloría del Poder Ejecutivo del estado de Morelos, así como las demás que establezca el Reglamento Interior de dicha Secretaría.
+*Las funciones de Comisario Público serán las de evaluar, vigilar y dar seguimiento a las actividades administrativas del organismo, realizar los estudios sobre la eficiencia con la cual se ejerzan los recursos financieros del Sistema, para ello solicitará la información necesaria; lo anterior, sin menoscabo de las tareas específicas que le asigne la Secretaría de la Contraloría del Poder Ejecutivo del estado de Morelos, así como las demás que establezca el Reglamento Interior de dicha Secretaría.*
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 2423, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5298, de fecha 2015/06/17. Vigencia: 2015/06/17. Antes decía: El órgano de vigilancia estará a cargo de un Comisario Público que será designado por la Contraloría General del Estado y tendrá a su cargo las siguientes funciones:*
 
-I.- Efectuará actos de supervisión, inspección y vigilancia de las actuaciones, actividades, recursos y programas del Sistema, con el fin de verificar que los mismos se cumplen conforme a las disposiciones legales aplicables y bajo los principios de eficiencia y probidad;
+*I.- Efectuará actos de supervisión, inspección y vigilancia de las actuaciones, actividades, recursos y programas del Sistema, con el fin de verificar que los mismos se cumplen conforme a las disposiciones legales aplicables y bajo los principios de eficiencia y probidad;*
 
-II.- Asesorar al Subcomité para el Control de las Adquisiciones del Sistema, debiendo, en todo momento, vigilar que la normatividad aplicable sea cumplida;
+*II.- Asesorar al Subcomité para el Control de las Adquisiciones del Sistema, debiendo, en todo momento, vigilar que la normatividad aplicable sea cumplida;*
 
-III.- Desahogar toda clase de diligencias de carácter administrativo, preventivo o correctivo; requerir comparecencias, informes, datos o documentos de cualquier área administrativa del Sistema;
+*III.- Desahogar toda clase de diligencias de carácter administrativo, preventivo o correctivo; requerir comparecencias, informes, datos o documentos de cualquier área administrativa del Sistema;*
 
-IV.- Recibir quejas o denuncias que se formulen en contra de cualquier servidor público adscrito al Sistema;
+*IV.- Recibir quejas o denuncias que se formulen en contra de cualquier servidor público adscrito al Sistema;*
 
-V.- Formular sus planes y programas de trabajo con base en las políticas y lineamientos que para tal efecto dicte la Secretaría de la Contraloría del Estado;
+*V.- Formular sus planes y programas de trabajo con base en las políticas y lineamientos que para tal efecto dicte la Secretaría de la Contraloría del Estado;*
 
-VI.- Vigilar el desempeño eficaz, eficiente, honesto y reservado de los servidores públicos adscritos a su cargo;
+*VI.- Vigilar el desempeño eficaz, eficiente, honesto y reservado de los servidores públicos adscritos a su cargo;*
 
-VII.- Rendir los informes y reportes que le requiera la Secretaría de Contraloría del Estado y turnar aquellos asuntos que impliquen presunción de responsabilidades administrativas, debidamente integrados, a la citada dependencia estatal;
+*VII.- Rendir los informes y reportes que le requiera la Secretaría de Contraloría del Estado y turnar aquellos asuntos que impliquen presunción de responsabilidades administrativas, debidamente integrados, a la citada dependencia estatal;*
 
-VIII.- Informar al Presidente o la Presidenta y al Director General los resultados de las acciones de supervisión y vigilancia;
+*VIII.- Informar al Presidente o la Presidenta y al Director General los resultados de las acciones de supervisión y vigilancia;*
 
-IX.- Recomendar a la Junta de Gobierno, al Presidente o a la Presidenta del Sistema y al Director General, las medidas preventivas y correctivas que sean convenientes para el mejoramiento del mismo;
+*IX.- Recomendar a la Junta de Gobierno, al Presidente o a la Presidenta del Sistema y al Director General, las medidas preventivas y correctivas que sean convenientes para el mejoramiento del mismo;*
 
-X.- Asistir a las sesiones de la Junta de Gobierno;
+*X.- Asistir a las sesiones de la Junta de Gobierno;*
 
-XI.- Formular observaciones y recomendaciones derivadas de los resultados de supervisiones, auditorías y evaluaciones practicadas a las áreas y programas;
+*XI.- Formular observaciones y recomendaciones derivadas de los resultados de supervisiones, auditorías y evaluaciones practicadas a las áreas y programas;*
 
-XII.- Vigilar el establecimiento de compromisos de acción y planes de trabajo para corregir irregularidades, fallas e inconsistencias en la operación y funcionamiento de la institución;
+*XII.- Vigilar el establecimiento de compromisos de acción y planes de trabajo para corregir irregularidades, fallas e inconsistencias en la operación y funcionamiento de la institución;*
 
-XIII.- Dirigir y coordinar los procesos de entrega-recepción, así como elaboración de actas administrativas que se levanten con motivo de la sustitución de servidores públicos de mandos medios y superiores del sistema;
+*XIII.- Dirigir y coordinar los procesos de entrega-recepción, así como elaboración de actas administrativas que se levanten con motivo de la sustitución de servidores públicos de mandos medios y superiores del sistema;*
 
-XIV.- Emitir opiniones en el ámbito de su competencia a las áreas del Sistema que lo soliciten, sobre el contenido de convenios, bases de licitación para concursos, contratos y aquellos actos significativos que representen ingresos y egresos;
+*XIV.- Emitir opiniones en el ámbito de su competencia a las áreas del Sistema que lo soliciten, sobre el contenido de convenios, bases de licitación para concursos, contratos y aquellos actos significativos que representen ingresos y egresos;*
 
-XV.- Proponer a la Dirección General medidas de modernización y simplificación administrativa, para mejorar la eficiencia de la administración de los recursos y la eficacia en el cumplimiento de sus objetivos, y
+*XV.- Proponer a la Dirección General medidas de modernización y simplificación administrativa, para mejorar la eficiencia de la administración de los recursos y la eficacia en el cumplimiento de sus objetivos, y*
 
-XVI.- Las demás que le confieran las disposiciones legales aplicables.
+*XVI.- Las demás que le confieran las disposiciones legales aplicables.*
 
 ###### ARTÍCULO 32.
 
@@ -1259,21 +1259,21 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por artículo segundo del Decreto No. 242, publicado en el Periódico Oficial “Tierra y Libertad” No. 5707, de fecha 2019/05/22. Vigencia: 2019/05/23. Antes decía: La Fiscalía General del Estado de Morelos, a través de la Procuraduría de Protección de Niñas, Niños y Adolescentes y la Familia, ejercerá las siguientes atribuciones en materia de asistencia social:*
 
-I.- Integrará el Sistema Estatal de Asistencia Social a que refiere el artículo 7 de la presente Ley;
+*I.- Integrará el Sistema Estatal de Asistencia Social a que refiere el artículo 7 de la presente Ley;*
 
-II.- Operar establecimientos de asistencia social en beneficio de menores en estado de abandono o maltrato, de adultos mayores desamparados, personas con discapacidad mental o física y mujeres receptoras de violencia familiar;
+*II.- Operar establecimientos de asistencia social en beneficio de menores en estado de abandono o maltrato, de adultos mayores desamparados, personas con discapacidad mental o física y mujeres receptoras de violencia familiar;*
 
-III.- Prestar servicios de asistencia psicológica, representación jurídica y de orientación social a menores, personas receptoras de violencia familiar y víctimas de delitos sexuales, adultos mayores y personas con discapacidad sin recursos;
+*III.- Prestar servicios de asistencia psicológica, representación jurídica y de orientación social a menores, personas receptoras de violencia familiar y víctimas de delitos sexuales, adultos mayores y personas con discapacidad sin recursos;*
 
-IV.- Fomentar acciones de paternidad responsable que propicien la preservación de los derechos de los menores a la satisfacción de sus necesidades y a la salud física y mental;
+*IV.- Fomentar acciones de paternidad responsable que propicien la preservación de los derechos de los menores a la satisfacción de sus necesidades y a la salud física y mental;*
 
-V.- Apoyar el ejercicio de la tutela de los incapaces, que corresponda al Estado, en los términos del Código Familiar para el Estado Libre y Soberano de Morelos;
+*V.- Apoyar el ejercicio de la tutela de los incapaces, que corresponda al Estado, en los términos del Código Familiar para el Estado Libre y Soberano de Morelos;*
 
-VI.- Poner a disposición del Ministerio Público los elementos a su alcance en la protección de incapaces en los procedimientos civiles y familiares que les afecten, de acuerdo con las disposiciones legales correspondientes;
+*VI.- Poner a disposición del Ministerio Público los elementos a su alcance en la protección de incapaces en los procedimientos civiles y familiares que les afecten, de acuerdo con las disposiciones legales correspondientes;*
 
-VII.- Ejercer los servicios de representación jurídica que para los efectos de esta Ley se requieran; y
+*VII.- Ejercer los servicios de representación jurídica que para los efectos de esta Ley se requieran; y*
 
-VIII.- Las demás que establezcan las disposiciones aplicables en la materia.
+*VIII.- Las demás que establezcan las disposiciones aplicables en la materia.*
 
 *REFORMA SIN VIGENCIA.- Adicionado por artículo segundo del Decreto No. 3248, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5611 Alcance, de fecha 2018/07/11. Vigencia: 2018/07/12.*
 
@@ -1291,7 +1291,7 @@ Las personas que integren este Consejo no tendrán remuneración alguna.
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO 37.- …*
 
-Los integrantes de este Consejo no tendrán remuneración alguna.
+*Los integrantes de este Consejo no tendrán remuneración alguna.*
 
 *OBSERVACIÓN GENERAL.- En el ARTÍCULO ÚNICO del Decreto No. 534, precisa la reforma integral del presente artículo; sin embargo, dentro del cuerpo de dicho Decreto, se observa que únicamente se reforma el párrafo segundo. Sin que a la fecha exista fe de erratas al respecto.*
 
@@ -1311,23 +1311,23 @@ Las personas a que se refiere las fracciones anteriores tendrán el cargo de man
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el párrafo final por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO \*38.- …*
+*REFORMA VIGENTE.- Se reforma el párrafo final por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO 38.- …*
 
-I.- a la IV.- …
+*I.- a la IV.- …*
 
-Los nombramientos a que se refiere las fracciones anteriores tendrán el cargo de honoríficos
+*Los nombramientos a que se refiere las fracciones anteriores tendrán el cargo de honoríficos*
 
 *REFORMA VIGENTE.- Se Reforman las fracciones II y III del Artículo 38 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 1229, publicado en el Periódico Oficial “Tierra y Libertad” No. 6235, de fecha 2023/09/27. Vigencia: 2023/09/28. Antes decía: Artículo 38.- …*
 
-I.- …
+*I.- …*
 
-II.- El Director General del Sistema;
+*II.- El Director General del Sistema;*
 
-III.- Un representante de la Secretaría de Salud, y
+*III.- Un representante de la Secretaría de Salud, y*
 
-IV.- Las 33 presidentas de los Sistemas Municipales para el Desarrollo Integral de la Familia.
+*IV.- Las 33 presidentas de los Sistemas Municipales para el Desarrollo Integral de la Familia.*
 
-…
+*…*
 
 ###### ARTÍCULO 39.
 
@@ -1351,13 +1351,13 @@ El Consejo Consultivo podrá sesionar con la asistencia de la mitad más uno de 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO \*40.- El Consejo Consultivo sesionará cada tres meses y sus integrantes durarán en su cargo el tiempo que se desempeñen como titulares del área respectiva.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO 40.- El Consejo Consultivo sesionará cada tres meses y sus integrantes durarán en su cargo el tiempo que se desempeñen como titulares del área respectiva.*
 
-El Consejo Consultivo podrá sesionar con la asistencia de la mitad más uno de sus integrantes y sus decisiones sólo tendrán validez cuando sean tomadas por la mayoría de los asistentes a la sesión. En caso de empate, la persona titular del Ejecutivo del Estado, a través quien presida el Sistema, tendrá voto de calidad.
+*El Consejo Consultivo podrá sesionar con la asistencia de la mitad más uno de sus integrantes y sus decisiones sólo tendrán validez cuando sean tomadas por la mayoría de los asistentes a la sesión. En caso de empate, la persona titular del Ejecutivo del Estado, a través quien presida el Sistema, tendrá voto de calidad.*
 
 *REFORMA VIGENTE.- Se Reforma el segundo párrafo del Artículo 40 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 1229, publicado en el Periódico Oficial “Tierra y Libertad” No. 6235, de fecha 2023/09/27. Vigencia: 2023/09/28. Antes decía: Articulo 40.- …*
 
-El Consejo Consultivo podrá sesionar con la asistencia de la mitad más uno de sus integrantes y sus decisiones sólo tendrán validez cuando sean tomadas por la mayoría de los asistentes a la sesión. En caso de empate, el Ejecutivo del Estado, a través del Presidente del Sistema tendrá voto de calidad.
+*El Consejo Consultivo podrá sesionar con la asistencia de la mitad más uno de sus integrantes y sus decisiones sólo tendrán validez cuando sean tomadas por la mayoría de los asistentes a la sesión. En caso de empate, el Ejecutivo del Estado, a través del Presidente del Sistema tendrá voto de calidad.*
 
 ###### ARTÍCULO 41.
 
@@ -1365,7 +1365,7 @@ La persona titular del Poder Ejecutivo, a través de quien presida el Sistema, t
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO \*41.- La persona titular del Poder Ejecutivo, a través de quien presida el Sistema, también presidirá el Consejo Consultivo, y la secretaría técnica estará a cargo de quien sea titular de la Dirección General del Sistema; quien podrá designar un representante, los demás integrantes del Consejo fungirán como vocales.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO 41.- La persona titular del Poder Ejecutivo, a través de quien presida el Sistema, también presidirá el Consejo Consultivo, y la secretaría técnica estará a cargo de quien sea titular de la Dirección General del Sistema; quien podrá designar un representante, los demás integrantes del Consejo fungirán como vocales.*
 
 *REFORMA VIGENTE.- Se Reforma el Artículo 41 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 1229, publicado en el Periódico Oficial “Tierra y Libertad” No. 6235, de fecha 2023/09/27. Vigencia: 2023/09/28. Antes decía: ARTÍCULO 41.- El Presidente del Consejo Consultivo lo será el Ejecutivo del Estado a través del Presidente o la Presidenta del Sistema, y el Secretario lo será el Director General del Sistema; este último podrá designar un representante, los demás integrantes del Consejo fungirán como vocales.*
 
@@ -1387,11 +1387,11 @@ III.- El Presupuesto de Egresos de esta entidad deberá incorporarse al Presupue
 
 *REFORMA VIGENTE.- Se reforma la fracción II por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO 42. …*
 
-I.- …
+*I.- …*
 
-II.- Se constituirá mediante decreto expedido por el Congreso del Estado, previa solicitud del Ayuntamiento correspondiente en el cual se especificarán su estructura, órganos de gobierno y funcionamiento, a fin de atender de manera prioritaria a los sujetos de asistencia social dentro de su competencia territorial, y
+*II.- Se constituirá mediante decreto expedido por el Congreso del Estado, previa solicitud del Ayuntamiento correspondiente en el cual se especificarán su estructura, órganos de gobierno y funcionamiento, a fin de atender de manera prioritaria a los sujetos de asistencia social dentro de su competencia territorial, y*
 
-III.- …
+*III.- …*
 
 ###### ARTÍCULO 43.
 
@@ -1467,15 +1467,15 @@ VII.- Otras actividades que coadyuven a la protección de la salud.
 
 *REFORMA VIGENTE.- Se reforman las fracciones I y II por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO 48.- …*
 
-I.- Promoción de hábitos de conducta y de valores que contribuyan a la prevención de las condiciones de vulnerabilidad de los sujetos de asistencia social;
+*I.- Promoción de hábitos de conducta y de valores que contribuyan a la prevención de las condiciones de vulnerabilidad de los sujetos de asistencia social;*
 
-II.- Incorporación, como auxiliares voluntarios, en la realización de tareas básicas de asistencia social y participación en determinadas actividades de operación de los servicios de salud en materia de asistencia social, bajo la dirección y control de las autoridades correspondientes;
+*II.- Incorporación, como auxiliares voluntarios, en la realización de tareas básicas de asistencia social y participación en determinadas actividades de operación de los servicios de salud en materia de asistencia social, bajo la dirección y control de las autoridades correspondientes;*
 
-III.- a la VII.- …
+*III.- a la VII.- …*
 
-CAPÍTULO \*VIII BIS
+*CAPÍTULO VIII BIS*
 
-DE LOS CENTROS DE ASISTENCIA SOCIAL
+*DE LOS CENTROS DE ASISTENCIA SOCIAL*
 
 *NOTAS:*
 
@@ -1489,11 +1489,11 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por artículo segundo del Decreto No. 242, publicado en el Periódico Oficial “Tierra y Libertad” No. 5707, de fecha 2019/05/22. Vigencia: 2019/05/23. Antes decía: Los Centros de Asistencia Social son los establecimientos, lugares o espacios que brindan instituciones públicas, privadas y asociaciones, para el cuidado alternativo o acogimiento residencial de niñas, niños y adolescentes sin cuidado parental o familiar, adultos mayores desamparados, personas con discapacidad mental o física y mujeres receptoras de violencia familiar, o cualquier otra persona en condiciones de vulnerabilidad.*
 
-Para el cumplimiento de sus atribuciones, así como lo previsto en esta Ley tanto el Sistema como la Fiscalía General del Estado de Morelos, a través de la Procuraduría de Protección de Niñas, Niños y Adolescentes y la Familia, podrán contar con Centros de Asistencia Social.
+*Para el cumplimiento de sus atribuciones, así como lo previsto en esta Ley tanto el Sistema como la Fiscalía General del Estado de Morelos, a través de la Procuraduría de Protección de Niñas, Niños y Adolescentes y la Familia, podrán contar con Centros de Asistencia Social.*
 
-Corresponde a la Procuraduría de Protección de Niñas, Niños y Adolescentes y la Familia, en coordinación con la Procuraduría de Protección Federal, la autorización, registro, certificación y supervisión de los Centros de Asistencia Social.
+*Corresponde a la Procuraduría de Protección de Niñas, Niños y Adolescentes y la Familia, en coordinación con la Procuraduría de Protección Federal, la autorización, registro, certificación y supervisión de los Centros de Asistencia Social.*
 
-Corresponde a la Procuraduría de Protección de Niñas, Niños y Adolescentes y la Familia, en coordinación con la Procuraduría de Protección Federal y demás instituciones a nivel Internacional, la implementación de familias de acogida a favor de niñas, niños y adolescentes del estado de Morelos.
+*Corresponde a la Procuraduría de Protección de Niñas, Niños y Adolescentes y la Familia, en coordinación con la Procuraduría de Protección Federal y demás instituciones a nivel Internacional, la implementación de familias de acogida a favor de niñas, niños y adolescentes del estado de Morelos.*
 
 *REFORMA SIN VIGENCIA.- Adicionado por artículo segundo del Decreto No. 3248, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5611 Alcance, de fecha 2018/07/11. Vigencia: 2018/07/12.*
 
@@ -1645,9 +1645,9 @@ Es obligación del Sistema poner a disposición de la ciudadanía la informació
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTICULO 65.- Es obligación del Sistema poner a disposición de los ciudadanos la información pública de oficio señalada por la Ley de Información Pública, Estadística y Protección de Datos Personales del Estado de Morelos.*
 
-CAPÍTULO \*XII
+*CAPÍTULO XII*
 
-DE LAS RESPONSABILIDADES
+*DE LAS RESPONSABILIDADES*
 
 *NOTAS:*
 
@@ -1659,7 +1659,7 @@ Serán consideradas como personal de mandos medios y superiores, a las personas 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO \*66.- Serán considerados como personal de mandos medios y superiores, a las personas titulares de la Dirección General, la Coordinación, las Direcciones y Subdirecciones de Área, las Jefaturas de Departamento, del manejo de fondos, los supervisores, los almacenistas, los administradores, los secretarios particulares y los auxiliares de unos y otros; todos ellos considerándose además como empleados de confianza.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO 66.- Serán considerados como personal de mandos medios y superiores, a las personas titulares de la Dirección General, la Coordinación, las Direcciones y Subdirecciones de Área, las Jefaturas de Departamento, del manejo de fondos, los supervisores, los almacenistas, los administradores, los secretarios particulares y los auxiliares de unos y otros; todos ellos considerándose además como empleados de confianza.*
 
 *REFORMA VIGENTE.- Adicionado por artículo único del Decreto No. 2423, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5298, de fecha 2015/06/17. Vigencia: 2015/06/17.*
 
@@ -1669,9 +1669,9 @@ Las personas integrantes de la Junta de Gobierno, los mandos medios y superiores
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO \*67.- Las personas integrantes de la Junta de Gobierno, los mandos medios y superiores, el resto del personal de confianza y los sindicalizados, que incurran en acciones u omisiones previstas en la Ley Estatal de Responsabilidades de los Servidores Públicos, serán sujetos a procedimientos administrativos y, en su caso, a las sanciones previstas en el Código Penal para el Estado de Morelos, si además hubieran incurrido en la comisión de conductas dolosas conforme a las disposiciones aplicables.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 534, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: ARTÍCULO 67.- Las personas integrantes de la Junta de Gobierno, los mandos medios y superiores, el resto del personal de confianza y los sindicalizados, que incurran en acciones u omisiones previstas en la Ley Estatal de Responsabilidades de los Servidores Públicos, serán sujetos a procedimientos administrativos y, en su caso, a las sanciones previstas en el Código Penal para el Estado de Morelos, si además hubieran incurrido en la comisión de conductas dolosas conforme a las disposiciones aplicables.*
 
-*REFORMA VIGENTE.- Se Reforma el Artículo 67 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 1229, publicado en el Periódico Oficial “Tierra y Libertad” No. 6235, de fecha 2023/09/27. Vigencia: 2023/09/28. Antes decía: ARTÍCULO \*67.- Los integrantes de la Junta de Gobierno, los mandos medios y superiores, el resto del personal de confianza y los sindicalizados, que incurran en acciones u omisiones previstas en la Ley Estatal de Responsabilidades de los Servidores Públicos, serán sujetos a procedimientos administrativos y, en su caso, a las sanciones previstas en el Código Penal para el Estado de Morelos, si además hubieran incurrido en la comisión de conductas dolosas conforme a las disposiciones aplicables.*
+*REFORMA VIGENTE.- Se Reforma el Artículo 67 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 1229, publicado en el Periódico Oficial “Tierra y Libertad” No. 6235, de fecha 2023/09/27. Vigencia: 2023/09/28. Antes decía: ARTÍCULO 67.- Los integrantes de la Junta de Gobierno, los mandos medios y superiores, el resto del personal de confianza y los sindicalizados, que incurran en acciones u omisiones previstas en la Ley Estatal de Responsabilidades de los Servidores Públicos, serán sujetos a procedimientos administrativos y, en su caso, a las sanciones previstas en el Código Penal para el Estado de Morelos, si además hubieran incurrido en la comisión de conductas dolosas conforme a las disposiciones aplicables.*
 
 *REFORMA SIN VIGENCIA.- Adicionado por artículo único del Decreto No. 2423, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5298, de fecha 2015/06/17. Vigencia: 2015/06/17.*
 

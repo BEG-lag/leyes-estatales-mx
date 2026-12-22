@@ -3,7 +3,7 @@ title: Ley de Revocación de Mandato del Estado de Zacatecas
 slug: zacatecas_ley_de_revocacion_de_mandato_del_estado_de_zacatecas
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2024-09-08'
+last_reform: '2024-09-07'
 articles: 59
 source: https://www.congresozac.gob.mx/65/ley&cual=374&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

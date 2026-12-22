@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-25'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Poncitlán, Jalisco para el ejercicio fiscal 2026
@@ -964,7 +966,7 @@ Las liquidaciones en efectivo de obligaciones y créditos fiscales, cuyo importe
 
 En todo lo no previsto por la presente ley, para su interpretación, se estará a lo dispuesto por las Leyes de Hacienda Municipal y las disposiciones legales federales y estatales en materia fiscal. De manera supletoria se estará a lo que señala el Código de Procedimientos Civiles del Estado de Jalisco, el Código Civil del Estado de Jalisco, el Código Penal del Estado de Jalisco y el Código de Comercio, cuando su aplicación no sea contraria a la naturaleza propia del Derecho Fiscal y la Jurisprudencia.
 
-###### Artículo 16.
+###### Articulo 16.
 
 El Municipio percibirá ingresos por los impuestos, contribuciones de mejora, derechos, productos y aprovechamientos no comprendidos en las fracciones de la Ley de Ingresos causados en ejercicios fiscales anteriores pendientes de liquidación de pago.
 

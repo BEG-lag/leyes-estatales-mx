@@ -4,15 +4,13 @@ slug: jalisco_ley_estatal_del_equilibrio_ecologico_y_la_proteccion_al_ambiente
 kind: ley
 jurisdiction: Jalisco
 last_reform: '2026-12-04'
-articles: 231
+articles: 234
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20Estatal%20del%20Equilibrio%20Ecol%C3%B3gico%20y%20la%20Protecci%C3%B3n%20al%20Ambiente-091226.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2026-12-04'
 ---
 
 # Ley Estatal del Equilibrio Ecológico y la Protección al Ambiente
@@ -421,7 +419,9 @@ El gobierno del estado y los gobiernos municipales, por conducto de las dependen
 
 ##### SECCIÓN SEGUNDA · De los instrumentos económicos
 
-Artículos 12. Los gobiernos del estado y de los municipios, en el ámbito de sus respectivas competencias, diseñarán, desarrollarán y aplicarán instrumentos económicos que incentiven el cumplimiento de los objetivos de la política ambiental, mediante los cuales se buscará:
+###### Artículo 12.
+
+Los gobiernos del estado y de los municipios, en el ámbito de sus respectivas competencias, diseñarán, desarrollarán y aplicarán instrumentos económicos que incentiven el cumplimiento de los objetivos de la política ambiental, mediante los cuales se buscará:
 
 I. Promover un cambio en la conducta de las personas que realicen actividades agropecuarias, industriales, comerciales y de servicios, de tal manera que la satisfacción de los intereses particulares sea compatible con la de los intereses colectivos de protección ambiental y de desarrollo sustentable;
 
@@ -829,7 +829,9 @@ XI. Establecer programas de movilidad escolar; y
 
 XII. Financiar programas y acciones tendientes a mejorar la calidad del aire.
 
-Artículo 41 Quarter. Los recursos del Fondo Ambiental se integrarán con:
+###### Artículo 41 Quarter.
+
+Los recursos del Fondo Ambiental se integrarán con:
 
 I. Las herencias, legados, cesión de derechos y donaciones que reciba;
 
@@ -1413,7 +1415,9 @@ Las estrategias y medidas de gestión que adopte el paisaje biocultural y que se
 
 #### Capítulo V · De los Corredores Biológicos
 
-Artículo 64-Ñ. Un corredor biológico es un espacio geográfico delimitado que proporciona conectividad entre paisajes, ecosistemas y hábitat, naturales o modificados, que asegura el mantenimiento de la diversidad biológica y los procesos ecológicos y evolutivos.
+###### Artículo 64-Ñ.
+
+Un corredor biológico es un espacio geográfico delimitado que proporciona conectividad entre paisajes, ecosistemas y hábitat, naturales o modificados, que asegura el mantenimiento de la diversidad biológica y los procesos ecológicos y evolutivos.
 
 ###### Artículo 64-O.
 
@@ -2561,7 +2565,7 @@ El Secretario General de Gobierno
 
 Lic. Enrique Romero González
 
-ARTICULOS TRANSITORIOS DEL DECRETO 18182
+**ARTICULOS TRANSITORIOS DEL DECRETO 18182**
 
 Artículo Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial El Estado de Jalisco.
 
@@ -2581,7 +2585,7 @@ Artículo Séptimo. El gobierno del estado, deberá publicar en el Periodo (sic)
 
 Artículo Octavo. Los criterios para definir el perfil de los prestadores de servicios estatales en materia de impacto ambiental y riesgo y los peritos y auditores ambientales, serán concertados por el ejecutivo del estado, mediante consulta a las instituciones académicas, colegios de profesionistas y organismos de investigación científica y tecnológica de la entidad.
 
-ARTICULOS TRANSITORIOS DEL DECRETO 18572
+**ARTICULOS TRANSITORIOS DEL DECRETO 18572**
 
 Primero. Las presentes reformas entrarán en vigor el día siguiente de su publicación en el Periódico Oficial El Estado de Jalisco.
 
@@ -2589,13 +2593,13 @@ Segundo. El término de seis meses que previene el artículo séptimo transitori
 
 Tercero. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 20682
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 20682**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO. Para los efectos de los recursos económicos con los cuales se constituirá el Fondo Estatal de Protección al Ambiente, el Ejecutivo del Estado en el presupuesto de egresos, deberá destinar una partida presupuestal que funcionará como base inicial del mismo, debiendo de incrementarse según los recursos con que se integra dicho Fondo.
 
-ARTICULOS TRANSITORIOS DEL DECRETO 20867
+**ARTICULOS TRANSITORIOS DEL DECRETO 20867**
 
 PRIMERO.- El presente decreto entrará en vigor a los 180 días siguientes, en que entre en vigor el Decreto de adición al artículo 4 y de reforma diversos artículos de la Constitución Política del Estado de Jalisco, relativas al derecho a la información pública, previa publicación en el periódico oficial “El Estado de Jalisco”, salvo lo establecido en los artículos siguientes.
 
@@ -2613,13 +2617,13 @@ SEPTIMO.- De no designarse las unidades de transparencia e información en el pl
 
 OCTAVO.- A la entrada en vigor del presente decreto, quedará abrogada la Ley de Transparencia e Información Pública del Estado de Jalisco publicada el 22 de enero de 2002 mediante decreto número 19446.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 21682
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 21682**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO. Para los efectos de los recursos económicos con los cuales se constituirá el Fondo Estatal de Protección al Ambiente, el Ejecutivo del Estado en el presupuesto de egresos, deberá destinar una partida presupuestal que funcionará como base inicial del mismo, debiendo de incrementarse según los recursos con que se integra dicho Fondo.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 21696
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 21696**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial el Estado de Jalisco.
 
@@ -2631,7 +2635,7 @@ CUARTO.- La Procuraduría Estatal de Protección al Ambiente entrará en funcion
 
 QUINTO.- En el cumplimiento del presente decreto, se respetarán los derechos laborales y de seguridad social de los trabajadores que sean transferidos de una dependencia a otra.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25878
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25878**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -2639,13 +2643,13 @@ SEGUNDO. El Ejecutivo del Estado deberá ajustar las disposiciones reglamentaria
 
 TERCERO. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25884/LXI/16
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25884/LXI/16**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. El Poder Ejecutivo y los ayuntamientos del Estado, deberán actualizar sus planes y programas en la materia dentro de los 90 días siguientes a la entrada en vigor del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25921/LXI/16
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25921/LXI/16**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
@@ -2655,7 +2659,7 @@ TERCERO. Derogado
 
 CUARTO. Derogado
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 26853/LXI/18
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 26853/LXI/18**
 
 Primero. El presente decreto entrará en vigor el día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -2663,7 +2667,7 @@ Segundo. La Secretaría y los municipios tendrán un plazo de 180 días hábiles
 
 Tercero. La Secretaría y los municipios, dentro de los 180 días hábiles siguientes contados a partir de la entrada en vigor de este decreto, elaborarán un mapa de fuentes generadoras de ruido, de acuerdo a lo dispuesto por la fracción XXIX del artículo 5 de la Ley Estatal del Equilibrio Ecológico y la Protección al Ambiente.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 26942/LXI/18
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 26942/LXI/18**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”, con excepción de lo dispuesto en los siguientes artículos.
 
@@ -2679,7 +2683,7 @@ SEXTO. La Secretaría de Innovación, Ciencia y Tecnología instrumentará un pr
 
 SÉPTIMO. A partir del 1° de enero de 2020, los ayuntamientos podrán imponer las sanciones administrativas o económicas correspondientes conforme a la gradualidad que sus reglamentos establezcan para cada unidad económica.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27260/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27260/LXII/19**
 
 PRIMERO. Las disposiciones contenidas en el presente decreto entrarán en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -2697,13 +2701,13 @@ SÉPTIMO. Para que la Secretaría de Medio Ambiente y Desarrollo Territorial pue
 
 OCTAVO. Antes de que concluya el presente ejercicio presupuestal, la Secretaría de la Hacienda Pública del Ejecutivo del Estado en el ámbito de su competencia deberá realizar las adecuaciones administrativas necesarias a fin de dar cumplimiento con lo dispuesto en el presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27253/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27253/LXII/19**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. Los delitos cometidos antes de la entrada en vigor de la presente reforma, se perseguirán, juzgarán y resolverán conforme a lo dispuesto por dichos artículos hasta antes del inicio de la vigencia de la presente reforma.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27271/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27271/LXII/19**
 
 Artículo primero. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -2711,7 +2715,7 @@ Artículo Segundo. La Secretaría de Medio Ambiente y Desarrollo Territorial del
 
 Artículo Tercero. Entretanto se realizan las modificaciones a los reglamentos y disposiciones administrativas que resulten aplicables yse emiten los protocolos necesarios para la atención de contingencias o emergencias necesarias para la operación de comando de emergencias ambientales, la Secretaría de Medio Ambiente y Desarrollo Territorial atenderá las contingencias y emergencias ambientales de conformidad a la presente decreto, a las normas y protocolos que se encuentren vigentes.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27870/LXII/20
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27870/LXII/20**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -2721,7 +2725,7 @@ TERCERO. Los municipios de Jalisco tendrán un plazo de 90 días naturales, para
 
 CUARTO. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28111/LXII/20
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28111/LXII/20**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -2729,7 +2733,7 @@ SEGUNDO. La Secretaría de Medio Ambiente y Desarrollo Territorial deberá de em
 
 TERCERO. La Secretaría del Medio Ambiente y Desarrollo Territorial deberá de emitir el Reglamento de la Ley Estatal del Equilibrio Ecológico y la Protección al Ambiente del Estado de Jalisco, en materia de Ordenamiento Ecológico Regional y Local del Territorio, dentro de los ciento ochenta días naturales siguientes a la publicación del presente decreto en el periódico oficial “El Estado de Jalisco”.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28804/LXIII/22
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28804/LXIII/22**
 
 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
@@ -2745,7 +2749,7 @@ II. 20% de descuento en el derecho por dotación de placas a los vehículos for�
 
 Quinto. La Secretaría de Medio Ambiente y Desarrollo Territorial en coordinación con la Contraloría del Estado, deberán comunicar y realizar campañas de difusión en todos los entes públicos respecto de sus obligaciones derivadas de este decreto en materia de verificación vehicular.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29868/LXIV/25
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29868/LXIV/25**
 
 Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
 
@@ -2755,13 +2759,13 @@ Tercero. El titular del Poder Ejecutivo estatal y las autoridades municipales co
 
 Cuarto. El titular del Poder Ejecutivo estatal y las autoridades municipales correspondientes, deberán de publicitar las nuevas disposiciones normativas en los accesos de las áreas naturales protegidas, parques y reservas estatales y municipales, así como en zonas de preservación ecológica correspondientes.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 30133/LXIV/26
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 30133/LXIV/26**
 
 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
 
 Segundo. El Poder Ejecutivo del Estado dispondrá de un plazo de 90 días para la instalación del Consejo Estatal de Áreas Naturales Protegidas, con la integración propuesta en el presente decreto y para realizar las adecuaciones administrativas y reglamentarias que deriven del presente Decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 30214/LXIV/26
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 30214/LXIV/26**
 
 ÚNICO. El presente Decreto entrará en vigor de conformidad con la declaratoria de incorporación del Código Nacional de Procedimientos Civiles y Familiares al orden jurídico del Estado de Jalisco que al efecto emita el Congreso del Estado de Jalisco, previa su publicación en el Periódico Oficial "El Estado de Jalisco".
 

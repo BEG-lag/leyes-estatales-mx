@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-02-11'
 ---
 
 # Reglamento interior de la Secretaría de Bienestar Social del Estado de Tamaulipas

@@ -8,8 +8,9 @@ articles: 94
 source: https://documentos.congresoqroo.gob.mx/leyes/L116-XVII-20240710-L1720240710249.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2024-07-10'
 ---
 
 # Ley de los Derechos de las Personas Adultas Mayores del Estado de Quintana Roo
@@ -866,7 +867,7 @@ Diputado Presidente: Diputado Secretario:
 
 Lic. Efraín Villanueva Arcos Lic. Juan Carlos Pallares Bueno
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 133 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 16 DE JULIO DE 2021.
 

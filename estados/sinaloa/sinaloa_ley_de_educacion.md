@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-16'
 ---
 
 # Ley de Educación
@@ -1224,7 +1225,7 @@ V. Solicitar a la Comisión Nacional para la Mejora Continua de la Educación es
 
 VI. Celebrar convenios de cooperación, coordinación y concertación con los sectores públicos, privados y sociales, para promover los derechos de las niñas, niños, adolescentes y jóvenes, y el fomento de la cultura de la paz, resolución no violenta de conflictos, prevención de conductas que enaltezcan actividades ilícitas, fortalecimiento de la cohesión comunitaria y convivencia armónica dentro de las escuelas; (Ref. Según Decreto No. 466, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 087, de fecha 22 de julio de 2026.)
 
-VII. Hacer del conocimiento de las autoridades competentes las conductas que pueden resultar constitutivas de infracciones o delitos cometidos en contra de las niñas, los niños, adolescentes y jóvenes por el ejercicio de cualquier maltrato o tipo de violencia en el entorno escolar, familiar o comunitario, así́ como promover su defensa en las instancias administrativas o judiciales;
+VII. Hacer del conocimiento de las autoridades competentes las conductas que pueden resultar constitutivas de infracciones o delitos cometidos en contra de las niñas, los niños, adolescentes y jóvenes por el ejercicio de cualquier maltrato o tipo de violencia en el entorno escolar, familiar o comunitario, así como promover su defensa en las instancias administrativas o judiciales;
 
 VIII. Realizar campañas, mediante el uso de las tecnologías de la información, comunicación, conocimiento y aprendizaje digital, que concienticen sobre la importancia de una convivencia libre de violencia o maltrato, ya sea psicológico, físico o cibernético, en los ámbitos familiar, comunitario, escolar y social; (Ref. Según Decreto No. 466, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 087, de fecha 22 de julio de 2026.)
 
@@ -1390,7 +1391,7 @@ Las autoridades educativas estatal y municipales atenderán de manera prioritari
 
 En materia de inclusión se realizarán acciones, de manera gradual, orientadas a identificar, prevenir y reducir las barreras que limitan el acceso, permanencia, participación y aprendizaje de todos los educandos que mejoren las condiciones para la infraestructura educativa.
 
-A partir de los programas que emita la Federación, se garantizará la existencia de baños y de agua potable para consumo humano con suministro continuo en cada inmueble de uso escolar público conforme a los lineamientos que emita la Secretaría de Salud en coordinación con la autoridad educativa federal, así como de espacios para la activación física, la recreación, la práctica del deporte y la educación física.
+A partir de los programas que emita la Federación, se garantizará la existencia de baños y de agua potable para consumo humano con suministro continuo en cada inmueble de uso escolar público conforme a los lineamientos que emita la Secretaría de Salud en coordinación con la autoridad educativa federal, así como de espacios para la activación física, la recreación, la práctica del deporte y la educación física.
 
 ###### Artículo 138.
 
@@ -1398,7 +1399,7 @@ La autoridad educativa estatal, a través de la instancia que determine, realiza
 
 ###### Artículo 139.
 
-La autoridad educativa estatal, en el ámbito de su respectiva competencia, deberá́ desarrollar la planeación financiera y administrativa que contribuya a optimizar los recursos en materia de espacios educativos al servicio del Sistema Educativo Estatal, realizando las previsiones necesarias para que los recursos económicos destinados para ese efecto, sean prioritarios y oportunos, y las respectivas obligaciones se atiendan de manera gradual y progresiva, de acuerdo con la disponibilidad presupuestal, debiendo establecer las condiciones fiscales, presupuestales, administrativas y jurídicas para facilitar y fomentar la inversión en la materia.
+La autoridad educativa estatal, en el ámbito de su respectiva competencia, deberá desarrollar la planeación financiera y administrativa que contribuya a optimizar los recursos en materia de espacios educativos al servicio del Sistema Educativo Estatal, realizando las previsiones necesarias para que los recursos económicos destinados para ese efecto, sean prioritarios y oportunos, y las respectivas obligaciones se atiendan de manera gradual y progresiva, de acuerdo con la disponibilidad presupuestal, debiendo establecer las condiciones fiscales, presupuestales, administrativas y jurídicas para facilitar y fomentar la inversión en la materia.
 
 Asimismo, promoverán mecanismos para acceder a fuentes alternas de financiamiento conforme lo establezcan las disposiciones aplicables.
 
@@ -1414,7 +1415,7 @@ Los particulares, ya sea personas físicas o morales, podrán coadyuvar en el ma
 
 Los colores que se utilicen en los inmuebles destinados al servicio público educativo serán de color neutro.
 
-La autoridad educativa estatal será la facultada para establecer las denominaciones oficiales de los planteles públicos del Sistema Educativo Estatal y deberá́ hacer referencia a los valores nacionales, maestros eméritos o nombres de personas ameritadas a quienes la Nación o el Estado deba exaltar para engrandecer, nuestra esencia popular y los símbolos patrios.
+La autoridad educativa estatal será la facultada para establecer las denominaciones oficiales de los planteles públicos del Sistema Educativo Estatal y deberá hacer referencia a los valores nacionales, maestros eméritos o nombres de personas ameritadas a quienes la Nación o el Estado deba exaltar para engrandecer, nuestra esencia popular y los símbolos patrios.
 
 ### Título Séptimo · De la Mejora Continua de la Educación
 
@@ -2160,7 +2161,7 @@ Las acciones de vigilancia a las que se refiere el artículo 182 de esta Ley que
 
 ###### Artículo 190.
 
-En contra de las resoluciones emitidas por las autoridades educativas en materia de autorización y reconocimiento de validez oficial de estudios y los trámites y procedimientos relacionados con los mismos, con fundamento en las disposiciones de esta Ley y las normas que de ella deriven, el afectado podrá́ optar entre interponer el recurso de revisión o acudir a la autoridad jurisdiccional que corresponda.
+En contra de las resoluciones emitidas por las autoridades educativas en materia de autorización y reconocimiento de validez oficial de estudios y los trámites y procedimientos relacionados con los mismos, con fundamento en las disposiciones de esta Ley y las normas que de ella deriven, el afectado podrá optar entre interponer el recurso de revisión o acudir a la autoridad jurisdiccional que corresponda.
 
 ###### Artículo 191.
 
@@ -2182,7 +2183,7 @@ V. Contra la negativa de la autoridad educativa estatal a dar respuesta a las so
 
 VI. Contra otras violaciones administrativas demostradas fehacientemente.
 
-En el caso de la fracción V anterior, los particulares podrán interponer el recurso de revisión, cuando la autoridad educativa estatal no dé respuesta en un plazo de sesenta días hábiles siguientes a la presentación de las solicitudes de autorización o de reconocimiento de validez oficial de estudios.
+En el caso de la fracción V anterior, los particulares podrán interponer el recurso de revisión, cuando la autoridad educativa estatal no dé respuesta en un plazo de sesenta días hábiles siguientes a la presentación de las solicitudes de autorización o de reconocimiento de validez oficial de estudios.
 
 ###### Artículo 193.
 
@@ -2234,7 +2235,7 @@ Los procedimientos y trámites que se iniciaron con anterioridad a la entrada en
 
 Cuarto. En tanto entran en vigor las Leyes Generales de Educación Superior y de Ciencia, Tecnología e Innovación, los asuntos en las materias, continuarán su trámite conforme a las disposiciones jurídicas aplicables vigentes en lo que no contravengan la Constitución Política de los Estados Unidos Mexicanos, la Ley General de Educación y el presente Decreto.
 
-Quinto. Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo a la disponibilidad presupuestaria que se apruebe para tal fin al sector educativo en el ejercicio fiscal de que se trate, lo cual se llevará a cabo de manera progresiva, con el objeto de cumplir con las obligaciones que tendrán a su cargo las autoridades competentes.
+Quinto. Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo a la disponibilidad presupuestaria que se apruebe para tal fin al sector educativo en el ejercicio fiscal de que se trate, lo cual se llevará a cabo de manera progresiva, con el objeto de cumplir con las obligaciones que tendrán a su cargo las autoridades competentes.
 
 Sexto. Las autoridades educativas, en coordinación con las autoridades correspondientes, realizarán consultas de buena fe y de manera previa, libre e informada, de acuerdo con las disposiciones legales nacionales e internacionales en la materia, en pueblos y comunidades indígenas o afromexicanas relativo a la aplicación de las disposiciones que, en materia de educación indígena, son contempladas en este Decreto; hasta en tanto, las autoridades educativas no realizarán ninguna acción derivada de la aplicación de dichas disposiciones.
 
@@ -2274,7 +2275,7 @@ JUAN ALFONSO MEJÍA LÓPEZ
 
 SECRETARIO DE EDUCACIÓN PÚBLICA Y CULTURA
 
-ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS, ADICIONES Y DEROGACIONES
+**ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS, ADICIONES Y DEROGACIONES**
 
 (Decreto No. 567 de fecha 21 de enero de 2021 y publicado en el P.O. No. 018 de fecha 10 de febrero de 2021).
 

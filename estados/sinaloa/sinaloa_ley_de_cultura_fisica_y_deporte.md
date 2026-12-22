@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-24'
 ---
 
 # Ley de Cultura Física y Deporte
@@ -1418,9 +1419,7 @@ El Secretario de Desarrollo Social y Humano
 
 C. Juan Ernesto Millán Pietsch
 
-\------------------------------------------------------------------
-
-ARTÍCULOS TRANSITORIOS DE LAS REFORMAS
+**ARTÍCULOS TRANSITORIOS DE LAS REFORMAS**
 
 (Decreto No. 449, publicado en el P.O. No. 065 del 25 de mayo de 2018).
 

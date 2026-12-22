@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-02-24'
 ---
 
 # Ley Organica de la Universidad Autonoma de San Luis Potosi

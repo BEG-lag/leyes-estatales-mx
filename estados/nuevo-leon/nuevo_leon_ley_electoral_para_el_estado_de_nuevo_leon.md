@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-05-29'
 ---
 
 # Ley Electoral para el Estado de Nuevo León
@@ -1252,7 +1253,7 @@ II. Las actas que acrediten que los partidos aprobaron de conformidad con sus es
 
 ###### Artículo 81 bis 5.
 
-La Comisión Estatal Electoral, dentro de los cinco días siguientes a la presentación de la solicitud de registro del convenio de candidatura común, deberá ́ resolver lo conducente sobre la procedencia del mismo y publicará ́ su acuerdo en el Periódico Oficial del Estado.
+La Comisión Estatal Electoral, dentro de los cinco días siguientes a la presentación de la solicitud de registro del convenio de candidatura común, deberá resolver lo conducente sobre la procedencia del mismo y publicará su acuerdo en el Periódico Oficial del Estado.
 
 *REFORMADO, P.O. 04 DE MARZO DE 2022*
 
@@ -2138,11 +2139,11 @@ Para garantizar la paridad entre géneros en el caso de la postulación de candi
 
 Cada partido político o coalición deberá generar dos bloques, el primero con los trece distritos con porcentajes de votación alta, y el segundo con los trece distritos restantes y postular al menos seis fórmulas de un género distinto en cada bloque.
 
-Para definir los porcentajes de votación que dará la prelación de los distritos para formar los bloques, se usará optativamente por cada partido político o coalición los resultados del último proceso electoral, de los últimos dos o hasta tres procesos en la elección de diputaciones. En el caso de las coaliciones, se considerará la votación del partido que presente el mayor número de candidaturas en la elección de diputaciones para dicha coalición.
+Para definir los porcentajes de votación que dará la prelación de los distritos para formar los bloques, se usará optativamente por cada partido político o coalición los resultados del último proceso electoral, de los últimos dos o hasta tres procesos en la elección de diputaciones. En el caso de las coaliciones, se considerará la votación del partido que presente el mayor número de candidaturas en la elección de diputaciones para dicha coalición.
 
 Para los partidos políticos que participan por primera vez en la elección de diputaciones, la Comisión Estatal Electoral definirá de manera aleatoria la distribución del género entre las candidaturas para la integración del Congreso del Estado para garantizar que no haya más del cincuenta por ciento de candidatos de un mismo género.
 
-Para el caso de las diputaciones plurinominales, los partidos políticos postularán las fórmulas de manera paritaria, compuestas cada una por personas propietarias y suplentes del mismo género. En caso de coaliciones, los partidos políticos coaligados postularán de manera independiente a las candidaturas a las diputaciones plurinominales.
+Para el caso de las diputaciones plurinominales, los partidos políticos postularán las fórmulas de manera paritaria, compuestas cada una por personas propietarias y suplentes del mismo género. En caso de coaliciones, los partidos políticos coaligados postularán de manera independiente a las candidaturas a las diputaciones plurinominales.
 
 Las coaliciones deberán observar las mismas reglas de paridad de género que los partidos políticos, aún cuando se trate de coaliciones parciales o flexibles, en cuyo caso, las candidaturas que registren individualmente como partido no serán acumulables a las de la coalición y consecuentemente, las que registren como coalición, no serán acumulables a las que registren individualmente como partido político para cumplir con el principio de paridad.
 
@@ -2284,25 +2285,25 @@ Los partidos políticos y coaliciones deberán cumplir con la paridad de forma v
 
 ###### Artículo 146 bis.
 
-La paridad vertical en la postulación de candidaturas para los ayuntamientos del estado consiste en que en ningún caso la postulación de candidaturas a regidurías y sindicaturas para la renovación de un ayuntamiento deberá́́ contener más del cincuenta por ciento de personas candidatas propietarias de un mismo género, con excepción del supuesto en que cuando el resultado de la suma de regidurías y sindicaturas sea impar, el género mayoritario será ́ diferente al de la candidatura a la Presidencia Municipal.
+La paridad vertical en la postulación de candidaturas para los ayuntamientos del estado consiste en que en ningún caso la postulación de candidaturas a regidurías y sindicaturas para la renovación de un ayuntamiento deberá contener más del cincuenta por ciento de personas candidatas propietarias de un mismo género, con excepción del supuesto en que cuando el resultado de la suma de regidurías y sindicaturas sea impar, el género mayoritario será diferente al de la candidatura a la Presidencia Municipal.
 
 Los suplentes deberán ser del mismo género de quien detente la candidatura propietaria.
 
 Las listas de candidaturas de las planillas para Ayuntamientos se integrarán por personas de género distinto en forma alternada hasta agotar la lista, iniciando por el cargo de la presidencia municipal, regidurías y concluyendo con las sindicaturas.
 
-Para el caso de aquellos municipios a los que les correspondan dos sindicaturas, la postulación podrá́́ realizarse sin seguir la alternancia que se determinó́ desde las regidurías, pero respetando en estas el principio de paridad de género.
+Para el caso de aquellos municipios a los que les correspondan dos sindicaturas, la postulación podrá realizarse sin seguir la alternancia que se determinó desde las regidurías, pero respetando en estas el principio de paridad de género.
 
 *ADICIONADO, P.O. 04 DE MARZO DE 2022*
 
 ###### Artículo 146 bis 1.
 
-La paridad horizontal en la postulación de candidaturas para los ayuntamientos del estado consiste en que los partidos políticos deberán registrar un cincuenta por ciento de la totalidad de postulaciones que realicen de candidaturas a las presidencias municipales con géneros distintos; con la salvedad de que cuando sea un número impar, la candidatura excedente será́ para el género femenino.
+La paridad horizontal en la postulación de candidaturas para los ayuntamientos del estado consiste en que los partidos políticos deberán registrar un cincuenta por ciento de la totalidad de postulaciones que realicen de candidaturas a las presidencias municipales con géneros distintos; con la salvedad de que cuando sea un número impar, la candidatura excedente será para el género femenino.
 
 *ADICIONADO, P.O. 04 DE MARZO DE 2022*
 
 ###### Artículo 146 bis 2.
 
-La paridad transversal en la postulación de candidaturas para los ayuntamientos del estado consiste en que en ningún caso será admitido que, en la postulación de candidaturas a presidencias municipales, tenga como resultado que ni al género femenino, ni masculino le sean asignados exclusivamente aquellos municipios en los que el partido haya obtenido los porcentajes de votación más bajos.
+La paridad transversal en la postulación de candidaturas para los ayuntamientos del estado consiste en que en ningún caso será admitido que, en la postulación de candidaturas a presidencias municipales, tenga como resultado que ni al género femenino, ni masculino le sean asignados exclusivamente aquellos municipios en los que el partido haya obtenido los porcentajes de votación más bajos.
 
 Para garantizar la regla establecida en el párrafo anterior, los partidos políticos y coaliciones deberán observar las reglas siguientes:
 
@@ -2310,7 +2311,7 @@ I. Cada partido político, coalición o candidatura común deberá generar dos b
 
 II. Para definir los porcentajes de votación que dará la prelación de los municipios para formar los bloques, se usará optativamente por cada partido político o coalición los resultados del último proceso electoral, de los últimos dos o hasta tres procesos en la elección de Ayuntamientos.
 
-En el caso de las coaliciones, se considerará la votación del partido que presente el mayor número de candidaturas a presidencias municipales en la elección de ayuntamientos para dicha coalición.
+En el caso de las coaliciones, se considerará la votación del partido que presente el mayor número de candidaturas a presidencias municipales en la elección de ayuntamientos para dicha coalición.
 
 III. Para los partidos políticos que participan por primera vez en la elección de Ayuntamientos, la Comisión Estatal Electoral definirá la modalidad en la que deberá postular sus candidaturas para garantizar que no haya más del cincuenta por ciento de candidatos de un mismo género.
 
@@ -5000,9 +5001,9 @@ Las diligencias que se realicen en el curso de la investigación deberán ser ef
 
 ###### Artículo 369.
 
-Concluido el desahogo de las pruebas y, en su caso, agotada la investigación, la Dirección Jurídica pondrá́ el expediente a la vista del quejoso y del denunciado para que, en un plazo de cinco días, manifiesten lo que a su derecho convenga. Transcurrido este plazo, la Dirección Jurídica remitirá́ el expediente al Tribunal Electoral para que en un término no mayor a diez días contados a partir del desahogo de la última vista emita resolución.
+Concluido el desahogo de las pruebas y, en su caso, agotada la investigación, la Dirección Jurídica pondrá el expediente a la vista del quejoso y del denunciado para que, en un plazo de cinco días, manifiesten lo que a su derecho convenga. Transcurrido este plazo, la Dirección Jurídica remitirá el expediente al Tribunal Electoral para que en un término no mayor a diez días contados a partir del desahogo de la última vista emita resolución.
 
-El Tribunal al conocer del asunto determinará:
+El Tribunal al conocer del asunto determinará:
 
 I. Aprobarlo en los términos en que se le presente;
 
@@ -5016,7 +5017,7 @@ IV. Rechazarlo y elaborar un nuevo proyecto en el sentido de los argumentos, con
 
 *REFORMADO, P.O. 04 DE MARZO DE 2022*
 
-El Magistrado Electoral que disienta de la mayoría podrá́ formular voto particular, el cual se insertará en el proyecto respectivo.
+El Magistrado Electoral que disienta de la mayoría podrá formular voto particular, el cual se insertará en el proyecto respectivo.
 
 #### CAPÍTULO CUARTO · DEL PROCEDIMIENTO ESPECIAL SANCIONADOR
 

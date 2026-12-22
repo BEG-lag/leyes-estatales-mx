@@ -4,15 +4,13 @@ slug: puebla_ley_de_la_juventud_para_el_estado_de_puebla
 kind: ley
 jurisdiction: Puebla
 last_reform: '2025-12-04'
-articles: 85
+articles: 86
 source: https://ojp.puebla.gob.mx/media/k2/attachments/Ley_de_la_Juventud_para_el_Estado_de_Puebla_21EV_04122025.pdf
 publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2025-12-04'
 ---
 
 # Ley de la Juventud para el Estado de Puebla
@@ -48,6 +46,8 @@ V.- Interculturalidad: Se procurará que las personas jóvenes conozcan las cost
 VI.- Equidad: La creación de condiciones de igualdad real y efectiva para las personas jóvenes que se encuentren en una situación de desventaja o de vulnerabilidad, que aseguren la igualdad entre hombres y mujeres jóvenes en el acceso de oportunidades y el ejercicio de los derechos;
 
 VII.- Transversalidad: Se traduce en la necesidad de articular una serie de políticas entre las Dependencias y Organismos Estatales y Municipales a partir de una visión sistémica e integral de la implementación de los derechos civiles, políticos, económicos, sociales y culturales de las personas jóvenes, que tenga en cuenta las
+
+*Fracción reformada el 19/jun/2019.*
 
 *Fracción reformada el 07/mar/2017*
 
@@ -87,6 +87,10 @@ Corresponderá a las autoridades de la Administración Pública Estatal y Munici
 
 *Fracción adicionada el 4/dic/2025.*
 
+*Fracción reformada el 19/jun/2019.*
+
+*Fracción reformada el 19/jun/2019.*
+
 *Fracción reformada el 09/may/2012*
 
 *Artículo reformado el 19/jun/2019 y el 23/ago/2022.*
@@ -112,6 +116,8 @@ Enunciativamente, son derechos de todas las personas jóvenes los siguientes:
 I.- Derechos Civiles y Políticos:
 
 a.- Derecho a una vida digna;
+
+*Artículo reformado el 19/jun/2019.*
 
 *Denominación reformada el 19/jun/2019.*
 
@@ -231,6 +237,8 @@ III.- La creación de programas de ayuda y apoyo para la familia joven monoparen
 
 Toda persona joven disfrutará del derecho a la libertad de pensamiento, conciencia, opinión y expresión prohibiéndose cualquier forma de persecución o represión por el ejercicio de este derecho.
 
+*Artículo reformado el 19/jun/2019.*
+
 *Artículo adicionado 25/nov/2019.*
 
 *Artículo adicionado 25/nov/2019.*
@@ -343,6 +351,8 @@ Toda persona joven tiene derecho a la igualdad de oportunidades y trato en lo re
 
 Los Gobiernos Estatal y Municipales implementarán acciones para erradicar todo tipo de explotación laboral y económica, contra todo trabajo que ponga en peligro la salud integral, educación, desarrollo físico y psicológico de las personas jóvenes.
 
+*Artículo reformado el 19/jun/2019.*
+
 *Artículo reformado el 19/jun/2019 y el 29/abr/2024.*
 
 *Artículo reformado el 29/abr/2024.*
@@ -437,6 +447,8 @@ Toda persona joven tendrá deberes para consigo mismos, la familia y la sociedad
 
 Toda persona joven tendrá el deber de asumir el proceso de su propia formación, preservar su salud a través del autocuidado, prácticas de
 
+*Artículo reformado el 19/jun/2019.*
+
 *Artículo reformado el 19/jun/2019 y el 13/oct/2020.*
 
 *Denominación reformada el 19/jun/2019.*
@@ -485,9 +497,15 @@ En la definición de las políticas públicas de la juventud, es condición inel
 
 Las Dependencias y Entidades del Gobierno del Estado y de los Municipios deberán incluir desde su acción especializada, programas y acciones dirigidas a la juventud.
 
-Artículo 57 políticas educativas dirigidas a las personas jóvenes, deben considerar los siguientes aspectos
+###### Artículo 57.
+
+políticas educativas dirigidas a las personas jóvenes, deben considerar los siguientes aspectos
 
 I.- Fomentar una educación basada en valores para el fortalecimiento del ejercicio y respeto de los derechos humanos, una educación cívica
+
+*Fracción reformada el 19/jun/2019.*
+
+*Fracción reformada el 19/jun/2019.*
 
 *Párrafo reformado el 19/jun/2019.*
 
@@ -647,6 +665,8 @@ I.- Asesorar, proponer, opinar y apoyar a la Secretaría en la elaboración de d
 
 *Artículo reformado el 09/may/2012*
 
+*Fracción reformada el 19/jun/2019.*
+
 *Artículo reformado el 09/may/2012*
 
 *Fracción reformada el 09/may/2012*
@@ -716,6 +736,8 @@ El Titular del área administrativa competente en materia de juventud de la Secr
 ###### Artículo 72.
 
 Lo relativo a la organización y funcionamiento del Consejo será regulado por el Reglamento que para el efecto se expida.
+
+*Fracción reformada el 19/jun/2019.*
 
 *Fracción reformada el 09/may/2012 y el 13/mar/2024 incorporando tres incisos.*
 
@@ -885,7 +907,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción II del artículo 3 de la Ley de la Juventud para el Estado de Puebla; publicado en el Periódico Oficial del Estado el día martes 7 de marzo de 2017, Número 5, Tercera Sección, Tomo DIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción II del artículo 3 de la Ley de la Juventud para el Estado de Puebla; publicado en el Periódico Oficial del Estado el día martes 7 de marzo de 2017, Número 5, Tercera Sección, Tomo DIII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -917,7 +939,7 @@ EL GOBERNADOR INTERINO hará publicar y cumplir la presente disposición. Dada e
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintidós días del mes de mayo de dos mil diecinueve. El Gobernador Interino del Estado Libre y Soberano de Puebla. C. GUILLERMO PACHECO PULIDO. Rúbrica. El Secretario General de Gobierno. C. FERNANDO LUIS MANZANILLA PRIETO. Rúbrica. El Secretario de Educación Pública. C. AURELIO MIGUEL ROBLES BÁRCENA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona los artículos 16 Bis y 16 Ter, y reforma el artículo 42, todos de la Ley de la Juventud para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 25 de noviembre de 2019, Número 15, Quinta Sección, Tomo DXXXV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona los artículos 16 Bis y 16 Ter, y reforma el artículo 42, todos de la Ley de la Juventud para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 25 de noviembre de 2019, Número 15, Quinta Sección, Tomo DXXXV).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

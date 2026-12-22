@@ -4,12 +4,13 @@ slug: tamaulipas_ley_de_los_derechos_de_ninas_ninos_y_adolescentes_del_estado_de
 kind: ley
 jurisdiction: Tamaulipas
 last_reform: '2026-12-04'
-articles: 125
+articles: 132
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20de%20los%20Derechos%20de%20Ninas%20Ninos%20y%20Adolescentes%20del%20Edo%20Tam%2004-dic-2026.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-04'
 ---
 
 # Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Tamaulipas
@@ -644,7 +645,7 @@ XI.- Toda adopción contraria a las disposiciones constitucionales, tratados int
 
 https://po.tamaulipas.gob.mx/wp-content/uploads/2023/02/cxlviii-14-010223.pdf
 
-ARTÍCULO 25 Quinques.
+###### ARTÍCULO 25 Quinques.
 
 1\. Pueden ser adoptados niñas, niños y adolescentes que:
 
@@ -758,7 +759,7 @@ En caso de que el adoptante sea extranjero con residencia permanente en el terri
 
 https://po.tamaulipas.gob.mx/wp-content/uploads/2023/02/cxlviii-14-010223.pdf
 
-ARTÍCULO 25 Sexdecies.
+###### ARTÍCULO 25 Sexdecies.
 
 La adopción en todo caso será plena e irrevocable, salvo los supuestos establecidos en la legislación civil aplicable.
 
@@ -766,7 +767,7 @@ La adopción en todo caso será plena e irrevocable, salvo los supuestos estable
 
 https://po.tamaulipas.gob.mx/wp-content/uploads/2023/02/cxlviii-14-010223.pdf
 
-ARTÍCULO 25 Septendecies.
+###### ARTÍCULO 25 Septendecies.
 
 El Sistemas Estatal DIF y la Procuraduría de Protección celebrarán con el Sistema Nacional DIF y la Procuraduría de Protección Federal, los convenios de colaboración que se consideren necesarios para garantizar el derecho a vivir en familia, con sus pares estatales o con las autoridades que se requiera.
 
@@ -774,7 +775,7 @@ El Sistemas Estatal DIF y la Procuraduría de Protección celebrarán con el Sis
 
 https://po.tamaulipas.gob.mx/wp-content/uploads/2023/02/cxlviii-14-010223.pdf
 
-ARTÍCULO 25 Octodecies.
+###### ARTÍCULO 25 Octodecies.
 
 En materia de acogimiento familiar o adopciones, la Procuraduría de Protección podrá auxiliarse de las Instituciones públicas y privadas, trabajando en colaboración con estas, con la finalidad de dar un mejor acompañamiento a la niñez y adolescencia, además de observar las medidas de seguimiento señaladas en el artículo 25 Quaterdecies, y demás disposiciones previstas en esta Ley y en las demás disposiciones aplicables.
 
@@ -782,7 +783,7 @@ En materia de acogimiento familiar o adopciones, la Procuraduría de Protección
 
 https://po.tamaulipas.gob.mx/wp-content/uploads/2023/02/cxlviii-14-010223.pdf
 
-ARTÍCULO 25 Novodecies.
+###### ARTÍCULO 25 Novodecies.
 
 Tratándose de adopción internacional, se atenderá a lo dispuesto en la Ley General, el Código Civil vigente en el Estado, la Ley de Adopciones para el Estado de Tamaulipas, y demás disposiciones jurídica aplicables en la materia.
 
@@ -790,7 +791,7 @@ Tratándose de adopción internacional, se atenderá a lo dispuesto en la Ley Ge
 
 https://po.tamaulipas.gob.mx/wp-content/uploads/2023/02/cxlviii-14-010223.pdf
 
-ARTÍCULO 25 Vicies.
+###### ARTÍCULO 25 Vicies.
 
 Las personas que ejerzan profesiones de trabajo social, de psicología o carreras afines en las instituciones públicas y privadas que intervengan en procedimientos de acogimiento familiar o de adopción que realicen estudios socioeconómicos, psicológicos e informes psicosociales en materia de acogimiento familiar y adopción, deberán cumplir con los requisitos siguientes:
 
@@ -814,7 +815,7 @@ VIII.- El Sistema DIF Tamaulipas expedirá las autorizaciones correspondientes y
 
 https://po.tamaulipas.gob.mx/wp-content/uploads/2023/02/cxlviii-14-010223.pdf
 
-ARTÍCULO 25 Unvicies.
+###### ARTÍCULO 25 Unvicies.
 
 1\. Cuando las personas que laboren en las instituciones públicas y privadas contravengan los derechos de niñas, niños y adolescentes o incurran en actos contrarios al interés superior de la niñez, el Sistema DIF Tamaulipas revocará la autorización y registrará la cancelación a que se refiere el artículo anterior.
 
@@ -2348,7 +2349,7 @@ Dado en la residencia del Poder Ejecutivo, en Victoria, Capital del Estado de Ta
 
 ATENTAMENTE.- SUFRAGIO EFECTIVO. NO REELECCIÓN.- EL GOBERNADOR CONSTITUCIONALDEL ESTADO.- EGIDIO TORRE CANTÚ.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.- HERMINIO GARZA PALACIOS.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO NÚMERO LXIII-53, DEL 30 DE NOVIEMBRE DE 2016 Y PUBLICADO EN EL ANEXO AL PERIÓDICO OFICIAL NÚMERO 148, DEL 13 DE DICIEMBRE DE 2016.
 
@@ -2494,11 +2495,11 @@ ARTÍCULO ÚNICO. El presente Decreto entrará en vigor el día siguiente al de 
 
 33\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. 66-265, DEL 18 DE MARZO DEL 2025 Y PUBLICADO EN EL PERIÓDICO OFICIAL EDICIÓN VESPERTINA No. 19, DEL 28 DE MARZO DEL 2025.
 
-ARTÍCULO ÚNICO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
 34\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. 66-273, DEL 25 DE MARZO DEL 2025 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 42, DEL 8 DE ABRIL DEL 2025.
 
-ARTÍCULO ÚNICO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
 35\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. 66-337, DEL 3 DE JUNIO DEL 2025 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 70, DEL 11 DE JUNIO DEL 2025.
 

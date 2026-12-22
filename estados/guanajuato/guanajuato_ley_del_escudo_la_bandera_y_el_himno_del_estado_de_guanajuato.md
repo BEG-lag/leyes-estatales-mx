@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-11-24'
 ---
 
 # Ley del Escudo, la Bandera y el Himno del Estado de Guanajuato

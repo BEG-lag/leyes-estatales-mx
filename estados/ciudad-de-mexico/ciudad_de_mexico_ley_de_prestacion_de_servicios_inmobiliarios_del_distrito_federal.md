@@ -8,11 +8,20 @@ articles: 56
 source: https://www.congresocdmx.gob.mx/archivo-5fec5994c4a2961cee65d839496bc2b566ef9f92.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2014-12-18'
+pending_reforms:
+- published: '2026-07-23'
+  gazette: Gaceta Oficial de la Ciudad de México
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 23-07-2026 que este texto no incluye.
 ---
 
 # Ley de Prestación de Servicios Inmobiliarios del Distrito Federal
+
+### TÍTULO PRIMERO
+
+#### CAPÍTULO ÚNICO · Disposiciones Generales
 
 ###### Artículo 1.
 
@@ -76,9 +85,9 @@ II. El Código de Procedimientos Civiles para el Distrito Federal.
 
 III. La legislación de procedimientos penales aplicable al Distrito Federal, en tratándose del Título Quinto de esta Ley, con excepción del procedimiento arbitral.
 
-T Í T U L O S E G U N D O
+### TÍTULO SEGUNDO
 
-C A P Í T U L O P R I M E R O D e l a s A t r i b u c i o n e s
+#### CAPÍTULO PRIMERO · De las Atribuciones
 
 ###### Artículo 5.
 
@@ -114,9 +123,9 @@ XIV. Mantener actualizado el Padrón de Capacitadores Inmobiliarios.
 
 XV. Las que señale la presente Ley y los demás ordenamientos aplicables a la materia.
 
-C A P Í T U L O S E G U N D O
+#### CAPÍTULO SEGUNDO
 
-S e c c i ó n P r i m e r a D e l R e g i s t r o Ú n i c o d e P r o f e s i o n a l e s I n m o b i l i a r i o s
+##### Sección Primera · Del Registro Único de Profesionales Inmobiliarios
 
 ###### Artículo 6.
 
@@ -142,7 +151,7 @@ La inscripción al Registro Único de los Profesionales Inmobiliarios será por 
 
 Para el caso de que los Servicios Inmobiliarios se presten durante la vigencia de la Certificación del Profesional Inmobiliario, aún y cuando la formalización de los actos que de estos servicios emanen se verifique con posterioridad a dicha vigencia, se entenderán como si se hubieran efectuado válidamente.
 
-S e c c i ó n S e g u n d a D e l a C e r t i f i c a c i ó n y R e g i s t r o d e l o s P r o f e s i o n a l e s I n m o b i l i a r i o s
+##### Sección Segunda · De la Certificación y Registro de los Profesionales Inmobiliarios
 
 ###### Artículo 11.
 
@@ -278,11 +287,9 @@ VIII. Guardar confidencialidad respecto de la información que conozca y maneje 
 
 IX. Las demás que establezca esta Ley y señalen otros ordenamientos.
 
-T Í T U L O T E R C E R O
+### TÍTULO TERCERO
 
-C A P Í T U L O P R I M E R O
-
-D e l C o n s e j o d e S e r v i c i o s I n m o b i l i a r i o s d e l D i s t r i t o F e d e r a l
+#### CAPÍTULO PRIMERO · Del Consejo de Servicios Inmobiliarios del Distrito Federal
 
 ###### Artículo 17.
 
@@ -336,9 +343,9 @@ VI. Establecer su calendario de sesiones ordinarias; y
 
 VII. Las que le atribuya esta Ley, su Reglamento y demás ordenamientos.
 
-C A P Í T U L O S E G U N D O
+#### CAPÍTULO SEGUNDO
 
-S e c c i ó n P r i m e r a D e l o s P r o g r a m a s
+##### Sección Primera · De los Programas
 
 ###### Artículo 20.
 
@@ -356,7 +363,7 @@ Los Programas contendrán los temas relacionados con la prestación de los Servi
 
 Las especificaciones de los programas, periodicidad, convocatorias y demás características se establecerán en el Reglamento.
 
-S e c c i ó n S e g u n d a D e l C ó d i g o d e É t i c a d e S e r v i c i o s I n m o b i l i a r i o s
+##### Sección Segunda · Del Código de Ética de Servicios Inmobiliarios
 
 ###### Artículo 23.
 
@@ -366,9 +373,9 @@ El Código de Ética de Servicios Inmobiliarios para el Distrito Federal, se int
 
 Los Profesionales Inmobiliarios deberán conducirse con rectitud, ética, honestidad, eficiencia y transparencia en los Servicios Inmobiliarios que realicen, evitando toda práctica que pudiera desacreditar el sector Inmobiliario.
 
-T Í T U L O C U A R T O
+### TÍTULO CUARTO
 
-C A P Í T U L O Ú N I C O D e l R e g i s t r o D E C a p a c i t a d o r e s I n m o b i l i a r i o s
+#### CAPÍTULO ÚNICO · Del Registro DE Capacitadores Inmobiliarios
 
 ###### Artículo 25.
 
@@ -380,9 +387,9 @@ El Padrón de Capacitadores se publicará en la página de Internet para su cons
 
 Las personas interesadas en formar parte del padrón a que se refiere este Título deberán acudir a la Secretaría para solicitar su Registro, previo pago de derechos.
 
-T Í T U L O Q U I N T O
+### TÍTULO QUINTO
 
-C A P Í T U L O P R I M E R O D e l a s I n f r a c c i o n e s y S a n c i o n e s
+#### CAPÍTULO PRIMERO · De las Infracciones y Sanciones
 
 ###### Artículo 27.
 
@@ -472,9 +479,9 @@ Solo cuando la Secretaria lo solicite el Instituto de Verificación Administrati
 
 A los Capacitadores Inmobiliarios que no se apeguen a los Programas, se les revocará su Registro, el cual podrá volverse a solicitar, una vez que se apeguen a dichos Programas.
 
-C A P Í T U L O S E G U N D O
+#### CAPÍTULO SEGUNDO
 
-S e c c i ó n P r i m e r a D e l a Q u e j a
+##### Sección Primera · De la Queja
 
 ###### Artículo 40.
 
@@ -510,7 +517,7 @@ El conciliador podrá suspender cuando lo estime pertinente o a instancia de amb
 
 Si se llega a un acuerdo de conciliación, las partes firmarán un convenio que se elaborará en las oficinas de la Secretaría, en caso contrario el conciliador exhortará a las partes para que designen como árbitro a ésta, si no se someten al arbitraje las partes tendrán a salvo sus derechos para hacerlo valer en la forma y vía que corresponda.
 
-S e c c i ó n S e g u n d a P r o c e d i m i e n t o d e I m p o s i c i ó n d e S a n c i o n e s
+##### Sección Segunda · Procedimiento de Imposición de Sanciones
 
 ###### Artículo 45.
 
@@ -534,7 +541,7 @@ Una vez admitidas las pruebas, se citará a las partes para que dentro del térm
 
 Concluido el desahogo de pruebas y alegatos, la Secretaría resolverá dentro de los quince días hábiles siguientes.
 
-S e c c i ó n T e r c e r a D e l P r o c e d i m i e n t o A r b i t r a l
+##### Sección Tercera · Del Procedimiento Arbitral
 
 ###### Artículo 50.
 
@@ -584,7 +591,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los doce días del me
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veintidós días del mes de agosto del año dos mil doce.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, HÉCTOR SERRANO CORTÉS.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, FELIPE LEAL FERNÁNDEZ.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO.- EN AUSENCIA DEL SECRETARIO DE DESARROLLO ECONÓMICO, CON FUNDAMENTO EN LOS ARTÍCULOS 17 DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL Y 24, FRACCIÓN I DEL REGLAMENTO INTERIOR DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL FIRMA: EL SUBSECRETARIO DE FOMENTO DE EMPRESAS ECOLÓGICAS, ALFREDO MIGUEL MORAN MOGUEL.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE ADICIONAN Y REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE PRESTACIÓN DE SERVICIOS INMOBILIARIOS DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL 14 DE MARZO DE 2014.
+**TRANSITORIO DEL DECRETO POR EL QUE SE ADICIONAN Y REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE PRESTACIÓN DE SERVICIOS INMOBILIARIOS DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL 14 DE MARZO DE 2014.**
 
 PRIMERO. La presente Ley entrará en vigor al día siguiente de su publicación.
 
@@ -594,7 +601,7 @@ TERCERO. La Certificación será exigible en un término de un año a partir de 
 
 CUARTO. Publíquese en la Gaceta Oficial del Distrito Federal y para su mayor difusión en el Diario Oficial de la Federación.
 
-TRANSITORIOS DEL DECRETO POR EL QUE REFORMAN, ADICIONAN Y DEROGAN, DIVERSOS ARTÍCULOS DEL CÓDIGO CIVIL PARA EL DISTRITO FEDERAL; CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DEL DISTRITO FEDERAL; CÓDIGO FISCAL DEL DISTRITO FEDERAL; CÓDIGO PENAL PARA EL DISTRITO FEDERAL; LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL; LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL; LEY DE ASISTENCIA Y PREVENCIÓN DE LA VIOLENCIA FAMILIAR; LEY DE CENTROS DE RECLUSIÓN PARA EL DISTRITO FEDERAL; LEY DE CULTURA CÍVICA DEL DISTRITO FEDERAL; LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL; LEY DE EXTINCIÓN DE DOMINIO PARA EL DISTRITO FEDERAL; LEY DE FISCALIZACIÓN SUPERIOR DE LA CIUDAD DE MÉXICO; LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA DEL TRIBUNAL SUPERIOR DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA EN LA PROCURACIÓN DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA PARA ADOLESCENTES PARA EL DISTRITO FEDERAL; LEY DE PARTICIPACIÓN CIUDADANA DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LAS VÍCTIMAS DEL DELITO DE SECUESTRO PARA EL DISTRITO FEDERAL; LEY DE PRESTACIÓN DE SERVICIOS INMOBILIARIOS DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN DE DATOS PERSONALES PARA EL DISTRITO FEDERAL; LEY DE SALUD DEL DISTRITO FEDERAL; LEY DE SALUD MENTAL DEL DISTRITO FEDERAL; LEY DE SEGURIDAD PRIVADA PARA EL DISTRITO FEDERAL; LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA ADMINISTRACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA PROCURACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL; LEY DEL INSTITUTO DE ESTUDIOS CIENTÍFICOS PARA LA PREVENCIÓN DEL DELITO EN EL DISTRITO FEDERAL; LEY DEL INSTITUTO DE VERIFICACIÓN ADMINISTRATIVA DEL DISTRITO FEDERAL; LEY DEL NOTARIADO PARA EL DISTRITO FEDERAL; LEY DE LA COMISIÓN DE DERECHOS HUMANOS DEL DISTRITO FEDERAL; LEY DE LA DEFENSORÍA PÚBLICA DEL DISTRITO FEDERAL; LEY DE LOS DERECHOS DE LAS PERSONAS ADULTAS MAYORES EN EL DISTRITO FEDERAL; LEY ORGÁNICA DEL TRIBUNAL SUPERIOR DE JUSTICIA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL; LEY PARA LA ATENCIÓN INTEGRAL DEL CONSUMO DE SUSTANCIAS PSICOACTIVAS DEL DISTRITO FEDERAL; LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DEL DISTRITO FEDERAL; LEY PARA LA PROMOCIÓN DE LA CONVIVENCIA LIBRE DE VIOLENCIA EN EL ENTORNO ESCOLAR DEL DISTRITO FEDERAL; LEY PARA LA PROTECCIÓN, ATENCIÓN Y ASISTENCIA A LAS VÍCTIMAS DE LOS DELITOS EN MATERIA DE TRATA DE PERSONAS DEL DISTRITO FEDERAL; LEY PARA PREVENIR LA VIOLENCIA EN LOS ESPECTÁCULOS DEPORTIVOS EN EL DISTRITO FEDERAL; LEY QUE ESTABLECE EL PROCEDIMIENTO DE REMOCIÓN DE LOS SERVIDORES PÚBLICOS QUE DESIGNA LA ASAMBLEA LEGISLATIVA DEL DISTRITO FEDERAL Y DE LOS TITULARES DE LOS ÓRGANOS POLÍTICO ADMINISTRATIVOS DEL DISTRITO FEDERAL; Y LEY REGISTRAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 18 DE DICIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE REFORMAN, ADICIONAN Y DEROGAN, DIVERSOS ARTÍCULOS DEL CÓDIGO CIVIL PARA EL DISTRITO FEDERAL; CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DEL DISTRITO FEDERAL; CÓDIGO FISCAL DEL DISTRITO FEDERAL; CÓDIGO PENAL PARA EL DISTRITO FEDERAL; LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL; LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL; LEY DE ASISTENCIA Y PREVENCIÓN DE LA VIOLENCIA FAMILIAR; LEY DE CENTROS DE RECLUSIÓN PARA EL DISTRITO FEDERAL; LEY DE CULTURA CÍVICA DEL DISTRITO FEDERAL; LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL; LEY DE EXTINCIÓN DE DOMINIO PARA EL DISTRITO FEDERAL; LEY DE FISCALIZACIÓN SUPERIOR DE LA CIUDAD DE MÉXICO; LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA DEL TRIBUNAL SUPERIOR DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA EN LA PROCURACIÓN DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA PARA ADOLESCENTES PARA EL DISTRITO FEDERAL; LEY DE PARTICIPACIÓN CIUDADANA DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LAS VÍCTIMAS DEL DELITO DE SECUESTRO PARA EL DISTRITO FEDERAL; LEY DE PRESTACIÓN DE SERVICIOS INMOBILIARIOS DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN DE DATOS PERSONALES PARA EL DISTRITO FEDERAL; LEY DE SALUD DEL DISTRITO FEDERAL; LEY DE SALUD MENTAL DEL DISTRITO FEDERAL; LEY DE SEGURIDAD PRIVADA PARA EL DISTRITO FEDERAL; LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA ADMINISTRACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA PROCURACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL; LEY DEL INSTITUTO DE ESTUDIOS CIENTÍFICOS PARA LA PREVENCIÓN DEL DELITO EN EL DISTRITO FEDERAL; LEY DEL INSTITUTO DE VERIFICACIÓN ADMINISTRATIVA DEL DISTRITO FEDERAL; LEY DEL NOTARIADO PARA EL DISTRITO FEDERAL; LEY DE LA COMISIÓN DE DERECHOS HUMANOS DEL DISTRITO FEDERAL; LEY DE LA DEFENSORÍA PÚBLICA DEL DISTRITO FEDERAL; LEY DE LOS DERECHOS DE LAS PERSONAS ADULTAS MAYORES EN EL DISTRITO FEDERAL; LEY ORGÁNICA DEL TRIBUNAL SUPERIOR DE JUSTICIA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL; LEY PARA LA ATENCIÓN INTEGRAL DEL CONSUMO DE SUSTANCIAS PSICOACTIVAS DEL DISTRITO FEDERAL; LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DEL DISTRITO FEDERAL; LEY PARA LA PROMOCIÓN DE LA CONVIVENCIA LIBRE DE VIOLENCIA EN EL ENTORNO ESCOLAR DEL DISTRITO FEDERAL; LEY PARA LA PROTECCIÓN, ATENCIÓN Y ASISTENCIA A LAS VÍCTIMAS DE LOS DELITOS EN MATERIA DE TRATA DE PERSONAS DEL DISTRITO FEDERAL; LEY PARA PREVENIR LA VIOLENCIA EN LOS ESPECTÁCULOS DEPORTIVOS EN EL DISTRITO FEDERAL; LEY QUE ESTABLECE EL PROCEDIMIENTO DE REMOCIÓN DE LOS SERVIDORES PÚBLICOS QUE DESIGNA LA ASAMBLEA LEGISLATIVA DEL DISTRITO FEDERAL Y DE LOS TITULARES DE LOS ÓRGANOS POLÍTICO ADMINISTRATIVOS DEL DISTRITO FEDERAL; Y LEY REGISTRAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 18 DE DICIEMBRE DE 2014.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal.
 

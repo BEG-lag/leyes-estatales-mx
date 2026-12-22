@@ -3,7 +3,7 @@ title: Ley de Equilibrio Ecológico y Protección al Ambiente del Estado de Chih
 slug: chihuahua_ley_de_equilibrio_ecologico_y_proteccion_al_ambiente_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2005-06-08'
+last_reform: '2018-05-12'
 articles: 227
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1318.doc
 publisher: H. Congreso del Estado de Chihuahua

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2018-10-19'
 ---
 
 # Ley de la Policia Estatal de Seguridad y Custodia Penitenciaria de Baja California
@@ -674,7 +675,7 @@ Artículo 35.- Fue reformado mediante el Decreto No. 267, publicado en el Perió
 
 ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO No. 267, POR EL QUE SE APRUEBA LA REFORMA A LOS ARTÍCULOS 1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 21, 22, 23, 25, 27, 29, 33, 34, Y 35, PUBLICADO EN EL PERIÓDICO OFICIAL No. 48, SECCIÓN II, TOMO CXXV, DE FECHA 19 DE OCTUBRE DE 2018, EXPEDIDO POR LA H. XXII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 

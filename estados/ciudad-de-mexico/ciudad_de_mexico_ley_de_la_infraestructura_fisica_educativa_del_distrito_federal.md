@@ -8,11 +8,18 @@ articles: 33
 source: https://www.congresocdmx.gob.mx/archivo-9e83096e36f718f05155d9950a05923a4b5b2a9c.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2015-11-12'
+pending_reforms:
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 24-12-2025 que este texto no incluye.
 ---
 
 # Ley de la Infraestructura Física Educativa del Distrito Federal
+
+#### CAPÍTULO I · Disposiciones Generales
 
 ###### Artículo 1º.
 
@@ -78,7 +85,7 @@ Para el cumplimiento de esta Ley se estará a lo dispuesto en los tratados inter
 
 Las universidades y demás instituciones de educación superior autónomas a que se refiere la fracción VII del artículo 3o. de la Constitución Política de los Estados Unidos Mexicanos, podrán suscribir convenios con el Instituto en materia de infraestructura física educativa en los términos de esta ley.
 
-C A P Í T U L O I I D e l a C a l i d a d d e l a I n f r a e s t r u c t u r a F í s i c a E d u c a t i v a
+#### CAPÍTULO II · De la Calidad de la Infraestructura Física Educativa
 
 ###### Artículo 7º.
 
@@ -110,9 +117,7 @@ Las autoridades en la materia, en el ámbito de sus respectivas competencias, de
 
 Asimismo, promoverán mecanismos para acceder a fuentes alternas de financiamiento conforme lo establezca el Reglamento de esta Ley. Por lo que el Instituto será el único ente con facultades centralizadas en uso de recursos presupuestales en la materia.
 
-C A P Í T U L O I I I
-
-D e l a C e r t i f i c a c i ó n d e l a I n f r a e s t r u c t u r a F í s i c a E d u c a t i v a
+#### CAPÍTULO III · De la Certificación de la Infraestructura Física Educativa
 
 ###### Artículo 13.
 
@@ -124,7 +129,7 @@ Para obtener la certificación de la calidad de la INFE, los interesados deberá
 
 Los distintos tipos de certificados y su vigencia serán especificados en el Reglamento.
 
-C A P Í T U L O I V D e l I n s t i t u t o L o c a l d e I n f r a e s t r u c t u r a F í s i c a E d u c a t i v a
+#### CAPÍTULO IV · Del Instituto Local de Infraestructura Física Educativa
 
 ###### Artículo 15.
 
@@ -156,9 +161,7 @@ IV. Con los bienes e ingresos que obtenga por cualquier otro título legal de ac
 
 Por lo que el Instituto será el único ente con facultades centralizadas en uso de recursos presupuestales en la materia.
 
-C A P Í T U L O V
-
-D e l a s A t r i b u c i o n e s d e l I n s t i t u t o L o c a l d e l a I n f r a e s t r u c t u r a F í s i c a E d u c a t i v a
+#### CAPÍTULO V · De las Atribuciones del Instituto Local de la Infraestructura Física Educativa
 
 ###### Artículo 19.
 
@@ -252,9 +255,7 @@ Los ingresos generados por los servicios prestados en los términos del artícul
 
 La operación de estos recursos quedará al cargo del Instituto, bajo la supervisión y apoyo de la Secretaría de Finanzas, debiendo registrarse con claridad las distintas formas de obtención de recursos financieros, criterios de aplicación del gasto y, en su caso, recuperación, rendición de cuentas e indicadores de gestión, así como metas resultantes de la aplicación de tales recursos.
 
-C A P Í T U L O V I
-
-D e l a A d m i n i s t r a c i ó n d e l I n s t i t u t o L o c a l d e l a I n f r a e s t r u c t u r a F í s i c a E d u c a t i v a
+#### CAPÍTULO VI · De la Administración del Instituto Local de la Infraestructura Física Educativa
 
 ###### Artículo 22.
 
@@ -424,7 +425,7 @@ DÉCIMO PRIMERO. Se derogan todas las demás disposiciones que se opongan al pre
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio, en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veinte días del mes de octubre del año dos mil nueve.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE EDUCACIÓN, MARIO CARRILLO HUERTA.- FIRMA.- EL SECRETARIO DE FINANZAS, MARIO MARTÍN DELGADO CARRILLO.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, FERNANDO JOSÉ ABOITIZ SARO.- FIRMA.- EL SECRETARIO DE PROTECCIÓN CIVIL, ELÍAS MIGUEL MORENO BRIZUELA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE LA INFRAESTRUCTURA FÍSICA EDUCATIVA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 12 DE NOVIEMBRE DE 2015.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE LA INFRAESTRUCTURA FÍSICA EDUCATIVA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 12 DE NOVIEMBRE DE 2015.**
 
 **ARTÍCULOS TRANSITORIOS**
 

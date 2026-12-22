@@ -6,6 +6,7 @@ jurisdiction: Nayarit
 last_reform: '2017-07-27'
 articles: 64
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/Proteccion_de_Personas_Defensoras_de_Derechos_Humanos_y_Periodistas_del_Estado_de_Nayarit_ley_para_la.docx
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
 audit: publicado

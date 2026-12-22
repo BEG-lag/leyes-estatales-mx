@@ -3,7 +3,7 @@ title: Ley que establece las bases para la Prevención y la Atención de la Viol
 slug: queretaro_ley_que_establece_las_bases_para_la_prevencion_y_la_atencion_de_la_violencia_fam_cc227ca6
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2025-01-01'
+last_reform: '2024-09-27'
 articles: 20
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-102.pdf
 publisher: Legislatura del Estado de Querétaro
@@ -314,7 +314,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉ
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO DEL ESTADO DE QUERÉTARO, A LOS VEINTICINCO DÍAS DEL MES DE SEPTIEMBRE DEL AÑO DOS MIL OCHO.
 
-A T E N T A M E N T E LV LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
+ATENTAMENTE LV LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
 DIP. MIGUEL MARTÍNEZ PEÑALOZA PRESIDENTE Rúbrica
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-07-25'
 ---
 
 # Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano para el Estado de Campeche
@@ -80,7 +81,7 @@ Es obligación del Estado y de sus Municipios, promover una cultura de correspon
 
 Para los efectos de esta Ley, se entenderá por:
 
-I. Acción urbanística: A los actos o actividades tendientes al uso o aprovechamiento del suelo dentro de áreas urbanizadas o urbanizables y áreas rurales, tales como: subdivisiones, parcelaciones, fusiones, relotificaciones, fraccionamientos, condominios, conjuntos urbanos o urbanizaciones en general, así́ como de construcción, ampliación, remodelación, reparación, demolición o reconstrucción de inmuebles, de propiedad pública o privada, que por su naturaleza están determinadas en los planes o programas de desarrollo urbano o cuentan con los permisos correspondientes. Comprende también la realización de obras de equipamiento, infraestructura o servicios urbanos;
+I. Acción urbanística: A los actos o actividades tendientes al uso o aprovechamiento del suelo dentro de áreas urbanizadas o urbanizables y áreas rurales, tales como: subdivisiones, parcelaciones, fusiones, relotificaciones, fraccionamientos, condominios, conjuntos urbanos o urbanizaciones en general, así como de construcción, ampliación, remodelación, reparación, demolición o reconstrucción de inmuebles, de propiedad pública o privada, que por su naturaleza están determinadas en los planes o programas de desarrollo urbano o cuentan con los permisos correspondientes. Comprende también la realización de obras de equipamiento, infraestructura o servicios urbanos;
 
 II. Aprovechamiento: Al uso de suelo, destino de suelo, giro, clasificación o actividad en específico a que se dedica o puede dedicarse un lote, predio, edificación o parte de ella;
 
@@ -142,7 +143,7 @@ XXX. Derecho de vía: Al área de suelo o terreno que se establece en un plan de
 
 XXXI. Desarrollo metropolitano: Proceso de planeación, regulación, gestión, financiamiento y ejecución de acciones, obras y servicios, en zonas metropolitanas que, por su población, extensión y complejidad, deberán participar en forma coordinada los tres órdenes de gobierno de acuerdo a sus atribuciones;
 
-XXXII. Desarrollo regional: Al proceso de crecimiento económico en dos o más centros de población determinados, garantizando el mejoramiento de la calidad de vida de la población, la preservación del ambiente, así́ como la conservación y reproducción de los recursos naturales;
+XXXII. Desarrollo regional: Al proceso de crecimiento económico en dos o más centros de población determinados, garantizando el mejoramiento de la calidad de vida de la población, la preservación del ambiente, así como la conservación y reproducción de los recursos naturales;
 
 XXXIII. Desarrollo urbano: Al proceso de planeación y regulación de la fundación, conservación, mejoramiento, consolidación y crecimiento de los centros de población; en donde se privilegia al ser humano, el medio ambiente, la calidad de vida y el bien común, partiendo de estrategias y objetivos reflejados en ejes compositivos vertebradores del espacio público, la infraestructura, el equipamiento y la movilidad;
 
@@ -172,7 +173,7 @@ XLV. Fraccionamiento: A la modalidad en la ejecución de una acción urbanístic
 
 XLVI. Fundación: A la acción de establecer un nuevo asentamiento humano;
 
-XLVII. Gestión integral de riesgos: Al conjunto de acciones encaminadas a la identificación, análisis, evaluación, control y reducción de los riesgos, considerándolos por su origen multifactorial y en un proceso permanente de construcción que involucra a los tres órdenes de gobierno, así́ como a los sectores de la sociedad, lo que facilita la implementación de políticas públicas, estrategias y procedimientos que combatan las causas estructurales de los desastres y fortalezcan las capacidades de resiliencia o resistencia de la sociedad. Comprende la identificación de los riesgos y, en su caso, su proceso de formación, previsión, prevención, mitigación, preparación, auxilio, recuperación y reconstrucción;
+XLVII. Gestión integral de riesgos: Al conjunto de acciones encaminadas a la identificación, análisis, evaluación, control y reducción de los riesgos, considerándolos por su origen multifactorial y en un proceso permanente de construcción que involucra a los tres órdenes de gobierno, así como a los sectores de la sociedad, lo que facilita la implementación de políticas públicas, estrategias y procedimientos que combatan las causas estructurales de los desastres y fortalezcan las capacidades de resiliencia o resistencia de la sociedad. Comprende la identificación de los riesgos y, en su caso, su proceso de formación, previsión, prevención, mitigación, preparación, auxilio, recuperación y reconstrucción;
 
 XLVIII. Imagen urbana: Al conjunto de elementos naturales, construidos y artísticos que integran una ciudad, tales como la traza urbana, la zonificación urbana, sus usos y destinos, el espacio público, los edificios, el equipamiento urbano, las expresiones plásticas, los hitos, los corredores biológicos, el medio ambiente natural, y todo aquello que formando referencias visuales, dan identidad al centro de población, transmitiendo valores y cosmovisiones, fortaleciendo el arraigo y la dignidad de sus moradores de una localidad;
 
@@ -308,11 +309,11 @@ CXIII. Zonas: A las superficies de suelo en que se divide un centro de població
 
 CXIV. Zonas de riesgo: A las superficies de suelo de un centro de población o de un Municipio, identificadas como tales por los atlas de riesgos, que por su ubicación representan peligro, debido a factores antropogénicos o naturales, que pueden causar daños o perjuicios a las personas o a sus bienes;
 
-CXV. Zonificación: A la determinación de las áreas que integran y delimitan un territorio; sus aprovechamientos predominantes y las reservas, usos y destinos, así́ como la delimitación de las áreas de crecimiento, conservación, consolidación y mejoramiento;
+CXV. Zonificación: A la determinación de las áreas que integran y delimitan un territorio; sus aprovechamientos predominantes y las reservas, usos y destinos, así como la delimitación de las áreas de crecimiento, conservación, consolidación y mejoramiento;
 
-CXVI. Zonificación Primaria: A la determinación de las áreas que integran y delimitan un centro de población; comprendiendo las áreas urbanizadas y áreas urbanizables, incluyendo las reservas de crecimiento, las áreas no urbanizables y las áreas naturales protegidas, así́ como la red de vialidades primarias; y
+CXVI. Zonificación Primaria: A la determinación de las áreas que integran y delimitan un centro de población; comprendiendo las áreas urbanizadas y áreas urbanizables, incluyendo las reservas de crecimiento, las áreas no urbanizables y las áreas naturales protegidas, así como la red de vialidades primarias; y
 
-CXVII. Zonificación Secundaria: A la determinación de los usos de suelo en un espacio edificable y no edificable, así́ como la definición de los destinos específicos.
+CXVII. Zonificación Secundaria: A la determinación de los usos de suelo en un espacio edificable y no edificable, así como la definición de los destinos específicos.
 
 ###### Artículo 4.
 
@@ -330,7 +331,7 @@ II. Equidad e inclusión: Garantizar el ejercicio pleno de derechos en condicion
 
 III. Derecho a la propiedad urbana: Garantizar los derechos de propiedad inmobiliaria con la intención de que las y los propietarios tengan protegidos sus derechos, pero también asuman responsabilidades especificas con el Estado y con la sociedad, respetando los derechos y límites previstos en la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado de Campeche y esta Ley. El interés público prevalecerá en la ocupación y aprovechamiento del territorio;
 
-IV. Coherencia y racionalidad: Adoptar perspectivas que promuevan el Ordenamiento Territorial y el Desarrollo Urbano de manera equilibrada, armónica, racional y congruente, acorde a los planes y políticas nacionales centradas en el ser humano y la sustentabilidad medioambiental; así́ como procurar la eficiencia y transparencia en el uso de los recursos públicos;
+IV. Coherencia y racionalidad: Adoptar perspectivas que promuevan el Ordenamiento Territorial y el Desarrollo Urbano de manera equilibrada, armónica, racional y congruente, acorde a los planes y políticas nacionales centradas en el ser humano y la sustentabilidad medioambiental; así como procurar la eficiencia y transparencia en el uso de los recursos públicos;
 
 V. Participación democrática y transparencia: A la acción de proteger el derecho de todas las personas a participar en la formulación, seguimiento y evaluación de las políticas, planes y programas que determinan el desarrollo de las ciudades y el territorio. Para lograrlo se deberá brindar la información oportuna a las instancias de coordinación institucional y a los organismos auxiliares de participación ciudadana, asimismo se garantizará la transparencia y el acceso a la información pública de conformidad con lo dispuesto en la presente Ley y demás legislación aplicable en la materia;
 
@@ -396,7 +397,7 @@ III. La constitución de reservas territoriales para el desarrollo urbano;
 
 IV. La regularización de la tenencia de la tierra en los centros de población;
 
-V. La ejecución de obras de infraestructura, de equipamiento y de servicios urbanos y metropolitanos, así́ como el impulso de aquellas destinadas para la movilidad urbana;
+V. La ejecución de obras de infraestructura, de equipamiento y de servicios urbanos y metropolitanos, así como el impulso de aquellas destinadas para la movilidad urbana;
 
 VI. La protección del patrimonio, natural y cultural de los centros de población;
 
@@ -460,7 +461,7 @@ Corresponde al H. Congreso del Estado:
 
 I. Legislar en materia de asentamientos humanos, desarrollo urbano y ordenamiento territorial, así como para la planeación, gestión, coordinación y desarrollo de zonas metropolitanas, atendiendo a las facultades concurrentes previstas en la Constitución Política de los Estados Unidos Mexicanos y en lo dispuesto por esta Ley;
 
-II. Emitir y, en su caso, modificar la legislación local en materia de desarrollo urbano que permita contribuir al financiamiento e instrumentación del ordenamiento territorial y el desarrollo urbano y metropolitano en condiciones de equidad, así́ como para la recuperación de las inversiones públicas y del incremento de valor de la propiedad inmobiliaria generado por la consolidación y el crecimiento urbano;
+II. Emitir y, en su caso, modificar la legislación local en materia de desarrollo urbano que permita contribuir al financiamiento e instrumentación del ordenamiento territorial y el desarrollo urbano y metropolitano en condiciones de equidad, así como para la recuperación de las inversiones públicas y del incremento de valor de la propiedad inmobiliaria generado por la consolidación y el crecimiento urbano;
 
 III. Establecer por medio de la Auditoría Superior del Estado procedimientos de auditoria administrativa, a fin de verificar en su caso, la observancia de esta Ley, de los planes, y programas de desarrollo urbano, y su zonificación por parte de las autoridades municipales; y
 
@@ -714,7 +715,7 @@ Los reglamentos y demás disposiciones municipales establecerán las normas y li
 
 ###### Artículo 17.
 
-La Secretaría con la participación, en su caso, de otras dependencias y entidades de la Administración Pública Estatal, promoverá la celebración de convenios y acuerdos de coordinación con otras Entidades Federativas y la Federación con la intervención de los Municipios y demarcaciones territoriales respectivas, así́ como de convenios de concertación con los sectores social y privado.
+La Secretaría con la participación, en su caso, de otras dependencias y entidades de la Administración Pública Estatal, promoverá la celebración de convenios y acuerdos de coordinación con otras Entidades Federativas y la Federación con la intervención de los Municipios y demarcaciones territoriales respectivas, así como de convenios de concertación con los sectores social y privado.
 
 ### TÍTULO TERCERO · ÓRGANOS DE PARTICIPACIÓN SOCIAL Y CIUDADANA
 

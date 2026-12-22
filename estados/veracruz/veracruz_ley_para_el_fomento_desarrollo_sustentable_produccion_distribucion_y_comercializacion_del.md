@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-12-02'
 ---
 
 # Ley para el Fomento, Desarrollo Sustentable, Producción, Distribución y Comercialización del Café Veracruzano
@@ -592,7 +593,7 @@ María Elisa Manterola Sainz Diputada presidenta Rúbrica.
 
 Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/00001101 de los diputados presidenta y secretario de la Sexagésima Cuarta Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los seis días del mes de agosto del año dos mil dieciocho.
 
-A t e n t a m e n t e Miguel Ángel Yunes Linares Gobernador del Estado Rúbrica.
+Atentamente Miguel Ángel Yunes Linares Gobernador del Estado Rúbrica.
 
 folio 2053 NOTA DEL EDITOR:
 
@@ -604,7 +605,9 @@ LEY 689 G.O. 5 DE OCTUBRE DE 2018
 
 LEY PARA EL FOMENTO, DESARROLLO SUSTENTABLE, PRODUCCIÓN, DISTRIBUCIÓN Y COMERCIALIZACIÓN DEL CAFÉ VERACRUZANO
 
-TRANSITORIOS Primero. Esta ley entrará en vigor el día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+**TRANSITORIOS**
+
+Primero. Esta ley entrará en vigor el día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
 Segundo. Para efectos de Integrar el instituto en términos del Artículo 24 del presente ordenamiento, así como designar al director general y el Reglamento interno del Instituto Veracruzano del Café se formulará por un comité integrado por la Comisión Especial para atender lo relativo a la Industria del Café de la LXIV Legislatura del Congreso del Estado y la SEDARPA, en un término de 90 días naturales contados a partir de la entrada en vigor de la presente Ley.
 
@@ -618,7 +621,9 @@ DECRETO 870 G.O. 2 DE DICIEMBRE DE 2021
 
 QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY PARA EL FOMENTO, DESARROLLO SUSTENTABLE, PRODUCCIÓN, DISTRIBUCIÓN Y COMERCIALIZACIÓN DEL CAFÉ VERACRUZANO REFORMA ÚNICO. Se reforman los artículos del 1 al 54 y se adiciona el artículo 55 todos de la 1 Ley para el Fomento, Desarrollo Sustentable, Producción, Distribución y Comercialización del Café Veracruzano, para quedar como sigue:
 
-TRANSITORIOS PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
+**TRANSITORIOS**
+
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
 SEGUNDO. El Consejo Consultivo aprobará los lineamientos para su funcionamiento en un plazo no mayor a noventa días hábiles, contado a partir de su instalación.
 

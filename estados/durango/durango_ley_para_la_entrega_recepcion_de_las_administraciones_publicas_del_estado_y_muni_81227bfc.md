@@ -8,7 +8,7 @@ articles: 62
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20PARA%20LA%20ENTREGA-RECEPCION%20DE%20LAS%20ADMINISTRACIONES.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2026-06-07'
 ---
@@ -771,8 +771,6 @@ DIP. ERNESTO ABEL ALANÍS HERRERA, PRESIDENTE.- DIP. MARIBEL AGUILERA CHÁIREZ, 
 
 DECRETO 365, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 43, DE FECHA 26 DE NOVIEMBRE DE 2009.
 
-\--------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 138, LXVI LEGISLATURA, PERIODICO OFICIAL No. 38 DE FECHA 11 DE MAYO DE 2017.
 
 ARTÍCULO ÚNICO.- Se reforma la fracción XII del artículo 2 de la Ley para la Entrega-Recepción de las Administraciones Públicas del Estado y Municipios de Durango, para quedar como sigue:
@@ -786,8 +784,6 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 El Ciudadano Gobernador del Estado sancionará, promulgará y dispondrá se publique, circule y observe.
 
 DIP. GINA GERARDINA CAMPUZANO GONZÁLEZ, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. MAR GRECIA OLIVA GUERRERO, SECRETARIA. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 474, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 92 BIS DEL 15 DE DICIEMBRE DE 2020.
 
@@ -805,8 +801,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. RIGOBERTO QUIÑONEZ SAMANIEGO, PRESIDENTE; DIP. CLAUDIA JULIETA DOMÍNGUEZ ESPINOZA, SECRETARIA; DIP. JOSÉ LUIS ROCHA MEDINA, SECRETARIO. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 128, LXX LEGISLATURA, PERIODICO OFICIAL No. 103 BIS DEL 26 DE DICIEMBRE DE 2024.
 
 ARTÍCULO ÚNICO: Se reforman los artículos 14, 31 y 32 de la Ley para la Entrega-Recepción de las Administraciones Públicas del Estado y Municipios de Durango.
@@ -823,13 +817,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MARÍA DEL ROCÍO REBOLLO MENDOZA, PRESIDENTA. DIP. DELIA LETICIA ENRÍQUEZ ARRIAGA, SECRETARIA. DIP. VERÓNICA GONZÁLEZ OLGUÍN, SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 439, LXX LEGISLATURA, PERIODICO OFICIAL No. 46 BIS DEL 07 DE JUNIO DE 2026.
 
 ARTÍCULO ÚNICO. Se reforma el artículo 1, las fracciones I, IV, XII y XIII del artículo 2, el primer y último párrafo del artículo 3, el artículo 4, el artículo 5, el primer párrafo y las fracciones III y IV del artículo 6, el inciso b) y el último párrafo del artículo 7, las fracciones I y II del artículo 8, el artículo 9, el artículo 11, el primer párrafo y las fracciones II y III del artículo 12, el artículo 13, el tercer párrafo del artículo 14, el artículo 15, el artículo 16, el artículo 18, el primer y segundo párrafo del artículo 19, el artículo 20, el artículo 21, el artículo 22, el artículo 24, el artículo 26, el primer párrafo del artículo 29, el artículo 30, las fracciones XV y XVIII del artículo 31, el inciso c) de la fracción III, los incisos a), b), c) y d) de la fracción IV del artículo 32, el segundo párrafo del artículo 33, el artículo 40, el artículo 41, el artículo 43, el artículo 46, el artículo 47, el artículo 48, el artículo 49, el artículo 51, el artículo 52, el artículo 53, el artículo 55, la fracción II del artículo 56, el primer párrafo del artículo 58, el primer párrafo del artículo 60 y el artículo 61; se adiciona la fracción V al artículo 6, la fracción IV al artículo 12, un segundo párrafo al artículo 13, un tercer párrafo al artículo 19, un segundo párrafo al artículo 29, un segundo párrafo a la fracción V del artículo 32, un tercer párrafo al artículo 33, el artículo 54 BIS a la Ley para la Entrega-Recepción de las Administraciones Públicas del Estado y Municipios de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 

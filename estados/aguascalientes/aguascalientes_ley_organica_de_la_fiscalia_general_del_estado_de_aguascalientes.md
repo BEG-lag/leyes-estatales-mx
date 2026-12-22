@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-10-12'
 ---
 
 # Ley Organica de la Fiscalia General del Estado de Aguascalientes
@@ -20,7 +21,7 @@ audit_date: '2026-12-19'
 
 ##### SECCIÓN SÉPTIMA · Comisión de Honor y Justicia
 
-T R A N S I T O R I O S
+TRANSITORIOS
 
 LEY ORGÁNICA DE LA FISCALÍA GENERAL DEL ESTADO DE AGUASCALIENTES
 

@@ -9,10 +9,16 @@ source: https://www.congresocdmx.gob.mx/archivo-812a706cdd1ff1ea0317f688293c562f
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-22'
+congress_last_reform: '2024-03-04'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra la misma última reforma.
 ---
 
 # Ley de Comedores Sociales de la Ciudad de México
+
+### TÍTULO PRIMERO
+
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 1.
 
@@ -78,7 +84,7 @@ Secretaría: La Secretaría de Inclusión y Bienestar Social de la Ciudad de Mé
 
 Sistema: Sistema de Seguridad Alimentaria y Nutricional de la Ciudad de México.
 
-C A P Í T U L O I I D E L A S A U T O R I D A D E S C O M P E T E N T E S
+#### CAPÍTULO II · DE LAS AUTORIDADES COMPETENTES
 
 ###### Artículo 5.
 
@@ -102,9 +108,9 @@ El Gobierno de la Ciudad de México, en uso de sus atribuciones, podrá realizar
 
 Será requisito indispensable para dar cumplimiento a lo establecido en el párrafo anterior, que la persona propietaria del inmueble que albergue el comedor comunitario presente la constancia emitida por la autoridad competente, que certifique que se encuentra operando un comedor comunitario en su propiedad.
 
-T Í T U L O S E G U N D O
+### TÍTULO SEGUNDO
 
-C A P Í T U L O I D E L O S C O M E D O R E S
+#### CAPÍTULO I · DE LOS COMEDORES
 
 ###### Artículo 10.
 
@@ -156,7 +162,7 @@ V. Que el Gobierno de la Ciudad de México revise de manera semestral las instal
 
 Para la determinación de las colonias de atención social prioritaria, la persona titular de la Jefatura de Gobierno de la Ciudad de México y los diferentes Órganos Políticos Administrativos requerirán anualmente, al Consejo de Evaluación del Desarrollo de la Ciudad de México, un listado con las colonias que presentan rezagos en materia de desarrollo social; así como el comparativo que guarden con el Índice de Desarrollo Social que publica el Instituto Nacional de Estadística y Geografía del año que corresponda. Dicho listado se publicará en la Gaceta Oficial de la Ciudad de México, a más tardar el 31 de enero de cada año, así como en cada uno de los portales de Internet de la Secretaría, de la Secretaría de Salud y de cada Alcaldía de la Ciudad de México.
 
-C A P Í T U L O I I D E L O S C O M E D O R E S C O M U N I T A R I O S
+#### CAPÍTULO II · DE LOS COMEDORES COMUNITARIOS
 
 ###### Artículo 14.
 
@@ -176,7 +182,7 @@ Cada comedor comunitario debe contar con un Comité de Administración, que es r
 
 Las personas integrantes del Comité de Administración, no deberán desempeñar empleo, cargo o comisión en el servicio público o en partido político alguno.
 
-C A P Í T U L O I I I D E L O S C O M E D O R E S P O P U L A R E S
+#### CAPÍTULO III · DE LOS COMEDORES POPULARES
 
 ###### Artículo 17.
 
@@ -188,7 +194,7 @@ La operación de los comedores populares de la Ciudad de México no será regula
 
 Cada comedor popular debe contar con un Grupo Solidario, el cual asumirá la función de la administración del comedor popular y ningún integrante deberá ser persona servidora pública.
 
-C A P Í T U L O I V D E L O S C O M E D O R E S P Ú B L I C O S
+#### CAPÍTULO IV · DE LOS COMEDORES PÚBLICOS
 
 ###### Artículo 19.
 
@@ -216,7 +222,9 @@ Durante y después de la emergencia o desastre se podrán establecer comedores i
 
 La Autoridad Responsable realizará una amplia difusión de la ubicación y horarios de los comedores, tanto fijos como itinerantes, que proporcionen servicio durante el tiempo que dure la emergencia.
 
-La Autoridad Responsable desarrollará, en coordinación con la Secretaría de Salud, un protocolo aplicable durante la emergencia, atendiendo a sus características, para garantizar la correcta inocuidad en el manejo, recepción y distribución de los alimentos, con un énfasis preventivo en la propagación de contagios. C A P Í T U L O V D E L A S P E R S O N A S U S U A R I A S Y B E N E F I C I A R I A S
+La Autoridad Responsable desarrollará, en coordinación con la Secretaría de Salud, un protocolo aplicable durante la emergencia, atendiendo a sus características, para garantizar la correcta inocuidad en el manejo, recepción y distribución de los alimentos, con un énfasis preventivo en la propagación de contagios.
+
+#### CAPÍTULO V · DE LAS PERSONAS USUARIAS Y BENEFICIARIAS
 
 ###### Artículo 21.
 
@@ -238,9 +246,9 @@ Los datos personales de las personas usuarias o beneficiarias de los comedores s
 
 En correspondencia social, las personas usuarias y beneficiarias podrán recibir capacitación y/o pláticas sobre nutrición, cultura cívica, prevención de violencia contra las mujeres, derechos humanos, proyectos productivos, culturales u otras que sean establecidas por la Autoridad.
 
-T Í T U L O T E R C E R O D E L M A N E J O R E S P O N S A B L E D E R E S I D U O S
+### TÍTULO TERCERO · DEL MANEJO RESPONSABLE DE RESIDUOS
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 24.
 
@@ -250,9 +258,9 @@ Aplicando supletoriamente lo establecido en la Ley de Residuos Sólidos y la Ley
 
 *Artículo modificado y publicado en la GOCDMX el 04 de marzo de 2024*
 
-T Í T U L O C U A R T O D E L A B A S T O A L O S C O M E D O R E S
+### TÍTULO CUARTO · DEL ABASTO A LOS COMEDORES
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 25.
 
@@ -282,9 +290,9 @@ La Autoridad Responsable establecerá los criterios para la adquisición de insu
 
 *Artículo modificado y publicado en la GOCDMX el 04 de marzo de 2024*
 
-T Í T U L O Q U I N T O D E L A S S A N C I O N E S E I N F R A C C I O N E S
+### TÍTULO QUINTO · DE LAS SANCIONES E INFRACCIONES
 
-C A P Í T U L O Ú N I C O D E L A S C A U S A S D E S A N C I O N E S P A R A L O S C O M E D O R E S
+#### CAPÍTULO ÚNICO · DE LAS CAUSAS DE SANCIONES PARA LOS COMEDORES
 
 ###### Artículo 28.
 
@@ -398,7 +406,7 @@ En el supuesto de baja definitiva de un comedor popular por los motivos que hace
 
 Las violaciones a lo establecido por la presente Ley, y demás disposiciones que de ella emanen, serán sancionadas por la normatividad aplicable.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO.- Túrnese al Jefe de Gobierno para su promulgación y publicación en la Gaceta Oficial del Distrito Federal y para su mayor difusión publíquese en el Diario Oficial de la Federación.
 
@@ -416,7 +424,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los treinta y un días del mes de marzo del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, TANYA MÜLLER GARCÍA.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 23 DE LA LEY DE COMEDORES SOCIALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 01 DE DICIEMBRE DE 2020.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 23 DE LA LEY DE COMEDORES SOCIALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 01 DE DICIEMBRE DE 2020.**
 
 PRIMERO. Publíquese en la Gaceta Oficial de la Ciudad de México.
 
@@ -426,7 +434,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los tres días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado a, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la ciudad de México, para su debida publicación y observancia, expido el presente decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintisiete días del mes de noviembre del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 1; 2; 3; 4; 5; 8; 9; 10; PRIMER PÁRRAFO, FRACCIONES I, III, V, VI, VII Y VIII DEL ARTÍCULO 11; PRIMER PÁRRAFO, FRACCIONES I, III, IV Y V DEL ARTÍCULO 12; 13; 14; 15; 16; 17; 18; 19; INCISOS A) Y B) DEL ARTÍCULO 20; PRIMER PÁRRAFO Y FRACCIÓN II DEL ARTÍCULO 21; 22; 23; 24; 25; 26; 27; 28; 29 Y LOS NOMBRES DEL CAPÍTULO V, DEL TÍTULO SEGUNDO Y DEL CAPÍTULO ÚNICO DEL TÍTULO QUINTO; SE ADICIONAN LAS FRACCIONES IX, X Y XI AL ARTÍCULO 11; UN INCISO C) AL ARTÍCULO 20; Y LOS ARTÍCULOS 20 BIS; 30; 31; 32; 33 Y 34, TODOS DE LA LEY DE COMEDORES SOCIALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 31 DE MAYO DE 2021.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 1; 2; 3; 4; 5; 8; 9; 10; PRIMER PÁRRAFO, FRACCIONES I, III, V, VI, VII Y VIII DEL ARTÍCULO 11; PRIMER PÁRRAFO, FRACCIONES I, III, IV Y V DEL ARTÍCULO 12; 13; 14; 15; 16; 17; 18; 19; INCISOS A) Y B) DEL ARTÍCULO 20; PRIMER PÁRRAFO Y FRACCIÓN II DEL ARTÍCULO 21; 22; 23; 24; 25; 26; 27; 28; 29 Y LOS NOMBRES DEL CAPÍTULO V, DEL TÍTULO SEGUNDO Y DEL CAPÍTULO ÚNICO DEL TÍTULO QUINTO; SE ADICIONAN LAS FRACCIONES IX, X Y XI AL ARTÍCULO 11; UN INCISO C) AL ARTÍCULO 20; Y LOS ARTÍCULOS 20 BIS; 30; 31; 32; 33 Y 34, TODOS DE LA LEY DE COMEDORES SOCIALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 31 DE MAYO DE 2021.**
 
 PRIMERO.- Túrnese a la persona titular de la Jefatura de Gobierno de la Ciudad de México para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -440,7 +448,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veinte días del
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintisiete días del mes de mayo del año dos mil veintiuno.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM URZÚA VENEGAS.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 1º DE LEY DE COMEDORES SOCIALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 23 DE MARZO DE 2002.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 1º DE LEY DE COMEDORES SOCIALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 23 DE MARZO DE 2002.**
 
 PRIMERO. - Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -450,7 +458,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los quince días del
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintidós días del mes de marzo del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, CARLOS ALBERTO ULLOA PÉREZ.- FIRMA-.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, MODIFICAN Y ADICIONAN LAS FRACCIONES XII Y XIII, DEL ARTÍCULO 11; EL DEL ARTÍCULO 24; EL PRIMER Y SEGUNDO PÁRRAFO, DEL ARTÍCULO 25; EL PRIMER PÁRRAFO Y SE ADICIONA UN SEGUNDO PÁRRAFO, AL ARTÍCULO 26 Y EL ARTÍCULO 27, TODOS DE LA LEY DE COMEDORES SOCIALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 04 DE MARZO DE 2024.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, MODIFICAN Y ADICIONAN LAS FRACCIONES XII Y XIII, DEL ARTÍCULO 11; EL DEL ARTÍCULO 24; EL PRIMER Y SEGUNDO PÁRRAFO, DEL ARTÍCULO 25; EL PRIMER PÁRRAFO Y SE ADICIONA UN SEGUNDO PÁRRAFO, AL ARTÍCULO 26 Y EL ARTÍCULO 27, TODOS DE LA LEY DE COMEDORES SOCIALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 04 DE MARZO DE 2024.**
 
 PRIMERO. - Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

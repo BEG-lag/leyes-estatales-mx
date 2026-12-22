@@ -8,11 +8,27 @@ articles: 36
 source: https://www.congresocdmx.gob.mx/archivo-c71c26848cf53394b562a59079d500ce6603d774.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2023-02-28'
+pending_reforms:
+- published: '2026-08-21'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-08-22'
+  articles:
+  - '3'
+  - '4'
+  - '8'
+  - '9'
+  - '28'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 21-08-2026 que este texto no incluye.
 ---
 
 # Ley de Economía Circular de la Ciudad de México
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO PRIMERO · DEL OBJETO Y ÁMBITO DE APLICACIÓN DE LA LEY
 
 ###### Artículo 1.
 
@@ -104,7 +120,7 @@ XXIV. Trabajo decente: aquél en el que se respeta plenamente la dignidad humana
 
 XXV. Vida útil: Fracción del ciclo de vida de un producto hasta que pierde la función original para la que fue diseñado.
 
-C A P Í T U L O S E G U N D O P R I N C I P I O S Y E N F O Q U E S D E D I S E Ñ O
+#### CAPÍTULO SEGUNDO · PRINCIPIOS Y ENFOQUES DE DISEÑO
 
 ###### Artículo 4.
 
@@ -146,9 +162,9 @@ V. Innovador: modifica características, procesos u otros elementos existentes, 
 
 VI. Sostenible: considera beneficios sociales y ambientales en todo su proceso creativo hasta su realización, conjuntando el beneficio económico con la generación de bienes y servicios asequibles para la población.
 
-T Í T U L O S E G U N D O D E L A S A U T O R I D A D E S Y S U S C O M P E T E N C I A S
+### TÍTULO SEGUNDO · DE LAS AUTORIDADES Y SUS COMPETENCIAS
 
-C A P Í T U L O P R I M E R O D E L A S A U T O R I D A D E S
+#### CAPÍTULO PRIMERO · DE LAS AUTORIDADES
 
 ###### Artículo 5.
 
@@ -176,7 +192,7 @@ VIII. La Secretaría de Desarrollo Urbano y Vivienda, y
 
 IX. Las Alcaldías.
 
-C A P Í T U L O S E G U N D O D E L A S A T R I B U C I O N E S
+#### CAPÍTULO SEGUNDO · DE LAS ATRIBUCIONES
 
 ###### Artículo 7.
 
@@ -416,9 +432,9 @@ VII. Impulsar en coordinación con las autoridades correspondientes, la implemen
 
 VIII. Las demás que sean necesarias para el cumplimiento de los objetivos y fines propuestos en la presente Ley.
 
-T Í T U L O T E R C E R O D E L A P O L Í T I C A P Ú B L I C A P A R A E L D E S A R R O L L O D E L A E C O N O M Í A C I R C U L A R
+### TÍTULO TERCERO · DE LA POLÍTICA PÚBLICA PARA EL DESARROLLO DE LA ECONOMÍA CIRCULAR
 
-C A P Í T U L O P R I M E R O D E L O S I N S T R U M E N T O S D E P O L Í T I C A P Ú B L I C A
+#### CAPÍTULO PRIMERO · DE LOS INSTRUMENTOS DE POLÍTICA PÚBLICA
 
 ###### Artículo 17.
 
@@ -430,7 +446,7 @@ II. Distintivo de Circularidad, y
 
 III. Programa de Economía Circular de la Ciudad de México.
 
-C A P Í T U L O S E G U N D O D E L A E V A L U A C I Ó N D E C I R C U L A R I D A D
+#### CAPÍTULO SEGUNDO · DE LA EVALUACIÓN DE CIRCULARIDAD
 
 ###### Artículo 18.
 
@@ -452,7 +468,7 @@ La Secretaría del Medio Ambiente podrá dar seguimiento a la información decla
 
 En aquellos casos que por negligencia, dolo o mala fe, las empresas interesadas proporcionen información falsa en su evaluación, la misma quedará sin efecto, al igual que el distintivo que en su caso hubieran obtenido.
 
-C A P Í T U L O T E R C E R O D E L D I S T I N T I V O D E C I R C U L A R I D A D
+#### CAPÍTULO TERCERO · DEL DISTINTIVO DE CIRCULARIDAD
 
 ###### Artículo 23.
 
@@ -466,7 +482,7 @@ El distintivo de circularidad contendrá el número de registro otorgado y la in
 
 La vigencia de los distintivos de circularidad será de tres años, con posibilidad de renovarse, y éstos no podrán ser empleados para fines distintos a los establecidos en la presente Ley u otra disposición aplicable.
 
-C A P Í T U L O C U A R T O P R O G R A M A D E E C O N O M Í A C I R C U L A R D E L A C I U D A D D E M É X I C O
+#### CAPÍTULO CUARTO · PROGRAMA DE ECONOMÍA CIRCULAR DE LA CIUDAD DE MÉXICO
 
 ###### Artículo 26.
 
@@ -520,9 +536,9 @@ XV. Movilidad: optimizar las rutas de distribución y servicio, así como la mod
 
 Las acciones del Programa de Economía Circular de la Ciudad de México que corresponda realizar a las dependencias y entidades de la Administración Pública de la Ciudad de México, deberán ejecutarse, en función de los recursos y la disponibilidad presupuestaria aprobados para dichos fines en el ejercicio fiscal que corresponda.
 
-T Í T U L O C U A R T O D E L A I N F O R M A C I Ó N , C U L T U R A Y L A P A R T I C I P A C I Ó N C I U D A D A N A
+### TÍTULO CUARTO · DE LA INFORMACIÓN, CULTURA Y LA PARTICIPACIÓN CIUDADANA
 
-C A P Í T U L O P R I M E R O D E L S I S T E M A D E I N F O R M A C I Ó N P Ú B L I C A D E E C O N O M Í A C I R C U L A R
+#### CAPÍTULO PRIMERO · DEL SISTEMA DE INFORMACIÓN PÚBLICA DE ECONOMÍA CIRCULAR
 
 ###### Artículo 30.
 
@@ -558,7 +574,7 @@ VIII. Los planes, programas, proyectos y acciones relacionadas con las política
 
 IX. Información que posibilite alianzas entre distintas unidades económicas para el intercambio de materiales, la prestación de servicios y el encadenamiento productivo en la Ciudad.
 
-C A P Í T U L O S E G U N D O D E L A E D U C A C I Ó N Y C U L T U R A
+#### CAPÍTULO SEGUNDO · DE LA EDUCACIÓN Y CULTURA
 
 ###### Artículo 33.
 
@@ -572,7 +588,7 @@ I. Promover el valor social y ambiental del distintivo de circularidad, con la f
 
 II. Elaborar estrategias de comunicación, así como desarrollar herramientas de información y capacitación sencillas y de carácter público con la finalidad de lograr la inclusión de los conceptos, objetivos, principios y políticas de economía circular, así como los enfoques de diseño establecidos en la presente Ley.
 
-C A P Í T U L O T E R C E R O D E L A R E S P O N S A B I L I D A D S O C I A L
+#### CAPÍTULO TERCERO · DE LA RESPONSABILIDAD SOCIAL
 
 ###### Artículo 35.
 

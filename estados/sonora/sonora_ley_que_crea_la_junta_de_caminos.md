@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-04-18'
 ---
 
 # Ley que crea la Junta de Caminos
@@ -208,7 +209,7 @@ ARTICULO SEGUNDO.- Los trabajadores de base que al entrar en vigor esta Ley, pre
 
 ARTICULO TERCERO.- Se abroga la Ley número 165, que establece la Junta Local de Caminos, publicada en el Boletín Oficial del 28 de enero de 1932 y se derogan todas las disposiciones que se opongan a la presente Ley.
 
-TRANSITORIOS DEL DECRETO 117
+**TRANSITORIOS DEL DECRETO 117**
 
 ARTÍCULO PRIMERO.- La presente ley entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -224,7 +225,7 @@ LEY No. 36.- B.O. 49, SECCIÓN I, de fecha 19 de junio de 1986.
 
 DECRETO 117; B.O Edición Especial, de fecha 18 de abril de 2023, que REFORMAN la denominación de la Ley; así como los artículos 1o; 2o, párrafo primero y las fracciones III, X, y XII; 3o, párrafo primero; 4o; 5o; 6o; 7o; 9o, primer párrafo; 10; 11; 12; 13, primer párrafo; 14; 15; y 16; se ADICIONAN una fracción XIII al artículo 2o; y se DEROGA la fracción VII del artículo 2oeforma.
 
-I N D I C E
+INDICE
 
 LEY QUE CREA LA JUNTA DE CAMINOS E INFRAESTRUCTURA 1
 
@@ -246,4 +247,4 @@ CAPITULO IV 5
 
 DISPOSICIONES GENERALES 5
 
-T R A N S I T O R I O S 5
+TRANSITORIOS 5

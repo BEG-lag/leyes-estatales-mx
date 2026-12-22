@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2004-12-31'
 ---
 
 # Ley de Fomento a la Investigación Científica, Tecnológica, Humanística y a la Innovación para el Estado de Puebla
@@ -452,7 +453,7 @@ IV. Proponer las medidas, esquemas de financiamiento y facilidades administrativ
 
 ## TRANSITORIOS
 
-(Del Decreto que expide la Ley de Fomento a la Investigación Científica, Tecnológica, Humanística y a la Innovación para el Estado de Puebla, publicado en el Periódico Oficial el 31 de diciembre de 2004, Tomo CCCLVI, Número 14, Trigésima Novena Sección).
+**(Del Decreto que expide la Ley de Fomento a la Investigación Científica, Tecnológica, Humanística y a la Innovación para el Estado de Puebla, publicado en el Periódico Oficial el 31 de diciembre de 2004, Tomo CCCLVI, Número 14, Trigésima Novena Sección).**
 
 Primero. La presente ley deberá publicarse en el Periódico Oficial del Estado y entrará en vigor el primero de enero de dos mil cinco.
 

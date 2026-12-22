@@ -8,8 +8,9 @@ articles: 138
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Ley_Organica_Fiscalia_Colima_14_marzo_2026.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2023-08-12'
 ---
 
 # Ley Orgánica de la Fiscalía General del Estado de Colima

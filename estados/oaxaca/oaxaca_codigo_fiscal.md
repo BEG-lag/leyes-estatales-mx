@@ -12,6 +12,10 @@ publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-10-15'
 audit: coincide
 audit_date: '2026-12-19'
+audit_note: 'El congreso aprobó el 08-12-2026 el decreto 1786, que cambia los artículos 81, 81-A, 107, 129, 173, 219, 249, 272 y 273 desde el 01-01-2027. No se pudo confirmar si ya se publicó: revisa el periódico oficial.'
+numbering_gaps:
+  missing: 0
+  duplicated: 1
 ---
 
 # Código Fiscal para el Estado de Oaxaca

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-05-23'
 ---
 
 # Se crea el Instituto Estatal para la Educación de Personas Jóvenes y Adultas
@@ -314,7 +315,7 @@ El Secretario General de Gobierno
 
 Lic. Fernando Antonio Guzmán Pérez Peláez
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 24004/LIX/12
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24004/LIX/12**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 

@@ -3,7 +3,7 @@ title: Reglamento de la Ley de los Derechos de Niñas, Niños y Adolescentes en 
 slug: jalisco_reglamento_de_la_ley_de_los_derechos_de_ninas_ninos_y_adolescentes_en_el_estado_de_jalisco
 kind: reglamento
 jurisdiction: Jalisco
-last_reform: '2018-09-01'
+last_reform: '2016-06-25'
 articles: 96
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20de%20la%20Ley%20de%20los%20Derechos%20de%20Ni%C3%B1as,%20Ni%C3%B1os%20y%20Adolescentes%20en%20el%20Estado%20de%20Jalisco.doc
 publisher: H. Congreso del Estado de Jalisco

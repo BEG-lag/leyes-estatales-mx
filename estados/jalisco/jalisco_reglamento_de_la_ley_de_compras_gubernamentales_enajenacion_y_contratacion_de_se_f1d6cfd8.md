@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-04-04'
 ---
 
 # Reglamento de la Ley de Compras Gubernamentales, Enajenación y Contratación de Servicios del Estado de Jalisco y sus Municipios
@@ -323,8 +324,6 @@ Para el caso de la inscripción de proveedores extranjeros en el RUPC, la Secret
 ###### Artículo 29.
 
 Además de la información señalada en este capítulo, el RUPC contendrá un catálogo de artículos, productos y servicios cuya administración y actualización estará a cargo de la a Dirección de Desarrollo de Proveedores
-
-.
 
 ##### Sección Única · Del Registro de Servicios de Consultoría, Asesoría,
 

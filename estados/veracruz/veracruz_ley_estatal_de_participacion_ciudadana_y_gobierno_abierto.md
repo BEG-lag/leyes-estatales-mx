@@ -4,16 +4,13 @@ slug: veracruz_ley_estatal_de_participacion_ciudadana_y_gobierno_abierto
 kind: ley
 jurisdiction: Veracruz
 last_reform: '2018-11-29'
-articles: 49
+articles: 50
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/LEPCGA291118.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2018-11-29'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Ley Estatal de Participación Ciudadana y Gobierno Abierto
@@ -52,7 +49,11 @@ VII. Rendición de cuentas: Es la obligación que tienen todas las autoridades d
 
 ### TÍTULO SEGUNDO · DE LA PARTICIPACIÓN CIUDADANA
 
-#### CAPÍTULO I · DE LOS PRINCIPIOS, MECANISMOS Y DERECHOS Y OBLIGACIONES DE LOS HABITANTES ARTÍCULO 4. La participación ciudadana radicará en los principios de:
+#### CAPÍTULO I · DE LOS PRINCIPIOS, MECANISMOS Y DERECHOS Y OBLIGACIONES DE LOS HABITANTES
+
+###### ARTÍCULO 4.
+
+La participación ciudadana radicará en los principios de:
 
 I. Democracia: Igualdad de oportunidades de las y los ciudadanos para ejercer influencia en la toma de decisiones públicas sin discriminaciones de carácter político, religioso, racial, ideológico, de género o de ninguna otra especie;
 

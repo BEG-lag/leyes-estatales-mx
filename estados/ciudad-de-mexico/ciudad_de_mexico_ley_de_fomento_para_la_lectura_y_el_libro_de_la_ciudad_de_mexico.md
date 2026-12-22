@@ -8,11 +8,30 @@ articles: 32
 source: https://www.congresocdmx.gob.mx/archivo-ecfcf0c22d9f5f5147cc158ecda749431408ab95.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2022-05-27'
+pending_reforms:
+- published: '2025-04-11'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-04-12'
+  articles:
+  - 7 Ter
+  - '23'
+- published: '2026-07-23'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-24'
+  articles:
+  - '2'
+  - '4'
+  - '6'
+  - '11'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 23-07-2026 que este texto no incluye.
 ---
 
 # Ley de Fomento para la Lectura y el Libro de la Ciudad de México
+
+#### CAPÍTULO I · Disposiciones Generales
 
 ###### Artículo 1.
 
@@ -92,7 +111,7 @@ VII. Diseñador: persona física o moral que responde profesionalmente por el di
 
 VIII. Agente literario: persona física o moral que representa los derechos de autor de una obra determinada.
 
-C A P Í T U L O I I D e l a O r g a n i z a c i ó n
+#### CAPÍTULO II · De la Organización
 
 ###### Artículo 6.
 
@@ -212,7 +231,7 @@ Con el fin de promover la lectura y el libro, el Gobierno de la Ciudad de Méxic
 
 La finalidad y cuantía de las ayudas y subvenciones, los requisitos y procedimientos para obtenerlas y las obligaciones y condiciones que conlleven su otorgamiento se establecerán por el ejecutivo local a través del reglamento correspondiente para esta ley.
 
-C A P Í T U L O I I I D e l a s M e d i d a s d e F o m e n t o E d i t o r i a l y a l a L e c t u r a
+#### CAPÍTULO III · De las Medidas de Fomento Editorial y a la Lectura
 
 ###### Articulo 13.
 
@@ -250,9 +269,7 @@ Las personas físicas o morales que realicen donaciones de libros, revistas, fas
 
 El Gobierno de la Ciudad de México, a través de la Dirección General de Fomento a la Lectura, procurará impulsar ante las entidades bancarias y financieras con domicilios fiscales en la Ciudad de México, el ofrecimiento de líneas de crédito especiales en condiciones preferenciales de cuantía, garantías, intereses y plazos, destinadas a incrementar y mejorar la producción y difusión de libros y publicaciones en la Ciudad de México.
 
-C A P I T U L O I V
-
-D e l C o n s e j o d e F o m e n t o a l a L e c t u r a y e l L i b r o d e l a C i u d a d d e M é x i c o
+#### CAPITULO IV · Del Consejo de Fomento a la Lectura y el Libro de la Ciudad de México
 
 ###### Artículo 22.
 
@@ -322,7 +339,7 @@ El quórum mínimo será del 50% más uno de sus miembros y para que sus decisio
 
 El Consejo de Fomento a la Lectura y el Libro de la Ciudad de México se regirá, además de las disposiciones contenidas en esta ley, por las que establezca su reglamento.
 
-C A P Í T U L O V D e l a s S a n c i o n e s
+#### CAPÍTULO V · De las Sanciones
 
 ###### Artículo 27.
 
@@ -344,13 +361,13 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los once días del me
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio, en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veinticinco días del mes de febrero del año dos mil nueve.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSE ÁNGEL ÁVILA PEREZ.- FIRMA.- LA SECRETARIA DE CULTURA, ELENA CEPEDA DE LEÓN.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSOS ARTÍCULOS DE LA LEY DE FOMENTO A LA LECTURA Y EL LIBRO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 20 DE JULIO DE 2011.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSOS ARTÍCULOS DE LA LEY DE FOMENTO A LA LECTURA Y EL LIBRO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 20 DE JULIO DE 2011.**
 
 PRIMERO.- La presente reforma entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
 SEGUNDO.- Publíquese en la Gaceta Oficial del Distrito Federal y en el Diario Oficial de la Federación para su mayor difusión.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE FOMENTO PARA LA LECTURA Y EL LIBRO EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 05 DE MARZO DE 2018.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE FOMENTO PARA LA LECTURA Y EL LIBRO EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 05 DE MARZO DE 2018.**
 
 PRIMERO.- Publíquese el presente Decreto en la Gaceta Oficial de la Ciudad de México, y para su mayor difusión publíquese en el Diario Oficial de la Federación.
 
@@ -362,7 +379,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los dieciséis días del mes de febrero del año dos mil dieciocho.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE CULTURA, EDUARDO VÁZQUEZ MARTÍN.- FIRMA.- EL SECRETARIO DE MOVILIDAD, CARLOS AUGUSTO MENESES FLORES.- FIRMA.- EL SECRETARIO DE FINANZAS, EDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE FOMENTO PARA LA LECTURA Y EL LIBRO DE LA CIUDAD DE MÉXICO,PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 29 DE SEPTIEMBRE DE 2020.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE FOMENTO PARA LA LECTURA Y EL LIBRO DE LA CIUDAD DE MÉXICO,PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 29 DE SEPTIEMBRE DE 2020.**
 
 PRIMERO. Publíquese el presente decreto en la Gaceta Oficial de la Ciudad de México y para su mayor difusión, publíquese también en el Diario Oficial de la Federación.
 
@@ -376,7 +393,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los ocho días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintiocho días del mes de septiembre del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.- LA ENCARGADA DEL DESPACHO DE LA SECRETARÍA DE CULTURA, MARÍA GUADALUPE LOZADA LEÓN.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN I, DEL ARTÍCULO 11 DE LA LEY DE FOMENTO PARA LA LECTURA Y EL LIBRO DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDA DE MÉXICO EL 17 DE FEBRERO DE 2021
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN I, DEL ARTÍCULO 11 DE LA LEY DE FOMENTO PARA LA LECTURA Y EL LIBRO DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDA DE MÉXICO EL 17 DE FEBRERO DE 2021**
 
 PRIMERO. Remítase el presente Decreto a la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -386,7 +403,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los cuatro días del
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los dieciséis días del mes de febrero del año dos mil veintiuno.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE ADICIONA EL ARTÍCULO 10 BIS A LA LEY DE FOMENTO PARA LA LECTURA Y EL LIBRO DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 16 DE ABRIL DE 2021.
+**TRANSITORIO DEL DECRETO POR EL QUE SE ADICIONA EL ARTÍCULO 10 BIS A LA LEY DE FOMENTO PARA LA LECTURA Y EL LIBRO DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 16 DE ABRIL DE 2021.**
 
 PRIMERO. Remítase el presente Decreto a la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -396,7 +413,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los nueve días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los quince días del mes de abril del año dos mil veintiuno.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE CULTURA, VANNESA BOHÓRQUEZ LÓPEZ.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMAN LAS FRACCIONES II, VI Y VII DEL ARTÍCULO 9, DE LA LEY DE FOMENTO PARA LA LECTURA Y EL LIBRO DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 27 DE MAYO DE 2021.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMAN LAS FRACCIONES II, VI Y VII DEL ARTÍCULO 9, DE LA LEY DE FOMENTO PARA LA LECTURA Y EL LIBRO DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 27 DE MAYO DE 2021.**
 
 PRIMERO. Remítase el presente Decreto a la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -404,7 +421,7 @@ SEGUNDO. El presente Decreto entrará en vigor al día siguiente de su publicaci
 
 Palacio Legislativo del Congreso de la Ciudad de México, a los veintinueve días del mes de abril del año dos mil veintiuno. POR LA MESA DIRECTIVA, DIPUTADA ANA PATRICIA BAEZ GUERRERO, PRESIDENTA, DIPUTADA DONAJI OFELIA OLIVERA REYES, SECRETARIA, DIPUTADO PABLO MONTES DE OCA DEL OLMO, SECRETARIO (Firmas) Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintiséis días del mes de mayo del año dos mil veintiuno.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE CULTURA, VANNESA BOHÓRQUEZ LÓPEZ.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SEREFORMAN LOS ARTÍCULOS 2 FRACCIÓN XI; 6 FRACCIÓN IV; 11 PÁRRAFO PRIMERO Y FRACCIONES IV Y V; Y 23, FRACCIONES III Y VI; SE ADICIONAN LAS FRACCIONES V, VI Y VII AL ARTÍCULO 6; I BIS AL ARTÍCULO 23 Y SE ADICIONAN LOS ARTÍCULOS 7 BIS, 7 TER Y 7 QUATER Y SE DEROGAN LAS FRACCIONES XII DEL ARTÍCULO 2; I, IX Y X DEL ARTÍCULO 9 DE LA LEY DE FOMENTO PARA LA LECTURA Y EL LIBRO DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 27 DE MAYO DE 2022.
+**TRANSITORIO DEL DECRETO POR EL QUE SEREFORMAN LOS ARTÍCULOS 2 FRACCIÓN XI; 6 FRACCIÓN IV; 11 PÁRRAFO PRIMERO Y FRACCIONES IV Y V; Y 23, FRACCIONES III Y VI; SE ADICIONAN LAS FRACCIONES V, VI Y VII AL ARTÍCULO 6; I BIS AL ARTÍCULO 23 Y SE ADICIONAN LOS ARTÍCULOS 7 BIS, 7 TER Y 7 QUATER Y SE DEROGAN LAS FRACCIONES XII DEL ARTÍCULO 2; I, IX Y X DEL ARTÍCULO 9 DE LA LEY DE FOMENTO PARA LA LECTURA Y EL LIBRO DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 27 DE MAYO DE 2022.**
 
 Primero. Remítase a la persona titular de la Jefatura de Gobierno de la Ciudad de México, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

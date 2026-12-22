@@ -8,8 +8,16 @@ articles: 120
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20de%20Desarrollo%20Rural%20Sustentable%2012-11-2026.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2026-11-12'
+pending_reforms:
+- published: '2026-12-07'
+  gazette: Periódico Oficial del Estado de Tamaulipas
+  decree: 66-1566
+  in_force: '2026-12-08'
+  articles:
+  - 56 Bis
 ---
 
 # Ley de Desarrollo Rural Sustentable del Estado de Tamaulipas
@@ -66,7 +74,7 @@ III. La protección y mejoramiento de los recursos naturales y los servicios amb
 
 IV. El cumplimiento de las normas que aseguren la sanidad, inocuidad y calidad agroalimentaria; y,
 
-V. Contribuir a la soberanía y seguridad agroalimentaria en el Estado mediante el impulso de la producción agropecuaria.
+V. Contribuir a la soberanía y seguridad agroalimentaria en el Estado mediante el impulso de la producción agropecuaria.
 
 *Fracción Reformada, P.O. No. 101, del 21 de agosto de 2024*
 
@@ -1538,7 +1546,7 @@ Dado en la residencia del Poder Ejecutivo, en Victoria, Capital del Estado de Ta
 
 ATENTAMENTE.- "SUFRAGIO EFECTIVO. NO REELECCIÓN.".- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- EGIDIO TORRE CANTÚ.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.-MORELOS CANSECO GÓMEZ.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. LXII-731, DEL 8 DE DICIEMBRE DE 2015 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 151, DEL 17 DE DICIEMBRE DE 2015.
 

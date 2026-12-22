@@ -3,7 +3,7 @@ title: Ley de Alcoholes del Estado de Chihuahua
 slug: chihuahua_ley_de_alcoholes_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2018-08-31'
+last_reform: '2017-12-20'
 articles: 83
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1240.doc
 publisher: H. Congreso del Estado de Chihuahua

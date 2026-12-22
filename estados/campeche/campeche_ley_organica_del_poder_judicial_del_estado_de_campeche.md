@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-10-09'
 ---
 
 # Ley Orgánica del Poder Judicial del Estado de Campeche
@@ -296,7 +297,7 @@ El Magistrado numerario comisionado como Consejero, a excepción del Presidente,
 
 Para que funcione el Pleno del Honorable Tribunal se necesita la concurrencia de, al menos, la mitad más uno de los Magistrados, y las resoluciones se tomarán por unanimidad, mayoría de votos en los casos expresamente señalados en la ley, o mayoría simple. En caso de empate, se confiere voto de calidad al Presidente del Honorable Tribunal.
 
-Para la mayoría calificada se requerirán por lo menos ocho votos de los Magistrados presentes.
+Para la mayoría calificada se requerirán por lo menos ocho votos de los Magistrados presentes.
 
 ###### ARTÍCULO 16.
 
@@ -756,7 +757,7 @@ XXII. Supervisar y, en su caso, adoptar las medidas administrativas conducentes 
 
 XXIII. Ejercer en términos de ley y de los acuerdos generales, la jurisdicción disciplinaria que le corresponde respecto de su personal;
 
-XXIV. Autorizar, operar y vigilar el cumplimiento de los programas de formación y capacitación permanente para el personal del órgano a su cargo;
+XXIV. Autorizar, operar y vigilar el cumplimiento de los programas de formación y capacitación permanente para el personal del órgano a su cargo;
 
 XXV. Dirigir los procesos judiciales y dictar las resoluciones en términos de ley;
 
@@ -1426,11 +1427,11 @@ Las personas seleccionadas para formar parte de la lista de auxiliares de los ó
 
 ###### ARTÍCULO 102.
 
-El Consejo de la Judicatura formará una lista con los nombres de las personas autorizadas para fungir como peritos con sus conocimientos especializados.
+El Consejo de la Judicatura formará una lista con los nombres de las personas autorizadas para fungir como peritos con sus conocimientos especializados.
 
 ###### ARTÍCULO 103.
 
-La lista se organizará por distritos judiciales y por las especialidades que la Comisión de Carrera Judicial determine, en atención a las áreas de conocimiento que mayoritariamente son solicitadas para el nombramiento de peritos o expertos por los órganos.
+La lista se organizará por distritos judiciales y por las especialidades que la Comisión de Carrera Judicial determine, en atención a las áreas de conocimiento que mayoritariamente son solicitadas para el nombramiento de peritos o expertos por los órganos.
 
 ###### ARTÍCULO 104.
 
@@ -2424,7 +2425,7 @@ XXVII. Controlar las adquisiciones, arrendamientos y servicios, así como la obr
 
 XXVIII. Establecer prácticas administrativas que contribuyan a la modernización, así como a la mejora y optimización de los procesos y servicios de las unidades administrativas del Poder Judicial y coordinar su implementación;
 
-XXIX. Expedir copias certificadas de los documentos que obren en los expedientes y archivos bajo resguardo del órgano a su cargo;
+XXIX. Expedir copias certificadas de los documentos que obren en los expedientes y archivos bajo resguardo del órgano a su cargo;
 
 XXX. Concurrir a las sesiones del Honorable Tribunal Pleno;
 
@@ -2502,11 +2503,11 @@ XII. En general los ingresos que se produzcan por la administración de valores,
 
 En tratándose de las fracciones III, IV, V, VI y VII del presente artículo será con relación a aquellas causas penales radicadas con anterioridad a la entrada en vigor de la ley que establece el Instituto de Acceso a la Justicia del Estado de Campeche.
 
-Los recursos con los que se integre y opere el Fondo serán diferentes de aquellos que comprenda el presupuesto anual aprobado a favor del Poder Judicial del Estado, y no afectarán las partidas que sean autorizadas mediante dicho presupuesto.
+Los recursos con los que se integre y opere el Fondo serán diferentes de aquellos que comprenda el presupuesto anual aprobado a favor del Poder Judicial del Estado, y no afectarán las partidas que sean autorizadas mediante dicho presupuesto.
 
 ###### ARTÍCULO 168.
 
-El Fondo será manejado y operado por el Consejo de la Judicatura Local, el cual fungirá como Comité Técnico del mismo.
+El Fondo será manejado y operado por el Consejo de la Judicatura Local, el cual fungirá como Comité Técnico del mismo.
 
 ###### ARTÍCULO 169.
 
@@ -3566,7 +3567,7 @@ Si el Pleno del Honorable Tribunal Superior de Justicia del Estado, el Consejo d
 
 #### CAPÍTULO PRIMERO · DISPOSICIONES COMUNES
 
-##### SECCIÓN ÚNICA · DE LAS ATRIBUCIONES DE LOS TITULARES DE LOS ÓRGANOS Y ÁREAS ADMINISTRATIVAS
+##### SECCIÓN ÚNICA · DE LAS ATRIBUCIONES DE LOS TITULARES DE LOS ÓRGANOS Y ÁREAS ADMINISTRATIVAS
 
 ###### ARTÍCULO 258.
 
@@ -3578,51 +3579,51 @@ II. Autorizar, operar y vigilar el cumplimiento de los programas de formación y
 
 III. Coordinar el ejercicio de las atribuciones del personal y de las áreas a su cargo;
 
-IV. Validar los programas anuales de trabajo y los anteproyectos de presupuesto de las áreas bajo su cargo, y una vez autorizados, dirigir y coordinar su ejecución, con apego al marco normativo y a los criterios y políticas establecidas para el impulso a la observancia de los derechos humanos y sustentabilidad, así como integrar los planes anuales de necesidades del órgano y las áreas correspondientes;
+IV. Validar los programas anuales de trabajo y los anteproyectos de presupuesto de las áreas bajo su cargo, y una vez autorizados, dirigir y coordinar su ejecución, con apego al marco normativo y a los criterios y políticas establecidas para el impulso a la observancia de los derechos humanos y sustentabilidad, así como integrar los planes anuales de necesidades del órgano y las áreas correspondientes;
 
-V. Validar las estructuras organizacionales y ocupacionales, y los manuales de organización de las áreas a su cargo, en apego al marco normativo;
+V. Validar las estructuras organizacionales y ocupacionales, y los manuales de organización de las áreas a su cargo, en apego al marco normativo;
 
-VI. Designar al servidor público que supla las ausencias menores a cinco días de los titulares de las áreas bajo su adscripción;
+VI. Designar al servidor público que supla las ausencias menores a cinco días de los titulares de las áreas bajo su adscripción;
 
-VII. Integrar los Comités, Comisiones o grupos de trabajo, con motivo de un encargo técnico o especializado en el ámbito de su competencia y ejercer las funciones de representación y autorización que les sean conferidas;
+VII. Integrar los Comités, Comisiones o grupos de trabajo, con motivo de un encargo técnico o especializado en el ámbito de su competencia y ejercer las funciones de representación y autorización que les sean conferidas;
 
-VIII. Acudir a las sesiones de los Comités en que sea requerido y atender los encargos que se le formulen;
+VIII. Acudir a las sesiones de los Comités en que sea requerido y atender los encargos que se le formulen;
 
-IX. Rendir los informes de labores periódicos del órgano y de las áreas a su cargo, ante las instancias de autoridad que lo soliciten;
+IX. Rendir los informes de labores periódicos del órgano y de las áreas a su cargo, ante las instancias de autoridad que lo soliciten;
 
-X. Expedir copias certificadas de los documentos que obren en los expedientes y archivos bajo resguardo del órgano a su cargo;
+X. Expedir copias certificadas de los documentos que obren en los expedientes y archivos bajo resguardo del órgano a su cargo;
 
-XI. Atender las solicitudes de transparencia y acceso a la información del órgano a su cargo, de conformidad con las disposiciones aplicables;
+XI. Atender las solicitudes de transparencia y acceso a la información del órgano a su cargo, de conformidad con las disposiciones aplicables;
 
-XII. Evaluar la operación de las áreas bajo su cargo y, en su caso, instrumentar acciones de mejora; y
+XII. Evaluar la operación de las áreas bajo su cargo y, en su caso, instrumentar acciones de mejora; y
 
-XIII. Las demás que le confieran las disposiciones aplicables, así como las que le sean encomendadas por el Presidente, el Pleno o los Comités.
+XIII. Las demás que le confieran las disposiciones aplicables, así como las que le sean encomendadas por el Presidente, el Pleno o los Comités.
 
 ###### ARTÍCULO 259.
 
-Los titulares de las áreas tendrán las siguientes atribuciones:
+Los titulares de las áreas tendrán las siguientes atribuciones:
 
-I. Administrar los recursos humanos, materiales, tecnológicos y presupuestales que se le asignen para el cumplimiento de sus atribuciones;
+I. Administrar los recursos humanos, materiales, tecnológicos y presupuestales que se le asignen para el cumplimiento de sus atribuciones;
 
-II. Coordinar el ejercicio de las atribuciones conferidas al área bajo su cargo, con estricto apego al marco normativo y procedimental que regula su actuación;
+II. Coordinar el ejercicio de las atribuciones conferidas al área bajo su cargo, con estricto apego al marco normativo y procedimental que regula su actuación;
 
-III. Integrar los programas de trabajo y de necesidades, considerando el respeto a los derechos humanos y bajo criterios de sustentabilidad, así como los anteproyectos de presupuesto del área bajo su cargo; presentarlos a la consideración de su superior inmediato y, una vez autorizados, administrar y supervisar su ejecución de conformidad con la normativa aplicable;
+III. Integrar los programas de trabajo y de necesidades, considerando el respeto a los derechos humanos y bajo criterios de sustentabilidad, así como los anteproyectos de presupuesto del área bajo su cargo; presentarlos a la consideración de su superior inmediato y, una vez autorizados, administrar y supervisar su ejecución de conformidad con la normativa aplicable;
 
-IV. Controlar y administrar las asignaciones presupuestales del área a su cargo, conciliando su ejercicio con la Dirección de Contabilidad;
+IV. Controlar y administrar las asignaciones presupuestales del área a su cargo, conciliando su ejercicio con la Dirección de Contabilidad;
 
-V. Evaluar la operación del área a su cargo y orientar la instrumentación de acciones de mejora, con el objeto de que los resultados sean consistentes con los objetivos y metas institucionales;
+V. Evaluar la operación del área a su cargo y orientar la instrumentación de acciones de mejora, con el objeto de que los resultados sean consistentes con los objetivos y metas institucionales;
 
-VI. Coordinar la elaboración y actualización de los manuales de organización y de procedimientos, así como validar su contenido;
+VI. Coordinar la elaboración y actualización de los manuales de organización y de procedimientos, así como validar su contenido;
 
 VII. Integrar y presentar los informes de labores periódicos del área bajo su cargo, requeridos por su superior inmediato u otras instancias de autoridad, con apego a los criterios o lineamientos que para el efecto se determinen;
 
-VIII. Emitir los dictámenes, opiniones, datos y apoyo técnico en el ámbito de sus atribuciones;
+VIII. Emitir los dictámenes, opiniones, datos y apoyo técnico en el ámbito de sus atribuciones;
 
 IX. Atender las solicitudes de acceso a la información de las materias competencia del área a su cargo, de conformidad con las disposiciones aplicables;
 
 X. Otorgar las facilidades necesarias a la Contraloría Interna, y proporcionarle la información que requiera con objeto de llevar a cabo la evaluación de la gestión del área a su cargo y de las que se le encuentren adscritas; y
 
-XI. Las demás que le confieran las disposiciones generales aplicables, así como las que le sean encomendadas por el superior inmediato.
+XI. Las demás que le confieran las disposiciones generales aplicables, así como las que le sean encomendadas por el superior inmediato.
 
 #### CAPÍTULO SEGUNDO · DE LAS ÁREAS Y ÓRGANOS ADMINISTRATIVOS DEL PODER JUDICIAL DEL ESTADO
 
@@ -3682,7 +3683,7 @@ Los expedientes, después de arreglados convenientemente para que no sufran dete
 
 ###### ARTÍCULO 266.
 
-Por ningún motivo se extraerá expediente alguno del archivo judicial, a no ser por orden escrita de la autoridad judicial que lo haya remitido, de quien legalmente la sustituya o de cualquiera otra autoridad competente, e insertará en todo caso el solicitante, en el oficio relativo, el auto o acuerdo que motive el pedimento. La comunicación se colocará en el mismo lugar que ocupa el expediente solicitado y todos los datos o características de su clasificación, así como la fecha y número de oficio de remisión serán asentados en un libro especial que se denominará: “De Solicitudes”; asimismo deberán ser observadas las disposiciones normativas que regulen la remisión, uso, consulta, conservación y devolución del respectivo expediente.
+Por ningún motivo se extraerá expediente alguno del archivo judicial, a no ser por orden escrita de la autoridad judicial que lo haya remitido, de quien legalmente la sustituya o de cualquiera otra autoridad competente, e insertará en todo caso el solicitante, en el oficio relativo, el auto o acuerdo que motive el pedimento. La comunicación se colocará en el mismo lugar que ocupa el expediente solicitado y todos los datos o características de su clasificación, así como la fecha y número de oficio de remisión serán asentados en un libro especial que se denominará: “De Solicitudes”; asimismo deberán ser observadas las disposiciones normativas que regulen la remisión, uso, consulta, conservación y devolución del respectivo expediente.
 
 ###### ARTÍCULO 267.
 
@@ -3754,11 +3755,11 @@ El coordinador de la central de actuarios tendrá las atribuciones siguientes:
 
  Recibir diariamente las actuaciones judiciales que remitan las áreas del Poder Judicial para la práctica de notificaciones y diligencias;
 
- Coordinar las actividades de los actuarios y personal administrativo para que las notificaciones y diligencias encomendadas se realicen de manera pronta, gratuita y con estricto apego a las leyes;  Registrar y distribuir, en forma aleatoria y equitativa entre la plantilla de actuarios para su práctica, las notificaciones, citaciones, emplazamientos y demás diligencias que se dispongan;
+ Coordinar las actividades de los actuarios y personal administrativo para que las notificaciones y diligencias encomendadas se realicen de manera pronta, gratuita y con estricto apego a las leyes;  Registrar y distribuir, en forma aleatoria y equitativa entre la plantilla de actuarios para su práctica, las notificaciones, citaciones, emplazamientos y demás diligencias que se dispongan;
 
- Remitir a su lugar de origen las constancias de las diligencias, dentro de las veinticuatro horas siguientes de haberse realizado, de lo cual recabará constancia de recibo;
+ Remitir a su lugar de origen las constancias de las diligencias, dentro de las veinticuatro horas siguientes de haberse realizado, de lo cual recabará constancia de recibo;
 
- Encomendar al actuario disponible el desahogo de las diligencias que tienen el carácter de urgentes;
+ Encomendar al actuario disponible el desahogo de las diligencias que tienen el carácter de urgentes;
 
  Designar por turno al actuario que deberá desahogar la diligencia cuando se hayan habilitado días y horas inhábiles; y  Las demás que le confieran esta Ley, el reglamento respectivo y los acuerdos que emita el Consejo de la Judicatura.
 
@@ -3796,7 +3797,7 @@ I. Prestar los servicios de mediación y conciliación en los términos que esta
 
 II. Intercambiar conocimientos y experiencias con instituciones públicas y privadas, tanto nacionales como extranjeras, que contribuyan al cumplimiento de los fines de la ley;
 
-III. Elaborar investigaciones, análisis y diagnósticos relacionados con la justicia alternativa;
+III. Elaborar investigaciones, análisis y diagnósticos relacionados con la justicia alternativa;
 
 IV. Evaluar las peticiones de los interesados para determinar el medio idóneo del tratamiento de sus diferencias, recabando la conformidad por escrito de las partes para la atención y búsqueda de soluciones correspondientes;
 
@@ -3838,7 +3839,7 @@ El director tendrá las atribuciones que le otorguen las disposiciones reglament
 
 La Unidad de Derechos Humanos e Igualdad de Género, área administrativa auxiliar de la impartición de justicia, es el órgano especializado y encargado de diseñar e implementar las estrategias para una visión protectora de derechos humanos y la transversalización de la perspectiva de género en el Poder Judicial. Sus acciones están encaminadas a promover la igualdad de género y no discriminación en el ámbito interno de la institución, así como a la capacitación y formación del personal jurisdiccional para el fortalecimiento de la impartición de justicia.
 
-Será responsable de impulsar las políticas de protección de los derechos humanos tanto en el ámbito administrativo como en el jurisdiccional.
+Será responsable de impulsar las políticas de protección de los derechos humanos tanto en el ámbito administrativo como en el jurisdiccional.
 
 ###### ARTÍCULO 285.
 
@@ -3860,37 +3861,37 @@ VII. Fomentar ambientes laborales libres de violencia y discriminación;
 
 VIII. Revisar las políticas laborales para eliminar la discriminación basada en el género;
 
-IX. Promover la institucionalización de la perspectiva de género en las labores jurisdiccionales del Poder Judicial del Estado;
+IX. Promover la institucionalización de la perspectiva de género en las labores jurisdiccionales del Poder Judicial del Estado;
 
-X. Aportar herramientas teóricas y prácticas para transversalizar la perspectiva de género en la vida institucional del Poder Judicial del Estado, tanto en su aparato administrativo como en la carrera judicial;
+X. Aportar herramientas teóricas y prácticas para transversalizar la perspectiva de género en la vida institucional del Poder Judicial del Estado, tanto en su aparato administrativo como en la carrera judicial;
 
-XI. Promover y coadyuvar en la instrumentación de políticas intercambios académicos, estrategias de divulgación, supervisión y evaluación en materia de igualdad de género;
+XI. Promover y coadyuvar en la instrumentación de políticas intercambios académicos, estrategias de divulgación, supervisión y evaluación en materia de igualdad de género;
 
-XII. Coordinar y elaborar, previa aprobación del Presidente del Honorable Tribunal, estudios, análisis, proyectos, opiniones, informes, talleres y publicaciones en materia de derechos humanos con el objetivo de auxiliar en la labor jurisdiccional;
+XII. Coordinar y elaborar, previa aprobación del Presidente del Honorable Tribunal, estudios, análisis, proyectos, opiniones, informes, talleres y publicaciones en materia de derechos humanos con el objetivo de auxiliar en la labor jurisdiccional;
 
-XIII. Proponer al Presidente el diseño y desarrollo de estrategias para promover la generación de ambientes laborales libres de violencia y discriminación, en el ámbito de su competencia;
+XIII. Proponer al Presidente el diseño y desarrollo de estrategias para promover la generación de ambientes laborales libres de violencia y discriminación, en el ámbito de su competencia;
 
-XIV. Promover, orientar y evaluar políticas en materia de derechos humanos al interior del Poder Judicial del Estado en colaboración con las áreas correspondientes;
+XIV. Promover, orientar y evaluar políticas en materia de derechos humanos al interior del Poder Judicial del Estado en colaboración con las áreas correspondientes;
 
-XV. Coordinar, orientar y dar seguimiento a los trabajos y tareas de estudio, promoción y desarrollo de los derechos humanos propuestos por la propia Unidad o instruidos por la Presidencia del Honorable Tribunal;
+XV. Coordinar, orientar y dar seguimiento a los trabajos y tareas de estudio, promoción y desarrollo de los derechos humanos propuestos por la propia Unidad o instruidos por la Presidencia del Honorable Tribunal;
 
-XVI. Coordinar las acciones al interior del Honorable Tribunal, con otras instancias del Poder Judicial y con organizaciones nacionales e internacionales en materia de derechos humanos, para formular propuestas que incidan en la planeación de políticas; así como para dar cumplimiento a los compromisos adquiridos en el ámbito nacional e internacional en materia de derechos humanos;
+XVI. Coordinar las acciones al interior del Honorable Tribunal, con otras instancias del Poder Judicial y con organizaciones nacionales e internacionales en materia de derechos humanos, para formular propuestas que incidan en la planeación de políticas; así como para dar cumplimiento a los compromisos adquiridos en el ámbito nacional e internacional en materia de derechos humanos;
 
-XVII. Proponer convenios de cooperación para el estudio, promoción y desarrollo de los derechos humanos, así como dar seguimiento a su implementación;
+XVII. Proponer convenios de cooperación para el estudio, promoción y desarrollo de los derechos humanos, así como dar seguimiento a su implementación;
 
-XVIII. Colaborar, en coordinación con la Secretaría General de Acuerdos del Honorable Tribunal Superior de Justicia, en la elaboración y actualización de disposiciones e instrumentos normativos que permitan garantizar los derechos humanos;
+XVIII. Colaborar, en coordinación con la Secretaría General de Acuerdos del Honorable Tribunal Superior de Justicia, en la elaboración y actualización de disposiciones e instrumentos normativos que permitan garantizar los derechos humanos;
 
-XIX. Coordinar y participar en la elaboración, instrumentación y evaluación de indicadores en materia de derechos humanos;
+XIX. Coordinar y participar en la elaboración, instrumentación y evaluación de indicadores en materia de derechos humanos;
 
-XX. Formular estrategias y coordinar el desarrollo de instrumentos que permitan la sistematización de información en materia de derechos humanos;
+XX. Formular estrategias y coordinar el desarrollo de instrumentos que permitan la sistematización de información en materia de derechos humanos;
 
-XXI. Participar en la implementación de políticas de vinculación y colaboración institucional con los Poderes de las entidades federativas, instituciones promotoras y defensores de derechos humanos y organizaciones internacionales en la materia;
+XXI. Participar en la implementación de políticas de vinculación y colaboración institucional con los Poderes de las entidades federativas, instituciones promotoras y defensores de derechos humanos y organizaciones internacionales en la materia;
 
-XXII. Participar en el establecimiento de mecanismos de colaboración y vinculación con organizaciones de la sociedad civil, sector académico e instancias públicas nacionales e internacionales, para promover el respeto, difusión y garantía de los derechos humanos;
+XXII. Participar en el establecimiento de mecanismos de colaboración y vinculación con organizaciones de la sociedad civil, sector académico e instancias públicas nacionales e internacionales, para promover el respeto, difusión y garantía de los derechos humanos;
 
-XXIII. Participar en acciones de capacitación con instituciones públicas, privadas y sociales en materia de derechos humanos; y
+XXIII. Participar en acciones de capacitación con instituciones públicas, privadas y sociales en materia de derechos humanos; y
 
-XXIV. Las demás que le confieran las disposiciones aplicables, así como las que le sean encomendadas por el Presidente del Honorable Pleno.
+XXIV. Las demás que le confieran las disposiciones aplicables, así como las que le sean encomendadas por el Presidente del Honorable Pleno.
 
 ###### ARTÍCULO 286.
 
@@ -3932,7 +3933,7 @@ V. Aclarar el lenguaje jurídico utilizado en un proceso judicial y de toda la i
 
 VI. Solicitar y recabar la información de la autoridad jurisdiccional o administrativa que corresponda, sobre el curso del proceso del cual tenga legítimo interés el solicitante, a fin de brindar respuesta oportuna; para efecto de lo anterior, se tendrá como requisito indispensable que el justiciable, mediante identificación oficial, acredite previamente su personalidad en autos; y
 
-VII. Integrar y realizar proyectos de investigación de campo para evaluar cómo los ciudadanos perciben la impartición de justicia a través de instrumentos que permitan la medición estadística.
+VII. Integrar y realizar proyectos de investigación de campo para evaluar cómo los ciudadanos perciben la impartición de justicia a través de instrumentos que permitan la medición estadística.
 
 ###### ARTÍCULO 290.
 
@@ -4148,23 +4149,23 @@ La esposa dejará de tener derecho a este beneficio al contraer matrimonio o al 
 
 Los servidores judiciales que señala la ley están obligados a presentar declaraciones de situación patrimonial, de intereses y fiscal, ante la instancia competente en términos de las Leyes Generales y las que en el ámbito estatal regulen el Sistema Nacional Anticorrupción y el Régimen de Responsabilidades Administrativas de los Servidores Públicos, en los siguientes casos:
 
-I. Declaración inicial, dentro de los sesenta días naturales siguientes a la toma de posesión con motivo del:
+I. Declaración inicial, dentro de los sesenta días naturales siguientes a la toma de posesión con motivo del:
 
-a) Ingreso al servicio público por primera vez; y
+a) Ingreso al servicio público por primera vez; y
 
-b) Reingreso al servicio público después de sesenta días naturales de la conclusión de su último encargo.
+b) Reingreso al servicio público después de sesenta días naturales de la conclusión de su último encargo.
 
-II. Declaración de modificación patrimonial, durante el mes de mayo de cada año; y
+II. Declaración de modificación patrimonial, durante el mes de mayo de cada año; y
 
-III. Declaración de conclusión del encargo, dentro de los sesenta días naturales siguientes a la conclusión.
+III. Declaración de conclusión del encargo, dentro de los sesenta días naturales siguientes a la conclusión.
 
-En el caso de cambio de dependencia o entidad en el mismo orden de gobierno, únicamente se dará aviso de dicha situación y no será necesario presentar la declaración de conclusión.
+En el caso de cambio de dependencia o entidad en el mismo orden de gobierno, únicamente se dará aviso de dicha situación y no será necesario presentar la declaración de conclusión.
 
 ###### ARTÍCULO 327.
 
 La declaración deberá presentarse ante la Contraloría y su contenido se ajustará a lo que en la materia dispone la Ley General de Responsabilidades Administrativas, la ley de la materia en el Estado, y los acuerdos generales que se emitan al respecto.
 
-Asimismo, deberán presentar su declaración fiscal anual, en los términos que disponga la legislación de la materia.
+Asimismo, deberán presentar su declaración fiscal anual, en los términos que disponga la legislación de la materia.
 
 #### CAPÍTULO QUINTO · DE LAS ACTUACIONES JUDICIALES
 

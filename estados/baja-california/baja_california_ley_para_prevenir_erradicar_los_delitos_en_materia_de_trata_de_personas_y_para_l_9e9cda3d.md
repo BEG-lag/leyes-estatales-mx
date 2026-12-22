@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-03-13'
 ---
 
 # Ley para Prevenir, Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de Estos Delitos en el Estado de Baja California
@@ -614,7 +615,7 @@ DEL ESTADO DE BAJA CALIFORNIA
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 240, POR EL QUE SE APRUEBA LA REFORMA AL ARTÍCULO 4; PUBLICADO EN EL PERIÓDICO OFICIAL No. 16, DE FECHA 13 DE MARZO DE 2026, TOMO CXXXII; EXPEDIDO POR LA H. XXV LEGISLATURA, SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO. La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 

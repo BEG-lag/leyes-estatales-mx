@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-08-20'
 ---
 
 # Ley de Justicia Administrativa del Estado de Jalisco
@@ -1346,13 +1347,13 @@ EL SECRETARIO GENERAL DE GOBIERNO
 
 LIC. FERNANDO A. GUZMÁN PÉREZ PELÁEZ
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 21838
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 21838**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO.- Los procedimientos iniciados con anterioridad a la presente reforma se concluirán de acuerdo a las disposiciones vigentes con las que iniciaron.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 23936/LIX/11
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 23936/LIX/11**
 
 PRIMERO. El presente decreto entrará en vigor el día 01 de abril del 2012 previa su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -1398,11 +1399,11 @@ V. Analizar y reclasificar en su caso, la información pública en su poder, de 
 
 QUINTO. Los asuntos en materia de información pública, cuyo trámite haya iniciado durante la vigencia de la Ley de Transparencia e Información Pública del Estado de Jalisco, seguirán rigiéndose por la misma hasta su conclusión.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 26722/LXI/17
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 26722/LXI/17**
 
 ÚNICO. El presente decreto entrará en vigor el día primero de enero del año 2018, previa su publicación en el periódico oficial “El Estado de Jalisco”.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27996/LXII/20
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27996/LXII/20**
 
 PRIMERO. El presente decreto entrará en vigencia a partir del día siguiente al de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -1418,7 +1419,7 @@ QUINTO. En caso de que el Tribunal de Justicia Administrativa del Estado de Jali
 
 SEXTO. Los juicios que se encuentren en trámite ante el Tribunal de Justicia Administrativa del Estado de Jalisco a la fecha en que inicie la operación del juicio en línea, continuarán substanciándose y se resolverán conforme a las disposiciones vigentes a la fecha de presentación de la demanda.
 
-ARTÍCULOS TRANSITORIOS DE DECRETO 29129/LXIII/23
+**ARTÍCULOS TRANSITORIOS DE DECRETO 29129/LXIII/23**
 
 PRIMERO. El presente decreto entrará en vigor a partir de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -1426,7 +1427,7 @@ SEGUNDO. EL Poder Ejecutivo, así como a los poderes Judicial y Legislativo, tod
 
 TERCERO. Por única ocasión en el presente año de 2023, el día que se declarará inhábil en razón a la conmemoración del Bicentenario del Nacimiento del Estado Libre y Soberano de Jalisco, será el viernes 16 de junio; para los años subsecuentes será como se estableció en la Ley para los Servidores Públicos, Ley de Justicia Administrativa y Ley del Procedimiento Administrativo, respectivamente, todas del Estado de Jalisco.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 30167/LXIV/26
+**ARTÍCULO TRANSITORIO DEL DECRETO 30167/LXIV/26**
 
 ÚNICO. El presente Decreto entrará en vigor de conformidad con la declaratoria de incorporación del Código Nacional de Procedimientos Civiles y Familiares al orden jurídico del Estado de Jalisco que al efecto emita el Congreso del Estado de Jalisco, previa su publicación en el Periódico Oficial "El Estado de Jalisco"
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-08-16'
 ---
 
 # Ley de Economía Social y Solidaria para el Estado de Hidalgo
@@ -478,7 +479,7 @@ Los resultados de las evaluaciones serán entregados a las comisiones competente
 
 De acuerdo con los resultados de las evaluaciones, la Secretaría podrá emitir opinión y en su caso observaciones pertinentes, a efecto de someterlas a consideración de la persona titular del Ejecutivo Estatal.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Hidalgo.
 

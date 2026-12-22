@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-01-21'
 ---
 
 # Ley para la Protección de las Abejas y el Desarrollo Apícola del Estado de Aguascalientes

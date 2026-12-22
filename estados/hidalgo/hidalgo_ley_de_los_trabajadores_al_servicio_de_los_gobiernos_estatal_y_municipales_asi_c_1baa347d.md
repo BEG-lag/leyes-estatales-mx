@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-07-08'
 ---
 
 # Ley de los Trabajadores al Servicio de los Gobiernos Estatal y Municipales, Así Como de los Organismos Descentralizados del Estado de Hidalgo
@@ -1226,7 +1227,7 @@ En la audiencia sólo se aceptarán las pruebas ofrecidas previamente, a no ser 
 
 Los trabajadores podrán comparecer por sí o por representantes acreditados mediante simple carta poder.
 
-Los representantes acreditados por simple carta poder, deberán, además: acreditar ser abogados o licenciados en derecho con cedula profesional, o personas que cuenten con carta de pasante vigente, expedida por la autoridad competente para ejercer dicha profesión. Solo se podrá́ autorizar a otras personas para oír notificaciones y recibirlas.
+Los representantes acreditados por simple carta poder, deberán, además: acreditar ser abogados o licenciados en derecho con cedula profesional, o personas que cuenten con carta de pasante vigente, expedida por la autoridad competente para ejercer dicha profesión. Solo se podrá autorizar a otras personas para oír notificaciones y recibirlas.
 
 En caso de que el Tribunal note el desconocimiento del profesionista o pasante en el Derecho Laboral deberá cuestionar a las partes si es su deseo continuar con ese profesionista o de lo contrario darle vista a la Procuraduría de la Defensa del Trabajo para el caso de que, si es trabajador o al superior del ente del Estado demandado, si es el patrón.
 

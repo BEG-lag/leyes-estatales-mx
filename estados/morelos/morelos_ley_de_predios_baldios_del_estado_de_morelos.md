@@ -3,9 +3,10 @@ title: Ley de Predios Baldíos del Estado de Morelos
 slug: morelos_ley_de_predios_baldios_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2025-09-30'
+last_reform: '2025-09-24'
 articles: 15
 source: https://marcojuridico.morelos.gob.mx/documentos/2772/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
 audit: publicado
@@ -33,11 +34,11 @@ IV.- Conceder facultades a las autoridades competentes para ejercer las funcione
 
 *REFORMA VIGENTE.- Se reforma la fracción III, por Artículo Único del Decreto No. 543, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: ARTICULO 1.- …*
 
-I.- y II.- …
+*I.- y II.- …*
 
-III.- Determinar las obligaciones de los propietarios de los predios baldíos.
+*III.- Determinar las obligaciones de los propietarios de los predios baldíos.*
 
-IV.- …
+*IV.- …*
 
 ###### ARTICULO 2.
 
@@ -51,9 +52,9 @@ II.- Por personas propietarias a todas aquellas titulares del derecho de propied
 
 *REFORMA VIGENTE.- Se reforma la fracción II, por Artículo Único del Decreto No. 543, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: ARTICULO 2.- Para los efectos de esta Ley se entenderá:*
 
-I.- …
+*I.- …*
 
-II.- Por propietarios a todos aquellos titulares del derecho de propiedad o a los poseedores que tengan expectativas para convertirse en propietarios, a las sucesiones, en su carácter de universalidades de derecho, representadas por el albacea o interventor judicial, así como a quienes tengan la expectativa de la adjudicación por herencia en su favor.
+*II.- Por propietarios a todos aquellos titulares del derecho de propiedad o a los poseedores que tengan expectativas para convertirse en propietarios, a las sucesiones, en su carácter de universalidades de derecho, representadas por el albacea o interventor judicial, así como a quienes tengan la expectativa de la adjudicación por herencia en su favor.*
 
 #### CAPITULO SEGUNDO · DE LOS PREDIOS BALDIOS
 
@@ -133,7 +134,7 @@ Transcurrido el plazo señalado y ante la rebeldía de las personas propietarias
 
 *REFORMA VIGENTE.- Reformado por Artículo Único del Decreto No. 543, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: ARTICULO 12.- Cuando se trate de la falta de construcción de las bardas, el Ayuntamiento hará un nuevo requerimiento al propietario moroso para que en el término de 90 días construya sus bardas, apercibido de que si no lo hace la Autoridad Municipal fincará la construcción con sus propios recursos. También hará saber al interesado que los gastos erogados serán cubiertos por el propietario.*
 
-Transcurrido el plazo señalado y ante la rebeldía del interesado, el Ayuntamiento procederá a la construcción de las bardas.
+*Transcurrido el plazo señalado y ante la rebeldía del interesado, el Ayuntamiento procederá a la construcción de las bardas.*
 
 #### CAPITULO CUARTO · SANCIONES
 
@@ -155,11 +156,11 @@ V.- Adjudicación del inmueble.
 
 *REFORMA VIGENTE.- Se reforma la fracción II, por Artículo Único del Decreto No. 543, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: ARTICULO 13.- …*
 
-I.- …
+*I.- …*
 
-II.- Multa a criterio del Presidente Municipal;
+*II.- Multa a criterio del Presidente Municipal;*
 
-III.- a la V.- …
+*III.- a la V.- …*
 
 #### CAPITULO QUINTO · DISPOSICIONES COMPLEMENTARIAS.
 

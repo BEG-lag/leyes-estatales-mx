@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1970-11-28'
 ---
 
 # Ley que crea la Academia Oaxaqueña de la Lengua Mixteca

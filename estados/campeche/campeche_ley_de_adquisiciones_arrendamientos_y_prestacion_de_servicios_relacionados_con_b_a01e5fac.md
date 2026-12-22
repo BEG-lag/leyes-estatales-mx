@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2001-06-30'
 ---
 
 # Ley de Adquisiciones, Arrendamientos y Prestación de Servicios Relacionados con Bienes Muebles del Estado de Campeche
@@ -648,7 +649,7 @@ NOTA: Las referencias que se hacen en las leyes y reglamentos vigentes en el Est
 
 DECRETO 60, QUE ADICIONÓ UN SEGUNDO PÁRRAFO AL ARTÍCULO 59, EXPEDIDO POR LA LVII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 2407 DE FECHA 30 DE JUNIO DE 2001.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -660,7 +661,7 @@ Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de Campeche,
 
 DECRETO 61, QUE ADICIONÓ UN ARTÍCULO 1° BIS, EXPEDIDO POR LA LVII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 2407 DE FECHA 30 DE JUNIO DE 2001.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

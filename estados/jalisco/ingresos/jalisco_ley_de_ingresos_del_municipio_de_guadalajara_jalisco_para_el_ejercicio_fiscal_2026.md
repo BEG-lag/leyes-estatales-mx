@@ -4,15 +4,14 @@ slug: jalisco_ley_de_ingresos_del_municipio_de_guadalajara_jalisco_para_el_ejerc
 kind: ley
 jurisdiction: Jalisco
 last_reform: '2026-11-10'
-articles: 113
+articles: 116
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Ingresos/Ley%20de%20Ingresos%20del%20Municipio%20de%20Guadalajara,%20Jalisco%20para%20el%20ejercicio%20fiscal%202026-081226.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 3
-  duplicated: 0
+congress_last_reform: '2026-11-10'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Guadalajara, Jalisco para el ejercicio fiscal 2026
@@ -735,7 +734,53 @@ Para los casos de ampliación o remodelación, será requisito para la obtenció
 
 ###### Artículo 18.
 
-En los casos en que las personas físicas o jurídicas que hayan sido beneficiadas con incentivos fiscales no comprueben en el término de doce meses, haber cumplido con la creación de las fuentes de empleo permanentes directas, correspondientes al esquema de incentivos fiscales que promovieron, o no realizaron las inversiones previstas en activos fijos por el monto establecido, lo anterior, en la forma y términos establecidos en las fracciones III a la VIII del artículo 16 de la presente Ley, deberán enterar a la Hacienda Municipal las cantidades que conforme a la Ley de Ingresos del Municipio debieron haber pagado por los conceptos de impuestos, derechos y demás contribuciones causados originalmente, además de los accesorios que procedan conforme a la Ley. Artículo 19. Los proyectos y acciones de vivienda también gozarán de incentivos fiscales previa dictaminación favorable de la Agencia Municipal de Vivienda y la respectiva validación de la Tesorería Municipal, conforme a los requisitos básicos de elegibilidad que se establezcan para el efecto y que se señalan en lo general en la fracción I del presente artículo. La solicitud de incentivos fiscales de vivienda se recibirá a través de la Agencia Municipal de Vivienda, quien resolverá las solicitudes de los incentivos fiscales con base los lineamientos y los procedimientos que establecen las reglas de operación y los programas de vivienda en el municipio de Guadalajara, siempre que cumplan con las disposiciones y requisitos previstos, podrán gozar de los siguientes incentivos: I. A las y los profesionales en urbanización y construcción que lleven a cabo obras de urbanización y edificación destinadas a la vivienda de interés social y vivienda media, que no rebasen las setecientas cincuenta Unidades de Medidas de Actualización elevado al mes, conforme a la clasificación de la vivienda que se establece en el “Capitulo 3 Tipología de Vivienda” del Código de Edificación de Vivienda que expide la CONAVI y que a su vez estén considerados en las líneas de acción o modalidades habitacionales de los programas para la redensificación y repoblamiento habitacional en el Municipio, durante la vigencia de esta ley, se les otorgará por cada acción urbanística los incentivos alcanzados de acuerdo a la evaluación de los proyectos que efectúe la Agencia Municipal de Vivienda con base en los lineamientos y los procedimientos que establecen las reglas de operación y los programas de vivienda en el municipio de Guadalajara. a) Los impuestos y derechos a recibir incentivos previstos para la vertiente de Vivienda Económica Intraurbana del Programa de Redensificación y Repoblamiento serán los siguientes: 1) Impuesto Predial 2) Impuesto sobre la Transmisión Patrimonial 3) Licencias de Construcción 4) Impuesto sobre Negocios Jurídicos 5) Certificado de Habitabilidad 6) Aprovechamiento de infraestructura básica existente 7) Demolición 8) ICUS 9) Licencias de urbanización b) Los impuestos y derechos a recibir incentivos previstos para la vertiente de Vivienda Media del Programa de Redensificación y Repoblamiento serán los siguientes: 1) Impuesto Predial 2) Impuesto sobre la Transmisión Patrimonial 3) Impuesto sobre Negocios Jurídicos 4) Aprovechamiento de la infraestructura existente 5) Licencias de construcción 6) Certificado de habitabilidad 7) Licencias de urbanización Será improcedente la pretensión del urbanizador para obtener respecto de un mismo proyecto los incentivos estipulados en la presente Ley y los descuentos previstos en el artículo 147 de la Ley de Hacienda Municipal del Estado de Jalisco.
+En los casos en que las personas físicas o jurídicas que hayan sido beneficiadas con incentivos fiscales no comprueben en el término de doce meses, haber cumplido con la creación de las fuentes de empleo permanentes directas, correspondientes al esquema de incentivos fiscales que promovieron, o no realizaron las inversiones previstas en activos fijos por el monto establecido, lo anterior, en la forma y términos establecidos en las fracciones III a la VIII del artículo 16 de la presente Ley, deberán enterar a la Hacienda Municipal las cantidades que conforme a la Ley de Ingresos del Municipio debieron haber pagado por los conceptos de impuestos, derechos y demás contribuciones causados originalmente, además de los accesorios que procedan conforme a la Ley.
+
+###### Artículo 19.
+
+Los proyectos y acciones de vivienda también gozarán de incentivos fiscales previa dictaminación favorable de la Agencia Municipal de Vivienda y la respectiva validación de la Tesorería Municipal, conforme a los requisitos básicos de elegibilidad que se establezcan para el efecto y que se señalan en lo general en la fracción I del presente artículo.
+
+La solicitud de incentivos fiscales de vivienda se recibirá a través de la Agencia Municipal de Vivienda, quien resolverá las solicitudes de los incentivos fiscales con base los lineamientos y los procedimientos que establecen las reglas de operación y los programas de vivienda en el municipio de Guadalajara, siempre que cumplan con las disposiciones y requisitos previstos, podrán gozar de los siguientes incentivos:
+
+I. A las y los profesionales en urbanización y construcción que lleven a cabo obras de urbanización y edificación destinadas a la vivienda de interés social y vivienda media, que no rebasen las setecientas cincuenta Unidades de Medidas de Actualización elevado al mes, conforme a la clasificación de la vivienda que se establece en el “Capitulo 3 Tipología de Vivienda” del Código de Edificación de Vivienda que expide la CONAVI y que a su vez estén considerados en las líneas de acción o modalidades habitacionales de los programas para la redensificación y repoblamiento habitacional en el Municipio, durante la vigencia de esta ley, se les otorgará por cada acción urbanística los incentivos alcanzados de acuerdo a la evaluación de los proyectos que efectúe la Agencia Municipal de Vivienda con base en los lineamientos y los procedimientos que establecen las reglas de operación y los programas de vivienda en el municipio de Guadalajara.
+
+a) Los impuestos y derechos a recibir incentivos previstos para la vertiente de Vivienda Económica Intraurbana del Programa de Redensificación y Repoblamiento serán los siguientes:
+
+1\) Impuesto Predial
+
+2\) Impuesto sobre la Transmisión Patrimonial
+
+3\) Licencias de Construcción
+
+4\) Impuesto sobre Negocios Jurídicos
+
+5\) Certificado de Habitabilidad
+
+6\) Aprovechamiento de infraestructura básica existente
+
+7\) Demolición
+
+8\) ICUS
+
+9\) Licencias de urbanización
+
+b) Los impuestos y derechos a recibir incentivos previstos para la vertiente de Vivienda Media del Programa de Redensificación y Repoblamiento serán los siguientes:
+
+1\) Impuesto Predial
+
+2\) Impuesto sobre la Transmisión Patrimonial
+
+3\) Impuesto sobre Negocios Jurídicos
+
+4\) Aprovechamiento de la infraestructura existente
+
+5\) Licencias de construcción
+
+6\) Certificado de habitabilidad
+
+7\) Licencias de urbanización
+
+Será improcedente la pretensión del urbanizador para obtener respecto de un mismo proyecto los incentivos estipulados en la presente Ley y los descuentos previstos en el artículo 147 de la Ley de Hacienda Municipal del Estado de Jalisco.
 
 #### CAPITULO V · De las Obligaciones de los Servidores Públicos
 
@@ -2191,7 +2236,9 @@ Tratándose de edificaciones existentes de uso no habitacional en zonas de orige
 
 ###### Artículo 51.
 
-Los contribuyentes a que se refiere el artículo 49 pagarán, además, derechos por concepto de alineamiento y designación de número oficial. En el caso de alineamiento de propiedad en esquina o con varios frentes en vías públicas establecidas o por establecerse, cubrirán derechos por toda su longitud frontal y se pagarán conforme a la siguiente: TARIFA
+Los contribuyentes a que se refiere el artículo 49 pagarán, además, derechos por concepto de alineamiento y designación de número oficial. En el caso de alineamiento de propiedad en esquina o con varios frentes en vías públicas establecidas o por establecerse, cubrirán derechos por toda su longitud frontal y se pagarán conforme a la siguiente:
+
+TARIFA
 
 I. Alineamiento de predios, por metro lineal de frente: |
 
@@ -2253,7 +2300,9 @@ b) Inspecciones subsecuentes: | \$272.00
 
 ###### Artículo 52.
 
-Las personas físicas o jurídicas que pretendan llevar a cabo obras de infraestructura o equipamiento urbano en la vía pública deberán obtener previamente la Licencia correspondiente y pagar los derechos conforme a la siguiente: TARIFA
+Las personas físicas o jurídicas que pretendan llevar a cabo obras de infraestructura o equipamiento urbano en la vía pública deberán obtener previamente la Licencia correspondiente y pagar los derechos conforme a la siguiente:
+
+TARIFA
 
 I. Líneas ocultas, por metro lineal, en zanja hasta de 50 centímetros de ancho: |
 
@@ -2573,7 +2622,9 @@ Más de 500 m2 | Se realizarán estudios técnicos por la Comisión
 
 \| De los Servicios por Obra
 
-\| Artículo 54. Las personas físicas o jurídicas que requieran de los servicios que a continuación se mencionan para la realización de obras, cubrirán previamente los derechos correspondientes conforme a la siguiente:
+###### Artículo 54.
+
+Las personas físicas o jurídicas que requieran de los servicios que a continuación se mencionan para la realización de obras, cubrirán previamente los derechos correspondientes conforme a la siguiente:
 
 \| | TARIFA
 
@@ -2651,7 +2702,7 @@ De los Servicios de Sanidad |
 
 ###### Artículo 55.
 
-Las personas físicas o jurídicas que requieran de los servicios de autorización para los actos que se mencionan en este artículo, pagarán los derechos correspondientes, conforme a la siguiente: |
+Las personas físicas o jurídicas que requieran de los servicios de autorización para los actos que se mencionan en este artículo, pagarán los derechos correspondientes, conforme a la siguiente:
 
 I. Inhumaciones, reinhumaciones e introducción de cenizas, por cada una: | TARIFA |
 
@@ -2693,7 +2744,7 @@ Del Servicio de Limpia, Recolección, Traslado, Tratamiento y Disposición Final
 
 ###### Artículo 56.
 
-Las personas físicas o jurídicas, que requieran de la prestación de los servicios que en este capítulo se enumeran de conformidad con la ley y el Reglamento de Gestión Integral de Residuos, pagarán los derechos correspondientes conforme a la siguiente: |
+Las personas físicas o jurídicas, que requieran de la prestación de los servicios que en este capítulo se enumeran de conformidad con la ley y el Reglamento de Gestión Integral de Residuos, pagarán los derechos correspondientes conforme a la siguiente:
 
 I. Por la recolección, transporte en vehículos del Municipio y disposición final de residuos sólidos, urbanos generados en actividades diferentes a las domésticas, en los sitios autorizados para ello por la dependencia competente, en los términos de las disposiciones reglamentarias aplicables y previo dictamen de la dependencia competente en materia de Medio Ambiente: |
 
@@ -2771,7 +2822,9 @@ Para los efectos de este Artículo se cobran recargos por falta de pago oportuno
 
 ###### Artículo 57.
 
-Por la emisión del Dictamen de Punto Limpio de tipo Contenedores clasificados para acciones urbanísticas, para el almacenamiento clasificado de los residuos generados en el inmueble, se deberá pagar: | \$557.00 |
+Por la emisión del Dictamen de Punto Limpio de tipo Contenedores clasificados para acciones urbanísticas, para el almacenamiento clasificado de los residuos generados en el inmueble, se deberá pagar:
+
+\$557.00
 
 ##### SECCIÓN XII · Agua potable, drenaje, alcantarillado, tratamiento y disposición final de aguas residuales
 
@@ -5361,7 +5414,9 @@ Para los efectos de la aplicación de este capítulo, el horario de labores, con
 
 \| Artículo 61
 
-\| Artículo 61. Las personas físicas o jurídicas que requieran certificaciones o copias certificadas, pagarán los derechos correspondientes conforme a la siguiente:
+###### Artículo 61.
+
+Las personas físicas o jurídicas que requieran certificaciones o copias certificadas, pagarán los derechos correspondientes conforme a la siguiente:
 
 \| | TARIFA
 
@@ -5687,7 +5742,7 @@ De los Servicios de Catastro |
 
 ###### Artículo 62.
 
-Las personas físicas o jurídicas que requieran de los servicios de la dependencia competente que en este capítulo se enumeran, pagarán los derechos correspondientes por las diferentes modalidades de cobro incluidas las que se realizan a través del portal de internet del Municipio, conforme a la siguiente: |
+Las personas físicas o jurídicas que requieran de los servicios de la dependencia competente que en este capítulo se enumeran, pagarán los derechos correspondientes por las diferentes modalidades de cobro incluidas las que se realizan a través del portal de internet del Municipio, conforme a la siguiente:
 
 I. Copias de planos y fotografías: | TARIFA |
 
@@ -5873,7 +5928,9 @@ Comercialización de Material
 
 ###### Artículo 64.
 
-Las personas físicas o morales que sean propietarias, poseedoras, usufructuarias, concesionarias y en general quienes bajo cualquier título realicen la extracción o que se dediquen a la comercialización de materiales de construcción, pagarán anualmente por cada metro cuadrado, de la superficie a explotar, o en su caso, por cada metro cuadrado del local comercial destinado al almacenamiento y resguardo de material, la tarifa de: | \$2.00
+Las personas físicas o morales que sean propietarias, poseedoras, usufructuarias, concesionarias y en general quienes bajo cualquier título realicen la extracción o que se dediquen a la comercialización de materiales de construcción, pagarán anualmente por cada metro cuadrado, de la superficie a explotar, o en su caso, por cada metro cuadrado del local comercial destinado al almacenamiento y resguardo de material, la tarifa de:
+
+\$2.00
 
 En ninguno de los casos el monto total del derecho a pagar en un año, será menor de: | \$5,616.00
 
@@ -10225,7 +10282,13 @@ Por reincidir en la comisión de infracciones a los numerales dispuestos en esta
 
 ###### Artículo 104.
 
-A quienes adquieran los bienes muebles o inmuebles contraviniendo lo dispuesto en el Artículo 301 de la Ley de Hacienda Municipal en vigor, se les sancionará con una multa, de: | \$6,076.00 | a | \$18,833.00
+A quienes adquieran los bienes muebles o inmuebles contraviniendo lo dispuesto en el Artículo 301 de la Ley de Hacienda Municipal en vigor, se les sancionará con una multa, de:
+
+\$6,076.00
+
+a
+
+\$18,833.00
 
 ###### Artículo 105.
 
@@ -10285,7 +10348,13 @@ En caso de reincidencia se cobrará hasta el doble de la sanción correspondient
 
 ###### Artículo 107.
 
-Todas aquellas sanciones por infracciones a esta Ley, demás Leyes, y Reglamentos Municipales, que no se encuentren previstas en los artículos anteriores, excepto los casos establecidos en el artículo 21, párrafo segundo de la Constitución Política de los Estados Unidos Mexicanos, serán sancionados según la gravedad de la infracción, con una multa, de: | \$1,200.00 | a | \$120,019.00
+Todas aquellas sanciones por infracciones a esta Ley, demás Leyes, y Reglamentos Municipales, que no se encuentren previstas en los artículos anteriores, excepto los casos establecidos en el artículo 21, párrafo segundo de la Constitución Política de los Estados Unidos Mexicanos, serán sancionados según la gravedad de la infracción, con una multa, de:
+
+\$1,200.00
+
+a
+
+\$120,019.00
 
 ##### SECCIÓN III · De las Indemnizaciones a Favor del Municipio
 
@@ -10589,7 +10658,7 @@ Décimo Octavo. En relación a la sanción por la omisión de contar con el regi
 
 Décimo Noveno. En caso de existir un convenio vigente en materia de prestación de los servicios de tránsito, según lo establecido en la fracción III penúltimo párrafo del artículo 115 de la Constitución Política de los Estados Unidos Mexicanos, los cobros de las sanciones sobre este rubro deberán de ajustarse a lo señalado en el propio convenio.
 
-Vigésimo. El municipio deberá proponer al Congreso del Estado de Jalisco una nueva base de medición, diversa a los metros cuadrados, para establecer la tarifa relativa al servicio de suministro de agua en lotes baldíos, establecida en los apartados trigésimo tercero y trigésimo cuarto del artículo 58 del presente ordenamiento, lo anterior conforme a lo señalado en la acción de inconstitucionalidad 18/2023 y su acumulada 25/2023. Vigésimo Primero. Se faculta a la persona titular de la Tesorería Municipal a aplicar un beneficio fiscal que pueda alcanzar hasta el factor .00 de las contribuciones municipales causadas con motivo del cumplimiento de la dispuesto en el Decreto Municipal número D 20/09BIS/25. Para la aplicación de este beneficio se emitirán los acuerdos administrativos correspondientes, de los que deberá rendirse un informe al Ayuntamiento. Vigésimo Segundo. El Consejo de Promoción Económica del Municipio de Guadalajara seguirá dictaminando los incentivos establecidos en el artículo 19 de la presente Ley de Ingresos en tanto no se hagan las adecuaciones reglamentarias para la creación de un órgano colegiado auxiliar de la Agencia Municipal de Vivienda. Vigésimo Tercero. Para efecto de la aplicación de los subsidios previstos en el artículo 65 del presente ordenamiento, la Tesorería Municipal en coordinación con la Dirección de Servicios Médicos Municipales, emitirán los criterios y lineamientos técnicos aplicables para la actualización del procedimiento de valoración socioeconómica aplicable por las áreas de trabajo social, lo anterior en un periodo no mayor a sesenta días contados a la aprobación del presente Decreto. Vigésimo Cuarto. Se faculta a la Tesorería para que mediante la Dirección de Ingresos autorice la expedición gratuita de actas de nacimiento dirigido a personas en situación de vulnerabilidad, para su distribución mediante los ejercicios y jornadas itinerantes realizados por el Gobierno de Guadalajara durante el presente ejercicio fiscal, sujeto a la suficiencia presupuestal que para su efecto se determine. Vigésimo Quinto. Se faculta al titular de la Tesorería a aplicar la exención del cumplimiento de obligaciones fiscales de carácter municipal, que se deriven de las acciones legales para la liberación del derecho de vía para la construcción de las vías férreas, patios y terminales, para el tren de pasajeros lrapuato-Guadalajara, con motivo del cumplimiento de lo dispuesto en el convenio marco de coordinación de acciones en materia de liberación del derecho de vía dentro del Estado de Jalisco para el transporte ferroviario de pasajeros denominado lrapuato- Guadalajara. ANEXOS: FORMATOS CONAC (Artículo 18 de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios) 7 a) Proyección de Ingresos. DESCRIPCIÓN Año en Cuestión 2026 (de Iniciativa de Ley) 2027 2028 2029 1.- Ingresos de Libre Disposición (1=A+B+C+D+E+F+G+H+I+J+K+L) \$11,447,232,353.69 \$12,019,593,971.38 \$12,620,573,669.95 \$13,251,602,353.44 A. Impuestos \$3,468,583,695.76 \$3,642,012,880.55 \$3,824,113,524.58 \$4,015,319,200.81 B. Cuotas y Aportaciones de Seguridad Social \$0.00 \$0.00 \$0.00 \$0.00 C. Contribuciones de Mejoras \$0.00 \$0.00 \$0.00 \$0.00 D. Derechos \$1,562,294,759.54 \$1,640,409,497.52 \$1,722,429,972.39 \$1,808,551,471.01 E. Productos \$173,107,432.11 \$181,762,803.72 \$190,850,943.90 \$200,393,491.10 F. Aprovechamientos \$131,124,539.25 \$137,680,766.22 \$144,564,804.53 \$151,793,044.75 G. Ingresos por Ventas de Bienes y Servicios \$0.00 \$0.00 \$0.00 \$0.00 H. Participaciones \$6,026,761,634.34 \$6,328,099,716.06 \$6,644,504,701.86 \$6,976,729,936.95 I. Incentivos Derivados de la Colaboración Fiscal \$85,360,292.69 \$89,628,307.32 \$94,109,722.69 \$98,815,208.82 J. Transferencias \$0.00 \$0.00 \$0.00 \$0.00 K. Convenios \$0.00 \$0.00 \$0.00 \$0.00 L. Otros Ingresos de Libre Disposición \$0.00 \$0.00 \$0.00 \$0.00 2. Transferencias Federales Etiquetadas (2=A+B+C+D+E) \$1,569,439,174.19 \$1,647,911,132.90 \$1,730,306,689.55 \$1,816,822,024.03 A. Aportaciones \$1,569,439,174.19 \$1,647,911,132.90 \$1,730,306,689.55 \$1,816,822,024.03 B. Convenios \$0.00 \$0.00 \$0.00 \$0.00 C. Fondos Distintos de Aportaciones \$0.00 \$0.00 \$0.00 \$0.00 D. Transferencias, Subsidios y Subvenciones y Pensiones y Jubilaciones \$0.00 \$0.00 \$0.00 \$0.00 E. Otras Transferencias Federales Etiquetadas \$0.00 \$0.00 \$0.00 \$0.00 3. Ingresos Derivados de Financiamiento (3=A) \$0.00 \$0.00 \$0.00 \$0.00 A. Ingresos Derivados de Financiamientos \$0.00 \$0.00 \$0.00 \$0.00 4. Total de Ingresos Proyectados (4=1+2+3) \$13,016,671,527.89 \$13,667,505,104.28 \$14,350,880,359.50 \$15,068,424,377.47 Datos Informativos \$0.00 \$0.00 \$0.00 \$0.00 1. Ingresos Derivados de Financiamientos con Fuente de Pago de 2. Recursos de Libre Disposición \$0.00 \$0.00 \$0.00 \$0.00 2. Ingresos derivados de Financiamientos con Fuente de Pago de Transferencias Federales Etiquetadas \$0.00 \$0.00 \$0.00 \$0.00 3. Ingresos Derivados de Financiamiento (3=1+2) \$0.00 \$0.00 \$0.00 \$0.00 7 b) Resultados de los Ingresos Descripción Año 2022 Año 2023 Año 2024 Año 2025\* 1.- Ingresos de Libre Disposición (1=A+B+C+D+E+F+G+H+I+J+K+L) \$8,683,361,284 \$9,583,323,104 \$10,199,698,147.97 \$10,979,852,803.96 A. Impuestos \$2,415,481,688 \$2,688,952,450 \$2,953,999,448.32 \$3,290,455,745.91 B. Cuotas y Aportaciones de Seguridad Social \$0.00 \$0.00 \$413,506.61 \$0.00 C. Contribuciones de Mejoras \$3,542 \$490,356 \$0.00 \$0.00 D. Derechos \$1,195,541,002 \$1,374,889,926 \$1,402,723,470.50 \$1,380,144,898.35 E. Productos \$160,632,056 \$189,903,075 \$155,535,330.52 \$149,003,947.52 F. Aprovechamientos \$174,046,012 \$150,724,856 \$234,358,462.94 \$266,808,426.34 G. Ingresos por Ventas de Bienes y Servicios \$0.00 \$0.00 \$0.00 \$0.00 H. Participaciones \$4,668,006,109 \$5,094,558,837 \$5,372,632,223.36 \$5,811,127,435.36 I. Incentivos Derivados de la Colaboración Fiscal \$69,650,875 \$83,803,605 \$80,035,705.72 \$82,312,350.49 J. Transferencias \$0.00 \$0.00 \$0.00 \$0.00 K. Convenios \$0.00 \$0.00 \$0.00 \$0.00 L. Otros Ingresos de Libre Disposición \$0.00 \$0.00 \$0.00 \$0.00 2. Transferencias Federales Etiquetada s (2=A+B+C+D+E) \$1,381,083,987 \$1,698,668,966 \$1,416,221,984.93 \$1,513,429,073.70 A. Aportaciones \$1,156,723,426 \$1,385,259,775 \$1,414,801,497.22 \$1,513,399,536.30 B. Convenios \$224,360,562 \$313,409,192 \$1,420,487.71 \$29,537.40 C. Fondos Distintos de Aportaciones \$0.00 \$0.00 \$0.00 \$0.00 D. Transferencias , Subsidios y Subvenciones y Pensiones y Jubilaciones \$0.00 \$0.00 \$0.00 \$0.00 E. Otras Transferencias Federales Etiquetadas \$0.00 \$0.00 \$0.00 \$0.00 3. Ingresos Derivados de Financiamiento (3=A) \$56,768,999 \$0.00 \$300,000,000.00 \$0.00 A. Ingresos Derivados de Financiamientos \$56,768,999 \$0.00 \$300,000,000.00 \$0.00 4. Total de Ingresos Proyectados (4=1+2+3) \$10,121,214,269 \$11,281,992,071 \$11,915,920,132.90 \$12,493,281,877.66 Datos Informativos 1. Ingresos Derivados de Financiamientos con Fuente de Pago de Recursos de Libre Disposición \$0.00 \$0.00 \$0.00 \$0.00 2. Ingresos derivados de Financiamientos con Fuente de Pago de Transferencias Federales Etiquetadas \$0.00 \$0.00 \$0.00 \$0.00 3. Ingresos Derivados de Financiamiento (3=1+2) \$0.00 \$0.00 \$0.00 \$0.00 \*Los importes corresponden al momento contable de los ingresos devengados \*Los importes corresponden a los ingresos devengados al cierre trimestral más reciente, disponibles y estimados para el resto del ejercicio. ANÁLISIS DE RIESGO Durante el ejercicio fiscal 2025, el Municipio de Guadalajara reafirmó su compromiso con la estabilidad financiera, garantizando un manejo responsable de los recursos públicos. Este esfuerzo se focalizó en el fortalecimiento de la recaudación propia a través de la eliminación del mecanismo de contención en la determinación del impuesto predial, lo que contribuyó notablemente a la mejora de los servicios públicos ofrecidos a los tapatíos. La Tesorería Municipal, en conjunto con la Dirección de Política Fiscal y Mejora Hacendaria, implementó diversas acciones estratégicas que resultaron en un aumento del cumplimiento voluntario de las obligaciones fiscales. Estas acciones incluyeron la eficiencia en la fiscalización y una presencia institucional continua, elemento crucial para la recuperación de la cartera vencida. En el contexto nacional, los Pre-Criterios Generales de Política Económica 2026 anticipan un crecimiento del Producto Interno Bruto (PIB) entre el 1.5% y el 2.5%, una inflación anual del 3.0% y una tasa de interés de Cetes a 28 días estimada en 7.0% al final del ejercicio. Aunque el documento no proporciona un tipo de cambio promedio, se prevé un entorno macroeconómico relativamente estable, aunque expuesto a riesgos internos y externos. Estos incluyen la evolución de los precios energéticos y la incertidumbre en el comercio global. Cabe señalar que el comportamiento de las participaciones federales continúa mostrando signos de moderación; en los últimos ejercicios, se han registrado reducciones respecto a lo aprobado en el Presupuesto de Egresos de la Federación, por lo que las estimaciones municipales siguen adoptando un enfoque conservador. A nivel local, el Municipio ha promovido mecanismos enfocados en estimular el cumplimiento oportuno de las obligaciones fiscales. Se han implementado incentivos fiscales, como descuentos por pronto pago para contribuyentes cumplidos y programas específicos para grupos vulnerables, tales como adultos mayores y mujeres víctimas de violencia. Además, se amplió la disponibilidad de medios de pago digitales, facilitando así la recaudación. Es importante mencionar que, aunque no se contempla una actualización generalizada del valor catastral para el ejercicio 2026, se proyecta que el crecimiento vegetativo del padrón y las acciones correctivas de la Dirección de Catastro ayudarán a mantener una base gravable adecuada. La planificación de ingresos toma en cuenta posibles variaciones en el entorno macroeconómico, así como riesgos financieros internacionales y presiones fiscales relacionadas con los energéticos, la demanda interna y el gasto federal. Finalmente, las proyecciones de ingresos presentadas son consideradas viables y están respaldadas tanto por supuestos económicos nacionales como por acciones de gestión administrativa local. Por lo tanto, se estima que el Municipio de Guadalajara no enfrentará obstáculos significativos en el cumplimiento de sus metas de ingreso, a pesar de los posibles ajustes derivados del comportamiento de las participaciones federales. Este informe subraya el enfoque proactivo y responsable del Municipio de Guadalajara hacia la gestión financiera, destacando su compromiso con la transparencia y la mejora continua de los servicios públicos para el bienestar de sus habitantes. Respecto del gasto, el municipio ha estimado con responsabilidad y prudencia el ejercicio de su presupuesto, respetando todas las condiciones que establece la normatividad vigente en materia hacendaria y de disciplina financiera. Dichas acciones permiten estimar que las obligaciones financieras del municipio de Guadalajara se encuentran estables, sostenibles y totalmente viables en el corto, mediano y largo plazo. El Municipio de Guadalajara no se expone a riesgos financieros, ya que estima aproximadamente un monto de 200 millones de pesos para enfrentar el pago de laudos y cumplimiento de sentencias en curso, por lo que se refiere a las pensiones futuras, no se considera un riesgo directo al que se exponga el municipio, esto porque es el Instituto de Pensiones del Estado de Jalisco quién hace frente al cumplimiento de los compromisos con los servidores públicos para los próximos 10 años; esto de acuerdo con el último estudio actuarial que presentó el IPEJAL en 2021. En virtud de lo anterior, continuando con una política de gasto responsable que prioriza el balance presupuestario sostenible alineado con lo que se establece en la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, es posible estimar que no se presentará riesgo alguno en el balance presupuestario.
+Vigésimo. El municipio deberá proponer al Congreso del Estado de Jalisco una nueva base de medición, diversa a los metros cuadrados, para establecer la tarifa relativa al servicio de suministro de agua en lotes baldíos, establecida en los apartados trigésimo tercero y trigésimo cuarto del artículo 58 del presente ordenamiento, lo anterior conforme a lo señalado en la acción de inconstitucionalidad 18/2023 y su acumulada 25/2023. Vigésimo Primero. Se faculta a la persona titular de la Tesorería Municipal a aplicar un beneficio fiscal que pueda alcanzar hasta el factor .00 de las contribuciones municipales causadas con motivo del cumplimiento de la dispuesto en el Decreto Municipal número D 20/09BIS/25. Para la aplicación de este beneficio se emitirán los acuerdos administrativos correspondientes, de los que deberá rendirse un informe al Ayuntamiento. Vigésimo Segundo. El Consejo de Promoción Económica del Municipio de Guadalajara seguirá dictaminando los incentivos establecidos en el artículo 19 de la presente Ley de Ingresos en tanto no se hagan las adecuaciones reglamentarias para la creación de un órgano colegiado auxiliar de la Agencia Municipal de Vivienda. Vigésimo Tercero. Para efecto de la aplicación de los subsidios previstos en el artículo 65 del presente ordenamiento, la Tesorería Municipal en coordinación con la Dirección de Servicios Médicos Municipales, emitirán los criterios y lineamientos técnicos aplicables para la actualización del procedimiento de valoración socioeconómica aplicable por las áreas de trabajo social, lo anterior en un periodo no mayor a sesenta días contados a la aprobación del presente Decreto. Vigésimo Cuarto. Se faculta a la Tesorería para que mediante la Dirección de Ingresos autorice la expedición gratuita de actas de nacimiento dirigido a personas en situación de vulnerabilidad, para su distribución mediante los ejercicios y jornadas itinerantes realizados por el Gobierno de Guadalajara durante el presente ejercicio fiscal, sujeto a la suficiencia presupuestal que para su efecto se determine. Vigésimo Quinto. Se faculta al titular de la Tesorería a aplicar la exención del cumplimiento de obligaciones fiscales de carácter municipal, que se deriven de las acciones legales para la liberación del derecho de vía para la construcción de las vías férreas, patios y terminales, para el tren de pasajeros lrapuato-Guadalajara, con motivo del cumplimiento de lo dispuesto en el convenio marco de coordinación de acciones en materia de liberación del derecho de vía dentro del Estado de Jalisco para el transporte ferroviario de pasajeros denominado lrapuato- Guadalajara.
 
 ANEXOS:
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-07-24'
 ---
 
 # Ley de Catastro del Estado de Quintana Roo
@@ -950,11 +951,11 @@ Diputado Presidente: Diputado Secretario:
 
 Lic. Francisco A. Flota Medrano Lic. Juan C. Pallares Bueno
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 187 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 20 DE JUNIO DE 2018.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 

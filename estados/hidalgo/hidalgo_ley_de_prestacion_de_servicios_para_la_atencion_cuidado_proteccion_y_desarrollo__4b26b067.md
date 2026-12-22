@@ -4,15 +4,13 @@ slug: hidalgo_ley_de_prestacion_de_servicios_para_la_atencion_cuidado_proteccion
 kind: ley
 jurisdiction: Hidalgo
 last_reform: '2026-08-28'
-articles: 73
+articles: 75
 source: https://www.congreso-hidalgo.gob.mx/biblioteca_legislativa/leyes_cintillo/Ley%20de%20Prest%20de%20Serv%20para%20la%20Aten,%20Cuidado,%20Protec%20y%20Des%20Int.%20Infantil%20del%20Edo.doc
 publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 2
-  duplicated: 0
+congress_last_reform: '2026-08-28'
 ---
 
 # Ley de Prestación de Servicios para la Atención, Cuidado, Protección y Desarrollo Integral Infantil del Estado de Hidalgo
@@ -409,7 +407,15 @@ XIII. Aprobar sus reglas internas de operación; y XIV. Otorgar las autorizacion
 
 ###### Artículo 30 Bis.
 
-El Consejo tendrá los siguientes objetivos específicos: I. Diseñar políticas públicas, estrategias y acciones coordinadas para asegurar la atención integral a niñas y niños; II. Coordinar esfuerzos de las dependencias y entidades que conforman el Consejo, para promover mecanismos que permitan mejorar la calidad de los servicios para la atención, cuidado y desarrollo integral infantil: e III. Impulsar acciones de gobierno para ofrecer un servicio de atención, cuidado y desarrollo integral infantil con criterios comunes de calidad, a través del fomento de actividades de capacitación, certificación, supervisión y seguimiento de los servicios. Artículo adicionado, P.O. Alcance cuatro del 4 de abril de 2024.
+El Consejo tendrá los siguientes objetivos específicos:
+
+I. Diseñar políticas públicas, estrategias y acciones coordinadas para asegurar la atención integral a niñas y niños;
+
+II. Coordinar esfuerzos de las dependencias y entidades que conforman el Consejo, para promover mecanismos que permitan mejorar la calidad de los servicios para la atención, cuidado y desarrollo integral infantil: e
+
+III. Impulsar acciones de gobierno para ofrecer un servicio de atención, cuidado y desarrollo integral infantil con criterios comunes de calidad, a través del fomento de actividades de capacitación, certificación, supervisión y seguimiento de los servicios.
+
+*Artículo adicionado, P.O. Alcance cuatro del 4 de abril de 2024.*
 
 ###### Artículo 31.
 
@@ -503,7 +509,9 @@ Los Centros de Atención deberán contar con un Programa Interno de Protección 
 
 ###### Artículo 40.
 
-Los Centros de Atención deberán contar con instalaciones hidráulicas, eléctricas, contra incendios, de gas, videovigilancia, intercomunicación y especiales, de acuerdo con los reglamentos establecidos por el Estado y los Municipios. Ningún establecimiento que por su naturaleza ponga en riesgo la integridad física y emocional de niñas y niños y demás personas que concurran a los Centros de Atención, podrá estar ubicado a una distancia menor a cincuenta metros. Artículo reformado, P.O. Alcance cuatro del 3 de mayo de 2024.
+Los Centros de Atención deberán contar con instalaciones hidráulicas, eléctricas, contra incendios, de gas, videovigilancia, intercomunicación y especiales, de acuerdo con los reglamentos establecidos por el Estado y los Municipios. Ningún establecimiento que por su naturaleza ponga en riesgo la integridad física y emocional de niñas y niños y demás personas que concurran a los Centros de Atención, podrá estar ubicado a una distancia menor a cincuenta metros.
+
+*Artículo reformado, P.O. Alcance cuatro del 3 de mayo de 2024.*
 
 ###### Artículo 41.
 
@@ -563,7 +571,13 @@ XIV. Las demás que ordene el Reglamento de la Ley que emita el Ejecutivo del Es
 
 ###### Artículo 47 Bis.
 
-Los Centros de Atención deberán instalar equipos o sistemas tecnológicos para la captación o grabación de imágenes o sonidos como una medida de seguridad adicional para prevenir cualquier riesgo o emergencia que se presente en las instalaciones, salvaguardando la integridad de los menores en términos de las disposiciones legales aplicables. Párrafo reformado, P.O. Alcance cuatro del 3 de mayo de 2024. Es obligación de los Centros de Atención resguardar las grabaciones a que se refiere este artículo por un periodo mínimo de tres años, mismas que, en caso de ser requeridas, se pondrán a disposición de las autoridades competentes, en términos de la legislación aplicable al efecto para el que se requieran. Párrafo adicionado, P.O. Alcance cuatro del 3 de mayo de 2024.
+Los Centros de Atención deberán instalar equipos o sistemas tecnológicos para la captación o grabación de imágenes o sonidos como una medida de seguridad adicional para prevenir cualquier riesgo o emergencia que se presente en las instalaciones, salvaguardando la integridad de los menores en términos de las disposiciones legales aplicables.
+
+*Párrafo reformado, P.O. Alcance cuatro del 3 de mayo de 2024.*
+
+Es obligación de los Centros de Atención resguardar las grabaciones a que se refiere este artículo por un periodo mínimo de tres años, mismas que, en caso de ser requeridas, se pondrán a disposición de las autoridades competentes, en términos de la legislación aplicable al efecto para el que se requieran.
+
+*Párrafo adicionado, P.O. Alcance cuatro del 3 de mayo de 2024.*
 
 #### CAPÍTULO IX · DE LAS AUTORIZACIONES
 
@@ -775,7 +789,23 @@ I. La pérdida de la vida o existencia de lesiones graves en una niña o niño, 
 
 II. La existencia de cualquier delito sexual del personal del Centro de Atención, acreditado mediante sentencia ejecutoria que haya causado estado; y
 
-III. La no regularización de la situación que dio origen a la imposición de una suspensión temporal, de tal forma que las causas que originaron a la misma sigan vigentes. Artículo 71. Para la imposición de las sanciones por infracciones a esta Ley, se tomarán en cuenta: I. La gravedad de la infracción, considerando el perjuicio que, en su caso, se ocasione a las niñas y niños; II. Las condiciones económicas del infractor; III. La reincidencia o habitualidad; y IV. Las demás establecidas en otras disposiciones legales y normativas aplicables. Artículo 72. Para la tramitación y resolución de los asuntos materia de la presente Ley ante las autoridades competentes, se estará a lo dispuesto en la Ley Estatal del Procedimiento Administrativo para el Estado de Hidalgo.
+III. La no regularización de la situación que dio origen a la imposición de una suspensión temporal, de tal forma que las causas que originaron a la misma sigan vigentes.
+
+###### Artículo 71.
+
+Para la imposición de las sanciones por infracciones a esta Ley, se tomarán en cuenta:
+
+I. La gravedad de la infracción, considerando el perjuicio que, en su caso, se ocasione a las niñas y niños;
+
+II. Las condiciones económicas del infractor;
+
+III. La reincidencia o habitualidad; y
+
+IV. Las demás establecidas en otras disposiciones legales y normativas aplicables.
+
+###### Artículo 72.
+
+Para la tramitación y resolución de los asuntos materia de la presente Ley ante las autoridades competentes, se estará a lo dispuesto en la Ley Estatal del Procedimiento Administrativo para el Estado de Hidalgo.
 
 ###### Artículo 73.
 

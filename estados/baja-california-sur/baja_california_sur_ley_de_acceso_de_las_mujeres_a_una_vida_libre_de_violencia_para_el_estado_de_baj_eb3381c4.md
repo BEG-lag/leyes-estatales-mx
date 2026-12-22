@@ -1354,7 +1354,7 @@ ARTÍCULO SEXTO.- El banco estatal de datos e información sobre casos de violen
 
 Dado en la Sala de Sesiones del Poder Legislativo. La Paz Baja California Sur, a los seis días del mes marzo del año dos mil ocho. Presidente.- Dip. José Carlos López Cisneros.- Rúbrica. Secretaria.- Dip. Ana Luisa Yuen Santa Ana.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 *FE DE ERRATAS AL DECRETO No. 1740*
 
@@ -1564,7 +1564,7 @@ ARTÍCULO ÚNICO: SE REFORMA LA FRACCIÓN VI DEL ARTÍCULO 3, SE ADICIONA UNA FR
 
 **TRANSITORIO**
 
-PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
 DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS TREINTA DÍAS DEL MES DE AGOSTO DE 2018. Presidente.- Dip. Alejandro Blanco Hernández.- Rúbrica. Secretaria.- Dip. Maritza Muñoz Vargas.- Rúbrica.
 

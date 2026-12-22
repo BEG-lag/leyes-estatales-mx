@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-11-04'
 ---
 
 # Ley para Prevenir y Eliminar la Discriminación del Estado Libre y Soberano de Puebla
@@ -490,7 +491,9 @@ Se entiende que existe reincidencia cuando la misma persona incurra en nueva vio
 
 En caso de reincidencia, los comités correspondientes darán vista al órgano de control respectivo, a fin de que establezcan medidas administrativas para sancionar a los servidores públicos que incurran en actos de discriminación.
 
-(Del Decreto del Honorable Congreso del Estado, que expide LEY PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN DEL ESTADO LIBRE Y SOBERANO DE PUEBLA; publicado en el Periódico Oficial del Estado, el miércoles 27 de noviembre de 2013, Número 10, Quinta Sección, Tomo CDLXIII).
+## TRANSITORIOS
+
+**(Del Decreto del Honorable Congreso del Estado, que expide LEY PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN DEL ESTADO LIBRE Y SOBERANO DE PUEBLA; publicado en el Periódico Oficial del Estado, el miércoles 27 de noviembre de 2013, Número 10, Quinta Sección, Tomo CDLXIII).**
 
 PRIMERO.- La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

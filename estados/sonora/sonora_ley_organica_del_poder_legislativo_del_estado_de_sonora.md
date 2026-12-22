@@ -6,10 +6,12 @@ jurisdiction: Sonora
 last_reform: '2026-05-18'
 articles: 240
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2026/07/_s81Iw6kR0gxBJHCbz5yd3VhXzNtiPsg.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-05-18'
 ---
 
 # Ley Orgánica del Poder Legislativo del Estado de Sonora
@@ -946,9 +948,9 @@ En caso de que dicha ponencia resulte de suma importancia para un proceso de dic
 
 Si alguno de los integrantes de la comisión dictaminadora considera pertinente incluir todo o parte de la propuesta ciudadana, podrá solicitar la votación de los integrantes y a solicitud de la mayoría puede ser incluida.
 
-###### ARTÍCULO 94 BIS.
+###### ARTÍCULO 94 BIS II.
 
-II.- Las corporaciones, organizaciones, asociaciones civiles, así como cualquier ciudadano que resida en el Estado de Sonora, podrán solicitar que se le notifique de forma electrónica, sobre los asuntos que son turnados a las comisiones de dictamen legislativo, debiendo para ello, registrarse adecuadamente y respetar los lineamientos que se expidan en la materia.
+Las corporaciones, organizaciones, asociaciones civiles, así como cualquier ciudadano que resida en el Estado de Sonora, podrán solicitar que se le notifique de forma electrónica, sobre los asuntos que son turnados a las comisiones de dictamen legislativo, debiendo para ello, registrarse adecuadamente y respetar los lineamientos que se expidan en la materia.
 
 En caso de que el presidente o presidenta de alguna comisión de dictamen legislativo, decida iniciar una discusión abierta en lo que respecta a un dictamen, podrá solicitar previo acuerdo de la comisión de régimen interno y concertación política, que se publique el dictamen a discutirse con al menos una semana de anticipación a la discusión del asunto.
 
@@ -2408,19 +2410,19 @@ ARTÍCULO OCTAVO.- La integración del comité ciudadano a que se refiere el art
 
 ARTÍCULO NOVENO.- Con fundamento en el artículo 64, fracción XXXI de la Constitución Política del Estado, se ordena expedir y publicar directamente la presente ley en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIOS DEL DECRETO 105
+**TRANSITORIOS DEL DECRETO 105**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
 ARTÍCULO SEGUNDO.- La Oficialía Mayor de este Poder Legislativo, a partir de que entre en vigor el presente Decreto, contará con un plazo de ciento veinte días naturales para implementar el sistema a que se refiere la fracción XXIII BIS del artículo 191 e instalar los equipos señalados en el artículo 156, último párrafo, de la Ley Orgánica del Poder Legislativo del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 150
+**TRANSITORIOS DEL DECRETO 150**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
 ARTÍCULO SEGUNDO.- La Comisión de Régimen Interno y Concertación Política dentro de un plazo de diez días hábiles, contado a partir de la entrada en vigor del presente Decreto, deberá presentar al Pleno del Congreso del Estado para su aprobación, la conformación de la Comisión de Ciencia y Tecnología.
 
-TRANSITORIOS DEL DECRETO 116
+**TRANSITORIOS DEL DECRETO 116**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -2476,59 +2478,59 @@ SUPLENTE: Diputado del Partido de la Revolución Democrática
 
 Para los efectos del presente artículo, los Coordinadores de los Grupos Parlamentarios y los diputados del Partido de la Revolución Democrática, informarán a la Comisión de Régimen Interno y Concertación Política, con la debida anticipación, los nombres de los diputados que integrarán cada una de las mesas directivas señaladas en este artículo.
 
-TRANSITORIOS DEL DECRETO 117
+**TRANSITORIOS DEL DECRETO 117**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIOS DEL DECRETO 118
+**TRANSITORIOS DEL DECRETO 118**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIOS DEL DECRETO 150
+**TRANSITORIOS DEL DECRETO 150**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIOS DEL DECRETO 157
+**TRANSITORIOS DEL DECRETO 157**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIO DEL DECRETO 185
+**TRANSITORIO DEL DECRETO 185**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 189
+**TRANSITORIO DEL DECRETO 189**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor el día 16 de septiembre de 2015, previa su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 2
+**TRANSITORIO DEL DECRETO 2**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 4
+**TRANSITORIO DEL DECRETO 4**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 7
+**TRANSITORIO DEL DECRETO 7**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 41
+**TRANSITORIO DEL DECRETO 41**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor el día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 50
+**TRANSITORIO DEL DECRETO 50**
 
 ARTÍCULO ÚNICO.- El presente Decreto, previa su publicación en el Boletín Oficial del Gobierno del Estado, entrará en vigor el mismo día que inicie la vigencia de la Ley que reforma diversas disposiciones de la Constitución Política del Estado de Sonora, aprobada por el Congreso del Estado de Sonora el día 17 de marzo de 2016.
 
-TRANSITORIO DEL DECRETO 51
+**TRANSITORIO DEL DECRETO 51**
 
 ARTÍCULO ÚNICO.- El presente Decreto, previa su publicación en el Boletín Oficial del Gobierno del Estado, entrará en vigor el mismo día que inicie la vigencia de la Ley que reforma el artículo 36 de la Constitución Política del Estado de Sonora, aprobada por el Congreso del Estado el día 17 de marzo de 2016.
 
-TRANSITORIO DEL DECRETO 66
+**TRANSITORIO DEL DECRETO 66**
 
 ARTÍCULO ÚNICO. - El presente decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 131
+**TRANSITORIOS DEL DECRETO 131**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -2542,41 +2544,41 @@ El Instituto Superior de Auditoría y Fiscalización transferirá al patrimonio 
 
 Asimismo, el Instituto Superior de Auditoría y Fiscalización transferirá al patrimonio del Congreso del Estado, lo que resta de los recursos económicos que tiene autorizado el Centro de Investigaciones Parlamentarias del Estado de Sonora para el presente ejercicio fiscal.
 
-TRANSITORIOS DEL DECRETO 179
+**TRANSITORIOS DEL DECRETO 179**
 
 ARTÍCULO PRIMERO.- El presente decreto entra en vigor al día siguiente de su publicación en el Boletín Oficial de Gobierno del Estado de Sonora.
 
 ARTÍCULO SEGUNDO.- El Congreso del Estado de Sonora contará con un plazo de 60 días para elaborar los lineamientos y demás disposiciones administrativas en el cumplimiento de este decreto.
 
-TRANSITORIO DEL DECRETO 215
+**TRANSITORIO DEL DECRETO 215**
 
 ARTÍCULO ÚNICO. - El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 230
+**TRANSITORIO DEL DECRETO 230**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIO DEL DECRETO 13
+**TRANSITORIO DEL DECRETO 13**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 14
+**TRANSITORIO DEL DECRETO 14**
 
 ARTÍCULO ÚNICO.- El presente decreto entrara en vigor el día 1º de enero de 2020, previa su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 22
+**TRANSITORIO DEL DECRETO 22**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIO DEL DECRETO 39
+**TRANSITORIO DEL DECRETO 39**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 66
+**TRANSITORIO DEL DECRETO 66**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 91
+**TRANSITORIOS DEL DECRETO 91**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor en todo el Estado de Sonora a partir del 01 de enero de 2020, previa su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -2584,21 +2586,21 @@ ARTÍCULO SEGUNDO.- Se derogan todas aquellas disposiciones que se opongan al pr
 
 ARTÍCULO TERCERO.- Para que la Secretaría de Hacienda del Estado de Sonora, esté en posibilidades de dar cabal cumplimiento a lo dispuesto en los artículos 17, párrafo segundo de la Ley de Tránsito del Estado de Sonora y 316, párrafos tercero, cuarto y quinto de la Ley de Hacienda del Estado, deberá realizar el proceso de contratación sujetándose a lo previsto en el artículo 25 de la Ley de Adquisiciones, Arrendamientos y Prestación de Servicios Relacionados con Bienes Muebles de la Administración Pública Estatal. Debiendo cubrir el pago de la póliza de seguro de responsabilidad civil en el mes de enero del 2020, para que los ciudadanos obtengan el beneficio planteado en los artículos señalados de las leyes de Tránsito del Estado de Sonora y de Hacienda del Estado, a partir del primer minuto del primer día de dicho año.
 
-TRANSITORIOS DEL DECRETO 75
+**TRANSITORIOS DEL DECRETO 75**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIOS DEL DECRETO 83
+**TRANSITORIOS DEL DECRETO 83**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigencia al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 112
+**TRANSITORIOS DEL DECRETO 112**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al siguiente día de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
 ARTÍCULO SEGUNDO.- La Comisión de Régimen Interno y Concertación Política, dentro del plazo de 20 días hábiles deberá emitir los lineamientos para el desarrollo de las sesiones del Pleno del Congreso del Estado no presenciales.
 
-TRANSITORIOS DEL DECRETO 120
+**TRANSITORIOS DEL DECRETO 120**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Sonora.
 
@@ -2608,21 +2610,21 @@ Por lo que hace a las autoridades que no se renuevan mediante procesos electoral
 
 ARTÍCULO TERCERO.- La observancia del principio de alternancia en la elección de diputados locales a que se refiere este Decreto, será aplicable a quienes sean electos en el proceso electoral inmediato porterior al proceso electoral 2020-2021.
 
-TRANSITORIOS DEL DECRETO 138
+**TRANSITORIOS DEL DECRETO 138**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día 01 de enero de 2021, previa su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
 ARTÍCULO SEGUNDO.- El Congreso del Estado, a través de las instancias correspondientes deberá de expedir el Reglamento de la Unidad Técnica para la Igualdad de Género, dentro de los sesenta días naturales siguientes a la entrada en vigor del presente Decreto.
 
-TRANSITORIOS DEL DECRETO 05
+**TRANSITORIOS DEL DECRETO 05**
 
-ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
+ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-ARTÍCULO SEGUNDO.- El Congreso del Estado, dentro de los 60 días siguientes a la entrada en vigor del presente Decreto, deberá de emitir la convocatoria pública para conformar el Comité Técnico Asesor del Parlamento Abierto.
+ARTÍCULO SEGUNDO.- El Congreso del Estado, dentro de los 60 días siguientes a la entrada en vigor del presente Decreto, deberá de emitir la convocatoria pública para conformar el Comité Técnico Asesor del Parlamento Abierto.
 
-ARTÍCULO TERCERO.- Una vez integrado el Comité Técnico Asesor, este contará con un plazo no mayor a 60 días para analizar o, en su caso, elaborar el Plan de Acciones de Parlamento Abierto.
+ARTÍCULO TERCERO.- Una vez integrado el Comité Técnico Asesor, este contará con un plazo no mayor a 60 días para analizar o, en su caso, elaborar el Plan de Acciones de Parlamento Abierto.
 
-TRANSITORIOS DEL DECRETO 11
+**TRANSITORIOS DEL DECRETO 11**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -2630,15 +2632,15 @@ SEGUNDO.- El Congreso del estado por conducto de la Comisión de Régimen Intern
 
 TERCERO.- Se ratifica la integración de la Mesa Directiva que se encuentre en funciones a la fecha de entrada en vigor del presente Decreto.
 
-TRANSITORIO DEL DECRETO 41
+**TRANSITORIO DEL DECRETO 41**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 44
+**TRANSITORIO DEL DECRETO 44**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 58
+**TRANSITORIOS DEL DECRETO 58**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -2650,11 +2652,11 @@ ARTÍCULO CUARTO.- En un plazo no mayor a diez días hábiles contados a partir 
 
 ARTÍCULO QUINTO.- El convenio de colaboración del l evento DIPUTADO INFANTIL POR UN DÍA, vigente al momento de la entrada en vigor del presente Decreto, continuará su vigencia hasta que la Comisión de Educación y Cultura considere que existen razones suficientes para renovarlo, para lo cual deberá convocar al resto de las instituciones participantes para suscribir un nuevo convenio. En caso de que se considere que no es necesario renovar dicho convenio todas las referencias al evento DIPUTADO INFANTIL POR UN DÍA, se entenderán hechas al evento DIPUTADA Y DIPUTADO INFANTIL, y en lo sucesivo las instituciones participantes deberán referirse a dicho evento con la nueva denominación que establece el presente Decreto.
 
-TRANSITORIO DEL DECRETO 66
+**TRANSITORIO DEL DECRETO 66**
 
 ARTÍCULO ÚNICO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 87
+**TRANSITORIOS DEL DECRETO 87**
 
 ARTÍCULO PRIMERO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -2668,37 +2670,37 @@ ARTÍCULO QUINTO. - El Comité Técnico Electoral se deberá conformar dentro de
 
 ARTÍCULO SEXTO. - El Comité Técnico Electoral deberá elaborar el manual de procedimientos correspondientes dentro de los 15 días hábiles después de conformado dicho Comité.
 
-TRANSITORIO DEL DECRETO 05
+**TRANSITORIO DEL DECRETO 05**
 
 ARTÍCULO ÚNICO. - El presente Decreto entrará en vigor el mismo día de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIO DEL DECRETO 12
+**TRANSITORIO DEL DECRETO 12**
 
 ARTÍCULO ÚNICO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 30
+**TRANSITORIOS DEL DECRETO 30**
 
 ARTÍCULO PRIMERO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
 ARTÍCULO SEGUNDO. - Se derogan todas aquellas disposiciones que opongan a lo previsto en el presente Decreto.
 
-TRANSITORIO DEL DECRETO 41
+**TRANSITORIO DEL DECRETO 41**
 
-ARTÍCULO ÚNICO. - El presente Decreto entrará en vigencia al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
+ARTÍCULO ÚNICO. - El presente Decreto entrará en vigencia al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 59
+**TRANSITORIO DEL DECRETO 59**
 
 ARTÍCULO ÚNICO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 83
+**TRANSITORIO DEL DECRETO 83**
 
 ARTÍCULO ÚNICO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIO DEL DECRETO 104
+**TRANSITORIO DEL DECRETO 104**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 114
+**TRANSITORIO DEL DECRETO 114**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el mismo día de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -2818,7 +2820,7 @@ Decreto No. 104; B.O. 35, sección II, de fecha 30 de abril de 2026, que se adic
 
 Decreto No. 114; B.O. 40, sección III, de fecha 18 de mayo de 2026, que se reforma el primer párrafo del artículo 123.
 
-I N D I C E
+INDICE
 
 LEY ORGÁNICA DEL PODER LEGISLATIVO DEL ESTADO DE SONORA 8
 

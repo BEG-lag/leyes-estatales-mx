@@ -8,8 +8,24 @@ articles: 155
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20de%20Educacion%2004-12-2026.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2026-12-04'
+pending_reforms:
+- published: '2026-12-07'
+  gazette: Periódico Oficial del Estado de Tamaulipas
+  decree: 66-1563
+  in_force: '2026-12-08'
+  articles:
+  - 68 Bis
+  - 68 Ter
+  - 68 Quater
+  - 68 Quinquies
+  - 68 Sexies
+  - 68 Septies
+  - 68 Octies
+  - 68 Nonies
+  - 68 Decies
 ---
 
 # Ley de Educación para el Estado de Tamaulipas
@@ -2156,7 +2172,7 @@ Dado en la residencia del Poder Ejecutivo, en Victoria, Capital del Estado de Ta
 
 ATENTAMENTE.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE TAMAULIPAS.- AMÉRICO VILLARREAL ANAYA.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.- HÉCTOR JOEL VILLEGAS GONZÁLEZ.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1.- ARTÍCULOS TRANSITORIOS DEL DECRETO No. 66-8, DEL 15 DE OCTUBRE DE 2024 Y PUBLICADO EN EL PERIÓDICO OFICIAL EDICIÓN VESPERTINA No. 124, DEL 15 DE OCTUBRE DE 2024.
 

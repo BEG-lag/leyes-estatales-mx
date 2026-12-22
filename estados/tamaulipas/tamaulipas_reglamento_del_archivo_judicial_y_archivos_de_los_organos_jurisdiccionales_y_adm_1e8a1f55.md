@@ -8,8 +8,14 @@ articles: 37
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Reglamentos/Reglamento%20del%20Archivo%20Judicial%20y%20Archivos%20Jurisdiccionales%20y%20administrativos%20del%20PJE.doc
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2018-06-13'
+pending_reforms:
+- published: '2025-12-04'
+  gazette: Periódico Oficial del Estado de Tamaulipas
+  articles:
+  - '32'
 ---
 
 # Reglamento del Archivo Judicial y Archivos de los Órganos Jurisdiccionales y Administrativos del Poder Judicial del Estado de Tamaulipas

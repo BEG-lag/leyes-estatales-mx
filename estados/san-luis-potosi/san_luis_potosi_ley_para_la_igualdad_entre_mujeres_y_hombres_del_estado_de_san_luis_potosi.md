@@ -8,8 +8,9 @@ articles: 49
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/11/Ley%20para%20la%20%20Igualdad%20entre%20%20Mujeres%20y%20Hombres%20%28al%2019%20de%20noviembre%20%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-11-19'
 ---
 
 # Ley para la Igualdad entre Mujeres y Hombres del Estado de San Luis Potosi
@@ -68,7 +69,7 @@ Son sujetos de los derechos que establece esta Ley, las personas que se encuentr
 
 ###### ARTÍCULO 4º.
 
-En lo no previsto en esta Ley, se aplicarán en forma supletoria y en lo conducente, las disposiciones de la Ley General para la Igualdad entre Mujeres y Hombres; Ley Federal para Prevenir y Eliminar la Discriminación; la Ley para Prevenir y Erradicar la Discriminación para el Estado de san Luis Potosí; la Ley de la Comisión Estatal de los Derechos Humanos, la Ley del Centro de Justicia para Mujeres del Estado de San Luis Potosí, el Reglamento Interior de la Secretaría de las Mujeres e Igualdad Sustantiva; los instrumentos internacionales ratificados por el Estado mexicano, y los demás ordenamientos aplicables en la materia.
+En lo no previsto en esta Ley, se aplicarán en forma supletoria y en lo conducente, las disposiciones de la Ley General para la Igualdad entre Mujeres y Hombres; Ley Federal para Prevenir y Eliminar la Discriminación; la Ley para Prevenir y Erradicar la Discriminación para el Estado de san Luis Potosí; la Ley de la Comisión Estatal de los Derechos Humanos, la Ley del Centro de Justicia para Mujeres del Estado de San Luis Potosí, el Reglamento Interior de la Secretaría de las Mujeres e Igualdad Sustantiva; los instrumentos internacionales ratificados por el Estado mexicano, y los demás ordenamientos aplicables en la materia.
 
 En la interpretación para la aplicación de las disposiciones de esta Ley, las autoridades, deberán utilizar con prelación de importancia, los criterios y derechos que beneficien en mayor medida a las personas en situación o frente a algún tipo de desigualdad.
 
@@ -122,7 +123,7 @@ VIII. Igualdad: situación social, política, cultural y económica que implica 
 
 *REFORMADA EN EL P.O. DEL 23 DE JUNIO DE 2025*
 
-IX. Secretaría: Secretaría de las Mujeres e Igualdad Sustantiva
+IX. Secretaría: Secretaría de las Mujeres e Igualdad Sustantiva
 
 X. Perspectiva de género: la visión científica, analítica y política sobre las mujeres y los hombres, que propone identificar, cuestionar y eliminar la discriminación, la desigualdad y la exclusión de las mujeres, que se pretende justificar con base en las diferencias biológicas entre mujeres y hombres y promueve la igualdad entre la diversidad de los géneros, a través de la equidad, la progresividad y el bienestar de las personas; contribuye a construir una sociedad en donde las mujeres y los hombres tengan el mismo valor, la igualdad de derechos y oportunidades para acceder a los recursos económicos, y a la representación política y social en los ámbitos de toma de decisiones;
 
@@ -1036,7 +1037,7 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 P.O. DEL EDO DEL 23 DE JUNIO DE 2025
 
-PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 

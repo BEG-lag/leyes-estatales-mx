@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-25'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Degollado, Jalisco para el ejercicio fiscal 2026
@@ -3017,8 +3019,6 @@ m) Por establecer sitios de disposición final de residuos sólidos urbanos o de
 n) Por el confinamiento o depósito final de residuos en estado líquido o con contenidos líquidos o de materia orgánica que excedan los máximos permitidos por las normas oficiales mexicanas; 10,001 a 15,000 veces el valor diario de la Unidad de Medida y Actualización.
 
 o) Realizar procesos de tratamiento de residuos sólidos urbanos sin cumplir con las disposiciones que establecen las normas oficiales mexicanas y las normas ambientales estatales en esta materia; 10,001 a 15,000 veces el valor diario de la Unidad de Medida y Actualización.
-
-,
 
 p) Por la incineración de residuos en condiciones contrarias a las establecidas en las disposiciones legales correspondientes, y sin el permiso de las autoridades competentes 15,001 a 20,000 veces el valor diario de la Unidad de Medida y Actualización .
 

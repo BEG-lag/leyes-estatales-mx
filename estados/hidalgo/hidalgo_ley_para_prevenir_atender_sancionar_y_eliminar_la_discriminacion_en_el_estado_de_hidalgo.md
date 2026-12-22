@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-11-26'
 ---
 
 # Ley para Prevenir, Atender, Sancionar y Eliminar la Discriminación en el Estado de Hidalgo
@@ -639,8 +640,6 @@ III. Ofrecer y hacer accesible información completa y actualizada sobre salud y
 *Fracción reformada P.O. Alcance dos del 6 de agosto de 2026.*
 
 IV.- Dar atención prioritaria a jóvenes embarazadas en todo lo relacionado con salud sexual, reproductiva, materna y perinatal
-
-;
 
 V.- Promover y difundir su participación informada en los asuntos públicos así como mejorar los mecanismos de participación, acceso a la información y la libertad de expresión de las personas jóvenes;
 

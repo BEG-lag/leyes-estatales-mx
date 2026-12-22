@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-08-19'
 ---
 
 # Ley de Desarrollo Forestal Sustentable del Estado de Puebla
@@ -89,6 +90,8 @@ Se considera de orden público e interés social:
 I. El ordenamiento forestal del territorio del Estado, en los casos previstos por ésta y las demás leyes aplicables;
 
 II. El establecimiento de parques estatales, parques urbanos, zonas sujetas a conservación ecológica y otras zonas prioritarias o
+
+*Fracción reformada el 10/mar/2021.*
 
 *Fracción reformada el 10/mar/2021.*
 
@@ -1840,7 +1843,7 @@ No se tomaran en cuenta en la resolución del recurso, hechos, documentos o aleg
 
 ## TRANSITORIOS
 
-(Del Decreto del Honorable Congreso del Estado, que expide la Ley de Desarrollo Forestal Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 26 de junio de 2006, Número 11, Quinta Sección, Tomo CCCLXXIV).
+**(Del Decreto del Honorable Congreso del Estado, que expide la Ley de Desarrollo Forestal Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 26 de junio de 2006, Número 11, Quinta Sección, Tomo CCCLXXIV).**
 
 Artículo primero. La presente Ley, entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1858,7 +1861,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1890,7 +1893,7 @@ Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III 
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones V, VI, IX, X, XI, XII, XIII y XIV del artículo 7; la denominación de la Sección 3 del Capítulo III del Título Segundo denominado “DE LA ORGANIZACIÓN Y ADMINISTRACIÓN DEL SECTOR PÚBLICO ESTATAL FORESTAL”, las fracciones X, XIII, XV y XXIX del artículo16, la fracción IV del artículo 41 y las fracciones V y VI del artículo 88; y se adicionan las fracciones XV, XVI, XVII, XVIII, XIX, XX y XXI al artículo 7, la Sección 1 BIS al Capítulo II del Título Quinto denominado “DE LA PREVENCIÓN, PROTECCIÓN Y CONSERVACIÓN FORESTAL” y los artículos 88 BIS, 88 TER y 88 QUATER; todos de la Ley de Desarrollo Forestal Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 19 de agosto de 2025, Número 13, Tercera Edición Vespertina, Tomo DCIV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones V, VI, IX, X, XI, XII, XIII y XIV del artículo 7; la denominación de la Sección 3 del Capítulo III del Título Segundo denominado “DE LA ORGANIZACIÓN Y ADMINISTRACIÓN DEL SECTOR PÚBLICO ESTATAL FORESTAL”, las fracciones X, XIII, XV y XXIX del artículo16, la fracción IV del artículo 41 y las fracciones V y VI del artículo 88; y se adicionan las fracciones XV, XVI, XVII, XVIII, XIX, XX y XXI al artículo 7, la Sección 1 BIS al Capítulo II del Título Quinto denominado “DE LA PREVENCIÓN, PROTECCIÓN Y CONSERVACIÓN FORESTAL” y los artículos 88 BIS, 88 TER y 88 QUATER; todos de la Ley de Desarrollo Forestal Sustentable del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 19 de agosto de 2025, Número 13, Tercera Edición Vespertina, Tomo DCIV).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

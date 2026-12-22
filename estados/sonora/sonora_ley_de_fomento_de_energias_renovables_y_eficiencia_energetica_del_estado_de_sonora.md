@@ -3,13 +3,15 @@ title: Ley de fomento de Energías Renovables y Eficiencia Energética del Estad
 slug: sonora_ley_de_fomento_de_energias_renovables_y_eficiencia_energetica_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2018-02-18'
+last_reform: '2018-01-25'
 articles: 26
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/jCQhmS3bSzd3mwYLl3rS6rL38lv_27c.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2018-02-18'
 ---
 
 # Ley de fomento de Energías Renovables y Eficiencia Energética del Estado de Sonora
@@ -348,7 +350,7 @@ De igual forma, los recursos materiales, financieros y humanos asignados a la Co
 
 ARTÍCULO SÉPTIMO.- Se derogan todas aquellas disposiciones que se opongan a la presente ley.
 
-TRANSITORIOS DEL DECRETO 193
+**TRANSITORIOS DEL DECRETO 193**
 
 ARTÍCULO PRIMERO.- La presente ley entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -370,7 +372,7 @@ Decreto 193; B.O No. 8 sección VI, de fecha 25 de enero de 2018, que reforman l
 
 10, 11, 12, 13, 17, 18 y 19.
 
-I N D I C E
+INDICE
 
 LEY DE FOMENTO DE ENERGÍAS RENOVABLES Y EFICIENCIA ENERGÉTICA DEL ESTADO
 

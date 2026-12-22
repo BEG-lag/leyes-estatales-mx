@@ -4,7 +4,7 @@ slug: zacatecas_ley_del_ejercicio_profesional_en_el_estado_de_zacatecas
 kind: ley
 jurisdiction: Zacatecas
 last_reform: '2018-08-18'
-articles: 80
+articles: 85
 source: https://www.congresozac.gob.mx/65/ley&cual=154&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas
 captured: '2026-12-19'
@@ -542,17 +542,23 @@ En el mes de noviembre de cada año los colegios de profesionistas entregarán a
 
 La Secretaría extenderá la constancia a los profesionistas que hayan prestado el servicio social. También podrá otorgar reconocimiento honorífico a los colegios de profesionistas con motivo de la realización de programas de servicio social destacados. Dichas constancias podrán ser entregadas en un evento anual.
 
-Artìcuo 66 Bis..- El cumplimiento del servicio social estudiantil es obligatorio y constituye un requisito para obtener el titutlo profesional, conforme a ello, las actividades que el educando desempeñe deberàn preferentemente estar relacionadas con su perfil acadèmico.
+###### Artículo 66 Bis.
+
+.- El cumplimiento del servicio social estudiantil es obligatorio y constituye un requisito para obtener el titutlo profesional, conforme a ello, las actividades que el educando desempeñe deberàn preferentemente estar relacionadas con su perfil acadèmico.
 
 Las personas mayores de 60 años quedan exceptuadas del cumplimiento de lo ordenado en el presente Capìtulo, conforme a lo dispuesto en el reglamento respectivo.
 
 *Adicionado 18-08-2018*
 
-Artìculo 66 Ter.- Para los efectos de esta Ley, se entiende por servicio social estudiantil el conjunto de actividades realizadas por estudiantes en beneficio de la sociedad y el Estado.
+###### Artículo 66 Ter.
+
+Para los efectos de esta Ley, se entiende por servicio social estudiantil el conjunto de actividades realizadas por estudiantes en beneficio de la sociedad y el Estado.
 
 *Adicionado 18-08-2018*
 
-Artìculo 66 Quater.- El servicio social estudiantil tendrà como objetivos fundamentales, los siguientes:
+###### Artículo 66 Quater.
+
+El servicio social estudiantil tendrà como objetivos fundamentales, los siguientes:
 
 I.- Contribuir a la soluciòn de necesidades de la sociedad y del Estado;
 
@@ -564,11 +570,15 @@ IV.- Propiciar el ingreso del estudiante al mercado laboral.
 
 *Adicionado POG 18-08-2018*
 
-Artìculo 66 Quinquies.- El cumplimiento del servicio social de los estudiantes de las instituciones de educaciòn superior se sujetarà a sus planes y programas de estudio, normatividad institucional, objetivos señalados en esta Ley y otras disposiciones aplicables. Dichas instituciones diseñaran programas y modalidades del servicio social los cuales se registraràn en la Secretaria.
+###### Artículo 66 Quinquies.
+
+El cumplimiento del servicio social de los estudiantes de las instituciones de educaciòn superior se sujetarà a sus planes y programas de estudio, normatividad institucional, objetivos señalados en esta Ley y otras disposiciones aplicables. Dichas instituciones diseñaran programas y modalidades del servicio social los cuales se registraràn en la Secretaria.
 
 *Adicionado POG 18-08-2018*
 
-Artìculo 66 Sexies.- El servicio social de estudiantes de las instituciones de educaciòn superior no podrà ser menor de cuatrocientas ochenta horas efectivas y no se computarà el tiempo que, por enfermedad u otra cuasa grave, deba permanecer fuera del lugar en donde lo presta.
+###### Artículo 66 Sexies.
+
+El servicio social de estudiantes de las instituciones de educaciòn superior no podrà ser menor de cuatrocientas ochenta horas efectivas y no se computarà el tiempo que, por enfermedad u otra cuasa grave, deba permanecer fuera del lugar en donde lo presta.
 
 Adcionado POG 18-08-2018
 
@@ -738,7 +748,7 @@ EL SECRETARIO GENERAL DE GOBIERNO
 
 LIC. TOMÁS TORRES MERCADO
 
-ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.
+**ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.**
 
 PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (07 DE JUNIO DE 2003). PUBLICACIÓN ORIGINAL.
 

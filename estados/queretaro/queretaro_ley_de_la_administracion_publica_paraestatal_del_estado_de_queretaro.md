@@ -3,7 +3,7 @@ title: Ley de la Administración Pública Paraestatal del Estado de Querétaro
 slug: queretaro_ley_de_la_administracion_publica_paraestatal_del_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2024-01-01'
+last_reform: '2023-12-27'
 articles: 65
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-034.pdf
 publisher: Legislatura del Estado de Querétaro
@@ -612,7 +612,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR DEL ESTADO DE QUERÉTARO Y MANDARÁ
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES DE 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO, A LOS TRECE DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL OCHO.
 
-A T E N T A M E N T E LV LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
+ATENTAMENTE LV LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
 DIP. MIGUEL MARTÍNEZ PEÑALOZA PRESIDENTE Rúbrica
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1947-01-14'
 ---
 
 # Ley que Declara de Utilidad Pública el Combate y Extinción de la Epizootia de Fiebre Aftosa existente en el Estado

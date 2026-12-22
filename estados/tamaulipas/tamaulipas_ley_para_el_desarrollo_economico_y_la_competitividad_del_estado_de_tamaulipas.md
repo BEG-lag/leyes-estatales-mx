@@ -8,8 +8,16 @@ articles: 54
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20para%20el%20Desarrollo%20Economico%20y%20la%20Competitividad%2029-09-2026.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2026-09-29'
+pending_reforms:
+- published: '2026-12-18'
+  gazette: Periódico Oficial del Estado de Tamaulipas
+  decree: 66-1572
+  in_force: '2026-12-19'
+  articles:
+  - '32'
 ---
 
 # Ley para el Desarrollo Económico y la Competitividad del Estado de Tamaulipas
@@ -1016,7 +1024,7 @@ Dado en la residencia del Poder Ejecutivo, en Ciudad Victoria, Capital del Estad
 
 ATENTAMENTE. SUFRAGIO EFECTIVO. NO REELECCIÓN. EL GOBERNADOR CONSTITUCIONAL DEL ESTADO. EUGENIO HERNÁNDEZ FLORES. Rúbrica. EL SECRETARIO GENERAL DE GOBIERNO. ANTONIO MARTÍNEZ TORRES. Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. LX-21, DEL 2 DE JUNIO DE 2008 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 69, DEL 5 DE JUNIO DE 2008.
 
@@ -1094,7 +1102,7 @@ inmediatamente en el Periódico Oficial del Estado.
 
 17\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. 66-271, DEL 25 DE MARZO DE 2025 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 42, DEL 08 DE ABRIL DE 2025.
 
-ARTÍCULO ÚNICO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
 18\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. 66-1398, DEL 10 DE SEPTIEMBRE DEL 2026 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 116, DEL 29 DE SEPTIEMBRE DE 2026.
 

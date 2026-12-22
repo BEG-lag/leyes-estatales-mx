@@ -6,10 +6,17 @@ jurisdiction: Nayarit
 last_reform: '2026-07-20'
 articles: 231
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/marco_juridico_congreso/gobierno_interior_del_congreso_reglamento_para_el-1.doc
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2026-11-27'
+  gazette: Periódico Oficial del Estado de Nayarit
+  in_force: '2026-11-28'
+  articles:
+  - '56'
 ---
 
 # Reglamento para el Gobierno Interior del Congreso
@@ -2016,7 +2023,7 @@ Tratándose del trámite de las observaciones del Gobernador o Gobernadora, a la
 
 ###### Artículo 92.
 
-Las iniciativas presentadas se darán a conocer ante la Asamblea por conducto de la Secretaría de la Mesa Directiva y, de considerarlo pertinente por su importancia, el Presidente o Presidenta del Congreso dispondrá́ su lectura. Enseguida ordenará su turno a la o las comisiones legislativas competentes, para su estudio y dictamen, con excepción de las iniciativas presentadas por las comisiones legislativas en asuntos de su competencia, mismas que tendrán el carácter de dictámenes y pasarán a discusión del Pleno o de la Diputación Permanente, habiéndose desahogado previamente el procedimiento previsto en el artículo 94 bis del presente reglamento y las lecturas correspondientes.
+Las iniciativas presentadas se darán a conocer ante la Asamblea por conducto de la Secretaría de la Mesa Directiva y, de considerarlo pertinente por su importancia, el Presidente o Presidenta del Congreso dispondrá su lectura. Enseguida ordenará su turno a la o las comisiones legislativas competentes, para su estudio y dictamen, con excepción de las iniciativas presentadas por las comisiones legislativas en asuntos de su competencia, mismas que tendrán el carácter de dictámenes y pasarán a discusión del Pleno o de la Diputación Permanente, habiéndose desahogado previamente el procedimiento previsto en el artículo 94 bis del presente reglamento y las lecturas correspondientes.
 
 *ADICIONADO, P.O. 05 DE SEPTIEMBRE DE 2009*
 

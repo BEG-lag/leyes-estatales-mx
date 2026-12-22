@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chihuahua
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Coordinación Fiscal del Estado de Chihuahua y sus Municipios
@@ -734,7 +735,7 @@ Publicado en Periódico Oficial del Estado No. 01 del 01 de enero de 2020
 
 ARTÍCULO QUINTO.- Se REFORMAN los artículos 38-1, párrafo primero; 38-3, tercer párrafo; 38-4, segundo párrafo; y 38-5; todos de la Ley de Coordinación Fiscal del Estado de Chihuahua y sus Municipios.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -782,7 +783,7 @@ ARTÍCULO SEGUNDO.- Se REFORMA el artículo 20, segundo párrafo; y se DEROGA de
 
 ARTÍCULO TERCERO.- Se REFORMAN los artículos 32, primer párrafo en su fórmula referida; y 34, primer párrafo; se ADICIONA a los artículos 28, una fracción VII; y 34, un segundo y tercer párrafos; y se DEROGA del artículo 32, el último párrafo; todos de la Ley de Coordinación Fiscal del Estado de Chihuahua y sus Municipios.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día primero de enero del año dos mil veintiuno, con excepción de lo previsto en su Artículo Segundo Transitorio, que entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -890,7 +891,7 @@ ARTÍCULO PRIMERO.- Se REFORMAN los artículos 79, y 82, primer párrafo; se ADI
 
 ARTÍCULO SEGUNDO.- Se REFORMA el artículo 38, párrafo tercero; y se ADICIONAN al artículo 34, los párrafos cuarto y quinto, y el artículo 34-1, de la Ley de Coordinación Fiscal del Estado de Chihuahua y sus Municipios.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- Las reformas y adiciones a la Ley de Coordinación Fiscal del Estado de Chihuahua y sus Municipios, entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -938,7 +939,7 @@ ARTÍCULO TERCERO.- Se REFORMA el artículo 38, en sus párrafos tercero y cuart
 
 ARTÍCULO CUARTO.- Se ADICIONA un Artículo Cuarto Transitorio al Decreto No. LXVII/RFLEY/0108/2021 I P.O., publicado en el Periódico Oficial del Estado No. 102, del 22 de diciembre de 2021, por el que se reformó la Ley de Coordinación Fiscal del Estado de Chihuahua y sus Municipios.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día primero de enero del año dos mil veintitrés, sin perjuicio de su publicación en el Periódico Oficial del Estado.
 
@@ -966,7 +967,7 @@ ARTÍCULO TERCERO.- Se REFORMAN los artículos 82 párrafos primero y segundo y 
 
 ARTÍCULO CUARTO.- Se REFORMAN los artículos 13 y 20, párrafo primero, de la Ley de Coordinación Fiscal del Estado de Chihuahua y sus Municipios.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día primero del mes de enero del año dos mil veintiséis, sin perjuicio de su publicación en el Periódico Oficial del Estado.
 
@@ -1014,18 +1015,18 @@ TÍTULO SÉPTIMO DE LAS INCONFORMIDADES CAPÍTULO ÚNICO | DEL 49 AL 51
 
 TRANSITORIOS | DEL PRIMERO AL DÉCIMO
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0044/2018 I P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0044/2018 I P.O. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0641/2019 I P.O. | DEL PRIMERO AL UNDÉCIMO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0641/2019 I P.O. | DEL PRIMERO AL UNDÉCIMO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLYC/0951/2020 I P.O. | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLYC/0951/2020 I P.O. | DEL PRIMERO AL CUARTO**
 
-TRANSITORIOS DEL DECRETO LXVI/RFLEY/1057/2021 XIV P.E. | DEL PRIMERO AL DÉCIMO
+**TRANSITORIOS DEL DECRETO LXVI/RFLEY/1057/2021 XIV P.E. | DEL PRIMERO AL DÉCIMO**
 
-TRANSITORIO DEL DECRETO LXVI/RFLEY/0108/2021 I P.O. | DEL PRIMERO AQL TERCERO
+**TRANSITORIO DEL DECRETO LXVI/RFLEY/0108/2021 I P.O. | DEL PRIMERO AQL TERCERO**
 
-TRANSITORIOS DEL DECRETO LXVII/RFLYC/0475/2022 I P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO LXVII/RFLYC/0475/2022 I P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO LXVII/RFLYC/0800/2023 I P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO LXVII/RFLYC/0800/2023 I P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO LXVIII/RFLYC/0462/2025 I P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO LXVIII/RFLYC/0462/2025 I P.O. | PRIMERO Y SEGUNDO**

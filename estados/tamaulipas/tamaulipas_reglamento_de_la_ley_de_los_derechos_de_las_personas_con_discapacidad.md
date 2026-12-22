@@ -4,12 +4,13 @@ slug: tamaulipas_reglamento_de_la_ley_de_los_derechos_de_las_personas_con_discap
 kind: reglamento
 jurisdiction: Tamaulipas
 last_reform: '2019-10-25'
-articles: 81
+articles: 86
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Reglamentos/Reglamento%20de%20la%20Ley%20de%20los%20Derechos%20de%20las%20Personas%20con%20Discapacidad%20del%20Estado%20de%20Tam%202019%20.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2019-10-25'
 ---
 
 # Reglamento de la Ley de los Derechos de las Personas con Discapacidad
@@ -420,7 +421,9 @@ Las sesiones del Consejo Consultivo Ciudadano serán ordinarias y extraordinaria
 
 Para llevar a cabo válidamente las sesiones del Consejo Consultivo Ciudadano, se requerirá un quórum de la mayoría de sus miembros y la asistencia de la o el Presidente.
 
-ARTÍCULO 32 Sexdecies.- Para la celebración de las sesiones, la o el Presidente por conducto de la Secretaría Ejecutiva, con una antelación mínima de cinco días hábiles a la fecha de la sesión ordinaria que corresponda y dos días hábiles a la fecha de la sesión extraordinaria, deberá enviar a los miembros del Consejo Consultivo Ciudadano, la convocatoria respectiva, misma que deberá ir acompañada del orden del día y la documentación relacionada con cada uno de los puntos que se tratarán en la sesión.
+###### ARTÍCULO 32 Sexdecies.
+
+Para la celebración de las sesiones, la o el Presidente por conducto de la Secretaría Ejecutiva, con una antelación mínima de cinco días hábiles a la fecha de la sesión ordinaria que corresponda y dos días hábiles a la fecha de la sesión extraordinaria, deberá enviar a los miembros del Consejo Consultivo Ciudadano, la convocatoria respectiva, misma que deberá ir acompañada del orden del día y la documentación relacionada con cada uno de los puntos que se tratarán en la sesión.
 
 En la convocatoria se hará constar el lugar, fecha, hora de la reunión y el orden del día de las sesiones ordinarias, que incluirá lo siguiente:
 
@@ -438,9 +441,13 @@ El orden del día de las sesiones extraordinarias comprenderá asuntos específi
 
 El envío de las convocatorias y la documentación relacionada con los puntos del orden del día, se podrá hacer a través de medios electrónicos.
 
-ARTÍCULO 32 Septendecies.- Los acuerdos del Consejo Consultivo Ciudadano se adoptarán por mayoría simple de votos de las y los Consejeros presentes. En caso de empate, la persona titular de la Presidencia del Consejo Consultivo Ciudadano tendrá voto de calidad.
+###### ARTÍCULO 32 Septendecies.
 
-ARTÍCULO 32 Octodecies.- Por cada sesión del Consejo Consultivo Ciudadano se levantará un acta que será foliada y contendrá al menos lo siguiente:
+Los acuerdos del Consejo Consultivo Ciudadano se adoptarán por mayoría simple de votos de las y los Consejeros presentes. En caso de empate, la persona titular de la Presidencia del Consejo Consultivo Ciudadano tendrá voto de calidad.
+
+###### ARTÍCULO 32 Octodecies.
+
+Por cada sesión del Consejo Consultivo Ciudadano se levantará un acta que será foliada y contendrá al menos lo siguiente:
 
 I.- Nombres y cargos de las y los asistentes;
 
@@ -452,9 +459,13 @@ IV.- Lista de Asistencia con firma autógrafa de las y los asistentes a la sesi�
 
 V.- Firma autógrafa de la o el Presidente.
 
-ARTÍCULO 32 Novodecies.- La Secretaría Ejecutiva elaborará y remitirá a las y los miembros del Consejo Consultivo Ciudadano, el proyecto de acta a más tardar cinco días hábiles posteriores a la fecha de la celebración de la sesión, quienes lo revisarán y enviarán sus comentarios a la Secretaría Ejecutiva dentro de los cinco días hábiles siguientes al de su recepción; de no recibirlos se tendrá por aceptado el proyecto. Posterior a esta fecha, deberá recabar las firmas de la o el Presidente o, de ser el caso, dentro de cinco días hábiles.
+###### ARTÍCULO 32 Novodecies.
 
-ARTÍCULO 32 Vicies.- Por cada sesión se levantará un acta que contendrá los datos de la sesión, la lista de asistencia, los puntos del orden del día, el sentido de las intervenciones, así como el resultado de las votaciones y los acuerdos aprobados.
+La Secretaría Ejecutiva elaborará y remitirá a las y los miembros del Consejo Consultivo Ciudadano, el proyecto de acta a más tardar cinco días hábiles posteriores a la fecha de la celebración de la sesión, quienes lo revisarán y enviarán sus comentarios a la Secretaría Ejecutiva dentro de los cinco días hábiles siguientes al de su recepción; de no recibirlos se tendrá por aceptado el proyecto. Posterior a esta fecha, deberá recabar las firmas de la o el Presidente o, de ser el caso, dentro de cinco días hábiles.
+
+###### ARTÍCULO 32 Vicies.
+
+Por cada sesión se levantará un acta que contendrá los datos de la sesión, la lista de asistencia, los puntos del orden del día, el sentido de las intervenciones, así como el resultado de las votaciones y los acuerdos aprobados.
 
 Deberá enviarse al Sistema Intersectorial copia simple de las actas de las sesiones tanto ordinarias como extraordinarias, que se levanten.
 

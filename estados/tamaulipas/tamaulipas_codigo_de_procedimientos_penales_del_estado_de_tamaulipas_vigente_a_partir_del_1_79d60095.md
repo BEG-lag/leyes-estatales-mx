@@ -3,15 +3,16 @@ title: Código de Procedimientos Penales del Estado de Tamaulipas. (vigente a pa
 slug: tamaulipas_codigo_de_procedimientos_penales_del_estado_de_tamaulipas_vigente_a_partir_del_1_79d60095
 kind: codigo
 jurisdiction: Tamaulipas
-last_reform: '2013-07-01'
+last_reform: '2016-06-17'
 articles: 446
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Codigos/Cod%20de%20Proc%20Penales%20del%20Estado%20oct.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2013-07-01'
 superseded_by: Código Nacional de Procedimientos Penales
-audit_note: Tiene cambios posteriores a la ley nacional de la materia (Código Nacional de Procedimientos Penales, DOF 2014-03-05), que abrogó las locales. Confirma si rige.
+audit_note: El Código Nacional de Procedimientos Penales (DOF 05-03-2014, transitorio Tercero) abrogó los códigos procesales penales de los estados para los procedimientos iniciados desde su entrada en vigor, a más tardar el 18-06-2016. Este texto sólo puede aplicar a asuntos anteriores. El propio congreso lo anota como abrogado por el código nacional.
 ---
 
 # Código de Procedimientos Penales del Estado de Tamaulipas. (vigente a partir del 1 de julio de 2013)
@@ -4912,7 +4913,7 @@ Dado en la residencia del Poder Ejecutivo, en Victoria, Capital del Estado de Ta
 
 ATENTAMENTE.- "SUFRAGIO EFECTIVO. NO REELECCIÓN.".- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- EGIDIO TORRE CANTÚ.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.-MORELOS CANSECO GÓMEZ.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS Y OTROS, A PARTIR DE LA EXPEDICIÓN DEL PRESENTE CÓDIGO.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS Y OTROS, A PARTIR DE LA EXPEDICIÓN DEL PRESENTE CÓDIGO.**
 
 1\. ARTÍCULO TRANSITORIO DEL DECRETO No. LXI-862, DEL 6 DE JUNIO DE 2013, Y PUBLICADO EN EL P.O. EXTRAORDINARIO No. 3, DEL 7 DE JUNIO DE 2013.
 
@@ -4930,7 +4931,7 @@ ARTÍCULO SEGUNDO. A partir de la entrada en vigor del sistema procesal penal ac
 
 ARTÍCULO TERCERO. De conformidad a lo establecido en el artículo cuarto transitorio del Decreto publicado en el Diario Oficial de la Federación de fecha 18 de junio de 2008, mediante el cual se reforman y adicionan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, los procedimientos penales iniciados en el Primer Distrito Judicial del Estado con anterioridad a la entrada en vigor del nuevo sistema procesal penal acusatorio, serán concluidos conforme a las disposiciones vigentes con anterioridad al inicio de la vigencia del Código de Procedimientos Penales del Estado de Tamaulipas referido en el artículo primero de este Decreto, en el propio Primer Distrito Judicial del Estado.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. El presente Decreto se publicará en el Periódico Oficial del Estado y entrará en vigor el 1º de julio de 2013.
 

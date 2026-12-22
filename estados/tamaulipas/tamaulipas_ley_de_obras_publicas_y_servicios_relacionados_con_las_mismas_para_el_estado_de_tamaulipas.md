@@ -4,12 +4,13 @@ slug: tamaulipas_ley_de_obras_publicas_y_servicios_relacionados_con_las_mismas_p
 kind: ley
 jurisdiction: Tamaulipas
 last_reform: '2026-02-12'
-articles: 114
+articles: 115
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20de%20Obras%20Publicas%20y%20Servicios%20Relacionados%20con%20las%20mismas%2012-02-2026-1.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-02-12'
 ---
 
 # Ley de Obras Públicas y Servicios Relacionados con las mismas para el Estado de Tamaulipas
@@ -374,7 +375,9 @@ Se deroga. (Decreto No. LXIV-815, P.O. Edición Vespertina No. 114, del 23 de se
 
 Se deroga. (Decreto No. LXIV-815, P.O. Edición Vespertina No. 114, del 23 de septiembre de 2021).
 
-ARTÍCULO 19 QUINQUES. Se deroga. (Decreto No. LXIV-815, P.O. Edición Vespertina No. 114, del 23 de septiembre de 2021).
+###### ARTÍCULO 19 QUINQUES.
+
+Se deroga. (Decreto No. LXIV-815, P.O. Edición Vespertina No. 114, del 23 de septiembre de 2021).
 
 #### CAPÍTULO SEGUNDO · DE LOS CORRESPONSABLES
 
@@ -1522,7 +1525,7 @@ Dado en la residencia del Poder Ejecutivo, en Ciudad Victoria, Capital del Estad
 
 ATENTAMENTE.- SUFRAGIO EFECTIVO. NO REELECCIÓN.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- TOMÁS YARRINGTON RUVALCABA.- Rúbrica.- LA SECRETARIA GENERAL DE GOBIERNO.- MERCEDES DEL CARMEN GUILLÉN VICENTE.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. LVIII-842, DEL 14 DE SEPTIEMBRE DE 2004 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 110, DEL 14 DE SEPTIEMBRE DE 2004.
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-02-04'
 ---
 
 # Ley de Desarrollo Económico y Atracción de Inversiones del Estado de Chiapas
@@ -115,6 +116,8 @@ IV. Dictar las medidas que propicien la competitividad de las empresas y del sec
 V. Promover el desarrollo económico de la entidad, a fin de impulsar su crecimiento equilibrado sobre bases de un desarrollo sustentable y del desarrollo de un capital humano capacitado y competitivo, así como del impulso al sector social de la economía.
 
 VI. Fomentar la generación de nuevas fuentes de empleo y consolidar las existentes; sobre todo de aquellos sectores que propicien en mayor medida el desarrollo de capital humano; la innovación, investigación, el desarrollo y la transferencia del conocimiento y las tecnologías; así como los de mayor impacto en modernización y competitividad logística.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 089 DE FECHA 04 DE FEBRERO DEL 2026).*
 
 VII. Promover y asegurar el cumplimiento y la consolidación de los procesos de simplificación administrativa y las buenas prácticas regulatorias en el estado, mediante la implementación de herramientas, mecanismos de cooperación, programas y proyectos, a través de la Comisión Estatal de Simplificación Administrativa (COESA), en coordinación con dependencias estatales, municipios y autoridades federales.
 
@@ -224,13 +227,15 @@ I. Proponer tomando en cuenta los parámetros señalados en el Reglamento, los s
 
 *REFORMA PUBLICADA MEDIANTE P.O. NÚM. 089 DE FECHA 04 DE FEBRERO DEL 2026).*
 
-II. Proponer a la Secretaría, así como a las instancias correspondientes, los incentivos y beneficios que deban otorgarse a las distintas actividades productivas, así́ como sus montos, plazos, términos y condiciones. La Secretaría tendrá la facultad de modificar, reducir, remover o rediseñar dichos incentivos conforme a sus competencias y en apego a los objetivos y acciones prioritarias para el desarrollo económico estatal.
+II. Proponer a la Secretaría, así como a las instancias correspondientes, los incentivos y beneficios que deban otorgarse a las distintas actividades productivas, así como sus montos, plazos, términos y condiciones. La Secretaría tendrá la facultad de modificar, reducir, remover o rediseñar dichos incentivos conforme a sus competencias y en apego a los objetivos y acciones prioritarias para el desarrollo económico estatal.
 
 *REFORMA PUBLICADA MEDIANTE P.O. NÚM. 089 DE FECHA 04 DE FEBRERO DEL 2026).*
 
 III. Analizar las solicitudes que para la obtención de incentivos presenten los particulares, y opinar sobre el otorgamiento o rechazo de los mismos. En la emisión de dichas opiniones, el Consejo deberá aportar los criterios técnicos en los que se basó para el análisis y sustento, con base en datos y estadísticas actualizadas y verificables, y de conformidad con las directrices que para dichos fines defina la Secretaría.
 
 IV. Emitir opinión respecto de las resoluciones que sobre modificación o cancelación de los incentivos otorgados, le presenten las instancias correspondientes.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 089 DE FECHA 04 DE FEBRERO DEL 2026).*
 
 V. Conocer y opinar sobre la operación, destino y presupuesto anual de los fondos o fideicomisos del sector económico, proponiendo a sus Comités Técnicos los ajustes que estime pertinentes.
 
@@ -450,7 +455,7 @@ La Secretaría tendrá a su cargo la conformación de un Sistema integral y tran
 
 *REFORMA PUBLICADA MEDIANTE P.O. NÚM. 089 DE FECHA 04 DE FEBRERO DEL 2026).*
 
-Adicionalmente dicho Sistema de Información contará, cuando menos, con indicadores de evaluación de seguimiento y desempeño de los programas y proyectos en materia de desarrollo económico impulsados o promovidos por la Secretaría, o bien por otras instancias gubernamentales, así́ como un banco o acervo con los estudios elaborados o que se formulen para la realización de proyectos de inversión o de negocios y que son patrimonio del Estado. La Secretaría implementará metodologías para estandarizar la información, acervos y datos con los que cuente el Sistema de Información.
+Adicionalmente dicho Sistema de Información contará, cuando menos, con indicadores de evaluación de seguimiento y desempeño de los programas y proyectos en materia de desarrollo económico impulsados o promovidos por la Secretaría, o bien por otras instancias gubernamentales, así como un banco o acervo con los estudios elaborados o que se formulen para la realización de proyectos de inversión o de negocios y que son patrimonio del Estado. La Secretaría implementará metodologías para estandarizar la información, acervos y datos con los que cuente el Sistema de Información.
 
 (SE ADICIONA MEDIANTE P.O. NÚM. 089 DE FECHA 04 DE FEBRERO DEL 2026).
 
@@ -555,6 +560,8 @@ Para el cumplimiento de sus fines, la Comisión Estatal de Simplificación Admin
 Los Ayuntamientos en el ámbito de sus competencias, dictarán la normatividad que deberá regir en esta materia, tomando en consideración los objetivos y el marco regulatorio previsto en esta Ley, desarrollando o determinando las siguientes bases:
 
 I. Las autoridades responsables, régimen de actuación y los procedimientos para fomentar la competitividad, el desarrollo económico y la atracción de inversiones en el Municipio.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM. 089 DE FECHA 04 DE FEBRERO DEL 2026).*
 
 II. Las disposiciones en materia de simplificación administrativa y buenas prácticas regulatorias, para lo cual tomarán como base el marco normativo aplicable y los lineamientos, criterios técnicos o directrices que emita la Comisión Estatal de Simplificación Administrativa.
 
@@ -698,6 +705,6 @@ Artículo Octavo.- Se derogan las disposiciones legales de igual o menor jerarqu
 
 El Ejecutivo del Estado dispondrá se publique, circule y se dé el debido cumplimiento al presente Decreto.
 
-Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas, a los 30 días del mes de enero del año dos mil veintiséis. D. P.C. ALEJANDRA GÓMEZ MENDOZA.- D. S.C. JUAN MARCOS TRINIDAD PALOMARES.- Rúbricas.-
+Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas, a los 30 días del mes de enero del año dos mil veintiséis. D. P.C. ALEJANDRA GÓMEZ MENDOZA.- D. S.C. JUAN MARCOS TRINIDAD PALOMARES.- Rúbricas.-
 
 De conformidad con la fracción I del artículo 59 de la Constitución Política Local y para su observancia, promulgo el presente Decreto en la Residencia del Poder Ejecutivo del Estado, en la Ciudad de Tuxtla Gutiérrez, Chiapas; a los cuatro días del mes de febrero del año dos mil veintiséis.- Óscar Eduardo Ramírez Aguilar, Gobernador del Estado de Chiapas.- Dulce María Rodríguez Ovando, Secretaria General de Gobierno y Mediación.- Rúbricas.

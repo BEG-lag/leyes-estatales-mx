@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-03-17'
 ---
 
 # Ley de Medios Alternativos en Materia Penal para el Estado de Puebla
@@ -452,7 +453,7 @@ La excusa, recusación e impedimento superveniente del especialista público, se
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, que expide la LEY DE MEDIOS ALTERNATIVOS EN MATERIA PENAL PARA EL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado de Puebla el día viernes 14 de septiembre de 2012, número 6 sexta Sección, Tomo CDXLIX).
+**(Del DECRETO del Honorable Congreso del Estado, que expide la LEY DE MEDIOS ALTERNATIVOS EN MATERIA PENAL PARA EL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado de Puebla el día viernes 14 de septiembre de 2012, número 6 sexta Sección, Tomo CDXLIX).**
 
 PRIMERO.- La presente Ley deberá publicarse en el Periódico Oficial del Estado y entrará en vigor de conformidad con las reglas previstas en el artículo Tercero Transitorio del Decreto de reforma a la Ley Orgánica del Poder Judicial del Estado del 17 de junio de 2011.
 

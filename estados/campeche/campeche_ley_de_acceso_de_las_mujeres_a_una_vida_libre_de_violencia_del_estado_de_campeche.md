@@ -4,12 +4,13 @@ slug: campeche_ley_de_acceso_de_las_mujeres_a_una_vida_libre_de_violencia_del_es
 kind: ley
 jurisdiction: Campeche
 last_reform: '2026-10-14'
-articles: 75
+articles: 76
 source: https://legislacion.congresocam.gob.mx/~documents/leyes/ley-de-acceso-mujeres-vida-libre-de-violencia/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-10-14'
 ---
 
 # Ley de Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Campeche
@@ -1032,7 +1033,9 @@ Las autoridades administrativas, el Ministerio Público y los órganos jurisdicc
 
 *Nota: Se adicionó mediante decreto 227 de la LXIII Legislatura, publicado en el P.O. del gobierno del Estado No. 1446 Cuarta Sección de fecha 3 de junio de 2021.*
 
-ARTÍCULOS 32 septies.- Las órdenes de naturaleza jurisdiccional, además de las previstas en otros ordenamientos, podrán consistir en una o varias de las siguientes acciones:
+###### ARTÍCULO 32 septies.
+
+Las órdenes de naturaleza jurisdiccional, además de las previstas en otros ordenamientos, podrán consistir en una o varias de las siguientes acciones:
 
 I. La reserva del domicilio, lugar de trabajo, profesión o cualquier otro dato que permita que a la persona agresora o su familia puedan ubicar a la víctima;
 
@@ -1288,7 +1291,7 @@ Dado en el Palacio de Gobierno del Estado, en San Francisco de Campeche, Campech
 
 DECRETO No. 254, QUE REFORMÓ LA FRACCIÓN II Y ADICIONÓ LAS FRACCIONES IV, V, VI Y VII AL ARTÍCULO 2 Y, SE ADICIONÓ LOS ARTÍCULOS 2 BIS Y 2 TER, EXPEDIDO POR LA LX LEGISLATURA, PUBLICADO EN P.O. DEL GOBIERNO DEL ESTADO No. 5119 DE FECHA 14 DE NOVIEMBRE DEL 2012.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor tres días después de su publicación en el Periódico Oficial del Estado.
 

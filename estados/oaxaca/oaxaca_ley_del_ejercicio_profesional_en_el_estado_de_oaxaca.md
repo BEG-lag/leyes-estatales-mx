@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2010-10-29'
 ---
 
 # Ley del Ejercicio Profesional en el Estado de Oaxaca
@@ -400,6 +401,6 @@ Decreto 2032 Aprobado el 29 de octubre del 2010
 
 ARTÍCULO ÚNICO: Se REFORMA el artículo 5º de la Ley del Ejercicio Profesional en el Estado de Oaxaca.
 
-**T R A N S I T O R I O :**
+**TRANSITORIO:**
 
 ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Oaxaca.

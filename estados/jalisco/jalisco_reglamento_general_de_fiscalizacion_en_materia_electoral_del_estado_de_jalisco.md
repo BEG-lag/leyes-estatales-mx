@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2011-11-19'
 ---
 
 # Reglamento General de Fiscalización en Materia Electoral del Estado de Jalisco
@@ -2498,7 +2499,7 @@ Carlos Oscar Trejo Herrera
 
 Secretario Ejecutivo
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS Y ACURERDOS DE REFORMAS
+**ARTÍCULOS TRANSITORIOS DE DECRETOS Y ACURERDOS DE REFORMAS**
 
 P.O. 23 DE ABRIL DE 2009.
 

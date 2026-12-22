@@ -3,7 +3,6 @@ title: Ley que crea la, Comisión de Búsqueda de personas del Estado de Colima,
 slug: colima_comision_de_busqueda_de_personas_del_estado_de_colima_como_organo_administrativo_desconcen
 kind: otro
 jurisdiction: Colima
-last_reform: '2019-03-25'
 articles: 19
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Comision de Busqueda de personas del Estado de Colima.pdf
 publisher: H. Congreso del Estado de Colima
@@ -375,7 +374,7 @@ Por lo tanto mando se imprima, publique, circule y observe.
 
 Dado en Palacio de Gobierno, el día 11 once del mes de Marzo del año 2019 dos mil diecinueve.
 
-A t e n t a m e n t e "SUFRAGIO EFECTIVO. NO REELECCIÓN"
+Atentamente "SUFRAGIO EFECTIVO. NO REELECCIÓN"
 
 EL GOBERNADOR CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE COLIMA JOSÉ IGNACIO PERALTA SÁNCHEZ Rúbrica.
 

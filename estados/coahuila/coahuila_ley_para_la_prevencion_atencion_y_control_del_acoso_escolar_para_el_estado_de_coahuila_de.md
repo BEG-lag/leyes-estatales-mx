@@ -222,7 +222,7 @@ X. Coordinarse con las autoridades municipales para la implementación de polít
 
 *ADICIONADA, P.O. 08 DE DICIEMBRE DE 2023*
 
-XI. Proponer las normas de operación y funcionamiento del Comité́ Técnico del Observatorio.
+XI. Proponer las normas de operación y funcionamiento del Comité Técnico del Observatorio.
 
 ###### Artículo 8.
 
@@ -568,7 +568,7 @@ III. Promover y realizar estudios interdisciplinarios sistemáticos sobre la con
 
 IV. Conjuntar la información de las distintas instancias gubernamentales y no gubernamentales que realicen investigación y/o intervención en el ámbito de la convivencia escolar;
 
-V. Realizar informes, estudios, diagnósticos e investigaciones multidisciplinarias sobre el fenómeno del maltrato y la violencia escolar, como cultura de paz, clima escolar, victimización, sentimiento de inseguridad en las escuelas, participación e involucramiento de las autoridades educativas, así́ como el rol que juega la familia en la convivencia escolar, entre otros;
+V. Realizar informes, estudios, diagnósticos e investigaciones multidisciplinarias sobre el fenómeno del maltrato y la violencia escolar, como cultura de paz, clima escolar, victimización, sentimiento de inseguridad en las escuelas, participación e involucramiento de las autoridades educativas, así como el rol que juega la familia en la convivencia escolar, entre otros;
 
 VI. Difundir investigaciones, materiales y experiencias relacionadas con la convivencia escolar con el fin de conocer su estado en los diversos niveles educativos;
 

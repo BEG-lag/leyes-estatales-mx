@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-05-29'
 ---
 
 # Ley Orgánica del Poder Legislativo del Estado de Guanajuato
@@ -3616,7 +3617,7 @@ Diputado José Salvador Tovar Vargas | Diputada Rocío Cervantes Barba
 
 Primer secretario | Segunda secretaria
 
-TRANSITORIOS DE REFORMAS
+**TRANSITORIOS DE REFORMAS**
 
 09 de Octubre del 2025
 

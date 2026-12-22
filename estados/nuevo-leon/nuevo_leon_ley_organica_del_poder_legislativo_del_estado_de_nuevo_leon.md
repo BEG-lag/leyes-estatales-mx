@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-05-25'
 ---
 
 # Ley Orgánica del Poder Legislativo del Estado de Nuevo León
@@ -1522,11 +1523,11 @@ POR DECRETO No. 341, publicado en el Periódico Oficial del Estado de fecha 16 d
 
 *N. DE E. A CONTINUACIÓN, SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS QUE REFORMAN EL PRESENTE ORDENAMIENTO JURÍDICO.*
 
-ARTICULO TRANSITORIO DEL DECRETO NUMERO 28 PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE FECHA 28 DE DICIEMBRE DE 1994.
+**ARTICULO TRANSITORIO DEL DECRETO NUMERO 28 PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE FECHA 28 DE DICIEMBRE DE 1994.**
 
 ARTICULO SEGUNDO. - Cuando en una Ley, Reglamento o cualquier otra disposición esté expresado el término de "Comisión de Coordinación y Gobierno Interno"; se entenderá que se refiere a la "Gran Comisión".
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO NUMERO 167 PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE FECHA 9 DE ABRIL DE 1999.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO NUMERO 167 PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE FECHA 9 DE ABRIL DE 1999.**
 
 PRIMERO.- El presente decreto entrará en vigencia al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1540,7 +1541,7 @@ QUINTO.- Los expedientes de los asuntos que obren en las actuales Comisiones de 
 
 SEXTO.- Se deroga cualquier disposición contraria a lo establecido en el presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO NUMERO 341 PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE FECHA 16 DE AGOSTO DEL AÑO 2000.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO NUMERO 341 PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE FECHA 16 DE AGOSTO DEL AÑO 2000.**
 
 Artículo Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1554,37 +1555,37 @@ Artículo Quinto.- Los derechos laborales del personal que en virtud de lo dispu
 
 Artículo Sexto.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO NUMERO 91 PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE FECHA 8 DE OCTUBRE DEL AÑO 2001.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO NUMERO 91 PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE FECHA 8 DE OCTUBRE DEL AÑO 2001.**
 
 Artículo Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 Artículo Segundo.- Los asuntos que fueron turnados conforme a las disposiciones vigentes, serán inmediatamente turnados a las Comisiones que conforme al presente Decreto se crean, en caso de duda, se remitirá a la Directiva del Congreso del Estado para su turno.
 
-ARTÍCULO TRANSITORIO DEL DECRETO NUMERO 216 PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE FECHA 15 DE JULIO DE 2002.
+**ARTÍCULO TRANSITORIO DEL DECRETO NUMERO 216 PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE FECHA 15 DE JULIO DE 2002.**
 
 Artículo Único.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-ARTÍCULO TRANSITORIO DEL DECRETO NUMERO 229 PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE FECHA 2 DE AGOSTO DE 2002.
+**ARTÍCULO TRANSITORIO DEL DECRETO NUMERO 229 PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE FECHA 2 DE AGOSTO DE 2002.**
 
 Artículo Único.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-ARTÍCULO TRANSITORIO DEL DECRETO NUMERO 318 PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE FECHA 19 DE MARZO DE 2003.
+**ARTÍCULO TRANSITORIO DEL DECRETO NUMERO 318 PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE FECHA 19 DE MARZO DE 2003.**
 
 Artículo Único.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-ARTÍCULO TRANSITORIO DEL DECRETO NUMERO 03 PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE FECHA 01 DE OCTUBRE DE 2003.
+**ARTÍCULO TRANSITORIO DEL DECRETO NUMERO 03 PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE FECHA 01 DE OCTUBRE DE 2003.**
 
 Artículo Único.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-ARTÍCULO TRANSITORIO DEL DECRETO NUMERO 22 PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE FECHA 19 DE DICIEMBRE DE 2003.
+**ARTÍCULO TRANSITORIO DEL DECRETO NUMERO 22 PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE FECHA 19 DE DICIEMBRE DE 2003.**
 
 Artículo Único.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-ARTÍCULO TRANSITORIO DEL DECRETO NUMERO 37 PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE FECHA 29 DE DICIEMBRE DE 2003.
+**ARTÍCULO TRANSITORIO DEL DECRETO NUMERO 37 PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE FECHA 29 DE DICIEMBRE DE 2003.**
 
 Artículo Único.- La entrada en vigor del presente Decreto estará sujeta a la aprobación de la reforma a los artículos 46 y 55 primer párrafo de la Constitución Política del Estado de Nuevo León, hasta en tanto inicie la vigencia del decreto por el cual se están reformando las referidas disposiciones constitucionales.
 
-ARTÍCULO TRANSITORIO DEL DECRETO NUMERO 257 PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE FECHA 17 DE AGOSTO DE 2005.
+**ARTÍCULO TRANSITORIO DEL DECRETO NUMERO 257 PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE FECHA 17 DE AGOSTO DE 2005.**
 
 Artículo Único.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1592,35 +1593,35 @@ Artículo Único.- El presente Decreto entrará en vigor al día siguiente de su
 
 Artículo Único.- Se reforma por modificación el Artículo Único Transitorio del Decreto No. 37, publicado en el Periódico Oficial del Estado Libre y Soberano de Nuevo León No. 167 de fecha 29 de Diciembre de 2003, para quedar como sigue:
 
-**T R A N S I T O R I O**
+**TRANSITORIO**
 
 Artículo Único.- La entrada e vigor del presente Decreto estará sujeta a la aprobación de la reforma a los Artículos 46 y 55 primer párrafo de la Constitución Política del Estado Libre y Soberano de Nuevo León, hasta en tanto inicie la vigencia del Decreto por el cual se están reformando las referidas disposiciones constitucionales.
 
 Realizado lo anterior, para efecto de la LXXI Legislatura, la Primera Junta Preparatoria a que se refieren la Ley Orgánica del Poder Legislativo del Estado de Nuevo León y el Reglamento para el Gobierno Interior del Congreso del Estado de Nuevo León se efectuará el 5 de septiembre de 2006, la segunda Junta Preparatoria el 19 de septiembre de 2006; lo anterior, sin perjuicio de las demás Juntas Preparatorias que deban celebrarse para conocer, discutir y aprobar los dictámenes de las Comisiones Revisoras, en términos de Ley.
 
-**T R A N S I T O R I O**
+**TRANSITORIO**
 
 Artículo Único.- La presente reforma al Artículo Único Transitorio del Decreto No. 37 publicado en el Periódico Oficial del Estado No. 167 de fecha 29 de Diciembre de 2003, entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-ARTICULO TRANSITORIO DEL DECRETO 410 PUBLICADO EN EL P.O. DEL 11 DE SEPTIEMBRE DE 2006.
+**ARTICULO TRANSITORIO DEL DECRETO 410 PUBLICADO EN EL P.O. DEL 11 DE SEPTIEMBRE DE 2006.**
 
 Artículo Único.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 003 DEL 27 DE SEPTIEMBRE DE 2006. P.O. 02 DE NOVIEMBRE DE 2006.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 003 DEL 27 DE SEPTIEMBRE DE 2006. P.O. 02 DE NOVIEMBRE DE 2006.**
 
 Artículo Primero.- El presente Decreto entrará en vigor en el momento de su aprobación por el Pleno de este Congreso del Estado.
 
 Artículo Segundo.- El Presidente del Congreso del Estado deberá realizar los returnos correspondientes a fin de que las nuevas Comisiones de Dictamen Legislativo, creadas con motivo del presente Decreto, puedan analizar los asuntos que sean materia de su competencia.
 
-ARTICULO TRANSITORIO DEL DECRETO 56. PUBLICADO EN EL P.O. DEL 07 DE FEBRERO DE 2007.
+**ARTICULO TRANSITORIO DEL DECRETO 56. PUBLICADO EN EL P.O. DEL 07 DE FEBRERO DE 2007.**
 
 Artículo Único.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-ARTICULO TRANSITORIO DEL DECRETO 95 PUBLICADO EN EL P.O. DEL 13 DE JUNIO DE 2007.
+**ARTICULO TRANSITORIO DEL DECRETO 95 PUBLICADO EN EL P.O. DEL 13 DE JUNIO DE 2007.**
 
 Artículo Único.- El presente decreto entrará en vigor una vez que inicie la vigencia de la Ley del Órgano de Fiscalización Superior.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 188 PUBLICADO EN EL P.O. DEL 21 DE DICIEMBRE DE 2007.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 188 PUBLICADO EN EL P.O. DEL 21 DE DICIEMBRE DE 2007.**
 
 Artículo Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1630,21 +1631,21 @@ Asimismo los expedientes en trámite actualmente turnados a la Comisión de Just
 
 Los expedientes de las materias que se mencionan en los dos párrafos anteriores que estén turnados en forma unida a otra Comisión distinta a las ya referidas, sólo se hará el returno a la Comisión que corresponda según lo estipulado en el Artículo 39 fracción II inciso j) y fracción III inciso a) del Reglamento para el Gobierno Interior del Congreso del Estado de Nuevo León.
 
-ARTICULO TRANSITORIO DEL DECRETO 336 PUBLICADO EN EL P.O. DEL 31 DE DICIEMBRE DE 2008.
+**ARTICULO TRANSITORIO DEL DECRETO 336 PUBLICADO EN EL P.O. DEL 31 DE DICIEMBRE DE 2008.**
 
 Único.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-ARTICULO TRANSITORIO DEL DECRETO 84, PUBLICADO EN EL P.O. DEL 19 DE JULIO DE 2010.
+**ARTICULO TRANSITORIO DEL DECRETO 84, PUBLICADO EN EL P.O. DEL 19 DE JULIO DE 2010.**
 
 Único.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 142, PUBLICADO EN EL P.O. DEL 09 DE DICIEMBRE DE 2010.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 142, PUBLICADO EN EL P.O. DEL 09 DE DICIEMBRE DE 2010.**
 
 Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial.
 
 Segundo.- El Comité de seguimiento de Acuerdos será designado en la quinta sesión del Segundo Periodo de Sesiones ordinarias del Segundo año de ejercicio Constitucional de la Septuagésima Segunda Legislatura al H. Congreso del Estado, en los términos establecidos por el Artículo 60 segundo párrafo, del Reglamento para el Gobierno Interior del Congreso.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 187, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 28 DE FEBRERO DE 2011.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 187, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 28 DE FEBRERO DE 2011.**
 
 Primero.- El presente Decreto entrará en vigor al momento de su publicación en el Periódico Oficial del Estado.
 
@@ -1654,17 +1655,17 @@ P.O. 02 DE ABRIL DE 2014. DEC. 154
 
 Único.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 163, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DEL. 25 DE JUNIO DE 2014.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 163, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DEL. 25 DE JUNIO DE 2014.**
 
 ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
 F. DE E. P.O. 07 DE JULIO DE 2014.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 239, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DEL 16 DE MARZO DE 2015.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 239, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DEL 16 DE MARZO DE 2015.**
 
 Único.- El Presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 03, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO 30 DE SEPTIEMBRE DE 2015.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 03, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO 30 DE SEPTIEMBRE DE 2015.**
 
 Primero.- El presente Decreto entrará en vigor el día de su aprobación.
 
@@ -1672,49 +1673,49 @@ Segundo.- Publíquese el presente Decreto en el Periódico Oficial del Estado.
 
 Tercero.- Para efectos de los expedientes que a la fecha se encuentren turnados a las Comisiones Permanentes de Dictamen Legislativo, el plazo referido en el párrafo segundo del Artículo 46 del Reglamento para el Gobierno Interior del Congreso del Estado de Nuevo León, empezará a correr a partir del día siguiente de la entrada en vigor del presente Decreto.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 027, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO 02 DE DICIEMBRE DE 2015.
+**ARTÍCULO TRANSITORIO DEL DECRETO 027, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO 02 DE DICIEMBRE DE 2015.**
 
 Único.- El Presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 104, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO 22 DE ABRIL DE 2016.
+**ARTÍCULO TRANSITORIO DEL DECRETO 104, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO 22 DE ABRIL DE 2016.**
 
 Único.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 106, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO 06 DE MAYO DE 2016.
+**ARTÍCULO TRANSITORIO DEL DECRETO 106, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO 06 DE MAYO DE 2016.**
 
 Único.- El Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 143, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO 14 DE SEPTIEMBRE DE 2016.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 143, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO 14 DE SEPTIEMBRE DE 2016.**
 
 Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Nuevo León.
 
 Segundo.- Una vez que entre en vigor el presente Decreto la Oficialía Mayor tendrá un plazo improrrogable de 15 días para hacer el returno de los asuntos correspondientes a las comisiones.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 147, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO 05 DE OCTUBRE DE 2016.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 147, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO 05 DE OCTUBRE DE 2016.**
 
 Primero.- El presente Decreto entra en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado de Nuevo León.
 
 Segundo.- El H. Congreso del Estado de Nuevo León, deberá hacer las adecuaciones necesarias a sus procedimientos, en un plazo no mayor a 60 días hábiles, a partir de la entrada en vigor del presente Decreto.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 236, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 15 DE MARZO DE 2017.
+**ARTÍCULO TRANSITORIO DEL DECRETO 236, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 15 DE MARZO DE 2017.**
 
 Único.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 380, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 04 DE MAYO DE 2018.
+**ARTÍCULO TRANSITORIO DEL DECRETO 380, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 04 DE MAYO DE 2018.**
 
 Único.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 030, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 19 DE DICIEMBRE DE 2018.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 030, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 19 DE DICIEMBRE DE 2018.**
 
 Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 Segundo.- Para efectos de lo señalado en el Artículo 80 Bis I, la Comisión de Coordinación y Régimen Interno, tendrá 120 días hábiles a partir del nombramiento del Titular del Órgano Interno de Control, para emitir el procedimiento marcado en dicho numeral.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 048, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 31 DE DICIEMBRE DE 2018.
+**ARTÍCULO TRANSITORIO DEL DECRETO 048, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 31 DE DICIEMBRE DE 2018.**
 
 Único.- El presente Decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-ARTICULOS TRANSITORIOS DEL DECRETO 219, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 20 DE ENERO DE 2020.
+**ARTICULOS TRANSITORIOS DEL DECRETO 219, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 20 DE ENERO DE 2020.**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1726,7 +1727,7 @@ CUARTO.- El Sistema de Información Legislativa previsto en el artículo 159 BIS
 
 QUINTO.- La Gaceta Legislativa empezará a publicarse en un plazo no mayor a 90 días naturales contados a partir de la entrada en vigor del presente Decreto.
 
-ARTICULOS TRANSITORIOS DEL DECRETO 281, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 20 DE MARZO DE 2020.
+**ARTICULOS TRANSITORIOS DEL DECRETO 281, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 20 DE MARZO DE 2020.**
 
 Único.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
@@ -1736,19 +1737,19 @@ ARTICULOS TRANSITORIOS DEL DECRETO 281, PUBLICADO EN EL PERIÓDICO OFICIAL DEL E
 
 https://www2.scjn.gob.mx/ConsultaTematica/PaginasPub/DetallePub.aspx?AsuntoID=270576
 
-ARTICULOS TRANSITORIOS DEL DECRETO 95, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 04 DE MARZO DE 2022.
+**ARTICULOS TRANSITORIOS DEL DECRETO 95, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 04 DE MARZO DE 2022.**
 
 ÚNICO.- EI presente Decreto entrará en vigor el día siguiente al de la Publicación en el Periódico Oficial del Estado.
 
-ARTICULOS TRANSITORIOS DEL DECRETO 112, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 20 DE ABRIL DE 2022.
+**ARTICULOS TRANSITORIOS DEL DECRETO 112, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 20 DE ABRIL DE 2022.**
 
 ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
-ARTICULOS TRANSITORIOS DEL DECRETO 161, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 10 DE JUNIO DE 2022.
+**ARTICULOS TRANSITORIOS DEL DECRETO 161, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 10 DE JUNIO DE 2022.**
 
 ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Nuevo León.
 
-ARTICULOS TRANSITORIOS DEL DECRETO 336, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 24 DE FEBRERO DE 2023.
+**ARTICULOS TRANSITORIOS DEL DECRETO 336, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 24 DE FEBRERO DE 2023.**
 
 PRIMERO.- El presente decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -1756,21 +1757,21 @@ SEGUNDO.- La Unidad de Género deberá instalarse a más tardar treinta días na
 
 TERCERO.- Anualmente se asignará una partida específica en la ley de Egresos del Estado de Nuevo León, para que la Unidad de Género cumpla sus funciones.”
 
-ARTICULOS TRANSITORIOS DEL DECRETO 396, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 02 DE JUNIO DE 2023.
+**ARTICULOS TRANSITORIOS DEL DECRETO 396, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 02 DE JUNIO DE 2023.**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado, o en su caso, al día siguiente de su publicación.
 
 SEGUNDO.- Una vez instalada la Comisión de la Familia y Derechos de la Primera Infancia, Niñas, Niños y Adolescentes, la Presidencia del H. Congreso del Estado de Nuevo León, instruirá a la Oficialía Mayor para realizar los trámites correspondientes para el returno de las iniciativas de la materia de dicha Comisión conforme la fracción XXV del presente Decreto.
 
-ARTICULO TRANSITORIO DEL DECRETO 420, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 27 DE SEPTIEMBRE DE 2023.
+**ARTICULO TRANSITORIO DEL DECRETO 420, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 27 DE SEPTIEMBRE DE 2023.**
 
 ÚNICO.- El presente decreto entrará en vigor el día siguiente al de su publicación.
 
-ARTÍCULO TRANSITORIO DEL DECRETO NÚMERO 065 PUBLICADO EN EL PERIÓDICO OFICIAL EN EL ESTADO DEL 05 DE MARZO DE 2025.
+**ARTÍCULO TRANSITORIO DEL DECRETO NÚMERO 065 PUBLICADO EN EL PERIÓDICO OFICIAL EN EL ESTADO DEL 05 DE MARZO DE 2025.**
 
 ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación.
 
-ARTÍCULO TRANSITORIO DEL DECRETO NÚMERO 207 PUBLICADO EN EL PERIÓDICO OFICIAL EN EL ESTADO DEL 25 DE MAYO DE 2026.
+**ARTÍCULO TRANSITORIO DEL DECRETO NÚMERO 207 PUBLICADO EN EL PERIÓDICO OFICIAL EN EL ESTADO DEL 25 DE MAYO DE 2026.**
 
 PRIMERO.- El presente Decreto entrará en vigor al momento de su aprobación.
 

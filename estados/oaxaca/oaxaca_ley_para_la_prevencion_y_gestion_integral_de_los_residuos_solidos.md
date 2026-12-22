@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-01-03'
 ---
 
 # Ley para la Prevención y Gestión Integral de los Residuos Sólidos
@@ -554,7 +555,7 @@ El Reglamento de la Ley establecerá el contenido general, lineamientos y criter
 
 Para garantizar la adecuada difusión de los inventarios de residuos, la SECRETARÍA y las autoridades municipales los publicarán en el órgano de difusión oficial que les corresponda conforme a su jurisdicción.
 
-*Párrafo reformado mediante decreto número 747, aprobado por la LXIV Legislatura el 31 de julio del 2019 y*
+*Párrafo reformado mediante decreto número 747, aprobado por la LXIV Legislatura el 31 de julio del 2019 y publicado en el Periódico Oficial número 35 Quinta Sección del 31 de agosto del 2019*
 
 *Artículo reformado mediante decreto número 633, aprobado por la LXVI Legislatura del Estado el 1 de abril del 2025 y publicado en el Periódico Oficial número 21 Décimo quinta sección, de fecha 24 de mayo del 2025*
 
@@ -762,7 +763,7 @@ VIII. Otras que sean de interés para desarrollar y fortalecer la cultura del ma
 
 En materia de capacitación la SECRETARÍA, en coordinación con las autoridades federales, estatales y municipales competentes, así como de los sectores social y privado, realizará las siguientes acciones de manera enunciativa y no limitativa:
 
-*Párrafo reformado mediante decreto número 747, aprobado por la LXIV Legislatura el 31 de julio del 2019 y*
+*Párrafo reformado mediante decreto número 747, aprobado por la LXIV Legislatura el 31 de julio del 2019 y publicado en el Periódico Oficial número 35 Quinta Sección del 31 de agosto del 2019*
 
 I. Promover la formación y capacitación de técnicos y profesionistas en el manejo de residuos sólidos urbanos y de manejo especial;
 
@@ -1178,7 +1179,9 @@ Los residuos de manejo especial deberán separarse conforme a la clasificación 
 
 Se deberá evitar la mezcla de residuos de manejo especial con otros materiales o residuos para no contaminarlos y provocar reacciones que puedan poner en riesgo la salud, el ambiente o los recursos naturales. La SECRETARÍA establecerá los procedimientos a seguir para determinar la incompatibilidad entre un residuo de manejo especial y otro material o residuo.
 
-*Artículo reformado mediante decreto número 747, aprobado por la LXIV Legislatura el 31 de julio del 2019 y*
+*Artículo reformado mediante decreto número 747, aprobado por la LXIV Legislatura el 31 de julio del 2019 y publicado en el Periódico Oficial número 35 Quinta Sección del 31 de agosto del 2019*
+
+*Artículo reformado mediante decreto número 633, aprobado por la LXVI Legislatura del Estado el 1 de abril del 2025 y publicado en el Periódico Oficial número 21 Décimo quinta sección, de fecha 24 de mayo del 2025*
 
 ###### Artículo 83.
 
@@ -1394,7 +1397,7 @@ Por lo que hace a los requisitos y formalidades a observar en la realización de
 
 Si de las visitas de inspección se desprenden infracciones a la presente Ley, la Procuraduría o la autoridad municipal, en el ámbito de su competencia, requerirá al interesado, cuando proceda, mediante notificación personal para que adopte de inmediato las medidas correctivas que, en su caso, resulten necesarias para cumplir con las disposiciones jurídicas aplicables, así como con las autorizaciones o concesiones respectivas, señalando el plazo que corresponda para su cumplimiento, fundado y motivado el requerimiento.
 
-*Artículo reformado mediante decreto número 747, aprobado por la LXIV Legislatura el 31 de julio del 2019 y*
+*Artículo reformado mediante decreto número 747, aprobado por la LXIV Legislatura el 31 de julio del 2019 y publicado en el Periódico Oficial número 35 Quinta Sección del 31 de agosto del 2019*
 
 *Artículo reformado mediante decreto número 633, aprobado por la LXVI Legislatura del Estado el 1 de abril del 2025 y publicado en el Periódico Oficial número 21 Décimo quinta sección, de fecha 24 de mayo del 2025*
 

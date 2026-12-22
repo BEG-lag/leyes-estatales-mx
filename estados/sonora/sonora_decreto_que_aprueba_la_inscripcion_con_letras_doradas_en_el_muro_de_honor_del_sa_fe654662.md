@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-10-21'
 ---
 
 # Decreto que aprueba la inscripción con letras doradas en el muro de honor del salón de plenos del Recinto Legislativo la frase: "2021: Bicentenario de la Creación de la Armada de México

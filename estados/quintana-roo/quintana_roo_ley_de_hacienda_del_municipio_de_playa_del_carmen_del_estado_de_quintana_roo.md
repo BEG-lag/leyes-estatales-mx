@@ -8,8 +8,10 @@ articles: 178
 source: https://documentos.congresoqroo.gob.mx/leyes/L140-XVIII-20261209-L1820261211276-Ley-de-Hacienda-del-Mpio-de-Playa-del-Carmen.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-09'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Hacienda del Municipio de Playa del Carmen, del Estado de Quintana Roo
@@ -3336,9 +3338,7 @@ c) Para los efectos de la prestación del servicio de carga y descarga se consid
 
 Ligera Ligera Media Media Pesada Pesada
 
-Vigencia diurno nocturno diurno nocturno diurno nocturno Diario 2 U.M.A. 1.9 U.M.A. 2.4 U.M.A. 2.28 U.M.A. 3 U.M.A. 2.85 U.M.A.
-
-Semanal 10 U.M.A. 9.5 U.M.A. 12 U.M.A. 11.4 U.M.A. 15 U.M.A.
+Vigencia diurno nocturno diurno nocturno diurno nocturno Diario 2 U.M.A. 1.9 U.M.A. 2.4 U.M.A. 2.28 U.M.A. 3 U.M.A. 2.85 U.M.A. 14.25 Semanal 10 U.M.A. 9.5 U.M.A. 12 U.M.A. 11.4 U.M.A. 15 U.M.A.
 
 U.M.A. Quincenal 20 U.M.A. 19 U.M.A. 24 U.M.A. 22.8 U.M.A. 30 U.M.A. 28.5 U.M.A. Mensual 40 U.M.A. 38 U.M.A. 48 U.M.A. 45.6 U.M.A. 60 U.M.A. 57 U.M.A.
 
@@ -3386,7 +3386,7 @@ Cuando lo previsto por la presente fracción requiera de trabajos especiales por
 
 *Fracción adicionada POE 09-12-2026*
 
-El derecho por comercio y uso de la vía pública o de otros bienes de uso común a que se refiere la fracción IV, será́ pagado por mensualidades adelantadas, dentro de los cinco primeros días de cada mes; en caso de suspensión temporal o definitiva de actividades, presentar aviso a la Tesorería Municipal dentro de los cinco primeros días de cada mes.
+El derecho por comercio y uso de la vía pública o de otros bienes de uso común a que se refiere la fracción IV, será pagado por mensualidades adelantadas, dentro de los cinco primeros días de cada mes; en caso de suspensión temporal o definitiva de actividades, presentar aviso a la Tesorería Municipal dentro de los cinco primeros días de cada mes.
 
 *Párrafo adicionado POE 10-12-2025*
 
@@ -4708,11 +4708,11 @@ Diputado Presidente Diputada Secretaria
 
 Profr. Manuel Jesús Tzab Castro Lic. Alondra Maribell Herrera Pavón
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 142 DE LA XIV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 08 DE OCTUBRE DE 2014.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Primero. El presente decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -4744,7 +4744,7 @@ Salazar.
 
 DECRETO 349 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO EL 09 DE AGOSTO DE 2019.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor el día 1º de enero del año 2020, previa publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -4858,7 +4858,7 @@ Diputada Presidenta: Diputado Secretario:
 
 Lic. Luz Gabriela Mora Castillo. C. Ricardo Velazco Rodríguez.
 
-DECRETO 167 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 10 DE DICIEMBRE DE
+DECRETO 167 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 10 DE DICIEMBRE DE 2025.
 
 **TRANSITORIOS**
 
@@ -4888,9 +4888,7 @@ Profa. Lilia Inés Mis Martínez. Lic. Jorge Armando Cabrera Tinajero.
 
 HISTORIAL DE DECRETOS DE REFORMA:
 
-LEY DE HACIENDA DEL MUNICIPIO DE SOLIDARIDAD,
-
-(Ley publicada 30-11-2012 Decreto 181)
+LEY DE HACIENDA DEL MUNICIPIO DE SOLIDARIDAD, DEL ESTADO DE QUINTANA ROO (Ley publicada 30-11-2012 Decreto 181)
 
 Fecha de publicación en el Decreto y Artículos Reformados:
 

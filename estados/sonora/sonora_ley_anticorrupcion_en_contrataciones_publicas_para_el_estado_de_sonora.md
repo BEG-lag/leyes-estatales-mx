@@ -6,10 +6,12 @@ jurisdiction: Sonora
 last_reform: '2017-08-03'
 articles: 33
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/07/LHoZtuWdZ4q_cTnNcjuVw8xmmOWYpi0h.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-08-03'
 ---
 
 # Ley Anticorrupción en Contrataciones Públicas para el Estado de Sonora
@@ -332,7 +334,7 @@ En el diseño y supervisión de los mecanismos a que se refiere el artículo ant
 
 ARTÍCULO ÚNICO.- La presente Ley entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-T R A N S I T O R I O DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -342,7 +344,7 @@ LEY 183.- B. O. No. 43, SECCION VII, de fecha 27 de noviembre del 2014.
 
 DECRETO No. 148; B. O. No. 10, sección III, de fecha 03 de agosto de 2017, que reforma la fracción II del artículo 24 y los incisos a) de las fracciones I y II del artículo 26.
 
-I N D I C E
+INDICE
 
 LEY DE ANTICORRUPCIÓN EN CONTRATACIONES PÚBLICAS PARA EL ESTADO DE SONORA……………………………………………….……………………………………………………...7
 

@@ -3,6 +3,7 @@ title: Ley de Desarrollo y Fomento Económico para el Estado de Chihuahua
 slug: chihuahua_ley_de_desarrollo_y_fomento_economico_para_el_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2024-02-21'
 articles: 50
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/69.doc
 publisher: H. Congreso del Estado de Chihuahua

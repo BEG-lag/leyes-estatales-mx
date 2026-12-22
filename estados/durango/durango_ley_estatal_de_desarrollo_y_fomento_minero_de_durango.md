@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-03-08'
 ---
 
 # Ley Estatal de Desarrollo y Fomento Minero de Durango
@@ -457,8 +458,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE; DIP. ROSA MARÍA TRIANA MARTÍNEZ, SECRETARIA; DIP. ELIA ESTRADA MACIAS, SECRETARIA. RÚBRICAS.
 
 DECRETO 341, LXVII LEGISLATURA, PERIODICO OFICIAL No. 105 BIS DE FECHA 31 DE DICIEMBRE DE 2017.
-
-\-----------------------------------------------------------------------------------------------------------------------
 
 DEC. 266, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 20 DE FECHA 8 DE MARZO DE 2020.
 

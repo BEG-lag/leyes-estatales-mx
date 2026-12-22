@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-10-26'
 ---
 
 # Ley para el Fomento a la Economía, la Inversión y el Empleo para el Estado de Aguascalientes
@@ -854,7 +855,9 @@ P.O. 20 DE ABRIL DE 2026.
 
 *[N. DE E. TRANSITORIOS DEL "DECRETO NÚMERO 451.- SE REFORMA LA LEY PARA EL FOMENTO A LA ECONOMÍA, LA INVERSIÓN Y EL EMPLEO PARA EL ESTADO DE AGUASCALIENTES".]*
 
-TRANSITORIO ARTICULO PRIMERO.- El presente decreto entrara en vigor al día siguiente de su publicación en el periódico oficial del estado de Aguascalientes.
+**TRANSITORIO**
+
+ARTICULO PRIMERO.- El presente decreto entrara en vigor al día siguiente de su publicación en el periódico oficial del estado de Aguascalientes.
 
 P.O. 27 DE ABRIL DE 2026.
 

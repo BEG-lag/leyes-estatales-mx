@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-09-19'
 ---
 
 # Ley de Presupuesto y Responsabilidad Hacendaria del Estado de Tabasco y sus Municipios
@@ -1886,9 +1887,11 @@ QUINTO. Por el período comprendido del 1 de enero al 30 de abril de 2022, se ot
 
 Conceptos Estímulo Ejercicio fiscal Periodo de pago
 
-01 al 31 de enero de
+01 al 31 de enero de 20% 2022
 
 Derecho de refrendo 01 al 28 de febrero de
+
+15%
 
 anual de placas, 2022.
 

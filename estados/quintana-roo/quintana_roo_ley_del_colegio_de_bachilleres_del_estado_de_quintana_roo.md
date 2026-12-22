@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-04-18'
 ---
 
 # Ley del Colegio de Bachilleres del Estado de Quintana Roo
@@ -540,9 +541,9 @@ Diputado Presidente: Diputada Secretaria:
 
 C. Issac Janix Alanis. Dra. Yohanet Teodula Torres Muñoz.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
-DECRETO 216 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 18 DE ABRIL DE
+DECRETO 216 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 18 DE ABRIL DE 2024.
 
 **ARTÍCULOS TRANSITORIOS**
 

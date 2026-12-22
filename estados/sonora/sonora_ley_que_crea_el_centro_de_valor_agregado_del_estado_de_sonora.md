@@ -3,9 +3,10 @@ title: Ley Que Crea el Centro de Valor Agregado del Estado de Sonora
 slug: sonora_ley_que_crea_el_centro_de_valor_agregado_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2021-03-04'
+last_reform: '2020-12-21'
 articles: 27
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/WyvXmpJQqwkSOqOSUOJC1nQfao7QEQT.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: publicado
@@ -459,7 +460,7 @@ A P E N D I C E
 
 LEY 174, B. O. No. 50, sección VI, de fecha 21 de diciembre de 2020.
 
-Í N D I C E
+ÍNDICE
 
 LEY QUE CREA EL CENTRO DE VALOR AGREGADO DEL ESTADO DE SONORA 10
 

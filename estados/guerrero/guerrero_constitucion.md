@@ -10,8 +10,32 @@ articles: 213
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=5126&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-10'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2026-11-03'
+  gazette: Periódico Oficial del Estado de Guerrero
+  decree: '243'
+  in_force: '2026-11-04'
+  articles:
+  - '6'
+  - '19'
+  - '61'
+  - '91'
+  - '179'
+  - '188'
+- published: '2026-11-03'
+  gazette: Periódico Oficial del Estado de Guerrero
+  decree: '256'
+  in_force: '2026-11-04'
+  articles:
+  - '2'
+  - '5'
+  - '6'
+  - '87'
+  - '139'
+  - '140'
+  - '171'
 ---
 
 # Constitución Política del Estado Libre y Soberano de Guerrero

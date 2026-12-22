@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-04'
 ---
 
 # Ley de Seguridad Privada del Estado Libre y Soberano de Puebla
@@ -670,6 +671,8 @@ Las multas que imponga la Secretaría de Seguridad Pública, deberán pagarse en
 
 De no realizarse el pago, una vez que hayan quedado firmes las multas, serán consideradas créditos fiscales a favor del erario estatal, las cuales se cobrarán por la Secretaría de Finanzas y Administración del Gobierno del Estado, a través del Procedimiento Administrativo de Ejecución, en términos del Código Fiscal para el Estado.
 
+*Párrafo reformado el 29/oct/2015.*
+
 *Párrafo adicionado el 31/dic/2024 y reformado el 17/oct/2025.*
 
 *Artículo adicionado el 18/jul/2017 y derogado el 31/dic/2024.*
@@ -774,7 +777,9 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los trece días del mes de marzo de dos mil catorce.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. LUIS MALDONADO VENEGAS.- Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma diversas disposiciones de la Ley de Seguridad Pública del Estado de Puebla, y de la Ley de Seguridad Privada del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el lunes 31 de marzo de 2014, Número 12, Segunda Sección, Tomo CDLXVII).
+## TRANSITORIOS
+
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma diversas disposiciones de la Ley de Seguridad Pública del Estado de Puebla, y de la Ley de Seguridad Privada del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el lunes 31 de marzo de 2014, Número 12, Segunda Sección, Tomo CDLXVII).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -782,7 +787,7 @@ SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo en la Cuatro Veces Heroica Puebla de Zaragoza, a los treinta y un días del mes de marzo de dos mil catorce.- Diputada Presidenta.- SUSANA DEL CARMEN RIESTRA PIÑA.- Rúbrica.- Diputado Vicepresidente.- JOSÉ GAUDENCIO VÍCTOR LEÓN CASTAÑEDA.- Rúbrica.- Diputado Secretario.- SERGIO SALOMÓN CÉSPEDES PEREGRINA.- Rúbrica.- Diputado Secretario.- JULIÁN RENDÓN TAPIA.- Rúbrica.- Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los treinta y un días del mes de marzo de dos mil catorce.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. LUIS MALDONADO VENEGAS.- Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona el Capítulo III al Título Sexto, con sus artículos 43 a 49, todos de la Ley de Seguridad Privada del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 18 de marzo de 2015, Número 12, Tercera Sección, Tomo CDLXXIX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona el Capítulo III al Título Sexto, con sus artículos 43 a 49, todos de la Ley de Seguridad Privada del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 18 de marzo de 2015, Número 12, Tercera Sección, Tomo CDLXXIX).**
 
 PRIMERO. El presente Decreto entrará en vigor al día hábil siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -822,7 +827,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente Disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintidós días del mes de octubre de dos mil quince. El Gobernador Constitucional del Estado. C. RAFAEL MORENO VALLE ROSAS. Rúbrica. El Encargado de Despacho de la Secretaría General de Gobierno. C. JORGE BENITO CRUZ BERMÚDEZ. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley de Seguridad Privada del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 18 de julio de 2017, Número 12, Cuarta Sección, Tomo DVII). PRIMERO. El presente Decreto entrará en vigor a los ciento ochenta días naturales siguientes a su publicación en el Periódico Oficial del Estado.
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley de Seguridad Privada del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 18 de julio de 2017, Número 12, Cuarta Sección, Tomo DVII). PRIMERO. El presente Decreto entrará en vigor a los ciento ochenta días naturales siguientes a su publicación en el Periódico Oficial del Estado.**
 
 SEGUNDO. Los prestadores de servicios autorizados, deberán solicitar al Centro Único de Evaluación y Control de Confianza del Estado de Puebla la programación para que su personal de nuevo ingreso o de permanencia, sea sometido a la evaluación de control de confianza, en un plazo no mayor a sesenta días.
 
@@ -854,7 +859,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, al primer día del mes de agosto de dos mil diecisiete. El Gobernador Constitucional del Estado. C. JOSÉ ANTONIO GALI FAYAD. Rúbrica. El Secretario General de Gobierno. C. DIÓDORO HUMBERTO CARRASCO ALTAMIRANO. Rúbrica. El Secretario de Seguridad Pública. C. JESÚS ROBERTO MORALES RODRÍGUEZ. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -884,7 +889,7 @@ EL GOBERNADOR SUBSTITUTO hará publicar y cumplir la presente disposición. Dada
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintiocho días del mes de junio de dos mil veinticuatro. El Gobernador Substituto del Estado Libre y Soberano de Puebla. LICENCIADO SERGIO SALOMÓN CÉSPEDES PEREGRINA. Rúbrica. El Secretario de Gobernación. CIUDADANO JAVIER AQUINO LIMÓN. Rúbrica. El Secretario de Seguridad Pública. C. DANIEL IVAN CRUZ LUNA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción VII del apartado B del artículo 27 y la fracción VIII Bis del artículo 30; se adiciona un último párrafo al artículo 38 y se deroga el artículo 39 Bis, todos de la Ley de Seguridad Privada del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el martes 31 de diciembre de 2024, Número 21, Sexta Sección, Tomo DXCVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción VII del apartado B del artículo 27 y la fracción VIII Bis del artículo 30; se adiciona un último párrafo al artículo 38 y se deroga el artículo 39 Bis, todos de la Ley de Seguridad Privada del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el martes 31 de diciembre de 2024, Número 21, Sexta Sección, Tomo DXCVI).**
 
 PRIMERO. El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 

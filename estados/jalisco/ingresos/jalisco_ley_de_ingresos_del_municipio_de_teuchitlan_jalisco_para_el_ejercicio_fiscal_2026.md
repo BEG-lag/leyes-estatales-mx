@@ -4,15 +4,14 @@ slug: jalisco_ley_de_ingresos_del_municipio_de_teuchitlan_jalisco_para_el_ejerci
 kind: ley
 jurisdiction: Jalisco
 last_reform: '2025-12-25'
-articles: 105
+articles: 106
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Ingresos/Ley%20de%20Ingresos%20del%20Municipio%20de%20Teuchitl%C3%A1n,%20Jalisco%20para%20el%20ejercicio%20fiscal%202026-300126.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2025-12-25'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Teuchitlán, Jalisco para el ejercicio fiscal 2026
@@ -2507,7 +2506,9 @@ V. Arrendamiento de inmuebles de dominio privado para anuncios permanentes, por 
 
 \$48.64 a \$92.48
 
-Artículos 78.- Se entiende por mercado municipal los edificios públicos adquiridos o construidos por la autoridad municipal destinados para alquilar locales a personas particulares para que en ellas se ejerzan las actividades licitas del comercio.
+###### Artículo 78.
+
+Se entiende por mercado municipal los edificios públicos adquiridos o construidos por la autoridad municipal destinados para alquilar locales a personas particulares para que en ellas se ejerzan las actividades licitas del comercio.
 
 Para la renta mensual que debe pagar cada locatario o concesionario de los predios de dominio privado, se clasificara con las siguientes categorías:
 

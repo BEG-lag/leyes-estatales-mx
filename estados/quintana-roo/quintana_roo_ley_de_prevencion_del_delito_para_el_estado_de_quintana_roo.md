@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-12-18'
 ---
 
 # Ley de Prevención del Delito para el Estado de Quintana Roo
@@ -282,7 +283,7 @@ Diputado Presidente: Diputado Secretario:
 
 Lic. Marilyn Rodríguez Marrufo Lic. Alondra Maribell Herrera Pavón
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 133 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 16 DE JULIO DE 2021.
 
@@ -340,7 +341,7 @@ Profra. Mildred Concepción Avila Vera. L.C.P. Cristina del Carmen Alcérreca Ma
 
 DECRETO 129 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 18 DE DICIEMBRE DE 2023
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO. El presente decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 

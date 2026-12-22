@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-10-07'
 ---
 
 # Ley de Seguridad Pública y Ciudadana del Estado de Tlaxcala
@@ -220,7 +221,7 @@ La participación social podrá llevarse a cabo a través de asambleas, foros, c
 
 ###### Artículo 10.
 
-El Estado y los municipios procurarán alcanzar los fines de la seguridad ciudadana desarrollando políticas públicas transversales, en materia de prevención social del delito con carácter integral, sobre las causas que generan la comisión de delitos y conductas antisociales, así́ como alentar la participación de la comunidad en la coproducción de la seguridad, para fomentar valores culturales y cívicos, que induzcan el respeto a la legalidad, preservar la convivencia, fortalecer la cohesión social e impulsar la protección de las víctimas.
+El Estado y los municipios procurarán alcanzar los fines de la seguridad ciudadana desarrollando políticas públicas transversales, en materia de prevención social del delito con carácter integral, sobre las causas que generan la comisión de delitos y conductas antisociales, así como alentar la participación de la comunidad en la coproducción de la seguridad, para fomentar valores culturales y cívicos, que induzcan el respeto a la legalidad, preservar la convivencia, fortalecer la cohesión social e impulsar la protección de las víctimas.
 
 #### CAPÍTULO II · ÁMBITO DE APLICACIÓN
 
@@ -604,7 +605,7 @@ I. Ejercer el mando de la policía municipal, en términos de la Constitución, 
 
 II. Proponer al Ayuntamiento la Estrategia Municipal de Seguridad Ciudadana, que deberá incluir un apartado relativo a la prevención de la violencia contra las mujeres y a la precaución razonable de seguridad en las comunidades con mayor incidencia de violencia;
 
-III. Proponer al Ayuntamiento el nombramiento de la persona titular de la Dirección de Seguridad Ciudadana, o su equivalente, previa consulta de los antecedentes de la persona aspirante que avalen su propuesta; asimismo, hará́́ lo propio tratándose de cualquier otro cargo directivo, ya sea operativo, técnico o administrativo, adscrito, dependiente o vinculado a las tareas de Seguridad Ciudadana, quienes además deberán ser certificados por el C3 y contar con una experiencia mínima comprobable de tres años como mando en cualquier institución de seguridad ciudadana;
+III. Proponer al Ayuntamiento el nombramiento de la persona titular de la Dirección de Seguridad Ciudadana, o su equivalente, previa consulta de los antecedentes de la persona aspirante que avalen su propuesta; asimismo, hará lo propio tratándose de cualquier otro cargo directivo, ya sea operativo, técnico o administrativo, adscrito, dependiente o vinculado a las tareas de Seguridad Ciudadana, quienes además deberán ser certificados por el C3 y contar con una experiencia mínima comprobable de tres años como mando en cualquier institución de seguridad ciudadana;
 
 IV. Ordenar que se realice oportunamente la inscripción de los integrantes de la policía municipal en el Registro Nacional de Personal de Seguridad Pública;
 
@@ -696,7 +697,7 @@ VI. Solicitar a las autoridades de Seguridad Ciudadana del Estado, a través de 
 
 VII. Colaborar y acatar los mecanismos contenidos en la implementación del Mando Coordinado durante el tiempo de vigencia;
 
-VIII. Llevar el control estadístico de las faltas al Bando de Policía y Gobierno, consistente en el estudio de datos cuantitativos de la población que incurrió́́ en una falta administrativa;
+VIII. Llevar el control estadístico de las faltas al Bando de Policía y Gobierno, consistente en el estudio de datos cuantitativos de la población que incurrió en una falta administrativa;
 
 IX. Vigilar y regular la vialidad de vehículos y peatones en las áreas urbanas del Municipio;
 
@@ -1060,7 +1061,7 @@ VIII. Auxiliar al Ministerio Público, a las autoridades judiciales y a las admi
 
 IX. Llevar a cabo la función de investigación de los delitos, en coadyuvancia, así como bajo la conducción y mando del Ministerio Público, en estricto apego a los principios de legalidad, objetividad, eficiencia, profesionalismo, honradez y respeto a los derechos humanos tutelados por la Constitución y en los Tratados Internacionales de los que el Estado Mexicano sea parte;
 
-X. Auxiliar a los Centros Penitenciarios en la vigilancia, control de ingresos y egresos y traslado de sentenciados y procesados, dentro y fuera del Estado, cuando así́ les sea ordenado;
+X. Auxiliar a los Centros Penitenciarios en la vigilancia, control de ingresos y egresos y traslado de sentenciados y procesados, dentro y fuera del Estado, cuando así les sea ordenado;
 
 XI. Auxiliar en la ejecución de las penas y medidas judiciales decretadas por las autoridades jurisdiccionales federales y estatales;
 
@@ -1160,7 +1161,7 @@ XIII. Llevar a cabo el proceso de detención de personas y aseguramiento de arma
 
 *REFORMADA, P.O. 07 DE OCTUBRE DE 2025*
 
-XIV. Dar vista a la Unidad de Asuntos Internos, sobre las faltas al régimen disciplinario y a los principios de actuación previstos en esta Ley, así́ como al Reglamento del Servicio Profesional de Carrera Policial de la Secretaría, en que incurran las personas integrantes de ésta;
+XIV. Dar vista a la Unidad de Asuntos Internos, sobre las faltas al régimen disciplinario y a los principios de actuación previstos en esta Ley, así como al Reglamento del Servicio Profesional de Carrera Policial de la Secretaría, en que incurran las personas integrantes de ésta;
 
 XV. Llevar a cabo las funciones y obligaciones establecidas en el Código Nacional de Procedimientos Penales, en todo caso otorgando y garantizando protección y auxilio a las víctimas del delito;
 
@@ -1184,7 +1185,7 @@ La Policía de Investigación e Inteligencia tendrá las atribuciones siguientes
 
 I. Recibir las denuncias sobre hechos que puedan ser constitutivos de delitos, cuando debido a las circunstancias del caso, aquellas que no puedan ser formuladas directamente ante el Ministerio Público, al que deberán informar de inmediato, así como de las diligencias practicadas y dejando de actuar, cuando este lo determine.
 
-Asimismo, deberá verificar la información de las denuncias recibidas, cuando no sean claras o la fuente no esté identificada, informando lo conducente al Ministerio Público para que le dé trámite legal o sea desechada;
+Asimismo, deberá verificar la información de las denuncias recibidas, cuando no sean claras o la fuente no esté identificada, informando lo conducente al Ministerio Público para que le dé trámite legal o sea desechada;
 
 II. Efectuar las detenciones en los casos del artículo 16 de la Constitución;
 
@@ -1194,7 +1195,7 @@ IV. Registrar de inmediato las detenciones en términos de las disposiciones apl
 
 V. Poner a disposición de las autoridades competentes, sin demora alguna, a las personas detenidas y los bienes que se encuentren bajo su custodia, observando en todo momento el cumplimiento de los plazos constitucionales y legales establecidos;
 
-VI. Preservar el lugar de los hechos y la integridad de los indicios, huellas o vestigios del hecho delictuoso, así́ como los instrumentos, objetos o productos del delito;
+VI. Preservar el lugar de los hechos y la integridad de los indicios, huellas o vestigios del hecho delictuoso, así como los instrumentos, objetos o productos del delito;
 
 VII. Cuando resulte necesario, fijar, señalar, levantar, embalar y entregar la evidencia física al Ministerio Público, conforme a las instrucciones de este y en términos de las disposiciones aplicables, actuando conforme al protocolo de primer respondiente;
 
@@ -1238,7 +1239,7 @@ XVII. Establecer líneas de investigación policial, a partir del análisis de l
 
 XVIII. Aplicar, en el ámbito de competencia, los procedimientos de intercambio de información policial, en términos de las disposiciones aplicables;
 
-XIX. Realizar los actos de investigación necesarios, que permitan el esclarecimiento de los hechos delictivos y la identidad de quien los cometió́́ o participó en su comisión, bajo el mando del Ministerio Público;
+XIX. Realizar los actos de investigación necesarios, que permitan el esclarecimiento de los hechos delictivos y la identidad de quien los cometió o participó en su comisión, bajo el mando del Ministerio Público;
 
 XX. Utilizar los conocimientos y herramientas científicas y técnicas en la investigación de los delitos;
 

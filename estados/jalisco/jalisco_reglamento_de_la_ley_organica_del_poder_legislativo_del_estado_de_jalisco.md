@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-18'
 ---
 
 # Reglamento de la Ley Orgánica del Poder Legislativo del Estado de Jalisco
@@ -4358,7 +4359,7 @@ DIPUTADA SECRETARIA DIPUTADA SECRETARIA
 
 IRMA VERÓNICA GONZÁLEZ OROZCO PRISCILA FRANCO BARBA
 
-TRANSITORIOS DEL DECRETO 28503/LXIII/21
+**TRANSITORIOS DEL DECRETO 28503/LXIII/21**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación.
 

@@ -1854,7 +1854,7 @@ Y para que se llegue al conoci miento (sic) de todos y se le dé el debido cumpl
 
 DADO en el Despacho del Poder Ejecutivo del Estado, el día veinticuatro del mes de Abril del año dos mil seis. Atentamente- "SUFRAGIO EFECTIVO. NO REELECCIÓN".- La Gobernadora del Estado.- AMALIA D. GARCÍA MEDINA. El Secretario General de Gobierno.- LUIS GERARDO ROMO FONSECA. Rúbricas.
 
-ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.
+**ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.**
 
 PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (29 DE ABRIL DE 2006) PUBLICACIÓN ORIGINAL.
 

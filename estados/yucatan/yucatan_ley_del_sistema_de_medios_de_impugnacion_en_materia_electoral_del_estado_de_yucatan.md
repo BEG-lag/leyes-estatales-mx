@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-07-28'
 ---
 
 # Ley del Sistema de Medios de Impugnación en Materia Electoral del Estado de Yucatán
@@ -1260,7 +1261,7 @@ Artículo cuarto. Se reforma la fracción X y se adiciona la fracción XI, recor
 
 Artículo quinto. Se reforman el párrafo primero del inciso a), el párrafo primero del inciso b), el párrafo primero del inciso c) y el párrafo primero del inciso d) y se adiciona un último párrafo, al artículo único del Decreto 169/2026, que determina el número de regidurías que integrarán los 106 ayuntamientos de los municipios del estado de Yucatán, para el ejercicio constitucional 2027-2030, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor
 

@@ -3,7 +3,7 @@ title: Ley para la promoción, apoyo y protección a la lactancia materna con le
 slug: zacatecas_ley_para_la_promocion_apoyo_y_proteccion_a_la_lactancia_materna_con_leche_humana_56798dc6
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2024-05-30'
+last_reform: '2024-05-29'
 articles: 31
 source: https://www.congresozac.gob.mx/65/ley&cual=373&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

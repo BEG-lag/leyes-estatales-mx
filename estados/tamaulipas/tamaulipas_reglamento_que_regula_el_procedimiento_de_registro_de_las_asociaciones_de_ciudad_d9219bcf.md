@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2019-09-11'
 ---
 
 # Reglamento que Regula el Procedimiento de Registro de las Asociaciones de Ciudadanos, como Agrupaciones Políticas Estatales en Tamaulipas
@@ -480,7 +481,7 @@ Anexo 4 | DEPPA-APE | Dirección Ejecutiva de Prerrogativas, Partidos y Agrupaci
 
 \| RM-6 | Revisión de Manifestaciones Formales de Afiliación-Manifestaciones de afiliación requisitadas.
 
-EMBLEMA DE LA ASOCIACIÓNEMBLEMA DE LA ASOCIACIÓN
+EMBLEMA DE LA ASOCIACIÓN
 
 ANEXO 1
 
@@ -546,7 +547,9 @@ ANEXO 2
 
 APE-MA
 
-[Emblema de la asociación][Emblema de la asociación](1) Número de manifestación: \_\_\_\_\_.(1) Número de manifestación: \_\_\_\_\_.
+[Emblema de la asociación]
+
+(1) Número de manifestación: \_\_\_\_\_.
 
 (2) [Nombre preliminar de la agrupación política en formación]
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-10-06'
 ---
 
 # Ley de Protección Civil del Estado de Hidalgo
@@ -1144,7 +1145,7 @@ VIII Bis.- La suspensión parcial o total de actividades que provoquen Riesgo In
 
 IX.- Las demás que en materia de protección civil determinen las disposiciones reglamentarias y la legislación aplicable, tendientes a evitar que se generen o sigan causándose daños.
 
-Cuando se apliquen las medidas de seguridad previstas anteriormente, se precisará su temporalidad y, en su caso, las acciones para su suspensión.
+Cuando se apliquen las medidas de seguridad previstas anteriormente, se precisará su temporalidad y, en su caso, las acciones para su suspensión.
 
 ###### Artículo 78.
 

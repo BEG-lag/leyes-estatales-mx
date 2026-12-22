@@ -3,7 +3,7 @@ title: Ley de Bienes del Estado de Chihuahua
 slug: chihuahua_ley_de_bienes_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2011-05-14'
+last_reform: '2024-02-21'
 articles: 109
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1418.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -1316,7 +1316,7 @@ ARTÍCULO SEGUNDO.- Se reforman los artículos 85; 87, párrafo primero; y 91 p�
 
 ARTÍCULO TERCERO.- Se reforma el artículo 22, párrafo tercero de la Ley de Bienes del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor a los treinta días naturales siguientes de la fecha de su publicación en el Periódico Oficial del Estado.
 
@@ -1406,4 +1406,4 @@ CAPÍTULO II DE LOS MEDIOS DE DEFENSA | 109
 
 TRANSITORIOS | DEL PRIMERO AL SÉPTIMO
 
-TRANSITORIOS DEL DECRETO LXVI/EXLEY/1048/2021 XIII P.E. | DEL PRIMERO AL DÉCIMOTERCERO
+**TRANSITORIOS DEL DECRETO LXVI/EXLEY/1048/2021 XIII P.E. | DEL PRIMERO AL DÉCIMOTERCERO**

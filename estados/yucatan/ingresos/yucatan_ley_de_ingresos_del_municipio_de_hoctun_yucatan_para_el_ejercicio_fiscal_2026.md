@@ -3,13 +3,14 @@ title: Ley de Ingresos del Municipio de Hoctún, Yucatán, para el Ejercicio Fis
 slug: yucatan_ley_de_ingresos_del_municipio_de_hoctun_yucatan_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Yucatán
-last_reform: '2025-12-23'
+last_reform: '2025-12-31'
 articles: 16
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/f6459a_HOCT%C3%9AN.docx
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Hoctún, Yucatán, para el Ejercicio Fiscal 2026
@@ -278,7 +279,7 @@ De igual manera, el Ayuntamiento de Hoctún, Yucatán podrá establecer programa
 
 Artículo único.- Para poder percibir aprovechamientos vía infracciones por faltas administrativas, el ayuntamiento deberá contar con los reglamentos municipales respectivos, los que establecerán los montos de las sanciones correspondientes.
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero. Este decreto y las leyes contenidas en él, entrarán en vigor el día primero de enero del año dos mil veintiséis, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán, y tendrán vigencia hasta el treinta y uno de diciembre del mismo año.
 

@@ -3,13 +3,14 @@ title: Ley de Justicia Alternativa del Estado de Chihuahua
 slug: chihuahua_ley_de_justicia_alternativa_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2018-09-05'
+last_reform: '2018-09-12'
 articles: 65
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1051.doc
 publisher: H. Congreso del Estado de Chihuahua
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
+audit_note: 'La Ley General de Mecanismos Alternativos de Solución de Controversias (DOF 26-01-2024) dio un año a los congresos locales para actualizar sus leyes; si no lo hicieron, la ley general se aplica de manera directa (transitorios Tercero y Cuarto). No se encontró una actualización de este texto posterior a esa fecha: confirma qué rige.'
 ---
 
 # Ley de Justicia Alternativa del Estado de Chihuahua
@@ -660,7 +661,7 @@ Publicado en el Periódico Oficial del Estado No. 15 del 22 de febrero de 2017
 
 ARTÍCULO QUINCUAGÉSIMO PRIMERO.- Se reforma el artículo 62, primer párrafo, fracción II de la Ley de Justicia Alternativa del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, de conformidad a lo dispuesto por el último párrafo del artículo 202 de la Constitución Política del Estado de Chihuahua.
 
@@ -734,6 +735,6 @@ Capítulo Cuarto Recursos | 64 y 65
 
 TRANSITORIOS | PRIMERO Y SEGUNDO
 
-TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.E. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.E. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0874/2018 XVII P.E. | DEL PRIMERO AL SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0874/2018 XVII P.E. | DEL PRIMERO AL SEXTO**

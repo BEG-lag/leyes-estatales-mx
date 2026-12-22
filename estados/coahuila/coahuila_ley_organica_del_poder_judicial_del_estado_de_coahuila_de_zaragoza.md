@@ -3,7 +3,7 @@ title: Ley Orgánica del Poder Judicial del Estado de Coahuila de Zaragoza
 slug: coahuila_ley_organica_del_poder_judicial_del_estado_de_coahuila_de_zaragoza
 kind: ley
 jurisdiction: Coahuila
-last_reform: '2026-04-28'
+last_reform: '2025-07-18'
 articles: 143
 source: https://congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa61.docx
 publisher: H. Congreso del Estado de Coahuila de Zaragoza
@@ -1658,7 +1658,7 @@ XII. Las demás que sean necesarias para el cumplimiento de su objeto.
 
 Integración del Observatorio Judicial. Para la conformación de los órganos que integran el Observatorio, se convocará a organizaciones de los sectores privado, social y académico de la entidad para que, previa aceptación, a través de sus representantes se incorporen de manera honorífica, hasta por tres años, a los cargos que correspondan, por lo que no percibirán remuneración alguna.
 
-En dicha integración se buscará la representación equitativa de las organizaciones que podrán ser:
+En dicha integración se buscará la representación equitativa de las organizaciones que podrán ser:
 
 I. Universidades;
 

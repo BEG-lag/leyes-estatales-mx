@@ -8,11 +8,15 @@ articles: 39
 source: https://www.congresocdmx.gob.mx/archivo-e802953454d1d082a5a45361c150dbf73d1e6c8d.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
+congress_last_reform: '2019-12-24'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley por la que se Crea el Banco de ADN para Uso Forense de la Ciudad de México
+
+#### CAPÍTULO I · Disposiciones Generales
 
 ###### Artículo 1.
 
@@ -172,9 +176,7 @@ VII. Capacitar al Personal para la toma de muestras del ADN.
 
 Las autoridades y personas servidoras públicas que intervengan en la obtención de las muestras, captura, ingreso, envío, recepción, manejo, consulta o actualización de la información que integra el Banco de Perfiles Genéticos, deberán adoptar las medidas necesarias para mantener exactos, completos, correctos, actualizados y confidenciales, los datos personales en su posesión.
 
-C A P Í T U L O I I
-
-A d m i n i s t r a c i ó n y O p e r a c i ó n d e l B a n c o d e P e r f i l e s G e n é t i c o s
+#### CAPÍTULO II · Administración y Operación del Banco de Perfiles Genéticos
 
 ###### Artículo 11.
 
@@ -220,7 +222,7 @@ I. La información de las personas servidoras públicas que forman parte de las 
 
 II. La información de las personas prestadoras de servicios de seguridad privada.
 
-C A P Í T U L O I I I O b t e n c i ó n y P r o c e s a m i e n t o d e M u e s t r a s
+#### CAPÍTULO III · Obtención y Procesamiento de Muestras
 
 ###### Artículo 17.
 
@@ -272,7 +274,7 @@ La Fiscalía General será la responsable de recabar las muestras y la obtenció
 
 La Secretaría de Seguridad Ciudadana será la responsable de generar las condiciones para la toma de muestras y su procesamiento de su personal, en términos de lo que establecen la Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados, y la Ley Nacional del Registro de Detenciones, así como los lineamientos, protocolos y procedimientos que al efecto establezca la Coordinación Interinstitucional.
 
-C A P Í T U L O I V U s o d e l a i n f o r m a c i ó n
+#### CAPÍTULO IV · Uso de la información
 
 ###### Artículo 25.
 
@@ -300,7 +302,7 @@ V. Que se conozca su margen de error potencial, y
 
 VI. Que existan protocolos o lineamientos que controlen su aplicación.
 
-C A P Í T U L O V A l m a c e n a m i e n t o y c a n c e l a c i ó n d e l a i n f o r m a c i ó n
+#### CAPÍTULO V · Almacenamiento y cancelación de la información
 
 ###### Artículo 28.
 
@@ -310,7 +312,7 @@ a) La Base de Datos de Información Vigente, que comprenderá los registros que 
 
 b) La Base de Datos de Información Histórica, en la que obrarán los registros cuya prescripción haya ocurrido, aquellos que pertenezcan a personas fallecidas y aquellos que por mandato judicial sean remitidos a la misma.
 
-C A P Í T U L O V I P r o t e c c i ó n d e l a i n f o r m a c i ó n
+#### CAPÍTULO VI · Protección de la información
 
 ###### Artículo 29.
 
@@ -334,7 +336,7 @@ La información del Banco de Perfiles Genéticos será considerada de carácter 
 
 Los registros del Banco de Perfiles Genéticos se conservarán de modo inviolable e inalterable.
 
-C A P Í T U L O V I I V i n c u l a c i ó n y c o n v e n i o s d e c o l a b o r a c i ó n
+#### CAPÍTULO VII · Vinculación y convenios de colaboración
 
 ###### Artículo 34.
 
@@ -344,7 +346,7 @@ La Fiscalía General podrá celebrar convenios de colaboración con la Fiscalía
 
 La Coordinación Interinstitucional podrá suscribir convenios de colaboración con otras instituciones de la Federación o de las demás entidades federativas a efecto de intercambiar experiencias, conocimientos en la materia de la presente Ley.
 
-C A P Í T U L O V I I I R e p o n s a b i l i d a d e s y s a n c i o n e s
+#### CAPÍTULO VIII · Reponsabilidades y sanciones
 
 ###### Artículo 36.
 
@@ -370,7 +372,7 @@ III. Divulguen el contenido de los registros o los divulguen o usen indebidament
 
 IV. Alteren, oculten o destruyan la información contenida en los registros.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. Publíquese el presente decreto en la Gaceta Oficial de la Ciudad de México y en el sitio web del Congreso de la Ciudad de México para su mayor difusión.
 

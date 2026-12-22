@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-12-30'
+audit_note: 'La Ley General de Mecanismos Alternativos de Solución de Controversias (DOF 26-01-2024) dio un año a los congresos locales para actualizar sus leyes; si no lo hicieron, la ley general se aplica de manera directa (transitorios Tercero y Cuarto). No se encontró una actualización de este texto posterior a esa fecha: confirma qué rige.'
 ---
 
 # Ley de Mecanismos Alternativos para la Solución de Controversias para el Estado de Nuevo León
@@ -612,7 +614,7 @@ Si no hubiera convenio sobre el objeto total o parcial de la mediación, y si un
 
 ###### Artículo 46.
 
-La conciliación se desarrollará en los mismos términos previstos para la mediación; sin embargo, a diferencia de esta, el facilitador estará́ autorizado para proponer soluciones basadas en escenarios posibles y discernir los más idóneos para las partes, con respeto a los principios de esta Ley.
+La conciliación se desarrollará en los mismos términos previstos para la mediación; sin embargo, a diferencia de esta, el facilitador estará autorizado para proponer soluciones basadas en escenarios posibles y discernir los más idóneos para las partes, con respeto a los principios de esta Ley.
 
 El facilitador podrá proponer la alternativa que considere más viable para la solución de la controversia, siendo decisión de las partes el adoptarlas o no.
 

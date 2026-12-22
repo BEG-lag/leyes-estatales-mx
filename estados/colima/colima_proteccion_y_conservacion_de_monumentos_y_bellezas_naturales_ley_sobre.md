@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1931-09-19'
 ---
 
 # Ley Sobre Protección y Conservación de Monumentos y Bellezas Naturales

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-10-03'
 ---
 
 # Ley de Planeacion del Estado y Municipios del Estado de San Luis Potosi
@@ -530,7 +531,7 @@ El Sistema de Indicadores de la Gestión Pública Municipal, será definido por 
 
 *REFORMADO P.O. 23 JUNIO DE 2025*
 
-Adicionalmente, los planes y programas tanto estatales como municipales, deberán ser evaluados en cuanto a la inclusión de la perspectiva de género, de acuerdo con los criterios y lineamientos que emita la Secretaría de las Mujeres e Igualdad Sustantiva, con base en la información que genere el Banco Estatal de Indicadores de Género.
+Adicionalmente, los planes y programas tanto estatales como municipales, deberán ser evaluados en cuanto a la inclusión de la perspectiva de género, de acuerdo con los criterios y lineamientos que emita la Secretaría de las Mujeres e Igualdad Sustantiva, con base en la información que genere el Banco Estatal de Indicadores de Género.
 
 ###### ARTICULO 30.
 
@@ -780,7 +781,7 @@ SEGUNDO. Se derogan todas aquellas disposiciones que contravengan lo dispuesto e
 
 P.O. 23 DE JUNIO DE 2025
 
-PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 

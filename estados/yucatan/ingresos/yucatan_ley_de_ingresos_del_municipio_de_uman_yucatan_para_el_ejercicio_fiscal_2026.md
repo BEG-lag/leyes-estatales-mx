@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-31'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Umán, Yucatán, para el Ejercicio Fiscal 2026
@@ -588,7 +590,21 @@ VALOR UNITARIO POR M2 | \$ 490.00 | \$1,060.00 | \$1,610.00 | \$1,790.00 | \$910
 
 Definición de los criterios del Estado de conservación:
 
-Construcción sin acabados o con acabados deteriorados y/o sin cultura o con pintura deteriorada y/o con estructuras deterioradas.M = MaloConstrucción con pintura y acabados con desgastes que no comprometen la estructuraR = RegularConstrucción con acabados de pintura conservados sin deterioro y desgaste menoresB = BuenoConstrucción con restauración estimada de hasta 3 añosN = NuevoConstrucción sin acabados o con acabados deteriorados y/o sin cultura o con pintura deteriorada y/o con estructuras deterioradas.M = MaloConstrucción con pintura y acabados con desgastes que no comprometen la estructuraR = RegularConstrucción con acabados de pintura conservados sin deterioro y desgaste menoresB = BuenoConstrucción con restauración estimada de hasta 3 añosN = Nuevo
+Construcción sin acabados o con acabados deteriorados y/o sin cultura o con pintura deteriorada y/o con estructuras deterioradas.
+
+M = Malo
+
+Construcción con pintura y acabados con desgastes que no comprometen la estructura
+
+R = Regular
+
+Construcción con acabados de pintura conservados sin deterioro y desgaste menores
+
+B = Bueno
+
+Construcción con restauración estimada de hasta 3 años
+
+N = Nuevo
 
 TABLA DE ESPECIFICACIONES Y VALORES UNITARIOS DE CONSTRUCCION ES TIPO DE MODERNO (MENOS DE 50 AÑOS) TABLA (B)
 
@@ -2528,7 +2544,7 @@ Son ingresos extraordinarios los empréstitos, los subsidios o aquellos que el M
 
 Artículo único.- Para poder percibir aprovechamientos vía infracciones por faltas administrativas, el Ayuntamiento deberá contar con los reglamentos municipales respectivos, los que establecerán los montos de las sanciones correspondientes.
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero. Este decreto y las leyes contenidas en él, entrarán en vigor el día primero de enero del año dos mil veintiseis, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán, y tendrán vigencia hasta el treinta y uno de diciembre del mismo año.
 

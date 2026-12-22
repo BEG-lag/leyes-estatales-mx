@@ -3,13 +3,14 @@ title: Ley del Servicio de Administración Tributaria
 slug: sinaloa_ley_del_servicio_de_administracion_tributaria
 kind: ley
 jurisdiction: Sinaloa
-last_reform: '2018-04-01'
+last_reform: '2017-12-22'
 articles: 41
 source: https://gaceta.congresosinaloa.gob.mx:3001/pdfs/leyes/Leyword_89.docx
 publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-12-22'
 ---
 
 # Ley del Servicio de Administración Tributaria
@@ -673,5 +674,3 @@ GONZALO GÓMEZ FLORES
 El Secretario de Administración y Finanzas
 
 CARLOS GERARDO ORTEGA CARRICARTE
-
-\---------------------------------------------------

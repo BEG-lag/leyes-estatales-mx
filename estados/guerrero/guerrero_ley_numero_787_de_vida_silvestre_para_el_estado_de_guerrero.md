@@ -1344,7 +1344,7 @@ XXII.- Exportar o importar ejemplares, partes o derivados de la vida silvestre, 
 
 XXIII.- Realizar actos que contravengan las disposiciones de trato digno y respetuoso a la fauna silvestre, establecidas en la presente Ley y en las disposiciones que de ella se deriven.
 
-*REFORMADO SEGUNDO PÁRRAFO, P.O. No. 33, FECHA MARTES 25 DE ABRIL DE*
+*REFORMADO SEGUNDO PÁRRAFO, P.O. No. 33, FECHA MARTES 25 DE ABRIL DE 2017*
 
 Se consideran infractores no sólo las personas que hayan participado en su comisión, sino también quienes hayan participado en su preparación o en su encubrimiento.
 

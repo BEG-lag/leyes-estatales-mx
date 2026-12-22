@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2000-06-28'
 ---
 
 # Ley de Autonomía de la Universidad Veracruzana
@@ -39,6 +40,8 @@ Se crea una Junta de Gobierno integrada por nueve miembros que tendrá las atrib
 I. Designar al Rector;
 
 II. Designar un Rector interino, en las ausencias del titular mayores de tres meses;
+
+. 1
 
 III. Designar un Rector sustituto en caso de muerte, incapacidad definitiva o renuncia del titular;
 
@@ -90,6 +93,8 @@ VI. No ser ministro de algún culto religioso;
 
 VII. No ser dirigente de partido político alguno, y
 
+. 2
+
 VIII. No haber ocupado puestos directivos en la Universidad en los tres años anteriores.
 
 El cargo de miembro de la Junta de Gobierno será honorífico. En ningún caso habrá la posibilidad de reelección.
@@ -136,6 +141,8 @@ SEGUNDO. A partir de la integración de la Junta de Gobierno, ésta contará con
 
 TERCERO. El primer Rector electo bajo el régimen de autonomía iniciará su periodo el primer día hábil del mes de septiembre de 1997, protestando su encargo ante el Consejo Universitario General en sesión solemne.
 
+. 3
+
 CUARTO. El Consejo Universitario General en pleno designará a los integrantes de la primera Junta de Gobierno, los cuales serán propuestos por las instancias siguientes:
 
 I. El Gobernador de estado;
@@ -166,7 +173,11 @@ SEXTO. Se derogan todas las disposiciones legales que se opongan a la presente l
 
 DADA EN EL SALON DE SESIONES DE LA H. LVII LEGISLATURA DEL ESTADO, EN LA CIUDAD DE XALAPA-ENRIQUEZ, VERACRUZ A LOS VEINTIOCHO DIAS DEL MES DE NOVIEMBRE DE MIL NOVECIENTOS NOVENTA Y SEIS.-OMAR MANZUR ASSAD, DIPUTADO PRESIDENTE.-RUBRICA.-BERNARDO CESSA CAMACHO, DIPUTADO SECRETARIO.- RUBRICA”
 
-EN CUMPLIMIENTO DE LO DISPUESTO POR LA FRACCION I DEL ARTICULO 87 DE LA CONSTITUCION POLITICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ-LLAVE, Y PARA SU DEBIDA PUBLICACION Y OBSERVANCIA, EXPIDO EL PRESENTE DECRETO EN LA RESIDENCIA DEL PODER EJECUTIVO ESTATAL, EN LA CIUDAD DE XALAPA-ENRIQUEZ, VERACRUZ, A LOS VEINTIOCHO DIAS DEL MES DE NOVIEMBRE DE MIL NOVECIENTOS NOVENTA Y SEIS.
+EN CUMPLIMIENTO DE LO DISPUESTO POR LA FRACCION I DEL ARTICULO 87 DE LA CONSTITUCION POLITICA DEL ESTADO LIBRE Y SOBERANO DE VERACRUZ-LLAVE, Y PARA SU DEBIDA PUBLICACION Y OBSERVANCIA, EXPIDO EL PRESENTE DECRETO EN LA RESIDENCIA DEL PODER EJECUTIVO ESTATAL, EN LA CIUDAD DE XALAPA-ENRIQUEZ,
+
+. 4
+
+VERACRUZ, A LOS VEINTIOCHO DIAS DEL MES DE NOVIEMBRE DE MIL NOVECIENTOS NOVENTA Y SEIS.
 
 PATRICIO CHIRINOS CALERO GOBERNADOR CONSTITUCIONAL DEL ESTADO
 
@@ -181,3 +192,5 @@ Artículo primero. La presente ley entrará en vigor al día siguiente de su pub
 Artículo segundo. Se derogan todas las disposiciones que se opongan a lo previsto por esta ley.
 
 Artículo tercero. Para los efectos del artículo 3° de la presente ley y para el ejercicio presupuestal del año 2000 las aportaciones que otorguen en forma concurrente el Gobierno Federal y el Gobierno del Estado se determinará en el convenio que al efecto se suscriba, en el que precisará los rubros y montos de dichas aportaciones, con la participación de la Universidad Veracruzana y tomando como base el convenio suscrito por dichas autoridades para el ejercicio presupuestal de 1999, conforme a lo dispuesto por la Ley para la Coordinación de la Educación Superior y la Ley de Educación para el estado de Veracruz-Llave.
+
+. 5

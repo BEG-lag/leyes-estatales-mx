@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2018-09-29'
 ---
 
 # Ley de Patrimonio del Estado de Colima y sus Municipio
@@ -1218,7 +1219,7 @@ CUARTO. En tanto se expiden los reglamentos, acuerdos, decretos, protocolos y li
 
 QUINTO. Las concesiones, autorizaciones o permisos que se encuentren en trámite a la fecha de entrada en vigor de la presente Ley, serán resueltos conforme a lo dispuesto por la Ley del Patrimonio del Estado de Colima o la Ley del Patrimonio Municipal para el Estado de Colima vigentes con anterioridad a la entrada en vigor de la presente Ley, respectivamente.
 
-**T R A N S I T O R I O**
+**TRANSITORIO**
 
 UNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Colima".
 

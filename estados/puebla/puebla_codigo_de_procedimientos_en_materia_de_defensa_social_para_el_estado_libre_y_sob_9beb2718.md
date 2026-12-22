@@ -4,15 +4,15 @@ slug: puebla_codigo_de_procedimientos_en_materia_de_defensa_social_para_el_estad
 kind: codigo
 jurisdiction: Puebla
 last_reform: '2016-03-17'
-articles: 454
+articles: 456
 source: https://ojp.puebla.gob.mx/media/k2/attachments/Codigo_Procedimiento_Materia_de_Defensa_Social_del_Estado17032016.pdf
 publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2016-03-17'
+superseded_by: Código Nacional de Procedimientos Penales
+audit_note: El Código Nacional de Procedimientos Penales (DOF 05-03-2014, transitorio Tercero) abrogó los códigos procesales penales de los estados para los procedimientos iniciados desde su entrada en vigor, a más tardar el 18-06-2016. Este texto sólo puede aplicar a asuntos anteriores. Además, el código procesal penal del estado (Periódico Oficial, 21-02-2011, transitorio Tercero) lo abrogó de forma gradual, con término el 17-06-2016.
 ---
 
 # Código de Procedimientos en Materia de Defensa Social para el Estado Libre y Soberano de Puebla
@@ -607,7 +607,7 @@ Los periodos de instrucción y de juicio constituyen el proceso de defensa socia
 
 ###### Artículo 54.
 
-Dentro de los períodos de instrucción y de juicio, el Ministerio Público ejercerá las funciones que le encomienda la fracción III del artículo
+Dentro de los períodos de instrucción y de juicio, el Ministerio Público ejercerá las funciones que le encomienda la fracción III del artículo 51.
 
 ###### Artículo 54 Bis.
 
@@ -1965,7 +1965,9 @@ En caso de que en la averiguación previa se determine el no ejercicio de la acc
 
 Los concesionarios, permisionarios y demás titulares de los medios o sistemas susceptibles de intervención, deberán colaborar con la autoridad competente para el desahogo de dichas diligencias, conforme a la normatividad aplicable y en términos de la orden judicial correspondiente.
 
-Artículo 172 Doudecies Los servidores públicos que intervengan comunicaciones privadas sin la autorización judicial correspondiente o que la realicen en términos distintos a los autorizados, serán sancionados conforme a las leyes aplicables. De igual manera, se sancionará a los servidores públicos que participen en estos procesos de investigación, que revelen, divulguen o utilicen en forma indebida o en perjuicio de otro la información o las imágenes obtenidas durante la intervención de comunicaciones privadas, autorizadas o no.
+###### Artículo 172 Doudecies.
+
+Los servidores públicos que intervengan comunicaciones privadas sin la autorización judicial correspondiente o que la realicen en términos distintos a los autorizados, serán sancionados conforme a las leyes aplicables. De igual manera, se sancionará a los servidores públicos que participen en estos procesos de investigación, que revelen, divulguen o utilicen en forma indebida o en perjuicio de otro la información o las imágenes obtenidas durante la intervención de comunicaciones privadas, autorizadas o no.
 
 ##### SECCIÓN SÉPTIMA · PRESUNCIONES
 
@@ -3853,7 +3855,9 @@ El procedimiento de mediación en delitos que se persiguen de oficio concluirá 
 
 ##### SECCIÓN TERCERA · CONVENIO
 
-Artículo 406264 El convenio derivado del procedimiento de mediación, que pretenda terminar con las posibilidades de prosecución procesal, surtirá los siguientes efectos:
+###### Artículo 406.
+
+El convenio derivado del procedimiento de mediación, que pretenda terminar con las posibilidades de prosecución procesal, surtirá los siguientes efectos:
 
 I. Al momento de la suscripción del convenio y hasta el día siguiente del plazo convenido para su cumplimiento, suspenderá la tramitación procesal;
 
@@ -3961,7 +3965,9 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Heroica Puebla de Zaragoza, al día uno del mes de agosto del año dos mil dos. El Gobernador Constitucional del Estado. LICENCIADO MELQUÍADES MORALES FLORES- Rúbrica. El Secretario de Gobernación. MAESTRO EN DERECHO CARLOS ARREDONDO CONTRERAS. Rúbrica.
 
-(Del Decreto del H. Congreso del Estado, por virtud del cual adiciona el Capítulo Séptimo denominado “mediación”, con los artículos del 395 al 409, al Libro Segundo del Código de procedimientos en Materia de Defensa Social del Estado Libre y Soberano de Puebla, publicado en el Periódico Oficial del Estado el 18 de diciembre de 2002) Artículo primero. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+## TRANSITORIOS
+
+**(Del Decreto del H. Congreso del Estado, por virtud del cual adiciona el Capítulo Séptimo denominado “mediación”, con los artículos del 395 al 409, al Libro Segundo del Código de procedimientos en Materia de Defensa Social del Estado Libre y Soberano de Puebla, publicado en el Periódico Oficial del Estado el 18 de diciembre de 2002) Artículo primero. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 Artículo segundo. Se derogan todas las disposiciones que contravengan lo establecido en el presente Decreto.
 
@@ -3969,7 +3975,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Heroica Puebla de Zaragoza, a los seis días del mes de diciembre del año dos mil dos. El Gobernador Constitucional del Estado. LICENCIADO MELQUÍADES MORALES FLORES- Rúbrica. El Secretario de Gobernación. MAESTRO EN DERECHO CARLOS ARREDONDO CONTRERAS. Rúbrica.
 
-(Del Decreto por virtud del cual se reforman y adicionan diversas disposiciones del Código de Procedimientos en Materia de Defensa Social para el Estado Libre y Soberano de Puebla, Publicado en el Periódico oficial el 21 de enero de 2004) Artículo primero. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del Decreto por virtud del cual se reforman y adicionan diversas disposiciones del Código de Procedimientos en Materia de Defensa Social para el Estado Libre y Soberano de Puebla, Publicado en el Periódico oficial el 21 de enero de 2004) Artículo primero. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 Artículo segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 

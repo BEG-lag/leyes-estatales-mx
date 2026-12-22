@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2018-11-30'
 ---
 
 # Ley para el Desarrollo y Protección Social de los Periodistas del Estado de Baja California
@@ -370,7 +371,7 @@ ARTÍCULO 19.- Fue reformado por Decreto No. 524, publicado en el Periódico Ofi
 
 ARTÍCULO UNICO TRANSITORIO DEL DECRETO No. 524, POR EL QUE SE DEROGAN LAS FRACCIONES II Y V DEL ARTÍCULO 19, PUBLICADO EN EL PERIÓDICO OFICIAL No. 40, TOMO CXX, DE FECHA 13 DE SEPTIEMBRE DE 2013, EXPEDIDO POR LA H. XX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSÉ GUADALUPE OSUNA MILLÁN 2007-2013.
 
-**T R A N S I T O R I O**
+**TRANSITORIO**
 
 ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

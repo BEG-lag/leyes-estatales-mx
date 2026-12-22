@@ -15,6 +15,9 @@ audit_date: '2026-12-19'
 congress_source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/10/AYj_yRdRTp33Ll6xgFzqCkF9bbYdO_B.doc
 corrected_articles:
 - '222'
+numbering_gaps:
+  missing: 1
+  duplicated: 1
 ---
 
 # Código Civil para el Estado de Sonora

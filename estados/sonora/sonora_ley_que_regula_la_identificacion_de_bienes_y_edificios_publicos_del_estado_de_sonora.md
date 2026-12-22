@@ -3,13 +3,15 @@ title: Ley que Regula la Identificacion de Bienes y Edificios Publicos del Estad
 slug: sonora_ley_que_regula_la_identificacion_de_bienes_y_edificios_publicos_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2011-11-29'
+last_reform: '2011-11-10'
 articles: 11
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/Ak70qBXYNVF7QV7lMTy26JwvdyXnPfn.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2011-11-29'
 ---
 
 # Ley que Regula la Identificacion de Bienes y Edificios Publicos del Estado de Sonora
@@ -90,7 +92,7 @@ LEY 160, B. O. 50, sección III, de fecha 23 de junio de 2011.
 
 Decreto 137, B. O. 38, sección I, de fecha 10 de noviembre de 2011, que adiciona un artículo 11.
 
-I N D I C E
+INDICE
 
 LEY QUE REGULA LA IDENTIFICACIÓN DE BIENES Y EDIFICIOS PÚBLICOS
 

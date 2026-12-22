@@ -3,7 +3,7 @@ title: Ley Orgánica del Instituto Municipal de Investigación y Planeación del
 slug: chihuahua_ley_organica_del_instituto_municipal_de_investigacion_y_planeacion_del_mpio_de_juarez_chih
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2006-01-04'
+last_reform: '2013-11-20'
 articles: 18
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/133.doc
 publisher: H. Congreso del Estado de Chihuahua

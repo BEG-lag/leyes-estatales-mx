@@ -3,7 +3,7 @@ title: Ley que Crea el Instituto Queretano del Emprendimiento y la Innovación
 slug: queretaro_ley_que_crea_el_instituto_queretano_del_emprendimiento_y_la_innovacion
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2025-01-01'
+last_reform: '2024-09-27'
 articles: 19
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-095.pdf
 publisher: Legislatura del Estado de Querétaro

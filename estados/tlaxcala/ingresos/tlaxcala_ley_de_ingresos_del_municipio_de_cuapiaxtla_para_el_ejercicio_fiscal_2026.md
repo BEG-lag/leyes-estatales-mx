@@ -3,15 +3,14 @@ title: Ley de Ingresos del Municipio de Cuapiaxtla, para el ejercicio fiscal 202
 slug: tlaxcala_ley_de_ingresos_del_municipio_de_cuapiaxtla_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Tlaxcala
-articles: 78
+last_reform: '2025-11-07'
+articles: 79
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/m11.docx
 publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Cuapiaxtla, para el ejercicio fiscal 2026
@@ -180,7 +179,37 @@ Ingresos por Venta de Bienes y Prestación de Servicios de los Poderes Legislati
 
 Otros Ingresos | 0.00
 
-Participaciones, Aportaciones, Convenios, Incentivos Derivados de la Colaboración Fiscal y Fondos Distintos de Aportaciones78,387,215.00Participaciones41,217,718.00Aportaciones35,327,074.00ConveniosIncentivos Derivados de la Colaboración Fiscal1,842,423.00Fondos Distintos de Aportaciones0.00Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones0.00Transferencias y Asignaciones0.00Subsidios y Subvenciones0.00Pensiones y Jubilaciones0.00Transferencias del Fondo Mexicano del Petróleo para laEstabilización y el Desarrollo0.00Ingresos Derivados de Financiamientos0.00Endeudamiento Interno0.00Endeudamiento Externo0.00Financiamiento Interno0.00Participaciones, Aportaciones, Convenios, Incentivos Derivados de la Colaboración Fiscal y Fondos Distintos de Aportaciones78,387,215.00Participaciones41,217,718.00Aportaciones35,327,074.00ConveniosIncentivos Derivados de la Colaboración Fiscal1,842,423.00Fondos Distintos de Aportaciones0.00Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones0.00Transferencias y Asignaciones0.00Subsidios y Subvenciones0.00Pensiones y Jubilaciones0.00Transferencias del Fondo Mexicano del Petróleo para laEstabilización y el Desarrollo0.00Ingresos Derivados de Financiamientos0.00Endeudamiento Interno0.00Endeudamiento Externo0.00Financiamiento Interno0.00conforme a lo establecido en la fracción VII del artículo 120 de la Ley Municipal.
+conforme a lo establecido en la fracción VII del artículo 120 de la Ley Municipal.
+
+Participaciones, Aportaciones, Convenios, Incentivos Derivados de la Colaboración Fiscal y Fondos Distintos de Aportaciones | 78,387,215.00
+
+Participaciones | 41,217,718.00
+
+Aportaciones | 35,327,074.00
+
+Convenios |
+
+Incentivos Derivados de la Colaboración Fiscal | 1,842,423.00
+
+Fondos Distintos de Aportaciones | 0.00
+
+Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones | 0.00
+
+Transferencias y Asignaciones | 0.00
+
+Subsidios y Subvenciones | 0.00
+
+Pensiones y Jubilaciones | 0.00
+
+Transferencias del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo | 0.00
+
+Ingresos Derivados de Financiamientos | 0.00
+
+Endeudamiento Interno | 0.00
+
+Endeudamiento Externo | 0.00
+
+Financiamiento Interno | 0.00
 
 Los recursos adicionales que perciba el Municipio en el transcurso del ejercicio fiscal de 2026, por concepto de: ajustes a las participaciones estatales; a mayores ingresos transferidos por la federación; por mayores ingresos propios por eficiencia en la recaudación; se incorporarán automáticamente a los conceptos y montos estimados a que se refiere el párrafo primero de este artículo y se aplicarán a los programas y acciones establecidas.
 
@@ -1050,7 +1079,11 @@ Las operaciones bancarias deberán ser registradas a nombre del Ayuntamiento y f
 
 Las contribuciones omitidas por el contribuyente, causarán recargos de acuerdo a lo
 
-desarrollo urbano, ecología y protección civil, sesancionará con multa de, yV. Se impondrá sanción económica a los ciudadanos que se les sorprenda depositando o arrojando basura o escombro en lugares como barrancas, lotes baldíos, márgenes de ríos o riachuelos y terrenosde labor.1.603.20desarrollo urbano, ecología y protección civil, sesancionará con multa de, yV. Se impondrá sanción económica a los ciudadanos que se les sorprenda depositando o arrojando basura o escombro en lugares como barrancas, lotes baldíos, márgenes de ríos o riachuelos y terrenosde labor.1.603.20previsto en la Ley de Ingresos de la Federación para el Ejercicio Fiscal 2026. Cuando el contribuyente pague en forma espontánea las contribuciones omitidas, no se causarán recargos.
+previsto en la Ley de Ingresos de la Federación para el Ejercicio Fiscal 2026. Cuando el contribuyente pague en forma espontánea las contribuciones omitidas, no se causarán recargos.
+
+desarrollo urbano, ecología y protección civil, se sancionará con multa de, y | |
+
+V. Se impondrá sanción económica a los ciudadanos que se les sorprenda depositando o arrojando basura o escombro en lugares como barrancas, lotes baldíos, márgenes de ríos o riachuelos y terrenos de labor. | 1.60 | 3.20
 
 ###### Artículo 68.
 
@@ -1058,7 +1091,45 @@ Cuando se concedan prórrogas para el pago de créditos fiscales conforme a lo d
 
 #### CAPÍTULO II · DE LAS MULTAS
 
-CONCEPTOUMAMínimoMáximoI. Por no empadronarse o refrendar elempadronamiento en la tesorería municipal, dentro de los términos que elCódigo Financiero señale;5.2010.30II. Por omitir los avisos o manifestaciones que previene el Código Financiero, en sus diversas disposiciones o presentarlosfuera de plazos;5.2010.30III. Por el incumplimiento de lo establecido por el artículo 34 de esta Ley, se pagará porconcepto de infracciones de acuerdo a la siguiente:a) Anuncios adosados;1. Por falta de solicitud de expedición de licencia, y3.105.402. Por el no refrendo de licencia.2.103.30b) Anuncios pintados y murales:1. Por falta de solicitud de expedición de licencia, y3.104.302. Por el no refrendo de licencia.2.103.30c) Estructurales;1. Por falta de solicitud de expedición de licencia, y5.208.502. Por el no refrendo de licencia, e3.105.40d) Luminosos;1. Por falta de solicitud de expedición de licencia, y7.20142. Por el no refrendo de licencia;4.107.5IV. El incumplimiento a lo dispuesto por esta Ley enmateria de obras públicas,9.518CONCEPTOUMAMínimoMáximoI. Por no empadronarse o refrendar elempadronamiento en la tesorería municipal, dentro de los términos que elCódigo Financiero señale;5.2010.30II. Por omitir los avisos o manifestaciones que previene el Código Financiero, en sus diversas disposiciones o presentarlosfuera de plazos;5.2010.30III. Por el incumplimiento de lo establecido por el artículo 34 de esta Ley, se pagará porconcepto de infracciones de acuerdo a la siguiente:a) Anuncios adosados;1. Por falta de solicitud de expedición de licencia, y3.105.402. Por el no refrendo de licencia.2.103.30b) Anuncios pintados y murales:1. Por falta de solicitud de expedición de licencia, y3.104.302. Por el no refrendo de licencia.2.103.30c) Estructurales;1. Por falta de solicitud de expedición de licencia, y5.208.502. Por el no refrendo de licencia, e3.105.40d) Luminosos;1. Por falta de solicitud de expedición de licencia, y7.20142. Por el no refrendo de licencia;4.107.5IV. El incumplimiento a lo dispuesto por esta Ley enmateria de obras públicas,9.518Artículo 69. Las multas por infracciones a que se refiere el artículo 223 fracción II del Código Financiero, cuya responsabilidad recae sobre los sujetos pasivos de una prestación fiscal, serán sancionadas cada una con multas que a continuación se especifican:
+###### Artículo 69.
+
+Las multas por infracciones a que se refiere el artículo 223 fracción II del Código Financiero, cuya responsabilidad recae sobre los sujetos pasivos de una prestación fiscal, serán sancionadas cada una con multas que a continuación se especifican:
+
+CONCEPTO | UMA
+
+\| Mínimo | Máximo
+
+I. Por no empadronarse o refrendar el empadronamiento en la tesorería municipal, dentro de los términos que el Código Financiero señale; | 5.20 | 10.30
+
+II. Por omitir los avisos o manifestaciones que previene el Código Financiero, en sus diversas disposiciones o presentarlos fuera de plazos; | 5.20 | 10.30
+
+III. Por el incumplimiento de lo establecido por el artículo 34 de esta Ley, se pagará por concepto de infracciones de acuerdo a la siguiente: | |
+
+a) Anuncios adosados; | |
+
+1\. Por falta de solicitud de expedición de licencia, y | 3.10 | 5.40
+
+2\. Por el no refrendo de licencia. | 2.10 | 3.30
+
+b) Anuncios pintados y murales: | |
+
+1\. Por falta de solicitud de expedición de licencia, y | 3.10 | 4.30
+
+2\. Por el no refrendo de licencia. | 2.10 | 3.30
+
+c) Estructurales; | |
+
+1\. Por falta de solicitud de expedición de licencia, y | 5.20 | 8.50
+
+2\. Por el no refrendo de licencia, e | 3.10 | 5.40
+
+d) Luminosos; | |
+
+1\. Por falta de solicitud de expedición de licencia, y | 7.20 | 14
+
+2\. Por el no refrendo de licencia; | 4.10 | 7.5
+
+IV. El incumplimiento a lo dispuesto por esta Ley en materia de obras públicas, | 9.5 | 18
 
 ###### Artículo 70.
 

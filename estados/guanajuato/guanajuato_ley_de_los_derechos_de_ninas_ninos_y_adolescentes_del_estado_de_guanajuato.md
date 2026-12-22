@@ -8,8 +8,9 @@ articles: 146
 source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3714/LNNAEG_REF_14Mayo2026.doc
 publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-05-14'
 ---
 
 # Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Guanajuato
@@ -1284,7 +1285,7 @@ Responsabilidad de la Procuraduría de Protección
 
 La Procuraduría de Protección será responsable del seguimiento de la situación en la que se encuentren niñas, niños y adolescentes una vez que haya concluido el acogimiento y, en su caso, la adopción.
 
-Entre las medidas de seguimiento deberán estar los reportes realizados por los profesionales de trabajo social donde se aprecie la convivencia familiar y el desarrollo cotidiano de niñas, niños y adolescentes, en su entorno, con una periodicidad de seis meses durante tres años contados a partir de que la sentencia judicial de adopción quede firme, pudiendo ampliar el plazo excepcionalmente en caso de ser necesario, con base en el interés superior de la niñez. La intervención que represente el seguimiento será́ lo menos invasiva posible para no afectar el entorno familiar.
+Entre las medidas de seguimiento deberán estar los reportes realizados por los profesionales de trabajo social donde se aprecie la convivencia familiar y el desarrollo cotidiano de niñas, niños y adolescentes, en su entorno, con una periodicidad de seis meses durante tres años contados a partir de que la sentencia judicial de adopción quede firme, pudiendo ampliar el plazo excepcionalmente en caso de ser necesario, con base en el interés superior de la niñez. La intervención que represente el seguimiento será lo menos invasiva posible para no afectar el entorno familiar.
 
 *ADICIONADO, P.O. 07 DE JUNIO DE 2024*
 

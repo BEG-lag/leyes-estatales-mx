@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2000-10-26'
 ---
 
 # Reglamento de la Procuraduría de la Defensa del Trabajo para el Estado de Tamaulipas

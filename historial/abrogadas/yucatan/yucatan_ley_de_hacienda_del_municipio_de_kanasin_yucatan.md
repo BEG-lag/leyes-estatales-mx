@@ -10,7 +10,8 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
-audit_note: 'La sustituyó una ley posterior del mismo nombre: Ley de Hacienda del Municipio Kanasín, Yucatán (2025-12-31)'
+congress_last_reform: '2024-12-30'
+audit_note: 'La sustituyó una ley posterior del mismo nombre: Ley de Hacienda del Municipio Kanasín, Yucatán (2025-12-31) Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Hacienda del Municipio de Kanasín, Yucatán
@@ -3449,7 +3450,7 @@ Artículo Segundo.- Se derogan las disposiciones de igual o menor rango que se o
 
 Artículo Tercero. - En lo no previsto en esta Ley, se aplicará supletoriamente, lo establecido por el Código Fiscal del Estado de Yucatán.
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 

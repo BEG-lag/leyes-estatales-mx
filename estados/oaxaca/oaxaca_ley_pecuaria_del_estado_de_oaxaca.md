@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-08-01'
 ---
 
 # Ley Pecuaria del Estado de Oaxaca
@@ -595,8 +596,6 @@ VII. Proporcionar los formatos de las guías de tránsito y sello oficial a pers
 Cuando los verificadores pecuarios incurran en cualquiera de las conductas que prohíbe este artículo, se procederá de conformidad con lo que establece la Ley de Responsabilidades Administrativas del Estado y Municipios de Oaxaca, sin perjuicio de las sanciones a que se hagan acreedores en otros ordenamientos legales.
 
 *Artículo reformado mediante decreto número 814, aprobado por la LXIV Legislatura del Estado el 14 de octubre de 2019 y publicado en el periódico oficial número 47 tercera sección del 23 de noviembre del 2019*
-
-.
 
 #### CAPÍTULO VI · DE LOS ESTABLECIMIENTOS
 

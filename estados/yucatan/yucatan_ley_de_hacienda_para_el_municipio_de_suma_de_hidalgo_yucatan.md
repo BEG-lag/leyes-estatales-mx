@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-12-28'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Hacienda para el Municipio de Suma de Hidalgo, Yucatán
@@ -1210,7 +1212,7 @@ DECRETO 565
 
 Publicado el 31 de diciembre de 2004
 
-**T R A N S I T O R I O**
+**TRANSITORIO**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -1230,7 +1232,7 @@ EL SECRETARIO GENERAL DEL GOBIERNO
 
 ABOG. PEDRO FRANCISCO RIVAS GUTIÉRREZ
 
-D E C R E T O 154
+DECRETO 154
 
 Publicado en el Diario Oficial del Estado el 27 de Diciembre de 2008
 
@@ -1258,7 +1260,7 @@ C. ROLANDO RODRIGO ZAPATA BELLO
 
 SECRETARIO GENERAL DE GOBIERNO
 
-D E C R E T O 429
+DECRETO 429
 
 Publicado en el Diario Oficial del Estado el 28 de Diciembre de 2016
 

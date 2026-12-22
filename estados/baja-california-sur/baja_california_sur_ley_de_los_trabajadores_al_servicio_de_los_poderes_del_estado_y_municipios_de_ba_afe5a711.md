@@ -213,7 +213,7 @@ El nombramiento aceptado obliga a cumplir con los deberes inherentes al mismo y 
 
 En ningún caso el cambio de titulares de los Poderes del Estado y Municipios podrá afectar los derechos de los trabajadores.
 
-ARTICUL0 21.- Los trabajadores al servicio de los Poderes del Estado y Municipios se clasificarán conforme a los grupos establecidos por el catálogo de empleados para la formación y aplicación del presupuesto de egresos.
+ARTÍCULO 0 21.- Los trabajadores al servicio de los Poderes del Estado y Municipios se clasificarán conforme a los grupos establecidos por el catálogo de empleados para la formación y aplicación del presupuesto de egresos.
 
 ###### ARTÍCULO 22.
 
@@ -1521,7 +1521,7 @@ ARTÍCULO 136.- El Tribunal tan luego como reciba la contestación de la demanda
 
 Presidente.- Dip. Octavio Reséndiz Cornejo.- Rúbrica. Secretaria.- Dip. Silvia Adela Cueva Tabardillo.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 1667
 

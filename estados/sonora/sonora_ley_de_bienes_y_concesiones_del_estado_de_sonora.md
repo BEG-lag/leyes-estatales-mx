@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-04-26'
 ---
 
 # Ley de Bienes y Concesiones del Estado de Sonora
@@ -938,7 +939,7 @@ ARTICULO TERCERO.- Se abroga la Ley que Establece el Derecho de Vía en los Cami
 
 ARTICULO CUARTO.- Se derogan todas aquellas disposiciones que se opongan a la presente Ley.
 
-TRANSITORIOS DEL DECRETO 194
+**TRANSITORIOS DEL DECRETO 194**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -948,7 +949,7 @@ ARTÍCULO TERCERO.- Los propietarios, poseedores, administradores o encargados d
 
 ARTÍCULO CUARTO.- En un plazo no mayor a treinta días contados a partir de la entrada en vigor de la presente Ley, el Titular del Ejecutivo Estatal y los ayuntamientos, en su respectivo ámbito de competencia, deberán realizar las adecuaciones pertinentes y emitir las disposiciones administrativas necesarias para cumplir cabalmente con las disposiciones de este ordenamiento.
 
-TRANSITORIOS DEL DECRETO 89
+**TRANSITORIOS DEL DECRETO 89**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora con las salvedades señaladas en los presentes artículos transitorios.
 
@@ -972,17 +973,17 @@ ARTÍCULO NOVENO.- El porcentaje a que hace referencia el artículo 133 de la Le
 
 ARTÍCULO DÉCIMO.- En relación con todos los Decretos del H. Congreso del Estado de Sonora que se encuentren vigentes a la fecha de entrada en vigor de este Decreto, mediante los cuales se hubiere autorizado la contratación de financiamientos para ser destinados a inversiones públicas productivas consistentes en el refinanciamiento o la reestructura de deuda pública, se entenderán modificados para que su destino autorizado sea el refinanciamiento o reestructura de deuda pública previamente contratada, en consistencia con lo dispuesto en el artículo 3º de la Ley de Deuda Pública y en el “DECRETO por el que se reforman y adicionan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de disciplina financiera de las entidades federativas y los municipios” publicado en el Diario Oficial de la Federación el 26 de mayo de 2015.
 
-T R A N S I T O R I O DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-T R A N S I T O R I O DEL DECRETO 218
+**TRANSITORIO DEL DECRETO 218**
 
 ARTÍCULO PRIMERO.- El presente Decreto se deberá publicar en el Boletín Oficial del Gobierno del Estado de Sonora y entrará en vigor a partir del 1º de enero del año 2019.
 
 ARTÍCULO SEGUNDO.- Dentro de los 60 días anteriores a que el presente Decreto entre en vigor, la Secretaría de la Consejería Jurídica del Gobierno del Estado con el apoyo de las dependencias que considere necesario, deberán llevar a cabo la capacitación a los servidores públicos estatales y municipales encargados de aplicar la normatividad aquí aprobada.
 
-T R A N S I T O R I O S DEL DECRETO 91
+**TRANSITORIOS DEL DECRETO 91**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor en todo el Estado de Sonora a partir del 01 de enero de 2020, previa su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -990,7 +991,7 @@ ARTÍCULO SEGUNDO.- Se derogan todas aquellas disposiciones que se opongan al pr
 
 ARTÍCULO TERCERO.- Para que la Secretaría de Hacienda del Estado de Sonora, esté en posibilidades de dar cabal cumplimiento a lo dispuesto en los artículos 17, párrafo segundo de la Ley de Tránsito del Estado de Sonora y 316, párrafos tercero, cuarto y quinto de la Ley de Hacienda del Estado, deberá realizar el proceso de contratación sujetándose a lo previsto en el artículo 25 de la Ley de Adquisiciones, Arrendamientos y Prestación de Servicios Relacionados con Bienes Muebles de la Administración Pública Estatal. Debiendo cubrir el pago de la póliza de seguro de responsabilidad civil en el mes de enero del 2020, para que los ciudadanos obtengan el beneficio planteado en los artículos señalados de las leyes de Tránsito del Estado de Sonora y de Hacienda del Estado, a partir del primer minuto del primer día de dicho año.
 
-T R A N S I T O R I O S DEL DECRETO 175
+**TRANSITORIOS DEL DECRETO 175**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -1014,7 +1015,7 @@ DECRETO No. 91; B. O. Edición Especial, de fecha 27 de diciembre de 2019, que r
 
 DECRETO No. 175; B. O. Edición Especial, de fecha 26 de abril de 2024, que Se REFORMAN los artículos 3o, fracciones II y III; 6o, párrafo segundo; 8o; 10; 11, párrafo primero; 45, párrafo segundo; 78, párrafos primero y segundo; y 91 párrafo primero.
 
-I N D I C E
+INDICE
 
 LEY DE BIENES Y CONCESIONES DEL ESTADO DE SONORA 1
 

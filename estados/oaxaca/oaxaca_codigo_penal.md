@@ -17,6 +17,7 @@ updated_articles:
 - ARTÍCULO 73 BIS
 - ARTÍCULO 226
 - ARTÍCULO 226 BIS
+audit_note: 'El congreso aprobó el 25-11-2025 el decreto 845, sobre los artículos 412 Quáter y 412 Quáter A. No se pudo confirmar si ya se publicó: revisa el periódico oficial.'
 ---
 
 # Código Penal para el Estado Libre y Soberano de Oaxaca

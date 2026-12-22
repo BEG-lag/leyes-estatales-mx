@@ -8,8 +8,18 @@ articles: 32
 source: https://legislacion.congresocam.gob.mx/~documents/leyes/ley-para-el-fomento-de-las-actividades-artesanales-en-el-estado-de-campeche/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2021-04-09'
+pending_reforms:
+- published: '2026-06-24'
+  gazette: Periódico Oficial del Estado de Campeche
+  decree: '250'
+  in_force: '2026-06-25'
+  articles:
+  - '1'
+  - 3 Bis
+  - '22'
 ---
 
 # Ley para el Fomento de las Actividades Artesanales en el Estado de Campeche

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-06-30'
 ---
 
 # Reglamento Interior de la Auditoría Superior del Estado de Hidalgo
@@ -31,8 +32,6 @@ Además de las acepciones señaladas en el artículo 2 de la Ley de Fiscalizaci�
 I. Auditor Superior: Auditor Superior del Estado de Hidalgo;
 
 *FRACCIÓN ADICIONADA, P.O. ALCANCE DEL 12 DE JUNIO DE 2023.*
-
-.
 
 II. Comisión Inspectora: La Comisión Inspectora de la Auditoría Superior del Estado de Hidalgo, encargada de coordinar las relaciones entre el Congreso del Estado Libre y Soberano de Hidalgo y la Auditoría Superior del Estado de Hidalgo.
 

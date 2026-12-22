@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-08'
 ---
 
 # Ley de Obras Públicas y Servicios Relacionados con las mismas del Estado de Quintana Roo
@@ -1462,11 +1463,11 @@ Diputada Presidenta: Diputada Secretaria:
 
 Lic. Laura Lynn Fernández Piña. Lic. María Hadad Castillo.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 392 DE LA XIV LEGISLATURA CONSTITUCIONAL, PUBLICADO EN EL PERIODICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUINTANA ROO, EL 29 DE FEBRERO DE 2016.
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 PRIMERO. El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 

@@ -8,8 +8,32 @@ articles: 144
 source: https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_VI/20260622_LEYEDUCACION.DOC
 publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2026-06-22'
+pending_reforms:
+- published: '2026-12-18'
+  gazette: Periódico Oficial del Estado de Baja California
+  decree: '344'
+  articles:
+  - 73 Quater
+- published: '2026-12-18'
+  gazette: Periódico Oficial del Estado de Baja California
+  decree: '345'
+  articles:
+  - '28'
+  - '29'
+  - '30'
+- published: '2026-12-18'
+  gazette: Periódico Oficial del Estado de Baja California
+  decree: '347'
+  articles:
+  - '65'
+- published: '2026-12-18'
+  gazette: Periódico Oficial del Estado de Baja California
+  decree: '348'
+  articles:
+  - '50'
 ---
 
 # Ley de Educación del Estado de Baja California
@@ -2006,7 +2030,7 @@ ARTÍCULO SEXTO TRANSITRIO DE ESTA LEY.- De conformidad con lo estipulado en su 
 
 ARTÍCULO TERCERO TRANSITORIO DEL DECRETO No. 213, POR EL QUE SE APRUEBA LA ADICIÓN DEL ARTÍCULO 72 BIS, PUBLICADO EN EL PERIÓDICO OFICIAL No. 27, ÍNDICE, TOMO CXXVIII, DE FECHA 16 DE ABRIL DE 2021, EXPEDIDO POR LA H. XXIII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JAIME BONILLA VALDEZ 2019-2021.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- El presente decreto entrara en vigor el día siguiente a su publicación en el Periódico Oficial del Estado.
 
@@ -2236,7 +2260,7 @@ DEL ESTADO DE BAJA CALIFORNIA
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 234, POR EL QUE SE REFORMA EL ARTÍCULO 88; PUBLICADO EN EL PERIÓDICO OFICIAL No. 30, ÍNDICE, TOMO CXXX, DE FECHA 26 DE MAYO DE 2023, EXPEDIDO POR LA H. XXIV LEGISLATURA, SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
 
-ARTICULO TRANSITORIO
+**ARTICULO TRANSITORIO**
 
 ÚNICO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2276,7 +2300,7 @@ DEL ESTADO DE BAJA CALIFORNIA
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 239, POR EL QUE SE REFORMA LA FRACCIÓN XXIII DEL ARTÍCULO 126; PUBLICADO EN EL PERIÓDICO OFICIAL No. 37, ÍNDICE, DE FECHA 23 DE JUNIO DE 2023, TOMO CXXX, EXPEDIDO POR LA H. XXIV LEGISLATURA, SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
 
-ARTICULO TRANSITORIO
+**ARTICULO TRANSITORIO**
 
 ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2928,7 +2952,7 @@ DEL ESTADO DE BAJA CALIFORNIA
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 238, POR EL QUE SE APRUEBA LA REFORMA AL ARTÍCULO 19; PUBLICADO EN EL PERIÓDICO OFICIAL No. 16, DE FECHA 13 DE MARZO DE 2026, TOMO CXXXIII; EXPEDIDO POR LA H. XXV LEGISLATURA, SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO. La presente reforma entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -3008,7 +3032,7 @@ DEL ESTADO DE BAJA CALIFORNIA
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 265, POR EL QUE SE APRUEBA LA REFORMA AL ARTÍCULO 17; PUBLICADO EN EL PERIÓDICO OFICIAL No. 28, ÍNDICE, DE FECHA 15 DE MAYO DE 2026, TOMO CXXXIII; EXPEDIDO POR LA H. XXV LEGISLATURA, SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 

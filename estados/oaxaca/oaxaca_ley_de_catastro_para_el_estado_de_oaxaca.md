@@ -4,12 +4,16 @@ slug: oaxaca_ley_de_catastro_para_el_estado_de_oaxaca
 kind: ley
 jurisdiction: Oaxaca
 last_reform: '2025-07-29'
-articles: 133
+articles: 135
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_de_Catastro_para_el_Estado_de_Oaxaca_(Ref_Dto_708_Aprob_LXVI_Legis_15_julio_2025_PO_Extra_29_julio_2025).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-07-29'
+numbering_gaps:
+  missing: 0
+  duplicated: 1
 ---
 
 # Ley de Catastro para el Estado de Oaxaca
@@ -378,8 +382,6 @@ Se deroga
 
 *Artículo derogado mediante decreto número 1668, aprobado el 31 de diciembre del 2015 y publicado en el Periódico Oficial Extra del 31 de diciembre del 2015*
 
-.
-
 ###### ARTÍCULO 22.
 
 El Instituto contará con las áreas, departamentos y oficinas administrativas que sean necesarias para el debido cumplimiento de sus funciones. El Reglamento Interno del Instituto determinará su organización administrativa.
@@ -463,6 +465,8 @@ u) Expedición de archivo digital del padrón municipal catastral; y
 v) Las demás que contemple la Ley Estatal de Derechos de Oaxaca y el Reglamento de eta Ley.
 
 Las operaciones antes señaladas causarán y pagarán derechos de conformidad con los montos que se establezcan en la Ley Estatal de Derechos de Oaxaca.
+
+*Artículo reformado mediante decreto número 708, aprobado por la LXVI Legislatura del Estado el 15 de julio del 2025 y publicado en el Periódico Oficial Extra de fecha 29 de julio del 2025*
 
 ###### ARTÍCULO 23 Bis 1.
 
@@ -714,8 +718,6 @@ VII. Enterarse de los requisitos y formatos que para cada tipo de trámite catas
 
 VIII. Los demás que establezcan esta Ley y su Reglamento.
 
-.
-
 ###### ARTÍCULO 52.
 
 Cuando en las manifestaciones o avisos a que se refiere esta Ley no se expresen los datos o no se acompañen los documentos o planos también requeridos, el Instituto Catastral del Estado de Oaxaca no las admitirá para su trámite.
@@ -876,13 +878,13 @@ VIII. Declaración del visitado, si quiere hacerla; y
 
 IX. Nombre y firma de quienes intervinieron en la diligencia incluyendo los de quien o quienes la hubieren llevado a cabo. Si se negaren a firmar el visitado o su representante legal, ello no afectará la validez del acta, debiendo el verificador asentar la razón relativa.
 
-*Artículo reformado mediante decreto número 708, aprobado por la LXVI Legislatura del Estado el 15 de julio*
+*Artículo reformado mediante decreto número 708, aprobado por la LXVI Legislatura del Estado el 15 de julio del 2025 y publicado en el Periódico Oficial Extra de fecha 29 de julio del 2025*
 
 ###### ARTICULO 64 I.
 
 Los propietarios, poseedores, responsables, encargados u ocupantes de predio objeto del acta de verificación física, podrán formular observaciones en el acto de la diligencia y ofrecer pruebas en relación a los hechos contenidos en ella, o bien, por escrito, así como hacer uso de tal derecho dentro del término de cinco días hábiles siguientes a la fecha en que se hubiere levantado el acta respectiva.
 
-*Artículo reformado mediante decreto número 708, aprobado por la LXVI Legislatura del Estado el 15 de julio*
+*Artículo reformado mediante decreto número 708, aprobado por la LXVI Legislatura del Estado el 15 de julio del 2025 y publicado en el Periódico Oficial Extra de fecha 29 de julio del 2025*
 
 ###### ARTICULO 64 J.
 
@@ -916,9 +918,15 @@ El Valuador Catastral y el analista valuador, son el personal de apoyo del titul
 
 *Artículo reformado mediante decreto número 708, aprobado por la LXVI Legislatura del Estado el 15 de julio del 2025 y publicado en el Periódico Oficial Extra de fecha 29 de julio del 2025*
 
-ARTÍCULO 64 Ñ.- El Valuador Catastral y el analista valuador, deberán aplicar lo establecido en el Instructivo Técnico de Valuación, las tablas de valores de usos de suelo y de construcción que establezcan las Leyes de Ingresos de los Municipios del Estado, por lo que se encuentran impedidos para interpretar la zonificación que ya se encuentra determinada, en los instrumentos antes citados.
+###### ARTÍCULO 64 Ñ.
 
-ARTÍCULO 64 O.- Se deroga.
+El Valuador Catastral y el analista valuador, deberán aplicar lo establecido en el Instructivo Técnico de Valuación, las tablas de valores de usos de suelo y de construcción que establezcan las Leyes de Ingresos de los Municipios del Estado, por lo que se encuentran impedidos para interpretar la zonificación que ya se encuentra determinada, en los instrumentos antes citados.
+
+*Artículo reformado mediante decreto número 708, aprobado por la LXVI Legislatura del Estado el 15 de julio del 2025 y publicado en el Periódico Oficial Extra de fecha 29 de julio del 2025*
+
+###### ARTÍCULO 64 O.
+
+Se deroga.
 
 *Artículo derogado mediante decreto número 708, aprobado por la LXVI Legislatura del Estado el 15 de julio*
 
@@ -1062,7 +1070,7 @@ Así mismo, se reasignará cuenta catastral cuando exista registro en el Sistema
 
 En todos los casos de subdivisión o fraccionamientos se deberán presentar simultáneamente los trámites de asignación y reasignación de cuenta catastral.
 
-*Artículo reformado mediante decreto número 708, aprobado por la LXVI Legislatura del Estado el 15 de julio*
+*Artículo reformado mediante decreto número 708, aprobado por la LXVI Legislatura del Estado el 15 de julio del 2025 y publicado en el Periódico Oficial Extra de fecha 29 de julio del 2025*
 
 ###### ARTICULO 73.
 
@@ -1134,6 +1142,8 @@ Procede el Recurso de Revisión en contra de las determinaciones que realicen la
 
 El plazo para interponer el Recurso de Revisión será de quince días hábiles contados a partir del día siguiente a aquél en que hubiere surtido efectos la notificación al propietario, poseedor, autorizado o Notario Público, de la determinación de los trámites y servicios otorgados.
 
+*Artículo reformado mediante decreto número 708, aprobado por la LXVI Legislatura del Estado el 15 de julio del 2025 y publicado en el Periódico Oficial Extra de fecha 29 de julio del 2025*
+
 ###### ARTÍCULO 81.
 
 Tendrán interés jurídico para interponer el Recurso de Revisión:
@@ -1188,7 +1198,7 @@ Contra los actos en los que se fije el valor catastral, los propietarios o posee
 
 Procede Recurso de Revocación a la base catastral cuando las autoridades catastrales, no las hayan determinado conforme a la normatividad señalada en la presente Ley y su Reglamento.
 
-*Artículo adicionado mediante decreto número 708, aprobado por la LXVI Legislatura del Estado el 15 de julio*
+*Artículo adicionado mediante decreto número 708, aprobado por la LXVI Legislatura del Estado el 15 de julio del 2025 y publicado en el Periódico Oficial Extra de fecha 29 de julio del 2025*
 
 ###### ARTÍCULO 86.
 
@@ -1312,7 +1322,7 @@ Los organismos empresariales como son: Cámara Nacional de Comercio, Cámara Nac
 
 El Consejo Estatal Catastral sesionará cuando menos dos veces al año y sus sesiones serán ordinarias y extraordinaria.
 
-*Artículo adicionado mediante decreto número 708, aprobado por la LXVI Legislatura del Estado el 15 de julio*
+*Artículo adicionado mediante decreto número 708, aprobado por la LXVI Legislatura del Estado el 15 de julio del 2025 y publicado en el Periódico Oficial Extra de fecha 29 de julio del 2025*
 
 ###### ARTÍCULO 95.
 

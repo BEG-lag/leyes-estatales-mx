@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-12-01'
 ---
 
 # Ley que crea la Universidad Tecnológica de Puebla
@@ -39,6 +40,8 @@ III. Desarrollar programas de apoyo técnico en beneficio de la sociedad.
 IV.- Promover la cultura tecnológica, científica y humanística estatal, nacional e internacional;
 
 V.- Desarrollar funciones de vinculación con los sectores público, privado y social para contribuir con el desarrollo de la comunidad;
+
+1 Artículo reformado el 01/dic/2016.
 
 2 Fracción reformada el 01/dic/2016.
 
@@ -322,7 +325,7 @@ Las asociaciones de alumnos que se constituyan en la Institución, serán indepe
 
 ## TRANSITORIOS
 
-(Del Decreto que expide la Ley que crea la Universidad Tecnológica de Puebla, publicado en el Periódico Oficial el 8 de noviembre de 1994, Tomo CCLI, Número 38, Segunda Sección).
+**(Del Decreto que expide la Ley que crea la Universidad Tecnológica de Puebla, publicado en el Periódico Oficial el 8 de noviembre de 1994, Tomo CCLI, Número 38, Segunda Sección).**
 
 Primero. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

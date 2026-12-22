@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-10-09'
 ---
 
 # Ley de Protección Civil, Prevención y Atención de Desastres del Estado de Campeche
@@ -464,7 +465,7 @@ IX. Celebrar convenios, acuerdos de colaboración y coordinación con Autoridade
 
 X. Las demás que se tomen en el seno del Consejo Estatal o expresamente le señalen esta Ley y su Reglamento.
 
-*Nota: Se reformó mediante decreto 413 de la LXIV Legislatura, publicado en el P.O. del Estado No. 2268 Cuarta Sección de fecha 9*
+*Nota: Se reformó mediante decreto 413 de la LXIV Legislatura, publicado en el P.O. del Estado No. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
 ###### ARTÍCULO 19.
 
@@ -1414,7 +1415,7 @@ III. Concientizarán a la población en materia de Protección Civil y Gestión 
 
 Los Grupos Voluntarios deberán constituirse con personal debidamente capacitado por la Secretaría, para participar en cualquier contingencia de origen natural o humano.
 
-*Nota: Se reformó mediante decreto 413 de la LXIV Legislatura, publicado en el P.O. del Estado No. 2268 Cuarta Sección de fecha 9*
+*Nota: Se reformó mediante decreto 413 de la LXIV Legislatura, publicado en el P.O. del Estado No. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
 ###### ARTÍCULO 84.
 
@@ -1984,7 +1985,7 @@ VI. La o el inspector comunicará a la o el visitado si existen omisiones o cont
 
 VII. Uno de los ejemplares elegibles del acta quedará en poder de la persona con quien se entendió la diligencia.
 
-*Nota: Se reformó mediante decreto 413 de la LXIV Legislatura, publicado en el P.O. del Estado No. 2268 Cuarta Sección de fecha 9*
+*Nota: Se reformó mediante decreto 413 de la LXIV Legislatura, publicado en el P.O. del Estado No. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
 ###### ARTÍCULO 138.
 
@@ -2114,7 +2115,7 @@ Las Autoridades Municipales convocarán de manera permanente al público para qu
 
 Se aplicará supletoriamente la Ley de Procedimiento Administrativo para el Estado y los Municipios de Campeche en lo no previsto en la presente Ley.
 
-*Nota: Se reformó mediante decreto 413 de la LXIV Legislatura, publicado en el P.O. del Estado No. 2268 Cuarta Sección de fecha 9*
+*Nota: Se reformó mediante decreto 413 de la LXIV Legislatura, publicado en el P.O. del Estado No. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
 #### CAPÍTULO IV · DE LAS SANCIONES
 
@@ -2204,7 +2205,7 @@ Las y los empleados de la Administración Pública Estatal y Municipal, en situa
 
 Incurre en responsabilidad administrativa, la o el servidor público que no se presente a apoyar las tareas de emergencia sin motivo justificado.
 
-*Nota: Se reformó mediante decreto 413 de la LXIV Legislatura, publicado en el P.O. del Estado No. 2268 Cuarta Sección de fecha 9*
+*Nota: Se reformó mediante decreto 413 de la LXIV Legislatura, publicado en el P.O. del Estado No. 2268 Cuarta Sección de fecha 9 de octubre de 2024.*
 
 ###### ARTÍCULO 161.
 

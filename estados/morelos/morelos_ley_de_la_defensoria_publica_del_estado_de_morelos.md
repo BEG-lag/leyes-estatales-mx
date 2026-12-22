@@ -3,9 +3,10 @@ title: Ley de la Defensoría Pública del Estado de Morelos
 slug: morelos_ley_de_la_defensoria_publica_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2024-09-04'
 articles: 66
 source: https://marcojuridico.morelos.gob.mx/documentos/2731/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
 audit: publicado
@@ -67,17 +68,17 @@ VII. Sistema de Defensa: Al Sistema de Defensa Pública del Estado, mediante el 
 
 *REFORMA VIGENTE: Reformado por el artículo Cuarto del Decreto No. 1818 publicado en el Periódico Oficial “Tierra y Libertad” No. 5568 de fecha 2018/01/10. Vigencia 2018/01/11. Antes decía: I. Defensor Público: Todo servidor público que preste el servicio de defensa pública en los términos que establece esta Ley;*
 
-II. Director General; La persona titular de la Dirección General del Instituto de la Defensoría Pública del Estado de Morelos;
+*II. Director General; La persona titular de la Dirección General del Instituto de la Defensoría Pública del Estado de Morelos;*
 
-III. Instituto: El Instituto de la Defensoría Pública del Estado de Morelos;
+*III. Instituto: El Instituto de la Defensoría Pública del Estado de Morelos;*
 
-IV. Junta de Gobierno: Órgano máximo de autoridad del Instituto en términos del artículo 65 de la Ley Orgánica de la Administración Pública del Estado de Morelos;
+*IV. Junta de Gobierno: Órgano máximo de autoridad del Instituto en términos del artículo 65 de la Ley Orgánica de la Administración Pública del Estado de Morelos;*
 
-V. Ley: La Ley de la Defensoría Pública del Estado de Morelos;
+*V. Ley: La Ley de la Defensoría Pública del Estado de Morelos;*
 
-VI. Persona de escasos recursos económicos o perteneciente a grupo vulnerable: Todo individuo afectado por algún grado de vulnerabilidad como pobreza, edad, estado de salud, discapacidad, origen étnico o cualquier otra circunstancia excluyente que lo coloque en grave situación de desventaja para la defensa o el debido ejercicio de sus derechos, previo estudio de su entorno que se realice, buscando en todo momento brindar auxilio ante una mayor necesidad, y
+*VI. Persona de escasos recursos económicos o perteneciente a grupo vulnerable: Todo individuo afectado por algún grado de vulnerabilidad como pobreza, edad, estado de salud, discapacidad, origen étnico o cualquier otra circunstancia excluyente que lo coloque en grave situación de desventaja para la defensa o el debido ejercicio de sus derechos, previo estudio de su entorno que se realice, buscando en todo momento brindar auxilio ante una mayor necesidad, y*
 
-VII. Sistema de Defensa: Al Sistema de Defensa Pública del Estado, mediante el cual se diseña y opera la prestación de servicio que asegura de manera gratuita la defensa en materia penal de toda persona, y la prestación de servicios de orientación, asesoría y patrocinio a las personas de escasos recursos económicos o grupos vulnerables en las demás materias, ya sea familiar, civil o mercantil.
+*VII. Sistema de Defensa: Al Sistema de Defensa Pública del Estado, mediante el cual se diseña y opera la prestación de servicio que asegura de manera gratuita la defensa en materia penal de toda persona, y la prestación de servicios de orientación, asesoría y patrocinio a las personas de escasos recursos económicos o grupos vulnerables en las demás materias, ya sea familiar, civil o mercantil.*
 
 #### CAPÍTULO II · DE LOS PRINCIPIOS RECTORES
 
@@ -149,17 +150,17 @@ VIII. Las demás que le otorguen esta Ley, su Reglamento y otras disposiciones j
 
 *REFORMA VIGENTE: Se reforma fracción V del artículo 9 del presente ordenamiento, por ARTÍCULO ÚNICO dispositivo del Decreto 2132, publicado en el Periódico Oficial “Tierra y Libertad” No. 6335, de fecha 2024/07/31. Vigencia 2024/08/01. Antes decía: Artículo 9. …*
 
-I. a la III. …
+*I. a la III. …*
 
-V. Proporcionar asesoría, defensa y patrocinio jurídico en materia penal, civil, familiar y de justicia para adolescentes a quienes se les atribuya la realización de una conducta tipificada como delito por las leyes penales, en defensa de los derechos a miembros de los pueblos indígenas y personas con discapacidad;
+*V. Proporcionar asesoría, defensa y patrocinio jurídico en materia penal, civil, familiar y de justicia para adolescentes a quienes se les atribuya la realización de una conducta tipificada como delito por las leyes penales, en defensa de los derechos a miembros de los pueblos indígenas y personas con discapacidad;*
 
-VI. a la VIII. ….
+*VI. a la VIII. ….*
 
 *REFORMA VIGENTE: Reformadas las fracciones IV, V (SIN VIGENCIA) y VII por el artículo Cuarto del Decreto No. 1818 publicado en el Periódico Oficial “Tierra y Libertad” No. 5568 de fecha 2018/01/10. Vigencia 2018/01/11. Antes decía: IV. Proporcionar servicios institucionales tendientes a propiciar la profesionalización y capacitación de servidores públicos y público en general, que podrán generar ingresos propios conforme se apruebe en los lineamientos expedidos por la Junta de Gobierno del Instituto, y*
 
-V. Proporcionar asesoría, defensa y patrocinio jurídico en materia penal, civil, familiar y de justicia para adolescentes en defensa de los derechos a miembros de los pueblos indígenas y personas con discapacidad.
+*V. Proporcionar asesoría, defensa y patrocinio jurídico en materia penal, civil, familiar y de justicia para adolescentes en defensa de los derechos a miembros de los pueblos indígenas y personas con discapacidad.*
 
-VII. Actuar en coordinación con traductores e intérpretes que tengan conocimiento de la lengua y cultura a la que pertenezcan los indígenas, mediante la celebración de convenios de colaboración con las instituciones que puedan coadyuvar a la obtención de esos fines, y promover la formación de Defensores Públicos Bilingües.
+*VII. Actuar en coordinación con traductores e intérpretes que tengan conocimiento de la lengua y cultura a la que pertenezcan los indígenas, mediante la celebración de convenios de colaboración con las instituciones que puedan coadyuvar a la obtención de esos fines, y promover la formación de Defensores Públicos Bilingües.*
 
 ###### Artículo 10.
 
@@ -505,9 +506,9 @@ VII. Los demás requisitos que para el efecto se establezcan en otras disposicio
 
 *REFORMA VIGENTE: Se reforma la fracción primera del artículo 33 del presente ordenamiento, por ARTÍCULO ÚNICO dispositivo del Decreto 2346, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343, de fecha 2024/09/04. Vigencia 2024/09/05. Antes decía: Artículo 33. …*
 
-I. Ser ciudadano mexicano por nacimiento, de preferencia morelense;
+*I. Ser ciudadano mexicano por nacimiento, de preferencia morelense;*
 
-II. a la VII. …
+*II. a la VII. …*
 
 *REFORMA VIGENTE.- Reformada la fracción V y se adiciona una fracción VI, recorriéndose en su orden la actual VI para ser VII por artículo QUINTO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decía: V. Aprobar los exámenes de oposición, de ingreso y permanencia que establezca el Reglamento de esta Ley, y*
 
@@ -631,13 +632,13 @@ Lo anterior sin detrimento de las sanciones previstas en el Código Nacional de 
 
 *REFORMA VIGENTE.- Reformado y adicionadas las fracciones V y VI por artículo QUINTO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decía: Los Defensores Públicos no podrán recibir o cobrar por ningún motivo honorarios, ni reclamar cantidad alguna por ningún concepto de cualquier persona que defiendan o patrocinen. Asimismo les queda prohibido:*
 
-I. El libre ejercicio de la profesión de abogado en cualquier materia, excepto cuando lo hagan por causa propia, de su cónyuge o su concubino y parientes hasta el cuarto grado, por consanguinidad, afinidad o en su caso, civil;
+*I. El libre ejercicio de la profesión de abogado en cualquier materia, excepto cuando lo hagan por causa propia, de su cónyuge o su concubino y parientes hasta el cuarto grado, por consanguinidad, afinidad o en su caso, civil;*
 
-II. Actuar como apoderados judiciales, tutores, curadores o albaceas, a menos que sean herederos o legatarios, ni tampoco podrán ser depositarios judiciales, síndicos, administradores, interventores en quiebra o concurso, ni corredores, comisionistas o árbitros;
+*II. Actuar como apoderados judiciales, tutores, curadores o albaceas, a menos que sean herederos o legatarios, ni tampoco podrán ser depositarios judiciales, síndicos, administradores, interventores en quiebra o concurso, ni corredores, comisionistas o árbitros;*
 
-III. Asistir a un imputado, procesado o sentenciado, cuando éste tenga defensor particular, y
+*III. Asistir a un imputado, procesado o sentenciado, cuando éste tenga defensor particular, y*
 
-IV. El desempeño de las demás actividades que fueren semejantes a sus funciones o incompatibles con éstas.
+*IV. El desempeño de las demás actividades que fueren semejantes a sus funciones o incompatibles con éstas.*
 
 ##### SECCIÓN CUARTA · DE LAS RESPONSABILIDADES
 

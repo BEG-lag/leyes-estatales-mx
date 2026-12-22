@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-10-23'
 ---
 
 # Ley para el Impulso, Desarrollo y Promoción de la Industria Cinematográfica y Audiovisual del Estado de Nuevo León

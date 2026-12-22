@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-07-22'
+audit_note: 'La Ley General de Mecanismos Alternativos de Solución de Controversias (DOF 26-01-2024) dio un año a los congresos locales para actualizar sus leyes; si no lo hicieron, la ley general se aplica de manera directa (transitorios Tercero y Cuarto). No se encontró una actualización de este texto posterior a esa fecha: confirma qué rige.'
 ---
 
 # Ley de Justicia Alternativa del Estado de Jalisco
@@ -1034,11 +1036,11 @@ C.P. JOSÉ RAFAEL RÍOS MARTÍNEZ
 
 (RÚBRICA)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 22216/LVIII/08
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 22216/LVIII/08**
 
 ÚNICO. El decreto 21755 y el presente decreto entrarán en vigor simultáneamente el día 1.º de enero de 2009, previa su publicación en el periódico oficial El Estado de Jalisco.
 
-ARTÍCULOS TRANSITORIOS DEL DECERTO 25455/LX/15
+**ARTÍCULOS TRANSITORIOS DEL DECERTO 25455/LX/15**
 
 PRIMERO. El presente decreto entrará en vigor el 1° de enero de 2016, previa su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -1074,19 +1076,19 @@ DÉCIMO CUARTO. La Procuraduría de Protección de Niñas, Niños y Adolescentes
 
 DÉCIMO QUINTO. Se instruye a la Secretaría General de este Congreso, una vez publicado este decreto, comunicar de inmediato a los Ayuntamientos, por conducto de los presidentes municipales correspondientes, para que expidan la regulación y adopten las medidas previstas por esta Ley.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 26857/LXI/18
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 26857/LXI/18**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. La Comisaría de Justicia para Adolescentes del Estado, como Órgano Desconcentrado Especializado de la Fiscalía de Reinserción Social operará con los recursos asignados previo a esta reforma, y se deberán respetar los derechos laborales del personal a su cargo.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28440/LXII/21
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28440/LXII/21**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. El Instituto de Justicia Alternativa deberá realizar las adecuaciones presupuestales necesarias a efecto de que se encuentre en total operación la reforma implementada en un plazo no mayor a 180 días después de la entrada en vigor del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28821/LXIII/22
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28821/LXIII/22**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 

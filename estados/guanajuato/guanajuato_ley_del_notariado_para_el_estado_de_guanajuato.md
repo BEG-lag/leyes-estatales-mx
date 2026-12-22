@@ -4,15 +4,13 @@ slug: guanajuato_ley_del_notariado_para_el_estado_de_guanajuato
 kind: ley
 jurisdiction: Guanajuato
 last_reform: '2023-12-13'
-articles: 197
+articles: 198
 source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3532/LNEG_REF_30Diciembre2022.doc
 publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2023-12-13'
 ---
 
 # Ley del Notariado para el Estado de Guanajuato
@@ -2109,7 +2107,9 @@ P.O. 13 DICIEMBRE 2023)
 
 #### CAPÍTULO XVIII · Del Colegio Estatal de Notarios
 
-Artículos 140. El Colegio Estatal de Notarios cuenta con personalidad jurídica y patrimonio propios, se integra con los notarios en ejercicio del Estado, y tiene como objeto constituirse como el órgano de representación y defensa de la función notarial y garantía ante la sociedad de un servicio notarial de calidad, eficaz, digno y responsable. Para este efecto ejercerá para el notariado ante las autoridades, las facultades de representación, organización, gestión y opinión que esta Ley le otorga.
+###### Artículo 140.
+
+El Colegio Estatal de Notarios cuenta con personalidad jurídica y patrimonio propios, se integra con los notarios en ejercicio del Estado, y tiene como objeto constituirse como el órgano de representación y defensa de la función notarial y garantía ante la sociedad de un servicio notarial de calidad, eficaz, digno y responsable. Para este efecto ejercerá para el notariado ante las autoridades, las facultades de representación, organización, gestión y opinión que esta Ley le otorga.
 
 El domicilio del Colegio Estatal de Notarios estará en la capital del Estado.
 

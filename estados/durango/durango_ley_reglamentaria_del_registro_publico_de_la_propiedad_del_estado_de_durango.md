@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-14'
 ---
 
 # Ley Reglamentaria del Registro Público de la Propiedad del Estado de Durango
@@ -1088,19 +1089,13 @@ Lic. Enrique Torres Sánchez.- El Secretario General de Gobierno. Lic. Guillermo
 
 DECRETO N° 276 DE LA XLV LEGISLATURA. PUBLICADO EN EL PERIÓDICO OFICIAL N° 16 Y N° 17 DE FECHAS 24 DE FEBRERO DE 1952 Y 28 DE FEBRERO DE 1952.
 
-\-------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO N° 99 DE LA LI LEGISLATURA. PUBLICADO EN EL PERIÓDICO OFICIAL N° 34 DE FECHA 27 DE FEBRERO DE 1969.
 
 REFORMA EL ARTÍCULO 1.
 
-\--------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO N° 103 DE LA LV LEGISLATURA. PUBLICADO EN EL PERIÓDICO OFICIAL N° 38 DE FECHA 07 NOVIEMBRE DE 1982.
 
 REFORMA EL ARTÍCULO 5; ADICIONA EL TÍTULO OCTAVO DEL ARTÍCULO 146 AL 180.
-
-\--------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 64, LXVIII LEGISLATURA, PERIODICO OFICIAL 42 EXTRAORDINARIO DE FECHA 25 DE DICIEMBRE DE 2018.
 
@@ -1119,8 +1114,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (13) trece días del mes de diciembre del año (2018) dos mil dieciocho.
 
 DIP. JOSÉ ANTONIO OCHOA RODRÍGUEZ, PRESIDENTE; DIP. GABRIELA HERNÁNDEZ LÓPEZ, SECRETARIA; DIP. ALEJANDRO JURADO FLORES, SECRETARIO. RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 301, LXX LEGISLATURA, PERIODICO OFICIAL 100 DE FECHA 14 DE DICIEMBRE DE 2025.
 

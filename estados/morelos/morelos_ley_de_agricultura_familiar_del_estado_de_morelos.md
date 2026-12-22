@@ -3,7 +3,7 @@ title: Ley de Agricultura Familiar del Estado de Morelos
 slug: morelos_ley_de_agricultura_familiar_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2025-10-02'
+last_reform: '2025-09-24'
 articles: 22
 source: https://marcojuridico.morelos.gob.mx/documentos/2845/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
@@ -49,11 +49,11 @@ X.- Promover la seguridad semillera para la agricultura familiar mediante sistem
 
 *REFORMA VIGENTE.- Se reforman las fracciones I y X, por Artículo Único del Decreto No. 457, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: Artículo 2. …*
 
-I. Mejorar la calidad de vida de los morelenses que dependen de la agricultura familiar; así como procurar el bienestar social y económico de los productores, reducir la pobreza del sector rural y orientar la acción coordinada de los organismos competentes, en los distintos organismos de gobierno, con un enfoque multisectorial e intergubernamental;
+*I. Mejorar la calidad de vida de los morelenses que dependen de la agricultura familiar; así como procurar el bienestar social y económico de los productores, reducir la pobreza del sector rural y orientar la acción coordinada de los organismos competentes, en los distintos organismos de gobierno, con un enfoque multisectorial e intergubernamental;*
 
-II. a la IX. …
+*II. a la IX. …*
 
-X. Promover la seguridad semillera para la agricultura familiar mediante sistemas sostenibles de semilla de calidad, que aseguren a todos los productores familiares el acceso físico y económico en el momento necesario, a semilla sana y de las variedades demandadas, suficiente para cubrir sus necesidades de siembra.
+*X. Promover la seguridad semillera para la agricultura familiar mediante sistemas sostenibles de semilla de calidad, que aseguren a todos los productores familiares el acceso físico y económico en el momento necesario, a semilla sana y de las variedades demandadas, suficiente para cubrir sus necesidades de siembra.*
 
 ###### Artículo 3.
 
@@ -77,35 +77,35 @@ VII. Unidad productiva familiar, a la unidad de explotación que depende prepond
 
 *REFORMA VIGENTE.- Se reforman las fracciones III, V y VII, por Artículo Único del Decreto No. 457, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: Artículo 3. …*
 
-I. y II. …
+*I. y II. …*
 
-III. Comunidad, al conjunto de individuos y familias con características étnicas o culturales comunes, afincado en una región determinada y dotado de una organización básica bajo la cual se producen colectivamente alimentos y otros bienes de intercambio, para consumo propio o comercialización;
+*III. Comunidad, al conjunto de individuos y familias con características étnicas o culturales comunes, afincado en una región determinada y dotado de una organización básica bajo la cual se producen colectivamente alimentos y otros bienes de intercambio, para consumo propio o comercialización;*
 
-IV. …
+*IV. …*
 
-V. Registro, a la recolección y resguardo de información significativa sobre las unidades de agricultura familiar, con base al registro voluntario de sus titulares y en régimen de declaración expresa, relativa a aspectos cualitativos y cuantitativos de la producción;
+*V. Registro, a la recolección y resguardo de información significativa sobre las unidades de agricultura familiar, con base al registro voluntario de sus titulares y en régimen de declaración expresa, relativa a aspectos cualitativos y cuantitativos de la producción;*
 
-VI. …
+*VI. …*
 
-VII. Unidad productiva familiar, a la unidad de explotación que depende preponderantemente del trabajo familiar desarrollado sobre determinada área, con independencia de su forma jurídica o régimen de tenencia del predio, administrada y operada directamente por los miembros de la familia, quienes, residiendo en él o en zona cercana, obtienen de ella su principal fuente de ingreso.
+*VII. Unidad productiva familiar, a la unidad de explotación que depende preponderantemente del trabajo familiar desarrollado sobre determinada área, con independencia de su forma jurídica o régimen de tenencia del predio, administrada y operada directamente por los miembros de la familia, quienes, residiendo en él o en zona cercana, obtienen de ella su principal fuente de ingreso.*
 
 *REFORMA VIGENTE: Fe de erratas al Periódico Oficial “Tierra y Libertad” 6169, de fecha 13 de febrero de 2023. Antes decía:*
 
-X. Artículo 3. Para efectos de esta ley, se entenderá por:
+*X. Artículo 3. Para efectos de esta ley, se entenderá por:*
 
-XI. Agricultura familiar, al modo de vida y trabajo agrícola practicado por las personas que integran un mismo núcleo familiar, a través de unidades productivas familiares. Su fruto es destinado al consumo propio o al trueque y comercialización, pudiendo provenir de la recolección, agricultura, silvicultura, pesca, artesanía o servicios, en diversos rubros, tales como el hortícola, frutícola, forestal, apícola, pecuario, industrial rural, pesquero artesanal, acuícola y de agroturismo;
+*XI. Agricultura familiar, al modo de vida y trabajo agrícola practicado por las personas que integran un mismo núcleo familiar, a través de unidades productivas familiares. Su fruto es destinado al consumo propio o al trueque y comercialización, pudiendo provenir de la recolección, agricultura, silvicultura, pesca, artesanía o servicios, en diversos rubros, tales como el hortícola, frutícola, forestal, apícola, pecuario, industrial rural, pesquero artesanal, acuícola y de agroturismo;*
 
-XII. Autoridad municipal, a la unidad administrativa en materia de desarrollo agropecuario del municipio que corresponda;
+*XII. Autoridad municipal, a la unidad administrativa en materia de desarrollo agropecuario del municipio que corresponda;*
 
-XIII. Comunidad, al conjunto de individuos y familias con características étnicas o culturales comunes, afincado en una región determinada y dotado de una organización básica bajo la cual se producen colectivamente alimentos y otros bienes de intercambio, para consumo propio o comercialización;
+*XIII. Comunidad, al conjunto de individuos y familias con características étnicas o culturales comunes, afincado en una región determinada y dotado de una organización básica bajo la cual se producen colectivamente alimentos y otros bienes de intercambio, para consumo propio o comercialización;*
 
-XIV. Consejo, al Consejo Consultivo de Agricultura Familiar del Estado de Morelos;
+*XIV. Consejo, al Consejo Consultivo de Agricultura Familiar del Estado de Morelos;*
 
-XV. Registro, a la recolección y resguardo de información significativa sobre las unidades de agricultura familiar, con base al registro voluntario de sus titulares y en régimen de declaración expresa, relativa a aspectos cualitativos y cuantitativos de la producción;
+*XV. Registro, a la recolección y resguardo de información significativa sobre las unidades de agricultura familiar, con base al registro voluntario de sus titulares y en régimen de declaración expresa, relativa a aspectos cualitativos y cuantitativos de la producción;*
 
-XVI. Secretaría, a la Secretaría de Desarrollo Agropecuario del Poder Ejecutivo del Estado de Morelos, y
+*XVI. Secretaría, a la Secretaría de Desarrollo Agropecuario del Poder Ejecutivo del Estado de Morelos, y*
 
-XVII. Unidad productiva familiar, a la unidad de explotación que depende preponderantemente del trabajo familiar desarrollado sobre determinada área, con independencia de su forma jurídica o régimen de tenencia del predio, administrada y operada directamente por los miembros de la familia, quienes, residiendo en él o en zona cercana, obtienen de ella su principal fuente de ingreso.
+*XVII. Unidad productiva familiar, a la unidad de explotación que depende preponderantemente del trabajo familiar desarrollado sobre determinada área, con independencia de su forma jurídica o régimen de tenencia del predio, administrada y operada directamente por los miembros de la familia, quienes, residiendo en él o en zona cercana, obtienen de ella su principal fuente de ingreso.*
 
 ###### Artículo 4.
 
@@ -137,15 +137,15 @@ d) Capacitación y formación profesional adecuada a las personas integrantes de
 
 *REFORMA VIGENTE.- Se reforman los incisos a) y d) de la fracción IV, por Artículo Único del Decreto No. 457, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: Artículo 5. …*
 
-I. a la III. …
+*I. a la III. …*
 
-IV. …
+*IV. …*
 
-a) Investigación agropecuaria orientada a las características particulares de la agricultura familiar, facilitando la apropiación de las innovaciones y buenas prácticas por los agricultores familiares;
+*a) Investigación agropecuaria orientada a las características particulares de la agricultura familiar, facilitando la apropiación de las innovaciones y buenas prácticas por los agricultores familiares;*
 
-b) y c) …
+*b) y c) …*
 
-d) Capacitación y formación profesional adecuada a los distintos integrantes del núcleo familiar, así como las comunidades campesinas y nativas, para el desarrollo de sus capacidades de producción, gestión, organización, planificación y formulación de proyectos de agricultura familiar.
+*d) Capacitación y formación profesional adecuada a los distintos integrantes del núcleo familiar, así como las comunidades campesinas y nativas, para el desarrollo de sus capacidades de producción, gestión, organización, planificación y formulación de proyectos de agricultura familiar.*
 
 *OBSERVACIÓN GENERAL: En el Artículo Único del Decreto No. 457, establece que se reforman los incisos a) y b); no obstante, dentro del cuerpo de dicho Decreto, se observa que la reforma correcta es a los incisos a) y d), por lo que el inciso b) no tiene reforma alguna. Sin que a la fecha exista fe de erratas al respecto.*
 
@@ -195,7 +195,7 @@ I. Realizar las gestiones ante las dependencias competentes para regularizar la 
 
 II. Priorizar el acceso de las pequeñas personas agricultoras o conductoras de las unidades productivas familiares a los programas de mejoramiento de capacidades técnicas y uso de tecnología, así como al uso de información para el desarrollo de sus unidades productivas familiares;
 
-III. Promover proyectos para el acceso efectivo de las familias dedicadas a la agricultura familiar a los servicios básicos de agua y desagüe, energía eléctrica, salud y educación, para elevar su calidad de vida;
+III. Promover proyectos para el acceso efectivo de las familias dedicadas a la agricultura familiar a los servicios básicos de agua y desagüe, energía eléctrica, salud y educación, para elevar su calidad de vida;
 
 IV. Impulsar el uso eficiente y racional de los recursos hídricos y mejorar el acceso de las personas agricultoras familiares a programas de infraestructura hídrica y de riego tecnificado, así como de conservación y recuperación de fuentes de agua;
 
@@ -209,19 +209,19 @@ VII. Promover la participación de las personas agricultoras familiares en feria
 
 *REFORMA VIGENTE.- Se reforman las fracciones I, II, IV, VI y VII, por Artículo Único del Decreto No. 457, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: Artículo 7. …*
 
-I. Realizar las gestiones ante las dependencias competentes para regularizar la tenencia de la tierra de los productores comprendidos en la agricultura familiar, que así lo soliciten;
+*I. Realizar las gestiones ante las dependencias competentes para regularizar la tenencia de la tierra de los productores comprendidos en la agricultura familiar, que así lo soliciten;*
 
-II. Priorizar el acceso de los pequeños agricultores o conductores de las unidades productivas familiares a los programas de mejoramiento de capacidades técnicas y uso de tecnología, así como al uso de información para el desarrollo de sus unidades productivas familiares;
+*II. Priorizar el acceso de los pequeños agricultores o conductores de las unidades productivas familiares a los programas de mejoramiento de capacidades técnicas y uso de tecnología, así como al uso de información para el desarrollo de sus unidades productivas familiares;*
 
-III. …
+*III. …*
 
-IV. Impulsar el uso eficiente y racional de los recursos hídricos y mejorar el acceso de los agricultores familiares a programas de infraestructura hídrica y de riego tecnificado, así como de conservación y recuperación de fuentes de agua;
+*IV. Impulsar el uso eficiente y racional de los recursos hídricos y mejorar el acceso de los agricultores familiares a programas de infraestructura hídrica y de riego tecnificado, así como de conservación y recuperación de fuentes de agua;*
 
-V. ...
+*V. ...*
 
-VI. Fomentar y estimular la asociación y cooperación de los agricultores familiares mediante programas de generación de capacidades en gestión técnica y empresarial; y,
+*VI. Fomentar y estimular la asociación y cooperación de los agricultores familiares mediante programas de generación de capacidades en gestión técnica y empresarial; y,*
 
-VII. Promover la participación de los agricultores familiares en ferias locales, nacionales e internacionales, en su caso, otorgándoles prioridad en el cumplimiento de las atribuciones del Poder Ejecutivo del estado y los ayuntamientos para promocionar los productos de la agricultura familiar.
+*VII. Promover la participación de los agricultores familiares en ferias locales, nacionales e internacionales, en su caso, otorgándoles prioridad en el cumplimiento de las atribuciones del Poder Ejecutivo del estado y los ayuntamientos para promocionar los productos de la agricultura familiar.*
 
 ###### Artículo 8.
 
@@ -251,15 +251,15 @@ V. Las demás que establezca el reglamento de esta ley.
 
 *REFORMA VIGENTE.- Se reforman las fracciones II y IV, por Artículo Único del Decreto No. 457, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: Artículo 9. …*
 
-I. …
+*I. …*
 
-II. Promover la investigación científica orientada a las características particulares de la agricultura familiar, facilitando la apropiación de las innovaciones y buenas prácticas por los agricultores familiares;
+*II. Promover la investigación científica orientada a las características particulares de la agricultura familiar, facilitando la apropiación de las innovaciones y buenas prácticas por los agricultores familiares;*
 
-III. …
+*III. …*
 
-IV. Promover la agricultura familiar a través de capacitación y formación profesional adecuada a los distintos integrantes del núcleo familiar, así como las comunidades para el desarrollo de sus capacidades de producción, gestión, organización, planificación y formulación de proyectos de agricultura familiar; y,
+*IV. Promover la agricultura familiar a través de capacitación y formación profesional adecuada a los distintos integrantes del núcleo familiar, así como las comunidades para el desarrollo de sus capacidades de producción, gestión, organización, planificación y formulación de proyectos de agricultura familiar; y,*
 
-V. …
+*V. …*
 
 ###### Artículo 10.
 
@@ -313,57 +313,57 @@ XVI. Las demás que establezca el reglamento de esta ley.
 
 *REFORMA VIGENTE.- Se reforman las fracciones IV, V y IX, por Artículo Único del Decreto No. 457, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: Artículo 12. …*
 
-I. a la III. …
+*I. a la III. …*
 
-IV. Facilitar y promover la asociación y la cooperación de los agricultores familiares y poner en práctica programas de generación de capacidades en gestión técnica y empresarial;
+*IV. Facilitar y promover la asociación y la cooperación de los agricultores familiares y poner en práctica programas de generación de capacidades en gestión técnica y empresarial;*
 
-V. Promover la participación de los agricultores familiares en ferias locales e internacionales;
+*V. Promover la participación de los agricultores familiares en ferias locales e internacionales;*
 
-VI. a la VIII. …
+*VI. a la VIII. …*
 
-IX. Coadyuvar con los ayuntamientos, los representantes de la sociedad civil y las comunidades, tomando en consideración sus opiniones, respetando las prácticas ancestrales de municipios, pueblos y comunidades indígenas en el desarrollo y fomento de la agricultura familiar;
+*IX. Coadyuvar con los ayuntamientos, los representantes de la sociedad civil y las comunidades, tomando en consideración sus opiniones, respetando las prácticas ancestrales de municipios, pueblos y comunidades indígenas en el desarrollo y fomento de la agricultura familiar;*
 
-X. a la XVI. …
+*X. a la XVI. …*
 
 *REFORMA VIGENTE: Fe de erratas al Periódico Oficial “Tierra y Libertad” 6169, de fecha 13 de febrero de 2023. Antes decía:*
 
-VI. Artículo 10. La Secretaría de Educación del Estado de Morelos realizará las acciones necesarias para promover la agricultura familiar en la educación de todos los niveles de los morelenses, y diseñará e implementará las estrategias y políticas públicas que considere necesarios, en el ámbito de su respectiva competencia.
+*VI. Artículo 10. La Secretaría de Educación del Estado de Morelos realizará las acciones necesarias para promover la agricultura familiar en la educación de todos los niveles de los morelenses, y diseñará e implementará las estrategias y políticas públicas que considere necesarios, en el ámbito de su respectiva competencia.*
 
-VII. Artículo 11. La Secretaría y los ayuntamientos informarán a la población por los medios electrónicos y físicos, que consideren pertinentes, los derechos previstos en esta ley y adoptarán las medidas que consideren necesarias para facilitar y promover la agricultura familiar.
+*VII. Artículo 11. La Secretaría y los ayuntamientos informarán a la población por los medios electrónicos y físicos, que consideren pertinentes, los derechos previstos en esta ley y adoptarán las medidas que consideren necesarias para facilitar y promover la agricultura familiar.*
 
-VIII. Artículo 12. Además de las atribuciones que le confiere la Ley Orgánica de la Administración Pública del Estado Libre y Soberano de Morelos, corresponde a la Secretaría, conforme a la suficiencia y disponibilidad presupuestal, lo siguiente:
+*VIII. Artículo 12. Además de las atribuciones que le confiere la Ley Orgánica de la Administración Pública del Estado Libre y Soberano de Morelos, corresponde a la Secretaría, conforme a la suficiencia y disponibilidad presupuestal, lo siguiente:*
 
-IX. Diseñar y ejecutar las políticas públicas y programas gubernamentales con incidencia en la agricultura familiar;
+*IX. Diseñar y ejecutar las políticas públicas y programas gubernamentales con incidencia en la agricultura familiar;*
 
-X. Desarrollar programas, en los que se incluya el componente de apoyo para la asesoría y capacitación, para el fortalecimiento de las actividades de producción, transformación, acondicionamiento y comercialización otorgados a las unidades de producción familiar;
+*X. Desarrollar programas, en los que se incluya el componente de apoyo para la asesoría y capacitación, para el fortalecimiento de las actividades de producción, transformación, acondicionamiento y comercialización otorgados a las unidades de producción familiar;*
 
-XI. Gestionar infraestructura y servicios para el acceso efectivo de las familias dedicadas a la agricultura familiar a los servicios básicos de agua para consumo y riego, saneamiento, electricidad, salud, educación y recreación;
+*XI. Gestionar infraestructura y servicios para el acceso efectivo de las familias dedicadas a la agricultura familiar a los servicios básicos de agua para consumo y riego, saneamiento, electricidad, salud, educación y recreación;*
 
-XII. Facilitar y promover la asociación y la cooperación de los agricultores familiares y poner en práctica programas de generación de capacidades en gestión técnica y empresarial;
+*XII. Facilitar y promover la asociación y la cooperación de los agricultores familiares y poner en práctica programas de generación de capacidades en gestión técnica y empresarial;*
 
-XIII. Promover la participación de los agricultores familiares en ferias locales e internacionales;
+*XIII. Promover la participación de los agricultores familiares en ferias locales e internacionales;*
 
-XIV. Crear y mantener actualizados los registros de la agricultura familiar;
+*XIV. Crear y mantener actualizados los registros de la agricultura familiar;*
 
-XV. Conducir la promoción y el desarrollo de la agricultura familiar;
+*XV. Conducir la promoción y el desarrollo de la agricultura familiar;*
 
-XVI. Definir las estrategias y desarrollar los programas que permitan cumplir con las finalidades y objetivos de esta ley;
+*XVI. Definir las estrategias y desarrollar los programas que permitan cumplir con las finalidades y objetivos de esta ley;*
 
-XVII. Coadyuvar con los ayuntamientos, los representantes de la sociedad civil y las comunidades, tomando en consideración sus opiniones, respetando las prácticas ancestrales de municipios, pueblos y comunidades indígenas en el desarrollo y fomento de la agricultura familiar;
+*XVII. Coadyuvar con los ayuntamientos, los representantes de la sociedad civil y las comunidades, tomando en consideración sus opiniones, respetando las prácticas ancestrales de municipios, pueblos y comunidades indígenas en el desarrollo y fomento de la agricultura familiar;*
 
-XVIII. Establecer las condiciones que permitan el desarrollo de sistemas sostenibles de agricultura familiar;
+*XVIII. Establecer las condiciones que permitan el desarrollo de sistemas sostenibles de agricultura familiar;*
 
-XIX. Informar, supervisar y evaluar la actividad en su ámbito de competencia respecto de la agricultura familiar;
+*XIX. Informar, supervisar y evaluar la actividad en su ámbito de competencia respecto de la agricultura familiar;*
 
-XX. Promover ante las instituciones de educación superior y otros organismos, investigaciones que beneficien la creación, desarrollo y fomento de la agricultura familiar;
+*XX. Promover ante las instituciones de educación superior y otros organismos, investigaciones que beneficien la creación, desarrollo y fomento de la agricultura familiar;*
 
-XXI. Promover la agricultura familiar y la implementación de las estrategias y programas que permitan cumplir con las finalidades y objetivos de esta ley;
+*XXI. Promover la agricultura familiar y la implementación de las estrategias y programas que permitan cumplir con las finalidades y objetivos de esta ley;*
 
-XXII. Determinar los indicadores adecuados para medir el progreso en la aplicación de esta ley; deberán ser específicos, comprobables y limitados en el tiempo;
+*XXII. Determinar los indicadores adecuados para medir el progreso en la aplicación de esta ley; deberán ser específicos, comprobables y limitados en el tiempo;*
 
-XXIII. Coadyuvar con las autoridades municipales para el cumplimiento de esta ley; y,
+*XXIII. Coadyuvar con las autoridades municipales para el cumplimiento de esta ley; y,*
 
-XXIV. Las demás que establezca el reglamento de esta ley.
+*XXIV. Las demás que establezca el reglamento de esta ley.*
 
 #### CAPÍTULO IV · DE LA PARTICIPACIÓN CIUDADANA
 
@@ -387,9 +387,9 @@ Las personas representantes gubernamentales deberán ser con nivel de secretario
 
 *REFORMA VIGENTE.- Reformado por Artículo Único del Decreto No. 457, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: Artículo 14. La persona titular del Poder Ejecutivo, en el reglamento de esta ley, establecerá el consejo que será el órgano colegiado de consulta cuyo objeto es orientar, fomentar, promover, impulsar, apoyar y proponer políticas públicas para el fomento de la agricultura familiar, así como evaluar el cumplimiento de la presente ley.*
 
-El reglamento de la presente ley, establecerá la coordinación y toma de decisiones en la que se debe reflejar el carácter multisectorial de la actividad de agricultura familiar, con participación de representantes gubernamentales, la sociedad civil, el sector privado, los gremios, la academia, universidades, institutos de investigación y estadísticas.
+*El reglamento de la presente ley, establecerá la coordinación y toma de decisiones en la que se debe reflejar el carácter multisectorial de la actividad de agricultura familiar, con participación de representantes gubernamentales, la sociedad civil, el sector privado, los gremios, la academia, universidades, institutos de investigación y estadísticas.*
 
-Los representantes gubernamentales deberán ser con nivel de secretario de estado, con el objeto de asegurar que el desarrollo y fomento de la agricultura familiar reciba la prioridad adecuada.
+*Los representantes gubernamentales deberán ser con nivel de secretario de estado, con el objeto de asegurar que el desarrollo y fomento de la agricultura familiar reciba la prioridad adecuada.*
 
 ###### Artículo 15.
 
@@ -423,7 +423,7 @@ Para el cumplimiento de lo establecido en el artículo que antecede, se establec
 
 ###### Artículo 18.
 
-La Secretaría establecerá, operará y mantendrá actualizado un registro, el cual será una herramienta de consulta para generar políticas públicas, acciones y estrategias que impulsen el desarrollo de las unidades productivas familiares; mismo que se podrá desagregar de los registros con los que ya cuenta la Secretaría.
+La Secretaría establecerá, operará y mantendrá actualizado un registro, el cual será una herramienta de consulta para generar políticas públicas, acciones y estrategias que impulsen el desarrollo de las unidades productivas familiares; mismo que se podrá desagregar de los registros con los que ya cuenta la Secretaría.
 
 ###### Artículo 19.
 

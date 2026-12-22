@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-12-01'
 ---
 
 # Ley de Presupuesto, Contabilidad y Gasto Público del Estado
@@ -400,25 +401,17 @@ El Secretario General de Gobierno.- Lic. CARLOS GALINDO MARTÍNEZ.-Rúbrica.
 
 DECRETO No. 205 DE LA LIV LEGISLATURA, PERIÓDICO OFICIAL No.13, FECHA 14 DE AGOSTO DE 1980.
 
-\--------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No.17 DE LA LVI LEGISLATURA, PERIÓDICO OFICIAL No. 11, DE FECHA 02 DE FEBRERO DE 1984.
 
 MODIFICA LOS ARTÍCULOS 1, 4, 5, 6, 7, 8, 9, 10, 12, 16, 17 FRACCIÓN VIII, 18, 21, 22, 23, 25, 26, 27, 28, 30, 31, 32, 34, 35, 36, 37, 38, 39, 40, 42, 43, 44, 45, 46, 47, 48, ADICIONA LOS ARTÍCULOS 49, 50, 51, 52, 53 Y 54
-
-\---------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO No. 310 DE LA LVIII LEGISLATURA, PERIÓDICO OFICIAL No. 31, DE FECHA 16 DE ABRIL DE 1992.
 
 MODIFICA LOS ARTÍCULOS 15 PRIMER PÁRRAFO, 37 PRIMER PÁRRAFO Y 42 SEGUNDO PÁRRAFO.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 58 DE LA LX LEGISLATURA, PERIÓDICO OFICIAL No. 50, DE FECHA 21 DE DICIEMBRE DE 1995.
 
 REFORMA EL ARTÍCULO 18
-
-\----------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO No. 119 DE LA LXVI LEGISLATURA, PERIÓDICO OFICIAL No. 14, DE FECHA 16 DE FEBRERO DE 2014.
 
@@ -436,8 +429,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. CARLOS MATUK LÓPEZ DE NAVA, PRESIDENTE; DIP. JUAN QUIÑONEZ RUIZ, SECRETARIO; DIP. FERNANDO BARRAGÁN GUTIÉRREZ, SECRETARIO. RÚBRICAS.
 
-\------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 560 DE LA LXVI LEGISLATURA, PERIÓDICO OFICIAL No.54 BIS, DE FECHA 07 DE JULIO DE 2016.
 
 ARTÍCULO ÚNICO. Se reforman los artículos 44 y 48 de la Ley de Presupuesto, Contabilidad y Gasto Público del Estado, para quedar como sigue:
@@ -453,8 +444,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (30) treinta días del mes de junio del año (2016) dos mil dieciséis.
 
 DIP. OCTAVIO CARRETE CARRETE, PRESIDENTE; DIP. MA. DEL CARMEN VILLALOBOS VALENZUELA, SECRETARIA; DIP. MARTÍN HERNÁNDEZ ORTÍZ, SECRETARIO. RÚBRICAS.
-
-\------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 74, LXVII LEGISLATURA, PERIODICO OFICIAL No. 19 DE FECHA 5 DE MARZO DE 2017.
 
@@ -476,8 +465,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. JORGE ALEJANDRO SALUM DEL PALACIO, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. SILVIA PATRICIA JIMÉNEZ DELGADO, SECRETARIA. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 116, LXVII LEGISLATURA, PERIODICO OFICIAL No. 23 DE FECHA 19 DE MARZO DE 2017.
 
 ARTÍCULO ÚNICO.- Se reforma y adiciona al artículo 23 de la Ley de Presupuesto, Contabilidad y Gasto Público del Estado para quedar como sigue:
@@ -494,8 +481,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GINA GERARDINA CAMPUZANO GONZÁLEZ, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. MAR GRECIA OLIVA GONZÁLEZ, SECRETARIA. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 344, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 68 DE FECHA 23 DE AGOSTO DE 2020.
 
 ARTÍCULO PRIMERO. Se adiciona un párrafo al numeral 14, se reforman los artículos 17 fracción I y 39, todos de la Ley de Presupuesto, Contabilidad y Gasto Público.
@@ -511,8 +496,6 @@ El Ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (30) treinta días del mes de julio del año (2020) dos mil veinte.
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTA; DIP. SANDRA LILIA AMAYA ROSALES, SECRETARIA; DIP. CLAUDIA JULIETA DOMÍNGUEZ ESPINOZA, SECRETARIA. RÚBRICAS.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 562, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 48 BIS DE FECHA 17 DE JUNIO DE 2021.
 
@@ -532,8 +515,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MARÍA ELENA GONZÁLEZ RIVERA, PRESIDENTA; DIP. NANCI CAROLINA VÁSQUEZ NUÑEZ, SECRETARIA; DIP. RAMÓN ROMÁN VÁSQUEZ, SECRETARIO. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 10, LXIX LEGISLATURA, PERIODICO OFICIAL No. 100 DE FECHA 16 DE DICEMBRE DE 2021.
 
 ARTÍCULO ÚNICO. Se reforma el artículo 45 de la Ley de Presupuesto, Contabilidad y Gasto Público del Estado de Durango.
@@ -550,8 +531,6 @@ Dado en el Salón de Sesiones del Congreso del Estado, en Victoria de Durango, D
 
 DIP. GERARDO GALAVIZ MARTÍNEZ PRESIDENTE. DIP. SUGHEY ADRIANA TORRES RODRIGUEZ SECRETARIA. DIP. ALEJANDRA DEL VALLE RAMÍREZ SECRETARIA. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 385, LXIX LEGISLATURA, PERIODICO OFICIAL No. 45 DE FECHA 4 DE JUNIO DE 2023.
 
 ARTÍCULO ÚNICO. - Se reforman el tercer párrafo del artículo 14 y la fracción I del artículo 17 de la Ley de Presupuesto, Contabilidad y Gasto Público del Estado.
@@ -567,8 +546,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (24) veinticuatro días del mes de mayo del año (2023) dos mil veintitrés.
 
 DIP. BERNABÉ AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 070, LXX LEGISLATURA, PERIODICO OFICIAL No. 96 DE FECHA 1 DE DICIEMBRE DE 2024.
 

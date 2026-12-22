@@ -8,8 +8,16 @@ articles: 19
 source: https://congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa268.docx
 publisher: H. Congreso del Estado de Coahuila de Zaragoza
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2026-12-04'
+  gazette: Periódico Oficial del Estado de Coahuila
+  decree: '563'
+  in_force: '2026-12-05'
+  articles:
+  - '8'
+  - 8 Bis
 ---
 
 # Ley de Prevención del Suicidio para el Estado de Coahuila de Zaragoza

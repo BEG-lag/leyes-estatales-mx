@@ -3,13 +3,14 @@ title: Ley que crea la Comisión Estatal de Derechos Humanos
 slug: sonora_ley_que_crea_la_comision_estatal_de_derechos_humanos
 kind: ley
 jurisdiction: Sonora
-last_reform: '2020-01-31'
+last_reform: '2020-01-30'
 articles: 74
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/jTO_Gi4EoYI5KTDvP1VZ6vwVPcLJtjEp.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2020-01-31'
 ---
 
 # Ley que crea la Comisión Estatal de Derechos Humanos
@@ -710,7 +711,7 @@ ARTICULO TERCERO.- El Reglamento Interno de la Comisión Estatal de Derechos Hum
 
 ARTICULO CUARTO.- El Gobierno del Estado deberá proporcionar a la Comisión los recursos materiales y financieros para su debido funcionamiento, hasta en tanto le sea autorizado su presupuesto.
 
-TRANSITORIOS DE LA LEY No. 101
+**TRANSITORIOS DE LA LEY No. 101**
 
 ARTICULO PRIMERO.- La presente Ley entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -720,13 +721,13 @@ ARTICULO TERCERO.- Se derogan aquellas disposiciones que en lo conducente se opo
 
 ARTICULO CUARTO.- Las facultades otorgadas en la presente Ley a las Comisiones Unidas de Justicia y Derechos Humanos a efecto de instruir el procedimiento de selección y nombramiento del Presidente de la Comisión Estatal de Derechos Humanos del Estado, entrará en vigor una vez concluido el periodo ordinario del actual Presidente de dicho Organismo.
 
-TRANSITORIOS DEL DECRETO No. 202
+**TRANSITORIOS DEL DECRETO No. 202**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado.
 
 ARTÍCULO SEGUNDO.- Dentro de un plazo de quince días hábiles a partir del inicio de la vigencia del presente Decreto, el Titular del Poder Ejecutivo deberá remitir al Congreso del Estado los nombres de las seis personas que se propongan para integrar al Consejo de la Comisión Estatal de Derechos Humanos en substitución de los que actualmente desempeñan dichos cargos, y en su caso, ratificados que fueren los correspondientes nombramientos, las personas que resulten designadas resolverán por sorteo, ante la presencia del Presidente de la Comisión, el orden en que serán substituidos para cumplir con la forma escalonada de dos, cuatro y seis años de las subsecuentes designaciones en los términos del artículo 18 de la ley, comunicándose lo conducente tanto al titular del Poder Ejecutivo como al Congreso del Estado. Si concluye dicho plazo de quince días sin recibirse la propuesta del Gobernador, el Congreso procederá en los términos del último párrafo del artículo 19 de la ley.
 
-TRANSITORIOS DE LA LEY No. 80
+**TRANSITORIOS DE LA LEY No. 80**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -734,15 +735,15 @@ ARTÍCULO SEGUNDO.- Dentro de los treinta días hábiles siguientes a la entrada
 
 ARTÍCULO TERCERO.- Se derogan todas aquellas disposiciones que se opongan al presente Decreto.
 
-TRANSITORIOS DE LA LEY No. 139
+**TRANSITORIOS DE LA LEY No. 139**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigencia al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIO DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIOS DEL DECRETO 91
+**TRANSITORIOS DEL DECRETO 91**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor en todo el Estado de Sonora a partir del 01 de enero de 2020, previa su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -774,7 +775,7 @@ DECRETO No. 91; Edición Especial, de fecha 27 de diciembre de 2019, que adicion
 
 *FE DE ERRATAS PUBLICADA EN EL B.O. No. 9, sección I, de fecha 30 de enero del 2020, respecto del Decreto 91, publicado en Boletín Oficial, Edición Especial; de fecha 27 de diciembre de 2019.*
 
-I N D I C E
+INDICE
 
 LEY QUE CREA LA COMISION ESTATAL DE DERECHOS HUMANOS 1
 

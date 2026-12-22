@@ -3,6 +3,7 @@ title: Ley que Crea la Universidad Tecnológica Linares
 slug: nuevo_leon_ley_que_crea_la_universidad_tecnologica_linares
 kind: ley
 jurisdiction: Nuevo León
+last_reform: '2010-06-02'
 articles: 30
 source: https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/LEY%20QUE%20CREA%20LA%20UNIVERSIDAD%20TECNOLOGICA%20LINARES.doc
 publisher: H. Congreso del Estado de Nuevo León

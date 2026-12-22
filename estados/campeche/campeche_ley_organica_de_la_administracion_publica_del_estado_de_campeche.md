@@ -3,13 +3,14 @@ title: Ley Orgánica de la Administración Pública del Estado de Campeche
 slug: campeche_ley_organica_de_la_administracion_publica_del_estado_de_campeche
 kind: ley
 jurisdiction: Campeche
-last_reform: '2026-01-01'
+last_reform: '2025-12-29'
 articles: 52
 source: https://legislacion.congresocam.gob.mx/~documents/anticorrupcion/ley-organica-de-la-administracion-publica-del-estado-de-campeche-1/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-29'
 ---
 
 # Ley Orgánica de la Administración Pública del Estado de Campeche
@@ -1646,8 +1647,6 @@ III. Que a la Gobernadora o al Gobernador le corresponda la facultad de nombrar 
 
 Los fideicomisos públicos son aquellos que el Estado constituye por Acuerdo de la Gobernadora o el Gobernador y que cuentan con una estructura orgánica análoga a los organismos descentralizados. En la constitución de estos fideicomisos, la representación del Estado como fideicomitente estará a cargo la persona titular de la Secretaría de Administración, Finanzas y Planeación. El Comité Técnico de cada uno de estos fideicomisos será presidido por el titular del Organismo Centralizado que el Ejecutivo determine. Los fideicomisos a los que se refiere este párrafo serán considerados Entidades Paraestatales.
 
-.
-
 Los fideicomisos que no cumplan con los requisitos señalados en el párrafo anterior no serán considerados Entidades Paraestatales y podrán ser administrados por los Organismos Centralizados o por las Entidades Paraestatales, los cuales estarán sujetos a las reglas y supervisión que les sean aplicables conforme a la legislación correspondiente.
 
 *Nota: Se reformó el párrafo primero mediante decreto 189 de la LXV Legislatura, publicado en el P.O. del Estado No. 2565, Tercera Sección, de fecha 29 de diciembre de 2025.*
@@ -1686,7 +1685,9 @@ La Unidad de Programas y Proyectos de Inversión Pública del Estado de Campeche
 
 Quedan garantizados los derechos laborales y de seguridad social de las y los servidores públicos que en virtud del presente decreto, se transfieren de una Secretaría a otra.
 
-ARTÍCULO QUINTO.- El Ejecutivo Estatal deberá crear un organismo descentralizado en materia de artes y cultura, el cual estará constituido por el presupuesto de la Secretaría de Cultura. Este organismo descentralizado deberá crearse a través del Acuerdo correspondiente antes del día 31 de diciembre de En el Acuerdo de creación se establecerá el régimen laboral de las y los servidores públicos que le serán adscritos, respetando en su integridad todos sus derechos laborales y de seguridad social.
+ARTÍCULO QUINTO.- El Ejecutivo Estatal deberá crear un organismo descentralizado en materia de artes y cultura, el cual estará constituido por el presupuesto de la Secretaría de Cultura. Este organismo descentralizado deberá crearse a través del Acuerdo correspondiente antes del día 31 de diciembre de 2021.
+
+En el Acuerdo de creación se establecerá el régimen laboral de las y los servidores públicos que le serán adscritos, respetando en su integridad todos sus derechos laborales y de seguridad social.
 
 ARTÍCULO SEXTO.- El Ejecutivo Estatal deberá crear un organismo descentralizado en materia de patrimonio cultural, el cual estará constituido de conformidad con lo previsto en la Ley de Presupuesto de Egresos del Estado para el ejercicio fiscal 2022. Este organismo descentralizado deberá crearse a través del Acuerdo correspondiente antes del día 31 de diciembre de 2021.
 
@@ -1752,7 +1753,7 @@ C. José Héctor Hernán Malavé Gamboa, Diputado Presidente.- C. Landy María V
 
 DECRETO 161, QUE REFORMÓ LAS FRACCIONES XIV, XX, XXII, XXIII, XXVII, XXXII, XLI,XLVIII, L, LI Y LII DEL ARTÍCULOS 28; LAS FRACCIONES III, IV Y XXIV DEL ARTÍCULO 29; LA FRACCIÓN XVII DEL ARTÍCULO 30 Y LAS FRACCIONES VIII, XIV, XV, XXXI Y XXXII DEL ARTÍCULO 45; ADICIONÓ LAS FRACCIONES LIII, LIV, LV Y LVI AL ARTÍCULO 28; LAS FRACCIONES XXXIII, XXXIV, XXXV, XXXVI Y XXXVII AL ARTÍCULO 45 Y, DEROGÓ LAS FRACCIONES XXVI, XXXII, XXXIII, XXXIV Y XXXV DEL ARTÍCULO 29 Y LA FRACCIÓN IX DEL ARTÍCULO 35, TODOS DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 1828 SEGUNDA SECCIÓN DE FECHA 19 DE DICIEMBRE DE 2022.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor el 1 de enero de 2023, previa publicación en el Periódico Oficial del Estado.
 
@@ -1834,7 +1835,7 @@ Artículo Tercero.- Se derogan todas aquellas disposiciones legales y reglamenta
 
 Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Francisco de Campeche, Campeche, a los veintiocho días del mes de septiembre del año dos mil veinticuatro.
 
-C. José Antonio Jiménez Gutiérrez, Diputado Presidente. Rúbrica.- C. Jorge Luis López Gamboa, Diputado Secretario. Rúbrica.- C. César Andrés González David, Diputado Secretario.- Rúbrica. - - - - DECRETO 7, QUE REFORMÓ LA FRACCIÓN LIV DEL ARTÍCULO 28 DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 2281 DE FECHA 28 DE OCTUBRE DE
+C. José Antonio Jiménez Gutiérrez, Diputado Presidente. Rúbrica.- C. Jorge Luis López Gamboa, Diputado Secretario. Rúbrica.- C. César Andrés González David, Diputado Secretario.- Rúbrica. - - - - DECRETO 7, QUE REFORMÓ LA FRACCIÓN LIV DEL ARTÍCULO 28 DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 2281 DE FECHA 28 DE OCTUBRE DE 2024.
 
 **TRANSITORIOS**
 

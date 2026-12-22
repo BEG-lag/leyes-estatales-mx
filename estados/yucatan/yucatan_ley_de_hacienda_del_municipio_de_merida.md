@@ -3,13 +3,19 @@ title: Ley de Hacienda del Municipio de Mérida
 slug: yucatan_ley_de_hacienda_del_municipio_de_merida
 kind: ley
 jurisdiction: Yucatán
-last_reform: '2025-01-01'
+last_reform: '2024-12-30'
 articles: 189
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/caf547_LEY%20HACIENDA%20M%C3%89RIDA%20(%C3%BCltima%20reforma%2030-DIC-24).docx
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2024-12-30'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
+pending_reforms:
+- published: '2025-12-31'
+  gazette: Diario Oficial del Estado de Yucatán
+  decree: 148/2025
 ---
 
 # Ley de Hacienda del Municipio de Mérida
@@ -6086,7 +6092,7 @@ c) De 41 hasta 100 unidades de propiedad exclusiva, se pagará | 110.40 | Consta
 
 d) De 101 unidades de propiedad exclusiva en adelante, se pagará | 150.30 | Constancia
 
-Fracción reformada DO 23-12-2020 Se deroga. Párrafo derogado DO 22-12-2017 5. De viabilidad para la instalación subterránea o aérea de: a) Ductos o conductores de gas natural, gasolina, diésel y demás derivados del petróleo 0.16 Metro Lineal b) Ductos o conductores para la explotación de servicios digitales 0.06 Metro Lineal c) Ductos o conductores de cualquier tipo, distintos a los señalados en los incisos a) y b) del numeral 5 de esta fracción 0.03 Metro Lineal Numeral adicionado DO 29-12-2021
+*Fracción reformada DO 23-12-2020 Se deroga. Párrafo derogado DO 22-12-2017 5. De viabilidad para la instalación subterránea o aérea de: Numeral adicionado DO 29-12-2021*
 
 a) Ductos o conductores de gas natural, gasolina, diésel y demás derivados del petróleo | 0.16 | Metro Lineal
 
@@ -6960,11 +6966,11 @@ X.- Revisión y validación en línea del trabajo presentado por valuador empadr
 
 XI.- Por la elaboración de plano de armado documental se pagará por cada plano--------------------------------------------------------------------------------------------------- | 20.0 | U.M.A.
 
-Los armados documentales causarán adicionalmente derechos, de conformidad con lo establecido en el artículo 89, fracciones VI, inciso b), VII y VIII y el artículo 95, fracciones I, inciso b) y IV. Fracción adicionada D.O. 30-12-2019 XII.- Información cartográfica digital del Municipio de Mérida, en formato Shape, conforme lo siguiente: a) CD que contiene información a nivel manzana del Municipio de Mérida: 200 U.M.A. b) CD que contiene información a nivel de predio hasta nomenclatura: 500 U.M.A.
+Los armados documentales causarán adicionalmente derechos, de conformidad con lo establecido en el artículo 89, fracciones VI, inciso b), VII y VIII y el artículo 95, fracciones I, inciso b) y IV. Fracción adicionada D.O. 30-12-2019 XII.- Información cartográfica digital del Municipio de Mérida, en formato Shape, conforme lo siguiente:
 
-c) CD que contiene información a nivel manzana del Municipio de Mérida: | | 200 | U.M.A.
+a) CD que contiene información a nivel manzana del Municipio de Mérida: | | 200 | U.M.A.
 
-d) CD que contiene información a nivel de predio hasta nomenclatura: | | 500 | U.M.A.
+b) CD que contiene información a nivel de predio hasta nomenclatura: | | 500 | U.M.A.
 
 *Fracción adicionada D.O. 28-12-2023*
 
@@ -8570,7 +8576,7 @@ el 23 de Diciembre de 2013
 
 ARTÍCULO ÚNICO.- Se reforma el párrafo tercero del artículo 10; se adicionan los incisos d) y e) del artículo 11; se adiciona un último párrafo al artículo 13; se reforman las fracciones I y II del artículo 30; se reforman los párrafos cuarto, sexto y octavo del artículo 31; se reforma el párrafo primero del artículo 37; se reforman las tablas de valores de las fracciones I, II, III, IV y V, se reforman las tablas de valores del inciso A) de la fracción VI del artículo 46; se reforma la tabla de tarifa del artículo 47; se adiciona un párrafo tercero recorriéndose los párrafos tercero y cuarto vigentes para quedar como cuarto y quinto, sucesivamente, del artículo 50; se reforma el artículo 52; se reforma el párrafo primero, se derogan los incisos a) y b) y se adicionan los párrafos sexto, séptimo y octavo del artículo 58; se reforma el artículo 59; se reforma el párrafo primero del artículo 62; se reforma el último párrafo del artículo 65; se deroga la fracción X, se reforma la fracción XIV y se adicionan las fracciones XVII, XVIII y XIX del artículo 75; se reforma la fracción I, se deroga el inciso g) de la fracción II, se reforma la fracción II, se reforman los párrafos tercero y cuarto de la fracción IV, se reforman las fracciones VI, IX, XI, XVI, y se adicionan las fracciones XIX y XX al artículo 76; se reforma el artículo 84; se reforma el párrafo primero y se adiciona un último párrafo al artículo 86; se reforma la fracción VIII y se adiciona la fracción IX al artículo 87; se reforman los artículos 90 y 92; se reforma el párrafo primero del artículo 93; se reforma la fracción VII del artículo 95; se reforma el artículo 97; se adiciona el inciso d) recorriéndose el inciso d) vigente para quedar como e) y se reforman los párrafos segundo, cuarto y quinto del artículo 98; se reforman las fracciones IX y X del artículo 101; se reforma la denominación de la Sección Décimo Primera, del Capítulo II, del Título Segundo, denominado “Derechos por el Uso de Vertederos” para quedar como “Derechos por los Servicios que presta la Subdirección de Ecología”; se reforma el artículo 114; se reforma el párrafo primero del artículo 165; se reforma el último párrafo del artículo 168; se reforma el artículo 171, y se reforma el inciso c) del artículo 176, todos de la Ley de Hacienda del Municipio de Mérida para quedar como sigue:
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 ARTÍCULO PRIMERO.- Este Decreto entrará en vigor el día uno de enero del año dos mil catorce, previa su publicación en el Diario Oficial del Gobierno del Estado.
 
@@ -8680,7 +8686,7 @@ el 30 de Diciembre de 2014
 
 ARTÍCULO ÚNICO.- Se reforma el artículo 1, se reforma la denominación de la Sección Sexta del Capítulo II del Título Primero, se reforma el artículo 20, se adicionan una Sección Séptima al Capítulo II del Título Primero y un artículo 20 A, se reforman los artículos 37, párrafo primero, se reforma el artículo 46, se reforma el artículo 63, párrafos segundo y cuarto; se reforma el artículo 75, fracciones XIV y XIX; se reforma el artículo 76, fracciones XIV, XV y XVI , se reforma el artículo 102, fracciones II, III, IV y último párrafo, se reforma el artículo 103, todos de la Ley de Hacienda del Municipio de Mérida, Yucatán, para quedar en los términos siguientes:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- Este Decreto entrará en vigor el día uno de enero del año dos mil quince, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -8790,7 +8796,7 @@ el 28 de Diciembre de 2015
 
 Artículo único. Se reforma los incisos b), d), e) y se adiciona el inciso f) del artículo 11; se adiciona el artículo 20 A; se reforma la fracción VIII y se adiciona la fracción IX del artículo 30; se reforma el artículo 31; se reforma el artículo 46; se reforma la fracción II del artículo 55; se reforma la fracción I del artículo 56; se reforman el párrafo primero y la fracción VI del artículo 57; se reforma el artículo 60; se reforman las fracciones I y II, y se adiciona el párrafo segundo recorriéndose los actuales párrafo segundo y tercero para pasar a ser tercero y cuarto del artículo 61; se reforman los párrafos primero y segundo del artículo 62; se reforman el inciso c), y el último párrafo del artículo 63; se reforma el artículo 64; se adiciona el artículo 64 A; se adicionan los párrafos tercero y cuarto del artículo 70; se reforma el inciso f) del numeral 1 y se reforman los incisos a), b), c), d), e), se adiciona el inciso f) del numeral 2 ambos de la fracción I; se reforma el segundo párrafo, se reforma el inciso c) de la fracción IV, se reforma la fracción VIII, se reforma el inciso f) de la fracción XIX y se reforma el inciso f) de la fracción XX todos del artículo 76; se reforma el inciso e) y se adiciona el inciso f) de la fracción I del artículo 98; se reforma el párrafo primero de la fracción III del artículo 101; se reforma el artículo 102; se reforma la denominación de la sección décima primera “Derechos por los Servicios que presta la Subdirección de Ecología” del capítulo II del título segundo para quedar como “Derechos por los Servicios que presta la Subdirección de Servicios Generales”; se reforma el párrafo primero, el inciso a) de la fracción I del artículo 114; se adiciona el inciso k) del artículo 176 y se reforma la fracción V del artículo 177 todos de la Ley de Hacienda del Municipio de Mérida, Yucatán, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- Este Decreto entrará en vigor el día uno de enero del año dos mil dieciséis, previa su publicación en el Diario Oficial del Gobierno del Estado.
 
@@ -8908,7 +8914,7 @@ el 30 de Diciembre de 2016
 
 Artículo Único.- Se reforma el artículo 4; se reforma el antepenúltimo párrafo del artículo 9; se adiciona el artículo 9-A; se reforman los incisos b), c) y f) del artículo 11; se reforma el artículo 12; se reforma el primer párrafo del artículo 20; se reforma el artículo 20 A; se adiciona al Título Primero, del Capitulo Segundo, la Sección Octava denominada “Ingresos por ventas de bienes y servicios” que contiene el artículo 20-B; se reforma el artículo 21; se reforma el artículo 22; se reforma el artículo 29; se adiciona el artículo 29-A; se convierte el párrafo séptimo en fracción I, conteniendo los incisos de la a) a la h), se le adiciona el inciso i), se convierte el párrafo noveno en fracción II, conteniendo los incisos de la a) a la f) y se le adiciona el inciso g), todos del artículo 31; se reforma el primer párrafo del artículo 37; se reforma la denominación del título de la sección décima octava para quedar como: “De la unidad de medida y actualización”, perteneciente al Capítulo Tercero del Título Primero; se reforma el artículo 40; se adiciona la fracción II, recorriéndose las actuales fracciones II, III, IV y V para pasar a ser las fracciones III, IV, V y VI del artículo 41; se adiciona la fracción III al artículo 42; se adiciona la fracción III, recorriéndose las actuales III, IV y V para pasar a ser las fracciones IV, V y VI, todas del artículo 43; se reforma la fracción II del artículo 44; se reforma el artículo 46; se adiciona un último párrafo al artículo 48; se reforma el primero, segundo y quinto párrafo del artículo 50; se reforma la fracción XII del artículo 56; se reforman las fracciones IV y VI del artículo 57; se adiciona el inciso e) de la fracción I del artículo 58; se reforma la fracción I del artículo 61; se reforma el segundo párrafo del artículo 70; se reforma la fracción VIII y se adicionan las fracciones XX y XXI del artículo 75; se reforma el artículo 76; se reforma el artículo 79; se reforma el 80; se reforma el artículo 81; se reforma el artículo 84; se reforman los párrafos segundo y tercero del artículo 86; se reforma el artículo 87; se reforma el primer párrafo y se adicionan los numerales 1., 2., 3. y 4. al inciso a) de la fracción III, del artículo 89; se reforman los artículos 93, 95, 97 y 98; se reforma el último párrafo del artículo 99; se reforman los artículos 101, 102, 110, 111, 112, 113, 114, 117, 118, 121 y 122; se reforma la fracción II del artículo 123; se reforman los artículos 124 y 126; se reforman los incisos a) y b) del artículo 129; se reforman los artículos 130 y 131; se adiciona la fracción IV del artículo 140; se reforma el artículo 144; se adiciona al Título Segundo, Capitulo III, la sección Vigésima denominada: “De los derechos por la prestación de servicios en materia de protección civil” que contiene los artículos del 144-A al 144-C; se reforman los artículos 161 y 165; se reforma el último párrafo del artículo 168 y se reforma el artículo 177, todos de la Ley de Hacienda del Municipio de Mérida, Yucatán, para quedar como sigue;
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- Este Decreto entrará en vigor el día uno de enero del año dos mil diecisiete, previa su publicación en el Diario Oficial del Gobierno del Estado.
 
@@ -9182,7 +9188,7 @@ Por el que se modifican diversas disposiciones de la Ley de Hacienda del Municip
 
 Artículo Único.- Se adicionan un segundo y tercer párrafo al artículo 1; se reforma el primer párrafo del artículo 13; se adiciona un segundo párrafo al artículo 20-B; se reforma el primer párrafo del artículo 37; se reforma la fracción II del artículo 44; se reforma el primer párrafo, se adiciona un segundo y tercer párrafo, conteniendo este último las fracciones I, II y III, pasando el actual segundo y tercer párrafo a ser cuarto y quinto respectivamente, del artículo 45; se reforma el artículo 46; se reforma el primer párrafo del artículo 50; se reforma la fracción VI del artículo 57; se reforma el sub inciso d), del inciso B), de la fracción IV y el último párrafo del artículo 58; se reforma la fracción IV, se reforma el tercer párrafo y se deroga el cuarto párrafo del artículo 61; se adiciona la fracción XXII al artículo 75; se deroga el último párrafo de la fracción I del numeral 2, se reforma la cifra del inciso j) de la fracción II, se deroga el antepenúltimo párrafo de la fracción IV, se deroga el último párrafo de la fracción VI, se deroga el último párrafo de la fracción VIII, se reforman los incisos a), c), d), e), g), h), i), j), l) y m) de la fracción IX, se adiciona la fracción XXIII, se adiciona un penúltimo párrafo y se reforma el último párrafo, del artículo 76; se adicionan dos párrafos al inciso a) de la fracción III, se reforma el primer párrafo y se adicionan incisos c), d) y e) a la fracción VII, se reforma el actual antepenúltimo, y se deroga el penúltimo y último párrafo del artículo 89; se adicionan las fracciones VIII y IX al artículo 95; se adicionan las fracciones IV y V al artículo 123; se reforma el inciso c) de la fracción I del artículo 135; se reforma los artículos 163 y 164; se adicionan los incisos l), m) y n) al artículo 176; se reforman las fracción I, II, III, IV y V, y se adiciona la fracción VI al artículo 177, todos de la Ley de Hacienda del Municipio de Mérida, Yucatán, para quedar en los términos siguientes:
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 Artículo Primero.- Este Decreto entrará en vigor el día uno de enero del año dos mil dieciocho, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -9320,7 +9326,7 @@ Ley de Hacienda del Municipio de Mérida
 
 Artículo Único.- Se reforman el artículo 28, tercer párrafo del artículo 31, segundo párrafo del artículo 45, el artículo 46; se reforman los incisos a), b), y se adiciona el inciso h) de la fracción V del artículo 76, se reforma el artículo 84, el párrafo primero, el nombre de la Sección Décima Primera, quedando como: “Derechos por los servicios que presta la Subdirección de Residuos Sólidos”; se derogan la fracción II con sus incisos a) y b) y la fracción III, del artículo 114; se reforman las cantidades de los incisos a), b), c) y d) de la fracción I, así como las de las fracciones II y III del artículo 140, todos de la Ley de Hacienda del Municipio de Mérida, Yucatán, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- Este Decreto entrará en vigor el uno de enero del año dos mil diecinueve, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -9594,7 +9600,7 @@ POR EL QUE SE MODIFICA LA LEY DE HACIENDA DEL MUNICIPIO DE MÉRIDA, YUCATÁN
 
 Artículo Único.- Se reforma el artículo 18; se adicionan los artículos 19 A y 19 B; se adiciona la Sección Sexta y Séptima, recorriéndose las actuales a Octava, Novena y Décima; se reforma la fracción I del artículo 30; se deroga el sexto párrafo, se adicionan el inciso j) de la fracción I y el inciso h) de la fracción II y se adiciona un último párrafo, todos del artículo 31; se reforma el primer párrafo del artículo 45, se reforman las tablas contenidas en las fracciones I, II, III, IV y V y se adicionan las definiciones de conceptos a la fracción IV, se reforma el inciso I) de la fracción V Bis, se reforma el inciso I) de la fracción VI, todos del artículo 46, se reforma el penúltimo párrafo del artículo 47, se adiciona la fracción XV del artículo 56, se reforma el primer párrafo del artículo 57, se reforman el punto 1 del inciso a), punto 1 del inciso b), punto 1 del inciso c) y punto 1 del inciso d), se adiciona el punto 11 del inciso e) todos del numeral 2, fracción I y se reforma el último párrafo de la fracción II, todos del artículo 76, se reforma el inciso a) de la fracción I y el primer párrafo de la fracción II, se deroga el inciso d) con sus numerales 1 y 2, se reforma el inciso e) y se adiciona un párrafo al citado inciso, se reforma el inciso h), se adiciona el inciso k), todos de la fracción III, se reforman las fracciones IV, V, VI y VII y se adicionan las fracciones VIII y IX, todas del artículo 89; se reforman los artículos 90 y 92, se adiciona el artículo 93 A, se reforman las fracciones VIII y IX y se adicionan las fracciones X y XI todas del artículo 95; se reforma el primer párrafo de la fracción IV y se le adicionan los incisos a), b) y c) del artículo 98; se reforman el primer y último párrafo, los numerales 1, 2 y 3 del inciso a), y el numeral 1 del inciso b) todos de la fracción III, se deroga la fracción IV, con los numerales 1, 2, 3, 4 y 5 del inciso a) y los numerales 1 y 2 del inciso b), se derogan los numerales 2, 3, 4 y 6 del inciso a) y los numerales 1 y 2 del inciso b) de la fracción V, se reforma el inciso a) y se deroga el inciso b) todos de la fracción VIII, se reforma la fracción IX, se deroga la fracción X, se reforman las fracciones XIV y XV y se adiciona la fracción XVI todas del artículo 101; todos de la Ley de Hacienda del Municipio de Mérida, Yucatán, para quedar en los términos siguientes:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- Este Decreto entrará en vigor el día uno de enero del año dos mil veinte, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -9920,7 +9926,7 @@ POR EL QUE SE REFORMA LA LEY DE HACIENDA DEL MUNICIPIO DE MÉRIDA, YUCATÁN
 
 Artículo Único.- Se reforman las tablas de las Secciones 6, 18, 31, 33, 34, 35, 36, 37, 43, 44 y 45 de la fracción I del artículo 46; se reforma la fracción VI, del artículo 57; se reforma el numeral 7 de la fracción IV, se reforman de la fracción VIII, los numerales 1, 2, 3 y 4 y se les adicionan sus respectivos incisos a), b),c) y d), al inciso b) de cada zona se le adicionan los puntos 1) y 2), todas del artículo 76; se adiciona el inciso l) a la fracción III, se reforman los incisos a) y b) de la fracción VII, se reforma el primer párrafo, se adiciona el inciso f), se reforman los párrafos penúltimo y último actuales y se adiciona un último párrafo, todo lo anterior de la fracción VIII, todos del artículo 89; se reforma el artículo 92; se reforman las fracciones IV y V, del artículo 123; todos de la Ley de Hacienda del Municipio de Mérida, Yucatán, para quedar en los términos siguientes:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- Este Decreto entrará en vigor el uno de enero del año dos mil veintiuno, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -10046,7 +10052,7 @@ POR EL QUE SE REFORMA LA LEY DE HACIENDA DEL MUNICIPIO DE MÉRIDA, YUCATÁN
 
 Artículo Único.- Se adiciona un último párrafo al artículo 40; se reforman las tablas contenidas en las fracciones I, II y III, se reforma el párrafo primero y la tabla relativa a plazas comerciales de la fracción IV, se reforman las tablas relativas a Especificaciones y Valores Unitarios de Construcciones Tipo Antiguo (Más de 50 años), Tipo Moderno (Menos de 50 años) y Tipo Industrial contenidas en la fracción V, se reforma la nota 2, se adiciona la nota 6 y se recorre el último párrafo, de la fracción VI, todo del artículo 46; se reforma la tabla correspondiente a la tarifa del artículo 47; se reforma el artículo 60, se adiciona la tabla correspondiente a la tarifa y se adicionan un último y penúltimo párrafos; se reforma el inciso c) de la fracción IV del artículo 75; se reforma el numeral 3 de la fracción IV y se le adicionan los incisos a), b) y c), se deroga el numeral 2 de la fracción VI, se adiciona el numeral 5 con sus incisos a), b) y c) de la fracción VIII, todos del artículo 76; se adiciona un último párrafo al artículo 80; se reforma el inciso a) y se le adicionan los numerales 1, 2, 3, 4 y 5, asimismo se adiciona un último párrafo al inciso a), de la fracción VI; así como se reforman los incisos a) y b) de la fracción VII, todos del artículo 89; se reforma la fracción VII y se le adicionan el inciso a) y el inciso b), este último con sus numerales 1, 2, y 3 todos del artículo 95; se reforma el inciso d), de la fracción I, y se le adicionan los numerales 1, 2 y 3, así como se adiciona un antepenúltimo párrafo al artículo 98 recorriéndose los actuales; se adiciona la fracción XVII al artículo 101; se reforman los incisos b) y c) de la fracción I del artículo 102; se reforma el artículo 131; se reforma el artículo 133; se adicionan las fracciones V, VI y VII al artículo 134; se adicionan las fracciones IV, V y VI al artículo 135; se reforma el primer párrafo y se deroga el último párrafo, ambos del artículo 137; se reforma la fracción II y se deroga el último párrafo de la fracción III, del artículo 140; se reforma el segundo párrafo y se adiciona un penúltimo párrafo al artículo 141 recorriéndose el tercero para pasar a ser cuarto; se reforma la fracción II y se adicionan las fracciones III, IV y V al artículo 144-B; se reforma la fracción II y se le adicionan los incisos a), b), c) y d), se adiciona la fracción III con sus incisos a), b), c) y d); se adiciona la fracción IV con sus incisos a) y b), se adiciona la fracción V con los incisos a), b), c), d), e) y f), y se adiciona un último párrafo, todo del artículo 144-C; todos de la Ley de Hacienda del Municipio de Mérida, Yucatán, para quedar en los términos siguientes:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- Este Decreto entrará en vigor el día uno de enero del año dos mil veintidós, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -10162,7 +10168,7 @@ Por el que se modifica la Ley de Hacienda del Municipio de Mérida, Yucatán.
 
 Artículo Único.- Se reforman las tablas contenidas en las fracciones I, II, III y IV, se reforma la fracción V y se le adicionan los incisos a) con un primer párrafo, tres tablas y un último párrafo; el inciso b), con un primer párrafo, una tabla, una nota, una tabla, un párrafo, una tabla, y una última nota; y el inciso c) con un único párrafo; se deroga la fracción V Bis con todos sus incisos, tablas y nota; se reforma el segundo párrafo del inciso J) de la fracción VI, todos del artículo 46; se reforma la fracción XII del artículo 56; se reforma la fracción IV del artículo 57; se reforma el primer párrafo y se adicionan un penúltimo y último párrafo, todos del artículo 58; se reforma la tabla correspondiente a la tarifa del artículo 60; se reforma la fracción II del artículo 61; se reforman el primer y segundo párrafo del artículo 62; se reforma el punto 7 del inciso e) del numeral 2 de la fracción I; se reforma el inciso e) de la fracción V, todos del artículo 76; se reforma el artículo 84 al adicionar a la redacción actual las fracciones I, II, III, IV y V, asimismo, a la fracción II se le asigna el inciso a) al primer rango actual; el segundo rango actual se divide en dos nuevos rangos asignándoseles los incisos b) y c), y al tercer rango actual se le asigna el inciso d); se reforma el artículo 94; se reforma la fracción V del artículo 101; se reforma la fracción IV del artículo 140; se reforma el antepenúltimo párrafo del artículo 141; se reforman las fracciones I, II, III, IV y V del artículo 144-B; se reforma el primer párrafo de la fracción II, se reforma la fracción III con sus respectivos incisos a), b), c) y d), se reforma la fracción IV con sus respectivos incisos a) y b) y se reforma el primer párrafo de la fracción V; todos del artículo 144-C; se adiciona el artículo 144-D; todos de la Ley de Hacienda del Municipio de Mérida, Yucatán, para quedar en los términos siguientes:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- Este Decreto entrará en vigor el día uno de enero del año dos mil veintitrés, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -10278,7 +10284,7 @@ Por el que se modifica la Ley de Hacienda del Municipio de Mérida, Yucatán.
 
 Artículo Único.- Se reforman las tablas de las Secciones 19, 32, 33, 34, 35, 36, 43, 44, 45 y 46 de la fracción I, del artículo 46; se reforma el inciso c) y el último párrafo de la fracción II, así como el inciso b) del numeral 3 de la fracción IV, todos del artículo 76; se reforma el primer párrafo de la fracción VIII, del artículo 89; se reforma el primer párrafo y se adiciona un segundo párrafo, ambos del artículo 92; se adiciona un último párrafo a la fracción VII, así también la fracción XII, con sus respectivos incisos a) y b), todos del artículo 95; se reforma la denominación de la Sección Séptima del Capítulo II del Título Segundo; se reforma el primer párrafo y se adiciona un segundo párrafo, al artículo 96; se reforma el artículo 97; se reforma el primer párrafo, el inciso f), se adiciona un segundo y un tercer párrafo al citado inciso, todos de la fracción I, se adiciona la fracción V; se reforma el segundo párrafo y se adiciona un sexto párrafo, recorriéndose el último párrafo, todos del artículo 98; y se reforma el artículo 100; todos de la Ley de Hacienda del Municipio de Mérida, Yucatán, para quedar en los términos siguientes:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero.- Este Decreto entrará en vigor el día uno de enero del año dos mil veinticuatro, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -10392,13 +10398,13 @@ Publicado en el Diario Oficial del Gobierno
 
 30 de diciembre de 2024
 
-D E C R E T O
+DECRETO
 
 Que modifica la Ley de Hacienda del Municipio de Mérida, Yucatán
 
 Artículo único. Se reforman los artículos 16 y 17; se reforma el inciso i) de la fracción I, e inciso g) de la fracción II, ambos del artículo 31; se reforman las secciones 33, 34, 35, 36, 43, 44, 45 y 46 y se adiciona la fracción IV Bis al artículo 46; se reforman los párrafos penúltimo y último del artículo 58; se adicionan los incisos f) y g) a la fracción IV del artículo 75; del artículo 76 se reforman las fracciones I, II y III; de la fracción IV, se reforman los puntos 1), 2), 3) y 4) del inciso a), los puntos 1), 2) y 3) del inciso b), los puntos 1), 2) y 4) del inciso c) y los puntos 1), 2) y 3) del inciso d), se adiciona el punto 5) a los incisos a) y b), todos del numeral 1; se reforma el numeral 2); se reforman los incisos a), b) y c) del numeral 3; se reforman los numerales 4, 6, 7 y se adicionan los numerales 8 y 9; de la fracción V, se reforman los incisos a), b), c), d), e), f) y g); se reforma la fracción VI, VIII y IX; de la fracción X, se reforman los incisos a), b), c) y d) con sus numerales 1) y 2) y se adiciona el inciso e); de la fracción XI, se reforman los incisos a), b), c), e), f) y g); se reforman las fracciones XII, XIII, XIV, XVI, XIX, XX, XXI y XXIII; se deroga la fracción XXII; se reforma el párrafo quinto del artículo 98; se reforma el último párrafo del artículo 113; se reforman las fracciones II y III del artículo 123; se reforman los incisos a) y b) del artículo 127; se reforma el artículo 131; se reforma el artículo 144-A; se adiciona la fracción VI al artículo 144-B; se adiciona la fracción VI y se reforma el último párrafo, todo del artículo 144-C; se reforma la fracción I del artículo 161; se reforma el último párrafo del artículo 168; todos de la Ley de Hacienda del Municipio de Mérida, Yucatán, para quedar en los términos siguientes:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo primero. Este Decreto entrará en vigor el día uno de enero del año dos mil veinticinco, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 

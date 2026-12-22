@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2014-11-17'
 ---
 
 # Ley del Instituto Hidalguense de Financiamiento a la Educación Superior

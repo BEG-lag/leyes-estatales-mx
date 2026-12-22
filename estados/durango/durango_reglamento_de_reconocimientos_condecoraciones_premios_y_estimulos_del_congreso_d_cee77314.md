@@ -8,7 +8,7 @@ articles: 16
 source: https://congresodurango.gob.mx/Archivos/legislacion/REGLAMENTO%20DE%20RECONOCIMIENTOS%20Y%20ESTIMULOS.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2023-03-16'
 ---
@@ -211,13 +211,11 @@ DIP. JESÚS EVER MEJORADO REYES, PRESIDENTE; DIP. OMAR MATA VALADEZ, SECRETARIO;
 
 DECRETO 77, LXVIII LEGISLATURA, PERIODICO OFICIAL NUMERO 77 DE FECHA 27 DE SEPTIEMBRE DE 2018.
 
-\------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 319, LXIX LEGISLATURA, PERIODICO OFICIAL No. 22 DE FECHA 16 DE MARZO DE 2023.
 
 ÚNICO.- REFORMAS AL ARTICULO 14, Y A LAS FRACCIONES IX Y X, DEL ARTICULO 6 ASÍ COMO ADICIÓN DE LA FRACCIÓN XI, TODAS DEL REGLAMENTO DE RECONOCIMIENTOS, CONDECORACIONES, PREMIOS Y ESTÍMULOS DEL CONGRESO DEL ESTADO DE DURANGO, POR EL QUE SE CREA LA MEDALLA DE HONOR DE HERMILA GALINDO.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- Publíquese el presente decreto en el Periódico Oficial del Gobierno del Estado.
 

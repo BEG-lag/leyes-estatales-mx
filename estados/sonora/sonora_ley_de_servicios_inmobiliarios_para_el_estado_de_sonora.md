@@ -6,10 +6,12 @@ jurisdiction: Sonora
 last_reform: '2026-05-18'
 articles: 30
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2026/07/wqg60QCyZ7puoUbyhvVKQfDvdt7FDT.docx
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-05-18'
 ---
 
 # Ley de Servicios Inmobiliarios para el Estado de Sonora
@@ -378,7 +380,7 @@ ARTÍCULO CUARTO.- Las personas que a la entrada en vigor de la presente Ley est
 
 ARTÍCULO QUINTO.- Los Asesores Inmobiliarios que, a la entrada en vigor de la presente Ley, estén inscritos en el Registro y tengan vigente su licencia, podrán renovar dicha licencia hasta la fecha de su vencimiento.
 
-TRANSITORIOS DEL DECRETO 109
+**TRANSITORIOS DEL DECRETO 109**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -398,7 +400,7 @@ LEY 170; B. O. No. 29 SECCIÓN V; de fecha 8 de Octubre de 2020.
 
 DECRETO 109; B. O. 40, sección II; de fecha 18 de mayo de 2026, que reforma la fracción III del artículo 2, y se adiciona una fracción XII Bis al artículo 2, y un artículo 25 Bis.
 
-Í N D I C E
+ÍNDICE
 
 LEY DE SERVICIOS INMOBILIARIOS PARA EL ESTADO DE SONORA 6
 
@@ -452,4 +454,4 @@ CAPÍTULO III 14
 
 RECURSO DE INCONFORMIDAD 14
 
-T R A N S I T O R I O S 14
+TRANSITORIOS 14

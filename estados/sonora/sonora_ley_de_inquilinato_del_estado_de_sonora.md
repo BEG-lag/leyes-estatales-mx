@@ -3,7 +3,7 @@ title: Ley de Inquilinato del Estado de Sonora
 slug: sonora_ley_de_inquilinato_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2016-08-23'
+last_reform: '1959-09-16'
 articles: 12
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/03VCCrDxDEMZe9LdxvBiJLraksjCuJGl.doc
 publisher: H. Congreso del Estado de Sonora

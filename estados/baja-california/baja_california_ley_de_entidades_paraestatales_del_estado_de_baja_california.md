@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-11-22'
 ---
 
 # Ley de Entidades Paraestatales del Estado de Baja California
@@ -726,7 +727,7 @@ ARTÍCULO 73.- Fue reformado por Decreto No. 16, publicado en el Periódico Ofic
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 16, POR EL QUE SE APRUEBA LA REFORMA DE LOS ARTÍCULOS 2, 5, 6, 18, 29, 61, 63, 64, 65, 68, 69, 70, 72 y 73; PUBLICADO EN EL PERIÓDICO OFICIAL No. 57, SECCIÓN I, DE FECHA 22 DE NOVIEMBRE DE 2024, TOMO CXXXI, EXPEDIDO POR LA H. XXV LEGISLATURA, SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
 
-ARTÍCULO TRANSITORIO:
+**ARTÍCULO TRANSITORIO:**
 
 ÚNICO.- Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 

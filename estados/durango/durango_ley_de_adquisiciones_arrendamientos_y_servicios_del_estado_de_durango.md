@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-05-20'
 ---
 
 # Ley de Adquisiciones, Arrendamientos y Servicios del Estado de Durango
@@ -970,13 +971,9 @@ El Gobernador Constitucional del Estado, Licenciado Ángel Sergio Guerrero Mier.
 
 DECRETO 65, 61 LEGISLATURA, PUBLICADA EN EL PERIÓDICO OFICIAL No. 53, CON FECHA 1998/12/31
 
-\--------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 239, 63 LEGISLATURA, PERIODICO OFICIAL No. 52, DE FECHA 29 DE JUNIO DE 2006.
 
 SE REFORMA Y SE LE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 10, SE ADICIONAN, EL ARTÍCULO 23 PÁRRAFO CUARTO, SE ADICIONA UN PÁRRAFO TERCERO AL ARTÍCULO 29, SE REFORMAN EL PRIMER PÁRRAFO Y LA FRACCIÓN I DEL ARTÍCULO 32, SE ADICIONA UN SEGUNDO PÁRRAFO A LA FRACCIÓN SEGUNDA DEL INCISO B) DEL ARTÍCULO 34, SE REFORMA LA FRACCIÓN VIII DEL ARTÍCULO 37; SE REFORMA EL PÁRRAFO TERCERO DEL ARTÍCULO 44, Y EL ARTÍCULO 58 EN SU PRIMER PÁRRAFO; SE DEROGAN LA FRACCIÓN I DEL ARTÍCULO 37; EL SEGUNDO PÁRRAFO DEL ARTÍCULO 42; SEGUNDO PÁRRAFO DEL ARTÍCULO 43; SEGUNDO PÁRRAFO DEL ARTÍCULO 49; Y EL CAPÍTULO SEXTO DEL TÍTULO TERCERO DENOMINADO “DE LOS PROVEEDORES Y SU REGISTRO”, QUE COMPRENDE LOS ARTÍCULOS 52, 53 Y 54.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 383, LXIII LEGISLATURA, PERIÓDICO OFICIAL 14 DE FECHA 16 DE AGOSTO DE 2007.
 
@@ -984,13 +981,11 @@ SE REFORMAN LOS ARTÍCULOS 1, 2, 7, 11, 14, 17, 23, 25, 28, 30, 31, 32, 34, 37, 
 
 SE ADICIONAN LOS ARTÍCULOS 2 EN SU FRACCIÓN VI Y LAS DEMÁS SE RECORREN, 28 CON UNA FRACCIÓN XVIII, 41 BIS, 49 BIS, 50 BIS Y 54 BIS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 235, LXIV LEGISLATURA, PERIÓDICO OFICIAL 48 DE FECHA 14 DE DICIEMBRE DE 2008.
 
 SE REFORMAN LOS ARTÍCULOS 1, 2, 3, 14, 17, 20, 21, 23, 25, 27, 28, 29, 31, 32, 34, 35, 36, 38, 41, 41 BIS, 42, 50, 50 BIS, 58, 59, 61, 62, 63 Y 74, SE ADICIONAN LOS ARTÍCULO 49 BIS 1 Y 49 BIS 2, SE ADICIONAN LAS FRACCIONES XV Y XVI DEL ARTÍCULO 2, Y SE DEROGAN LOS ARTÍCULOS 77, 78, 79 Y 80.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente Decreto entrará en vigor, a partir del día siguiente de su publicación en el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
 
@@ -1003,8 +998,6 @@ El Ciudadano Gobernador Constitucional del Estado, dispondrá se publique, circu
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (09) nueve días del mes de diciembre del año (2008) dos mil ocho.
 
 DIP. MARIBEL AGUILERA CHÁIREZ, PRESIDENTE.- DIP. RENÉ CARREÓN GÓMEZ, SECRETARIO.- DIP. ALFREDO MIGUEL HERRERA DERAS, SECRETARIO.- RÚBRICAS.
-
-\-------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 179, LXVI LEGISLATURA, PERIODICO OFICIAL No. 57 DE FECHA 17 DE JULIO DE 2014.
 
@@ -1021,8 +1014,6 @@ El Ciudadano Gobernador Constitucional del Estado, sancionará, promulgará y di
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a (1ro.) primero del mes de julio del año (2014) dos mil catorce.
 
 DIP. israel soto peña, PRESIDENTE; DIP. josé alfredo martínez nÚñez, SECRETARIo; DIP. maría luisa gonzález achem, SECRETARIa. RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 78, LXVI LEGISLATURA, PERIODICO OFICIAL No. 19 DE 5 DE MARZO DE 2017.
 
@@ -1044,8 +1035,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. JORGE ALEJANDRO SALUM DEL PALACIO, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. SILVIA PATRICIA JIMÉNEZ DELGADO, SECRETARIA. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 147, LXVII LEGISLATURA, PERIODICO OFICIAL No. 45 DE FECHA 4 DE JUNIO DE 2017.
 
 ARTÍCULO ÚNICO. Se reforma el artículo 25 de la Ley de Adquisiciones, Arrendamientos y Servicios del Estado de Durango, para quedar como sigue:
@@ -1062,13 +1051,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GINA GERARDINA CAMPUZANO GONZÁLEZ, PRESIDENTA; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. MAR GRECIA OLIVA GUERRERO, SECRETARIA. RÚBRICAS.
 
-\-------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 403, LXVII LEGISLATURA, PERIODICO OFICIAL No. 50 DE FECHA 24 DE JUNIO DE 2018.
 
 ARTÍCULO ÚNICO. Se adiciona un artículo 25 Bis a la Ley de Adquisiciones, Arrendamientos y Servicios del Estado de Durango.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO. El presente decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -1077,8 +1064,6 @@ El Ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo. a los (30) treinta días del mes de Mayo de (2018) dos mil dieciocho.
 
 DIP. JESÚS EVER MEJORADO REYES, PRESIDENTE; DIP. OMAR MATA VALADEZ, SECRETARIO; DIP. marisol peña rodríguez, SECRETARIA. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 567, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 53 DE FECHA 4 DE JULIO DE 2021.
 
@@ -1100,8 +1085,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTA; DIP. NANCI CAROLINA VÁSQUEZ LUNA, SECRETARIA; DIP. MARÍA ELENA GONZÁLEZ RIVERA, SECRETARIA. RÚBRICAS.
 
-\--------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 14, LXIX LEGISLATURA, PERIODICO OFICIAL No. 36 EXT. DE FECHA 21 DE DICIEMBRE DE 2021.
 
 PRIMERO. Se reforma el artículo 1 y se adiciona una fracción XVII al artículo 2 de la Ley de Adquisiciones, Arrendamientos y Servicios del Estado de Durango.
@@ -1117,8 +1100,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (30) treinta días del mes de noviembre del año (2021) dos mil veintiuno.
 
 DIP. GERARDO GALAVIZ MARTÍNEZ PRESIDENTE. DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ SECRETARIA. DIP. ALEJANDRA DEL VALLE RAMÍREZ SECRETARIA. RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 384, LXIX LEGISLATURA, PERIODICO OFICIAL No. 45 DE FECHA 4 DE JUNIO DE 2023.
 
@@ -1136,8 +1117,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BERNABÉ AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 505, LXIX LEGISLATURA, PERIODICO OFICIAL No. 96 BIS DE FECHA 30 DE NOVIEMBRE DE 2023.
 
 ARTÍCULO ÚNICO. Se reforma y adiciona el artículo 58 de la Adquisiciones, Arrendamientos y Servicios del Estado de Durango.
@@ -1153,8 +1132,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (28) veintiocho días del mes de noviembre del año (2023) dos mil veintitrés.
 
 DIP. SUSY CAROLINA TORRECILLAS SALAZAR PRESIDENTA. DIP ALEJANDRA DEL VALLE RAMÍREZ SECRETARIA. DIP VERONICA PÉREZ HERRERA SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 065, LXX LEGISLATURA, PERIODICO OFICIAL No. 96 DE FECHA 1 DE DICIEMBRE DE 2024.
 
@@ -1172,8 +1149,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MARÍA DEL ROCIO REBOLLO MENDOZA PRESIDENTA. DIP. OCTAVIO ULISES ADAME DE LA FUENTE SECRETARIO. DIP. VERÓNICA GONZÁLEZ OLGUIN SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 170, LXX LEGISLATURA, PERIODICO OFICIAL No. 10 EXT. DE FECHA 20 DE MAYO DE 2025.
 
 ARTÍCULO ÚNICO: Se reforma el último párrafo del artículo 23, de la Ley de Adquisiciones, Arrendamientos y Servicios del Estado de Durango.
@@ -1189,8 +1164,6 @@ El Ciudadano Gobernador del Estado sancionará, promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (13) trece días del mes de mayo del año (2025) dos mil veinticinco.
 
 DIP. MARÍA DEL ROCIO REBOLLO MENDOZA PRESIDENTA. DIP. OCTAVIO ULISES ADAME DE LA FUENTE SECRETARIO. DIP. VERÓNICA GONZÁLEZ OLGUIN SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 171, LXX LEGISLATURA, PERIODICO OFICIAL No. 10 EXT. DE FECHA 20 DE MAYO DE 2025.
 

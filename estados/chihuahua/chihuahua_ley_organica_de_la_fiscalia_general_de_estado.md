@@ -3,7 +3,7 @@ title: Ley Orgánica de la Fiscalía General de Estado
 slug: chihuahua_ley_organica_de_la_fiscalia_general_de_estado
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2023-01-30'
+last_reform: '2025-05-21'
 articles: 65
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1152.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -1120,7 +1120,7 @@ Publicado en el Periódico Oficial del Estado No. 38 del 10 de mayo de 2014
 
 ARTÍCULO SEGUNDO.- Se reforman los artículos 2, Apartado B, fracción XI; así mismo, se adicionan los artículos 2, con una fracción XII, y 9 con un segundo párrafo, ambos de la Ley Orgánica de la Fiscalía General del Estado.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1174,7 +1174,7 @@ Publicado en el Periódico Oficial del Estado No. 47 del 11 de junio de 2016
 
 ARTÍCULO SEGUNDO.- Se ADICIONA un apartado E al artículo 2, una fracción VIII al artículo 3, y un artículo 11 bis; y se REFORMAN las fracciones VI y VII, y el último párrafo del artículo 3, así como el primer párrafo del artículo 19, todos de la Ley Orgánica de la Fiscalía General del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- Conforme lo dispone el artículo 202 de la Constitución Política del Estado, envíese copia de la Iniciativa y de los debates del Congreso a los Ayuntamientos de los sesenta y siete Municipios que integran el Estado y, en su oportunidad, hágase por el Congreso del Estado o por la Diputación Permanente, en su caso, el cómputo de los votos de los Ayuntamientos y la declaración de haber sido aprobada la reforma a la Constitución del Estado.
 
@@ -1196,7 +1196,7 @@ Publicado en el Periódico Oficial del Estado No. 49 del 18 de junio de 2016
 
 ARTÍCULO CUARTO.- Se REFORMA la fracción XIII del artículo 6; y se ADICIONAN la fracción XIV al artículo 6 y un Capítulo VIII denominado “DEL FONDO AUXILIAR PARA LA PROCURACIÓN DE JUSTICIA”, así como los artículos 36, 37 y 38, todos ellos de la Ley Orgánica de la Fiscalía General del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo Primero.- Inicio de Vigencia.
 
@@ -1230,7 +1230,7 @@ Publicado en el Periódico Oficial del Estado No. 49 del 18 de junio de 2016
 
 ARTÍCULO SEGUNDO.- Se REFORMAN los artículos 4, 15, 16 y 17, así como la denominación del Capítulo IV; y se ADICIONAN los artículos 17 Bis, 17 Ter, 17 Cuater y 17 Quintus, todos ellos de la Ley Orgánica de la Fiscalía General del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1268,7 +1268,7 @@ Publicado en el Periódico Oficial del Estado No. 77 del 24 de septiembre de 201
 
 ARTÍCULO ÚNICO.- Se abroga el Decreto No. 1364/2016 II P.O., publicado en el Periódico Oficial del Estado de Chihuahua, de once de junio de dos mil dieciséis, mediante el cual se daba vida a la Fiscalía Especializada Anticorrupción.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- La declaración de invalidez decretada en los resolutivos que recaen a la acción de inconstitucionalidad 58/2016, surtieron sus efectos a partir de su notificación al Congreso del Estado de Chihuahua el día 08 de septiembre del 2016, por ello, ordénese su publicación de manera urgente en el Periódico Oficial del Estado.
 
@@ -1292,7 +1292,7 @@ Publicado en el Periódico Oficial del Estado No. 17 del 27 de febrero de 2016
 
 ARTÍCULO PRIMERO.- Se expide la Ley de Víctimas para el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día primero de enero del año 2017. [Artículo reformado mediante Decreto No. 1391-2016 XIV P.E. publicado en el P.O.E. No. 47 del 11 de junio de 2016]
 
@@ -1326,7 +1326,7 @@ Publicado en el Periódico Oficial del Estado No. 15 del 22 de febrero de 2017
 
 ARTÍCULO TRIGÉSIMO SEGUNDO.- Se reforma el artículo 10, segundo párrafo, inciso b) de la Ley Orgánica de la Fiscalía General del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, de conformidad a lo dispuesto por el último párrafo del artículo 202 de la Constitución Política del Estado de Chihuahua.
 
@@ -1350,7 +1350,7 @@ Publicado en el Periódico Oficial del Estado No. 45 del 07 de junio de 2017
 
 ARTÍCULO SEGUNDO.- Se reforman los artículos 1; 2 apartado A, fracciones IV y VIII; apartado B, párrafo primero, y las fracciones VIII, IX, X y XII; apartado D, fracciones I, II, III, IV y V; 3, párrafo primero, fracciones I a la VIII, y segundo párrafo; 4, 5, 5 Bis; 6, fracciones I, VIII, X, XII y XIV; 7, 8; 8 Bis, último párrafo; 9, 10, 11; 12 fracciones III, VI y VIII; 13, 14, 15, 19, 20, 21, 22 y 23; se adicionan al artículo 2, apartado D, las fracciones VI y VII; y los apartados E, F y G; al artículo 3, párrafo primero, las fracciones VIII y IX; los artículos 4 Bis, 4 Ter, 5 Ter; al artículo 6, la fracción XV; 7 Bis, 7 Ter; al 8 bis, apartado A, el inciso f); 8 Ter, 11 Bis, 11 Ter, 15 Bis, 15 Ter, 15 Quáter, 15 Quintus, 15 Sextus y 19 Bis; y se deroga del artículo 2, apartado B, el segundo párrafo; del artículo 3, el tercer párrafo, todos de la Ley Orgánica de la Fiscalía del Estado.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1482,7 +1482,7 @@ Publicado en el Periódico Oficial del Estado No. 104 del 30 de diciembre de 201
 
 ARTÍCULO CUARTO.- Se adiciona un Artículo Decimoquinto Transitorio al Decreto No. LXV/RFLEY/0340/2017 II P.O.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- Este Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1514,7 +1514,7 @@ Publicado en el Periódico Oficial del Estado No. 47 del 13 de junio de 2018
 
 ARTÍCULO SEGUNDO.- Se REFORMAN los artículos 2, apartado G, fracción I; 11 Ter; 18, primer párrafo; 19, tercer párrafo y 20; se ADICIONAN al artículo 2, apartado G, fracción I, un segundo párrafo; al artículo 11 Ter, los párrafos segundo, tercero y cuarto; todos de la Ley Orgánica de la Fiscalía General del Estado de Chihuahua.
 
-A R T Í C U L O S T R A N S I T O R I O S
+**ARTÍCULOS TRANSITORIOS**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1536,7 +1536,7 @@ Publicado en el Periódico Oficial del Estado No. 58 del 21 de julio de 2018
 
 ARTÍCULO SEGUNDO.- Se reforman los artículos 4 Bis, primer párrafo, y las fracciones I, II y III; y 15; y se adicionan al artículo 4 Bis, las fracciones IV y V, de la Ley Orgánica de la Fiscalía General del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1568,7 +1568,7 @@ Publicado en el Periódico Oficial del Estado No. 58 del 21 de julio de 2018
 
 ARTÍCULO SEGUNDO.- Se reforman los artículos 1, primer párrafo; 3, primer párrafo, fracción VI, y segundo párrafo; 11, primer párrafo y la fracción II; 11 Bis, primer párrafo, y fracciones I, II, III y IV; se adicionan los artículos 2, inciso H; 11 Bis 1; 11 Bis 2; 11 Bis 3; 11 Bis 4; 11 Bis 5 y 11 Bis 6, de la Ley Orgánica de la Fiscalía General del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1624,7 +1624,7 @@ ARTÍCULO PRIMERO.- Se reforman los artículos 6, fracción XIII; 7 bis, primer 
 
 ARTÍCULO SEGUNDO.- Se reforman los artículos 29; 30, primer párrafo, fracción II; y 31, fracción II, de la Ley para la Administración y Destino de Bienes Relacionados con Hechos Delictivos para el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1652,7 +1652,7 @@ Publicado en Periódico Oficial del Estado No. 01 del 01 de enero de 2020
 
 ARTÍCULO TERCERO.- Se REFORMAN los artículos 1, primer párrafo; 2, apartado A, apartado B, fracción X; 3, párrafo segundo; 5 Bis, primer párrafo; 6, fracción III; 7, fracción III; 7 Ter, fracción I; 14, fracción IV y tercer párrafo; 23, 24 y 25; y Se DEROGAN de los artículos 2, el apartado D; 3, la fracción V; 4, la fracción IV; 4 Ter, las fracciones I y II; 7, la fracción IV; los artículos 10; 15; 15 Ter; 15 Quáter, la fracción IV; 15 Sextus; 22, la fracción V; todos de la Ley Orgánica de la Fiscalía General del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1754,7 +1754,7 @@ ARTÍCULO PRIMERO.- Se ADICIONA al artículo 13, la fracción VIII de la Ley Org
 
 ARTÍCULO SEGUNDO.- Se REFORMAN los artículos 3, fracciones VIII y IX, y segundo párrafo; y 6, fracción XV; se ADICIONA a los artículos 2, un apartado I; 3, la fracción X; 6, la fracción XVI; y 11 Quáter; todos de la Ley Orgánica de la Fiscalía General del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2008,7 +2008,7 @@ ARTÍCULO PRIMERO.- Se REFORMA el artículo 35, párrafo primero; y se ADICIONAN
 
 ARTÍCULO SEGUNDO.- Se REFORMAN los artículos 1, párrafo primero; 3, párrafo primero, fracciones IX y X; 11 Bis, párrafo primero, fracción IV; se ADICIONAN a los artículos 2, párrafo primero, el apartado K; 3, párrafo primero, la fracción XI; y 11 Quinquies; 11 Sexties; y 11 Septies; se DEROGA del artículo 11, párrafo primero, fracción I, el inciso a); todos de la Ley Orgánica de la Fiscalía General del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -2046,7 +2046,7 @@ ARTÍCULO SEGUNDO.- Se ADICIONA al artículo 11 Bis 3, un tercer párrafo, de la
 
 ARTÍCULO TERCERO.- Se ADICIONAN a los artículos 35, segundo párrafo, apartado A, fracción I, un segundo párrafo; y 35 Quinquies, segundo párrafo, fracción V, un segundo párrafo; de la Ley Orgánica del Poder Ejecutivo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -2098,9 +2098,9 @@ CAPÍTULO VIII DEL FONDO AUXILIAR PARA LA PROCURACIÓN DE JUSTICIA | DEL 36 AL 3
 
 TRANSITORIOS | DEL PRIMERO AL NOVENO
 
-TRANSITORIOS DEL DECRETO No. 386-2011 II P.O. | DEL PRIMERO AL SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 386-2011 II P.O. | DEL PRIMERO AL SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. 1390-2013 XIV P.E. | DEL PRIMERO AL DÉCIMO CUARTO
+**TRANSITORIOS DEL DECRETO No. 1390-2013 XIV P.E. | DEL PRIMERO AL DÉCIMO CUARTO**
 
 TRANITORIOS DEL DECRETO No. 1201-2013 X P.E. | DEL PRIMERO AL CUARTO
 
@@ -2116,38 +2116,38 @@ TRANSITORIOS DECRETO No. 1579-2016 II D.P. | DEL PRIMERO AL TERCERO
 
 TRANSITORIOS DECRETO No. 915-2015 II P.O. | DEL PRIMERO AL QUINTO
 
-TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.E. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.E. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEYC/0340/2017 II P.O. | DEL PRIMERO AL DÉCIMO CUARTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEYC/0340/2017 II P.O. | DEL PRIMERO AL DÉCIMO CUARTO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0646/2017 I P.O. | DEL PRIMERO AL SÉPTIMO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0646/2017 I P.O. | DEL PRIMERO AL SÉPTIMO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/793/2018 XII P.E. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/793/2018 XII P.E. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0790/2018 XII P.E. | DEL PRIMERO AL SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0790/2018 XII P.E. | DEL PRIMERO AL SEXTO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEYC/0798/2018 XII P.E. | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEYC/0798/2018 XII P.E. | DEL PRIMERO AL CUARTO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0875/2018 XVII P.E. | DEL PRIMERO AL QUINTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0875/2018 XVII P.E. | DEL PRIMERO AL QUINTO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0357/2019 II P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0357/2019 II P.O. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0641/2019 I P.O. | DEL PRIMERO AL UNDÉCIMO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0641/2019 I P.O. | DEL PRIMERO AL UNDÉCIMO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0669/2020 III P.E. | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0669/2020 III P.E. | DEL PRIMERO AL CUARTO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLYC/0749/2020 IX P.E. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLYC/0749/2020 IX P.E. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0799/2020 I P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0799/2020 I P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO LXVI/RFLEY/1057/2021 XIV P.E. | DEL PRIMERO AL DÉCIMO
+**TRANSITORIOS DEL DECRETO LXVI/RFLEY/1057/2021 XIV P.E. | DEL PRIMERO AL DÉCIMO**
 
-TRANSITORIOS DEL DECRETO LXVI/RFLYC/0104/2021 I P.O. | DEL PRIMERO AL UNDÉCIMO
+**TRANSITORIOS DEL DECRETO LXVI/RFLYC/0104/2021 I P.O. | DEL PRIMERO AL UNDÉCIMO**
 
-TRANSITORIOS DEL DECRETO LXVII/RFLEY/0503/2023 V P.E. | DEL PRIMERO AL DÉCIMO PRIMERO
+**TRANSITORIOS DEL DECRETO LXVII/RFLEY/0503/2023 V P.E. | DEL PRIMERO AL DÉCIMO PRIMERO**
 
-TRANSITORIOS DEL DECRETO No. LXVII/RFLYC/2023 I P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXVII/RFLYC/2023 I P.O. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO LXVIII/RFLEY/0204/2025 II P.O. | DEL PRIMERO AL SEXTO
+**TRANSITORIOS DEL DECRETO LXVIII/RFLEY/0204/2025 II P.O. | DEL PRIMERO AL SEXTO**
 
-TRANSITORIOS DEL DECRETO LXVIII/RFLEY/0206/2025 II P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO LXVIII/RFLEY/0206/2025 II P.O. | PRIMERO Y SEGUNDO**

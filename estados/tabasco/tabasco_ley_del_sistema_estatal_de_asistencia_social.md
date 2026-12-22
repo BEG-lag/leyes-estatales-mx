@@ -4,12 +4,13 @@ slug: tabasco_ley_del_sistema_estatal_de_asistencia_social
 kind: ley
 jurisdiction: Tabasco
 last_reform: '2022-12-31'
-articles: 76
+articles: 77
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2023/03/Ley-del-Sistema-Estatal-de-Asistencia-Social.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-12-31'
 ---
 
 # Ley del Sistema Estatal de Asistencia Social
@@ -83,6 +84,8 @@ XIII. Migrantes y desplazados en situación vulnerable.
 ###### Artículo 5.
 
 Los servicios de asistencia social que se realicen a través de las dependencias y entidades de la Administración Pública Federal de acuerdo con sus atribuciones, tendrán la participación que se convenga con el Gobierno del Estado.
+
+*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
 
 ###### Artículo 6.
 
@@ -172,11 +175,15 @@ La operación de los servicios básicos de salud de atención local en materia d
 
 *Reformado P.O. 8043 Spto. “J” 5-Octubre-2019*
 
+*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
+
 ###### Artículo 14.
 
 Cuando en esta Ley se haga mención al Organismo, se entenderá hecha al Sistema para el Desarrollo Integral de la Familia del Estado de Tabasco y cuando se refiera al Instituto, al Instituto de Beneficencia Pública del Estado de Tabasco. Igualmente, al mencionarse a la Secretaría de Salud, se refiere a la dependencia del Gobierno Federal encargada del despacho en materia de salud; y por Secretaría de Salud del Estado a la dependencia correspondiente en la instancia Estatal.
 
 #### CAPITULO SEGUNDO · EL SISTEMA PARA EL DESARROLLO INTEGRAL DE LA FAMILIA DEL ESTADO DE TABASCO
+
+*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
 
 ###### Artículo 15.
 
@@ -214,7 +221,7 @@ II. Elaborar un Programa Estatal de Asistencia Social, conforme a las disposicio
 
 *Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
 
-III. Aplicar, en el ámbito de su competencia, la Ley General de Derechos de Niñas, Niños y Adolescentes y la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Tabasco; así́ como la Ley Para la Prevención y Tratamiento de la Violencia Familiar del Estado de Tabasco; la Ley Estatal de Acceso de las Mujeres a una Vida Libre de Violencia; la Ley para la Protección de las Personas Adultas Mayores; la Ley sobre los Derechos de las Personas con Discapacidad; y demás leyes concernientes con individuos o grupos vulnerables, y los tratados internacionales en materia de derechos humanos con impacto en la asistencia social en cuanto a su implementación en el ámbito local;
+III. Aplicar, en el ámbito de su competencia, la Ley General de Derechos de Niñas, Niños y Adolescentes y la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Tabasco; así como la Ley Para la Prevención y Tratamiento de la Violencia Familiar del Estado de Tabasco; la Ley Estatal de Acceso de las Mujeres a una Vida Libre de Violencia; la Ley para la Protección de las Personas Adultas Mayores; la Ley sobre los Derechos de las Personas con Discapacidad; y demás leyes concernientes con individuos o grupos vulnerables, y los tratados internacionales en materia de derechos humanos con impacto en la asistencia social en cuanto a su implementación en el ámbito local;
 
 *Reformado P.O. No. 7648 “C” 23-Diciembre-2015*
 
@@ -268,11 +275,15 @@ VIII. Realizar inspecciones de la situación de los menores de las mujeres reclu
 
 *Reformado P.O. No. 7648 “C” 23-Diciembre-2015*
 
+*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
+
 IX. Supervisar la actividad y los servicios de asistencia social que presten las instituciones de asistencia social pública y privada, conforme a lo que establecen la Ley de Asistencia Social, la Ley General de Salud y la Ley de Salud del Estado de Tabasco, las Normas Oficiales Mexicanas en materia de asistencia social, la presente Ley y demás ordenamientos aplicables.
 
 *Adicionado P.O. No. 7648 “C” 23-Diciembre-2015*
 
 De manera específica, conforme a la Ley General de Derechos de Niñas, Niños y Adolescentes, y la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Tabasco, deberá establecer, en el ámbito de su competencia, los requisitos para autorizar, registrar, certificar y supervisar los centros de asistencia social, a fin de garantizar el cumplimiento de los derechos de niñas, niños y adolescentes privados de cuidado parental o familiar, atendidos en dichos centros;
+
+*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
 
 X. Elaborar y actualizar el Directorio Estatal de las Instituciones Públicas y Privadas de Asistencia Social;
 
@@ -320,6 +331,8 @@ XX. Promover la integración de fondos mixtos para la asistencia social, así co
 
 XXI. Asignar, de acuerdo a su disponibilidad, recursos económicos temporales y otorgar apoyos técnicos a instituciones privadas y sociales de asistencia social, previa autorización de la Junta de Gobierno;
 
+*Adicionado P.O. Extraordinário No. 83 13-Agosto-2013*
+
 XXII. Coadyuvar con la Secretaría de Relaciones Exteriores en la ejecución y difusión de programas en materia de asistencia social del Estado mexicano provenientes de organismos internacionales y multilaterales; y de manera especial promover y en su caso contribuir en la gestión de programas para el estado de Tabasco del Fondo de las Naciones Unida para la Infancia (UNICEF);
 
 *Reformado P.O. 7856 Spto “F” 20-Diciembre-2017*
@@ -360,6 +373,8 @@ XXVIII. Proveer la atención necesaria a los menores de conformidad con la Conve
 
 XXIX. Asumir el ejercicio de las funciones que, en materia de asistencia social, transfieran al gobierno del estado la Federación, las entidades federativas vecinas, o los municipios del estado por vía de convenio;
 
+*Adicionado P.O. Extraordinário No. 83 13-Agosto-2013*
+
 XXX. Acreditar la elegibilidad de las personas que soliciten algún servicio público de asistencia social, o para recibir apoyo económico o en especie del Sistema;
 
 *Reformado P.O. No. 7648 “C” 23-Diciembre-2015*
@@ -388,7 +403,7 @@ En la prestación de servicios y en la realización de acciones, el Organismo ac
 
 *Reformado P.O. 7964 02-Enero-2019*
 
-El Organismo, a través de la Secretaria de Salud, promoverá el establecimiento de centros y servicios de rehabilitación somática, psicológica, social y ocupacional, para las personas que sufran cualquier tipo de invalidez, minusvalidez o incapacidad, así́ como acciones que faciliten la disponibilidad y adaptación de prótesis, órtesis y otras ayudas funcionales.
+El Organismo, a través de la Secretaria de Salud, promoverá el establecimiento de centros y servicios de rehabilitación somática, psicológica, social y ocupacional, para las personas que sufran cualquier tipo de invalidez, minusvalidez o incapacidad, así como acciones que faciliten la disponibilidad y adaptación de prótesis, órtesis y otras ayudas funcionales.
 
 El Organismo observará una vinculación sistemática entre los servicios de rehabilitación y asistencia social que preste y los que proporcionen otros establecimientos del sector salud y de los sectores social y privado.
 
@@ -404,6 +419,8 @@ II. Los subsidios, subvenciones, aportaciones, bienes y demás ingresos que las 
 
 *Reformado P.O. 8043 Spto. “J” 5-Octubre-2019*
 
+*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
+
 III. Las aportaciones, donaciones, legados y demás liberalidades que reciba de personas físicas o morales;
 
 IV Los rendimientos, recuperaciones, bienes, derechos y demás ingresos que le generen sus inversiones, bienes y operaciones;
@@ -411,6 +428,8 @@ IV Los rendimientos, recuperaciones, bienes, derechos y demás ingresos que le g
 V. Las concesiones, permisos, licencias y autorizaciones que se le otorguen conforme a la Ley; y
 
 VI. En general, los demás bienes, derechos e ingresos que obtengan por cualquier título.
+
+*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
 
 ###### Artículo 20.
 
@@ -440,7 +459,7 @@ Para promover, evaluar y fortalecer el buen funcionamiento del Organismo tendrá
 
 ###### Artículo 21.
 
-La Junta de Gobierno es la máxima autoridad del Organismo. Será presidida por el Gobernador del Estado, o por quien éste designe. Se integrará por los Titulares de la Secretaría de Salud, la Secretaría de Bienestar, Sustentabilidad y Cambio Climático; de Educación; de Cultura; de Administración e Innovación Gubernamental y de la Coordinación General Ejecutiva de la Gubernatura. Podrá ser invitado a las sesiones de la Junta de Gobierno para un tema específico, con voz pero sin voto, el Fiscal General del Estado.
+La Junta de Gobierno es la máxima autoridad del Organismo. Será presidida por el Gobernador del Estado, o por quien éste designe. Se integrará por los Titulares de la Secretaría de Salud, la Secretaría de Bienestar, Sustentabilidad y Cambio Climático; de Educación; de Cultura; de Administración e Innovación Gubernamental y de la Coordinación General Ejecutiva de la Gubernatura. Podrá ser invitado a las sesiones de la Junta de Gobierno para un tema específico, con voz pero sin voto, el Fiscal General del Estado.
 
 *Reformado P.O. 7964 02-Enero-2019*
 
@@ -452,7 +471,7 @@ Los miembros de la Junta de Gobierno podrán ser suplidos por los representantes
 
 *Adicionado P.O. Extraordinário No. 83 13-Agosto-2013*
 
-La Junta de Gobierno designará un Secretario Técnico que será el Coordinador General del Organismo.
+La Junta de Gobierno designará un Secretario Técnico que será el Coordinador General del Organismo.
 
 *Reformado P.O. 7964 02-Enero-2019*
 
@@ -520,7 +539,11 @@ VII. Designar, a propuesta del Coordinador General del Organismo, a los servidor
 
 VIII. Aprobar la aceptación de herencias, legados, donaciones y demás liberalidades que le correspondan al Organismo;
 
+*Adicionado P.O. Extraordinário No. 83 13-Agosto-2013*
+
 IX. Proponer, estudiar y aprobar los proyectos de inversión;
+
+*Adicionado P.O. Extraordinário No. 83 13-Agosto-2013*
 
 X. Gestionar sin perjuicio de la facultad de otros entes públicos, donativos y donaciones ante las entidades paraestatales Petróleos Mexicanos, Comisión Federal de Electricidad, u otras entidades, órganos o dependencias del orden federal, para su aplicación por el DIF Tabasco en el marco del Programa Estatal de Asistencia Social;
 
@@ -574,13 +597,19 @@ El Coordinador General tendrá las siguientes facultades y obligaciones:
 
 I. Administrar y representar legalmente al Organismo; así como otorgar, sustituir y revocar poderes generales y especiales para actos de administración, pleitos y cobranzas, de conformidad con las disposiciones jurídicas aplicables;
 
+*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
+
 II. Ejecutar los acuerdos y disposiciones que la Junta de Gobierno ordene por conducto de su Presidente;
 
 *Reformado P.O. 7964 02-Enero-2019*
 
 III. Presentar a la Junta de Gobierno los informes y estados financieros trimestrales, acompañados de los comentarios que al efecto formulen el o la Titular del Órgano Interno de Control y en su caso del Auditor Externo;
 
+*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
+
 IV. Formular de conformidad con las directrices de la Junta de Gobierno los proyectos de programas de corto, mediano y largo plazo, los presupuestos y las políticas institucionales;
+
+*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
 
 V. Establecer los procedimientos generales para elaborar los informes de actividades y estados financieros trimestrales y anuales del Organismo, presentándolos para su aprobación a la Junta de Gobierno; y supervisar que durante el ejercicio del presupuesto cada unidad administrativa contribuya a la elaboración de los informes que deba presentar el Organismo;
 
@@ -626,6 +655,8 @@ Para enajenar o gravar bienes muebles o inmuebles propiedad del Organismo, el Co
 
 XIII. Elaborar anualmente el informe de actividades del DIF Tabasco y someterlo a la aprobación de la Junta de Gobierno, para su integración en el informe anual de gobierno del titular del Poder Ejecutivo del estado; y
 
+*Adicionado P.O. Extraordinário No. 83 13-Agosto-2013*
+
 XIV. Las demás que sean necesarias para el ejercicio de las facultades establecidas en éste u otros ordenamientos jurídicos.
 
 *Reformado P.O. 7964 02-Enero-2019*
@@ -640,7 +671,7 @@ El Titular o la Titular del Órgano Interno de Control será designado o designa
 
 ###### Artículo 26.
 
-El Titular o la Titular del Órgano Interno de Control tendrá las atribuciones que establece la Ley General de Responsabilidades Administrativas. Adicionalmente tendrá las siguientes:
+El Titular o la Titular del Órgano Interno de Control tendrá las atribuciones que establece la Ley General de Responsabilidades Administrativas. Adicionalmente tendrá las siguientes:
 
 *Reformado P.O. 7964 02-Enero-2019*
 
@@ -690,9 +721,13 @@ El Consejo Ciudadano Consultivo celebrará cuando menos dos sesiones ordinarias 
 
 El Organismo contará con un Consejo Técnico de Adopciones para procurar y proteger el interés superior de los menores sujetos a adopción que se encuentren albergados en instituciones públicas o privadas autorizadas.
 
+*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
+
 ###### Artículo 30.
 
 El Consejo Técnico de Adopciones del DIF se integra de la siguiente manera:
+
+*Reformado P.O. Extraordinário No. 83 13-Agosto-2013*
 
 I.- El Presidente de la Junta de Gobierno;
 
@@ -1026,7 +1061,9 @@ Las relaciones laborales entre el Instituto y su personal se regularán por la L
 
 *Adicionado P.O. 8043 Spto. “J” 5-Octubre-2019*
 
-Artículo 46 Sexdecies.- El Instituto contará con un Órgano Interno de Control, cuyo titular será designado y removido, previo acuerdo del Gobernador, por la Secretaría de la Función Pública y dependerá jerárquica y funcionalmente de la misma, de conformidad con lo establecido en la fracción X del artículo 43 de la Ley Orgánica del Poder Ejecutivo del Estado de Tabasco.
+###### Artículo 46 Sexdecies.
+
+El Instituto contará con un Órgano Interno de Control, cuyo titular será designado y removido, previo acuerdo del Gobernador, por la Secretaría de la Función Pública y dependerá jerárquica y funcionalmente de la misma, de conformidad con lo establecido en la fracción X del artículo 43 de la Ley Orgánica del Poder Ejecutivo del Estado de Tabasco.
 
 Este tendrá las funciones y responsabilidades que establece la Ley General de Responsabilidades Administrativas, las que señalen otros ordenamientos y lo que disponga la Secretaría de la Función Pública, y contará con la estructura orgánica necesaria para realizar las funciones correspondientes a las autoridades investigadoras y substanciadoras con la finalidad de garantizar la independencia entre ambas en el ejercicio de dichas funciones.
 

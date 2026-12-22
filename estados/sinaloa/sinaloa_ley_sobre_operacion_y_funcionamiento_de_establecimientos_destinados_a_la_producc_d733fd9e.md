@@ -3,13 +3,14 @@ title: Ley sobre Operación y Funcionamiento de Establecimientos Destinados a la
 slug: sinaloa_ley_sobre_operacion_y_funcionamiento_de_establecimientos_destinados_a_la_producc_d733fd9e
 kind: ley
 jurisdiction: Sinaloa
-last_reform: '2024-01-01'
+last_reform: '2023-12-13'
 articles: 83
 source: https://gaceta.congresosinaloa.gob.mx:3001/pdfs/leyes/Leyword_137.docx
 publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-12-13'
 ---
 
 # Ley sobre Operación y Funcionamiento de Establecimientos Destinados a la Producción, Distribución, Venta y Consumo de Bebidas Alcohólicas
@@ -830,7 +831,7 @@ El Secretario General de Gobierno
 
 FRANCISCO C. FRÍAS CASTRO
 
-ARTÍCULOS TRANSITORIOS DE LAS REFORMAS
+**ARTÍCULOS TRANSITORIOS DE LAS REFORMAS**
 
 (Decreto No. 58, publicado en el P.O. No. 158 del 28 de diciembre de 2016).
 

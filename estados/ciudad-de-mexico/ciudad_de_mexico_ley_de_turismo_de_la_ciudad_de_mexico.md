@@ -8,11 +8,32 @@ articles: 93
 source: https://www.congresocdmx.gob.mx/archivo-673a5289d50891450c217550e9f561a590bcf88f.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2024-04-04'
+pending_reforms:
+- published: '2025-06-27'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-06-28'
+  articles:
+  - '7'
+  - 60 Bis
+  - 61 Ter
+- published: '2025-12-19'
+  gazette: Gaceta Oficial de la Ciudad de México
+  articles:
+  - 60 Bis
+  - 61 Ter
+  - '76'
+  - 77 Bis
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 19-12-2025 que este texto no incluye.
 ---
 
 # Ley de Turismo de la Ciudad de México
+
+### TÍTULO PRIMERO
+
+#### CAPÍTULO ÚNICO · DE LAS DISPOSICIONES GENERALES
 
 ###### Artículo 1.
 
@@ -224,9 +245,9 @@ La interpretación para efectos administrativos de esta Ley corresponde a las de
 
 *Artículo modificado y publicado en la GOCDMX el 04 de abril de 2024*
 
-T Í T U L O S E G U N D O D E L A S A U T O R I D A D E S Y S U C O O R D I N A C I Ó N
+### TÍTULO SEGUNDO · DE LAS AUTORIDADES Y SU COORDINACIÓN
 
-C A P I T U L O I D E L A P E R S O N A T I T U L A R D E L A J E F A T U R A D E G O B I E R N O
+#### CAPITULO I · DE LA PERSONA TITULAR DE LA JEFATURA DE GOBIERNO
 
 *Denominación modificada y publicada en la GOCDMX el 04 de abril de 2024*
 
@@ -254,7 +275,7 @@ VI. Expedir el Programa y los Programas de las Alcaldías; y
 
 VII. Las demás previstas en éste y otros ordenamientos.
 
-C A P Í T U L O I I D E L A S E C R E T A R I A
+#### CAPÍTULO II · DE LA SECRETARIA
 
 ###### Artículo 7.
 
@@ -320,7 +341,7 @@ En los convenios o acuerdos de coordinación y de concertación a los que se ref
 
 Corresponde a la Secretaría evaluar el cumplimiento de los compromisos que se asuman en los convenios o acuerdos de coordinación y concertación a que se refiere el párrafo anterior.
 
-C A P Í T U L O I I I D E L A C O M I S I Ó N E J E C U T I V A D E T U R I S M O
+#### CAPÍTULO III · DE LA COMISIÓN EJECUTIVA DE TURISMO
 
 ###### Artículo 8.
 
@@ -344,7 +365,7 @@ A las sesiones de la Comisión podrán ser invitados otros titulares de dependen
 
 *Artículo modificado y publicado en la GOCDMX el 04 de abril de 2024*
 
-C A P Í T U L O I V D E L C O N S E J O C O N S U L T I V O D E T U R I S M O
+#### CAPÍTULO IV · DEL CONSEJO CONSULTIVO DE TURISMO
 
 ###### Artículo 11.
 
@@ -380,7 +401,7 @@ Podrán ser invitados a las sesiones del Consejo, representantes de institucione
 
 El Consejo se reunirá y funcionará en los términos que señale el Reglamento.
 
-C A P Í T U L O V D E L A S A L C A L D Í A S
+#### CAPÍTULO V · DE LAS ALCALDÍAS
 
 *Denominación modificada y publicada en la GOCDMX el 04 de abril de 2024*
 
@@ -438,9 +459,9 @@ XV. Coordinarse con la Secretaría de Pueblos y Barrios Originarios y Comunidade
 
 XVI. Las demás previstas en éste y otros ordenamientos.
 
-T Í T U L O T E R C E R O P O L Í T I C A , P L A N E A C I Ó N Y O R D E N A C I Ó N T U R Í S T I C A
+### TÍTULO TERCERO · POLÍTICA, PLANEACIÓN Y ORDENACIÓN TURÍSTICA
 
-C A P Í T U L O I D E L A P O L Í T I C A Y P L A N E A C I Ó N
+#### CAPÍTULO I · DE LA POLÍTICA Y PLANEACIÓN
 
 ###### Artículo 14 Bis.
 
@@ -512,7 +533,7 @@ La Secretaría impulsará la competitividad turística de la Ciudad de México a
 
 *Artículo modificado y publicado en la GOCDMX el 04 de abril de 2024*
 
-C A P Í T U L O I I D E L T U R I S M O S O C I A L
+#### CAPÍTULO II · DEL TURISMO SOCIAL
 
 ###### Artículo 23.
 
@@ -542,7 +563,7 @@ Las Alcaldías destinarán una partida de su presupuesto anual para promover el 
 
 *Artículo modificado y publicado en la GOCDMX el 04 de abril de 2024*
 
-C A P Í T U L O I I I D E L A P L A N T A T U R Í S T I C A
+#### CAPÍTULO III · DE LA PLANTA TURÍSTICA
 
 ###### Artículo 28.
 
@@ -568,9 +589,7 @@ La Secretaría, a través de la realización de estudios sociales y de mercado, 
 
 *Artículo modificado y publicado en la GOCDMX el 04 de abril de 2024*
 
-C A P Í T U L O I V
-
-D E L A S Z O N A S D E D E S A R R O L L O T U R Í S T I C O S U S T E N T A B L E Y Z O N A S D E D E S A R R O L L O T U R Í S T I C O L O C A L
+#### CAPÍTULO IV · DE LAS ZONAS DE DESARROLLO TURÍSTICO SUSTENTABLE Y ZONAS DE DESARROLLO TURÍSTICO LOCAL
 
 ###### Artículo 31.
 
@@ -592,7 +611,7 @@ La Secretaría impulsará y propondrá la creación de Zonas de Desarrollo Turí
 
 ###### Artículo 34.
 
-La persona titular de la Jefatura de Gobierno, a propuesta de la Secretaría, expedirá la Declaratoria de Zona de Desarrollo Turístico Local mediante decreto que será publicado en la Gaceta Oficial
+La persona titular de la Jefatura de Gobierno, a propuesta de la Secretaría, expedirá la Declaratoria de Zona de Desarrollo Turístico Local mediante decreto que será publicado en la Gaceta Oficial de la Ciudad de México.
 
 *Artículo modificado y publicado en la GOCDMX el 04 de abril de 2024*
 
@@ -622,9 +641,9 @@ La declaratoria de Zona de Desarrollo Turístico Local Saturada implica la suspe
 
 *Párrafo modificado y publicado en la GOCDMX el 04 de abril de 2024*
 
-T Í T U L O C U A R T O P R O M O C I Ó N Y F O M E N T O A L T U R I S M O
+### TÍTULO CUARTO · PROMOCIÓN Y FOMENTO AL TURISMO
 
-C A P Í T U L O I D E L A P R O M O C I Ó N E I N F O R M A C Ó N T U R Í S T I C A
+#### CAPÍTULO I · DE LA PROMOCIÓN E INFORMACÓN TURÍSTICA
 
 ###### Artículo 37.
 
@@ -700,7 +719,7 @@ Los Módulos de Información Turística deberán estar ubicados en corredores tu
 
 Los Módulos cumplirán con aquellos requisitos establecidos para los Centros de Información, que sean acordes su dimensión física.
 
-C A P Í T U L O I I D E L F O N D O M I X T O D E P R O M O C I Ó N T U R Í S T I C A
+#### CAPÍTULO II · DEL FONDO MIXTO DE PROMOCIÓN TURÍSTICA
 
 ###### Artículo 42.
 
@@ -868,9 +887,7 @@ La persona titular de la Dirección General del Fondo tendrá las atribuciones q
 
 *Párrafo modificado y publicado en la GOCDMX el 04 de abril de 2024*
 
-C A P Í T U L O I I I
-
-D E L A O F I C I N A D E C O N G R E S O S Y C O N V E N C I O N E S D E L A C I U D A D D E M É X I C O
+#### CAPÍTULO III · DE LA OFICINA DE CONGRESOS Y CONVENCIONES DE LA CIUDAD DE MÉXICO
 
 ###### Artículo 50.
 
@@ -912,7 +929,7 @@ VII. Las demás que le sean encomendadas para el cumplimiento de sus funciones.
 
 La Oficina de Congresos y Convenciones de la Ciudad de México funcionará en los términos que señale el Reglamento.
 
-C A P Í T U L O I V D E L F O M E N T O A L T U R I S M O
+#### CAPÍTULO IV · DEL FOMENTO AL TURISMO
 
 ###### Artículo 53.
 
@@ -1090,11 +1107,9 @@ Para la identificación de cada ruta patrimonial se instrumentará un sistema de
 
 *Artículo adicionado y publicado en la GOCDMX el 04 de abril de 2024*
 
-T Í T U L O Q U I N T O
+### TÍTULO QUINTO
 
-C A P Í T U L O I
-
-D E L O S D E R E C H O S Y L A S O B L I G A C I O N E S D E L O S T U R I S T A S Y D E L O S P R E S T A D O R E S D E S E R V I C I O S T U R Í S T I C O S
+#### CAPÍTULO I · DE LOS DERECHOS Y LAS OBLIGACIONES DE LOS TURISTAS Y DE LOS PRESTADORES DE SERVICIOS TURÍSTICOS
 
 Numeración modificada y publicada en la GOCDMX el 04 de abril de 2024
 
@@ -1210,7 +1225,7 @@ III. Notificar a las autoridades correspondientes, en caso de advertir la posibl
 
 En la Promoción Turística y material promocional que edite la Secretaría, se dará preferencia a aquellos prestadores de servicios turísticos que, en sus productos, servicios e instalaciones, así como en sus materiales gráficos y audiovisuales utilicen la marca turística de la Ciudad de México.
 
-C A P Í T U L O I I D E L A E S T A N C I A T U R Í S T I C A E V E N T U A L
+#### CAPÍTULO II · DE LA ESTANCIA TURÍSTICA EVENTUAL
 
 ###### Artículo 61 Bis.
 
@@ -1358,11 +1373,9 @@ Las personas físicas o morales que operan intermedian y/o administran Plataform
 
 *Artículo adicionado y publicado en la GOCDMX el 04 de abril de 2024*
 
-T Í T U L O S E X T O D E L A P R O F E S I O N A L I Z A C I Ó N D E L A A C T I V I D A D T U R Í S T I C A
+### TÍTULO SEXTO · DE LA PROFESIONALIZACIÓN DE LA ACTIVIDAD TURÍSTICA
 
-C A P Í T U L O I
-
-D E L A C A P A C I T A C I Ó N Y A D I E S T R A M I E N T O D E L O S P R E S T A D O R E S D E S E R V I C I O S T U R Í S T I C O S
+#### CAPÍTULO I · DE LA CAPACITACIÓN Y ADIESTRAMIENTO DE LOS PRESTADORES DE SERVICIOS TURÍSTICOS
 
 ###### Artículo 62.
 
@@ -1384,7 +1397,7 @@ La Secretaría llevará un registro de las instituciones educativas establecidas
 
 Para llevar a cabo las actividades de investigación a que se refiere la fracción XIII del Artículo 7, la Secretaría recurrirá, preferentemente a las instituciones educativas de nivel superior registradas según lo señalado en el párrafo anterior.
 
-C A P Í T U L O I I D E L A E D U C A C I Ó N , C U L T U R A Y R E C O N O C I M I E N T O S
+#### CAPÍTULO II · DE LA EDUCACIÓN, CULTURA Y RECONOCIMIENTOS
 
 ###### Artículo 65.
 
@@ -1430,7 +1443,7 @@ El reconocimiento a que se refiere el artículo anterior será entregado por la 
 
 El Reglamento establecerá sus características, condiciones y requisitos para su otorgamiento.
 
-C A P Í T U L O I I I D E L C Ó D I G O D E É T I C A
+#### CAPÍTULO III · DEL CÓDIGO DE ÉTICA
 
 ###### Artículo 71.
 
@@ -1454,9 +1467,9 @@ La opinión de los turistas y de los prestadores de servicios turísticos será 
 
 Asimismo, se deberá considerar lo establecido el Código Ético Mundial para el Turismo, adoptado por la Organización Mundial del Turismo.
 
-T Í T U L O S É P T I M O
+### TÍTULO SÉPTIMO
 
-C A P Í T U L O Ú N I C O D E L A V E R I F I C A C I Ó N Y D E L A I M P O S I C I Ó N D E S A N C I O N E S
+#### CAPÍTULO ÚNICO · DE LA VERIFICACIÓN Y DE LA IMPOSICIÓN DE SANCIONES
 
 ###### Artículo 74.
 
@@ -1522,7 +1535,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los treinta días del
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veintitrés días del mes de agosto del año dos mil diez.- JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- SECRETARIO DE GOBIERNO, JOSÉ ÁNGEL ÁVILA PÉREZ.- FIRMA.- SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, FELIPE LEAL FERNÁNDEZ.- FIRMA.- SECRETARIA DE DESARROLLO ECONÓMICO, LAURA VELÁSQUEZ ALZÚA.- FIRMA.- SECRETARIA DEL MEDIO AMBIENTE, MARTHA TERESA DELGADO PERALTA.- FIRMA.- SECRETARIO DE DESARROLLO SOCIAL, MARTÍ BATRES GUADARRAMA.- FIRMA.- SECRETARIO DE FINANZAS, ARMANDO LÓPEZ CÁRDENAS.- FIRMA.- SECRETARIO DE SEGURIDAD PÚBLICA, MANUEL MONDRAGÓN Y KALB.- FIRMA.- SECRETARIO DE TURISMO, ALEJANDRO ROJAS DÍAZ DURÁN.- FIRMA.- SECRETARIA DE CULTURA, ELENA CEPEDA DE LEÓN.- FIRMA.- SECRETARIA DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES, MARÍA ROSA MÁRQUEZ CABRERA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE TURISMO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 6 DE JULIO DE 2012.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE TURISMO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 6 DE JULIO DE 2012.**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -1532,7 +1545,7 @@ TERCERO.- Se derogan todas aquellas disposiciones que se opongan al presente dec
 
 CUARTO.- El Jefe de Gobierno deberá expedir las modificaciones en el Reglamento de la presente Ley derivadas del presente decreto, dentro de los 90 días naturales a partir de la entrada en vigor del presente decreto.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal.
 
@@ -1546,7 +1559,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veinticinco días
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción 11, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 Y 67, fracción 11, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veintiocho días del mes de noviembre del año dos mil catorce.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, DR. MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- EL SECRETARIO DE GOBIERNO, HÉCTOR SERRANO CORTÉS.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, SALOMÓN CHERTORIVSKI WOLDENBERG.- FIRMA.- EL SECRETARIO DE FINANZAS, EDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO RESPECTO A LAS OBSERVACIONES REALIZADAS POR LA JEFA DE GOBIERNO AL DECRETO POR EL QUE SE ADICIONA AL ARTÍCULO 40 LA FRACCIÓN VIII DE LA LEY DE TURISMO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE FEBRERO DE 2020.
+**TRANSITORIOS DEL DECRETO RESPECTO A LAS OBSERVACIONES REALIZADAS POR LA JEFA DE GOBIERNO AL DECRETO POR EL QUE SE ADICIONA AL ARTÍCULO 40 LA FRACCIÓN VIII DE LA LEY DE TURISMO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE FEBRERO DE 2020.**
 
 PRIMERO. - El presente Decreto entrará en vigor una vez que el día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1562,7 +1575,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veinte días del
 
 Dado en la Residencia Oficial de la Jefa de Gobierno de la Ciudad de México, a los veintiséis días del mes de febrero del año dos mil veinte .- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE TURISMO, CARLOS MACKINLAY GROHMANN.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA LA DENOMINACIÓN, ASÍ COMO REFORMAN Y
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA LA DENOMINACIÓN, ASÍ COMO REFORMAN Y**
 
 *ADICIONAN DIVERSAS DISPOSICIONES A LA LEY DE TURISMO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE ABRIL DEL 2024.*
 

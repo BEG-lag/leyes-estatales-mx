@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-11-28'
 ---
 
 # Ley que Crea la Comisión Estatal del Sistema Penitenciario de Baja California
@@ -684,7 +685,7 @@ ARTÍCULO 21.- Fue reformado mediante Decreto No. 198, publicado en el Periódic
 
 ARTÍCULO TERCERO TRANSITORIO DEL DECRETO No. 66, POR EL QUE SE REFORMAN LOS ARTÍCULOS 2, 3, 9 Y 20; PUBLICADO EN EL PERIÓDICO OFICIAL No. 109, DE FECHA 31 DE DICIEMBRE DE 2021, ÍNDICE, TOMO CXXVIII, EXPEDIDO POR LA H. XXIV LEGISLATURA, SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 PRIMERO. Las presentes reformas entrarán en vigor el primero de enero de 2022.
 

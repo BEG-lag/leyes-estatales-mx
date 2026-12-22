@@ -4,15 +4,12 @@ slug: baja_california_sur_ley_de_fomento_apicola_para_el_estado_de_baja_californ
 kind: ley
 jurisdiction: Baja California Sur
 last_reform: '2016-10-31'
-articles: 36
+articles: 37
 source: https://www.cbcs.gob.mx/LEYES-BCS/LFomentoApicolaBCS.doc
 publisher: H. Congreso del Estado de Baja California Sur
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Ley de Fomento Apícola para el Estado de Baja California Sur
@@ -391,7 +388,9 @@ POR INFRINGIR | 31 FRACC. V | DE 50 A 100 VECES
 
 Para la fijación de las multas a que se refiere el Artículo anterior, se tomarán en consideración las circunstancias, la responsabilidad y el daño causado.
 
-ARÍCULO 36.- El importe se enterará a la Secretaría de Finanzas del Gobierno del Estado, la cual deberá destinar dichos recursos al fomento de las actividades apícolas.
+###### ARTÍCULO 36.
+
+El importe se enterará a la Secretaría de Finanzas del Gobierno del Estado, la cual deberá destinar dichos recursos al fomento de las actividades apícolas.
 
 ###### ARTÍCULO 37.
 

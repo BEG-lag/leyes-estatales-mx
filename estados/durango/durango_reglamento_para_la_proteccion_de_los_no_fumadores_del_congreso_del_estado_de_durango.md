@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-12-12'
 ---
 
 # Reglamento para la Protección de los No Fumadores del Congreso del Estado de Durango
@@ -131,8 +132,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 DIP. RIGOBERTO FLORES OCHOA.- PRESIDENTE, DIP. HÉCTOR CARLOS QUIÑONES AVALOS.- SECRETARIO, DIP. LILIA VELIA CARRANZA GARCÍA.- SECRETARIA.
 
 DECRETO N° 294 DE LA LXIII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE DURANGO No. 28 DE FECHA 5 DE OCTUBRE DEL 2006.
-
-\--------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 076, LXX LEGISLATURA, PERIODICO OFICIAL No. 99 BIS DE FECHA 12 DE DICIEMBRE DE 2024.
 

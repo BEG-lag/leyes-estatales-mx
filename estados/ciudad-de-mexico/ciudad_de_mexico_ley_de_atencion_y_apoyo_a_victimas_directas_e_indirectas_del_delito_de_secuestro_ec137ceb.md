@@ -8,11 +8,17 @@ articles: 26
 source: https://www.congresocdmx.gob.mx/archivo-dff2ee3d09edfe4da695c21c7d93516abcc70413.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
+congress_last_reform: '2017-11-29'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley de Atención y Apoyo a Víctimas Directas e Indirectas del Delito de Secuestro en la Ciudad de México
+
+### TÍTULO PRIMERO · DE LA ATENCIÓN Y APOYO A VICTIMAS DIRECTAS E INDIRECTAS DEL DELITO DE SECUESTRO EN LA CIUDAD DE MÉXICO
+
+#### CAPÍTULO I · Aspectos Generales
 
 ###### Artículo 1.
 
@@ -68,7 +74,7 @@ El daño causado a la víctima y a la sociedad por la comisión del delito de se
 
 Cuando de la prueba producida no pueda establecerse con certeza el monto de los daños y perjuicios, o de las indemnizaciones correspondientes, el órgano jurisdiccional podrá condenar genéricamente a reparar los daños y los perjuicios y ordenar que se liquiden en ejecución de sentencia por vía incidental, siempre que los daños o perjuicios se hayan demostrado, así como su deber de repararlos.
 
-C A P Í T U L O I I D e l a A c t u a c i ó n d e l a s A u t o r i d a d e s a F a v o r d e l a V í c t i m a
+#### CAPÍTULO II · De la Actuación de las Autoridades a Favor de la Víctima
 
 ###### Artículo 6.
 
@@ -114,9 +120,9 @@ El Gobierno de la Ciudad de México, establecerá líneas telefónicas gratuitas
 
 Por este medio se proporcionará información pública a las organizaciones sociales no gubernamentales, ciudadanos y a la iniciativa privada acerca del fenómeno del secuestro.
 
-T Í T U L O S E G U N D O D E L A S V Í C T I M A S D E L S E C U E S T R O
+### TÍTULO SEGUNDO · DE LAS VÍCTIMAS DEL SECUESTRO
 
-C A P Í T U L O I D e l o s D e r e c h o s d e l a s V í c t i m a s
+#### CAPÍTULO I · De los Derechos de las Víctimas
 
 ###### Artículo 12.
 
@@ -188,7 +194,7 @@ XIX.- Los demás que señalen las leyes.
 
 La víctima directa o indirecta tendrá derecho a ser informada por la autoridad ejecutora de sanciones, sobre los resultados del tratamiento de reinserción social al que haya sido sometido el sentenciado y cuando el sentenciado vaya a obtener su libertad.
 
-C A P Í T U L O I I D e l a S u s p e n s i ó n T e m p o r a l d e l a s O b l i g a c i o n e s
+#### CAPÍTULO II · De la Suspensión Temporal de las Obligaciones
 
 ###### Artículo 19.
 
@@ -198,7 +204,7 @@ A solicitud de la víctima indirecta, la autoridad ministerial o judicial que co
 
 Todo proceso del ámbito local, en el que intervengan la víctima directa como parte, será suspendido desde el momento en que la autoridad competente tenga conocimiento del hecho. la víctima indirecta realizará la solicitud de suspensión ante el juez competente, debiendo presentar copia certificada de la averiguación previa, carpeta de investigación o causa penal.
 
-C A P Í T U L O I I I D e r e c h o s E d u c a t i v o s y L a b o r a l e s
+#### CAPÍTULO III · Derechos Educativos y Laborales
 
 ###### Artículo 21.
 
@@ -210,7 +216,7 @@ La Secretaría del Trabajo y Fomento al Empleo incorporará a las víctimas indi
 
 Cuando la víctima directa sea trabajador del Gobierno de la Ciudad de México la relación laboral continuará vigente y las víctimas indirectas recibirán los beneficios de dicha relación, siempre que la autoridad competente haya determinado su calidad de secuestrado.
 
-C A P Í T U L O I V D e l a R e p a r a c i ó n d e l D a ñ o D i r e c t o
+#### CAPÍTULO IV · De la Reparación del Daño Directo
 
 ###### Artículo 23.
 
@@ -238,13 +244,13 @@ Los Fondos de Apoyo a la Procuración de Justicia y a la Administración de Just
 
 La prescripción de la acción para reparar el daño directo por vía penal, se sujetará a las reglas establecidas para la prescripción de la acción penal referente al delito de delincuencia organizada.
 
-C A P Í T U L O V D e l a s S a n c i o n e s
+#### CAPÍTULO V · De las Sanciones
 
 ###### Artículo 26.
 
 El que en beneficio propio o de un tercero, y para acceder a los beneficios previstos en la presente ley, los obtenga sin tener derecho a ello o de manera ilícita, perderá el derecho a éstos, sin perjuicio de la responsabilidad penal en las que hubiere incurrido.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Gobierno de la Ciudad de México y para su mayor difusión en el Diario Oficial de la Federación.
 

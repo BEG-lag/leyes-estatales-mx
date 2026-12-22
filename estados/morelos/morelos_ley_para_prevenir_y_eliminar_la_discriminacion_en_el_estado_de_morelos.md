@@ -3,7 +3,7 @@ title: Ley para Prevenir y Eliminar la Discriminación en el Estado de Morelos
 slug: morelos_ley_para_prevenir_y_eliminar_la_discriminacion_en_el_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2025-10-17'
+last_reform: '2025-10-15'
 articles: 65
 source: https://marcojuridico.morelos.gob.mx/documentos/2733/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
@@ -15,119 +15,11 @@ congress_last_reform: '2025-10-17'
 
 # Ley para Prevenir y Eliminar la Discriminación en el Estado de Morelos
 
-###### Artículo 1o.
-
-En los Estados Unidos Mexicanos todas las personas gozarán de los derechos humanos reconocidos en esta Constitución y en los tratados internacionales de los que el Estado Mexicano sea parte, así como de las garantías para su protección, cuyo ejercicio no podrá restringirse ni suspenderse, salvo en los casos y bajo las condiciones que esta Constitución establece.
-
-Las normas relativas a los derechos humanos se interpretarán de conformidad con esta Constitución y con los tratados internacionales de la materia favoreciendo en todo tiempo a las personas la protección más amplia.
-
-En nuestro país es una situación poco usual, Morelos es de los Estados que a la fecha cuentan con el delito de Discriminación debidamente Tipificado en el Código Penal para el Estado de Morelos, por lo que la presente Ley no hace más que reforzar esas acciones legislativas tendientes a erradicar esta conducta tan lastimosa para la Sociedad.
-
-La presente ley busca en forma de acción afirmativa reforzar las acciones tendientes a erradicar esta conducta.
-
-Una de las medidas que resulta compatible con el derecho a la igualdad y la no discriminación lo constituyen las acciones afirmativas.
-
-El principio de igualdad, el principio de no discriminación y las acciones afirmativas están estrechamente vinculados. El primer paso para lograr la igualdad entre los miembros de una comunidad es eliminar cualquier tipo de discriminación, lo que se denomina igualdad formal y logra que cualquier persona sea considerada de la misma forma ante la ley.
-
-Ante la desigualdad que existe y que relega a los Jóvenes de acceder a cargos de elección popular, se hizo necesario establecer medidas compensatorias que garanticen la igualdad material a favor de los grupos sociales discriminados, por la posición desventajosa en la cual sus miembros se encuentran respecto del resto de los integrantes de la sociedad.
-
-Aun cuando no existe un concepto universalmente aceptado de acciones afirmativas, ya que cada autor, dependiendo del punto de vista desde el cual hace su análisis, destaca algunas características y omite otras, acentuando alguno de sus elementos y adjudicándole una función específica. Sin embargo, pese a la pluralidad de enfoques y definiciones, es posible destacar los elementos fundamentales que integran el concepto de la acción afirmativa.
-
-En conclusión, la acción afirmativa que se refuerza con esta Ley, busca remediar una situación de injusticia o discriminación del pasado, situación que ocurre siempre en los casos de Discriminación por cuestiones origen étnico, religión, ideas, preferencia sexual u orientación, condición de salud, rasgos físicos, entre otras.
-
-Derivado de lo anterior la importancia de la iniciativa de Ley presentada.
-
-CONSIDERACIONES
-
-ÚNICO.- La reforma constitucional en materia de derechos humanos del 2011, incorporó en el artículo 1º de la Constitución Política de los Estados Unidos Mexicanos, importantes cláusulas que tienen un impacto directo en las autoridades de todo el país, porque suprimió el concepto de garantías individuales, para incorporar el de “derechos humanos”, que tiene un efecto expansivo al tener en sus principales fuentes a los tratados internacionales de esta materia.
-
-El contenido del artículo 1º de la Constitución Política de los Estados Unidos Mexicanos, también obliga a que las autoridades, en el ámbito de sus competencias, a prevenir, investigar, sancionar y reparar las violaciones a los derechos humanos, y ello, implica que los órganos legislativos federales y locales, sean los primeros revisores de este cumplimiento.
-
-En conclusión, los Poderes Legislativos deben prever y reformar y dictar leyes en plena concordancia con la salvaguarda de derechos humanos, para cumplir con la obligación que impone el artículo 1 de la Constitución Federal.
-
-Artículo que a la letra establece:
-
-“Artículo 1o. En los Estados Unidos Mexicanos todas las personas gozarán de los derechos humanos reconocidos en esta Constitución y en los tratados internacionales de los que el Estado Mexicano sea parte, así como de las garantías para su protección, cuyo ejercicio no podrá restringirse ni suspenderse, salvo en los casos y bajo las condiciones que esta Constitución establece.
-
-Las normas relativas a los derechos humanos se interpretarán de conformidad con esta Constitución y con los tratados internacionales de la materia favoreciendo en todo tiempo a las personas la protección más amplia.
-
-Todas las autoridades, en el ámbito de sus competencias, tienen la obligación de promover, respetar, proteger y garantizar los derechos humanos de conformidad con los principios de universalidad, interdependencia, indivisibilidad y progresividad. En consecuencia, el Estado deberá prevenir, investigar, sancionar y reparar las violaciones a los derechos humanos, en los términos que establezca la ley.
-
-Está prohibida la esclavitud en los Estados Unidos Mexicanos. Los esclavos del extranjero que entren al territorio nacional alcanzarán, por este solo hecho, su libertad y la protección de las leyes.
-
-Queda prohibida toda discriminación motivada por origen étnico o nacional, el género, la edad, las discapacidades, la condición social, las condiciones de salud, la religión, las opiniones, las preferencias sexuales, el estado civil o cualquier otra que atente contra la dignidad humana y tenga por objeto anular o menoscabar los derechos y libertades de las personas.”
-
-Dicho artículo pone de manifiesto que la Constitución impone a las autoridades la obligación de promover, respetar, proteger y garantizar los derechos humanos de conformidad con los principios de universalidad, interdependencia, indivisibilidad y progresividad, en sus respectivos ámbitos de competencia, en el aspecto que nos concierne, la creación de leyes.
-
-Derivado de lo anterior todas las autoridades estamos obligadas a cumplir con los tratados internacionales ratificados por el Estado Mexicano y por ello no puede mermar las disposiciones de la Convención Americana de Derechos humanos y demás instrumentos firmados por el Estado Mexicano.
-
-En consecuencia toda las Autoridades en términos de la Convención Americana sobre Derechos Humanos, debe promover el respeto y salvaguarda de los derechos humanos de la colectividad que representa, entre ellos la no Discriminación para mayor ilustración transcribo la parte conducente:
-
-Artículo 5. Derecho a la Integridad Personal
-
-1\. Toda persona tiene derecho a que se respete su integridad física, psíquica y moral.
-
-Lo anterior pone de manifiesto que a nivel INTERNACIONAL, se encuentran reconocidos el derechos a la integridad personal, que afecta cualquier conducta discriminatoria.
-
-Este tipo de Instrumentos normativos ayudan a mejorar la función Jurisdiccional aclarando conceptos que refuercen las acciones tendientes a erradicar esta conducta reforzando así el control de Constitucionalidad y Convencionalidad en materia de Derechos Humanos.
-
-Sustenta lo anterior el siguiente criterio:
-
-“Época: Décima Época
-
-Registro: 160525
-
-Instancia: PLENO
-
-Tipo Tesis: Tesis Aislada
-
-Fuente: Semanario Judicial de la Federación y su Gaceta
-
-Localización: Libro III, Diciembre de 2011, Tomo 1
-
-Materia(s): Constitucional
-
-Tesis: P. LXIX/2011(9a.)
-
-Pág. 552[TA]; 10a. Época; Pleno; S.J.F. y su Gaceta; Libro III, Diciembre de 2011, Tomo 1; Pág. 552
-
-PASOS A SEGUIR EN EL CONTROL DE CONSTITUCIONALIDAD Y CONVENCIONALIDAD EX OFFICIO EN MATERIA DE DERECHOS HUMANOS. La posibilidad de inaplicación de leyes por los jueces del país, en ningún momento supone la eliminación o el desconocimiento de la presunción de constitucionalidad de ellas, sino que, precisamente, parte de esta presunción al permitir hacer el contraste previo a su aplicación. En ese orden de ideas, el Poder Judicial al ejercer un control de convencionalidad ex officio en materia de derechos humanos, deberá realizar los siguientes pasos:
-
-a) Interpretación conforme en sentido amplio, lo que significa que los jueces del país -al igual que todas las demás autoridades del Estado Mexicano-, deben interpretar el orden jurídico a la luz y conforme a los derechos humanos reconocidos en la Constitución y en los tratados internacionales en los cuales el Estado Mexicano sea parte, favoreciendo en todo tiempo a las personas con la protección más amplia; b) Interpretación conforme en sentido estricto, lo que significa que cuando hay varias interpretaciones jurídicamente válidas, los jueces deben, partiendo de la presunción de constitucionalidad de las leyes, preferir aquella que hace a la ley acorde a los derechos humanos reconocidos en la Constitución y en los tratados internacionales en los que el Estado Mexicano sea parte, para evitar incidir o vulnerar el contenido esencial de estos derechos; y, c) Inaplicación de la ley cuando las alternativas anteriores no son posibles. Lo anterior no afecta o rompe con la lógica de los principios de división de poderes y de federalismo, sino que fortalece el papel de los jueces al ser el último recurso para asegurar la primacía y aplicación efectiva de los derechos humanos establecidos en la Constitución y en los tratados internacionales de los cuales el Estado Mexicano es parte. PLENO Varios 912/2010. 14 de julio de 2011. Mayoría de siete votos; votaron en contra: Sergio Salvador Aguirre Anguiano, Jorge Mario Pardo Rebolledo con salvedades y Luis María Aguilar Morales con salvedades. Ausente y Ponente: Margarita Beatriz Luna Ramos. Encargado del engrose: José Ramón Cossío Díaz. Secretarios: Raúl Manuel Mejía Garza y Laura Patricia Rojas Zamudio.
-
-El Tribunal Pleno, el veintiocho de noviembre en curso, aprobó, con el número LXIX/2011(9a.), la tesis aislada que antecede. México, Distrito Federal, a veintiocho de noviembre de dos mil once.
-
-Nota:
-
-En la resolución emitida el 25 de octubre de 2011 por el Pleno de la Suprema Corte de Justicia de la Nación en la solicitud de modificación de jurisprudencia 22/2011, en el punto único se determinó: "Único. Han quedado sin efectos las tesis jurisprudenciales números P./J. 73/99 y P./J. 74/99, cuyos rubros son los siguientes: ‘CONTROL JUDICIAL DE LA CONSTITUCIÓN. ES ATRIBUCIÓN EXCLUSIVA DEL PODER JUDICIAL DE LA FEDERACIÓN.’ y ‘CONTROL DIFUSO DE LA CONSTITUCIONALIDAD DE NORMAS GENERALES. NO LO AUTORIZA EL ARTÍCULO 133 DE LA CONSTITUCIÓN.’", conclusión a la que se arribó en virtud del marco constitucional generado con motivo de la entrada en vigor del Decreto por el que se modifica la denominación del Capítulo I del Título Primero y reforma diversos artículos de la Constitución Política de los Estados Unidos Mexicanos, publicado en el Diario Oficial de la Federación de 10 de junio de 2011.
-
-La tesis P./J. 73/99 y P./J. 74/99 anteriormente citadas aparecen publicadas en el Semanario Judicial de la Federación y su Gaceta, Novena Época, Tomo X, agosto de 1999, páginas 18 y 5, respectivamente.
-
-Por ejecutoria del 19 de septiembre de 2012, la Segunda Sala declaró improcedente la contradicción de tesis 283/2012 derivada de la denuncia de la que fue objeto el criterio contenido en esta tesis.
-
-Por ejecutoria del 19 de septiembre de 2012, la Segunda Sala declaró improcedente la contradicción de tesis 286/2012 derivada de la denuncia de la que fue objeto el criterio contenido en esta tesis.”
-
-Derivado de lo anterior, se hace notar, que la iniciativa preferente propuesta es PROCEDENTE, y necesaria, ya que en aras de respetar los derechos humanos consagradas en los tratados internacionales y en pleno acatamiento al artículo 1 de la Constitución federal, nos encontramos obligados salvaguardar y respetarlos.
-
-Ya que la esencia de la Ley propuesta es contar con un instrumento legal eficaz y armonizado con las Leyes Federales en la materia y los Instrumentos Internacionales donde el Estado Mexicano es parte, para poder implementar políticas públicas para erradicar esta situación.
-
-Con esta propuesta se pretende que el estado y los municipios puedan participar de manera transversal en la implementación de políticas públicas encaminadas directamente a prevenir, identificar atender y resolver la Discriminación.
-
-Por lo anteriormente expuesto, esta comisión se sirve:
-
-DICTAMINAR
-
-PRIMERO.- Se dictamina de procedente la INICIATIVA PREFERENTE CON PROYECTO DE LEY PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN EN EL ESTADO DE MORELOS, PRESENTADA POR EL GOBERNADOR CONSTITUCIONAL DEL ESTADO DE MORELOS, GRACO LUIS RAMÍREZ GARRIDO ABREU.
-
-SEGUNDO.- Túrnese a la Mesa Directiva del Congreso del Estado a fin de que sea considerada para discusión ante la Asamblea General.
-
-Por lo anteriormente expuesto, esta LII Legislatura ha tenido a bien expedir la siguiente:
-
-LEY PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN EN EL ESTADO DE MORELOS.
-
 #### CAPÍTULO I · DISPOSICIONES GENERALES
 
-Artículo 1. La presente Ley es de orden público, interés social y de observancia general en la Entidad; y tiene por objeto prevenir y eliminar todas las formas de discriminación que se ejerzan contra cualquier persona en términos de lo dispuesto por la Constitución Política de los Estados Unidos Mexicanos y la Constitución Política del Estado Libre y Soberano de Morelos, así como promover la igualdad real de oportunidades.
+###### Artículo 1.
+
+La presente Ley es de orden público, interés social y de observancia general en la Entidad; y tiene por objeto prevenir y eliminar todas las formas de discriminación que se ejerzan contra cualquier persona en términos de lo dispuesto por la Constitución Política de los Estados Unidos Mexicanos y la Constitución Política del Estado Libre y Soberano de Morelos, así como promover la igualdad real de oportunidades.
 
 ###### Artículo 2.
 
@@ -187,17 +79,17 @@ XXV. Unidad Administrativa, a la unidad administrativa de la Secretaría de Gobi
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformada la fracción XI por ARTÍCULO CUARTO dispositivo del Decreto No. 543, publicado en el Periódico Oficial “Tierra y Libertad”, número 6476, de fecha 2025/10/15. Vigencia: 2025/10/16. Antes decía: Artículo \*2. …*
+*REFORMA VIGENTE.- Reformada la fracción XI por ARTÍCULO CUARTO dispositivo del Decreto No. 543, publicado en el Periódico Oficial “Tierra y Libertad”, número 6476, de fecha 2025/10/15. Vigencia: 2025/10/16. Antes decía: Artículo 2. …*
 
-I. a la X. …
+*I. a la X. …*
 
-XI. Discriminación, a toda distinción, exclusión, restricción o preferencia que, por acción u omisión, con intención o sin ella; no sea objetiva, racional ni proporcional y tenga por objeto o resultado obstaculizar, restringir, impedir, anular o menoscabar el reconocimiento, goce o el ejercicio de los derechos humanos y libertades, cuando se base en uno o más de los motivos siguientes: origen étnico o nacional, el color de piel, la cultura, el sexo, el género, la edad, las discapacidades, la condición social, económica, de salud o jurídica, la religión, las opiniones, la orientación sexual, la identidad de género, el estado civil, la situación familiar, las responsabilidades familiares, la apariencia física, las características genéticas, la condición migratoria, el embarazo, la lengua, el idioma, la identidad o filiación política, los antecedentes penales o cualquier otro motivo.
+*XI. Discriminación, a toda distinción, exclusión, restricción o preferencia que, por acción u omisión, con intención o sin ella; no sea objetiva, racional ni proporcional y tenga por objeto o resultado obstaculizar, restringir, impedir, anular o menoscabar el reconocimiento, goce o el ejercicio de los derechos humanos y libertades, cuando se base en uno o más de los motivos siguientes: origen étnico o nacional, el color de piel, la cultura, el sexo, el género, la edad, las discapacidades, la condición social, económica, de salud o jurídica, la religión, las opiniones, la orientación sexual, la identidad de género, el estado civil, la situación familiar, las responsabilidades familiares, la apariencia física, las características genéticas, la condición migratoria, el embarazo, la lengua, el idioma, la identidad o filiación política, los antecedentes penales o cualquier otro motivo.*
 
-También se entenderá como discriminación la homofobia, la misoginia, la transfobia, cualquier manifestación de xenofobia, la segregación racial y otras formas conexas de intolerancia;
+*También se entenderá como discriminación la homofobia, la misoginia, la transfobia, cualquier manifestación de xenofobia, la segregación racial y otras formas conexas de intolerancia;*
 
-XII. a la XXV. …
+*XII. a la XXV. …*
 
-*REFORMA VIGENTE.- Adicionada una fracción XII recorriéndose las subsecuentes y se reformada la Fracción XXI por artículo décimo primero del Decreto No. 14, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5695 Alcance, de fecha 2019/04/10. Vigencia 2019/04/11. Antes decía: XXI. Perspectiva de género, a la metodología y los mecanismos que permiten identificar, cuestionar y valorar la discriminación, la desigualdad y la exclusión de las personas, que se pretende justificar con base en las diferencias biológicas entre mujeres y hombres, así́ como las acciones que deben emprenderse para crear las condiciones de cambio que permitan avanzar en la construcción de la equidad de género;*
+*REFORMA VIGENTE.- Adicionada una fracción XII recorriéndose las subsecuentes y se reformada la Fracción XXI por artículo décimo primero del Decreto No. 14, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5695 Alcance, de fecha 2019/04/10. Vigencia 2019/04/11. Antes decía: XXI. Perspectiva de género, a la metodología y los mecanismos que permiten identificar, cuestionar y valorar la discriminación, la desigualdad y la exclusión de las personas, que se pretende justificar con base en las diferencias biológicas entre mujeres y hombres, así como las acciones que deben emprenderse para crear las condiciones de cambio que permitan avanzar en la construcción de la equidad de género;*
 
 ###### Artículo 3.
 
@@ -317,11 +209,11 @@ XXXVI. En general, cualquier otro acto u omisión discriminatorio análogos a lo
 
 *REFORMA VIGENTE.- Reformada la fracción IV por ARTÍCULO CUARTO dispositivo del Decreto No. 543, publicado en el Periódico Oficial “Tierra y Libertad”, número 6476, de fecha 2025/10/15. Vigencia: 2025/10/16. Antes decía: Artículo 11. …*
 
-I. a la III. …
+*I. a la III. …*
 
-IV. Establecer diferencias en la remuneración, las prestaciones y las condiciones laborales para trabajos iguales;
+*IV. Establecer diferencias en la remuneración, las prestaciones y las condiciones laborales para trabajos iguales;*
 
-V. a la XXXVI. …
+*V. a la XXXVI. …*
 
 #### CAPÍTULO III · DE LAS MEDIDAS DE NIVELACIÓN, LAS MEDIDAS DE INCLUSIÓN Y LAS ACCIONES AFIRMATIVAS
 

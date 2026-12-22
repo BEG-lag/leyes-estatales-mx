@@ -3,12 +3,14 @@ title: Ley de Ingresos del Municipio de San Lucas Tecopilco, para el ejercicio f
 slug: tlaxcala_ley_de_ingresos_del_municipio_de_san_lucas_tecopilco_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Tlaxcala
+last_reform: '2025-11-18'
 articles: 68
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/m34.docx
 publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de San Lucas Tecopilco, para el ejercicio fiscal 2026
@@ -155,7 +157,69 @@ Productos | 8,044.00
 
 Productos no Comprendidos en la Ley de Ingresos Vigente Causados en Ejercicios Fiscales Anteriores | 0.00
 
-Pendientes de Liquidación o PagoAprovechamientos16,212.00Aprovechamientos0.00Aprovechamientos Patrimoniales0.00Accesorios de Aprovechamientos16,212.00Aprovechamientos no Comprendidos en la Ley deIngresos Vigente Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago0.00Ingresos por Venta de Bienes, Prestación de Servicios y OtrosIngresos0.00Ingresos por Venta de Bienes y Prestación deServicios de Instituciones Públicas de Seguridad Social0.00Ingresos por Ventas de Bienes y Prestación deServicios de Empresas Productivas del Estado0.00Ingresos por Ventas de Bienes y Prestación de Servicios de Entidades Paraestatales y FideicomisosNo Empresariales y No Financieras0.00Ingresos por Ventas de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales NoFinancieras con Participación Estatal Mayoritaria0.00Ingresos por Ventas de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras Monetarias con Participación EstatalMayoritaria0.00Ingresos por Ventas de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras No Monetarias con Participación EstatalMayoritaria0.00Ingresos por Ventas de Bienes y Prestación de Servicios de Fideicomisos Financieros Públicos conParticipación Estatal Mayoritaria0.00Ingresos por Ventas de Bienes y Prestación deServicios de los Poderes Legislativo y Judicial, y de los Órganos Autónomos0.00Otros Ingresos0.00Participaciones, Aportaciones, Convenios, Incentivos Derivados de la Colaboración Fiscal y Fondos Distintos de Aportaciones35,903,488.00Participaciones25,026,074.00Aportaciones10,877,414.00Convenios0.00Incentivos Derivados de Colaboración Fiscal0.00Fondos Distintos de Aportaciones0.00Transferencias, Asignaciones, Subsidios y Subvenciones,Pensiones y Jubilaciones0.00Transferencias y Asignaciones0.00Subsidios y Subvenciones0.00Pensiones y Jubilaciones0.00Transferencias del Fondo Mexicano del Petróleo parala Estabilización y el Desarrollo0.00Ingresos Derivados de Financiamiento0.00Endeudamiento Interno0.00Financiamiento Externo0.00Financiamiento Interno0.00Pendientes de Liquidación o PagoAprovechamientos16,212.00Aprovechamientos0.00Aprovechamientos Patrimoniales0.00Accesorios de Aprovechamientos16,212.00Aprovechamientos no Comprendidos en la Ley deIngresos Vigente Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago0.00Ingresos por Venta de Bienes, Prestación de Servicios y OtrosIngresos0.00Ingresos por Venta de Bienes y Prestación deServicios de Instituciones Públicas de Seguridad Social0.00Ingresos por Ventas de Bienes y Prestación deServicios de Empresas Productivas del Estado0.00Ingresos por Ventas de Bienes y Prestación de Servicios de Entidades Paraestatales y FideicomisosNo Empresariales y No Financieras0.00Ingresos por Ventas de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales NoFinancieras con Participación Estatal Mayoritaria0.00Ingresos por Ventas de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras Monetarias con Participación EstatalMayoritaria0.00Ingresos por Ventas de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras No Monetarias con Participación EstatalMayoritaria0.00Ingresos por Ventas de Bienes y Prestación de Servicios de Fideicomisos Financieros Públicos conParticipación Estatal Mayoritaria0.00Ingresos por Ventas de Bienes y Prestación deServicios de los Poderes Legislativo y Judicial, y de los Órganos Autónomos0.00Otros Ingresos0.00Participaciones, Aportaciones, Convenios, Incentivos Derivados de la Colaboración Fiscal y Fondos Distintos de Aportaciones35,903,488.00Participaciones25,026,074.00Aportaciones10,877,414.00Convenios0.00Incentivos Derivados de Colaboración Fiscal0.00Fondos Distintos de Aportaciones0.00Transferencias, Asignaciones, Subsidios y Subvenciones,Pensiones y Jubilaciones0.00Transferencias y Asignaciones0.00Subsidios y Subvenciones0.00Pensiones y Jubilaciones0.00Transferencias del Fondo Mexicano del Petróleo parala Estabilización y el Desarrollo0.00Ingresos Derivados de Financiamiento0.00Endeudamiento Interno0.00Financiamiento Externo0.00Financiamiento Interno0.00Pública, el pago de adeudos de ejercicios fiscales anteriores, pasivos circulantes y otras obligaciones, en cuyos contratos se haya pactado el pago anticipado sin incurrir en penalidades y representen una disminución del saldo registrado en la cuenta pública del cierre de ejercicio inmediato anterior, así como el pago de sentencias definitivas emitidas por la autoridad competente, la aportación a fondos para la atención de desastres naturales y de pensiones, y
+Pública, el pago de adeudos de ejercicios fiscales anteriores, pasivos circulantes y otras obligaciones, en cuyos contratos se haya pactado el pago anticipado sin incurrir en penalidades y representen una disminución del saldo registrado en la cuenta pública del cierre de ejercicio inmediato anterior, así como el pago de sentencias definitivas emitidas por la autoridad competente, la aportación a fondos para la atención de desastres naturales y de pensiones, y
+
+Pendientes de Liquidación o Pago |
+
+Aprovechamientos | 16,212.00
+
+Aprovechamientos | 0.00
+
+Aprovechamientos Patrimoniales | 0.00
+
+Accesorios de Aprovechamientos | 16,212.00
+
+Aprovechamientos no Comprendidos en la Ley de Ingresos Vigente Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago | 0.00
+
+Ingresos por Venta de Bienes, Prestación de Servicios y Otros Ingresos | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Instituciones Públicas de Seguridad Social | 0.00
+
+Ingresos por Ventas de Bienes y Prestación de Servicios de Empresas Productivas del Estado | 0.00
+
+Ingresos por Ventas de Bienes y Prestación de Servicios de Entidades Paraestatales y Fideicomisos No Empresariales y No Financieras | 0.00
+
+Ingresos por Ventas de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales No Financieras con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Ventas de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras Monetarias con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Ventas de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras No Monetarias con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Ventas de Bienes y Prestación de Servicios de Fideicomisos Financieros Públicos con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Ventas de Bienes y Prestación de Servicios de los Poderes Legislativo y Judicial, y de los Órganos Autónomos | 0.00
+
+Otros Ingresos | 0.00
+
+Participaciones, Aportaciones, Convenios, Incentivos Derivados de la Colaboración Fiscal y Fondos Distintos de Aportaciones | 35,903,488.00
+
+Participaciones | 25,026,074.00
+
+Aportaciones | 10,877,414.00
+
+Convenios | 0.00
+
+Incentivos Derivados de Colaboración Fiscal | 0.00
+
+Fondos Distintos de Aportaciones | 0.00
+
+Transferencias, Asignaciones, Subsidios y Subvenciones, Pensiones y Jubilaciones | 0.00
+
+Transferencias y Asignaciones | 0.00
+
+Subsidios y Subvenciones | 0.00
+
+Pensiones y Jubilaciones | 0.00
+
+Transferencias del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo | 0.00
+
+Ingresos Derivados de Financiamiento | 0.00
+
+Endeudamiento Interno | 0.00
+
+Financiamiento Externo | 0.00
+
+Financiamiento Interno | 0.00
 
 II. En su caso, el remanente para:
 

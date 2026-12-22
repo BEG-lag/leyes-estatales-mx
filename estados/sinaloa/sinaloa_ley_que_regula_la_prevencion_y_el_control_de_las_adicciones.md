@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-12-28'
 ---
 
 # Ley que Regula la Prevención y el Control de las Adicciones
@@ -1232,9 +1233,9 @@ El Secretario de Salud
 
 Dr. Héctor Ponce Ramos
 
-TRANSITORIOS DE LAS REFORMAS:
+**TRANSITORIOS DE LAS REFORMAS:**
 
-(Del Decreto No. 322 del 29 de julio de 2011 y publicado en el P.O. No. 103
+**(Del Decreto No. 322 del 29 de julio de 2011 y publicado en el P.O. No. 103**
 
 del 29 de agosto del 2011).
 
@@ -1244,10 +1245,8 @@ SEGUNDO. En materia de narcomenudeo, las autoridades competentes de la entidad c
 
 TERCERO. Durante la vacatio legis, los poderes Ejecutivo y Judicial deberán realizar las acciones necesarias para su debida observancia e instrumentación.
 
-(Del Decreto 52 del 15 de diciembre de 2016 y publicado en el P.O. No. 158 del 28 de diciembre del 2016).
+**(Del Decreto 52 del 15 de diciembre de 2016 y publicado en el P.O. No. 158 del 28 de diciembre del 2016).**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
 ARTÍCULO SEGUNDO. Se derogan todas las disposiciones jurídicas que se opongan al presente Decreto.
-
-\- - - - - - - - -

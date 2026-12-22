@@ -3,13 +3,15 @@ title: Ley que Declara el día 23 de Octubre de Cada Año, Como un Día de Luto 
 slug: sonora_ley_que_declara_el_dia_23_de_octubre_de_cada_ano_como_un_dia_de_luto_estatal_en__21dc6273
 kind: ley
 jurisdiction: Sonora
-last_reform: '2013-07-11'
+last_reform: '2013-06-27'
 articles: 1
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/zeXgplshs0JTQG3sO5vl2JiuA0OEdjvQ.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2013-07-11'
 ---
 
 # Ley que Declara el día 23 de Octubre de Cada Año, Como un Día de Luto Estatal en Memoria de los Caídos en la Lucha por el Reparto Agrario Sonorense, en la Matanza de San Ignacio Río Muerto

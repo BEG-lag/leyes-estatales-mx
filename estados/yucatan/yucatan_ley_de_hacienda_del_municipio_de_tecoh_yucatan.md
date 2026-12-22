@@ -10,6 +10,11 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-12-30'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
+numbering_gaps:
+  missing: 5
+  duplicated: 0
 ---
 
 # Ley de Hacienda del Municipio de Tecoh, Yucatán
@@ -1828,7 +1833,7 @@ Publicado en el Diario Oficial del Estado el 30 de diciembre de 2024
 
 ARTÍCULO CUARTO.- Se reforman: el artículo 5; el artículo 8; las fracciones I, II, VI, VIII y IX del artículo 9; la fracción III del artículo 13; el artículo 18; el artículo 21; la fracción V del artículo 28; la fracción VII del artículo 30; el párrafo tercero del artículo 35; el párrafo segundo del artículo 37; el penúltimo párrafo del artículo 48; la denominación de la Sección Segunda del Capítulo II del Título Segundo; el artículo 66; el artículo 67; el artículo 68; el artículo 70; el primer párrafo del artículo 73; el artículo 74; el artículo 79; el artículo 84; el segundo párrafo del artículo 85; el artículo 98; el artículo 99; el artículo 137; el artículo 138; el primer párrafo del artículo 139; el artículo 140; el artículo 148; el artículo 149; el artículo 150; la fracciones I, VIII, IX y X; el artículo 158, último párrafo; el artículo 159; el artículo 160; y el artículo 161; Se derogan: el último párrafo del artículo 40; el último párrafo del artículo 48; la Sección Décimo Tercera “Derechos por Servicio de Dispensario Médico” del Capítulo II del Título Segundo; el artículo 125; el artículo 126; el artículo 127; el artículo 128; el artículo 129; y se adicionan: el artículo 1 Bis; el artículo 4 Bis; el artículo 4 Ter; el artículo 4 Quater; el artículo 6 Bis; el artículo 6 Ter; el artículo 6 Quater; el artículo 6 Quinquies; la fracción X al artículo 9; el artículo 11 Bis; el artículo 12 Bis; el artículo 19 Bis; el artículo 21 Bis; el artículo 55 Bis; el artículo 68 Bis; el artículo 69 Bis; el artículo 79 Bis; el artículo 79 Ter; el artículo 79 Quater; el artículo 87 Bis; el artículo 87 Ter; el artículo 104 Bis; la Sección Décima Tercera al Capítulo II del Título Segundo que contiene los artículos 124 Bis, 124 Ter, 124 Quater y 124 Quinquies; el artículo 124 Bis; el artículo 124 Ter; el artículo 124 Quater; el artículo 124 Quinquies; la Sección Décima Cuarta al Capítulo II del Título Segundo que contiene los artículos 124 Sexies, 124 Septies, 124 Octies y 124 Nonies; el artículo 124 Sexies; el artículo 124 Septies; el artículo 124 Octies; el artículo 124 Nonies; la Sección Décima Quinta al Capítulo II del Título Segundo que contiene los artículos 124 Décies, 124 Undecies, 124 Duodecies y 124 Terdecies; el artículo 124 Decies; el artículo 124 Undecies; el artículo 124 Duodecies; el artículo 124 Terdecies; el artículo 124 Quaterdecies, que se integra al Capítulo III del Título Segundo; el artículo 132 Bis; el artículo 137 Bis, que se integra al Capítulo IV del Título Segundo; el artículo 145 Bis, que se integra al Capítulo V del Título Segundo; el artículo 146 Bis; el artículo 149 Bis; el artículo 152 Bis; y el artículo 153 Bis; todos de la Ley de Hacienda del Municipio de Tecoh, Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo Primero.- Este Decreto, entrará en vigor el primero de enero del año 2025, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 

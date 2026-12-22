@@ -4,15 +4,13 @@ slug: tabasco_ley_de_salud_del_estado_de_tabasco
 kind: ley
 jurisdiction: Tabasco
 last_reform: '2025-10-11'
-articles: 480
+articles: 483
 source: https://congresotabasco.gob.mx/wp-content/uploads/2025/10/Ley-de-Salud-del-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2025-10-11'
 ---
 
 # Ley de Salud del Estado de Tabasco
@@ -151,7 +149,7 @@ XIX. La salud visual y auditiva desde la edad temprana;
 
 *Reformada P.O. 7648 SPTO. Ñ de fecha 23 de diciembre de 2015*
 
-XX. La donación y trasplante de órganos, tejidos y células, así́ como la difusión de la cultura de la donación;
+XX. La donación y trasplante de órganos, tejidos y células, así como la difusión de la cultura de la donación;
 
 *Reformada P.O. Extraordinario 175 21 de agosto de 2020*
 
@@ -277,7 +275,9 @@ XVI. Impulsar la permanente actualización de las disposiciones legales en mater
 
 XVII. Las demás atribuciones, afines a las anteriores, que se requieren para el cumplimiento de los objetivos del sistema estatal de salud, y las que determinen las disposiciones generales aplicables.
 
-ARTÍCULO. 9.- La Secretaría de Salud, promoverá la participación en el sistema estatal de salud, de los prestadores de servicios de la salud de los sectores público, social y privado, de sus trabajadores, de los usuarios de los mismos, así como de las autoridades o representantes de las comunidades indígenas, en los términos de las disposiciones que al efecto se expidan y fomentará la coordinación con los proveedores de insumos para la salud, a fin de racionalizar y procurar la disponibilidad de estos últimos.
+###### ARTÍCULO 9.
+
+La Secretaría de Salud, promoverá la participación en el sistema estatal de salud, de los prestadores de servicios de la salud de los sectores público, social y privado, de sus trabajadores, de los usuarios de los mismos, así como de las autoridades o representantes de las comunidades indígenas, en los términos de las disposiciones que al efecto se expidan y fomentará la coordinación con los proveedores de insumos para la salud, a fin de racionalizar y procurar la disponibilidad de estos últimos.
 
 ###### ARTÍCULO 10.
 
@@ -1771,7 +1771,9 @@ La Secretaría de Salud, deberá informar adecuada y oportunamente a la poblaci�
 
 Todos los enfermos con Síndrome de Inmunodeficiencia Adquirida tendrán derecho a medicamentos anti retrovirales sin costo al momento de recibirlos, de acuerdo a la prescripción definida por el criterio médico.
 
-ARTÍCULO.- 190.- En los establecimientos autorizados para el ejercicio del sexo- servicio, baños públicos, discotecas y establecimientos autorizados para expender e ingerir bebidas alcohólicas, su propietario, encargado o administrador tendrá la responsabilidad de tener a la venta condones. Los establecimientos para el hospedaje, como parte del servicio básico deberán entregar condones.
+###### ARTÍCULO 190.
+
+En los establecimientos autorizados para el ejercicio del sexo- servicio, baños públicos, discotecas y establecimientos autorizados para expender e ingerir bebidas alcohólicas, su propietario, encargado o administrador tendrá la responsabilidad de tener a la venta condones. Los establecimientos para el hospedaje, como parte del servicio básico deberán entregar condones.
 
 ###### ARTÍCULO 191.
 
@@ -2727,7 +2729,9 @@ XIV. Los demás que las leyes señalen.
 
 *Derogado P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
 
-ARICULO 257.- Derogado.
+###### ARTÍCULO 257.
+
+Derogado.
 
 *Reformado P.O. 7065 SPTO. C De fecha 22 de mayo de 2010*
 

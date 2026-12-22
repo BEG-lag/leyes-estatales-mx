@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-06-04'
 ---
 
 # Ley de Cultura para el Estado de Durango
@@ -1496,8 +1497,6 @@ DIP. ROSAURO MEZA SIFUENTES, PRESIDENTE.- DIP. MARCO AURELIO ROSALES SARACCO, SE
 
 DECRETO 275, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 46 BIS, DE FECHA 7 DE JUNIO DE 2009.
 
-\-------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 197, LXV LEGISLATURA, PERIODICO OFICIAL No. 38, DE FECHA 10 DE NOVIEMBRE DE 2011.
 
 ARTÍCULO ÚNICO: Se reforma la Fracción IV, numeral 6, del artículo 105, de la Ley de Cultura para el Estado de Durango.
@@ -1513,8 +1512,6 @@ ARTÍCULO TERCERO.- Se derogan todas las disposiciones legales que se opongan al
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (03) tres días del mes de noviembre del año (2011) dos mil once.
 
 DIP. FRANCISCO JAVIER IBARRA JAQUEZ.-PRESIDENTE, DIP. JUDITH IRENE MURGUÍA CORRAL.-SECRETARIA, DIP. LOURDES EULALIA QUIÑONES CASTRELLÓN.-SECRETARIA. RÚBRICAS.
-
-\-------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO No. 504, LXV LEGISLATURA, PERIODICO OFICIAL No. 43, DE FECHA 30 DE MAYO DE 2013.
 
@@ -1536,8 +1533,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. KARLA ALEJANDRA ZAMORA GARCÍA.-PRESIDENTA, DIP. MA. DEL REFUGIO VÁZQUEZ RODRÍGUEZ.-SECRETARIA, DIP. CECILIO CAMPOS JIMÉNEZ.-SECRETARIO. RÚBRICAS.
 
-\-------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 166, LXVI LEGISLATURA, PERIODICO OFICIAL No. 54 DE FECHA 6 DE JULIO DE 2014.
 
 ARTÍCULO ÚNICO.- Se reforma el artículo 1 de la Ley de Cultura para el Estado de Durango, para quedar como sigue:
@@ -1554,13 +1549,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. EUSEBIO CEPEDA SOLÍS, PRESIDENTE; DIP. ANAVEL FERNÁNDEZ MARTÍNEZ, SECRETARIA; DIP. ARTURO KAMPFNER DÍAZ, SECRETARIO. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 399, LXVI LEGISLATURA, PERIÓDICO OFICIAL NO. 72, DE FECHA 6 DE SEPTIEMBRE DE 2015.
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 4 fracciones III y IV; 4 Bis fracción VI; 5 fracciones XI y XII; 21 fracción IV; 24 fracción IV y 46 fracciones I, II y III; y se adicionan la fracción V del artículo 4; el artículo 4 Ter; la fracción XIII del artículo 5 y las fracciones VIII, IX, X, XI, XII, XIII; y VIII, IX, X, XI, XII, XIII, y XIV del artículo 46 todos de la Ley de Cultura para el Estado de Durango, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -1572,13 +1565,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. LUIS IVÁN GURROLA VEGA, PRESIDENTE; DIP. AGUSTÍN BERNARDO BONILLA SAUCEDO, SECRETARIO; DIP. ARTURO KAMPFNER DÍAZ, SECRETARIO.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 80, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 29 DE FECHA 11 DE ABRIL DE 2019.
 
 ARTÍCULO ÚNICO.- Se deroga la fracción V del artículo 104 de la Ley de Cultura para el Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -1591,8 +1582,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (14) catorce días del mes de marzo del año (2019) dos mil diecinueve.
 
 DIP. LUIS IVÁN GURROLA VEGA, PRESIDENTE; DIP. MA. ELENA GONZÁLEZ ROMERO, SECRETARIA; DIP. FRANCISCO JAVIER IBARRA JAQUEZ, SECRETARIO. RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 383, LXIX LEGISLATURA, PERIODICO OFICIAL No. 45 DE FECHA 4 DE JUNIO DE 2023.
 

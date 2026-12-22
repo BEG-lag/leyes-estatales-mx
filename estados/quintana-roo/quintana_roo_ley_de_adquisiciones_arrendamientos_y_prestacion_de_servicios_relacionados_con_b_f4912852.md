@@ -8,8 +8,9 @@ articles: 63
 source: https://documentos.congresoqroo.gob.mx/leyes/L9-XVI-20210716-L1620211607133.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2021-07-16'
 ---
 
 # Ley de Adquisiciones, Arrendamientos y Prestación de Servicios Relacionados con Bienes Muebles del Estado de Quintana Roo
@@ -780,7 +781,7 @@ Diputado Presidente: Diputado Secretario:
 
 Tito Raul Garcia Aguilar. Margarito Buitron Hernandez.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 EL DECRETO 179 DE LA VIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 18 DE DICIEMBRE DE 1998 NO CONTIENE ARTÍCULOS TRANSITORIOS.
 

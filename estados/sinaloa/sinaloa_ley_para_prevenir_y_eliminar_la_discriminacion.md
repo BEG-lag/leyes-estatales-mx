@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-08-19'
 ---
 
 # Ley para Prevenir y Eliminar la Discriminación
@@ -586,7 +587,7 @@ El Secretario General de Gobierno
 
 C. Gerardo O. Vargas Landeros
 
-ARTICULOS TRANSITORIOS DE LAS REFORMAS
+**ARTICULOS TRANSITORIOS DE LAS REFORMAS**
 
 (Decreto No. 547, publicado en el P.O. No. 097, de fecha 11 de agosto de 2023). NOTA: Las reformas y adiciones referentes a la presente Ley se encuentran incluidas en el artículo primero de contenido.
 

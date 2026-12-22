@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-23'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Atotonilco el Alto, Jalisco para el ejercicio fiscal 2026
@@ -2940,10 +2942,6 @@ CONTAMINANTES METALES
 
 MAYOR DE 0.0 0 Y HASTA 0.50:
 
-\$
-
-\$
-
 MAYOR DE 0.51 Y HASTA 0.75:
 
 MAYOR DE 0.76 Y HASTA 1.00:
@@ -4493,8 +4491,6 @@ H. Participaciones
 \$ 128,345,839.08
 
 I. Incentivos Derivados de la Colaboración Fiscal
-
-\$
 
 J. Transferencias y Asignaciones
 

@@ -4,18 +4,753 @@ slug: jalisco_ley_de_ingresos_del_municipio_de_ixtlahuacan_de_los_membrillos_jal
 kind: ley
 jurisdiction: Jalisco
 last_reform: '2026-05-23'
-articles: 122
+articles: 123
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Ingresos/Ley%20de%20Ingresos%20del%20Municipio%20de%20Ixtlahuac%C3%A1n%20de%20los%20Membrillos,%20Jalisco%20para%20el%20ejercicio%20fiscal%202026-160626.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2026-05-23'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Ixtlahuacán de los Membrillos, Jalisco para el ejercicio fiscal 2026
+
+### TÍTULO PRIMERO · Disposiciones preliminares
+
+#### CAPÍTULO I · De las disposiciones generales
+
+###### Artículo 1.
+
+Durante el ejercicio fiscal comprendido del 1° de enero al 31 de diciembre de 2026, la Hacienda Pública de este Municipio, percibirá los ingresos por concepto de impuestos, contribuciones de mejoras, derechos, productos y aprovechamientos, conforme a las tasas, cuotas y tarifas que en esta Ley se establecen; asimismo por concepto de participaciones, aportaciones y convenios de acuerdo a las reglamentaciones correspondientes; mismas que se estiman en las cantidades que a continuación se enumeran:
+
+Estimación de Ingresos por Clasificación por Rubro de Ingresos y
+
+Ley de Ingresos Municipal 2026.
+
+Municipio de Ixtlahuacán de los Membrillos, Jalisco.
+
+CRI/LI
+
+DESCRIPCIÓN
+
+2026
+
+1
+
+IMPUESTOS
+
+\$33,400,071.51
+
+1.1
+
+IMPUESTOS SOBRE LOS INGRESOS
+
+\$175,462.81
+
+1.1.1
+
+Impuestos sobre espectáculos públicos
+
+\$175,462.81
+
+1.2
+
+IMPUESTOS SOBRE EL PATRIMONIO
+
+\$31,457,837.24
+
+1.2.1
+
+Impuesto predial
+
+\$18,441,929.31
+
+1.2.1.1
+
+Predios Rústicos
+
+\$4,302,845.93
+
+1.2.1.2
+
+Predios Urbanos
+
+\$14,139,083.38
+
+1.2.2
+
+Impuesto sobre transmisiones patrimoniales
+
+\$12,368,934.82
+
+1.2.3
+
+Impuestos sobre negocios jurídicos
+
+\$646,973.11
+
+1.3
+
+IMPUESTO SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES
+
+\$0.00
+
+1.4
+
+IMPUESTOS AL COMERCIO EXTERIOR
+
+\$0.00
+
+1.5
+
+IMPUESTOS SOBRE NÓMINAS Y ASIMILABLES
+
+\$0.00
+
+1.6
+
+IMPUESTOS ECOLÓGICOS
+
+\$0.00
+
+1.7
+
+ACCESORIOS DE LOS IMPUESTOS
+
+\$1,766,771.46
+
+1.7.1
+
+Recargos
+
+\$1,077,999.33
+
+1.7.2
+
+Multas
+
+\$677,279.76
+
+1.7.3
+
+Intereses
+
+\$0.00
+
+1.7.4
+
+Gastos de ejecución y de embargo
+
+\$11,492.37
+
+1.7.9
+
+Otros no especificados
+
+\$0.00
+
+1.8
+
+OTROS IMPUESTOS
+
+\$0.00
+
+1.9
+
+IMPUESTOS NO COMPRENDIDOS EN LA LEY DE INGRESOS VIGENTE, CAUSADOS EN EJERCICIOS FISCALES ANTERIORES PENDIENTES DE LIQUIDACIÓN O PAGO
+
+\$0.00
+
+2
+
+CUOTAS Y APORTACIONES DE SEGURIDAD SOCIAL
+
+\$0.00
+
+2.1
+
+APORTACIONES PARA FONDOS DE VIVIENDA
+
+\$0.00
+
+2.2
+
+CUOTAS PARA EL SEGURO SOCIAL
+
+\$0.00
+
+2.3
+
+CUOTAS DE AHORRO PARA EL RETIRO
+
+\$0.00
+
+2.4
+
+OTRAS CUOTAS Y APORTACIONES PARA LA SEGURIDAD SOCIAL
+
+\$0.00
+
+2.5
+
+ACCESORIOS DE CUOTAS Y APORTACIONES DE SEGURIDAD SOCIAL
+
+\$0.00
+
+3
+
+CONTRIBUCIONES DE MEJORAS
+
+\$0.00
+
+3.1
+
+CONTRIBUCIÓN DE MEJORAS POR OBRAS PÚBLICAS
+
+\$0.00
+
+3.9
+
+CONTRIBUCIONES DE MEJORAS NO COMPRENDIDAS EN LA LEY DE INGRESOS VIGENTE. CAUSADAS EN EJERCICIOS ANTERIORES PENDIENTES DE LIQUIDACIÓN O PAGO
+
+\$0.00
+
+4
+
+DERECHOS
+
+\$21,205,443.01
+
+4.1
+
+DERECHOS POR EL USO, GOCE, APROVECHAMIENTO O EXPLOTACIÓN DE BIENES DE DOMINIO PÚBLICO
+
+\$790,869.08
+
+4.1.1
+
+Uso del piso
+
+\$27,560.43
+
+4.1.2
+
+Estacionamientos
+
+\$36,250.00
+
+4.1.3
+
+De los Cementerios de dominio público
+
+\$727,058.65
+
+4.1.4
+
+Uso, goce, aprovechamiento o explotación de otros bienes de dominio público
+
+\$0.00
+
+4.2
+
+DERECHOS A LOS HIDROCARBUROS (Derogado)
+
+\$0.00
+
+4.3
+
+DERECHOS POR PRESTACIÓN DE SERVICIOS
+
+\$20,296,677.93
+
+4.3.1
+
+Licencias y permisos de giros
+
+\$3,027,922.60
+
+4.3.2
+
+Licencias y permisos para anuncios
+
+\$846,152.87
+
+4.3.3
+
+Licencias de construcción, reconstrucción, reparación o demolición de obras
+
+\$3,744,816.85
+
+4.3.4
+
+Alineamiento, designación de número oficial e inspección
+
+\$380,660.57
+
+4.3.5
+
+Licencias de cambio de régimen de propiedad y urbanización
+
+\$118,521.50
+
+4.3.6
+
+Servicios de obra
+
+\$8,416,834.98
+
+4.3.7
+
+Regularizaciones de los registros de obra
+
+\$12,269.70
+
+4.3.8
+
+Servicios de sanidad
+
+\$20,527.40
+
+4.3.9
+
+Servicio de limpieza, recolección, traslado, tratamiento y disposición final de residuos
+
+\$812,221.38
+
+4.3.10
+
+Agua potable, drenaje, alcantarillado, tratamiento y disposición final de aguas residuales
+
+4.3.11
+
+Rastro
+
+\$80,280.12
+
+4.3.12
+
+Registro civil
+
+\$641,959.12
+
+4.3.13
+
+Certificaciones
+
+\$1,548,940.92
+
+4.3.14
+
+Servicios de catastro
+
+\$645,569.92
+
+4.4
+
+OTROS DERECHOS
+
+\$111,896.00
+
+4.4.1
+
+Servicios prestados en horas hábiles
+
+\$0.00
+
+4.4.2
+
+Servicios prestados en horas inhábiles
+
+\$0.00
+
+4.4.3
+
+Solicitudes de información
+
+\$0.00
+
+4.4.4
+
+Servicios médicos
+
+\$111,896.00
+
+4.4.9
+
+Otros servicios no especificados
+
+\$0.00
+
+4.5
+
+ACCESORIOS DE DERECHOS
+
+\$6,000.00
+
+4.5.1
+
+Recargos
+
+\$0.00
+
+4.5.2
+
+Multas
+
+\$6,000.00
+
+4.5.3
+
+Intereses
+
+\$0.00
+
+4.5.4
+
+Gastos de ejecución y de embargo
+
+\$0.00
+
+4.5.9
+
+Otros no especificados
+
+\$0.00
+
+4.9
+
+DERECHOS NO COMPRENDIDOS EN LA LEY DE INGRESOS VIGENTE CAUSADOS EN EJERCICIOS FISCALES ANTERIORES PENDIENTES DE LIQUIDACIÓN O PAGO
+
+\$0.00
+
+5
+
+PRODUCTOS
+
+\$608,438.90
+
+5.1
+
+PRODUCTOS
+
+\$608,438.90
+
+5.1.1
+
+Uso, goce, aprovechamiento o explotación de bienes de dominio privado
+
+\$5,000.00
+
+5.1.2
+
+Cementerios de dominio privado
+
+\$0.00
+
+5.1.9
+
+Productos diversos
+
+\$603,438.90
+
+5.2
+
+PRODUCTOS DE CAPITAL (Derogado)
+
+\$0.00
+
+5.9
+
+PRODUCTOS NO COMPRENDIDOS EN LA LEY DE INGRESOS VIGENTE, CAUSADOS EN EJERCICIOS FISCALES ANTERIORES, PENDIENTES DE LIQUIDACIÓN O PAGO
+
+\$0.00
+
+6
+
+APROVECHAMIENTOS
+
+\$3,565,033.13
+
+6.1
+
+APROVECHAMIENTOS
+
+\$3,565,033.13
+
+6.1.1
+
+Incentivos derivados de la colaboración fiscal
+
+\$0.00
+
+6.1.2
+
+Multas
+
+\$358,067.00
+
+6.1.3
+
+Indemnizaciones
+
+\$0.00
+
+6.1.4
+
+Reintegros
+
+\$2,460,970.83
+
+6.1.5
+
+Aprovechamientos provenientes de obras públicas
+
+\$211,321.07
+
+6.1.6
+
+Aprovechamientos por participaciones derivadas de la aplicación de leyes
+
+\$0.00
+
+6.1.7
+
+Aprovechamientos por aportaciones y cooperaciones
+
+\$0.00
+
+6.1.9
+
+Otros aprovechamientos
+
+\$534,674.23
+
+6.2
+
+APROVECHAMIENTOS PATRIMONIALES
+
+\$0.00
+
+6.3
+
+ACCESORIOS DE APROVECHAMIENTOS
+
+\$0.00
+
+6.9
+
+APROVECHAMIENTOS NO COMPRENDIDOS EN LA LEY DE INGRESOS VIGENTE, CAUSADOS EN EJERCICIOS FISCALES ANTERIORES, PENDIENTES DE LIQUIDACIÓN O PAGO
+
+\$0.00
+
+7
+
+INGRESOS POR VENTAS DE BIENES, PRESTACIÓN DE SERVICIOS Y OTROS INGRESOS
+
+\$0.00
+
+7.1
+
+INGRESOS POR VENTA DE BIENES Y PRESTACIÓN DE SERVICIOS DE INSTITUCIONES PÚBLICAS DE SEGURIDAD SOCIAL
+
+\$0.00
+
+7.2
+
+INGRESOS POR VENTA DE BIENES Y PRESTACIÓN DE SERVICIOS DE EMPRESAS PRODUCTIVAS DEL ESTADO
+
+\$0.00
+
+7.3
+
+INGRESOS POR VENTA DE BIENES Y PRESTACIÓN DE SERVICIOS DE ENTIDADES PARAESTATALES Y FIDEICOMISOS NO EMPRESARIALES Y NO FINANCIEROS
+
+\$0.00
+
+7.4
+
+INGRESOS POR VENTA DE BIENES Y PRESTACIÓN DE SERVICIOS DE ENTIDADES PARAESTATALES EMPRESARIALES NO FINANCIERAS CON PARTICIPACIÓN ESTATAL MAYORITARIA
+
+\$0.00
+
+7.5
+
+INGRESOS POR VENTA DE BIENES Y PRESTACIÓN DE SERVICIOS DE ENTIDADES PARAESTATALES EMPRESARIALES FINANCIERAS MONETARIAS CON PARTICIPACIÓN ESTATAL MAYORITARIA
+
+\$0.00
+
+7.6
+
+INGRESOS POR VENTA DE BIENES Y PRESTACIÓN DE SERVICIOS DE ENTIDADES PARAESTATALES EMPRESARIALES FINANCIERAS NO MONETARIAS CON PARTICIPACIÓN ESTATAL MAYORITARIA
+
+\$0.00
+
+7.7
+
+INGRESOS POR VENTA DE BIENES Y PRESTACIÓN DE SERVICIOS DE FIDEICOMISOS FINANCIEROS PÚBLICOS CON PARTICIPACIÓN ESTATAL MAYORITARIA
+
+\$0.00
+
+7.8
+
+INGRESOS POR VENTA DE BIENES Y PRESTACIÓN DE SERVICIOS DE LOS PODERES LEGISLATIVO Y JUDICIAL Y DE LOS ÓRGANOS AUTÓNOMOS
+
+\$0.00
+
+7.9
+
+OTROS INGRESOS
+
+\$0.00
+
+8
+
+PARTICIPACIONES, APORTACIONES, CONVENIOS, INCENTIVOS DERIVADOS DE LA COLABORACIÓN FISCAL Y FONDOS DISTINTOS DE LAS APORTACIONES
+
+\$196,915,455.30
+
+8.1
+
+PARTICIPACIONES
+
+\$107,961,807.67
+
+8.1.1
+
+Federales
+
+\$96,417,411.07
+
+8.1.2
+
+Estatales
+
+\$11,544,396.60
+
+8.2
+
+APORTACIONES
+
+\$79,028,046.01
+
+8.2.1
+
+Del fondo de infraestructura social municipal
+
+\$13,344,999.25
+
+8.2.2
+
+Rendimientos financieros del fondo de aportaciones para la infraestructura social
+
+\$0.00
+
+8.2 3
+
+Del fondo para el fortalecimiento municipal
+
+\$65,683,046.76
+
+8.2 4
+
+Rendimientos financieros del fondo de aportaciones para el fortalecimiento municipal
+
+\$0.00
+
+8.3
+
+CONVENIOS
+
+\$9,654,749.62
+
+8.4
+
+INCENTIVOS DERIVADOS DE LA COLABORACIÓN FISCAL
+
+\$270,852.00
+
+8.5
+
+FONDOS DISTINTOS DE APORTACIONES
+
+\$0.00
+
+9
+
+TRANSFERENCIAS, ASIGNACIONES, SUBSIDIOS Y SUBVENCIONES Y PENSIONES Y JUBILACIONES
+
+\$0.00
+
+9.1
+
+TRANSFERENCIAS Y ASIGNACIONES
+
+\$0.00
+
+9.2
+
+TRANSFERENCIAS AL RESTO DEL SECTOR PÚBLICO (Derogado)
+
+\$0.00
+
+9.3
+
+SUBSIDIOS Y SUBVENCIONES
+
+\$0.00
+
+9.4
+
+AYUDAS SOCIALES (Derogado)
+
+\$0.00
+
+9.5
+
+PENSIONES Y JUBILACIONES
+
+\$0.00
+
+9.6
+
+TRANSFERENCIAS A FIDEICOMISOS, MANDATOS Y ANÁLOGOS (Derogado)
+
+\$0.00
+
+9.7
+
+TRANSFERENCIAS DEL FONDO MEXICANO DEL PETRÓLEO PARA LA ESTABILIZACIÓN Y EL DESARROLLO
+
+\$0.00
+
+0
+
+INGRESOS DERIVADOS DE FINANCIAMIENTO
+
+\$0.00
+
+0.1
+
+ENDEUDAMIENTO INTERNO
+
+\$0.00
+
+0.2
+
+ENDEUDAMIENTO EXTERNO
+
+\$0.00
+
+0.3
+
+FINANCIAMIENTO INTERNO
+
+\$0.00
+
+TOTAL DE INGRESOS
+
+\$255,694,441.85
 
 ###### Artículo 2.
 
@@ -1159,43 +1894,43 @@ Licencia de construcción, incluyendo inspección, por metro cuadrado de constru
 
 Habitacional Densidad Alta
 
-Art. 38. I. A. 1.a)
+Artículo 38. I. A. 1.a)
 
-Art. 38. I. A. 1.b)
+Artículo 38. I. A. 1.b)
 
-Art. 38. I. A. 1.c)
+Artículo 38. I. A. 1.c)
 
 Habitacional Densidad Media
 
-Art. 38. I. A. 2.a)
+Artículo 38. I. A. 2.a)
 
-Art. 38. I. A. 2.b)
+Artículo 38. I. A. 2.b)
 
-Art. 38. I. A. 2.c)
+Artículo 38. I. A. 2.c)
 
 Habitacional Densidad Baja
 
-Art. 38. I. A. 3.a)
+Artículo 38. I. A. 3.a)
 
-Art. 38. I. A. 3.b)
+Artículo 38. I. A. 3.b)
 
-Art. 38. I. A. 3.c)
+Artículo 38. I. A. 3.c)
 
 Habitacional Densidad Mínima
 
-Art. 38. I. A. 4.a)
+Artículo 38. I. A. 4.a)
 
-Art. 38. I. A. 4.b)
+Artículo 38. I. A. 4.b)
 
-Art. 38. I. A. 4.c)
+Artículo 38. I. A. 4.c)
 
 Habitacional Jardín
 
-Art. 38. I. A. 5.a)
+Artículo 38. I. A. 5.a)
 
-Art. 38. I. A. 5.b)
+Artículo 38. I. A. 5.b)
 
-Art. 38. I. A. 5.c)
+Artículo 38. I. A. 5.c)
 
 TARIFA
 
@@ -5047,8 +5782,6 @@ La Dirección de Medio Ambiente y Cambio Climático, en el ámbito de sus atribu
 
 Para la expedición de la Licencia Municipal a empresas clasificadas como de impacto ambiental o de alto impacto, será requisito indispensable contar con el Dictamen de Factibilidad Ambiental emitido por la Dirección de Medio Ambiente y Cambio Climático.
 
-.
-
 #### CAPÍTULO CUARTO · ACCESORIOS DE LOS DERECHOS
 
 ###### Artículo 91.
@@ -6713,31 +7446,7 @@ A. Impuestos
 
 B. Cuotas y Aportaciones de Seguridad Social
 
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
 C. Contribuciones de Mejoras
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
 
 D. Derechos
 
@@ -6783,18 +7492,6 @@ F. Aprovechamientos
 
 G. Ingresos por Venta de Bienes y Prestación de Servicios
 
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
 H. Participaciones
 
 107,961,808
@@ -6825,45 +7522,9 @@ I. Incentivos Derivados de la Colaboración Fiscal
 
 J. Transferencias y Asignaciones
 
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
 K. Convenios
 
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
 L. Otros Ingresos de Libre Disposición
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
 
 2\. Transferencias Federales Etiquetadas
 
@@ -6909,81 +7570,13 @@ B. Convenios
 
 C. Fondos Distintos de Aportaciones
 
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
 D. Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
 
 E. Otras Transferencias Federales Etiquetadas
 
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
 3\. Ingresos Derivados de Financiamientos
 
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
 A. Ingresos Derivados de Financiamientos
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
 
 4\. Total de Ingresos Proyectados
 
@@ -7003,37 +7596,11 @@ Datos Informativos
 
 1\. Ingresos Derivados de Financiamientos con Fuente de Pago de Recursos de Libre Disposición \*\*
 
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
 2\. Ingresos Derivados de Financiamientos con Fuente de Pago de Transferencias Federales Etiquetadas
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
 
 3\. Ingresos Derivados de Financiamiento
 
 FORMATO 7C Resultado de ingresos
-
-Artículo 1. Durante el ejercicio fiscal comprendido del 1° de enero al 31 de diciembre de 2026, la Hacienda Pública de este Municipio, percibirá los ingresos por concepto de impuestos, contribuciones de mejoras, derechos, productos y aprovechamientos, conforme a las tasas, cuotas y tarifas que en esta Ley se establecen; asimismo por concepto de participaciones, aportaciones y convenios de acuerdo a las reglamentaciones correspondientes; mismas que se estiman en las cantidades que a continuación se enumeran:
 
 MUNICIPIO DE IXTLAHUACAN DE LOS MEMBRILLOS,JALISCO
 
@@ -7085,31 +7652,7 @@ A. Impuestos
 
 B. Cuotas y Aportaciones de Seguridad Social
 
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
 C. Contribuciones de Mejoras
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
 
 D. Derechos
 
@@ -7155,15 +7698,7 @@ F. Aprovechamientos
 
 G. Ingresos por Venta de Bienes y Prestación de Servicios
 
-\-
-
 5,000
-
-\-
-
-\-
-
-\-
 
 H. Participaciones
 
@@ -7181,59 +7716,15 @@ H. Participaciones
 
 I. Incentivos Derivados de la Colaboración Fiscal
 
-\-
-
-\-
-
-\-
-
-\-
-
 1,081,479
 
 1,780,781
 
 J. Transferencias y Asignaciones
 
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
 K. Convenios
 
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
 L. Otros Ingresos de Libre Disposición
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
 
 2\. Transferencias Federales Etiquetadas
 
@@ -7279,73 +7770,15 @@ B. Convenios
 
 C. Fondos Distintos de Aportaciones
 
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
 D. Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones
-
-\-
-
-\-
-
-\-
 
 88,622
 
-\-
-
-\-
-
 E. Otras Transferencias Federales Etiquetadas
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
 
 3\. Ingresos Derivados de Financiamientos
 
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
 A. Ingresos Derivados de Financiamientos
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
 
 4\. Total de Resultados de Ingresos
 
@@ -7365,31 +7798,7 @@ Datos Informativos
 
 1\. Ingresos Derivados de Financiamientos con Fuente de Pago de Recursos de Libre Disposición \*\*
 
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
 2\. Ingresos Derivados de Financiamientos con Fuente de Pago de Transferencias Federales Etiquetadas
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
-
-\-
 
 3\. Ingresos Derivados de Financiamiento
 

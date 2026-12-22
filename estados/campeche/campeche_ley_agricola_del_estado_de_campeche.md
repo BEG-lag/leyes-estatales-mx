@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-07-22'
 ---
 
 # Ley Agrícola del Estado de Campeche
@@ -746,7 +747,7 @@ EXPEDIDA MEDIANTE DECRETO No. 304, DE LA LVI LEGISLATURA, PUBLICADO EN EL PERIÓ
 
 DECRETO 179, QUE ADICIONÓ UN SEGUNDO PÁRRAFO AL ARTÍCULO 49, EXPEDIDO POR LA LX LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No .4889 DE FECHA 19 DE DICIEMBRE DE 2011.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

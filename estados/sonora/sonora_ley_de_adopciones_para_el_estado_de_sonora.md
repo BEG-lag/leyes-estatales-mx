@@ -6,10 +6,12 @@ jurisdiction: Sonora
 last_reform: '2026-01-26'
 articles: 69
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2026/02/diVaANPJUAqic7GX892O9qVJKX6E5xzj.docx
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-01-26'
 ---
 
 # Ley de Adopciones para el Estado de Sonora
@@ -676,7 +678,7 @@ La o las Personas adoptadas, cuando acrediten que han alcanzado la mayoría de e
 
 ###### Artículo 66.
 
-Cuando cualquier persona que participe de manera directa o indirecta en un procedimiento administrativo o judicial de adopción incurra en alguna de las prohibiciones establecidas en esta Ley, falseé cualquier información o intencionalmente oculte otra que se debiera conocer, se cancelará la solicitud de adopción y la Procuraduría, o cualquier persona que tenga conocimiento del hecho, lo hará del conocimiento del Ministerio Público para los efectos legales que procedan.
+Cuando cualquier persona que participe de manera directa o indirecta en un procedimiento administrativo o judicial de adopción incurra en alguna de las prohibiciones establecidas en esta Ley, falseé cualquier información o intencionalmente oculte otra que se debiera conocer, se cancelará la solicitud de adopción y la Procuraduría, o cualquier persona que tenga conocimiento del hecho, lo hará del conocimiento del Ministerio Público para los efectos legales que procedan.
 
 ###### Artículo 67.
 
@@ -688,7 +690,7 @@ Las o los Jueces competentes y demás servidores públicos adscritos al Poder Ju
 
 ###### Artículo 69.
 
-A la o al Oficial del Registro Civil competente que se niegue u omita levantar el acta de adopción correspondiente, se le impondrá multa de quince a treinta veces el valor diario de la Unidad de Medida y Actualización.
+A la o al Oficial del Registro Civil competente que se niegue u omita levantar el acta de adopción correspondiente, se le impondrá multa de quince a treinta veces el valor diario de la Unidad de Medida y Actualización.
 
 ## TRANSITORIOS
 
@@ -696,7 +698,7 @@ PRIMERO.- La presente Ley entrará en vigor al día siguiente de su publicación
 
 SEGUNDO.- Dentro del plazo de seis meses contados a partir de la entrada en vigor de la presente Ley, el Ejecutivo del Estado deberá expedir el Reglamento de la Ley de Adopciones para el Estado de Sonora.
 
-TERCERO.- El Reglamento para Determinar la Idoneidad de los solicitantes de Adopción en el Estado de Sonora, seguirá aplicandose en los procesos de Adopación entre tanto no entre en vigor el Reglamento de la presente Ley.
+TERCERO.- El Reglamento para Determinar la Idoneidad de los solicitantes de Adopción en el Estado de Sonora, seguirá aplicandose en los procesos de Adopación entre tanto no entre en vigor el Reglamento de la presente Ley.
 
 CUARTO.- Se derogan todas las disposiciones normativas que se opongan a la presente Ley.
 
@@ -704,7 +706,7 @@ A P E N D I C E
 
 LEY 168.- B.O. No. 8 Sección I, de fecha 26 de enero de 2026.
 
-Í N D I C E
+ÍNDICE
 
 LEY 11
 

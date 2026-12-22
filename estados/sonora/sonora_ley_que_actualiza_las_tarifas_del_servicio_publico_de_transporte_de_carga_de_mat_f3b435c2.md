@@ -3,7 +3,7 @@ title: Ley que actualiza las tarifas del Servicio Público de Transporte de Carg
 slug: sonora_ley_que_actualiza_las_tarifas_del_servicio_publico_de_transporte_de_carga_de_mat_f3b435c2
 kind: ley
 jurisdiction: Sonora
-last_reform: '2008-11-12'
+last_reform: '2008-05-29'
 articles: 2
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/bVOoxZAqQYQ_Y2Ykv2Jh6HyNLaEhydC5.doc
 publisher: H. Congreso del Estado de Sonora
@@ -11,6 +11,7 @@ captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '2008-11-12'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley que actualiza las tarifas del Servicio Público de Transporte de Carga de Materiales para la Construcción en el Estado de Sonora

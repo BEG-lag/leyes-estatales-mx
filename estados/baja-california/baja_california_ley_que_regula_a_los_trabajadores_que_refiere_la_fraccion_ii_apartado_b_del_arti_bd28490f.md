@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-03-11'
 ---
 
 # Ley que Regula a los Trabajadores que Refiere la Fracción II, Apartado B, del Artículo 99 de la Constitución Política del Estado Libre y Soberano de Baja California, en Materia de Seguridad Social
@@ -428,7 +429,7 @@ ARTICULO TERCERO TRANSITORIO.- Fue reformado por Decreto No. 449, publicado en e
 
 ARTÍCULO UNICO TRANSITORIO DEL DECRETO No. 449, POR EL QUE SE REFORMA EL ARTÍCULO TERCERO TRANSITORIO, PUBLICADO EN EL PERIÓDICO OFICIAL No. 13, SECCION IV, TOMO CXXIII, DE FECHA 11 DE MARZO DE 2016, EXPEDIDO POR LA H. XXI LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 UNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

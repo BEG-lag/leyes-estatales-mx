@@ -644,11 +644,11 @@ Para su sostenimiento, “El Colegio de Morelos” podrá recibir anualmente por
 
 *REFORMA VIGENTE.- Reformado por el artículo primero del Decreto No. 2376 publicado en el Periódico Oficial “Tierra y Libertad” No. 5580 de fecha 2018/02/21. Vigencia 2018/02/22. Antes decía: El patrimonio de “El Colegio de Morelos” está destinado al cumplimiento de su objeto y fines, sin otra limitante que lo previsto en esta Ley.*
 
-Corresponde tanto a las autoridades como a la comunidad institucional su preservación, administración e incremento, sin otra limitante que la naturaleza de los bienes, el régimen jurídico que les es aplicable y la observancia de la reglamentación expedida para tal efecto.
+*Corresponde tanto a las autoridades como a la comunidad institucional su preservación, administración e incremento, sin otra limitante que la naturaleza de los bienes, el régimen jurídico que les es aplicable y la observancia de la reglamentación expedida para tal efecto.*
 
-El patrimonio de “El Colegio de Morelos” comprende el conjunto de bienes, ingresos, derechos y obligaciones con los que inicialmente se le dote o le sean otorgados y los que se integren bajo cualquier título.
+*El patrimonio de “El Colegio de Morelos” comprende el conjunto de bienes, ingresos, derechos y obligaciones con los que inicialmente se le dote o le sean otorgados y los que se integren bajo cualquier título.*
 
-El Poder Legislativo del estado de Morelos asignará anualmente el presupuesto necesario y suficiente para el cumplimiento pleno de los fines y atribuciones de “El Colegio de Morelos”.
+*El Poder Legislativo del estado de Morelos asignará anualmente el presupuesto necesario y suficiente para el cumplimiento pleno de los fines y atribuciones de “El Colegio de Morelos”.*
 
 ###### Artículo 52.
 
@@ -666,11 +666,11 @@ VI. Los bienes muebles e inmuebles de su propiedad o donados por los Gobiernos E
 
 *REFORMA VIGENTE.- Reformado por el artículo primero del Decreto No. 2376 publicado en el Periódico Oficial “Tierra y Libertad” No. 5580 de fecha 2018/02/21. Vigencia 2018/02/22. Antes decía: El patrimonio de “El Colegio de Morelos”, conforme al destino que se le asigne, se integra por:*
 
-I. Recursos financieros, que son los ingresos que percibe en forma ordinaria o extraordinaria mediante la asignación presupuestal que defina el Poder Legislativo del estado de Morelos, así como subsidios, inversiones y participaciones, derechos, rentas, productos, aprovechamientos, créditos, valores, empréstitos, donaciones, cuotas, recursos provenientes de fuentes alternas de financiamiento y demás medios que se determinen;
+*I. Recursos financieros, que son los ingresos que percibe en forma ordinaria o extraordinaria mediante la asignación presupuestal que defina el Poder Legislativo del estado de Morelos, así como subsidios, inversiones y participaciones, derechos, rentas, productos, aprovechamientos, créditos, valores, empréstitos, donaciones, cuotas, recursos provenientes de fuentes alternas de financiamiento y demás medios que se determinen;*
 
-II. Bienes destinados al uso o servicio de “El Colegio de Morelos”, que son aquellos directamente relacionados con la realización de la investigación, así como de los programas académicos y las políticas de difusión científica que la complementen, además de los que, por su naturaleza o destino, coadyuven a la realización del objeto y fines institucionales, y
+*II. Bienes destinados al uso o servicio de “El Colegio de Morelos”, que son aquellos directamente relacionados con la realización de la investigación, así como de los programas académicos y las políticas de difusión científica que la complementen, además de los que, por su naturaleza o destino, coadyuven a la realización del objeto y fines institucionales, y*
 
-III. Patrimonio cultural, que incluye el acervo de bienes relativos al conocimiento y valores de carácter humanístico, científico, histórico, artístico y otras expresiones de la cultura, que sean producto de la sociedad y sus comunidades, así como por aquellos cuyas características lo preserven y enriquezcan.
+*III. Patrimonio cultural, que incluye el acervo de bienes relativos al conocimiento y valores de carácter humanístico, científico, histórico, artístico y otras expresiones de la cultura, que sean producto de la sociedad y sus comunidades, así como por aquellos cuyas características lo preserven y enriquezcan.*
 
 ###### Artículo 53.
 
@@ -866,35 +866,35 @@ DÉCIMA OCTAVA. Derogada.
 
 *REFORMA VIGENTE.- Derogada por el artículo segundo del Decreto No. 2376 publicado en el Periódico Oficial “Tierra y Libertad” No. 5580 de fecha 2018/02/21. Vigencia 2018/02/22. Antes decía: Quedan a salvo los derechos de los estudiantes para optar en la expedición de sus certificados de acreditación de estudios y emisión de los títulos respectivos, con la mención del Centro de Investigación y Docencia en Humanidades del Estado de Morelos o la de El Colegio de Morelos.*
 
-DÉCIMA NOVENA. La vigencia de los programas de estudio del Centro de Investigación y Docencia en Humanidades del Estado de Morelos concluirá en dos años, contados a partir de la vigencia de la presente reforma, quedando autorizada en su caso la revalidación que corresponda con la oferta académica de El Colegio de Morelos, con el propósito final de permitir a los alumnos terminar sus estudios y lograr la titulación respectiva.
+*DÉCIMA NOVENA. La vigencia de los programas de estudio del Centro de Investigación y Docencia en Humanidades del Estado de Morelos concluirá en dos años, contados a partir de la vigencia de la presente reforma, quedando autorizada en su caso la revalidación que corresponda con la oferta académica de El Colegio de Morelos, con el propósito final de permitir a los alumnos terminar sus estudios y lograr la titulación respectiva.*
 
 *NOTAS:*
 
 *REFORMA VIGENTE.- - Se reforma la disposición décima novena transitoria del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 2355, publicado en el Periódico Oficial “Tierra y Libertad” número 6343 Segunda Sección, de fecha 2024/09/04. Vigencia: 2024/09/05. Antes decía: DÉCIMA NOVENA. La vigencia de los programas de estudio del Centro de Investigación y Docencia en Humanidades del Estado de Morelos será de 6 y hasta 7 años, contados a partir de la vigencia de la presente Ley, quedando autorizada en su caso la revalidación que corresponda con la oferta académica de El Colegio de Morelos.*
 
-VIGÉSIMA. El Rector de “El Colegio de Morelos” prestará el auxilio correspondiente a la Secretaría de Educación y las demás Secretarías, Dependencias o Entidades del Poder Ejecutivo Estatal, para que se realice la liquidación del Centro de Investigación y Docencia en Humanidades del Estado de Morelos, de acuerdo a lo señalado en el respectivo Decreto de extinción de éste último, dadas las obligaciones plasmadas en las presentes disposiciones transitorias.
+*VIGÉSIMA. El Rector de “El Colegio de Morelos” prestará el auxilio correspondiente a la Secretaría de Educación y las demás Secretarías, Dependencias o Entidades del Poder Ejecutivo Estatal, para que se realice la liquidación del Centro de Investigación y Docencia en Humanidades del Estado de Morelos, de acuerdo a lo señalado en el respectivo Decreto de extinción de éste último, dadas las obligaciones plasmadas en las presentes disposiciones transitorias.*
 
 *NOTAS:*
 
 *REFORMA VIGENTE.- Reformado por el artículo primero del Decreto No. 2376 publicado en el Periódico Oficial “Tierra y Libertad” No. 5580 de fecha 2018/02/21. Vigencia 2018/02/22. Antes decía: Se faculta al Rector de El Colegio de Morelos, para que en conjunción con la Secretaría de Educación y las demás secretarias del Poder Ejecutivo, se realice la liquidación del Centro de Investigación y Docencia en Humanidades del Estado de Morelos, dadas las obligaciones plasmadas en las presentes disposiciones transitorias.*
 
-VIGÉSIMA PRIMERA. Se reconocen los derechos de los trabajadores del Centro de Investigación y Docencia en Humanidades del Estado de Morelos, los cuales deberán ser debidamente garantizados por el Titular del Poder Ejecutivo del Estado, o bien por El Colegio de Morelos, previa revisión de los perfiles y méritos académicos que se realicen para el cumplimiento de los fines de El Colegio de Morelos.
+*VIGÉSIMA PRIMERA. Se reconocen los derechos de los trabajadores del Centro de Investigación y Docencia en Humanidades del Estado de Morelos, los cuales deberán ser debidamente garantizados por el Titular del Poder Ejecutivo del Estado, o bien por El Colegio de Morelos, previa revisión de los perfiles y méritos académicos que se realicen para el cumplimiento de los fines de El Colegio de Morelos.*
 
-VIGÉSIMA SEGUNDA. Se reconocen los derechos adquiridos de los pensionistas ante el Centro de Investigación y Docencia en Humanidades del Estado de Morelos en términos del Decreto respectivo, con cargo al Presupuesto del Gobierno del Estado de Morelos, por conducto de la Secretaría de Hacienda del Poder Ejecutivo.
+*VIGÉSIMA SEGUNDA. Se reconocen los derechos adquiridos de los pensionistas ante el Centro de Investigación y Docencia en Humanidades del Estado de Morelos en términos del Decreto respectivo, con cargo al Presupuesto del Gobierno del Estado de Morelos, por conducto de la Secretaría de Hacienda del Poder Ejecutivo.*
 
-VIGÉSIMA TERCERA. Lo no previsto en el presente instrumento, será resuelto por el Rector de El Colegio de Morelos y por las áreas del Poder Ejecutivo que correspondan, o en su caso por acuerdo de los órganos de gobierno de El Colegio de Morelos, auxiliándose provisionalmente de las figuras, estructuras, instrumentos operativos, administrativos y jurídicos existentes y aplicados por el Centro de Investigación y Docencia en Humanidades del Estado de Morelos, hasta en tanto se conformen las establecidas en esta Ley.
+*VIGÉSIMA TERCERA. Lo no previsto en el presente instrumento, será resuelto por el Rector de El Colegio de Morelos y por las áreas del Poder Ejecutivo que correspondan, o en su caso por acuerdo de los órganos de gobierno de El Colegio de Morelos, auxiliándose provisionalmente de las figuras, estructuras, instrumentos operativos, administrativos y jurídicos existentes y aplicados por el Centro de Investigación y Docencia en Humanidades del Estado de Morelos, hasta en tanto se conformen las establecidas en esta Ley.*
 
-VIGÉSIMA CUARTA. Las disposiciones transitorias CUARTA, SEXTA, SÉPTIMA, OCTAVA, NOVENA, DÉCIMA, DÉCIMA PRIMERA, DÉCIMA SEGUNDA, DÉCIMA TERCERA, DÉCIMA CUARTA, DÉCIMA QUINTA, DÉCIMA SEXTA, DÉCIMA SÉPTIMA, DÉCIMA OCTAVA, DÉCIMA NOVENA, VÍGÉSIMA, VIGÉSIMA SEGUNDA y VIGÉSIMA TERCERA, deberán cumplirse atendiendo al proceso de transformación que se originó del extinto organismo descentralizado denominado Centro de Investigación y Docencia en Humanidades del Estado de Morelos, para evolucionar a El Colegio de Morelos, preponderando el interés constitucional de la educación superior como derecho fundamental de los seres humanos.
+*VIGÉSIMA CUARTA. Las disposiciones transitorias CUARTA, SEXTA, SÉPTIMA, OCTAVA, NOVENA, DÉCIMA, DÉCIMA PRIMERA, DÉCIMA SEGUNDA, DÉCIMA TERCERA, DÉCIMA CUARTA, DÉCIMA QUINTA, DÉCIMA SEXTA, DÉCIMA SÉPTIMA, DÉCIMA OCTAVA, DÉCIMA NOVENA, VÍGÉSIMA, VIGÉSIMA SEGUNDA y VIGÉSIMA TERCERA, deberán cumplirse atendiendo al proceso de transformación que se originó del extinto organismo descentralizado denominado Centro de Investigación y Docencia en Humanidades del Estado de Morelos, para evolucionar a El Colegio de Morelos, preponderando el interés constitucional de la educación superior como derecho fundamental de los seres humanos.*
 
-Recinto Legislativo, Sesión Ordinaria de Pleno iniciada el día nueve del mes de diciembre de dos mil catorce.
+*Recinto Legislativo, Sesión Ordinaria de Pleno iniciada el día nueve del mes de diciembre de dos mil catorce.*
 
-Atentamente. Los CC. Diputados Integrantes de la Mesa Directiva Del Congreso del Estado. Dip. Lucía Virginia Meza Guzmán. Presidenta. Dip. Erika Hernández Gordillo. Secretaria. Dip. Antonio Rodríguez Rodríguez. Secretario. Rúbricas.
+*Atentamente. Los CC. Diputados Integrantes de la Mesa Directiva Del Congreso del Estado. Dip. Lucía Virginia Meza Guzmán. Presidenta. Dip. Erika Hernández Gordillo. Secretaria. Dip. Antonio Rodríguez Rodríguez. Secretario. Rúbricas.*
 
-Por tanto, mando se imprima, publique, circule y se le dé el debido cumplimiento. Dado en la Residencia del Poder Ejecutivo, Casa Morelos, en la Ciudad de Cuernavaca, Capital del Estado de Morelos, a los veinticinco días del mes de agosto dos mil quince.
+*Por tanto, mando se imprima, publique, circule y se le dé el debido cumplimiento. Dado en la Residencia del Poder Ejecutivo, Casa Morelos, en la Ciudad de Cuernavaca, Capital del Estado de Morelos, a los veinticinco días del mes de agosto dos mil quince.*
 
-“SUFRAGIO EFECTIVO. NO REELECCIÓN”
+*“SUFRAGIO EFECTIVO. NO REELECCIÓN”*
 
-GOBERNADOR CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE MORELOS GRACO LUIS RAMÍREZ GARRIDO ABREU SECRETARIO DE GOBIERNO M.C. MATÍAS QUIROZ MEDINA RÚBRICAS.
+*GOBERNADOR CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE MORELOS GRACO LUIS RAMÍREZ GARRIDO ABREU SECRETARIO DE GOBIERNO M.C. MATÍAS QUIROZ MEDINA RÚBRICAS.*
 
 DECRETO NÚMERO DOS MIL TRESCIENTOS SETENTA Y SEIS
 

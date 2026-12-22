@@ -6,10 +6,12 @@ jurisdiction: Sonora
 last_reform: '2021-10-21'
 articles: 1
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/07/xNTiAWJT5tIE1HlZJQSgyf7vfg9Wc89.doc
+source_note: El archivo del congreso es la iniciativa con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-10-21'
 ---
 
 # Decreto que aprueba la inscripción, con letras doradas, en la pared de honor del Salón de Pleno de su recinto oficial, la frase “2021, CENTENARIO DE LA SECRETARÍA DE EDUCACIÓN PÚBLICA”

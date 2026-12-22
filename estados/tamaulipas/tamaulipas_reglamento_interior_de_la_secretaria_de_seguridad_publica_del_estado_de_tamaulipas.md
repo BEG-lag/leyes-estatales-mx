@@ -8,8 +8,12 @@ articles: 57
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Reglamentos/Reglamento%20Interior%20de%20la%20Secretaria%20de%20Seguridad%20Publica%20del%20Estado%20de%20Tamaulipas.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2021-11-09'
+pending_reforms:
+- published: '2025-08-19'
+  gazette: Periódico Oficial del Estado de Tamaulipas
 ---
 
 # Reglamento Interior de la Secretaría de Seguridad Pública del Estado de Tamaulipas
@@ -837,8 +841,6 @@ XXIII. Certificar copias fotostáticas de los documentos que obren en los archiv
 XXIV. Aplicar las medidas preventivas disciplinarias o los correctivos disciplinarios, según correspondan, a las Personas Integrantes que estén a su mando y, verificar que en las Delegaciones Regionales, Coordinaciones Municipales y Delegaciones, quienes se encuentren dentro del régimen disciplinario, observen el deber de aplicar dichas medidas; y
 
 XXV. Las demás que le confiera la persona titular de la Subsecretaría de Operación Policial y otras disposiciones legales aplicables
-
-.
 
 ##### SECCIÓN I · DE LAS ATRIBUCIONES DE LA PERSONA TITULAR DE LA DIRECCIÓN DE OPERACIONES
 

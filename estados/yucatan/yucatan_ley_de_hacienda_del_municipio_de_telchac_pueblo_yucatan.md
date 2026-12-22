@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-31'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Hacienda del Municipio de Telchac Pueblo, Yucatán
@@ -1454,7 +1456,7 @@ ARTÍCULO DÉCIMO SEXTO.- Se reforma la tabla relativa a predios rústicos conte
 
 ARTÍCULO DÉCIMO SÉPTIMO.- Se reforman la denominación de la Sección Segunda, Capitulo Segundo, Título Segundo y el artículo 74, ambos de la Ley de Hacienda del Municipio de Yaxcabá, Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo Primero.- Este decreto entrará en vigor el día siguiente de su publicación, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -1508,7 +1510,7 @@ Artículo décimo primero. Se reforma la denominación de la Sección Segunda, d
 
 Artículo décimo segundo.- Se reforman los artículos 31, 32, 41, 67; se adiciona la Sección Décima Tercera denominada “Derechos para realizar Servicios de Labores Topográficas” conteniendo los artículos 120 BIS, 120 BIS 1, 120 BIS 2 y 120 BIS 3, se reforma el artículo 142, todos de la Ley de Hacienda del Municipio de Telchac Puerto, Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero.- Este decreto entrará en vigor el día primero de enero del año dos mil veintiséis, previa publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 

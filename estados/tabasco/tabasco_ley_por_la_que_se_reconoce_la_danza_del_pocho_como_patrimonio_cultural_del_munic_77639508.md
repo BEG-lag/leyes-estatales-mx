@@ -3,7 +3,6 @@ title: Ley por la que se Reconoce la Danza del Pochó Como Patrimonio Cultural d
 slug: tabasco_ley_por_la_que_se_reconoce_la_danza_del_pocho_como_patrimonio_cultural_del_munic_77639508
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2006-12-20'
 articles: 5
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-por-la-que-se-reconoce-la-Danza-del-Pocho.pdf
 publisher: H. Congreso del Estado de Tabasco

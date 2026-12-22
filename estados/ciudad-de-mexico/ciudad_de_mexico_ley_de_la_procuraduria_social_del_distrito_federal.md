@@ -8,11 +8,53 @@ articles: 95
 source: https://www.congresocdmx.gob.mx/archivo-219198f41e1079ba7a024d3460bc25450b4261ff.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2014-11-28'
+pending_reforms:
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-12-25'
+  articles:
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - '7'
+  - '11'
+  - '13'
+  - '14'
+  - '17'
+  - '19'
+  - '22'
+  - '23'
+  - '25'
+  - '27'
+  - '28'
+  - '36'
+  - '41'
+  - '42'
+  - '59'
+  - '61'
+  - '63'
+  - '76'
+  - '82'
+  - '83'
+  - '86'
+  - '87'
+  - '89'
+  - '90'
+  - '92'
+  - '94'
+  - '95'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 24-12-2025 que este texto no incluye.
 ---
 
 # Ley de la Procuraduría Social del Distrito Federal
+
+### TÍTULO PRIMERO · DE LA NATURALEZA Y OBJETO DE LA PROCURADURÍA SOCIAL
+
+#### CAPÍTULO ÚNICO · Disposiciones Generales
 
 ###### Artículo 1o.
 
@@ -88,11 +130,9 @@ La Procuraduría atendiendo a las previsiones del ingreso y del gasto público d
 
 Las relaciones laborales entre la Procuraduría Social y sus trabajadores se regirán por lo dispuesto en la Ley Federal de los Trabajadores al Servicio del Estado, reglamentaria del apartado "B" del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos.
 
-T Í T U L O S E G U N D O D E L A I N T E G R A C I Ó N Y F A C U L T A D E S D E L A P R O C U R A D U R Í A S O C I A L
+### TÍTULO SEGUNDO · DE LA INTEGRACIÓN Y FACULTADES DE LA PROCURADURÍA SOCIAL
 
-C A P Í T U L O I
-
-D e l a i n t e g r a c i ó n d e l o s ó r g a n o s d e l a P r o c u r a d u r í a S o c i a l
+#### CAPÍTULO I · De la integración de los órganos de la Procuraduría Social
 
 ###### Artículo 9o.
 
@@ -228,7 +268,7 @@ Dependerán directamente del Procurador, sus funciones serán las establecidas e
 
 El Procurador podrá establecer comisiones para atender asuntos que considere prioritarios; los comisionados deberán cumplir con los mismos requisitos para ser Subprocurador.
 
-C A P Í T U L O I I D e l a s f u n c i o n e s d e l a P r o c u r a d u r í a S o c i a l
+#### CAPÍTULO II · De las funciones de la Procuraduría Social
 
 ###### Artículo 22.
 
@@ -348,9 +388,9 @@ La Procuraduría Social, promoverá permanentemente la participación y colabora
 
 La Procuraduría Social también deberá promover con la más amplia difusión sus funciones y servicios entre los habitantes del Distrito Federal, sus programas de acción social, así como de las recomendaciones y sugerencias emitidas, todo ello con la finalidad de lograr el mayor acceso de la ciudadanía a las instancias democráticas de transparencia, gestoría y queja.
 
-T Í T U L O T E R C E R O D E L A S Q U E J A S Y S U P R O C E D I M I E N T O
+### TÍTULO TERCERO · DE LAS QUEJAS Y SU PROCEDIMIENTO
 
-C A P Í T U L O I D i s p o s i c i o n e s G e n e r a l e s
+#### CAPÍTULO I · Disposiciones Generales
 
 ###### Artículo 29.
 
@@ -394,9 +434,9 @@ Si subsiste el incumplimiento, el Procurador lo hará del conocimiento del Jefe 
 
 En el caso de concesionarios o permisionarios, el Procurador solicitará la intervención del Órgano de la Administración Pública que otorgó el permiso o concesión, para la aplicación de las sanciones conforme al marco jurídico que les regula.
 
-C A P Í T U L O I I D e l a q u e j a e n m a t e r i a a d m i n i s t r a t i v a
+#### CAPÍTULO II · De la queja en materia administrativa
 
-S e c c i ó n P r i m e r a D e l a p r e s e n t a c i ó n y a d m i s i ó n
+##### Sección Primera · De la presentación y admisión
 
 ###### Artículo 38.
 
@@ -424,9 +464,7 @@ Inmediatamente observe la Procuraduría la incompetencia para conocer de la quej
 
 La Procuraduría turnará a la Contraloría General del Distrito Federal, las quejas que se hagan de su conocimiento y que a su juicio impliquen o supongan una responsabilidad atribuible a servidores públicos, en los términos de la legislación aplicable, informando de ello al interesado.
 
-S e c c i ó n S e g u n d a
-
-D e l a i m p r o c e d e n c i a , s o b r e s e i m i e n t o y c o n c l u s i ó n d e l a q u e j a
+##### Sección Segunda · De la improcedencia, sobreseimiento y conclusión de la queja
 
 ###### Artículo 42.
 
@@ -468,7 +506,7 @@ V. Se emita, y en su caso, se haga pública la recomendación respectiva; y
 
 VI. En los demás casos previstos en la presente Ley.
 
-S e c c i ó n T e r c e r a D e l t r á m i t e e i n v e s t i g a c i ó n d e l a q u e j a a d m i n i s t r a t i v a
+##### Sección Tercera · Del trámite e investigación de la queja administrativa
 
 ###### Artículo 46.
 
@@ -494,7 +532,7 @@ Cuando no exista respuesta por parte del Órgano de la Administración Pública,
 
 En el caso de que en la tramitación de las quejas, se considere la falta de elementos y una vez informado el quejoso de ello, y no haya aportado mas elementos, la queja se enviara al archivo de reserva; en el que se mantendrá por un término de 45 días hábiles, fenecido este y no aportaron nuevos elementos se archivara como asunto concluido.
 
-S e c c i ó n C u a r t a D e l a c o n c i l i a c i ó n
+##### Sección Cuarta · De la conciliación
 
 ###### Artículo 50.
 
@@ -522,7 +560,7 @@ En caso de incumplimiento se dejarán a salvo los derechos de las partes para qu
 
 En el supuesto de que no se logre avenir los intereses de las partes, se continuará con la investigación y trámite de la queja, para determinar lo que en derecho proceda.
 
-S e c c i ó n Q u i n t a D e l a r e c o m e n d a c i ó n y s u g e r e n c i a
+##### Sección Quinta · De la recomendación y sugerencia
 
 ###### Artículo 55.
 
@@ -566,7 +604,7 @@ De no ser aceptada la recomendación o sugerencia, el Procurador deberá hacer d
 
 Las recomendaciones y sugerencias que emita la Procuraduría, en ningún caso admitirán reclamación o recurso de inconformidad.
 
-C A P Í T U L O I I I Q u e j a C o n d o m i n a l D i s p o s i c i o n e s G e n e r a l e s
+#### CAPÍTULO III · Queja Condominal Disposiciones Generales
 
 ###### Artículo 61.
 
@@ -640,7 +678,7 @@ Las notificaciones personales, se entenderán con el requerido condominal, con s
 
 Los convenios suscritos por las partes ante la Procuraduría, traen aparejada ejecución, la que podrá promoverse ante los tribunales competentes en el juicio.
 
-S e c c i ó n P r i m e r a D e l p r o c e d i m i e n t o c o n c i l i a t o r i o
+##### Sección Primera · Del procedimiento conciliatorio
 
 ###### Artículo 69.
 
@@ -686,7 +724,7 @@ Aún cuando no medie reclamación, la Procuraduría estará facultada para aprob
 
 Los acuerdos celebrados y aprobados por la Procuraduría no admitirán recurso alguno.
 
-S e c c i ó n S e g u n d a D e l p r o c e d i m i e n t o a r b i t r a l
+##### Sección Segunda · Del procedimiento arbitral
 
 ###### Artículo 78.
 
@@ -722,7 +760,7 @@ Las resoluciones sólo admitirán la aclaración, y se harán a conciencia, verd
 
 Se aplicará supletoriamente lo dispuesto por la Ley de Procedimiento Administrativo del Distrito Federal y Código de Procedimientos Civiles para el Distrito Federal en los procedimientos a que se refiere esta Ley.
 
-S e c c i ó n T e r c e r a D e l a a m i g a b l e c o m p o s i c i ó n e n m a t e r i a d e a r r e n d a m i e n t o
+##### Sección Tercera · De la amigable composición en materia de arrendamiento
 
 ###### Artículo 84.
 
@@ -734,9 +772,9 @@ Si se acepta la intervención de la Procuraduría por acuerdo de las partes en a
 
 El mediador deberá dirigir la controversia a conciencia y buena fé guardada, sin sujeción a reglas legales, ni formalidades de procedimiento, y así finalmente formular el acuerdo o sugerencia que corresponda.
 
-T Í T U L O C U A R T O T R Á M I T E S Y S E R V I C I O S
+### TÍTULO CUARTO · TRÁMITES Y SERVICIOS
 
-C A P Í T U L O I D e l r e g i s t r o d e l i b r o s d e a c t a s y a d m i n i s t r a d o r e s d e c o n d o m i n i o s
+#### CAPÍTULO I · Del registro de libros de actas y administradores de condominios
 
 ###### Artículo 86.
 
@@ -758,9 +796,7 @@ En el caso de construcción nueva y se constituya bajo el Régimen de Propiedad 
 
 Se expedirán constancias y copias certificadas de los documentos inscritos en el Registro de Administradores de Condominios, que obren en los archivos de la Procuraduría, a solicitud de la parte interesada, autoridad judicial o administrativa.
 
-C A P Í T U L O I I
-
-D e l a c a p a c i t a c i ó n y c e r t i f i c a c i ó n d e l o s a d m i n i s t r a d o r e s p r o f e s i o n a l e s
+#### CAPÍTULO II · De la capacitación y certificación de los administradores profesionales
 
 ###### Artículo 89.
 
@@ -768,9 +804,9 @@ La Procuraduría implementará planes, programas de capacitación y certificaci�
 
 Por tal motivo la Procuraduría vigilará y sancionará su encargo delegado por los condóminos, para el cumplimiento del presente ordenamiento, Ley de Propiedad en Condominio de Inmuebles para el Distrito Federal, su Reglamento y las demás disposiciones relativas y aplicables.
 
-T Í T U L O Q U I N T O D E L A S S A N C I O N E S
+### TÍTULO QUINTO · DE LAS SANCIONES
 
-C A P Í T U L O I D e l o s m e d i o s d e a p r e m i o
+#### CAPÍTULO I · De los medios de apremio
 
 ###### Artículo 90.
 
@@ -786,7 +822,7 @@ III. Arresto hasta por treinta y seis horas, conmutable con multa equivalente a 
 
 Una vez aplicada la multa, la Procuraduría realizará las gestiones necesarias para la atención del quejoso por lo que orientará e indicará la vía o autoridad ante la cual el quejoso deberá acudir para continuar con el procedimiento y la vía jurisdiccional competente para la solución respecto de su queja.
 
-C A P Í T U L O I I P r o c e d i m i e n t o a d m i n i s t r a t i v o d e a p l i c a c i ó n d e s a n c i o n e s
+#### CAPÍTULO II · Procedimiento administrativo de aplicación de sanciones
 
 ###### Artículo 92.
 
@@ -806,7 +842,7 @@ III. Los testimonios notariados.
 
 El procedimiento de aplicación de sanciones a que se refieren los dos artículos anteriores, se substanciará de conformidad a lo dispuesto en la Ley de Procedimiento Administrativo del Distrito Federal y en su caso Código de Procedimientos Civiles para el Distrito Federal.
 
-C A P Í T U L O I I I D e l a i n c o n f o r m i d a d
+#### CAPÍTULO III · De la inconformidad
 
 ###### Artículo 95.
 
@@ -828,13 +864,13 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veinte días del 
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los dos días del mes de febrero del año dos mil once.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.-EL SECRETARIO DE GOBIERNO, JOSÉ ÁNGEL ÁVILA PÉREZ.- FIRMA.- EL SECRETARIO DE FINANZAS, ARMANDO LÓPEZ CÁRDENAS.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, FELIPE LEAL FERNÁNDEZ.- FIRMA.-LA SECRETARIA DEL MEDIO AMBIENTE, MARTHA DELGADO PERALTA.- FIRMA.- EL SECRETARIO DE TRANSPORTES Y VIALIDAD, RAÚL ARMANDO QUINTERO MARTÍNEZ.- FIRMA.- EL SECRETARIO DE PROTECCIÓN CIVIL, ELÍAS MIGUEL MORENO BRIZUELA.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, MANUEL MONDRAGÓN Y KALB.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, FERNANDO JOSÉ ABOITIZ SARO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 20 DE LA LEY DE LA PROCURADURÍA SOCIAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 25 DE JUNIO DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 20 DE LA LEY DE LA PROCURADURÍA SOCIAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 25 DE JUNIO DE 2014.**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
 SEGUNDO.- Túrnese al Jefe de Gobierno para efectos de su promulgación y publicación.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal.
 

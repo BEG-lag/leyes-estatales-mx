@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1972-02-05'
 ---
 
 # Ley de Fomento y Protección de Ciudades Industriales nuevas en el Estado de Veracruz - Llave

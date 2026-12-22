@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-10-17'
 ---
 
 # Ley de la Prevención Social de la Violencia y la Delincuencia en el Estado de Oaxaca
@@ -548,7 +549,7 @@ El Secretario Técnico rendirá, en las mismas sesiones trimestrales a que se re
 
 El informe será público en los términos de las disposiciones aplicables y se remitirá a la Comisión Permanente de Seguridad Pública y Protección Civil del Congreso del Estado para su conocimiento y seguimiento, salvaguardando en todo momento los datos personales, la identidad de las víctimas y la información reservada relacionada con investigaciones en curso.
 
-*Artículo adicionado mediante decreto número 1709, aprobado por la LXVI Legislatura del Estado el 15 de septiembre del 2026 y publicado en el Periódico Oficial número 42 Novena Sección, de fecha 17 de octubre del*
+*Artículo adicionado mediante decreto número 1709, aprobado por la LXVI Legislatura del Estado el 15 de septiembre del 2026 y publicado en el Periódico Oficial número 42 Novena Sección, de fecha 17 de octubre del 2026*
 
 #### CAPÍTULO SEXTO · DE LAS SANCIONES
 

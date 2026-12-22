@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2012-09-14'
 superseded_by: Ley Nacional de Ejecución Penal
 audit_note: Ley Nacional de Ejecución Penal (DOF 2016-06-16) abrogó las leyes locales de esta materia. Puede seguir rigiendo asuntos anteriores.
 ---
@@ -119,6 +120,8 @@ La ejecución de las sanciones penales en el Estado de Puebla, se organizará so
 ###### Artículo 10.
 
 Para todos los efectos normativos, la naturaleza del trabajo penitenciario que contempla el artículo 18 Constitucional, es
+
+8 Artículo reformado el 14 de septiembre de 2012.
 
 9 Denominación reformada el 14 de septiembre de 2012.
 

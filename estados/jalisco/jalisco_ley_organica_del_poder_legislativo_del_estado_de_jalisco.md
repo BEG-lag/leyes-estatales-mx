@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-10-29'
 ---
 
 # Ley Orgánica del Poder Legislativo del Estado de Jalisco
@@ -3064,7 +3065,7 @@ Secretario General de Gobierno
 
 (RÚBRICA)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27235/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27235/LXII/19**
 
 PRIMERO. El presente decreto entrará en vigor el mismo día de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -3080,7 +3081,7 @@ QUINTO. El Congreso del Estado deberá realizar las adecuaciones presupuestales 
 
 SEXTO. Se dejan a salvo los derechos del titular del Órgano Técnico de la Comisión de Vigilancia y Sistema Anticorrupción del Congreso del Estado, para que participe en la convocatoria pública a la sociedad, que para efecto de elegir al nuevo titular de dicho órgano, se emita.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27261/LXIII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27261/LXIII/19**
 
 PRIMERO. La presente reforma entrará en vigor una vez entre en vigor la reforma al artículo 11 de la Constitución Política del Estado de Jalisco, en materia de participación ciudadana aprobada el día 25 de marzo de 2019 mediante minuta de decreto 27254, previa publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -3100,31 +3101,31 @@ Una vez entrando en vigor el mecanismo de revocación de mandato, su regulación
 
 SÉPTIMO. El Consejo deberá expedir su reglamento interno dentro de los 90 días hábiles siguientes a su instalación.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27778/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27778/LXII/19**
 
 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 Segundo. El Congreso del Estado de Jalisco realizará las acciones y adecuaciones presupuestales para dar cumplimiento al presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27895/LXII/20
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27895/LXII/20**
 
 Primero. El presente decreto entrará en vigor el día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 Segundo. El Secretario General en un término no mayor a 8 días naturales, contados a partir del día siguiente de la entrada vigor del presente decreto, deberá contar con las condiciones técnicas necesarias a fin de que las y los diputados puedan sesionar conforme a lo previsto en el presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27886/LXII/20
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27886/LXII/20**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
 SEGUNDO. La Secretaría General contará con un plazo de 90 días naturales a partir de la publicación del presente decreto para la implementación de las acciones derivadas de las disposiciones contenidas en el presente instrumento.
 
-TRANSITORIOS DEL DECRETO 28503/LXII/21
+**TRANSITORIOS DEL DECRETO 28503/LXII/21**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación.
 
 SEGUNDO. La titularidad del Órgano Interno de Control del Congreso del Estado, alineará el contenido del Código de Ética del Congreso del Estado de Jalisco con las presentes reformas, en un plazo no mayor a 30 días naturales, de conformidad con lo establecido por el artículo 16 de la Ley General de Responsabilidades Administrativas.
 
-TRANSITORIOS AL DECRETO 28506/LXIII/21
+**TRANSITORIOS AL DECRETO 28506/LXIII/21**
 
 ARTÍCULO PRIMERO. Publíquese el presente decreto en el periódico oficial “El Estado de Jalisco”.
 
@@ -3134,7 +3135,7 @@ ARTÍCULO TERCERO. Cuando la Ley Orgánica del Poder Legislativo del Estado de J
 
 ARTÍCULO CUARTO. Se instruye al Secretario General del Congreso del Estado y a las instancias correspondientes para que en el término de 30 días naturales para que se lleven a cabo las medidas administrativas, presupuestales, así como las adecuaciones conducentes a los manuales de organización y procedimientos y demás disposiciones necesarias para dar cumplimiento al presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 30200/LXIV/26
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 30200/LXIV/26**
 
 Primero. El presente decreto entrara en vigor al día siguiente de su publicación en el Periódico oficial “El Estado de Jalisco”.
 

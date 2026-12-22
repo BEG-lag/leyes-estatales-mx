@@ -3,12 +3,14 @@ title: Ley de Ingresos del Municipio de Sanctórum de Lázaro Cárdenas, para el
 slug: tlaxcala_ley_de_ingresos_del_municipio_de_sanctorum_de_lazaro_cardenas_para_el_ejercicio__ac598c18
 kind: ley
 jurisdiction: Tlaxcala
+last_reform: '2025-11-14'
 articles: 55
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/m36.docx
 publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Sanctórum de Lázaro Cárdenas, para el ejercicio fiscal 2026

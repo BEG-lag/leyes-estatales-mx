@@ -3,9 +3,10 @@ title: Ley para la Administración de Bienes Asegurados de la Fiscalía General 
 slug: morelos_ley_para_la_administracion_de_bienes_asegurados_de_la_fiscalia_general_del_estad_9493734d
 kind: ley
 jurisdiction: Morelos
-last_reform: '2025-10-13'
+last_reform: '2025-10-01'
 articles: 30
 source: https://marcojuridico.morelos.gob.mx/documentos/2812/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
 audit: publicado
@@ -55,13 +56,13 @@ XI. Unidad, a la Unidad de Bienes Asegurados de la Fiscalía.
 
 *REFORMA VIGENTE.- Se reforma la fracción I y VI, por Artículo Único del Decreto No. 532, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 3. …*
 
-I. Bienes abandonados, aquellos cuyo propietario o interesado, previo aseguramiento del Ministerio Público, no los reclamó dentro de los plazos a que se refiere el Código Nacional, y respecto de los cuales se emita la declaración de abandono correspondiente por la autoridad competente;
+*I. Bienes abandonados, aquellos cuyo propietario o interesado, previo aseguramiento del Ministerio Público, no los reclamó dentro de los plazos a que se refiere el Código Nacional, y respecto de los cuales se emita la declaración de abandono correspondiente por la autoridad competente;*
 
-II. a la V. …
+*II. a la V. …*
 
-I. Interesado, a la persona que demuestre la titularidad de un derecho real, originario o derivado, sobre los bienes a que se refiere esta Ley;
+*I. Interesado, a la persona que demuestre la titularidad de un derecho real, originario o derivado, sobre los bienes a que se refiere esta Ley;*
 
-VII. a la XI. …
+*VII. a la XI. …*
 
 ###### Artículo 4.
 
@@ -95,7 +96,7 @@ La Unidad registrará en un inventario los bienes asegurados, decomisados o aban
 
 *REFORMA VIGENTE.- Reformado por Artículo Único del Decreto No. 532, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 8. La Unidad integrará una base de datos con el registro de los bienes asegurados, decomisados o abandonados, que podrá ser consultada por la autoridad judicial, el Ministerio Público, las Fiscalías Regionales o Especializadas de la Fiscalía General, así como por los interesados, conforme a las formalidades previstas en el Reglamento.*
 
-…
+*…*
 
 *OBSERVACIÓN GENERAL.- En el Artículo Único del Decreto No. 532, precisa la reforma integral del presente artículo; sin embargo, dentro del cuerpo de dicho Decreto, se observa que únicamente se reforma el párrafo inicial. Sin que a la fecha exista fe de erratas al respecto.*
 
@@ -147,23 +148,23 @@ XVIII. Las demás que le confieren otras disposiciones jurídicas aplicables.
 
 *REFORMA VIGENTE.- Se reforman las fracciones II, III, IV, X y XIII, por Artículo Único del Decreto No. 532, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 10. …*
 
-I. …
+*I. …*
 
-II. Realizar las devoluciones de los bienes asegurados a los interesados cuando la autoridad competente así lo determine o, en su caso, resuelva su destino final, de conformidad con la normativa aplicable y la Ley;
+*II. Realizar las devoluciones de los bienes asegurados a los interesados cuando la autoridad competente así lo determine o, en su caso, resuelva su destino final, de conformidad con la normativa aplicable y la Ley;*
 
-III. Realizar el control y resguardo de los bienes asegurados, decomisados o abandonados para mejor seguridad de estos, con apoyo del personal bajo su adscripción;
+*III. Realizar el control y resguardo de los bienes asegurados, decomisados o abandonados para mejor seguridad de estos, con apoyo del personal bajo su adscripción;*
 
-IV. Generar y administrar un sistema que permita controlar aquellos bienes que han causado baja o hayan sido devueltos al interesado y estén registrados en la base de datos;
+*IV. Generar y administrar un sistema que permita controlar aquellos bienes que han causado baja o hayan sido devueltos al interesado y estén registrados en la base de datos;*
 
-V. a la IX. …
+*V. a la IX. …*
 
-X. Supervisar, a través del personal a su cargo, que se elaboren los procedimientos y formatos para los inventarios, así como para la recepción, guarda y conservación de los bienes asegurados, de conformidad con la normativa legalmente aplicable;
+*X. Supervisar, a través del personal a su cargo, que se elaboren los procedimientos y formatos para los inventarios, así como para la recepción, guarda y conservación de los bienes asegurados, de conformidad con la normativa legalmente aplicable;*
 
-XI. y XII. …
+*XI. y XII. …*
 
-XIII. Supervisar, a través del personal a su cargo, que se forme y se mantenga actualizado el padrón de bienes asegurados, abandonados o decomisados con los datos sobre las denuncias y querellas presentadas, así como con la información que se proporcione por el Ministerio Público y las de otras Entidades Federativas;
+*XIII. Supervisar, a través del personal a su cargo, que se forme y se mantenga actualizado el padrón de bienes asegurados, abandonados o decomisados con los datos sobre las denuncias y querellas presentadas, así como con la información que se proporcione por el Ministerio Público y las de otras Entidades Federativas;*
 
-XIV. a la XVIII. …
+*XIV. a la XVIII. …*
 
 #### CAPÍTULO III · DE LA DEVOLUCIÓN DE BIENES ASEGURADOS
 
@@ -193,11 +194,11 @@ II. Durante el juicio, cuando la Jueza o el Juez no decrete el decomiso o levant
 
 *REFORMA VIGENTE.- Reformada la fracción II, por Artículo Único del Decreto No. 532, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 13. …*
 
-…
+*…*
 
-I. …
+*I. …*
 
-II. Durante el juicio, cuando el Juez no decrete el decomiso o levante el aseguramiento, de conformidad con las disposiciones aplicables.
+*II. Durante el juicio, cuando el Juez no decrete el decomiso o levante el aseguramiento, de conformidad con las disposiciones aplicables.*
 
 ###### Artículo 14.
 
@@ -219,7 +220,7 @@ Los bienes asegurados serán declarados abandonados cuando la persona interesada
 
 *REFORMA VIGENTE.- Reformado por Artículo Único del Decreto No. 532, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 15. La declaración de abandono de bienes está a cargo del Juez de Control, previa solicitud del Ministerio Público en términos del Código Nacional.*
 
-Los bienes asegurados serán declarados abandonados cuando el interesado, previa notificación que se practique, no ocurra a reclamar el bien de que se trate conforme a la normativa aplicable, por lo que ante su desinterés perderá todo derecho sobre el mismo a favor del Estado.
+*Los bienes asegurados serán declarados abandonados cuando el interesado, previa notificación que se practique, no ocurra a reclamar el bien de que se trate conforme a la normativa aplicable, por lo que ante su desinterés perderá todo derecho sobre el mismo a favor del Estado.*
 
 ###### Artículo 16.
 
@@ -299,11 +300,11 @@ Para el caso de la fracción I de este artículo, la prohibición se extenderá 
 
 *REFORMA VIGENTE.- Reformadas las fracciones I y II, por Artículo Único del Decreto No. 532, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 26. …*
 
-I. Los servidores públicos, y
+*I. Los servidores públicos, y*
 
-II. Quienes hayan sido declaradas en quiebra o concurso.
+*II. Quienes hayan sido declaradas en quiebra o concurso.*
 
-…
+*…*
 
 #### CAPÍTULO VII · DE LA DESTRUCCIÓN DE BIENES
 

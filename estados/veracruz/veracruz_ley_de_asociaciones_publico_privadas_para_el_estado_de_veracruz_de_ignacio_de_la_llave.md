@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-02-04'
 ---
 
 # Ley de Asociaciones Público-Privadas para el Estado de Veracruz de Ignacio de la Llave
@@ -1372,7 +1373,7 @@ ANILÚ INGRAM VALLINES DIPUTADA PRESIDENTA RUBRICA DOMINGO BAHENA CORBALÁ DIPUT
 
 Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política de Estado, y en cumplimiento del oficio SG/00002128 de las diputados Presidenta Y secretaría de la Sexagésima Tercera Legislatura del Honorable Congreso del estado, mando se duplique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los dieciséis días del mes de octubre del año dos mil catorce.
 
-A t e n t a m e n t e “Sufragio Efectivo. No Reelección”
+Atentamente “Sufragio Efectivo. No Reelección”
 
 Dr. Javier Duarte de Ochoa Gobernador del Estado Rúbrica.
 
@@ -1386,7 +1387,9 @@ DECRETO 589 G.O. 7 DE AGOSTO DE 2015
 
 QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY DE ASOCIACIONES PUBLICO-PRIVADAS PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE Reforma número ARTÍCULO ÚNICO. Se reforma el primer párrafo del artículo 48, el primer párrafo del artículo 50, el primer párrafo del artículo 52, el primer párrafo del artículo 78, el segundo párrafo del artículo 84; y se adiciona un sexto párrafo al artículo 2, la fracción XV al 1 artículo 114, todos ellos de la Ley de Asociaciones Público-Privadas del Estado de Veracruz de Ignacio de la Llave, para quedar de la siguiente manera:
 
-TRANSITORIOS PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
+**TRANSITORIOS**
+
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto. GACETA OFICIAL DEL ESTADO, TOMO CXCII, NÚM. EXT. 314 http://www.editoraveracruz.gob.mx/gacetas/2015/08/Gac2015- 314%20Viernes%2007%20Ext.pdf
 
@@ -1398,7 +1401,9 @@ Reforma número Artículo primero. Se reforman los artículos 2 párrafo final, 
 
 … Artículo segundo. Se reforman los artículos 161 fracción I incisos g) y h), 239 párrafos primero y tercero, 313 párrafo segundo, 344 primer párrafo y 347 del Código Financiero para el Estado de Veracruz de Ignacio de la Llave, para quedar como sigue:…
 
-TRANSITORIOS Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave. Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
+**TRANSITORIOS**
+
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave. Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 GACETA OFICIAL DEL ESTADO, TOMO CXCVI, NÚM. EXT. 290 https://sisdti.segobver.gob.mx/siga/doc\_gaceta.php?id=948
 
@@ -1406,7 +1411,9 @@ DECRETO 532 G.O. 4 DE FEBRERO DE 2020
 
 QUE REFORMA, DEROGA Y ADICIONA DIVERSAS DISPOSICIONES DE LEYES DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE Reforma ARTÍCULO PRIMERO. A ARTÍCULO SEXTO número ARTÍCULO SÉPTIMO. Se reforma el primer párrafo del artículo 138 de la Ley de Asociaciones Público – Privadas para el Estado de Veracruz de Ignacio de la Llave, 3 para quedar como sigue: … ARTÍCULO OCTAVO A ARTÍCULO TRIGÉSIMO TERCERO: …
 
-TRANSITORIOS PRIMERO. El presente Decreto entrará en vigor a partir del día siguiente a su publicación en la Gaceta Oficial del Estado de Veracruz de Ignacio de la Llave.
+**TRANSITORIOS**
+
+PRIMERO. El presente Decreto entrará en vigor a partir del día siguiente a su publicación en la Gaceta Oficial del Estado de Veracruz de Ignacio de la Llave.
 
 SEGUNDO. Para los efectos legales procedentes, todas las leyes, decretos, códigos u ordenamientos estatales de observancia general, vigentes al momento de la entrada en vigor del presente Decreto y que en su denominación contengan la expresión “... salario mínimo”, se entenderán referidas a la Unidad de Medida y Actualización que deberá ser utilizada como unidad de cuenta, índice, base, medida o referencia para determinar la cuantía del pago de las obligaciones y supuestos previstos en las leyes del Estado de Veracruz de Ignacio de la Llave, así como en las disposiciones jurídicas que emanen de todas las anteriores.
 

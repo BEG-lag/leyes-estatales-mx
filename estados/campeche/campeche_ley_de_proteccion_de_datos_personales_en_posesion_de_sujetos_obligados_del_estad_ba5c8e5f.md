@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-10'
 ---
 
 # Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Campeche
@@ -518,7 +519,7 @@ Tratándose de datos personales concernientes a personas fallecidas, la persona 
 
 ###### Artículo 44.
 
-En la acreditación del titular o su representante, el responsable deberá́ seguir las siguientes reglas:
+En la acreditación del titular o su representante, el responsable deberá seguir las siguientes reglas:
 
 I. El titular podrá acreditar su identidad a través de los siguientes medios:
 

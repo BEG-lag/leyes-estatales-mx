@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-04'
 ---
 
 # Ley Estatal del Deporte
@@ -334,7 +335,7 @@ II. Promover y organizar en sus comunidades, actividades físico- deportivas y r
 
 III. Coordinarse con los Organismos Deportivos Municipales, en todas sus promociones de carácter no profesional en el área del deporte y atención a las juventudes;
 
-IV. Facilitar la plena utilización de las instalaciones deportivas, pertenecientes al Municipio, en cuyo caso, la Secretaría de Educación, previo convenio que celebre con el Ayuntamiento de que se trate, podrá verificar el desarrollo de las actividades deportivas que se practiquen en dichas instalaciones y coadyuvar en la programación del uso de las mismas; de tal manera, que en las instalaciones mencionadas, se presten servicios al mayor número de deportistas, aún fuera de los horarios normales de actividades;
+IV. Facilitar la plena utilización de las instalaciones deportivas, pertenecientes al Municipio, en cuyo caso, la Secretaría de Educación, previo convenio que celebre con el Ayuntamiento de que se trate, podrá verificar el desarrollo de las actividades deportivas que se practiquen en dichas instalaciones y coadyuvar en la programación del uso de las mismas; de tal manera, que en las instalaciones mencionadas, se presten servicios al mayor número de deportistas, aún fuera de los horarios normales de actividades;
 
 V. Llevar un registro de las instalaciones deportivas de su Municipio, así como su estado de mantenimiento y conservación;
 
@@ -574,7 +575,7 @@ c) Organismos deportivos municipales;
 
 d) Instituciones educativas;
 
-e) La o el deportista individual, cuya actividad deportiva esté amparada en esta Ley; y
+e) La o el deportista individual, cuya actividad deportiva esté amparada en esta Ley; y
 
 f) Directivos, jueces, árbitros y organizadores de competencias deportivas que estén dentro del ámbito de aplicación de esta Ley.
 
@@ -664,7 +665,7 @@ Los responsables de las instalaciones deportivas inscritas en el Registro Estata
 
 ###### Artículo 38.
 
-La persona Titular del Poder Ejecutivo del Estado, a través de la Secretaría de Educación de la Entidad, hará más eficiente el uso de las instalaciones deportivas del Estado, de acuerdo a lo dispuesto por la fracción IV del artículo 21 de la presente Ley; programando su uso de tal manera, que presten servicio al mayor número de deportistas, aún fuera del horario normal de actividades.
+La persona Titular del Poder Ejecutivo del Estado, a través de la Secretaría de Educación de la Entidad, hará más eficiente el uso de las instalaciones deportivas del Estado, de acuerdo a lo dispuesto por la fracción IV del artículo 21 de la presente Ley; programando su uso de tal manera, que presten servicio al mayor número de deportistas, aún fuera del horario normal de actividades.
 
 *Título adicionado el 05/ene/2001.*
 
@@ -712,7 +713,9 @@ Los responsables de las instalaciones deportivas públicas deberán tramitar su 
 
 La Secretaría de Educación, previo convenio que celebre con el Ayuntamiento correspondiente, realizará visitas anuales y en su caso, procederá a la clausura de aquellas instalaciones deportivas que no cumplan con los requisitos establecidos.
 
-(Del Decreto del H. Congreso que expide la Ley Estatal del Deporte, publicado en el Periódico Oficial el 21 de febrero de 1997, Número 8, Cuarta sección, Tomo CCLXII).
+## TRANSITORIOS
+
+**(Del Decreto del H. Congreso que expide la Ley Estatal del Deporte, publicado en el Periódico Oficial el 21 de febrero de 1997, Número 8, Cuarta sección, Tomo CCLXII).**
 
 Primero. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -746,7 +749,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintiún días del mes de julio de dos mil dieciséis. El Gobernador Constitucional del Estado. C. RAFAEL MORENO VALLE ROSAS. Rúbrica. El Secretario General de Gobierno. C. DIÓDORO HUMBERTO CARRASCO ALTAMIRANO. Rúbrica. La Secretaria de Educación Pública. C. PATRICIA GABRIELA VÁZQUEZ DEL MERCADO HERRERA. Rúbrica.
 
-y adiciona diversas disposiciones del Código Penal del Estado Libre y Soberano de Puebla, y de la Ley Estatal del Deporte, en materia de “Violencia en Eventos Deportivos o de Espectáculos”; publicado en el Periódico Oficial del Estado de Puebla el día jueves 4 de agosto de 2016, Número 4, Tercera sección, Tomo CDXCVI).
+y adiciona diversas disposiciones del Código Penal del Estado Libre y Soberano de Puebla, y de la Ley Estatal del Deporte, en materia de “Violencia en Eventos Deportivos o de Espectáculos”; publicado en el Periódico Oficial del Estado de Puebla el día jueves 4 de agosto de 2016, Número 4, Tercera sección, Tomo CDXCVI).
 
 PRIMERO. El presente Decreto, entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Estado.
 

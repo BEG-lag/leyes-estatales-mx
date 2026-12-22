@@ -8,7 +8,7 @@ articles: 7
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20para%20la%20Protecci%C3%B3n%20de%20los%20no%20Fumadores%20del%20Congreso%20del%20Estado%20de%20Jalisco.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2011-02-03'
 ---

@@ -3,9 +3,10 @@ title: Ley que declara el día 05 de junio de cada año, como un día de luto es
 slug: sonora_ley_que_declara_el_dia_05_de_junio_de_cada_ano_como_un_dia_de_luto_estatal_en_me_85eff0c2
 kind: ley
 jurisdiction: Sonora
-last_reform: '2010-06-02'
+last_reform: '2009-07-09'
 articles: 1
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/10sTTM4TliZAHS6Y_eaRrooEOPejvDnc.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: publicado

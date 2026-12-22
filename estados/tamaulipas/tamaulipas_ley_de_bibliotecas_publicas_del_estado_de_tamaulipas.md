@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-08-25'
 ---
 
 # Ley de Bibliotecas Públicas del Estado de Tamaulipas
@@ -328,7 +329,7 @@ Decreto No. LXII-575, del 22 de abril de 2015.
 
 Anexo al P.O. No. 62, del 26 de mayo de 2015.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. 66-1375, DEL 18 DE AGOSTO DEL 2026 Y PUBLICADO EN EL PERIÓDICO OFICIAL ANEXO No. 101, DEL 25 DE AGOSTO DE 2026.
 

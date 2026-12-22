@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2008-12-20'
 ---
 
 # Ley de Arancelaria de los Abogados en el Estado de Colima

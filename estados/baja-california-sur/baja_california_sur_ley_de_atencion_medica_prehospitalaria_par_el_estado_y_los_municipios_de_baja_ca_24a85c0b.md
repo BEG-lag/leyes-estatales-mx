@@ -1,5 +1,5 @@
 ---
-title: Ley de Atención Médica Prehospitalaria par el Estado y los Municipios de Baja Califnria Sur
+title: Ley de Atención Médica Prehospitalaria para el Estado y los Municipios de Baja California Sur
 slug: baja_california_sur_ley_de_atencion_medica_prehospitalaria_par_el_estado_y_los_municipios_de_baja_ca_24a85c0b
 kind: ley
 jurisdiction: Baja California Sur
@@ -12,7 +12,7 @@ audit: publicado
 audit_date: '2026-12-19'
 ---
 
-# Ley de Atención Médica Prehospitalaria par el Estado y los Municipios de Baja Califnria Sur
+# Ley de Atención Médica Prehospitalaria para el Estado y los Municipios de Baja California Sur
 
 ### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 

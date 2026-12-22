@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-07-28'
 ---
 
 # Ley para la Protección y Atención del Migrante y sus Familias del Estado de Guanajuato

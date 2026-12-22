@@ -6,10 +6,12 @@ jurisdiction: Sonora
 last_reform: '2025-06-23'
 articles: 11
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2025/07/LhfJ7tXXJfAQBjl5HNZi9_EZCC4ZR7f.docx
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-06-23'
 ---
 
 # Ley Que Instituye la Presea del Poderío de las Mujeres Sonorenses
@@ -142,7 +144,7 @@ La entrega de preseas se realizará a más tardar en la segunda sesión ordinari
 
 ARTÍCULO CUARTO.- El Congreso del Estado, deberá considerar dentro de su presupuesto para el ejercicio fiscal 2021, una partida suficiente para los gastos de las preseas y estímulos económicos a las mujeres galardonadas.
 
-TRANSITORIO DEL DECRETO 43
+**TRANSITORIO DEL DECRETO 43**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -152,7 +154,7 @@ LEY 248.- B.O. No. 17 Sección III, de fecha 01 de marzo de 2021.
 
 Decreto No. 43; B.O. 50, sección IV, de fecha 23 de junio de 2025, que reforman el párrafo segundo y las fracciones IV, IX y X del artículo 1, el párrafo primero del artículo 3, el párrafo primero del artículo 4, el artículo 5, el párrafo primero y las fracciones I, II y III del artículo 6, las fracciones V y VI y el párrafo tercero del artículo 7, el párrafo primero del artículo 9 y el artículo 11; y se adicionan las fracciones XI y XII al artículo 1; un segundo párrafo al artículo 3, los párrafos segundo y tercero al artículo 4, un segundo párrafo al artículo 6 y un cuarto párrafo al artículo 7.
 
-Í N D I C E
+ÍNDICE
 
 LEY 5
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Coahuila de Zaragoza
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
+audit_note: 'Es posible que ya no rija: una ley del mismo nombre (decreto 117, Periódico Oficial, 12-11-2024), que no está en este acervo, abrogó la publicada el 14-12-2018, y este texto es del 27-03-2020. Confirma cuál rige.'
 ---
 
 # Ley en Materia de Desaparición de Personas para el Estado de Coahuila de Zaragoza

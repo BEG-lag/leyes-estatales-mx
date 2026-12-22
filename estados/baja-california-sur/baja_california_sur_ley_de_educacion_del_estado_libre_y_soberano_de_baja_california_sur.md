@@ -870,7 +870,7 @@ VII. Hacer del conocimiento de las autoridades competentes las conductas que pue
 
 VIII. Realizar campañas, mediante el uso de las tecnologías de la información, comunicación, conocimiento y aprendizaje digital, que concienticen sobre la importancia de una convivencia libre de violencia o maltrato, ya sea psicológico, físico o cibernético, en los ámbitos familiar, comunitario, escolar y social, y
 
-IX. Elaborar y difundir materiales educativos para la prevención y atención de los tipos y modalidades de maltrato escolar, así́ como coordinar campañas de información sobre las mismas.
+IX. Elaborar y difundir materiales educativos para la prevención y atención de los tipos y modalidades de maltrato escolar, así como coordinar campañas de información sobre las mismas.
 
 ###### Artículo 81.
 
@@ -1030,7 +1030,7 @@ Las autoridades educativas estatal y municipales atenderán de manera prioritari
 
 En materia de inclusión se realizarán acciones, de manera gradual, orientadas a identificar, prevenir y reducir las barreras que limitan el acceso, permanencia, participación y aprendizaje de todos los educandos que mejoren las condiciones para la infraestructura educativa.
 
-A partir de los programas que emita la Federación, se garantizará la existencia de baños y de agua potable para consumo humano con suministro continuo en cada inmueble de uso escolar público conforme a los lineamientos que emita la Secretaría de Salud en coordinación con la autoridad educativa federal, así como de espacios para la activación física, la recreación, la práctica del deporte y la educación física.
+A partir de los programas que emita la Federación, se garantizará la existencia de baños y de agua potable para consumo humano con suministro continuo en cada inmueble de uso escolar público conforme a los lineamientos que emita la Secretaría de Salud en coordinación con la autoridad educativa federal, así como de espacios para la activación física, la recreación, la práctica del deporte y la educación física.
 
 ###### Artículo 98.
 
@@ -1038,7 +1038,7 @@ La Secretaría, a través de la instancia que determine, realizará las activida
 
 ###### Artículo 99.
 
-La Secretaría, en el ámbito de sus respectiva competencia, deberá́ desarrollar la planeación financiera y administrativa que contribuya a optimizar los recursos en materia de espacios educativos al servicio del Sistema Educativo Estatal, realizando las previsiones necesarias para que los recursos económicos destinados para ese efecto, sean prioritarios y oportunos, y las respectivas obligaciones se atiendan de manera gradual y progresiva, de acuerdo con la disponibilidad presupuestal, debiendo establecer las condiciones fiscales, presupuestales, administrativas y jurídicas para facilitar y fomentar la inversión en la materia.
+La Secretaría, en el ámbito de sus respectiva competencia, deberá desarrollar la planeación financiera y administrativa que contribuya a optimizar los recursos en materia de espacios educativos al servicio del Sistema Educativo Estatal, realizando las previsiones necesarias para que los recursos económicos destinados para ese efecto, sean prioritarios y oportunos, y las respectivas obligaciones se atiendan de manera gradual y progresiva, de acuerdo con la disponibilidad presupuestal, debiendo establecer las condiciones fiscales, presupuestales, administrativas y jurídicas para facilitar y fomentar la inversión en la materia.
 
 Asimismo, promoverán mecanismos para acceder a fuentes alternas de financiamiento conforme lo establezcan las disposiciones aplicables.
 
@@ -1056,7 +1056,7 @@ Los colores que se utilicen en los inmuebles destinados al servicio público edu
 
 Los planteles educativos de cualquier nivel que formen parte del Sistema Educativo Estatal no deberán consignar los nombres de los funcionarios públicos y representantes populares durante el desempeño de su encargo, el de sus cónyuges o parientes hasta el segundo grado, ni el de los representantes sindicales del magisterio en funciones o por haber ocupado cargos de representación gremial.
 
-La Secretaría será la facultada para establecer las denominaciones oficiales de los planteles públicos del Sistema Educativo Estatal y deberá́ hacer referencia a los valores nacionales, maestros eméritos o nombres de personas ameritadas a quienes la Nación o el Estado de Baja California Sur deba exaltar para engrandecer, nuestra esencia popular y los símbolos patrios.
+La Secretaría será la facultada para establecer las denominaciones oficiales de los planteles públicos del Sistema Educativo Estatal y deberá hacer referencia a los valores nacionales, maestros eméritos o nombres de personas ameritadas a quienes la Nación o el Estado de Baja California Sur deba exaltar para engrandecer, nuestra esencia popular y los símbolos patrios.
 
 ### Título Séptimo · De la mejora continua de la educación
 
@@ -1654,7 +1654,7 @@ Las acciones de vigilancia a las que se refiere el artículo 136 de esta Ley que
 
 ###### Artículo 144.
 
-En contra de las resoluciones emitidas por las autoridades educativas en materia de autorización y reconocimiento de validez oficial de estudios y los trámites y procedimientos relacionados con los mismos, con fundamento en las disposiciones de esta Ley y las normas que de ella deriven, el afectado podrá́ optar entre interponer el recurso de revisión o acudir a la autoridad jurisdiccional que corresponda.
+En contra de las resoluciones emitidas por las autoridades educativas en materia de autorización y reconocimiento de validez oficial de estudios y los trámites y procedimientos relacionados con los mismos, con fundamento en las disposiciones de esta Ley y las normas que de ella deriven, el afectado podrá optar entre interponer el recurso de revisión o acudir a la autoridad jurisdiccional que corresponda.
 
 También podrá interponerse el recurso cuando la autoridad no de respuesta en un plazo de sesenta días hábiles siguientes a la presentación de las solicitudes de autorización o de reconocimiento de validez oficial de estudios.
 
@@ -1674,7 +1674,7 @@ Los procedimientos y trámites que se iniciaron con anterioridad a la entrada en
 
 DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS VEINTICINCO DÍAS DEL MES DE ABRIL DEL AÑO 2024. PRESIDENTA.- DIP. MARÍA LUISA TREJO PIÑUELAS.- Rúbrica. SECRETARIA.- DIP. EUFROCINA LÓPEZ VELASCO.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 3295
 

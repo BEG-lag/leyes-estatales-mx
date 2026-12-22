@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-12-21'
 ---
 
 # Ley de Protección Civil del Estado de Quintana Roo
@@ -1676,9 +1677,9 @@ Diputado Presidente: Diputada Secretaria:
 
 Dr. Salatiel Alvarado Dzul Lic. María Hadad Castillo ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
 
-DECRETO 312 DE LA XII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 22 DE OCTUBRE DE
+DECRETO 312 DE LA XII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 22 DE OCTUBRE DE 2010.
 
-ARTÍCULO TRANSITORIO:
+**ARTÍCULO TRANSITORIO:**
 
 ARTÍCULO ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -1714,7 +1715,7 @@ Lic. José de la Peña Ruíz de Chávez. Lic. Alondra Maribell Herrera Pavón.
 
 DECRETO 267 DE LA XIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 30 DE ABRIL DE 2013.
 
-ARTÍCULO TRANSITORIO:
+**ARTÍCULO TRANSITORIO:**
 
 Único.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -1736,9 +1737,9 @@ Salón de Sesiones del Honorable Poder Legislativo, en la ciudad de Chetumal, de
 
 Diputado Presidente: Diputada Secretaria:
 
-C. Emiliano Vladimir Ramos Hernández. C. Eugenia Guadalupe Solís Salazar. DECRETO 341 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 09 DE AGOSTO DE
+C. Emiliano Vladimir Ramos Hernández. C. Eugenia Guadalupe Solís Salazar. DECRETO 341 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 09 DE AGOSTO DE 2019.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ÚNICO. El presente Decreto entrará en vigor el mismo día de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-09-19'
 ---
 
 # Ley de los Derechos de las Personas Adultas Mayores del Estado de Jalisco
@@ -742,7 +743,7 @@ Juan Enrique Ibarra Pedroza
 
 Secretario General de Gobierno
 
-ARTÍCULO TRANSITORIO DEL DECRETO 30232/LXIV/26
+**ARTÍCULO TRANSITORIO DEL DECRETO 30232/LXIV/26**
 
 ÚNICO. El presente Decreto entrará en vigor a los ciento ochenta días siguientes a su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

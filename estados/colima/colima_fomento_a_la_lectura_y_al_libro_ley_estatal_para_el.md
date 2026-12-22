@@ -4,12 +4,13 @@ slug: colima_fomento_a_la_lectura_y_al_libro_ley_estatal_para_el
 kind: otro
 jurisdiction: Colima
 last_reform: '2018-03-24'
-articles: 33
+articles: 34
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/fomento_libro_24mar2018.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2006-09-02'
 ---
 
 # Ley Estatal para el Fomento a la Lectura y al Libro
@@ -82,7 +83,9 @@ XV. Promover la creación de bibliotecas digitales en el Estado.
 
 *ADICIONADO DECRETO 259, P.O. 22, SUP. 3, 01 ABRIL 2017*
 
-Artículo 3° BlS.- Las Secretarías de Cultura y de Educación, son las instancias responsables de incentivar y promover la concurrencia, vinculación y congruencia de los programas y acciones de los distintos órdenes de gobierno, con base en los objetivos, estrategias y prioridades de la política estatal de fomento a la lectura y el libro.
+###### Artículo 3° BlS.
+
+Las Secretarías de Cultura y de Educación, son las instancias responsables de incentivar y promover la concurrencia, vinculación y congruencia de los programas y acciones de los distintos órdenes de gobierno, con base en los objetivos, estrategias y prioridades de la política estatal de fomento a la lectura y el libro.
 
 ###### Artículo 4°.
 

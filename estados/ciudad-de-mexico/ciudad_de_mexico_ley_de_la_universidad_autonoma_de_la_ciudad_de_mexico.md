@@ -8,11 +8,31 @@ articles: 30
 source: https://www.congresocdmx.gob.mx/archivo-a31d964c17893a383c03f9708b66b3cac740fa56.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2014-11-28'
+pending_reforms:
+- published: '2026-07-13'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-14'
+  articles:
+  - '2'
+  - '4'
+  - '17'
+  - '22'
+  - '23'
+  - '24'
+  - '27'
+  - '31'
+  - '32'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 13-07-2026 que este texto no incluye.
 ---
 
 # Ley de la Universidad Autónoma de la Ciudad de México
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO I · Naturaleza y Objetivo de la Universidad
 
 ###### Artículo 1.
 
@@ -64,7 +84,7 @@ XIII. Ejercer su presupuesto; y
 
 XIV. Las demás que se deriven de esta Ley, sus estatutos y reglamentos.
 
-C A P Í T U L O I I D e l a C o m u n i d a d U n i v e r s i t a r i a
+#### CAPÍTULO II · De la Comunidad Universitaria
 
 ###### Artículo 5.
 
@@ -122,9 +142,9 @@ VII. Todo miembro del personal académico tiene el derecho de participar en los 
 
 VIII. Todo miembro del personal académico podrá proponer a los órganos colegiados competentes proyectos de investigación, docencia, difusión, extensión y cooperación. La aprobación de estos proyectos dependerá, exclusivamente, de que cumplan los criterios académicos generales establecidos por los órganos competentes, de su pertinencia –en términos del proyecto educativo y cultural de la Universidad–, y de que la institución disponga de los medios necesarios para ejecutarlos.
 
-T Í T U L O S E G U N D O L A A U T O N O M Í A A C A D É M I C A
+### TÍTULO SEGUNDO · LA AUTONOMÍA ACADÉMICA
 
-C A P Í T U L O I D e l a C a l i d a d y R e s p o n s a b i l i d a d A c a d é m i c a
+#### CAPÍTULO I · De la Calidad y Responsabilidad Académica
 
 ###### Artículo 8.
 
@@ -142,7 +162,7 @@ La Universidad debe cumplir con los requerimientos necesarios para lograr su ing
 
 Las actividades docentes, de investigación y desarrollo, difusión y extensión académicas de la Universidad serán conocidas por el Consejo Social Consultivo, cuya composición será definida en el Estatuto General Orgánico. Este Consejo deberá conocer los resultados de las auto evaluaciones que efectúen las diferentes instancias universitarias, y colaborar con ellas proponiendo, con base en dichas auto evaluaciones, acciones que contribuyan tanto al mejoramiento de la calidad y cobertura de los servicios, como a la satisfacción de las necesidades sociales.
 
-C A P Í T U L O I I D e l a C e r t i f i c a c i ó n A c a d é m i c a
+#### CAPÍTULO II · De la Certificación Académica
 
 ###### Artículo 12.
 
@@ -162,9 +182,9 @@ III. En su caso, la especialidad o especialidades cursadas por el interesado.
 
 El otorgamiento de certificados, diplomas, títulos, grados y reconocimientos tendrá como condición ineludible y única la demostración de los conocimientos y competencias que dichos instrumentos amparen.
 
-T Í T U L O T E R C E R O E L G O B I E R N O U N I V E R S I T A R I O
+### TÍTULO TERCERO · EL GOBIERNO UNIVERSITARIO
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 15.
 
@@ -240,9 +260,9 @@ El Consejo Universitario debe cuidar, al expedir las normas de su competencia, q
 
 La estructura académica de la Universidad que defina el Consejo Universitario en el Estatuto General Orgánico estará compuesta por instancias colegiadas que, además de constituir espacios adecuados para el trabajo interdisciplinario, integren la docencia con la investigación, la difusión, la extensión y la cooperación.
 
-T Í T U L O C U A R T O D I S P O S I C I O N E S A D M I N I S T R A T I V A S
+### TÍTULO CUARTO · DISPOSICIONES ADMINISTRATIVAS
 
-C A P Í T U L O I D e l P a t r i m o n i o d e l a U n i v e r s i d a d
+#### CAPÍTULO I · Del Patrimonio de la Universidad
 
 ###### Artículo 21.
 
@@ -270,7 +290,7 @@ VIII. El importe de participaciones de impuestos o derechos que se le asignen co
 
 IX. El patrimonio que se le asigne de cualquier otra manera legal.
 
-C A P Í T U L O I I D e l F i n a n c i a m i e n t o P ú b l i c o d e l a U n i v e r s i d a d
+#### CAPÍTULO II · Del Financiamiento Público de la Universidad
 
 ###### Artículo 23.
 
@@ -294,13 +314,13 @@ En tanto que institución pública del Estado los servicios educativos que la Un
 
 La Universidad elaborará anualmente su proyecto de presupuesto de egresos, atendiendo la previsión de ingresos que la Secretaría de Finanzas del Gobierno del Distrito Federal le comunique y las metas establecidas en su plan de desarrollo.
 
-C A P Í T U L O I I I D e l a s R e l a c i o n e s L a b o r a l e s
+#### CAPÍTULO III · De las Relaciones Laborales
 
 ###### Artículo 28.
 
 Las relaciones laborales entre la Universidad y su personal académico y administrativo estarán sujetas a lo establecido en la Constitución y cumplirán con lo establecido en el apartado “A” del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos y la Ley Federal del Trabajo.
 
-C A P Í T U L O I V R e n d i c i ó n d e C u e n t a s
+#### CAPÍTULO IV · Rendición de Cuentas
 
 ###### Artículo 29.
 
@@ -398,7 +418,7 @@ PRIMERO.- Remítase al Jefe de Gobierno para su promulgación y publicación en 
 
 SEGUNDO.- El presente decreto entrara en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal.
 

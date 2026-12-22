@@ -3,7 +3,6 @@ title: Ley de Amnistiá para el Estado de Tlaxcala
 slug: tlaxcala_ley_de_amnistia_para_el_estado_de_tlaxcala
 kind: ley
 jurisdiction: Tlaxcala
-last_reform: '2021-05-28'
 articles: 12
 source: https://congresodetlaxcala.gob.mx/archivo/leyes2020/doc/9_Ley_de_Amnistia_.docx
 publisher: H. Congreso del Estado de Tlaxcala

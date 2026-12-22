@@ -3,7 +3,7 @@ title: Ley de Igualdad entre Mujeres y Hombres del Estado de Chihuahua
 slug: chihuahua_ley_de_igualdad_entre_mujeres_y_hombres_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2024-11-23'
+last_reform: '2026-08-08'
 articles: 50
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/538.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -660,7 +660,7 @@ Publicado en el Periódico Oficial del Estado No. 14 del 18 de febrero de 2017
 
 ARTÍCULO SEGUNDO.- Se reforma la Ley de Igualdad entre Mujeres y Hombres del Estado de Chihuahua, expedida mediante el Decreto No. 984/09 I P.O., en sus artículos 4; 7, párrafo primero; 8, párrafo primero; 17, 18, 20; 21, párrafo primero; 22, párrafo primero; 23, 38, 40 y 41.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -728,6 +728,6 @@ TÍTULO VI CAPÍTULO PRIMERO DE LAS RESPONSABILIDADES | 44
 
 TRANSITORIO | ÚNICO
 
-TRANSITORIOS DEL DEC. 1384-2013 XIV P.E. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DEC. 1384-2013 XIV P.E. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0215/2016 I P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0215/2016 I P.O. | DEL PRIMERO AL TERCERO**

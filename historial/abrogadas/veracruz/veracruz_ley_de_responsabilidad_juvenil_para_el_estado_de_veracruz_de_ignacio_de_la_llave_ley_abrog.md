@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2016-06-16'
 audit_note: Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes (DOF 2016-06-16) abrogó las leyes locales de esta materia. Puede seguir rigiendo asuntos anteriores.
 numbering_gaps:
   missing: 1
@@ -1855,13 +1856,13 @@ Primero. El presente Decreto entrará en vigor al día siguiente de su publicaci
 
 Segundo. Se deroga cualquier disposición que contravenga el presente Decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO POR EL QUE SE EXPIDE LA LEY NACIONAL DEL SISTEMA INTEGRAL DE JUSTICIA PENAL PARA ADOLESCENTES, PUBLICADO EN EL DIARIO OFICIAL DE LA FEDERACIÓN EL DIECISEIS DE JUNIO DE DOS MIL DIECISEIS Y QUE ABROGA LA PRESENTE LEY \* Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO POR EL QUE SE EXPIDE LA LEY NACIONAL DEL SISTEMA INTEGRAL DE JUSTICIA PENAL PARA ADOLESCENTES, PUBLICADO EN EL DIARIO OFICIAL DE LA FEDERACIÓN EL DIECISEIS DE JUNIO DE DOS MIL DIECISEIS Y QUE ABROGA LA PRESENTE LEY \* Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.**
 
 ENRIQUE PEÑA NIETO, Presidente de los Estados Unidos Mexicanos, a sus habitantes sabed: Que el Honorable Congreso de la Unión, se ha servido dirigirme el siguiente
 
 DECRETO
 
-"EL CONGRESO GENERAL DE LOS ESTADOS UNIDOS MEXICANOS, D E C R E T A SE EXPIDE LA LEY NACIONAL DEL SISTEMA INTEGRAL DE JUSTICIA PENAL PARA ADOLESCENTES Artículo Único. Se expide la Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes.
+"EL CONGRESO GENERAL DE LOS ESTADOS UNIDOS MEXICANOS, DECRETA SE EXPIDE LA LEY NACIONAL DEL SISTEMA INTEGRAL DE JUSTICIA PENAL PARA ADOLESCENTES Artículo Único. Se expide la Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes.
 
 Artículo 1 al 266. ………..
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-12-04'
 ---
 
 # Ley de Servicios de Seguridad Privada para el Estado de San Luis Potosi
@@ -22,7 +23,7 @@ Las disposiciones de esta Ley son de orden público e interés social y de obser
 
 *REFORMADO EN EL P.O. DEL EDO. EL 04 DE DICIEMBRE DE 2024*
 
-Los servicios tendrán como eje central a la persona y sus derechos humanos, observando y respetando el ejercicio de los derechos de ciudadanía con perspectiva de género, las libertades y los derechos fundamentales, así como el fomento de una cultura de paz.
+Los servicios tendrán como eje central a la persona y sus derechos humanos, observando y respetando el ejercicio de los derechos de ciudadanía con perspectiva de género, las libertades y los derechos fundamentales, así como el fomento de una cultura de paz.
 
 ###### ARTICULO 2°.
 
@@ -458,7 +459,7 @@ Los prestadores de servicios estarán obligados a capacitar a su personal operat
 
 *REFORMADO EN EL P.O. DEL EDO. EL 04 DE DICIEMBRE DE 2024*
 
-El reglamento establecerá los tiempos, formas y plazos para ello. La capacitación que se imparta será acorde a las modalidades en que se autorice el servicio, y tendrá como fin que el personal operativo se conduzca bajo los principios de legalidad, objetividad, eficiencia, profesionalismo y respeto a los derechos humanos, previstos en la Ley del Sistema de Seguridad Pública del Estado de San Luis Potosí.
+El reglamento establecerá los tiempos, formas y plazos para ello. La capacitación que se imparta será acorde a las modalidades en que se autorice el servicio, y tendrá como fin que el personal operativo se conduzca bajo los principios de legalidad, objetividad, eficiencia, profesionalismo y respeto a los derechos humanos, previstos en la Ley del Sistema de Seguridad Pública del Estado de San Luis Potosí.
 
 ###### ARTICULO 37.
 

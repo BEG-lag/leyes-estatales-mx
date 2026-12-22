@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-05-14'
 numbering_gaps:
   missing: 2
   duplicated: 0
@@ -1101,7 +1102,7 @@ ARTURO ZAMORA JIMÉNEZ
 
 (RÚBRICA)
 
-TRANSITORIOS DEL DECRETO 28805/LXIII/22
+**TRANSITORIOS DEL DECRETO 28805/LXIII/22**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

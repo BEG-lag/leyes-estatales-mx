@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-12-05'
 ---
 
 # Ley de Derechos, Cultura y Desarrollo de los Pueblos y Comunidades Indígenas del Estado de Puebla
@@ -187,6 +188,8 @@ De igual forma se establecerán las condiciones necesarias para que las mujeres 
 Asimismo, el estado garantizará a las niñas, adolescentes y mujeres indígenas los principios y mecanismos para el pleno acceso a una vida libre de violencia, a través de sus instituciones competentes.
 
 *Denominación reformada el 5/dic/2023.*
+
+*Párrafo reformado el 5/dic/2023.*
 
 *Párrafo adicionado el 13/abr/2018.*
 
@@ -948,7 +951,9 @@ Las relaciones laborales entre el Organismo y sus trabajadores, se regirán por 
 
 La vigilancia del Instituto estará a cargo de un Órgano Interno de Control, designado por la Secretaría de la Función Pública, quien tendrá las facultades que le otorgan la Ley de Entidades Paraestatales del Estado de Puebla y las demás disposiciones aplicables.
 
-(Del DECRETO del Honorable Congreso del Estado, que expide la LEY DE DERECHOS, CULTURA Y DESARROLLO DE LOS PUEBLOS Y COMUNIDADES INDÍGENAS DEL ESTADO DE PUEBLA, publicado en el Periódico Oficial del Estado, el lunes 24 de enero de 2011, Número 10, Cuarta Sección, Tomo CDXXIX).
+## TRANSITORIOS
+
+**(Del DECRETO del Honorable Congreso del Estado, que expide la LEY DE DERECHOS, CULTURA Y DESARROLLO DE LOS PUEBLOS Y COMUNIDADES INDÍGENAS DEL ESTADO DE PUEBLA, publicado en el Periódico Oficial del Estado, el lunes 24 de enero de 2011, Número 10, Cuarta Sección, Tomo CDXXIX).**
 
 ARTÍCULO PRIMERO.-La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -988,7 +993,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintisiete días del mes de julio de dos mil dieciocho. El Gobernador Constitucional del Estado. C. JOSÉ ANTONIO GALI FAYAD. Rúbrica. El Secretario General de Gobierno. C. DIÓDORO HUMBERTO CARRASCO ALTAMIRANO. Rúbrica. El Secretario de Cultura y Turismo. C. ROBERTO TRAUWITZ ECHEGUREN. Rúbrica. La Secretaria de Salud. C. ARELY SÁNCHEZ NEGRETE. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 12 de la Ley de Derechos, Cultura y Desarrollo de los Pueblos y Comunidades Indígenas del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 13 de marzo de 2019, Número 9, Tercera Sección, Tomo DXXVII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 12 de la Ley de Derechos, Cultura y Desarrollo de los Pueblos y Comunidades Indígenas del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 13 de marzo de 2019, Número 9, Tercera Sección, Tomo DXXVII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -998,7 +1003,7 @@ EL GOBERNADOR INTERINO hará publicar y cumplir la presente disposición. Dada e
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los seis días del mes de marzo de dos mil diecinueve. El Gobernador Interino del Estado Libre y Soberano de Puebla. C. GUILLERMO PACHECO PULIDO. Rúbrica. El Secretario General de Gobierno. C. FERNANDO LUIS MANZANILLA PRIETO. Rúbrica. El Secretario de Desarrollo Social. C. MARIO MONTERROSAS ALONSO. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona un último párrafo al artículo 10 de la Ley de Derechos, Cultura y Desarrollo de los Pueblos y Comunidades Indígenas del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 26 de noviembre de 2019, Número 16, Tercera Sección, Tomo DXXXV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona un último párrafo al artículo 10 de la Ley de Derechos, Cultura y Desarrollo de los Pueblos y Comunidades Indígenas del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 26 de noviembre de 2019, Número 16, Tercera Sección, Tomo DXXXV).**
 
 PRIMERO. Publíquese el presente Decreto en el Periódico Oficial del Estado.
 
@@ -1010,7 +1015,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintisiete días del mes de septiembre de dos mil diecinueve. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. El Secretario de Gobernación. CIUDADANO FERNANDO LUIS MANZANILLA PRIETO. Rúbrica. El Secretario de Cultura. CIUDADANO JULIO GLOCKNER ROSSAINZ. Rúbrica. El Secretario de Educación. CIUDADANO MELITÓN LOZANO PÉREZ. Rúbrica. La Secretaria de Igualdad Sustantiva. CIUDADANA MÓNICA DÍAZ DE RIVERA ÁLVAREZ. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el primer párrafo del artículo 10, el artículo 12, y las fracciones I, II, V y VI del artículo 33; y adiciona las fracciones VII a la X al artículo 33, todos de la Ley de Derechos, Cultura y Desarrollo de los Pueblos y Comunidades Indígenas del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 26 de noviembre de 2019, Número 16, Tercera Sección, Tomo DXXXV). PRIMERO. Publíquese el presente Decreto en el Periódico Oficial del Estado.
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el primer párrafo del artículo 10, el artículo 12, y las fracciones I, II, V y VI del artículo 33; y adiciona las fracciones VII a la X al artículo 33, todos de la Ley de Derechos, Cultura y Desarrollo de los Pueblos y Comunidades Indígenas del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 26 de noviembre de 2019, Número 16, Tercera Sección, Tomo DXXXV). PRIMERO. Publíquese el presente Decreto en el Periódico Oficial del Estado.**
 
 SEGUNDO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1040,7 +1045,7 @@ NOVENO. El Titular del Poder Ejecutivo expedirá el Reglamento Interior del Inst
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los nueve días del mes de diciembre de dos mil diecinueve. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. El Secretario de Gobernación. CIUDADANO FERNANDO LUIS MANZANILLA PRIETO. Rúbrica. La Secretaria de Planeación y Finanzas. CIUDADANA MARÍA TERESA CASTRO CORRO. Rúbrica. El Secretario de Trabajo. CIUDADANO ABELARDO CUÉLLAR DELGADO. Rúbrica. La Secretaria de Economía. CIUDADANA OLIVIA SALOMÓN VIBALDO. Rúbrica. El Secretario de Cultura. CIUDADANO JULIO GLOCKNER ROSSAINZ. Rúbrica. La Secretaria de Turismo. CIUDADANA MARÍA DE LOS ÁNGELES FABIANA BRISEÑO SUÁREZ. Rúbrica. La Secretaria de Desarrollo Rural. CIUDADANA ANA LAURA ALTAMIRANO PÉREZ. Rúbrica. El Secretario de Infraestructura. CIUDADANO JUAN DANIEL GÁMEZ MURILLO. Rúbrica. El Secretario de Salud. CIUDADANO JORGE HUMBERTO URIBE TÉLLEZ. Rúbrica. El Secretario de Educación. CIUDADANO MELITÓN LOZANO PÉREZ. Rúbrica. La Secretaria de Bienestar. CIUDADANA LIZETH SÁNCHEZ GARCÍA. Rúbrica. La Secretaria de Medio Ambiente, Desarrollo Sustentable y Ordenamiento Territorial. CIUDADANA BEATRIZ MANRIQUE GUEVARA. Rúbrica. La Secretaria de Igualdad Sustantiva. CIUDADANA MÓNICA AUGUSTA DÍAZ DE RIVERA ÁLVAREZ. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción XLI del artículo 85 de la Ley de Derechos, Cultura y Desarrollo de los Pueblos y Comunidades Indígenas del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 8 de noviembre de 2021, Número 5, Segunda Sección, Tomo DLIX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción XLI del artículo 85 de la Ley de Derechos, Cultura y Desarrollo de los Pueblos y Comunidades Indígenas del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 8 de noviembre de 2021, Número 5, Segunda Sección, Tomo DLIX).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-04'
 ---
 
 # Ley de Defensoría Pública del Estado de Veracruz de Ignacio de la Llave
@@ -342,7 +343,7 @@ Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la
 
 Residencia del Poder Ejecutivo Estatal, a los trece días del mes de marzo del año dos mil trece.
 
-A t e n t a m e n t e Sufragio efectivo. No reelección
+Atentamente Sufragio efectivo. No reelección
 
 Dr. Javier Duarte de Ochoa Gobernador del Estado Rúbrica.
 

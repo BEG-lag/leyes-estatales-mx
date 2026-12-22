@@ -4,12 +4,16 @@ slug: veracruz_codigo_de_procedimientos_administrativos_para_el_estado_de_veracr
 kind: codigo
 jurisdiction: Veracruz
 last_reform: '2025-02-04'
-articles: 392
+articles: 393
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/CPADMINISTRATIVOS04022025.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-02-04'
+numbering_gaps:
+  missing: 0
+  duplicated: 1
 ---
 
 # Código de Procedimientos Administrativos para el Estado de Veracruz de Ignacio de la Llave
@@ -2604,7 +2608,9 @@ En caso de que, a juicio de la autoridad que reciba la solicitud, sea necesaria 
 
 La Secretaría estará facultada en todo momento para revisar y, en su caso, validar los avalúos que hayan sido presentados por los solicitantes, pudiendo requerir la práctica de uno nuevo con cargo al deudor, en caso de que cuente con elementos suficientes para determinar que el avalúo presentado no refleja el valor real del bien.
 
-Artículo 259 O. Si a juicio de la autoridad, la solicitud no cumple total o parcialmente con los requisitos y condiciones necesarias para la aceptación de la dación propuesta, ya sea por no reunir los elementos esenciales o documentales para su procedencia o porque los bienes o servicios propuestos no sean de fácil realización o, en su caso, no sean aprovechables o de utilidad para los servicios públicos del Estado, se dictará resolución negando la solicitud de dación propuesta, notificándola al interesado para los efectos legales correspondientes.
+###### Artículo 259 O.
+
+Si a juicio de la autoridad, la solicitud no cumple total o parcialmente con los requisitos y condiciones necesarias para la aceptación de la dación propuesta, ya sea por no reunir los elementos esenciales o documentales para su procedencia o porque los bienes o servicios propuestos no sean de fácil realización o, en su caso, no sean aprovechables o de utilidad para los servicios públicos del Estado, se dictará resolución negando la solicitud de dación propuesta, notificándola al interesado para los efectos legales correspondientes.
 
 Si del análisis de la documentación presentada, se determina que el deudor tiene capacidad económica para cubrir una parte del adeudo con numerario, la Secretaría podrá resolver que una parte del mismo se cubra en efectivo y la diferencia con la dación de bienes o servicios en pago, indicando las circunstancias que tomó en cuenta para emitir esta resolución.
 
@@ -3346,7 +3352,7 @@ El acuerdo en el que se conceda la suspensión del acto impugnado, surtirá sus 
 
 *REFORMADO, SEGUNDO PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
 
-El acuerdo en que se niegue la suspensión dejará expedita la facultad de la autoridad demandada para la ejecución del acto impugnado, aun cuando se interponga el recurso de reclamación; pero si la Sala Regional Unitaria revoca el acuerdo recurrido y concede la suspensión, ésta surtirá́ sus efectos de manera inmediata.
+El acuerdo en que se niegue la suspensión dejará expedita la facultad de la autoridad demandada para la ejecución del acto impugnado, aun cuando se interponga el recurso de reclamación; pero si la Sala Regional Unitaria revoca el acuerdo recurrido y concede la suspensión, ésta surtirá sus efectos de manera inmediata.
 
 ###### Artículo 311.
 
@@ -3376,7 +3382,7 @@ V. Recusación por causa de impedimento.
 
 *REFORMADO, SEGUNDO PÁRRAFO; G.O. 15 DE NOVIEMBRE DE 2018*
 
-Cuando la promoción del incidente sea frívola e improcedente, con la finalidad de prolongar, dilatar u obstaculizar la substanciación o resolución del procedimiento, se impondrá́ a quien lo promueva una multa de cincuenta hasta cien UMAS. La misma regla se aplicará cuando se trate de la promoción de diligencias, medios de impugnación y en general actuaciones de forma frívola y notoriamente improcedente, cuando éstas obstaculicen innecesariamente el procedimiento, la resolución o la ejecución de la sentencia.
+Cuando la promoción del incidente sea frívola e improcedente, con la finalidad de prolongar, dilatar u obstaculizar la substanciación o resolución del procedimiento, se impondrá a quien lo promueva una multa de cincuenta hasta cien UMAS. La misma regla se aplicará cuando se trate de la promoción de diligencias, medios de impugnación y en general actuaciones de forma frívola y notoriamente improcedente, cuando éstas obstaculicen innecesariamente el procedimiento, la resolución o la ejecución de la sentencia.
 
 *REFORMADO, G.O. 20 DE DICIEMBRE DE 2022*
 
@@ -3572,7 +3578,7 @@ Si dentro de los tres días siguientes a la notificación a los demandados, la s
 
 *REFORMADO, SEGUNDO PÁRRAFO G.O. 20 DE DICIEMBRE DE 2022*
 
-La Sala Regional Unitaria resolverá́ si el demandado ha cumplido con los términos de la sentencia, si no existe defecto o exceso en la ejecución de la misma o si no se ha repetido el acto impugnado; de lo contrario, la requerirá́ para que cumpla la decisión respectiva en un plazo de tres días posteriores al que surta efectos la notificación y previniéndola que, en caso de renuencia, se le impondrá́ una multa de cincuenta hasta mil UMAS. Cuando la naturaleza del acto lo permita, el magistrado comisionará al Secretario de Acuerdos de la referida Sala o al actuario para que dé cumplimiento a la ejecutoria, en caso de que no lo haga la autoridad en ese plazo.
+La Sala Regional Unitaria resolverá si el demandado ha cumplido con los términos de la sentencia, si no existe defecto o exceso en la ejecución de la misma o si no se ha repetido el acto impugnado; de lo contrario, la requerirá para que cumpla la decisión respectiva en un plazo de tres días posteriores al que surta efectos la notificación y previniéndola que, en caso de renuencia, se le impondrá una multa de cincuenta hasta mil UMAS. Cuando la naturaleza del acto lo permita, el magistrado comisionará al Secretario de Acuerdos de la referida Sala o al actuario para que dé cumplimiento a la ejecutoria, en caso de que no lo haga la autoridad en ese plazo.
 
 *REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
 
@@ -3664,7 +3670,7 @@ V. Desechen las pruebas ofrecidas hasta antes de la celebración de la audiencia
 
 ###### Artículo 339.
 
-El recurso de reclamación se interpondrá́ por escrito, con expresión de agravios y acompañando las copias respectivas para cada una de las partes, dentro del plazo de tres días, contados a partir del siguiente al en que surta efectos la notificación del acuerdo recurrido, ante la Sala Regional Unitaria que conozca del juicio.
+El recurso de reclamación se interpondrá por escrito, con expresión de agravios y acompañando las copias respectivas para cada una de las partes, dentro del plazo de tres días, contados a partir del siguiente al en que surta efectos la notificación del acuerdo recurrido, ante la Sala Regional Unitaria que conozca del juicio.
 
 ###### Artículo 340.
 
@@ -3686,7 +3692,7 @@ III. Contra actos de las autoridades tendentes a repetir el acto o procedimiento
 
 ###### Artículo 342.
 
-El recurso de queja deberá́ interponerse por escrito ante la Sala que conozca o hubiere conocido del juicio, dentro de un plazo de tres días contados a partir del día siguiente al en que surta sus efectos la notificación de la resolución recurrida, o en cualquier momento cuando se omita tramitar la demanda presentada ante la autoridad responsable, debiendo acompañar una copia del acuse de presentación ante la referida autoridad, y copias del recurso para cada una de las partes involucradas.
+El recurso de queja deberá interponerse por escrito ante la Sala que conozca o hubiere conocido del juicio, dentro de un plazo de tres días contados a partir del día siguiente al en que surta sus efectos la notificación de la resolución recurrida, o en cualquier momento cuando se omita tramitar la demanda presentada ante la autoridad responsable, debiendo acompañar una copia del acuse de presentación ante la referida autoridad, y copias del recurso para cada una de las partes involucradas.
 
 *REFORMADO, PRIMER PÁRRAFO; G.O. 20 DE DICIEMBRE DE 2022*
 

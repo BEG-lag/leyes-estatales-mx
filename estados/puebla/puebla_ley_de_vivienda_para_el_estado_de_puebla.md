@@ -8,8 +8,9 @@ articles: 85
 source: https://ojp.puebla.gob.mx/media/k2/attachments/Ley_de_Vivienda_para_el_Estado_de_Puebla_19EV_04122025.pdf
 publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2024-01-25'
 ---
 
 # Ley de Vivienda para el Estado de Puebla
@@ -25,6 +26,8 @@ La presente Ley es reglamentaria del artículo 123 de la Constitución Política
 Se considerará vivienda adecuada, digna y decorosa la que cumpla con las disposiciones jurídicas aplicables en materia de asentamientos humanos, construcción, salubridad, cuente con espacios habitables y auxiliares, así como con los servicios básicos y brinde a sus ocupantes seguridad jurídica en cuanto a su propiedad o legítima posesión y contemple criterios de calidad en sus materiales y en su construcción para la prevención de desastres, así como protección física y seguridad de sus ocupantes ante los elementos naturales potencialmente agresivos.
 
 La vivienda no podrá establecerse en zonas de alto riesgo.
+
+*Artículo reformado el 01/jun/2012.*
 
 *Párrafo reformado el 25/ene/2024.*
 

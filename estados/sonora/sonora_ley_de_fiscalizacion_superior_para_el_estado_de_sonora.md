@@ -3,13 +3,14 @@ title: Ley de Fiscalización Superior para el Estado de Sonora
 slug: sonora_ley_de_fiscalizacion_superior_para_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2020-01-20'
+last_reform: '2019-12-27'
 articles: 98
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/MJbo3_pXBvJI0OK2Q2kWCbbJgKe8i3mD.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2020-01-20'
 ---
 
 # Ley de Fiscalización Superior para el Estado de Sonora
@@ -24,9 +25,9 @@ I.- Regular la revisión, auditoria y fiscalización superior de los estados fin
 
 II.- Establecer la organización, funcionamiento y atribuciones del Instituto Superior de Auditoría y Fiscalización, incluyendo aquéllas para conocer, investigar y substanciar la comisión de faltas administrativas que detecte en sus funciones de fiscalización, en términos de esta Ley y la Ley Estatal de Responsabilidades;
 
-III.- Determinar la forma en que se realizará la verificación de la aplicación de las fórmulas de distribución, ministración y ejercicio de las participaciones federales y estatales, así como el destino y ejercicio de los recursos provenientes de financiamientos contratados por los estados y municipios; y
+III.- Determinar la forma en que se realizará la verificación de la aplicación de las fórmulas de distribución, ministración y ejercicio de las participaciones federales y estatales, así como el destino y ejercicio de los recursos provenientes de financiamientos contratados por los estados y municipios; y
 
-IV.- Definir las situaciones irregulares que ameritarán denuncia en términos de esta Ley y la determinación de medidas disciplinarias a los sujetos de fiscalización por infracciones a esta Ley, así cómo atender a los actos de fiscalización emitidos por la autoridad competente en términos del artículo 1°, fracción IV, párrafo segundo de la Ley de Fiscalización y rendición de cuentas de la Federación.
+IV.- Definir las situaciones irregulares que ameritarán denuncia en términos de esta Ley y la determinación de medidas disciplinarias a los sujetos de fiscalización por infracciones a esta Ley, así cómo atender a los actos de fiscalización emitidos por la autoridad competente en términos del artículo 1°, fracción IV, párrafo segundo de la Ley de Fiscalización y rendición de cuentas de la Federación.
 
 ###### ARTÍCULO 2.
 
@@ -114,7 +115,7 @@ El Instituto tendrá su domicilio en la ciudad de Hermosillo, Sonora, y podrá e
 
 ###### ARTÍCULO 7.
 
-El Instituto revisará, anualmente, las cuentas públicas que deberán presentar los sujetos de fiscalización. Asimismo, se revisarán los estados financieros que el Estado y los ayuntamientos deberán presentar al Congreso del Estado dentro de los 45 días naturales siguientes a la conclusión del trimestre correspondiente. El Congreso del Estado deberá remitir al Instituto, dentro de las 24 horas siguientes a la fecha en que se reciban, los documentos a que se refiere este artículo.
+El Instituto revisará, anualmente, las cuentas públicas que deberán presentar los sujetos de fiscalización. Asimismo, se revisarán los estados financieros que el Estado y los ayuntamientos deberán presentar al Congreso del Estado dentro de los 45 días naturales siguientes a la conclusión del trimestre correspondiente. El Congreso del Estado deberá remitir al Instituto, dentro de las 24 horas siguientes a la fecha en que se reciban, los documentos a que se refiere este artículo.
 
 Con independencia de lo establecido en el párrafo anterior, el Instituto podrá ejercer sus facultades de fiscalización en cualquier momento, misma que se efectuara de manera independiente y autónoma de cualquier otra forma de control o fiscalización que realicen la federación y los órganos internos de control.
 
@@ -348,13 +349,13 @@ X.- Nombrar y remover al personal del Instituto, así como expedir la política 
 
 XI.- Expedir certificaciones de los documentos que obren en los archivos del Instituto Superior de Auditoría y Fiscalización, pudiendo delegar dicha atribución previo acuerdo correspondiente;
 
-XII.- Ejercer las atribuciones que corresponden al Instituto, en los términos de la Constitución Política de los Estados Unidos Mexicanos, la Constitución del Estado, la presente Ley y el Reglamento Interior;
+XII.- Ejercer las atribuciones que corresponden al Instituto, en los términos de la Constitución Política de los Estados Unidos Mexicanos, la Constitución del Estado, la presente Ley y el Reglamento Interior;
 
 XIII.- Transparentar y dar seguimiento a las denuncias, quejas, solicitudes, y opiniones realizadas por los particulares o la sociedad civil organizada, salvaguardando en todo momento los datos personales;
 
-XIV.- Establecer los mecanismos necesarios para fortalecer la participación ciudadana en la rendición de cuentas de las entidades sujetas a fiscalización;
+XIV.- Establecer los mecanismos necesarios para fortalecer la participación ciudadana en la rendición de cuentas de las entidades sujetas a fiscalización;
 
-XV.- Formar parte del Comité Coordinador del Sistema Estatal Anticorrupción;
+XV.- Formar parte del Comité Coordinador del Sistema Estatal Anticorrupción;
 
 XVI.- Rendir un informe anual, basado en indicadores en materia de fiscalización, debidamente sistematizados y actualizados, mismo que será público y se compartirá con los integrantes del Comité Coordinador a que se refiere la Ley del Sistema Estatal Anticorrupción y al Comité de Participación Ciudadana. Con base en el informe señalado podrá presentar, desde su competencia, proyectos de recomendaciones integrales en materia de fiscalización y control de recursos públicos, de prevención, control y disuasión de faltas administrativas y hechos de corrupción, por lo que hace a las causas que los generan;
 
@@ -410,7 +411,7 @@ III.- Celebrar reuniones de trabajo con el Auditor Mayor o citarlo a comparecer,
 
 IV.- Conocer el programa anual de actividades que para el debido cumplimiento de sus funciones elabore el Instituto, así como sus modificaciones;
 
-V.- Presentar, al Pleno del Congreso, las propuestas de aspirantes a ocupar el cargo de Auditor Mayor y de Auditores Adjuntos, propuestos por el Auditor Mayor, así como las solicitudes de remoción;
+V.- Presentar, al Pleno del Congreso, las propuestas de aspirantes a ocupar el cargo de Auditor Mayor y de Auditores Adjuntos, propuestos por el Auditor Mayor, así como las solicitudes de remoción;
 
 VI.- Dar seguimiento a las opiniones que emitan las Comisiones de dictamen del Congreso del Estado, en relación con el desempeño en el cumplimiento de metas y aspectos presupuestales contenidos en los Estados Financieros trimestrales y las cuentas públicas de los entes públicos sujetos a la presente Ley; y
 
@@ -562,35 +563,35 @@ El Instituto y los sujetos de fiscalización podrán llevar a cabo contratacione
 
 La revisión, auditoría y fiscalización de las cuentas públicas tiene por objeto:
 
-I.- Evaluar los resultados de la gestión financiera:
+I.- Evaluar los resultados de la gestión financiera:
 
-a) La ejecución de la Ley de Ingresos y el ejercicio del Presupuesto de Egresos para verificar la forma y términos en que los ingresos fueron recaudados, obtenidos, captados y administrados; constatar que los recursos provenientes de financiamientos y otras obligaciones y empréstitos se contrataron, recibieron y aplicaron de conformidad con lo aprobado; y revisar que los egresos se ejercieron en los conceptos y partidas autorizados, incluidos, entre otros aspectos, la contratación de servicios y obra pública, las adquisiciones, arrendamientos, subsidios, aportaciones, donativos, transferencias, aportaciones a fondos, fideicomisos y demás instrumentos financieros, así como cualquier esquema o instrumento de pago a largo plazo;
+a) La ejecución de la Ley de Ingresos y el ejercicio del Presupuesto de Egresos para verificar la forma y términos en que los ingresos fueron recaudados, obtenidos, captados y administrados; constatar que los recursos provenientes de financiamientos y otras obligaciones y empréstitos se contrataron, recibieron y aplicaron de conformidad con lo aprobado; y revisar que los egresos se ejercieron en los conceptos y partidas autorizados, incluidos, entre otros aspectos, la contratación de servicios y obra pública, las adquisiciones, arrendamientos, subsidios, aportaciones, donativos, transferencias, aportaciones a fondos, fideicomisos y demás instrumentos financieros, así como cualquier esquema o instrumento de pago a largo plazo;
 
 Para el caso de los empréstitos, que estos se ejerzan de conformidad con lo dispuesto por el artículo 117 de la Constitución Política de los Estados Unidos Mexicanos.
 
-b) Si se cumplió con las disposiciones jurídicas aplicables en materia de sistemas de registro y contabilidad gubernamental; contratación de servicios, obra pública, adquisiciones, arrendamientos, conservación, uso, destino, afectación, enajenación y baja de bienes muebles e inmuebles; almacenes y demás activos; recursos materiales, y demás normatividad aplicable al ejercicio del gasto público;
+b) Si se cumplió con las disposiciones jurídicas aplicables en materia de sistemas de registro y contabilidad gubernamental; contratación de servicios, obra pública, adquisiciones, arrendamientos, conservación, uso, destino, afectación, enajenación y baja de bienes muebles e inmuebles; almacenes y demás activos; recursos materiales, y demás normatividad aplicable al ejercicio del gasto público;
 
-c) Si la captación, recaudación, administración, custodia, manejo, ejercicio y aplicación de recursos, incluyendo subsidios, transferencias y donativos, y si los actos, contratos, convenios, mandatos, fondos, fideicomisos, prestación de servicios públicos, operaciones o cualquier acto que las entidades fiscalizadas, celebren o realicen, relacionados con el ejercicio del gasto público estatal, se ajustaron a la legalidad, y si no han causado daños o perjuicios, o ambos, en contra de la Hacienda Pública o, en su caso, del patrimonio de los entes públicos de los sujetos fiscalizados;
+c) Si la captación, recaudación, administración, custodia, manejo, ejercicio y aplicación de recursos, incluyendo subsidios, transferencias y donativos, y si los actos, contratos, convenios, mandatos, fondos, fideicomisos, prestación de servicios públicos, operaciones o cualquier acto que las entidades fiscalizadas, celebren o realicen, relacionados con el ejercicio del gasto público estatal, se ajustaron a la legalidad, y si no han causado daños o perjuicios, o ambos, en contra de la Hacienda Pública o, en su caso, del patrimonio de los entes públicos de los sujetos fiscalizados;
 
-d) Comprobar si el ejercicio de la Ley de Ingresos y el Presupuesto de Egresos se ha ajustado a los criterios señalados en los mismos:
+d) Comprobar si el ejercicio de la Ley de Ingresos y el Presupuesto de Egresos se ha ajustado a los criterios señalados en los mismos:
 
 1\. Si las cantidades correspondientes a los ingresos y a los egresos, se ajustaron o corresponden a los conceptos y a las partidas respectivas;
 
-2\. Si los programas y su ejecución se ajustaron a los términos y montos aprobados en el Presupuesto de Egresos; y
+2\. Si los programas y su ejecución se ajustaron a los términos y montos aprobados en el Presupuesto de Egresos; y
 
-3\. Si los recursos provenientes de financiamientos y otras obligaciones se obtuvieron en los términos autorizados y se aplicaron con la periodicidad y forma establecidas por las leyes y demás disposiciones aplicables, y si se cumplieron los compromisos adquiridos en los actos respectivos;
+3\. Si los recursos provenientes de financiamientos y otras obligaciones se obtuvieron en los términos autorizados y se aplicaron con la periodicidad y forma establecidas por las leyes y demás disposiciones aplicables, y si se cumplieron los compromisos adquiridos en los actos respectivos;
 
 II.- Verificar el cumplimiento de los objetivos y metas contenidos en los programas:
 
-a) Realizar auditorías del desempeño de los programas, verificando la eficiencia, la eficacia y la economía en el cumplimiento de los objetivos de los mismos;
+a) Realizar auditorías del desempeño de los programas, verificando la eficiencia, la eficacia y la economía en el cumplimiento de los objetivos de los mismos;
 
-b) Si se cumplieron las metas de los indicadores aprobados en el Presupuesto de Egresos y si dicho cumplimiento tiene relación con el Plan Estatal o municipales de Desarrollo, según corresponda y los programas respectivos, y
+b) Si se cumplieron las metas de los indicadores aprobados en el Presupuesto de Egresos y si dicho cumplimiento tiene relación con el Plan Estatal o municipales de Desarrollo, según corresponda y los programas respectivos, y
 
 c) Si se cumplieron los objetivos de los programas y las metas de gasto que promuevan la igualdad entre mujeres y hombres;
 
-III.- Promover las acciones o denuncias correspondientes para la imposición de las sanciones administrativas y penales por las faltas graves que se adviertan derivado de sus auditorías e investigaciones, así como dar vista a las autoridades competentes cuando detecte la comisión de faltas administrativas no graves para que continúen la investigación respectiva y promuevan la imposición de las sanciones que procedan; y
+III.- Promover las acciones o denuncias correspondientes para la imposición de las sanciones administrativas y penales por las faltas graves que se adviertan derivado de sus auditorías e investigaciones, así como dar vista a las autoridades competentes cuando detecte la comisión de faltas administrativas no graves para que continúen la investigación respectiva y promuevan la imposición de las sanciones que procedan; y
 
-IV.- Las demás que formen parte de la fiscalización de la Cuenta Pública o de la revisión del cumplimiento de los objetivos de los programas.
+IV.- Las demás que formen parte de la fiscalización de la Cuenta Pública o de la revisión del cumplimiento de los objetivos de los programas.
 
 ###### ARTÍCULO 25 BIS.
 
@@ -782,7 +783,7 @@ Una vez concluidos los procedimientos de auditoría y solventación correspondie
 
 ###### ARTÍCULO 44.
 
-El Informe de resultados que el Instituto entregará al Congreso, por conducto de la Comisión de Fiscalización, en relación con las cuentas públicas correspondientes, deberá contener, por lo menos y según sea el caso:
+El Informe de resultados que el Instituto entregará al Congreso, por conducto de la Comisión de Fiscalización, en relación con las cuentas públicas correspondientes, deberá contener, por lo menos y según sea el caso:
 
 I.- Las conclusiones y comentarios del Auditor Mayor del proceso de fiscalización;
 
@@ -808,15 +809,15 @@ XI.- La relación de las solicitudes de información que los sujetos de fiscaliz
 
 XII.- En su caso, los comentarios y observaciones de los sujetos de fiscalización;
 
-XIII.- Un resumen de las auditorías realizadas;
+XIII.- Un resumen de las auditorías realizadas;
 
-XIV.- Las áreas claves con riesgo identificadas en la fiscalización;
+XIV.- Las áreas claves con riesgo identificadas en la fiscalización;
 
-XV.- Un resumen de los resultados de la evaluación de la deuda fiscalizable;
+XV.- Un resumen de los resultados de la evaluación de la deuda fiscalizable;
 
-XVI.- La descripción de la muestra del gasto público auditado, señalando la proporción respecto del ejercicio de los poderes del Estado, la Administración Pública Estatal y el gasto ejercido por órganos constitucionales autónomos. En el caso de los ayuntamientos, la proporción será señalada en función de la administración pública directa y paramunicipal; y
+XVI.- La descripción de la muestra del gasto público auditado, señalando la proporción respecto del ejercicio de los poderes del Estado, la Administración Pública Estatal y el gasto ejercido por órganos constitucionales autónomos. En el caso de los ayuntamientos, la proporción será señalada en función de la administración pública directa y paramunicipal; y
 
-XVII.- Derivado de las Auditorías, en su caso y dependiendo de la relevancia de las observaciones, un apartado donde se incluyan sugerencias al Congreso del Estado para modificar disposiciones legales a fin de mejorar la gestión financiera y el desempeño de las entidades fiscalizadas.
+XVII.- Derivado de las Auditorías, en su caso y dependiendo de la relevancia de las observaciones, un apartado donde se incluyan sugerencias al Congreso del Estado para modificar disposiciones legales a fin de mejorar la gestión financiera y el desempeño de las entidades fiscalizadas.
 
 El Informe de Resultados de la Revisión de la Cuenta Pública emitido por el Instituto, deberá ser entregado a más tardar el día 30 de agosto y hará prueba plena en todos los procedimientos de responsabilidades que se deriven de las observaciones detectadas en los procesos de auditoría y fiscalización.
 
@@ -926,11 +927,11 @@ El Instituto Superior de Auditoría y Fiscalización deberá informar a los ente
 
 El Instituto Superior de Auditoría y Fiscalización podrá promover, en cualquier momento en que cuente con los elementos necesarios, el informe de presunta responsabilidad administrativa ante el Tribunal, así como la denuncia de hechos ante la Fiscalía Especializada, la denuncia de juicio político ante el Congreso del Estado, o los informes de presunta responsabilidad administrativa ante el órgano interno de control competente.
 
-#### CAPÍTULO XI · DE LA FISCALIZACIÓN DURANTE EL EJERCICIO FISCAL EN CURSO O DE EJERCICIOS ANTERIORES
+#### CAPÍTULO XI · DE LA FISCALIZACIÓN DURANTE EL EJERCICIO FISCAL EN CURSO O DE EJERCICIOS ANTERIORES
 
 ###### ARTÍCULO 55.
 
-Cualquier persona podrá presentar denuncias fundadas cuando se presuma el manejo, aplicación o custodia irregular de recursos públicos, o de su desvío, en los supuestos previstos en esta Ley, el Instituto, previa autorización de su Titular, podrá revisar la gestión financiera de las entidades fiscalizadas, durante el ejercicio fiscal en curso, así como respecto a ejercicios fiscales distintos al de la Cuenta Pública en revisión.
+Cualquier persona podrá presentar denuncias fundadas cuando se presuma el manejo, aplicación o custodia irregular de recursos públicos, o de su desvío, en los supuestos previstos en esta Ley, el Instituto, previa autorización de su Titular, podrá revisar la gestión financiera de las entidades fiscalizadas, durante el ejercicio fiscal en curso, así como respecto a ejercicios fiscales distintos al de la Cuenta Pública en revisión.
 
 Las denuncias podrán presentarse en el Congreso del Estado, la Comisión o directamente en el Instituto y los informes individuales contendrán un apartado respecto de las denuncias en trámite derivado de lo que dispone este Capítulo.
 
@@ -938,35 +939,35 @@ Las denuncias que reciba la Comisión y el Congreso del Estado, deberán ser rem
 
 ###### ARTÍCULO 56.
 
-Las denuncias que se presenten deberán estar fundadas con documentos y evidencias suficientes mediante los cuales se presuma fehacientemente el manejo, aplicación o custodia irregular de recursos públicos o de su desvío, en los supuestos establecidos en esta Ley.
+Las denuncias que se presenten deberán estar fundadas con documentos y evidencias suficientes mediante los cuales se presuma fehacientemente el manejo, aplicación o custodia irregular de recursos públicos o de su desvío, en los supuestos establecidos en esta Ley.
 
-El escrito de denuncia deberá contar, como mínimo, con los siguientes elementos:
+El escrito de denuncia deberá contar, como mínimo, con los siguientes elementos:
 
 I.- El ejercicio en que se presentan los presuntos hechos irregulares; y
 
 II.- Descripción de los presuntos hechos irregulares.
 
-Al escrito de denuncia deberán acompañarse los elementos de prueba que se relacionen directamente con los hechos denunciados. El Instituto deberá proteger en todo momento la identidad del denunciante.
+Al escrito de denuncia deberán acompañarse los elementos de prueba que se relacionen directamente con los hechos denunciados. El Instituto deberá proteger en todo momento la identidad del denunciante.
 
 ###### ARTÍCULO 57.
 
-Las denuncias deberán referirse a presuntos daños o perjuicios a la Hacienda Pública Estatal o Municipal o al patrimonio de los entes públicos, en algunos de los siguientes supuestos para su procedencia:
+Las denuncias deberán referirse a presuntos daños o perjuicios a la Hacienda Pública Estatal o Municipal o al patrimonio de los entes públicos, en algunos de los siguientes supuestos para su procedencia:
 
-I.- Desvío de recursos hacia fines distintos a los autorizados;
+I.- Desvío de recursos hacia fines distintos a los autorizados;
 
-II.- Irregularidades en la captación o en el manejo y utilización de los recursos públicos;
+II.- Irregularidades en la captación o en el manejo y utilización de los recursos públicos;
 
-III.- Actos presuntamente irregulares en la contratación y ejecución de obras, contratación y prestación de servicios públicos, adquisición de bienes, y otorgamiento de permisos, licencias y concesiones entre otros;
+III.- Actos presuntamente irregulares en la contratación y ejecución de obras, contratación y prestación de servicios públicos, adquisición de bienes, y otorgamiento de permisos, licencias y concesiones entre otros;
 
-IV.- La comisión recurrente de irregularidades en el ejercicio de los recursos públicos; y
+IV.- La comisión recurrente de irregularidades en el ejercicio de los recursos públicos; y
 
-V.- Inconsistencia en la información financiera o programática de cualquier entidad fiscalizada que oculte o pueda originar daños o perjuicios a su patrimonio.
+V.- Inconsistencia en la información financiera o programática de cualquier entidad fiscalizada que oculte o pueda originar daños o perjuicios a su patrimonio.
 
-El Instituto informará al denunciante la resolución que tome sobre la procedencia de iniciar la revisión correspondiente.
+El Instituto informará al denunciante la resolución que tome sobre la procedencia de iniciar la revisión correspondiente.
 
 ###### ARTÍCULO 58.
 
-El Auditor Mayor, en atención a lo previsto en el artículo 56 de esta ley y con base en el análisis técnico jurídico de procedencia de denuncia que al efecto emita el área competente del Instituto, autorizará, en su caso, la revisión de la gestión financiera correspondiente, ya sea del ejercicio fiscal en curso o de ejercicios anteriores a la Cuenta Pública en revisión.
+El Auditor Mayor, en atención a lo previsto en el artículo 56 de esta ley y con base en el análisis técnico jurídico de procedencia de denuncia que al efecto emita el área competente del Instituto, autorizará, en su caso, la revisión de la gestión financiera correspondiente, ya sea del ejercicio fiscal en curso o de ejercicios anteriores a la Cuenta Pública en revisión.
 
 Las entidades fiscalizadas estarán obligadas a proporcionar la información que les solicite el Instituto.
 
@@ -978,15 +979,15 @@ El Instituto deberá reportar en los informes correspondientes, el estado que gu
 
 ###### ARTÍCULO 59.
 
-De la revisión efectuada al ejercicio fiscal en curso o a los ejercicios anteriores, el Instituto rendirá un informe al Congreso del Estado, a más tardar a los 10 días hábiles posteriores a la conclusión de la auditoría. Asimismo, promoverá las acciones que, en su caso, correspondan para el fincamiento de las responsabilidades administrativas, penales y políticas a que haya lugar, conforme lo establecido en esta Ley y demás legislación aplicable.
+De la revisión efectuada al ejercicio fiscal en curso o a los ejercicios anteriores, el Instituto rendirá un informe al Congreso del Estado, a más tardar a los 10 días hábiles posteriores a la conclusión de la auditoría. Asimismo, promoverá las acciones que, en su caso, correspondan para el fincamiento de las responsabilidades administrativas, penales y políticas a que haya lugar, conforme lo establecido en esta Ley y demás legislación aplicable.
 
 Lo dispuesto en el presente Capítulo, no excluye la imposición de las sanciones que conforme a la Ley Estatal de Responsabilidades procedan ni de otras que se deriven de la revisión de la Cuenta Pública.
 
-#### CAPÍTULO XII · DE LA DETERMINACIÓN DE DAÑOS Y PERJUICIOS Y DEL FINCAMIENTO DE RESPONSABILIDADES
+#### CAPÍTULO XII · DE LA DETERMINACIÓN DE DAÑOS Y PERJUICIOS Y DEL FINCAMIENTO DE RESPONSABILIDADES
 
 ###### ARTÍCULO 60.
 
-Si de la fiscalización que realice el Instituto se detectaran irregularidades que permitan presumir la existencia de responsabilidades a cargo de servidores públicos o particulares, el Instituto procederá a:
+Si de la fiscalización que realice el Instituto se detectaran irregularidades que permitan presumir la existencia de responsabilidades a cargo de servidores públicos o particulares, el Instituto procederá a:
 
 I.- Promover ante el Tribunal de Justicia Administrativa, en los términos de la Ley Estatal de Responsabilidades, la imposición de sanciones a los servidores públicos por las faltas administrativas graves que detecte durante sus auditorías e investigaciones, en que incurran los servidores públicos, así como sanciones a los particulares vinculados con dichas faltas;
 
@@ -994,25 +995,25 @@ II.- Dar vista a los órganos internos de control competentes de conformidad con
 
 En caso de que el Instituto Superior de Auditoría y Fiscalización determine la existencia de daños o perjuicios, o ambos a la Hacienda Pública o al patrimonio de los entes públicos, que deriven de faltas administrativas no graves, procederá en los términos de la Ley Estatal de Responsabilidades y a lo dispuesto en este capítulo;
 
-III.- Presentar las denuncias y querellas penales, que correspondan ante la Fiscalía Especializada, por los probables delitos que se detecten derivado de sus auditorías;
+III.- Presentar las denuncias y querellas penales, que correspondan ante la Fiscalía Especializada, por los probables delitos que se detecten derivado de sus auditorías;
 
-IV.- Coadyuvar con la Fiscalía Especializada, en los procesos penales correspondientes, tanto en la etapa de investigación, como en la judicial. La Fiscalía Especializada podrá recabar, previamente, la opinión del Instituto, respecto de las resoluciones que dicte sobre el no ejercicio o el desistimiento de la acción penal.
+IV.- Coadyuvar con la Fiscalía Especializada, en los procesos penales correspondientes, tanto en la etapa de investigación, como en la judicial. La Fiscalía Especializada podrá recabar, previamente, la opinión del Instituto, respecto de las resoluciones que dicte sobre el no ejercicio o el desistimiento de la acción penal.
 
-Previamente a que la Fiscalía Especializada determine declinar su competencia, abstenerse de investigar los hechos denunciados, archivar temporalmente las investigaciones o decretar el no ejercicio de la acción penal, podrá hacerlo del conocimiento del Instituto para que exponga las consideraciones que estime convenientes.
+Previamente a que la Fiscalía Especializada determine declinar su competencia, abstenerse de investigar los hechos denunciados, archivar temporalmente las investigaciones o decretar el no ejercicio de la acción penal, podrá hacerlo del conocimiento del Instituto para que exponga las consideraciones que estime convenientes.
 
-El Instituto podrá impugnar, ante la autoridad competente, las omisiones de la Fiscalía Especializada en la investigación de los delitos, así como las resoluciones que emita en materia de declinación de competencia, reserva, no ejercicio o desistimiento de la acción penal, o suspensión del procedimiento; y
+El Instituto podrá impugnar, ante la autoridad competente, las omisiones de la Fiscalía Especializada en la investigación de los delitos, así como las resoluciones que emita en materia de declinación de competencia, reserva, no ejercicio o desistimiento de la acción penal, o suspensión del procedimiento; y
 
-V.- Presentar las denuncias de juicio político ante el Congreso del Estado que, en su caso, correspondan en términos de las disposiciones aplicables.
+V.- Presentar las denuncias de juicio político ante el Congreso del Estado que, en su caso, correspondan en términos de las disposiciones aplicables.
 
-Las denuncias penales de hechos presuntamente ilícitos y las denuncias de juicio político, deberán presentarse por parte del Instituto cuando se cuente con los elementos que establezcan las leyes en dichas materias.
+Las denuncias penales de hechos presuntamente ilícitos y las denuncias de juicio político, deberán presentarse por parte del Instituto cuando se cuente con los elementos que establezcan las leyes en dichas materias.
 
-Las resoluciones del Tribunal de Justicia Administrativa podrán ser recurridas por el Instituto, cuando lo considere pertinente, en términos de la legislación aplicable.
+Las resoluciones del Tribunal de Justicia Administrativa podrán ser recurridas por el Instituto, cuando lo considere pertinente, en términos de la legislación aplicable.
 
 Conforme a lo previsto en la Constitución Política de los Estados Unidos Mexicanos, en la determinación de responsabilidades deberá observarse el principio de presunción de inocencia.
 
 ###### ARTÍCULO 61.
 
-La promoción del procedimiento a que se refiere la fracción I del artículo anterior, tiene por objeto resarcir, únicamente con bienes de los infractores, el monto de los daños y perjuicios estimables en dinero que se hayan causado a la Hacienda Pública o, en su caso, al patrimonio de los entes públicos.
+La promoción del procedimiento a que se refiere la fracción I del artículo anterior, tiene por objeto resarcir, únicamente con bienes de los infractores, el monto de los daños y perjuicios estimables en dinero que se hayan causado a la Hacienda Pública o, en su caso, al patrimonio de los entes públicos.
 
 Lo anterior, sin perjuicio de las demás sanciones administrativas que, en su caso, el Tribunal imponga a los responsables.
 
@@ -1020,29 +1021,29 @@ Las sanciones que imponga el Tribunal se fincarán independientemente de otras s
 
 ###### ARTÍCULO 62.
 
-La unidad administrativa del Instituto Superior de Auditoría y Fiscalización a cargo de las investigaciones promoverá el informe de presunta responsabilidad administrativa y, en su caso, penales a los servidores públicos del Instituto, cuando derivado de las auditorías a cargo de ésta, no formulen las observaciones sobre las situaciones irregulares que detecten o violen la reserva de información en los casos previstos en esta Ley.
+La unidad administrativa del Instituto Superior de Auditoría y Fiscalización a cargo de las investigaciones promoverá el informe de presunta responsabilidad administrativa y, en su caso, penales a los servidores públicos del Instituto, cuando derivado de las auditorías a cargo de ésta, no formulen las observaciones sobre las situaciones irregulares que detecten o violen la reserva de información en los casos previstos en esta Ley.
 
 ###### ARTÍCULO 63.
 
-Las responsabilidades que se finquen a los servidores públicos de los entes públicos y del Instituto, no eximen a éstos ni a los particulares, personas físicas o morales, de sus obligaciones, cuyo cumplimiento se les exigirá aun cuando la responsabilidad se hubiere hecho efectiva total o parcialmente.
+Las responsabilidades que se finquen a los servidores públicos de los entes públicos y del Instituto, no eximen a éstos ni a los particulares, personas físicas o morales, de sus obligaciones, cuyo cumplimiento se les exigirá aun cuando la responsabilidad se hubiere hecho efectiva total o parcialmente.
 
 ###### ARTÍCULO 64.
 
-La unidad administrativa a cargo de las investigaciones del Instituto promoverá el informe de presunta responsabilidad administrativa ante la unidad del propio Instituto encargado de fungir como autoridad substanciadora, cuando los pliegos de observaciones no sean solventados por las entidades fiscalizadas.
+La unidad administrativa a cargo de las investigaciones del Instituto promoverá el informe de presunta responsabilidad administrativa ante la unidad del propio Instituto encargado de fungir como autoridad substanciadora, cuando los pliegos de observaciones no sean solventados por las entidades fiscalizadas.
 
-Lo anterior, sin perjuicio de que la unidad administrativa a cargo de las investigaciones podrá promover el informe de presunta responsabilidad administrativa, en cualquier momento en que cuente con los elementos necesarios.
+Lo anterior, sin perjuicio de que la unidad administrativa a cargo de las investigaciones podrá promover el informe de presunta responsabilidad administrativa, en cualquier momento en que cuente con los elementos necesarios.
 
 Dicha unidad administrativa contara con las más amplias facultades para realizar las diligencias que resulten necesarias a efecto allegarse de todos los elementos de prueba a fin de conocer la verdad sobre las investigaciones a su cargo y así estar en posibilidades de determinar las responsabilidades que correspondan.
 
-El procedimiento para promover el informe de presunta responsabilidad administrativa y la imposición de sanciones por parte del Tribunal de Justicia Administrativa, se regirá́ por lo dispuesto en las leyes estatales en materia de responsabilidades.
+El procedimiento para promover el informe de presunta responsabilidad administrativa y la imposición de sanciones por parte del Tribunal de Justicia Administrativa, se regirá por lo dispuesto en las leyes estatales en materia de responsabilidades.
 
 El escrito que la autoridad investigadora elabore a efecto de dar vista de las faltas no graves a los Órganos Internos de Control, Estatales o Municipales o los de Denuncia por la posible comisión de delitos, ante la autoridad que resulte competente, todos deberán ser autorizados por el Auditor Mayor del Instituto.
 
 ###### ARTÍCULO 65.
 
-La unidad administrativa del Instituto a la que se le encomiende la substanciación ante el Tribunal de Justicia Administrativa, deberá ser distinta de la que se encargue de las labores de investigación.
+La unidad administrativa del Instituto a la que se le encomiende la substanciación ante el Tribunal de Justicia Administrativa, deberá ser distinta de la que se encargue de las labores de investigación.
 
-Para efectos de lo previsto en el párrafo anterior, el Reglamento Interior del Instituto, deberá contener una unidad administrativa a cargo de las investigaciones que será la encargada de ejercer las facultades que la Ley Estatal de Responsabilidades Administrativas le confiere a las autoridades investigadoras; así como una unidad que ejercerá las atribuciones que la citada Ley otorga a las autoridades substanciadoras.
+Para efectos de lo previsto en el párrafo anterior, el Reglamento Interior del Instituto, deberá contener una unidad administrativa a cargo de las investigaciones que será la encargada de ejercer las facultades que la Ley Estatal de Responsabilidades Administrativas le confiere a las autoridades investigadoras; así como una unidad que ejercerá las atribuciones que la citada Ley otorga a las autoridades substanciadoras.
 
 Los titulares de las unidades referidas deberán cumplir, al momento de su designación, con los siguientes requisitos:
 
@@ -1056,13 +1057,13 @@ IV.- No haber sido inhabilitado para desempeñar un empleo, cargo o comisión en
 
 ###### ARTÍCULO 66.
 
-Los órganos internos de control deberán informar al Instituto, dentro de los treinta días hábiles siguientes de recibido el informe de presunta responsabilidad administrativa, el número de expediente con el que se inició la investigación o procedimiento respectivo.
+Los órganos internos de control deberán informar al Instituto, dentro de los treinta días hábiles siguientes de recibido el informe de presunta responsabilidad administrativa, el número de expediente con el que se inició la investigación o procedimiento respectivo.
 
-Asimismo, los órganos internos de control deberán informar al Instituto, de la resolución definitiva que se determine o recaiga a sus promociones, dentro de los diez días hábiles posteriores a que se emita dicha resolución.
+Asimismo, los órganos internos de control deberán informar al Instituto, de la resolución definitiva que se determine o recaiga a sus promociones, dentro de los diez días hábiles posteriores a que se emita dicha resolución.
 
 ###### ARTÍCULO 67.
 
-El Instituto, en los términos de la Ley General del Sistema Nacional Anticorrupción, incluirá en la plataforma nacional digital establecida en dicha ley, la información relativa a los servidores públicos y particulares sancionados por resolución definitiva firme, por la comisión de faltas administrativas graves o actos vinculados a éstas.
+El Instituto, en los términos de la Ley General del Sistema Nacional Anticorrupción, incluirá en la plataforma nacional digital establecida en dicha ley, la información relativa a los servidores públicos y particulares sancionados por resolución definitiva firme, por la comisión de faltas administrativas graves o actos vinculados a éstas.
 
 ###### ARTÍCULO 68.
 
@@ -1358,11 +1359,11 @@ ARTÍCULO SEXTO.- El Auditor Mayor emitirá el reglamento interior del Instituto
 
 ARTÍCULO SÉPTIMO.- Los procedimientos y actuaciones que se encuentren en trámite al momento de entrar en vigor la presente ley, se tramitarán por el Instituto, hasta su total resolución, conforme a las disposiciones de la Ley Orgánica de la Contaduría Mayor de Hacienda del Congreso del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 117
+**TRANSITORIO DEL DECRETO 117**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIO DEL DECRETO 173
+**TRANSITORIO DEL DECRETO 173**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -1370,7 +1371,7 @@ ARTÍCULO SEGUNDO.- En relación a lo establecido por el artículo 22 en cuanto 
 
 Quedan sin efecto las disposiciones legales que contravengan o se opongan a lo regulado en este Decreto.
 
-TRANSITORIOS DEL DECRETO 36
+**TRANSITORIOS DEL DECRETO 36**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor a partir del día siguiente a su publicación en el Boletín Oficial del Estado.
 
@@ -1378,7 +1379,7 @@ ARTÍCULO SEGUNDO.-El Congreso del Estado designará al Director General y al Su
 
 ARTÍCULO TERCERO.- Una vez designado el Director General y el Subdirector del Centro, éstos llevarán a cabo las labores necesarias para poner en operación dicho Centro dentro de los 30 días siguientes a su designación, informando debidamente a la Comisión de Régimen Interno y Concertación Política del Congreso del Estado para los efectos administrativos conducentes.
 
-TRANSITORIOS DEL DECRETO 131
+**TRANSITORIOS DEL DECRETO 131**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -1392,7 +1393,7 @@ El Instituto Superior de Auditoría y Fiscalización transferirá al patrimonio 
 
 Asimismo, el Instituto Superior de Auditoría y Fiscalización transferirá al patrimonio del Congreso del Estado, lo que resta de los recursos económicos que tiene autorizado el Centro de Investigaciones Parlamentarias del Estado de Sonora para el presente ejercicio fiscal.
 
-TRANSITORIOS DEL DECRETO 186
+**TRANSITORIOS DEL DECRETO 186**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -1402,7 +1403,7 @@ ARTÍCULO TERCERO.- El Programa Anual de Auditoría referido en el artículo 27 
 
 ARTÍCULO CUARTO.- El Instituto Superior de Auditoría y Fiscalización deberá actualizar y, en su caso, publicar los manuales y normatividad que conforme a sus atribuciones deba expedir en un plazo no mayor a 90 días hábiles contados a partir de la entrada en vigor del presente Decreto.
 
-TRANSITORIOS DEL DECRETO 228
+**TRANSITORIOS DEL DECRETO 228**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -1414,7 +1415,7 @@ ARTÍCULO TERCERO.- Las demás disposiciones que se establecen en este Decreto s
 
 ARTÍCULO CUARTO.- Los recursos de revisión en trámite ante el Instituto, con anterioridad de la entrada en vigor del presente Decreto serán resueltos por el Instituto.
 
-TRANSITORIOS DEL DECRETO 91
+**TRANSITORIOS DEL DECRETO 91**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor en todo el Estado de Sonora a partir del 01 de enero de 2020, previa su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -1422,7 +1423,7 @@ ARTÍCULO SEGUNDO.- Se derogan todas aquellas disposiciones que se opongan al pr
 
 ARTÍCULO TERCERO.- Para que la Secretaría de Hacienda del Estado de Sonora, esté en posibilidades de dar cabal cumplimiento a lo dispuesto en los artículos 17, párrafo segundo de la Ley de Tránsito del Estado de Sonora y 316, párrafos tercero, cuarto y quinto de la Ley de Hacienda del Estado, deberá realizar el proceso de contratación sujetándose a lo previsto en el artículo 25 de la Ley de Adquisiciones, Arrendamientos y Prestación de Servicios Relacionados con Bienes Muebles de la Administración Pública Estatal. Debiendo cubrir el pago de la póliza de seguro de responsabilidad civil en el mes de enero del 2020, para que los ciudadanos obtengan el beneficio planteado en los artículos señalados de las leyes de Tránsito del Estado de Sonora y de Hacienda del Estado, a partir del primer minuto del primer día de dicho año.
 
-TRANSITORIOS DEL DECRETO 94
+**TRANSITORIOS DEL DECRETO 94**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -1448,7 +1449,7 @@ Decreto No. 91; B. O. Edición Especial, de fecha 27 de diciembre de 2019, que a
 
 Decreto No. 94; B. O. Edición Especial, de fecha 27 de diciembre de 2019, que reforman las fracciones XI y XII y se adiciona un segundo párrafo al artículo 95.
 
-I N D I C E
+INDICE
 
 LEY DE FISCALIZACIÓN SUPERIOR PARA EL ESTADO DE SONORA 1
 
@@ -1494,11 +1495,11 @@ DE LAS ACCIONES Y RECOMENDACIONES DERIVADAS DE LA FISCALIZACIÓN 29
 
 CAPÍTULO XI 32
 
-DE LA FISCALIZACIÓN DURANTE EL EJERCICIO FISCAL EN CURSO O DE EJERCICIOS ANTERIORES 32
+DE LA FISCALIZACIÓN DURANTE EL EJERCICIO FISCAL EN CURSO O DE EJERCICIOS ANTERIORES 32
 
 CAPÍTULO XII 33
 
-DE LA DETERMINACIÓN DE DAÑOS Y PERJUICIOS Y DEL FINCAMIENTO DE RESPONSABILIDADES 33
+DE LA DETERMINACIÓN DE DAÑOS Y PERJUICIOS Y DEL FINCAMIENTO DE RESPONSABILIDADES 33
 
 CAPÍTULO XIII 36
 
@@ -1534,4 +1535,4 @@ CAPÍTULO XX 42
 
 DEL ÓRGANO DE CONTROL INTERNO 42
 
-T R A N S I T O R I O S 43
+TRANSITORIOS 43

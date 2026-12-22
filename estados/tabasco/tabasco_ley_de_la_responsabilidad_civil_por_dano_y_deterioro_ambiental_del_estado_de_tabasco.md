@@ -8,8 +8,9 @@ articles: 23
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-de-la-Responsabilidad-Civil-por-Da%C3%B1o-y-Deterioro-Ambiental-del-edo..pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2013-05-14'
 ---
 
 # Ley de la Responsabilidad Civil por Daño y Deterioro Ambiental del Estado de Tabasco

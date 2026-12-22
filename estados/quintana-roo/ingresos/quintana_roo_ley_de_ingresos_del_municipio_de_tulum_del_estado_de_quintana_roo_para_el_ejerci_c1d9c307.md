@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-10'
 ---
 
 # Ley de Ingresos del Municipio de Tulum, del Estado de Quintana Roo, para el Ejercicio Fiscal 2026
@@ -236,7 +237,11 @@ Anteriores Pendientes de Liquidación o Pago
 
 2 De los Mercados 1
 
-Del Arrendamiento, explotación o enajenación de empresas municipales
+Del Arrendamiento, explotación o enajenación de
+
+3 1
+
+empresas municipales
 
 4 De los Créditos a favor del municipio 1
 
@@ -306,7 +311,15 @@ Ingresos por Venta de Bienes y Prestación de
 
 73 Servicios de Entidades Paraestatales y 0
 
-Fideicomisos No Empresariales y No Financieros Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales No Financieras con Participación Estatal Mayoritaria Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras Monetarias con Participación Estatal Mayoritaria Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales
+Fideicomisos No Empresariales y No Financieros Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales
+
+74 0
+
+No Financieras con Participación Estatal Mayoritaria Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales
+
+75 0
+
+Financieras Monetarias con Participación Estatal Mayoritaria Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales
 
 76 0
 
@@ -378,7 +391,11 @@ Federal Marítimo Terrestre Derecho por acceso a museos, monumentos y zonas
 
 arqueológicas.
 
-Fondo para el fortalecimiento de la infraestructura estatal y municipal
+Fondo para el fortalecimiento de la infraestructura
+
+4 1
+
+estatal y municipal
 
 5 Brigadas de Protección de Manejo del Fuego 2,696,300
 
@@ -470,7 +487,7 @@ Quedan sin efecto las exenciones relativas a los gravámenes a bienes inmuebles 
 
 Por los servicios previstos en el artículo 129 de la Ley de Hacienda del Municipio de Tulum del Estado de Quintana Roo, los sujetos obligados al pago de este derecho cubrirán en cantidades fijas mensuales tomando como base para el cobro el giro o actividad y la descripción de los locales comerciales, industriales o de servicios donde se genere la basura o residuos sólidos por la cuota prevista en la siguiente:
 
-TABLA DE TARIFAS DE LOS DERECHOS POR EL SERVICIO DE RECOLECCIÓN, TRATAMIENTO Y DISPOSICIÓN FINAL DE RESIDUOS SÓLIDOS DEL MUNICIPIO DE TULUM, QUINTANA ROO PARA EL EJERCICIO FISCAL DEL 1º DE ENERO AL 31 DE DICIEMBRE DE
+TABLA DE TARIFAS DE LOS DERECHOS POR EL SERVICIO DE RECOLECCIÓN, TRATAMIENTO Y DISPOSICIÓN FINAL DE RESIDUOS SÓLIDOS DEL MUNICIPIO DE TULUM, QUINTANA ROO PARA EL EJERCICIO FISCAL DEL 1º DE ENERO AL 31 DE DICIEMBRE DE 2026.
 
 I. RECOLECCIÓN GENERAL:
 

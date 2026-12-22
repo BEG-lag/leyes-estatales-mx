@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-12-30'
 ---
 
 # Ley que establece las Bases de Organización del Gobierno de Coalición del Estado de Puebla
@@ -58,7 +59,7 @@ Ley Que Establece Las Bases De Organización Del Gobierno De Coalición Del Esta
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY QUE ESTABLECE LAS BASES DE ORGANIZACIÓN DEL GOBIERNO DE COALICIÓN DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado el viernes 30 de diciembre de 2016, número 22, Novena Sección, Tomo D.) PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY QUE ESTABLECE LAS BASES DE ORGANIZACIÓN DEL GOBIERNO DE COALICIÓN DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado el viernes 30 de diciembre de 2016, número 22, Novena Sección, Tomo D.) PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 

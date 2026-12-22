@@ -8,8 +8,9 @@ articles: 110
 source: https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/170
 publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2024-08-12'
 ---
 
 # Ley de Adquisiciones, Arrendamientos y Servicios del Estado de Aguascalientes y sus Municipios

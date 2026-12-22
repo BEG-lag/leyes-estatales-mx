@@ -3,220 +3,35 @@ title: Ley de Asistencia Social para el Estado y Municipios de San Luis Potosi
 slug: san_luis_potosi_ley_de_asistencia_social_para_el_estado_y_municipios_de_san_luis_potosi
 kind: ley
 jurisdiction: San Luis Potosí
-last_reform: '2025-10-20'
+last_reform: '2025-10-02'
 articles: 86
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2025/10/Ley%20de%20Asistencia%20Social%20para%20el%20Estado%20y%20Municipios%20%28al%2002%20octubre%202025%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-10-02'
 ---
 
 # Ley de Asistencia Social para el Estado y Municipios de San Luis Potosi
-
-###### Artículo 1.
-
-Todos los seres humanos nacen libres e iguales en dignidad y derechos y, dotados como están de razón y conciencia, deben comportarse fraternalmente los unos con los otros.
-
-###### Artículo 2.
-
-Toda persona tiene los derechos y libertades proclamados en esta Declaración, sin distinción alguna de raza, color, sexo, idioma, religión, opinión política o de cualquier otra índole, origen nacional o social, posición económica, nacimiento o cualquier otra condición. Además, no se hará distinción alguna fundada en la condición política, jurídica o internacional del país o territorio de cuya jurisdicción dependa una persona, tanto si se trata de un país independiente, como de un territorio bajo administración fiduciaria, no autónomo o sometido a cualquier otra limitación de soberanía.
-
-Artículo 22 Toda persona, como miembro de la sociedad, tiene derecho a la seguridad social, y a obtener, mediante el esfuerzo nacional y la cooperación internacional, habida cuenta de la organización y los recursos de cada Estado, la satisfacción de los derechos económicos, sociales y culturales, indispensables a su dignidad y al libre desarrollo de su personalidad”.
-
-Por su parte, el Pacto Internacional de Derechos Económicos, Sociales y Culturales, establece:
-
-###### Artículo 3.
-
-Los Estados Partes en el presente Pacto se comprometen a asegurar a los hombres y a las mujeres igual título a gozar de todos los derechos económicos, sociales y culturales enunciados en el presente Pacto”.
-
-Los instrumentos jurídicos invocados, son punto clave para que la Asistencia Social, se encuentre establecida desde el enfoque de Derechos.
-
-En este mismo orden de ideas, con fechas 19 y 20 de julio del año 2017, la Comisión Nacional de los Derechos Humanos y la Comisión Estatal de Derechos Humanos de San Luis Potosí, respectivamente, presentaron Acción de Inconstitucionalidad en contra del Decreto Legislativo 0667, expedido por la entonces Sexagésima Primera Legislatura del Congreso del Estado, publicado en el Periódico Oficial de esta Entidad Federativa el martes 20 de junio del año 2017, por el cual se expidió la Ley de Asistencia Social para el Estado y Municipios de San Luis Potosí, argumentando que los legisladores de ese entonces, omitieron considerar los principios establecidos en la Convención sobre los Derechos de las Personas con Discapacidad de forma específica en su artículo 3° que a la letra dice:
-
-Artículo 3 Principios generales Los principios de la presente Convención serán:
-
-a) El respeto de la dignidad inherente, la autonomía individual, incluida la libertad de tomar las propias decisiones, y la independencia de las personas;
-
-b) La no discriminación;
-
-c) La participación e inclusión plenas y efectivas en la sociedad;
-
-d) El respeto por la diferencia y la aceptación de las personas con discapacidad como parte de la diversidad y la condición humanas;
-
-e) La igualdad de oportunidades;
-
-f) La accesibilidad;
-
-g) La igualdad entre el hombre y la mujer”
-
-Como resultado del medio de control constitucional en contra del Congreso del Estado, con fecha 20 de abril del año 2020, la Suprema Corte de Justicia de la Nación dictó sentencia de las Acciones de Inconstitucionalidad números: 80/2017 y 81/2017, en la que resolvió lo que a continuación se transcribe:
-
-“PRIMERO. Son procedentes y fundadas la presente acción de inconstitucionalidad.
-
-SEGUNDO. Se declara la invalidez de la Ley de Asistencia Social para el Estado y Municipios de San Luis Potosí, expedida mediante Decreto 0661, publicado en el Periódico Oficial de dicha entidad federativa, el 20 de junio de dos mil diecisiete, de conformidad con lo establecido en el apartado VI de esta decisión y, por extensión, la de los Decretos 0609 y 0611, publicados en dicho medio oficial el cinco y diez de marzo de dos mil veinte respectivamente, conforme a lo expuesto en el apartado VII de esta determinación.
-
-TERCERO. Las declaraciones de invalidez decretadas es este fallo surtirán sus efectos a los ciento ochenta días naturales siguientes a la publicación de esta sentencia en el Diario Oficial de la Federación, en los términos precisados en el apartado VII de este dictamen.
-
-CUARTO. Publíquese esta resolución en el Diario Oficial de la Federación, en el Periódico Oficial “Plan de San Luis”, así como en el Semanario Judicial de la Federación y su Gaceta”
-
-Como podemos advertir de lo antes apuntado, el Máximo Tribunal de la Nación, a través del resolutivo segundo de la sentencia y de acuerdo con lo señalado en el apartado VI de la misma, sin entrar al estudio del fondo del asunto, determinó la invalidez de los Decretos, 0661, publicado en el Periódico Oficial del Estado, el 20 de junio de dos mil diecisiete, que expide la Ley de Asistencia Social para el Estado y Municipios de San Luis Potosí, de conformidad con lo establecido en el apartado VI de esta decisión y, por extensión, la de los diversos legislativos 0609 y 0611, publicados en dicho medio oficial, el cinco y diez de marzo de dos mil veinte, respectivamente, en razón de no haber consultado a las personas con discapacidad, de conformidad con lo establecido por el artículo 4.3 de la Convención sobre los Derechos de las Personas con Discapacidad.
-
-En razón de lo anterior, en Sesión Ordinaria de fecha 8 de abril del año que transcurre, fue enviada a las comisiones: de Salud y Asistencia Social; Derechos Humanos, Igualdad y Género; y Puntos Constitucionales, la iniciativa con el número de turno 6444 que impulsa expedir la Ley de Asistencia Social para el Estado y Municipios de San Luis Potosí, presentada por el entonces Diputado Martín Juárez Córdova y la Ciudadana Cecilia de los Ángeles González Gordoa.
-
-En este sentido y derivado de los resolutivos mencionados, este Honorable Congreso del Estado con fecha 21 de octubre del año en curso, en Sesión Ordinaria se aprobó el dictamen con proyecto de resolución, inherente a la “Convocatoria para la Consulta Pública Dirigida a las Personas con Discapacidad, respecto de la Iniciativa que propone Expedir la Ley de Asistencia Social para el Estado y Municipios de San Luis Potosí”, misma que fue publicada el 29 de octubre de la anualidad que transcurre, se publicó en Edición Extraordinaria del Periódico Oficial del Estado “Plan de San Luis, misma que se efectuó en apego a la reforma constitucional de 2011 en la que se hace específico que en los Estados Unidos Mexicanos todas las personas gozarán de los derechos humanos reconocidos en esta Constitución y en los tratados internacionales de los que el Estado Mexicano, tal es el caso de la Convención de los Derechos de las Personas con Discapacidad (CDPD) que pasa a formar parte de ese paquete de constitucionalidad, de cumplimiento obligatorio.
-
-Sobre el particular hay que mencionar que sobresale el punto 3 del artículo 4° de la CDPD, que establece que, en la elaboración y aplicación de legislación y políticas para hacerla efectiva, los Estados Partes celebrarán “consultas estrechas” y colaborarán activamente con las personas con discapacidad, incluidas las niñas y los niños con discapacidad, a través de las organizaciones que las representan, ello implica la colaboración con la sociedad civil organizada en torno a los temas que atañen a las personas con discapacidad, marcando el inicio de un cambio de paradigma en el diseño de políticas públicas destinadas al bienestar, el desarrollo y la inclusión de las personas con discapacidad, al pasar de un modelo que sólo se encargaba de la medicación, la rehabilitación y la asistencia social, a uno que además, tome en cuenta el entorno en el que las personas se desarrollan y que éste puede ser más discapacitante que las deficiencias de las propias personas.
-
-En razón de ello, el Congreso del Estado, en un hecho sin precedentes, realizó una Consulta Pública dirigida a las Personas con Discapacidad, durante el mes de noviembre del año que transcurre, obteniendo una participación de 3,308 propuestas y opiniones, y misma que a fin de dar cumplimiento al Principio de Máxima Publicidad, fue divulgada en todos y cada uno de los 58 municipios del Estado, obteniéndose los datos siguientes:
-
-En términos de participación en la consulta desagregada por sexo, encontramos que la mayor participación corresponde a los hombres con el 50.97% y el de las mujeres el 46.83%, de igual forma, se detectó que conforme a los tipos de discapacidad definidos por la Convención de los Derechos de las Personas con Discapacidad y que son los siguientes:
-
-1.- Personas con Discapacidad Física.
-
-2.- Personas con Discapacidad Visual con baja visión, con debilidad visual o ciego(a).
-
-3.- Personas con Discapacidad Auditiva, Sorda o con Hipoacusia.
-
-4.- Personas con Discapacidad Mental, Psicosocial o con Autismo.
-
-5.- Personas con Discapacidad Intelectual.
-
-El tipo de Discapacidad que existe en nuestro Estado con mayor presencia, fue la discapacidad motriz con el 40.24 % de la población que participó en la Consulta.
-
-Cabe señalar que al momento de la sistematización de la información de la consulta multicitada, se detectó que de forma reiterada las y los consultados refieren las siguientes necesidades, por lo que concluimos pertinente adjuntar dicha demanda como parte de esta consulta las siguientes cifras.
-
-Necesidad alimentaria y Económica 32.19% Atención medica 6.32 % Aparatos auditivos 2.39 % Andadera, bastón, muletas, silla de ruedas. 1.69% Actividades recreativas 4.66% Vivienda 0.73 Transporte 2.93 % Señalamientos 1.90 % Lentes 0.60% Especialistas, medicamentos y terapias 11.58% Empleo 7.22 % Educación 3.48%
-
-De donde se desprende que la alimentación y la económica es la principal necesidad identificada y con ello, permite que el órgano rector de la Asistencia Social en el Estado, atienda mediante una redirección en materia de beneficiarios el programa que realiza en materia de apoyo alimentario.
-
-A lo anterior, cabe agregar que el requerimiento de especialistas, medicamentos y terapias con un 11.58%, siendo tema adicional a los anteriores la atención medica 6.32 % cuya sumatoria arroja la cantidad de 17.9% resulta ser la segunda demanda de las y los encuestados.
-
-De igual forma la necesidad de contar con un empleo ha sido manifestado por el 7.22 % de la población participante representado la tercera prioridad reflejada a través de la participación de las personas con discapacidad.
-
-Las anteriores manifestaciones son el marco para referenciar la política pública tomando como base la proveniencia de información de primera mano expresada por el citado sector poblacional.
-
-Además, cabe señalar que los grupos etarios que dieron mayor respuesta a la consulta en mención fueron los rangos de edad entre los 18 y 30 años con el 18.61%. De los 31 a los 40 años con el 13.59% y de 60 años el 14.19% lo cual refleja la participación de personas a partir de la mayoría de edad.
-
-Derivado de los resultados de la Consulta señalada y conforme a la obligatoriedad de la participación de las personas con Discapacidad, y atendiendo al lema “Nada de Nosotros sin nosotros”, este Honorable Congreso del Estado, encuentra factible en hacer partícipe al Consejo Técnico de las Personas con Discapacidad, como integrante del Sistema Estatal de Asistencia Social, quien tiene como objetivo el establecer las políticas, operar, organizar, supervisar y evaluar la prestación de los servicios de asistencia social de jurisdicción local y los concurrentes con la Federación, de conformidad con la Ley General de Salud, Ley Sobre el Sistema Nacional de Asistencia Social, Ley de Salud del Estado de San Luis Potosí, las Normas Oficiales Mexicanas que resulten aplicables, constituido por el Ejecutivo del Estado, las dependencias y entidades de la administración pública vinculadas a la asistencia social.
-
-La intención de que el Consejo Técnico de las Personas con Discapacidad participe al interior del Sistema Estatal de Asistencia Social, dada su conformación tiene por finalidad en términos de la Ley para la Inclusión de las Personas con Discapacidad en el Estado y Municipio de San Luis Potosí, conforme el artículo 46, que a la letra dice:
-
-“ARTICULO 46. El Consejo Técnico de las Personas con Discapacidad es un órgano auxiliar del titular del Ejecutivo del Estado, a través del Sistema para el Desarrollo Integral de la Familia del Estado, y tiene a su cargo la coordinación, estudio, discusión, vigilancia y aplicación de los programas y políticas públicas de la Entidad, y recomendar las acciones conducentes para las personas con discapacidad; sus integrantes no percibirán retribución, emolumento o compensación alguna, y se seleccionarán bajo convocatoria emitida por dicha Dirección”. (Énfasis añadido)
-
-Emitir opiniones, recomendaciones, así como, establecer las líneas de acción para la prestación de servicios de asistencia social en todas aquellas dependencias de la Administración Pública Estatal que presenten algún tipo de servicio relacionado con las Personas con Discapacidad en materia de Asistencia Social, lo anterior, permite que éstas participen activamente en aquellos asuntos que les competen logrando así, garantizar el acceso pleno al ejercicio de sus derechos humanos y en igualdad de condiciones con las demás.
-
-Emitir opiniones, recomendaciones, así como, establecer las líneas de acción para la prestación de servicios de asistencia social en todas aquellas dependencias de la Administración Pública Estatal que presenten algún tipo de servicio relacionado con las Personas con Discapacidad en materia de Asistencia Social, lo anterior, permite que éstas participen activamente en aquellos asuntos que les competen logrando así, garantizar el acceso pleno al ejercicio de sus derechos humanos y en igualdad de condiciones con las demás.
-
-En este mismo orden de ideas, es oportuno mencionar que el INEGI presenta para San Luis Potosí, en materia de Personas con Discapacidad, la información siguiente:
-
-La situación que guarda lo relacionado con las personas con discapacidad, de acuerdo con datos del Censo de Población y Vivienda 2020, en México existen 6.1 millones de personas con algún tipo de discapacidad, de los cuales 2.5 millones están en el grupo de edad de más de 65 años y 981 mil en el grupo de 55 a 64 años (sumando ambos el 57.4% del total de personas con discapacidad), poco menos de 744 mil, en el grupo de 45 a 54 años de edad, y la incidencia en número de personas baja en los grupos de menor edad.
-
-En el Estado de San Luis Potosí existen 143 mil 861 personas con discapacidad, cifra que representa el 5.9% del total de la población y coloca a la Entidad en el lugar número 18 dentro de las que tienen mayor porcentaje de población con algún tipo de discapacidad. De acuerdo con el Censo 2020, también existen 335 mil 739 personas en condición de limitación, representando el 11.9% de la población total y ubicando al Estado en el lugar 22 a nivel nacional en cuanto a porcentaje de población en condición de limitación.
-
-De acuerdo con el Instituto Nacional de Estadística y Geografía INEGI, la discapacidad se define como: término genérico que comprende las deficiencias en las estructuras y funciones del cuerpo humano, las limitaciones en la capacidad personal para llevar a cabo tareas básicas de la vida diaria y las restricciones en la participación social que experimenta la persona al involucrarse en situaciones del entorno donde vive.
-
-.Caminar, subir o bajar.
-
-.Ver (aun usando lentes).
-
-Mover o usar brazos o manos.
-
-Recordar o concentrarse.
-
-Oír (aun usando aparato auditivo).
-
-Bañarse, vestirse o comer.
-
-Hablar o comunicarse.
-
-Población con algún problema o condición mental.
-
-Es importante advertir que las mediciones que elabora el INEGI se hacen con base en la declaración del informante respecto a si una persona se encuentra en condición de limitación o discapacidad en razón de la dificultad con que realiza las actividades antes enunciadas.
-
-De acuerdo a los resultados del Censo de Población y Vivienda 2020 las características específicas de la población con discapacidad y limitación en el Estado de San Luis Potosí son las siguientes:
-
-Tanto para la población con discapacidad como para la población con limitación es mayor el porcentaje de mujeres que de hombres que presentan dichas condiciones, siendo estos porcentajes de 51.9% y 48.1%, respectivamente.
-
-Una proporción considerable de la población en condición de discapacidad se encuentra en edades avanzadas; más de la mitad, el 53.3% de la población con discapacidad tiene 60 años o más. La población en condición de limitación muestra mayor concentración en la población de edades comprendidas entre los 40 a los 74 años de edad (57.9%); principalmente el grupo de edad de 50 a 54 años, donde se ubica el mayor porcentaje de personas en condición de limitación (9.8%).
-
-Lo cual nos parece sugerir que las personas comienzan a presentar alguna dificultad en la ejecución de sus actividades básicas alrededor de los 40 años, y que el mayor porcentaje de personas con limitación y discapacidad se encuentra en edades más avanzadas (60 años y más).
-
-Para la OMS (2011), la discapacidad forma parte de la propia condición humana, por lo que existe una alta probabilidad de que cualquier persona se encuentre en condición de discapacidad en algún momento de su vida. Esta probabilidad aumenta conforme la edad de la persona avanza, por ello una elevada proporción de personas adultas mayores se encuentran en esta condición. Asimismo, dado el envejecimiento poblacional del país es probable que aumente el número de personas con discapacidad.
-
-De acuerdo con el INEGI los municipios del Estado de San Luis Potosí con mayor porcentaje de población con deficiencias físicas o mentales son: Aquismón, Tamuín, Xilitla, Mexquitic de Carmona, Tamazunchale, Matehuala, Rioverde, Ciudad Valles, Soledad de Graciano Sánchez y San Luis Potosí, con porcentajes que van de 1.9% a 27.2% (Censo 2020 de INEGI)
-
-De 2010 a 2020 el porcentaje de personas con alguna limitación se incrementó de 4.5% al 11.9%. En la participación porcentual de mujeres con limitación se incrementó de 2010 a 2020 al pasar de 49.1% a 53.5%, mientras que para los hombres disminuyó del 50.1% al 46.5%.
-
-En la Entidad, para 2020 las actividades en las que las personas con discapacidad manifiestan tener dificultad o imposibilidad para su realización son:
-
-1\. Caminar, subir o bajar usando sus piernas, 47.0%
-
-2\. Ver (aun usando lentes), 42.2%
-
-3\. Escuchar (aun usando aparato auditivo), 23.6%
-
-4\. Aprender, recordar o concentrarse, 19.3%
-
-5\. Bañarse, vestirse o comer, 20.0%
-
-6\. Hablar o comunicarse, 15.7% Las causas de discapacidad en el Estado son: la edad avanzada de las personas (30.7%), una enfermedad 38.9%, de nacimiento (14.1%) y los accidentes (12.7%).
-
-Las causas de la limitación en el Estado son: la edad avanzada de las personas (28.8%), una enfermedad 34.7%, de nacimiento (10.1%) y los accidentes (10.6%).
-
-La edad avanzada es la principal causa de dificultad para aprender, recordar o concentrarse (39.4%); escuchar (aunque use aparato auditivo) (52.0%) Las enfermedades son la principal causa de dificultad para caminar, subir o bajar usando sus piernas (37.2%); ver, aun usando lentes (42.0%); y bañarse, vestirse o comer (32.1%). Mientras que la principal causa de dificultad para hablar o comunicarse es de nacimiento (33.8%).
-
-En San Luis Potosí existen 14 mil 514 personas hablantes de lengua indígena en condición de discapacidad, y 31 mil 841 en condición de limitación, lo que representa el 6.3% y el 13.8% de la población hablante de lengua indígena, respectivamente; porcentajes que se asemejan de los correspondientes a la población no hablante de lengua indígena 5.1% y 12.3%, respectivamente.
-
-La mayoría de la población con discapacidad en el Estado tiene acceso o está afiliada a los servicios de salud (83.5%); principalmente en el INSABI (39.8%), IMSS (34.1%) e ISSSTE (6.2%). De 143 mil 861 personas con discapacidad, 23 mil 619 no contaban con afiliación en 2020.
-
-El porcentaje de personas en condición de discapacidad y limitación que analfabeta es de 23.5% y 9.6%, respectivamente; en tanto que el de la población sin discapacidad ni limitación es 2.6%. El 11.6% de la población en condición de discapacidad no cuenta con ningún grado de estudio, y es mayor el porcentaje de personas sin discapacidad y limitación con grado académico de secundaria, que el porcentaje correspondiente a personas en condición de discapacidad.
-
-El porcentaje de personas en condición de discapacidad y limitación que no saben leer y escribir es de 24.5% y 10.7%, respectivamente; en tanto que el de la población sin discapacidad ni limitación es 6.1%. El 87.8% de personas en condición de limitacion y el 93.2% con discapacidad, no asisten a la escuela. El 23.0% de la población en condición de discapacidad no cuenta con ningún grado de estudio, y es mayor el porcentaje de personas sin discapacidad y limitación con grado académico de secundaria, media superior y superior que el porcentaje correspondiente a personas en condición de discapacidad.
-
-Del total de la población de 12 años y más en condición de discapacidad en la Entidad (132,847 habitantes), solo el 33.1% pertenece a la población económicamente activa (P.E.A), es decir trabajan o buscan trabajo. La mayor parte de la P.E.A y de la P.E.A ocupada (porcentaje de la población que, en efecto, trabaja) son hombres (62.0% y 61.8%, respectivamente).
-
-La población con discapacidad que no trabaja ni busca trabajo (población no económicamente activa PNEA), se dedica a los quehaceres del hogar (30.7%), no trabaja por su discapacidad (33.1%), es pensionado o jubilado (14.0%), son estudiantes (4.9%) o se encuentra en alguna otra situación (17.2%).
-
-Las dificultades que enfrenta una persona con discapacidad desaparecen cuando se eliminan las barreras que ella encuentra en el entorno social donde desarrolla su vida cotidiana, de tal manera que los lugares, los servicios, los utensilios y la información sean accesibles para ella, de la misma manera que para el resto de la población. Por ello son necesarias políticas públicas que se propongan adaptar dicho entorno para asegurar su plena inclusión y participación en la sociedad.
-
-El Consejo Estatal de Población advierte que “las políticas públicas precisan diseñar estrategias orientadas a generar las condiciones que mejoren la calidad de vida de esta población y faciliten su integración plena al tejido social.”
-
-Además de lo ya expuesto como resultado de la Consulta realizada por el Poder Legislativo y cifras que se presentan en la presente, resulta razón indispensable para que las Personas con Discapacidad participen y que sus opiniones sean tomadas en cuenta; con este substancial cambio se garantizará que la creación y aplicación de las políticas públicas dirigidas a la atención de las Personas con Discapacidad, se logre el cambio de paradigma respecto del modelo con el que hasta día de hoy han sido atendidos, siendo el “Modelo Médico” y que con la presente Ley, se estará por la implementación de un “Modelo Social” pues, será las mismas Personas con Discapacidad quienes colaboraran de forma directa en la construcción de este cambio en la atención de sus necesidades a fin de garantizar condiciones de igualdad con los demás. No debemos dejar de recordar que históricamente, las personas con discapacidad han luchado por hacerse oír en debates sobre inclusión y desarrollo. La situación ha ido cambiando de forma progresiva, sin embargo, queda mucho por hacer para que su participación plena y efectiva sea una realidad, sin ningún viso de desigualdad y por ende, discriminación.
-
-Por lo que se refiere, al tema de accesibilidad a los diferentes espacios públicos derivado de las propuestas de la Consulta citada, este Congreso del Estado considera viable que sea el DIF Estatal, la autoridad que vigile que las dependencias y entidades de la administración pública del Estado y municipios, para que realicen las acciones de accesibilidad y los ajustes razonables con la finalidad de garantizar la accesibilidad a los derechos humanos en condiciones de igualdad de las personas con discapacidad.
-
-Es importante remarcar que la Asistencia Social, no sólo aborda el tema de las Personas con Discapacidad, sino además a personas que se encuentran en una situación de vulnerabilidad y que las hace sujetas a la misma, en este sentido, con esta Legislación de Asistencia Social, se armonizan diversos dispositivos normativos relacionados con materias inherentes a las Procuradurías de, Protección de Niñas, Niños y Adolescentes y Defensa de las Personas Adultas Mayores.
-
-Por otra parte, en el momento del análisis legislativo se detectó y modificó el lenguaje que discriminatorio, incluyendo el enfoque de género a fin de no actualizar patrones que reiteren la discriminación de los operadores de la norma.
-
-En este mismo orden de ideas, se incorpora en el Sistema Estatal de Asistencia Social, al Instituto Potosino de la Juventud a través de su titular, lo anterior, debido a la importancia de sus funciones que desempeña en la Entidad a través del diseño e implementación de políticas públicas y programas enfocados a la atención de jóvenes en temas de interés, como, la prevención de enfermedades de transmisión sexual, bullying, adicciones, cuya población objetivo en la focalización de esfuerzos, son adolescentes.
-
-De igual forma, con el propósito de ampliar la participación de los Sistemas Municipales para el Desarrollo Integral de la Familia, en el seno del Consejo Estatal de Asistencia Social, buscando contar con un diagnóstico acorde a la realidad social que prevalece, desde una perspectiva plural, es factible incrementar de uno, a tres representantes, por cada una de las cuatro zonas del Estado; para ello, se deberá formalizar mediante acuerdo tomado en reunión regional, coordinada a través de los Representantes Regionales de Zona del DIF Estatal, misma que deberá celebrarse dentro de los primeros dos meses posteriores a la toma de protesta de los Ayuntamientos y notificarlo al Consejo Estatal de Asistencia Social a través de la Secretaria Ejecutiva, para legitimar la incorporación de los tres representantes de los Sistemas Municipales para el Desarrollo Integral de la Familia, por cada una de las regiones en que se integra nuestra entidad.
-
-Cabe que señalar que a esta Ley, se le ha adicionado lo relacionado con el Comité Técnico de Adopción, toda vez, que actualmente es un órgano colegiado de la Procuraduría de Protección de Niñas, Niños y Adolescentes encargado de evaluar a las personas solicitantes de adopción, y en su caso, opinar favorablemente a la Procuraduría para que ésta emita el Certificado de Idoneidad correspondiente, así como intervenir en cualquier asunto que se refiera a los procedimientos de adopción. Es de notar que la Procuraduría de Protección es quién integra los expedientes administrativos de adopción de las personas solicitantes, lo que implica la evaluación psicológica y socio económica a las personas solicitantes de adopción; tramitar los juicios de pérdida de patria potestad de los niños, niños y adolescentes susceptibles de adopción.
-
-Bajo este esquema, la Procuraduría se convierte en juez y parte del procedimiento de adopción, sin existir una unidad que garantice la imparcialidad de los procesos, ya que aunado a que el Comité es un órgano colegiado de la Procuraduría de Protección, es secretario técnico del mismo, por lo que se establece que el Secretario Técnico sea el director de Asuntos Jurídicos y Derechos Humanos del DIF Estatal.
-
-La forma de integración no contempla a los titulares de los Centros de Asistencia Social Pública en la que se encuentran albergados los niños, niños y adolescentes susceptibles de adopción (Centros de Asistencia Social Margarita Maza de Juárez, Rosario Castellanos y Rafael Nieto), quienes son los que cuentan con la información a detalle sobre éstos, información consistente en: perfil psicológico, de personalidad y conductual lo que permitiría una adecuada vinculación entre los sujetos de adopción y las personas solicitantes.
-
-Por otro lado, se elimina la figura de Presidente del Patronato de la Casa Cuna Margarita Maza de Juárez como Segunda Consejería y sustituirla por el o la Directora General del Centro de Asistencia Social Margarita ya que con fecha 17 de septiembre de 2019 se creó el Centro en referencia como Organismo Público Descentralizado del Ejecutivo del Estado.
-
-Visto lo anterior, se cambia la denominación de Comité a Consejo ya que también estaría integrado por Organismos Públicos Descentralizados y que dicho Consejo sea un órgano colegiado del DIF Estatal, precisando la necesidad de que la Secretaría Técnica sea una unidad que esté ajena a la integración de expedientes de las personas solicitantes de adopción así como a los niños, niñas y adolescentes susceptibles de adopción; vistas las consideraciones antes citadas, se brindará mayor certeza y transparencia a los trámites de adopción.
-
-Finalmente, hemos de agregar que el respeto, protección y ejercicio de los derechos humanos deben ser la base para la actuación de todas aquellas instituciones y organismos encargados de brindar Asistencia Social a todo aquella persona que por su situación de vulnerabilidad la necesite, y para ello es de suma importancia la actualización y sensibilización del personal que trabaja de manera directa con las personas que así lo requieran, ya sea desde Sistema Estatal o Municipal DIF o de otras instituciones y dependencias de Gobierno del Estado, vinculadas a la Asistencia Social, lo anterior, permite que su labor diaria contribuya a la dignificación y empoderamiento de todo ser humano que así lo necesite.
 
 ### TÍTULO PRIMERO · DE LA ASISTENCIA SOCIAL
 
 #### Capítulo I · Disposiciones Generales
 
-ARTÍCULO 1°. La presente Ley es de orden público e interés social, y tiene por objeto establecer las bases y procedimientos del Sistema Estatal de Asistencia Social, que coordina la prestación de los servicios asistenciales en la Entidad.
+###### ARTÍCULO 1°.
+
+La presente Ley es de orden público e interés social, y tiene por objeto establecer las bases y procedimientos del Sistema Estatal de Asistencia Social, que coordina la prestación de los servicios asistenciales en la Entidad.
 
 Este sistema estará integrado por el Ejecutivo del Estado, las dependencias y entidades de la administración pública vinculadas a la asistencia social, los DIF municipales y las instituciones de asistencia privada inscritas en el Directorio Estatal de Instituciones de Asistencia Social y certificadas por el DIF Estatal.
 
-ARTÍCULO 2°. El Ejecutivo del Estado, los ayuntamientos y las instituciones de asistencia privada, en la medida de sus posibilidades presupuestales, proporcionarán servicios de asistencia social a las personas sujetas a la misma, con el objeto de garantizar el acceso pleno al ejercicio de sus derechos humanos y en igualdad de condiciones con las demás.
+###### ARTÍCULO 2°.
 
-ARTÍCULO 3°. Para efecto de interpretación de la presente Ley se entenderá por:
+El Ejecutivo del Estado, los ayuntamientos y las instituciones de asistencia privada, en la medida de sus posibilidades presupuestales, proporcionarán servicios de asistencia social a las personas sujetas a la misma, con el objeto de garantizar el acceso pleno al ejercicio de sus derechos humanos y en igualdad de condiciones con las demás.
+
+###### ARTÍCULO 3°.
+
+Para efecto de interpretación de la presente Ley se entenderá por:
 
 I. AGEB: Áreas Geoestadísticas Básicas;
 

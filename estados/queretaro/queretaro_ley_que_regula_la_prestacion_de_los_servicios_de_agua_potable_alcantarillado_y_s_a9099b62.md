@@ -240,7 +240,7 @@ El Programa Hídrico Estatal será diseñado con la integración del análisis d
 
 El Programa Hídrico Estatal tendrá una vigencia de cinco años, y deberá estar alineado al Plan Estatal de Desarrollo y al Programa Nacional Hídrico, sin que pueda exceder del período de la administración estatal. El Programa podrá ser sujeto a revisión planteada por la Comisión, cuando se presente alguna situación contingente, de caso fortuito o fuerza mayor, que impacte en las previsiones, estrategias y acciones previstas en dicho instrumento; (Ref. P. O. No. 25, 9-IV-24)
 
-II. Promover la participación efectiva de los sectores social, privado y grupos en situación de vulnerabilidad en la entidad, para lo cual, la Comisión convocará desde las etapas iniciales del proceso de construcción del Programa a mesas, grupos de trabajo, comités técnicos especializados y regionales con los diferentes sectores, instituciones académicas y especialistas, así como fomentar el apoyo en la conformación, consolidación, y operación, de grupos intersectoriales; quienes podrán formular propuestas y opiniones para construir políticas y directrices en la planificación y programación hídrica, y en su caso, emitir análisis en la materia. (Ref. P. O. No. 25, 9-IV-
+II. Promover la participación efectiva de los sectores social, privado y grupos en situación de vulnerabilidad en la entidad, para lo cual, la Comisión convocará desde las etapas iniciales del proceso de construcción del Programa a mesas, grupos de trabajo, comités técnicos especializados y regionales con los diferentes sectores, instituciones académicas y especialistas, así como fomentar el apoyo en la conformación, consolidación, y operación, de grupos intersectoriales; quienes podrán formular propuestas y opiniones para construir políticas y directrices en la planificación y programación hídrica, y en su caso, emitir análisis en la materia. (Ref. P. O. No. 25, 9-IV- 24)
 
 La promoción de la participación precisada en el párrafo anterior, se ejecutará a través de la Comisión en coordinación con el Centro Estatal de Participación Ciudadana de Querétaro, quienes de manera conjunta emitirán las convocatorias correspondientes en términos de las disposiciones aplicables; (Ref. P. O. No. 25, 9-IV-24)
 
@@ -1332,7 +1332,7 @@ VIII. Registrar, monitorear y vigilar el cumplimiento de las disposiciones de la
 
 IX. Aplicar las sanciones y las multas que deberán cubrir los usuarios que realizan actividades susceptibles de crear contaminación del agua o generar aguas residuales al hacer descargas sin el permiso de descarga o sin realizar el tratamiento de las mismas; (Adición P. O. No. 25, 9-IV-24)
 
-X. Revisar los proyectos de las obras de los sistemas de tratamiento que se pretendan construir por parte de los particulares, que descarguen al Alcantarillado y, en su caso, recomendar las modificaciones que estime convenientes, y (Adición P. O. No. 25, 9-IV-
+X. Revisar los proyectos de las obras de los sistemas de tratamiento que se pretendan construir por parte de los particulares, que descarguen al Alcantarillado y, en su caso, recomendar las modificaciones que estime convenientes, y (Adición P. O. No. 25, 9-IV- 24)
 
 XI. Las demás que expresamente les otorgue la Ley. (Adición P. O. No. 25, 9-IV-24)
 

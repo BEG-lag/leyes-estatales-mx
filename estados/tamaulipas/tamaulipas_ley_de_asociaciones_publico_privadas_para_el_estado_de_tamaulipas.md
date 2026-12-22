@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-02-12'
 ---
 
 # Ley de Asociaciones Público Privadas para el Estado de Tamaulipas
@@ -580,7 +581,7 @@ I. Si el proyecto no se considera procedente, por no ser de interés público, p
 
 II. Si el proyecto propuesto se considera procedente, pero se decide no impulsar su desarrollo por cualquier razón, la Entidad del Sector Público podrá ofrecer al promotor adquirir los estudios realizados, junto con los derechos de autor y de propiedad industrial correspondientes, mediante reembolso de todo o de una parte de los costos incurridos, siempre y cuando esa adquisición reporte un beneficio para la Entidad del Sector Público; y
 
-III. Si el Proyecto propuesto se considera procedente y se decide impulsar su desarrollo, la Entidad del Sector Público procederá a preparar el proyecto de conformidad con lo previsto en esta Ley y su Reglamento y entregará al promotor un certificado en el que se indicará el nombre del beneficiario, el monto y las demás condiciones para reembolsar los gastos incurridos por los estudios realizados, en caso de que el contrato correspondiente sea adjudicado y el promotor no sea el desarrollador del mismo, quedando su pago a cargo de este último, lo cual deberá́ preverse en los documentos que rijan el proceso de contratación. Contra entrega de dicho certificado, todos los derechos relativos a los estudios presentados pasarán a dominio de la Entidad del Sector Público.
+III. Si el Proyecto propuesto se considera procedente y se decide impulsar su desarrollo, la Entidad del Sector Público procederá a preparar el proyecto de conformidad con lo previsto en esta Ley y su Reglamento y entregará al promotor un certificado en el que se indicará el nombre del beneficiario, el monto y las demás condiciones para reembolsar los gastos incurridos por los estudios realizados, en caso de que el contrato correspondiente sea adjudicado y el promotor no sea el desarrollador del mismo, quedando su pago a cargo de este último, lo cual deberá preverse en los documentos que rijan el proceso de contratación. Contra entrega de dicho certificado, todos los derechos relativos a los estudios presentados pasarán a dominio de la Entidad del Sector Público.
 
 Los actos u omisiones que impliquen el incumplimiento a lo establecido en el presente artículo serán sancionados de conformidad con lo previsto en la Ley de Responsabilidades Administrativas del Estado de Tamaulipas y demás disposiciones aplicables en términos de la Constitución Política del Estado de Tamaulipas.
 
@@ -1430,7 +1431,7 @@ Dado en la residencia del Poder Ejecutivo, en Victoria, Capital del Estado de Ta
 
 ATENTAMENTE.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- FRANCISCO JAVIER GARCÍA CABEZA DE VACA.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.- CÉSAR AUGUSTO VERÁSTEGUI OSTOS.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. LXIII-817, DEL 6 DE AGOSTO DE 2019 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 100, DEL 20 DE AGOSTO DE 2019.
 

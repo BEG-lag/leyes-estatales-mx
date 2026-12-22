@@ -3,13 +3,14 @@ title: Ley para la Administracion de las Aportaciones Transferidas al Estado y M
 slug: san_luis_potosi_ley_para_la_administracion_de_las_aportaciones_transferidas_al_estado_y_municipios_de_san
 kind: ley
 jurisdiction: San Luis Potosí
-last_reform: '2025-10-20'
+last_reform: '2025-10-14'
 articles: 91
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2025/10/Ley%20para%20la%20Administracion%20de%20las%20Aportaciones%20Transferidas%20%20%28al%2014%20de%20octubre%202025%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-10-14'
 ---
 
 # Ley para la Administracion de las Aportaciones Transferidas al Estado y Municipios de San Luis Potosi

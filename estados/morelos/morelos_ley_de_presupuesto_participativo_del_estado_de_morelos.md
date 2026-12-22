@@ -3,9 +3,9 @@ title: Ley de Presupuesto Participativo del Estado de Morelos
 slug: morelos_ley_de_presupuesto_participativo_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-30'
 articles: 28
 source: https://marcojuridico.morelos.gob.mx/documentos/2833/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
 audit: publicado
@@ -15,127 +15,13 @@ congress_last_reform: '2024-10-30'
 
 # Ley de Presupuesto Participativo del Estado de Morelos
 
-###### Artículo 1º.
-
-(…)
-
-Todas las autoridades, en el ámbito de sus competencias, tienen la obligación de promover, respetar, proteger y garantizar los derechos humanos de conformidad con los principios de universalidad, interdependencia, indivisibilidad y progresividad.
-
-Por su parte, el propio dispositivo legal en mención en su primer párrafo, señala, que, en materia de Derechos Humanos, todas las personas gozarán de aquellos reconocidos por el propio texto constitucional como por los Tratados Internacionales de los cuales México sea parte.
-
-En esta tesitura, la Declaración Universal de los Derechos Humanos de 1948 y el Pacto Internacional de los Deberes Civiles y Políticos señalan:
-
-Artículo 21, numeral 1, de la Declaración Universal de los Derechos Humanos:
-
-“Toda persona tiene derecho a participar en el gobierno de su país, directamente o por medio de representantes libremente escogidos”;
-
-Por su parte, el Pacto Internacional de los Deberes Civiles y Políticos de 1966 señala en su artículo 25:
-
-“Artículo 25. Todos los ciudadanos gozarán, sin ninguna de las distinciones mencionadas en el artículo 2, y sin restricciones indebidas, de los siguientes derechos y oportunidades:
-
-a) Participar en la dirección de los asuntos públicos, directamente o por medio de representantes libremente elegidos”;
-
-De lo anterior se colige, que es un mandato constitucional promover la participación civil en todos aquellos asuntos de interés público, ya sea por mecanismos de participación directa o por medio de representantes.
-
-Ahora bien, el artículo 31 de la Constitución Federal, señala en su fracción IV:
-
-“Artículo 31. Son obligaciones de los mexicanos:
-
-(…)
-
-IV. Contribuir para los gastos públicos, así de la Federación, como de los Estados, de la Ciudad de México y del Municipio en que residan, de la manera proporcional y equitativa que dispongan las leyes”.
-
-El artículo constitucional en comento, si bien establece la obligación de los mexicanos para el gasto público, no menos cierto es que en una interpretación sistemática y progresista de los derechos humanos, permite establecer el derecho fundamental de que la propia sociedad mexicana, pueda a través de los mecanismos jurídicos, vigilar y en su caso, participar en la toma de decisiones del ejercicio del gasto público, por ser un tema de interés “público”, contribuyendo así a la consolidación de un estado democrático.
-
-Ante tales consideraciones, la presente propuesta de Ley de Presupuesto Participativo para el Estado de Morelos, tiene como finalidad consolidar la participación ciudadana en una de las decisiones del poder público más trascendentes para fijar el desarrollo social y el ejercicio del gasto público; involucrando a la participación social en la toma de decisiones de un porcentaje de dicho presupuesto que atienda necesidades locales prioritarias para comunidades en lo específico, y que de otra manera, tendrían que esperar a que las mismas fueran consideradas en los planes de desarrollo estatal o municipales.
-
-Existen ya antecedentes no sólo del ámbito local, sino internacional en materia de presupuesto participativo, con experiencias satisfactorias, a decir de la experiencia de Brasil:
-
-“… varios son los aspectos sobre la virtud y potencial del presupuesto participativo:
-
-• El hecho de ser una práctica que logra hacer posible que la población experimente una formación y desarrolle la experiencia de una cultura democrática.
-
-• La reafirmación del compromiso de la Administración Pública con la transparencia de la gestión y la efectividad del gasto público, lo que hace posible mayor control sobre las cuentas del gobierno, crea la posibilidad de aumento de eficiencia y la capacidad administrativa y política resultante del incremento en el nivel de exigencia de la población.
-
-• El fomento de la reorientación de las prioridades para las inversiones en dirección a las poblaciones y zonas con más carencias, lo que contribuye a la puesta en común entre los gestores y la sociedad civil en el proceso de planificación, ejecución, seguimiento y evaluación de las políticas públicas”
-
-La finalidad de establecer la figura del presupuesto participativo en el Estado de Morelos, no solo responde a un aspecto meramente de participación ciudadana, sino que tiene como eje central, fortalecer los lazos vecinales, la armonía social y de coordinación entre los grupos poblacionales que participen dentro de los procesos de consulta.
-
-Por otro lado, la presente propuesta de ley tiene como fundamento las atribuciones del Poder Legislativo, para fijar “los gastos del Estado”, en términos de lo dispuesto por el artículo 40, fracción V de la Constitución Política del Estado Libre y Soberano de Morelos, por lo cual, no constituye una invasión a la esfera de competencias y facultades al Poder Ejecutivo y a los Ayuntamientos, por cuanto hace al artículo 115 de la Constitución Federal.
-
-Sirven de base las siguientes tesis aisladas en materia constitucional:
-
-Tesis: I.8o.A.5 CS (10a.)
-
-PRESUPUESTO DE EGRESOS DE LA FEDERACIÓN. SU ADICIÓN O MODIFICACIÓN EN DETERMINADOS RAMOS NO CONSTITUYE UNA OMISIÓN LEGISLATIVA.
-
-La omisión legislativa se configura cuando el legislador soslaya en su ejercicio obligatorio o potestativo, implementar prerrogativas constitucionales o desarrollar cláusulas de símil naturaleza, a efecto de hacerlas operativas y eficaces. Ahora bien, el presupuesto citado es un acto positivo ya existente. Por tanto, su adición o modificación en determinados ramos, aun cuando se le atribuyan vicios consistentes en dejar de atender o disminuir algunos rubros, no constituye una omisión legislativa.
-
-Tesis: I.8o.A.3 CS (10a.)
-
-PRESUPUESTO DE EGRESOS DE LA FEDERACIÓN. SU OBJETO Y NATURALEZA JURÍDICA.
-
-El presupuesto mencionado tiene como objetivo fundamental el ordenamiento del gasto público, mediante la distribución y asignación de un determinado monto de recursos, estimado con base en los ingresos que se obtendrán por la recaudación de impuestos y la obtención de derechos. Es un acto formalmente legislativo, pero materialmente administrativo, porque desde su origen, el proyecto de presupuesto proviene del Poder Ejecutivo Federal y su estructura, en general, no cambia por el hecho de que la Cámara de Diputados lo apruebe en sus términos o lo modifique.
-
-También es un acto de la administración y no una Ley en sentido estricto, porque el decreto por el que se aprueba lo expide una sola de las Cámaras del Congreso de la Unión y no ambas. Tampoco está dirigido en forma general y abstracta a regular de modo directo la conducta de todos los gobernados, sino que rige para los sujetos obligados por la Ley Federal de Presupuesto y Responsabilidad Hacendaria de todas las entidades en cuanto a la administración y gasto de los recursos públicos que integran el presupuesto; de modo que el proyecto de presupuesto no tiene su génesis en un estricto proceso legislativo, sino que, se reitera, lo crea originariamente el Poder Ejecutivo Federal y la Cámara de Diputados lo aprueba anualmente, previo examen y discusión e, incluso, puede modificarlo, con lo cual, los representantes del pueblo electos democráticamente tienen una intervención constitucional exclusiva para determinar o fijar los montos y destino del gasto público.
-
-Partiendo de los fundamentos jurídicos anteriores, este Congreso del Estado, tiene las facultades necesarias para emitir una Ley, que regule un porcentaje del “gasto público” y destinarlo a partidas presupuestales con objetos específicos, en términos de la propia Ley, pues aun cuando la presentación del presupuesto de egresos es una facultad del Poder Ejecutivo y de los Ayuntamientos, no menos cierto es que su facultad se limita a la presentación de los mismos, en cuanto a que es el Poder Legislativo, quien, como máximo representante de la soberanía popular, determina el destino final de los recursos del Estado.
-
-IV. VALORACIÓN DE LA INICIATIVA.
-
-De conformidad con las atribuciones conferidas a la Comisión de Puntos Constitucionales y Legislación en apego a la fracción II del artículo 104 del Reglamento para el Congreso del Estado de Morelos, se procede a analizar en lo general la iniciativa para determinar su procedencia o improcedencia.
-
-Una vez realizado el análisis a proyecto presentado por el iniciador, podemos decir que, si bien es cierto el presupuesto tiene como premisa central que son los ciudadanos morelenses quienes mejor conocen sus problemas y necesidades, por lo tanto, cuando puedan tomar parte de las decisiones públicas para resolverlos, lo harán con mayor eficacia que el propio gobierno. Con su instrumentación se propicia la apertura gubernamental, la corresponsabilidad gobierno-sociedad, y la rendición de cuentas, al verse los gobiernos obligados a cumplir la voluntad ciudadana.
-
-El programa de las Naciones Unidas para los Asentamientos Humanos (UN-Habitat) ha señalado que el objetivo del presupuesto participativo no solo ejerce democracia mediante el dialogo del poder público con los ciudadanos, la responsabilidad al gobierno ante la sociedad o el favorecer la modernización de la gestión pública; sino que mayormente se trata de un instrumento para intervenir en las prioridades sociales y que favorece la justicia social.
-
-Los ciudadanos se convierten en protagonistas de una gestión pública, es decir, los ciudadanos, plenos, activos, críticos y exigentes; sobre todo, tienen mayor opción de acceso a obras y servicios públicos. Son ellos quienes definen las prioridades de inversión pública; además de que se logra controlar y fiscalizar la ejecución del presupuesto.
-
-Por lo que, la presente expedición de Ley, genera beneficios tanto para el gobierno, como para los gobernados, uno de ellos sería que, los ciudadanos tengan el poder de ejercer y decidir el destino de sus impuestos, se fortalecería el vínculo entre el gobierno y los ciudadanos morelenses, creando coordinación al momento de tomar decisiones, así como también eficientando el gasto público, al focalizarse a partir de las necesidades que los ciudadanos plantean.
-
-Si bien es cierto en el Estado de Morelos existe la participación ciudadana, que también es considerada como mecanismo de democracia directa entre el gobierno y los morelenses, sin embargo su complejidad y su falta de beneficios directos para la sociedad, los vuelve inaplicables en el tema presupuestal, ahora bien como se mencionó en líneas anteriores la figura de participación ciudadana no crea derechos en los gobernados respecto a la toma de decisiones en el tema de presupuesto público, teniéndolos como simples usuarios de un derecho que aunque trascendente, pero con limitaciones. Por lo que resulta necesario expedir la Ley de Presupuesto Participativo para el Estado de Morelos, creando de esta manera derechos y obligaciones de los gobernantes y la ciudadanía morelense, obteniendo una armonía política-social en el Estado de Morelos.
-
-En el tema de participación ciudadana, en la cual los ciudadanos solo figuran como un ente pasivo y receptor de imposiciones; son evidencia clara la necesidad apremiante de impulsar que en el Estado de Morelos se de vida a un instrumento que permita la interacción respetuosa y eficaz entre gobernantes y gobernados, y que haga posible que los ciudadanos tomen parte de las decisiones de manera frecuente en el gasto presupuestal, en beneficio de la ciudadanía.
-
-En consecuencia, la propuesta del iniciador de introducir la figura de presupuesto participativo en el marco jurídico del Estado de Morelos, como un medio de gestión pública que transformaría la relación entre gobernantes y gobernados, para ser una en la que la voluntad ciudadana sea determinante de las decisiones públicas, las acciones gubernamentales y del uso de los recursos públicos.
-
-Lo anterior encuentra sustento en las diversas experiencias exitosas de instrumentación del presupuesto participativo, tal es el caso de la Ciudad de México (antes Distrito Federal), donde desde el año 2011 hasta la actualidad los ciudadanos han decidido sobre una parte del presupuesto público a través de una consulta ciudadana. También es pertinente tomar en cuenta la experiencia desarrollada en el estado de Jalisco, donde sus habitantes eligen de manera abierta y libre que obras debe generarse el dinero y recaudado.
-
-Considerando lo expuesto, esta iniciativa propone incluir el presupuesto participativo en el Estado de Morelos, como una herramienta que, con estricto respeto a la autonomía gubernamental, con la que sus habitantes decidirán en que obras o servicios públicos. De lo anterior y una vez realizado el análisis relativos a la expedición de la Ley de Participación Ciudadana, en las cuales se incorpora como una instancia más de democracia, mediante la cual la ciudadanía pueda elegir las obras que considere de mayor prioridad en beneficio del Estado de Morelos, esta figura de presupuesto participativo vendrá a formar parte de un medio más en el cual la ciudadanía podrá participar con el Gobierno del Estado, en la inversión del presupuesto priorizado las necedades de los Morelenses.
-
-Es por eso que se considera procedente, con las modificaciones adelante descritas, la iniciativa que expide la Ley en comento.
-
-DERECHO COMPARADO
-
-PRESUPUESTO PARTICIPATIVO EN PORTO ALEGRE
-
-La primera vez que se llevaron a cabo unos Presupuestos Participativos en el mundo fue en 1988 en la ciudad de Porto Alegre (Rio Grande do Sul, Brasil); una ciudad formada por millón y medio de habitantes, situada en una región metropolitana habitada por el doble de población. Estas medidas comenzaron a llevarse a cabo con el ascenso al poder del partido progresista Partido dos Trabajadores para dotar a la población de servicios básicos de infraestructuras y reducir las desigualdades sociales. Decidieron seguir el modelo de la Comuna de París de 1871.
-
-PRESUPUESTO PARTICIPATIVO ARGENTINA
-
-En la República Argentina el Presupuesto Participativo comienza a implementarse tras la crisis, económica, política y social de los años 2001 y 2002. Fue la ciudad de Rosario, provincia de Santa Fe, el primer municipio en adoptarlo, sancionando la ordenanza respectiva en 2002 y el primer presupuesto participativo correspondió al año 2003.
-
-PRESUPUESTO PARTICIPATIVO PERÚ
-
-En Perú, hubo experiencias pioneras desde los años 80, cuando se retoma la democracia municipal en el Gobierno democrático del Arquitecto Fernando Belaúnde Terry. En 1984, la nueva municipalidad de Villa El Salvador, distrito del área metropolitana de Lima, su primer alcalde, Michel Azcueta, continúa desde el gobierno local, la experiencia participativa de la organización vecinal, la Comunidad Urbana Autogestionaria de Villa El Salvador, CUAVES, incorporando a la gestión municipal tanto la consulta a los ciudadanos como la decisión que se toma en los cabildos abiertos, incluyendo decisiones sobre el presupuesto municipal, que es recogida por los candidatos a las alcaldías de Brasil del Partido de los Trabajadores, que, una vez en el poder, especialmente en la Ciudad de Porto Alegre, se tranasformó en el "osamento participativo" o presupuesto participativo. Desde el 2003 el desarrollo del Presupuesto Participativo anual es obligatorio para Gobiernos Distritales, Provinciales y Regionales, (unas 1900 jurisdicciones a nivel de distrito) ya que se rige por una Ley de Presupuesto Participativo (Ley N° 28056) expresamente promulgada. Algunas variantes del Participativo en el caso peruano es que la participación no es a título individual sino por representaciones de las organizaciones sociales de la sociedad civil, existe una metodología definida por el Ministerio de Economía y Finanzas en donde la forma de priorizar de los proyectos combina la consulta popular con la ponderación técnica y recientemente se ha implementado el Presupuesto Participativo basado en resultados, que busca priorizar proyectos o actividades que logren resultados e impactos en cuanto a resolver los problemas más urgentes de las poblaciones del Perú, lográndose vincular dicho sistema presupuestario con el sistema de inversión pública.
-
-Sin embargo, los Diputados que integramos esta Comisión Dictaminadora consideramos necesario establecer que el presupuesto destinado a los fines de la Ley materia del presente dictamen, será el que destine finalmente este Poder Legislativo de acuerdo a las posibilidades económicas y la situación financiera de nuestro Estado, esto con el propósito de ir realizando los ajustes necesarios al gasto del Gobierno del Estado y minimizar las afectaciones por su implementación.
-
-V. ESTIMACIÓN DE IMPACTO PRESUPUESTARIO.
-
-De conformidad con lo previsto en la reciente reforma al artículo 43 de la Constitución Local, mediante la publicación del Decreto Número Mil Ochocientos Treinta y Nueve, por el que se reforman diversas disposiciones de la Constitución Política del Estado de Morelos, en el Periódico Oficial “Tierra y Libertad”, número 5487, el 07 de abril de 2017, en el que se estableció que las Comisiones encargadas del estudio de las iniciativas, en la elaboración de los dictámenes con proyecto de ley o decreto, incluirán la estimación sobre el impacto presupuestario del mismo, debe estimarse que dicha disposición deviene del contenido del artículo 16 de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, que tiene como objetivos el incentivar la responsabilidad hacendaria y financiera para promover una gestión responsable y sostenible de las finanzas públicas y fomentar su estabilidad, con política de gasto con planeación desde la entrada en vigor de la legislación para no ejercer gasto que no se contemple en el presupuesto, mediante la contención del crecimiento del gasto en servicios personales, consolidando el gasto eficiente que limite el crecimiento del gasto de nómina.
-
-Debido a lo anterior, esta Comisión Dictaminadora, considera que el presupuesto asignado para el correspondiente a 2020, será el que resulte de una reasignación y optimización de sus recursos financieros y materiales a las distintas áreas del propuesto para el Poder Ejecutivo.
-
-Por lo anteriormente expuesto, esta LIV Legislatura ha tenido a bien expedir la siguiente:
-
-LEY DE PRESUPUESTO PARTICIPATIVO DEL ESTADO DE MORELOS
-
 ### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 #### CAPÍTULO ÚNICO · Objeto, Definiciones y Principios
 
-Artículo 1. La presente Ley es de orden público e interés social y de observancia general en materia de Presupuesto Participativo en el Estado de Morelos, y tiene por objeto la promoción de la participación ciudadana y el debate de la población en la identificación y priorización de obras y proyectos de interés público, en materia de producción, infraestructura, deportiva, cultural, ambiental y de otros tipos; así como en la elaboración, elección, seguimiento, control, evaluación y, en su caso, aplicación y ejecución, del Presupuesto Público en las localidades de alta y muy alta marginación de los municipios del estado de Morelos.
+###### Artículo 1.
+
+La presente Ley es de orden público e interés social y de observancia general en materia de Presupuesto Participativo en el Estado de Morelos, y tiene por objeto la promoción de la participación ciudadana y el debate de la población en la identificación y priorización de obras y proyectos de interés público, en materia de producción, infraestructura, deportiva, cultural, ambiental y de otros tipos; así como en la elaboración, elección, seguimiento, control, evaluación y, en su caso, aplicación y ejecución, del Presupuesto Público en las localidades de alta y muy alta marginación de los municipios del estado de Morelos.
 
 ###### Artículo 2.
 

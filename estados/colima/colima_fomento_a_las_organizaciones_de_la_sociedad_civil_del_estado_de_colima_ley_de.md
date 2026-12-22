@@ -3,13 +3,14 @@ title: Ley de Fomento a las Organizaciones de la Sociedad Civil del Estado de Co
 slug: colima_fomento_a_las_organizaciones_de_la_sociedad_civil_del_estado_de_colima_ley_de
 kind: otro
 jurisdiction: Colima
-last_reform: '2017-01-01'
+last_reform: '2016-12-24'
 articles: 30
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/fomentoOrganizacionesSociedadCivil_24dic2016.doc
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-12-24'
 ---
 
 # Ley de Fomento a las Organizaciones de la Sociedad Civil del Estado de Colima

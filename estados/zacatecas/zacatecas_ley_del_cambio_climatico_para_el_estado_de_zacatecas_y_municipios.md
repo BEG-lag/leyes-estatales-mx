@@ -38,7 +38,7 @@ VI. La participación corresponsable de la sociedad en las acciones de mitigaci�
 
 *Fracción reformada POG 09-01-2021*
 
-VII. Reducir la vulnerabilidad de la población y de los ecosistemas, frente a los efectos adversos del cambio climático, así como crear y fortalecer la capacidad del estado y municipios de respuesta al fenómeno; promoviendo la transversalización del enfoque de género en las políticas públicas de mitigación y adaptación;
+VII. Reducir la vulnerabilidad de la población y de los ecosistemas, frente a los efectos adversos del cambio climático, así como crear y fortalecer la capacidad del estado y municipios de respuesta al fenómeno; promoviendo la transversalización del enfoque de género en las políticas públicas de mitigación y adaptación;
 
 *Fracción reformada POG 09-01-2021*
 
@@ -1978,7 +1978,7 @@ Autoridades para evaluar
 
 La evaluación de la Política Estatal se realizará a través de la Comisión Intersecretarial.
 
-El Programa Estatal se revisará anualmente, dentro del tercer trimestre del año fiscal.
+El Programa Estatal se revisará anualmente, dentro del tercer trimestre del año fiscal.
 
 *Párrafo reformado POG 30-09-2023*
 
@@ -2068,7 +2068,7 @@ III. Promoverá campañas de educación e información en materia de cambio clim
 
 Convenios con los sectores sociales
 
-La persona titular del Poder Ejecutivo del Estado, a través de las dependencias y entidades, en el ámbito de sus respectivas competencias, podrá celebrar convenios con los sectores social y productivo, para impulsar la investigación científica y tecnológica, así como la capacitación en materia de cambio climático, e implementará los instrumentos y acciones necesarios para ello, de conformidad con lo establecido en la presente Ley, los programas y demás disposiciones que deriven de ésta.
+La persona titular del Poder Ejecutivo del Estado, a través de las dependencias y entidades, en el ámbito de sus respectivas competencias, podrá celebrar convenios con los sectores social y productivo, para impulsar la investigación científica y tecnológica, así como la capacitación en materia de cambio climático, e implementará los instrumentos y acciones necesarios para ello, de conformidad con lo establecido en la presente Ley, los programas y demás disposiciones que deriven de ésta.
 
 *Artículo reformado POG 30-09-2023*
 
@@ -2244,7 +2244,7 @@ V. Desarrollar políticas e instrumentos para promover la mitigación, compensac
 
 De fuentes emisoras
 
-La Secretaría, en el ámbito de sus atribuciones, y en colaboración con la Procuraduría de Protección al Ambiente en el Estado, realizará la inspección y vigilancia de las fuentes emisoras de competencia estatal sujetas a reporte, para verificar la información proporcionada, así como su entrega a la autoridad correspondiente en tiempo y forma, de acuerdo con las disposiciones reglamentarias que de esta Ley se deriven.
+La Secretaría, en el ámbito de sus atribuciones, y en colaboración con la Procuraduría de Protección al Ambiente en el Estado, realizará la inspección y vigilancia de las fuentes emisoras de competencia estatal sujetas a reporte, para verificar la información proporcionada, así como su entrega a la autoridad correspondiente en tiempo y forma, de acuerdo con las disposiciones reglamentarias que de esta Ley se deriven.
 
 *Artículo reformado POG 30-09-2023*
 
@@ -2500,7 +2500,7 @@ EL SECRETARIO GENERAL DE GOBIERNO
 
 LIC. JAIME SANTOYO CASTRO.
 
-ARTICULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO
+**ARTICULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO**
 
 PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (23 DE SEPTIEMBRE DE 2015). PUBLICACIÓN ORIGINAL.
 
@@ -2512,7 +2512,7 @@ Artículo Segundo. Se derogan todas las disposiciones que contravengan al presen
 
 PERIÓDICO DEL GOBIERNO DEL ESTADO (09 DE ENERO DE 2021).
 
-Artículo primero. El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
+Artículo primero. El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
 Artículo segundo. Se derogan las disposiciones que se opongan al presente Decreto.
 

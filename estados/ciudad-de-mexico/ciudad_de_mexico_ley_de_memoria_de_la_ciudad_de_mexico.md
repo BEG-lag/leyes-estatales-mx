@@ -8,11 +8,17 @@ articles: 14
 source: https://www.congresocdmx.gob.mx/archivo-4f4b17966c7d1a4efb946f0d5ecda269ae745423.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
+congress_last_reform: '2023-06-02'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley de Memoria de la Ciudad de México
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO ÚNICO · OBJETO Y PRINCIPIOS
 
 ###### Artículo 1.
 
@@ -78,9 +84,9 @@ VI. La inclusión y el reconocimiento de las diferentes visiones culturales, con
 
 VII. El enfoque de género.
 
-T Í T U L O S E G U N D O D E R E C H O A L A M E M O R I A
+### TÍTULO SEGUNDO · DERECHO A LA MEMORIA
 
-C A P Í T U L O I D E R E C H O D E L A S V Í C T I M A S A L A V E R D A D
+#### CAPÍTULO I · DERECHO DE LAS VÍCTIMAS A LA VERDAD
 
 ###### Artículo 6.
 
@@ -92,7 +98,7 @@ En caso de fallecimiento o desaparición, las víctimas indirectas tienen derech
 
 Las víctimas directas e indirectas, así como la sociedad civil podrán participar en todas las etapas de la ejecución de las políticas públicas de memoria. Para ello, el Gobierno de la Ciudad de México adoptará las medidas pertinentes.
 
-C A P Í T U L O I I S I T I O S D E M E M O R I A
+#### CAPÍTULO II · SITIOS DE MEMORIA
 
 ###### Artículo 8.
 
@@ -148,9 +154,9 @@ Las Alcaldías deberán mantener en buen estado los Sitios de Memoria que se enc
 
 Corresponderá a la Comisión de Nomenclatura y a la Secretaría de Desarrollo Urbano y Vivienda, en coordinación con la Comisión de Memoria Histórica, determinar las placas, estatuas, monumentos, esculturas y nomenclatura de calles y colonias a ser retiradas, en función de los parámetros establecidos en la presente Ley.
 
-T Í T U L O I I I P O L Í T I C A S P Ú B L I C A S E N M A T E R I A D E M E M O R I A
+### TÍTULO III · POLÍTICAS PÚBLICAS EN MATERIA DE MEMORIA
 
-C A P Í T U L O Ú N I C O C E N T R O D E D O C U M E N T A C I Ó N Y D E I N V E S T I G A C I Ó N D E L A M E M O R I A
+#### CAPÍTULO ÚNICO · CENTRO DE DOCUMENTACIÓN Y DE INVESTIGACIÓN DE LA MEMORIA
 
 ###### Artículo 14.
 
@@ -164,7 +170,7 @@ III. Difundir y divulgar sus archivos y testimonios orales; y
 
 IV. Propiciar la investigación para contribuir a la educación y difusión, así como para poner a disposición de la ciudadanía información significativa en torno a la violencia política de los cuerpos de seguridad en la Ciudad de México.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

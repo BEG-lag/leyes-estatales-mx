@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2007-05-30'
 ---
 
 # Ley de Amnistía para el Estado de Veracruz
@@ -74,7 +75,7 @@ César Ulises García Vázquez Diputado Secretario Rúbrica.
 
 Por lo tanto en atención a lo dispuesto por el artículo 49 fracción II de la constitución Poética del Estado, y en cumplimiento del oficio SG/000713 de los diputados presidente y secretario de la Sexagésima Legislatura del Honorable Congreso del Estado, mando se publique y se le de cumplimiento. Residencia del Poder Ejecutivo Estatal, a los veinticuatro días del mes de mayo del año dos mil siete.
 
-A t e n t a m e n t e
+Atentamente
 
 Sufragio Efectivo. No reelección.
 

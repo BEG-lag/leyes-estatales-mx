@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1974-09-03'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley que Establece el Arancel para el cobro de Honorarios de los Abogados Postulantes, Depositarios, Peritos Médicos, Peritos Valuadores, Árbitros, Intérpretes y Traductores
@@ -42,7 +44,7 @@ IV.-Por intervenir en audiencias, juntas o cualesquiera otra diligencia ante cua
 
 ###### ARTICULO 5°.
 
-En los negocios judiciales cuyo interés no exceda de \$5,000.00, por todos los trabajos, desde los preliminares hasta la sentencia definitiva o convenio, cobrarán del 10 al 20% del valor fijado en la demanda, según la importancia técnica del juicio. Los honorarios de la ejecución se regularán conforme a las cuotas generales del presente arancel, reducidas en un
+En los negocios judiciales cuyo interés no exceda de \$5,000.00, por todos los trabajos, desde los preliminares hasta la sentencia definitiva o convenio, cobrarán del 10 al 20% del valor fijado en la demanda, según la importancia técnica del juicio. Los honorarios de la ejecución se regularán conforme a las cuotas generales del presente arancel, reducidas en un 50%.
 
 ###### ARTICULO 6°.
 

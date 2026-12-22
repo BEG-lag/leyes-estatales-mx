@@ -10,9 +10,11 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-12-30'
 numbering_gaps:
   missing: 1
   duplicated: 0
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Hacienda del Municipio Tekom, Yucatán
@@ -2397,7 +2399,7 @@ Los gastos de ejecución mencionados en los artículos 118 y 119 serán recaudad
 
 Artículo único.- El cobro de los derechos, así como las tasas, cuotas y tarifas aplicables a los servicios de la dirección de catastro municipal de Tekom, que a la fecha de la publicación de la presente Ley, no hayan sido transferido formalmente al Ayuntamiento por el Gobierno del Estado, entrará en vigor hasta la celebración del convenio respectivo.
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 

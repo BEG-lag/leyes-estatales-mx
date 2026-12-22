@@ -10,8 +10,35 @@ articles: 151
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=182846&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2026-12-17'
+  gazette: Periódico Oficial del Estado de Durango
+  decree: '541'
+  in_force: '2027-01-01'
+  articles:
+  - '1'
+  - '33'
+  - '34'
+  - '35'
+  - '36'
+  - '37'
+  - '38'
+  - '83'
+  - '84'
+  - '89'
+  - '95'
+  - '105'
+  - '107'
+  - 107 Bis
+  - 107 Ter
+  - 107 Quáter
+  - '120'
+  - '130'
+  - '131'
+  - '142'
+  - '143'
 ---
 
 # Ley de Hacienda del Estado de Durango

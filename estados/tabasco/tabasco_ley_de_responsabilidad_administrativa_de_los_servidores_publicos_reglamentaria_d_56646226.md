@@ -10,6 +10,10 @@ publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-04-23'
+numbering_gaps:
+  missing: 1
+  duplicated: 0
 ---
 
 # Ley de Responsabilidad Administrativa, de los Servidores Públicos, Reglamentaria del Artículo 68, Del título VII, de la Constitución Política del Estado de Tabasco

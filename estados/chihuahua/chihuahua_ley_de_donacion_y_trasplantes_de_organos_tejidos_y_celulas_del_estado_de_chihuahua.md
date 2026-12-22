@@ -3,7 +3,7 @@ title: Ley de Donación y Trasplantes de Órganos, Tejidos y Células del Estado
 slug: chihuahua_ley_de_donacion_y_trasplantes_de_organos_tejidos_y_celulas_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2014-07-02'
+last_reform: '2018-10-20'
 articles: 71
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/968.doc
 publisher: H. Congreso del Estado de Chihuahua

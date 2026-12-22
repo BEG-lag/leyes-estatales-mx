@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-09-10'
 ---
 
 # Ley de Desarrollo Integral de la Juventud
@@ -806,7 +807,7 @@ Atanasio García Durán, diputado presidente.- Rúbrica. Daniel Alejandro Vázqu
 
 Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado, y en cumplimiento el oficio SG/002065, de los diputados Presidente y Secretario de la Sexagésima Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los nueve días del mes de agosto del año dos mil cinco.
 
-A t e n t a m e n t e “Sufragio efectivo. No reelección”
+Atentamente “Sufragio efectivo. No reelección”
 
 Licenciado Fidel Herrera Beltrán, Gobernador del Estado.- Rúbrica.
 

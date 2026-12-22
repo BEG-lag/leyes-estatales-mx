@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-12-28'
 ---
 
 # Ley que Establece el Catalogo de Pueblos y Comunidades Indígenas del Estado de Durango
@@ -32,7 +33,11 @@ Para el reconocimiento de las prácticas culturales de una localidad o població
 
 ###### ARTÍCULO 3º.
 
-Se reconocen y declaran como pueblos y comunidades indígenas de Durango las siguientes: CATÁLOGO DE PUEBLOS Y COMUNIDADES INDÍGENAS DEL ESTADO DE DURANGO POR MUNICIPIO
+Se reconocen y declaran como pueblos y comunidades indígenas de Durango las siguientes:
+
+CATÁLOGO DE PUEBLOS Y COMUNIDADES INDÍGENAS DEL ESTADO DE DURANGO
+
+POR MUNICIPIO
 
 GUANACEVÍ | | | |
 
@@ -2060,13 +2065,11 @@ DIP. luis iván gurrola vega, PRESIDENTE; DIP. maría luisa gonzález achem, SEC
 
 DECRETO N° 396 DE LA LXVI LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL N° 69 DE FECHA 27 DE AGOSTO DE 2015.
 
-\------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 339, LXVII LEGISLATURA, PERIODICO OFICIAL No. 104 DE FECHA 28 DE DICIEMBRE DE 2017.
 
 Artículo Único.- Se reforma el artículo 3 de la Ley que establece el Catálogo de Pueblos y Comunidades Indígenas del Estado de Durango, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 

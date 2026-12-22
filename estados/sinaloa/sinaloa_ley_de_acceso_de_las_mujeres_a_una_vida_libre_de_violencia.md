@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-06-06'
 ---
 
 # Ley de Acceso de las Mujeres a una Vida Libre de Violencia
@@ -1726,7 +1727,7 @@ El Secretario General de Gobierno
 
 Lic. Rafael Oceguera Ramos.
 
-ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS, ADICIONES O DEROGACIONES.
+**ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS, ADICIONES O DEROGACIONES.**
 
 (Decreto No. 515, publicado en el Periódico Oficial No. 51 del 25 de abril del 2012).
 

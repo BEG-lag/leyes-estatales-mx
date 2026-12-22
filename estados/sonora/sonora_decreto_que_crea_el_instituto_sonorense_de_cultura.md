@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-08-31'
 ---
 
 # Decreto Que Crea el Instituto Sonorense de Cultura
@@ -252,7 +253,7 @@ Artículo Cuarto. Los presidentes de los patronatos de los Museos de los Yaquis,
 
 Artículo Quinto. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-TRANSITORIOS DEL DECRETO 142
+**TRANSITORIOS DEL DECRETO 142**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 

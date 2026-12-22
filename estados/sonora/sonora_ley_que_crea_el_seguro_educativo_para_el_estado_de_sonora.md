@@ -3,13 +3,15 @@ title: Ley que Crea el Seguro Educativo para el Estado de Sonora
 slug: sonora_ley_que_crea_el_seguro_educativo_para_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2011-08-18'
+last_reform: '2011-08-05'
 articles: 11
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/AIvmGkzl3Keokc0gLDfnBFRzRS75LHO4.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2011-08-18'
 ---
 
 # Ley que Crea el Seguro Educativo para el Estado de Sonora
@@ -80,7 +82,7 @@ A P E N D I C E
 
 Ley 163, B. O. No. Edición especial No. 9, de fecha de fecha 5 de agosto de 2011.
 
-I N D I C E
+INDICE
 
 LEY QUE CREA EL SEGURO EDUCATIVO PARA EL ESTADO DE SONORA…………………….4
 

@@ -1,5 +1,5 @@
 ---
-title: Ley que Extingue la Pretensión Punitiva y la Potestad de Ejercer Penas y Medidas de Seguridad Contra Todas Aquellas Ciudadanas y Ciudadanos a Quienes se Le Imputaron Delitos Durante la Celebración de Manifestaciones en la Ciudad de México
+title: Ley que Extingue la Pretensión Punitiva y la Potestad de Ejecutar Penas y Medidas de Seguridad Contra Todas Aquellas Ciudadanas y Ciudadanos a Quienes se Le Imputaron Delitos Durante la Celebración de Manifestaciones en la Ciudad de México
 slug: ciudad_de_mexico_ley_que_extingue_la_pretension_punitiva_y_la_potestad_de_ejercer_penas_y_medidas_dd7f7e66
 kind: ley
 jurisdiction: Ciudad de México
@@ -8,11 +8,13 @@ articles: 9
 source: https://www.congresocdmx.gob.mx/archivo-3705bb5c11dba0a15f5f0736d90003a7aeabbf9a.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
+congress_last_reform: '2018-06-08'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
-# Ley que Extingue la Pretensión Punitiva y la Potestad de Ejercer Penas y Medidas de Seguridad Contra Todas Aquellas Ciudadanas y Ciudadanos a Quienes se Le Imputaron Delitos Durante la Celebración de Manifestaciones en la Ciudad de México
+# Ley que Extingue la Pretensión Punitiva y la Potestad de Ejecutar Penas y Medidas de Seguridad Contra Todas Aquellas Ciudadanas y Ciudadanos a Quienes se Le Imputaron Delitos Durante la Celebración de Manifestaciones en la Ciudad de México
 
 ###### Artículo 1.
 
@@ -62,7 +64,7 @@ No serán sujetas de la extinción de la pretensión punitiva y la potestad de e
 
 Como parte extensiva de los beneficios de la presente Ley, se planteará la creación de un programa de becas y apoyos a la reinserción social, a los estudios o a trabajos, para los ex detenidos y procesados, y en el caso de aquellos que hayan fallecido para sus familiares.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 

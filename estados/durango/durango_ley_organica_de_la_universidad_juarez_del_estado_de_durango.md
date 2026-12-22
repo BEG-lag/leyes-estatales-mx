@@ -8,7 +8,7 @@ articles: 89
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20ORGANICA%20DE%20LA%20UJED.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2017-11-16'
 ---
@@ -1100,8 +1100,6 @@ Dado en el Salón de Sesiones del H. Congreso del Estado, en Victoria de Durango
 DIP. ADRIÁN VALLES MARTÍNEZ, PRESIDENTE; DIP. EMILIANO HERNÁNDEZ CAMARGO, SECRETARIO; DIP. JOSÉ ANTONIO OCHOA RODRÍGUEZ, SECRETARIO. RÚBRICAS
 
 DECRETO 539, LXVI LEGISLATURA, PERIÓDICO OFICIAL 65 DE FECHA 15 DE AGOSTO DE 2013.
-
-\------------------------------------------------------------------------------------------------------------------------
 
 DECRETO LXVII LEGISLATURA, PERIODICO OFICIAL No. 92 DE FECHA 16 DE NOVIEMBRE DE 2017.
 

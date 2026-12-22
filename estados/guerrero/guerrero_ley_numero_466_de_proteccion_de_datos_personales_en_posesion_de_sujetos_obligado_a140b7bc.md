@@ -3,13 +3,14 @@ title: Ley Número 466 de Protección de Datos Personales en Posesión de Sujeto
 slug: guerrero_ley_numero_466_de_proteccion_de_datos_personales_en_posesion_de_sujetos_obligado_a140b7bc
 kind: ley
 jurisdiction: Guerrero
-last_reform: '2019-05-06'
+last_reform: '2017-07-18'
 articles: 187
 source: https://congresogro.gob.mx/legislacion/ordinarias/ARCHI/LEY-DE-PROTECCION-DE-DATOS-PERSONALES-EN-POSESION-DE-SUJETOS-OBLIGADOS-DEL-ESTADO-DE-GUERRERO-466-.pdf
 publisher: H. Congreso del Estado de Guerrero
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
+audit_note: 'La Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados (DOF 20-03-2025) sustituyó a la de 2017 y cambió las autoridades de la materia. No abroga por sí sola esta ley, pero no se encontró que el congreso local la haya armonizado: confirma qué autoridad y qué procedimiento aplican.'
 ---
 
 # Ley Número 466 de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Guerrero

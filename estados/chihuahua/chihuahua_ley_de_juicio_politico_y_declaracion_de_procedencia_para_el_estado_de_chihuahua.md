@@ -3,6 +3,7 @@ title: Ley de Juicio Político y Declaración de Procedencia para el Estado de C
 slug: chihuahua_ley_de_juicio_politico_y_declaracion_de_procedencia_para_el_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2022-06-22'
 articles: 45
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1433.doc
 publisher: H. Congreso del Estado de Chihuahua

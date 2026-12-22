@@ -3,13 +3,13 @@ title: Ley que Garantiza la Entrega de Útiles Escolares en el Estado de Tabasco
 slug: tabasco_ley_que_garantiza_la_entrega_de_utiles_escolares_en_el_estado_de_tabasco
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2004-12-13'
 articles: 7
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-que-Garantiza-la-Entrega-de-%C3%9Atiles-Escolares-en-el-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2004-12-13'
 ---
 
 # Ley que Garantiza la Entrega de Útiles Escolares en el Estado de Tabasco

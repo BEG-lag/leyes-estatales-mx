@@ -3,7 +3,7 @@ title: Reglamento del Centro de Readaptación Femenil del Estado de Jalisco
 slug: jalisco_reglamento_del_centro_de_readaptacion_femenil_del_estado_de_jalisco
 kind: reglamento
 jurisdiction: Jalisco
-last_reform: '1981-10-31'
+last_reform: '1999-08-14'
 articles: 135
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20del%20Centro%20de%20Readaptaci%C3%B3n%20Femenil.doc
 publisher: H. Congreso del Estado de Jalisco

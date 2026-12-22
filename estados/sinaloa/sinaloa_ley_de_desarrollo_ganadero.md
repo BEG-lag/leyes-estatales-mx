@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-02-18'
 ---
 
 # Ley de Desarrollo Ganadero
@@ -1702,7 +1703,7 @@ La autoridad receptora deberá tomar las medidas urgentes para evitar que se pon
 
 Las autoridades estatales o municipales deberán darle el trámite de inmediato a la denuncia presentada, si ésta resulta del orden federal, deberá ser remitida a la autoridad competente en un plazo no mayor de cinco días hábiles contados a partir de la fecha de recepción de la denuncia.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
 

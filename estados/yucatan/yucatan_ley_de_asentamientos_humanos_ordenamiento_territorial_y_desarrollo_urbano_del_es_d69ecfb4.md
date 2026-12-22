@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-05-25'
 ---
 
 # Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado de Yucatán
@@ -158,7 +159,7 @@ La gestión urbana incluye todas las fases relacionadas con la planeación, auto
 
 XXXVIII. Gobernanza territorial: las instituciones y mecanismos, entre ellos los organismos auxiliares de participación ciudadana y conformación plural y las instancias de coordinación institucional, que promueven la participación ciudadana y coordinación de los actores del sector público, privado o social, según corresponda, para la coordinación institucionalizada, el ordenamiento territorial, la planeación territorial y la gestión urbana en los asentamientos humanos, centros de población, zonas metropolitanas y conurbaciones, bajo un enfoque plural, abierto y colectivo, que permita mejorar la formulación e implementación de los instrumentos de coordinación, planeación territorial y asociatividad intermunicipal, así como de la mejora en la legislación, normativa, políticas y acciones públicas relacionadas con el desarrollo territorial.
 
-XXXIX. Horizonte de planeación: periodo que abarca el número de años que establezcan los instrumentos de planeación territoriales para la urbanización y ocupación de la superficie total integrada por las áreas urbanizables y los vacíos urbanos de las áreas urbanizadas, así como para la implementación, seguimiento y evaluación de las disposiciones normativas, estratégicas e instrumentales establecidas en el instrumento en cuestión; dicho periodo se dividirá en corto, mediano y largo plazo.
+XXXIX. Horizonte de planeación: periodo que abarca el número de años que establezcan los instrumentos de planeación territoriales para la urbanización y ocupación de la superficie total integrada por las áreas urbanizables y los vacíos urbanos de las áreas urbanizadas, así como para la implementación, seguimiento y evaluación de las disposiciones normativas, estratégicas e instrumentales establecidas en el instrumento en cuestión; dicho periodo se dividirá en corto, mediano y largo plazo.
 
 XL. Imagen urbana: el conjunto de elementos arquitectónicos, culturales o naturales que forman parte del marco visual del espacio público y espacio edificado de los asentamientos humanos y que generan una percepción definida para sus habitantes, en relación con las prácticas sociales, culturales y económicas que tienen lugar en él.
 
@@ -198,7 +199,7 @@ LVI. Reglamento: el Reglamento de la Ley de Asentamientos Humanos, Ordenamiento 
 
 LVII. Reservas de crecimiento: la superficie sin urbanización, edificación u ocupación, delimitada en los instrumentos de planeación territorial, sin limitaciones asociadas a las áreas no urbanizables y que no cumple los criterios para su definición como área urbanizable en los términos establecidos en esta ley.
 
-LVIII. Reservas territoriales: el suelo adquirido y administrado por la autoridad competente conforme a las disposiciones en la materia, con el fin de satisfacer las necesidades habitacionales y urbanas de la población a través de políticas y acciones públicas de vivienda, suelo urbano y desarrollo urbano, dirigidas preferentemente a la población en situación de vulnerabilidad.
+LVIII. Reservas territoriales: el suelo adquirido y administrado por la autoridad competente conforme a las disposiciones en la materia, con el fin de satisfacer las necesidades habitacionales y urbanas de la población a través de políticas y acciones públicas de vivienda, suelo urbano y desarrollo urbano, dirigidas preferentemente a la población en situación de vulnerabilidad.
 
 LIX. Resiliencia: la capacidad de un sistema, comunidad o sociedad potencialmente expuesta a un peligro para resistir, asimilar, adaptarse y recuperarse de sus efectos en un corto plazo y de manera eficiente, a través de la preservación y restauración de sus estructuras básicas y funcionales, para lograr una mejor protección futura y mejorar las medidas de reducción de riesgos.
 
@@ -216,7 +217,7 @@ LXIV. Sistema urbano estatal: el conjunto de todos los centros de población y a
 
 LXV. Sistemas urbanos rurales: las unidades espaciales básicas del ordenamiento territorial, que agrupan a áreas no urbanizadas, centros urbanos y asentamientos rurales vinculados funcionalmente.
 
-LXVI. Unidad de gestión territorial: la unidad básica de ordenamiento territorial en los instrumentos de planeación y que definen unidades de gestión territorial de nivel estatal, regional o metropolitano y que posibilitan la organización y el manejo del territorio sobre el que se desea actuar e intervenir. Son áreas homogéneas delimitadas en el territorio porque comparten características físicas, naturales, sociales y económicas y en las que convergen aptitudes territoriales, así como similares sinergias y divergencias sectoriales.
+LXVI. Unidad de gestión territorial: la unidad básica de ordenamiento territorial en los instrumentos de planeación y que definen unidades de gestión territorial de nivel estatal, regional o metropolitano y que posibilitan la organización y el manejo del territorio sobre el que se desea actuar e intervenir. Son áreas homogéneas delimitadas en el territorio porque comparten características físicas, naturales, sociales y económicas y en las que convergen aptitudes territoriales, así como similares sinergias y divergencias sectoriales.
 
 LXVII. Urbanización: la habilitación del territorio para el uso urbano a través de la creación de estructura urbana, infraestructura urbana, espacio público y espacio edificado, tendiente a la creación de asentamientos humanos.
 
@@ -226,11 +227,11 @@ LXIX. Uso urbano: los usos del suelo y destinos del suelo tendiente a la urbaniz
 
 LXX. Vacíos urbanos: los predios e inmuebles localizados dentro del área urbanizada que se encuentran inutilizados, subutilizados, abandonados, con estructuras derruidas o en desuso.
 
-LXXI. Zona metropolitana: conjunto de municipios con centros de población o conurbaciones que, por su complejidad, interacciones, relevancia social y económica, conforman una unidad territorial de influencia dominante y revisten importancia estratégica para el desarrollo estatal, en términos de los criterios establecidos en la ley general, esta ley y demás disposiciones aplicables.
+LXXI. Zona metropolitana: conjunto de municipios con centros de población o conurbaciones que, por su complejidad, interacciones, relevancia social y económica, conforman una unidad territorial de influencia dominante y revisten importancia estratégica para el desarrollo estatal, en términos de los criterios establecidos en la ley general, esta ley y demás disposiciones aplicables.
 
 LXXII. Zona de riesgo: el espacio territorial determinado en el que existe la probabilidad de que se produzca un daño, originado por fenómenos naturales o antropogénicos.
 
-LXXIII. Zonificación incluyente: el conjunto de instrumentos incluidos en un instrumento de planeación que permiten dar flexibilidad a los usos del suelo y transparencia financiera a la gestión urbana, mediante los cuales, las personas ciudadanas puedan desarrollar y acceder a mejores condiciones para el desarrollo de sus propiedades, así́ como generar mecanismos para sufragar los rezagos de infraestructura y equipamiento urbano en los centros de población.
+LXXIII. Zonificación incluyente: el conjunto de instrumentos incluidos en un instrumento de planeación que permiten dar flexibilidad a los usos del suelo y transparencia financiera a la gestión urbana, mediante los cuales, las personas ciudadanas puedan desarrollar y acceder a mejores condiciones para el desarrollo de sus propiedades, así como generar mecanismos para sufragar los rezagos de infraestructura y equipamiento urbano en los centros de población.
 
 LXXIV. Zonificación metropolitana: la determinación de zonas y áreas que tiene como objeto la orientación o articulación de las zonificaciones primarias de los municipios que conforman una zona metropolitana, así como su armonización respecto a las zonificaciones y disposiciones contenidas en los instrumentos de planeación territorial de orden jerárquico superior, y la definición de unidades de gestión territorial y polígonos de actuación que sean la base de la definición de disposiciones normativas, estratégicas e instrumentales que promuevan el desarrollo metropolitano.
 
@@ -270,7 +271,7 @@ XI. La correcta estructuración interna de los centros de población y la dotaci
 
 XlI. La preservación del patrimonio natural y cultural en los asentamientos humanos y los centros de población del estado.
 
-XIlI. El aprovechamiento ordenado de la propiedad, reconociendo su función social en los asentamientos humanos y los centros de población del estado, así́ como la justa distribución y el aprovechamiento sustentable de las riquezas naturales.
+XIlI. El aprovechamiento ordenado de la propiedad, reconociendo su función social en los asentamientos humanos y los centros de población del estado, así como la justa distribución y el aprovechamiento sustentable de las riquezas naturales.
 
 XIV. La regulación y el control de las acciones urbanísticas, en especial aquellas relacionadas con la comercialización de suelo para vivienda, de cualquier tipo que impliquen la ocupación de áreas no urbanizadas en cualquier plazo, garantizando que la oferta de suelo urbano cumpla con las disposiciones en materia de zonificación y planeación territorial, asegurando la habitabilidad de dicho suelo, a partir de la dotación de infraestructura urbana básica, la factibilidad para la prestación de servicios públicos básicos y el cumplimiento de las demás exigencias previstas en esta ley, su reglamento y demás disposiciones aplicables en la materia.
 
@@ -512,7 +513,7 @@ XIX. Intervenir en la prevención, control y solución de los asentamientos huma
 
 XX. Participar en la creación y administración del suelo y reservas territoriales para el desarrollo urbano, de conformidad con las disposiciones jurídicas aplicables; así como generar los instrumentos que permitan la disponibilidad de tierra para personas en situación de pobreza o vulnerabilidad y la captación de plusvalías.
 
-XXI. Atender y cumplir los lineamientos y normas relativas a los polígonos de protección y salvaguarda en zonas de riesgo, así́ como de zonas restringidas o identificadas como áreas no urbanizables por disposición, contenidas en la legislación aplicable.
+XXI. Atender y cumplir los lineamientos y normas relativas a los polígonos de protección y salvaguarda en zonas de riesgo, así como de zonas restringidas o identificadas como áreas no urbanizables por disposición, contenidas en la legislación aplicable.
 
 XXII. Imponer sanciones administrativas a las personas infractoras de las disposiciones jurídicas, instrumentos de planeación territorial, reservas, usos del suelo y destinos de suelo y predios en términos de la Ley General de Responsabilidades Administrativas y la legislación local aplicable en materia de responsabilidades administrativas, así como dar vista a las autoridades competentes, para la aplicación de las sanciones que en materia penal se deriven de las faltas y violaciones de las disposiciones jurídicas de tales instrumentos de planeación territorial y, en su caso, de ordenación ecológica y medio ambiente.
 
@@ -598,7 +599,7 @@ XVII. Concertar con los gobiernos federal y municipal y con los sectores social 
 
 XVIII. Promover la concertación y coordinación de las dependencias y entidades de la Administración Pública estatal en la planificación e implementación de programas y proyectos que impliquen el aprovechamiento territorial de uso urbano y las acciones urbanísticas, así como garantizar que las obras públicas, se alineen y cumplan con las disposiciones señaladas en los instrumentos de planeación territorial y demás normativa urbana aplicable.
 
-XIX. Requerir, solicitar e incorporar al sistema de información estatal, los instrumentos de planeación territorial, así́ como su información estadística, documental y cartográfica, incluidos los sistemas de información geográfica.
+XIX. Requerir, solicitar e incorporar al sistema de información estatal, los instrumentos de planeación territorial, así como su información estadística, documental y cartográfica, incluidos los sistemas de información geográfica.
 
 XX. Emitir el dictamen de congruencia respecto a los instrumentos de planeación territorial según los términos establecidos por la ley general, esta ley, su reglamento, los instrumentos de planeación territorial aplicables y las demás disposiciones legales, normativas y administrativas en la materia.
 
@@ -748,7 +749,7 @@ Las personas ciudadanas integrantes deberán pertenecer a las organizaciones del
 
 Los organismos auxiliares de participación ciudadana y conformación plural, para asegurar la consulta, opinión y deliberación de desarrollo territorial en el estado, promoverán la participación conjunta de las personas representantes del sector social, público y privado, en la formulación, aplicación, evaluación y supervisión de las políticas públicas de los tres niveles de gobierno en materia de ordenamiento territorial, planeación territorial y gestión urbana.
 
-En los procesos de actualización de cualquiera de los instrumentos de planeación se requerirá́ la opinión del órgano auxiliar de participación ciudadana y conformación plural que corresponda para iniciar este proceso; para tal fin, los reglamentos internos e instrumentos jurídicos que los regulen establecerán los procedimientos y lineamientos correspondientes.
+En los procesos de actualización de cualquiera de los instrumentos de planeación se requerirá la opinión del órgano auxiliar de participación ciudadana y conformación plural que corresponda para iniciar este proceso; para tal fin, los reglamentos internos e instrumentos jurídicos que los regulen establecerán los procedimientos y lineamientos correspondientes.
 
 Los organismos auxiliares de participación ciudadana y conformación plural participarán en la consulta, opinión y deliberación en los procesos de elaboración, implementación, evaluación y actualización de los instrumentos de planeación territorial bajo la siguiente lógica:
 
@@ -1514,7 +1515,7 @@ d) Alineación a los mecanismos de formalización de acuerdos, de conformidad co
 
 e) Políticas, estrategias y acciones para el desarrollo metropolitano, cuya desagregación territorial considere las diferentes zonas, áreas y vialidades que integran la zonificación metropolitana, incluyendo la cartera de proyectos y programas prioritarios.
 
-III. En el nivel normativo: los lineamientos normativos que establezcan criterios y normas generales para el aprovechamiento territorial de uso urbano, la urbanización y las acciones urbanísticas, aplicables a los programas de orden inferior dentro de la zona metropolitana, así como a la zonificación metropolitana con énfasis en aquellas obras y actividades de impacto metropolitano, la clasificación de las tipologías de urbanización y acciones urbanísticas representativas en el territorio estatal y la determinación de un esquema que establezca la definición de tipologías compatibles y no compatibles en las unidades de gestión territorial.
+III. En el nivel normativo: los lineamientos normativos que establezcan criterios y normas generales para el aprovechamiento territorial de uso urbano, la urbanización y las acciones urbanísticas, aplicables a los programas de orden inferior dentro de la zona metropolitana, así como a la zonificación metropolitana con énfasis en aquellas obras y actividades de impacto metropolitano, la clasificación de las tipologías de urbanización y acciones urbanísticas representativas en el territorio estatal y la determinación de un esquema que establezca la definición de tipologías compatibles y no compatibles en las unidades de gestión territorial.
 
 IV. En el nivel instrumental:
 
@@ -1544,7 +1545,7 @@ Programas de ordenamiento territorial regionales
 
 Los programas de ordenamiento territorial regionales deberán impulsar, fortalecer y asegurar el desarrollo de las regiones en el estado, mediante la orientación de la acción coordinada de las autoridades establecidas en esta ley, de las dependencias y entidades de la Administración Pública federal, estatal y municipal sobre los aspectos relativos al desarrollo y ordenamiento territorial y de todos sus componentes espaciales que, de manera directa, inciden en la calidad de vida, funcionalidad y aprovechamiento del potencial regional.
 
-En su elaboración, las instancias de coordinación que correspondan, propondrán la confirmación de la región en la que será́ aplicable el ordenamiento, preferentemente a partir de la delimitación de regiones establecidas en el Programa Estatal de Ordenamiento Territorial y Desarrollo Urbano. Los municipios comprendidos en ésta aprobarán formar parte de ella y participarán en los procesos de elaboración, consulta y aprobación, coordinándose con las instancias para la publicación y registro correspondientes. La delimitación territorial también podrá́ ser coincidente con la regionalización administrativa o algún otro criterio ambiental o de reconocimiento de algún patrimonio biocultural.
+En su elaboración, las instancias de coordinación que correspondan, propondrán la confirmación de la región en la que será aplicable el ordenamiento, preferentemente a partir de la delimitación de regiones establecidas en el Programa Estatal de Ordenamiento Territorial y Desarrollo Urbano. Los municipios comprendidos en ésta aprobarán formar parte de ella y participarán en los procesos de elaboración, consulta y aprobación, coordinándose con las instancias para la publicación y registro correspondientes. La delimitación territorial también podrá ser coincidente con la regionalización administrativa o algún otro criterio ambiental o de reconocimiento de algún patrimonio biocultural.
 
 Además, los programas se elaborarán con una visión prospectiva de largo plazo y con la definición de prioridades para su atención a través de la coordinación regional.
 
@@ -1610,7 +1611,7 @@ En caso de que el instrumento de jerarquía mayor cuente con el estudio y la esp
 
 Armonización de ordenamientos regionales
 
-En la elaboración de los programas de ordenamiento territorial regionales se buscará armonizarlos con los programas de ordenamientos ecológicos estatal y regionales que establece la Ley de Protección al Medio Ambiente del Estado de Yucatán, así como con el Programa Estatal de Ordenamiento Territorial de Desarrollo Urbano.
+En la elaboración de los programas de ordenamiento territorial regionales se buscará armonizarlos con los programas de ordenamientos ecológicos estatal y regionales que establece la Ley de Protección al Medio Ambiente del Estado de Yucatán, así como con el Programa Estatal de Ordenamiento Territorial de Desarrollo Urbano.
 
 #### Capítulo VI · Programas de desarrollo urbano de conurbación intermunicipal
 
@@ -1666,7 +1667,7 @@ Posterior a la aprobación de dicho programa y según se estime conveniente, los
 
 Programa municipal de ordenamiento territorial y desarrollo urbano
 
-Los programas municipales de ordenamiento territorial y desarrollo urbano contienen el conjunto de estudios, estrategias, lineamientos e instrumentos encaminados a planificar, ordenar y regular los asentamientos humanos, los centros de población y el aprovechamiento territorial de uso urbano en el territorio de un municipio, promoviendo una política de desarrollo urbano en las áreas urbanizadas y áreas urbanizables y regulando la conservación o condicionamiento en las áreas no urbanizables.
+Los programas municipales de ordenamiento territorial y desarrollo urbano contienen el conjunto de estudios, estrategias, lineamientos e instrumentos encaminados a planificar, ordenar y regular los asentamientos humanos, los centros de población y el aprovechamiento territorial de uso urbano en el territorio de un municipio, promoviendo una política de desarrollo urbano en las áreas urbanizadas y áreas urbanizables y regulando la conservación o condicionamiento en las áreas no urbanizables.
 
 ###### Artículo 83.
 
@@ -1730,7 +1731,7 @@ En caso de que el instrumento de jerarquía mayor cuente ya con el estudio con l
 
 Garantía de alineación con otros programas
 
-Cuando exista uno de los instrumentos de planeación territorial señalados en las fracciones I a III del artículo 30, los municipios podrán optar por no elaborar programas municipales de ordenamiento territorial y desarrollo urbano y elaborar los correspondientes programas de desarrollo urbano de centro de población contenidos en los ordenamientos de jerarquía superior.
+Cuando exista uno de los instrumentos de planeación territorial señalados en las fracciones I a III del artículo 30, los municipios podrán optar por no elaborar programas municipales de ordenamiento territorial y desarrollo urbano y elaborar los correspondientes programas de desarrollo urbano de centro de población contenidos en los ordenamientos de jerarquía superior.
 
 #### Capítulo VIII · Programas de desarrollo urbano de centro de población
 
@@ -1744,7 +1745,7 @@ Los programas de desarrollo urbano de centro de población son instrumentos de p
 
 Congruencia de los programas de centro de población
 
-Los programas de centro de población podrán derivar de uno de los instrumentos de planeación señalados las fracciones I a IV del artículo 30, en cuyo caso deberán ser congruentes con dicho instrumento, así como con los instrumentos de planeación territorial de orden jerárquico superior que establece esta ley.
+Los programas de centro de población podrán derivar de uno de los instrumentos de planeación señalados las fracciones I a IV del artículo 30, en cuyo caso deberán ser congruentes con dicho instrumento, así como con los instrumentos de planeación territorial de orden jerárquico superior que establece esta ley.
 
 Cuando no exista un programa municipal de ordenamiento territorial y desarrollo urbano o cuando en éste no se hubiera establecido la zonificación secundaria correspondiente, serán incluidas en este nivel y deberán ser congruentes con los instrumentos de planeación territorial de orden jerárquico superior que establece esta ley.
 
@@ -1756,11 +1757,11 @@ Los programas de centro de población para su elaboración o actualización, ade
 
 I. En el nivel antecedentes:
 
-a) Delimitación territorial del centro de población como área de aplicación del programa y horizonte de planeación, en congruencia con lo establecido en el instrumento de planeación territorial del que derive.
+a) Delimitación territorial del centro de población como área de aplicación del programa y horizonte de planeación, en congruencia con lo establecido en el instrumento de planeación territorial del que derive.
 
 b) Bases jurídicas.
 
-c) Marco de planeación y alineación con los planes y programas de orden superior, incluyendo los antecedentes de planeación territorial a nivel de centro de población y su alineación, en su caso, con el instrumento de planeación territorial del que derive.
+c) Marco de planeación y alineación con los planes y programas de orden superior, incluyendo los antecedentes de planeación territorial a nivel de centro de población y su alineación, en su caso, con el instrumento de planeación territorial del que derive.
 
 d) Diagnóstico integrado, diagnóstico ciudadano y prospectiva, con desagregación en el centro de población en cuestión, que permita la identificación de las potencialidades y problemas territoriales prioritarios, a partir del análisis de los subsistemas ambiental, social, económico, urbano, de movilidad, patrimonial e institucional.
 
@@ -1770,7 +1771,7 @@ II. En el nivel estratégico:
 
 a) Imagen objetivo y objetivos de desarrollo urbano.
 
-b) Zonificación secundaria en las áreas urbanizadas y áreas urbanizables del centro de población en alineación a las zonificaciones establecidas en el instrumento de planeación territorial del que derive.
+b) Zonificación secundaria en las áreas urbanizadas y áreas urbanizables del centro de población en alineación a las zonificaciones establecidas en el instrumento de planeación territorial del que derive.
 
 c) Red vial secundaria, actual y proyectada.
 
@@ -1808,9 +1809,9 @@ En caso de que el instrumento de jerarquía mayor cuente ya con el estudio con l
 
 Esquemas de planeación simplificada
 
-Los esquemas de planeación simplificada son instrumentos de planeación territorial, cuya área de aplicación son centros de población que se encuentren en municipios con una población menor a veinticinco mil habitantes, y podrán contar con normas a partir de los estudios comprensivos y de la definición de estrategias, lineamientos e instrumentos encaminados a su planificación, ordenamiento y regulación con métodos de aplicación accesible para las autoridades responsables.
+Los esquemas de planeación simplificada son instrumentos de planeación territorial, cuya área de aplicación son centros de población que se encuentren en municipios con una población menor a veinticinco mil habitantes, y podrán contar con normas a partir de los estudios comprensivos y de la definición de estrategias, lineamientos e instrumentos encaminados a su planificación, ordenamiento y regulación con métodos de aplicación accesible para las autoridades responsables.
 
-En estos instrumentos se determinarán prioritariamente las políticas y acciones para la conservación, consolidación, densificación, mejoramiento y regeneración urbana al interior del área urbanizada para promover el desarrollo territorial de los asentamientos humanos de estos centros de población.
+En estos instrumentos se determinarán prioritariamente las políticas y acciones para la conservación, consolidación, densificación, mejoramiento y regeneración urbana al interior del área urbanizada para promover el desarrollo territorial de los asentamientos humanos de estos centros de población.
 
 ###### Artículo 91.
 
@@ -1860,7 +1861,7 @@ Los programas parciales de desarrollo urbano sólo podrán derivar de alguno de 
 
 Contenido de los programas parciales de desarrollo urbano
 
-Los programas parciales de desarrollo urbano deberán contener como mínimo:
+Los programas parciales de desarrollo urbano deberán contener como mínimo:
 
 I. En el nivel antecedentes:
 
@@ -1870,7 +1871,7 @@ b) Bases jurídicas.
 
 c) Marco de planeación y alineación con los programas de orden superior.
 
-d) Metodología e instrumentos de planeación territorial que aplique para el polígono.
+d) Metodología e instrumentos de planeación territorial que aplique para el polígono.
 
 e) Estudios territoriales y urbanos específicos, en congruencia con el diagnóstico del instrumento de planeación territorial del que derive, que permite establecer y actualizar la situación de los principales fenómenos, problemas y requerimientos sociales en materia de desarrollo territorial que involucren su área de aplicación.
 
@@ -2060,11 +2061,11 @@ En el diseño normativo e implementación de las disposiciones que regulen la ge
 
 Creación, adecuación e implementación de disposiciones
 
-El estado y los municipios, en el ámbito de sus facultades y atribuciones crearán y adecuarán las disposiciones legales, normativas y administrativas a las que refiere este título, en congruencia con lo establecido en la ley general, esta ley y su reglamento e implementarán los instrumentos de suelo para el desarrollo territorial.
+El estado y los municipios, en el ámbito de sus facultades y atribuciones crearán y adecuarán las disposiciones legales, normativas y administrativas a las que refiere este título, en congruencia con lo establecido en la ley general, esta ley y su reglamento e implementarán los instrumentos de suelo para el desarrollo territorial.
 
 Los ayuntamientos podrán determinar mecanismos administrativos para promover el aprovechamiento eficiente del espacio urbano, así también podrán imponer otras medidas fiscales a los predios vacíos o subutilizados o que frenen el desarrollo urbano con el fin de incentivar u orientar el aprovechamiento en favor de los objetivos de desarrollo territorial, y la adecuada implementación de los modelos de desarrollo urbano establecidos en los instrumentos de planeación territorial. Dichas medidas podrán aplicarse ante:
 
-I. El daño derivado de los vacíos urbanos con cobertura de infraestructura urbana, servicios urbanos y equipamiento urbano, cuyo desuso o subutilización, frena la consolidación del área urbanizada, distorsiona el mercado del suelo e incrementa el gasto público por los sobrecostos de provisión y mantenimiento de servicios públicos en zonas habitadas parcialmente.
+I. El daño derivado de los vacíos urbanos con cobertura de infraestructura urbana, servicios urbanos y equipamiento urbano, cuyo desuso o subutilización, frena la consolidación del área urbanizada, distorsiona el mercado del suelo e incrementa el gasto público por los sobrecostos de provisión y mantenimiento de servicios públicos en zonas habitadas parcialmente.
 
 II. El costo social y el encarecimiento del suelo producido por estrategias especulativas en el contexto de una institucionalidad débil que facilita decisiones discrecionales y procedimientos irregulares.
 
@@ -2198,9 +2199,9 @@ Las personas titulares de las notarías públicas no podrán dar fe ni interveni
 
 Políticas y acciones en materia de desarrollo urbano
 
-El estado y los municipios instrumentarán, en coordinación con la Federación, políticas y acciones para que las personas titulares de derechos ejidales o comunales, cuyas tierras sean incorporadas al desarrollo urbano, se integren a las actividades económicas y sociales asociadas al modo de vida urbano.
+El estado y los municipios instrumentarán, en coordinación con la Federación, políticas y acciones para que las personas titulares de derechos ejidales o comunales, cuyas tierras sean incorporadas al desarrollo urbano, se integren a las actividades económicas y sociales asociadas al modo de vida urbano.
 
-Previo a que el municipio proporcione los servicios urbanos a los desarrollos en tierra proveniente del régimen agrario, deberá verificar que hayan cumplido con, definiciones y estipulaciones de la ley general, esta ley, su reglamento, la Ley Agraria y demás disposiciones en la materia, así como no contar con las autorizaciones expresas establecidas en el artículo 203 de esta ley.
+Previo a que el municipio proporcione los servicios urbanos a los desarrollos en tierra proveniente del régimen agrario, deberá verificar que hayan cumplido con, definiciones y estipulaciones de la ley general, esta ley, su reglamento, la Ley Agraria y demás disposiciones en la materia, así como no contar con las autorizaciones expresas establecidas en el artículo 203 de esta ley.
 
 ##### Sección tercera · Regularización territorial
 
@@ -2674,7 +2675,7 @@ La gestión integral de riesgos incluye, además, la reducción de riesgos a des
 
 Objeto y obligatoriedad a tomarse en cuenta en zonas de riesgo
 
-Las disposiciones de este capítulo son obligatorias para todas las personas, físicas y morales, públicas o privadas, y tienen por objeto establecer las especificaciones a las que se sujetarán los procesos de ocupación del territorio como aprovechamiento territorial de uso urbano, edificación de obras de infraestructura, equipamiento urbano y viviendas, en zonas de riesgo de diferente naturaleza, principalmente aquellos ante peligros naturales, tales como los geológicos e hidrometeorológicos, a fin de prevenir riesgos a la población y evitar daños irreversibles en sus personas o sus bienes, así como para mitigar los impactos y costos económicos y sociales en los asentamientos humanos.
+Las disposiciones de este capítulo son obligatorias para todas las personas, físicas y morales, públicas o privadas, y tienen por objeto establecer las especificaciones a las que se sujetarán los procesos de ocupación del territorio como aprovechamiento territorial de uso urbano, edificación de obras de infraestructura, equipamiento urbano y viviendas, en zonas de riesgo de diferente naturaleza, principalmente aquellos ante peligros naturales, tales como los geológicos e hidrometeorológicos, a fin de prevenir riesgos a la población y evitar daños irreversibles en sus personas o sus bienes, así como para mitigar los impactos y costos económicos y sociales en los asentamientos humanos.
 
 ###### Artículo 161.
 
@@ -3430,7 +3431,7 @@ Artículo primero. Se reforman el párrafo primero del artículo segundo transit
 
 Artículo segundo. Se reforman el párrafo primero del artículo segundo transitorio, y el artículo tercero transitorio, ambos contenidos en el Decreto 721/2023 que modifica la Ley de Gobierno de los Municipios del Estado de Yucatán, la Ley de Desarrollos Inmobiliarios del Estado de Yucatán, la Ley de Vivienda del Estado de Yucatán y la Ley sobre el Régimen de Propiedad en Condominio del Estado de Yucatán, en materia de asentamientos humanos y desarrollo urbano, publicado en el Diario Oficial del Gobierno del Estado de Yucatán en fecha 3 de enero de 2024, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor
 
@@ -3472,7 +3473,7 @@ Que modifica el decreto 702/2023 por el que se expide la Ley de Asentamientos Hu
 
 Artículo único. Se adiciona el párrafo segundo al artículo décimo tercero transitorio del Decreto 702/2023 por el que se expide la Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado de Yucatán y la Ley de Procuración de Justicia Ambiental y Urbana del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero. Entrada en vigor
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-08-01'
 ---
 
 # Ley de Prevención, Atención y Asistencia de la Violencia Familiar en el Estado de Veracruz de Ignacio de la Llave
@@ -816,7 +817,7 @@ Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la
 
 Residencia del Poder Ejecutivo Estatal, a los veintiséis días del mes de julio del año dos mil veinticuatro.
 
-A t e n t a m e n t e
+Atentamente
 
 CUITLÁHUAC GARCÍA JIMÉNEZ GOBERNADOR DEL ESTADO RÚBRICA.
 

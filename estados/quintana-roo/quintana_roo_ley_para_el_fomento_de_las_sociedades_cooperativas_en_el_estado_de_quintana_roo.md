@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-03-18'
 ---
 
 # Ley para el Fomento de las Sociedades Cooperativas en el Estado de Quintana Roo
@@ -358,7 +359,7 @@ Diputada Presidenta: Diputado Secretario:
 
 Lic. Leslie Berenice Baeza Soto Lic. Alondra Maribell Herrera Pavón
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 133 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 16 DE JULIO DE 2021.
 

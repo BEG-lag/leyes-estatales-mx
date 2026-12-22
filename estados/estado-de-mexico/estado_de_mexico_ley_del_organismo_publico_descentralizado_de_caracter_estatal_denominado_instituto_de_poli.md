@@ -6,10 +6,11 @@ jurisdiction: Estado de México
 last_reform: '2024-04-05'
 articles: 17
 source: https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/doc/leyvig267.docx
-publisher: Legislatura del Estado de México
+publisher: LEGISTEL, Periódico Oficial Gaceta del Gobierno (Consejería Jurídica del Gobierno del Estado de México)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-04-05'
 ---
 
 # Ley del organismo público descentralizado de carácter estatal denominado Instituto de Políticas Pública del Estado de México y sus Municipios

@@ -8,9 +8,10 @@ articles: 43
 source: https://marcojuridico.morelos.gob.mx/documentos/2752/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2026-03-02'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Coordinación Hacendaria del Estado de Morelos
@@ -89,165 +90,165 @@ Salvo disposición en contrario, los fondos señalados en las fracciones I, II, 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO TERCERO dispositivo del Decreto No. 997, publicado en el Periódico Oficial “Tierra y Libertad”, número 6506 Extraordinaria, de fecha 2025/12/22. Vigencia: 2026/01/01. Antes decía: Artículo \*6.- A los municipios de la entidad les corresponde y percibirán ingresos por concepto de las participaciones federales que reciba el Gobierno del Estado, en la proporción que para cada fondo se establece a continuación:*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO TERCERO dispositivo del Decreto No. 997, publicado en el Periódico Oficial “Tierra y Libertad”, número 6506 Extraordinaria, de fecha 2025/12/22. Vigencia: 2026/01/01. Antes decía: Artículo 6.- A los municipios de la entidad les corresponde y percibirán ingresos por concepto de las participaciones federales que reciba el Gobierno del Estado, en la proporción que para cada fondo se establece a continuación:*
 
-I. Del Fondo General de Participaciones, el 22% del total;
+*I. Del Fondo General de Participaciones, el 22% del total;*
 
-II. Del Fondo de Fomento Municipal, el 100%;
+*II. Del Fondo de Fomento Municipal, el 100%;*
 
-III. Del Impuesto Especial sobre Producción y Servicios, el 22% del total;
+*III. Del Impuesto Especial sobre Producción y Servicios, el 22% del total;*
 
-IV. Del Impuesto Sobre Automóviles el 22% del total incluyendo el Fondo de Compensación de dicho impuesto;
+*IV. Del Impuesto Sobre Automóviles el 22% del total incluyendo el Fondo de Compensación de dicho impuesto;*
 
-V. Del Impuesto Especial Sobre Producción y Servicios a la venta de gasolinas y diésel y, en su caso su respectivo fondo de compensación, el 22% del total, en forma proporcional al coeficiente que resulte de dividir el total de la población de cada municipio, entre el total de la población de los municipios del estado de Morelos de acuerdo con la última información oficial de población que hubiere dado a conocer el Instituto Nacional de Estadística y Geografía;
+*V. Del Impuesto Especial Sobre Producción y Servicios a la venta de gasolinas y diésel y, en su caso su respectivo fondo de compensación, el 22% del total, en forma proporcional al coeficiente que resulte de dividir el total de la población de cada municipio, entre el total de la población de los municipios del estado de Morelos de acuerdo con la última información oficial de población que hubiere dado a conocer el Instituto Nacional de Estadística y Geografía;*
 
-VI. Del Fondo de Fiscalización y Recaudación, anticipos y diferencias, que disponga la Ley de Coordinación Fiscal, y del Impuesto sobre la renta por enajenación de bienes inmuebles, el 22% del total; en forma proporcional al coeficiente que resulte de dividir el total de las participaciones que incluya el Fondo General de Participaciones, el Fondo de Fomento Municipal, el Fondo de Fiscalización y Recaudación, el Impuesto Especial Sobre Producción y Servicios y la Cuota por Venta Final de Combustibles efectivamente recibidas por cada municipio, entre el total de las participaciones pagadas por los fondos anteriormente citados, a todos los municipios en el ejercicio fiscal inmediato anterior;
+*VI. Del Fondo de Fiscalización y Recaudación, anticipos y diferencias, que disponga la Ley de Coordinación Fiscal, y del Impuesto sobre la renta por enajenación de bienes inmuebles, el 22% del total; en forma proporcional al coeficiente que resulte de dividir el total de las participaciones que incluya el Fondo General de Participaciones, el Fondo de Fomento Municipal, el Fondo de Fiscalización y Recaudación, el Impuesto Especial Sobre Producción y Servicios y la Cuota por Venta Final de Combustibles efectivamente recibidas por cada municipio, entre el total de las participaciones pagadas por los fondos anteriormente citados, a todos los municipios en el ejercicio fiscal inmediato anterior;*
 
-VII. De la recaudación que se obtenga del Impuesto Sobre la Renta efectivamente enterado a la federación, correspondiente al salario del personal que preste o desempeñe un servicio personal subordinado en dependencias del municipio, así como en sus respectivos organismos autónomos y entidades paramunicipales, siempre que el salario sea efectivamente pagado por los entes mencionados con cargo a sus participaciones y otros ingresos locales, el 100%.
+*VII. De la recaudación que se obtenga del Impuesto Sobre la Renta efectivamente enterado a la federación, correspondiente al salario del personal que preste o desempeñe un servicio personal subordinado en dependencias del municipio, así como en sus respectivos organismos autónomos y entidades paramunicipales, siempre que el salario sea efectivamente pagado por los entes mencionados con cargo a sus participaciones y otros ingresos locales, el 100%.*
 
-Para efectos del párrafo anterior, se considera la recaudación que se obtenga por el Impuesto Sobre la Renta, una vez descontadas las devoluciones por dicho concepto.
+*Para efectos del párrafo anterior, se considera la recaudación que se obtenga por el Impuesto Sobre la Renta, una vez descontadas las devoluciones por dicho concepto.*
 
-Para que resulte aplicable lo dispuesto en el primer párrafo de esta fracción, los municipios deberán enterar a la federación el 100% de la retención que deben efectuar del Impuesto sobre la Renta correspondiente a los ingresos por salarios que paguen con cargo a los recursos federales, así como cumplir con los requisitos fiscales en materia de expedición de Comprobantes Fiscales Digitales por internet; y,
+*Para que resulte aplicable lo dispuesto en el primer párrafo de esta fracción, los municipios deberán enterar a la federación el 100% de la retención que deben efectuar del Impuesto sobre la Renta correspondiente a los ingresos por salarios que paguen con cargo a los recursos federales, así como cumplir con los requisitos fiscales en materia de expedición de Comprobantes Fiscales Digitales por internet; y,*
 
-VIII. De los ingresos que por concepto de participaciones en ingresos federales le distribuya la federación al Gobierno del Estado, por cualquier otro concepto que no establezca la forma de repartirlo, se distribuirá a los municipios el 22% en forma proporcional al coeficiente que resulte de dividir el total de las participaciones efectivamente recibidas por cada municipio, entre el total de las participaciones pagadas a todos los municipios en el ejercicio fiscal inmediato anterior.
+*VIII. De los ingresos que por concepto de participaciones en ingresos federales le distribuya la federación al Gobierno del Estado, por cualquier otro concepto que no establezca la forma de repartirlo, se distribuirá a los municipios el 22% en forma proporcional al coeficiente que resulte de dividir el total de las participaciones efectivamente recibidas por cada municipio, entre el total de las participaciones pagadas a todos los municipios en el ejercicio fiscal inmediato anterior.*
 
-Los ingresos que reciba el Estado, derivados del Fondo de Estabilización de los Ingresos de las Entidades Federativas, se distribuirán de conformidad con los mismos coeficientes que se utilizan para la distribución de los ingresos del Fondo General de Participaciones, Fondo de Fomento Municipal y Fondo de Fiscalización y Recaudación, según corresponda al Fondo referenciado a la Recaudación Federal Participable, por el cual se reciba el resarcimiento.
+*Los ingresos que reciba el Estado, derivados del Fondo de Estabilización de los Ingresos de las Entidades Federativas, se distribuirán de conformidad con los mismos coeficientes que se utilizan para la distribución de los ingresos del Fondo General de Participaciones, Fondo de Fomento Municipal y Fondo de Fiscalización y Recaudación, según corresponda al Fondo referenciado a la Recaudación Federal Participable, por el cual se reciba el resarcimiento.*
 
-*REFORMA VIGENTE.- Se reforman las fracciones VI y VIII, por ARTÍCULO SEGUNDO dispositivo del Decreto No. 24, publicado en el Periódico Oficial “Tierra y Libertad”, número 6382 Extraordinaria, de fecha 2024/12/31. Vigencia: 2025/01/01. Antes decía: Artículo \*6.- …*
+*REFORMA VIGENTE.- Se reforman las fracciones VI y VIII, por ARTÍCULO SEGUNDO dispositivo del Decreto No. 24, publicado en el Periódico Oficial “Tierra y Libertad”, número 6382 Extraordinaria, de fecha 2024/12/31. Vigencia: 2025/01/01. Antes decía: Artículo 6.- …*
 
-I. a la V. ...
+*I. a la V. ...*
 
-VI. Del Fondo de Fiscalización y Recaudación que disponga la Ley de Coordinación Fiscal, y del Impuesto sobre la renta por enajenación de bienes inmuebles, el 22% del total; en forma proporcional al coeficiente que resulte de dividir el total de las participaciones que incluya el fondo general, el fondo de fomento municipal, el fondo de fiscalización y recaudación, el Impuesto Especial Sobre Producción y Servicios y la Cuota por Venta Final de Combustibles efectivamente recibidas por cada municipio, entre el total de las participaciones pagadas anteriormente citadas, a todos los municipios en el ejercicio fiscal inmediato anterior;
+*VI. Del Fondo de Fiscalización y Recaudación que disponga la Ley de Coordinación Fiscal, y del Impuesto sobre la renta por enajenación de bienes inmuebles, el 22% del total; en forma proporcional al coeficiente que resulte de dividir el total de las participaciones que incluya el fondo general, el fondo de fomento municipal, el fondo de fiscalización y recaudación, el Impuesto Especial Sobre Producción y Servicios y la Cuota por Venta Final de Combustibles efectivamente recibidas por cada municipio, entre el total de las participaciones pagadas anteriormente citadas, a todos los municipios en el ejercicio fiscal inmediato anterior;*
 
-VII. ...
+*VII. ...*
 
-VIII. De los ingresos que por concepto de participaciones en ingresos federales le distribuya la federación al Gobierno del Estado, por cualquier otro concepto que no establezca la forma de repartirlo, se distribuirá a los municipios el 22% en forma proporcional al coeficiente que resulte de dividir el total de las participaciones efectivamente recibidas por cada municipio, entre el total de las participaciones pagadas a todos los municipios en el ejercicio fiscal inmediato anterior.
+*VIII. De los ingresos que por concepto de participaciones en ingresos federales le distribuya la federación al Gobierno del Estado, por cualquier otro concepto que no establezca la forma de repartirlo, se distribuirá a los municipios el 22% en forma proporcional al coeficiente que resulte de dividir el total de las participaciones efectivamente recibidas por cada municipio, entre el total de las participaciones pagadas a todos los municipios en el ejercicio fiscal inmediato anterior.*
 
-Los ingresos que reciba el estado derivados del Fondo de Estabilización de los Ingresos de las Entidades Federativas, se distribuirán de conformidad con los mismos coeficientes que se utilizan para la distribución de los ingresos del Fondo General de Participaciones, Fondo de Fomento Municipal y Fondo de Fiscalización y Recaudación.
+*Los ingresos que reciba el estado derivados del Fondo de Estabilización de los Ingresos de las Entidades Federativas, se distribuirán de conformidad con los mismos coeficientes que se utilizan para la distribución de los ingresos del Fondo General de Participaciones, Fondo de Fomento Municipal y Fondo de Fiscalización y Recaudación.*
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 578, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6140, Extraordinaria, de fecha 2022/11/17. Vigencia: 2023/01/01. Antes decía: A los Municipios de la Entidad les corresponde y percibirán ingresos por concepto de las Participaciones Federales que reciba el Gobierno del Estado, en la proporción que para cada fondo se establece a continuación:*
 
-I. Del Fondo General de Participaciones, el 20% del total;
+*I. Del Fondo General de Participaciones, el 20% del total;*
 
-II. Del Fondo de Fomento Municipal, el 100%;
+*II. Del Fondo de Fomento Municipal, el 100%;*
 
-III. Del Impuesto Especial sobre Producción y Servicios, el 20% del total;
+*III. Del Impuesto Especial sobre Producción y Servicios, el 20% del total;*
 
-IV. Del Impuesto Sobre Automóviles el 20% del total incluyendo el Fondo de Compensación de dicho impuesto;
+*IV. Del Impuesto Sobre Automóviles el 20% del total incluyendo el Fondo de Compensación de dicho impuesto;*
 
-V. Del Impuesto Especial Sobre Producción y Servicios a la venta de gasolinas y diésel, el 20% del total, en forma proporcional al coeficiente que resulte de dividir el total de la población de cada Municipio, entre el total de la población de los municipios del estado de Morelos de acuerdo con la última información oficial de población que hubiere dado a conocer el Instituto Nacional de Estadística y Geografía;
+*V. Del Impuesto Especial Sobre Producción y Servicios a la venta de gasolinas y diésel, el 20% del total, en forma proporcional al coeficiente que resulte de dividir el total de la población de cada Municipio, entre el total de la población de los municipios del estado de Morelos de acuerdo con la última información oficial de población que hubiere dado a conocer el Instituto Nacional de Estadística y Geografía;*
 
-VI. Del Fondo de Fiscalización y Recaudación que disponga la Ley de Coordinación Fiscal, 20% del total; en forma proporcional al coeficiente que resulte de dividir el total de las participaciones efectivamente recibidas por cada municipio, entre el total de las participaciones pagadas a todos los municipios en el ejercicio fiscal inmediato anterior;
+*VI. Del Fondo de Fiscalización y Recaudación que disponga la Ley de Coordinación Fiscal, 20% del total; en forma proporcional al coeficiente que resulte de dividir el total de las participaciones efectivamente recibidas por cada municipio, entre el total de las participaciones pagadas a todos los municipios en el ejercicio fiscal inmediato anterior;*
 
-VII. De la recaudación que se obtenga del Impuesto Sobre la Renta efectivamente enterado a la Federación, correspondiente al salario del personal que preste o desempeñe un servicio personal subordinado en la dependencias del municipio, así como en sus respectivos organismos autónomos y entidades paramunicipales, siempre que el salario sea efectivamente pagado por los entes mencionados con cargo a sus participaciones y otros ingresos locales, el 100%.
+*VII. De la recaudación que se obtenga del Impuesto Sobre la Renta efectivamente enterado a la Federación, correspondiente al salario del personal que preste o desempeñe un servicio personal subordinado en la dependencias del municipio, así como en sus respectivos organismos autónomos y entidades paramunicipales, siempre que el salario sea efectivamente pagado por los entes mencionados con cargo a sus participaciones y otros ingresos locales, el 100%.*
 
-Para efectos del párrafo anterior, se considera la recaudación que se obtenga por el Impuesto Sobre la Renta, una vez descontadas las devoluciones por dicho concepto.
+*Para efectos del párrafo anterior, se considera la recaudación que se obtenga por el Impuesto Sobre la Renta, una vez descontadas las devoluciones por dicho concepto.*
 
-Para que resulte aplicable lo dispuesto en el primer párrafo de esta fracción, los municipios deberán enterar a la federación el 100% de la retención que deben efectuar del Impuesto sobre la Renta correspondiente a los ingresos por salarios que paguen con cargo a los recursos federales, así como cumplir con los requisitos fiscales en materia de expedición de Comprobantes Fiscales Digitales por Internet, y
+*Para que resulte aplicable lo dispuesto en el primer párrafo de esta fracción, los municipios deberán enterar a la federación el 100% de la retención que deben efectuar del Impuesto sobre la Renta correspondiente a los ingresos por salarios que paguen con cargo a los recursos federales, así como cumplir con los requisitos fiscales en materia de expedición de Comprobantes Fiscales Digitales por Internet, y*
 
-VIII. De los ingresos que por concepto de participaciones en ingresos federales le distribuya la federación al Gobierno del Estado, por cualquier otro concepto que no establezca la forma de repartirlo, se distribuirá a los Municipios el 20% en forma proporcional al coeficiente que resulte de dividir el total de las participaciones efectivamente recibidas por cada municipio, entre el total de las participaciones pagadas a todos los municipios en el ejercicio fiscal inmediato anterior.
+*VIII. De los ingresos que por concepto de participaciones en ingresos federales le distribuya la federación al Gobierno del Estado, por cualquier otro concepto que no establezca la forma de repartirlo, se distribuirá a los Municipios el 20% en forma proporcional al coeficiente que resulte de dividir el total de las participaciones efectivamente recibidas por cada municipio, entre el total de las participaciones pagadas a todos los municipios en el ejercicio fiscal inmediato anterior.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo primero del Decreto No. 1104, publicado en el Periódico Oficial “Tierra y Libertad” No. 5899, de fecha 2020/12/31. Vigencia: 2020/01/01. Antes decía: A los Municipios de la Entidad les corresponde y percibirán ingresos por concepto de las Participaciones Federales que reciba el Gobierno del Estado, en la proporción que para cada fondo se establece a continuación:*
 
-I. Del Fondo General de Participaciones, el 20% del total;
+*I. Del Fondo General de Participaciones, el 20% del total;*
 
-II. Del Fondo de Fomento Municipal, el 100%;
+*II. Del Fondo de Fomento Municipal, el 100%;*
 
-III. Del Impuesto Especial sobre Producción y Servicios, el 20% del total;
+*III. Del Impuesto Especial sobre Producción y Servicios, el 20% del total;*
 
-IV. Del Impuesto Sobre Automóviles Nuevos, el 20% del total;
+*IV. Del Impuesto Sobre Automóviles Nuevos, el 20% del total;*
 
-V. De la recaudación que se obtenga del Impuesto Sobre la Renta efectivamente enterado a la Federación, correspondiente al salario del personal que preste o desempeñe un servicio personal subordinado en las Dependencias del Municipio, así como en sus respectivos Organismos Autónomos y Entidades Paramunicipales, siempre que el salario sea efectivamente pagado por los entes mencionados con cargo a sus participaciones y otros ingresos locales, el 100%.
+*V. De la recaudación que se obtenga del Impuesto Sobre la Renta efectivamente enterado a la Federación, correspondiente al salario del personal que preste o desempeñe un servicio personal subordinado en las Dependencias del Municipio, así como en sus respectivos Organismos Autónomos y Entidades Paramunicipales, siempre que el salario sea efectivamente pagado por los entes mencionados con cargo a sus participaciones y otros ingresos locales, el 100%.*
 
-Para efectos del párrafo anterior, se considera la recaudación que se obtenga por el Impuesto Sobre la Renta, una vez descontadas las devoluciones por dicho concepto.
+*Para efectos del párrafo anterior, se considera la recaudación que se obtenga por el Impuesto Sobre la Renta, una vez descontadas las devoluciones por dicho concepto.*
 
-Para que resulte aplicable lo dispuesto en el primer párrafo de esta fracción, los Municipios deberán enterar a la Federación el 100% de la retención que deben efectuar del Impuesto sobre la Renta correspondiente a los ingresos por salarios que paguen con cargo a los recursos federales.
+*Para que resulte aplicable lo dispuesto en el primer párrafo de esta fracción, los Municipios deberán enterar a la Federación el 100% de la retención que deben efectuar del Impuesto sobre la Renta correspondiente a los ingresos por salarios que paguen con cargo a los recursos federales.*
 
-VI. De los ingresos que por concepto de participaciones en ingresos federales le distribuya la Federación al Gobierno del Estado, por cualquier otro concepto que no establezca la forma de repartirlo, se distribuirá a los Municipios el 20% en forma proporcional al coeficiente que resulte de dividir el total de las participaciones efectivamente recibidas por cada Municipio, entre el total de las participaciones pagadas a todos los Municipios en el ejercicio fiscal inmediato anterior.
+*VI. De los ingresos que por concepto de participaciones en ingresos federales le distribuya la Federación al Gobierno del Estado, por cualquier otro concepto que no establezca la forma de repartirlo, se distribuirá a los Municipios el 20% en forma proporcional al coeficiente que resulte de dividir el total de las participaciones efectivamente recibidas por cada Municipio, entre el total de las participaciones pagadas a todos los Municipios en el ejercicio fiscal inmediato anterior.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo segundo del Decreto No. 659, publicado en el Periódico Oficial “Tierra y Libertad” No. 5777 de fecha 2020/01/29. Vigencia: 2020/01/01. Antes decía: A los municipios de la entidad les corresponde y percibirán ingresos por concepto de las Participaciones Federales que reciba el Gobierno del Estado, en la proporción que para cada fondo se establece a continuación:*
 
-I.- Del Fondo General de Participaciones, el 20% del total;
+*I.- Del Fondo General de Participaciones, el 20% del total;*
 
-II.- Del Fondo de Fomento Municipal, el 100%;
+*II.- Del Fondo de Fomento Municipal, el 100%;*
 
-III.- De la recuperación del Impuesto sobre Tenencia o Uso de Vehículos, el 20% del total;
+*III.- De la recuperación del Impuesto sobre Tenencia o Uso de Vehículos, el 20% del total;*
 
-IV.- Del impuesto especial sobre producción y servicios, el 20% del total;
+*IV.- Del impuesto especial sobre producción y servicios, el 20% del total;*
 
-V.- Del Impuesto Sobre Automóviles Nuevos, el 20% del total;
+*V.- Del Impuesto Sobre Automóviles Nuevos, el 20% del total;*
 
-VI.- De la reserva de contingencia que reciba el Gobierno del Estado, se distribuirá como mínimo una cantidad equivalente a la proporción que represente el conjunto de participaciones a sus municipios del total de participaciones de la entidad.
+*VI.- De la reserva de contingencia que reciba el Gobierno del Estado, se distribuirá como mínimo una cantidad equivalente a la proporción que represente el conjunto de participaciones a sus municipios del total de participaciones de la entidad.*
 
-La cantidad a distribuir se hará de la siguiente forma: Se iniciará con el municipio que tenga el coeficiente de participación efectiva menor y continuará hacia la que tenga el mayor, hasta agotarse.
+*La cantidad a distribuir se hará de la siguiente forma: Se iniciará con el municipio que tenga el coeficiente de participación efectiva menor y continuará hacia la que tenga el mayor, hasta agotarse.*
 
-El coeficiente de participación efectiva a que se refiere el párrafo anterior, será el que resulte de dividir del total de las participaciones efectivamente recibidas por cada municipio, entre el total de las participaciones pagadas a todos los municipios en el ejercicio fiscal inmediato anterior;
+*El coeficiente de participación efectiva a que se refiere el párrafo anterior, será el que resulte de dividir del total de las participaciones efectivamente recibidas por cada municipio, entre el total de las participaciones pagadas a todos los municipios en el ejercicio fiscal inmediato anterior;*
 
-VII.- De los ingresos extraordinarios que por concepto de participaciones en ingresos federales le distribuya la Federación al Gobierno del Estado, por cualquier otro concepto que no establezca la forma de repartirlo, se distribuirá a los municipios el 20% en forma proporcional al coeficiente que resulte de dividir el total de las participaciones efectivamente recibidas por cada municipio, entre el total de las participaciones pagadas a todos los municipios en el ejercicio fiscal inmediato anterior.
+*VII.- De los ingresos extraordinarios que por concepto de participaciones en ingresos federales le distribuya la Federación al Gobierno del Estado, por cualquier otro concepto que no establezca la forma de repartirlo, se distribuirá a los municipios el 20% en forma proporcional al coeficiente que resulte de dividir el total de las participaciones efectivamente recibidas por cada municipio, entre el total de las participaciones pagadas a todos los municipios en el ejercicio fiscal inmediato anterior.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo segundo del Decreto No. 3250, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5612, de fecha 2018/07/13. Vigencia 2018/07/14. Antes decía: A los municipios de la entidad les corresponde y percibirán ingresos por concepto de las Participaciones Federales que reciba el Gobierno del Estado, en la proporción que para cada fondo se establece a continuación:*
 
-I.- Del Fondo General de Participaciones, el 20% del total;
+*I.- Del Fondo General de Participaciones, el 20% del total;*
 
-II.- Del Fondo de Fomento Municipal, el 100%;
+*II.- Del Fondo de Fomento Municipal, el 100%;*
 
-III.- De la recuperación del Impuesto sobre Tenencia o Uso de Vehículos, el 20% del total;
+*III.- De la recuperación del Impuesto sobre Tenencia o Uso de Vehículos, el 20% del total;*
 
-IV.- Del impuesto especial sobre producción y servicios, el 20% del total;
+*IV.- Del impuesto especial sobre producción y servicios, el 20% del total;*
 
-V.- Del Impuesto Sobre Automóviles Nuevos, el 20% del total;
+*V.- Del Impuesto Sobre Automóviles Nuevos, el 20% del total;*
 
-VI.- De la reserva de contingencia que reciba el Gobierno del Estado, se distribuirá como mínimo una cantidad equivalente a la proporción que represente el conjunto de participaciones a sus municipios del total de participaciones de la entidad. La cantidad a distribuir se hará de la siguiente forma:
+*VI.- De la reserva de contingencia que reciba el Gobierno del Estado, se distribuirá como mínimo una cantidad equivalente a la proporción que represente el conjunto de participaciones a sus municipios del total de participaciones de la entidad. La cantidad a distribuir se hará de la siguiente forma:*
 
-Se iniciará con el municipio que tenga el coeficiente de participación efectiva menor y continuará hacia la que tenga el mayor, hasta agotarse.
+*Se iniciará con el municipio que tenga el coeficiente de participación efectiva menor y continuará hacia la que tenga el mayor, hasta agotarse.*
 
-El coeficiente de participación efectiva a que se refiere el párrafo anterior, será el que resulte de dividir del total de las participaciones efectivamente recibidas por cada municipio, entre el total de las participaciones pagadas a todos los municipios en el ejercicio fiscal inmediato anterior;
+*El coeficiente de participación efectiva a que se refiere el párrafo anterior, será el que resulte de dividir del total de las participaciones efectivamente recibidas por cada municipio, entre el total de las participaciones pagadas a todos los municipios en el ejercicio fiscal inmediato anterior;*
 
-VII.- De los ingresos extraordinarios que por concepto de participaciones en ingresos federales le distribuya la Federación al Gobierno del Estado, por cualquier otro concepto que no establezca la forma de repartirlo, se distribuirá a los municipios el 20% en forma proporcional al coeficiente que resulte de dividir el total de las participaciones efectivamente recibidas por cada municipio, entre el total de las participaciones pagadas a todos los municipios en el ejercicio fiscal inmediato anterior.
+*VII.- De los ingresos extraordinarios que por concepto de participaciones en ingresos federales le distribuya la Federación al Gobierno del Estado, por cualquier otro concepto que no establezca la forma de repartirlo, se distribuirá a los municipios el 20% en forma proporcional al coeficiente que resulte de dividir el total de las participaciones efectivamente recibidas por cada municipio, entre el total de las participaciones pagadas a todos los municipios en el ejercicio fiscal inmediato anterior.*
 
-De los recursos obtenidos por el Estado, referentes a los conceptos señalados en las fracciones I, III, IV, V y VII, el 2% se destinará a la constitución de un Fondo para la Atención de Infraestructura y Administración Municipal
+*De los recursos obtenidos por el Estado, referentes a los conceptos señalados en las fracciones I, III, IV, V y VII, el 2% se destinará a la constitución de un Fondo para la Atención de Infraestructura y Administración Municipal*
 
 *REFORMA SIN VIGENCIA.- Reformadas las fracciones I, III, IV, V y VII y el párrafo final, por artículo quinto del Decreto No. 1370 publicado en el Periódico Oficial “Tierra y Libertad” No. 5458 de fecha 2016/12/22. Vigencia 2017/01/01. Antes decía: I.- Del Fondo General de Participaciones, el 22% del total;*
 
-III.- De la recuperación del Impuesto sobre Tenencia o Uso de Vehículos, el 22% del total;
+*III.- De la recuperación del Impuesto sobre Tenencia o Uso de Vehículos, el 22% del total;*
 
-IV.- Del impuesto especial sobre producción y servicios, el 22% del total;
+*IV.- Del impuesto especial sobre producción y servicios, el 22% del total;*
 
-V.- Del Impuesto Sobre Automóviles Nuevos, el 22% del total;
+*V.- Del Impuesto Sobre Automóviles Nuevos, el 22% del total;*
 
-VII.- De los ingresos extraordinarios que por concepto de participaciones en ingresos federales le distribuya la Federación al Gobierno del Estado, por cualquier otro concepto que no establezca la forma de repartirlo, se distribuirá a los Municipios el 22% en forma proporcional al coeficiente que resulte de dividir el total de las participaciones efectivamente recibidas por cada municipio, entre el total de las participaciones pagadas a todos los municipios en el ejercicio fiscal inmediato anterior.
+*VII.- De los ingresos extraordinarios que por concepto de participaciones en ingresos federales le distribuya la Federación al Gobierno del Estado, por cualquier otro concepto que no establezca la forma de repartirlo, se distribuirá a los Municipios el 22% en forma proporcional al coeficiente que resulte de dividir el total de las participaciones efectivamente recibidas por cada municipio, entre el total de las participaciones pagadas a todos los municipios en el ejercicio fiscal inmediato anterior.*
 
-El aumento del 2% de las Participaciones a los Municipios que ha quedado plasmado, preferentemente se destinará a la Seguridad Pública Municipal y laudos.
+*El aumento del 2% de las Participaciones a los Municipios que ha quedado plasmado, preferentemente se destinará a la Seguridad Pública Municipal y laudos.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo 1, del Decreto No. 110 publicado en el Periódico Oficial “Tierra y Libertad”, No. 5346 Alcance, de fecha 2015/11/25. Vigencia: 2015/12/26. Antes decía: A los municipios de la entidad les corresponde y percibirán ingresos por concepto de las Participaciones Federales que reciba el Gobierno del Estado, en la proporción que para cada fondo se establece a continuación:*
 
-I.- Del Fondo General de Participaciones, el 20% del total;
+*I.- Del Fondo General de Participaciones, el 20% del total;*
 
-II.- Del Fondo de Fomento Municipal, el 100%;
+*II.- Del Fondo de Fomento Municipal, el 100%;*
 
-III.- De la recuperación del Impuesto sobre Tenencia o Uso de Vehículos, el 20% del total;
+*III.- De la recuperación del Impuesto sobre Tenencia o Uso de Vehículos, el 20% del total;*
 
-IV.- Del impuesto especial sobre producción y servicios, el 20% del total;
+*IV.- Del impuesto especial sobre producción y servicios, el 20% del total;*
 
-V.- Del Impuesto Sobre Automóviles Nuevos, el 20% del total;
+*V.- Del Impuesto Sobre Automóviles Nuevos, el 20% del total;*
 
-VI.- De la reserva de contingencia que reciba el Gobierno del Estado, se distribuirá como mínimo una cantidad equivalente a la proporción que represente el conjunto de participaciones a sus municipios del total de participaciones de la entidad. La cantidad a distribuir se hará de la siguiente forma:
+*VI.- De la reserva de contingencia que reciba el Gobierno del Estado, se distribuirá como mínimo una cantidad equivalente a la proporción que represente el conjunto de participaciones a sus municipios del total de participaciones de la entidad. La cantidad a distribuir se hará de la siguiente forma:*
 
-Se iniciará con el municipio que tenga el coeficiente de participación efectiva menor y continuará hacia la que tenga el mayor, hasta agotarse.
+*Se iniciará con el municipio que tenga el coeficiente de participación efectiva menor y continuará hacia la que tenga el mayor, hasta agotarse.*
 
-El coeficiente de participación efectiva a que se refiere el párrafo anterior, será el que resulte de dividir del total de las participaciones efectivamente recibidas por cada municipio, entre el total de las participaciones pagadas a todos los municipios en el ejercicio fiscal inmediato anterior;
+*El coeficiente de participación efectiva a que se refiere el párrafo anterior, será el que resulte de dividir del total de las participaciones efectivamente recibidas por cada municipio, entre el total de las participaciones pagadas a todos los municipios en el ejercicio fiscal inmediato anterior;*
 
-VII.- De los ingresos extraordinarios que por concepto de participaciones en ingresos federales le distribuya la Federación al Gobierno del Estado, por cualquier otro concepto que no establezca la forma de repartirlo, se distribuirá a los Municipios el 20% en forma proporcional al coeficiente que resulte de dividir el total de las participaciones efectivamente recibidas por cada municipio, entre el total de las participaciones pagadas a todos los municipios en el ejercicio fiscal inmediato anterior.
+*VII.- De los ingresos extraordinarios que por concepto de participaciones en ingresos federales le distribuya la Federación al Gobierno del Estado, por cualquier otro concepto que no establezca la forma de repartirlo, se distribuirá a los Municipios el 20% en forma proporcional al coeficiente que resulte de dividir el total de las participaciones efectivamente recibidas por cada municipio, entre el total de las participaciones pagadas a todos los municipios en el ejercicio fiscal inmediato anterior.*
 
 *REFORMA SIN VIGENCIA.- Reformadas las fracciones I, III, IV, V y VII por artículo Quinto del Decreto No. 264 publicado en el Periódico Oficial “Tierra y Libertad” No. 5053 de fecha 2012/12/26. Vigencia 2013/01/01. Antes decían: I.- Del Fondo General de Participaciones, el 25% del total;*
 
-III.- Del Impuesto sobre Tenencia o Uso de Vehículos, el 25% del total;
+*III.- Del Impuesto sobre Tenencia o Uso de Vehículos, el 25% del total;*
 
-IV.- Del impuesto especial sobre producción y servicios, el 25% del total;
+*IV.- Del impuesto especial sobre producción y servicios, el 25% del total;*
 
-V.- Del Impuesto Sobre Automóviles Nuevos, el 25% del total;
+*V.- Del Impuesto Sobre Automóviles Nuevos, el 25% del total;*
 
-VII.- De los ingresos extraordinarios que le participe la federación al Gobierno del Estado, por cualquier otro concepto que no establezca la forma de repartirlo, se distribuirá a los municipios el 25% en forma proporcional al coeficiente que resulte de dividir el total de las participaciones efectivamente recibidas por cada municipio, entre el total de las participaciones pagadas a todos los municipios en el ejercicio fiscal inmediato anterior.
+*VII.- De los ingresos extraordinarios que le participe la federación al Gobierno del Estado, por cualquier otro concepto que no establezca la forma de repartirlo, se distribuirá a los municipios el 25% en forma proporcional al coeficiente que resulte de dividir el total de las participaciones efectivamente recibidas por cada municipio, entre el total de las participaciones pagadas a todos los municipios en el ejercicio fiscal inmediato anterior.*
 
 ###### Artículo 7.
 
@@ -279,11 +280,11 @@ d) El factor obtenido se multiplica en cada municipio por el monto a distribuir 
 
 *REFORMA VIGENTE.- -Reformada la fracción II por el Decreto No. 311, publicado en el Periódico Oficial “Tierra y Libertad” No. 6083 de fecha 2022/06/15. Vigencia: 2022/06/16. Antes decía: II.- El 20% en relación directa al grado de mayor marginalidad que registre cada municipio, de acuerdo a los índices de marginación emitidos en el último informe oficial del Consejo Estatal de Población (COESPO MORELOS), considerando hasta nueve decimales, conforme al siguiente criterio:*
 
-Los índices de marginación de los municipios se convierten a número positivos, sumándole a todos ellos el entero inmediato superior al índice del municipio que tengan mayor marginación, una vez que se tienen número positivos, el resultado de cada uno se divide entre la suma del total de estos indicadores, el nuevo resultado se multiplica por el monto a distribuir por este concepto.
+*Los índices de marginación de los municipios se convierten a número positivos, sumándole a todos ellos el entero inmediato superior al índice del municipio que tengan mayor marginación, una vez que se tienen número positivos, el resultado de cada uno se divide entre la suma del total de estos indicadores, el nuevo resultado se multiplica por el monto a distribuir por este concepto.*
 
 *REFORMA VIGENTE.- Reformada la fracción III por artículo segundo del Decreto No. 659, publicado en el Periódico Oficial “Tierra y Libertad” No. 5777 de fecha 2020/01/29. Vigencia: 2020/01/01. Antes decía: III.- El 9% del Fondo se distribuirá en forma proporcional directa a la recaudación de ingresos propios, con relación a la recaudación total de todos los Municipios considerando el total de Ingresos Propios, del ejercicio inmediato anterior revisado, al año por el que se efectúe el cálculo, información que deberá proporcionar el Órgano de Fiscalización Superior del Congreso del Estado, a más tardar el día hábil siguiente al 20 de octubre de cada año.*
 
-Para determinar el monto a distribuir por Municipio, se obtiene un factor dividiendo el monto de ingresos propios por cada Municipio, entre la suma total de la recaudación de todos ellos, el factor obtenido se multiplica por la cantidad a distribuir por este concepto.
+*Para determinar el monto a distribuir por Municipio, se obtiene un factor dividiendo el monto de ingresos propios por cada Municipio, entre la suma total de la recaudación de todos ellos, el factor obtenido se multiplica por la cantidad a distribuir por este concepto.*
 
 *REFORMA VIGENTE.- Reformado (SIN VIGENCIA LAS FRACCIONES II y III) por artículo primero del Decreto por el que se solventan las observaciones del Poder Ejecutivo al Decreto número 77, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5677, de fecha 2019/02/18. Vigencia: 2019/02/18. Antes decía: La distribución que corresponda a cada municipio para participar de la recaudación federal de ingresos que pertenezca al estado, se determinará de conformidad con los factores que se obtengan de aplicar la fórmula que considere las bases siguientes:*
 
@@ -309,7 +310,7 @@ La compensación entre el derecho del municipio a recibir participaciones y las 
 
 *REFORMA VIGENTE.- Reformados los párrafos primero y segundo por Artículo Quinto del Decreto No. 825 publicado en el Periódico Oficial “Tierra y Libertad” No. 4627 de fecha 2008/07/16. Antes decía: Las participaciones que corresponden a los municipios del estado son inembargables y no estarán sujetas a retención, ni podrán afectarse por fines específicos, salvo para el pago de obligaciones contraídas en los términos de lo dispuesto en el artículo 9º de la Ley de Coordinación Fiscal de la Federación.*
 
-Para que los municipios puedan garantizar el pago de obligaciones contraídas por los mismos, deberán estar autorizadas por los cabildos y cuando rebasen el término de su administración serán autorizadas por el Congreso del Estado.
+*Para que los municipios puedan garantizar el pago de obligaciones contraídas por los mismos, deberán estar autorizadas por los cabildos y cuando rebasen el término de su administración serán autorizadas por el Congreso del Estado.*
 
 ###### Artículo 10.
 
@@ -405,113 +406,113 @@ En dicho informe se deberá incluir el programa o proyecto en que se han aplicad
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO TERCERO dispositivo del Decreto No. 997, publicado en el Periódico Oficial “Tierra y Libertad”, número 6506 Extraordinaria, de fecha 2025/12/22. Vigencia: 2026/01/01. Antes decía: Artículo \*15.- Se crea el Fondo de Aportaciones Estatales para el Fomento Municipal (FAEFOM), que se integrará, solamente para efectos de referencia, con los siguientes porcentajes y conceptos:*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO TERCERO dispositivo del Decreto No. 997, publicado en el Periódico Oficial “Tierra y Libertad”, número 6506 Extraordinaria, de fecha 2025/12/22. Vigencia: 2026/01/01. Antes decía: Artículo 15.- Se crea el Fondo de Aportaciones Estatales para el Fomento Municipal (FAEFOM), que se integrará, solamente para efectos de referencia, con los siguientes porcentajes y conceptos:*
 
-I. 1.5% de las estimaciones por Ingresos Propios, Participaciones Federales e Incentivos Económicos derivados de la colaboración fiscal, que integraban el Fondo de Aportaciones Estatales para el Desarrollo Económico (FAEDE).
+*I. 1.5% de las estimaciones por Ingresos Propios, Participaciones Federales e Incentivos Económicos derivados de la colaboración fiscal, que integraban el Fondo de Aportaciones Estatales para el Desarrollo Económico (FAEDE).*
 
-II. 1.5% de las estimaciones por los siguientes fondos participables del Ramo 28:
+*II. 1.5% de las estimaciones por los siguientes fondos participables del Ramo 28:*
 
-a) Fondo General de Participaciones
+*a) Fondo General de Participaciones*
 
-b) Participación específica en el IEPS
+*b) Participación específica en el IEPS*
 
-c) Fondo de Fiscalización y Recaudación
+*c) Fondo de Fiscalización y Recaudación*
 
-d) Cuotas IEPS de Combustibles
+*d) Cuotas IEPS de Combustibles*
 
-e) Impuesto sobre Automóviles Nuevos (ISAN)
+*e) Impuesto sobre Automóviles Nuevos (ISAN*
 
-f) Fondo de Compensación de ISAN
+*f) Fondo de Compensación de ISAN*
 
-g) ISR por enajenación de inmuebles
+*g) ISR por enajenación de inmuebles*
 
-La asignación de los recursos del Fondo de Aportaciones Estatales para el Fomento Municipal entre los municipios de la Entidad, se realizará en forma proporcional al coeficiente que resulte de dividir el total efectivamente pagado a cada uno de los municipios por los fondos señalados en la fracción II del presente artículo, entre el total de las de las participaciones pagadas a todos los municipios por dichos fondos participables.
+*La asignación de los recursos del Fondo de Aportaciones Estatales para el Fomento Municipal entre los municipios de la Entidad, se realizará en forma proporcional al coeficiente que resulte de dividir el total efectivamente pagado a cada uno de los municipios por los fondos señalados en la fracción II del presente artículo, entre el total de las de las participaciones pagadas a todos los municipios por dichos fondos participables.*
 
-El ejercicio de los recursos del Fondo de Aportaciones Estatales para el Fomento Municipal, se realizará por las autoridades municipales en los porcentajes y destinos de gasto siguientes:
+*El ejercicio de los recursos del Fondo de Aportaciones Estatales para el Fomento Municipal, se realizará por las autoridades municipales en los porcentajes y destinos de gasto siguientes:*
 
-Concepto de Gasto | Porcentaje
+*Concepto de Gasto | Porcentaje*
 
-Apoyos Agropecuarios | 50%
+*Apoyos Agropecuarios | 50%*
 
-Infraestructura municipal | 30%
+*Infraestructura municipal | 30%*
 
-Cumplimiento a Sentencias y Laudos en materia laboral | 20%
+*Cumplimiento a Sentencias y Laudos en materia laboral | 20%*
 
-La Secretaría de Hacienda del Poder Ejecutivo expedirá los Lineamientos, en que se establezcan las condiciones y requisitos que deberán observar los municipios en el ejercicio de los recursos del Fondo de Aportaciones Estatales para el Fomento de los Municipios.
+*La Secretaría de Hacienda del Poder Ejecutivo expedirá los Lineamientos, en que se establezcan las condiciones y requisitos que deberán observar los municipios en el ejercicio de los recursos del Fondo de Aportaciones Estatales para el Fomento de los Municipios.*
 
-La ministración de los recursos a los municipios se realizará de manera mensual, por partes iguales, a más tardar el día último hábil de cada mes, con excepción del mes de diciembre, en que se deberá ministrar dentro de los primeros cinco días hábiles de dicho mes.
+*La ministración de los recursos a los municipios se realizará de manera mensual, por partes iguales, a más tardar el día último hábil de cada mes, con excepción del mes de diciembre, en que se deberá ministrar dentro de los primeros cinco días hábiles de dicho mes.*
 
-Los recursos del Fondo de Aportaciones Estatales para el Fomento Municipal, deberán ser registrados por los municipios en Cuenta Bancaria Productiva Específica y proporcionar, a más tardar el 15 de enero del ejercicio fiscal correspondiente, los datos de dichas cuentas a la Secretaría. Los rendimientos financieros que produzca la Cuenta referida, se deberán aplicar a la ampliación de metas de los programas y proyectos autorizados.
+*Los recursos del Fondo de Aportaciones Estatales para el Fomento Municipal, deberán ser registrados por los municipios en Cuenta Bancaria Productiva Específica y proporcionar, a más tardar el 15 de enero del ejercicio fiscal correspondiente, los datos de dichas cuentas a la Secretaría. Los rendimientos financieros que produzca la Cuenta referida, se deberán aplicar a la ampliación de metas de los programas y proyectos autorizados.*
 
-En aquellos casos en que los recursos que deban destinarse al Cumplimiento a Sentencias y Laudos en materia laboral sean superiores a las obligaciones del Municipio por este concepto, o bien, cuando el Municipio no cuente con obligaciones en este rubro, los recursos por este concepto podrán destinarse a Infraestructura municipal.
+*En aquellos casos en que los recursos que deban destinarse al Cumplimiento a Sentencias y Laudos en materia laboral sean superiores a las obligaciones del Municipio por este concepto, o bien, cuando el Municipio no cuente con obligaciones en este rubro, los recursos por este concepto podrán destinarse a Infraestructura municipal.*
 
-Sin perjuicio de lo anterior, y con la debida justificación, los municipios podrán solicitar la autorización del Congreso del Estado para la reasignación de los porcentajes de cada concepto de gasto establecidos en el presente Fondo.
+*Sin perjuicio de lo anterior, y con la debida justificación, los municipios podrán solicitar la autorización del Congreso del Estado para la reasignación de los porcentajes de cada concepto de gasto establecidos en el presente Fondo.*
 
-Los recursos del Fondo de Aportaciones Estatales para el Fomento Municipal que no hayan sido comprometidos al 31 de diciembre de cada ejercicio, deberán ser reintegrados a la Tesorería General del Estado, a más tardar el 31 de enero del ejercicio fiscal siguiente.
+*Los recursos del Fondo de Aportaciones Estatales para el Fomento Municipal que no hayan sido comprometidos al 31 de diciembre de cada ejercicio, deberán ser reintegrados a la Tesorería General del Estado, a más tardar el 31 de enero del ejercicio fiscal siguiente.*
 
-El ejercicio de los recursos del Fondo de Aportaciones Estatales para el Fomento Municipal deberá ser informado a la Secretaría de Hacienda de manera trimestral, a más tardar el último día hábil del mes siguiente a aquel en que venzan los trimestres de los períodos enero-marzo, abril-junio, julio-septiembre y octubre-diciembre. En dicho informe se deberá incluir el programa o proyecto en que se han aplicado los recursos del Fondo de Aportaciones Estatales para el Fomento Municipal, el número de beneficiarios, el importe del programa o proyecto y los objetivos y metas alcanzados.
+*El ejercicio de los recursos del Fondo de Aportaciones Estatales para el Fomento Municipal deberá ser informado a la Secretaría de Hacienda de manera trimestral, a más tardar el último día hábil del mes siguiente a aquel en que venzan los trimestres de los períodos enero-marzo, abril-junio, julio-septiembre y octubre-diciembre. En dicho informe se deberá incluir el programa o proyecto en que se han aplicado los recursos del Fondo de Aportaciones Estatales para el Fomento Municipal, el número de beneficiarios, el importe del programa o proyecto y los objetivos y metas alcanzados.*
 
-*REFORMA VIGENTE.- Reformado integralmente por ARTÍCULO SEGUNDO dispositivo del Decreto No. 24, publicado en el Periódico Oficial “Tierra y Libertad”, número 6382 Extraordinaria, de fecha 2024/12/31. Vigencia: 2025/01/01. Antes decía: Artículo \*15.- Se instituye el Fondo de Aportaciones Estatales para el Desarrollo Económico de los Municipios que se determinará aplicando solo para efectos de referencia, el 1.5% al monto total que resulte de la suma de los ingresos propios, participaciones federales e ingresos coordinados señalados en la Ley de Ingresos para el Gobierno del Estado de Morelos, que se distribuirá entre los municipios con base a los coeficientes de participación que a continuación se indican:*
+*REFORMA VIGENTE.- Reformado integralmente por ARTÍCULO SEGUNDO dispositivo del Decreto No. 24, publicado en el Periódico Oficial “Tierra y Libertad”, número 6382 Extraordinaria, de fecha 2024/12/31. Vigencia: 2025/01/01. Antes decía: Artículo 15.- Se instituye el Fondo de Aportaciones Estatales para el Desarrollo Económico de los Municipios que se determinará aplicando solo para efectos de referencia, el 1.5% al monto total que resulte de la suma de los ingresos propios, participaciones federales e ingresos coordinados señalados en la Ley de Ingresos para el Gobierno del Estado de Morelos, que se distribuirá entre los municipios con base a los coeficientes de participación que a continuación se indican:*
 
-MUNICIPIO | % | MUNICIPIO | % | MUNICIPIO | %
+*MUNICIPIO | % | MUNICIPIO | % | MUNICIPIO | %*
 
-Amacuzac | 2.8 | Jiutepec | 2.1 | Tetela del Volcán | 1.9
+*Amacuzac | 2.8 | Jiutepec | 2.1 | Tetela del Volcán | 1.9*
 
-Atlatlahucan | 3.4 | Jojutla | 2.7 | Tlalnepantla | 2.9
+*Atlatlahucan | 3.4 | Jojutla | 2.7 | Tlalnepantla | 2.9*
 
-Axochiapan | 3.2 | Jonacatepec de Leandro Valle | 3.2 | Tlaltizapán de Zapata | 3.1
+*Axochiapan | 3.2 | Jonacatepec de Leandro Valle | 3.2 | Tlaltizapán de Zapata | 3.1*
 
-Ayala | 3.0 | Mazatepec | 3.3 | Tlaquiltenango | 3.2
+*Ayala | 3.0 | Mazatepec | 3.3 | Tlaquiltenango | 3.2*
 
-Coatetelco | 1.4 | Miacatlán | 2.2 | Tlayacapan | 3.1
+*Coatetelco | 1.4 | Miacatlán | 2.2 | Tlayacapan | 3.1*
 
-Coatlán del Río | 3.4 | Ocuituco | 3.0 | Totolapan | 3.3
+*Coatlán del Río | 3.4 | Ocuituco | 3.0 | Totolapan | 3.3*
 
-Cuautla | 2.7 | Puente de Ixtla | 2.1 | Xochitepec | 3.1
+*Cuautla | 2.7 | Puente de Ixtla | 2.1 | Xochitepec | 3.1*
 
-Cuernavaca | 2.3 | Temixco | 3.8 | Xoxocotla | 1.2
+*Cuernavaca | 2.3 | Temixco | 3.8 | Xoxocotla | 1.2*
 
-Emiliano Zapata | 2.3 | Temoac | 3.0 | Yautepec | 2.8
+*Emiliano Zapata | 2.3 | Temoac | 3.0 | Yautepec | 2.8*
 
-Hueyapan | 1.0 | Tepalcingo | 3.6 | Yecapixtla | 3.4
+*Hueyapan | 1.0 | Tepalcingo | 3.6 | Yecapixtla | 3.4*
 
-Huitzilac | 2.4 | Tepoztlán | 2.6 | Zacatepec | 2.8
+*Huitzilac | 2.4 | Tepoztlán | 2.6 | Zacatepec | 2.8*
 
-Jantetelco | 2.9 | Tetecala | 3.8 | Zacualpan de Amilpas | 3.0
+*Jantetelco | 2.9 | Tetecala | 3.8 | Zacualpan de Amilpas | 3.0*
 
-Los recursos que de este Fondo reciban los municipios se invertirán incrementando la productividad económica, única y exclusivamente en infraestructura, equipamiento y capital de trabajo, en las ramas agropecuarias y artesanales; si fuera necesario para apoyar estas áreas podrá ser, en ese caso, lo relacionado al comercio, industria y servicios, en la proporción y conforme a los programas previamente aprobados por el Ayuntamiento; en ningún caso podrá ser utilizado para el pago de nóminas o su equivalente en el gasto corriente o de operación; su ingreso y su aplicación en el gasto lo registrarán en la Cuenta Pública Municipal.
+*Los recursos que de este Fondo reciban los municipios se invertirán incrementando la productividad económica, única y exclusivamente en infraestructura, equipamiento y capital de trabajo, en las ramas agropecuarias y artesanales; si fuera necesario para apoyar estas áreas podrá ser, en ese caso, lo relacionado al comercio, industria y servicios, en la proporción y conforme a los programas previamente aprobados por el Ayuntamiento; en ningún caso podrá ser utilizado para el pago de nóminas o su equivalente en el gasto corriente o de operación; su ingreso y su aplicación en el gasto lo registrarán en la Cuenta Pública Municipal.*
 
-En los municipios donde exista actividad agrícola, la administración municipal podrá garantizar el subsidio de fertilizantes y semillas para la producción de los dos ciclos agrícolas anuales.
+*En los municipios donde exista actividad agrícola, la administración municipal podrá garantizar el subsidio de fertilizantes y semillas para la producción de los dos ciclos agrícolas anuales.*
 
-En caso de desastres naturales o presencia de brotes epidémicos, que pongan en grave riesgo la vida o salud de los habitantes de la localidad, será factible utilizar los recursos reales y existentes de este Fondo, previa autorización del Cabildo Municipal; en tales casos se dará aviso inmediato a las autoridades competentes y al Congreso del Estado, que valorará tal medida.
+*En caso de desastres naturales o presencia de brotes epidémicos, que pongan en grave riesgo la vida o salud de los habitantes de la localidad, será factible utilizar los recursos reales y existentes de este Fondo, previa autorización del Cabildo Municipal; en tales casos se dará aviso inmediato a las autoridades competentes y al Congreso del Estado, que valorará tal medida.*
 
-La distribución por municipios se incluirá en el Presupuesto de Egresos del Gobierno del Estado de cada ejercicio fiscal.
+*La distribución por municipios se incluirá en el Presupuesto de Egresos del Gobierno del Estado de cada ejercicio fiscal.*
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto por el que se solventan las observaciones del Poder Ejecutivo al Decreto número 77, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5677, de fecha 2019/02/18. Vigencia: 2019/02/18. Antes decía:*
 
-MUNICIPIO | % | MUNICIPIO | % | MUNICIPIO | %
+*MUNICIPIO | % | MUNICIPIO | % | MUNICIPIO | %*
 
-Amacuzac | 2.778 | Jojutla | 2.738 | Tetela del Volcán | 2.959
+*Amacuzac | 2.778 | Jojutla | 2.738 | Tetela del Volcán | 2.959*
 
-Atlatlahucán | 3.465 | Jonacatepec | 3.230 | Tlalnepantla | 2.918
+*Atlatlahucán | 3.465 | Jonacatepec | 3.230 | Tlalnepantla | 2.918*
 
-Axochiapán | 3.196 | Mazatepec | 3.338 | Tlaltizapán | 3.111
+*Axochiapán | 3.196 | Mazatepec | 3.338 | Tlaltizapán | 3.111*
 
-Ayala | 3.078 | Miacatlán | 3.665 | Tlaquiltenango | 3.204
+*Ayala | 3.078 | Miacatlán | 3.665 | Tlaquiltenango | 3.204*
 
-Coatlán del Río | 3.403 | Ocuituco | 3.024 | Tlayacapan | 3.095
+*Coatlán del Río | 3.403 | Ocuituco | 3.024 | Tlayacapan | 3.095*
 
-Cuautla | 2.723 | Puente de Ixtla | 3.316 | Totolapan | 3.354
+*Cuautla | 2.723 | Puente de Ixtla | 3.316 | Totolapan | 3.354*
 
-Cuernavaca | 2.299 | Temixco | 3.833 | Xochitepec | 3.107
+*Cuernavaca | 2.299 | Temixco | 3.833 | Xochitepec | 3.107*
 
-Emiliano Zapata | 2.313 | Temoac | 3.036 | Yautepec | 2.831
+*Emiliano Zapata | 2.313 | Temoac | 3.036 | Yautepec | 2.831*
 
-Huitzilac | 2.411 | Tepalcingo | 3.633 | Yecapixtla | 3.444
+*Huitzilac | 2.411 | Tepalcingo | 3.633 | Yecapixtla | 3.444*
 
-Jantetelco | 2.957 | Tepoztlán | 2.669 | Zacatepec | 2.806
+*Jantetelco | 2.957 | Tepoztlán | 2.669 | Zacatepec | 2.806*
 
-Jiutepec | 2.154 | Tetecala | 3.863 | Zaculpan | 3.050
+*Jiutepec | 2.154 | Tetecala | 3.863 | Zaculpan | 3.050*
 
 *OBSERVACIÓN GENERAL.- Dentro del cuerpo del citado Decreto, únicamente se modifica el tabulador de porcentajes, máxime cuando el artículo primero arriba mencionado no precisa de manera específica las disposiciones jurídicas a modificar. No encontrándose fe de erratas a la fecha.*
 
@@ -521,43 +522,43 @@ Jiutepec | 2.154 | Tetecala | 3.863 | Zaculpan | 3.050
 
 *REFORMA SIN VIGENCIA.-. Reformado por Artículo Primero del Decreto No. 300 publicado en el Periódico Oficial “Tierra y Libertad” No 4539 de 2007/06/20. Vigencia: 2007/06/21. Antes decía: Se instituye el Fondo de Aportaciones Estatales para el Desarrollo Económico de los Municipios que se constituirá con el 1.5% del monto total que resulte de la suma de los ingresos propios, participaciones federales e ingresos coordinados ejercidos con motivo de la aplicación de la Ley de Ingresos para el Gobierno del Estado de Morelos, que se distribuirá entre los municipios con base a los coeficientes de participación que a continuación se indican:*
 
-MUNICIPIO | % | MUNICIPIO | % | MUNICIPIO | %
+*MUNICIPIO | % | MUNICIPIO | % | MUNICIPIO | %*
 
-Amacuzac | 2.778 | Jojutla | 2.738 | Tetela del Volcán | 2.959
+*Amacuzac | 2.778 | Jojutla | 2.738 | Tetela del Volcán | 2.959*
 
-Atlatlahucán | 3.465 | Jonacatepec | 3.230 | Tlalnepantla | 2.918
+*Atlatlahucán | 3.465 | Jonacatepec | 3.230 | Tlalnepantla | 2.918*
 
-Axochiapán | 3.196 | Mazatepec | 3.338 | Tlaltizapán | 3.111
+*Axochiapán | 3.196 | Mazatepec | 3.338 | Tlaltizapán | 3.111*
 
-Ayala | 3.078 | Miacatlán | 3.665 | Tlaquiltenango | 3.204
+*Ayala | 3.078 | Miacatlán | 3.665 | Tlaquiltenango | 3.204*
 
-Coatlán del Río | 3.403 | Ocuituco | 3.024 | Tlayacapan | 3.095
+*Coatlán del Río | 3.403 | Ocuituco | 3.024 | Tlayacapan | 3.095*
 
-Cuautla | 2.723 | Puente de Ixtla | 3.316 | Totolapan | 3.354
+*Cuautla | 2.723 | Puente de Ixtla | 3.316 | Totolapan | 3.354*
 
-Cuernavaca | 2.299 | Temixco | 3.833 | Xochitepec | 3.107
+*Cuernavaca | 2.299 | Temixco | 3.833 | Xochitepec | 3.107*
 
-Emiliano Zapata | 2.313 | Temoac | 3.036 | Yautepec | 2.831
+*Emiliano Zapata | 2.313 | Temoac | 3.036 | Yautepec | 2.831*
 
-Huitzilac | 2.411 | Tepalcingo | 3.633 | Yecapixtla | 3.444
+*Huitzilac | 2.411 | Tepalcingo | 3.633 | Yecapixtla | 3.444*
 
-Jantetelco | 2.957 | Tepoztlán | 2.669 | Zacatepec | 2.806
+*Jantetelco | 2.957 | Tepoztlán | 2.669 | Zacatepec | 2.806*
 
-Jiutepec | 2.154 | Tetecala | 3.863 | Zaculpan | 3.050
+*Jiutepec | 2.154 | Tetecala | 3.863 | Zaculpan | 3.050*
 
-Los recursos que de este fondo reciban los municipios se invertirán incrementando la productividad económica en las ramas agropecuarias y artesanales, única y exclusivamente en infraestructura, equipamiento, capital de trabajo y si fuere necesario en apoyo a comercialización de los productos, en la proporción que se determine en el Presupuesto respectivo. Los Municipios sin producción agrícola aplicarán el recurso en lo relacionado al ramo pecuario y artesanal en la proporción y conforme a los programas previamente aprobados por el cabildo. En aquellos municipios cuya actividad económica preponderante sea la agrícola, el Ayuntamiento garantizará prioritariamente el subsidio de fertilizante necesario para la producción en sus dos ciclos agrícolas en los términos que se señale en el Reglamento correspondiente.
+*Los recursos que de este fondo reciban los municipios se invertirán incrementando la productividad económica en las ramas agropecuarias y artesanales, única y exclusivamente en infraestructura, equipamiento, capital de trabajo y si fuere necesario en apoyo a comercialización de los productos, en la proporción que se determine en el Presupuesto respectivo. Los Municipios sin producción agrícola aplicarán el recurso en lo relacionado al ramo pecuario y artesanal en la proporción y conforme a los programas previamente aprobados por el cabildo. En aquellos municipios cuya actividad económica preponderante sea la agrícola, el Ayuntamiento garantizará prioritariamente el subsidio de fertilizante necesario para la producción en sus dos ciclos agrícolas en los términos que se señale en el Reglamento correspondiente.*
 
-En ningún caso los recursos de este fondo podrán ser utilizados para el pago de nóminas o su equivalente en el gasto corriente o de operación de la administración pública municipal; su ingreso y su aplicación en el gasto lo registrarán en la cuenta pública municipal.
+*En ningún caso los recursos de este fondo podrán ser utilizados para el pago de nóminas o su equivalente en el gasto corriente o de operación de la administración pública municipal; su ingreso y su aplicación en el gasto lo registrarán en la cuenta pública municipal.*
 
-En caso de desastres naturales o presencia de brotes epidémicos que pongan en grave riesgo la vida o la salud de los habitantes de la localidad, será factible utilizar los recursos reales y existentes de este fondo, previa autorización del cabildo municipal. En tales casos se dará aviso inmediato a las autoridades competentes y al Congreso del Estado, que valorará tal medida.
+*En caso de desastres naturales o presencia de brotes epidémicos que pongan en grave riesgo la vida o la salud de los habitantes de la localidad, será factible utilizar los recursos reales y existentes de este fondo, previa autorización del cabildo municipal. En tales casos se dará aviso inmediato a las autoridades competentes y al Congreso del Estado, que valorará tal medida.*
 
-La distribución por municipios se incluirá en el Presupuesto de Egresos del Gobierno del Estado de cada ejercicio fiscal.
+*La distribución por municipios se incluirá en el Presupuesto de Egresos del Gobierno del Estado de cada ejercicio fiscal.*
 
 *REFORMA SIN VIGENCIA.-. Reformados los párrafos primero, segundo y tercero por Artículo Primero del Decreto No. 139 publicado en el Periódico Oficial “Tierra y Libertad” No 4501 de 2006/12/27. Vigencia: 2006/12/28. Antes decía: Se instituye el Fondo de Aportaciones Estatales para el Desarrollo Económico de los Municipios que se determinará aplicando el 1.5% al monto total que resulte de la suma de los ingresos propios, participaciones federales e ingresos coordinados señalados en la Ley de Ingresos para el Gobierno del Estado de Morelos, que se distribuirá entre los municipios con base a los coeficientes de participación que a continuación se indican:*
 
-Los recursos que de este fondo reciban los municipios se invertirán incrementando la productividad económica, única y exclusivamente en infraestructura, equipamiento y capital de trabajo en las ramas agropecuarias y artesanales, si fuera necesario para apoyar estas áreas podrá ser, en ese caso, lo relacionado al comercio, industria y servicios en la proporción y conforme a los programas previamente aprobados por el ayuntamiento, en ningún caso podrá ser utilizado para el pago de nóminas o su equivalente en el gasto corriente o de operación, su ingreso y su aplicación en el gasto lo registrarán en la cuenta pública municipal.
+*Los recursos que de este fondo reciban los municipios se invertirán incrementando la productividad económica, única y exclusivamente en infraestructura, equipamiento y capital de trabajo en las ramas agropecuarias y artesanales, si fuera necesario para apoyar estas áreas podrá ser, en ese caso, lo relacionado al comercio, industria y servicios en la proporción y conforme a los programas previamente aprobados por el ayuntamiento, en ningún caso podrá ser utilizado para el pago de nóminas o su equivalente en el gasto corriente o de operación, su ingreso y su aplicación en el gasto lo registrarán en la cuenta pública municipal.*
 
-En caso de desviación de los recursos señalados en este párrafo y determinado por la Auditoría Superior Gubernamental, el funcionario público responsable reintegrará de su peculio, el monto de los recursos desviados, independientemente de otras sanciones a que se haga acreedor.
+*En caso de desviación de los recursos señalados en este párrafo y determinado por la Auditoría Superior Gubernamental, el funcionario público responsable reintegrará de su peculio, el monto de los recursos desviados, independientemente de otras sanciones a que se haga acreedor.*
 
 ###### Artículo 15 bis.
 
@@ -567,21 +568,21 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por artículo 2, del Decreto No. 110 publicado en el Periódico Oficial “Tierra y Libertad”, No. 5346 Alcance, de fecha 2015/11/25. Vigencia: 2015/12/26. Antes decía: Se instituye el Fondo Morelense para la Seguridad Pública Municipal, que se determinará aplicando, sólo para efectos de referencia, los porcentajes de los ingresos que perciba el Gobierno del Estado por concepto de las Participaciones en la proporción que para cada fondo se establece a continuación:*
 
-I.- Del Fondo General de Participaciones, el 5% del total;
+*I.- Del Fondo General de Participaciones, el 5% del total;*
 
-II.- Del Impuesto sobre Tenencia o Uso de Vehículos, el 5% del total;
+*II.- Del Impuesto sobre Tenencia o Uso de Vehículos, el 5% del total;*
 
-III.- Del impuesto especial sobre producción y servicios, el 5% del total;
+*III.- Del impuesto especial sobre producción y servicios, el 5% del total;*
 
-IV.- Del Impuesto Sobre Automóviles Nuevos, el 5% del total, y
+*IV.- Del Impuesto Sobre Automóviles Nuevos, el 5% del total, y*
 
-V.- De los ingresos extraordinarios que por concepto de participaciones en ingresos federales le distribuya la Federación al Gobierno del Estado, por cualquier otro concepto que no establezca la forma de repartirlo, el 5% del total.
+*V.- De los ingresos extraordinarios que por concepto de participaciones en ingresos federales le distribuya la Federación al Gobierno del Estado, por cualquier otro concepto que no establezca la forma de repartirlo, el 5% del total.*
 
-Este fondo lo administrará el Ejecutivo Estatal, a través de la Secretaría de Gobierno del Poder Ejecutivo Estatal y lo asignará en los Municipios en la misma proporción, de conformidad con los factores que se obtengan de aplicar la fórmula estipulada en el Artículo 7 de la presente Ley. Los recursos de este Fondo, podrán ser aplicados en proyectos conjuntos mediante esquemas de colaboración o a la par con la Federación, Organismos Internacionales u otras Entidades que realicen proyectos en materia de seguridad en el Estado de Morelos.
+*Este fondo lo administrará el Ejecutivo Estatal, a través de la Secretaría de Gobierno del Poder Ejecutivo Estatal y lo asignará en los Municipios en la misma proporción, de conformidad con los factores que se obtengan de aplicar la fórmula estipulada en el Artículo 7 de la presente Ley. Los recursos de este Fondo, podrán ser aplicados en proyectos conjuntos mediante esquemas de colaboración o a la par con la Federación, Organismos Internacionales u otras Entidades que realicen proyectos en materia de seguridad en el Estado de Morelos.*
 
-Los municipios del Estado de Morelos podrán presentar proyectos de inversión en materia de seguridad, atendiendo las necesidades y prioridades municipales, a fin de ser financiados por este Fondo. Asimismo, este fondo podrá financiar proyectos intermunicipales, respetando de manera agregada los valores señalados en el párrafo anterior, con el propósito de orientar las políticas en materia de seguridad del ámbito regional.
+*Los municipios del Estado de Morelos podrán presentar proyectos de inversión en materia de seguridad, atendiendo las necesidades y prioridades municipales, a fin de ser financiados por este Fondo. Asimismo, este fondo podrá financiar proyectos intermunicipales, respetando de manera agregada los valores señalados en el párrafo anterior, con el propósito de orientar las políticas en materia de seguridad del ámbito regional.*
 
-El monto total de los recursos de este fondo que resulte de la suma de los importes a que se refieren las fracciones de la I a la V del presente artículo, se invertirán para impulsar el desarrollo policial, el pago de nóminas, estímulos, recompensas, gasto corriente, de operación, infraestructura, equipamiento y controles de confianza, en materia de seguridad pública.
+*El monto total de los recursos de este fondo que resulte de la suma de los importes a que se refieren las fracciones de la I a la V del presente artículo, se invertirán para impulsar el desarrollo policial, el pago de nóminas, estímulos, recompensas, gasto corriente, de operación, infraestructura, equipamiento y controles de confianza, en materia de seguridad pública.*
 
 *REFORMA SIN VIGENCIA.- Reformado el último párrafo por artículo tercero del Decreto No. 2054, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5246, de fecha 2014/12/24. Vigencia 2015/01/01. Antes decía: El monto total de los recursos de este Fondo que resulte de la suma de los importes a que se refieren las fracciones de la I a la V del presente Artículo, se invertirán hasta en un cinco por ciento para el pago de nóminas, gasto corriente o de operación; el resto se aplicará en infraestructura, equipamiento y controles de confianza, en materia de seguridad pública.*
 
@@ -597,17 +598,17 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por artículo segundo del Decreto No. 3250, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5612, de fecha 2018/07/13. Vigencia 2018/07/14. Antes decía: Se instituye el Fondo para el Desarrollo y Fortalecimiento Municipal, del Estado de Morelos; que se determinará aplicando, los porcentajes de los ingresos que perciba el Gobierno del Estado por concepto de las Participaciones en la proporción que para cada fondo se establece a continuación:*
 
-I.- Del Fondo General de Participaciones, el 1% del total;
+*I.- Del Fondo General de Participaciones, el 1% del total;*
 
-II.- Del Impuesto sobre Tenencia o Uso de Vehículos, el 1% del total;
+*II.- Del Impuesto sobre Tenencia o Uso de Vehículos, el 1% del total;*
 
-III.- Del impuesto especial sobre producción y servicios, el 1% del total;
+*III.- Del impuesto especial sobre producción y servicios, el 1% del total;*
 
-IV.- Del Impuesto Sobre Automóviles Nuevos, el 1% del total, y
+*IV.- Del Impuesto Sobre Automóviles Nuevos, el 1% del total, y*
 
-V.- De los ingresos extraordinarios que por concepto de participaciones en ingresos federales le distribuya la Federación al Gobierno del Estado, por cualquier otro concepto que no establezca la forma de repartirlo, el 1% del total.
+*V.- De los ingresos extraordinarios que por concepto de participaciones en ingresos federales le distribuya la Federación al Gobierno del Estado, por cualquier otro concepto que no establezca la forma de repartirlo, el 1% del total.*
 
-El Fondo para el Desarrollo y Fortalecimiento Municipal del Estado de Morelos; se regirá en términos de la Ley específica, el monto total de los recursos de este fondo que resulte de la suma de los importes a que se refieren las fracciones de la I a la V del presente artículo, se invertirán para impulsar el desarrollo y fortalecimiento Municipal del Estado de Morelos.
+*El Fondo para el Desarrollo y Fortalecimiento Municipal del Estado de Morelos; se regirá en términos de la Ley específica, el monto total de los recursos de este fondo que resulte de la suma de los importes a que se refieren las fracciones de la I a la V del presente artículo, se invertirán para impulsar el desarrollo y fortalecimiento Municipal del Estado de Morelos.*
 
 *REFORMA SIN VIGENCIA.- Adicionado el presente por artículo 3, del Decreto No. 110 publicado en el Periódico Oficial “Tierra y Libertad” No. 5346 Alcance de fecha 2015/11/25. Vigencia: 2015/12/26.*
 
@@ -619,35 +620,35 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por artículo segundo del Decreto No. 3250, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5612, de fecha 2018/07/13. Vigencia 2018/07/14. Antes decía: Se instituye el Fondo para la Atención de Infraestructura y Administración Municipal, que se determinará aplicando los porcentajes de los ingresos que perciba el Gobierno del Estado por concepto de las participaciones en ingresos federales, en la proporción que para cada fondo se establece a continuación:*
 
-I.- Del Fondo General de Participaciones, el 2% del total;
+*I.- Del Fondo General de Participaciones, el 2% del total;*
 
-II.- Del Impuesto sobre Tenencia o Uso de Vehículos, el 2% del total;
+*II.- Del Impuesto sobre Tenencia o Uso de Vehículos, el 2% del total;*
 
-III.- Del Impuesto Especial sobre Producción y Servicios, el 2% del total;
+*III.- Del Impuesto Especial sobre Producción y Servicios, el 2% del total;*
 
-IV.- Del Impuesto Sobre Automóviles Nuevos, el 2% del total, y
+*IV.- Del Impuesto Sobre Automóviles Nuevos, el 2% del total, y*
 
-V.- De los ingresos extraordinarios que por concepto de participaciones en ingresos federales le distribuya la Federación al Gobierno del Estado, por cualquier otro concepto que no establezca la forma de repartirlo, el 2% del total.
+*V.- De los ingresos extraordinarios que por concepto de participaciones en ingresos federales le distribuya la Federación al Gobierno del Estado, por cualquier otro concepto que no establezca la forma de repartirlo, el 2% del total.*
 
-El Fondo para la Atención de Infraestructura y Administración Municipal se regirá en términos del contrato respectivo que se emita al efecto; el monto total de los recursos de este Fondo que resulte de la suma de los importes a que se refieren las fracciones del presente artículo, se aplicarán para amortizar los adeudos resultantes de la ejecución de laudos laborales y en acciones, prioritarios, de los municipios del Estado.
+*El Fondo para la Atención de Infraestructura y Administración Municipal se regirá en términos del contrato respectivo que se emita al efecto; el monto total de los recursos de este Fondo que resulte de la suma de los importes a que se refieren las fracciones del presente artículo, se aplicarán para amortizar los adeudos resultantes de la ejecución de laudos laborales y en acciones, prioritarios, de los municipios del Estado.*
 
-Dicho monto será administrado por un Fideicomiso que al efecto se constituya, cuyo Comité Técnico estará integrado por:
+*Dicho monto será administrado por un Fideicomiso que al efecto se constituya, cuyo Comité Técnico estará integrado por:*
 
-I. El Gobernador del Estado, o la persona que designe como representante, quien lo presidirá;
+*I. El Gobernador del Estado, o la persona que designe como representante, quien lo presidirá;*
 
-II. La persona titular de la Secretaría de Hacienda del Poder Ejecutivo Estatal;
+*II. La persona titular de la Secretaría de Hacienda del Poder Ejecutivo Estatal;*
 
-III. La persona titular de la Secretaría de Administración del Poder Ejecutivo Estatal;
+*III. La persona titular de la Secretaría de Administración del Poder Ejecutivo Estatal;*
 
-IV. El Diputado presidente la Comisión de Fortalecimiento Municipal y Desarrollo Regional, y
+*IV. El Diputado presidente la Comisión de Fortalecimiento Municipal y Desarrollo Regional, y*
 
-V. La persona titular de la Junta de Gobierno del Instituto para el Desarrollo y Fortalecimiento Municipal del Estado de Morelos.
+*V. La persona titular de la Junta de Gobierno del Instituto para el Desarrollo y Fortalecimiento Municipal del Estado de Morelos.*
 
-La persona titular de la Dirección General del Instituto para el Desarrollo y Fortalecimiento Municipal del Estado de Morelos, participará en las sesiones del Comité Técnico como secretario técnico.
+*La persona titular de la Dirección General del Instituto para el Desarrollo y Fortalecimiento Municipal del Estado de Morelos, participará en las sesiones del Comité Técnico como secretario técnico.*
 
-Cada uno de los integrantes mencionados en las fracciones que anteceden podrán designar un suplente, respectivamente.
+*Cada uno de los integrantes mencionados en las fracciones que anteceden podrán designar un suplente, respectivamente.*
 
-Podrán ser invitados a las sesiones del Comité Técnico, servidores públicos de los Gobiernos Federal, Estatal o Municipal, así representantes de los sectores públicos y privados, siempre que así lo acuerden los integrantes del propio Comité, los que únicamente participarán con voz.
+*Podrán ser invitados a las sesiones del Comité Técnico, servidores públicos de los Gobiernos Federal, Estatal o Municipal, así representantes de los sectores públicos y privados, siempre que así lo acuerden los integrantes del propio Comité, los que únicamente participarán con voz.*
 
 *REFORMA SIN VIGENCIA.- Adicionado por artículo quinto del Decreto No. 1370 publicado en el Periódico Oficial “Tierra y Libertad” No. 5458 de fecha 2016/12/22. Vigencia 2017/01/01.*
 
@@ -691,11 +692,11 @@ El Instituto de Desarrollo y Fortalecimiento Municipal del Estado de Morelos ser
 
 *REFORMA VIGENTE.- Reformado por artículo tercero del Decreto No. 2054, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5246, de fecha 2014/12/24. Vigencia 2015/01/01. Antes decía: El Poder Ejecutivo por conducto de la Secretaría de Despacho encargada de la hacienda pública, el Congreso a través del diputado Presidente de la Comisión de Hacienda, Presupuesto y Cuenta Pública y los ayuntamientos, por medio de su Presidente Municipal, regidor o funcionario encargado de la hacienda municipal, participarán en el Sistema de Coordinación Hacendaria del Estado, a través de:*
 
-I.- La Asamblea Estatal de Funcionarios Hacendarios;
+*I.- La Asamblea Estatal de Funcionarios Hacendarios;*
 
-II.- La Comisión Permanente Estatal de Funcionarios Hacendarios; y
+*II.- La Comisión Permanente Estatal de Funcionarios Hacendarios; y*
 
-III.- El Instituto de Desarrollo y Fortalecimiento Municipal
+*III.- El Instituto de Desarrollo y Fortalecimiento Municipal*
 
 ###### Artículo 20.
 
@@ -705,7 +706,7 @@ La Reunión Estatal de Funcionarios Hacendarios se integrará por la persona tit
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto por el que se solventan las observaciones del Poder Ejecutivo al Decreto número 77, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5677, de fecha 2019/02/18. Vigencia: 2019/02/18. Antes decía: La Reunión Estatal de Funcionarios Hacendarios se integrará por la persona titular del Poder Ejecutivo del Estado, por sí o por conducto de la persona titular de la Secretaría de Despacho encargada de la hacienda pública estatal, los Presidentes Municipales de los 33 Municipios del Estado por sí o por conducto de la persona titular de la Tesorería Municipal y por el Diputado Presidente de la Comisión de Hacienda, Presupuesto y Cuenta Pública del Congreso del Estado.*
 
-La Reunión Estatal de Funcionarios Hacendarios, será presidida de manera colegiada por el Titular del Poder Ejecutivo y del Coordinador de la Comisión Permanente de Funcionarios Hacendarios; éste último será elegido por los representantes municipales integrantes de la citada Comisión Permanente de Funcionarios Hacendarios y durará en su encargo de Coordinado, por el plazo de un año.
+*La Reunión Estatal de Funcionarios Hacendarios, será presidida de manera colegiada por el Titular del Poder Ejecutivo y del Coordinador de la Comisión Permanente de Funcionarios Hacendarios; éste último será elegido por los representantes municipales integrantes de la citada Comisión Permanente de Funcionarios Hacendarios y durará en su encargo de Coordinado, por el plazo de un año.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo tercero del Decreto No. 2054, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5246, de fecha 2014/12/24. Vigencia 2015/01/01. Antes decía: La Asamblea de funcionarios hacendarios se integrará por el Secretario de Despacho encargado de la Hacienda Pública, el Presidente Municipal, regidor o el responsable de la hacienda municipal, y por el diputado Presidente de la Comisión de Hacienda, Presupuesto y Cuenta Pública del Congreso del Estado, está será presidida por el primero de los mencionados y por el funcionario de mayor jerarquía presente en la Asamblea del municipio en que ésta se lleve a cabo.*
 
@@ -745,19 +746,19 @@ VIII.- Determinar las sedes, agenda y temática de la Reunión Estatal de Funcio
 
 *REFORMA VIGENTE.- Reformado por artículo tercero del Decreto No. 2054, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5246, de fecha 2014/12/24. Vigencia 2015/01/01. Antes decía: Son facultades de la Asamblea Estatal de Funcionarios Hacendarios:*
 
-I.- Establecer las medidas que estime convenientes para mejorar el Sistema de Coordinación Hacendaria del Estado y proponer las que considere convenientes para mejorar el Sistema Nacional de Coordinación Fiscal;
+*I.- Establecer las medidas que estime convenientes para mejorar el Sistema de Coordinación Hacendaria del Estado y proponer las que considere convenientes para mejorar el Sistema Nacional de Coordinación Fiscal;*
 
-II.- Vigilar el cumplimiento de los convenios de Coordinación Hacendaria y colaboración administrativa que se celebren y en caso de violación a los mismo emitir propuestas al respecto.
+*II.- Vigilar el cumplimiento de los convenios de Coordinación Hacendaria y colaboración administrativa que se celebren y en caso de violación a los mismo emitir propuestas al respecto.*
 
-III.- Designar comisiones para estudio y desahogo de asuntos específicos que así lo requieran.
+*III.- Designar comisiones para estudio y desahogo de asuntos específicos que así lo requieran.*
 
-IV.- Proponer factores, indicadores, fórmulas y coeficientes aplicables para determinar la distribución de participaciones y aportaciones estatales y federales a los municipios;
+*IV.- Proponer factores, indicadores, fórmulas y coeficientes aplicables para determinar la distribución de participaciones y aportaciones estatales y federales a los municipios;*
 
-V.- Aprobar el Reglamento General del sistema de Coordinación Hacendaria del Estado y el Reglamento Interior de la propia Asamblea Estatal de Funcionarios Hacendarios;
+*V.- Aprobar el Reglamento General del sistema de Coordinación Hacendaria del Estado y el Reglamento Interior de la propia Asamblea Estatal de Funcionarios Hacendarios;*
 
-VI.- Establecer, en su caso, las aportaciones ordinarias y extraordinarias que deban cubrir los Ayuntamientos para el sostenimiento de los órganos citados en la fracción anterior; y
+*VI.- Establecer, en su caso, las aportaciones ordinarias y extraordinarias que deban cubrir los Ayuntamientos para el sostenimiento de los órganos citados en la fracción anterior; y*
 
-VII.- Para el ejercicio de sus facultades, la Asamblea Estatal de Funcionarios Hacendarios se apoyará en la Comisión Permanente Estatal de Funcionarios Hacendarios y en el Instituto de Desarrollo y Fortalecimiento Municipal.
+*VII.- Para el ejercicio de sus facultades, la Asamblea Estatal de Funcionarios Hacendarios se apoyará en la Comisión Permanente Estatal de Funcionarios Hacendarios y en el Instituto de Desarrollo y Fortalecimiento Municipal.*
 
 ###### Artículo 22.
 
@@ -781,21 +782,21 @@ Cada Grupo zonal designará de entre sus integrantes a un representante para int
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto por el que se solventan las observaciones del Poder Ejecutivo al Decreto número 77, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5677, de fecha 2019/02/18. Vigencia: 2019/02/18. Antes decía: GRUPO UNO: Cuernavaca, Jiutepec, Temixco, Xochitepec, Yautepec y Emiliano Zapata;*
 
-GRUPO DOS: Axochiapan, Ayala, Cuautla, Jantetelco, Jonacatepec y Tepalcingo;
+*GRUPO DOS: Axochiapan, Ayala, Cuautla, Jantetelco, Jonacatepec y Tepalcingo;*
 
-GRUPO TRES: Atlatlahucan, Huitzilac, Tepoztlán, Tlalnepantla, Tlayacapan y Totolapan;
+*GRUPO TRES: Atlatlahucan, Huitzilac, Tepoztlán, Tlalnepantla, Tlayacapan y Totolapan;*
 
-GRUPO CUATRO: Ocuituco, Temoac, Tetela del Volcán, Yecapixtla y Zacualpan de Amilpas;
+*GRUPO CUATRO: Ocuituco, Temoac, Tetela del Volcán, Yecapixtla y Zacualpan de Amilpas;*
 
-GRUPO CINCO: Jojutla, Puente de Ixtla, Tlaltizapán de Zapata, Tlaquiltenango y Zacatepec, y
+*GRUPO CINCO: Jojutla, Puente de Ixtla, Tlaltizapán de Zapata, Tlaquiltenango y Zacatepec, y*
 
-GRUPO SEIS: Amacuzac, Coatlán del Río, Mazatepec, Miacatlán y Tetecala.
+*GRUPO SEIS: Amacuzac, Coatlán del Río, Mazatepec, Miacatlán y Tetecala.*
 
 *OBSERVACIÓN GENERAL.- Dentro del cuerpo del citado Decreto, únicamente se modifican los grupos conformados de los municipios, máxime cuando el artículo primero arriba mencionado no precisa de manera específica las disposiciones jurídicas a modificar. No encontrándose fe de erratas a la fecha.*
 
 *REFORMA VIGENTE.- Reformado (sin vigencia los seis grupos) por artículo tercero del Decreto No. 2054, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5246, de fecha 2014/12/24. Vigencia 2015/01/01. Antes decía: La Comisión Permanente Estatal de Funcionarios Hacendarios se integrará por el Poder Ejecutivo representado por el Secretario de Despacho encargada de la hacienda pública, el Poder Legislativo, representado por el diputado Presidente de la Comisión de Hacienda, Presupuesto y Cuenta Pública y por once representantes de los municipios del Estado, mismos que serán elegidos uno por cada tres municipios, en la forma que defina la Asamblea General.*
 
-Esta será presidida por el representante de un municipio elegido por mayoría de votos de sus demás miembros. En esta elección no participarán los representantes de los Poderes Ejecutivo y Legislativo.
+*Esta será presidida por el representante de un municipio elegido por mayoría de votos de sus demás miembros. En esta elección no participarán los representantes de los Poderes Ejecutivo y Legislativo.*
 
 ###### Artículo 23.
 
@@ -837,17 +838,17 @@ Para el ejercicio de sus facultades, la Comisión Permanente de Funcionarios Hac
 
 *REFORMA VIGENTE.- Reformado por artículo tercero del Decreto No. 2054, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5246, de fecha 2014/12/24. Vigencia 2015/01/01. Antes decía: Serán facultades de la Comisión Permanente Estatal de Funcionarios Hacendarios:*
 
-I.- Preparar la Asamblea Estatal de Funcionarios Hacendarios y definir los asuntos de que ésta deba ocuparse;
+*I.- Preparar la Asamblea Estatal de Funcionarios Hacendarios y definir los asuntos de que ésta deba ocuparse;*
 
-II.- Sugerir las propuestas de contribuciones económicas que deban cubrir los municipios para el sostenimiento de los órganos de coordinación, los cuales someterá a la aprobación de la Asamblea Estatal de Funcionarios Hacendarios;
+*II.- Sugerir las propuestas de contribuciones económicas que deban cubrir los municipios para el sostenimiento de los órganos de coordinación, los cuales someterá a la aprobación de la Asamblea Estatal de Funcionarios Hacendarios;*
 
-III.- Formular dictámenes técnicos en todo lo relativo al Sistema de Coordinación Hacendaria entre el estado y los municipios;
+*III.- Formular dictámenes técnicos en todo lo relativo al Sistema de Coordinación Hacendaria entre el estado y los municipios;*
 
-IV.- Realizar estudios y propuestas relativos al Sistema Nacional de Coordinación Fiscal y al Estatal de Coordinación Hacendaria a través del Instituto de Desarrollo y Fortalecimiento Municipal.
+*IV.- Realizar estudios y propuestas relativos al Sistema Nacional de Coordinación Fiscal y al Estatal de Coordinación Hacendaria a través del Instituto de Desarrollo y Fortalecimiento Municipal.*
 
-V.- Las demás que le otorgue la Asamblea Estatal de Funcionarios Hacendarios.
+*V.- Las demás que le otorgue la Asamblea Estatal de Funcionarios Hacendarios.*
 
-Para el ejercicio de sus facultades, la Comisión Permanente Estatal de Funcionarios Hacendarios se apoyará en el Instituto de Desarrollo y Fortalecimiento Municipal.
+*Para el ejercicio de sus facultades, la Comisión Permanente Estatal de Funcionarios Hacendarios se apoyará en el Instituto de Desarrollo y Fortalecimiento Municipal.*
 
 ###### Artículo 25 Bis.
 
@@ -963,7 +964,7 @@ Transcurrido el plazo señalado, la Reunión Estatal de Funcionarios Hacendarios
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto por el que se solventan las observaciones del Poder Ejecutivo al Decreto número 77, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5677, de fecha 2019/02/18. Vigencia: 2019/02/18. Antes decía: Transcurrido el plazo señalado, la Asamblea Estatal de Funcionarios Hacendarios, emitirá su resolución, declarando la procedencia o improcedencia de la inconformidad en un lapso que no excederá los diez días hábiles.*
 
-Si se considera procedente la inconformidad, deberá prevenir a la parte infractora, la que tendrá un plazo de 10 días hábiles para corregir la anomalía en que haya incurrido.
+*Si se considera procedente la inconformidad, deberá prevenir a la parte infractora, la que tendrá un plazo de 10 días hábiles para corregir la anomalía en que haya incurrido.*
 
 ###### Artículo 30.
 

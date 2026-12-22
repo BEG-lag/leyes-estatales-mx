@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-09-22'
 ---
 
 # Ley Reglamentaria de las Oficinas del Registro Civil del Estado de Tamaulipas
@@ -598,7 +599,7 @@ Por tanto, mando se imprima, publique, circule y se le dé el debido cumplimient
 
 Dado en la Residencia del Poder Ejecutivo, en Ciudad Victoria, Capital del Estado, a los trece días del mes de septiembre de mil novecientos cuarenta.- Ing. Marte R. Gómez.- P. A. del Srio. Gral. de Gobierno, el Oficial Mayor, Arsenio Saeb.- Rúbricas
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. 203, DEL 9 DE MARZO DE 1953 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 24, DEL 25 DE MARZO DE 1953.
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-09-06'
 ---
 
 # Ley de Desarrollo Forestal Sustentable del Estado de Oaxaca
@@ -420,7 +421,7 @@ ordenan los terrenos forestales y preferentemente forestales dentro de las cuenc
 
 *Artículo reformado mediante decreto número 678, aprobado por la LXV Legislatura del Estado el 7 de septiembre de 2022, publicado en el Periódico Oficial número 42 Octava Sección, de fecha 15 de octubre del 2022*
 
-*Artículo reformado mediante decreto número 734, aprobado por la LXVI Legislatura del Estado el 5 de agosto del 2025, publicado en el Periódico Oficial número 36 Décimo primera Sección, de fecha 6 de septiembe del*
+*Artículo reformado mediante decreto número 734, aprobado por la LXVI Legislatura del Estado el 5 de agosto del 2025, publicado en el Periódico Oficial número 36 Décimo primera Sección, de fecha 6 de septiembe del 2025*
 
 ### TÍTULO SEGUNDO · DE LA ORGANIZACIÓN Y ADMINISTRACIÓN DEL SECTOR FORESTAL
 
@@ -1780,7 +1781,7 @@ En caso de movilización de productos sujetos a las disposiciones de esta Ley, �
 
 *Artículo reformado mediante decreto número 2784, aprobado por la LXIV Legislatura del Estado el 29 de septiembre del 2021 y publicado en el Periódico Oficial número 46 Quinta Sección, de fecha 13 de noviembre del 2021*
 
-*Artículo reformado mediante decreto número 734, aprobado por la LXVI Legislatura del Estado el 5 de agosto del 2025, publicado en el Periódico Oficial número 36 Décimo primera Sección, de fecha 6 de septiembe del*
+*Artículo reformado mediante decreto número 734, aprobado por la LXVI Legislatura del Estado el 5 de agosto del 2025, publicado en el Periódico Oficial número 36 Décimo primera Sección, de fecha 6 de septiembe del 2025*
 
 ###### Artículo 117 Bis.
 

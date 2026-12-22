@@ -6,10 +6,12 @@ jurisdiction: Sonora
 last_reform: '2026-11-26'
 articles: 113
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2026/12/U_vmfdMazFip3mROut2rF8uhDoh1jwqf.docx
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-11-26'
 ---
 
 # Ley que Regula la Operación y Funcionamiento de los Establecimientos Destinados a la Fabricación, Envasamiento, Distribución, Guarda, Transportación, Venta y Consumo de Bebidas Con Contenido Alcohólico
@@ -1432,13 +1434,13 @@ XXIII.- PORTEADORA PORTEADORA
 
 Los montos previstos para el cobro de anuencias municipales para nuevos establecimientos y como estimado de recaudación por cada giro durante el presente ejercicio fiscal en cada Ley de Ingresos y Presupuesto de Ingresos de los municipios de la Entidad, se mantendrán vigentes tomando en consideración las modificaciones referidas en las fracciones anteriores.
 
-TRANSITORIOS DEL DECRETO 47
+**TRANSITORIOS DEL DECRETO 47**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado.
 
 ARTÍCULO SEGUNDO.- El Ejecutivo del Estado, a través del Secretario de Hacienda, dispondrá lo conducente a efecto de integrar debidamente el Comité de Evaluación de Trámites y Licencias.
 
-TRANSITORIOS DEL DECRETO 187
+**TRANSITORIOS DEL DECRETO 187**
 
 ARTÍCULO PRIMERO.- Las disposiciones contenidas en los artículos primero (modificaciones a la Ley de Hacienda del Estado), tercero (reformas a la Ley de Hacienda Municipal) y cuarto del presente Decreto (modificaciones a la Ley que Regula la Operación y Funcionamiento de los Establecimientos Destinados a la Fabricación, Envasamiento, Distribución, Almacenamiento, Transportación, Venta y Consumo de Bebidas con Contenido Alcohólico en el Estado de Sonora), entrarán en vigor a partir del 1° de enero de 2013 y las disposiciones contenidas en el artículo segundo del presente Decreto (reformas al Código Fiscal del Estado), entrarán en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -1458,7 +1460,7 @@ II.- Para los efectos de lo dispuesto en los artículos 45 Bis y 50 Bis de la Le
 
 Transcurrido el plazo a que se refiere el párrafo anterior, la Secretaría de Hacienda procederá de oficio a la cancelación de las licencias cuyos titulares no hayan solicitado su regularización conforme a esta Ley.
 
-TRANSITORIOS DEL DECRETO 91
+**TRANSITORIOS DEL DECRETO 91**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor, en todo el Estado de Sonora, a partir del 1 de enero de 2014, previa su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -1468,29 +1470,29 @@ ARTÍCULO TERCERO.- Para efectos del artículo 312, numeral 1, inciso b de la Le
 
 ARTÍCULO CUARTO.- Para efectos de la reforma al artículo 42 de la Ley de Tránsito para el Estado de Sonora, los propietarios de los vehículos deberán reponer las placas de circulación en el año 2014 sin costo.
 
-TRANSITORIOS DEL DECRETO 134
+**TRANSITORIOS DEL DECRETO 134**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 148
+**TRANSITORIOS DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIOS DEL DECRETO 20
+**TRANSITORIOS DEL DECRETO 20**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor en todo el Estado de Sonora a partir del 1 de enero de 2016, previa su publicación en el Boletín Oficial del Gobierno del Estado.
 
 ARTÍCULO SEGUNDO.- Se derogan todas aquellas disposiciones que se opongan al presente Decreto. ARTÍCULO TERCERO.- Cuando se señale en el Código Fiscal del Estado, Ley de Hacienda del Estado, Ley de Tránsito del Estado y Ley que regula la operación y funcionamiento de los establecimientos destinados a la fabricación, envasamiento, distribución, almacenamiento, transportación, venta y consumo de bebidas con contenido alcohólico en el Estado de Sonora, la mención de salarios mínimos diario general vigente en el área geográfica “b”, deberá entenderse como salarios mínimos diario general vigente en el área geográfica única, en virtud de la reforma al salario mínimo efectuada mediante Resolución del H. Consejo de Representantes de la Comisión Nacional de los Salarios Mínimos que revisa los salarios mínimos generales y profesionales vigentes desde el 1 de abril de 2015, publicada en el Diario Oficial de la Federación con fecha 30 de septiembre de 2015, con vigencia a partir del 1 de octubre de 2015. TRANSITORIO DEL DECRETO 148 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado. TRANSITORIOS DEL DECRETO 189 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor en todo el Estado de Sonora a partir del 1 de enero de 2018, previa su publicación en el Boletín Oficial del Gobierno del Estado. ARTÍCULO SEGUNDO.- Se derogan todas aquellas disposiciones que se opongan al presente Decreto.
 
-TRANSITORIO DEL DECRETO 214
+**TRANSITORIO DEL DECRETO 214**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIO DEL DECRETO 264
+**TRANSITORIO DEL DECRETO 264**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIOS DEL DECRETO 8
+**TRANSITORIOS DEL DECRETO 8**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor en todo el Estado de Sonora a partir del 01 de enero de 2019, previa su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -1498,7 +1500,7 @@ ARTÍCULO SEGUNDO.- Se derogan todas aquellas disposiciones que se opongan al pr
 
 ARTÍCULO TERCERO.- Lo dispuesto en el artículo 41 Decies del Código Fiscal del Estado de Sonora, será aplicable a partir del ejercicio fiscal del año 2019, a efecto de que el primer dictamen se presente a más tardar el día 30 de julio de 2020, por el citado ejercicio fiscal del año 2019.
 
-TRANSITORIOS DEL DECRETO 23
+**TRANSITORIOS DEL DECRETO 23**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -1506,11 +1508,11 @@ ARTÍCULO SEGUNDO.- La Secretaría de Hacienda deberá realizar los ajustes corr
 
 ARTÍCULO TERCERO.- Se dará vista a los ayuntamientos del Estado de Sonora con la presente disposición para que implementen las acciones necesarias para su cumplimiento, así como para efectos de ajustar su normatividad de ingresos si fuera el caso.
 
-TRANSITORIO DEL DECRETO 30
+**TRANSITORIO DEL DECRETO 30**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día 01 de enero del año 2020, previa su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 168
+**TRANSITORIOS DEL DECRETO 168**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor en todo el Estado de Sonora a partir del 1 de enero de 2021, previa su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -1518,13 +1520,13 @@ ARTÍCULO SEGUNDO.- Se derogan todas aquellas disposiciones que se opongan al pr
 
 ARTÍCULO TERCERO.- La Secretaría de Hacienda, a más tardar el día 20 de febrero de 2021 y previa consulta con las Comisiones de Hacienda del Congreso del Estado, deberá emitir las reglas de carácter general para la distribución de los recursos que se recuden con motivo de la contribución para el fortalecimiento y sostenimiento de los cuerpos de bomberos contenida en los artículos 292 BIS-6, 292 BIS-7 y 292 Bis-8 de la Ley de Hacienda del Estado.
 
-TRANSITORIOS DEL DECRETO 197
+**TRANSITORIOS DEL DECRETO 197**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
 ARTÍCULO SEGUNDO.- La Secretaría de Hacienda y los Ayuntamientos deberán realizar los ajustes correspondientes en sus estimaciones recaudatorias dentro de la Ley de Ingresos para el ejercicio fiscal aplicable.
 
-TRANSITORIOS DEL DECRETO 15
+**TRANSITORIOS DEL DECRETO 15**
 
 Artículo Primero.- El presente decreto entrará en vigor en el Estado de Sonora a partir del 01 de enero de 2022, previa publicación en el Boletín Oficial del Estado de Sonora.
 
@@ -1534,21 +1536,21 @@ Artículo Tercero.- Los juicios de nulidad que se hubieran interpuesto a partir 
 
 Artículo Cuarto.- Se derogan todas aquellas disposiciones que se opongan a la presente Ley.
 
-TRANSITORIO DEL DECRETO 134
+**TRANSITORIO DEL DECRETO 134**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 155
+**TRANSITORIO DEL DECRETO 155**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor a partir del 1 de enero de 2024, previa su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 10
+**TRANSITORIOS DEL DECRETO 10**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor en todo el Estado de Sonora a partir del 01 de enero de 2025, previa su publicación en el Boletín Oficial del Gobierno del Estado.
 
 ARTÍCULO SEGUNDO.- Se derogan todas aquellas disposiciones que se opongan al presente Decreto.
 
-TRANSITORIOS DEL DECRETO 76
+**TRANSITORIOS DEL DECRETO 76**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor en todo el Estado de Sonora a partir del 01 de enero de 2026, previa su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -1564,7 +1566,7 @@ ARTÍCULO SEXTO.- Para efectos de lo previsto en el numeral 10 de la fracción I
 
 ARTÍCULO SÉPTIMO.- Para efectos de lo previsto en la fracción XXXI del artículo 3 de la Ley de Control Vehicular para el Estado de Sonora, la tarjeta de circulación digital entrará en vigor a partir de la fecha en que la Secretaría de Hacienda del Estado declare en operación la infraestructura necesaria para su implementación. La Secretaría de Hacienda emitirá mediante Acuerdo publicado en el Boletín Oficial del Gobierno del Estado de Sonora, la declaratoria de inicio de vigencia, una vez que se cuente con la disponibilidad técnica y operativa de dicha infraestructura.
 
-TRANSITORIOS DEL DECRETO 149
+**TRANSITORIOS DEL DECRETO 149**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -1628,6 +1630,6 @@ DECRETO No. 76; B. O. Edición Especial, de fecha 12 de diciembre de 2025, que r
 
 DECRETO No. 149; B. O. No. 43, sección I, de fecha 26 de noviembre de 2026, que reforma el primer párrafo y la fracción II del artículo 40; el primer párrafo del artículo 43; el primer párrafo del artículo 45; el artículo 46; el primer párrafo del artículo 47; el artículo 48; el primer y segundo párrafo del artículo 49; el primer párrafo del artículo 53; los artículos 54 y 56; la fracción I del artículo 59; y el artículo 60; se adiciona un segundo párrafo al artículo 45, pasando los actuales párrafos segundo, tercero y cuarto a ser tercero, cuarto y quinto, respectivamente; y se derogan las fracciones V, VI, X y XII, así como el segundo párrafo del artículo 40.
 
-I N D I C E
+INDICE
 
 DE LA CLASIFICACIÓN, DEFINICIÓN, CARACTERÍSTICAS Y REQUISITOS DE LOS GIROS....14

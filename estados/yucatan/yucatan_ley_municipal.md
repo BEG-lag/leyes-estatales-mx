@@ -10,8 +10,28 @@ articles: 316
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=48342&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2026-12-08'
+  gazette: Diario Oficial del Estado de Yucatán
+  decree: 261/2026
+  in_force: '2026-12-09'
+  articles:
+  - '25'
+  - 25 Bis
+- published: '2026-12-08'
+  gazette: Diario Oficial del Estado de Yucatán
+  decree: 261/2026
+  in_force: '2028-01-01'
+  articles:
+  - '51'
+  - '53'
+  - 71 Ter
+  - 136 Bis
+numbering_gaps:
+  missing: 0
+  duplicated: 1
 ---
 
 # Ley de Gobierno de los Municipios del Estado de Yucatán

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1977-12-17'
 ---
 
 # Ley del Instituto de Investigación para la Integración Social del Estado de Oaxaca

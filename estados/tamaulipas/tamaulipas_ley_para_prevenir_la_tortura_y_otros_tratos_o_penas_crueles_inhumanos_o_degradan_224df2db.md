@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-08-19'
 ---
 
 # Ley para Prevenir la Tortura y Otros Tratos o Penas Crueles, Inhumanos o Degradantes en el Estado de Tamaulipas

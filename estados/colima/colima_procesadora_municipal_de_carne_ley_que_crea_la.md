@@ -4,45 +4,26 @@ slug: colima_procesadora_municipal_de_carne_ley_que_crea_la
 kind: otro
 jurisdiction: Colima
 last_reform: '1984-05-12'
-articles: 0
+articles: 20
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/procesadora_carne_12may1984.doc
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1984-05-12'
 ---
 
 # Ley que crea la Procesadora Municipal de Carne
 
-TEXTO ORIGINAL
+#### CAPITULO I · DISPOSICIONES GENERALES
 
-Ley publicada en el Periódico Oficial "El Estado de Colima" el 12 de mayo de 1984
+###### ARTICULO 1.
 
-DECRETO No. 146.
+Se crea el organismo público descentralizado denominado Procesadora Municipal de Carne, con personalidad jurídica y patrimonio propio. Su domicilio será en el Municipio de Colima.
 
-LEY QUE CREA A LA PROCESADORA MUNICIPAL DE CARNE, COMO UN ORGANISMO DESCENTRALIZADO DEL MUNICIPIO DE COLIMA.
+###### ARTICULO 2.
 
-GRISELDA ALVAREZ, Gobernadora Constitucional del Estado Libre y Soberano de Colima, a sus habitantes sabed:
-
-Que el H. Congreso del Estado me ha dirigido para su publicación el siguiente
-
-DECRETO:
-
-EL CONGRESO CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE COLIMA, EN EJERCICIO DE LAS FACULTADES QUE LE CONFIERE EL ARTICULO 33, FRACCION II, DE LA CONSTITUCION POLITICA LOCAL, EN NOMBRE DEL PUEBLO EXPIDE EL SIGUIENTE:
-
-DECRETO No. 146
-
-LEY QUE CREA A LA PROCESADORA MUNICIPAL DE CARNE, COMO UN
-
-ORGANISMO DESCENTRALIZADO DEL MUNICIPIO DE COLIMA.
-
-¬CAPITULO I¬
-
-DISPOSICIONES GENERALES
-
-¬ARTICULO 1.-¬ Se crea el organismo público descentralizado denominado Procesadora Municipal de Carne, con personalidad jurídica y patrimonio propio. Su domicilio será en el Municipio de Colima.
-
-¬ARTICULO 2.-¬ La Procesadora Municipal de Carne tendrá los siguientes objetivos:
+La Procesadora Municipal de Carne tendrá los siguientes objetivos:
 
 I.- Promover y ejecutar todo tipo de acciones que coadyuven al desarrollo de las actividades pecuarias en el Municipio de Colima;
 
@@ -56,13 +37,15 @@ IV.- Celebrar toda clase de actos y contratos que se requieran para el cumplimie
 
 V.- Adquirir y enajenar, por cualquier medio legal, toda clase de bienes muebles e inmuebles que se requieran para el cumplimiento de los objetivos antes expuestos.
 
-¬ARTICULO 3.-¬ La Procesadora Municipal de Carne promoverá la participación de la comunidad en la realización de sus objetivos, así como el establecimiento y explotación de fuentes de materia prima que se requiera para el cumplimiento de su objeto.
+###### ARTICULO 3.
 
-¬CAPITULO II¬
+La Procesadora Municipal de Carne promoverá la participación de la comunidad en la realización de sus objetivos, así como el establecimiento y explotación de fuentes de materia prima que se requiera para el cumplimiento de su objeto.
 
-DEL PATRIMONIO
+#### CAPITULO II · DEL PATRIMONIO
 
-¬ARTICULO 4.-¬ El patrimonio de la Procesadora Municipal de Carne se constituirá con:
+###### ARTICULO 4.
+
+El patrimonio de la Procesadora Municipal de Carne se constituirá con:
 
 I.- Todos los bienes muebles e inmuebles que adquiera por concepto de donaciones, legados, subsidios o aportaciones que le hagan los Gobiernos Municipal, Estatal y Federal, así como las personas físicas o morales;
 
@@ -72,11 +55,11 @@ III.- Los créditos que obtenga; y
 
 IV.- Todos los demás bienes y derechos que adquiera por cualquier título legal.
 
-¬CAPITULO III¬
+#### CAPITULO III · DE LA ADMINISTRACION
 
-DE LA ADMINISTRACION
+###### ARTICULO 5.
 
-¬ARTICULO 5.-¬ La Procesadora Municipal de Carne estará administrada por un Consejo de Administración, el cuál estará integrado por:
+La Procesadora Municipal de Carne estará administrada por un Consejo de Administración, el cuál estará integrado por:
 
 I.- Un Presidente, que será el Presidente Municipal de Colima;
 
@@ -98,17 +81,29 @@ e).- Un Representante de la Unión Regional Ganadera; y
 
 f).- Un Representante de la Unión de Engordadores de Ganado.
 
-¬ARTICULO 6.-¬ Cada consejero propietario contará con un suplente el que será propuesto por el Consejero Propietario y quedará sujeto a la aprobación del Presidente del Consejo.
+###### ARTICULO 6.
 
-¬ARTICULO 7.-¬ El cargo de miembro del Consejo de Administración será honorífico, excepto el de Secretario.
+Cada consejero propietario contará con un suplente el que será propuesto por el Consejero Propietario y quedará sujeto a la aprobación del Presidente del Consejo.
 
-¬ARTICULO 8.-¬ El Consejo de Administración deberá reunirse en sesión ordinaria por lo menos una vez cada 3 meses, pudiendo hacerlo en forma extraordinaria cuando los asuntos a su cargo así lo requieran o en los casos que sea convocado por la mayoría de sus miembros o por el Presidente del propio Consejo.
+###### ARTICULO 7.
 
-¬ARTICULO 9.-¬ El quórum legal para las sesiones del Consejo será de la mitad más uno de sus miembros y sus resoluciones se tomarán por votación de la mayoría de los presentes. El Presidente del Consejo de Administración tendrá voto de calidad.
+El cargo de miembro del Consejo de Administración será honorífico, excepto el de Secretario.
 
-¬ARTICULO 10.-¬ El Secretario levantará un acta de cada sesión que celebre el Consejo, en la que se contengan los puntos tratados y las resoluciones tomadas. El acta será firmada por todos los asistentes.
+###### ARTICULO 8.
 
-¬ARTICULO 11.- El Consejo de Administración es la autoridad suprema de la Procesadora Municipal de carne y tendrá las siguientes atribuciones:
+El Consejo de Administración deberá reunirse en sesión ordinaria por lo menos una vez cada 3 meses, pudiendo hacerlo en forma extraordinaria cuando los asuntos a su cargo así lo requieran o en los casos que sea convocado por la mayoría de sus miembros o por el Presidente del propio Consejo.
+
+###### ARTICULO 9.
+
+El quórum legal para las sesiones del Consejo será de la mitad más uno de sus miembros y sus resoluciones se tomarán por votación de la mayoría de los presentes. El Presidente del Consejo de Administración tendrá voto de calidad.
+
+###### ARTICULO 10.
+
+El Secretario levantará un acta de cada sesión que celebre el Consejo, en la que se contengan los puntos tratados y las resoluciones tomadas. El acta será firmada por todos los asistentes.
+
+###### ARTICULO 11.
+
+El Consejo de Administración es la autoridad suprema de la Procesadora Municipal de carne y tendrá las siguientes atribuciones:
 
 I.- Aprobar el Reglamento Interior de la Procesadora;
 
@@ -126,9 +121,13 @@ VII.- Designar, a propuesta del Presidente, al Secretario del Consejo que será 
 
 VIII.- Las demás que le señalen esta Ley y el Reglamento Interior.
 
-¬ARTICULO 12.-¬ Para el correcto desarrollo de las actividades administrativas, así como para el cumplimiento de las funciones y objetivos de la Procesadora, este organismo contará con un Director General y los funcionarios de línea que determine el Reglamento Interior, los que serán nombrados por el Consejo de Administración, a propuesta del Presidente.
+###### ARTICULO 12.
 
-¬ARTICULO 13.-¬ El Director General de la Procesadora tendrá las siguientes atribuciones:
+Para el correcto desarrollo de las actividades administrativas, así como para el cumplimiento de las funciones y objetivos de la Procesadora, este organismo contará con un Director General y los funcionarios de línea que determine el Reglamento Interior, los que serán nombrados por el Consejo de Administración, a propuesta del Presidente.
+
+###### ARTICULO 13.
+
+El Director General de la Procesadora tendrá las siguientes atribuciones:
 
 I.- Fungir como Secretario del Consejo de Administración;
 
@@ -152,15 +151,17 @@ IX.- Formular y presentar denuncias y querellas, otorgar el perdón extintivo de
 
 X.- Las demás que en forma específica le fije el Consejo, esta Ley y su Reglamento Interior.
 
-¬ARTICULO 14.-¬ La Procesadora Municipal de Carne podrá solicitar a las dependencias y entidades de la administración Pública Municipal, Estatal y Federal, así como a personas
+###### ARTICULO 14.
+
+La Procesadora Municipal de Carne podrá solicitar a las dependencias y entidades de la administración Pública Municipal, Estatal y Federal, así como a personas
 
 físicas o morales, toda clase de asesorías que requiera para el cumplimiento de su objeto.
 
-¬CAPITULO IV¬
+#### CAPITULO IV · DE LAS POLITICAS DE OPERACION
 
-DE LAS POLITICAS DE OPERACION
+###### ARTICULO 15.
 
-¬ARTICULO 15.-¬ Las políticas de operación de la Procesadora Municipal de Carne, serán las siguientes:
+Las políticas de operación de la Procesadora Municipal de Carne, serán las siguientes:
 
 I.- Los servicios deberán cumplir con las disposiciones relativas a las plantas Tipo Inspección Federal dictadas por la Secretaría de Agricultura y Recursos Hidráulicos;
 
@@ -170,19 +171,27 @@ III.- Los programas de cría, compraventa, sacrificio y demás aspectos relacion
 
 IV.- El Consejo de Administración aprobará la programación de servicios que proporcione la planta, así como los presupuestos anuales de egresos e ingresos.
 
-¬ARTICULO 16.-¬ Cuando la procesadora pretenda ejecutar acciones o celebrar operaciones en otro Municipio, deberá consultar previamente con el Presidente Municipal correspondiente, a fin de que, de juzgarlo procedente, se integre a los programas de la Procesadora.
+###### ARTICULO 16.
 
-¬ARTICULO 17.-¬ El Ayuntamiento de Colima, en forma discrecional, podrá ordenar la celebración de revisiones y auditorías contables y administrativas a la Procesadora, a fin de inspeccionar y vigilar el buen funcionamiento del organismo, así como la adecuada utilización de sus bienes y recursos.
+Cuando la procesadora pretenda ejecutar acciones o celebrar operaciones en otro Municipio, deberá consultar previamente con el Presidente Municipal correspondiente, a fin de que, de juzgarlo procedente, se integre a los programas de la Procesadora.
 
-¬CAPITULO V¬
+###### ARTICULO 17.
 
-DE LAS RELACIONES LABORALES
+El Ayuntamiento de Colima, en forma discrecional, podrá ordenar la celebración de revisiones y auditorías contables y administrativas a la Procesadora, a fin de inspeccionar y vigilar el buen funcionamiento del organismo, así como la adecuada utilización de sus bienes y recursos.
 
-¬ARTICULO 18.-¬ Las relaciones laborales entre este organismo y sus trabajadores se regirán por la Ley de los Trabajadores al Servicio del Gobierno y Ayuntamientos del Estado de Colima y el Reglamento Interior de la Procesadora.
+#### CAPITULO V · DE LAS RELACIONES LABORALES
 
-¬ARTICULO 19.-¬ Los trabajadores de la Procesadora Municipal de Carnes, constituirán su propio Sindicato y estarán adheridos a la Unión de Sindicatos de Trabajadores al Servicio del Gobierno y Ayuntamientos del Estado.
+###### ARTICULO 18.
 
-¬ARTICULO 20.-¬ El Director General será personalmente responsable de la contratación del personal de base, que será propuesto por el Sindicato en los términos de la Ley, que se
+Las relaciones laborales entre este organismo y sus trabajadores se regirán por la Ley de los Trabajadores al Servicio del Gobierno y Ayuntamientos del Estado de Colima y el Reglamento Interior de la Procesadora.
+
+###### ARTICULO 19.
+
+Los trabajadores de la Procesadora Municipal de Carnes, constituirán su propio Sindicato y estarán adheridos a la Unión de Sindicatos de Trabajadores al Servicio del Gobierno y Ayuntamientos del Estado.
+
+###### ARTICULO 20.
+
+El Director General será personalmente responsable de la contratación del personal de base, que será propuesto por el Sindicato en los términos de la Ley, que se
 
 requiera para el cumplimiento de los objetivos de la Procesadora.
 

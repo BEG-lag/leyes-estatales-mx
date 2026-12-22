@@ -11,7 +11,7 @@ captured: '2026-12-19'
 audit: atrasado
 audit_date: '2026-12-19'
 congress_last_reform: '2026-09-23'
-audit_note: El archivo que publica el congreso no incluye la última reforma que anuncia su propia lista.
+audit_note: 'El archivo que publica el congreso no incluye la última reforma que anuncia su propia lista. El congreso aprobó el 03-12-2026 el decreto 719, que la reforma. No se pudo confirmar si ya se publicó: revisa el periódico oficial.'
 ---
 
 # Ley de la Comisión de Derechos Humanos del Estado de Aguascalientes

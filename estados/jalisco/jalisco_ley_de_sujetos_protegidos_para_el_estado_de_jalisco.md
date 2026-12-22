@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2019-08-29'
 ---
 
 # Ley de Sujetos Protegidos para el Estado de Jalisco
@@ -350,7 +351,7 @@ PRIMERO. El presente decreto entrará en vigor de conformidad con lo dispuesto p
 
 SEGUNDO. Se faculta a la Secretaría de Planeación, Administración y Finanzas del Gobierno del Estado, para que lleve a cabo las adecuaciones administrativas y presupuestales para el cumplimiento del decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27216/LXII/18
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27216/LXII/18**
 
 PRIMERO. El presente decreto entrará en vigor el día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

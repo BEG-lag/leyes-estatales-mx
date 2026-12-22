@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-31'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Hunucmá, Yucatán, para el Ejercicio Fiscal 2026
@@ -1634,7 +1636,7 @@ Son ingresos extraordinarios los empréstitos, los subsidios o aquellos que reci
 
 Artículo único.- Para poder percibir aprovechamientos vía infracciones por faltas administrativas, el Ayuntamiento aplicara el Bando Policía y Buen Gobierno del Municipio de Hunucmá, Yucatán, Reglamento de Tránsito y Vialidad municipal, y el Reglamento de Construcción mismo que establecen los montos de las sanciones correspondientes.
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero. Este decreto y las leyes contenidas en él, entrarán en vigor el día primero de enero del año dos mil veintiseis, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán, y tendrán vigencia hasta el treinta y uno de diciembre del mismo año.
 

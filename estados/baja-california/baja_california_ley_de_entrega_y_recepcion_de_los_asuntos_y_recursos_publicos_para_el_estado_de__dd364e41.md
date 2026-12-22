@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-02-14'
 ---
 
 # Ley de Entrega y Recepción de los Asuntos y Recursos Públicos para el Estado de Baja California
@@ -452,7 +453,7 @@ RUBRICA
 
 ARTÍCULO UNICO TRANSITORIO DEL DECRETO No. 522, POR EL QUE SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 12, PUBLICADO EN EL PERIÓDICO OFICIAL No. 40, TOMO CXX, DE FECHA 13 DE SEPTIEMBRE DE 2013, EXPEDIDO POR LA H. XX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSÉ GUADALUPE OSUNA MILLÁN 2007-2013.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 

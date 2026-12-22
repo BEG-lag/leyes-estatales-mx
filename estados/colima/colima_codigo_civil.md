@@ -12,6 +12,9 @@ publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-10-15'
 audit: coincide
 audit_date: '2026-12-19'
+numbering_gaps:
+  missing: 2
+  duplicated: 2
 ---
 
 # Código Civil para el Estado de Colima

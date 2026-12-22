@@ -9,13 +9,19 @@ source: https://www.congresocdmx.gob.mx/archivo-4c000292c4af44c8a3d34184ce42afed
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-22'
+congress_last_reform: '2024-03-07'
 numbering_gaps:
   missing: 1
   duplicated: 0
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra la misma última reforma.
 ---
 
 # Ley Orgánica de la Secretaría de Seguridad Ciudadana de la Ciudad de México
+
+### TÍTULO PRIMERO
+
+#### CAPÍTULO ÚNICO · DISPOSICIONES GENERALES
 
 ###### Artículo 1.
 
@@ -119,9 +125,9 @@ XXVII Quinquies. Organizar, implementar, gestionar, actualizar, monitorear y eva
 
 XXVIII. Las demás que le atribuyan las disposiciones aplicables.
 
-T Í T U L O S E G U N D O O R G A N I Z A C I Ó N D E L A S E C R E T A R Í A
+### TÍTULO SEGUNDO · ORGANIZACIÓN DE LA SECRETARÍA
 
-C A P Í T U L O I D E L A P E R S O N A T I T U L A R D E L A S E C R E T A R Í A
+#### CAPÍTULO I · DE LA PERSONA TITULAR DE LA SECRETARÍA
 
 ###### Artículo 4.
 
@@ -141,7 +147,7 @@ En el Reglamento Interior se definirán las Unidades Administrativas, Unidades A
 
 Las Unidades de Protección Ciudadana, Agrupamientos, Servicios y demás integradas a las instituciones policiales de la Secretaría, se ubican en el ámbito orgánico de las Unidades Administrativas Policiales, de acuerdo a lo dispuesto en el Reglamento Interior y su Manual Administrativo.
 
-C A P Í T U L O I I D E L A S P E R S O N A S T I T U L A R E S D E L A S S U B S E C R E T A R Í A S Y D E L A O F I C I A L Í A M A Y O R
+#### CAPÍTULO II · DE LAS PERSONAS TITULARES DE LAS SUBSECRETARÍAS Y DE LA OFICIALÍA MAYOR
 
 ###### Artículo 8.
 
@@ -159,7 +165,7 @@ En la designación de las personas Titulares de las Subsecretarías y de la Ofic
 
 *Párrafo adicionado y publicado en la GOCDMX el 07 de marzo de 2024*
 
-C A P Í T U L O I I I D E L A S O T R A S U N I D A D E S A D M I N I S T R A T I V A S
+#### CAPÍTULO III · DE LAS OTRAS UNIDADES ADMINISTRATIVAS
 
 ###### Artículo 9.
 
@@ -181,7 +187,7 @@ En la designación de las personas Titulares de las Coordinaciones Generales, Di
 
 *Párrafo adicionado y publicado en la GOCDMX el 07 de marzo de 2024*
 
-C A P Í T U L O I V D E L A U N I D A D D E A S U N T O S I N T E R N O S
+#### CAPÍTULO IV · DE LA UNIDAD DE ASUNTOS INTERNOS
 
 ###### Artículo 10.
 
@@ -235,7 +241,7 @@ VIII. La rendición de informes periódicos a la persona titular de la Secretar�
 
 IX. Comunicar al quejoso, en su caso, sobre los resultados de la investigación derivada de su queja.
 
-C A P Í T U L O V D E L C E N T R O D E E V A L U A C I Ó N Y C O N T R O L D E C O N F I A N Z A D E L A C I U D A D D E M É X I C O
+#### CAPÍTULO V · DEL CENTRO DE EVALUACIÓN Y CONTROL DE CONFIANZA DE LA CIUDAD DE MÉXICO
 
 ###### Artículo 12.
 
@@ -265,7 +271,7 @@ VIII. Verificar que se integre a los procesos de evaluación practicados, los da
 
 La persona titular del Centro, así como el personal adscrito, deberán aprobar las evaluaciones previstas en la Ley del Sistema conforme a la vigencia que corresponda a éstas, de conformidad con la normatividad aplicable y dichos servidores públicos, no serán integrantes del Servicio Profesional de Carrera Policial.
 
-C A P Í T U L O V I D E L A S U N I D A D E S A D M I N I S T R A T I V A S P O L I C I A L E S
+#### CAPÍTULO VI · DE LAS UNIDADES ADMINISTRATIVAS POLICIALES
 
 ###### Artículo 14.
 
@@ -281,7 +287,7 @@ III. Gozar de buena reputación y no haber sido condenado por sentencia condenat
 
 IV. Sujetarse y aprobar las evaluaciones correspondientes.
 
-C A P Í T U L O V I B I S D E L A U N I D A D E S P E C I A L I Z A D A D E G É N E R O
+#### CAPÍTULO VI BIS · DE LA UNIDAD ESPECIALIZADA DE GÉNERO
 
 *Capítulo adicionado y publicado en la GOCDMX el 07 de marzo de 2024*
 
@@ -335,7 +341,7 @@ IV. No estar inscrita en el Registro de Deudores alimentarios morosos.
 
 *Artículo adicionado y publicado en la GOCDMX el 07 de marzo de 2024*
 
-C A P Í T U L O V I I D E L A U N I V E R S I D A D D E L A P O L I C Í A
+#### CAPÍTULO VII · DE LA UNIVERSIDAD DE LA POLICÍA
 
 ###### Artículo 15.
 
@@ -347,7 +353,7 @@ La Universidad de la Policía de la Ciudad es un Órgano Desconcentrado de la Ad
 
 La persona titular de la Universidad de la Policía será designada y removida libremente por la persona titular de la Secretaría y, para ser designado, deberá cumplir con los requisitos establecidos en el artículo 9 del presente ordenamiento.
 
-C A P Í T U L O V I I I D E L A S S U P L E N C I A S
+#### CAPÍTULO VIII · DE LAS SUPLENCIAS
 
 ###### Artículo 16.
 
@@ -359,9 +365,9 @@ I. Las personas titulares de las Subsecretarías y de la Oficialía Mayor, por l
 
 II. Las demás personas servidoras públicas, serán suplidas por aquéllas de jerarquía inmediata inferior, en los asuntos de su exclusiva competencia.
 
-T Í T U L O T E R C E R O D E L A P O L I C Í A D E P R O X I M I D A D
+### TÍTULO TERCERO · DE LA POLICÍA DE PROXIMIDAD
 
-C A P Í T U L O I E S T R U C T U R A D E L A P O L I C Í A D E P R O X I M I D A D
+#### CAPÍTULO I · ESTRUCTURA DE LA POLICÍA DE PROXIMIDAD
 
 ###### Artículo 18.
 
@@ -449,7 +455,7 @@ b) Las demás que determinen el Reglamento Interior y el Manual Administrativo d
 
 Las funciones de la Secretaría en materia de movilidad, seguridad vial y tránsito se llevarán a cabo por los Agrupamientos, Servicios y Unidades de Protección Ciudadana, de acuerdo a lo establecido en el Reglamento Interior.
 
-C A P Í T U L O I I D E L A E S C A L A D E J E R A R Q U Í A S D E L A P O L I C Í A D E P R O X I M I D A D
+#### CAPÍTULO II · DE LA ESCALA DE JERARQUÍAS DE LA POLICÍA DE PROXIMIDAD
 
 ###### Artículo 23.
 
@@ -499,7 +505,7 @@ Los mecanismos para regular los procedimientos de reclutamiento, selección, cer
 
 Las resoluciones de destitución y separación, así como baja de integrantes de la Policía, se harán del conocimiento de la Oficialía Mayor o del área administrativa equivalente para los efectos que a estas competan.
 
-C A P Í T U L O I I I D E L S E R V I C I O P R O F E S I O N A L D E C A R R E R A P O L I C I A L
+#### CAPÍTULO III · DEL SERVICIO PROFESIONAL DE CARRERA POLICIAL
 
 ###### Artículo 26.
 
@@ -569,7 +575,7 @@ En el catálogo de puestos se incluirán las percepciones que corresponderán a 
 
 La persona titular de la Secretaría podrá determinar el ascenso al nivel o jerarquía inmediato superior de los integrantes de la Policía que se hubieren distinguido en el desempeño de sus funciones o por acciones relevantes que hubieren realizado con motivo de su cargo.
 
-C A P Í T U L O I V D E L A S F U N C I O N E S P O L I C I A L E S
+#### CAPÍTULO IV · DE LAS FUNCIONES POLICIALES
 
 ###### Artículo 32.
 
@@ -759,7 +765,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los diez días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintitrés días del mes diciembre del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA EL PRIMER PÁRRAFO DEL ARTÍCULO 26 Y SE DEROGAN LAS FRACCIONES XII, XIII Y XIV DE DICHO NUMERAL DE LA LEY ORGÁNICA DEL PODER EJECUTIVO Y DE LA ADMINISTRACIÓN PÚBLICA DE LA CIUDAD DE MÉXICO. SE MODIFICA LA FRACCIÓN XXVII DEL ARTÍCULO 3º Y SE ADICIONAN LAS FRACCIONES XXVII BIS, XXVII TER, XXVII QUÁTER Y XXVII QUINQUIES A DICHO NUMERAL, DE LA LEY ORGÁNICA DE LA SECRETARÍA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO. SE MODIFICA LA FRACCIÓN XIV DEL ARTÍCULO 18 Y SE ADICIONAN LAS FRACCIONES XIV BIS Y XIV TER A DICHO NUMERAL; SE ADICIONA UN PÁRRAFO AL ARTÍCULO 55, SE DEROGAN LOS ARTÍCULOS 20 Y 54, Y SE MODIFICA EL ARTÍCULO 119, DE LA LEY DEL SISTEMA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO. SE DEROGAN LAS FRACCIONES I, III Y IV DEL ARTÍCULO 15 BIS Y SE ADICIONAN AL ARTÍCULO 25 LAS FRACCIONES IV BIS, IV TER IV QUÁTER, VI BIS Y VI TER DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO. SE ABROGA LA LEY DE CENTROS DE RECLUSIÓN PARA EL DISTRITO FEDERAL Y SE EXPIDE LA LEY DE CENTROS PENITENCIARIOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 02 DE SEPTIEMBRE DE 2021.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA EL PRIMER PÁRRAFO DEL ARTÍCULO 26 Y SE DEROGAN LAS FRACCIONES XII, XIII Y XIV DE DICHO NUMERAL DE LA LEY ORGÁNICA DEL PODER EJECUTIVO Y DE LA ADMINISTRACIÓN PÚBLICA DE LA CIUDAD DE MÉXICO. SE MODIFICA LA FRACCIÓN XXVII DEL ARTÍCULO 3º Y SE ADICIONAN LAS FRACCIONES XXVII BIS, XXVII TER, XXVII QUÁTER Y XXVII QUINQUIES A DICHO NUMERAL, DE LA LEY ORGÁNICA DE LA SECRETARÍA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO. SE MODIFICA LA FRACCIÓN XIV DEL ARTÍCULO 18 Y SE ADICIONAN LAS FRACCIONES XIV BIS Y XIV TER A DICHO NUMERAL; SE ADICIONA UN PÁRRAFO AL ARTÍCULO 55, SE DEROGAN LOS ARTÍCULOS 20 Y 54, Y SE MODIFICA EL ARTÍCULO 119, DE LA LEY DEL SISTEMA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO. SE DEROGAN LAS FRACCIONES I, III Y IV DEL ARTÍCULO 15 BIS Y SE ADICIONAN AL ARTÍCULO 25 LAS FRACCIONES IV BIS, IV TER IV QUÁTER, VI BIS Y VI TER DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO. SE ABROGA LA LEY DE CENTROS DE RECLUSIÓN PARA EL DISTRITO FEDERAL Y SE EXPIDE LA LEY DE CENTROS PENITENCIARIOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 02 DE SEPTIEMBRE DE 2021.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno de la Ciudad de México, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -791,7 +797,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los treinta días de
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los treinta y un días del mes de agosto del año dos mil veintiuno.-LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS. - FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID GÓMEZ SARACÍBAR.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA
 
-TRANSITORIO DEL DECRETO POR EL QUE SE MODIFICA EL ARTÍCULO 59 FRACCIÓN IV; EL ARTÍCULO 126 PÁRRAFO PRIMERO Y SE ADICIONA UNA FRACCIÓN V BIS AL ARTÍCULO 60; TODOS DE LA LEY DEL SISTEMA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO. SE REFORMA EL ARTÍCULO 15 DE LA LEY ORGÁNICA DE LA SECRETARÍA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 21 DE OCTUBRE DE 2022.
+**TRANSITORIO DEL DECRETO POR EL QUE SE MODIFICA EL ARTÍCULO 59 FRACCIÓN IV; EL ARTÍCULO 126 PÁRRAFO PRIMERO Y SE ADICIONA UNA FRACCIÓN V BIS AL ARTÍCULO 60; TODOS DE LA LEY DEL SISTEMA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO. SE REFORMA EL ARTÍCULO 15 DE LA LEY ORGÁNICA DE LA SECRETARÍA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 21 DE OCTUBRE DE 2022.**
 
 PRIMERO. Remítase a la persona Titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -801,7 +807,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintinueve día
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veinte días del mes octubre del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- EL ENCARGADO DE DESPACHO DE LA SECRETARÍA DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID AURORA GÓMEZ SARACÍBAR.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA EL PRIMER Y ÚLTIMO PÁRRAFO DEL ARTÍCULO 8; LA FRACCIÓN I Y ÚLTIMO PÁRRAFO DEL ARTÍCULO 9; Y SE ADICIONA UN CAPÍTULO VI BIS AL TÍTULO SEGUNDO, ASÍ COMO EL ARTÍCULO 14 BIS Y EL ARTÍCULO 14 TER, TODOS DE LA LEY ORGÁNICA DE LA SECRETARÍA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 07 DE MARZO DE 2024.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA EL PRIMER Y ÚLTIMO PÁRRAFO DEL ARTÍCULO 8; LA FRACCIÓN I Y ÚLTIMO PÁRRAFO DEL ARTÍCULO 9; Y SE ADICIONA UN CAPÍTULO VI BIS AL TÍTULO SEGUNDO, ASÍ COMO EL ARTÍCULO 14 BIS Y EL ARTÍCULO 14 TER, TODOS DE LA LEY ORGÁNICA DE LA SECRETARÍA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 07 DE MARZO DE 2024.**
 
 PRIMERO. Remítase el presente Decreto a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

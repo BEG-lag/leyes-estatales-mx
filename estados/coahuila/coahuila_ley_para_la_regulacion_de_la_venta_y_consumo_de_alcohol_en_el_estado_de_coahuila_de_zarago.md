@@ -4,15 +4,12 @@ slug: coahuila_ley_para_la_regulacion_de_la_venta_y_consumo_de_alcohol_en_el_est
 kind: ley
 jurisdiction: Coahuila
 last_reform: '2025-10-03'
-articles: 79
+articles: 81
 source: https://congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa180.docx
 publisher: H. Congreso del Estado de Coahuila de Zaragoza
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 2
-  duplicated: 0
 ---
 
 # Ley para la Regulación de la Venta y Consumo de Alcohol en el Estado de Coahuila de Zaragoza
@@ -45,7 +42,9 @@ V. Estimular la participación de la ciudadanía mediante la práctica de conduc
 
 *REFORMADO, P.O. 03 DE OCTUBRE DE 2025) (REFORMADO, P.O. 5 DE OCTUBRE DE 2018) (REFORMADO, P.O. 9 DE AGOSTO DE 2016*
 
-ARTÍCULO 2. Corresponde la aplicación de esta Ley al Poder Ejecutivo del Estado de Coahuila de Zaragoza, por conducto de las Secretarías de Finanzas y de Gobierno, así́ como a los municipios en su esfera competencial. También coadyuvarán en ello, la Fiscalía General del Estado, las Secretarías de Seguridad Pública, de Educación y de Salud, y las áreas encargadas de seguridad pública y tránsito en los municipios del Estado.
+###### ARTÍCULO 2.
+
+Corresponde la aplicación de esta Ley al Poder Ejecutivo del Estado de Coahuila de Zaragoza, por conducto de las Secretarías de Finanzas y de Gobierno, así como a los municipios en su esfera competencial. También coadyuvarán en ello, la Fiscalía General del Estado, las Secretarías de Seguridad Pública, de Educación y de Salud, y las áreas encargadas de seguridad pública y tránsito en los municipios del Estado.
 
 ###### ARTÍCULO 3.
 
@@ -285,9 +284,11 @@ III. Restringir en fechas o períodos específicos el horario de funcionamiento 
 
 *REFORMADO, P.O. 03 DE OCTUBRE DE 2025) (REFORMADO, P.O. 5 DE OCTUBRE DE 2018) (REFORMADO, P.O. 9 DE AGOSTO DE 2016*
 
-Atribuciones de la Secretaría de Seguridad Pública y de la Fiscalía General del Estado
+###### ARTÍCULO 12.
 
-ARTÍCULO 12. Corresponde a la Secretaría de Seguridad Pública y a la Fiscalía General coadyuvar con las autoridades estatales y municipales en la vigilancia del cumplimiento de esta Ley.
+Atribuciones de la Secretaría de Seguridad Pública y de la Fiscalía General del Estado
+
+Corresponde a la Secretaría de Seguridad Pública y a la Fiscalía General coadyuvar con las autoridades estatales y municipales en la vigilancia del cumplimiento de esta Ley.
 
 ###### ARTÍCULO 13.
 

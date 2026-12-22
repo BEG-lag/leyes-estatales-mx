@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-09-19'
 ---
 
 # Reglamento de la Ley Orgánica del Poder Legislativo del Estado de Colima

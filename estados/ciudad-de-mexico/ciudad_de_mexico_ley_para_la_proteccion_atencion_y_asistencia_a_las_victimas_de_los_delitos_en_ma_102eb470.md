@@ -8,11 +8,17 @@ articles: 43
 source: https://www.congresocdmx.gob.mx/archivo-8558e2a01516a568460756d7d8837b82983a011e.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
+congress_last_reform: '2021-02-16'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley para la Protección, Atención y Asistencia a las Víctimas de los Delitos en Materia de Trata de Personas de la Ciudad de México
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO ÚNICO · Generalidades
 
 ###### Artículo 1.
 
@@ -108,9 +114,9 @@ Las disposiciones previstas en esta ley son complementarias de la Ley General, p
 
 En la interpretación y aplicación de la presente Ley se atenderán los principios de respeto a la dignidad humana, pro persona, de igualdad y no discriminación, perspectiva de género, inclusión, accesibilidad universal, universalidad, con enfoque diferencial y especializado, interés superior de la niñez, interculturalidad, progresividad, sustentabilidad, integralidad, libertad, autonomía, justicia, confidencialidad, secrecía en la investigación y los señalados en el artículo 3° de la Ley General.
 
-T Í T U L O S E G U N D O D E L M O D E L O D E A T E N C I Ó N
+### TÍTULO SEGUNDO · DEL MODELO DE ATENCIÓN
 
-C A P Í T U L O I D e r e c h o s d e l a s V í c t i m a s
+#### CAPÍTULO I · Derechos de las Víctimas
 
 ###### Artículo 5.
 
@@ -126,7 +132,7 @@ El Gobierno de la Ciudad tutelará el derecho de las víctimas a ser protegidas 
 
 Las víctimas de los delitos en materia de trata de personas no serán mantenidas en ningún centro de detención como resultado de su situación de víctimas.
 
-C A P Í T U L O I I D e l a s M e d i d a s d e A t e n c i ó n A s i s t e n c i a y P r o t e c c i ó n
+#### CAPÍTULO II · De las Medidas de Atención Asistencia y Protección
 
 ###### Artículo 7.
 
@@ -210,7 +216,7 @@ Las instituciones establecerán los mecanismos que permitan conocer las preocupa
 
 Todos los procedimientos relacionados con la atención e investigación, así como las medidas adoptadas para la protección de las víctimas directas e indirectas, personas ofendidas y testigos, se manejarán de manera estrictamente confidencial, incluyendo los documentos que se entreguen como justificantes o comprobantes deben ser tratados con este criterio, excepto mediante orden de la autoridad responsable del Programa Nacional para Prevenir Sancionar y Erradicar los delitos en materia de trata de personas y para la protección y asistencia a las víctimas de estos delitos o por orden excepcional del tribunal competente.
 
-C A P Í T U L O I I I F o n d o d e l a C i u d a d d e M é x i c o
+#### CAPÍTULO III · Fondo de la Ciudad de México
 
 ###### Artículo 13.
 
@@ -240,9 +246,9 @@ Asimismo, las instancias encargadas de la revisión de la Cuenta Pública en los
 
 Los recursos del Fondo de la Ciudad de México provenientes de las fracciones II, III, IV, V y VII de este artículo, podrán utilizarse para el pago de la reparación del daño a la víctima, en caso de que los recursos del sentenciado sean insuficientes para cubrir el monto determinado por el juzgador, conforme a la Ley de Víctimas.
 
-T Í T U L O T E R C E R O D E L A C O M I S I Ó N I N T E R I N S T I T U C I O N A L
+### TÍTULO TERCERO · DE LA COMISIÓN INTERINSTITUCIONAL
 
-C A P Í T U L O I D e l a s A t r i b u c i o n e s d e l a C o m i s i ó n
+#### CAPÍTULO I · De las Atribuciones de la Comisión
 
 ###### Artículo 14.
 
@@ -350,7 +356,7 @@ XIII. Desarrollar programas educativos sobre sensibilización de los riesgos en 
 
 XIV. Proponer la adopción de medidas legislativas y administrativas a fin de erradicar los factores de vulnerabilidad de las víctimas de los delitos contenidos en la Ley General y las demás contenidas en este ordenamiento.
 
-C A P Í T U L O I I D e l a I n t e r v e n c i ó n y C o o r d i n a c i ó n
+#### CAPÍTULO II · De la Intervención y Coordinación
 
 ###### Artículo 19.
 
@@ -626,9 +632,9 @@ V. Establecer mecanismos que permitan detectar y prevenir los delitos en materia
 
 Las demás atribuciones establecidas en las Leyes Generales, el presente ordenamiento, la Ley de Víctimas y demás normas aplicables.
 
-T Í T U L O C U A R T O D E L P R O G R A M A P A R A P R O T E G E R Y A S I S T I R A L A S V Í C T I M A S D I R E C T A S , I N D I R E C T A S , P E R S O N A S O F E N D I D A S Y T E S T I G O S Y P A R A P R E V E N I R Y E R R A D I C A R L O S D E L I T O S E N M A T E R I A D E T R A T A D E P E R S O N A S E N L A C I U D A D D E M É X I C O Y L A S P O L I T I C A S P Ú B L I C A S .
+TÍTULO CUARTO DEL PROGRAMA PARA PROTEGER Y ASISTIR A LAS VÍCTIMAS DIRECTAS, INDIRECTAS, PERSONAS OFENDIDAS Y TESTIGOS Y PARA PREVENIR Y ERRADICAR LOS DELITOS EN MATERIA DE TRATA DE PERSONAS EN LA CIUDAD DE MÉXICO Y LAS POLITICAS PÚBLICAS.
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 38.
 
@@ -674,9 +680,9 @@ XIII. Programas de formación, actualización, capacitación y profesionalizaci�
 
 XIV. La implementación de acciones específicas para atender las zonas que muestren mayores rezagos en materia de prevención de delito de trata de personas, previa celebración de convenios.
 
-T Í T U L O Q U I N T O D E L A P R E V E N C I Ó N D E L O S D E L I T O S P R E V I S T O S E N L A L E Y G E N E R A L
+### TÍTULO QUINTO · DE LA PREVENCIÓN DE LOS DELITOS PREVISTOS EN LA LEY GENERAL
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 42.
 

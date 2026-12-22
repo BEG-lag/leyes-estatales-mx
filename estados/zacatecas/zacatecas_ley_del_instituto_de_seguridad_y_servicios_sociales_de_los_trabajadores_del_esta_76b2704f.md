@@ -4,7 +4,7 @@ slug: zacatecas_ley_del_instituto_de_seguridad_y_servicios_sociales_de_los_traba
 kind: ley
 jurisdiction: Zacatecas
 last_reform: '2025-10-08'
-articles: 163
+articles: 164
 source: https://www.congresozac.gob.mx/65/ley&cual=198&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas
 captured: '2026-12-19'
@@ -766,9 +766,11 @@ En caso de que el trabajador no tramite su pensión o renta vitalicia con el IMS
 
 *Artículo reformado POG 10-08-2024*
 
+###### Artículo 51 Quarter.
+
 Cálculo de la Complementariedad
 
-Artículo 51 Quarter. Para el cálculo de la pensión a cargo del ISSSTEZAC de los trabajadores derechohabientes a que refieren los artículos 51 Bis y 51 Ter, al sueldo regulador se le restará un porcentaje de la pensión o renta vitalicia que el pensionado reciba del IMSS en los términos de la fracción IV Ter del artículo 4 y de los artículos 51 Bis y 51 Ter de este ordenamiento.
+Para el cálculo de la pensión a cargo del ISSSTEZAC de los trabajadores derechohabientes a que refieren los artículos 51 Bis y 51 Ter, al sueldo regulador se le restará un porcentaje de la pensión o renta vitalicia que el pensionado reciba del IMSS en los términos de la fracción IV Ter del artículo 4 y de los artículos 51 Bis y 51 Ter de este ordenamiento.
 
 Para los trabajadores derechohabientes amparados por la Ley del Seguro Social de 1973, el porcentaje de la pensión del IMSS referido en el párrafo anterior, dependerá de los años de antigüedad que le falten al trabajador derechohabiente para pensionarse por jubilación conforme la presente ley, de acuerdo con la tabla siguiente:
 

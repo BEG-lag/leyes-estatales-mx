@@ -3,9 +3,10 @@ title: Ley para la Prevención, Tratamiento y Control de la Prediabetes del Esta
 slug: sonora_ley_para_la_prevencion_tratamiento_y_control_de_la_prediabetes_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2019-01-08'
+last_reform: '2018-11-22'
 articles: 46
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/0idmT3l3XoBjAMXDB1RNwhvz4kiYvVO.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: publicado
@@ -407,7 +408,7 @@ A P E N D I C E
 
 LEY 293; B. O. 42 SECCIÓN III, de fecha 22 de Noviembre de 2018.
 
-Í N D I C E
+ÍNDICE
 
 LEY PARA LA PREVENCIÓN, TRATAMIENTO Y CONTROL DE LA 15
 

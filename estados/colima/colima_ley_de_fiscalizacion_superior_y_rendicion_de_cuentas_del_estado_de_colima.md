@@ -8,8 +8,9 @@ articles: 132
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Ley_fiscalizacion_superior_05dic2026.doc
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2018-04-07'
 ---
 
 # Ley de Fiscalización Superior y Rendición de Cuentas del Estado de Colima

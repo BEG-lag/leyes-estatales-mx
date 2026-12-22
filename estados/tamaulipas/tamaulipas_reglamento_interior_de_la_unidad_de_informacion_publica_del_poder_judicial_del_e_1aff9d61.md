@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2013-01-10'
 ---
 
 # Reglamento Interior de la Unidad de Información Pública del Poder Judicial del Estado de Tamaulipas

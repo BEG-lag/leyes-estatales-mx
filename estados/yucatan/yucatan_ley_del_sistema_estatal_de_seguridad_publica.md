@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-08-05'
 ---
 
 # Ley del Sistema Estatal de Seguridad Pública
@@ -2158,7 +2159,7 @@ servicio de escolta
 
 Artículo único. Se reforman el párrafo primero del artículo 45 y el artículo 47, ambos de la Ley del Sistema Estatal de Seguridad Pública, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor
 

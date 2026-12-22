@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-06-08'
 ---
 
 # Reglamento Interior de la Secretaría Ejecutiva del Sistema de Protección Intersectorial de Protección y Gestión Integral de Derechos de las personas con Discapacidad

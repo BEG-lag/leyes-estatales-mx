@@ -8,8 +8,9 @@ articles: 161
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/LEY_PROTECCION_DE_VICTIMAS_COLIMA.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2014-12-13'
 ---
 
 # Ley Para la Protección de Víctimas en el Estado de Colima

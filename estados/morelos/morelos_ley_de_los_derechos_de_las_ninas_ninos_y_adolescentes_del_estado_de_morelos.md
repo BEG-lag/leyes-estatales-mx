@@ -4,16 +4,13 @@ slug: morelos_ley_de_los_derechos_de_las_ninas_ninos_y_adolescentes_del_estado_d
 kind: ley
 jurisdiction: Morelos
 last_reform: '2026-10-07'
-articles: 141
+articles: 142
 source: https://marcojuridico.morelos.gob.mx/documentos/2815/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2026-10-07'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Ley de los Derechos de las Niñas, Niños y Adolescentes del Estado de Morelos
@@ -142,31 +139,31 @@ XXXVIII. No revictimización: cuando intervienen en procedimientos judiciales co
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se adicionan las fracciones XXVI y XXVII, recorriéndose en su orden las subsecuentes, por ARTÍCULO ÚNICO del Decreto No. 621, publicado en el Periódico Oficial “Tierra y Libertad”, número 6515, de fecha 2026/01/21. Vigencia: 2026/01/22. Antes decía: Artículo \*4. …*
+*REFORMA VIGENTE.- Se adicionan las fracciones XXVI y XXVII, recorriéndose en su orden las subsecuentes, por ARTÍCULO ÚNICO del Decreto No. 621, publicado en el Periódico Oficial “Tierra y Libertad”, número 6515, de fecha 2026/01/21. Vigencia: 2026/01/22. Antes decía: Artículo 4. …*
 
-I. a la XXV. …
+*I. a la XXV. …*
 
-XXVI. El Sistema de Protección Local: El Sistema de Protección Integral de Niñas, Niños y Adolescentes del Estado de Morelos;
+*XXVI. El Sistema de Protección Local: El Sistema de Protección Integral de Niñas, Niños y Adolescentes del Estado de Morelos;*
 
-XXVII. Los Sistemas DIF Municipales: Los Sistemas Municipales para el Desarrollo Integral de la Familia;
+*XXVII. Los Sistemas DIF Municipales: Los Sistemas Municipales para el Desarrollo Integral de la Familia;*
 
-XXVIII. El Sistema Nacional DIF: El Sistema Nacional para el Desarrollo Integral de la Familia;
+*XXVIII. El Sistema Nacional DIF: El Sistema Nacional para el Desarrollo Integral de la Familia;*
 
-XXIX. El Sistema Nacional de Protección Integral: El Sistema Nacional de Protección Integral de Niñas, Niños y Adolescentes, y
+*XXIX. El Sistema Nacional de Protección Integral: El Sistema Nacional de Protección Integral de Niñas, Niños y Adolescentes, y*
 
-XXX. Salud Mental: el estado de bienestar que permite a las niñas, niños y adolescentes el buen funcionamiento cognitivo, afectivo, conductual, que beneficia el despliegue óptimo de sus potencialidades individuales convivencia, el aprendizaje y la recreación, que favorezca su desarrollo integral y dignidad humana.
+*XXX. Salud Mental: el estado de bienestar que permite a las niñas, niños y adolescentes el buen funcionamiento cognitivo, afectivo, conductual, que beneficia el despliegue óptimo de sus potencialidades individuales convivencia, el aprendizaje y la recreación, que favorezca su desarrollo integral y dignidad humana.*
 
-XXXI. Los Tratados Internacionales: Los tratados internacionales vigentes en materia de derechos de niñas, niños y adolescentes de los que el Estado mexicano sea parte.
+*XXXI. Los Tratados Internacionales: Los tratados internacionales vigentes en materia de derechos de niñas, niños y adolescentes de los que el Estado mexicano sea parte.*
 
-XXXII. Medidas de protección especial: conjunto de acciones, programas y actividades institucionales orientadas a reconocer, proteger y garantizar los derechos humanos de las niñas, niños y adolescentes conforme a su interés superior, dirigidas a la prevención, atención, asistencia, restitución y reparación, con la finalidad de salvaguardar el libre goce y pleno ejercicio de sus derechos, y
+*XXXII. Medidas de protección especial: conjunto de acciones, programas y actividades institucionales orientadas a reconocer, proteger y garantizar los derechos humanos de las niñas, niños y adolescentes conforme a su interés superior, dirigidas a la prevención, atención, asistencia, restitución y reparación, con la finalidad de salvaguardar el libre goce y pleno ejercicio de sus derechos, y*
 
-XXXIII. Mendicidad ajena infantil: explotación de niñas, niños y adolescentes realizada por los padres o por un tercero para obtener un beneficio al obligarlos a pedir limosna o caridad contra la voluntad, recurriendo a la amenaza de daño grave, un daño grave, al uso de la fuerza u otras formas de coacción, o el engaño.
+*XXXIII. Mendicidad ajena infantil: explotación de niñas, niños y adolescentes realizada por los padres o por un tercero para obtener un beneficio al obligarlos a pedir limosna o caridad contra la voluntad, recurriendo a la amenaza de daño grave, un daño grave, al uso de la fuerza u otras formas de coacción, o el engaño.*
 
-XXXIII. Lectura fácil: formato que tiene como objetivo la comprensión integral de un texto a personas con dificultades para entenderlo en su formato original, pudiendo incluir diferentes elementos en su elaboración que faciliten su entendimiento.
+*XXXIII. Lectura fácil: formato que tiene como objetivo la comprensión integral de un texto a personas con dificultades para entenderlo en su formato original, pudiendo incluir diferentes elementos en su elaboración que faciliten su entendimiento.*
 
-XXXIV. Mínima intervención: Consiste en que, cuando se solicite a niñas, niños y adolescentes sean llamados a juicio, a ejercer su derecho a emitir su opinión en todo lo que les concierne, sea el menor número de veces posible y la misma se haga fuera del horario escolar;
+*XXXIV. Mínima intervención: Consiste en que, cuando se solicite a niñas, niños y adolescentes sean llamados a juicio, a ejercer su derecho a emitir su opinión en todo lo que les concierne, sea el menor número de veces posible y la misma se haga fuera del horario escolar;*
 
-XXXV. No revictimización: cuando intervienen en procedimientos judiciales como víctimas o testigos las personas juzgadoras determinen las medidas necesarias para evitar la revictimización de niñas, niños y adolescentes, las cuales se deben guiar por el criterio de mayor beneficio y atender sus necesidades, el contexto y la propia naturaleza del acto criminal sufrido;
+*XXXV. No revictimización: cuando intervienen en procedimientos judiciales como víctimas o testigos las personas juzgadoras determinen las medidas necesarias para evitar la revictimización de niñas, niños y adolescentes, las cuales se deben guiar por el criterio de mayor beneficio y atender sus necesidades, el contexto y la propia naturaleza del acto criminal sufrido;*
 
 *NOTA ACLARATORIA.- El Artículo Único del Decreto 621, prevé la adición de las fracciones XXVI y XXVII, recorriéndose en su orden las subsecuentes; sin embargo, derivado del análisis al mismo, se observa que no se prevén las vigentes fracciones XXVI y XXX en el articulado del cuerpo del Decreto. Sin que a la fecha exista fe de erratas al respecto.*
 
@@ -174,19 +171,19 @@ XXXV. No revictimización: cuando intervienen en procedimientos judiciales como 
 
 *NOTA ACLARATORIA.- En el Artículo Primero dispositivo del Decreto No. 547, prevé la adición de la fracción XXXIII; sin embargo, se observa que ya existía una fracción XXXIII en el presente artículo. Sin que a la fecha exista fe de erratas al respecto.*
 
-*REFORMA VIGENTE.- Se adiciona una fracción XXX, recorriéndose en su orden las subsecuentes fracciones en su orden natural, por ARTÍCULO PRIMERO dispositivo del Decreto No. 224, publicado en el Periódico Oficial “Tierra y Libertad”, número 6431 Segunda Sección, de fecha 2025/05/28. Vigencia: 2025/04/08. Antes decía: Artículo \*4. …*
+*REFORMA VIGENTE.- Se adiciona una fracción XXX, recorriéndose en su orden las subsecuentes fracciones en su orden natural, por ARTÍCULO PRIMERO dispositivo del Decreto No. 224, publicado en el Periódico Oficial “Tierra y Libertad”, número 6431 Segunda Sección, de fecha 2025/05/28. Vigencia: 2025/04/08. Antes decía: Artículo 4. …*
 
-I. a la XXIX. …
+*I. a la XXIX. …*
 
-XXX. Los Tratados Internacionales: Los tratados internacionales vigentes en materia de derechos de niñas, niños y adolescentes de los que el Estado mexicano sea parte.
+*XXX. Los Tratados Internacionales: Los tratados internacionales vigentes en materia de derechos de niñas, niños y adolescentes de los que el Estado mexicano sea parte.*
 
-XXX. Medidas de protección especial: conjunto de acciones, programas y actividades institucionales orientadas a reconocer, proteger y garantizar los derechos humanos de las niñas, niños y adolescentes conforme a su interés superior, dirigidas a la prevención, atención, asistencia, restitución y reparación, con la finalidad de salvaguardar el libre goce y pleno ejercicio de sus derechos, y
+*XXX. Medidas de protección especial: conjunto de acciones, programas y actividades institucionales orientadas a reconocer, proteger y garantizar los derechos humanos de las niñas, niños y adolescentes conforme a su interés superior, dirigidas a la prevención, atención, asistencia, restitución y reparación, con la finalidad de salvaguardar el libre goce y pleno ejercicio de sus derechos, y*
 
-XXXI. Mendicidad ajena infantil: explotación de niñas, niños y adolescentes realizada por los padres o por un tercero para obtener un beneficio al obligarlos a pedir limosna o caridad contra la voluntad, recurriendo a la amenaza de daño grave, un daño grave, al uso de la fuerza u otras formas de coacción, o el engaño.
+*XXXI. Mendicidad ajena infantil: explotación de niñas, niños y adolescentes realizada por los padres o por un tercero para obtener un beneficio al obligarlos a pedir limosna o caridad contra la voluntad, recurriendo a la amenaza de daño grave, un daño grave, al uso de la fuerza u otras formas de coacción, o el engaño.*
 
-XXXII. Mínima intervención: Consiste en que, cuando se solicite a niñas, niños y adolescentes sean llamados a juicio, a ejercer su derecho a emitir su opinión en todo lo que les concierne, sea el menor número de veces posible y la misma se haga fuera del horario escolar;
+*XXXII. Mínima intervención: Consiste en que, cuando se solicite a niñas, niños y adolescentes sean llamados a juicio, a ejercer su derecho a emitir su opinión en todo lo que les concierne, sea el menor número de veces posible y la misma se haga fuera del horario escolar;*
 
-XXXIIII. No revictimización: cuando intervienen en procedimientos judiciales como víctimas o testigos las personas juzgadoras determinen las medidas necesarias para evitar la revictimización de niñas, niños y adolescentes, las cuales se deben guiar por el criterio de mayor beneficio y atender sus necesidades, el contexto y la propia naturaleza del acto criminal sufrido;
+*XXXIIII. No revictimización: cuando intervienen en procedimientos judiciales como víctimas o testigos las personas juzgadoras determinen las medidas necesarias para evitar la revictimización de niñas, niños y adolescentes, las cuales se deben guiar por el criterio de mayor beneficio y atender sus necesidades, el contexto y la propia naturaleza del acto criminal sufrido;*
 
 *REFORMA VIGENTE.- Se adicionan las fracciones XXXIII y XXXIV, por artículo Único del Decreto No. 81, publicado en el Periódico Oficial “Tierra y Libertad”, número 6414, de fecha 2025/04/09. Vigencia: 2025/04/10.*
 
@@ -198,11 +195,11 @@ XXXIIII. No revictimización: cuando intervienen en procedimientos judiciales co
 
 *REFORMA VIGENTE.- Reformado (SIN VIGENCIA FRACCIÓN XVII) por artículo séptimo del Decreto 3450, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5628 de fecha 2018/08/30. Vigencia 2018/08/31. Antes decía: VI. El Certificado de Idoneidad: El documento expedido por el Sistema DIF Morelos, o por la autoridad central del país de origen de los adoptantes en los casos de adopciones internacionales, en virtud del cual se determina que los solicitantes de adopción son aptos para ello;*
 
-XV. El Informe de Adoptabilidad: El documento expedido por el Sistema DIF Morelos, que contiene la información sobre la identidad, medio social, evolución personal y familiar que determina la Adoptabilidad de niñas, niños y adolescentes;
+*XV. El Informe de Adoptabilidad: El documento expedido por el Sistema DIF Morelos, que contiene la información sobre la identidad, medio social, evolución personal y familiar que determina la Adoptabilidad de niñas, niños y adolescentes;*
 
-XVII. Las Procuradurías de Protección: La Procuraduría de Protección de Niñas, Niños, Adolescentes y la Familia y las instancias Municipales;
+*XVII. Las Procuradurías de Protección: La Procuraduría de Protección de Niñas, Niños, Adolescentes y la Familia y las instancias Municipales;*
 
-XXIV. El Sistema DIF Morelos: El Sistema para el Desarrollo Integral de la Familia del Estado de Morelos;
+*XXIV. El Sistema DIF Morelos: El Sistema para el Desarrollo Integral de la Familia del Estado de Morelos;*
 
 *OBSERVACIÓN GENERAL.- Dentro del cuerpo del Decreto No. 3450, se modifican las fracciones VI, XV y XVII, e incluso se deroga la fracción XXIV, máxime cuando el artículo séptimo del citado Decreto arriba mencionado no precisa de manera específica las disposiciones jurídicas a modificar. No encontrándose fe de erratas a la fecha.*
 
@@ -318,7 +315,9 @@ Es obligación de toda persona que tenga conocimiento de casos de niñas, niños
 
 ### TÍTULO SEGUNDO · De los Derechos de Niñas, Niños y Adolescentes
 
-Articulo. \*12. Para efectos de la presente Ley son derechos de niñas, niños y adolescentes, de manera enunciativa más no limitativa, los siguientes:
+###### Articulo 12.
+
+Para efectos de la presente Ley son derechos de niñas, niños y adolescentes, de manera enunciativa más no limitativa, los siguientes:
 
 I. Derecho a la vida, a la paz, a la supervivencia y al desarrollo;
 
@@ -368,13 +367,13 @@ Las autoridades estatales y municipales, en el ámbito de sus respectivas compet
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se adiciona la fracción XXI, recorriéndose la subsecuente, por ARTÍCULO ÚNICO del Decreto No. 747, publicado en el Periódico Oficial “Tierra y Libertad”, número 6516, de fecha 2026/01/23. Vigencia: 2026/01/24. Antes decía: Articulo \*12. Para efectos de la presente Ley son derechos de niñas, niños y adolescentes, de manera enunciativa más no limitativa, los siguientes:*
+*REFORMA VIGENTE.- Se adiciona la fracción XXI, recorriéndose la subsecuente, por ARTÍCULO ÚNICO del Decreto No. 747, publicado en el Periódico Oficial “Tierra y Libertad”, número 6516, de fecha 2026/01/23. Vigencia: 2026/01/24. Antes decía: Articulo 12. Para efectos de la presente Ley son derechos de niñas, niños y adolescentes, de manera enunciativa más no limitativa, los siguientes:*
 
-I. a la XX. …
+*I. a la XX. …*
 
-XXI. Así como cualquier otro derecho humano reconocido en los tratados internacionales, en la Constitución Política de los Estados Unidos Mexicanos y en cualquier otro ordenamiento jurídico vigente.
+*XXI. Así como cualquier otro derecho humano reconocido en los tratados internacionales, en la Constitución Política de los Estados Unidos Mexicanos y en cualquier otro ordenamiento jurídico vigente.*
 
-…
+*…*
 
 *OBSERVACIÓN GENERAL.- El Artículo Único del Decreto No. 747, se precisa la reforma de la fracción XXI recorriéndose las subsecuentes; sin embargo, se trata de una adición y no de una reforma. Sin que a la fecha exista fe de erratas al respecto.*
 
@@ -496,7 +495,7 @@ El estado garantizará a las madres en reclusión la obtención de información 
 
 ...
 
-En su caso las niñas y los niños cuya madre biológica se encuentre privada de su libertad cumpliendo con una condena en un centro penitenciario femenil estatal se les garantizará el acceso a la información de los programas sociales estatales que proporcionen las condiciones de vida que garanticen su sano desarrollo de conformidad con la normatividad aplicable.
+*En su caso las niñas y los niños cuya madre biológica se encuentre privada de su libertad cumpliendo con una condena en un centro penitenciario femenil estatal se les garantizará el acceso a la información de los programas sociales estatales que proporcionen las condiciones de vida que garanticen su sano desarrollo de conformidad con la normatividad aplicable.*
 
 *REFORMA VIGENTE.- Adicionado por artículo único del Decreto No. 1116, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2022/01/01.*
 
@@ -528,13 +527,13 @@ La autoridad competente deberá tener en consideración el interés superior de 
 
 *REFORMA VIGENTE.- Reformado por artículo séptimo del Decreto 3450, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5628 de fecha 2018/08/30. Vigencia 2018/08/31. Antes decía: El Sistema DIF Morelos con el apoyo de los Sistemas DIF municipales, deberán otorgar medidas especiales de protección de niñas, niños y adolescentes que hayan sido separados de su familia de origen por resolución judicial.*
 
-Las autoridades competentes garantizarán que reciban todos los cuidados que se requieran por su situación de desamparo familiar. En estos casos, de conformidad con la legislación aplicable, el Sistema DIF Morelos, según sea el caso, se asegurarán de que niñas, niños y adolescentes:
+*Las autoridades competentes garantizarán que reciban todos los cuidados que se requieran por su situación de desamparo familiar. En estos casos, de conformidad con la legislación aplicable, el Sistema DIF Morelos, según sea el caso, se asegurarán de que niñas, niños y adolescentes:*
 
-IV. El Sistema DIF Morelos, en el ámbito de sus respectivas competencias, deberán registrar, capacitar, evaluar y certificar a las familias que resulten idóneas, considerando los requisitos señalados para el acogimiento pre-adoptivo, o
+*IV. El Sistema DIF Morelos, en el ámbito de sus respectivas competencias, deberán registrar, capacitar, evaluar y certificar a las familias que resulten idóneas, considerando los requisitos señalados para el acogimiento pre-adoptivo, o*
 
-Esta medida especial de protección tendrá carácter subsidiario, priorizando las opciones de cuidado en un entorno familiar.
+*Esta medida especial de protección tendrá carácter subsidiario, priorizando las opciones de cuidado en un entorno familiar.*
 
-La autoridad competente deberá tener en consideración el interés superior de la niñez para determinar la opción que sea más adecuada y, de ser el caso, restituirle su derecho a vivir en familia. El Sistema DIF Morelos en todo momento será responsable del seguimiento de la situación en la que se encuentren niñas, niños y adolescentes una vez que haya concluido el acogimiento, pudiendo apoyarse de los Sistemas DIF Municipales.
+*La autoridad competente deberá tener en consideración el interés superior de la niñez para determinar la opción que sea más adecuada y, de ser el caso, restituirle su derecho a vivir en familia. El Sistema DIF Morelos en todo momento será responsable del seguimiento de la situación en la que se encuentren niñas, niños y adolescentes una vez que haya concluido el acogimiento, pudiendo apoyarse de los Sistemas DIF Municipales.*
 
 *OBSERVACIÓN GENERAL.- Dentro del cuerpo del Decreto No. 3450, se modifican el primero, segundo párrafo, la fracción IV y el último párrafo, no obstante, el artículo séptimo del citado Decreto arriba mencionado no precisa de manera específica las disposiciones jurídicas a modificar. No encontrándose fe de erratas a la fecha.*
 
@@ -582,7 +581,7 @@ El Sistema DIF Morelos a través de la Procuraduría de Protección Estatal, inf
 
 *REFORMA VIGENTE.- Reformado (SIN VIGENCIA EL ÚLTIMO PÁRRAFO) por artículo séptimo del Decreto 3450, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5628 de fecha 2018/08/30. Vigencia 2018/08/31. Antes decía: Corresponde al Sistema DIF Morelos, así como a los Sistemas DIF Municipales, en el ámbito de sus respectivas competencias:*
 
-El Sistema DIF Morelos, en coordinación con la Procuraduría de Protección de Niñas, Niños, Adolescentes y la Familia, informará de manera trimestral a la Procuraduría de Protección Federal respecto de las niñas, niños y adolescentes cuya situación jurídica o familiar permita que sean susceptibles de adopción, así como el listado de las personas solicitantes de adopción, y las adopciones concluidas.
+*El Sistema DIF Morelos, en coordinación con la Procuraduría de Protección de Niñas, Niños, Adolescentes y la Familia, informará de manera trimestral a la Procuraduría de Protección Federal respecto de las niñas, niños y adolescentes cuya situación jurídica o familiar permita que sean susceptibles de adopción, así como el listado de las personas solicitantes de adopción, y las adopciones concluidas.*
 
 *OBSERVACIÓN GENERAL.- Dentro del cuerpo del Decreto No. 3450, se modifican el primero y último párrafo, máxime cuando el artículo séptimo del citado Decreto arriba mencionado no precisa de manera específica las disposiciones jurídicas a modificar.. No encontrándose fe de erratas a la fecha.*
 
@@ -612,7 +611,7 @@ Lo anterior, sin perjuicio de las sanciones previstas en las disposiciones jurí
 
 *REFORMA VIGENTE.- Reformado por artículo séptimo del Decreto 3450, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5628 de fecha 2018/08/30. Vigencia 2018/08/31. Antes decía: Cuando las personas que laboren en las instituciones públicas y privadas contravengan los derechos de niñas, niños y adolescentes o incurran en actos contrarios al interés superior de la niñez, el Sistema DIF Morelos revocará la autorización y registrará la cancelación a que se refiere el artículo anterior; dando parte al Sistema Nacional DIF, a fin de evitar adopciones contrarias al interés superior de la niñez. Lo anterior, sin perjuicio de las sanciones previstas en las disposiciones jurídicas aplicables.*
 
-Cualquier persona podrá presentar una queja ante el Sistema DIF Morelos si considera que se actualizan los supuestos previstos en el primer párrafo de este artículo.
+*Cualquier persona podrá presentar una queja ante el Sistema DIF Morelos si considera que se actualizan los supuestos previstos en el primer párrafo de este artículo.*
 
 ###### Artículo 32.
 
@@ -682,7 +681,7 @@ Las autoridades estatales y municipales deberán reportar semestralmente a la In
 
 *REFORMA VIGENTE.- Reformado por artículo séptimo del Decreto 3450, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5628 de fecha 2018/08/30. Vigencia 2018/08/31. Antes decía: Las autoridades estatales y municipales deberán reportar semestralmente a la Instancia competente del Estado en materia de prevención y eliminación de la discriminación, las medidas de nivelación, medidas de inclusión y acciones afirmativas que adopten, para su registro y monitoreo, quien a su vez, deberá reportar al Consejo Nacional para Prevenir la Discriminación y al Sistema DIF Morelos.*
 
-Dichos reportes deberán desagregar la información, por lo menos, en razón de edad, sexo, escolaridad, entidad federativa y tipo de discriminación.
+*Dichos reportes deberán desagregar la información, por lo menos, en razón de edad, sexo, escolaridad, entidad federativa y tipo de discriminación.*
 
 ###### Artículo 39.
 
@@ -756,17 +755,17 @@ La Procuraduría de Protección Estatal o la Procuraduría de Protección Munici
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se adiciona la fracción VIII y un segundo párrafo, por ARTÍCULO ÚNICO del Decreto No. 621, publicado en el Periódico Oficial “Tierra y Libertad”, número 6515, de fecha 2026/01/21. Vigencia: 2026/01/22. Antes decía: Artículo \*43. …*
+*REFORMA VIGENTE.- Se adiciona la fracción VIII y un segundo párrafo, por ARTÍCULO ÚNICO del Decreto No. 621, publicado en el Periódico Oficial “Tierra y Libertad”, número 6515, de fecha 2026/01/21. Vigencia: 2026/01/22. Antes decía: Artículo 43. …*
 
-I. a la VII. …
+*I. a la VII. …*
 
-Las autoridades competentes deberán considerar la perspectiva de género en las situaciones de violencia.
+*Las autoridades competentes deberán considerar la perspectiva de género en las situaciones de violencia.*
 
-La legislación estatal y municipal deberá establecer las disposiciones que orientarán las políticas de prevención, protección, atención, sanción y erradicación de los supuestos a que se refieren las fracciones anteriores.
+*La legislación estatal y municipal deberá establecer las disposiciones que orientarán las políticas de prevención, protección, atención, sanción y erradicación de los supuestos a que se refieren las fracciones anteriores.*
 
-Las autoridades competentes, están obligadas a implementar medidas especiales para prevenir, sancionar y reparar las conductas previstas en este artículo para niñas, niños y adolescentes con discapacidad.
+*Las autoridades competentes, están obligadas a implementar medidas especiales para prevenir, sancionar y reparar las conductas previstas en este artículo para niñas, niños y adolescentes con discapacidad.*
 
-La Procuraduría de Protección Estatal o la Procuraduría de Protección Municipal correspondiente, en uso de las facultades y atribuciones que le confiere esta Ley y demás normativa aplicable, deberán denunciar de inmediato ante el Ministerio Público competente, los hechos que tengan de su conocimiento que presuman mendicidad ajena infantil. Para que, en su caso, sean investigados y sancionados conforme a lo establecido en la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las víctimas de estos Delitos.
+*La Procuraduría de Protección Estatal o la Procuraduría de Protección Municipal correspondiente, en uso de las facultades y atribuciones que le confiere esta Ley y demás normativa aplicable, deberán denunciar de inmediato ante el Ministerio Público competente, los hechos que tengan de su conocimiento que presuman mendicidad ajena infantil. Para que, en su caso, sean investigados y sancionados conforme a lo establecido en la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las víctimas de estos Delitos.*
 
 *REFORMA VIGENTE: Se reforma la fracción III del artículo 43, por ARTÍCULO ÚNICO dispositivo del Decreto No. 1725, publicado en el Periódico Oficial “Tierra y Libertad” No. 6345, de fecha 2024/09/018. Vigencia 2024/09/19. Artículo 43. …*
 
@@ -846,39 +845,39 @@ En todos los casos se respetará el derecho a la intimidad de niñas, niños y a
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado el párrafo inicial por artículo ÚNICO del Decreto No. 626, publicado en el Periódico Oficial “Tierra y Libertad”, número 6525, de fecha 2026/02/11. Vigencia: 2026/02/12. Antes decía: Artículo \*46. Niñas, niños y adolescentes tienen derecho a disfrutar del más alto nivel posible de salud, así como a recibir la prestación de servicios de atención médica gratuita y de calidad de conformidad con la legislación aplicable, con el fin de prevenir, proteger y restaurar su salud. Las autoridades estatales y municipales, en el ámbito de sus respectivas competencias, en relación con los derechos de niñas, niños y adolescentes, se coordinarán a fin de:*
+*REFORMA VIGENTE.- Reformado el párrafo inicial por artículo ÚNICO del Decreto No. 626, publicado en el Periódico Oficial “Tierra y Libertad”, número 6525, de fecha 2026/02/11. Vigencia: 2026/02/12. Antes decía: Artículo 46. Niñas, niños y adolescentes tienen derecho a disfrutar del más alto nivel posible de salud, así como a recibir la prestación de servicios de atención médica gratuita y de calidad de conformidad con la legislación aplicable, con el fin de prevenir, proteger y restaurar su salud. Las autoridades estatales y municipales, en el ámbito de sus respectivas competencias, en relación con los derechos de niñas, niños y adolescentes, se coordinarán a fin de:*
 
-I. a XX. …
+*I. a XX. …*
 
-…
+*…*
 
-…
+*…*
 
-…
+*…*
 
-*REFORMA VIGENTE.- Se reforma la fracción XVI, por ARTÍCULO SEGUNDO dispositivo del Decreto No. 224, publicado en el Periódico Oficial “Tierra y Libertad”, número 6431 Segunda Sección, de fecha 2025/05/28. Vigencia: 2025/04/08. Antes decía: Artículo \*46. …*
+*REFORMA VIGENTE.- Se reforma la fracción XVI, por ARTÍCULO SEGUNDO dispositivo del Decreto No. 224, publicado en el Periódico Oficial “Tierra y Libertad”, número 6431 Segunda Sección, de fecha 2025/05/28. Vigencia: 2025/04/08. Antes decía: Artículo 46. …*
 
-I. a la XV. …
+*I. a la XV. …*
 
-XVI. Establecer medidas tendentes a que en los servicios de salud se detecten y atiendan de manera especial los casos de niñas, niños y adolescentes con problemas de salud mental;
+*XVI. Establecer medidas tendentes a que en los servicios de salud se detecten y atiendan de manera especial los casos de niñas, niños y adolescentes con problemas de salud mental;*
 
-XVII. a la XX. …
+*XVII. a la XX. …*
 
-…
+*…*
 
-…
+*…*
 
-…
+*…*
 
-*REFORMA VIGENTE: Se reforma la se reforma la Fracción X del artículo 46 del presente ordenamiento, por ARTÍCULO ÚNICO dispositivo del Decreto No. 2370, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343 Tercera Sección, de fecha 2024/09/04. Vigencia 2024/09/05. Antes decía: Artículo \*46. …*
+*REFORMA VIGENTE: Se reforma la se reforma la Fracción X del artículo 46 del presente ordenamiento, por ARTÍCULO ÚNICO dispositivo del Decreto No. 2370, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343 Tercera Sección, de fecha 2024/09/04. Vigencia 2024/09/05. Antes decía: Artículo 46. …*
 
-I. a la IX. …
+*I. a la IX. …*
 
-X. Atender de manera especial las enfermedades respiratorias, renales, gastrointestinales, epidémicas, cáncer, VIH/SIDA y otras enfermedades de transmisión sexual e impulsar programas de prevención e información sobre éstas;
+*X. Atender de manera especial las enfermedades respiratorias, renales, gastrointestinales, epidémicas, cáncer, VIH/SIDA y otras enfermedades de transmisión sexual e impulsar programas de prevención e información sobre éstas;*
 
-XI. a la XVIII. …
+*XI. a la XVIII. …*
 
-XX. …
+*XX. …*
 
 *REFORMA VIGENTE: Se adiciona la fracción XX al artículo 46 del presente ordenamiento, por ARTÍCULO ÚNICO dispositivo del Decreto No. 2352, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343, de fecha 2024/09/04. Vigencia 2024/09/05.*
 
@@ -1022,31 +1021,31 @@ Las autoridades escolares, en el ámbito de su competencia, deberán adoptar med
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se adiciona un segundo párrafo, recorriéndose los subsecuentes por ARTÍCULO ÚNICO del Decreto No. 747, publicado en el Periódico Oficial “Tierra y Libertad”, número 6516, de fecha 2026/01/23. Vigencia: 2026/01/24. Antes decía: Artículo \*53. …*
+*REFORMA VIGENTE.- Se adiciona un segundo párrafo, recorriéndose los subsecuentes por ARTÍCULO ÚNICO del Decreto No. 747, publicado en el Periódico Oficial “Tierra y Libertad”, número 6516, de fecha 2026/01/23. Vigencia: 2026/01/24. Antes decía: Artículo 53. …*
 
-Quienes ejerzan la patria potestad, tutela o guarda y custodia, tendrán derecho a intervenir en la educación que habrá de darse a niñas, niños y adolescentes, en términos de lo previsto por el Código Familiar para el Estado Libre y Soberano de Morelos.
+*Quienes ejerzan la patria potestad, tutela o guarda y custodia, tendrán derecho a intervenir en la educación que habrá de darse a niñas, niños y adolescentes, en términos de lo previsto por el Código Familiar para el Estado Libre y Soberano de Morelos.*
 
-Los ascendientes, tutores y custodios tienen la obligación de preservar y exigir el cumplimiento de estos derechos y principios.
+*Los ascendientes, tutores y custodios tienen la obligación de preservar y exigir el cumplimiento de estos derechos y principios.*
 
-Las autoridades estatales y municipales, en el ámbito de sus respectivas competencias, garantizarán la consecución de una educación de calidad y la igualdad sustantiva en el acceso y permanencia en la misma, para lo cual deberán:
+*Las autoridades estatales y municipales, en el ámbito de sus respectivas competencias, garantizarán la consecución de una educación de calidad y la igualdad sustantiva en el acceso y permanencia en la misma, para lo cual deberán:*
 
-I. a la XXIV. …
+*I. a la XXIV. …*
 
-Las autoridades escolares, en el ámbito de su competencia, deberán adoptar medidas necesarias para garantizar la protección de los derechos de niñas, niños y adolescentes.
+*Las autoridades escolares, en el ámbito de su competencia, deberán adoptar medidas necesarias para garantizar la protección de los derechos de niñas, niños y adolescentes.*
 
 *OBSERVACIÓN GENERAL.- El Artículo Único del Decreto No. 747, menciona la reforma del segundo párrafo, recorriéndose los subsecuentes; sin embargo, se trata de una adición y no de una reforma. Sin que a la fecha exista fe de erratas al respecto.*
 
-*REFORMA VIGENTE.- Se adiciona una fracción XXIV, por ARTÍCULO TERCERO dispositivo del Decreto No. 224, publicado en el Periódico Oficial “Tierra y Libertad”, número 6431 Segunda Sección, de fecha 2025/05/28. Vigencia: 2025/04/08. Antes decía: Artículo \*53. …*
+*REFORMA VIGENTE.- Se adiciona una fracción XXIV, por ARTÍCULO TERCERO dispositivo del Decreto No. 224, publicado en el Periódico Oficial “Tierra y Libertad”, número 6431 Segunda Sección, de fecha 2025/05/28. Vigencia: 2025/04/08. Antes decía: Artículo 53. …*
 
-…
+*…*
 
-…
+*…*
 
-…
+*…*
 
-I. a la XXIII. …
+*I. a la XXIII. …*
 
-…
+*…*
 
 *REFORMA VIGENTE: Se reforma la fracción XIX del artículo 53 del presente ordenamiento, por ARTÍCULO ÚNICO dispositivo Decreto No. 2376, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343 Tercera Sección, de fecha 2024/09/04. Vigencia 2024/09/05. Artículo 53. …*
 
@@ -1398,11 +1397,11 @@ XVI. Proporcionar en las resoluciones o sentencias que pongan fin a los procedim
 
 *REFORMA VIGENTE: Se reforman las fracciones XII y XIII y se adiciona una última fracción al artículo 77 del presente ordenamiento, por dispositivo TERCERO del Decreto No. 2372, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343 Tercera Sección, de fecha 2024/09/04. Vigencia 2024/09/05. Antes decía: Artículo 77. …*
 
-I. a la XI. …
+*I. a la XI. …*
 
-XII. Ajustarse al tiempo de participación máximo para la intervención de niñas, niños o adolescentes durante las audiencias y la sustanciación de los procedimientos de conformidad con los principios de autonomía progresiva y celeridad procesal, y
+*XII. Ajustarse al tiempo de participación máximo para la intervención de niñas, niños o adolescentes durante las audiencias y la sustanciación de los procedimientos de conformidad con los principios de autonomía progresiva y celeridad procesal, y*
 
-XIII. Implementar medidas para proteger a niñas, niños o adolescentes de sufrimientos durante su participación y garantizar el resguardo de su intimidad y datos personales.
+*XIII. Implementar medidas para proteger a niñas, niños o adolescentes de sufrimientos durante su participación y garantizar el resguardo de su intimidad y datos personales.*
 
 ###### Artículo 78.
 
@@ -1442,11 +1441,11 @@ VII. Garantizar que la comunicación de la información dirigida a las niñas, n
 
 *REFORMA VIGENTE: Se reforman las fracciones V y VI y se adiciona una última fracción al artículo 80 del presente ordenamiento, por dispositivo CUARTO del Decreto No. 2372, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343 Tercera Sección, de fecha 2024/09/04. Vigencia 2024/09/05. Antes decía: Artículo 80. …*
 
-I. a la IV. …
+*I. a la IV. …*
 
-V. Tener acceso gratuito a asistencia jurídica, psicológica y cualquier otra necesaria atendiendo a las características del caso, a fin de salvaguardar sus derechos, en términos de las disposiciones aplicables, y
+*V. Tener acceso gratuito a asistencia jurídica, psicológica y cualquier otra necesaria atendiendo a las características del caso, a fin de salvaguardar sus derechos, en términos de las disposiciones aplicables, y*
 
-VI. Adoptar las medidas necesarias para evitar la revictimización de niñas, niños y adolescentes que presuntamente son víctimas de la comisión de un delito o violación a sus derechos humanos.
+*VI. Adoptar las medidas necesarias para evitar la revictimización de niñas, niños y adolescentes que presuntamente son víctimas de la comisión de un delito o violación a sus derechos humanos.*
 
 ###### Artículo 81.
 
@@ -1472,7 +1471,7 @@ Tratándose de niñas, niños o adolescentes acompañados, podrán alojarse con 
 
 *REFORMA VIGENTE.- Reformado por artículo tercero del Decreto No. 242, publicado en el Periódico Oficial “Tierra y Libertad” No. 5707, de fecha 2019/05/22. Vigencia: 2019/05/23. Antes decía: Para garantizar la protección integral de los derechos, la Fiscalía, a través de la Procuraduría y, en su caso, los Sistemas DIF Municipales, habilitarán espacios de alojamiento o Centros de Asistencia para recibir a niñas, niños y adolescentes migrantes.*
 
-Los espacios de alojamiento de niñas, niños y adolescentes migrantes, respetarán el principio de separación y el derecho a la unidad familiar, de modo tal que si se trata de niñas, niños o adolescentes no acompañados o separados, deberán alojarse en sitios distintos al que corresponde a las personas adultas. Tratándose de niñas, niños o adolescentes acompañados, podrán alojarse con sus familiares, salvo que lo más conveniente sea la separación de éstos en aplicación del principio del interés superior de la niñez.
+*Los espacios de alojamiento de niñas, niños y adolescentes migrantes, respetarán el principio de separación y el derecho a la unidad familiar, de modo tal que si se trata de niñas, niños o adolescentes no acompañados o separados, deberán alojarse en sitios distintos al que corresponde a las personas adultas. Tratándose de niñas, niños o adolescentes acompañados, podrán alojarse con sus familiares, salvo que lo más conveniente sea la separación de éstos en aplicación del principio del interés superior de la niñez.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo séptimo del Decreto 3450, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5628 de fecha 2018/08/30. Vigencia 2018/08/31. Antes decía: Para garantizar la protección integral de los derechos, el Sistema DIF Morelos y, en su caso, los Sistemas DIF Municipales, así como la Fiscalía General del Estado de Morelos, habilitarán espacios de alojamiento o Centros de Asistencia para recibir a niñas, niños y adolescentes migrantes.*
 
@@ -1502,7 +1501,7 @@ La Fiscalía, a través de la Procuraduría, en coordinación con las institucio
 
 *REFORMA VIGENTE.- Reformado el párrafo primero por artículo séptimo del Decreto 3450, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5628 de fecha 2018/08/30. Vigencia 2018/08/31. Antes decía: En caso de que el Sistema DIF Morelos o los sistemas DIF municipales identifiquen, mediante una evaluación inicial, a niñas, niños o adolescentes extranjeros que sean susceptibles de reconocimiento de condición de refugiado o de asilo, lo comunicarán al Instituto Nacional de Migración a fin de adoptar medidas de protección especial.*
 
-El Sistema DIF Morelos, en coordinación con las instituciones competentes, realizará una evaluación inicial con garantías de seguridad y privacidad, con el fin de proporcionarles el tratamiento adecuado e individualizado que sea necesario mediante la adopción de medidas de protección especial.
+*El Sistema DIF Morelos, en coordinación con las instituciones competentes, realizará una evaluación inicial con garantías de seguridad y privacidad, con el fin de proporcionarles el tratamiento adecuado e individualizado que sea necesario mediante la adopción de medidas de protección especial.*
 
 ###### Artículo 86.
 
@@ -1536,11 +1535,11 @@ VIII. Tomar en consideración su opinión y preferencias para la toma de decisio
 
 *REFORMA VIGENTE: Se adiciona la fracción IV del artículo 86 bis, por ARTICULO ÚNICO dispositivo del Decreto No. 1182, publicado en el Periódico Oficial “Tierra y Libertad”, número 6611, de fecha 2026/10/07. Vigencia 2026/10/08. Antes decía: Artículo 86 Bis. …*
 
-I a III…
+*I a III…*
 
-IV. Propiciar un entorno afectivo, comprensivo y sin violencia adecuado para el libre desarrollo de su personalidad;
+*IV. Propiciar un entorno afectivo, comprensivo y sin violencia adecuado para el libre desarrollo de su personalidad;*
 
-V a VII…
+*V a VII…*
 
 *REFORMA VIGENTE: Se adiciona el artículo 86 Bis del presente ordenamiento, por ARTÍCULO ÚNICO dispositivo del Decreto No. 2352, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343, de fecha 2024/09/04. Vigencia 2024/09/05.*
 
@@ -1560,7 +1559,7 @@ Quienes ejerzan la patria potestad, tutela guardia y custodia darán cumplimient
 
 *REFORMA VIGENTE: Se reforma la actual denominación del capítulo único del libro Tercero, para ser capítulo primero, por ARTÍCULO NOVENO dispositivo del Decreto No. 2352, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343, de fecha 2024/09/04. Vigencia 2024/09/05. Antes decía: TÍTULO TERCERO*
 
-De las Obligaciones
+*De las Obligaciones*
 
 #### Capítulo Único · …
 
@@ -1580,19 +1579,19 @@ III. Que quienes tengan trato con niñas, niños y adolescentes se abstengan de 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma la fracción III, por ARTÍCULO ÚNICO del Decreto No. 621, publicado en el Periódico Oficial “Tierra y Libertad”, número 6515, de fecha 2026/01/21. Vigencia: 2026/01/22. Antes decía: Artículo \*88. …*
+*REFORMA VIGENTE.- Se reforma la fracción III, por ARTÍCULO ÚNICO del Decreto No. 621, publicado en el Periódico Oficial “Tierra y Libertad”, número 6515, de fecha 2026/01/21. Vigencia: 2026/01/22. Antes decía: Artículo 88. …*
 
-I. y II. …
+*I. y II. …*
 
-III. Que quienes tengan trato con niñas, niños y adolescentes se abstengan de ejercer cualquier tipo de violencia en su contra, en particular el castigo corporal.
+*III. Que quienes tengan trato con niñas, niños y adolescentes se abstengan de ejercer cualquier tipo de violencia en su contra, en particular el castigo corporal.*
 
 *REFORMA VIGENTE: Se reforman las fracciones I y II del artículo 88 del presente ordenamiento, por ARTÍCULO ÚNICO dispositivo del Decreto No. 2366, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343 Segunda Sección, de fecha 2024/09/04. Vigencia 2024/09/05. Antes decía: Artículo 48. Niñas, niños y adolescentes tienen derecho a vivir una vida libre de toda forma de violencia y a que se resguarde su integridad personal, a fin de lograr las mejores condiciones de bienestar y el libre desarrollo de su personalidad. Antes decía: Artículo 88. …*
 
-I. Que quienes ejerzan la patria potestad, tutela o guarda y custodia de niñas, niños y adolescentes, los cuiden y atiendan; protejan contra toda forma de abuso; los traten con respeto a su dignidad y orienten, a fin de que conozcan sus derechos, aprendan a defenderlos y a respetar los de otras personas;
+*I. Que quienes ejerzan la patria potestad, tutela o guarda y custodia de niñas, niños y adolescentes, los cuiden y atiendan; protejan contra toda forma de abuso; los traten con respeto a su dignidad y orienten, a fin de que conozcan sus derechos, aprendan a defenderlos y a respetar los de otras personas;*
 
-II. Que la directiva y personal de instituciones de salud, asistencia social, académicas, deportivas, religiosas o de cualquier otra índole, se abstengan de ejercer cualquier forma de violencia, maltrato, perjuicio, agresión, daño, abuso, acoso y explotación en contra de niñas, niños o adolescentes, y que formulen programas e impartan cursos de formación permanente para prevenirlas y erradicarlas, y
+*II. Que la directiva y personal de instituciones de salud, asistencia social, académicas, deportivas, religiosas o de cualquier otra índole, se abstengan de ejercer cualquier forma de violencia, maltrato, perjuicio, agresión, daño, abuso, acoso y explotación en contra de niñas, niños o adolescentes, y que formulen programas e impartan cursos de formación permanente para prevenirlas y erradicarlas, y*
 
-III. …
+*III. …*
 
 ###### Artículo 89.
 
@@ -1790,11 +1789,11 @@ XXVI. Garantizar que niñas, niños y adolescentes tengan acceso a agua potable 
 
 *REFORMA VIGENTE.- Se reforma el artículo 93, adicionando la fracción XXIV, recorriéndose en su orden las subsecuentes fracciones, por ARTÍCULO CUARTO dispositivo del Decreto No. 224, publicado en el Periódico Oficial “Tierra y Libertad”, número 6431 Segunda Sección, de fecha 2025/05/28. Vigencia: 2025/04/08. Antes decía: Artículo 93. …*
 
-I. a la XXIII. …
+*I. a la XXIII. …*
 
-XXIV. Desarrollar todos los mecanismos necesarios para el cumplimiento de la presente Ley, y
+*XXIV. Desarrollar todos los mecanismos necesarios para el cumplimiento de la presente Ley, y*
 
-XXV. Garantizar que niñas, niños y adolescentes tengan acceso a agua potable para su consumo e higiene.
+*XXV. Garantizar que niñas, niños y adolescentes tengan acceso a agua potable para su consumo e higiene.*
 
 ###### Artículo 94.
 
@@ -1834,11 +1833,11 @@ XV. Cualquier otra prevista para el cumplimiento de esta Ley.
 
 *REFORMA VIGENTE: Se reforma la fracción XIII y se adiciona la fracción XIV recorriéndose las subsecuentes del artículo 94 del presente ordenamiento, por ARTÍCULO ÚNICO dispositivo del Decreto No. 2366, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343 Segunda Sección, de fecha 2024/09/04. Vigencia 2024/09/05. Antes decía: Artículo 94. …*
 
-I. a la XII. …
+*I. a la XII. …*
 
-XIII. Impulsar reformas, en el ámbito de su competencia, para el cumplimiento de los objetivos de la presente Ley, y
+*XIII. Impulsar reformas, en el ámbito de su competencia, para el cumplimiento de los objetivos de la presente Ley, y*
 
-XIV. Adoptar medidas apropiadas para desarrollar programas para las enseñanzas de una crianza positiva, con el fin de erradicar el castigo corporal, humillante o denigrante; y
+*XIV. Adoptar medidas apropiadas para desarrollar programas para las enseñanzas de una crianza positiva, con el fin de erradicar el castigo corporal, humillante o denigrante; y*
 
 ###### Artículo 95.
 
@@ -1906,9 +1905,9 @@ Para la debida determinación, coordinación de la ejecución y seguimiento de l
 
 *REFORMA VIGENTE.- Reformado por artículo tercero del Decreto No. 242, publicado en el Periódico Oficial “Tierra y Libertad” No. 5707, de fecha 2019/05/22. Vigencia: 2019/05/23. Antes decía: Para una efectiva protección y restitución de los derechos de niñas, niños y adolescentes, la Fiscalía General del Estado de Morelos tendrá adscrita a la Procuraduría de Protección Estatal.*
 
-En el ejercicio de sus funciones, la Procuraduría de Protección Estatal podrá solicitar el auxilio de autoridades de los tres órdenes de gobierno, las que estarán obligadas a proporcionarlo de conformidad con las disposiciones aplicables.
+*En el ejercicio de sus funciones, la Procuraduría de Protección Estatal podrá solicitar el auxilio de autoridades de los tres órdenes de gobierno, las que estarán obligadas a proporcionarlo de conformidad con las disposiciones aplicables.*
 
-Para la debida determinación, coordinación de la ejecución y seguimiento de las medidas de protección integral y restitución de los derechos de niñas, niños y adolescentes, la Procuraduría de Protección Estatal deberá establecer contacto y trabajar conjuntamente con las autoridades administrativas de asistencia social, de servicios de salud, de educación, de protección social, de cultura, deporte y con todas aquellas con las que sea necesario para garantizar los derechos de niñas, niños y adolescentes.
+*Para la debida determinación, coordinación de la ejecución y seguimiento de las medidas de protección integral y restitución de los derechos de niñas, niños y adolescentes, la Procuraduría de Protección Estatal deberá establecer contacto y trabajar conjuntamente con las autoridades administrativas de asistencia social, de servicios de salud, de educación, de protección social, de cultura, deporte y con todas aquellas con las que sea necesario para garantizar los derechos de niñas, niños y adolescentes.*
 
 *REFORMA SIN VIGENCIA- Reformado el primer párrafo, por artículo tercero del Decreto No. 3248, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5611 Alcance, de fecha 2018/07/11. Vigencia: 2018/07/12. Antes decía: Para una efectiva protección y restitución de los derechos de niñas, niños y adolescentes, el Sistema DIF Morelos tendrá adscrita la Procuraduría de Protección Estatal.*
 
@@ -1974,21 +1973,21 @@ XVI. Las demás que les confieran.
 
 *REFORMA VIGENTE.- Reformado por artículo tercero del Decreto No. 242, publicado en el Periódico Oficial “Tierra y Libertad” No. 5707, de fecha 2019/05/22. Vigencia: 2019/05/23. Antes decía: I. Procurar la protección integral de niñas, niños y adolescentes que prevé la Constitución Política de los Estados Unidos Mexicanos, los tratados internacionales, la Constitución Política del Estado Libre y Soberano de Morelos, esta Ley y las demás disposiciones aplicables. Dicha protección integral deberá abarcar, por lo menos:*
 
-a) Atención médica y psicológica;
+*a) Atención médica y psicológica;*
 
-b) Seguimiento a las actividades académicas y entorno social y cultural, y
+*b) Seguimiento a las actividades académicas y entorno social y cultural, y*
 
-c) La inclusión, en su caso, de quienes ejerzan la patria potestad, tutela o guarda y custodia de niñas, niños y adolescentes en las medidas de rehabilitación y asistencia.
+*c) La inclusión, en su caso, de quienes ejerzan la patria potestad, tutela o guarda y custodia de niñas, niños y adolescentes en las medidas de rehabilitación y asistencia.*
 
 *OBSERVACIÓN GENERAL.- Dentro del cuerpo del Decreto No. 242, únicamente se modifica la fracción I, con sus respectivos incisos a), b) y c), máxime cuando el artículo tercero del citado Decreto no señala de manera precisa las disposiciones jurídicas a modificar. No encontrándose fe de erratas a la fecha.*
 
 *REFORMA SIN VIGENCIA.- Reformada la fracción I, por artículo tercero del Decreto No. 3248, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5611 Alcance, de fecha 2018/07/11. Vigencia: 2018/07/12. Antes decía: I. Procurar la protección integral de niñas, niños y adolescentes que prevé la Constitución Política de los Estados Unidos Mexicanos, los tratados internacionales, la Constitución Política del Estado Libre y Soberano de Morelos, esta Ley y las demás disposiciones aplicables. Dicha protección integral deberá abarcar, por lo menos:*
 
-a) Atención médica y psicológica;
+*a) Atención médica y psicológica;*
 
-b) Seguimiento a las actividades académicas y entorno social y cultural, y
+*b) Seguimiento a las actividades académicas y entorno social y cultural, y*
 
-c) La inclusión, en su caso, de quienes ejerzan la patria potestad, tutela o guarda y custodia de niñas, niños y adolescentes en las medidas de rehabilitación y asistencia;
+*c) La inclusión, en su caso, de quienes ejerzan la patria potestad, tutela o guarda y custodia de niñas, niños y adolescentes en las medidas de rehabilitación y asistencia;*
 
 ###### Artículo 99.
 
@@ -2102,93 +2101,93 @@ La Presidencia del Sistema podrá invitar a las sesiones respectivas a represent
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 1125, publicado en el Periódico Oficial “Tierra y Libertad”, número 6558, de fecha 2026/05/13. Vigencia: 2026/05/14. Antes decía: Artículo \*101.- El Sistema de Protección Local estará conformado por las personas titulares de las siguientes dependencias y secretarías:*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 1125, publicado en el Periódico Oficial “Tierra y Libertad”, número 6558, de fecha 2026/05/13. Vigencia: 2026/05/14. Antes decía: Artículo 101.- El Sistema de Protección Local estará conformado por las personas titulares de las siguientes dependencias y secretarías:*
 
-I.-EI Gobernador o Gobernadora del Estado, quien lo presidirá;
+*I.-EI Gobernador o Gobernadora del Estado, quien lo presidirá;*
 
-II .- La Secretaría de Gobierno;
+*II .- La Secretaría de Gobierno;*
 
-III.- La Secretaría de Hacienda;
+*III.- La Secretaría de Hacienda;*
 
-IV.- La Secretaría de Desarrollo Social;
+*IV.- La Secretaría de Desarrollo Social;*
 
-V.-La Secretaría de Educación;
+*V.-La Secretaría de Educación;*
 
-VI.-La Secretaría de Salud;
+*VI.-La Secretaría de Salud;*
 
-VII.-La Secretaría de Desarrollo Económico y del Trabajo;
+*VII.-La Secretaría de Desarrollo Económico y del Trabajo;*
 
-VIII.- La Dirección General del Sistema Estatal para el Desarrollo Integral de la Familia;
+*VIII.- La Dirección General del Sistema Estatal para el Desarrollo Integral de la Familia;*
 
-IX.- La Presidencia del Sistema Estatal para el Desarrollo Integral de la Familia;
+*IX.- La Presidencia del Sistema Estatal para el Desarrollo Integral de la Familia;*
 
-X.-La Procuraduría de Protección de Niñas, Niños, Adolescentes y la Familia;
+*X.-La Procuraduría de Protección de Niñas, Niños, Adolescentes y la Familia;*
 
-XI.-Los Ayuntamientos del Estado;
+*XI.-Los Ayuntamientos del Estado;*
 
-XII.-La Fiscalía General del Estado;
+*XII.-La Fiscalía General del Estado;*
 
-XIII.-La Comisión de Derechos Humanos del Estado;
+*XIII.-La Comisión de Derechos Humanos del Estado;*
 
-XIV.-La Secretaría Ejecutiva, la cual estará representada por la o el servidor público que para tal efecto designe la Presidencia de dicho Sistema, quien intervendrá con voz, pero sin voto;
+*XIV.-La Secretaría Ejecutiva, la cual estará representada por la o el servidor público que para tal efecto designe la Presidencia de dicho Sistema, quien intervendrá con voz, pero sin voto;*
 
-XV.-Dos representantes de la sociedad civil, dos niñas o niños, y dos adolescentes, que serán nombradas por el Sistema DIF Morelos, previa convocatoria.
+*XV.-Dos representantes de la sociedad civil, dos niñas o niños, y dos adolescentes, que serán nombradas por el Sistema DIF Morelos, previa convocatoria.*
 
-Serán invitadas permanentes a las sesiones del Sistema de Protección Local, las personas titulares de las Presidencias de la Mesa Directiva del Congreso del Estado y del Tribunal Superior de Justicia del Estado, quienes intervendrán con voz, pero sin voto.
+*Serán invitadas permanentes a las sesiones del Sistema de Protección Local, las personas titulares de las Presidencias de la Mesa Directiva del Congreso del Estado y del Tribunal Superior de Justicia del Estado, quienes intervendrán con voz, pero sin voto.*
 
-Serán invitadas permanentes a las sesiones del Sistema de Protección Local,las personas titulares de las Presidencias de la Mesa Directiva del Congreso del Estado y del Tribunal Superior de Justicia del Estado, quienes intervendrán con voz, pero sin voto.
+*Serán invitadas permanentes a las sesiones del Sistema de Protección Local,las personas titulares de las Presidencias de la Mesa Directiva del Congreso del Estado y del Tribunal Superior de Justicia del Estado, quienes intervendrán con voz, pero sin voto.*
 
-La persona titular de la Secretaría de Gobierno podrá suplir al Gobernador o Gobernadora, y las demás personas integrantes del Sistema de Protección Local nombrarán a una persona suplente, quienes deberán tener el nivel de una persona titular de una subsecretaría o su equivalente.
+*La persona titular de la Secretaría de Gobierno podrá suplir al Gobernador o Gobernadora, y las demás personas integrantes del Sistema de Protección Local nombrarán a una persona suplente, quienes deberán tener el nivel de una persona titular de una subsecretaría o su equivalente.*
 
-La Presidencia del Sistema podrá invitar a las sesiones respectivas a representantes de otras dependencias y entidades de la Administración Pública, de los órganos con autonomía constitucional, o a especialistas en la materia que se consideren apropiados, según la naturaleza de los asuntos a tratar, quien intervendrán con voz, pero sin voto.
+*La Presidencia del Sistema podrá invitar a las sesiones respectivas a representantes de otras dependencias y entidades de la Administración Pública, de los órganos con autonomía constitucional, o a especialistas en la materia que se consideren apropiados, según la naturaleza de los asuntos a tratar, quien intervendrán con voz, pero sin voto.*
 
-*REFORMA VIGENTE: Se reforma el artículo 101 del presente ordenamiento, por ARTÍCULO ÚNICO dispositivo del Decreto No. 2377, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343 Tercera Sección, de fecha 2024/09/04. Vigencia 2024/09/05. Antes decía: Artículo \*101. El Sistema de Protección Local estará conformado por:*
+*REFORMA VIGENTE: Se reforma el artículo 101 del presente ordenamiento, por ARTÍCULO ÚNICO dispositivo del Decreto No. 2377, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343 Tercera Sección, de fecha 2024/09/04. Vigencia 2024/09/05. Antes decía: Artículo 101. El Sistema de Protección Local estará conformado por:*
 
-I. El Gobernador del Estado, quien lo presidirá;
+*I. El Gobernador del Estado, quien lo presidirá;*
 
-II. El Secretario de Gobierno;
+*II. El Secretario de Gobierno;*
 
-III. El Secretario de Hacienda;
+*III. El Secretario de Hacienda;*
 
-IV. El Secretario del Desarrollo Social;
+*IV. El Secretario del Desarrollo Social;*
 
-V. El Secretario de Educación;
+*V. El Secretario de Educación;*
 
-VI. El Secretario de Salud;
+*VI. El Secretario de Salud;*
 
-VII. El Secretario del Trabajo, y
+*VII. El Secretario del Trabajo, y*
 
-VIII. El Director del Sistema DIF Morelos.
+*VIII. El Director del Sistema DIF Morelos.*
 
-IX. El Presidente del Sistema DIF Morelos
+*IX. El Presidente del Sistema DIF Morelos*
 
-X. El Procurador de Protección Estatal
+*X. El Procurador de Protección Estatal*
 
-XI. Los Presidentes Municipales
+*XI. Los Presidentes Municipales*
 
-XII. El Fiscal General del Estado
+*XII. El Fiscal General del Estado*
 
-XIII. El Presidente de la Comisión de Derechos Humanos del Estado
+*XIII. El Presidente de la Comisión de Derechos Humanos del Estado*
 
-XIV. Secretario Ejecutivo, el cual estará representado por el funcionario público, que para tal efecto designe el Presidente de dicho sistema, el cual intervendrá a voz pero no ha voto.
+*XIV. Secretario Ejecutivo, el cual estará representado por el funcionario público, que para tal efecto designe el Presidente de dicho sistema, el cual intervendrá a voz pero no ha voto.*
 
-XV. Dos ciudadanos de la sociedad civil, dos niños y dos adolescentes, que serán nombrados por el Sistema DIF Morelos, previa convocatoria.
+*XV. Dos ciudadanos de la sociedad civil, dos niños y dos adolescentes, que serán nombrados por el Sistema DIF Morelos, previa convocatoria.*
 
-Serán invitados permanentes a las sesiones del Sistema de Protección Local, la o el Presidente de la Mesa Directiva del Congreso del Estado, la o el Presidente del Tribunal Superior de Justicia en el Estado y la o el Magistrado titular del Tribunal Unitario de Justicia Penal para Adolescentes del Estado de Morelos, quienes intervendrán con voz pero sin voto.
+*Serán invitados permanentes a las sesiones del Sistema de Protección Local, la o el Presidente de la Mesa Directiva del Congreso del Estado, la o el Presidente del Tribunal Superior de Justicia en el Estado y la o el Magistrado titular del Tribunal Unitario de Justicia Penal para Adolescentes del Estado de Morelos, quienes intervendrán con voz pero sin voto.*
 
-El gobernador podrá ser suplido por el Secretario de Gobierno, y los demás integrantes del Sistema de Protección Local nombrarán un suplente que deberá tener el nivel de subsecretario o equivalente.
+*El gobernador podrá ser suplido por el Secretario de Gobierno, y los demás integrantes del Sistema de Protección Local nombrarán un suplente que deberá tener el nivel de subsecretario o equivalente.*
 
-El Presidente del Sistema podrá invitar a las sesiones respectivas a representantes de otras dependencias y entidades de la Administración Pública, de los órganos con autonomía constitucional, o el especialista en la materia que se considere apropiado, según la naturaleza de los asuntos a tratar, quienes intervendrán con voz pero sin voto.
+*El Presidente del Sistema podrá invitar a las sesiones respectivas a representantes de otras dependencias y entidades de la Administración Pública, de los órganos con autonomía constitucional, o el especialista en la materia que se considere apropiado, según la naturaleza de los asuntos a tratar, quienes intervendrán con voz pero sin voto.*
 
 *REFORMA SIN VIGENCIA: Se reforma el párrafo segundo del artículo 101 del presente ordenamiento, por ARTÍCULO ÚNICO dispositivo del Decreto No. 2369, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343 Segunda Sección, de fecha 2024/09/04. Vigencia 2024/09/05. Antes decía: Artículo 101.- …*
 
-I. a la XV. …
+*I. a la XV. …*
 
-Serán invitados permanentes a las sesiones del Sistema de Protección Local, el Presidente de la Mesa Directiva del Congreso del Estado y el Presidente del Tribunal Superior de Justicia en el Estado, legalmente constituidas, quienes intervendrán con voz pero sin voto.
+*Serán invitados permanentes a las sesiones del Sistema de Protección Local, el Presidente de la Mesa Directiva del Congreso del Estado y el Presidente del Tribunal Superior de Justicia en el Estado, legalmente constituidas, quienes intervendrán con voz pero sin voto.*
 
-…
+*…*
 
-…
+*…*
 
 ###### Artículo 102.
 
@@ -2252,7 +2251,7 @@ V. No haber sido sentenciado por delito doloso o inhabilitado como servidor púb
 
 *REFORMA VIGENTE: Se reforma el artículo 105 del presente ordenamiento, por ARTÍCULO ÚNICO dispositivo del Decreto No. 2377, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343 Tercera Sección, de fecha 2024/09/04. Vigencia 2024/09/05. Antes decía: Artículo 105. El titular de la Secretaría Ejecutiva será nombrado y removido libremente por el Presidente del Sistema y deberá cumplir con los siguientes requisitos:*
 
-I. a la V. …
+*I. a la V. …*
 
 #### Capítulo Cuarto · Del Programa de Protección de Niñas, Niños y Adolescentes del Estado de Morelos
 
@@ -2344,9 +2343,9 @@ No se considerarán como negación al ejercicio de un derecho las molestias que 
 
 *NOTAS:*
 
-*REFORMA VIGENTE: Se reforma el artículo 111 del presente ordenamiento, por ARTÍCULO ÚNICO dispositivo del Decreto No. 2377, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343 Tercera Sección, de fecha 2024/09/04. Vigencia 2024/09/05. Antes decía: Artículo \*111. Los servidores públicos estatales y municipales, personal de instituciones de salud, educación, deportivas o culturales, empleados o trabajadores de establecimientos sujetos al control, administración o coordinación de aquéllas que, en el ejercicio de sus funciones o actividades o con motivo de ellas, indebidamente impidan el ejercicio de algún derecho o nieguen la prestación del servicio al que están obligados a alguna niña, niño o adolescente, serán sujetos a las sanciones administrativas y demás que resulten aplicables, en términos de las disposiciones correspondientes.*
+*REFORMA VIGENTE: Se reforma el artículo 111 del presente ordenamiento, por ARTÍCULO ÚNICO dispositivo del Decreto No. 2377, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343 Tercera Sección, de fecha 2024/09/04. Vigencia 2024/09/05. Antes decía: Artículo 111. Los servidores públicos estatales y municipales, personal de instituciones de salud, educación, deportivas o culturales, empleados o trabajadores de establecimientos sujetos al control, administración o coordinación de aquéllas que, en el ejercicio de sus funciones o actividades o con motivo de ellas, indebidamente impidan el ejercicio de algún derecho o nieguen la prestación del servicio al que están obligados a alguna niña, niño o adolescente, serán sujetos a las sanciones administrativas y demás que resulten aplicables, en términos de las disposiciones correspondientes.*
 
-…
+*…*
 
 ###### Artículo 112.
 
@@ -2364,21 +2363,21 @@ V. Las demás contravenciones a lo dispuesto en esta Ley, competencia del orden 
 
 *NOTAS:*
 
-*REFORMA VIGENTE: Se reforman las fracciones I y II del artículo 112 del presente ordenamiento, por ARTÍCULO ÚNICO dispositivo del Decreto No. 2377, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343 Tercera Sección, de fecha 2024/09/04. Vigencia 2024/09/05. Antes decía: Artículo \*112. Constituyen infracciones a la presente Ley:*
+*REFORMA VIGENTE: Se reforman las fracciones I y II del artículo 112 del presente ordenamiento, por ARTÍCULO ÚNICO dispositivo del Decreto No. 2377, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343 Tercera Sección, de fecha 2024/09/04. Vigencia 2024/09/05. Antes decía: Artículo 112. Constituyen infracciones a la presente Ley:*
 
-I. Respecto de servidores públicos estatales y municipales, personal de instituciones de salud, educación, deportivas o culturales, empleados o trabajadores de establecimientos sujetos al control, administración o coordinación de aquéllas, así como centros de asistencia social o de cualquier otra índole de jurisdicción estatal o municipal, cuando en el ejercicio de sus funciones o actividades o con motivo de ellas conozcan de la violación de algún derecho a alguna niña, niño o adolescente e indebidamente se abstengan de hacerlo del conocimiento de la autoridad competente en contravención a lo dispuesto en el artículo 12 de esta Ley y demás ordenamientos aplicables;
+*I. Respecto de servidores públicos estatales y municipales, personal de instituciones de salud, educación, deportivas o culturales, empleados o trabajadores de establecimientos sujetos al control, administración o coordinación de aquéllas, así como centros de asistencia social o de cualquier otra índole de jurisdicción estatal o municipal, cuando en el ejercicio de sus funciones o actividades o con motivo de ellas conozcan de la violación de algún derecho a alguna niña, niño o adolescente e indebidamente se abstengan de hacerlo del conocimiento de la autoridad competente en contravención a lo dispuesto en el artículo 12 de esta Ley y demás ordenamientos aplicables;*
 
-II. Respecto de servidores públicos estatales y municipales, personal de instituciones de salud, educación, deportivas o culturales, empleados o trabajadores de establecimientos sujetos al control, administración o coordinación de aquéllas, así como centros de asistencia social o de cualquier otra índole de jurisdicción estatal o municipal, propicien, toleren o se abstengan de impedir, cualquier tipo de abuso, acoso, agresión, daño, intimidación, violencia, maltrato o perjuicio de que tengan conocimiento, en contra de niñas, niños y adolescentes;
+*II. Respecto de servidores públicos estatales y municipales, personal de instituciones de salud, educación, deportivas o culturales, empleados o trabajadores de establecimientos sujetos al control, administración o coordinación de aquéllas, así como centros de asistencia social o de cualquier otra índole de jurisdicción estatal o municipal, propicien, toleren o se abstengan de impedir, cualquier tipo de abuso, acoso, agresión, daño, intimidación, violencia, maltrato o perjuicio de que tengan conocimiento, en contra de niñas, niños y adolescentes;*
 
-III. a la V. …
+*III. a la V. …*
 
 *REFORMA VIGENTE: Se reforma la fracción III y se adiciona la fracción V del artículo 112, por ARTÍCULO NOVENO dispositivo del Decreto No. 2352, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343, de fecha 2024/09/04. Vigencia 2024/09/05. Antes decía: Artículo 112. …*
 
-I. a la II. …
+*I. a la II. …*
 
-III. Respecto de profesionales en trabajo social o psicología que intervengan en procedimientos de adopción que no cuenten con la autorización del Sistema DIF Morelos, en los casos competencia de dicho Sistema, y
+*III. Respecto de profesionales en trabajo social o psicología que intervengan en procedimientos de adopción que no cuenten con la autorización del Sistema DIF Morelos, en los casos competencia de dicho Sistema, y*
 
-IV. …
+*IV. …*
 
 ###### Artículo 113.
 
@@ -2388,13 +2387,13 @@ A quienes incurran en las infracciones previstas en las fracciones I, II, III y 
 
 *REFORMA VIGENTE: Se reforma el artículo 113, por ARTÍCULO NOVENO dispositivo del Decreto No. 2352, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343, de fecha 2024/09/04. Vigencia 2024/09/05. Antes decía: Artículo 113. A quienes incurran en las infracciones previstas en las fracciones I, II y III del artículo anterior, se les impondrá multa de hasta mil quinientas veces el valor diario de la Unidad de Medida y Actualización vigente al momento de realizarse la conducta sancionada.*
 
-En casos de reincidencia, la multa podrá aplicarse hasta por el doble de lo previsto en este artículo. Se considerará reincidente al que:
+*En casos de reincidencia, la multa podrá aplicarse hasta por el doble de lo previsto en este artículo. Se considerará reincidente al que:*
 
-a) Habiendo incurrido en una infracción que haya sido sancionada, realice otra violación del mismo precepto de esta Ley;
+*a) Habiendo incurrido en una infracción que haya sido sancionada, realice otra violación del mismo precepto de esta Ley;*
 
-b) Al inicio del segundo o ulterior procedimiento exista resolución previa que haya causado estado, y
+*b) Al inicio del segundo o ulterior procedimiento exista resolución previa que haya causado estado, y*
 
-c) Que entre el inicio del procedimiento y la resolución que haya causado estado no hayan transcurrido más de diez años.
+*c) Que entre el inicio del procedimiento y la resolución que haya causado estado no hayan transcurrido más de diez años.*
 
 *REFORMA SIN VIGENCIA.- Reformado el párrafo primero, por artículo único del Decreto No. 1477, publicado en el Periódico Oficial “Tierra y Libertad” No. 5478 de fecha 2017/03/01. Vigencia 2017/03/02. Antes decía: A quienes incurran en las infracciones previstas en las fracciones I, II y III del artículo anterior, se les impondrá multa de hasta mil quinientos días de salario mínimo general vigente en el Estado al momento de realizarse la conducta sancionada.*
 
@@ -2424,13 +2423,13 @@ III. El Sistema DIF Morelos, en los casos de la fracción III del 112 de esta Le
 
 *NOTAS:*
 
-*REFORMA VIGENTE: Se reforma la fracción II del artículo 115 del presente ordenamiento, por ARTÍCULO ÚNICO dispositivo del Decreto No. 2377, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343 Tercera Sección, de fecha 2024/09/04. Vigencia 2024/09/05. Antes decía: Artículo \*115. …*
+*REFORMA VIGENTE: Se reforma la fracción II del artículo 115 del presente ordenamiento, por ARTÍCULO ÚNICO dispositivo del Decreto No. 2377, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343 Tercera Sección, de fecha 2024/09/04. Vigencia 2024/09/05. Antes decía: Artículo 115. …*
 
-I. …
+*I. …*
 
-II. Tratándose de servidores públicos, así como empleados o trabajadores de establecimientos sujetos al control, administración o coordinación del Poder Judicial del Estado; la Cámara de Diputados; órganos con autonomía constitucional, las sanciones serán impuestas por los órganos que establezcan sus respectivos ordenamientos legales; y
+*II. Tratándose de servidores públicos, así como empleados o trabajadores de establecimientos sujetos al control, administración o coordinación del Poder Judicial del Estado; la Cámara de Diputados; órganos con autonomía constitucional, las sanciones serán impuestas por los órganos que establezcan sus respectivos ordenamientos legales; y*
 
-III. …
+*III. …*
 
 ## TRANSITORIOS
 

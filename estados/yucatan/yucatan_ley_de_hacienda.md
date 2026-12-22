@@ -10,8 +10,40 @@ articles: 243
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=47970&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2026-12-08'
+  gazette: Diario Oficial del Estado de Yucatán
+  decree: 263/2026
+  in_force: '2027-01-01'
+  exceptions: true
+  articles:
+  - 20-Bis
+  - 20-E
+  - 20-I
+  - 22 Quater
+  - 41-A
+  - '47'
+  - '48'
+  - 56-B
+  - 56-C
+  - 56-E Bis
+  - 56-I
+  - 56-J
+  - '59'
+  - '60'
+  - '61'
+  - '68'
+  - '72'
+  - 85-A
+  - 85-AD
+  - 85-AE
+  - 85-AF
+  - 85-AG
+numbering_gaps:
+  missing: 0
+  duplicated: 2
 ---
 
 # Ley General de Hacienda del Estado de Yucatán

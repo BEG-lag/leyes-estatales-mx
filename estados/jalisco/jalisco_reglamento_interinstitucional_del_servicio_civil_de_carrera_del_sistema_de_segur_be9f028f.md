@@ -8,7 +8,7 @@ articles: 66
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20Interinstitucional%20del%20Servicio%20Civil%20de%20Carrera%20del%20Sistema%20de%20Seguridad%20P%C3%BAblica.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2001-03-13'
 ---
@@ -134,8 +134,6 @@ V. El presidente de la Comisión.
 ###### Artículo 10.
 
 El Comité sesionará de forma ordinaria bimestralmente, y extraordinaria, previa convocatoria del Presidente, cuantas veces sea necesario
-
-.
 
 Para que la Comisión sesiones válidamente, se requiere la presencia de por lo menos, la mitad más uno de sus miembros.
 

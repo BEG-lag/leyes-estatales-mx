@@ -3,10 +3,10 @@ title: Ley que crea el Organismo Público Descentralizado denominado Servicios E
 slug: estado_de_mexico_ley_que_crea_el_organismo_publico_descentralizado_denominado_servicios_educativos_integrad
 kind: ley
 jurisdiction: Estado de México
-last_reform: '2024-04-05'
+last_reform: '2010-08-25'
 articles: 27
 source: https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/doc/leyvig146.doc
-publisher: Legislatura del Estado de México
+publisher: LEGISTEL, Periódico Oficial Gaceta del Gobierno (Consejería Jurídica del Gobierno del Estado de México)
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'

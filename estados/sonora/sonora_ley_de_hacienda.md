@@ -10,8 +10,24 @@ articles: 415
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=8444&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2026-12-07'
+  gazette: Boletín Oficial del Estado de Sonora
+  decree: '155'
+  in_force: '2027-01-01'
+  articles:
+  - '71'
+  - '189'
+  - 292 Bis-10
+  - 292 Bis-11
+  - '298'
+  - '309'
+  - '312'
+  - '316'
+  - '321'
+  - '326'
 ---
 
 # Ley de Hacienda del Estado de Sonora

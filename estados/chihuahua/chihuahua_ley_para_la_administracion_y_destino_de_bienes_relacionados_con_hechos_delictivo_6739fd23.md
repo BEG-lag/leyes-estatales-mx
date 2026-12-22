@@ -3,7 +3,7 @@ title: Ley para la Administración y Destino de Bienes Relacionados con Hechos D
 slug: chihuahua_ley_para_la_administracion_y_destino_de_bienes_relacionados_con_hechos_delictivo_6739fd23
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2018-10-06'
+last_reform: '2021-09-04'
 articles: 44
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1144.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -582,7 +582,7 @@ SEGUNDO.- Se derogan las disposiciones que se opongan al presente Decreto.
 
 TERCERO.- De existir recursos en el Fondo Estatal de Protección y Asistencia a las Víctimas de los Delitos en Materia de Trata de Personas, creado mediante ARTÍCULO SÉPTIMO del Decreto No.1201/2013 X P.E., publicado en el Periódico Oficial del Estado el 10 de mayo de 2014, deberán ser transferidos al Fondo Estatal para la Prevención, Combate y Erradicación de la Trata de Personas y Protección, Atención y Asistencia a las Víctimas creado mediante Decreto No. LXV/EXLEY/0384/2017 I P.O., publicado el 14 de octubre de 2017 en el Periódico Oficial del Estado.
 
-**T R A N S I T O R I O**
+**TRANSITORIO**
 
 ARTÍCULO ÚNICO.- Con fundamento en lo que expresa el artículo 183 de la Ley Orgánica del Poder Legislativo del Estado de Chihuahua, mándese promulgar el presente Decreto con las observaciones aceptadas.
 
@@ -604,7 +604,7 @@ ARTÍCULO PRIMERO.- Se reforman los artículos 6, fracción XIII; 7 bis, primer 
 
 ARTÍCULO SEGUNDO.- Se reforman los artículos 29; 30, primer párrafo, fracción II; y 31, fracción II, de la Ley para la Administración y Destino de Bienes Relacionados con Hechos Delictivos para el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -688,4 +688,4 @@ TRANSITORIOS DEC. LXV/RFDEC/0846/2018 XV P.E. | DEL PRIMERO AL TERCERO
 
 TRANSITORIOS DEC. LXVI/RFLEY/0357/2019 II P.O. | DEL PRIMERO AL TERCERO
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0669/2020 II P.E. | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0669/2020 II P.E. | DEL PRIMERO AL CUARTO**

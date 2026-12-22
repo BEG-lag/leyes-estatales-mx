@@ -4,16 +4,13 @@ slug: sinaloa_ley_de_coordinacion_de_sanidad_e_inocuidad_agricola
 kind: ley
 jurisdiction: Sinaloa
 last_reform: '2018-01-24'
-articles: 95
+articles: 96
 source: https://gaceta.congresosinaloa.gob.mx:3001/pdfs/leyes/Leyword_23.docx
 publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2018-01-24'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Ley de Coordinación de Sanidad e Inocuidad Agrícola
@@ -752,7 +749,9 @@ Para la aplicación aérea se deberá estar registrado en el padrón estatal de 
 
 La Secretaría podrá prohibir, restringir, limitar o suspender, en el Estado la introducción, fabricación, distribución, transporte y aplicación de cualquier agroquímico cuando determine que podrían existir efectos adversos en la salud humana o el medio ambiente.
 
-Artículos 60. La Secretaría establecerá y desarrollará el Programa Estatal de Monitoreo de Residuos de Plaguicidas en vegetales, para determinar que los insumos fitosanitarios son utilizados conforme a lo establecido en los dictámenes técnicos de efectividad biológica otorgados.
+###### Artículo 60.
+
+La Secretaría establecerá y desarrollará el Programa Estatal de Monitoreo de Residuos de Plaguicidas en vegetales, para determinar que los insumos fitosanitarios son utilizados conforme a lo establecido en los dictámenes técnicos de efectividad biológica otorgados.
 
 ###### Artículo 61.
 

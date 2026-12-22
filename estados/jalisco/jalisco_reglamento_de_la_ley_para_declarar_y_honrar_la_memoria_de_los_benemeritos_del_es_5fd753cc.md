@@ -8,7 +8,7 @@ articles: 27
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20de%20la%20Ley%20para%20Declarar%20y%20Honrar%20la%20Memoria%20de%20los%20Ben%C3%A9meritos%20del%20Estado%20de%20Jalisco.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2002-05-18'
 ---

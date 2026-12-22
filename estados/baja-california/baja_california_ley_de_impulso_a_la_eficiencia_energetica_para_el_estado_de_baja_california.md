@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2015-03-27'
 ---
 
 # Ley de Impulso a la Eficiencia Energética para el Estado de Baja California
@@ -202,7 +203,7 @@ ARTÍCULO 7.- Fue reformado por Decreto No. 223, publicado en el Periódico Ofic
 
 ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO No. 223, POR EL QUE SE REFORMA LA FRACCIÓN VIII DEL ARTÍCULO 7, PUBLICADO EN EL PERIÓDICO OFICIAL No. 15, SECCIÓN II, TOMO CXXII, DE FECHA 27 DE MARZO DE 2015, EXPEDIDO POR LA H. XXI LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019;
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

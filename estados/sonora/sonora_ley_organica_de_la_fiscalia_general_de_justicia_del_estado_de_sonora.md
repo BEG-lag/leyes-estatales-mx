@@ -3,9 +3,10 @@ title: Ley Orgánica de la Fiscalía General de Justicia del Estado de Sonora
 slug: sonora_ley_organica_de_la_fiscalia_general_de_justicia_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2021-04-19'
-articles: 82
+last_reform: '2021-03-01'
+articles: 83
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/UZsoBuNhwk3ChfUsOpfNUmLU5BWiBuH5.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: publicado
@@ -885,7 +886,9 @@ Se deroga.
 
 Se deroga.
 
-ARTÍCULO 57 QUARTER.- Se deroga.
+###### ARTÍCULO 57 QUARTER.
+
+Se deroga.
 
 ###### ARTÍCULO 57 QUINQUIES.
 
@@ -1147,11 +1150,11 @@ ARTÍCULO OCTAVO.- Se derogan todas las disposiciones que se opongan a la presen
 
 ARTÍCULO NOVENO.- Las menciones que se realicen en la presente Ley y demás leyes, reglamentos, acuerdos, circulares y documentos oficiales, respecto de la Agencia Ministerial de Investigación Criminal, se entenderán que se refieren a la Policía Estatal Investigadora.
 
-TRANSITORIO DEL DECRETO 134
+**TRANSITORIO DEL DECRETO 134**
 
 ARTÍCULO ÚNICO. - El presente Decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 216
+**TRANSITORIO DEL DECRETO 216**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -1165,7 +1168,7 @@ ARTÍCULO QUINTO.- Los bienes derechos y recursos económicos que a la entrada e
 
 ARTÍCULO SEXTO.- La Fiscalía General de Justicia del Estado de Sonora deberá afectar las prevenciones de recursos económicos que resulten necesarios en los casos en que proceda la entrega o devolución de bienes o numerario a favor de los interesados en los casos que corresponda.
 
-TRANSITORIO DEL DECRETO 249
+**TRANSITORIO DEL DECRETO 249**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -1173,11 +1176,11 @@ ARTÍCULO SEGUNDO.- El Reglamento de la Ley Orgánica de la Fiscalía General de
 
 ARTÍCULO TERCERO.- Los recursos humanos y materiales asignados a las áreas de Supervisión de Medidas Cautelares, Suspensión Condicional del Proceso y Evaluación de Riesgo adscritas a la Dirección General de Ejecución de penas, Medidas de Seguridad, Supervisión de Medidas Cautelares, de la Suspensión Condicional del Proceso y Evaluación de Riesgo de la Secretaria de Seguridad Pública del Estado de Sonora, pasarán a formar parte de la Fiscalía General de Justicia del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 109
+**TRANSITORIO DEL DECRETO 109**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 120
+**TRANSITORIOS DEL DECRETO 120**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Sonora.
 
@@ -1187,7 +1190,7 @@ Por lo que hace a las autoridades que no se renuevan mediante procesos electoral
 
 ARTÍCULO TERCERO.- La observancia del principio de alternancia en la elección de diputados locales a que se refiere este Decreto, será aplicable a quienes sean electos en el proceso electoral inmediato porterior al proceso electoral 2020-2021.
 
-TRANSITORIO DEL DECRETO 176
+**TRANSITORIO DEL DECRETO 176**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -1207,7 +1210,7 @@ Decreto No. 120; B.O. Edición Especial, de fecha 29 de mayo de 2020, que reform
 
 Decreto 176; B.O No. 17 sección III, de fecha 01 de marzo de 2021, que reforman los artículos 12, fracciones XX y XXI, y 24, fracción XVII; y se adicionan las fracciones XXII y XXIII al artículo 12.
 
-I N D I C E
+INDICE
 
 LEY ORGÁNICA DE LA FISCALÍA GENERAL DE JUSTICIA
 

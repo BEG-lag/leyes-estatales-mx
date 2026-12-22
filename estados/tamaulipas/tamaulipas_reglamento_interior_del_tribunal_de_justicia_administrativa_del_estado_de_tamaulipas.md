@@ -8,8 +8,16 @@ articles: 58
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Reglamentos/108%20Reglamento%20Interior%20del%20Tribunal%20de%20Justicia%20Administrativa%2004032021.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2021-03-04'
+pending_reforms:
+- published: '2025-10-23'
+  gazette: Periódico Oficial del Estado de Tamaulipas
+  articles:
+  - '54'
+- published: '2025-10-29'
+  gazette: Periódico Oficial del Estado de Tamaulipas
 ---
 
 # Reglamento Interior del Tribunal de Justicia Administrativa del Estado de Tamaulipas

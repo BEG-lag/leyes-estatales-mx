@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-10-01'
 ---
 
 # Ley Estatal de Acceso a las Mujeres una Vida Libre de Violencia
@@ -1502,7 +1503,7 @@ Es responsabilidad de los centros educativos, hospitales, clínicas, centros de 
 
 Tratándose de violencia familiar se deberá comunicar a la Fiscalía General del Estado para que ésta proceda en los términos previstos para este tipo de casos.
 
-#### CAPITULO II · DE LOS CENTROS DE REFUGIO TEMPORAL PARA MUJERES VÍCTIMAS DE
+#### CAPITULO II · DE LOS CENTROS DE REFUGIO TEMPORAL PARA MUJERES VÍCTIMAS DE VIOLENCIA
 
 ###### Artículo 63.
 

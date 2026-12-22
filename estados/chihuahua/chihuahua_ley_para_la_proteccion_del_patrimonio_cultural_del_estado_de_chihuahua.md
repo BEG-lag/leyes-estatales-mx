@@ -3,6 +3,7 @@ title: Ley para la Protección del Patrimonio Cultural del Estado de Chihuahua
 slug: chihuahua_ley_para_la_proteccion_del_patrimonio_cultural_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2023-04-22'
 articles: 123
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1317.doc
 publisher: H. Congreso del Estado de Chihuahua

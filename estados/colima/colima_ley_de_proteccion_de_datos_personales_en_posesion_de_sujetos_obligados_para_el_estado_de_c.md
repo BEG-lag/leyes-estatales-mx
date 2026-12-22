@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-11-10'
 ---
 
 # Ley de Protección de Datos Personales en Posesión de Sujetos Obligados para el Estado de Colima
@@ -1662,7 +1663,7 @@ Improcedencia de la Facultad de Verificación.
 
 1\. La verificación no procederá y no se admitirá en los supuestos de procedencia del recurso de revisión previstos en la presente Ley.
 
-###### Artículo 125.
+###### Articulo 125.
 
 Requisitos de la Denuncia por Violaciones a la Ley.
 

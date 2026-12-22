@@ -3,7 +3,7 @@ title: Ley para la Prevención y Atención del Cáncer de Mama del Estado de Ver
 slug: veracruz_ley_para_la_prevencion_y_atencion_del_cancer_de_mama_del_estado_de_veracruz_de_ignacio_de
 kind: ley
 jurisdiction: Veracruz
-last_reform: '2016-01-19'
+last_reform: '2016-01-10'
 articles: 53
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/CANMAMA190116.pdf
 publisher: H. Congreso del Estado de Veracruz
@@ -489,7 +489,7 @@ ANA CRISTINA LEDEZMA LÓPEZ DIPUTADA SECRETARIA RÚBRICA.
 
 Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/00000003 de las diputadas Presidenta y Secretaria de la Sexagésima Tercera Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los once días del mes de enero del año dos mil dieciséis.
 
-A t e n t a m e n t e
+Atentamente
 
 DR. JAVIER DUARTE DE OCHOA GOBERNADOR DEL ESTADO RÚBRICA.
 

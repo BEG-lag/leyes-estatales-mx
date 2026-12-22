@@ -10,9 +10,14 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-03-05'
 ---
 
 # Ley de Seguridad Ciudadana del Estado de Quintana Roo
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO ÚNICO · DISPOSICIONES GENERALES
 
 ###### Artículo 1º.
 
@@ -34,7 +39,7 @@ VII. Establecer las bases de la reinserción social, el cumplimiento de las disp
 
 ###### Artículo 2º.
 
-La presente Ley se aplicará atendiendo a las disposiciones que en la materia establecen:
+La presente Ley se aplicará atendiendo a las disposiciones que en la materia establecen:
 
 I. La Constitución Política de los Estados Unidos Mexicanos;
 
@@ -114,7 +119,7 @@ XVI. Función Policial: Conjunto de acciones ejercidas en forma exclusiva por el
 
 XVII. GEAVIG: Al Grupo Especializado para la Atención de la Violencia Familiar y de Género;
 
-XVIII. Instituciones auxiliares: Las instancias responsables de aplicar las infracciones administrativas, de la supervisión de medidas cautelares, de suspensión condicional del procedimiento, de los responsables de la prisión preventiva y ejecución de penas, así́ como por las demás autoridades que en razón de sus atribuciones deban contribuir directa o indirectamente al objeto de esta Ley;
+XVIII. Instituciones auxiliares: Las instancias responsables de aplicar las infracciones administrativas, de la supervisión de medidas cautelares, de suspensión condicional del procedimiento, de los responsables de la prisión preventiva y ejecución de penas, así como por las demás autoridades que en razón de sus atribuciones deban contribuir directa o indirectamente al objeto de esta Ley;
 
 XIX. Instituciones Policiales de Seguridad Ciudadana: Las policías a las que les corresponden las acciones dirigidas a la prevención, investigación y persecución de los delitos, la sanción de las infracciones administrativas, mantener el orden, la paz y la tranquilidad pública dentro del territorio del Estado o de los respectivos municipios;
 
@@ -154,7 +159,7 @@ XXXIV. Seguridad Privada: La actividad a cargo de particulares, autorizada por l
 
 XXXV. Servicios de Seguridad Privada: Los realizados por personas físicas o morales, de acuerdo con las modalidades previstas en esta ley y conforme el reglamento;
 
-XXXVI. Servicio Profesional: Sistema de carácter obligatorio y permanente conforme al cual se establecen los lineamientos que definen los procedimientos de reclutamiento, selección, ingreso, formación, certificación, permanencia, evaluación, promoción, reconocimiento y reingreso, así́ como la separación o baja del servicio de los integrantes de las Instituciones Policiales de Seguridad Ciudadana del Estado;
+XXXVI. Servicio Profesional: Sistema de carácter obligatorio y permanente conforme al cual se establecen los lineamientos que definen los procedimientos de reclutamiento, selección, ingreso, formación, certificación, permanencia, evaluación, promoción, reconocimiento y reingreso, así como la separación o baja del servicio de los integrantes de las Instituciones Policiales de Seguridad Ciudadana del Estado;
 
 XXXVII. Sistema Nacional: El Sistema Nacional de Seguridad Pública;
 
@@ -172,7 +177,7 @@ II. Carrera Policial: El Servicio Profesional de Carrera Policial;
 
 III. Comisión: La Comisión Colegiada creada por el Consejo Estatal;
 
-IV. Consejo de Desarrollo: Al Consejo de Desarrollo Policial que es la autoridad colegiada que tiene por objeto establecer las bases para el desarrollo policial, así́ como velar por la honorabilidad y buena reputación de las personas integrantes de las Instituciones Policiales de Seguridad Ciudadana;
+IV. Consejo de Desarrollo: Al Consejo de Desarrollo Policial que es la autoridad colegiada que tiene por objeto establecer las bases para el desarrollo policial, así como velar por la honorabilidad y buena reputación de las personas integrantes de las Instituciones Policiales de Seguridad Ciudadana;
 
 V. Consejo de Honor: El Consejo de Honor y Justicia, como Órgano colegiado de la Institución Policial Estatal o Municipal que conoce de la conducta de las personas integrantes;
 
@@ -180,15 +185,15 @@ VI. Correctivo disciplinario: La medida disciplinaria que se impone a las person
 
 VII. Deber: El conjunto de obligaciones que el servicio impone a las personas integrantes, en virtud de la jerarquía que ostente o del cargo o comisión que desempeñe y su cumplimiento es el medio por el cual se obtiene la disciplina;
 
-VIII. Desarrollo Policial: Es un conjunto integral de reglas y procesos debidamente estructurados y enlazados entre sí, que comprenden la Carrera Policial, los esquemas de profesionalización, la certificación y el régimen disciplinario de las personas integrantes de las Instituciones Policiales de Seguridad Ciudadana y tiene por objeto garantizar el desarrollo institucional, la estabilidad, la seguridad y la igualdad de oportunidades de los mismos; elevar la profesionalización, fomentar la vocación de servicio y el sentido de pertenencia; así́ como, garantizar el cumplimiento de los principios constitucionales;
+VIII. Desarrollo Policial: Es un conjunto integral de reglas y procesos debidamente estructurados y enlazados entre sí, que comprenden la Carrera Policial, los esquemas de profesionalización, la certificación y el régimen disciplinario de las personas integrantes de las Instituciones Policiales de Seguridad Ciudadana y tiene por objeto garantizar el desarrollo institucional, la estabilidad, la seguridad y la igualdad de oportunidades de los mismos; elevar la profesionalización, fomentar la vocación de servicio y el sentido de pertenencia; así como, garantizar el cumplimiento de los principios constitucionales;
 
 IX. Descanso: La autorización periódica que otorga el mando facultado para ello, con el objeto de desincorporarse temporalmente del servicio, hasta por dos periodos dentro de un año, cada uno de catorce días naturales, estando siempre a disposición del mando;
 
-X. Disciplina: el conjunto de reglas de comportamiento para mantener el orden y la subordinación entre las personas integrantes, a la que estos sujetan su conducta; tiene como base la obediencia y un alto concepto del honor, la justicia y la moral, así́ como el fiel y exacto cumplimiento de los deberes que dictan las leyes y reglamentos;
+X. Disciplina: el conjunto de reglas de comportamiento para mantener el orden y la subordinación entre las personas integrantes, a la que estos sujetan su conducta; tiene como base la obediencia y un alto concepto del honor, la justicia y la moral, así como el fiel y exacto cumplimiento de los deberes que dictan las leyes y reglamentos;
 
 XI. Franquicia: La autorización rutinaria que otorga el mando facultado para ello, con el objeto de que las personas integrantes se desincorporen temporalmente del servicio dentro de los horarios que se les ordenen, estando siempre a disposición del mando;
 
-XII. Graduación: La determinación de la cantidad de tiempo de entre los límites mínimo y máximo que deberá́ durar un arresto;
+XII. Graduación: La determinación de la cantidad de tiempo de entre los límites mínimo y máximo que deberá durar un arresto;
 
 XIII. Haber: La cantidad base de dinero con que se retribuye a las personas integrantes por los servicios prestados;
 
@@ -238,11 +243,11 @@ Las Instituciones de Seguridad Ciudadana deberán fomentar la participación ciu
 
 ###### Artículo 7º.
 
-La Seguridad Ciudadana es la función a cargo del Estado y los Municipios, tendiente a salvaguardar la integridad y los derechos humanos de las personas, así́ como preservar las libertades, el orden, restablecer la paz pública, garantizar el acceso a una vida libre de violencia y la protección de las personas frente a riesgos y amenazas que atenten contra sus derechos y libertades; y comprende la prevención de los delitos, la investigación y persecución efectiva, el fomento a la cultura y la justicia cívica, la sanción de las infracciones administrativas y la reinserción social de las personas sentenciadas en términos de esta Ley, en las respectivas competencias establecidas en la Constitución y demás normatividad aplicable.
+La Seguridad Ciudadana es la función a cargo del Estado y los Municipios, tendiente a salvaguardar la integridad y los derechos humanos de las personas, así como preservar las libertades, el orden, restablecer la paz pública, garantizar el acceso a una vida libre de violencia y la protección de las personas frente a riesgos y amenazas que atenten contra sus derechos y libertades; y comprende la prevención de los delitos, la investigación y persecución efectiva, el fomento a la cultura y la justicia cívica, la sanción de las infracciones administrativas y la reinserción social de las personas sentenciadas en términos de esta Ley, en las respectivas competencias establecidas en la Constitución y demás normatividad aplicable.
 
 Las acciones en materia de Seguridad Ciudadana tendrán como eje central a la persona, asegurando en todo momento, el ejercicio de su ciudadanía, libertades y derechos fundamentales, así como propiciar condiciones durables que permitan a los habitantes del Estado desarrollar sus capacidades y el fomento de una cultura de paz en democracia.
 
-El Estado y los Municipios procurarán alcanzar los fines de la Seguridad Ciudadana desarrollando políticas públicas transversales en materia de prevención social del delito con carácter integral, sobre las causas que generan la comisión de delitos y conductas antisociales, así́ como alentar la participación de la comunidad en la coproducción de la seguridad para fomentar valores culturales y cívicos, que induzcan el respeto a la legalidad, preservar la convivencia, fortalecer la cohesión social e impulsar la protección de las víctimas.
+El Estado y los Municipios procurarán alcanzar los fines de la Seguridad Ciudadana desarrollando políticas públicas transversales en materia de prevención social del delito con carácter integral, sobre las causas que generan la comisión de delitos y conductas antisociales, así como alentar la participación de la comunidad en la coproducción de la seguridad para fomentar valores culturales y cívicos, que induzcan el respeto a la legalidad, preservar la convivencia, fortalecer la cohesión social e impulsar la protección de las víctimas.
 
 ###### Artículo 8º.
 
@@ -288,25 +293,25 @@ Cuando las acciones conjuntas entre la Federación, el Estado o los Municipios e
 
 ###### Artículo 10.
 
-La Seguridad Ciudadana en el Estado, constituye una función prioritaria y exclusiva a cargo del Estado y de los Municipios, por lo que no podrá́ ser objeto de concesión a particulares.
+La Seguridad Ciudadana en el Estado, constituye una función prioritaria y exclusiva a cargo del Estado y de los Municipios, por lo que no podrá ser objeto de concesión a particulares.
 
 El Estado y los Municipios podrán prestar servicios especiales de vigilancia, conforme las disposiciones reglamentarias correspondientes, aplicando los respectivos derechos establecidos en los ordenamientos de la materia.
 
 ###### Artículo 11.
 
-El Estado, podrá́ suscribir con la Federación, los Municipios y otros organismos e instituciones de los sectores público y privado, los convenios de coordinación que el interés general requiera, para el mejoramiento de la prestación de los servicios de Seguridad Ciudadana.
+El Estado, podrá suscribir con la Federación, los Municipios y otros organismos e instituciones de los sectores público y privado, los convenios de coordinación que el interés general requiera, para el mejoramiento de la prestación de los servicios de Seguridad Ciudadana.
 
 El Estado podrá asumir a solicitud expresa del Ayuntamiento y en los términos del convenio respectivo, la prestación de los servicios de Seguridad Ciudadana en forma total, cuando exista manifiesta imposibilidad de que algún Municipio no pueda hacerse cargo del mismo.
 
 ###### Artículo 12.
 
-La Carrera Policial será́ elemento básico para la Seguridad Ciudadana; comprenderá́ los requisitos y procedimientos de reclutamiento, selección, ingreso, formación, certificación, capacitación, adiestramiento, desarrollo, actualización, permanencia, promoción, reconocimiento, dignificación y separación del cargo; así́ como la evaluación de las Personas Integrantes de las diversas Instituciones Policiales de Seguridad Ciudadana.
+La Carrera Policial será elemento básico para la Seguridad Ciudadana; comprenderá los requisitos y procedimientos de reclutamiento, selección, ingreso, formación, certificación, capacitación, adiestramiento, desarrollo, actualización, permanencia, promoción, reconocimiento, dignificación y separación del cargo; así como la evaluación de las Personas Integrantes de las diversas Instituciones Policiales de Seguridad Ciudadana.
 
 El Estado y los Ayuntamientos, con base en sus posibilidades presupuestales, establecerán el Servicio Profesional de Carrera Policial, con carácter obligatorio y permanente, para asegurar la profesionalización de las Personas Integrantes.
 
 ###### Artículo 13.
 
-El Estado y los Ayuntamientos establecerán los mecanismos e instrumentos necesarios para constituir una Plataforma de información en materia de Seguridad Ciudadana. Se integrará, para este efecto, una base de datos aportados por las áreas encargadas de la vigilancia e investigación preventiva, de la persecución del delito, de la administración de justicia y de la ejecución de penas y medidas u órdenes de protección para mujeres, adolescentes, niñas y niños y medidas de seguridad, entre otras fuentes; en virtud de la coordinación interinstitucional, se compartirá dicha información entre las instituciones de referencia y con el Sistema Nacional para facilitar las labores de planeación que correspondan.
+El Estado y los Ayuntamientos establecerán los mecanismos e instrumentos necesarios para constituir una Plataforma de información en materia de Seguridad Ciudadana. Se integrará, para este efecto, una base de datos aportados por las áreas encargadas de la vigilancia e investigación preventiva, de la persecución del delito, de la administración de justicia y de la ejecución de penas y medidas u órdenes de protección para mujeres, adolescentes, niñas y niños y medidas de seguridad, entre otras fuentes; en virtud de la coordinación interinstitucional, se compartirá dicha información entre las instituciones de referencia y con el Sistema Nacional para facilitar las labores de planeación que correspondan.
 
 *Artículo reformado POE 10-12-2025*
 
@@ -320,15 +325,13 @@ A fin de lograr el pleno cumplimiento de los principios de legalidad, objetivida
 
 Todas las Personas Servidoras Publicas de las Instituciones de Seguridad Ciudadana independientemente de si se consideran personal administrativo de confianza o Personas Integrantes, están sujetas al régimen de responsabilidades administrativas de las Personas Servidoras públicas previstos en la legislación aplicable que establezcan los Sistemas Nacional y Estatal de Anticorrupción.
 
-En caso de instaurarse procedimiento por responsabilidad administrativa a alguna Persona Servidora Pública, este será́ oída en su defensa con anterioridad a la imposición de la sanción que le corresponda y podrá́ inconformarse ante las instancias y conforme a las vías previstas, lo anterior en términos de la Ley General de Responsabilidades Administrativas.
+En caso de instaurarse procedimiento por responsabilidad administrativa a alguna Persona Servidora Pública, este será oída en su defensa con anterioridad a la imposición de la sanción que le corresponda y podrá inconformarse ante las instancias y conforme a las vías previstas, lo anterior en términos de la Ley General de Responsabilidades Administrativas.
 
 Cuando en los procedimientos de remoción que se instruyan a las Personas Integrantes por faltas graves al régimen disciplinario que pudieran implicar además responsabilidad patrimonial de la persona probable responsable, la persona servidora pública que advierta esta circunstancia deberá dar vista al órgano interno de control a efecto de instaurar el respectivo procedimiento de probable responsabilidad administrativa para determinar, en todo caso, si ha lugar a la sanción económica y/o a la inhabilitación de la persona probable responsable, independientemente de la determinación que recaiga al procedimiento disciplinario.
 
-TÍTULO SEGUNDO DE LAS AUTORIDADES DE SEGURIDAD CIUDADANA
+### TÍTULO SEGUNDO · DE LAS AUTORIDADES DE SEGURIDAD CIUDADANA
 
-CAPÍTULO ÚNICO
-
-DE LAS AUTORIDADES DE SEGURIDAD CIUDADANA
+#### CAPÍTULO ÚNICO · DE LAS AUTORIDADES DE SEGURIDAD CIUDADANA
 
 ###### Artículo 16.
 
@@ -446,9 +449,9 @@ XII. Promover y fortalecer el desarrollo policial;
 
 XIII. Supervisar, administrar y controlar el funcionamiento y operatividad de la Universidad;
 
-XIV. Prestar el auxilio de la fuerza pública cuando de acuerdo a la ley, lo requieran las diversas autoridades judiciales o administrativas de la Federación y del Estado, así́ como, en las demás acciones que dispongan los ordenamientos aplicables;
+XIV. Prestar el auxilio de la fuerza pública cuando de acuerdo a la ley, lo requieran las diversas autoridades judiciales o administrativas de la Federación y del Estado, así como, en las demás acciones que dispongan los ordenamientos aplicables;
 
-XV. Elaborar el proyecto de estructura administrativa de la Secretaría y sus modificaciones posteriores, los manuales de organización, procedimientos, servicios y de atención al público, así́ como los planes operativos, en cumplimiento a las políticas y lineamientos que emitan las dependencias competentes;
+XV. Elaborar el proyecto de estructura administrativa de la Secretaría y sus modificaciones posteriores, los manuales de organización, procedimientos, servicios y de atención al público, así como los planes operativos, en cumplimiento a las políticas y lineamientos que emitan las dependencias competentes;
 
 XVI. Proponer a la persona Titular del Ejecutivo del Estado, los nombramientos de las personas titulares de las unidades administrativas que integran la Secretaría;
 
@@ -460,17 +463,17 @@ XIX. Fortalecer y consolidar los servicios de la dependencia, en materia de Segu
 
 XX. Organizar y coordinar un sistema de evaluación periódica de la función en materia de Seguridad Ciudadana, para dar seguimiento y determinar resultados de los programas, proyectos y planes en la materia, a cargo de las unidades administrativas que integran la Secretaría, facilitando la participación social para el desarrollo de actividades de vigilancia sobre el ejercicio de sus atribuciones;
 
-XXI. Representar a la Secretaría en las actividades de operación y funcionamiento dentro del Consejo Nacional, para lo cual elaborará las propuestas al Programa Nacional sobre Seguridad Pública, verificando la ejecución, seguimiento y evaluación de los acuerdos y resoluciones de las actividades realizadas;
+XXI. Representar a la Secretaría en las actividades de operación y funcionamiento dentro del Consejo Nacional, para lo cual elaborará las propuestas al Programa Nacional sobre Seguridad Pública, verificando la ejecución, seguimiento y evaluación de los acuerdos y resoluciones de las actividades realizadas;
 
 XXII. Participar en representación del Estado en el Sistema Nacional;
 
 XXIII. Ordenar la operación de servicios de Seguridad Ciudadana del Estado de conformidad con las normas, políticas y lineamientos establecidos por el Consejo Estatal, protegiendo a los particulares en sus personas, propiedades y derechos;
 
-XXIV. Proveer el orden y seguridad en los Centros Penitenciarios y de Ejecución de Medidas para Adolescentes del Estado, así́ como instruir y participar cuando lo considere necesario en los operativos especiales en el interior de estos establecimientos;
+XXIV. Proveer el orden y seguridad en los Centros Penitenciarios y de Ejecución de Medidas para Adolescentes del Estado, así como instruir y participar cuando lo considere necesario en los operativos especiales en el interior de estos establecimientos;
 
 XXV. Coordinar la participación de la Policía Estatal en materia federal, de las acciones previstas en los acuerdos de los Consejos Nacional y Estatal;
 
-XXVI. Coordinar la organización de la Prevención y Reinserción Social, administrar los Centros Penitenciarios y de Ejecución de Medidas para Adolescentes, ejecutando las normas privativas y restrictivas de la libertad de quienes hayan sido sentenciados según dispongan los jueces de ejecución, así́ como los beneficios que le otorga la autoridad judicial y ejecutar las órdenes de traslado que le ordenen las autoridades judiciales competentes, de conformidad con lo estipulado en la normatividad aplicable;
+XXVI. Coordinar la organización de la Prevención y Reinserción Social, administrar los Centros Penitenciarios y de Ejecución de Medidas para Adolescentes, ejecutando las normas privativas y restrictivas de la libertad de quienes hayan sido sentenciados según dispongan los jueces de ejecución, así como los beneficios que le otorga la autoridad judicial y ejecutar las órdenes de traslado que le ordenen las autoridades judiciales competentes, de conformidad con lo estipulado en la normatividad aplicable;
 
 XXVII. Ejecutar las penas y medidas judiciales decretadas por las autoridades jurisdiccionales federales y estatales por conducto de la persona que ocupe la titularidad de la Dirección competente;
 
@@ -498,7 +501,7 @@ XXXVIII. Participar en la prevención y combate a las actividades de posesión, 
 
 XXXIX. Garantizar, mantener y restablecer el orden y la paz públicos con respeto estricto a los derechos humanos y el uso razonado de la fuerza;
 
-XL. Auxiliar a los Poderes Legislativo y Judicial del Estado y a la Fiscalía, cuando así́ lo requieran para el debido ejercicio de sus funciones;
+XL. Auxiliar a los Poderes Legislativo y Judicial del Estado y a la Fiscalía, cuando así lo requieran para el debido ejercicio de sus funciones;
 
 XLI. Fortalecer y consolidar los servicios de la dependencia, en materia de Seguridad Ciudadana;
 
@@ -520,11 +523,11 @@ I. Garantizar en el ámbito de su competencia, las libertades y los derechos hum
 
 II. Disponer la realización de un análisis de las condiciones, características y circunstancias imperantes en su Municipio en materia de Seguridad Ciudadana para que, con apoyo en los programas estatales, regionales o municipales de la materia, se establezcan políticas y lineamientos para garantizar la seguridad y tranquilidad de los habitantes y quienes transitan en su territorio;
 
-La implementación de estrategias deberá́ tener continuidad y seguimiento institucional, independientemente de la conclusión del periodo constitucional del que se trate, sin demérito de que se incluyan adiciones o se incorporen nuevos mecanismos que optimicen los servicios de Seguridad Ciudadana, previo acuerdo del Ayuntamiento en funciones;
+La implementación de estrategias deberá tener continuidad y seguimiento institucional, independientemente de la conclusión del periodo constitucional del que se trate, sin demérito de que se incluyan adiciones o se incorporen nuevos mecanismos que optimicen los servicios de Seguridad Ciudadana, previo acuerdo del Ayuntamiento en funciones;
 
 III. Suscribir convenios en materia de Seguridad Ciudadana con el Gobierno del Estado, otros Municipios y organismos e instituciones de los sectores público, social y privado;
 
-IV. Aprobar los Programas Municipales y, en su caso, interregionales, así́ como participar en su elaboración en el orden estatal;
+IV. Aprobar los Programas Municipales y, en su caso, interregionales, así como participar en su elaboración en el orden estatal;
 
 V. Promover la participación de la sociedad en el análisis y solución de los problemas de la Seguridad Ciudadana, a través de las instancias municipales de participación ciudadana;
 
@@ -548,7 +551,7 @@ IV. Formular, proponer y ejecutar el Programa Municipal;
 
 V. Ejecutar los acuerdos y convenios aprobados por el Ayuntamiento, que se suscriban en materia de Seguridad Ciudadana;
 
-VI. Proponer al Ayuntamiento el nombramiento de la persona titular de la unidad administrativa a cargo de la Policía de Seguridad Ciudadana Municipal y Tránsito, previa consulta de los antecedentes de la persona aspirante que avalen su propuesta; asimismo, hará́ lo propio tratándose de cualquier otro cargo directivo, ya sea operativo, técnico o administrativo, adscrito, dependiente o vinculado a las tareas de Seguridad Ciudadana;
+VI. Proponer al Ayuntamiento el nombramiento de la persona titular de la unidad administrativa a cargo de la Policía de Seguridad Ciudadana Municipal y Tránsito, previa consulta de los antecedentes de la persona aspirante que avalen su propuesta; asimismo, hará lo propio tratándose de cualquier otro cargo directivo, ya sea operativo, técnico o administrativo, adscrito, dependiente o vinculado a las tareas de Seguridad Ciudadana;
 
 VII. Presentar mensualmente o cuando lo solicite, un informe a la Secretaría, con los resultados de las investigaciones que contengan los elementos generales criminógenos, las zonas e incidencias en la comisión de delitos en su territorio, para integrar la estadística delictiva y, además, para adoptar las medidas preventivas necesarias, aprehender en flagrancia y evitar las faltas a los ordenamientos jurídicos;
 
@@ -588,7 +591,7 @@ XXI. Las demás que les señalen las disposiciones legales y reglamentarias apli
 
 *Fracción adicionada POE 10-12-2025*
 
-TÍTULO TERCERO DE LA COORDINACIÓN EN MATERIA DE SEGURIDAD CIUDADANA
+### TÍTULO TERCERO · DE LA COORDINACIÓN EN MATERIA DE SEGURIDAD CIUDADANA
 
 #### CAPÍTULO I · DE LA COORDINACIÓN DE LAS INSTITUCIONES Y LAS AUTORIDADES DE SEGURIDAD CIUDADANA
 
@@ -740,7 +743,7 @@ IV. Presentar informes periódicos sobre el avance del programa de fortalecimien
 
 V. Propiciar, en el ámbito de su competencia, las condiciones para el cumplimiento de los fines que se persigan con la colaboración solicitada.
 
-CAPÍTULO II DEL SISTEMA ESTATAL DE SEGURIDAD CIUDADANA
+#### CAPÍTULO II · DEL SISTEMA ESTATAL DE SEGURIDAD CIUDADANA
 
 ###### Artículo 31.
 
@@ -752,19 +755,19 @@ La coordinación deberá hacerse además con los sistemas educativos, de salud, 
 
 El Sistema Estatal tiene por objeto:
 
-I. Contribuir al desarrollo de políticas públicas de prevención que brinden protección y seguridad a la ciudadanía frente a riesgos y amenazas;
+I. Contribuir al desarrollo de políticas públicas de prevención que brinden protección y seguridad a la ciudadanía frente a riesgos y amenazas;
 
 II. Dar seguimiento a la incidencia delictiva y tomar decisiones respecto de las acciones correctivas y preventivas en materia de Seguridad Ciudadana en el Estado;
 
 III. Promover y elaborar acciones que fomenten una cultura de respeto a los derechos humanos, la convivencia pacífica y solidaria y la cultura de la paz para la solución no violenta de conflictos; y
 
-IV. Proponer y desarrollar políticas de carácter integral en materia de prevención social de las violencias y el delito; las causas estructurales que generen la comisión de delitos y conductas antisociales, así́ como programas y acciones para fomentar en la sociedad, los derechos humanos, valores culturales y cívicos, que induzcan el respecto a la legalidad y a la protección de las víctimas de la violencia y el delito.
+IV. Proponer y desarrollar políticas de carácter integral en materia de prevención social de las violencias y el delito; las causas estructurales que generen la comisión de delitos y conductas antisociales, así como programas y acciones para fomentar en la sociedad, los derechos humanos, valores culturales y cívicos, que induzcan el respecto a la legalidad y a la protección de las víctimas de la violencia y el delito.
 
 Las políticas en materia de prevención social del delito delimitarán la corresponsabilidad y participación organizada de la sociedad y sus niveles de actuación en la materia.
 
 ###### Artículo 33.
 
-El Sistema Estatal contará para su funcionamiento y operación con las instancias, instrumentos, políticas, acciones y servicios previstos en la presente Ley, tendientes a cumplir los fines de la Seguridad Ciudadana y contribuir a su buen funcionamiento y la coordinación con el Sistema Nacional.
+El Sistema Estatal contará para su funcionamiento y operación con las instancias, instrumentos, políticas, acciones y servicios previstos en la presente Ley, tendientes a cumplir los fines de la Seguridad Ciudadana y contribuir a su buen funcionamiento y la coordinación con el Sistema Nacional.
 
 ###### Artículo 34.
 
@@ -792,7 +795,7 @@ VI. Los Comités de Participación Ciudadana, a invitación expresa de la Presid
 
 Los representantes de las autoridades federales podrán participar en el Sistema Estatal de acuerdo con la presente Ley, con el propósito de favorecer la coordinación y a efecto de garantizar y mejorar la Seguridad Ciudadana, sin que ello implique la transferencia de atribuciones o facultades legales.
 
-CAPÍTULO II BIS DE LAS MESAS DE PAZ
+#### CAPÍTULO II BIS · DE LAS MESAS DE PAZ
 
 *Título adicionado POE 10-12-2025*
 
@@ -876,7 +879,7 @@ IX. Las demás necesarias para su funcionamiento.
 
 *Artículo adicionado POE 10-12-2025*
 
-CAPÍTULO III DEL CONSEJO ESTATAL DE SEGURIDAD CIUDADANA
+#### CAPÍTULO III · DEL CONSEJO ESTATAL DE SEGURIDAD CIUDADANA
 
 ###### Artículo 36.
 
@@ -886,13 +889,13 @@ I. Proponer y coadyuvar en el diseño de políticas públicas, estrategias e ins
 
 II. La determinación de lineamientos para el establecimiento de políticas generales del funcionamiento de sus miembros;
 
-III. La formulación de propuestas para el Programa Estatal, así́ como la evaluación periódica de este y otros relacionados;
+III. La formulación de propuestas para el Programa Estatal, así como la evaluación periódica de este y otros relacionados;
 
 IV. La determinación de medidas para vinculación con otros Estados, Municipios o regiones;
 
 V. La emisión de bases y reglas para la realización de operativos conjuntos entre Instituciones Policiales de Seguridad Ciudadana Estatales y Municipales, cuando no se encuentren previstas en la legislación;
 
-VI. Establecer mecanismos eficaces para que la sociedad participe en los procesos de evaluación de las políticas de prevención del delito, así́ como de las Instituciones Policiales de Seguridad Ciudadana;
+VI. Establecer mecanismos eficaces para que la sociedad participe en los procesos de evaluación de las políticas de prevención del delito, así como de las Instituciones Policiales de Seguridad Ciudadana;
 
 VII. Promover el establecimiento de unidades de consulta y participación de la comunidad en las Instituciones de Seguridad Ciudadana;
 
@@ -964,15 +967,15 @@ Quien preside el Consejo Estatal podrá invitar con derecho a voz, pero sin dere
 
 ###### Artículo 38.
 
-La representación del Consejo Estatal, para la suscripción de instrumentos jurídicos y en general, para toda clase de asuntos generales o específicos relacionados con el Consejo Estatal, recae originalmente en su presidencia, quien podrá́ realizarla por sí mismo o por conducto de la persona titular de la Secretaría de Gobierno.
+La representación del Consejo Estatal, para la suscripción de instrumentos jurídicos y en general, para toda clase de asuntos generales o específicos relacionados con el Consejo Estatal, recae originalmente en su presidencia, quien podrá realizarla por sí mismo o por conducto de la persona titular de la Secretaría de Gobierno.
 
-La representación legal del Consejo Estatal podrá́ recaer en el Secretariado Estatal, cuando así lo determine aquella.
+La representación legal del Consejo Estatal podrá recaer en el Secretariado Estatal, cuando así lo determine aquella.
 
 ###### Artículo 39.
 
 El Consejo Estatal tendrá su sede en la Capital del Estado, sin perjuicio de que, a propuesta de la presidencia, pueda sesionar en lugar diverso dentro del territorio Estatal y su organización y funcionamiento será regulado por esta Ley y el reglamento.
 
-CAPÍTULO IV DE LAS FACULTADES Y FUNCIONES DE LAS PERSONAS INTEGRANTES DEL CONSEJO ESTATAL
+#### CAPÍTULO IV · DE LAS FACULTADES Y FUNCIONES DE LAS PERSONAS INTEGRANTES DEL CONSEJO ESTATAL
 
 ###### Artículo 40.
 
@@ -1086,11 +1089,11 @@ El Secretariado Estatal es el órgano operativo del Consejo Estatal responsable 
 
 ###### Artículo 44.
 
-El Pleno del Consejo Estatal sesionará en forma ordinaria de manera trimestral y en forma extraordinaria a convocatoria de la persona que preside el Consejo Estatal.
+El Pleno del Consejo Estatal sesionará en forma ordinaria de manera trimestral y en forma extraordinaria a convocatoria de la persona que preside el Consejo Estatal.
 
-El quórum para las reuniones del Consejo Estatal se integrará con la mitad más uno de sus integrantes con derecho a voto, siendo válidos los acuerdos en ellas tomados, mismos que podrán difundirse, salvo los que exceptúe el propio Consejo Estatal.
+El quórum para las reuniones del Consejo Estatal se integrará con la mitad más uno de sus integrantes con derecho a voto, siendo válidos los acuerdos en ellas tomados, mismos que podrán difundirse, salvo los que exceptúe el propio Consejo Estatal.
 
-De no existir el quórum necesario para la celebración de la sesión, previa certificación de tal hecho por el Secretariado Estatal, la presidencia del Consejo Estatal hará́ una segunda convocatoria de sesión, para celebrarla a más tardar dentro de los tres días hábiles posteriores a la fecha de la sesión no realizada, caso en el cual, sesionará con las personas consejeras que se presenten, siendo válidos y obligatorios para todos los integrantes del propio Consejo Estatal los acuerdos respectivos que al efecto se aprueben.
+De no existir el quórum necesario para la celebración de la sesión, previa certificación de tal hecho por el Secretariado Estatal, la presidencia del Consejo Estatal hará una segunda convocatoria de sesión, para celebrarla a más tardar dentro de los tres días hábiles posteriores a la fecha de la sesión no realizada, caso en el cual, sesionará con las personas consejeras que se presenten, siendo válidos y obligatorios para todos los integrantes del propio Consejo Estatal los acuerdos respectivos que al efecto se aprueben.
 
 ###### Artículo 45.
 
@@ -1136,15 +1139,15 @@ Las sesiones extraordinarias se ocuparán únicamente de los asuntos que estable
 
 ###### Artículo 50.
 
-En las sesiones, se contará con una persona moderadora, designada por la presidencia de entre algunas de las personas consejeras, sin perjuicio de que la presidencia pueda ejercer directamente esta función.
+En las sesiones, se contará con una persona moderadora, designada por la presidencia de entre algunas de las personas consejeras, sin perjuicio de que la presidencia pueda ejercer directamente esta función.
 
 ###### Artículo 51.
 
-En toda sesión del Consejo Estatal, se levantará el acta correspondiente. El Secretariado Estatal coordinará la elaboración y resguardo del acta que estarán a disposición de las personas consejeras.
+En toda sesión del Consejo Estatal, se levantará el acta correspondiente. El Secretariado Estatal coordinará la elaboración y resguardo del acta que estarán a disposición de las personas consejeras.
 
 ###### Artículo 52.
 
-El Secretariado Estatal, cuidará que las actas de las sesiones del Consejo Estatal, contengan por lo menos el lugar, la fecha y la hora de apertura y clausura; una relación nominal de las personas consejeras presentes y de los ausentes; las observaciones y declaración de aprobación del acta anterior; una relación sucinta, ordenada y clara de los asuntos tratados y resueltos, así como de los acuerdos tomados, detallando los nombres de los miembros y/o invitados que hubieren hecho uso de la voz y el sentido en que lo hicieron, debiendo evitar toda calificación de los discursos o exposiciones.
+El Secretariado Estatal, cuidará que las actas de las sesiones del Consejo Estatal, contengan por lo menos el lugar, la fecha y la hora de apertura y clausura; una relación nominal de las personas consejeras presentes y de los ausentes; las observaciones y declaración de aprobación del acta anterior; una relación sucinta, ordenada y clara de los asuntos tratados y resueltos, así como de los acuerdos tomados, detallando los nombres de los miembros y/o invitados que hubieren hecho uso de la voz y el sentido en que lo hicieron, debiendo evitar toda calificación de los discursos o exposiciones.
 
 #### CAPÍTULO VI · DE LAS VOTACIONES DEL CONSEJO ESTATAL
 
@@ -1152,7 +1155,7 @@ El Secretariado Estatal, cuidará que las actas de las sesiones del Consejo Est
 
 Los acuerdos y resoluciones de las personas consejeras se aprobarán por mayoría de votos y serán obligatorios para todos los integrantes del Consejo Estatal, incluyendo a quienes no hayan asistido a la sesión respectiva. No obstante, el Consejo Estatal, a moción de la presidencia, podrá determinar que para la aprobación de un acuerdo o resolución determinado, se requiera una mayoría calificada.
 
-De no obtenerse tal mayoría en una primera votación, la presidencia convocará a sesión extraordinaria para tratar dicho punto, dentro de los cinco días naturales siguientes, en la que se tomará el acuerdo respectivo, con la mayoría de los miembros presentes.
+De no obtenerse tal mayoría en una primera votación, la presidencia convocará a sesión extraordinaria para tratar dicho punto, dentro de los cinco días naturales siguientes, en la que se tomará el acuerdo respectivo, con la mayoría de los miembros presentes.
 
 En caso de empate, la presidencia tendrá voto de calidad.
 
@@ -1220,7 +1223,7 @@ Las Comisiones se integrarán y regirán conforme lo establezca el Consejo Estat
 
 Las Comisiones informarán y proporcionarán periódicamente al Consejo Estatal o cuando este lo solicite, la documentación correspondiente sobre el avance o resultados de los trabajos que el Consejo Estatal les hubiere asignado.
 
-CAPÍTULO VIII DEL CONSEJO REGIONAL DE SEGURIDAD CIUDADANA Y DE LOS CONSEJOS MUNICIPALES
+#### CAPÍTULO VIII · DEL CONSEJO REGIONAL DE SEGURIDAD CIUDADANA Y DE LOS CONSEJOS MUNICIPALES
 
 ###### Artículo 64.
 
@@ -1256,9 +1259,9 @@ Cuando en razón de los asuntos a tratar y el Consejo Municipal lo considere con
 
 Para la realización de actividades coordinadas de Seguridad Ciudadana que requieran la participación de dos o más Ayuntamientos, podrán también establecerse instancias intermunicipales, con apego a los ordenamientos correspondientes.
 
-TÍTULO CUARTO DE LOS ÓRGANOS DE PARTICIPACIÓN CIUDADANA EN MATERIA DE SEGURIDAD CIUDADANA
+### TÍTULO CUARTO · DE LOS ÓRGANOS DE PARTICIPACIÓN CIUDADANA EN MATERIA DE SEGURIDAD CIUDADANA
 
-#### CAPÍTULO ÚNICO · DE LOS COMITÉS DE PARTICIPACIÓN CIUDADANA
+#### CAPÍTULO ÚNICO · DE LOS COMITÉS DE PARTICIPACIÓN CIUDADANA
 
 ###### Artículo 68.
 
@@ -1266,7 +1269,7 @@ El Consejo Estatal, los Consejos Municipales y los Consejos Regionales de Seguri
 
 ###### Artículo 69.
 
-Cada Consejo, creará un Comité de Participación Ciudadana, en el ámbito de su competencia, que se integrará por la ciudadanía y las Personas Servidoras Públicas designadas por el consejo respectivo, a propuesta de su presidencia, procurando la presencia de las instituciones educativas, culturales, profesionales y asistenciales, así como en materia de derechos humanos interesadas en coadyuvar con los objetivos de la Seguridad Ciudadana.
+Cada Consejo, creará un Comité de Participación Ciudadana, en el ámbito de su competencia, que se integrará por la ciudadanía y las Personas Servidoras Públicas designadas por el consejo respectivo, a propuesta de su presidencia, procurando la presencia de las instituciones educativas, culturales, profesionales y asistenciales, así como en materia de derechos humanos interesadas en coadyuvar con los objetivos de la Seguridad Ciudadana.
 
 ###### Artículo 70.
 
@@ -1276,7 +1279,7 @@ Los Comités de Participación Ciudadana, deberán elegir una Mesa Directiva Hon
 
 Los Comités de Participación Ciudadana tendrán las funciones siguientes:
 
-I. Establecer, con carácter ciudadano, la vinculación con organizaciones del sector social y privado que desarrollen actividades en las materias de cultura y justicia cívica, seguridad ciudadana, procuración de justicia, protección civil, atención a víctimas del delito, prevención y reinserción social, así como en materia de derechos humanos, a fin de contribuir con la Seguridad Ciudadana;
+I. Establecer, con carácter ciudadano, la vinculación con organizaciones del sector social y privado que desarrollen actividades en las materias de cultura y justicia cívica, seguridad ciudadana, procuración de justicia, protección civil, atención a víctimas del delito, prevención y reinserción social, así como en materia de derechos humanos, a fin de contribuir con la Seguridad Ciudadana;
 
 II. Proponer reformas y evaluar políticas públicas, programas, estrategias y acciones de las instituciones en materia de seguridad ciudadana, procuración de justicia, cultura y justicia cívica, cultura en derechos humanos, atención a víctimas del delito, prevención y reinserción social y actos de corrupción, teniendo como principios rectores la prevención social de la violencia de género, de las violencias en general y del delito, la atención a las personas, la transparencia en sus procedimientos y actuaciones, la garantía del ejercicio de los derechos humanos y libertades, así como la convivencia pacífica entre todas las personas;
 
@@ -1286,11 +1289,11 @@ IV. Vigilar y evaluar el desempeño de los ministerios públicos, Instituciones 
 
 V. Presentar propuestas y ejercer el voto para el otorgamiento de reconocimientos, incentivos, estímulos y recompensas para las Personas Integrantes que destaquen en el ejercicio y recuperación de la cultura cívica, la Seguridad Ciudadana y la procuración de justicia;
 
-VI. Promover el fortalecimiento de la cultura cívica y proponer el otorgamiento de reconocimiento, incentivos, estímulos y recompensas para las personas servidoras públicas que destaquen en el ejercicio de la función de la Seguridad Ciudadana, la procuración de justicia, la cultura cívica, la cultura en derechos humanos. También podrá proponer el otorgamiento de las mismas gratificaciones a cualquier persona servidora pública, independientemente de la institución a la que esté adscrito, siempre que su labor contribuya a garantizar el ejercicio de los derechos humanos, la convivencia pacífica entre las personas y la igualdad de género;
+VI. Promover el fortalecimiento de la cultura cívica y proponer el otorgamiento de reconocimiento, incentivos, estímulos y recompensas para las personas servidoras públicas que destaquen en el ejercicio de la función de la Seguridad Ciudadana, la procuración de justicia, la cultura cívica, la cultura en derechos humanos. También podrá proponer el otorgamiento de las mismas gratificaciones a cualquier persona servidora pública, independientemente de la institución a la que esté adscrito, siempre que su labor contribuya a garantizar el ejercicio de los derechos humanos, la convivencia pacífica entre las personas y la igualdad de género;
 
 VII. Emitir opiniones en temas o asuntos específicos que le sean planteados por la Persona Titular del Ejecutivo del Estado o por los titulares de las secretarías de Gobierno y de Seguridad Ciudadana y de la Fiscalía;
 
-VIII. Recibir e integrar inconformidades ciudadanas respecto de los resultados de las acciones implementadas por las Instituciones Policiales de Seguridad Ciudadana; las funciones de prevención e investigación del delito; apoyo a las víctimas del delito; ejecución de sanciones penales; medidas de orientación, protección y tratamiento; y actos de corrupción, debiendo tener como principios rectores el estado de derecho, la vida, la protección física y de los bienes de las personas, la prevención y contención de las violencias, la prevención del delito y el combate a la delincuencia, los derechos humanos, el funcionamiento adecuado de Instituciones Policiales de Seguridad Ciudadana y de Procuración de Justicia, la objetividad y legalidad de sus actuaciones, los mecanismos de control y transparencia y el buen trato y los derechos de las personas;
+VIII. Recibir e integrar inconformidades ciudadanas respecto de los resultados de las acciones implementadas por las Instituciones Policiales de Seguridad Ciudadana; las funciones de prevención e investigación del delito; apoyo a las víctimas del delito; ejecución de sanciones penales; medidas de orientación, protección y tratamiento; y actos de corrupción, debiendo tener como principios rectores el estado de derecho, la vida, la protección física y de los bienes de las personas, la prevención y contención de las violencias, la prevención del delito y el combate a la delincuencia, los derechos humanos, el funcionamiento adecuado de Instituciones Policiales de Seguridad Ciudadana y de Procuración de Justicia, la objetividad y legalidad de sus actuaciones, los mecanismos de control y transparencia y el buen trato y los derechos de las personas;
 
 IX. Presentar denuncias, quejas o querellas por responsabilidades penales, civiles y administrativas a cargo de las Personas Integrantes y de las Instituciones de Procuración de Justicia;
 
@@ -1304,7 +1307,7 @@ XIII. Las demás señaladas en el reglamento.
 
 ###### Artículo 72.
 
-Las presidencias de los Comités de Participación Ciudadana, deberán vigilar el cumplimiento de los acuerdos y podrán participar en las reuniones de los Consejos Estatal, Regional y Municipal a invitación de las presidencias de éstos últimos, para exponer propuestas e inconformidades sobre los temas de su competencia.
+Las presidencias de los Comités de Participación Ciudadana, deberán vigilar el cumplimiento de los acuerdos y podrán participar en las reuniones de los Consejos Estatal, Regional y Municipal a invitación de las presidencias de éstos últimos, para exponer propuestas e inconformidades sobre los temas de su competencia.
 
 ###### Artículo 73.
 
@@ -1312,7 +1315,7 @@ A fin de lograr la mejor representatividad en las funciones de los Comités de P
 
 ###### Artículo 74.
 
-El Comité de Participación Ciudadana del Estado, participará en la evaluación de políticas y de Instituciones Policiales de Seguridad Ciudadana de acuerdo con lo que establezca el gobierno de la Entidad, entre otros, en los siguientes temas:
+El Comité de Participación Ciudadana del Estado, participará en la evaluación de políticas y de Instituciones Policiales de Seguridad Ciudadana de acuerdo con lo que establezca el gobierno de la Entidad, entre otros, en los siguientes temas:
 
 I. El desempeño de las Personas Integrantes y de las Personas Servidoras Públicas;
 
@@ -1326,9 +1329,9 @@ Los resultados de las evaluaciones deberán ser entregados a las Instituciones d
 
 La organización y funcionamiento de los Comités de Participación Ciudadana, se establecerán en el reglamento correspondiente.
 
-TÍTULO QUINTO DE LAS INSTITUCIONES POLICIALES DE SEGURIDAD CIUDADANA
+### TÍTULO QUINTO · DE LAS INSTITUCIONES POLICIALES DE SEGURIDAD CIUDADANA
 
-CAPÍTULO I DE LA CLASIFICACIÓN, LAS FUNCIONES Y LAS OBLIGACIONES
+#### CAPÍTULO I · DE LA CLASIFICACIÓN, LAS FUNCIONES Y LAS OBLIGACIONES
 
 ###### Artículo 76.
 
@@ -1390,7 +1393,7 @@ II. Proporcionar la información que les sea requerida para el Registro del Pers
 
 III. Inscribir por conducto de la Secretaría, en los Registros Nacional y Estatal de Armamento y Equipo, los vehículos que tengan asignados, armas y municiones autorizadas y equipo que utilicen, debiendo informar mensualmente a la Secretaría las altas, bajas y condiciones en que se encuentren, independientemente de hacerlo al momento de ocurrir dicho movimiento;
 
-IV. Someter a procedimiento ante el Consejo de Honor y supervisar el cumplimiento de las resoluciones dictadas por éste, del personal que haya cometido faltas graves, de conformidad con las disposiciones aplicables;
+IV. Someter a procedimiento ante el Consejo de Honor y supervisar el cumplimiento de las resoluciones dictadas por éste, del personal que haya cometido faltas graves, de conformidad con las disposiciones aplicables;
 
 V. Exigirle al personal que cause baja del servicio, la entrega de armas, credenciales, equipo, uniforme y divisas que se le hayan asignado para el desempeño de su cargo;
 
@@ -1400,7 +1403,7 @@ VII. Auxiliar al Ministerio Público, a las autoridades judiciales y a las admin
 
 VIII. Llevar a cabo la función de investigación de los delitos, en coadyuvancia, así como bajo la conducción y mando del Ministerio Público, en estricto apego a los principios de legalidad, objetividad, eficiencia, profesionalismo, honradez y respeto a los derechos humanos reconocidos en términos de la Constitución;
 
-IX. Auxiliar a los Centros Penitenciarios en la vigilancia, control de ingresos y egresos y traslado de sentenciados y procesados, dentro y fuera del Estado, cuando así́ les sea ordenado;
+IX. Auxiliar a los Centros Penitenciarios en la vigilancia, control de ingresos y egresos y traslado de sentenciados y procesados, dentro y fuera del Estado, cuando así les sea ordenado;
 
 X. Auxiliar en la ejecución de las penas y medidas judiciales decretadas por las autoridades jurisdiccionales federales y estatales;
 
@@ -1488,9 +1491,9 @@ VIII. Participar en operativos conjuntos con otras instituciones policiales fede
 
 IX. Practicar detenciones o aseguramientos en casos de flagrancia o caso urgente, poniendo a las personas detenidas y los bienes que se hayan asegurado o que estén bajo su custodia, a disposición de las autoridades competentes en los términos y plazos constitucionales y legales establecidos;
 
-X. Brindar protección a las personas que acudan a eventos masivos no lucrativos, cuando así lo requiera el interés público;
+X. Brindar protección a las personas que acudan a eventos masivos no lucrativos, cuando así lo requiera el interés público;
 
-XI. Colaborar y participar en los servicios de protección civil y labores de ayuda en caso de desastres naturales, actuando en coordinación con las autoridades de los tres órdenes de Gobierno, a solicitud de las autoridades competentes;
+XI. Colaborar y participar en los servicios de protección civil y labores de ayuda en caso de desastres naturales, actuando en coordinación con las autoridades de los tres órdenes de Gobierno, a solicitud de las autoridades competentes;
 
 XII. Colaborar con las autoridades municipales que lo soliciten, siempre que exista un disturbio o peligro inminente que amenace con trastornar la integridad, seguridad y paz sociales;
 
@@ -1508,21 +1511,21 @@ XVIII. Sistematizar y, en su caso, procesar para su propuesta a la Persona Titul
 
 XIX. Disponer las previsiones para vigilar que se cumplan los lineamientos y disposiciones legales establecidas en el cuidado y uso de armamento, equipo, uniformes y credenciales entregadas a los elementos de su institución, así como rendir informes cuando se les solicite;
 
-XX. Llevar a cabo el proceso de detención de personas y aseguramiento de armamento, droga u otros objetos en flagrancia, así como la disposición de éstos ante las autoridades competentes, con estricto apego a la ley. En los casos de narcomenudeo, ajustará su actuación a las previsiones respecto de la competencia y las atribuciones que para tal efecto establecen la Ley General de Salud, la Ley de Salud para el Estado de Quintana Roo y el Código Penal para el Estado de Quintana Roo;
+XX. Llevar a cabo el proceso de detención de personas y aseguramiento de armamento, droga u otros objetos en flagrancia, así como la disposición de éstos ante las autoridades competentes, con estricto apego a la ley. En los casos de narcomenudeo, ajustará su actuación a las previsiones respecto de la competencia y las atribuciones que para tal efecto establecen la Ley General de Salud, la Ley de Salud para el Estado de Quintana Roo y el Código Penal para el Estado de Quintana Roo;
 
-XXI. Dar vista al Consejo de Honor de la Secretaría sobre las faltas graves al régimen disciplinario y a los principios de actuación previstos en esta Ley, en que incurran las Personas Integrantes, así́ como al Reglamento del Servicio Profesional de Carrera Policial de la Secretaría aplicable. Asimismo, establecer las medidas de control para garantizar el cumplimiento y desempeño de las funciones asignadas a las Personas Integrantes;
+XXI. Dar vista al Consejo de Honor de la Secretaría sobre las faltas graves al régimen disciplinario y a los principios de actuación previstos en esta Ley, en que incurran las Personas Integrantes, así como al Reglamento del Servicio Profesional de Carrera Policial de la Secretaría aplicable. Asimismo, establecer las medidas de control para garantizar el cumplimiento y desempeño de las funciones asignadas a las Personas Integrantes;
 
 XXII. Promover la profesionalización de las Personas Integrantes;
 
 XXIII. Llevar a cabo las funciones y obligaciones establecidas en el Código Nacional de Procedimientos Penales;
 
-XXIV. Otorgar y garantizar la protección y auxilio en todo momento a las víctimas del delito y de violaciones de derechos humanos;
+XXIV. Otorgar y garantizar la protección y auxilio en todo momento a las víctimas del delito y de violaciones de derechos humanos;
 
 XXV. Registrar en el Informe Policial Homologado los datos de las actividades e investigaciones que realice;
 
 XXVI. Vigilar y verificar que los vehículos automotores que circulen por las vías públicas en el Estado y sus municipios, cuenten y porten la póliza de seguro vigente de responsabilidad civil por daños a terceros, y con el engomado expedido por la Secretaría de Finanzas y Planeación del Estado a vehículos que cuenten con seguro de responsabilidad civil por daños a terceros;
 
-XXVII. Coadyuvar con las demás autoridades estatales cuando sea formalmente requerido para brindar el apoyo de la fuerza pública en sus funciones de vigilancia, verificación e inspección en materia de protección civil, sanitaria y fiscal, cuando se trate de diversos establecimientos comerciales;
+XXVII. Coadyuvar con las demás autoridades estatales cuando sea formalmente requerido para brindar el apoyo de la fuerza pública en sus funciones de vigilancia, verificación e inspección en materia de protección civil, sanitaria y fiscal, cuando se trate de diversos establecimientos comerciales;
 
 XXVIII. Colaborar en auxilio de cualquier autoridad que se los requiera formalmente, tratándose de tareas propias de salvaguarda de periodistas, defensores de derechos humanos, grupos en situación de vulnerabilidad o de víctimas que se encuentren amenazadas o en situación de desplazamiento de su lugar de residencia, por causa del delito cometido contra ellas o de la violación de sus derechos humanos, y
 
@@ -1538,9 +1541,9 @@ Las policías encargadas de la investigación científica de los delitos se ubic
 
 Las policías de investigación ubicadas dentro de la estructura administrativa de las instituciones policiales, se sujetarán a lo dispuesto en esta ley y demás disposiciones aplicables, quedando a cargo de dichas instituciones, la aplicación de las normas, supervisión y operación de los procedimientos relativos al desarrollo policial. Las funciones que realizarán dichas unidades operativas de investigación, con apego a los derechos humanos, serán conforme a lo establecido en el artículo anterior, de manera enunciativa las siguientes:
 
-I. Recibir las denuncias sobre hechos que puedan ser constitutivos de delitos, cuando debido a las circunstancias del caso aquellas no puedan ser formuladas directamente ante el Ministerio Público, al que deberán informar de inmediato, así como de las diligencias practicadas y dejaran de actuar cuando éste lo determine;
+I. Recibir las denuncias sobre hechos que puedan ser constitutivos de delitos, cuando debido a las circunstancias del caso aquellas no puedan ser formuladas directamente ante el Ministerio Público, al que deberán informar de inmediato, así como de las diligencias practicadas y dejaran de actuar cuando éste lo determine;
 
-II. Deberán verificar la información de las denuncias recibidas cuando debido a las circunstancias del caso aquellas no puedan ser formuladas directamente ante el Ministerio Público, o estás no sean lo suficientemente claras o la fuente no esté identificada e informando lo conducente al Ministerio Público para que, en su caso, le dé trámite legal o la deseche de plano;
+II. Deberán verificar la información de las denuncias recibidas cuando debido a las circunstancias del caso aquellas no puedan ser formuladas directamente ante el Ministerio Público, o estás no sean lo suficientemente claras o la fuente no esté identificada e informando lo conducente al Ministerio Público para que, en su caso, le dé trámite legal o la deseche de plano;
 
 III. Practicar las diligencias necesarias que permitan el esclarecimiento de los delitos y la identificación de los probables responsables, en coadyuvancia y en cumplimiento de los mandatos del Ministerio Público, a fin de evitar que se dificulte la investigación, así como que los objetos relacionados con el delito no se pierdan, destruyan o desaparezcan, manteniendo informado en todo momento al Ministerio Público de las acciones que se lleven a cabo para tales fines;
 
@@ -1552,23 +1555,23 @@ VI. Registrar de inmediato las detenciones en términos de las disposiciones apl
 
 VII. Poner a disposición de las autoridades competentes, sin demora alguna, a las personas detenidas y los bienes que se encuentren bajo su custodia, observando en todo momento el cumplimiento de los plazos constitucionales y legales establecidos;
 
-VIII. Preservar el lugar de los hechos y la integridad de los indicios, huellas o vestigios del hecho delictuoso, así́ como los instrumentos, objetos o productos del delito. Las unidades de la policía facultadas para el procesamiento del lugar de los hechos, deberán cuando resulte necesario, fijar, señalar, levantar, embalar y entregar la evidencia física al Ministerio Público, conforme a las instrucciones de éste y en términos de las disposiciones aplicables;
+VIII. Preservar el lugar de los hechos y la integridad de los indicios, huellas o vestigios del hecho delictuoso, así como los instrumentos, objetos o productos del delito. Las unidades de la policía facultadas para el procesamiento del lugar de los hechos, deberán cuando resulte necesario, fijar, señalar, levantar, embalar y entregar la evidencia física al Ministerio Público, conforme a las instrucciones de éste y en términos de las disposiciones aplicables;
 
-IX. Proponer al Ministerio Público que requiera a las autoridades competentes, informes y documentos para fines de la investigación, cuando se trate de aquellos que sólo pueda solicitar por conducto de éste;
+IX. Proponer al Ministerio Público que requiera a las autoridades competentes, informes y documentos para fines de la investigación, cuando se trate de aquellos que sólo pueda solicitar por conducto de éste;
 
-X. Dejar constancia de cada una de sus actuaciones, así como llevar un control y seguimiento de estás. Durante el curso de la investigación deberán elaborar informes sobre el desarrollo de la misma, y rendirlos al Ministerio Público, sin perjuicio de los informes que éste le requiera;
+X. Dejar constancia de cada una de sus actuaciones, así como llevar un control y seguimiento de estás. Durante el curso de la investigación deberán elaborar informes sobre el desarrollo de la misma, y rendirlos al Ministerio Público, sin perjuicio de los informes que éste le requiera;
 
 XI. Emitir los informes, partes policiales y demás documentos que se generen, con los requisitos de fondo y forma que establezcan las disposiciones aplicables, para tal efecto se podrán apoyar en los conocimientos que resulten necesarios;
 
 XII. Proporcionar atención a víctimas, ofendidos o testigos del delito; para tal efecto deberá:
 
-a. Prestar protección y auxilio inmediato, de conformidad con las disposiciones legales aplicables;
+a. Prestar protección y auxilio inmediato, de conformidad con las disposiciones legales aplicables;
 
 b. Procurar que reciban atención médica y psicológica cuando sea necesaria;
 
 c. Adoptar las medidas que se consideren necesarias tendentes a evitar que se ponga en peligro su integridad física y psicológica, en el ámbito de su competencia;
 
-d. Preservar los indicios y elementos de prueba que la víctima y ofendido aporten en el momento de la intervención policial y remitirlos de inmediato al Ministerio Público encargado del asunto para que éste acuerde lo conducente; y
+d. Preservar los indicios y elementos de prueba que la víctima y ofendido aporten en el momento de la intervención policial y remitirlos de inmediato al Ministerio Público encargado del asunto para que éste acuerde lo conducente; y
 
 e. Asegurar que puedan llevar a cabo la identificación del imputado sin riesgo para ellos.
 
@@ -1588,7 +1591,7 @@ XIX. Aplicar, en el ámbito de competencia, los procedimientos de intercambio de
 
 XX. Entrevistar a las personas que pudieran aportar algún dato o elemento en la investigación del delito;
 
-XXI. Realizar los actos de investigación necesarios que permitan el esclarecimiento de los hechos delictivos y la identidad de quien lo cometió́ o participó en su comisión;
+XXI. Realizar los actos de investigación necesarios que permitan el esclarecimiento de los hechos delictivos y la identidad de quien lo cometió o participó en su comisión;
 
 XXII. Utilizar los conocimientos y herramientas científicas y técnicas en la investigación de los delitos;
 
@@ -1600,7 +1603,7 @@ XXV. Coordinar, en su caso, el funcionamiento de los laboratorios criminalístic
 
 XXVI. Supervisar la actualización de las bases de datos criminalísticos y de personal de la Secretaría, con datos de utilidad en la investigación de delitos, sin afectar el derecho de las personas sobre sus datos personales;
 
-XXVII. Establecer registros de la información obtenida con motivo de sus investigaciones, así́ como instituir mecanismos y protocolos para garantizar la confidencialidad e integridad de los datos obtenidos;
+XXVII. Establecer registros de la información obtenida con motivo de sus investigaciones, así como instituir mecanismos y protocolos para garantizar la confidencialidad e integridad de los datos obtenidos;
 
 XXVIII. Implementar los mecanismos que impulsen la investigación científica en áreas de oportunidad que deriven en metodologías y herramientas para la modernización continua de las diversas áreas de la Secretaría;
 
@@ -1648,9 +1651,9 @@ e. Proponer la solicitud de informes a las autoridades competentes, y
 
 f. Auxiliarse de los investigadores de campo, que le sean asignados para el cumplimiento de sus funciones.
 
-XXXVIII. Requerir a las autoridades competentes y a las personas físicas o morales, informes y documentos para fines de la investigación, en caso de negativa, informarán al Ministerio Público que corresponda para que en su caso, éste lo requiera en los términos del Código Nacional de Procedimientos Penales;
+XXXVIII. Requerir a las autoridades competentes y a las personas físicas o morales, informes y documentos para fines de la investigación, en caso de negativa, informarán al Ministerio Público que corresponda para que en su caso, éste lo requiera en los términos del Código Nacional de Procedimientos Penales;
 
-XXXIX. Realizar el informe policial homologado, así́ como realizar el parte informativo y la denuncia de hechos cuando proceda, y
+XXXIX. Realizar el informe policial homologado, así como realizar el parte informativo y la denuncia de hechos cuando proceda, y
 
 XL. Las demás que le señalen las disposiciones constitucionales, legales y reglamentarias aplicables.
 
@@ -1904,7 +1907,7 @@ X. Auxiliar a la persona Titular de la Secretaría en la Evaluación, aprobació
 
 XI. Validar a las empresas que cumplan con la totalidad de los requisitos establecidos en la normatividad vigente, para la obtención y revalidación de la autorización de prestadores del servicio de Seguridad Privada;
 
-XII. Fungir como integrante del Comité de Seguridad Técnica, de conformidad con lo establecido en la Ley sobre Venta y Consumo de Bebidas Alcohólicas en el Estado
+XII. Fungir como integrante del Comité de Seguridad Técnica, de conformidad con lo establecido en la Ley sobre Venta y Consumo de Bebidas Alcohólicas en el Estado de Quintana Roo;
 
 XIII. Supervisar el cumplimiento de los requisitos de Seguridad Técnica y Protocolos de Seguridad Interna, para la emisión del Dictamen de Anuencia;
 
@@ -1944,11 +1947,11 @@ III. Proteger la integridad física de las personas, sus propiedades, derechos y
 
 IV. Proceder a la detención del sujeto activo en los casos de flagrancia del delito y poner inmediatamente a disposición de las autoridades competentes a las personas detenidas, los bienes, objetos o instrumentos que se hayan asegurado y que se encuentren bajo su custodia en términos del artículo 16 de la Constitución, así como asegurar inmuebles objeto de delitos, en coadyuvancia con el Ministerio Público y los Poderes Judiciales federal y local en los términos que establezcan las leyes en la materia;
 
-V. Ejecutar tareas de auxilio a la población en caso de accidentes, riesgos, siniestros, emergencias o desastres naturales, en apoyo a las instituciones de protección civil del Estado y de los Municipios;
+V. Ejecutar tareas de auxilio a la población en caso de accidentes, riesgos, siniestros, emergencias o desastres naturales, en apoyo a las instituciones de protección civil del Estado y de los Municipios;
 
 VI. Solicitar a las autoridades de Seguridad Ciudadana del Estado, a través de la o el Presidente Municipal o la persona titular de la Institución Policial de Seguridad Ciudadana Municipal, la intervención de la Policía Estatal, cuando la circunstancia lo requiera;
 
-VII. Llevar el control estadístico de las faltas al Bando de Policía y gobierno, consistente en el estudio de datos cuantitativos de la población que incurrió́ en una falta administrativa;
+VII. Llevar el control estadístico de las faltas al Bando de Policía y gobierno, consistente en el estudio de datos cuantitativos de la población que incurrió en una falta administrativa;
 
 VIII. Vigilar y regular la vialidad de vehículos y peatones en las áreas urbanas del municipio;
 
@@ -1970,7 +1973,7 @@ Se constituye el ámbito policial como el espacio ideal dentro de los límites d
 
 ###### Artículo 106.
 
-La organización jerárquica de las Instituciones Policiales de Seguridad Ciudadana, considerará al menos las categorías siguientes:
+La organización jerárquica de las Instituciones Policiales de Seguridad Ciudadana, considerará al menos las categorías siguientes:
 
 I. Comisarios;
 
@@ -2020,7 +2023,7 @@ d. Policía.
 
 ###### Artículo 108.
 
-Las Instituciones Policiales de Seguridad Ciudadana se organizarán bajo un esquema de jerarquización terciaria en las tres primeras categorías, cuya célula básica se compondrá́ invariablemente por tres elementos, en cuanto a la escala básica se compondrá́ de un esquema de cuatro elementos.
+Las Instituciones Policiales de Seguridad Ciudadana se organizarán bajo un esquema de jerarquización terciaria en las tres primeras categorías, cuya célula básica se compondrá invariablemente por tres elementos, en cuanto a la escala básica se compondrá de un esquema de cuatro elementos.
 
 #### CAPÍTULO II · DE LA CARRERA POLICIAL
 
@@ -2100,7 +2103,7 @@ El grado tope es el grado máximo que pueden alcanzar las Personas Integrantes c
 
 ###### Artículo 120.
 
-El ingreso es el procedimiento de integración de los candidatos a la estructura institucional y tendrá́ verificativo al terminar la etapa de formación inicial o capacitación en la Universidad, el periodo de prácticas correspondiente y acrediten el cumplimiento de los requisitos previstos en la presente Ley.
+El ingreso es el procedimiento de integración de los candidatos a la estructura institucional y tendrá verificativo al terminar la etapa de formación inicial o capacitación en la Universidad, el periodo de prácticas correspondiente y acrediten el cumplimiento de los requisitos previstos en la presente Ley.
 
 ###### Artículo 121.
 
@@ -2702,7 +2705,7 @@ Las Personas Integrantes expresarán sus ideas a título personal, sin afectar e
 
 Las Personas Integrantes se abstendrán de condicionar el cumplimiento de sus Deberes y desempeño de sus cargos y comisiones, a cualquier demanda o petición de mejores satisfactores en sus intereses personales.
 
-CAPÍTULO XI DE LOS DERECHOS DE LAS PERSONAS INTEGRANTES DE LAS INSTITUCIONES POLICIALES DE SEGURIDAD CIUDADANA
+#### CAPÍTULO XI · DE LOS DERECHOS DE LAS PERSONAS INTEGRANTES DE LAS INSTITUCIONES POLICIALES DE SEGURIDAD CIUDADANA
 
 ###### Artículo 179.
 
@@ -2710,7 +2713,7 @@ Son derechos de quienes integran las Instituciones Policiales de Seguridad Ciuda
 
 I. Recibir cursos de formación básica para su ingreso, de capacitación, actualización, desarrollo, especialización y profesionalización y aquellos que permitan el fortalecimiento de los valores civiles y políticos;
 
-II. Participar en los concursos de promociones para ascensos cuando sean convocados por la Secretaría o la institución municipal que corresponda y obtener estímulos económicos, reconocimientos y condecoraciones, así́ como gozar de un trato digno y decoroso por parte de sus superiores jerárquicos;
+II. Participar en los concursos de promociones para ascensos cuando sean convocados por la Secretaría o la institución municipal que corresponda y obtener estímulos económicos, reconocimientos y condecoraciones, así como gozar de un trato digno y decoroso por parte de sus superiores jerárquicos;
 
 III. Percibir una remuneración digna de acuerdo al grado que determine el presupuesto de egresos correspondiente y demás prestaciones económicas que se destinen en favor de las Personas Servidoras Públicas estatales y municipales;
 
@@ -2728,13 +2731,13 @@ IX. Recibir la dotación de armas, municiones, uniformes, placas, insignias, esc
 
 X. Los demás que les confieran la presente ley y demás ordenamientos legales y aplicables.
 
-CAPÍTULO XII DE LAS OBLIGACIONES DE LAS PERSONAS INTEGRANTES DE LAS INSTITUCIONES POLICIALES DE SEGURIDAD CIUDADANA
+#### CAPÍTULO XII · DE LAS OBLIGACIONES DE LAS PERSONAS INTEGRANTES DE LAS INSTITUCIONES POLICIALES DE SEGURIDAD CIUDADANA
 
 ###### Artículo 180.
 
 Con el objeto de garantizar el cumplimiento de los principios constitucionales de legalidad, objetividad, eficiencia, profesionalismo, honradez y respeto a los derechos humanos, las Personas Integrantes de las Instituciones Policiales de Seguridad Ciudadana del Estado y de los Municipios se sujetarán a las siguientes obligaciones:
 
-I. Conducirse siempre con dedicación y disciplina; así́ como, con apego al orden jurídico y respeto a las garantías individuales y derechos humanos reconocidos en la Constitución;
+I. Conducirse siempre con dedicación y disciplina; así como, con apego al orden jurídico y respeto a las garantías individuales y derechos humanos reconocidos en la Constitución;
 
 II. Preservar el sigilo de los asuntos que por razón del desempeño de su función conozcan, en términos de las disposiciones aplicables;
 
@@ -2742,7 +2745,7 @@ III. Prestar auxilio a las personas amenazadas por algún peligro o que hayan si
 
 IV. Cumplir sus funciones con absoluta imparcialidad y sin discriminación alguna;
 
-V. Abstenerse en todo momento de infligir o tolerar actos de tortura, aun cuando se trate de una Orden superior o se argumenten circunstancias especiales, tales como amenaza a la Seguridad Ciudadana, urgencia de las investigaciones o cualquier otra; al conocimiento de ello, lo denunciará inmediatamente ante la autoridad competente;
+V. Abstenerse en todo momento de infligir o tolerar actos de tortura, aun cuando se trate de una Orden superior o se argumenten circunstancias especiales, tales como amenaza a la Seguridad Ciudadana, urgencia de las investigaciones o cualquier otra; al conocimiento de ello, lo denunciará inmediatamente ante la autoridad competente;
 
 VI. Observar un trato respetuoso con todas las personas, debiendo abstenerse de todo acto arbitrario y de limitar indebidamente las acciones o manifestaciones que en ejercicio de sus derechos constitucionales y con carácter pacífico realice la población;
 
@@ -2762,7 +2765,7 @@ XIII. Preservar, conforme a las disposiciones aplicables, las pruebas e indicios
 
 XIV. Abstenerse de disponer de los bienes asegurados para beneficio propio o de terceros, salvo en casos contemplados por la ley;
 
-XV. Someterse a evaluaciones periódicas para acreditar el cumplimiento de sus requisitos de permanencia, así́ como obtener y mantener vigente la certificación respectiva;
+XV. Someterse a evaluaciones periódicas para acreditar el cumplimiento de sus requisitos de permanencia, así como obtener y mantener vigente la certificación respectiva;
 
 XVI. Informar al superior jerárquico, de manera inmediata, las omisiones, actos indebidos o constitutivos de delito, de sus subordinados o iguales en categoría jerárquica;
 
@@ -2776,7 +2779,7 @@ XX. Abstenerse de sustraer, ocultar, alterar o dañar información o bienes en p
 
 XXI. Abstenerse, conforme a las disposiciones aplicables, de dar a conocer por cualquier medio a quien no tenga derecho, documentos, registros, imágenes, constancias, estadísticas, reportes o cualquier otra información reservada o confidencial de la que tenga conocimiento en ejercicio y con motivo de su empleo, cargo o comisión;
 
-XXII. Atender con diligencia la solicitud de informe, queja o auxilio de la ciudadanía, o de sus propios subordinados y en caso de que la petición rebase su competencia, deberá́ turnarlo al área que corresponda;
+XXII. Atender con diligencia la solicitud de informe, queja o auxilio de la ciudadanía, o de sus propios subordinados y en caso de que la petición rebase su competencia, deberá turnarlo al área que corresponda;
 
 XXIII. Abstenerse de introducir a las instalaciones de sus instituciones, bebidas embriagantes, sustancias psicotrópicas, estupefacientes u otras sustancias adictivas de carácter ilegal, prohibido o controlado, salvo sean producto de detenciones, cateos, aseguramientos u otros similares, mismas que deberán ponerse inmediatamente a disposición de la autoridad competente;
 
@@ -3684,13 +3687,9 @@ II. En el período de lactancia podrán contar con dos reposos extraordinarios p
 
 III. Podrán acceder a jornadas con flexibilidad de horario que les permita atender necesidades médicas y de planificación familiar, debiéndose observar lo que dispone esta Ley para el trámite y autorización de las solicitudes.
 
-TÍTULO SÉPTIMO
+### TÍTULO SÉPTIMO · DE LA EVALUACIÓN Y CONTROL DE CONFIANZA DE LAS PERSONAS INTEGRANTES DE LAS INSTITUCIONES DE SEGURIDAD CIUDADANA
 
-DE LA EVALUACIÓN Y CONTROL DE CONFIANZA DE LAS PERSONAS INTEGRANTES DE LAS INSTITUCIONES DE SEGURIDAD CIUDADANA
-
-CAPÍTULO ÚNICO
-
-DEL CENTRO ESTATAL DE EVALUACIÓN Y CONTROL DE CONFIANZA (C3)
+#### CAPÍTULO ÚNICO · DEL CENTRO ESTATAL DE EVALUACIÓN Y CONTROL DE CONFIANZA (C3)
 
 ###### Artículo 280.
 
@@ -3700,11 +3699,11 @@ El C3, es un órgano desconcentrado de la Secretaría de Gobierno, encargado de 
 
 ###### Artículo 281.
 
-El C3, aplicará evaluaciones tanto en los procesos de selección de aspirantes, como en la evaluación para la permanencia, el desarrollo y la promoción de los mismos.
+El C3, aplicará evaluaciones tanto en los procesos de selección de aspirantes, como en la evaluación para la permanencia, el desarrollo y la promoción de los mismos.
 
 ###### Artículo 282.
 
-En su operación, el C3, considerará las políticas, procedimientos, lineamientos y criterios que emita la Secretaría de Gobierno y la Secretaría, así como los criterios y directrices establecidos por el Sistema Nacional y el Sistema Estatal.
+En su operación, el C3, considerará las políticas, procedimientos, lineamientos y criterios que emita la Secretaría de Gobierno y la Secretaría, así como los criterios y directrices establecidos por el Sistema Nacional y el Sistema Estatal.
 
 *Artículo reformado POE 15-10-2024*
 
@@ -4050,11 +4049,9 @@ VIII. Los demás que adquiera por cualquier otro título legal.
 
 *Artículo adicionado POE 04-12-2025*
 
-TÍTULO NOVENO
+### TÍTULO NOVENO · DE LA PLATAFORMA DE INFORMACIÓN EN MATERIA DE SEGURIDAD CIUDADANA
 
-DE LA PLATAFORMA DE INFORMACIÓN EN MATERIA DE SEGURIDAD CIUDADANA
-
-CAPÍTULO I DISPOSICIONES GENERALES
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 292.
 
@@ -4092,13 +4089,13 @@ III. Establecer un sistema destinado a la coordinación y ejecución de los mét
 
 IV. Consolidar la debida integración de fichas de personas, grupos y organizaciones criminales en el ámbito de su competencia;
 
-V. Proponer al Ministerio Público Federal o local para fines de la investigación que requiera a las autoridades competentes, informes y documentos, cuando se trate de aquellos que sólo pueda solicitar por conducto de éste;
+V. Proponer al Ministerio Público Federal o local para fines de la investigación que requiera a las autoridades competentes, informes y documentos, cuando se trate de aquellos que sólo pueda solicitar por conducto de éste;
 
 VI. Integrar y operar las bases de datos de Plataforma México en el ámbito de sus atribuciones y competencia;
 
 VII. Establecer, en las Instituciones Policiales de Seguridad Ciudadana, criterios y políticas, para el uso de equipos e instrumentos técnicos especializados para la investigación de los delitos;
 
-VIII. Determinar métodos de comunicación y redes de información policial para el acopio y clasificación oportuna de datos relacionados con las formas de organización y modos de operación de las organizaciones criminales, así́ como la sistematización de la información mediante el uso de tecnología de punta, e
+VIII. Determinar métodos de comunicación y redes de información policial para el acopio y clasificación oportuna de datos relacionados con las formas de organización y modos de operación de las organizaciones criminales, así como la sistematización de la información mediante el uso de tecnología de punta, e
 
 IX. Implementar en las respectivas Instituciones Policiales de Seguridad Ciudadana, métodos, técnicas y procedimientos para la identificación, recopilación, clasificación y análisis de datos, imágenes y demás elementos de información.
 
@@ -4310,19 +4307,19 @@ En el Presupuesto de Egresos del Gobierno del Estado de cada ejercicio fiscal, s
 
 Las Leyes, reglamentos, acuerdos, decretos y demás normativa estatal o municipal establecerán las reglas de distribución, operación, fiscalización y rendición de cuentas de estos fondos o fideicomisos.
 
-TÍTULO DÉCIMO PRIMERO DE LOS PROGRAMAS DE SEGURIDAD CIUDADANA
+### TÍTULO DÉCIMO PRIMERO · DE LOS PROGRAMAS DE SEGURIDAD CIUDADANA
 
-CAPÍTULO I DEL PROGRAMA ESTATAL DE SEGURIDAD CIUDADANA
+#### CAPÍTULO I · DEL PROGRAMA ESTATAL DE SEGURIDAD CIUDADANA
 
 ###### Artículo 323.
 
-El Programa Estatal de Seguridad Ciudadana es el documento que contiene las políticas y acciones que en forma planeada y coordinada deberán realizar las Instituciones Policiales de Seguridad Ciudadana. Será aprobado por la Persona Titular del Ejecutivo del Estado a propuesta de la Persona Titular de la Secretaría.
+El Programa Estatal de Seguridad Ciudadana es el documento que contiene las políticas y acciones que en forma planeada y coordinada deberán realizar las Instituciones Policiales de Seguridad Ciudadana. Será aprobado por la Persona Titular del Ejecutivo del Estado a propuesta de la Persona Titular de la Secretaría.
 
-El Programa Estatal será obligatorio y prioritario y su ejecución se ajustará a la disponibilidad presupuestal, así́ como a los lineamientos que sobre el mismo dicte el Consejo Estatal.
+El Programa Estatal será obligatorio y prioritario y su ejecución se ajustará a la disponibilidad presupuestal, así como a los lineamientos que sobre el mismo dicte el Consejo Estatal.
 
 ###### Artículo 324.
 
-Corresponde a la Secretaría, la elaboración e implementación del Programa Estatal, el cual deberá́ guardar congruencia con el Plan Estatal de Desarrollo, sujetándose a las previsiones contenidas en el mismo, así́ como en los lineamientos que al efecto expida el Consejo Nacional y contendrá, entre otros, los siguientes rubros:
+Corresponde a la Secretaría, la elaboración e implementación del Programa Estatal, el cual deberá guardar congruencia con el Plan Estatal de Desarrollo, sujetándose a las previsiones contenidas en el mismo, así como en los lineamientos que al efecto expida el Consejo Nacional y contendrá, entre otros, los siguientes rubros:
 
 I. Justificación;
 
@@ -4340,7 +4337,7 @@ VII. Requerimientos y financiamiento;
 
 VIII. Metas;
 
-IX. Alineación con los instrumentos de planeación del Estado, así́ como con los establecidos por el Sistema Nacional;
+IX. Alineación con los instrumentos de planeación del Estado, así como con los establecidos por el Sistema Nacional;
 
 X. Los indicadores necesarios para el seguimiento y evaluación;
 
@@ -4348,13 +4345,13 @@ XI. Evaluación, y
 
 XII. Propuesta de distribución y aplicación de los recursos para la Seguridad Ciudadana.
 
-El Programa Estatal deberá elaborarse y, previamente a su aprobación de la Persona Titular del Ejecutivo del Estado, someterse a la opinión del Consejo Estatal. Se revisará anualmente de conformidad con los lineamientos y criterios que establezcan por los mecanismos de evaluación del Estado.
+El Programa Estatal deberá elaborarse y, previamente a su aprobación de la Persona Titular del Ejecutivo del Estado, someterse a la opinión del Consejo Estatal. Se revisará anualmente de conformidad con los lineamientos y criterios que establezcan por los mecanismos de evaluación del Estado.
 
-CAPÍTULO II DE LOS PROGRAMAS MUNICIPALES
+#### CAPÍTULO II · DE LOS PROGRAMAS MUNICIPALES
 
 ###### Artículo 325.
 
-Los Ayuntamientos del Estado deberán conducir sus actividades en materia de Seguridad Ciudadana, con sujeción a las orientaciones, lineamientos y políticas establecidas en sus Planes Municipales de Desarrollo. En congruencia con éstos y con los Programas Nacional y Estatal de Seguridad Ciudadana, deberán de elaborar sus Programas Municipales.
+Los Ayuntamientos del Estado deberán conducir sus actividades en materia de Seguridad Ciudadana, con sujeción a las orientaciones, lineamientos y políticas establecidas en sus Planes Municipales de Desarrollo. En congruencia con éstos y con los Programas Nacional y Estatal de Seguridad Ciudadana, deberán de elaborar sus Programas Municipales.
 
 ###### Artículo 326.
 
@@ -4526,7 +4523,7 @@ SÉPTIMO. La Secretaría de Seguridad Ciudadana deberá establecer y poner en op
 
 OCTAVO. El Gobierno del Estado de Quintana Roo, a través de sus dependencias y organismos auxiliares, y los Ayuntamientos deberán proveer lo necesario para el correcto y eficaz cumplimiento de lo previsto en el presente Decreto.
 
-NOVENO. Las erogaciones que, en su caso, se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo al presupuesto aprobado de los sujetos obligados por este instrumento, lo cual se llevará a cabo de manera progresiva, conforme a la disponibilidad presupuestal, con el objeto de cumplir con las obligaciones que tendrán a su cargo las autoridades competentes, por lo que no incrementarán su presupuesto y no se autorizarán recursos adicionales para el presente ejercicio fiscal.
+NOVENO. Las erogaciones que, en su caso, se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo al presupuesto aprobado de los sujetos obligados por este instrumento, lo cual se llevará a cabo de manera progresiva, conforme a la disponibilidad presupuestal, con el objeto de cumplir con las obligaciones que tendrán a su cargo las autoridades competentes, por lo que no incrementarán su presupuesto y no se autorizarán recursos adicionales para el presente ejercicio fiscal.
 
 Salón de Sesiones del Honorable Poder Legislativo, en la ciudad de Chetumal, capital del Estado de Quintana Roo, a los diez días del mes de diciembre el año dos mil veinticinco.
 
@@ -4628,13 +4625,13 @@ Legislatura Estado
 
 15 de octubre de 2024 Decreto No. 009 SEGUNDO. SE REFORMAN: El artículo 14; el artículo 280; el artículo XVIII Legislatura 282 y la fracción XV del artículo 283.
 
-ÚNICO. SE REFORMAN: La denominación del Título Octavo quedando “De la Universidad de Ciencias y Disciplinas de la Seguridad de Quintana Roo”, la nomenclatura del Capítulo Único del Título Octavo quedando como Capítulo Primero denominado “Disposiciones Generales”; los artículos 285, 286, 287, 288, 289, 290 y 291. SE ADICIONAN: La fracción XXXI Bis al artículo 3°; el Capítulo Segundo denominado “De los Órganos 04 de diciembre de 2025 Decreto No. 152 de Gobierno y Administración”, el Capítulo Tercero denominado “De la XVIII Legislatura Junta de Gobierno de la Universidad de Ciencias y Disciplinas de la Seguridad de Quintana Roo”, el Capítulo Cuarto denominado “De la Rectoría de la Universidad de Ciencias y Disciplinas de la Seguridad de Quintana Roo, el Capítulo Quinto denominado “Del Órgano Interno de Control” y el Capitulo Sexto denominado “Del Patrimonio y las Relaciones Laborales de la Universidad”, todos al Título Octavo; los artículos 286 Bis, 286 Ter, 288 Bis, 288 Ter, 288 Quáter, 289 Bis y 289 Ter y 291 Bis.
+ÚNICO. SE REFORMAN: La denominación del Título Octavo quedando “De la Universidad de Ciencias y Disciplinas de la Seguridad de Quintana Roo”, la nomenclatura del Capítulo Único del Título Octavo quedando como Capítulo Primero denominado “Disposiciones Generales”; los artículos 285, 286, 287, 288, 289, 290 y 291. SE ADICIONAN: La fracción XXXI Bis al artículo 3°; el Capítulo Segundo denominado “De los Órganos 04 de diciembre de 2025 Decreto No. 152 de Gobierno y Administración”, el Capítulo Tercero denominado “De la XVIII Legislatura Junta de Gobierno de la Universidad de Ciencias y Disciplinas de la Seguridad de Quintana Roo”, el Capítulo Cuarto denominado “De la Rectoría de la Universidad de Ciencias y Disciplinas de la Seguridad de Quintana Roo, el Capítulo Quinto denominado “Del Órgano Interno de Control” y el Capitulo Sexto denominado “Del Patrimonio y las Relaciones Laborales de la Universidad”, todos al Título Octavo; los artículos 286 Bis, 286 Ter, 288 Bis, 288 Ter, 288 Quáter, 289 Bis y 289 Ter y 291 Bis.
 
-Decreto No. 182 CUARTO. Se reforma la fracción V del artículo 94 de la Ley de Seguridad 10 de diciembre de 2025
+Decreto No. 182 CUARTO. Se reforma la fracción V del artículo 94 de la Ley de Seguridad 10 de diciembre de 2025
 
 XVIII Legislatura Ciudadana del Estado de Quintana Roo.
 
-ÚNICO. Se reforman: Las fracciones XII y XIII del artículo 17; las fracciones XLI y XLII del artículo 19; las fracciones XVIII y XIX del artículo 21; el primer párrafo del artículo 22; la fracción V del artículo 24; las fracciones IV y V del artículo 34; Se adicionan: La fracción IV BIS al Decreto No. 183 artículo 3°; la fracción XIV al artículo 17; la fracción XLIII al artículo 19; las 10 de diciembre de 2025 XVIII Legislatura fracciones XX y XXI al artículo 21; un último párrafo al artículo 22; la fracción VI al artículo 34; el Capítulo II Bis denominado “De las Mesas de Paz” al Título Tercero, que comprende los artículos 35 Bis, 35 Ter, 35 Quáter y 35 Quinquies; y un artículo 319 Bis, todos de la Ley de Seguridad Ciudadana del Estado de Quintana Roo.
+ÚNICO. Se reforman: Las fracciones XII y XIII del artículo 17; las fracciones XLI y XLII del artículo 19; las fracciones XVIII y XIX del artículo 21; el primer párrafo del artículo 22; la fracción V del artículo 24; las fracciones IV y V del artículo 34; Se adicionan: La fracción IV BIS al Decreto No. 183 artículo 3°; la fracción XIV al artículo 17; la fracción XLIII al artículo 19; las 10 de diciembre de 2025 XVIII Legislatura fracciones XX y XXI al artículo 21; un último párrafo al artículo 22; la fracción VI al artículo 34; el Capítulo II Bis denominado “De las Mesas de Paz” al Título Tercero, que comprende los artículos 35 Bis, 35 Ter, 35 Quáter y 35 Quinquies; y un artículo 319 Bis, todos de la Ley de Seguridad Ciudadana del Estado de Quintana Roo.
 
 Decreto No. 184 TERCERO. Se reforman: las fracciones XIII y XIV del artículo 2; el artículo
 

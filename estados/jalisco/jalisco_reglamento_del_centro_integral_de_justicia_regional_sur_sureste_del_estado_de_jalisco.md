@@ -4,16 +4,13 @@ slug: jalisco_reglamento_del_centro_integral_de_justicia_regional_sur_sureste_de
 kind: reglamento
 jurisdiction: Jalisco
 last_reform: '2000-11-30'
-articles: 133
+articles: 134
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20del%20Centro%20Integral%20de%20Justicia%20Regional%20Sur-Sureste%20del%20Edo.%20de%20Jal..doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2000-11-30'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Reglamento del Centro Integral de Justicia Regional Sur-Sureste del Estado de Jalisco
@@ -178,7 +175,9 @@ d). Que de los estudios médicos y psicológicos que se le practiquen se despren
 
 Los que se encuentren en el supuesto señalado en el inciso d) de la fracción III del artículo anterior y que ingresen al Centro, se les otorgará por separado el tratamiento correspondiente en el área de conductas especiales. Este tratamiento será técnico, nunca infamante y se determinará con acuerdo del Director del Centro, previa consulta del Consejo Técnico Interdisciplinario. En estos casos, se realizarán, por conducto del Director del Centro, todas las gestiones para promover el traslado del interno a una institución penitenciaria diversa, que cuente con los servicios necesarios para su atención y tratamiento.
 
-Artículo.- 21.- Por ningún motivo se autorizará el ingreso de sentenciados, si no fue presentado con anterioridad el expediente único de los mismos, el cual deberá integrarse con el estudio de personalidad, así como con los documentos e información relativa a las siguientes áreas:
+###### Artículo 21.
+
+Por ningún motivo se autorizará el ingreso de sentenciados, si no fue presentado con anterioridad el expediente único de los mismos, el cual deberá integrarse con el estudio de personalidad, así como con los documentos e información relativa a las siguientes áreas:
 
 I. Jurídica;
 

@@ -566,8 +566,6 @@ Los derechos a percibir pensión se pierden para los beneficiarios del trabajado
 
 I. (DEROGADA, P.O. 06 DE MAYO DE 2022)
 
-;
-
 *REFORMADA, P.O. 14 DE ENERO DE 2022*
 
 II. Cuando los hijos del trabajador o pensionado cumplan la mayoría de edad, salvo lo dispuesto en el Artículo 42 fracción I de esta Ley; y

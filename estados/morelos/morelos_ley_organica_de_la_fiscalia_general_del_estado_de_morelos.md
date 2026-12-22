@@ -3,9 +3,10 @@ title: Ley Orgánica de la Fiscalía General del Estado de Morelos
 slug: morelos_ley_organica_de_la_fiscalia_general_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2024-01-25'
 articles: 159
 source: https://marcojuridico.morelos.gob.mx/documentos/2828/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
 audit: publicado
@@ -577,29 +578,29 @@ XVI. Las demás que resulten necesarias para su funcionamiento y las que dispong
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma por artículo primero del DECRETO NÚMERO MIL SEISCIENTOS DIECINUEVE POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES A LA LEY ORGÁNICA DE LA FISCALÍA GENERAL DEL ESTADO DE MORELOS, POR LA QUE SE CREA LA “FISCALÍA ESPECIALIZADA EN LA INVESTIGACIÓN DE DELITOS DE TORTURA, publicado en el Periódico Oficial “Tierra y Libertad” No. 6274 Extraordinaria, de fecha 2024/01/25. Vigencia: 2024/01/26. Antes decía: Artículo \*26. …*
+*REFORMA VIGENTE.- Se reforma por artículo primero del DECRETO NÚMERO MIL SEISCIENTOS DIECINUEVE POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES A LA LEY ORGÁNICA DE LA FISCALÍA GENERAL DEL ESTADO DE MORELOS, POR LA QUE SE CREA LA “FISCALÍA ESPECIALIZADA EN LA INVESTIGACIÓN DE DELITOS DE TORTURA, publicado en el Periódico Oficial “Tierra y Libertad” No. 6274 Extraordinaria, de fecha 2024/01/25. Vigencia: 2024/01/26. Antes decía: Artículo 26. …*
 
-I a IV…
+*I a IV…*
 
-V. Fiscalías Regionales;
+*V. Fiscalías Regionales;*
 
-VI. Coordinación General de Órganos Auxiliares;
+*VI. Coordinación General de Órganos Auxiliares;*
 
-VII. Coordinación General de la Policía de Investigación Criminal;
+*VII. Coordinación General de la Policía de Investigación Criminal;*
 
-VIII. Direcciones Generales;
+*VIII. Direcciones Generales;*
 
-IX. Derogada
+*IX. Derogada*
 
-X. Unidad de Representación Social;
+*X. Unidad de Representación Social;*
 
-XI. Direcciones de Área;
+*XI. Direcciones de Área;*
 
-XII. Unidades de Investigación;
+*XII. Unidades de Investigación;*
 
-XIII. Unidades Especializadas de Investigación, y
+*XIII. Unidades Especializadas de Investigación, y*
 
-XIV. Las demás que resulten necesarias para su funcionamiento y las que disponga la normativa aplicable y reglamentaria, de conformidad con el presupuesto autorizado para ello.
+*XIV. Las demás que resulten necesarias para su funcionamiento y las que disponga la normativa aplicable y reglamentaria, de conformidad con el presupuesto autorizado para ello.*
 
 *REFORMA VIGENTE.- Derogada la fracción IX, por artículo primero del Decreto No. 242, publicado en el Periódico Oficial “Tierra y Libertad” No. 5707, de fecha 2019/05/22. Vigencia: 2019/05/23. Antes decía: IX. Procuraduría de Protección de Niñas, Niños y Adolescentes y la Familia.*
 
@@ -1163,9 +1164,9 @@ El Fiscal General será suplido en su ausencia absoluta en términos de lo dispu
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 3447, publicado en el Periódico Oficial “Tierra y Libertad” No. 5628, de fecha 2018/08/30. Vigencia 2018/08/31. Antes decía: El Fiscal General será suplido en sus ausencias absolutas en términos de lo dispuesto por la Constitución Política del Estado Libre y Soberano de Morelos.*
 
-En el Reglamento se normará la suplencia del Fiscal General en los casos de ausencia temporal, suplencia que no podrá durar más de noventa días naturales.
+*En el Reglamento se normará la suplencia del Fiscal General en los casos de ausencia temporal, suplencia que no podrá durar más de noventa días naturales.*
 
-El servidor público que supla al Fiscal General ante su ausencia absoluta ejercerá las atribuciones que le confieran la Constitución Política del Estado Libre y Soberano de Morelos, la presente Ley y las demás normas que resulten aplicables.
+*El servidor público que supla al Fiscal General ante su ausencia absoluta ejercerá las atribuciones que le confieran la Constitución Política del Estado Libre y Soberano de Morelos, la presente Ley y las demás normas que resulten aplicables.*
 
 ###### Artículo 76.
 
@@ -1241,7 +1242,7 @@ El Reglamento determinará los requisitos que deberán satisfacer las personas t
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 3447, publicado en el Periódico Oficial “Tierra y Libertad” No. 5628, de fecha 2018/08/30. Vigencia 2018/08/31. Antes decía: El personal de la Fiscalía General que no realice funciones policiales, de pericia o de investigación y que no pertenezca al Servicio de Carrera, mantendrá una relación de carácter laboral con la Fiscalía General, por lo que el ingreso y permanencia serán de conformidad con las disposiciones legales que para tal efecto se encuentren vigentes en la Entidad.*
 
-El Reglamento determinará los requisitos que deberán satisfacer las personas titulares de las Unidades Administrativas que integran la Fiscalía General, que no se encuentren bajo el supuesto establecido en el párrafo anterior.
+*El Reglamento determinará los requisitos que deberán satisfacer las personas titulares de las Unidades Administrativas que integran la Fiscalía General, que no se encuentren bajo el supuesto establecido en el párrafo anterior.*
 
 ###### Artículo 84.
 
@@ -1383,8 +1384,6 @@ XX. No ingerir bebidas alcohólicas, sustancias psicotrópicas, estupefacientes,
 
 XXI. Las demás que le confieran la presente Ley, el Reglamento y otras disposiciones jurídicas aplicables
 
-.
-
 ###### Artículo 94.
 
 El personal de la Fiscalía General deberá abstenerse de:
@@ -1431,7 +1430,7 @@ El Fiscal en Retiro tiene el derecho de portación de arma oficial de forma vita
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 242, publicado en el Periódico Oficial “Tierra y Libertad” No. 5707, de fecha 2019/05/22. Vigencia: 2019/05/23. Antes decía: Los Fiscales General, Anticorrupción y Antisecuestro, con el fin de salvaguardar su integridad física y la de sus familias, a partir de que dejen el cargo por cualquier motivo, contarán con el mismo dispositivo de seguridad que tuvieron asignado durante el ejercicio de sus funciones, por el mismo tiempo de su desempeño, percibiendo también el equivalente al cincuenta por ciento de su último salario neto, en forma vitalicia.*
 
-Lo anterior sin perjuicio de sus derechos jubilatorios y pensionarios adquiridos.
+*Lo anterior sin perjuicio de sus derechos jubilatorios y pensionarios adquiridos.*
 
 ###### Artículo 101.
 
@@ -1563,19 +1562,19 @@ El cargo de Consejero de Honor y Justicia será honorífico, por lo que no se re
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 3447, publicado en el Periódico Oficial “Tierra y Libertad” No. 5628, de fecha 2018/08/30. Vigencia 2018/08/31. Antes decía: El Consejo de Honor estará integrado por:*
 
-I. El Fiscal General o el representante que éste designe, quien fungirá como Presidente y contará con voz y voto de calidad, en caso de empate;
+*I. El Fiscal General o el representante que éste designe, quien fungirá como Presidente y contará con voz y voto de calidad, en caso de empate;*
 
-II. Un representante del Secretariado Ejecutivo Estatal, que contará con voz y voto;
+*II. Un representante del Secretariado Ejecutivo Estatal, que contará con voz y voto;*
 
-III. Un representante de la Secretaría de Gobierno, que contará con voz y voto;
+*III. Un representante de la Secretaría de Gobierno, que contará con voz y voto;*
 
-IV. Un representante de la Secretaría de la Contraloría, que contará con voz y voto;
+*IV. Un representante de la Secretaría de la Contraloría, que contará con voz y voto;*
 
-V. Un representante del Consejo Ciudadano de Seguridad Morelos, que contará con voz y voto, y
+*V. Un representante del Consejo Ciudadano de Seguridad Morelos, que contará con voz y voto, y*
 
-VI. La persona titular de la Visitaduría General y de Asuntos Internos, quien fungirá como Secretario Técnico y sólo tendrá derecho a voz.
+*VI. La persona titular de la Visitaduría General y de Asuntos Internos, quien fungirá como Secretario Técnico y sólo tendrá derecho a voz.*
 
-El cargo de Consejero de Honor y Justicia será honorífico y deberá acreditar el perfil de licenciatura en derecho, con excepción del vocal señalado en la fracción V.
+*El cargo de Consejero de Honor y Justicia será honorífico y deberá acreditar el perfil de licenciatura en derecho, con excepción del vocal señalado en la fracción V.*
 
 ###### Artículo 118.
 
@@ -1933,7 +1932,7 @@ La Comisión de Reformas se regirá por su propio Reglamento.
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 242, publicado en el Periódico Oficial “Tierra y Libertad” No. 5707, de fecha 2019/05/22. Vigencia: 2019/05/23. Antes decía: La Comisión de Reformas se regir á por su propio Reglamento.*
 
-La presente Ley no podrá ser objeto de reforma, adición, derogación o abrogación, sin que medie participación de la Comisión de Reformas a que se refiere este Título, a través de la persona que funga como enlace con el Poder Legislativo para tales efectos, designada por el Fiscal General.
+*La presente Ley no podrá ser objeto de reforma, adición, derogación o abrogación, sin que medie participación de la Comisión de Reformas a que se refiere este Título, a través de la persona que funga como enlace con el Poder Legislativo para tales efectos, designada por el Fiscal General.*
 
 *OBSERVACIÓN GENERAL.- El artículo primero del Decreto No. 242 arriba mencionado no señala una reforma al presente artículo; sin embargo, dentro del cuerpo del Decreto se realiza una modificación. No encontrándose fe de erratas a la fecha.*
 

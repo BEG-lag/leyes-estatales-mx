@@ -228,15 +228,15 @@ V. Todos aquellos que determine la presente ley o cualquier otro ordenamiento ju
 
 ###### ARTICULO 11.
 
-La Comisión Interinstitucional se constituye como una instancia de carácter permanente del Ejecutivo del Estado, que tendrá́ por objeto garantizar que la ejecución de los programas en materia de atención a las personas con la condición del espectro autista, se realice de manera coordinada.
+La Comisión Interinstitucional se constituye como una instancia de carácter permanente del Ejecutivo del Estado, que tendrá por objeto garantizar que la ejecución de los programas en materia de atención a las personas con la condición del espectro autista, se realice de manera coordinada.
 
 Los acuerdos adoptados en el seno de la Comisión serán obligatorios, por lo que las autoridades competentes deberán cumplirlos a fin de lograr los objetivos de la presente ley.
 
 ###### ARTICULO 12.
 
-La Comisión estará́ integrada por los titulares de las siguientes dependencias del Gobierno del Estado, o bien una persona designada por estos, y por los siguientes representantes:
+La Comisión estará integrada por los titulares de las siguientes dependencias del Gobierno del Estado, o bien una persona designada por estos, y por los siguientes representantes:
 
-I. La Secretaría, quien presidirá́ la Comisión;
+I. La Secretaría, quien presidirá la Comisión;
 
 II. La Secretaría General de Gobierno;
 

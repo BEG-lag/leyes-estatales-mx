@@ -3,9 +3,10 @@ title: Ley Estatal de Fauna
 slug: morelos_ley_estatal_de_fauna
 kind: ley
 jurisdiction: Morelos
-last_reform: '2026-11-18'
+last_reform: '2026-11-28'
 articles: 97
 source: https://marcojuridico.morelos.gob.mx/documentos/2751/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
 audit: publicado
@@ -37,15 +38,15 @@ Esta Ley reconoce a los animales como seres sintientes y, por lo tanto, deben re
 
 *REFORMA VIGENTE: Se adiciona un último párrafo al artículo 1 del presente ordenamiento, por ARTICULO PRIMERO del Decreto No. 1176, publicado en el Periódico Oficial “Tierra y Libertad” número 6626 de fecha 2026/11/18. Vigente. 2026/11/19.*
 
-*REFORMA VIGENTE: Se reforma el primer párrafo y la fracción I, por ARTÍCULO PRIMERO del Decreto número mil seiscientos noventa y siete por el que se reforman, adicionan y derogan diversas disposiciones a la Ley Estatal de Fauna, publicado en el Periódico Oficial “Tierra y Libertad” No. 6280 Alcance, de fecha 2024/02/14. Vigencia 2024/02/15. Antes decía: ARTÍCULO \*1.- La presente Ley tiene como finalidad regular la protección de los animales domésticos, de servicio y a las especies silvestres que se encuentren dentro del Estado de Morelos. Las disposiciones de ésta son de interés público y tienen los siguientes objetivos:*
+*REFORMA VIGENTE: Se reforma el primer párrafo y la fracción I, por ARTÍCULO PRIMERO del Decreto número mil seiscientos noventa y siete por el que se reforman, adicionan y derogan diversas disposiciones a la Ley Estatal de Fauna, publicado en el Periódico Oficial “Tierra y Libertad” No. 6280 Alcance, de fecha 2024/02/14. Vigencia 2024/02/15. Antes decía: ARTÍCULO 1.- La presente Ley tiene como finalidad regular la protección de los animales domésticos, de servicio y a las especies silvestres que se encuentren dentro del Estado de Morelos. Las disposiciones de ésta son de interés público y tienen los siguientes objetivos:*
 
-I.- Fomentar el trato humanitario para los animales domésticos, de servicio y silvestres…
+*I.- Fomentar el trato humanitario para los animales domésticos, de servicio y silvestres…*
 
 *REFORMA VIGENTE: Se reforma el primer párrafo y su fracción I del Artículo 1, por ARTÍCULO PRIMERO del Decreto No. 1476, publicado en el Periódico Oficial “Tierra y Libertad”, No. 1476, de fecha 2023/12/20. Vigencia 2023/12/21. Antes decía: ARTÍCULO 1.- La presente Ley tiene como finalidad regular la protección de los animales domésticos y a las especies silvestres que se encuentren dentro del Estado de Morelos. Las disposiciones de ésta son de interés público y tienen los siguientes objetivos:*
 
-I.- Fomentar el trato humanitario para los animales domésticos y silvestres;
+*I.- Fomentar el trato humanitario para los animales domésticos y silvestres;*
 
-II. a la V. …
+*II. a la V. …*
 
 ###### ARTÍCULO 2.
 
@@ -175,15 +176,15 @@ e).- Al concluir la visita se levantará acta circunstanciada en presencia de do
 
 *REFORMA VIGENTE.- Reformado el párrafo primero y el inciso b) por artículo primero del Decreto No. 1667, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5224, de fecha 2014/10/08. Vigencia 2014/10/09. Antes decían: Ante denuncias de maltrato en domicilio determinado, la dependencia u organismo estatal ordenará por escrito la práctica de una visita, misma que se sujetará a las siguientes reglas:*
 
-b).- Se identificará ante el ocupante mediante carta credencial vigente, expedida por la dependencia u organismo estatal, en la que debe constar nombre y cargo del funcionario que autoriza, sello oficial, nombre del visitador, cargo, firma, fotografía y fecha de vigencia.
+*b).- Se identificará ante el ocupante mediante carta credencial vigente, expedida por la dependencia u organismo estatal, en la que debe constar nombre y cargo del funcionario que autoriza, sello oficial, nombre del visitador, cargo, firma, fotografía y fecha de vigencia.*
 
 *REFORMA SIN VIGENCIA.- Reformado por el artículo primero del Decreto número ciento cuarenta y uno, publicado en el Periódico Oficial “Tierra y Libertad”, No. 4118 de fecha 2001/05/23. Antes decía: Ante denuncias de maltrato en domicilio determinado, la Secretaría de Desarrollo Ambiental ordenará por escrito la práctica de una visita, misma que se sujetará a las siguientes reglas:*
 
-a).- ...
+*a).- ...*
 
-b).- Se identificará ante el ocupante mediante carta credencial vigente, expedida por la Secretaría de Desarrollo Ambiental, en la que debe constar nombre y cargo del funcionario que autoriza, sello oficial, nombre del visitador, cargo, firma, fotografía y fecha de vigencia.
+*b).- Se identificará ante el ocupante mediante carta credencial vigente, expedida por la Secretaría de Desarrollo Ambiental, en la que debe constar nombre y cargo del funcionario que autoriza, sello oficial, nombre del visitador, cargo, firma, fotografía y fecha de vigencia.*
 
-c).- al e).-
+*c).- al e).-*
 
 ###### ARTÍCULO 19.
 
@@ -193,7 +194,7 @@ Se consideran como faltas y deberán ser sancionadas de acuerdo con esta Ley, to
 
 *NOTAS:*
 
-*REFORMA VIGENTE: Se reforma por Decreto número mil seiscientos noventa y siete por el que se reforman, adicionan y derogan diversas disposiciones a la Ley Estatal de Fauna, publicado en el Periódico Oficial “Tierra y Libertad” No. 6280 Alcance, de fecha 2024/02/14. Vigencia 2024/02/15. Antes decía: \*CAPITULO III DE LOS ANIMALES DOMÉSTICOS, DE SERVICIO Y SILVESTRES.*
+*REFORMA VIGENTE: Se reforma por Decreto número mil seiscientos noventa y siete por el que se reforman, adicionan y derogan diversas disposiciones a la Ley Estatal de Fauna, publicado en el Periódico Oficial “Tierra y Libertad” No. 6280 Alcance, de fecha 2024/02/14. Vigencia 2024/02/15. Antes decía: CAPITULO III DE LOS ANIMALES DOMÉSTICOS, DE SERVICIO Y SILVESTRES.*
 
 *REFORMA VIGENTE: Se reforma el Capítulo III, por ARTÍCULO PRIMERO del Decreto No. 1476, publicado en el Periódico Oficial “Tierra y Libertad”, No. 1476, de fecha 2023/12/20. Vigencia 2023/12/21. Antes decía: CAPITULO III DE LOS ANIMALES DOMÉSTICOS Y SILVESTRES*
 
@@ -203,7 +204,7 @@ Toda persona física o moral, que se dedique a la cría o cuidado de animales si
 
 *NOTAS:*
 
-*REFORMA VIGENTE: Se reforma por Decreto número mil seiscientos noventa y siete por el que se reforman, adicionan y derogan diversas disposiciones a la Ley Estatal de Fauna, publicado en el Periódico Oficial “Tierra y Libertad” No. 6280 Alcance, de fecha 2024/02/14. Vigencia 2024/02/15. Antes decía: ARTÍCULO \*20.- Toda persona física o moral, que se dedique a la cría o cuidado de animales silvestres, de servicio o domésticos, está obligada a valerse de los medios y procedimientos más adecuados, a fin de que los animales en su desarrollo reciban buen trato de acuerdo a los adelantos científicos en uso y puedan satisfacer el comportamiento natural de su especie.*
+*REFORMA VIGENTE: Se reforma por Decreto número mil seiscientos noventa y siete por el que se reforman, adicionan y derogan diversas disposiciones a la Ley Estatal de Fauna, publicado en el Periódico Oficial “Tierra y Libertad” No. 6280 Alcance, de fecha 2024/02/14. Vigencia 2024/02/15. Antes decía: ARTÍCULO 20.- Toda persona física o moral, que se dedique a la cría o cuidado de animales silvestres, de servicio o domésticos, está obligada a valerse de los medios y procedimientos más adecuados, a fin de que los animales en su desarrollo reciban buen trato de acuerdo a los adelantos científicos en uso y puedan satisfacer el comportamiento natural de su especie.*
 
 *REFORMA VIGENTE: Se reforma el Artículo 20, por ARTÍCULO PRIMERO del Decreto No. 1476, publicado en el Periódico Oficial “Tierra y Libertad”, No. 1476, de fecha 2023/12/20. Vigencia 2023/12/21. Antes decía: ARTÍCULO 20.- Toda persona física o moral, que se dedique a la cría o cuidado de animales silvestres o domésticos, está obligada a valerse de los medios y procedimientos más adecuados, a fin de que los animales en su desarrollo reciban buen trato de acuerdo a los adelantos científicos en uso y puedan satisfacer el comportamiento natural de su especie.*
 
@@ -513,7 +514,7 @@ VII. El registro deberá refrendarse anualmente, siempre y cuando se cumplan con
 
 *REFORMA VIGENTE: Se reforma por ARTÍCULO PRIMERO del Decreto número mil seiscientos noventa y siete por el que se reforman, adicionan y derogan diversas disposiciones a la Ley Estatal de Fauna, publicado en el Periódico Oficial “Tierra y Libertad” No. 6280 Alcance, de fecha 2024/02/14. Vigencia 2024/02/15. Antes decía: ARTÍCULO 38.- Los expendios de animales vivos en zonas urbanas están sujetos a las disposiciones aplicables de esta Ley y éstos deberán estar a cargo de un responsable autorizado por la autoridad sanitaria.*
 
-La exhibición y venta de animales será en locales con instalaciones adecuadas para su correcto cuidado, manutención y protección, apegadas a las normas de higiene y seguridad colectiva. Los promotores para realizar estas actividades deben obtener el permiso previo de la autoridad correspondiente.
+*La exhibición y venta de animales será en locales con instalaciones adecuadas para su correcto cuidado, manutención y protección, apegadas a las normas de higiene y seguridad colectiva. Los promotores para realizar estas actividades deben obtener el permiso previo de la autoridad correspondiente.*
 
 ###### ARTÍCULO 39.
 
@@ -671,7 +672,7 @@ La Procuraduría de Protección al Ambiente del Estado de Morelos, será la auto
 
 *NOTAS:*
 
-*REFORMA VIGENTE: Se reforma por ARTÍCULO PRIMERO del Decreto número mil seiscientos noventa y siete por el que se reforman, adicionan y derogan diversas disposiciones a la Ley Estatal de Fauna, publicado en el Periódico Oficial “Tierra y Libertad” No. 6280 Alcance, de fecha 2024/02/14. Vigencia 2024/02/15. Antes decía: ARTÍCULO \*63.- Se crea la Comisión Estatal de Protección a los Animales, como Institución del Gobierno del Estado, dedicada a la protección de los animales en todos sus órdenes.*
+*REFORMA VIGENTE: Se reforma por ARTÍCULO PRIMERO del Decreto número mil seiscientos noventa y siete por el que se reforman, adicionan y derogan diversas disposiciones a la Ley Estatal de Fauna, publicado en el Periódico Oficial “Tierra y Libertad” No. 6280 Alcance, de fecha 2024/02/14. Vigencia 2024/02/15. Antes decía: ARTÍCULO 63.- Se crea la Comisión Estatal de Protección a los Animales, como Institución del Gobierno del Estado, dedicada a la protección de los animales en todos sus órdenes.*
 
 ###### ARTÍCULO 64.
 
@@ -715,15 +716,15 @@ XVIII. Las demás que esta Ley, su reglamento y demás disposiciones jurídicas 
 
 *NOTAS:*
 
-*REFORMA VIGENTE: Se reforma por ARTÍCULO PRIMERO del Decreto número mil seiscientos noventa y siete por el que se reforman, adicionan y derogan diversas disposiciones a la Ley Estatal de Fauna, publicado en el Periódico Oficial “Tierra y Libertad” No. 6280 Alcance, de fecha 2024/02/14. Vigencia 2024/02/15. Antes decía: ARTÍCULO \*64.- Son atribuciones de la Comisión Estatal de Protección a los Animales o de la que haga sus funciones:*
+*REFORMA VIGENTE: Se reforma por ARTÍCULO PRIMERO del Decreto número mil seiscientos noventa y siete por el que se reforman, adicionan y derogan diversas disposiciones a la Ley Estatal de Fauna, publicado en el Periódico Oficial “Tierra y Libertad” No. 6280 Alcance, de fecha 2024/02/14. Vigencia 2024/02/15. Antes decía: ARTÍCULO 64.- Son atribuciones de la Comisión Estatal de Protección a los Animales o de la que haga sus funciones:*
 
-I.- Procurar la protección de los animales en términos de la presente Ley.
+*I.- Procurar la protección de los animales en términos de la presente Ley.*
 
-II.- Fomentar la creación de Sociedades de Protección a los Animales.
+*II.- Fomentar la creación de Sociedades de Protección a los Animales.*
 
-III.- Asesorar a instituciones públicas y privadas sobre métodos y procedimientos adecuados de atención a los animales.
+*III.- Asesorar a instituciones públicas y privadas sobre métodos y procedimientos adecuados de atención a los animales.*
 
-IV.- Inspeccionar los centros de cautiverio y matanza de animales en el Estado, así como la transportación y manejo de los mismos.
+*IV.- Inspeccionar los centros de cautiverio y matanza de animales en el Estado, así como la transportación y manejo de los mismos.*
 
 *REFORMA VIGENTE.- Reformada la fracción I por artículo único del Decreto No. 1677, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5237, de fecha 2014/11/19. Vigencia 2014/11/20. Antes decía: I.- Procurar la protección de todos los animales y la aplicación de esta Ley.*
 
@@ -733,25 +734,25 @@ Derogado
 
 *NOTAS:*
 
-*REFORMA VIGENTE: Se deroga por ARTÍCULO TERCERO del Decreto número mil seiscientos noventa y siete por el que se reforman, adicionan y derogan diversas disposiciones a la Ley Estatal de Fauna, publicado en el Periódico Oficial “Tierra y Libertad” No. 6280 Alcance, de fecha 2024/02/14. Vigencia 2024/02/15. Antes decía: ARTÍCULO \*65.- La Comisión Estatal de Protección a los Animales se integrará por representantes propietario y suplente de las siguientes Entidades:*
+*REFORMA VIGENTE: Se deroga por ARTÍCULO TERCERO del Decreto número mil seiscientos noventa y siete por el que se reforman, adicionan y derogan diversas disposiciones a la Ley Estatal de Fauna, publicado en el Periódico Oficial “Tierra y Libertad” No. 6280 Alcance, de fecha 2024/02/14. Vigencia 2024/02/15. Antes decía: ARTÍCULO 65.- La Comisión Estatal de Protección a los Animales se integrará por representantes propietario y suplente de las siguientes Entidades:*
 
-I.- Un representante de la Secretaría.
+*I.- Un representante de la Secretaría.*
 
-II.- Un representante del Instituto Estatal de Protección Civil.
+*II.- Un representante del Instituto Estatal de Protección Civil.*
 
-III.- Un representante del Colegio de Médicos Veterinarios.
+*III.- Un representante del Colegio de Médicos Veterinarios.*
 
-IV.- Hasta tres representantes de las asociaciones protectoras de animales legalmente constituidas en el Estado.
+*IV.- Hasta tres representantes de las asociaciones protectoras de animales legalmente constituidas en el Estado.*
 
-Los nombramientos de los representantes serán expedidos por el C. Gobernador del Estado y éste designará además a las personas que ejerzan los cargos de Presidente y Secretario de la Comisión. La Comisión Estatal de Protección a los Animales, invitará a participar a los funcionarios federales y municipales que considere convenientes.
+*Los nombramientos de los representantes serán expedidos por el C. Gobernador del Estado y éste designará además a las personas que ejerzan los cargos de Presidente y Secretario de la Comisión. La Comisión Estatal de Protección a los Animales, invitará a participar a los funcionarios federales y municipales que considere convenientes.*
 
-Los cargos que se ocupen en la Comisión Estatal de Protección a los Animales serán honoríficos.
+*Los cargos que se ocupen en la Comisión Estatal de Protección a los Animales serán honoríficos.*
 
-La Comisión será un órgano de consulta y asesoría del Ejecutivo del Estado. El Reglamento Interior que expida la Comisión, especificará la organización y funcionamiento de ésta, así como la forma de realizar las sesiones.
+*La Comisión será un órgano de consulta y asesoría del Ejecutivo del Estado. El Reglamento Interior que expida la Comisión, especificará la organización y funcionamiento de ésta, así como la forma de realizar las sesiones.*
 
 *REFORMA VIGENTE.- Reformadas las fracciones I y II por artículo primero del Decreto No. 1667, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5224, de fecha 2014/10/08. Vigencia 2014/10/09. Antes decían: I.- Un representante de la dependencia u organismo estatal*
 
-II.- Un representante de la Dirección General de Protección Civil.
+*II.- Un representante de la Dirección General de Protección Civil.*
 
 *REFORMA SIN VIGENCIA.- Reformada la fracción I por el artículo primero del Decreto número ciento cuarenta y uno, publicado en el Periódico Oficial “Tierra y Libertad”, No. 4118, de fecha 2001/05/23. Antes decía: I.- Un representante de la Secretaría de Desarrollo Ambiental.*
 
@@ -839,49 +840,49 @@ Quedan exceptuados los casos en donde por no contar con los medios económicos p
 
 *NOTAS:*
 
-*REFORMA VIGENTE: Se reforma por ARTÍCULO PRIMERO del Decreto número mil seiscientos noventa y siete por el que se reforman, adicionan y derogan diversas disposiciones a la Ley Estatal de Fauna, publicado en el Periódico Oficial “Tierra y Libertad” No. 6280 Alcance, de fecha 2024/02/14. Vigencia 2024/02/15. Antes decía: ARTÍCULO \*69.- Son faltas y sanciones en materia de fauna, la captura de animales que formen parte de la lista de especies en estado de extinción y cualquier acto de crueldad intencional o imprudencial ejecutado en cualquier animal.*
+*REFORMA VIGENTE: Se reforma por ARTÍCULO PRIMERO del Decreto número mil seiscientos noventa y siete por el que se reforman, adicionan y derogan diversas disposiciones a la Ley Estatal de Fauna, publicado en el Periódico Oficial “Tierra y Libertad” No. 6280 Alcance, de fecha 2024/02/14. Vigencia 2024/02/15. Antes decía: ARTÍCULO 69.- Son faltas y sanciones en materia de fauna, la captura de animales que formen parte de la lista de especies en estado de extinción y cualquier acto de crueldad intencional o imprudencial ejecutado en cualquier animal.*
 
-Para efectos de aplicación de sanciones en los términos de la presente ley, se entenderá por actos de crueldad los siguientes:
+*Para efectos de aplicación de sanciones en los términos de la presente ley, se entenderá por actos de crueldad los siguientes:*
 
-I. Descuidar la morada y las condiciones de movilidad, higiene al albergue de un animal a punto tal que esto pueda causarle sed, insolación y dolores;
+*I. Descuidar la morada y las condiciones de movilidad, higiene al albergue de un animal a punto tal que esto pueda causarle sed, insolación y dolores;*
 
-II. Toda privación de aire, luz, alimento, agua o espacio suficiente que cause o pueda causar daño a la vida normal de un animal;
+*II. Toda privación de aire, luz, alimento, agua o espacio suficiente que cause o pueda causar daño a la vida normal de un animal;*
 
-III. Azuzarlos para el trabajo mediante instrumentos que les provoquen lesiones;
+*III. Azuzarlos para el trabajo mediante instrumentos que les provoquen lesiones;*
 
-IV. Hacer trabajar al animal en jornadas excesivas sin proporcionarles descanso adecuado, comida o agua fresca;
+*IV. Hacer trabajar al animal en jornadas excesivas sin proporcionarles descanso adecuado, comida o agua fresca;*
 
-V. Emplearlos en el trabajo cuando no se encuentren en estado físico adecuado;
+*V. Emplearlos en el trabajo cuando no se encuentren en estado físico adecuado;*
 
-VI. Emplear “animales de tiro” de vehículos que excedan notoriamente sus fuerzas;
+*VI. Emplear “animales de tiro” de vehículos que excedan notoriamente sus fuerzas;*
 
-VII. No proporcionar un espacio adecuado y limpio, a los animales que se encuentren en establecimientos o comercios dedicados a la venta de estos o en los lugares en donde se encuentren a resguardo por cualquier motivo;
+*VII. No proporcionar un espacio adecuado y limpio, a los animales que se encuentren en establecimientos o comercios dedicados a la venta de estos o en los lugares en donde se encuentren a resguardo por cualquier motivo;*
 
-VIII. Mantenerlos enjaulados, salvo que tengan aptitud de volar, y
+*VIII. Mantenerlos enjaulados, salvo que tengan aptitud de volar, y*
 
-IX. No trasladar a cualquier animal que lo requiera y que tengan por cualquier motivo bajo su cuidado o resguardo al médico veterinario para la atención medica requerida, cubriendo los respectivos honorarios del profesionista.
+*IX. No trasladar a cualquier animal que lo requiera y que tengan por cualquier motivo bajo su cuidado o resguardo al médico veterinario para la atención medica requerida, cubriendo los respectivos honorarios del profesionista.*
 
-Quedan exceptuados los casos en donde por no contar con los medios económicos para su atención, se dé aviso a las autoridades correspondientes o grupos protectores de animales legalmente constituidos a fin de obtener apoyo para la atención del animal de que se trate.
+*Quedan exceptuados los casos en donde por no contar con los medios económicos para su atención, se dé aviso a las autoridades correspondientes o grupos protectores de animales legalmente constituidos a fin de obtener apoyo para la atención del animal de que se trate.*
 
 *REFORMA VIGENTE.- Reformado por artículo segundo del Decreto No. 1293, publicado en el Periódico Oficial “Tierra y Libertad” No. 5968, de fecha 2021/07/28. Vigencia: 2021/07/29. Antes decía: Son faltas y sanciones en materia de fauna, la captura de animales que formen parte de la lista de especies en estado de extinción y cualquier acto de crueldad intencional o imprudencial ejecutado en cualquier animal.*
 
-Para efectos de aplicación de sanciones, se entenderá por actos de crueldad los siguientes:
+*Para efectos de aplicación de sanciones, se entenderá por actos de crueldad los siguientes:*
 
-I.- Los actos u omisiones carentes de un motivo razonable o legítimo y que sean susceptibles de causar a un animal dolores o sufrimientos considerables o que afecten gravemente la salud;
+*I.- Los actos u omisiones carentes de un motivo razonable o legítimo y que sean susceptibles de causar a un animal dolores o sufrimientos considerables o que afecten gravemente la salud;*
 
-II.- Torturar o maltratar a un animal por maldad, brutalidad, egoísmo o negligencia;
+*II.- Torturar o maltratar a un animal por maldad, brutalidad, egoísmo o negligencia;*
 
-III.- Descuidar la morada y las condiciones de movilidad, higiene al albergue de un animal a punto tal que esto pueda causarle sed, insolación y dolores.
+*III.- Descuidar la morada y las condiciones de movilidad, higiene al albergue de un animal a punto tal que esto pueda causarle sed, insolación y dolores.*
 
-IV.- La muerte producida utilizando un medio que prolongue la agonía del animal, causándole sufrimientos innecesarios.
+*IV.- La muerte producida utilizando un medio que prolongue la agonía del animal, causándole sufrimientos innecesarios.*
 
-V. Utilización de animales en espectáculos públicos o privados cuando dicha utilización sea para infligir maltrato intencional al animal, ocasionándole afectaciones en su integridad física, tales como heridas cualquiera que sea su gravedad o su muerte, con excepción de lo establecido en el artículo 12.
+*V. Utilización de animales en espectáculos públicos o privados cuando dicha utilización sea para infligir maltrato intencional al animal, ocasionándole afectaciones en su integridad física, tales como heridas cualquiera que sea su gravedad o su muerte, con excepción de lo establecido en el artículo 12.*
 
-VI.- Cualquier mutilación orgánica grave que no se efectúe por necesidad y bajo el cuidado de un médico veterinario o persona con conocimientos técnicos en la materia.
+*VI.- Cualquier mutilación orgánica grave que no se efectúe por necesidad y bajo el cuidado de un médico veterinario o persona con conocimientos técnicos en la materia.*
 
-VII.- Toda privación de aire, luz, alimento, agua o espacio suficiente que cause o pueda causar daño a la vida normal de un animal; y
+*VII.- Toda privación de aire, luz, alimento, agua o espacio suficiente que cause o pueda causar daño a la vida normal de un animal; y*
 
-VIII.- Las demás que determine la presente Ley o su Reglamento. Salvaguardando las excepciones previstas en la presente Ley.
+*VIII.- Las demás que determine la presente Ley o su Reglamento. Salvaguardando las excepciones previstas en la presente Ley.*
 
 *REFORMA SIN VIGENCIA.- Reformada la fracción VII y adicionada la fracción V, recorriéndose en su orden las fracciones subsecuentes por artículo único del Decreto No. 1229 publicado en el Periódico Oficial “Tierra y Libertad”, No. 5167, de fecha 2014/03/05. Vigencia 2014/03/06. Antes decía: VII.- Las demás que determine la presente Ley o su Reglamento.*
 
@@ -981,7 +982,7 @@ Las infracciones a lo dispuesto en esta Ley, se sancionarán por la Procuradurí
 
 *REFORMA SIN VIGENCIA.- Reformado por el artículo primero del Decreto número ciento cuarenta y uno, publicado en el POEM No. 4118 de fecha 2001/05/23. Antes decía: Las infracciones a lo dispuesto en esta Ley, se sancionarán por el Secretario de Desarrollo Ambiental con multas de hasta sesenta salarios mínimos vigentes en el Estado de Morelos o bien con arrestos hasta por treinta y seis horas, según la gravedad de la falta, la intención con la cual ésta fue cometida y las consecuencias a que se haya dado lugar.*
 
-Las sanciones anteriores se aplicarán sin perjuicio de las demás que procedan conforme a otros ordenamientos.
+*Las sanciones anteriores se aplicarán sin perjuicio de las demás que procedan conforme a otros ordenamientos.*
 
 ###### ARTÍCULO 71 Bis.
 
@@ -1001,7 +1002,7 @@ De ser el establecimiento manejado por el Municipio, se agravará la sanción pa
 
 *NOTAS:*
 
-*REFORMA VIGENTE: Se reforma por ARTÍCULO PRIMERO del Decreto número mil seiscientos noventa y siete por el que se reforman, adicionan y derogan diversas disposiciones a la Ley Estatal de Fauna, publicado en el Periódico Oficial “Tierra y Libertad” No. 6280 Alcance, de fecha 2024/02/14. Vigencia 2024/02/15. Antes decía: ARTÍCULO \*72.- Los responsables de los rastros que no cumplan con las disposiciones señaladas en esta Ley, se harán acreedores a multas de 10 hasta 40 veces el valor diario de la Unidad de Medida y Actualización. En caso de reincidencia se duplicará la multa y en caso de reincidencia habitual o gravedad se cancelará el permiso para ejercer la actividad propia del mismo, en tratándose de particulares. De ser el establecimiento manejado por el Municipio, se procederá a la separación del cargo del administrador, sin menoscabo de la sanción que de acuerdo a esta Ley y cualquier otro ordenamiento proceda.*
+*REFORMA VIGENTE: Se reforma por ARTÍCULO PRIMERO del Decreto número mil seiscientos noventa y siete por el que se reforman, adicionan y derogan diversas disposiciones a la Ley Estatal de Fauna, publicado en el Periódico Oficial “Tierra y Libertad” No. 6280 Alcance, de fecha 2024/02/14. Vigencia 2024/02/15. Antes decía: ARTÍCULO 72.- Los responsables de los rastros que no cumplan con las disposiciones señaladas en esta Ley, se harán acreedores a multas de 10 hasta 40 veces el valor diario de la Unidad de Medida y Actualización. En caso de reincidencia se duplicará la multa y en caso de reincidencia habitual o gravedad se cancelará el permiso para ejercer la actividad propia del mismo, en tratándose de particulares. De ser el establecimiento manejado por el Municipio, se procederá a la separación del cargo del administrador, sin menoscabo de la sanción que de acuerdo a esta Ley y cualquier otro ordenamiento proceda.*
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 1490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5478 de fecha 2017/03/01. Vigencia 2017/03/02. Antes decía: Los responsables de los rastros que no cumplan con las disposiciones señaladas en esta Ley, se harán acreedores a multas de los 10 hasta 40 veces del salario mínimo vigente en el Estado de Morelos. En caso de reincidencia se duplicará la multa y en caso de reincidencia habitual o gravedad se cancelará el permiso para ejercer la actividad propia del mismo, en tratándose de particulares. De ser el establecimiento manejado por el Municipio, se procederá a la separación del cargo del administrador, sin menoscabo de la sanción que de acuerdo a esta Ley y cualquier otro ordenamiento proceda.*
 
@@ -1019,7 +1020,7 @@ Cuando los infractores abandonen los implementos utilizados en la captura o sacr
 
 *REFORMA SIN VIGENCIA.- Reformado por el artículo primero del Decreto número ciento cuarenta y uno, publicado en el Periódico Oficial “Tierra y Libertad”, No. 4118, de fecha 2001/05/23. Antes decía: Cuando los infractores abandonen los implementos utilizados en la captura o sacrificio de animales, procede su decomiso y remate por la Secretaría de Desarrollo Ambiental, siguiendo las reglas establecidas en el Código Procesal Civil vigente en el Estado.*
 
-El producto de los remates se entregará invariablemente a la Secretaría de Hacienda, en un plazo no mayor de treinta días contados a partir de la fecha de su venta.
+*El producto de los remates se entregará invariablemente a la Secretaría de Hacienda, en un plazo no mayor de treinta días contados a partir de la fecha de su venta.*
 
 *VINCULACION.- Remite al Código Procesal Civil para el Estado Libre y Soberano de Morelos.*
 
@@ -1045,15 +1046,15 @@ Derogado
 
 *REFORMA VIGENTE.- Derogado por el artículo segundo del Decreto número ciento cuarenta y uno, publicado en el Periódico Oficial “Tierra y Libertad”, No. 4118, de fecha 2001/05/23. Antes decía: El recurso de reconsideración se interpondrá por escrito ante la autoridad que haya emitido la resolución o ejecutado el acto, dentro de los quince días hábiles siguientes a su notificación o de aquél en que se haya tenido conocimiento, si no hubo notificación.*
 
-En dicho escrito se expresará:
+*En dicho escrito se expresará:*
 
-I.- El nombre y domicilio del recurrente, los agravios que le causen la resolución o el acto impugnado y los elementos de prueba que se consideren necesarios. Al escrito se acompañarán las constancias que acrediten la personalidad del recurrente, cuando se actúe en nombre de otro o de personas morales.
+*I.- El nombre y domicilio del recurrente, los agravios que le causen la resolución o el acto impugnado y los elementos de prueba que se consideren necesarios. Al escrito se acompañarán las constancias que acrediten la personalidad del recurrente, cuando se actúe en nombre de otro o de personas morales.*
 
-II.- La fecha en que el recurrente tuvo conocimiento de la resolución impugnada o acto recurrido, anexando la documentación respectiva.
+*II.- La fecha en que el recurrente tuvo conocimiento de la resolución impugnada o acto recurrido, anexando la documentación respectiva.*
 
-III.- El acto o resolución que se impugne; y
+*III.- El acto o resolución que se impugne; y*
 
-IV.- La mención de la autoridad que haya dictado la resolución, ordenado o ejecutado el acto.
+*IV.- La mención de la autoridad que haya dictado la resolución, ordenado o ejecutado el acto.*
 
 ###### ARTÍCULO 78.
 
@@ -1063,7 +1064,7 @@ Derogado
 
 *REFORMA VIGENTE.- Derogado por el artículo segundo del Decreto número ciento cuarenta y uno, publicado en el Periódico Oficial “Tierra y Libertad”, No. 4118, de fecha 2001/05/23. Antes decía: La autoridad, al recibir el recurso verificará si éste fue interpuesto en tiempo y forma, y una vez valorado emitirá un acuerdo de admisión o rechazo.*
 
-En caso de admisión se decretará la suspensión del acto y se abrirá un período de desahogo de pruebas, que no excederá los quince días hábiles, término que inicia a partir de la notificación del proveído de admisión.
+*En caso de admisión se decretará la suspensión del acto y se abrirá un período de desahogo de pruebas, que no excederá los quince días hábiles, término que inicia a partir de la notificación del proveído de admisión.*
 
 ###### ARTÍCULO 79.
 

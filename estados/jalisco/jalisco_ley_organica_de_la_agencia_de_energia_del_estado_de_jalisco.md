@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-10-30'
 ---
 
 # Ley Orgánica de la Agencia de Energía del Estado de Jalisco
@@ -576,17 +577,17 @@ QUINTO. La designación del Director General deberá efectuarse dentro de los cu
 
 SEXTO. El Director General deberá realizar la convocatoria y las gestiones necesarias para la integración del Consejo Consultivo dentro de los 30 días hábiles siguientes a su designación.
 
-TRANSITORIO DEL DECRETO 27266/LXII/19
+**TRANSITORIO DEL DECRETO 27266/LXII/19**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
-TRANSITORIOS DEL DECRETO 27844/LXII/20
+**TRANSITORIOS DEL DECRETO 27844/LXII/20**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. Se autoriza al titular del Poder Ejecutivo del Estado, por conducto de la Secretaría de la Hacienda Pública y de la Secretaría de Administración para realizar las adecuaciones presupuestales y administrativas que sean necesarias para el cumplimiento del presente decreto.
 
-TRANSITORIO DEL DECRETO 28480/LXII/21
+**TRANSITORIO DEL DECRETO 28480/LXII/21**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2015-09-06'
 ---
 
 # Ley de Indulto para el Estado de Durango
@@ -83,8 +84,6 @@ Dado en el Salón del Honorable Congreso del Estado, en Victoria de Durango, Dgo
 DIP. israel soto peña, PRESIDENTE; DIP. JOSÉ ALFREDO MARTÍNEZ NúÑEZ, SECRETARIo; DIP. ricardo del rivero martínez, SECRETARIo. rúbricas.
 
 decreto 186, lxvi legislatura, periodico oficial 92 de fecha 16 de noviembre de 2014.
-
-\---------------------------------------------------------------------------------------------------------------------
 
 DECRETO 394, LXVI LEGISLATURA, PERIODICO OFICIAL 72 DE FECHA 6 DE SEPTIEMBRE DE 2015.
 

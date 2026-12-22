@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-08-01'
 ---
 
 # Ley para la Protección de los Derechos de las personas Adultas Mayores en el Estado de Oaxaca
@@ -348,7 +349,7 @@ XI. Disfrutar plenamente de todos los derechos y prerrogativas consignadas en es
 
 *Artículo reformado mediante decreto número 2441 aprobado por la LXV Legislatura del Estado el 25 de septiembre del 2024 y publicado en el Periódico Oficial número 41 décimo cuarta sección de fecha 12 de octubre del 2024*
 
-*Artículo reformado mediante decreto número 812, aprobado por la LXVI Legislatura del Estado el 30 de septiembre del 2025, publicado en el Periódico Oficial número 43 Décima sección de fecha 25 de octubre del*
+*Artículo reformado mediante decreto número 812, aprobado por la LXVI Legislatura del Estado el 30 de septiembre del 2025, publicado en el Periódico Oficial número 43 Décima sección de fecha 25 de octubre del 2025*
 
 *Artículo reformado mediante decreto número 1572, aprobado por la LXVI Legislatura del Estado el 7 de julio del 2026, publicado en el Periódico Oficial número 31 Décima sección de fecha 1 de agosto del 2026*
 
@@ -894,7 +895,9 @@ APROBADO POR LA LXIV LEGISLATURA DEL ESTADO EL 27 DE ENERO DEL 2021 PUBLICADO EN
 
 ARTÍCULO ÚNICO.- Se REFORMA el primer párrafo del artículo 20; la fracción VIII del artículo 22 y el artículo 35, de la Ley para la Protección de los Derechos de las Personas Adultas Mayores en el Estado de Oaxaca.
 
-TRANSITORIOS PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación. Publíquese en el Periódico Oficial del Gobierno del Estado de Oaxaca.
+**TRANSITORIOS**
+
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación. Publíquese en el Periódico Oficial del Gobierno del Estado de Oaxaca.
 
 DECRETO NÚMERO 2852 APROBADO POR LA LXIV LEGISLATURA EL 22 DE OCTUBRE DEL 2021 PUBLICADO EN EL PERIÓDICO OFICIAL NÚMERO 47 SEXTA SECCIÓN DE FECHA 20 DE NOVIEMBRE DEL 2021
 

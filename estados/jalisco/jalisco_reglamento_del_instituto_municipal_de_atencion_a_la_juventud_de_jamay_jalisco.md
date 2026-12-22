@@ -3,7 +3,7 @@ title: Reglamento del Instituto Municipal de Atención a la Juventud de Jamay, J
 slug: jalisco_reglamento_del_instituto_municipal_de_atencion_a_la_juventud_de_jamay_jalisco
 kind: reglamento
 jurisdiction: Jalisco
-last_reform: '2011-09-01'
+last_reform: '2011-12-03'
 articles: 32
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20del%20Instituto%20Municipal%20de%20Atenci%C3%B3n%20a%20la%20Juventud%20de%20Jamay.doc
 publisher: H. Congreso del Estado de Jalisco

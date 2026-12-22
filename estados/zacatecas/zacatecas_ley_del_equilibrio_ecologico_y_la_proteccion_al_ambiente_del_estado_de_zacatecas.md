@@ -4,7 +4,7 @@ slug: zacatecas_ley_del_equilibrio_ecologico_y_la_proteccion_al_ambiente_del_est
 kind: ley
 jurisdiction: Zacatecas
 last_reform: '2021-01-09'
-articles: 212
+articles: 213
 source: https://www.congresozac.gob.mx/65/ley&cual=119&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas
 captured: '2026-12-19'
@@ -146,11 +146,11 @@ XXX. Estudio de riesgo: El documento mediante el cual se da a conocer, a partir 
 
 *Fracción reformada POG 09-01-2021*
 
-XXXI. Fauna silvestre: Las especies animales que subsisten sujetas a los procesos de selección natural y que se desarrollan libremente, incluyendo sus poblaciones que se encuentran bajo control del hombre, así́ como los animales domésticos que por abandono se tornen salvajes y que por ello sean susceptibles de captura y apropiación;
+XXXI. Fauna silvestre: Las especies animales que subsisten sujetas a los procesos de selección natural y que se desarrollan libremente, incluyendo sus poblaciones que se encuentran bajo control del hombre, así como los animales domésticos que por abandono se tornen salvajes y que por ello sean susceptibles de captura y apropiación;
 
 *Fracción reformada POG 09-01-2021*
 
-XXXII. Flora silvestre: Las especies vegetales, así́ como los hongos, que subsisten sujetas a los procesos de selección natural y que se desarrollan libremente en el territorio estatal;
+XXXII. Flora silvestre: Las especies vegetales, así como los hongos, que subsisten sujetas a los procesos de selección natural y que se desarrollan libremente en el territorio estatal;
 
 *Fracción reformada POG 09-01-2021*
 
@@ -182,7 +182,7 @@ XXXIX. Manejo Integrado de los Ecosistemas: Enfoque de gestión ambiental, de ca
 
 *Fracción reformada POG 09-01-2021*
 
-XL. Manifestación de impacto ambiental: El documento mediante el cual se da a conocer, con base en estudios, el impacto ambiental significativo especificaciones, procedimientos, límites permisibles, que deberán observarse en el desarrollo de actividades o uso y destino de bienes, que causen o puedan causar desequilibrio ecológico o daño al ambiente, así́ como la forma de evitarlo o atenuarlo en caso de impacto negativo;
+XL. Manifestación de impacto ambiental: El documento mediante el cual se da a conocer, con base en estudios, el impacto ambiental significativo especificaciones, procedimientos, límites permisibles, que deberán observarse en el desarrollo de actividades o uso y destino de bienes, que causen o puedan causar desequilibrio ecológico o daño al ambiente, así como la forma de evitarlo o atenuarlo en caso de impacto negativo;
 
 *Fracción reformada POG 09-01-2021*
 
@@ -202,21 +202,21 @@ XLIV. Normas estatales ambientales: El conjunto de reglas científicas o tecnol�
 
 *Fracción reformada POG 09-01-2021*
 
-XLV. Perspectiva de género: la categoría científica, analítica y política que revisa las relaciones, construcciones, imaginarios y simbolismos sociales entre mujeres y hombres, a partir de las diferencias biológicas, que pretende eliminar los prejuicios, estereotipos y prácticas discriminatorias que perpetúan la opresión de género basada en la desigualdad, la jerarquización y el sometimiento de las mujeres, dentro del sistema social de carácter patriarcal. Esta perspectiva está dirigida a construir una sociedad donde las mujeres y los hombres tengan el mismo valor, igualdad de derechos y oportunidades para acceder a los recursos económicos, así como a la representación política y social equitativa en los espacios de toma de decisiones;
+XLV. Perspectiva de género: la categoría científica, analítica y política que revisa las relaciones, construcciones, imaginarios y simbolismos sociales entre mujeres y hombres, a partir de las diferencias biológicas, que pretende eliminar los prejuicios, estereotipos y prácticas discriminatorias que perpetúan la opresión de género basada en la desigualdad, la jerarquización y el sometimiento de las mujeres, dentro del sistema social de carácter patriarcal. Esta perspectiva está dirigida a construir una sociedad donde las mujeres y los hombres tengan el mismo valor, igualdad de derechos y oportunidades para acceder a los recursos económicos, así como a la representación política y social equitativa en los espacios de toma de decisiones;
 
 *Fracción reformada POG 09-01-2021*
 
-XLVI. Población potencialmente expuesta: Grupo de personas, situado en el mismo tiempo y espacio en un lugar determinado con el riesgo de ser afectados por los efectos de una eventualidad climática o una catástrofe natural que dañe su integridad física. También se refiere a las poblaciones en proximidad o dentro de un sitio contaminado, donde puedan entrar en contacto con sustancias o compuestos de origen antropogénico presentes en el ambiente, susceptibles de ocasionar perjuicios a la salud;
+XLVI. Población potencialmente expuesta: Grupo de personas, situado en el mismo tiempo y espacio en un lugar determinado con el riesgo de ser afectados por los efectos de una eventualidad climática o una catástrofe natural que dañe su integridad física. También se refiere a las poblaciones en proximidad o dentro de un sitio contaminado, donde puedan entrar en contacto con sustancias o compuestos de origen antropogénico presentes en el ambiente, susceptibles de ocasionar perjuicios a la salud;
 
 *Fracción adicionada POG 10-09-2011*
 
 *Fracción reformada POG 09-01-2021*
 
-XLVII. Programa de Verificación Vehicular: Procedimiento por el cual todo vehículo automotor en circulación matriculado en el Estado de Zacatecas, deberá́ someterse a la verificación de emisiones contaminantes;
+XLVII. Programa de Verificación Vehicular: Procedimiento por el cual todo vehículo automotor en circulación matriculado en el Estado de Zacatecas, deberá someterse a la verificación de emisiones contaminantes;
 
 *Fracción reformada POG 09-01-2021*
 
-XLVIII. Prevención: El conjunto de disposiciones y medidas anticipadas para evitar el deterioro del ambiente;
+XLVIII. Prevención: El conjunto de disposiciones y medidas anticipadas para evitar el deterioro del ambiente;
 
 *Fracción reformada POG 09-01-2021*
 
@@ -248,11 +248,11 @@ LV. Región ecológica: La unidad de territorio que comparte características ec
 
 *Fracción reformada POG 09-01-2021*
 
-LVI. Residuo: Cualquier material generado en los procesos de extracción, beneficio, transformación, producción, consumo, utilización, control o tratamiento cuya calidad no permita usarlo nuevamente en el proceso que lo generó;
+LVI. Residuo: Cualquier material generado en los procesos de extracción, beneficio, transformación, producción, consumo, utilización, control o tratamiento cuya calidad no permita usarlo nuevamente en el proceso que lo generó;
 
 *Fracción reformada POG 09-01-2021*
 
-LVII. Residuos peligrosos: Todos aquellos residuos, en cualquier estado físico, que por sus características corrosivas, reactivas, explosivas, tóxicas, inflamables o biológicoinfecciosas, representen un peligro para la salud humana, el equilibrio ecológico o el ambiente;
+LVII. Residuos peligrosos: Todos aquellos residuos, en cualquier estado físico, que por sus características corrosivas, reactivas, explosivas, tóxicas, inflamables o biológicoinfecciosas, representen un peligro para la salud humana, el equilibrio ecológico o el ambiente;
 
 *Fracción reformada POG 09-01-2021*
 
@@ -272,7 +272,7 @@ LXI. Tratamiento de Agua Residual: El proceso a que se someten las aguas residua
 
 *Fracción reformada POG 09-01-2021*
 
-LXII. Verificación: La medición de las emisiones de gases o partículas sólidas o líquidas a la atmósfera, provenientes de vehículos automotores o de la industria;
+LXII. Verificación: La medición de las emisiones de gases o partículas sólidas o líquidas a la atmósfera, provenientes de vehículos automotores o de la industria;
 
 *Fracción adicionada POG 09-01-2021*
 
@@ -280,7 +280,7 @@ LXIII. Vocación Natural: Las características que presenta un ecosistema para s
 
 *Fracción adicionada POG 09-01-2021*
 
-LXIV. Vulnerabilidad frente al cambio climático: El grado de susceptibilidad o de incapacidad de un sistema natural y sus habitantes para afrontar los efectos adversos del cambio climático y, en particular, las amenazas producidas por la variabilidad del clima y los fenómenos extremos. La vulnerabilidad dependerá del carácter, magnitud y rapidez del cambio climático a que esté expuesto un ecosistema, así como de la sensibilidad y capacidad de adaptación de su población. En este sentido, la propensión o predisposición a verse afectado negativamente por el clima también depende de factores políticos y del nivel de desarrollo, así como por diversas causas sociales: el género, la pobreza, la inseguridad nutricional, carencia de tecnologías e infraestructura sanitaria, el acceso a información, entre otros factores.
+LXIV. Vulnerabilidad frente al cambio climático: El grado de susceptibilidad o de incapacidad de un sistema natural y sus habitantes para afrontar los efectos adversos del cambio climático y, en particular, las amenazas producidas por la variabilidad del clima y los fenómenos extremos. La vulnerabilidad dependerá del carácter, magnitud y rapidez del cambio climático a que esté expuesto un ecosistema, así como de la sensibilidad y capacidad de adaptación de su población. En este sentido, la propensión o predisposición a verse afectado negativamente por el clima también depende de factores políticos y del nivel de desarrollo, así como por diversas causas sociales: el género, la pobreza, la inseguridad nutricional, carencia de tecnologías e infraestructura sanitaria, el acceso a información, entre otros factores.
 
 *Fracción adicionada POG 09-01-2021*
 
@@ -326,7 +326,7 @@ Corresponde a la Secretaría:
 
 *Párrafo reformado POG 23-03-2013*
 
-I. Formular, conducir y evaluar la política ambiental para el desarrollo sustentable en el Estado, a la cual se le incorporará la perspectiva de género, al igual que al Programa ambiental y a todas las estrategias, planes, políticas, subprogramas y acciones que conforman su marco de competencia.
+I. Formular, conducir y evaluar la política ambiental para el desarrollo sustentable en el Estado, a la cual se le incorporará la perspectiva de género, al igual que al Programa ambiental y a todas las estrategias, planes, políticas, subprogramas y acciones que conforman su marco de competencia.
 
 La política ambiental deberá formularse bajo una concepción integral y aplicarse de manera transversal; como una condición fundamental para alcanzar un manejo integrado de los ecosistemas, la equidad social y el desarrollo sustentable. Lo anterior tomando en consideración los siguientes factores:
 
@@ -560,11 +560,11 @@ Los Ayuntamientos aprobarán los principios de su política ambiental municipal,
 
 En el sistema de planeación democrática del desarrollo, se deberá incorporar el contenido de la Agenda 21 y la política ambiental emitida a nivel nacional y estatal. La planeación ambiental será concurrente entre el Gobierno del Estado y los Ayuntamientos. Se implementará el ordenamiento ecológico y los demás instrumentos de la política ambiental que se establezcan de conformidad con la presente Ley, sus reglamentos, la Ley de Planeación para el Desarrollo del Estado y demás disposiciones legales aplicables.
 
-Artículo 16 Bis
+###### Artículo 16 Bis.
 
 El Ejecutivo del Estado y los Ayuntamientos, formularán sus respectivos programas de medio ambiente, conforme a lo establecido por la Estrategia Nacional de Cambio Climático, las disposiciones de esta Ley, la Ley de Planeación del Estado de Zacatecas y sus Municipios y en las demás disposiciones sobre la materia, incorporando en ellos la perspectiva de género y la representación de los sectores de la población más vulnerables al cambio climático.
 
-En la formulación de planes, programas y acciones en materia ambiental deberán considerarse los impactos diferenciados del cambio climático para hombres y mujeres, reconociendo las necesidades específicas de cada uno y promoviendo la transversalización del enfoque de género en las políticas públicas dirigidas a combatir el calentamiento global y la vulnerabilidad social que provoca, principalmente en las mujeres.
+En la formulación de planes, programas y acciones en materia ambiental deberán considerarse los impactos diferenciados del cambio climático para hombres y mujeres, reconociendo las necesidades específicas de cada uno y promoviendo la transversalización del enfoque de género en las políticas públicas dirigidas a combatir el calentamiento global y la vulnerabilidad social que provoca, principalmente en las mujeres.
 
 En la planeación y realización de acciones que promuevan el desarrollo sustentable del Estado y los municipios, a cargo de las dependencias y entidades estatales y municipales, conforme a sus respectivas competencias, se observarán los principios de la política ambiental estatal y los criterios de sustentabilidad para un cambio de paradigma energético, tecnológico de producción y consumo.
 
@@ -2762,7 +2762,7 @@ EL SECRETARIO GENERAL DE GOBIERNO
 
 LUIS GERARDO ROMO FONSECA.
 
-ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.
+**ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.**
 
 PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (31 DE MARZO DE 2007). PUBLICACIÓN ORIGINAL
 
@@ -2816,6 +2816,6 @@ Artículo Segundo.- La Secretaría del Campo del Gobierno del Estado aprobará e
 
 PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (09 DE ENERO DE 2021)
 
-Artículo primero. El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
+Artículo primero. El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado.
 
 Artículo segundo. Se derogan las disposiciones que se opongan al presente Decreto.

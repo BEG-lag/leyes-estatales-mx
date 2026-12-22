@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-06-14'
 ---
 
 # Ley para la Inclusion de las Personas con Discapacidad del Estado de Chiapas
@@ -192,7 +193,7 @@ A fin de garantizar el derecho a la salud, la Secretaría de Salud y/o el Instit
 
 I. Elaborar programas de salud pública para la orientación, prevención, detección, tratamiento, estimulación temprana, atención integral o especializada, rehabilitación y habilitación, para su ejecución en los centros de salud, clínicas y hospitales del Gobierno del Estado.
 
-II. Crear o fortalecer los establecimientos de salud, que permita ejecutar los programas señalados en la fracción anterior, los cuales se extenderán a las regiones rurales y comunidades indígenas. El personal adscrito a los establecimientos de salud deberá observar en todo momento el respeto a los derechos humanos, dignidad, autonomía y necesidades de las personas con
+II. Crear o fortalecer los establecimientos de salud, que permita ejecutar los programas señalados en la fracción anterior, los cuales se extenderán a las regiones rurales y comunidades indígenas. El personal adscrito a los establecimientos de salud deberá observar en todo momento el respeto a los derechos humanos, dignidad, autonomía y necesidades de las personas con discapacidad.
 
 III. Elaborar e implementar programas de educación, capacitación, formación y especialización para la salud en materia de Discapacidad, a fin de que los profesionales de la salud proporcionen a las personas con discapacidad una atención digna y de calidad, con base en un consentimiento libre e informado.
 
@@ -376,7 +377,7 @@ La Secretaría de Movilidad y Transporte establecerá acciones, mecanismos, faci
 
 I. Los vehículos del servicio público de transporte deberán contar con las especificaciones técnicas que permitan el fácil acceso y uso a las personas con discapacidad, así como la asignación de espacios adecuados, incluyendo la modificación de instalaciones físicas como paraderos y estaciones, conforme a lo dispuesto en los ordenamientos aplicables.
 
-II. Establecer mecanismos para garantizar el uso adecuado de accesos, rampas y espacios de estacionamiento de vehículos destinados a personas con
+II. Establecer mecanismos para garantizar el uso adecuado de accesos, rampas y espacios de estacionamiento de vehículos destinados a personas con discapacidad.
 
 III. Promover la suscripción de convenios con los concesionarios del transporte público y vigilar su cumplimiento para la aplicación de descuentos en el costo del transporte público a las personas con discapacidad.
 
@@ -442,7 +443,7 @@ La Secretaría de Igualdad de Género establecerá estrategias para la orientaci
 
 Para prevenir y erradicar cualquier tipo de discriminación hacia las mujeres con discapacidad la Secretaría de Igualdad de Género y las autoridades competentes en el ámbito municipal, adoptarán como mínimo las siguientes medidas:
 
-I. Implementar criterios de género en las políticas públicas para personas con
+I. Implementar criterios de género en las políticas públicas para personas con discapacidad.
 
 II. Implementar acciones que permitan la integración social de las mujeres con Discapacidad en grado severo, principalmente en las áreas rurales del Estado, y de madres solteras con hijos con Discapacidad.
 
@@ -568,7 +569,7 @@ IV. Vincular sus acciones y programas con el Consejo Nacional para el Desarrollo
 
 V. Propiciar la participación y colaboración interinstitucional activa entre el Gobierno, las organizaciones de la sociedad civil y la población en general, con el objeto de actualizar e incluir en el Programa Estatal, los proyectos que contribuyan a hacer efectivo el cumplimiento de los derechos a favor de las personas con discapacidad.
 
-VI. Promover la elaboración de proyectos a efecto de que sean considerados como Política pública para la protección de los derechos de las personas con
+VI. Promover la elaboración de proyectos a efecto de que sean considerados como Política pública para la protección de los derechos de las personas con discapacidad.
 
 VII. Proponer la elaboración de proyectos en materia de prevención de discapacidades, prestación de los servicios de salud, educación, empleo y vivienda para las personas con discapacidad, a efecto de que sirvan de apoyo y consulta en la elaboración del Programa Estatal.
 

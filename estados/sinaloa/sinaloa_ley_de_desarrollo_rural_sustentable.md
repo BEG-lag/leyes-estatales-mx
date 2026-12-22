@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-07-17'
 ---
 
 # Ley de desarrollo rural sustentable
@@ -1288,7 +1289,7 @@ El Secretario General de Gobierno
 
 C. Gerardo O. Vargas Landeros
 
-ARTÍCULOS TRANSITORIOS DE LAS REFROMAS
+**ARTÍCULOS TRANSITORIOS DE LAS REFROMAS**
 
 (Decreto No. 60, publicado en el P.O. No. 001 del 02 de enero de 2017).
 

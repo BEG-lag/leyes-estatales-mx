@@ -4,15 +4,14 @@ slug: veracruz_codigo_hacendario_para_el_municipio_de_coatepec_del_estado_de_ver
 kind: codigo
 jurisdiction: Veracruz
 last_reform: '2021-03-10'
-articles: 482
+articles: 489
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/CCOATEPEC10032021.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 7
-  duplicated: 0
+congress_last_reform: '2021-03-10'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Código Hacendario para el Municipio de Coatepec del Estado de Veracruz de Ignacio de la Llave
@@ -389,7 +388,11 @@ El aviso de cambio de domicilio fiscal se presentará a la Tesorería dentro de 
 
 En caso de cambio de nomenclatura o numeración oficial, la autoridad fiscal actualizará los datos correspondientes, sin que el contribuyente deba presentar el aviso de cambio de domicilio fiscal.
 
-#### CAPÍTULO II · DEL NACIMIENTO Y EXTINCIÓN DE LAS OBLIGACIONES Y DE LOS CRÉDITOS FISCALES Artículo 34.- La obligación fiscal nace cuando se realizan las situaciones jurídicas o de hecho, previstas en las leyes fiscales vigentes durante el lapso en que ocurran.
+#### CAPÍTULO II · DEL NACIMIENTO Y EXTINCIÓN DE LAS OBLIGACIONES Y DE LOS CRÉDITOS FISCALES
+
+###### Artículo 34.
+
+La obligación fiscal nace cuando se realizan las situaciones jurídicas o de hecho, previstas en las leyes fiscales vigentes durante el lapso en que ocurran.
 
 Las contribuciones se determinarán y liquidarán conforme a las disposiciones vigentes en el momento de su causación, pero le serán aplicables las normas sobre procedimiento que se expidan con posterioridad.
 
@@ -1985,7 +1988,11 @@ En términos de la normatividad aludida en el párrafo anterior, la cédula de e
 
 Se exceptúan de la no causación los giros comerciales que enajenen o expendan bebidas alcohólicas en forma total o parcial al público en general, en cuyo caso deberán cubrir la cuota o tarifa establecida en el presente Código por el otorgamiento o refrendo de cada licencia, pero la omisión a dicha obligación se sancionará con multa equivalente a la cuota o tarifa señalada para el refrendo, según el caso y, de persistir la omisión dentro del término de quince días, se procederá a la clausura.
 
-SECCIÓN I DE LOS ESTABLECIMIENTOS CUYO GIRO SEA LA ENAJENACIÓN DE BEBIDAS ALCOHÓLICAS REALIZADA TOTAL O PARCIALMENTE AL PÚBLICO EN GENERAL Artículo 201.- Las licencias, permisos o autorizaciones son intransferibles, otorgados para una persona física o moral y para un lugar determinado, por lo que no podrá cambiarse el domicilio señalado en los mismos sin la autorización previa del cabildo, en términos de las disposiciones reglamentarias correspondientes.
+##### SECCIÓN I · DE LOS ESTABLECIMIENTOS CUYO GIRO SEA LA ENAJENACIÓN DE BEBIDAS ALCOHÓLICAS REALIZADA TOTAL O PARCIALMENTE AL PÚBLICO EN GENERAL
+
+###### Artículo 201.
+
+Las licencias, permisos o autorizaciones son intransferibles, otorgados para una persona física o moral y para un lugar determinado, por lo que no podrá cambiarse el domicilio señalado en los mismos sin la autorización previa del cabildo, en términos de las disposiciones reglamentarias correspondientes.
 
 ###### Artículo 202.
 
@@ -3285,9 +3292,11 @@ De servicio 3
 
 La modificación de proyectos también causará derechos, a razón de un cincuenta por ciento sobre las cuotas que correspondan.
 
-#### CAPÍTULO IV
+#### CAPÍTULO IV · DE LOS DERECHOS POR LOS SERVICIOS DE AGUA POTABLE Y DRENAJE DEL MUNICIPIO
 
-DE LOS DERECHOS POR LOS SERVICIOS DE AGUA POTABLE Y DRENAJE DEL MUNICIPIO Artículo 214.- Es objeto de los derechos a que se refiere este Capítulo la prestación del servicio público de suministro de agua potable, drenaje y alcantarillado, proporcionado conforme lo dispone la ley de la materia.
+###### Artículo 214.
+
+Es objeto de los derechos a que se refiere este Capítulo la prestación del servicio público de suministro de agua potable, drenaje y alcantarillado, proporcionado conforme lo dispone la ley de la materia.
 
 ###### Artículo 215.
 
@@ -3393,7 +3402,11 @@ El costo del envío de información corresponderá a las tarifas que apliquen la
 
 XIV. En los casos no especificados, la tarifa por la expedición de verificaciones, constancias o dictámenes, por cada uno, de 3 a 5 salarios mínimos.
 
-CAPÍTULO VI DE LOS DERECHOS POR SERVICIOS DE RASTRO O LUGARES AUTORIZADOS Artículo 226.- Son objeto de estos derechos los servicios que se presten en el Rastro Municipal o en los lugares autorizados, relativos al sacrificio de animales para el consumo humano, así como por el uso de los espacios e instalaciones del Rastro Municipal.
+#### CAPÍTULO VI · DE LOS DERECHOS POR SERVICIOS DE RASTRO O LUGARES AUTORIZADOS
+
+###### Artículo 226.
+
+Son objeto de estos derechos los servicios que se presten en el Rastro Municipal o en los lugares autorizados, relativos al sacrificio de animales para el consumo humano, así como por el uso de los espacios e instalaciones del Rastro Municipal.
 
 ###### Artículo 227.
 
@@ -3651,7 +3664,11 @@ VII. Inscripción de sentencias, diez; y
 
 VIII. Divorcios, veinte.
 
-CAPÍTULO XIII DE LOS DERECHOS POR OCUPACIÓN DE INMUEBLES DEL DOMINIO PÚBLICO Artículo 248.- Es objeto de estos derechos la ocupación de inmuebles del dominio público del Municipio y sujetos de aquéllos las personas físicas o morales que reciban los servicios correspondientes.
+#### CAPÍTULO XIII · DE LOS DERECHOS POR OCUPACIÓN DE INMUEBLES DEL DOMINIO PÚBLICO
+
+###### Artículo 248.
+
+Es objeto de estos derechos la ocupación de inmuebles del dominio público del Municipio y sujetos de aquéllos las personas físicas o morales que reciban los servicios correspondientes.
 
 Las personas que utilicen espacios en mercados, así como en tianguis, deberán acreditar ante el Ayuntamiento, el permiso correspondiente al área que ocupen, a efecto de conformarse un padrón por cada mercado, debiendo el Ayuntamiento expedir una Cédula de Registro, previo el pago de derechos correspondientes.
 
@@ -3745,7 +3762,7 @@ e) En los casos de pavimentación de calles y avenidas:
 
 2.-Los de la acera más cercana a la faja pavimentada partiendo del eje del arroyo, si ésta cubre la mitad o menos de la mitad; y 3.-Los de ambas aceras cuando la obra de pavimentación cubra ambos lados del eje del arroyo en función al número de metros cuadrados de pavimento que cubra cada mitad del arroyo; y
 
-III. Tratándose de los casos comprendidos en las fracciones I y V del artículo 250 serán bienes inmuebles beneficiados los que se señalen en la relación a que se refiere la fracción VI del artículo
+III. Tratándose de los casos comprendidos en las fracciones I y V del artículo 250 serán bienes inmuebles beneficiados los que se señalen en la relación a que se refiere la fracción VI del artículo 255.
 
 ###### Artículo 254.
 
@@ -4519,7 +4536,11 @@ VIII. Las demás que le indique el Presidente y las que se deriven de otros orde
 
 El registro de las operaciones y la preparación de informes financieros de las dependencias y entidades, deberá llevarse a cabo de acuerdo con los principios de contabilidad gubernamental, así como de las normas políticas y lineamientos que dicte el H. Congreso.
 
-SECCIÓN II DE LOS CATÁLOGOS DE CUENTAS Y DEL REGISTRO DE LAS OPERACIONES Artículo 362.- El H. Congreso, para efectos de la revisión de las cuentas públicas, emitirá los catálogos de cuentas a que se sujetarán las dependencias y entidades para el registro de sus operaciones financieras y presupuestales. Dichos catálogos estarán integrados por los siguientes grupos de cuentas:
+##### SECCIÓN II · DE LOS CATÁLOGOS DE CUENTAS Y DEL REGISTRO DE LAS OPERACIONES
+
+###### Artículo 362.
+
+El H. Congreso, para efectos de la revisión de las cuentas públicas, emitirá los catálogos de cuentas a que se sujetarán las dependencias y entidades para el registro de sus operaciones financieras y presupuestales. Dichos catálogos estarán integrados por los siguientes grupos de cuentas:
 
 I. Activo;
 
@@ -5061,7 +5082,11 @@ VI. Que el Ayuntamiento esté al corriente en el cumplimiento de sus obligacione
 
 Todo esto sin perjuicio de los requisitos que para tal efecto señale el Código Financiero para el Estado.
 
-CAPÍTULO VI DE LA VIGILANCIA Y REGISTRO DE LAS OPERACIONES DE FINANCIAMIENTO Artículo 426.- Es responsabilidad de la Tesorería la vigilancia del cumplimiento de las obligaciones asumidas por el Municipio al contratar operaciones de financiamiento, y de las entidades a que se refieren las fracciones II a IV del artículo 401 de este Código, en el caso de que el Municipio actúe como su garante.
+#### CAPÍTULO VI · DE LA VIGILANCIA Y REGISTRO DE LAS OPERACIONES DE FINANCIAMIENTO
+
+###### Artículo 426.
+
+Es responsabilidad de la Tesorería la vigilancia del cumplimiento de las obligaciones asumidas por el Municipio al contratar operaciones de financiamiento, y de las entidades a que se refieren las fracciones II a IV del artículo 401 de este Código, en el caso de que el Municipio actúe como su garante.
 
 Para tal efecto, las dependencias del Ayuntamiento y, en su caso, las entidades referidas, deberán proporcionar información a la Tesorería en la forma y términos que le sean requeridos.
 
@@ -5589,7 +5614,7 @@ Dado en el salón de sesiones de la LXI Legislatura del Honorable Congreso del E
 
 Por lo tanto en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/000208 de los diputados presidente y secretario d la Sexagésima Primera Legislatura del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los cuatro días del mes de febrero del año dos mil diez.
 
-A t e n t a m e n t e Sufragio efectivo. No reelección.
+Atentamente Sufragio efectivo. No reelección.
 
 Licenciado Fidel Herrera Beltrán Gobernador del Estado Rúbrica.
 

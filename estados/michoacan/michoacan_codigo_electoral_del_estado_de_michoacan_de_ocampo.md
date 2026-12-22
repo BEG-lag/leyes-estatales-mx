@@ -2132,6 +2132,8 @@ El Instituto contará con los recursos presupuestarios, técnicos, humanos y mat
 
 *DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 1 DE JUNIO DE*
 
+2017\)
+
 #### CAPÍTULO PRIMERO · DE LA CONSTITUCIÓN Y REGISTRO DE LOS PARTIDOS POLÍTICOS ESTATALES
 
 ###### ARTÍCULO 74.
@@ -2417,6 +2419,8 @@ DE JUNIO DE 2017)
 (DEROGADO, P.O. 1 DE JUNIO DE 2017)
 
 *DEROGADO CON LOS ARTÍCULOS QUE LO INTEGRAN, P.O. 1 DE JUNIO DE*
+
+2017\)
 
 #### CAPÍTULO TERCERO · DE LOS DERECHOS Y OBLIGACIONES DE LOS MILITANTES
 
@@ -2796,6 +2800,8 @@ DE 2017)
 
 *DEROGADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 1 DE JUNIO DE*
 
+2017\)
+
 #### CAPÍTULO PRIMERO · GENERALIDADES
 
 ###### ARTÍCULO 143.
@@ -2891,6 +2897,8 @@ Los partidos políticos nacionales y locales de nuevo registro no podrán postul
 (DEROGADO, P.O. 1 DE JUNIO DE 2017)
 
 *DEROGADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 1 DE JUNIO DE*
+
+2017\)
 
 #### CAPÍTULO SEGUNDO · DE LA LIQUIDACIÓN DEL PATRIMONIO DE LOS PARTIDOS POLÍTICOS
 
@@ -6543,6 +6551,8 @@ Si al término de la verificación de las fórmulas de diputaciones y listas de 
 En las sustituciones, los partidos políticos tienen la obligación de cumplir con las reglas de paridad en sus diversas vertientes; en caso de que no lo hicieren, el Instituto los prevendrá y requerirá para que desahoguen los requerimientos correspondientes.
 
 *ADICIONADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 28 DE ABRIL DE*
+
+2020\)
 
 #### CAPÍTULO DÉCIMO · ELECCIONES EXTRAORDINARIAS
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-16'
 ---
 
 # Ley de Coordinación Fiscal del Estado de Quintana Roo
@@ -130,6 +131,8 @@ Para la determinación mensual de la distribución de las participaciones y los 
 
 E = Pt – PIP
 
+Donde:
+
 Es el monto excedente a distribuir conforme a las fórmulas de las fracciones siguientes.
 
 Es el monto de participaciones e incentivos derivados de la colaboración fiscal federal, pagadas a los municipios en 2011.
@@ -161,6 +164,8 @@ Es el número total de municipios del Estado de Quintana Roo.
 Son las participaciones e incentivos derivados de la colaboración fiscal correspondientes al municipio .
 
 III. 15% en proporción directa a la superficie territorial de cada municipio, conforme a la fórmula siguiente:
+
+Donde:
 
 Es el excedente a distribuir, calculado en la primera fórmula de este 𝐸 artículo.
 
@@ -858,7 +863,7 @@ Diputado Presidente: Diputada Secretaria:
 
 Lic. Renán Eduardo Sánchez Tajonar. Profa. Mildred Concepción Ávila Vera.
 
-DECRETO 243 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 29 DE MAYO DE
+DECRETO 243 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 29 DE MAYO DE 2026.
 
 **TRANSITORIOS**
 

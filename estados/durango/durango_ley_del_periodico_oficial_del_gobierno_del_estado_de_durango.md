@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-07-07'
 ---
 
 # Ley del Periódico Oficial del Gobierno del Estado de Durango
@@ -333,8 +334,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 DIP. MIGUEL ÁNGEL OLVERA ESCALERA.-PRESIDENTE, DIP. SERGIO URIBE RODRÍGUEZ.-SECRETARIO, DIP. JOSÉ ANTONIO OCHOA RODRÍGUEZ.-SECRETARIO. RÚBRICAS.
 
 DECRETO No. 245, LXV LEGISLATURA, PERIÓDICO OFICIAL No. 52 BIS, DE FECHA 29 DE DICIEMBRE DE 2011.
-
-\----------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO No. 558, LXVI LEGISLATURA, PERIÓDICO OFICIAL No. 54 BIS, DE FECHA 7 DE JULIO DE 2016.
 

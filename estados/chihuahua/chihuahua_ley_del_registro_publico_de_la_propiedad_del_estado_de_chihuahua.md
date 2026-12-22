@@ -3,7 +3,7 @@ title: Ley del Registro Público de la Propiedad del Estado de Chihuahua
 slug: chihuahua_ley_del_registro_publico_de_la_propiedad_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2010-07-07'
+last_reform: '2017-02-22'
 articles: 143
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/540.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -1268,7 +1268,7 @@ Publicado en el Periódico Oficial del Estado No. 15 del 22 de febrero de 2017
 
 ARTÍCULO TRIGÉSIMO PRIMERO.- Se reforman los artículos 3, fracción XIV, y 33 de la Ley del Registro Público de la Propiedad del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, de conformidad a lo dispuesto por el último párrafo del artículo 202 de la Constitución Política del Estado de Chihuahua.
 
@@ -1352,4 +1352,4 @@ CAPÍTULO IV DE LA VINCULACIÓN CON OTROS SECTORES | 142 Y 143
 
 TRANSITORIOS | DEL PRIMERO AL TERCERO
 
-TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.O. | DEL PRIMERO AL TERCERO**

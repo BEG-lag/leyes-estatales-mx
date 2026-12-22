@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2010-11-05'
 ---
 
 # Ley de Ciudades Rurales Sustentables para el Estado de Chiapas
@@ -816,7 +817,7 @@ Juan Sabines, Gobernador del Estado.-Noé Castañón, Secretario de Gobierno.-R�
 
 *Adiciones publicadas en el P.O. del estado numero 193 de fecha 21 de octubre de 2009*
 
-**T r a n s i t o r i o s.**
+**Transitorio s.**
 
 Artículo Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -824,7 +825,7 @@ Artículo Segundo.- Se derogan las disposiciones de igual o menor jerarquía que
 
 *Titulo Adicionado p.o. num. 263 de fecha 05 de Noviembre 2010*
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-07-28'
 ---
 
 # Ley para Fomentar la Donacion Altruista en Materia Alimentaria en el Estado de Baja California
@@ -334,9 +335,9 @@ ARTICULO 20.- Fue reformado por Decreto No. 137, publicado en el Periódico Ofic
 
 ARTICULO 21.- Fue adicionado por Decreto No. 137, publicado en el Periódico Oficial No. 54, Tomo CXV, Sección III, de fecha 31 de octubre de 2008, Expedido por la H. XIX Legislatura, siendo Gobernador Constitucional el C. Lic. José Guadalupe Osuna Millán, periodo 2007-2013; fue reformado mediante Decreto No. 261, publicado en el Periódico Oficial No. 45, de fecha 28 de julio de 2023, Tomo CXXX, Sección I, expedido por la H. XXIV Legislatura, siendo Gobernadora Constitucional la C. Marina del Pilar Ávila Olmeda 2021-2027;
 
-ARTÍCULO TRANSITORIO DEL DECRETO No. 137, POR EL QUE SE APRUEBA LA REFORMA A LOS ARTÍCULOS 1, 2, 3, 16, 17, 20 Y 21, PUBLICADO EN EL PERIÓDICO OFICIAL No. 54, DE FECHA 31 DE OCTUBRE DE 2008, SECCIÓN III, TOMO CXV, EXPEDIDO POR LA H. XIX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSÉ GUADALUPE OSUNA MILLÁN 2007-2013.
+**ARTÍCULO TRANSITORIO DEL DECRETO No. 137, POR EL QUE SE APRUEBA LA REFORMA A LOS ARTÍCULOS 1, 2, 3, 16, 17, 20 Y 21, PUBLICADO EN EL PERIÓDICO OFICIAL No. 54, DE FECHA 31 DE OCTUBRE DE 2008, SECCIÓN III, TOMO CXV, EXPEDIDO POR LA H. XIX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSÉ GUADALUPE OSUNA MILLÁN 2007-2013.**
 
-**T R A N S I T O R I O**
+**TRANSITORIO**
 
 ARTÍCULO ÚNICO.- Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -372,7 +373,7 @@ JOSÉ FRANCISCO BLAKE MORA
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 48, POR EL QUE SE APRUEBA LA REFORMA A LOS ARTICULOS 4, 13 Y 16, PUBLICADO EN EL PERIÓDICO OFICIAL No. 24, DE FECHA 13 DE MAYO DE 2011, SECCIÓN I, TOMO CXVIII, EXPEDIDO POR LA H. XX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSÉ GUADALUPE OSUNA MILLÁN 2007-2013.
 
-**T R A N S I T O R I O**
+**TRANSITORIO**
 
 ÚNICO.- Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -408,7 +409,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO No. 262, POR EL QUE SE APRUEBA LA REFORMA A LOS ARTICULOS 3 Y 4, PUBLICADO EN EL PERIÓDICO OFICIAL No. 7, DE FECHA 01 DE FEBRERO DE 2019, SECCIÓN III, TOMO CXXVI, EXPEDIDO POR LA H. XXII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-**T R A N S I T O R I O**
+**TRANSITORIO**
 
 El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial del estado de Baja California.
 

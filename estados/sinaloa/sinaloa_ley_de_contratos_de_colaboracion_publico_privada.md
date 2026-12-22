@@ -4,12 +4,16 @@ slug: sinaloa_ley_de_contratos_de_colaboracion_publico_privada
 kind: ley
 jurisdiction: Sinaloa
 last_reform: '2017-12-27'
-articles: 158
+articles: 160
 source: https://gaceta.congresosinaloa.gob.mx:3001/pdfs/leyes/Leyword_22.docx
 publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-12-27'
+numbering_gaps:
+  missing: 0
+  duplicated: 1
 ---
 
 # Ley de Contratos de Colaboración Público Privada
@@ -392,9 +396,13 @@ El Proyecto de Presupuesto de Egresos del Estado del ejercicio fiscal correspond
 
 La ejecución de un proyecto de inversión pública productiva mediante el esquema de Colaboraciones Público Privada, aun cuando estén priorizados y dictaminados, dependerá de la aprobación del Congreso del Estado, en términos de las Obligaciones que genere dicho proyecto, de conformidad con lo establecido por la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios. (Adic. Por Decreto No. 332, publicado en el P.O. No. 163 del 27 de diciembre de 2017).
 
-Artículo 24 Ñ. La ejecución de un proyecto de inversión pública productiva mediante el esquema de Colaboraciones Público Privada no debe afectar el balance presupuestario sostenible. Las excepciones se sujetarán a lo establecido en esta Ley, y en la Ley de Disciplina Financiera de la Entidades Federativas y los Municipios, y en la forma que se establezca en las leyes y reglamentos en materia de presupuesto del Estado. (Adic. Por Decreto No. 332, publicado en el P.O. No. 163 del 27 de diciembre de 2017).
+###### Artículo 24 Ñ.
 
-Artículo 24 O. El Congreso del Estado, por el voto de las dos terceras partes de sus miembros presentes, autorizará los montos máximos para la contratación de obligaciones derivadas de proyectos de Colaboración Público Privada, observando lo dispuesto por la Ley de Disciplina Financiera de la Entidades Federativas y los Municipios.
+La ejecución de un proyecto de inversión pública productiva mediante el esquema de Colaboraciones Público Privada no debe afectar el balance presupuestario sostenible. Las excepciones se sujetarán a lo establecido en esta Ley, y en la Ley de Disciplina Financiera de la Entidades Federativas y los Municipios, y en la forma que se establezca en las leyes y reglamentos en materia de presupuesto del Estado. (Adic. Por Decreto No. 332, publicado en el P.O. No. 163 del 27 de diciembre de 2017).
+
+###### Artículo 24 O.
+
+El Congreso del Estado, por el voto de las dos terceras partes de sus miembros presentes, autorizará los montos máximos para la contratación de obligaciones derivadas de proyectos de Colaboración Público Privada, observando lo dispuesto por la Ley de Disciplina Financiera de la Entidades Federativas y los Municipios.
 
 Para el otorgamiento de dicha autorización, el Congreso del Estado deberá realizar previamente, un análisis de la capacidad de pago de la dependencia, entidad y/o Municipio a cuyo cargo estaría la deuda pública u obligaciones correspondientes del destino del financiamiento u obligación y, en su caso, del otorgamiento de recursos como fuente o garantía de pago, con base en la información que para tal efecto envíe la Secretaría a que hacen referencia los artículos 24 D, 24 L y 24 M de esta Ley.
 
@@ -1646,7 +1654,7 @@ Secretario de Administración y Finanzas
 
 C. Armando Villarreal Ibarra
 
-TRANSITORIOS DE LAS REFORMAS
+**TRANSITORIOS DE LAS REFORMAS**
 
 (Decreto No. 58, publicado en el P.O. No. 158 del 28 de diciembre de 2016).
 
@@ -1667,5 +1675,3 @@ SEXTO. Se derogan todas las disposiciones que se opongan a lo establecido en el 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
-
-\- - - - - - - - - -

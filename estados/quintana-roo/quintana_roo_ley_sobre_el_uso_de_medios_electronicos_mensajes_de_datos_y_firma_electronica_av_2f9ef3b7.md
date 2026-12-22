@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-07-16'
 ---
 
 # Ley sobre el Uso de Medios Electrónicos, Mensajes de Datos y Firma Electrónica Avanzada para el Estado de Quintana Roo
@@ -594,7 +595,7 @@ SEGUNDO.- Se deberá expedir el Reglamento, dentro de los siguientes 180 días a
 
 TERCERO. Los medios electrónicos, mensaje de datos y firma electrónica avanzada contenidos en la presente Ley, iniciarán a aplicarse de acuerdo a la capacidad presupuestal que destinen los sujetos señalados en el artículo 3 de la presente Ley, en un término no mayor a 5 años contados a partir de la entrada en vigor de la presente Ley.
 
-ARTÍCULO TRANSITORIO:
+**ARTÍCULO TRANSITORIO:**
 
 ÚNICO.- Publíquese el presente Decreto en el Periódico Oficial del Estado de Quintana Roo.
 

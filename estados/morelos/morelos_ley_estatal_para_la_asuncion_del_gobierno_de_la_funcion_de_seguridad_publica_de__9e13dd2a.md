@@ -3,9 +3,10 @@ title: Ley Estatal para la Asunción del Gobierno de la Función de Seguridad P�
 slug: morelos_ley_estatal_para_la_asuncion_del_gobierno_de_la_funcion_de_seguridad_publica_de__9e13dd2a
 kind: ley
 jurisdiction: Morelos
-last_reform: '2025-10-13'
+last_reform: '2025-10-01'
 articles: 18
 source: https://marcojuridico.morelos.gob.mx/documentos/2777/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
 audit: publicado
@@ -59,17 +60,17 @@ IX. Las demás que acuerden entre sí la persona titular del Poder Ejecutivo y l
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma la fracción IX, por ARTÍCULO ÚNICO del Decreto No. 529, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo \*3.- Los convenios en materia de asunción de la función de Seguridad Pública, Policía Preventiva Municipal y hasta Tránsito Municipal de parte del Ejecutivo con relación a los municipios de la Entidad, tendrán por objeto lo siguiente:*
+*REFORMA VIGENTE.- Se reforma la fracción IX, por ARTÍCULO ÚNICO del Decreto No. 529, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 3.- Los convenios en materia de asunción de la función de Seguridad Pública, Policía Preventiva Municipal y hasta Tránsito Municipal de parte del Ejecutivo con relación a los municipios de la Entidad, tendrán por objeto lo siguiente:*
 
-I. a la VIII. …
+*I. a la VIII. …*
 
-IX. Las demás que acuerden entre sí el Ejecutivo y los Municipios, siempre y cuando no conculquen los propósitos fundamentales de la presente Ley o vayan en contra de disposiciones legales de otros dispositivos del orden común o federal.
+*IX. Las demás que acuerden entre sí el Ejecutivo y los Municipios, siempre y cuando no conculquen los propósitos fundamentales de la presente Ley o vayan en contra de disposiciones legales de otros dispositivos del orden común o federal.*
 
 *OBSERVACIÓN GENERAL.- El ARTÍCULO ÚNICO del Decreto No. 529, únicamente prevé la reforma a la fracción IX; sin embargo, dentro del cuerpo de dicho Decreto, se observa también la reforma al párrafo inicial. Sin que a la fecha exista fe de erratas al respecto.*
 
 *REFORMA VIGENTE.- Reformado el párrafo inicial y la fracción IX por artículo Tercero del Decreto No. 1310, publicado en el Periódico Oficial “Tierra y Libertad” No. 5172 de fecha 2014/03/26. Vigencia 2014/03/27. Antes decían: Los convenios en materia de asunción de la función de seguridad pública, policía preventiva municipal y hasta tránsito municipal de parte del Estado con relación a los municipios de la Entidad, tendrán por objeto lo siguiente:*
 
-IX. Las demás que acuerden entre sí el Estado y los Municipios, siempre y cuando no conculquen los propósitos fundamentales de la presente Ley o vayan en contra de disposiciones legales de otros dispositivos del orden común o federal.
+*IX. Las demás que acuerden entre sí el Estado y los Municipios, siempre y cuando no conculquen los propósitos fundamentales de la presente Ley o vayan en contra de disposiciones legales de otros dispositivos del orden común o federal.*
 
 #### CAPÍTULO SEGUNDO · DE LOS REQUISITOS Y CONTENIDO INDISPENSABLES PARA LA SUSCRIPCIÓN DE LOS CONVENIOS
 
@@ -85,23 +86,23 @@ Estos convenios podrá celebrarlos la persona titular del Poder Ejecutivo con un
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforman los incisos a y b y último párrafo, por ARTÍCULO ÚNICO del Decreto No. 529, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo \*4.- Deberán ser cualquiera de las modalidades que se estipulan a continuación las que asuman el Ejecutivo y los Municipios a través de los convenios que son materia de la presente Ley:*
+*REFORMA VIGENTE.- Se reforman los incisos a y b y último párrafo, por ARTÍCULO ÚNICO del Decreto No. 529, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 4.- Deberán ser cualquiera de las modalidades que se estipulan a continuación las que asuman el Ejecutivo y los Municipios a través de los convenios que son materia de la presente Ley:*
 
-a. De asunción total o parcial de las funciones de Seguridad Pública Municipal, Policía Preventiva Municipal y de Tránsito Municipal, cuando el Ejecutivo asuma la prestación de uno o más de los servicios o funciones municipales que están determinadas por el inciso h), fracción III, del artículo 115, de la Constitución Política de los Estados Unidos Mexicanos y fracción VII, del artículo 114 bis, de la Constitución Política del Estado Libre y Soberano de Morelos; o bien,
+*a. De asunción total o parcial de las funciones de Seguridad Pública Municipal, Policía Preventiva Municipal y de Tránsito Municipal, cuando el Ejecutivo asuma la prestación de uno o más de los servicios o funciones municipales que están determinadas por el inciso h), fracción III, del artículo 115, de la Constitución Política de los Estados Unidos Mexicanos y fracción VII, del artículo 114 bis, de la Constitución Política del Estado Libre y Soberano de Morelos; o bien,*
 
-b. De coordinación, cuando de manera conjunta el Ejecutivo y uno o más Municipios presten esos servicios o funciones.
+*b. De coordinación, cuando de manera conjunta el Ejecutivo y uno o más Municipios presten esos servicios o funciones.*
 
-Estos convenios podrá celebrarlos el Ejecutivo con una pluralidad de Municipios, sobre todo en los casos en que se requiera por la problemática geográfica o regional en la que se suscite un incremento de los índices delictivos, o bien, en lo referente a las zonas metropolitanas, con el propósito de atender particularmente en ciertas áreas de la Entidad la alta incidencia de criminalidad, incluso, extendiéndose a todo el Estado cuando así se determine por los municipios y el gobierno estatal, a efecto que el titular del Ejecutivo ejerza plenamente su atribución de la fracción vigésima del artículo 70, de la Constitución del Estado.
+*Estos convenios podrá celebrarlos el Ejecutivo con una pluralidad de Municipios, sobre todo en los casos en que se requiera por la problemática geográfica o regional en la que se suscite un incremento de los índices delictivos, o bien, en lo referente a las zonas metropolitanas, con el propósito de atender particularmente en ciertas áreas de la Entidad la alta incidencia de criminalidad, incluso, extendiéndose a todo el Estado cuando así se determine por los municipios y el gobierno estatal, a efecto que el titular del Ejecutivo ejerza plenamente su atribución de la fracción vigésima del artículo 70, de la Constitución del Estado.*
 
 *OBSERVACIÓN GENERAL.- El ARTÍCULO ÚNICO del Decreto No. 529, únicamente prevé la reforma a los incisos a y b y último párrafo; sin embargo, dentro del cuerpo de dicho Decreto, se observa también la reforma al párrafo inicial. Sin que a la fecha exista fe de erratas al respecto.*
 
 *REFORMA VIGENTE.- Reformado por artículo Tercero del Decreto No. 1310, publicado en el Periódico Oficial “Tierra y Libertad” No. 5172 de fecha 2014/03/26. Vigencia 2014/03/27. Antes decía: Deberán ser cualquiera de las modalidades que se estipulan a continuación las que asuman el Estado y los Municipios a través de los convenios que son materia de la presente Ley:*
 
-a. De asunción total o parcial de las funciones de seguridad pública municipal, policía preventiva municipal y de tránsito municipal, cuando el Estado asuma la prestación de uno o más de los servicios o funciones municipales que están determinadas por el inciso h), fracción III del artículo 115 de la Constitución Política de los Estados Unidos Mexicanos y fracción VII del artículo 114 bis de la Constitución Política del Estado Libre y Soberano de Morelos; o bien,
+*a. De asunción total o parcial de las funciones de seguridad pública municipal, policía preventiva municipal y de tránsito municipal, cuando el Estado asuma la prestación de uno o más de los servicios o funciones municipales que están determinadas por el inciso h), fracción III del artículo 115 de la Constitución Política de los Estados Unidos Mexicanos y fracción VII del artículo 114 bis de la Constitución Política del Estado Libre y Soberano de Morelos; o bien,*
 
-b. De coordinación, cuando de manera conjunta el Estado y uno o más Municipios presten esos servicios o funciones.
+*b. De coordinación, cuando de manera conjunta el Estado y uno o más Municipios presten esos servicios o funciones.*
 
-Estos convenios podrá celebrarlos el Estado con una pluralidad de municipios, sobre todo en los casos en que se requiera por la problemática geográfica o regional en la que se suscite un incremento de los índices delictivos, o bien, en lo referente a las zonas metropolitanas, con el propósito de atender particularmente en ciertas áreas de la Entidad la alta incidencia de criminalidad, incluso, extendiéndose a todo el Estado cuando así se determine por los municipios y el gobierno estatal, a efecto que el titular del Ejecutivo ejerza plenamente su atribución de la fracción vigésima del artículo 70 de la Constitución del Estado.
+*Estos convenios podrá celebrarlos el Estado con una pluralidad de municipios, sobre todo en los casos en que se requiera por la problemática geográfica o regional en la que se suscite un incremento de los índices delictivos, o bien, en lo referente a las zonas metropolitanas, con el propósito de atender particularmente en ciertas áreas de la Entidad la alta incidencia de criminalidad, incluso, extendiéndose a todo el Estado cuando así se determine por los municipios y el gobierno estatal, a efecto que el titular del Ejecutivo ejerza plenamente su atribución de la fracción vigésima del artículo 70 de la Constitución del Estado.*
 
 ###### Artículo 5.
 
@@ -149,7 +150,7 @@ La persona titular del Poder Ejecutivo asumirá, de manera directa las funciones
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 529, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo \*9.- El Ejecutivo asumirá, de manera directa las funciones de Seguridad Pública Municipal y, en su caso, los demás servicios o funciones determinadas por el inciso h), fracción III, del artículo 115, de la Constitución Política de los Estados Unidos Mexicanos y fracción VII, del artículo 114 bis, de la Constitución Política del Estado Libre y Soberano de Morelos, así como el mando inmediato y directo del personal operativo y administrativo de la Policía Municipal en los términos y condiciones que se establezcan en el convenio respectivo.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 529, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 9.- El Ejecutivo asumirá, de manera directa las funciones de Seguridad Pública Municipal y, en su caso, los demás servicios o funciones determinadas por el inciso h), fracción III, del artículo 115, de la Constitución Política de los Estados Unidos Mexicanos y fracción VII, del artículo 114 bis, de la Constitución Política del Estado Libre y Soberano de Morelos, así como el mando inmediato y directo del personal operativo y administrativo de la Policía Municipal en los términos y condiciones que se establezcan en el convenio respectivo.*
 
 *REFORMA VIGENTE.- Reformado por artículo Tercero del Decreto No. 1310, publicado en el Periódico Oficial “Tierra y Libertad” No. 5172 de fecha 2014/03/26. Vigencia 2014/03/27. Antes decía: El Estado asumirá, de manera directa las funciones de seguridad pública municipal y, en su caso, los demás servicios o funciones determinadas por el inciso h), fracción III del artículo 115 de la Constitución Política de los Estados Unidos Mexicanos y fracción VII del artículo 114 bis de la Constitución Política del Estado Libre y Soberano de Morelos, así como el mando inmediato y directo del personal operativo y administrativo de la policía municipal en los términos y condiciones que se establezcan en el convenio respectivo.*
 
@@ -159,7 +160,7 @@ La persona titular del Poder Ejecutivo, con la suscripción del convenio, asumir
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 529, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo \*10.- El Ejecutivo, con la suscripción del convenio, asumirá las facultades y funciones que corresponderían legal y originariamente a los Municipios, respecto de los servicios o funciones determinadas por el inciso h), fracción III, del artículo 115, de la Constitución Política de los Estados Unidos Mexicanos y fracción VII, del artículo 114 bis, de la Constitución Política del Estado Libre y Soberano de Morelos, en los términos en que se convenga.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 529, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 10.- El Ejecutivo, con la suscripción del convenio, asumirá las facultades y funciones que corresponderían legal y originariamente a los Municipios, respecto de los servicios o funciones determinadas por el inciso h), fracción III, del artículo 115, de la Constitución Política de los Estados Unidos Mexicanos y fracción VII, del artículo 114 bis, de la Constitución Política del Estado Libre y Soberano de Morelos, en los términos en que se convenga.*
 
 *REFORMA VIGENTE.- Reformado por artículo Tercero del Decreto No. 1310, publicado en el Periódico Oficial “Tierra y Libertad” No. 5172 de fecha 2014/03/26. Vigencia 2014/03/27. Antes decía: El Estado, con la suscripción del convenio, asumirá las facultades y funciones que corresponderían legal y originariamente a los municipios, respecto de los servicios o funciones determinadas por el inciso h), fracción III del artículo 115 de la Constitución Política de los Estados Unidos Mexicanos y fracción VII del artículo 114 bis de la Constitución Política del Estado Libre y Soberano de Morelos, en los términos en que se convenga.*
 
@@ -169,7 +170,7 @@ La persona titular del Poder Ejecutivo, en ningún caso, se considerará patrón
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 529, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo \*11.- El Ejecutivo, en ningún caso, se considerará patrón sustituto ni titular de las relaciones laborales o administrativas correspondientes a las Instituciones de Seguridad Pública Municipal, de la Policía Preventiva Municipal o, en su caso, de la de tránsito.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 529, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 11.- El Ejecutivo, en ningún caso, se considerará patrón sustituto ni titular de las relaciones laborales o administrativas correspondientes a las Instituciones de Seguridad Pública Municipal, de la Policía Preventiva Municipal o, en su caso, de la de tránsito.*
 
 *REFORMA VIGENTE.- Reformado por artículo Tercero del Decreto No. 1310, publicado en el Periódico Oficial “Tierra y Libertad” No. 5172 de fecha 2014/03/26. Vigencia 2014/03/27. Antes decía: El Estado, en ningún caso, se considerará patrón sustituto ni titular de las relaciones laborales o administrativas correspondientes a las instituciones de seguridad pública municipal, de la policía preventiva municipal o en su caso, de la de tránsito.*
 
@@ -195,17 +196,17 @@ V. Los demás derechos y responsabilidades que estén contempladas en otras disp
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformada la fracción III, por ARTÍCULO ÚNICO del Decreto No. 529, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo \*12.- …*
+*REFORMA VIGENTE.- Reformada la fracción III, por ARTÍCULO ÚNICO del Decreto No. 529, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 12.- …*
 
-I. y II. …
+*I. y II. …*
 
-III. El ejercicio de las partidas presupuestales correspondientes a seguridad pública municipal, policía preventiva municipal y tránsito, conforme a los requerimientos que para la prestación del servicio señale el Ejecutivo del Estado;
+*III. El ejercicio de las partidas presupuestales correspondientes a seguridad pública municipal, policía preventiva municipal y tránsito, conforme a los requerimientos que para la prestación del servicio señale el Ejecutivo del Estado;*
 
-IV. y V. …
+*IV. y V. …*
 
 *REFORMA VIGENTE.- Reformadas las fracciones IV y V por artículo Tercero del Decreto No. 1310, publicado en el Periódico Oficial “Tierra y Libertad” No. 5172 de fecha 2014/03/26. Vigencia 2014/03/27. Antes decían: IV. El destino y rendición de cuentas del total de los recursos económicos propios o que reciba de la Federación o de Estado para el rubro de seguridad pública municipal, policía preventiva municipal y tránsito; y*
 
-IV. Los demás derechos y responsabilidades que estén contempladas en otras disposiciones legales que le resulten aplicables.
+*IV. Los demás derechos y responsabilidades que estén contempladas en otras disposiciones legales que le resulten aplicables.*
 
 #### CAPÍTULO QUINTO · DE LA FUNCIÓN CONJUNTA
 
@@ -215,7 +216,7 @@ La persona titular del Poder Ejecutivo y los Municipios integrarán de manera co
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 529, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo \*13.- El Ejecutivo y los Municipios integrarán de manera conjunta, los Proyectos y Programas para la prestación del servicio de seguridad pública municipal y, en su caso, de tránsito.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 529, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 13.- El Ejecutivo y los Municipios integrarán de manera conjunta, los Proyectos y Programas para la prestación del servicio de seguridad pública municipal y, en su caso, de tránsito.*
 
 *REFORMA VIGENTE.- Reformado por artículo Tercero del Decreto No. 1310, publicado en el Periódico Oficial “Tierra y Libertad” No. 5172 de fecha 2014/03/26. Vigencia 2014/03/27. Antes decía: El Estado y los municipios integrarán de manera conjunta, los proyectos y programas para la prestación del servicio de seguridad pública municipal y, en su caso, de tránsito.*
 
@@ -227,7 +228,7 @@ La persona titular del Poder Ejecutivo, a efecto de gestionar la suscripción e 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado tácitamente por Decreto No. 529, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo \*14.- El Ejecutivo, a efecto de gestionar la suscripción e implementación de los convenios materia de la presente Ley, se auxiliará de la Subsecretaria de Gobierno y de la Comisión Estatal de Seguridad Pública, ambas de la Secretaría de Gobierno del Poder Ejecutivo del Estado.*
+*REFORMA VIGENTE.- Reformado tácitamente por Decreto No. 529, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 14.- El Ejecutivo, a efecto de gestionar la suscripción e implementación de los convenios materia de la presente Ley, se auxiliará de la Subsecretaria de Gobierno y de la Comisión Estatal de Seguridad Pública, ambas de la Secretaría de Gobierno del Poder Ejecutivo del Estado.*
 
 *OBSERVACIÓN GENERAL.- El ARTÍCULO ÚNICO dispositivo del Decreto No. 529, no prevé expresamente la reforma del presente artículo; sin embargo, en el cuerpo del articulado si se prevé. Sin que a la fecha exista fe de erratas al respecto.*
 
@@ -253,19 +254,19 @@ VII. Las demás determinadas por otras disposiciones legales y reglamentarias ap
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma la fracción V, por ARTÍCULO ÚNICO del Decreto No. 529, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo \*15.- La Subsecretaria de Gobierno de la Secretaría de Gobierno, tendrá las funciones siguientes:*
+*REFORMA VIGENTE.- Se reforma la fracción V, por ARTÍCULO ÚNICO del Decreto No. 529, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 15.- La Subsecretaria de Gobierno de la Secretaría de Gobierno, tendrá las funciones siguientes:*
 
-I. a la IV. …
+*I. a la IV. …*
 
-V. Determinar las bases para la trasferencia al Ejecutivo del uso de los recursos materiales asignados a la Seguridad Pública Municipal o los demás servicios o funciones determinadas por el inciso h), fracción III, del artículo 115, de la Constitución Política de los Estados Unidos Mexicanos y fracción VII, del artículo 114 bis, de la Constitución Política del Estado Libre y Soberano de Morelos;
+*V. Determinar las bases para la trasferencia al Ejecutivo del uso de los recursos materiales asignados a la Seguridad Pública Municipal o los demás servicios o funciones determinadas por el inciso h), fracción III, del artículo 115, de la Constitución Política de los Estados Unidos Mexicanos y fracción VII, del artículo 114 bis, de la Constitución Política del Estado Libre y Soberano de Morelos;*
 
-VI. y VII. …
+*VI. y VII. …*
 
 *OBSERVACIÓN GENERAL.- El ARTÍCULO ÚNICO del Decreto No. 529, únicamente prevé la reforma a la fracción V; sin embargo, dentro del cuerpo de dicho Decreto, se observa también la reforma al párrafo inicial. Sin que a la fecha exista fe de erratas al respecto.*
 
 *REFORMA VIGENTE.- Reformado el párrafo inicial y la fracción V por artículo Tercero del Decreto No. 1310, publicado en el Periódico Oficial “Tierra y Libertad” No. 5172 de fecha 2014/03/26. Vigencia 2014/03/27. Antes decían: La Subsecretaria de Asuntos Jurídicos y Desarrollo Político Municipal de la Secretaría de Gobierno, tendrá las funciones siguientes:*
 
-V. Determinar las bases para la trasferencia al Estado del uso de los recursos materiales asignados a la seguridad pública municipal o los demás servicios o funciones determinadas por el inciso h), fracción III del artículo 115 de la Constitución Política de los Estados Unidos Mexicanos y fracción VII del artículo 114 bis de la Constitución Política del Estado Libre y Soberano de Morelos;
+*V. Determinar las bases para la trasferencia al Estado del uso de los recursos materiales asignados a la seguridad pública municipal o los demás servicios o funciones determinadas por el inciso h), fracción III del artículo 115 de la Constitución Política de los Estados Unidos Mexicanos y fracción VII del artículo 114 bis de la Constitución Política del Estado Libre y Soberano de Morelos;*
 
 ###### Artículo 16.
 
@@ -283,13 +284,13 @@ V. Las demás determinadas por otras disposiciones legales y reglamentarias apli
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 529, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo \*16.- La Comisión de Seguridad Pública, a cargo del Comisionado Estatal de Seguridad Pública, tendrá las funciones siguientes:*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 529, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 16.- La Comisión de Seguridad Pública, a cargo del Comisionado Estatal de Seguridad Pública, tendrá las funciones siguientes:*
 
-I. a la V. …
+*I. a la V. …*
 
 *REFORMA VIGENTE.- Reformado el párrafo inicial y la fracción I por artículo Tercero del Decreto No. 1310, publicado en el Periódico Oficial “Tierra y Libertad” No. 5172 de fecha 2014/03/26. Vigencia 2014/03/27. Antes decían: La Secretaria de Seguridad Pública del Gobierno del Estado de Morelos, tendrá las funciones siguientes:*
 
-I. Formular el programa de trabajo para que el Estado asuma o se coordine en los servicios o funciones que determina el inciso h), fracción III del artículo 115 de la Constitución Política de los Estados Unidos Mexicanos;
+*I. Formular el programa de trabajo para que el Estado asuma o se coordine en los servicios o funciones que determina el inciso h), fracción III del artículo 115 de la Constitución Política de los Estados Unidos Mexicanos;*
 
 #### CAPÍTULO SÉPTIMO · DE LAS PERSONAS DE LAS INSTITUCIONES MUNICIPALES
 
@@ -303,7 +304,7 @@ El personal operativo y administrativo de las Instituciones de Seguridad Públic
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 529, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo \*17.- El personal operativo y administrativo de las Instituciones de Seguridad Pública Municipal, de la Policía Preventiva Municipal o de Tránsito, tendrá en la esfera de su competencia material y territorial las obligaciones, prohibiciones y facultades que le corresponden a la Policía Preventiva Estatal, además de las que se establezcan en los convenios y no sean contrarias a la legislación vigente, quedando asimilado aquel personal a los elementos Policiales Estatales adscritos a la Comisión Estatal de Seguridad Pública del Poder Ejecutivo del Estado.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 529, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 17.- El personal operativo y administrativo de las Instituciones de Seguridad Pública Municipal, de la Policía Preventiva Municipal o de Tránsito, tendrá en la esfera de su competencia material y territorial las obligaciones, prohibiciones y facultades que le corresponden a la Policía Preventiva Estatal, además de las que se establezcan en los convenios y no sean contrarias a la legislación vigente, quedando asimilado aquel personal a los elementos Policiales Estatales adscritos a la Comisión Estatal de Seguridad Pública del Poder Ejecutivo del Estado.*
 
 *REFORMA VIGENTE.- Reformado por artículo Tercero del Decreto No. 1310, publicado en el Periódico Oficial “Tierra y Libertad” No. 5172 de fecha 2014/03/26. Vigencia 2014/03/27. Antes decía: El personal operativo y administrativo de las instituciones de seguridad pública municipal, de la policía preventiva municipal o de tránsito, tendrá en la esfera de su competencia material y territorial las obligaciones, prohibiciones y facultades que le corresponden a la policía preventiva estatal, además de las que se establezcan en los convenios y no sean contrarias a la legislación vigente, quedando asimilado aquel personal a los elementos policiales estatales adscritos a la Secretaria de Seguridad Pública del Gobierno del Estado de Morelos.*
 
@@ -315,7 +316,7 @@ Los daños que se produzcan con motivo de las acciones realizadas dentro de la E
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 529, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo \*18.- Los daños que se produzcan con motivo de las acciones realizadas dentro de la Entidad y que se deriven del ejercicio de los Cuerpos de Seguridad Municipales que hubiese asumido el Ejecutivo por convenio con los Municipios, serán resarcidos conforme lo establece el artículo 114 bis, de la Ley del Sistema de Seguridad Pública del Estado de Morelos; así también, el Ejecutivo responderá patrimonialmente por los conceptos de reparación del daño a los particulares causados por actividad administrativa irregular del personal de Seguridad Pública Municipal, Policía Preventiva Municipal y de Tránsito Municipal que esté a su cargo con motivo de un convenio suscrito con motivo de la presente Ley.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 529, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 18.- Los daños que se produzcan con motivo de las acciones realizadas dentro de la Entidad y que se deriven del ejercicio de los Cuerpos de Seguridad Municipales que hubiese asumido el Ejecutivo por convenio con los Municipios, serán resarcidos conforme lo establece el artículo 114 bis, de la Ley del Sistema de Seguridad Pública del Estado de Morelos; así también, el Ejecutivo responderá patrimonialmente por los conceptos de reparación del daño a los particulares causados por actividad administrativa irregular del personal de Seguridad Pública Municipal, Policía Preventiva Municipal y de Tránsito Municipal que esté a su cargo con motivo de un convenio suscrito con motivo de la presente Ley.*
 
 *REFORMA VIGENTE.- Reformado por artículo Tercero del Decreto No. 1310, publicado en el Periódico Oficial “Tierra y Libertad” No. 5172 de fecha 2014/03/26. Vigencia 2014/03/27. Antes decía: Los daños que se produzcan con motivo de las acciones realizadas dentro de la entidad y que se deriven del ejercicio de los Cuerpos de Seguridad municipales que hubiese asumido el Estado por convenio con los municipios, serán resarcidos conforme lo establece el artículo 114 bis de la Ley del Sistema de Seguridad Pública del Estado de Morelos; así también, el Estado responderá patrimonialmente por los conceptos de reparación del daño a los particulares causados por actividad administrativa irregular del personal de seguridad pública municipal, policía preventiva municipal y de tránsito municipal que esté a su cargo con motivo de un convenio suscrito con motivo de la presente Ley.*
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-10-29'
 ---
 
 # Ley Orgánica del Poder Ejecutivo del Estado de Jalisco
@@ -436,7 +437,7 @@ XXX. Participar en los sistemas nacional y estatal, tanto de seguridad pública,
 
 XXXI. Instrumentar y coordinar, como eje rector, la política pública estatal en materia de derechos humanos con un enfoque especial en los grupos en situación de desigualdad y discriminación por edad, origen étnico, orientación sexo-afectiva, identidad de género, expresión de género, expresión de género [sic], situación de discapacidad, migración o migrantes jaliscienses en retorno;
 
-XXXII. De conformidad con el párrafo tercero del artículo 1.° de la Constitución Federal, promover, respetar, proteger y garantizar los derechos humanos de todas las personas que habitan o transitan en el Estado, con especial énfasis en los grupos, comunidades indígenas y afromexicanas, cualquiera que sea su autodenominación, en condiciones de vulnerabilidad y que presentan situaciones de desigualdad y discriminación por razón de edad, origen étnico, orientación sexo-afectiva, identidad de género, expresión de género, discapacidad o migración, en coordinación con todas las instancias que conforman el Gobierno Estatal y de los mecanismos institucionales necesarios para su efectivo cumplimiento, o cualquier otra condición que atente contra la dignidad humana y tenga por objeto anular o menoscabar los derechos y libertades fundamentales de las personas;
+XXXII. De conformidad con el párrafo tercero del artículo 1.° de la Constitución Federal, promover, respetar, proteger y garantizar los derechos humanos de todas las personas que habitan o transitan en el Estado, con especial énfasis en los grupos, comunidades indígenas y afromexicanas, cualquiera que sea su autodenominación, en condiciones de vulnerabilidad y que presentan situaciones de desigualdad y discriminación por razón de edad, origen étnico, orientación sexo-afectiva, identidad de género, expresión de género, discapacidad o migración, en coordinación con todas las instancias que conforman el Gobierno Estatal y de los mecanismos institucionales necesarios para su efectivo cumplimiento, o cualquier otra condición que atente contra la dignidad humana y tenga por objeto anular o menoscabar los derechos y libertades fundamentales de las personas;
 
 XXXIII. Incorporar en el diseño, la planeación e implementación del plan estatal de desarrollo, en la programación institucional y sectorial, en el presupuesto de egresos del estado, así como en las acciones a realizar por parte del sistema estatal de desempeño, el enfoque de derechos humanos con principal atención en grupos y comunidades en situación de desigualdad y discriminación por su edad, origen étnico, orientación sexo-afectiva, identidad de género, expresión de género, situación de discapacidad o migración;
 
@@ -458,9 +459,9 @@ XLI. Diseñar, promover y articular políticas, programas y acciones con diferen
 
 XLII. Promover y garantizar, en el Gobierno del Estado, la generación de información pública, la rendición de cuentas y la transparencia gubernamental en materia de derechos humanos;
 
-XLIII. Coordinar y evaluar a los organismos de la administración pública paraestatal en materia de derechos humanos de personas, grupos, comunidades indígenas y afromexicanas, cualquiera que sea su autodenominación, en condiciones de vulnerabilidad y que presentan situaciones de desigualdad y discriminación por razón de edad, origen étnico, orientación sexo-afectiva, identidad de género, expresión de género, discapacidad o migración, en el ejercicio de sus facultades, así como implementar los mecanismos para su integración funcional y desarrollo;
+XLIII. Coordinar y evaluar a los organismos de la administración pública paraestatal en materia de derechos humanos de personas, grupos, comunidades indígenas y afromexicanas, cualquiera que sea su autodenominación, en condiciones de vulnerabilidad y que presentan situaciones de desigualdad y discriminación por razón de edad, origen étnico, orientación sexo-afectiva, identidad de género, expresión de género, discapacidad o migración, en el ejercicio de sus facultades, así como implementar los mecanismos para su integración funcional y desarrollo;
 
-XLIV. Coadyuvar con la Secretaría de Planeación y Participación Ciudadana en la incorporación del eje transversal de derechos humanos dentro del plan estatal de desarrollo correspondiente y en los instrumentos de programación consecuentes con la transversalidad;
+XLIV. Coadyuvar con la Secretaría de Planeación y Participación Ciudadana en la incorporación del eje transversal de derechos humanos dentro del plan estatal de desarrollo correspondiente y en los instrumentos de programación consecuentes con la transversalidad;
 
 XLV. Coadyuvar con la Secretaria de la Hacienda Pública en la incorporación del enfoque integrado de derechos humanos dentro de todo el presupuesto de egresos del Estado de Jalisco, y especialmente en los programas presupuestarios indicados en el eje transversal;
 
@@ -2338,7 +2339,7 @@ ROBERTO LÓPEZ LARA
 
 (Rúbrica)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27228/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27228/LXII/19**
 
 PRIMERO. Derogado
 
@@ -2370,7 +2371,7 @@ El Congreso del Estado realizará las reformas que, en su caso, resulten necesar
 
 DÉCIMO PRIMERO. Las disposiciones reglamentarias vigentes, seguirán aplicándose en tanto no se opongan al presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27226/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27226/LXII/19**
 
 PRIMERO. El presente decreto entrará en vigor el día de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -2426,7 +2427,7 @@ Organismo Público Descentralizado “Instituto Jalisciense de Asistencia Social
 
 DÉCIMO SEGUNDO. Las disposiciones reglamentarias vigentes seguirán aplicándose en tanto no se opongan al presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27262/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27262/LXII/19**
 
 PRIMERO. El presente decreto entrará en vigor a partir del día de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -2444,13 +2445,13 @@ SÉPTIMO. El Congreso del Estado, en su caso, realizará las modificaciones pres
 
 OCTAVO. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27283/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27283/LXII/19**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. La Secretaría del Trabajo y Previsión Social tendrá 180 días naturales para elaborar y presentar a los municipios el Convenio de Colaboración
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27342/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27342/LXII/19**
 
 PRIMERO. El presente decreto entrará en vigor el día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -2458,13 +2459,13 @@ SEGUNDO. Se exhorta al Gobernador Constitucional del Estado, a realizar las adec
 
 TERCERO. La Secretaría de Seguridad, por medio de la Policía Vial, contará con un plazo de hasta 60 días contados a partir de la entrada en vigencia del presente decreto, para realizar las adecuaciones administrativas correspondientes.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27859/LXII/20
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27859/LXII/20**
 
 PRIMERO. El presente decreto entrará en vigor a partir del día de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28295/LXII/21
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28295/LXII/21**
 
 ARTÍCULO PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -2482,15 +2483,15 @@ ARTÍCULO SÉPTIMO. El Ejecutivo Estatal, a través de la Secretaría deberá ex
 
 ARTÍCULO OCTAVO. El Titular del Poder Ejecutivo del Estado, a través de la Secretaría deberá realizar las gestiones necesarias para que opere la ventanilla única de trámites conforme a la disponibilidad y suficiencia presupuestal.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28502/LXII/21
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28502/LXII/21**
 
-PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. Se abrogan las disposiciones legales y administrativas que contravengan o se opongan al presente decreto.
 
 TERCERO. El Titular del Poder Ejecutivo del Estado, a través de las Secretarías de la Hacienda Pública y de Administración, deberá realizar las modificaciones administrativas y presupuestales necesarias para el cumplimiento del presente decreto.
 
-CUARTO. La Junta de Gobierno de la Agencia Estatal de Entretenimiento deberá adecuar su Reglamento dentro de los 30 días naturales a la entrada en vigor del presente decreto, contemplando en su estructura interna a la Comisión Filma en Jalisco.
+CUARTO. La Junta de Gobierno de la Agencia Estatal de Entretenimiento deberá adecuar su Reglamento dentro de los 30 días naturales a la entrada en vigor del presente decreto, contemplando en su estructura interna a la Comisión Filma en Jalisco.
 
 QUINTO. La Agencia Estatal de Entretenimiento de Jalisco deberá expedir y gestionar la publicación del Programa Estatal de Fomento, Promoción y Desarrollo de las Obras Cinematográficas, Audiovisuales y Fotográficas dentro de los 180 días naturales siguientes al inicio de la vigencia del presente decreto.
 
@@ -2498,7 +2499,7 @@ SEXTO. El Titular del Poder Ejecutivo del Estado, a través de la Agencia Estata
 
 SÉPTIMO. Las atribuciones encomendadas a la Dirección Filma en Jalisco en el presente decreto serán ejercidas por la estructura administrativa de la Agencia, conforme a su reglamento interno.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28500/LXII/21
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28500/LXII/21**
 
 PRIMERO. El presente decreto entrará en vigor a partir del día de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -2532,7 +2533,7 @@ DÉCIMO SEGUNDO. Las referencias que en cualquier otro ordenamiento se establezc
 
 DÉCIMO TERCERO. Las disposiciones reglamentarias vigentes, seguirán aplicándose en tanto no se opongan al presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29153/LXIII/23
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29153/LXIII/23**
 
 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -2552,13 +2553,13 @@ Octavo. La Subsecretaría General de Gobierno tendrá un plazo de 15 días hábi
 
 Durante el lapso establecido en el párrafo anterior, estarán suspendidos los términos y plazos en todos los procedimientos de responsabilidad notarial materia de dicha transferencia.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29252/LXIII/23
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29252/LXIII/23**
 
 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco."
 
 Segundo. La Secretaría de Administración, a través de la Dirección General de Depósito y Custodia Vehicular, deberá emitir la Norma Técnica para la implementación de las reformas a la Ley Orgánica del Poder Ejecutivo del Estado de Jalisco, en un plazo no mayor a ciento ochenta días naturales contados a partir de la entrada en vigor del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29260/LXIII/23
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29260/LXIII/23**
 
 PRIMERO. El presente decreto entrará en vigor el 1 de enero de 2024.
 
@@ -2576,7 +2577,7 @@ SEXTO. Los recursos económicos y materiales, así como los derechos, valores, f
 
 SÉPTIMO. El acervo documental del Archivo Histórico de la Secretaría General de Gobierno deberá remitirse al Archivo General del Estado en un plazo de trescientos sesenta y cinco días naturales, debiendo generarse programas para la entrega recepción, en términos de la Ley de Entrega Recepción del Estado de Jalisco y sus Municipios.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29585/LXIII/24
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29585/LXIII/24**
 
 PRIMERO. El presente decreto entrará en vigor el día 1 de enero de 2025, previa publicación en el periódico oficial en “El Estado de Jalisco”.
 
@@ -2724,7 +2725,7 @@ DÉCIMO PRIMERO. El Titular del Poder Ejecutivo, deberá aprobar y publicar las 
 
 En el caso de la Secretaría de Seguridad y de la Fiscalía del Estado, sus reglamentos deberán prever la colaboración con la Secretaría de Inteligencia y Búsqueda, en los términos que disponga la ley.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 30123/LXIV/26
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 30123/LXIV/26**
 
 PRIMERO. El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

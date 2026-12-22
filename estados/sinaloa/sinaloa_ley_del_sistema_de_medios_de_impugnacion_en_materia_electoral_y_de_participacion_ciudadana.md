@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-01-20'
 ---
 
 # Ley del Sistema de Medios de Impugnación en Materia Electoral y de Participación Ciudadana
@@ -112,9 +113,9 @@ IV. Los Magistrados aspirantes a la Presidencia, podrán exponer su proyecto par
 
 V. Registradas las propuestas, la Secretaría General procederá a tomar la votación nominal de los Magistrados presentes;
 
-VI. Recabada la votación, la Secretaría General dará́ cuenta con el resultado;
+VI. Recabada la votación, la Secretaría General dará cuenta con el resultado;
 
-VII. Resultará electo Presidente la o el Magistrado que reciba el mayor número de votos. En caso de empate se procederá a una segunda ronda de votación. De persistir dicho resultado, la designación se hará mediante procedimiento de insaculación;
+VII. Resultará electo Presidente la o el Magistrado que reciba el mayor número de votos. En caso de empate se procederá a una segunda ronda de votación. De persistir dicho resultado, la designación se hará mediante procedimiento de insaculación;
 
 VIII. Hecha la certificación del resultado por la Secretaría General, se procederá a tomar la protesta de Ley al Presidente electo; y,
 
@@ -630,7 +631,7 @@ II. Los ciudadanos y los candidatos por su propio derecho, o a través de repres
 
 III. Las organizaciones o agrupaciones políticas o de ciudadanos, a través de sus representantes legítimos, de conformidad con los estatutos respectivos o en los términos de la legislación electoral o civil aplicable; y,
 
-IV. Los candidatos independientes, por sí, o a través de sus representantes legítimos, entendiéndose por éstos a los que se encuentren acreditados ante los órganos del Instituto.
+IV. Los candidatos independientes, por sí, o a través de sus representantes legítimos, entendiéndose por éstos a los que se encuentren acreditados ante los órganos del Instituto.
 
 #### Capítulo VIII · De las Pruebas
 
@@ -1702,8 +1703,6 @@ C. RAMÓN LUCAS LIZÁRRAGA
 
 DIPUTADO SECRETARIO
 
-.
-
 Por lo tanto mando se imprima, publique, circule y se le dé el debido cumplimiento.
 
 Es dado en el Palacio del Poder Ejecutivo del Estado en la ciudad de Culiacán Rosales, Sinaloa, a los quince días del mes de julio del año dos mil quince.
@@ -1716,9 +1715,7 @@ El Secretario General de Gobierno
 
 C. Gerardo O. Vargas Landeros.
 
-\---------------------
-
-ARTÍCULOS TRANSITORIOS DE LAS REFORMAS
+**ARTÍCULOS TRANSITORIOS DE LAS REFORMAS**
 
 (Decreto No. 58, publicado en el P.O. No. 158 del 28 de diciembre de 2016).
 

@@ -4,14 +4,15 @@ slug: tamaulipas_codigo_de_procedimientos_penales_para_el_estado_de_tamaulipas
 kind: codigo
 jurisdiction: Tamaulipas
 last_reform: '2016-06-17'
-articles: 606
+articles: 607
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Codigos/Codigo%20de%20Procedimientos%20Penales%20FF.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2014-11-25'
 superseded_by: Código Nacional de Procedimientos Penales
-audit_note: Tiene cambios posteriores a la ley nacional de la materia (Código Nacional de Procedimientos Penales, DOF 2014-03-05), que abrogó las locales. Confirma si rige.
+audit_note: El Código Nacional de Procedimientos Penales (DOF 05-03-2014, transitorio Tercero) abrogó los códigos procesales penales de los estados para los procedimientos iniciados desde su entrada en vigor, a más tardar el 18-06-2016. Este texto sólo puede aplicar a asuntos anteriores. El propio congreso lo anota como abrogado por el código nacional.
 ---
 
 # Código de Procedimientos Penales para el Estado de Tamaulipas
@@ -344,7 +345,9 @@ Contra cualquiera providencia, en que se imponga alguna corrección disciplinari
 
 En vista de lo que manifieste el interesado, el que la hubiere impuesto resolverá lo que estime procedente.
 
-ARTÍULO 35.- Por ningún acto judicial se pagarán costas. El funcionario o empleado que las cobre o que reciba alguna cantidad, aunque sea a título de gratificación, será de plano destituido de su cargo, sin perjuicio de las demás sanciones que prevé el Código Penal.
+###### ARTÍCULO 35.
+
+Por ningún acto judicial se pagarán costas. El funcionario o empleado que las cobre o que reciba alguna cantidad, aunque sea a título de gratificación, será de plano destituido de su cargo, sin perjuicio de las demás sanciones que prevé el Código Penal.
 
 ###### ARTÍCULO 36.
 

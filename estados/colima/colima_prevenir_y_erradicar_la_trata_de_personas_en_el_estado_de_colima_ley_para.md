@@ -8,8 +8,9 @@ articles: 44
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Prevenir_Erradicar_Trata_07julio2018.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2011-10-29'
 ---
 
 # Ley para Prevenir y Erradicar la Trata de Personas en el Estado de Colima

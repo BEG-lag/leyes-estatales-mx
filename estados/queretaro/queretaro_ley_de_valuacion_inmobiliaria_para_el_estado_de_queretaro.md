@@ -3,7 +3,7 @@ title: Ley de Valuación Inmobiliaria para el Estado de Querétaro
 slug: queretaro_ley_de_valuacion_inmobiliaria_para_el_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2025-01-01'
+last_reform: '2024-09-20'
 articles: 29
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-062.pdf
 publisher: Legislatura del Estado de Querétaro
@@ -112,7 +112,7 @@ El Instituto Registral y Catastral del Estado de Querétaro colaborará en la pr
 
 El examen será realizado ante un jurado integrado por: (Ref. P. O. No. 21, 22-III-24)
 
-I. Un representante designado por el Gobernador del Estado; (Adición P. O. No. 21, 22-III-
+I. Un representante designado por el Gobernador del Estado; (Adición P. O. No. 21, 22-III- 24)
 
 II. Un representante de la Secretaría de Gobierno; (Adición P. O. No. 21, 22-III-24)
 
@@ -406,7 +406,7 @@ La resolución administrativa será emitida por el Director General del Institut
 
 Para presentar una queja en los casos de responsabilidad administrativa de los tasadores, se deberá presentar ante el Instituto Registral y Catastral del Estado de Querétaro, debiendo anexar los documentos en que se sustente. (Ref. P. O. No. 21, 22-III-24)
 
-Previo a la tramitación formal de la queja, el Instituto Registral y Catastral del Estado de Querétaro deberá remitir copia de la misma al Presidente de la Comisión de Honor y Justicia del Consejo de Tasadores del Estado de Querétaro, para que, dentro del plazo de 10 días hábiles, realice las gestiones pertinentes para resolver la controversia. (Ref. P. O. No. 21, 22-III-24) Si vencido el plazo no se ha tenido la solución correspondiente, el Instituto Registral y Catastral del Estado de Querétaro requerirá al tasador involucrado para que, dentro del plazo de 10 días hábiles, manifieste lo que a su interés convenga y, en su caso, exhiba los documentos que estime pertinentes, para lo cual le será entregada copia del escrito de queja y de sus anexos. (Ref. P. O. No. 21, 22-III-
+Previo a la tramitación formal de la queja, el Instituto Registral y Catastral del Estado de Querétaro deberá remitir copia de la misma al Presidente de la Comisión de Honor y Justicia del Consejo de Tasadores del Estado de Querétaro, para que, dentro del plazo de 10 días hábiles, realice las gestiones pertinentes para resolver la controversia. (Ref. P. O. No. 21, 22-III-24) Si vencido el plazo no se ha tenido la solución correspondiente, el Instituto Registral y Catastral del Estado de Querétaro requerirá al tasador involucrado para que, dentro del plazo de 10 días hábiles, manifieste lo que a su interés convenga y, en su caso, exhiba los documentos que estime pertinentes, para lo cual le será entregada copia del escrito de queja y de sus anexos. (Ref. P. O. No. 21, 22-III- 24)
 
 Transcurrido este plazo, con manifestación del tasador o sin ella, el Instituto Registral y Catastral del Estado de Querétaro remitirá el expediente a la Comisión de Honor y Justicia del Consejo de Tasadores del Estado de Querétaro, la cual, dentro del plazo de 15 días hábiles contados a partir de su recepción, deberá emitir la opinión que corresponda, sugiriendo si debe o no imponerse sanción. (Ref. P. O. No. 21, 22-III-24)
 
@@ -466,7 +466,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉ
 
 DADO EN EL QUERÉTARO CENTRO DE CONGRESOS, RECINTO OFICIAL HABILITADO DEL PODER LEGISLATIVO DEL ESTADO DE QUERÉTARO, A LOS DIECISÉIS DÍAS DEL MES DE FEBRERO DEL AÑO DOS MIL DIECISIETE.
 
-A T E N T A M E N T E QUINCUAGÉSIMA OCTAVA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
+ATENTAMENTE QUINCUAGÉSIMA OCTAVA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
 DIP. LUIS GERARDO ÁNGELES HERRERA PRESIDENTE Rúbrica
 

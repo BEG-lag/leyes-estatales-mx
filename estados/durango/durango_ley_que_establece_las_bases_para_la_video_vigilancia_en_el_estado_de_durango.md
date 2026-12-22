@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2012-07-05'
 ---
 
 # Ley que Establece las Bases para la Video Vigilancia en el Estado de Durango
@@ -233,5 +234,3 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 DIP. EMILIANO HERNÁNDEZ CAMARGO.-PRESIDENTE, DIP. JOSÉ ANTONIO OCHOA RODRÍGUEZ.- SECRETARIO, DIP. MARCIAL SAÚL GARCÍA ABRAHAM.-SECRETARIO, RÚBRICAS.
 
 DECRETO N° 291 DE LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE DURANGO N° 2 DE FECHA 5 DE JULIO DE 2012.
-
-\----------------------------------------------------------------------------------------------------------------------------------------

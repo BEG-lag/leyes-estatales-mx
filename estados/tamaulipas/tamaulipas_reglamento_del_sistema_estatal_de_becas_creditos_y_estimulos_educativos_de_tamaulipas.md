@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2014-04-15'
 ---
 
 # Reglamento del Sistema Estatal de Becas, Créditos y Estímulos Educativos de Tamaulipas
@@ -561,8 +562,6 @@ CUARTO. Todos los asuntos que se encuentren en trámite al entrar en vigor el pr
 Dado en la sede del Poder Ejecutivo, en Victoria, Capital del Estado de Tamaulipas, a los 30 días de noviembre del dos mil once.
 
 ATENTAMENTE.- “SUFRAGIO EFECTIVO. NO REELECCIÓN.”.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- EGIDIO TORRE CANTÚ.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.- MORELOS CANSECO GÓMEZ.- Rúbrica.
-
-.
 
 REGLAMENTO del Sistema ESTATAL de Becas, CRÉDITOS y Estímulos Educativos de Tamaulipas.
 

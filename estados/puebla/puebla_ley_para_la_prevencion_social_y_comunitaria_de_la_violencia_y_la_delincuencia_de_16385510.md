@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-06-05'
 ---
 
 # Ley para la Prevención Social y Comunitaria de la Violencia y la Delincuencia del Estado de Puebla
@@ -668,7 +669,7 @@ El incumplimiento en el ejercicio de las obligaciones que se derivan de la prese
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY PARA LA PREVENCIÓN SOCIAL Y COMUNITARIA DE LA VIOLENCIA Y LA DELINCUENCIA DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el jueves 5 de junio de 2025, Número 4, Undécima Sección, Tomo DCII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY PARA LA PREVENCIÓN SOCIAL Y COMUNITARIA DE LA VIOLENCIA Y LA DELINCUENCIA DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el jueves 5 de junio de 2025, Número 4, Undécima Sección, Tomo DCII).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al siguiente día hábil de su publicación.
 

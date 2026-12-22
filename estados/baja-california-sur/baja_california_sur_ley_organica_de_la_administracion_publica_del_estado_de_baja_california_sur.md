@@ -3,7 +3,7 @@ title: LEY Orgánica de la Administración Pública del Estado de Baja Californi
 slug: baja_california_sur_ley_organica_de_la_administracion_publica_del_estado_de_baja_california_sur
 kind: ley
 jurisdiction: Baja California Sur
-last_reform: '2026-01-01'
+last_reform: '2025-11-21'
 articles: 67
 source: https://www.cbcs.gob.mx/LEYES-BCS/LOrgAdministracionPublicaBCS.doc
 publisher: H. Congreso del Estado de Baja California Sur
@@ -1060,7 +1060,7 @@ DÉCIMO.- Para los efectos de las adecuaciones legales relacionadas con el prese
 
 DADO EN LA SALA DE SESIONES DEL PODER LEGISLATIVO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS OCHO DÍAS DEL MES DE SEPTIEMBRE DEL AÑO 2015. PRESIDENTA.- DIP. EDA MARÍA PALACIOS MÁRQUEZ.- Rúbrica. SECRETARIA.- DIP. NORMA ALICIA PEÑA RODRÍGUEZ.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 2307
 

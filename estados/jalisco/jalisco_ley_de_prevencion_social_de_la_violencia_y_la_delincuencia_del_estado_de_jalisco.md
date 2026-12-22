@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2015-08-29'
 ---
 
 # Ley de Prevención Social de la Violencia y la Delincuencia del Estado de Jalisco

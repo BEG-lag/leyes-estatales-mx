@@ -8,11 +8,18 @@ articles: 31
 source: https://www.congresocdmx.gob.mx/archivo-ee9b4057330fa757c1dda362d1517bee5827e92b.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2014-12-18'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 13-07-2026 que este texto no incluye.
+pending_reforms:
+- published: '2026-07-13'
+  gazette: Gaceta Oficial de la Ciudad de México
 ---
 
 # Ley que Establece el Procedimiento de Remoción de los Servidores Públicos que Designa la Asamblea Legislativa del Distrito Federal y de los Titulares de los Órganos Pólítico-administrativos del Distrito Federal
+
+#### CAPÍTULO I · Disposiciones Generales
 
 ###### Artículo 1.
 
@@ -60,7 +67,7 @@ IV. Cuando los Comisionados, incurran en alguno de los supuestos que prevé su l
 
 V. Cuando los Consejeros Electorales, incurran en alguna causal prevista en la normatividad respectiva.
 
-C A P Í T U L O I I D i s p o s i c i o n e s E s p e c i a l e s
+#### CAPÍTULO II · Disposiciones Especiales
 
 ###### Artículo 4.
 
@@ -140,7 +147,7 @@ La Comisión Jurisdiccional se reunirá para el análisis de la contestación de
 
 La Comisión Jurisdiccional en la fecha prevista comunicará al servidor público el contenido del acuerdo admisorio de pruebas y en su caso, el lugar, día y hora para su desahogo. Cuando no exista prueba alguna pendiente por desahogar, se tendrá por cerrado el periodo probatorio, señalándole a las partes el día, hora y lugar para que presenten por escrito sus alegatos.
 
-C A P Í T U L O I I I D e l a s P r u e b a s
+#### CAPÍTULO III · De las Pruebas
 
 ###### Artículo 16.
 
@@ -186,7 +193,7 @@ La Comisión Jurisdiccional, podrá solicitar la intervención de peritos en cas
 
 La Comisión Jurisdiccional, con base en las actuaciones que obren en el expediente correspondiente y según la naturaleza de los hechos y el enlace lógico y natural, más o menos necesario que exista entre la verdad conocida y la que se busca, apreciarán en conciencia conforme a la lógica y la sana crítica, el valor de los indicios hasta poder considerarlos como prueba plena.
 
-C A P Í T U L O I V D e l a A u d i e n c i a d e D e s a h o g o d e P r u e b a s
+#### CAPÍTULO IV · De la Audiencia de Desahogo de Pruebas
 
 ###### Artículo 23.
 
@@ -210,7 +217,7 @@ En el caso de que la audiencia se tenga que diferir por faltar pruebas pendiente
 
 En todas las cuestiones relativas al procedimiento no previstas en esta Ley, así como en la valoración de las pruebas y el desahogo de las mismas, se observarán las disposiciones establecidas en la legislación de procedimientos penales aplicable al Distrito Federal.
 
-C A P Í T U L O V D e l o s A l e g a t o s y d e l D i c t a m e n
+#### CAPÍTULO V · De los Alegatos y del Dictamen
 
 ###### Artículo 27.
 
@@ -246,7 +253,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los treinta días del
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, base segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, y para su debida publicación y observancia, expido el presente Decreto Promulgatorio, en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los catorce días del mes de enero del año dos mil ocho. EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ÁNGEL ÁVILA PÉREZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal.
 

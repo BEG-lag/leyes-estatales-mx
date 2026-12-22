@@ -4,15 +4,13 @@ slug: quintana_roo_ley_de_asentamientos_humanos_ordenamiento_territorial_y_desar
 kind: ley
 jurisdiction: Quintana Roo
 last_reform: '2026-05-28'
-articles: 221
+articles: 222
 source: https://documentos.congresoqroo.gob.mx/leyes/L191-XVIII-20260528-L1820260528236-Ley-de-Asent-Hum,-Orden-Terri-y-Des-Urb.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2026-05-28'
 ---
 
 # Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado de Quintana Roo
@@ -41,6 +39,8 @@ VI. Establecer las normas conforme a las cuales se sujetará la autorización de
 
 VII. Determinar las normas básicas para la prevención de riesgos y contingencias en los asentamientos humanos, tendiente a garantizar la seguridad y protección civil de la población y sus bienes, y
 
+*Fracción reformada POE 28-05-2026*
+
 VIII. Establecer las bases y propiciar mecanismos que permitan la participación ciudadana en los procesos de planeación y gestión del territorio, con base en el acceso a información transparente, completa y oportuna, así como la creación de instrumentos que garanticen la corresponsabilidad del gobierno y la ciudadanía en la formulación, seguimiento y evaluación de la política pública en la materia.
 
 ###### Artículo 2.
@@ -65,6 +65,8 @@ II. Equidad e inclusión. Garantizar el ejercicio pleno de derechos en condicion
 
 III. Función social de la propiedad urbana. Garantizar la protección de los derechos de la propiedad inmobiliaria, pero que también las personas propietarias asuman responsabilidades específicas con el Estado y con la sociedad, respetando los derechos y límites previstos en la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado Libre y Soberano de Quintana Roo y esta ley. El interés público prevalecerá en la ocupación y aprovechamiento del territorio;
 
+*Fracción reformada POE 28-05-2026*
+
 IV. Coherencia y racionalidad. Adoptar perspectivas que promuevan el ordenamiento territorial y el desarrollo urbano de manera equilibrada, armónica, racional y congruente, acorde a las políticas nacionales con centralidad en las personas y la sustentabilidad medioambiental; así como procurar la eficiencia y transparencia en el uso de los recursos públicos;
 
 *Fracción reformada POE 28-05-2026*
@@ -84,6 +86,8 @@ VIII. Resiliencia, seguridad urbana y riesgos. Propiciar y fortalecer todas las 
 IX. Sustentabilidad ambiental. Promover prioritariamente, el uso racional del agua y de los recursos naturales renovables y no renovables; así como evitar rebasar la capacidad de carga de los ecosistemas y que el crecimiento urbano ocurra sobre suelos agropecuarios de alta calidad, áreas naturales protegidas, manglares y cenotes; para evitar comprometer la capacidad de futuras generaciones;
 
 X. Accesibilidad universal y movilidad. Promover una adecuada accesibilidad universal que genere cercanía y favorezca la relación entre diferentes actividades urbanas con medidas como la flexibilidad de usos del suelo compatibles y densidades sustentables, un patrón vertebrador de la vida social que dignifique a la humanidad, a través del espacio público posibilitando el encuentro y la convivencia, una coherente planificación de redes viales primarias, la distribución jerarquizada de los equipamientos y una efectiva movilidad que privilegie las calles completas, el transporte público, peatonal y el no motorizado, y
+
+*Fracción reformada POE 28-05-2026*
 
 XI. Desregulación y simplificación administrativa. Asegurar que los trámites, requisitos y plazos de los procedimientos ante la Administración Pública que establece esta ley, sean explícitos y claros, dando certeza a las y los particulares y evitando la discrecionalidad y la corrupción. En ningún caso se podrán crear nuevos conceptos, ampliar o duplicar los trámites, pagos o gravámenes por el mismo concepto por parte de las autoridades estatales y municipales.
 
@@ -112,6 +116,8 @@ VII. El desarrollo planeado, participativo y congruente de los procesos de conur
 VIII. El mejoramiento de las condiciones de habitabilidad en los asentamientos humanos rurales y comunidades indígenas, respetando sus valores y usos y costumbres;
 
 IX. La eficiente interacción entre la población y el equipamiento, los servicios y la infraestructura que integran los sistemas de convivencia en los centros de población;
+
+*Fracción reformada POE 28-05-2026*
 
 X. El establecimiento de áreas de suelo estratégico para la fundación, crecimiento, mejoramiento, consolidación y conservación de los centros de población;
 
@@ -149,7 +155,7 @@ Son de interés público y de beneficio social, todos los actos públicos tendie
 
 Para los efectos de esta la ley se entenderá por:
 
-I. Acción Urbanística: Actos o actividades tendientes al uso o aprovechamiento del suelo, tales como fusiones, subdivisiones, parcelaciones, relotificaciones, fraccionamientos, condominios, conjuntos urbanos o urbanizaciones, así como de construcción, ampliación, remodelación, reparación, restauración, demolición o reconstrucción de inmuebles, de propiedad pública o privada, que por su naturaleza están determinadas en los programas de ordenamiento territorial y desarrollo urbano; así como los programas desarrollo urbano y cuentan con las constancias y/o autorizaciones correspondientes. Comprende también la realización de obras de equipamiento, infraestructura o servicios urbanos en la entidad;
+I. Acción Urbanística: Actos o actividades tendientes al uso o aprovechamiento del suelo, tales como fusiones, subdivisiones, parcelaciones, relotificaciones, fraccionamientos, condominios, conjuntos urbanos o urbanizaciones, así como de construcción, ampliación, remodelación, reparación, restauración, demolición o reconstrucción de inmuebles, de propiedad pública o privada, que por su naturaleza están determinadas en los programas de ordenamiento territorial y desarrollo urbano; así como los programas desarrollo urbano y cuentan con las constancias y/o autorizaciones correspondientes. Comprende también la realización de obras de equipamiento, infraestructura o servicios urbanos en la entidad;
 
 II. AGEPRO: La Agencia de Proyectos Estratégicos del Estado de Quintana Roo;
 
@@ -217,7 +223,7 @@ XXV. Espacio Edificable: Suelo apto para el uso y aprovechamiento de las persona
 
 XXVI. Estado: El Estado de Quintana Roo;
 
-XXVII. Estrategia Estatal de Ordenamiento Territorial: Instrumento público de planeación del territorio, que a partir del reconocimiento de los ecosistemas y la aptitud del suelo, delimita las regiones y establece la jerarquización y caracterización de las zonas metropolitanas, conurbaciones y centros de población, así como sus interrelaciones funcionales;
+XXVII. Estrategia Estatal de Ordenamiento Territorial: Instrumento público de planeación del territorio, que a partir del reconocimiento de los ecosistemas y la aptitud del suelo, delimita las regiones y establece la jerarquización y caracterización de las zonas metropolitanas, conurbaciones y centros de población, así como sus interrelaciones funcionales;
 
 XXVIII. Estudio de Viabilidad Urbanística y Mitigación de Impactos: Documento que a cargo y costa de la persona promovente, deberá presentarse ante la Secretaría, para la obtención del Dictamen de viabilidad en la materia, mediante el cual se expondrá de manera clara y precisa, la magnitud de impactos o alteraciones que cause o pueda causar una acción urbanística, la cual, por su ubicación, funcionamiento, complejidad o magnitud pudiere afectar o comprometer la infraestructura, los servicios públicos del área; el espacio, la imagen y paisaje urbanos o la estructura socioeconómica, y que en consecuencia ello significara un probable riesgo para la vida, la salud o los bienes de la comunidad, considerando su desplazamiento o expulsión paulatina; o que, por otra parte, determine una afectación para el patrimonio cultural del centro de población.
 
@@ -225,11 +231,11 @@ El estudio deberá, en todo momento, contener la propuesta de condiciones y medi
 
 *Fracción reformada POE 20-08-2025*
 
-XXIX. Fraccionamiento: Modalidad en la ejecución de una acción urbanística que tiene por objeto el uso o aprovechamiento de un área o predio, y que consiste en una división de predios en lotes o fracciones, que implique la apertura de una o más vías públicas con servicios de agua potable, drenaje sanitario, electrificación y vialidades, así como la previsión de equipamientos y espacio público;
+XXIX. Fraccionamiento: Modalidad en la ejecución de una acción urbanística que tiene por objeto el uso o aprovechamiento de un área o predio, y que consiste en una división de predios en lotes o fracciones, que implique la apertura de una o más vías públicas con servicios de agua potable, drenaje sanitario, electrificación y vialidades, así como la previsión de equipamientos y espacio público;
 
 XXX. Fundación: La acción de establecer un nuevo centro de población;
 
-XXXI. Gestión Integral de Riesgos: El conjunto de acciones encaminadas a la identificación, análisis, evaluación, control y reducción de los riesgos, considerándolos por su origen multifactorial y en un proceso permanente de construcción que involucra a los tres órdenes de gobierno, así como a los sectores de la sociedad, lo que facilita la implementación de políticas públicas, estrategias y procedimientos que combatan las causas estructurales de los desastres y fortalezcan las capacidades de resiliencia o resistencia de la sociedad. Comprende la identificación de los riesgos y, en su caso, su proceso de formación, previsión, prevención, mitigación, preparación, auxilio, recuperación y reconstrucción;
+XXXI. Gestión Integral de Riesgos: El conjunto de acciones encaminadas a la identificación, análisis, evaluación, control y reducción de los riesgos, considerándolos por su origen multifactorial y en un proceso permanente de construcción que involucra a los tres órdenes de gobierno, así como a los sectores de la sociedad, lo que facilita la implementación de políticas públicas, estrategias y procedimientos que combatan las causas estructurales de los desastres y fortalezcan las capacidades de resiliencia o resistencia de la sociedad. Comprende la identificación de los riesgos y, en su caso, su proceso de formación, previsión, prevención, mitigación, preparación, auxilio, recuperación y reconstrucción;
 
 XXXII. Imagen Urbana: El conjunto de elementos naturales, construidos y artísticos que integran una ciudad, tales como la traza urbana, la zonificación urbana, sus usos y destinos, el espacio público, los edificios, el equipamiento urbano, las expresiones plásticas, los hitos, los corredores biológicos, el medio ambiente natural, y todo aquello que formando referencias visuales dan identidad al centro de población, transmitiendo valores y cosmovisiones, fortaleciendo el arraigo y la dignidad de las personas moradoras;
 
@@ -239,7 +245,7 @@ XXXIV. Límite de Centro de Población: Polígono que comprende las áreas const
 
 XXXV. Mejoramiento: La acción tendente a reordenar, renovar, consolidar y dotar de infraestructura, equipamientos y servicios, las zonas de un centro de población de incipiente desarrollo, subutilizadas o deterioradas física o funcionalmente;
 
-XXXVI. Movilidad: Capacidad, facilidad y eficiencia de tránsito o desplazamiento de las personas y bienes en el territorio, priorizando la accesibilidad universal, así como la sustentabilidad de la misma;
+XXXVI. Movilidad: Capacidad, facilidad y eficiencia de tránsito o desplazamiento de las personas y bienes en el territorio, priorizando la accesibilidad universal, así como la sustentabilidad de la misma;
 
 XXXVII. Ordenamiento Territorial: Es una política pública que tiene como objeto la ocupación y utilización racional del territorio como base espacial de las estrategias de desarrollo socioeconómico y la preservación ambiental;
 
@@ -253,7 +259,7 @@ XL. Programa Estatal de Ordenamiento Territorial y Desarrollo Urbano: Es el conj
 
 XLI. Polígonos de Salvaguarda: Son aquellas áreas que pueden ser afectadas por actividades riesgosas, y en general aquellas que por su importancia tengan como finalidad la protección y seguridad de la población, sus bienes y el ambiente;
 
-XLII. Polígonos de Actuación: Son aquellas áreas para el desarrollo o aprovechamiento de inmuebles declaradas por los municipios, bajo el esquema de sistemas de actuación pública o privada, mediante la relotificación y relocalización de usos de suelo y destinos, así como para un adecuado reparto de cargas y beneficios resultantes ajustándose a las determinaciones de los programas municipales a que se refiere el artículo 31 de esta ley;
+XLII. Polígonos de Actuación: Son aquellas áreas para el desarrollo o aprovechamiento de inmuebles declaradas por los municipios, bajo el esquema de sistemas de actuación pública o privada, mediante la relotificación y relocalización de usos de suelo y destinos, así como para un adecuado reparto de cargas y beneficios resultantes ajustándose a las determinaciones de los programas municipales a que se refiere el artículo 31 de esta ley;
 
 XLIII. Programas y Planes Municipales de Desarrollo Urbano: Son los instrumentos de ordenamiento y de planeación del desarrollo urbano municipal, que incluye la regulación al uso y aprovechamiento del territorio municipal, de acuerdo a lo dispuesto en el artículo 115 de la Constitución Política de los Estados Unidos Mexicanos;
 
@@ -293,19 +299,21 @@ LIV. Sistemas Urbano Rurales: Unidades espaciales básicas del ordenamiento terr
 
 LV. Subdivisión: La partición de un terreno en varias fracciones; en la cual puede ser considerada que una fracción o una de las fracciones resultantes sea destinada a vialidad;
 
-LVI. Unidad de Medida y Actualización (UMA): La referencia económica emitida por el Instituto Nacional de Estadística y Geografía, que se utiliza para determinar la cuantía en pesos, del pago de las obligaciones y supuestos previstos en las leyes federales, de las entidades federativas, así como en las disposiciones jurídicas que emanen de todas las anteriores;
+LVI. Unidad de Medida y Actualización (UMA): La referencia económica emitida por el Instituto Nacional de Estadística y Geografía, que se utiliza para determinar la cuantía en pesos, del pago de las obligaciones y supuestos previstos en las leyes federales, de las entidades federativas, así como en las disposiciones jurídicas que emanen de todas las anteriores;
 
 LVII. Usos del suelo: Los fines particulares a que podrán dedicarse determinadas zonas o predios de un centro de población o asentamiento humano;
 
 LVIII. Vía Pública: Es el trazo vial correspondiente a la superficie de terreno que debe transmitirse a título gratuito al municipio para destinarse a libre tránsito como vialidad, derecho de vía y/o vía de comunicación cuyo fin público debe quedar asegurado; así como todo espacio de uso público que por disposición del Ayuntamiento se encuentre destinado al libre tránsito, de conformidad con las Leyes y Reglamentos de la materia, así como todo inmueble que de hecho se utilice para ese fin;
 
-LIX. Verificación de Congruencia: Es el estudio y resolución expedida por la Secretaría donde se establecen los elementos y condiciones para asegurar la concordancia y armonía de los programas municipales a que se refiere el artículo 31 de esta ley, con la Estrategia Estatal de Ordenamiento Territorial, el Programa Estatal de Ordenamiento Territorial, y Desarrollo Urbano Sustentable, así como de zonas metropolitanas y conurbadas vigentes;
+LIX. Verificación de Congruencia: Es el estudio y resolución expedida por la Secretaría donde se establecen los elementos y condiciones para asegurar la concordancia y armonía de los programas municipales a que se refiere el artículo 31 de esta ley, con la Estrategia Estatal de Ordenamiento Territorial, el Programa Estatal de Ordenamiento Territorial, y Desarrollo Urbano Sustentable, así como de zonas metropolitanas y conurbadas vigentes;
 
 LX. Zona Metropolitana: Centros de población o conurbaciones que, por su complejidad, interacciones, relevancia social y económica, conforman una unidad territorial de influencia dominante y revisten importancia estratégica para el desarrollo estatal o nacional;
 
-LXI. Zonificación Primaria: La determinación de las áreas que integran un territorio municipal, comprendiendo aquellas de preservación ecológica y del medio rural, con características no urbanizables; así como aquellas ocupadas por los centros de población o los asentamientos humanos, incluyendo sus aprovechamientos predominantes, espacios públicos, infraestructuras y equipamientos estratégicos, las reservas de usos y destinos de suelo, así como la clasificación de las áreas de crecimiento, conservación y mejoramiento;
+LXI. Zonificación Primaria: La determinación de las áreas que integran un territorio municipal, comprendiendo aquellas de preservación ecológica y del medio rural, con características no urbanizables; así como aquellas ocupadas por los centros de población o los asentamientos humanos, incluyendo sus aprovechamientos predominantes, espacios públicos, infraestructuras y equipamientos estratégicos, las reservas de usos y destinos de suelo, así como la clasificación de las áreas de crecimiento, conservación y mejoramiento;
 
 LXII. Zonificación Incluyente: Instrumento que permite dar flexibilidad a los usos del suelo y transparencia financiera a la gestión urbana, mediante el cual, la ciudadanía pueda desarrollar y acceder a mejores condiciones para el desarrollo de sus propiedades, así como generar mecanismos para sufragar los rezagos de infraestructura y equipamiento urbano en los centros de población;
+
+*Fracción reformada POE 28-05-2026*
 
 LXIII. Zonificación Secundaria: La determinación de los usos de suelo y destinos permitidos, prohibidos o condicionados en un espacio edificable y no edificable, así como sus compatibilidades, los coeficientes de uso y ocupación de suelo, las densidades, otros parámetros, criterios ecológicos y normas técnicas, tales como alturas máximas y alineamientos;
 
@@ -319,7 +327,11 @@ LXV. Vivienda Social: Es aquella destinada a personas que no cuentan con la capa
 
 *Fracción adicionada POE 21-04-2026*
 
-Artículo reformado POE 24-08-2023 Artículo 8. En lo no previsto por esta ley se aplicarán en forma supletoria la Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano, la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Ley de Equilibrio Ecológico y Protección al Ambiente del Estado de Quintana Roo, el Código de Procedimientos y Justicia Administrativa del Estado de Quintana Roo; el Código Civil para el Estado de Quintana Roo y el Código Penal para el Estado Libre y Soberano de Quintana Roo.
+*Artículo reformado POE 24-08-2023*
+
+###### Artículo 8.
+
+En lo no previsto por esta ley se aplicarán en forma supletoria la Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano, la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Ley de Equilibrio Ecológico y Protección al Ambiente del Estado de Quintana Roo, el Código de Procedimientos y Justicia Administrativa del Estado de Quintana Roo; el Código Civil para el Estado de Quintana Roo y el Código Penal para el Estado Libre y Soberano de Quintana Roo.
 
 *Artículo reformado POE 24-08-2023, POE 28-05-2026*
 
@@ -349,7 +361,7 @@ I. Formular y conducir las políticas estatales sobre ordenamiento territorial, 
 
 II. Promover el cumplimiento y la efectiva protección de los derechos humanos relacionados con el ordenamiento territorial de los asentamientos humanos, el desarrollo urbano y la vivienda;
 
-III. Aprobar y administrar el Programa Estatal de Ordenamiento Territorial y Desarrollo Urbano, así como vigilar y evaluar su cumplimiento con la participación de los municipios y la sociedad;
+III. Aprobar y administrar el Programa Estatal de Ordenamiento Territorial y Desarrollo Urbano, así como vigilar y evaluar su cumplimiento con la participación de los municipios y la sociedad;
 
 *Fracción reformada POE 24-08-2023*
 
@@ -367,15 +379,17 @@ IX. Promover acciones y financiamiento para la dotación de infraestructura, equ
 
 X. Participar en coordinación con los municipios y otras dependencias y entidades públicas, los procesos de regularización territorial en el Estado;
 
+*Fracción reformada POE 24-08-2023*
+
 XI. Proponer a la Legislatura del Estado, acompañado de los estudios técnicos correspondientes, la fundación de Centros de Población, y
 
 XII. Promover la participación social en las materias a que se refiere este ordenamiento.
 
 ###### Artículo 12.
 
-La Secretaría, además de las atribuciones que le asigna la Ley Orgánica de la Administración Pública del Estado de Quintana Roo, tendrá́ las siguientes:
+La Secretaría, además de las atribuciones que le asigna la Ley Orgánica de la Administración Pública del Estado de Quintana Roo, tendrá las siguientes:
 
-I. Formular, modificar, actualizar y evaluar la Estrategia Estatal de Ordenamiento Territorial y el Programa Estatal de Ordenamiento Territorial y Desarrollo Urbano, así como sus actualizaciones, en coordinación, participación y consenso con las personas representantes públicas, sociales y privadas en materia de Ordenamiento Territorial y Desarrollo Urbano, así como también someterlo a la consideración de la Gobernadora o el Gobernador del Estado de Quintana Roo;
+I. Formular, modificar, actualizar y evaluar la Estrategia Estatal de Ordenamiento Territorial y el Programa Estatal de Ordenamiento Territorial y Desarrollo Urbano, así como sus actualizaciones, en coordinación, participación y consenso con las personas representantes públicas, sociales y privadas en materia de Ordenamiento Territorial y Desarrollo Urbano, así como también someterlo a la consideración de la Gobernadora o el Gobernador del Estado de Quintana Roo;
 
 *Fracción reformada POE 28-05-2026*
 
@@ -383,11 +397,11 @@ II. Participar de manera conjunta con los municipios, en la ordenación y regula
 
 III. Apoyar y participar, en coordinación con los Municipios involucrados, en la ejecución de los programas a que se refiere el artículo 31 de esta ley, en coordinación con otras dependencias y entidades públicas y con la participación de los sectores social y privado;
 
-IV. Promover, en coordinación, participación y consenso con las personas representantes públicas, sociales y privadas en materia de Ordenamiento Territorial y Desarrollo Urbano, las políticas y estrategias de ordenamiento territorial y desarrollo urbano, así como de suelo urbano y reservas territoriales, incluyendo la asignación de recursos presupuestales y de otras fuentes de financiamiento en la materia;
+IV. Promover, en coordinación, participación y consenso con las personas representantes públicas, sociales y privadas en materia de Ordenamiento Territorial y Desarrollo Urbano, las políticas y estrategias de ordenamiento territorial y desarrollo urbano, así como de suelo urbano y reservas territoriales, incluyendo la asignación de recursos presupuestales y de otras fuentes de financiamiento en la materia;
 
 *Fracción reformada POE 28-05-2026*
 
-V. En coordinación con las personas actoras del territorio, verificar la congruencia y vinculación que deberán observar entre sí los distintos instrumentos de planeación del territorio, emitiendo los dictámenes o resoluciones, fundados y motivados, que correspondan;
+V. En coordinación con las personas actoras del territorio, verificar la congruencia y vinculación que deberán observar entre sí los distintos instrumentos de planeación del territorio, emitiendo los dictámenes o resoluciones, fundados y motivados, que correspondan;
 
 *Fracción reformada POE 28-05-2026*
 
@@ -395,7 +409,7 @@ VI. Evaluar, elaborar y emitir el Dictamen de Viabilidad en Materia de Acciones 
 
 *Fracción reformada POE 20-08-2025*
 
-VII. Prever las necesidades de suelo y reservas territoriales para el ordenamiento territorial y desarrollo urbano del Estado y regular, en coordinación con los gobiernos, federal y municipales, así como con los sectores social y privado, los mecanismos para satisfacer dichas necesidades;
+VII. Prever las necesidades de suelo y reservas territoriales para el ordenamiento territorial y desarrollo urbano del Estado y regular, en coordinación con los gobiernos, federal y municipales, así como con los sectores social y privado, los mecanismos para satisfacer dichas necesidades;
 
 VIII. Intervenir en los procesos de regularización territorial, en los términos de esta ley y de conformidad con los programas municipales a que se refiere el artículo 31 de esta ley;
 
@@ -405,7 +419,7 @@ X. Promover en coordinación con las personas actoras del territorio que las acc
 
 *Fracción reformada POE 28-05-2026*
 
-XI. Vigilar el cumplimiento de las políticas de ordenamiento territorial de los asentamientos humanos en la entidad, y de los convenios y acuerdos que suscriba la Gobernadora o el Gobernador del Estado de Quintana Roo con los sectores público, social y privado, en materia de desarrollo urbano, así como determinar, en su caso, las medidas correctivas procedentes;
+XI. Vigilar el cumplimiento de las políticas de ordenamiento territorial de los asentamientos humanos en la entidad, y de los convenios y acuerdos que suscriba la Gobernadora o el Gobernador del Estado de Quintana Roo con los sectores público, social y privado, en materia de desarrollo urbano, así como determinar, en su caso, las medidas correctivas procedentes;
 
 *Fracción reformada POE 28-05-2026*
 
@@ -419,17 +433,17 @@ XIV. Coordinar las acciones que convenga la Gobernadora o el Gobernador del Esta
 
 XV. Promover, apoyar y realizar investigaciones científicas y tecnológicas en materia de ordenamiento territorial, desarrollo urbano, regional y metropolitano, así como promover ante las autoridades correspondientes la adecuación de los programas educativos, en todos los niveles, para fomentar una cultura de los derechos y valores urbanos;
 
-XVI. Apoyar a las autoridades municipales que lo soliciten, en la administración de la planeación del ordenamiento territorial y desarrollo urbano, o convenir con ellas la transferencia de facultades estatales en la materia, así como la adecuada operación y simplificación de trámites y procedimientos, en términos de los convenios que para ese efecto se celebren;
+XVI. Apoyar a las autoridades municipales que lo soliciten, en la administración de la planeación del ordenamiento territorial y desarrollo urbano, o convenir con ellas la transferencia de facultades estatales en la materia, así como la adecuada operación y simplificación de trámites y procedimientos, en términos de los convenios que para ese efecto se celebren;
 
 XVII. Apoyar a los Municipios que lo soliciten, en la administración de los servicios públicos municipales, en los términos de las leyes aplicables;
 
-XVIII. Promover la construcción de obras de infraestructura, urbanización y equipamiento, así como la implementación prioritaria de acciones sobre el espacio público y la movilidad, para el desarrollo urbano, regional y metropolitano en coordinación con los gobiernos federal y municipales y la participación de los sectores social y privado;
+XVIII. Promover la construcción de obras de infraestructura, urbanización y equipamiento, así como la implementación prioritaria de acciones sobre el espacio público y la movilidad, para el desarrollo urbano, regional y metropolitano en coordinación con los gobiernos federal y municipales y la participación de los sectores social y privado;
 
 XIX. Promover la creación y funcionamiento de Institutos de Planeación, Observatorios, Consejos Participativos y otras estructuras institucionales y ciudadanas que se requieran;
 
 XX. Proponer criterios y acciones para la regulación y mejoramiento de los asentamientos humanos, en coordinación con los Municipios y en su caso, con la federación;
 
-XXI. Coordinarse con el gobierno federal, con las instancias estatales que sean necesarias y con los municipios, así como con los sectores social y privado, en la realización de acciones e inversiones para el ordenamiento territorial y la prevención de riesgos en los asentamientos humanos y el desarrollo urbano de los centros de población;
+XXI. Coordinarse con el gobierno federal, con las instancias estatales que sean necesarias y con los municipios, así como con los sectores social y privado, en la realización de acciones e inversiones para el ordenamiento territorial y la prevención de riesgos en los asentamientos humanos y el desarrollo urbano de los centros de población;
 
 XXII. Prevenir y evitar la ocupación por asentamientos humanos en zonas de alto riesgo, de conformidad con los atlas de riesgo y en los términos de la legislación aplicable;
 
@@ -480,6 +494,8 @@ IX. Celebrar convenios de asociación con el Gobierno del Estado y otros municip
 X. Celebrar con la Federación, el Gobierno del Estado, con otros Municipios o con los particulares, convenios y acuerdos de coordinación y concertación que apoyen los objetivos y prioridades previstos en los instrumentos de planeación municipales a que se refiere el artículo 31 de esta ley;
 
 XI. Instalar los Consejos Municipales de Ordenamiento Territorial y Desarrollo Urbano;
+
+*Fracción reformada POE 24-08-2023*
 
 XII. Prestar los servicios públicos municipales, atendiendo a lo previsto en la Constitución Política de los Estados Unidos Mexicanos, en la Constitución Política del Estado Libre y Soberano de Quintana Roo y en la legislación aplicable;
 
@@ -649,6 +665,8 @@ V. Promoverán la constitución de agrupaciones comunitarias que participen en e
 
 VI. Diseñarán programas de promoción y participación conjunta con los colegios de profesionistas, cámaras y asociaciones de profesionistas en el estado que tengan relación con el desarrollo urbano, ordenamiento territorial y desarrollo metropolitano.
 
+*Fracción reformada POE 18-12-2023*
+
 ###### Artículo 23.
 
 Cuando se estén realizando actos u omisiones que contravengan esta ley, sus reglamentos, o los programas de desarrollo urbano, cualquier persona podrá denunciarlo ante la autoridad estatal o municipal competente.
@@ -719,7 +737,11 @@ II. Emitir recomendaciones sobre las obras de infraestructura, urbanización, es
 
 III. Proponer la integración de comités especiales o de las agrupaciones técnicas de asesoramiento y apoyo que consideren necesarios, que tendrán las facultades que se establezcan en su acta de instalación, reglamento interior y demás disposiciones aplicables;
 
+*Fracción reformada POE 28-05-2026*
+
 IV. Promover la capacitación técnica sobre ordenamiento territorial y desarrollo urbano;
+
+*Fracción reformada POE 24-08-2023*
 
 V. Analizar las proposiciones que le formule la comunidad respecto de materias o acciones concernientes al ordenamiento territorial y el desarrollo urbano y hacerlas llegar, con su opinión, a las autoridades competentes;
 
@@ -757,6 +779,8 @@ II. Una persona Secretaria Técnica, que será la persona titular de la dependen
 
 III. Una persona Secretaria de Actas y Acuerdos, que será designada por la persona titular de la Presidencia o quien ejerza la suplencia.
 
+*Fracción reformada POE 28-05-2026*
+
 IV. Las personas Vocales, que no serán menos de diez y un máximo que determine el municipio correspondiente, entre las que se incluirá una persona representante de las dependencias y entidades de la administración pública federal, estatal y municipal relacionadas con el desarrollo urbano, medio ambiente y ordenamiento territorial; y, no más de una persona representante de los colegios de profesionistas municipales, cámaras empresariales, de las personas prestadoras de servicios inmobiliarios, asociaciones y organizaciones de los sectores social y privado que, a juicio de la persona titular de la presidencia, deban integrarse en virtud de que sus actividades incidan en el desarrollo urbano y ordenamiento territorial o se vinculen con éstos.
 
 *Párrafo reformado POE 28-05-2026*
@@ -785,6 +809,8 @@ I. Opinar, emitir recomendaciones y coadyuvar en los procesos de consulta convoc
 
 II. Promover la participación social en las materias a que se refiere este ordenamiento, especialmente en lo que hace a la formulación, actualización y seguimiento de los instrumentos de planeación de las distintas localidades del Municipio, incluyendo el mejoramiento de barrios y colonias, así como el rescate, ampliación y conservación del espacio público;
 
+*Fracción reformada POE 18-12-2023*
+
 III. Opinar y emitir recomendaciones a las autoridades responsables o al Consejo Estatal, acerca de las demandas, propuestas, quejas y denuncias en la materia, de las distintas localidades del Municipio que presente la población residente;
 
 *Fracción reformada POE 28-05-2026*
@@ -807,11 +833,13 @@ VIII. Evaluar los estudios y proyectos específicos tendientes a solucionar los 
 
 *Fracción reformada POE 28-05-2026*
 
-IX. Proponer los proyectos de inversión de obra pública municipal y las medidas que se estimen convenientes para el mejor aprovechamiento y aplicación de los recursos destinados al ordenamiento territorial y desarrollo urbano, el espacio público y la movilidad, así como para la adecuada prestación de los servicios públicos municipales, de igual manera analizar y opinar sobre los que se sometan a su consideración;
+IX. Proponer los proyectos de inversión de obra pública municipal y las medidas que se estimen convenientes para el mejor aprovechamiento y aplicación de los recursos destinados al ordenamiento territorial y desarrollo urbano, el espacio público y la movilidad, así como para la adecuada prestación de los servicios públicos municipales, de igual manera analizar y opinar sobre los que se sometan a su consideración;
 
 *Fracción reformada POE 24-08-2023*
 
 X. Cuando inicie una nueva administración municipal en funciones, deberá instalar su consejo a más tardar los primeros 90 días del año en curso, y
+
+*Fracción reformada POE 24-08-2023*
 
 XI. Promover todas las acciones necesarias para el mejor cumplimiento de sus atribuciones en la promoción del ordenamiento territorial y desarrollo urbano, conforme a esta ley y demás disposiciones aplicables.
 
@@ -887,6 +915,8 @@ II. A partir de un análisis estratégico, en el que se incluya a los Municipios
 
 III. Proponer lineamientos para la dotación de la infraestructura, espacio público, equipamientos, instalaciones básicas y la movilidad, para el desarrollo de las regiones del estado, que permitan mejorar la calidad de vida de la población y sus comunidades, y
 
+*Fracción reformada POE 28-05-2026*
+
 IV. Plantear y establecer junto a los Municipios los mecanismos para su implementación, articulación intersectorial y evaluación.
 
 ###### Artículo 35.
@@ -901,7 +931,7 @@ II. La persona titular de la Presidencia del Consejo Estatal convocará a sesion
 
 *Fracción reformada POE 28-05-2026*
 
-III. El proyecto de Estrategia será puesto a consulta de los Municipios y de la ciudadanía en general, a través de los Consejos Municipales de Ordenamiento Territorial y Desarrollo Urbano, así como del H. Congreso del Estado, para recibir sus opiniones, y
+III. El proyecto de Estrategia será puesto a consulta de los Municipios y de la ciudadanía en general, a través de los Consejos Municipales de Ordenamiento Territorial y Desarrollo Urbano, así como del H. Congreso del Estado, para recibir sus opiniones, y
 
 *Fracción reformada POE 24-08-2023*
 
@@ -922,6 +952,8 @@ I. Marco de referencia en el contexto del Plan Nacional de Desarrollo, del Plan 
 II. Las conclusiones del diagnóstico;
 
 III. Las políticas y estrategias de ordenamiento territorial y desarrollo urbano de las regiones, zonas metropolitanas y Municipios del Estado, en función de sus recursos naturales, de sus actividades productivas, la dignidad de las personas, sus relaciones sociales, el bien común, y del equilibrio entre los asentamientos humanos y sus condiciones ambientales, que orienten la inversión pública y privada a proyectos prioritarios para la conservación de los recursos naturales y el desarrollo urbano y metropolitano, y
+
+*Fracción reformada POE 24-08-2023, 28-05-2026*
 
 IV. Los instrumentos que permitan la puesta en marcha y ejecución de las políticas, estrategias y proyectos prioritarios planteados, así como los mecanismos de control y evaluación correspondientes.
 
@@ -957,7 +989,9 @@ II. El Consejo Estatal establecerá un término no menor de veintiún días háb
 
 III. Los comentarios y aportaciones de la consulta serán enviados por el Consejo Estatal a la Secretaría, quien dará respuestas a dichos planteamientos;
 
-IV. Las modificaciones del proyecto se realizarán con aquellas aportaciones que se consideren procedentes y que contribuyan al perfeccionamiento y soporte del proyecto y estarán a consulta de las personas interesadas en las oficinas de la Secretaría, así como en la página electrónica del Gobierno del Estado, en los términos que se fijen en la convocatoria, por un plazo no menor de quince días hábiles para que expresen sus opiniones y propuestas, y
+*Fracción reformada POE 24-08-2023*
+
+IV. Las modificaciones del proyecto se realizarán con aquellas aportaciones que se consideren procedentes y que contribuyan al perfeccionamiento y soporte del proyecto y estarán a consulta de las personas interesadas en las oficinas de la Secretaría, así como en la página electrónica del Gobierno del Estado, en los términos que se fijen en la convocatoria, por un plazo no menor de quince días hábiles para que expresen sus opiniones y propuestas, y
 
 *Fracción reformada POE 24-08-2023, 28-05-2026*
 
@@ -983,7 +1017,7 @@ Una vez aprobado, deberá ser publicado en el Periódico Oficial del Estado de Q
 
 ###### Artículo 40.
 
-Los criterios para la definición y delimitación de las zonas metropolitanas y áreas conurbadas se apegarán a lo dispuesto en la Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano, así como en la Estrategia Estatal de Ordenamiento Territorial del Estado y en el Programa Estatal de Ordenamiento Territorial y Desarrollo Urbano.
+Los criterios para la definición y delimitación de las zonas metropolitanas y áreas conurbadas se apegarán a lo dispuesto en la Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano, así como en la Estrategia Estatal de Ordenamiento Territorial del Estado y en el Programa Estatal de Ordenamiento Territorial y Desarrollo Urbano.
 
 *Párrafo reformado POE 24-08-2023*
 
@@ -994,6 +1028,8 @@ En todo caso, las zonas metropolitanas deberán cumplir con los lineamientos, cr
 La planeación y gestión de las zonas metropolitanas se efectuará a través de las siguientes instancias:
 
 I. Un mecanismo de coordinación de autoridades, denominado Comisión de Ordenamiento Metropolitano, que se integrará por las personas titulares de la Secretaría, SEMA y SEDETUR y las personas titulares de las Presidencias municipales de la zona de que se trate, quienes participarán en el ámbito de su competencia. Se invitará a participar a las delegaciones del gobierno federal en la materia;
+
+*Fracción reformada POE 28-05-2026*
 
 II. Una instancia de participación social y ciudadana, denominado Consejo Consultivo Metropolitano, que se integrará mayoritariamente con personas representantes de la sociedad, y de los tres órdenes de Gobierno, incluyendo a cámaras y colegios de profesionistas con conocimiento y experiencia en la materia;
 
@@ -1057,9 +1093,11 @@ I. Congruencia con la Estrategia Nacional y Estatal de Ordenamiento Territorial 
 
 II. Conclusiones del diagnóstico que incluya una visión prospectiva de corto, mediano y largo plazo;
 
-III. La definición de objetivos, metas, políticas y estrategias, así como los proyectos y acciones prioritarias, que articulen los distintos ordenamientos, programas de desarrollo social, económico, urbano, turístico, preservación al medio ambiente y de cambio climático que impactan el territorio metropolitano; privilegiando el sentido de utilidad pública, comunitaria, familiar e individual, como el bien común, la seguridad y calidad de vida, así como los valores de integralidad cultural;
+III. La definición de objetivos, metas, políticas y estrategias, así como los proyectos y acciones prioritarias, que articulen los distintos ordenamientos, programas de desarrollo social, económico, urbano, turístico, preservación al medio ambiente y de cambio climático que impactan el territorio metropolitano; privilegiando el sentido de utilidad pública, comunitaria, familiar e individual, como el bien común, la seguridad y calidad de vida, así como los valores de integralidad cultural;
 
-IV. La delimitación de la zona metropolitana con los espacios de reserva para una expansión ordenada a mediano y largo plazo, así como las zonas de preservación al medio ambiente y las áreas naturales protegidas, que considere estimaciones técnicas del crecimiento, la sustentabilidad socio ambiental, el espacio público y la movilidad, y
+*Fracción reformada POE 24-08-2023*
+
+IV. La delimitación de la zona metropolitana con los espacios de reserva para una expansión ordenada a mediano y largo plazo, así como las zonas de preservación al medio ambiente y las áreas naturales protegidas, que considere estimaciones técnicas del crecimiento, la sustentabilidad socio ambiental, el espacio público y la movilidad, y
 
 *Fracción reformada POE 24-08-2023*
 
@@ -1086,6 +1124,8 @@ Una vez aprobados los Programas de las Zonas Metropolitanas o Conurbaciones, los
 Se definen como materias de interés metropolitano, las siguientes:
 
 I. La dignificación de las personas y la comunidad mediante la planeación y ordenamiento del territorio metropolitano;
+
+*Fracción reformada POE 28-05-2026*
 
 II. La infraestructura metropolitana y movilidad;
 
@@ -1185,7 +1225,7 @@ I. La dignificación de las personas y la comunidad mediante la planeación y el
 
 *Fracción reformada POE 28-05-2026*
 
-II. Establecer una estrategia de regulación del territorio municipal tendiente a garantizar el equilibrio ecológico y una efectiva protección de los recursos naturales, de las áreas naturales protegidas, así́ como regular y ordenar los asentamientos humanos, el desarrollo urbano y el paisaje en el territorio municipal; definiendo las zonas de mediano y alto riesgo e identificando las áreas urbanizables y no urbanizables, donde quede prohibido el asentamiento humano o construcción de conjuntos urbanos o fraccionamiento;
+II. Establecer una estrategia de regulación del territorio municipal tendiente a garantizar el equilibrio ecológico y una efectiva protección de los recursos naturales, de las áreas naturales protegidas, así como regular y ordenar los asentamientos humanos, el desarrollo urbano y el paisaje en el territorio municipal; definiendo las zonas de mediano y alto riesgo e identificando las áreas urbanizables y no urbanizables, donde quede prohibido el asentamiento humano o construcción de conjuntos urbanos o fraccionamiento;
 
 *Fracción reformada POE 24-08-2023*
 
@@ -1227,7 +1267,7 @@ III. La definición de las políticas, criterios, estrategias y demás lineamien
 
 IV. La Zonificación Primaria, con visión de mediano y largo plazo, en los términos a que alude el artículo 76 de esta ley.
 
-En caso de que, por las características y condiciones del desarrollo urbano municipal, no se prevea la formulación de programas de desarrollo urbano de centros de población, la zonificación secundaria podrá́ estar contenida en los programas municipales de desarrollo urbano a que alude este artículo.
+En caso de que, por las características y condiciones del desarrollo urbano municipal, no se prevea la formulación de programas de desarrollo urbano de centros de población, la zonificación secundaria podrá estar contenida en los programas municipales de desarrollo urbano a que alude este artículo.
 
 *Párrafo reformado POE 24-08-2023*
 
@@ -1276,6 +1316,8 @@ III. Estrategias, en las que se establezcan los lineamientos compositivos y pol�
 *Fracción reformada POE 28-05-2026*
 
 IV. Programas, en los que se precisen las acciones, obras o servicios que deban llevarse a cabo o prestarse de acuerdo con los objetivos y estrategias planteados en el corto, mediano y largo plazos, incluyendo: definición del suelo estratégico, acciones y proyectos prioritarios, acciones de inversión, en las que se contendrán las prioridades del gasto público y privado, y corresponsabilidad sectorial, en la que se determinarán las acciones, obras e inversiones concretas que deban realizarse, y se establecerán las personas responsables de su ejecución;
+
+*Fracción reformada POE 28-05-2026*
 
 V. Los requerimientos de espacio público y equipamiento urbano para los distintos polígonos de los centros de población; en estricta congruencia con los objetivos, estrategias y ejes compositivos vertebradores planteados para el centro de población;
 
@@ -1365,7 +1407,9 @@ Los Ayuntamientos podrán solicitar la opinión y asesoría del Gobierno del Est
 
 Para formular y aprobar cualquiera de los instrumentos de planeación municipal a que se refiere el artículo anterior se seguirá el procedimiento siguiente:
 
-I. El Municipio dará aviso público del inicio del proceso de planeación, por conducto del Consejo Municipal de Ordenamiento Territorial y Desarrollo Urbano, así como en los medios electrónicos de que disponga. El Ayuntamiento por conducto de las dependencias de la administración pública formulará el proyecto de programa municipal de desarrollo urbano, actualización o, en su caso, de modificaciones, difundiéndolo;
+I. El Municipio dará aviso público del inicio del proceso de planeación, por conducto del Consejo Municipal de Ordenamiento Territorial y Desarrollo Urbano, así como en los medios electrónicos de que disponga. El Ayuntamiento por conducto de las dependencias de la administración pública formulará el proyecto de programa municipal de desarrollo urbano, actualización o, en su caso, de modificaciones, difundiéndolo;
+
+*Fracción reformada POE 24-08-2023*
 
 II. El Consejo Municipal hará talleres y/o mesas de trabajo con participación ciudadana, así como podrán acudir a las agrupaciones organizadas de la sociedad a quienes corresponda participar de acuerdo al área de aplicación o de las acciones urbanísticas propuestas;
 
@@ -1390,6 +1434,8 @@ VII. Recibidas las observaciones se integrará el proyecto definitivo del progra
 *Fracción reformada POE 24-08-2023*
 
 VIII. Aprobado el programa por el Ayuntamiento, la persona titular de la Presidencia Municipal solicitará su publicación y registro, conforme a las disposiciones de esta ley.
+
+*Fracción reformada POE 18-12-2023*
 
 #### Capítulo Décimo · De la Modificación de los Programas Municipales
 
@@ -1426,6 +1472,8 @@ I. La Gobernadora o el Gobernador del Estado de Quintana Roo;
 II. La Secretaría;
 
 III. El Consejo Estatal de Ordenamiento Territorial y Desarrollo Urbano;
+
+*Fracción reformada POE 24-08-2023*
 
 IV. Los Consejos Municipales de Ordenamiento Territorial y Desarrollo Urbano, y
 
@@ -1703,6 +1751,8 @@ VIII. La asignación de usos o destinos permitidos, compatibles, prohibidos o co
 
 IX. Las restricciones de urbanización y construcción que correspondan de conformidad con el tipo del fraccionamiento, conjunto urbano, barrio, colonia o zona, y
 
+*Fracción reformada POE 20-08-2025*
+
 X. Las factibilidades de conexión y abasto de agua potable, servicio de alcantarillado sanitario y dotación de energía eléctrica.
 
 *Fracción adicionada POE 20-08-2025*
@@ -1800,6 +1850,8 @@ III. La descripción detallada de los impactos territoriales, incluyendo el rela
 *Fracción reformada POE 20-08-2025*
 
 IV. En el caso de que cualquiera de los impactos a que se refiere la fracción anterior, muestre resultados que incidan negativamente las alternativas o medidas para evitar, reducir o compensar dichos impactos, y
+
+*Fracción reformada POE 20-08-2025*
 
 V. Describir y señalar de manera específica, la procedencia y factibilidad respecto a la propuesta que se haga de las medidas de mitigación, de adaptación y de compensación derivadas del impacto a generar cuando se materialice la acción urbanística de que se trate.
 
@@ -2181,6 +2233,8 @@ I. Procurar la accesibilidad universal de las personas, garantizando la máxima 
 
 II. Fomentar la distribución equitativa del espacio público de vialidades que permita la máxima armonía entre los diferentes tipos de personas usuarias;
 
+*Fracción reformada POE 28-05-2026*
+
 III. Promover los usos del suelo mixtos, la distribución jerárquica de equipamientos, favorecer una mayor flexibilidad en las alturas y densidades de las edificaciones y evitar la imposición innecesaria de cajones de estacionamiento;
 
 IV. Promover acciones y proyectos que devuelvan las calles a los peatones, reduciendo el espacio dedicado a los automóviles;
@@ -2371,7 +2425,7 @@ Cuando el asentamiento irregular se localice en terrenos no aptos para el desarr
 
 ###### Artículo 128.
 
-Todas las acciones para la regularización territorial en caso de no encontrarse en suelo determinado previamente urbano deberán evaluar y asegurar los elementos para la seguridad humana y prevención de riesgos de la población y sus bienes, así como la factibilidad o viabilidad ambiental y urbanística de proveer los servicios públicos indispensables.
+Todas las acciones para la regularización territorial en caso de no encontrarse en suelo determinado previamente urbano deberán evaluar y asegurar los elementos para la seguridad humana y prevención de riesgos de la población y sus bienes, así como la factibilidad o viabilidad ambiental y urbanística de proveer los servicios públicos indispensables.
 
 *Artículo reformado POE 24-08-2023*
 
@@ -2383,7 +2437,7 @@ I. Podrá ser conducida por el Gobierno del Estado, por los Municipios, o en con
 
 II. Procederá conforme al Programa Municipal de Desarrollo Urbano aplicable, en ejecución de acciones de fundación, crecimiento, mejoramiento, conservación y consolidación, donde se atiendan los problemas de la urbanización, como la falta o insuficiencia de infraestructura, equipamiento y servicios públicos y establecer un mayor control catastral y registral de las propiedades;
 
-III. En los casos de aquellos que se encuentren previamente en uso de suelo urbano, se priorizará brindar certeza jurídica en la tenencia de la tierra, de lo contrario deberá acreditarse la evaluación y mitigación de riesgos de la población asentada irregularmente, para la introducción de infraestructura y su conexión a las redes existentes, así como la proyección a futuro sobre la provisión de servicios públicos;
+III. En los casos de aquellos que se encuentren previamente en uso de suelo urbano, se priorizará brindar certeza jurídica en la tenencia de la tierra, de lo contrario deberá acreditarse la evaluación y mitigación de riesgos de la población asentada irregularmente, para la introducción de infraestructura y su conexión a las redes existentes, así como la proyección a futuro sobre la provisión de servicios públicos;
 
 IV. Para los casos de Titulación por el ente público, podrán recibir el beneficio de la regularización quienes ocupen un predio y no sean personas propietarias de otro inmueble en el Municipio de que se trate. Tendrán preferencia las personas poseedoras de forma pacífica y de buena fe de acuerdo a la antigüedad de la posesión;
 
@@ -2723,6 +2777,8 @@ V. Solo podrán enajenarse los predios resultantes una vez que hayan sido constr
 
 VI. La distribución de cargas y beneficios entre las personas participantes se realizará con base en un estudio de factibilidad financiera, que formulará la persona promovente del reagrupamiento de predios.
 
+*Fracción reformada POE 28-05-2026*
+
 #### Capítulo Segundo · De los Instrumentos de Financiamiento y Fomento al Desarrollo Urbano
 
 ##### Sección Primera · Instrumentos de Financiamiento
@@ -2813,6 +2869,8 @@ I. La expedición del Dictamen de Viabilidad en Materia de Acciones Urbanística
 
 II. Los servicios de análisis, calificación e inscripción de documentos que brinda el Registro Público, correspondientes a las trasmisiones de las áreas de cesión para destinos, así como de propiedad de las viviendas a favor de las personas beneficiarias;
 
+*Fracción reformada POE 28-05-2026*
+
 III. Los derechos de conexión por concepto de agua potable y alcantarillado.
 
 Para las acciones de vivienda a que se refiere este artículo, la Secretaría promoverá ante los Municipios, que si así lo decidan, apliquen el subsidio, reducción o condonación de los derechos por expedición de licencias de construcción, uso del suelo, constancias, alineamiento y número oficial de su competencia.
@@ -2871,6 +2929,8 @@ Las autoridades competentes en sus relaciones con las personas particulares tend
 
 I. En el otorgamiento de las autorizaciones o licencias, no podrán exigir más requisitos que los previstos en esta ley y sus disposiciones reglamentarias, y tendrán la obligación de otorgarlas si la persona interesada cumple con las normas aplicables e integra dichos requisitos; la negativa injustificada por parte de las personas servidoras públicas a otorgarlas, implicará el fincamiento de las responsabilidades que procedan;
 
+*Fracción reformada POE 28-05-2026*
+
 II. Solicitar la comparecencia de éstas, previa citación en la que se hará constar expresamente el lugar, fecha, hora y objeto de la comparecencia, así como los efectos de no atenderla;
 
 *Fracción reformada POE 28-05-2026*
@@ -2898,6 +2958,8 @@ X. Dictar resolución expresa sobre cuantas peticiones le formulen, así como en
 *Fracción reformada POE 28-05-2026*
 
 XI. Resguardar los expedientes de las autorizaciones y procedimientos administrativos donde intervengan, así como proporcionar la información correspondiente a cualquier persona solicitante, con las reglas y salvaguardas de la legislación de transparencia y acceso a la información pública gubernamental.
+
+*Fracción reformada POE 28-05-2026*
 
 ###### Artículo 166.
 
@@ -3015,6 +3077,8 @@ I. Con relación a las áreas de cesión para destinos, deberá sujetarse a lo e
 
 II. El diseño deberá sujetarse a las normas y disposiciones en materia de accesibilidad universal y perspectiva de género que incluye a mujeres, niñas y niños;
 
+*Fracción reformada POE 28-05-2026*
+
 III. En el régimen jurídico del conjunto urbano de que se trate, deberá establecerse el derecho de acceso al personal adscrito a las dependencias y entidades públicas para el cumplimiento de sus funciones;
 
 IV. Respetar la continuidad de las vialidades primarias y secundarias de la estructura urbana del centro de población, y demás disposiciones para el espacio público, el equipamiento urbano y la movilidad no motorizada, conforme a los programas municipales a que se refiere el artículo 31 de esta ley;
@@ -3044,6 +3108,8 @@ La persona física o moral, o sus causahabientes, que realicen un conjunto urban
 Los fraccionamientos de acuerdo a su tipo de ejecución, podrán ser:
 
 I. De Urbanización Terminada. Son aquellos en los que la persona propietaria o promotora del fraccionamiento, deberá llevar a cabo la totalidad de las obras de urbanización establecidas en esta ley y la Ley de Acciones Urbanísticas del Estado de Quintana Roo, según el tipo de fraccionamiento de que se trate, dentro del plazo que técnicamente resulte necesario, contado a partir de la fecha de su autorización; y
+
+*Fracción reformada POE 28-05-2026*
 
 II. De Urbanización Progresiva. Son aquellos en que el Gobierno del Estado tiene la disposición o propiedad de la tierra y la dirección en su ejecución. Las personas usuarias o beneficiarias por su parte, están obligados a realizar las obras completas de infraestructura, drenaje, agua potable y energía eléctrica por porciones o partes de un área o predio comprendidos en un proyecto, conforme a los plazos y condiciones que fije la autoridad respectiva.
 
@@ -3145,7 +3211,7 @@ Las personas propietarias y poseedoras de las edificaciones y predios deben cons
 
 ###### Artículo 184.
 
-En la elaboración de proyectos, así como en la ejecución de obras relativas a conjuntos urbanos, fraccionamientos y construcciones, se requerirá de la intervención las personas peritos responsables de obra y sus corresponsables, en los términos de esta ley, la Ley de Acciones Urbanísticas del Estado de Quintana Roo y sus disposiciones reglamentarias.
+En la elaboración de proyectos, así como en la ejecución de obras relativas a conjuntos urbanos, fraccionamientos y construcciones, se requerirá de la intervención las personas peritos responsables de obra y sus corresponsables, en los términos de esta ley, la Ley de Acciones Urbanísticas del Estado de Quintana Roo y sus disposiciones reglamentarias.
 
 *Artículo reformado POE 24-08-2023, 28-05-2026*
 
@@ -3179,7 +3245,11 @@ I. Vigilar la obra, asegurándose de que tanto el proyecto, como la ejecución d
 
 II. Contar con las personas corresponsables en los casos que esta ley y los reglamentos establecen;
 
+*Fracción reformada POE 28-05-2026*
+
 III. Responder a cualquier violación a las disposiciones de esta ley. La persona perito responsable, en caso de observar que no son atendidas por la persona promotora o propietaria, deberá de notificarlo de inmediato a la autoridad correspondiente, para que ésta proceda a aplicar las medidas de seguridad y sanciones previstas por este ordenamiento;
+
+*Fracción reformada POE 28-05-2026*
 
 IV. Planear y supervisar las medidas de seguridad del personal y terceras personas en la obra, en sus colindancias y en la vía pública, durante su ejecución;
 
@@ -3307,6 +3377,8 @@ En caso de modificaciones a los instrumentos señalados en el artículo 31 de la
 
 II. Las autorizaciones de fraccionamientos, conjuntos urbanos o condominios, de orden estatal y municipal serán definitivas y con vigencia indefinida, una vez que se otorgue la escritura pública debidamente inscrita donde se hagan constar las cesiones para destinos y el proyecto de urbanización, fraccionamiento o construcción correspondientes;
 
+*Fracción reformada POE 24-08-2023*
+
 III. Las autorizaciones de subdivisión, parcelación, fusión o relotificación tendrán vigencia de un año, a menos de que se haya otorgado la escritura pública donde se hagan constar la acción urbanística de que se trate, en cuyo caso serán definitivas y de vigencia indefinida, y
 
 IV. Las autorizaciones y licencias de construcción, restauración, ampliación, remodelación, reparación, demolición o reconstrucción tendrán vigencia proporcional a la complejidad y tamaño de las obras que supongan, pero su vigencia no podrán exceder un plazo de dos años.
@@ -3333,7 +3405,7 @@ No podrá inscribirse en el Registro Público ningún acto, convenio, contrato o
 
 ###### Artículo 198.
 
-Las personas titulares de las notarías, registradoras y demás personas fedatarias públicas sólo podrán autorizar escrituras de actos, convenios y contratos relacionados con el uso, aprovechamiento, trasmisión o gravamen de bienes inmuebles, previa comprobación de la existencia de la Constancia de Congruencia Urbanística Estatal, así́ como de las autorizaciones municipales correspondientes, de conformidad con lo previsto en esta ley; mismas que deberán ser señaladas o insertadas en los instrumentos públicos respectivos.
+Las personas titulares de las notarías, registradoras y demás personas fedatarias públicas sólo podrán autorizar escrituras de actos, convenios y contratos relacionados con el uso, aprovechamiento, trasmisión o gravamen de bienes inmuebles, previa comprobación de la existencia de la Constancia de Congruencia Urbanística Estatal, así como de las autorizaciones municipales correspondientes, de conformidad con lo previsto en esta ley; mismas que deberán ser señaladas o insertadas en los instrumentos públicos respectivos.
 
 *Párrafo reformado POE 24-08-2023, 20-08-2025, 28-05-2026*
 
@@ -3477,6 +3549,8 @@ I. A quienes no cumplan con la obligación de proporcionar los informes que le s
 
 II. A quienes den un uso o aprovechamiento urbano a un terreno o alguna edificación, sin la autorización correspondiente, o les den un uso distinto del autorizado, se les aplicará una sanción equivalente al importe de cincuenta a diez mil veces la Unidad de Medida y Actualización;
 
+*Fracción reformada POE 28-05-2026*
+
 III. A quienes realicen una acción urbanística sin la autorización correspondiente, se les aplicará una sanción equivalente al importe de diez veces la Unidad de Medida y Actualización y hasta el veinticinco por ciento del valor comercial del inmueble y obra de que se trate;
 
 IV. A quienes levanten muros en vías públicas o realicen instalaciones sin permiso que impidan o limiten el acceso de personas y vehículos a fraccionamientos se les aplicará una sanción equivalente al importe de diez a mil veces la Unidad de Medida y Actualización y, sin perjuicio de realizar las demoliciones o retiro de las instalaciones;
@@ -3496,6 +3570,8 @@ X. A la persona propietaria de un conjunto urbano, fraccionamiento o condominio 
 *Fracción reformada POE 28-05-2026*
 
 XI. A la persona promotora de un conjunto urbano, fraccionamiento o condominio que no cumpla con lo ofrecido en la publicidad de que haya sido autorizado, se le aplicará una sanción equivalente al importe de cien a diez mil veces la Unidad de Medida y Actualización;
+
+*Fracción reformada POE 28-05-2026*
 
 XII. A quienes no respeten la transmisión de las áreas de cesión para destinos en los términos de esta ley y la Ley de Acciones Urbanísticas del Estado de Quintana Roo, se les aplicará una sanción equivalente al costo del quince por ciento de la superficie lotificada vendible, de acuerdo con el precio por metro cuadrado promedio al que se hayan enajenado los lotes, sin perjuicio de ceder la parte faltante al Municipio, y
 
@@ -3755,7 +3831,7 @@ SEGUNDO. La persona Titular del Poder Ejecutivo del Estado expedirá en un plazo
 
 TERCERO. Los programas de desarrollo urbano, así como las autorizaciones de acciones urbanísticas, constancias y/o licencias de uso de suelo otorgadas con anterioridad a la entrada en vigor del presente Decreto seguirán vigentes en los términos que fueron aprobadas o concedidas.
 
-Las solicitudes que fueron presentadas previo a la entrada en vigor del presente Decreto culminarán su trámite con el marco jurídico con las que fueron ingresadas. CUARTO. Las obligaciones previstas en el artículo 46, párrafo primero de la Ley de Acciones Urbanísticas del Estado de Quintana Roo, en su porción normativa “con excepción a conjuntos urbanos tipo condominio” derivado de la sentencia de la controversia constitucional 471/2023, entrarán en vigor una vez que los Municipios emitan las disposiciones generales para su aplicación.
+Las solicitudes que fueron presentadas previo a la entrada en vigor del presente Decreto culminarán su trámite con el marco jurídico con las que fueron ingresadas. CUARTO. Las obligaciones previstas en el artículo 46, párrafo primero de la Ley de Acciones Urbanísticas del Estado de Quintana Roo, en su porción normativa “con excepción a conjuntos urbanos tipo condominio” derivado de la sentencia de la controversia constitucional 471/2023, entrarán en vigor una vez que los Municipios emitan las disposiciones generales para su aplicación.
 
 QUINTO. Se derogan todas aquellas disposiciones que se opongan al contenido del presente Decreto.
 
@@ -3779,7 +3855,7 @@ Diputada Presidenta: Diputado Secretario:
 
 Lic. Silvia Dzul Sánchez. Lic. Jorge Armando Cabrera Tinajero.
 
-DECRETO 223 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 21 DE ABRIL DE
+DECRETO 223 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 21 DE ABRIL DE 2026.
 
 **TRANSITORIOS**
 
@@ -3807,7 +3883,7 @@ Diputada Presidenta: Diputado Secretario:
 
 Lic. Silvia Dzul Sánchez. Lic. Jorge Armando Cabrera Tinajero.
 
-DECRETO 236 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 28 DE MAYO DE
+DECRETO 236 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 28 DE MAYO DE 2026.
 
 **TRANSITORIOS**
 
@@ -3837,7 +3913,7 @@ en el Periódico Oficial Legislatura Artículos Reformados:
 
 del Estado
 
-PRIMERO. SE REFORMAN: el artículo 6, el artículo 7, el artículo 8, las fracciones III y X del artículo 11, el artículo 12, la fracción XI del artículo 13, el artículo 23, las fracciones I y III del artículo 24, párrafo primero del artículo 25, el artículo 26, las fracciones IV, V, VI y VII del artículo 27, el artículo 28, el párrafo primero, la fracción III y los párrafos primero, segundo y tercero de la fracción IV del artículo 29, el párrafo primero, las fracciones VI, VII, IX y X del artículo 30, Denominación del Título Cuarto “Del Ordenamiento Territorial y la Planeación del Desarrollo Urbano” y Capítulo Primero denominado “Del ordenamiento territorial y la Planeación del Desarrollo Urbano”, los párrafos primero y último, las fracciones II y IV del artículo 31, el párrafo primero del artículo 33, las fracciones I y III del artículo 35, Denominación del Capítulo Tercero “Del Programa Estatal de Ordenamiento Territorial y Desarrollo Urbano” del Título Cuarto denominado “Del Ordenamiento Territorial y la Planeación del Desarrollo Urbano”, el párrafo primero y la fracción III del artículo 36, el párrafo primero del artículo 37, el párrafo primero y las fracciones I, III y IV del artículo 38, los párrafos primero y tercero del artículo 39, el párrafo primero del artículo 40, las fracciones I, III y IV del artículo 44, la Denominación del Capítulo Quinto “De los Programas Municipales de Desarrollo Urbano” del Título Cuarto denominado “Del Ordenamiento 24 de agosto de 2023 Decreto No. 093 Territorial y la Planeación del Desarrollo Urbano”, el artículo 53, el párrafo XVII Legislatura primero y las fracciones II, XI y XII del artículo 54, los párrafos primero, segundo y tercero, la fracción III del artículo 55 , el párrafo segundo del artículo 56, el artículo 62, las fracciones I, II, III, IV, VI y VII del artículo 63, las fracciones III y IV del artículo 65, el artículo 66, el párrafo segundo del artículo 67, el párrafo segundo del artículo 68, el artículo 69, el párrafo segundo del artículo 75, el párrafo segundo del artículo 76, el inciso b) de la fracción II del artículo 77, Denominación del Capítulo Cuarto “De la Constancia de Congruencia Urbanística Estatal” del Título Quinto denominado “Del Ordenamiento Territorial y la Planeación del Desarrollo Urbano”, los párrafos primero, segundo y tercero, la fracción I del artículo 80, los párrafos primero, segundo y tercero del artículo 81, el párrafo primero del artículo 82, el artículo 83, los párrafos primero y segundo del artículo 84, los párrafos primero , segundo y tercero del artículo 85, el párrafo primero del artículo 86, el párrafo primero del artículo 88, el párrafo tercero del artículo 95, el artículo 97, los párrafos primero y tercero del artículo 100, el párrafo primero del artículo 110, el artículo 111, el párrafo segundo del artículo 113, la fracción IV del artículo 120, la fracción I del artículo 124, el artículo 128, el artículo 129, el párrafo primero del artículo 130, el párrafo primero del artículo 149, la fracción I del artículo 155, la fracción I del artículo 161, la fracción II del artículo 168, el artículo 184, las fracciones I y II del artículo 195, el párrafo primero del artículo 198; SE ADICIONAN: la fracción VIII al artículo 27, la fracción XI al artículo 30, párrafos tercero y cuarto al artículo 64.
+PRIMERO. SE REFORMAN: el artículo 6, el artículo 7, el artículo 8, las fracciones III y X del artículo 11, el artículo 12, la fracción XI del artículo 13, el artículo 23, las fracciones I y III del artículo 24, párrafo primero del artículo 25, el artículo 26, las fracciones IV, V, VI y VII del artículo 27, el artículo 28, el párrafo primero, la fracción III y los párrafos primero, segundo y tercero de la fracción IV del artículo 29, el párrafo primero, las fracciones VI, VII, IX y X del artículo 30, Denominación del Título Cuarto “Del Ordenamiento Territorial y la Planeación del Desarrollo Urbano” y Capítulo Primero denominado “Del ordenamiento territorial y la Planeación del Desarrollo Urbano”, los párrafos primero y último, las fracciones II y IV del artículo 31, el párrafo primero del artículo 33, las fracciones I y III del artículo 35, Denominación del Capítulo Tercero “Del Programa Estatal de Ordenamiento Territorial y Desarrollo Urbano” del Título Cuarto denominado “Del Ordenamiento Territorial y la Planeación del Desarrollo Urbano”, el párrafo primero y la fracción III del artículo 36, el párrafo primero del artículo 37, el párrafo primero y las fracciones I, III y IV del artículo 38, los párrafos primero y tercero del artículo 39, el párrafo primero del artículo 40, las fracciones I, III y IV del artículo 44, la Denominación del Capítulo Quinto “De los Programas Municipales de Desarrollo Urbano” del Título Cuarto denominado “Del Ordenamiento 24 de agosto de 2023 Decreto No. 093 Territorial y la Planeación del Desarrollo Urbano”, el artículo 53, el párrafo XVII Legislatura primero y las fracciones II, XI y XII del artículo 54, los párrafos primero, segundo y tercero, la fracción III del artículo 55 , el párrafo segundo del artículo 56, el artículo 62, las fracciones I, II, III, IV, VI y VII del artículo 63, las fracciones III y IV del artículo 65, el artículo 66, el párrafo segundo del artículo 67, el párrafo segundo del artículo 68, el artículo 69, el párrafo segundo del artículo 75, el párrafo segundo del artículo 76, el inciso b) de la fracción II del artículo 77, Denominación del Capítulo Cuarto “De la Constancia de Congruencia Urbanística Estatal” del Título Quinto denominado “Del Ordenamiento Territorial y la Planeación del Desarrollo Urbano”, los párrafos primero, segundo y tercero, la fracción I del artículo 80, los párrafos primero, segundo y tercero del artículo 81, el párrafo primero del artículo 82, el artículo 83, los párrafos primero y segundo del artículo 84, los párrafos primero , segundo y tercero del artículo 85, el párrafo primero del artículo 86, el párrafo primero del artículo 88, el párrafo tercero del artículo 95, el artículo 97, los párrafos primero y tercero del artículo 100, el párrafo primero del artículo 110, el artículo 111, el párrafo segundo del artículo 113, la fracción IV del artículo 120, la fracción I del artículo 124, el artículo 128, el artículo 129, el párrafo primero del artículo 130, el párrafo primero del artículo 149, la fracción I del artículo 155, la fracción I del artículo 161, la fracción II del artículo 168, el artículo 184, las fracciones I y II del artículo 195, el párrafo primero del artículo 198; SE ADICIONAN: la fracción VIII al artículo 27, la fracción XI al artículo 30, párrafos tercero y cuarto al artículo 64.
 
 NOTA: La Suprema Corte de Justicia de la Nación, mediante resolución de fecha 08 de abril del 2025, dictada dentro de la Controversia Constitucional número 471/2023, declaró la invalidez de los artículos 7, fracciones XIII, XXII y XXVIII, 12, fracción VI, 75, párrafo segundo, en su porción normativa “o Constancia de Congruencia Urbanística Estatal”, del 80 al 86, 88, párrafo primero, 95, párrafo último 124, fracción I, en su porción normativa “y, para el caso de proyectos de alto impacto, obtener previamente Constancia de Congruencia Urbanística Estatal expedida por la Secretaría en los términos de esta Ley”, 155, fracción I, en su porción normativa “y contar con Constancia de Congruencia Urbanística Estatal”, 168, fracción II, 195, fracción I, en su porción normativa “y de Congruencia Urbanística Estatal”. Se declara la invalidez, por extensión de los artículos 77, párrafo primero, fracción II, inciso b, en su porción normativa “En tal caso, será necesario contar además con la Constancia de Congruencia Urbanística Estatal” de la Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado de Quintana Roo, reformado mediante Decreto 093, publicado en el Periódico Oficial del Estado el veinticuatro de agosto de dos mil veintitrés. Con efectos únicamente entre las partes.
 
@@ -3853,6 +3929,6 @@ Decreto No. 186 CUARTO. Se reforman: la fracción VII del artículo 158 y el pá
 
 Decreto No. 223 SEGUNDO. Se reforman: las fracciones LXIII y LXIV del artículo 7; la fracción 21 de abril de 2026 XVIII Legislatura I del artículo 146; se adiciona: la fracción LXV al artículo 7.
 
-ÚNICO. Se reforman: las fracciones III y VII del artículo 1; las fracciones I, II, III, IV, VI, VII, X, XI del artículo 4; las fracciones III, IX del artículo 5; las fracciones XI, XVIII, XIX, XXIV, XXV, XXXII, XL, XLV, el inciso c de la fracción XLVII y la fracción LXII del artículo 7; el artículo 8; las fracciones I, IV, V, X, XI, XIV, XXV, XXVI y XXIX del artículo 12; las fracciones XIV y XXVI del artículo 13; la denominación del Capitulo Segundo del Título Tercero para quedar como “De los Derechos y Obligaciones de la Ciudadanía”; el párrafo primero del artículo 25; la fracción V del artículo 26; la fracción III del artículo 27; las fracciones I, III, el párrafo primero de la fracción IV, y el párrafo tercero del 28 de mayo de 2026 Decreto No. 230 artículo 29; las fracciones III, V y VIII del artículo 30; la fracción III del artículo XVIII Legislatura 34; la fracción II del artículo 35; la fracción III del artículo 36; las fracciones II, IV y V del artículo 38; las fracciones I y II del artículo 41; el párrafo primero del artículo 43; la fracción I del artículo 46; la fracción I del artículo 47; la fracción I del artículo 54; la fracción III del artículo 55; las fracciones I, II y el párrafo último del artículo 56; las fracciones II, III, y IV del artículo 57; la fracción II del artículo 58; la fracción VIII del artículo 59; la fracción VI del artículo 60; los párrafos segundo y tercero del artículo 61; la fracción II del artículo 63; el párrafo último del artículo 64; la fracción I del artículo 65; el artículo 69; el artículo 71; el párrafo último del artículo 73; la fracción VII del artículo 76; los incisos c y e de la fracción II del artículo 77; el párrafo primero del artículo 78; el párrafo primero del artículo 79; la fracción I del artículo 86; la fracción X del artículo 93; el párrafo segundo del artículo 95; el párrafo segundo del artículo 96; el párrafo primero del artículo 105; el párrafo primero del artículo 107; el párrafo segundo del artículo 108; las fracciones I y IV del artículo 112; las fracciones III, VII, X, y el párrafo último del artículo 113; las fracciones II y VI del artículo 115; la fracción III del artículo 116; el artículo 117; el artículo 118; la fracción II del artículo 120; la fracción I del artículo 122; el párrafo segundo del artículo 123; el párrafo segundo y quinto del artículo 127; la fracción IV y los párrafos segundo y último del artículo 129; los párrafos primero y último y la fracción IV del artículo 131; la fracción I del artículo 134; el párrafo primero del artículo 139; el artículo 140; el párrafo primero y la fracción IV del artículo 141; el artículo 144; las fracciones I y II del artículo 145; las fracciones II y IV del artículo 146; la fracción III del artículo 148; el párrafo primero del artículo 149; el párrafo primero del artículo 150; el párrafo segundo del artículo 151; el artículo 153; el párrafo primero del artículo 154; las fracciones IV y VI del artículo 155; el artículo 156; la fracción IV del artículo 159; el párrafo primero del artículo 160; los párrafos cuarto y quinto y la fracción II del artículo 161; el párrafo primero del artículo 162; los párrafos primero y tercero del artículo 164; el párrafo segundo y las fracciones I, II, IV, IX, X y XI del artículo 165; las fracciones V y IX del artículo 166; la fracción XI del artículo 167; el artículo 169; el párrafo tercero y la fracción II del artículo 171; las fracciones I y II del artículo 173; los párrafos primero, tercero y quinto del artículo 175; el párrafo primero del artículo 178; el artículo 183; el artículo 184; el párrafo primero y la fracción I del artículo 185; el párrafo primero y las fracciones II, III, VII y VIII del artículo 186; el artículo 187; las fracciones VI y VII del artículo 191; el párrafo cuarto del artículo 193; el artículo 196; el párrafo primero del artículo 197; los párrafos primero y tercero del artículo 198; las fracciones II y III del artículo 201; el párrafo segundo del artículo 202; la fracción IX del artículo 205; las fracciones II, X, y XI del artículo 207; el artículo 208; las fracciones II, IV y V del artículo 210; los párrafos primero y segundo del artículo 211; el artículo 212; el artículo 214; el artículo 215; el artículo 216; el artículo 217; el artículo 218; el párrafo segundo del artículo 219; el párrafo segundo y las fracciones I, III y IV del artículo 220; el artículo 221.
+ÚNICO. Se reforman: las fracciones III y VII del artículo 1; las fracciones I, II, III, IV, VI, VII, X, XI del artículo 4; las fracciones III, IX del artículo 5; las fracciones XI, XVIII, XIX, XXIV, XXV, XXXII, XL, XLV, el inciso c de la fracción XLVII y la fracción LXII del artículo 7; el artículo 8; las fracciones I, IV, V, X, XI, XIV, XXV, XXVI y XXIX del artículo 12; las fracciones XIV y XXVI del artículo 13; la denominación del Capitulo Segundo del Título Tercero para quedar como “De los Derechos y Obligaciones de la Ciudadanía”; el párrafo primero del artículo 25; la fracción V del artículo 26; la fracción III del artículo 27; las fracciones I, III, el párrafo primero de la fracción IV, y el párrafo tercero del 28 de mayo de 2026 Decreto No. 230 artículo 29; las fracciones III, V y VIII del artículo 30; la fracción III del artículo XVIII Legislatura 34; la fracción II del artículo 35; la fracción III del artículo 36; las fracciones II, IV y V del artículo 38; las fracciones I y II del artículo 41; el párrafo primero del artículo 43; la fracción I del artículo 46; la fracción I del artículo 47; la fracción I del artículo 54; la fracción III del artículo 55; las fracciones I, II y el párrafo último del artículo 56; las fracciones II, III, y IV del artículo 57; la fracción II del artículo 58; la fracción VIII del artículo 59; la fracción VI del artículo 60; los párrafos segundo y tercero del artículo 61; la fracción II del artículo 63; el párrafo último del artículo 64; la fracción I del artículo 65; el artículo 69; el artículo 71; el párrafo último del artículo 73; la fracción VII del artículo 76; los incisos c y e de la fracción II del artículo 77; el párrafo primero del artículo 78; el párrafo primero del artículo 79; la fracción I del artículo 86; la fracción X del artículo 93; el párrafo segundo del artículo 95; el párrafo segundo del artículo 96; el párrafo primero del artículo 105; el párrafo primero del artículo 107; el párrafo segundo del artículo 108; las fracciones I y IV del artículo 112; las fracciones III, VII, X, y el párrafo último del artículo 113; las fracciones II y VI del artículo 115; la fracción III del artículo 116; el artículo 117; el artículo 118; la fracción II del artículo 120; la fracción I del artículo 122; el párrafo segundo del artículo 123; el párrafo segundo y quinto del artículo 127; la fracción IV y los párrafos segundo y último del artículo 129; los párrafos primero y último y la fracción IV del artículo 131; la fracción I del artículo 134; el párrafo primero del artículo 139; el artículo 140; el párrafo primero y la fracción IV del artículo 141; el artículo 144; las fracciones I y II del artículo 145; las fracciones II y IV del artículo 146; la fracción III del artículo 148; el párrafo primero del artículo 149; el párrafo primero del artículo 150; el párrafo segundo del artículo 151; el artículo 153; el párrafo primero del artículo 154; las fracciones IV y VI del artículo 155; el artículo 156; la fracción IV del artículo 159; el párrafo primero del artículo 160; los párrafos cuarto y quinto y la fracción II del artículo 161; el párrafo primero del artículo 162; los párrafos primero y tercero del artículo 164; el párrafo segundo y las fracciones I, II, IV, IX, X y XI del artículo 165; las fracciones V y IX del artículo 166; la fracción XI del artículo 167; el artículo 169; el párrafo tercero y la fracción II del artículo 171; las fracciones I y II del artículo 173; los párrafos primero, tercero y quinto del artículo 175; el párrafo primero del artículo 178; el artículo 183; el artículo 184; el párrafo primero y la fracción I del artículo 185; el párrafo primero y las fracciones II, III, VII y VIII del artículo 186; el artículo 187; las fracciones VI y VII del artículo 191; el párrafo cuarto del artículo 193; el artículo 196; el párrafo primero del artículo 197; los párrafos primero y tercero del artículo 198; las fracciones II y III del artículo 201; el párrafo segundo del artículo 202; la fracción IX del artículo 205; las fracciones II, X, y XI del artículo 207; el artículo 208; las fracciones II, IV y V del artículo 210; los párrafos primero y segundo del artículo 211; el artículo 212; el artículo 214; el artículo 215; el artículo 216; el artículo 217; el artículo 218; el párrafo segundo del artículo 219; el párrafo segundo y las fracciones I, III y IV del artículo 220; el artículo 221.
 
 PRIMERO. Se reforman: las fracciones II y III del artículo 82; los párrafos Decreto No. 236 segundo, tercero y cuarto del artículo 83; el párrafo primero del artículo 84; los 28 de mayo de 2026 XVIII Legislatura párrafos primero y tercero del artículo 132; la fracción I del artículo 161; la fracción I del artículo 195; se adicionan: los párrafos segundo, tercero y cuarto a la fracción I del artículo 195 y se deroga: la fracción II del artículo 84.

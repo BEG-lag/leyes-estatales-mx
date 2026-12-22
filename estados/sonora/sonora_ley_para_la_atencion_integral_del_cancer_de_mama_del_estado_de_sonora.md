@@ -6,10 +6,12 @@ jurisdiction: Sonora
 last_reform: '2025-09-04'
 articles: 49
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2025/09/mbM39syR5fDFA3mSYv4j6L3Ap_gG0Mx.docx
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-09-04'
 ---
 
 # Ley para la Atención Integral del Cáncer de Mama del Estado de Sonora
@@ -482,7 +484,7 @@ Artículo Quinto.- La Secretaría de Salud del Estado de Sonora deberá publicar
 
 Artículo Sexto.- La Secretaría de Salud del Estado de Sonora presentará y publicará un calendario preliminar de jornadas de mastografías al que se refiere la presente Ley en el primer trimestre del año 2015.
 
-TRANSITORIOS DEL DECRETO 48
+**TRANSITORIOS DEL DECRETO 48**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -492,7 +494,7 @@ Ley No. 180, B. O. 42 sección II, de fecha 24 de noviembre de 2014.
 
 DECRETO 48, B.O. Número 19, Sección II, de fecha 04 de septiembre de 2025, que reforman los artículos 5º, 12 y 13 y se adiciona un artículo 13 Bis.
 
-I N D I C E
+INDICE
 
 LEY PARA LA ATENCIÓN INTEGRAL DEL CÁNCER DE MAMA
 

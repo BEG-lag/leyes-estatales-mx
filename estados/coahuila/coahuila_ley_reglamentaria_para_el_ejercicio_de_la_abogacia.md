@@ -70,9 +70,9 @@ Las infracciones a la presente ley se castigarán de conformidad con el artícul
 
 ## TRANSITORIOS
 
-Art. 1°.- Quedan derogadas todas las leyes y disposiciones que se opongan a la presente, la cual quedará en vigor desde la fecha de su publicación.
+Artículo 1°.- Quedan derogadas todas las leyes y disposiciones que se opongan a la presente, la cual quedará en vigor desde la fecha de su publicación.
 
-Art. 2°.- En los negocios que se ventilaren en los Tribunales al promulgarse esta ley, patrocinados por personas sin título de abogado, como mandatarios jurídicos o por quienes ejerzan como Abogados o Notarios, no tendrá aplicación y podrán continuarlos los actuales encargados o apoderados hasta su conclusión.”
+Artículo 2°.- En los negocios que se ventilaren en los Tribunales al promulgarse esta ley, patrocinados por personas sin título de abogado, como mandatarios jurídicos o por quienes ejerzan como Abogados o Notarios, no tendrá aplicación y podrán continuarlos los actuales encargados o apoderados hasta su conclusión.”
 
 Dado en el Salón de sesiones del H. Congreso del Estado, en la Ciudad de Saltillo, Capital de Coahuila de Zaragoza, a los dos días del mes de abril de mil novecientos veinticinco.
 

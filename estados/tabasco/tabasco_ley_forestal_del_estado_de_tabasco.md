@@ -3,13 +3,14 @@ title: Ley Forestal del Estado de Tabasco
 slug: tabasco_ley_forestal_del_estado_de_tabasco
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2025-04-29'
+last_reform: '2025-05-14'
 articles: 90
 source: https://congresotabasco.gob.mx/wp-content/uploads/2025/05/Ley-Forestal-del-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2025-04-29'
 ---
 
 # Ley Forestal del Estado de Tabasco

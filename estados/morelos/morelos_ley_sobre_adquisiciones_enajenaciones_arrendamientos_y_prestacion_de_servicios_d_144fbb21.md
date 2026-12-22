@@ -3,9 +3,10 @@ title: Ley sobre Adquisiciones, Enajenaciones, Arrendamientos y Prestación de S
 slug: morelos_ley_sobre_adquisiciones_enajenaciones_arrendamientos_y_prestacion_de_servicios_d_144fbb21
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2017-07-16'
 articles: 112
 source: https://marcojuridico.morelos.gob.mx/documentos/2826/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
 audit: publicado
@@ -73,9 +74,9 @@ XIX. CONTRATO ABIERTO: Contrato en el que se establecerá la cantidad mínima y 
 
 *REFORMA VIGENTE.- Reformadas las fracciones I, II y III por artículo primero del Decreto No. 12, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5043, de fecha 2012/11/14. Vigencia 2013/01/01. Antes decían: I. PODER EJECUTIVO: Las Dependencias y Entidades contempladas dentro del artículo 3 de la Ley Orgánica de la Administración Pública del Estado de Morelos;*
 
-II. OFICIALÍA: La Oficialía Mayor del Poder Ejecutivo;
+*II. OFICIALÍA: La Oficialía Mayor del Poder Ejecutivo;*
 
-III. FINANZAS Y PLANEACIÓN: La Secretaría de Finanzas y Planeación del Poder Ejecutivo;
+*III. FINANZAS Y PLANEACIÓN: La Secretaría de Finanzas y Planeación del Poder Ejecutivo;*
 
 ###### Artículo 4.
 
@@ -97,7 +98,7 @@ En general no quedan comprendidas por la Ley las adquisiciones, arrendamientos y
 
 *REFORMA VIGENTE.- Reformado por el artículo primero del Decreto No. 2198, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5513 Segunda Sección, de fecha 2017/07/16. Vigencia 2017/07/17. Antes decían: No están sujetos al ámbito de aplicación de esta Ley, los actos, convenios o contratos que celebre el Poder Ejecutivo del Estado de Morelos entre sí, con la Federación, con alguna otra entidad federativa o persona moral de derecho público, incluyendo al Distrito Federal, excepto si la Dependencia, Entidad o persona moral de derecho público obligada a entregar el bien o prestar el servicio, contrate un tercero para su realización.*
 
-El Poder Ejecutivo del Estado de Morelos se abstendrá de crear fideicomisos, otorgar mandatos o celebrar cualquier tipo de actos, cuya finalidad sea evadir el cumplimiento de esta Ley o delegar las funciones establecidas a su cargo en la misma.
+*El Poder Ejecutivo del Estado de Morelos se abstendrá de crear fideicomisos, otorgar mandatos o celebrar cualquier tipo de actos, cuya finalidad sea evadir el cumplimiento de esta Ley o delegar las funciones establecidas a su cargo en la misma.*
 
 ###### Artículo 5.
 
@@ -305,29 +306,29 @@ La organización y funcionamiento del Comité estará previsto en el Reglamento 
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 12, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5043, de fecha 2012/11/14. Vigencia 2013/01/01. Antes decía: El Poder Ejecutivo establecerá un Comité para el Control de Adquisiciones, Enajenaciones, Arrendamientos y Servicios como órgano de consulta, decisión y apoyo técnico en el cumplimiento de las disposiciones de la presente Ley, el cual tendrá como objeto, coadyuvar en el establecimiento de criterios de carácter general que regulen la aplicación de los recursos públicos destinados a las adquisiciones, arrendamientos, contratación de servicios y demás operaciones materia de la presente Ley, mismo que se integrará con los Titulares de las siguientes Dependencias:*
 
-I. Secretaría de Gobierno;
+*I. Secretaría de Gobierno;*
 
-II. Secretaría de de Finanzas y Planeación;
+*II. Secretaría de de Finanzas y Planeación;*
 
-III. Secretaría de Salud;
+*III. Secretaría de Salud;*
 
-IV. Oficialía Mayor;
+*IV. Oficialía Mayor;*
 
-V. Secretaría de Desarrollo Económico;
+*V. Secretaría de Desarrollo Económico;*
 
-VI. Secretaría de Educación;
+*VI. Secretaría de Educación;*
 
-VII. Secretaría de Desarrollo Humano y Social, y
+*VII. Secretaría de Desarrollo Humano y Social, y*
 
-VIII. Unidad Administrativa encargada de las adquisiciones y patrimonio del Poder Ejecutivo.
+*VIII. Unidad Administrativa encargada de las adquisiciones y patrimonio del Poder Ejecutivo.*
 
-El Comité será presidido por el Oficial Mayor; la persona titular de la Unidad Administrativa encargada de las adquisiciones y patrimonio del Poder Ejecutivo fungirá como Secretario Técnico y los demás integrantes como vocales, teniendo todos derecho a voz y voto.
+*El Comité será presidido por el Oficial Mayor; la persona titular de la Unidad Administrativa encargada de las adquisiciones y patrimonio del Poder Ejecutivo fungirá como Secretario Técnico y los demás integrantes como vocales, teniendo todos derecho a voz y voto.*
 
-Tendrán el carácter de invitados permanentes la Secretaría de la Contraloría y la Consejería Jurídica, así como los demás servidores públicos que dicho Comité considere necesaria su participación, quienes tendrán únicamente derecho a voz. Asimismo, podrá invitarse a observadores ciudadanos, cuya intervención estará normada en el Reglamento que al efecto se expida.
+*Tendrán el carácter de invitados permanentes la Secretaría de la Contraloría y la Consejería Jurídica, así como los demás servidores públicos que dicho Comité considere necesaria su participación, quienes tendrán únicamente derecho a voz. Asimismo, podrá invitarse a observadores ciudadanos, cuya intervención estará normada en el Reglamento que al efecto se expida.*
 
-Por cada miembro e invitado propietario habrá un suplente, quien deberá tener un nivel mínimo de Director General.
+*Por cada miembro e invitado propietario habrá un suplente, quien deberá tener un nivel mínimo de Director General.*
 
-La organización y funcionamiento del Comité estará previsto en el Reglamento que para el efecto se expida.
+*La organización y funcionamiento del Comité estará previsto en el Reglamento que para el efecto se expida.*
 
 ###### Artículo 28.
 
@@ -369,13 +370,13 @@ XVI. Las demás facultades que se le confieran a través de las disposiciones re
 
 *REFORMA VIGENTE.- Reformadas las fracciones I, II, VIII, XI y XII por artículo primero del Decreto No. 12, publicado en el Periódico Oficia “Tierra y Libertad”, No. 5043, de fecha 2012/11/14. Vigencia 2013/01/01. Antes decían: I. Procurar el exacto cumplimiento de las normas que regulan los diversos actos previstos en la presente Ley;*
 
-II. Proponer a la Oficialía las políticas internas, bases y lineamientos en materia de adquisiciones, arrendamientos y servicios; dentro de las cuales se contemplarán aspectos de sustentabilidad ambiental que deberán observarse en los procedimientos administrativos que esta Ley regula, con el objeto de optimizar y utilizar en forma sustentable los recursos para disminuir costos financieros y ambientales;
+*II. Proponer a la Oficialía las políticas internas, bases y lineamientos en materia de adquisiciones, arrendamientos y servicios; dentro de las cuales se contemplarán aspectos de sustentabilidad ambiental que deberán observarse en los procedimientos administrativos que esta Ley regula, con el objeto de optimizar y utilizar en forma sustentable los recursos para disminuir costos financieros y ambientales;*
 
-VIII. Determinar en coordinación con la Oficialía, los casos en que es procedente la enajenación de bienes muebles propiedad del estado y todo lo relacionado con el procedimiento de enajenación de los mismos;
+*VIII. Determinar en coordinación con la Oficialía, los casos en que es procedente la enajenación de bienes muebles propiedad del estado y todo lo relacionado con el procedimiento de enajenación de los mismos;*
 
-XI. Autorizar, cuando se justifique, la creación de Subcomités de Adquisiciones, Arrendamientos y Servicios, así como sus reglas de integración y funciones específicas;
+*XI. Autorizar, cuando se justifique, la creación de Subcomités de Adquisiciones, Arrendamientos y Servicios, así como sus reglas de integración y funciones específicas;*
 
-XII. Analizar, exclusivamente para emitir opinión cuando se le solicite, sobre los dictámenes o fallos emitidos por los Subcomités;
+*XII. Analizar, exclusivamente para emitir opinión cuando se le solicite, sobre los dictámenes o fallos emitidos por los Subcomités;*
 
 *OBSERVACIÓN GENERAL.- El Decreto No. 12 publicado en el Periódico Oficia “Tierra y Libertad”, No. 5043, de fecha 2012/11/14. Vigencia 2013/01/01, establece que se reforma la fracción X, sin embargo en el cuerpo del mismo, la fracción que se esta reformando es la XI, no existiendo fe de erratas a la fecha.*
 
@@ -737,25 +738,25 @@ La dictaminación de la procedencia de la contratación y de que ésta se ubica 
 
 *REFORMA VIGENTE.- Reformado por el artículo primero del Decreto No. 2198, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5513 Segunda Sección, de fecha 2017/07/16. Vigencia 2017/07/17. Antes decían: Excepcionalmente y por acuerdo expreso del Comité podrán realizarse adquisiciones y contratar arrendamientos y servicios, adjudicándoles directamente, sin llevar a cabo licitaciones públicas, ni la realización del procedimiento de invitación a cuando menos tres personas, en los casos específicos que se detallan:*
 
-I. Cuando se trate de obras de arte o sea necesario adquirir un bien con características o marca específica que solo una persona pueda proporcionar, por poseer la titularidad de patentes, derechos de propiedad intelectual u otros derechos exclusivos;
+*I. Cuando se trate de obras de arte o sea necesario adquirir un bien con características o marca específica que solo una persona pueda proporcionar, por poseer la titularidad de patentes, derechos de propiedad intelectual u otros derechos exclusivos;*
 
-II. Derivado de caso fortuito, fuerza mayor o circunstancias imprescindibles o extraordinarias de las que resulte imposible obtener bienes o servicios mediante el procedimiento de licitación pública dentro del tiempo requerido para atender la eventualidad de que se trate; o aquellas que de no efectuarse, pongan en peligro las operaciones de un programa prioritario o puedan acarrear consecuencias graves para su normal desarrollo; en este caso, las cantidades o conceptos deberán limitarse a lo estrictamente necesario para afrontarla;
+*II. Derivado de caso fortuito, fuerza mayor o circunstancias imprescindibles o extraordinarias de las que resulte imposible obtener bienes o servicios mediante el procedimiento de licitación pública dentro del tiempo requerido para atender la eventualidad de que se trate; o aquellas que de no efectuarse, pongan en peligro las operaciones de un programa prioritario o puedan acarrear consecuencias graves para su normal desarrollo; en este caso, las cantidades o conceptos deberán limitarse a lo estrictamente necesario para afrontarla;*
 
-III. Cuando peligre o se altere el orden social, los servicios públicos, la salubridad, la seguridad o el ambiente de alguna zona o región del estado como consecuencia de desastres producidos por fenómenos naturales;
+*III. Cuando peligre o se altere el orden social, los servicios públicos, la salubridad, la seguridad o el ambiente de alguna zona o región del estado como consecuencia de desastres producidos por fenómenos naturales;*
 
-En los casos de declaratoria de emergencia decretada por la autoridad competente y siempre que la adquisición verse sobre tal hecho, no se requerirá la aprobación por parte del Comité;
+*En los casos de declaratoria de emergencia decretada por la autoridad competente y siempre que la adquisición verse sobre tal hecho, no se requerirá la aprobación por parte del Comité;*
 
-IV. Cuando se realicen dos licitaciones públicas que se hayan declarado desiertas, siempre que no se modifiquen los requisitos esenciales señalados en las bases de licitación;
+*IV. Cuando se realicen dos licitaciones públicas que se hayan declarado desiertas, siempre que no se modifiquen los requisitos esenciales señalados en las bases de licitación;*
 
-V. Cuando la persona Titular del Poder Ejecutivo Estatal autorice directamente el fincamiento de Pedidos o la contratación de adquisiciones, arrendamientos y servicios con fines de equipamiento de instituciones de seguridad pública, o sean necesarios para salvaguardar y garantizar la seguridad interior del Estado;
+*V. Cuando la persona Titular del Poder Ejecutivo Estatal autorice directamente el fincamiento de Pedidos o la contratación de adquisiciones, arrendamientos y servicios con fines de equipamiento de instituciones de seguridad pública, o sean necesarios para salvaguardar y garantizar la seguridad interior del Estado;*
 
-VI. Cuando se trate de la adquisición de bienes muebles a través de los Convenios Marco, de acuerdo con los catálogos previamente aprobados por el Comité; y
+*VI. Cuando se trate de la adquisición de bienes muebles a través de los Convenios Marco, de acuerdo con los catálogos previamente aprobados por el Comité; y*
 
-VII. Adquisiciones provenientes de personas físicas o morales que sin ser Proveedores habituales y en razón de encontrarse en estado de liquidación o disolución o bien bajo intervención judicial ofrezca bienes en condiciones favorables.
+*VII. Adquisiciones provenientes de personas físicas o morales que sin ser Proveedores habituales y en razón de encontrarse en estado de liquidación o disolución o bien bajo intervención judicial ofrezca bienes en condiciones favorables.*
 
-Para los casos previstos en las fracciones anteriores, se buscará a las personas que cuenten con la capacidad de respuesta inmediata y los recursos que sean necesarios.
+*Para los casos previstos en las fracciones anteriores, se buscará a las personas que cuenten con la capacidad de respuesta inmediata y los recursos que sean necesarios.*
 
-Todas las excepciones presentadas al Comité deberán estar debidamente fundadas, motivadas y suscritas por la persona titular del área legalmente facultada, para que aquél delibere adecuadamente sobre su autorización o rechazo, debiendo adjuntarse según sea el caso, los documentos y/o autorizaciones necesarias. En caso contrario, no serán atendibles.
+*Todas las excepciones presentadas al Comité deberán estar debidamente fundadas, motivadas y suscritas por la persona titular del área legalmente facultada, para que aquél delibere adecuadamente sobre su autorización o rechazo, debiendo adjuntarse según sea el caso, los documentos y/o autorizaciones necesarias. En caso contrario, no serán atendibles.*
 
 ###### Artículo 52.
 

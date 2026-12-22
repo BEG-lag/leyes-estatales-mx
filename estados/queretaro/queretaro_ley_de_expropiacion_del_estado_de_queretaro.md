@@ -3,7 +3,7 @@ title: Ley de Expropiación del Estado de Querétaro
 slug: queretaro_ley_de_expropiacion_del_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2025-01-01'
+last_reform: '2024-09-20'
 articles: 19
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-018.pdf
 publisher: Legislatura del Estado de Querétaro
@@ -142,7 +142,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉ
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES DE 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO DEL ESTADO DE QUERÉTARO, A LOS TRECE DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL OCHO.
 
-A T E N T A M E N T E LV LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
+ATENTAMENTE LV LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
 DIP. MIGUEL MARTÍNEZ PEÑALOZA PRESIDENTE Rúbrica
 

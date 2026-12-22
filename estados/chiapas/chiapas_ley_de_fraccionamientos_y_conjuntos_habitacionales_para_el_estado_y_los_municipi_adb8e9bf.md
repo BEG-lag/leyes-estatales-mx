@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-02-13'
 ---
 
 # Ley de Fraccionamientos y Conjuntos Habitacionales para el Estado y los Municipios de Chiapas
@@ -1478,7 +1479,7 @@ Juan Sabines, Gobernador del Estado.-Noé Castañón León, Secretario de Genera
 
 (ULTIMA REFORMA MEDIANTE DECRETO 186, PUBLICADA EN EL PERIÓDICO OFICIAL No. 028 DE FECHA 17 DE ABRIL 2013)
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo Primero.- El presente Decreto, entrará en vigor al día siguiente de su publicación en el Periódico Oficial.
 

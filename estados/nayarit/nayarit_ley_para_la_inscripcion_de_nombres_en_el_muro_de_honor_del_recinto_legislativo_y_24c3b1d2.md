@@ -3,8 +3,10 @@ title: Ley para la Inscripción de Nombres en el Muro de Honor del Recinto Legis
 slug: nayarit_ley_para_la_inscripcion_de_nombres_en_el_muro_de_honor_del_recinto_legislativo_y_24c3b1d2
 kind: ley
 jurisdiction: Nayarit
+last_reform: '2025-07-15'
 articles: 17
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/marco_juridico_congreso/Inscripcion_de_Nombres_en_el_Muro_de_Honor_del_Recinto_Legislativo_del_Estado_de_Nayarit_ley_para_la.docx
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
 audit: publicado
@@ -77,7 +79,7 @@ IV. El Tribunal Superior de Justicia.
 
 En todos los casos las propuestas se presentarán al Pleno del Congreso del Estado en la forma de iniciativa de decreto.
 
-Para el estudio y dictaminación de la iniciativa, el Presidente de la Mesa Directiva la remitirá a las Comisiones de Educación y Cultura y de Régimen Interno y Prácticas Parlamentarias.
+Para el estudio y dictaminación de la iniciativa, el Presidente de la Mesa Directiva la remitirá a las Comisiones de Educación y Cultura y de Régimen Interno y Prácticas Parlamentarias.
 
 ###### Artículo 8.
 
@@ -161,7 +163,7 @@ III. Toque de silencio, en caso de tratarse de un homenaje de cuerpo presente, e
 
 Las Diputadas y los Diputados asistirán a los homenajes luctuosos o póstumos observando la solemnidad que el acto requiera, preferentemente portando vestimenta oscura o formal, como muestra de respeto y dignidad institucional.
 
-Artículo Transitorio
+## TRANSITORIOS
 
 Único.- El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
 
@@ -183,12 +185,18 @@ LEY PARA LA INSCRIPCIÓN DE NOMBRES EN EL 1
 
 MURO DE HONOR DEL RECINTO LEGISLATIVO Y CONSERVACIÓN DE MEMORIA INSTITUCIONAL, HOMENAJES LUCTUOSOS O PÓSTUMOS Y PROTOCOLO CEREMONIAL 1
 
-#### CAPÍTULO I 1 · DE LA INSCRIPCIÓN DE NOMBRES EN EL MURO 1
+CAPÍTULO I 1
+
+DE LA INSCRIPCIÓN DE NOMBRES EN EL MURO 1
 
 DE HONOR DEL RECINTO LEGISLATIVO 1
 
-#### CAPÍTULO II 4 · SALA DE PRESIDENCIAS 4
+CAPÍTULO II 4
 
-#### CAPÍTULO III 5 · HOMENAJES LUCTUOSOS O PÓSTUMOS 5
+SALA DE PRESIDENCIAS 4
+
+CAPÍTULO III 5
+
+HOMENAJES LUCTUOSOS O PÓSTUMOS 5
 
 Artículo Transitorio 6

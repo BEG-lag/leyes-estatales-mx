@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-12-30'
 ---
 
 # Ley de Bienestar Animal para el Estado de Tlaxcala
@@ -202,7 +203,7 @@ VI. Destinar el presupuesto suficiente para establecer y garantizar convenios de
 
 VII. Realizar la vigilancia epidemiológica del virus de la rabia en el Estado;
 
-VIII. En el ámbito de su competencia verificará que los Centros de Incineración, habilitados cumplan con las medidas necesarias de regulación y de control sanitario;
+VIII. En el ámbito de su competencia verificará que los Centros de Incineración, habilitados cumplan con las medidas necesarias de regulación y de control sanitario;
 
 IX. Celebrar convenios de coordinación y colaboración con autoridades federales o municipales, organismos internacionales, así como personas físicas o morales del sector privado, social o académico, para el cumplimiento de los objetivos establecidos en esta Ley;
 
@@ -1740,13 +1741,13 @@ En la tramitación del recurso de inconformidad, se aplicará supletoriamente la
 
 ###### Artículo 211.
 
-Al recibirse el recurso, la autoridad competente verificará si éste fue presentado en tiempo, y lo admitirá o desechará de plano de ser el caso.
+Al recibirse el recurso, la autoridad competente verificará si éste fue presentado en tiempo, y lo admitirá o desechará de plano de ser el caso.
 
 ###### Artículo 212.
 
 En caso de que se admita el recurso, la autoridad podrá decretar suspensión del auto impugnado y desahogar las pruebas que procedan en un plazo que no exceda de quince días hábiles, contados a partir de la fecha en que se notificó ´´ la admisión del recurso.
 
-La suspensión se otorgará cuando se cumpla con los siguientes requisitos:
+La suspensión se otorgará cuando se cumpla con los siguientes requisitos:
 
 I. Lo solicite así el recurrente;
 
@@ -1760,7 +1761,7 @@ V. Se otorgue garantía suficiente en caso de que así lo acuerde la autoridad.
 
 ###### Artículo 213.
 
-Transcurrido el término para el desahogo de las pruebas, la autoridad dictará la resolución que corresponda, confirmando, revocando o modificando la resolución recurrida, notificando ésta en forma personal al recurrente.
+Transcurrido el término para el desahogo de las pruebas, la autoridad dictará la resolución que corresponda, confirmando, revocando o modificando la resolución recurrida, notificando ésta en forma personal al recurrente.
 
 ###### Artículo 214.
 

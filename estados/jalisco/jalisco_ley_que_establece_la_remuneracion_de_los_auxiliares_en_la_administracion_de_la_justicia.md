@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1977-07-28'
 ---
 
 # Ley que Establece la Remuneración de los Auxiliares en la Administración de la Justicia

@@ -3,7 +3,7 @@ title: Ley de Coordinación para el Desarrollo Metropolitano del Estado de Morel
 slug: morelos_ley_de_coordinacion_para_el_desarrollo_metropolitano_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2015-07-29'
 articles: 28
 source: https://marcojuridico.morelos.gob.mx/documentos/2758/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
@@ -135,59 +135,59 @@ En el Consejo para el Desarrollo Metropolitano, podrán participar todas las ins
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 2559, publicado en el Periódico Oficial “Tierra y Libertad” No. 5312 de fecha 2015/07/29. Vigencia 2015/07/30. Antes decía: I. El Secretario de Gobierno, quien lo presidirá;*
 
-II. El Secretario de Desarrollo Sustentable, quien fungirá como Secretario Técnico;
+*II. El Secretario de Desarrollo Sustentable, quien fungirá como Secretario Técnico;*
 
-III. El Secretario de Obras Públicas;
+*III. El Secretario de Obras Públicas;*
 
-IV. El Secretario de Hacienda;
+*IV. El Secretario de Hacienda;*
 
-V. El Secretario de Desarrollo Social;
+*V. El Secretario de Desarrollo Social;*
 
-VI. El Titular de la Comisión Estatal del Agua;
+*VI. El Titular de la Comisión Estatal del Agua;*
 
-VII. Los Presidentes Municipales que integren la zona metropolitana de la que se trate;
+*VII. Los Presidentes Municipales que integren la zona metropolitana de la que se trate;*
 
-VIII. Un representante del Poder Legislativo quien será el Presidente de la Comisión Legislativa en la materia competente;
+*VIII. Un representante del Poder Legislativo quien será el Presidente de la Comisión Legislativa en la materia competente;*
 
-IX. El Delegado de la Secretaría de Desarrollo Social en el Estado de Morelos;
+*IX. El Delegado de la Secretaría de Desarrollo Social en el Estado de Morelos;*
 
-X. El Delegado de la Secretaría del Medio Ambiente y Recursos Naturales en el Estado de Morelos;
+*X. El Delegado de la Secretaría del Medio Ambiente y Recursos Naturales en el Estado de Morelos;*
 
-XI. El Director General del Instituto de Desarrollo y Fortalecimiento Municipal del Estado;
+*XI. El Director General del Instituto de Desarrollo y Fortalecimiento Municipal del Estado;*
 
-XII. El Titular del Comité de Planeación para el Desarrollo del Estado de Morelos.
+*XII. El Titular del Comité de Planeación para el Desarrollo del Estado de Morelos.*
 
 *REFORMA SIN VIGENCIA.- Adicionada la fracción XIII por artículo ÚNICO del Decreto No. 1764, publicado en el Periódico Oficial “Tierra y Libertad” No. 5237 de fecha 2014/11/19. Vigencia 2014/11/20.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo único del Decreto No. 1507, publicado en el Periódico Oficial “Tierra y Libertad” No. 5207 de fecha 2014/07/23. Vigencia 2014/07/24. Antes decía: El Consejo para el Desarrollo Metropolitano se integrará de la siguiente manera:*
 
-I. El Secretario de Gobierno, quien lo presidirá;
+*I. El Secretario de Gobierno, quien lo presidirá;*
 
-II. El Secretario de Desarrollo Urbano y Obras Públicas, quien fungirá como Secretario Técnico;
+*II. El Secretario de Desarrollo Urbano y Obras Públicas, quien fungirá como Secretario Técnico;*
 
-III. El Secretario de Finanzas y Planeación;
+*III. El Secretario de Finanzas y Planeación;*
 
-IV. El Secretario de Desarrollo Humano y Social;
+*IV. El Secretario de Desarrollo Humano y Social;*
 
-V. El Titular de la Comisión Estatal del Agua y Medio Ambiente en el Estado de Morelos;
+*V. El Titular de la Comisión Estatal del Agua y Medio Ambiente en el Estado de Morelos;*
 
-VI. Los Presidentes Municipales que integren la zona metropolitana de la que se trate;
+*VI. Los Presidentes Municipales que integren la zona metropolitana de la que se trate;*
 
-VII. Un representante del Poder Legislativo quien será el Presidente de la Comisión Legislativa en la materia competente.
+*VII. Un representante del Poder Legislativo quien será el Presidente de la Comisión Legislativa en la materia competente.*
 
-VIII. El Delegado de la Secretaría de Desarrollo Social en el Estado de Morelos;
+*VIII. El Delegado de la Secretaría de Desarrollo Social en el Estado de Morelos;*
 
-IX. El Delegado de la Secretaría del Medio Ambiente y Recursos Naturales en el Estado de Morelos;
+*IX. El Delegado de la Secretaría del Medio Ambiente y Recursos Naturales en el Estado de Morelos;*
 
-X. El Director General del Instituto de Desarrollo y Fortalecimiento Municipal del Estado.
+*X. El Director General del Instituto de Desarrollo y Fortalecimiento Municipal del Estado.*
 
-XI. El Titular del Comité de Planeación para el Desarrollo del Estado de Morelos.
+*XI. El Titular del Comité de Planeación para el Desarrollo del Estado de Morelos.*
 
-Todos los integrantes del Consejo tendrán derecho de voz y voto. Por cada integrante propietario del Consejo se nombrará a un suplente, quien deberá estar debidamente acreditado y tendrá los mismos derechos de los titulares.
+*Todos los integrantes del Consejo tendrán derecho de voz y voto. Por cada integrante propietario del Consejo se nombrará a un suplente, quien deberá estar debidamente acreditado y tendrá los mismos derechos de los titulares.*
 
-En el Consejo para el Desarrollo Metropolitano, podrán participar todas las instancias del ámbito público, social y privado que se relacionen con la materia del objeto y funciones del Consejo, las comisiones competentes del Congreso local respectivo, las asociaciones o colegios de académicos, científicos, profesionistas, empresarios o ciudadanos, cuyos conocimientos y experiencia contribuyan a la eficaz y eficiente atención de los asuntos que se relacionen con el mismo.
+*En el Consejo para el Desarrollo Metropolitano, podrán participar todas las instancias del ámbito público, social y privado que se relacionen con la materia del objeto y funciones del Consejo, las comisiones competentes del Congreso local respectivo, las asociaciones o colegios de académicos, científicos, profesionistas, empresarios o ciudadanos, cuyos conocimientos y experiencia contribuyan a la eficaz y eficiente atención de los asuntos que se relacionen con el mismo.*
 
-Para asuntos específicos, el Consejo podrá convocar a invitados especiales, mismos que tendrán derecho a voz pero sin voto.
+*Para asuntos específicos, el Consejo podrá convocar a invitados especiales, mismos que tendrán derecho a voz pero sin voto.*
 
 ###### Artículo 7.
 
@@ -263,7 +263,7 @@ En las sesiones del Comité Técnico del fideicomiso participará un representan
 
 *REFORMA VIGENTE.- Reformadas las fracciones I y III por artículo ÚNICO del Decreto No. 1507, publicado en el Periódico Oficial “Tierra y Libertad” No. 5207 de fecha 2014/07/23. Vigencia 2014/07/24. Antes decían: I. El Secretario de Finanzas y Planeación, quien lo presidirá;*
 
-III. El Secretario de Desarrollo Humano y Social;
+*III. El Secretario de Desarrollo Humano y Social;*
 
 ###### Artículo 11.
 
@@ -333,27 +333,27 @@ Todos los integrantes del Subcomité Técnico tendrán derecho de voz y voto. Po
 
 *REFORMA VIGENTE.- Reformadas las fracciones I y II, IV, V y VI por artículo único del Decreto No. 2559, publicado en el Periódico Oficial “Tierra y Libertad” No. 5312 de fecha 2015/07/29. Vigencia 2015/07/30. Antes decía: I. El Secretario de Desarrollo Sustentable, quien lo presidirá;*
 
-II. El Secretario de Obras Públicas;
+*II. El Secretario de Obras Públicas;*
 
-lV. El Titular de la Comisión Estatal del Agua;
+*lV. El Titular de la Comisión Estatal del Agua;*
 
-V. Los Titulares de los Sistemas Operadores de Agua Potable y Saneamiento de los Municipios que integren la zona metropolitana de que se trate; y
+*V. Los Titulares de los Sistemas Operadores de Agua Potable y Saneamiento de los Municipios que integren la zona metropolitana de que se trate; y*
 
-VI. Los Titulares de las áreas de obras públicas y desarrollo urbano de los Municipios que integren la zona metropolitana de que se trate.
+*VI. Los Titulares de las áreas de obras públicas y desarrollo urbano de los Municipios que integren la zona metropolitana de que se trate.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo ÚNICO del Decreto No. 1507, publicado en el Periódico Oficial “Tierra y Libertad” No. 5207 de fecha 2014/07/23. Vigencia 2014/07/24. Antes decía: El Subcomité Técnico de Evaluación de Proyectos de cada zona metropolitana estará integrado de la siguiente manera:*
 
-I. El Secretario de Desarrollo Urbano y Obras Públicas, quien lo presidirá;
+*I. El Secretario de Desarrollo Urbano y Obras Públicas, quien lo presidirá;*
 
-II. Un representante del Comité de Planeación para el Desarrollo del Estado de Morelos (COPLADE) o su equivalente;
+*II. Un representante del Comité de Planeación para el Desarrollo del Estado de Morelos (COPLADE) o su equivalente;*
 
-III. El titular de la Comisión Estatal del Agua y Medio Ambiente;
+*III. El titular de la Comisión Estatal del Agua y Medio Ambiente;*
 
-IV. Los titulares de los Sistemas Operadores de Agua Potable y Saneamiento de los Municipios que integren la zona metropolitana de que se trate; y
+*IV. Los titulares de los Sistemas Operadores de Agua Potable y Saneamiento de los Municipios que integren la zona metropolitana de que se trate; y*
 
-V. Los titulares de las áreas de obras públicas y desarrollo urbano de los Municipios que integren la zona metropolitana de que se trate.
+*V. Los titulares de las áreas de obras públicas y desarrollo urbano de los Municipios que integren la zona metropolitana de que se trate.*
 
-Todos los integrantes del Subcomité Técnico tendrán derecho de voz y voto. Por cada integrante propietario se nombrará a un suplente, quien deberá estar debidamente acreditado y tendrá los mismos derechos de los titulares.
+*Todos los integrantes del Subcomité Técnico tendrán derecho de voz y voto. Por cada integrante propietario se nombrará a un suplente, quien deberá estar debidamente acreditado y tendrá los mismos derechos de los titulares.*
 
 ###### Artículo 14.
 

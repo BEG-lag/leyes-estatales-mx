@@ -6,10 +6,12 @@ jurisdiction: Sonora
 last_reform: '2024-04-18'
 articles: 120
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/8A6LVi1QkOTGNZMYzGiTOvSVACM_tU6.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-04-18'
 ---
 
 # Ley Para la Inclusión y Desarrollo de las Personas Con Discapacidad o en Situación de Discapacidad del Estado de Sonora
@@ -1350,11 +1352,11 @@ ARTÍCULO QUINTO.- La Dirección General de Transporte deberá dar cumplimiento 
 
 ARTÍCULO SEXTO.- El Ejecutivo del Estado publicará el Reglamento de la presente Ley a más tardar 120 días después de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-T R A N S I T O R I O DEL DECRETO 27
+**TRANSITORIO DEL DECRETO 27**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-T R A N S I T O R I O DEL DECRETO 107
+**TRANSITORIO DEL DECRETO 107**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -1368,15 +1370,15 @@ ARTÍCULO TERCERO.- El Instituto de Becas y Crédito Educativo del Estado de Son
 
 ARTÍCULO CUARTO.- Cualquier dependencia estatal que tenga a su cargo programas de becas o estímulos educativos a la fecha de publicación del presente Decreto, deberá reportarlos de inmediato a la dirección del Instituto de Becas y Crédito Educativo del Estado de Sonora y tendrá un máximo de 30 días naturales para transferir al referido Instituto los recursos correspondientes, así como los padrones de beneficiarios, a fin de dar cumplimiento a lo dispuesto en el artículo 38 de la Ley del Instituto de Becas y Crédito Educativo del Estado de Sonora, modificado en el presente Decreto. Procurando la atención adecuada y pertinente a los grupos vulnerables e integrantes de los pueblos indígenas en cuanto a becas y estímulos educativos.
 
-T R A N S I T O R I O DEL DECRETO 176
+**TRANSITORIO DEL DECRETO 176**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-T R A N S I T O R I O DEL DECRETO 170
+**TRANSITORIO DEL DECRETO 170**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Sonora.
 
-T R A N S I T O R I O DEL DECRETO 172
+**TRANSITORIO DEL DECRETO 172**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -1402,7 +1404,7 @@ Decreto 170; B.O No. 32 sección I, de fecha 18 de abril de 2024, que reforman l
 
 Decreto 172; B.O No. 32 sección I, de fecha 18 de abril de 2024, que Se REFORMAN las fracciones I y XXIV del artículo 55, la numeración del segundo artículo 55, y los artículos 104 y 105; y se ADICIONAN una fracción LII al artículo 4, los capítulos XXI y XXII, y los artículos 110, 111, 112, 113, 114, 115 y 116,117, 118 y 119.
 
-I N D I C E
+INDICE
 
 LEY PARA LA INCLUSIÓN Y DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD O EN SITUACIÓN DE DISCAPACIDAD
 

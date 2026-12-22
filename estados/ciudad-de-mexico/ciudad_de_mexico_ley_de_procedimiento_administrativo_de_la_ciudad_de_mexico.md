@@ -8,8 +8,16 @@ articles: 150
 source: https://www.congresocdmx.gob.mx/archivo-926698f8f4cf6d90af3c42527a7d8a0225d39cec.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2019-06-12'
+pending_reforms:
+- published: '2026-07-13'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-14'
+  articles:
+  - '39'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 13-07-2026 que este texto no incluye.
 ---
 
 # Ley de Procedimiento Administrativo de la Ciudad de México
@@ -124,13 +132,9 @@ La Secretaría de Administración y Finanzas de la Ciudad de México emitirá lo
 
 Una vez expedida la credencial, por parte del Instituto de Verificación Administrativa de la Ciudad de México, la persona verificadora podrá ejecutar las diligencias que le sean encomendadas.
 
-T Í T U L O S E G U N D O
+### TÍTULO SEGUNDO · DE LA EFICACIA Y EJECUTIVIDAD DEL ACTO ADMINISTRATIVO
 
-D E L A E F I C A C I A Y E J E C U T I V I D A D D E L A C T O A D M I N I S T R A T I V O
-
-C A P Í T U L O P R I M E R O
-
-D e l o s e l e m e n t o s y r e q u i s i t o s d e v a l i d e z d e l a c t o a d m i n i s t r a t i v o
+#### CAPÍTULO PRIMERO · De los elementos y requisitos de validez del acto administrativo
 
 ###### Artículo 6º.
 
@@ -178,7 +182,7 @@ Estos actos administrativos deberán contener, además, como requisitos de valid
 
 No surtirá ningún efecto y se tendrán por no realizadas las declaraciones, registros o revalidaciones cuando el particular reincida en falsedad para satisfacer una misma pretensión.
 
-C A P Í T U L O S E G U N D O D e l a e f i c a c i a y e j e c u t i v i d a d d e l a c t o a d m i n i s t r a t i v o
+#### CAPÍTULO SEGUNDO · De la eficacia y ejecutividad del acto administrativo
 
 ###### Artículo 8º.
 
@@ -308,9 +312,7 @@ En ningún caso el administrado estará obligado a pagar los gastos de ejecució
 
 El acto que ordene la clausura de un local o establecimiento, así como la ejecución subsidiaria y directa, podrá ser ejecutado por la autoridad competente, mediante el auxilio de la fuerza pública, previo cumplimiento del procedimiento establecido en las disposiciones legales aplicables o, en su defecto, del previsto en el Título Tercero de esta Ley.
 
-C A P Í T U L O T E R C E R O
-
-D e l a n u l i d a d , a n u l a b i l i d a d y r e v o c a c i ó n d e l a c t o a d m i n i s t r a t i v o
+#### CAPÍTULO TERCERO · De la nulidad, anulabilidad y revocación del acto administrativo
 
 ###### Artículo 24.
 
@@ -352,7 +354,7 @@ Cuando se haya generado algún derecho o beneficio al particular, no se podrá a
 
 Cuando se trate de actos favorables al interesado, la autoridad competente podrá ejercer su acción ante el Tribunal, dentro de los cinco años siguientes a la fecha en que haya sido notificada la resolución. En caso de que dichos actos tengan efectos de tracto sucesivo, la autoridad competente podrá demandar la nulidad, en cualquier momento, pero la sentencia que el órgano jurisdiccional administrativo dicte, sólo podrá retrotraer sus efectos hasta los cinco años anteriores a la presentación de la demanda.
 
-C A P Í T U L O C U A R T O D e l a e x t i n c i ó n d e l a c t o a d m i n i s t r a t i v o
+#### CAPÍTULO CUARTO · De la extinción del acto administrativo
 
 ###### Artículo 29.
 
@@ -370,9 +372,9 @@ V. La revocación, por cuestiones supervenientes de oportunidad o interés públ
 
 VI. La conclusión de su vigencia.
 
-T Í T U L O T E R C E R O D E L P R O C E D I M I E N T O A D M I N I S T R A T I V O
+### TÍTULO TERCERO · DEL PROCEDIMIENTO ADMINISTRATIVO
 
-C A P Í T U L O P R I M E R O D i s p o s i c i o n e s G e n e r a l e s
+#### CAPÍTULO PRIMERO · Disposiciones Generales
 
 ###### Artículo 30.
 
@@ -456,7 +458,7 @@ X. Salvo que en otra disposición legal o administrativa de carácter general se
 
 XI. Dictar resolución expresa en los procedimientos iniciados de oficio, cuya instrucción y resolución afecte a terceros, debiendo emitirla dentro del plazo fijado por esta Ley o por los ordenamientos jurídicos aplicables.
 
-C A P Í T U L O S E G U N D O D e l o s i n t e r e s a d o s
+#### CAPÍTULO SEGUNDO · De los interesados
 
 ###### Artículo 40.
 
@@ -474,9 +476,7 @@ Sin perjuicio de lo dispuesto en el artículo anterior, el interesado o su repre
 
 Cuando en un procedimiento existan varios interesados, las actuaciones se entenderán con el representante común, que al efecto haya sido designado; y en su defecto, con el que figure en primer término.
 
-C A P Í T U L O T E R C E R O
-
-D e l p r o c e d i m i e n t o y s u s f o r m a l i d a d e s
+#### CAPÍTULO TERCERO · Del procedimiento y sus formalidades
 
 ###### Artículo 44.
 
@@ -598,7 +598,7 @@ II. Ordenar a quienes no guarden el debido orden y respeto, desalojar la oficina
 
 III. Solicitar el auxilio de la fuerza pública.
 
-C A P Í T U L O C U A R T O D e l o s i m p e d i m e n t o s , e x c u s a s y r e c u s a c i o n e s
+#### CAPÍTULO CUARTO · De los impedimentos, excusas y recusaciones
 
 ###### Artículo 60.
 
@@ -672,7 +672,7 @@ En los casos en que se esté conociendo de algún impedimento, los términos con
 
 Contra las resoluciones pronunciadas en materia de impedimentos, excusas y recusaciones no procederá recurso alguno.
 
-C A P Í T U L O Q U I N T O D e l o s t é r m i n o s y n o t i f i c a c i o n e s
+#### CAPÍTULO QUINTO · De los términos y notificaciones
 
 ###### Artículo 71.
 
@@ -786,7 +786,7 @@ Las notificaciones irregularmente practicadas surtirán efectos a partir de la f
 
 Toda notificación, con excepción de la que se haga por edictos, deberá contener el texto íntegro del acto administrativo, el fundamento legal en que se apoye, el recurso administrativo que proceda, así como el órgano ante el cual tendrá que interponerse y el término para hacer valer dicho recurso.
 
-C A P Í T U L O S E X T O D e l o s i n c i d e n t e s
+#### CAPÍTULO SEXTO · De los incidentes
 
 ###### Artículo 85.
 
@@ -798,7 +798,7 @@ Los incidentes se tramitarán por escrito dentro de los cinco días siguientes a
 
 Los incidentes para que se resuelvan conjuntamente con el principal deberán hacerse valer antes de la celebración de la audiencia; los que surgieran después de la audiencia se podrán hacer valer en vía de recurso de inconformidad.
 
-C A P Í T U L O S É P T I M O D e l a c o n c l u s i ó n d e l p r o c e d i m i e n t o a d m i n i s t r a t i v o
+#### CAPÍTULO SÉPTIMO · De la conclusión del procedimiento administrativo
 
 ###### Artículo 87.
 
@@ -886,7 +886,7 @@ La caducidad no producirá por sí misma la prescripción de las acciones del pa
 
 Contra la resolución que declare la caducidad del procedimiento administrativo procederá el recurso de inconformidad previsto en el Título Cuarto de esta Ley.
 
-C A P Í T U L O O C T A V O D e l a s v i s i t a s d e v e r i f i c a c i ó n
+#### CAPÍTULO OCTAVO · De las visitas de verificación
 
 ###### Artículo 97.
 
@@ -1044,7 +1044,7 @@ También podrán solicitar la custodia del folio real del predio de manera funda
 
 La delimitación de la competencia de verificación administrativa en materia de desarrollo urbano, se realizará de conformidad con los actos administrativos que emitan las autoridades del Gobierno de la Ciudad de México, en el ejercicio de su competencia y obligatoriamente coordinada con las Alcaldías. En los demás casos, será competencia exclusiva de las Alcaldías, la realización, substanciación y calificación de dicha visita.
 
-C A P Í T U L O N O V E N O D e l a s m e d i d a s c a u t e l a r e s y d e s e g u r i d a d
+#### CAPÍTULO NOVENO · De las medidas cautelares y de seguridad
 
 ###### Artículo 106.
 
@@ -1054,9 +1054,9 @@ Se consideran medidas cautelares y de seguridad las disposiciones que dicte la a
 
 Las autoridades administrativas con base en los resultados de la visita de verificación o del informe de la misma, podrán dictar medidas de seguridad para corregir las irregularidades que se hubiesen encontrado, notificándolas al interesado y otorgándole un plazo adecuado para su realización. Dichas medidas tendrán la duración estrictamente necesaria para la corrección de las irregularidades respectivas.
 
-T Í T U L O C U A R T O D E L R E C U R S O D E I N C O N F O R M I D A D
+### TÍTULO CUARTO · DEL RECURSO DE INCONFORMIDAD
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 108.
 
@@ -1216,9 +1216,9 @@ No se podrán anular, revocar o modificar los actos o resoluciones administrativ
 
 Contra la resolución que recaiga al recurso de inconformidad procede el juicio de nulidad ante el Tribunal.
 
-T Í T U L O Q U I N T O D E L A S S A N C I O N E S A D M I N I S T R A T I V A S
+### TÍTULO QUINTO · DE LAS SANCIONES ADMINISTRATIVAS
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 129.
 
@@ -1322,19 +1322,19 @@ Recinto de la Asamblea de Representantes del Distrito Federal, a los veintidós 
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los catorce días del mes de diciembre de mil novecientos noventa y cinco.- Ernesto Zedillo Ponce de León.- Rúbrica.- El Jefe del Departamento del Distrito Federal, Oscar Espinosa Villarreal.- Rúbrica
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE PROCEDIMIENTO ADMINISTRATIVO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 29 DE ENERO DE 2004.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE PROCEDIMIENTO ADMINISTRATIVO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 29 DE ENERO DE 2004.**
 
 PRIMERO. El presente decreto entrará en vigor al siguiente día de su publicación en la Gaceta Oficial del Distrito Federal.
 
 SEGUNDO. Para la aplicación de la firma electrónica mencionada en los artículos 6, fracción VI, y 33 de la presente Ley, el Jefe de Gobierno emitirá las normas que deberán observar las dependencias, órganos político administrativos en cada demarcación territorial, órganos desconcentrados y entidades paraestatales que componen la Administración Pública del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN, REFORMAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE PROCEDIMIENTO ADMINISTRATIVO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 29 DE ENERO DE 2004.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN, REFORMAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE PROCEDIMIENTO ADMINISTRATIVO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 29 DE ENERO DE 2004.**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación.
 
 SEGUNDO. Los procedimientos iniciados con anterioridad a la presente publicación, continuaran su proceso con base en la normatividad que les dio inicio.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE PROCEDIMIENTO ADMINISTRATIVO DEL DISTRITO FEDERAL Y SE DEROGA EL ARTÍCULO 97 DE LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 7 DE JUNIO DE 2006.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE PROCEDIMIENTO ADMINISTRATIVO DEL DISTRITO FEDERAL Y SE DEROGA EL ARTÍCULO 97 DE LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 7 DE JUNIO DE 2006.**
 
 PRIMERO. El Presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -1342,11 +1342,11 @@ SEGUNDO. Los trámites que se encuentren en proceso de afirmativa ficta ante las
 
 TERCERO. Publíquese en la Gaceta Oficial del Distrito Federal y para su mayor difusión en el Diario Oficial de la Federación.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA EL PÁRRAFO SEGUNDO DEL ARTÍCULO 71 DE LA LEY DE PROCEDIMIENTO ADMINISTRATIVO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 26 DE JUNIO DE 2006.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA EL PÁRRAFO SEGUNDO DEL ARTÍCULO 71 DE LA LEY DE PROCEDIMIENTO ADMINISTRATIVO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 26 DE JUNIO DE 2006.**
 
 ÚNICO. El presente decreto entrará en vigor al siguiente día de su publicación en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA LEY PARA EL FUNCIONAMIENTO DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL Y SE REFORMA LA LEY DE PROCEDIMIENTO ADMINISTRATIVO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 07 DE ENERO DE 2008.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA LEY PARA EL FUNCIONAMIENTO DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL Y SE REFORMA LA LEY DE PROCEDIMIENTO ADMINISTRATIVO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 07 DE ENERO DE 2008.**
 
 PRIMERO. Remítase al ciudadano Jefe de Gobierno del Distrito Federal para su debida publicación en la Gaceta Oficial del Distrito federal y para su mayor difusión en el Diario Oficial de la Federación.
 
@@ -1356,7 +1356,7 @@ TERCERO. Los procedimientos administrativos que se hayan iniciado con anteriorid
 
 CUARTO. El ciudadano Jefe de Gobierno del Distrito Federal deberá de hacer las modificaciones al Reglamento de Verificación Administrativa para el Distrito Federal en un plazo que no exceda de 30 días naturales.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE EXPIDE LA LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL; SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL; SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE PROCEDIMIENTO ADMINISTRATIVO DEL DISTRITO FEDERAL; SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS EN EL DISTRITO FEDERAL Y SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE PROTECCIÓN CIVIL PARA EL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 26 DE ENERO DE 2009
+**TRANSITORIOS DEL DECRETO POR EL QUE SE EXPIDE LA LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL; SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL; SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE PROCEDIMIENTO ADMINISTRATIVO DEL DISTRITO FEDERAL; SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS EN EL DISTRITO FEDERAL Y SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE PROTECCIÓN CIVIL PARA EL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 26 DE ENERO DE 2009**
 
 PRIMERO. Publíquese en el Gaceta Oficial del Distrito Federal y para su mayor difusión en el Diario Oficial de la Federación.
 
@@ -1388,25 +1388,25 @@ OCTAVO. Los procedimientos iniciados con anterioridad a la entrada en vigor del 
 
 NOVENO. Los establecimientos mercantiles que actualmente para su funcionamiento cuentan con licencia de funcionamiento ya sea tipo “A”, o tipo “B” y requieran de Licencia de Funcionamiento ordinaria o especial según corresponda, al momento de la revalidación se les sustituirá por el tipo de licencia según atañe.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE PROCEDIMIENTO ADMINISTRATIVO DEL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 13 DE ABRIL DEL 2009.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE PROCEDIMIENTO ADMINISTRATIVO DEL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 13 DE ABRIL DEL 2009.**
 
 PRIMERO.- El presente decreto iniciará su vigencia a partir del día siguiente de su publicación.
 
 SEGUNDO.- Se deroga toda disposición que se oponga al presente decreto.
 
-TRANSITORIOS DEL DECRETO QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE PROCEDIMIENTO ADMINISTRATIVO DEL DISTRITO FEDERAL, DE LA LEY DE ADQUISICIONES DEL DISTRITO FEDERAL Y DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 7 DE ABRIL DE 2011.
+**TRANSITORIOS DEL DECRETO QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE PROCEDIMIENTO ADMINISTRATIVO DEL DISTRITO FEDERAL, DE LA LEY DE ADQUISICIONES DEL DISTRITO FEDERAL Y DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 7 DE ABRIL DE 2011.**
 
 PRIMERO: El presente Decreto entrará en vigor al día siguiente de su publicación.
 
 SEGUNDO: Publíquese en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL PUBLICADO EN LA GACETA OFICIAL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 45 Y SE DEROGA EL ARTÍCULO 105 BIS DE LA LEY DE PROCEDIMIENTO ADMINISTRATIVO DEL DISTRITO FEDERAL, DEL DISTRITO FEDERAL EL 5 DE ABRIL DE 2012.
+**TRANSITORIOS DEL PUBLICADO EN LA GACETA OFICIAL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 45 Y SE DEROGA EL ARTÍCULO 105 BIS DE LA LEY DE PROCEDIMIENTO ADMINISTRATIVO DEL DISTRITO FEDERAL, DEL DISTRITO FEDERAL EL 5 DE ABRIL DE 2012.**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación.
 
 SEGUNDO.- Publíquese en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal.
 
@@ -1416,7 +1416,7 @@ TERCERO.- Las reformas contenidas en el presente decreto no se aplicarán de man
 
 CUARTO.- Las referencias que se hagan del salario mínimo en las normas locales vigentes, incluso en aquellas pendientes de publicar o de entrar en vigor, se entenderán hechas a la Unidad de Cuenta de la Ciudad de México, a partir de la entrada en vigor del presente Decreto.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE PROCEDIMIENTO ADMINISTRATIVO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 17 DE NOVIEMBRE DE 2017.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE PROCEDIMIENTO ADMINISTRATIVO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 17 DE NOVIEMBRE DE 2017.**
 
 PRIMERO.- Publíquese el presente Decreto en la Gaceta Oficial del Distrito Federal; y para su mayor difusión publíquese en el Diario Oficial de la Federación.
 
@@ -1430,7 +1430,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los trece del mes de noviembre del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, HIRAM ALMEIDA ESTRADA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE PROCEDIMIENTO ADMINISTRATIVO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 26 DE FEBRERO DE 2018.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE PROCEDIMIENTO ADMINISTRATIVO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 26 DE FEBRERO DE 2018.**
 
 PRIMERO. - Las autoridades administrativas tendrán un plazo de 180 días para adecuar sus procedimientos a la aplicación de la notificación electrónica y estrado electrónico.
 
@@ -1446,7 +1446,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los veintiun días del mes de febrero del año dos mil dieciocho.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 2, 4, 5 BIS, 10, 14 BIS, 17, 19 BIS, 32, 39, 56, 57, 71, 90, 97, 98, 99, 100, 101, 102, 103, 104, 105, Y SE ADICIONAN LOS ARTÍCULOS 105 BIS, 105 TER, 105 QUATER Y 138 DE LA LEY DE PROCEDIMIENTO ADMINISTRATIVO DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 12 DE JUNIO DE 2019
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 2, 4, 5 BIS, 10, 14 BIS, 17, 19 BIS, 32, 39, 56, 57, 71, 90, 97, 98, 99, 100, 101, 102, 103, 104, 105, Y SE ADICIONAN LOS ARTÍCULOS 105 BIS, 105 TER, 105 QUATER Y 138 DE LA LEY DE PROCEDIMIENTO ADMINISTRATIVO DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 12 DE JUNIO DE 2019**
 
 PRIMERO. – Publíquese el presente Decreto en la Gaceta Oficial de la Ciudad de México.
 

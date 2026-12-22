@@ -4,15 +4,13 @@ slug: aguascalientes_ley_de_voluntad_anticipada_para_el_estado_de_aguascalientes
 kind: ley
 jurisdiction: Aguascalientes
 last_reform: '2009-04-20'
-articles: 46
+articles: 47
 source: https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/260
 publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2009-04-20'
 ---
 
 # Ley de Voluntad Anticipada para el Estado de Aguascalientes
@@ -83,7 +81,9 @@ Ningún solicitante, profesional o personal de salud que haya actuado en concord
 
 #### CAPITULO II · De los Requisitos del Documento de Voluntad Anticipada
 
-Artículo 7°,- El Documento de Voluntad Anticipada podrá suscribirlo:
+###### Artículo 7°.
+
+El Documento de Voluntad Anticipada podrá suscribirlo:
 
 I. Cualquier persona con capacidad de ejercicio;
 

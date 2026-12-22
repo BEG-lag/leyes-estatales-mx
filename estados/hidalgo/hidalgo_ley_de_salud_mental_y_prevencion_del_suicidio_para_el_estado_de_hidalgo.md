@@ -8,8 +8,15 @@ articles: 43
 source: https://www.congreso-hidalgo.gob.mx/biblioteca_legislativa/leyes_cintillo/Ley%20de%20Salud%20Mental%20y%20Prevencion%20del%20Suicidio%20para%20el%20Estado%20de%20Hidalgo.docx
 publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2026-08-06'
+pending_reforms:
+- published: '2026-12-11'
+  gazette: Periódico Oficial del Estado de Hidalgo
+  decree: '765'
+  articles:
+  - '4'
 ---
 
 # Ley de Salud Mental y Prevención del Suicidio para el Estado de Hidalgo
@@ -426,7 +433,7 @@ Contra actos y resoluciones de la autoridad sanitaria, los interesados podrán i
 
 El ejercicio de la facultad para imponer sanciones administrativas previstas en esta Ley, prescribirá en el término de cinco años, conforme a las disposiciones contenidas en la Ley Estatal de Procedimiento Administrativo.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. La presente Ley entrará en vigor al día hábil siguiente a su publicación en el Periódico Oficial del Estado de Hidalgo.
 

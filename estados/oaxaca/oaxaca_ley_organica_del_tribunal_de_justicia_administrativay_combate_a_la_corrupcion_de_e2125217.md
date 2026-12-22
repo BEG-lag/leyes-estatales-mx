@@ -1,5 +1,5 @@
 ---
-title: Ley Orgánica del Tribunal de Justicia Administrativay Combate a la Corrupción del Estado de Oaxaca
+title: Ley Orgánica del Tribunal de Justicia Administrativa y Combate a la Corrupción del Estado de Oaxaca
 slug: oaxaca_ley_organica_del_tribunal_de_justicia_administrativay_combate_a_la_corrupcion_de_e2125217
 kind: ley
 jurisdiction: Oaxaca
@@ -10,9 +10,10 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-11-12'
 ---
 
-# Ley Orgánica del Tribunal de Justicia Administrativay Combate a la Corrupción del Estado de Oaxaca
+# Ley Orgánica del Tribunal de Justicia Administrativa y Combate a la Corrupción del Estado de Oaxaca
 
 ### TÍTULO PRIMERO · DEL TRIBUNAL
 

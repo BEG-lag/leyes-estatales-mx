@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-07-28'
 ---
 
 # Código de la Administración Pública de Yucatán
@@ -2844,7 +2845,7 @@ el 30 de Septiembre de 2011
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 2; 5; 6; el primer párrafo del artículo 13; las fracciones VI, VII, XI, XII, XIII y XIV, adicionándose las fracciones XV y XVI, recorriéndose la actual fracción XIV para quedar como fracción XVI del artículo 14; se reforman los artículos 15; 18; 20; las fracciones VI y VII, y se adicionan las fracciones VIII, IX, X, XI y XII del artículo 21; se reforma la fracción XII, XVIII y XIX, se adiciona la fracción XX, y se reforma el segundo párrafo del artículo 22; se reforma el segundo párrafo del artículo 23; se reforman los artículos 24 y 25; se reforman las fracciones XV, XVII y XVIII, y se adicionan las fracciones XIX, XX, XXI, XXII y XXIII, recorriéndose la actual fracción XVIII para quedar como fracción XXIII del artículo 27; se reforman las fracciones XV, XVIII y XX, y se deroga la fracción XXII del artículo 30; se reforman las fracciones XVI y XVII, y se adicionan las fracciones XVIII y XIX al artículo 31; se reforman las fracciones II, VIII, XVIII, XXV y XXVI, y se adicionan las fracciones XXVII, XXVIII, XXIX y XXX al artículo 32; se reforma la fracción XXVI, y se adicionan las fracciones XXVII y XXVIII al artículo 33; se reforman las fracciones XXIII, XXIV y XXV, y se adiciona la fracción XXVI al artículo 34; se reforman las fracciones IX, XXI y XXII, y se adiciona la fracción XXIII al artículo 35; se reforman las fracciones I, II, III, XII, XVI, XX, XXI, XXII, XXXI, XXXVI, XLI, XLII y XLIII, se derogan las fracciones VII, XXXII, XXXIII y XXXIV, así como se adiciona la fracción XLIV al artículo 36; se reforman las fracciones I, XVII y XVIII, y se derogan las fracciones III, VII, VIII, X, XV y XIX del artículo 38; se reforman las fracciones XIV y XV, y se adiciona la fracción XVI al artículo 39; en el Libro Segundo denominado “De la Administración Pública Centralizada”, en el Título IV denominado “De la Competencia de las Dependencias”, se reforma su Capítulo XII denominándose: “De la Fiscalía General del Estado de Yucatán”; se reforma el artículo 41; se reforman las fracciones I, III, XI, y XIX del artículo 42; se reforma la fracción IX del artículo 45; se reforman las fracciones I, II, III, XVIII y XIX, y se adicionan las fracciones XX, XXI, XXII, XXIII, XXIV y XXV del artículo 46; se reforman las fracciones VII y VIII del artículo 47 Bis; se adiciona el artículo 47 Ter; se reforman los artículos 48 y 50, se reforman los párrafos primero y tercero del artículo 51; en el Libro Tercero denominado “De la Administración Pública Paraestatal”, se reforma el nombre de su Título II denominándose: “De los Organismos Públicos Descentralizados”; se reforma el primer párrafo del artículo 66; se reforma el primer párrafo del artículo 67; se reforma el artículo 68; se adiciona el artículo 68 Bis; se reforman los artículos 71; 72 y 74; se reforman las fracciones VII, IX y X, y se adiciona la fracción XI al artículo 76; se reforma el artículo 77; se derogan los artículos 78; 79; 80 y 81; se reforman los artículos 93 y 111; se reforman las fracciones VII, X, XI y XII, y se adicionan las fracciones XIII y XIV al artículo 115; se reforma el primer párrafo y la fracción IV del artículo 116; se reforman los artículos 117 y 118; en el Libro Tercero denominado “De la Administración Pública Paraestatal” en su Título V denominado “Del Desarrollo y Operación de las Entidades Paraestatales”, se adiciona un Capítulo X denominándose “Del Registro de las Entidades Paraestatales”, conteniendo los artículos del 124 al 127, todos del Código de la Administración Pública de Yucatán, para quedar como siguen:
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 ARTÍCULO PRIMERO.- Este Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán, a excepción de las disposiciones relativas a la Secretaría de la Cultura y las Artes, las cuales entrarán en vigor a partir del primer día del mes de enero del año dos mil doce.
 
@@ -2900,7 +2901,7 @@ el 5 de Diciembre de 2012
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 9; 10; 11; se reforma el primer párrafo y se deroga el segundo párrafo del artículo 15; se reforma el artículo 18; se reforma el Capítulo Único denominado “De las Facultades y Atribuciones” del Título I del Libro Segundo para quedar como “De las Atribuciones”; se reforma el artículo 20; se reforman las fracciones I, II, III, IV, VI, se deroga la fracción VII, se reforman las fracciones VIII, IX, X, XI, y XII, se adicionan las fracciones XIII, XIV, XV y XVI del artículo 21; se reforma la fracción II, se derogan las fracciones IV y V, se reforman las fracciones VIII y XV, y se deroga la fracción XVIII del artículo 22; se reforma el artículo 25; se reforman las fracciones VI, XXII y XXIII, se adicionan las fracciones XXIV y XXV, recorriéndose la numeración de la actual fracción XXIII para pasar a ser la XXV del artículo 27; se reforma el artículo 28; se reforman las fracciones XXX y XXXI, y se adiciona la fracción XXXII del artículo 30; se reforma el Capítulo II denominado “De la Oficialía Mayor” del Título IV del Libro Segundo, para quedar “De la Secretaría de Administración y Finanzas”; se reforma el primer párrafo, las fracciones II, III, IV, VII, XVIII y XIX, se adicionan las fracciones XX, XXI, XXII, XXIII, XXIV, XXV, XXVI, XXVII, XXVIII, XXIX, XXX, XXXI, XXXII, XXXIII, XXXIV, XXXV, XXXVI y XXXVII del artículo 31; se derogan los Capítulos IV denominado “De la Secretaría de Hacienda” y V denominado “De la Secretaría de Planeación y Presupuesto” del Título IV del Libro Segundo; se derogan los artículos 33 y 34; se reforma el Capítulo VIII denominado “De la Secretaría de Política Comunitaria y Social” del Título IV del Libro Segundo, para quedar “De la Secretaría de Desarrollo Social”; se reforma el primer párrafo, las fracciones I, III, IV, VI, IX, XI, XII, XIII, XIV, XV, se adicionan las fracciones XVI y XVII del artículo 37; se reforman las fracciones II, XIII, XVII, XVIII y XIX del artículo 38; se reforma la fracción XVI del artículo 42; se reforma el Capítulo XV denominado “De la Secretaría de Fomento Agropecuario y Pesquero” del Título IV del Libro Segundo, para quedar “De la Secretaría de Desarrollo Rural”; se reforma el primer párrafo, las fracciones I, II, III, V, VI, VII, IX, X, XI, XII, XIV, XV, XVI, XVII, XVIII, XX, XXI, XXII, XXIV, XXV y XXVI, y se adicionan las fracciones XXVII, XXVIII y XXIX del artículo 44; se reforma la fracción X del artículo 46; se deroga el Capítulo XVIII denominado “De la Coordinación General de Comunicación Social” del Título IV del Libro Segundo; se deroga el artículo 47; se reforma la fracción XIII del artículo 47 bis; se adiciona un Capítulo XX denominado “De la Secretaría de la Cultura y las Artes” al Título IV del Libro Segundo, conteniendo el artículo 47 Ter vigente; se reforman los artículos 50; 62; 70; 90; 91; 95; 105; 107; 110, y 111; se reforman las fracciones IV, VIII, X, XII, XIII y XIV, y se adiciona la fracción XV del artículo 115; se reforma el artículo 123; se reforman los párrafos primero y segundo del artículo 124, y se reforma la fracción V del artículo 125; todos del Código de la Administración Pública de Yucatán, para quedar como sigue:
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 ARTÍCULO PRIMERO.- Este Decreto entrará en vigor el día 1 de enero del año 2013, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán, con excepción de los artículos transitorios séptimo y vigésimo segundo, que entrarán en vigor el día siguiente al de su publicación.
 
@@ -3235,8 +3236,6 @@ El Consejo Forestal del Estado de Yucatán deberá expedir su reglamento interno
 DADO EN LA SEDE DEL RECINTO DEL PODER LEGISLATIVO EN LA CIUDAD DE MÉRIDA, YUCATÁN, ESTADOS UNIDOS MEXICANOS A LOS CATORCE DÍAS DEL MES DE MARZO DEL AÑO DOS MIL DIECISIETE. PRESIDENTE DIPUTADO DANIEL JESÚS GRANJA PENICHE.- SECRETARIO DIPUTADO RAMIRO MOISÉS RODRÍGUEZ BRICEÑO.- SECRETARIA DIPUTADA VERÓNICA NOEMÍ CAMINO FARJAT.- RÚBRICAS.”
 
 Y, por tanto, mando se imprima, publique y circule para su conocimiento y debido cumplimiento.
-
-}
 
 Se expide este decreto en la sede del Poder Ejecutivo, en Mérida, a 14 de marzo de 2017.
 
@@ -3616,7 +3615,7 @@ Artículo Tercero. Se reforma el párrafo primero del artículo 28; se reforman 
 
 Artículo Cuarto. Se reforma el párrafo primero del artículo 14 del Código de la Administración Pública de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s:**
+**Transitorio s:**
 
 Entrada en vigor
 
@@ -4608,7 +4607,7 @@ Por el que se modifica el Código de la Administración Pública de Yucatán, en
 
 Artículo único. Se reforman las fracciones VIII, IX y X del artículo 22, la fracción XLII del artículo 36, la denominación del Capítulo VIII para quedar como “De la Secretaría de Bienestar” correspondiente al Título IV del Libro Segundo, el artículo 37, la denominación del Capítulo IX para quedar como “De la Secretaría de Infraestructura para el Bienestar” correspondiente al Título IV del Libro Segundo; se reforman el primer párrafo y las fracciones III, VII, VIII, X, XV, XVIII, XIX, y se adicionan las fracciones XX y XXI del artículo 38; se reforman la denominación del Capítulo X para quedar como “De la Secretaría de las Juventudes” correspondiente al Título IV del Libro Segundo, el artículo 39 y el artículo 71, todos del Código de la Administración Pública de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor
 
@@ -4684,7 +4683,7 @@ Por el que se modifica el Código de la Administración Pública de Yucatán, en
 
 Artículo único. Se reforman las fracciones XIII y XVIII del artículo 22; las fracciones I, II, IV, VII, IX, XII, XIII, XVII, XXII, XXVIII, XXIX, XXX, XXXII, XXXIII, XXXIV, XXXVI, XLII, XLIII y XLIV del artículo 36; se adicionan las fracciones XLV, XLVI, XLVII y XLVIII al artículo 36; se reforma la denominación del capítulo XIII del título IV del libro segundo para pasar a ser “De la Secretaría de Economía y Trabajo”, se reforman el párrafo primero y las fracciones V y XI del artículo 42; se deroga la fracción XIV del artículo 42; se adicionan las fracciones XVI y XX al artículo 42; se reforman las fracciones XXX, XXXVIII y XXXIX del artículo 42; se adicionan las fracciones XL, XLI, XLII, XLIII, XLIV, XLV, XLVI, XLVII, XLVIII y XLIX al artículo 42; se reforma la denominación del capítulo XVIII del título IV del libro segundo para pasar a ser “De la Secretaría de Ciencia, Humanidades, Tecnología e Innovación” y el artículo 47, todos del Código de la Administración Pública de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Primero. Entrada en vigor
 
@@ -4770,7 +4769,7 @@ Artículo primero. Se reforma el artículo 10 del Código de la Administración 
 
 Artículo segundo. Se reforman los párrafos segundo y cuarto del artículo 80 de la Ley de Gobierno de los Municipios del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Primero. Entrada en vigor.
 
@@ -4826,7 +4825,7 @@ Artículo décimo. Se reforma la fracción XX del artículo 25 de la Ley Orgáni
 
 Artículo décimo primero. Se reforma el párrafo segundo del artículo 22 de la Ley de Bienestar Energético para el Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor
 

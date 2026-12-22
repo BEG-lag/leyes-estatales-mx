@@ -8,7 +8,7 @@ articles: 83
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20sobre%20los%20Derechos%20y%20el%20Desarrollo%20de%20los%20Pueblos%20y%20las%20Comunidades%20Ind%C3%ADgenas%20del%20Estado%20de%20Jalisco-080726.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2019-10-19'
 ---
@@ -769,35 +769,35 @@ NOVENO. Si para la fecha de entrada en vigencia de esta Ley, el Estado y los mun
 
 DECIMO. El titular del Poder Ejecutivo Estatal dispondrá que el presente decreto, se traduzca a las lenguas de los pueblos indígenas del Estado y ordenará su difusión en sus comunidades.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 22132/LVIII/07
+**ARTÍCULO TRANSITORIO DEL DECRETO 22132/LVIII/07**
 
 ÚNICO. El presente decreto entrará en vigor el día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
-ARTÍCULO TRANSITORIOS DEL DECRETO 24100/LIX/12
+**ARTÍCULO TRANSITORIOS DEL DECRETO 24100/LIX/12**
 
 ÚNICO. El presente decreto entrará en vigor el día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 25794/LXI/16
+**ARTÍCULO TRANSITORIO DEL DECRETO 25794/LXI/16**
 
 ARTÍCULO ÚNICO. El presente decreto entrará en vigor el día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 25837/LXI/16
+**ARTÍCULO TRANSITORIO DEL DECRETO 25837/LXI/16**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 26383/LXI/17
+**ARTÍCULO TRANSITORIO DEL DECRETO 26383/LXI/17**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
-ARTÍCULO TRANSITORIO DEL DECRETO 27290/LXII/19
+**ARTÍCULO TRANSITORIO DEL DECRETO 27290/LXII/19**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 27359/LXII/19
+**ARTÍCULO TRANSITORIO DEL DECRETO 27359/LXII/19**
 
 ÚNICO. El presente decreto entrará en vigor el día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27362/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27362/LXII/19**
 
 PRIMERO. El presente decreto entrará en vigor el día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

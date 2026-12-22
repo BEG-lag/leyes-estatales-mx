@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-10'
 ---
 
 # Ley de Ingresos del Municipio de Lázaro Cárdenas, del Estado de Quintana Roo, para el Ejercicio Fiscal 2026
@@ -397,6 +398,8 @@ SUBVENCIONES, Y PENSIONES Y JUBILACIONES
 95 Pensiones y Jubilaciones 0
 
 Transferencias del Fondo Mexicano del Petróleo para la
+
+97 0
 
 Estabilización y el Desarrollo
 

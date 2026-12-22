@@ -3,9 +3,10 @@ title: Ley Estatal de Apoyos a Jefas de Familia
 slug: morelos_ley_estatal_de_apoyos_a_jefas_de_familia
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-30'
+last_reform: '2019-04-10'
 articles: 26
 source: https://marcojuridico.morelos.gob.mx/documentos/2776/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
 audit: publicado
@@ -55,13 +56,13 @@ V. Las políticas públicas compensatorias para contrarrestar la vulnerabilidad 
 
 *REFORMA VIGENTE.- Reformado por artículo décimo del Decreto No. 14, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5695 Alcance, de fecha 2019/04/10. Vigencia 2019/04/11. Antes decía: Son principios rectores de la presente Ley:*
 
-I. La igualdad de oportunidades para todas las mujeres jefas de familia,
+*I. La igualdad de oportunidades para todas las mujeres jefas de familia,*
 
-II. El bienestar físico y mental de las jefas de familia y sus beneficiarios,
+*II. El bienestar físico y mental de las jefas de familia y sus beneficiarios,*
 
-III. La integración de las jefas de familia a la vida económica y social sin discriminación ni exclusión, y
+*III. La integración de las jefas de familia a la vida económica y social sin discriminación ni exclusión, y*
 
-IV. Las políticas públicas compensatorias para contrarrestar la vulnerabilidad económica y social de las jefas de familia.
+*IV. Las políticas públicas compensatorias para contrarrestar la vulnerabilidad económica y social de las jefas de familia.*
 
 #### CAPÍTULO II · DE LOS DERECHOS DE LAS JEFAS DE FAMILIA
 

@@ -4,15 +4,13 @@ slug: campeche_ley_organica_del_instituto_campechano
 kind: ley
 jurisdiction: Campeche
 last_reform: '2009-12-23'
-articles: 124
+articles: 125
 source: https://legislacion.congresocam.gob.mx/~documents/leyes/ley-organica-del-instituto-campechano/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2009-12-23'
 ---
 
 # Ley Orgánica del Instituto Campechano
@@ -1085,7 +1083,11 @@ III. Los demás bienes inmuebles que adquiera en el futuro;
 
 IV. Los bienes muebles, equipos y semovientes con que cuenta en la actualidad el Instituto Campechano y los que adquiera en el futuro; y
 
-V. Los ingresos que perciba derivados de cualesquiera otros servicios que preste a la colectividad. Artículo. 121.- Los ingresos del Instituto y los bienes de su propiedad no estarán sujetos al pago de impuestos o derechos estatales; tampoco estarán gravados los actos, contratos y registros en que él intervenga, si el pago de los impuestos, conforme a la ley respectiva, debiesen estar a cargo del Instituto.
+V. Los ingresos que perciba derivados de cualesquiera otros servicios que preste a la colectividad.
+
+###### Artículo 121.
+
+Los ingresos del Instituto y los bienes de su propiedad no estarán sujetos al pago de impuestos o derechos estatales; tampoco estarán gravados los actos, contratos y registros en que él intervenga, si el pago de los impuestos, conforme a la ley respectiva, debiesen estar a cargo del Instituto.
 
 ###### Artículo 122.
 

@@ -4,15 +4,13 @@ slug: tlaxcala_ley_del_servicio_profesional_de_carrera_policial_del_estado_de_tl
 kind: ley
 jurisdiction: Tlaxcala
 last_reform: '2025-03-03'
-articles: 77
+articles: 79
 source: https://congresodetlaxcala.gob.mx/archivo/leyes2020/doc/95_Ley_del_Servici.docx
 publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 2
-  duplicated: 0
+congress_last_reform: '2025-03-03'
 ---
 
 # Ley del Servicio Profesional de Carrera Policial del Estado de Tlaxcala y sus Municipios
@@ -185,7 +183,7 @@ II. Guardar secrecía de los asuntos que conozcan por razón del desempeño de s
 
 III. Prestar auxilio a las personas que lo requieran, se encuentren amenazadas por algún peligro o que hayan sido víctimas u ofendidos de algún delito, así como brindar protección a sus bienes y derechos. Su actuación será congruente, oportuna y proporcional al hecho.
 
-Tratándose de las mujeres, adolescentes, niñas y niños víctimas, el auxilio se prestará con perspectiva de género y con la debida diligencia, lo cual implica actuar oportunamente y salvaguardando en todo momento su seguridad, para evitar el contacto del o las personas agresoras. Las acciones para su resguardo y protección se implementarán de conformidad con la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia y el Código Nacional de Procedimientos Penales;
+Tratándose de las mujeres, adolescentes, niñas y niños víctimas, el auxilio se prestará con perspectiva de género y con la debida diligencia, lo cual implica actuar oportunamente y salvaguardando en todo momento su seguridad, para evitar el contacto del o las personas agresoras. Las acciones para su resguardo y protección se implementarán de conformidad con la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia y el Código Nacional de Procedimientos Penales;
 
 IV. Cumplir sus funciones con absoluta puntualidad, imparcialidad y sin discriminación alguna;
 
@@ -429,7 +427,9 @@ III. Reconocimiento: El régimen de condecoraciones, estímulos y recompensas, q
 
 Para efectos del proceso de reclutamiento, la convocatoria, documentación a solicitar y la integración del expediente correspondiente, se sujetarán a los procedimientos previstos en esta Ley, los reglamentos o lineamientos respectivos.
 
-Artíclo 24. Para efectos del procedimiento de selección, la Institución de Seguridad Ciudadana solicitará a la Secretaría, realice la consulta de los antecedentes de las personas aspirantes ante el Registro Nacional de Personal de Seguridad Pública.
+###### Artículo 24.
+
+Para efectos del procedimiento de selección, la Institución de Seguridad Ciudadana solicitará a la Secretaría, realice la consulta de los antecedentes de las personas aspirantes ante el Registro Nacional de Personal de Seguridad Pública.
 
 Para el procedimiento de selección, se sujetará los procedimientos previstos en esta Ley.
 
@@ -621,7 +621,9 @@ IV. Los demás que prevean las leyes y demás disposiciones legales aplicables.
 
 Los cargos de quienes integren la Comisión del Servicio Profesional tendrán el carácter de honorífico, por lo que no recibirán retribución, emolumento o compensación alguna por el desempeño de sus funciones.
 
-Artíclo 50. En caso de ausencia, impedimento o excusa, la persona que asuma la Presidencia de la Comisión del Servicio Profesional podrá designar, por escrito, una persona que funja como suplente, quien ostente el cargo inmediato inferior.
+###### Artículo 50.
+
+En caso de ausencia, impedimento o excusa, la persona que asuma la Presidencia de la Comisión del Servicio Profesional podrá designar, por escrito, una persona que funja como suplente, quien ostente el cargo inmediato inferior.
 
 ###### Artículo 51.
 

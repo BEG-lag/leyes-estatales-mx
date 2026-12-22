@@ -3,7 +3,7 @@ title: Ley de Asistencia Social Pública y Privada para el Estado de Chihuahua
 slug: chihuahua_ley_de_asistencia_social_publica_y_privada_para_el_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2021-09-04'
+last_reform: '2026-01-24'
 articles: 108
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/460.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -1484,7 +1484,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO QUINTO.- Se reforman los artículos 40, primer párrafo; 81, primer párrafo y 82 de la Ley de Asistencia Social Pública y Privada para el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -1542,7 +1542,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 01 de octubre de 2016
 
 ARTÍCULO ÚNICO.- Se REFORMAN los artículos 4, en sus fracciones I, IV, VI y VIII; 7; la fracción II del inciso A), las fracciones I y IV del inciso B), la fracción I del inciso C), las fracciones V y VII del inciso D), todos estos del artículo 10; 14-A; 14-C, fracción II; 14-D, fracciones I y V; la fracción IV del artículo 25; la denominación del Capítulo VII del Título Primero; 41; 42, párrafo primero y sus fracciones I y II; 43, párrafo primero y sus fracciones III, IV, V, VI, VII, VIII, IX, XIII, XIV, XV y XXIII; 44; 45; 46, párrafo primero y su fracción III; 66; 70, fracción VI; 89; 90 y 92, párrafo primero; se ADICIONA la fracción II Bis al artículo 42 y la fracción V al artículo 46, todos de la Ley de Asistencia Social Pública y Privada para el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1568,7 +1568,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 1° de octubre de 2016
 
 ARTÍCULO ÚNICO.- Se REFORMAN los artículos 10, inciso A), fracción VII; 16, fracciones X y XI; 25, fracciones X, XI, XII y XVII; 29, fracciones III y IV; y 30, fracción VIII; se ADICIONAN una fracción XII al artículo 16; una fracción V al artículo 29; al Título Primero, un Capítulo VII Bis denominado Del Centro Estatal de Fortalecimiento Familiar, así como los artículos 47 Bis y 47 Ter, todos de la Ley de Asistencia Social Pública y Privada para el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1592,7 +1592,7 @@ Publicado en el Periódico Oficial del Estado No. 15 del 22 de febrero de 2017
 
 ARTÍCULO VIGÉSIMO NOVENO.- Se reforma el artículo 92, fracciones II y III, de la Ley de Asistencia Social Pública y Privada para el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, de conformidad a lo dispuesto por el último párrafo del artículo 202 de la Constitución Política del Estado de Chihuahua.
 
@@ -1618,7 +1618,7 @@ ARTÍCULO PRIMERO.- Se expide la Ley para el Fomento y la Participación de las 
 
 ARTÍCULO SEGUNDO.- Se REFORMAN los artículos 65, fracciones XXXI y XXXII; 70, fracción VI; 79, fracción III; y 81; se ADICIONAN al artículo 65, las fracciones XXXIII y XXXIV, todos de la Ley de Asistencia Social Pública y Privada para el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Chihuahua.
 
@@ -1752,18 +1752,18 @@ TRANSITORIOS DECRETO 859-2012 VII P.E. | PRIMERO Y SEGUNDO
 
 TRANSITORIOS DECRETO No. 859-2012 VII P.E. | DEL PRIMERO AL SEGUNDO
 
-TRANSITORIOS DEL DECRETO No. 1306-2013 II P.O. | DEL PRIMERO AL SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 1306-2013 II P.O. | DEL PRIMERO AL SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. 876-2015 II P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 876-2015 II P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO**
 
-TRANSITORIOS DEL DECRETO No. 1442-2016 XX P.E. | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO No. 1442-2016 XX P.E. | DEL PRIMERO AL CUARTO**
 
-TRANSITORIOS DEL DECRETO No. 1443-2016 XX P.E. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. 1443-2016 XX P.E. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLCL/0266/2017 I P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLCL/0266/2017 I P.O. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/EXLEY/0996/2021 II P.O. | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO No. LXVI/EXLEY/0996/2021 II P.O. | DEL PRIMERO AL CUARTO**
 
-TRANSITORIOS DEL DECRETO LXVI/RFLEY/1057/XIV P.E. | DEL PRIMERO AL DÉCIMO
+**TRANSITORIOS DEL DECRETO LXVI/RFLEY/1057/XIV P.E. | DEL PRIMERO AL DÉCIMO**

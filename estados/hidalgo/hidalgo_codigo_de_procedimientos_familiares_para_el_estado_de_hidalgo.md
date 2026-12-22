@@ -4,16 +4,14 @@ slug: hidalgo_codigo_de_procedimientos_familiares_para_el_estado_de_hidalgo
 kind: codigo
 jurisdiction: Hidalgo
 last_reform: '2017-07-10'
-articles: 607
+articles: 611
 source: https://www.congreso-hidalgo.gob.mx/biblioteca_legislativa/leyes_cintillo/Codigo%20de%20Procedimientos%20Familiares%20para%20el%20Estado%20de%20Hidalgo.doc
 publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-07-10'
 superseded_by: CNPCF
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Código de Procedimientos Familiares para el Estado de Hidalgo
@@ -162,7 +160,9 @@ Por los que no se hallen en el caso del Artículo anterior, comparecerán sus re
 
 Los interesados o sus representantes legítimos podrán comparecer en juicio por sí o por medio de mandatario con poder bastante.
 
-Artículo.- 22.- El tribunal examinará de oficio la personalidad de las partes bajo su responsabilidad, no obstante la contraparte tiene derecho de impugnarla cuando haya razón para ello. Contra el auto en que el Juez desconozca la personalidad del actor, se da el recurso de apelación.
+###### Artículo 22.
+
+El tribunal examinará de oficio la personalidad de las partes bajo su responsabilidad, no obstante la contraparte tiene derecho de impugnarla cuando haya razón para ello. Contra el auto en que el Juez desconozca la personalidad del actor, se da el recurso de apelación.
 
 ###### Artículo 23.
 
@@ -2872,7 +2872,9 @@ El Juez podrá, en la sentencia definitiva, fijar cualquier porcentaje del ingre
 
 Siempre que el deudor incumpla con la pensión alimenticia provisional fijada durante el procedimiento y no pudiéndose hacer efectiva ésta, el Juez podrá, en cualquier momento, ejecutar y trabar embargo, sobre bienes suficientes para cubrir los alimentos, por un período no menor a cinco años. Embargados los bienes, si el deudor alimentante no cumple con la obligación de pagar la pensión fijada, podrán sacarse a remate los bienes muebles o inmuebles propiedad de éste. En caso de embargo y remate, todos los gastos de ejecución serán por cuenta del deudor alimentante.
 
-ARTÍCULO.- 463 BIS Tratándose de deudores alimentarios que hayan dejado de cumplir con sus obligaciones en materia de alimentos por un periodo mayor de sesenta días, el Juez de lo Familiar hará tal circunstancia del conocimiento al Instituto Nacional de Migración, mediante oficio para que procedan conforme al artículo 48 fracción VI de la Ley de Migración.
+###### ARTÍCULO 463 BIS.
+
+Tratándose de deudores alimentarios que hayan dejado de cumplir con sus obligaciones en materia de alimentos por un periodo mayor de sesenta días, el Juez de lo Familiar hará tal circunstancia del conocimiento al Instituto Nacional de Migración, mediante oficio para que procedan conforme al artículo 48 fracción VI de la Ley de Migración.
 
 #### CAPÍTULO VI · DE LA PATERNIDAD, LA FILIACIÓN Y LA PATRIA POTESTAD
 
@@ -3056,9 +3058,13 @@ En caso de que el cónyuge notificado, manifieste su inconformidad con la propue
 
 En caso de que el cónyuge notificado manifieste su conformidad con la propuesta del convenio inicial, el Juez ordenará la ratificación del escrito respectivo, dentro de los cinco días siguientes, si no comparece el cónyuge notificado a ratificar su conformidad con el convenio presentado se tendrá por aceptado aquel, el Juez citará para dictar sentencia, en el plazo previsto por el Artículo 473 de este ordenamiento, en el que podrá tomar en cuenta la contestación a la vista del Ministerio Público y del Consejo de Familia.
 
-Artículo 476 Octavus.- En el auto que se provea la contestación de la solicitud de divorcio y la contrapropuesta, señalará fecha y hora para la celebración de la audiencia prevista por el artículo 473 de este ordenamiento.
+###### Artículo 476 Octavus.
 
-Artículo 476.- Novenus.- La sentencia que declare la disolución del vínculo matrimonial o concubinato es inapelable.
+En el auto que se provea la contestación de la solicitud de divorcio y la contrapropuesta, señalará fecha y hora para la celebración de la audiencia prevista por el artículo 473 de este ordenamiento.
+
+###### Artículo 476.- Novenus.
+
+La sentencia que declare la disolución del vínculo matrimonial o concubinato es inapelable.
 
 #### CAPÍTULO IV · DE LA ADOPCIÓN
 

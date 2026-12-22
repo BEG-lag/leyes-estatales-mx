@@ -3,9 +3,10 @@ title: Ley Orgánica del Instituto de Desarrollo y Fortalecimiento Municipal del
 slug: morelos_ley_organica_del_instituto_de_desarrollo_y_fortalecimiento_municipal_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2025-10-13'
+last_reform: '2025-10-01'
 articles: 23
 source: https://marcojuridico.morelos.gob.mx/documentos/2737/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
 audit: publicado
@@ -95,17 +96,17 @@ Los casos no previstos por la presente Ley se resolverán por la Junta de Gobier
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforman las fracciones II y XII, por Artículo Único del Decreto No. 530, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo \*6.- …*
+*REFORMA VIGENTE.- Se reforman las fracciones II y XII, por Artículo Único del Decreto No. 530, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 6.- …*
 
-I. …
+*I. …*
 
-II. Brindar capacitación permanente a los miembros de los Ayuntamientos que así lo demanden, con el fin de impulsar el servicio civil en el ámbito municipal;
+*II. Brindar capacitación permanente a los miembros de los Ayuntamientos que así lo demanden, con el fin de impulsar el servicio civil en el ámbito municipal;*
 
-III. a la XI. …
+*III. a la XI. …*
 
-XII. Planear, promover, coordinar y llevar a cabo la realización de cursos, seminarios, foros, diplomados y otros eventos similares de capacitación municipal, que permitan contribuir a la ampliación de conocimientos de los servidores públicos municipales;
+*XII. Planear, promover, coordinar y llevar a cabo la realización de cursos, seminarios, foros, diplomados y otros eventos similares de capacitación municipal, que permitan contribuir a la ampliación de conocimientos de los servidores públicos municipales;*
 
-XIII. a la XIX. …
+*XIII. a la XIX. …*
 
 *REFORMA VIGENTE.- Adicionada la fracción XVII y se recorren en su orden las subsecuentes fracciones XVII y XVIII para ser XVIII y XIX, por artículo único del Decreto No. 1681, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5237, de fecha 2014/11/19. Vigencia 2014/11/20.*
 
@@ -125,31 +126,31 @@ III. La estructura orgánica que requiera para su funcionamiento.
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformada la fracción II por Artículo Único del Decreto No. 530, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo \*7.- …*
+*REFORMA VIGENTE.- Reformada la fracción II por Artículo Único del Decreto No. 530, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 7.- …*
 
-I. …
+*I. …*
 
-II. Un Director General; y
+*II. Un Director General; y*
 
-III. …
+*III. …*
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 159, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5380, de fecha 2016/03/16. Vigencia 2016/03/17. Antes decía: El Instituto para el cumplimiento de sus atribuciones se integrará con:*
 
-I. Una Junta de Gobierno;
+*I. Una Junta de Gobierno;*
 
-II. Un Director General;
+*II. Un Director General;*
 
-III. Un Consejo Consultivo; y
+*III. Un Consejo Consultivo; y*
 
-IV. La estructura orgánica que requiera para su funcionamiento.
+*IV. La estructura orgánica que requiera para su funcionamiento.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo primero del Decreto No. 1684, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5237, de fecha 2014/11/19. Vigencia 2014/11/20. Antes decía: El Instituto para el cumplimiento de sus atribuciones se integrará con:*
 
-I. Una Junta de Gobierno;
+*I. Una Junta de Gobierno;*
 
-II. Un Director General; y
+*II. Un Director General; y*
 
-III. La estructura orgánica que requiera para su funcionamiento.
+*III. La estructura orgánica que requiera para su funcionamiento.*
 
 ###### Artículo 8.
 
@@ -161,15 +162,15 @@ El cargo de persona integrante de la Junta de Gobierno tendrá el carácter de h
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por Artículo Único del Decreto No. 530, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo \*8. - La Junta de Gobierno es el máximo órgano del Instituto y se integrará por las personas titulares de las Presidencias Municipales de la Entidad o bien, por la persona integrante del Ayuntamiento que cada una de ellas designe para representar el Municipio.*
+*REFORMA VIGENTE.- Reformado por Artículo Único del Decreto No. 530, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 8. - La Junta de Gobierno es el máximo órgano del Instituto y se integrará por las personas titulares de las Presidencias Municipales de la Entidad o bien, por la persona integrante del Ayuntamiento que cada una de ellas designe para representar el Municipio.*
 
-…
+*…*
 
-El cargo de persona integrante de la Junta de Gobierno tendrá el carácter de honorifico. El cargo de persona integrante de la Junta de Gobierno tendrá el carácter de honorifico.
+*El cargo de persona integrante de la Junta de Gobierno tendrá el carácter de honorifico. El cargo de persona integrante de la Junta de Gobierno tendrá el carácter de honorifico.*
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 302, publicado en el Periódico Oficial “Tierra y Libertad”, número 6441, de fecha 2025/06/25. Vigencia 2025/06/26. Antes decía: Artículo 8.- La Junta de Gobierno es el máximo órgano del Instituto y se integrará por los Presidentes Municipales de la Entidad o bien, por el miembro del Ayuntamiento que cada uno de ellos designe para representarlo.*
 
-El cargo de integrante de la Junta de Gobierno tendrá el carácter de honorífico.
+*El cargo de integrante de la Junta de Gobierno tendrá el carácter de honorífico.*
 
 #### CAPITULO II · DE LA JUNTA DE GOBIERNO
 
@@ -205,33 +206,33 @@ XIII. Las demás que tiendan a la buena marcha y funcionamiento del Instituto; a
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado tácitamente por Decreto No. 530, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo \*9.- …*
+*REFORMA VIGENTE.- Reformado tácitamente por Decreto No. 530, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 9.- …*
 
-I. Designar, por la mayoría de votos de sus integrantes, en el mes de enero del año siguiente a la elección de los Ayuntamientos, al Director General del Instituto;
+*I. Designar, por la mayoría de votos de sus integrantes, en el mes de enero del año siguiente a la elección de los Ayuntamientos, al Director General del Instituto;*
 
-I. Remitir al Congreso del Estado, dentro de los primeros quince días de la instalación de la Junta de Gobierno, la terna de ciudadanos de entre los cuales se designen al titular del órgano de vigilancia;
+*I. Remitir al Congreso del Estado, dentro de los primeros quince días de la instalación de la Junta de Gobierno, la terna de ciudadanos de entre los cuales se designen al titular del órgano de vigilancia;*
 
-II. Emitir acuerdos que conforme a las leyes federales y estatales y la normatividad de cada municipio con escrito apego al principio fundamental de autonomía municipal, que tenga como fin el cumplimiento de la presente Ley y los objetivos del Instituto;
+*II. Emitir acuerdos que conforme a las leyes federales y estatales y la normatividad de cada municipio con escrito apego al principio fundamental de autonomía municipal, que tenga como fin el cumplimiento de la presente Ley y los objetivos del Instituto;*
 
-III. Dictar las normas generales y establecer los criterios y políticas que deberán orientar la actividad del Instituto a fin de cumplir con sus objetivos;
+*III. Dictar las normas generales y establecer los criterios y políticas que deberán orientar la actividad del Instituto a fin de cumplir con sus objetivos;*
 
-IV. Aprobar o modificar, en su caso, el programa anual de trabajo, los presupuestos anuales de ingresos y egresos, los planes, programas, proyectos e informes que le sean presentados por el Director General;
+*IV. Aprobar o modificar, en su caso, el programa anual de trabajo, los presupuestos anuales de ingresos y egresos, los planes, programas, proyectos e informes que le sean presentados por el Director General;*
 
-V. Expedir el Reglamento Interior del Instituto, los manuales de organización y procedimientos y demás instrumentos normativos que le deben regir, así como las modificaciones a los mismos;
+*V. Expedir el Reglamento Interior del Instituto, los manuales de organización y procedimientos y demás instrumentos normativos que le deben regir, así como las modificaciones a los mismos;*
 
-VI. Aprobar los estados financieros y balances y vigilar la debida aplicación de los fondos destinados al Instituto, pudiendo ordenar la práctica de auditorias y demás medidas de control que estime necesarias para tal efecto;
+*VI. Aprobar los estados financieros y balances y vigilar la debida aplicación de los fondos destinados al Instituto, pudiendo ordenar la práctica de auditorias y demás medidas de control que estime necesarias para tal efecto;*
 
-VII. Aprobar la inversión de fondos y la contratación de créditos para financiar la ejecución y operación de programas del Instituto;
+*VII. Aprobar la inversión de fondos y la contratación de créditos para financiar la ejecución y operación de programas del Instituto;*
 
-VIII. Evaluar el desempeño institucional a través de los informes de carácter operativo, financiero y administrativo, que trimestralmente rinda el Director General;
+*VIII. Evaluar el desempeño institucional a través de los informes de carácter operativo, financiero y administrativo, que trimestralmente rinda el Director General;*
 
-IX. Vigilar la aplicación del Reglamento Interior del Instituto;
+*IX. Vigilar la aplicación del Reglamento Interior del Instituto;*
 
-X. Conocer y resolver los asuntos que sometan a su consideración el Director General;
+*X. Conocer y resolver los asuntos que sometan a su consideración el Director General;*
 
-XI. Aprobar las actas que contengan los acuerdos tomados por la Junta de Gobierno;
+*XI. Aprobar las actas que contengan los acuerdos tomados por la Junta de Gobierno;*
 
-XII. Las demás que tiendan a la buena marcha y funcionamiento del Instituto; así como las que le confieran otras disposiciones legales y esta Ley.
+*XII. Las demás que tiendan a la buena marcha y funcionamiento del Instituto; así como las que le confieran otras disposiciones legales y esta Ley.*
 
 *OBSERVACIÓN GENERAL.- El Artículo Único del Decreto No. 530, no prevé expresamente la reforma del presente artículo; sin embargo, en el cuerpo del articulado se observa la reforma a las fracciones I, II, V, IX y XI. Sin que a la fecha exista fe de erratas al respecto.*
 
@@ -265,23 +266,23 @@ VII. Para lo no previsto en la presente Ley, para el funcionamiento de la Junta 
 
 *REFORMA VIGENTE.- Se reforman las fracciones I, II, III, IV, V y VI, por Artículo Único del Decreto No. 530, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 10.- …*
 
-I. …
+*I. …*
 
-Las sesiones serán presididas por el Presidente de la Junta de Gobierno que será electo por el voto de la mayoría del total de sus miembros. El presidente durará en su cargo seis meses y no podrá ser reelecto.
+*Las sesiones serán presididas por el Presidente de la Junta de Gobierno que será electo por el voto de la mayoría del total de sus miembros. El presidente durará en su cargo seis meses y no podrá ser reelecto.*
 
-La Junta de Gobierno contará con un Secretario Técnico que será nombrado en la forma y términos que establezca el Reglamento Interior del Instituto;
+*La Junta de Gobierno contará con un Secretario Técnico que será nombrado en la forma y términos que establezca el Reglamento Interior del Instituto;*
 
-II. El Director General convocará a las sesiones por medio del Secretario Técnico. También podrán convocar a sesión cuando, por lo menos, once de sus miembros así lo soliciten;
+*II. El Director General convocará a las sesiones por medio del Secretario Técnico. También podrán convocar a sesión cuando, por lo menos, once de sus miembros así lo soliciten;*
 
-III. …
+*III. …*
 
-IV. Para la validez de las Sesiones se requiere que concurra la mayoría de los integrantes de la Junta de Gobierno entre los cuales deberá estar el presidente de la Junta de Gobierno o en quien delegue su representación;
+*IV. Para la validez de las Sesiones se requiere que concurra la mayoría de los integrantes de la Junta de Gobierno entre los cuales deberá estar el presidente de la Junta de Gobierno o en quien delegue su representación;*
 
-V. Para la validez de los acuerdos tomados en las sesiones se requiere el voto aprobatorio de la mayoría de sus miembros, teniendo el presidente voto de calidad en caso de empate;
+*V. Para la validez de los acuerdos tomados en las sesiones se requiere el voto aprobatorio de la mayoría de sus miembros, teniendo el presidente voto de calidad en caso de empate;*
 
-VI. El Director General asistirá a las sesiones, teniendo voz, pero no voto; y
+*VI. El Director General asistirá a las sesiones, teniendo voz, pero no voto; y*
 
-VII. …
+*VII. …*
 
 *OBSERVACIÓN GENERAL.- En el Artículo Único del Decreto No. 530, prevé la reforma a las fracciones I, II, III, IV, V y VI; sin embargo, dentro del cuerpo de dicho Decreto, se observa que en la fracción I, solo se reforman sus dos párrafos, y la fracción III no sufre reforma alguna. Sin que a la fecha exista fe de erratas al respecto.*
 
@@ -343,23 +344,23 @@ XXIV. Las demás que le confiere esta Ley, su Reglamento Interior; la Junta de G
 
 *REFORMA VIGENTE.- Se reforma el párrafo inicial y las fracciones VIII, XI, XVII y XIX, por Artículo Único del Decreto No. 530, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 11.- El Director General del Instituto será nombrado por la Junta de Gobierno, durará en su cargo tres años, contados a partir de la fecha de su designación, y podrá ser reelecto para un periodo mas, teniendo las siguientes atribuciones:*
 
-I. a la VII. …
+*I. a la VII. …*
 
-VIII. Nombrar y remover libremente a los servidores públicos del Instituto, asignándoles las remuneraciones correspondientes en los términos de las disposiciones que para tal efecto apruebe la Junta de Gobierno;
+*VIII. Nombrar y remover libremente a los servidores públicos del Instituto, asignándoles las remuneraciones correspondientes en los términos de las disposiciones que para tal efecto apruebe la Junta de Gobierno;*
 
-IX. y X. …
+*IX. y X. …*
 
-XI. Otorgar y revocar poderes a personas físicas y morales para que a nombre del Instituto ejerzan y defiendan los derechos del mismo;
+*XI. Otorgar y revocar poderes a personas físicas y morales para que a nombre del Instituto ejerzan y defiendan los derechos del mismo;*
 
-XII. a la XVI. …
+*XII. a la XVI. …*
 
-XVII. Convocar a sesiones a través del Secretario Técnico conforme a esta Ley y su Reglamento Interior;
+*XVII. Convocar a sesiones a través del Secretario Técnico conforme a esta Ley y su Reglamento Interior;*
 
-XVIII. …
+*XVIII. …*
 
-XIX. Delegar en los trabajadores del Instituto el ejercicio de las atribuciones que le sean conferidas en los términos autorizados por esta Ley, su Reglamento Interior y la Junta de Gobierno;
+*XIX. Delegar en los trabajadores del Instituto el ejercicio de las atribuciones que le sean conferidas en los términos autorizados por esta Ley, su Reglamento Interior y la Junta de Gobierno;*
 
-XX. a la XXIV. …
+*XX. a la XXIV. …*
 
 *OBSERVACIÓN GENERAL.- En el Artículo Único del Decreto No. 530, prevé la reforma de las fracciones XI, XII, XVIII y XIX; sin embargo, dentro del cuerpo de dicho Decreto, se observa que también se reforma el párrafo inicial, y por cuanto a las fracciones XII y XVIII, se observa que la reforma correcta lo es a las fracciones VIII y XVII. Sin que a la fecha exista fe de erratas al respecto.*
 
@@ -373,7 +374,7 @@ A la falta absoluta de la persona titular de la Dirección General, la Junta de 
 
 *REFORMA VIGENTE.- Reformado por Artículo Único del Decreto No. 530, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 12.- El Director General será substituido en sus ausencias temporales por el servidor público que se determine en el Reglamento Interior del Instituto.*
 
-A la falta absoluta del Director General, la Junta de Gobierno, mediante el voto aprobatorio de la mayoría de sus integrantes, designará al sustituto, quien concluirá el periodo de tres años a que se refiere en artículo 11 de la presente Ley.
+*A la falta absoluta del Director General, la Junta de Gobierno, mediante el voto aprobatorio de la mayoría de sus integrantes, designará al sustituto, quien concluirá el periodo de tres años a que se refiere en artículo 11 de la presente Ley.*
 
 ###### Artículo 13.
 
@@ -391,17 +392,17 @@ V. Tener reconocido prestigio en el estudio e investigación de la administraci�
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el párrafo inicial y las fracciones I, II y IV, por Artículo Único del Decreto No. 530, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo \*13.- Para ser Director General del Instituto se requiere:*
+*REFORMA VIGENTE.- Se reforma el párrafo inicial y las fracciones I, II y IV, por Artículo Único del Decreto No. 530, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 13.- Para ser Director General del Instituto se requiere:*
 
-I. Ser ciudadano morelense por nacimiento o residencia, en éste último caso, deberá acreditar su residencia en el Estado durante los diez años anteriores a su designación, y en pleno ejercicio de sus derechos;
+*I. Ser ciudadano morelense por nacimiento o residencia, en éste último caso, deberá acreditar su residencia en el Estado durante los diez años anteriores a su designación, y en pleno ejercicio de sus derechos;*
 
-II. Ser mayor de treinta años a la fecha de su designación;
+*II. Ser mayor de treinta años a la fecha de su designación;*
 
-III. …
+*III. …*
 
-IV. Gozar de buena reputación y no haber sido condenado por delito intencional; y
+*IV. Gozar de buena reputación y no haber sido condenado por delito intencional; y*
 
-V. …
+*V. …*
 
 *OBSERVACIÓN GENERAL.- El Artículo Único del Decreto No. 530, únicamente prevé la reforma de las fracciones I, II y IV; sin embargo, dentro del cuerpo de dicho Decreto, se observa también la reforma al párrafo inicial. Sin que a la fecha exista fe de erratas al respecto.*
 
@@ -423,25 +424,25 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por artículo segundo del Decreto No. 159, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5380, de fecha 2016/03/16. Vigencia 2016/03/17. Antes decía: El Instituto contará con un Consejo Consultivo, cuya función será de asesoría, análisis y propuesta, el cual se integrará de la siguiente manera:*
 
-I. El titular de la Dirección General del Instituto, quien lo presidirá;
+*I. El titular de la Dirección General del Instituto, quien lo presidirá;*
 
-II. Un representante designado por la Dirección General del Instituto, en calidad de Secretario Técnico, y
+*II. Un representante designado por la Dirección General del Instituto, en calidad de Secretario Técnico, y*
 
-III. Por cinco representantes de la sociedad civil, en calidad de vocales, correspondiente a los siguientes sectores:
+*III. Por cinco representantes de la sociedad civil, en calidad de vocales, correspondiente a los siguientes sectores:*
 
-a) Un representante del sector académico;
+*a) Un representante del sector académico;*
 
-b) Un representante de la región norte del Estado;
+*b) Un representante de la región norte del Estado;*
 
-c) Un representante de la región sur del Estado;
+*c) Un representante de la región sur del Estado;*
 
-d) Un representante de la región oriente del Estado; y
+*d) Un representante de la región oriente del Estado; y*
 
-e) Un representante de la región poniente del Estado.
+*e) Un representante de la región poniente del Estado.*
 
-Será criterio de selección de los representantes de la sociedad civil su especialización o amplia experiencia en materia de desarrollo municipal.
+*Será criterio de selección de los representantes de la sociedad civil su especialización o amplia experiencia en materia de desarrollo municipal.*
 
-Los miembros del Consejo Consultivo tendrán derecho a voz y voto, y ocuparán dicho cargo de manera honorífica.
+*Los miembros del Consejo Consultivo tendrán derecho a voz y voto, y ocuparán dicho cargo de manera honorífica.*
 
 *REFORMA SIN VIGENCIA.- Adicionado por artículo segundo del Decreto No. 1684, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5237, de fecha 2014/11/19. Vigencia 2014/11/20.*
 
@@ -453,11 +454,11 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por artículo segundo del Decreto No. 159, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5380, de fecha 2016/03/16. Vigencia 2016/03/17. Antes decía: Los miembros del Consejo Consultivo pertenecientes a la sociedad civil serán electos por la Dirección General, la cual para el proceso de selección deberá publicar en el Periódico Oficial “Tierra y Libertad” y en un diario de amplia circulación en el Estado, previamente y con oportunidad, la correspondiente convocatoria, a fin de que los interesados procedan a inscribirse.*
 
-El Consejo Consultivo podrá invitar, con voz pero sin voto, a los representantes del sector público, privado o social, que tengan relación o injerencia en la materia o puedan aportar información en el asunto que se vaya a desahogar en la sesión de que se trate.
+*El Consejo Consultivo podrá invitar, con voz pero sin voto, a los representantes del sector público, privado o social, que tengan relación o injerencia en la materia o puedan aportar información en el asunto que se vaya a desahogar en la sesión de que se trate.*
 
-El Consejo Consultivo sesionará ordinariamente cuatro veces al año y podrá celebrar cuantas sesiones extraordinarias se requieran.
+*El Consejo Consultivo sesionará ordinariamente cuatro veces al año y podrá celebrar cuantas sesiones extraordinarias se requieran.*
 
-Las decisiones del Consejo Consultivo se tomarán por mayoría de votos, teniendo quien lo preside voto de calidad, en caso de empate.
+*Las decisiones del Consejo Consultivo se tomarán por mayoría de votos, teniendo quien lo preside voto de calidad, en caso de empate.*
 
 *NOTAS:*
 
@@ -471,17 +472,17 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por artículo segundo del Decreto No. 159, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5380, de fecha 2016/03/16. Vigencia 2016/03/17. Antes decía: El Consejo Consultivo tendrá las atribuciones siguientes:*
 
-I. Proponer al Instituto la realización de cursos o seminarios en materia de desarrollo municipal;
+*I. Proponer al Instituto la realización de cursos o seminarios en materia de desarrollo municipal;*
 
-II. Proponer al Instituto los planes y programas de capacitación municipal;
+*II. Proponer al Instituto los planes y programas de capacitación municipal;*
 
-III. Elaborar trabajos de investigación científica, estudio, análisis, encuestas y recopilación de información sobre desarrollo municipal;
+*III. Elaborar trabajos de investigación científica, estudio, análisis, encuestas y recopilación de información sobre desarrollo municipal;*
 
-IV. Recabar la opinión de los vecinos de la comunidad en las acciones de relevancia social efectuadas por los Ayuntamientos, para hacerlas llegar al Instituto;
+*IV. Recabar la opinión de los vecinos de la comunidad en las acciones de relevancia social efectuadas por los Ayuntamientos, para hacerlas llegar al Instituto;*
 
-V. Coadyuvar en la promoción de una cultura de participación ciudadana activa, dinámica y corresponsable, y
+*V. Coadyuvar en la promoción de una cultura de participación ciudadana activa, dinámica y corresponsable, y*
 
-VI. Contribuir en la realización de foros y talleres de consulta popular, que motiven el debate y análisis de propuestas, ideas e inquietudes de la ciudadanía y que se relacionen con el desarrollo municipal.
+*VI. Contribuir en la realización de foros y talleres de consulta popular, que motiven el debate y análisis de propuestas, ideas e inquietudes de la ciudadanía y que se relacionen con el desarrollo municipal.*
 
 *REFORMA SIN VIGENCIA.- Adicionado por artículo segundo del Decreto No. 1684, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5237, de fecha 2014/11/19. Vigencia 2014/11/20.*
 
@@ -517,7 +518,7 @@ La persona Titular del órgano de vigilancia durará en su cargo tres años, con
 
 *REFORMA VIGENTE.- Reformado por Artículo Único del Decreto No. 530, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 15.- El Instituto contará con un órgano de vigilancia cuyo titular será designado por el Congreso del Estado de Morelos, de entre la terna de ciudadanos que remita la Junta de Gobierno.*
 
-El Titular del órgano de vigilancia durará en su cargo tres años, contados a partir de la fecha de su designación, y a falta absoluta de dicho servidor público, el periodo será concluido por la persona que designe la Asamblea Legislativa del Estado.
+*El Titular del órgano de vigilancia durará en su cargo tres años, contados a partir de la fecha de su designación, y a falta absoluta de dicho servidor público, el periodo será concluido por la persona que designe la Asamblea Legislativa del Estado.*
 
 ###### Artículo 16.
 

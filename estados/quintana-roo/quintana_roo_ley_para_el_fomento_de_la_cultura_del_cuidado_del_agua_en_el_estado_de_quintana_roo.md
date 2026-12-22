@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-07-16'
 ---
 
 # Ley para el Fomento de la Cultura del Cuidado del Agua en el Estado de Quintana Roo
@@ -328,7 +329,7 @@ Diputada Presidenta: Diputada Secretaria:
 
 Lic. Marilyn Rodríguez Marrufo Lic. Alondra Maribell Herrera Pavón
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 133 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 16 DE JULIO DE 2021.
 

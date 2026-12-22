@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2016-07-18'
 superseded_by: Ley Nacional de Extinción de Dominio
 audit_note: Ley Nacional de Extinción de Dominio (DOF 2019-08-09) abrogó las leyes locales de esta materia. Puede seguir rigiendo asuntos anteriores.
 ---
@@ -550,7 +551,7 @@ II. No suspenderán la ejecución de la determinación impugnada;
 
 III. Las resoluciones judiciales serán recurribles sólo por los medios y en los casos expresamente establecidos;
 
-IV. El derecho de recurrir corresponderá́ sólo a quien le sea expresamente otorgado y pueda resultar afectado por la determinación;
+IV. El derecho de recurrir corresponderá sólo a quien le sea expresamente otorgado y pueda resultar afectado por la determinación;
 
 V. Se interpondrán en las condiciones de tiempo y forma que se determinan en esta Ley, con indicación específica de la parte impugnada de la resolución recurrida;
 
@@ -560,7 +561,7 @@ VII. Deberán sustentarse en el reproche de los defectos que causan la afectaci�
 
 VIII. Las partes podrán desistirse de los recursos interpuestos; y
 
-IX. La resolución impugnada no podrá́ modificarse en perjuicio de su recurrente.
+IX. La resolución impugnada no podrá modificarse en perjuicio de su recurrente.
 
 ###### Artículo 64.
 

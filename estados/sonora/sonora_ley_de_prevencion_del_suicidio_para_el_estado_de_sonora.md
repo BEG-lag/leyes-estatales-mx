@@ -6,10 +6,12 @@ jurisdiction: Sonora
 last_reform: '2025-06-23'
 articles: 17
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2025/07/tHRV9PVVh2z2OpAeMOdjlMCLox_Kj4Mo.docx
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-06-23'
 ---
 
 # Ley de Prevención del Suicidio para el Estado de Sonora
@@ -186,7 +188,7 @@ ARTÍCULO TERCERO.- El Consejo Estatal para la Prevención del Suicidio, deberá
 
 ARTÍCULO CUARTO.- El Ejecutivo del Estado dentro de los 60 días siguientes a la entrada en vigor de la presente Ley, deberá de expedir el Reglamento de la misma.
 
-TRANSITORIO DEL DECRETO 46
+**TRANSITORIO DEL DECRETO 46**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -196,7 +198,7 @@ LEY 292.- B.O. No. 26, SECCIÓN IX, de fecha 27 de septiembre de 2018.
 
 Decreto No. 46; B.O. 50, sección IV, de fecha 23 de junio de 2025, que reforman las fracciones III y IV y se adiciona una fracción V al artículo 6.
 
-I N D I C E
+INDICE
 
 LEYDE PREVENCIÓN DEL SUICIDIO PARA EL ESTADO DE SONORA 7
 

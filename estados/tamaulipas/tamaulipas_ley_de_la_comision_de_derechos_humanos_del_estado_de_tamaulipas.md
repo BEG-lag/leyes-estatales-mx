@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-07'
 ---
 
 # Ley de la Comisión de Derechos Humanos del Estado de Tamaulipas
@@ -1038,7 +1039,7 @@ Dado en la residencia del Poder Ejecutivo, en Ciudad Victoria, Tamaulipas, a los
 
 SUFRAGIO EFECTIVO. NO REELECCIÓN. El Gobernador Constitucional del Estado, MANUEL CAVAZOS LERMA.- El Secretario General de Gobierno, JAIME RODRÍGUEZ INURRIGARRO.- Rúbricas.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. 95, DEL 16 DE OCTUBRE DE 2002 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 128, DEL 23 DE OCTUBRE DE 2002.
 

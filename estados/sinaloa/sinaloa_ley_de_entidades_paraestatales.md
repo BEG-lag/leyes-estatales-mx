@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-09-23'
 ---
 
 # Ley de Entidades Paraestatales
@@ -644,7 +645,7 @@ El Secretario de Administración y Finanzas CARLOS GERARDO ORTEGA CARRICARTE
 
 La Secretaria de Transparencia y Rendición de Cuentas MARÍA GUADALUPE YAN RUBIO
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, ADICIONES O DEROGACIONES
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, ADICIONES O DEROGACIONES**
 
 (Decreto No. 4, publicado en el P.O. No. 131, Primera Sección, del 29 de Octubre de 2021). NOTA: La reforma y adición inherente a la presente Ley se encuentra contenida en el Artículo Segundo de contenido.
 

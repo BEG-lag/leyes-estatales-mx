@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Michoacán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1935-03-21'
 ---
 
 # Ley que Reglamenta la Aparcería Agrícola y Pecuaria en el Estado de Michoacán

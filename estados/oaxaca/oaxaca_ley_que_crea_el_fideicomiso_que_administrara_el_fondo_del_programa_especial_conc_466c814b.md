@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2011-08-18'
 ---
 
 # Ley que crea el Fideicomiso que administrará el Fondo del Programa Especial Concurrente para el Desarrollo Rural Sustentable para el Estado de Oaxaca

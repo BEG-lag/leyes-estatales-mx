@@ -3,7 +3,6 @@ title: Ley de Seguridad Privada para el Estado de Morelos
 slug: morelos_ley_de_seguridad_privada_para_el_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-30'
 articles: 71
 source: https://marcojuridico.morelos.gob.mx/documentos/2834/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

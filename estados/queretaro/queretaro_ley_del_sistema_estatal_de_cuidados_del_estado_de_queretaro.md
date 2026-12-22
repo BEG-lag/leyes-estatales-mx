@@ -3,6 +3,7 @@ title: Ley del Sistema Estatal de Cuidados del Estado de Querétaro
 slug: queretaro_ley_del_sistema_estatal_de_cuidados_del_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
+last_reform: '2026-12-09'
 articles: 35
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-114.pdf
 publisher: Legislatura del Estado de Querétaro

@@ -316,7 +316,7 @@ ARTICULO SEGUNDO.- El presente Decreto entrará en vigor al día siguiente de su
 
 Dado en la Sala de Sesiones del Poder Legislativo.- La Paz, Baja California Sur, a los veintiséis días del mes de Julio de mil novecientos noventa y nueve. Presidente.- Dip. Lic. Siria Verdugo Davis.- Rúbrica. Secretario.- Dip. Víctor Manuel Martínez de Escobar Cobela.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 1561
 

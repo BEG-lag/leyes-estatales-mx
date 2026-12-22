@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-03-15'
 ---
 
 # Ley de Responsabilidades de los Servidores Públicos del Estado de Puebla
@@ -594,7 +595,9 @@ Se deroga.
 
 Se deroga.
 
-(Del Decreto del Honorable Congreso del Estado, que expide la Ley de Responsabilidades de los Servidores Públicos; publicado en el Periódico Oficial del Estado, el viernes 29 de junio de 1984, Número 53, Primera Sección, Tomo CCXXX).
+## TRANSITORIOS
+
+**(Del Decreto del Honorable Congreso del Estado, que expide la Ley de Responsabilidades de los Servidores Públicos; publicado en el Periódico Oficial del Estado, el viernes 29 de junio de 1984, Número 53, Primera Sección, Tomo CCXXX).**
 
 Artículo primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -610,9 +613,7 @@ Por tanto mando se imprima, publique y circule para sus efectos. Dado en el Pala
 
 (Del Decreto del Honorable Congreso del Estado, por el que reforma y
 
-*adiciona diversos artículos de la Ley de Responsabilidades de los*
-
-Oficial del Estado, el martes 15 de julio de 1986, Número 5, Tomo CCXXXV).
+*adiciona diversos artículos de la Ley de Responsabilidades de los Servidores Públicos del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 15 de julio de 1986, Número 5, Tomo CCXXXV).*
 
 Artículo primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -622,7 +623,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo en la Heroica ciudad de Puebla de Zaragoza, a los veintisiete días del mes de junio de mil novecientos ochenta y seis. El Gobernador Constitucional del Estado. LIC. GUILLERMO JIMÉNEZ MORALES. Rúbrica. El Secretario de Gobernación. LIC. AMADO CAMARILLO SÁNCHEZ. Rúbrica.
 
-## TRANSITORIOS
+**TRANSITORIO**
 
 (Del Decreto del Honorable Congreso del Estado, que reforma,
 
@@ -642,7 +643,7 @@ Por tanto mando se imprima, publique y circule para sus efectos. Dado en el Pala
 
 ACUERDO
 
-(Del Acuerdo del Honorable Congreso del Estado, en torno a lo dispuesto por el artículos 81, 85, y 86 de la Ley de Responsabilidades de los Servidores Públicos del Estado de Puebla, publicado en el Periódico Oficial el 07 de marzo de 1995, Número 19, Segunda Sección, Tomo CCLII).
+**(Del Acuerdo del Honorable Congreso del Estado, en torno a lo dispuesto por el artículos 81, 85, y 86 de la Ley de Responsabilidades de los Servidores Públicos del Estado de Puebla, publicado en el Periódico Oficial el 07 de marzo de 1995, Número 19, Segunda Sección, Tomo CCLII).**
 
 PRIMERO. QUE LA COMISION INSPECTORA DE LA CONTADURIA MAYOR DEHACIENDA DEL HONORABLE CONGRESO DEL ESTADO SERA LA INSTANCIA COMPETENTE PARA ESTABLECER LOS ORGANOS, SISTEMAS, REGISTROS, FORMATOS Y DEMAS CIRCUNSTANCIAS PERTINENTES QUE SE REQUIERAN PARA EJERCER LAS ATRIBUCIONES QUE SE CONFIEREN EN VIRTUD DE LA REFORMA A LA LEY DE RESPONSABILIDADES DE LOS SERVIDORES PUBLICOS DEL ESTADO DE PUEBLA, CON RESPECTO A LA RECEPCION Y CONTROL DE LAS DECLARACIONES DE SITUACION PATRIMONIAL DE LOS SERVIDORES PUBLICOS DEL PODER LEGISLATIVO.
 
@@ -660,9 +661,7 @@ POR TANTO MANDO SE IMPRIMA, PUBLIQUE Y CIRCULE PARA SUS EFECTOS. DADO EN EL PALA
 
 **TRANSITORIO**
 
-(Del Decreto del Honorable Congreso del Estado, que reforma la fracción IX del artículo 50 de la Ley de Responsabilidades de los
-
-Oficial del Estado, el martes 27 de junio de 1995, Número 51, Segunda Sección, Tomo CCLII).
+**(Del Decreto del Honorable Congreso del Estado, que reforma la fracción IX del artículo 50 de la Ley de Responsabilidades de los Servidores Públicos del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 27 de junio de 1995, Número 51, Segunda Sección, Tomo CCLII).**
 
 Único. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -672,9 +671,7 @@ Por tanto mando se imprima, publique y circule para sus efectos. Dado en el Pala
 
 **TRANSITORIO**
 
-(Del Decreto del Honorable Congreso del Estado, por el que reforma diversas disposiciones de la Ley de Responsabilidades de los
-
-Oficial del Estado, el lunes 4 de julio de 2005, Número 2, Cuarta Sección, Tomo CCCLXIII).
+**(Del Decreto del Honorable Congreso del Estado, por el que reforma diversas disposiciones de la Ley de Responsabilidades de los Servidores Públicos del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 4 de julio de 2005, Número 2, Cuarta Sección, Tomo CCCLXIII).**
 
 Artículo primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -686,7 +683,7 @@ Por tanto mando se imprima, publique y circule para sus efectos. Dado en el Pala
 
 **TRANSITORIO**
 
-(Del Decreto del Honorable Congreso del Estado, que reforma el artículo 12 de la Ley de Responsabilidades de los Servidores Públicos del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 5 de agosto de 2005, Número 3, Quinta Sección, Tomo CCCLXIV).
+**(Del Decreto del Honorable Congreso del Estado, que reforma el artículo 12 de la Ley de Responsabilidades de los Servidores Públicos del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 5 de agosto de 2005, Número 3, Quinta Sección, Tomo CCCLXIV).**
 
 Artículo primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -696,7 +693,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo en la Heroica ciudad de Puebla de Zaragoza, a los quince días del mes de julio del año dos mil cinco. El Gobernador Constitucional del Estado. LICENCIADO MARIO P. MARÍN TORRES. Rúbrica. El Secretario de Gobernación. LICENCIADO JAVIER LÓPEZ ZAVALA. Rúbrica.
 
-(Del Decreto del Honorable Congreso del Estado, por el que se adiciona la fracción IX Bis al artículo 50 de la Ley de Responsabilidades de los Servidores Públicos del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 2 de enero de 2012, Número 1, Segunda Sección, Tomo CDXLI).
+**(Del Decreto del Honorable Congreso del Estado, por el que se adiciona la fracción IX Bis al artículo 50 de la Ley de Responsabilidades de los Servidores Públicos del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 2 de enero de 2012, Número 1, Segunda Sección, Tomo CDXLI).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Puebla.
 
@@ -716,7 +713,7 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo en la Cuatro Veces Heroica Puebla de Zaragoza, a los cuatro días del mes de febrero de dos mil quince. Diputada Presidenta. PATRICIA LEAL ISLAS. Rúbrica. Diputado Vicepresidente. CARLOS IGNACIO MIER BAÑUELOS. Rúbrica. Diputado Secretario. PABLO MONTIEL SOLANA. Rúbrica. Diputada Secretaria. GERALDINE GONZÁLEZ CERVANTES. Rúbrica. Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los cinco días del mes de febrero del año dos mil quince. El Gobernador Constitucional del Estado. C. RAFAEL MORENO VALLE ROSAS. Rúbrica. El Secretario General de Gobierno. C. LUIS MALDONADO VENEGAS. Rúbrica.
 
-(Del Decreto del Honorable Congreso del Estado, por el que reforma el artículo 48 de la Ley de Responsabilidades de los Servidores Públicos del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 31 de diciembre de 2015, Número 22, Décima Octava Sección, Tomo CDLXXXVIII).
+**(Del Decreto del Honorable Congreso del Estado, por el que reforma el artículo 48 de la Ley de Responsabilidades de los Servidores Públicos del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 31 de diciembre de 2015, Número 22, Décima Octava Sección, Tomo CDLXXXVIII).**
 
 PRIMERO. El presente Decreto entrará en vigor treinta días hábiles siguientes a su publicación en el Periódico Oficial del Estado.
 
@@ -728,7 +725,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los dieciséis días del mes de diciembre de dos mil quince. El Gobernador Constitucional del Estado. C. RAFAEL MORENO VALLE ROSAS. Rúbrica. El Encargado de Despacho de la Secretaría General de Gobierno. C. JORGE BENITO CRUZ BERMÚDEZ. Rúbrica. El Secretario de la Contraloría. C. ALEJANDRO TORRES PALMER. Rúbrica.
 
-(Del Decreto del Honorable Congreso del Estado, por el que reforma los artículos 67 y 936 del Código Civil para el Estado Libre y Soberano de Puebla, asimismo reforma la fracción XXIII y adiciona la XXIV del artículo 50 de la Ley de Responsabilidades de los Servidores Públicos del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 31 de diciembre de 2015, Número 22, Décima Octava Sección, Tomo CDLXXXVIII).
+**(Del Decreto del Honorable Congreso del Estado, por el que reforma los artículos 67 y 936 del Código Civil para el Estado Libre y Soberano de Puebla, asimismo reforma la fracción XXIII y adiciona la XXIV del artículo 50 de la Ley de Responsabilidades de los Servidores Públicos del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 31 de diciembre de 2015, Número 22, Décima Octava Sección, Tomo CDLXXXVIII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día hábil siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -738,9 +735,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los dieciséis días del mes de diciembre de dos mil quince. El Gobernador Constitucional del Estado. C. RAFAEL MORENO VALLE ROSAS. Rúbrica. El Encargado de Despacho de la Secretaría General de Gobierno. C. JORGE BENITO CRUZ BERMÚDEZ. Rúbrica. El Secretario de la Contraloría. C. ALEJANDRO TORRES PALMER. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que deroga diversas disposiciones de la Ley de Responsabilidades de los
-
-Oficial del Estado, el Viernes 29 de diciembre de 2017, Número 20, Novena Sección, Tomo DXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que deroga diversas disposiciones de la Ley de Responsabilidades de los Servidores Públicos del Estado de Puebla; publicado en el Periódico Oficial del Estado, el Viernes 29 de diciembre de 2017, Número 20, Novena Sección, Tomo DXII).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.
 
@@ -754,9 +749,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los quince días del mes de diciembre de dos mil diecisiete. El Gobernador Constitucional del Estado. C. JOSÉ ANTONIO GALI FAYAD. Rúbrica. El Secretario General de Gobierno. C. DIÓDORO HUMBERTO CARRASCO ALTAMIRANO. Rúbrica. El Secretario de la Contraloría. C. RODOLFO SÁNCHEZ CORRO. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción III del artículo 9 de la Ley de Responsabilidades de los
-
-Oficial del Estado, el viernes 28 de junio de 2019, Número 20, Cuarta Sección, Tomo DXXX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción III del artículo 9 de la Ley de Responsabilidades de los Servidores Públicos del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 28 de junio de 2019, Número 20, Cuarta Sección, Tomo DXXX).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.
 
@@ -768,9 +761,7 @@ EL GOBERNADOR INTERINO hará publicar y cumplir la presente disposición. Dada e
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los treinta y un días del mes de mayo de dos mil diecinueve. El Gobernador Interino del Estado Libre y Soberano de Puebla. C. GUILLERMO PACHECO PULIDO. Rúbrica. El Secretario General de Gobierno. C. FERNANDO LUIS MANZANILLA PRIETO. Rúbrica. La Encargada de Despacho de la Secretaría de la Contraloría. C. KAREN BERLANGA VALDÉS. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción II del artículo 3 de la Ley de Responsabilidades de los
-
-Oficial del Estado, el miércoles 2 diciembre de 2020, Número 2, Sexta Sección, Tomo DXLVIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción II del artículo 3 de la Ley de Responsabilidades de los Servidores Públicos del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 2 diciembre de 2020, Número 2, Sexta Sección, Tomo DXLVIII).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.
 
@@ -780,7 +771,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, al primer día del mes de diciembre de dos mil veinte. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. El Secretario de Gobernación. CIUDADANO DAVID MÉNDEZ MÁRQUEZ. Rúbrica. La Secretaria de la Función Pública. CIUDADANA AMANDA GÓMEZ NAVA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que Se reforman los artículos 1, 3, 6, el primer párrafo y los incisos a) y b) del 14, el 16, la fracción I del 28, el 46, el 47 y el 48, todos de la Ley de Responsabilidades de los Servidores Públicos del Estado de Puebla; publicado en el Periódico Oficial del Estado, el domingo 15 de marzo de 2026, Número 11, Quinta Sección, Tomo DCXI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que Se reforman los artículos 1, 3, 6, el primer párrafo y los incisos a) y b) del 14, el 16, la fracción I del 28, el 46, el 47 y el 48, todos de la Ley de Responsabilidades de los Servidores Públicos del Estado de Puebla; publicado en el Periódico Oficial del Estado, el domingo 15 de marzo de 2026, Número 11, Quinta Sección, Tomo DCXI).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor una vez que se cumpla con lo dispuesto por los artículos TRANSITORIOS DÉCIMO SEXTO y DÉCIMO SÉPTIMO de la Declaratoria del Decreto por el cual se
 

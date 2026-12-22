@@ -608,7 +608,7 @@ III. No suspenderán la ejecución de la determinación impugnada;
 
 IV. Las resoluciones judiciales serán recurribles solo por los medios y en los casos expresamente establecidos;
 
-V. El derecho de recurrir corresponderá́ sólo a quien le sea expresamente otorgado y pueda resultar afectado por la determinación;
+V. El derecho de recurrir corresponderá sólo a quien le sea expresamente otorgado y pueda resultar afectado por la determinación;
 
 VI. Se interpondrán en las condiciones de tiempo y forma que se determinan en esta ley, con indicación especifica de la parte impugnada de la resolución recurrida;
 
@@ -618,7 +618,7 @@ VIII. Deberán sustentarse en el reproche de los defectos que causan la afectaci
 
 IX. Las partes podrán desistirse de los recursos interpuestos; y
 
-X. La resolución impugnada no podrá́ modificarse en perjuicio de su recurrente.
+X. La resolución impugnada no podrá modificarse en perjuicio de su recurrente.
 
 ###### Artículo 55.
 
@@ -730,7 +730,7 @@ ARTÍCULO QUINTO. Se derogan las disposiciones que contravengan este Decreto.
 
 DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO, DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS VEINTISIETE DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL CATORCE. PRESIDENTA.- DIP. EDITH AGUILAR VILLAVICENCIO.- Rúbrica. SECRETARIA.- DIP. DORA ELDA OROPEZA VILLALEJO.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 2379
 

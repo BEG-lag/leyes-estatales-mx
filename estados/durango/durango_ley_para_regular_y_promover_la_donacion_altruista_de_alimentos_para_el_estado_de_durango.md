@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2015-12-10'
 ---
 
 # Ley para Regular y Promover la Donación Altruista de Alimentos para el Estado de Durango
@@ -176,13 +177,11 @@ DIP. KARLA ALEJANDRA ZAMORA GARCÍA.-PRESIDENTA, DIP. MA. DEL REFUGIO VAZQUEZ RO
 
 DECRETO No. 492, LXV LEGISLATURA, PERIÓDICO OFICIAL No. 40, DE FECHA 19 DE MAYO DE 2013.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 462, LXVI LEGISLATURA, PERIÓDICO OFICIAL No. 99 BIS, DE FECHA 10 DE DICIEMBRE DE 2015.
 
 ARTÍCULO ÚNICO.- Se reforma el artículo 1, de la Ley para Regular y Promover la Donación Altruista de Alimentos para el Estado de Durango, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 

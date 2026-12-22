@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-10-14'
 ---
 
 # Ley de Conservación y Desarrollo del Arbolado Urbano del Estado de Yucatán
@@ -1398,7 +1399,7 @@ Artículo cuadragésimo tercero. Se reforma el inciso d) y se adiciona el inciso
 
 Artículo cuadragésimo cuarto. Se deroga el inciso c) de la fracción IV del artículo 25 de la Ley de Salud Mental del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s:**
+**Transitorio s:**
 
 Artículo primero. Entrada en vigor
 
@@ -1440,7 +1441,7 @@ Artículo Primero. Se reforma la fracción II y se adicionan las fracciones III,
 
 Artículo Segundo. Se reforma el penúltimo párrafo del artículo 9; se reforma la fracción II del artículo 12, se adiciona la fracción V al artículo 54; se adiciona la fracción VII al primer párrafo del artículo 56; se reforman los incisos a) y c) de la fracción XX del artículo 58, y se adiciona un último párrafo al artículo 99, todos de la Ley de Conservación y Desarrollo del Arbolado Urbano del Estado de Yucatán, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Entrada en vigor.
 

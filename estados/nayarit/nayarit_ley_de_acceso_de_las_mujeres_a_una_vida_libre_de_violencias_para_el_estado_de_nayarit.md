@@ -588,7 +588,7 @@ VIII. Violencia simbólica. Es la expresión, emisión o difusión por cualquier
 
 *REFORMADA, P.O. 6 DE MARZO DE 2026*
 
-IX. Violencia Vicaria. Aquella violencia cometida contra la mujer, que ejerce la persona que mantenga o haya mantenido una relación de hecho o de pareja con aquella, y que por sí o por interpósita persona, utilice como medio a descendencia de ésta para causarle daño, generando una consecuente afectación psicoemocional e incluso física, económica, patrimonial o de cualquier otro tipo, tanto a la víctima, como a quienes fungieren como medio. Con independencia de lo anterior, este tipo de violencia se regulará en los términos y forma que al efecto establezca el Código Penal para el Estado de Nayarit;
+IX. Violencia Vicaria. Aquella violencia cometida contra la mujer, que ejerce la persona que mantenga o haya mantenido una relación de hecho o de pareja con aquella, y que por sí o por interpósita persona, utilice como medio a descendencia de ésta para causarle daño, generando una consecuente afectación psicoemocional e incluso física, económica, patrimonial o de cualquier otro tipo, tanto a la víctima, como a quienes fungieren como medio. Con independencia de lo anterior, este tipo de violencia se regulará en los términos y forma que al efecto establezca el Código Penal para el Estado de Nayarit;
 
 X. Violencia a través de interpósita persona. Es cualquier acto u omisión que, con el objetivo de causar perjuicio o daño a las mujeres, se dirige contra las hijas y/o hijos, familiares o personas allegadas, ya sea que se tenga o se haya tenido relación de matrimonio o concubinato; o mantenga o se haya mantenido una relación de hecho con la persona agresora; lo anterior aplica incluso cuando no se cohabite en el mismo domicilio.
 

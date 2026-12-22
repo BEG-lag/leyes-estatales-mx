@@ -3,13 +3,14 @@ title: Ley de Fomento para la Lectura y el Libro del Estado de Chiapas
 slug: chiapas_ley_de_fomento_para_la_lectura_y_el_libro_del_estado_de_chiapas
 kind: ley
 jurisdiction: Chiapas
-last_reform: '2017-05-16'
+last_reform: '2017-05-17'
 articles: 39
 source: https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0091.pdf?v=Ng==
 publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2017-05-16'
 ---
 
 # Ley de Fomento para la Lectura y el Libro del Estado de Chiapas

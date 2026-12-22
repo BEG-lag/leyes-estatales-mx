@@ -3,7 +3,6 @@ title: Ley para la Promoción, Fomento y Desarrollo de la Industria Cinematográ
 slug: tabasco_ley_para_la_promocion_fomento_y_desarrollo_de_la_industria_cinematografica_y_aud_04c0f5a8
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2024-02-02'
 articles: 32
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2023/12/Ley-para-la-Promocion-Fomento-y-Desarrollo-de-la-Industria-Cinematografica-y-Audiovisual-del-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco

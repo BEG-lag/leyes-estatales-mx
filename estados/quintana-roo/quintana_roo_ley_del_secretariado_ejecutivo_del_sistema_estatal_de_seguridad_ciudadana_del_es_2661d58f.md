@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-02-12'
 ---
 
 # Ley del Secretariado Ejecutivo del Sistema Estatal de Seguridad Ciudadana del Estado de Quintana Roo
@@ -506,7 +507,7 @@ Diputada Presidenta: Diputado Secretario:
 
 Lic. Luz Gabriela Mora Castillo. C. Ricardo Velazco Rodríguez.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 091 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 12 DE FEBRERO DE 2025.
 

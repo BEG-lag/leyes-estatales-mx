@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-12-28'
 ---
 
 # Reglamento para la Constitución y Registro de Partidos Políticos Estatales
@@ -914,7 +915,7 @@ DIRECCIÓN DE PRERROGATIVAS
 
 Anexo 3 | PPE-TPA | Tabla de Porcentajes de Afiliados
 
-Logotipo de la Organización de CiudadanosLogotipo de la Organización de Ciudadanos
+Logotipo de la Organización de Ciudadanos
 
 Ciudad Victoria, Tamaulipas, a \_\_ de enero de 2017
 
@@ -968,7 +969,7 @@ Representante legal de la organización de ciudadanos \_\_\_\_\_\_\_\_\_\_
 
 FORMATO PPE-NI (ANEXO 1)
 
-Logotipo de la Organización de CiudadanosLogotipo de la Organización de Ciudadanos
+Logotipo de la Organización de Ciudadanos
 
 Ciudad Victoria, Tamaulipas, a \_\_ de enero de 2018
 

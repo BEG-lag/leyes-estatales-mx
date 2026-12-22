@@ -8,11 +8,21 @@ articles: 98
 source: https://www.congresocdmx.gob.mx/archivo-d674f8eefb96d0eeb355688dfc86568f0e8d4c89.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2024-03-27'
+pending_reforms:
+- published: '2026-07-23'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-24'
+  articles:
+  - '13'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 23-07-2026 que este texto no incluye.
 ---
 
 # Ley para Prevenir y Eliminar la Discriminación de la Ciudad de México
+
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 1.
 
@@ -274,7 +284,7 @@ VIII. El trato diferenciado que en su beneficio reciba una persona que padezca a
 
 IX. En general, todas las que no tengan el propósito o efecto de anular o menoscabar los derechos y libertades o la igualdad de oportunidades y de trato de las personas, ni de atentar contra los derechos específicos y la dignidad humana.
 
-S e c c i ó n P r i m e r a D e l a a p l i c a c i ó n , a c t u a c i ó n , i n t e r p r e t a c i ó n y c u m p l i m i e n t o d e l a l e y
+##### Sección Primera · De la aplicación, actuación, interpretación y cumplimiento de la l e y
 
 ###### Artículo 8.
 
@@ -358,7 +368,7 @@ Ningún ente público o persona servidora pública en la Ciudad de México podr�
 
 Toda contravención a lo dispuesto en este artículo, se sancionará de conformidad con lo previsto en la Ley de Responsabilidades Administrativas de la Ciudad de México y demás normas aplicables
 
-C A P Í T U L O I I M E D I D A S G E N E R A L E S A F A V O R D E L A I G U A L D A D D E O P O R T U N I D A D E S
+#### CAPÍTULO II · MEDIDAS GENERALES A FAVOR DE LA IGUALDAD DE OPORTUNIDADES
 
 ###### Artículo 13.
 
@@ -508,9 +518,9 @@ IV. Promover la accesibilidad de información y comunicación; y
 
 V. Promover que se eliminen contenidos que reproduzcan estereotipos y prejuicios que legitimen o refuercen la discriminación y la violencia.
 
-C A P Í T U L O I I I M E D I D A S P O S I T I V A S E S P E C Í F I C A S A F A V O R D E L A I G U A L D A D D E O P O R T U N I D A D E S
+#### CAPÍTULO III · MEDIDAS POSITIVAS ESPECÍFICAS A FAVOR DE LA IGUALDAD DE OPORTUNIDADES
 
-S e c c i ó n P r i m e r a D i s p o s i c i o n e s G e n e r a l e s
+##### Sección Primera · Disposiciones Generales
 
 ###### Artículo 19.
 
@@ -884,7 +894,7 @@ IV. Diseñar e implementar campañas de difusión de los procedimientos y trámi
 
 V. Diseñar, implementar y evaluar un programa de albergues especiales y exclusivos, con independencia de la situación o calidad migratoria en la que se encuentren las personas, cuya vida, seguridad, salud e integridad personal se encuentre en riesgo de ser violentada;
 
-VI. Diseñar e implementar acciones de aprendizaje especializado para personas en contexto de movilidad humana que no hablen español, a fin de que se facilite su inserción en la población
+VI. Diseñar e implementar acciones de aprendizaje especializado para personas en contexto de movilidad humana que no hablen español, a fin de que se facilite su inserción en la población de la Ciudad de México;
 
 VII. Diseñar y actualizar un diagnóstico sociodemográfico respecto de las tendencias que se están presentando en torno a la demanda laboral en la Ciudad México, a fin de generar acciones encaminadas a prevenir el incremento en el desempleo de las poblaciones que enuncia el artículo;
 
@@ -1030,9 +1040,9 @@ VIII. Implementar programas de creación de empleos formales, así como de acces
 
 IX. En los procesos de toma de decisiones sobre cuestiones relacionadas con las personas afrodescendientes y afromexicanas, las autoridades realizarán consulta atendiendo a los estándares de derechos humanos y colaborarán activamente con las comunidades y agrupaciones, así como con las organizaciones que las representan.
 
-C A P Í T U L O I V D E L C O N S E J O P A R A P R E V E N I R Y E L I M I N A R L A D I S C R I M I N A C I Ó N D E L A C I U D A D D E M É X I C O
+#### CAPÍTULO IV · DEL CONSEJO PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN DE LA CIUDAD DE MÉXICO
 
-S e c c i ó n P r i m e r a D e l a d e n o m i n a c i ó n , o b j e t o , d o m i c i l i o y p a t r i m o n i o
+##### Sección Primera · De la denominación, objeto, domicilio y patrimonio
 
 ###### Artículo 33.
 
@@ -1078,7 +1088,7 @@ IV. Los fondos que obtenga por el financiamiento de programas específicos, y
 
 V. Las aportaciones, donaciones, legados y demás liberalidades que reciba de personas físicas o morales.
 
-S e c c i ó n s e g u n d a D e l a s A t r i b u c i o n e s
+##### Sección segunda · De las Atribuciones
 
 ###### Artículo 37.
 
@@ -1168,7 +1178,7 @@ XLI. Realizar visitas para conocer y verificar la accesibilidad y no discriminac
 
 XLII. Las demás que establezcan la presente Ley y el Estatuto Orgánico del Consejo.
 
-S e c c i ó n T e r c e r a D e l o s Ó r g a n o s d e A d m i n i s t r a c i ó n
+##### Sección Tercera · De los Órganos de Administración
 
 ###### Artículo 38.
 
@@ -1270,7 +1280,7 @@ X. Emitir y suscribir opiniones e informes especiales, así como establecer medi
 
 XI. Las demás que le señalen la presente Ley y otras disposiciones legales.
 
-S e c c i ó n C u a r t a D e l a A s a m b l e a C o n s u l t i v a
+##### Sección Cuarta · De la Asamblea Consultiva
 
 ###### Artículo 46.
 
@@ -1324,7 +1334,7 @@ Las reglas de funcionamiento y organización de la Asamblea Consultiva se establ
 
 El Consejo proveerá a la Asamblea Consultiva de los recursos necesarios para el desempeño de sus funciones, de conformidad con lo establecido en el Reglamento.
 
-S e c c i ó n Q u i n t a P r e v e n c i o n e s G e n e r a l e s
+##### Sección Quinta · Prevenciones Generales
 
 ###### Artículo 53.
 
@@ -1332,9 +1342,9 @@ El Consejo se regirá por lo dispuesto en esta Ley, el Estatuto Orgánico y dem�
 
 Para tal efecto, ejercerá las atribuciones generales que correspondan a su naturaleza y objeto.
 
-C A P Í T U L O V D E L P R O C E D I M I E N T O P A R A D A R T R Á M I T E A L A S R E C L A M A C I O N E S Y Q U E J A S P R E S E N T A D A S P O R P R E S U N T A S C O N D U C T A S D I S C R I M I N A T O R I A S
+#### CAPÍTULO V · DEL PROCEDIMIENTO PARA DAR TRÁMITE A LAS RECLAMACIONES Y QUEJAS PRESENTADAS POR PRESUNTAS CONDUCTAS DISCRIMINATORIAS
 
-S e c c i ó n P r i m e r a D i s p o s i c i o n e s G e n e r a l e s
+##### Sección Primera · Disposiciones Generales
 
 ###### Artículo 54.
 
@@ -1484,7 +1494,7 @@ En ningún momento la presentación de una queja o reclamación ante el Consejo 
 
 El Consejo, en los casos considerados como graves, determinará a través del área encargada de la tramitación de los expedientes de queja o reclamación, las medidas preventivas para evitar consecuencias de difícil o imposible reparación.
 
-S e c c i ó n S e g u n d a D e l a R e c l a m a c i ó n
+##### Sección Segunda · De la Reclamación
 
 ###### Artículo 68.
 
@@ -1510,7 +1520,7 @@ Una vez cumplido el término señalado en el párrafo anterior, de persistir la 
 
 El Consejo podrá, si lo estima necesario, realizar las investigaciones procedentes en el ámbito de su competencia, ejerciendo las acciones pertinentes.
 
-S e c c i ó n T e r c e r a D e l a Q u e j a
+##### Sección Tercera · De la Queja
 
 ###### Artículo 72.
 
@@ -1564,7 +1574,7 @@ Cuando las partes lleguen a un acuerdo, se celebrará el convenio respectivo, de
 
 El convenio suscrito por las partes y aprobado por el Consejo tiene fuerza de cosa juzgada y trae aparejada ejecución, la que podrá promoverse ante los tribunales competentes en la vía de apremio o en juicio ejecutivo, a elección de la parte peticionaria.
 
-S e c c i ó n C u a r t a D e l a I n v e s t i g a c i ó n
+##### Sección Cuarta · De la Investigación
 
 ###### Artículo 79.
 
@@ -1606,7 +1616,7 @@ IV. Disculpa pública o privada; y
 
 V. Garantía de no repetición del hecho, acto u omisión de carácter discriminatorio.
 
-S e c c i ó n Q u i n t a D e l R e c u r s o d e R e v i s i ó n
+##### Sección Quinta · Del Recurso de Revisión
 
 ###### Artículo 84.
 
@@ -1658,7 +1668,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veinticinco días
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción 11, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 Y 67, fracción 11, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veintiocho días del mes de noviembre del año dos mil catorce.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, DR. MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- EL SECRETARIO DE GOBIERNO, HÉCTOR SERRANO CORTÉS.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, SALOMÓN CHERTORIVSKI WOLDENBERG.- FIRMA.- EL SECRETARIO DE FINANZAS, EDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN Y REFORMAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL, DE LA LEY DE LA COMISIÓN DE DERECHOS HUMANOS DEL DISTRITO FEDERAL Y DE LA LEY PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 18 DE NOVIEMBRE DE 2015.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN Y REFORMAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL, DE LA LEY DE LA COMISIÓN DE DERECHOS HUMANOS DEL DISTRITO FEDERAL Y DE LA LEY PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 18 DE NOVIEMBRE DE 2015.**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -1668,7 +1678,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los catorce días del
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veinticuatro días del mes de agosto del año dos mil quince.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, HIRAM ALMEIDA ESTRADA.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, AMALIA DOLORES GARCÍA MEDINA.- FIRMA.- LA SECRETARIA DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES, ROSA ÍCELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- EL SECRETARIO DE MOVILIDAD, HÉCTOR SERRANO CORTÉS, FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, FELIPE DE JESÚS GUTIÉRREZ GUTIÉRREZ.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, SALOMÓN CHERTORIVSKI WOLDENBERG.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, TANYA MÜLLER GARCÍA.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, EDGAR OSWALDO TUNGÜÍ RODRÍGUEZ.- FIRMA.- EL SECRETARIO DE TURISMO, MIGUEL TORRUCO MÁRQUES.- FIRMA.- EL SECRETARIO DE CULTURA, EDUARDO VÁZQUEZ MARTÍN.- FIRMA.- EL SECRETARIO DE PROTECCIÓN CIVIL, FAUSTO LUGO GARCÍA.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, MARÍA ALEJANDRA BARRALES MAGDALENO.- FIRMA.- EL SECRETARIO DE FINANZAS, ÉDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE CIENCIA, TECNOLOGÍA E INNOVACIÓN, RENÉ RAÚL DRUCKER COLÍN.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE CULTURA CÍVICA DEL DISTRITO FEDERAL, DE LA LEY PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN EN EL DISTRITO FEDERAL, DE LA LEY DE SALUD DEL DISTRITO FEDERAL Y DE LA LEY DE LOS DERECHOS DE LOS NIÑOS, NIÑAS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 24 DE ABRIL DE 2017.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE CULTURA CÍVICA DEL DISTRITO FEDERAL, DE LA LEY PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN EN EL DISTRITO FEDERAL, DE LA LEY DE SALUD DEL DISTRITO FEDERAL Y DE LA LEY DE LOS DERECHOS DE LOS NIÑOS, NIÑAS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 24 DE ABRIL DE 2017.**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -1678,7 +1688,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los treinta y un días del mes de marzo del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.-
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA DENOMINACIÓN, SE REFORMAN Y SE HOMOLOGA EL CUERPO NORMATIVO Y SE MODIFICA EL ARTÍCULO 27, FRACCIÓN V, Y SE ADICIONA UNA FRACCIÓN IX, A LA LEY PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 09 DE MARZO DE 2020.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA DENOMINACIÓN, SE REFORMAN Y SE HOMOLOGA EL CUERPO NORMATIVO Y SE MODIFICA EL ARTÍCULO 27, FRACCIÓN V, Y SE ADICIONA UNA FRACCIÓN IX, A LA LEY PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 09 DE MARZO DE 2020.**
 
 PRIMERO. – Publíquese en la Gaceta Oficial de la Ciudad de México.
 
@@ -1688,7 +1698,7 @@ TERCERO. - Se derogan todas aquellas disposiciones que se opongan al presente de
 
 Palacio Legislativo del Congreso de la Ciudad de México, a los treinta y uno días del mes de octubre del año dos mil diecinueve.- POR LA MESA DIRECTIVA.- DIPUTADA ISABELA ROSALES HERRERA, PRESIDENTA.- DIPUTADA MARTHA SOLEDAD ÁVILA VENTURA, SECRETARIA.- DIPUTADA MARGARITA SALDAÑA HERNÁNDEZ, SECRETARIA.- (Firmas) Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los seis días del mes de marzo del año dos mil veinte .- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA EL ARTÍCULO 23 BIS A LA LEY PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN EN LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 12 DE OCTUBRE DE 2020.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA EL ARTÍCULO 23 BIS A LA LEY PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN EN LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 12 DE OCTUBRE DE 2020.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial de la Ciudad de México.
 
@@ -1700,7 +1710,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los diez días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los nueve días del mes de octubre del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE DESARROLLO URBANO Y VIVIENDA, ILEANA AUGUSTA VILLALOBOS ESTRADA.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, HAYDEÉ SOLEDAD ARAGÓN MARTÍNEZ.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, NÉSTOR VARGAS SOLANO.- FIRMA
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMAN LOS SIGUIENTES: ARTÍCULO 1, ARTÍCULO 2, ARTÍCULO 3, SE DEROGAN Y ADICIONAN DIVERSAS FRACCIONES DEL ARTÍCULO 4, SE REFORMA EL ARTÍCULO 5, ARTÍCULO 6, ARTÍCULO 7, ARTÍCULO 8, ARTÍCULO 9, ARTÍCULO 10 , ARTÍCULO 11, ARTÍCULO 12, ARTÍCULO 13, ARTÍCULO 14 , ARTÍCULO 15, ARTÍCULO 16 , ARTÍCULO 17, ARTÍCULO 18, ARTÍCULO 19 , ARTÍCULO 20, ARTÍCULO 21, SE ADICIONA EL ARTÍCULO 21 BIS, ARTÍCULO 22, ARTÍCULO 23, ARTÍCULO 24, ARTÍCULO 25, ARTÍCULO 26, ARTÍCULO 27, ARTÍCULO 28, ARTÍCULO 29, ARTÍCULO 30 , ARTÍCULO 31, ARTÍCULO 32, SE ADICIONA EL ARTÍCULO 32 BIS, SE ADICIONA EL ARTÍCULO 32 TER, SE ADICIONA EL ARTÍCULO 32 QUATER, SE ADICIONA EL ARTÍCULO 32 QUINQUIES, SE REFORMA EL ARTÍCULO 33, ARTÍCULO 34, ARTÍCULO 35, ARTÍCULO 36, ARTÍCULO 37, ARTÍCULO 38, ARTÍCULO 39, ARTÍCULO 40, ARTÍCULO 41, ARTÍCULO 42, ARTÍCULO 43, ARTÍCULO 44, ARTÍCULO 45, ARTÍCULO 47 , ARTÍCULO 48, ARTÍCULO 49, ARTÍCULO 50, ARTÍCULO 52, ARTÍCULO 53, ARTÍCULO 54, SE ADICIONA EL ARTÍCULO 54 BIS, SE ADICIONA EL ARTÍCULO 54 TER, SE REFORMA EL ARTÍCULO 55, ARTÍCULO 56, SE DEROGA EL ARTÍCULO 57, ARTÍCULO 58, ARTÍCULO 59, ARTÍCULO 60, SE ADICIONA EL ARTÍCULO 60 BIS, SE REFORMA EL ARTÍCULO 61, ARTÍCULO 62, ARTÍCULO 63, ARTÍCULO 64, SE ADICIONA EL ARTÍCULO 64 BIS, SE ADICIONA EL ARTÍCULO 64 TER, SE REFORMA EL ARTÍCULO 65, ARTÍCULO 66, ARTÍCULO 67, SE ADICIONA EL ARTÍCULO 67 BIS, SE REFORMA EL ARTÍCULO 68, ARTÍCULO 69, ARTÍCULO 70, ARTÍCULO 71, ARTÍCULO 72, ARTÍCULO 73, SE ADICIONA EL ARTÍCULO 73 BIS, SE REFORMA EL ARTÍCULO 74, ARTÍCULO 75, ARTÍCULO 76, ARTÍCULO 77, ARTÍCULO 78, ARTÍCULO 79, ARTÍCULO 80, ARTÍCULO 82, ARTÍCULO 83, SE ADICIONA EL ARTÍCULO 83 BIS Y SE REFORMA EL ARTÍCULO 84 DE LA LEY PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN DE LA CIUDAD DE MÉXICO, PUBLICADA EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 14 DE OCTUBRE DE 2020.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMAN LOS SIGUIENTES: ARTÍCULO 1, ARTÍCULO 2, ARTÍCULO 3, SE DEROGAN Y ADICIONAN DIVERSAS FRACCIONES DEL ARTÍCULO 4, SE REFORMA EL ARTÍCULO 5, ARTÍCULO 6, ARTÍCULO 7, ARTÍCULO 8, ARTÍCULO 9, ARTÍCULO 10 , ARTÍCULO 11, ARTÍCULO 12, ARTÍCULO 13, ARTÍCULO 14 , ARTÍCULO 15, ARTÍCULO 16 , ARTÍCULO 17, ARTÍCULO 18, ARTÍCULO 19 , ARTÍCULO 20, ARTÍCULO 21, SE ADICIONA EL ARTÍCULO 21 BIS, ARTÍCULO 22, ARTÍCULO 23, ARTÍCULO 24, ARTÍCULO 25, ARTÍCULO 26, ARTÍCULO 27, ARTÍCULO 28, ARTÍCULO 29, ARTÍCULO 30 , ARTÍCULO 31, ARTÍCULO 32, SE ADICIONA EL ARTÍCULO 32 BIS, SE ADICIONA EL ARTÍCULO 32 TER, SE ADICIONA EL ARTÍCULO 32 QUATER, SE ADICIONA EL ARTÍCULO 32 QUINQUIES, SE REFORMA EL ARTÍCULO 33, ARTÍCULO 34, ARTÍCULO 35, ARTÍCULO 36, ARTÍCULO 37, ARTÍCULO 38, ARTÍCULO 39, ARTÍCULO 40, ARTÍCULO 41, ARTÍCULO 42, ARTÍCULO 43, ARTÍCULO 44, ARTÍCULO 45, ARTÍCULO 47 , ARTÍCULO 48, ARTÍCULO 49, ARTÍCULO 50, ARTÍCULO 52, ARTÍCULO 53, ARTÍCULO 54, SE ADICIONA EL ARTÍCULO 54 BIS, SE ADICIONA EL ARTÍCULO 54 TER, SE REFORMA EL ARTÍCULO 55, ARTÍCULO 56, SE DEROGA EL ARTÍCULO 57, ARTÍCULO 58, ARTÍCULO 59, ARTÍCULO 60, SE ADICIONA EL ARTÍCULO 60 BIS, SE REFORMA EL ARTÍCULO 61, ARTÍCULO 62, ARTÍCULO 63, ARTÍCULO 64, SE ADICIONA EL ARTÍCULO 64 BIS, SE ADICIONA EL ARTÍCULO 64 TER, SE REFORMA EL ARTÍCULO 65, ARTÍCULO 66, ARTÍCULO 67, SE ADICIONA EL ARTÍCULO 67 BIS, SE REFORMA EL ARTÍCULO 68, ARTÍCULO 69, ARTÍCULO 70, ARTÍCULO 71, ARTÍCULO 72, ARTÍCULO 73, SE ADICIONA EL ARTÍCULO 73 BIS, SE REFORMA EL ARTÍCULO 74, ARTÍCULO 75, ARTÍCULO 76, ARTÍCULO 77, ARTÍCULO 78, ARTÍCULO 79, ARTÍCULO 80, ARTÍCULO 82, ARTÍCULO 83, SE ADICIONA EL ARTÍCULO 83 BIS Y SE REFORMA EL ARTÍCULO 84 DE LA LEY PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN DE LA CIUDAD DE MÉXICO, PUBLICADA EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 14 DE OCTUBRE DE 2020.**
 
 PRIMERO.- Publíquese el presente Decreto en la Gaceta Oficial de la Ciudad de México y en el Diario Oficial de la Federación para su mayor difusión.
 
@@ -1708,13 +1718,13 @@ SEGUNDO.- El presente Decreto entrará en vigor al día siguiente de su publicac
 
 TERCERO.- A la entrada en vigor del presente Decreto, la persona titular del Consejo y las personas titulares tanto del Sistema de planeación así como del Instituto de Planeación Prospectiva de la Ciudad de México, se coordinarán efectivamente para la formulación y elaboración del Programa para Prevenir y Eliminar la Discriminación en la Ciudad de México a que hace referencia el artículo 37 de la presente ley.
 
-CUARTO.- Se concede un plazo máximo de 180 días naturales a la Jefatura de Gobierno de la Ciudad de México a efecto de que se actualice el Reglamento del Consejo para Prevenir y Eliminar la Discriminación
+CUARTO.- Se concede un plazo máximo de 180 días naturales a la Jefatura de Gobierno de la Ciudad de México a efecto de que se actualice el Reglamento del Consejo para Prevenir y Eliminar la Discriminación de la Ciudad de México.
 
 Palacio Legislativo del Congreso de la Ciudad de México, a los diez días del mes de septiembre del año dos mil veinte.-POR LA MESA DIRECTIVA.- DIPUTADA MARGARITA SALDAÑA HERNÁNDEZ, PRESIDENTA.- DIPUTADA DONAJI OFELIA OLIVERA REYES, SECRETARIA.- DIPUTADO HÉCTOR BARRERA MARMOLEJO, SECRETARIO.- (Firmas)
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los doce días del mes de octubre del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUIZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID AURORA GÓMEZ SARACÍBAR.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LARISA ORTIZ QUINTERO.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, HAYDEÉ SOLEDAD ARAGÓN MARTÍNEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA EL ARTÍCULO 206 DEL CÓDIGO PENAL PARA EL DISTRITO FEDERAL. SE REFORMA EL ARTICULO 12 DE LA LEY PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN DE LA CIUDAD DE MÉXICO. SE MODIFICA LA FRACCIÓN I DEL ARTÍCULO 26 DE LA LEY DE CULTURA CÍVICA DE LA CIUDAD DE MÉXICO. SE MODIFICA EL PRIMER PÁRRAFO DEL ARTÍCULO 10, 65 Y 66 PÁRRAFO PRIMERO Y SE ADICIONA LA FRACCIÓN VIII BIS, AL APARTADO A, DEL ARTÍCULO 10, TODOS DE LA LEY DE ESTABLECIMIENTOS MERCANTILES PARA LA CIUDAD DE MÉXICO. SE MODIFICA EL PÁRRAFO PRIMERO DEL ARTÍCULO 7 Y SE LE ADICIONA LA FRACCIÓN I BIS AL ARTÍCULO 49, TODOS DE LA LEY DE RESPONSABILIDADES ADMINISTRATIVAS DE LA CIUDAD DE MÉXICO. SE MODIFICA EL PRIMER PÁRRAFO Y SE ADICIONA LA FRACCIÓN III BIS, AMBAS AL ARTÍCULO 5 DE LA LEY DE PROTECCIÓN Y FOMENTO AL EMPLEO DEL DISTRITO FEDERAL. Y SE ADICIONA LA FRACCIÓN XXXVIII BIS AL ARTÍCULO 9, LA FRACCIÓN VII AL ARTÍCULO 77, LA FRACCIÓN XI AL ARTÍCULO 86, LA FRACCIÓN XIX AL ARTÍCULO 129, Y SE MODIFICAN LAS FRACCIONES V Y VI DEL ARTÍCULO 77, LAS FRACCIONES IX Y X DEL ARTÍCULO 86, EL ARTÍCULO 117, LAS FRACCIONES XVII Y XVIII DEL ARTÍCULO 129, TODOS DE LA LEY DE EDUCACIÓN DE LA CIUDAD DE MÉXICO; PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 15 DE JUNIO DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA EL ARTÍCULO 206 DEL CÓDIGO PENAL PARA EL DISTRITO FEDERAL. SE REFORMA EL ARTICULO 12 DE LA LEY PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN DE LA CIUDAD DE MÉXICO. SE MODIFICA LA FRACCIÓN I DEL ARTÍCULO 26 DE LA LEY DE CULTURA CÍVICA DE LA CIUDAD DE MÉXICO. SE MODIFICA EL PRIMER PÁRRAFO DEL ARTÍCULO 10, 65 Y 66 PÁRRAFO PRIMERO Y SE ADICIONA LA FRACCIÓN VIII BIS, AL APARTADO A, DEL ARTÍCULO 10, TODOS DE LA LEY DE ESTABLECIMIENTOS MERCANTILES PARA LA CIUDAD DE MÉXICO. SE MODIFICA EL PÁRRAFO PRIMERO DEL ARTÍCULO 7 Y SE LE ADICIONA LA FRACCIÓN I BIS AL ARTÍCULO 49, TODOS DE LA LEY DE RESPONSABILIDADES ADMINISTRATIVAS DE LA CIUDAD DE MÉXICO. SE MODIFICA EL PRIMER PÁRRAFO Y SE ADICIONA LA FRACCIÓN III BIS, AMBAS AL ARTÍCULO 5 DE LA LEY DE PROTECCIÓN Y FOMENTO AL EMPLEO DEL DISTRITO FEDERAL. Y SE ADICIONA LA FRACCIÓN XXXVIII BIS AL ARTÍCULO 9, LA FRACCIÓN VII AL ARTÍCULO 77, LA FRACCIÓN XI AL ARTÍCULO 86, LA FRACCIÓN XIX AL ARTÍCULO 129, Y SE MODIFICAN LAS FRACCIONES V Y VI DEL ARTÍCULO 77, LAS FRACCIONES IX Y X DEL ARTÍCULO 86, EL ARTÍCULO 117, LAS FRACCIONES XVII Y XVIII DEL ARTÍCULO 129, TODOS DE LA LEY DE EDUCACIÓN DE LA CIUDAD DE MÉXICO; PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 15 DE JUNIO DE 2022.**
 
 Primero. - Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1724,7 +1734,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los nueve días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los catorce días del mes de junio del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- LA SECRETARIA DE CULTURA, CLAUDIA STELLA CURIEL DE ICAZA.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUIZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, CARLOS ALBERTO ULLOA PÉREZ.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID GÓMEZ SARACÍBAR.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, JESÚS ANTONIO ESTEVA MEDINA.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LAURA ITA ANDEHUI RUIZ MONDRAGÓN.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO, JOSÉ LUIS RODRÍGUEZ DÍAZ DE LEÓN.- FIRMA.- LA SECRETARIA DE TURISMO, REBECA OLIVIA SÁNCHEZ SANDÍN.- FIRMA.- EL CONSEJERO JURÍDICO, NÉSTOR VARGAS SOLANO.- FIRMA.-
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN LAS FRACCIONES XIX BIS, XXXIV BIS Y EL XXXVIII BIS, AL ARTÍCULO 4, SE MODIFICA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 5, Y LA FRACCIÓN XV DEL ARTÍCULO 6, DE LA LEY PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE MARZO DE 2024.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN LAS FRACCIONES XIX BIS, XXXIV BIS Y EL XXXVIII BIS, AL ARTÍCULO 4, SE MODIFICA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 5, Y LA FRACCIÓN XV DEL ARTÍCULO 6, DE LA LEY PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE MARZO DE 2024.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

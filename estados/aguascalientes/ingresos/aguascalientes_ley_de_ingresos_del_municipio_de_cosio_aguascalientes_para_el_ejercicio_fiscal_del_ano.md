@@ -3,16 +3,18 @@ title: Ley de Ingresos del Municipio de Cosío, Aguascalientes, para el Ejercici
 slug: aguascalientes_ley_de_ingresos_del_municipio_de_cosio_aguascalientes_para_el_ejercicio_fiscal_del_ano
 kind: ley
 jurisdiction: Aguascalientes
-last_reform: '2026-01-01'
+last_reform: '2025-12-26'
 articles: 86
 source: https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/2532
 publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-26'
 numbering_gaps:
   missing: 1
   duplicated: 0
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Cosío, Aguascalientes, para el Ejercicio Fiscal del Año

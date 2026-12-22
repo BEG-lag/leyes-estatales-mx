@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-02-23'
 ---
 
 # Ley de Carrera Judicial del Estado de Puebla
@@ -346,7 +347,7 @@ Las resoluciones serán definitivas e inatacables.
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE CARRERA JUDICIAL DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el jueves 23 de marzo de 2023, Número 16, Quinta Sección, Tomo DLXXV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE CARRERA JUDICIAL DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el jueves 23 de marzo de 2023, Número 16, Quinta Sección, Tomo DLXXV).**
 
 PRIMERO. La presente Ley deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación. SEGUNDO. Se derogan todas las disposiciones que se opongan a la presente Ley.
 
@@ -358,7 +359,7 @@ Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III 
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el acápite del artículo 11 y la fracción IV del 22; adiciona un último párrafo al 22, y deroga el último párrafo del 8 y la fracción II del 11, todos de la Ley de Carrera Judicial del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 23 de febrero de 2024, Número 16, Cuarta Sección Vespertina, Tomo DLXXXVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el acápite del artículo 11 y la fracción IV del 22; adiciona un último párrafo al 22, y deroga el último párrafo del 8 y la fracción II del 11, todos de la Ley de Carrera Judicial del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 23 de febrero de 2024, Número 16, Cuarta Sección Vespertina, Tomo DLXXXVI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

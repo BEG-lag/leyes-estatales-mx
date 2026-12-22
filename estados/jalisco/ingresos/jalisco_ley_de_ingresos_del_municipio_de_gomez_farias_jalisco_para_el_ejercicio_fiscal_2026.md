@@ -10,9 +10,11 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-25'
 numbering_gaps:
   missing: 1
   duplicated: 0
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Gómez Farías, Jalisco para el ejercicio fiscal 2026
@@ -4003,8 +4005,6 @@ K. Convenios | 180,000.00 | 189,000.00
 
 L. Otros Ingresos de Libre Disposición | | -
 
-\| | -
-
 2\. Transferencias Federales Etiquetadas | | -
 
 A. Aportaciones | | -
@@ -4017,17 +4017,11 @@ D. Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilac
 
 E. Otras Transferencias Federales Etiquetadas | | -
 
-\| | -
-
 3\. Ingresos Derivados de Financiamientos | | -
 
 A. Ingresos Derivados de Financiamientos | | -
 
-\| | -
-
 4\. Total de Ingresos Proyectados | | -
-
-\| | -
 
 Datos Informativos | | -
 

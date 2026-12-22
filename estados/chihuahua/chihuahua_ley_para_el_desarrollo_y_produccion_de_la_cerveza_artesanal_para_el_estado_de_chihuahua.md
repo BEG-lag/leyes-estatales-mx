@@ -3,6 +3,7 @@ title: Ley para el Desarrollo y Producción de la Cerveza Artesanal para el Esta
 slug: chihuahua_ley_para_el_desarrollo_y_produccion_de_la_cerveza_artesanal_para_el_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2024-08-17'
 articles: 19
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1447.doc
 publisher: H. Congreso del Estado de Chihuahua

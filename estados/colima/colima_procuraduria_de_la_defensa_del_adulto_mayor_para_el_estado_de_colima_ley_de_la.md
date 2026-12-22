@@ -8,8 +8,9 @@ articles: 69
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/procuraduria_defensa_adulto_mayor_24agosto2024.doc
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2013-09-07'
 ---
 
 # Ley de la Procuraduría de la Defensa del Adulto Mayor para el Estado de Colima

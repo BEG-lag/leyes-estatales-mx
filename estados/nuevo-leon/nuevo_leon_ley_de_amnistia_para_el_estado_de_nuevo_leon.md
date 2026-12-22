@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-11-21'
 ---
 
 # Ley de Amnistía para el Estado de Nuevo León
@@ -26,37 +27,37 @@ III. Por el delito de sedición, o porque hayan invitado, instigado o incitado a
 
 IV. A las personas indiciadas y sentenciadas por exceso de legítima defensa en la protección de su vida e integridad, la de su familia o cualquier persona a que tuviera la obligación de cuidar o proteger.
 
-Para lo establecido en las fracciones de este artículo se considerará para su interpretación y aplicación, el principio pro persona sobre todo a aquellas que se encuentren en situación de vulnerabilidad y discriminación derivadas de sus condiciones sociales, económicas, culturales o psicológicas, así como quienes hayan presentado riesgo o violación integral de sus derechos humanos.
+Para lo establecido en las fracciones de este artículo se considerará para su interpretación y aplicación, el principio pro persona sobre todo a aquellas que se encuentren en situación de vulnerabilidad y discriminación derivadas de sus condiciones sociales, económicas, culturales o psicológicas, así como quienes hayan presentado riesgo o violación integral de sus derechos humanos.
 
 ###### Artículo 2.
 
-No se concederá́ el beneficio de esta Ley a quienes hayan cometido delitos contra la vida o la integridad corporal, salvo lo establecido en el artículo 1, fracción I de esta Ley; ni a quienes hayan cometido el delito de privación ilegal de Ia libertad, o cuando se hayan utilizado en la comisión del delito armas de fuego. Tampoco se podrán beneficiar las personas indiciadas por los delitos que ameriten prisión preventiva oficiosa, de acuerdo con lo señalado en la Constitución Política del Estado Libre y Soberano de Nuevo León, y su correlativo artículo 19 de la Constitución Política de los Estados Unidos Mexicanos, que sean de competencia estatal o que hayan cometido otros delitos graves del orden estatal.
+No se concederá el beneficio de esta Ley a quienes hayan cometido delitos contra la vida o la integridad corporal, salvo lo establecido en el artículo 1, fracción I de esta Ley; ni a quienes hayan cometido el delito de privación ilegal de Ia libertad, o cuando se hayan utilizado en la comisión del delito armas de fuego. Tampoco se podrán beneficiar las personas indiciadas por los delitos que ameriten prisión preventiva oficiosa, de acuerdo con lo señalado en la Constitución Política del Estado Libre y Soberano de Nuevo León, y su correlativo artículo 19 de la Constitución Política de los Estados Unidos Mexicanos, que sean de competencia estatal o que hayan cometido otros delitos graves del orden estatal.
 
 ###### Artículo 3.
 
-La persona interesada o su representante legal, podrá́ solicitar a la Comisión a que se refiere el párrafo tercero de este artículo la aplicación de esta Ley. Dicha Comisión determinará la procedencia del beneficio y someterá́ su decisión a la calificación de un Juez para que este, en su caso, la confirme, para lo cual:
+La persona interesada o su representante legal, podrá solicitar a la Comisión a que se refiere el párrafo tercero de este artículo la aplicación de esta Ley. Dicha Comisión determinará la procedencia del beneficio y someterá su decisión a la calificación de un Juez para que este, en su caso, la confirme, para lo cual:
 
-I. Tratándose de personas sujetas a proceso, o indiciadas, pero prófugas, el juez ordenará a la Fiscalía General de Justicia del Estado el desistimiento de la acción penal, y
+I. Tratándose de personas sujetas a proceso, o indiciadas, pero prófugas, el juez ordenará a la Fiscalía General de Justicia del Estado el desistimiento de la acción penal, y
 
 ll. Tratándose de personas con sentencia firme, se realizarán las actuaciones conducentes para, en su caso, ordenar su liberación.
 
-Para efectos de las solicitudes que presenten las personas que hayan sido vinculadas a proceso o sentenciadas por las conductas señaladas en el artículo 1, fracción III, de Ia presente Ley, la Comisión deberá́ solicitar opinión previa a la Secretaria de Seguridad Pública del Estado y a la Secretaria General de Gobierno.
+Para efectos de las solicitudes que presenten las personas que hayan sido vinculadas a proceso o sentenciadas por las conductas señaladas en el artículo 1, fracción III, de Ia presente Ley, la Comisión deberá solicitar opinión previa a la Secretaria de Seguridad Pública del Estado y a la Secretaria General de Gobierno.
 
-El Ejecutivo del Estado integrará una Comisión que coordinará los actos para dar cumplimiento y vigilar la aplicación de la presente Ley, en los casos en que considere que un hecho encuadra dentro de algún supuesto de los previstos en el Artículo 1 de esta Ley.
+El Ejecutivo del Estado integrará una Comisión que coordinará los actos para dar cumplimiento y vigilar la aplicación de la presente Ley, en los casos en que considere que un hecho encuadra dentro de algún supuesto de los previstos en el Artículo 1 de esta Ley.
 
-Esta Comisión deberá́ tener como mínimo, representación del Poder Judicial del Estado, de un Diputado designado por el Poder Legislativo, de la Comisión Estatal de Derechos Humanos, el lnstituto Estatal de las Mujeres y del Poder Ejecutivo.
+Esta Comisión deberá tener como mínimo, representación del Poder Judicial del Estado, de un Diputado designado por el Poder Legislativo, de la Comisión Estatal de Derechos Humanos, el lnstituto Estatal de las Mujeres y del Poder Ejecutivo.
 
 Las solicitudes podrán ser presentadas por las personas que tengan relación de parentesco por consanguinidad o afinidad hasta el cuarto grado con el interesado o por la Comisión Estatal de los Derechos Humanos, cumpliendo los procedimientos que determine la Comisión.
 
-La solicitud de amnistía será́ resuelta por la Comisión en un plazo máximo de cuatro meses contados a partir de la presentación de la misma. Transcurrido dicho plazo sin que se notifique su determinación, se considerará resuelta en sentido negativo y los interesados podrán interponer los medios de defensa que resulten aplicables.
+La solicitud de amnistía será resuelta por la Comisión en un plazo máximo de cuatro meses contados a partir de la presentación de la misma. Transcurrido dicho plazo sin que se notifique su determinación, se considerará resuelta en sentido negativo y los interesados podrán interponer los medios de defensa que resulten aplicables.
 
 Serán supletorias de esta Ley, en lo que corresponda, el Código Penal para el Estado de Nuevo León y el Código Nacional de Procedimientos Penales.
 
 ###### Artículo 4.
 
-La solicitud de amnistía deberá́ ser presentada por escrito o por medios electrónicos habilitados para tal efecto, ante el Juez Competente, debiendo acreditar la calidad con la que acude a solicitar amnistía, el supuesto por el que se considera podría ser beneficiario de la misma, adjuntando medios de prueba en los que sustente su petición y, en su caso, solicitando se integren aquellos que no estén a su alcance por no estar facultados para tenerlas.
+La solicitud de amnistía deberá ser presentada por escrito o por medios electrónicos habilitados para tal efecto, ante el Juez Competente, debiendo acreditar la calidad con la que acude a solicitar amnistía, el supuesto por el que se considera podría ser beneficiario de la misma, adjuntando medios de prueba en los que sustente su petición y, en su caso, solicitando se integren aquellos que no estén a su alcance por no estar facultados para tenerlas.
 
-En los casos en que las solicitudes sean presentadas por personas con discapacidad, las instancias citadas en el párrafo anterior, deberán contar con el personal necesario para efectuar el trámite correspondiente, incluidos intérpretes de lengua de señas mexicanas, así́ como de lenguaje accesible a personas de comunidades indígenas.
+En los casos en que las solicitudes sean presentadas por personas con discapacidad, las instancias citadas en el párrafo anterior, deberán contar con el personal necesario para efectuar el trámite correspondiente, incluidos intérpretes de lengua de señas mexicanas, así como de lenguaje accesible a personas de comunidades indígenas.
 
 ###### ARTICULO 5.
 
@@ -94,7 +95,7 @@ Las autoridades ejecutoras de la pena pondrán en inmediata libertad a las perso
 
 Las personas a quienes beneficie esta Ley, no podrán ser en lo futuro detenidas ni procesadas por los mismos hechos por los que se concedió la amnistía.
 
-La Secretaria de Seguridad Pública del Estado coordinará las acciones para facilitar Ia reinserción social de las personas beneficiarias de esta Ley, en términos de la legislación aplicable.
+La Secretaria de Seguridad Pública del Estado coordinará las acciones para facilitar Ia reinserción social de las personas beneficiarias de esta Ley, en términos de la legislación aplicable.
 
 ## TRANSITORIOS
 

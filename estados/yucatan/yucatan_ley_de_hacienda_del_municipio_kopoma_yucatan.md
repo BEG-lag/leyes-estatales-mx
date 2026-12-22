@@ -10,9 +10,11 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-31'
 numbering_gaps:
   missing: 2
   duplicated: 0
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Hacienda del Municipio Kopomá, Yucatán
@@ -545,15 +547,11 @@ SECCIÓN | ÁREA | MANZANA | | \$ POR M2
 
 \| PERIFERIA | RESTO DE SECCIÓN | \$ | 65.00
 
-\| | | \$ |
-
 2 | CENTRO | 1, 2 | \$ | 130.00
 
 \| MEDIA | 3, 11 | \$ | 91.00
 
 \| PERIFERIA | RESTO DE SECCIÓN | \$ | 65.00
-
-\| | | \$ |
 
 3 | CENTRO | 1 | \$ | 130.00
 
@@ -1795,7 +1793,7 @@ Artículo segundo. En lo no previsto por esta ley, se aplicará supletoriamente 
 
 Artículo tercero. Para poder percibir aprovechamiento vía Infracciones por faltas administrativas, el Ayuntamiento deberá contar con los reglamentos municipales respectivos, los que establecerán los montos de las sanciones correspondientes.
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 

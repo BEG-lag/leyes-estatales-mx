@@ -4,18 +4,31 @@ slug: ciudad_de_mexico_ley_de_mitigacion_y_adaptacion_al_cambio_climatico_y_desa
 kind: ley
 jurisdiction: Ciudad de México
 last_reform: '2023-11-28'
-articles: 106
+articles: 107
 source: https://www.congresocdmx.gob.mx/archivo-8243ab6cd4e44d89acb1aa1b6c303a84227cc384.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2023-11-28'
+pending_reforms:
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-12-25'
+- published: '2026-07-22'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-23'
+  articles:
+  - '4'
+  - '49'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 22-07-2026 que este texto no incluye.
 ---
 
 # Ley de Mitigación y Adaptación al Cambio Climático y Desarrollo Sustentable de la Ciudad de México
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 1.
 
@@ -167,9 +180,9 @@ XLV. Transversalidad: cualidad y condición que permite transitar de una planeac
 
 XLVI. Vulnerabilidad: susceptibilidad o incapacidad de un sistema de afrontar los efectos adversos del cambio climático, en particular la variabilidad climática y los fenómenos extremos. La vulnerabilidad está en función del carácter, magnitud y velocidad de la variación climática a la que se encuentra expuesto un sistema, su sensibilidad, y su capacidad de adaptación.
 
-T Í T U L O S E G U N D O A U T O R I D A D E S , C O M P E T E N C I A S Y C O O R D I N A C I Ó N
+### TÍTULO SEGUNDO · AUTORIDADES, COMPETENCIAS Y COORDINACIÓN
 
-C A P Í T U L O I A U T O R I D A D E S Y C O M P E T E N C I A S
+#### CAPÍTULO I · AUTORIDADES Y COMPETENCIAS
 
 ###### Artículo 5.
 
@@ -383,7 +396,7 @@ IX. Gestionar y destinar presupuesto para la mitigación y adaptación al cambio
 
 X. Las demás que le confieren las disposiciones legales y reglamentarias aplicables.
 
-C A P Í T U L O I I D E L A C O O R D I N A C I Ó N
+#### CAPÍTULO II · DE LA COORDINACIÓN
 
 ###### Artículo 10.
 
@@ -409,9 +422,9 @@ Las necesidades de actuar ante los efectos adversos del cambio climático con ba
 
 La Comisión deberá coordinarse con la Comisión Ambiental de la Megalópolis para aprovechar y maximizar el uso de recursos y coordinación con las entidades federativas y municipios conurbados de la Ciudad de México.
 
-T Í T U L O T E R C E R O L A P O L Í T I C A E S T A T A L E N M A T E R I A D E C A M B I O C L I M Á T I C O
+### TÍTULO TERCERO · LA POLÍTICA ESTATAL EN MATERIA DE CAMBIO CLIMÁTICO
 
-C A P Í T U L O I P R I N C I P I O S D E L A P O L Í T I C A E S T A T A L
+#### CAPÍTULO I · PRINCIPIOS DE LA POLÍTICA ESTATAL
 
 ###### Artículo 15.
 
@@ -455,7 +468,7 @@ XVIII. Transparencia, acceso a la información y rendición de cuentas; y
 
 XIX. Acceso a la justicia ambiental y climática;
 
-C A P Í T U L O I I O B J E T I V O S , C R I T E R I O S Y A C C I O N E S D E L A P O L Í T I C A D E L A C I U D A D D E M É X I C O E N M A T E R I A D E A D A P T A C I Ó N
+#### CAPÍTULO II · OBJETIVOS, CRITERIOS Y ACCIONES DE LA POLÍTICA DE LA CIUDAD DE MÉXICO EN MATERIA DE ADAPTACIÓN
 
 ###### Artículo 16.
 
@@ -547,7 +560,7 @@ XIV. Sinergia positiva con otras acciones y medidas de la Política de la Ciudad
 
 XV. Coherencia con otros objetivos estratégicos del desarrollo.
 
-C A P Í T U L O I I I O B J E T I V O S , C R I T E R I O S Y A C C I O N E S D E L A P O L Í T I C A D E L A C I U D A D D E M É X I C O E N M A T E R I A D E M I T I G A C I Ó N
+#### CAPÍTULO III · OBJETIVOS, CRITERIOS Y ACCIONES DE LA POLÍTICA DE LA CIUDAD DE MÉXICO EN MATERIA DE MITIGACIÓN
 
 ###### Artículo 20.
 
@@ -633,11 +646,13 @@ La Secretaría, en coordinación con la federación y las Alcaldías, establecer
 
 La Secretaría promoverá en coordinación con la federación y las Alcaldías en el ámbito de sus competencias, así como en concertación con el sector privado y social, el establecimiento de programas para, incentivar a las y los interesados en participar en proyectos, obras o actividades orientados a la reducción de emisiones.
 
-T Í T U L O C U A R T O D E L A C O M I S I Ó N I N T E R I N S T I T U C I O N A L D E C A M B I O C L I M Á T I C O
+### TÍTULO CUARTO · DE LA COMISIÓN INTERINSTITUCIONAL DE CAMBIO CLIMÁTICO
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
-Artículo. 28. La Comisión es un órgano Interinstitucional permanente de coordinación para el diseño, aprobación, ejecución, seguimiento y evaluación de la Política de la Ciudad de México en materia de cambio climático.
+###### Artículo 28.
+
+La Comisión es un órgano Interinstitucional permanente de coordinación para el diseño, aprobación, ejecución, seguimiento y evaluación de la Política de la Ciudad de México en materia de cambio climático.
 
 ###### Artículo 29.
 
@@ -785,9 +800,9 @@ XXIV. Aprobar su Reglamento Interno; y
 
 XXV. Las demás necesarias para el cumplimiento de sus funciones.
 
-T Í T U L O Q U I N T O I N S T R U M E N T O S D E L A P O L Í T I C A D E L A C I U D A D D E M É X I C O
+### TÍTULO QUINTO · INSTRUMENTOS DE LA POLÍTICA DE LA CIUDAD DE MÉXICO
 
-C A P Í T U L O I D I S P O S I C I O N E S G E N E R A L E S
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 33.
 
@@ -813,9 +828,9 @@ IX. Criterios transversales para una política climática incluyente y con persp
 
 X.… (SIC)
 
-C A P Í T U L O I I I N S T R U M E N T O S D E P L A N E A C I Ó N
+#### CAPÍTULO II · INSTRUMENTOS DE PLANEACIÓN
 
-S e c c i ó n P r i m e r a D i s p o s i c i o n e s G e n e r a l e s
+##### Sección Primera · Disposiciones Generales
 
 ###### Artículo 34.
 
@@ -827,7 +842,7 @@ II. El Programa de Acción Climática; y
 
 III. Los programas de las alcaldías.
 
-S e c c i ó n S e g u n d a D e l a E s t r a t e g i a L o c a l d e A c c i ó n C l i m á t i c a
+##### Sección Segunda · De la Estrategia Local de Acción Climática
 
 ###### Artículo 35.
 
@@ -869,7 +884,7 @@ La Secretaría actualizará los escenarios, proyecciones, objetivos y las metas 
 
 La Estrategia Local será de observancia obligatoria para las dependencias y entidades de la Administración Pública de la Ciudad de México, así como para las Alcaldías.
 
-S e c c i ó n T e r c e r a D e l P r o g r a m a d e A c c i ó n C l i m á t i c a d e l a C i u d a d d e M é x i c o
+##### Sección Tercera · Del Programa de Acción Climática de la Ciudad de México
 
 ###### Artículo 39.
 
@@ -951,7 +966,7 @@ II. Cumplimiento de las metas establecidas en el Programa de Acción Climática;
 
 III. Las demás que determine la Secretaría.
 
-S e c c i ó n C u a r t a L o s P r o g r a m a s d e l a s A l c a l d í a s
+##### Sección Cuarta · Los Programas de las Alcaldías
 
 ###### Artículo 48.
 
@@ -1015,9 +1030,9 @@ I. Los avances y resultados de las medidas establecidas en el Programa de la Alc
 
 II. El cumplimiento a las metas establecidas en el Programa de la Alcaldía.
 
-C A P Í T U L O I I I I N S T R U M E N T O S E C O N Ó M I C O S
+#### CAPÍTULO III · INSTRUMENTOS ECONÓMICOS
 
-S e c c i ó n P r i m e r a D i s p o s i c i o n e s G e n e r a l e s
+##### Sección Primera · Disposiciones Generales
 
 ###### Artículo 58.
 
@@ -1067,7 +1082,7 @@ Para mitigar las emisiones de CyGEI, fortalecer la resiliencia y capacidad adapt
 
 El Gobierno de la Ciudad de México asignará presupuesto para la mitigación y adaptación al cambio climático durante cada ejercicio fiscal, en los términos señalados por la Ley de Austeridad, Transparencia en Remuneraciones, Prestaciones y Ejercicio de Recursos de la Ciudad de México y otra normativa aplicable.
 
-S e c c i ó n S e g u n d a I n s t r u m e n t o s d e M e r c a d o p a r a l a M i t i g a c i ó n d e l C a m b i o C l i m á t i c o
+##### Sección Segunda · Instrumentos de Mercado para la Mitigación del Cambio Climático
 
 ###### Artículo 63.
 
@@ -1085,7 +1100,7 @@ El Gobierno de la Ciudad de México podrá crear y participar en sistemas de com
 
 El Gobierno de la Ciudad de México en el desarrollo de medidas de mitigación por medio de mecanismos de mercado, promoverá sinergias y beneficios adicionales de adaptación al cambio climático.
 
-S e c c i ó n T e r c e r a F o n d o A m b i e n t a l p a r a e l C a m b i o C l i m á t i c o
+##### Sección Tercera · Fondo Ambiental para el Cambio Climático
 
 ###### Artículo 67.
 
@@ -1141,13 +1156,13 @@ El Fondo contará con un Comité Técnico Ambiental, que es un órgano colegiado
 
 El Fondo Ambiental para el Cambio Climático debe sujetarse a los mecanismos de control, auditoría, transparencia, evaluación y rendición de cuentas que establece la legislación de la Ciudad de México y sus Reglas de operación.
 
-C A P Í T U L O I V N O R M A S A M B I E N T A L E S
+#### CAPÍTULO IV · NORMAS AMBIENTALES
 
 ###### Artículo 74.
 
 La Secretaría establecerá los requisitos, criterios, especificaciones técnicas, parámetros y límites permisibles, mediante la expedición de Normas Ambientales que resulten necesarias para garantizar las medidas de mitigación y adaptación al cambio climático, en la Ciudad de México.
 
-C A P Í T U L O V I N V E N T A R I O , C O N T A B I L I D A D E I N F O R M E S
+#### CAPÍTULO V · INVENTARIO, CONTABILIDAD E INFORMES
 
 ###### Artículo 75.
 
@@ -1165,7 +1180,7 @@ El Gobierno de la Ciudad de México, a través de la Secretaría, pondrá a disp
 
 El Ejecutivo de la Ciudad de México, a través de la Secretaría, celebrará instrumentos de coordinación con las autoridades y dependencias de la Administración Pública correspondientes, con la finalidad de incorporar la información del Inventario a los sistemas de información ambiental y otros sistemas de información del Gobierno de la Ciudad de México.
 
-C A P Í T U L O V I E D U C A C I Ó N , C A P A C I T A C I Ó N Y C O M U N I C A C I Ó N
+#### CAPÍTULO VI · EDUCACIÓN, CAPACITACIÓN Y COMUNICACIÓN
 
 ###### Artículo 79.
 
@@ -1231,7 +1246,7 @@ En el caso de los grupos en situación de vulnerabilidad, la comunicación deber
 
 La Secretaría generará una estrategia en la materia que contemple las acciones de divulgación, en la cual se haga saber de manera clara y sencilla a la sociedad las causas y los riesgos específicos derivados del cambio climático en la Ciudad de México, y se promuevan las acciones para lograr una mejor mitigación y adaptación ante los efectos adversos del cambio climático.
 
-C A P Í T U L O V I I I N V E S T I G A C I Ó N , D E S A R R O L L O E I N N O V A C I Ó N
+#### CAPÍTULO VII · INVESTIGACIÓN, DESARROLLO E INNOVACIÓN
 
 ###### Artículo 88.
 
@@ -1253,7 +1268,7 @@ La Secretaría coadyuvará con la Secretaría de Educación, Ciencia, Tecnologí
 
 La Secretaría en coordinación con la Comisión promoverá la articulación de las líneas prioritarias y áreas temáticas de investigación científica, desarrollo e innovación técnica y tecnológica con la Secretaría de Educación, Ciencia, Tecnología e Innovación de la Ciudad de México y búsqueda de recursos o de financiamiento de instrumentos económicos aplicables, cuando aquellas estén orientadas a la prevención y mitigación de los efectos del cambio climático.
 
-C A P Í T U L O V I I I D E L A P A R T I C I P A C I Ó N S O C I A L
+#### CAPÍTULO VIII · DE LA PARTICIPACIÓN SOCIAL
 
 ###### Artículo 93.
 
@@ -1281,9 +1296,9 @@ VI. Promoverá el uso de otros instrumentos de participación para el alcance de
 
 Para ello, la Secretaría podrá celebrar convenios de concertación entre los sectores social, público y privado, en forma coordinada con otras instituciones y órganos del Gobierno de la Ciudad de México, las Alcaldías, la Federación, otras Entidades Federativas y los municipios correspondientes.
 
-C A P Í T U L O I X T R A N S P A R E N C I A C L I M Á T I C A
+C A P Í T U L O I X TRANSPARENCIA CLIMÁTICA
 
-S e c c i ó n P r i m e r a D e r e c h o d e A c c e s o a l a I n f o r m a c i ó n
+##### Sección Primera · Derecho de Acceso a la Información
 
 ###### Artículo 96.
 
@@ -1323,7 +1338,7 @@ La Secretaría y la Comisión colaborarán con el sector académico para la gene
 
 La Secretaría, en coordinación con la Comisión y las autoridades correspondientes, fomentará la integración de información sobre cambio climático en los sistemas de información de la Ciudad de México, en los términos señalados por la Ley de Planeación, la Ley Ambiental y otra normatividad aplicable.
 
-S e c c i ó n S e g u n d a S e g u i m i e n t o y E v a l u a c i ó n
+##### Sección Segunda · Seguimiento y Evaluación
 
 ###### Artículo 101.
 
@@ -1389,7 +1404,7 @@ VIII. Los demás que determine la Comisión o la Secretaría.
 
 La evaluación deberá realizarse al finalizar la vigencia de cada instrumento de planeación; sin embargo, podrán establecerse plazos intermedios en los casos que así determine la Comisión y la Secretaría.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. Remítase a la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1411,7 +1426,7 @@ Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III
 
 LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- LA SECRETARIA DE CULTURA, VANNESA BOHÓRQUEZ LÓPEZ.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, CARLOS ALBERTO ULLOA PÉREZ.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUIZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID AURORA GÓMEZ SARACÍBAR.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, JESÚS ANTONIO ESTEVA MEDINA.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LAURA ITA ANDEHUI RUIZ MONDRAGÓN.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, HAYDEÉ SOLEDAD ARAGÓN MARTÍNEZ.- FIRMA.- EL SECRETARIO DE TURISMO, CARLOS MACKINLAY GROHMANN.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LAS FRACCIONES II Y XI DEL ARTÍCULO 8 DE LA LEY DE MITIGACIÓN Y ADAPTACIÓN AL CAMBIO CLIMÁTICO Y DESARROLLO SUSTENTABLE DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 18 DE ABRIL DE 2022
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LAS FRACCIONES II Y XI DEL ARTÍCULO 8 DE LA LEY DE MITIGACIÓN Y ADAPTACIÓN AL CAMBIO CLIMÁTICO Y DESARROLLO SUSTENTABLE DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 18 DE ABRIL DE 2022**
 
 Primero. - Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1421,7 +1436,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los siete días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los dieciocho días del mes de abril del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE ADICIONA LA FRACCIÓN XIV BIS DEL ARTÍCULO 4; SE REFORMA LA FRACCIÓN XL, RECORRIENDOSE LA SUBSECUENTE DEL ARTÍCULO 7 DE LA LEY DE MITIGACIÓN Y ADAPTACIÓN AL CAMBIO CLIMÁTICO Y DESARROLLO SUSTENTABLE DE LA CIUDAD DE MÉXICO PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 10 DE JUNIO DE 2022.
+**TRANSITORIO DEL DECRETO POR EL QUE SE ADICIONA LA FRACCIÓN XIV BIS DEL ARTÍCULO 4; SE REFORMA LA FRACCIÓN XL, RECORRIENDOSE LA SUBSECUENTE DEL ARTÍCULO 7 DE LA LEY DE MITIGACIÓN Y ADAPTACIÓN AL CAMBIO CLIMÁTICO Y DESARROLLO SUSTENTABLE DE LA CIUDAD DE MÉXICO PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 10 DE JUNIO DE 2022.**
 
 Primero. - Remítase a la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1431,7 +1446,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los treinta días de
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los nueve días del mes de junio del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO.- FIRMA
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICAN LAS FRACCIONES XII Y XIII, SE ADICIONA LA FRACCIÓN XIV DEL ARTÍCULO 2, SE ADICIONA LA FRACCIÓN XXVI BIS DEL ARTÍCULO 4, SE ADICIONA LA FRACCIÓN XVI BIS DEL ARTÍCULO 6, SE ADICIONA LA FRACCIÓN XL BIS DEL ARTÍCULO 7; TODOS DE LA LEY DE MITIGACIÓN Y ADAPTACIÓN AL CAMBIO CLIMÁTICO Y DESARROLLO SUSTENTABLE DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 28 DE NOVIEMBRE DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICAN LAS FRACCIONES XII Y XIII, SE ADICIONA LA FRACCIÓN XIV DEL ARTÍCULO 2, SE ADICIONA LA FRACCIÓN XXVI BIS DEL ARTÍCULO 4, SE ADICIONA LA FRACCIÓN XVI BIS DEL ARTÍCULO 6, SE ADICIONA LA FRACCIÓN XL BIS DEL ARTÍCULO 7; TODOS DE LA LEY DE MITIGACIÓN Y ADAPTACIÓN AL CAMBIO CLIMÁTICO Y DESARROLLO SUSTENTABLE DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 28 DE NOVIEMBRE DE 2023.**
 
 Primero. Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

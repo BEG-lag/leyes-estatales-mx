@@ -3,7 +3,7 @@ title: Ley de Coordinación Fiscal del Estado de Michoacán de Ocampo
 slug: michoacan_ley_de_coordinacion_fiscal_del_estado_de_michoacan_de_ocampo
 kind: ley
 jurisdiction: Michoacán
-last_reform: '2024-12-16'
+last_reform: '2022-12-22'
 articles: 59
 source: http://congresomich.gob.mx/file/LEY-DE-COORDINACI%C3%93N-FISCAL-DEL-ESTADO-22-DIC-2022.pdf
 publisher: H. Congreso del Estado de Michoacán
@@ -22,6 +22,8 @@ congress_last_reform: '2024-12-16'
 ###### ARTÍCULO 1°.
 
 El objeto de esta Ley es regular el Sistema de Coordinación Fiscal del Estado de Michoacán y sus municipios, así como establecer las bases de cálculo, montos, y plazos para la distribución de las Participaciones e Incentivos que en Ingresos Federales y Estatales y Fondos de Aportaciones Federales y Estatales, les corresponden a los municipios del Estado.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 Así también, de establecer las reglas de colaboración administrativa entre el Estado y los municipios, y constituir los órganos del Sistema de Coordinación Fiscal, y fijar las bases de colaboración administrativa.
 
@@ -117,7 +119,7 @@ PÁGINAS DE LA 2 A LA 7.
 
 Fórmula para establecer el coeficiente C1it., mismo que se determina en base a la población.
 
-*[N. DE E. VÉASE FÓRMULA EN EL P.O. DE 31 DE DICIEMBRE DE 2020, PÁGINA*
+*[N. DE E. VÉASE FÓRMULA EN EL P.O. DE 31 DE DICIEMBRE DE 2020, PÁGINA 3.]*
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
@@ -147,13 +149,13 @@ V. Fórmula para determinar el coeficiente de Participaciones Pagadas en base al
 
 VI. Determinación del coeficiente C2it, o de Desarrollo Relativo en base a las cinco variables señaladas en las fracciones I, II, III, IV y V anteriores.
 
-*[N. DE E. VÉASE FÓRMULA EN EL P.O. DE 31 DE DICIEMBRE DE 2020, PÁGINA*
+*[N. DE E. VÉASE FÓRMULA EN EL P.O. DE 31 DE DICIEMBRE DE 2020, PÁGINA 5.]*
 
 ###### ARTÍCULO 6°.
 
 Fórmula para establecer el coeficiente C3it:, el cual se determina en base al inverso a las participaciones Per Cápita del municipio i, mismas que corresponden a las determinadas con el C1it, y el C2it.
 
-*[N. DE E. VÉASE FÓRMULA EN EL P.O. DE 31 DE DICIEMBRE DE 2020, PÁGINA*
+*[N. DE E. VÉASE FÓRMULA EN EL P.O. DE 31 DE DICIEMBRE DE 2020, PÁGINA 6.]*
 
 *REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
@@ -227,6 +229,8 @@ La Secretaría de Finanzas y Administración del Estado, enterará el 100% del I
 
 Para efectos de lo dispuesto en los párrafos anteriores, se considerará la recaudación que se obtenga por el Impuesto Sobre la Renta, una vez descontadas las devoluciones por dicho concepto, dichos descuentos se podrán aplicar con cargo al Fondo General de Participaciones.
 
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
+
 ###### ARTÍCULO 12.
 
 Las participaciones e Incentivos en ingresos federales que reciban los Municipios, mismas que se refieren en el artículo 3 fracciones I y II de esta Ley, incluyendo sus incrementos, nunca serán inferiores al 20% de las cantidades que correspondan al Estado, con excepción del Fondo de Fomento Municipal, del cual se les participará el 100%.
@@ -250,6 +254,8 @@ Los pagos por concepto de ajustes cuatrimestrales y del ajuste anual, referidos 
 La entrega del monto de las participaciones referidas en este artículo, las realizará la Secretaría de Finanzas y Administración a través de Transferencias Electrónicas de Fondos, directamente a las cuentas bancarias que indique el Ayuntamiento respectivo, y posteriormente la tesorería municipal de cada ayuntamiento deberá expedir Comprobante Fiscal Digitalizado por Internet CFDI, a través del cual describa los conceptos de Participaciones y montos recibidos.
 
 El CFDI deberá ser entregado a la Secretaría de Fianzas (sic) y Administración, cinco días hábiles posteriores a la recepción del monto de las Participaciones en Ingresos Federales y Estatales pagados.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 ###### ARTÍCULO 15.
 
@@ -292,6 +298,8 @@ Asimismo, la Secretaría podrá compensar o descontar, según sea el caso, ante 
 *ADICIONADO [N. DE E. REUBICADO], P.O. 22 DE DICIEMBRE DE 2022*
 
 Lo previsto en el primer párrafo de este artículo, no incluye las compensaciones que se requieran efectuar a los municipios, como consecuencia de los ajustes referidos en el artículo 14 de esta Ley.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 ###### ARTÍCULO 16 BIS.
 
@@ -471,6 +479,8 @@ El Fondo de Aportaciones Federales para el Fortalecimiento de los Municipios y d
 
 Las Aportaciones con cargo al Fondo de Aportaciones para el Fortalecimiento de los Municipios y de las Demarcaciones Territoriales del Distrito Federal, podrán afectarse como garantía del cumplimiento de sus obligaciones de pago de derechos y aprovechamientos por concepto de agua y descargas de aguas residuales, previo Acuerdo del Ayuntamiento y cumpliendo en sus términos lo dispuesto por el artículo 51 de la Ley de Coordinación Fiscal.
 
+*REFORMADO, P.O. 30 DE DICIEMBRE DE 2014*
+
 ###### ARTÍCULO 29.
 
 Las acciones de administración, inversión y aplicación de los fondos federales a que se refiere el presente Capítulo, se llevarán a cabo, además de lo ya previsto, con apego al Plan Estatal de Desarrollo vigente, a los planes municipales de desarrollo respectivos, a la legislación federal estatal y municipal aplicable y a los convenios que al efecto se suscriban.
@@ -492,6 +502,8 @@ Los ayuntamientos deberán hacer del conocimiento de las comunidades beneficiada
 ###### ARTÍCULO 32.
 
 El monto del Fondo referido en el párrafo anterior, deberá incorporarse a los presupuestos de ingresos y egresos; así como en la Cuenta Pública de la Hacienda Municipal.
+
+*REFORMADO, P.O. 31 DE DICIEMBRE DE 2020*
 
 ###### ARTÍCULO 33.
 
@@ -523,7 +535,7 @@ El Fondo de Aportaciones Estatales para la Infraestructura de los Servicios Púb
 
 La distribución del Fondo de Aportaciones Estatales para la Infraestructura de los Servicios Públicos Municipales se realizará entre los municipios de conformidad con la fórmula siguiente:
 
-*[N. DE E. VÉASE FÓRMULA EN EL P.O. DE 31 DE DICIEMBRE DE 2018, PÁGINA*
+*[N. DE E. VÉASE FÓRMULA EN EL P.O. DE 31 DE DICIEMBRE DE 2018, PÁGINA 14]*
 
 *[N. DE E. VÉASE REFORMAS A LA FÓRMULA EN EL P.O. DE 31 DE DICIEMBRE DE 2020, PÁGINAS DE LA 14 A LA 15.]*
 

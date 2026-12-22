@@ -3,7 +3,7 @@ title: Ley de Estacionamientos Públicos para el Estado de Zacatecas
 slug: zacatecas_ley_de_estacionamientos_publicos_para_el_estado_de_zacatecas
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2015-12-27'
+last_reform: '2015-12-26'
 articles: 24
 source: https://www.congresozac.gob.mx/65/ley&cual=204&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

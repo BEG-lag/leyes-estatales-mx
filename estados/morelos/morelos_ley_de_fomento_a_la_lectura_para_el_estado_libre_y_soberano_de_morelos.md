@@ -3,9 +3,9 @@ title: Ley de Fomento a la Lectura para el Estado Libre y Soberano de Morelos
 slug: morelos_ley_de_fomento_a_la_lectura_para_el_estado_libre_y_soberano_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2026-05-19'
 articles: 17
 source: https://marcojuridico.morelos.gob.mx/documentos/2869/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
 audit: publicado

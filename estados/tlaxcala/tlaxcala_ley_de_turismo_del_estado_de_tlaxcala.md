@@ -10,13 +10,14 @@ publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-09-30'
 ---
 
 # Ley de Turismo del Estado de Tlaxcala
 
 ### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
-###### Artículo 1.
+###### Articulo 1.
 
 Las disposiciones de esta Ley son de orden público, interés social y de observancia general en todo el Estado de Tlaxcala.
 
@@ -116,7 +117,7 @@ XIII. Plan Sectorial: El Plan Sectorial de Turismo;
 
 *ADICIONADA, P.O. 30 DE SEPTIEMBRE DE 2025*
 
-XIII Bis. Plataforma Digital: El mecanismo digital desarrollado por personas físicas o morales que en forma habitual o profesional ofrezcan, comercialicen o vendan bienes, productos o servicios de carácter turístico, mediante el uso de medios electrónicos, ópticos o de cualquier otra tecnología, que permita ofertar el servicio de Estancia Turística Eventual, entre otro tipo de servicios ofertados por los prestadores de servicios turísticos en el Estado;
+XIII Bis. Plataforma Digital: El mecanismo digital desarrollado por personas físicas o morales que en forma habitual o profesional ofrezcan, comercialicen o vendan bienes, productos o servicios de carácter turístico, mediante el uso de medios electrónicos, ópticos o de cualquier otra tecnología, que permita ofertar el servicio de Estancia Turística Eventual, entre otro tipo de servicios ofertados por los prestadores de servicios turísticos en el Estado;
 
 XIV. Promoción Turística: El conjunto de actividades, estrategias y acciones de comunicación persuasiva, que tienen por objeto dar a conocer en los ámbitos regional, nacional e internacional los atractivos turísticos, el patrimonio turístico y los servicios turísticos del Estado de Tlaxcala;
 
@@ -1214,7 +1215,7 @@ Los prestadores de Servicios turísticos por medio de plataformas digitales debe
 
 I. Información clara, cierta y detallada de las características, precios y reglas administrativas de uso del inmueble ofertado;
 
-II. Exhibir en un sitio visible del inmueble los números de emergencia, los números de contacto para solicitar la asistencia del Anfitrión o un representante, así́ como la constancia de inscripción;
+II. Exhibir en un sitio visible del inmueble los números de emergencia, los números de contacto para solicitar la asistencia del Anfitrión o un representante, así como la constancia de inscripción;
 
 III. Un reporte semestral de las ocupaciones, las cuales no deberán exceder de periodos continuos de 3 meses;
 
@@ -1240,7 +1241,7 @@ Son obligaciones de los responsables de las plataformas digitales, las siguiente
 
 I. Incorporarse al Padrón de Anfitriones y de Plataformas Digitales del Estado y mantener su registro vigente;
 
-II. Solicitar a los anfitriones la constancia y el folio de registro otorgado por la Secretarí a al momento de realizar la inscripción en el Padrón de Anfitriones y de Plataformas Digitales del Estado como requisito indispensable para ofertar los inmuebles;
+II. Solicitar a los anfitriones la constancia y el folio de registro otorgado por la Secretarí a al momento de realizar la inscripción en el Padrón de Anfitriones y de Plataformas Digitales del Estado como requisito indispensable para ofertar los inmuebles;
 
 III. Expedir la constancia de registro con folio único, la cual deberá ser actualizada de manera anual;
 
@@ -1254,7 +1255,7 @@ Del Padrón Estatal.
 
 ###### Artículo 96 Quinquies.
 
-El Padrón de Anfitriones y de Plataformas Digitales del Estado es un registro a cargo de la Secretaría en el que los anfitriones registran cada uno de los inmuebles destinados a brindar el servicio de Estancia Turí stica Eventual, así como de las plataformas tecnológicas que hospeden dichos servicios.
+El Padrón de Anfitriones y de Plataformas Digitales del Estado es un registro a cargo de la Secretaría en el que los anfitriones registran cada uno de los inmuebles destinados a brindar el servicio de Estancia Turí stica Eventual, así como de las plataformas tecnológicas que hospeden dichos servicios.
 
 *ADICIONADO, P.O. 30 DE SEPTIEMBRE DE 2025*
 
@@ -1262,7 +1263,7 @@ De la constancia y el folio de registro.
 
 ###### Artículo 96 Sexies.
 
-Por cada inmueble que se incorpore al Padrón de Anfitriones y de Plataformas Digitales del Estado, se expedirá́ una constancia y un folio. Dicho folio deberá́ registrarse en la o las plataformas en las que se oferte el inmueble.
+Por cada inmueble que se incorpore al Padrón de Anfitriones y de Plataformas Digitales del Estado, se expedirá una constancia y un folio. Dicho folio deberá registrarse en la o las plataformas en las que se oferte el inmueble.
 
 Los anfitriones, ya sean en su carácter de personas físicas o morales, podrán registrar hasta un máximo de tres inmuebles.
 

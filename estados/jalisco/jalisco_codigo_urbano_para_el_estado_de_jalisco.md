@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-04'
 ---
 
 # Código Urbano para el Estado de Jalisco
@@ -5116,19 +5117,19 @@ LIC. FERNANDO ANTONIO GUZMÁN PÉREZ PELÁEZ
 
 (RÚBRICA)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 23955/LIX/11
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 23955/LIX/11**
 
 PRIMERO. Los artículos primero y segundo del presente decreto, relativos a la Ley de Hacienda Municipal y el Código Urbano para el Estado de Jalisco, entrarán en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
 SEGUNDO. El artículo tercero del presente decreto, relativo a la Ley de Ingresos del municipio de Guadalajara, Jalisco, para el ejercicio fiscal de 2012, entrará en vigor el día 1º.de enero de 2012, previa su publicación en el periódico oficial El Estado de Jalisco.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 24466/LX/13
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24466/LX/13**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial del Estado de Jalisco.
 
 SEGUNDO. Los gobiernos municipales del Estado de Jalisco, conforme a la soberanía que les señala el artículo 115 de la Constitución Política de los Estados Unidos Mexicanos, deberá realizar las adecuaciones necesarias en sus reglamentos relacionados con el tema, dentro de los 90 días contados a partir de la entrada en vigor del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 24850/LX/14
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24850/LX/14**
 
 PRIMERO. El presente decreto entrará en vigor al siguiente día de su publicación en el periódico oficial El Estado de Jalisco.
 
@@ -5138,13 +5139,13 @@ TERCERO. El Poder Ejecutivo del Estado, dentro de los sesenta días naturales si
 
 CUARTO. El Consejo Estatal de Desarrollo Urbano, dentro de los sesenta días naturales siguientes a la entrada en vigor del presente decreto, realizará las adecuaciones necesarias a su normatividad interna, de conformidad con lo establecido en la fracción XIII del artículo 43 del Código Urbano para el Estado de Jalisco.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 24851/LX/14
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24851/LX/14**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
 SEGUNDO. Los gobiernos municipales del Estado de Jalisco, conforme a la soberanía que les señala el artículo 115 de la Constitución Política de los Estados Unidos Mexicanos, deberán realizar las reformas necesarias en sus reglamentos relacionados con medio ambiente, sustentabilidad y desarrollo urbano, dentro de los noventa días naturales siguientes a la entrada en vigor del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 24952/LX/14
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24952/LX/14**
 
 PRIMERO. El presente decreto, entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
 
@@ -5158,13 +5159,13 @@ QUINTO. La Secretaría de Cultura contará con un término de noventa días para
 
 SEXTO. Los bienes que se encuentren protegidos por la Ley de Patrimonio Cultural y Natural del Estado de Jalisco y sus Municipios o, por cualquier otro instrumento legal o convencional, seguirán contando con la protección de la que gozan actualmente, hasta en tanto sean integrados al inventario del Patrimonio Cultural, en los términos de la presente ley.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 24993/LX/14
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24993/LX/14**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
 SEGUNDO. El Poder Ejecutivo del Estado, dentro de los sesenta días naturales siguientes a la entrada en vigor del presente decreto, realizará las adecuaciones necesarias al Reglamento Estatal de Zonificación.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25655/LX/15
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25655/LX/15**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -5178,7 +5179,7 @@ QUINTO. Dentro de los sesenta días siguientes a la entrada en vigor del present
 
 SEXTO. Dentro de los sesenta días siguientes a la entrada en vigor del presente Decreto, el Consejo Estatal de Desarrollo Urbano realizará las adecuaciones necesarias a su reglamento, de conformidad con lo establecido en la fracción XIII del artículo 43 del Código Urbano para el Estado de Jalisco.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25887/LXI/16
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25887/LXI/16**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -5202,13 +5203,13 @@ QUINTO. El instituto de Movilidad y Transporte del Estado de Jalisco dispondrá 
 
 SEXTO. Los Poderes del Estado, sus dependencias y entidades, los Órganos Constitucionales del Estado, así como los Ayuntamientos implementarán programas e incentivos para inhibir el uso de automóviles por parte de los servidores públicos y gestionar apoyos o fondos de garantía para facilitar la obtención de créditos para la adquisición de bicicletas.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 26319/LXI/17
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 26319/LXI/17**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. Las obras de urbanización iniciadas con anterioridad a la entrada en vigor del presente decreto, seguirán su trámite con los requisitos establecidos al momento de su presentación.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 26719/LXI/17
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 26719/LXI/17**
 
 PRIMERO. El presente decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial El Estado de Jalisco.
 
@@ -5218,7 +5219,7 @@ TERCERO. Las obras urbanísticas que hayan sido autorizadas conforme al artícul
 
 CUARTO. Los procesos de elaboración y actualización de los programas y planes de ordenamiento territorial y desarrollo urbano, que hubiesen iniciado previo a la entrada en vigor del presente decreto, continuarán con su elaboración y actualización hasta su conclusión conforme a las disposiciones bajo las cuales fueron autorizadas en su momento. Posteriormente, dichos programas y planes, se regirán bajo las disposiciones aprobadas en el presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27358/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27358/LXII/19**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -5226,7 +5227,7 @@ SEGUNDO. El poder ejecutivo del estado, dentro de los 180 días naturales siguie
 
 TERCERO. Los ayuntamientos dentro del plazo de 180 días naturales siguientes a la entrada en vigor del presente decreto, deberán de realizar las adecuaciones necesarias en sus reglamentos aplicables, para dar cumplimiento al presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28111/LXII/20
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28111/LXII/20**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -5240,7 +5241,7 @@ PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicaci
 
 SEGUNDO. El Gobierno del Estado, así como los Ayuntamientos del Estado de Jalisco contarán con un plazo de noventa días naturales, siguientes a la entrada en vigor del presente decreto para realizar las modificaciones a los reglamentos, disposiciones administrativas y lineamientos generales que resulten aplicables y necesarios para el correcto cumplimiento de los artículos reformados en el presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29170/LXIII/23
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29170/LXIII/23**
 
 Artículo Primero. El presente decreto entrará en vigor al siguiente día de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -5250,7 +5251,7 @@ Artículo Tercero. Los ayuntamientos dentro de los primeros 5 años a partir de 
 
 Artículo Cuarto. Los ayuntamientos deberán en el término de un año, generar el Atlas de la Red de Infraestructura Básica para Telecomunicaciones al que se refiere el presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 30206/LXIV/26
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 30206/LXIV/26**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

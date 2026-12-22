@@ -3,13 +3,15 @@ title: Ley de Ingresos del Municipio de el Llano, Aguascalientes para el Ejercic
 slug: aguascalientes_ley_de_ingresos_del_municipio_de_el_llano_aguascalientes_para_el_ejercicio_fisca_b1463df3
 kind: ley
 jurisdiction: Aguascalientes
-last_reform: '2026-01-31'
+last_reform: '2025-12-26'
 articles: 66
 source: https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/2533
 publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-26'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de el Llano, Aguascalientes para el Ejercicio Fiscal del Año 2026

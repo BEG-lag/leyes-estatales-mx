@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-23'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de El Arenal, Jalisco para el ejercicio fiscal 2026
@@ -52,23 +54,13 @@ Conciertos, presentación de artistas, conciertos, audiciones musicales, funcion
 
 Peleas de gallos, palenques, carreras de caballos y similares.
 
-\-
-
 Eventos y espectáculos deportivos.
-
-\-
 
 Espectáculos culturales, teatrales, ballet, ópera y taurinos.
 
-\-
-
 Espectáculos taurinos y ecuestres.
 
-\-
-
 Otros espectáculos públicos.
-
-\-
 
 IMPUESTOS SOBRE EL PATRIMONIO
 
@@ -96,23 +88,13 @@ Adquisición de departamentos, viviendas y casas para habitación.
 
 Regularización de terrenos.
 
-\-
-
 Impuestos sobre negocios jurídicos.
-
-\-
 
 Construcción de inmuebles..
 
-\-
-
 Reconstrucción de inmuebles.
 
-\-
-
 Ampliación de inmuebles.
-
-\-
 
 ACCESORIOS DE LOS IMPUESTOS.
 
@@ -136,75 +118,39 @@ Infracciones.
 
 Intereses.
 
-\-
-
 Plazo de créditos fiscales.
-
-\-
 
 Gastos de ejecución y de embargo.
 
-\-
-
 Gastos de notificación.
-
-\-
 
 Gastos de embargo.
 
-\-
-
 Otros gastos del procedimiento.
-
-\-
 
 Otros no especificados.
 
-\-
-
 Otros accesorios.
-
-\-
 
 OTROS IMPUESTOS.
 
-\-
-
 Impuestos extraordinarios.
 
-\-
-
 Impuestos extraordinarios.
-
-\-
 
 Otros Impuestos.
 
-\-
-
 IMPUESTOS NO COMPRENDIDOS EN LA LEY DE INGRESOS VIGENTE, CAUSADOS EN EJERCICIOS FISCALES ANTERIORES PENDIENTES DE LIQUIDACIÓN O PAGO.
-
-\-
 
 CONTRIBUCIONES DE MEJORAS
 
-\-
-
 CONTRIBUCIÓN DE MEJORAS POR OBRAS PÚBLICAS.
-
-\-
 
 Contribuciones de mejoras.
 
-\-
-
 Contribuciones de mejoras por obras públicas.
 
-\-
-
 CONTRIBUCIONES DE MEJORAS NO COMPRENDIDAS EN LA LEY DE INGRESOS VIGENTE, CAUSADAS EN EJERCICIOS FISCALES ANTERIORES PENDIENTES DE LIQUIDACIÓN O PAGO.
-
-\-
 
 DERECHOS.
 
@@ -220,23 +166,15 @@ Uso del piso.
 
 Estacionamientos exclusivos.
 
-\-
-
 Puestos permanentes y eventuales.
 
 \$313,296.39
 
 Actividades comerciales e industriales.
 
-\-
-
 Espectáculos y diversiones públicas
 
-\-
-
 Otros fines o actividades no previstas.
-
-\-
 
 Estacionamientos.
 
@@ -244,15 +182,11 @@ Estacionamientos.
 
 Concesión de estacionamientos.
 
-\-
-
 De los Cementerios de dominio público.
 
 \$155,704.38
 
 Lotes uso perpetuidad y temporal.
-
-\-
 
 Mantenimiento.
 
@@ -264,31 +198,19 @@ Venta de gavetas a perpetuidad.
 
 Otros.
 
-\-
-
 Uso, goce, aprovechamiento o explotación de otros bienes de dominio público.
 
 \$63,011.70
 
 Arrendamiento o concesión de locales en mercados.
 
-\-
-
 Arrendamiento o concesión de kioscos en plazas y jardines.
-
-\-
 
 Arrendamiento o concesión de escusados y baños.
 
-\-
-
 Arrendamiento de inmuebles para anuncios
 
-\-
-
 Otros arrendamientos o concesiones de bienes
-
-\-
 
 DERECHOS POR PRESTACIÓN DE SERVICIOS
 
@@ -304,11 +226,7 @@ Licencias, permisos o autorización de giros con venta de bebidas alcohólicas.
 
 Licencias, permisos o autorización de giros con servicios de bebidas alcohólicas.
 
-\-
-
 Licencias, permisos o autorización de otros conceptos distintos a los anteriores giros con bebidas alcohólicas.
-
-\-
 
 Permiso para el funcionamiento de horario extraordinario.
 
@@ -324,11 +242,7 @@ Licencias y permisos de anuncios permanentes.
 
 Licencias y permisos de anuncios eventuales.
 
-\-
-
 Licencias y permisos de anunció distintos a los anteriores.
-
-\-
 
 Licencias de construcción, reconstrucción, reparación o demolición de obras.
 
@@ -340,27 +254,15 @@ Licencias de construcción.
 
 Licencias para demolición..
 
-\-
-
 Licencias para remodelación
-
-\-
 
 Licencias para reconstrucción, reestructuración o adaptación.
 
-\-
-
 Licencias para ocupación provisional en la vía pública.
-
-\-
 
 Licencias para movimientos de tierras..
 
-\-
-
 Licencias similares no previstas en las anteriores
-
-\-
 
 Alineamiento, designación de número oficial e inspección.
 
@@ -368,67 +270,37 @@ Alineamiento, designación de número oficial e inspección.
 
 Alineamiento.
 
-\-
-
 Designación de número oficial.
 
 \$82,035.90
 
 Inspección de valor sobre inmuebles.
 
-\-
-
 Otros servicios similares.
-
-\-
 
 Licencias de cambio de régimen de propiedad y urbanización.
 
-\-
-
 Licencia de cambio de régimen de propiedad.
-
-\-
 
 Licencia de urbanización.
 
-\-
-
 Peritaje, dictamen e inspección de carácter extraordinario.
-
-\-
 
 Servicios de obra.
 
-\-
-
 Medición de terrenos.
-
-\-
 
 Autorización para romper pavimento, banquetas o machuelos.
 
-\-
-
 Autorización para construcciones de infraestructura en la vía pública.
-
-\-
 
 Regularizaciones de los registros de obra
 
-\-
-
 Regularización de predios en zonas de origen ejidal destinados al uso de casa habitación.
-
-\-
 
 Regularización de edificaciones existentes de uso no habitacional en zonas de origen ejidal con antigüedad mayor a los 5 años.
 
-\-
-
 Regularización de edificaciones existentes de uso no habitación en zonas de origen ejidal con antigüedad de hasta 5 años.
-
-\-
 
 Servicios de sanidad.
 
@@ -440,43 +312,23 @@ Inhumaciones y re inhumaciones.
 
 Exhumaciones.
 
-\-
-
 Servicio de cremación.
-
-\-
 
 Traslado de cadáveres fuera del municipio.
 
-\-
-
 Servicio de limpieza, recolección, traslado, tratamiento y disposición final de residuos.
-
-\-
 
 Recolección y traslado de basura, desechos o desperdicios no peligrosos.
 
-\-
-
 Recolección y traslado de basura, desechos o desperdicios peligrosos.
-
-\-
 
 Limpieza de lotes baldíos, jardines, prados, banquetas y similares.
 
-\-
-
 Servicio exclusivo de camiones de aseo.
-
-\-
 
 Por utilizar tiraderos y rellenos sanitarios del municipio.
 
-\-
-
 Otros servicios similares.
-
-\-
 
 Agua potable, drenaje, alcantarillado, tratamiento y disposición final de aguas residuales.
 
@@ -492,8 +344,6 @@ Servicio no doméstico.
 
 Predios baldíos.
 
-\-
-
 Servicios en localidades.
 
 \$795,015.15
@@ -508,8 +358,6 @@ Servicios en localidades.
 
 Aprovechamiento de la infraestructura básica existente.
 
-\-
-
 Conexión o reconexión al servicio.
 
 \$168,440.59
@@ -520,23 +368,13 @@ Rastro.
 
 Autorización de matanza.
 
-\-
-
 Autorización de salida de animales del rastro para envíos fuera del municipio.
-
-\-
 
 Autorización de la introducción de ganado al rastro en horas extraordinarias.
 
-\-
-
 Sello de inspección sanitaria.
 
-\-
-
 Acarreo de carnes en camiones del municipio.
-
-\-
 
 Servicios de matanza en el rastro municipal.
 
@@ -544,11 +382,7 @@ Servicios de matanza en el rastro municipal.
 
 Venta de productos obtenidos en el rastro.
 
-\-
-
 Otros servicios prestados por el rastro municipal
-
-\-
 
 Registro civil.
 
@@ -556,15 +390,11 @@ Registro civil.
 
 Servicios en oficina fuera del horario .
 
-\-
-
 Servicios a domicilio.
 
 \$25,712.68
 
 Anotaciones e inserciones en actas.
-
-\-
 
 Certificaciones.
 
@@ -596,19 +426,13 @@ Certificaciones catastrales.
 
 Informes catastrales.
 
-\-
-
 Deslindes catastrales.
-
-\-
 
 Dictámenes catastrales.
 
 \$35,444.02
 
 Revisión y autorización de avalúos.
-
-\-
 
 OTROS DERECHOS.
 
@@ -620,19 +444,11 @@ Derechos no especificados.
 
 Servicios prestados en horas hábiles.
 
-\-
-
 Servicios prestados en horas inhábiles.
-
-\-
 
 Solicitudes de información.
 
-\-
-
 Servicios médicos.
-
-\-
 
 Otros servicios no especificados.
 
@@ -660,39 +476,21 @@ Infracciones.
 
 Intereses.
 
-\-
-
 Plazo de créditos fiscales.
-
-\-
 
 Gastos de ejecución y de embargo.
 
-\-
-
 Gastos de notificación.
-
-\-
 
 Gastos de embargo.
 
-\-
-
 Otros gastos del procedimiento.
-
-\-
 
 Otros no especificados.
 
-\-
-
 Otros accesorios.
 
-\-
-
 DERECHOS NO COMPRENDIDOS EN LA LEY DE INGRESOS VIGENTE, CAUSADOS EN EJERCICIOS FISCALES ANTERIORES PENDIENTES DE LIQUIDACIÓN O PAGO.
-
-\-
 
 PRODUCTOS.
 
@@ -704,47 +502,25 @@ PRODUCTOS.
 
 Uso, goce, aprovechamiento o explotación de bienes de dominio privado..
 
-\-
-
 Arrendamiento o concesión de locales en mercados
-
-\-
 
 Arrendamiento o concesión de kioscos en plazas y jardines .
 
-\-
-
 Arrendamiento o concesión de escusados y baños.
-
-\-
 
 Arrendamiento de inmuebles para anuncios..
 
-\-
-
 Otros arrendamientos o concesiones de bienes
-
-\-
 
 Cementerios de dominio privado.
 
-\-
-
 Lotes uso perpetuidad y temporal.
-
-\-
 
 Mantenimiento.
 
-\-
-
 Venta de gavetas a perpetuidad.
 
-\-
-
 Otros.
-
-\-
 
 Productos diversos.
 
@@ -756,135 +532,69 @@ Formas y ediciones impresas.
 
 Calcomanías, credenciales, placas, escudos y otros medios de identificación.
 
-\-
-
 Depósito de vehículos.
-
-\-
 
 Explotación de bienes municipales de dominio privado.
 
-\-
-
 Productos o utilidades de talleres y centros de trabajo.
-
-\-
 
 Venta de esquilmos, productos de aparcería, desechos y basuras.
 
-\-
-
 Venta de productos procedentes de viveros y jardines.
-
-\-
 
 Por proporcionar información en documentos o elementos técnicos.
 
-\-
-
 Otros productos no especificados.
-
-\-
 
 PRODUCTOS NO COMPRENDIDOS EN LA LEY DE INGRESOS VIGENTE, CAUSADOS EN EJERCICIOS FISCALES ANTERIORES PENDIENTES DE LIQUIDACIÓN O PAGO
 
-\-
-
 APROVECHAMIENTOS.
 
-\-
-
 APROVECHAMIENTOS.
-
-\-
 
 Incentivos derivados de la colaboración fiscal.
 
-\-
-
 Incentivos de colaboración.
-
-\-
 
 Multas.
 
-\-
-
 Infracciones.
 
-\-
+Indemnizaciones.
 
 Indemnizaciones.
 
-\-
-
-Indemnizaciones.
-
-\-
-
 Reintegros.
 
-\-
-
 Reintegros.
-
-\-
 
 Aprovechamientos provenientes de obras públicas.
 
-\-
-
 Aprovechamientos provenientes de obras públicas..
-
-\-
 
 Aprovechamiento por participaciones derivadas de la aplicación de leyes
 
-\-
-
 Aprovechamiento por participaciones derivadas de la aplicación de leyes.
 
-\-
-
 Aprovechamientos por aportaciones y cooperaciones.
 
-\-
-
 Aprovechamientos por aportaciones y cooperaciones.
-
-\-
 
 APROVECHAMIENTOS PATRIMONIALES.
 
-\-
-
 ACCESORIOS DE LOS APROVECHAMIENTOS.
-
-\-
 
 Otros no especificados
 
-\-
-
 Otros accesorios.
-
-\-
 
 APROVECHAMIENTOS NO COMPRENDIDOS EN LA LEY DE INGRESOS VIGENTE, CAUSADOS EN EJERCICIOS FISCALES ANTERIORES PENDIENTES DE LIQUIDACIÓN O PAGO.
 
-\-
-
 INGRESOS POR VENTAS DE BIENES, PRESTACIÓN DE SERVICIOS Y OTROS INGRESOS.
-
-\-
 
 INGRESOS POR VENTAS DE BIENES Y PRESTACIÓN DE SERVICIOS .
 
-\-
-
 OTROS INGRESOS.
-
-\-
 
 PARTICIPACIONES, APORTACIONES, CONVENIOS, INCENTIVOS DERIVADOS DE LA COLABORACIÓN FISCAL Y FONDOS DISTINTOS DE APORTACIONES.
 
@@ -920,115 +630,61 @@ Del fondo de infraestructura social municipal..
 
 Rendimientos financieros del fondo de aportaciones para la infraestructura social.
 
-\-
-
 Del fondo para el fortalecimiento municipal
 
 \$16,037,799.42
 
 Rendimientos financieros del fondo de aportaciones para el fortalecimiento municipal..
 
-\-
-
 CONVENIOS.
-
-\-
 
 Convenios.
 
-\-
-
 Derivados del Gobierno Federal.
-
-\-
 
 Derivados del Gobierno Estatal.
 
-\-
-
 Otros Convenios..
-
-\-
 
 INCENTIVOS DERIVADOS DE LA COLABORACIÓN FISCAL.
 
-\-
-
 FONDOS DISTINTOS DE APORTACIONES.
-
-\-
 
 TRANSFERENCIAS, ASIGNACIONES, SUBSIDIOS Y SUBVENCIONES, Y PENSIONES Y JUBILACIONES.
 
-\-
-
 TRANSFERENCIAS Y ASIGNACIONES.
 
-\-
-
 Transferencias internas y asignaciones al sector público.
 
-\-
-
 Transferencias internas y asignaciones al sector público.
-
-\-
 
 SUBSIDIOS Y SUBVENCIONES.
 
-\-
-
 Subsidio.
-
-\-
 
 Subsidio..
 
-\-
-
 Subvenciones
-
-\-
 
 Subvenciones.
 
-\-
-
 PENSIONES Y JUBILACIONES.
-
-\-
 
 INGRESOS DERIVADOS DE FINANCIAMIENTOS..
 
-\-
-
 ENDEUDAMIENTO INTERNO
-
-\-
 
 Financiamientos.
 
-\-
-
 Banca oficial..
-
-\-
 
 Banca comercial
 
-\-
-
 Otros financiamientos no especificados.
-
-\-
 
 ENDEUDAMIENTO EXTERNO.
 
-\-
-
 FINANCIAMIENTO INTERNO.
-
-\-
 
 TOTAL
 
@@ -4486,15 +4142,7 @@ A. Impuestos
 
 B. Cuotas y Aportaciones de Seguridad Social
 
-\-
-
-\-
-
 C. Contribuciones de Mejoras
-
-\-
-
-\-
 
 D. Derechos
 
@@ -4510,15 +4158,7 @@ E. Productos
 
 F. Aprovechamientos
 
-\-
-
-\-
-
 G. Ingresos por Venta de Bienes y Prestación de Servicios
-
-\-
-
-\-
 
 H. Participaciones
 
@@ -4528,27 +4168,11 @@ H. Participaciones
 
 I. Incentivos Derivados de la Colaboración Fiscal
 
-\-
-
-\-
-
 J. Transferencias y Asignaciones
-
-\-
-
-\-
 
 K. Convenios
 
-\-
-
-\-
-
 L. Otros Ingresos de Libre Disposición
-
-\-
-
-\-
 
 2\. Transferencias Federales Etiquetadas
 
@@ -4564,39 +4188,15 @@ A. Aportaciones
 
 B. Convenios
 
-\-
-
-\-
-
 C. Fondos Distintos de Aportaciones
-
-\-
-
-\-
 
 D. Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones
 
-\-
-
-\-
-
 E. Otras Transferencias Federales Etiquetadas
-
-\-
-
-\-
 
 3\. Ingresos Derivados de Financiamientos
 
-\-
-
-\-
-
 A. Ingresos Derivados de Financiamientos
-
-\-
-
-\-
 
 4\. Total de Ingresos Proyectados
 
@@ -4608,21 +4208,9 @@ Datos Informativos
 
 1\. Ingresos Derivados de Financiamientos con Fuente de Pago de Recursos de Libre Disposición \*\*
 
-\-
-
-\-
-
 2\. Ingresos Derivados de Financiamientos con Fuente de Pago de Transferencias Federales Etiquetadas
 
-\-
-
-\-
-
 3\. Ingresos Derivados de Financiamiento
-
-\-
-
-\-
 
 Formato 7 c) Resultados de Ingresos - LDF
 
@@ -4652,13 +4240,7 @@ A. Impuestos
 
 B. Cuotas y Aportaciones de Seguridad Social
 
-\-
-
-\-
-
 C. Contribuciones de Mejoras
-
-\-
 
 885,600.00
 
@@ -4682,10 +4264,6 @@ F. Aprovechamientos
 
 G. Ingresos por Venta de Bienes y Prestación de Servicios
 
-\-
-
-\-
-
 H. Participaciones
 
 42,310,490.07
@@ -4694,27 +4272,13 @@ H. Participaciones
 
 I. Incentivos Derivados de la Colaboración Fiscal
 
-\-
-
-\-
-
 J. Transferencias y Asignaciones
 
-\-
-
-\-
-
 K. Convenios
-
-\-
-
-\-
 
 L. Otros Ingresos de Libre Disposición
 
 1,712,874.63
-
-\-
 
 2\. Transferencias Federales Etiquetadas
 
@@ -4736,33 +4300,13 @@ B. Convenios
 
 C. Fondos Distintos de Aportaciones
 
-\-
-
-\-
-
 D. Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones
-
-\-
-
-\-
 
 E. Otras Transferencias Federales Etiquetadas
 
-\-
-
-\-
-
 3\. Ingresos Derivados de Financiamientos
 
-\-
-
-\-
-
 A. Ingresos Derivados de Financiamientos
-
-\-
-
-\-
 
 4\. Total de Resultados de Ingresos
 
@@ -4774,15 +4318,7 @@ Datos Informativos
 
 1\. Ingresos Derivados de Financiamientos con Fuente de Pago de Recursos de Libre Disposición \*\*
 
-\-
-
-\-
-
 2\. Ingresos Derivados de Financiamientos con Fuente de Pago de Transferencias Federales Etiquetadas
-
-\-
-
-\-
 
 3\. Ingresos Derivados de Financiamiento
 
@@ -4799,5 +4335,3 @@ APROBACIÓN: 28 de noviembre de 2025
 PUBLICACIÓN: 23 de diciembre de 2025 sec. XVI
 
 VIGENCIA: 1 de enero de 2026
-
-PAGE \\\* MERGEFORMAT116

@@ -12,6 +12,9 @@ publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-11-30'
 audit: coincide
 audit_date: '2026-12-19'
+numbering_gaps:
+  missing: 6
+  duplicated: 5
 ---
 
 # Código Civil para el Estado de San Luis Potosí

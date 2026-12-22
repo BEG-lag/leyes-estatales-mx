@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-08-01'
 ---
 
 # Ley Orgánica del Poder Ejecutivo del Estado de Oaxaca
@@ -274,7 +275,7 @@ Fracción XI del art. 27 reformada mediante decreto número 1244, aprobado por l
 
 El Gobernador del Estado definirá las dependencias, subsecretarías, direcciones, áreas administrativas, de asesoría, apoyo y de coordinación, que las necesidades de su función requieran en áreas prioritarias que él mismo determine, de acuerdo con el presupuesto de egresos autorizado atendiendo al artículo 82 de la Constitución Política del Estado.
 
-Art. 28 reformado mediante decreto número 1244, aprobado por la LXII Legislatura el 9 de abril del 2015, publicado en el Periódico Oficial Extra del 22 de abril del 2015 Art. 28 reformado mediante decreto número 1386, aprobado por la LXII Legislatura el 31 de diciembre del 2015, publicado en el Periódico Oficial Extra del 31 de diciembre del 2015
+Artículo 28 reformado mediante decreto número 1244, aprobado por la LXII Legislatura el 9 de abril del 2015, publicado en el Periódico Oficial Extra del 22 de abril del 2015 Art. 28 reformado mediante decreto número 1386, aprobado por la LXII Legislatura el 31 de diciembre del 2015, publicado en el Periódico Oficial Extra del 31 de diciembre del 2015
 
 ###### Artículo 29.
 
@@ -288,7 +289,7 @@ Ante la falta del titular de la Dependencia o Entidad, el Gobernador del Estado 
 
 Será obligación de los titulares de las Dependencias y Entidades, la emisión de sus Manuales de Organización y de Procedimientos necesarios para su funcionamiento, de acuerdo con su Reglamento Interno y los lineamientos que establezca la Secretaría de Administración.
 
-Art. 30 reformado mediante decreto número 1386, aprobado por la LXII Legislatura el 31 de diciembre del 2015, publicado en el Periódico Oficial Extra del 31 de diciembre del 2015
+Artículo 30 reformado mediante decreto número 1386, aprobado por la LXII Legislatura el 31 de diciembre del 2015, publicado en el Periódico Oficial Extra del 31 de diciembre del 2015
 
 ###### Artículo 31.
 
@@ -1200,7 +1201,7 @@ XXIV. Promover la protección, restauración y conservación de los ecosistemas 
 
 XXV. Las demás que en el ámbito de su competencia le confiera directamente el Gobernador del Estado, su Reglamento Interno y demás disposiciones normativas aplicables.
 
-Art. 44 reformado mediante decreto número 1244, aprobado por la LXII Legislatura el 9 de abril del 2015, publicado en el Periódico Oficial Extra del 22 de abril del 2015
+Artículo 44 reformado mediante decreto número 1244, aprobado por la LXII Legislatura el 9 de abril del 2015, publicado en el Periódico Oficial Extra del 22 de abril del 2015
 
 *Artículo reformado mediante decreto número 731, aprobado por la LXV Legislatura del Estado el 23 de noviembre del 2022 y publicado en el Periódico Oficial Extra de fecha 30 de noviembre del 2022*
 
@@ -1342,7 +1343,7 @@ LIV. Derogado
 
 *Fracción LIV adicionada mediante decreto número 578, aprobada por la LXIII Legislatura el 8 de marzo del 2017 y publicada en el Periódico Oficial Extra del 21 de abril del 2017*
 
-*Fracción LIV reformada mediante decreto número 603, aprobado por la LXIII Legislatura el 3 de mayo del 2017 y cuyas partes no vetadas fueron publicadas en el Periódico Oficial Número 20 novena sección del 20 de mayo del*
+*Fracción LIV reformada mediante decreto número 603, aprobado por la LXIII Legislatura el 3 de mayo del 2017 y cuyas partes no vetadas fueron publicadas en el Periódico Oficial Número 20 novena sección del 20 de mayo del 2017*
 
 *Fracción LIV derogada mediante decreto número 2493, aprobado por la LXIV Legislatura el 14 de abril del 2021 y publicado en el Periódico Oficial Extra de fecha 29 de abril del 2021*
 
@@ -1382,7 +1383,7 @@ del 2018 , publicado en el Periódico Oficial número 45 Novena Sección de fech
 
 LX. Las que en el ámbito de su competencia le confiera directamente el Gobernador del Estado; su Reglamento Interno y demás normatividad aplicable.
 
-Art. 45 reformado mediante decreto número 1386, aprobado por la LXII Legislatura el 31 de diciembre del 2015, publicado en el Periódico Oficial Extra del 31 de diciembre del 2015
+Artículo 45 reformado mediante decreto número 1386, aprobado por la LXII Legislatura el 31 de diciembre del 2015, publicado en el Periódico Oficial Extra del 31 de diciembre del 2015
 
 *Artículo reformado mediante decreto número 1192, aprobado por la LXIV Legislatura el 15 de enero del 2020, publicado en el Periódico Oficial número 7 Vigésimo Séptima Sección, de fecha 15 de febrero del 2020*
 
@@ -1536,7 +1537,7 @@ XLV. Se deroga
 
 XLVI. Las que en el ámbito de su competencia le confiere directamente el gobernador del estado, su reglamento interno y demás normatividad aplicable.
 
-Art. 46 reformado mediante decreto número 1386, aprobado por la LXII Legislatura el 31 de diciembre del 2015, publicado en el Periódico Oficial Extra del 31 de diciembre del 2015
+Artículo 46 reformado mediante decreto número 1386, aprobado por la LXII Legislatura el 31 de diciembre del 2015, publicado en el Periódico Oficial Extra del 31 de diciembre del 2015
 
 ###### ARTÍCULO 46-A.
 
@@ -1884,7 +1885,7 @@ Fracción XXIII del art. 46-D reformada mediante decreto número 1620, aprobado 
 
 XXIV. Desarrollar e implementar acciones, programas o proyectos en materia de energías limpias y renovables, y demás que permitan la protección del ambiente y del equilibrio ecológico en los términos de la legislación aplicable de los instrumentos jurídicos que para el efecto se celebren con el Gobierno Federal, previa consulta de la comunidad a la que impacte, en los términos de la ley de la materia.
 
-Fracciones XXI, XXII, XXIII y XXIV del art. 46-D reformada y adicionadas mediante decreto número 564, aprobado por la LXIII Legislatura el 25 de enero del 2017, publicado en el Periódico Oficial número 4, Cuarta Sección del 28 de enero del 2017 Fracción XXIV del art. 46-D reformada mediante decreto número 1620, aprobado por la LXIII Legislatura el 25 de septiembre del 2018, publicado en el Periódico Oficial número 45, Novena Sección del 10 de noviembre del
+Fracciones XXI, XXII, XXIII y XXIV del art. 46-D reformada y adicionadas mediante decreto número 564, aprobado por la LXIII Legislatura el 25 de enero del 2017, publicado en el Periódico Oficial número 4, Cuarta Sección del 28 de enero del 2017 Fracción XXIV del art. 46-D reformada mediante decreto número 1620, aprobado por la LXIII Legislatura el 25 de septiembre del 2018, publicado en el Periódico Oficial número 45, Novena Sección del 10 de noviembre del 2018
 
 XXV. Fortalecer el aprovechamiento sustentable, la prevención y control de la contaminación de las aguas de jurisdicción estatal, así como, de las aguas nacionales que se tengan asignadas conforme a la legislación aplicable, previa consulta de la comunidad a la que impacte, en los términos de la ley de la materia;
 
@@ -2262,7 +2263,7 @@ XXVI. Las demás que en el ámbito de su competencia le confiera directamente el
 
 Se deroga
 
-Art. 50 reformado mediante decreto número 1386, aprobado por la LXII Legislatura el 31 de diciembre del 2015, publicado en el Periódico Oficial Extra del 31 de diciembre del 2015 Art. 50 derogado mediante decreto número 2494, aprobado por la LXIV Legislatura el 14 de abril del 2021, publicado en el Periódico Oficial Extra del 5 de mayo del 2021
+Artículo 50 reformado mediante decreto número 1386, aprobado por la LXII Legislatura el 31 de diciembre del 2015, publicado en el Periódico Oficial Extra del 31 de diciembre del 2015 Art. 50 derogado mediante decreto número 2494, aprobado por la LXIV Legislatura el 14 de abril del 2021, publicado en el Periódico Oficial Extra del 5 de mayo del 2021
 
 *Artículo reformado mediante decreto número 731, aprobado por la LXV Legislatura del Estado el 23 de noviembre del 2022 y publicado en el Periódico Oficial Extra de fecha 30 de noviembre del 2022*
 
@@ -2322,7 +2323,7 @@ XXIV. Dirigir estudios de evaluación de imagen institucional y medición de la 
 
 XXV. Las que en el ámbito de su competencia le confiera el Gobernador del Estado, su reglamento interno y demás normatividad aplicable.
 
-Art. 51 reformado mediante decreto número 564, aprobado por la LXIII Legislatura el 25 de enero del 2017, publicado en el Periódico Oficial número 4, Cuarta Sección del 28 de enero del 2017
+Artículo 51 reformado mediante decreto número 564, aprobado por la LXIII Legislatura el 25 de enero del 2017, publicado en el Periódico Oficial número 4, Cuarta Sección del 28 de enero del 2017
 
 *Artículo reformado mediante decreto número 731, aprobado por la LXV Legislatura del Estado el 23 de noviembre del 2022 y publicado en el Periódico Oficial Extra de fecha 30 de noviembre del 2022*
 
@@ -2370,7 +2371,7 @@ Derogado.
 
 Derogado.
 
-Art. 54 reformado mediante decreto número 564, aprobado por la LXIII Legislatura el 25 de enero del 2017, publicado en el Periódico Oficial número 4, Cuarta Sección del 28 de enero del 2017
+Artículo 54 reformado mediante decreto número 564, aprobado por la LXIII Legislatura el 25 de enero del 2017, publicado en el Periódico Oficial número 4, Cuarta Sección del 28 de enero del 2017
 
 *Artículo derogado mediante decreto número 1189, aprobado por la LXIV Legislatura del Estado el 8 de enero del 2020 y publicado en el Periódico Oficial Extra del 12 de marzo del 2020, de acuerdo a la Fe de Erratas dada en el complejo administrativo del Poder Ejecutivo el 8 de marzo del 2020, publicada en Periódico Oficial Extra del 12 de marzo del 2020*
 
@@ -2626,13 +2627,13 @@ DIP. ANGELA HERNÁNDEZ SOLÍS SECRETARIA.
 
 N. del E.
 
-TRANSITORIOS DE LOS DECRETOS DE REFORMA
+**TRANSITORIOS DE LOS DECRETOS DE REFORMA**
 
 DECRETO No. 1073 Aprobado el 7 de marzo del 2012 Publicado el 10 de marzo del 2012 P.O. No. 10, Segunda Sección
 
 ARTÍCULO ÚNICO.- Se REFORMAN los artículos 1, 2, 3, 4, 5, 6 ,7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35,36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54 y la denominación del CAPÍTULO II; DE LAS DEPENDENCIAS, CAPÍTULO III; PROCURADURÍA GENERAL DE JUSTICIA DEL ESTADO y CAPÍTULO IV; DE LA CONSEJERÍA JURÍDICA DEL ESTADO del TÍTULO II. Se ADICIONAN Los artículos 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77 y el CAPÍTULO V; DE LOS ÓRGANOS AUXILIARES, el CAPÍTULO VI, DE LAS COMISIONES INTERSECRETARIALES Y COMITÉ ESTATAL DE PLANEACIÓN PARA EL DESARROLLO DE OAXACA y el CAPÍTULO VII; DE LOS GABINETES SECTORIALES Y ESPECIALIZADOS al TÍTULO II; EL CAPÍTULO I; DE LAS ENTIDADES DE LA ADMINISTRACIÓN PÚBLICA PARAESTATAL, el CAPÍTULO II; DE LOS ORGANISMOS DESCENTRALIZADOS, el CAPÍTULO III DE LAS EMPRESAS DE PARTICIPACIÓN ESTATAL, el CAPÍTULO VI; DE LOS FIDEICOMISOS PÚBLICOS, el CAPÍTULO V; DE LOS CONSEJOS, COMISIONES, COMITÉS, PATRONATOS Y DEMÁS INSTITUCIONES DE CARÁCTER PÚBLICO y el CAPÍTULO VI; DEL DESARROLLO, CONTROL Y EVALUACIÓN al TÍTULO III. Se ADICIONAN los TÍTULOS IV; DE LA PARTICIPACIÓN CIUDADANA con un CAPÍTULO ÚNICO y TÍTULO V; DE LA ENTREGA-RECEPCIÓN DE LA ADMINISTRACIÓN PÚBLICA, con un CAPÍTULO ÚNICO con la denominación PROCEDIMIENTO DE LA ENTREGA-RECEPCIÓN, todos de la LEY ORGÁNICA DEL PODER EJECUTIVO DEL ESTADO DE OAXACA.
 
-**T R A N S I T O R I O S :**
+**TRANSITORIOS:**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
@@ -2794,7 +2795,9 @@ SÉPTIMO.- Las obligaciones y derechos derivados de contratos, convenios o cualq
 
 ARTÍCULO TERCERO. –Se DEROGA el Capítulo VI, artículos 18 y 19 der la Ley que crea el Instituto de la Juventud del Estado de Oaxaca.
 
-TRANSITORIOS PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial del gobierno del Estado.
+**TRANSITORIOS**
+
+PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial del gobierno del Estado.
 
 SEGUNDO.- Se derogan todas las disposiciones de igual o menor rango que se opongan al presente decreto.
 
@@ -2816,7 +2819,7 @@ DECRETO No. 876 Aprobado el 18 de diciembre del 2014 Publicado en el Periódico 
 
 ARTÍCULO ÚNICO.- SE DEROGA la fracción XXXIV del Artículo 34, de la Ley Orgánica del Poder Ejecutivo del Estado de Oaxaca.
 
-**T R A N S I T O R I O :**
+**TRANSITORIO:**
 
 ÚNICO.- El presente Decreto entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Oaxaca.
 
@@ -3296,7 +3299,9 @@ Lo anterior, ya que el Decreto 1189 se publicó por erro involuntario en fecha 2
 
 ARTÍCULO ÚNICO.- Se REFORMAN la fracción I del artículo 3, la fracción IX del artículo 27, la fracción I del artículo 37, el artículo 42, fracción XV del artículo 46-C, la fracción XXVII del artículo 47, la fracción XXIX del artículo 49. Se ADICIONA un segundo, tercer y cuarto párrafo del artículo 3. Se DEROGAN la fracción V del artículo 33, la fracción XXX del artículo 49 y el artículo 54, todos de la Ley Orgánica del Poder Ejecutivo del Estado de Oaxaca.
 
-TRANSITORIOS PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
+**TRANSITORIOS**
+
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
 SEGUNDO.- Los derechos laborales de los trabajadores adscritos a la Coordinación General de Enlace Federal y Relaciones Internacionales que por este Decreto se derogan; serán respetados en términos de la Ley del Servicio Social para los Empleados del Gobierno del Estado y demás normatividad aplicable. TERCERO.- Los recursos humanos, financieros y materiales etiquetados para la Coordinación General de Enlace Federal y Relaciones Internacionales, pasarán a las áreas administrativas que sean creadas por el Titular del Poder Ejecutivo, para atender las funciones y atribuciones que sus instrumentos de creación contengan.
 

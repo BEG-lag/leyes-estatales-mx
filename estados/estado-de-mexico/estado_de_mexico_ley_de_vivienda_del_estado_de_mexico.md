@@ -6,10 +6,11 @@ jurisdiction: Estado de México
 last_reform: '2026-09-25'
 articles: 45
 source: https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/doc/leyvig140.doc
-publisher: Legislatura del Estado de México
+publisher: LEGISTEL, Periódico Oficial Gaceta del Gobierno (Consejería Jurídica del Gobierno del Estado de México)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-09-25'
 ---
 
 # Ley de Vivienda del Estado de México
@@ -30,7 +31,7 @@ La vivienda es un sector prioritario para el desarrollo económico y la integrac
 
 ###### Artículo 3.
 
-La política estatal y los programas, así como el conjunto de instrumentos y acciones que señala este ordenamiento, se conducirán al desarrollo y promoción de las actividades de las dependencias y entidades de la administración pública estatal en materia de vivienda, su coordinación con los municipios y la concertación con los sectores social o privado, a fin de sentar las bases para aspirar a un desarrollo estatal más equitativo, que integre entre sí a los centros de población más desarrollados con los centros de desarrollo productivo, considerando también a los de menor desarrollo, para corregir las disparidades regionales y las inequidades sociales derivadas de un desordenado crecimiento de las zonas urbanas.
+La política estatal y los programas, así como el conjunto de instrumentos y acciones que señala este ordenamiento, se conducirán al desarrollo y promoción de las actividades de las dependencias y entidades de la administración pública estatal en materia de vivienda, su coordinación con los municipios y la concertación con los sectores social o privado, a fin de sentar las bases para aspirar a un desarrollo estatal más equitativo, que integre entre sí a los centros de población más desarrollados con los centros de desarrollo productivo, considerando también a los de menor desarrollo, para corregir las disparidades regionales y las inequidades sociales derivadas de un desordenado crecimiento de las zonas urbanas.
 
 ###### Artículo 4.
 

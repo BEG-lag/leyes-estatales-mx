@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-12-31'
 ---
 
 # Ley de Imagen Institucional del Estado de Puebla
@@ -186,7 +187,7 @@ Lo anterior, con independencia de las responsabilidades de tipo penal, civil o d
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE IMAGEN INSTITUCIONAL DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el miércoles 7 de febrero de 2024, Número 4, Séptima Sección, Tomo DLXXXVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE IMAGEN INSTITUCIONAL DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el miércoles 7 de febrero de 2024, Número 4, Séptima Sección, Tomo DLXXXVI).**
 
 PRIMERO. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -200,7 +201,7 @@ Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga diversas disposiciones de la Ley de Imagen Institucional del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 31 de diciembre de 2024, Número 21, Sexta Sección, Tomo DXCVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga diversas disposiciones de la Ley de Imagen Institucional del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 31 de diciembre de 2024, Número 21, Sexta Sección, Tomo DXCVI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

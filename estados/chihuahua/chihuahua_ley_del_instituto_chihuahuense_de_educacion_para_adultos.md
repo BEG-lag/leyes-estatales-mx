@@ -3,7 +3,7 @@ title: Ley del Instituto Chihuahuense de Educación para Adultos
 slug: chihuahua_ley_del_instituto_chihuahuense_de_educacion_para_adultos
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2021-09-04'
+last_reform: '2025-10-29'
 articles: 27
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/111.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -380,7 +380,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO TRIGÉSIMO SEXTO.- Se reforman los artículos 2; 9; 20; 21; 22 y 24, fracción II, segundo párrafo de la Ley del Instituto Chihuahuense de Educación para Adultos.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -528,8 +528,8 @@ CAPITULO QUINTO DISPOSICIONES FINALES | DEL 26 AL 27
 
 ARTÍCULOS TRANSITORIOS | DEL PRIMERO AL OCTAVO
 
-TRANSITORIOS DEL DECRETO No. 965-07 II P.O. | DEL PRIMERO AL SEXTO
+**TRANSITORIOS DEL DECRETO No. 965-07 II P.O. | DEL PRIMERO AL SEXTO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO**
 
-TRANSITORIOS DEL DECRETO LXVI/RFLEY/1057/2021 XIV P.E. | DEL PRIMERO AL DÉCIMO
+**TRANSITORIOS DEL DECRETO LXVI/RFLEY/1057/2021 XIV P.E. | DEL PRIMERO AL DÉCIMO**

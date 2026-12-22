@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2015-12-31'
 ---
 
 # Ley de Asistencia e Integración de las Personas Adultas Mayores del Estado de Chiapas

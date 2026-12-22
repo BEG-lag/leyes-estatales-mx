@@ -8,8 +8,9 @@ articles: 91
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-de-Cultura-Fisica-y-Deporte-del-Estado-de-Tabasco-1.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2013-03-12'
 ---
 
 # Ley de Cultura Física y Deporte del Estado de Tabasco

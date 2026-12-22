@@ -3,13 +3,15 @@ title: Ley de Prevención, Atención y Combate a los Problemas de Obesidad para 
 slug: sonora_ley_de_prevencion_atencion_y_combate_a_los_problemas_de_obesidad_para_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2017-02-02'
+last_reform: '2016-12-22'
 articles: 16
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/ki3oany7K6uvmVge_nS3uWNSxRoOgw1i.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2017-02-02'
 ---
 
 # Ley de Prevención, Atención y Combate a los Problemas de Obesidad para el Estado de Sonora
@@ -188,7 +190,7 @@ ARTÍCULO TERCERO.- El Consejo contará con un plazo de 60 días hábiles, conta
 
 ARTÍCULO CUARTO.- El Consejo contará con un plazo de 90 días hábiles, contado a partir de su instalación, para elaborar el manual de procedimientos y funciones.
 
-TRANSITORIOS DEL DECRETO 102
+**TRANSITORIOS DEL DECRETO 102**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -198,7 +200,7 @@ LEY 82, B. O. No. 51, sección IX, de fecha 27 de junio de 2013.
 
 Decreto 102, B. O. No. 50, sección II, de fecha 22 de diciembre de 2016, que adicionan los artículos 8 Bis 1 y 8 Bis 2.
 
-I N D I C E
+INDICE
 
 LEY DE PREVENCIÓN, ATENCIÓN Y COMBATE A LOS PROBLEMAS DE OBESIDAD
 

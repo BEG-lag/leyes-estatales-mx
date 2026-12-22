@@ -4,15 +4,14 @@ slug: jalisco_ley_de_ingresos_del_municipio_de_tamazula_de_gordiano_jalisco_para
 kind: ley
 jurisdiction: Jalisco
 last_reform: '2025-12-25'
-articles: 171
+articles: 172
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Ingresos/Ley%20de%20Ingresos%20del%20Municipio%20de%20Tamazula%20de%20Gordiano,%20Jalisco%20para%20el%20ejercicio%20fiscal%202026-300126.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2025-12-25'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Tamazula de Gordiano, Jalisco para el ejercicio fiscal 2026
@@ -349,7 +348,9 @@ No gozarán del beneficio de incentivos fiscales los proyectos o inversiones que
 
 Será improcedente la pretensión de la persona física o jurídica para obtener respecto de un mismo proyecto los descuentos por dos o más artículos o fracciones del presente capítulo de incentivos fiscales estipulados en la Ley de Ingresos vigente.
 
-Artículos 18.- Los diferentes incentivos fiscales que en este título se establecen, se otorgarán sólo por los derechos que se generen después de presentada la solicitud, y para acceder a ellos, las y los contribuyentes deberán encontrarse al corriente en el cumplimiento de sus obligaciones fiscales con el Municipio de Tamazula de Gordiano, Jalisco.
+###### Artículo 18.
+
+Los diferentes incentivos fiscales que en este título se establecen, se otorgarán sólo por los derechos que se generen después de presentada la solicitud, y para acceder a ellos, las y los contribuyentes deberán encontrarse al corriente en el cumplimiento de sus obligaciones fiscales con el Municipio de Tamazula de Gordiano, Jalisco.
 
 La presentación de la solicitud de incentivos fiscales no genera derecho alguno en favor de la persona solicitante, hasta en tanto exista la aprobación por el área de Desarrollo Económico del Municipio de Tamazula de Gordiano, Jalisco.
 
@@ -6137,9 +6138,9 @@ E. POR VIOLACIONES AL REGLAMENTO DE POLICÍA Y BUEN GOBIERNO DE TAMAZULA DE GORD
 
 16\. Por estacionar, conducir o permitir que se tripulen vehículos en las banquetas y demás lugares exclusivos para el peatón; de: 18.95 a 75.91 UMA
 
-17\. Por impedir o estorbar el estacionamiento de vehículos en sitios permitidos, así́ como colocar objetos en áreas de estacionamiento de uso común con el propósito de reservarlos como de uso privado, sin que medie permiso o autorización de la autoridad competente; de: 15.00 a 33.8 4 UMA
+17\. Por impedir o estorbar el estacionamiento de vehículos en sitios permitidos, así como colocar objetos en áreas de estacionamiento de uso común con el propósito de reservarlos como de uso privado, sin que medie permiso o autorización de la autoridad competente; de: 15.00 a 33.8 4 UMA
 
-18\. Por maltratar, ensuciar, pintar, pegar o promocionar signos, símbolos, palabras, figuras o imágenes o hacer uso indebido de las fachadas de los edificios públicos o privados, casa habitación monumentos, vehículos, bienes públicos o privados sin autorización del propietario, arrendatario o poseedor, siempre y cuando no exista querella de la parte afectada; se agravará la sanción si los contenidos tienen un claro sesgo sexista, violento y discriminatorio de cualquier tipo; de: 138.89 a 243.06 UMA
+18\. Por maltratar, ensuciar, pintar, pegar o promocionar signos, símbolos, palabras, figuras o imágenes o hacer uso indebido de las fachadas de los edificios públicos o privados, casa habitación monumentos, vehículos, bienes públicos o privados sin autorización del propietario, arrendatario o poseedor, siempre y cuando no exista querella de la parte afectada; se agravará la sanción si los contenidos tienen un claro sesgo sexista, violento y discriminatorio de cualquier tipo; de: 138.89 a 243.06 UMA
 
 19\. Por solicitar con falsedad los servicios de policía, ambulancia, bomberos o de establecimientos médicos o asistenciales públicos y/o provocar por falsas alarmas, la movilización de los diversos cuerpos de seguridad federales, estatales o municipales o de los grupos de socorro y asistencia, mediante llamadas telefónicas, sistemas de alarma o por cualquier otro medio; de: 41.57 a 136.39 UMA
 

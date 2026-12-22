@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-08-20'
 ---
 
 # Ley del Instituto de Pensiones del Estado de Jalisco
@@ -363,8 +364,6 @@ A partir del primer ejercicio fiscal durante el cual esté vigente esta Ley, las
 Año | Trabajador | Entidad Pública Patronal | Total
 
 \| % | Regular | Vivienda | Adicional |
-
-\| | % | % | % | %
 
 2009 | 5.0% | 5.0% | 3.0% | 0.0% | 13.0%
 
@@ -1836,19 +1835,19 @@ Lic. Fernando Antonio Guzmán Pérez Peláez
 
 (rúbrica)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 24447/LX/13
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24447/LX/13**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
 SEGUNDO. Los delitos cometidos antes de la entrada en vigor del presente decreto, en los términos de los artículos 167, 168, 169 y 170 de la Ley del Instituto de Pensiones del Estado de Jalisco, se perseguirán, juzgarán y resolverán conforme a lo dispuesto por dichos artículos hasta antes del inicio de la vigencia de este decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27259/LXII
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27259/LXII**
 
 PRIMERO. El presente decreto entrará en vigor el día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-ARTICULOS TRANSITORIOS DEL DECRETO 27916/LXII/20
+**ARTICULOS TRANSITORIOS DEL DECRETO 27916/LXII/20**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -1858,7 +1857,7 @@ TERCERO. Las federaciones de sindicatos podrán solicitar al Consejo Directivo d
 
 CUARTO. En caso de no existir petición de revisión de la representación sindical en términos de los dos artículos transitorios anteriores, el plazo de tres años para poder solicitar la revisión de la representación sindical a la que se refiere la fracción III del artículo 151 de la Ley del Instituto de Pensiones del Estado de Jalisco reformado, se computará a partir del día siguiente a que fenezca el plazo determinado en dicho artículo tercero transitorio.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28439/LXII/21
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28439/LXII/21**
 
 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
@@ -1878,13 +1877,13 @@ Octavo. Las entidades públicas que incorporen a sus servidores públicos en raz
 
 Noveno. Las entidades públicas dispondrán de un plazo de sesenta días naturales contados a partir de la entrada en vigor del presente decreto, para dar cumplimiento al presente decreto en términos de la reforma que se aprueba al artículo 33 de la Ley del Instituto de Pensiones del Estado de Jalisco, quedando sujeta la afiliación correspondiente a la aprobación de dicho Instituto con base en los requisitos que establece la presente Ley. Dicha afiliación no tendrá efectos retroactivos.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 30205/LXIV/26
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 30205/LXIV/26**
 
 PRIMERO. El presente decreto entrará en vigor a los sesenta días siguientes de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO. El titular del Poder Ejecutivo Estatal dispondrá de 60 días naturales para realizar las adecuaciones reglamentarias que deriven del presente decreto.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 30171/LXIV/26
+**ARTÍCULO TRANSITORIO DEL DECRETO 30171/LXIV/26**
 
 ÚNICO. El presente Decreto entrará en vigor de conformidad con la declaratoria de incorporación del Código Nacional de Procedimientos Civiles y Familiares al orden jurídico del Estado de Jalisco que al efecto emita el Congreso del Estado de Jalisco, previa su publicación en el Periódico Oficial "El Estado de Jalisco".
 

@@ -4,18 +4,21 @@ slug: ciudad_de_mexico_ley_de_publicidad_exterior_de_la_ciudad_de_mexico
 kind: ley
 jurisdiction: Ciudad de México
 last_reform: '2023-03-28'
-articles: 100
+articles: 101
 source: https://www.congresocdmx.gob.mx/archivo-6f0375b106c8fe6ebc5838d74fdf96d5f5dfb389.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
-audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+audit_date: '2026-12-22'
+congress_last_reform: '2023-03-28'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra la misma última reforma.
 ---
 
 # Ley de Publicidad Exterior de la Ciudad de México
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO PRIMERO · OBJETO, PRINCIPIOS Y FINES
 
 ###### Artículo 1.
 
@@ -161,7 +164,7 @@ La instalación, modificación o retiro de esta clase de publicidad exterior com
 
 La instalación de la propaganda electoral se regirá por las disposiciones de las Leyes Electorales.
 
-C A P Í T U L O S E G U N D O A T R I B U C I O N E S
+#### CAPÍTULO SEGUNDO · ATRIBUCIONES
 
 ###### Artículo 7.
 
@@ -533,9 +536,9 @@ Una vez determinada la distribución de espacios para los medios publicitarios s
 
 La instalación de los medios publicitarios deberá considerar lo establecido en el Atlas de Riesgos señalado en la Ley de Gestión Integral de Riesgos y Protección Civil de la Ciudad de México.
 
-T Í T U L O T E R C E R O L I C E N C I A S , P E R M I S O S Y A U T O R I Z A C I O N E S
+### TÍTULO TERCERO · LICENCIAS, PERMISOS Y AUTORIZACIONES
 
-C A P Í T U L O P R I M E R O D I S P O S I C I O N E S C O M U N E S
+#### CAPÍTULO PRIMERO · DISPOSICIONES COMUNES
 
 ###### Artículo 28.
 
@@ -783,7 +786,7 @@ IX. Las demás que establezca la presente Ley, su Reglamento y demás ordenamien
 
 El titular de la Licencia deberá retirar los medios publicitarios dentro de los cinco días hábiles siguientes a la fecha en que haya concluido su vigencia.
 
-C A P Í T U L O S E G U N D O D E L A S A U T O R I Z A C I O N E S
+#### CAPÍTULO SEGUNDO · DE LAS AUTORIZACIONES
 
 ###### Artículo 51.
 
@@ -843,7 +846,7 @@ V. Las demás que señale el Reglamento.
 
 El titular de la autorización deberá retirar los anuncios dentro de los 5 días hábiles siguientes a la fecha en que haya concluido la vigencia de la Autorización respectiva.
 
-C A P Í T U L O T E R C E R O D E L O S P E R M I S O S
+#### CAPÍTULO TERCERO · DE LOS PERMISOS
 
 ###### Artículo 56.
 
@@ -855,7 +858,7 @@ La instalación de los medios publicitarios referidos en el presente artículo s
 
 Los recursos generados por la contraprestación deberán ser ejercidos por los organismos de transporte correspondientes para garantizar el servicio, mantenimiento y funcionamiento de sus instalaciones y unidades.
 
-C A P Í T U L O C U A R T O P L A T A F O R M A D I G I T A L D E P U B L I C I D A D E X T E R I O R
+#### CAPÍTULO CUARTO · PLATAFORMA DIGITAL DE PUBLICIDAD EXTERIOR
 
 ###### Artículo 57.
 
@@ -899,9 +902,9 @@ IV. Número de póliza de seguro de responsabilidad civil y, en su caso, fecha d
 
 V. Los demás que se señalen en el Reglamento de la presente Ley.
 
-T Í T U L O C U A R T O Ó R G A N O S D E P A R T I C I P A C I Ó N
+### TÍTULO CUARTO · ÓRGANOS DE PARTICIPACIÓN
 
-C A P Í T U L O Ú N I C O C O N S E J O C O N S U L T I V O P A R A M E D I O S P U B L I C I T A R I O S
+#### CAPÍTULO ÚNICO · CONSEJO CONSULTIVO PARA MEDIOS PUBLICITARIOS
 
 ###### Artículo 62.
 
@@ -993,9 +996,9 @@ El Consejo sesionará en forma ordinaria cuatro veces al año y extraordinaria c
 
 El Consejo sesionará válidamente con la asistencia de la mitad más uno de sus integrantes.
 
-T Í T U L O Q U I N T O P R O C E D I M I E N T O D E V E R I F I C A C I Ó N A D M I N I S T R A T I V A
+### TÍTULO QUINTO · PROCEDIMIENTO DE VERIFICACIÓN ADMINISTRATIVA
 
-C A P Í T U L O P R I M E R O D I S P O S I C I O N E S G E N E R A L E S
+#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 ###### Artículo 71.
 
@@ -1011,7 +1014,7 @@ Toda persona que advierta la instalación flagrante de un medio publicitario en 
 
 Cualquier persona podrá presentar denuncia ciudadana por presuntos actos, hechos u omisiones que pudieran constituir incumplimiento a las disposiciones de esta Ley, su Reglamento y demás normativa aplicable en la materia, ante la Secretaría, la Procuraduría Ambiental y de Ordenamiento Territorial, el Instituto o la Alcaldía respectiva, en el ámbito de sus respectivas competencias, así como solicitar a estos dos últimos entes la práctica de las visitas de verificación administrativa.
 
-C A P Í T U L O S E G U N D O M E D I D A S C A U T E L A R E S Y D E S E G U R I D A D
+#### CAPÍTULO SEGUNDO · MEDIDAS CAUTELARES Y DE SEGURIDAD
 
 ###### Artículo 74.
 
@@ -1033,7 +1036,7 @@ Las autoridades competentes podrán solicitar el auxilio de la fuerza pública p
 
 La Secretaría, la SEMOVI, la SGIRPC, las Alcaldías y el Instituto, ejecutarán, en el ámbito de sus respectivas competencias, las medidas y determinaciones que en materia de publicidad exterior dicten las autoridades jurisdiccionales.
 
-C A P Í T U L O T E R C E R O I N F R A C C I O N E S Y S A N C I O N E S
+#### CAPÍTULO TERCERO · INFRACCIONES Y SANCIONES
 
 ###### Artículo 75.
 
@@ -1067,7 +1070,9 @@ Las lonas, mantas y materiales similares adosados a los inmuebles, así como los
 
 En los procedimientos administrativos que se instruyan para la imposición de sanciones, harán prueba plena las fotografías y videograbaciones de los medios publicitarios instalados en contravención a la presente Ley, así como los pendones, gallardetes, carteles y, en general, los medios publicitarios o partes de ellos que logre asegurar o detectar el personal de verificación.
 
-Artículos 79. Los elementos de policía de la Secretaría de Seguridad Ciudadana de la Ciudad de México que adviertan la instalación ilegal flagrante de un elemento publicitario, deberán presentar a las personas responsables ante el Ministerio Público o el Juzgado Cívico, conforme al ámbito de su competencia.
+###### Artículo 79.
+
+Los elementos de policía de la Secretaría de Seguridad Ciudadana de la Ciudad de México que adviertan la instalación ilegal flagrante de un elemento publicitario, deberán presentar a las personas responsables ante el Ministerio Público o el Juzgado Cívico, conforme al ámbito de su competencia.
 
 Toda persona podrá presentar ante la Procuraduría Ambiental y del Ordenamiento Territorial de la Ciudad de México, denuncia ciudadana por presuntos actos, hechos u omisiones que constituyan o puedan constituir incumplimiento o falta de la aplicación de las disposiciones de esta Ley y las disposiciones que de ella deriven en los términos dispuestos en la Ley de dicha Entidad.
 
@@ -1217,7 +1222,7 @@ Las multas impuestas en términos de las disposiciones anteriores, así como los
 
 Sin perjuicio de las sanciones referidas expresamente en los artículos anteriores de este capítulo, la autoridad competente podrá determinar cómo sanción el retiro parcial de medios publicitarios; la Revocación de Permisos, Licencias o Autorizaciones; la Inhabilitación del medio publicitario; la exclusión temporal o permanente del Registro de publicistas, y las demás que señalen el Reglamento y las disposiciones jurídicas aplicables.
 
-C A P Í T U L O C U A R T O D E L O S D E L I T O S
+#### CAPÍTULO CUARTO · DE LOS DELITOS
 
 ###### Artículo 96.
 
@@ -1261,7 +1266,7 @@ Los delitos de este Capítulo se perseguirán por denuncia, con excepción de lo
 
 Las multas impuestas en términos de las disposiciones anteriores serán determinadas como créditos fiscales, a cargo de las personas infractoras y su cobro se realizará a través del procedimiento administrativo de ejecución, en términos del Código Fiscal de la Ciudad de México.
 
-C A P Í T U L O Q U I N T O D E L O S M E D I O S D E I M P U G N A C I Ó N
+#### CAPÍTULO QUINTO · DE LOS MEDIOS DE IMPUGNACIÓN
 
 ###### Artículo 101.
 
@@ -1415,7 +1420,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los treinta y un dí
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los tres días del mes de junio del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZALES ESCOBAR.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, RAFAEL GREGORIO GÓMEZ CRUZ.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA EL PRIMER PÁRRAFO Y SE ADICIONA UNO SEGUNDO, RECORRIENDO EN SU ORDEN EL SUBSECUENTE, A LA FRACCIÓN II DEL ARTÍCULO 14 DE LA LEY DE PUBLICIDAD EXTERIOR DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 28 DE MARZO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA EL PRIMER PÁRRAFO Y SE ADICIONA UNO SEGUNDO, RECORRIENDO EN SU ORDEN EL SUBSECUENTE, A LA FRACCIÓN II DEL ARTÍCULO 14 DE LA LEY DE PUBLICIDAD EXTERIOR DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 28 DE MARZO DE 2023.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-07-14'
 ---
 
 # Ley de Fomento a las Actividades de las Organizaciones de la Sociedad Civil en el Estado de Tamaulipas
@@ -478,7 +479,7 @@ Dado en la residencia del Poder Ejecutivo, en Ciudad Victoria, Capital del Estad
 
 ATENTAMENTE.- “SUFRAGIO EFECTIVO. NO REELECCIÓN”.- GOBERNADOR CONSTITUCIONAL DEL ESTADO.- EUGENIO HERNÁNDEZ FLORES.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.- ANTONIO MARTÍNEZ TORRES.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. LXI-904, DEL 11 DE SEPTIEMBRE DE 2013 Y PUBLICADO EN EL ANEXO AL PERIÓDICO OFICIAL No. 115, DEL 24 DE SEPTIEMBRE DE 2013.
 

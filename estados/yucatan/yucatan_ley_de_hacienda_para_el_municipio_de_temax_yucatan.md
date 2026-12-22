@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-12-29'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Hacienda para el Municipio de Temax, Yucatán
@@ -2076,7 +2078,31 @@ La base para determinar el monto de estos derechos, será el número de metros c
 
 ###### Artículo 109.
 
-Los derechos de servicios de mercados y centrales de abasto se causarán y pagarán de conformidad con la siguiente tarifa: I.- Por espacios ubicados en mercados construidos, así como plazas, calles, terrenos, se pagarán \$500.00 mensual por locales cerrados; II.- Por cuota fija para comerciantes ambulantes, se pagarán \$ 50.00 por día, y III.- Por metro cuadrado de superficie asignada en mercados construidos, plazas, calles, terrenos y espacios, se pagarán \$ 5.00 m2. IV.- Locatarios semifijos \$ 50.00 diario V.- comercios de Verduras y legumbres \$ 5.00 diario VI.- Comercio de carnes: a) Cerdo \$ 25.00 diario b) Pollo \$ 25.00 diario c) Res \$ 25.00 diario d) Pescado \$ 25.00 diario e) Cochinita \$ 25.00 diario f) Otros \$ 25.00 diario
+Los derechos de servicios de mercados y centrales de abasto se causarán y pagarán de conformidad con la siguiente tarifa:
+
+I.- Por espacios ubicados en mercados construidos, así como plazas, calles, terrenos, se pagarán \$500.00 mensual por locales cerrados;
+
+II.- Por cuota fija para comerciantes ambulantes, se pagarán \$ 50.00 por día, y
+
+III.- Por metro cuadrado de superficie asignada en mercados construidos, plazas, calles, terrenos y espacios, se pagarán \$ 5.00 m2.
+
+IV.- Locatarios semifijos \$ 50.00 diario
+
+V.- comercios de Verduras y legumbres \$ 5.00 diario
+
+VI.- Comercio de carnes:
+
+a) Cerdo \$ 25.00 diario
+
+b) Pollo \$ 25.00 diario
+
+c) Res \$ 25.00 diario
+
+d) Pescado \$ 25.00 diario
+
+e) Cochinita \$ 25.00 diario
+
+f) Otros \$ 25.00 diario
 
 *Artículo reformado DO 29-12-2018*
 
@@ -2138,7 +2164,9 @@ Son sujetos de este derecho las personas físicas o morales que, soliciten y rec
 
 ###### Artículo 119.
 
-Los derechos a que se refiere este capítulo se causarán y pagarán de conformidad con la siguiente tarifa: l.- Por el derecho de uso de bóvedas o fosas en los panteones municipales: a) Uso temporal a tres años: b) Uso a perpetuidad: Fracción reformada DO 26-12-2020 \$3,000.00 \$8,000.00 II.- Por el derecho de uso a perpetuidad de osario o cripta en los panteones municipales: Fracción reformada DO 26-12-2020 \$ 3,000.00 III.- Por uso de fosa común \$ 100.00 IV.- Cambio de concesionario \$ 1,500.00 V.- Por construcción y remodelación (Por cada permiso) \$ 120.00 VI.- Por inhumación \$ 200.00 VII.- Por exhumación \$ 200.00 VIII.- Por depósito de cenizas en el panteón \$ 150.00 IX.- Por servicios en las comisarías se pagará: a) Por inhumación b) Por exhumación c) Por uso de la fosa común \$ 165.00 \$ 165.00 \$ 60.00 X.- Se deroga. Fracción derogada DO 26-12-2020 \$ 150.00 XI.- Por renovación del permiso de uso temporal de bóvedas o fosas en los panteones municipales, hasta por un año más: Fracción reformada DO 26-12-2020 \$ 300.00 Artículo reformado DO 27-12-2019
+Los derechos a que se refiere este capítulo se causarán y pagarán de conformidad con la siguiente tarifa:
+
+*Artículo reformado DO 27-12-2019*
 
 l.- Por el derecho de uso de bóvedas o fosas en los panteones municipales: a) Uso temporal a tres años: b) Uso a perpetuidad: Fracción reformada DO 26-12-2020 | \$3,000.00 \$8,000.00
 
@@ -2478,7 +2506,15 @@ Los productos que percibirá el Municipio por los daños que sufrieren las vías
 
 ###### Artículo 160.
 
-Podrán los municipios percibir productos por concepto de la enajenación de sus bienes muebles, siempre y cuando éstos resulten innecesarios para la administración municipal, o bien, que resulte incosteable su mantenimiento y conservación, debiendo sujetarse las enajenaciones a las siguientes reglas: I.- Los bienes con valor de hasta 10 veces la Unidad de Medida y Actualización diaria vigente en el Estado, podrán ser enajenados por el Tesorero Municipal; II.- Los bienes cuyo valor sea de hasta 50 veces la Unidad de Medida y Actualización diaria vigente en el Estado, podrán ser enajenados con autorización del Presidente Municipal, y III.- Los bienes con valor superior a 50 Unidad de Medida y Actualización diaria vigente en el Estado, sólo podrán ser enajenados previo acuerdo del ayuntamiento. Artículo reformado DO 29-12-2018
+Podrán los municipios percibir productos por concepto de la enajenación de sus bienes muebles, siempre y cuando éstos resulten innecesarios para la administración municipal, o bien, que resulte incosteable su mantenimiento y conservación, debiendo sujetarse las enajenaciones a las siguientes reglas:
+
+I.- Los bienes con valor de hasta 10 veces la Unidad de Medida y Actualización diaria vigente en el Estado, podrán ser enajenados por el Tesorero Municipal;
+
+II.- Los bienes cuyo valor sea de hasta 50 veces la Unidad de Medida y Actualización diaria vigente en el Estado, podrán ser enajenados con autorización del Presidente Municipal, y
+
+III.- Los bienes con valor superior a 50 Unidad de Medida y Actualización diaria vigente en el Estado, sólo podrán ser enajenados previo acuerdo del ayuntamiento.
+
+*Artículo reformado DO 29-12-2018*
 
 ###### Artículo 161.
 
@@ -2698,7 +2734,7 @@ C. ROLANDO RODRIGO ZAPATA BELLO
 
 SECRETARIO GENERAL DE GOBIERNO
 
-D E C R E T O 429
+DECRETO 429
 
 Publicado en el Diario Oficial del Estado el 28 de Diciembre de 2016
 
@@ -2728,7 +2764,7 @@ Roberto Antonio Rodríguez Asaf
 
 Secretario general de Gobierno
 
-D E C R E T O 22
+DECRETO 22
 
 Publicado en el Diario Oficial del Estado el 29 de Diciembre de 2018
 
@@ -2774,7 +2810,7 @@ ARTÍCULO TERCERO.- Se reforma el primer párrafo del artículo 3; el cuarto y q
 
 ARTÍCULO CUARTO.- Se reforma la denominación de la Sección Cuarta del CAPÍTULO II para pasar a ser “Impuesto sobre Diversiones y Espectáculos”; se reforman los artículos 73; 87; 91; 112; 118; 139 y 149 de la Ley de Hacienda del Municipio de Valladolid, Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Artículo Único.- Este Decreto entrará en vigor el día primero de enero del año 2021, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -2876,7 +2912,7 @@ Artículo Sexto.- Se reforman las fracciones XV y XVIII del artículo 91, y se a
 
 Artículo Séptimo.- Se reforma el numeral 37 del artículo 73; se reforma el artículo 91; se reforma el artículo 112; se adiciona el inciso a) a la fracción I, y se adiciona un último párrafo al artículo 123, y se adiciona el artículo 178 Bis, todos de la Ley de Hacienda para el Municipio de Valladolid, Yucatán.
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero. Este decreto entrará en vigor el día siguiente de su publicación, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 

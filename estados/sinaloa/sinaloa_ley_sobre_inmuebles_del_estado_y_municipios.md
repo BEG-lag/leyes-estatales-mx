@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2007-12-28'
 ---
 
 # Ley sobre Inmuebles del Estado y Municipios
@@ -240,13 +241,13 @@ El Oficial Mayor Enc. del Despacho
 
 JOSÉ C. PARRA
 
-TRANSITORIOS DE LAS REFORMAS:
+**TRANSITORIOS DE LAS REFORMAS:**
 
 (Decreto No.717, publicado en el P. O. No. 153, de 21 de Diciembre de 2001).
 
 ARTÍCULO ÚNICO.- El presente decreto se publicará en el Periódico Oficial El Estado de Sinaloa e iniciará su vigencia el primero de enero del año 2002.
 
-(Del Decreto No. 38, publicado en el Periódico Oficial No. 156, del 28 de diciembre de 2007, primera sección).
+**(Del Decreto No. 38, publicado en el Periódico Oficial No. 156, del 28 de diciembre de 2007, primera sección).**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial El Estado de Sinaloa.
 

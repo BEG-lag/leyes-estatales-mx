@@ -8,8 +8,9 @@ articles: 30
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_de_Expropiacion_del_Estado_Libre_y_Soberano_de_Oaxaca_(txt_orig_dto_1470_aproba_LXVI_Legis_24_mazro_2026_PO_14_XXVII_secc_4_abr_2026).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-03-24'
 ---
 
 # Ley de Expropiación del Estado Libre y Soberano de Oaxaca

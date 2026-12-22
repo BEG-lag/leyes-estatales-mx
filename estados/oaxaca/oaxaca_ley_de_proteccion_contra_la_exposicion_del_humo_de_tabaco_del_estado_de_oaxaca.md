@@ -4,12 +4,13 @@ slug: oaxaca_ley_de_proteccion_contra_la_exposicion_del_humo_de_tabaco_del_estad
 kind: ley
 jurisdiction: Oaxaca
 last_reform: '2024-07-06'
-articles: 57
+articles: 56
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_de_proteccion_contra_la_exposicion_del_humo_de_tabaco_del_estado_de_Oaxaca_(Dto_ref_2291_aprob_LXV_Legis_13_junio_2024_PO_27_11a_secc_6_julio_2024).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-07-06'
 ---
 
 # Ley de protección contra la exposición del humo de tabaco del Estado de Oaxaca
@@ -538,11 +539,11 @@ Para ello y como mínimo, podrá solicitar apoyo en la realización de talleres 
 
 En caso de duda sobre el alcance en la aplicación de alguna de las disposiciones establecidas por esta Ley, prevalecerá aquella interpretación más favorable a la protección del derecho a la salud de acuerdo con los objetivos generales y específicos de esta Ley.
 
+## OTRAS DISPOSICIONES DEL DECRETO
+
 Artículo Segundo: Se reforma el Artículo 152, fracción II de la Ley Estatal de Salud, para quedar de la siguiente manera:
 
-###### ARTICULO 152.
-
-…
+ARTICULO 152…
 
 I...
 

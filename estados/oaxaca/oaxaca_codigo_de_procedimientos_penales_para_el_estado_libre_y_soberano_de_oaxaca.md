@@ -3,19 +3,16 @@ title: Código de Procedimientos Penales para el Estado Libre y Soberano de Oaxa
 slug: oaxaca_codigo_de_procedimientos_penales_para_el_estado_libre_y_soberano_de_oaxaca
 kind: codigo
 jurisdiction: Oaxaca
-last_reform: '2015-12-10'
-articles: 594
+last_reform: '2016-01-30'
+articles: 595
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/C%c3%b3digo_de_Procedimientos_Penales_(Dto_ref_1372_aprob_10_dic_2015_PO_No_5_30_ene_2016).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
-audit: atrasado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2016-01-30'
-audit_note: Tiene cambios posteriores a la ley nacional de la materia (Código Nacional de Procedimientos Penales, DOF 2014-03-05), que abrogó las locales. Confirma si rige.
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 superseded_by: Código Nacional de Procedimientos Penales
+audit_note: El Código Nacional de Procedimientos Penales (DOF 05-03-2014, transitorio Tercero) abrogó los códigos procesales penales de los estados para los procedimientos iniciados desde su entrada en vigor, a más tardar el 18-06-2016. Este texto sólo puede aplicar a asuntos anteriores.
 ---
 
 # Código de Procedimientos Penales para el Estado Libre y Soberano de Oaxaca
@@ -2532,7 +2529,9 @@ Si la inspección tuviere que efectuarse dentro de algún edificio público, la 
 
 Si el edificio a que se refiere éste artículo fuere la residencia de los Poderes del Estado o de alguna oficina federal, el Tribunal dará aviso a quien corresponda con objeto de que se preste la autorización respectiva para la práctica de la diligencia.
 
-Art.- 390.- Cuando la inspección tuviere que hacerse en la casa oficial de algún agente diplomático o consular extranjero, el Tribunal se sujetará a lo que sobre el particular dispongan los tratados y leyes especiales. A falta de uno y otras, solicitar previamente instrucciones de la Secretaría de Relaciones, por los conductos debidos, procediendo de acuerdo con ellas.
+###### Artículo 390.
+
+Cuando la inspección tuviere que hacerse en la casa oficial de algún agente diplomático o consular extranjero, el Tribunal se sujetará a lo que sobre el particular dispongan los tratados y leyes especiales. A falta de uno y otras, solicitar previamente instrucciones de la Secretaría de Relaciones, por los conductos debidos, procediendo de acuerdo con ellas.
 
 ###### Artículo 391.
 
@@ -3730,7 +3729,7 @@ ARTÍCULO PRIMERO.- Se REFORMA el artículo 60, primer párrafo, se ADICIONAN lo
 
 ARTÍCULO SEGUNDO.- Se ADICIONAN, una fracción VIII al artículo 127, recorriéndose en su orden las subsecuentes y el artículo 255 BIS, denominado “Procedimiento para establecer la actuación del Ministerio Público para autorizar la interrupción no punible del embarazo por causa de violación” del Código Procesal Penal para el Estado de Oaxaca.
 
-**T R A N S I T O R I O :**
+**TRANSITORIO:**
 
 ÚNICO.- El presente Decreto entrará en vigor a partir de los treinta días siguientes de su publicación en el Periódico Oficial del Gobierno del Estado.
 
@@ -3786,7 +3785,7 @@ ARTÍCULO PRIMERO.- Se deroga la fracción XVII del artículo 17 del Código Pen
 
 ARTÍCULO SEGUNDO.- Se REFORMAN la fracción III del artículo 2°, el artículo 19 Bis y el artículo 64, todos del Código de Procedimientos Penales para el Estado Libre y Soberano de Oaxaca.
 
-**T R A N S I T O R I O S:**
+**TRANSITORIOS:**
 
 PRIMERO.- El presente Decreto entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 

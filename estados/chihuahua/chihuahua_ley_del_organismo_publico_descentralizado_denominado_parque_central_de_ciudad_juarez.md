@@ -3,6 +3,7 @@ title: Ley del Organismo Público Descentralizado Denominado Parque Central de C
 slug: chihuahua_ley_del_organismo_publico_descentralizado_denominado_parque_central_de_ciudad_juarez
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2022-12-07'
 articles: 30
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1436.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -407,7 +408,7 @@ En la ciudad de Chihuahua, Palacio de Gobierno del Estado, a los quince días de
 
 LA GOBERNADORA CONSTITUCIONAL DEL ESTADO. MTRA. MARÍA EUGENIA CAMPOS GALVÁN. Rúbrica. EL SECRETARIO GENERAL DE GOBIERNO. LIC. CÉSAR GUSTAVO JÁUREGUI MORENO. Rúbrica.
 
-INDICE POR ARTÍCULOS INDICE No. ARTICULOS CAPÍTULO PRIMERO DISPOSICIONES GENERALES DEL 1 AL 6 CAPÍTULO SEGUNDO DE LA ESTUCTURA DE GOBIERNO DEL ORGANISMO DEL 7 AL 19 CAPÍTULO TERCERO DE LA ADMINISTRACIÓN DEL PARQUE CENTRAL DEL 20 AL 22 CAPÍTULO CUARTO DEL PATRIMONIO DEL PARQUE CENTRAL 23 Y 24 CAPÍTULO QUINTO DEL ÓRGANO INTERNO DE CONTROL DEL 25 AL 28 CAPÍTULO SEXTO DE LAS RELACIONES LABORALES 29 Y 30 TRANSITORIOS DEL PRIMERO AL OCTAVO |
+INDICE POR ARTÍCULOS |
 
 INDICE | No. ARTICULOS
 

@@ -3,6 +3,7 @@ title: Ley de Imagen Institucional del Poder Legislativo del Estado de Chihuahua
 slug: chihuahua_ley_de_imagen_institucional_del_poder_legislativo_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2014-09-24'
 articles: 11
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/973.doc
 publisher: H. Congreso del Estado de Chihuahua

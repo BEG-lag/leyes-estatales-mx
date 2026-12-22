@@ -3,9 +3,10 @@ title: Ley de Uniformes Gratuitos para los Estudiantes de Educación Básica del
 slug: morelos_ley_de_uniformes_gratuitos_para_los_estudiantes_de_educacion_basica_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-30'
+last_reform: '2017-07-16'
 articles: 28
 source: https://marcojuridico.morelos.gob.mx/documentos/2820/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
 audit: publicado
@@ -57,25 +58,25 @@ XI.- Uniforme Escolar de Diario: Las prendas de vestir que lo conforman, atendie
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 2204 publicado en el Periódico Oficial “Tierra y Libertad” No. 5513 de fecha 2017/07/16. Vigencia 2017/07/17. Antes decía:*
 
-I. Autoridad Educativa Estatal: Instituto de Educación Básica del Estado de Morelos;
+*I. Autoridad Educativa Estatal: Instituto de Educación Básica del Estado de Morelos;*
 
-II. Autoridad Educativa Municipal: El Ayuntamiento de cada Municipio;
+*II. Autoridad Educativa Municipal: El Ayuntamiento de cada Municipio;*
 
-III. Educación Básica: La educación preescolar, primaria y secundaria, incluyendo la educación indígena y la educación especial;
+*III. Educación Básica: La educación preescolar, primaria y secundaria, incluyendo la educación indígena y la educación especial;*
 
-IV. Escuelas Públicas: Las de sostenimiento Federal y Federal Transferido del Instituto de Educación Básica del Estado de Morelos y las Estatales;
+*IV. Escuelas Públicas: Las de sostenimiento Federal y Federal Transferido del Instituto de Educación Básica del Estado de Morelos y las Estatales;*
 
-V. Estudiante o Estudiantes: A los beneficiarios de la presente Ley, que se encuentren cursando sus estudios en escuelas públicas de nivel básico;
+*V. Estudiante o Estudiantes: A los beneficiarios de la presente Ley, que se encuentren cursando sus estudios en escuelas públicas de nivel básico;*
 
-VI. Institución Educativa: Escuelas públicas de nivel básico del Estado de Morelos;
+*VI. Institución Educativa: Escuelas públicas de nivel básico del Estado de Morelos;*
 
-VII. Ley: Ley de Uniformes Gratuitos para los Estudiantes de Educación Básica del Estado de Morelos;
+*VII. Ley: Ley de Uniformes Gratuitos para los Estudiantes de Educación Básica del Estado de Morelos;*
 
-VIII. Programa: Al Programa de Uniformes Escolares Gratuitos para los estudiantes de preescolar, primaria, secundaria, que cursen su educación en escuelas públicas del Gobierno del Estado de Morelos;
+*VIII. Programa: Al Programa de Uniformes Escolares Gratuitos para los estudiantes de preescolar, primaria, secundaria, que cursen su educación en escuelas públicas del Gobierno del Estado de Morelos;*
 
-IX. Reglamento: El Reglamento de la Ley de Uniformes Gratuitos para los Estudiantes de Educación Básica del Estado de Morelos, y
+*IX. Reglamento: El Reglamento de la Ley de Uniformes Gratuitos para los Estudiantes de Educación Básica del Estado de Morelos, y*
 
-X. Uniforme Escolar de Diario: Al paquete conformado por tres prendas básicas: blusa o camisa, falda o pantalón, y suéter; atendiendo a la edad, talla, así como al grado y nivel educativo en que se encuentren los estudiantes.
+*X. Uniforme Escolar de Diario: Al paquete conformado por tres prendas básicas: blusa o camisa, falda o pantalón, y suéter; atendiendo a la edad, talla, así como al grado y nivel educativo en que se encuentren los estudiantes.*
 
 #### CAPÍTULO II · DE LA ENTREGA
 
@@ -133,9 +134,9 @@ Esta prohibición deberá estar impresa en el empaque en que sea entregado el Un
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 2204 publicado en el Periódico Oficial “Tierra y Libertad” No. 5513 de fecha 2017/07/16. Vigencia 2017/07/17. Antes decía: El programa será financiado con los recursos públicos que provienen de las contribuciones que pagan las y los ciudadanos morelenses, por lo tanto, queda estrictamente prohibido el uso de este programa con fines políticos, electorales, de lucro y otros distintos a los establecidos en este ordenamiento y su Reglamento.*
 
-Esta prohibición deberá estar impresa en los paquetes de uniformes escolares que se distribuyan por parte de la Autoridad Educativa Estatal.
+*Esta prohibición deberá estar impresa en los paquetes de uniformes escolares que se distribuyan por parte de la Autoridad Educativa Estatal.*
 
-Los paquetes de uniformes escolares no deberán llevar colores, insignias o distintivos referentes a ningún partido político.
+*Los paquetes de uniformes escolares no deberán llevar colores, insignias o distintivos referentes a ningún partido político.*
 
 ###### Artículo 10.
 
@@ -201,29 +202,29 @@ X.- Las demás que prevea esta Ley, su Reglamento o los Lineamientos de operaci�
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 2204 publicado en el Periódico Oficial “Tierra y Libertad” No. 5513 de fecha 2017/07/16. Vigencia 2017/07/17. Antes decía: En la ejecución del Programa, la Autoridad Educativa Estatal tendrá las siguientes atribuciones:*
 
-I.- Planear anualmente la ejecución del Programa, tomando en consideración la matrícula total de estudiantes de educación básica de escuelas públicas del estado de Morelos;
+*I.- Planear anualmente la ejecución del Programa, tomando en consideración la matrícula total de estudiantes de educación básica de escuelas públicas del estado de Morelos;*
 
-II.- Determinar con base en la cifra de estudiantes inscritos en las instituciones educativas de nivel básico, que aporte el Instituto de Educación Básica del Estado de Morelos (IEBEM), los requerimientos presupuestales que serán necesarios para ejecutar el programa, solicitando con oportunidad a la Secretaría de Hacienda, su inclusión en la Iniciativa de Decreto de Presupuesto de Egresos del Gobierno del Estado de Morelos, para cada ejercicio fiscal;
+*II.- Determinar con base en la cifra de estudiantes inscritos en las instituciones educativas de nivel básico, que aporte el Instituto de Educación Básica del Estado de Morelos (IEBEM), los requerimientos presupuestales que serán necesarios para ejecutar el programa, solicitando con oportunidad a la Secretaría de Hacienda, su inclusión en la Iniciativa de Decreto de Presupuesto de Egresos del Gobierno del Estado de Morelos, para cada ejercicio fiscal;*
 
-III.- Definir con base en criterios de economía, calidad y suficiencia, la integración de los paquetes de uniformes escolares que se entregarán a los estudiantes de educación básica;
+*III.- Definir con base en criterios de economía, calidad y suficiencia, la integración de los paquetes de uniformes escolares que se entregarán a los estudiantes de educación básica;*
 
-IV.- Llevar a cabo de manera transparente, los procesos licitatorios para la adquisición de las tres prendas que integrarán los paquetes de uniformes escolares de los diferentes niveles de educación básica, celebrando los contratos respectivos.
+*IV.- Llevar a cabo de manera transparente, los procesos licitatorios para la adquisición de las tres prendas que integrarán los paquetes de uniformes escolares de los diferentes niveles de educación básica, celebrando los contratos respectivos.*
 
-Los procesos licitatorios antes mencionados, deberán realizarse en términos de lo dispuesto en la Ley Sobre Adquisiciones, Enajenaciones, Arrendamientos y Prestación de Servicios del Poder Ejecutivo del Estado Libre y Soberano de Morelos.
+*Los procesos licitatorios antes mencionados, deberán realizarse en términos de lo dispuesto en la Ley Sobre Adquisiciones, Enajenaciones, Arrendamientos y Prestación de Servicios del Poder Ejecutivo del Estado Libre y Soberano de Morelos.*
 
-V.- Evaluar de manera permanente la correcta ejecución del programa, y el avance de los objetivos y metas para cada ciclo escolar;
+*V.- Evaluar de manera permanente la correcta ejecución del programa, y el avance de los objetivos y metas para cada ciclo escolar;*
 
-VI.- Llevar a cabo en coordinación con las Autoridades Educativas Municipales, la distribución y entrega de los uniformes escolares en cada institución educativa del Estado de Morelos;
+*VI.- Llevar a cabo en coordinación con las Autoridades Educativas Municipales, la distribución y entrega de los uniformes escolares en cada institución educativa del Estado de Morelos;*
 
-VII.- Expedir los lineamientos necesarios para la correcta ejecución y cumplimiento del Programa, debiendo publicarlos en el órgano de difusión oficial del Estado de Morelos;
+*VII.- Expedir los lineamientos necesarios para la correcta ejecución y cumplimiento del Programa, debiendo publicarlos en el órgano de difusión oficial del Estado de Morelos;*
 
-VIII.- Vigilar que los uniformes escolares, sean entregados a los beneficiarios del programa, evitando cualquier desvío a otros fines que no estén previstos en la presente Ley;
+*VIII.- Vigilar que los uniformes escolares, sean entregados a los beneficiarios del programa, evitando cualquier desvío a otros fines que no estén previstos en la presente Ley;*
 
-IX.- Promover la celebración de Convenios con los Ayuntamientos a efecto de que se pueda integrar un presupuesto general realizado con aportaciones de índole estatal y municipal, que permitan abarcar el total de la matrícula de estudiantes inscritos por el Instituto de Educación Básica del Estado de Morelos (IEBEM), en las instituciones educativas públicas de nivel básico;
+*IX.- Promover la celebración de Convenios con los Ayuntamientos a efecto de que se pueda integrar un presupuesto general realizado con aportaciones de índole estatal y municipal, que permitan abarcar el total de la matrícula de estudiantes inscritos por el Instituto de Educación Básica del Estado de Morelos (IEBEM), en las instituciones educativas públicas de nivel básico;*
 
-X.- Proveer en la esfera administrativa, todo lo necesario para el debido cumplimiento de las disposiciones contenidas en la presente Ley y su Reglamento, y
+*X.- Proveer en la esfera administrativa, todo lo necesario para el debido cumplimiento de las disposiciones contenidas en la presente Ley y su Reglamento, y*
 
-XI.- Las demás que prevea esta Ley o su Reglamento.
+*XI.- Las demás que prevea esta Ley o su Reglamento.*
 
 #### CAPÍTULO V · DE LOS BENEFICIARIOS
 
@@ -271,13 +272,13 @@ V.- Resolver cualquier controversia que se presente durante la operación del Pr
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 2204 publicado en el Periódico Oficial “Tierra y Libertad” No. 5513 de fecha 2017/07/16. Vigencia 2017/07/17. Antes decía: El órgano Interno de Control de la Autoridad Educativa Estatal, evaluará lo siguiente:*
 
-I.- La entrega oportuna de los paquetes de uniformes escolares a los estudiantes de educación básica, mismos que serán entregados por lo menos quince días del inicio del ciclo escolar;
+*I.- La entrega oportuna de los paquetes de uniformes escolares a los estudiantes de educación básica, mismos que serán entregados por lo menos quince días del inicio del ciclo escolar;*
 
-II.- Verificará que la entrega de los paquetes de uniformes escolares, se realice atendiendo al nivel básico de educación preescolar, primaria y secundaria, a la edad, a la talla y al grado que cursen los estudiantes;
+*II.- Verificará que la entrega de los paquetes de uniformes escolares, se realice atendiendo al nivel básico de educación preescolar, primaria y secundaria, a la edad, a la talla y al grado que cursen los estudiantes;*
 
-III.- Verificará la composición, la calidad y la suficiencia de los paquetes de uniformes escolares, de acuerdo a las reglas de licitación, y
+*III.- Verificará la composición, la calidad y la suficiencia de los paquetes de uniformes escolares, de acuerdo a las reglas de licitación, y*
 
-IV.- Resolverá cualquier controversia que se presente durante el proceso de operación del Programa.
+*IV.- Resolverá cualquier controversia que se presente durante el proceso de operación del Programa.*
 
 ###### Artículo 23.
 

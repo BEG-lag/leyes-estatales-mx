@@ -3,14 +3,16 @@ title: Ley Estatal de Mejora Regulatoria
 slug: sonora_ley_estatal_de_mejora_regulatoria
 kind: ley
 jurisdiction: Sonora
-last_reform: '2021-04-19'
+last_reform: '2021-03-01'
 articles: 89
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/7aQLAiQ_6KNaAJBX8BzxbsiJ_GhprgP.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '2021-04-19'
+audit_note: La Ley Nacional para Eliminar Trámites Burocráticos (DOF 16-07-2025), en su transitorio Décimo Tercero, abroga las leyes locales derivadas de la Ley General de Mejora Regulatoria dentro de los 180 días naturales siguientes a su entrada en vigor; el plazo venció alrededor del 13-01-2026. Esta ley menciona a la general, pero falta confirmar si deriva de ella y si el congreso local ya la sustituyó.
 ---
 
 # Ley Estatal de Mejora Regulatoria
@@ -1165,7 +1167,7 @@ La Agenda Regulatoria de los Sujetos Obligados deberá incluir al menos:
 
 I.- Nombre preliminar de la Propuesta Regulatoria;
 
-II.- Materia sobre la que versará la regulación;
+II.- Materia sobre la que versará la regulación;
 
 III.- Problemática que se pretende resolver con la Propuesta Regulatoria;
 
@@ -1183,9 +1185,9 @@ I.- La Propuesta Regulatoria pretenda resolver o prevenir una situación de emer
 
 II.- La publicidad de la Propuesta Regulatoria o la materia que contiene pueda comprometer los efectos que se pretenden lograr con su emisión;
 
-III.- Los Sujetos Obligados demuestren a la Autoridad de Mejora Regulatoria que la emisión de la Propuesta Regulatoria no generará costos de cumplimiento;
+III.- Los Sujetos Obligados demuestren a la Autoridad de Mejora Regulatoria que la emisión de la Propuesta Regulatoria no generará costos de cumplimiento;
 
-IV.- Los Sujetos Obligados demuestren a la Autoridad de Mejora Regulatoria que la emisión de la Propuesta Regulatoria representará una mejora sustancial que reduzca los costos de cumplimiento previstos por la regulación vigente, simplifique trámites o servicios, o ambas. Para tal efecto la Autoridad de Mejora Regulatoria emitirá criterios específicos para determinar la aplicación de esta disposición; y
+IV.- Los Sujetos Obligados demuestren a la Autoridad de Mejora Regulatoria que la emisión de la Propuesta Regulatoria representará una mejora sustancial que reduzca los costos de cumplimiento previstos por la regulación vigente, simplifique trámites o servicios, o ambas. Para tal efecto la Autoridad de Mejora Regulatoria emitirá criterios específicos para determinar la aplicación de esta disposición; y
 
 V.- Las Propuestas Regulatorias que sean emitidas directamente, o propuestos, por el o la Titular del Poder Ejecutivo.
 
@@ -1487,7 +1489,7 @@ ARTÍCULO NOVENO.- Dentro de los noventa días a la entrada en vigor de esta ley
 
 ARTÍCULO DÉCIMO.- Las obligaciones previstas en la presente Ley, cuyo cumplimiento se encuentre sujeto a la entrada en vigor de los lineamientos y demás normas administrativas generales que ordena expedir la Ley General de Mejora Regulatoria, serán exigibles cuando así lo establezcan dichas disposiciones.
 
-TRANSITORIOS DEL DECRETO 175
+**TRANSITORIOS DEL DECRETO 175**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Sonora.
 
@@ -1501,7 +1503,7 @@ LEY No. 82; B.O. No. 28, sección II, de fecha 03 de octubre de 2019.
 
 Decreto No. 175; B.O. número 17, Sección III; de fecha 01 de marzo de 2021, que adicionan una fracción V BIS al artículo 3, las fracciones VIII BIS y XIII BIS al artículo 20 y las fracciones VII BIS y XVI BIS el artículo 32.
 
-I N D I C E
+INDICE
 
 LEY ESTATAL DE MEJORA REGULATORIA 8
 

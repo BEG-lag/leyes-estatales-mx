@@ -8,8 +8,9 @@ articles: 131
 source: http://congresomich.gob.mx/file/LEY-DE-PROTECCI%C3%93N-CIVIL-DEL-ESTADO-13-JUNIO-DE-2023.pdf
 publisher: H. Congreso del Estado de Michoacán
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2023-06-03'
 ---
 
 # Ley de Protección Civil del Estado de Michoacán de Ocampo

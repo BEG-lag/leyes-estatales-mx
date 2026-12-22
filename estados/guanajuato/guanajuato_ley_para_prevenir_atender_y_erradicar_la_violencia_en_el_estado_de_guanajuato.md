@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-06-25'
 ---
 
 # Ley para Prevenir, Atender y Erradicar la Violencia en el Estado de Guanajuato
@@ -1344,7 +1345,7 @@ Los CEMAIV se conformarán de los archivos, bienes muebles y expedientes de los 
 
 ARTICULO SEXTO (SIC). Se archiva la iniciativa de reforma al artículo 215 del Código Penal para el Estado de Guanajuato, presentada por el Gobernador del Estado y por diputados integrantes de la Junta de Gobierno y Coordinación Política ante la Sexagésima Legislatura del Congreso del Estado de Guanajuato.
 
-TRANSITORIO DEL DECRETO NUMERO 232, POR EL QUE SE REFORMAN DIVERSOS ORDENAMIENTOS.
+**TRANSITORIO DEL DECRETO NUMERO 232, POR EL QUE SE REFORMAN DIVERSOS ORDENAMIENTOS.**
 
 ARTÍCULO ÚNICO. El presente Decreto entrará en vigencia el cuarto día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado.
 

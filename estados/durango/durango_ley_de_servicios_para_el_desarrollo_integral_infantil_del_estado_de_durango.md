@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-11-16'
 ---
 
 # Ley de Servicios para el Desarrollo Integral Infantil del Estado de Durango
@@ -1002,13 +1003,11 @@ DIP. DAGOBERTO LIMONES LÓPEZ.-PRESIDENTE, DIP. JOSÉ ANTONIO OCHOA.-RODRÍGUEZ.
 
 DECRETO No. 439, LXV LEGISLATURA, PERIÓDICO OFICIAL No. 51 BIS, DE FECHA 23 DE DICIEMBRE DE 2012.
 
-\-------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 318, LXVI LEGISLATURA, PERIÓDICO OFICIAL 19 DE FECHA 5 DE MARZO DE 2015.
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 1, 3, 6, 7, 8, 9, 10, 13, 30 y 31, se adicionan los capítulos IX y X denominados “De los Menores con Discapacidad” y “De las Obligaciones de los Usuarios” respectivamente, recorriendo la numeración de los capítulos y artículos subsecuentes, todos de la Ley de Servicios para el Desarrollo Integral Infantil del Estado de Durango, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -1021,8 +1020,6 @@ El Ciudadano Gobernador Constitucional del Estado, sancionará, promulgará y di
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (05) cinco días del mes de febrero del año (2015) dos mil quince.
 
 DIP. JULIÁN SALVADOR REYES, PRESIDENTE; DIP. ARTURO KAMPFNER DIAZ, SECRETARIO; DIP. FELIPE MERAZ SILVA, SECRETARIO. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 285, LXVII LEGISLATURA, PERIODICO OFICIAL No. 98 DE FECHA 7 DE DICIEMBRE DE 2017.
 
@@ -1040,13 +1037,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE; DIP. ROSA MARÍA TRIANA MARTÍNEZ, SECRETARIA; DIP. ELIA ESTRADA MACÍAS, SECRETARIA. RUBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 112, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 55 DE FECHA 11 DE JULIO DE 2019.
 
 ARTÍCULO ÚNICO: se reforman los artículos 3, 8, 22 y 23 de la Ley de Servicios para el Desarrollo Integral Infantil del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -1058,13 +1053,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. CLAUDIA JULIETA DOMÍNGUEZ ESPINOZA, PRESIDENTE; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. SONIA CATALINA MERCADO GALLEGOS, SECRETARIA. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 299, LXIX LEGISLATURA, PERIODICO OFICIAL No. 102 DE FECHA 22 DE DICIEMBRE DE 2022.
 
 ARTÍCULO SEGUNDO. - Se reforman los artículos 1, 3, 6, 7, 8, 9, 10,11, 12, 13, 15, 16, 18, 20, 21, 22, 24, 25, 27, el CAPÍTULO VIII “DE LOS CENTROS DE ATENCIÓN, CUIDADO Y DESARROLLO INFANTIL”, así mismo los artículos 30, 31, también el CAPÍTULO IX “DE LAS NIÑAS Y LOS NIÑOS CON DISCAPACIDAD”, así como los artículos 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 46, 48, 49, 52, 53, 53 BIS, 54, 58, 61, 72, 73, 74, 75, 76 y 77; así mismo se adicionan las fracciones XVII y XVIII del artículo 3, la fracción VIII del artículo 8, las fracciones VIII y IX del artículo 13, las fracciones X y XI del artículo 15, incisos a), b) y un tercer párrafo al artículo 43, un párrafo al artículo 44 todas de la Ley de Servicios para el Desarrollo Integral Infantil del Estado de Durango.
 
-A R T Í C U L O S T R A N S I T O R I O S
+**ARTÍCULOS TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -1073,8 +1066,6 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto. 
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (07) siete días del mes de diciembre del año (2022) dos mil veintidós.
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 237, LXX LEGISLATURA, PERIODICO OFICIAL No. 92 BIS DE FECHA 16 DE NOVIEMBRE DE 2025.
 

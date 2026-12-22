@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-03'
 ---
 
 # Ley de Turismo para el Estado de Chiapas
@@ -772,6 +773,8 @@ III. Colaborar en la actualización del Inventario Turístico Estatal, mediante 
 
 IV. Dar a conocer a la Secretaría y al Consejo, el anteproyecto del Programa Municipal de Turismo, con la finalidad de coadyuvar con las estrategias para impulsar de manera integral el desarrollo del Turismo del Estado.
 
+*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
+
 V. Promover la inscripción de los Prestadores de Servicios Turísticos de su demarcación territorial en el Registro Nacional de Turismo.
 
 VI. Apoyar en la operatividad de todas las acciones de la Secretaría en sus respectivas demarcaciones territoriales.
@@ -1215,6 +1218,8 @@ IV. Su alineación con la estrategia turística estatal; y
 V. Las acciones necesarias para fortalecer su permanencia y reconocimiento.
 
 #### Capítulo V · De los Consejos Regionales de Turismo y Centros de Distribución Turística
+
+*REFORMA PÚBLICADA MEDIANTE P. O. NÚM. 109 DE FECHA 03 DE JUNIO DEL 2026*
 
 ###### Artículo 88.
 

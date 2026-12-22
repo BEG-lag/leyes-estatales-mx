@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2013-02-15'
 ---
 
 # Ley del Fondo Auxiliar para la Administración de Justicia del Estado de Baja California
@@ -156,7 +157,7 @@ ARTICULO 7o.- Fue reformado por Decreto No. 234, Publicado en el Periódico Ofic
 
 ARTICULO 8o.- Fue reformado por Decreto No. 234, Publicado en el Periódico Oficial No. 3, de fecha 16 de enero de 2004, Tomo CXI, expedido por la Honorable XVII Legislatura, siendo Gobernador Constitucional el C. Eugenio Elorduy Walther 2001-2007;
 
-ARTICULOS TRANSITORIOS DEL DECRETO No. 234, MEDIANTE EL CUAL SE APRUEBA LA REFORMA, PUBLICADA EN EL PERIODICO OFICIAL No. 3, DE FECHA 16 DE ENERO DE 2004, TOMO CXI, EXPEDIDO POR LA H. XVII LEGISLATURA Y SIENDO GOBERNADOR CONSTITUCIONAL EL C. EUGENIO ELORDUY WALTHER 2001-2007.
+**ARTICULOS TRANSITORIOS DEL DECRETO No. 234, MEDIANTE EL CUAL SE APRUEBA LA REFORMA, PUBLICADA EN EL PERIODICO OFICIAL No. 3, DE FECHA 16 DE ENERO DE 2004, TOMO CXI, EXPEDIDO POR LA H. XVII LEGISLATURA Y SIENDO GOBERNADOR CONSTITUCIONAL EL C. EUGENIO ELORDUY WALTHER 2001-2007.**
 
 PRIMERO.- Las presentes reformas y adiciones, entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -194,7 +195,7 @@ BERNARDO H. MARTINEZ AGUIRRE.
 
 ARTÍCULO OCTAVO TRANSITORIO DEL DECRETO No. 315, POR EL QUE SE REFORMA EL ARTICULO 6 FRACCIÓN II, PUBLICADO EN EL PERIÓDICO OFICIAL No. 9, TOMO CXX, DE FECHA 15 DE FEBRERO DE 2013, SECCION I, EXPEDIDO POR LA H. XX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSÉ GUADALUPE OSUNA MILLÁN 2007-2013.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

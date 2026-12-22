@@ -3,13 +3,14 @@ title: Ley de Aparcería Agrícola y Ganadera del Estado de Guanajuato
 slug: guanajuato_ley_de_aparceria_agricola_y_ganadera_del_estado_de_guanajuato
 kind: ley
 jurisdiction: Guanajuato
-last_reform: '2015-12-29'
+last_reform: '2013-06-07'
 articles: 58
 source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/1297/Ley_de_Aparcer_a_Agr_cola_y_Ganadera_del_Estado_de_Guanajuato_Reforma__07_06_2013.doc
 publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2013-06-07'
 numbering_gaps:
   missing: 1
   duplicated: 0

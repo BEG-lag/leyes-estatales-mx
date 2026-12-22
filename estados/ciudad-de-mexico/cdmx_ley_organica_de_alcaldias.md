@@ -14,6 +14,9 @@ audit: mas_reciente
 audit_date: '2026-12-19'
 congress_last_reform: '2023-10-06'
 audit_note: Incluye una reforma posterior a la que muestra el congreso del estado en su propia versión.
+numbering_gaps:
+  missing: 1
+  duplicated: 0
 ---
 
 # Ley Orgánica de Alcaldías de la Ciudad de México

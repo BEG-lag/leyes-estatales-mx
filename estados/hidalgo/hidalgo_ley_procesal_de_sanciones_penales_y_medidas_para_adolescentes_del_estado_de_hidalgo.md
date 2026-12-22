@@ -3,13 +3,16 @@ title: Ley Procesal de Sanciones Penales y Medidas para Adolescentes del Estado 
 slug: hidalgo_ley_procesal_de_sanciones_penales_y_medidas_para_adolescentes_del_estado_de_hidalgo
 kind: ley
 jurisdiction: Hidalgo
-last_reform: '2014-11-18'
-articles: 62
+last_reform: '2014-11-10'
+articles: 63
 source: https://www.congreso-hidalgo.gob.mx/biblioteca_legislativa/leyes_cintillo/Ley%20Procesal%20de%20Sanciones%20Penales%20y%20Medidas%20para%20Adolescentes%20del%20Estado%20de%20Hidalgo.doc
 publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2014-11-10'
+superseded_by: Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes
+audit_note: 'La Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes (DOF 16-06-2016, transitorio Segundo) abrogó las leyes estatales de la materia para los hechos ocurridos desde su entrada en vigor. También toca la ejecución penal: la Ley Nacional de Ejecución Penal (DOF 16-06-2016, transitorio Tercero) abrogó las leyes estatales que regulan la ejecución de sanciones penales; los asuntos que ya estaban en trámite siguieron con la ley anterior.'
 ---
 
 # Ley Procesal de Sanciones Penales y Medidas para Adolescentes del Estado de Hidalgo
@@ -452,7 +455,9 @@ III. En el escrito de interposición del recurso no exprese agravios.
 
 #### Capítulo III · Recurso de Casación
 
-Artículos 48.- (DEROGADO, P.O. ALCANCE 10 DE NOVIEMBRE DE 2014).
+###### Artículo 48.
+
+(DEROGADO, P.O. ALCANCE 10 DE NOVIEMBRE DE 2014).
 
 ###### Artículo 49.
 

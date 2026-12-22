@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-02-28'
 ---
 
 # Ley que Crea la Escuela para Padres, Madres o Quienes Ejerzan la Tutela, Guarda o Custodia del Estado de Nuevo León

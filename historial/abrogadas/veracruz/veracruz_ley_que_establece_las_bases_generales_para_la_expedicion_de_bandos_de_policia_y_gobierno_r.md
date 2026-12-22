@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2005-08-05'
 audit_note: Ley que Establece las Bases Generales para la Expedición de Bandos de Policía y Gobierno, Reglamentos, Circulares y Disposiciones Administrativas de Observancia
 ---
 
@@ -165,7 +166,7 @@ NATALIO ALEJANDRO ARRIETA CASTILLO, DIPUTADO SECRETARIO (Rúbrica)
 
 Por tanto, en atención a lo dispuesto por los artículos 35, párrafo segundo, y 49, fracción II, de la Constitución Política del Estado, y en cumplimiento del oficio número 00092, de los diputados, presidente y secretario de la Quincuagésima Novena Legislatura del Honorable Congreso del Estado mando se publique, y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los dieciséis días del mes de enero del año dos mil tres.
 
-A t e n t a m e n t e
+Atentamente
 
 Sufragio Efectivo. No reelección
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-08-23'
 ---
 
 # Ley de Responsabilidades de los Servidores Públicos del Estado de Tamaulipas
@@ -530,7 +531,7 @@ Por tanto, mando se imprima, publique, circule y se le dé el debido cumplimient
 
 Dado en el Palacio del Poder Ejecutivo; en Ciudad Victoria, capital del Estado de Tamaulipas, a primero de marzo de mil novecientos ochenta y cuatro.- El Gobernador Constitucional del Estado, DR. EMILIO MARTÍNEZ MANAUTOU.- El Subsecretario General de Gobierno Encargado del Despacho por Ministerio de Ley, LIC. JESÚS LAVÍN SANTOS DEL PRADO.- Rúbricas.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. 175, DEL 29 DE MARZO DE 2000 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 32, DEL 19 DE ABRIL DE 2000.
 

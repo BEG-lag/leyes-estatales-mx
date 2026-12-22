@@ -8,8 +8,9 @@ articles: 19
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_de_la_Casa_de_la_Cultura_Oaxaque%C3%B1a_(Ref_dto_733_aprob_LXVI_Legis_5_ago_2025_PO_Extra_1_sep_2025).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2025-08-05'
 ---
 
 # Ley de la Casa de la Cultura Oaxaqueña

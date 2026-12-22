@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-02-24'
 ---
 
 # Ley de los Derechos de las Personas con Discapacidad en el Estado de Oaxaca
@@ -258,7 +259,7 @@ En los casos en que se involucren niñas, niños y adolescentes, las institucion
 
 Las instituciones de procuración e impartición de justicia contarán con intérpretes de Lengua de Señas Mexicana y lenguas indígenas, de comunicación alternativa o aumentativa, así como especialistas en la elaboración y lectura de documentos en Sistema de escritura Braille en formato de lectura fácil.
 
-*Artículo reformado mediante decreto número 1456, aprobado por la LXV Legislatura del Estado el 12 de julio del 2023 y publicado en el Periódico Oficial número 30 Octava Sección, de fecha 29 de julio del*
+*Artículo reformado mediante decreto número 1456, aprobado por la LXV Legislatura del Estado el 12 de julio del 2023 y publicado en el Periódico Oficial número 30 Octava Sección, de fecha 29 de julio del 2023*
 
 ###### Artículo 14.
 
@@ -282,7 +283,7 @@ III. Proporcionar información y asesoría de servicios y programas sociales y l
 
 *Artículo reformado mediante decreto número 1269, aprobado por la LXIV Legislatura del Estado el 22 de enero del 2020 y publicado en el Periódico Oficial número 12 Novena Sección de fecha 21 de marzo del 2020*
 
-*Artículo reformado mediante decreto número 1456, aprobado por la LXV Legislatura del Estado el 12 de julio del 2023 y publicado en el Periódico Oficial número 30 Octava Sección, de fecha 29 de julio del*
+*Artículo reformado mediante decreto número 1456, aprobado por la LXV Legislatura del Estado el 12 de julio del 2023 y publicado en el Periódico Oficial número 30 Octava Sección, de fecha 29 de julio del 2023*
 
 #### CAPÍTULO IV · DERECHO A LA EDUCACIÓN
 
@@ -460,7 +461,7 @@ Propiciar el diseño y la formación de un sistema de información sobre los ser
 
 *Artículo adicionado mediante decreto número 2924, aprobado por la LXIV Legislatura del Estado el 22 de octubre del 2021 y publicado en el Periódico Oficial número 49 Octava sección de fecha 4 de diciembre del 2021*
 
-*Artículo reformado mediante decreto número 1456, aprobado por la LXV Legislatura del Estado el 12 de julio del 2023 y publicado en el Periódico Oficial número 30 Octava Sección, de fecha 29 de julio del*
+*Artículo reformado mediante decreto número 1456, aprobado por la LXV Legislatura del Estado el 12 de julio del 2023 y publicado en el Periódico Oficial número 30 Octava Sección, de fecha 29 de julio del 2023*
 
 ###### Artículo 31.
 
@@ -952,7 +953,7 @@ El incumplimiento, ya sea por acción u omisión, de lo dispuesto en esta Ley po
 
 (Numeración del artículo reformada mediante decreto número 2918, aprobado por la LXIV Legislatura del Estado el 22 de octubre del 2021 y publicado en el Periódico Oficial número 49 Séptima Sección de fecha 4 de diciembre del 2021)
 
-*Artículo reformado mediante decreto número 1456, aprobado por la LXV Legislatura del Estado el 12 de julio del 2023 y publicado en el Periódico Oficial número 30 Octava Sección, de fecha 29 de julio del*
+*Artículo reformado mediante decreto número 1456, aprobado por la LXV Legislatura del Estado el 12 de julio del 2023 y publicado en el Periódico Oficial número 30 Octava Sección, de fecha 29 de julio del 2023*
 
 ###### Artículo 64.
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-11'
 ---
 
 # Ley de Ingresos del Municipio de Tulum, del Estado de Quintana Roo, para el Ejercicio Fiscal 2027
@@ -390,7 +391,7 @@ municipal
 
 5 ISR de enajenación de bienes inmuebles 2,753,219
 
-6 Incentivos por Inspección y Vigilancia (Multas Administrativas Federales no Fiscales)
+6 Incentivos por Inspección y Vigilancia (Multas 1 Administrativas Federales no Fiscales)
 
 85 Fondos Distintos de Aportaciones 0
 

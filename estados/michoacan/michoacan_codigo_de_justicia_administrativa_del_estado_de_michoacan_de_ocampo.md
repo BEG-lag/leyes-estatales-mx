@@ -4,7 +4,7 @@ slug: michoacan_codigo_de_justicia_administrativa_del_estado_de_michoacan_de_oca
 kind: codigo
 jurisdiction: Michoacán
 last_reform: '2019-08-28'
-articles: 351
+articles: 353
 source: http://congresomich.gob.mx/file/C%C3%93DIGO-DE-JUSTICIA-ADMINISTRATIVA-REF-28-DE-AGOSTO-DE-2019.pdf
 publisher: H. Congreso del Estado de Michoacán
 captured: '2026-12-19'
@@ -12,6 +12,9 @@ audit: atrasado
 audit_date: '2026-12-19'
 congress_last_reform: '2023-07-06'
 audit_note: El archivo que publica el congreso no incluye la última reforma que anuncia su propia lista.
+numbering_gaps:
+  missing: 0
+  duplicated: 1
 ---
 
 # Código de Justicia Administrativa del Estado de Michoacán de Ocampo
@@ -1998,6 +2001,8 @@ Las responsabilidades de los servidores públicos, estarán atentas a lo dispues
 
 *DEROGADO CON EL ARTÍCULO QUE LO INTEGRA, P.O. 18 DE JULIO DE*
 
+2017\)
+
 #### Capítulo Décimo Segundo · Recurso de Aclaración
 
 ###### Artículo 189.
@@ -3084,13 +3089,17 @@ VI. En caso de que en el plazo señalado en la fracción anterior, el SIT no gen
 
 *ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
-Artículo 297 Ñ. Para los efectos del Juicio en Línea son hábiles las veinticuatro horas de los días en que se encuentren abiertas al público las Oficinas del Tribunal.
+###### Artículo 297 Ñ.
+
+Para los efectos del Juicio en Línea son hábiles las veinticuatro horas de los días en que se encuentren abiertas al público las Oficinas del Tribunal.
 
 Las promociones se considerarán, salvo prueba en contrario, presentadas el día y hora que conste en el Acuse de Recibo Electrónico que emita el SIT, en el lugar en donde el promovente tenga su domicilio fiscal, por recibidas, en el lugar del Tribunal. Tratándose de un día inhábil se tendrán por presentadas el día hábil siguiente.
 
 *ADICIONADO, P.O. 18 DE JULIO DE 2017*
 
-Artículo 297 O. Las autoridades cuyos actos sean susceptibles de impugnarse ante el Tribunal, deberán registrar en la Secretaría de Acuerdos o ante la Presidencia del Tribunal, según corresponda, la Dirección de Correo Electrónico Institucional, así como el domicilio oficial de las unidades administrativas a las que corresponda su representación en los juicios administrativos, para el efecto de emplazarlas electrónicamente a juicio en aquellos casos en los que tengan el carácter de autoridad demandada.
+###### Artículo 297 O.
+
+Las autoridades cuyos actos sean susceptibles de impugnarse ante el Tribunal, deberán registrar en la Secretaría de Acuerdos o ante la Presidencia del Tribunal, según corresponda, la Dirección de Correo Electrónico Institucional, así como el domicilio oficial de las unidades administrativas a las que corresponda su representación en los juicios administrativos, para el efecto de emplazarlas electrónicamente a juicio en aquellos casos en los que tengan el carácter de autoridad demandada.
 
 En el caso de que las autoridades demandadas no cumplan con esta obligación, todas las notificaciones que deben hacerse, incluyendo el emplazamiento, se harán por lista, hasta que se cumpla con dicha formalidad.
 

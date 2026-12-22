@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2001-10-13'
 ---
 
 # Ley que crea el Órgano Desconcentrado del Poder Ejecutivo, dependiente de la Secretaria de Desarrollo Urbano, Comunicaciones y Obras Publicas, denominado "Administración Directa de Obras y Servicios de Agua Potable y Alcantarillado de la Ciudad de OAXACA (ADOSAPACO)

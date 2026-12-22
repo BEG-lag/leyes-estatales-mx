@@ -3,7 +3,7 @@ title: Ley de los Derechos de las Jefas de Familia del Estado de Durango
 slug: durango_ley_de_los_derechos_de_las_jefas_de_familia_del_estado_de_durango
 kind: ley
 jurisdiction: Durango
-last_reform: '2024-04-26'
+last_reform: '2026-04-26'
 articles: 30
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20LOS%20DERECHOS%20DE%20LAS%20JEFAS%20DE%20FAMILIA.docx
 publisher: H. Congreso del Estado de Durango
@@ -348,8 +348,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 DIP. BERNABÉ AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
 DECRETO 361, LXIX LEGISLATURA, PERIODICO OFICIAL No. 37 DE FECHA 07 DE MAYO DE 2023.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 386, LXX LEGISLATURA, PERIODICO OFICIAL No. 34 DE FECHA 26 DE ABRIL DE 2026.
 

@@ -3,13 +3,14 @@ title: Ley de las Mujeres para una Vida sin Violencia
 slug: durango_ley_de_las_mujeres_para_una_vida_sin_violencia
 kind: ley
 jurisdiction: Durango
-last_reform: '2025-11-16'
-articles: 89
+last_reform: '2026-11-22'
+articles: 91
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20LAS%20MUJERES%20PARA%20UNA%20VIDA%20SIN%20VIOLENCIA.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2025-11-16'
 ---
 
 # Ley de las Mujeres para una Vida sin Violencia
@@ -756,11 +757,15 @@ Las órdenes de protección deberán ser registradas en el Banco Nacional de Dat
 
 *ARTICULO ADICIONADO POR DEC. 531, P.O. 17 EXT. DEL 25 DE MAYO DE 2021.*
 
-ARTÍCULO 20 SEXDECIES. La Procuraduría de Protección de Niñas, Niños y Adolescentes, deberá solicitar las órdenes de protección a las autoridades correspondientes de manera oficiosa de conformidad con las disposiciones normativas aplicables.
+###### ARTÍCULO 20 SEXDECIES.
+
+La Procuraduría de Protección de Niñas, Niños y Adolescentes, deberá solicitar las órdenes de protección a las autoridades correspondientes de manera oficiosa de conformidad con las disposiciones normativas aplicables.
 
 *ARTICULO ADICIONADO POR DEC. 531, P.O. 17 EXT. DEL 25 DE MAYO DE 2021.*
 
-ARTÍCULO 20 SEPTDECIES. En caso de que la persona agresora incumpla la orden de protección, se emitirán las medidas de apremio conforme a la legislación aplicable.
+###### ARTÍCULO 20 SEPTDECIES.
+
+En caso de que la persona agresora incumpla la orden de protección, se emitirán las medidas de apremio conforme a la legislación aplicable.
 
 Asimismo, se reforzarán las acciones que se contemplaron en un primer momento con la finalidad de salvaguardar la vida y seguridad de las mujeres y niñas.
 
@@ -798,7 +803,7 @@ En el ejercicio de los derechos tutelados en la presente ley, la víctima contar
 
 ###### ARTÍCULO 21 BIS.
 
-Para garantizar una atención oportuna, eficaz, coordinada y adecuada a las mujeres en situación de violencia, se implementará el Protocolo de Atención Integral, el cual es parte del Sistema Estatal, y debe operar, en todo momento, en función a los ejes de acción de la prevención, atención, sanción y erradicación de la violencia en contra de la mujer y deberá́ contener al menos:
+Para garantizar una atención oportuna, eficaz, coordinada y adecuada a las mujeres en situación de violencia, se implementará el Protocolo de Atención Integral, el cual es parte del Sistema Estatal, y debe operar, en todo momento, en función a los ejes de acción de la prevención, atención, sanción y erradicación de la violencia en contra de la mujer y deberá contener al menos:
 
 I. Las acciones preventivas a realizarse en casos de violencia contra mujeres;
 
@@ -864,7 +869,7 @@ XI. Gestión de vivienda.
 
 ###### Artículo 22 BIS.
 
-Los puntos violetas tendrán como propósito recibir a las mujeres víctimas de violencia de género en situación de vulnerabilidad, sin importar su condición, así́ como sus hijas e hijos de minoría de edad.
+Los puntos violetas tendrán como propósito recibir a las mujeres víctimas de violencia de género en situación de vulnerabilidad, sin importar su condición, así como sus hijas e hijos de minoría de edad.
 
 Los Puntos Violeta brindaran los siguientes servicios:
 
@@ -1972,8 +1977,6 @@ DIP. MARCO AURELIO ROSALES SARACCO, PRESIDENTE.- DIP. ROBERTO CARMONA JÁUREGUI,
 
 DECRETO 68, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 53, DE FECHA 30/12/2007
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 94, LXV LEGISLATURA, PERIÓDICO OFICIAL No. 38, DE FECHA 12 DE MAYO DE 2011.
 
 ARTÍCULO ÚNICO.- Se adicionan la fracción VI al artículo 8; un último párrafo al artículo 49; y un segundo párrafo al artículo 54 de la Ley de las Mujeres para una Vida sin Violencia del Estado de Durango.
@@ -1990,8 +1993,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. RODOLFO BENITO GUERRERO GARCÍA.-PRESIDENTE, DIP. JOSÉ ANTONIO OCHOA RODRÍGUEZ.-SECRETARIO, DIP. CARLOS AGUILERA ANDRADE.-SECRETARIO. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 200, LXV LEGISLATURA, PERIÓDICO OFICIAL No. 46, DE FECHA 8 DE DICIEMBRE DE 2011.
 
 ARTÍCULO ÚNICO.-Se reforma la fracción VI y se adiciona una fracción VII al artículo 8; se adiciona la fracción VI debiendo recorrerse las subsiguientes y se reforma la fracción VI propuesta como VII, del artículo 17; se adiciona una fracción IV recorriéndose las demás en su orden al artículo 30; se reforman las fracciones IV y V, y se adicionan las fracciones VI y VII, al artículo 49 y se reforma la fracción V, y se adiciona una fracción IV debiendo recorrerse los numerales siguientes, al artículo 51, todos de la Ley de las Mujeres para una Vida sin Violencia.
@@ -2006,13 +2007,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. FRANCISCO JAVIER IBARRA JAQUEZ.-PRESIDENTE, DIP. JUDITH IRENE MURGUÍA CORRAL.- SECRETARIA, DIP. LOURDES EULALIA QUIÑONES CANALES.-SECRETARIA. RUBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 317, LXVI LEGISLATURA, PERIODICO OFICIAL 19 DE FECHA 5 DE MARZO DE 2015.
 
 ARTÍCULO ÚNICO.- Se reforma de manera integral, la Ley de las Mujeres para una Vida sin Violencia, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -2025,8 +2024,6 @@ El Ciudadano Gobernador Constitucional del Estado, sancionará, promulgará y di
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (04) cuatro días del mes de febrero del año (2014) dos mil catorce.
 
 DIP. JULIÁN SALVADOR REYES, PRESIDENTE; DIP. ARTURO KAMPFNER DÍAZ, SECRETARIO; DIP. FELIPE MERAZ SILVA, SECRETARIO. RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 86, LXVII LEGISLATURA, PERIODICO OFICIAL No. 19 DE 5 DE MARZO DE 2017.
 
@@ -2044,8 +2041,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. JORGE ALEJANDRO SALUM DEL PALACIO, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. SILVIA PATRICIA JIMÉNEZ DELGADO, SECRETARIA. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 209, LXVII LEGISLATURA, PERIODICO OFICIAL No. 92 DE FECHA 16 DE NOVIEMBRE DE 2017.
 
 ARTÍCULO ÚNICO.- Se reforma la fracción XVII y se adicionan las fracciones XIX y XX todas del artículo 4, se adiciona la fracción VII al artículo 6 y se recorren de manera subsecuente las demás, se reforma la fracción VIII vigente del artículo 6 la cual pasará a ser IX en el presente, se reforma el artículo 10, se reforma el título del capítulo V, se reforma el artículo 27, se adiciona la fracción II y se recorre la subsecuente al artículo 28, así como también se adiciona el artículo 28 bis, todos de la Ley de las Mujeres para una Vida sin Violencia, para quedar como sigue:
@@ -2061,8 +2056,6 @@ El ciudadano Gobernador del Estado sancionará, promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo. a los (03) tres días del mes de Octubre de (2017) dos mil diecisiete.
 
 DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE; DIP. Rosa maría Triana martínez, SECRETARIa; DIP. Elia estrada macias, SECRETARIA. RÚBRICAS.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 230, LXVII LEGISLATURA, PERIODICO OFICIAL No. 93 DE FECHA 19 DE NOVIEMBRE DE 2017.
 
@@ -2082,8 +2075,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE; DIP. rosa maría triana martínez, SECRETARIa; DIP. ELIA ESTRADA MACIAS, SECRETARIA. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 373, LXVII LEGISLATURA, PERIODICO OFICIAL No. 43 DE FECHA 31 DE MAYO DE 2018.
 
 ARTÍCULO ÚNICO: Se reforman los artículos 11 BIS y 11 TER, así como los incisos g) y h), y se adicionan los incisos i), j), y k), todas del propio artículo 11 TER, de la Ley de las Mujeres para una vida sin Violencia, para quedar de la siguiente manera:
@@ -2099,8 +2090,6 @@ El Ciudadano Gobernador del Estado sancionará, promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo. a los (30) treinta días del mes de Abril de (2018) dos mil dieciocho.
 
 DIP. JESÚS EVER MEJORADO REYES, PRESIDENTE; DIP. marisol peña rodríguez, SECRETARIa; DIP. omar mata valadéz, SECRETARIo. RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 374, LXVII LEGISLATURA, PERIODICO OFICIAL No. 43 DE FECHA 31 DE MAYO DE 2018.
 
@@ -2118,8 +2107,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. JESÚS EVER MEJORADO REYES, PRESIDENTE; DIP. marisol peña rodríguez, SECRETARIa; DIP. omar mata valadéz, SECRETARIo. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 51, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 42 EXTRAORDINARIO DE FECHA 25 DE DICIEMBRE DE 2018.
 
 ARTÍCULO ÚNICO: Se reforma el artículo 10 de la Ley de las Mujeres para una Vida sin Violencia.
@@ -2135,8 +2122,6 @@ El Ciudadano Gobernador del Estado sancionará, promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (04) cuatro días del mes de diciembre del año (2018) dos mil dieciocho.
 
 DIP. JOSÉ ANTONIO OCHOA RODRÍGUEZ, PRESIDENTE; DIP. GABRIELA HERNÁNDEZ LÓPEZ, SECRETARIA; DIP. ELIA DEL CARMEN TOVAR VALERO, SECRETARIA. RÚBRICAS.
-
-\------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 75, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 26 DE FECHA 31 DE MARZO DE 2019.
 
@@ -2154,8 +2139,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. LUIS IVÁN GURROLA VEGA, PRESIDENTE; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. FRANCISCO JAVIER IBARRA JAQUEZ, SECRETARIO. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 76, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 26 DE FECHA 31 DE MARZO DE 2019.
 
 ARTÍCULO ÚNICO. - Se reforma la fracción X y se adiciona una fracción XI al artículo 6, recorriéndose la siguiente en forma subsecuente, a la Ley de las Mujeres para una Vida sin Violencia.
@@ -2171,8 +2154,6 @@ El Ciudadano Gobernador del Estado sancionará, promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (05) cinco días del mes de marzo del año (2019) dos mil diecinueve.
 
 DIP. LUIS IVÁN GURROLA VEGA, PRESIDENTE; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. FRANCISCO JAVIER IBARRA JAQUEZ, SECRETARIO. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 116, LXVIII LEGISLATURA, PERIODICO OFICIAL # 63 de fecha 8 de agosto de 2019.
 
@@ -2190,8 +2171,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. CLAUDIA JULIETA DOMÍNGUEZ ESPINOZA, PRESIDENTE; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. SONIA CATALINA MERCADO GALLEGOS, SECRETARIA. RÚBRICAS.
 
-\------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 225, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 104 BIS DE FECHA 29 DE DICIEMBRE DE 2019.
 
 ARTÍCULO ÚNICO. - Se reforma los artículos 6, fracción X, 11 ter inciso b), y o) y 12, y adiciona los incisos de la q) al v) del artículo 11 ter de la Ley de las Mujeres para una Vida Sin Violencia.
@@ -2207,8 +2186,6 @@ El ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (27) veintisiete días del mes de noviembre del año (2019) dos mil diecinueve.
 
 DIP. CINTHYA LETICIA MARTELL NEVÁREZ, PRESIDENTA; DIP. ELIA DEL CARMEN TOVAR VALERO, SECRETARIA; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA. RÚBRICAS.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 243, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 104 BIS DE FECHA 29 DE DICIEMBRE DE 2019.
 
@@ -2226,8 +2203,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. Gabriela Hernández lópez, PRESIDENTA; DIP. ELIA DEL CARMEN TOVAR VALERO, SECRETARIA; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA. RÚBRICAS.
 
-\-------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 263, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 20 DE FECHA 8 DE MARZO DE 2020.
 
 ARTÍCULO ÚNICO: se reforma el artículo 46, fracción IV de la Ley de las Mujeres para una Vida sin Violencia del Estado de Durango.
@@ -2243,8 +2218,6 @@ El Ciudadano Gobernador del Estado sancionará, promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (20) veinte días del mes de febrero del año (2020) dos mil veinte.
 
 DIP. MARIA ELENA GONZÁLEZ RIVERA, PRESIDENTA; DIP. NANCI CAROLINA VÁSQUEZ LUNA, SECRETARIA; DIP. MARIO ALFONSO DELGADO MENDOZA, SECRETARIO. RÚBRICAS.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DEC. 264, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 20 DE FECHA 8 DE MARZO DE 2020.
 
@@ -2262,8 +2235,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MARIA ELENA GONZÁLEZ RIVERA, PRESIDENTA; DIP. NANCI CAROLINA VÁSQUEZ LUNA, SECRETARIA; DIP. MARIO ALFONSO DELGADO MENDOZA, SECRETARIO. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 337, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 51 DE FECHA 25 DE JUNIO DE 2020.
 
 ARTÍCULO ÚNICO: Se reforma la fracción X del artículo 6; diversas fracciones del artículo 7; el artículo 11 Bis; el artículo 11 TER; el artículo 12; se adiciona un párrafo segundo al artículo 13; se reforma el artículo 18 BIS; se adiciona un inciso h. a la fracción III del artículo 30; se reforma la fracción XIV y XV y se adiciona la fracción XVI del artículo 42; se reforma la fracción I y se adicionan las fracciones XVII y XVIII al artículo 46, se adiciona la Sección Octava Bis, denominada “Del Instituto Estatal y de Participación Ciudadana” y se adiciona un artículo 46 bis al Capítulo X intitulado “De la Distribución de Competencias”, todos a la Ley de las Mujeres para una Vida si Violencia.
@@ -2280,13 +2251,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MARIA ELENA GONZÁLEZ RIVERA, PRESIDENTA; DIP. NANCI CAROLINA VASQUEZ LUNA, SECRETARIA; DIP. MARIO ALFONSO DELGADO MENDOZA, SECRETARIO. RÚBRICAS.
 
-\--------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 426, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 99 DE FECHA JUEVES 10 DE DICIEMBRE DE 2020.
 
 ARTÍCULO ÚNICO. – se reforma las fracciones XIV y XV; Se adiciona la fracción XVI al artículo 38 de la Ley de Las Mujeres para una Vida sin Violencia.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -2298,13 +2267,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. RIGOBERTO QUIÑONEZ SAMANIEGO, PRESIDENTE; DIP. CLAUDIA JULIETA DOMÍNGUEZ ESPINOZA, SECRETARIA; DIP. JOSÉ LUIS ROCHA MEDINA, SECRETARIO. RÚBRICAS.
 
-\-------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 427, LXVIII LEGISLATURA, PRIODICO OFICIAL No. 99 DE FECHA JUEVES 10 DE DICIEMBRE DE 2020.
 
 ARTÍCULO ÚNICO: Se reforma el primer párrafo, las fracciones III, IV, V del artículo 3, la fracción V recorriendo las subsecuentes del artículo 4, las fracciones I, II, III, IV y VI del artículo 5; Se adiciona las fracciones VI, VII, VIII, IX, X y XI del artículo 3, la fracción XXII del artículo 4 y las fracciones X, XI, XII, XIII, XIV y XV del artículo 5 de la Ley de las Mujeres para una Vida sin Violencia.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -2315,14 +2282,12 @@ El ciudadano Gobernador del Estado, sancionara, promulgara y dispondrá se publi
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (24) veinticuatro días del mes de noviembre del año de (2020) dos mil veinte.
 
 DIP. RIGOBERTO QUIÑONEZ SAMANIEGO, PRESIDENTE; DIP. CLAUDIA JULIETA DOMÍNGUEZ ESPINOZA, SECRETARIA; DIP. JOSÉ LUIS ROCHA MEDINA, SECRETARIO. RÚBRICAS.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 428, LXVIII LEGISLATURA, PRIODICO OFICIAL No. 99 DE FECHA JUEVES 10 DE DICIEMBRE DE 2020.
 
 ARTÍCULO ÚNICO: se reforma el artículo 28 bis, de la Ley de las Mujeres para una Vida sin Violencia del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -2333,8 +2298,6 @@ El ciudadano Gobernador del Estado, sancionara, promulgara y dispondrá se publi
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (24) veinticuatro días del mes de noviembre del año de (2020) dos mil veinte.
 
 DIP. RIGOBERTO QUIÑONEZ SAMANIEGO, PRESIDENTE; DIP. CLAUDIA JULIETA DOMÍNGUEZ ESPINOZA, SECRETARIA; DIP. JOSÉ LUIS ROCHA MEDINA, SECRETARIO. RÚBRICAS.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 505, LXVIII LEGISLAURA, PERIODICO OFICIAL No. 28 DE FECHA 8 DE ABRIL DE 2021.
 
@@ -2351,8 +2314,6 @@ El Ciudadano Gobernador del Estado sancionará, promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (03) tres días del mes de marzo del año (2021) dos mil veintiuno.
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTA; DIP. MARIA ELENA GONZÁLEZ RIVERA, SECRETARIA; CINTHYA LETICIA MARTELL NEVÁREZ, SECRETARIA. RÚBRICAS.
-
-\-------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 531, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 17 EXTRAORDINARIO DE FECHA 25 DE MAYO DE 2021.
 
@@ -2376,8 +2337,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTE; DIP. MARIA ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. RAMON ROMÁN VÁSQUEZ, SECRETARIO. RÚBRICAS.
 
-\--------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 537, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 17 EXTRAORDINARIO DE FECHA 25 DE MAYO DE 2021.
 
 Artículo Único. - Se adiciona una fracción XXIII al artículo 4, y se reforma la fracción VIII del artículo 22 de la Ley de las Mujeres Para Una Vida sin Violencia.
@@ -2393,8 +2352,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (29) veintinueve días del mes de abril del año (2021) dos mil veintiuno.
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTE; DIP. MARIA ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. NANCI CAROLINA VÁSQUEZ LUNA, SECRETARIA. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 556, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 48 BIS DE FECHA 17 DE JUNIO DE 2021.
 
@@ -2412,8 +2369,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTE; DIP. MARIA ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. RAMÓN ROMÁN VÁZQUEZ, SECRETARIO. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 111, LXIX LEGISLATURA, PERIODICO OFICIAL No. 26 BIS DE FECHA 31 DE MARZO DE 2022.
 
 ARTÍCULO ÚNICO. Se reforma el artículo 6 y se adiciona un artículo 19 ter a la Ley de las Mujeres para una Vida sin Violencia.
@@ -2427,8 +2382,6 @@ ARTICULO SEGUNDO. - Se derogan todas las disposiciones que se opongan al present
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (03) tres días del mes de marzo del año (2022) dos mil veintidós.
 
 DIP. ALEJANDRO MOJICA NARVAEZ PRESIDENTE. DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ SECRETARIA. DIP. ALEJANDRA DEL VALLE RAMÍREZ SECRETARIA.
-
-\--------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 112, LXIX LEGISLATURA, PERIODICO OFICIAL No. 26 BIS DE FECHA 31 DE MARZO DE 2022.
 
@@ -2446,8 +2399,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. ALEJANDRO MOJICA NARVAEZ PRESIDENTE. DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ SECRETARIA. DIP. ALEJANDRA DEL VALLE RAMÍREZ SECRETARIA.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 113, LXIX LEGISLATURA, PERIODICO OFICIAL No. 26 BIS DE FECHA 31 DE MARZO DE 2022.
 
 ARTÍCULO ÚNICO. Se reforma el artículo 48 de la Ley de las Mujeres para una vida sin Violencia.
@@ -2463,8 +2414,6 @@ El Ciudadano Gobernador del Estado sancionará, promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (03) tres días del mes de marzo del año (2022) dos mil veintidós.
 
 DIP. ALEJANDRO MOJICA NARVAEZ PRESIDENTE. DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ SECRETARIA. DIP. ALEJANDRA DEL VALLE RAMÍREZ SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 351, LXIX LEGISLATURA, PERIODICO OFICIAL No. 32 DE FECHA 20 DE ABRIL DE 2023.
 
@@ -2482,8 +2431,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 352, LXIX LEGISLATURA, PERIODICO OFICIAL No. 32 DE FECHA 20 DE ABRIL DE 2023.
 
 ARTÍCULO ÚNICO. Se reforman el inciso b. de la fracción II del artículo 30, la denominación de la ¨Sección Tercera¨ para quedar “De la Secretaria de Bienestar Social”, la fracción XII del artículo 31 y el primer párrafo del artículo 41; y se adicionan, el inciso g. de la fracción II del artículo 30, la fracción XIII del artículo 31, recorriéndose la anterior de manera subsecuente para quedar como fracción XIV, así como la “Sección Séptima BIS” denominada “De la Secretaría de Desarrollo Económico” donde queda contenido el artículo 45 BIS, todas a la Ley de las Mujeres para una Vida sin Violencia.
@@ -2499,8 +2446,6 @@ El Ciudadano Gobernador del Estado sancionará, promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (11.) once días del mes de abril del año (2023) dos mil veintitres.
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 353, LXIX LEGISLATURA, PERIODICO OFICIAL No. 32 DE FECHA 20 DE ABRIL DE 2023.
 
@@ -2518,8 +2463,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 486, LXIX LEGISLATURA, PERIODICO OFICIAL No. 99 DE FECHA 10 DE DICIEMBRE DE 2023.
 
 ARTÍCULO ÚNICO. – Se reforma al artículo 12 de la Ley de las Mujeres para una Vida sin Violencia
@@ -2535,8 +2478,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (15) quince días del mes de noviembre del año (2023) dos mil veintitrés.
 
 DIP.SUSY CAROLINA TORRECILLAS SALAZAR PRESIDENTA. DIP MARISOL CARRILLO QUIROGA SECRETARIA. DIP. FRANCISCO LONDRES BOTELLO CASTRO SECRETARIO.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 487, LXIX LEGISLATURA, PERIODICO OFICIAL No. 99 DE FECHA 10 DE DICIEMBRE DE 2023.
 
@@ -2554,8 +2495,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SUSY CAROLINA TORRECILLAS SALAZAR PRESIDENTA. DIP MARISOL CARRILLO QUIROGA SECRETARIA. DIP. FRANCISCO LONDRES BOTELLO CASTRO SECRETARIO.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 556, LXIX LEGISLATURA, PERIODICO OFICIAL No. 24 DE FECHA 24 DE MARZO DE 2024.
 
 Artículo Único. - Se reforma el artículo 11 ter de la Ley de las Mujeres para una Vida sin Violencia vigente en el Estado.
@@ -2572,8 +2511,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. ROSA MARÍA TRIANA MARTÍNEZ PRESIDENTA. DIP. MARISOL CARRILLO QUIROGA SECRETARIA. DIP. VERÓNICA PÉREZ HERRERA SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 563, LXIX LEGISLATURA, PERIODICO OFICIAL No. 31 DE FECHA 18 DE ABRIL DE 2024.
 
 ARTÍCULO ÚNICO. - Se adiciona una fracción XIV, y se recorre la anterior de manera subsecuente para pasar a ser la fracción XV del artículo 6, de la Ley de las Mujeres para una Vida sin Violencia.
@@ -2589,8 +2526,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (03) tres días del mes de abril del año (2024) dos mil veinticuatro.
 
 DIP. ROSA MARÍA TRIANA MARTÍNEZ PRESIDENTA. DIP. MARISOL CARRILLO QUIROGA SECRETARIA. DIP. VERÓNICA PÉREZ HERRERA SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 564, LXIX LEGISLATURA, PERIODICO OFICIAL No. 31 DE FECHA 18 DE ABRIL DE 2024.
 
@@ -2610,8 +2545,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. ROSA MARÍA TRIANA MARTÍNEZ PRESIDENTA. DIP. MARISOL CARRILLO QUIROGA SECRETARIA. DIP. VERÓNICA PÉREZ HERRERA SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 061, LXX LEGISLATURA, PERIODICO OFICIAL No. 95 BIS DE FECHA 28 DE NOVIEMBRE DE 2024.
 
 ARTÍCULO PRIMERO.- Se adiciona el Capítulo IV BIS denominado “Del Protocolo de Atención Integral”, con sus artículos 21 BIS, 21 TER, 21 QUÁTER y 21 QUINQUIES; se reforman las fracciones VIII y XIII y se adiciona la fracción XIV recorriéndose la siguiente de manera subsecuente para pasar a ser XV, del artículo 31; se reforma la fracción XVIII y se adicionan la fracción XIX recorriéndose la siguiente de manera subsecuente para pasar a ser XX, del artículo 48, todas de la Ley de las Mujeres para una Vida sin Violencia.
@@ -2627,8 +2560,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (05) cinco días del mes de octubre del año (2024) dos mil veinticuatro.
 
 DIP. MARÍA DEL ROCIO REBOLLO MENDOZA PRESIDENTA. DIP. OCTAVIO ULISES ADAME DE LA FUENTE SECRETARIO. DIP. VERÓNICA GONZÁLEZ OLGUÍN SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 239, LXX LEGISLATURA, PERIODICO OFICIAL No. 92 BIS DE FECHA 16 DE NOVIEMBRE DE 2025.
 
@@ -2646,8 +2577,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GABRIELA VÁZQUEZ CHACÓN PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 240, LXX LEGISLATURA, PERIODICO OFICIAL No. 92 BIS DE FECHA 16 DE NOVIEMBRE DE 2025.
 
 **ARTÍCULOS TRANSITORIOS**
@@ -2661,8 +2590,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (14) catorce días del mes de octubre del año (2025) dos mil veinticinco.
 
 DIP. GABRIELA VÁZQUEZ CHACÓN PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 528, LXX LEGISLATURA, PERIODICO OFICIAL No. 93 DE FECHA 19 DE NOVIEMBRE DE 2026.
 
@@ -2680,8 +2607,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. OTNIEL GARCÍA NAVARRO, PRESIDENTE. DIP. VERÓNICA GONZÁLEZ OLGUÍN, SECRETARIA. DIP. IVÁN SOTO MENDÍA, SECRETARIO.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 529, LXX LEGISLATURA, PERIODICO OFICIAL No. 93 DE FECHA 19 DE NOVIEMBRE DE 2026.
 
 ÚNICO. - Se adiciona el Capítulo II Bis “Del Acceso a la Justicia”, así como los artículos 12 Bis, 12 Ter y 12 Quáter, todos a la Ley de las Mujeres Para una Vida sin Violencia.
@@ -2697,8 +2622,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (04) cuatro días del mes de noviembre del año (2026) dos mil veintiséis.
 
 DIP. OTNIEL GARCÍA NAVARRO, PRESIDENTE. DIP. VERÓNICA GONZÁLEZ OLGUÍN, SECRETARIA. DIP. IVÁN SOTO MENDÍA, SECRETARIO.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 527, LXX LEGISLATURA, PERIODICO OFICIAL No. 94 DE FECHA 22 DE NOVIEMBRE DE 2026.
 

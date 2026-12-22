@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-23'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Ayotlán, Jalisco para el ejercicio fiscal 2026
@@ -1876,7 +1878,25 @@ De 151 m3 en adelante | \$20.00
 
 las localidades las tarifas para el suministro de agua potable para uso Habitacional, administradas bajo el régimen de cuota fija, serán:
 
-LocalidadTarifaBETANIA99.90\$ MIRANDILLAS\$ 99.90LA RIVERA99.90\$ EL MALUCO99.90\$ LocalidadTarifaBETANIA99.90\$ MIRANDILLAS\$ 99.90LA RIVERA99.90\$ EL MALUCO99.90\$
+Localidad
+
+Tarifa
+
+BETANIA
+
+99.90
+
+MIRANDILLAS
+
+99.90
+
+LA RIVERA
+
+99.90
+
+EL MALUCO
+
+99.90
 
 A la toma que dé servicio para un uso diferente al habitacional, se les incrementará un 20% de las tarifas referidas en la tabla anterior.
 
@@ -3474,8 +3494,6 @@ K. Convenios | - | - | - | - | - | -
 
 L. Otros Ingresos de Libre Disposición | - | - | - | - | - | -
 
-\| | - | | | |
-
 2\. Transferencias Federales Etiquetadas | - | - | - | - | - | -
 
 A. Aportaciones | - | - | - | - | - | -
@@ -3487,8 +3505,6 @@ C. Fondos Distintos de Aportaciones | - | - | - | - | - | -
 D. Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones | - | - | - | - | - | -
 
 E. Otras Transferencias Federales Etiquetadas | - | - | - | - | - | -
-
-\| | - | | | |
 
 3\. Ingresos Derivados de Financiamientos | - | - | - | - | - | -
 
@@ -3573,8 +3589,6 @@ Datos Informativos | | | | | |
 1\. Los importes corresponden al momento contable de los ingresos devengados.
 
 2\. Los importes corresponden a los ingresos devengados al cierre trimestral más reciente disponible y estimados para el resto del ejercicio.
-
-.
 
 LEY DE INGRESOS DEL MUNICIPIO DE AYOTLÁN
 

@@ -3,7 +3,7 @@ title: Ley de Protección a la Maternidad para el Estado de Veracruz de Ignacio 
 slug: veracruz_ley_de_proteccion_a_la_maternidad_para_el_estado_de_veracruz_de_ignacio_de_la_llave
 kind: ley
 jurisdiction: Veracruz
-last_reform: '2016-01-15'
+last_reform: '2015-01-15'
 articles: 20
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/MATERNIDAD150116.pdf
 publisher: H. Congreso del Estado de Veracruz

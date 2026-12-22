@@ -8,8 +8,15 @@ articles: 112
 source: https://congresogro.gob.mx/legislacion/ordinarias/ARCHI/LEY-DE-FOMENTO-ECONOMICO-INVERSION-Y-DESARROLLO-DEL-ESTADO-DE-GUERRERO-487-2021-03-10.pdf
 publisher: H. Congreso del Estado de Guerrero
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2026-05-26'
+  gazette: Periódico Oficial del Estado de Guerrero
+  decree: '523'
+  in_force: '2026-05-27'
+  articles:
+  - '78'
 ---
 
 # Ley de Fomento Economico, Inversion y Desarrollo del Estado de Guerrero Número 487

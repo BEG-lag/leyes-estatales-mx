@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-10-08'
 ---
 
 # Ley del Primer Empleo del Estado de Puebla
@@ -196,7 +197,9 @@ III. Establecer convenios y acuerdos bilaterales y multilaterales, mediante los 
 
 IV. Establecer el sistema de vinculación de quienes realicen su servicio social o prácticas profesionales que decidan convertirse en trabajadores de primer empleo de conformidad con lo establecido en la presente Ley.
 
-(Del DECRETO del Honorable Congreso del Estado, que expide la LEY DEL PRIMER EMPLEO DEL ESTADO DE PUEBLA, publicado en el Periódico Oficial del Estado de Puebla, el viernes 13 de enero de 2017, Número 10 Primera Sección, Tomo DI).
+## TRANSITORIOS
+
+**(Del DECRETO del Honorable Congreso del Estado, que expide la LEY DEL PRIMER EMPLEO DEL ESTADO DE PUEBLA, publicado en el Periódico Oficial del Estado de Puebla, el viernes 13 de enero de 2017, Número 10 Primera Sección, Tomo DI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -218,7 +221,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto con fundamento en lo establecido por el artículo 26 segundo párrafo de la Ley Orgánica de la Administración Pública del Estado, se refrenda para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintiún días del mes de diciembre de dos mil veinte. El Secretario de Gobernación. CIUDADANO DAVID MÉNDEZ MÁRQUEZ. Rúbrica. El Secretario de Trabajo. CIUDADANO ABELARDO CUÉLLAR DELGADO. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona la fracción III al artículo 15 de la Ley del Primer Empleo del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 3 de noviembre de 2021, Número 2, Octava Sección, Tomo DLIX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona la fracción III al artículo 15 de la Ley del Primer Empleo del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 3 de noviembre de 2021, Número 2, Octava Sección, Tomo DLIX).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -246,7 +249,7 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los dos días del mes de junio de dos mil veintidós. Diputada Presidenta. AURORA GUADALUPE SIERRA RODRÍGUEZ. Rúbrica. Diputado Vicepresidente. EDUARDO CASTILLO LÓPEZ. Rúbrica. Diputado Vicepresidente. JUAN ENRIQUE RIVERA REYES. Rúbrica. Diputada Secretaria. MÓNICA SILVA RUÍZ. Rúbrica. Diputada Secretaria. AZUCENA ROSAS TAPIA. Rúbrica. Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los tres días del mes de junio de dos mil veintidós. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. La Secretaria de Gobernación. CIUDADANA ANA LUCÍA HILL MAYORAL. Rúbrica. El Secretario de Trabajo. CIUDADANO GABRIEL JUAN MANUEL BIESTRO MEDINILLA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona un segundo párrafo al artículo 7 de la Ley del Primer Empleo del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 22 de junio de 2022, Número 16, Tercera Sección, Tomo DLXVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona un segundo párrafo al artículo 7 de la Ley del Primer Empleo del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 22 de junio de 2022, Número 16, Tercera Sección, Tomo DLXVI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -254,7 +257,7 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los dos días del mes de junio de dos mil veintidós. Diputada Presidenta. AURORA GUADALUPE SIERRA RODRÍGUEZ. Rúbrica. Diputado Vicepresidente. EDUARDO CASTILLO LÓPEZ. Rúbrica. Diputado Vicepresidente. JUAN ENRIQUE RIVERA REYES. Rúbrica. Diputada Secretaria. MÓNICA SILVA RUÍZ. Rúbrica. Diputada Secretaria. AZUCENA ROSAS TAPIA. Rúbrica. Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los tres días del mes de junio de dos mil veintidós. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. La Secretaria de Gobernación. CIUDADANA ANA LUCÍA HILL MAYORAL. Rúbrica. El Secretario de Trabajo. CIUDADANO GABRIEL JUAN MANUEL BIESTRO MEDINILLA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona el artículo 12 BIS a la Ley del Primer Empleo del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 20 de diciembre de 2022, Número 14, Quinta Edición Vespertina, Tomo DLXXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona el artículo 12 BIS a la Ley del Primer Empleo del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 20 de diciembre de 2022, Número 14, Quinta Edición Vespertina, Tomo DLXXII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

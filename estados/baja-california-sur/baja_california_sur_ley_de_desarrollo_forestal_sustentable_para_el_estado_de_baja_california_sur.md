@@ -4,15 +4,12 @@ slug: baja_california_sur_ley_de_desarrollo_forestal_sustentable_para_el_estado_
 kind: ley
 jurisdiction: Baja California Sur
 last_reform: '2019-06-20'
-articles: 132
+articles: 133
 source: https://www.cbcs.gob.mx/LEYES-BCS/LDesarrolloForestalBCS.doc
 publisher: H. Congreso del Estado de Baja California Sur
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Ley de Desarrollo Forestal Sustentable para el Estado de Baja California Sur
@@ -167,7 +164,9 @@ XXVII.- Semarnat: la Secretaría de Medio Ambiente y Recursos Naturales;
 
 #### Capítulo III · De la coordinación entre federación, estado y gobiernos municipales
 
-ARTÍCULO. 7 Las atribuciones gubernamentales, que son objeto de esta ley, serán ejercidas, de conformidad con la distribución que hace la presente ley, sin perjuicio de lo que se disponga en otros ordenamientos aplicables.
+###### ARTÍCULO 7.
+
+Las atribuciones gubernamentales, que son objeto de esta ley, serán ejercidas, de conformidad con la distribución que hace la presente ley, sin perjuicio de lo que se disponga en otros ordenamientos aplicables.
 
 Para efecto de la coordinación de acciones, siempre que exista transferencia de atribuciones, el Gobierno del Estado y los Gobiernos Municipales deberán celebrar convenios entre ellos o con la Federación, en los casos y las materias que se precisan en la presente ley.
 
@@ -1501,7 +1500,7 @@ CUARTO.- El Gobierno del Estado tendrá un término de 60 días naturales contad
 
 DADO EN LA SALA DE SESIONES DEL PODER LEGISLATIVO; La Paz, Baja California Sur, a los trece días del mes de diciembre del año dos mil siete. PRESIDENTE.- DIP. VENUSTIANO PÉREZ SÁNCHEZ.- Rúbrica. SECRETARIA.- DIP. JESÚS ARMIDA CASTRO GUZMÁN.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 2121
 

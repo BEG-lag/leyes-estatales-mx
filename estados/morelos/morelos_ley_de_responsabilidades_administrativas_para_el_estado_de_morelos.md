@@ -3,7 +3,7 @@ title: Ley de Responsabilidades Administrativas para el Estado de Morelos
 slug: morelos_ley_de_responsabilidades_administrativas_para_el_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-30'
+last_reform: '2024-02-28'
 articles: 86
 source: https://marcojuridico.morelos.gob.mx/documentos/2825/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
@@ -505,25 +505,25 @@ Para efectos de esta Ley se entiende que un socio o accionista ejerce control so
 
 *REFORMA VIGENTE.- Se adicionan las fracciones X y XI, recorriéndose en su orden las subsecuentes del artículo 51, por ARTÍCULO ÚNICO del Decreto 1703, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia: 2024/02/29. Antes decía: Artículo 51.- …*
 
-I. a la IX. …
+*I. a la IX. …*
 
-X. Abstenerse de autorizar a sus subordinados licencias, permisos, suspensiones o faltas a las labores cuando no tenga facultad para ello o sin justificación;
+*X. Abstenerse de autorizar a sus subordinados licencias, permisos, suspensiones o faltas a las labores cuando no tenga facultad para ello o sin justificación;*
 
-XI. Abstenerse de desempeñar algún otro empleo, cargo o comisión oficial o particular que la Ley prohíba;
+*XI. Abstenerse de desempeñar algún otro empleo, cargo o comisión oficial o particular que la Ley prohíba;*
 
-XV. Atender con diligencia las instrucciones, requerimientos o resoluciones que reciba de otras autoridades o de los titulares de las áreas de auditoría;
+*XV. Atender con diligencia las instrucciones, requerimientos o resoluciones que reciba de otras autoridades o de los titulares de las áreas de auditoría;*
 
-XVII. Abstenerse de aprobar, para sí o para algún servidor público el salario o sueldo cuyo monto resulte mayor o igual al sueldo o salario asignado al superior jerárquico de dicho servidor público, excepto en los siguientes casos: cuando el importe sea producto del cumplimiento de las condiciones generales del trabajo que se pacten; o cuando derive de un trabajo técnico calificado o especializado de la función en encomendada;
+*XVII. Abstenerse de aprobar, para sí o para algún servidor público el salario o sueldo cuyo monto resulte mayor o igual al sueldo o salario asignado al superior jerárquico de dicho servidor público, excepto en los siguientes casos: cuando el importe sea producto del cumplimiento de las condiciones generales del trabajo que se pacten; o cuando derive de un trabajo técnico calificado o especializado de la función en encomendada;*
 
-XVIII. Garantizar el acceso de un servidor público por elección o designación al ejercicio de su función o a la realización de programas, proyectos o actividades inherentes a la misma;
+*XVIII. Garantizar el acceso de un servidor público por elección o designación al ejercicio de su función o a la realización de programas, proyectos o actividades inherentes a la misma;*
 
-XX. Garantizar que un servidor público por elección o designación integre comisiones, comités y otras instancias inherentes a su cargo o asista a las sesiones, o reuniones de los mismos;
+*XX. Garantizar que un servidor público por elección o designación integre comisiones, comités y otras instancias inherentes a su cargo o asista a las sesiones, o reuniones de los mismos;*
 
-XXII. Abstenerse de imponer estereotipos de género en la realización de actividades y tareas ajenas a las funciones y atribuciones de su cargo, así como la asignación de responsabilidades que tengan como propósito la limitación del ejercicio de sus funciones, y
+*XXII. Abstenerse de imponer estereotipos de género en la realización de actividades y tareas ajenas a las funciones y atribuciones de su cargo, así como la asignación de responsabilidades que tengan como propósito la limitación del ejercicio de sus funciones, y*
 
-XXII. Garantizar las retribuciones, emolumentos o prerrogativas a que tienen derecho los funcionarios públicos en el ejercicio de un cargo de elección popular.
+*XXII. Garantizar las retribuciones, emolumentos o prerrogativas a que tienen derecho los funcionarios públicos en el ejercicio de un cargo de elección popular.*
 
-…
+*…*
 
 ###### Artículo 52.
 

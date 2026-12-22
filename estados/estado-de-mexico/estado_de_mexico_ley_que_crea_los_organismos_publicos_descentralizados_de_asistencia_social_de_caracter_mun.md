@@ -6,10 +6,11 @@ jurisdiction: Estado de México
 last_reform: '2022-10-07'
 articles: 33
 source: https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/doc/leyvig077.doc
-publisher: Legislatura del Estado de México
+publisher: LEGISTEL, Periódico Oficial Gaceta del Gobierno (Consejería Jurídica del Gobierno del Estado de México)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-10-07'
 ---
 
 # Ley que crea los Organismos Públicos Descentralizados de Asistencia Social de Carácter Municipal denominados "Sistemas Municipales para el Desarrollo Integral de la Familia

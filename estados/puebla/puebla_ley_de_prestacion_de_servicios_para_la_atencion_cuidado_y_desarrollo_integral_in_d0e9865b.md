@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-10-17'
 ---
 
 # Ley de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil del Estado de Puebla
@@ -53,6 +54,10 @@ V.- Programa Integral de Supervisión, Acompañamiento, Monitoreo y Evaluación 
 VI.- Registro Estatal: Registro Estatal de los Centros de Atención VI BIS. Reglamento: Reglamento de la Ley de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil del Estado de Puebla; y
 
 VII.- Servicios para atención, cuidado y desarrollo integral infantil: Medidas dirigidas a niñas y niños en los Centros de Atención, consistentes en la atención y cuidado para su desarrollo integral infantil.
+
+*Fracción reformada el 19/may/2014.*
+
+*Fracción reformada el 19/may/2014.*
 
 *Fracción reformada el 19/may/2014.*
 
@@ -234,6 +239,8 @@ V. La persona Titular de la Secretaría de Bienestar;
 
 *Articulo reformado el 19/may/2014.*
 
+*Fracción reformada el 19/may/2014.*
+
 *Fracción adicionada el 19/may/2014.*
 
 *Articulo reformado el 19/may/2014 y el 17/oct/2025.*
@@ -287,6 +294,8 @@ XIII. Aprobar sus reglas internas de operación;
 XIV. Aprobar los lineamientos de operación de los Centros de Atención; y
 
 XV. Las demás previstas en el Reglamento de la presente Ley y las disposiciones aplicables.
+
+*Fracción reformada el 19/may/2014.*
 
 *Fracción reformada el 19/may/2014.*
 
@@ -660,7 +669,9 @@ III. La no regularización de la situación que dio origen a la imposición de u
 
 Las violaciones a los preceptos de esta Ley y su Reglamento, por parte de los servidores públicos del Estado, constituyen infracción y serán sancionados en los términos de la Ley de Responsabilidades de los Servidores Públicos del Estado de Puebla, sin perjuicio de las penas que correspondan cuando sean constitutivas de delitos.
 
-(Del Decreto del Honorable Congreso del Estado, por el que expide la LEY DE PRESTACIÓN DE SERVICIOS PARA LA ATENCIÓN, CUIDADO Y DESARROLLO INTEGRAL INFANTIL DEL ESTADO DE PUEBLA, publicado en el Periódico Oficial del Estado el día lunes 30 de diciembre de 2013, Número 12, Sexagésima quinta Sección, Tomo CDLXIV).
+## TRANSITORIOS
+
+**(Del Decreto del Honorable Congreso del Estado, por el que expide la LEY DE PRESTACIÓN DE SERVICIOS PARA LA ATENCIÓN, CUIDADO Y DESARROLLO INTEGRAL INFANTIL DEL ESTADO DE PUEBLA, publicado en el Periódico Oficial del Estado el día lunes 30 de diciembre de 2013, Número 12, Sexagésima quinta Sección, Tomo CDLXIV).**
 
 PRIMERO.- La presente Ley entrará en vigor al día hábil siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -690,7 +701,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los diecinueve días del mes de mayo de dos mil catorce.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. LUIS MALDONADO VENEGAS.- Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 26 de la Ley de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 14 de diciembre de 2017, Número 10, Segunda Sección, Tomo DXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 26 de la Ley de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 14 de diciembre de 2017, Número 10, Segunda Sección, Tomo DXII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -700,7 +711,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto mando imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los siete días del mes de diciembre de dos mil diecisiete. El Gobernador Constitucional del Estado. C. JOSÉ ANTONIO GALI FAYAD. Rúbrica. El Secretario General de Gobierno. C. DIÓDORO HUMBERTO CARRASCO ALTAMIRANO. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona un segundo párrafo a la fracción I del artículo 10 de la Ley de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil del Estado de Puebla; Publicado en el Periódico Oficial del Estado de Puebla, el martes 10 de diciembre de 2019, Número 7, Quinta Sección, Tomo DXXXVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona un segundo párrafo a la fracción I del artículo 10 de la Ley de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil del Estado de Puebla; Publicado en el Periódico Oficial del Estado de Puebla, el martes 10 de diciembre de 2019, Número 7, Quinta Sección, Tomo DXXXVI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -710,7 +721,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los cuatro días del mes de octubre de dos mil diecinueve. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. El Secretario de Gobernación. CIUDADANO FERNANDO LUIS MANZANILLA PRIETO. Rúbrica. El Secretario de Salud. CIUDADANO JORGE HUMBERTO URIBE TÉLLEZ. Rúbrica. El Secretario de Educación. CIUDADANO MELITÓN LOZANO PÉREZ. Rúbrica. La Secretaria de Bienestar. CIUDADANA LIZETH SÁNCHEZ GARCÍA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 41 de la Ley de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 8 de abril de 2020, Número 6, Primera Sección, Tomo DXL).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 41 de la Ley de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 8 de abril de 2020, Número 6, Primera Sección, Tomo DXL).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -718,7 +729,7 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los diecinueve días del mes de febrero de dos mil veinte. Diputada Presidenta JOSEFINA GARCÍA HERNÁNDEZ. Rúbrica. Diputado Vicepresidente. JUAN PABLO KURI CARBALLO. Rúbrica. Diputado Vicepresidente. RAÚL ESPINOSA MARTÍNEZ. Rúbrica. Diputado Secretario. URUVIEL GONZÁLEZ VIEYRA. Rúbrica. Diputada Secretaria. BÁRBARA DIMPNA MORÁN AÑORVE. Rúbrica. Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veinte días del mes de febrero de dos mil veinte. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. El Secretario de Gobernación. CIUDADANO DAVID MÉNDEZ MÁRQUEZ. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 84 de la Ley de Educación del Estado de Puebla y adiciona un segundo párrafo al artículo 33 de la Ley de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 9 de abril de 2021, Número 5, Sexta Sección, Tomo DLII). PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 84 de la Ley de Educación del Estado de Puebla y adiciona un segundo párrafo al artículo 33 de la Ley de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 9 de abril de 2021, Número 5, Sexta Sección, Tomo DLII). PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.**
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
@@ -726,7 +737,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los diecinueve días del mes de marzo de dos mil veintiuno. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. La Secretaria de Gobernación. CIUDADANA ANA LUCÍA HILL MAYORAL. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones IX y X del artículo 8; y adiciona la fracción XI al artículo 8 de la Ley de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 4 de abril de 2023, Número 2, Edición Vespertina, Tomo DLXXVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones IX y X del artículo 8; y adiciona la fracción XI al artículo 8 de la Ley de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 4 de abril de 2023, Número 2, Edición Vespertina, Tomo DLXXVI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -736,7 +747,7 @@ EL GOBERNADOR SUBSTITUTO hará publicar y cumplir la presente disposición. Dada
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los tres días del mes de marzo de dos mil veintitrés. El Gobernador Substituto del Estado Libre y Soberano de Puebla. LICENCIADO SERGIO SALOMÓN CÉSPEDES PEREGRINA. Rúbrica. El Secretario de Gobernación. CIUDADANO JULIO MIGUEL HUERTA GÓMEZ. Rúbrica. El Encargado de Despacho de la Secretaría de Educación. CIUDADANO JOSÉ LUIS SORCIA RAMÍREZ. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción VI del artículo 5, el artículo14, las fracciones XI y XII del 15 y el 16, y adiciona la fracción VI BIS al artículo 5, el 14 BIS, las fracciones XIII, XIV y XV al 15, el 15 BIS y el 15 TER de la Ley de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 17 de octubre de 2025, Número 13, Sexta Sección, Tomo DCVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción VI del artículo 5, el artículo14, las fracciones XI y XII del 15 y el 16, y adiciona la fracción VI BIS al artículo 5, el 14 BIS, las fracciones XIII, XIV y XV al 15, el 15 BIS y el 15 TER de la Ley de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 17 de octubre de 2025, Número 13, Sexta Sección, Tomo DCVI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Puebla.
 

@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-07-23'
 ---
 
 # Ley Orgánica del Centro de Conciliación Laboral del Estado de Puebla
@@ -506,7 +507,7 @@ IX. Todos los demás bienes o derechos que perciba en el ejercicio de sus atribu
 
 ## TRANSITORIOS
 
-(Del LEY ORGÁNICA DEL CENTRO DE CONCILIACIÓN LABORAL DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el miércoles 14 de abril de 2021, Número 8, Segunda Sección, Tomo DLII). PRIMERO. La presente Ley entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Estado de Puebla.
+**(Del LEY ORGÁNICA DEL CENTRO DE CONCILIACIÓN LABORAL DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el miércoles 14 de abril de 2021, Número 8, Segunda Sección, Tomo DLII). PRIMERO. La presente Ley entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Estado de Puebla.**
 
 SEGUNDO. La Junta de Gobierno del Centro de Conciliación Laboral, deberá celebrar su sesión de instalación dentro del periodo comprendido entre los treinta días hábiles siguientes a la entrada en vigor de la presente Ley Orgánica.
 
@@ -524,7 +525,7 @@ Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III 
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción XIII del artículo 9 de la Ley Orgánica del Centro de Conciliación Laboral del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 23 de julio de 2025, Número 17, Séptima Edición Vespertina, Tomo DCIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción XIII del artículo 9 de la Ley Orgánica del Centro de Conciliación Laboral del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 23 de julio de 2025, Número 17, Séptima Edición Vespertina, Tomo DCIII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

@@ -8,8 +8,9 @@ articles: 34
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2021/10/Ley_del_Periodico_Oficial_del_Estado_13_Noviembe_2020_LEY_NUEVA.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2020-11-13'
 ---
 
 # Ley del Periodico Oficial del Estado de San Luis Potosi

@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-23'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Encarnación de Díaz para el ejercicio fiscal 2026
@@ -2407,8 +2409,6 @@ Rango | Habitacional | Mixto Rural | Mixto Comercial | Comercial | Instituciones
 100.01-150 | \$17.00 | \$18.00 | \$19.00 | \$21.00 | \$16.00 | \$21.00 | \$21.00
 
 150.01 > | \$20.00 | \$21.00 | \$22.50 | \$24.00 | \$18.00 | \$24.00 | \$22.00
-
-\- | | | | | | |
 
 ###### Artículo 60 bis.
 

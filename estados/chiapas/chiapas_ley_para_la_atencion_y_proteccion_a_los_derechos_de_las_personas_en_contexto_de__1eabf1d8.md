@@ -4,15 +4,13 @@ slug: chiapas_ley_para_la_atencion_y_proteccion_a_los_derechos_de_las_personas_e
 kind: ley
 jurisdiction: Chiapas
 last_reform: '2025-07-02'
-articles: 58
+articles: 59
 source: https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0148.pdf?v=Mg==
 publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2025-07-02'
 ---
 
 # Ley para la Atención y Protección a los Derechos de las Personas en Contexto de Movilidad Humana del Estado de Chiapas
@@ -45,25 +43,27 @@ V. Promover el respeto de los derechos humanos de todas las personas migrantes q
 
 VI. Delimitar las competencias y atribuciones de la Secretaría de la Frontera Sur en materia de protección y atención a las personas en contexto de movilidad humana.
 
-Artículo 4. Para los efectos de esta Ley se entenderá:
+###### Artículo 4.
 
-I. Apátrida: A toda persona que no sea considerada como nacional por ningún Estado o que carezca de una nacionalidad efectiva;
+Para los efectos de esta Ley se entenderá:
+
+I. Apátrida: A toda persona que no sea considerada como nacional por ningún Estado o que carezca de una nacionalidad efectiva;
 
 II. Asilado: A toda persona extranjera que se encuentre en territorio nacional y que sea reconocido como asilado por las autoridades competentes, conforme a los Tratados y convenios internacionales en los que el Estado Mexicano sea parte y la presente Ley;
 
 III. Autoridad migratoria: A las dependencias federales que cuenten con las atribuciones expresamente conferidas para realizar funciones y actos de autoridad en materia migratoria;
 
-IV. Autoridades municipales: A los ayuntamientos y/o concejos municipales, los defensores municipales de derechos humanos y, en general, cualquier otro organismo de derecho público creado en este ámbito;
+IV. Autoridades municipales: A los ayuntamientos y/o concejos municipales, los defensores municipales de derechos humanos y, en general, cualquier otro organismo de derecho público creado en este ámbito;
 
-V. Autoridades: A las dependencias y entidades de la administración pública Estatal y los órganos autónomos señalados por las Constitución Política del Estado Libre y Soberano de Chiapas, por las Leyes Orgánicas de los Poderes Ejecutivo, Legislativo y Judicial y por las demás leyes, decretos u otras normas mediante las cuales se creen organismos de derecho público;
+V. Autoridades: A las dependencias y entidades de la administración pública Estatal y los órganos autónomos señalados por las Constitución Política del Estado Libre y Soberano de Chiapas, por las Leyes Orgánicas de los Poderes Ejecutivo, Legislativo y Judicial y por las demás leyes, decretos u otras normas mediante las cuales se creen organismos de derecho público;
 
-VI. Constitución Federal: A la Constitución Política de los Estados Unidos Mexicanos;
+VI. Constitución Federal: A la Constitución Política de los Estados Unidos Mexicanos;
 
-VII. Constitución Local: A la Constitución Política del Estado Libre y Soberano de Chiapas;
+VII. Constitución Local: A la Constitución Política del Estado Libre y Soberano de Chiapas;
 
 VIII. Consejo Consultivo: Al Consejo consultivo para la atención de personas en contextos de movilidad humana;
 
-IX. Interculturalidad: A la política transversal que se basa en el reconocimiento de la diversidad cultural y que salvaguarda, el respeto y ejercicio del derecho de toda persona y comunidad a tener, conservar y fortalecer sus rasgos socioculturales y diferencias, que se desarrollan en el espacio privado y público, haciendo posible la interacción entre sociedades culturales, siempre y cuando no contravengan las leyes estatales o federales;
+IX. Interculturalidad: A la política transversal que se basa en el reconocimiento de la diversidad cultural y que salvaguarda, el respeto y ejercicio del derecho de toda persona y comunidad a tener, conservar y fortalecer sus rasgos socioculturales y diferencias, que se desarrollan en el espacio privado y público, haciendo posible la interacción entre sociedades culturales, siempre y cuando no contravengan las leyes estatales o federales;
 
 X. Ley: A la Ley para la Atención y Protección a los Derechos de las Personas en Contexto de Movilidad Humana del Estado de Chiapas;
 
@@ -77,25 +77,25 @@ XIV. Municipio fronterizo: Aquellos municipios del Estado de Chiapas, cuyo terri
 
 XV. Municipios: A cualquiera de los municipios que establece el artículo 2 de la Constitución Local, que conforman el Estado de Chiapas;
 
-XVI. Niña, niño o adolescente migrante: cualquier persona migrante menor de 18 años de edad, nacional o extranjera;
+XVI. Niña, niño o adolescente migrante: cualquier persona migrante menor de 18 años de edad, nacional o extranjera;
 
-XVII. Niña, niño o adolescente migrante acompañado: cualquier persona migrante menor de dieciocho años de edad que se encuentra acompañada por la persona adulta que ejerce la patria potestad, la tenga bajo su guarda y custodia o por su tutora o tutor, o persona adulta bajo cuyos cuidados se encuentre habitualmente por costumbre;
+XVII. Niña, niño o adolescente migrante acompañado: cualquier persona migrante menor de dieciocho años de edad que se encuentra acompañada por la persona adulta que ejerce la patria potestad, la tenga bajo su guarda y custodia o por su tutora o tutor, o persona adulta bajo cuyos cuidados se encuentre habitualmente por costumbre;
 
-XVIII. Niña, niño o adolescente migrante no acompañado: cualquier persona migrante menor de 18 años de edad, nacional o extranjero, que no se encuentre acompañada por la persona adulta que ejerce la patria potestad, que la tenga bajo su guarda y custodia, por su tutora o tutor, o persona adulta bajo cuyos cuidados se encuentre habitualmente por costumbre;
+XVIII. Niña, niño o adolescente migrante no acompañado: cualquier persona migrante menor de 18 años de edad, nacional o extranjero, que no se encuentre acompañada por la persona adulta que ejerce la patria potestad, que la tenga bajo su guarda y custodia, por su tutora o tutor, o persona adulta bajo cuyos cuidados se encuentre habitualmente por costumbre;
 
-XIX. Personas en contexto de movilidad humana: A todas las personas migrantes con independencia de su situación migratoria, personas con necesidades de protección internacional que se encuentren en el territorio, así como, las personas migrantes chiapanecas dentro y fuera del Estado;
+XIX. Personas en contexto de movilidad humana: A todas las personas migrantes con independencia de su situación migratoria, personas con necesidades de protección internacional que se encuentren en el territorio, así como, las personas migrantes chiapanecas dentro y fuera del Estado;
 
-XX. Refugiado: A toda persona extranjera que se encuentre en territorio nacional y que sea reconocido como refugiado por las autoridades competentes, conforme a los tratados y convenios internacionales del que el Estado Mexicano sea parte y a la legislación aplicable;
+XX. Refugiado: A toda persona extranjera que se encuentre en territorio nacional y que sea reconocido como refugiado por las autoridades competentes, conforme a los tratados y convenios internacionales del que el Estado Mexicano sea parte y a la legislación aplicable;
 
 XXI. Reglamento: El Reglamento de la presente Ley;
 
-XXII. Secretaría: Secretaría de la Frontera Sur;
+XXII. Secretaría: Secretaría de la Frontera Sur;
 
-XXIII. Situación migratoria: A la hipótesis jurídica en la que se ubica un extranjero en función del cumplimiento o incumplimiento de las disposiciones migratorias para su internación y estancia en México. Se considera que el extranjero tiene situación migratoria regular cuando ha cumplido dichas disposiciones y que tiene situación migratoria irregular cuando haya incumplido con las mismas, de conformidad con las leyes palicables en la materia;
+XXIII. Situación migratoria: A la hipótesis jurídica en la que se ubica un extranjero en función del cumplimiento o incumplimiento de las disposiciones migratorias para su internación y estancia en México. Se considera que el extranjero tiene situación migratoria regular cuando ha cumplido dichas disposiciones y que tiene situación migratoria irregular cuando haya incumplido con las mismas, de conformidad con las leyes palicables en la materia;
 
-XXIV. Solicitante de asilo: A la persona extranjera que solicita a la Secretaría de Relaciones Exteriores, el otorgamiento de asilo político;
+XXIV. Solicitante de asilo: A la persona extranjera que solicita a la Secretaría de Relaciones Exteriores, el otorgamiento de asilo político;
 
-XXV. Solicitante de refugio: A la persona extranjera que solicita a la Secretaría de Gobernación el reconocimiento de la condición de refugiado en términos de la Ley sobre refugio, protección complementaria y asilo político.
+XXV. Solicitante de refugio: A la persona extranjera que solicita a la Secretaría de Gobernación el reconocimiento de la condición de refugiado en términos de la Ley sobre refugio, protección complementaria y asilo político.
 
 ###### Artículo 5.
 
@@ -413,8 +413,6 @@ I. Asesorar a la Secretaría para la elaboración e implementación de los plane
 
 II. Fomentar y facilitar la vinculación con actores relevantes en materia de movilidad humana;
 
-<
-
 III. Proponer, definir y fomentar planes y programas dirigidos a la integración de personas en contexto de movilidad humana en la sociedad chiapaneca;
 
 IV. Recomendar medidas para la protección de grupos en condiciones de vulnerabilidad, como niños, niñas y adolescentes, mujeres, personas indígenas, personas pertenecientes a la comunidad LGTBI+ y víctimas de trata, entre otros;
@@ -697,6 +695,6 @@ Artículo Séptimo.- Se derogan las disposiciones legales de igual o menor jerar
 
 El Ejecutivo del Estado dispondrá se publique, circule y se le dé el debido cumplimiento del presente Decreto.
 
-Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas a los 25 días del mes de junio del año dos mil veinticinco. D. P.C. LUIS IGNACIO AVENDAÑO BERMÚDEZ.- D. S. C. WENDY ARLET HERNÁNDEZ ICHIN.- Rúbricas.-
+Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas a los 25 días del mes de junio del año dos mil veinticinco. D. P.C. LUIS IGNACIO AVENDAÑO BERMÚDEZ.- D. S. C. WENDY ARLET HERNÁNDEZ ICHIN.- Rúbricas.-
 
 De conformidad con la fracción I del artículo 59 de la Constitución Política Local y para su observancia, promulgo el presente Decreto en la Residencia del Poder Ejecutivo del Estado, en la Ciudad de Tuxtla Gutiérrez, Chiapas; a los dos días del mes de julio del año dos mil veinticinco.- Óscar Eduardo Ramírez Aguilar, Gobernador del Estado de Chiapas.- Patricia del Carmen Conde Ruiz, Secretaria General de Gobierno y Mediación.- Rúbricas.

@@ -6,10 +6,12 @@ jurisdiction: Sonora
 last_reform: '2022-06-06'
 articles: 44
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/Fp6JqgpFG6AlkmU5tp7YdPfP_TM2iSL.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-06-06'
 ---
 
 # Ley de Protección Ciudadana contra los efectos nocivos del Tabaco
@@ -382,11 +384,11 @@ ARTÍCULO QUINTO.- La Secretaría de Salud Pública y los ayuntamientos deberán
 
 ARTÍCULO SEXTO.- Las inversiones que se requieran para el cabal cumplimiento de lo previsto por el artículo 10 de esta ley se llevarán a cabo de conformidad con lo que al efecto se establezca en el presupuesto de egresos del Gobierno del Estado.
 
-TRANSITORIO DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIOS DEL DECRETO 161
+**TRANSITORIOS DEL DECRETO 161**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -394,7 +396,7 @@ ARTÍCULO SEGUNDO.- Dentro de los noventa días siguientes a la publicación del
 
 ARTÍCULO TERCERO.- Dentro de los 60 días siguientes a la publicación de la normatividad indicada en el Transitorio Segundo, por medio del Ejecutivo Estatal, se colocarán contenedores en los espacios públicos de acuerdo con la suficiencia presupuestal que para tal efecto se tenga.
 
-TRANSITORIO DEL DECRETO 45
+**TRANSITORIO DEL DECRETO 45**
 
 ARTÍCULO ÚNICO. - El presente Decreto entrará en vigor el día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -410,7 +412,7 @@ DECRETO No. 161; B. O. No. 50, sección VI, de fecha 21 de diciembre de 2020, qu
 
 DECRETO No. 45; B. O. No. 45, sección II, de fecha 06 de junio de 2022, que reforman los artículos 1; 2; 10, párrafo tercero; 16, fracciones VIII y IX; y se adicionan un párrafo tercero al artículo 5 y los artículos 9 BIS, 9 BIS 1, 9 BIS 2, 9 BIS 3, 9 BIS 4, 9 BIS 5, 9 BIS 6, 9 BIS 7 y 9 BIS 8, un párrafo segundo al artículo 11, las fracciones X, XI, XII, XIII y XIV al artículo 16 y una fracción IV BIS al artículo 17.
 
-Í N D I C E
+ÍNDICE
 
 LEY DE PROTECCIÓN CIUDADANA CONTRA LOS EFECTOS NOCIVOS DEL TABACO………7
 

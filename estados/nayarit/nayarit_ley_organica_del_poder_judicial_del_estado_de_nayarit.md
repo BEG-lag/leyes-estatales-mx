@@ -380,7 +380,7 @@ Las Magistradas o Magistrados que concluyan su encargo en los términos de las f
 
 Las Magistradas o Magistrados que concluyan antes de cumplir el periodo de nueve años para el que fueron electos, tendrán derecho a la remuneración a que se refiere el párrafo anterior de manera proporcional al tiempo de su desempeño.
 
-Las Magistradas o Magistrados no podrán dentro del periodo de un año, plazo en que disfrutarán de un haber por retiro, actuar como patronos, abogados, abogadas o representantes en cualquier proceso ante los órganos del Poder Judicial del Estado, a excepción de la defensa de causas propias, de su cónyuge, concubina o concubinario, ascendientes, descendientes y colaterales hasta el cuarto grado. De no cumplir con esta disposición, se suspenderá́ el haber de retiro o en su caso serán acreedores a la sanción que corresponda.
+Las Magistradas o Magistrados no podrán dentro del periodo de un año, plazo en que disfrutarán de un haber por retiro, actuar como patronos, abogados, abogadas o representantes en cualquier proceso ante los órganos del Poder Judicial del Estado, a excepción de la defensa de causas propias, de su cónyuge, concubina o concubinario, ascendientes, descendientes y colaterales hasta el cuarto grado. De no cumplir con esta disposición, se suspenderá el haber de retiro o en su caso serán acreedores a la sanción que corresponda.
 
 #### CAPÍTULO V · DE LA SECRETARÍA GENERAL DE ACUERDOS
 
@@ -690,7 +690,7 @@ VIII. Por responsabilidad en los términos de esta Ley y de la Constitución Pol
 
 Las Juezas y Jueces de primera instancia del Estado, gozarán de independencia en el ejercicio de sus atribuciones y percibirán una remuneración adecuada e irrenunciable, la cual no podrá ser mayor a la establecida para la persona titular del Poder Ejecutivo del Estado, así como de la persona titular de la Presidencia de la República en el presupuesto correspondiente y no será disminuida durante su encargo.
 
-Las Juezas o Jueces no podrán dentro del periodo de un año, plazo en que disfrutarán de un haber por retiro equivalente a un año de remuneración que tenga asignada al momento de su conclusión, actuar como patronos, abogados, abogadas o representantes en cualquier proceso ante los órganos del Poder Judicial del Estado, a excepción de la defensa de causas propias, de su cónyuge, concubina o concubinario, ascendientes, descendientes y colaterales hasta el cuarto grado. De no cumplir con esta disposición, se suspenderá́ el haber de retiro o en su caso serán acreedores a la sanción que corresponda.
+Las Juezas o Jueces no podrán dentro del periodo de un año, plazo en que disfrutarán de un haber por retiro equivalente a un año de remuneración que tenga asignada al momento de su conclusión, actuar como patronos, abogados, abogadas o representantes en cualquier proceso ante los órganos del Poder Judicial del Estado, a excepción de la defensa de causas propias, de su cónyuge, concubina o concubinario, ascendientes, descendientes y colaterales hasta el cuarto grado. De no cumplir con esta disposición, se suspenderá el haber de retiro o en su caso serán acreedores a la sanción que corresponda.
 
 Las Juezas o Jueces que concluyan su encargo en los términos de las fracciones IV y VII del artículo anterior tendrán derecho a recibir un haber único al equivalente a un año de la remuneración asignada al momento de su conclusión.
 

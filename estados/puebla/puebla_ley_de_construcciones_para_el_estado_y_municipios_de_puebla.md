@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-08-15'
 ---
 
 # Ley de Construcciones para el Estado y Municipios de Puebla
@@ -448,13 +449,13 @@ a) Conjuntos habitacionales, hospitales, clínicas, centros de salud, edificacio
 
 b) Las edificaciones ubicadas en zonas del Patrimonio Histórico, Artístico y/o Arqueológico del Municipio, según lo determine la o el Corresponsable en Restauración, que se encuentren marcadas en los PMDU vigentes, las declaradas por los gobiernos Municipales, Estatal y/o Federal, así como las que se encuentren en las fichas de catálogo correspondientes, en el polígono del Centro Histórico, Pueblo Mágico o en áreas de conservación del patrimonio.
 
-c) El resto de las edificaciones que tengan más de 1,000 m construidos, o más de 15 m de altura sobre el nivel medio de banqueta, así como los inmuebles de más de cinco niveles de piso terminado, con capacidad para más de 125 concurrentes en locales cerrados o más de 400 concurrentes en locales abiertos.
+c) El resto de las edificaciones que tengan más de 1,000 m² construidos, o más de 15 m de altura sobre el nivel medio de banqueta, así como los inmuebles de más de cinco niveles de piso terminado, con capacidad para más de 125 concurrentes en locales cerrados o más de 400 concurrentes en locales abiertos.
 
 III. CORRESPONSABLES EN INSTALACIONES, para los siguientes casos:
 
 a) Corresponsables en instalaciones hidráulicas, sanitarias y gas. en los conjuntos habitacionales mayores de cinco niveles o de más de diez viviendas con una sola red de distribución hidráulica y sanitaria, o gas, baños públicos, lavanderías, tintorerías, lavado y lubricación de vehículos, hospitales, clínicas y centros de salud; instalaciones para exhibiciones; crematorios; aeropuertos; centrales telegráficas y telefónicas; estaciones de radio y televisión; estudios cinematográficos, bancos, edificios públicos, iglesias, industria pesada y mediana; plantas, estaciones y subestaciones, cárcamos y bombas; circos y ferias, de cualquier magnitud e instalaciones deportivas, así como todas las redes de conexión y distribución de agua potable, así como todo tipo de drenajes, incluyendo pluviales y alcantarillados, en obras de públicas y privadas.
 
-b) Corresponsables en instalaciones eléctricas. Las edificaciones que tengan más de 1,000 mo más de 12 m de altura sobre el nivel medio de banqueta o más de 250 concurrentes; así como Conjuntos Habitacionales de más de 10 viviendas y/o unidades plurifamiliares de más de 6 viviendas, edificio de oficinas, hospitales, clínicas y centros de salud, instalaciones para exhibiciones, crematorios, aeropuertos, centrales telegráficas, telefónicas y de comunicación, estaciones de radio y televisión, estaciones repetidoras de comunicación celular y/o inalámbrica, estudios cinematográficos, industria pesada y mediana; plantas, estaciones y subestaciones eléctricas; estaciones de bombeo, albercas con iluminación subacuática, circos, ferias de cualquier magnitud, estaciones de servicio para el expendio de combustible y carburantes, estaciones de transferencia de basura, hoteles, auditorios, centros de espectáculos, parques, plazas y alumbrado público en cualquier modalidad.
+b) Corresponsables en instalaciones eléctricas. Las edificaciones que tengan más de 1,000 m² o más de 12 m de altura sobre el nivel medio de banqueta o más de 250 concurrentes; así como Conjuntos Habitacionales de más de 10 viviendas y/o unidades plurifamiliares de más de 6 viviendas, edificio de oficinas, hospitales, clínicas y centros de salud, instalaciones para exhibiciones, crematorios, aeropuertos, centrales telegráficas, telefónicas y de comunicación, estaciones de radio y televisión, estaciones repetidoras de comunicación celular y/o inalámbrica, estudios cinematográficos, industria pesada y mediana; plantas, estaciones y subestaciones eléctricas; estaciones de bombeo, albercas con iluminación subacuática, circos, ferias de cualquier magnitud, estaciones de servicio para el expendio de combustible y carburantes, estaciones de transferencia de basura, hoteles, auditorios, centros de espectáculos, parques, plazas y alumbrado público en cualquier modalidad.
 
 c) Corresponsables en instalaciones mecánicas. En toda edificación que cuente con elevadores de pasajeros, de carga, industriales, residenciales o con escaleras o rampas electromecánicas, compresores, equipos de combustión, subestaciones, acondicionamiento de aire, instalaciones de gas y demás afines.
 
@@ -776,7 +777,7 @@ La autoridad encargada de resolver el recurso podrá confirmar, modificar o revo
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE CONSTRUCCIONES PARA EL ESTADO Y MUNICIPIOS DE PUEBLA; publicado en el Periódico Oficial del Estado, el miércoles 21 de febrero de 2024, Número 14, Sexta Sección, Tomo DLXXXVI). PRIMERO. La presente Ley entrará en vigor a los 180 días hábiles contados a partir de su publicación en el Periódico Oficial del Estado. SEGUNDO. Se abroga la Ley de Construcciones del Estado de Puebla, publicada en el Periódico Oficial del Estado el día 18 de junio de 1935.
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE CONSTRUCCIONES PARA EL ESTADO Y MUNICIPIOS DE PUEBLA; publicado en el Periódico Oficial del Estado, el miércoles 21 de febrero de 2024, Número 14, Sexta Sección, Tomo DLXXXVI). PRIMERO. La presente Ley entrará en vigor a los 180 días hábiles contados a partir de su publicación en el Periódico Oficial del Estado. SEGUNDO. Se abroga la Ley de Construcciones del Estado de Puebla, publicada en el Periódico Oficial del Estado el día 18 de junio de 1935.**
 
 TERCERO. Los Ayuntamientos tendrán un plazo de 180 días naturales contados a partir de la entrada en vigor de la presente Ley para realizar las adecuaciones normativas a sus ordenamientos municipales.
 
@@ -786,7 +787,7 @@ Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma los artículos 13 y 15 de la Ley de Construcciones para el Estado y Municipios de Puebla; publicado en el Periódico Oficial del Estado, el jueves 15 de agosto de 2024, Número 11, Sexta Sección, Tomo DXCII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma los artículos 13 y 15 de la Ley de Construcciones para el Estado y Municipios de Puebla; publicado en el Periódico Oficial del Estado, el jueves 15 de agosto de 2024, Número 11, Sexta Sección, Tomo DXCII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-06-01'
 ---
 
 # Reglamento de Servicios Bibliotecarios del Centro Regional de Formación Docente e Investigación Educativa del Estado de Tamaulipas

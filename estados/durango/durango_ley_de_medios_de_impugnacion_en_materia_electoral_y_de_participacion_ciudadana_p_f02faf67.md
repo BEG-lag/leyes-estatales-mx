@@ -3,13 +3,14 @@ title: Ley de Medios de Impugnación en Materia Electoral y de Participación Ci
 slug: durango_ley_de_medios_de_impugnacion_en_materia_electoral_y_de_participacion_ciudadana_p_f02faf67
 kind: ley
 jurisdiction: Durango
-last_reform: '2023-08-01'
+last_reform: '2023-08-13'
 articles: 79
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20MEDIOS%20DE%20IMPUGNACION%20EN%20MATERIA%20ELECTORAL.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2023-08-01'
 ---
 
 # Ley de Medios de Impugnación en Materia Electoral y de Participación Ciudadana para el Estado de Durango
@@ -53,8 +54,6 @@ audit_date: '2026-12-19'
 I. Congreso: Al Congreso del Estado de Durango;
 
 *FRACCIÓN REFORMADA POR DEC. 172 P. O. 57 DE FECHA 17 DE JULIO DE 2014*
-
-.
 
 II. Consejo General: Al Consejo General del Instituto Electoral y de Participación Ciudadana del Estado de Durango;
 
@@ -892,15 +891,15 @@ II. Derogado.
 
 III. Derogado.
 
-IV. Considere que se violó su derecho político-electoral de ser votada o votado cuando, habiendo sido la persona propuesta por un partido político, le sea negado indebidamente su registro a la candidatura a un cargo de elección popular. En los procesos electorales estatales, si también el partido político interpuso el juicio electoral, por la negativa del mismo registro, el Consejo General, remitirá́ el expediente para que sea resuelto por el Tribunal Electoral, junto con el juicio promovido por la o el ciudadano;
+IV. Considere que se violó su derecho político-electoral de ser votada o votado cuando, habiendo sido la persona propuesta por un partido político, le sea negado indebidamente su registro a la candidatura a un cargo de elección popular. En los procesos electorales estatales, si también el partido político interpuso el juicio electoral, por la negativa del mismo registro, el Consejo General, remitirá el expediente para que sea resuelto por el Tribunal Electoral, junto con el juicio promovido por la o el ciudadano;
 
 V. Habiéndose asociado con otras ciudadanas o ciudadanos para tomar parte en forma pacífica en asuntos políticos, conforme a lo dispuesto por la ley, consideren que se les negó indebidamente su registro como partido político o agrupación política;
 
 VI. Considere que un acto o resolución de la autoridad es violatorio de cualquier otro de los derechos político-electorales a que se refiere el artículo anterior;
 
-VII. Cuando consideren que el partido político con registro estatal, a través de sus dirigencias u órganos de dirección, violaron sus derechos político-electorales de participar en el proceso interno de selección o postulación de candidaturas a un cargo de elección popular, por transgresión a las normas de los Estatutos del mismo partido o del convenio de coalición;
+VII. Cuando consideren que el partido político con registro estatal, a través de sus dirigencias u órganos de dirección, violaron sus derechos político-electorales de participar en el proceso interno de selección o postulación de candidaturas a un cargo de elección popular, por transgresión a las normas de los Estatutos del mismo partido o del convenio de coalición;
 
-VIII. Considere que los actos o resoluciones del partido político con registro estatal al que está afiliado violan alguno de sus derechos político-electorales. Lo anterior es aplicable a las precandidaturas y las candidaturas a cargos de elección popular aun cuando no estén afiliados al partido señalado como responsable.
+VIII. Considere que los actos o resoluciones del partido político con registro estatal al que está afiliado violan alguno de sus derechos político-electorales. Lo anterior es aplicable a las precandidaturas y las candidaturas a cargos de elección popular aun cuando no estén afiliados al partido señalado como responsable.
 
 IX. Cuando el Instituto declare la procedencia o improcedencia del plebiscito o del referéndum.
 
@@ -922,11 +921,11 @@ XIII. Todos los demás actos de los órganos del Instituto en materia de partici
 
 XIV. Cualquier otro acto u omisión que afecte los derechos fundamentales de carácter político-electoral.
 
-2\. El juicio solo será procedente cuando la parte actora haya agotado todas las instancias previas y realizado las gestiones realizadas para estar en condiciones de ejercer el derecho político-electoral presuntamente violado, en la forma y en los plazos que las leyes establezcan para tal efecto.
+2\. El juicio solo será procedente cuando la parte actora haya agotado todas las instancias previas y realizado las gestiones realizadas para estar en condiciones de ejercer el derecho político-electoral presuntamente violado, en la forma y en los plazos que las leyes establezcan para tal efecto.
 
-3\. Los actos o resoluciones que violen el derecho político-electoral de votar de la ciudadanía sólo se impugnará a través del medio de impugnación correspondiente previsto en la Ley General del Sistema de Medios de Impugnación en Materia Electoral, a menos de que los órganos del Instituto expidan el documento oficial mediante el cual la ciudadanía electora duranguense ejerzan su derecho a votar en las elecciones locales, en cuyo caso los actos o resoluciones del Instituto podrán ser impugnadas conforme a este artículo.
+3\. Los actos o resoluciones que violen el derecho político-electoral de votar de la ciudadanía sólo se impugnará a través del medio de impugnación correspondiente previsto en la Ley General del Sistema de Medios de Impugnación en Materia Electoral, a menos de que los órganos del Instituto expidan el documento oficial mediante el cual la ciudadanía electora duranguense ejerzan su derecho a votar en las elecciones locales, en cuyo caso los actos o resoluciones del Instituto podrán ser impugnadas conforme a este artículo.
 
-4\. En los casos previstos en las fracciones VII y VIII del párrafo 1 de este artículo, la parte quejosa deberá́ haber agotado previamente las instancias de solución de conflictos previstas en las normas internas del partido con registro local de que se trate, salvo que los órganos partidistas competentes no estuvieren integrados e instalados con antelación a los hechos litigiosos, o dichos órganos incurran en violaciones graves de procedimiento que dejen sin defensa a la parte quejosa.
+4\. En los casos previstos en las fracciones VII y VIII del párrafo 1 de este artículo, la parte quejosa deberá haber agotado previamente las instancias de solución de conflictos previstas en las normas internas del partido con registro local de que se trate, salvo que los órganos partidistas competentes no estuvieren integrados e instalados con antelación a los hechos litigiosos, o dichos órganos incurran en violaciones graves de procedimiento que dejen sin defensa a la parte quejosa.
 
 *REFORMADO POR DEC. 408 P.O. 16 EXT. DEL 1 DE AGOSTO DE 2023.*
 
@@ -1088,13 +1087,11 @@ DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTE.- DIP. JOSÉ GABRIEL RODRÍGUEZ
 
 DECRETO 190, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 40, DE FECHA 16/11/2008.
 
-\-----------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 288, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 49 DE FECHA 18 DE JUNIO DE 2009
 
 SE REFORMAN LOS PÁRRAFOS 2, 3 Y 4 DEL ARTÍCULO 2; A LA FRACCIÓN IV DEL PÁRRAFO 1 DEL ARTÍCULO 19; AL INCISO E) DE LA FRACCIÓN I E, INCISO E) FRACCIÓN II DEL PÁRRAFO 1 DEL ARTÍCULO 38; Y PÁRRAFO 1 DEL ARTÍCULO 75.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
 
@@ -1105,8 +1102,6 @@ El Ciudadano Gobernador Constitucional del Estado, dispondrá se publique, circu
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (11) once días del mes de junio del año 2009 (dos mil nueve).
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTA.- DIP. JUAN MORENO ESPINOZA, SECRETARIO.- DIP. MA. DE LOURDES BAYONA CALDERÓN, SECRETARIA.- RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 172, LXVI LEGISLATURA, PERIÓDICO OFICIAL No. 57 DE FECHA 17 DE JULIO DE 2014.
 
@@ -1126,8 +1121,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. EUSEBIO CEPEDA SOLÍS, PRESIDENTE; DIP. ANAVEL FERNÁNDEZ MARTÍNEZ, SECRETARIA; DIP. FELIPE MERAZ SILVA, SECRETARIO. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 618, LXVI LEGISLATURA, PERIÓDICO OFICIAL No. 76 DE FECHA 22 DE SEPTIEMBRE DE 2016.
 
 **ARTÍCULOS TRANSITORIOS**
@@ -1141,8 +1134,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará, y dispondrá se pu
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (25) veinticinco días del mes agosto del año (2016) dos mil dieciséis.
 
 DIP. ARTURO KAMPFNER DÍAZ, PRESIDENTE; DIP. MARCO AURELIO ROSALES SARACCO, SECRETARIO; DIP. ISRAEL SOTO PEÑA, SECRETARIO.
-
-\----------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 112, LXVI LEGISLATURA, PERIODICO OFICIAL No. 23 DE FECHA 19 DE MARZO DE 2017.
 
@@ -1164,13 +1155,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GINA GERARDINA CAMPUZANO GONZÁLEZ, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. MAR GRECIA OLIVA GUERRERO, SECRETARIA; RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 172, LXVI LEGISLATURA, PERIODICO OFICIAL No. 52 BIS DE FECHA 29 DE JUNIO DE 2017.
 
 ARTÍCULO ÚNICO.- Se reforman el artículo 41, párrafo 1, fracción II, y el artículo 59, párrafo 1, ambos de la Ley de Medios de Impugnación en Materia Electoral y de Participación Ciudadana para el Estado de Durango, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -1181,8 +1170,6 @@ El ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (31) treinta y un días del mes de mayo de (2017) dos mil diecisiete.
 
 DIP. GINA GERARDINA CAMPUZANO GONZÁLEZ, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. MAR GRECIA OLIVA GUERRERO, SECRETARIA; RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 408, LXIX LEGISLATURA, PERIODICO OFICIAL No. 16 EXT. DE FECHA 1 DE AGOSTO DE 2023.
 
@@ -1200,8 +1187,4 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MARISOL CARRILLO QUIROGA VICEPRESIDENTA. DIP. ROSA MARÍA TRIANA MARTÍNEZ. SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\----------------------------------------------------------------------------------------------------------------------------------------
-
 *FE DE ERRATAS AL CONTENIDO DE LOS ARTÍCULOS 10, 11, 36 Y 48 CORRESPONDIENTE AL DECRETO 408, LXIX LEGISLATURA, PERIODICO OFICIAL No. 65 DE FECHA 13 DE AGOSTO DE 2023.*
-
-\----------------------------------------------------------------------------------------------------------------------------------------

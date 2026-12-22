@@ -8,8 +8,9 @@ articles: 153
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Educacion_05septiembre2026.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2020-11-25'
 ---
 
 # Ley de Educación del Estado de Colima
@@ -1382,7 +1383,7 @@ Atención prioritaria de escuelas públicas en zonas urbanas marginadas, rurales
 
 2\. En materia de inclusión se realizarán acciones, de manera gradual, orientadas a identificar, prevenir y reducir las barreras que limitan el acceso, permanencia, participación y aprendizaje de todos los educandos que mejoren las condiciones para la infraestructura educativa.
 
-3\. A partir de los programas que emita la Federación, se garantizará la existencia de baños y de agua potable para consumo humano con suministro continuo en cada inmueble de uso escolar público conforme a los lineamientos que emita la Secretaría de Salud en coordinación con la autoridad educativa federal, así como de espacios para la activación física, la recreación, la práctica del deporte y la educación física.
+3\. A partir de los programas que emita la Federación, se garantizará la existencia de baños y de agua potable para consumo humano con suministro continuo en cada inmueble de uso escolar público conforme a los lineamientos que emita la Secretaría de Salud en coordinación con la autoridad educativa federal, así como de espacios para la activación física, la recreación, la práctica del deporte y la educación física.
 
 ###### Artículo 102.
 
@@ -1394,7 +1395,7 @@ Instancia estatal para ejercer las atribuciones en materia de infraestructura f�
 
 Planeación financiera y administrativa para la infraestructura física educativa
 
-1\. La autoridad educativa estatal, en el ámbito de su respectiva competencia, deberá́ desarrollar la planeación financiera y administrativa que contribuya a optimizar los recursos en materia de espacios educativos públicos al servicio del Sistema Educativo Estatal, realizando las previsiones necesarias para que los recursos económicos destinados para ese efecto, sean prioritarios y oportunos, y las respectivas obligaciones se atiendan de manera gradual y progresiva, de acuerdo con la disponibilidad presupuestal.
+1\. La autoridad educativa estatal, en el ámbito de su respectiva competencia, deberá desarrollar la planeación financiera y administrativa que contribuya a optimizar los recursos en materia de espacios educativos públicos al servicio del Sistema Educativo Estatal, realizando las previsiones necesarias para que los recursos económicos destinados para ese efecto, sean prioritarios y oportunos, y las respectivas obligaciones se atiendan de manera gradual y progresiva, de acuerdo con la disponibilidad presupuestal.
 
 2\. Asimismo, promoverán mecanismos para acceder a fuentes alternas de financiamiento conforme lo establezcan las disposiciones aplicables.
 
@@ -2222,9 +2223,9 @@ Procedimiento de las acciones de vigilancia
 
 Recurso administrativo
 
-1\. En contra de las resoluciones emitidas por la autoridad educativa estatal en materia de autorización y reconocimiento de validez oficial de estudios y los trámites y procedimientos relacionados con los mismos, con fundamento en las disposiciones de esta la Ley General de Educación, esta Ley y las normas que de ella deriven, el afectado podrá́ optar entre interponer el recurso de revisión o acudir a la autoridad jurisdiccional que corresponda.
+1\. En contra de las resoluciones emitidas por la autoridad educativa estatal en materia de autorización y reconocimiento de validez oficial de estudios y los trámites y procedimientos relacionados con los mismos, con fundamento en las disposiciones de esta la Ley General de Educación, esta Ley y las normas que de ella deriven, el afectado podrá optar entre interponer el recurso de revisión o acudir a la autoridad jurisdiccional que corresponda.
 
-2\. También podrá́ interponerse el recurso cuando la autoridad educativa estatal no dé respuesta en un plazo de sesenta días hábiles siguientes a la presentación de las solicitudes de autorización o de reconocimiento de validez oficial de estudios.
+2\. También podrá interponerse el recurso cuando la autoridad educativa estatal no dé respuesta en un plazo de sesenta días hábiles siguientes a la presentación de las solicitudes de autorización o de reconocimiento de validez oficial de estudios.
 
 ###### Artículo 153.
 
@@ -2244,7 +2245,7 @@ Los procedimientos y trámites que se iniciaron con anterioridad a la entrada en
 
 Cuarto. Hasta en tanto la autoridad educativa federal no emita los lineamientos para la operación de las Cooperativas Escolares, los Establecimientos Escolares de Consumo seguirán operando con sujeción al Reglamento que rige el funcionamiento de los Establecimientos Escolares de Consumo, y demás disposiciones aplicables.
 
-Quinto. Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo a la disponibilidad presupuestaria que se apruebe para tal fin al sector educativo en el ejercicio fiscal de que se trate, lo cual se llevará a cabo de manera progresiva con el objeto de cumplir con las obligaciones que tendrán a su cargo las autoridades competentes.
+Quinto. Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto se realizarán con cargo a la disponibilidad presupuestaria que se apruebe para tal fin al sector educativo en el ejercicio fiscal de que se trate, lo cual se llevará a cabo de manera progresiva con el objeto de cumplir con las obligaciones que tendrán a su cargo las autoridades competentes.
 
 Sexto. El sistema integral de formación, capacitación y actualización del Estado de Colima, previsto en el artículo 91 de este Decreto, deberá implementarse antes del 31 de diciembre de 2020.
 

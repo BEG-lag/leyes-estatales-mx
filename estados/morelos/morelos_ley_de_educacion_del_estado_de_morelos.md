@@ -6,9 +6,10 @@ jurisdiction: Morelos
 last_reform: '2026-12-09'
 articles: 226
 source: https://marcojuridico.morelos.gob.mx/documentos/2840/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2026-12-09'
 ---
@@ -123,7 +124,7 @@ XXXI. Seguridad Escolar, se entenderá como el conjunto de condiciones, medidas 
 
 *REFORMA VIGENTE: - Se adicionan las fracciones XXX y XXXI del artículo 5 del presente ordenamiento, por artículo ÚNICO dispositivo del Decreto número 1869, publicado en el Periódico Oficial “Tierra y Libertad”, número 6309, de fecha 2024/05/15. Vigencia: 2024/05/16. Antes decía: ARTÍCULO 5. …*
 
-I. a la XXIX. …
+*I. a la XXIX. …*
 
 ###### ARTÍCULO 6.
 
@@ -273,15 +274,15 @@ XX. Promover el derecho a la movilidad gratuita y segura de las niñas, niños, 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforman las fracciones XVII, XVIII y XIX, y se adiciona la fracción XX, por ARTÍCULO ÚNICO del Decreto No. 1354, publicado en el Periódico Oficial “Tierra y Libertad”, número 6611, de fecha 2026/10/07. Vigencia: 2026/10/08. Antes decía: ARTÍCULO \*13. …*
+*REFORMA VIGENTE.- Se reforman las fracciones XVII, XVIII y XIX, y se adiciona la fracción XX, por ARTÍCULO ÚNICO del Decreto No. 1354, publicado en el Periódico Oficial “Tierra y Libertad”, número 6611, de fecha 2026/10/07. Vigencia: 2026/10/08. Antes decía: ARTÍCULO 13. …*
 
-I. a la XVI. …
+*I. a la XVI. …*
 
-XVII. Proporcionar a los educandos los libros de texto gratuitos y materiales educativos impresos o en formatos digitales para la educación básica, garantizando su distribución, y
+*XVII. Proporcionar a los educandos los libros de texto gratuitos y materiales educativos impresos o en formatos digitales para la educación básica, garantizando su distribución, y*
 
-XVIII. Fomentar programas que coadyuven a la mejora de la educación para alcanzar su excelencia, así como la seguridad escolar y la sana convivencia.
+*XVIII. Fomentar programas que coadyuven a la mejora de la educación para alcanzar su excelencia, así como la seguridad escolar y la sana convivencia.*
 
-XIX. Garantizar que los hablantes de lenguas originarias, tengan acceso a la educación obligatoria en su propia lengua y español.
+*XIX. Garantizar que los hablantes de lenguas originarias, tengan acceso a la educación obligatoria en su propia lengua y español.*
 
 *REFORMA VIGENTE.- Se adiciona la fracción XIX por artículo PRIMERO dispositivo del Decreto No. 552, publicado en el Periódico Oficial “Tierra y Libertad”, número 6484 Alcance, de fecha 2025/10/29. Vigencia: al inicio del ciclo escolar inmediato a su publicación.*
 
@@ -289,11 +290,11 @@ XIX. Garantizar que los hablantes de lenguas originarias, tengan acceso a la edu
 
 *REFORMA VIGENTE: - Se reforma la fracción IV del artículo 13 del presente ordenamiento, por artículo ÚNICO dispositivo del Decreto número 1869, publicado en el Periódico Oficial “Tierra y Libertad”, número 6309, de fecha 2024/05/15. Vigencia: 2024/05/16. Antes decía: ARTÍCULO 13. …*
 
-I. a la III. …
+*I. a la III. …*
 
-IV. Establecer protocolos de actuación y protección de las víctimas de acoso, hostigamiento, abuso sexual o violación dentro de los planteles Educativos para garantizar la seguridad física, emocional y académica de la víctima y evitar la deserción escolar provocada por estos supuestos;
+*IV. Establecer protocolos de actuación y protección de las víctimas de acoso, hostigamiento, abuso sexual o violación dentro de los planteles Educativos para garantizar la seguridad física, emocional y académica de la víctima y evitar la deserción escolar provocada por estos supuestos;*
 
-V. a la XVII. …
+*V. a la XVII. …*
 
 *REFORMA VIGENTE.- Adicionadas las fracciones V y VI, recorriéndose en su orden las subsecuentes por artículo primero del Decreto No. 144, publicado en el Periódico Oficial “Tierra y Libertad” No. 6051 de fecha 2022/03/09. Vigencia: 2022/03/10.*
 
@@ -333,19 +334,19 @@ VII. Fortalecer una cultura ambiental que fomente el cuidado y respeto de la nat
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se adiciona la fracción VII por ARTÍCULO ÚNICO del Decreto No. 554, publicado en el Periódico Oficial “Tierra y Libertad”, número 6484 Alcance, de fecha 2025/10/29. Vigencia: 2025/10/30. Antes decía: ARTÍCULO \*16. …*
+*REFORMA VIGENTE.- Se adiciona la fracción VII por ARTÍCULO ÚNICO del Decreto No. 554, publicado en el Periódico Oficial “Tierra y Libertad”, número 6484 Alcance, de fecha 2025/10/29. Vigencia: 2025/10/30. Antes decía: ARTÍCULO 16. …*
 
-I. a la V. …
+*I. a la V. …*
 
-VI. Alentar la construcción de relaciones sociales, económicas y culturales con base en el respeto de los derechos humanos.
+*VI. Alentar la construcción de relaciones sociales, económicas y culturales con base en el respeto de los derechos humanos.*
 
 *REFORMA VIGENTE: - Se reforma la fracción V del artículo 16 del presente ordenamiento, por artículo ÚNICO dispositivo del Decreto número 1869, publicado en el Periódico Oficial “Tierra y Libertad”, número 6309, de fecha 2024/05/15. Vigencia: 2024/05/16. Antes decía: ARTÍCULO 16. …*
 
-I. a la IV. …
+*I. a la IV. …*
 
-V. Combatir las causas de discriminación y violencia en las diferentes regiones del Estado, especialmente la que se ejerce contra la niñez, las mujeres y por razones de preferencias sexuales; así como el fomento de una cultura de igualdad y eliminación de estereotipos de género, y
+*V. Combatir las causas de discriminación y violencia en las diferentes regiones del Estado, especialmente la que se ejerce contra la niñez, las mujeres y por razones de preferencias sexuales; así como el fomento de una cultura de igualdad y eliminación de estereotipos de género, y*
 
-VI. …
+*VI. …*
 
 ###### ARTÍCULO 17.
 
@@ -367,11 +368,11 @@ VI. El respeto y conservación del patrimonio cultural e histórico, así como d
 
 *REFORMA VIGENTE.- Se reforma la fracción V por ARTÍCULO ÚNICO del Decreto No. 554, publicado en el Periódico Oficial “Tierra y Libertad”, número 6484 Alcance, de fecha 2025/10/29. Vigencia: 2025/10/30. Antes decía: ARTÍCULO 17. …*
 
-I. a la IV. …
+*I. a la IV. …*
 
-V. El respeto y cuidado al medio ambiente, con la constante orientación hacia la sostenibilidad, con el fin de comprender y asimilar la interrelación con la naturaleza y de los temas sociales, ambientales y económicos, así como su responsabilidad para la ejecución de acciones que garanticen su preservación y promuevan estilos de vida sostenibles, y
+*V. El respeto y cuidado al medio ambiente, con la constante orientación hacia la sostenibilidad, con el fin de comprender y asimilar la interrelación con la naturaleza y de los temas sociales, ambientales y económicos, así como su responsabilidad para la ejecución de acciones que garanticen su preservación y promuevan estilos de vida sostenibles, y*
 
-VI. …
+*VI. …*
 
 #### CAPÍTULO II · DE LOS FINES DE LA EDUCACIÓN
 
@@ -423,31 +424,31 @@ XXI. Todos aquellos que contribuyan al bienestar y desarrollo del país y el Est
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se adiciona la fracción XIX recorriéndose en su orden las subsecuentes fracciones, por ARTÍCULO ÚNICO del Decreto No. 1094, publicado en el Periódico Oficial “Tierra y Libertad”, número 6576, de fecha 2026/07/01. Vigencia: 2026/07/02. Antes decía: ARTÍCULO \*18. La educación que imparta el Estado a través de los Organismos Descentralizados con apoyo de los subsistemas de Nivel Básico, Medio Superior y Superior, sujetos a la rectoría del Estado, y aquellas instituciones de sostenimiento particular con Reconocimiento de Validez Oficial de Estudios, persigue los siguientes fines:*
+*REFORMA VIGENTE.- Se adiciona la fracción XIX recorriéndose en su orden las subsecuentes fracciones, por ARTÍCULO ÚNICO del Decreto No. 1094, publicado en el Periódico Oficial “Tierra y Libertad”, número 6576, de fecha 2026/07/01. Vigencia: 2026/07/02. Antes decía: ARTÍCULO 18. La educación que imparta el Estado a través de los Organismos Descentralizados con apoyo de los subsistemas de Nivel Básico, Medio Superior y Superior, sujetos a la rectoría del Estado, y aquellas instituciones de sostenimiento particular con Reconocimiento de Validez Oficial de Estudios, persigue los siguientes fines:*
 
-I. a la XVIII. …
+*I. a la XVIII. …*
 
-XIX. Fomentar el cuidado de la naturaleza, los seres sintientes, así como de las condiciones ecosistémicas que sustentan la vida de los seres vivos, respetando su derecho a vivir de manera digna; y
+*XIX. Fomentar el cuidado de la naturaleza, los seres sintientes, así como de las condiciones ecosistémicas que sustentan la vida de los seres vivos, respetando su derecho a vivir de manera digna; y*
 
-XX. Todos aquellos que contribuyan al bienestar y desarrollo del país y el Estado.
+*XX. Todos aquellos que contribuyan al bienestar y desarrollo del país y el Estado.*
 
-*REFORMA VIGENTE.- Se reforma la fracción X y se adiciona una fracción XIX, recorriendo la vigente XIX para ser XX, por ARTÍCULO ÚNICO del Decreto No. 554, publicado en el Periódico Oficial “Tierra y Libertad”, número 6484 Alcance, de fecha 2025/10/29. Vigencia: 2025/10/30. Antes decía: ARTÍCULO \*18. …*
+*REFORMA VIGENTE.- Se reforma la fracción X y se adiciona una fracción XIX, recorriendo la vigente XIX para ser XX, por ARTÍCULO ÚNICO del Decreto No. 554, publicado en el Periódico Oficial “Tierra y Libertad”, número 6484 Alcance, de fecha 2025/10/29. Vigencia: 2025/10/30. Antes decía: ARTÍCULO 18. …*
 
-I. a la IX. …
+*I. a la IX. …*
 
-X. Inculcar la educación ambiental en las niñas, niños, adolescentes y jóvenes para desarrollar la conciencia ambiental, a nivel individual y la cultura ambiental, a nivel comunitario, mediante la enseñanza de los conceptos y principios fundamentales de la ciencia ambiental, la ética ambiental, el desarrollo sostenible, la prevención del cambio climático, así como de la valoración de la protección y conservación del medio ambiente y la responsabilidad individual y social de adoptar medidas adecuadas, como elementos básicos para entender las causas, consecuencias y posibles soluciones de los problemas ambientales y lograr el desenvolvimiento armónico e integral del individuo y la sociedad, proporcionando los elementos básicos de protección civil, mitigación y adaptación ante los efectos que representa el cambio climático y otros fenómenos naturales;
+*X. Inculcar la educación ambiental en las niñas, niños, adolescentes y jóvenes para desarrollar la conciencia ambiental, a nivel individual y la cultura ambiental, a nivel comunitario, mediante la enseñanza de los conceptos y principios fundamentales de la ciencia ambiental, la ética ambiental, el desarrollo sostenible, la prevención del cambio climático, así como de la valoración de la protección y conservación del medio ambiente y la responsabilidad individual y social de adoptar medidas adecuadas, como elementos básicos para entender las causas, consecuencias y posibles soluciones de los problemas ambientales y lograr el desenvolvimiento armónico e integral del individuo y la sociedad, proporcionando los elementos básicos de protección civil, mitigación y adaptación ante los efectos que representa el cambio climático y otros fenómenos naturales;*
 
-XI. a la XVIII. …
+*XI. a la XVIII. …*
 
-XIX. Todos aquellos que contribuyan al bienestar y desarrollo del país y el Estado.
+*XIX. Todos aquellos que contribuyan al bienestar y desarrollo del país y el Estado.*
 
 *REFORMA VIGENTE: - Se reforma la fracción VIII del artículo 18 del presente ordenamiento, por artículo ÚNICO dispositivo del Decreto número 1869, publicado en el Periódico Oficial “Tierra y Libertad”, número 6309, de fecha 2024/05/15. Vigencia: 2024/05/16. Antes decía: ARTÍCULO 18. …*
 
-I. a la VII. …
+*I. a la VII. …*
 
-VIII. Crear conciencia sobre los valores morales, la sexualidad y prevenir sobre los perjuicios que causan a la persona y a la sociedad las conductas delictivas, e informar y orientar a los educandos sobre el daño que causan los enervantes y reactivos tóxicos, tales como el alcohol, tabaco, drogas y otros, propiciando la resistencia y el rechazo a los vicios, fomentando el conocimiento de sus causas, riesgos y consecuencias;
+*VIII. Crear conciencia sobre los valores morales, la sexualidad y prevenir sobre los perjuicios que causan a la persona y a la sociedad las conductas delictivas, e informar y orientar a los educandos sobre el daño que causan los enervantes y reactivos tóxicos, tales como el alcohol, tabaco, drogas y otros, propiciando la resistencia y el rechazo a los vicios, fomentando el conocimiento de sus causas, riesgos y consecuencias;*
 
-IX. a la XIX. …
+*IX. a la XIX. …*
 
 #### CAPÍTULO III · DE LOS CRITERIOS DE LA EDUCACIÓN
 
@@ -481,13 +482,13 @@ X. Será de excelencia, orientada al mejoramiento permanente de los procesos for
 
 *REFORMA VIGENTE.- Se reforma la fracción V por ARTÍCULO ÚNICO del Decreto No. 554, publicado en el Periódico Oficial “Tierra y Libertad”, número 6484 Alcance, de fecha 2025/10/29. Vigencia: 2025/10/30. Antes decía: ARTÍCULO 19. …*
 
-…
+*…*
 
-I. a la IV. …
+*I. a la IV. …*
 
-V. Inculcará los conceptos y principios de las ciencias ambientales, el desarrollo sostenible, la prevención y combate a los efectos del cambio climático, la reducción del riesgo de desastres, la biodiversidad, el consumo sostenible y la resiliencia; así como la generación de conciencia y la adquisición de los conocimientos, las competencias, las actitudes y los valores necesarios para forjar un futuro sostenible, como elementos básicos para el desenvolvimiento armónico e integral de la persona y la sociedad;
+*V. Inculcará los conceptos y principios de las ciencias ambientales, el desarrollo sostenible, la prevención y combate a los efectos del cambio climático, la reducción del riesgo de desastres, la biodiversidad, el consumo sostenible y la resiliencia; así como la generación de conciencia y la adquisición de los conocimientos, las competencias, las actitudes y los valores necesarios para forjar un futuro sostenible, como elementos básicos para el desenvolvimiento armónico e integral de la persona y la sociedad;*
 
-VI. a la X. …
+*VI. a la X. …*
 
 ###### ARTÍCULO 20.
 
@@ -509,11 +510,11 @@ VI. Organizar, coordinar y operar, en concurrencia con la autoridad educativa fe
 
 *REFORMA VIGENTE: Se reforman las fracciones IV, V y se adiciona la fracción VI al Artículo 20 del presente ordenamiento, por ARTICULO ÚNICO del Decreto No. 1152, publicado en el Periódico Oficial “Tierra y Libertad” número 6626 de fecha 2026/11/18. Vigencia 2026/11/19. Antes Decia: Articulo 20. …*
 
-I. a la III. …
+*I. a la III. …*
 
-IV. Dimensionar la prioridad de los planes y programas de estudio en la orientación integral del educando y la necesidad de reflejar los contextos locales y regionales; y,
+*IV. Dimensionar la prioridad de los planes y programas de estudio en la orientación integral del educando y la necesidad de reflejar los contextos locales y regionales; y,*
 
-V. Promover la participación de pueblos y comunidades indígenas en la construcción de los modelos educativos para reconocer la composición pluricultural de la Nación.
+*V. Promover la participación de pueblos y comunidades indígenas en la construcción de los modelos educativos para reconocer la composición pluricultural de la Nación.*
 
 #### CAPÍTULO IV · DE LA ORIENTACIÓN INTEGRAL
 
@@ -555,19 +556,19 @@ XIII. La educación financiera, para desarrollar habilidades en el manejo respon
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforman las fracciones XI y XII, y se adiciona la fracción XIII, por ARTÍCULO ÚNICO del Decreto No. 616, publicado en el Periódico Oficial “Tierra y Libertad”, número 6515, de fecha 2026/01/21. Vigencia: 2026/01/22. Antes decía: ARTÍCULO \*22. …*
+*REFORMA VIGENTE.- Se reforman las fracciones XI y XII, y se adiciona la fracción XIII, por ARTÍCULO ÚNICO del Decreto No. 616, publicado en el Periódico Oficial “Tierra y Libertad”, número 6515, de fecha 2026/01/21. Vigencia: 2026/01/22. Antes decía: ARTÍCULO 22. …*
 
-I. a la X. …
+*I. a la X. …*
 
-XI. La apreciación y creación artística, a través de conocimientos conceptuales y habilidades creativas para su manifestación en diferentes formas, y
+*XI. La apreciación y creación artística, a través de conocimientos conceptuales y habilidades creativas para su manifestación en diferentes formas, y*
 
-XII. Los valores para la responsabilidad ciudadana y social, como el respeto por los otros; evitando el Acoso Escolar, la solidaridad, la justicia, la libertad, la igualdad, la honradez, la gratitud y la participación democrática con base a una educación cívica.
+*XII. Los valores para la responsabilidad ciudadana y social, como el respeto por los otros; evitando el Acoso Escolar, la solidaridad, la justicia, la libertad, la igualdad, la honradez, la gratitud y la participación democrática con base a una educación cívica.*
 
 *REFORMA VIGENTE: - Se reforma la fracción XII del artículo 22 del presente ordenamiento, por artículo ÚNICO dispositivo del Decreto número 1869, publicado en el Periódico Oficial “Tierra y Libertad”, número 6309, de fecha 2024/05/15. Vigencia: 2024/05/16. Antes decía: ARTÍCULO 22. …*
 
-I. a la XI. …
+*I. a la XI. …*
 
-XII. Los valores para la responsabilidad ciudadana y social, como el respeto por los otros, la solidaridad, la justicia, la libertad, la igualdad, la honradez, la gratitud y la participación democrática con base a una educación cívica.
+*XII. Los valores para la responsabilidad ciudadana y social, como el respeto por los otros, la solidaridad, la justicia, la libertad, la igualdad, la honradez, la gratitud y la participación democrática con base a una educación cívica.*
 
 ###### ARTÍCULO 23.
 
@@ -777,7 +778,7 @@ IV. Crear un paquete común garantizado de acciones concretas y medibles para la
 
 *REFORMA VIGENTE.- Se reforma el párrafo inicial por artículo PRIMERO dispositivo del Decreto No. 552, publicado en el Periódico Oficial “Tierra y Libertad”, número 6484 Alcance, de fecha 2025/10/29. Vigencia: al inicio del ciclo escolar inmediato a su publicación. Antes decía: ARTÍCULO 40. En las escuelas de educación básica de la entidad se ofrecerán y ampliarán de manera complementaria, programas de informática, lengua extranjera, actividades artísticas, culturales, de educación física y deportes, de salud integral, así como orientación a una alimentación sana y nutritiva y otros programas educativos adecuados a las condiciones y necesidades de las regiones donde están ubicadas las escuelas.*
 
-I. a la IV. …
+*I. a la IV. …*
 
 ###### ARTÍCULO 41.
 
@@ -1023,11 +1024,11 @@ XIII. Fortalecer el desarrollo integral del educando a fin de que los conocimien
 
 *REFORMA VIGENTE: - Se reforma la fracción XII del artículo 60 del presente ordenamiento, por artículo ÚNICO dispositivo del Decreto número 1869, publicado en el Periódico Oficial “Tierra y Libertad”, número 6309, de fecha 2024/05/15. Vigencia: 2024/05/16. Antes decía: ARTÍCULO 60. …*
 
-I. a la XI. …
+*I. a la XI. …*
 
-XII. Favorecer la capacidad de decisión y acción crítica frente a los valores, las normas sociales y culturales, proceda en favor de la democracia, la paz, el respeto a la legalidad y a los derechos humanos, participe considerando las formas de trabajo en sociedad, los gobiernos y las empresas, individuales o colectivas, así como tomar en cuenta las implicaciones sociales del uso de la tecnología, actuando en todos sus entornos con respeto a la diversidad sociocultural evitando la discriminación y el racismo, y
+*XII. Favorecer la capacidad de decisión y acción crítica frente a los valores, las normas sociales y culturales, proceda en favor de la democracia, la paz, el respeto a la legalidad y a los derechos humanos, participe considerando las formas de trabajo en sociedad, los gobiernos y las empresas, individuales o colectivas, así como tomar en cuenta las implicaciones sociales del uso de la tecnología, actuando en todos sus entornos con respeto a la diversidad sociocultural evitando la discriminación y el racismo, y*
 
-XIII. …
+*XIII. …*
 
 #### CAPÍTULO VI · DE LA EDUCACIÓN ESPECIAL
 
@@ -1519,15 +1520,15 @@ X. Fortalecerá la conciencia de la identidad y cultura nacional, como el princi
 
 *REFORMA VIGENTE: - Se reforma la fracción IX del artículo 115 del presente ordenamiento, por artículo ÚNICO dispositivo del Decreto número 1869, publicado en el Periódico Oficial “Tierra y Libertad”, número 6309, de fecha 2024/05/15. Vigencia: 2024/05/16. Antes decía: ARTÍCULO 115. …*
 
-…
+*…*
 
-…
+*…*
 
-I. a la VIII. …
+*I. a la VIII. …*
 
-IX. Desarrollará y formará en los educandos una sólida conciencia de valores morales necesarios, para la convivencia social, respetuosa entre otras cosas de los derechos humanos y de todas las manifestaciones de la vida, de tal manera que contribuya al mejoramiento integral de la sociedad en la que participe; y
+*IX. Desarrollará y formará en los educandos una sólida conciencia de valores morales necesarios, para la convivencia social, respetuosa entre otras cosas de los derechos humanos y de todas las manifestaciones de la vida, de tal manera que contribuya al mejoramiento integral de la sociedad en la que participe; y*
 
-X. …
+*X. …*
 
 #### CAPÍTULO III · DEL FOMENTO DE LA INVESTIGACIÓN,
 
@@ -1617,15 +1618,15 @@ El Estado establecerá los mecanismos que contribuyan a su formación integral, 
 
 *REFORMA VIGENTE: Se reforma la fracción III del artículo 122 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto No. 2150, publicado en el Periódico Oficial “Tierra y Libertad” número 6331 Extraordinaria, de fecha 2024/07/16. Vigencia: 2024/07/17. Antes decía: Artículo 122. …*
 
-…
+*…*
 
-I. a la II. …
+*I. a la II. …*
 
-III. Recibir una orientación integral como elemento para el pleno desarrollo de su personalidad;
+*III. Recibir una orientación integral como elemento para el pleno desarrollo de su personalidad;*
 
-IV. a la X. …
+*IV. a la X. …*
 
-…
+*…*
 
 ###### ARTÍCULO 123.
 
@@ -1667,15 +1668,15 @@ Asimismo, deberán revisar continuamente dichos protocolos para que, a su vez, s
 
 *REFORMA VIGENTE: - Se reforma la fracción II y VII del artículo 124 del presente ordenamiento, por artículo ÚNICO dispositivo del Decreto número 1869, publicado en el Periódico Oficial “Tierra y Libertad”, número 6309, de fecha 2024/05/15. Vigencia: 2024/05/16. Antes decía: ARTÍCULO 124. …*
 
-I. …
+*I. …*
 
-II. Incluir en la formación docente contenidos y prácticas relacionados con la cultura de la paz y la resolución pacífica de conflictos;
+*II. Incluir en la formación docente contenidos y prácticas relacionados con la cultura de la paz y la resolución pacífica de conflictos;*
 
-III. a la VI. …
+*III. a la VI. …*
 
-VII. Hacer del conocimiento de las autoridades competentes las conductas que pueden resultar constitutivas de infracciones o delitos cometidos en contra de las niñas, los niños, adolescentes y jóvenes por el ejercicio de cualquier maltrato o tipo de violencia en el entorno escolar, familiar o comunitario, así como promover su defensa en las instancias administrativas o judiciales e implementar las acciones que se consideren necesarias para salvaguardar la integridad de las niñas, niños, adolescentes y jóvenes;
+*VII. Hacer del conocimiento de las autoridades competentes las conductas que pueden resultar constitutivas de infracciones o delitos cometidos en contra de las niñas, los niños, adolescentes y jóvenes por el ejercicio de cualquier maltrato o tipo de violencia en el entorno escolar, familiar o comunitario, así como promover su defensa en las instancias administrativas o judiciales e implementar las acciones que se consideren necesarias para salvaguardar la integridad de las niñas, niños, adolescentes y jóvenes;*
 
-VIII. a la IX. …
+*VIII. a la IX. …*
 
 ###### ARTÍCULO 125.
 
@@ -1709,7 +1710,7 @@ En el ámbito de sus respectivas competencias, los Organismos Descentralizados d
 
 *REFORMA VIGENTE: - Se reforma el primer párrafo del artículo 130 del presente ordenamiento, por artículo ÚNICO dispositivo del Decreto número 1869, publicado en el Periódico Oficial “Tierra y Libertad”, número 6309, de fecha 2024/05/15. Vigencia: 2024/05/16. Antes decía: ARTÍCULO 130. Las madres y padres de familia o tutores serán corresponsables en el proceso educativo de sus hijas, hijos o pupilos menores de dieciocho años para lo cual, además de cumplir con su obligación de hacerlos asistir a los servicios educativos, apoyarán su aprendizaje, y revisarán su progreso, desempeño y conducta, velando siempre por su bienestar y desarrollo, así como por la seguridad escolar.*
 
-…
+*…*
 
 ###### ARTÍCULO 131.
 
@@ -1791,11 +1792,11 @@ VI. El diseño y creación de contenidos.
 
 *REFORMA VIGENTE.- Reformada la fracción III por artículo ÚNICO del Decreto No. 615, publicado en el Periódico Oficial “Tierra y Libertad”, número 6484 Alcance, de fecha 2025/10/29. Vigencia: 2025/10/30. Antes decía: ARTÍCULO 137. …*
 
-I. y II. …
+*I. y II. …*
 
-III. La adaptación a los cambios tecnológicos;
+*III. La adaptación a los cambios tecnológicos;*
 
-IV. a la VI. …
+*IV. a la VI. …*
 
 ###### ARTÍCULO 138.
 
@@ -2107,13 +2108,13 @@ En caso de incumplimiento de alguna de las obligaciones a las que se refiere est
 
 *REFORMA VIGENTE: - Se reforma la fracción III del artículo 164 del presente ordenamiento, por artículo ÚNICO dispositivo del Decreto número 1869, publicado en el Periódico Oficial “Tierra y Libertad”, número 6309, de fecha 2024/05/15. Vigencia: 2024/05/16. Antes decía: ARTÍCULO 164. …*
 
-I. a la II. …
+*I. a la II. …*
 
-III. Colaborar con las instituciones educativas en las que estén inscritos sus hijas, hijos o pupilos, en las actividades educativas que dichas instituciones realicen, sea pública o concedida a particulares con autorización o reconocimiento de validez oficial de estudios, así como en aquellas que provean o mejoren la seguridad escolar y la sana convivencia;
+*III. Colaborar con las instituciones educativas en las que estén inscritos sus hijas, hijos o pupilos, en las actividades educativas que dichas instituciones realicen, sea pública o concedida a particulares con autorización o reconocimiento de validez oficial de estudios, así como en aquellas que provean o mejoren la seguridad escolar y la sana convivencia;*
 
-IV. a la VII. …
+*IV. a la VII. …*
 
-…
+*…*
 
 #### CAPÍTULO III · DE LAS ASOCIACIONES DE
 
@@ -2163,15 +2164,15 @@ i) Proponer las medidas que estimen conducentes para alcanzar los objetivos señ
 
 *REFORMA VIGENTE: - Se reforma la fracción IV, inciso c) del artículo 167 del presente ordenamiento, por artículo ÚNICO dispositivo del Decreto número 1869, publicado en el Periódico Oficial “Tierra y Libertad”, número 6309, de fecha 2024/05/15. Vigencia: 2024/05/16. Antes decía: ARTÍCULO 167. …*
 
-I. a la III. …
+*I. a la III. …*
 
-IV. …
+*IV. …*
 
-a) al b). …
+*a) al b). …*
 
-c) Sensibilizar a la comunidad, mediante la divulgación de material que prevenga la comisión de delitos en agravio de los educandos. Así como también, de elementos que procuren la defensa de los derechos de las víctimas de tales delitos;
+*c) Sensibilizar a la comunidad, mediante la divulgación de material que prevenga la comisión de delitos en agravio de los educandos. Así como también, de elementos que procuren la defensa de los derechos de las víctimas de tales delitos;*
 
-d) al i). …
+*d) al i). …*
 
 ###### ARTÍCULO 168.
 
@@ -2225,11 +2226,11 @@ VIII. Realizar actividades encaminadas al beneficio de la propia escuela.
 
 *REFORMA VIGENTE: - Se reforma la fracción III del artículo 171 del presente ordenamiento, por artículo ÚNICO dispositivo del Decreto número 1869, publicado en el Periódico Oficial “Tierra y Libertad”, número 6309, de fecha 2024/05/15. Vigencia: 2024/05/16. Antes decía: ARTÍCULO 171. …*
 
-I. a la II. …
+*I. a la II. …*
 
-III. Coadyuvar en temas que permitan la salvaguarda del libre desarrollo de la personalidad, integridad y derechos humanos de la comunidad educativa;
+*III. Coadyuvar en temas que permitan la salvaguarda del libre desarrollo de la personalidad, integridad y derechos humanos de la comunidad educativa;*
 
-IV. a la VIII. …
+*IV. a la VIII. …*
 
 ###### ARTÍCULO 172.
 
@@ -2369,13 +2370,13 @@ La adquisición de materiales y uniformes escolares o su uso tradicional; así c
 
 *REFORMA VIGENTE: Se reforma el último párrafo del artículo 185 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto No. 2150, publicado en el Periódico Oficial “Tierra y Libertad” número 6331 Extraordinaria, de fecha 2024/07/16. Vigencia: 2024/07/17. Antes decía: Artículo 185. …*
 
-…
+*…*
 
-…
+*…*
 
-…
+*…*
 
-La adquisición de uniformes y materiales educativos, así como de actividades extraescolares, no podrá condicionar la prestación del servicio público referido en esta Ley.
+*La adquisición de uniformes y materiales educativos, así como de actividades extraescolares, no podrá condicionar la prestación del servicio público referido en esta Ley.*
 
 ###### ARTÍCULO 186.
 
@@ -2721,11 +2722,11 @@ XXVI. Incumplir cualesquiera de los demás preceptos de esta Ley, así como las 
 
 *REFORMA VIGENTE: Se reforma la fracción XXIII del artículo 211 del presente ordenamiento, por ARTÍCULO PRIMERO dispositivo del Decreto No. 2150, publicado en el Periódico Oficial “Tierra y Libertad” número 6331 Extraordinaria, de fecha 2024/07/16. Vigencia: 2024/07/17. Antes decía: Artículo 211. …*
 
-I. a la XXII. …
+*I. a la XXII. …*
 
-XXIII. Condicionar la prestación del servicio público de educación a la adquisición de uniformes y materiales educativos, así como de actividades extraescolares;
+*XXIII. Condicionar la prestación del servicio público de educación a la adquisición de uniformes y materiales educativos, así como de actividades extraescolares;*
 
-XXIV a la XXVI. …
+*XXIV a la XXVI. …*
 
 ###### ARTÍCULO 212.
 

@@ -3,13 +3,14 @@ title: Ley de Hacienda del Municipio de Chemax, Yucatán
 slug: yucatan_ley_de_hacienda_del_municipio_de_chemax_yucatan
 kind: ley
 jurisdiction: Yucatán
-last_reform: '2022-12-31'
+last_reform: '2021-12-31'
 articles: 166
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/cd7d44_Ley%20Hacienda%20de%20Chemax%20(31-12-2022).doc
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-12-31'
 ---
 
 # Ley de Hacienda del Municipio de Chemax, Yucatán

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-11-12'
 ---
 
 # Ley de Acceso de las Mujeres a una Vida Libre de Violencias para el Estado de Hidalgo
@@ -2262,7 +2263,7 @@ P.O. 27 DE DICIEMBRE DE 2021.
 
 ALCANCE CERO.
 
-PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Hidalgo.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Hidalgo.
 
 SEGUNDO. La Procuraduría General de Justicia del Estado deberá emitir los lineamientos para la imposición de las medidas de protección previstas en el artículo 23 Quáter, en un periodo no mayor a los 180 días posteriores a la entrada en vigor del presente Decreto.
 

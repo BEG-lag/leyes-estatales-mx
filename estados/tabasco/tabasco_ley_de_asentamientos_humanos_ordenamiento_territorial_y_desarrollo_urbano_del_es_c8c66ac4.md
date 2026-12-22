@@ -3,14 +3,19 @@ title: Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urban
 slug: tabasco_ley_de_asentamientos_humanos_ordenamiento_territorial_y_desarrollo_urbano_del_es_c8c66ac4
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2021-07-21'
 articles: 330
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2021/07/Ley-de-Asentamientos-Humanos-Ordenamiento-Territorial-y-Desarrollo-Urbano-del-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2021-07-21'
+pending_reforms:
+- published: '2026-12-19'
+  gazette: Periódico Oficial del Estado de Tabasco
+  decree: '348'
+  articles:
+  - 206 Bis
 ---
 
 # Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado de Tabasco

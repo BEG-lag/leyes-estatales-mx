@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-04'
 ---
 
 # Ley sobre la Organización y Funcionamiento Internos del Congreso del Estado Libre y Soberano de Tamaulipas
@@ -254,7 +255,7 @@ Salvo lo dispuesto por el artículo 12, al inicio de los períodos ordinarios de
 
 ###### ARTÍCULO 17.
 
-1\. El presidente de la Mesa Directiva y el suplente durarán en su cargo un periodo ordinario correspondiente al año legislativo para el que fueron designados. El presidente no podrá́ ser electo suplente, en tanto que éste no quedará inhabilitado para ser electo presidente en periodos ordinarios subsecuentes.
+1\. El presidente de la Mesa Directiva y el suplente durarán en su cargo un periodo ordinario correspondiente al año legislativo para el que fueron designados. El presidente no podrá ser electo suplente, en tanto que éste no quedará inhabilitado para ser electo presidente en periodos ordinarios subsecuentes.
 
 2\. Los secretarios ejercerán su función durante el período ordinario de sesiones para el que fueren electos, pero no podrán ser reelectos para el periodo inmediato de sesiones. Tampoco podrán ser electos como presidente o suplente durante el tiempo de su ejercicio.
 
@@ -2812,7 +2813,7 @@ https://po.tamaulipas.gob.mx/wp-content/uploads/2024/08/cxlix-100-200824.pdf
 
 https://po.tamaulipas.gob.mx/wp-content/uploads/2024/11/cxlix-141-211124-EV.pdf
 
-5\. El orden del día de la última sesión de cada periodo contendrá́, después del apartado correspondiente a la lectura del acta de la sesión anterior, un punto relativo, para la elección de la Diputación Permanente.
+5\. El orden del día de la última sesión de cada periodo contendrá, después del apartado correspondiente a la lectura del acta de la sesión anterior, un punto relativo, para la elección de la Diputación Permanente.
 
 6\. El acta de la sesión anterior contendrá una relación sucinta de lo acontecido en ella, realizándose inserciones textuales cuando así lo solicite expresamente un diputado. Se podrán hacer las precisiones, observaciones y en su caso correcciones pertinentes cuando un integrante del Pleno lo solicite y se apruebe por la mayoría de los presentes, de ser aceptadas deberán incorporarse al Acta para su aprobación.
 
@@ -5020,49 +5021,49 @@ ARTÍCULO ÚNICO. Se reforman los artículos 19, numeral 4, inciso a); 23 BIS, n
 
 P.O. No. 123, del 12 de octubre de 2023.
 
-ARTÍCULO ÚNICO. Se reforman los artículos 24, numeral 1; 26, numeral 1; 27; 29, numeral 1; 53, numeral 4 y 130, numeral 4.
+ARTÍCULO ÚNICO. Se reforman los artículos 24, numeral 1; 26, numeral 1; 27; 29, numeral 1; 53, numeral 4 y 130, numeral 4.
 
 87\. Decreto No. 65-654, del 27 de septiembre de 2023.
 
 P.O. No. 123, del 12 de octubre de 2023.
 
-ARTÍCULO ÚNICO. Se reforma el artículo 134, numeral 11, inciso a).
+ARTÍCULO ÚNICO. Se reforma el artículo 134, numeral 11, inciso a).
 
 88\. Decreto No. 65-779, del 5 de diciembre de 2023.
 
 P.O. No. 152, del 20 de diciembre de 2023.
 
-ARTÍCULO ÚNICO. Se reforma el artículo 35, numeral 2, inciso s).
+ARTÍCULO ÚNICO. Se reforma el artículo 35, numeral 2, inciso s).
 
 89\. Decreto No. 65-859, del 11 de junio de 2024.
 
 P.O. No. 75, del 20 de junio de 2024.
 
-ARTÍCULO ÚNICO. Se reforma el artículo 35, numeral 2, inciso p) y v).
+ARTÍCULO ÚNICO. Se reforma el artículo 35, numeral 2, inciso p) y v).
 
 90\. Decreto No. 65-881, del 14 de agosto de 2024.
 
 P.O. Extraordinario No. 18 del 19 de agosto de 2024
 
-ARTÍCULO ÚNICO. Se reforman los artículos 35, numeral 2, incisos ac), ad) y ae); 36, inciso d); y 134, numeral 8, incisos d), e), f) párrafo primero y su fracción III, e inciso g); y se adiciona el inciso af) al numeral 2 del artículo 35.
+ARTÍCULO ÚNICO. Se reforman los artículos 35, numeral 2, incisos ac), ad) y ae); 36, inciso d); y 134, numeral 8, incisos d), e), f) párrafo primero y su fracción III, e inciso g); y se adiciona el inciso af) al numeral 2 del artículo 35.
 
 91\. Decreto No. 65-886, del 14 de agosto de 2024.
 
 P.O. No. 100, del 20 de agosto de 2024
 
-ARTÍCULO ÚNICO. Se reforma el numeral 4 del artículo 63; y se adiciona un numeral 3 al artículo 66 QUINQUIES, recorriendo el actual y el subsecuente en su orden natural.
+ARTÍCULO ÚNICO. Se reforma el numeral 4 del artículo 63; y se adiciona un numeral 3 al artículo 66 QUINQUIES, recorriendo el actual y el subsecuente en su orden natural.
 
 92\. Decreto No. 65-887, del 14 de agosto de 2024.
 
 P.O. No. 100, del 20 de agosto de 2024.
 
-ARTÍCULO ÚNICO. Se reforman los artículos 19, numeral 4, inciso a); 20; 22, numeral 1, párrafo único y sus incisos d), g), i), j), k) y m); 23 BIS, numeral 1, inciso c); el Capítulo Tercero, del Título Segundo, para denominarse “Sobre las Formas de Agrupación”; 24, numerales 1 y 6; 25, numeral 3; 26; 27; 28; la denominación del Capítulo Tercero Bis, del Título Segundo; 28 BIS; 28 TER; 28 QUATER; 28 QUINQUIES; 28 SEXIES; 28 SEPTIES; 29; 31; 32, incisos a), b) y c); 33; 34; 38, numeral 2; 39, numerales 2, 3 y 4; 40, numeral 2; 42, numeral 1; 43, incisos b) y e); 47, numeral 2; 51, numeral 1; 52 BIS, numeral 2; 52 TER, numeral 1, párrafo único y numeral 2; 53, numerales 4 y 5; 60, numerales 2, párrafo único del numeral 3 y 4, párrafo único, y sus incisos b), d) y f); 61, numeral 1, incisos c), h) y j); 62, numeral 1, incisos a), f) y g); 64, numerales 1, incisos a) y d), 2 y 3; 65, numeral 2; 66, numeral 1, párrafo único y su inciso b) y numeral 2; 66 BIS, numeral 2; 66 TER, numeral 3; 66 QUATER, numerales 3 y 6, inciso c); 66 QUINQUIES, numeral 4; 66 SEXIES; 67, numeral 1, inciso i); 70; 77, numerales 7 y 8; 78, numeral 2; 81, numeral 2, inciso c); 83, numerales 3 y 4; 88, numeral 2; 90; 97, numerales 3 y 4; 99, numeral 2; 130, numerales 1, 2, párrafo único del numeral 3 y sus incisos b) y g), y numeral 4; 134, numerales 3, 8, inciso a), 9, inciso a), 10, inciso a) y 11, inciso a); 136, numeral 1; 137, numeral 1, inciso a); 138, numeral 1; 166, numerales 2 y 3; y 167, numeral 2; y se adiciona un párrafo segundo al numeral 6, del artículo 83, recorriéndose en su orden natural el subsecuente; el Capítulo Segundo Bis denominado “Sobre el Sistema Electrónico de Registro de Asistencia y Votación” al Título Tercero que comprende los artículos 85 BIS, 85 TER, 85 QUATER, 85 QUINQUIES y 85 SEXIES.
+ARTÍCULO ÚNICO. Se reforman los artículos 19, numeral 4, inciso a); 20; 22, numeral 1, párrafo único y sus incisos d), g), i), j), k) y m); 23 BIS, numeral 1, inciso c); el Capítulo Tercero, del Título Segundo, para denominarse “Sobre las Formas de Agrupación”; 24, numerales 1 y 6; 25, numeral 3; 26; 27; 28; la denominación del Capítulo Tercero Bis, del Título Segundo; 28 BIS; 28 TER; 28 QUATER; 28 QUINQUIES; 28 SEXIES; 28 SEPTIES; 29; 31; 32, incisos a), b) y c); 33; 34; 38, numeral 2; 39, numerales 2, 3 y 4; 40, numeral 2; 42, numeral 1; 43, incisos b) y e); 47, numeral 2; 51, numeral 1; 52 BIS, numeral 2; 52 TER, numeral 1, párrafo único y numeral 2; 53, numerales 4 y 5; 60, numerales 2, párrafo único del numeral 3 y 4, párrafo único, y sus incisos b), d) y f); 61, numeral 1, incisos c), h) y j); 62, numeral 1, incisos a), f) y g); 64, numerales 1, incisos a) y d), 2 y 3; 65, numeral 2; 66, numeral 1, párrafo único y su inciso b) y numeral 2; 66 BIS, numeral 2; 66 TER, numeral 3; 66 QUATER, numerales 3 y 6, inciso c); 66 QUINQUIES, numeral 4; 66 SEXIES; 67, numeral 1, inciso i); 70; 77, numerales 7 y 8; 78, numeral 2; 81, numeral 2, inciso c); 83, numerales 3 y 4; 88, numeral 2; 90; 97, numerales 3 y 4; 99, numeral 2; 130, numerales 1, 2, párrafo único del numeral 3 y sus incisos b) y g), y numeral 4; 134, numerales 3, 8, inciso a), 9, inciso a), 10, inciso a) y 11, inciso a); 136, numeral 1; 137, numeral 1, inciso a); 138, numeral 1; 166, numerales 2 y 3; y 167, numeral 2; y se adiciona un párrafo segundo al numeral 6, del artículo 83, recorriéndose en su orden natural el subsecuente; el Capítulo Segundo Bis denominado “Sobre el Sistema Electrónico de Registro de Asistencia y Votación” al Título Tercero que comprende los artículos 85 BIS, 85 TER, 85 QUATER, 85 QUINQUIES y 85 SEXIES.
 
 93\. Decreto No. 65-911, del 24 de septiembre de 2024.
 
 P.O. Edición Vespertina No. 115, del 24 de septiembre de 2024.
 
-ARTÍCULO ÚNICO. Se reforman los artículos 8; 9, numerales 1, 2 y 3; 10, numeral 1 y 4; 73, numeral 1, incisos b) y c) y se adicionan el artículo 9 BIS; el inciso d) al numeral 1 del artículo 73 y el segundo párrafo al numeral 9 del artículo 77.
+ARTÍCULO ÚNICO. Se reforman los artículos 8; 9, numerales 1, 2 y 3; 10, numeral 1 y 4; 73, numeral 1, incisos b) y c) y se adicionan el artículo 9 BIS; el inciso d) al numeral 1 del artículo 73 y el segundo párrafo al numeral 9 del artículo 77.
 
 *FE DE ERRATAS:*
 
@@ -5074,13 +5075,13 @@ d) P.O. Edición Vespertina No. 117, del 26 de septiembre de 2024.
 
 P.O. Edición Vespertina No.124, del 15 de octubre de 2024
 
-ARTÍCULO ÚNICO. Se reforman los artículos 28 QUINQUIES, inciso f) y 83, numeral 6, párrafo tercero.
+ARTÍCULO ÚNICO. Se reforman los artículos 28 QUINQUIES, inciso f) y 83, numeral 6, párrafo tercero.
 
 95\. Decreto No. 66-71, del 21 de noviembre de 2024.
 
 P.O. Edición Vespertina No.141, del 21 de noviembre de 2024
 
-ARTÍCULO ÚNICO. Se reforman los artículos 3, numeral 3; 15, numerales 1, 2, párrafos primero, segundo y cuarto y numeral 4; 19, numeral 4, inciso a); 23 BIS, numeral 1, inciso c); 24, numeral 6, 25, numeral 3; 26; 27, numeral 1, 28; la denominación del Capítulo Tercero Bis, del Título Segundo; 28 BIS; 28 TER; 28 QUATER; 28 QUINQUIES, incisos a) al k); 28 SEXIES; 28 SEPTIES; 38, numeral 2; 39, numerales 2, 3 y 4; 40, numeral 2; 42, numeral 1; 43, incisos b), e), g) y h); 47, numeral 2; 51, numeral 1; la denominación de la Sección Cuarta, del Capítulo Quinto, del Título Segundo; 52 BIS; 52 TER, numeral 1, párrafo único y numeral 2; 53, numerales 4 y 5; 60, numerales 2 y 4, incisos b), d) y f); 61, numeral 1, incisos c) y j); 62, numeral 1, incisos a), c) y f), y numeral 2; 64, numeral 1, inciso a), y numerales 2 y 3; 65, numeral 2; 66, numeral 1, párrafo único; 66 BIS, numeral 2; 66 TER, numeral 3; 66 QUATER, numeral 3, y numeral 6, inciso c); 66 QUINQUIES, numeral 4; 66 SEXIES; 67, numeral 1, inciso i); 77, numerales 7 y 8; 78, numeral 2; 81, numeral 2, inciso c); 83, numerales 3 y 4; 88, numeral 2; 97, numerales 3 y 4; 99, numeral 2; 130, numeral 2 y numeral 3, párrafo único y sus incisos b) y g); 134, numerales 3, 8, inciso a), 9, inciso a), 10, inciso a) y 11, inciso a); 136, numeral 1; 137, numeral 1, inciso a); 138, numeral 1; y 166, numerales 2 y 3; y se derogan el párrafo tercero del numeral 2, del artículo 15; el Capítulo Cuarto, del Título Segundo y sus artículos 29; 30; 31; 32; 33 y 34.
+ARTÍCULO ÚNICO. Se reforman los artículos 3, numeral 3; 15, numerales 1, 2, párrafos primero, segundo y cuarto y numeral 4; 19, numeral 4, inciso a); 23 BIS, numeral 1, inciso c); 24, numeral 6, 25, numeral 3; 26; 27, numeral 1, 28; la denominación del Capítulo Tercero Bis, del Título Segundo; 28 BIS; 28 TER; 28 QUATER; 28 QUINQUIES, incisos a) al k); 28 SEXIES; 28 SEPTIES; 38, numeral 2; 39, numerales 2, 3 y 4; 40, numeral 2; 42, numeral 1; 43, incisos b), e), g) y h); 47, numeral 2; 51, numeral 1; la denominación de la Sección Cuarta, del Capítulo Quinto, del Título Segundo; 52 BIS; 52 TER, numeral 1, párrafo único y numeral 2; 53, numerales 4 y 5; 60, numerales 2 y 4, incisos b), d) y f); 61, numeral 1, incisos c) y j); 62, numeral 1, incisos a), c) y f), y numeral 2; 64, numeral 1, inciso a), y numerales 2 y 3; 65, numeral 2; 66, numeral 1, párrafo único; 66 BIS, numeral 2; 66 TER, numeral 3; 66 QUATER, numeral 3, y numeral 6, inciso c); 66 QUINQUIES, numeral 4; 66 SEXIES; 67, numeral 1, inciso i); 77, numerales 7 y 8; 78, numeral 2; 81, numeral 2, inciso c); 83, numerales 3 y 4; 88, numeral 2; 97, numerales 3 y 4; 99, numeral 2; 130, numeral 2 y numeral 3, párrafo único y sus incisos b) y g); 134, numerales 3, 8, inciso a), 9, inciso a), 10, inciso a) y 11, inciso a); 136, numeral 1; 137, numeral 1, inciso a); 138, numeral 1; y 166, numerales 2 y 3; y se derogan el párrafo tercero del numeral 2, del artículo 15; el Capítulo Cuarto, del Título Segundo y sus artículos 29; 30; 31; 32; 33 y 34.
 
 La presente reforma se realizó para dar cumplimiento a la sentencia emitida por la Suprema Corte de Justicia de la Nación, en fecha 19 de noviembre de 2024 y notificada el 26 de noviembre del mismo año, dentro de la Acción de Inconstitucionalidad 177/2023 y su acumulada 178/2023, mediante el cual declaró la invalidez del Decreto número 65-619, por el que se reformaron y adicionaron diversas disposiciones de la Ley sobre la Organización y Funcionamiento Internos del Congreso del Estado Libre y Soberano de Tamaulipas, publicado en el Periódico Oficial del Estado, el 8 de julio de 2023.
 
@@ -5106,7 +5107,7 @@ ARTÍCULO ÚNICO. Se reforma el artículo 35, incisos k) y ñ).
 
 P.O. No. 61 del 21 de mayo de 2025
 
-ARTÍCULO ÚNICO. Se reforman los incisos ae) y af); y se adiciona un inciso ag), al numeral 2, del artículo 35.
+ARTÍCULO ÚNICO. Se reforman los incisos ae) y af); y se adiciona un inciso ag), al numeral 2, del artículo 35.
 
 100\. Decreto No. 66-341, del 3 de junio del 2025.
 

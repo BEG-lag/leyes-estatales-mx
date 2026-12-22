@@ -3,7 +3,7 @@ title: Ley que Regula la Prestación de Servicios para la Atención, Cuidado y D
 slug: chihuahua_ley_que_regula_la_prestacion_de_servicios_para_la_atencion_cuidado_y_desarrollo__0be9dd73
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2022-01-01'
+last_reform: '2026-01-24'
 articles: 89
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1414.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -1066,7 +1066,7 @@ Publicado en el Periódico Oficial del Estado No. 19 del 06 de marzo de 2021
 
 ARTÍCULO ÚNICO.- Se reforma el párrafo primero, y se adiciona un párrafo segundo al artículo 48 de la Ley que Regula la Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1176,7 +1176,7 @@ ARTÍCULO SEGUNDO.- Se reforman los artículos 18, fracción XVIII; 88; 131, fra
 
 ARTÍCULO TERCERO.- Se reforman los artículos 16; y 61, fracción VIII. Se adicionan a los artículos 11, el párrafo segundo; 17, la fracción X; y 19 BIS; todos de la Ley que Regula la Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día 01 de enero del año 2022.
 
@@ -1230,8 +1230,8 @@ Capítulo XV Medios de Defensa de las Personas Prestadoras de Servicios | 86 y 8
 
 TRANSITORIOS | DEL PRIMERO AL NOVENO
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0978/2021 II P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0978/2021 II P.O. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO LXVI/RFLEY/1057/XIV P.E. | DEL PRIMERO AL DÉCIMO
+**TRANSITORIOS DEL DECRETO LXVI/RFLEY/1057/XIV P.E. | DEL PRIMERO AL DÉCIMO**
 
-TRANSITORIOS DEL DECRETO LXVI/RFLEY/1051/2021/XIII P.E. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO LXVI/RFLEY/1051/2021/XIII P.E. | DEL PRIMERO AL TERCERO**

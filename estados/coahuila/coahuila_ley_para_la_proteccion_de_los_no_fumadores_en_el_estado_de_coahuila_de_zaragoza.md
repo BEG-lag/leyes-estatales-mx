@@ -8,8 +8,15 @@ articles: 59
 source: https://congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa147.docx
 publisher: H. Congreso del Estado de Coahuila de Zaragoza
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2026-04-10'
+  gazette: Periódico Oficial del Estado de Coahuila
+  decree: '461'
+  in_force: '2026-04-11'
+  articles:
+  - 33 Bis
 ---
 
 # Ley para la Protección de los No Fumadores en el Estado de Coahuila de Zaragoza
@@ -306,7 +313,7 @@ La sección para no fumadores no podrá ser menor al 50% del espacio del estable
 
 *REFORMADO, P.O. 3 DE ENERO DE 2023*
 
-Fuera de las áreas reservadas para fumadores no deberán existir ceniceros de ningún tipo. Preferentemente deberán ubicarse en áreas abiertas o terrazas o, en su defecto, se deberá́ contar con suficiente ventilación, colocándose en su caso extractores de humo para evitar que éste se propague hacia las áreas de no fumadores. Los espacios para fumar en exteriores no podrán ubicarse sobre las aceras o cualquier otro espacio de uso público.
+Fuera de las áreas reservadas para fumadores no deberán existir ceniceros de ningún tipo. Preferentemente deberán ubicarse en áreas abiertas o terrazas o, en su defecto, se deberá contar con suficiente ventilación, colocándose en su caso extractores de humo para evitar que éste se propague hacia las áreas de no fumadores. Los espacios para fumar en exteriores no podrán ubicarse sobre las aceras o cualquier otro espacio de uso público.
 
 Estas secciones deberán contar con los señalamientos o indicaciones suficientemente visibles para el público, que delimiten las áreas de fumar y de no fumar.
 

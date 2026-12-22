@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-10-21'
 ---
 
 # Ley de Deuda Pública
@@ -410,7 +411,7 @@ ARTICULO SEGUNDO.- Las dependencias y entidades del Ejecutivo Estatal, los Munic
 
 ARTICULO TERCERO.- Se deroga la fracción VI del articulo 25 de la Ley Orgánica del Poder Ejecutivo, así como todas las disposiciones que se opongan a la presente Ley.
 
-TRANSITORIOS DEL DECRETO No. 78
+**TRANSITORIOS DEL DECRETO No. 78**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -422,7 +423,7 @@ II.- Para contraer directa o indirectamente obligaciones o empréstitos durante 
 
 ARTÍCULO TERCERO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-TRANSITORIOS DEL DECRETO 63
+**TRANSITORIOS DEL DECRETO 63**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -436,11 +437,11 @@ ARTÍCULO QUINTO.- En los fideicomisos, mandatos o contratos análogos constitui
 
 ARTÍCULO SEXTO.- En un plazo no mayor a 60 días, contados a partir de la entrada en vigor del presente Decreto, el Ejecutivo del Estado deberá realizar las adecuaciones necesarias a las disposiciones reglamentarias correspondientes.
 
-TRANSITORIOS DEL DECRETO 72
+**TRANSITORIOS DEL DECRETO 72**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 89
+**TRANSITORIOS DEL DECRETO 89**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora con las salvedades señaladas en los presentes artículos transitorios.
 
@@ -484,7 +485,7 @@ DECRETO No. 72, B. O. No. 1, sección II, de fecha 04 de julio de 2016, que adic
 
 DECRETO No. 89; B. O. Edición Especial, de fecha 21 de octubre 2016, que reforman los artículos 1o, 2o, primer párrafo y fracción V, 3o, 6o, fracciones I, II, III V y VI, 8o, fracción II, 9o, 13, 17 y 18; se derogan los artículos 4o, 4o Bis y los artículos 19 Bis y 19 Ter y se adicionan el artículo 6o Bis, un segundo párrafo al artículo 10, un tercer párrafo al artículo 12 y los artículos 20 Bis, 20 Ter, 20 Quáter, 20 Quinquies y 20 Sexies, todos de la Ley de Deuda Pública del Estado de Sonora
 
-I N D I C E
+INDICE
 
 LEY DE DEUDA PUBLICA DEL ESTADO DE SONORA. 1
 

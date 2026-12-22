@@ -4,15 +4,13 @@ slug: michoacan_ley_de_la_defensoria_publica_del_estado_de_michoacan
 kind: ley
 jurisdiction: Michoacán
 last_reform: '2016-12-29'
-articles: 44
+articles: 45
 source: http://congresomich.gob.mx/file/LEY-DE-LA-DEFENSOR%C3%8DA-P%C3%9ABLICA-REF-29-DIC-2016.pdf
 publisher: H. Congreso del Estado de Michoacán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2016-12-29'
 ---
 
 # Ley de la Defensoría Pública del Estado de Michoacán
@@ -91,9 +89,11 @@ VI. Informar a la persona que se le brinde el servicio sobre los derechos que le
 
 VII. Mantener informado al representado de los cargos en su contra, del estado de su proceso, de los medios procesales y de investigación, las posibles consecuencias jurídicas, la estrategia de defensa, y los medios alternativos de solución de conflictos.
 
-#### CAPÍTULO TERCERO
+#### CAPÍTULO TERCERO · INSTITUTO DE DEFENSORÍA PÚBLICA DEL ESTADO DE MICHOACÁN
 
-INSTITUTO DE DEFENSORÍA PÚBLICA DEL ESTADO DE MICHOACÁN ARTÍCULO 7. El Instituto de Defensoría Pública del Estado de Michoacán es un organismo público descentralizado con personalidad jurídica, patrimonio propio, autonomía técnica y de gestión para el cumplimiento de su objeto y fines, con domicilio legal en la ciudad de Morelia.
+###### ARTÍCULO 7.
+
+El Instituto de Defensoría Pública del Estado de Michoacán es un organismo público descentralizado con personalidad jurídica, patrimonio propio, autonomía técnica y de gestión para el cumplimiento de su objeto y fines, con domicilio legal en la ciudad de Morelia.
 
 ###### ARTÍCULO 8.
 

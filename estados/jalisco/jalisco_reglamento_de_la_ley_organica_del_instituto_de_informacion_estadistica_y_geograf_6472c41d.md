@@ -8,7 +8,7 @@ articles: 51
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20de%20la%20Ley%20Org%C3%A1nica%20del%20Instituto%20de%20Informaci%C3%B3n%20Estad%C3%ADstica%20y%20Geogr%C3%A1fica%20de%20Jalisco-170322.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2021-05-15'
 ---
@@ -667,7 +667,7 @@ PRIMERO. El presente acuerdo entrará en vigor el día siguiente de su publicaci
 
 SEGUNDO. Se abroga el Reglamento del Instituto de Información Estadística y Geográfica de Jalisco expedido mediante Acuerdo Gubernamental DIGELAG ACU 009/2014, publicado en el periódico oficial “El Estado de Jalisco”, con fecha 8 de marzo del 2014, así como sus posteriores reformas y demás disposiciones internas que se opongan al presente Acuerdo.
 
-TRANSITORIO DEL ACUERDO DIELAG ACU 40/2021
+**TRANSITORIO DEL ACUERDO DIELAG ACU 40/2021**
 
 Único. El presente acuerdo entra en vigor a día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”
 

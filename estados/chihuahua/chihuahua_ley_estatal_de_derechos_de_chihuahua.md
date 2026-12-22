@@ -3,8 +3,8 @@ title: Ley Estatal de Derechos de Chihuahua
 slug: chihuahua_ley_estatal_de_derechos_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2025-12-24'
-articles: 310
+last_reform: '2026-01-07'
+articles: 311
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1431.doc
 publisher: H. Congreso del Estado de Chihuahua
 captured: '2026-12-19'
@@ -2244,7 +2244,9 @@ Por la capacitación, para la actualización y mejoramiento del catastro por med
 
 ##### SECCIÓN TERCERA · DIRECCIÓN DE TRANSPORTE
 
-Artículos del 154 al 187 Se derogan
+###### Artículos 154 al 187.
+
+Se derogan
 
 *[Artículos del 154 al 187 Derogados mediante Decreto No. LXVII/RFLYC/0475/2022 I P.O. publicado en el P.O.E. No. 103 del 24 de diciembre de 2022]*
 
@@ -3435,8 +3437,6 @@ b) Colegiatura de curso de inglés (personal, alumnos y egresados). …………
 c) Colegiatura de cursos de inglés (público en general). ………… 20.0849 UMAs
 
 d) Colegiatura curso de inglés kids (4 a 12 años de edad). ………. 13.3899 UMAs
-
-.
 
 e) Colegiatura de curso de inglés teens (13 a 16 años de edad). … 15.0637 UMAs
 
@@ -5652,8 +5652,6 @@ b) Entrenamiento o partido en cancha Arturo Cruz Rojano, 90 minutos. ………�
 
 c) Entrenamiento o partido en cancha Chacho Venegas, 90 minutos. ................................................................................................... 4.6053 UMAs
 
-.
-
 VI. Por realización de evento deportivo, 3 a 5 horas. .............................46.0532 UMAs
 
 VII. Inscripción a torneos deportivos, por equipo. …................................. 9.2106 UMAs
@@ -5667,8 +5665,6 @@ b) Paquete 2, evento infantil, incluye 5 horas, anfitrión, 30 sillas y mesa…�
 c) Paquete 3, evento infantil, incluye 5 horas, plática contacto cercano, 1 brinca brinca, 20 algodones, anfitrión, 30 sillas y 3 mesas. …………………………………………………………….……….. 92.1064 UMAs
 
 d) Paquete 4, evento empresarial, incluye 5 horas, hasta 200 personas…………….…………………….………………..…...230.2661 UMAs
-
-.
 
 IX. Por uso temporal de las instalaciones culturales del Parque Central:
 
@@ -5778,7 +5774,7 @@ ARTÍCULO TERCERO.- Se REFORMA el artículo 38, en sus párrafos tercero y cuart
 
 ARTÍCULO CUARTO.- Se ADICIONA un Artículo Cuarto Transitorio al Decreto No. LXVII/RFLEY/0108/2021 I P.O., publicado en el Periódico Oficial del Estado No. 102, del 22 de diciembre de 2021, por el que se reformó la Ley de Coordinación Fiscal del Estado de Chihuahua y sus Municipios.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día primero de enero del año dos mil veintitrés, sin perjuicio de su publicación en el Periódico Oficial del Estado.
 
@@ -5806,7 +5802,7 @@ ARTÍCULO TERCERO.- Se DEROGA del Capítulo III, la Sección II, así como los a
 
 ARTÍCULO CUARTO.- Se ADICIONA el artículo 33-1; y al artículo 34-1, un segundo párrafo, ambos de la Ley de Coordinación Fiscal del Estado de Chihuahua y sus Municipios.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -5834,7 +5830,7 @@ ARTÍCULO TERCERO.- Se REFORMAN los artículos 82 párrafos primero y segundo y 
 
 ARTÍCULO CUARTO.- Se REFORMAN los artículos 13 y 20, párrafo primero, de la Ley de Coordinación Fiscal del Estado de Chihuahua y sus Municipios.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día primero del mes de enero del año dos mil veintiséis, sin perjuicio de su publicación en el Periódico Oficial del Estado.
 

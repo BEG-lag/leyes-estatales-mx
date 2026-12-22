@@ -3,13 +3,14 @@ title: Ley de Mejora Regulatoria para el Estado de Veracruz de Ignacio de la Lla
 slug: veracruz_ley_de_mejora_regulatoria_para_el_estado_de_veracruz_de_ignacio_de_la_llave_ley_abrogada_p
 kind: ley
 jurisdiction: Veracruz
-last_reform: '2026-02-25'
+last_reform: '2019-09-03'
 articles: 75
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/LMREVFE120819.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-02-25'
 audit_note: Ley de Mejora Regulatoria para el Estado de Veracruz de Ignacio de la Llave. (Ley Abrogada por artículo Segundo del Decreto 500, por el que Por el que se adicio
 numbering_gaps:
   missing: 2

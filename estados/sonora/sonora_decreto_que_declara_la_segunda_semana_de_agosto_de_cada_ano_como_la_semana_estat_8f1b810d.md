@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-03-08'
 ---
 
 # Decreto Que declara la segunda semana de agosto de cada año como la "Semana Estatal del Empleo y Emprendimiento Juvenil
@@ -22,7 +23,7 @@ NOMBRE DEL PUEBLO, TIENE A BIEN EXPEDIR EL SIGUIENTE:
 
 DECRETO
 
-QUE DECLARA LA SEGUNDA SEMANA DE AGOSTO DE CADA AÑO COMO LA
+QUE DECLARA LA SEGUNDA SEMANA DE AGOSTO DE CADA AÑO COMO LA
 
 “SEMANA ESTATAL DEL EMPLEO Y EMPRENDIMIENTO JUVENIL”
 
@@ -32,7 +33,7 @@ QUE DECLARA LA SEGUNDA SEMANA DE AGOSTO DE CADA AÑO COMO LA
 
 ###### ARTICULO SEGUNDO.
 
-\- El Titular del Ejecutivo Estatal, a través de la Secretaría de Economía, Secretaría de Educación y Cultura, Secretaría de Hacienda, Secretaría del Trabajo en coordinación con el Instituto Sonorense de la Juventud en el Estado, diseñará́, programará y coordinará las acciones que se llevarán a cabo con motivo de la “SEMANA ESTATAL DEL EMPLEO Y EMPRENDIMIENTO JUVENIL”, en el periodo señalado en el artículo anterior.
+\- El Titular del Ejecutivo Estatal, a través de la Secretaría de Economía, Secretaría de Educación y Cultura, Secretaría de Hacienda, Secretaría del Trabajo en coordinación con el Instituto Sonorense de la Juventud en el Estado, diseñará, programará y coordinará las acciones que se llevarán a cabo con motivo de la “SEMANA ESTATAL DEL EMPLEO Y EMPRENDIMIENTO JUVENIL”, en el periodo señalado en el artículo anterior.
 
 ###### ARTICULO TERCERO.
 
@@ -40,7 +41,7 @@ QUE DECLARA LA SEGUNDA SEMANA DE AGOSTO DE CADA AÑO COMO LA
 
 ###### ARTICULO CUARTO.
 
-\- En las acciones que se lleven a cabo con motivo de la “SEMANA ESTATAL DEL EMPLEO Y EMPRENDIMIENTO JUVENIL” podrán participar las Empresas y Asociaciones Civiles así́ como la sociedad en general para crear ferias de empleo juvenil, así como programas de capacitación y asesoría para autoempleo juvenil.
+\- En las acciones que se lleven a cabo con motivo de la “SEMANA ESTATAL DEL EMPLEO Y EMPRENDIMIENTO JUVENIL” podrán participar las Empresas y Asociaciones Civiles así como la sociedad en general para crear ferias de empleo juvenil, así como programas de capacitación y asesoría para autoempleo juvenil.
 
 ## TRANSITORIOS
 

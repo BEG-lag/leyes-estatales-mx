@@ -3,7 +3,6 @@ title: Ley de Fomento Apícola y Protección de Agentes Polinizadores para el Es
 slug: tabasco_ley_de_fomento_apicola_y_proteccion_de_agentes_polinizadores_para_el_estado_de_tabasco
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2024-04-27'
 articles: 71
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2024/05/Ley-de-Fomento-Apicola-y-Proteccion-de-Agentes-Polinizadores-para-el-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco

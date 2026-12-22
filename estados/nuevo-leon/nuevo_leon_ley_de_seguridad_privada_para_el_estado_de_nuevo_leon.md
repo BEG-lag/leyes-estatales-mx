@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-04-22'
 ---
 
 # Ley de Seguridad Privada para el Estado de Nuevo León
@@ -436,7 +437,7 @@ Este requisito no aplicará tratándose de los Municipios.
 
 ###### Artículo 28.
 
-Los prestadores de servicios estarán obligados a capacitar a su personal operativo. Dicha capacitación podrá́ llevarse a cabo en la Universidad de Ciencias de la Seguridad. El Reglamento establecerá́ los tiempos, formas y plazos para ello, otorgándose dicha capacitación como mínimo de forma trimestral.
+Los prestadores de servicios estarán obligados a capacitar a su personal operativo. Dicha capacitación podrá llevarse a cabo en la Universidad de Ciencias de la Seguridad. El Reglamento establecerá los tiempos, formas y plazos para ello, otorgándose dicha capacitación como mínimo de forma trimestral.
 
 Tratándose de los Municipios, su personal deberá formarse en sus Academias de Policía, con una capacitación diferenciada, de acuerdo a su función.
 

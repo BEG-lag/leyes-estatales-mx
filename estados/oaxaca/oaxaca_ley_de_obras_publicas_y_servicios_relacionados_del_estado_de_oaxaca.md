@@ -8,8 +8,9 @@ articles: 116
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_de_Obras_Publicas_y_Servicios_Relacionados_del_Estado_del_Estado_de_Oaxaca_(Dto_Ref_873_aprob_por_LXVI_Legis_26_nov_2025_PO_Extra_8_dic_2025).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-08'
 ---
 
 # Ley de Obras Públicas y Servicios Relacionados del Estado de Oaxaca
@@ -194,7 +195,7 @@ La Contraloría podrá celebrar convenios con los diferentes Ayuntamientos, que 
 
 Las atribuciones conferidas a la Contraloría en esta Ley, serán ejercidas por los Órganos Internos de Control Municipal, cuando las obras públicas se realicen por los Ayuntamientos con sus propios recursos.
 
-*Artículo reformado mediante decreto número 2758, aprobado por la LXIV Legislatura del Estado el 22 de septiembre del 2021 y publicado en el Periódico Oficial número 42 Quinta sección de fecha 16 de octubre del*
+*Artículo reformado mediante decreto número 2758, aprobado por la LXIV Legislatura del Estado el 22 de septiembre del 2021 y publicado en el Periódico Oficial número 42 Quinta sección de fecha 16 de octubre del 2021*
 
 ###### Artículo 15.
 
@@ -710,7 +711,7 @@ XXIV.- Las condiciones de pago para obra contratada, con base a precios unitario
 
 *Artículo reformado mediante decreto número 2758, aprobado por la LXIV Legislatura del Estado el 22 de septiembre del 2021 y publicado en el Periódico Oficial número 42 Quinta sección de fecha 16 de octubre del 2021*
 
-*Artículo reformado mediante decreto número 2860, aprobado por la LXIV Legislatura del Estado el 22 de octubre del 2021 y publicado en el Periódico Oficial número 47 Quinta sección de fecha 20 de noviembre del*
+*Artículo reformado mediante decreto número 2860, aprobado por la LXIV Legislatura del Estado el 22 de octubre del 2021 y publicado en el Periódico Oficial número 47 Quinta sección de fecha 20 de noviembre del 2021*
 
 ###### Artículo 32.
 
@@ -1372,7 +1373,7 @@ III.- En el caso de que no se rindan las aclaraciones solicitadas o no se corrij
 
 *Artículo reformado mediante decreto número 864, aprobado por la LXIV Legislatura el 4 de diciembre de 2019 y publicado en el Periódico Extra del 30 de diciembre del 2019*
 
-*Artículo reformado mediante decreto número 2758, aprobado por la LXIV Legislatura del Estado el 22 de septiembre del 2021 y publicado en el Periódico Oficial número 42 Quinta sección de fecha 16 de octubre del*
+*Artículo reformado mediante decreto número 2758, aprobado por la LXIV Legislatura del Estado el 22 de septiembre del 2021 y publicado en el Periódico Oficial número 42 Quinta sección de fecha 16 de octubre del 2021*
 
 ###### Artículo 85.
 

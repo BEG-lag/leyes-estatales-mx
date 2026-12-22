@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-07'
 ---
 
 # Ley de Fiscalización Superior y Rendición de Cuentas para el Estado de Durango
@@ -1396,8 +1397,6 @@ RICARDO FIDEL PACHECO RODRÍGUEZ PRESIDENTE. DIP. MARISOL CARRILLO QUIROGA SECRE
 
 DECRETO 591, LXIX LEGISLATURA, PERIÓDICO OFICIAL No. 73 BIS DE FECHA 12 DE SEPTIEMBRE DE 2024.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 169, LXX LEGISLATURA, PERIÓDICO OFICIAL No. 10 EXT. DE FECHA 20 DE MAYO DE 2025.
 
 ARTÍCULO ÚNICO: Se reforman el tercer párrafo del artículo 6, el párrafo tercero del artículo 7, el segundo párrafo de la fracción X y el párrafo segundo de la fracción XIV del artículo 15, el artículo 42, el primer párrafo del artículo 44, el párrafo primero del artículo 66, el artículo 68, el artículo 87, el primer párrafo del artículo 96, el párrafo segundo de la fracción XXXIV del artículo 98 y el cuarto transitorio de la Ley de Fiscalización Superior y Rendición de Cuentas para el Estado de Durango.
@@ -1413,8 +1412,6 @@ El Ciudadano Gobernador del Estado sancionará, promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (13) trece días del mes de mayo del año (2025) dos mil veinticinco.
 
 DIP. MARÍA DEL ROCÍO REBOLLO MENDOZA PRESIDENTA. DIP. OCTAVIO ULISES ADAME DE LA FUENTE SECRETARIO. DIP. VERÓNICA GONZÁLEZ OLGUÍN SECRETARIA.
-
-\----------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 417, LXX LEGISLATURA, PERIÓDICO OFICIAL No. 46 BIS DE FECHA 07 DE JUNIO DE 2026.
 

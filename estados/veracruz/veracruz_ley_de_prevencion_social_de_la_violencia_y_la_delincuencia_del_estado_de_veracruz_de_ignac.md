@@ -4,15 +4,13 @@ slug: veracruz_ley_de_prevencion_social_de_la_violencia_y_la_delincuencia_del_es
 kind: ley
 jurisdiction: Veracruz
 last_reform: '2021-03-04'
-articles: 39
+articles: 40
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/LEY DE PREVENCIÓN SOCIAL DE LA VIOLENCIA 04-03-2021 FE.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2021-03-04'
 ---
 
 # Ley de Prevención Social de la Violencia y la Delincuencia del Estado de Veracruz de Ignacio de la Llave
@@ -549,7 +547,11 @@ El Comité habrá de reunirse al menos bimestralmente, previa convocatoria que p
 
 De ser posible y solicitado, las autoridades facilitarán al Comité un lugar para la celebración de sus reuniones y garantizará el ejercicio de este derecho.
 
-SECCIÓN TERCERA DE LAS ATRIBUCIONES DE LOS COMITÉS DE PARTICIPACIÓN CIUDADANA Artículo 37. Los Comités de Participación tendrán las siguientes atribuciones cuando los factores de riesgo, violencia o delincuencia se encuentren dentro de su demarcación:
+##### SECCIÓN TERCERA · DE LAS ATRIBUCIONES DE LOS COMITÉS DE PARTICIPACIÓN CIUDADANA
+
+###### Artículo 37.
+
+Los Comités de Participación tendrán las siguientes atribuciones cuando los factores de riesgo, violencia o delincuencia se encuentren dentro de su demarcación:
 
 I. Participar en los procesos de planeación, evaluación y supervisión de las políticas públicas;
 
@@ -613,7 +615,7 @@ Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la
 
 Residencia del Poder Ejecutivo Estatal, a los veintiséis días del mes de febrero del año dos mil veintiuno.
 
-A t e n t a m e n t e Cuitláhuac García Jiménez Gobernador del Estado Rúbrica
+Atentamente Cuitláhuac García Jiménez Gobernador del Estado Rúbrica
 
 folio 0237
 

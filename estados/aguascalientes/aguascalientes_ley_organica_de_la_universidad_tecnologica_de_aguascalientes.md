@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-05-20'
+audit_note: 'El congreso aprobó el 03-12-2026 el decreto 721, que la reforma. No se pudo confirmar si ya se publicó: revisa el periódico oficial.'
 ---
 
 # Ley Orgánica de la Universidad Tecnológica de Aguascalientes

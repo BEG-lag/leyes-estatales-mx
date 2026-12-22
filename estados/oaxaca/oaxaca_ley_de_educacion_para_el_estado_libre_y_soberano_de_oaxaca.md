@@ -8,8 +8,9 @@ articles: 108
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_de_Educacion_para_el_Estado_Libre_y_Soberano_de_Oaxaca_(Dto_ref_454_aprob_LXV_16_feb_2022_PO_14_8a_secc_del_2_abr_2022).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2022-02-23'
 ---
 
 # Ley de Educación para el Estado Libre y Soberano de Oaxaca
@@ -1074,7 +1075,7 @@ DIP. AMANDO DEMETRIO BOHÓRQUEZ REYES SECRETARIO RÚBRICA.
 
 N . d e l E .
 
-A c o n t i n u a c i ó n s e t r a n s c r i b e n l o s d e c r e t o s d e r e f o r m a d e l a L e y d e E d u c a c i ó n p a r a e l E s t a d o L i b r e y S o b e r a n o d e O a x a c a .
+A continuación se transcriben los decretos de reforma de la Ley de Educación para el Estado Libre y Soberano de Oaxaca.
 
 DECRETO NÚMERO 1645 APROBADO POR LA LXIII LEGISLATURA EL 25 DE SEPTIEMBRE DEL 2018
 

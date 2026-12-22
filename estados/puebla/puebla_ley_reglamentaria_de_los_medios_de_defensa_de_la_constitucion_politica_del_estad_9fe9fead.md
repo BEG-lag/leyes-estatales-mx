@@ -3,13 +3,14 @@ title: Ley Reglamentaria de los Medios de Defensa de la Constitución Política 
 slug: puebla_ley_reglamentaria_de_los_medios_de_defensa_de_la_constitucion_politica_del_estad_9fe9fead
 kind: ley
 jurisdiction: Puebla
-last_reform: '2024-03-25'
+last_reform: '2024-02-23'
 articles: 136
 source: https://ojp.puebla.gob.mx/media/k2/attachments/Ley_Reglamentaria_de_los_Medios_de_Defensa_de_la_Constitucion_Politica_2EV_23022024.pdf
 publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-02-23'
 ---
 
 # Ley Reglamentaria de los Medios de Defensa de la Constitución Política del Estado Libre y Soberano de Puebla
@@ -207,6 +208,8 @@ Si la notificación se hubiera hecho de manera distinta a lo establecido en esta
 *Fracción reformada el 23/feb/2024.*
 
 *Fracción derogada el 23/feb/2024.*
+
+*Fracción reformada el 23/feb/2024.*
 
 *Párrafo adicionado el 23/feb/2024.*
 
@@ -614,6 +617,10 @@ Las pruebas supervenientes podrán presentarse siempre que no se haya cerrado la
 
 Hasta antes de dictarse sentencia, la Magistrada o el Magistrado Ponente podrá solicitar a las partes o a quien juzgue conveniente, todos aquellos elementos que a su juicio resulten necesarios para la mejor solución del asunto. En su caso, hará uso de las medidas de apremio que fueren necesarias.
 
+*Artículo reformado el 23/feb/2024.*
+
+*Párrafo reformado el 23/feb/2024.*
+
 *Artículo adicionado el 23/feb/2024.*
 
 *Artículo adicionado el 23/feb/2024.*
@@ -844,7 +851,7 @@ La persona titular de la Presidencia, de oficio o a petición de parte, podrá d
 
 ###### ARTÍCULO 79.
 
-Al dictar la sentencia, el Pleno corregirá los errores que advierta en la cita de los preceptos invocados, suplirá́ los conceptos de invalidez planteados en la demanda y examinará en su conjunto los razonamientos de las partes a fin de resolver la cuestión efectivamente planteada.
+Al dictar la sentencia, el Pleno corregirá los errores que advierta en la cita de los preceptos invocados, suplirá los conceptos de invalidez planteados en la demanda y examinará en su conjunto los razonamientos de las partes a fin de resolver la cuestión efectivamente planteada.
 
 ###### ARTÍCULO 80.
 
@@ -1256,7 +1263,7 @@ Agotado dicho plazo, con manifestaciones o sin ellas, la Magistrada o el Magistr
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY REGLAMENTARIA DE LOS MEDIOS DE DEFENSA DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE PUEBLA; publicado en el Periódico Oficial del Estado, el jueves 23 de marzo de 2023, Número 16, Tercera Sección, Tomo DLXXV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY REGLAMENTARIA DE LOS MEDIOS DE DEFENSA DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO LIBRE Y SOBERANO DE PUEBLA; publicado en el Periódico Oficial del Estado, el jueves 23 de marzo de 2023, Número 16, Tercera Sección, Tomo DLXXV).**
 
 PRIMERO. La presente Ley deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación. SEGUNDO. El Consejo emitirá los acuerdos generales necesarios y dictará los lineamientos que juzgue imprescindibles para asignar los recursos humanos, materiales y financieros para el correcto funcionamiento de la Sala.
 

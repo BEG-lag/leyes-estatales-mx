@@ -8,8 +8,18 @@ articles: 38
 source: https://www.congresocdmx.gob.mx/archivo-580405570ffb8d71bb8624dd38efb21ee0ac0e49.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2021-04-23'
+pending_reforms:
+- published: '2026-04-09'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-04-10'
+  articles:
+  - '3'
+  - '8'
+  - '38'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 09-04-2026 que este texto no incluye.
 ---
 
 # Ley de Sociedades Mutualistas de la Ciudad de México
@@ -69,8 +79,6 @@ X. Secretaría: A la Secretaría de Trabajo y Fomento al Empleo de la Ciudad de 
 ###### Artículo 4.
 
 Las Sociedades Mutualistas que regula esta Ley, funcionarán de manera que las actividades que practiquen no produzcan lucro o utilidad para la Sociedad ni para sus socios, debiendo cobrar solamente lo indispensable para cubrir los gastos generales que ocasione su gestión y para constituir las reservas necesarias a fin de cumplir los compromisos derivados de su función, así como constituir los Fondos de Organización y de Reserva, que establece esta Ley.
-
-.
 
 ###### Artículo 5.
 
@@ -414,7 +422,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veintiocho días 
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio, en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los dieciocho días del mes de septiembre del año dos mil ocho.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO, BENITO MIRÓN LINCE.- FIRMA.- EL SECRETARIO DE FINANZAS, MARIO M. DELGADO CARRILLO.-FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.**
 
 PRIMERO. - Publíquese en la Gaceta Oficial del Distrito Federal.
 
@@ -424,7 +432,7 @@ TERCERO. - Las reformas contenidas en el presente decreto no se aplicarán de ma
 
 CUARTO. - Las referencias que se hagan del salario mínimo en las normas locales vigentes, incluso en aquellas pendientes de publicar o de entrar en vigor, se entenderán hechas a la Unidad de Cuenta de la Ciudad de México, a partir de la entrada en vigor del presente Decreto.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA LA DENOMINACIÓN DE LA LEY DE SOCIEDADES MUTUALISTAS DEL DISTRITO FEDERAL POR LEY DE SOCIEDADES MUTUALISTAS DE LA CIUDAD DE MÉXICO Y SE REFORMA EL ARTÍCULO 1; 3, FRACCIONES VI, VIII Y X; 4; 5, TERCER PÁRRAFO; 6, FRACCIÓN V; 8; 10, FRACCIÓN VI; 27, PRIMER PÁRRAFO; 32, ÚLTIMO PÁRRAFO; 37 Y 38, PRIMER PÁRRAFO, PUBLICADO EN LA GACETA OFICIAL EL DÍA 23 DE ABRIL DE 2021.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA LA DENOMINACIÓN DE LA LEY DE SOCIEDADES MUTUALISTAS DEL DISTRITO FEDERAL POR LEY DE SOCIEDADES MUTUALISTAS DE LA CIUDAD DE MÉXICO Y SE REFORMA EL ARTÍCULO 1; 3, FRACCIONES VI, VIII Y X; 4; 5, TERCER PÁRRAFO; 6, FRACCIÓN V; 8; 10, FRACCIÓN VI; 27, PRIMER PÁRRAFO; 32, ÚLTIMO PÁRRAFO; 37 Y 38, PRIMER PÁRRAFO, PUBLICADO EN LA GACETA OFICIAL EL DÍA 23 DE ABRIL DE 2021.**
 
 PRIMERO. – Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

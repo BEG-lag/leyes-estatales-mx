@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-05-25'
 ---
 
 # Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Yucatán
@@ -1088,7 +1089,7 @@ Artículo décimo. Se reforma la fracción XX del artículo 25 de la Ley Orgáni
 
 Artículo décimo primero. Se reforma el párrafo segundo del artículo 22 de la Ley de Bienestar Energético para el Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor
 
@@ -1216,7 +1217,7 @@ Artículo segundo. Se reforma el artículo 10 de la Ley de Actos y Procedimiento
 
 Artículo tercero. Se reforman el inciso d) de la fracción II del artículo 7, el artículo 12; las fracciones I, II, III, IV, el párrafo segundo, la fracción VIII del artículo 29 y se adiciona un último párrafo al artículo 14; la denominación del Capítulo V; los artículos 23, 24, 25, 26, 27, 28, 40, 65, el párrafo primero del artículo 68 y se reforman los artículos 69, 70, 71, 72, 73 y 74 y se adiciona el artículo 75, todos de la Ley de lo Contencioso Administrativo del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Primero. Entrada en vigor
 

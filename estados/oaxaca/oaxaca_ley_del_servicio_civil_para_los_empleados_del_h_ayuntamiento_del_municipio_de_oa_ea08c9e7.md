@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-03-28'
 ---
 
 # Ley del Servicio Civil para los Empleados del H. Ayuntamiento del Municipio de Oaxaca de Juárez

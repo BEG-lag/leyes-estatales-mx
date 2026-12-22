@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2012-06-07'
 ---
 
 # Ley para el Fomento, Uso y Aprovechamiento de las Fuentes Renovables de Energía del Estado de Durango y sus Municipios
@@ -565,8 +566,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 DIP. MARCO AURELIO ROSALES SARACCO, PRESIDENTE., DIP. RENÉ CARREÓN GÓMEZ, SECRETARIO., DIP. CLAUDIA ERNESTINA HERNÁNDEZ ESPINO, SECRETARIA., RÚBRICAS
 
 DECRETO 437, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 1, DE FECHA 3 DE ENERO DE 2010.
-
-\--------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO No. 276, LXV LEGISLATURA, PERIÓDICO OFICIAL No. 46, DE FECHA 7 DE JUNIO DE 2012.
 

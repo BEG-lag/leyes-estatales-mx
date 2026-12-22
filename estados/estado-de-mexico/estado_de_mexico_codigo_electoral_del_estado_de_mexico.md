@@ -6,10 +6,11 @@ jurisdiction: Estado de México
 last_reform: '2026-06-03'
 articles: 635
 source: https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/doc/codvig005.doc
-publisher: Legislatura del Estado de México
+publisher: LEGISTEL, Periódico Oficial Gaceta del Gobierno (Consejería Jurídica del Gobierno del Estado de México)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-03'
 ---
 
 # Código Electoral del Estado de México
@@ -272,9 +273,9 @@ II. Haber obtenido, al menos, el 3% de la votación válida emitida en el Estado
 
 ###### Artículo 26.
 
-Para efectos de la designación de diputaciones por el principio de representación proporcional, se constituirá una circunscripción plurinominal que comprenderá́ los cuarenta y cinco distritos de mayoría relativa en que se divide el territorio del Estado.
+Para efectos de la designación de diputaciones por el principio de representación proporcional, se constituirá una circunscripción plurinominal que comprenderá los cuarenta y cinco distritos de mayoría relativa en que se divide el territorio del Estado.
 
-Cada partido político en lo individual, independientemente de participar coaligado o en candidatura común, deberá́ registrar una lista con ocho fórmulas de personas candidatas, con sus propietarios y suplentes a diputadas y diputados por el principio de representación proporcional, en la que se deberá considerar un cincuenta por ciento de candidatas y candidatos propietarios y suplentes de un mismo género y el cincuenta por ciento restante con candidaturas del género opuesto, cuya ubicación en la lista será alternada bajo un orden numérico. En la lista podrán incluir para su registro en un mismo proceso electoral, hasta seis fórmulas de las postuladas para diputaciones por el principio de mayoría relativa, en las que se advierta la paridad de género.
+Cada partido político en lo individual, independientemente de participar coaligado o en candidatura común, deberá registrar una lista con ocho fórmulas de personas candidatas, con sus propietarios y suplentes a diputadas y diputados por el principio de representación proporcional, en la que se deberá considerar un cincuenta por ciento de candidatas y candidatos propietarios y suplentes de un mismo género y el cincuenta por ciento restante con candidaturas del género opuesto, cuya ubicación en la lista será alternada bajo un orden numérico. En la lista podrán incluir para su registro en un mismo proceso electoral, hasta seis fórmulas de las postuladas para diputaciones por el principio de mayoría relativa, en las que se advierta la paridad de género.
 
 Para la asignación de diputaciones de representación proporcional, se seguirá el orden que tuviesen las candidatas y los candidatos en la lista respectiva.
 
@@ -1766,7 +1767,7 @@ Las comisiones serán integradas por tres consejeras o consejeros designados por
 
 Tratándose de asuntos relacionados con la elección de personas juzgadoras, las representaciones de los partidos políticos no participarán en las comisiones, acciones, actividades y sesiones que se encuentren relacionadas.
 
-La aprobación de todos los acuerdos y dictámenes deberá́ ser con el voto de al menos dos de las y los integrantes, y preferentemente con el consenso de los partidos y coaliciones.
+La aprobación de todos los acuerdos y dictámenes deberá ser con el voto de al menos dos de las y los integrantes, y preferentemente con el consenso de los partidos y coaliciones.
 
 Bajo ninguna circunstancia las circulares, proyectos de acuerdo o de dictamen que emitan, tendrán obligatoriedad, salvo el caso de que sean aprobadas por el Consejo General. Solo en este supuesto podrán ser publicados en el periódico oficial "Gaceta del Gobierno".
 
@@ -3266,7 +3267,7 @@ Quien solicite u ordene la publicación de cualquier encuesta o sondeo de opini�
 
 Durante los tres días previos a la elección y hasta la hora de cierre oficial de las casillas, queda prohibido publicar o difundir por cualquier medio, los resultados de encuestas o sondeos de opinión que tengan por objeto dar a conocer las preferencias electorales de las ciudadanas y los ciudadanos.
 
-Las personas físicas o jurídico colectivas que pretendan llevar a cabo encuestas para dar a conocer las preferencias electorales de los ciudadanos y las ciudadanas o las tendencias de las votaciones, adoptarán los criterios generales de carácter científico, que para tal efecto determine la Junta General al inicio del proceso electoral, así́ mismo deberán presentar un informe sobre los recursos aplicados en su realización.
+Las personas físicas o jurídico colectivas que pretendan llevar a cabo encuestas para dar a conocer las preferencias electorales de los ciudadanos y las ciudadanas o las tendencias de las votaciones, adoptarán los criterios generales de carácter científico, que para tal efecto determine la Junta General al inicio del proceso electoral, así mismo deberán presentar un informe sobre los recursos aplicados en su realización.
 
 Quienes infrinjan las prohibiciones contenidas en este artículo, quedarán sujetas y sujetos a las sanciones que este Código impone, así como a las penas que señala la Ley General en materia de Delitos Electorales y demás disposiciones aplicables.
 
@@ -4600,7 +4601,7 @@ Las magistradas y los magistrados electorales deberán permanecer en el cargo du
 
 En caso de que ocurra una vacante temporal, la Legislatura nombrará al magistrado para cubrir dicha vacante, de una terna a propuesta por del Pleno del Tribunal Electoral.
 
-Tratándose de una vacante definitiva de magistrada o magistrado, será́ comunicada a la Cámara de Senadores, por conducto de la Presidenta o del Presidente de dicho Tribunal Electoral, para que provea el procedimiento de sustitución. La vacante temporal es aquélla que no excede de tres meses.
+Tratándose de una vacante definitiva de magistrada o magistrado, será comunicada a la Cámara de Senadores, por conducto de la Presidenta o del Presidente de dicho Tribunal Electoral, para que provea el procedimiento de sustitución. La vacante temporal es aquélla que no excede de tres meses.
 
 En caso de que las vacantes definitivas impidan que el Pleno del Tribunal sesione válidamente, las magistradas o magistrados en funciones deberán habilitar a la persona titular de la Secretaría General de Acuerdos, siempre y cuando tenga una antigüedad mínima de 6 meses en el cargo, para que funja como magistrada hasta en tanto la Cámara de Senadores realice el nombramiento correspondiente; durante este periodo el Pleno del Tribunal, por mayoría de votos, deberá nombrar a la persona que supla a la persona titular de la Secretaría General de Acuerdos.
 
@@ -6030,7 +6031,7 @@ b) Con multa de mil hasta cinco mil veces el valor diario de la Unidad de Medida
 
 c) Con la pérdida del derecho del aspirante infractor a ser registrado como Candidato Independiente o, en su caso, si ya hubiera sido registrado, con la cancelación del mismo.
 
-En caso de que la persona aspirante omita informar y comprobar ante la Unidad de Fiscalización del Instituto Nacional Electoral los gastos tendentes a recabar el apoyo de la ciudadanía, no podrá́ ser registrada en las dos elecciones subsecuentes, independientemente de las responsabilidades que en su caso le resulten en términos de la legislación aplicable.
+En caso de que la persona aspirante omita informar y comprobar ante la Unidad de Fiscalización del Instituto Nacional Electoral los gastos tendentes a recabar el apoyo de la ciudadanía, no podrá ser registrada en las dos elecciones subsecuentes, independientemente de las responsabilidades que en su caso le resulten en términos de la legislación aplicable.
 
 IV. Respecto de las ciudadanas y los ciudadanos, de las y los dirigentes y de las y los afiliados a los partidos políticos, o de cualquier persona física o jurídica colectiva:
 

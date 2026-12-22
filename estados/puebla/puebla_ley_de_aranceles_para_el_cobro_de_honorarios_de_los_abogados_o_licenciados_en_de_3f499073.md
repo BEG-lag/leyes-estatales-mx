@@ -10,6 +10,8 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-07-01'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Aranceles para el cobro de honorarios de los Abogados o Licenciados en Derecho del Estado de Puebla
@@ -306,7 +308,7 @@ En caso de que sea reducida la intervención del abogado, se estará a lo dispue
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la Ley de Aranceles para el cobro de honorarios de los Abogados o Licenciados en Derecho del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 1 de julio de 2022, Número 1, Edición Vespertina, Tomo DLXVII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la Ley de Aranceles para el cobro de honorarios de los Abogados o Licenciados en Derecho del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 1 de julio de 2022, Número 1, Edición Vespertina, Tomo DLXVII).**
 
 PRIMERO. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

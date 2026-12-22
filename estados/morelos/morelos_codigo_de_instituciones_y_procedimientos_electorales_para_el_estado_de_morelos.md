@@ -3,8 +3,8 @@ title: Código de Instituciones y Procedimientos Electorales para el Estado de M
 slug: morelos_codigo_de_instituciones_y_procedimientos_electorales_para_el_estado_de_morelos
 kind: codigo
 jurisdiction: Morelos
-last_reform: '2026-01-26'
-articles: 441
+last_reform: '2025-12-24'
+articles: 445
 source: https://marcojuridico.morelos.gob.mx/documentos/1781/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
@@ -51,31 +51,31 @@ Los casos no previstos en el presente Código serán atendidos conforme a lo dis
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el Artículo 1, por ARTÍCULO PRIMERO del Decreto No. 1016, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo \*1. Este Código es de orden público y tiene por objeto regular la función estatal de preparación, desarrollo, vigilancia y calificación de los procesos electorales ordinarios y extraordinarios que se celebran para elegir a la Gobernadora o Gobernador; Diputados y Diputadas, así como a los integrantes de cada uno de los cabildos en los Municipios.*
+*REFORMA VIGENTE.- Se reforma el Artículo 1, por ARTÍCULO PRIMERO del Decreto No. 1016, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo 1. Este Código es de orden público y tiene por objeto regular la función estatal de preparación, desarrollo, vigilancia y calificación de los procesos electorales ordinarios y extraordinarios que se celebran para elegir a la Gobernadora o Gobernador; Diputados y Diputadas, así como a los integrantes de cada uno de los cabildos en los Municipios.*
 
-Establece el marco jurídico que garantiza la efectividad del sufragio y, con ello, la vigencia de las instituciones republicanas y democráticas, a través del libre ejercicio de los derechos políticos de la ciudadanía; la realización, la organización función y prerrogativas de los partidos políticos y las formas específicas de su intervención en los procesos electorales del Estado; así como la calificación de procedencia, organización, desarrollo, cómputo y declaración de resultados de los mecanismos de participación ciudadana; en armonización con la normativa aplicable.
+*Establece el marco jurídico que garantiza la efectividad del sufragio y, con ello, la vigencia de las instituciones republicanas y democráticas, a través del libre ejercicio de los derechos políticos de la ciudadanía; la realización, la organización función y prerrogativas de los partidos políticos y las formas específicas de su intervención en los procesos electorales del Estado; así como la calificación de procedencia, organización, desarrollo, cómputo y declaración de resultados de los mecanismos de participación ciudadana; en armonización con la normativa aplicable.*
 
-…
+*…*
 
 *REFORMA VIGENTE.- Se reforma el párrafo primero y segundo del Artículo 1, por ARTÍCULO PRIMERO del Decreto No. 1013, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200 de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Este Código es de orden público y tiene por objeto regular la función estatal de preparación, desarrollo, vigilancia y calificación de los procesos electorales ordinarios y extraordinarios que se celebran para elegir Gobernador, Diputados al Congreso del Estado y miembros de los ayuntamientos.*
 
-Establece el marco jurídico que garantiza la efectividad del sufragio y, con ello, la vigencia de las instituciones republicanas y democráticas, a través del libre ejercicio de los derechos políticos de los ciudadanos; la realización, la organización, función y prerrogativas de los partidos políticos y las formas específicas de su intervención en los procesos electorales del Estado; así como la calificación de procedencia, organización, desarrollo, cómputo y declaración de resultados de los mecanismos de participación ciudadana; en armonización con la normativa aplicable
+*Establece el marco jurídico que garantiza la efectividad del sufragio y, con ello, la vigencia de las instituciones republicanas y democráticas, a través del libre ejercicio de los derechos políticos de los ciudadanos; la realización, la organización, función y prerrogativas de los partidos políticos y las formas específicas de su intervención en los procesos electorales del Estado; así como la calificación de procedencia, organización, desarrollo, cómputo y declaración de resultados de los mecanismos de participación ciudadana; en armonización con la normativa aplicable*
 
-….
+*….*
 
-….
+*….*
 
-….
+*….*
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 1. Este Código es de orden público y tiene por objeto regular la función estatal de preparación, desarrollo, vigilancia y calificación de los procesos electorales ordinarios y extraordinarios que se celebran para elegir a la persona titular del Poder Ejecutivo Estatal y de los municipios en nuestra entidad, así como a los integrantes de cada uno de los Cabildos en los mismos y; a las y los integrantes del Pleno del Congreso del Estado.
+*Artículo 1. Este Código es de orden público y tiene por objeto regular la función estatal de preparación, desarrollo, vigilancia y calificación de los procesos electorales ordinarios y extraordinarios que se celebran para elegir a la persona titular del Poder Ejecutivo Estatal y de los municipios en nuestra entidad, así como a los integrantes de cada uno de los Cabildos en los mismos y; a las y los integrantes del Pleno del Congreso del Estado.*
 
-Establece el marco jurídico que garantiza la efectividad del sufragio y, con ello, la vigencia de las instituciones republicanas y democráticas, a través del libre ejercicio de los derechos políticos de la ciudadanía; la realización, la organización función y prerrogativas de los partidos políticos y las formas específicas de su intervención en los procesos electorales del Estado; así como la calificación de procedencia, organización, desarrollo, cómputo y declaración de resultados de los mecanismos de participación ciudadana; en armonización con la normativa aplicable.
+*Establece el marco jurídico que garantiza la efectividad del sufragio y, con ello, la vigencia de las instituciones republicanas y democráticas, a través del libre ejercicio de los derechos políticos de la ciudadanía; la realización, la organización función y prerrogativas de los partidos políticos y las formas específicas de su intervención en los procesos electorales del Estado; así como la calificación de procedencia, organización, desarrollo, cómputo y declaración de resultados de los mecanismos de participación ciudadana; en armonización con la normativa aplicable.*
 
 *REFORMA VIGENTE.- Reformados los párrafos segundo y cuarto, por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Establece el marco jurídico que garantiza la efectividad del sufragio y, con ello, la vigencia de las instituciones republicanas y democráticas, a través del libre ejercicio de los derechos políticos de los ciudadanos; la realización, la organización, función y prerrogativas de los partidos políticos y las formas específicas de su intervención en los procesos electorales del Estado; así como la organización, desarrollo, cómputo y declaración de resultados de los mecanismos de participación ciudadana; en armonización con la normativa aplicable.*
 
-La interpretación de este Código será conforme a los criterios gramatical, sistemático y funcional, atendiendo a lo dispuesto en el segundo párrafo del artículo 1o. y el último párrafo del artículo 14 de la Constitución Política de los Estados Unidos Mexicanos.
+*La interpretación de este Código será conforme a los criterios gramatical, sistemático y funcional, atendiendo a lo dispuesto en el segundo párrafo del artículo 1o. y el último párrafo del artículo 14 de la Constitución Política de los Estados Unidos Mexicanos.*
 
 ###### Artículo 2.
 
@@ -91,7 +91,7 @@ La ciudadanía, los partidos políticos, los Poderes Ejecutivo y Legislativo y l
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: La aplicación de las disposiciones contenidas en este Código corresponde al Instituto Morelense de Procesos Electorales y Participación Ciudadana y al Tribunal Electoral del Estado de Morelos, en sus respectivos ámbitos de competencia.*
 
-Los ciudadanos, los partidos políticos y los Poderes Ejecutivo y Legislativo son corresponsables en la preparación, desarrollo, vigilancia y calificación del proceso electoral, mediante las instituciones, procedimientos y normas que sanciona este ordenamiento y demás leyes aplicables.
+*Los ciudadanos, los partidos políticos y los Poderes Ejecutivo y Legislativo son corresponsables en la preparación, desarrollo, vigilancia y calificación del proceso electoral, mediante las instituciones, procedimientos y normas que sanciona este ordenamiento y demás leyes aplicables.*
 
 ###### Artículo 4.
 
@@ -157,109 +157,109 @@ XXVI. Sistema Normativo Indígena, Es el conjunto de principios, normas orales o
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- se reforma de manera integral el artículo 4, por ARTÍCULO PRIMERO del Decreto No. 1013, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200 de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo \*4. …*
+*REFORMA VIGENTE.- se reforma de manera integral el artículo 4, por ARTÍCULO PRIMERO del Decreto No. 1013, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200 de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo 4. …*
 
-Candidatos Independientes, a los ciudadanos que una vez satisfechos los requisitos contenidos en la normativa, se les otorgue el registro respectivo, para tener, en lo que resulte aplicable, los derechos y obligaciones de los partidos políticos, ante las autoridades administrativas y jurisdiccionales locales;
+*Candidatos Independientes, a los ciudadanos que una vez satisfechos los requisitos contenidos en la normativa, se les otorgue el registro respectivo, para tener, en lo que resulte aplicable, los derechos y obligaciones de los partidos políticos, ante las autoridades administrativas y jurisdiccionales locales;*
 
-Código, al Código de Instituciones y Procedimientos Electorales para el Estado de Morelos;
+*Código, al Código de Instituciones y Procedimientos Electorales para el Estado de Morelos;*
 
-Congreso, al Congreso del Estado de Morelos;
+*Congreso, al Congreso del Estado de Morelos;*
 
-Consejo Estatal, al Consejo Estatal Electoral del Instituto Morelense de Procesos Electorales y Participación Ciudadana;
+*Consejo Estatal, al Consejo Estatal Electoral del Instituto Morelense de Procesos Electorales y Participación Ciudadana;*
 
-Constitución Federal, a la Constitución Política de los Estados Unidos Mexicanos;
+*Constitución Federal, a la Constitución Política de los Estados Unidos Mexicanos;*
 
-Constitución, a la Constitución Política del Estado Libre y Soberano de Morelos;
+*Constitución, a la Constitución Política del Estado Libre y Soberano de Morelos;*
 
-Determinaciones, a los acuerdos y resoluciones del Consejo Estatal Electoral;
+*Determinaciones, a los acuerdos y resoluciones del Consejo Estatal Electoral;*
 
-Gobernador, al Gobernador Constitucional del Estado de Morelos;
+*Gobernador, al Gobernador Constitucional del Estado de Morelos;*
 
-Instituto Morelense, al Instituto Morelense de Procesos Electorales y Participación Ciudadana;
+*Instituto Morelense, al Instituto Morelense de Procesos Electorales y Participación Ciudadana;*
 
-Instituto Nacional, al Instituto Nacional Electoral;
+*Instituto Nacional, al Instituto Nacional Electoral;*
 
-XI. Mecanismos de participación ciudadana, a los previstos en la Ley de la materia;
+*XI. Mecanismos de participación ciudadana, a los previstos en la Ley de la materia;*
 
-XII. Normativa, a la Constitución Federal, los Tratados Internacionales, la Constitución, la Ley General de Instituciones y Procedimientos Electorales, la Ley General de Partidos Políticos, los reglamentos, lineamientos, resoluciones, acuerdos y determinaciones que dicte el Instituto Nacional, de aplicación directa o complementaria en el actuar del Instituto Morelense;
+*XII. Normativa, a la Constitución Federal, los Tratados Internacionales, la Constitución, la Ley General de Instituciones y Procedimientos Electorales, la Ley General de Partidos Políticos, los reglamentos, lineamientos, resoluciones, acuerdos y determinaciones que dicte el Instituto Nacional, de aplicación directa o complementaria en el actuar del Instituto Morelense;*
 
-XIII. Órganos jurisdiccionales estatales, al Tribunal Electoral del Estado de Morelos, Tribunal de Justicia Administrativa del Estado de Morelos, al Tribunal Unitario de Justicia para Adolescentes y a los demás órganos que por virtud de la normativa federal y estatal conozcan de las controversias suscitadas en el ámbito de sus competencias;
+*XIII. Órganos jurisdiccionales estatales, al Tribunal Electoral del Estado de Morelos, Tribunal de Justicia Administrativa del Estado de Morelos, al Tribunal Unitario de Justicia para Adolescentes y a los demás órganos que por virtud de la normativa federal y estatal conozcan de las controversias suscitadas en el ámbito de sus competencias;*
 
-XIV. Partidos políticos, a los Partidos Políticos Nacionales y Locales debidamente registrados ante el Instituto Nacional o ante el Instituto Morelense, según sea el caso;
+*XIV. Partidos políticos, a los Partidos Políticos Nacionales y Locales debidamente registrados ante el Instituto Nacional o ante el Instituto Morelense, según sea el caso;*
 
-XV. Periódico Oficial, al Periódico Oficial “Tierra y Libertad”, órgano de difusión del Gobierno del Estado de Morelos, y
+*XV. Periódico Oficial, al Periódico Oficial “Tierra y Libertad”, órgano de difusión del Gobierno del Estado de Morelos, y*
 
-XVI. Tribunal Electoral, al Tribunal Electoral del Estado de Morelos.
+*XVI. Tribunal Electoral, al Tribunal Electoral del Estado de Morelos.*
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 4.- Para los efectos del presente Código, se entenderá por:
+*Artículo 4.- Para los efectos del presente Código, se entenderá por:*
 
-I. Candidatas o candidatos Independientes, a las ciudadanas y ciudadanos que una vez satisfechos los requisitos contenidos en la normativa, se les otorgue el registro respectivo, para tener, en lo que resulte aplicable, los derechos y obligaciones de los partidos políticos, ante las autoridades administrativas y jurisdiccionales locales;
+*I. Candidatas o candidatos Independientes, a las ciudadanas y ciudadanos que una vez satisfechos los requisitos contenidos en la normativa, se les otorgue el registro respectivo, para tener, en lo que resulte aplicable, los derechos y obligaciones de los partidos políticos, ante las autoridades administrativas y jurisdiccionales locales;*
 
-II. Ciudadanas o Ciudadanos, Ciudadanía: Las personas que teniendo la calidad de mexicanas reúnan los requisitos determinados en el artículo 34 de la Constitución Política de los Estados Unidos Mexicanos;
+*II. Ciudadanas o Ciudadanos, Ciudadanía: Las personas que teniendo la calidad de mexicanas reúnan los requisitos determinados en el artículo 34 de la Constitución Política de los Estados Unidos Mexicanos;*
 
-III. Código, al Código de Instituciones y Procedimientos Electorales para el Estado de Morelos;
+*III. Código, al Código de Instituciones y Procedimientos Electorales para el Estado de Morelos;*
 
-IV. Congreso, al Congreso del Estado de Morelos;
+*IV. Congreso, al Congreso del Estado de Morelos;*
 
-V. Consejo Estatal, al Consejo Estatal Electoral del Instituto Morelense de Procesos Electorales y Participación Ciudadana;
+*V. Consejo Estatal, al Consejo Estatal Electoral del Instituto Morelense de Procesos Electorales y Participación Ciudadana;*
 
-VI. Constitución Federal, a la Constitución Política de los Estados Unidos Mexicanos;
+*VI. Constitución Federal, a la Constitución Política de los Estados Unidos Mexicanos;*
 
-VII. Constitución, a la Constitución Política del Estado Libre y Soberano de Morelos;
+*VII. Constitución, a la Constitución Política del Estado Libre y Soberano de Morelos;*
 
-VIII. Determinaciones, a los acuerdos y resoluciones del Consejo Estatal Electoral;
+*VIII. Determinaciones, a los acuerdos y resoluciones del Consejo Estatal Electoral;*
 
-IX. Titular del Poder Ejecutivo; al Gobernador o Gobernadora.
+*IX. Titular del Poder Ejecutivo; al Gobernador o Gobernadora.*
 
-X. Instituto Morelense, al Instituto Morelense de Procesos Electorales y Participación Ciudadana;
+*X. Instituto Morelense, al Instituto Morelense de Procesos Electorales y Participación Ciudadana;*
 
-XI. Instituto Nacional, al Instituto Nacional Electoral;
+*XI. Instituto Nacional, al Instituto Nacional Electoral;*
 
-XII. Mecanismos de participación ciudadana, a los previstos en la Ley de la materia;
+*XII. Mecanismos de participación ciudadana, a los previstos en la Ley de la materia;*
 
-XIII. Normativa, a la Constitución Federal, los Tratados Internacionales, la Constitución, la Ley General de Instituciones y Procedimientos Electorales, la Ley General de Partidos Políticos, los reglamentos, lineamientos, resoluciones, acuerdos y determinaciones que dicte el Instituto Nacional, de aplicación directa o complementaria en el actuar del Instituto Morelense;
+*XIII. Normativa, a la Constitución Federal, los Tratados Internacionales, la Constitución, la Ley General de Instituciones y Procedimientos Electorales, la Ley General de Partidos Políticos, los reglamentos, lineamientos, resoluciones, acuerdos y determinaciones que dicte el Instituto Nacional, de aplicación directa o complementaria en el actuar del Instituto Morelense;*
 
-XIV. Órganos jurisdiccionales estatales, al Tribunal Electoral del Estado de Morelos, Tribunal de Justicia Administrativa del Estado de Morelos, al Tribunal Unitario de Justicia para Adolescentes y a los demás órganos que por virtud de la normativa federal y estatal conozcan de las controversias suscitadas en el ámbito de sus competencias;
+*XIV. Órganos jurisdiccionales estatales, al Tribunal Electoral del Estado de Morelos, Tribunal de Justicia Administrativa del Estado de Morelos, al Tribunal Unitario de Justicia para Adolescentes y a los demás órganos que por virtud de la normativa federal y estatal conozcan de las controversias suscitadas en el ámbito de sus competencias;*
 
-XV. Paridad de género: Igualdad política entre mujeres y hombres, se garantiza con la asignación del 50% mujeres y 50% hombres en candidaturas e integración en cargos de elección popular en el Congreso del Estado y en los Ayuntamientos.
+*XV. Paridad de género: Igualdad política entre mujeres y hombres, se garantiza con la asignación del 50% mujeres y 50% hombres en candidaturas e integración en cargos de elección popular en el Congreso del Estado y en los Ayuntamientos.*
 
-XVI. Partidos políticos, a los Partidos Políticos Nacionales y Locales debidamente registrados ante el Instituto Nacional o ante el Instituto Morelense, según sea el caso;
+*XVI. Partidos políticos, a los Partidos Políticos Nacionales y Locales debidamente registrados ante el Instituto Nacional o ante el Instituto Morelense, según sea el caso;*
 
-XVII. Periódico Oficial, al Periódico Oficial “Tierra y Libertad”, órgano de difusión del Gobierno del Estado de Morelos, y
+*XVII. Periódico Oficial, al Periódico Oficial “Tierra y Libertad”, órgano de difusión del Gobierno del Estado de Morelos, y*
 
-XVIII. Tribunal Electoral, al Tribunal Electoral del Estado de Morelos.
+*XVIII. Tribunal Electoral, al Tribunal Electoral del Estado de Morelos.*
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Para los efectos del presente Código, se entenderá por:*
 
-I. Candidatos Independientes, a los ciudadanos que una vez satisfechos los requisitos contenidos en la normativa, se les otorgue el registro respectivo, para tener, en lo que resulte aplicable, los derechos y obligaciones de los partidos políticos, ante las autoridades administrativas y jurisdiccionales locales;
+*I. Candidatos Independientes, a los ciudadanos que una vez satisfechos los requisitos contenidos en la normativa, se les otorgue el registro respectivo, para tener, en lo que resulte aplicable, los derechos y obligaciones de los partidos políticos, ante las autoridades administrativas y jurisdiccionales locales;*
 
-II. Código, al Código de Instituciones y Procedimientos Electorales para el Estado de Morelos;
+*II. Código, al Código de Instituciones y Procedimientos Electorales para el Estado de Morelos;*
 
-III. Congreso, al Congreso del Estado de Morelos;
+*III. Congreso, al Congreso del Estado de Morelos;*
 
-IV. Consejo Estatal, al Consejo Estatal Electoral del Instituto Morelense de Procesos Electorales y Participación Ciudadana;
+*IV. Consejo Estatal, al Consejo Estatal Electoral del Instituto Morelense de Procesos Electorales y Participación Ciudadana;*
 
-V. Constitución Federal, a la Constitución Política de los Estados Unidos Mexicanos;
+*V. Constitución Federal, a la Constitución Política de los Estados Unidos Mexicanos;*
 
-VI. Constitución, a la Constitución Política del Estado Libre y Soberano de Morelos;
+*VI. Constitución, a la Constitución Política del Estado Libre y Soberano de Morelos;*
 
-VII. Determinaciones, a los acuerdos y resoluciones del Consejo Estatal Electoral;
+*VII. Determinaciones, a los acuerdos y resoluciones del Consejo Estatal Electoral;*
 
-VIII. Gobernador, al Gobernador Constitucional del Estado de Morelos;
+*VIII. Gobernador, al Gobernador Constitucional del Estado de Morelos;*
 
-IX. Instituto Morelense, al Instituto Morelense de Procesos Electorales y Participación Ciudadana;
+*IX. Instituto Morelense, al Instituto Morelense de Procesos Electorales y Participación Ciudadana;*
 
-X. Instituto Nacional, al Instituto Nacional Electoral;
+*X. Instituto Nacional, al Instituto Nacional Electoral;*
 
-XI. Normativa, a la Constitución Federal, la Constitución, la Ley General de Instituciones y Procedimientos Electorales, la Ley General de Partidos Políticos, los reglamentos, lineamientos, resoluciones, acuerdos y determinaciones que dicte el Instituto Nacional, de aplicación directa o complementaria en el actuar del Instituto Morelense;
+*XI. Normativa, a la Constitución Federal, la Constitución, la Ley General de Instituciones y Procedimientos Electorales, la Ley General de Partidos Políticos, los reglamentos, lineamientos, resoluciones, acuerdos y determinaciones que dicte el Instituto Nacional, de aplicación directa o complementaria en el actuar del Instituto Morelense;*
 
-XII. Partidos políticos, a los Partidos Políticos Nacionales y Locales debidamente registrados ante el Instituto Nacional o ante el Instituto Morelense, según sea el caso;
+*XII. Partidos políticos, a los Partidos Políticos Nacionales y Locales debidamente registrados ante el Instituto Nacional o ante el Instituto Morelense, según sea el caso;*
 
-XIII. Periódico Oficial, al Periódico Oficial “Tierra y Libertad” órgano de difusión del Gobierno del Estado de Morelos, y
+*XIII. Periódico Oficial, al Periódico Oficial “Tierra y Libertad” órgano de difusión del Gobierno del Estado de Morelos, y*
 
-XIV. Tribunal Electoral, al Tribunal Electoral del Estado de Morelos.
+*XIV. Tribunal Electoral, al Tribunal Electoral del Estado de Morelos.*
 
 ### TÍTULO SEGUNDO · DE LA PARTICIPACIÓN DE LOS CIUDADANOS EN LAS ELECCIONES
 
@@ -295,33 +295,33 @@ IX. Los derechos político-electorales de la ciudadanía se ejercerán libres de
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- se reforma el primer y segundo párrafo y se adicionan las fracciones VIII y IX del artículo 5, por ARTÍCULO PRIMERO del Decreto No. 1013, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200 de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo \*5. El sufragio es un derecho y una obligación del ciudadano. El voto es universal, libre, secreto, directo, personal e intransferible. Queda prohibido todo acto de presión, inducción o coacción del voto, los cuales serán sancionados de conformidad a lo que establezca este Código y la normativa aplicable.*
+*REFORMA VIGENTE.- se reforma el primer y segundo párrafo y se adicionan las fracciones VIII y IX del artículo 5, por ARTÍCULO PRIMERO del Decreto No. 1013, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200 de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo 5. El sufragio es un derecho y una obligación del ciudadano. El voto es universal, libre, secreto, directo, personal e intransferible. Queda prohibido todo acto de presión, inducción o coacción del voto, los cuales serán sancionados de conformidad a lo que establezca este Código y la normativa aplicable.*
 
-Los ciudadanos morelenses tendrán, de forma enunciativa más no limitativa, los siguientes derechos político-electorales:
+*Los ciudadanos morelenses tendrán, de forma enunciativa más no limitativa, los siguientes derechos político-electorales:*
 
-…
+*…*
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 5. El sufragio es un derecho y una obligación de la ciudadanía. El voto es universal, libre, secreto, directo, personal e intransferible. Queda prohibido todo acto de presión, inducción o coacción del voto, los cuales serán sancionados de conformidad a lo que establezca este Código y la normativa aplicable.
+*Artículo 5. El sufragio es un derecho y una obligación de la ciudadanía. El voto es universal, libre, secreto, directo, personal e intransferible. Queda prohibido todo acto de presión, inducción o coacción del voto, los cuales serán sancionados de conformidad a lo que establezca este Código y la normativa aplicable.*
 
-La ciudadanía morelense tendrá, de forma enunciativa más no limitativa, los siguientes derechos político-electorales:
+*La ciudadanía morelense tendrá, de forma enunciativa más no limitativa, los siguientes derechos político-electorales:*
 
-I a la V...
+*I a la V...*
 
-VI. Participar como observador electoral en los comicios locales;
+*VI. Participar como observador electoral en los comicios locales;*
 
-VII. Participar en los mecanismos de participación ciudadana;
+*VII. Participar en los mecanismos de participación ciudadana;*
 
-VIII. Los derechos político-electorales, se ejercerán libres de violencia política contra las mujeres en razón de género, y
+*VIII. Los derechos político-electorales, se ejercerán libres de violencia política contra las mujeres en razón de género, y*
 
-IX. Los derechos político-electorales de la ciudadanía se ejercerán libres de toda clase de discriminación en términos del artículo primero constitucional.
+*IX. Los derechos político-electorales de la ciudadanía se ejercerán libres de toda clase de discriminación en términos del artículo primero constitucional.*
 
 *REFORMA VIGENTE.- Reformado el párrafo segundo y las fracciones II y III, y se adicionan las fracciones IV, V, VI y VII, por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Los ciudadanos morelenses tendrán los siguientes derechos político-electorales:*
 
-I. Ser votado para todos los cargos de elección popular, en igualdad de oportunidades, garantizando la paridad entre hombres y mujeres, de conformidad con las disposiciones legales;
+*I. Ser votado para todos los cargos de elección popular, en igualdad de oportunidades, garantizando la paridad entre hombres y mujeres, de conformidad con las disposiciones legales;*
 
-II. Afiliarse y asociarse individual y libremente en partidos políticos;
+*II. Afiliarse y asociarse individual y libremente en partidos políticos;*
 
 ###### Artículo 6.
 
@@ -343,21 +343,21 @@ Los ciudadanos morelenses radicados en el extranjero podrán participar en la el
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Derogada la fracción III, por ARTÍCULO ÚNICO del Decreto No. 607, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/25. Antes decía: Artículo \*6. Tendrán derecho a votar los ciudadanos morelenses que cuenten con credencial para votar con fotografía o, una resolución favorable del Tribunal Electoral del Poder Judicial de la Federación, y no se encuentren dentro de los supuestos siguientes:*
+*REFORMA VIGENTE.- Derogada la fracción III, por ARTÍCULO ÚNICO del Decreto No. 607, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/25. Antes decía: Artículo 6. Tendrán derecho a votar los ciudadanos morelenses que cuenten con credencial para votar con fotografía o, una resolución favorable del Tribunal Electoral del Poder Judicial de la Federación, y no se encuentren dentro de los supuestos siguientes:*
 
-I. y II. …
+*I. y II. …*
 
-III. Estar sujeto a interdicción judicial o interno en establecimiento para toxicómanos o enfermos mentales;
+*III. Estar sujeto a interdicción judicial o interno en establecimiento para toxicómanos o enfermos mentales;*
 
-IV. a la VI. …
+*IV. a la VI. …*
 
-…
+*…*
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 6. Tendrán derecho a votar la ciudadanía morelense que cuenten con credencial para votar con fotografía y no se encuentren dentro de los supuestos siguientes:
+*Artículo 6. Tendrán derecho a votar la ciudadanía morelense que cuenten con credencial para votar con fotografía y no se encuentren dentro de los supuestos siguientes:*
 
-I. a VI. ...
+*I. a VI. ...*
 
 *REFORMA VIGENTE.- Reformado el párrafo inicial y se adiciona un párrafo final por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Tendrán derecho a votar los ciudadanos morelenses que cuenten con credencial para votar con fotografía y no se encuentren dentro de los supuestos siguientes:*
 
@@ -369,7 +369,7 @@ Para el ejercicio de sus derechos políticos electorales, los ciudadanos podrán
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 7. Para el ejercicio de sus derechos políticos electorales, los ciudadanos y ciudadanas podrán asociarse individual y libremente en partidos políticos, en los términos establecidos en la Ley General de Partidos Políticos y este Código.
+*Artículo 7. Para el ejercicio de sus derechos políticos electorales, los ciudadanos y ciudadanas podrán asociarse individual y libremente en partidos políticos, en los términos establecidos en la Ley General de Partidos Políticos y este Código.*
 
 ###### Artículo 7 Bis.
 
@@ -397,7 +397,7 @@ Es un derecho de los ciudadanos mexicanos poder participar como observadores ele
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 8. Es un derecho de las ciudadanas y ciudadanos mexicanos poder participar como observadores electorales en términos de lo dispuesto en el artículo 217, numeral 1, inciso i), de la Ley General de Instituciones y Procedimientos Electorales y este Código.
+*Artículo 8. Es un derecho de las ciudadanas y ciudadanos mexicanos poder participar como observadores electorales en términos de lo dispuesto en el artículo 217, numeral 1, inciso i), de la Ley General de Instituciones y Procedimientos Electorales y este Código.*
 
 ###### Artículo 9.
 
@@ -431,17 +431,17 @@ Será justificada la excusa del ciudadano, cuando haya sido designado representa
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 9. Son obligaciones político-electorales de los ciudadanos y ciudadanas:
+*Artículo 9. Son obligaciones político-electorales de los ciudadanos y ciudadanas:*
 
-I a VIII. ...
+*I a VIII. ...*
 
 ...
 
-Será justificada la excusa del ciudadano o ciudadana, cuando haya sido designado representante de un partido político o candidato independiente, de una coalición o desempeñe cargo o función dentro de un organismo electoral o cuando sea candidato propietario o suplente a cargo de elección popular.
+*Será justificada la excusa del ciudadano o ciudadana, cuando haya sido designado representante de un partido político o candidato independiente, de una coalición o desempeñe cargo o función dentro de un organismo electoral o cuando sea candidato propietario o suplente a cargo de elección popular.*
 
 *REFORMA VIGENTE.- Reformadas las fracciones VII y VIII por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: VII. Desempeñar gratuitamente las funciones electorales para las que sean convocados o designados, salvo las que se realicen profesionalmente, mismas que serán retribuidas de conformidad al presupuesto de egresos autorizado al Instituto Morelense, y*
 
-VIII. Integrar las mesas directivas de casilla en los términos de ley.
+*VIII. Integrar las mesas directivas de casilla en los términos de ley.*
 
 ###### Artículo 10.
 
@@ -457,9 +457,9 @@ Estas darán lugar a la aplicación de las sanciones correspondientes.
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 10. Son causas de responsabilidad de la ciudadanía:
+*Artículo 10. Son causas de responsabilidad de la ciudadanía:*
 
-I. a II….
+*I. a II….*
 
 ...
 
@@ -477,13 +477,13 @@ Tampoco serán elegibles los sentenciados por los delitos de agresión sexual, v
 
 *REFORMA VIGENTE: Se adiciona un último párrafo al artículo 11, por ARTÍCULO TERCERO dispositivo del Decreto No. 2352, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343, de fecha 2024/09/04. Vigencia 2024/09/05. Antes decía: Artículo 11.- …*
 
-…
+*…*
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 11. Son elegibles para los cargos a la Gubernatura, Diputaciones del Congreso del Estado e integrantes de los Ayuntamientos, la ciudadanía del Estado que, teniendo la calidad de electores, reúnan los requisitos que establece la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado Libre y Soberano de Morelos, así como las demás leyes aplicables y no haber sido condenada o condenado por el delito de violencia política contra mujeres en razón de género.
+*Artículo 11. Son elegibles para los cargos a la Gubernatura, Diputaciones del Congreso del Estado e integrantes de los Ayuntamientos, la ciudadanía del Estado que, teniendo la calidad de electores, reúnan los requisitos que establece la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado Libre y Soberano de Morelos, así como las demás leyes aplicables y no haber sido condenada o condenado por el delito de violencia política contra mujeres en razón de género.*
 
-No son elegibles para los cargos de elección popular, quienes hubieren ejercido como: Consejera o Consejero Presidente o en las Consejerías Electorales, personal directivo del Instituto Morelense o en alguna magistratura del Tribunal Electoral; en el modo y términos que establece la Constitución Política del Estado Libre y Soberano de Morelos.
+*No son elegibles para los cargos de elección popular, quienes hubieren ejercido como: Consejera o Consejero Presidente o en las Consejerías Electorales, personal directivo del Instituto Morelense o en alguna magistratura del Tribunal Electoral; en el modo y términos que establece la Constitución Política del Estado Libre y Soberano de Morelos.*
 
 ### TÍTULO TERCERO · DE LA ELECCIÓN DEL PODER EJECUTIVO, DEL PODER LEGISLATIVO Y DE LOS AYUNTAMIENTOS DEL ESTADO
 
@@ -499,9 +499,9 @@ Para la designación de Gobernador interino, provisional o sustituto, se estará
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 12. El ejercicio del Poder Ejecutivo se deposita en una sola persona que se denomina Gobernador o Gobernadora Constitucional del Estado, electa por voto directo y mayoría relativa, cada seis años, en toda la Entidad.
+*Artículo 12. El ejercicio del Poder Ejecutivo se deposita en una sola persona que se denomina Gobernador o Gobernadora Constitucional del Estado, electa por voto directo y mayoría relativa, cada seis años, en toda la Entidad.*
 
-Para la designación de una Gobernadora o Gobernador interino, provisional o sustituto, se estará a lo que dispone la Constitución Política del Estado Libre y Soberano de Morelos.
+*Para la designación de una Gobernadora o Gobernador interino, provisional o sustituto, se estará a lo que dispone la Constitución Política del Estado Libre y Soberano de Morelos.*
 
 #### CAPÍTULO II · DE LA ELECCIÓN DEL PODER LEGISLATIVO
 
@@ -521,29 +521,29 @@ Las personas Diputadas que pretendan reelegirse deberán estar en pleno ejercici
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO SEGUNDO dispositivo del Decreto No. 433, publicado en el Periódico Oficial “Tierra y Libertad”, número 6448 Extraordinaria, de fecha 2025/07/17. Vigencia: 2025/07/18. Antes decía: Artículo \*13. El ejercicio del Poder Legislativo se deposita en una asamblea que se denomina Congreso del Estado de Morelos, integrada por veinte diputados, doce diputados electos en igual número de distritos electorales, según el principio de mayoría relativa, y ocho diputados electos según el principio de representación proporcional.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO SEGUNDO dispositivo del Decreto No. 433, publicado en el Periódico Oficial “Tierra y Libertad”, número 6448 Extraordinaria, de fecha 2025/07/17. Vigencia: 2025/07/18. Antes decía: Artículo 13. El ejercicio del Poder Legislativo se deposita en una asamblea que se denomina Congreso del Estado de Morelos, integrada por veinte diputados, doce diputados electos en igual número de distritos electorales, según el principio de mayoría relativa, y ocho diputados electos según el principio de representación proporcional.*
 
-En la integración del Congreso, ningún partido político podrá contar con más de doce diputados por ambos principios.
+*En la integración del Congreso, ningún partido político podrá contar con más de doce diputados por ambos principios.*
 
-Los partidos políticos y las coaliciones deberán incluir en sus candidaturas para las diputaciones locales por mayoría relativa en los distritos que corresponda a personas reconocidas como indígenas, de acuerdo a lo establecido en este código.
+*Los partidos políticos y las coaliciones deberán incluir en sus candidaturas para las diputaciones locales por mayoría relativa en los distritos que corresponda a personas reconocidas como indígenas, de acuerdo a lo establecido en este código.*
 
-La elección consecutiva de los diputados propietarios a la Legislatura podrá ser hasta por cuatro periodos consecutivos.
+*La elección consecutiva de los diputados propietarios a la Legislatura podrá ser hasta por cuatro periodos consecutivos.*
 
-La postulación solo podrá ser realizada por el mismo partido o por cualquiera de los partidos integrantes de la coalición o candidatura común que los hubiere postulado salvo que hayan renunciado o perdido su militancia hasta antes de la mitad del término para el que fue electo.
+*La postulación solo podrá ser realizada por el mismo partido o por cualquiera de los partidos integrantes de la coalición o candidatura común que los hubiere postulado salvo que hayan renunciado o perdido su militancia hasta antes de la mitad del término para el que fue electo.*
 
-Los diputados que pretendan reelegirse deberán estar en pleno ejercicio de sus derechos políticos, cumplir con los requisitos que establece el artículo 25 de la Constitución Local.
+*Los diputados que pretendan reelegirse deberán estar en pleno ejercicio de sus derechos políticos, cumplir con los requisitos que establece el artículo 25 de la Constitución Local.*
 
 *REFORMA VIGENTE.- Se Adiciona un párrafo tercero del Artículo 13, por ARTÍCULO SEGUNDO del Decreto No. 1016, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08.*
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Artículo 13. El ejercicio del Poder Legislativo se deposita en una asamblea que se denomina Congreso del Estado de Morelos, integrada por veinte diputados, doce diputados electos en igual número de distritos electorales, según el principio de mayoría relativa, y ocho diputados electos según el principio de representación proporcional.*
 
-En la integración del Congreso, ningún partido político podrá contar con más de doce diputados por ambos principios.
+*En la integración del Congreso, ningún partido político podrá contar con más de doce diputados por ambos principios.*
 
-La elección consecutiva de los diputados propietarios a la Legislatura podrá ser hasta por cuatro periodos consecutivos.
+*La elección consecutiva de los diputados propietarios a la Legislatura podrá ser hasta por cuatro periodos consecutivos.*
 
-La postulación solo podrá ser realizada por el mismo partido o por cualquiera de los partidos integrantes de la coalición o candidatura común que los hubiere postulado salvo que hayan renunciado o perdido su militancia hasta antes de la mitad del término para el que fue electo.
+*La postulación solo podrá ser realizada por el mismo partido o por cualquiera de los partidos integrantes de la coalición o candidatura común que los hubiere postulado salvo que hayan renunciado o perdido su militancia hasta antes de la mitad del término para el que fue electo.*
 
-Los diputados que pretendan reelegirse deberán estar en pleno ejercicio de sus derechos políticos, cumplir con los requisitos que establece el artículo 25 de la Constitución Local.
+*Los diputados que pretendan reelegirse deberán estar en pleno ejercicio de sus derechos políticos, cumplir con los requisitos que establece el artículo 25 de la Constitución Local.*
 
 ###### Artículo 14.
 
@@ -551,45 +551,45 @@ El estado de Morelos se divide en dieciocho distritos electorales uninominales, 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO SEGUNDO dispositivo del Decreto No. 433, publicado en el Periódico Oficial “Tierra y Libertad”, número 6448 Extraordinaria, de fecha 2025/07/17. Vigencia: 2025/07/18. Antes decía: Artículo \*14. El estado de Morelos se divide en doce distritos electorales uninominales, determinados por el Instituto Nacional, de acuerdo a su facultad contenida en el artículo 214, numeral 1, de la Ley General de Instituciones y Procedimientos Electorales.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO SEGUNDO dispositivo del Decreto No. 433, publicado en el Periódico Oficial “Tierra y Libertad”, número 6448 Extraordinaria, de fecha 2025/07/17. Vigencia: 2025/07/18. Antes decía: Artículo 14. El estado de Morelos se divide en doce distritos electorales uninominales, determinados por el Instituto Nacional, de acuerdo a su facultad contenida en el artículo 214, numeral 1, de la Ley General de Instituciones y Procedimientos Electorales.*
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: El estado de Morelos se divide en dieciocho distritos electorales uninominales, sin perjuicio de la facultad contenida en el artículo 214, numeral 1, de la Ley General de Instituciones y Procedimientos Electorales, integrados de la siguiente forma:*
 
-Primer Distrito: Cuernavaca norte, que comprende el municipio de Huitzilac y la parte norte del municipio de Cuernavaca, con cabecera en la ciudad de Cuernavaca.
+*Primer Distrito: Cuernavaca norte, que comprende el municipio de Huitzilac y la parte norte del municipio de Cuernavaca, con cabecera en la ciudad de Cuernavaca.*
 
-Segundo Distrito: Cuernavaca oriente, que comprende la parte oriente del municipio de Cuernavaca, con cabecera en la ciudad de Cuernavaca.
+*Segundo Distrito: Cuernavaca oriente, que comprende la parte oriente del municipio de Cuernavaca, con cabecera en la ciudad de Cuernavaca.*
 
-Tercer Distrito: Cuernavaca poniente, que comprende la parte poniente del municipio de Cuernavaca, con cabecera en la ciudad de Cuernavaca.
+*Tercer Distrito: Cuernavaca poniente, que comprende la parte poniente del municipio de Cuernavaca, con cabecera en la ciudad de Cuernavaca.*
 
-Cuarto Distrito: Cuernavaca sur, que comprende la parte sur del municipio de Cuernavaca, con cabecera en la ciudad de Cuernavaca.
+*Cuarto Distrito: Cuernavaca sur, que comprende la parte sur del municipio de Cuernavaca, con cabecera en la ciudad de Cuernavaca.*
 
-Quinto Distrito: Temixco, que comprende los municipios de Temixco y Emiliano Zapata, con cabecera en la ciudad de Temixco.
+*Quinto Distrito: Temixco, que comprende los municipios de Temixco y Emiliano Zapata, con cabecera en la ciudad de Temixco.*
 
-Sexto Distrito: Jiutepec norte, que comprende la parte norte del municipio de Jiutepec, con cabecera en la ciudad de Jiutepec.
+*Sexto Distrito: Jiutepec norte, que comprende la parte norte del municipio de Jiutepec, con cabecera en la ciudad de Jiutepec.*
 
-Séptimo Distrito: Jiutepec sur, que comprende la parte sur del municipio de Jiutepec, con cabecera en la ciudad de Jiutepec.
+*Séptimo Distrito: Jiutepec sur, que comprende la parte sur del municipio de Jiutepec, con cabecera en la ciudad de Jiutepec.*
 
-Octavo Distrito: Tetecala, que comprende los municipios de Coatlán del Río, Mazatepec, Miacatlán, Tetecala y Xochitepec, con cabecera en Tetecala de la Reforma.
+*Octavo Distrito: Tetecala, que comprende los municipios de Coatlán del Río, Mazatepec, Miacatlán, Tetecala y Xochitepec, con cabecera en Tetecala de la Reforma.*
 
-Noveno Distrito: Puente de Ixtla, que comprende los municipios de Amacuzac y Puente de Ixtla, con cabecera en la ciudad de Puente de Ixtla.
+*Noveno Distrito: Puente de Ixtla, que comprende los municipios de Amacuzac y Puente de Ixtla, con cabecera en la ciudad de Puente de Ixtla.*
 
-Décimo Distrito: Zacatepec, que comprende los municipios de Tlaltizapán y Zacatepec, con cabecera en la ciudad de Zacatepec de Hidalgo.
+*Décimo Distrito: Zacatepec, que comprende los municipios de Tlaltizapán y Zacatepec, con cabecera en la ciudad de Zacatepec de Hidalgo.*
 
-Décimo Primer Distrito: Jojutla, que comprende los municipios de Jojutla y Tlaquiltenango, con cabecera en la ciudad de Jojutla de Juárez.
+*Décimo Primer Distrito: Jojutla, que comprende los municipios de Jojutla y Tlaquiltenango, con cabecera en la ciudad de Jojutla de Juárez.*
 
-Décimo Segundo Distrito: Yautepec poniente, que comprende el municipio de Tepoztlán y la parte poniente del municipio de Yautepec, con cabecera en la ciudad de Yautepec de Zaragoza.
+*Décimo Segundo Distrito: Yautepec poniente, que comprende el municipio de Tepoztlán y la parte poniente del municipio de Yautepec, con cabecera en la ciudad de Yautepec de Zaragoza.*
 
-Décimo Tercer Distrito: Yautepec oriente, que comprende la parte oriente del municipio de Yautepec y los municipios de Atlatlahucan, Tlalnepantla, Tlayacapan y Totolapan, con cabecera en la ciudad de Yautepec de Zaragoza.
+*Décimo Tercer Distrito: Yautepec oriente, que comprende la parte oriente del municipio de Yautepec y los municipios de Atlatlahucan, Tlalnepantla, Tlayacapan y Totolapan, con cabecera en la ciudad de Yautepec de Zaragoza.*
 
-Décimo Cuarto Distrito: Cuautla norte, que comprende la parte norte del municipio de Cuautla, con cabecera en la ciudad de Cuautla.
+*Décimo Cuarto Distrito: Cuautla norte, que comprende la parte norte del municipio de Cuautla, con cabecera en la ciudad de Cuautla.*
 
-Décimo Quinto Distrito: Cuautla sur, que comprende la parte sur del municipio de Cuautla, con cabecera en la ciudad de Cuautla.
+*Décimo Quinto Distrito: Cuautla sur, que comprende la parte sur del municipio de Cuautla, con cabecera en la ciudad de Cuautla.*
 
-Décimo Sexto Distrito: Ayala, que comprende el mismo municipio con cabecera en la ciudad de Ayala.
+*Décimo Sexto Distrito: Ayala, que comprende el mismo municipio con cabecera en la ciudad de Ayala.*
 
-Décimo Séptimo Distrito: Yecapixtla, que comprende los municipios de Ocuituco, Yecapixtla, Tetela del Volcán y Zacualpan de Amilpas, con cabecera en la ciudad de Yecapixtla.
+*Décimo Séptimo Distrito: Yecapixtla, que comprende los municipios de Ocuituco, Yecapixtla, Tetela del Volcán y Zacualpan de Amilpas, con cabecera en la ciudad de Yecapixtla.*
 
-Décimo Octavo Distrito: Jonacatepec, que comprende los municipios de Axochiapan, Jantetelco, Jonacatepec, Temoac y Tepalcingo, con cabecera en la ciudad de Jonacatepec.
+*Décimo Octavo Distrito: Jonacatepec, que comprende los municipios de Axochiapan, Jantetelco, Jonacatepec, Temoac y Tepalcingo, con cabecera en la ciudad de Jonacatepec.*
 
 ###### Artículo 14 Bis.
 
@@ -609,13 +609,13 @@ Para la elección de personas Diputadas, además de los distritos electorales un
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO SEGUNDO dispositivo del Decreto No. 433, publicado en el Periódico Oficial “Tierra y Libertad”, número 6448 Extraordinaria, de fecha 2025/07/17. Vigencia: 2025/07/18. Antes decía: Artículo \*15. Para la elección de Diputados, además de los distritos electorales uninominales, existirá una circunscripción plurinominal, constituida por toda la Entidad, en la que serán electos ocho diputados según el principio de representación proporcional, a través del sistema de lista estatal, integrada por hasta ocho candidatos propietarios y sus respectivos suplentes por cada partido político contendiente.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO SEGUNDO dispositivo del Decreto No. 433, publicado en el Periódico Oficial “Tierra y Libertad”, número 6448 Extraordinaria, de fecha 2025/07/17. Vigencia: 2025/07/18. Antes decía: Artículo 15. Para la elección de Diputados, además de los distritos electorales uninominales, existirá una circunscripción plurinominal, constituida por toda la Entidad, en la que serán electos ocho diputados según el principio de representación proporcional, a través del sistema de lista estatal, integrada por hasta ocho candidatos propietarios y sus respectivos suplentes por cada partido político contendiente.*
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 15. Para la elección de las Diputaciones, además de los distritos electorales uninominales, existirá una circunscripción plurinominal, constituida por toda la Entidad, en la que serán electas ocho diputaciones según el principio de representación proporcional, a través del sistema de lista estatal, integrada por hasta ocho candidatas y candidatos propietarios y sus respectivos suplentes del mismo género, en listado de prelación alternando fórmulas de género distinto de manera sucesiva, por cada partido político contendiente.
+*Artículo 15. Para la elección de las Diputaciones, además de los distritos electorales uninominales, existirá una circunscripción plurinominal, constituida por toda la Entidad, en la que serán electas ocho diputaciones según el principio de representación proporcional, a través del sistema de lista estatal, integrada por hasta ocho candidatas y candidatos propietarios y sus respectivos suplentes del mismo género, en listado de prelación alternando fórmulas de género distinto de manera sucesiva, por cada partido político contendiente.*
 
-Las listas de representación proporcional que presenten los partidos políticos se integrarán por fórmulas de candidaturas compuestas cada una por un propietario y un suplente del mismo género. En cada lista se alternarán las fórmulas de distinto género para garantizar el principio de paridad hasta agotar cada una de las listas. Posteriormente se intercalará la lista “A” y la “B”, para crear la lista definitiva en términos del presente Código.
+*Las listas de representación proporcional que presenten los partidos políticos se integrarán por fórmulas de candidaturas compuestas cada una por un propietario y un suplente del mismo género. En cada lista se alternarán las fórmulas de distinto género para garantizar el principio de paridad hasta agotar cada una de las listas. Posteriormente se intercalará la lista “A” y la “B”, para crear la lista definitiva en términos del presente Código.*
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Para la elección de Diputados, además de los distritos electorales uninominales, existirá una circunscripción plurinominal, constituida por toda la Entidad, en la que serán electos doce diputados según el principio de representación proporcional, a través del sistema de lista estatal, integrada por hasta doce candidatos propietarios y sus respectivos suplentes por cada partido político contendiente.*
 
@@ -647,109 +647,109 @@ c) Si aún quedaren diputaciones por asignar, estas se repartirán en orden decr
 
 d) Concluida la asignación total del número de diputaciones por el principio de representación proporcional a cada uno de los partidos políticos que superaron el tres por ciento de la votación válida emitida, se verificará si en el conjunto la integración total de la legislatura se encuentra distribuida paritariamente, es decir, cincuenta por ciento mujeres y cincuenta por ciento hombres, de no ser así, se deducirán tantas diputaciones electas por el principio de representación proporcional como sean necesarias para dar cabida a alcanzar la paridad de género, y se sustituirán por las fórmulas correspondientes. Para este fin, se alternará a los partidos políticos que hayan recibido diputaciones por el principio de representación proporcional, empezando por el partido que recibió el menor porcentaje de votación estatal emitida, y de ser necesario, continuando con el partido que haya recibido el segundo menor porcentaje de la votación estatal emitida, hasta alcanzar la paridad de género en el Congreso del Estado de Morelos, y
 
-e) Para el caso de la asignación de una diputación de grupos vulnerables, se realizará el mismo ejercicio de verificar si en el conjunto del total de las diputaciones de representación proporcional, se encuentra incluida una fórmula de diputación asignada a personas pertenecientes a la categoría de grupos vulnerables, de no ser así, se hará el ajuste en la última curul de representación proporcional asignada al partido.
+e) Para el caso de la asignación de una diputación de grupos vulnerables, se realizará el mismo ejercicio de verificar si en el conjunto del total de las diputaciones de representación proporcional, se encuentra incluida una fórmula de diputación asignada a personas pertenecientes a la categoría de grupos vulnerables, de no ser así, se hará el ajuste en la última curul de representación proporcional asignada al partido.
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO SEGUNDO dispositivo del Decreto No. 433, publicado en el Periódico Oficial “Tierra y Libertad”, número 6448 Extraordinaria, de fecha 2025/07/17. Vigencia: 2025/07/18. Antes decía: Artículo \*16.- Para la asignación de diputaciones de representación proporcional se procederá conforme a los siguientes criterios y fórmula de asignación:*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO SEGUNDO dispositivo del Decreto No. 433, publicado en el Periódico Oficial “Tierra y Libertad”, número 6448 Extraordinaria, de fecha 2025/07/17. Vigencia: 2025/07/18. Antes decía: Artículo 16.- Para la asignación de diputaciones de representación proporcional se procederá conforme a los siguientes criterios y fórmula de asignación:*
 
-I. Tendrán derecho a participar partidos políticos que habiendo registrado candidatas o candidatos de mayoría relativa en cuando menos ocho distritos uninominales, hayan alcanzado por lo menos el tres por ciento de la votación estatal efectiva.
+*I. Tendrán derecho a participar partidos políticos que habiendo registrado candidatas o candidatos de mayoría relativa en cuando menos ocho distritos uninominales, hayan alcanzado por lo menos el tres por ciento de la votación estatal efectiva.*
 
-Ningún partido político podrá contar con un número de diputaciones por ambos principios que representen un porcentaje del total de la Legislatura, que exceda en ocho puntos a su porcentaje de votación estatal emitida. Esta disposición no se aplicará al partido político que, por sus triunfos en distritos uninominales, obtenga un porcentaje de curules del total de la legislatura, superior a la suma del porcentaje de su votación estatal emitida más el ocho por ciento, en todo caso, deberá observarse que ningún partido político sobrepase de doce diputados por ambos principios. II. Para tal efecto se entenderá como votación estatal emitida; los votos depositados en las urnas, y votación estatal efectiva; la que resulte de deducir de la votación estatal emitida, los votos nulos, los de candidatos no registrados.
+*Ningún partido político podrá contar con un número de diputaciones por ambos principios que representen un porcentaje del total de la Legislatura, que exceda en ocho puntos a su porcentaje de votación estatal emitida. Esta disposición no se aplicará al partido político que, por sus triunfos en distritos uninominales, obtenga un porcentaje de curules del total de la legislatura, superior a la suma del porcentaje de su votación estatal emitida más el ocho por ciento, en todo caso, deberá observarse que ningún partido político sobrepase de doce diputados por ambos principios. II. Para tal efecto se entenderá como votación estatal emitida; los votos depositados en las urnas, y votación estatal efectiva; la que resulte de deducir de la votación estatal emitida, los votos nulos, los de candidatos no registrados.*
 
-III. La asignación de diputaciones se realizará mediante la aplicación de una fórmula en la que se considerará el cociente natural y el resto mayor, en forma independiente a los triunfos en distritos de mayoría que se obtengan y en atención al orden que tuviesen las candidatas o candidatos en las listas respectivas de cada partido político.
+*III. La asignación de diputaciones se realizará mediante la aplicación de una fórmula en la que se considerará el cociente natural y el resto mayor, en forma independiente a los triunfos en distritos de mayoría que se obtengan y en atención al orden que tuviesen las candidatas o candidatos en las listas respectivas de cada partido político.*
 
-IV. Para los efectos del presente Código, se entenderá por:
+*IV. Para los efectos del presente Código, se entenderá por:*
 
-a) Cociente Natural: Como el resultado de dividir la votación válida emitida, entre los ocho diputaciones de representación proporcional, y
+*a) Cociente Natural: Como el resultado de dividir la votación válida emitida, entre los ocho diputaciones de representación proporcional, y*
 
-b) Resto Mayor: Como el remanente más alto, entre el resto de las votaciones de cada partido político, una vez hecha la distribución de diputaciones, mediante la aplicación del cociente natural. El resto mayor se utilizará, siguiendo el orden decreciente, cuando aún hubiese diputaciones por distribuir;
+*b) Resto Mayor: Como el remanente más alto, entre el resto de las votaciones de cada partido político, una vez hecha la distribución de diputaciones, mediante la aplicación del cociente natural. El resto mayor se utilizará, siguiendo el orden decreciente, cuando aún hubiese diputaciones por distribuir;*
 
-V. La aplicación de la fórmula se desarrollará observando el siguiente procedimiento:
+*V. La aplicación de la fórmula se desarrollará observando el siguiente procedimiento:*
 
-a) Se asignará una diputación a cada uno de los partidos políticos que hayan alcanzado por lo menos el tres por ciento de la votación válida emitida;
+*a) Se asignará una diputación a cada uno de los partidos políticos que hayan alcanzado por lo menos el tres por ciento de la votación válida emitida;*
 
-b) En una segunda asignación, se distribuirán tantas diputaciones como veces contenga el cociente natural la votación obtenida por cada uno de los partidos políticos con derecho a ello;
+*b) En una segunda asignación, se distribuirán tantas diputaciones como veces contenga el cociente natural la votación obtenida por cada uno de los partidos políticos con derecho a ello;*
 
-c) Si aún quedaren diputaciones por asignar, estas se repartirán en orden decreciente, atendiendo al resto mayor de cada partido político;
+*c) Si aún quedaren diputaciones por asignar, estas se repartirán en orden decreciente, atendiendo al resto mayor de cada partido político;*
 
-d) Concluida la asignación total del número de diputaciones por el principio de representación proporcional a cada uno de los partidos políticos que superaron el tres por ciento de la votación válida emitida, se verificará si en el conjunto la integración total de la legislatura se encuentra distribuida paritariamente, es decir, cincuenta por ciento mujeres y cincuenta por ciento hombres, de no ser así, se deducirán tantas diputaciones electas por el principio de representación proporcional como sean necesarias para dar cabida a alcanzar la paridad de género, y se sustituirán por las fórmulas correspondientes. Para este fin, se alternará a los partidos políticos que hayan recibido diputaciones por el principio de representación proporcional, empezando por el partido que recibió el menor porcentaje de votación estatal emitida, y de ser necesario, continuando con el partido que haya recibido el segundo menor porcentaje de la votación estatal emitida, hasta alcanzar la paridad de género en el Congreso del Estado de Morelos, y
+*d) Concluida la asignación total del número de diputaciones por el principio de representación proporcional a cada uno de los partidos políticos que superaron el tres por ciento de la votación válida emitida, se verificará si en el conjunto la integración total de la legislatura se encuentra distribuida paritariamente, es decir, cincuenta por ciento mujeres y cincuenta por ciento hombres, de no ser así, se deducirán tantas diputaciones electas por el principio de representación proporcional como sean necesarias para dar cabida a alcanzar la paridad de género, y se sustituirán por las fórmulas correspondientes. Para este fin, se alternará a los partidos políticos que hayan recibido diputaciones por el principio de representación proporcional, empezando por el partido que recibió el menor porcentaje de votación estatal emitida, y de ser necesario, continuando con el partido que haya recibido el segundo menor porcentaje de la votación estatal emitida, hasta alcanzar la paridad de género en el Congreso del Estado de Morelos, y*
 
-e) Para el caso de la asignación de una diputación de grupos vulnerables, se realizará el mismo ejercicio de verificar si en el conjunto del total de las diputaciones de representación proporcional, se encuentra incluida una fórmula de diputación asignada a personas pertenecientes a la categoría de grupos vulnerables, de no ser así́, se hará el ajuste en la última curul de representación proporcional asignada al partido.
+*e) Para el caso de la asignación de una diputación de grupos vulnerables, se realizará el mismo ejercicio de verificar si en el conjunto del total de las diputaciones de representación proporcional, se encuentra incluida una fórmula de diputación asignada a personas pertenecientes a la categoría de grupos vulnerables, de no ser así, se hará el ajuste en la última curul de representación proporcional asignada al partido.*
 
-*REFORMA VIGENTE.- se reforma el primer párrafo, las fracciones I, III, IV inciso A), y se adicionan los incisos A), D) y E) de la fracción V del artículo 16, por ARTÍCULO PRIMERO del Decreto No. 1013, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200 de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo \*16.- Para la asignación de diputados de representación proporcional se procederá conforme a los siguientes criterios y fórmula de asignación:*
+*REFORMA VIGENTE.- se reforma el primer párrafo, las fracciones I, III, IV inciso A), y se adicionan los incisos A), D) y E) de la fracción V del artículo 16, por ARTÍCULO PRIMERO del Decreto No. 1013, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200 de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo 16.- Para la asignación de diputados de representación proporcional se procederá conforme a los siguientes criterios y fórmula de asignación:*
 
-I. Tendrán derecho a participar en la asignación de diputados de representación proporcional, los partidos políticos que habiendo registrado candidatos de mayoría relativa en cuando menos ocho distritos uninominales, hayan alcanzado por lo menos el cinco por ciento de la votación estatal efectiva.
+*I. Tendrán derecho a participar en la asignación de diputados de representación proporcional, los partidos políticos que habiendo registrado candidatos de mayoría relativa en cuando menos ocho distritos uninominales, hayan alcanzado por lo menos el cinco por ciento de la votación estatal efectiva.*
 
-Ningún partido político podrá contar con un número de diputados por ambos principios que representen un porcentaje del total de la Legislatura, que exceda en ocho puntos a su porcentaje de votación estatal emitida. Esta disposición no se aplicará al partido político que, por sus triunfos en distritos uninominales, obtenga un porcentaje de curules del total de la legislatura, superior a la suma del porcentaje de su votación estatal emitida más el ocho por ciento, en todo caso, deberá observarse que ningún partido político sobrepase de doce diputados por ambos principios.
+*Ningún partido político podrá contar con un número de diputados por ambos principios que representen un porcentaje del total de la Legislatura, que exceda en ocho puntos a su porcentaje de votación estatal emitida. Esta disposición no se aplicará al partido político que, por sus triunfos en distritos uninominales, obtenga un porcentaje de curules del total de la legislatura, superior a la suma del porcentaje de su votación estatal emitida más el ocho por ciento, en todo caso, deberá observarse que ningún partido político sobrepase de doce diputados por ambos principios.*
 
-II. ...
+*II. ...*
 
-III. La asignación de diputados se realizará mediante la aplicación de una fórmula en la que se considerará el cociente natural y el resto mayor, en forma independiente a los triunfos en distritos de mayoría que se obtengan y en atención al orden que tuviesen los candidatos en las listas respectivas de cada partido político.
+*III. La asignación de diputados se realizará mediante la aplicación de una fórmula en la que se considerará el cociente natural y el resto mayor, en forma independiente a los triunfos en distritos de mayoría que se obtengan y en atención al orden que tuviesen los candidatos en las listas respectivas de cada partido político.*
 
-IV. Para los efectos del presente Código, se entenderá por:
+*IV. Para los efectos del presente Código, se entenderá por:*
 
-a) Cociente Natural: Como el resultado de dividir la votación válida emitida, entre los ocho diputados de representación proporcional, y
+*a) Cociente Natural: Como el resultado de dividir la votación válida emitida, entre los ocho diputados de representación proporcional, y*
 
-b) …
+*b) …*
 
-V. La aplicación de la fórmula se desarrollará observando el siguiente procedimiento:
+*V. La aplicación de la fórmula se desarrollará observando el siguiente procedimiento:*
 
-a) Se asignará un diputado a cada uno de los partidos políticos que hayan alcanzado por lo menos el cinco por ciento de la votación válida emitida;
+*a) Se asignará un diputado a cada uno de los partidos políticos que hayan alcanzado por lo menos el cinco por ciento de la votación válida emitida;*
 
-b) al c) …
+*b) al c) …*
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 16.- Para la asignación de Diputadas y Diputados de representación proporcional se procederá respetando el principio de paridad de género, conforme a los siguientes criterios, fórmula de asignación, conceptos y principios:
+*Artículo 16.- Para la asignación de Diputadas y Diputados de representación proporcional se procederá respetando el principio de paridad de género, conforme a los siguientes criterios, fórmula de asignación, conceptos y principios:*
 
-I. Tendrán derecho a participar en la asignación de diputaciones de representación proporcional, los partidos políticos que por sí o en coalición registren candidaturas de mayoría relativa en cuando menos quince distritos uninominales y que, como partido político, hayan alcanzado por lo menos el cuatro por ciento de la votación estatal emitida.
+*I. Tendrán derecho a participar en la asignación de diputaciones de representación proporcional, los partidos políticos que por sí o en coalición registren candidaturas de mayoría relativa en cuando menos quince distritos uninominales y que, como partido político, hayan alcanzado por lo menos el cuatro por ciento de la votación estatal emitida.*
 
-Ningún partido político podrá contar con un número de diputaciones por ambos principios que representen un porcentaje del total de la Legislatura, que exceda en ocho puntos a su porcentaje de votación estatal emitida. Esta disposición no se aplicará al partido político que, por sus triunfos en distritos uninominales, obtenga un porcentaje de curules del total de la legislatura, superior a la suma del porcentaje de su votación estatal emitida más el ocho por ciento, en todo caso, deberá observarse que ningún partido político sobrepase de dieciséis diputaciones por ambos principios.
+*Ningún partido político podrá contar con un número de diputaciones por ambos principios que representen un porcentaje del total de la Legislatura, que exceda en ocho puntos a su porcentaje de votación estatal emitida. Esta disposición no se aplicará al partido político que, por sus triunfos en distritos uninominales, obtenga un porcentaje de curules del total de la legislatura, superior a la suma del porcentaje de su votación estatal emitida más el ocho por ciento, en todo caso, deberá observarse que ningún partido político sobrepase de dieciséis diputaciones por ambos principios.*
 
-II. La aplicación de la fórmula se desarrollará observando el siguiente procedimiento:
+*II. La aplicación de la fórmula se desarrollará observando el siguiente procedimiento:*
 
-a) Se asignará una diputación a cada uno de los partidos políticos que hayan alcanzado por lo menos el cuatro por ciento de la votación válida emitida;
+*a) Se asignará una diputación a cada uno de los partidos políticos que hayan alcanzado por lo menos el cuatro por ciento de la votación válida emitida;*
 
-b) En una segunda asignación, se distribuirán tantas diputaciones como veces contenga el cociente natural la votación obtenida por cada uno de los partidos políticos con derecho a ello, y
+*b) En una segunda asignación, se distribuirán tantas diputaciones como veces contenga el cociente natural la votación obtenida por cada uno de los partidos políticos con derecho a ello, y*
 
-c) Si aún quedaren diputaciones por asignar, estas se repartirán en orden decreciente, atendiendo al resto mayor de cada partido político.
+*c) Si aún quedaren diputaciones por asignar, estas se repartirán en orden decreciente, atendiendo al resto mayor de cada partido político.*
 
-III. Cociente natural: es el resultado de dividir la votación válida emitida entre el número de Diputaciones de representación proporcional por asignar, en los términos de este Código;
+*III. Cociente natural: es el resultado de dividir la votación válida emitida entre el número de Diputaciones de representación proporcional por asignar, en los términos de este Código;*
 
-IV. Cociente de distribución: Es el resultado de dividir la votación ajustada entre el número de Diputaciones de representación proporcional que quedan por asignar, una vez verificado el límite máximo de sobrerrepresentación, en los términos de este Código;
+*IV. Cociente de distribución: Es el resultado de dividir la votación ajustada entre el número de Diputaciones de representación proporcional que quedan por asignar, una vez verificado el límite máximo de sobrerrepresentación, en los términos de este Código;*
 
-V. Lista "A": Relación de cuatro fórmulas de candidaturas a las diputaciones: propietario y suplente del mismo género, listados en orden de prelación alternando fórmulas de género distinto de manera sucesiva, a elegir por el principio de representación proporcional, de las cuales una deberá estar integrada por una fórmula de candidatura indígena;
+*V. Lista "A": Relación de cuatro fórmulas de candidaturas a las diputaciones: propietario y suplente del mismo género, listados en orden de prelación alternando fórmulas de género distinto de manera sucesiva, a elegir por el principio de representación proporcional, de las cuales una deberá estar integrada por una fórmula de candidatura indígena;*
 
-VI. Lista "B": Relación de cuatro fórmulas de candidaturas a las diputaciones que no resultaron electos por el principio de mayoría relativa del distrito en que participaron, pero que alcanzaron a nivel distrital los mayores porcentajes de la votación local emitida, comparados respecto de otras fórmulas de su propio partido en esa misma elección; con la finalidad de garantizar la paridad de género, una vez que se determinó el primer lugar de ésta lista, el segundo lugar será ocupado por la fórmula del otro género con mayor porcentaje de la votación local emitida, e irán intercalando de esta manera hasta concluir la integración de la lista.
+*VI. Lista "B": Relación de cuatro fórmulas de candidaturas a las diputaciones que no resultaron electos por el principio de mayoría relativa del distrito en que participaron, pero que alcanzaron a nivel distrital los mayores porcentajes de la votación local emitida, comparados respecto de otras fórmulas de su propio partido en esa misma elección; con la finalidad de garantizar la paridad de género, una vez que se determinó el primer lugar de ésta lista, el segundo lugar será ocupado por la fórmula del otro género con mayor porcentaje de la votación local emitida, e irán intercalando de esta manera hasta concluir la integración de la lista.*
 
-VII. Lista Definitiva, es el resultado de intercalar las fórmulas de candidaturas de las Listas "A" y "B". La definición del orden de la lista definitiva integrada por candidaturas de la lista “A” o “B”, corresponde exclusivamente a las dirigencias de los partidos. Dicha lista se integrará una vez obtenida la votación válida emitida o la votación ajustada según sea el caso;
+*VII. Lista Definitiva, es el resultado de intercalar las fórmulas de candidaturas de las Listas "A" y "B". La definición del orden de la lista definitiva integrada por candidaturas de la lista “A” o “B”, corresponde exclusivamente a las dirigencias de los partidos. Dicha lista se integrará una vez obtenida la votación válida emitida o la votación ajustada según sea el caso;*
 
-VIII. Resto mayor: Es el remanente más alto entre los restos de las votaciones de cada partido, una vez hecha la distribución de espacios mediante cociente natural, el cual se utilizará cuando aún existan diputaciones por distribuir;
+*VIII. Resto mayor: Es el remanente más alto entre los restos de las votaciones de cada partido, una vez hecha la distribución de espacios mediante cociente natural, el cual se utilizará cuando aún existan diputaciones por distribuir;*
 
-IX. Votación ajustada: es la que resulte de deducir de la votación válida emitida los votos a favor de los partidos políticos a los que se les dedujo Diputadas o Diputados de representación proporcional por rebasar el límite de sobrerrepresentación y por superar el techo de dieciséis Diputados por ambos principios;
+*IX. Votación ajustada: es la que resulte de deducir de la votación válida emitida los votos a favor de los partidos políticos a los que se les dedujo Diputadas o Diputados de representación proporcional por rebasar el límite de sobrerrepresentación y por superar el techo de dieciséis Diputados por ambos principios;*
 
-X. Votación total emitida: es la suma de todos los votos depositados en las urnas en la elección de Diputaciones en todas las urnas del Estado de Morelos;
+*X. Votación total emitida: es la suma de todos los votos depositados en las urnas en la elección de Diputaciones en todas las urnas del Estado de Morelos;*
 
-XI. Votación válida emitida: es la que resulte de deducir de la votación total emitida, los votos a favor de candidatos no registrados y los votos nulos. Servirá para determinar si los partidos políticos cumplen con el umbral de votación establecido en la Constitución;
+*XI. Votación válida emitida: es la que resulte de deducir de la votación total emitida, los votos a favor de candidatos no registrados y los votos nulos. Servirá para determinar si los partidos políticos cumplen con el umbral de votación establecido en la Constitución;*
 
-XII. Votación estatal emitida: es la que resulte de deducir de la votación válida emitida, la votación a favor de los candidatos sin partido y los votos a favor de los partidos políticos que no alcanzaron el umbral de la votación válida emitida;
+*XII. Votación estatal emitida: es la que resulte de deducir de la votación válida emitida, la votación a favor de los candidatos sin partido y los votos a favor de los partidos políticos que no alcanzaron el umbral de la votación válida emitida;*
 
-XIII. Concluida la asignación total del número de diputaciones por el principio de representación proporcional a cada uno de los partidos políticos que superaron el cuatro por ciento de la votación válida emitida, se verificará si en conjunto con el total de Diputadas y Diputados electos se cumple con el principio de paridad en la integración del Congreso, y
+*XIII. Concluida la asignación total del número de diputaciones por el principio de representación proporcional a cada uno de los partidos políticos que superaron el cuatro por ciento de la votación válida emitida, se verificará si en conjunto con el total de Diputadas y Diputados electos se cumple con el principio de paridad en la integración del Congreso, y*
 
-XIV. En caso de existir una integración de las diputaciones electas por ambos principios no paritaria, se deducirán tantas diputaciones electas por el principio de representación proporcional como sean necesarias del género sobrerrepresentado, y se sustituirán por las fórmulas del género subrepresentado, hasta agotar la lista.
+*XIV. En caso de existir una integración de las diputaciones electas por ambos principios no paritaria, se deducirán tantas diputaciones electas por el principio de representación proporcional como sean necesarias del género sobrerrepresentado, y se sustituirán por las fórmulas del género subrepresentado, hasta agotar la lista.*
 
-Para este fin, se alternará a los partidos políticos que hayan recibido diputaciones por el principio de representación proporcional, empezando por el partido que recibió el menor porcentaje de votación estatal emitida, y de ser necesario, continuando con el partido que haya recibido el segundo menor porcentaje de la votación estatal emitida y así sucesivamente en orden ascendente hasta cubrir la paridad.
+*Para este fin, se alternará a los partidos políticos que hayan recibido diputaciones por el principio de representación proporcional, empezando por el partido que recibió el menor porcentaje de votación estatal emitida, y de ser necesario, continuando con el partido que haya recibido el segundo menor porcentaje de la votación estatal emitida y así sucesivamente en orden ascendente hasta cubrir la paridad.*
 
 *REFORMA VIGENTE.- Reformada la facción I, el inciso a) de la facción IV y el inciso a) de la fracción V, por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: I. Tendrán derecho a participar en la asignación de diputados de representación proporcional, los partidos políticos que habiendo registrado candidatos de mayoría relativa en cuando menos doce distritos uninominales, hayan alcanzado por lo menos el tres por ciento de la votación estatal efectiva.*
 
-Ningún partido político podrá contar con un número de diputados por ambos principios que representen un porcentaje del total de la Legislatura, que exceda en ocho puntos a su porcentaje de votación estatal emitida. Esta disposición no se aplicará al partido político que, por sus triunfos en distritos uninominales, obtenga un porcentaje de curules del total de la legislatura, superior a la suma del porcentaje de su votación estatal emitida más el ocho por ciento, en todo caso, deberá observarse que ningún partido político sobrepase de dieciocho diputados por ambos principios.
+*Ningún partido político podrá contar con un número de diputados por ambos principios que representen un porcentaje del total de la Legislatura, que exceda en ocho puntos a su porcentaje de votación estatal emitida. Esta disposición no se aplicará al partido político que, por sus triunfos en distritos uninominales, obtenga un porcentaje de curules del total de la legislatura, superior a la suma del porcentaje de su votación estatal emitida más el ocho por ciento, en todo caso, deberá observarse que ningún partido político sobrepase de dieciocho diputados por ambos principios.*
 
-a) Cociente Natural: Como el resultado de dividir la votación estatal efectiva, entre los doce diputados de representación proporcional, y
+*a) Cociente Natural: Como el resultado de dividir la votación estatal efectiva, entre los doce diputados de representación proporcional, y*
 
-a) Se asignará un diputado a cada uno de los partidos políticos que hayan alcanzado por lo menos el tres por ciento de la votación estatal efectiva;
+*a) Se asignará un diputado a cada uno de los partidos políticos que hayan alcanzado por lo menos el tres por ciento de la votación estatal efectiva;*
 
-DECLARACIÓN DE INVALIDEZ: Mediante resolución del Pleno de la Suprema Corte de Justicia de la Nación, con fecha 24 de agosto de 2017, dictada en la acción de inconstitucionalidad 40/2017 y sus acumuladas, 42/2017 y 43/2017, se declaró la invalidez del primer párrafo de la fracción I, así como del inciso a) de la fracción V del presente artículo. Sentencia en engrose y pendiente de publicación en el Diario Oficial de la Federación y el Periódico Oficial “Tierra y Libertad”.
+*DECLARACIÓN DE INVALIDEZ: Mediante resolución del Pleno de la Suprema Corte de Justicia de la Nación, con fecha 24 de agosto de 2017, dictada en la acción de inconstitucionalidad 40/2017 y sus acumuladas, 42/2017 y 43/2017, se declaró la invalidez del primer párrafo de la fracción I, así como del inciso a) de la fracción V del presente artículo. Sentencia en engrose y pendiente de publicación en el Diario Oficial de la Federación y el Periódico Oficial “Tierra y Libertad”.*
 
 #### CAPÍTULO III · DE LA ELECCIÓN DE LOS AYUNTAMIENTOS
 
@@ -773,33 +773,33 @@ Los miembros de los Ayuntamientos que pretendan reelegirse deberán cumplir con 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se Reforma de manera integral el Artículo 17, por ARTÍCULO PRIMERO del Decreto No. 1016, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo \*17. El municipio libre es la base de la división territorial y de la organización política y administrativa del Estado; estará gobernado por un ayuntamiento de elección popular directa, integrado por un Presidente Municipal y un Síndico, electos por el principio de mayoría relativa, y por regidores electos según el principio de representación proporcional.*
+*REFORMA VIGENTE.- Se Reforma de manera integral el Artículo 17, por ARTÍCULO PRIMERO del Decreto No. 1016, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo 17. El municipio libre es la base de la división territorial y de la organización política y administrativa del Estado; estará gobernado por un ayuntamiento de elección popular directa, integrado por un Presidente Municipal y un Síndico, electos por el principio de mayoría relativa, y por regidores electos según el principio de representación proporcional.*
 
-Para las elecciones de los integrantes de los ayuntamientos se estará a lo dispuesto por la Constitución, la Ley General de Instituciones y Procedimientos Electorales, la Ley Orgánica Municipal del Estado de Morelos y el presente Código.
+*Para las elecciones de los integrantes de los ayuntamientos se estará a lo dispuesto por la Constitución, la Ley General de Instituciones y Procedimientos Electorales, la Ley Orgánica Municipal del Estado de Morelos y el presente Código.*
 
-La elección consecutiva para el cargo de presidentes municipales, síndicos y regidores de los Ayuntamientos será por un periodo adicional.
+*La elección consecutiva para el cargo de presidentes municipales, síndicos y regidores de los Ayuntamientos será por un periodo adicional.*
 
-La postulación sólo podrá ser realizada por el mismo partido o por cualquiera de los partidos integrantes de la coalición que lo hubiere postulado, salvo que hayan renunciado o perdido su militancia hasta antes de cumplir la mitad del periodo para el que fueron electos.
+*La postulación sólo podrá ser realizada por el mismo partido o por cualquiera de los partidos integrantes de la coalición que lo hubiere postulado, salvo que hayan renunciado o perdido su militancia hasta antes de cumplir la mitad del periodo para el que fueron electos.*
 
-Los miembros de los Ayuntamientos que pretendan reelegirse deberán cumplir con los requisitos previstos en el artículo 117 de la Constitución Local y en el artículo 163 de este Código.
+*Los miembros de los Ayuntamientos que pretendan reelegirse deberán cumplir con los requisitos previstos en el artículo 117 de la Constitución Local y en el artículo 163 de este Código.*
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 17. El municipio libre es la base de la división territorial y de la organización política y administrativa del Estado; estará gobernado por un Ayuntamiento de elección popular directa, integrado por una Presidencia Municipal y una Sindicatura, electas por el principio de mayoría relativa, y por Regidurías electas por el principio de representación proporcional.
+*Artículo 17. El municipio libre es la base de la división territorial y de la organización política y administrativa del Estado; estará gobernado por un Ayuntamiento de elección popular directa, integrado por una Presidencia Municipal y una Sindicatura, electas por el principio de mayoría relativa, y por Regidurías electas por el principio de representación proporcional.*
 
-En el registro de las candidaturas para las Alcaldías, Sindicaturas y Regidurías, los partidos políticos deberán garantizar el principio de paridad de género.
+*En el registro de las candidaturas para las Alcaldías, Sindicaturas y Regidurías, los partidos políticos deberán garantizar el principio de paridad de género.*
 
-Las fórmulas de candidaturas deberán considerar suplentes del mismo género que la persona propietaria.
+*Las fórmulas de candidaturas deberán considerar suplentes del mismo género que la persona propietaria.*
 
-La elección consecutiva para el cargo de titular en la Presidencia, Sindicatura y Regidurías de los Ayuntamientos será por un periodo adicional.
+*La elección consecutiva para el cargo de titular en la Presidencia, Sindicatura y Regidurías de los Ayuntamientos será por un periodo adicional.*
 
-La postulación deberá siempre privilegiar la paridad de género y sólo podrá ser realizada por el mismo partido o por cualquiera de los partidos integrantes de la coalición que lo hubiere postulado, salvo que hayan renunciado o perdido su militancia hasta antes de la mitad del periodo por el que fueron electos.
+*La postulación deberá siempre privilegiar la paridad de género y sólo podrá ser realizada por el mismo partido o por cualquiera de los partidos integrantes de la coalición que lo hubiere postulado, salvo que hayan renunciado o perdido su militancia hasta antes de la mitad del periodo por el que fueron electos.*
 
-En el caso de las personas titulares de las Presidencias Municipales, Sindicaturas y Regidurías que hayan obtenido el triunfo registrados como candidaturas independientes, también podrán ser postuladas a la reelección por un partido político, siempre y cuando se afilie a éste hasta antes de la mitad del término para el que fue electo.
+*En el caso de las personas titulares de las Presidencias Municipales, Sindicaturas y Regidurías que hayan obtenido el triunfo registrados como candidaturas independientes, también podrán ser postuladas a la reelección por un partido político, siempre y cuando se afilie a éste hasta antes de la mitad del término para el que fue electo.*
 
-Las y los integrantes de los Ayuntamientos que pretendan reelegirse deberán cumplir con los requisitos previstos en el artículo 117 de la Constitución Local y en el artículo 163 de este Código.
+*Las y los integrantes de los Ayuntamientos que pretendan reelegirse deberán cumplir con los requisitos previstos en el artículo 117 de la Constitución Local y en el artículo 163 de este Código.*
 
-En la elección e integración de los Ayuntamientos existirá la paridad de género tanto vertical como horizontal.
+*En la elección e integración de los Ayuntamientos existirá la paridad de género tanto vertical como horizontal.*
 
 *REFORMA VIGENTE.- Adicionados tres párrafos finales por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27.*
 
@@ -839,29 +839,29 @@ En términos de lo anterior, si a un partido se le deduce una regiduría asignad
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el tercer párrafo, se adicionan las fracciones I, II, inciso A), B) Y C) y la fracción III, inciso A), y se adicionan los párrafos último, penúltimo y antepenúltimo del artículo, por ARTÍCULO PRIMERO del Decreto No. 1013, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200 de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo \*18. …*
+*REFORMA VIGENTE.- Se reforma el tercer párrafo, se adicionan las fracciones I, II, inciso A), B) Y C) y la fracción III, inciso A), y se adicionan los párrafos último, penúltimo y antepenúltimo del artículo, por ARTÍCULO PRIMERO del Decreto No. 1013, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200 de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo 18. …*
 
 Al momento de realizar la asignación de regidurías, el Consejo Estatal observará las disposiciones constitucionales relativas a la sobre y subrepresentación; para ello se deberá observar la misma fórmula establecida para la asignación diputados por el principio de representación. DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 18. La asignación de regidurías se sujetará a las siguientes reglas:
+*Artículo 18. La asignación de regidurías se sujetará a las siguientes reglas:*
 
-I. Se sumarán los votos de los partidos que hayan obtenido cuando menos el cuatro por ciento del total de los sufragios emitidos en el municipio correspondiente; el resultado se dividirá entre el número de regidurías por atribuir para obtener un factor porcentual simple de distribución, asignándose a cada partido, en riguroso orden decreciente, tantas regidurías como número de factores alcance hasta completar las regidurías previstas.
+*I. Se sumarán los votos de los partidos que hayan obtenido cuando menos el cuatro por ciento del total de los sufragios emitidos en el municipio correspondiente; el resultado se dividirá entre el número de regidurías por atribuir para obtener un factor porcentual simple de distribución, asignándose a cada partido, en riguroso orden decreciente, tantas regidurías como número de factores alcance hasta completar las regidurías previstas.*
 
-II. El Consejo Estatal deberá garantizar la paridad de género en la integración de los Cabildos siguiendo las siguientes reglas:
+*II. El Consejo Estatal deberá garantizar la paridad de género en la integración de los Cabildos siguiendo las siguientes reglas:*
 
-a). Verificará que una vez asignadas las regidurías se logre la integración paritaria;
+*a). Verificará que una vez asignadas las regidurías se logre la integración paritaria;*
 
-b). En caso de no existir la integración paritaria se determinarán cuantas regidurías prevalecen del género sobrerrepresentado y se sustituirán por tantas fórmulas sea necesario del género subrepresentado;
+*b). En caso de no existir la integración paritaria se determinarán cuantas regidurías prevalecen del género sobrerrepresentado y se sustituirán por tantas fórmulas sea necesario del género subrepresentado;*
 
-c). Para este fin, se alternarán a los partidos políticos que hayan recibido regidurías por el principio de representación proporcional, empezando por el partido que recibió el menor porcentaje de votación emitida, y de ser necesario, continuando con el partido que haya recibido el segundo menor porcentaje de la votación emitida y así sucesivamente en orden ascendente hasta cubrir la paridad;
+*c). Para este fin, se alternarán a los partidos políticos que hayan recibido regidurías por el principio de representación proporcional, empezando por el partido que recibió el menor porcentaje de votación emitida, y de ser necesario, continuando con el partido que haya recibido el segundo menor porcentaje de la votación emitida y así sucesivamente en orden ascendente hasta cubrir la paridad;*
 
-d). En términos de lo anterior, si a un partido se le deduce una regiduría de un género sobrerrepresentado, tendrá que ser sustituido por uno del género subrepresentado para cumplir la paridad, pero en todos los casos dicha sustitución deberá provenir de la lista de donde haya sido deducido, respetando la prelación.
+*d). En términos de lo anterior, si a un partido se le deduce una regiduría de un género sobrerrepresentado, tendrá que ser sustituido por uno del género subrepresentado para cumplir la paridad, pero en todos los casos dicha sustitución deberá provenir de la lista de donde haya sido deducido, respetando la prelación.*
 
-Las vacantes de integrantes titulares de las regidurías, serán cubiertas por las o los suplentes de la fórmula electa respectivamente, que deberán ser del mismo género que el titular. Si la vacante se presenta respecto de la fórmula completa, será cubierta por aquella fórmula del mismo partido y género que siga en el orden de la lista respectiva.
+*Las vacantes de integrantes titulares de las regidurías, serán cubiertas por las o los suplentes de la fórmula electa respectivamente, que deberán ser del mismo género que el titular. Si la vacante se presenta respecto de la fórmula completa, será cubierta por aquella fórmula del mismo partido y género que siga en el orden de la lista respectiva.*
 
-III. Al momento de realizar la asignación de regidurías, el Consejo Estatal observará las disposiciones constitucionales relativas a la sobre y subrepresentación; para ello se deberá observar la misma fórmula establecida para la asignación de diputaciones por el principio de representación, y
+*III. Al momento de realizar la asignación de regidurías, el Consejo Estatal observará las disposiciones constitucionales relativas a la sobre y subrepresentación; para ello se deberá observar la misma fórmula establecida para la asignación de diputaciones por el principio de representación, y*
 
-IV. Ningún partido político podrá contar con más del sesenta por ciento de representación del total del Cabildo.
+*IV. Ningún partido político podrá contar con más del sesenta por ciento de representación del total del Cabildo.*
 
 *REFORMA VIGENTE.- Reformado el segundo párrafo y se adiciona un cuarto párrafo por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Se sumarán los votos de los partidos que hayan obtenido cuando menos el 1.5% del total de los sufragios emitidos en el municipio correspondiente; el resultado se dividirá entre el número de regidurías por atribuir para obtener un factor porcentual simple de distribución, asignándose a cada partido, en riguroso orden decreciente, tantas regidurías como número de factores alcance hasta completar las regidurías previstas.*
 
@@ -883,15 +883,15 @@ Las convocatorias a que hace alusión la fracción XXXIV del artículo 40 de la 
 
 *REFORMA VIGENTE.- Se Reforma el segundo párrafo; y se adiciona el tercer párrafo recorriéndose en su orden los subsecuentes párrafos, todo del Articulo 19, por ARTÍCULOS PRIMERO y SEGUNDO dispositivos del Decreto No. 1016, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo 19. Las elecciones ordinarias de Gobernador Constitucional del Estado, se celebrarán cada seis años, la de los Diputados del Congreso del Estado y la de los ayuntamientos cada tres años.*
 
-Las elecciones de los Poderes Legislativo y Ejecutivo, así como de los ayuntamientos, se realizarán en las mismas fechas en que se efectúen las elecciones federales; se deberá integrar una casilla única de conformidad con lo dispuesto en este Código, la normativa y los acuerdos que emita el Consejo General del Instituto Nacional.
+*Las elecciones de los Poderes Legislativo y Ejecutivo, así como de los ayuntamientos, se realizarán en las mismas fechas en que se efectúen las elecciones federales; se deberá integrar una casilla única de conformidad con lo dispuesto en este Código, la normativa y los acuerdos que emita el Consejo General del Instituto Nacional.*
 
-Los mecanismos de participación ciudadana que se convoquen se podrán efectuar en cualquier tiempo, salvo aquellos que requieran llevarse a cabo en una jornada electoral de elecciones constitucionales, de conformidad con la normativa aplicable.
+*Los mecanismos de participación ciudadana que se convoquen se podrán efectuar en cualquier tiempo, salvo aquellos que requieran llevarse a cabo en una jornada electoral de elecciones constitucionales, de conformidad con la normativa aplicable.*
 
-Las convocatorias a que hace alusión la fracción XXXIV del artículo 40 de la Constitución, se expedirán 30 días antes de la fecha de inicio del proceso electoral.
+*Las convocatorias a que hace alusión la fracción XXXIV del artículo 40 de la Constitución, se expedirán 30 días antes de la fecha de inicio del proceso electoral.*
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 19. Las elecciones ordinarias de Gobernador o Gobernadora Constitucional del Estado, se celebrarán cada seis años, la de los Diputados o Diputadas del Congreso del Estado y la de los Ayuntamientos cada tres años.
+*Artículo 19. Las elecciones ordinarias de Gobernador o Gobernadora Constitucional del Estado, se celebrarán cada seis años, la de los Diputados o Diputadas del Congreso del Estado y la de los Ayuntamientos cada tres años.*
 
 ...
 
@@ -901,9 +901,9 @@ Artículo 19. Las elecciones ordinarias de Gobernador o Gobernadora Constitucion
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Las elecciones ordinarias de Gobernador Constitucional del Estado, se celebrarán cada seis años, la de los Diputados del Congreso del Estado y la de los ayuntamientos cada tres años.*
 
-Las elecciones de los Poderes Legislativo y Ejecutivo, así como de los ayuntamientos, se realizarán en las mismas fechas en que se efectúen las elecciones federales; se deberá integrar una casilla única de conformidad con lo dispuesto en este Código, la normativa y los acuerdos que emita el Consejo General del Instituto Nacional.
+*Las elecciones de los Poderes Legislativo y Ejecutivo, así como de los ayuntamientos, se realizarán en las mismas fechas en que se efectúen las elecciones federales; se deberá integrar una casilla única de conformidad con lo dispuesto en este Código, la normativa y los acuerdos que emita el Consejo General del Instituto Nacional.*
 
-Las convocatorias a que hace alusión la fracción XXXIV del artículo 40 de la Constitución, se expedirán 30 días antes de la fecha de inicio del proceso electoral.
+*Las convocatorias a que hace alusión la fracción XXXIV del artículo 40 de la Constitución, se expedirán 30 días antes de la fecha de inicio del proceso electoral.*
 
 ###### Artículo 20.
 
@@ -917,11 +917,11 @@ Cuando en una elección ordinaria existan partidos políticos o candidatos indep
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 20. Las elecciones extraordinarias serán convocadas por el Congreso o por el Gobernador o Gobernadora, según lo establecido en la Constitución y se sujetarán a lo dispuesto por este ordenamiento, celebrándose en las fechas y términos que al efecto se señalen en la convocatoria correspondiente, cuyas disposiciones no podrán restringir los derechos que este Código reconoce a los ciudadanos, ciudadanas y a los partidos políticos, ni alterar las formalidades que establece.
+*Artículo 20. Las elecciones extraordinarias serán convocadas por el Congreso o por el Gobernador o Gobernadora, según lo establecido en la Constitución y se sujetarán a lo dispuesto por este ordenamiento, celebrándose en las fechas y términos que al efecto se señalen en la convocatoria correspondiente, cuyas disposiciones no podrán restringir los derechos que este Código reconoce a los ciudadanos, ciudadanas y a los partidos políticos, ni alterar las formalidades que establece.*
 
 ...
 
-Cuando en una elección ordinaria existan partidos políticos, candidatos o candidatas independientes que obtengan una votación igual y esta sea la más alta, ya resueltos los medios de impugnación que correspondan, la Legislatura del Estado convocará a elecciones extraordinarias, que se celebrarán en la fecha que se establezca en la propia convocatoria. En estas elecciones sólo participarán los partidos políticos, candidatos o candidatas independientes que hayan empatado en la votación.
+*Cuando en una elección ordinaria existan partidos políticos, candidatos o candidatas independientes que obtengan una votación igual y esta sea la más alta, ya resueltos los medios de impugnación que correspondan, la Legislatura del Estado convocará a elecciones extraordinarias, que se celebrarán en la fecha que se establezca en la propia convocatoria. En estas elecciones sólo participarán los partidos políticos, candidatos o candidatas independientes que hayan empatado en la votación.*
 
 ## LIBRO SEGUNDO · DE LOS PARTIDOS POLÍTICOS
 
@@ -941,25 +941,25 @@ Cada partido político de acuerdo a sus reglamentos y lineamientos establecidos 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el párrafo cuarto por ARTÍCULO SEGUNDO dispositivo del Decreto No. 750, publicado en el Periódico Oficial “Tierra y Libertad”, número 6489 Segunda Sección, de fecha 2025/11/12. Vigencia: 2025/11/13. Antes decía: Artículo \*21. …*
+*REFORMA VIGENTE.- Se reforma el párrafo cuarto por ARTÍCULO SEGUNDO dispositivo del Decreto No. 750, publicado en el Periódico Oficial “Tierra y Libertad”, número 6489 Segunda Sección, de fecha 2025/11/12. Vigencia: 2025/11/13. Antes decía: Artículo 21. …*
 
-…
+*…*
 
-…
+*…*
 
-Cada partido político de acuerdo a sus reglamentos y lineamientos establecidos en su vida interna, determinará los criterios para garantizar la postulación en las candidaturas de personas indígenas, y las pertenecientes a grupos vulnerables y asegurar las condiciones del párrafo anterior, bajo los principios de igualdad, no discriminación y progresividad.
+*Cada partido político de acuerdo a sus reglamentos y lineamientos establecidos en su vida interna, determinará los criterios para garantizar la postulación en las candidaturas de personas indígenas, y las pertenecientes a grupos vulnerables y asegurar las condiciones del párrafo anterior, bajo los principios de igualdad, no discriminación y progresividad.*
 
-*REFORMA VIGENTE.- Se reforma párrafo segundo y se adiciona párrafo tercero y cuarto del artículo 21, por ARTÍCULO PRIMERO del Decreto No. 1013, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200 de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo \*21. …*
+*REFORMA VIGENTE.- Se reforma párrafo segundo y se adiciona párrafo tercero y cuarto del artículo 21, por ARTÍCULO PRIMERO del Decreto No. 1013, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200 de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo 21. …*
 
-Para los efectos de este Código, en tratándose de asuntos de partidos políticos, la interpretación deberá tomar en cuenta el carácter de entidad de interés público de éstos como organización de ciudadanos, así como su libertad de decisión interna, el derecho a la auto organización de los mismos y el ejercicio de los derechos de sus militantes, en términos de la normativa.
+*Para los efectos de este Código, en tratándose de asuntos de partidos políticos, la interpretación deberá tomar en cuenta el carácter de entidad de interés público de éstos como organización de ciudadanos, así como su libertad de decisión interna, el derecho a la auto organización de los mismos y el ejercicio de los derechos de sus militantes, en términos de la normativa.*
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 21. Los partidos políticos son entidades de interés público; se rigen por la Ley General de Partidos Políticos, que determina las normas y requisitos para su registro, las formas específicas de su intervención en el proceso electoral, así como los derechos, obligaciones y prerrogativas que les corresponden, resultando aplicable, en lo conducente, lo dispuesto por este Código. Tienen como fin promover la participación del pueblo en la vida democrática, garantizar la participación paritaria en la integración de sus órganos y contribuir a la integración paritaria de los órganos de representación política y como organizaciones de ciudadanos, hacer posible el acceso de estos al ejercicio del poder público, de acuerdo con los programas, principios e ideas que postulen y mediante el sufragio universal, libre, secreto, directo, personal e intransferible.
+*Artículo 21. Los partidos políticos son entidades de interés público; se rigen por la Ley General de Partidos Políticos, que determina las normas y requisitos para su registro, las formas específicas de su intervención en el proceso electoral, así como los derechos, obligaciones y prerrogativas que les corresponden, resultando aplicable, en lo conducente, lo dispuesto por este Código. Tienen como fin promover la participación del pueblo en la vida democrática, garantizar la participación paritaria en la integración de sus órganos y contribuir a la integración paritaria de los órganos de representación política y como organizaciones de ciudadanos, hacer posible el acceso de estos al ejercicio del poder público, de acuerdo con los programas, principios e ideas que postulen y mediante el sufragio universal, libre, secreto, directo, personal e intransferible.*
 
 ...
 
-Cada partido político determinará y hará públicos los criterios para garantizar la paridad de género en las candidaturas locales, y deberán asegurar condiciones de igualdad sustantiva entre mujeres y hombres. En caso de incumplimiento a esta disposición serán acreedores a las sanciones que establezcan las leyes en la materia.
+*Cada partido político determinará y hará públicos los criterios para garantizar la paridad de género en las candidaturas locales, y deberán asegurar condiciones de igualdad sustantiva entre mujeres y hombres. En caso de incumplimiento a esta disposición serán acreedores a las sanciones que establezcan las leyes en la materia.*
 
 ###### Artículo 22.
 
@@ -1039,11 +1039,11 @@ Los partidos políticos deberán respetar en todo momento el derecho humano de a
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 27. Los partidos políticos locales tendrán a su cargo las obligaciones que se les imponen en la Ley General de Partidos Políticos, la demás normativa aplicable y las derivadas de las resoluciones que dicte el Instituto Morelense.
+*Artículo 27. Los partidos políticos locales tendrán a su cargo las obligaciones que se les imponen en la Ley General de Partidos Políticos, la demás normativa aplicable y las derivadas de las resoluciones que dicte el Instituto Morelense.*
 
-Además de lo anterior, en los municipios con población predominantemente indígena, los partidos políticos deberán garantizar la inclusión de la ciudadanía indígena que desee participar en los procesos de selección interna, respetando sus tradiciones, usos y costumbres, y que, en las planillas para la integración de los Ayuntamientos, la población indígena de esos municipios, cuantificada bajo el criterio pertenencia, esté proporcionalmente representada conforme al porcentaje de dicha población, respecto del total del municipio correspondiente, observando el principio de paridad de género.
+*Además de lo anterior, en los municipios con población predominantemente indígena, los partidos políticos deberán garantizar la inclusión de la ciudadanía indígena que desee participar en los procesos de selección interna, respetando sus tradiciones, usos y costumbres, y que, en las planillas para la integración de los Ayuntamientos, la población indígena de esos municipios, cuantificada bajo el criterio pertenencia, esté proporcionalmente representada conforme al porcentaje de dicha población, respecto del total del municipio correspondiente, observando el principio de paridad de género.*
 
-Los partidos políticos deberán respetar en todo momento el derecho humano de acceso a la información pública, en los términos que establezcan las leyes federales y locales de la materia.
+*Los partidos políticos deberán respetar en todo momento el derecho humano de acceso a la información pública, en los términos que establezcan las leyes federales y locales de la materia.*
 
 *REFORMA VIGENTE.- Reformado el primer párrafo, por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Los partidos políticos locales tendrán a su cargo las obligaciones que se les imponen en la Ley General de Partidos Políticos y las derivadas de las resoluciones que dicte el Instituto Morelense.*
 
@@ -1061,9 +1061,9 @@ Los candidatos, los partidos políticos y las autoridades electorales podrán de
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 29. Las y los dirigentes, representantes, afiliados de los partidos políticos locales, candidatos o candidatas a cargos de elección popular y miembros de equipos de campaña electoral, son responsables civil, administrativa y penalmente de los actos que realicen en el ejercicio de sus funciones, en términos de la normativa aplicable.
+*Artículo 29. Las y los dirigentes, representantes, afiliados de los partidos políticos locales, candidatos o candidatas a cargos de elección popular y miembros de equipos de campaña electoral, son responsables civil, administrativa y penalmente de los actos que realicen en el ejercicio de sus funciones, en términos de la normativa aplicable.*
 
-Los candidatos o candidatas, los partidos políticos y las autoridades electorales podrán denunciar ante las autoridades competentes los hechos o conductas que sean materia de responsabilidad civil, administrativa y penal.
+*Los candidatos o candidatas, los partidos políticos y las autoridades electorales podrán denunciar ante las autoridades competentes los hechos o conductas que sean materia de responsabilidad civil, administrativa y penal.*
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Los dirigentes, representantes y afiliados de los partidos políticos locales son responsables civil y penalmente de los actos que realicen en el ejercicio de sus funciones.*
 
@@ -1099,25 +1099,25 @@ Las cantidades a que se refiere la fracción I) del párrafo anterior serán ent
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el párrafo primero del inciso B) del artículo 30, por ARTÍCULO PRIMERO del Decreto No. 1013, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200 de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo \*30. …*
+*REFORMA VIGENTE.- Se reforma el párrafo primero del inciso B) del artículo 30, por ARTÍCULO PRIMERO del Decreto No. 1013, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200 de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo 30. …*
 
-a)…
+*a)…*
 
-b) El financiamiento público del Estado por actividades específicas, relativas a la educación, capacitación, investigación socioeconómica y política, así como a las tareas editoriales, equivaldrá al tres por ciento del monto total del financiamiento público que corresponda en cada año por actividades ordinarias. El treinta por ciento de la cantidad que resulte de acuerdo a lo señalado anteriormente, se distribuirá entre los partidos políticos en forma igualitaria y el setenta por ciento restante de acuerdo con el porcentaje de votos que hubieren obtenido en la elección de diputados inmediata anterior.
+*b) El financiamiento público del Estado por actividades específicas, relativas a la educación, capacitación, investigación socioeconómica y política, así como a las tareas editoriales, equivaldrá al tres por ciento del monto total del financiamiento público que corresponda en cada año por actividades ordinarias. El treinta por ciento de la cantidad que resulte de acuerdo a lo señalado anteriormente, se distribuirá entre los partidos políticos en forma igualitaria y el setenta por ciento restante de acuerdo con el porcentaje de votos que hubieren obtenido en la elección de diputados inmediata anterior.*
 
-…
+*…*
 
-c)…
+*c)…*
 
-d)…
+*d)…*
 
-…
+*…*
 
 *REFORMA VIGENTE.- Reformado el primer párrafo del inciso a), el tercer párrafo del inciso b) y el inciso c), y se adiciona un inciso d) con sus fracciones I y II y un párrafo final por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: a) El financiamiento público del Estado para el sostenimiento de sus actividades ordinarias permanentes se fijará anualmente, multiplicando el número total de ciudadanos inscritos en el padrón electoral por el sesenta y cinco por ciento del salario mínimo general diario vigente en el Distrito Federal.*
 
-b) Para la capacitación, promoción y el desarrollo del liderazgo político de las mujeres, cada partido político deberá destinar, anualmente, el tres por ciento del financiamiento público ordinario, y
+*b) Para la capacitación, promoción y el desarrollo del liderazgo político de las mujeres, cada partido político deberá destinar, anualmente, el tres por ciento del financiamiento público ordinario, y*
 
-c) El financiamiento público del estado para las actividades tendientes a la obtención del voto durante el año en que se elija Gobernador, Congreso y ayuntamientos, equivaldrá al cincuenta por ciento del financiamiento público que le corresponda a cada partido político por actividades ordinarias en ese mismo año; cuando sólo se elijan diputados y ayuntamientos, equivaldrá al treinta por ciento de dicho financiamiento por actividades ordinarias.
+*c) El financiamiento público del estado para las actividades tendientes a la obtención del voto durante el año en que se elija Gobernador, Congreso y ayuntamientos, equivaldrá al cincuenta por ciento del financiamiento público que le corresponda a cada partido político por actividades ordinarias en ese mismo año; cuando sólo se elijan diputados y ayuntamientos, equivaldrá al treinta por ciento de dicho financiamiento por actividades ordinarias.*
 
 ###### Artículo 31.
 
@@ -1181,13 +1181,13 @@ VII. Recibir y requerir para efectos de seguimiento los avisos de contratación,
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 37. Son facultades del Consejo Estatal, cuando ejerza la fiscalización por delegación, las siguientes:
+*Artículo 37. Son facultades del Consejo Estatal, cuando ejerza la fiscalización por delegación, las siguientes:*
 
-I. a II. …
+*I. a II. …*
 
-III. Vigilar que el origen y aplicación de los recursos de los partidos políticos observen las disposiciones legales, y que el ejercicio del mismo no menoscabe los derechos político electorales de las mujeres.
+*III. Vigilar que el origen y aplicación de los recursos de los partidos políticos observen las disposiciones legales, y que el ejercicio del mismo no menoscabe los derechos político electorales de las mujeres.*
 
-IV al VII. ...
+*IV al VII. ...*
 
 ###### Artículo 38.
 
@@ -1247,33 +1247,33 @@ En los procesos electorales mediante sistemas normativos indígenas y de acuerdo
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma fracción I y párrafo tercero y adiciona el séptimo párrafo del artículo 39, por ARTÍCULO PRIMERO del Decreto No. 1013, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200 de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo \*39. …*
+*REFORMA VIGENTE.- Se reforma fracción I y párrafo tercero y adiciona el séptimo párrafo del artículo 39, por ARTÍCULO PRIMERO del Decreto No. 1013, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200 de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo 39. …*
 
-I. Toda la propaganda electoral impresa deberá ser reciclable, fabricada con materiales biodegradables que no contengan sustancias tóxicas o nocivas para la salud o el medio ambiente. Los partidos políticos y candidatos independientes deberán presentar un plan de reciclaje de la propaganda que utilizarán durante su campaña.
+*I. Toda la propaganda electoral impresa deberá ser reciclable, fabricada con materiales biodegradables que no contengan sustancias tóxicas o nocivas para la salud o el medio ambiente. Los partidos políticos y candidatos independientes deberán presentar un plan de reciclaje de la propaganda que utilizarán durante su campaña.*
 
-Para efectos de este Código se entenderá por artículos promocionales utilitarios aquellos que contengan imágenes, signos, emblemas y expresiones que tengan por objeto difundir la imagen y propuestas del partido político, coalición o candidato que lo distribuye.
+*Para efectos de este Código se entenderá por artículos promocionales utilitarios aquellos que contengan imágenes, signos, emblemas y expresiones que tengan por objeto difundir la imagen y propuestas del partido político, coalición o candidato que lo distribuye.*
 
-Los artículos promocionales utilitarios sólo podrán ser elaborados con material textil;
+*Los artículos promocionales utilitarios sólo podrán ser elaborados con material textil;*
 
-II. a la VIII. …
+*II. a la VIII. …*
 
-…
+*…*
 
-La propaganda bajo cualquier modalidad de comunicación social, de acciones, programas, políticas públicas, obras, servicios y campañas de todo tipo que emprendan los poderes públicos, los órganos autónomos, las dependencias y entidades de la administración pública y cualquier otro ente público de los tres órdenes de gobierno, deberá tener carácter institucional y fines informativos, educativos o de orientación social. En ningún caso esta propaganda incluirá nombres, imágenes, voces o símbolos que impliquen promoción personalizada de cualquier servidor público.
+*La propaganda bajo cualquier modalidad de comunicación social, de acciones, programas, políticas públicas, obras, servicios y campañas de todo tipo que emprendan los poderes públicos, los órganos autónomos, las dependencias y entidades de la administración pública y cualquier otro ente público de los tres órdenes de gobierno, deberá tener carácter institucional y fines informativos, educativos o de orientación social. En ningún caso esta propaganda incluirá nombres, imágenes, voces o símbolos que impliquen promoción personalizada de cualquier servidor público.*
 
-…
+*…*
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 39. ...
+*Artículo 39. ...*
 
 ...
 
-I. Toda la propaganda electoral impresa deberá ser reciclable, fabricada con materiales biodegradables que no contengan sustancias tóxicas o nocivas para la salud o el medio ambiente. Los partidos políticos, candidatas y candidatos independientes deberán presentar un plan de reciclaje de la propaganda que utilizarán durante su campaña. Para efectos de este Código se entenderá por artículos promocionales utilitarios aquellos que contengan imágenes, signos, emblemas y expresiones que tengan por objeto difundir la imagen y propuestas del partido político, coalición o candidato que lo distribuye. Los artículos promocionales utilitarios sólo podrán ser elaborados con material textil;
+*I. Toda la propaganda electoral impresa deberá ser reciclable, fabricada con materiales biodegradables que no contengan sustancias tóxicas o nocivas para la salud o el medio ambiente. Los partidos políticos, candidatas y candidatos independientes deberán presentar un plan de reciclaje de la propaganda que utilizarán durante su campaña. Para efectos de este Código se entenderá por artículos promocionales utilitarios aquellos que contengan imágenes, signos, emblemas y expresiones que tengan por objeto difundir la imagen y propuestas del partido político, coalición o candidato que lo distribuye. Los artículos promocionales utilitarios sólo podrán ser elaborados con material textil;*
 
-II. a VIII. …
+*II. a VIII. …*
 
-Las únicas excepciones a lo anterior serán las campañas de información de las autoridades electorales, las relativas a servicios educativos y de salud, o las necesarias para la protección civil en casos de emergencia. Queda prohibida la propaganda política electoral que calumnie a las instituciones, los partidos o las personas, discriminen o constituyan actos de violencia política contra las mujeres en razón de género. discriminen o constituyan actos de violencia política contra las mujeres en razón de género. Las violaciones a lo dispuesto en el presente inciso serán sancionadas por las autoridades electorales competentes.
+*Las únicas excepciones a lo anterior serán las campañas de información de las autoridades electorales, las relativas a servicios educativos y de salud, o las necesarias para la protección civil en casos de emergencia. Queda prohibida la propaganda política electoral que calumnie a las instituciones, los partidos o las personas, discriminen o constituyan actos de violencia política contra las mujeres en razón de género. discriminen o constituyan actos de violencia política contra las mujeres en razón de género. Las violaciones a lo dispuesto en el presente inciso serán sancionadas por las autoridades electorales competentes.*
 
 ...
 
@@ -1281,11 +1281,11 @@ Las únicas excepciones a lo anterior serán las campañas de información de la
 
 *REFORMA VIGENTE.- Reformadas las facciones IV y IX, y adicionado el segundo párrafo de la fracción IX, por el artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: IV. Se prohíben las expresiones verbales escritas contrarias a la moral y a las buenas costumbres, o que injurien a las autoridades, a los demás partidos políticos o candidatos independientes, o que tiendan a incitar a la violencia y al desorden;*
 
-IX. Durante el tiempo que comprendan las campañas electorales locales y hasta la conclusión de la respectiva jornada comicial, deberá suspenderse la difusión de toda propaganda gubernamental en los medios de comunicación social estatales y municipales.
+*IX. Durante el tiempo que comprendan las campañas electorales locales y hasta la conclusión de la respectiva jornada comicial, deberá suspenderse la difusión de toda propaganda gubernamental en los medios de comunicación social estatales y municipales.*
 
-Las únicas excepciones a lo anterior serán las campañas de información de las autoridades electorales, las relativas a servicios educativos y de salud, o las necesarias para la protección civil en casos de emergencia. Queda prohibida la propaganda política electoral que denigre a las instituciones, los partidos o las personas. Las violaciones a lo dispuesto en el presente inciso serán sancionadas por las autoridades electorales competentes.
+*Las únicas excepciones a lo anterior serán las campañas de información de las autoridades electorales, las relativas a servicios educativos y de salud, o las necesarias para la protección civil en casos de emergencia. Queda prohibida la propaganda política electoral que denigre a las instituciones, los partidos o las personas. Las violaciones a lo dispuesto en el presente inciso serán sancionadas por las autoridades electorales competentes.*
 
-DECLARACIÓN DE INVALIDEZ: Mediante resolución del Pleno de la Suprema Corte de Justicia de la Nación, con fecha 24 de agosto de 2017, dictada en la acción de inconstitucionalidad 40/2017 y sus acumuladas, 42/2017 y 43/2017, se declaró la invalidez de la porción normativa que indica “contrarias a la moral y a las buenas costumbres, que injurien o” así como la porción normativa que indica “a las autoridades, a los demás partidos políticos o candidatos independientes” de la fracción IV así como la fracción IX del presente artículo. Sentencia en engrose y pendiente de publicación en el Diario Oficial de la Federación y el Periódico Oficial “Tierra y Libertad”.
+*DECLARACIÓN DE INVALIDEZ: Mediante resolución del Pleno de la Suprema Corte de Justicia de la Nación, con fecha 24 de agosto de 2017, dictada en la acción de inconstitucionalidad 40/2017 y sus acumuladas, 42/2017 y 43/2017, se declaró la invalidez de la porción normativa que indica “contrarias a la moral y a las buenas costumbres, que injurien o” así como la porción normativa que indica “a las autoridades, a los demás partidos políticos o candidatos independientes” de la fracción IV así como la fracción IX del presente artículo. Sentencia en engrose y pendiente de publicación en el Diario Oficial de la Federación y el Periódico Oficial “Tierra y Libertad”.*
 
 ###### Artículo 40.
 
@@ -1299,7 +1299,7 @@ El derecho a que se refiere el primer párrafo de este artículo se ejercerá en
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 40. Los partidos políticos, las y los precandidatos, candidatas y candidatos podrán ejercer el derecho de réplica que establece el primer párrafo del artículo 6 de la Constitución respecto de la información que presenten los medios de comunicación, cuando consideren que la misma ha deformado hechos o situaciones referentes a sus actividades.
+*Artículo 40. Los partidos políticos, las y los precandidatos, candidatas y candidatos podrán ejercer el derecho de réplica que establece el primer párrafo del artículo 6 de la Constitución respecto de la información que presenten los medios de comunicación, cuando consideren que la misma ha deformado hechos o situaciones referentes a sus actividades.*
 
 ...
 
@@ -1313,7 +1313,7 @@ Los partidos políticos y candidatos independientes que infrinjan las disposicio
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 41. Los partidos políticos, candidatas y candidatos independientes que infrinjan las disposiciones contenidas en el artículo 48 del presente Código, podrán ser denunciados ante el Consejo Estatal; la o el Consejero Presidente concederá un plazo de 48 horas para que el partido político de que se trate borre o quite, según sea el caso, la propaganda que hubiere fijado en contravención a ese; de no hacerlo, se pedirá a la autoridad municipal que lo haga, pero el costo que ello implique se duplicará y le será deducido del financiamiento público que le corresponda al partido político, entregándose el monto al Ayuntamiento que sufragó el gasto; en el caso de que el infractor sea candidato independiente, el costo será cubierto con su propio peculio.
+*Artículo 41. Los partidos políticos, candidatas y candidatos independientes que infrinjan las disposiciones contenidas en el artículo 48 del presente Código, podrán ser denunciados ante el Consejo Estatal; la o el Consejero Presidente concederá un plazo de 48 horas para que el partido político de que se trate borre o quite, según sea el caso, la propaganda que hubiere fijado en contravención a ese; de no hacerlo, se pedirá a la autoridad municipal que lo haga, pero el costo que ello implique se duplicará y le será deducido del financiamiento público que le corresponda al partido político, entregándose el monto al Ayuntamiento que sufragó el gasto; en el caso de que el infractor sea candidato independiente, el costo será cubierto con su propio peculio.*
 
 ###### Artículo 42.
 
@@ -1343,7 +1343,7 @@ La propaganda que en el transcurso de una campaña difundan por medios gráficos
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 45. La propaganda impresa que los candidatos utilicen durante la campaña electoral deberá contener, en todo caso, una identificación precisa del partido político o coalición que haya registrado al candidato o candidata, o bien la calidad de candidato independiente. La propaganda que en el transcurso de una campaña difundan por medios gráficos los partidos políticos, las coaliciones, candidatas y candidatos, no tendrán más límite que lo dispuesto en las normas aplicables, así como el respeto a la vida privada de los ciudadanos y ciudadanas, candidatos y candidatas, autoridades, las instituciones y los valores democráticos.
+*Artículo 45. La propaganda impresa que los candidatos utilicen durante la campaña electoral deberá contener, en todo caso, una identificación precisa del partido político o coalición que haya registrado al candidato o candidata, o bien la calidad de candidato independiente. La propaganda que en el transcurso de una campaña difundan por medios gráficos los partidos políticos, las coaliciones, candidatas y candidatos, no tendrán más límite que lo dispuesto en las normas aplicables, así como el respeto a la vida privada de los ciudadanos y ciudadanas, candidatos y candidatas, autoridades, las instituciones y los valores democráticos.*
 
 ###### Artículo 46.
 
@@ -1373,9 +1373,9 @@ El Consejo Estatal y los Consejos Distritales y Municipales electorales, dentro 
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 48. En la colocación de la propaganda electoral los partidos, candidatas y candidatos observarán las siguientes reglas:
+*Artículo 48. En la colocación de la propaganda electoral los partidos, candidatas y candidatos observarán las siguientes reglas:*
 
-I. a V. ...
+*I. a V. ...*
 
 ...
 
@@ -1389,7 +1389,7 @@ Los partidos políticos y los candidatos independientes accederán a radio y tel
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 49. Los partidos políticos, las y los candidatos independientes accederán a radio y televisión, conforme a lo establecido en la normatividad aplicable.
+*Artículo 49. Los partidos políticos, las y los candidatos independientes accederán a radio y televisión, conforme a lo establecido en la normatividad aplicable.*
 
 ###### Artículo 50.
 
@@ -1403,11 +1403,11 @@ Salvo disposición expresa, la autoridad competente para sancionar las conductas
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 50.- Queda prohibido para los partidos políticos, los precandidatos, las precandidatas y los candidatos y candidatas independientes contratar o adquirir tiempos en cualquier modalidad de radio y televisión, ya sea directa o indirectamente y en cualquier tiempo.
+*Artículo 50.- Queda prohibido para los partidos políticos, los precandidatos, las precandidatas y los candidatos y candidatas independientes contratar o adquirir tiempos en cualquier modalidad de radio y televisión, ya sea directa o indirectamente y en cualquier tiempo.*
 
-De igual forma, ninguna persona física o moral, sea a título propio o por cuenta de terceros, podrá contratar propaganda en radio y televisión dirigida a influir en las preferencias electorales de la ciudadanía a favor o en contra de partidos, precandidatas, precandidatos o candidatas, candidatos a cargos de elección popular o con la intención de infringir violencia mediática contra las mujeres.
+*De igual forma, ninguna persona física o moral, sea a título propio o por cuenta de terceros, podrá contratar propaganda en radio y televisión dirigida a influir en las preferencias electorales de la ciudadanía a favor o en contra de partidos, precandidatas, precandidatos o candidatas, candidatos a cargos de elección popular o con la intención de infringir violencia mediática contra las mujeres.*
 
-…
+*…*
 
 ###### Artículo 51.
 
@@ -1417,7 +1417,7 @@ El Instituto Morelense, así como el Tribunal Electoral, estarán impedidos para
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: El Instituto Morelense así como el Tribunal Electoral, estarán impedidos para contratar o adquirir tiempos de radio y televisión, sin importar su finalidad. Dichas autoridades electorales podrán disponer de los tiempos en radio y televisión que les sean asignados por el Instituto Nacional.*
 
-DECLARACIÓN DE INVALIDEZ: Mediante resolución del Pleno de la Suprema Corte de Justicia de la Nación, con fecha 24 de agosto de 2017, dictada en la acción de inconstitucionalidad 40/2017 y sus acumuladas, 42/2017 y 43/2017, se declaró la invalidez del presente artículo. Sentencia en engrose y pendiente de publicación en el Diario Oficial de la Federación y el Periódico Oficial “Tierra y Libertad”.
+*DECLARACIÓN DE INVALIDEZ: Mediante resolución del Pleno de la Suprema Corte de Justicia de la Nación, con fecha 24 de agosto de 2017, dictada en la acción de inconstitucionalidad 40/2017 y sus acumuladas, 42/2017 y 43/2017, se declaró la invalidez del presente artículo. Sentencia en engrose y pendiente de publicación en el Diario Oficial de la Federación y el Periódico Oficial “Tierra y Libertad”.*
 
 ###### Artículo 52.
 
@@ -1427,7 +1427,7 @@ El Instituto Morelense y el Tribunal Electoral, para la difusión de sus respect
 
 *REFORMA VIGENTE.- Reformado por el artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Artículo 52. El Instituto Morelense y el Tribunal Electoral, para la difusión de sus respectivos mensajes de comunicación social, accederán a la radio y la televisión a través del tiempo de que el Instituto Nacional dispone en dichos medios.*
 
-DECLARACIÓN DE INVALIDEZ: Mediante resolución del Pleno de la Suprema Corte de Justicia de la Nación, con fecha 24 de agosto de 2017, dictada en la acción de inconstitucionalidad 40/2017 y sus acumuladas, 42/2017 y 43/2017, se declaró la invalidez del presente artículo. Sentencia en engrose y pendiente de publicación en el Diario Oficial de la Federación y el Periódico Oficial “Tierra y Libertad”.
+*DECLARACIÓN DE INVALIDEZ: Mediante resolución del Pleno de la Suprema Corte de Justicia de la Nación, con fecha 24 de agosto de 2017, dictada en la acción de inconstitucionalidad 40/2017 y sus acumuladas, 42/2017 y 43/2017, se declaró la invalidez del presente artículo. Sentencia en engrose y pendiente de publicación en el Diario Oficial de la Federación y el Periódico Oficial “Tierra y Libertad”.*
 
 ###### Artículo 53.
 
@@ -1531,25 +1531,25 @@ h. Cómputo de los votos. Los votos cuentan para cada partido político y candid
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 60. Para presentar candidatos a Gobernadora o Gobernador, Diputadas y Diputados por el principio de Mayoría Relativa, Presidentas y Presidentes Municipales, Síndicas y Síndicos, dos o más partidos políticos, sin mediar coalición, pueden postular al mismo candidato; para ello es indispensable el consentimiento por escrito del propio candidato y el convenio de los partidos políticos que lo postulen.
+*Artículo 60. Para presentar candidatos a Gobernadora o Gobernador, Diputadas y Diputados por el principio de Mayoría Relativa, Presidentas y Presidentes Municipales, Síndicas y Síndicos, dos o más partidos políticos, sin mediar coalición, pueden postular al mismo candidato; para ello es indispensable el consentimiento por escrito del propio candidato y el convenio de los partidos políticos que lo postulen.*
 
-La postulación de candidatura común se sujetará a las siguientes reglas y lineamientos:
+*La postulación de candidatura común se sujetará a las siguientes reglas y lineamientos:*
 
-a. Solicitud. Debe ser solicitada por escrito ante el Instituto Morelense por dos o más partidos políticos que no estén coaligados, siempre que se demuestre que tal forma de participación ha sido aprobada en un convenio por los órganos estatutarios o directivos correspondientes, acreditando todos y cada uno de los documentos para la realización del mismo y se solicite con el consentimiento por escrito de la candidata o candidato;
+*a. Solicitud. Debe ser solicitada por escrito ante el Instituto Morelense por dos o más partidos políticos que no estén coaligados, siempre que se demuestre que tal forma de participación ha sido aprobada en un convenio por los órganos estatutarios o directivos correspondientes, acreditando todos y cada uno de los documentos para la realización del mismo y se solicite con el consentimiento por escrito de la candidata o candidato;*
 
-b. Procedimiento de registro de convenio de candidatura común. Hasta antes del inicio del período de precampañas, los partidos políticos interesados deberán presentar ante la o el Consejero Presidente del Instituto Morelense, la solicitud de registro de convenio de candidatura común, quien a su vez deberá someterlo a consideración del Consejo Electoral, a efecto de que proceda a su revisión y en su caso aprobación y publicación;
+*b. Procedimiento de registro de convenio de candidatura común. Hasta antes del inicio del período de precampañas, los partidos políticos interesados deberán presentar ante la o el Consejero Presidente del Instituto Morelense, la solicitud de registro de convenio de candidatura común, quien a su vez deberá someterlo a consideración del Consejo Electoral, a efecto de que proceda a su revisión y en su caso aprobación y publicación;*
 
-c. Anotación registral de convenios de candidatura común. La o el Secretario Ejecutivo del Instituto Morelense, debe llevar un libro de candidaturas comunes, en el que la Dirección Ejecutiva de Organización y Partidos deberá inscribir lo conducente;
+*c. Anotación registral de convenios de candidatura común. La o el Secretario Ejecutivo del Instituto Morelense, debe llevar un libro de candidaturas comunes, en el que la Dirección Ejecutiva de Organización y Partidos deberá inscribir lo conducente;*
 
-d. Procedimiento de selección de candidata o candidato común. Al respecto, le son aplicables todas las reglas previstas para el procedimiento de selección de candidatos, con la excepción de que cuando exista la intención de participar en candidatura común, la o el ciudadano a ser postulado puede participar simultáneamente en procesos de selección interna de candidatos a cargos de elección popular por diferentes partidos políticos, siempre y cuando exista acuerdo para participar en esta modalidad para lo que deberán sujetarse a los principios de constitucionalidad, certeza, legalidad, independencia, imparcialidad, equidad, objetividad, definitividad, profesionalismo, máxima publicidad y paridad de género;
+*d. Procedimiento de selección de candidata o candidato común. Al respecto, le son aplicables todas las reglas previstas para el procedimiento de selección de candidatos, con la excepción de que cuando exista la intención de participar en candidatura común, la o el ciudadano a ser postulado puede participar simultáneamente en procesos de selección interna de candidatos a cargos de elección popular por diferentes partidos políticos, siempre y cuando exista acuerdo para participar en esta modalidad para lo que deberán sujetarse a los principios de constitucionalidad, certeza, legalidad, independencia, imparcialidad, equidad, objetividad, definitividad, profesionalismo, máxima publicidad y paridad de género;*
 
-e. Registro de candidaturas comunes. Una vez registrado el convenio respectivo, se deberá atender a las reglas establecidas en el Capítulo III, del Título Primero del Libro Quinto de este Código, para solicitar el registro de la candidatura, con la única salvedad de que la o el candidato postulado deberá manifestar por escrito su conformidad con participar en la modalidad de candidatura común y, dependiendo de la elección de que se trate, el Instituto Morelense deberá verificar y dar cumplimiento estrictamente con las disposiciones que la Constitución Federal, la normativa y este Código, establecen en materia de paridad de género;
+*e. Registro de candidaturas comunes. Una vez registrado el convenio respectivo, se deberá atender a las reglas establecidas en el Capítulo III, del Título Primero del Libro Quinto de este Código, para solicitar el registro de la candidatura, con la única salvedad de que la o el candidato postulado deberá manifestar por escrito su conformidad con participar en la modalidad de candidatura común y, dependiendo de la elección de que se trate, el Instituto Morelense deberá verificar y dar cumplimiento estrictamente con las disposiciones que la Constitución Federal, la normativa y este Código, establecen en materia de paridad de género;*
 
-f. ...
+*f. ...*
 
-g. Aparición en la boleta. Los partidos políticos aparecerán en la boleta con su propio emblema y espacio, con la salvedad que el nombre de la candidata o candidato será el mismo en ambos espacios, y
+*g. Aparición en la boleta. Los partidos políticos aparecerán en la boleta con su propio emblema y espacio, con la salvedad que el nombre de la candidata o candidato será el mismo en ambos espacios, y*
 
-h. Cómputo de los votos. Los votos cuentan para cada partido político y la candidata o candidato. Cuando el elector marque en la boleta dos o más cuadros y exista candidatura común, el voto contará para la o el candidato y se registrará por separado en el espacio correspondiente del acta de escrutinio y cómputo de casilla para que la suma de tales votos se distribuya igualitariamente entre los partidos que integran la candidatura común y de existir fracción, los votos correspondientes se asignarán a los partidos de más alta votación.
+*h. Cómputo de los votos. Los votos cuentan para cada partido político y la candidata o candidato. Cuando el elector marque en la boleta dos o más cuadros y exista candidatura común, el voto contará para la o el candidato y se registrará por separado en el espacio correspondiente del acta de escrutinio y cómputo de casilla para que la suma de tales votos se distribuya igualitariamente entre los partidos que integran la candidatura común y de existir fracción, los votos correspondientes se asignarán a los partidos de más alta votación.*
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Para presentar candidatos a Gobernador, Diputados por el principio de Mayoría Relativa, Presidentes Municipales y Síndicos, dos o más partidos políticos, sin mediar coalición, pueden postular al mismo candidato; para ello es indispensable el consentimiento por escrito del propio candidato y el convenio de los partidos políticos que lo postulen.*
 
@@ -1561,9 +1561,9 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Los partidos políticos que participen en candidaturas comunes, aparecerán con su propio emblema en la boleta electoral, según la elección de que se trate, y el voto contará para el partido político que sea seleccionado; cuando se marquen dos o más opciones que postulen al mismo candidato en la boleta electoral, el voto se sumará para el candidato y no contará para ninguno de los partidos políticos para todos los efectos establecidos en este Código, independientemente del tipo de elección, convenio y términos que en el mismo adopten.*
 
-Los partidos políticos no podrán distribuir o transferirse votos mediante convenios.
+*Los partidos políticos no podrán distribuir o transferirse votos mediante convenios.*
 
-*OBSERVACIÓN GENERAL.- \*\*DECLARACIÓN DE INVALIDEZ: Mediante resolución de fecha 30 de septiembre de 2014, dictada en la acción de inconstitucionalidad 39/2014 y sus Acumuladas 44/2014, 54/2014 y 84/2014, se declaró la invalidez de los artículos 61, párrafo primero, y 179 párrafo segundo, del presente precepto, determinación que surtirá efectos a partir de la notificación de estos puntos resolutivos al Congreso del Estado de Morelos; mismo que fue notificado con fecha primero de octubre del año dos mil catorce. Sentencia publicada en el Periódico Oficial “Tierra y Libertad” No. 5245 Alcance de fecha 2014/12/17.*
+*OBSERVACIÓN GENERAL.- DECLARACIÓN DE INVALIDEZ: Mediante resolución de fecha 30 de septiembre de 2014, dictada en la acción de inconstitucionalidad 39/2014 y sus Acumuladas 44/2014, 54/2014 y 84/2014, se declaró la invalidez de los artículos 61, párrafo primero, y 179 párrafo segundo, del presente precepto, determinación que surtirá efectos a partir de la notificación de estos puntos resolutivos al Congreso del Estado de Morelos; mismo que fue notificado con fecha primero de octubre del año dos mil catorce. Sentencia publicada en el Periódico Oficial “Tierra y Libertad” No. 5245 Alcance de fecha 2014/12/17.*
 
 ###### Artículo 62.
 
@@ -1595,23 +1595,23 @@ Se rige por las disposiciones que se establecen en la normativa y el presente C�
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 63. Se crea el Instituto Morelense de Procesos Electorales y Participación Ciudadana, como un organismo público local electoral, constitucionalmente autónomo, que cuenta con personalidad jurídica y patrimonio propio, en cuya integración concurren la ciudadanía y los partidos políticos; que goza de autonomía en su funcionamiento, independencia en sus decisiones, de carácter permanente, teniendo su sede en la ciudad de Cuernavaca, capital del Estado, conforme a las disposiciones previstas en el presente Código. Dichos integrantes, en el ejercicio de las funciones deberán conducirse en un ambiente libre de violencia política contra las mujeres en razón de género y de toda clase de discriminación.
+*Artículo 63. Se crea el Instituto Morelense de Procesos Electorales y Participación Ciudadana, como un organismo público local electoral, constitucionalmente autónomo, que cuenta con personalidad jurídica y patrimonio propio, en cuya integración concurren la ciudadanía y los partidos políticos; que goza de autonomía en su funcionamiento, independencia en sus decisiones, de carácter permanente, teniendo su sede en la ciudad de Cuernavaca, capital del Estado, conforme a las disposiciones previstas en el presente Código. Dichos integrantes, en el ejercicio de las funciones deberán conducirse en un ambiente libre de violencia política contra las mujeres en razón de género y de toda clase de discriminación.*
 
 ...
 
-En la conformación del Consejo Estatal Electoral; las Consejerías, Secretarías y Direcciones serán integradas bajo el principio de paridad, debiendo garantizar que tanto la postulación, la integración, y el ejercicio de las funciones sea libre de violencia política contra las mujeres en razón de género y de toda clase de discriminación.
+*En la conformación del Consejo Estatal Electoral; las Consejerías, Secretarías y Direcciones serán integradas bajo el principio de paridad, debiendo garantizar que tanto la postulación, la integración, y el ejercicio de las funciones sea libre de violencia política contra las mujeres en razón de género y de toda clase de discriminación.*
 
 ...
 
 ...
 
-Se rige por las disposiciones que se establecen en la normativa y el presente Código, bajo los principios generales del derecho y los electorales de constitucionalidad, certeza, legalidad, independencia, imparcialidad, equidad, objetividad, definitividad, profesionalismo, máxima publicidad, progresividad, paridad de género y se realizarán con perspectiva de género.
+*Se rige por las disposiciones que se establecen en la normativa y el presente Código, bajo los principios generales del derecho y los electorales de constitucionalidad, certeza, legalidad, independencia, imparcialidad, equidad, objetividad, definitividad, profesionalismo, máxima publicidad, progresividad, paridad de género y se realizarán con perspectiva de género.*
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Se crea el Instituto Morelense de Procesos Electorales y Participación Ciudadana, como organismo constitucional autónomo, que cuenta con personalidad jurídica y patrimonio propio, que goza de autonomía en su funcionamiento, independencia en sus decisiones, de carácter permanente, teniendo su sede en la ciudad de Cuernavaca, capital del Estado.*
 
-Como depositario de la autoridad electoral, tiene a su cargo las elecciones locales ordinarias, extraordinarias y los procedimientos de participación ciudadana. En el ámbito de su competencia, garantiza la correcta aplicación de las normas electorales.
+*Como depositario de la autoridad electoral, tiene a su cargo las elecciones locales ordinarias, extraordinarias y los procedimientos de participación ciudadana. En el ámbito de su competencia, garantiza la correcta aplicación de las normas electorales.*
 
-Se rige por las disposiciones que se establecen en la Constitución Federal, la Constitución, la normativa y el presente Código, bajo los principios electorales de constitucionalidad, certeza, legalidad, independencia, imparcialidad, equidad, objetividad, definitividad, profesionalismo, máxima publicidad y paridad de género.
+*Se rige por las disposiciones que se establecen en la Constitución Federal, la Constitución, la normativa y el presente Código, bajo los principios electorales de constitucionalidad, certeza, legalidad, independencia, imparcialidad, equidad, objetividad, definitividad, profesionalismo, máxima publicidad y paridad de género.*
 
 ###### Artículo 64.
 
@@ -1647,17 +1647,17 @@ VI. Promover la participación ciudadana en la emisión del sufragio y velar por
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se Reforma de manera integral del Artículo 65, por ARTÍCULO PRIMERO del Decreto No. 1016, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo \*65. …*
+*REFORMA VIGENTE.- Se Reforma de manera integral del Artículo 65, por ARTÍCULO PRIMERO del Decreto No. 1016, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo 65. …*
 
-I. Contribuir al desarrollo de la vida democrática y coadyuvar en la promoción y difusión de la cultura política;
+*I. Contribuir al desarrollo de la vida democrática y coadyuvar en la promoción y difusión de la cultura política;*
 
-II. Consolidar el régimen de partidos políticos;
+*II. Consolidar el régimen de partidos políticos;*
 
-III. Garantizar a los ciudadanos el ejercicio de los derechos político electorales y vigilar el cumplimiento de sus obligaciones;
+*III. Garantizar a los ciudadanos el ejercicio de los derechos político electorales y vigilar el cumplimiento de sus obligaciones;*
 
-IV. Asegurar la celebración periódica y pacífica de las elecciones para renovar a los integrantes de los Poderes Legislativo y Ejecutivo y de los ayuntamientos del Estado y, en su caso, los procesos de participación ciudadana, y
+*IV. Asegurar la celebración periódica y pacífica de las elecciones para renovar a los integrantes de los Poderes Legislativo y Ejecutivo y de los ayuntamientos del Estado y, en su caso, los procesos de participación ciudadana, y*
 
-V. Promover la participación ciudadana en la emisión del sufragio y velar por la autenticidad y efectividad del mismo.
+*V. Promover la participación ciudadana en la emisión del sufragio y velar por la autenticidad y efectividad del mismo.*
 
 *REFORMA VIGENTE.- Reformada la facción III, por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: III. Garantizar a los ciudadanos el ejercicio de los derechos político-electorales y vigilar el cumplimiento de sus obligaciones;*
 
@@ -1709,55 +1709,55 @@ XX. Las demás que determine la Ley General de Instituciones y Procedimientos El
 
 *REFORMA VIGENTE.- Se Adicionan las fracciones XVIII y XIX del Artículo 66, por ARTÍCULO SEGUNDO del Decreto No. 1016, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo 66. …*
 
-I. a la XVII. …
+*I. a la XVII. …*
 
-XVIII. Las demás que determine la Ley General de Instituciones y Procedimientos Electorales y aquéllas no reservadas al Instituto Nacional, que establezca este Código.
+*XVIII. Las demás que determine la Ley General de Instituciones y Procedimientos Electorales y aquéllas no reservadas al Instituto Nacional, que establezca este Código.*
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 66. Corresponden al Instituto Morelense las siguientes funciones:
+*Artículo 66. Corresponden al Instituto Morelense las siguientes funciones:*
 
-I a II […]
+*I a II […]*
 
-III. Vigilar que los partidos políticos garanticen a la ciudadanía indígena su participación en los procesos de selección interno de candidaturas a cargo de elección popular de Diputados y Diputadas, y los Ayuntamientos, a través del sistema de partidos políticos, respetando sus tradiciones, usos y costumbres, atendiendo al criterio de pertenencia a la comunidad o pueblo indígena y observando el principio de paridad de género.
+*III. Vigilar que los partidos políticos garanticen a la ciudadanía indígena su participación en los procesos de selección interno de candidaturas a cargo de elección popular de Diputados y Diputadas, y los Ayuntamientos, a través del sistema de partidos políticos, respetando sus tradiciones, usos y costumbres, atendiendo al criterio de pertenencia a la comunidad o pueblo indígena y observando el principio de paridad de género.*
 
-Para tal efecto, deberá allegarse de información veraz y objetiva, generando los procedimientos idóneos que le permitan obtener cualquier dato trascendental en torno a los usos y costumbres que rigen en determinada comunidad con población predominantemente indígena, misma que deberá entregar a los partidos políticos con la debida oportunidad. Podrá apoyarse, en instituciones públicas o privadas que cuenten con información sobre el tema;
+*Para tal efecto, deberá allegarse de información veraz y objetiva, generando los procedimientos idóneos que le permitan obtener cualquier dato trascendental en torno a los usos y costumbres que rigen en determinada comunidad con población predominantemente indígena, misma que deberá entregar a los partidos políticos con la debida oportunidad. Podrá apoyarse, en instituciones públicas o privadas que cuenten con información sobre el tema;*
 
-IV. Garantizar la ministración oportuna del financiamiento público a que tienen derechos los partidos políticos nacionales y locales y, en su caso, a los candidatos independientes, en la Entidad;
+*IV. Garantizar la ministración oportuna del financiamiento público a que tienen derechos los partidos políticos nacionales y locales y, en su caso, a los candidatos independientes, en la Entidad;*
 
-V. Desarrollar y ejecutar los programas de educación cívica en el Estado;
+*V. Desarrollar y ejecutar los programas de educación cívica en el Estado;*
 
-VI. Orientar a los ciudadanos en la Entidad para el ejercicio de sus derechos y cumplimiento de sus obligaciones político-electorales;
+*VI. Orientar a los ciudadanos en la Entidad para el ejercicio de sus derechos y cumplimiento de sus obligaciones político-electorales;*
 
-VII. Llevar a cabo las actividades necesarias para la preparación de la jornada electoral;
+*VII. Llevar a cabo las actividades necesarias para la preparación de la jornada electoral;*
 
-VIII. Imprimir los documentos y producir los materiales electorales, en términos de los lineamientos que al efecto emita el Instituto Nacional;
+*VIII. Imprimir los documentos y producir los materiales electorales, en términos de los lineamientos que al efecto emita el Instituto Nacional;*
 
-IX. Efectuar el escrutinio y cómputo total de las elecciones que se lleven a cabo en el Estado, con base en los resultados consignados en las actas de cómputos distritales y municipales;
+*IX. Efectuar el escrutinio y cómputo total de las elecciones que se lleven a cabo en el Estado, con base en los resultados consignados en las actas de cómputos distritales y municipales;*
 
-X. Expedir las constancias de mayoría y declarar la validez de la elección a los candidatos que hubiesen obtenido la mayoría de votos, así como la constancia de asignación a las fórmulas de representación proporcional de la Legislatura, conforme al cómputo y declaración de validez que efectúe el propio Instituto Morelense;
+*X. Expedir las constancias de mayoría y declarar la validez de la elección a los candidatos que hubiesen obtenido la mayoría de votos, así como la constancia de asignación a las fórmulas de representación proporcional de la Legislatura, conforme al cómputo y declaración de validez que efectúe el propio Instituto Morelense;*
 
-XI. Efectuar el cómputo de la elección de Gobernador;
+*XI. Efectuar el cómputo de la elección de Gobernador;*
 
-XII. Implementar y operar el Programa de Resultados Electorales Preliminares de las elecciones que se lleven a cabo en la Entidad, de conformidad con las reglas, lineamientos, criterios y formatos que para el efecto emita el Instituto Nacional;
+*XII. Implementar y operar el Programa de Resultados Electorales Preliminares de las elecciones que se lleven a cabo en la Entidad, de conformidad con las reglas, lineamientos, criterios y formatos que para el efecto emita el Instituto Nacional;*
 
-XIII. Verificar el cumplimiento de los criterios generales que emita el Instituto Nacional en materia de encuestas o sondeos de opinión sobre preferencias electorales que deberán adoptar las personas físicas o morales que pretendan llevar a cabo este tipo de estudios en la entidad de que se trate;
+*XIII. Verificar el cumplimiento de los criterios generales que emita el Instituto Nacional en materia de encuestas o sondeos de opinión sobre preferencias electorales que deberán adoptar las personas físicas o morales que pretendan llevar a cabo este tipo de estudios en la entidad de que se trate;*
 
-XIV. Desarrollar las actividades que se requieran para garantizar el derecho de los ciudadanos a realizar labores de observación electoral en el Estado, de acuerdo con los lineamientos y criterios que emita el Instituto Nacional;
+*XIV. Desarrollar las actividades que se requieran para garantizar el derecho de los ciudadanos a realizar labores de observación electoral en el Estado, de acuerdo con los lineamientos y criterios que emita el Instituto Nacional;*
 
-XV. Ordenar la realización de conteos rápidos basados en las actas de escrutinio y cómputo de casilla a fin de conocer las tendencias de los resultados el día de la jornada electoral, de conformidad con los lineamientos emitidos por el Instituto Nacional;
+*XV. Ordenar la realización de conteos rápidos basados en las actas de escrutinio y cómputo de casilla a fin de conocer las tendencias de los resultados el día de la jornada electoral, de conformidad con los lineamientos emitidos por el Instituto Nacional;*
 
-XVI. Calificar la procedencia, organizar, desarrollar, y realizar el cómputo de votos y declarar los resultados de los mecanismos de participación ciudadana;
+*XVI. Calificar la procedencia, organizar, desarrollar, y realizar el cómputo de votos y declarar los resultados de los mecanismos de participación ciudadana;*
 
-XVII. Supervisar las actividades que realicen los órganos distritales y municipales, durante el proceso electoral;
+*XVII. Supervisar las actividades que realicen los órganos distritales y municipales, durante el proceso electoral;*
 
-XVIII. Informar a la Unidad Técnica de Vinculación con los Organismos Públicos Locales, sobre el ejercicio de las funciones que le hubiera delegado el Instituto Nacional, conforme a lo previsto por la Ley General de Instituciones y Procedimientos Electorales y demás disposiciones que emita el Consejo General del Instituto Nacional;
+*XVIII. Informar a la Unidad Técnica de Vinculación con los Organismos Públicos Locales, sobre el ejercicio de las funciones que le hubiera delegado el Instituto Nacional, conforme a lo previsto por la Ley General de Instituciones y Procedimientos Electorales y demás disposiciones que emita el Consejo General del Instituto Nacional;*
 
-XIX. Garantizar a la ciudadanía su acceso al pleno ejercicio de los derechos político electorales libres de violencia política por razón de género y de discriminación;
+*XIX. Garantizar a la ciudadanía su acceso al pleno ejercicio de los derechos político electorales libres de violencia política por razón de género y de discriminación;*
 
-XX. Garantizar el cumplimiento del principio de paridad de género y el respeto a los derechos políticos electorales, y
+*XX. Garantizar el cumplimiento del principio de paridad de género y el respeto a los derechos políticos electorales, y*
 
-XXI. Las demás que determine la Ley General de Instituciones y Procedimientos Electorales y aquéllas no reservadas al Instituto Nacional, que establezca este Código.
+*XXI. Las demás que determine la Ley General de Instituciones y Procedimientos Electorales y aquéllas no reservadas al Instituto Nacional, que establezca este Código.*
 
 *REFORMA VIGENTE.- Reformada la fracción XV, por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: XV. Organizar, desarrollar, y realizar el cómputo de votos y declarar los resultados de los mecanismos de participación ciudadana;*
 
@@ -1773,7 +1773,7 @@ La compensación recibida por los Consejeros Electorales no podrá ser mayor al 
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Para el desempeño de sus actividades, el Instituto Morelense contará con el personal calificado y suficiente para prestar el Servicio Profesional Electoral Nacional, mismo que comprende la selección, ingreso, capacitación, profesionalización, promoción, evaluación, rotación, permanencia y disciplina de los servidores públicos del Instituto. El Instituto Nacional regulará la organización y funcionamiento de este Servicio.*
 
-Los miembros del Servicio Profesional Electoral Nacional, con motivo de la carga laboral que representa el año electoral, al ser todos los días y horas hábiles, tendrán derecho a recibir una compensación derivada de las labores extraordinarias que realicen, de acuerdo con el presupuesto autorizado.
+*Los miembros del Servicio Profesional Electoral Nacional, con motivo de la carga laboral que representa el año electoral, al ser todos los días y horas hábiles, tendrán derecho a recibir una compensación derivada de las labores extraordinarias que realicen, de acuerdo con el presupuesto autorizado.*
 
 ###### Artículo 68.
 
@@ -1817,13 +1817,13 @@ VI. Los demás organismos que la normativa y este Código señalen.
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 69. El Instituto Morelense ejercerá sus funciones en toda la Entidad y se integra con los siguientes órganos electorales:
+*Artículo 69. El Instituto Morelense ejercerá sus funciones en toda la Entidad y se integra con los siguientes órganos electorales:*
 
-I…a la VI…
+*I…a la VI…*
 
-La conformación de los mismos deberá garantizar el principio de paridad de género.
+*La conformación de los mismos deberá garantizar el principio de paridad de género.*
 
-Quienes integren los órganos electorales deberán trabajar entre ellos con total respeto, en un ambiente libre de violencia política.
+*Quienes integren los órganos electorales deberán trabajar entre ellos con total respeto, en un ambiente libre de violencia política.*
 
 *REFORMA VIGENTE.- Adicionada la fracción II, recorriéndose en su orden las subsecuentes hasta llegar de manera consecutiva a la VI, por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27.*
 
@@ -1857,11 +1857,11 @@ IX. Para el monitoreo de los medios de comunicación.
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 70. El Instituto Morelense celebrará convenio con el Instituto Nacional, respecto a las siguientes materias:
+*Artículo 70. El Instituto Morelense celebrará convenio con el Instituto Nacional, respecto a las siguientes materias:*
 
-I… a la VIII. ...
+*I… a la VIII. ...*
 
-IX. Para el monitoreo de los medios de comunicación, pudiendo acordar entre otros aspectos, que estos se ejerzan con perspectiva de género en las transmisiones sobre las precampañas y campañas electorales, en los programas en radio y televisión que correspondan a las prerrogativas de los partidos.
+*IX. Para el monitoreo de los medios de comunicación, pudiendo acordar entre otros aspectos, que estos se ejerzan con perspectiva de género en las transmisiones sobre las precampañas y campañas electorales, en los programas en radio y televisión que correspondan a las prerrogativas de los partidos.*
 
 *REFORMA VIGENTE.- Reformada la fracción I, por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: I. Registro de electores con el propósito de utilizar el catálogo general de electores.*
 
@@ -1885,35 +1885,35 @@ Los partidos políticos designarán una o un representante propietario y un supl
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforman las fracciones I, II y III, párrafo segundo y tercero del artículo 71, por ARTÍCULO PRIMERO del Decreto No. 1013, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200 de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo \*71. …*
+*REFORMA VIGENTE.- Se reforman las fracciones I, II y III, párrafo segundo y tercero del artículo 71, por ARTÍCULO PRIMERO del Decreto No. 1013, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200 de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo 71. …*
 
-I. Un Consejero Presidente;
+*I. Un Consejero Presidente;*
 
-II. Seis Consejeros Electorales;
+*II. Seis Consejeros Electorales;*
 
-V. Un Secretario Ejecutivo, y
+*V. Un Secretario Ejecutivo, y*
 
-VI. …
+*VI. …*
 
-Todos los integrantes del Consejo Estatal Electoral tendrán derecho a voz, pero sólo el Consejero Presidente y los Consejeros Electorales tendrán derecho a voz y voto.
+*Todos los integrantes del Consejo Estatal Electoral tendrán derecho a voz, pero sólo el Consejero Presidente y los Consejeros Electorales tendrán derecho a voz y voto.*
 
-Los partidos políticos designarán un representante propietario y un suplente.
+*Los partidos políticos designarán un representante propietario y un suplente.*
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 71. El Consejo Estatal es el órgano de dirección superior y deliberación del Instituto Morelense y responsable de vigilar el cumplimiento de las disposiciones constitucionales y legales en materia electoral y se integra por:
+*Artículo 71. El Consejo Estatal es el órgano de dirección superior y deliberación del Instituto Morelense y responsable de vigilar el cumplimiento de las disposiciones constitucionales y legales en materia electoral y se integra por:*
 
-I. Una Consejera o Consejero Presidente;
+*I. Una Consejera o Consejero Presidente;*
 
-II. Las y los Seis Consejeras y Consejeros Electorales;
+*II. Las y los Seis Consejeras y Consejeros Electorales;*
 
-III. Una Secretaria o Secretario Ejecutivo, y
+*III. Una Secretaria o Secretario Ejecutivo, y*
 
-IV. ...
+*IV. ...*
 
-Todos los integrantes del Consejo Estatal Electoral tendrán derecho a voz, pero sólo la o el Consejero Presidente, y las y los Consejeros Electorales tendrán derecho a voz y voto.
+*Todos los integrantes del Consejo Estatal Electoral tendrán derecho a voz, pero sólo la o el Consejero Presidente, y las y los Consejeros Electorales tendrán derecho a voz y voto.*
 
-Los partidos políticos designarán una o un representante propietario y un suplente.
+*Los partidos políticos designarán una o un representante propietario y un suplente.*
 
 ###### Artículo 72.
 
@@ -1923,7 +1923,7 @@ El Consejero Presidente y los Consejeros Electorales del Instituto Morelense ser
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 72. La o el Consejero Presidente y las y los Consejeros Electorales del Instituto Morelense serán designados por el Consejo General del Instituto Nacional, por un periodo de siete años, de conformidad a lo estipulado en la Constitución Federal y la Ley General de Instituciones y Procedimientos Electorales.
+*Artículo 72. La o el Consejero Presidente y las y los Consejeros Electorales del Instituto Morelense serán designados por el Consejo General del Instituto Nacional, por un periodo de siete años, de conformidad a lo estipulado en la Constitución Federal y la Ley General de Instituciones y Procedimientos Electorales.*
 
 ###### Artículo 73.
 
@@ -1933,7 +1933,7 @@ El Consejero Presidente, los Consejeros Electorales y los servidores públicos a
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 73. La o el Consejero Presidente, las y los Consejeros Electorales y las y los servidores públicos asignados al Instituto Morelense, no podrán utilizar en beneficio propio o de terceros, la información confidencial de que dispongan en razón de su cargo; dicha información, cuando así proceda, sólo será divulgada con autorización del Consejo Estatal.
+*Artículo 73. La o el Consejero Presidente, las y los Consejeros Electorales y las y los servidores públicos asignados al Instituto Morelense, no podrán utilizar en beneficio propio o de terceros, la información confidencial de que dispongan en razón de su cargo; dicha información, cuando así proceda, sólo será divulgada con autorización del Consejo Estatal.*
 
 ###### Artículo 74.
 
@@ -1945,11 +1945,11 @@ Por la naturaleza de su función, el Consejero Presidente y los Consejeros Elect
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 74. Las retribuciones que perciban la o el Consejero Presidente, las y los Consejeros Electorales y la o el Secretario Ejecutivo, estarán previstas en el Presupuesto de Egresos del Gobierno del Estado, en términos de lo previsto en el artículo 127 de la Constitución Federal y 82 de la Constitución; asimismo por ningún motivo se incrementarán sus emolumentos durante el ejercicio fiscal respectivo.
+*Artículo 74. Las retribuciones que perciban la o el Consejero Presidente, las y los Consejeros Electorales y la o el Secretario Ejecutivo, estarán previstas en el Presupuesto de Egresos del Gobierno del Estado, en términos de lo previsto en el artículo 127 de la Constitución Federal y 82 de la Constitución; asimismo por ningún motivo se incrementarán sus emolumentos durante el ejercicio fiscal respectivo.*
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Las retribuciones que perciban el Consejero Presidente, los Consejeros Electorales y el Secretario Ejecutivo, estarán previstas en el Presupuesto de Egresos del Gobierno del Estado; por ningún motivo se incrementarán sus emolumentos durante el ejercicio fiscal respectivo.*
 
-DECLARACIÓN DE INVALIDEZ: Mediante resolución del Pleno de la Suprema Corte de Justicia de la Nación, con fecha 24 de agosto de 2017, dictada en la acción de inconstitucionalidad 40/2017 y sus acumuladas, 42/2017 y 43/2017, se declaró la invalidez del segundo párrafo presente artículo. Sentencia en engrose y pendiente de publicación en el Diario Oficial de la Federación y el Periódico Oficial “Tierra y Libertad”.
+*DECLARACIÓN DE INVALIDEZ: Mediante resolución del Pleno de la Suprema Corte de Justicia de la Nación, con fecha 24 de agosto de 2017, dictada en la acción de inconstitucionalidad 40/2017 y sus acumuladas, 42/2017 y 43/2017, se declaró la invalidez del segundo párrafo presente artículo. Sentencia en engrose y pendiente de publicación en el Diario Oficial de la Federación y el Periódico Oficial “Tierra y Libertad”.*
 
 #### CAPÍTULO IV · DE LAS SESIONES DEL CONSEJO ESTATAL ELECTORAL
 
@@ -1971,27 +1971,27 @@ Para cada sesión de consejo se levantará el acta respectiva, misma que deberá
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 75. El Consejo Estatal sesionará en forma ordinaria o extraordinaria. Las sesiones ordinarias se celebrarán a convocatoria expedida cuando menos con setenta y dos horas de anticipación por la o el Consejero Presidente. El Consejo se reunirá cuando menos una vez al mes, excepto en el período de elecciones ordinarias o extraordinarias, en que sesionará cuantas veces sea necesario a juicio de la o el Consejero Presidente, que nunca serán menores a dos veces al mes.
+*Artículo 75. El Consejo Estatal sesionará en forma ordinaria o extraordinaria. Las sesiones ordinarias se celebrarán a convocatoria expedida cuando menos con setenta y dos horas de anticipación por la o el Consejero Presidente. El Consejo se reunirá cuando menos una vez al mes, excepto en el período de elecciones ordinarias o extraordinarias, en que sesionará cuantas veces sea necesario a juicio de la o el Consejero Presidente, que nunca serán menores a dos veces al mes.*
 
-Sesionará en forma extraordinaria a convocatoria expedida al menos con veinticuatro horas de antelación por la o el Consejero Presidente, a solicitud de la mayoría de los Consejeros Electorales, o de los partidos políticos integrantes del Consejo Estatal.
+*Sesionará en forma extraordinaria a convocatoria expedida al menos con veinticuatro horas de antelación por la o el Consejero Presidente, a solicitud de la mayoría de los Consejeros Electorales, o de los partidos políticos integrantes del Consejo Estatal.*
 
-Cuando se trate de casos urgentes, así calificados por la o el Consejero Presidente, se podrá convocar hasta con tres horas previas a la celebración de la sesión respectiva.
+*Cuando se trate de casos urgentes, así calificados por la o el Consejero Presidente, se podrá convocar hasta con tres horas previas a la celebración de la sesión respectiva.*
 
-La o el Secretario Ejecutivo, a propuesta de quien o quienes estén legitimados para ello en los términos de este artículo, hará la convocatoria respectiva. En período de elecciones ordinarias o extraordinarias todos los días y horas, se consideran hábiles para sesionar.
+*La o el Secretario Ejecutivo, a propuesta de quien o quienes estén legitimados para ello en los términos de este artículo, hará la convocatoria respectiva. En período de elecciones ordinarias o extraordinarias todos los días y horas, se consideran hábiles para sesionar.*
 
 ...
 
-Para cada sesión de consejo se levantará el acta respectiva, misma que deberá ser redactada con toda fidelidad conforme a lo expuesto en ella. La Secretaría del Consejo estará a cargo de la o el Secretario Ejecutivo del Instituto Morelense, quien tendrá derecho de voz en las reuniones.
+*Para cada sesión de consejo se levantará el acta respectiva, misma que deberá ser redactada con toda fidelidad conforme a lo expuesto en ella. La Secretaría del Consejo estará a cargo de la o el Secretario Ejecutivo del Instituto Morelense, quien tendrá derecho de voz en las reuniones.*
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: El Consejo Estatal sesionará en forma ordinaria o extraordinaria. Las sesiones ordinarias se celebrarán a convocatoria expedida cuando menos con setenta y dos horas de anticipación por el Consejero Presidente. El Consejo se reunirá cuando menos una vez al mes, excepto en el período de elecciones ordinarias o extraordinarias, en que sesionará cuantas veces sea necesario a juicio del Consejero Presidente, que nunca serán menores a dos veces al mes.*
 
-Sesionará en forma extraordinaria a convocatoria expedida al menos con veinticuatro horas de antelación por el Consejero Presidente, a solicitud de la mayoría de los Consejeros Electorales, o de los partidos políticos integrantes del Consejo Estatal.
+*Sesionará en forma extraordinaria a convocatoria expedida al menos con veinticuatro horas de antelación por el Consejero Presidente, a solicitud de la mayoría de los Consejeros Electorales, o de los partidos políticos integrantes del Consejo Estatal.*
 
-El Secretario Ejecutivo, a propuesta de quien o quienes estén legitimados para ello en los términos de este artículo, hará la convocatoria respectiva. En período de elecciones ordinarias o extraordinarias todos los días y horas, se consideran hábiles para sesionar.
+*El Secretario Ejecutivo, a propuesta de quien o quienes estén legitimados para ello en los términos de este artículo, hará la convocatoria respectiva. En período de elecciones ordinarias o extraordinarias todos los días y horas, se consideran hábiles para sesionar.*
 
-Las sesiones de Consejo Estatal y de todos los órganos colegiados del Instituto Morelense serán públicas, salvo en los casos de grave alteración al orden que pongan en riesgo el proceso mismo o pongan en riesgo la integridad física de sus miembros.
+*Las sesiones de Consejo Estatal y de todos los órganos colegiados del Instituto Morelense serán públicas, salvo en los casos de grave alteración al orden que pongan en riesgo el proceso mismo o pongan en riesgo la integridad física de sus miembros.*
 
-Para cada sesión de consejo se levantará el acta respectiva, misma que deberá ser redactada con toda fidelidad conforme a lo expuesto en ella. La Secretaría del Consejo estará a cargo del Secretario Ejecutivo del Instituto Morelense, quien tendrá derecho de voz en las reuniones.
+*Para cada sesión de consejo se levantará el acta respectiva, misma que deberá ser redactada con toda fidelidad conforme a lo expuesto en ella. La Secretaría del Consejo estará a cargo del Secretario Ejecutivo del Instituto Morelense, quien tendrá derecho de voz en las reuniones.*
 
 ###### Artículo 76.
 
@@ -2003,7 +2003,7 @@ Sus resoluciones se tomarán por mayoría simple, excepto las que por disposici�
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 76. Las sesiones del Consejo Estatal serán válidas con la asistencia de más de la mitad de sus integrantes, a primera convocatoria; en caso de no reunirse la mayoría, la sesión tendrá lugar a segunda convocatoria, con los consejeros y representantes que asistan. En el supuesto de que la o el Consejero Presidente no asista o se ausente de la sesión en forma definitiva, el Consejo Estatal designará a uno de las o los Consejeros Electorales presentes para que la presida, quien ejercerá todos los derechos y tendrá todas las obligaciones que corresponden a la o el Consejero Presidente, de manera temporal, en el cumplimiento de los acuerdos de la sesión que presida.
+*Artículo 76. Las sesiones del Consejo Estatal serán válidas con la asistencia de más de la mitad de sus integrantes, a primera convocatoria; en caso de no reunirse la mayoría, la sesión tendrá lugar a segunda convocatoria, con los consejeros y representantes que asistan. En el supuesto de que la o el Consejero Presidente no asista o se ausente de la sesión en forma definitiva, el Consejo Estatal designará a uno de las o los Consejeros Electorales presentes para que la presida, quien ejercerá todos los derechos y tendrá todas las obligaciones que corresponden a la o el Consejero Presidente, de manera temporal, en el cumplimiento de los acuerdos de la sesión que presida.*
 
 *REFORMA VIGENTE.- Reformado el primer párrafo, por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Las sesiones del Consejo Estatal serán válidas con la asistencia de más de la mitad de sus integrantes, a primera convocatoria; en caso de no reunirse la mayoría, la sesión tendrá lugar dentro de las 24 horas siguientes, con los Consejeros y representantes que asistan. En el supuesto de que el Consejero Presidente no asista o se ausente de la sesión en forma definitiva, el Consejo Estatal designará a uno de los Consejeros Electorales presentes para que la presida, quien ejercerá todos los derechos y tendrá todas las obligaciones que corresponden al Consejero Presidente, de manera temporal, en el cumplimiento de los acuerdos de la sesión que presida.*
 
@@ -2021,19 +2021,19 @@ III.- Unanimidad, la aprobación emitida por la totalidad de los Consejeros elec
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 77. Para los efectos de las disposiciones contenidas en el presente Capítulo, las votaciones emitidas por el Consejo Estatal, serán:
+*Artículo 77. Para los efectos de las disposiciones contenidas en el presente Capítulo, las votaciones emitidas por el Consejo Estatal, serán:*
 
-I. Mayoría simple, la aprobación emitida por la mayoría de las y los Consejeros electorales presentes;
+*I. Mayoría simple, la aprobación emitida por la mayoría de las y los Consejeros electorales presentes;*
 
-II. Mayoría calificada, la aprobación de cuando menos cinco integrantes del Consejo electoral, y
+*II. Mayoría calificada, la aprobación de cuando menos cinco integrantes del Consejo electoral, y*
 
-III.- Unanimidad, la aprobación emitida por la totalidad de los integrantes del Consejo Electoral presentes.
+*III.- Unanimidad, la aprobación emitida por la totalidad de los integrantes del Consejo Electoral presentes.*
 
 *REFORMA VIGENTE.- Reformadas las fracciones I, II y III por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: I. Mayoría simple, la aprobación emitida por la mayoría de los integrantes presentes;*
 
-II. Mayoría absoluta, la aprobación requerida de la mayoría de los integrantes del Consejo Estatal, y
+*II. Mayoría absoluta, la aprobación requerida de la mayoría de los integrantes del Consejo Estatal, y*
 
-III. Mayoría calificada, la aprobación de las dos terceras partes de los integrantes del Consejo Estatal.
+*III. Mayoría calificada, la aprobación de las dos terceras partes de los integrantes del Consejo Estatal.*
 
 #### CAPÍTULO V · DE LAS ATRIBUCIONES DEL CONSEJO ESTATAL ELECTORAL
 
@@ -2099,7 +2099,7 @@ XXVIII. Registrar y publicar por una sola vez, la plataforma electoral que por c
 
 XXIX. Registrar las candidaturas a Gobernador, a Diputados de mayoría relativa al Congreso, las listas de asignación de los candidatos a Diputados por el principio de representación proporcional y, en su caso, registrar supletoriamente las candidaturas a Diputados por principio de mayoría relativa, así como a miembros de los ayuntamientos;
 
-XXX. Coadyuvar, cuando así́ le sea solicitado de acuerdo a sus sistemas normativos indígenas o por la Asamblea General Comunitaria correspondiente, en la preparación, desarrollo y vigilancia de los procesos de elección en los municipios del Estado que eligen a sus autoridades bajo sus Sistemas Normativos Indígenas;
+XXX. Coadyuvar, cuando así le sea solicitado de acuerdo a sus sistemas normativos indígenas o por la Asamblea General Comunitaria correspondiente, en la preparación, desarrollo y vigilancia de los procesos de elección en los municipios del Estado que eligen a sus autoridades bajo sus Sistemas Normativos Indígenas;
 
 XXXI. Resolver sobre la sustitución de candidatos;
 
@@ -2155,207 +2155,207 @@ LVI. Las demás que le confiere este Código y otras disposiciones legales.
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforman las fracciones XXXVI y XXXVIII por ARTÍCULO SEGUNDO dispositivo del Decreto No. 433, publicado en el Periódico Oficial “Tierra y Libertad”, número 6448 Extraordinaria, de fecha 2025/07/17. Vigencia: 2025/07/18. Antes decía: Artículo \*78. Son atribuciones del Consejo Estatal, las siguientes:*
+*REFORMA VIGENTE.- Se reforman las fracciones XXXVI y XXXVIII por ARTÍCULO SEGUNDO dispositivo del Decreto No. 433, publicado en el Periódico Oficial “Tierra y Libertad”, número 6448 Extraordinaria, de fecha 2025/07/17. Vigencia: 2025/07/18. Antes decía: Artículo 78. Son atribuciones del Consejo Estatal, las siguientes:*
 
-I. a la XXXV. …
+*I. a la XXXV. …*
 
-XXXVI. Recibir de los Consejos Distritales Electorales el cómputo de la elección de Gobernador y Diputados de mayoría relativa para realizar el cómputo total, declarar la validez de la elección, determinar la distribución y asignación de diputados plurinominales y otorgar las constancias respectivas;
+*XXXVI. Recibir de los Consejos Distritales Electorales el cómputo de la elección de Gobernador y Diputados de mayoría relativa para realizar el cómputo total, declarar la validez de la elección, determinar la distribución y asignación de diputados plurinominales y otorgar las constancias respectivas;*
 
-XXXVII. …
+*XXXVII. …*
 
-XXXVIII. Realizar los cómputos totales, declarar la validez de las elecciones y determinar la distribución de los diputados plurinominales y la asignación de regidores, otorgando en todos los casos las constancias respectivas;
+*XXXVIII. Realizar los cómputos totales, declarar la validez de las elecciones y determinar la distribución de los diputados plurinominales y la asignación de regidores, otorgando en todos los casos las constancias respectivas;*
 
-XXXIX. a la LVI. …
+*XXXIX. a la LVI. …*
 
 *REFORMA VIGENTE.- Se Adiciona la fracción XXX recorriéndose en su orden los subsecuentes del Artículo 78, por ARTÍCULO SEGUNDO del Decreto No. 1016, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo 78. …*
 
-I. a la XXIX. …
+*I. a la XXIX. …*
 
-XXX. Resolver sobre la sustitución de candidatos;
+*XXX. Resolver sobre la sustitución de candidatos;*
 
-XXXI. Registrar a los representantes de los partidos políticos, coaliciones y candidatos independientes ante el programa de resultados electorales preliminares y ante el conteo rápido, en su caso;
+*XXXI. Registrar a los representantes de los partidos políticos, coaliciones y candidatos independientes ante el programa de resultados electorales preliminares y ante el conteo rápido, en su caso;*
 
-XXXII. Promover y organizar los debates públicos entre candidatos, previa solicitud de los partidos políticos en los términos establecidos en la Ley General de Instituciones y Procedimientos Electorales;
+*XXXII. Promover y organizar los debates públicos entre candidatos, previa solicitud de los partidos políticos en los términos establecidos en la Ley General de Instituciones y Procedimientos Electorales;*
 
-XXXIII. Proveer lo necesario a fin de que los funcionarios de casilla, así como los representantes de partido, reciban alimentación durante el día de la elección, desde su apertura hasta su cierre; XXXIV. Implementar y operar el programa de resultados preliminares de las elecciones locales de conformidad con las reglas, lineamientos, criterios y formatos que para el efecto emita el Instituto Nacional, así como los conteos rápidos que se aprueben;
+*XXXIII. Proveer lo necesario a fin de que los funcionarios de casilla, así como los representantes de partido, reciban alimentación durante el día de la elección, desde su apertura hasta su cierre; XXXIV. Implementar y operar el programa de resultados preliminares de las elecciones locales de conformidad con las reglas, lineamientos, criterios y formatos que para el efecto emita el Instituto Nacional, así como los conteos rápidos que se aprueben;*
 
-XXXV. Recibir de los Consejos Distritales Electorales el cómputo de la elección de Gobernador y Diputados de mayoría relativa para realizar el cómputo total, declarar la validez de la elección, determinar la distribución y asignación de diputados plurinominales y otorgar las constancias respectivas;
+*XXXV. Recibir de los Consejos Distritales Electorales el cómputo de la elección de Gobernador y Diputados de mayoría relativa para realizar el cómputo total, declarar la validez de la elección, determinar la distribución y asignación de diputados plurinominales y otorgar las constancias respectivas;*
 
-XXXVI. Recibir de los Consejos Municipales Electorales el cómputo de la elección de miembros de los ayuntamientos, distribuir y asignar regidurías, otorgando las constancias respectivas;
+*XXXVI. Recibir de los Consejos Municipales Electorales el cómputo de la elección de miembros de los ayuntamientos, distribuir y asignar regidurías, otorgando las constancias respectivas;*
 
-XXXVII. Realizar los cómputos totales, declarar la validez de las elecciones y determinar la distribución de los diputados plurinominales y la asignación de regidores, otorgando en todos los casos las constancias respectivas;
+*XXXVII. Realizar los cómputos totales, declarar la validez de las elecciones y determinar la distribución de los diputados plurinominales y la asignación de regidores, otorgando en todos los casos las constancias respectivas;*
 
-XXXVIII. Organizar, desarrollar, realizar el cómputo de votos y declarar los resultados de los mecanismos de participación ciudadana, en los términos que determine el Consejo Estatal, las normas de la materia y el presente Código;
+*XXXVIII. Organizar, desarrollar, realizar el cómputo de votos y declarar los resultados de los mecanismos de participación ciudadana, en los términos que determine el Consejo Estatal, las normas de la materia y el presente Código;*
 
-XXXIX. Calificar la procedencia, organizar, desarrollar, realizar el cómputo de votos y declarar los resultados de los mecanismos de participación ciudadana, en los términos que determine el Consejo Estatal, las normas de la materia y el presente Código;
+*XXXIX. Calificar la procedencia, organizar, desarrollar, realizar el cómputo de votos y declarar los resultados de los mecanismos de participación ciudadana, en los términos que determine el Consejo Estatal, las normas de la materia y el presente Código;*
 
-XL. Vigilar y supervisar el cumplimiento de las obligaciones que la legislación federal y estatal impone a los servidores públicos, a las asociaciones y partidos políticos y a los ciudadanos en materia de obligaciones político electorales;
+*XL. Vigilar y supervisar el cumplimiento de las obligaciones que la legislación federal y estatal impone a los servidores públicos, a las asociaciones y partidos políticos y a los ciudadanos en materia de obligaciones político electorales;*
 
-XLI. Investigar por los medios legales a su alcance, hechos que afecten de manera relevante los derechos de los partidos políticos o el proceso electoral ordinario o extraordinario y los que denuncien los partidos políticos por actos violatorios de las autoridades o de otros partidos, en contra de su propaganda, candidatos o miembros y, en su caso, dar cuenta de los hechos, omisiones o ilícitos a las autoridades competentes;
+*XLI. Investigar por los medios legales a su alcance, hechos que afecten de manera relevante los derechos de los partidos políticos o el proceso electoral ordinario o extraordinario y los que denuncien los partidos políticos por actos violatorios de las autoridades o de otros partidos, en contra de su propaganda, candidatos o miembros y, en su caso, dar cuenta de los hechos, omisiones o ilícitos a las autoridades competentes;*
 
-XLII. Resolver los recursos administrativos de su competencia;
+*XLII. Resolver los recursos administrativos de su competencia;*
 
-XLIII. Conocer de las infracciones y, en su caso, imponer las sanciones que correspondan en los términos de ley;
+*XLIII. Conocer de las infracciones y, en su caso, imponer las sanciones que correspondan en los términos de ley;*
 
-XLIV. Dictar todas las resoluciones que sean necesarias para hacer efectivas las disposiciones normativas en el ámbito de su competencia;
+*XLIV. Dictar todas las resoluciones que sean necesarias para hacer efectivas las disposiciones normativas en el ámbito de su competencia;*
 
-XLV. Implementar y fomentar permanentemente la educación democrática, con cursos de capacitación dirigidos a servidores públicos del Instituto Morelense y, en general, a ciudadanos, jóvenes y niños del Estado;
+*XLV. Implementar y fomentar permanentemente la educación democrática, con cursos de capacitación dirigidos a servidores públicos del Instituto Morelense y, en general, a ciudadanos, jóvenes y niños del Estado;*
 
-XLVI. Vigilar el correcto funcionamiento de los procedimientos de recuentos parciales o totales de votos, llevados por los consejos municipales y distritales en los casos previstos por este Código; XLVII. Dictar los acuerdos necesarios para el debido cumplimiento de los reglamentos, lineamientos y acuerdos que emita el Consejo General del Instituto Nacional;
+*XLVI. Vigilar el correcto funcionamiento de los procedimientos de recuentos parciales o totales de votos, llevados por los consejos municipales y distritales en los casos previstos por este Código; XLVII. Dictar los acuerdos necesarios para el debido cumplimiento de los reglamentos, lineamientos y acuerdos que emita el Consejo General del Instituto Nacional;*
 
-XLVIII. Determinar lo conducente respecto a los informes que se rindan al Instituto Nacional;
+*XLVIII. Determinar lo conducente respecto a los informes que se rindan al Instituto Nacional;*
 
-XLIX. Aprobar y requerir informes respecto a los programas de educación cívica que proponga e implemente la Comisión de Capacitación, Educación Cívica y Participación Ciudadana que generen las áreas ejecutivas, para promover la cultura cívica y de participación ciudadana entre los servidores públicos del Instituto Morelense y, en general, entre los ciudadanos, jóvenes y niños del Estado;
+*XLIX. Aprobar y requerir informes respecto a los programas de educación cívica que proponga e implemente la Comisión de Capacitación, Educación Cívica y Participación Ciudadana que generen las áreas ejecutivas, para promover la cultura cívica y de participación ciudadana entre los servidores públicos del Instituto Morelense y, en general, entre los ciudadanos, jóvenes y niños del Estado;*
 
-L. Asumir directamente por causa justificada, la realización de los cómputos municipales o distritales en los términos previstos por este ordenamiento;
+*L. Asumir directamente por causa justificada, la realización de los cómputos municipales o distritales en los términos previstos por este ordenamiento;*
 
-LI. Aprobar los acuerdos y los informes necesarios para el debido cumplimiento de la normatividad que emita el Consejo General del Instituto Nacional;
+*LI. Aprobar los acuerdos y los informes necesarios para el debido cumplimiento de la normatividad que emita el Consejo General del Instituto Nacional;*
 
-LII. Requerir, en su caso, a las autoridades estatales y municipales que correspondan para que dentro del término de veinticuatro horas siguientes a la petición, remitan la información que obre en sus archivos para verificar la correcta expedición de la constancia de residencia para efectos de registro de candidaturas respecto a la veracidad debiendo, en su caso, remitir el expediente aperturado en términos de lo dispuesto por los artículos 184 de este Código y 7 bis de la Ley Orgánica Municipal del Estado de Morelos, a petición expresa de cuando menos tres integrantes del Consejo Estatal, denunciando cuando corresponda los hechos, omisiones o ilícitos que pudieran encontrar a las autoridades competentes;
+*LII. Requerir, en su caso, a las autoridades estatales y municipales que correspondan para que dentro del término de veinticuatro horas siguientes a la petición, remitan la información que obre en sus archivos para verificar la correcta expedición de la constancia de residencia para efectos de registro de candidaturas respecto a la veracidad debiendo, en su caso, remitir el expediente aperturado en términos de lo dispuesto por los artículos 184 de este Código y 7 bis de la Ley Orgánica Municipal del Estado de Morelos, a petición expresa de cuando menos tres integrantes del Consejo Estatal, denunciando cuando corresponda los hechos, omisiones o ilícitos que pudieran encontrar a las autoridades competentes;*
 
-LIII. Observar y hacer cumplir las normas y procedimientos relativos al Servicio Profesional Electoral, así como atender los requerimientos que en esa materia le haga el Instituto Nacional Electoral;
+*LIII. Observar y hacer cumplir las normas y procedimientos relativos al Servicio Profesional Electoral, así como atender los requerimientos que en esa materia le haga el Instituto Nacional Electoral;*
 
-LIV. Presentar un informe sobre cada proceso electoral, dentro de los seis meses siguientes a la conclusión de este, y
+*LIV. Presentar un informe sobre cada proceso electoral, dentro de los seis meses siguientes a la conclusión de este, y*
 
-LV. Las demás que le confiere este Código y otras disposiciones legales.
+*LV. Las demás que le confiere este Código y otras disposiciones legales.*
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 78.- Son atribuciones del Consejo Estatal, las siguientes:
+*Artículo 78.- Son atribuciones del Consejo Estatal, las siguientes:*
 
-I a III. ...
+*I a III. ...*
 
-IV. Designar y remover a la o el Secretario Ejecutivo, a las o los Directores Ejecutivos y, en su caso, a los encargados de despacho, a propuesta de la mayoría simple de los integrantes del Consejo Estatal Electoral, con la aprobación calificada de los integrantes del Consejo Electoral;
+*IV. Designar y remover a la o el Secretario Ejecutivo, a las o los Directores Ejecutivos y, en su caso, a los encargados de despacho, a propuesta de la mayoría simple de los integrantes del Consejo Estatal Electoral, con la aprobación calificada de los integrantes del Consejo Electoral;*
 
-V. ...
+*V. ...*
 
-VI. Designar y remover a la o el Consejero Presidente, a las y los Consejeros Electorales y a la o el Secretario de los consejos distritales y municipales, a propuesta de la Comisión Ejecutiva de Organización y Partidos Políticos, con la aprobación de mayoría calificada de los integrantes del Consejo Electoral;
+*VI. Designar y remover a la o el Consejero Presidente, a las y los Consejeros Electorales y a la o el Secretario de los consejos distritales y municipales, a propuesta de la Comisión Ejecutiva de Organización y Partidos Políticos, con la aprobación de mayoría calificada de los integrantes del Consejo Electoral;*
 
-VII a XXV...
+*VII a XXV...*
 
-XXVI. Recibir y resolver sobre las solicitudes de registro que le formulen la ciudadanía que deseen constituirse en partido político estatal; así como sobre la cancelación o pérdida, en su caso, del registro que se otorgue;
+*XXVI. Recibir y resolver sobre las solicitudes de registro que le formulen la ciudadanía que deseen constituirse en partido político estatal; así como sobre la cancelación o pérdida, en su caso, del registro que se otorgue;*
 
-XXVII a la XXVIII...
+*XXVII a la XXVIII...*
 
-XXIX. Registrar las candidaturas a Gobernador o Gobernadora, a Diputados y Diputadas de mayoría relativa al Congreso, las listas de asignación de las y los candidatos a Diputados y Diputadas por el principio de representación proporcional y, en su caso, registrar supletoriamente las candidaturas a Diputados y Diputadas por principio de mayoría relativa, así como a miembros de los Ayuntamientos;
+*XXIX. Registrar las candidaturas a Gobernador o Gobernadora, a Diputados y Diputadas de mayoría relativa al Congreso, las listas de asignación de las y los candidatos a Diputados y Diputadas por el principio de representación proporcional y, en su caso, registrar supletoriamente las candidaturas a Diputados y Diputadas por principio de mayoría relativa, así como a miembros de los Ayuntamientos;*
 
-XXX. Resolver sobre la sustitución de las candidaturas;
+*XXX. Resolver sobre la sustitución de las candidaturas;*
 
-XXXI...
+*XXXI...*
 
-XXXII. Promover y organizar los debates públicos entre candidatos y candidatas, previa solicitud de los partidos políticos en los términos establecidos en la Ley General de Instituciones y Procedimientos Electorales;
+*XXXII. Promover y organizar los debates públicos entre candidatos y candidatas, previa solicitud de los partidos políticos en los términos establecidos en la Ley General de Instituciones y Procedimientos Electorales;*
 
-XXXIII a XXXIV....
+*XXXIII a XXXIV....*
 
-XXXV. Recibir de los Consejos Distritales Electorales el cómputo de la elección de Gobernador o Gobernadora, Diputados y Diputadas de mayoría relativa para realizar el cómputo total, declarar la validez de la elección, determinar la distribución y asignación diputaciones plurinominales y otorgar las constancias respectivas;
+*XXXV. Recibir de los Consejos Distritales Electorales el cómputo de la elección de Gobernador o Gobernadora, Diputados y Diputadas de mayoría relativa para realizar el cómputo total, declarar la validez de la elección, determinar la distribución y asignación diputaciones plurinominales y otorgar las constancias respectivas;*
 
-XXXVI a la LIII...
+*XXXVI a la LIII...*
 
-LIV. Presentar un informe sobre cada proceso electoral, dentro de los seis meses siguientes a la conclusión de este;
+*LIV. Presentar un informe sobre cada proceso electoral, dentro de los seis meses siguientes a la conclusión de este;*
 
-LV. Garantizar la paridad de género y el respeto de los derechos humanos de las mujeres en el ámbito político y electoral:
+*LV. Garantizar la paridad de género y el respeto de los derechos humanos de las mujeres en el ámbito político y electoral:*
 
-LVI. Vigilar que las actividades de los partidos políticos, candidatos y candidatas, prevengan, atiendan y erradiquen la violencia política contra las mujeres en razón de género;
+*LVI. Vigilar que las actividades de los partidos políticos, candidatos y candidatas, prevengan, atiendan y erradiquen la violencia política contra las mujeres en razón de género;*
 
-LVII. Presentar un informe sobre cada proceso electoral, dentro de los seis meses siguientes a la conclusión de este;
+*LVII. Presentar un informe sobre cada proceso electoral, dentro de los seis meses siguientes a la conclusión de este;*
 
-LVIII. Ordenar, a propuesta motivada y fundada de la Comisión Ejecutiva de Quejas, la suspensión inmediata de cualquier propaganda política o electoral, difundida en radio o televisión local, que resulte violatoria de esta Ley, o bien cuando en cuyos contenidos se identifique violencia política contra las mujeres en razón de género. Lo anterior, sin perjuicio de las demás sanciones que deban aplicarse a las personas infractoras, y
+*LVIII. Ordenar, a propuesta motivada y fundada de la Comisión Ejecutiva de Quejas, la suspensión inmediata de cualquier propaganda política o electoral, difundida en radio o televisión local, que resulte violatoria de esta Ley, o bien cuando en cuyos contenidos se identifique violencia política contra las mujeres en razón de género. Lo anterior, sin perjuicio de las demás sanciones que deban aplicarse a las personas infractoras, y*
 
-LIX. Las demás que le confiere este Código y otras disposiciones legales.
+*LIX. Las demás que le confiere este Código y otras disposiciones legales.*
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Son atribuciones del Consejo Estatal, las siguientes:*
 
-I. Llevar a cabo la preparación, desarrollo y vigilancia de los procesos electorales y los de participación ciudadana, previstos en la Constitución, cuidando el adecuado funcionamiento de los organismos electorales;
+*I. Llevar a cabo la preparación, desarrollo y vigilancia de los procesos electorales y los de participación ciudadana, previstos en la Constitución, cuidando el adecuado funcionamiento de los organismos electorales;*
 
-II. Fijar las políticas del Instituto Morelense y aprobar su estructura, las direcciones, personal técnico de apoyo a los partidos políticos y demás órganos conforme a las necesidades del servicio y los recursos presupuestales autorizados;
+*II. Fijar las políticas del Instituto Morelense y aprobar su estructura, las direcciones, personal técnico de apoyo a los partidos políticos y demás órganos conforme a las necesidades del servicio y los recursos presupuestales autorizados;*
 
-III. Expedir los reglamentos y lineamientos necesarios para el cumplimiento de sus atribuciones;
+*III. Expedir los reglamentos y lineamientos necesarios para el cumplimiento de sus atribuciones;*
 
-IV. Designar y remover al Secretario Ejecutivo y a los Directores Ejecutivos a propuesta del Consejero Presidente o de la mayoría de los consejeros electorales del Consejo Estatal, con la aprobación calificada de los Consejeros Electorales;
+*IV. Designar y remover al Secretario Ejecutivo y a los Directores Ejecutivos a propuesta del Consejero Presidente o de la mayoría de los consejeros electorales del Consejo Estatal, con la aprobación calificada de los Consejeros Electorales;*
 
-V. Cuidar la debida integración, instalación y funcionamiento de los consejos distritales y municipales electorales;
+*V. Cuidar la debida integración, instalación y funcionamiento de los consejos distritales y municipales electorales;*
 
-VI. Designar y remover al Consejero Presidente, a los Consejeros Electorales y al Secretario de los consejos distritales y municipales, a propuesta del Consejero Presidente;
+*VI. Designar y remover al Consejero Presidente, a los Consejeros Electorales y al Secretario de los consejos distritales y municipales, a propuesta del Consejero Presidente;*
 
-VII. Convocar a los partidos políticos para que nombren a sus representantes, propietarios y suplentes, ante estas instancias;
+*VII. Convocar a los partidos políticos para que nombren a sus representantes, propietarios y suplentes, ante estas instancias;*
 
-VIII. Enviar para su publicación en el Periódico Oficial, la lista de los integrantes de los consejos distritales y municipales electorales;
+*VIII. Enviar para su publicación en el Periódico Oficial, la lista de los integrantes de los consejos distritales y municipales electorales;*
 
-IX. Vigilar que las relaciones laborales del Instituto Morelense con sus trabajadores, sea de conformidad con el Servicio Profesional Electoral Nacional, incluyendo los técnicos, capacitadores y auxiliares electorales en general, que se requieran para realizar las funciones de apoyo que de manera específica les sean encomendadas para el proceso electoral;
+*IX. Vigilar que las relaciones laborales del Instituto Morelense con sus trabajadores, sea de conformidad con el Servicio Profesional Electoral Nacional, incluyendo los técnicos, capacitadores y auxiliares electorales en general, que se requieran para realizar las funciones de apoyo que de manera específica les sean encomendadas para el proceso electoral;*
 
-X. Crear las comisiones permanentes y temporales para el pleno desarrollo de sus atribuciones;
+*X. Crear las comisiones permanentes y temporales para el pleno desarrollo de sus atribuciones;*
 
-XI. Solicitar el auxilio de la fuerza pública que sea necesario para garantizar, el orden durante las sesiones del Consejo Estatal y la seguridad de sus integrantes, el desarrollo pacífico de los procesos electorales y los de participación ciudadana;
+*XI. Solicitar el auxilio de la fuerza pública que sea necesario para garantizar, el orden durante las sesiones del Consejo Estatal y la seguridad de sus integrantes, el desarrollo pacífico de los procesos electorales y los de participación ciudadana;*
 
-XII. Celebrar convenios con instituciones de educación pública y privada para desarrollar programas y actividades de capacitación y educación electoral.
+*XII. Celebrar convenios con instituciones de educación pública y privada para desarrollar programas y actividades de capacitación y educación electoral.*
 
-XIII. Autorizar y celebrar con las autoridades federales, estatales o municipales, los convenios que sean necesarios para el cumplimiento de sus objetivos;
+*XIII. Autorizar y celebrar con las autoridades federales, estatales o municipales, los convenios que sean necesarios para el cumplimiento de sus objetivos;*
 
-XIV. Convenir con el Instituto Nacional los términos y procedimientos para que los ciudadanos morelenses residentes en el extranjero, puedan votar para la elección de Gobernador, sujetándose a lo establecido en las normas aplicables;
+*XIV. Convenir con el Instituto Nacional los términos y procedimientos para que los ciudadanos morelenses residentes en el extranjero, puedan votar para la elección de Gobernador, sujetándose a lo establecido en las normas aplicables;*
 
-XV. Solicitar información a las autoridades federales, estatales y del Distrito Federal sobre la no inhabilitación de ciudadanos que hubiesen solicitado su registro para ser candidatos a un cargo de elección popular;
+*XV. Solicitar información a las autoridades federales, estatales y del Distrito Federal sobre la no inhabilitación de ciudadanos que hubiesen solicitado su registro para ser candidatos a un cargo de elección popular;*
 
-XVI. Convenir con el Instituto Nacional, que el órgano electoral nacional se encargue del proceso electoral local, conforme a la Constitución Federal y demás leyes aplicables.
+*XVI. Convenir con el Instituto Nacional, que el órgano electoral nacional se encargue del proceso electoral local, conforme a la Constitución Federal y demás leyes aplicables.*
 
-XVII. Informar al Congreso, al Poder Ejecutivo y a los ayuntamientos de los municipios, según sea el caso, de los asuntos que sean de su competencia;
+*XVII. Informar al Congreso, al Poder Ejecutivo y a los ayuntamientos de los municipios, según sea el caso, de los asuntos que sean de su competencia;*
 
-XVIII. Aprobar anualmente el anteproyecto de presupuesto de egresos del Instituto Morelense y presentarlo al Poder Ejecutivo del Estado para su incorporación dentro del Presupuesto de Egresos de la Entidad, mismo que deberá incluir entre sus partidas, el financiamiento y las prerrogativas de los partidos políticos;
+*XVIII. Aprobar anualmente el anteproyecto de presupuesto de egresos del Instituto Morelense y presentarlo al Poder Ejecutivo del Estado para su incorporación dentro del Presupuesto de Egresos de la Entidad, mismo que deberá incluir entre sus partidas, el financiamiento y las prerrogativas de los partidos políticos;*
 
-XIX. Determinar y proveer las prerrogativas y financiamiento que les corresponden a los partidos políticos;
+*XIX. Determinar y proveer las prerrogativas y financiamiento que les corresponden a los partidos políticos;*
 
-XX. Aprobar los programas anuales de las direcciones ejecutivas y de la Secretaría Ejecutiva del Instituto Morelense, así como los dictámenes que presenten las respectivas comisiones sobre el cumplimiento de los mismos;
+*XX. Aprobar los programas anuales de las direcciones ejecutivas y de la Secretaría Ejecutiva del Instituto Morelense, así como los dictámenes que presenten las respectivas comisiones sobre el cumplimiento de los mismos;*
 
-XXI. Proporcionar de conformidad a las disponibilidades presupuestales y en forma equitativa a los partidos políticos, el uso de instalaciones y los instrumentos de trabajo necesarios para que los representantes acreditados puedan cumplir con las funciones que le son propias dentro de los organismos electorales y dispondrán de un espacio propio y de la papelería y equipos de oficina básicos, para realizar sus trabajos dentro de las instalaciones del Instituto Morelense;
+*XXI. Proporcionar de conformidad a las disponibilidades presupuestales y en forma equitativa a los partidos políticos, el uso de instalaciones y los instrumentos de trabajo necesarios para que los representantes acreditados puedan cumplir con las funciones que le son propias dentro de los organismos electorales y dispondrán de un espacio propio y de la papelería y equipos de oficina básicos, para realizar sus trabajos dentro de las instalaciones del Instituto Morelense;*
 
-XXII. Determinar y vigilar el cumplimiento de los topes máximos de gastos de precampaña y campaña que se puedan erogar en las elecciones de Gobernador, Diputados al Congreso y ayuntamientos;
+*XXII. Determinar y vigilar el cumplimiento de los topes máximos de gastos de precampaña y campaña que se puedan erogar en las elecciones de Gobernador, Diputados al Congreso y ayuntamientos;*
 
-XXIII. Aprobar el modelo y los formatos de la documentación, materiales electorales, medios electrónicos y procedimientos administrativos para el proceso electoral;
+*XXIII. Aprobar el modelo y los formatos de la documentación, materiales electorales, medios electrónicos y procedimientos administrativos para el proceso electoral;*
 
-XXIV. Recabar de los consejos electorales distritales, municipales, así como de las comisiones y direcciones, los informes y certificaciones que estime necesarios por estar relacionados con el proceso electoral;
+*XXIV. Recabar de los consejos electorales distritales, municipales, así como de las comisiones y direcciones, los informes y certificaciones que estime necesarios por estar relacionados con el proceso electoral;*
 
-XXV. Recibir y resolver sobre las solicitudes de registro que le formulen los ciudadanos que deseen constituirse en partido político estatal; así como sobre la cancelación o pérdida, en su caso, del registro que se otorgue;
+*XXV. Recibir y resolver sobre las solicitudes de registro que le formulen los ciudadanos que deseen constituirse en partido político estatal; así como sobre la cancelación o pérdida, en su caso, del registro que se otorgue;*
 
-XXVI. Recibir, revisar, aprobar, registrar y publicar los convenios que se celebren entre los partidos políticos en materia de fusiones, coaliciones o candidaturas comunes;
+*XXVI. Recibir, revisar, aprobar, registrar y publicar los convenios que se celebren entre los partidos políticos en materia de fusiones, coaliciones o candidaturas comunes;*
 
-XXVII. Registrar y publicar por una sola vez, la plataforma electoral que por cada proceso electoral deben presentar los partidos políticos, coaliciones o candidatos independientes en los términos de este Código;
+*XXVII. Registrar y publicar por una sola vez, la plataforma electoral que por cada proceso electoral deben presentar los partidos políticos, coaliciones o candidatos independientes en los términos de este Código;*
 
-XXVIII. Registrar las candidaturas a Gobernador, a Diputados de mayoría relativa al Congreso, las listas de asignación de los candidatos a Diputados por el principio de representación proporcional y, en su caso, registrar supletoriamente las candidaturas a Diputados por principio de mayoría relativa, así como a miembros de los ayuntamientos;
+*XXVIII. Registrar las candidaturas a Gobernador, a Diputados de mayoría relativa al Congreso, las listas de asignación de los candidatos a Diputados por el principio de representación proporcional y, en su caso, registrar supletoriamente las candidaturas a Diputados por principio de mayoría relativa, así como a miembros de los ayuntamientos;*
 
-XXIX. Resolver sobre la sustitución de candidatos;
+*XXIX. Resolver sobre la sustitución de candidatos;*
 
-XXX. Registrar a los representantes de los partidos políticos o coaliciones ante el programa de resultados preliminares;
+*XXX. Registrar a los representantes de los partidos políticos o coaliciones ante el programa de resultados preliminares;*
 
-XXXI. Promover y organizar los debates públicos entre candidatos, previa solicitud de los partidos políticos en los términos establecidos en la Ley General de Instituciones y Procedimientos Electorales;
+*XXXI. Promover y organizar los debates públicos entre candidatos, previa solicitud de los partidos políticos en los términos establecidos en la Ley General de Instituciones y Procedimientos Electorales;*
 
-XXXII. Proveer lo necesario a fin de que los funcionarios de casilla, así como los representantes de partido, reciban alimentación durante el día de la elección, desde su apertura hasta su cierre;
+*XXXII. Proveer lo necesario a fin de que los funcionarios de casilla, así como los representantes de partido, reciban alimentación durante el día de la elección, desde su apertura hasta su cierre;*
 
-XXXIII. Implementar y operar el programa de resultados preliminares de las elecciones locales de conformidad con las reglas, lineamientos, criterios y formatos que para el efecto emita el Instituto Nacional, así como determinar la viabilidad de los conteos rápidos.
+*XXXIII. Implementar y operar el programa de resultados preliminares de las elecciones locales de conformidad con las reglas, lineamientos, criterios y formatos que para el efecto emita el Instituto Nacional, así como determinar la viabilidad de los conteos rápidos.*
 
-XXXIV. Recibir de los consejos distritales y municipales electorales, en forma respectiva, el cómputo de la elección de Gobernador, Diputados por el principio de mayoría relativa y de miembros de los ayuntamientos;
+*XXXIV. Recibir de los consejos distritales y municipales electorales, en forma respectiva, el cómputo de la elección de Gobernador, Diputados por el principio de mayoría relativa y de miembros de los ayuntamientos;*
 
-XXXV. Realizar los cómputos totales, declarar la validez de las elecciones y determinar la distribución de los diputados plurinominales y la asignación de regidores, otorgando en todos los casos las constancias respectivas;
+*XXXV. Realizar los cómputos totales, declarar la validez de las elecciones y determinar la distribución de los diputados plurinominales y la asignación de regidores, otorgando en todos los casos las constancias respectivas;*
 
-XXXVI. Organizar, desarrollar, realizar el cómputo de votos y declarar los resultados de los mecanismos de participación ciudadana, en los términos que determine el Consejo Estatal, las normas de la materia y el presente Código;
+*XXXVI. Organizar, desarrollar, realizar el cómputo de votos y declarar los resultados de los mecanismos de participación ciudadana, en los términos que determine el Consejo Estatal, las normas de la materia y el presente Código;*
 
-XXXVII. Vigilar y supervisar el cumplimiento de las obligaciones que la legislación federal y estatal impone a los servidores públicos, a las asociaciones y partidos políticos y a los ciudadanos en materia de obligaciones político- electorales;
+*XXXVII. Vigilar y supervisar el cumplimiento de las obligaciones que la legislación federal y estatal impone a los servidores públicos, a las asociaciones y partidos políticos y a los ciudadanos en materia de obligaciones político- electorales;*
 
-XXXVIII. Investigar por los medios legales a su alcance, hechos que afecten de manera relevante los derechos de los partidos políticos o el proceso electoral ordinario o extraordinario y los que denuncien los partidos políticos por actos violatorios de las autoridades o de otros partidos, en contra de su propaganda, candidatos o miembros y, en su caso, dar cuenta de los hechos, omisiones o ilícitos a las autoridades competentes;
+*XXXVIII. Investigar por los medios legales a su alcance, hechos que afecten de manera relevante los derechos de los partidos políticos o el proceso electoral ordinario o extraordinario y los que denuncien los partidos políticos por actos violatorios de las autoridades o de otros partidos, en contra de su propaganda, candidatos o miembros y, en su caso, dar cuenta de los hechos, omisiones o ilícitos a las autoridades competentes;*
 
-XXXIX. Resolver los recursos administrativos de su competencia y turnar de manera oportuna al Tribunal Electoral aquellos que deba resolver éste, remitiendo las actuaciones, informes que correspondan y los medios de convicción que se hubieren exhibido;
+*XXXIX. Resolver los recursos administrativos de su competencia y turnar de manera oportuna al Tribunal Electoral aquellos que deba resolver éste, remitiendo las actuaciones, informes que correspondan y los medios de convicción que se hubieren exhibido;*
 
-XL. Conocer de las infracciones y, en su caso, imponer las sanciones que correspondan en los términos de ley;
+*XL. Conocer de las infracciones y, en su caso, imponer las sanciones que correspondan en los términos de ley;*
 
-XLI. Dictar todas las resoluciones que sean necesarias para hacer efectivas las disposiciones normativas en el ámbito de su competencia;
+*XLI. Dictar todas las resoluciones que sean necesarias para hacer efectivas las disposiciones normativas en el ámbito de su competencia;*
 
-XLII. Implementar y fomentar permanentemente la educación democrática, con cursos de capacitación dirigidos a servidores públicos del Instituto Morelense y, en general, a ciudadanos, jóvenes y niños del Estado;
+*XLII. Implementar y fomentar permanentemente la educación democrática, con cursos de capacitación dirigidos a servidores públicos del Instituto Morelense y, en general, a ciudadanos, jóvenes y niños del Estado;*
 
-XLIII. Vigilar el correcto funcionamiento de los procedimientos de recuentos parciales o totales de votos, llevados por los consejos municipales y distritales en los casos previstos por este Código;
+*XLIII. Vigilar el correcto funcionamiento de los procedimientos de recuentos parciales o totales de votos, llevados por los consejos municipales y distritales en los casos previstos por este Código;*
 
-XLIV. Dictar los acuerdos necesarios para el debido cumplimiento de los reglamentos, lineamientos y acuerdos que emita el Consejo General del Instituto Nacional;
+*XLIV. Dictar los acuerdos necesarios para el debido cumplimiento de los reglamentos, lineamientos y acuerdos que emita el Consejo General del Instituto Nacional;*
 
-XLV. Determinar lo conducente respecto a los informes que se rindan al Instituto Nacional, y
+*XLV. Determinar lo conducente respecto a los informes que se rindan al Instituto Nacional, y*
 
-XLVI. Las demás que le confiere este Código y las disposiciones legales relativas.
+*XLVI. Las demás que le confiere este Código y las disposiciones legales relativas.*
 
 ###### Artículo 79.
 
@@ -2407,53 +2407,53 @@ XV. Las demás que señale este ordenamiento, determinen las autoridades federal
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 79. Son atribuciones de la o el Consejero Presidente del Instituto Morelense, las siguientes:
+*Artículo 79. Son atribuciones de la o el Consejero Presidente del Instituto Morelense, las siguientes:*
 
-I. Tener la representación legal y administrativa del Instituto Morelense, siendo responsable en términos de lo establecido en el Titulo Cuarto de la Constitución Federal; la representación electoral se ejercerá de manera conjunta con las y los presidentes de las comisiones ejecutivas permanentes o temporales;
+*I. Tener la representación legal y administrativa del Instituto Morelense, siendo responsable en términos de lo establecido en el Titulo Cuarto de la Constitución Federal; la representación electoral se ejercerá de manera conjunta con las y los presidentes de las comisiones ejecutivas permanentes o temporales;*
 
-II. ...
+*II. ...*
 
-III. ...
+*III. ...*
 
-IV. Suscribir, junto con la o el Secretario Ejecutivo y las o los presidentes de las comisiones ejecutivas, los convenios que sean necesarios con el Instituto Nacional y otras autoridades de cualquier orden de Gobierno, que se requieran para cumplimiento de las atribuciones del Instituto Morelense previa autorización del Consejo Estatal;
+*IV. Suscribir, junto con la o el Secretario Ejecutivo y las o los presidentes de las comisiones ejecutivas, los convenios que sean necesarios con el Instituto Nacional y otras autoridades de cualquier orden de Gobierno, que se requieran para cumplimiento de las atribuciones del Instituto Morelense previa autorización del Consejo Estatal;*
 
-V. a VI. ...
+*V. a VI. ...*
 
-VII. Determinar y presidir las sesiones ordinarias o extraordinarias del consejo y convocar a sus miembros a través de la Secretaría Ejecutiva;
+*VII. Determinar y presidir las sesiones ordinarias o extraordinarias del consejo y convocar a sus miembros a través de la Secretaría Ejecutiva;*
 
-VIII. Remitir para su publicación en el Periódico Oficial:
+*VIII. Remitir para su publicación en el Periódico Oficial:*
 
-a) y b) ...
+*a) y b) ...*
 
-c) La resolución que autorice la sustitución de candidaturas, conforme a lo dispuesto por este Código;
+*c) La resolución que autorice la sustitución de candidaturas, conforme a lo dispuesto por este Código;*
 
-d) La relación completa de candidatos y candidatas registrados por los partidos políticos y las candidaturas independientes, para la elección que corresponda, debiendo publicarse también en uno de los diarios de mayor circulación de la Entidad;
+*d) La relación completa de candidatos y candidatas registrados por los partidos políticos y las candidaturas independientes, para la elección que corresponda, debiendo publicarse también en uno de los diarios de mayor circulación de la Entidad;*
 
-e) ...
+*e) ...*
 
-f) La relación de las y los Diputados electos que integran la Legislatura local que corresponda, así como la integración de los Ayuntamientos, debiéndose publicar también en uno de los diarios de mayor circulación en la Entidad;
+*f) La relación de las y los Diputados electos que integran la Legislatura local que corresponda, así como la integración de los Ayuntamientos, debiéndose publicar también en uno de los diarios de mayor circulación en la Entidad;*
 
-IX. a XI. ...
+*IX. a XI. ...*
 
-XII. Someter a la consideración del Consejo Estatal los dictámenes de registro de candidatos a Gobernador o Gobernadora y las listas de candidatos a Diputadas y Diputados por el principio de representación proporcional, elaborados por la Comisión Ejecutiva de Organización y Partidos Políticos;
+*XII. Someter a la consideración del Consejo Estatal los dictámenes de registro de candidatos a Gobernador o Gobernadora y las listas de candidatos a Diputadas y Diputados por el principio de representación proporcional, elaborados por la Comisión Ejecutiva de Organización y Partidos Políticos;*
 
-XIII. Solicitar a las autoridades competentes los medios de seguridad personal para las y los candidatos a Gobernador que lo requieran;
+*XIII. Solicitar a las autoridades competentes los medios de seguridad personal para las y los candidatos a Gobernador que lo requieran;*
 
-XIV. a XV....
+*XIV. a XV....*
 
 *REFORMA VIGENTE.- Reformadas las fracciones I, III, IV, XII y XIV y se derogan las fracciones V y X por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: I. Tener la representación legal y administrativa del Instituto Morelense;*
 
-III. Vigilar el ejercicio del presupuesto de egresos asignado al Instituto Morelense y presentar al Consejo Estatal un informe trimestral de los ingresos y egresos del mismo, que deberá contener la información del gasto programado y ejercido por cada una de las partidas autorizadas;
+*III. Vigilar el ejercicio del presupuesto de egresos asignado al Instituto Morelense y presentar al Consejo Estatal un informe trimestral de los ingresos y egresos del mismo, que deberá contener la información del gasto programado y ejercido por cada una de las partidas autorizadas;*
 
-IV. Suscribir, junto con el Secretario Ejecutivo, los convenios que sean necesarios con el Instituto Nacional y otras autoridades de cualquier orden de Gobierno, que se requieran para cumplimiento de las atribuciones del Instituto Morelense previa autorización del Consejo Estatal;
+*IV. Suscribir, junto con el Secretario Ejecutivo, los convenios que sean necesarios con el Instituto Nacional y otras autoridades de cualquier orden de Gobierno, que se requieran para cumplimiento de las atribuciones del Instituto Morelense previa autorización del Consejo Estatal;*
 
-V. Proponer al pleno del Consejo Estatal el nombramiento del Secretario Ejecutivo y de los Directores Ejecutivos del Instituto Morelense;
+*V. Proponer al pleno del Consejo Estatal el nombramiento del Secretario Ejecutivo y de los Directores Ejecutivos del Instituto Morelense;*
 
-X. Proponer al Consejo Estatal, para su designación, al Consejero Presidente, los Consejeros Electorales y Secretario que integren los consejos distritales y municipales electorales;
+*X. Proponer al Consejo Estatal, para su designación, al Consejero Presidente, los Consejeros Electorales y Secretario que integren los consejos distritales y municipales electorales;*
 
-XII. Someter a la consideración del Consejo Estatal, las solicitudes de registro de candidatos a Gobernador y las de candidatos a Diputados por el principio de representación proporcional, así como las de regidores;
+*XII. Someter a la consideración del Consejo Estatal, las solicitudes de registro de candidatos a Gobernador y las de candidatos a Diputados por el principio de representación proporcional, así como las de regidores;*
 
-XIV. Vigilar el cumplimiento de los acuerdos adoptados por el propio Consejo Estatal, y
+*XIV. Vigilar el cumplimiento de los acuerdos adoptados por el propio Consejo Estatal, y*
 
 ###### Artículo 80.
 
@@ -2463,7 +2463,7 @@ El Consejero Presidente coordinará las actividades entre el Instituto Morelense
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 80. La o el Consejero Presidente coordinará las actividades entre el Instituto Morelense y el Instituto Nacional a través de la Unidad Técnica de Vinculación con los Organismos Públicos Locales.
+*Artículo 80. La o el Consejero Presidente coordinará las actividades entre el Instituto Morelense y el Instituto Nacional a través de la Unidad Técnica de Vinculación con los Organismos Públicos Locales.*
 
 #### CAPÍTULO VI · DE LOS CONSEJEROS ELECTORALES
 
@@ -2497,19 +2497,19 @@ VIII. Las demás que señalen la normativa, este ordenamiento y el Reglamento In
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 81. Son facultades de las y los Consejeros Estatales Electorales las siguientes:
+*Artículo 81. Son facultades de las y los Consejeros Estatales Electorales las siguientes:*
 
-I. ...
+*I. ...*
 
-II. Solicitar se convoque a sesión extraordinaria del Consejo Estatal; la o el Consejero Presidente atenderá la petición y, por conducto del Secretario Ejecutivo, cuando así corresponda se convocará en un plazo no mayor de veinticuatro horas;
+*II. Solicitar se convoque a sesión extraordinaria del Consejo Estatal; la o el Consejero Presidente atenderá la petición y, por conducto del Secretario Ejecutivo, cuando así corresponda se convocará en un plazo no mayor de veinticuatro horas;*
 
-III. a VIII. ...
+*III. a VIII. ...*
 
 *REFORMA VIGENTE.- Reformadas las fracciones III, IV y VI y se adiciona la fracción VII, recorriéndose en su orden la subsecuente para ser VIII, por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: III. Formar parte de las comisiones que integre el Consejo Estatal;*
 
-IV. Vigilar y supervisar el buen funcionamiento del Instituto Morelense, conforme a su Reglamento Interior;
+*IV. Vigilar y supervisar el buen funcionamiento del Instituto Morelense, conforme a su Reglamento Interior;*
 
-VI. Cumplir y velar por el cumplimiento de los fines y acuerdos del Instituto Morelense, y
+*VI. Cumplir y velar por el cumplimiento de los fines y acuerdos del Instituto Morelense, y*
 
 ###### Artículo 82.
 
@@ -2521,7 +2521,7 @@ Dichas comisiones ejecutivas tendrán la obligación de presentar la informació
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: El Instituto Morelense designará a los integrantes del Consejo Estatal y funcionarios del propio Organismo para integrar las comisiones que se requieran en la ejecución y evaluación de los convenios generales con el Instituto Nacional y de los convenios con otras instituciones.*
 
-Dichas comisiones tendrán la obligación de presentar la información al Consejo Estatal que corresponda respecto de la función asignada.
+*Dichas comisiones tendrán la obligación de presentar la información al Consejo Estatal que corresponda respecto de la función asignada.*
 
 ###### Artículo 83.
 
@@ -2563,41 +2563,41 @@ Cuando exista Acuerdo Delegatorio del Instituto Nacional, se establecerá una Co
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 642, publicado en el Periódico Oficial “Tierra y Libertad” No. 5768 de fecha 2019/12/25. Vigencia: 2019/12/26. Antes decía: El Consejo Estatal conformará para el mejor desempeño de sus atribuciones, comisiones ejecutivas, las cuales tendrán como objetivo planear, organizar, dirigir y controlar el desarrollo adecuado de las actividades de las diferentes direcciones y órganos técnicos del Instituto Morelense, de acuerdo a la materia encomendada.*
 
-Las comisiones ejecutivas permanentes con que contará el Consejo Estatal, son las siguientes:
+*Las comisiones ejecutivas permanentes con que contará el Consejo Estatal, son las siguientes:*
 
-I. De Asuntos jurídicos;
+*I. De Asuntos jurídicos;*
 
-II. De Organización y Partidos Políticos;
+*II. De Organización y Partidos Políticos;*
 
-III. De Capacitación Electoral y Educación Cívica;
+*III. De Capacitación Electoral y Educación Cívica;*
 
-IV. De Administración y Financiamiento;
+*IV. De Administración y Financiamiento;*
 
-I. De Participación Ciudadana;
+*I. De Participación Ciudadana;*
 
-II. De Seguimiento al Servicio Profesional Electoral Nacional,
+*II. De Seguimiento al Servicio Profesional Electoral Nacional,*
 
-III. De Quejas;
+*III. De Quejas;*
 
-IV. De Transparencia;
+*IV. De Transparencia;*
 
-V. De Fiscalización, y
+*V. De Fiscalización, y*
 
-VI. De Imagen y Medios de Comunicación.
+*VI. De Imagen y Medios de Comunicación.*
 
-Cuando exista acuerdo delegatorio del Instituto Nacional, se establecerá una Comisión de Fiscalización, que asumirá las funciones contenidas en la normativa aplicable.
+*Cuando exista acuerdo delegatorio del Instituto Nacional, se establecerá una Comisión de Fiscalización, que asumirá las funciones contenidas en la normativa aplicable.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: El Consejo Estatal conformará para el mejor desempeño de sus atribuciones, comisiones permanentes, las cuales tendrán como objetivo supervisar el desarrollo adecuado de las actividades de las diferentes direcciones y órganos técnicos del Instituto Morelense, de acuerdo a la materia encomendada.*
 
-Las comisiones permanentes con que contará el Consejo Estatal, son las siguientes:
+*Las comisiones permanentes con que contará el Consejo Estatal, son las siguientes:*
 
-I. De Organización y Partidos Políticos;
+*I. De Organización y Partidos Políticos;*
 
-II. De Capacitación y Educación Electoral, y
+*II. De Capacitación y Educación Electoral, y*
 
-III. De Administración y Financiamiento.
+*III. De Administración y Financiamiento.*
 
-Cuando exista acuerdo delegatorio del Instituto Nacional, se establecerá una Comisión de Fiscalización, que asumirá las funciones contenidas en la normativa aplicable.
+*Cuando exista acuerdo delegatorio del Instituto Nacional, se establecerá una Comisión de Fiscalización, que asumirá las funciones contenidas en la normativa aplicable.*
 
 ###### Artículo 84.
 
@@ -2609,13 +2609,13 @@ El Consejo Estatal determinará la periodicidad en la participación de los cons
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 84. Las Comisiones Ejecutivas permanentes y temporales se integrarán únicamente por tres Consejerías Electorales. Por mayoría calificada de votos, el Pleno del Consejo Estatal determinará quién las presidirá. El Titular de la Dirección Ejecutiva o Unidad Técnica correspondiente realizará la función de secretario técnico de la misma y el Secretario Ejecutivo coadyuvará en las actividades de las Secretarías Técnicas de las Comisiones.
+*Artículo 84. Las Comisiones Ejecutivas permanentes y temporales se integrarán únicamente por tres Consejerías Electorales. Por mayoría calificada de votos, el Pleno del Consejo Estatal determinará quién las presidirá. El Titular de la Dirección Ejecutiva o Unidad Técnica correspondiente realizará la función de secretario técnico de la misma y el Secretario Ejecutivo coadyuvará en las actividades de las Secretarías Técnicas de las Comisiones.*
 
-El Consejo Estatal determinará la periodicidad en la participación de los consejeros y las consejeras electorales en las comisiones.
+*El Consejo Estatal determinará la periodicidad en la participación de los consejeros y las consejeras electorales en las comisiones.*
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Las comisiones permanentes se integrarán por tres Consejeros Electorales. Por mayoría de votos el pleno del Consejo Estatal determinará quién las presidirá. El titular de la Dirección Ejecutiva correspondiente realizará la función de secretario técnico de la misma y el Secretario Ejecutivo coordinará las actividades de las secretarías técnicas de las comisiones.*
 
-El Consejo Estatal determinará la periodicidad en la participación de los consejeros electorales en las comisiones.
+*El Consejo Estatal determinará la periodicidad en la participación de los consejeros electorales en las comisiones.*
 
 ###### Artículo 85.
 
@@ -2631,7 +2631,7 @@ El Secretario Ejecutivo y los Directores Ejecutivos prestarán el apoyo a las co
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 86. La o el Secretario Ejecutivo y las y los Directores Ejecutivos prestarán el apoyo a las comisiones para la realización de sus actividades o programas específicos. En el caso que se requiera también contarán con el auxilio o asesoría técnico-científica de especialistas.
+*Artículo 86. La o el Secretario Ejecutivo y las y los Directores Ejecutivos prestarán el apoyo a las comisiones para la realización de sus actividades o programas específicos. En el caso que se requiera también contarán con el auxilio o asesoría técnico-científica de especialistas.*
 
 ###### Artículo 87.
 
@@ -2647,9 +2647,9 @@ En todos los asuntos que les encomienden, las comisiones deberán presentar un i
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se Adiciona un segundo párrafo recorriéndose en su orden el subsecuente del Artículo 88, por ARTÍCULO SEGUNDO del Decreto No. 1016, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo \*88. Las sesiones de las comisiones serán públicas y podrán participar con derecho a voz los representantes de los partidos políticos, excepto tratándose de las comisiones ejecutivas de fiscalización, asuntos jurídicos, quejas y la de seguimiento del servicio profesional electoral, en las que no podrán participar. Para el caso de la Comisión de Participación Ciudadana, por acuerdo de la misma, se podrán invitar a los actores políticos y sociales relacionados con la materia.*
+*REFORMA VIGENTE.- Se Adiciona un segundo párrafo recorriéndose en su orden el subsecuente del Artículo 88, por ARTÍCULO SEGUNDO del Decreto No. 1016, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo 88. Las sesiones de las comisiones serán públicas y podrán participar con derecho a voz los representantes de los partidos políticos, excepto tratándose de las comisiones ejecutivas de fiscalización, asuntos jurídicos, quejas y la de seguimiento del servicio profesional electoral, en las que no podrán participar. Para el caso de la Comisión de Participación Ciudadana, por acuerdo de la misma, se podrán invitar a los actores políticos y sociales relacionados con la materia.*
 
-En todos los asuntos que les encomienden, las comisiones deberán presentar un informe, dictamen o proyecto de resolución según sea el caso.
+*En todos los asuntos que les encomienden, las comisiones deberán presentar un informe, dictamen o proyecto de resolución según sea el caso.*
 
 *REFORMA VIGENTE.- Reformado el primer párrafo, por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Artículo 88. Las sesiones de las comisiones serán públicas y podrán participar con derecho a voz los representantes de los partidos políticos, excepto tratándose de la comisión de fiscalización, en las que no podrán participar.*
 
@@ -2687,9 +2687,9 @@ XIII. Las demás que deriven de este Código, de las disposiciones reglamentaria
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 88 Bis. Las comisiones ejecutivas permanentes y temporales, por conducto de su Presidenta o Presidente cuentan para el cumplimiento de sus funciones con las siguientes atribuciones genéricas:
+*Artículo 88 Bis. Las comisiones ejecutivas permanentes y temporales, por conducto de su Presidenta o Presidente cuentan para el cumplimiento de sus funciones con las siguientes atribuciones genéricas:*
 
-I. al XIII. ...
+*I. al XIII. ...*
 
 *REFORMA VIGENTE.- Adicionado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27.*
 
@@ -2717,9 +2717,9 @@ VIII. Las que le establezcan otras disposiciones y las que le encomiende el Cons
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 88 Ter. Al Consejero Presidente o Presidenta de cada Comisión Ejecutiva, le corresponden las siguientes atribuciones:
+*Artículo 88 Ter. Al Consejero Presidente o Presidenta de cada Comisión Ejecutiva, le corresponden las siguientes atribuciones:*
 
-I. VIII. ...
+*I. VIII. ...*
 
 *REFORMA VIGENTE.- Adicionado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27.*
 
@@ -2745,7 +2745,7 @@ VII. Las demás atribuciones que le confiera este Código y el Consejo Estatal.
 
 *REFORMA VIGENTE.- Reformado el primer párrafo y la fracción V, y se adiciona la fracción VI recorriéndose en su orden la subsecuente para ser VII, por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: La Comisión de Organización y Partidos Políticos, tendrá las siguientes atribuciones:*
 
-V. Supervisar y evaluar el cumplimiento de los programas de organización electoral, y
+*V. Supervisar y evaluar el cumplimiento de los programas de organización electoral, y*
 
 ###### Artículo 90.
 
@@ -2765,15 +2765,15 @@ V. Elaborar y rendir al Consejo Estatal los informes y dictámenes derivados del
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: La Comisión de Capacitación y Educación Electoral tendrá las siguientes atribuciones:*
 
-I. Supervisar la realización de los programas y proyectos que desarrolle la Dirección Ejecutiva de Capacitación y Educación Electoral;
+*I. Supervisar la realización de los programas y proyectos que desarrolle la Dirección Ejecutiva de Capacitación y Educación Electoral;*
 
-II. Emitir sugerencias encaminadas a la optimización de los programas y proyectos aprobados para la Dirección Ejecutiva;
+*II. Emitir sugerencias encaminadas a la optimización de los programas y proyectos aprobados para la Dirección Ejecutiva;*
 
-III. Analizar la viabilidad de implementar programas y proyectos Adicionales al programa anual de actividades de la Dirección Ejecutiva en función de la disponibilidad presupuestal;
+*III. Analizar la viabilidad de implementar programas y proyectos Adicionales al programa anual de actividades de la Dirección Ejecutiva en función de la disponibilidad presupuestal;*
 
-IV. Elaborar y rendir al Consejo Estatal los informes y dictámenes derivados del ejercicio de sus funciones y someterlos a su conocimiento o aprobación, y
+*IV. Elaborar y rendir al Consejo Estatal los informes y dictámenes derivados del ejercicio de sus funciones y someterlos a su conocimiento o aprobación, y*
 
-V. Las demás atribuciones que le confiera este Código y el Consejo Estatal.
+*V. Las demás atribuciones que le confiera este Código y el Consejo Estatal.*
 
 ###### Artículo 90 Bis.
 
@@ -2809,21 +2809,21 @@ XIII. Aprobar las políticas y programas de participación ciudadana y proponer 
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 90 Bis. La Comisión de Participación Ciudadana tendrá las siguientes atribuciones:
+*Artículo 90 Bis. La Comisión de Participación Ciudadana tendrá las siguientes atribuciones:*
 
-I a XI. ...
+*I a XI. ...*
 
-XII. Aprobar la estrategia de difusión en medios de comunicación de campañas de sensibilización y prevención de conductas que constituyen violencia política en razón de género;
+*XII. Aprobar la estrategia de difusión en medios de comunicación de campañas de sensibilización y prevención de conductas que constituyen violencia política en razón de género;*
 
-XIII. Promover la cultura de la no violencia en el marco del ejercicio de los derechos políticos y electorales de las mujeres;
+*XIII. Promover la cultura de la no violencia en el marco del ejercicio de los derechos políticos y electorales de las mujeres;*
 
-XIV. Impulsar y dar seguimiento a las actividades de vinculación para la suscripción de convenios relacionados con la participación política efectiva de las mujeres, así como con la prevención de la violencia política contra las mujeres en razón de género;
+*XIV. Impulsar y dar seguimiento a las actividades de vinculación para la suscripción de convenios relacionados con la participación política efectiva de las mujeres, así como con la prevención de la violencia política contra las mujeres en razón de género;*
 
-XV. Capacitar al personal del Instituto y de los Consejos distritales y municipales para prevenir, atender y erradicar la violencia política contra las mujeres en razón de género, así como en igualdad sustantiva y no discriminación.
+*XV. Capacitar al personal del Instituto y de los Consejos distritales y municipales para prevenir, atender y erradicar la violencia política contra las mujeres en razón de género, así como en igualdad sustantiva y no discriminación.*
 
-XVI. Recibir, atender, coordinar, aprobar y supervisar todas las actividades relacionadas con los mecanismos de participación ciudadana, y
+*XVI. Recibir, atender, coordinar, aprobar y supervisar todas las actividades relacionadas con los mecanismos de participación ciudadana, y*
 
-XVII. Aprobar las políticas y programas de participación ciudadana y proponer al Instituto Morelense las modificaciones y ampliaciones que considere pertinentes.
+*XVII. Aprobar las políticas y programas de participación ciudadana y proponer al Instituto Morelense las modificaciones y ampliaciones que considere pertinentes.*
 
 *REFORMA VIGENTE.- Adicionado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27.*
 
@@ -2893,15 +2893,15 @@ VIII. Conocer del informe circunstanciado que se remita al Tribunal Electoral, p
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 90 Quintus. Son atribuciones de la Comisión Ejecutiva de Quejas las siguientes:
+*Artículo 90 Quintus. Son atribuciones de la Comisión Ejecutiva de Quejas las siguientes:*
 
-I. a VI. ...
+*I. a VI. ...*
 
-VII. Sancionar, de acuerdo con la normatividad aplicable, las conductas que constituyan violencia política contra las mujeres en razón de género.
+*VII. Sancionar, de acuerdo con la normatividad aplicable, las conductas que constituyan violencia política contra las mujeres en razón de género.*
 
-VIII. Solicitar a la Secretaría Ejecutiva y a las áreas administrativas del Instituto Morelense, el auxilio que corresponda, para la substanciación del procedimiento, el desarrollo de la investigación y la obtención de las pruebas que resulten necesarias, y
+*VIII. Solicitar a la Secretaría Ejecutiva y a las áreas administrativas del Instituto Morelense, el auxilio que corresponda, para la substanciación del procedimiento, el desarrollo de la investigación y la obtención de las pruebas que resulten necesarias, y*
 
-IX. Conocer del informe circunstanciado que se remita al Tribunal Electoral, producto del desahogo del procedimiento ordinario o especial sancionador.
+*IX. Conocer del informe circunstanciado que se remita al Tribunal Electoral, producto del desahogo del procedimiento ordinario o especial sancionador.*
 
 *REFORMA VIGENTE.- Adicionado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27.*
 
@@ -2953,7 +2953,9 @@ VII. Aprobar los formatos de los materiales electorales y de los procesos de par
 
 *REFORMA VIGENTE.- Adicionado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27.*
 
-Artículo 90 Octavus. La Comisión Ejecutiva de Transparencia, tendrá las siguientes atribuciones:
+###### Artículo 90 Octavus.
+
+La Comisión Ejecutiva de Transparencia, tendrá las siguientes atribuciones:
 
 I. Someter a consideración del Consejo Estatal la implementación de medidas para la oportuna ejecución de actividades de la Unidad de Transparencia;
 
@@ -2989,15 +2991,15 @@ VI. Elaborar el proyecto de manual de organización y el catálogo de cargos y p
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: La Comisión de Administración y Financiamiento tendrá las siguientes atribuciones:*
 
-I. Supervisar la realización de los programas y proyectos que desarrolle la Dirección Ejecutiva de Administración y Financiamiento;
+*I. Supervisar la realización de los programas y proyectos que desarrolle la Dirección Ejecutiva de Administración y Financiamiento;*
 
-II. Emitir sugerencias encaminadas a la optimización de los programas y proyectos aprobados para la Dirección Ejecutiva;
+*II. Emitir sugerencias encaminadas a la optimización de los programas y proyectos aprobados para la Dirección Ejecutiva;*
 
-III. Analizar la viabilidad de implementar programas y proyectos Adicionales al programa anual de actividades de la Dirección Ejecutiva, en función de la asignación presupuestal;
+*III. Analizar la viabilidad de implementar programas y proyectos Adicionales al programa anual de actividades de la Dirección Ejecutiva, en función de la asignación presupuestal;*
 
-IV. Elaborar o rendir al Consejo Estatal los informes o dictámenes derivados del ejercicio de sus funciones y someterlos a su conocimiento o aprobación, y
+*IV. Elaborar o rendir al Consejo Estatal los informes o dictámenes derivados del ejercicio de sus funciones y someterlos a su conocimiento o aprobación, y*
 
-V. Las demás atribuciones que le confiera este Código y el Consejo Estatal.
+*V. Las demás atribuciones que le confiera este Código y el Consejo Estatal.*
 
 ###### Artículo 91 Bis.
 
@@ -3033,25 +3035,25 @@ XIV. Las demás que se señalen en este Código, y en la normatividad aplicable.
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 91 Bis. La Comisión de Fortalecimiento de la Igualdad de Género y No Discriminación en la Participación Política, tendrá las siguientes atribuciones:
+*Artículo 91 Bis. La Comisión de Fortalecimiento de la Igualdad de Género y No Discriminación en la Participación Política, tendrá las siguientes atribuciones:*
 
-I. a la VII. ...
+*I. a la VII. ...*
 
-VIII. Supervisar la implementación de los mecanismos que favorezcan a una cultura institucional incluyente, no discriminatoria, sin violencia política, no sexista, el respeto de los derechos humanos en el Instituto;
+*VIII. Supervisar la implementación de los mecanismos que favorezcan a una cultura institucional incluyente, no discriminatoria, sin violencia política, no sexista, el respeto de los derechos humanos en el Instituto;*
 
-IX a X. ...
+*IX a X. ...*
 
-XI. Promover la cultura de la no violencia y no discriminación en el marco del ejercicio de los derechos políticos y electorales de las mujeres;
+*XI. Promover la cultura de la no violencia y no discriminación en el marco del ejercicio de los derechos políticos y electorales de las mujeres;*
 
-XII. Aprobar la estrategia de difusión en medios de comunicación de campañas de sensibilización y prevención de conductas que constituyen violencia política contra las mujeres en razón de género;
+*XII. Aprobar la estrategia de difusión en medios de comunicación de campañas de sensibilización y prevención de conductas que constituyen violencia política contra las mujeres en razón de género;*
 
-XIII. Impulsar y dar seguimiento a las actividades de vinculación para la suscripción de convenios relacionados con la participación política efectiva de las mujeres, así como con la prevención de la violencia política en razón de género;
+*XIII. Impulsar y dar seguimiento a las actividades de vinculación para la suscripción de convenios relacionados con la participación política efectiva de las mujeres, así como con la prevención de la violencia política en razón de género;*
 
-XIV. Tener a cargo las relaciones interinstitucionales en materia de Igualdad de Género y No Discriminación entre el Instituto y otras Dependencias u Organizaciones; y,
+*XIV. Tener a cargo las relaciones interinstitucionales en materia de Igualdad de Género y No Discriminación entre el Instituto y otras Dependencias u Organizaciones; y,*
 
-XV. Capacitar al personal del Instituto para prevenir, atender y erradicar la violencia política contra las mujeres en razón de género, así como en igualdad sustantiva y no discriminación.
+*XV. Capacitar al personal del Instituto para prevenir, atender y erradicar la violencia política contra las mujeres en razón de género, así como en igualdad sustantiva y no discriminación.*
 
-XVI. Las demás que se señalen en este Código, y en la normatividad aplicable.
+*XVI. Las demás que se señalen en este Código, y en la normatividad aplicable.*
 
 *REFORMA VIGENTE.- Adicionado por artículo segundo del Decreto No. 642, publicado en el Periódico Oficial “Tierra y Libertad” No. 5768 de fecha 2019/12/25. Vigencia: 2019/12/26.*
 
@@ -3081,7 +3083,7 @@ X. Impulsar el desarrollo de proyectos de investigación y estudios sobre la mat
 
 XI. Aprobar la estrategia de difusión en medios de comunicación de campañas de sensibilización sobre la cultura y los derechos político-electorales de las personas, pueblos y comunidades indígenas, así como, la prevención de conductas que constituyen violencia política electoral por razones étnicas;
 
-XII. Impulsar y dar seguimiento a las actividades de vinculación para la suscripción de convenios relacionados con la participación política efectiva de la población indígena, así́ como con la prevención de la violencia política por razones étnicas, y
+XII. Impulsar y dar seguimiento a las actividades de vinculación para la suscripción de convenios relacionados con la participación política efectiva de la población indígena, así como con la prevención de la violencia política por razones étnicas, y
 
 XIII. Las demás que se señalen en este Código, y en la normatividad aplicable.
 
@@ -3195,13 +3197,13 @@ El Titular de la Secretaría Ejecutiva es responsable administrativa y penalment
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 96. El Instituto Morelense tendrá una o un Secretario Ejecutivo, que también lo será del Consejo Estatal, y su designación será por propuesta de la mayoría simple de las y los consejeros electorales del Consejo Estatal, con la aprobación calificada de las y los Consejeros Electorales.
+*Artículo 96. El Instituto Morelense tendrá una o un Secretario Ejecutivo, que también lo será del Consejo Estatal, y su designación será por propuesta de la mayoría simple de las y los consejeros electorales del Consejo Estatal, con la aprobación calificada de las y los Consejeros Electorales.*
 
-La o el Titular de la Secretaría Ejecutiva es responsable administrativa y penalmente de la documentación que obre en su poder y la que se expida en el ejercicio de su encargo, incluyendo aquella que se presente ante órganos jurisdiccionales.
+*La o el Titular de la Secretaría Ejecutiva es responsable administrativa y penalmente de la documentación que obre en su poder y la que se expida en el ejercicio de su encargo, incluyendo aquella que se presente ante órganos jurisdiccionales.*
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: El Instituto Morelense tendrá un Secretario Ejecutivo, que también lo será del Consejo Estatal, y su designación será por propuesta del Consejero Presidente ante el pleno y se requerirá el voto de las dos terceras partes de sus integrantes para su aprobación.*
 
-De la misma forma, el Secretario Ejecutivo podrá ser removido del cargo, a propuesta del Presidente del Consejo Estatal o de las dos terceras partes de los integrantes del pleno.
+*De la misma forma, el Secretario Ejecutivo podrá ser removido del cargo, a propuesta del Presidente del Consejo Estatal o de las dos terceras partes de los integrantes del pleno.*
 
 ###### Artículo 97.
 
@@ -3325,41 +3327,41 @@ XLIV. Las demás que señale este Código, le asigne el Consejero Presidente o e
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 98.- Son atribuciones de la o el Secretario Ejecutivo del Instituto Morelense:
+*Artículo 98.- Son atribuciones de la o el Secretario Ejecutivo del Instituto Morelense:*
 
-I a XLIII. ...
+*I a XLIII. ...*
 
-XLIV.- Instruir por conducto de la Comisión Ejecutiva de Quejas el procedimiento especial sancionador en cualquier momento, cuando se presenten denuncias, o de oficio por hechos relacionados con violencia política contra las mujeres en razón de género, y
+*XLIV.- Instruir por conducto de la Comisión Ejecutiva de Quejas el procedimiento especial sancionador en cualquier momento, cuando se presenten denuncias, o de oficio por hechos relacionados con violencia política contra las mujeres en razón de género, y*
 
-XLV. Las demás que señale este Código, le asigne el Consejero Presidente o el Consejo Estatal.
+*XLV. Las demás que señale este Código, le asigne el Consejero Presidente o el Consejo Estatal.*
 
 *REFORMA VIGENTE.- Reformadas las fracciones I, VI, X, XI, XV, XIX, XXI, XXIII, XXIV, XXVII, XXXII, XXXIV, XXXV y XXXVII y se adicionan las XXXVIII, XXXIX, XL, XLI, XLII y XLIII, por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: I. En lo general, auxiliar al Consejo Estatal, en la conducción, la administración y la supervisión para el desarrollo adecuado de los órganos directivos y técnicos del Instituto Morelense, teniendo el carácter de apoderado general para pleitos y aquellos que puedan celebrarse cobranzas y actos de administración y de dominio en los términos del artículo 2008 del Código Civil vigente en el Estado, pudiendo otorgar mandatos y revocarlos, informando oportunamente al Consejo Estatal;*
 
-VI. Dar cuenta al Consejo Estatal de los informes y proyectos de dictamen o resolución de las comisiones y coordinar el trabajo en las mismas;
+*VI. Dar cuenta al Consejo Estatal de los informes y proyectos de dictamen o resolución de las comisiones y coordinar el trabajo en las mismas;*
 
-X. Presentar al Consejero Presidente, para la aprobación del Consejo Estatal, los proyectos de convenios que pueda celebrar con autoridades federales, en relación con la información y documentos que habría de aportar el Registro Federal de Electores para los procesos locales, así como también con instituciones académicas u organismos jurisdiccionales para impartir cursos de formación, capacitación y actualización;
+*X. Presentar al Consejero Presidente, para la aprobación del Consejo Estatal, los proyectos de convenios que pueda celebrar con autoridades federales, en relación con la información y documentos que habría de aportar el Registro Federal de Electores para los procesos locales, así como también con instituciones académicas u organismos jurisdiccionales para impartir cursos de formación, capacitación y actualización;*
 
-XI. Ejercer las facultades y cumplir las obligaciones que al Instituto Morelense correspondan en los convenios que en materia electoral celebre con el Instituto Nacional, con otros Organismos Públicos Electorales del País y las demás autoridades de cualquier orden de gobierno;
+*XI. Ejercer las facultades y cumplir las obligaciones que al Instituto Morelense correspondan en los convenios que en materia electoral celebre con el Instituto Nacional, con otros Organismos Públicos Electorales del País y las demás autoridades de cualquier orden de gobierno;*
 
-XV. Preparar los proyectos de documentación y materiales electorales, incluidos los formatos de cada una de las actas que se vayan a utilizar para la jornada electoral y ejecutar los acuerdos del Consejo Estatal relativos a su impresión y distribución, así como los necesarios para los procesos de participación ciudadana;
+*XV. Preparar los proyectos de documentación y materiales electorales, incluidos los formatos de cada una de las actas que se vayan a utilizar para la jornada electoral y ejecutar los acuerdos del Consejo Estatal relativos a su impresión y distribución, así como los necesarios para los procesos de participación ciudadana;*
 
-XIX. Preparar para la aprobación del Consejo Estatal, los proyectos de calendario para las elecciones ordinarias, extraordinarias o procedimientos de participación ciudadana, cuando estos deban celebrarse;
+*XIX. Preparar para la aprobación del Consejo Estatal, los proyectos de calendario para las elecciones ordinarias, extraordinarias o procedimientos de participación ciudadana, cuando estos deban celebrarse;*
 
-XXI. Sustanciar el procedimiento de pérdida del registro de los partidos políticos que se encuentre en los supuestos previstos en este Código, hasta dejarlo en estado de resolución, la cual será dictada por el Consejo Estatal;
+*XXI. Sustanciar el procedimiento de pérdida del registro de los partidos políticos que se encuentre en los supuestos previstos en este Código, hasta dejarlo en estado de resolución, la cual será dictada por el Consejo Estatal;*
 
-XXIII. Dirigir y supervisar la administración y finanzas del Instituto Morelense, con estricto apego a las partidas presupuestales asignadas al mismo;
+*XXIII. Dirigir y supervisar la administración y finanzas del Instituto Morelense, con estricto apego a las partidas presupuestales asignadas al mismo;*
 
-XXIV. Someter a la consideración del pleno del Consejo Estatal, el anteproyecto anual de presupuesto de egresos del Instituto Morelense;
+*XXIV. Someter a la consideración del pleno del Consejo Estatal, el anteproyecto anual de presupuesto de egresos del Instituto Morelense;*
 
-XXVII. Llevar el archivo del Instituto Morelense a través del área designada para tal efecto;
+*XXVII. Llevar el archivo del Instituto Morelense a través del área designada para tal efecto;*
 
-XXXII. Coordinar y supervisar el cumplimiento de los programas y actividades del Instituto Morelense;
+*XXXII. Coordinar y supervisar el cumplimiento de los programas y actividades del Instituto Morelense;*
 
-XXXIV. Preparar la documentación relativa a las propuestas de ciudadanos para los cargos de Consejero Presidente, Consejeros Electorales y Secretario de los Consejos Distritales y Municipales;
+*XXXIV. Preparar la documentación relativa a las propuestas de ciudadanos para los cargos de Consejero Presidente, Consejeros Electorales y Secretario de los Consejos Distritales y Municipales;*
 
-XXXV. Presentar para la aprobación del Consejo Estatal los programas anuales de las Direcciones Ejecutivas y demás actividades a desarrollar por el Instituto Morelense;
+*XXXV. Presentar para la aprobación del Consejo Estatal los programas anuales de las Direcciones Ejecutivas y demás actividades a desarrollar por el Instituto Morelense;*
 
-XXXVII. Ejercer la función de oficialía electoral, y
+*XXXVII. Ejercer la función de oficialía electoral, y*
 
 #### CAPÍTULO VIII · DE LAS DIRECCIONES EJECUTIVAS
 
@@ -3425,39 +3427,39 @@ XVIII. Las demás que le confiera este Código, el Consejero Presidente, el Cons
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Son atribuciones de la Dirección Ejecutiva de Organización y Partidos Políticos las siguientes:*
 
-I. Apoyar la integración e instalación y coordinar el funcionamiento de los consejos distritales y municipales electorales;
+*I. Apoyar la integración e instalación y coordinar el funcionamiento de los consejos distritales y municipales electorales;*
 
-II. Elaborar los formatos de los materiales electorales y de los procesos de participación ciudadana, para someterlos por conducto del Secretario Ejecutivo a la aprobación del Consejo Estatal;
+*II. Elaborar los formatos de los materiales electorales y de los procesos de participación ciudadana, para someterlos por conducto del Secretario Ejecutivo a la aprobación del Consejo Estatal;*
 
-III. En base a los lineamientos que para tal efecto emita el Instituto Nacional, proveer lo necesario para la impresión y distribución de la documentación y materiales electorales en los plazos establecidos por este Código, así como los necesarios para los procesos de participación ciudadana, para someterlos por conducto del Secretario Ejecutivo a la aprobación del Consejo Estatal;
+*III. En base a los lineamientos que para tal efecto emita el Instituto Nacional, proveer lo necesario para la impresión y distribución de la documentación y materiales electorales en los plazos establecidos por este Código, así como los necesarios para los procesos de participación ciudadana, para someterlos por conducto del Secretario Ejecutivo a la aprobación del Consejo Estatal;*
 
-IV. Recabar de los consejos distritales y municipales electorales copias de las actas de sus sesiones y demás documentos relacionados con el proceso electoral;
+*IV. Recabar de los consejos distritales y municipales electorales copias de las actas de sus sesiones y demás documentos relacionados con el proceso electoral;*
 
-V. Recabar la documentación necesaria e integrar los expedientes a fin de que el Consejo Estatal efectúe los cómputos que conforme a este Código debe realizar;
+*V. Recabar la documentación necesaria e integrar los expedientes a fin de que el Consejo Estatal efectúe los cómputos que conforme a este Código debe realizar;*
 
-VI. Llevar la estadística de las elecciones estatales, así como de los procesos de participación ciudadana;
+*VI. Llevar la estadística de las elecciones estatales, así como de los procesos de participación ciudadana;*
 
-VII. Registrar y turnar al Consejo Estatal las solicitudes que formulen los ciudadanos que pretendan constituir partidos políticos locales, y realizar las funciones correspondientes;
+*VII. Registrar y turnar al Consejo Estatal las solicitudes que formulen los ciudadanos que pretendan constituir partidos políticos locales, y realizar las funciones correspondientes;*
 
-VIII. Inscribir en el libro respectivo, el registro de los partidos políticos locales y la acreditación de la vigencia de los partidos políticos nacionales, así como los convenios de coalición, candidatura común, fusión, pérdida y cancelación del registro;
+*VIII. Inscribir en el libro respectivo, el registro de los partidos políticos locales y la acreditación de la vigencia de los partidos políticos nacionales, así como los convenios de coalición, candidatura común, fusión, pérdida y cancelación del registro;*
 
-IX. Elaborar los informes sobre el registro de candidaturas que realicen para cada elección local;
+*IX. Elaborar los informes sobre el registro de candidaturas que realicen para cada elección local;*
 
-X. Verificar las ministraciones que por financiamiento público correspondan a los partidos políticos con registro, en los términos previstos en este Código y en el presupuesto de egresos respectivo;
+*X. Verificar las ministraciones que por financiamiento público correspondan a los partidos políticos con registro, en los términos previstos en este Código y en el presupuesto de egresos respectivo;*
 
-XI. Llevar a cabo los trámites necesarios para que los partidos políticos puedan disponer o hacer efectivas las prerrogativas a que tienen derecho;
+*XI. Llevar a cabo los trámites necesarios para que los partidos políticos puedan disponer o hacer efectivas las prerrogativas a que tienen derecho;*
 
-XII. Llevar el libro de registro de los integrantes de los órganos directivos de los partidos políticos, conforme a sus estatutos, y de sus representantes acreditados ante los consejos estatal, distritales y municipales electorales;
+*XII. Llevar el libro de registro de los integrantes de los órganos directivos de los partidos políticos, conforme a sus estatutos, y de sus representantes acreditados ante los consejos estatal, distritales y municipales electorales;*
 
-XIII. Llevar los libros de registro de los candidatos propietarios y suplentes a cargos de elección popular;
+*XIII. Llevar los libros de registro de los candidatos propietarios y suplentes a cargos de elección popular;*
 
-XIV. Acordar con el Secretario Ejecutivo los asuntos de su competencia;
+*XIV. Acordar con el Secretario Ejecutivo los asuntos de su competencia;*
 
-XV. Presentar al Consejo Estatal, a través de la Secretaria Ejecutiva, su programa anual de actividades;
+*XV. Presentar al Consejo Estatal, a través de la Secretaria Ejecutiva, su programa anual de actividades;*
 
-XVI. Coadyuvar en la renovación de las autoridades auxiliares municipales y recabar toda la información necesaria relativa a las mismas, en términos de lo dispuesto por la Ley Orgánica Municipal del Estado de Morelos, y
+*XVI. Coadyuvar en la renovación de las autoridades auxiliares municipales y recabar toda la información necesaria relativa a las mismas, en términos de lo dispuesto por la Ley Orgánica Municipal del Estado de Morelos, y*
 
-XVII. Las demás que le confiera este Código, el Consejero Presidente o el Consejo Estatal.
+*XVII. Las demás que le confiera este Código, el Consejero Presidente o el Consejo Estatal.*
 
 ###### Artículo 101.
 
@@ -3511,47 +3513,47 @@ XXIII. Las demás que le confiera este Código, el Consejero Presidente, el Cons
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma la fracción I, IV y se adicionan las fracciones XV, XVI, XVII, XVIII, XIX, XX, XXI y XXII, recorriéndose la subsecuente en su orden natural, del artículo, por ARTÍCULO PRIMERO del Decreto No. 1013, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200 de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo \*101. …*
+*REFORMA VIGENTE.- Se reforma la fracción I, IV y se adicionan las fracciones XV, XVI, XVII, XVIII, XIX, XX, XXI y XXII, recorriéndose la subsecuente en su orden natural, del artículo, por ARTÍCULO PRIMERO del Decreto No. 1013, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200 de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo 101. …*
 
-I. Elaborar y proponer al Consejo Estatal los programas de educación cívica y participación ciudadana, los cuales deberán estar contenidos en su programa anual de actividades, mismos que previamente deberán contar con la aprobación de las Comisiones Ejecutivas de Capacitación Electoral y Educación Cívica, y la de Participación Ciudadana;
+*I. Elaborar y proponer al Consejo Estatal los programas de educación cívica y participación ciudadana, los cuales deberán estar contenidos en su programa anual de actividades, mismos que previamente deberán contar con la aprobación de las Comisiones Ejecutivas de Capacitación Electoral y Educación Cívica, y la de Participación Ciudadana;*
 
-II. a III..
+*II. a III..*
 
-VI. Orientar a los ciudadanos para el ejercicio de sus derechos y cumplimiento de sus obligaciones político-electorales;
+*VI. Orientar a los ciudadanos para el ejercicio de sus derechos y cumplimiento de sus obligaciones político-electorales;*
 
-VI. a XIV…
+*VI. a XIV…*
 
-XV. Las demás que le confiera este Código, el Consejero Presidente, el Consejo Estatal, así como la comisión ejecutiva respectiva.
+*XV. Las demás que le confiera este Código, el Consejero Presidente, el Consejo Estatal, así como la comisión ejecutiva respectiva.*
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 101. Son atribuciones de la Dirección Ejecutiva de Capacitación Electoral, Educación Cívica y Participación Ciudadana las siguientes:
+*Artículo 101. Son atribuciones de la Dirección Ejecutiva de Capacitación Electoral, Educación Cívica y Participación Ciudadana las siguientes:*
 
-I. Elaborar y proponer al Consejo Estatal los programas de educación cívica, paridad de género, respeto a los derechos humanos de las mujeres en el ámbito político y participación ciudadana, los cuales deberán estar contenidos en su programa anual de actividades, mismos que previamente deberán contar con la aprobación de las Comisiones Ejecutivas de Capacitación Electoral y Educación Cívica, y la de Participación Ciudadana;
+*I. Elaborar y proponer al Consejo Estatal los programas de educación cívica, paridad de género, respeto a los derechos humanos de las mujeres en el ámbito político y participación ciudadana, los cuales deberán estar contenidos en su programa anual de actividades, mismos que previamente deberán contar con la aprobación de las Comisiones Ejecutivas de Capacitación Electoral y Educación Cívica, y la de Participación Ciudadana;*
 
-II a la XI. ...
+*II a la XI. ...*
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Son atribuciones de la Dirección Ejecutiva de Capacitación y Educación Electoral las siguientes:*
 
-I. Elaborar y proponer al Consejo Estatal los programas de educación cívica, los cuales deberán estar contenidos en su programa anual de actividades;
+*I. Elaborar y proponer al Consejo Estatal los programas de educación cívica, los cuales deberán estar contenidos en su programa anual de actividades;*
 
-II. Elaborar y proponer al Consejo Estatal los programas de capacitación electoral que desarrollen los órganos del Instituto Morelense, los cuales deberán estar contenidos en su programa anual de actividades; en el caso de los relativos a los funcionarios de la mesa directiva de casilla cuando esta función sea delegada al Instituto Morelense, estos programas deberán apagarse a lo señalado por el Instituto Nacional;
+*II. Elaborar y proponer al Consejo Estatal los programas de capacitación electoral que desarrollen los órganos del Instituto Morelense, los cuales deberán estar contenidos en su programa anual de actividades; en el caso de los relativos a los funcionarios de la mesa directiva de casilla cuando esta función sea delegada al Instituto Morelense, estos programas deberán apagarse a lo señalado por el Instituto Nacional;*
 
-III. Coordinar, vigilar y ejecutar el cumplimiento de los programas a que se refiere las fracciones I y II del presente artículo;
+*III. Coordinar, vigilar y ejecutar el cumplimiento de los programas a que se refiere las fracciones I y II del presente artículo;*
 
-IV. Preparar el material didáctico y los instructivos electorales;
+*IV. Preparar el material didáctico y los instructivos electorales;*
 
-V. Orientar a los ciudadanos para el ejercicio de sus derechos y cumplimiento de sus obligaciones político-electorales;
+*V. Orientar a los ciudadanos para el ejercicio de sus derechos y cumplimiento de sus obligaciones político-electorales;*
 
-VI. Llevar a cabo las acciones necesarias para exhortar a los ciudadanos a que cumplan con las obligaciones establecidas en las normas constitucionales y legales de la materia, en particular las relativas a inscribirse en el Registro Federal de Electores y las relacionadas con el sufragio;
+*VI. Llevar a cabo las acciones necesarias para exhortar a los ciudadanos a que cumplan con las obligaciones establecidas en las normas constitucionales y legales de la materia, en particular las relativas a inscribirse en el Registro Federal de Electores y las relacionadas con el sufragio;*
 
-VII. Acordar con el Secretario Ejecutivo los asuntos de su competencia;
+*VII. Acordar con el Secretario Ejecutivo los asuntos de su competencia;*
 
-VIII. Desarrollar las actividades para garantizar el derecho de los ciudadanos a realizar labores de observación electoral en la Entidad, de acuerdo con los lineamientos y criterios que emita el Instituto Nacional;
+*VIII. Desarrollar las actividades para garantizar el derecho de los ciudadanos a realizar labores de observación electoral en la Entidad, de acuerdo con los lineamientos y criterios que emita el Instituto Nacional;*
 
-IX. Presentar al Consejo Estatal, a través de la Secretaria Ejecutiva, su programa anual de actividades, y
+*IX. Presentar al Consejo Estatal, a través de la Secretaria Ejecutiva, su programa anual de actividades, y*
 
-X. Las demás que le confiera este Código, el Consejero Presidente o el Consejo Estatal.
+*X. Las demás que le confiera este Código, el Consejero Presidente o el Consejo Estatal.*
 
 ###### Artículo 102.
 
@@ -3589,15 +3591,15 @@ XIV. Las demás que le confiera este Código, el Consejero Presidente, el Consej
 
 *REFORMA VIGENTE.- Reformadas las fracciones III, VI, XI, XII, XIII y XIV por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: III. Formular la propuesta de anteproyecto del presupuesto anual del Instituto Morelense;*
 
-VI. Organizar el reclutamiento, formación y desarrollo profesional del personal, mismo que presentará al Secretario Ejecutivo para su aprobación;
+*VI. Organizar el reclutamiento, formación y desarrollo profesional del personal, mismo que presentará al Secretario Ejecutivo para su aprobación;*
 
-XI. Formular los proyectos de reglamentos respectivos, así como los manuales de organización y procedimientos;
+*XI. Formular los proyectos de reglamentos respectivos, así como los manuales de organización y procedimientos;*
 
-XII. Presentar al Consejo Estatal, a través de la Secretaria Ejecutiva, su programa anual de actividades;
+*XII. Presentar al Consejo Estatal, a través de la Secretaria Ejecutiva, su programa anual de actividades;*
 
-XIII. Elaborar y proponer al Consejo Estatal, a través de la Secretaría Ejecutiva, el programa anual de actividades del Instituto Morelense, previa consulta con las Direcciones Ejecutivas y demás áreas, y
+*XIII. Elaborar y proponer al Consejo Estatal, a través de la Secretaría Ejecutiva, el programa anual de actividades del Instituto Morelense, previa consulta con las Direcciones Ejecutivas y demás áreas, y*
 
-XIV. Las demás que le confiera este Código, el Consejero Presidente o el Consejo Estatal.
+*XIV. Las demás que le confiera este Código, el Consejero Presidente o el Consejo Estatal.*
 
 ###### Artículo 102 Bis.
 
@@ -3689,13 +3691,17 @@ El titular y el personal adscrito al Órgano Interno de Control, cualquiera que 
 
 *REFORMA VIGENTE.- Adicionado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27.*
 
-Artículo 102 Octavus. El Órgano Interno de Control dictará las providencias oportunas para la corrección de las irregularidades administrativas que se detecten y si del contenido de ésta se desprende la realización de una conducta que pudiera dar lugar a responsabilidad, presentará la denuncia respectiva ante el Instituto Nacional.
+###### Artículo 102 Octavus.
+
+El Órgano Interno de Control dictará las providencias oportunas para la corrección de las irregularidades administrativas que se detecten y si del contenido de ésta se desprende la realización de una conducta que pudiera dar lugar a responsabilidad, presentará la denuncia respectiva ante el Instituto Nacional.
 
 *NOTAS:*
 
 *REFORMA VIGENTE.- Adicionado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27.*
 
-Artículo 102 Nonus. El Órgano Interno de Control podrá recibir quejas y denuncias en contra de los funcionarios y el personal del Instituto Morelense, en cuyo caso las canalizará al Instituto Nacional tratándose de los integrantes del Consejo o del Servicio Nacional Electoral.
+###### Artículo 102 Nonus.
+
+El Órgano Interno de Control podrá recibir quejas y denuncias en contra de los funcionarios y el personal del Instituto Morelense, en cuyo caso las canalizará al Instituto Nacional tratándose de los integrantes del Consejo o del Servicio Nacional Electoral.
 
 *NOTAS:*
 
@@ -3743,15 +3749,15 @@ Los partidos políticos o coaliciones podrán designar un suplente.
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 105. Los consejos distritales y municipales se integrarán por:
+*Artículo 105. Los consejos distritales y municipales se integrarán por:*
 
-I. Una o un Consejero Presidente con derecho a voz y voto, designado por el Consejo Estatal;
+*I. Una o un Consejero Presidente con derecho a voz y voto, designado por el Consejo Estatal;*
 
-II. Cuatro Consejeras y Consejeros Electorales con derecho a voz y voto, designados por el Consejo Estatal, así como 4 suplentes, quienes en su caso asumirán el cargo en el orden de prelación en que fueron designados;
+*II. Cuatro Consejeras y Consejeros Electorales con derecho a voz y voto, designados por el Consejo Estatal, así como 4 suplentes, quienes en su caso asumirán el cargo en el orden de prelación en que fueron designados;*
 
-III. Un Secretario o Secretaria designado por el Consejo Estatal, que sólo tendrá derecho a voz, y
+*III. Un Secretario o Secretaria designado por el Consejo Estatal, que sólo tendrá derecho a voz, y*
 
-IV. ...
+*IV. ...*
 
 ...
 
@@ -3781,17 +3787,17 @@ Por el carácter temporal del desempeño de sus funciones, los integrantes de di
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 106. Las y los Consejeros Electorales de los consejos distritales y municipales deberán satisfacer los siguientes requisitos:
+*Artículo 106. Las y los Consejeros Electorales de los consejos distritales y municipales deberán satisfacer los siguientes requisitos:*
 
-I. Ser ciudadana o ciudadano mexicano, preferentemente morelense en pleno ejercicio de sus derechos políticos y civiles;
+*I. Ser ciudadana o ciudadano mexicano, preferentemente morelense en pleno ejercicio de sus derechos políticos y civiles;*
 
-II. al IV. ...
+*II. al IV. ...*
 
-V. No desempeñar o haberse desempeñado como alto funcionario o funcionaria de la federación, del estado o de los municipios, tanto de la administración central como del sector paraestatal, en los últimos cuatro años anteriores a su designación. Se consideran por este ordenamiento como altos funcionarios o funcionarias los correspondientes al nivel de subsecretario, Oficial Mayor, Fiscal, y superiores;
+*V. No desempeñar o haberse desempeñado como alto funcionario o funcionaria de la federación, del estado o de los municipios, tanto de la administración central como del sector paraestatal, en los últimos cuatro años anteriores a su designación. Se consideran por este ordenamiento como altos funcionarios o funcionarias los correspondientes al nivel de subsecretario, Oficial Mayor, Fiscal, y superiores;*
 
-VI. No haber sido registrado como precandidata, precandidato, candidata o candidato a ningún cargo de elección popular, ni haberlo desempeñado por cualquier circunstancia en cuatro años anteriores a su designación;
+*VI. No haber sido registrado como precandidata, precandidato, candidata o candidato a ningún cargo de elección popular, ni haberlo desempeñado por cualquier circunstancia en cuatro años anteriores a su designación;*
 
-VII. al VIII. ...
+*VII. al VIII. ...*
 
 ...
 
@@ -3845,41 +3851,41 @@ XV. Las demás que este ordenamiento les confiere o le asigne el Consejo Estatal
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma la fracción XI por ARTÍCULO SEGUNDO dispositivo del Decreto No. 433, publicado en el Periódico Oficial “Tierra y Libertad”, número 6448 Extraordinaria, de fecha 2025/07/17. Vigencia: 2025/07/18. Antes decía: Artículo \*109. Compete a los Consejos Distritales Electorales:*
+*REFORMA VIGENTE.- Se reforma la fracción XI por ARTÍCULO SEGUNDO dispositivo del Decreto No. 433, publicado en el Periódico Oficial “Tierra y Libertad”, número 6448 Extraordinaria, de fecha 2025/07/17. Vigencia: 2025/07/18. Antes decía: Artículo 109. Compete a los Consejos Distritales Electorales:*
 
-I. a la X. …
+*I. a la X. …*
 
-XI. Realizar el cómputo de la elección de Diputados por el principio de mayoría relativa y entregar las constancias de mayoría relativa a los candidatos triunfadores;
+*XI. Realizar el cómputo de la elección de Diputados por el principio de mayoría relativa y entregar las constancias de mayoría relativa a los candidatos triunfadores;*
 
-XII. a la XV. …
+*XII. a la XV. …*
 
 *REFORMA VIGENTE.- Se Adicionan las fracciones III y IV recorriéndose en su orden las subsecuentes fracciones del Artículo 109, por ARTÍCULO SEGUNDO del Decreto No. 1016, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo 109. …*
 
-I. …
+*I. …*
 
-II. …
+*II. …*
 
-III. Registrar a los candidatos a Diputados de mayoría relativa;
+*III. Registrar a los candidatos a Diputados de mayoría relativa;*
 
-IV. Informar, al menos dos veces al mes, al Instituto Morelense, de todos los asuntos de su competencia y el resultado del proceso electoral;
+*IV. Informar, al menos dos veces al mes, al Instituto Morelense, de todos los asuntos de su competencia y el resultado del proceso electoral;*
 
-V. Acatar los acuerdos que dicte el Consejo Estatal;
+*V. Acatar los acuerdos que dicte el Consejo Estatal;*
 
-VI. Registrar los nombramientos ante el consejo de los representantes de los partidos políticos, de los candidatos independientes y de coalición, en los formatos aprobados por el Consejo Estatal;
+*VI. Registrar los nombramientos ante el consejo de los representantes de los partidos políticos, de los candidatos independientes y de coalición, en los formatos aprobados por el Consejo Estatal;*
 
-VII. Supervisar las actividades del personal administrativo eventual, para el cumplimiento de sus funciones;
+*VII. Supervisar las actividades del personal administrativo eventual, para el cumplimiento de sus funciones;*
 
-VIII. Resolver sobre las peticiones y consultas que sometan a su consideración los candidatos, los partidos políticos y coaliciones, en el ámbito de su competencia;
+*VIII. Resolver sobre las peticiones y consultas que sometan a su consideración los candidatos, los partidos políticos y coaliciones, en el ámbito de su competencia;*
 
-IX. Realizar el cómputo de la elección de Diputados por el principio de mayoría relativa y entregar las constancias de mayoría relativa a los candidatos triunfadores;
+*IX. Realizar el cómputo de la elección de Diputados por el principio de mayoría relativa y entregar las constancias de mayoría relativa a los candidatos triunfadores;*
 
-X. Realizar el cómputo de la elección de Gobernador en el Distrito y remitir los resultados con los expedientes respectivos al Consejo Estatal;
+*X. Realizar el cómputo de la elección de Gobernador en el Distrito y remitir los resultados con los expedientes respectivos al Consejo Estatal;*
 
-XI. Remitir de inmediato al Tribunal Electoral, los recursos de inconformidad que interpongan los partidos políticos, candidatos independientes y coaliciones; informando al Consejo Estatal;
+*XI. Remitir de inmediato al Tribunal Electoral, los recursos de inconformidad que interpongan los partidos políticos, candidatos independientes y coaliciones; informando al Consejo Estatal;*
 
-XII. Realizar los recuentos parciales o totales de votos en los casos previstos por la normativa aplicable, y
+*XII. Realizar los recuentos parciales o totales de votos en los casos previstos por la normativa aplicable, y*
 
-XIII. Las demás que este ordenamiento les confiere o le asigne el Consejo Estatal.
+*XIII. Las demás que este ordenamiento les confiere o le asigne el Consejo Estatal.*
 
 ###### Artículo 110.
 
@@ -3921,33 +3927,33 @@ XVI. Las demás que este ordenamiento les confiere o le asigne el Consejo Estata
 
 *REFORMA VIGENTE.- Se Adicionan las fracciones II y III recorriéndose en su orden las subsecuentes fracciones del Artículo 110, por ARTÍCULO SEGUNDO del Decreto No. 1016, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo 110. …*
 
-I. …
+*I. …*
 
-II. Registrar los candidatos a integrantes del ayuntamiento respectivo;
+*II. Registrar los candidatos a integrantes del ayuntamiento respectivo;*
 
-III. Difundir la ubicación de las mesas directivas de casilla, junto con la integración de las mismas;
+*III. Difundir la ubicación de las mesas directivas de casilla, junto con la integración de las mismas;*
 
-IV. Informar, al menos dos veces al mes, al Instituto Morelense, de todos los asuntos de su competencia y el resultado del proceso electoral;
+*IV. Informar, al menos dos veces al mes, al Instituto Morelense, de todos los asuntos de su competencia y el resultado del proceso electoral;*
 
-V. Acatar los acuerdos que dicte el Consejo Estatal;
+*V. Acatar los acuerdos que dicte el Consejo Estatal;*
 
-VI. Supervisar al personal administrativo eventual que coadyuve en las tareas del proceso electoral;
+*VI. Supervisar al personal administrativo eventual que coadyuve en las tareas del proceso electoral;*
 
-VII. Registrar los nombramientos ante el consejo de los representantes de los partidos políticos, de los candidatos independientes y de coalición en los formatos aprobados por el Consejo Estatal;
+*VII. Registrar los nombramientos ante el consejo de los representantes de los partidos políticos, de los candidatos independientes y de coalición en los formatos aprobados por el Consejo Estatal;*
 
-VIII. Entregar, en su caso, dentro de los plazos que establezca el Código, a los presidentes de las mesas directivas de casillas la documentación, formas aprobadas y útiles necesarios para el cumplimiento de sus funciones;
+*VIII. Entregar, en su caso, dentro de los plazos que establezca el Código, a los presidentes de las mesas directivas de casillas la documentación, formas aprobadas y útiles necesarios para el cumplimiento de sus funciones;*
 
-IX. Realizar el cómputo de la elección de ayuntamientos por el principio de mayoría relativa y entregar las constancias respectivas, remitiendo al Consejo Estatal, los cómputos con los expedientes respectivos para la asignación de regidores y la entrega de constancias respectivas;
+*IX. Realizar el cómputo de la elección de ayuntamientos por el principio de mayoría relativa y entregar las constancias respectivas, remitiendo al Consejo Estatal, los cómputos con los expedientes respectivos para la asignación de regidores y la entrega de constancias respectivas;*
 
-X. Resolver sobre las peticiones y consultas que sometan a su consideración los candidatos, los partidos políticos y coaliciones relativas a la integración y funcionamiento de las mesas directivas de casilla, al desarrollo del proceso electoral y demás asuntos de su competencia;
+*X. Resolver sobre las peticiones y consultas que sometan a su consideración los candidatos, los partidos políticos y coaliciones relativas a la integración y funcionamiento de las mesas directivas de casilla, al desarrollo del proceso electoral y demás asuntos de su competencia;*
 
-XI. Remitir de inmediato al Tribunal Electoral, los recursos que interpongan los partidos políticos, candidatos independientes y coaliciones que sean de su competencia; informando al Consejo Estatal;
+*XI. Remitir de inmediato al Tribunal Electoral, los recursos que interpongan los partidos políticos, candidatos independientes y coaliciones que sean de su competencia; informando al Consejo Estatal;*
 
-XII. Asumir las atribuciones de los consejos distritales, en aquellos municipios cuya cabecera sea además cabecera de distrito, en tanto éste no se instale;
+*XII. Asumir las atribuciones de los consejos distritales, en aquellos municipios cuya cabecera sea además cabecera de distrito, en tanto éste no se instale;*
 
-XIII. Realizar los recuentos parciales o totales de votos en los casos previstos por la normativa de la materia, y
+*XIII. Realizar los recuentos parciales o totales de votos en los casos previstos por la normativa de la materia, y*
 
-XIV. Las demás que este ordenamiento les confiere o le asigne el Consejo Estatal.
+*XIV. Las demás que este ordenamiento les confiere o le asigne el Consejo Estatal.*
 
 ###### Artículo 111.
 
@@ -4001,9 +4007,9 @@ VIII. Las demás que este ordenamiento le señale o le asigne el consejo estatal
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 112. Corresponde a la Consejera o Consejero Presidente del Consejo Municipal Electoral:
+*Artículo 112. Corresponde a la Consejera o Consejero Presidente del Consejo Municipal Electoral:*
 
-I. a la VIII. ...
+*I. a la VIII. ...*
 
 *REFORMA VIGENTE.- Reformada la fracción VI y adicionada la fracción VII, recorriéndose en su orden la subsecuente para ser VIII, por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: VI. Dar a conocer, mediante avisos colocados en el exterior del local del consejo municipal respectivo, los resultados de los cómputos municipales, y*
 
@@ -4031,9 +4037,9 @@ VIII. Las demás que les señale este Código.
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 113. Corresponden a las y los Secretarios de los Consejos Distritales o Municipales las atribuciones siguientes:
+*Artículo 113. Corresponden a las y los Secretarios de los Consejos Distritales o Municipales las atribuciones siguientes:*
 
-I. a la VIII. ...
+*I. a la VIII. ...*
 
 *REFORMA VIGENTE.- Reformada la fracción VI y adicionada la fracción VII, recorriéndose en su orden la subsecuente para ser VIII, por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: VI. Firmar junto con el Consejero Presidente, los acuerdos y resoluciones del propio consejo, y*
 
@@ -4085,9 +4091,9 @@ Los partidos políticos, candidatos independientes o coaliciones tendrán derech
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 119. Las mesas directivas de casilla son los organismos electorales integrados por ciudadanas y ciudadanos facultados para recibir la votación, realizar el escrutinio y cómputo del sufragio en cada una de las casillas ubicadas en las distintas secciones de los distritos electorales y los municipios del Estado, que se integran, ubican y funcionan en términos de lo dispuesto en la Ley General de Instituciones y Procedimientos Electorales.
+*Artículo 119. Las mesas directivas de casilla son los organismos electorales integrados por ciudadanas y ciudadanos facultados para recibir la votación, realizar el escrutinio y cómputo del sufragio en cada una de las casillas ubicadas en las distintas secciones de los distritos electorales y los municipios del Estado, que se integran, ubican y funcionan en términos de lo dispuesto en la Ley General de Instituciones y Procedimientos Electorales.*
 
-Los partidos políticos, candidatas y candidatos independientes o coaliciones tendrán derecho a estar representados en las mesas directivas de casilla en los términos dispuestos en la normativa antes invocada.
+*Los partidos políticos, candidatas y candidatos independientes o coaliciones tendrán derecho a estar representados en las mesas directivas de casilla en los términos dispuestos en la normativa antes invocada.*
 
 #### CAPÍTULO II · DE LAS ATRIBUCIONES DE LOS PRESIDENTES Y SECRETARIOS DE LAS
 
@@ -4111,11 +4117,11 @@ Los representantes de los partidos políticos o candidatos independientes ante l
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 121. Los partidos políticos, candidatas o candidatos independientes, a partir del día siguiente a la aprobación de las casillas y hasta trece días antes de la elección, tendrán derecho a nombrar un representante propietario y un suplente, ante cada Mesa Directiva de casilla.
+*Artículo 121. Los partidos políticos, candidatas o candidatos independientes, a partir del día siguiente a la aprobación de las casillas y hasta trece días antes de la elección, tendrán derecho a nombrar un representante propietario y un suplente, ante cada Mesa Directiva de casilla.*
 
-Los partidos políticos, candidatas o candidatos independientes podrán dentro del mismo plazo, acreditar a un representante, por cada diez casillas ubicadas en zonas urbanas y uno por cada cinco casillas en zonas rurales.
+*Los partidos políticos, candidatas o candidatos independientes podrán dentro del mismo plazo, acreditar a un representante, por cada diez casillas ubicadas en zonas urbanas y uno por cada cinco casillas en zonas rurales.*
 
-Los representantes de los partidos políticos, candidatas o candidatos independientes ante los consejos municipales electorales podrán sustituir representantes ante las casillas y generales, durante la jornada electoral por ausencia, impedimento físico o por pérdida de confianza y plenamente acreditadas.
+*Los representantes de los partidos políticos, candidatas o candidatos independientes ante los consejos municipales electorales podrán sustituir representantes ante las casillas y generales, durante la jornada electoral por ausencia, impedimento físico o por pérdida de confianza y plenamente acreditadas.*
 
 *REFORMA VIGENTE.- Reformado el primer párrafo, por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Los partidos políticos o candidatos independientes, una vez realizados los registros correspondientes y hasta trece días antes de la elección, tendrán derecho a nombrar un representante propietario y un suplente, ante cada mesa directiva de casilla.*
 
@@ -4203,13 +4209,13 @@ La observación tiene por objeto que la ciudadanía testimonie el desarrollo de 
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 127. Las y los ciudadanos mexicanos podrán participar como observadores en la jornada electoral ordinaria o extraordinaria, así como en los mecanismos de participación ciudadana que se realicen de conformidad con la legislación correspondiente, en la forma y términos que determine el Consejo Estatal, y este Código.
+*Artículo 127. Las y los ciudadanos mexicanos podrán participar como observadores en la jornada electoral ordinaria o extraordinaria, así como en los mecanismos de participación ciudadana que se realicen de conformidad con la legislación correspondiente, en la forma y términos que determine el Consejo Estatal, y este Código.*
 
 ...
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Los ciudadanos mexicanos podrán participar como observadores en las jornadas electorales ordinarias o extraordinarias de elecciones en el que se inscribieron.*
 
-La observación tiene por objeto que la ciudadanía testimonie el desarrollo de los procesos electorales y de la jornada electoral y emita su informe a las autoridades competentes. La observación podrá realizarse en cualquier parte del territorio del estado de Morelos.
+*La observación tiene por objeto que la ciudadanía testimonie el desarrollo de los procesos electorales y de la jornada electoral y emita su informe a las autoridades competentes. La observación podrá realizarse en cualquier parte del territorio del estado de Morelos.*
 
 *OBSERVACIÓN GENERAL.- En el Decreto 1962 publicado en el POEM 5498, de fecha 2017/05/26, el artículo primero no hace mención de manera expresa la reforma de este artículo, no obstante que en el cuerpo normativo si se contempla.*
 
@@ -4251,7 +4257,7 @@ Los ciudadanos acreditados como observadores electorales podrán solicitar ante 
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 131. Las y los ciudadanos acreditados como observadores electorales podrán solicitar ante el Consejo Estatal, la información electoral relativa a la jornada electoral que requieran para el mejor desarrollo de sus actividades, que nunca podrá ampliarse a la que se proporcione a los partidos políticos para el mismo efecto. Dicha información será proporcionada siempre que existan las posibilidades materiales y técnicas para su entrega.
+*Artículo 131. Las y los ciudadanos acreditados como observadores electorales podrán solicitar ante el Consejo Estatal, la información electoral relativa a la jornada electoral que requieran para el mejor desarrollo de sus actividades, que nunca podrá ampliarse a la que se proporcione a los partidos políticos para el mismo efecto. Dicha información será proporcionada siempre que existan las posibilidades materiales y técnicas para su entrega.*
 
 ...
 
@@ -4277,7 +4283,7 @@ VII. Recepción de escritos de incidencias y protesta.
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 132. Las y los observadores electorales podrán presentarse el día de la jornada electoral con sus acreditaciones e identificaciones en una o varias casillas, así como en el local de los consejos correspondientes, pudiendo observar los siguientes actos:
+*Artículo 132. Las y los observadores electorales podrán presentarse el día de la jornada electoral con sus acreditaciones e identificaciones en una o varias casillas, así como en el local de los consejos correspondientes, pudiendo observar los siguientes actos:*
 
 ...
 
@@ -4289,7 +4295,7 @@ Los observadores electorales deberán portar en todo tiempo y lugar, gafete de i
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 133. Las y los observadores electorales deberán portar en todo tiempo y lugar, gafete de identificación con fotografía en forma visible.
+*Artículo 133. Las y los observadores electorales deberán portar en todo tiempo y lugar, gafete de identificación con fotografía en forma visible.*
 
 ###### Artículo 134.
 
@@ -4299,7 +4305,7 @@ Los observadores podrán presentar, ante la autoridad electoral, informe de sus 
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 134. Las y los observadores podrán presentar, ante la autoridad electoral, informe de sus actividades en los términos y tiempos que para tal efecto determine el Consejo Estatal. En ningún caso, los informes, juicios, opiniones o conclusiones de los observadores tendrán efectos jurídicos sobre el proceso electoral y sus resultados
+*Artículo 134. Las y los observadores podrán presentar, ante la autoridad electoral, informe de sus actividades en los términos y tiempos que para tal efecto determine el Consejo Estatal. En ningún caso, los informes, juicios, opiniones o conclusiones de los observadores tendrán efectos jurídicos sobre el proceso electoral y sus resultados*
 
 ###### Artículo 135.
 
@@ -4309,7 +4315,7 @@ Los observadores electorales que hagan uso indebido de su acreditación o no se 
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 135. Las y los observadores electorales que hagan uso indebido de su acreditación o no se ajusten a las disposiciones establecidas, se harán acreedores a las sanciones que establece la normativa aplicable.
+*Artículo 135. Las y los observadores electorales que hagan uso indebido de su acreditación o no se ajusten a las disposiciones establecidas, se harán acreedores a las sanciones que establece la normativa aplicable.*
 
 ## LIBRO CUARTO · DE LA AUTORIDAD ELECTORAL JURISDICCIONAL
 
@@ -4335,7 +4341,7 @@ Este órgano jurisdiccional no estará adscrito al Poder Judicial del Estado.
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 136. ...
+*Artículo 136. ...*
 
 ...
 
@@ -4343,15 +4349,15 @@ Artículo 136. ...
 
 ...
 
-La o el magistrado presidente ordenará que se publique en los estrados físicos y electrónicos, por lo menos con veinticuatro horas de antelación, la lista de los asuntos que serán ventilados en cada sesión.
+*La o el magistrado presidente ordenará que se publique en los estrados físicos y electrónicos, por lo menos con veinticuatro horas de antelación, la lista de los asuntos que serán ventilados en cada sesión.*
 
 ...
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: El Tribunal Electoral es el órgano jurisdiccional especializado en materia electoral; gozará de autonomía técnica y de gestión en su funcionamiento e independencia en sus decisiones.*
 
-Dicho Tribunal cumplirá sus funciones bajo los principios de certeza, imparcialidad, objetividad, legalidad y probidad.
+*Dicho Tribunal cumplirá sus funciones bajo los principios de certeza, imparcialidad, objetividad, legalidad y probidad.*
 
-Este órgano jurisdiccional no estará adscrito al Poder Judicial del Estado.
+*Este órgano jurisdiccional no estará adscrito al Poder Judicial del Estado.*
 
 ###### Artículo 137.
 
@@ -4389,37 +4395,37 @@ XIII. Las demás que sean necesarias para su correcto funcionamiento.
 
 *REFORMA VIGENTE.- Se Adiciona la fracción X del Artículo 137, por ARTÍCULO SEGUNDO del Decreto No. 1016, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo 137. …*
 
-I. a la IX. …
+*I. a la IX. …*
 
-X. Celebrar convenios de colaboración con otros tribunales, instituciones y autoridades para su mejor desempeño;
+*X. Celebrar convenios de colaboración con otros tribunales, instituciones y autoridades para su mejor desempeño;*
 
-XI. Conocer del juicio que se promueva por violaciones al derecho de ser votado, en su vertiente de acceso y desempeño del cargo.
+*XI. Conocer del juicio que se promueva por violaciones al derecho de ser votado, en su vertiente de acceso y desempeño del cargo.*
 
-Las controversias vinculadas con la probable violación al derecho de los servidores públicos, de elección popular, de recibir las remuneraciones que en derecho les correspondan por el desempeño de un encargo de elección popular, cuando el periodo de su ejercicio ya ha concluido, serán competencia del Tribunal de Justicia Administrativa del Estado de Morelos, y
+*Las controversias vinculadas con la probable violación al derecho de los servidores públicos, de elección popular, de recibir las remuneraciones que en derecho les correspondan por el desempeño de un encargo de elección popular, cuando el periodo de su ejercicio ya ha concluido, serán competencia del Tribunal de Justicia Administrativa del Estado de Morelos, y*
 
-XII. Las demás que sean necesarias para su correcto funcionamiento.
+*XII. Las demás que sean necesarias para su correcto funcionamiento.*
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 137.- El Tribunal Electoral del Estado de Morelos es el órgano público que, en términos de la Constitución, se erige como la máxima autoridad jurisdiccional en materia electoral en el Estado y tiene competencia para:
+*Artículo 137.- El Tribunal Electoral del Estado de Morelos es el órgano público que, en términos de la Constitución, se erige como la máxima autoridad jurisdiccional en materia electoral en el Estado y tiene competencia para:*
 
-I. a X. ...
+*I. a X. ...*
 
-XI. Conocer del juicio que se promueva por violaciones al derecho de ser votado, en su vertiente de acceso y desempeño del cargo;
+*XI. Conocer del juicio que se promueva por violaciones al derecho de ser votado, en su vertiente de acceso y desempeño del cargo;*
 
-XII. Las controversias vinculadas con la probable violación al derecho de los servidores públicos, de elección popular, de recibir las remuneraciones que en derecho les correspondan por el desempeño de un encargo de elección popular, cuando el periodo de su ejercicio ya ha concluido, serán competencia del Tribunal de Justicia Administrativa del Estado de Morelos;
+*XII. Las controversias vinculadas con la probable violación al derecho de los servidores públicos, de elección popular, de recibir las remuneraciones que en derecho les correspondan por el desempeño de un encargo de elección popular, cuando el periodo de su ejercicio ya ha concluido, serán competencia del Tribunal de Justicia Administrativa del Estado de Morelos;*
 
-XIII. En la resolución de los procedimientos sancionadores, por violencia política contra las mujeres en razón de género, la autoridad resolutora deberá considerar ordenar las medidas de reparación integral que correspondan, considerando al menos las siguientes:
+*XIII. En la resolución de los procedimientos sancionadores, por violencia política contra las mujeres en razón de género, la autoridad resolutora deberá considerar ordenar las medidas de reparación integral que correspondan, considerando al menos las siguientes:*
 
-a) Indemnización de la víctima;
+*a) Indemnización de la víctima;*
 
-b) Restitución inmediata en el cargo al que fue obligada a renunciar por motivos de violencia de género;
+*b) Restitución inmediata en el cargo al que fue obligada a renunciar por motivos de violencia de género;*
 
-c) Disculpa pública;
+*c) Disculpa pública;*
 
-d) Medidas de no repetición, y
+*d) Medidas de no repetición, y*
 
-XIV. Las demás que sean necesarias para su correcto funcionamiento.
+*XIV. Las demás que sean necesarias para su correcto funcionamiento.*
 
 *REFORMA VIGENTE.- Reformada la fracción X y se adiciona la fracción XI, recorriéndose en su orden la subsecuente para ser XII, por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Celebrar convenios de colaboración con otros tribunales, instituciones y autoridades para su mejor desempeño, y*
 
@@ -4449,19 +4455,19 @@ El pleno del Tribunal Electoral designará al Magistrado Presidente. La presiden
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el párrafo segundo, por artículo ÚNICO del Decreto No. 471, publicado en el Periódico Oficial “Tierra y Libertad”, número 6462 Alcance, de fecha 2025/08/20. Vigencia: 2025/08/21. Antes decía: Artículo \*138. …*
+*REFORMA VIGENTE.- Se reforma el párrafo segundo, por artículo ÚNICO del Decreto No. 471, publicado en el Periódico Oficial “Tierra y Libertad”, número 6462 Alcance, de fecha 2025/08/20. Vigencia: 2025/08/21. Antes decía: Artículo 138. …*
 
-Para ser Magistrado del Tribunal Electoral deberá reunir los requisitos establecidos en la normativa correspondiente.
+*Para ser Magistrado del Tribunal Electoral deberá reunir los requisitos establecidos en la normativa correspondiente.*
 
-…
+*…*
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 138. El Tribunal Electoral se integra con tres magistraturas observando el principio de paridad, que actuarán en forma colegiada y permanecerán en su encargo durante siete años.
+*Artículo 138. El Tribunal Electoral se integra con tres magistraturas observando el principio de paridad, que actuarán en forma colegiada y permanecerán en su encargo durante siete años.*
 
-Para ser Magistrado o Magistrada del Tribunal Electoral deberá reunir los requisitos establecidos en la normativa correspondiente.
+*Para ser Magistrado o Magistrada del Tribunal Electoral deberá reunir los requisitos establecidos en la normativa correspondiente.*
 
-El pleno del Tribunal Electoral designará al Magistrado o Magistrada Presidente. La presidencia será rotativa en términos de lo que se disponga en su reglamentación interna.
+*El pleno del Tribunal Electoral designará al Magistrado o Magistrada Presidente. La presidencia será rotativa en términos de lo que se disponga en su reglamentación interna.*
 
 ###### Artículo 139.
 
@@ -4475,11 +4481,11 @@ Los magistrados del Tribunal Electoral deberán excusarse de conocer de algún a
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 139. Durante el periodo de su encargo, las y los magistrados electorales no podrán tener ningún otro empleo, cargo o comisión con excepción de aquéllos en que actúen en representación de la autoridad electoral jurisdiccional local y de los que desempeñen en asociaciones docentes, científicas, culturales, de investigación o de beneficencia, no remunerados.
+*Artículo 139. Durante el periodo de su encargo, las y los magistrados electorales no podrán tener ningún otro empleo, cargo o comisión con excepción de aquéllos en que actúen en representación de la autoridad electoral jurisdiccional local y de los que desempeñen en asociaciones docentes, científicas, culturales, de investigación o de beneficencia, no remunerados.*
 
 ...
 
-Las y los magistrados del Tribunal Electoral deberán excusarse de conocer de algún asunto en el que tengan interés personal, por relaciones de parentesco, negocios, amistad o enemistad, que pueda afectar su imparcialidad.
+*Las y los magistrados del Tribunal Electoral deberán excusarse de conocer de algún asunto en el que tengan interés personal, por relaciones de parentesco, negocios, amistad o enemistad, que pueda afectar su imparcialidad.*
 
 ###### Artículo 140.
 
@@ -4527,7 +4533,7 @@ Las excusas y recusaciones que por impedimento legal se presenten, serán califi
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 140. Las y los magistrados del Tribunal Electoral están impedidos para conocer de los asuntos, al presentarse alguna de las causas siguientes:
+*Artículo 140. Las y los magistrados del Tribunal Electoral están impedidos para conocer de los asuntos, al presentarse alguna de las causas siguientes:*
 
 ...
 
@@ -4569,9 +4575,9 @@ XIII. Las demás que le otorga la normativa aplicable.
 
 *REFORMA VIGENTE.- Se Reforma la fracción I del Artículo 142, por ARTÍCULO PRIMERO, del Decreto No. 1016, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo 142. …*
 
-I. Resolver los medios de impugnación que se interpongan en periodo no electoral, durante los procesos electorales, y los de participación ciudadana a que se convoquen según corresponda;
+*I. Resolver los medios de impugnación que se interpongan en periodo no electoral, durante los procesos electorales, y los de participación ciudadana a que se convoquen según corresponda;*
 
-II. a la XIII. …
+*II. a la XIII. …*
 
 *REFORMA VIGENTE.- Reformadas las fracciones I y XI, y se adiciona la fracción XII, recorriéndose en su orden la subsecuente para ser XIII, por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: I. Resolver los medios de impugnación que se interpongan durante los procesos electorales y no electorales;*
 
@@ -4587,11 +4593,11 @@ Concluido su encargo, quienes hayan sido magistrados no podrán asumir un cargo 
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 143. Para la integración, tramitación y substanciación de los medios de impugnación que deba resolver, el Tribunal Electoral contará con una o un Secretario General, con las y los Secretarios instructores, proyectistas, notificadores y demás personal que sea necesario y autorice el presupuesto de egresos respectivo.
+*Artículo 143. Para la integración, tramitación y substanciación de los medios de impugnación que deba resolver, el Tribunal Electoral contará con una o un Secretario General, con las y los Secretarios instructores, proyectistas, notificadores y demás personal que sea necesario y autorice el presupuesto de egresos respectivo.*
 
-Durante el período de su encargo los Magistrados del Tribunal Electoral, la o el Secretario General, las y los Secretarios instructores y proyectistas estarán impedidos para desempeñar cualquier otro empleo, cargo o comisión, con excepción de aquéllos en que actúen en representación del Tribunal Electoral, y de las que desempeñen en asociaciones docentes, científicas, culturales, de investigación o de beneficencia, no remunerados. La infracción a esta disposición será sancionada con la pérdida del cargo.
+*Durante el período de su encargo los Magistrados del Tribunal Electoral, la o el Secretario General, las y los Secretarios instructores y proyectistas estarán impedidos para desempeñar cualquier otro empleo, cargo o comisión, con excepción de aquéllos en que actúen en representación del Tribunal Electoral, y de las que desempeñen en asociaciones docentes, científicas, culturales, de investigación o de beneficencia, no remunerados. La infracción a esta disposición será sancionada con la pérdida del cargo.*
 
-Concluido su encargo, quienes hayan sido magistradas o magistrados no podrán asumir un cargo público en los órganos emanados de las elecciones sobre las cuales se hayan pronunciado, ni ser postulados para un cargo de elección popular o asumir un cargo de dirigencia partidista, por un plazo equivalente a una cuarta parte del tiempo en que haya ejercido su función.
+*Concluido su encargo, quienes hayan sido magistradas o magistrados no podrán asumir un cargo público en los órganos emanados de las elecciones sobre las cuales se hayan pronunciado, ni ser postulados para un cargo de elección popular o asumir un cargo de dirigencia partidista, por un plazo equivalente a una cuarta parte del tiempo en que haya ejercido su función.*
 
 ###### Artículo 144.
 
@@ -4603,9 +4609,9 @@ Los notificadores deberán reunir los mismos requisitos que los Secretarios Proy
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868 y 5923 de fecha 2020/10/14 y 2021/03/03, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 144. La o el Secretario General y las y los Secretarios Proyectistas del Tribunal Electoral deberán ser ciudadanas y ciudadanos del Estado, con título de licenciado en derecho legalmente registrado y en pleno ejercicio de sus derechos civiles y políticos.
+*Artículo 144. La o el Secretario General y las y los Secretarios Proyectistas del Tribunal Electoral deberán ser ciudadanas y ciudadanos del Estado, con título de licenciado en derecho legalmente registrado y en pleno ejercicio de sus derechos civiles y políticos.*
 
-Las y los notificadores deberán reunir los mismos requisitos que los Secretarios Proyectistas, a excepción del relativo al título profesional, pudiendo ser pasantes de la carrera de licenciado en derecho.
+*Las y los notificadores deberán reunir los mismos requisitos que los Secretarios Proyectistas, a excepción del relativo al título profesional, pudiendo ser pasantes de la carrera de licenciado en derecho.*
 
 ###### Artículo 145.
 
@@ -4637,7 +4643,7 @@ XI. No desempeñar ni haber desempeñado cargo de dirección nacional, estatal, 
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 145. Las y los Secretarios Instructores deberán reunir los siguientes requisitos:
+*Artículo 145. Las y los Secretarios Instructores deberán reunir los siguientes requisitos:*
 
 ...
 
@@ -4679,13 +4685,13 @@ XV. Las demás que le confiera la normativa aplicable.
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 146. Corresponden a la Presidenta o Presidente del Tribunal Electoral las siguientes atribuciones:
+*Artículo 146. Corresponden a la Presidenta o Presidente del Tribunal Electoral las siguientes atribuciones:*
 
-I. al III...
+*I. al III...*
 
-IV. Proponer al Pleno la designación de la o el Secretario General, las y los Secretarios instructores y proyectistas;
+*IV. Proponer al Pleno la designación de la o el Secretario General, las y los Secretarios instructores y proyectistas;*
 
-V. al XV...
+*V. al XV...*
 
 *REFORMA VIGENTE.- Reformada la fracción XII y se adicionadas las fracciones XIII y XIV, recorriéndose en su orden la subsecuente para ser XV, por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: XII. Conceder o negar licencias al personal en términos del Reglamento Interno, y*
 
@@ -4711,9 +4717,9 @@ VII. Las demás que le asigne la legislación de la materia.
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 147. Son atribuciones de las y los magistrados las siguientes:
+*Artículo 147. Son atribuciones de las y los magistrados las siguientes:*
 
-I. a VII. ...
+*I. a VII. ...*
 
 *REFORMA VIGENTE.- Reformada la fracción V y se adiciona la fracción VI, recorriéndose en su orden la subsecuente para ser VII, por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: V. Firmar conjuntamente con el Secretario General los engroses de las resoluciones de su ponencia, y*
 
@@ -4747,13 +4753,13 @@ X. Las demás que le encomiende el Presidente.
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 148. La o el Secretario General tendrá las siguientes funciones:
+*Artículo 148. La o el Secretario General tendrá las siguientes funciones:*
 
-I. a X. ...
+*I. a X. ...*
 
 *REFORMA VIGENTE.- Reformadas las fracciones V y VIII y adicionada la fracción IX, recorriéndose en su orden la subsecuente para ser X, por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: V. Realizar las certificaciones y expedir las copias certificadas y simples que le instruya el Tribunal Electoral o le soliciten las partes;*
 
-VIII. Dar cuenta al Magistrado Presidente de los recursos que se interpongan en tiempo no electoral, y
+*VIII. Dar cuenta al Magistrado Presidente de los recursos que se interpongan en tiempo no electoral, y*
 
 ###### Artículo 149.
 
@@ -4769,9 +4775,9 @@ III. Permitir el acceso y consulta de los expedientes, a quienes tengan y acredi
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 149. Las y los Secretarios Instructores tendrán a su cargo:
+*Artículo 149. Las y los Secretarios Instructores tendrán a su cargo:*
 
-I. a III. ...
+*I. a III. ...*
 
 ###### Artículo 150.
 
@@ -4785,9 +4791,9 @@ II. Formular los proyectos de resolución que someterán a la consideración del
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 150. Las y los Secretarios Proyectistas tendrán a su cargo:
+*Artículo 150. Las y los Secretarios Proyectistas tendrán a su cargo:*
 
-I. a II. ...
+*I. a II. ...*
 
 #### CAPÍTULO III · DE LAS SUPLENCIAS
 
@@ -4805,11 +4811,11 @@ En tratándose de vacantes superiores a los tres meses o definitivas, se procede
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 151. Las ausencias de las y los magistrados del Tribunal Electoral serán consideradas como vacantes temporales o definitivas.
+*Artículo 151. Las ausencias de las y los magistrados del Tribunal Electoral serán consideradas como vacantes temporales o definitivas.*
 
 ...
 
-Como se dispone en el artículo 109 de la Ley General de Instituciones y Procedimientos Electorales, ante la vacante temporal hasta por tres meses de una Magistrada o Magistrado Electoral, actuará en suplencia, con todos los derechos y obligaciones inherentes al cargo, el Secretario Instructor de la Ponencia de que se trate, para garantizar el correcto y oportuno desempeño de la justicia electoral. Al actualizarse la hipótesis descrita, el Tribunal Electoral podrá hacer los ajustes presupuestales y las contrataciones que sean necesarias para afrontar la vacante que se genere.
+*Como se dispone en el artículo 109 de la Ley General de Instituciones y Procedimientos Electorales, ante la vacante temporal hasta por tres meses de una Magistrada o Magistrado Electoral, actuará en suplencia, con todos los derechos y obligaciones inherentes al cargo, el Secretario Instructor de la Ponencia de que se trate, para garantizar el correcto y oportuno desempeño de la justicia electoral. Al actualizarse la hipótesis descrita, el Tribunal Electoral podrá hacer los ajustes presupuestales y las contrataciones que sean necesarias para afrontar la vacante que se genere.*
 
 ...
 
@@ -4917,7 +4923,9 @@ El órgano interno de control dictará las providencias oportunas para la correc
 
 *REFORMA VIGENTE.- Adicionado por el artículo segundo del Decreto No. 2206, publicado en el Periódico Oficial “Tierra y Libertad” No. 5555 de fecha 2017/12/06. Vigencia 2017/12/07.*
 
-Artículo 153 Octavus. El órgano interno de control podrá recibir quejas y denuncias en contra de los funcionarios y el personal del Tribunal Electoral, en cuyo caso las canalizará al Pleno del Tribunal, o en su caso, a la Entidad Superior de Fiscalización.
+###### Artículo 153 Octavus.
+
+El órgano interno de control podrá recibir quejas y denuncias en contra de los funcionarios y el personal del Tribunal Electoral, en cuyo caso las canalizará al Pleno del Tribunal, o en su caso, a la Entidad Superior de Fiscalización.
 
 *NOTAS:*
 
@@ -4961,11 +4969,11 @@ Los magistrados electorales estatales gozarán de todas las garantías judiciale
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 154. Serán causas de responsabilidad de las y los magistrados del Tribunal Electoral, las siguientes:
+*Artículo 154. Serán causas de responsabilidad de las y los magistrados del Tribunal Electoral, las siguientes:*
 
-I. al XI. ...
+*I. al XI. ...*
 
-Las y los magistrados electorales estatales gozarán de todas las garantías judiciales previstas en el artículo 17 de la Constitución a efecto de garantizar su independencia y autonomía, cuyo contenido mínimo se integra por la permanencia, la estabilidad en el ejercicio del cargo por el tiempo de su duración y la seguridad económica.
+*Las y los magistrados electorales estatales gozarán de todas las garantías judiciales previstas en el artículo 17 de la Constitución a efecto de garantizar su independencia y autonomía, cuyo contenido mínimo se integra por la permanencia, la estabilidad en el ejercicio del cargo por el tiempo de su duración y la seguridad económica.*
 
 ###### Artículo 155.
 
@@ -4975,7 +4983,7 @@ Los magistrados electorales sólo podrán ser privados de sus cargos en término
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 155. Las y los magistrados electorales sólo podrán ser privados de sus cargos en términos del Título Cuarto de la Constitución Federal y las leyes de responsabilidades de los servidores públicos aplicables.
+*Artículo 155. Las y los magistrados electorales sólo podrán ser privados de sus cargos en términos del Título Cuarto de la Constitución Federal y las leyes de responsabilidades de los servidores públicos aplicables.*
 
 ### TÍTULO SEGUNDO · DE LA FUNCIÓN ACADÉMICA
 
@@ -5019,7 +5027,7 @@ El Instituto Morelense y el Tribunal Electoral, respectivamente, expedirán los 
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 159. El proceso electoral está constituido por el conjunto de actos ordenados por la Constitución Federal, la Constitución, la Ley General de Instituciones y Procedimientos Electorales y este Código, que se realizarán por las autoridades electorales, los partidos políticos y las ciudadanas y ciudadanos, que tiene por objeto la renovación periódica de los integrantes de los Poderes Legislativo y Ejecutivo del Estado, así como de los Ayuntamientos. En la elección e integración de los Ayuntamientos se deberá aplicar el principio de paridad de género tanto vertical como horizontal.
+*Artículo 159. El proceso electoral está constituido por el conjunto de actos ordenados por la Constitución Federal, la Constitución, la Ley General de Instituciones y Procedimientos Electorales y este Código, que se realizarán por las autoridades electorales, los partidos políticos y las ciudadanas y ciudadanos, que tiene por objeto la renovación periódica de los integrantes de los Poderes Legislativo y Ejecutivo del Estado, así como de los Ayuntamientos. En la elección e integración de los Ayuntamientos se deberá aplicar el principio de paridad de género tanto vertical como horizontal.*
 
 ...
 
@@ -5055,7 +5063,7 @@ En los procesos electorales al concluir cualquiera de sus etapas o de alguno de 
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 160. ...
+*Artículo 160. ...*
 
 ...
 
@@ -5063,7 +5071,7 @@ Artículo 160. ...
 
 ...
 
-En los procesos electorales al concluir cualquiera de sus etapas o de alguno de los actos o actividades trascendentes de los organismos electorales, la o el Consejero Presidente del Consejo Estatal, podrá difundir su realización y conclusión. La publicidad en ningún caso será obligatoria, ni interrumpe o afecta, por su omisión o ejecución, la validez, eficacia y continuidad de las actividades, actos o resoluciones de los organismos electorales.
+*En los procesos electorales al concluir cualquiera de sus etapas o de alguno de los actos o actividades trascendentes de los organismos electorales, la o el Consejero Presidente del Consejo Estatal, podrá difundir su realización y conclusión. La publicidad en ningún caso será obligatoria, ni interrumpe o afecta, por su omisión o ejecución, la validez, eficacia y continuidad de las actividades, actos o resoluciones de los organismos electorales.*
 
 ###### Artículo 161.
 
@@ -5073,7 +5081,7 @@ Por cada candidato propietario para ocupar el cargo de Diputado o miembro de un 
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 161. Por cada candidatura propietaria para ocupar el cargo de las diputaciones, o integrantes de un Ayuntamiento se elegirá un suplente del mismo género.
+*Artículo 161. Por cada candidatura propietaria para ocupar el cargo de las diputaciones, o integrantes de un Ayuntamiento se elegirá un suplente del mismo género.*
 
 ###### Artículo 162.
 
@@ -5103,23 +5111,23 @@ Para efectos del presente artículo, las autoridades electorales siempre velará
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 162. Ninguna persona podrá ser registrada como candidata o candidato a distintos cargos de elección popular en el mismo proceso electoral local, salvo por lo dispuesto en el párrafo siguiente, así como en la normativa de la materia, ni tampoco, simultáneamente podrá ser candidato para un cargo federal de elección popular.
+*Artículo 162. Ninguna persona podrá ser registrada como candidata o candidato a distintos cargos de elección popular en el mismo proceso electoral local, salvo por lo dispuesto en el párrafo siguiente, así como en la normativa de la materia, ni tampoco, simultáneamente podrá ser candidato para un cargo federal de elección popular.*
 
-En el caso de la elección de los miembros de Ayuntamiento, los candidatos a presidente municipal podrán ser registrados como primer regidor y el candidato a Síndico Municipal como segundo regidor en la lista de Regidores a que se refiere el artículo 112, párrafo cuarto, de la Constitución Política del Estado.
+*En el caso de la elección de los miembros de Ayuntamiento, los candidatos a presidente municipal podrán ser registrados como primer regidor y el candidato a Síndico Municipal como segundo regidor en la lista de Regidores a que se refiere el artículo 112, párrafo cuarto, de la Constitución Política del Estado.*
 
-Para el caso de las Diputadas y Diputados del Congreso electos por el principio de mayoría relativa que busquen la reelección, sólo podrán ser postulados por el mismo Distrito Electoral por el que obtuvieron su constancia de mayoría en la elección inmediata anterior, o bien podrán ser incluidos en la lista de las Diputaciones por el principio de Representación Proporcional del partido político que los postuló inicialmente, en los términos de este Código.
+*Para el caso de las Diputadas y Diputados del Congreso electos por el principio de mayoría relativa que busquen la reelección, sólo podrán ser postulados por el mismo Distrito Electoral por el que obtuvieron su constancia de mayoría en la elección inmediata anterior, o bien podrán ser incluidos en la lista de las Diputaciones por el principio de Representación Proporcional del partido político que los postuló inicialmente, en los términos de este Código.*
 
-Las y los Diputados del Congreso electos por el Principio de Representación Proporcional, que pretendan la reelección, podrán ser postulados tanto por el Principio de Mayoría Relativa en cualquier distrito electoral, así como nuevamente por el de Representación Proporcional, del partido político que los postuló inicialmente, de acuerdo a las reglas establecidas en los términos en este Código.
+*Las y los Diputados del Congreso electos por el Principio de Representación Proporcional, que pretendan la reelección, podrán ser postulados tanto por el Principio de Mayoría Relativa en cualquier distrito electoral, así como nuevamente por el de Representación Proporcional, del partido político que los postuló inicialmente, de acuerdo a las reglas establecidas en los términos en este Código.*
 
-Las Diputadas y los Diputaciones locales que pretendan ser reelectos, podrán optar por no separarse de su cargo, mientras cumplan con las siguientes reglas y restricciones:
+*Las Diputadas y los Diputaciones locales que pretendan ser reelectos, podrán optar por no separarse de su cargo, mientras cumplan con las siguientes reglas y restricciones:*
 
-a) a c) ...
+*a) a c) ...*
 
-d) Deberán cumplir con las obligaciones inherentes a su encargo como Diputada o Diputado.
+*d) Deberán cumplir con las obligaciones inherentes a su encargo como Diputada o Diputado.*
 
-Las y los miembros de los Ayuntamientos, por elección directa, podrán ser reelectos únicamente para un período adicional de gestión consecutiva. La postulación sólo podrá ser realizada por el mismo Partido o por cualquiera de los Partidos integrantes de la coalición que los hubieren postulado, salvo que hayan renunciado o perdido su militancia hasta antes de la mitad del periodo por el que fueron electos.
+*Las y los miembros de los Ayuntamientos, por elección directa, podrán ser reelectos únicamente para un período adicional de gestión consecutiva. La postulación sólo podrá ser realizada por el mismo Partido o por cualquiera de los Partidos integrantes de la coalición que los hubieren postulado, salvo que hayan renunciado o perdido su militancia hasta antes de la mitad del periodo por el que fueron electos.*
 
-…
+*…*
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Ninguna persona podrá ser registrada como candidato a distintos cargos de elección popular en el mismo proceso electoral local, salvo lo dispuesto en la normativa de la materia, ni tampoco, simultáneamente podrá ser candidato para un cargo federal de elección popular.*
 
@@ -5143,29 +5151,29 @@ VI. No estar sentenciado por los delitos de agresión sexual, violencia familiar
 
 *REFORMA VIGENTE: Se reforman las fracciones IV y V, y se adiciona la fracción VI al artículo 163, por ARTÍCULO TERCERO dispositivo del Decreto No. 2352, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343, de fecha 2024/09/04. Vigencia 2024/09/05. Antes decía: Artículo 163.- …*
 
-I. a la III. …
+*I. a la III. …*
 
-IV. No estar inhabilitado por el Consejo Estatal por haber violado las disposiciones de este código en materia de precampañas, y
+*IV. No estar inhabilitado por el Consejo Estatal por haber violado las disposiciones de este código en materia de precampañas, y*
 
-V. Para ocupar un cargo como integrante del Congreso o de un ayuntamiento mediante una candidatura indígena, deberá acreditar con acta original o copia certificada de la Asamblea General Comunitaria o el documento expedido por la autoridad facultada para ello y en su caso lo que establezcan sus Sistemas Normativos Indígenas.
+*V. Para ocupar un cargo como integrante del Congreso o de un ayuntamiento mediante una candidatura indígena, deberá acreditar con acta original o copia certificada de la Asamblea General Comunitaria o el documento expedido por la autoridad facultada para ello y en su caso lo que establezcan sus Sistemas Normativos Indígenas.*
 
 *REFORMA SIN VIGENCIA.- Se Adiciona la fracción V al artículo 163, por ARTÍCULO SEGUNDO, del Decreto No. 1016, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08.*
 
 *NOTA ACLARATORIA: Cabe señalar que si bien no se menciona en el ARTÍCULO PRIMERO de dicho Decreto, también se reforma el párrafo primero del presente Artículo. Antes decía: Artículo 163. Son requisitos para ocupar un cargo de elección popular, además de los señalados por la Constitución Federal y la Constitución, los siguientes:*
 
-I. a la IV. …
+*I. a la IV. …*
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 163. Son requisitos para ocupar un cargo de elección popular, además de los señalados por la Constitución Federal y la Constitución, los siguientes:
+*Artículo 163. Son requisitos para ocupar un cargo de elección popular, además de los señalados por la Constitución Federal y la Constitución, los siguientes:*
 
-I a II. …
+*I a II. …*
 
-III. No ocupar un cargo de dirección en los gobiernos federal, estatal, municipal, ni ejercer bajo circunstancia alguna las mismas funciones, salvo que se separe del cargo noventa días antes del día de la jornada electoral, con excepción de los Diputados que pretendan su reelección, en cuyo caso podrán optar por no separarse del cargo, de acuerdo a lo dispuesto en el artículo anterior;
+*III. No ocupar un cargo de dirección en los gobiernos federal, estatal, municipal, ni ejercer bajo circunstancia alguna las mismas funciones, salvo que se separe del cargo noventa días antes del día de la jornada electoral, con excepción de los Diputados que pretendan su reelección, en cuyo caso podrán optar por no separarse del cargo, de acuerdo a lo dispuesto en el artículo anterior;*
 
-IV. No estar inhabilitado por el Consejo Estatal por haber violado las disposiciones de este código en materia de precampañas, y
+*IV. No estar inhabilitado por el Consejo Estatal por haber violado las disposiciones de este código en materia de precampañas, y*
 
-V. No haber sido condenado o condenada con sentencia firme por el delito de violencia política contra las mujeres en razón de género, acorde a las normas aplicables.
+*V. No haber sido condenado o condenada con sentencia firme por el delito de violencia política contra las mujeres en razón de género, acorde a las normas aplicables.*
 
 *REFORMA VIGENTE.- Reformada la fracción III, por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: III. No ocupar un cargo de dirección en los gobiernos federal, estatal, municipal, ni ejercer bajo circunstancia alguna las mismas funciones, salvo que se separe del cargo noventa días antes del día de la jornada electoral, y*
 
@@ -5179,7 +5187,7 @@ Los partidos políticos, candidatos independientes o coaliciones, deberán cumpl
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 164. Los partidos políticos, candidatas y candidatos independientes o coaliciones, deberán cumplir estrictamente con las disposiciones que la Constitución Federal, la normativa y este Código, establecen en materia de paridad de género.
+*Artículo 164. Los partidos políticos, candidatas y candidatos independientes o coaliciones, deberán cumplir estrictamente con las disposiciones que la Constitución Federal, la normativa y este Código, establecen en materia de paridad de género.*
 
 ###### Artículo 165.
 
@@ -5197,7 +5205,7 @@ y los partidos políticos con objeto de definir quiénes contenderán a dichos c
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 166. Los procesos de selección interna de candidatas y candidatos a cargos de elección popular son el conjunto de actos y actividades que realizan las y los aspirantes y los partidos políticos con objeto de definir quiénes contenderán a dichos cargos, garantizando la participación paritaria en la postulación de candidaturas de conformidad con lo establecido en este Código, las resoluciones que dicte el Consejo Estatal, en los estatutos, reglamentos, acuerdos y demás disposiciones de carácter general que aprueben los órganos de dirección de cada partido político en la normatividad interna de los partidos políticos.
+*Artículo 166. Los procesos de selección interna de candidatas y candidatos a cargos de elección popular son el conjunto de actos y actividades que realizan las y los aspirantes y los partidos políticos con objeto de definir quiénes contenderán a dichos cargos, garantizando la participación paritaria en la postulación de candidaturas de conformidad con lo establecido en este Código, las resoluciones que dicte el Consejo Estatal, en los estatutos, reglamentos, acuerdos y demás disposiciones de carácter general que aprueben los órganos de dirección de cada partido político en la normatividad interna de los partidos políticos.*
 
 ###### Artículo 167.
 
@@ -5211,9 +5219,9 @@ Oportunamente los partidos políticos deberán informar por escrito al Consejo E
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 167. Ninguna ciudadana o ciudadano podrá participar simultáneamente en procesos de selección interna de candidatas y candidatos a cargos de elección popular por diferentes partidos políticos, salvo que entre ellos medie el acuerdo para participar en coalición o candidatura común. Durante las precampañas está prohibido el otorgamiento de artículos promocionales utilitarios.
+*Artículo 167. Ninguna ciudadana o ciudadano podrá participar simultáneamente en procesos de selección interna de candidatas y candidatos a cargos de elección popular por diferentes partidos políticos, salvo que entre ellos medie el acuerdo para participar en coalición o candidatura común. Durante las precampañas está prohibido el otorgamiento de artículos promocionales utilitarios.*
 
-Los partidos políticos determinarán conforme a sus estatutos el procedimiento que aplicarán para la selección de todos sus candidatas y candidatos a cargos de elección popular. El acuerdo deberá ser comunicado al Consejo Estatal al menos cinco días antes de cualquier proceso de selección de candidatas y candidatos o precampañas. Asimismo, se deberá comunicar a la autoridad electoral el retiro de la precampaña de alguno de los precandidatos y modificaciones o resoluciones de cualquier tipo a la convocatoria respectiva.
+*Los partidos políticos determinarán conforme a sus estatutos el procedimiento que aplicarán para la selección de todos sus candidatas y candidatos a cargos de elección popular. El acuerdo deberá ser comunicado al Consejo Estatal al menos cinco días antes de cualquier proceso de selección de candidatas y candidatos o precampañas. Asimismo, se deberá comunicar a la autoridad electoral el retiro de la precampaña de alguno de los precandidatos y modificaciones o resoluciones de cualquier tipo a la convocatoria respectiva.*
 
 ...
 
@@ -5225,7 +5233,7 @@ Durarán como máximo hasta dos terceras partes del tiempo de campaña respectiv
 
 En el caso de las coaliciones y candidaturas comunes, el convenio respectivo deberá registrarse hasta antes del inicio del periodo de precampañas.
 
-Cada partido político determinará y hará́ públicos los criterios para garantizar la paridad de género y la participación indígena como lo establece el presente código, en las candidaturas a legisladores locales y para miembros de los ayuntamientos, los cuales deberá́ notificar al Instituto Morelense a más tardar cinco días antes del inicio de los procesos de selección interna; ello con la finalidad de garantizar y salvaguardar los derechos políticos electorales de sus militantes, precandidatos y de los ciudadanos.
+Cada partido político determinará y hará públicos los criterios para garantizar la paridad de género y la participación indígena como lo establece el presente código, en las candidaturas a legisladores locales y para miembros de los ayuntamientos, los cuales deberá notificar al Instituto Morelense a más tardar cinco días antes del inicio de los procesos de selección interna; ello con la finalidad de garantizar y salvaguardar los derechos políticos electorales de sus militantes, precandidatos y de los ciudadanos.
 
 Asimismo, se deberá comunicar al Instituto Morelense el retiro de la precampaña de alguno de los precandidatos y modificaciones o resoluciones de cualquier tipo a la convocatoria respectiva.
 
@@ -5233,27 +5241,27 @@ Asimismo, se deberá comunicar al Instituto Morelense el retiro de la precampañ
 
 *REFORMA VIGENTE.- Se Reforma el párrafo cuarto del Artículo 168, por ARTÍCULO PRIMERO, del Decreto No. 1016, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo 168. …*
 
-…
+*…*
 
-…
+*…*
 
-Cada partido político determinará y hará públicos los criterios para garantizar la paridad de género en las candidaturas a legisladores locales y para miembros de los ayuntamientos, los cuales deberá notificar al Instituto Morelense a más tardar cinco días antes del inicio de los procesos de selección interna; ello con la finalidad de garantizar y salvaguardar los derechos políticos electorales de sus militantes, precandidatos y de los ciudadanos.
+*Cada partido político determinará y hará públicos los criterios para garantizar la paridad de género en las candidaturas a legisladores locales y para miembros de los ayuntamientos, los cuales deberá notificar al Instituto Morelense a más tardar cinco días antes del inicio de los procesos de selección interna; ello con la finalidad de garantizar y salvaguardar los derechos políticos electorales de sus militantes, precandidatos y de los ciudadanos.*
 
-…
+*…*
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 168. Los procesos de selección interna de candidatas y candidatos a los cargos de Gobernadora o Gobernador, Diputadas y Diputados al Congreso y miembros de los Ayuntamientos, se llevarán a cabo a partir del 15 de diciembre del año previo a la elección. Durarán como máximo hasta dos terceras partes del tiempo de campaña respectivo, no podrán extenderse más allá del día 15 de febrero del año de la elección. Las precampañas de todos los partidos políticos se celebrarán de conformidad con la convocatoria respectiva que emita el partido, en todo caso deberán respetar los plazos establecidos en el presente Código.
+*Artículo 168. Los procesos de selección interna de candidatas y candidatos a los cargos de Gobernadora o Gobernador, Diputadas y Diputados al Congreso y miembros de los Ayuntamientos, se llevarán a cabo a partir del 15 de diciembre del año previo a la elección. Durarán como máximo hasta dos terceras partes del tiempo de campaña respectivo, no podrán extenderse más allá del día 15 de febrero del año de la elección. Las precampañas de todos los partidos políticos se celebrarán de conformidad con la convocatoria respectiva que emita el partido, en todo caso deberán respetar los plazos establecidos en el presente Código.*
 
-En el caso de las coaliciones y candidaturas comunes, el convenio respectivo deberá registrarse hasta antes del inicio del periodo de precampañas.
+*En el caso de las coaliciones y candidaturas comunes, el convenio respectivo deberá registrarse hasta antes del inicio del periodo de precampañas.*
 
-Cada partido político determinará y hará públicos los criterios para garantizar la paridad de género en las candidaturas a legisladores locales y para miembros de los Ayuntamientos, los cuales deberá notificar al Instituto Morelense a más tardar cinco días antes del inicio de los procesos de selección interna; ello con la finalidad de garantizar y salvaguardar los derechos políticos electorales de sus militantes, precandidatos y de los ciudadanos.
+*Cada partido político determinará y hará públicos los criterios para garantizar la paridad de género en las candidaturas a legisladores locales y para miembros de los Ayuntamientos, los cuales deberá notificar al Instituto Morelense a más tardar cinco días antes del inicio de los procesos de selección interna; ello con la finalidad de garantizar y salvaguardar los derechos políticos electorales de sus militantes, precandidatos y de los ciudadanos.*
 
-Asimismo, se deberá comunicar al Instituto Morelense el retiro de la precampaña de alguno de los precandidatos y modificaciones o resoluciones de cualquier tipo a la convocatoria respectiva.
+*Asimismo, se deberá comunicar al Instituto Morelense el retiro de la precampaña de alguno de los precandidatos y modificaciones o resoluciones de cualquier tipo a la convocatoria respectiva.*
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Los procesos de selección interna de candidatos a los cargos de Gobernador, Diputados al Congreso y miembros de los ayuntamientos, se llevarán a cabo a partir del 15 de diciembre del año previo a la elección. Durarán como máximo hasta dos terceras partes del tiempo de campaña respectivo, no podrán extenderse más allá del día 15 de febrero del año de la elección. Las precampañas de todos los partidos políticos se celebrarán de conformidad con la convocatoria respectiva que emita el partido, en todo caso deberán respetar los plazos establecidos en el presente Código.*
 
-En el caso de las coaliciones y candidaturas comunes, el convenio respectivo deberá registrarse hasta treinta días antes del inicio de las precampañas
+*En el caso de las coaliciones y candidaturas comunes, el convenio respectivo deberá registrarse hasta treinta días antes del inicio de las precampañas*
 
 ###### Artículo 169.
 
@@ -5299,7 +5307,7 @@ Los actos anticipados de precampaña o campaña podrán ser denunciados por los 
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 172. Antes de la fecha del inicio de las precampañas ningún ciudadano o ciudadana que pretenda ser precandidato o precandidata a un cargo de elección popular y participe en los procesos de selección interna convocados por cada partido político, podrá realizar actividades propagandísticas y publicitarias con el propósito inequívoco de su postulación. El incumplimiento de esta disposición se sancionará con la negativa de registro como candidato; en todo caso, antes de tomar esta determinación, el Consejo Estatal respetará la garantía de audiencia.
+*Artículo 172. Antes de la fecha del inicio de las precampañas ningún ciudadano o ciudadana que pretenda ser precandidato o precandidata a un cargo de elección popular y participe en los procesos de selección interna convocados por cada partido político, podrá realizar actividades propagandísticas y publicitarias con el propósito inequívoco de su postulación. El incumplimiento de esta disposición se sancionará con la negativa de registro como candidato; en todo caso, antes de tomar esta determinación, el Consejo Estatal respetará la garantía de audiencia.*
 
 ...
 
@@ -5317,13 +5325,13 @@ Una vez terminados los procesos de selección interna, la propaganda deberá ser
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 173. La propaganda electoral comprende el conjunto de escritos, publicaciones, imágenes, grabaciones, proyecciones y expresiones que se producen y difunden por los partidos políticos y precandidatos. Toda propaganda para buscar la candidatura a un cargo de elección popular deberá señalar en forma visible la leyenda que diga: "Proceso de Selección Interna de Candidatas y Candidatos".
+*Artículo 173. La propaganda electoral comprende el conjunto de escritos, publicaciones, imágenes, grabaciones, proyecciones y expresiones que se producen y difunden por los partidos políticos y precandidatos. Toda propaganda para buscar la candidatura a un cargo de elección popular deberá señalar en forma visible la leyenda que diga: "Proceso de Selección Interna de Candidatas y Candidatos".*
 
-Las precandidatas y precandidatos podrán acceder a radio y televisión exclusivamente a través del tiempo que corresponda en dichos medios a los partidos políticos, de conformidad con las reglas y pautas que determine para tal efecto el Instituto Nacional.
+*Las precandidatas y precandidatos podrán acceder a radio y televisión exclusivamente a través del tiempo que corresponda en dichos medios a los partidos políticos, de conformidad con las reglas y pautas que determine para tal efecto el Instituto Nacional.*
 
-Queda prohibido a las precandidatas y precandidatos la contratación de propaganda o cualquier otra forma de promoción personal en radio y televisión, por si o por interpósita persona. La violación a esta norma se sancionará con la cancelación del registro del precandidato, por los órganos internos de los partidos políticos.
+*Queda prohibido a las precandidatas y precandidatos la contratación de propaganda o cualquier otra forma de promoción personal en radio y televisión, por si o por interpósita persona. La violación a esta norma se sancionará con la cancelación del registro del precandidato, por los órganos internos de los partidos políticos.*
 
-Una vez terminados los procesos de selección interna, la propaganda deberá ser retirada por los partidos políticos, a más tardar cinco días antes del inicio de registro de candidatas y candidatos. De no hacerlo, se notificará a la autoridad administrativa correspondiente para que proceda a su retiro, aplicando el costo de dichos trabajos con cargo a las prerrogativas del partido infractor, independientemente de las sanciones previstas en este Código.
+*Una vez terminados los procesos de selección interna, la propaganda deberá ser retirada por los partidos políticos, a más tardar cinco días antes del inicio de registro de candidatas y candidatos. De no hacerlo, se notificará a la autoridad administrativa correspondiente para que proceda a su retiro, aplicando el costo de dichos trabajos con cargo a las prerrogativas del partido infractor, independientemente de las sanciones previstas en este Código.*
 
 ###### Artículo 174.
 
@@ -5343,21 +5351,21 @@ V. En caso de la cancelación de una candidatura, los partidos conservan el dere
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 174. El Consejo Estatal, previo al inicio del proceso electoral, determinará los topes de gasto de precampaña por precandidata o precandidato y tipo de elección, conforme a las siguientes bases;
+*Artículo 174. El Consejo Estatal, previo al inicio del proceso electoral, determinará los topes de gasto de precampaña por precandidata o precandidato y tipo de elección, conforme a las siguientes bases;*
 
-I. ...
+*I. ...*
 
-II. Las precandidatas y precandidatos deberán presentar un informe de ingresos y gastos de precampaña, en términos de la legislación aplicable;
+*II. Las precandidatas y precandidatos deberán presentar un informe de ingresos y gastos de precampaña, en términos de la legislación aplicable;*
 
-III. Si la precandidata o precandidato que hubiese obtenido la candidatura, rebasa el tope de precampaña o incumple la obligación de entregar su informe de ingresos y gastos de precampaña dentro del plazo señalado, será sancionado por el Consejo Estatal con la negativa del registro como candidata o candidato o, en su caso, con la pérdida de la candidatura, con base a las determinaciones que emita el Instituto Nacional Electoral;
+*III. Si la precandidata o precandidato que hubiese obtenido la candidatura, rebasa el tope de precampaña o incumple la obligación de entregar su informe de ingresos y gastos de precampaña dentro del plazo señalado, será sancionado por el Consejo Estatal con la negativa del registro como candidata o candidato o, en su caso, con la pérdida de la candidatura, con base a las determinaciones que emita el Instituto Nacional Electoral;*
 
-IV. Las precandidatas y precandidatos que no cumplan con la presentación del informe de ingreso-gasto de precampaña, serán sancionados en términos de la normativa aplicable, y
+*IV. Las precandidatas y precandidatos que no cumplan con la presentación del informe de ingreso-gasto de precampaña, serán sancionados en términos de la normativa aplicable, y*
 
-V. ...
+*V. ...*
 
 *REFORMA VIGENTE.- Reformadas las fracciones III y IV, por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: III. Si el precandidato que hubiese obtenido la candidatura, rebasa el tope de campaña o incumple la obligación de entregar su informe de ingresos y gastos de precampaña dentro del plazo señalado, será sancionado por el Consejo Estatal con la negativa del registro como candidato o, en su caso, con la pérdida de la candidatura;*
 
-IV. Los precandidatos que no cumplan con la presentación del informe de ingreso-gasto de precampaña, serán sancionados por el Instituto Morelense en los términos del presente Código, y
+*IV. Los precandidatos que no cumplan con la presentación del informe de ingreso-gasto de precampaña, serán sancionados por el Instituto Morelense en los términos del presente Código, y*
 
 ###### Artículo 175.
 
@@ -5393,19 +5401,19 @@ Los tres días anteriores al de la elección interna y éste inclusive, los Juec
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 176. Los partidos políticos, conforme a sus estatutos, deberán establecer órganos internos competentes para organizar los procesos de selección interna de candidatas y candidatos, para resolver en materia de medios de impugnación, de conformidad con las siguientes bases;
+*Artículo 176. Los partidos políticos, conforme a sus estatutos, deberán establecer órganos internos competentes para organizar los procesos de selección interna de candidatas y candidatos, para resolver en materia de medios de impugnación, de conformidad con las siguientes bases;*
 
-I. Es competencia directa de cada partido político, a través de los órganos facultados por sus estatutos, o por el reglamento o convocatoria correspondiente, negar o cancelar el registro a las precandidatas y precandidatos que incurran en conductas contrarias a este Código o a las normas que rijan el proceso interno, así como confirmar o modificar sus resultados o declarar la nulidad de todo el proceso interno de selección, aplicando en todo caso los principios legales y las normas establecidas en sus estatutos o en los reglamentos, acuerdos, disposiciones generales y convocatorias respectivas;
+*I. Es competencia directa de cada partido político, a través de los órganos facultados por sus estatutos, o por el reglamento o convocatoria correspondiente, negar o cancelar el registro a las precandidatas y precandidatos que incurran en conductas contrarias a este Código o a las normas que rijan el proceso interno, así como confirmar o modificar sus resultados o declarar la nulidad de todo el proceso interno de selección, aplicando en todo caso los principios legales y las normas establecidas en sus estatutos o en los reglamentos, acuerdos, disposiciones generales y convocatorias respectivas;*
 
-II. Las precandidatas y precandidatos debidamente registrados tendrán la personalidad para impugnar el conjunto de actos que se realicen dentro del proceso de selección interna y el resultado del proceso de selección de candidatas y candidatos en que hayan participado. Las decisiones que adopten los órganos competentes de cada partido podrán ser recurridas por las y los aspirantes o precandidatos ante el Tribunal Electoral, una vez agotados los procedimientos internos de justicia partidaria;
+*II. Las precandidatas y precandidatos debidamente registrados tendrán la personalidad para impugnar el conjunto de actos que se realicen dentro del proceso de selección interna y el resultado del proceso de selección de candidatas y candidatos en que hayan participado. Las decisiones que adopten los órganos competentes de cada partido podrán ser recurridas por las y los aspirantes o precandidatos ante el Tribunal Electoral, una vez agotados los procedimientos internos de justicia partidaria;*
 
-III. Las y los precandidatos podrán impugnar, ante el órgano interno competente, los reglamentos y convocatorias, la integración de los órganos responsables de conducir los procesos internos, los acuerdos y resoluciones que adopten y, en general, los actos que realicen los órganos directivos o sus integrantes, cuando de los mismos se desprenda la violación de las normas que rijan los procesos de selección de candidatas y candidatos a cargos de elección popular. Cada partido emitirá un reglamento interno en el que se normarán los procedimientos y plazos para la resolución de tales controversias;
+*III. Las y los precandidatos podrán impugnar, ante el órgano interno competente, los reglamentos y convocatorias, la integración de los órganos responsables de conducir los procesos internos, los acuerdos y resoluciones que adopten y, en general, los actos que realicen los órganos directivos o sus integrantes, cuando de los mismos se desprenda la violación de las normas que rijan los procesos de selección de candidatas y candidatos a cargos de elección popular. Cada partido emitirá un reglamento interno en el que se normarán los procedimientos y plazos para la resolución de tales controversias;*
 
-IV. Los medios de impugnación que presenten las y los precandidatos debidamente registrados en contra de los resultados de su proceso de selección interna en que se hayan adoptado decisiones sobre candidaturas, se presentarán ante el órgano interno competente a más tardar dentro de los cuatro días siguientes a la emisión del resultado, y
+*IV. Los medios de impugnación que presenten las y los precandidatos debidamente registrados en contra de los resultados de su proceso de selección interna en que se hayan adoptado decisiones sobre candidaturas, se presentarán ante el órgano interno competente a más tardar dentro de los cuatro días siguientes a la emisión del resultado, y*
 
-V. Los medios de impugnación internos que se interpongan con motivo de los resultados de los procesos de selección interna de candidatas y candidatos a cargos de elección popular deberán quedar resueltos en definitiva a más tardar catorce días después de la fecha de realización de su proceso interno.
+*V. Los medios de impugnación internos que se interpongan con motivo de los resultados de los procesos de selección interna de candidatas y candidatos a cargos de elección popular deberán quedar resueltos en definitiva a más tardar catorce días después de la fecha de realización de su proceso interno.*
 
-Los tres días anteriores al de la elección interna y éste inclusive, los Jueces de Paz de los Municipios, los Síndicos que actúen como auxiliares del Ministerio Público, los Juzgados de Primera Instancia y Menores, los notarios públicos en ejercicio, así como las Agencias del Ministerio Público, mantendrán abiertas sus oficinas para atender las solicitudes que les hagan los partidos políticos, las y los precandidatos y las y los funcionarios de la mesa receptora de votos, para dar fe de los hechos, o practicar diligencias concernientes a la elección. En el caso de los notarios públicos todos sus servicios serán gratuitos.
+*Los tres días anteriores al de la elección interna y éste inclusive, los Jueces de Paz de los Municipios, los Síndicos que actúen como auxiliares del Ministerio Público, los Juzgados de Primera Instancia y Menores, los notarios públicos en ejercicio, así como las Agencias del Ministerio Público, mantendrán abiertas sus oficinas para atender las solicitudes que les hagan los partidos políticos, las y los precandidatos y las y los funcionarios de la mesa receptora de votos, para dar fe de los hechos, o practicar diligencias concernientes a la elección. En el caso de los notarios públicos todos sus servicios serán gratuitos.*
 
 #### CAPÍTULO III · DEL PROCEDIMIENTO DE REGISTRO DE CANDIDATOS,
 
@@ -5429,27 +5437,27 @@ Los partidos políticos, una vez presentadas sus solicitudes de registro de cand
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 177. El plazo para solicitar el registro de candidatos al cargo de Gobernadora o Gobernador Constitucional del Estado, se hará ante el Consejo Estatal, del 1 al 7 de marzo del año en que se efectúe la elección.
+*Artículo 177. El plazo para solicitar el registro de candidatos al cargo de Gobernadora o Gobernador Constitucional del Estado, se hará ante el Consejo Estatal, del 1 al 7 de marzo del año en que se efectúe la elección.*
 
-El plazo para solicitar el registro de candidatas y candidatos a los cargos de Diputadas, Diputados y miembros de Ayuntamientos, se hará ante el consejo correspondiente del 8 al 15 de marzo del año de la elección.
+*El plazo para solicitar el registro de candidatas y candidatos a los cargos de Diputadas, Diputados y miembros de Ayuntamientos, se hará ante el consejo correspondiente del 8 al 15 de marzo del año de la elección.*
 
-Los partidos políticos deberán registrar ante el Consejo Estatal, del 15 al 22 de febrero del año de la elección, la plataforma electoral que sus candidatas y candidatos sostendrán durante las campañas políticas. Del registro de dicha plataforma se expedirá constancia.
+*Los partidos políticos deberán registrar ante el Consejo Estatal, del 15 al 22 de febrero del año de la elección, la plataforma electoral que sus candidatas y candidatos sostendrán durante las campañas políticas. Del registro de dicha plataforma se expedirá constancia.*
 
 ...
 
-Las plataformas electorales que por cada proceso electoral deban presentar los partidos políticos, coaliciones y candidaturas independientes serán publicadas por una sola vez por el Consejo Estatal.
+*Las plataformas electorales que por cada proceso electoral deban presentar los partidos políticos, coaliciones y candidaturas independientes serán publicadas por una sola vez por el Consejo Estatal.*
 
-Los partidos políticos, una vez presentadas sus solicitudes de registro de las y los candidatos y, podrán cumplimentar los requisitos que la norma exige, durante el plazo de registro o bien dentro del término de cuarenta y ocho horas posteriores a la conclusión del plazo de registro, para proceder a la calificación de la solicitud dentro de los días que este Código establece.
+*Los partidos políticos, una vez presentadas sus solicitudes de registro de las y los candidatos y, podrán cumplimentar los requisitos que la norma exige, durante el plazo de registro o bien dentro del término de cuarenta y ocho horas posteriores a la conclusión del plazo de registro, para proceder a la calificación de la solicitud dentro de los días que este Código establece.*
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: El registro de candidatos al cargo de Gobernador Constitucional del Estado, se hará ante el Consejo Estatal, del 1 al 7 de marzo del año en que se efectúe la elección. El Consejo Estatal tendrá 4 días para resolver sobre la procedencia del registro.*
 
-El registro de candidatos a los cargos de Diputados y ayuntamientos, se hará ante el consejo correspondiente del 8 al 15 de marzo del año de la elección. El consejo correspondiente tendrá ocho días para resolver sobre la procedencia del registro.
+*El registro de candidatos a los cargos de Diputados y ayuntamientos, se hará ante el consejo correspondiente del 8 al 15 de marzo del año de la elección. El consejo correspondiente tendrá ocho días para resolver sobre la procedencia del registro.*
 
-Los partidos políticos deberán registrar ante el Consejo Estatal, del 1 al 7 de marzo del año de la elección la plataforma electoral que sus candidatos sostendrán durante las campañas políticas.
+*Los partidos políticos deberán registrar ante el Consejo Estatal, del 1 al 7 de marzo del año de la elección la plataforma electoral que sus candidatos sostendrán durante las campañas políticas.*
 
-Esta obligación aplicará también a las candidaturas independientes.
+*Esta obligación aplicará también a las candidaturas independientes.*
 
-Los partidos políticos, una vez presentadas sus solicitudes de registro de candidatos, podrán cumplimentar los requisitos que la norma exige, durante el plazo de registro o bien dentro del término de cuarenta y ocho horas posteriores a la conclusión del plazo de registro, para proceder a la calificación de la solicitud dentro de los tres días que este Código establece.
+*Los partidos políticos, una vez presentadas sus solicitudes de registro de candidatos, podrán cumplimentar los requisitos que la norma exige, durante el plazo de registro o bien dentro del término de cuarenta y ocho horas posteriores a la conclusión del plazo de registro, para proceder a la calificación de la solicitud dentro de los tres días que este Código establece.*
 
 ###### Artículo 178.
 
@@ -5465,11 +5473,11 @@ Los partidos políticos deberán incluir en la postulación de sus candidaturas 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el párrafo primero y se adicionan segundo, tercero, cuarto y quinto párrafo del Artículo 178, por ARTÍCULO PRIMERO del Decreto No. 1013, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo \*178. El registro de candidatos a Gobernador y Diputados de representación proporcional, se hará ante el Consejo Estatal.*
+*REFORMA VIGENTE.- Se reforma el párrafo primero y se adicionan segundo, tercero, cuarto y quinto párrafo del Artículo 178, por ARTÍCULO PRIMERO del Decreto No. 1013, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo 178. El registro de candidatos a Gobernador y Diputados de representación proporcional, se hará ante el Consejo Estatal.*
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 178. El registro de candidata o candidato a la Gubernatura, y Diputaciones de representación proporcional, se hará ante el Consejo Estatal.
+*Artículo 178. El registro de candidata o candidato a la Gubernatura, y Diputaciones de representación proporcional, se hará ante el Consejo Estatal.*
 
 ###### Artículo 179.
 
@@ -5481,45 +5489,45 @@ El registro para efecto de la postulación de fórmulas de candidaturas indígen
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforman párrafo primero y se adiciona el tercer párrafo del Artículo 179, por ARTÍCULO PRIMERO del Decreto No. 1013, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo \*179. El registro de candidatos a diputados de mayoría relativa será por fórmulas integradas cada una por un propietario y un suplente del mismo género ante el consejo distrital electoral respectivo. De la totalidad de solicitudes de registro de las candidaturas a diputados que realice cada partido político, en ningún caso incluirán más del cincuenta por ciento de candidatos de un mismo género.*
+*REFORMA VIGENTE.- Se reforman párrafo primero y se adiciona el tercer párrafo del Artículo 179, por ARTÍCULO PRIMERO del Decreto No. 1013, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo 179. El registro de candidatos a diputados de mayoría relativa será por fórmulas integradas cada una por un propietario y un suplente del mismo género ante el consejo distrital electoral respectivo. De la totalidad de solicitudes de registro de las candidaturas a diputados que realice cada partido político, en ningún caso incluirán más del cincuenta por ciento de candidatos de un mismo género.*
 
-…
+*…*
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 179. El registro de candidatas y candidatos a Diputadas y Diputados de mayoría relativa será por fórmulas integradas cada una por una o un propietario y un suplente del mismo género ante el consejo distrital electoral respectivo. De la totalidad de solicitudes de registro de las candidaturas a las diputaciones que realice cada partido político, en ningún caso incluirán más del cincuenta por ciento de candidatos de un mismo género.
+*Artículo 179. El registro de candidatas y candidatos a Diputadas y Diputados de mayoría relativa será por fórmulas integradas cada una por una o un propietario y un suplente del mismo género ante el consejo distrital electoral respectivo. De la totalidad de solicitudes de registro de las candidaturas a las diputaciones que realice cada partido político, en ningún caso incluirán más del cincuenta por ciento de candidatos de un mismo género.*
 
-En ningún caso se admitirán criterios que tengan como resultado que a alguno de los géneros le sean asignados exclusivamente aquellas candidaturas a Diputadas y Diputados de mayoría relativa en distritos en los que el partido haya obtenido los porcentajes de votación más bajos en el proceso electoral anterior.
+*En ningún caso se admitirán criterios que tengan como resultado que a alguno de los géneros le sean asignados exclusivamente aquellas candidaturas a Diputadas y Diputados de mayoría relativa en distritos en los que el partido haya obtenido los porcentajes de votación más bajos en el proceso electoral anterior.*
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: El registro de candidatos a diputados de mayoría relativa será por fórmulas integradas cada una por un propietario y un suplente del mismo género ante el consejo distrital electoral respectivo. De la totalidad de solicitudes de registro de las candidaturas a diputados que realice cada partido político, en ningún caso incluirán más del cincuenta por ciento de candidatos de un mismo género.*
 
-Quedan exceptuadas de esta disposición las candidaturas de mayoría relativa que sean resultado de un proceso de elección democrático, conforme a los criterios que sobre paridad emita cada partido.
+*Quedan exceptuadas de esta disposición las candidaturas de mayoría relativa que sean resultado de un proceso de elección democrático, conforme a los criterios que sobre paridad emita cada partido.*
 
-*OBSERVACIÓN GENERAL.- \*\*DECLARACIÓN DE INVALIDEZ: Mediante resolución de fecha 30 de septiembre de 2014, dictada en la acción de inconstitucionalidad 39/2014 y sus Acumuladas 44/2014, 54/2014 y 84/2014, se declaró la invalidez de los artículos 61, párrafo primero, y 179 párrafo segundo, del presente precepto, determinación que surtirá efectos a partir de la notificación de estos puntos resolutivos al Congreso del Estado de Morelos; mismo que fue notificado con fecha primero de octubre del año dos mil catorce. Sentencia publicada en el Periódico Oficial “Tierra y Libertad” No. 5245 Alcance de fecha 2014/12/17.*
+*OBSERVACIÓN GENERAL.- DECLARACIÓN DE INVALIDEZ: Mediante resolución de fecha 30 de septiembre de 2014, dictada en la acción de inconstitucionalidad 39/2014 y sus Acumuladas 44/2014, 54/2014 y 84/2014, se declaró la invalidez de los artículos 61, párrafo primero, y 179 párrafo segundo, del presente precepto, determinación que surtirá efectos a partir de la notificación de estos puntos resolutivos al Congreso del Estado de Morelos; mismo que fue notificado con fecha primero de octubre del año dos mil catorce. Sentencia publicada en el Periódico Oficial “Tierra y Libertad” No. 5245 Alcance de fecha 2014/12/17.*
 
 *NOTAS:*
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
+*Artículo 179 Bis. Para evitar que a algún género le sean asignados los Distritos o Municipios en los que el partido político, coalición o candidatura común haya obtenido los porcentajes de votación más bajos y más altos en el proceso electoral local anterior, se establece el siguiente procedimiento:*
+
+*El Instituto Morelense de Procesos Electorales y Participación Ciudadana, deberá enlistar los distritos y municipios en los que cada partido político local postuló candidatos a Diputadas o Diputados o a miembros de los Ayuntamientos, dicho documento deberá ser proporcionado a los partidos políticos antes del inicio de las precampañas.*
+
+*I. En el caso de candidatas o candidatos a miembros de los Ayuntamientos se deberán generar tres bloques los Municipios que hubiesen postulado candidatos, conforme a los porcentajes de votación con base en los resultados obtenidos en la elección inmediata anterior, de lo cual resultará un bloque de municipios con alto porcentaje de votación, un bloque intermedio de votación y un bloque de baja votación.*
+
+*Si al hacer la división de municipios en los tres bloques señalados, sobrare uno, este se agregará al bloque de votación más baja, si restasen dos, se agregará uno al de votación más baja y el segundo al de votación más alta.*
+
+*En los referidos bloques, el Instituto Morelense de Procesos Electorales y Participación Ciudadana verificará que la mitad de las candidaturas de Presidente Municipal, sean ocupadas por mujeres y la otra por hombres, y*
+
+*II. Para la postulación de candidatas o candidatos a Diputaciones se deberán generar tres bloques, los Distritos que hubiesen postulado candidatos, conforme a los porcentajes de votación con base en los resultados obtenidos en la elección inmediata anterior, de lo cual resultará un bloque de distritos con alto porcentaje de votación, un bloque intermedio de votación y un bloque de baja votación.*
+
+*Si al hacer la división de distritos en los tres bloques señalados, sobrare uno, este se agregará al bloque de votación más baja, si restasen dos, se agregará uno al de votación más baja y el segundo al de votación más alta.*
+
+*En los referidos bloques, el Instituto Morelense de Procesos Electorales y Participación Ciudadana verificará que la mitad de las candidaturas que integran cada bloque sean ocupadas por mujeres y la otra por hombres.*
+
 ###### Artículo 179 Bis.
 
-Para evitar que a algún género le sean asignados los Distritos o Municipios en los que el partido político, coalición o candidatura común haya obtenido los porcentajes de votación más bajos y más altos en el proceso electoral local anterior, se establece el siguiente procedimiento:
-
-El Instituto Morelense de Procesos Electorales y Participación Ciudadana, deberá enlistar los distritos y municipios en los que cada partido político local postuló candidatos a Diputadas o Diputados o a miembros de los Ayuntamientos, dicho documento deberá ser proporcionado a los partidos políticos antes del inicio de las precampañas.
-
-I. En el caso de candidatas o candidatos a miembros de los Ayuntamientos se deberán generar tres bloques los Municipios que hubiesen postulado candidatos, conforme a los porcentajes de votación con base en los resultados obtenidos en la elección inmediata anterior, de lo cual resultará un bloque de municipios con alto porcentaje de votación, un bloque intermedio de votación y un bloque de baja votación.
-
-Si al hacer la división de municipios en los tres bloques señalados, sobrare uno, este se agregará al bloque de votación más baja, si restasen dos, se agregará uno al de votación más baja y el segundo al de votación más alta.
-
-En los referidos bloques, el Instituto Morelense de Procesos Electorales y Participación Ciudadana verificará que la mitad de las candidaturas de Presidente Municipal, sean ocupadas por mujeres y la otra por hombres, y
-
-II. Para la postulación de candidatas o candidatos a Diputaciones se deberán generar tres bloques, los Distritos que hubiesen postulado candidatos, conforme a los porcentajes de votación con base en los resultados obtenidos en la elección inmediata anterior, de lo cual resultará un bloque de distritos con alto porcentaje de votación, un bloque intermedio de votación y un bloque de baja votación.
-
-Si al hacer la división de distritos en los tres bloques señalados, sobrare uno, este se agregará al bloque de votación más baja, si restasen dos, se agregará uno al de votación más baja y el segundo al de votación más alta.
-
-En los referidos bloques, el Instituto Morelense de Procesos Electorales y Participación Ciudadana verificará que la mitad de las candidaturas que integran cada bloque sean ocupadas por mujeres y la otra por hombres.
-
-Artículo 179 Bis. Para evitar que a algún género le sean asignados los Distritos o Municipios en los que el partido político, coalición o candidatura común haya obtenido los porcentajes de votación más bajos y más altos en el proceso electoral local anterior, se observará lo siguiente:
+Para evitar que a algún género le sean asignados los Distritos o Municipios en los que el partido político, coalición o candidatura común haya obtenido los porcentajes de votación más bajos y más altos en el proceso electoral local anterior, se observará lo siguiente:
 
 El Instituto Morelense de Procesos Electorales y Participación Ciudadana, deberá enlistar los distritos y municipios en los que cada partido político local postuló candidaturas a Diputadas o Diputados o a miembros de los Ayuntamientos, en su caso, dicho documento deberá ser proporcionado a los partidos políticos en el mes de enero del año en el que sea declarado el inicio del periodo electoral.
 
@@ -5565,55 +5573,55 @@ Se reserva como facultad exclusiva del Congreso Local la emisión de las Leyes, 
 
 *REFORMA VIGENTE.- Reformado por artículo PRIMERO dispositivo del Decreto No. 363, publicado en el Periódico Oficial “Tierra y Libertad”, número 6448 Extraordinaria, de fecha 2025/07/17. Vigencia: 2025/07/18. Antes decía: Artículo 179 Bis. Para evitar que a algún género le sean asignados los Distritos o Municipios en los que el partido político, coalición o candidatura común haya obtenido los porcentajes de votación más bajos y más altos en el proceso electoral local anterior, se observará lo siguiente:*
 
-El Instituto Morelense de Procesos Electorales y Participación Ciudadana, deberá enlistar los distritos y municipios en los que cada partido político local postuló candidaturas a Diputadas o Diputados o a miembros de los Ayuntamientos, en su caso, dicho documento deberá ser proporcionado a los partidos políticos en el mes de enero del año en el que sea declarado el inicio del periodo electoral.
+*El Instituto Morelense de Procesos Electorales y Participación Ciudadana, deberá enlistar los distritos y municipios en los que cada partido político local postuló candidaturas a Diputadas o Diputados o a miembros de los Ayuntamientos, en su caso, dicho documento deberá ser proporcionado a los partidos políticos en el mes de enero del año en el que sea declarado el inicio del periodo electoral.*
 
-En el caso de las candidaturas integrantes de los Ayuntamientos, se deberán generar tres bloques de los Municipios que hubieran postulado candidaturas, conforme a los porcentajes de votación con base en los resultados obtenidos en la elección inmediata anterior, de lo cual resultará un bloque de municipios con alto porcentaje de votación, un bloque intermedio de votación y un bloque de baja votación. Si al hacer la división de municipios en los tres bloques señalados, restara uno, este se agregará al bloque de votación más baja; si restaran dos, se agregará uno al de votación más baja y el segundo al de votación más alta. En los referidos bloques, el Instituto Morelense de Procesos Electorales y Participación Ciudadana verificará que la mitad de las candidaturas a Presidencias Municipales, sean ocupadas por mujeres y la otra por hombres.
+*En el caso de las candidaturas integrantes de los Ayuntamientos, se deberán generar tres bloques de los Municipios que hubieran postulado candidaturas, conforme a los porcentajes de votación con base en los resultados obtenidos en la elección inmediata anterior, de lo cual resultará un bloque de municipios con alto porcentaje de votación, un bloque intermedio de votación y un bloque de baja votación. Si al hacer la división de municipios en los tres bloques señalados, restara uno, este se agregará al bloque de votación más baja; si restaran dos, se agregará uno al de votación más baja y el segundo al de votación más alta. En los referidos bloques, el Instituto Morelense de Procesos Electorales y Participación Ciudadana verificará que la mitad de las candidaturas a Presidencias Municipales, sean ocupadas por mujeres y la otra por hombres.*
 
-Para la postulación de candidaturas a Diputaciones se deberán generar tres bloques en los Distritos que hubieran postulado candidatas o candidatos conforme a los porcentajes de votación y con base en los resultados obtenidos en la elección inmediata anterior por cada partido político, de lo cual resultará un bloque de distritos con alto porcentaje de votación, un bloque intermedio de votación y un bloque de baja votación. Si al hacer la división de distritos en los tres bloques señalados, restara uno, este se agregará al bloque de votación más baja, si restaran dos, se agregará el primero al de votación más baja y el segundo al de votación más alta. En los referidos bloques, el Instituto Morelense de Procesos Electorales y Participación Ciudadana verificará que la mitad de las candidaturas que integran cada bloque sean ocupadas por mujeres y la otra por hombres.
+*Para la postulación de candidaturas a Diputaciones se deberán generar tres bloques en los Distritos que hubieran postulado candidatas o candidatos conforme a los porcentajes de votación y con base en los resultados obtenidos en la elección inmediata anterior por cada partido político, de lo cual resultará un bloque de distritos con alto porcentaje de votación, un bloque intermedio de votación y un bloque de baja votación. Si al hacer la división de distritos en los tres bloques señalados, restara uno, este se agregará al bloque de votación más baja, si restaran dos, se agregará el primero al de votación más baja y el segundo al de votación más alta. En los referidos bloques, el Instituto Morelense de Procesos Electorales y Participación Ciudadana verificará que la mitad de las candidaturas que integran cada bloque sean ocupadas por mujeres y la otra por hombres.*
 
-Para acceder a la postulación bajo el criterio de candidatura indígena se debe acreditar que dicha condición deviene de una autoadscripción calificada, misma que tendrá que ser comprobada con la documentación idónea para ello, la cual acredite la pertenencia o vinculación requerida con la comunidad que se trate, debiendo ser expedidas por las asambleas comunitarias, las autoridades administrativas o las autoridades tradicionales reconocidas en cada comunidad.
+*Para acceder a la postulación bajo el criterio de candidatura indígena se debe acreditar que dicha condición deviene de una autoadscripción calificada, misma que tendrá que ser comprobada con la documentación idónea para ello, la cual acredite la pertenencia o vinculación requerida con la comunidad que se trate, debiendo ser expedidas por las asambleas comunitarias, las autoridades administrativas o las autoridades tradicionales reconocidas en cada comunidad.*
 
-Obtenida la autoadscripción calificada, esta no podrá ser retirada por la autoridad otorgante una vez concluido el periodo de registros de las candidaturas, reconociéndose a la persona que obtuvo la calidad indígena como tal durante todo el proceso electoral.
+*Obtenida la autoadscripción calificada, esta no podrá ser retirada por la autoridad otorgante una vez concluido el periodo de registros de las candidaturas, reconociéndose a la persona que obtuvo la calidad indígena como tal durante todo el proceso electoral.*
 
-La sustitución de alguna de las personas postuladas bajo el criterio indígena, solo será procedente cuando la persona que sustituya posea la misma calidad.
+*La sustitución de alguna de las personas postuladas bajo el criterio indígena, solo será procedente cuando la persona que sustituya posea la misma calidad.*
 
-En las postulaciones de personas pertenecientes a grupos vulnerables en ayuntamientos o diputaciones locales, se observará lo siguiente:
+*En las postulaciones de personas pertenecientes a grupos vulnerables en ayuntamientos o diputaciones locales, se observará lo siguiente:*
 
-En la integración de las fórmulas el titular y suplente deberán pertenecer al mismo grupo vulnerable procurando la interseccionalidad.
+*En la integración de las fórmulas el titular y suplente deberán pertenecer al mismo grupo vulnerable procurando la interseccionalidad.*
 
-En los registros de candidaturas de las personas LGBTI deberán acompañarse de al menos uno de los siguientes documentos:
+*En los registros de candidaturas de las personas LGBTI deberán acompañarse de al menos uno de los siguientes documentos:*
 
-I) Carta bajo protesta de decir verdad, en la que se precise que la persona se autoadscribe a la comunidad, misma que deberá ser ratificada personalmente ante la Secretaría Ejecutiva del IMPEPAC o una notaría pública.
+*I) Carta bajo protesta de decir verdad, en la que se precise que la persona se autoadscribe a la comunidad, misma que deberá ser ratificada personalmente ante la Secretaría Ejecutiva del IMPEPAC o una notaría pública.*
 
-II) La notificación de la modificación del acta de nacimiento para el reconocimiento de la identidad de género emitida por la Dirección General del Registro Civil del Estado de Morelos, de conformidad con lo establecido en el Código Familiar para el Estado Libre y Soberano de Morelos, o el Registro Civil de alguna otra entidad federativa.
+*II) La notificación de la modificación del acta de nacimiento para el reconocimiento de la identidad de género emitida por la Dirección General del Registro Civil del Estado de Morelos, de conformidad con lo establecido en el Código Familiar para el Estado Libre y Soberano de Morelos, o el Registro Civil de alguna otra entidad federativa.*
 
-III) Acta de matrimonio que haga constar que la persona postulante a una candidatura contrajo matrimonio con otra persona de su mismo género.
+*III) Acta de matrimonio que haga constar que la persona postulante a una candidatura contrajo matrimonio con otra persona de su mismo género.*
 
-IV) Sentencia dictada en favor de la persona postulante relativa al derecho a la igualdad y no discriminación, con base en la orientación sexual, características sexuales, identidad o expresión de género, de la persona postulante.
+*IV) Sentencia dictada en favor de la persona postulante relativa al derecho a la igualdad y no discriminación, con base en la orientación sexual, características sexuales, identidad o expresión de género, de la persona postulante.*
 
-V) Documentación que haga constar el ejercicio de la función pública en torno a los derechos de la diversidad sexual, con al menos dos años de experiencia en el cargo público, misma que puede acreditarse mediante un nombramiento público, contrato de prestación de servicios, recibos de nómina expedidos por algún ente público, o similares.
+*V) Documentación que haga constar el ejercicio de la función pública en torno a los derechos de la diversidad sexual, con al menos dos años de experiencia en el cargo público, misma que puede acreditarse mediante un nombramiento público, contrato de prestación de servicios, recibos de nómina expedidos por algún ente público, o similares.*
 
-VI) Documentación que acredite al menos dos años de experiencia en el desarrollo de investigaciones, cobertura periodística, creación de obras artísticas, gestión cultural, litigio, impartición de capacitaciones, cursos, talleres o similares, o activismo en torno a la defensa y promoción de los derechos humanos de personas LGBTI.
+*VI) Documentación que acredite al menos dos años de experiencia en el desarrollo de investigaciones, cobertura periodística, creación de obras artísticas, gestión cultural, litigio, impartición de capacitaciones, cursos, talleres o similares, o activismo en torno a la defensa y promoción de los derechos humanos de personas LGBTI.*
 
-En los registros de candidaturas de las personas afrodescendientes deberán acompañarse al menos uno de los siguientes documentos:
+*En los registros de candidaturas de las personas afrodescendientes deberán acompañarse al menos uno de los siguientes documentos:*
 
-I) Carta bajo protesta de decir verdad, en la que se precise que la persona se autoadscribe a la comunidad, misma que deberá ser ratificada personalmente ante la Secretaría Ejecutiva del IMPEPAC o una notaría pública.
+*I) Carta bajo protesta de decir verdad, en la que se precise que la persona se autoadscribe a la comunidad, misma que deberá ser ratificada personalmente ante la Secretaría Ejecutiva del IMPEPAC o una notaría pública.*
 
-II) Constancia del ejercicio de la función pública en torno a los derechos de las poblaciones afrodescendientes o sus derechos humanos, con al menos dos años de experiencia en el cargo público, misma que puede acreditarse mediante un nombramiento público, contrato de prestación de servicios, recibos de nómina expedidos por algún ente público, o similares.
+*II) Constancia del ejercicio de la función pública en torno a los derechos de las poblaciones afrodescendientes o sus derechos humanos, con al menos dos años de experiencia en el cargo público, misma que puede acreditarse mediante un nombramiento público, contrato de prestación de servicios, recibos de nómina expedidos por algún ente público, o similares.*
 
-III) Documentación que acredite al menos dos años de experiencia en el desarrollo de investigaciones, cobertura periodística, creación de obras artísticas, gestión cultural, litigio, impartición de capacitaciones, cursos, talleres o similares, o activismo en torno a la defensa y promoción de los derechos humanos de personas afrodescendientes.
+*III) Documentación que acredite al menos dos años de experiencia en el desarrollo de investigaciones, cobertura periodística, creación de obras artísticas, gestión cultural, litigio, impartición de capacitaciones, cursos, talleres o similares, o activismo en torno a la defensa y promoción de los derechos humanos de personas afrodescendientes.*
 
-IV) Documentación que acredite la afrodescendencia, hasta en cuarto grado de ascendencia.
+*IV) Documentación que acredite la afrodescendencia, hasta en cuarto grado de ascendencia.*
 
-Las candidaturas de personas con discapacidad deberán presentar certificación médica expedida por una institución de salud pública, que deberá contener el nombre, firma y número de cédula profesional del médico especialista en medicina física y rehabilitación o especialista en el tipo de discapacidad a certificar, que lo expide, así como, el sello de la institución y precisar el tipo y grado de discapacidad y que esta es permanente sirviendo como criterio orientador La Clasificación de Tipo de Discapacidad – Histórica del INEGI.
+*Las candidaturas de personas con discapacidad deberán presentar certificación médica expedida por una institución de salud pública, que deberá contener el nombre, firma y número de cédula profesional del médico especialista en medicina física y rehabilitación o especialista en el tipo de discapacidad a certificar, que lo expide, así como, el sello de la institución y precisar el tipo y grado de discapacidad y que esta es permanente sirviendo como criterio orientador La Clasificación de Tipo de Discapacidad – Histórica del INEGI.*
 
-Las candidaturas de las personas jóvenes y de la tercera edad, deberán de ser acreditadas con la exhibición de la credencial para votar vigente o acta de nacimiento.
+*Las candidaturas de las personas jóvenes y de la tercera edad, deberán de ser acreditadas con la exhibición de la credencial para votar vigente o acta de nacimiento.*
 
-La postulación a candidaturas de personas indígenas no exime a los partidos políticos, coaliciones, candidaturas comunes y candidaturas independientes de cumplir con todas las reglas de paridad de género contenidas en la legislación de la materia.
+*La postulación a candidaturas de personas indígenas no exime a los partidos políticos, coaliciones, candidaturas comunes y candidaturas independientes de cumplir con todas las reglas de paridad de género contenidas en la legislación de la materia.*
 
-En el caso de sustitución de candidaturas de personas de grupos vulnerables, solo serán procedentes cuando quienes sustituyan cumplan la misma calidad o condiciones de quienes integraron la fórmula original.
+*En el caso de sustitución de candidaturas de personas de grupos vulnerables, solo serán procedentes cuando quienes sustituyan cumplan la misma calidad o condiciones de quienes integraron la fórmula original.*
 
-Se reserva como facultad exclusiva del Congreso Local la emisión de las Leyes, Reglamentos o normas que regulen el proceso de postulación de candidaturas, por lo que las disposiciones que al efecto emita la Legislatura del Estado no podrán ser reguladas, modificadas o contrariadas por otras de carácter secundario como acuerdos, lineamientos o reglamentos que por jerarquía se encuentren subordinados a la Ley.
+*Se reserva como facultad exclusiva del Congreso Local la emisión de las Leyes, Reglamentos o normas que regulen el proceso de postulación de candidaturas, por lo que las disposiciones que al efecto emita la Legislatura del Estado no podrán ser reguladas, modificadas o contrariadas por otras de carácter secundario como acuerdos, lineamientos o reglamentos que por jerarquía se encuentren subordinados a la Ley.*
 
 *REFORMA VIGENTE.- Se Adiciona el Artículo 179 Bis, por ARTÍCULO PRIMERO del Decreto No. 1013, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08.*
 
@@ -5785,107 +5793,107 @@ Los partidos políticos y candidatos independientes deberán postular una planil
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por artículo PRIMERO dispositivo del Decreto No. 363, publicado en el Periódico Oficial “Tierra y Libertad”, número 6448 Extraordinaria, de fecha 2025/07/17. Vigencia: 2025/07/18. Antes decía: Artículo \*180. Los partidos políticos y candidatos independientes deberán postular una planilla con candidaturas a la presidencia municipal, sindicatura, y regidurías. La planilla deberá alternar los géneros desde la presidencia municipal hasta la última regiduría. Los partidos políticos no podrán postular candidaturas de un mismo género en más de la mitad de sus candidaturas a presidencias municipales si el número de sus candidaturas es par o en más de la mitad más una en caso de candidaturas impares.*
+*REFORMA VIGENTE.- Reformado por artículo PRIMERO dispositivo del Decreto No. 363, publicado en el Periódico Oficial “Tierra y Libertad”, número 6448 Extraordinaria, de fecha 2025/07/17. Vigencia: 2025/07/18. Antes decía: Artículo 180. Los partidos políticos y candidatos independientes deberán postular una planilla con candidaturas a la presidencia municipal, sindicatura, y regidurías. La planilla deberá alternar los géneros desde la presidencia municipal hasta la última regiduría. Los partidos políticos no podrán postular candidaturas de un mismo género en más de la mitad de sus candidaturas a presidencias municipales si el número de sus candidaturas es par o en más de la mitad más una en caso de candidaturas impares.*
 
-Las candidaturas para miembros de ayuntamientos, se registrarán ante el consejo municipal electoral que corresponda, por planillas integradas por candidaturas a Presidencia Municipal y una Sindicatura propietarias y suplentes, que se elegirán por el principio de mayoría relativa y, en su caso, una lista de regidurías, propietarias y suplentes en número igual al previsto para ese municipio en la legislación, que se elegirán por el principio de representación proporcional.
+*Las candidaturas para miembros de ayuntamientos, se registrarán ante el consejo municipal electoral que corresponda, por planillas integradas por candidaturas a Presidencia Municipal y una Sindicatura propietarias y suplentes, que se elegirán por el principio de mayoría relativa y, en su caso, una lista de regidurías, propietarias y suplentes en número igual al previsto para ese municipio en la legislación, que se elegirán por el principio de representación proporcional.*
 
-Las candidaturas a la presidencia municipal, sindicatura o regidurías indígenas o pertenecientes a un grupo vulnerable que fueron electos con ese reconocimiento tendrán el mismo carácter en caso de contender en una nueva postulación, con excepción de las personas jóvenes que dejen de serlo en razón de su edad.
+*Las candidaturas a la presidencia municipal, sindicatura o regidurías indígenas o pertenecientes a un grupo vulnerable que fueron electos con ese reconocimiento tendrán el mismo carácter en caso de contender en una nueva postulación, con excepción de las personas jóvenes que dejen de serlo en razón de su edad.*
 
-De igual forma los partidos políticos deberán observar para el registro de sus planillas de candidatas y candidatos para los 33 municipios que integran el Estado de Morelos un enfoque horizontal, que consiste en que del total de los 33 ayuntamientos se exija el registro de dieciséis candidaturas a la presidencia municipal de un mismo género, de tal manera que los diecisiete restantes correspondan al género distinto. En ningún caso se admitirán criterios que tengan como resultado que a alguno de los géneros le sean asignados exclusivamente aquellas candidaturas a presidencias municipales en las que el partido haya obtenido los porcentajes de votación más bajos en el proceso electoral anterior.
+*De igual forma los partidos políticos deberán observar para el registro de sus planillas de candidatas y candidatos para los 33 municipios que integran el Estado de Morelos un enfoque horizontal, que consiste en que del total de los 33 ayuntamientos se exija el registro de dieciséis candidaturas a la presidencia municipal de un mismo género, de tal manera que los diecisiete restantes correspondan al género distinto. En ningún caso se admitirán criterios que tengan como resultado que a alguno de los géneros le sean asignados exclusivamente aquellas candidaturas a presidencias municipales en las que el partido haya obtenido los porcentajes de votación más bajos en el proceso electoral anterior.*
 
-En los demás casos, los partidos políticos deberán registrar sus planillas, de conformidad con los siguientes criterios:
+*En los demás casos, los partidos políticos deberán registrar sus planillas, de conformidad con los siguientes criterios:*
 
-Municipios en que los partidos políticos registren planillas de candidatos: | Mujer | Hombre
+*Municipios en que los partidos políticos registren planillas de candidatos: | Mujer | Hombre*
 
-33 | 17 | 16
+*33 | 17 | 16*
 
-31 | 16 | 15
+*31 | 16 | 15*
 
-29 | 15 | 14
+*29 | 15 | 14*
 
-27 | 14 | 13
+*27 | 14 | 13*
 
-25 | 13 | 12
+*25 | 13 | 12*
 
-23 | 12 | 11
+*23 | 12 | 11*
 
-21 | 11 | 10
+*21 | 11 | 10*
 
-19 | 10 | 9
+*19 | 10 | 9*
 
-17 | 9 | 8
+*17 | 9 | 8*
 
-15 | 8 | 7
+*15 | 8 | 7*
 
-13 | 7 | 6
+*13 | 7 | 6*
 
-11 | 6 | 5
+*11 | 6 | 5*
 
-9 | 5 | 4
+*9 | 5 | 4*
 
-7 | 4 | 3
+*7 | 4 | 3*
 
-5 | 3 | 2
+*5 | 3 | 2*
 
-3 | 2 | 1
+*3 | 2 | 1*
 
-1 | 1 |
+*1 | 1 |*
 
-O bien,
+*O bien,*
 
-Municipios en que los partidos políticos registren planillas de candidatos: | Mujer | Hombre
+*Municipios en que los partidos políticos registren planillas de candidatos: | Mujer | Hombre*
 
-33 | 16 | 17
+*33 | 16 | 17*
 
-31 | 15 | 16
+*31 | 15 | 16*
 
-29 | 14 | 15
+*29 | 14 | 15*
 
-27 | 13 | 14
+*27 | 13 | 14*
 
-25 | 12 | 13
+*25 | 12 | 13*
 
-23 | 11 | 12
+*23 | 11 | 12*
 
-21 | 10 | 11
+*21 | 10 | 11*
 
-19 | 9 | 10
+*19 | 9 | 10*
 
-17 | 8 | 9
+*17 | 8 | 9*
 
-15 | 7 | 8
+*15 | 7 | 8*
 
-13 | 6 | 7
+*13 | 6 | 7*
 
-11 | 5 | 6
+*11 | 5 | 6*
 
-9 | 4 | 5
+*9 | 4 | 5*
 
-7 | 3 | 4
+*7 | 3 | 4*
 
-5 | 2 | 3
+*5 | 2 | 3*
 
-3 | 1 | 2
+*3 | 1 | 2*
 
-1 | | 1
+*1 | | 1*
 
-*REFORMA VIGENTE.- Se Reforman los párrafos primero, segundo, cuarto y se adiciona un párrafo tercero del Artículo 180, por ARTÍCULO PRIMERO del Decreto No. 1013, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo \*180. Los partidos políticos y candidatos independientes deberán postular una planilla con candidaturas a la presidencia municipal, sindicatura, y regidurías. La planilla deberá alternar los géneros desde la presidencia municipal hasta la última regiduría. Los partidos políticos no podrán postular candidatos de un mismo género en más de la mitad de sus candidaturas a presidencias municipales si el número de sus candidaturas es par o en más de la mitad más una en caso de candidaturas impares.*
+*REFORMA VIGENTE.- Se Reforman los párrafos primero, segundo, cuarto y se adiciona un párrafo tercero del Artículo 180, por ARTÍCULO PRIMERO del Decreto No. 1013, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo 180. Los partidos políticos y candidatos independientes deberán postular una planilla con candidaturas a la presidencia municipal, sindicatura, y regidurías. La planilla deberá alternar los géneros desde la presidencia municipal hasta la última regiduría. Los partidos políticos no podrán postular candidatos de un mismo género en más de la mitad de sus candidaturas a presidencias municipales si el número de sus candidaturas es par o en más de la mitad más una en caso de candidaturas impares.*
 
-Las candidaturas para miembros de ayuntamientos, se registrarán ante el consejo municipal electoral que corresponda, por planillas integradas por candidatos a Presidente Municipal y un Síndico propietarios y suplentes, que se elegirán por el principio de mayoría relativa y, en su caso, una lista de regidores, propietarios y suplentes en número igual al previsto para ese municipio en la legislación, que se elegirán por el principio de representación proporcional.
+*Las candidaturas para miembros de ayuntamientos, se registrarán ante el consejo municipal electoral que corresponda, por planillas integradas por candidatos a Presidente Municipal y un Síndico propietarios y suplentes, que se elegirán por el principio de mayoría relativa y, en su caso, una lista de regidores, propietarios y suplentes en número igual al previsto para ese municipio en la legislación, que se elegirán por el principio de representación proporcional.*
 
-De igual forma los partidos políticos deberán observar para el registro de sus planillas de candidatos para los 33 municipios que integran el Estado de Morelos un enfoque horizontal, que consiste en que del total de los 33 ayuntamientos se exija el registro de dieciséis candidaturas a la presidencia municipal de un mismo género, de tal manera que los diecisiete restantes correspondan al género distinto.
+*De igual forma los partidos políticos deberán observar para el registro de sus planillas de candidatos para los 33 municipios que integran el Estado de Morelos un enfoque horizontal, que consiste en que del total de los 33 ayuntamientos se exija el registro de dieciséis candidaturas a la presidencia municipal de un mismo género, de tal manera que los diecisiete restantes correspondan al género distinto.*
 
-…
+*…*
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 180. Los partidos políticos, candidatas y candidatos independientes deberán postular una planilla con candidaturas a la Presidencia Municipal, Sindicatura, y Regidurías. La planilla deberá alternar los géneros desde la Presidencia Municipal hasta la última regiduría. Los partidos políticos no podrán postular candidatas y candidatos de un mismo género en más de la mitad de sus candidaturas a Presidencias Municipales si el número de sus candidaturas es par o en más de la mitad más una en caso de candidaturas impares.
+*Artículo 180. Los partidos políticos, candidatas y candidatos independientes deberán postular una planilla con candidaturas a la Presidencia Municipal, Sindicatura, y Regidurías. La planilla deberá alternar los géneros desde la Presidencia Municipal hasta la última regiduría. Los partidos políticos no podrán postular candidatas y candidatos de un mismo género en más de la mitad de sus candidaturas a Presidencias Municipales si el número de sus candidaturas es par o en más de la mitad más una en caso de candidaturas impares.*
 
-Las candidaturas para miembros de Ayuntamientos, se registrarán ante el Consejo Municipal Electoral que corresponda, por planillas integradas por candidatas y candidatos a Presidenta o Presidente Municipal y una o un Síndico propietarios y suplentes y el número de Regidurías que señale la Ley Orgánica Municipal, que se elegirán por el principio de mayoría relativa y, en su caso, una lista de Regidoras y Regidores, propietarios y suplentes en número igual al previsto para ese municipio en la legislación, que se elegirán por el principio de representación proporcional.
+*Las candidaturas para miembros de Ayuntamientos, se registrarán ante el Consejo Municipal Electoral que corresponda, por planillas integradas por candidatas y candidatos a Presidenta o Presidente Municipal y una o un Síndico propietarios y suplentes y el número de Regidurías que señale la Ley Orgánica Municipal, que se elegirán por el principio de mayoría relativa y, en su caso, una lista de Regidoras y Regidores, propietarios y suplentes en número igual al previsto para ese municipio en la legislación, que se elegirán por el principio de representación proporcional.*
 
-De igual forma los partidos políticos deberán observar para el registro de sus planillas de candidatos para los municipios que integran el Estado de Morelos un enfoque horizontal, que consiste en que del total de los Ayuntamientos, se exija el registro de candidaturas a la Presidencia Municipal bajo el principio de paridad de género. En ningún caso se admitirán criterios que tengan como resultado que a alguno de los géneros le sean asignados exclusivamente aquellas candidaturas a presidencias municipales en las que el partido haya obtenido los porcentajes de votación más bajos en el proceso electoral anterior.
+*De igual forma los partidos políticos deberán observar para el registro de sus planillas de candidatos para los municipios que integran el Estado de Morelos un enfoque horizontal, que consiste en que del total de los Ayuntamientos, se exija el registro de candidaturas a la Presidencia Municipal bajo el principio de paridad de género. En ningún caso se admitirán criterios que tengan como resultado que a alguno de los géneros le sean asignados exclusivamente aquellas candidaturas a presidencias municipales en las que el partido haya obtenido los porcentajes de votación más bajos en el proceso electoral anterior.*
 
-En los demás casos, los partidos políticos deberán registrar sus planillas, de conformidad con los siguientes criterios:
+*En los demás casos, los partidos políticos deberán registrar sus planillas, de conformidad con los siguientes criterios:*
 
 ...
 
@@ -5901,19 +5909,19 @@ Los partidos políticos podrán registrar lista de candidatas o candidatos de re
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se Reforma el Artículo 181, por ARTÍCULO PRIMERO del Decreto No. 1013, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo \*181. Los partidos políticos sólo podrán incluir en la lista de candidatos a diputados de representación proporcional hasta dos personas que sean candidatos de mayoría relativa. Los institutos políticos podrán registrar lista de candidatos de representación proporcional, siempre y cuando hubiesen obtenido el registro de candidatos a Diputados de mayoría relativa, por lo menos en las dos terceras partes de los Distritos uninominales del Estado. La lista de representación proporcional se integrará intercalando una a una candidaturas de ambos géneros.*
+*REFORMA VIGENTE.- Se Reforma el Artículo 181, por ARTÍCULO PRIMERO del Decreto No. 1013, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo 181. Los partidos políticos sólo podrán incluir en la lista de candidatos a diputados de representación proporcional hasta dos personas que sean candidatos de mayoría relativa. Los institutos políticos podrán registrar lista de candidatos de representación proporcional, siempre y cuando hubiesen obtenido el registro de candidatos a Diputados de mayoría relativa, por lo menos en las dos terceras partes de los Distritos uninominales del Estado. La lista de representación proporcional se integrará intercalando una a una candidaturas de ambos géneros.*
 
-Las fórmulas de candidatos, propietarios y suplentes, deberán ser del mismo género.
+*Las fórmulas de candidatos, propietarios y suplentes, deberán ser del mismo género.*
 
-Los partidos políticos podrán registrar lista de candidatos de representación proporcional, siempre y cuando hubiesen obtenido el registro de candidatos a Diputados de mayoría relativa, por lo menos en las dos terceras partes de los distritos uninominales del Estado, de manera directa, participando en coalición o en candidaturas comunes.
+*Los partidos políticos podrán registrar lista de candidatos de representación proporcional, siempre y cuando hubiesen obtenido el registro de candidatos a Diputados de mayoría relativa, por lo menos en las dos terceras partes de los distritos uninominales del Estado, de manera directa, participando en coalición o en candidaturas comunes.*
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 181. Los partidos políticos sólo podrán incluir en la lista de candidatas y candidatos a Diputadas y Diputados de representación proporcional hasta dos personas que sean candidatas o candidatos de mayoría relativa. Los institutos políticos podrán registrar lista de candidatas y candidatos de representación proporcional, siempre y cuando hubiesen obtenido el registro de candidatas y candidatos a Diputadas y Diputados de mayoría relativa, por lo menos en las dos terceras partes de los Distritos uninominales del Estado. La lista de representación proporcional se integrará intercalando una a una candidaturas de ambos géneros.
+*Artículo 181. Los partidos políticos sólo podrán incluir en la lista de candidatas y candidatos a Diputadas y Diputados de representación proporcional hasta dos personas que sean candidatas o candidatos de mayoría relativa. Los institutos políticos podrán registrar lista de candidatas y candidatos de representación proporcional, siempre y cuando hubiesen obtenido el registro de candidatas y candidatos a Diputadas y Diputados de mayoría relativa, por lo menos en las dos terceras partes de los Distritos uninominales del Estado. La lista de representación proporcional se integrará intercalando una a una candidaturas de ambos géneros.*
 
-Las fórmulas de candidatas y candidatos, propietarios y suplentes, deberán ser del mismo género.
+*Las fórmulas de candidatas y candidatos, propietarios y suplentes, deberán ser del mismo género.*
 
-Los partidos políticos podrán registrar lista de candidatas y candidatos de representación proporcional, siempre y cuando hubiesen obtenido el registro de candidatas y candidatos a Diputadas y Diputados de mayoría relativa, por lo menos en las dos terceras partes de los distritos uninominales del Estado, de manera directa, participando en coalición o en candidaturas comunes.
+*Los partidos políticos podrán registrar lista de candidatas y candidatos de representación proporcional, siempre y cuando hubiesen obtenido el registro de candidatas y candidatos a Diputadas y Diputados de mayoría relativa, por lo menos en las dos terceras partes de los distritos uninominales del Estado, de manera directa, participando en coalición o en candidaturas comunes.*
 
 ###### Artículo 182.
 
@@ -5925,17 +5933,17 @@ Para la corrección o sustitución, en su caso, de las boletas electorales, se e
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado el párrafo inicial por ARTÍCULO ÚNICO del Decreto No. 607, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/25. Antes decía: Artículo \*182. Dentro de los plazos establecidos por este Código, los partidos políticos podrán libremente sustituir a los candidatos que hubiesen registrado. Concluidos aquéllos, sólo por acuerdo podrá hacerse sustitución de candidatos por causa de muerte, inhabilitación, incapacidad o renuncia. Los partidos políticos podrán solicitar ante el Consejo Estatal, fuera de los casos previstos, la cancelación del registro de uno o varios de sus candidatos.*
+*REFORMA VIGENTE.- Reformado el párrafo inicial por ARTÍCULO ÚNICO del Decreto No. 607, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/25. Antes decía: Artículo 182. Dentro de los plazos establecidos por este Código, los partidos políticos podrán libremente sustituir a los candidatos que hubiesen registrado. Concluidos aquéllos, sólo por acuerdo podrá hacerse sustitución de candidatos por causa de muerte, inhabilitación, incapacidad o renuncia. Los partidos políticos podrán solicitar ante el Consejo Estatal, fuera de los casos previstos, la cancelación del registro de uno o varios de sus candidatos.*
 
-…
+*…*
 
-…
+*…*
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 182. Dentro de los plazos establecidos por este Código, los partidos políticos podrán libremente sustituir a las y los candidatos que hubiesen registrado. Concluidos aquéllos, sólo por acuerdo podrá hacerse sustitución de candidatas y candidatos por causa de muerte, inhabilitación, incapacidad o renuncia. Los partidos políticos podrán solicitar ante el Consejo Estatal, fuera de los casos previstos, la cancelación del registro de uno o varios de sus candidatas y candidatos.
+*Artículo 182. Dentro de los plazos establecidos por este Código, los partidos políticos podrán libremente sustituir a las y los candidatos que hubiesen registrado. Concluidos aquéllos, sólo por acuerdo podrá hacerse sustitución de candidatas y candidatos por causa de muerte, inhabilitación, incapacidad o renuncia. Los partidos políticos podrán solicitar ante el Consejo Estatal, fuera de los casos previstos, la cancelación del registro de uno o varios de sus candidatas y candidatos.*
 
-Cuando la renuncia de la candidata o candidato fuera notificada por este al Consejo Estatal, se hará del conocimiento del partido, coalición o candidatura independiente que lo registró para que proceda, en su caso, a la sustitución. En caso de que la renuncia sea entregada por el partido político, coalición o candidatura independiente al Instituto Morelense, este solicitará al renunciante la ratificación de firma y contenido, en caso de que desconozca su firma se tendrá por no interpuesta la renuncia.
+*Cuando la renuncia de la candidata o candidato fuera notificada por este al Consejo Estatal, se hará del conocimiento del partido, coalición o candidatura independiente que lo registró para que proceda, en su caso, a la sustitución. En caso de que la renuncia sea entregada por el partido político, coalición o candidatura independiente al Instituto Morelense, este solicitará al renunciante la ratificación de firma y contenido, en caso de que desconozca su firma se tendrá por no interpuesta la renuncia.*
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Dentro de los plazos establecidos por este Código, los partidos políticos podrán libremente sustituir a los candidatos que hubiesen registrado. Concluidos aquéllos, sólo por acuerdo podrá hacerse sustitución de candidatos por causa de muerte, inhabilitación, incapacidad o renuncia. Los partidos políticos podrán solicitar ante el Consejo Estatal, fuera de los casos previstos, la cancelación del registro de uno o varios de sus candidatos.*
 
@@ -5959,27 +5967,27 @@ Los candidatos independientes deberán presentar su solicitud de registro confor
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se Reforma el primer párrafo y adiciona la fracción IV recorriéndose las subsecuentes en su orden natural del Artículo 183, por ARTÍCULO PRIMERO del Decreto No. 1013, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo \*183. La solicitud de registro de candidatos deberá contener, cuando menos:*
+*REFORMA VIGENTE.- Se Reforma el primer párrafo y adiciona la fracción IV recorriéndose las subsecuentes en su orden natural del Artículo 183, por ARTÍCULO PRIMERO del Decreto No. 1013, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo 183. La solicitud de registro de candidatos deberá contener, cuando menos:*
 
-I. a la III. …
+*I. a la III. …*
 
-IV. Cuando el registro corresponda a un grupo vulnerable, se deberá indicar al que pertenece.
+*IV. Cuando el registro corresponda a un grupo vulnerable, se deberá indicar al que pertenece.*
 
-V. a VI. …
+*V. a VI. …*
 
-…
+*…*
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 183. La solicitud de registro de las y los candidatos deberá contener, cuando menos:
+*Artículo 183. La solicitud de registro de las y los candidatos deberá contener, cuando menos:*
 
-I. Nombre y apellidos de la o el candidato y, en su caso, el sobrenombre con el que pretenda aparecer en la boleta electoral;
+*I. Nombre y apellidos de la o el candidato y, en su caso, el sobrenombre con el que pretenda aparecer en la boleta electoral;*
 
-Las y los candidatos independientes deberán presentar su solicitud de registro conforme al formato autorizado por el Consejo Estatal.
+*Las y los candidatos independientes deberán presentar su solicitud de registro conforme al formato autorizado por el Consejo Estatal.*
 
 *REFORMA VIGENTE.- Reformadas las fracciones II y IV, por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: II. Edad, lugar de nacimiento, domicilio y ocupación;*
 
-IV. Denominación, emblema, color o combinación de colores del partido o coalición que lo postula, y
+*IV. Denominación, emblema, color o combinación de colores del partido o coalición que lo postula, y*
 
 ###### Artículo 184.
 
@@ -6013,47 +6021,47 @@ La expedición de los documentos de las fracciones II y IV de este artículo ser
 
 *REFORMA VIGENTE: Se reforman las fracciones I, V y VI, y se adicionan las fracciones VII, VIII, IX y X y un último párrafo al artículo 184, por ARTÍCULO TERCERO dispositivo del Decreto No. 2352, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343, de fecha 2024/09/04. Vigencia 2024/09/05. Antes decía: Artículo 184.- …*
 
-I. Declaración, bajo protesta de decir verdad, de aceptación de la candidatura y que cumple con los requisitos de elegibilidad;
+*I. Declaración, bajo protesta de decir verdad, de aceptación de la candidatura y que cumple con los requisitos de elegibilidad;*
 
-II. a la IV. …
+*II. a la IV. …*
 
-V. Tres fotografías tamaño infantil, y
+*V. Tres fotografías tamaño infantil, y*
 
-VI. Currículum vitae.
+*VI. Currículum vitae.*
 
-…
+*…*
 
-…
+*…*
 
 *REFORMA VIGENTE.- Se Adiciona el penúltimo párrafo al Artículo 184, por ARTÍCULO SEGUNDO, del Decreto No. 1016, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo 184. La solicitud de registro deberá elaborarse en el formato que expida el Consejo Estatal, debidamente firmada por el candidato propuesto e ir acompañada de los siguientes documentos:*
 
-I. Declaración, bajo protesta de decir verdad, de aceptación de la candidatura y que cumple con los requisitos de elegibilidad;
+*I. Declaración, bajo protesta de decir verdad, de aceptación de la candidatura y que cumple con los requisitos de elegibilidad;*
 
-II. Copia certificada del acta de nacimiento del candidato expedida por el Registro Civil;
+*II. Copia certificada del acta de nacimiento del candidato expedida por el Registro Civil;*
 
-III. Copia de la credencial para votar con fotografía;
+*III. Copia de la credencial para votar con fotografía;*
 
-IV. Constancia de residencia vigente que precise la antigüedad, expedida por la autoridad competente, dentro de los quince días anteriores a la presentación de su solicitud de registro;
+*IV. Constancia de residencia vigente que precise la antigüedad, expedida por la autoridad competente, dentro de los quince días anteriores a la presentación de su solicitud de registro;*
 
-V. Tres fotografías tamaño infantil, y VI. Currículum vitae.
+*V. Tres fotografías tamaño infantil, y VI. Currículum vitae.*
 
-La expedición de los documentos de las fracciones II y IV de este artículo serán gratuitas y deberán cumplir con los requisitos establecidos en la legislación aplicable, las autoridades estatales y municipales competentes observarán esta disposición y darán facilidades al ciudadano en el trámite de estas solicitudes
+*La expedición de los documentos de las fracciones II y IV de este artículo serán gratuitas y deberán cumplir con los requisitos establecidos en la legislación aplicable, las autoridades estatales y municipales competentes observarán esta disposición y darán facilidades al ciudadano en el trámite de estas solicitudes*
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 184. La solicitud de registro deberá elaborarse en el formato que expida el Consejo Estatal, debidamente firmada por la o el candidato propuesto e ir acompañada de los siguientes documentos:
+*Artículo 184. La solicitud de registro deberá elaborarse en el formato que expida el Consejo Estatal, debidamente firmada por la o el candidato propuesto e ir acompañada de los siguientes documentos:*
 
-I...
+*I...*
 
-II. Copia certificada del acta de nacimiento de la o el candidato expedida por el Registro Civil;
+*II. Copia certificada del acta de nacimiento de la o el candidato expedida por el Registro Civil;*
 
-III. al VI. ...
+*III. al VI. ...*
 
 ...
 
 *REFORMA VIGENTE.- Reformada la fracción IV y el último párrafo por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: IV. Constancia de residencia que precise la antigüedad, expedida por la autoridad competente;*
 
-La expedición de los documentos de las fracciones II y IV de este artículo serán gratuitas, las autoridades estatales y municipales competentes observarán esta disposición y darán facilidades al ciudadano en el trámite de estas solicitudes.
+*La expedición de los documentos de las fracciones II y IV de este artículo serán gratuitas, las autoridades estatales y municipales competentes observarán esta disposición y darán facilidades al ciudadano en el trámite de estas solicitudes.*
 
 ###### Artículo 185.
 
@@ -6061,7 +6069,7 @@ Los organismos electorales recibirán las solicitudes de registro junto con la d
 
 I. Concluido el plazo de registro de candidatos las solicitudes recibidas serán revisadas por el Consejero Presidente o el Secretario del órgano que corresponda, quienes verificarán dentro de los cinco días siguientes de su recepción, que se haya cumplido con todos los requisitos señalados en este Código;
 
-II. Durante el plazo a que se refiere el párrafo anterior, el Consejo Estatal, con base en la información procesada del registro de candidaturas que hayan presentado los partidos políticos, coaliciones y candidaturas comunes en el término establecido para las elecciones de Diputados de mayoría relativa y Ayuntamientos, sesionará con el único efecto de determinar el cumplimiento de la paridad, así como, de las candidaturas indígenas que correspondan para integrar el Congreso y los ayuntamientos;
+II. Durante el plazo a que se refiere el párrafo anterior, el Consejo Estatal, con base en la información procesada del registro de candidaturas que hayan presentado los partidos políticos, coaliciones y candidaturas comunes en el término establecido para las elecciones de Diputados de mayoría relativa y Ayuntamientos, sesionará con el único efecto de determinar el cumplimiento de la paridad, así como, de las candidaturas indígenas que correspondan para integrar el Congreso y los ayuntamientos;
 
 III. Vencido el plazo a referido en el segundo párrafo de este artículo y si se advierte que hubo omisión de uno o varios requisitos, se notificará de inmediato al partido político correspondiente para que, dentro de las setenta y dos horas siguientes, subsane el o los requisitos omitidos o sustituya al candidato, siempre que esto pueda realizarse dentro de los plazos que señale este Código. Si transcurrido este lapso el partido político no cumpliera, se le otorgará una prórroga única de veinticuatro horas para cumplimentar, en caso de reincidencia se le sancionará con la pérdida del registro de la candidatura correspondiente;
 
@@ -6073,25 +6081,25 @@ V. Dentro de los quince días siguientes al vencimiento del plazo de registro, l
 
 *REFORMA VIGENTE.- Se Reforma la fracción II del Artículo 185, por ARTÍCULO PRIMERO, del Decreto No. 1016, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo 185. …*
 
-I. …
+*I. …*
 
-II. Durante el plazo a que se refiere el párrafo anterior, el Consejo Estatal, con base en la información procesada del registro de candidatos que hayan presentado los partidos políticos y coaliciones en el término establecido para las elecciones de Diputados y Ayuntamientos de mayoría relativa, sesionará con el único efecto de determinar el cumplimiento de la paridad horizontal;
+*II. Durante el plazo a que se refiere el párrafo anterior, el Consejo Estatal, con base en la información procesada del registro de candidatos que hayan presentado los partidos políticos y coaliciones en el término establecido para las elecciones de Diputados y Ayuntamientos de mayoría relativa, sesionará con el único efecto de determinar el cumplimiento de la paridad horizontal;*
 
-III. a la V. …
+*III. a la V. …*
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 185. ...
+*Artículo 185. ...*
 
-I. Concluido el plazo de registro de las y los candidatos las solicitudes recibidas serán revisadas por la o el Consejero Presidente o la o el Secretario del órgano que corresponda, quienes verificarán dentro de los cinco días siguientes de su recepción, que se haya cumplido con todos los requisitos señalados en este Código;
+*I. Concluido el plazo de registro de las y los candidatos las solicitudes recibidas serán revisadas por la o el Consejero Presidente o la o el Secretario del órgano que corresponda, quienes verificarán dentro de los cinco días siguientes de su recepción, que se haya cumplido con todos los requisitos señalados en este Código;*
 
-II. Durante el plazo a que se refiere el párrafo anterior, el Consejo Estatal, con base en la información procesada del registro de candidatas y candidatos que hayan presentado los partidos políticos y coaliciones en el término establecido para las elecciones de Diputados y Ayuntamientos de mayoría relativa, sesionará con el único efecto de determinar el cumplimiento de la paridad horizontal;
+*II. Durante el plazo a que se refiere el párrafo anterior, el Consejo Estatal, con base en la información procesada del registro de candidatas y candidatos que hayan presentado los partidos políticos y coaliciones en el término establecido para las elecciones de Diputados y Ayuntamientos de mayoría relativa, sesionará con el único efecto de determinar el cumplimiento de la paridad horizontal;*
 
-III. Vencido el plazo a referido en el segundo párrafo de este artículo y si se advierte que hubo omisión de uno o varios requisitos, se notificará de inmediato al partido político correspondiente para que, dentro de las setenta y dos horas siguientes, subsane el o los requisitos omitidos o sustituya a la candidata o candidato, siempre que esto pueda realizarse dentro de los plazos que señale este Código. Si transcurrido este lapso el partido político, coalición o candidatura independiente, no cumpliera, se le otorgará una prórroga única de veinticuatro horas para cumplimentar, en caso de reincidencia se le sancionará con la pérdida del registro de la candidatura correspondiente;
+*III. Vencido el plazo a referido en el segundo párrafo de este artículo y si se advierte que hubo omisión de uno o varios requisitos, se notificará de inmediato al partido político correspondiente para que, dentro de las setenta y dos horas siguientes, subsane el o los requisitos omitidos o sustituya a la candidata o candidato, siempre que esto pueda realizarse dentro de los plazos que señale este Código. Si transcurrido este lapso el partido político, coalición o candidatura independiente, no cumpliera, se le otorgará una prórroga única de veinticuatro horas para cumplimentar, en caso de reincidencia se le sancionará con la pérdida del registro de la candidatura correspondiente;*
 
-IV. Cualquier solicitud o documentación presentada fuera de dichos plazos será desechada de plano, y
+*IV. Cualquier solicitud o documentación presentada fuera de dichos plazos será desechada de plano, y*
 
-V. Dentro de los quince días siguientes al vencimiento del plazo de registro, los Consejos Estatal, Distritales y Municipales celebrarán sesión cuyo único objeto será aprobar el registro de las candidaturas que reúnan los requisitos establecidos en la Constitución y en este Código.
+*V. Dentro de los quince días siguientes al vencimiento del plazo de registro, los Consejos Estatal, Distritales y Municipales celebrarán sesión cuyo único objeto será aprobar el registro de las candidaturas que reúnan los requisitos establecidos en la Constitución y en este Código.*
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Los organismos electorales recibirán las solicitudes de registro, verificarán y certificarán que se anexe la documentación a que se refiere el artículo anterior, procediendo a inscribirlas en caso de que las mismas y los candidatos reúnan los requisitos establecidos en la Constitución Política del Estado y en este Código.*
 
@@ -6103,7 +6111,7 @@ Los consejos distritales y municipales electorales comunicarán al Secretario Ej
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 186. Los consejos distritales y municipales electorales comunicarán a la o a el Secretario Ejecutivo del Instituto Morelense, el registro de las y los candidatos que hubiesen efectuado, dentro de las veinticuatro horas siguientes a la fecha en que se realizó dicho registro.
+*Artículo 186. Los consejos distritales y municipales electorales comunicarán a la o a el Secretario Ejecutivo del Instituto Morelense, el registro de las y los candidatos que hubiesen efectuado, dentro de las veinticuatro horas siguientes a la fecha en que se realizó dicho registro.*
 
 ###### Artículo 187.
 
@@ -6115,11 +6123,11 @@ En ningún caso, la falta de publicación afectará la validez y eficacia de los
 
 *REFORMA VIGENTE.- Se Reforma el primer párrafo del Artículo 187, por ARTÍCULO PRIMERO, del Decreto No. 1016, publicado en el Periódico Oficial “Tierra y Libertad” No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08. Antes decía: Artículo 187. Para efectos de su difusión, el Consejo Estatal enviará para su publicación y por una sola vez en el Periódico Oficial y en uno de los diarios de mayor circulación en la Entidad, las listas de candidatos registrados ante los organismos electorales, para Gobernador y en su caso para Diputados de mayoría relativa, Diputados de representación proporcional, Presidentes Municipales, Síndicos y Regidores de los ayuntamientos. En caso de sustitución de candidatos la publicación se hará en la misma forma, a más tardar tres días después del acuerdo respectivo.*
 
-…
+*…*
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 187. Para efectos de su difusión, el Consejo Estatal enviará para su publicación y por una sola vez en el Periódico Oficial y en uno de los diarios de mayor circulación en la Entidad, las listas de candidatos registrados ante los organismos electorales, para Gobernadora o Gobernador y en su caso para Diputadas y Diputados de mayoría relativa, Diputadas y Diputados de representación proporcional, Presidentas o Presidentes Municipales, Síndicas o Síndicos y Regidores de los Ayuntamientos. En caso de sustitución de candidaturas la publicación se hará en la misma forma, a más tardar tres días después del acuerdo respectivo.
+*Artículo 187. Para efectos de su difusión, el Consejo Estatal enviará para su publicación y por una sola vez en el Periódico Oficial y en uno de los diarios de mayor circulación en la Entidad, las listas de candidatos registrados ante los organismos electorales, para Gobernadora o Gobernador y en su caso para Diputadas y Diputados de mayoría relativa, Diputadas y Diputados de representación proporcional, Presidentas o Presidentes Municipales, Síndicas o Síndicos y Regidores de los Ayuntamientos. En caso de sustitución de candidaturas la publicación se hará en la misma forma, a más tardar tres días después del acuerdo respectivo.*
 
 ...
 
@@ -6135,7 +6143,7 @@ Se entiende por actos de campaña, las reuniones públicas, asambleas, marchas, 
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 188. La campaña electoral es el conjunto de actividades que se llevan a cabo por los partidos políticos, las coaliciones y las y los candidatos registrados para la obtención del voto. Se entiende por actos de campaña, las reuniones públicas, asambleas, marchas, y en general aquellos actos en que las candidatas y candidatos o voceros de los partidos políticos se dirigen al electorado para promover sus candidaturas.
+*Artículo 188. La campaña electoral es el conjunto de actividades que se llevan a cabo por los partidos políticos, las coaliciones y las y los candidatos registrados para la obtención del voto. Se entiende por actos de campaña, las reuniones públicas, asambleas, marchas, y en general aquellos actos en que las candidatas y candidatos o voceros de los partidos políticos se dirigen al electorado para promover sus candidaturas.*
 
 ###### Artículo 189.
 
@@ -6163,27 +6171,27 @@ La transmisión de los debates por los medios de comunicación será gratuita y 
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 189. El Consejo Estatal podrá a, solicitud de uno o varios partidos políticos, candidatas o candidatos independientes, organizar la celebración de debates. En el desarrollo de los mismos se garantizará la igualdad entre los participantes, así como la seguridad y el respeto a su dignidad personal.
+*Artículo 189. El Consejo Estatal podrá a, solicitud de uno o varios partidos políticos, candidatas o candidatos independientes, organizar la celebración de debates. En el desarrollo de los mismos se garantizará la igualdad entre los participantes, así como la seguridad y el respeto a su dignidad personal.*
 
-En el caso de elección a Gobernadora o Gobernador deberá celebrarse cuando menos un debate.
+*En el caso de elección a Gobernadora o Gobernador deberá celebrarse cuando menos un debate.*
 
-El Consejo Estatal organizará y promoverá debates entre las y los candidatos a Gobernadora o Gobernador, Diputadas y Diputados locales y Presidentas o Presidentes Municipales, para lo cual las señales radiodifundidas que el Instituto Morelense genere para este fin, podrán ser utilizadas en vivo y en forma gratuita por los demás concesionarios de radio y televisión, así como por otros concesionarios de telecomunicaciones.
+*El Consejo Estatal organizará y promoverá debates entre las y los candidatos a Gobernadora o Gobernador, Diputadas y Diputados locales y Presidentas o Presidentes Municipales, para lo cual las señales radiodifundidas que el Instituto Morelense genere para este fin, podrán ser utilizadas en vivo y en forma gratuita por los demás concesionarios de radio y televisión, así como por otros concesionarios de telecomunicaciones.*
 
-En el supuesto del párrafo anterior, los debates de las y los candidatos a Gobernador, deberán ser transmitidos por las estaciones de radio y televisión de las concesionarias locales de uso público en el Estado.
+*En el supuesto del párrafo anterior, los debates de las y los candidatos a Gobernador, deberán ser transmitidos por las estaciones de radio y televisión de las concesionarias locales de uso público en el Estado.*
 
 ...
 
-Las Cámaras, Sindicatos, los medios de comunicación locales y cualquier otra organización de ciudadanos, podrán organizar libremente debates entre candidatas y candidatos, siempre y cuando cumplan con lo siguiente:
+*Las Cámaras, Sindicatos, los medios de comunicación locales y cualquier otra organización de ciudadanos, podrán organizar libremente debates entre candidatas y candidatos, siempre y cuando cumplan con lo siguiente:*
 
-a) al c) ...
+*a) al c) ...*
 
 ...
 
 *REFORMA VIGENTE.- Reformado el párrafo sexto y los incisos a) y b) por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Los medios de comunicación locales podrán organizar libremente debates entre candidatos, siempre y cuando cumplan con lo siguiente:*
 
-a) Se comunique al Instituto Morelense;
+*a) Se comunique al Instituto Morelense;*
 
-b) Participen por lo menos dos candidatos de la misma elección, y
+*b) Participen por lo menos dos candidatos de la misma elección, y*
 
 ###### Artículo 190.
 
@@ -6207,7 +6215,7 @@ La campaña electoral para Gobernador durará 60 días y las de Diputados al Con
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 192. La campaña electoral para Gobernadora o Gobernador durará 60 días y las de Diputadas y Diputados al Congreso y Ayuntamientos 45 días. Se iniciarán de conformidad con el calendario aprobado por el Consejo Estatal para cada proceso electoral. Durante los tres días anteriores a la jornada electoral y durante ésta, no se permitirá la celebración de actos de campaña.
+*Artículo 192. La campaña electoral para Gobernadora o Gobernador durará 60 días y las de Diputadas y Diputados al Congreso y Ayuntamientos 45 días. Se iniciarán de conformidad con el calendario aprobado por el Consejo Estatal para cada proceso electoral. Durante los tres días anteriores a la jornada electoral y durante ésta, no se permitirá la celebración de actos de campaña.*
 
 ###### Artículo 193.
 
@@ -6247,7 +6255,7 @@ No se consideran dentro de los topes de campaña, los gastos que realicen los pa
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 196. Los gastos de cada campaña electoral que realicen los partidos políticos, las coaliciones y las y los candidatos, en la propaganda electoral y en las actividades de campaña, no podrán rebasar los topes que para cada elección determine el Consejo Estatal, en los términos de este Código.
+*Artículo 196. Los gastos de cada campaña electoral que realicen los partidos políticos, las coaliciones y las y los candidatos, en la propaganda electoral y en las actividades de campaña, no podrán rebasar los topes que para cada elección determine el Consejo Estatal, en los términos de este Código.*
 
 ...
 
@@ -6265,21 +6273,21 @@ En los municipios que tengan un padrón electoral menor a veinte mil ciudadanos,
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 197. ...
+*Artículo 197. ...*
 
-a) En el caso de la elección a Gobernadora o Gobernador se multiplicará el número de ciudadanos inscritos en el padrón electoral del Estado por un veinticinco por ciento de la Unidad de Medida y Actualización, y
+*a) En el caso de la elección a Gobernadora o Gobernador se multiplicará el número de ciudadanos inscritos en el padrón electoral del Estado por un veinticinco por ciento de la Unidad de Medida y Actualización, y*
 
-b) En el caso de la elección a Diputadas y Diputados, así como Ayuntamientos se multiplicará el número de ciudadanos inscritos en el padrón electoral de que se trate por municipio o distrito, según sea la elección, por un veinte por ciento de la Unidad de Medida y Actualización.
+*b) En el caso de la elección a Diputadas y Diputados, así como Ayuntamientos se multiplicará el número de ciudadanos inscritos en el padrón electoral de que se trate por municipio o distrito, según sea la elección, por un veinte por ciento de la Unidad de Medida y Actualización.*
 
 ...
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Para la determinación de los topes de campaña el Consejo Estatal aplicará las siguientes reglas:*
 
-a) En el caso de la elección a Gobernador se multiplicará el número de ciudadanos inscritos en el padrón electoral del Estado por un veinticinco por ciento del salario mínimo general vigente en el Estado; y
+*a) En el caso de la elección a Gobernador se multiplicará el número de ciudadanos inscritos en el padrón electoral del Estado por un veinticinco por ciento del salario mínimo general vigente en el Estado; y*
 
-b) En el caso de la elección a Diputados y ayuntamientos se multiplicará el número de ciudadanos inscritos en el padrón electoral de que se trate por municipio o distrito, según sea la elección, por un veinte por ciento del salario mínimo general vigente en el Estado.
+*b) En el caso de la elección a Diputados y ayuntamientos se multiplicará el número de ciudadanos inscritos en el padrón electoral de que se trate por municipio o distrito, según sea la elección, por un veinte por ciento del salario mínimo general vigente en el Estado.*
 
-En los municipios que tengan un padrón electoral menor a veinte mil ciudadanos, se multiplicará veinte mil por el veinte por ciento del salario mínimo vigente en el Estado.
+*En los municipios que tengan un padrón electoral menor a veinte mil ciudadanos, se multiplicará veinte mil por el veinte por ciento del salario mínimo vigente en el Estado.*
 
 ###### Artículo 198.
 
@@ -6299,7 +6307,7 @@ El Consejero Presidente del Consejo Estatal podrá solicitar a las autoridades c
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 199. La o el Consejero Presidente del Consejo Estatal podrá solicitar a las autoridades competentes las medidas de seguridad personal para las candidatas o candidatos a gobernadora o gobernador que lo requieran, desde el momento en que, de acuerdo con los mecanismos internos de su partido y ante el organismo electoral respectivo, obtengan tal carácter.
+*Artículo 199. La o el Consejero Presidente del Consejo Estatal podrá solicitar a las autoridades competentes las medidas de seguridad personal para las candidatas o candidatos a gobernadora o gobernador que lo requieran, desde el momento en que, de acuerdo con los mecanismos internos de su partido y ante el organismo electoral respectivo, obtengan tal carácter.*
 
 ###### Artículo 200.
 
@@ -6335,11 +6343,11 @@ En la boleta electoral se podrá incluir a solicitud de los candidatos a Goberna
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 202. ...
+*Artículo 202. ...*
 
 ...
 
-En la boleta electoral se podrá incluir a solicitud de las y los candidatos a Gobernadora o Gobernador, Diputadas y Diputados locales o Presidentas o Presidentes Municipales, su fotografía, así como su sobrenombre.
+*En la boleta electoral se podrá incluir a solicitud de las y los candidatos a Gobernadora o Gobernador, Diputadas y Diputados locales o Presidentas o Presidentes Municipales, su fotografía, así como su sobrenombre.*
 
 *REFORMA VIGENTE.- Se adicionan dos párrafos finales por el artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27.*
 
@@ -6381,13 +6389,13 @@ A los presidentes de mesas directivas de casillas especiales les será entregada
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 205. Las y los Consejeros Presidentes de cada Consejo Municipal entregarán a las y los presidentes de mesa directiva de casilla dentro de los cinco días previos a la elección y contra recibo correspondiente, detallando, en su caso, lo siguiente:
+*Artículo 205. Las y los Consejeros Presidentes de cada Consejo Municipal entregarán a las y los presidentes de mesa directiva de casilla dentro de los cinco días previos a la elección y contra recibo correspondiente, detallando, en su caso, lo siguiente:*
 
-I. a la IX. ...
+*I. a la IX. ...*
 
 ...
 
-A las y los Presidentes de Mesas Directivas de casillas especiales les será entregada la documentación y materiales a que se refiere este artículo, con excepción de la lista nominal de electores, en lugar de la cual, recibirán las formas especiales para anotar los datos de los electores que estando transitoriamente fuera de su sección voten en la casilla especial. El número de boletas que reciban no será superior a 750.
+*A las y los Presidentes de Mesas Directivas de casillas especiales les será entregada la documentación y materiales a que se refiere este artículo, con excepción de la lista nominal de electores, en lugar de la cual, recibirán las formas especiales para anotar los datos de los electores que estando transitoriamente fuera de su sección voten en la casilla especial. El número de boletas que reciban no será superior a 750.*
 
 ###### Artículo 206.
 
@@ -6549,7 +6557,7 @@ Tampoco tendrán acceso a las casillas, salvo que sea para ejercer su derecho de
 
 *REFORMA VIGENTE.- Reformado el párrafo inicial por ARTÍCULO ÚNICO del Decreto No. 607, publicado en el Periódico Oficial “Tierra y Libertad”, número 6507, de fecha 2025/12/24. Vigencia: 2025/12/25. Antes decía: Artículo 214. En ningún caso se permitirá el acceso a las casillas a personas que se encuentren privadas de sus facultades mentales, intoxicadas, bajo el influjo de enervantes, embozadas o armadas.*
 
-…
+*…*
 
 ###### Artículo 215.
 
@@ -6631,9 +6639,9 @@ II. Cuando el elector marque dos o más cuadros sin existir coalición o candida
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Son votos nulos:*
 
-I. Aquél expresado por un elector en una boleta que depositó en la urna, sin haber marcado ningún cuadro que contenga el emblema de un partido político o de una candidatura común, y
+*I. Aquél expresado por un elector en una boleta que depositó en la urna, sin haber marcado ningún cuadro que contenga el emblema de un partido político o de una candidatura común, y*
 
-II. Cuando el elector marque dos o más cuadros sin existir coalición o candidatura común entre los partidos cuyos emblemas hayan sido marcados.
+*II. Cuando el elector marque dos o más cuadros sin existir coalición o candidatura común entre los partidos cuyos emblemas hayan sido marcados.*
 
 ###### Artículo 223.
 
@@ -6747,7 +6755,7 @@ Por fuera del paquete a que se refiere el artículo anterior, se adherirá un so
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: De las actas de las casillas asentadas en la forma o formas que al efecto se aprueben, se entregará una copia legible a los representantes de los partidos políticos y de candidatos independientes, recabándose el acuse de recibo correspondiente. La primera copia de cada acta de escrutinio y cómputo será destinada al programa de resultados electorales preliminares.*
 
-Por fuera del paquete a que se refiere el artículo anterior, se adherirá un sobre que contenga un ejemplar del acta en que se contengan los resultados del escrutinio y cómputo de cada una de las elecciones, para su entrega al presidente del consejo distrital correspondiente.
+*Por fuera del paquete a que se refiere el artículo anterior, se adherirá un sobre que contenga un ejemplar del acta en que se contengan los resultados del escrutinio y cómputo de cada una de las elecciones, para su entrega al presidente del consejo distrital correspondiente.*
 
 *OBSERVACIÓN GENERAL.- En el Decreto 1962 publicado en el POEM 5498, de fecha 2017/05/26, el artículo primero no hace mención de manera expresa la reforma de este artículo, no obstante que en el cuerpo normativo si se contempla.*
 
@@ -6791,7 +6799,7 @@ Los ciudadanos morelenses que residan en el extranjero podrán ejercer su derech
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 239. Las y los ciudadanos morelenses que residan en el extranjero podrán ejercer su derecho al voto exclusivamente para la elección de Gobernador Constitucional del Estado.
+*Artículo 239. Las y los ciudadanos morelenses que residan en el extranjero podrán ejercer su derecho al voto exclusivamente para la elección de Gobernador Constitucional del Estado.*
 
 ###### Artículo 240.
 
@@ -6801,7 +6809,7 @@ Para el ejercicio del voto los ciudadanos morelenses que residan en el extranjer
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 240. Para el ejercicio del voto las y los ciudadanos morelenses que residan en el extranjero se atenderá a lo establecido en la Constitución Federal, la Constitución y la Ley General de Instituciones y Procedimientos Electorales.
+*Artículo 240. Para el ejercicio del voto las y los ciudadanos morelenses que residan en el extranjero se atenderá a lo establecido en la Constitución Federal, la Constitución y la Ley General de Instituciones y Procedimientos Electorales.*
 
 ### TITULO CUARTO · DE LOS ACTOS POSTERIORES A LA ELECCIÓN, DE LOS RESULTADOS ELECTORALES, DEL RECUENTO Y DECLARACIÓN DE VALIDEZ DE LA ELECCIÓN
 
@@ -6869,9 +6877,9 @@ VII. En el ámbito de su respectiva competencia, los consejos extenderán consta
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO SEGUNDO dispositivo del Decreto No. 433, publicado en el Periódico Oficial “Tierra y Libertad”, número 6448 Extraordinaria, de fecha 2025/07/17. Vigencia: 2025/07/18. Antes decía: Artículo 245. Los cómputos distritales y municipales se efectuarán el tercer día posterior al de la elección. Para efectos del cómputo, se observará el siguiente procedimiento:*
 
-I. a la VI. …
+*I. a la VI. …*
 
-VII. En el ámbito de su respectiva competencia, los consejos extenderán constancias por conducto del presidente, a los candidatos a Diputados de mayoría relativa o a los candidatos a Presidente Municipal y Sindico de los Ayuntamientos, propietarios y suplentes que hayan resultado triunfadores, remitiendo cómputos y expedientes al Consejo Estatal, para los efectos de asignación de regidores y Diputados por el principio de representación proporcional y entrega de constancias y en su caso de Gobernador en el distrito, remitiendo resultados y paquetes al Consejo Estatal de no existir recuentos totales por desahogar.
+*VII. En el ámbito de su respectiva competencia, los consejos extenderán constancias por conducto del presidente, a los candidatos a Diputados de mayoría relativa o a los candidatos a Presidente Municipal y Sindico de los Ayuntamientos, propietarios y suplentes que hayan resultado triunfadores, remitiendo cómputos y expedientes al Consejo Estatal, para los efectos de asignación de regidores y Diputados por el principio de representación proporcional y entrega de constancias y en su caso de Gobernador en el distrito, remitiendo resultados y paquetes al Consejo Estatal de no existir recuentos totales por desahogar.*
 
 ###### Artículo 246.
 
@@ -6931,21 +6939,21 @@ En ningún caso podrá solicitarse al Tribunal Electoral que realice recuento de
 
 *REFORMA VIGENTE.- Se reforma por el artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: De actualizarse el supuesto señalado en el artículo anterior, el consejo respectivo, en la sesión que corresponda, declarará la procedencia del recuento total de la elección de que se trate conforme al procedimiento siguiente:*
 
-I. El procedimiento de recuento total se iniciará inmediatamente después de que se acuerde su procedencia;
+*I. El procedimiento de recuento total se iniciará inmediatamente después de que se acuerde su procedencia;*
 
-II. La autoridad electoral dispondrá lo necesario para realizar el recuento sin interrupciones y previendo la existencia del material necesario para llevarlo a cabo;
+*II. La autoridad electoral dispondrá lo necesario para realizar el recuento sin interrupciones y previendo la existencia del material necesario para llevarlo a cabo;*
 
-III. El presidente del consejo respectivo deberá salvaguardar en todo momento el orden y la integridad física de los miembros de esa autoridad electoral; en caso de ser necesario, podrá solicitar el apoyo de la fuerza pública y determinar que continúe la sesión a puerta cerrada, sólo permanecerán los funcionarios y representantes acreditados;
+*III. El presidente del consejo respectivo deberá salvaguardar en todo momento el orden y la integridad física de los miembros de esa autoridad electoral; en caso de ser necesario, podrá solicitar el apoyo de la fuerza pública y determinar que continúe la sesión a puerta cerrada, sólo permanecerán los funcionarios y representantes acreditados;*
 
-IV. Durante el desahogo del recuento total de votos se procederá a lo siguiente:
+*IV. Durante el desahogo del recuento total de votos se procederá a lo siguiente:*
 
-a) Si existen diferencias entre las actas de escrutinio y cómputo se corregirán, y
+*a) Si existen diferencias entre las actas de escrutinio y cómputo se corregirán, y*
 
-b) Se formará un expediente que contendrá un acta circunstanciada del procedimiento realizado, en el que se consignará el resultado del recuento de cada casilla y el resultado final que arroje la suma de votos por cada partido y candidato y los documentos en donde consten las operaciones aritméticas realizadas. El acta circunstanciada será firmada por todos los integrantes de cada uno de los grupos responsables. La negativa para firmar no invalidará los resultados consignados en el acta, y
+*b) Se formará un expediente que contendrá un acta circunstanciada del procedimiento realizado, en el que se consignará el resultado del recuento de cada casilla y el resultado final que arroje la suma de votos por cada partido y candidato y los documentos en donde consten las operaciones aritméticas realizadas. El acta circunstanciada será firmada por todos los integrantes de cada uno de los grupos responsables. La negativa para firmar no invalidará los resultados consignados en el acta, y*
 
-V. El presidente del consejo respectivo realizará en sesión la suma de los resultados consignados en actas y asentará el resultado en el acta de cómputo distrital, municipal o estatal, la cual será firmada por todos los integrantes del consejo respectivo.
+*V. El presidente del consejo respectivo realizará en sesión la suma de los resultados consignados en actas y asentará el resultado en el acta de cómputo distrital, municipal o estatal, la cual será firmada por todos los integrantes del consejo respectivo.*
 
-Los errores contenidos en las actas originales de escrutinio y cómputo de casilla que sean corregidos por los consejos respectivos siguiendo el procedimiento establecido en este artículo, no podrán invocarse como causa de nulidad ante el Tribunal Electoral.
+*Los errores contenidos en las actas originales de escrutinio y cómputo de casilla que sean corregidos por los consejos respectivos siguiendo el procedimiento establecido en este artículo, no podrán invocarse como causa de nulidad ante el Tribunal Electoral.*
 
 ###### Artículo 250.
 
@@ -6997,17 +7005,17 @@ Los cómputos y la asignación, se efectuará el séptimo día de la jornada ele
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO SEGUNDO dispositivo del Decreto No. 433, publicado en el Periódico Oficial “Tierra y Libertad”, número 6448 Extraordinaria, de fecha 2025/07/17. Vigencia: 2025/07/18. Antes decía: Artículo \*254. Por cuanto hace a la elección de Gobernador, se declarará la validez de la elección y se entregará constancia de mayoría al candidato triunfador.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO SEGUNDO dispositivo del Decreto No. 433, publicado en el Periódico Oficial “Tierra y Libertad”, número 6448 Extraordinaria, de fecha 2025/07/17. Vigencia: 2025/07/18. Antes decía: Artículo 254. Por cuanto hace a la elección de Gobernador, se declarará la validez de la elección y se entregará constancia de mayoría al candidato triunfador.*
 
-En relación a la elección de Diputados por el principio de representación proporcional y de regidores a los ayuntamientos, concluido el proceso de cómputo, el Consejo Estatal hará la asignación de los Diputados plurinominales y regidores, declarará en su caso, la validez de las elecciones y entregará constancia a los candidatos electos.
+*En relación a la elección de Diputados por el principio de representación proporcional y de regidores a los ayuntamientos, concluido el proceso de cómputo, el Consejo Estatal hará la asignación de los Diputados plurinominales y regidores, declarará en su caso, la validez de las elecciones y entregará constancia a los candidatos electos.*
 
-…
+*…*
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 254. Por cuanto hace a la elección de Gobernadora o Gobernador, se declarará la validez de la elección y se entregará constancia de mayoría al candidato triunfador.
+*Artículo 254. Por cuanto hace a la elección de Gobernadora o Gobernador, se declarará la validez de la elección y se entregará constancia de mayoría al candidato triunfador.*
 
-En relación a la elección de Diputadas y Diputados por el principio de representación proporcional y de Regidores a los Ayuntamientos, concluido el proceso de cómputo, el Consejo Estatal hará la asignación de las y los Diputados plurinominales y Regidores, declarará en su caso, la validez de las elecciones y entregará constancia a los candidatos electos.
+*En relación a la elección de Diputadas y Diputados por el principio de representación proporcional y de Regidores a los Ayuntamientos, concluido el proceso de cómputo, el Consejo Estatal hará la asignación de las y los Diputados plurinominales y Regidores, declarará en su caso, la validez de las elecciones y entregará constancia a los candidatos electos.*
 
 ...
 
@@ -7019,7 +7027,7 @@ El cómputo total y la declaración de validez de las elecciones de Gobernador y
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 255. El cómputo total y la declaración de validez de las elecciones de Gobernadora o Gobernador y Diputadas y Diputados por el principio de representación proporcional, así como de los mecanismos de participación ciudadana, corresponde, en primera instancia, al Consejo Estatal.
+*Artículo 255. El cómputo total y la declaración de validez de las elecciones de Gobernadora o Gobernador y Diputadas y Diputados por el principio de representación proporcional, así como de los mecanismos de participación ciudadana, corresponde, en primera instancia, al Consejo Estatal.*
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: El cómputo total y la declaración de validez de las elecciones de Gobernador y Diputados por el principio de representación proporcional, corresponde, en primera instancia, al Consejo Estatal.*
 
@@ -7035,11 +7043,11 @@ El Consejo Estatal realizará la asignación de regidores a los ayuntamientos.
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 256. ...
+*Artículo 256. ...*
 
-Las declaraciones de Diputadas y Diputados por ambos principios deberán remitirse al Congreso.
+*Las declaraciones de Diputadas y Diputados por ambos principios deberán remitirse al Congreso.*
 
-El Consejo Estatal realizará la asignación de Regidoras y Regidores a los Ayuntamientos
+*El Consejo Estatal realizará la asignación de Regidoras y Regidores a los Ayuntamientos*
 
 ###### Artículo 257.
 
@@ -7061,7 +7069,7 @@ En el caso de la elección de Gobernador, el Congreso, una vez instalado, recibi
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 259. En el caso de la elección de Gobernadora o Gobernador, el Congreso, una vez instalado, recibirá la declaración del Consejo Estatal o resolución del Tribunal Electoral, según sea el caso, emitirá el Bando Solemne respectivo, el cual deberá enviarse para su publicación en el Periódico Oficial.
+*Artículo 259. En el caso de la elección de Gobernadora o Gobernador, el Congreso, una vez instalado, recibirá la declaración del Consejo Estatal o resolución del Tribunal Electoral, según sea el caso, emitirá el Bando Solemne respectivo, el cual deberá enviarse para su publicación en el Periódico Oficial.*
 
 ## LIBRO SEXTO · DE LAS CANDIDATURAS INDEPENDIENTES
 
@@ -7079,9 +7087,9 @@ Las candidaturas independientes para Gobernador, Diputados por el principio de m
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 260. ...
+*Artículo 260. ...*
 
-Las candidaturas independientes para Gobernadora o Gobernador, Diputadas y Diputados por el principio de mayoría relativa y miembros de los Ayuntamientos se regularán de acuerdo a lo establecido en este Código y demás disposiciones aplicables.
+*Las candidaturas independientes para Gobernadora o Gobernador, Diputadas y Diputados por el principio de mayoría relativa y miembros de los Ayuntamientos se regularán de acuerdo a lo establecido en este Código y demás disposiciones aplicables.*
 
 ###### Artículo 261.
 
@@ -7093,9 +7101,9 @@ Los candidatos independientes tendrán derecho de acceso a prerrogativas y tiemp
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 261. Las y los ciudadanos morelenses tendrán el derecho de solicitar su registro ante el Instituto Morelense de manera independiente cumpliendo con los requisitos y términos establecidos por la normatividad en la materia.
+*Artículo 261. Las y los ciudadanos morelenses tendrán el derecho de solicitar su registro ante el Instituto Morelense de manera independiente cumpliendo con los requisitos y términos establecidos por la normatividad en la materia.*
 
-Las y los candidatos independientes tendrán derecho de acceso a prerrogativas y tiempo en los medios de comunicación para las campañas electorales en los términos que señale la misma normatividad correspondiente.
+*Las y los candidatos independientes tendrán derecho de acceso a prerrogativas y tiempo en los medios de comunicación para las campañas electorales en los términos que señale la misma normatividad correspondiente.*
 
 ###### Artículo 262.
 
@@ -7115,21 +7123,21 @@ En la convocatoria que al efecto expida el Consejo Estatal, se determinará la p
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 262. Las y los ciudadanos que cumplan con los requisitos, condiciones y términos establecidos por la legislación aplicable, tendrán derecho a participar y, en su caso, a ser registrados como candidatos independientes para ocupar los siguientes cargos de elección popular:
+*Artículo 262. Las y los ciudadanos que cumplan con los requisitos, condiciones y términos establecidos por la legislación aplicable, tendrán derecho a participar y, en su caso, a ser registrados como candidatos independientes para ocupar los siguientes cargos de elección popular:*
 
-a) Gobernadora o Gobernador del Estado;
+*a) Gobernadora o Gobernador del Estado;*
 
-b) Diputada o Diputado por el principio de mayoría relativa, y
+*b) Diputada o Diputado por el principio de mayoría relativa, y*
 
-c) Presidenta o Presidente Municipal y Síndica o Síndico.
+*c) Presidenta o Presidente Municipal y Síndica o Síndico.*
 
-No procederá el registro de aspirantes a candidatas o candidatos independientes por el principio de representación proporcional, en tratándose de la elección de Diputadas o Diputados por este principio.
+*No procederá el registro de aspirantes a candidatas o candidatos independientes por el principio de representación proporcional, en tratándose de la elección de Diputadas o Diputados por este principio.*
 
 ...
 
 *REFORMA VIGENTE.- Reformados los párrafos segundo y tercero, por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: No procederá en ningún caso, el registro de aspirantes a candidatos independientes por el principio de representación proporcional.*
 
-En la convocatoria que al efecto expida el Consejo Estatal, se determinará la participación de un solo candidato independiente en la elección de que se trate, por distrito y por municipio, debiendo ser quien en la especie demuestre fehacientemente un mayor apoyo ciudadano.
+*En la convocatoria que al efecto expida el Consejo Estatal, se determinará la participación de un solo candidato independiente en la elección de que se trate, por distrito y por municipio, debiendo ser quien en la especie demuestre fehacientemente un mayor apoyo ciudadano.*
 
 ###### Artículo 263.
 
@@ -7139,9 +7147,9 @@ Los candidatos independientes para el cargo de Diputado deberán registrar la f�
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 263. Las candidatas y los candidatos independientes para el cargo de Diputada y Diputado deberán registrar la fórmula correspondiente de propietario y suplente, ambos del mismo género.
+*Artículo 263. Las candidatas y los candidatos independientes para el cargo de Diputada y Diputado deberán registrar la fórmula correspondiente de propietario y suplente, ambos del mismo género.*
 
-En el caso de candidaturas independientes para la integración de Ayuntamiento, se deberá registrar una lista completa de las candidatas y los candidatos a la Presidencia Municipal, Sindicatura y Regidurías, propietarios y suplentes, quienes tendrán derecho de participar en la asignación por representación proporcional.
+*En el caso de candidaturas independientes para la integración de Ayuntamiento, se deberá registrar una lista completa de las candidatas y los candidatos a la Presidencia Municipal, Sindicatura y Regidurías, propietarios y suplentes, quienes tendrán derecho de participar en la asignación por representación proporcional.*
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Los candidatos independientes para el cargo de Diputado deberán registrar la fórmula correspondiente de propietario y suplente. En el caso de candidatos independientes para la integración de ayuntamiento se deberá registrar una fórmula compuesta por candidatos a Presidente Municipal y Síndico propietarios y suplentes.*
 
@@ -7169,15 +7177,15 @@ d) Del registro de candidatos independientes.
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 265. El proceso de selección de las y los candidatos independientes comprende las siguientes etapas:
+*Artículo 265. El proceso de selección de las y los candidatos independientes comprende las siguientes etapas:*
 
-a) ...
+*a) ...*
 
-b) De los actos previos al registro de las y los candidatos independientes;
+*b) De los actos previos al registro de las y los candidatos independientes;*
 
-c) De la obtención del apoyo ciudadano, y
+*c) De la obtención del apoyo ciudadano, y*
 
-d) Del registro de las y los candidatos independientes.
+*d) Del registro de las y los candidatos independientes.*
 
 #### CAPÍTULO II · DE LA CONVOCATORIA
 
@@ -7191,7 +7199,7 @@ El Instituto Morelense dará amplia difusión a la convocatoria respectiva y par
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 266. El Consejo Estatal emitirá la Convocatoria dirigida a las y los ciudadanos interesados en postularse como candidatas y candidatos independientes, señalando los cargos de elección popular a los que pueden aspirar, los requisitos que deben cumplir, la documentación comprobatoria requerida, los plazos para recabar el apoyo ciudadano correspondiente, los topes de gastos que pueden erogar y los formatos para ello.
+*Artículo 266. El Consejo Estatal emitirá la Convocatoria dirigida a las y los ciudadanos interesados en postularse como candidatas y candidatos independientes, señalando los cargos de elección popular a los que pueden aspirar, los requisitos que deben cumplir, la documentación comprobatoria requerida, los plazos para recabar el apoyo ciudadano correspondiente, los topes de gastos que pueden erogar y los formatos para ello.*
 
 ...
 
@@ -7219,21 +7227,21 @@ La persona moral a la que se refiere el párrafo anterior deberá estar constitu
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 267. Las y los ciudadanos que pretendan postular su candidatura independiente a un cargo de elección popular, deberán hacerlo del conocimiento del Instituto Morelense, por escrito en el formato que éste determine, a partir del día siguiente al en que se publique oficialmente la convocatoria y hasta que dé inicio el periodo para recabar el apoyo ciudadano correspondiente.
+*Artículo 267. Las y los ciudadanos que pretendan postular su candidatura independiente a un cargo de elección popular, deberán hacerlo del conocimiento del Instituto Morelense, por escrito en el formato que éste determine, a partir del día siguiente al en que se publique oficialmente la convocatoria y hasta que dé inicio el periodo para recabar el apoyo ciudadano correspondiente.*
 
-La organización y desarrollo de la elección de candidaturas independientes atenderá las siguientes reglas:
+*La organización y desarrollo de la elección de candidaturas independientes atenderá las siguientes reglas:*
 
-a) Las y los aspirantes a la Gubernatura del Estado, ante el Consejo Estatal del Instituto Morelense;
+*a) Las y los aspirantes a la Gubernatura del Estado, ante el Consejo Estatal del Instituto Morelense;*
 
-b) Las y los aspirantes a la Diputación por el principio de mayoría relativa, ante el consejo distrital correspondiente, y
+*b) Las y los aspirantes a la Diputación por el principio de mayoría relativa, ante el consejo distrital correspondiente, y*
 
-c) Las y los aspirantes al cargo de la Presidencia Municipal y Sindicatura, ante el Consejo Municipal respectivo.
+*c) Las y los aspirantes al cargo de la Presidencia Municipal y Sindicatura, ante el Consejo Municipal respectivo.*
 
 ...
 
-Con la manifestación de intención, la y el candidato independiente deberá presentar la documentación que acredite la creación de una nueva persona moral, constituida en asociación civil, exclusivamente a propósito de participar como candidata o candidato independiente alguno de sus integrantes, la cual deberá tener el mismo tratamiento que un partido político en el régimen fiscal. El Consejo Estatal establecerá la propuesta del modelo de contrato y estatutos de la asociación civil. De la misma manera deberá acreditar su alta ante el Sistema de Administración Tributaria y anexar los datos de la cuenta bancaria aperturada a nombre de la persona moral para recibir el financiamiento público y privado correspondiente.
+*Con la manifestación de intención, la y el candidato independiente deberá presentar la documentación que acredite la creación de una nueva persona moral, constituida en asociación civil, exclusivamente a propósito de participar como candidata o candidato independiente alguno de sus integrantes, la cual deberá tener el mismo tratamiento que un partido político en el régimen fiscal. El Consejo Estatal establecerá la propuesta del modelo de contrato y estatutos de la asociación civil. De la misma manera deberá acreditar su alta ante el Sistema de Administración Tributaria y anexar los datos de la cuenta bancaria aperturada a nombre de la persona moral para recibir el financiamiento público y privado correspondiente.*
 
-La persona moral a la que se refiere el párrafo anterior deberá estar constituida con por lo menos la o el aspirante a candidato independiente, su representante legal y el encargado de la administración de los recursos de la candidatura independiente.
+*La persona moral a la que se refiere el párrafo anterior deberá estar constituida con por lo menos la o el aspirante a candidato independiente, su representante legal y el encargado de la administración de los recursos de la candidatura independiente.*
 
 #### CAPÍTULO IV · DE LA OBTENCIÓN DEL APOYO CIUDADANO
 
@@ -7255,23 +7263,23 @@ El Consejo Estatal podrá realizar ajustes a los plazos establecidos en este art
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 268. ...
+*Artículo 268. ...*
 
-Los actos tendientes a recabar el apoyo ciudadano en los procesos en que se elijan a Gobernadora o Gobernador, Diputadas y Diputados, Presidenta o Presidente y Síndica o Síndico, se sujetarán a los siguientes plazos, según corresponda:
+*Los actos tendientes a recabar el apoyo ciudadano en los procesos en que se elijan a Gobernadora o Gobernador, Diputadas y Diputados, Presidenta o Presidente y Síndica o Síndico, se sujetarán a los siguientes plazos, según corresponda:*
 
-a) Las y los aspirantes a Candidata o Candidato Independiente para el cargo de Gobernadora o Gobernador, contarán con cuarenta y cinco días;
+*a) Las y los aspirantes a Candidata o Candidato Independiente para el cargo de Gobernadora o Gobernador, contarán con cuarenta y cinco días;*
 
-b) Las y los aspirantes a Candidata o Candidato Independiente para el cargo de Diputada o Diputado, contarán con treinta y cinco días, y
+*b) Las y los aspirantes a Candidata o Candidato Independiente para el cargo de Diputada o Diputado, contarán con treinta y cinco días, y*
 
-c) Las y los aspirantes a Candidata o Candidatos Independiente para el cargo de Presidenta o Presidente, Síndica o Síndico, Regidoras y Regidores, contarán con treinta y cinco días.
+*c) Las y los aspirantes a Candidata o Candidatos Independiente para el cargo de Presidenta o Presidente, Síndica o Síndico, Regidoras y Regidores, contarán con treinta y cinco días.*
 
 ...
 
 *REFORMA VIGENTE.- Reformados los incisos a), b) y c), por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: a) Los aspirantes a Candidato Independiente para el cargo de Gobernador, contarán con cuarenta días;*
 
-b) Los aspirantes a Candidato Independiente para el cargo de Diputado, contarán con treinta días, y
+*b) Los aspirantes a Candidato Independiente para el cargo de Diputado, contarán con treinta días, y*
 
-c) Los aspirantes a Candidato Independiente para el cargo de Presidente y Síndico contarán con treinta días.
+*c) Los aspirantes a Candidato Independiente para el cargo de Presidente y Síndico contarán con treinta días.*
 
 ###### Artículo 269.
 
@@ -7289,11 +7297,11 @@ Para la planilla de Presidente Municipal y Síndico, la cédula de respaldo debe
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 270. Para la candidatura de Gobernadora o Gobernador, la cédula de respaldo deberá contener la firma de una cantidad de ciudadanos equivalente al 2% o más de la lista nominal de electores con corte al 31 de agosto del año previo al de la elección y estar integrada por electores de por lo menos 17 municipios, que sumen cuando menos el 1% o más de ciudadanos que figuren en la lista nominal de electores en cada uno de ellos.
+*Artículo 270. Para la candidatura de Gobernadora o Gobernador, la cédula de respaldo deberá contener la firma de una cantidad de ciudadanos equivalente al 2% o más de la lista nominal de electores con corte al 31 de agosto del año previo al de la elección y estar integrada por electores de por lo menos 17 municipios, que sumen cuando menos el 1% o más de ciudadanos que figuren en la lista nominal de electores en cada uno de ellos.*
 
-Para fórmulas de Diputadas y Diputados de mayoría relativa, la cédula de respaldo deberá contener la firma de una cantidad de ciudadanos equivalente al 2% o más de la lista nominal de electores correspondiente al Distrito local electoral correspondiente, con corte al 31 de agosto del año previo al de la elección y estar integrada por ciudadanos de por lo menos de la mitad de las secciones electorales que sumen el 2% o más de ciudadanos que figuren en la lista nominal de electores en cada una de ellas.
+*Para fórmulas de Diputadas y Diputados de mayoría relativa, la cédula de respaldo deberá contener la firma de una cantidad de ciudadanos equivalente al 2% o más de la lista nominal de electores correspondiente al Distrito local electoral correspondiente, con corte al 31 de agosto del año previo al de la elección y estar integrada por ciudadanos de por lo menos de la mitad de las secciones electorales que sumen el 2% o más de ciudadanos que figuren en la lista nominal de electores en cada una de ellas.*
 
-Para la planilla de Presidenta o Presidente Municipal y Síndica o Síndico, la cédula de respaldo deberá contener la firma de una cantidad de ciudadanos equivalente al 3% o más de la lista nominal de electores correspondiente al municipio en cuestión, con corte al 31 de agosto del año previo al de la elección y estar integrada por ciudadanos de por lo menos la mitad de las secciones electorales que sumen el 3% o más de ciudadanos que figuren en la lista nominal de electores en cada una de ellas.
+*Para la planilla de Presidenta o Presidente Municipal y Síndica o Síndico, la cédula de respaldo deberá contener la firma de una cantidad de ciudadanos equivalente al 3% o más de la lista nominal de electores correspondiente al municipio en cuestión, con corte al 31 de agosto del año previo al de la elección y estar integrada por ciudadanos de por lo menos la mitad de las secciones electorales que sumen el 3% o más de ciudadanos que figuren en la lista nominal de electores en cada una de ellas.*
 
 ###### Artículo 271.
 
@@ -7351,13 +7359,13 @@ f) Los demás establecidos por este Código.
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 277. ...
+*Artículo 277. ...*
 
-a) a la d) ...
+*a) a la d) ...*
 
-e) Insertar en su propaganda la leyenda "aspirante a Candidata o Candidato Independiente", y
+*e) Insertar en su propaganda la leyenda "aspirante a Candidata o Candidato Independiente", y*
 
-f) ....
+*f) ....*
 
 ###### Artículo 278.
 
@@ -7403,7 +7411,7 @@ Los ciudadanos que aspiren a participar como candidatos independientes, deberán
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 279. Las y los ciudadanos que aspiren a participar como candidatas o candidatos independientes, deberán satisfacer, además de los requisitos señalados por este Código, los de elegibilidad establecidos por la Constitución.
+*Artículo 279. Las y los ciudadanos que aspiren a participar como candidatas o candidatos independientes, deberán satisfacer, además de los requisitos señalados por este Código, los de elegibilidad establecidos por la Constitución.*
 
 ##### SECCIÓN SEGUNDA · DE LA SOLICITUD DE REGISTRO
 
@@ -7469,7 +7477,7 @@ Recibida una solicitud de registro de candidatura independiente por el president
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 281. Las y los ciudadanos que aspiren a participar como candidatos independientes a un cargo de elección popular deberán:
+*Artículo 281. Las y los ciudadanos que aspiren a participar como candidatos independientes a un cargo de elección popular deberán:*
 
 ...
 
@@ -7509,7 +7517,7 @@ Los candidatos independientes que hayan sido registrados no podrán ser postulad
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 284. Las y los candidatos independientes que hayan sido registrados no podrán ser postulados como candidatas y candidatos por un partido político o coalición en el mismo proceso electoral.
+*Artículo 284. Las y los candidatos independientes que hayan sido registrados no podrán ser postulados como candidatas y candidatos por un partido político o coalición en el mismo proceso electoral.*
 
 ##### SECCIÓN TERCERA · DEL REGISTRO
 
@@ -7525,7 +7533,7 @@ El Secretario Ejecutivo del Consejo Estatal, los Secretarios de los Consejos Dis
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 286. La o el Secretario Ejecutivo del Consejo Estatal, las y los Secretarios de los Consejos Distritales y Municipales electorales, según corresponda, tomarán las medidas necesarias para hacer pública la conclusión del registro de candidaturas independientes, dando a conocer los nombres de los candidatos o fórmulas registradas y de aquéllos que no cumplieron con los requisitos
+*Artículo 286. La o el Secretario Ejecutivo del Consejo Estatal, las y los Secretarios de los Consejos Distritales y Municipales electorales, según corresponda, tomarán las medidas necesarias para hacer pública la conclusión del registro de candidaturas independientes, dando a conocer los nombres de los candidatos o fórmulas registradas y de aquéllos que no cumplieron con los requisitos*
 
 ##### SECCIÓN CUARTA · DE LA SUSTITUCIÓN Y CANCELACIÓN DEL REGISTRO
 
@@ -7539,9 +7547,9 @@ Los candidatos independientes suplentes, podrán ser sustituidos en los término
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 287. Las y los candidatos independientes propietarios que obtengan su registro no podrán ser sustituidos en ninguna de las etapas del proceso electoral.
+*Artículo 287. Las y los candidatos independientes propietarios que obtengan su registro no podrán ser sustituidos en ninguna de las etapas del proceso electoral.*
 
-Las y los candidatos independientes suplentes, podrán ser sustituidos en los términos de este Código.
+*Las y los candidatos independientes suplentes, podrán ser sustituidos en los términos de este Código.*
 
 ###### Artículo 288.
 
@@ -7551,7 +7559,7 @@ Tratándose de la fórmula de diputados, será cancelado el registro de la fórm
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 288. Tratándose de la fórmula de Diputadas o Diputados, será cancelado el registro de la fórmula completa cuando falte el propietario. La ausencia del suplente no invalidará la fórmula.
+*Artículo 288. Tratándose de la fórmula de Diputadas o Diputados, será cancelado el registro de la fórmula completa cuando falte el propietario. La ausencia del suplente no invalidará la fórmula.*
 
 ###### Artículo 289.
 
@@ -7561,7 +7569,7 @@ En el caso de la planilla de candidatos independientes al cargo de Presidente Mu
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 289. En el caso de la planilla de candidatas o candidatos independientes al cargo de Presidenta o Presidente Municipal, Síndica y Síndico, si por cualquier causa falta uno de los integrantes propietarios, se cancelará el registro. La ausencia del suplente no invalidará las fórmulas.
+*Artículo 289. En el caso de la planilla de candidatas o candidatos independientes al cargo de Presidenta o Presidente Municipal, Síndica y Síndico, si por cualquier causa falta uno de los integrantes propietarios, se cancelará el registro. La ausencia del suplente no invalidará las fórmulas.*
 
 ### TÍTULO TERCERO · DE LAS PRERROGATIVAS, DERECHOS Y OBLIGACIONES
 
@@ -7575,7 +7583,7 @@ En lo aplicable, son prerrogativas y derechos de los candidatos independientes, 
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 290. En lo aplicable, son prerrogativas y derechos de las y los candidatos independientes, los mismos otorgados a los partidos políticos y sus candidatos en los términos de este Código.
+*Artículo 290. En lo aplicable, son prerrogativas y derechos de las y los candidatos independientes, los mismos otorgados a los partidos políticos y sus candidatos en los términos de este Código.*
 
 ###### Artículo 291.
 
@@ -7599,13 +7607,13 @@ VII. Las demás que establezcan las leyes aplicables.
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 291. Son obligaciones de las y los candidatos independientes, además de las que le resulten aplicables a los partidos políticos y sus candidatos, las siguientes:
+*Artículo 291. Son obligaciones de las y los candidatos independientes, además de las que le resulten aplicables a los partidos políticos y sus candidatos, las siguientes:*
 
-I. ...
+*I. ...*
 
-II. Insertar en su propaganda de manera visible la leyenda: "Candidata o Candidato Independiente";
+*II. Insertar en su propaganda de manera visible la leyenda: "Candidata o Candidato Independiente";*
 
-III. a la VII. ...
+*III. a la VII. ...*
 
 ###### Artículo 292.
 
@@ -7615,7 +7623,7 @@ Los candidatos independientes que incumplan con la normatividad electoral que le
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 292. Las y los candidatos independientes que incumplan con la normatividad electoral que les resulte aplicable, serán sancionados.
+*Artículo 292. Las y los candidatos independientes que incumplan con la normatividad electoral que les resulte aplicable, serán sancionados.*
 
 ##### SECCIÓN PRIMERA · DE LOS REPRESENTANTES ANTE LOS ORGANISMOS DEL INSTITUTO
 
@@ -7635,19 +7643,19 @@ La acreditación de representantes ante los organismos mencionados, se realizar�
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 293. Las y los candidatos independientes, de conformidad con lo previsto por los reglamentos de sesiones de Consejos Estatal, Distritales y Municipales aprobados, podrán designar representantes ante dichos organismos en los términos siguientes:
+*Artículo 293. Las y los candidatos independientes, de conformidad con lo previsto por los reglamentos de sesiones de Consejos Estatal, Distritales y Municipales aprobados, podrán designar representantes ante dichos organismos en los términos siguientes:*
 
-a) Las y los candidatos independientes a Gobernadora o Gobernador, ante el Consejo Estatal y la totalidad de los consejos distritales;
+*a) Las y los candidatos independientes a Gobernadora o Gobernador, ante el Consejo Estatal y la totalidad de los consejos distritales;*
 
-b) Las y los candidatos independientes a Diputada o Diputado por el principio de mayoría relativa, ante el consejo electoral del distrito por el cual se quiera postular, debiendo designar un solo representante.
+*b) Las y los candidatos independientes a Diputada o Diputado por el principio de mayoría relativa, ante el consejo electoral del distrito por el cual se quiera postular, debiendo designar un solo representante.*
 
-c) Las y los candidatos independientes a Presidenta o Presidente Municipal, Síndica o Síndico, Regidoras y Regidores, ante el Consejo Municipal correspondiente.
+*c) Las y los candidatos independientes a Presidenta o Presidente Municipal, Síndica o Síndico, Regidoras y Regidores, ante el Consejo Municipal correspondiente.*
 
-La acreditación de representantes ante los organismos mencionados, se realizará dentro de los treinta días posteriores al de la aprobación de su registro como aspirante a Candidata o Candidato Independiente.
+*La acreditación de representantes ante los organismos mencionados, se realizará dentro de los treinta días posteriores al de la aprobación de su registro como aspirante a Candidata o Candidato Independiente.*
 
 *REFORMA VIGENTE.- Reformados los incisos a) y c), por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: a) Los candidatos independientes a Gobernador, ante el Consejo Estatal y la totalidad de los consejos distritales y municipales electorales;*
 
-c) Los candidatos independientes a Presidente Municipal y Síndico, ante el consejo municipal correspondiente.
+*c) Los candidatos independientes a Presidente Municipal y Síndico, ante el consejo municipal correspondiente.*
 
 ##### SECCIÓN SEGUNDA · DE LOS REPRESENTANTES ANTE MESA DIRECTIVA DE CASILLA
 
@@ -7671,9 +7679,9 @@ b) Financiamiento público.
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 295. El régimen de financiamiento de las y los candidatos independientes tendrá las siguientes modalidades:
+*Artículo 295. El régimen de financiamiento de las y los candidatos independientes tendrá las siguientes modalidades:*
 
-a) y b) ...
+*a) y b) ...*
 
 ###### Artículo 296.
 
@@ -7683,7 +7691,7 @@ El financiamiento privado se constituye por las aportaciones que realicen el can
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 296. El financiamiento privado se constituye por las aportaciones que realicen la o el candidato independiente y sus simpatizantes, el cual no podrá rebasar en ningún caso, el cincuenta por ciento del tope de gasto para la elección de que se trate.
+*Artículo 296. El financiamiento privado se constituye por las aportaciones que realicen la o el candidato independiente y sus simpatizantes, el cual no podrá rebasar en ningún caso, el cincuenta por ciento del tope de gasto para la elección de que se trate.*
 
 *REFORMA VIGENTE.- Reformado por el artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: El financiamiento privado se constituye por las aportaciones que realicen el candidato independiente y sus simpatizantes, el cual no podrá rebasar en ningún caso, el 10% del tope de gasto para la elección de que se trate.*
 
@@ -7717,7 +7725,7 @@ Los candidatos independientes no podrán solicitar créditos provenientes de la 
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 298. Las y los candidatos independientes no podrán solicitar créditos provenientes de la banca de desarrollo para el financiamiento de sus actividades. Tampoco podrán recibir aportaciones de personas no identificadas.
+*Artículo 298. Las y los candidatos independientes no podrán solicitar créditos provenientes de la banca de desarrollo para el financiamiento de sus actividades. Tampoco podrán recibir aportaciones de personas no identificadas.*
 
 ###### Artículo 299.
 
@@ -7729,9 +7737,9 @@ Los comprobantes que amparen los egresos que realicen los candidatos independien
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 299. ...
+*Artículo 299. ...*
 
-Los comprobantes que amparen los egresos que realicen las y los candidatos independientes, deberán ser expedidos a su nombre y constar en original como soporte a los informes financieros de las campañas electorales, los cuales estarán a disposición de la instancia encargada de la fiscalización que señalen las disposiciones legales, para su revisión. Dicha documentación deberá cumplir con los requisitos que exigen las disposiciones fiscales, así como las establecidas por el Reglamento respectivo.
+*Los comprobantes que amparen los egresos que realicen las y los candidatos independientes, deberán ser expedidos a su nombre y constar en original como soporte a los informes financieros de las campañas electorales, los cuales estarán a disposición de la instancia encargada de la fiscalización que señalen las disposiciones legales, para su revisión. Dicha documentación deberá cumplir con los requisitos que exigen las disposiciones fiscales, así como las establecidas por el Reglamento respectivo.*
 
 ###### Artículo 300.
 
@@ -7745,7 +7753,7 @@ En ningún caso, los candidatos independientes podrán recibir en propiedad bien
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 301. En ningún caso, las y los candidatos independientes podrán recibir en propiedad bienes inmuebles para las actividades de su candidatura, así como adquirir bienes inmuebles con el financiamiento público o privado que reciban.
+*Artículo 301. En ningún caso, las y los candidatos independientes podrán recibir en propiedad bienes inmuebles para las actividades de su candidatura, así como adquirir bienes inmuebles con el financiamiento público o privado que reciban.*
 
 ###### Artículo 302.
 
@@ -7755,7 +7763,7 @@ Los candidatos independientes tendrán derecho a recibir financiamiento público
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 302. Las y los candidatos independientes tendrán derecho a recibir financiamiento público para sus gastos de campaña. Para los efectos de la distribución del financiamiento público y prerrogativas a que tienen derecho los candidatos independientes, en su conjunto, serán considerados como un partido político de nuevo registro.
+*Artículo 302. Las y los candidatos independientes tendrán derecho a recibir financiamiento público para sus gastos de campaña. Para los efectos de la distribución del financiamiento público y prerrogativas a que tienen derecho los candidatos independientes, en su conjunto, serán considerados como un partido político de nuevo registro.*
 
 ###### Artículo 303.
 
@@ -7773,15 +7781,15 @@ En el supuesto de que un sólo candidato obtenga su registro para cualquiera de 
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 303. El monto que le correspondería a un partido de nuevo registro, se distribuirá entre todos las y los candidatos independientes de la siguiente manera:
+*Artículo 303. El monto que le correspondería a un partido de nuevo registro, se distribuirá entre todos las y los candidatos independientes de la siguiente manera:*
 
-a) Un 33.3% que se distribuirá de manera igualitaria entre todos las y los Candidatos Independientes al cargo de Gobernadora o Gobernador;
+*a) Un 33.3% que se distribuirá de manera igualitaria entre todos las y los Candidatos Independientes al cargo de Gobernadora o Gobernador;*
 
-b) Un 33.3% que se distribuirá de manera igualitaria entre todas las fórmulas de candidatas o candidatos independientes al cargo de Diputada o Diputado de mayoría relativa, y
+*b) Un 33.3% que se distribuirá de manera igualitaria entre todas las fórmulas de candidatas o candidatos independientes al cargo de Diputada o Diputado de mayoría relativa, y*
 
-c) Un 33.3% que se distribuirá de manera igualitaria entre todas las planillas de candidatas y candidatos independientes al cargo de Presidenta o Presidente Municipal, Síndica o Síndico.
+*c) Un 33.3% que se distribuirá de manera igualitaria entre todas las planillas de candidatas y candidatos independientes al cargo de Presidenta o Presidente Municipal, Síndica o Síndico.*
 
-En el supuesto de que un sólo candidata o candidato obtenga su registro para cualquiera de los cargos antes mencionados, no podrá recibir financiamiento que exceda del 50% de los montos referidos en los incisos anteriores.
+*En el supuesto de que un sólo candidata o candidato obtenga su registro para cualquiera de los cargos antes mencionados, no podrá recibir financiamiento que exceda del 50% de los montos referidos en los incisos anteriores.*
 
 ###### Artículo 304.
 
@@ -7791,7 +7799,7 @@ Los candidatos deberán nombrar una persona encargada del manejo de los recursos
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 304. Las y los candidatos deberán nombrar una persona encargada del manejo de los recursos financieros y administración de los recursos generales y de campaña, así como de la presentación de los informes a que se refiere la legislación aplicable.
+*Artículo 304. Las y los candidatos deberán nombrar una persona encargada del manejo de los recursos financieros y administración de los recursos generales y de campaña, así como de la presentación de los informes a que se refiere la legislación aplicable.*
 
 ###### Artículo 305.
 
@@ -7801,7 +7809,7 @@ Los candidatos independientes deberán reembolsar al Instituto Morelense el mont
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 305. Las y los candidatos independientes deberán reembolsar al Instituto Morelense el monto del financiamiento público no erogado.
+*Artículo 305. Las y los candidatos independientes deberán reembolsar al Instituto Morelense el monto del financiamiento público no erogado.*
 
 ##### SECCIÓN SEGUNDA · DEL ACCESO A RADIO Y TELEVISIÓN
 
@@ -7813,7 +7821,7 @@ El acceso a radio y televisión de los candidatos independientes atenderá a las
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 306. El acceso a radio y televisión de las y los candidatos independientes atenderá a las reglas establecidas en la normatividad aplicable.
+*Artículo 306. El acceso a radio y televisión de las y los candidatos independientes atenderá a las reglas establecidas en la normatividad aplicable.*
 
 ### TÍTULO CUARTO · DE LA PROPAGANDA ELECTORAL DE LOS CANDIDATOS INDEPENDIENTES
 
@@ -7827,7 +7835,7 @@ Son aplicables a los candidatos independientes, las normas sobre propaganda elec
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 307. Son aplicables a las y los candidatos independientes, las normas sobre propaganda electoral contenidas en este Código y en demás disposiciones en la materia.
+*Artículo 307. Son aplicables a las y los candidatos independientes, las normas sobre propaganda electoral contenidas en este Código y en demás disposiciones en la materia.*
 
 ###### Artículo 308.
 
@@ -7837,7 +7845,7 @@ La propaganda electoral de los candidatos independientes deberá tener el color 
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 308. La propaganda electoral de las y los candidatos independientes deberá tener el color o colores que los caractericen y diferencien de otros partidos políticos y de otros Candidatos o Candidatas Independientes, así como tener visible la leyenda: “Candidata o Candidato Independiente".
+*Artículo 308. La propaganda electoral de las y los candidatos independientes deberá tener el color o colores que los caractericen y diferencien de otros partidos políticos y de otros Candidatos o Candidatas Independientes, así como tener visible la leyenda: “Candidata o Candidato Independiente".*
 
 ### TÍTULO QUINTO · DE LA FISCALIZACIÓN
 
@@ -7859,7 +7867,7 @@ El Instituto Morelense podrá solicitar a la unidad técnica de fiscalización d
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 310. La Unidad Técnica de Fiscalización de la Comisión de Fiscalización tendrá a su cargo la recepción y revisión integral de los informes de ingresos y egresos que presenten las y los candidatos independientes respecto del origen y monto de los recursos por cualquier modalidad de financiamiento, así como sobre su destino y aplicación.
+*Artículo 310. La Unidad Técnica de Fiscalización de la Comisión de Fiscalización tendrá a su cargo la recepción y revisión integral de los informes de ingresos y egresos que presenten las y los candidatos independientes respecto del origen y monto de los recursos por cualquier modalidad de financiamiento, así como sobre su destino y aplicación.*
 
 ...
 
@@ -7879,15 +7887,15 @@ d) Las demás que le confiera la normativa y los lineamientos aprobados por el I
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos de las referidas acciones de inconstitucionalidad fueron publicadas en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 311. ...
+*Artículo 311. ...*
 
-a) Revisar y someter a la aprobación del Consejo Estatal los informes de resultados y proyectos de resolución sobre las auditorías y verificaciones practicadas a las y los aspirantes y candidatas y candidatos independientes. Los informes especificarán las irregularidades en que hubiesen incurrido en el manejo de sus recursos; el incumplimiento de su obligación de informar sobre la aplicación de los mismos y, en su caso, propondrán las sanciones que procedan conforme a la normatividad aplicable;
+*a) Revisar y someter a la aprobación del Consejo Estatal los informes de resultados y proyectos de resolución sobre las auditorías y verificaciones practicadas a las y los aspirantes y candidatas y candidatos independientes. Los informes especificarán las irregularidades en que hubiesen incurrido en el manejo de sus recursos; el incumplimiento de su obligación de informar sobre la aplicación de los mismos y, en su caso, propondrán las sanciones que procedan conforme a la normatividad aplicable;*
 
-b) Ordenar la práctica de auditorías, directamente o a través de terceros, a las finanzas de las y los aspirantes y candidatas y candidatos independientes;
+*b) Ordenar la práctica de auditorías, directamente o a través de terceros, a las finanzas de las y los aspirantes y candidatas y candidatos independientes;*
 
-c) Ordenar visitas de verificación a las y los aspirantes y candidatas y candidatos independientes con el fin de corroborar el cumplimiento de sus obligaciones y la veracidad de sus informes, y
+*c) Ordenar visitas de verificación a las y los aspirantes y candidatas y candidatos independientes con el fin de corroborar el cumplimiento de sus obligaciones y la veracidad de sus informes, y*
 
-d) ...
+*d) ...*
 
 ###### Artículo 312.
 
@@ -7913,23 +7921,23 @@ h) Las demás conferidas por las disposiciones legales aplicables.
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 312....
+*Artículo 312....*
 
-a) Verificar conforme a los lineamientos aplicables lo relativo al registro contable de los ingresos y egresos de las y los aspirantes y a independientes, las características de la documentación comprobatoria sobre el manejo de sus recursos y los requisitos que deberán satisfacer los informes de ingresos y egresos que le presenten, de conformidad a lo establecido por la normativa;
+*a) Verificar conforme a los lineamientos aplicables lo relativo al registro contable de los ingresos y egresos de las y los aspirantes y a independientes, las características de la documentación comprobatoria sobre el manejo de sus recursos y los requisitos que deberán satisfacer los informes de ingresos y egresos que le presenten, de conformidad a lo establecido por la normativa;*
 
-b) Vigilar que los recursos de las y los aspirantes y candidatas y candidatos independientes tengan origen lícito y se apliquen estricta e invariablemente a las actividades señaladas en este Código;
+*b) Vigilar que los recursos de las y los aspirantes y candidatas y candidatos independientes tengan origen lícito y se apliquen estricta e invariablemente a las actividades señaladas en este Código;*
 
-c) Recibir y revisar los informes de ingresos y egresos, así como de gastos de los actos tendentes a recabar el apoyo ciudadano de los aspirantes y de campaña de las candidatas y candidatos independientes, así como los demás informes de ingresos y gastos establecidos por la normativa aplicable;
+*c) Recibir y revisar los informes de ingresos y egresos, así como de gastos de los actos tendentes a recabar el apoyo ciudadano de los aspirantes y de campaña de las candidatas y candidatos independientes, así como los demás informes de ingresos y gastos establecidos por la normativa aplicable;*
 
-d) ...
+*d) ...*
 
-e) Proporcionar a las y los aspirantes, candidatas y candidatos independientes la orientación, asesoría y capacitación necesarias para el cumplimiento de las obligaciones conferidas;
+*e) Proporcionar a las y los aspirantes, candidatas y candidatos independientes la orientación, asesoría y capacitación necesarias para el cumplimiento de las obligaciones conferidas;*
 
-f) ...
+*f) ...*
 
-g) Requerir a las personas físicas o morales, públicas o privadas, que tengan relación con las operaciones que realicen las y los aspirantes, candidatas y candidatos independientes, la información necesaria para el cumplimiento de sus tareas respetando en todo momento las garantías del requerido. Quienes se nieguen a proporcionar la información que les sea requerida, o no la proporcionen, sin causa justificada, dentro de los plazos que se señalen, se harán acreedores a las sanciones correspondientes, y
+*g) Requerir a las personas físicas o morales, públicas o privadas, que tengan relación con las operaciones que realicen las y los aspirantes, candidatas y candidatos independientes, la información necesaria para el cumplimiento de sus tareas respetando en todo momento las garantías del requerido. Quienes se nieguen a proporcionar la información que les sea requerida, o no la proporcionen, sin causa justificada, dentro de los plazos que se señalen, se harán acreedores a las sanciones correspondientes, y*
 
-h) ...
+*h) ...*
 
 ###### Artículo 313.
 
@@ -7941,9 +7949,9 @@ Los aspirantes y candidatos independientes tendrán derecho a la confronta de lo
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 313. En el ejercicio de sus facultades, la Unidad Técnica de Fiscalización del Instituto Morelense deberá garantizar el derecho de audiencia de las y los aspirantes, candidatas y candidatos independientes con motivo de los procesos de fiscalización a que se refiere el presente Título.
+*Artículo 313. En el ejercicio de sus facultades, la Unidad Técnica de Fiscalización del Instituto Morelense deberá garantizar el derecho de audiencia de las y los aspirantes, candidatas y candidatos independientes con motivo de los procesos de fiscalización a que se refiere el presente Título.*
 
-Las y los aspirantes, candidatas y candidatos independientes tendrán derecho a la confronta de los documentos comprobatorios de sus ingresos y egresos, o de sus estados contables, contra los obtenidos o elaborados por la Unidad Técnica de Fiscalización del Instituto Morelense sobre las mismas operaciones, a fin de aclarar las discrepancias entre unos y otros.
+*Las y los aspirantes, candidatas y candidatos independientes tendrán derecho a la confronta de los documentos comprobatorios de sus ingresos y egresos, o de sus estados contables, contra los obtenidos o elaborados por la Unidad Técnica de Fiscalización del Instituto Morelense sobre las mismas operaciones, a fin de aclarar las discrepancias entre unos y otros.*
 
 ###### Artículo 314.
 
@@ -7959,7 +7967,7 @@ c) Entregarlos junto con la solicitud de registro a que se refiere este Código.
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 314. Las y los aspirantes deberán presentar ante la Unidad Técnica de Fiscalización del Instituto Morelense los informes del origen y monto de los ingresos y egresos de los gastos de los actos tendentes a obtener el apoyo ciudadano del financiamiento privado, así como su empleo y aplicación, atendiendo a las siguientes reglas:
+*Artículo 314. Las y los aspirantes deberán presentar ante la Unidad Técnica de Fiscalización del Instituto Morelense los informes del origen y monto de los ingresos y egresos de los gastos de los actos tendentes a obtener el apoyo ciudadano del financiamiento privado, así como su empleo y aplicación, atendiendo a las siguientes reglas:*
 
 ###### Artículo 315.
 
@@ -7973,7 +7981,7 @@ El procedimiento para la presentación y revisión de los informes se sujetará 
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos de las referidas acciones de inconstitucionalidad fueron publicadas en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 315. Las y los candidatos deberán presentar ante la Unidad Técnica de Fiscalización del Instituto Morelense los informes de campaña, respecto al origen y monto de los ingresos y egresos por cualquier modalidad de financiamiento, así como su empleo y aplicación, atendiendo a las reglas establecidas en la Ley General de Partidos Políticos.
+*Artículo 315. Las y los candidatos deberán presentar ante la Unidad Técnica de Fiscalización del Instituto Morelense los informes de campaña, respecto al origen y monto de los ingresos y egresos por cualquier modalidad de financiamiento, así como su empleo y aplicación, atendiendo a las reglas establecidas en la Ley General de Partidos Políticos.*
 
 ...
 
@@ -7993,9 +8001,9 @@ Se utilizará un recuadro para cada candidato independiente o fórmula de candid
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 316. Las y los candidatos independientes figurarán en la misma boleta que el Consejo Estatal apruebe para las y los candidatos de los partidos políticos o coaliciones, según la elección en la que participen.
+*Artículo 316. Las y los candidatos independientes figurarán en la misma boleta que el Consejo Estatal apruebe para las y los candidatos de los partidos políticos o coaliciones, según la elección en la que participen.*
 
-Se utilizará un recuadro para cada candidata o candidato independiente o fórmula de candidatos independientes, con el mismo tamaño y en un espacio de las mismas dimensiones que aquéllos que se destinen en la boleta a los partidos o coaliciones que participan. Estos recuadros serán colocados después de los destinados a los partidos políticos y si fueran varios candidatos o fórmulas, aparecerán en el orden en que hayan solicitado su registro correspondiente.
+*Se utilizará un recuadro para cada candidata o candidato independiente o fórmula de candidatos independientes, con el mismo tamaño y en un espacio de las mismas dimensiones que aquéllos que se destinen en la boleta a los partidos o coaliciones que participan. Estos recuadros serán colocados después de los destinados a los partidos políticos y si fueran varios candidatos o fórmulas, aparecerán en el orden en que hayan solicitado su registro correspondiente.*
 
 ###### Artículo 317.
 
@@ -8005,15 +8013,15 @@ En la boleta, en el espacio del recuadro respectivo aparecerá el nombre complet
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 317. En la boleta, en el espacio del recuadro respectivo aparecerá el nombre completo del candidato independiente o de las y los integrantes de la fórmula de candidatas y candidatos independientes, en su caso los sobrenombres y la leyenda “Candidata o Candidato independiente” o “Candidatas o Candidatos independientes” según corresponda.
+*Artículo 317. En la boleta, en el espacio del recuadro respectivo aparecerá el nombre completo del candidato independiente o de las y los integrantes de la fórmula de candidatas y candidatos independientes, en su caso los sobrenombres y la leyenda “Candidata o Candidato independiente” o “Candidatas o Candidatos independientes” según corresponda.*
 
-TÍTULO \*SÉPTIMO
+*TÍTULO SÉPTIMO*
 
-DE LA INSTRUMENTACIÓN DE
+*DE LA INSTRUMENTACIÓN DE*
 
-LOS MECANISMOS DE PARTICIPACIÓN CIUDADANA
+*LOS MECANISMOS DE PARTICIPACIÓN CIUDADANA*
 
-CAPÍTULO \*ÚNICO
+*CAPÍTULO ÚNICO*
 
 *NOTAS:*
 
@@ -8119,39 +8127,39 @@ V. En tiempos no electorales, serán procedentes los juicios que se interpongan 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el inciso c) de la fracción III por ARTÍCULO SEGUNDO dispositivo del Decreto No. 433, publicado en el Periódico Oficial “Tierra y Libertad”, número 6448 Extraordinaria, de fecha 2025/07/17. Vigencia: 2025/07/18. Antes decía: Artículo \*319. Se establecen como medios de impugnación:*
+*REFORMA VIGENTE.- Se reforma el inciso c) de la fracción III por ARTÍCULO SEGUNDO dispositivo del Decreto No. 433, publicado en el Periódico Oficial “Tierra y Libertad”, número 6448 Extraordinaria, de fecha 2025/07/17. Vigencia: 2025/07/18. Antes decía: Artículo 319. Se establecen como medios de impugnación:*
 
-I. a la II. …
+*I. a la II. …*
 
-III. …
+*III. …*
 
-a) y b) …
+*a) y b) …*
 
-c) La asignación de Diputados por el principio de representación proporcional y, por consiguiente, el otorgamiento de las constancias respectivas, por error en la aplicación de la fórmula correspondiente;
+*c) La asignación de Diputados por el principio de representación proporcional y, por consiguiente, el otorgamiento de las constancias respectivas, por error en la aplicación de la fórmula correspondiente;*
 
-d) y e) …
+*d) y e) …*
 
-IV y V. …
+*IV y V. …*
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690 Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 319. Se establecen como medios de impugnación:
+*Artículo 319. Se establecen como medios de impugnación:*
 
-I a II. ...
+*I a II. ...*
 
-III. En la etapa posterior a la jornada electoral, el recurso de inconformidad que se hará valer contra:
+*III. En la etapa posterior a la jornada electoral, el recurso de inconformidad que se hará valer contra:*
 
-a) ...
+*a) ...*
 
-b) La declaración de validez de Diputadas y Diputados por el principio de mayoría relativa y de Ayuntamientos y el otorgamiento de las constancias respectivas;
+*b) La declaración de validez de Diputadas y Diputados por el principio de mayoría relativa y de Ayuntamientos y el otorgamiento de las constancias respectivas;*
 
-c) La asignación de Diputadas y Diputados por el principio de representación proporcional y, por consiguiente, el otorgamiento de las constancias respectivas, por error en la aplicación de la fórmula correspondiente;
+*c) La asignación de Diputadas y Diputados por el principio de representación proporcional y, por consiguiente, el otorgamiento de las constancias respectivas, por error en la aplicación de la fórmula correspondiente;*
 
-d) La asignación de Regidoras y Regidores y, por consiguiente, el otorgamiento de las constancias respectivas, por error en la aplicación de la fórmula correspondiente, y
+*d) La asignación de Regidoras y Regidores y, por consiguiente, el otorgamiento de las constancias respectivas, por error en la aplicación de la fórmula correspondiente, y*
 
-e) Los cómputos para Gobernadora o Gobernador, Diputadas y Diputados al Congreso y miembros de los Ayuntamientos por error aritmético;
+*e) Los cómputos para Gobernadora o Gobernador, Diputadas y Diputados al Congreso y miembros de los Ayuntamientos por error aritmético;*
 
-IV. a V. ...
+*IV. a V. ...*
 
 #### CAPÍTULO II · DE LA COMPETENCIA
 
@@ -8205,39 +8213,39 @@ Para los efectos de lo establecido en este libro el candidato independiente tend
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 322. Serán partes en los medios de impugnación:
+*Artículo 322. Serán partes en los medios de impugnación:*
 
-I. y II.- ...
+*I. y II.- ...*
 
-III. El tercero interesado, que será el partido político que tenga un interés legítimo en la causa, derivado de un derecho incompatible con el que pretenda el actor, o en su caso la coalición, la o el ciudadano y la o el candidato;
+*III. El tercero interesado, que será el partido político que tenga un interés legítimo en la causa, derivado de un derecho incompatible con el que pretenda el actor, o en su caso la coalición, la o el ciudadano y la o el candidato;*
 
-IV.- Las y los candidatos podrán participar como coadyuvantes del partido político que los registró, en los recursos interpuestos ante los organismos electorales conforme a lo dispuesto en este Código;
+*IV.- Las y los candidatos podrán participar como coadyuvantes del partido político que los registró, en los recursos interpuestos ante los organismos electorales conforme a lo dispuesto en este Código;*
 
-V. Las y los ciudadanos quienes, en forma individual, hagan valer presuntas violaciones a sus derechos políticos electorales en los términos de este Código;
+*V. Las y los ciudadanos quienes, en forma individual, hagan valer presuntas violaciones a sus derechos políticos electorales en los términos de este Código;*
 
-VI. Las y los ciudadanos quienes, en forma individual, hagan valer presuntas violaciones a sus derechos políticos electorales en los términos de este Código, y
+*VI. Las y los ciudadanos quienes, en forma individual, hagan valer presuntas violaciones a sus derechos políticos electorales en los términos de este Código, y*
 
-VII.- Las y los candidatos y partidos políticos que tengan un interés legítimo podrán participar como terceros coadyuvantes, en los recursos interpuestos ante los órganos electorales conforme a lo dispuesto en este Código.
+*VII.- Las y los candidatos y partidos políticos que tengan un interés legítimo podrán participar como terceros coadyuvantes, en los recursos interpuestos ante los órganos electorales conforme a lo dispuesto en este Código.*
 
 ...
 
-a. a la e....
+*a. a la e....*
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: Serán partes en el procedimiento para tramitar un recurso:*
 
-I.- El actor, que será el partido político que lo interponga, debiendo observar las reglas de legitimación previstas en este código.
+*I.- El actor, que será el partido político que lo interponga, debiendo observar las reglas de legitimación previstas en este código.*
 
-II.- La autoridad, que será el organismo electoral que realice el acto o dicte la resolución que se impugna; y,
+*II.- La autoridad, que será el organismo electoral que realice el acto o dicte la resolución que se impugna; y,*
 
-III.- El tercero interesado, que será el partido político que tenga un interés legítimo en la causa, derivado de un derecho incompatible con el que pretenda el actor.
+*III.- El tercero interesado, que será el partido político que tenga un interés legítimo en la causa, derivado de un derecho incompatible con el que pretenda el actor.*
 
-IV.- Los candidatos podrán participar como coadyuvantes del partido político que los registró, en los recursos interpuestos ante los organismos electorales conforme a lo dispuesto en este código.
+*IV.- Los candidatos podrán participar como coadyuvantes del partido político que los registró, en los recursos interpuestos ante los organismos electorales conforme a lo dispuesto en este código.*
 
-V. Los ciudadanos quienes por sí mismos y en forma individual, hagan valer presuntas violaciones a sus derechos políticos electorales en los términos de este código.
+*V. Los ciudadanos quienes por sí mismos y en forma individual, hagan valer presuntas violaciones a sus derechos políticos electorales en los términos de este código.*
 
-Para los efectos de lo establecido en este libro el candidato independiente tendrá los mismos derechos y obligaciones procesales que los partidos políticos, en lo conducente.
+*Para los efectos de lo establecido en este libro el candidato independiente tendrá los mismos derechos y obligaciones procesales que los partidos políticos, en lo conducente.*
 
-DECLARACIÓN DE INVALIDEZ: Mediante resolución del Pleno de la Suprema Corte de Justicia de la Nación, con fecha 24 de agosto de 2017, dictada en la acción de inconstitucionalidad 40/2017 y sus acumuladas, 42/2017 y 43/2017, se declaró la invalidez de la porción normativa “por sí mismo y” así como de la coma posterior a la palabra “individual” del presente artículo. Sentencia en engrose y pendiente de publicación en el Diario Oficial de la Federación y el Periódico Oficial “Tierra y Libertad”.
+*DECLARACIÓN DE INVALIDEZ: Mediante resolución del Pleno de la Suprema Corte de Justicia de la Nación, con fecha 24 de agosto de 2017, dictada en la acción de inconstitucionalidad 40/2017 y sus acumuladas, 42/2017 y 43/2017, se declaró la invalidez de la porción normativa “por sí mismo y” así como de la coma posterior a la palabra “individual” del presente artículo. Sentencia en engrose y pendiente de publicación en el Diario Oficial de la Federación y el Periódico Oficial “Tierra y Libertad”.*
 
 #### CAPÍTULO IV · DE LEGITIMACIÓN Y PERSONERÍA
 
@@ -8269,11 +8277,11 @@ IV. Los candidatos independientes, a través de sus representantes legítimos, e
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 324. Para los efectos del precepto anterior, son representantes legítimos de los partidos políticos:
+*Artículo 324. Para los efectos del precepto anterior, son representantes legítimos de los partidos políticos:*
 
-I. a la III....
+*I. a la III....*
 
-IV. Las y los candidatos independientes, a través de sus representantes legítimos, entendiéndose por estos los que se encuentren acreditados ante el organismo correspondiente.
+*IV. Las y los candidatos independientes, a través de sus representantes legítimos, entendiéndose por estos los que se encuentren acreditados ante el organismo correspondiente.*
 
 #### CAPÍTULO V · DE LOS PLAZOS Y DE LOS TÉRMINOS
 
@@ -8291,13 +8299,13 @@ Los medios de impugnación interpuestos fuera del proceso electoral deberán ser
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 325. ...
+*Artículo 325. ...*
 
 ...
 
 ...
 
-Los medios de impugnación interpuestos fuera del proceso electoral deberán ser resueltos a la brevedad posible. Cuando la o el Magistrado instructor no resuelva en un plazo razonable, las partes podrán interponer excitativa de justicia ante el Presidente del Tribunal Electoral; una vez interpuesta, y en caso de ser procedente, la o el Magistrado Presidente dará vista al Magistrado Instructor para que dentro de las cuarenta y ocho horas siguientes informe al respecto.
+*Los medios de impugnación interpuestos fuera del proceso electoral deberán ser resueltos a la brevedad posible. Cuando la o el Magistrado instructor no resuelva en un plazo razonable, las partes podrán interponer excitativa de justicia ante el Presidente del Tribunal Electoral; una vez interpuesta, y en caso de ser procedente, la o el Magistrado Presidente dará vista al Magistrado Instructor para que dentro de las cuarenta y ocho horas siguientes informe al respecto.*
 
 *REFORMA VIGENTE.- Adicionado un párrafo final por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27.*
 
@@ -8413,11 +8421,11 @@ II. Que la asignación de diputados y regidores por el principio de representaci
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 333. Para el recurso de inconformidad, cuando se impugne la asignación de Diputadas, Diputados, Regidoras y Regidores por el principio de representación proporcional, son supuestos los siguientes:
+*Artículo 333. Para el recurso de inconformidad, cuando se impugne la asignación de Diputadas, Diputados, Regidoras y Regidores por el principio de representación proporcional, son supuestos los siguientes:*
 
-I. ...
+*I. ...*
 
-II. Que la asignación de Diputadas o Diputados, Regidoras y Regidores por el principio de representación proporcional resulten afectadas por las resoluciones que en su caso hubiere dictado el tribunal, o que se haya aplicado erróneamente la fórmula que para tal efecto establece este Código y la Constitución, respectivamente.
+*II. Que la asignación de Diputadas o Diputados, Regidoras y Regidores por el principio de representación proporcional resulten afectadas por las resoluciones que en su caso hubiere dictado el tribunal, o que se haya aplicado erróneamente la fórmula que para tal efecto establece este Código y la Constitución, respectivamente.*
 
 ###### Artículo 334.
 
@@ -8433,9 +8441,9 @@ Los recursos de revisión deberán resolverse con los elementos que se cuente a 
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 334. Recibido el recurso de revisión por el organismo electoral competente, la o el Secretario certificará si se cumplió con lo dispuesto en este Código respecto a los términos, y en todo caso se procederá conforme a lo establecido en el presente ordenamiento.
+*Artículo 334. Recibido el recurso de revisión por el organismo electoral competente, la o el Secretario certificará si se cumplió con lo dispuesto en este Código respecto a los términos, y en todo caso se procederá conforme a lo establecido en el presente ordenamiento.*
 
-Si el recurso debe desecharse por notoriamente improcedente o, en su caso, si se ha cumplido con todos los requisitos, la o el Secretario procederá a formular el proyecto de resolución que corresponda, mismo que será discutido en la primera sesión que se celebre después de su recepción, debiéndose dictar en la misma la resolución, que será engrosada en términos de ley.
+*Si el recurso debe desecharse por notoriamente improcedente o, en su caso, si se ha cumplido con todos los requisitos, la o el Secretario procederá a formular el proyecto de resolución que corresponda, mismo que será discutido en la primera sesión que se celebre después de su recepción, debiéndose dictar en la misma la resolución, que será engrosada en términos de ley.*
 
 ...
 
@@ -8449,7 +8457,7 @@ Recibido un recurso de apelación por el Tribunal Electoral, se seguirá en lo c
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 335. Recibido un recurso de apelación por el Tribunal Electoral, se seguirá en lo conducente el procedimiento señalado en el artículo anterior. Se substanciará el recurso integrándose el expediente y se turnará al magistrado o magistrada ponente para que se pronuncie la resolución correspondiente.
+*Artículo 335. Recibido un recurso de apelación por el Tribunal Electoral, se seguirá en lo conducente el procedimiento señalado en el artículo anterior. Se substanciará el recurso integrándose el expediente y se turnará al magistrado o magistrada ponente para que se pronuncie la resolución correspondiente.*
 
 ###### Artículo 336.
 
@@ -8479,19 +8487,19 @@ Para lo dispuesto en el inciso b) las controversias surgidas por la probable vio
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 337.- El juicio para la protección de los derechos político electorales del ciudadano, será procedente cuando:
+*Artículo 337.- El juicio para la protección de los derechos político electorales del ciudadano, será procedente cuando:*
 
-a) a c)...
+*a) a c)...*
 
-d) Considere que un acto o resolución de una autoridad es violatorio de cualquier otro de los derechos políticos electorales;
+*d) Considere que un acto o resolución de una autoridad es violatorio de cualquier otro de los derechos políticos electorales;*
 
-e) Considere que los actos o resoluciones del partido político al que está afiliado violan alguno de sus derechos político electorales, y
+*e) Considere que los actos o resoluciones del partido político al que está afiliado violan alguno de sus derechos político electorales, y*
 
-f) Considere que se actualiza algún supuesto de violencia política contra las mujeres en razón de género, en los términos establecidos en la Ley de Acceso a las Mujeres a una Vida Libre de Violencia para el Estado de Morelos.
+*f) Considere que se actualiza algún supuesto de violencia política contra las mujeres en razón de género, en los términos establecidos en la Ley de Acceso a las Mujeres a una Vida Libre de Violencia para el Estado de Morelos.*
 
-Lo dispuesto en el inciso e) será aplicable a las y los precandidatas, precandidatos, candidatas y candidatos a cargos de elección popular aun cuando no estén afiliados al partido señalado como responsable.
+*Lo dispuesto en el inciso e) será aplicable a las y los precandidatas, precandidatos, candidatas y candidatos a cargos de elección popular aun cuando no estén afiliados al partido señalado como responsable.*
 
-Asimismo, en tal supuesto la parte quejosa deberá haber agotado previamente las instancias de solución de conflictos previstas en las normas internas del partido de que se trate, salvo que los órganos partidistas competentes no estuvieren integrados e instalados con antelación a los hechos litigiosos, o dichos órganos incurran en violaciones graves de procedimiento que dejen sin defensa al quejoso.
+*Asimismo, en tal supuesto la parte quejosa deberá haber agotado previamente las instancias de solución de conflictos previstas en las normas internas del partido de que se trate, salvo que los órganos partidistas competentes no estuvieren integrados e instalados con antelación a los hechos litigiosos, o dichos órganos incurran en violaciones graves de procedimiento que dejen sin defensa al quejoso.*
 
 ...
 
@@ -8567,7 +8575,7 @@ Tendrán el carácter de terceros interesados en el juicio para la protección d
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 344. Tendrán el carácter de terceros interesados en el juicio para la protección de los derechos político electorales del ciudadano, el partido político, la coalición, el candidato o candidata o la organización política, según corresponda, con un interés legítimo en la causa derivado de un derecho incompatible con el que pretende el actor.
+*Artículo 344. Tendrán el carácter de terceros interesados en el juicio para la protección de los derechos político electorales del ciudadano, el partido político, la coalición, el candidato o candidata o la organización política, según corresponda, con un interés legítimo en la causa derivado de un derecho incompatible con el que pretende el actor.*
 
 ###### Artículo 345.
 
@@ -8643,15 +8651,15 @@ En casos extraordinarios, el Tribunal Electoral podrá diferir la resolución de
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 351. ...
+*Artículo 351. ...*
 
-I. La o el magistrado ponente presentará el caso y el sentido de su resolución, señalando las consideraciones jurídicas y los preceptos legales en que se funda;
+*I. La o el magistrado ponente presentará el caso y el sentido de su resolución, señalando las consideraciones jurídicas y los preceptos legales en que se funda;*
 
-II. ...
+*II. ...*
 
-III. Cuando la o el Presidente del Tribunal Electoral lo considere suficientemente discutido, lo someterá a votación, y
+*III. Cuando la o el Presidente del Tribunal Electoral lo considere suficientemente discutido, lo someterá a votación, y*
 
-IV. ...
+*IV. ...*
 
 ...
 
@@ -8717,7 +8725,7 @@ Cuando un recurso se considere notoriamente frívolo o su improcedencia se deriv
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 359. Cuando un recurso se considere notoriamente frívolo o su improcedencia se derive de las disposiciones de este código, la o el Secretario Ejecutivo del Instituto Morelense, la o el Secretario General del Tribunal Electoral, según sea el caso, dará cuenta del mismo a dicho organismo o al Pleno del Tribunal Electoral para que resuelvan lo conducente.
+*Artículo 359. Cuando un recurso se considere notoriamente frívolo o su improcedencia se derive de las disposiciones de este código, la o el Secretario Ejecutivo del Instituto Morelense, la o el Secretario General del Tribunal Electoral, según sea el caso, dará cuenta del mismo a dicho organismo o al Pleno del Tribunal Electoral para que resuelvan lo conducente.*
 
 ###### Artículo 360.
 
@@ -8885,7 +8893,7 @@ El Pleno, en sesión pública, resolverá el asunto en un plazo de veinticuatro 
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 373. Encontrándose debidamente integrado el expediente del procedimiento especial sancionador respectivo, la o el magistrado ponente, dentro de las cuarenta y ocho horas siguientes contadas a partir de su turno para resolver, deberá poner a consideración del pleno del Tribunal Electoral el proyecto de sentencia.
+*Artículo 373. Encontrándose debidamente integrado el expediente del procedimiento especial sancionador respectivo, la o el magistrado ponente, dentro de las cuarenta y ocho horas siguientes contadas a partir de su turno para resolver, deberá poner a consideración del pleno del Tribunal Electoral el proyecto de sentencia.*
 
 ...
 
@@ -8983,37 +8991,37 @@ e) Cuando los candidatos a Presidente Municipal y Síndico que hayan obtenido la
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 377. Solo podrá declararse la nulidad de una elección en el caso de Gobernadora o Gobernador, y los electos por el principio de mayoría relativa, en un distrito uninominal o municipio, cuando las causas que se invoquen hayan sido plenamente acreditadas y se demuestre que las mismas son determinantes para el resultado de la elección correspondiente.
+*Artículo 377. Solo podrá declararse la nulidad de una elección en el caso de Gobernadora o Gobernador, y los electos por el principio de mayoría relativa, en un distrito uninominal o municipio, cuando las causas que se invoquen hayan sido plenamente acreditadas y se demuestre que las mismas son determinantes para el resultado de la elección correspondiente.*
 
-I. Son causas de nulidad de una elección de Gobernadora o Gobernador, cualquiera de las siguientes:
+*I. Son causas de nulidad de una elección de Gobernadora o Gobernador, cualquiera de las siguientes:*
 
-a) Cuando el candidato a Gobernadora o Gobernador que haya obtenido la mayoría de votos en la elección no reúna los requisitos de elegibilidad establecidos en la Constitución Federal, la Constitución y los señalados en este Código;
+*a) Cuando el candidato a Gobernadora o Gobernador que haya obtenido la mayoría de votos en la elección no reúna los requisitos de elegibilidad establecidos en la Constitución Federal, la Constitución y los señalados en este Código;*
 
-b) y c) ...
+*b) y c) ...*
 
-d) Cuando el candidato a Gobernadora o Gobernador que haya obtenido la mayoría de votos en la elección y se acredite que recibió recursos de delincuencia organizada, o
+*d) Cuando el candidato a Gobernadora o Gobernador que haya obtenido la mayoría de votos en la elección y se acredite que recibió recursos de delincuencia organizada, o*
 
-e) Cuando el candidato a Gobernadora o Gobernador que haya obtenido la mayoría de votos en la elección, viole y rebase el tope de campaña en más de un diez por ciento;
+*e) Cuando el candidato a Gobernadora o Gobernador que haya obtenido la mayoría de votos en la elección, viole y rebase el tope de campaña en más de un diez por ciento;*
 
-II. Son causas de nulidad de una elección de Diputada o Diputado de mayoría relativa en un distrito electoral uninominal, cualquiera de las siguientes:
+*II. Son causas de nulidad de una elección de Diputada o Diputado de mayoría relativa en un distrito electoral uninominal, cualquiera de las siguientes:*
 
-a) Cuando los integrantes de la fórmula de candidatas o candidatos que hubieren obtenido constancia de mayoría no reúnan los requisitos de elegibilidad establecidos en la Constitución y no satisfagan los requisitos señalados en este Código. En este caso, la nulidad afectará a la elección, únicamente por lo que hace a las y los candidatos que resultaren inelegibles;
+*a) Cuando los integrantes de la fórmula de candidatas o candidatos que hubieren obtenido constancia de mayoría no reúnan los requisitos de elegibilidad establecidos en la Constitución y no satisfagan los requisitos señalados en este Código. En este caso, la nulidad afectará a la elección, únicamente por lo que hace a las y los candidatos que resultaren inelegibles;*
 
-b) y c) ...
+*b) y c) ...*
 
-d) Cuando la candidata a Diputada o candidato Diputado de mayoría relativa que haya obtenido la mayoría de votos en la elección y se acredite que recibió recursos de delincuencia organizada, o
+*d) Cuando la candidata a Diputada o candidato Diputado de mayoría relativa que haya obtenido la mayoría de votos en la elección y se acredite que recibió recursos de delincuencia organizada, o*
 
-e) Cuando la candidata a Diputada o candidato Diputado de mayoría relativa que haya obtenido la mayoría de votos en la elección, viole y rebase el tope de campaña en más de un diez por ciento;
+*e) Cuando la candidata a Diputada o candidato Diputado de mayoría relativa que haya obtenido la mayoría de votos en la elección, viole y rebase el tope de campaña en más de un diez por ciento;*
 
-III. Son causas de nulidad de una elección de un Ayuntamiento, cualquiera de las siguientes:
+*III. Son causas de nulidad de una elección de un Ayuntamiento, cualquiera de las siguientes:*
 
-a) Cuando la candidata a Presidenta o candidato a Presidente Municipal, la o el Síndico y los integrantes de la planilla que hubieren obtenido constancia de mayoría no reúnan los requisitos de elegibilidad establecidos en la Constitución y no satisfagan los requisitos señalados en este Código. En este caso, la nulidad afectará, únicamente a los integrantes de la planilla que resultaren inelegible;
+*a) Cuando la candidata a Presidenta o candidato a Presidente Municipal, la o el Síndico y los integrantes de la planilla que hubieren obtenido constancia de mayoría no reúnan los requisitos de elegibilidad establecidos en la Constitución y no satisfagan los requisitos señalados en este Código. En este caso, la nulidad afectará, únicamente a los integrantes de la planilla que resultaren inelegible;*
 
-b) y c) ...
+*b) y c) ...*
 
-d) Cuando la candidata a Presidenta o candidato a Presidente Municipal, Síndica o Síndico que hayan obtenido la mayoría de votos en la elección y se acredite que recibió recursos de delincuencia organizada, o
+*d) Cuando la candidata a Presidenta o candidato a Presidente Municipal, Síndica o Síndico que hayan obtenido la mayoría de votos en la elección y se acredite que recibió recursos de delincuencia organizada, o*
 
-e) Cuando la candidata a Presidenta o candidato a Presidente Municipal, Síndica o Síndico que hayan obtenido la mayoría de votos en la elección, violen y rebasen el tope de campaña en más de un diez por ciento.
+*e) Cuando la candidata a Presidenta o candidato a Presidente Municipal, Síndica o Síndico que hayan obtenido la mayoría de votos en la elección, violen y rebasen el tope de campaña en más de un diez por ciento.*
 
 ###### Artículo 378.
 
@@ -9043,13 +9051,13 @@ d) El candidato ganador, utilice recursos públicos o se destinen programas soci
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 378. El Tribunal Electoral podrá declarar la nulidad de una elección de Gobernadora o Gobernador, de Diputada o Diputado de mayoría relativa en un distrito electoral o de un Ayuntamiento en un municipio, cuando:
+*Artículo 378. El Tribunal Electoral podrá declarar la nulidad de una elección de Gobernadora o Gobernador, de Diputada o Diputado de mayoría relativa en un distrito electoral o de un Ayuntamiento en un municipio, cuando:*
 
-a) y b) ...
+*a) y b) ...*
 
-c) La o el candidato ganador sobrepase los topes de gastos de campaña en la elección que corresponda y tal determinación se realice por la autoridad electoral, en términos de lo previsto en este Código, o
+*c) La o el candidato ganador sobrepase los topes de gastos de campaña en la elección que corresponda y tal determinación se realice por la autoridad electoral, en términos de lo previsto en este Código, o*
 
-d) La o el candidato ganador, utilice recursos públicos o se destinen programas sociales de cualquier nivel de gobierno para favorecerlo.
+*d) La o el candidato ganador, utilice recursos públicos o se destinen programas sociales de cualquier nivel de gobierno para favorecerlo.*
 
 #### CAPÍTULO II · DE LA DECLARACIÓN DE NULIDAD Y SUS EFECTOS
 
@@ -9069,9 +9077,9 @@ En el caso de la declaración de inelegibilidad de un candidato electo por el pr
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 380. Tratándose de la inelegibilidad de candidatos o candidatas por el principio de representación proporcional, tomará el lugar del declarado no elegible el que le siga en la lista correspondiente al mismo partido. Cuando dicha lista se agote o no exista, el que sea designado por el propio partido político, este derecho podrá ejercitarse dentro de la etapa preparatoria del proceso electoral.
+*Artículo 380. Tratándose de la inelegibilidad de candidatos o candidatas por el principio de representación proporcional, tomará el lugar del declarado no elegible el que le siga en la lista correspondiente al mismo partido. Cuando dicha lista se agote o no exista, el que sea designado por el propio partido político, este derecho podrá ejercitarse dentro de la etapa preparatoria del proceso electoral.*
 
-En el caso de la declaración de inelegibilidad de un candidato o candidata electo por el principio de mayoría relativa, tomará el lugar del declarado no elegible quien fuera su suplente en la fórmula.
+*En el caso de la declaración de inelegibilidad de un candidato o candidata electo por el principio de mayoría relativa, tomará el lugar del declarado no elegible quien fuera su suplente en la fórmula.*
 
 ## LIBRO OCTAVO · DE LOS REGÍMENES SANCIONADOR ELECTORAL Y DISCIPLINARIO INTERNO
 
@@ -9139,27 +9147,27 @@ XI. Los demás sujetos obligados en los términos del presente Código.
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 383. Son sujetos de responsabilidad por infracciones cometidas a las disposiciones electorales contenidas en este Código:
+*Artículo 383. Son sujetos de responsabilidad por infracciones cometidas a las disposiciones electorales contenidas en este Código:*
 
-I. ...
+*I. ...*
 
-II. Las y los aspirantes, precandidatos, precandidatas, candidatas y candidatos a cargos de elección popular;
+*II. Las y los aspirantes, precandidatos, precandidatas, candidatas y candidatos a cargos de elección popular;*
 
-III. Las y los ciudadanos y ciudadanas, o cualquier persona física o moral;
+*III. Las y los ciudadanos y ciudadanas, o cualquier persona física o moral;*
 
-IV. Las y los observadores electorales o las organizaciones de observadores electorales;
+*IV. Las y los observadores electorales o las organizaciones de observadores electorales;*
 
-V. ...
+*V. ...*
 
-VI. Las y los notarios públicos;
+*VI. Las y los notarios públicos;*
 
-VII. las y los extranjeros;
+*VII. las y los extranjeros;*
 
-VIII. a la XI. ...
+*VIII. a la XI. ...*
 
-Cuando alguno de los sujetos señalados en este artículo sea responsable de las conductas relacionadas por violencia política contra las mujeres en razón de género, contenidas en el artículo 383 Bis, así como en la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, será sancionado en términos de lo dispuesto en este capítulo según corresponda de acuerdo con lo dispuesto en los artículos 384 al 400.
+*Cuando alguno de los sujetos señalados en este artículo sea responsable de las conductas relacionadas por violencia política contra las mujeres en razón de género, contenidas en el artículo 383 Bis, así como en la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, será sancionado en términos de lo dispuesto en este capítulo según corresponda de acuerdo con lo dispuesto en los artículos 384 al 400.*
 
-Las quejas o denuncias por violencia política contra las mujeres en razón de género, se sustanciarán a través del Procedimiento Especial Sancionador.
+*Las quejas o denuncias por violencia política contra las mujeres en razón de género, se sustanciarán a través del Procedimiento Especial Sancionador.*
 
 *NOTAS:*
 
@@ -9219,15 +9227,15 @@ XV. La comisión de cualquier otra falta de las previstas en este Código.
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 384. Constituyen infracciones de los partidos políticos, dirigentes y militantes, al presente Código:
+*Artículo 384. Constituyen infracciones de los partidos políticos, dirigentes y militantes, al presente Código:*
 
-I. a la XIV. …
+*I. a la XIV. …*
 
-XV. El ejercer violencia política contra las mujeres en razón de género;
+*XV. El ejercer violencia política contra las mujeres en razón de género;*
 
-XVI. El incumplimiento a las obligaciones para prevenir, atender y erradicar la violencia política contra las mujeres en razón de género, y
+*XVI. El incumplimiento a las obligaciones para prevenir, atender y erradicar la violencia política contra las mujeres en razón de género, y*
 
-XVII.- La comisión de cualquier otra falta de las previstas en este Código.
+*XVII.- La comisión de cualquier otra falta de las previstas en este Código.*
 
 *REFORMA VIGENTE.- Se adicionada la fracción X, recorriéndose en su orden las subsecuentes, por artículo primero del Decreto No. 1806 publicado en el Periódico Oficial “Tierra y Libertad” No. 5488 de fecha 2017/04/12. Vigencia 2017/04/13.*
 
@@ -9255,15 +9263,15 @@ VIII. El incumplimiento de cualquiera de las disposiciones contenidas en este C�
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 385. Constituyen infracciones de los precandidatos o candidatos a cargos de elección popular al presente Código:
+*Artículo 385. Constituyen infracciones de los precandidatos o candidatos a cargos de elección popular al presente Código:*
 
-I. a la VI….
+*I. a la VI….*
 
-VII. Exceder el tope de gastos de precampaña o campaña establecido en este Código;
+*VII. Exceder el tope de gastos de precampaña o campaña establecido en este Código;*
 
-VIII.- Ejercer violencia política contra las mujeres en razón de género, y
+*VIII.- Ejercer violencia política contra las mujeres en razón de género, y*
 
-IX. El incumplimiento de cualquiera de las disposiciones contenidas en este Código.
+*IX. El incumplimiento de cualquiera de las disposiciones contenidas en este Código.*
 
 *REFORMA VIGENTE.- Se adicionada la fracción VI, recorriéndose en su orden las subsecuentes, por artículo primero del Decreto No. 1806 publicado en el Periódico Oficial “Tierra y Libertad” No. 5488 de fecha 2017/04/12. Vigencia 2017/04/13.*
 
@@ -9307,15 +9315,15 @@ o) El incumplimiento de cualquiera de las disposiciones contenidas en este Códi
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 386. Constituyen infracciones de los aspirantes y candidatos y candidatas independientes a cargos de elección popular al presente Código:
+*Artículo 386. Constituyen infracciones de los aspirantes y candidatos y candidatas independientes a cargos de elección popular al presente Código:*
 
-a) a n) ...
+*a) a n) ...*
 
-ñ) La omisión o el incumplimiento de la obligación de proporcionar en tiempo y forma, la información que les sea solicitada por los órganos del Instituto Morelense;
+*ñ) La omisión o el incumplimiento de la obligación de proporcionar en tiempo y forma, la información que les sea solicitada por los órganos del Instituto Morelense;*
 
-o) Ejercer violencia política en razón de género, y
+*o) Ejercer violencia política en razón de género, y*
 
-p) El incumplimiento de cualquiera de las disposiciones contenidas en este Código y demás disposiciones aplicables.
+*p) El incumplimiento de cualquiera de las disposiciones contenidas en este Código y demás disposiciones aplicables.*
 
 *REFORMA VIGENTE.- Se adiciona el inciso n), recorriéndose en su orden los subsecuentes, por artículo primero del Decreto No. 1806 publicado en el Periódico Oficial “Tierra y Libertad” No. 5488 de fecha 2017/04/12. Vigencia 2017/04/13.*
 
@@ -9335,15 +9343,15 @@ e) El incumplimiento de cualquiera de las disposiciones contenidas en este Códi
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 387. Constituyen infracciones de los ciudadanos y ciudadanas de los dirigentes y afiliados a partidos políticos, o en su caso de cualquier persona física o moral, al presente Código:
+*Artículo 387. Constituyen infracciones de los ciudadanos y ciudadanas de los dirigentes y afiliados a partidos políticos, o en su caso de cualquier persona física o moral, al presente Código:*
 
-a) a la b) ...
+*a) a la b) ...*
 
-c) La promoción de denuncias frívolas. Para tales efectos, se entenderá como denuncia frívola aquélla que se promueva respecto a hechos que no se encuentren soportados en ningún medio de prueba o que no puedan actualizar el supuesto jurídico específico en que se sustente la queja o denuncia;
+*c) La promoción de denuncias frívolas. Para tales efectos, se entenderá como denuncia frívola aquélla que se promueva respecto a hechos que no se encuentren soportados en ningún medio de prueba o que no puedan actualizar el supuesto jurídico específico en que se sustente la queja o denuncia;*
 
-d) Ejercer violencia política contra las mujeres en razón de género, y
+*d) Ejercer violencia política contra las mujeres en razón de género, y*
 
-e) El incumplimiento de cualquiera de las disposiciones contenidas en este Código.
+*e) El incumplimiento de cualquiera de las disposiciones contenidas en este Código.*
 
 ###### Artículo 388.
 
@@ -9369,17 +9377,17 @@ VI. El incumplimiento de las disposiciones de carácter local contenidas en la L
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 389. Constituyen infracciones al presente código de las autoridades o los servidores públicos, según sea el caso, de cualquiera de los Poderes del Estado, órganos de gobierno municipales, órganos autónomos, organismos públicos descentralizados y cualquier otro ente público:
+*Artículo 389. Constituyen infracciones al presente código de las autoridades o los servidores públicos, según sea el caso, de cualquiera de los Poderes del Estado, órganos de gobierno municipales, órganos autónomos, organismos públicos descentralizados y cualquier otro ente público:*
 
-I a la IV. …
+*I a la IV. …*
 
-V. Durante los procesos electorales, la difusión de propaganda, en cualquier medio de comunicación social, que contravenga lo dispuesto por el párrafo octavo del artículo 134 de la Constitución Política de los Estados Unidos Mexicanos;
+*V. Durante los procesos electorales, la difusión de propaganda, en cualquier medio de comunicación social, que contravenga lo dispuesto por el párrafo octavo del artículo 134 de la Constitución Política de los Estados Unidos Mexicanos;*
 
-VI. El incumplimiento de las disposiciones de carácter local contenidas en la Ley General de Instituciones y Procedimientos Electorales y las contenidas en este Código;
+*VI. El incumplimiento de las disposiciones de carácter local contenidas en la Ley General de Instituciones y Procedimientos Electorales y las contenidas en este Código;*
 
-VII. Cualquier acción, tolerancia u omisión, que, basada en elementos de género, tengan por objeto o resultado menoscabar, anular, obstaculizar o restringir el reconocimiento, goce o ejercicio de los derechos político electorales o de las prerrogativas inherentes a un cargo público, y
+*VII. Cualquier acción, tolerancia u omisión, que, basada en elementos de género, tengan por objeto o resultado menoscabar, anular, obstaculizar o restringir el reconocimiento, goce o ejercicio de los derechos político electorales o de las prerrogativas inherentes a un cargo público, y*
 
-VIII. Menoscabar, limitar o impedir el ejercicio de derechos políticos electorales de las mujeres o incurrir en actos u omisiones constitutivos de violencia política contra las mujeres en razón de género, en los términos de este Código y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos.
+*VIII. Menoscabar, limitar o impedir el ejercicio de derechos políticos electorales de las mujeres o incurrir en actos u omisiones constitutivos de violencia política contra las mujeres en razón de género, en los términos de este Código y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos.*
 
 ###### Artículo 390.
 
@@ -9497,67 +9505,67 @@ d) Con la orden del retiro inmediato de la propaganda gubernamental que se publi
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 395. Las infracciones señaladas en los artículos anteriores serán sancionadas conforme a lo siguiente:
+*Artículo 395. Las infracciones señaladas en los artículos anteriores serán sancionadas conforme a lo siguiente:*
 
-I.-...
+*I.-...*
 
-a)...
+*a)...*
 
-b)...
+*b)...*
 
-c) En los casos de graves y reiteradas conductas violatorias de la Constitución y de este Código, especialmente en cuanto a sus obligaciones en materia de origen y destino de sus recursos, así como las relacionadas con el incumplimiento de las obligaciones para prevenir, atender y erradicar la violencia política contra las mujeres en razón de género, con la cancelación de su registro como partido político estatal, y
+*c) En los casos de graves y reiteradas conductas violatorias de la Constitución y de este Código, especialmente en cuanto a sus obligaciones en materia de origen y destino de sus recursos, así como las relacionadas con el incumplimiento de las obligaciones para prevenir, atender y erradicar la violencia política contra las mujeres en razón de género, con la cancelación de su registro como partido político estatal, y*
 
-d) Tratándose de infracciones relacionadas con el incumplimiento de las obligaciones para prevenir, atender y erradicar la violencia política contra las mujeres en razón de género, según la gravedad de la falta, podrá sancionarse con la reducción de hasta el 50% de las ministraciones del financiamiento público que les corresponda, por el periodo que señale la resolución.
+*d) Tratándose de infracciones relacionadas con el incumplimiento de las obligaciones para prevenir, atender y erradicar la violencia política contra las mujeres en razón de género, según la gravedad de la falta, podrá sancionarse con la reducción de hasta el 50% de las ministraciones del financiamiento público que les corresponda, por el periodo que señale la resolución.*
 
-II a V...
+*II a V...*
 
-VI. ...
+*VI. ...*
 
-a) ...
+*a) ...*
 
-b) Con multa de cincuenta hasta quinientas veces el valor de la Unidad de Medida y Actualización, según la gravedad de la falta;
+*b) Con multa de cincuenta hasta quinientas veces el valor de la Unidad de Medida y Actualización, según la gravedad de la falta;*
 
-c) Con la cancelación del procedimiento tendente a obtener el registro como partido político;
+*c) Con la cancelación del procedimiento tendente a obtener el registro como partido político;*
 
-d) Según la gravedad de la falta, la autoridad electoral competente, podrá restringir el registro como agrupación política.
+*d) Según la gravedad de la falta, la autoridad electoral competente, podrá restringir el registro como agrupación política.*
 
-VII. ...
+*VII. ...*
 
-VIII. ...
+*VIII. ...*
 
-a) Con apercibimiento;
+*a) Con apercibimiento;*
 
-b) Con amonestación pública;
+*b) Con amonestación pública;*
 
-c) Con multa de mil hasta cinco mil veces el valor de la Unidad de Medida y Actualización, según la gravedad de la falta;
+*c) Con multa de mil hasta cinco mil veces el valor de la Unidad de Medida y Actualización, según la gravedad de la falta;*
 
-d) Con la solicitud de la inhabilitación a través del órgano correspondiente, tratándose de una causa grave;
+*d) Con la solicitud de la inhabilitación a través del órgano correspondiente, tratándose de una causa grave;*
 
-e) Con la orden del retiro inmediato de la propaganda gubernamental que se publique durante los noventa días previos al día de la jornada electoral inclusive, o la que vulnere lo establecido en el artículo 134 de la Constitución Política de los Estados Unidos Mexicanos; y.
+*e) Con la orden del retiro inmediato de la propaganda gubernamental que se publique durante los noventa días previos al día de la jornada electoral inclusive, o la que vulnere lo establecido en el artículo 134 de la Constitución Política de los Estados Unidos Mexicanos; y.*
 
-f) Auxilio de la fuerza pública.
+*f) Auxilio de la fuerza pública.*
 
 *REFORMA VIGENTE.- Reformados el inciso b) de la fracción I, el inciso b) de la fracción II, el inciso b) de la fracción III, los incisos b), c) y d) de la fracción IV, el inciso c) de la fracción V, el inciso b) de la fracción VII y el inciso b) de la fracción VIII, por artículo primero del Decreto No. 1962, publicado en el Periódico Oficial “Tierra y Libertad” No. 5498 de fecha 2017/05/26. Vigencia 2017/05/27. Antes decía: b) Con multa de cien hasta cinco mil días de salario mínimo general vigente para el Estado, según la gravedad de la falta. En los casos de infracción a lo dispuesto en materia de topes a los gastos de campaña, o a los límites aplicables en materia de donativos o aportaciones de simpatizantes, o de los candidatos para sus propias campañas, con un tanto igual al del monto ejercido en exceso. En caso de reincidencia, la sanción será de hasta el doble de lo anterior.*
 
-Según la gravedad de la falta, con la reducción de hasta el 50 % de las ministraciones del financiamiento público, que les corresponda, por el período que señale la reducción, y
+*Según la gravedad de la falta, con la reducción de hasta el 50 % de las ministraciones del financiamiento público, que les corresponda, por el período que señale la reducción, y*
 
-b) Con multas de 50 a 2500 veces el salario mínimo general vigente en el Estado, según la gravedad de la falta, y
+*b) Con multas de 50 a 2500 veces el salario mínimo general vigente en el Estado, según la gravedad de la falta, y*
 
-b) Con multa de 25 a 1250 días de salario mínimo general vigente para el estado de Morelos;
+*b) Con multa de 25 a 1250 días de salario mínimo general vigente para el estado de Morelos;*
 
-b) Cuando sea delegada la fiscalización de los ingresos y egresos de los partidos políticos, al Organismo Público Electoral de More-los, con multa de cien hasta quinientos días de salario mínimo general vigente para el estado; en el caso de aportaciones que violen la normatividad;
+*b) Cuando sea delegada la fiscalización de los ingresos y egresos de los partidos políticos, al Organismo Público Electoral de More-los, con multa de cien hasta quinientos días de salario mínimo general vigente para el estado; en el caso de aportaciones que violen la normatividad;*
 
-c) Respecto de las personas morales por las conductas señaladas en la fracción anterior: con multa de mil hasta diez mil días de salario mínimo general vigente para el estado, en el caso de aportaciones que violen lo dispuesto en este Código, y
+*c) Respecto de las personas morales por las conductas señaladas en la fracción anterior: con multa de mil hasta diez mil días de salario mínimo general vigente para el estado, en el caso de aportaciones que violen lo dispuesto en este Código, y*
 
-d) Respecto de los ciudadanos, de los dirigentes y afiliados a los partidos políticos, o cualquier persona física o moral, con amonestación pública y, en caso de reincidencia, con multa de hasta dos mil días de salario mínimo general vigente en el Estado, en el caso de que promuevan una denuncia frívola. Para la individualización de las sanciones a que se refiere esta fracción, la autoridad electoral deberá tomar en cuenta la gravedad de la responsabilidad en que se incurra y la conveniencia de suprimir la práctica en atención al bien jurídico tutelado, o las que se dicten con base en él; las circunstancias de modo, tiempo y lugar de la infracción; las condiciones socioeconómicas del infractor; las condiciones externas y los medios de ejecución; la reincidencia en el incumplimiento de obligaciones y, en su caso, el monto del beneficio, lucro, daño o perjuicio derivado del incumplimiento de obligaciones;
+*d) Respecto de los ciudadanos, de los dirigentes y afiliados a los partidos políticos, o cualquier persona física o moral, con amonestación pública y, en caso de reincidencia, con multa de hasta dos mil días de salario mínimo general vigente en el Estado, en el caso de que promuevan una denuncia frívola. Para la individualización de las sanciones a que se refiere esta fracción, la autoridad electoral deberá tomar en cuenta la gravedad de la responsabilidad en que se incurra y la conveniencia de suprimir la práctica en atención al bien jurídico tutelado, o las que se dicten con base en él; las circunstancias de modo, tiempo y lugar de la infracción; las condiciones socioeconómicas del infractor; las condiciones externas y los medios de ejecución; la reincidencia en el incumplimiento de obligaciones y, en su caso, el monto del beneficio, lucro, daño o perjuicio derivado del incumplimiento de obligaciones;*
 
-c) Con multa de cincuenta hasta quinientos días de salario mínimo general vigente para el estado, tratándose de las organizaciones a las que pertenezcan los observadores electorales.
+*c) Con multa de cincuenta hasta quinientos días de salario mínimo general vigente para el estado, tratándose de las organizaciones a las que pertenezcan los observadores electorales.*
 
-b) Con multa de cincuenta hasta quinientos días de salario mínimo general vigente en el Estado, según la gravedad de la falta, y
+*b) Con multa de cincuenta hasta quinientos días de salario mínimo general vigente en el Estado, según la gravedad de la falta, y*
 
-b) Con multa de mil hasta cinco mil días de salario mínimo general vigente para el Estado, según la gravedad de la falta; y
+*b) Con multa de mil hasta cinco mil días de salario mínimo general vigente para el Estado, según la gravedad de la falta; y*
 
-b) Con multa de mil hasta cinco mil días de salario mínimo vigente para el estado, según la gravedad de la falta;
+*b) Con multa de mil hasta cinco mil días de salario mínimo vigente para el estado, según la gravedad de la falta;*
 
 ###### Artículo 396.
 
@@ -9721,7 +9729,7 @@ Para los efectos del presente Capítulo, serán considerados como servidores pú
 
 DECLARACIÓN DE INVALIDEZ.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas del Código, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:
 
-Artículo 401. Para los efectos del presente Capítulo, serán considerados como servidores públicos electorales la o el Consejero Presidente, las y los Consejeros Electorales del Instituto Morelense, las y los magistrados del Tribunal Electoral y, en general, todo aquel que desempeñe un cargo, comisión o empleo en el Instituto Morelense y en el Tribunal Electoral, quienes serán responsables por los actos u omisiones en que incurran en el desempeño de sus respectivas funciones.
+*Artículo 401. Para los efectos del presente Capítulo, serán considerados como servidores públicos electorales la o el Consejero Presidente, las y los Consejeros Electorales del Instituto Morelense, las y los magistrados del Tribunal Electoral y, en general, todo aquel que desempeñe un cargo, comisión o empleo en el Instituto Morelense y en el Tribunal Electoral, quienes serán responsables por los actos u omisiones en que incurran en el desempeño de sus respectivas funciones.*
 
 ###### Artículo 402.
 

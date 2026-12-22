@@ -3,9 +3,10 @@ title: Ley de Prestaciones de Seguridad Social de las Instituciones Policiales y
 slug: morelos_ley_de_prestaciones_de_seguridad_social_de_las_instituciones_policiales_y_de_pro_2dfa6057
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-30'
+last_reform: '2015-03-04'
 articles: 36
 source: https://marcojuridico.morelos.gob.mx/documentos/2802/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
 audit: publicado
@@ -452,8 +453,6 @@ DÉCIMO. Las Instituciones Obligadas Estatales y Municipales, elaborarán los pa
 DÉCIMO PRIMERO. Para todo lo no contemplado en la presente Ley en materia de pensiones, se estará en la observación supletoria de la Ley del Servicio Civil del Estado de Morelos.
 
 DÉCIMO SEGUNDO. Remítase al Poder Ejecutivo del Estado de Morelos, para los efectos de su promulgación, refrendo y promulgación en términos de los artículos 44 y 70, fracción XVII, de la Constitución Política del Estado Libre y Soberano de Morelos
-
-.
 
 Recinto Legislativo a los once días del mes de diciembre de dos mil trece.
 

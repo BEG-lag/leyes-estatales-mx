@@ -254,11 +254,11 @@ XVIII. Propiciar que las acciones de vivienda constituyan un factor de sustentab
 
 *ADICIONADA, P.O. EDICIÓN No. 11 DE FECHA MARTES 07 DE FEBRERO DE 2023*
 
-XIX. Promover que los proyectos urbanos, de infraestructura y arquitectónicos de vivienda, así́ como sus procesos productivos y la utilización de materiales se adecúen a los rasgos culturales y locales para procurar su identidad y diversidad;
+XIX. Promover que los proyectos urbanos, de infraestructura y arquitectónicos de vivienda, así como sus procesos productivos y la utilización de materiales se adecúen a los rasgos culturales y locales para procurar su identidad y diversidad;
 
 *ADICIONADA, P.O. EDICIÓN No. 11 DE FECHA MARTES 07 DE FEBRERO DE 2023*
 
-XX. Promover una distribución digna y atención equilibrada de las acciones de vivienda en todo el estado, considerando las necesidades y condiciones locales y regionales, así́ como los distintos tipos y modalidades del proceso habitacional;
+XX. Promover una distribución digna y atención equilibrada de las acciones de vivienda en todo el estado, considerando las necesidades y condiciones locales y regionales, así como los distintos tipos y modalidades del proceso habitacional;
 
 *ADICIONADA, P.O. EDICIÓN No. 11 DE FECHA MARTES 07 DE FEBRERO DE 2023*
 

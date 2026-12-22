@@ -3,7 +3,7 @@ title: Código Ambiental del Estado de Querétaro
 slug: queretaro_codigo_ambiental_del_estado_de_queretaro
 kind: codigo
 jurisdiction: Querétaro
-last_reform: '2024-01-01'
+last_reform: '2023-12-27'
 articles: 505
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Codigos/COD-ID-01.pdf
 publisher: Legislatura del Estado de Querétaro
@@ -90,7 +90,7 @@ XI. La ejecución de obras destinadas a la conservación, la protección o la ge
 
 XII. La prevención, el combate y el control de los incendios forestales; (Ref. P. O. No. 75, 31-X-22)
 
-XIII. El diagnóstico, la detección y el combate de plagas y enfermedades forestales en los términos de los acuerdos y convenios que se celebren; y (Adición P. O. No. 75, 31-X-
+XIII. El diagnóstico, la detección y el combate de plagas y enfermedades forestales en los términos de los acuerdos y convenios que se celebren; y (Adición P. O. No. 75, 31-X- 22)
 
 XIV. Las demás acciones que se requieran para cumplir los objetivos de este Ordenamiento, conforme a las normas jurídicas aplicables. (Adición P. O. No. 75, 31-X-22)
 
@@ -4134,7 +4134,7 @@ VII. Evaluación de los servicios técnicos forestales; (Ref. P. O. No. 75, 31-X
 
 VIII. Sanidad de los ecosistemas forestales; y (Adición P. O. No. 75, 31-X-22)
 
-IX. Los demás que así determine el Consejo Estatal Forestal. (Adición P. O. No. 75, 31-X-
+IX. Los demás que así determine el Consejo Estatal Forestal. (Adición P. O. No. 75, 31-X- 22)
 
 ###### Artículo 351.
 
@@ -5510,7 +5510,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉ
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO DEL ESTADO DE QUERÉTARO, A LOS VEINTIDÓS DÍAS DEL MES DE SEPTIEMBRE DEL AÑO DOS MIL VEINTIUNO.
 
-A T E N T A M E N T E QUINCUAGÉSIMA NOVENA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
+ATENTAMENTE QUINCUAGÉSIMA NOVENA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
 DIP. JORGE HERRERA MARTÍNEZ PRESIDENTE Rúbrica
 

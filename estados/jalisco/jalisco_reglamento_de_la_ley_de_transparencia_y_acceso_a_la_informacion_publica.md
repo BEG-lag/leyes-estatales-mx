@@ -3,7 +3,7 @@ title: Reglamento de la Ley de Transparencia y Acceso a la Información Pública
 slug: jalisco_reglamento_de_la_ley_de_transparencia_y_acceso_a_la_informacion_publica
 kind: reglamento
 jurisdiction: Jalisco
-last_reform: '2022-03-19'
+last_reform: '2013-08-08'
 articles: 94
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20de%20la%20Ley%20de%20Transparencia%20y%20Acceso%20a%20la%20Informaci%C3%B3n%20P%C3%BAblica-200522.docx
 publisher: H. Congreso del Estado de Jalisco

@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-01-02'
 ---
 
 # Ley de Prevención, Atención y Sanción de la Violencia Familiar para el Estado de Puebla
@@ -550,7 +551,7 @@ El recurso de reconsideración deberá resolverse dentro de los diez días sigui
 
 ## TRANSITORIOS
 
-(Del Decreto del Honorable Congreso del Estado, por el cual expide la Ley de Prevención, Atención y Sanción de la Violencia Familiar para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 6 de abril de 2001, Número 3, Tercera Sección, Tomo CCCXII). Artículo primero. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del Decreto del Honorable Congreso del Estado, por el cual expide la Ley de Prevención, Atención y Sanción de la Violencia Familiar para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 6 de abril de 2001, Número 3, Tercera Sección, Tomo CCCXII). Artículo primero. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 Artículo segundo. Se derogan todas las disposiciones que se opongan al presente ordenamiento.
 
@@ -564,7 +565,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo, publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo, publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -590,7 +591,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga diversas disposiciones de la Ley de Prevención, Atención y Sanción de la Violencia Familiar para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 2 de enero de 2024, Número 1, Segunda Sección, Tomo DLXXXV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga diversas disposiciones de la Ley de Prevención, Atención y Sanción de la Violencia Familiar para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 2 de enero de 2024, Número 1, Segunda Sección, Tomo DLXXXV).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

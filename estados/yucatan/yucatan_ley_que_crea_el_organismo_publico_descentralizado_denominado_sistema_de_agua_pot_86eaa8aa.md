@@ -3,8 +3,7 @@ title: Ley que Crea el Organismo Público Descentralizado Denominado Sistema de 
 slug: yucatan_ley_que_crea_el_organismo_publico_descentralizado_denominado_sistema_de_agua_pot_86eaa8aa
 kind: ley
 jurisdiction: Yucatán
-last_reform: '1991-12-02'
-articles: 0
+articles: 14
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/ley_99.pdf
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
@@ -15,21 +14,21 @@ congress_last_reform: '1991-12-02'
 
 # Ley que Crea el Organismo Público Descentralizado Denominado Sistema de Agua Potable y Alcantarillado del Municipio de Progreso, Yucatan
 
-GOBIERNO DEL ESTADO DECRETO NUMERO 419
+###### ARTICULO 1.
 
-CIUDADANA LICENCIADA DULCE MARIA SAURI RIANCHO, GOBERNADORA DEL ESTADO LIBRE Y SOBERANO DE YUCATAN, A SUS HABITANTES HAGO SABER:
+Se crea un Organismo Público Municipal descentralizado, con personalidad jurídica y patrimonio propio, que se denominará “Sistema Municipal de Agua Potable y Alcantarillado del Municipio de Progreso, Yucatán”, con la finalidad esencial de construir, rehabilitar, ampliar, operar, administrar, conservar y mejorar el Sistema de Agua Potable y Alcantarillado del Municipio de Progreso, Yucatán.
 
-QUE EL LII CONGRESO CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE YUCATAN, D E C R E T A:
+###### ARTICULO 2.
 
-LEY QUE CREA EL ORGANISMO PUBLICO DESCENTRALIZADO DENOMINADO “SISTEMA DE AGUA POTABLE Y ALCANTARILLADO DEL MUNICIPIO DE PROGRESO, YUCATAN”.
+El Sistema de Agua Potable y Alcantarillado del Municipio de Progreso, Yucatán, para la realización de sus actividades y el cumplimiento de sus obligaciones, tendrá su domicilio en la cabecera Municipal de Progreso, Yucatán.
 
-¬ARTICULO 1.-¬ Se crea un Organismo Público Municipal descentralizado, con personalidad jurídica y patrimonio propio, que se denominará “Sistema Municipal de Agua Potable y Alcantarillado del Municipio de Progreso, Yucatán”, con la finalidad esencial de construir, rehabilitar, ampliar, operar, administrar, conservar y mejorar el Sistema de Agua Potable y Alcantarillado del Municipio de Progreso, Yucatán.
+###### ARTICULO 3.
 
-¬ARTICULO 2.-¬ El Sistema de Agua Potable y Alcantarillado del Municipio de Progreso, Yucatán, para la realización de sus actividades y el cumplimiento de sus obligaciones, tendrá su domicilio en la cabecera Municipal de Progreso, Yucatán.
+El patrimonio del Sistema de Agua Potable y Alcantarillado del Municipio de Progreso, Yucatán, se integrará con los bienes y activos que le transfiera el actual Sistema Municipal de Agua Potable de Progreso, con que cuenta para su operación, con las inversiones y adquisiciones que requieran los servicios.
 
-¬ARTICULO 3.-¬ El patrimonio del Sistema de Agua Potable y Alcantarillado del Municipio de Progreso, Yucatán, se integrará con los bienes y activos que le transfiera el actual Sistema Municipal de Agua Potable de Progreso, con que cuenta para su operación, con las inversiones y adquisiciones que requieran los servicios.
+###### ARTICULO 4.
 
-¬ARTICULO 4.-¬ El Sistema de Agua Potable y Alcantarillado del Municipio de Progreso, Yucatán, deberá llevar un libro de inventario debidamente autorizado y actualizado que contendrá:
+El Sistema de Agua Potable y Alcantarillado del Municipio de Progreso, Yucatán, deberá llevar un libro de inventario debidamente autorizado y actualizado que contendrá:
 
 I.- La descripción de los bienes muebles e inmuebles que formen su patrimonio, fecha y forma de adquisición;
 
@@ -37,13 +36,17 @@ II.- El destino de dichos bienes y movimientos que llegasen a ocurrir, en relaci
 
 III.- Otros actos que modifiquen substancialmente su patrimonio, tales como créditos que requieran, donaciones, aportaciones, cobros por servicios y cualesquiera otros actos que afecten su patrimonio y operaciones.
 
-¬ARTICULO 5.-¬ La Dirección y Administración del Sistema de Agua Potable y Alcantarillado del Municipio de Progreso, Yucatán, corresponde:
+###### ARTICULO 5.
+
+La Dirección y Administración del Sistema de Agua Potable y Alcantarillado del Municipio de Progreso, Yucatán, corresponde:
 
 I.- Al Consejo Directivo; y
 
 II.- Al Director del Sistema.
 
-¬ARTICULO 6.-¬ El Consejo Directivo del Sistema de Agua Potable y Alcantarillado del Municipio de Progreso, Yucatán, estará integrado por:
+###### ARTICULO 6.
+
+El Consejo Directivo del Sistema de Agua Potable y Alcantarillado del Municipio de Progreso, Yucatán, estará integrado por:
 
 I.- El Presidente del Consejo Directivo que será el Presidente Municipal, en su carácter de Primer Regidor del H. Ayuntamiento;
 
@@ -65,7 +68,9 @@ Los Vocales 2o., 3o. y 4o., como representativos de entidades normativas y de ap
 
 IX.- Un Comisario, que será el representante de la Secretaría de la Contraloría General del Gobierno del Estado.
 
-¬ARTICULO 7.-¬ Son facultades del Consejo Directivo del Sistema de Agua Potable y Alcantarillado, del Municipio de Progreso, Yucatán:
+###### ARTICULO 7.
+
+Son facultades del Consejo Directivo del Sistema de Agua Potable y Alcantarillado, del Municipio de Progreso, Yucatán:
 
 I.- Hacer cumplir las normas generales y establecer los criterios y políticas que deban orientar las actividades del sistema;
 
@@ -85,11 +90,17 @@ VIII.- Aprobar el reglamento interno del Sistema correspondiente; y
 
 IX.- Fijar la percepción del Director y del personal del Sistema.
 
-¬ARTICULO 8.-¬ El Consejo Directivo sesionará ordinariamente cuando menos una vez cada tres meses y extraordinariamente las veces que sea necesario. Las sesiones ordinarias y extraordinarias serán convocadas por el Presidente y el Secretario del Consejo Directivo o cuando lo convoquen el 25% más uno de los integrantes del Consejo Directivo, con derecho a voto.
+###### ARTICULO 8.
 
-¬ARTICULO 9.-¬ Los miembros del Consejo Directivo del Sistema de Agua Potable y Alcantarillado no percibirán sueldo ni emolumento alguno por sus funciones, teniendo éstas carácter honorario, excepto el Director.
+El Consejo Directivo sesionará ordinariamente cuando menos una vez cada tres meses y extraordinariamente las veces que sea necesario. Las sesiones ordinarias y extraordinarias serán convocadas por el Presidente y el Secretario del Consejo Directivo o cuando lo convoquen el 25% más uno de los integrantes del Consejo Directivo, con derecho a voto.
 
-¬ARTICULO 10.-¬ El Director tendrá las siguientes facultades y obligaciones:
+###### ARTICULO 9.
+
+Los miembros del Consejo Directivo del Sistema de Agua Potable y Alcantarillado no percibirán sueldo ni emolumento alguno por sus funciones, teniendo éstas carácter honorario, excepto el Director.
+
+###### ARTICULO 10.
+
+El Director tendrá las siguientes facultades y obligaciones:
 
 I.- Ejecutar los programas que le sean señalados por el Consejo Directivo;
 
@@ -113,15 +124,23 @@ X.- Asistir a las sesiones del Consejo Directivo con voz pero sin voto; y
 
 XI.- Las demás que le señale el Consejo Directivo.
 
-¬ARTICULO 11.-¬ Los superávit del Sistema se destinarán en la proporción que apruebe el Consejo Directivo a incrementar sus actividades de ampliación, operación, conservación y administración.
+###### ARTICULO 11.
 
-¬ARTICULO 12.-¬ El Consejo Directivo implementará los medios de auditoría y vigilancia que juzgue necesarios para el buen desempeño de los objetivos y actividades del Sistema de Agua Potable y Alcantarillado del Municipio de Progreso, Yucatán.
+Los superávit del Sistema se destinarán en la proporción que apruebe el Consejo Directivo a incrementar sus actividades de ampliación, operación, conservación y administración.
+
+###### ARTICULO 12.
+
+El Consejo Directivo implementará los medios de auditoría y vigilancia que juzgue necesarios para el buen desempeño de los objetivos y actividades del Sistema de Agua Potable y Alcantarillado del Municipio de Progreso, Yucatán.
 
 Las cuentas del organismo público descentralizado serán enviadas para su revisión y glosa a la Contaduría Mayor de Hacienda del Estado”.
 
-¬ARTICULO 13.-¬ Las relaciones de trabajo entre el Sistema y sus trabajadores se regirán por las disposiciones contenidas en la Ley de los Trabajadores al Servicio del Estado y Municipios del Estado de Yucatán.
+###### ARTICULO 13.
 
-¬ARTICULO 14.-¬ Cuando por razones de interés general o por disposición legal y previa autorización del H. Congreso del Estado, dejare de existir el Sistema de Agua Potable y Alcantarillado del Municipio de Progreso, Yucatán, todos los bienes que formen su patrimonio, pasarán a ser parte del patrimonio del Municipio de Progreso, Yucatán.
+Las relaciones de trabajo entre el Sistema y sus trabajadores se regirán por las disposiciones contenidas en la Ley de los Trabajadores al Servicio del Estado y Municipios del Estado de Yucatán.
+
+###### ARTICULO 14.
+
+Cuando por razones de interés general o por disposición legal y previa autorización del H. Congreso del Estado, dejare de existir el Sistema de Agua Potable y Alcantarillado del Municipio de Progreso, Yucatán, todos los bienes que formen su patrimonio, pasarán a ser parte del patrimonio del Municipio de Progreso, Yucatán.
 
 ## TRANSITORIOS
 

@@ -3,6 +3,7 @@ title: Ley de Salud Mental del Estado de Chihuahua
 slug: chihuahua_ley_de_salud_mental_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2026-08-08'
 articles: 50
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1321.doc
 publisher: H. Congreso del Estado de Chihuahua

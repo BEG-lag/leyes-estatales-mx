@@ -1,5 +1,5 @@
 ---
-title: Ley Organica del Organismo Púlblico descentralizado denominado Museos, Exposiciones y Galerías de Jalisco
+title: Ley Orgánica del Organismo Público Descentralizado denominado Museos, Exposiciones y Galerías de Jalisco
 slug: jalisco_ley_organica_del_organismo_pulblico_descentralizado_denominado_museos_exposicion_c0b95dbd
 kind: ley
 jurisdiction: Jalisco
@@ -10,9 +10,10 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2019-02-02'
 ---
 
-# Ley Organica del Organismo Púlblico descentralizado denominado Museos, Exposiciones y Galerías de Jalisco
+# Ley Orgánica del Organismo Público Descentralizado denominado Museos, Exposiciones y Galerías de Jalisco
 
 ### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
@@ -419,5 +420,3 @@ PUBLICACIÓN: 2 de febrero de 2019 sec. IX
 VIGENCIA: 3 de febrero de 2019
 
 PAGE 7
-
-PAGE \\\* MERGEFORMAT 11

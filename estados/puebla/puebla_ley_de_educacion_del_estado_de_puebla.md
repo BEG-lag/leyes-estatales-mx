@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-07-23'
 ---
 
 # Ley de Educación del Estado de Puebla
@@ -1052,6 +1053,8 @@ XV. El fomento de la cultura de la transparencia, la rendición de cuentas, la i
 
 XVI. La educación ambiental para la sustentabilidad que integre el conocimiento de los conceptos y principios de las ciencias ambientales, el desarrollo sostenible, la prevención y combate del cambio climático, así como la generación de conciencia para la valoración del manejo, conservación y aprovechamiento de los recursos naturales que garanticen la participación social en la protección ambiental;
 
+*Fracción reformada el 5/dic/2023.*
+
 *Fracción adicionada el 5/ago/2023.*
 
 *Fracción reformada el 13/jun/2025.*
@@ -1512,7 +1515,7 @@ Los particulares, ya sea personas físicas o morales, podrán coadyuvar en el ma
 
 Las autoridades educativas estatal y municipales promoverán que los colores que se utilicen en los inmuebles destinados al servicio público educativo ofertado en los planteles públicos del sistema educativo estatal, sean de color neutro.
 
-Los planteles educativos de cualquier nivel que formen parte del Sistema Educativo Estatal no deberán consignar los nombres de los funcionarios públicos y representantes populares durante el desempeño de su encargo, el de sus cónyuges o parientes hasta el segundo grado, ni el de los representantes sindicales del magisterio en funciones o por haber ocupado cargos de representación gremial. La Secretaría será la facultada para establecer las denominaciones oficiales de los planteles públicos del Sistema Educativo Estatal y deberá́ hacer referencia a los valores nacionales, maestras o maestros eméritos o nombres de personas ameritadas a quienes la Nación o el Estado de Puebla deba exaltar para engrandecer, nuestra esencia popular y los símbolos patrios.
+Los planteles educativos de cualquier nivel que formen parte del Sistema Educativo Estatal no deberán consignar los nombres de los funcionarios públicos y representantes populares durante el desempeño de su encargo, el de sus cónyuges o parientes hasta el segundo grado, ni el de los representantes sindicales del magisterio en funciones o por haber ocupado cargos de representación gremial. La Secretaría será la facultada para establecer las denominaciones oficiales de los planteles públicos del Sistema Educativo Estatal y deberá hacer referencia a los valores nacionales, maestras o maestros eméritos o nombres de personas ameritadas a quienes la Nación o el Estado de Puebla deba exaltar para engrandecer, nuestra esencia popular y los símbolos patrios.
 
 ### TÍTULO SÉPTIMO · DE LA MEJORA CONTINUA DE LA EDUCACIÓN
 
@@ -2146,13 +2149,15 @@ En contra de las resoluciones emitidas por las autoridades educativas en materia
 
 Transcurrido el plazo a que se refiere el párrafo anterior sin que el interesado interponga el recurso, la resolución tendrá el carácter de definitiva.
 
-También podrá interponerse el recurso cuando la autoridad no dé respuesta en un plazo de sesenta días hábiles siguientes a la presentación de las solicitudes de autorización o de reconocimiento de validez oficial de estudios.
+También podrá interponerse el recurso cuando la autoridad no dé respuesta en un plazo de sesenta días hábiles siguientes a la presentación de las solicitudes de autorización o de reconocimiento de validez oficial de estudios.
 
 ###### ARTÍCULO 155.
 
 La tramitación y la resolución del recurso de revisión, se llevará a cabo conforme a la Ley del Procedimiento Contencioso Administrativo del Estado de Puebla.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la Ley de Educación del Estado de Puebla; publicada en el Periódico Oficial del Estado, el lunes 18 de mayo de 2020, Número 10, Segunda Sección, Tomo DXLI).
+## TRANSITORIOS
+
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la Ley de Educación del Estado de Puebla; publicada en el Periódico Oficial del Estado, el lunes 18 de mayo de 2020, Número 10, Segunda Sección, Tomo DXLI).**
 
 PRIMERO. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2170,7 +2175,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en la Sede del Poder Ejecutivo del Estado, en la Cuatro Veces Heroica Puebla de Zaragoza, a los dieciocho días del mes de mayo de dos mil veinte. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. El Secretario de Gobernación. CIUDADANO DAVID MÉNDEZ MÁRQUEZ. Rúbrica. El Secretario de Educación Pública. CIUDADANO MELITÓN LOZANO PÉREZ. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 78 y la fracción XV del artículo 117 de la Ley de Educación del Estado de Puebla; publicada en el Periódico Oficial del Estado, el viernes 09 de abril de 2021, Número 5, Sexta Sección, Tomo DLII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 78 y la fracción XV del artículo 117 de la Ley de Educación del Estado de Puebla; publicada en el Periódico Oficial del Estado, el viernes 09 de abril de 2021, Número 5, Sexta Sección, Tomo DLII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2178,7 +2183,7 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los quince días del mes de marzo de dos mil veintiuno. Diputada Presidenta. GUADALUPE MUCIÑO MUÑOZ. Rúbrica. Diputada Vicepresidenta. JOSEFINA GARCÍA HERNÁNDEZ. Rúbrica. Diputada Vicepresidenta. NANCY JIMÉNEZ MORALES. Rúbrica. Diputada Secretaria. ILIANA PAOLA RUÍZ GARCÍA. Rúbrica. Diputada Secretaria. BÁRBARA DIMPNA MORÁN AÑORVE. Rúbrica. Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los diecinueve días del mes de marzo de dos mil veintiuno. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. La Secretaria de Gobernación. CIUDADANA ANA LUCÍA HILL MAYORAL. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 84 de la Ley de Educación del Estado de Puebla y adiciona un segundo párrafo al artículo 33 de la Ley de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil del Estado de Puebla; publicada en el Periódico Oficial del Estado, el viernes 09 de abril de 2021, Número 5, Sexta Sección, Tomo DLII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 84 de la Ley de Educación del Estado de Puebla y adiciona un segundo párrafo al artículo 33 de la Ley de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil del Estado de Puebla; publicada en el Periódico Oficial del Estado, el viernes 09 de abril de 2021, Número 5, Sexta Sección, Tomo DLII).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.
 
@@ -2188,7 +2193,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los diecinueve días del mes de marzo de dos mil veintiuno. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. La Secretaria de Gobernación. CIUDADANA ANA LUCÍA HILL MAYORAL. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción XII del párrafo segundo del artículo 119 de la Ley de Educación del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 6 de abril de 2022, Número 4 Edición Vespertina, Tomo DLXIV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción XII del párrafo segundo del artículo 119 de la Ley de Educación del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 6 de abril de 2022, Número 4 Edición Vespertina, Tomo DLXIV).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2218,7 +2223,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los trece días del mes de marzo de dos mil veintitrés. El Gobernador Substituto del Estado Libre y Soberano de Puebla. LICENCIADO SERGIO SALOMÓN CÉSPEDES PEREGRINA. Rúbrica. El Secretario de Gobernación. CIUDADANO JULIO MIGUEL HUERTA GÓMEZ. Rúbrica. La Secretaria de Medio Ambiente, Desarrollo Sustentable y Ordenamiento Territorial. CIUDADANA BEATRIZ MANRIQUE GUEVERA. Rúbrica. La Secretaria de Educación. CIUDADANA MÁRIA ISABEL MERLO TALAVERA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción VI del artículo 33 de la Ley de Educación del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 16 de marzo de 2023, Número 12, Undécima Sección, Tomo DLXXV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción VI del artículo 33 de la Ley de Educación del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 16 de marzo de 2023, Número 12, Undécima Sección, Tomo DLXXV).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2228,7 +2233,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los trece días del mes de marzo de dos mil veintitrés. El Gobernador Substituto del Estado Libre y Soberano de Puebla. LICENCIADO SERGIO SALOMÓN CÉSPEDES PEREGRINA. Rúbrica. El Secretario de Gobernación. CIUDADANO JULIO MIGUEL HUERTA GÓMEZ. Rúbrica. La Secretaria de Educación. CIUDADANA MARÍA ISABEL MERLO TALAVERA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 92 de la Ley de Educación del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 16 de marzo de 2023, Número 12, Duodécima Sección, Tomo DLXXV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el artículo 92 de la Ley de Educación del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 16 de marzo de 2023, Número 12, Duodécima Sección, Tomo DLXXV).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2238,7 +2243,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los trece días del mes de marzo de dos mil veintitrés. El Gobernador Substituto del Estado Libre y Soberano de Puebla. LICENCIADO SERGIO SALOMÓN CÉSPEDES PEREGRINA. Rúbrica. El Secretario de Gobernación. CIUDADANO JULIO MIGUEL HUERTA GÓMEZ. Rúbrica. La Secretaria de Educación. CIUDADANA MARÍA ISABEL MERLO TALAVERA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona un último párrafo al artículo 7 de la Ley de Educación del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 11 de abril de 2023, Número 5, Tercera Sección, Tomo DLXXVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona un último párrafo al artículo 7 de la Ley de Educación del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 11 de abril de 2023, Número 5, Tercera Sección, Tomo DLXXVI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2248,7 +2253,7 @@ EL GOBERNADOR SUBSTITUTO hará publicar y cumplir la presente disposición. Dada
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veinticuatro días del mes de febrero de dos mil veintitrés. El Gobernador Substituto del Estado Libre y Soberano de Puebla. LICENCIADO SERGIO SALOMÓN CÉSPEDES PEREGRINA. Rúbrica. El Secretario de Gobernación. CIUDADANO JULIO MIGUEL HUERTA GÓMEZ. Rúbrica. El Encargado de Despacho de la Secretaría de Educación. CIUDADANO JOSÉ LUIS SORCIA RAMÍREZ. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción V del artículo 13, la fracción VII del artículo 91, y adiciona un tercer párrafo al artículo 90, recorriéndose los subsecuentes, todos de la Ley de Educación del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 2 de junio de 2023, Número 2, Tercera Sección, Tomo DLXXVIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción V del artículo 13, la fracción VII del artículo 91, y adiciona un tercer párrafo al artículo 90, recorriéndose los subsecuentes, todos de la Ley de Educación del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 2 de junio de 2023, Número 2, Tercera Sección, Tomo DLXXVIII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2258,7 +2263,7 @@ EL GOBERNADOR SUBSTITUTO hará publicar y cumplir la presente disposición. Dada
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los diez días del mes de mayo de dos mil veintitrés. El Gobernador Substituto del Estado Libre y Soberano de Puebla. LICENCIADO SERGIO SALOMÓN CÉSPEDES PEREGRINA. Rúbrica. El Secretario de Gobernación. CIUDADANO JULIO MIGUEL HUERTA GÓMEZ. Rúbrica. La Secretaria de Educación. CIUDADANA MARÍA ISABEL MERLO TALAVERA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley de Educación del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 26 de octubre de 2023, Número 19, Sexta Sección, Tomo DLXXXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley de Educación del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 26 de octubre de 2023, Número 19, Sexta Sección, Tomo DLXXXII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2270,7 +2275,7 @@ EL GOBERNADOR SUBSTITUTO hará publicar y cumplir la presente disposición. Dada
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintiún días del mes de septiembre de dos mil veintitrés. El Gobernador Substituto del Estado Libre y Soberano de Puebla. LICENCIADO SERGIO SALOMÓN CÉSPEDES PEREGRINA. Rúbrica. El Secretario de Gobernación. CIUDADANO JAVIER AQUINO LIMÓN. Rúbrica. La Secretaria de Educación. CIUDADANA MARÍA ISABEL MERLO TALAVERA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley de Educación del Estado de Puebla, en materia de Educación Indígena; publicado en el Periódico Oficial del Estado, el martes 5 de diciembre de 2023, Número 3, Quinta Edición Vespertina, Tomo DLXXXIV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley de Educación del Estado de Puebla, en materia de Educación Indígena; publicado en el Periódico Oficial del Estado, el martes 5 de diciembre de 2023, Número 3, Quinta Edición Vespertina, Tomo DLXXXIV).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2284,13 +2289,13 @@ EL GOBERNADOR SUBSTITUTO hará publicar y cumplir la presente disposición. Dada
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los diez días del mes de noviembre de dos mil veintitrés. El Gobernador Substituto del Estado Libre y Soberano de Puebla. LICENCIADO SERGIO SALOMÓN CÉSPEDES PEREGRINA. Rúbrica. El Secretario de Gobernación. CIUDADANO JAVIER AQUINO LIMÓN. Rúbrica. La Secretaria de Educación. CIUDADANA MARÍA ISABEL MERLO TALAVERA. Rúbrica. El Secretario de Cultura. CIUDADANO NGUYEN ENRIQUE GLOCKNER CORTE. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción VII del artículo 28, la fracción VII del artículo 30 y la fracción I del artículo 33, todos de la Ley de Educación del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 21 de febrero de 2024, Número 14, Octava Sección, Tomo DLXXXVI). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción VII del artículo 28, la fracción VII del artículo 30 y la fracción I del artículo 33, todos de la Ley de Educación del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 21 de febrero de 2024, Número 14, Octava Sección, Tomo DLXXXVI). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 EL GOBERNADOR SUBSTITUTO hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veinticinco días del mes de enero de dos mil veinticuatro. Diputado Presidente. JUAN ENRIQUE RIVERA REYES. Rúbrica. Diputado Vicepresidente. EDGAR VALENTÍN GARMENDIA DE LOS SANTOS. Rúbrica. Diputada Vicepresidenta. MARÍA RUTH ZÁRATE DOMÍNGUEZ. Rúbrica. Diputado Secretario. ROBERTO BAUTISTA LOZANO. Rúbrica. Diputada Secretaria. ILIANA JOCELYN OLIVARES LÓPEZ. Rúbrica. Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintiséis días del mes de enero de dos mil veinticuatro. El Gobernador Substituto del Estado Libre y Soberano de Puebla. LICENCIADO SERGIO SALOMÓN CÉSPEDES PEREGRINA. Rúbrica. El Secretario de Gobernación. CIUDADANO JAVIER AQUINO LIMÓN. Rúbrica. La Secretaria de Educación. CIUDADANA MARÍA ISABEL MERLO TALAVERA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción VII del artículo 117 de la Ley de Educación del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 16 de mayo de 32024, Número 11, Segunda Sección, Tomo DLXXXIX). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción VII del artículo 117 de la Ley de Educación del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 16 de mayo de 32024, Número 11, Segunda Sección, Tomo DLXXXIX). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
@@ -2300,7 +2305,7 @@ EL GOBERNADOR SUBSTITUTO hará publicar y cumplir la presente disposición. Dada
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintidós días del mes de abril de dos mil veinticuatro. El Gobernador Substituto del Estado Libre y Soberano de Puebla. LICENCIADO SERGIO SALOMÓN CÉSPEDES PEREGRINA. Rúbrica. El Secretario de Gobernación. CIUDADANO JAVIER AQUINO LIMÓN. Rúbrica. El Secretario de Educación. CIUDADANO CHARBEL JORGE ESTEFAN CHIDIAC. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones VIII y IX del artículo 91 y adiciona la fracción IX BIS al 69 y la fracción X al 91, todos de la Ley de Educación del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 5 de agosto de 2024, Número 3, Cuarta Sección, Tomo DXCII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones VIII y IX del artículo 91 y adiciona la fracción IX BIS al 69 y la fracción X al 91, todos de la Ley de Educación del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 5 de agosto de 2024, Número 3, Cuarta Sección, Tomo DXCII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2310,7 +2315,7 @@ EL GOBERNADOR SUBSTITUTO hará publicar y cumplir la presente disposición. Dada
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los quince días del mes de julio de dos mil veinticuatro. El Gobernador Substituto del Estado Libre y Soberano de Puebla. LICENCIADO SERGIO SALOMÓN CÉSPEDES PEREGRINA. Rúbrica. El Secretario de Gobernación. CIUDADANO JAVIER AQUINO LIMÓN. Rúbrica. El Secretario de Educación. CIUDADANO CHARBEL JORGE ESTEFAN CHIDIAC. Rúbrica. La Secretaria de Igualdad Sustantiva. CIUDADANA MELVA GUADALUPE NAVARRO SEQUEIRA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción XIV del artículo 69 de la Ley de Educación del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 13 de junio de 2025, Número 10, Segunda Sección, Tomo DCII). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción XIV del artículo 69 de la Ley de Educación del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 13 de junio de 2025, Número 10, Segunda Sección, Tomo DCII). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
@@ -2318,7 +2323,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintitrés días del mes de mayo de dos mil veinticinco. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. CIUDADANO ALEJANDRO ARMENTA MIER. Rúbrica. El Secretario de Gobernación. CIUDADANO JOSÉ SAMUEL AGUILAR PALA. Rúbrica. El Secretario de Educación. CIUDADANO MANUEL VIVEROS NARCISO. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción II del artículo 119 de la Ley de Educación del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 13 de junio de 2025, Número 10, Segunda Sección, Tomo DCII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción II del artículo 119 de la Ley de Educación del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 13 de junio de 2025, Número 10, Segunda Sección, Tomo DCII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2328,7 +2333,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintitrés días del mes de mayo de dos mil veinticinco. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. CIUDADANO ALEJANDRO ARMENTA MIER. Rúbrica. El Secretario de Gobernación. CIUDADANO JOSÉ SAMUEL AGUILAR PALA. Rúbrica. El Secretario de Educación. CIUDADANO MANUEL VIVEROS NARCISO. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona un segundo párrafo del artículo 71 de la Ley Educación del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 23 de julio de 2025, Número 17, Tercera Edición Vespertina, Tomo DCIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona un segundo párrafo del artículo 71 de la Ley Educación del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 23 de julio de 2025, Número 17, Tercera Edición Vespertina, Tomo DCIII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

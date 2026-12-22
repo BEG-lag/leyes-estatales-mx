@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-06-23'
 ---
 
 # Ley para la Prevención, Combate y Erradicación, de la Violencia en el Entorno Escolar del Estado de Yucatán
@@ -568,7 +569,7 @@ I. a II …
 
 III. Orientar y capacitar a la población preferentemente en materia de nutrición, salud mental, salud bucal, educación sexual, planificación familiar, riesgos de automedicación, prevención de la farmacodependencia, salud ocupacional, uso adecuado de los servicios de salud, prevención de accidentes, prevención y rehabilitación de la invalidez, detección oportuna de enfermedades, prevención, atención y erradicación de la problemática relacionada con la violencia e intimidación en el entorno escolar, entre otros.
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 Artículo Primero.- El presente Decreto entrará en vigor a los 120 días posteriores a su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 

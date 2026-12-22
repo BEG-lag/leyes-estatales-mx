@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-12-28'
 ---
 
 # Ley de Regularización de Predios Rurales
@@ -162,7 +163,7 @@ El Secretario de Planeación y Desarrollo
 
 Jesús Aguilar Padilla.
 
-ARTÍCULOS TRANSITORIOS DE LAS REFORMAS
+**ARTÍCULOS TRANSITORIOS DE LAS REFORMAS**
 
 (Decreto No. 58, publicado en el P.O. No. 158 del 28 de diciembre de 2016)
 

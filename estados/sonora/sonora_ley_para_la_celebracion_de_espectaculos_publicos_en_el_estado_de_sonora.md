@@ -3,13 +3,15 @@ title: Ley para la Celebración de Espectáculos Públicos en el Estado de Sonor
 slug: sonora_ley_para_la_celebracion_de_espectaculos_publicos_en_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2021-04-21'
+last_reform: '2021-03-11'
 articles: 86
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/DNqxgmDZzV2xvnHF_ZtDtQTKQ6Ej21.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2021-04-21'
 ---
 
 # Ley para la Celebración de Espectáculos Públicos en el Estado de Sonora
@@ -910,11 +912,11 @@ Artículo Segundo.- El titular del Poder Ejecutivo Estatal y los ayuntamientos c
 
 Artículo Tercero.- Se derogan todas aquellas disposiciones que contravengan la presente Ley.
 
-TRANSITORIO DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIO DEL DECRETO 180
+**TRANSITORIO DEL DECRETO 180**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -926,7 +928,7 @@ DECRETO No. 148; B. O. No. 10, sección III, de fecha 03 de agosto de 2017, que 
 
 DECRETO No. 180; B. O. No. 20, sección V, de fecha 11 de marzo de 2021, que reforman los artículos 13, fracciones XV y XX y 41 y se adiciona el artículo 65 BIS.
 
-I N D I C E
+INDICE
 
 LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS
 
@@ -981,8 +983,6 @@ DE ESPECTACULOS PUBLICOS………………………………………………�
 CAPÍTULO I………………………………………………………………………….………………….17
 
 DE LOS ESPECTÁCULOS DEPORTIVOS.………………………………………..………………..17
-
-.
 
 CAPÍTULO II………………………………………………………………………....…………………17
 

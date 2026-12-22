@@ -6,10 +6,12 @@ jurisdiction: Sonora
 last_reform: '2023-01-16'
 articles: 83
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/T5htBvjpv7YygmxGseEMo3yHPfgWKUK_.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-01-16'
 ---
 
 # Ley para la Protección, Conservación y Fomento del Árbol en las Zonas Urbanas del Estado de Sonora
@@ -874,7 +876,7 @@ ARTÍCULO SEPTIMO.- En el plazo de veinticuatro meses a partir de la entrada en 
 
 ARTÍCULO OCTAVO.- Los municipios, dentro del plazo de 180 días, contado a partir de la entrada en vigor de la presente Ley, deberán contar con una página electrónica mediante la cual se puedan realizar las denuncias a la que se refiere la presente Ley.
 
-TRANSITORIOS DEL DECRETO 83
+**TRANSITORIOS DEL DECRETO 83**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 

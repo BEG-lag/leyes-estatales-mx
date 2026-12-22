@@ -3,7 +3,6 @@ title: Reglamento para Vigilar la Actuación de los Elementos de la Dirección d
 slug: jalisco_reglamento_para_vigilar_la_actuacion_de_los_elementos_de_la_direccion_de_segurid_cafe4c76
 kind: reglamento
 jurisdiction: Jalisco
-last_reform: '2000-12-13'
 articles: 58
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20para%20Vigilar%20la%20Actuaci%C3%B3n%20de%20los%20Elementos%20de%20la%20DGSP%20de%20Guadalajara.doc
 publisher: H. Congreso del Estado de Jalisco
@@ -11,6 +10,9 @@ captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '2000-12-13'
+numbering_gaps:
+  missing: 1
+  duplicated: 0
 ---
 
 # Reglamento para Vigilar la Actuación de los Elementos de la Dirección de Seguridad Pública de Guadalajara

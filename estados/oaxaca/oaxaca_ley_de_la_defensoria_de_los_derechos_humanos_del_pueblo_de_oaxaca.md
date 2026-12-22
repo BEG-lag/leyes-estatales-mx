@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-09-05'
 ---
 
 # Ley de la Defensoria de los Derechos Humanos del Pueblo de Oaxaca
@@ -186,7 +187,7 @@ XXXII. Solicitar la implementación del proceso de consulta previa, libre e info
 
 XXXIII. Las demás que le otorguen la Constitución Política de los Estados Unidos Mexicanos, las leyes que de ella emanen, los instrumentos internacionales en materia de derechos humanos ratificados por el Estado Mexicano y otros ordenamientos legales del Estado.
 
-*Artículo reformado mediante decreto número 1592, aprobado por la LXIII Legislatura del Estado el 18 de septiembre del 2018 y publicado en el Periódico Oficial número 45 Octava Sección del 10 de noviembre del*
+*Artículo reformado mediante decreto número 1592, aprobado por la LXIII Legislatura del Estado el 18 de septiembre del 2018 y publicado en el Periódico Oficial número 45 Octava Sección del 10 de noviembre del 2018*
 
 *Artículo reformado mediante decreto número 1637, aprobado por la LXIV Legislatura del Estado el 26 de agosto del 2020 y publicado en el Periódico Oficial número 50 Quinta Sección del 12 de diciembre del 2020*
 

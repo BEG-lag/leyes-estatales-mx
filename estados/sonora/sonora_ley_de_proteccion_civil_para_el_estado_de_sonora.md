@@ -3,13 +3,15 @@ title: Ley de Protección Civil para el Estado de Sonora
 slug: sonora_ley_de_proteccion_civil_para_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2021-01-22'
+last_reform: '2020-12-24'
 articles: 115
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/q45Gul8qtBvSqplWwwSHMHKUC9bZCW1S.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2021-01-22'
 ---
 
 # Ley de Protección Civil para el Estado de Sonora
@@ -1710,11 +1712,11 @@ ARTÍCULO VIGÉSIMO.- Se derogan todas las disposiciones que se opongan a la pre
 
 ARTÍCULO VIGÉSIMO PRIMERO.- Durante la vigencia de una declaratoria de emergencia, contingencia sanitaria, epidemiológica, desastre o cualquier otra medida urgente encaminada a la conservación de la vida, salud o supervivencia humana en general las obligaciones a que refiere la presente Ley, entre otras, la relativa a los artículos 59 y 60 de este cuerpo normativo, se suspenderá hasta que exista un balance presupuestal que permita retomar su vigencia y ejecución.
 
-TRANSITORIO DEL DECRETO 26
+**TRANSITORIO DEL DECRETO 26**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 168
+**TRANSITORIOS DEL DECRETO 168**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor en todo el Estado de Sonora a partir del 1 de enero de 2021, previa su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -1730,7 +1732,7 @@ Decreto 26; B.O No. 47, sección II, de fecha 13 de junio de 2019, que reforma e
 
 Decreto 168; B.O No. 51, sección III, de fecha 24 de diciembre de 2020, que adiciona un artículo vigésimo primero transitorio a la Ley de Protección Civil para el Estado de Sonora.
 
-I N D I C E
+INDICE
 
 LEY DE PROTECCIÓN CIVIL PARA EL ESTADO DE SONORA 10
 
@@ -1864,4 +1866,4 @@ CAPÍTULO II 52
 
 DE LOS RECURSOS 52
 
-T R A N S I T O R I O S 55
+TRANSITORIOS 55

@@ -6,6 +6,7 @@ jurisdiction: Nayarit
 last_reform: '2021-06-02'
 articles: 74
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/seguridad_integral_escolar_para_el_estado_de_nayarit_ley_de.doc
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
 audit: publicado
@@ -994,4 +995,4 @@ CAPÍTULO V 26
 
 DE LAS SANCIONES PARA EL PERSONAL DIRECTIVO, DOCENTE, DE APOYO Y ADMINISTRATIVO 26
 
-T R A N S I T O R I O S 27
+TRANSITORIOS 27

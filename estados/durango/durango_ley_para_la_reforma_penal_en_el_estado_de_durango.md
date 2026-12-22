@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2008-07-13'
 ---
 
 # Ley para la Reforma Penal en el Estado de Durango
@@ -216,7 +217,7 @@ Para el control y la fiscalización de los recursos del Organismo Implementador 
 
 La fiscalización de los recursos corresponderá a la Entidad de Auditoria Superior del Estado en los términos de la ley respectiva.
 
-###### Artículo 18.
+###### ARTÍCULO 18.
 
 Las relaciones laborales del personal del Organismo Implemetador se regirán por lo dispuesto en el apartado “A” del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos.
 

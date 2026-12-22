@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-10-22'
 ---
 
 # Ley de Imagen Urbana para el Estado de Hidalgo
@@ -868,7 +869,7 @@ Las personas servidoras públicas que no observen las disposiciones de la presen
 
 En contra de las actuaciones y resoluciones de la autoridad responsable derivado de las atribuciones concedidas en la presente Ley, proceden los recursos descritos en la Ley Estatal del Procedimiento Administrativo.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO.- El presente Decreto entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Estado de Hidalgo.
 

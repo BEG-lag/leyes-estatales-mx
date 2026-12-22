@@ -3,7 +3,7 @@ title: Código de Procedimientos Penales para el Estado de Morelos
 slug: morelos_codigo_de_procedimientos_penales_para_el_estado_de_morelos
 kind: codigo
 jurisdiction: Morelos
-last_reform: '2024-11-05'
+last_reform: '2014-11-19'
 articles: 275
 source: https://marcojuridico.morelos.gob.mx/documentos/1775/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
@@ -12,7 +12,7 @@ audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '2024-11-05'
 superseded_by: Código Nacional de Procedimientos Penales
-audit_note: Tiene cambios posteriores a la ley nacional de la materia (Código Nacional de Procedimientos Penales, DOF 2014-03-05), que abrogó las locales. Confirma si rige.
+audit_note: El Código Nacional de Procedimientos Penales (DOF 05-03-2014, transitorio Tercero) abrogó los códigos procesales penales de los estados para los procedimientos iniciados desde su entrada en vigor, a más tardar el 18-06-2016. Este texto sólo puede aplicar a asuntos anteriores. La Consejería Jurídica del estado anota que lo abrogó el Decreto 2052 (Periódico Oficial, 07-01-2015) y que sigue rigiendo, en lo conducente, los procedimientos anteriores. Su última reforma es del 19-11-2014.
 ---
 
 # Código de Procedimientos Penales para el Estado de Morelos
@@ -1213,9 +1213,9 @@ Será penalmente responsable quien ordene o ejecute una detención sin atenerse 
 
 *REFORMA VIGENTE.- Reformada la fracción I, del presente artículo por Decreto número 250 publicado en el POEM 4335 de fecha 2004/06/29. Antes decía: “I. Se trata de delito grave. Son delitos graves, para los efectos de este Código:*
 
-a) Los perseguibles de oficio y sancionados con más de diez años de prisión, en el término medio de la punibilidad correspondiente, así como los cometidos con alguna calificativa prevista por la ley; y
+*a) Los perseguibles de oficio y sancionados con más de diez años de prisión, en el término medio de la punibilidad correspondiente, así como los cometidos con alguna calificativa prevista por la ley; y*
 
-b) Los cometidos por reincidentes, perseguibles de oficio y sancionados con más de cinco años de prisión, en el término medio de la punibilidad respectiva, así como los realizados con alguna calificativa prevista por la ley.
+*b) Los cometidos por reincidentes, perseguibles de oficio y sancionados con más de cinco años de prisión, en el término medio de la punibilidad respectiva, así como los realizados con alguna calificativa prevista por la ley.*
 
 *REFORMA VIGENTE.- Reformado el numeral 23 de la fracción I del artículo 145 por artículo Único del Decreto N. 317 publicado en el Periódico Oficial “Tierra y Libertad” No. 4541 de 2007/06/27. Vigencia: 2007/06/28. Antes decía: 23.- Todos los delitos cometidos por servidores públicos con motivo del ejercicio de su función.*
 
@@ -1483,7 +1483,7 @@ Cuando la defensa omita la presentación de conclusiones, se entenderá que el i
 
 *REFORMA VIGENTE.- Reformados los párrafos primero y segundo por artículo ÚNICO del Decreto No. 1770, publicado en el Periódico Oficial “Tierra y Libertad” No. 5237 de fecha 2014/11/19. Vigencia 2014/11/20. Antes decían: El juez remitirá al Procurador las conclusiones del Ministerio Público cuando sean inacusatorias, se aparten de los resultados que arrojen las pruebas practicadas o no incluyan algún delito probado en la instrucción. El Procurador dispondrá de diez días, a partir del recibo del expediente, para confirmar o sustituir las conclusiones del agente. Transcurrido dicho plazo sin que haya respuesta del Procurador, se entenderá que las conclusiones han sido confirmadas.*
 
-Si el Ministerio Público omite la presentación de conclusiones, el juez lo hará saber al Procurador, para que éste formule u ordene la formulación de aquéllas. Si tampoco se presentan dentro de diez días contados desde el aviso al Procurador, se entenderá que las conclusiones del Ministerio Público son inacusatorias.
+*Si el Ministerio Público omite la presentación de conclusiones, el juez lo hará saber al Procurador, para que éste formule u ordene la formulación de aquéllas. Si tampoco se presentan dentro de diez días contados desde el aviso al Procurador, se entenderá que las conclusiones del Ministerio Público son inacusatorias.*
 
 ###### ARTICULO 183.
 

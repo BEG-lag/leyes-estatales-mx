@@ -8,7 +8,7 @@ articles: 42
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20del%20Registro%20Civil%20del%20Estado%20de%20Jalisco%20.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2020-10-29'
 ---
@@ -391,7 +391,7 @@ El C. Secretario General de Gobierno
 
 Lic. Raúl Octavio Espinoza Martínez
 
-TRANSITORIOS AL ACU DIGELAG 071/2020
+**TRANSITORIOS AL ACU DIGELAG 071/2020**
 
 PRIMERO. El presente Acuerdo entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

@@ -8,11 +8,14 @@ articles: 307
 source: https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0004.pdf?v=NA==
 publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2014-11-27'
 ---
 
 # Código de Atención a la Familia y Grupos Vulnerables para el Estado Libre y Soberano de Chiapas
+
+## LIBRO PRIMERO · DE LA ASISTENCIA SOCIAL Y PRIVADA EN EL ESTADO
 
 ### TÍTULO PRELIMINAR · De la aplicación de este Código
 
@@ -120,6 +123,8 @@ XXXVII.- Vulnerabilidad: La Condición de indefensión económica, jurídica o s
 
 El Gobierno del Estado, en forma prioritaria proporcionará servicios de Asistencia Social, coadyuvando en su formación, subsistencia y desarrollo de aquellos que se encuentran en condiciones de vulnerabilidad, no superables en forma autónoma por ellos, encaminados al desarrollo social y humano.
 
+(ULTIMA REFORMA PUBLICADA EN EL P.O. DEL ESTADO NÚM. 189 2a. SECCIÓN TOMO III DE FECHA 23 DE SEPTIEMBRE DE 2009).
+
 ###### Artículo 4º.
 
 La Asistencia Social y la Asistencia Privada, tendrán como objetivo promover acciones tendentes a mejorar las circunstancias de carácter social, dirigidas a modificar y desarrollar la protección de las personas en estado de vulnerabilidad, para lograr su incorporación a una vida plena y productiva. La asistencia social comprenderá acciones de previsión, prevención y rehabilitación.
@@ -166,7 +171,7 @@ III. Establecer y llevar a cabo conjuntamente, programas interinstitucionales qu
 
 IV. Mejorar las condiciones de vida de la población, a través de la aplicación de políticas de desarrollo social y humano que reconozca la diversidad social, cultural, étnica, de edad, género y paridad.
 
-DE FECHA 23 DE SEPTIEMBRE DE 2009).
+(ULTIMA REFORMA PUBLICADA EN EL P.O. DEL ESTADO NÚM. 189 2a. SECCIÓN TOMO III DE FECHA 23 DE SEPTIEMBRE DE 2009).
 
 ###### Artículo 9º.
 
@@ -378,6 +383,8 @@ III. Fijarán el objeto, materia y alcances jurídicos de los compromisos que as
 
 IV. Las demás estipulaciones que de común acuerdo establezcan las partes.
 
+(ULTIMA REFORMA PUBLICADA EN EL P.O. DEL ESTADO NÚM. 189 2a. SECCIÓN TOMO III DE FECHA 23 DE SEPTIEMBRE DE 2009).
+
 ###### Artículo 27.
 
 El Gobierno del Estado, con la finalidad de ampliar la cobertura de los servicios de asistencia social, promoverá en toda la Entidad, a través del DIF- Chiapas, la creación de instituciones de asistencia privada, fundaciones, asociaciones civiles y otras similares, que con sus propios recursos presten dichos servicios, con sujeción a los ordenamientos de este Código, y demás legislación aplicable.
@@ -420,7 +427,7 @@ V. Otras actividades que contribuyan a la protección de los grupos vulnerables.
 
 Se entiende por asistencia privada, al conjunto de actividades realizadas por particulares, dirigidas a modificar y mejorar el desarrollo y protección de las personas en estado de vulnerabilidad.
 
-DE FECHA 23 DE SEPTIEMBRE DE 2009).
+(ULTIMA REFORMA PUBLICADA EN EL P.O. DEL ESTADO NÚM. 189 2a. SECCIÓN TOMO III DE FECHA 23 DE SEPTIEMBRE DE 2009).
 
 ###### Artículo 32.
 
@@ -533,6 +540,8 @@ IV. Estimular la creación, ampliación y mejora de los servicios de asistencia 
 V. Crear y mantener actualizado el registro de instituciones de asistencia privada, en los términos de este Código;
 
 VI. Revisar y autorizar, los estatutos, normas y demás ordenamientos que rijan la vida interna de las instituciones de asistencia privada;
+
+(ULTIMA REFORMA PUBLICADA EN EL P.O. DEL ESTADO NÚM. 189 2a. SECCIÓN TOMO III DE FECHA 23 DE SEPTIEMBRE DE 2009).
 
 VII. Promover la creación de instituciones de asistencia privada y fomentar su desarrollo;
 
@@ -694,7 +703,9 @@ Las personas afectadas por las resoluciones dictadas con fundamento en este Cód
 
 *LIBRO DEROGADO MEDIANTE P.O. NUM. 184-3RA. SECCIÓN DE FECHA 17 DE JUNIO DE 2015*
 
-DECRETO NUMERO 248, QUE COMPRENDEN LOS ARTICULOS 61 AL 123) L I B R O S E G U N D O DE LA PROTECCIÓN DE LOS DERECHOS DE LAS NIÑAS, NIÑOS Y ADOLESCENTES DEL ESTADO
+DECRETO NUMERO 248, QUE COMPRENDEN LOS ARTICULOS 61 AL 123)
+
+## LIBRO SEGUNDO · DE LA PROTECCIÓN DE LOS DERECHOS DE LAS NIÑAS, NIÑOS Y ADOLESCENTES DEL ESTADO
 
 ###### Artículo 61.
 
@@ -872,8 +883,6 @@ Se deroga.
 
 Se deroga.
 
-.
-
 ###### Artículo 100.
 
 Se deroga.
@@ -974,9 +983,7 @@ Se deroga.
 
 Se deroga.
 
-L I B R O T E R C E R O
-
-DE LA PREVENCIÓN, ASISTENCIA Y ATENCIÓN INTEGRAL DE LA VIOLENCIA FAMILIAR
+## LIBRO TERCERO · DE LA PREVENCIÓN, ASISTENCIA Y ATENCIÓN INTEGRAL DE LA VIOLENCIA FAMILIAR
 
 ### TÍTULO PRIMERO · Disposiciones Normativas
 
@@ -1442,9 +1449,13 @@ Se deroga.
 
 Se deroga.
 
+(ULTIMA REFORMA PUBLICADA EN EL P.O. DEL ESTADO NÚM. 189 2a. SECCIÓN TOMO III DE FECHA 23 DE SEPTIEMBRE DE 2009).
+
 ###### Artículo 179.
 
 Se deroga.
+
+(ULTIMA REFORMA PUBLICADA EN EL P.O. DEL ESTADO NÚM. 189 2a. SECCIÓN TOMO III DE FECHA 23 DE SEPTIEMBRE DE 2009).
 
 ###### Artículo 180.
 
@@ -1504,6 +1515,8 @@ DEROGADO
 
 #### Capítulo III · Del Empleo y de la Capacitación
 
+(ULTIMA REFORMA PUBLICADA EN EL P.O. DEL ESTADO NÚM. 189 2a. SECCIÓN TOMO III DE FECHA 23 DE SEPTIEMBRE DE 2009).
+
 ###### Artículo 189.
 
 Se deroga.
@@ -1511,6 +1524,8 @@ Se deroga.
 ###### Artículo 190.
 
 Se deroga.
+
+(ULTIMA REFORMA PUBLICADA EN EL P.O. DEL ESTADO NÚM. 189 2a. SECCIÓN TOMO III DE FECHA 23 DE SEPTIEMBRE DE 2009).
 
 ###### Artículo 191.
 
@@ -1566,7 +1581,7 @@ DEROGADO
 
 #### Capítulo I · De la Coordinación
 
-DE FECHA 23 DE SEPTIEMBRE DE 2009).
+(ULTIMA REFORMA PUBLICADA EN EL P.O. DEL ESTADO NÚM. 189 2a. SECCIÓN TOMO III DE FECHA 23 DE SEPTIEMBRE DE 2009).
 
 ###### Artículo 199.
 
@@ -1716,15 +1731,17 @@ Se deroga.
 
 Se deroga.
 
+(ULTIMA REFORMA PUBLICADA EN EL P.O. DEL ESTADO NÚM. 189 2a. SECCIÓN TOMO III DE FECHA 23 DE SEPTIEMBRE DE 2009).
+
 ###### Artículo 229.
 
 Se deroga.
 
 *LIBRO DEROGADO MEDIANTE P.O. NUM. 217-2DA. SECCIÓN DE FECHA 31 DE DICIEMBRE DE 2015*
 
-DECRETO NUMERO 143, QUE COMPRENDEN LOS ARTICULOS 230 AL 301) L I B R O Q U I N T O
+DECRETO NUMERO 143, QUE COMPRENDEN LOS ARTICULOS 230 AL 301)
 
-DE LOS DERECHOS DE LAS PERSONAS ADULTAS MAYORES EN EL ESTADO
+## LIBRO QUINTO · DE LOS DERECHOS DE LAS PERSONAS ADULTAS MAYORES EN EL ESTADO
 
 ### TÍTULO PRIMERO · Disposiciones Generales
 
@@ -1785,8 +1802,6 @@ DECRETO NUMERO 143, QUE COMPRENDEN LOS ARTICULOS 230 AL 301)
 ###### Artículo 238.
 
 Se deroga.
-
-.
 
 *DEROGADO MEDIANTE P.O. NUM. 217-2DA. SECCIÓN DE FECHA 31 DE DICIEMBRE DE 2015*
 
@@ -1866,6 +1881,8 @@ Se deroga.
 
 Se deroga.
 
+(ULTIMA REFORMA PUBLICADA EN EL P.O. DEL ESTADO NÚM. 189 2a. SECCIÓN TOMO III DE FECHA 23 DE SEPTIEMBRE DE 2009).
+
 *REFORMA PUBLICADA EN EL PERIODICO OFICIAL DEL ESTADO No. 263, TOMO III, DE FECHA 05 DE NOVIEMBRE DE 2010.*
 
 ###### Artículo 255.
@@ -1893,8 +1910,6 @@ DECRETO NUMERO 143, QUE COMPRENDEN LOS ARTICULOS 230 AL 301)
 ###### Artículo 257.
 
 Se deroga.
-
-.
 
 *DEROGADO MEDIANTE P.O. NUM. 217-2DA. SECCIÓN DE FECHA 31 DE DICIEMBRE DE 2015*
 
@@ -2088,6 +2103,8 @@ Se deroga.
 
 Se deroga.
 
+(ULTIMA REFORMA PUBLICADA EN EL P.O. DEL ESTADO NÚM. 189 2a. SECCIÓN TOMO III DE FECHA 23 DE SEPTIEMBRE DE 2009).
+
 ###### Artículo 287.
 
 Se deroga.
@@ -2194,7 +2211,7 @@ PABLO SALAZAR MENDIGUCHÍA, GOBERNADOR DEL ESTADO.- ROGER GRAJALES GONZALEZ, SEC
 
 (ULTIMA REFORMA PUBLICADA EN EL P.O. DEL ESTADO NÚM. 189 2a. SECCIÓN TOMO III DE FECHA 23 DE SEPTIEMBRE DE 2009).
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2212,7 +2229,7 @@ Juan Sabines Guerrero, Gobernador del Estado.- Noé Castañon León, Secretario 
 
 *REFORMA PUBLICADA EN EL PERIODICO OFICIAL DEL ESTADO No. 263, TOMO III, DE FECHA 05 DE NOVIEMBRE DE 2010.*
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

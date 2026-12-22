@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-03'
 numbering_gaps:
   missing: 1
   duplicated: 0
@@ -895,7 +896,7 @@ II. Planear, organizar, desarrollar, administrar, supervisar y dar seguimiento a
 
 III. Elaborar y ejecutar el Programa Municipal en los términos que establezca el Programa Institucional de las Juventudes.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Hidalgo.
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-07-14'
 ---
 
 # Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Gobierno y Municipios del Estado de Baja California
@@ -1398,7 +1399,7 @@ ARTÍCULO 125 BIS.- Fue adicionado por Decreto No. 258, publicado en el Periódi
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 258, POR EL QUE SE APRUEBA LA ADICIÓN DE LOS ARTÍCULOS 22 BIS Y 125 BIS; PUBLICADO EN EL PERIÓDICO OFICIAL No. 41, ÍNDICE, DE FECHA 14 DE JULIO DE 2023, TOMO CXXX, EXPEDIDO POR LA H. XXIV LEGISLATURA, SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
 
-ARTICULO TRANSITORIO
+**ARTICULO TRANSITORIO**
 
 ÚNICO.- Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 

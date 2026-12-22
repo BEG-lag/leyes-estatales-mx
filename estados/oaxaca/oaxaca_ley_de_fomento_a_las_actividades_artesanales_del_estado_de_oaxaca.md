@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-07-29'
 ---
 
 # Ley de Fomento a las Actividades Artesanales del Estado de Oaxaca
@@ -390,7 +391,7 @@ II. La utilización de mecanismos de promoción artesanal por región o rama, qu
 
 III. La promoción de acuerdos interinstitucionales, que faciliten el intercambio de servicios e infraestructura de apoyo para exhibiciones nacionales e internacionales.
 
-*Artículo reformado mediante decreto número 1444, aprobado por la LXV Legislatura del Estado el 5 de julio del 2023, publicado en el Periódico Oficial del Gobierno del Estado número 30 Octava Sección, de fecha 29 de julio del*
+*Artículo reformado mediante decreto número 1444, aprobado por la LXV Legislatura del Estado el 5 de julio del 2023, publicado en el Periódico Oficial del Gobierno del Estado número 30 Octava Sección, de fecha 29 de julio del 2023*
 
 ###### Artículo 33.
 

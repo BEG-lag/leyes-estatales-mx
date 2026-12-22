@@ -3,13 +3,14 @@ title: Ley para la Protección de Personas que Intervienen en el Procedimiento P
 slug: tamaulipas_ley_para_la_proteccion_de_personas_que_intervienen_en_el_procedimiento_penal_del_df371ef2
 kind: ley
 jurisdiction: Tamaulipas
-last_reform: '2023-06-20'
+last_reform: '2023-06-06'
 articles: 29
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20para%20la%20Proteccion%20Personas%20que%20intervienen%20Procedimiento%20Penal%20Edo%206%20DE%20JUNIO%202023.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-06-06'
 ---
 
 # Ley para la Protección de Personas que Intervienen en el Procedimiento Penal del Estado de Tamaulipas
@@ -402,7 +403,7 @@ Dado en la residencia del Poder Ejecutivo, en Victoria, Capital del Estado de Ta
 
 ATENTAMENTE.- SUFRAGIO EFECTIVO. NO REELECCIÓN.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- EGIDIO TORRE CANTÚ.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.- HERMINIO GARZA PALACIOS.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. LXIV-554, DEL 30 DE JUNIO DE 2021 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 83, DEL 14 DE JULIO DE 2021.
 
@@ -411,8 +412,6 @@ ARTÍCULO ÚNICO. El presente Decreto entrará en vigor al día siguiente al de 
 2\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. 65-582, DEL 18 DE MAYO DE 2023 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 67, DEL 6 DE JUNIO DE 2023.
 
 ARTÍCULO ÚNICO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
-
-.
 
 LEY PARA LA PROTECCIÓN DE PERSONAS QUE INTERVIENEN EN EL PROCEDIMIENTO PENAL DEL ESTADO DE TAMAULIPAS
 

@@ -1,5 +1,5 @@
 ---
-title: Ley de Coordinación Metropolitana de Lc Aiudad de Méxicom
+title: Ley de Coordinación Metropolitana de la Ciudad de México
 slug: ciudad_de_mexico_ley_de_coordinacion_metropolitana_de_lc_aiudad_de_mexicom
 kind: ley
 jurisdiction: Ciudad de México
@@ -9,10 +9,16 @@ source: https://www.congresocdmx.gob.mx/archivo-43db5328df193436d4ab95bd113d0535
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-22'
+congress_last_reform: '2020-12-16'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra la misma última reforma.
 ---
 
-# Ley de Coordinación Metropolitana de Lc Aiudad de Méxicom
+# Ley de Coordinación Metropolitana de la Ciudad de México
+
+### TíTULO ÚNICO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO ÚNICO · Disposiciones Generales
 
 ###### Artículo 1.
 
@@ -148,19 +154,19 @@ TERCERO. A partir de la publicación de la ley, el Jefe de Gobierno cuenta con s
 
 En cumplimiento de lo dispuesto por el artículo 122, Apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II del Estatuto de Gobierno del Distrito Federal, y para su debida publicación y observancia expido el presente Decreto Promulgatorio, en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los trece días del mes de diciembre de dos mil siete.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ÁNGEL ÁVILA PÉREZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA LA LEY DE DESARROLLO METROPOLITANO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 2 DE OCTUBRE DE 2008.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA LA LEY DE DESARROLLO METROPOLITANO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 2 DE OCTUBRE DE 2008.**
 
 PRIMERO. La presente reforma entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal. Se ordena su publicación en el Diario Oficial de la Federación para su mayor difusión.
 
 SEGUNDO. A más tardar en 90 días deberán actualizarse las disposiciones reglamentarias para dar cumplimiento a esta reforma.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 4 DE LA LEY DE DESARROLLO METROPOLITANO PARA EL DISTRITO FEDERAL. EL 8 DE OCTUBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 4 DE LA LEY DE DESARROLLO METROPOLITANO PARA EL DISTRITO FEDERAL. EL 8 DE OCTUBRE DE 2014.**
 
 PRIMERO.- La presente reforma entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal. Para su mayor difusión Publíquese en el Diario Oficial de la Federación.
 
 SEGUNDO. A más tardar en 90 días deberán actualizarse las disposiciones reglamentarias para dar cumplimiento a esta reforma.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE DESARROLLO METROPOLITANO PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 03 DE ABRIL DE 2018.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE DESARROLLO METROPOLITANO PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 03 DE ABRIL DE 2018.**
 
 PRIMERO.- Publíquese el presente Decreto en la Gaceta Oficial de la Ciudad de México, y para su mayor difusión publíquese en el Diario Oficial de la Federación.
 
@@ -174,7 +180,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los veintiocho días del mes de marzo del año dos mil dieciocho.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.- EL SECRETARIO DE FINANZAS, EDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA EL PRIMER PÁRRAFO Y LA FRACCIÓN I DEL ARTÍCULO 4 DE LA LEY DE COORDINACIÓN METROPOLITANA DE LA CIUDAD DE MÉXICO PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÈXICO EL DÌA 16 DE DICIEMBRE DE 2020.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA EL PRIMER PÁRRAFO Y LA FRACCIÓN I DEL ARTÍCULO 4 DE LA LEY DE COORDINACIÓN METROPOLITANA DE LA CIUDAD DE MÉXICO PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÈXICO EL DÌA 16 DE DICIEMBRE DE 2020.**
 
 Primero. Publíquese en la Gaceta Oficial del Gobierno de la Ciudad de México.
 

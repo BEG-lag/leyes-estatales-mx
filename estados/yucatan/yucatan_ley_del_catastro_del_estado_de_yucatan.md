@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-09-04'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley del Catastro del Estado de Yucatán
@@ -902,7 +904,7 @@ Publicado en el Diario Oficial del Estado el 14 de agosto de 1998
 
 ARTÍCULO ÚNICO.- Se Reformaron los artículos 4, 5 Fracción X; 9 fracciones II, III y IV, 10, 11 primer párrafo, fracción III; 12 primer párrafo, fracción I y IV; 13 primer párrafo; 14 primer párrafo, fracciones I, II y IV; 15, 16, 18, 21 último párrafo; 22 segundo párrafo; 23, 27, 28, 34, 35, 37, 41, 51 primer párrafo; 52, 53 primero, tercero y cuarto párrafo; 54; y, 56 primer párrafo; todos de la Ley del Catastro del Estado de Yucatán. De conformidad con el Decreto número 157 publicado en el Diario Oficial del Estado el 14 de agosto de 1998.
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 PRIMERO.- Este decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial del Gobierno del Estado y deroga todas las disposiciones legales que a él se opongan.
 
@@ -1142,7 +1144,7 @@ el 4 de septiembre de 2024
 
 Artículo único. Se reforma el artículo 2; se adiciona la fracción IV al artículo 3; se reforman los artículos 4, 5, 6, 7, 8, 8 Bis, 9 y 10; se adicionan los artículos 10 Bis y 10 Ter; se reforman los artículos 11, 12 y 13; se adicionan los artículos 13 Bis y 13 Ter; se reforma el artículo 15; se adiciona el artículo 15 Bis; se reforman los artículos 25, 27, 28, 29, 30, 32, 35, 36 y 37; se adiciona la fracción VI al artículo 43, recorriéndose en su numeración la actual fracción VI para pasar a ser la fracción VII de dicho artículo; la fracción VIII al artículo 44, recorriéndose en su numeración las actuales fracciones VIII y IX para pasar a ser las fracciones IX y X del mismo, y la fracción VI al artículo 50, recorriéndose en su numeración la actual fracción VI para pasar a ser la fracción VII de dicho artículo; se reforma la fracción IV del artículo 51 y los artículos 53 y 54; se adiciona el Capítulo Noveno denominado “De las responsabilidades de los servidores públicos”, que contiene el artículo 57, todos de la Ley del Catastro del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor
 

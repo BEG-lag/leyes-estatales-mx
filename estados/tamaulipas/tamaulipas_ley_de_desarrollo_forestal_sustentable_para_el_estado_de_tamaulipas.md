@@ -3,13 +3,14 @@ title: Ley de Desarrollo Forestal Sustentable para el Estado de Tamaulipas
 slug: tamaulipas_ley_de_desarrollo_forestal_sustentable_para_el_estado_de_tamaulipas
 kind: ley
 jurisdiction: Tamaulipas
-last_reform: '2026-12-18'
+last_reform: '2026-12-04'
 articles: 124
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20Desarrollo%20Forestal%20Sustentable%2004-12-2026.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-04'
 ---
 
 # Ley de Desarrollo Forestal Sustentable para el Estado de Tamaulipas
@@ -1400,7 +1401,7 @@ Dado en la residencia del Poder Ejecutivo en Ciudad Victoria, Capital del Estado
 
 ATENTAMENTE.- SUFRAGIO EFECTIVO. NO REELECCIÓN.- GOBERNADOR CONSTITUCIONAL DEL ESTADO.- EUGENIO HERNÁDEZ FLORES.- Rúbrica.- SECRETARIO GENERAL DE GOBIERNO.- ANTONIO MARTINEZ TORRES.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO NÚMERO LX-19, DEL 2 DE JUNIO DE 2008 Y PUBLICADO EN EL PERIÓDICO OFICIAL NÚMERO 69, DEL 5 DE JUNIO DE 2008.
 

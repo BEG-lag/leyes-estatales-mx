@@ -8,7 +8,7 @@ articles: 89
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20VALUACION%20PARA%20EL%20ESTADO%20DE%20DURANGO.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2021-07-25'
 ---

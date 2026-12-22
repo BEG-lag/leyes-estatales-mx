@@ -8,8 +8,9 @@ articles: 90
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Presupuesto_responsabilidad_hacendaria_15OCT2020.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2017-01-28'
 ---
 
 # Ley de Presupuesto y Responsabilidad Hacendaria del Estado de Colima

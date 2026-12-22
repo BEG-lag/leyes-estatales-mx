@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-23'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Juanacatlán, Jalisco para el ejercicio fiscal 2026
@@ -3657,8 +3659,6 @@ J. Transferencias y Asignaciones | - | - | - | - | 7,623,901.08 | 8,934,442.72
 K. Convenios | - | - | - | - | - | -
 
 L. Otros Ingresos de Libre Disposición | - | - | - | - | - | -
-
-\| | | | | | -
 
 2\. Transferencias Federales Etiquetadas | - | - | - | - | 33,062,989.82 | 35,125,505.50
 

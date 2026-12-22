@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-25'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Jocotepec, Jalisco para el ejercicio fiscal 2026
@@ -3968,8 +3970,6 @@ XVIII. Impresión Rayos X:
 
 2\. Grande por placa: \$140.02
 
-.
-
 XIX. Análisis clínicos, por cada uno, de:
 
 1\. Hematología:
@@ -4518,7 +4518,7 @@ c. Por uso de las siguientes instalaciones y equipos en los centros culturales p
 
 ###### Artículo 132.
 
-Por el uso de instalaciones deportivas municipales: |
+Por el uso de instalaciones deportivas municipales:
 
 I. Por el ingreso a unidades deportivas, una vez que el municipio instale enmallad o cerca que garantice el control de ingreso Niños \$3.31 Adultos: \$6.62 Se exceptúa de pago a personas de la tercera edad, personas con discapacidad, menores de 12 años que pertenezcan a Instituciones de Asistencia Social y alumnos de escuelas municipales de iniciación deportiva con credencial y en horario de su clase.
 

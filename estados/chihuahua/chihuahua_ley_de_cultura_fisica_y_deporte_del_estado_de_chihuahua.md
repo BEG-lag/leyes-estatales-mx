@@ -3,7 +3,7 @@ title: Ley de Cultura Física y Deporte del Estado de Chihuahua
 slug: chihuahua_ley_de_cultura_fisica_y_deporte_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2024-12-18'
+last_reform: '2026-05-27'
 articles: 156
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/24.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -2054,7 +2054,7 @@ Publicado en el Periódico Oficial del Estado No. 77 del 25 de septiembre de 201
 
 ARTÍCULO SEGUNDO.- Se reforman los artículos 16 y 19 de la Ley de Cultura Física y Deporte del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- Una vez que el presente Decreto se publique en el Periódico Oficial del Estado, el mismo entrará en vigor el día 4 de octubre de 2010.
 
@@ -2144,7 +2144,7 @@ Publicado en el Periódico Oficial del Estado No. 57 del 16 de julio de 2014
 
 ARTÍCULO ÚNICO.- Se REFORMAN los artículos 2, en sus fracciones I, II, III, IV, V, VI y IX; 3, fracciones VII, IX y X; 4, en sus fracciones II y V; 5; 6; 8, párrafo primero; 9, párrafo primero; 10, fracciones V y VI; 11; 12, fracciones I, III y IV; 19, párrafo primero; 21, fracciones VI, IX y XXVI; 23, fracciones XV, XVI, XVIII, XXX y XXXI; 26, fracciones I, II, III, IV, XI, XII, XIII, XIV, XIX, XX, XXII y XXIII; se modifica la denominación de las Secciones Tercera y Cuarta del Capítulo Segundo del Título II; 39; 40, párrafo primero; 41, fracciones I, II y III; 42, en sus párrafos primero, segundo, tercero y cuarto; 46, párrafo primero; 47; 49, fracción II; 54, párrafo segundo; 58, fracciones I, II, IV, V y VI; 67; 71; 72; 75; 77, párrafos primero y segundo; 78; 80, párrafos primero y segundo; 83; 85; 87; 89, párrafo primero; 91; 92; 94, fracciones II, III y VI; 100; 101, párrafos primero y segundo; 105; 108; 109; 110; 112; se modifica la denominación del Capítulo Sexto del Título IV; 118, párrafo primero; 119, fracciones I y II; 120, párrafo primero; 121, fracciones I, II, III, IV y V; 122, fracción I; se ADICIONAN los artículos 2, en sus fracciones VI Bis, VI Ter y VII Bis; 3, en sus fracciones IV Bis, XI y XII; 4, fracciones VII, VIII, IX, X, XI, XII y XIII; 8, en sus fracciones I, II, III, IV y un segundo párrafo; 9, párrafo segundo; 10, párrafo segundo; 19, párrafos segundo, tercero, cuarto y quinto; 21, en sus fracciones I Bis, XV Bis, XV Ter, XXVIII, XXIX, XXX y XXXI; 23, fracciones XXXII, XXXIII, XXXIV y XXXV; 23 Bis; 26, fracciones I Bis, XXIV, XXV, XXVI, XXVII, XXVIII y XXIX; 38 Bis; 41, con un párrafo segundo a la fracción I, así como las fracciones IV, V, VI, VII y VIII; 44, párrafo segundo; 44-A; 44-B; 49, fracción IV; 50, párrafos tercero, cuarto y quinto; 55, fracciones IV, V, VI, VII y VIII, del párrafo segundo; 58, con los incisos a), b), c), d), e), f) y g) a la fracción IV y VII; 61-A, 61-B y 61-C; 66, párrafos segundo y tercero; al Título IV denominado De la Cultura Física y el Deporte, los artículos 70-A y 70-B; 72 Bis; 80, párrafo tercero; 82 Bis; 85, párrafo segundo; 89, párrafo segundo; 92 Bis; 94, fracción VIII; 101, párrafo tercero; 115-A; 115-B; 115-C; 115-D; 115-E; 115-F; 115-G; 115-H; 117 Bis; 119, párrafo segundo; 122, fracción V con los incisos a), b), c) y d); 124 y 125; se DEROGAN los artículos 12, en sus fracciones V y VI; 42, párrafo quinto; 43, párrafo segundo, y 45, todos de la Ley de Cultura Física y Deporte del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2170,7 +2170,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO OCTAVO.- Se reforman los artículos 3 fracción IV Bis, 16, 19 segundo párrafo y el artículo 24 de la Ley de Cultura Física y Deporte del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -2222,7 +2222,7 @@ Publicado en el Periódico Oficial del Estado No. 15 del 22 de febrero de 2017
 
 ARTÍCULO DÉCIMO.- Se reforman los artículos 122, fracción V, inciso c); y 124, tercer párrafo; todos de la Ley de Cultura Física y Deporte del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, de conformidad a lo dispuesto por el último párrafo del artículo 202 de la Constitución Política del Estado de Chihuahua.
 
@@ -2326,7 +2326,7 @@ Publicado en el Periódico Oficial del Estado No. 61 del 02 de agosto de 2023
 
 ARTÍCULO ÚNICO.- Se REFORMAN los artículos 38 Bis, fracción VII; y el segundo párrafo; 70-A, cuarto párrafo; y 82 Bis, primer párrafo; y se ADICIONAN a los artículos 38 Bis, fracción I, un segundo párrafo; así como un tercer párrafo; y 114, un segundo párrafo; todos de la Ley de Cultura Física y Deporte del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2348,7 +2348,7 @@ Publicado en el Periódico Oficial del Estado no. 64 del 10 de agosto de 2024
 
 ARTÍCULO ÚNICO.- Se REFORMA el artículo 31 Bis, fracciones I y II; y se ADICIONAN a los artículos 4, la fracción IX Bis; 26, la fracción XXVIII Bis; y al Título II, el Capítulo Cuarto, así como los artículos 66-A al 66-F, de la Ley de Cultura Física y Deporte del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2374,7 +2374,7 @@ Publicado en el Periódico Oficial del Estado No. 67 del 21 de agosto de 2024
 
 ARTÍCULO ÚNICO.- Se REFORMAN los artículos 2, fracciones X y XI; 12, fracción IV; 23, fracción III; y 26, fracción XXIX; y se ADICIONAN a los artículos 2, la fracción XII; 4, las fracciones XV y XVI; 26, la fracción XXX; 55, párrafo segundo, la fracción IX; y 58, fracción IV, un inciso h); de la Ley de Cultura Física y Deporte del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2438,24 +2438,24 @@ CAPÍTULO SÉPTIMO DE LAS INFRACCIONES Y SANCIONES | DEL 116 AL 125
 
 TRANSITORIOS | DEL PRIMERO AL NOVENO
 
-TRANSITORIO DEL ARTÍCULO SEGUNDO | ÚNICO
+**TRANSITORIO DEL ARTÍCULO SEGUNDO | ÚNICO**
 
-TRANSITORIOS DEL DECRETO 786-09 I P.O. | DEL PRIMERO AL DÉCIMO
+**TRANSITORIOS DEL DECRETO 786-09 I P.O. | DEL PRIMERO AL DÉCIMO**
 
-TRANSITORIOS DEL DECRETO 1143-2010 XII P.E. | DEL PRIMERO AL VEGÉSIMO QUINTO
+**TRANSITORIOS DEL DECRETO 1143-2010 XII P.E. | DEL PRIMERO AL VEGÉSIMO QUINTO**
 
-TRANSITORIOS DEL DECRETO No. 859-2012 VII P.E. | DEL PRIMERO AL SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 859-2012 VII P.E. | DEL PRIMERO AL SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. 479-2014 II P.O. | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO No. 479-2014 II P.O. | DEL PRIMERO AL CUARTO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFCLC/266/2017 I P.E. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXV/RFCLC/266/2017 I P.E. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO LXVI/RFLEY/1057/2021/XIV P.E. | DEL PRIMERO AL DÉCIMO
+**TRANSITORIOS DEL DECRETO LXVI/RFLEY/1057/2021/XIV P.E. | DEL PRIMERO AL DÉCIMO**
 
-TRANSITORIOS DEL DECRETO LXVII/RFLEY/0568/2023 II P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO LXVII/RFLEY/0568/2023 II P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO LXVII/RFLEY/0882/2024 XIII P.E. | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO LXVII/RFLEY/0882/2024 XIII P.E. | DEL PRIMERO AL CUARTO**
 
-TRANSITORIOS DEL DECRETO LXVII/RFLEY/0859/2024 II P.O. | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO LXVII/RFLEY/0859/2024 II P.O. | DEL PRIMERO AL CUARTO**

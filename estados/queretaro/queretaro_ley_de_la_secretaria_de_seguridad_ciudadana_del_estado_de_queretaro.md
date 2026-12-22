@@ -744,7 +744,7 @@ Los integrantes del Consejo Consultivo tendrán derecho a voz y voto, excepto el
 
 ###### Artículo 45.
 
-Para que sean válidos los acuerdos emitidos por el Consejo, se requiere la presencia del Presidente o su suplente, y del Secretario del Consejo, así́ como de la mayoría de los miembros del Consejo Consultivo.
+Para que sean válidos los acuerdos emitidos por el Consejo, se requiere la presencia del Presidente o su suplente, y del Secretario del Consejo, así como de la mayoría de los miembros del Consejo Consultivo.
 
 ### Título Octavo · De la Coordinación de Proyectos Interinstitucionales (Adición P. O. No. 87, 30-IX-21)
 

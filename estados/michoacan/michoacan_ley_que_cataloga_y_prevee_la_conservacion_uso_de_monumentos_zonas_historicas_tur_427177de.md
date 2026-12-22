@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Michoacán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1974-08-08'
 ---
 
 # Ley que Cataloga y Prevee la Conservación, Uso de Monumentos, Zonas Históricas, Turísticas y Arqueológicas del Estado de Michoacán

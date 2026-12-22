@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-11-09'
 ---
 
 # Ley de Coordinación para el Establecimiento y Desarrollo de las Zonas Económicas Especiales en el Estado de Chiapas
@@ -307,5 +308,3 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado Libre y Soberano
 De conformidad con la fracción I, del artículo 44, de la Constitución Política local y para su observancia, promulgo el presente Decreto en la residencia del Poder Ejecutivo del Estado, en la ciudad de Tuxtla Gutiérrez, Chiapas; a los 09 días del mes de Noviembre del año dos mil dieciséis.
 
 Manuel Velasco Coello Gobernador del Estado.- Juan Carlos Gómez Aranda.- Rubricas.
-
-.

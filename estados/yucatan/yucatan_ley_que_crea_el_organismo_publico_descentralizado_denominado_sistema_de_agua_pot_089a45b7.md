@@ -3,8 +3,7 @@ title: Ley que Crea el Organismo Público Descentralizado Denominado Sistema de 
 slug: yucatan_ley_que_crea_el_organismo_publico_descentralizado_denominado_sistema_de_agua_pot_089a45b7
 kind: ley
 jurisdiction: Yucatán
-last_reform: '1999-12-30'
-articles: 0
+articles: 14
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/ley_97.pdf
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
@@ -15,25 +14,21 @@ congress_last_reform: '1999-12-30'
 
 # Ley que Crea el Organismo Público Descentralizado Denominado Sistema de Agua Potable y Alcantarillado del Municipio de Seyé, Yucatán
 
-GOBIERNO DEL ESTADO PODER EJECUTIVO
+###### Artículo 1.
 
-DECRETO 240
+Se crea un Organismo Público Municipal descentralizado, con personalidad jurídica y patrimonio propio, que se denominará Sistema de Agua Potable y Alcantarillado del Municipio de Seyé, Yucatán, con la finalidad esencial de construir, rehabilitar, ampliar, operar, administrar, conservar y mejorar el Sistema de Agua Potable y Alcantarillado del Municipio de Seyé, Yucatán.
 
-CIUDADANO VÍCTOR MANUEL CERVERA PACHECO, GOBERNADOR CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE YUCATÁN, A SUS HABITANTES HAGO SABER:
+###### Artículo 2.
 
-"EL H. CONGRESO DEL ESTADO LIBRE Y SOBERANO DE YUCATAN, D E C R E T A :
+El Sistema de Agua Potable y Alcantarillado del Municipio de Seyé, Yucatán, para la realización de sus actividades y el cumplimiento de sus obligaciones, tendrá su domicilio en la cabecera municipal de Seyé, Yucatán.
 
-LEY QUE CREA EL ORGANISMO PÚBLICO DESCENTRALIZADO
+###### Artículo 3.
 
-DENOMINADO SISTEMA DE AGUA POTABLE Y ALCANTARILLADO DEL MUNICIPIO DE SEYÉ, YUCATÁN.
+El patrimonio del Sistema de Agua Potable y Alcantarillado del Municipio de Seyé, Yucatán, se integrará con los bienes y activos que le transfiera el actual Sistema de Agua Potable de Seyé, con que cuenta para su operación, con las inversiones y adquisiciones que requieran los servicios.
 
-¬Artículo 1.-¬ Se crea un Organismo Público Municipal descentralizado, con personalidad jurídica y patrimonio propio, que se denominará Sistema de Agua Potable y Alcantarillado del Municipio de Seyé, Yucatán, con la finalidad esencial de construir, rehabilitar, ampliar, operar, administrar, conservar y mejorar el Sistema de Agua Potable y Alcantarillado del Municipio de Seyé, Yucatán.
+###### Artículo 4.
 
-¬Artículo 2.-¬ El Sistema de Agua Potable y Alcantarillado del Municipio de Seyé, Yucatán, para la realización de sus actividades y el cumplimiento de sus obligaciones, tendrá su domicilio en la cabecera municipal de Seyé, Yucatán.
-
-¬Artículo 3.-¬ El patrimonio del Sistema de Agua Potable y Alcantarillado del Municipio de Seyé, Yucatán, se integrará con los bienes y activos que le transfiera el actual Sistema de Agua Potable de Seyé, con que cuenta para su operación, con las inversiones y adquisiciones que requieran los servicios.
-
-¬Artículo 4.-¬ El Sistema de Agua Potable y Alcantarillado del Municipio de Seyé, Yucatán, deberá llevar un libro de inventario debidamente autorizado y actualizado que contendrá:
+El Sistema de Agua Potable y Alcantarillado del Municipio de Seyé, Yucatán, deberá llevar un libro de inventario debidamente autorizado y actualizado que contendrá:
 
 I. La descripción de los bienes muebles e inmuebles que formen su patrimonio, fecha y forma de adquisición.
 
@@ -41,13 +36,17 @@ II. El destino de dichos bienes y movimientos que llegasen a ocurrir, en relaci�
 
 III. Otros aspectos que modifiquen substancialmente su patrimonio, tales como créditos que requieran, donaciones, aportaciones, cobros por servicios y cualesquiera otros actos que afecten su patrimonio de operaciones.
 
-¬Artículo 5.-¬ La dirección y administración del Sistema de Agua Potable y Alcantarillado del Municipio de Seyé, Yucatán, corresponde:
+###### Artículo 5.
+
+La dirección y administración del Sistema de Agua Potable y Alcantarillado del Municipio de Seyé, Yucatán, corresponde:
 
 I. Al Consejo Directivo, y
 
 II. Al Director del Sistema.
 
-¬Artículo 6.-¬ El Consejo Directivo del Sistema de Agua Potable y Alcantarillado del Municipio de Seyé, Yucatán, estará integrado por:
+###### Artículo 6.
+
+El Consejo Directivo del Sistema de Agua Potable y Alcantarillado del Municipio de Seyé, Yucatán, estará integrado por:
 
 I. El Presidente del Consejo Directivo que será el titular de la Presidencia Municipal, en su carácter de Primer Regidor del H. Ayuntamiento;
 
@@ -67,7 +66,9 @@ Los vocales 2º, 3º y 4º como representativos de entidades normativas y de apo
 
 VIII. Un comisario, que será un representante de la Contraloría General del Gobierno del Estado.
 
-¬Artículo 7.-¬ Son facultades del Consejo Directivo del Sistema de Agua Potable y Alcantarillado del Municipio de Seyé, Yucatán:
+###### Artículo 7.
+
+Son facultades del Consejo Directivo del Sistema de Agua Potable y Alcantarillado del Municipio de Seyé, Yucatán:
 
 I. Hacer cumplir las normas generales y establecer los criterios y políticas que deban orientar las actividades del sistema;
 
@@ -87,11 +88,17 @@ VIII. Aprobar el reglamento interno del sistema correspondiente, y
 
 IX. Fijar la percepción del Director y del personal del sistema.
 
-¬Artículo 8.-¬ El Consejo Directivo sesionará ordinariamente cuando menos una vez cada tres meses y extraordinariamente las veces que sea necesario. Las sesiones ordinarias y extraordinarias serán convocadas por el Presidente y Secretario del Consejo Directivo o cuando lo convoquen el veinticinco por ciento más uno de los integrantes del Consejo Directivo, con derecho a voto.
+###### Artículo 8.
 
-¬Artículo 9.-¬ Los miembros del Consejo Directivo del Sistema de Agua Potable y Alcantarillado no percibirán sueldo ni emolumento alguno por sus funciones, teniendo éstas carácter honorario, excepto el Director.
+El Consejo Directivo sesionará ordinariamente cuando menos una vez cada tres meses y extraordinariamente las veces que sea necesario. Las sesiones ordinarias y extraordinarias serán convocadas por el Presidente y Secretario del Consejo Directivo o cuando lo convoquen el veinticinco por ciento más uno de los integrantes del Consejo Directivo, con derecho a voto.
 
-¬Artículo 10.-¬ El Director tendrá las siguientes facultades y obligaciones:
+###### Artículo 9.
+
+Los miembros del Consejo Directivo del Sistema de Agua Potable y Alcantarillado no percibirán sueldo ni emolumento alguno por sus funciones, teniendo éstas carácter honorario, excepto el Director.
+
+###### Artículo 10.
+
+El Director tendrá las siguientes facultades y obligaciones:
 
 I. Ejecutar los programas que le sean señalados por el Consejo Directivo;
 
@@ -115,13 +122,21 @@ X. Asistir a las sesiones del Consejo Directivo con voz pero sin voto, y
 
 XI. Las demás que le señale el Consejo Directivo.
 
-¬Artículo 11.-¬ Los superávit del sistema se destinarán en la proporción que apruebe el Consejo Directivo a incrementar sus actividades de ampliación, operación, conservación y administración.
+###### Artículo 11.
 
-¬Artículo 12.- ¬ El Consejo Directivo implementará los medios de auditoría y vigilancia que juzgue necesarios para el buen desempeño de los objetivos y actividades del Sistema de Agua Potable y Alcantarillado del Municipio de Seyé, Yucatán. Las cuentas del organismo público descentralizado serán enviadas para su revisión y glosa a la Contaduría Mayor de Hacienda del H. Congreso del Estado, al presentarse la cuenta pública del H. Ayuntamiento de Seyé, Yucatán.
+Los superávit del sistema se destinarán en la proporción que apruebe el Consejo Directivo a incrementar sus actividades de ampliación, operación, conservación y administración.
 
-¬Artículo 13.-¬ Las relaciones de trabajo entre el sistema y sus trabajadores se regirán por las disposiciones contenidas en la Ley de los Trabajadores al Servicio del Estado y Municipios de Yucatán.
+###### Artículo 12.
 
-¬Artículo 14.-¬ Cuando por razones de interés general o por disposición legal y previa autorización del H. Congreso del Estado, dejare de existir el Sistema de Agua Potable y Alcantarillado del Municipio de Seyé, Yucatán, todos los bienes que formen su patrimonio pasarán a formar parte del patrimonio del Municipio de Seyé, Yucatán.
+El Consejo Directivo implementará los medios de auditoría y vigilancia que juzgue necesarios para el buen desempeño de los objetivos y actividades del Sistema de Agua Potable y Alcantarillado del Municipio de Seyé, Yucatán. Las cuentas del organismo público descentralizado serán enviadas para su revisión y glosa a la Contaduría Mayor de Hacienda del H. Congreso del Estado, al presentarse la cuenta pública del H. Ayuntamiento de Seyé, Yucatán.
+
+###### Artículo 13.
+
+Las relaciones de trabajo entre el sistema y sus trabajadores se regirán por las disposiciones contenidas en la Ley de los Trabajadores al Servicio del Estado y Municipios de Yucatán.
+
+###### Artículo 14.
+
+Cuando por razones de interés general o por disposición legal y previa autorización del H. Congreso del Estado, dejare de existir el Sistema de Agua Potable y Alcantarillado del Municipio de Seyé, Yucatán, todos los bienes que formen su patrimonio pasarán a formar parte del patrimonio del Municipio de Seyé, Yucatán.
 
 ## TRANSITORIOS
 

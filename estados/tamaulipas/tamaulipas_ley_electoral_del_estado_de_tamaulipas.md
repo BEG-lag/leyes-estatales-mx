@@ -4,12 +4,13 @@ slug: tamaulipas_ley_electoral_del_estado_de_tamaulipas
 kind: ley
 jurisdiction: Tamaulipas
 last_reform: '2026-05-29'
-articles: 438
+articles: 445
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20Electoral%20del%20Estado%20de%20Tamaulipas%2029-mayo-2026-1-.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-05-29'
 ---
 
 # Ley Electoral del Estado de Tamaulipas
@@ -3674,9 +3675,13 @@ Respecto de los sobres recibidos después del plazo señalado, se elaborará una
 
 El día de la jornada electoral, la persona titular de la Secretaría Ejecutiva rendirá al Consejo General del Instituto, informe previo respecto del número de sobres remitidos por tamaulipecos y tamaulipecas en el extranjero, clasificando por país de residencia de los electores, así como de los sobres recibidos fuera del plazo referido.
 
-Artículo 297 Sexdecies.- Las mesas de escrutinio y cómputo se instalarán a las diecisiete horas del día de la jornada electoral. A las dieciocho horas iniciará el escrutinio y cómputo de la votación emitida en el extranjero.
+###### Artículo 297 Sexdecies.
 
-Artículo 297 Septendecies.- Para el escrutinio y cómputo de los votos emitidos en el extranjero para la elección de la Gubernatura del Estado, se aplicará lo siguiente:
+Las mesas de escrutinio y cómputo se instalarán a las diecisiete horas del día de la jornada electoral. A las dieciocho horas iniciará el escrutinio y cómputo de la votación emitida en el extranjero.
+
+###### Artículo 297 Septendecies.
+
+Para el escrutinio y cómputo de los votos emitidos en el extranjero para la elección de la Gubernatura del Estado, se aplicará lo siguiente:
 
 I. El Consejo General hará llegar a los presidentes o presidentas de las mesas directivas de casilla la lista de votantes tamaulipecos y tamaulipecas en el extranjero en la que conste los nombres de los electores que votaron dentro del plazo establecido, junto con los sobres de resguardo correspondientes a dicho listado;
 
@@ -3692,21 +3697,31 @@ VI. Para determinar la validez o nulidad del voto, será aplicable lo conducente
 
 VII. Concluido lo anterior, se levantará el acta de escrutinio y cómputo.
 
-Artículo 297 Octodecies.- Las actas de escrutinio y cómputo de cada mesa serán conjuntadas y sumados sus resultados, lo que constituirá el cómputo de la votación estatal recibida del extranjero.
+###### Artículo 297 Octodecies.
+
+Las actas de escrutinio y cómputo de cada mesa serán conjuntadas y sumados sus resultados, lo que constituirá el cómputo de la votación estatal recibida del extranjero.
 
 El Consejo General, el miércoles siguiente al día de la elección, realizará la suma de los resultados consignados en las actas de escrutinio y cómputo de las mesas, para obtener el cómputo de la votación estatal recibida del extranjero, lo cual se hará constar en acta que será firmada por sus integrantes y por los representantes.
 
 #### CAPÍTULO IV · Disposiciones Generales
 
-Artículo 297 Novodecies.- Quedan prohibidas en el extranjero, en cualquier tiempo, las actividades, actos y propaganda electoral a que se refiere esta Ley.
+###### Artículo 297 Novodecies.
+
+Quedan prohibidas en el extranjero, en cualquier tiempo, las actividades, actos y propaganda electoral a que se refiere esta Ley.
 
 La violación a lo establecido en el párrafo anterior podrá ser denunciada ante el Instituto, por las personas representantes de los partidos políticos, Coaliciones o Candidaturas independientes ante el Consejo General, mediante queja presentada por escrito, debidamente fundada y motivada, y aportando los medios de prueba.
 
-Artículo 297 Vicies.- El Consejo General, una vez aprobados los registros de candidatos y candidatas a la Gubernatura y finalizado el plazo para la inscripción en el listado de tamaulipecos y tamaulipecas en el extranjero, procederá de inmediato a elaborar las boletas en número que corresponda al listado, así como el material y documentación electoral necesarios. Las boletas deberán llevar la leyenda "voto de tamaulipecos y tamaulipecas en el extranjero".
+###### Artículo 297 Vicies.
 
-Artículo 297 Unvicies.- El Consejo General establecerá las medidas para salvaguardar la confidencialidad de los datos personales contenidos en la lista de votantes tamaulipecos y tamaulipecas en el extranjero, la cual no será exhibida fuera del territorio estatal.
+El Consejo General, una vez aprobados los registros de candidatos y candidatas a la Gubernatura y finalizado el plazo para la inscripción en el listado de tamaulipecos y tamaulipecas en el extranjero, procederá de inmediato a elaborar las boletas en número que corresponda al listado, así como el material y documentación electoral necesarios. Las boletas deberán llevar la leyenda "voto de tamaulipecos y tamaulipecas en el extranjero".
 
-Artículo 297 Duovicies.- Son aplicables, en todo lo que no contravenga a las normas del presente Libro, las demás disposiciones conducentes de esta Ley, la Ley General de Instituciones y Procedimientos Electorales y las demás leyes aplicables.
+###### Artículo 297 Unvicies.
+
+El Consejo General establecerá las medidas para salvaguardar la confidencialidad de los datos personales contenidos en la lista de votantes tamaulipecos y tamaulipecas en el extranjero, la cual no será exhibida fuera del territorio estatal.
+
+###### Artículo 297 Duovicies.
+
+Son aplicables, en todo lo que no contravenga a las normas del presente Libro, las demás disposiciones conducentes de esta Ley, la Ley General de Instituciones y Procedimientos Electorales y las demás leyes aplicables.
 
 ## LIBRO OCTAVO · Régimen Sancionador Electoral
 
@@ -5180,7 +5195,7 @@ Dado en la residencia del Poder Ejecutivo, en Victoria, Capital del Estado de Ta
 
 ATENTAMENTE.- SUFRAGIO EFECTIVO. NO REELECCIÓN.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- EGIDIO TORRE CANTÚ.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.- HERMINIO GARZA PALACIOS.- Rúbrica
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. LXII-674, EXPEDIDO EL 4 DE NOVIEMBRE DE 2015 Y PUBLICADO EN EL PERIÓDICO OFICIAL EXTRAORDINARIO No. 5, DEL 9 DE NOVIEMBRE DE 2015.
 

@@ -8,8 +8,16 @@ articles: 116
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20de%20Turismo%20del%20Estado%20de%20Tam%2006-julio-2026.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2026-07-06'
+pending_reforms:
+- published: '2026-11-20'
+  gazette: Periódico Oficial del Estado de Tamaulipas
+  decree: 66-1462
+  in_force: '2026-11-21'
+  articles:
+  - '3'
 ---
 
 # Ley de Turismo del Estado de Tamaulipas
@@ -1440,7 +1448,7 @@ Dado en la residencia del Poder Ejecutivo, en Victoria, Capital del Estado de Ta
 
 ATENTAMENTE.- SUFRAGIO EFECTIVO. NO REELECCIÓN.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- EGIDIO TORRE CANTÚ.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.- HERMINIO GARZA PALACIOS.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. LXII-336, DEL 12 DE NOVIEMBRE DE 2014 Y PUBLICADO EN EL ANEXO AL PERIÓDICO OFICIAL No. 141, DEL 25 DE NOVIEMBRE DE 2014.
 

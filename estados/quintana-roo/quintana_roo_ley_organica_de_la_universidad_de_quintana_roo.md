@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-03-24'
 ---
 
 # Ley Orgánica de la Universidad de Quintana Roo
@@ -774,7 +775,7 @@ Nelson Lezama Mendoza Margarito Buitrón Hernández ARTÍCULOS TRANSITORIOS DE D
 
 DECRETO 137 DE LA VIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUINTANA ROO EL 10 DE JULIO DE 1998.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTICULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Quintana Roo.
 
@@ -864,7 +865,7 @@ Lic. Marilyn Rodríguez Marrufo Lic. Alondra Maribell Herrera Pavón
 
 DECRETO 063 DE LA XIV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUINTANA ROO EL 04 DE DICIEMBRE DE 2013.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 

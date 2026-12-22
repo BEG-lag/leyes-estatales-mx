@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-10'
 ---
 
 # Ley de Ingresos del Municipio de Puerto Morelos, del Estado de Quintana Roo, para el Ejercicio Fiscal 2026
@@ -88,9 +89,11 @@ Pendientes de Liquidación o Pago 0
 
 24 Otras Cuotas y Aportaciones para la Seguridad Social Accesorios de Cuotas y Aportaciones de Seguridad
 
+25 0
+
 Social
 
-1 Recargos
+1 Recargos 0
 
 2 Sanciones 0
 
@@ -175,6 +178,8 @@ Suburbanos 0
 Pública 1,050,000
 
 Servicios de Recolección, Transportación, Tratamiento y
+
+20
 
 Destino Final de Residuos Sólidos 26,523,956
 
@@ -261,6 +266,8 @@ Rezagos 10,859,639
 62 Aprovechamientos Patrimoniales 0
 
 Venta o explotación de bienes muebles e inmuebles
+
+1
 
 propiedad del Municipio 0
 
@@ -388,7 +395,7 @@ Administrativas Federales no Fiscales) 0
 
 TRANSFERENCIAS, ASIGNACIONES, SUBSIDIOS Y
 
-SUBVENCIONES, Y PENSIONES Y JUBILACIONES
+9 SUBVENCIONES, Y PENSIONES Y JUBILACIONES 0
 
 91 Transferencias y Asignaciones 0
 

@@ -10,8 +10,22 @@ articles: 192
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=4887&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-10'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2026-11-26'
+  gazette: Periódico Oficial del Estado de Durango
+  decree: '522'
+  in_force: '2026-11-27'
+  articles:
+  - '59'
+  - '82'
+  - '107'
+  - '108'
+  - '124'
+  - '125'
+  - 129 Bis
+  - '175'
 ---
 
 # Constitución Política del Estado Libre y Soberano de Durango

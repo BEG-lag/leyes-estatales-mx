@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-03-26'
 ---
 
 # Ley Integral para las Personas con Discapacidad del Estado de Campeche
@@ -74,7 +75,7 @@ XI Quater. Discapacidad Mental. A la alteración o deficiencia en el sistema neu
 
 XI Quinquies. Discapacidad Intelectual. Se caracteriza por limitaciones significativas tanto en la estructura del pensamiento razonado, como en la conducta adaptativa de la persona, y que al interactuar con las barreras que le impone el entorno social, pueda impedir su inclusión plena y efectiva en la sociedad, en igualdad de condiciones con los demás;
 
-XI Sexies. Discapacidad Sensorial. Es la deficiencia estructural o funcional de los órganos de la visión, audición, tacto, olfato y gusto, así́ como de las estructuras y funciones asociadas a cada uno de ellos, y que al interactuar con las barreras que le impone el entorno social, pueda impedir su inclusión plena y efectiva en la sociedad, en igualdad de condiciones con los demás;
+XI Sexies. Discapacidad Sensorial. Es la deficiencia estructural o funcional de los órganos de la visión, audición, tacto, olfato y gusto, así como de las estructuras y funciones asociadas a cada uno de ellos, y que al interactuar con las barreras que le impone el entorno social, pueda impedir su inclusión plena y efectiva en la sociedad, en igualdad de condiciones con los demás;
 
 XII. Discriminación por motivos de discapacidad. Se entenderá como cualquier distinción, exclusión o restricción por motivos de discapacidad que tenga el propósito o el efecto de obstaculizar, menoscabar o dejar sin efecto el reconocimiento, goce o ejercicio, en igualdad de condiciones, de todos los derechos humanos y libertades fundamentales en los ámbitos político, económico, social, cultural, civil o de otro tipo. Incluye todas las formas de discriminación, entre ellas, la denegación de ajustes razonables;
 
@@ -258,7 +259,7 @@ Las personas físicas o morales del sector social o privado, con actividad empre
 
 La inclusión a la planta laboral obliga al patrón a proporcionar capacitación y adiestramiento necesarios para que de acuerdo con sus aptitudes, los trabajadores con algún tipo de discapacidad puedan desempeñarse en igualdad de condiciones con el resto de los trabajadores y dotar de infraestructura arquitectónica adaptada para garantizar la accesibilidad y movilidad de las personas con discapacidad.
 
-*Nota: Se adicionó mediante decreto 249 de la LXI Legislatura, publicado en el P.O. del gobierno del Estado No.5737 de fecha 25 de mayo de*
+*Nota: Se adicionó mediante decreto 249 de la LXI Legislatura, publicado en el P.O. del gobierno del Estado No.5737 de fecha 25 de mayo de 2015.*
 
 *Nota: Se reformó el párrafo segundo mediante decreto 119 de la LXIII Legislatura, publicado en el P.O. del Gobierno del Estado No.1131 de fecha 4 de marzo de 2020.*
 

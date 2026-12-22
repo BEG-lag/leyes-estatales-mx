@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-09-19'
 ---
 
 # Ley de Educación del Estado Libre y Soberano de Jalisco
@@ -1224,11 +1225,11 @@ V. Solicitar a la Comisión Nacional para la Mejora Continua de la Educación es
 
 VI. Celebrar convenios de cooperación, coordinación y concertación con los sectores públicos, privados y sociales, para promover los derechos de las niñas, niños, adolescentes y jóvenes, y el fomento de la cultura de la paz, resolución no violenta de conflictos, fortalecimiento de la cohesión comunitaria y convivencia armónica dentro de las escuelas;
 
-VII. Hacer del conocimiento de las autoridades competentes las conductas que pueden resultar constitutivas de infracciones o delitos cometidos en contra de las niñas, los niños, adolescentes y jóvenes por el ejercicio de cualquier maltrato o tipo de violencia en el entorno escolar, familiar o comunitario, así ́ como promover su defensa en las instancias administrativas o judiciales;
+VII. Hacer del conocimiento de las autoridades competentes las conductas que pueden resultar constitutivas de infracciones o delitos cometidos en contra de las niñas, los niños, adolescentes y jóvenes por el ejercicio de cualquier maltrato o tipo de violencia en el entorno escolar, familiar o comunitario, así como promover su defensa en las instancias administrativas o judiciales;
 
 VIII. Realizar campañas, mediante el uso de las tecnologías de la información, comunicación, conocimiento y aprendizaje digital, que concienticen sobre la importancia de una convivencia libre de violencia o maltrato, ya sea psicológico, físico o cibernético, en los ámbitos familiar, comunitario, escolar y social; y
 
-IX. Elaborar y difundir materiales educativos para la prevención y atención de los tipos y modalidades de maltrato escolar, así ́ como coordinar campañas de información sobre las mismas; y
+IX. Elaborar y difundir materiales educativos para la prevención y atención de los tipos y modalidades de maltrato escolar, así como coordinar campañas de información sobre las mismas; y
 
 X. Implementar los mecanismos alternativos de resolución de controversias entre los integrantes de la comunidad educativa, a través de salas o espacios de mediación establecidas en centros educativos.
 
@@ -1514,7 +1515,7 @@ Las autoridades educativas estatal y municipales atenderán de manera prioritari
 
 En materia de inclusión se realizarán acciones, de manera gradual, orientadas a identificar, prevenir y reducir las barreras que limitan el acceso, permanencia, participación y aprendizaje de todos los educandos que mejoren las condiciones para la infraestructura educativa.
 
-A partir de los programas que emita la Federación, se garantizará la existencia de baños en buen estado y en uso así como de agua potable para consumo humano con suministro continuo en cada inmueble de uso escolar público conforme a los lineamientos que emita la autoridad educativa estatal de Salud en coordinación con la autoridad educativa federal, así como de espacios para la activación física, la recreación, la práctica del deporte y la educación física.
+A partir de los programas que emita la Federación, se garantizará la existencia de baños en buen estado y en uso así como de agua potable para consumo humano con suministro continuo en cada inmueble de uso escolar público conforme a los lineamientos que emita la autoridad educativa estatal de Salud en coordinación con la autoridad educativa federal, así como de espacios para la activación física, la recreación, la práctica del deporte y la educación física.
 
 ###### Artículo 108.
 
@@ -1526,7 +1527,7 @@ La autoridad educativa estatal, a través de la instancia que determine, realiza
 
 Planeación financiera y administrativa para la infraestructura física educativa
 
-La autoridad educativa estatal, en el ámbito de sus respectiva (sic) competencias, deberá́ desarrollar la planeación financiera y administrativa que contribuya a optimizar los recursos en materia de espacios educativos al servicio del Sistema Educativo Estatal, realizando las previsiones necesarias para que los recursos económicos destinados para ese efecto, sean prioritarios y oportunos, y las respectivas obligaciones se atiendan de manera gradual y progresiva, de acuerdo con la disponibilidad presupuestal, debiendo establecer las condiciones fiscales, presupuestales, administrativas y jurídicas para facilitar y fomentar la inversión en la materia.
+La autoridad educativa estatal, en el ámbito de sus respectiva (sic) competencias, deberá desarrollar la planeación financiera y administrativa que contribuya a optimizar los recursos en materia de espacios educativos al servicio del Sistema Educativo Estatal, realizando las previsiones necesarias para que los recursos económicos destinados para ese efecto, sean prioritarios y oportunos, y las respectivas obligaciones se atiendan de manera gradual y progresiva, de acuerdo con la disponibilidad presupuestal, debiendo establecer las condiciones fiscales, presupuestales, administrativas y jurídicas para facilitar y fomentar la inversión en la materia.
 
 Asimismo, promoverán mecanismos para acceder a fuentes alternas de financiamiento conforme lo establezcan las disposiciones aplicables.
 
@@ -1548,7 +1549,7 @@ Los colores que se utilicen en los inmuebles destinados al servicio público edu
 
 Los planteles educativos de cualquier nivel que formen parte del Sistema Educativo Estatal no deberán consignar los nombres de los funcionarios públicos y representantes populares durante el desempeño de su encargo, el de sus cónyuges o parientes hasta el segundo grado, ni el de los representantes sindicales del magisterio en funciones o por haber ocupado cargos de representación gremial.
 
-La autoridad educativa estatal será la facultada para establecer las denominaciones oficiales de los planteles públicos del Sistema Educativo Estatal y deberá hacer referencia a los valores nacionales, maestros eméritos o nombres de personas ameritadas a quienes la Nación o el Estado de Jalisco deba exaltar para engrandecer, nuestra esencia popular y los símbolos patrios.
+La autoridad educativa estatal será la facultada para establecer las denominaciones oficiales de los planteles públicos del Sistema Educativo Estatal y deberá hacer referencia a los valores nacionales, maestros eméritos o nombres de personas ameritadas a quienes la Nación o el Estado de Jalisco deba exaltar para engrandecer, nuestra esencia popular y los símbolos patrios.
 
 ### Título Séptimo · De la mejora continua de la educación
 
@@ -2330,7 +2331,7 @@ Recurso administrativo
 
 En contra de las resoluciones emitidas por las autoridades educativas en materia de autorización y reconocimiento de validez oficial de estudios y los trámites y procedimientos relacionados con los mismos, con fundamento en las disposiciones de esta Ley y las normas que de ella deriven, el afectado podrá optar entre interponer el recurso de revisión o acudir a la autoridad jurisdiccional que corresponda.
 
-También podrá interponerse el recurso cuando la autoridad no dé respuesta en un plazo de sesenta días hábiles siguientes a la presentación de las solicitudes de autorización o de reconocimiento de validez oficial de estudios.
+También podrá interponerse el recurso cuando la autoridad no dé respuesta en un plazo de sesenta días hábiles siguientes a la presentación de las solicitudes de autorización o de reconocimiento de validez oficial de estudios.
 
 ###### Artículo 155.
 
@@ -2358,7 +2359,7 @@ OCTAVO. El H. Congreso del Estado de Jalisco tiene un plazo de 150 ciento cincue
 
 NOVENO. El SIMEJORA del Estado de Jalisco, previsto en el artículo 112 de esta Ley deberá instalarse en un plazo no mayor a 165 ciento sesenta y cinco días naturales, contados a partir de su entrada en vigor.
 
-DÉCIMO. Las erogaciones que se generen con motivo de la entrada en vigor de la presente Ley, se realizarán con cargo a la disponibilidad presupuestaria que se apruebe para tal fin al sector educativo en el ejercicio fiscal de que se trate, lo cual se llevará a cabo de manera progresiva con el objeto de cumplir con las obligaciones que tendrán a su cargo las autoridades competentes.
+DÉCIMO. Las erogaciones que se generen con motivo de la entrada en vigor de la presente Ley, se realizarán con cargo a la disponibilidad presupuestaria que se apruebe para tal fin al sector educativo en el ejercicio fiscal de que se trate, lo cual se llevará a cabo de manera progresiva con el objeto de cumplir con las obligaciones que tendrán a su cargo las autoridades competentes.
 
 DÉCIMO PRIMERO. Los procedimientos referentes a equivalencias, autorización o reconocimiento de validez oficial de estudios y trámites administrativos que se iniciaron con anterioridad a la entrada en vigor de esta Ley, continuarán, hasta su conclusión, regidos con los reglamentos, acuerdos y demás disposiciones de carácter general en los cuales se fundamentaron.
 
@@ -2402,13 +2403,13 @@ Secretario General de Gobierno
 
 (RÚBRICA)
 
-TRANSITORIOS DEL DECRETO 28314/LXII/21
+**TRANSITORIOS DEL DECRETO 28314/LXII/21**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
 SEGUNDO. El Ejecutivo del Estado deberá realizar las adecuaciones reglamentarias en materia de educación a efecto de estar en aptitud de implementar mecanismos, acciones y metodologías que considere necesarias para llevar a cabo lo establecido en este decreto.
 
-TRANSITORIOS DEL DECRETO 28763/LXIII/22
+**TRANSITORIOS DEL DECRETO 28763/LXIII/22**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -2416,7 +2417,7 @@ SEGUNDO. El cumplimiento del presente decreto para el ejercicio fiscal 2022 se r
 
 TERCERO. El Poder Ejecutivo deberá considerar los recursos necesarios para el cumplimiento de este decreto en los ejercicios fiscales subsecuentes.
 
-TRANSITORIOS DEL DECRETO 28852/LXIII/22
+**TRANSITORIOS DEL DECRETO 28852/LXIII/22**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -2436,19 +2437,19 @@ SEXTO. El Titular del Poder Ejecutivo identificará dentro del Anexo Transversal
 
 SÉPTIMO. Los gobiernos municipales, con base en su autonomía y libertad de administración presupuestal, podrán incluir en sus respectivos presupuestos de egresos, los recursos suficientes para la implementación y ejecución de los Programas y acciones generadas por la Estrategia Estatal para la Atención Integral en Primera Infancia.
 
-TRANSITORIOS DEL DECRETO 28856/LXIII/22
+**TRANSITORIOS DEL DECRETO 28856/LXIII/22**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO. Con la finalidad de diagnosticar y tratar de manera oportuna e integral a las personas con debilidad visual, la Secretaría de Salud de Jalisco deberá crear un programa coordinado con la Secretaría de Educación Pública de Jalisco, de conformidad con su viabilidad presupuestal.
 
-TRANSITORIOS DEL DECRETO 28862/LXIII/22
+**TRANSITORIOS DEL DECRETO 28862/LXIII/22**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. La implementación del presente decreto se realizará conforme a la disponibilidad presupuestal de la Secretaría de Educación y de la Secretaría de Salud.
 
-TRANSITORIOS DEL DECRETO 28849LXIII/22
+**TRANSITORIOS DEL DECRETO 28849LXIII/22**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -2464,7 +2465,7 @@ SEXTO. El Gobierno del Estado en coordinación con los municipios asignarán los
 
 SÉPTIMO. La Secretaría de Educación, conforme a la suficiencia presupuestal asignada, instrumentará las acciones establecidas en la presente Ley.
 
-TRANSITORIOS DEL DECRETO 29175/LXIII/23
+**TRANSITORIOS DEL DECRETO 29175/LXIII/23**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -2478,25 +2479,25 @@ QUINTO. Se autoriza a la Secretaria de la Hacienda Pública a realizar las adecu
 
 SEXTO. La Secretaría de Educación, conforme a la suficiencia presupuestal asignada, instrumentará progresivamente las acciones establecidas en el presente decreto.
 
-TRANSITORIOS DEL DECRETO 29202/LXIII/23
+**TRANSITORIOS DEL DECRETO 29202/LXIII/23**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO. La Secretaría de Educación, conforme a la suficiencia presupuestal asignada, instrumentará las acciones establecidas en la presente Ley.
 
-TRANSITORIOS DEL DECRETO 29209/LXIII/23
+**TRANSITORIOS DEL DECRETO 29209/LXIII/23**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO. La Secretaría de Educación, conforme a la suficiencia presupuestal asignada, instrumentará las acciones establecidas en la presente Ley.
 
-TRANSITORIOS DEL DECRETO 29222/LXIII/23
+**TRANSITORIOS DEL DECRETO 29222/LXIII/23**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO. La Secretaría de Educación, conforme a la suficiencia presupuestal asignada, instrumentará las acciones establecidas en la presente Ley.
 
-TRANSITORIOS DEL DECRETO 29250/LXIII/23
+**TRANSITORIOS DEL DECRETO 29250/LXIII/23**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -2504,31 +2505,31 @@ SEGUNDO. El Titular del Poder Ejecutivo deberá realizar las adecuaciones reglam
 
 TERCERO. El Titular del Poder Ejecutivo deberá prever las adecuaciones administrativas y presupuestales para dar cumplimiento a este decreto en el anteproyecto del Presupuesto de Egresos para el ejercicio fiscal 2024 del Estado de Jalisco.
 
-TRANSITORIOS DEL DECRETO 29525/LXIII/24
+**TRANSITORIOS DEL DECRETO 29525/LXIII/24**
 
 PRIMERO. El presente decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
 
 SEGUNDO. Para los efectos de los recursos económicos con los cuales se constituirá el fondo para la educación, el Ejecutivo del Estado en el presupuesto de egresos, deberá destinar una partida presupuestal que funcionará como base inicial del mismo, debiendo de incrementarse según los recursos con que se integra dicho fondo.
 
-TRANSITORIOS DEL DECRETO 29539/LXIII/24
+**TRANSITORIOS DEL DECRETO 29539/LXIII/24**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO. La Secretaría de Educación, con sujeción a la disponibilidad presupuestaria asignada para tal efecto para el presente ejercicio fiscal y los subsecuentes, instrumentará las acciones establecidas en la presente Ley.
 
-TRANSITORIOS DEL DECRETO 29844/LXIV/25
+**TRANSITORIOS DEL DECRETO 29844/LXIV/25**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO. La Secretaría de Educación del Estado de Jalisco y la Secretaría de Innovación, Ciencia y Tecnología del Estado de Jalisco, deberán realizar las acciones que consideren necesarias para llevar a cabo lo establecido en el presente decreto.
 
-TRANSITORIOS DEL DECRETO 30124/LXIV/26
+**TRANSITORIOS DEL DECRETO 30124/LXIV/26**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO. Las personas titulares del Ejecutivo y de la Secretaría de Educación del Estado de Jalisco, emitirán y adecuarán los reglamentos, acuerdos, lineamientos y demás disposiciones de carácter general conforme a lo establecido en la presente Ley, en un plazo no mayor a ciento ochenta días hábiles contados a partir de la entrada en vigor del presente decreto.
 
-TRANSITORIO DEL DECRETO 30182/LXIV/26
+**TRANSITORIO DEL DECRETO 30182/LXIV/26**
 
 ÚNICO. El presente decreto se publicará en el Periódico oficial “El Estado de Jalisco” y entrará en vigencia al día siguiente de la entrada en vigor de la Ley para Garantizar los Derechos de Niñas, Niños y Adolescentes en Entornos Digitales del Estado de Jalisco y sus Municipios.
 

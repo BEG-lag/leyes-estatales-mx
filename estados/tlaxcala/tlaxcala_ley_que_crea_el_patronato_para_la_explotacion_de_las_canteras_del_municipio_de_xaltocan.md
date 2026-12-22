@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1971-07-28'
 ---
 
 # Ley que Crea el Patronato para la Explotación de las Canteras del Municipio de Xaltocan

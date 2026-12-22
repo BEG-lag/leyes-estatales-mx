@@ -8,9 +8,10 @@ articles: 152
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20de%20Protecci%C3%B3n%20de%20Datos%20Personales%20en%20Posesi%C3%B3n%20de%20Sujetos%20Obligados%20del%20Estado%20de%20Jalisco%20y%20sus%20Municipios%20-240223.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2021-05-15'
+audit_note: 'La Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados (DOF 20-03-2025) sustituyó a la de 2017 y cambió las autoridades de la materia. No abroga por sí sola esta ley, pero no se encontró que el congreso local la haya armonizado: confirma qué autoridad y qué procedimiento aplican.'
 ---
 
 # Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Jalisco y sus Municipios
@@ -2251,7 +2252,7 @@ SEXTO. Los sujetos responsables deberán observar lo dispuesto en el Título Seg
 
 SÉPTIMO. Los sujetos responsables expedirán sus avisos de privacidad en los términos previstos en la presente Ley y demás disposiciones aplicables, a más tardar tres meses después de la entrada en vigor de este decreto.
 
-ARTÍCULO TRANSITORIO AL DECRETO 28379.
+**ARTÍCULO TRANSITORIO AL DECRETO 28379.**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco
 

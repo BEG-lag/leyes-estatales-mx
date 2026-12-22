@@ -164,7 +164,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO QUINCUAGÉSIMO OCTAVO.- Se reforma el artículo 17 de la Ley para Declarar y Honrar la Memoria de los Beneméritos del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -232,4 +232,4 @@ CAPÍTULO V DE LA CONSERVACIÓN Y MANTENIMIENTO DEL MAUSOLEO | 18
 
 TRANSITORIOS | DEL PRIMERO AL TERCERO
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO**

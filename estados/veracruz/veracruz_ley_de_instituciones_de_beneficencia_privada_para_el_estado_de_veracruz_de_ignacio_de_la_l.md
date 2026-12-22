@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-02-04'
 ---
 
 # Ley de Instituciones de Beneficencia Privada para el Estado de Veracruz de Ignacio de la Llave
@@ -862,7 +863,7 @@ GLADYS MERLÍN CASTRO DIPUTADA SECRETARIA RÚBRICA
 
 Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/5185, de los diputados presidente y secretario de la Sexagésima Legislatura del Honorable Congreso del estado, mando se publique y se le de cumplimiento. Residencia del Poder ejecutivo Estatal, a los tres días del mes de agosto del año dos mil seis.
 
-A t e n t a m e n t e
+Atentamente
 
 Sufragio efectivo. No reelección
 

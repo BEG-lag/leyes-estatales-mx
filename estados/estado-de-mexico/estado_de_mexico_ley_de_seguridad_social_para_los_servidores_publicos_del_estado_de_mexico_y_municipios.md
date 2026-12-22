@@ -3,13 +3,14 @@ title: Ley de Seguridad Social para los Servidores Públicos del Estado de Méxi
 slug: estado_de_mexico_ley_de_seguridad_social_para_los_servidores_publicos_del_estado_de_mexico_y_municipios
 kind: ley
 jurisdiction: Estado de México
-last_reform: '2026-01-01'
+last_reform: '2025-12-17'
 articles: 165
 source: https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/vig/leyvig016.pdf
-publisher: Legislatura del Estado de México
+publisher: LEGISTEL, Periódico Oficial Gaceta del Gobierno (Consejería Jurídica del Gobierno del Estado de México)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-17'
 ---
 
 # Ley de Seguridad Social para los Servidores Públicos del Estado de México y Municipios

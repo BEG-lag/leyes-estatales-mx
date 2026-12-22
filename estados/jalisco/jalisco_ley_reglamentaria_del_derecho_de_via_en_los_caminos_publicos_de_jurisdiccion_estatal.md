@@ -8,7 +8,7 @@ articles: 10
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20Reglamentaria%20del%20Derecho%20de%20V%C3%ADa%20en%20los%20Caminos%20P%C3%BAblicos%20de%20Jurisdicci%C3%B3n%20Estatal-310323.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2022-11-15'
 ---

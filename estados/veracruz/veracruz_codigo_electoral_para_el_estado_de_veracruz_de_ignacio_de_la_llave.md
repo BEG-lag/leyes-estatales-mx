@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-08-28'
 ---
 
 # Código Electoral para el Estado de Veracruz de Ignacio de la Llave
@@ -4724,7 +4725,7 @@ c) Con multa de hasta el valor diario de mil Unidades de Medida y Actualización
 
 *REFORMADO, G.O. 4 DE FEBRERO DE 2020*
 
-d) Con multa de hasta el valor diario de dos mil Unidades de Medida y Actualización vigente, en el caso de que promuevan una denuncia frívola. Para la individualización de las sanciones a que se refiere esta fracción la autoridad electoral deberá́ tomar en cuenta la gravedad de la responsabilidad en que se incurra y la conveniencia de suprimir la práctica en atención al bien jurídico tutelado, o las que se dicten con base en él; las circunstancias de modo, tiempo y lugar de la infracción, las condiciones socioeconómicas del infractor, las condiciones externas y los medios de ejecución, la reincidencia en el incumplimiento de sus obligaciones y, en su caso, el monto del beneficio, lucro, daño o perjuicio derivado del incumplimiento de obligaciones.
+d) Con multa de hasta el valor diario de dos mil Unidades de Medida y Actualización vigente, en el caso de que promuevan una denuncia frívola. Para la individualización de las sanciones a que se refiere esta fracción la autoridad electoral deberá tomar en cuenta la gravedad de la responsabilidad en que se incurra y la conveniencia de suprimir la práctica en atención al bien jurídico tutelado, o las que se dicten con base en él; las circunstancias de modo, tiempo y lugar de la infracción, las condiciones socioeconómicas del infractor, las condiciones externas y los medios de ejecución, la reincidencia en el incumplimiento de sus obligaciones y, en su caso, el monto del beneficio, lucro, daño o perjuicio derivado del incumplimiento de obligaciones.
 
 V. Respecto de los observadores electorales y organizaciones con el mismo propósito:
 
@@ -6740,7 +6741,7 @@ Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la
 
 Residencia del Poder Ejecutivo Estatal, a los treinta días del mes de junio del año dos mil quince.
 
-A t e n t a m e n t e
+Atentamente
 
 DR. JAVIER DUARTE DE OCHOA GOBERNADOR DEL ESTADO RÚBRICA.
 
@@ -6812,7 +6813,7 @@ ARTÍCULO PRIMERO. Se derogan los artículos 38; 39; 50, apartado B, fracción I
 
 ARTÍCULO SEGUNDO. Se adicionan los artículos Transitorios Décimo Sexto y Décimo Séptimo.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
@@ -6834,7 +6835,7 @@ FICHA QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DEL CÓDIGO NÚMERO 577
 
 Artículo primero. Se reforman los artículos 13; 63 y 173 apartado C, fracciones V y VI; y se adicionan un párrafo segundo al artículo 9; las fracciones XIV Bis y XXIII Bis al artículo 108; una fracción XIV al apartado B y una fracción VII al apartado C, del artículo 173; todos del Código número 577 Electoral para el Estado de Veracruz de Ignacio de la Llave.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
@@ -6856,7 +6857,7 @@ VERACRUZ DE IGNACIO DE LA LLAVE.
 
 Artículo segundo. Se reforman el párrafo cuarto del artículo 57; la fracción VI del artículo 276; la fracción IX del artículo 288; las fracciones III y IV y se recorre la subsecuente del artículo 317; las fracciones XIII y XIV y se recorre la subsecuente del artículo 319; la fracción III y se recorren las subsecuentes del artículo 321; el primer párrafo del artículo 326; las fracciones VII y VIII y se recorre la subsecuente del artículo 328 y la fracción II del artículo 340; y se adiciona el artículo 4 Bis; todos del Código Electoral para el Estado de Veracruz de Ignacio de la Llave.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Único. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado, a excepción de la Reforma al Código Electoral cuya vigencia iniciará una vez concluido el proceso electoral 2016-2017.
 
@@ -6874,7 +6875,7 @@ A LA INFORMACIÓN PÚBLICA PARA EL ESTADO, A LA LEY DE LA COMISIÓN ESTATAL PARA
 
 Artículo séptimo. Se reforman los artículos 124 y 125 del Código Electoral para el Estado de Veracruz de Ignacio de la Llave.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
@@ -6896,7 +6897,7 @@ INFORMACIÓN PÚBLICA PARA EL ESTADO, DE LA LEY DE LA COMISIÓN ESTATAL PARA LA 
 
 ARTÍCULO NOVENO. Se reforma el párrafo primero del artículo 124 del Código Electoral para el Estado de Veracruz de Ignacio de la Llave.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
@@ -6912,7 +6913,7 @@ DECRETO 299 G.O. 26 DE NOVIEMBRE DE 2019
 
 FICHA QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES AL CÓDIGO ELECTORAL REFORMA PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE 6 Artículo Único. Se reforman las fracciones VI, VII y el párrafo segundo y se adicionan una fracción VIII y un párrafo cuarto al artículo 396 del Código Electoral para el Estado de Veracruz de Ignacio de la Llave.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 
@@ -6924,11 +6925,9 @@ https://editoraveracruz.gob.mx/gacetas/2019/11/Gac2019-472%20Martes%2026%20TOMO%
 
 DECRETO 532 G.O. 4 DE FEBRERO DE 2020
 
-FICHA QUE REFORMA, DEROGA Y ADICIONA DIVERSAS DISPOSICIONES DE LEYES DEL REFORMA ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE
+FICHA QUE REFORMA, DEROGA Y ADICIONA DIVERSAS DISPOSICIONES DE LEYES DEL REFORMA ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE 7 ARTÍCULO CUARTO. Se reforman la fracción I del apartado A del artículo 50, los incisos b) de la fracción I, b) de la fracción II, b) de la fracción III, b), c) y d) de la fracción IV, y b) de la fracción VI del artículo 325 y la fracción III del artículo 374 del Código Electoral para el Estado de Veracruz de Ignacio de la Llave.
 
-ARTÍCULO CUARTO. Se reforman la fracción I del apartado A del artículo 50, los incisos b) de la fracción I, b) de la fracción II, b) de la fracción III, b), c) y d) de la fracción IV, y b) de la fracción VI del artículo 325 y la fracción III del artículo 374 del Código Electoral para el Estado de Veracruz de Ignacio de la Llave.
-
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor a partir del día siguiente a su publicación en la Gaceta Oficial del Estado de Veracruz de Ignacio de la Llave.
 
@@ -6950,7 +6949,7 @@ POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES FICHA DEL CÓ
 
 ARTÍCULO PRIMERO. Se reforman los artículos 1 fracciones I y III, 2 párrafos primero y cuarto, la denominación del Título Segundo del Libro Primero, 3 párrafo primero, fracciones I y VI, 4 párrafo primero, 4 Bis párrafo primero y segundo, 5 párrafo primero, 6 párrafo primero, incisos a) y b) de la fracción I, inciso a) fracción II, 7 párrafo segundo, 8, 9 párrafo segundo, 10 fracciones II, III y IV, 11, 12 párrafo primero, 13, 14 párrafos primero y segundo, 15, 16, 17 párrafo segundo, 18, 19 párrafo tercero, 20 párrafo segundo, 21 párrafo primero, 27 párrafo primero, 28 fracción VI, 29 fracciones I, IV a VII, 30, 35, 40 fracciones V, X y XII, 41 párrafo primero y fracción V, 42 fracciones X, XII, XIV, XVII y XXI, 43 párrafos primero y segundo, 44 párrafos quinto, séptimo y octavo, 47, párrafo primero, 48 párrafo primero, 49, párrafos primero, segundo y tercero, 50, 51, 55 fracciones II y IV del apartado B, 59 párrafos primero, segundo, tercero y sexto, 61 párrafo primero, 65, 69 párrafo sexto, 70 fracciones I y V, 73, 76, 77 párrafo primero, 81 párrafo primero, 93, 94 párrafo primero y fracciones II y III, 95 párrafo primero, 96 párrafo segundo, 98, la denominación del Título Primero del Libro Tercero, 99, 100 párrafos primero, segundo y fracción XXIII, 101 párrafos primero, segundo y cuarto, fracción VII y el inciso c) de la fracción IX, 102, 103, 104, párrafo primero, 107, párrafo primero, 108 fracciones II, VI, XII, XIV Bis, XVI, XVII, XX a XXIII Bis, XXVI, XXVII, XXXV, XXXVII y XXXIX, 110, fracción III, 111 fracciones I, II, V a VIII, XI y XIV, 112 fracciones V y VII, 113 fracciones I a III, la denominación del Capítulo VIII del Título Primero del Libro Tercero, 115 párrafo primero, fracciones V, VIII, XII y XIII en su párrafo segundo, 118 fracciones I, II y V, 119 párrafo primero y fracciones I a III, 120 fracciones I a IV, VI y VII, 121 fracciones II a IV y VI a IX; 122 párrafos primero y cuarto, la denominación del Capítulo X del Título Primero del Libro Tercero, 124 párrafo primero, 125 párrafos primero y segundo y la fracción tercera, 126 párrafo primero y las fracciones I, II, V, VI, VII, VIII, IX, X, XIII, XV y XVI, 127, 128 párrafos primero y segundo, 129, 130, 131, la denominación del Capítulo XI del Título Primero del Libro Tercero, 132 párrafo primero, 134 párrafos cuarto y quinto, 136 fracción I, 137 fracciones VIII y IX, 138 fracciones I y III, la denominación del Capítulo XII del Título Primero del Libro Tercero, 139 párrafo primero, 141 párrafo primero y segundo, las fracciones II, III, VI, XI a XVIII, XXI y XXII, 142 párrafos primero y tercero, 143 fracción V, 144 fracciones III y V, la denominación del Capítulo XIII del Título Primero del Libro Tercero, 146, 147 párrafos primero, segundo, tercero y cuarto, 148 párrafo primero, fracciones II, IX, X, XIII, XVI, XVII, XIX y párrafo tercero , 149 párrafos primero, segundo y cuarto, 150 párrafo primero y fracciones I a IV y VI, 151 párrafo primero y sus fracciones I, IV y V, 152 párrafo primero y fracciones III, IV, V y VIII, 153 párrafos primero y segundo, 154 fracción I, 155 párrafos tercero y cuarto, 157, 161 párrafos primero y segundo, 169 párrafo segundo, 170 párrafo primero y fracciones I, incisos a) a c) de la fracción II y VI, 172 incisos a) a c) de la fracción I y incisos c) y e) de la fracción II, 173 fracciones XI y XIV del aparado B , fracción VII del apartado C y párrafo segundo, 174 fracciones I, II, III y su inciso a) y IV, 175 párrafo primero, fracciones IV y VI, 176 párrafo primero, 177 párrafos primero, segundo y tercero, 178, 180 fracción III, 181 fracción VIII, 182 fracción II, 183 fracciones I y II, 188 párrafo primero, 192 párrafo primero, 194, 197 párrafo primero, fracción I e inciso i) , fracción II, incisos b) y c) de la fracción III, 198 párrafo primero, 199 párrafos segundo, tercero, cuarto y sexto, 200, 201 párrafo primero, segundo y tercero, 202 párrafo primero, 207 incisos b) y c) de la fracción I, fracción III e incisos a) y b), 216, 218 inciso c) de la fracción II, 220 párrafo cuarto, 221 párrafo primero y fracciones I y V, 222, 230, 232, 233 párrafo primero, fracción VIII y inciso b) de la fracción X, 237 fracciones I y II, 239, 240, 241, 242 fracción I e incisos a) y b), inciso c) de la fracción II, inciso b) de la fracción III, la denominación de la Sección Tercera del Capítulo II del Título Cuarto del Libro Cuarto 243, 244 párrafo primero, fracciones II, III y IV, 245 párrafo primero, fracciones I y II, 246, 247 fracciones IV y VII, 248, 249 fracciones I y III, 250 párrafo primero y fracción III, 252, 253, 254 párrafo primero, 255, 256, 257, 259, 261, 262, la denominación del Capítulo II del Título Único del Libro Quinto, 265, 266 párrafo primero, fracciones I y III, 267 fracciones I y II, y párrafos quinto y sexto, 269, 272 párrafo primero, 276 párrafo primero y fracción VI, 277, 278 párrafo primero y fracción V, 279 fracciones III a V, 282, 285, 286, 287 párrafo primero y fracción VI, 288 párrafo primero, fracciones II a IV y IX, la denominación de la Sección Segunda del Capítulo VIII del Título Único del Libro Quinto, 290 primer párrafo y sus fracciones I a III, 300 fracciones I a III, 302, 309, 311, 312, 314 párrafo primero y fracción X, 318 párrafo primero y fracción I, 319 párrafo primero y fracción VIII, 321 fracción III y párrafo segundo, 325 inciso c) y f) fracción I y fracción II, 326 párrafo primero y fracción II, 327, 329 fracción I, 331 párrafo octavo, 334 párrafo primero, 335 párrafo primero, 336 fracción II del apartado A, 338 párrafo quinto, 339 párrafo segundo y párrafo introductorio de apartado B, 340 párrafo primero, 341 párrafo segundo del apartado A, párrafos segundo y último del apartado B, 342 fracción I, 343 párrafo primero, 345 párrafo segundo y fracción I, la denominación del Título Segundo del Libro Sexto, 347, la denominación de diversos Títulos y Capítulos del Libro Séptimo, artículos 348 al 402, 405 párrafo segundo, 407, 409, 411, 413 fracción II, 414 fracción I, la denominación del Capítulo IV del Título Único del Libro Octavo, 415, 418 párrafo primero y fracción VIII; se adicionan al artículo 3 la fracción VII, al artículo 4Bis los párrafos tercero y cuarto; al artículo 14 un párrafo cuarto; el Capítulo IV Bis denominado de los Pueblos y Comunidades Indígenas y Afromexicanas que comprende los artículos 17 Bis, 17 Ter y 17 Quater; al artículo 42 las fracciones XXII a XXV; al artículo 100 las fracciones XXIV y XXV; al artículo 101 un párrafo quinto; al artículo 132 una fracción V; el artículo 138 Bis; al artículo 141 la fracción XXIII y un párrafo tercero; al artículo 242 una fracción IV; al artículo 250 la fracción V; al artículo 51 un párrafo segundo al artículo 314 los párrafos tercero y cuarto; el artículo 314 Bis; al artículo 315 la fracción IX; al artículo 325 el inciso f) a la fracción I; el Capítulo III Bis denominado de las medidas cautelares y de reparación que comprende los artículos 333 Bis y 333 Ter; al artículo 339 un párrafo sexto; al artículo 340 un párrafo segundo, 341 un párrafo tercero al apartado B con el corrimiento del actual segundo a tercero; el artículo 341 Bis; los párrafos segundo y tercero y se derogan el párrafo segundo del artículo 146, el párrafo segundo (después de la fracción XX) del artículo 148, los artículos 403 y 404, todos del Código Electoral para el Estado de Veracruz de Ignacio de la Llave, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor el día de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
@@ -6996,7 +6995,7 @@ QUINTO. Publíquese esta resolución en el Diario Oficial de la Federación, en 
 
 EN TANTO SE PUBLICA DICHA SENTENCIA EN EL DIARIO OFICIAL DE LA FEDERACIÓN Y EN LA GACETA OFICIAL DEL ESTADO, LOS DATOS Y ENGROSE DE LA SENTENCIA PUEDEN SER CONSULTADOS EN EL PORTAL OFICIAL WEB DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN LA SIGUIENTE DIRECCIÓN ELECTRÓNICA:
 
-https://www2.scjn.gob.mx/ConsultaTematica/PaginasPub/DetallePub.aspx?AsuntoID
+https://www2.scjn.gob.mx/ConsultaTematica/PaginasPub/DetallePub.aspx?AsuntoID =273708
 
 DECRETO 594 G.O. 1 DE OCTUBRE DE 2020
 
@@ -7050,7 +7049,7 @@ FICHA QUE REFORMA EL ARTÍCULO 50, APARTADO A, EN SU FRACCIÓN I, DEL CÓDIGO RE
 
 10 ARTÍCULO ÚNICO. Se reforma el artículo 50, Apartado A, en su fracción I, del Código Electoral para el Estado de Veracruz de Ignacio de la Llave, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. Publíquese en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
@@ -7070,7 +7069,7 @@ FICHA QUE ADICIONA UN CAPÍTULO IV BIS AL TÍTULO TERCERO DEL LIBRO PRIMERO,
 
 *REFORMA CON LOS ARTÍCULOS 17 BIS, 17 TER Y 17 QUATER, AL CÓDIGO ELECTORAL PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE 11 ARTÍCULO ÚNICO. Se adiciona un Capítulo IV Bis al Título Tercero del Libro Primero, con los artículos 17 Bis, 17 Ter y 17 Quater, al Código Electoral para el Estado de Veracruz de Ignacio de la Llave, para quedar como sigue:*
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto iniciará su vigencia el día de su publicación en la Gaceta Oficial del Estado.
 
@@ -7086,7 +7085,7 @@ FICHA QUE ADICIONA EL ARTÍCULO 175 BIS AL CÓDIGO ELECTORAL PARA EL ESTADO REFO
 
 Artículo Único. Se adiciona el Artículo 175 Bis al Código Electoral para el Estado de 12 Veracruz de Ignacio de la Llave, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto iniciará su vigencia el día de su publicación en la Gaceta Oficial del Estado.
 
@@ -7102,7 +7101,7 @@ FICHA POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO REFO
 
 …
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor el día de su publicación en la Gaceta Oficial, Órgano de Gobierno del Estado.
 
@@ -7166,7 +7165,7 @@ ARTÍCULO SEGUNDO. Se reforman las fracciones V y VI y se adiciona la fracción 
 
 ARTÍCULO TERCERO. Se adiciona un último párrafo al artículo 2 del Código Electoral para el Estado de Veracruz de Ignacio de la Llave, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado de Veracruz, Órgano del Gobierno del Estado.
 
@@ -7192,7 +7191,7 @@ FICHA POR EL QUE SE REFORMAN LAS FRACCIONES VII Y VIII, Y EL PÁRRAFO SEGUNDO,
 
 *REFORMA Y SE ADICIONA LA FRACCIÓN IX, DEL ARTÍCULO 396 DEL CÓDIGO ELECTORAL PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE 15 ARTÍCULO ÚNICO. Se reforman las fracciones VII y VIII, y el párrafo segundo, y se adiciona la fracción IX, del artículo 396 del Código Electoral para el Estado de Veracruz de Ignacio de la Llave, para quedar como sigue:*
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto iniciará su vigencia a partir del día de su publicación en la Gaceta Oficial. Órgano del Gobierno del Estado.
 
@@ -7206,7 +7205,7 @@ DECRETO 536 G.O. 28 DE AGOSTO DE 2026
 
 POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO FICHA ELECTORAL PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE REFORMA ARTÍCULO ÚNICO. Se reforman el párrafo sexto del artículo 430; el párrafo primero y los 16 incisos e), f) y g) del párrafo segundo del artículo 431; los párrafos segundo, sexto, séptimo, noveno y décimo, así como el inciso d) del párrafo cuarto y el inciso c) del párrafo décimo, del artículo 432; el párrafo segundo del artículo 433; el párrafo primero del artículo 443; los incisos a) y b) del artículo 456; los artículos 459, 460 y 461; y se adicionan los incisos h) e i) al párrafo segundo del artículo 431; un párrafo quinto al artículo 432, recorriéndose los actuales párrafos quinto, sexto, séptimo, octavo, noveno, décimo y undécimo para pasar a ser los párrafos sexto, séptimo, octavo, noveno, décimo, undécimo y duodécimo, respectivamente; el artículo 432 Bis; los párrafos segundo y tercero al artículo 455, todos del Código Electoral para el Estado de Veracruz de Ignacio de la Llave, para quedar como sigue: ...
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 

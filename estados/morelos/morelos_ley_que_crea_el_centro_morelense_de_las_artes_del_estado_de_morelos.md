@@ -3,9 +3,10 @@ title: Ley que Crea el Centro Morelense de las Artes del Estado de Morelos
 slug: morelos_ley_que_crea_el_centro_morelense_de_las_artes_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2017-03-08'
 articles: 35
 source: https://marcojuridico.morelos.gob.mx/documentos/2785/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
 audit: publicado
@@ -27,7 +28,7 @@ Se crea el Centro Morelense de las Artes, en adelante el Centro, como Organismo 
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1392 publicado en el Periódico Oficial “Tierra y Libertad” No. 5479 segunda sección de fecha 2017/03/08. Vigencia 2017/03/09. Antes decía: Se crea el Centro Morelense de las Artes del Estado de Morelos, en adelante el Centro, como Organismo Público Descentralizado del Gobierno del Estado de Morelos,*
 
-con personalidad jurídica y patrimonio propios, sectorizado a la Secretaría de Cultura del Estado de Morelos, con domicilio legal en la ciudad de Cuernavaca, Morelos.
+*con personalidad jurídica y patrimonio propios, sectorizado a la Secretaría de Cultura del Estado de Morelos, con domicilio legal en la ciudad de Cuernavaca, Morelos.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo primero del Decreto No. 1501, publicado en el Periódico Oficial “Tierra y Libertad” No. 5207 de fecha 2014/07/23. Vigencia 2014/07/24. Antes decía: Se crea el Centro Morelense de las Artes del Estado de Morelos, en adelante el Centro, como organismo público descentralizado del Gobierno del Estado de Morelos, con personalidad jurídica y patrimonio propios, sectorizado a la Secretaría de Educación del Estado de Morelos, con domicilio legal en la ciudad de Cuernavaca, Morelos.*
 
@@ -77,7 +78,7 @@ XIV. Las demás que le confieran las normas y disposiciones reglamentarias del C
 
 *REFORMA VIGENTE.- Reformado el párrafo inicial y la fracción I, por artículo primero del Decreto No. 1392 publicado en el Periódico Oficial “Tierra y Libertad” No. 5479 segunda sección de fecha 2017/03/08. Vigencia 2017/03/09. Antes decía: Para el cumplimiento de su objeto, El Centro tendrá las atribuciones siguientes:*
 
-I. Impartir educación en diversas disciplinas artísticas en los niveles de técnico superior universitario, licenciatura y postgrado, así como cursos de actualización, diplomados y talleres libres, para preparar profesionales con una sólida formación profesional y de valores humanísticos;
+*I. Impartir educación en diversas disciplinas artísticas en los niveles de técnico superior universitario, licenciatura y postgrado, así como cursos de actualización, diplomados y talleres libres, para preparar profesionales con una sólida formación profesional y de valores humanísticos;*
 
 ### TÍTULO SEGUNDO · DEL GOBIERNO DEL CENTRO
 
@@ -137,11 +138,11 @@ Por cada propietario habrá un suplente que actuará en caso de faltas temporale
 
 *REFORMA VIGENTE.- Reformadas las fracciones II, III, IV y V por artículo PRIMERO del Decreto No. 1501, publicado en el Periódico Oficial “Tierra y Libertad” No. 5207 de fecha 2014/07/23. Vigencia 2014/07/24. Antes decían: II. El Secretario de Educación, quien es titular de la dependencia coordinadora del sector y actuará como Secretario de la Junta;*
 
-III. El titular de la Secretaría de Finanzas y Planeación;
+*III. El titular de la Secretaría de Finanzas y Planeación;*
 
-IV. El titular de la Secretaría de Gestión e Innovación Gubernamental;
+*IV. El titular de la Secretaría de Gestión e Innovación Gubernamental;*
 
-V. El Director General del Instituto de Cultura del Estado de Morelos, y
+*V. El Director General del Instituto de Cultura del Estado de Morelos, y*
 
 ###### ARTÍCULO 8.
 
@@ -275,7 +276,7 @@ XXVIII. Las demás que le señale, confiera o delegue la Junta de Gobierno, y lo
 
 *REFORMA VIGENTE.- Reformado el párrafo inicial y la fracción IV por artículo PRIMERO del Decreto No. 1501, publicado en el Periódico Oficial “Tierra y Libertad” No. 5207 de fecha 2014/07/23. Vigencia 2014/07/24. Antes decían: El Rector tendrá las siguientes facultades y obligaciones, además de las señaladas en la Ley de los Organismos Auxiliares de la Administración Pública del Estado de Morelos:*
 
-IV. Tener la representación legal del Centro en los términos y condiciones señalados en la Ley de los Organismos Auxiliares de la Administración Pública del Estado de Morelos;
+*IV. Tener la representación legal del Centro en los términos y condiciones señalados en la Ley de los Organismos Auxiliares de la Administración Pública del Estado de Morelos;*
 
 ###### ARTÍCULO 13.
 
@@ -309,7 +310,7 @@ El Consejo Académico, cuando así lo considere, podrá invitar a sus sesiones a
 
 *REFORMA VIGENTE.- Reformadas las fracciones I y II, por artículo primero y se adiciona la fracción III, recorriéndose en su orden la subsecuente para ser IV, por artículo segundo del Decreto No. 1392 publicado en el Periódico Oficial “Tierra y Libertad” No. 5479 segunda sección de fecha 2017/03/08. Vigencia 2017/03/09. Antes decía: I. El Rector, quien lo presidirá;*
 
-II. El Secretario de Cultura;
+*II. El Secretario de Cultura;*
 
 *REFORMA SIN VIGENCIA.- Reformada la fracción II, por artículo PRIMERO del Decreto No. 1501, publicado en el Periódico Oficial “Tierra y Libertad” No. 5207 de fecha 2014/07/23. Vigencia 2014/07/24. Antes decía: II. El Director General del Instituto de Cultura del Estado de Morelos, y*
 

@@ -4,12 +4,13 @@ slug: jalisco_codigo_electoral_del_estado_de_jalisco
 kind: codigo
 jurisdiction: Jalisco
 last_reform: '2026-07-24'
-articles: 795
+articles: 797
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/C%C3%B3digos/C%C3%B3digo%20Electoral%20del%20Estado%20de%20Jalisco-300926.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-07-24'
 ---
 
 # Código Electoral del Estado de Jalisco
@@ -2394,7 +2395,9 @@ Derogado
 
 #### Capítulo Cuarto · Presidente de Mesa Directiva de Casilla
 
-Artículo. 199. Derogado.
+###### Artículo 199.
+
+Derogado.
 
 #### Capítulo Quinto · Secretario de Mesa Directiva de Casilla
 
@@ -2730,7 +2733,7 @@ En el caso de que los partidos políticos o coaliciones no atiendan la postulaci
 
 6\. En el caso de que para un mismo cargo de elección popular sean registrados diferentes candidatos por un mismo partido político, el Secretario del Consejo General, una vez detectada esta situación, requerirá al partido político a efecto de que informe al Consejo General, en un término de cuarenta y ocho horas, qué candidato o fórmula prevalece. En caso de no hacerlo se entenderá que el partido político opta por el último de los registros presentados, quedando sin efecto los demás.
 
-7\. Los partidos políticos y coaliciones para cumplir con la postulación paritaria de candidaturas a diputaciones por el principio de mayoría relativa deberán conformar dos bloques de diez distritos cada uno, atendiendo al porcentaje de mayor a menor votación válida emitida en el proceso electoral inmediato anterior. Cada bloque se integrará de manera paritaria debiendo postularse dentro de los cinco primeros lugares de cada bloque dos fórmulas de género distinto.
+7\. Los partidos políticos y coaliciones para cumplir con la postulación paritaria de candidaturas a diputaciones por el principio de mayoría relativa deberán conformar dos bloques de diez distritos cada uno, atendiendo al porcentaje de mayor a menor votación válida emitida en el proceso electoral inmediato anterior. Cada bloque se integrará de manera paritaria debiendo postularse dentro de los cinco primeros lugares de cada bloque dos fórmulas de género distinto.
 
 En el supuesto de los partidos políticos de reciente creación o, en el caso de que algún partido político, por sí mismo o en la coalición, no hubiere registrado candidatura en uno o varios distritos en la elección inmediata anterior, considerando que se carece de antecedentes para determinar su porcentaje de competitividad, las fórmulas de candidaturas deberán distribuirse de manera paritaria, observando para tal efecto, la regla atinente a la composición de las fórmulas.
 
@@ -2758,7 +2761,7 @@ V. Postular al menos una persona joven dentro de los primeros diez lugares de la
 
 1\. En el caso de la postulación de candidaturas a munícipes no se admitirán criterios que tengan como resultado que a alguno de los géneros le sean asignados exclusivamente aquellos municipios más poblados de la entidad o en los que el partido político haya obtenido los porcentajes de votación más bajos. Para garantizar esto, en el registro de candidaturas se observará lo siguiente:
 
-I. Se enlistarán los 20 municipios con mayor población del estado de acuerdo con el censo de población del Instituto Nacional de Estadística y Geografía y se ordenarán de mayor a menor conforme al porcentaje de votación válida emitida por cada partido político en el proceso electoral anterior.
+I. Se enlistarán los 20 municipios con mayor población del estado de acuerdo con el censo de población del Instituto Nacional de Estadística y Geografía y se ordenarán de mayor a menor conforme al porcentaje de votación válida emitida por cada partido político en el proceso electoral anterior.
 
 Esta lista se dividirá en dos bloques de diez municipios cada uno. Al primer bloque se le denominará bloque de alta población-alta competitividad y al segundo bloque de alta población-baja competitividad.
 
@@ -2766,7 +2769,7 @@ Una vez conformados los dos bloques, los partidos políticos y coaliciones deber
 
 II. Hecho lo anterior, cada partido político o coalición enlistará el resto de los municipios en los que registraron planillas en la elección inmediata anterior, ordenados conforme al porcentaje de votación válida emitida de mayor a menor;
 
-III. Los municipios se distribuirán conforme al siguiente procedimiento: se dividirán en tres bloques en los que se hubiesen postulado candidaturas, en orden decreciente, de acuerdo al porcentaje de votación válida emitida en la elección anterior, a fin de obtener un bloque de municipios con alto porcentaje de votación, un bloque con porcentaje medio de votación y un bloque con bajo porcentaje de votación;
+III. Los municipios se distribuirán conforme al siguiente procedimiento: se dividirán en tres bloques en los que se hubiesen postulado candidaturas, en orden decreciente, de acuerdo al porcentaje de votación válida emitida en la elección anterior, a fin de obtener un bloque de municipios con alto porcentaje de votación, un bloque con porcentaje medio de votación y un bloque con bajo porcentaje de votación;
 
 IV. Si al hacer la división de municipios en los tres bloques señalados sobrare uno, éste se agregará al bloque de votación alta, y si restasen dos, se agregará uno al de votación alta y el segundo al de votación media;
 
@@ -4300,7 +4303,11 @@ Derogado.
 
 ### Título Décimo Sexto · De los Recursos en Materia de Participación Social.
 
-#### Capítulo Único · Artículo 445-Ñ. Derogado.
+#### Capítulo Único
+
+###### Artículo 445-Ñ.
+
+Derogado.
 
 ###### Artículo 445-O.
 
@@ -7710,7 +7717,7 @@ PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicaci
 
 SEGUNDO. De conformidad con el artículo 33 de la Constitución Política del Estado de Jalisco, el Congreso del Estado anuncia al Titular del Poder Ejecutivo del Estado, que el término para que, en su caso, pueda hacer observaciones al presente decreto, será de tres días.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 24450/LX/13
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24450/LX/13**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
@@ -7724,7 +7731,7 @@ QUINTO. Los procedimientos iniciados en los términos de la ley que se abroga co
 
 SEXTO. Los procedimientos penales iniciados a la luz del artículo 298 fracciones II, III y IV, previo a la entrada en vigor del presente decreto, deberán sujetarse a lo previsto por el artículo 45 del Código Penal para el Estado Libre y Soberano del Estado de Jalisco.
 
-ARTICULOS TRANSITORIOS DEL DECRETO 24906/LX/14
+**ARTICULOS TRANSITORIOS DEL DECRETO 24906/LX/14**
 
 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
@@ -7766,7 +7773,7 @@ Décimo Noveno. El Consejo General del Instituto Electoral emitirá los reglamen
 
 Vigésimo. La implementación del nuevo Sistema Penal Acusatorio para los delitos establecidos en la Ley General en materia de Delitos Electorales entrará en vigor en los municipios del Estado, conforme a lo previsto por el decreto 24864/LX/14 publicado en el periódico oficial El Estado de Jalisco, el día 11 de abril de 2014.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 24842/LXI/16
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24842/LXI/16**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -7780,7 +7787,7 @@ QUINTO. El Poder Ejecutivo Estatal y los Ayuntamientos deberán realizar las mod
 
 SEXTO. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27261/LXIII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27261/LXIII/19**
 
 PRIMERO. La presente reforma entrará en vigor una vez entre en vigor la reforma al artículo 11 de la Constitución Política del Estado de Jalisco, en materia de participación ciudadana aprobada el día 25 de marzo de 2019 mediante minuta de decreto 27254, previa publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -7800,7 +7807,7 @@ Una vez entrando en vigor el mecanismo de revocación de mandato, su regulación
 
 SÉPTIMO. El Consejo deberá expedir su reglamento interno dentro de los 90 días hábiles siguientes a su instalación.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27923/LXII/20
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27923/LXII/20**
 
 PRIMERO. El presente decreto entrará en vigor el día de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -7810,7 +7817,7 @@ TERCERO. El Poder Judicial dentro del ámbito de sus facultades y en los términ
 
 CUARTO. Para la obligatoriedad de los dispuesto en el artículo 24 del Código Electoral del Estado de Jalisco numeral 3, se seguirá los procedimientos establecidos en el artículo 10 de la Ley sobre los Derechos y el Desarrollo de los Pueblos y las Comunidades Indígenas del Estado de Jalisco.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27943/LXII/20
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27943/LXII/20**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
@@ -7818,7 +7825,7 @@ SEGUNDO. Para la instalación del primer Consejo de Participación Ciudadana y P
 
 Una vez hecho lo anterior, la Secretaría de Planeación y Participación Ciudadana y el Congreso del Estado procederán, respectivamente, en los términos de las fracciones III y IV, numeral 1, del artículo 13 de la Ley del Sistema de Participación Ciudadana y Popular para la Gobernanza del Estado de Jalisco.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29217/LXIII/23
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29217/LXIII/23**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -7826,17 +7833,17 @@ SEGUNDO. Para el proceso electoral 2023-2024 la integración de las listas de di
 
 TERCERO. Tomando en consideración el Acuerdo INE/CG638/2022 del Instituto Nacional Electoral, publicado en el Diario Oficial de la Federación el 5 de diciembre de 2022, por el que se modificó la distritación local del Estado de Jalisco y con el objeto de no generar incertidumbre en la postulación de las candidaturas a diputaciones por bloques de competitividad; se ordena al Instituto Electoral y de Participación Ciudadana del Estado de Jalisco que realice la recomposición de la votación de los nuevos distritos electorales locales, con la finalidad de contar con datos veraces respecto de la fuerza política de cada partido para la conformación de los bloques de competitividad.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29235/LXIII/23
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29235/LXIII/23**
 
 PRIMERO. El presente decreto entrará en vigor el día de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO. El presente decreto para su difusión, se debe traducir al menos, a las lenguas wixaritari y náhuatl. En el mismo sentido, deberá ser traducido a lengua de señas utilizado predominantemente en el estado de Jalisco, al sistema de escritura braille y a través de pictogramas. (Esta porción normativa fue reformada por Decreto 29235/LXIII/23 publicado en el Periódico Oficial El Estado de Jalisco el día veinte de julio del dos mil veintitrés, la cual fue declarada invalida en el RESOLUTIVO CUARTO, de la sentencia derivada de la Acción de Inconstitucionalidad 180/2024 pronunciada por el Pleno de la Suprema Corte de Justicia de la Nación, la que surtirá sus efectos a la fecha en la que concluya el proceso electoral 2023-2024 en el Estado de Jalisco, según lo establece el mismo resolutivo en comento)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 30195/LXIV/26
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 30195/LXIV/26**
 
 ÚNICO. El presente Decreto entrará en vigor de conformidad con la declaratoria de incorporación del Código Nacional de Procedimientos Civiles y Familiares al orden jurídico del Estado de Jalisco que al efecto emita el Congreso del Estado de Jalisco, previa su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 30213/LXIV/26
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 30213/LXIV/26**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
 

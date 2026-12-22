@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-12-28'
 ---
 
 # Ley de Obra Pública y Servicios Conexos del Estado de Yucatán
@@ -1276,7 +1277,7 @@ Publicado en el Diario oficial el 16 abril de 2009
 
 ARTÍCULO ÚNICO.- Se reforman las fracciones I y VI del artículo 2; se reforma el primer párrafo, y las fracciones I y II del artículo 7; se reforma el artículo 22; se reforma el párrafo segundo del artículo 26; se reforma el primer párrafo del artículo 41; se reforma la fracción II del artículo 42; se reforman los párrafos segundo, tercero, cuarto, quinto y octavo del artículo 43; se reforma el cuarto párrafo del artículo 44; se reforma el primer párrafo del artículo 46; se reforma la fracción IV del artículo 47; se reforma las fracciones II y III, y se deroga la fracción IV del artículo 50 ; se reforma la fracción IV del artículo 51; se reforman las fracciones IV, IX y XI del artículo 60; se reforma el primer y segundo párrafo del artículo 61; se reforma el artículo 62; se reforman las fracciones IV, V párrafo primero, VI, VII del artículo 64; se reforma el segundo párrafo del artículo 70; se reforma el artículo 75; se reforma la fracción III del artículo 78; se reforma el segundo párrafo de la fracción I del artículo 79; se reforma la fracción III del artículo 84; se reforma el artículo 88; se reforma el artículo 93; se reforma el primer párrafo del artículo 96; se reforma el primer párrafo, se adicionan las fracciones I, II, III y se adiciona un último párrafo al artículo 107; se reforma la fracción III del artículo 113, todos de la Ley de Obra Pública y Servicios Conexos del Estado de Yucatán, para quedar en los siguientes términos:
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 ARTÍCULO PRIMERO.- Este Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial del Gobierno del Estado.
 

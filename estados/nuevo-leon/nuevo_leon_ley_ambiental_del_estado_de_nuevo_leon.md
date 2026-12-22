@@ -10,9 +10,6 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 0
-  duplicated: 1
 ---
 
 # Ley Ambiental del Estado de Nuevo León
@@ -2961,9 +2958,9 @@ Para la protección ambiental del Estado de Nuevo León, se prohíbe la venta, d
 
 *ADICIONADO, P.O. 25 DE ENERO DE 2019*
 
-###### ARTÍCULO 168 BIS.
+###### ARTÍCULO 168 BIS II.
 
-II.- Toda persona física o moral que tenga como objetivo un fin preponderantemente comercial e infrinja lo establecido en los artículos 168 BIS y 168 BIS I, será acreedor de una multa de mil quinientas a veinte mil UMAS.
+Toda persona física o moral que tenga como objetivo un fin preponderantemente comercial e infrinja lo establecido en los artículos 168 BIS y 168 BIS I, será acreedor de una multa de mil quinientas a veinte mil UMAS.
 
 En caso de reincidencia, el monto de la multa podrá ser hasta por dos veces del monto originalmente impuesto, sin exceder del doble del máximo permitido.
 

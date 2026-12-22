@@ -3,7 +3,7 @@ title: Ley de Desarrollo Social del Estado de Querétaro
 slug: queretaro_ley_de_desarrollo_social_del_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2025-01-01'
+last_reform: '2024-09-27'
 articles: 73
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-011.pdf
 publisher: Legislatura del Estado de Querétaro

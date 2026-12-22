@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-07'
 ---
 
 # Ley para Prevenir, Atender y Eliminar la Discriminación en el Estado de Quintana Roo
@@ -460,7 +461,7 @@ Diputado Presidente: Diputada Secretaria:
 
 Lic. Eduardo Lorenzo Martínez Arcila Lic. Iris Adriana Mora Vallejo
 
-DECRETO 187 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 21 DE DICIEMBRE DE
+DECRETO 187 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 21 DE DICIEMBRE DE 2023.
 
 **TRANSITORIOS**
 
@@ -478,13 +479,13 @@ DECRETO 202 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OF
 
 **TRANSITORIOS**
 
-PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan a lo establecido en el presente Decreto.
 
 TERCERO. Dentro de los 180 días naturales siguientes a la fecha de entrada en vigor, los Poderes Públicos Estatales, los Ayuntamientos y los Órganos Constitucionales Autónomos, en el ámbito de su competencia, deberán realizar las adecuaciones que correspondan a las disposiciones reglamentarias conducentes, a efecto de posibilitar su cumplimiento.
 
-CUARTO. Las erogaciones que se llegaran a generar con motivo de la entrada en vigor de la presente Ley, se realizarán con cargo a la disponibilidad presupuestaría que se apruebe para tal fin a los ejecutores del gasto correspondiente en el ejercicio fiscal de que se trate, lo cual se llevará a cabo de manera progresiva con el objeto de cumplir con las obligaciones que tendrán a su cargo las autoridades competentes.
+CUARTO. Las erogaciones que se llegaran a generar con motivo de la entrada en vigor de la presente Ley, se realizarán con cargo a la disponibilidad presupuestaría que se apruebe para tal fin a los ejecutores del gasto correspondiente en el ejercicio fiscal de que se trate, lo cual se llevará a cabo de manera progresiva con el objeto de cumplir con las obligaciones que tendrán a su cargo las autoridades competentes.
 
 Salón de Sesiones del Honorable Poder Legislativo, en la ciudad de Chetumal, capital del Estado de Quintana Roo, a los cuatro días del mes de marzo del año dos mil veintiséis.
 

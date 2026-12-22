@@ -1,5 +1,5 @@
 ---
-title: Reglamento para el Financiamiento Público, Lineamientos paras el Financiamiento Privado y Gastos de Campaña de los Partidos Políticos Registrados o Acreditados ante el Instituto Electoral del Estado de Jalisco
+title: Reglamento para el Financiamiento Público, Lineamientos para el Financiamiento Privado y Gastos de Campaña de los Partidos Políticos Registrados o Acreditados ante el Instituto Electoral del Estado de Jalisco
 slug: jalisco_reglamento_para_el_financiamiento_publico_lineamientos_paras_el_financiamiento_p_f6e3835f
 kind: reglamento
 jurisdiction: Jalisco
@@ -8,12 +8,12 @@ articles: 47
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20para%20el%20Financiamiento%20P%C3%BAblico%20de%20Gastos%20de%20Campa%C3%B1a%20de%20los%20Partidos%20Pol%C3%ADticos..doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2007-06-07'
 ---
 
-# Reglamento para el Financiamiento Público, Lineamientos paras el Financiamiento Privado y Gastos de Campaña de los Partidos Políticos Registrados o Acreditados ante el Instituto Electoral del Estado de Jalisco
+# Reglamento para el Financiamiento Público, Lineamientos para el Financiamiento Privado y Gastos de Campaña de los Partidos Políticos Registrados o Acreditados ante el Instituto Electoral del Estado de Jalisco
 
 #### CAPITULO I · Disposiciones Generales
 

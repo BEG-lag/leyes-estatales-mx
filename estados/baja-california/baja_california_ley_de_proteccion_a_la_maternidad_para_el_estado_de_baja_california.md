@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2015-11-20'
 ---
 
 # Ley de Protección a la Maternidad para el Estado de Baja California
@@ -352,7 +353,7 @@ ARTÍCULO 29.- Fue reformado por Decreto No. 359, publicado en el Periódico Ofi
 
 ARTÍCULO DÉCIMO PRIMERO TRANSITORIO DEL DECRETO No. 359, POR EL QUE SE REFORMAN LOS ARTÍCULOS 14 Y 29, PUBLICADO EN EL PERIÓDICO OFICIAL No. 53, SECCIÓN I, TOMO CXXII, DE FECHA 20 DE NOVIEMBRE DE 2015, EXPEDIDO POR LA H. XXI LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LA MADRID 2013-2019.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ÚNICO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 

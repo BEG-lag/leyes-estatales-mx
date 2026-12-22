@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-12-26'
 ---
 
 # Ley de Juicio Político del Estado de Oaxaca
@@ -234,11 +235,11 @@ En la contestación al pliego de acusación el servidor público emplazado deber
 
 En el emplazamiento que se haga al denunciado se observarán las siguientes reglas:
 
-I.- El Presidente de la Comisión o el notificador que al efecto se habilite por parte de la Comisión, se cerciorará que el denunciado habita en el domicilio señalado en el expediente para hacer la notificación.
+I.- El Presidente de la Comisión o el notificador que al efecto se habilite por parte de la Comisión, se cerciorará que el denunciado habita en el domicilio señalado en el expediente para hacer la notificación.
 
 Cuando el servidor público se encuentre en funciones, la notificación se llevará a cabo en sus oficinas.
 
-II.- Si está presente el denunciado, se procederá a notificarlo, previa identificación que haga con cualquier medio fehaciente, asentándose razón detallada del mismo. Enseguida entregará copia del auto de inicio y se correrá traslado con los documentos anexos al escrito de denuncia;
+II.- Si está presente el denunciado, se procederá a notificarlo, previa identificación que haga con cualquier medio fehaciente, asentándose razón detallada del mismo. Enseguida entregará copia del auto de inicio y se correrá traslado con los documentos anexos al escrito de denuncia;
 
 III.- Si no está presente el denunciado o el representante legal, se le dejará citatorio para que lo espere en hora fija dentro de las veinticuatro horas siguientes y agregará copia del mismo al expediente;
 

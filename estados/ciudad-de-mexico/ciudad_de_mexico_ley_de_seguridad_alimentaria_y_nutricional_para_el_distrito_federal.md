@@ -8,11 +8,17 @@ articles: 29
 source: https://www.congresocdmx.gob.mx/archivo-61a30ca52159cd153068d1cd2bc97198dcdfb4c3.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
+congress_last_reform: '2010-11-23'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley de Seguridad Alimentaria y Nutricional para el Distrito Federal
+
+### TÍTULO PRIMERO
+
+#### CAPÍTULO ÚNICO · Disposiciones Generales
 
 ###### Artículo 1.
 
@@ -130,9 +136,9 @@ VII. Fomentar una red del Distrito Federal para el abasto alimentario, con la pa
 
 VIII. Los demás que determine la presente Ley y su reglamento.
 
-T Í T U L O S E G U N D O D E L S I S T E M A P A R A L A S E G U R I D A D A L I M E N T A R I A Y N U T R I C I O N A L
+### TÍTULO SEGUNDO · DEL SISTEMA PARA LA SEGURIDAD ALIMENTARIA Y NUTRICIONAL
 
-C A P Í T U L O I D e l a s f a c u l t a d e s
+#### CAPÍTULO I · De las facultades
 
 ###### Artículo 9º.
 
@@ -218,7 +224,7 @@ III. La Comisión de Vigilancia y Evaluación de Políticas y Programas Sociales
 
 IV. Y las demás que le sean atribuidas por su Ley Orgánica y demás disposiciones normativas aplicables.
 
-C A P Í T U L O I I D e l a p l a n e a c i ó n p a r a l a s e g u r i d a d a l i m e n t a r i a y n u t r i c i o n a l
+#### CAPÍTULO II · De la planeación para la seguridad alimentaria y nutricional
 
 ###### Artículo 13.
 
@@ -244,7 +250,7 @@ La planeación se concretará en el Programa de Seguridad Alimentaria y Nutricio
 
 La Planeación deberá contener el diagnóstico de la situación de la Ciudad de México en materia de seguridad alimentaria y nutricional, señalando las causas; el pronóstico y el conjunto de escenarios derivados de esta situación considerando el contexto nacional.
 
-C A P Í T U L O I I I D e l o s p r o g r a m a s p a r a l a s e g u r i d a d a l i m e n t a r i a y n u t r i c i o n a l
+#### CAPÍTULO III · De los programas para la seguridad alimentaria y nutricional
 
 ###### Artículo 19.
 
@@ -322,7 +328,7 @@ Los alimentos que se abastezcan o distribuyan a través del Programa para la Seg
 
 Para tal efecto el gobierno del Distrito Federal, a través de las dependencias y entidades responsables, revisará y modificará la normatividad aplicable al abastecimiento de productos alimentarios, procurando un contenido mínimo local del 70 por ciento de sus compras totales.
 
-C A P Í T U L O I V D e l a s p r e v i s i o n e s p r e s u p u e s t a l e s d e l S i s t e m a p a r a l a S e g u r i d a d A l i m e n t a r i a y N u t r i c i o n a l
+#### CAPÍTULO IV · De las previsiones presupuestales del Sistema para la Seguridad Alimentaria y Nutricional
 
 ###### Artículo 25.
 
@@ -336,7 +342,7 @@ El monto aprobado no será objeto de reducción presupuestal.
 
 Para el caso de los Programas de Seguridad Alimentaria y Nutricional, el Jefe de Gobierno del Distrito Federal, anexará al Proyecto de Presupuesto, las memorias de cálculo para la determinación de los recursos solicitados para estos programas, incluyendo los objetivos y metas a alcanzar, así como los supuestos macroeconómicos empleados.
 
-T Í T U L O T E R C E R O S A N C I O N E S Y R E S P O N S A B I L I D A D E S
+### TÍTULO TERCERO · SANCIONES Y RESPONSABILIDADES
 
 ###### Artículo 27.
 
@@ -366,7 +372,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veinte días del 
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio, en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veintiocho días del mes de agosto del año dos mil nueve.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE FINANZAS, MARIO MARTÍN DELGADO CARRILLO.- FIRMA.-
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 21 FRACCIÓN IV DE LA LEY DE SEGURIDAD ALIMENTARIA Y NUTRICIONAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 23 DE NOVIEMBRE DE 2010.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 21 FRACCIÓN IV DE LA LEY DE SEGURIDAD ALIMENTARIA Y NUTRICIONAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 23 DE NOVIEMBRE DE 2010.**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 

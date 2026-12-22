@@ -10,6 +10,10 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2013-05-09'
+numbering_gaps:
+  missing: 1
+  duplicated: 0
 ---
 
 # Ley para Prevenir , Sancionar y Erradicar los Delitos en Materia de Trata de Personas y Para la Protección y Asistencia a las Víctimas de estos Delitos del Estado de Veracruz de Ignacio de la Llave
@@ -996,7 +1000,7 @@ Juan Carlos Castro Pérez Diputado secretario Rúbrica.
 
 Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/000367 de los diputados presidente y secretario de la Sexagésima Segunda Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los trece días del mes de marzo del año dos mil trece.
 
-A t e n t a m e n t e Sufragio efectivo. No reelección
+Atentamente Sufragio efectivo. No reelección
 
 Dr. Javier Duarte de Ochoa Gobernador del Estado Rúbrica.
 

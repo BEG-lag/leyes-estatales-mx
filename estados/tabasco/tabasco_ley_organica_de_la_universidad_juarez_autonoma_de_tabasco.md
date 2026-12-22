@@ -3,7 +3,6 @@ title: Ley Orgánica de la Universidad Juárez Autónoma de Tabasco
 slug: tabasco_ley_organica_de_la_universidad_juarez_autonoma_de_tabasco
 kind: ley
 jurisdiction: Tabasco
-last_reform: '1987-12-19'
 articles: 47
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-Org%C3%A1nica-de-la-UJAT.pdf
 publisher: H. Congreso del Estado de Tabasco

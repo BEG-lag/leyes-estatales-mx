@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-06-26'
 ---
 
 # Ley que Crea el Instituto Hidalguense de la Infraestructura Física Educativa
@@ -405,5 +406,3 @@ QUINTO. El Organismo expedirá su estatuto orgánico, dentro del término de 90 
 P.O. 26 DE JUNIO DE 2017.
 
 ÚNICO. El presente Decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Hidalgo
-
-.

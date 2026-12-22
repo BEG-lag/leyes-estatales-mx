@@ -6,10 +6,11 @@ jurisdiction: Estado de México
 last_reform: '2026-03-27'
 articles: 84
 source: https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/doc/leyvig228.docx
-publisher: Legislatura del Estado de México
+publisher: LEGISTEL, Periódico Oficial Gaceta del Gobierno (Consejería Jurídica del Gobierno del Estado de México)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-03-27'
 ---
 
 # Ley de Gobierno Digital del Estado de México y Municipios
@@ -264,7 +265,7 @@ XIII. Las demás que le confieran esta Ley y otros ordenamientos legales aplicab
 
 ###### Artículo 10.
 
-Cada Sujeto de la Ley integrará un Comité́ Interno de Gobierno Digital, con la finalidad de realizar acciones de apoyo, orientación y ejecución para el cumplimiento del objeto de la presente Ley.
+Cada Sujeto de la Ley integrará un Comité Interno de Gobierno Digital, con la finalidad de realizar acciones de apoyo, orientación y ejecución para el cumplimiento del objeto de la presente Ley.
 
 La organización y funcionamiento de los Comités Internos deberá apegarse a lo dispuesto en el Reglamento de la presente Ley.
 
@@ -406,7 +407,7 @@ Los sujetos de la presente Ley deberán formular y presentar al Secretario Técn
 
 ###### Artículo 16.
 
-En septiembre de cada año, el Secretario Técnico deberá́ integrar el Programa Estatal de Tecnologías de la Información y Comunicación, que es la suma de los Programas Sectoriales de Tecnologías de la Información y Comunicación de cada Sujeto de la Ley.
+En septiembre de cada año, el Secretario Técnico deberá integrar el Programa Estatal de Tecnologías de la Información y Comunicación, que es la suma de los Programas Sectoriales de Tecnologías de la Información y Comunicación de cada Sujeto de la Ley.
 
 Los Programas Sectoriales serán integrados por la totalidad de los Programas de Trabajo de Tecnologías de la Información y Comunicación de cada sujeto de la Ley, los cuales deberán asegurar la ejecución de las acciones y proyectos transversales en materia de tecnologías de la información y comunicación que den cumplimiento a la Agenda Digital.
 
@@ -702,7 +703,7 @@ VI. Las demás que le otorgue esta Ley u otros ordenamientos jurídicos.
 
 ###### Artículo 46.
 
-Los Sujetos de la Ley deberán entregar de manera trimestral al Secretario Técnico de su respectivo Comité́ Interno, el Reporte de Avance de los Programas Sectoriales de Tecnologías de la Información y Comunicación.
+Los Sujetos de la Ley deberán entregar de manera trimestral al Secretario Técnico de su respectivo Comité Interno, el Reporte de Avance de los Programas Sectoriales de Tecnologías de la Información y Comunicación.
 
 ###### Artículo 47.
 

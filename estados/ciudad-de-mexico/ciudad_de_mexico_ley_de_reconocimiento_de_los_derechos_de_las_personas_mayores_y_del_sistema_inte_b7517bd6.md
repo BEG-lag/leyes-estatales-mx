@@ -8,11 +8,30 @@ articles: 145
 source: https://www.congresocdmx.gob.mx/archivo-bd57c84c2f87a26a657f851bcb4d83a09d2dfa75.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2024-06-07'
+pending_reforms:
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-12-25'
+  articles:
+  - '6'
+  - '13'
+  - '50'
+  - '51'
+  - '52'
+  - '54'
+  - '55'
+  - '59'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 24-12-2025 que este texto no incluye.
 ---
 
 # Ley de Reconocimiento de los Derechos de las Personas Mayores y del Sistema Integral para su Atención de la Ciudad de México
+
+### TÍTULO PRIMERO · DISPOSICIONES PRELIMINARES
+
+#### CAPÍTULO PRIMERO · GENERALIDADES
 
 ###### Artículo 1°.
 
@@ -78,7 +97,7 @@ XXV. Sistema Integral: Sistema Integral para la Atención de las Personas Mayore
 
 Son personas sujetas de reconocimiento y protección de la presente ley las personas mayores, entendiéndose por estas aquellas mayores de sesenta años.
 
-C A P Í T U L O S E G U N D O P R I N C I P I O S R E C T O R E S
+#### CAPÍTULO SEGUNDO · PRINCIPIOS RECTORES
 
 ###### Artículo 4°.
 
@@ -124,9 +143,9 @@ XV. Respeto y valorización de la diversidad cultural, y
 
 XVI. Valorización de la persona mayor y reconocimiento de su papel en la sociedad y contribución al desarrollo.
 
-T Í T U L O S E G U N D O D E L R E C O N O C I M I E N T O D E D E R E C H O S
+### TÍTULO SEGUNDO · DEL RECONOCIMIENTO DE DERECHOS
 
-C A P Í T U L O Ú N I C O D E R E C H O S D E L A S P E R S O N A S M A Y O R E S
+#### CAPÍTULO ÚNICO · DERECHOS DE LAS PERSONAS MAYORES
 
 ###### Artículo 5°.
 
@@ -186,7 +205,7 @@ XXIII. Derecho al acceso efectivo a la justicia.
 
 Todas las autoridades pertenecientes a los Poderes Públicos, organismos autónomos y alcaldías de la Ciudad están obligadas a reconocer y proteger los derechos de las personas mayores contenidos en esta ley y demás ordenamientos jurídicos, por lo que en su respectivo ámbito de competencia deberán respetarlos, promoverlos y garantizar su pleno ejercicio de manera irrestricta, sin discriminación de ningún tipo, realizando los ajustes razonables en sus normativas, presupuestos y políticas vigentes, a fin de lograr la garantía progresiva de los derechos aquí reconocidos. La población en general tiene el deber de conocer y respetar los derechos de las personas mayores.
 
-S e c c i ó n I D e r e c h o a l a i g u a l d a d y n o d i s c r i m i n a c i ó n
+##### Sección I · Derecho a la igualdad y no discriminación
 
 ###### Artículo 8°.
 
@@ -202,7 +221,7 @@ Lo anterior se realizará desde un enfoque interseccional y con perspectiva de g
 
 En la Ciudad se debe garantizar que, en todo protocolo de atención implementado por las instituciones públicas de la Ciudad, consideren un trato especializado, prioritario y diferenciado cuando se trate de personas mayores. Queda prohibida la aplicación de protocolos de atención médica que por razón de su edad los discrimine.
 
-S e c c i ó n I I D e r e c h o a l a i d e n t i d a d
+##### Sección II · Derecho a la identidad
 
 ###### Artículo 11.
 
@@ -216,7 +235,7 @@ Los trámites inherentes a la expedición del acta de nacimiento extemporánea s
 
 Las autoridades de la Ciudad colaborarán en la búsqueda y obtención de información necesaria para acreditar la identidad de las personas mayores. Las autoridades que intervengan en procedimientos para la obtención de un registro extemporáneo o una rectificación de acta de nacimiento de personas mayores deberán implementar trámites preferentes, ágiles, sencillos y accesibles para su pronta obtención.
 
-S e c c i ó n I I I D e r e c h o a l a v i d a y a l a d i g n i d a d e n l a v e j e z
+##### Sección III · Derecho a la vida y a la dignidad en la vejez
 
 ###### Artículo 13.
 
@@ -224,7 +243,7 @@ Las personas mayores tienen derecho a una vida digna y el derecho a vivir con di
 
 Las personas mayores tienen derecho a una muerte digna de conformidad con lo establecido en la Constitución Política, Ley General de Salud, la Ley de Salud del Distrito Federal, la Ley de Voluntad Anticipada para el Distrito Federal y demás ordenamientos aplicables en la materia.
 
-Para garantizar el pleno ejercicio de estos derechos, se deberá́ favorecer su acceso a los cuidados integrales y a los cuidados paliativos y manejar apropiadamente los problemas relacionados con el miedo a la muerte de los enfermos terminales.
+Para garantizar el pleno ejercicio de estos derechos, se deberá favorecer su acceso a los cuidados integrales y a los cuidados paliativos y manejar apropiadamente los problemas relacionados con el miedo a la muerte de los enfermos terminales.
 
 Los Poderes Públicos en el ámbito de sus respectivas competencias garantizarán y promoverán que, mediante servicios ágiles, preferenciales, eficientes, diferenciados y accesibles, se atiendan las necesidades de las personas mayores, principalmente aquellas que, por encontrarse en una situación de especial vulnerabilidad, requieren apoyos para desarrollar actividades esenciales de la vida diaria.
 
@@ -232,7 +251,7 @@ Los Poderes Públicos en el ámbito de sus respectivas competencias garantizará
 
 Cuando una persona mayor esté privada de su libertad, las autoridades administrativas o penitenciarias competentes en la Ciudad deberán considerar las condiciones físicas y de salud en que se encuentren para efectos de su ubicación y un adecuado desplazamiento, asimismo deberán impulsar acciones para que en los centros penitenciarios de la ciudad existan condiciones de accesibilidad para este sector de la población, ya sean internos o visitantes.
 
-S e c c i ó n I V D e r e c h o a l a i n d e p e n d e n c i a y a l a a u t o n o m í a
+##### Sección IV · Derecho a la independencia y a la autonomía
 
 ###### Artículo 15.
 
@@ -240,7 +259,7 @@ En la Ciudad las personas mayores tienen derecho a vivir con independencia y tom
 
 Las autoridades de la Ciudad promoverán la autonomía personal, así como los apoyos necesarios para aquellas personas mayores que se encuentren en alguna situación de dependencia.
 
-Las personas mayores tienen derecho a decidir respecto de su persona, así́ como respecto de la tutela que deban recibir en caso de vivir con alguna condición que le genere dependencia. Asimismo, tienen derecho al pleno ejercicio de sus derechos patrimoniales, estando las autoridades obligadas a instrumentar ayudas a quienes lo requieran para decidir libremente respecto la forma de disposición de los mismos.
+Las personas mayores tienen derecho a decidir respecto de su persona, así como respecto de la tutela que deban recibir en caso de vivir con alguna condición que le genere dependencia. Asimismo, tienen derecho al pleno ejercicio de sus derechos patrimoniales, estando las autoridades obligadas a instrumentar ayudas a quienes lo requieran para decidir libremente respecto la forma de disposición de los mismos.
 
 ###### Artículo 16.
 
@@ -256,9 +275,7 @@ Todas las autoridades en la Ciudad respetarán la autonomía en la toma de decis
 
 Para el pleno ejercicio del derecho a la independencia y autonomía, la Administración Pública y las alcaldías promoverán, en el ámbito de sus respectivas competencias y conforme a la legislación aplicable, que la persona mayor tenga acceso progresivamente a diversidad de servicios de cuidados, asistencia domiciliaria, residencial y otros servicios de apoyo de la comunidad, incluida la asistencia personal que sea necesaria para facilitar su existencia y su inclusión en la comunidad, para evitar su aislamiento.
 
-S e c c i ó n V
-
-D e r e c h o a l a i n c l u s i ó n , a l a p a r t i c i p a c i ó n p o l í t i c a y c o m u n i t a r i a
+##### Sección V · Derecho a la inclusión, a la participación política y comunitaria
 
 ###### Artículo 19.
 
@@ -296,13 +313,13 @@ Las autoridades antes señaladas generarán acciones enfocadas a brindar orienta
 
 Las alcaldías en coordinación con el Instituto promoverán la constitución de Redes de Integración Comunitaria con personas mayores, las cuales tendrán como propósito construir y fortalecer relaciones de éstos con los integrantes de su comunidad, a efecto de establecer vínculos de comunicación, solidaridad y asistencia de necesidades específicas, combatir situaciones de soledad, abandono y apoyo en escenarios de riesgo o emergencia. Dichas redes se constituirán respetando la autonomía y las propias formas de organización de las personas mayores.
 
-S e c c i ó n V I D e r e c h o a l a s e g u r i d a d y a u n a v i d a l i b r e d e v i o l e n c i a
+##### Sección VI · Derecho a la seguridad y a una vida libre de violencia
 
 ###### Artículo 26.
 
-En la Ciudad las personas mayores tienen derecho a vivir en un entorno seguro y libre de cualquier tipo de violencia o maltrato, así́ como a recibir un trato digno, ser respetadas y valoradas, sin discriminación.
+En la Ciudad las personas mayores tienen derecho a vivir en un entorno seguro y libre de cualquier tipo de violencia o maltrato, así como a recibir un trato digno, ser respetadas y valoradas, sin discriminación.
 
-Para efectos de la presente ley la violencia comprenderá́, de manera enunciativa más no limitativa, cualquier acción u omisión cometida por personas particulares o personas servidoras públicas que le cause un daño físico, psicológico o sexual a una persona mayor. También se entenderá́ por violencia el abuso económico, financiero o patrimonial, la explotación laboral, el maltrato institucional, abandono a su persona, el perjuicio o la destrucción de sus bienes personales o la negligencia en sus cuidados.
+Para efectos de la presente ley la violencia comprenderá, de manera enunciativa más no limitativa, cualquier acción u omisión cometida por personas particulares o personas servidoras públicas que le cause un daño físico, psicológico o sexual a una persona mayor. También se entenderá por violencia el abuso económico, financiero o patrimonial, la explotación laboral, el maltrato institucional, abandono a su persona, el perjuicio o la destrucción de sus bienes personales o la negligencia en sus cuidados.
 
 ###### Artículo 27.
 
@@ -394,7 +411,7 @@ f) Generar canales accesibles y ágiles para la radicación de denuncias por par
 
 *Inciso adicionado y publicado en la GOCDMX el 27 de octubre de 2022*
 
-S e c c i ó n V I I D e r e c h o a r e c i b i r s e r v i c i o s d e c u i d a d o a l a r g o p l a z o
+##### Sección VII · Derecho a recibir servicios de cuidado a largo plazo
 
 ###### Artículo 29.
 
@@ -404,13 +421,13 @@ Dichos cuidados deberán proporcionarse de conformidad a lo establecido en ley q
 
 ###### Artículo 30.
 
-Sin perjuicio de lo señalado en la legislación aplicable, las autoridades de la ciudad impulsarán permanentemente la implementación de acciones con perspectiva de género y enfoque interseccional que promuevan la autonomía de las personas mayores atendiendo a sus diferentes niveles de dependencia y con la corresponsabilidad entre los sectores público, social y privado, así́ como con la comunidad y la familia.
+Sin perjuicio de lo señalado en la legislación aplicable, las autoridades de la ciudad impulsarán permanentemente la implementación de acciones con perspectiva de género y enfoque interseccional que promuevan la autonomía de las personas mayores atendiendo a sus diferentes niveles de dependencia y con la corresponsabilidad entre los sectores público, social y privado, así como con la comunidad y la familia.
 
 De igual forma promoverán la integración y fortalecimiento de redes de apoyo familiares o comunitarias para apoyo de personas mayores con niveles de dependencia, favoreciendo el diseño de medidas de apoyo y servicios para quienes realizan la actividad de cuidado de la persona mayor, teniendo en cuenta las necesidades de todas las familias y otras formas de cuidados.
 
 ###### Artículo 31.
 
-En los cuidados que se proporcionen de manera formal a las personas mayores se promoverán la especialización y profesionalización que permita ofrecer una atención adecuada e integral, así́ como prevenir acciones o prácticas que puedan producir daño o agravar la condición existente.
+En los cuidados que se proporcionen de manera formal a las personas mayores se promoverán la especialización y profesionalización que permita ofrecer una atención adecuada e integral, así como prevenir acciones o prácticas que puedan producir daño o agravar la condición existente.
 
 ###### Artículo 32.
 
@@ -434,7 +451,7 @@ VIII. Garantizar un entorno libre de todo tipo de violencia.
 
 *Fracción adicionada y publicada en la GOCDMX el 27 de octubre de 2022*
 
-S e c c i ó n V I I I D e r e c h o a l a l i b e r t a d d e e x p r e s i ó n , o p i n i ó n y a c c e s o a l a i n f o r m a c i ó n
+##### Sección VIII · Derecho a la libertad de expresión, opinión y acceso a la información
 
 ###### Artículo 33.
 
@@ -444,13 +461,13 @@ Las autoridades de la Ciudad en el ámbito de sus respectivas competencias velar
 
 ###### Artículo 34.
 
-Los Poderes Públicos, los organismos autónomos, así́ como las alcaldías en su respectivo ámbito de competencia, deberán implementar mecanismos para proporcionar información suficiente y veraz, garantizando el acceso efectivo a la información pública, así como asesoría sobre los derechos, obligaciones y deberes consagrados en esta ley.
+Los Poderes Públicos, los organismos autónomos, así como las alcaldías en su respectivo ámbito de competencia, deberán implementar mecanismos para proporcionar información suficiente y veraz, garantizando el acceso efectivo a la información pública, así como asesoría sobre los derechos, obligaciones y deberes consagrados en esta ley.
 
 *Párrafo modificado y publicado en la GOCDMX el 07 de junio de 2024*
 
 De igual forma establecerán mecanismos adecuados y accesibles que favorezcan el ejercicio de las personas mayores del derecho de acceso a la información a través del mecanismo de solicitudes de información.
 
-S e c c i ó n I X D e r e c h o a l a p r i v a c i d a d y a l a i n t i m i d a d
+S e c c i ó n I X Derecho a la privacidad y a la intimidad
 
 ###### Artículo 35.
 
@@ -460,7 +477,7 @@ Las personas responsables de brindar servicios de atención y cuidado a personas
 
 Las autoridades de dichos establecimientos, garantizarán que existan los mecanismos de denuncia y protección inmediata para los casos en que estos derechos sean violentados.
 
-S e c c i ó n X D e r e c h o a l a s e g u r i d a d s o c i a l
+S e c c i ó n X Derecho a la seguridad social
 
 ###### Artículo 36.
 
@@ -472,7 +489,7 @@ La administración pública promoverá progresivamente y dentro de sus recursos 
 
 Con objeto de sufragar las necesidades básicas de las personas mayores que no cuenten con ingresos o con una pensión no contributiva, la administración pública local y las alcaldías podrán implementar programas y acciones orientadas a establecer prestaciones económicas, distintas y complementarias con las que proporcione la federación, atendiendo de manera prioritaria a las personas mayores que enfrenten mayores condiciones de desigualdad y vulnerabilidad social.
 
-S e c c i ó n X I D e r e c h o a l t r a b a j o y a l e j e r c i c i o d e u n a a c t i v i d a d e c o n ó m i c a m e n t e r e m u n e r a d a
+S e c c i ó n X I Derecho al trabajo y al ejercicio de una actividad económicamente remunerada
 
 ###### Artículo 38.
 
@@ -492,9 +509,7 @@ En los programas que implemente la administración pública de la Ciudad para br
 
 Las autoridades administrativas y las alcaldías impulsarán que en los sectores público, social y privado se impartan cursos orientados a la preparación de las personas mayores para su jubilación, así como para la adaptación de su nueva situación, con el propósito de que esta etapa sea percibida como el inicio de una fase de la vida llena de posibilidades para la realización personal.
 
-S e c c i ó n X I I
-
-D e r e c h o a l a s a l u d e n g e n e r a l , e s p e c i a l i z a d a y a l c o n s e n t i m i e n t o l i b r e e i n f o r m a d o
+##### Sección XII · Derecho a la salud en general, especializada y al consentimiento l i b r e e i n f o r m a d o
 
 ###### Artículo 41.
 
@@ -556,11 +571,11 @@ XIV. Garantizar a la persona mayor el acceso a la información contenida en sus 
 
 En la planificación de clínicas y hospitales en la Ciudad las autoridades deberán considerar los cambios en la dinámica poblacional y el envejecimiento demográfico, reorientando recursos para la creación, implementación, integración o renovación de hospitales o unidades geriátricas en la Ciudad de México.
 
-S e c c i ó n X I I I D e r e c h o a l a a l i m e n t a c i ó n
+##### Sección XIII · Derecho a la alimentación
 
 ###### Artículo 47.
 
-Toda persona mayor tiene derecho a una alimentación adecuada que satisfaga sus necesidades de dieta teniendo en cuenta su edad, padecimientos, condiciones de vida, estado de salud, ocupación, sexo, sus tradiciones culturales y que le garantice el desarrollo físico y mental satisfactorio y digno; en consecuencia, la administración pública deberá́ proporcionarle información, capacitación y generar los mecanismos para que puedan acceder física y económicamente a la alimentación, sin discriminación y atendiendo de manera especializada a las poblaciones en condiciones de abandono, movilidad limitada o pertenecientes a cualquiera de los grupos de atención prioritaria y que así lo requieran.
+Toda persona mayor tiene derecho a una alimentación adecuada que satisfaga sus necesidades de dieta teniendo en cuenta su edad, padecimientos, condiciones de vida, estado de salud, ocupación, sexo, sus tradiciones culturales y que le garantice el desarrollo físico y mental satisfactorio y digno; en consecuencia, la administración pública deberá proporcionarle información, capacitación y generar los mecanismos para que puedan acceder física y económicamente a la alimentación, sin discriminación y atendiendo de manera especializada a las poblaciones en condiciones de abandono, movilidad limitada o pertenecientes a cualquiera de los grupos de atención prioritaria y que así lo requieran.
 
 ###### Artículo 48.
 
@@ -576,13 +591,13 @@ III. Establecer convenios específicos de colaboración con instituciones y orga
 
 La Administración Pública, a través de la Secretaría y las alcaldías implementarán mecanismos de comunicación y vinculación para garantizar a las personas mayores su cobertura alimentaria que sea nutricionalmente balanceada, brindando atención especial a las que se encuentren en desventaja económica, situación de vulnerabilidad o en estado de abandono.
 
-S e c c i ó n X I V D e r e c h o a l a e d u c a c i ó n y l a c u l t u r a
+##### Sección XIV · Derecho a la educación y la cultura
 
 ###### Artículo 50.
 
 En la Ciudad las personas mayores tienen derecho a recibir educación en igualdad de condiciones que los integrantes de otros sectores de la población, en cualquier nivel educativo y sin discriminación, que potencie sus capacidades, habilidades y conocimientos para la participación y desarrollo integral.
 
-De igual forma tendrán derecho a preservar y transmitir su identidad cultural, a participar en la vida cultural y artística de la comunidad, al disfrute de los beneficios del progreso científico y tecnológico y de otros, producto de la diversidad cultural, así́ como a compartir sus conocimientos y experiencias con otras generaciones, en cualquiera de los contextos en los que se desarrolle.
+De igual forma tendrán derecho a preservar y transmitir su identidad cultural, a participar en la vida cultural y artística de la comunidad, al disfrute de los beneficios del progreso científico y tecnológico y de otros, producto de la diversidad cultural, así como a compartir sus conocimientos y experiencias con otras generaciones, en cualquiera de los contextos en los que se desarrolle.
 
 ###### Artículo 51.
 
@@ -626,7 +641,7 @@ II. Impulsar la participación de las organizaciones de personas mayores en la p
 
 III. Incentivar, mediante acciones de reconocimiento y estímulo, los aportes de la persona mayor a las diferentes expresiones artísticas y culturales.
 
-S e c c i ó n X V D e r e c h o a l a r e c r e a c i ó n , a l e s p a r c i m i e n t o y a l d e p o r t e
+S e c c i ó n X V Derecho a la recreación, al esparcimiento y al deporte
 
 ###### Artículo 56.
 
@@ -644,21 +659,21 @@ En los eventos o espacios culturales, turísticos o recreativos de carácter pú
 
 De igual forma, estas autoridades con el propósito de consolidar el derecho establecido en este artículo promoverán de manera coordinada, la celebración de convenios con empresas particulares con el propósito de ofrecer tarifas especiales o gratuitas en los centros de entretenimiento, recreación, cultura y deporte, hospedajes en hoteles, centros y recorridos turísticos para las personas mayores.
 
-S e c c i ó n X V I D e r e c h o a l p a t r i m o n i o
+##### Sección XVI · Derecho al patrimonio
 
 ###### Artículo 58.
 
-En la Ciudad las personas mayores tienen derecho al uso y goce de su patrimonio personal en los términos establecidos en la Constitución General y la Constitución Política, la edad no será́ motivo de privación ni discriminación en el goce y disfrute del patrimonio personal de las personas mayores.
+En la Ciudad las personas mayores tienen derecho al uso y goce de su patrimonio personal en los términos establecidos en la Constitución General y la Constitución Política, la edad no será motivo de privación ni discriminación en el goce y disfrute del patrimonio personal de las personas mayores.
 
 Las autoridades responsables deberán generar los mecanismos accesibles, expeditos y preferenciales para garantizar a las personas mayores la protección y certeza jurídica en el ejercicio de sus derechos patrimoniales.
 
-De conformidad con la legislación penal, será́ sancionada toda conducta orientada a limitar o menoscabar su pleno ejercicio, incluyendo el abuso y enajenación ilegal con engaños o sin consentimiento previo e informado por parte de la persona mayor.
+De conformidad con la legislación penal, será sancionada toda conducta orientada a limitar o menoscabar su pleno ejercicio, incluyendo el abuso y enajenación ilegal con engaños o sin consentimiento previo e informado por parte de la persona mayor.
 
 Queda prohibido cualquier acto de discriminación cometido en contra de las personas mayores en el ejercicio de su derecho al patrimonio personal.
 
 ###### Artículo 59.
 
-Sin perjuicio de las condiciones establecidas en el Código Civil para el Distrito Federal, para considerar válido el consentimiento que otorguen las personas mayores respecto a la disposición de los bienes de su propiedad o su patrimonio, éste deberá́ ser completamente informado, lo que implica explicarle en forma amplia, completa y sin tecnicismos las consecuencias, alternativas y los procedimientos relacionados con el mismo, garantizando en todo momento su autonomía, protección y cuidado en la toma de decisiones relacionadas con su patrimonio personal y familiar.
+Sin perjuicio de las condiciones establecidas en el Código Civil para el Distrito Federal, para considerar válido el consentimiento que otorguen las personas mayores respecto a la disposición de los bienes de su propiedad o su patrimonio, éste deberá ser completamente informado, lo que implica explicarle en forma amplia, completa y sin tecnicismos las consecuencias, alternativas y los procedimientos relacionados con el mismo, garantizando en todo momento su autonomía, protección y cuidado en la toma de decisiones relacionadas con su patrimonio personal y familiar.
 
 ###### Artículo 60.
 
@@ -668,7 +683,7 @@ Toda autoridad que conozca o se encuentre involucrada con el otorgamiento del co
 
 Las personas servidoras públicas que atiendan personas mayores y que lleguen a conocer hechos o actos por los que se ponga en riesgo su patrimonio deberán asesorarlos y canalizarlos de manera inmediata a la Fiscalía o directamente a la Coordinación General de Investigación de Delitos de Género y atención a Víctimas, a efecto de que se les proporcione asistencia jurídica y se tramiten las medidas de protección necesarias y en caso de constituir un posible delito se realicen las actuaciones relacionadas con la investigación y persecución del mismo.
 
-S e c c i ó n X V I I D e r e c h o a l a v i v i e n d a y a l o j a m i e n t o
+##### Sección XVII · Derecho a la vivienda y alojamiento
 
 ###### Artículo 61.
 
@@ -700,7 +715,7 @@ Las personas juzgadoras pertenecientes al Poder Judicial de la Ciudad de México
 
 En caso de que la persona mayor manifieste requerir apoyos de la naturaleza descrita, la autoridad jurisdiccional deberá hacerlo del conocimiento inmediato de la Secretaría de Inclusión y Bienestar Social de la Administración Pública de la Ciudad, a efecto de que implemente las medidas necesarias para proporcionarlos.
 
-S e c c i ó n X V I I I D e r e c h o a u n m e d i o a m b i e n t e s a n o
+##### Sección XVIII · Derecho a un medio ambiente sano
 
 ###### Artículo 64.
 
@@ -710,7 +725,7 @@ La administración pública a través de las dependencias y entidades que la con
 
 I. Impulsar la realización de diagnósticos participativos que permitan identificar factores geográficos y socioeconómicos que afectan la interacción entre las personas mayores y las condiciones ambientales, y amenazas de esta naturaleza que agravan las condiciones de vulnerabilidad que enfrentan, a partir de este conocimiento, las autoridades responsables deberán instrumentar políticas y programas encaminados a mitigar los efectos y mejorar las condiciones de vida de las personas mayores;
 
-II. Realizar mapeos regionales, así́ como proyecciones para identificar las zonas con mayor número de personas mayores, identificando riesgos ambientales y carencias de infraestructura básica a las que se enfrentan, para favorecer su atención prioritaria;
+II. Realizar mapeos regionales, así como proyecciones para identificar las zonas con mayor número de personas mayores, identificando riesgos ambientales y carencias de infraestructura básica a las que se enfrentan, para favorecer su atención prioritaria;
 
 III. Generar información que contribuya a una planeación gerontológica de los espacios públicos y servicios urbanos;
 
@@ -724,7 +739,7 @@ VII. Desarrollar estrategias que fomenten el desarrollo pleno de la persona mayo
 
 VIII. Garantizar el acceso de la persona mayor en condiciones de igualdad a servicios públicos básicos de agua potable y saneamiento.
 
-S e c c i ó n X I X D e r e c h o a l a a c c e s i b i l i d a d y a l a m o v i l i d a d p e r s o n a l
+##### Sección XIX · Derecho a la accesibilidad y a la movilidad personal
 
 ###### Artículo 65.
 
@@ -758,7 +773,7 @@ II. Exentar a las personas mayores en el pago de la tarifa de dichas unidades, y
 
 III. Promover que los concesionarios y permisionarios de servicios públicos de transporte se ajusten a las necesidades de las personas mayores, observando lo establecido en los incisos anteriores.
 
-S e c c i ó n X X D e r e c h o d e r e u n i ó n y d e a s o c i a c i ó n
+S e c c i ó n X X Derecho de reunión y de asociación
 
 ###### Artículo 68.
 
@@ -772,9 +787,7 @@ II. Impulsar e incentivar la formación y permanencia de asociaciones o agrupaci
 
 III. Establecer mecanismos de comunicación, sin perjuicio de los señalados en la Ley de Participación Ciudadana de la Ciudad de México, para que las organizaciones y asociaciones donde se integren las personas mayores sean escuchadas en la toma de decisiones de aquellos temas que específicamente les afecten.
 
-S e c c i ó n X X I
-
-D e r e c h o a l a p r o t e c c i ó n e n s i t u a c i o n e s d e r i e s g o y e m e r g e n c i a s
+##### Sección XXI · Derecho a la protección en situaciones de riesgo y emergencias
 
 ###### Artículo 69.
 
@@ -820,9 +833,7 @@ El sistema de localización a que se refiere el presente artículo se sustentar�
 
 La administración pública a través de la Agencia Digital desarrollará una herramienta para brindar acompañamiento a las personas mayores de manera remota, el cual entre otros servicios determinados en la presente ley coadyuvará a brindarles apoyo ante situaciones de emergencia o desastre.
 
-S e c c i ó n X X I I
-
-D e r e c h o d e i g u a l r e c o n o c i m i e n t o c o m o p e r s o n a a n t e l a l e y
+##### Sección XXII · Derecho de igual reconocimiento como persona ante la ley
 
 ###### Artículo 75.
 
@@ -834,7 +845,7 @@ La persona mayor tiene el derecho a ser propietaria y recibir herencia, administ
 
 La violación del derecho señalado en el artículo 75 dará acción de nulidad en los términos señalados en la legislación civil, las autoridades en la Ciudad, así como los fedatarios públicos deberán proporcionar a las personas mayores los apoyos necesarios para disponer de sus bienes o propiedades en los términos señalados en la presente ley y en los ordenamientos aplicables.
 
-S e c c i ó n X X I I I D e r e c h o d e a c c e s o e f e c t i v o a l a j u s t i c i a
+##### Sección XXIII · Derecho de acceso efectivo a la justicia
 
 ###### Artículo 77.
 
@@ -902,9 +913,9 @@ V. Brindar asesoría e información relacionada con su defensa con un lenguaje s
 
 En aquellos procedimientos en los que la autoridad judicial advierta un deficiente patrocinio por parte de una persona defensora de oficio asignada a una persona mayor, lo hará del conocimiento de la persona titular de la Defensoría a efecto de que designe de manera inmediata a otro defensor y se inicien los procedimientos administrativos correspondientes para garantizar la no repetición del patrocinio irregular.
 
-T Í T U L O T E R C E R O D E L O S D E B E R E S
+### TÍTULO TERCERO · DE LOS DEBERES
 
-C A P Í T U L O P R I M E R O D E L O S D E B E R E S D E L A F A M I L I A
+#### CAPÍTULO PRIMERO · DE LOS DEBERES DE LA FAMILIA
 
 ###### Artículo 84.
 
@@ -980,7 +991,7 @@ Las personas familiares incurrirán en las responsabilidades civiles y penales e
 
 El incumplimiento o falta de observancia de los deberes contenidos en este capítulo por parte de algún integrante de la familia lo incapacita para heredar en términos de lo establecido en la legislación civil.
 
-C A P Í T U L O S E G U N D O D E L O S D E B E R E S D E L A S O C I E D A D
+#### CAPÍTULO SEGUNDO · DE LOS DEBERES DE LA SOCIEDAD
 
 ###### Artículo 95.
 
@@ -1002,9 +1013,9 @@ Las autoridades competentes impulsarán diferentes mecanismos de promoción de r
 
 Las instituciones o establecimientos privados en la Ciudad de México que brinden servicios al público en general deberán brindar un trato diferenciado, preferencial e incluyente a las personas mayores.
 
-T Í T U L O C U A R T O D E L A P R O T E C C I Ó N E S P E C I A L D E L A S P E R S O N A S M A Y O R E S
+### TÍTULO CUARTO · DE LA PROTECCIÓN ESPECIAL DE LAS PERSONAS MAYORES
 
-C A P Í T U L O P R I M E R O D E L A A T E N C I Ó N Y A S I S T E N C I A P A R A E L B I E N E S T A R D E L A S P E R S O N A S M A Y O R E S
+#### CAPÍTULO PRIMERO · DE LA ATENCIÓN Y ASISTENCIA PARA EL BIENESTAR DE LAS PERSONAS MAYORES
 
 ###### Artículo 98.
 
@@ -1020,9 +1031,9 @@ Las personas mayores tienen derecho a protección preferente, especializada, dif
 
 ###### Artículo 100.
 
-La asistencia proporcionada a las personas mayores deberá́ garantizar el respeto a su dignidad, orientándose a la consecución de una mejor calidad de vida y consolidar una autonomía personal contextuada en su medio habitual.
+La asistencia proporcionada a las personas mayores deberá garantizar el respeto a su dignidad, orientándose a la consecución de una mejor calidad de vida y consolidar una autonomía personal contextuada en su medio habitual.
 
-Cualquier servicio y asistencia que se proporcione a las personas mayores deberá́ realizarse por personal debidamente capacitado, especializado y profesional.
+Cualquier servicio y asistencia que se proporcione a las personas mayores deberá realizarse por personal debidamente capacitado, especializado y profesional.
 
 ###### Artículo 101.
 
@@ -1054,9 +1065,7 @@ VII. Coadyuvar en la coordinación de atención de personas mayores en caso de e
 
 VIII. Vigilar la aplicación de las Normas Oficiales Mexicanas, en el ámbito de su competencia, por parte de instituciones públicas y privadas, que brinden asistencia social a las personas mayores y generar las recomendaciones que correspondan;
 
-C A P Í T U L O S E G U N D O
-
-D E L O S S E R V I C I O S Y C E N T R O S D E A T E N C I Ó N P A R A E L B I E N E S T A R D E L A S P E R S O N A S M A Y O R E S
+#### CAPÍTULO SEGUNDO · DE LOS SERVICIOS Y CENTROS DE ATENCIÓN PARA EL BIENESTAR DE LAS PERSONAS MAYORES
 
 ###### Artículo 104.
 
@@ -1170,7 +1179,7 @@ Las instituciones que brinden servicio permanente o transitorio de cuidado y ate
 
 Los servicios de estadía temporal en horarios diurnos se proporcionarán a personas mayores, con diversos niveles de dependencia e inclusive podrán otorgar servicios con atención especializada. Los centros de día podrán ser públicos, privados, las alcaldías deberán impulsar la creación de centros de día para personas mayores en su demarcación atendiendo a la dinámica poblacional.
 
-C A P Í T U L O T E R C E R O D E L I N S T I T U T O P A R A E L E N V E J E C I M I E N T O D I G N O
+#### CAPÍTULO TERCERO · DEL INSTITUTO PARA EL ENVEJECIMIENTO DIGNO
 
 ###### Artículo 117.
 
@@ -1226,13 +1235,11 @@ XXII. Las demás que se señalen en la presente ley y demás ordenamientos jurí
 
 ###### Artículo 119.
 
-Con el objetivo de socializar de manera amplia con la población en general y particularmente con las personas mayores, toda la información generada con motivo del desempeño de las atribuciones contenidas en el artículo que antecede, la cual deberá presentarse de manera accesible en un portal de internet que administre el Instituto, independientemente de la obligación de integrarla en los portales de transparencia, de igual manera deberá difundirse en redes sociales y medios masivos de comunicación. T Í T U L O Q U I N T O
+Con el objetivo de socializar de manera amplia con la población en general y particularmente con las personas mayores, toda la información generada con motivo del desempeño de las atribuciones contenidas en el artículo que antecede, la cual deberá presentarse de manera accesible en un portal de internet que administre el Instituto, independientemente de la obligación de integrarla en los portales de transparencia, de igual manera deberá difundirse en redes sociales y medios masivos de comunicación.
 
-D E L S I S T E M A P A R A L A A T E N C I Ó N D E L A P E R S O N A M A Y O R Y L A E S T R A T E G I A P A R A E R R A D I C A R E L M A L T R A T O Y L A V I O L E N C I A
+### TÍTULO QUINTO · DEL SISTEMA PARA LA ATENCIÓN DE LA PERSONA MAYOR Y LA ESTRATEGIA PARA ERRADICAR EL MALTRATO Y LA VIOLENCIA
 
-C A P Í T U L O Ú N I C O
-
-D E L S I S T E M A I N T E G R A L P A R A L A A T E N C I Ó N D E L A P E R S O N A M A Y O R
+#### CAPÍTULO ÚNICO · DEL SISTEMA INTEGRAL PARA LA ATENCIÓN DE LA PERSONA MAYOR
 
 ###### Artículo 120.
 
@@ -1354,7 +1361,7 @@ XIII BIS. Capacitar a las personas servidoras públicas en materia de derechos h
 
 XIV. Las demás que sean necesarias para el cumplimiento de esta ley.
 
-S e c c i ó n I D e l S i s t e m a d e I n f o r m a c i ó n
+##### Sección I · Del Sistema de Información
 
 ###### Artículo 129.
 
@@ -1376,9 +1383,7 @@ Las autoridades señaladas de manera particular están obligadas a levantar un r
 
 El Sistema de Información se desarrollará en el marco del Sistema Integral, su manejo y administración será responsabilidad de la Secretaría. Para su conformación se estandarizarán los datos susceptibles de registrarse, los cuales serán comunes para todos sus integrantes con las diferenciaciones propias de cada servicio o trámite, incluyendo los relacionados con la administración y procuración de justicia.
 
-S e c c i ó n I I
-
-D e l a C o o r d i n a c i ó n e n t r e A u t o r i d a d e s p a r a l a A t e n c i ó n d e l a s P e r s o n a s M a y o r e s
+##### Sección II · De la Coordinación entre Autoridades para la Atención de las Personas Mayores
 
 ###### Artículo 133.
 
@@ -1404,9 +1409,7 @@ IV. Definir zonas geográficas que requieran servicios de asistencia, dependiend
 
 V. Homologar criterios de servicios que requieran las personas mayores.
 
-S e c c i ó n I I I
-
-D e l a E s t r a t e g i a p a r a E r r a d i c a r e l M a l t r a t o y l a V i o l e n c i a a l a s P e r s o n a s M a y o r e s
+##### Sección III · De la Estrategia para Erradicar el Maltrato y la Violencia a las Personas Mayores
 
 ###### Artículo 136.
 
@@ -1432,9 +1435,7 @@ La Estrategia deberá garantizar la protección especial a personas mayores que,
 
 La Estrategia definirá la conformación de redes de protección la persona mayor de carácter interinstitucional e interdisciplinario, principalmente para aquellas que debido a la violencia o maltrato que hayan sufrido requieran de atención especial y prioritaria a modo de garantizar su asistencia física, jurídica, psicológica, económica y social.
 
-S e c c i ó n I V
-
-D e l P l a n I n t e g r a l p a r a e l E n v e j e c i m i e n t o A c t i v o y S a l u d a b l e
+##### Sección IV · Del Plan Integral para el Envejecimiento Activo y Saludable
 
 ###### Artículo 141.
 
@@ -1462,7 +1463,7 @@ VII. Desarrollar políticas públicas relacionadas con la cultura del envejecimi
 
 VIII. Desarrollar y publicar investigaciones sobre el envejecimiento activo y saludable y los ahorros que representan en la economía de los hogares y en el gasto público.
 
-S e c c i ó n V D e l a S o l i d a r i d a d I n t e r g e n e r a c i o n a l
+##### Sección V · De la Solidaridad Intergeneracional
 
 ###### Artículo 143.
 
@@ -1476,9 +1477,9 @@ El Sistema Integral impulsará consolidar y robustecer la solidaridad intergener
 
 Asimismo, impulsará la construcción de una cultura del buen trato, la paz y revalorización de las personas mayores, abonando a la eliminación de estigmas y prejuicios relacionados con la vejez y el envejecimiento.
 
-T Í T U L O S E X T O D E L C U M P L I M I E N T O D E L A P R E S E N T E L E Y
+### TÍTULO SEXTO · DEL CUMPLIMIENTO DE LA PRESENTE LEY
 
-C A P Í T U L O Ú N I C O D E L A S R E S P O N S A B I L I D A D E S
+#### CAPÍTULO ÚNICO · DE LAS RESPONSABILIDADES
 
 ###### Artículo 145.
 
@@ -1510,7 +1511,7 @@ DÉCIMO SEGUNDO. Se abroga la Ley de los Derechos de las Personas Mayores de la 
 
 Palacio Legislativo del Congreso de la Ciudad de México, a los diez días del mes de diciembre del año dos mil veinte.- POR LA MESA DIRECTIVA.- DIPUTADA MARGARITA SALDAÑA HERNÁNDEZ, PRESIDENTA.- DIPUTADA DONAJI OFELIA OLIVERA REYES, SECRETARIA.- DIPUTADO HÉCTOR BARRERA MARMOLEJO, SECRETARIO.- (Firmas) Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los catorce días del mes enero del año dos mil veintiuno.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENAGONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- LA SECRETARIA DE CULTURA, VANNESA BOHÓRQUEZ LÓPEZ.- FIRMA.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, CARLOS ALBERTO ULLOA PÉREZ.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUIZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID AURORA GÓMEZ SARACÍBAR.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, JESÚS ANTONIO ESTEVA MEDINA.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LAURA ITA ANDEHUI RUIZ MONDRAGÓN.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, HAYDEÉ SOLEDAD ARAGÓN MARTÍNEZ.- FIRMA.- EL SECRETARIO DE TURISMO, CARLOS MACKINLAY GROHMANN.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, NÉSTOR VARGAS SOLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN IX DEL ARTÍCULO 111 DE LA LEY DE RECONOCIMIENTO DE LOS DERECHOS DE LAS PERSONAS MAYORES Y DEL SISTEMA INTEGRAL PARA SU ATENCIÓN DE LA CIUDAD DE MÉXICO PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 23 DE MARZO DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN IX DEL ARTÍCULO 111 DE LA LEY DE RECONOCIMIENTO DE LOS DERECHOS DE LAS PERSONAS MAYORES Y DEL SISTEMA INTEGRAL PARA SU ATENCIÓN DE LA CIUDAD DE MÉXICO PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 23 DE MARZO DE 2022.**
 
 PRIMERO. – Remítase el presente Decreto a la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1518,7 +1519,7 @@ SEGUNDO. - El presente Decreto entrará en vigor el día siguiente de su publica
 
 Palacio Legislativo del Congreso de la Ciudad de México, a los quince días del mes de marzo del año dos mil veintidós. POR LA MESA DIRECTIVA, DIPUTADO HÉCTOR DIAZ POLANCO, PRESIDENTE.- DIPUTADA MARCELA FUENTE CASTILLO, SECRETARIA.- DIPUTADA FRIDA JIMENA GUILLÉN ORTIZ, SECRETARIA.- (Firmas) Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintidós días del mes de marzo del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, CARLOS ALBERTO ULLOA PÉREZ.- FIRMA-.LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, NÉSTOR VARGAS SOLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA LA FRACCIÓN V BIS AL ARTÍCULO 27; SE ADICIONA EL INCISO F) A LA FRACCIÓN I; EL INCISO I) A LA FRACCIÓN II; EL INCISO C) A LA FRACCIÓN III, Y EL INCISO G) A LA FRACCIÓN IV, AL ARTÍCULO 28; SE ADICIONA LA FRACCIÓN VIII AL ARTÍCULO 32; SE ADICIONA UN PÁRRAFO TERCERO AL ARTÍCULO 109; SE REFORMA LA FRACCIÓN VI DEL ARTÍCULO 111; SE REFORMA EL PÁRRAFO SEGUNDO DEL ARTÍCULO 112; SE ADICIONA LA FRACCIÓN XIII BIS AL ARTÍCULO 128; TODOS DE LA LEY DE RECONOCIMIENTO DE LOS DERECHOS DE LAS PERSONAS MAYORES Y DEL SISTEMA INTEGRAL PARA SU ATENCIÓN DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 27 DE OCTUBRE DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA LA FRACCIÓN V BIS AL ARTÍCULO 27; SE ADICIONA EL INCISO F) A LA FRACCIÓN I; EL INCISO I) A LA FRACCIÓN II; EL INCISO C) A LA FRACCIÓN III, Y EL INCISO G) A LA FRACCIÓN IV, AL ARTÍCULO 28; SE ADICIONA LA FRACCIÓN VIII AL ARTÍCULO 32; SE ADICIONA UN PÁRRAFO TERCERO AL ARTÍCULO 109; SE REFORMA LA FRACCIÓN VI DEL ARTÍCULO 111; SE REFORMA EL PÁRRAFO SEGUNDO DEL ARTÍCULO 112; SE ADICIONA LA FRACCIÓN XIII BIS AL ARTÍCULO 128; TODOS DE LA LEY DE RECONOCIMIENTO DE LOS DERECHOS DE LAS PERSONAS MAYORES Y DEL SISTEMA INTEGRAL PARA SU ATENCIÓN DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 27 DE OCTUBRE DE 2022.**
 
 PRIMERO. - Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1528,7 +1529,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los ocho días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintiséis días del mes de octubre del año dos mil veintidós.-LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- LA SECRETARIA DE CULTURA, VANNESA BOHÓRQUEZ LÓPEZ.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, CARLOS ALBERTO ULLOA PÉREZ.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUIZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS.- FIRMA.- EL ENCARGADO DE DESPACHO DE LA SECRETARÍA DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID GÓMEZ SARACÍBAR.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, JESÚS ANTONIO ESTEVA MEDINA.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LAURA ITA ANDEHUI RUIZ MONDRAGÓN.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO, JOSÉ LUIS RODRÍGUEZ DÍAZ DE LEÓN.- FIRMA.- LA ENCARGADA DE DESPACHO DE LA SECRETARÍA DE TURISMO, NATHALIE VERONIQUE DESPLAS PUEL.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, NÉSTOR VARGAS SOLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN I DEL ARTÍCULO 2º, Y SE ADICIONA LA FRACCIÓN VII BIS AL ARTÍCULO 4º, DE LA LEY DE RECONOCIMIENTO DE LOS DERECHOS DE LAS PERSONAS MAYORES Y DEL SISTEMA INTEGRAL PARA SU ATENCIÓN DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL EL 21 DE ABRIL DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN I DEL ARTÍCULO 2º, Y SE ADICIONA LA FRACCIÓN VII BIS AL ARTÍCULO 4º, DE LA LEY DE RECONOCIMIENTO DE LOS DERECHOS DE LAS PERSONAS MAYORES Y DEL SISTEMA INTEGRAL PARA SU ATENCIÓN DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL EL 21 DE ABRIL DE 2023.**
 
 PRIMERO. - Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1538,7 +1539,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintiocho días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veinte días del mes de abril del año dos mil veintitrés.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID GÓMEZ SARACÍBAR.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN IV BIS AL ARTÍCULO 4º, SE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO 34 Y, EL PRIMER Y SEGUNDO PÁRRAFO DEL ARTÍCULO 85, TODOS DE LA LEY DE RECONOCIMIENTO DE LOS DERECHOS DE LAS PERSONAS MAYORES Y DEL SISTEMA INTEGRAL PARA SU ATENCIÓN DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 07 DE JUNIO DE 2024.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN IV BIS AL ARTÍCULO 4º, SE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO 34 Y, EL PRIMER Y SEGUNDO PÁRRAFO DEL ARTÍCULO 85, TODOS DE LA LEY DE RECONOCIMIENTO DE LOS DERECHOS DE LAS PERSONAS MAYORES Y DEL SISTEMA INTEGRAL PARA SU ATENCIÓN DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 07 DE JUNIO DE 2024.**
 
 PRIMERO. - Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1548,7 +1549,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los siete días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, base III, de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a), de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3, fracciones XVII y XVIII, 7, párrafo primero, 10, fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los cinco días del mes de junio del año dos mil veinticuatro.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, DR. MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUIZ SUÁREZ.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, JUAN GERARDO LÓPEZ HERNÁNDEZ.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID AURORA GÓMEZ SARACÍBAR.- FIRMA.
 
-A R T Í C U L O S T R A N S I T O R I O S
+**ARTÍCULOS TRANSITORIOS**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1562,7 +1563,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los dieciséis días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veinticuatro días del mes de febrero del año dos mil veintitrés.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- LA SECRETARIA DE CULTURA, CLAUDIA STELLA CURIEL DE ICAZA.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, CARLOS ALBERTO ULLOA PÉREZ.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, JESÚS OFELIA ANGULO GUERRERO.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID GÓMEZ SARACÍBAR.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, JESÚS ANTONIO ESTEVA MEDINA.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LAURA ITA ANDEHUI RUIZ MONDRAGÓN.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO, JOSÉ LUIS RODRÍGUEZ DÍAZ DE LEÓN.- FIRMA.- LA SECRETARÍA DE TURISMO, NATHALIE VERONIQUE DESPLAS PUEL.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, NÉSTOR VARGAS SOLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN IV BIS AL ARTÍCULO 4o, SE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO 34 Y, EL PRIMER Y SEGUNDO PÁRRAFO DEL ARTÍCULO 85, TODOS DE LA LEY DE RECONOCIMIENTO DE LOS DERECHOS DE LAS PERSONAS MAYORES Y DEL SISTEMA INTEGRAL PARA SU ATENCIÓN DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 07 DE JUNIO DE 2024.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN IV BIS AL ARTÍCULO 4o, SE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO 34 Y, EL PRIMER Y SEGUNDO PÁRRAFO DEL ARTÍCULO 85, TODOS DE LA LEY DE RECONOCIMIENTO DE LOS DERECHOS DE LAS PERSONAS MAYORES Y DEL SISTEMA INTEGRAL PARA SU ATENCIÓN DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 07 DE JUNIO DE 2024.**
 
 PRIMERO. - Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

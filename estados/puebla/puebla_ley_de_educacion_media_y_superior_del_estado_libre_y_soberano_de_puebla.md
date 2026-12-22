@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1977-04-15'
 ---
 
 # Ley de Educación Media y Superior del Estado Libre y Soberano de Puebla
@@ -168,7 +169,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 **TRANSITORIOS.**
 
-(Del DECRETO del Honorable Congreso del Estado, por el reforma el artículo 3º de la ley de Educación Media y Superior del Estado Libre y Soberano de Puebla, publicado el viernes Quince de abril de 1977, en el Periódico Oficial del Estado de Puebla, Número 30, Tomo CCXIII). ÚNICO.- Este Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del DECRETO del Honorable Congreso del Estado, por el reforma el artículo 3º de la ley de Educación Media y Superior del Estado Libre y Soberano de Puebla, publicado el viernes Quince de abril de 1977, en el Periódico Oficial del Estado de Puebla, Número 30, Tomo CCXIII). ÚNICO.- Este Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Heroica Ciudad de Puebla de Zaragoza, a los quince días del mes de abril de mil novecientos setenta y siete-Eleazar Camarillo Ochoa, D.P.- Pomposo Alcalá López, D.S.- Prof. Marco Aurelio Mendoza Madrid, D.S.- Rúbricas.
 

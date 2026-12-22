@@ -4,15 +4,13 @@ slug: veracruz_ley_de_voluntad_anticipada_para_el_estado_de_veracruz_de_ignacio_
 kind: ley
 jurisdiction: Veracruz
 last_reform: '2018-11-16'
-articles: 44
+articles: 45
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/LEY DE VOLUNTAD ANTICIPADA PARA EL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE 20-11-18.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2018-11-16'
 ---
 
 # Ley de Voluntad Anticipada para el Estado de Veracruz de Ignacio de la Llave
@@ -67,7 +65,11 @@ XIV. Sedación controlada: es la administración de fármacos por parte del pers
 
 XV. Tratamiento del dolor: son todas aquellas medidas proporcionadas por profesionales de la salud, orientadas a reducir los sufrimientos físico y emocional producto de una enfermedad terminal, destinadas a mejorar la calidad de vida; y
 
-XVI. Unidad especializada: es la unidad adscrita a la Secretaría de Salud del Estado de Veracruz encargada del registro de voluntades anticipadas. Artículo 5. En lo no previsto en la presente Ley, se aplicará de manera supletoria lo dispuesto por el Código Civil para el Estado de Veracruz, el Código de Procedimientos Civiles para el Estado de Veracruz, la Ley General de Salud y la Ley de Salud del Estado de Veracruz.
+XVI. Unidad especializada: es la unidad adscrita a la Secretaría de Salud del Estado de Veracruz encargada del registro de voluntades anticipadas.
+
+###### Artículo 5.
+
+En lo no previsto en la presente Ley, se aplicará de manera supletoria lo dispuesto por el Código Civil para el Estado de Veracruz, el Código de Procedimientos Civiles para el Estado de Veracruz, la Ley General de Salud y la Ley de Salud del Estado de Veracruz.
 
 #### CAPÍTULO II · Documento de Voluntad Anticipada
 

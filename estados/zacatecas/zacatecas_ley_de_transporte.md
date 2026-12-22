@@ -10,8 +10,39 @@ articles: 147
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=96734&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-10'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2026-11-25'
+  gazette: Periódico Oficial del Estado de Zacatecas
+  decree: '443'
+  in_force: '2026-11-26'
+  exceptions: true
+  articles:
+  - '2'
+  - 2 Bis
+  - 15 Quinquies
+  - 15 Sexies
+  - 60 Bis
+  - 62 Bis
+  - 64 Bis
+  - 65 Bis
+  - 65 Ter
+  - 67 Bis
+  - 74 Bis
+  - 74 Ter
+  - 74 Quater
+  - 81 Bis
+  - 82 Bis
+  - 85 Bis
+  - 87 Bis
+  - 87 Ter
+  - 93 Bis
+  - 93 Ter
+  - 96 Bis
+  - 103 Bis
+  - 103 Ter
+  - 125 Undecies
 ---
 
 # Ley de Transporte, Tránsito y Vialidad del Estado de Zacatecas

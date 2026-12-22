@@ -8,8 +8,9 @@ articles: 19
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Promocion_impulso_joven_emprendedor_01abril2017.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2013-08-03'
 ---
 
 # Ley de Promoción e Impulso al Joven Emprendedor para el Estado de Colima

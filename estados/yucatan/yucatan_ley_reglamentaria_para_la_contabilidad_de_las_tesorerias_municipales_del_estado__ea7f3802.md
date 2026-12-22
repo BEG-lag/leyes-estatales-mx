@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2006-01-24'
 ---
 
 # Ley Reglamentaria para la Contabilidad de las Tesorerías Municipales del Estado y para la Formación, Comprobación y Presentación de sus Cuentas a la Contaduría Mayor de Hacienda
@@ -250,7 +251,7 @@ JULIO V. CORREA
 
 DECRETO 656
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 Artículo Primero.- Este Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 

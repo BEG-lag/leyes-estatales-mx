@@ -10,8 +10,9 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-06-28'
 superseded_by: Ley Nacional de Ejecución Penal
-audit_note: Tiene cambios posteriores a la ley nacional de la materia (Ley Nacional de Ejecución Penal, DOF 2016-06-16), que abrogó las locales. Confirma si rige.
+audit_note: 'La Ley Nacional de Ejecución Penal (DOF 16-06-2016, transitorio Tercero) abrogó las leyes estatales que regulan la ejecución de sanciones penales; los asuntos que ya estaban en trámite siguieron con la ley anterior. Su congreso la reformó después (última nota del texto: 28-06-2016): confirma qué parte rige, si alguna.'
 ---
 
 # Ley de Ejecución de Sanciones y Reinserción Social para el Estado de Veracruz de Ignacio de la Llave
@@ -1524,7 +1525,7 @@ Rúbrica
 
 Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/001462 de los diputados presidente y secretario e la Sexagésima Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los siete días del mes de septiembre del año dos mil doce.
 
-A t e n t a m e n t e Sufragio efectivo. No reelección
+Atentamente Sufragio efectivo. No reelección
 
 Dr. Javier Duarte de Ochoa Gobernador del Estado Rúbrica
 

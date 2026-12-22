@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-11-13'
 ---
 
 # Ley que Establece las Bases de Operación de las Casas de Empeño del Estado de Baja California
@@ -688,7 +689,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 331, POR EL QUE SE APRUEBA LA REFORMA A LOS ARTÍCULOS 25, 40 Y 47; PUBLICADO EN EL PERIÓDICO OFICIAL No. 63, ÍNDICE, DE FECHA 06 DE NOVIEMBRE DE 2026; EXPEDIDO POR LA H. XXV LEGISLATURA; SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 

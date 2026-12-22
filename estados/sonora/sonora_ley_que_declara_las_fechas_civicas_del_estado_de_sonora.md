@@ -3,13 +3,15 @@ title: Ley que Declara las Fechas Cívicas del Estado de Sonora
 slug: sonora_ley_que_declara_las_fechas_civicas_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2020-08-20'
+last_reform: '2020-07-23'
 articles: 13
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/fp8z8Ue7sZ_e6LcR29g4XMxSNGX0AOUQ.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2020-08-20'
 ---
 
 # Ley que Declara las Fechas Cívicas del Estado de Sonora
@@ -112,7 +114,7 @@ A P É N D I C E
 
 LEY 165; B. O. No.7 SECCIÓN III; de fecha 23 de julio de 2020.
 
-Í N D I C E
+ÍNDICE
 
 LEYQUE DECLARA LAS FECHAS CÍVICAS DEL ESTADO DE SONORA………………………..14
 

@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-03-16'
 ---
 
 # Ley de Educación Superior del Estado de Puebla
@@ -1138,7 +1139,7 @@ La tramitación y la resolución del juicio contencioso administrativo, se lleva
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE EDUCACIÓN SUPERIOR DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el miércoles 3 de noviembre de 2021, Número 2, Novena Sección, Tomo DLIX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE EDUCACIÓN SUPERIOR DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el miércoles 3 de noviembre de 2021, Número 2, Novena Sección, Tomo DLIX).**
 
 PRIMERO. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

@@ -8,7 +8,7 @@ articles: 57
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20ORGANICA%20DE%20LA%20ESCUELA%20SECUNDARIA%20DEL%20ESTADO.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '1968-08-01'
 ---
@@ -380,8 +380,6 @@ DADO EN EL PALACIO DEL PODER EJECUTIVO, en Victoria de Durango, Dgo., a los dos 
 El Gobernador Constitucional del Estado.- ING. ENRIQUE DUPRÉ CENICEROS. El Secretario General de Gobierno, LIC. ENRIQUE FERNÁNDEZ DE CASTRO. Rúbricas.
 
 DECRETO 310. 49 LEGISLATURA. PERIÓDICO OFICIAL 3. FECHA 1965/07/08.
-
-\------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 225. 50 LEGISLATURA. PERIÓDICO OFICIAL 9. FECHA 1968/08/01.
 

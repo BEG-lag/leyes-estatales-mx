@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-11-01'
 ---
 
 # Ley que crea el Consejo para el Desarrollo Insular del Estado Libre y Soberano de Quintana Roo
@@ -172,7 +173,7 @@ Diputado Presidente: Diputada Secretaria:
 
 Lic. Leslie Berenice Baeza Soto Lic. Alondra Maribell Herrera Pavón
 
-ARTICULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTICULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 262 DE LA XIV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 15 DE MAYO DE 2015.
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-10-29'
 ---
 
 # Ley para la Prevención y Atención de la Violencia Familiar
@@ -776,7 +777,7 @@ El Secretario de Seguridad Pública
 
 GENARO ROBLES CASILLAS
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, ADICIONES O DEROGACIONES
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, ADICIONES O DEROGACIONES**
 
 (Decreto No. 3, publicado en el P.O. No. 131, Primera Sección, del 29 de Octubre de 2021) NOTA: Las reformas inherentes a la presente Ley se encuentran contenidas en el Artículo Cuarto de contenido.
 

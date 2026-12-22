@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-12-30'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Hacienda del Municipio de Teya, Yucatán
@@ -2228,7 +2230,7 @@ Contra cualquier resolución que dicten autoridades fiscales municipales, serán
 
 Artículo único.- En lo no previsto en esta ley, se aplicará supletoriamente, lo establecido por el Código Fiscal del Estado de Yucatán.
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 

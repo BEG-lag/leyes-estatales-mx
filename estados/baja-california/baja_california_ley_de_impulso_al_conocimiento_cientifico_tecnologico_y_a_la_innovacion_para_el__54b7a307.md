@@ -8,8 +8,13 @@ articles: 38
 source: https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_VI/20240628_LEYIMPCONCIETEGINN.DOC
 publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2024-06-28'
+pending_reforms:
+- published: '2026-12-18'
+  gazette: Periódico Oficial del Estado de Baja California
+  decree: '343'
 ---
 
 # Ley de Impulso al Conocimiento Científico, Tecnológico y a la Innovación para el Desarrollo del Estado de Baja California

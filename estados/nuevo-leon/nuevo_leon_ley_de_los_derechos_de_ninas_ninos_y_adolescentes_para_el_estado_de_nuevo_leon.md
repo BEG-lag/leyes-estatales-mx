@@ -4,15 +4,12 @@ slug: nuevo_leon_ley_de_los_derechos_de_ninas_ninos_y_adolescentes_para_el_estad
 kind: ley
 jurisdiction: Nuevo León
 last_reform: '2025-11-07'
-articles: 211
+articles: 213
 source: https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/LEY%20DE%20LOS%20DERECHOS%20DE%20NINAS%20NINOS%20Y%20ADOLESCENTES%20PARA%20EL%20ESTADO%20DE%20NUEVO%20LEON.docx
 publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Ley de los Derechos de Niñas, Niños y Adolescentes para el Estado de Nuevo León
@@ -1255,7 +1252,9 @@ Niñas, niños y adolescentes con discapacidad tienen derecho en todo momento a 
 
 *REFORMADO, P.O. 23 DE ABRIL DE 2025*
 
-Artículo. 75. Niñas, niños y adolescentes tienen derecho a una educación de calidad que contribuya al conocimiento de sus propios derechos , basada en un enfoque de derechos humanos y de igualdad, que garantice el respeto a su dignidad humana; el desarrollo armónico de sus potencialidades y personalidad, y fortalezca el respeto a los derechos humanos, a las libertades fundamentales y la cultura de la paz, en los términos del artículo 3o. de la Constitución Federal, Constitución Local, la Ley General de Educación, Ley Estatal de Educación y demás disposiciones aplicables.
+###### Artículo 75.
+
+Niñas, niños y adolescentes tienen derecho a una educación de calidad que contribuya al conocimiento de sus propios derechos , basada en un enfoque de derechos humanos y de igualdad, que garantice el respeto a su dignidad humana; el desarrollo armónico de sus potencialidades y personalidad, y fortalezca el respeto a los derechos humanos, a las libertades fundamentales y la cultura de la paz, en los términos del artículo 3o. de la Constitución Federal, Constitución Local, la Ley General de Educación, Ley Estatal de Educación y demás disposiciones aplicables.
 
 Quienes ejerzan la patria potestad, tutela o guarda y custodia, tendrán derecho a intervenir en la educación que habrá de darse a niñas, niños y adolescentes, en términos de lo previsto en esta Ley.
 
@@ -1821,7 +1820,9 @@ Niñas, niños y adolescentes tienen derecho de acceso a las tecnologías de la 
 
 *ADICIONADO, P.O. 29 DE MARZO DE 2021*
 
-Artículo 119 BlS. Las autoridades estatales y municipales, en el ámbito de sus respectivas competencias están obligadas a garantizar que niñas, niños y adolescentes, tengan el derecho al acceso y uso seguro del internet como medio efectivo paro ejercer su derecho o la no discriminación, información, comunicación, educación, salud, esparcimiento, entre otros, acorde a los fines dispuestos en la Constitución Política de los Estados Unidos Mexicanos, Constitución Política del Estado Libre y Soberano de Nuevo León y los Tratados lnternacionales, así como su integración a la sociedad de la información y el conocimiento conforme con los principios de interdependencia y demás términos en las disposiciones aplicables.
+###### Artículo 119 BlS.
+
+Las autoridades estatales y municipales, en el ámbito de sus respectivas competencias están obligadas a garantizar que niñas, niños y adolescentes, tengan el derecho al acceso y uso seguro del internet como medio efectivo paro ejercer su derecho o la no discriminación, información, comunicación, educación, salud, esparcimiento, entre otros, acorde a los fines dispuestos en la Constitución Política de los Estados Unidos Mexicanos, Constitución Política del Estado Libre y Soberano de Nuevo León y los Tratados lnternacionales, así como su integración a la sociedad de la información y el conocimiento conforme con los principios de interdependencia y demás términos en las disposiciones aplicables.
 
 *ADICIONADO, P.O. 23 DE ABRIL DE 2025*
 

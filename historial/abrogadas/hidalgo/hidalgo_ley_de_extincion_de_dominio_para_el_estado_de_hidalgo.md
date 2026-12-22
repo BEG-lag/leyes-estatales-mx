@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2016-12-31'
 superseded_by: Ley Nacional de Extinción de Dominio
 audit_note: Ley Nacional de Extinción de Dominio (DOF 2019-08-09) abrogó las leyes locales de esta materia. Puede seguir rigiendo asuntos anteriores.
 ---

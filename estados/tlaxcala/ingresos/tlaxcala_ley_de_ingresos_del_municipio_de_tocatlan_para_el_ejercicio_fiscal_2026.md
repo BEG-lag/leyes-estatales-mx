@@ -3,12 +3,14 @@ title: Ley de Ingresos del Municipio de Tocatlán, para el ejercicio fiscal 2026
 slug: tlaxcala_ley_de_ingresos_del_municipio_de_tocatlan_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Tlaxcala
+last_reform: '2025-11-18'
 articles: 100
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/m52.docx
 publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Tocatlán, para el ejercicio fiscal 2026
@@ -1062,8 +1064,6 @@ La inobservancia a esta disposición será motivo de responsabilidad de los serv
 ###### Artículo 90.
 
 Las infracciones y faltas cometidas por los ciudadanos contenidas en leyes y reglamentos, tales como el Bando de Policía y Gobierno, Reglamento Ecológico Municipal y Reglamento de Protección Civil, todos del Municipio y demás ordenamientos de observancia obligatoria, en las que se incluyen las sanciones económicas, materiales y corporales, se impondrán de conformidad con la presente Ley.
-
-.
 
 ###### Artículo 91.
 

@@ -10,8 +10,22 @@ articles: 655
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=110810&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2026-12-04'
+  gazette: Periódico Oficial del Estado de Coahuila
+  decree: '547'
+  in_force: '2026-12-05'
+  articles:
+  - 87 Bis
+  - '120'
+  - '296'
+  - '308'
+  - 308 Bis
+  - '310'
+  - '311'
+  - '376'
 ---
 
 # Ley para la Familia de Coahuila de Zaragoza

@@ -3,7 +3,6 @@ title: Ley de Prestación de Servicios para la Atención, Cuidado y Desarrollo I
 slug: tabasco_ley_de_prestacion_de_servicios_para_la_atencion_cuidado_y_desarrollo_integral_in_9a23d309
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2017-05-30'
 articles: 54
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-de-Prestacion-de-Servicios-para-la-Atencion-Cuidado-y-Desarrollo-Integral-Infantil-en-el-Est.pdf
 publisher: H. Congreso del Estado de Tabasco
@@ -264,8 +263,6 @@ Para efectos de la integración de los programas de protección civil, los Centr
 Tipo 1: Con capacidad instalada para dar servicio hasta a 10 menores.
 
 Tipo 2: Con capacidad instalada para dar servicio de 11 hasta 50 menores.
-
-.
 
 Tipo 3: Con capacidad instalada para dar servicio de 51 hasta 100 menores.
 
@@ -569,7 +566,7 @@ Será sancionada la comisión de delitos en contra de niñas y niños en los Cen
 
 PRIMERO.- El Presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-SEGUNDO.- Se abroga la Ley Estatal de Centros de Educación Inicial y Cuidado Infantil, expedida por la Quincuagésima Novena Legislatura mediante Decreto 229, publicado en el Suplemento “U” al Periódico Oficial 7023, de fecha 26 de diciembre de
+SEGUNDO.- Se abroga la Ley Estatal de Centros de Educación Inicial y Cuidado Infantil, expedida por la Quincuagésima Novena Legislatura mediante Decreto 229, publicado en el Suplemento “U” al Periódico Oficial 7023, de fecha 26 de diciembre de 2009.
 
 TERCERO.- El Titular del Poder Ejecutivo del Estado deberá expedir el Reglamento de esta Ley en el término de 180 días posteriores al de su entrada en vigor.
 

@@ -3,13 +3,14 @@ title: Ley Orgánica del Congreso del Estado de Durango
 slug: durango_ley_organica_del_congreso_del_estado_de_durango
 kind: ley
 jurisdiction: Durango
-last_reform: '2024-12-12'
-articles: 307
+last_reform: '2024-12-22'
+articles: 309
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20ORGANICA%20DEL%20CONGRESO%20DEL%20ESTADO.doc
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2024-12-12'
 ---
 
 # Ley Orgánica del Congreso del Estado de Durango
@@ -2222,17 +2223,61 @@ El titular de la Secretaría de Servicios Jurídicos, los directores y asesores 
 
 *REFORMADO POR DEC. 77 P.O. 35 EXTRAORDINARIO DEL 14 DE DICIEMBRE DE 2021.*
 
-CAPÍTULO V DE LOS REQUISTOS PARA SER SECRETARIA O SECRETARIO GENERAL, DE SERVICIOS LEGISLATIVOS; DE ADMINISTRACIÓN Y FINANZAS Y DE SERVICIOS JURÍDICOS ARTÍCULO 163. Para ser Secretaria o Secretario General, se requiere: I. Ser ciudadana o ciudadano duranguense en Pleno goce de sus derechos civiles y políticos; II. Ser mayor de veinticinco años y tener una residencia efectiva en el Estado de cuando menos dos años inmediatamente anteriores a la fecha del nombramiento; III. Ser de reconocida honradez y no haber recibido sentencia condenatoria ejecutoriada por delito intencional, que amerite pena privativa de libertad, ni en juicio de responsabilidad por delito de carácter oficial; y, IV. Poseer título de licenciatura afín a la naturaleza del cargo para el que es designado, con una antigüedad en el ejercicio profesional no menor de tres años. REFORMADO POR DEC. 77 P.O. 35 EXTRAORDINARIO DEL 14 DE DICIEMBRE DE 2021.
+#### CAPÍTULO V · DE LOS REQUISTOS PARA SER SECRETARIA O SECRETARIO GENERAL, DE SERVICIOS LEGISLATIVOS; DE ADMINISTRACIÓN Y FINANZAS Y DE SERVICIOS JURÍDICOS
+
+###### ARTÍCULO 163.
+
+Para ser Secretaria o Secretario General, se requiere:
+
+I. Ser ciudadana o ciudadano duranguense en Pleno goce de sus derechos civiles y políticos;
+
+II. Ser mayor de veinticinco años y tener una residencia efectiva en el Estado de cuando menos dos años inmediatamente anteriores a la fecha del nombramiento;
+
+III. Ser de reconocida honradez y no haber recibido sentencia condenatoria ejecutoriada por delito intencional, que amerite pena privativa de libertad, ni en juicio de responsabilidad por delito de carácter oficial; y,
+
+IV. Poseer título de licenciatura afín a la naturaleza del cargo para el que es designado, con una antigüedad en el ejercicio profesional no menor de tres años.
+
+*REFORMADO POR DEC. 77 P.O. 35 EXTRAORDINARIO DEL 14 DE DICIEMBRE DE 2021.*
 
 ###### ARTÍCULO 163 BIS.
 
-Para ser Secretaría o Secretario Administración y Finanzas, se requiere: I. Ser ciudadana o ciudadano mexicano en pleno goce de sus derechos civiles y políticos; II. Ser mayor de veinticinco años y tener una residencia efectiva en el Estado de cuando menos dos años inmediatamente anteriores a la fecha del nombramiento; III. Ser de reconocida honradez y no haber recibido sentencia condenatoria ejecutoriada por delito intencional, que amerite pena privativa de libertad, ni en juicio de responsabilidad por delito de carácter oficial, y IV. Poseer título de licenciatura en disciplinas administrativas-contables y/o equivalentes.
+Para ser Secretaría o Secretario Administración y Finanzas, se requiere:
 
-ADICIONADO POR DEC. 77 P.O. 35 EXTRAORDINARIO DEL 14 DE DICIEMBRE DE 2021. ARTÍCULO 163 TER. Para ser Secretaría o Secretario de Servicios Legislativos, se requiere: I. Ser ciudadana o ciudadano mexicano en pleno goce de sus derechos civiles y políticos; II. Ser mayor de veinticinco años y tener una residencia efectiva en el Estado de cuando menos dos años inmediatamente anteriores a la fecha del nombramiento; III. Ser de reconocida honradez y no haber recibido sentencia ejecutoriada por delito intencional, que amerite pena privativa de libertad, ni en juicio de responsabilidad por delito de carácter oficial, y IV. Poseer título de licenciatura y acreditar fehacientemente experiencia en la función legislativa. ADICIONADO POR DEC. 77 P.O. 35 EXTRAORDINARIO DEL 14 DE DICIEMBRE DE 2021.
+I. Ser ciudadana o ciudadano mexicano en pleno goce de sus derechos civiles y políticos;
+
+II. Ser mayor de veinticinco años y tener una residencia efectiva en el Estado de cuando menos dos años inmediatamente anteriores a la fecha del nombramiento;
+
+III. Ser de reconocida honradez y no haber recibido sentencia condenatoria ejecutoriada por delito intencional, que amerite pena privativa de libertad, ni en juicio de responsabilidad por delito de carácter oficial, y
+
+IV. Poseer título de licenciatura en disciplinas administrativas-contables y/o equivalentes.
+
+*ADICIONADO POR DEC. 77 P.O. 35 EXTRAORDINARIO DEL 14 DE DICIEMBRE DE 2021.*
+
+###### ARTÍCULO 163 TER.
+
+Para ser Secretaría o Secretario de Servicios Legislativos, se requiere:
+
+I. Ser ciudadana o ciudadano mexicano en pleno goce de sus derechos civiles y políticos;
+
+II. Ser mayor de veinticinco años y tener una residencia efectiva en el Estado de cuando menos dos años inmediatamente anteriores a la fecha del nombramiento;
+
+III. Ser de reconocida honradez y no haber recibido sentencia ejecutoriada por delito intencional, que amerite pena privativa de libertad, ni en juicio de responsabilidad por delito de carácter oficial, y
+
+IV. Poseer título de licenciatura y acreditar fehacientemente experiencia en la función legislativa.
+
+*ADICIONADO POR DEC. 77 P.O. 35 EXTRAORDINARIO DEL 14 DE DICIEMBRE DE 2021.*
 
 ###### ARTÍCULO 163 QUATER.
 
-Para ser Secretaría o Secretario de Servicios Jurídicos, se requiere: I. Ser ciudadana o ciudadano mexicano en pleno goce de sus derechos civiles y políticos; II. Ser mayor de veinticinco años y tener una residencia efectiva en el Estado de cuando menos dos años inmediatamente anteriores a la fecha del nombramiento; III. Ser de reconocida honradez y no haber recibido sentencia ejecutada por delito intencional, que amerite pena privativa de libertad, ni en juicio de responsabilidad por delito de carácter oficial; y, IV. Poseer título de licenciatura en derecho, cédula profesional y acreditar experiencia en el desempeño profesional al menos de cinco años y estará impedido para el ejercicio de la abogacía, salvo en causa propia, durante el desempeño de su encargo
+Para ser Secretaría o Secretario de Servicios Jurídicos, se requiere:
+
+I. Ser ciudadana o ciudadano mexicano en pleno goce de sus derechos civiles y políticos;
+
+II. Ser mayor de veinticinco años y tener una residencia efectiva en el Estado de cuando menos dos años inmediatamente anteriores a la fecha del nombramiento;
+
+III. Ser de reconocida honradez y no haber recibido sentencia ejecutada por delito intencional, que amerite pena privativa de libertad, ni en juicio de responsabilidad por delito de carácter oficial; y,
+
+IV. Poseer título de licenciatura en derecho, cédula profesional y acreditar experiencia en el desempeño profesional al menos de cinco años y estará impedido para el ejercicio de la abogacía, salvo en causa propia, durante el desempeño de su encargo
 
 *ADICIONADO POR DEC. 77 P.O. 35 EXTRAORDINARIO DEL 14 DE DICIEMBRE DE 2021.*
 
@@ -3486,8 +3531,6 @@ DIP. GINA GERARDINA CAMPUZANO GONZÁLEZ, PRESIDENTA; DIP. MARISOL PEÑA RODRÍGU
 
 DECRETO 174, LXVII LEGISLATURA, PERIODICO OFICIAL No. 48 DE FECHA 15 DE JUNIO DE 2017.
 
-\--------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 243, LXVII LEGISLATURA, PERIODICO OFICIAL No. 92 DE FECHA 16 DE NOVIEMBRE DE 2017.
 
 ARTÍCULO ÚNICO. Se reforman, adicionan y derogan diversos dispositivos de la Ley Orgánica del Congreso del Estado de Durango.
@@ -3502,13 +3545,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE; DIP. Rosa maría Triana martínez, SECRETARIa; DIP. Elia estrada macias, SECRETARIA. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 404, LXVII LEGISLATURA, PERIODICO OFICIAL No. 49 DE FECHA 21 DE JUNIO DE 2018.
 
 ARTÍCULO UNICO.- Se reforman diversas disposiciones de la LEY ORGÁNICA DEL CONGRESO DEL ESTADO DE DURANGO.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
@@ -3517,8 +3558,6 @@ SEGUNDO.- Las Comisiones Legislativas Dictaminadoras de Protección Civil y Admi
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo. a los (30) treinta días del mes de Mayo de (2018) dos mil dieciocho.
 
 DIP. JESÚS EVER MEJORADO REYES, PRESIDENTE; DIP. OMAR MATA VALADEZ, SECRETARIO; DIP. marisol peña rodríguez, SECRETARIA. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 79, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 22 DE FECHA 17 DE MARZO DE 2019
 
@@ -3535,8 +3574,6 @@ TERCERO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (14) catorce días del mes de marzo de (2019) dos mil diecinueve.
 
 DIP. LUIS IVÁN GURROLA VEGA, PRESIDENTE; MA. ELENA GONZÁLEZ ROMERO SECRETARIA; DIP. FRANCISCO JAVIER IBARRA JAQUEZ, SECRETARIO.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 190, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 89 DE FECHA 07 DE NOVIEMBRE DE 2019.
 
@@ -3556,13 +3593,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GABRIELA HERNÁNDEZ LÓPEZ, PRESIDENTA; DIP. ELIA DEL CARMEN TOVAR VALERO, SECRETARIA; DIP. MARIA ELENA GONZALEZ RIVERA, SECRETARIA. RÚBRICAS.
 
-\-------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 302, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 33 DE FECHA 23 DE ABRIL DEL 2020
 
 ARTÍCULO ÚNICO. - Se adiciona una fracción V al artículo 55 y se reforma la fracción II del artículo 109 de la Ley Orgánica del Congreso del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al momento de su aprobación por el H. Congreso del Estado de Durango.
 
@@ -3573,8 +3608,6 @@ Envíese para su publicación al Periódico Oficial del Gobierno del Estado de D
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (13) trece días del mes de abril del año (2020) dos mil veinte.
 
 DIP. MARIA ELENA GONZALEZ RIVERA, PRESIDENTE; DIP. ALEJANDRO JURADO FLORES, SECRETARIO; DIP. MARIO ALFONSO DELGADO MENDOZA, SECRETARIO. RÚBRICAS.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 321, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 38 DE FECHA 10 DE MAYO DE 2020.
 
@@ -3592,8 +3625,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MARIA ELENA GONZÁLEZ RIVERA, PRESIDENTA; DIP. NANCI CAROLINA VASQUEZ LUNA, SECRETARIA; DIP. ALEJANDRO JURADO FLORES, SECRETARIO. RÚBRICAS.
 
-\------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 322, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 38 DE FECHA 10 DE MAYO DE 2020.
 
 ÚNICO. Se adiciona un tercer párrafo al artículo 159 de la Ley Orgánica del Congreso del Estado de Durango.
@@ -3610,13 +3641,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MARIA ELENA GONZÁLEZ RIVERA, PRESIDENTA; DIP. NANCI CAROLINA VASQUEZ LUNA, SECRETARIA; DIP. ALEJANDRO JURADO FLORES, SECRETARIO. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 330, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 47 DE FECHA 11 DE JUNIO DE 2020.
 
 ARTÍCULO ÚNICO. - Se adicionan los artículos 47 BIS y 47 TER y se reforman los artículos 46, 47, 50, 86 y 159 de la Ley Orgánica del Congreso del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -3629,8 +3658,6 @@ Envíese para su publicación al Periódico Oficial del Gobierno del Estado de D
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (29) veintinueve días del mes de mayo del año (2020) dos mil veinte.
 
 DIP. MARIA ELENA GONZÁLEZ RIVERA, PRESIDENTA; DIP. NANCI CAROLINA VASQUEZ LUNA, SECRETARIA; DIP. MARIO ALFONSO DELGADO MENDOZA, SECRETARIO. RÚBRICAS.
-
-\--------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 331, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 47 DE FECHA 11 DE JUNIO DE 2020.
 
@@ -3650,8 +3677,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MARIA ELENA GONZÁLEZ RIVERA, PRESIDENTA; DIP. NANCI CAROLINA VASQUEZ LUNA, SECRETARIA; DIP. MARIO ALFONSO DELGADO MENDOZA, SECRETARIO. RÚBRICAS.
 
-\-------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 332, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 47 DE FECHA 11 DE JUNIO DE 2020.
 
 ARTÍCULO UNICO.- Se adiciona una fracción 152 Bis a la Ley Orgánica del Congreso del Estado de Durango.
@@ -3668,8 +3693,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MARIA ELENA GONZÁLEZ RIVERA, PRESIDENTA; DIP. NANCI CAROLINA VASQUEZ LUNA, SECRETARIA; DIP. MARIO ALFONSO DELGADO MENDOZA, SECRETARIO. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 590, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 49 DE FECHA 20 DE JUNIO DE 2021.
 
 ARTÍCULO ÚNICO. - Se adiciona una fracción XXXV al artículo 118, se deroga la fracción XI del artículo 121 y se adiciona un artículo 151 quater a la Ley Orgánica del Congreso del Estado de Durango.
@@ -3684,13 +3707,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. PABLO CESAR AGUILAR PALACIO, PRESIDENTE; DIP. MARIA ELENA GONZALEZ RIVERA, SECRETARIA; DIP. CINTHYA LETICIA MARTELL NEVAREZ, SECRETARIO. RÚBRICAS
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 614, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 66 BIS DE FECHA 19 DE AGOSTO DE 2021.
 
 ARTÍCULO ÚNICO. - Se reforman los párrafos tercero y cuarto y se adiciona un párrafo quinto al artículo 103 de la Ley Orgánica del Congreso del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor el día 31 de agosto de 2021 previa publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -3704,13 +3725,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. PABLO CESAR AGUILAR PALACIO, PRESIDENTE; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. CINTYHA LETICIA MARTELL NEVÁREZ, SECRETARIA. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 619, LXVIII LEGISLATURA, PERODICO OFICIAL No. 71 DE FECHA 5 DE SEPTIEMBRE DE 2021.
 
 ARTÍCULO ÚNICO. -SE REFORMAN LOS ARTICULOS 28, 64, 86, 87, 94, 102, 118, 141, 142, 161, 184, 193, Y SE ADICIONA UN ARTÍCULO 186 BIS TODOS A LA LEY ORGANICA DEL CONGRESO DEL ESTADO DE DURANGO.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor el día 31 de agosto de 2021 previa publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -3721,8 +3740,6 @@ Envíese para su publicación al Periódico Oficial del Gobierno del Estado de D
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (14) catorce días del mes de agosto del año (2021) dos mil veintiuno.
 
 DIP. PABLO CESAR AGUILAR PALACIO, PRESIDENTE; DIP. MARÍA ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. Cinthya leticia Martell nevárez, SECRETARIA. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 002, LXIX LEGISLATURA, PERIODICO OFICIAL No. 71 BIS DE FECHA 5 DE SEPTIEMBRE DE 2021.
 
@@ -3741,8 +3758,6 @@ TERCERO.- Se derogan todas las disposiciones que se opongan a lo dispuesto en el
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (02) dos días del mes de septiembre del año (2021) dos mil veintiuno.
 
 DIP. GERARDO GALAVIZ MARTÍNEZ, PRESIDENTE; DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ, SECRETARIA; DIP. ALEJANDRA DEL VALLE RAMÍREZ, SECRETARIA. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 77, LXIX LEGISLATURA, PERIODICO OFICIAL No. 35 EXTRAORDINARIO DE FECHA 14 DE DICIEMBRE DE 2021.
 
@@ -3768,8 +3783,6 @@ Dado en el Salón de Sesiones del Congreso del Estado, en Victoria de Durango, D
 
 DIP. GERARDO GALAVIZ MARTÍNEZ, PRESIDENTE; DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ, SECRETARIA; DIP. ALEJANDRA DEL VALLE RAMÍREZ, SECRETARIA. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 159, LXIX LEGISLATURA, PERIODICO OFICIAL No. 68 DE FECHA 25 DE AGOSTO DE 2022.
 
 ARTÍCULO ÚNICO. – Se reforma el primer párrafo del artículo tercero, de la Ley Orgánica del Congreso del Estado de Durango.
@@ -3783,8 +3796,6 @@ ARTICULO SEGUNDO. Se derogan todas las disposiciones que se opongan al presente 
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (18) dieciocho días del mes de agosto del año (2022) dos mil veintidós.
 
 DIP. ALEJANDRO MOJICA NARVAEZ PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. ALEJANDRA DEL VALLE RAMÍREZ SECRETARIA.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 212, LXIX LEGISLATURA, PERIODICO OFICIAL No. 79 BIS DE FECHA 02 DE OCTUBRE DE 2022.
 
@@ -3802,8 +3813,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARIA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\--------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 213, LXIX LEGISLATURA, PERIODICO OFICIAL No. 79 BIS DE FECHA 02 DE OCTUBRE DE 2022.
 
 ARTÍCULO ÚNICO. – Se adiciona un segundo párrafo al artículo 93, de la Ley Orgánica del Congreso del Estado.
@@ -3817,8 +3826,6 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (21) veintiún días del mes de septiembre del año (2022) dos mil veintidós.
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARIA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 219, LXIX LEGISLATURA, PERIODICO OFICIAL No. 79 BIS DE FECHA 02 DE OCTUBRE DE 2022.
 
@@ -3834,13 +3841,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARIA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 269, LXIX LEGISLATURA, PERIODICO OFICIAL No. 97 DE FECHA 04 DE DICIEMBRE DE 2022.
 
 ARTÍCULO ÚNICO: Se reforma la fracción XXV del artículo 118 y se adicionan un segundo y tercer párrafo al artículo 144 de la Ley Orgánica del Congreso del Estado de Durango.
 
-T R A N S I T O R I O S ARTÍCULO
+TRANSITORIOS ARTÍCULO
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -3850,13 +3855,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 307, LXIX LEGISLATURA, PERIODICO OFICIAL No. 102 DE FECHA 22 DE DICIEMBRE DE 2022.
 
 ARTÍCULO ÚNICO. - Se reforma el tercer párrafo del artículo 179 de la Ley Orgánica del Congreso del Estado de Durango.
 
-T R A N S I T O R I O S ARTÍCULO
+TRANSITORIOS ARTÍCULO
 
 PRIMERO. El presente Decreto entrará al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -3865,8 +3868,6 @@ ARTÍCULO SEGUNDO. - Se derogan todas las disposiciones que se opongan al presen
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (07) siete días del mes de diciembre del año (2022) dos mil veintidós.
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 348, LXIX LEGISLATURA, PERIODICO OFICIAL No. 26 DE FECHA 30 DE MARZO DE 2023.
 
@@ -3884,13 +3885,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 402, LXIX LEGISLATURA, PERIODICO OFICIAL No. 19 EXT. DE FECHA 23 DE AGOSTO DE 2023.
 
 ARTÍCULO ÚNICO: Se reforman los artículos 258, 259, 260, 261, 262 y 264 de la Ley Orgánica del Congreso del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto, entrará en vigor al día siguiente de la entrada en vigor de las reformas a la fracción XXVII del artículo 98 y al primer párrafo del artículo 164 de la Constitución Política del Estado Libre y Soberano de Durango.
 
@@ -3901,8 +3900,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (14.) catorce días del mes de julio del año (2023) dos mil veintitrés.
 
 DIP. MARISOL CARRILLO QUIROGA VICEPRESIDENTA. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 533, LXIX LEGISLATURA, PERIODICO OFICIAL No. 102 BIS DE FECHA 21 DE DICIEMBRE DE 2023.
 
@@ -3920,8 +3917,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SUSY CAROLINA TORRECILLAS SALAZAR PRESIDENTA. DIP. MARISOL CARRILLO QUIROGA SECRETARIA. DIP. FRANCISCO LONDRES BOTELLO CASTRO SECRETARIO.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 534, LXIX LEGISLATURA, PERIODICO OFICIAL No. 102 BIS DE FECHA 21 DE DICIEMBRE DE 2023.
 
 ARTICULO ÚNICO. – Se reforman las fracciones II y III del artículo 82 y las fracciones VI y VII del articulo 123 ambos de la Ley Orgánica del Congreso del Estado.
@@ -3938,8 +3933,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SUSY CAROLINA TORRECILLAS SALAZAR PRESIDENTA. DIP. MARISOL CARRILLO QUIROGA SECRETARIA. DIP. FRANCISCO LONDRES BOTELLO CASTRO SECRETARIO.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 535, LXIX LEGISLATURA, PERIODICO OFICIAL No. 102 BIS DE FECHA 21 DE DICIEMBRE DE 2023.
 
 ARTICULO ÚNICO. – Se reforma el segundo párrafo del artículo 142 y se adiciona un artículo 142 BIS de la Ley Orgánica del Congreso del Estado.
@@ -3955,8 +3948,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (06) seis días del mes de diciembre del año (2023) dos mil veintitrés.
 
 DIP. SUSY CAROLINA TORRECILLAS SALAZAR PRESIDENTA. DIP. MARISOL CARRILLO QUIROGA SECRETARIA. DIP. FRANCISCO LONDRES BOTELLO CASTRO SECRETARIO.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 536, LXIX LEGISLATURA, PERIODICO OFICIAL No. 102 BIS DE FECHA 21 DE DICIEMBRE DE 2023.
 
@@ -3976,8 +3967,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SUSY CAROLINA TORRECILLAS SALAZAR PRESIDENTA. DIP. MARISOL CARRILLO QUIROGA SECRETARIA. DIP. FRANCISCO LONDRES BOTELLO CASTRO SECRETARIO.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 561, LXIX LEGISLATURA, PERIODICO OFICIAL No. 24 DE FECHA 24 DE MARZO DE 2024.
 
 ÚNICO: Se deroga el numeral 2 de la fracción I del artículo 161 y se adiciona un Capítulo Segundo BIS denominado “De la Dirección de Archivo Histórico Legislativo” y los artículos 159 BIS y 159 TER, todos pertenecientes a la Ley Orgánica del Congreso del Estado de Durango.
@@ -3994,8 +3983,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. ricardo fidel pacheco rodríguez PRESIDENTE. DIP. MARISOL CARRILLO QUIROGA SECRETARIA. DIP. FRANCISCO LONDRES BOTELLO CASTRO SECRETARIO.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 562, LXIX LEGISLATURA, PERIODICO OFICIAL No. 7 EXT. DE FECHA 26 DE MARZO DE 2024.
 
 ARTÍCULO ÚNICO: Se adiciona un tercer párrafo, recorriéndose el anterior de forma subsecuente para pasar a ser cuarto párrafo al artículo 183 de la Ley Orgánica del Congreso del Estado de Durango.
@@ -4010,8 +3997,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. ricardo fidel pacheco rodríguez PRESIDENTE. DIP. MARISOL CARRILLO QUIROGA SECRETARIA. DIP. FRANCISCO LONDRES BOTELLO CASTRO SECRETARIO.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 565, LXIX LEGISLATURA, PERIODICO OFICIAL No. 30 DE FECHA 14 DE ABRIL DE 2024.
 
 ARTÍCULO ÚNICO: Se reforma el tercer párrafo del artículo 183 de la Ley Orgánica del Congreso del Estado de Durango.
@@ -4025,8 +4010,6 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (09) nueve días del mes de abril del año (2024) dos mil veinticuatro.
 
 DIP. ricardo fidel pacheco rodríguez PRESIDENTE. DIP. MARISOL CARRILLO QUIROGA SECRETARIA. DIP. FRANCISCO LONDRES BOTELLO CASTRO SECRETARIO.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 002, LXX LEGISLATURA, PERIODICO OFICIAL No. 10 EXT. DE FECHA 11 DE SEPTIEMBRE DE 2024.
 
@@ -4044,8 +4027,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. maría del rocío rebollo mendoza PRESIDENTa. DIP. octavio ulises adame de la fuente SECRETARIO. DIP. VERÓNICA GONZÁLEZ OLGUÍN SECRETARIA.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 074, LXX LEGISLATURA, PERIODICO OFICIAL No. 99 BIS DE FECHA 12 DE DICIEMBRE DE 2024.
 
 ARTÍCULO ÚNICO: Se deroga la fracción IV del artículo 123 de la Ley Orgánica del Congreso del Estado de Durango.
@@ -4059,8 +4040,6 @@ SEGUNDO. – Se derogan todas las disposiciones que contravengan lo establecido 
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (27) veintisiete días del mes de noviembre del año (2024) dos mil veinticuatro.
 
 DIP. maría del rocío rebollo mendoza PRESIDENTa. DIP. octavio ulises adame de la fuente SECRETARIO. DIP. VERÓNICA GONZÁLEZ OLGUÍN SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 075, LXX LEGISLATURA, PERIODICO OFICIAL No. 99 BIS DE FECHA 12 DE DICIEMBRE DE 2024.
 
@@ -4077,7 +4056,5 @@ SEGUNDO. – Se derogan todas las disposiciones que contravengan lo establecido 
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (27) veintisiete días del mes de noviembre del año (2024) dos mil veinticuatro.
 
 DIP. maría del rocío rebollo mendoza PRESIDENTa. DIP. octavio ulises adame de la fuente SECRETARIO. DIP. VERÓNICA GONZÁLEZ OLGUÍN SECRETARIA.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 *FE DE ERRATAS AL DECRETO 075, LXX LEGISLATURA, PERIODICO OFICIAL No. 102 DE FECHA 22 DE DICIEMBRE DE 2024.*

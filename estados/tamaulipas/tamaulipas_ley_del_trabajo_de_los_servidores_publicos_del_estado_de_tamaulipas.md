@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-04'
 ---
 
 # Ley del Trabajo de los Servidores Públicos del Estado de Tamaulipas
@@ -1034,7 +1035,7 @@ Derogado. (Decreto No. LXI-905, P.O. No. 115, del 24 de septiembre de 2013).
 
 ###### ARTÍCULO 71 Bis.
 
-El periodo de duración de las directivas no podrá́ ser indefinido o de una temporalidad tal que obstaculice la participación democrática de los afiliados, y tampoco podrá́ ser lesivo al derecho de votar y ser votado.
+El periodo de duración de las directivas no podrá ser indefinido o de una temporalidad tal que obstaculice la participación democrática de los afiliados, y tampoco podrá ser lesivo al derecho de votar y ser votado.
 
 En todo momento el periodo de la directiva podrá ser revocado por la votación de la mayoría de los miembros del sindicato y se llamará a nueva elección.
 
@@ -1578,7 +1579,7 @@ Dado en la residencia del Poder Ejecutivo, en Ciudad Victoria; Capital del Estad
 
 ATENTAMENTE.- “SUFRAGIO EFECTIVO. NO REELECCIÓN”.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- TOMÁS YARRINGTON RUVALCABA.- Rúbrica.- El SECRETARIO GENERAL DE GOBIERNO.- HOMERO DÍAZ RODRÍGUEZ.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. LIX-532, DEL 15 DE MARZO DE 2006 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 57, DEL 11 DE MAYO DE 2006.
 

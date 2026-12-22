@@ -4,12 +4,13 @@ slug: san_luis_potosi_ley_del_sistema_de_seguridad_publica_del_estado_de_san_lui
 kind: ley
 jurisdiction: San Luis Potosí
 last_reform: '2026-04-16'
-articles: 193
+articles: 194
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/04/Ley%20del%20Sistema%20de%20Seguridad%20Publica%20%28al%2016%20de%20abril%20de%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-04-16'
 ---
 
 # Ley del Sistema de Seguridad Publica del Estado de San Luis Potosi
@@ -96,7 +97,9 @@ La actuación de los elementos que conformen la Secretaría de Seguridad y Prote
 
 *ADICIONADO, P.O. 13 DE MAYO DE 2022*
 
-ARTÍCULO 2° QUINQUE. Para el cumplimiento de los objetivos de prevención, el gobierno estatal y los municipios en coordinación con la Federación, desarrollarán políticas en materia de prevención social del delito con carácter integral, que impacten sobre las causas que generan la comisión de éstos y conductas antisociales, así como programas y acciones para fomentar en la sociedad valores culturales y cívicos, que induzcan el respeto a la legalidad y a la protección de las víctimas.
+###### ARTÍCULO 2° QUINQUE.
+
+Para el cumplimiento de los objetivos de prevención, el gobierno estatal y los municipios en coordinación con la Federación, desarrollarán políticas en materia de prevención social del delito con carácter integral, que impacten sobre las causas que generan la comisión de éstos y conductas antisociales, así como programas y acciones para fomentar en la sociedad valores culturales y cívicos, que induzcan el respeto a la legalidad y a la protección de las víctimas.
 
 Las acciones de seguridad ciudadana se realizarán en términos de esta Ley, de la Ley Nacional de Ejecución Penal, y del Código Nacional de Procedimientos Penales.
 
@@ -1688,7 +1691,7 @@ Las instituciones de seguridad pública contarán con una comisión de ascensos,
 
 #### Capítulo IV · De la Profesionalización
 
-###### ARTCULO 74.
+###### ARTÍCULO 74.
 
 La profesionalización es el proceso permanente y progresivo de formación que se integra por las etapas de: formación inicial; actualización; promoción; especialización; y alta dirección, para desarrollar al máximo las competencias, capacidades y habilidades del personal de las instituciones de seguridad pública.
 
@@ -3310,7 +3313,7 @@ SEGUNDO. Se derogan todas las disposiciones legales que se opongan al presente D
 
 P.O. DEL EDO. 22 DE MAYO DE 2025
 
-ÚNICO. El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
+ÚNICO. El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
 
 P.O. DEL EDO. EL 14 DE OCTUBRE DE 2025
 

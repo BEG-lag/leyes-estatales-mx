@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-12-01'
 ---
 
 # Ley del Consejo Estatal de Armonización Contable de Durango
@@ -285,8 +286,6 @@ El Ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (31) treinta y un días del mes de mayo del año (2019) dos mil diecinueve.
 
 DIP. CLAUDIA JULIETA DOMÍNGUEZ ESPINOZA, PRESIDENTA; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. FRANCISCO JAVIER IBARRA JAQUEZ, SECRETARIO; RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 066, LXX LEGISLATURA, PERIODICO OFICIAL No. 96 DE FECHA 1 DE DICIEMBRE DE 2024.
 

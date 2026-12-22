@@ -3,12 +3,14 @@ title: Ley de Ingresos del Municipio de Hueyotlipan, para el ejercicio fiscal 20
 slug: tlaxcala_ley_de_ingresos_del_municipio_de_hueyotlipan_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Tlaxcala
+last_reform: '2025-11-07'
 articles: 68
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/m17.docx
 publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Hueyotlipan, para el ejercicio fiscal 2026
@@ -1092,8 +1094,6 @@ De acuerdo a las costumbres y tradiciones del Municipio, la administración del 
 ###### Artículo 49.
 
 Serán las cuotas que apruebe su órgano de gobierno, las que deberán ser fijadas en UMA y debidamente publicadas en el Periódico Oficial del Gobierno del Estado.
-
-.
 
 ###### Artículo 50.
 

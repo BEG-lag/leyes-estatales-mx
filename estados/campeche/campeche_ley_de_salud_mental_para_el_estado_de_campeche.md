@@ -3,13 +3,14 @@ title: Ley de Salud Mental para el Estado de Campeche
 slug: campeche_ley_de_salud_mental_para_el_estado_de_campeche
 kind: ley
 jurisdiction: Campeche
-last_reform: '2024-04-09'
+last_reform: '2024-06-28'
 articles: 68
 source: https://legislacion.congresocam.gob.mx/~documents/leyes/ley-de-salud-mental-para-el-estado-de-campeche/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2024-04-09'
 ---
 
 # Ley de Salud Mental para el Estado de Campeche
@@ -728,9 +729,9 @@ C. Laura Baqueiro Ramos, Diputada Presidenta.- C. Alejandrina Moreno Barona, Dip
 
 EXPEDIDA MEDIANTE DECRETO 317 DE LA LXII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 0792 DE FECHA 16 DE OCTUBRE DE 2018.
 
-DECRETO 203, QUE ADICIONÓ UN PÁRRAFO SEGUNDO AL ARTÍCULO 6 DE LA LEY DE SALUD MENTAL PARA EL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO NO. 1886 SEGUNDA SECCIÓN DE FECHA 15 DE MARZO DE
+DECRETO 203, QUE ADICIONÓ UN PÁRRAFO SEGUNDO AL ARTÍCULO 6 DE LA LEY DE SALUD MENTAL PARA EL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO NO. 1886 SEGUNDA SECCIÓN DE FECHA 15 DE MARZO DE 2023.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

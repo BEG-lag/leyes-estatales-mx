@@ -4,12 +4,13 @@ slug: oaxaca_ley_que_regula_las_instancias_municipales_de_las_mujeres_en_el_esta
 kind: ley
 jurisdiction: Oaxaca
 last_reform: '2020-12-12'
-articles: 17
+articles: 16
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley%2bque%2bregula%2blas%2binstancias%2bmunicipales%2bde%2blas%2bMujeres%2ben%2bel%2bEstado%2bde%2bOaxaca%2b(txto%2borig%2bLIXV%2bLegis%2b30%2bsep%2b2020%2bPO%2b50%2b6a%2bsecc%2b12%2bdic%2b2.pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-12-12'
 ---
 
 # Ley que Regula las Instancias Municipales de las Mujeres en el Estado de Oaxaca
@@ -198,11 +199,11 @@ Toda infracción cometida por incumplimiento a lo previsto en la presente Ley se
 
 El obstaculizar, restringir, limitar o impedir la incorporación, funciones, acceso o recursos a las personas que laboran en las instancias será considerada violencia política contra las mujeres en razón de género, y será sancionada conforme a lo dispuesto en las leyes vigentes y aplicables, dejando a salvo sus derechos para hacerlos valer en las instancias correspondientes.
 
+## OTRAS DISPOSICIONES DEL DECRETO
+
 ARTÍCULO SEGUNDO. Se reforma la fracción LXXXVI del artículo 43 de la Ley Orgánica Municipal del Estado de Oaxaca, para quedar como sigue:
 
-###### Artículo 43.
-
-…
+Artículo 43.- …
 
 I. a la LXXXV. ...
 

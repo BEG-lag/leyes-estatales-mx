@@ -4,15 +4,14 @@ slug: yucatan_ley_de_hacienda_del_municipio_uayma_yucatan
 kind: ley
 jurisdiction: Yucatán
 last_reform: '2025-12-31'
-articles: 162
+articles: 164
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/bb49bf_LEY%20DE%20HACIENDA%20DEL%20MUNICIPIO%20DE%20UAYMA,%20YUCAT%C3%81N%20(Nva.%20publicaci%C3%B3n%2031-12-2025).doc
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2025-12-31'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Hacienda del Municipio Uayma, Yucatán
@@ -1003,7 +1002,9 @@ Cuota de Admisión: el importe o boleto de entrada, donativo, cooperación o cua
 
 DE LA BASE
 
-artículo 68.- La base del Impuesto Sobre Diversiones y Espectáculos Públicos, será la totalidad del ingreso percibido por los sujetos del Impuesto, en la comercialización correspondiente.
+###### Artículo 68.
+
+La base del Impuesto Sobre Diversiones y Espectáculos Públicos, será la totalidad del ingreso percibido por los sujetos del Impuesto, en la comercialización correspondiente.
 
 DE LA TASA
 
@@ -1763,7 +1764,9 @@ VIII. Fábricas y maquiladoras de más de cincuenta empleados; supermercados; ti
 
 IX. Bodegas industriales, bancos de materiales, granjas de cualquier tipo. | 1000 UMA
 
-Artículo 111 -Ñ.- Por el otorgamiento de la revalidación anual de licencias para el funcionamiento de los establecimientos referidos en el Artículo anterior, se pagarán derechos conforme a las siguientes tarifas:
+###### Artículo 111 -Ñ.
+
+Por el otorgamiento de la revalidación anual de licencias para el funcionamiento de los establecimientos referidos en el Artículo anterior, se pagarán derechos conforme a las siguientes tarifas:
 
 I. Billares; bisuterías; boneterías; cocinas económicas; dulcerías; establecimientos de venta de hamburguesas; expendios de alimentos balanceados; expendios de pollos asados; expendios de refrescos naturales; fondas; gimnasios; invernaderos; lavanderías; loncherías; misceláneas; peleterías; puestos de venta de revistas, periódicos, discos compactos de cualquier formato; relojerías; sastrerías; subagencias de refrescos; talabartería; talleres de reparación de aparatos electrónicos; talleres de reparación de bicicletas; talleres de reparación de motos; talleres de torno general; taquerías; tendejones; tiendas de novedades, juguetes y regalos; tiendas de plásticos; y zapaterías | 2.50 UMA
 
@@ -2107,7 +2110,7 @@ Tratándose de trabajadores no asalariados, la multa no excederá del equivalent
 
 UNICO.- La presente Ley entrará en vigor el día primero de enero del año dos mil veintiséis, previa su publicación en el Diario Oficial del Gobierno del Estado.
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 

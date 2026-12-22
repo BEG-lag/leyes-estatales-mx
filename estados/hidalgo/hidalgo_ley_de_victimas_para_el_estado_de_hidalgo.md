@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-08-17'
 numbering_gaps:
   missing: 1
   duplicated: 0
@@ -189,7 +190,7 @@ En estos casos, no se podrá denegar la consulta de los archivos por razones de 
 
 ###### Artículo 17.
 
-Toda víctima tendrá derecho a saber si sus datos personales se encuentran en el archivo estatal y en ese caso, después de ejercer su derecho de consulta, a impugnar la legitimidad de la información y contenido que le conciernan, ejerciendo el derecho que corresponda. La autoridad garantizará que el documento modificado después de la impugnación incluya una referencia clara a la información y contenido del documento cuya validez se impugna y ambos se entregaran juntos cuando se solicite el primero. Para casos de personas fallecidas, este derecho podrá ser ejercido por sus familiares considerando las relaciones de parentesco que establece la Ley para la Familia del Estado de Hidalgo.
+Toda víctima tendrá derecho a saber si sus datos personales se encuentran en el archivo estatal y en ese caso, después de ejercer su derecho de consulta, a impugnar la legitimidad de la información y contenido que le conciernan, ejerciendo el derecho que corresponda. La autoridad garantizará que el documento modificado después de la impugnación incluya una referencia clara a la información y contenido del documento cuya validez se impugna y ambos se entregaran juntos cuando se solicite el primero. Para casos de personas fallecidas, este derecho podrá ser ejercido por sus familiares considerando las relaciones de parentesco que establece la Ley para la Familia del Estado de Hidalgo.
 
 #### CAPÍTULO IV · DEL DERECHO A LA REPARACIÓN INTEGRAL DEL DAÑO
 
@@ -207,7 +208,7 @@ I. La restitución: devolver a la víctima a la situación anterior a la comisi�
 
 II. La rehabilitación: facilitar a la víctima hacer frente a los efectos sufridos por el hecho victimizante;
 
-III. La compensación: medida que ha de otorgarse a la víctima de forma apropiada y proporcional a la gravedad del hecho victimizante y teniendo en cuenta las circunstancias de cada caso. Esta se otorgará por todos los perjuicios, sufrimientos y perdidas económicamente evaluables que sean consecuencia del hecho victimizante;
+III. La compensación: medida que ha de otorgarse a la víctima de forma apropiada y proporcional a la gravedad del hecho victimizante y teniendo en cuenta las circunstancias de cada caso. Esta se otorgará por todos los perjuicios, sufrimientos y perdidas económicamente evaluables que sean consecuencia del hecho victimizante;
 
 IV. La satisfacción: reconocer y restablecer la dignidad de las víctimas; y
 
@@ -223,7 +224,7 @@ Las medidas colectivas que deberán implementarse tenderán al reconocimiento y 
 
 ###### Artículo 20.
 
-La gravedad del daño sufrido por las víctimas será el eje que determinará prioridad en su asistencia, en la prestación de servicios y en la implementación de acciones dentro de las instituciones encargadas de brindarles atención y tratamiento.
+La gravedad del daño sufrido por las víctimas será el eje que determinará prioridad en su asistencia, en la prestación de servicios y en la implementación de acciones dentro de las instituciones encargadas de brindarles atención y tratamiento.
 
 Los servicios a que se refiere la presente Ley tomarán en cuenta si la víctima pertenece a un grupo en condiciones de vulnerabilidad, sus características y necesidades especiales, particularmente tratándose de los grupos expuestos a un mayor riesgo de violación de sus derechos humanos.
 
@@ -241,7 +242,7 @@ No podrá negarse la garantía de ejercer los derechos que protege este artícul
 
 El Estado a través de sus dependencias, órganos desconcentrados, así como aquellos municipios que cuenten con la infraestructura y la capacidad de prestación de servicios de salud, en el marco de sus competencias, serán las entidades obligadas a otorgar el carnet que identifique a las víctimas, con el fin de garantizar la asistencia y atención urgentes para efectos reparadores.
 
-El proceso de identificación a través de un carnet se realizará de manera gradual y progresiva dando prioridad a las víctimas de daños graves a la salud e integridad personal. No obstante, aquellas víctimas que no cuenten con dicho carnet y requieran atención inmediata deberán ser atendidas de manera prioritaria.
+El proceso de identificación a través de un carnet se realizará de manera gradual y progresiva dando prioridad a las víctimas de daños graves a la salud e integridad personal. No obstante, aquellas víctimas que no cuenten con dicho carnet y requieran atención inmediata deberán ser atendidas de manera prioritaria.
 
 La ausencia de carnet por parte de la víctima no será impedimento para que las autoridades del Estado cumplan con las obligaciones previstas en esta Ley, en el marco de sus respectivas competencias.
 
@@ -271,17 +272,17 @@ X. La salud sexual y reproductiva de las víctimas.
 
 ###### Artículo 25.
 
-A toda víctima de violación sexual o cualquier otra conducta que afecte su integridad física o psicológica, se le garantizará el acceso a los servicios de anticoncepción de emergencia y de interrupción legal del embarazo, con absoluto respeto a la voluntad de la víctima; asimismo, se le realizará práctica periódica de exámenes y tratamiento especializado, durante el tiempo necesario para su total recuperación y conforme al diagnóstico y tratamiento médico recomendado; en particular, se considerará prioritario para su tratamiento el seguimiento de eventuales contagios de enfermedades de transmisión sexual.
+A toda víctima de violación sexual o cualquier otra conducta que afecte su integridad física o psicológica, se le garantizará el acceso a los servicios de anticoncepción de emergencia y de interrupción legal del embarazo, con absoluto respeto a la voluntad de la víctima; asimismo, se le realizará práctica periódica de exámenes y tratamiento especializado, durante el tiempo necesario para su total recuperación y conforme al diagnóstico y tratamiento médico recomendado; en particular, se considerará prioritario para su tratamiento el seguimiento de eventuales contagios de enfermedades de transmisión sexual.
 
 En cada una de las entidades públicas que brinden servicios, asistencia y atención a las víctimas, se dispondrá de personal capacitado en el tratamiento de la violencia sexual con un enfoque transversal de género.
 
 ###### Artículo 26.
 
-En caso de que la institución médica del Estado, a la que acude o es enviada la víctima, no cuente con los servicios para su atención médica integral y sus gastos hayan sido cubiertos por la víctima, la autoridad competente, se los reembolsará de manera completa y expedita, teniendo dichas autoridades, el derecho de repetir contra los responsables. Las normas reglamentarias aplicables establecerán el procedimiento necesario para solicitar el reembolso a que se refiere este artículo.
+En caso de que la institución médica del Estado, a la que acude o es enviada la víctima, no cuente con los servicios para su atención médica integral y sus gastos hayan sido cubiertos por la víctima, la autoridad competente, se los reembolsará de manera completa y expedita, teniendo dichas autoridades, el derecho de repetir contra los responsables. Las normas reglamentarias aplicables establecerán el procedimiento necesario para solicitar el reembolso a que se refiere este artículo.
 
 ###### Artículo 27.
 
-El Gobierno del Estado o los Municipios en donde se haya cometido el hecho victimizante apoyarán a las víctimas indirectas con los gastos funerarios que deban cubrirse por el fallecimiento de la víctima directa en todos los casos en los cuales la muerte sobrevenga como resultado del hecho victimizante. Estos gastos incluirán los de transporte, cuando el fallecimiento se haya producido en un lugar distinto al de su lugar de origen o cuando sus familiares decidan inhumar su cuerpo en otro lugar. Por ningún motivo se prohibirá a las víctimas ver los restos de sus familiares, si es su deseo hacerlo. Si los familiares de las víctimas deben desplazarse del lugar en el que se encuentran hacia otro lugar para los trámites de reconocimiento, se deberán cubrir también sus gastos. El pago de los apoyos económicos aquí mencionados, se gestionará conforme lo establezcan las normas reglamentarias correspondientes a los Recursos de Ayuda de la Comisión Estatal.
+El Gobierno del Estado o los Municipios en donde se haya cometido el hecho victimizante apoyarán a las víctimas indirectas con los gastos funerarios que deban cubrirse por el fallecimiento de la víctima directa en todos los casos en los cuales la muerte sobrevenga como resultado del hecho victimizante. Estos gastos incluirán los de transporte, cuando el fallecimiento se haya producido en un lugar distinto al de su lugar de origen o cuando sus familiares decidan inhumar su cuerpo en otro lugar. Por ningún motivo se prohibirá a las víctimas ver los restos de sus familiares, si es su deseo hacerlo. Si los familiares de las víctimas deben desplazarse del lugar en el que se encuentran hacia otro lugar para los trámites de reconocimiento, se deberán cubrir también sus gastos. El pago de los apoyos económicos aquí mencionados, se gestionará conforme lo establezcan las normas reglamentarias correspondientes a los Recursos de Ayuda de la Comisión Estatal.
 
 #### CAPÍTULO II · MEDIDAS EN MATERIA DE ALOJAMIENTO, ALIMENTACIÓN Y TRASLADO.
 
@@ -309,7 +310,7 @@ III. Solicitar a alguna institución medidas de seguridad o protección, cuando 
 
 IV. Recibir atención especializada o tratamiento por alguna institución pública o privada, cuando así sea autorizado.
 
-La Comisión Estatal reembolsará de manera completa y expedita, los gastos erogados por la víctima por concepto de traslado, teniendo el derecho de repetir en contra del o los responsables. Las normas reglamentarias aplicables establecerán el procedimiento necesario para solicitar el reembolso a que se refiere este artículo.
+La Comisión Estatal reembolsará de manera completa y expedita, los gastos erogados por la víctima por concepto de traslado, teniendo el derecho de repetir en contra del o los responsables. Las normas reglamentarias aplicables establecerán el procedimiento necesario para solicitar el reembolso a que se refiere este artículo.
 
 #### CAPÍTULO III · MEDIDAS EN MATERIA DE PROTECCIÓN.
 
@@ -327,11 +328,11 @@ Cuando las autoridades en el ámbito de sus respectivas competencias, tengan con
 
 La solicitud para el otorgamiento de medidas de protección en el caso de hechos victimizantes, deberá realizarse por la víctima, salvo que ésta se encuentre impedida por alguna causa, en cuyo caso podrá ser presentada a su nombre por familiares, terceras personas, alguna organización que la represente o cualquier autoridad que tenga conocimiento de la situación de riesgo. Una vez que desaparezca el impedimento, la persona beneficiaria deberá otorgar su consentimiento. La solicitud será presentada por escrito, por comparecencia o cualquier otro medio idóneo ante la autoridad que tenga conocimiento de los hechos.
 
-La dependencia que reciba la solicitud, la canalizará inmediatamente al Comité Interdisciplinario Evaluador de la Comisión Estatal quien dará el trámite correspondiente.
+La dependencia que reciba la solicitud, la canalizará inmediatamente al Comité Interdisciplinario Evaluador de la Comisión Estatal quien dará el trámite correspondiente.
 
 ###### Artículo 35.
 
-A partir de la recepción de la solicitud, el Comité Interdisciplinario Evaluador comenzará a recabar la información inicial para elaborar en un máximo de 24 horas el Estudio de Evaluación de Acción Inmediata, que permita confirmar o modificar las medidas iniciales.
+A partir de la recepción de la solicitud, el Comité Interdisciplinario Evaluador comenzará a recabar la información inicial para elaborar en un máximo de 24 horas el Estudio de Evaluación de Acción Inmediata, que permita confirmar o modificar las medidas iniciales.
 
 ###### Artículo 36.
 
@@ -421,7 +422,7 @@ VI. Cualquier otra circunstancia razonable que haga innecesario el mantenimiento
 
 ###### Artículo 45.
 
-La Comisión Estatal como responsable de la creación y gestión del Registro Estatal de Víctimas, garantizará que el acceso de las víctimas al Registro se haga de manera efectiva, rápida y diferencial con el fin de permitirles disfrutar de las medidas de asistencia y atención establecidas en la presente Ley.
+La Comisión Estatal como responsable de la creación y gestión del Registro Estatal de Víctimas, garantizará que el acceso de las víctimas al Registro se haga de manera efectiva, rápida y diferencial con el fin de permitirles disfrutar de las medidas de asistencia y atención establecidas en la presente Ley.
 
 ###### Artículo 46.
 
@@ -437,7 +438,7 @@ Todas las medidas de asistencia, atención, protección o servicios otorgados a 
 
 Las políticas y acciones establecidas para el otorgamiento de las medidas de asistencia, atención y protección en materia educativa, tienen por objeto asegurar el acceso de las víctimas a la educación y promover su permanencia en el sistema educativo, para así incorporarse con prontitud a la sociedad y en su oportunidad, desarrollar una actividad productiva, si como consecuencia del hecho victimizante se interrumpen los estudios, para lo cual se tomarán medidas para superar esta condición provocada por el hecho victimizante.
 
-La educación deberá contar con enfoque transversal de género y diferencial, de inclusión social y con perspectiva de derechos. Se buscará garantizar la exención para las víctimas de todo tipo de costos académicos en las instituciones públicas de educación preescolar, primaria, secundaria, media superior y superior.
+La educación deberá contar con enfoque transversal de género y diferencial, de inclusión social y con perspectiva de derechos. Se buscará garantizar la exención para las víctimas de todo tipo de costos académicos en las instituciones públicas de educación preescolar, primaria, secundaria, media superior y superior.
 
 ###### Artículo 49.
 
@@ -445,7 +446,7 @@ Todas las autoridades educativas en el ámbito de sus competencias otorgarán ap
 
 ###### Artículo 50.
 
-El Estado a través de sus dependencias y de los particulares con autorización o con reconocimiento de validez oficial de estudios, está obligado a prestar servicios educativos para que gratuitamente, cualquier víctima o sus hijas e hijos menores de edad, tengan acceso y permanezcan en los servicios educativos, en igualdad efectiva de condiciones que el resto de la población; puedan cursar la educación preescolar, primaria, secundaria, media superior y superior. Estos servicios se prestarán en el marco del federalismo y la concurrencia previsto por la Constitución Política de los Estados Unidos Mexicanos y conforme a la distribución de la función social educativa establecida en la Ley General de Educación y la Ley de Educación para el Estado de Hidalgo.
+El Estado a través de sus dependencias y de los particulares con autorización o con reconocimiento de validez oficial de estudios, está obligado a prestar servicios educativos para que gratuitamente, cualquier víctima o sus hijas e hijos menores de edad, tengan acceso y permanezcan en los servicios educativos, en igualdad efectiva de condiciones que el resto de la población; puedan cursar la educación preescolar, primaria, secundaria, media superior y superior. Estos servicios se prestarán en el marco del federalismo y la concurrencia previsto por la Constitución Política de los Estados Unidos Mexicanos y conforme a la distribución de la función social educativa establecida en la Ley General de Educación y la Ley de Educación para el Estado de Hidalgo.
 
 ###### Artículo 51.
 
@@ -485,7 +486,7 @@ Estas medidas se brindarán a la víctima con independencia de la representació
 
 ###### Artículo 57.
 
-Para la determinación e implementación de medidas objeto de reparación integral del daño, se generará un Plan Individual de Reparación, que deberá considerar los derechos afectados, el daño cometido por el hecho victimizante y las medidas necesarias para garantizar la reparación integral del daño y sus términos. Las medidas desarrolladas para la reparación integral del daño se tendrán con cargo al Recurso de Ayuda.
+Para la determinación e implementación de medidas objeto de reparación integral del daño, se generará un Plan Individual de Reparación, que deberá considerar los derechos afectados, el daño cometido por el hecho victimizante y las medidas necesarias para garantizar la reparación integral del daño y sus términos. Las medidas desarrolladas para la reparación integral del daño se tendrán con cargo al Recurso de Ayuda.
 
 ###### Artículo 58.
 
@@ -495,17 +496,17 @@ Por daño material, que puede ser o daño emergente y/o lucro cesante, debe ente
 
 El cálculo de la indemnización por daño material debe realizarse tomando en cuenta las pretensiones de las víctimas, las pruebas aportadas para ello y los argumentos de las partes.
 
-En los casos de muerte de la víctima, como consecuencia del hecho victimizante, el cálculo para el lucro cesante se realizará tomando en cuenta la pérdida de ingresos por la actividad que desempeñaba la víctima, una proyección inflacionaria anual y la esperanza de vida para el año en que ocurrió la muerte.
+En los casos de muerte de la víctima, como consecuencia del hecho victimizante, el cálculo para el lucro cesante se realizará tomando en cuenta la pérdida de ingresos por la actividad que desempeñaba la víctima, una proyección inflacionaria anual y la esperanza de vida para el año en que ocurrió la muerte.
 
-Los mismos criterios se considerarán cuando la víctima quede imposibilitada para desempeñar actividad laboral alguna con motivo del hecho victimizante. Si la víctima pudiera, con posterioridad a los hechos delictuosos, desempeñar alguna actividad laboral, el cálculo para el lucro cesante únicamente abarcará el tiempo que duró la imposibilidad.
+Los mismos criterios se considerarán cuando la víctima quede imposibilitada para desempeñar actividad laboral alguna con motivo del hecho victimizante. Si la víctima pudiera, con posterioridad a los hechos delictuosos, desempeñar alguna actividad laboral, el cálculo para el lucro cesante únicamente abarcará el tiempo que duró la imposibilidad.
 
 En el caso del daño inmaterial, éste comprende las afectaciones de carácter psicológico y emocional causadas a la víctima directa y a sus allegados, el menoscabo de valores muy significativos para las personas, así como las alteraciones, de carácter no pecuniario, en las condiciones de existencia de la víctima o su familia.
 
-Atendiendo a las circunstancias de cada caso, a las afectaciones psicológicas y emocionales que los hechos hubieran podido causar a las víctimas, el cambio en las condiciones de existencia de todas ellas y las demás consecuencias de orden no pecuniario que hubieran sufrido, podrá estimarse el pago de una compensación, conforme al principio de equidad, mismas que deberá́́ considerar la percepción e impacto que el hecho victimizante generó en las víctimas, por lo que, en la medida de lo posible y sin que se vuelvan desproporcionadas, se debe acercar a las pretensiones de la víctima para poder determinar la indemnización, así como a los impactos psicosociales y psicoemocionales, en cada caso concreto.
+Atendiendo a las circunstancias de cada caso, a las afectaciones psicológicas y emocionales que los hechos hubieran podido causar a las víctimas, el cambio en las condiciones de existencia de todas ellas y las demás consecuencias de orden no pecuniario que hubieran sufrido, podrá estimarse el pago de una compensación, conforme al principio de equidad, mismas que deberá considerar la percepción e impacto que el hecho victimizante generó en las víctimas, por lo que, en la medida de lo posible y sin que se vuelvan desproporcionadas, se debe acercar a las pretensiones de la víctima para poder determinar la indemnización, así como a los impactos psicosociales y psicoemocionales, en cada caso concreto.
 
 ###### Artículo 59.
 
-Para el cálculo de la indemnización correspondiente, se valorará el momento de la consumación del hecho victimizante o la temporalidad de la ocurrencia de la violación de derechos humanos, según sea el caso, así como el impacto biopsicosocial en la vida de la víctima.
+Para el cálculo de la indemnización correspondiente, se valorará el momento de la consumación del hecho victimizante o la temporalidad de la ocurrencia de la violación de derechos humanos, según sea el caso, así como el impacto biopsicosocial en la vida de la víctima.
 
 A cada una de estas categorías se deberá asignar un monto genérico independiente y diferenciado, atendiendo al distinto nivel de gravedad de cada una de las violaciones antes aludidas, cuyo cálculo será a partir de la estimación del costo del tratamiento del estrés postraumático o de los costos de tratamiento para la rehabilitación psicofísica, siempre de conformidad con los hechos victimizantes, acreditados en las recomendaciones o conciliaciones, así como en las resoluciones jurisdiccionales respectivas.
 
@@ -535,7 +536,7 @@ Cuando se otorguen medidas de rehabilitación se dará un trato especial a las n
 
 ###### Artículo 62.
 
-La compensación se otorgará por todos los perjuicios, sufrimientos y pérdidas económicamente evaluables que sean consecuencia del hecho victimizante, incluyendo el error judicial, de conformidad con lo que establece esta Ley y su Reglamento. Estos perjuicios, sufrimientos y pérdidas incluirán, entre otros y como mínimo:
+La compensación se otorgará por todos los perjuicios, sufrimientos y pérdidas económicamente evaluables que sean consecuencia del hecho victimizante, incluyendo el error judicial, de conformidad con lo que establece esta Ley y su Reglamento. Estos perjuicios, sufrimientos y pérdidas incluirán, entre otros y como mínimo:
 
 I. La reparación del daño sufrido en la integridad física de la víctima;
 
@@ -555,7 +556,7 @@ VIII. Los gastos comprobables de transporte, alojamiento, comunicación o alimen
 
 Las normas reglamentarias aplicables establecerán el procedimiento y el monto de gasto comprobable mínimo que no deberá ser mayor al veinticinco por ciento del monto total.
 
-La compensación subsidiaria a las víctimas de algún delito, consistirá en apoyo económico cuya cuantía tomará en cuenta la proporcionalidad del daño y los montos señalados en este ordenamiento.
+La compensación subsidiaria a las víctimas de algún delito, consistirá en apoyo económico cuya cuantía tomará en cuenta la proporcionalidad del daño y los montos señalados en este ordenamiento.
 
 En los casos de la fracción VIII de este artículo, cuando se hayan cubierto con los Recursos de Ayuda, no se tomarán en consideración para la determinación de la compensación.
 
@@ -583,7 +584,7 @@ Los apoyos que se otorguen por reparación integral del daño, deberán garantiz
 
 ###### Artículo 66.
 
-La Comisión Estatal, determinará el monto del pago de una compensación en forma subsidiaria a cargo del Recurso de Ayuda respectivo en términos de la Ley General y de la presente Ley, así como de las normas reglamentarias correspondientes, tomando en cuenta:
+La Comisión Estatal, determinará el monto del pago de una compensación en forma subsidiaria a cargo del Recurso de Ayuda respectivo en términos de la Ley General y de la presente Ley, así como de las normas reglamentarias correspondientes, tomando en cuenta:
 
 I. La determinación del Ministerio Público conforme a las facultades que le confiere la legislación aplicable; y
 
@@ -599,7 +600,7 @@ La Comisión Estatal en el ámbito de su competencia, reparará de forma subsidi
 
 ###### Artículo 68.
 
-La Comisión Estatal ordenará la compensación subsidiaria cuando la víctima, que no haya sido reparada, exhiba ante ella todos los elementos a su alcance que lo demuestren y presente ante la Comisión sus alegatos. La víctima podrá presentar entre otros:
+La Comisión Estatal ordenará la compensación subsidiaria cuando la víctima, que no haya sido reparada, exhiba ante ella todos los elementos a su alcance que lo demuestren y presente ante la Comisión sus alegatos. La víctima podrá presentar entre otros:
 
 I. El documento emitido por la autoridad competente del que se desprenda que, por ausencia de la persona imputada, el procedimiento penal es suspendido;
 
@@ -643,7 +644,7 @@ Las medidas de no repetición son aquellas que se adoptan con el fin de evitar q
 
 El Sistema de Atención Integral a Víctimas del Estado de Hidalgo, será la instancia superior de coordinación y formulación de políticas públicas que se implementen para la protección, ayuda, asistencia, atención, acceso a la justicia, a la verdad y a la reparación integral del daño a las víctimas en el ámbito local y municipal.
 
-El Sistema Estatal de Atención Integral a Víctimas en el Estado de Hidalgo, está constituido por todas las instituciones y entidades públicas estatales y municipales, organismos autónomos, y demás organizaciones públicas o privadas, encargadas de la protección, ayuda, asistencia, atención, defensa de los derechos humanos, acceso a la justicia, a la verdad y a la reparación integral del daño de las víctimas.
+El Sistema Estatal de Atención Integral a Víctimas en el Estado de Hidalgo, está constituido por todas las instituciones y entidades públicas estatales y municipales, organismos autónomos, y demás organizaciones públicas o privadas, encargadas de la protección, ayuda, asistencia, atención, defensa de los derechos humanos, acceso a la justicia, a la verdad y a la reparación integral del daño de las víctimas.
 
 ###### Artículo 76.
 
@@ -651,7 +652,7 @@ El Sistema Estatal tiene por objeto la coordinación de instrumentos, políticas
 
 ###### Artículo 77.
 
-Para la operación del Sistema Estatal y el cumplimiento de sus atribuciones, contará con la Comisión Ejecutiva de Atención a Víctimas del Estado de Hidalgo, que conocerá y resolverá los asuntos de su competencia, de conformidad con las disposiciones aplicables.
+Para la operación del Sistema Estatal y el cumplimiento de sus atribuciones, contará con la Comisión Ejecutiva de Atención a Víctimas del Estado de Hidalgo, que conocerá y resolverá los asuntos de su competencia, de conformidad con las disposiciones aplicables.
 
 ###### Artículo 78.
 
@@ -685,7 +686,7 @@ VII. Promover una estrategia de supervisión y acompañamiento que busca el desa
 
 VIII. Impulsar la participación de la comunidad en las actividades de atención a víctimas;
 
-IX. Fijar criterios de cooperación y coordinación para la atención médica, psicológica y jurídica de víctimas del delito, así́ como de gestoría de trabajo social respecto de las mismas;
+IX. Fijar criterios de cooperación y coordinación para la atención médica, psicológica y jurídica de víctimas del delito, así como de gestoría de trabajo social respecto de las mismas;
 
 X. Fomentar la cultura de respeto a las víctimas y a sus derechos;
 
@@ -731,9 +732,9 @@ XI. La persona titular del Instituto Hidalguense de las Mujeres;
 
 Los integrantes del Sistema Estatal se reunirán en Pleno o en comisiones las cuales se deberán crear de conformidad con lo establecido en el Reglamento de esta Ley.
 
-El Pleno se reunirá por lo menos una vez cada seis meses a convocatoria de quien presida el Sistema, quien integrará la agenda de los asuntos a tratar y en forma extraordinaria, cada que una situación urgente así lo requiera. Los integrantes tienen obligación de comparecer a las sesiones.
+El Pleno se reunirá por lo menos una vez cada seis meses a convocatoria de quien presida el Sistema, quien integrará la agenda de los asuntos a tratar y en forma extraordinaria, cada que una situación urgente así lo requiera. Los integrantes tienen obligación de comparecer a las sesiones.
 
-El quórum para las reuniones del Sistema se conformará con la mitad más uno de sus integrantes. Los acuerdos se tomarán por la mayoría de los integrantes presentes con derecho a voto.
+El quórum para las reuniones del Sistema se conformará con la mitad más uno de sus integrantes. Los acuerdos se tomarán por la mayoría de los integrantes presentes con derecho a voto.
 
 Corresponderá al presidente del Sistema Estatal la facultad de promover en todo tiempo la efectiva coordinación y funcionamiento del Sistema Estatal. Los integrantes del mismo podrán formular propuestas de acuerdos que permitan el mejor funcionamiento del Sistema Estatal.
 
@@ -749,7 +750,7 @@ El Reglamento establecerá el mecanismo de invitación correspondiente. Los invi
 
 ###### Artículo 83.
 
-La Comisión Estatal es un organismo público descentralizado con personalidad jurídica y patrimonio propios; con autonomía técnica, de gestión y contará con los recursos que le asigne el Congreso del Estado en el Presupuesto de Egresos del Estado.
+La Comisión Estatal es un organismo público descentralizado con personalidad jurídica y patrimonio propios; con autonomía técnica, de gestión y contará con los recursos que le asigne el Congreso del Estado en el Presupuesto de Egresos del Estado.
 
 Las medidas y reparaciones que dicte la Comisión Estatal, serán determinadas por quien la presida, en los términos de esta Ley.
 
@@ -757,7 +758,7 @@ La Comisión Estatal tendrá por objeto garantizar, promover y proteger los dere
 
 El domicilio de la Comisión Estatal estará establecido en la ciudad de Pachuca de Soto y podrá establecer oficinas en otros municipios, cuando así lo autorice su Junta de Gobierno, de acuerdo a su disponibilidad presupuestaria.
 
-En la ejecución de las funciones, acciones, planes y programas previstos en esta Ley, la Comisión Estatal garantizará la representación y participación directa de las víctimas y organizaciones de la sociedad civil, propiciando su intervención en la construcción de políticas públicas, así́ como el ejercicio de labores de vigilancia, supervisión y evaluación de las instituciones integrantes del Sistema Estatal con el objetivo de garantizar un ejercicio transparente de sus atribuciones.
+En la ejecución de las funciones, acciones, planes y programas previstos en esta Ley, la Comisión Estatal garantizará la representación y participación directa de las víctimas y organizaciones de la sociedad civil, propiciando su intervención en la construcción de políticas públicas, así como el ejercicio de labores de vigilancia, supervisión y evaluación de las instituciones integrantes del Sistema Estatal con el objetivo de garantizar un ejercicio transparente de sus atribuciones.
 
 ###### Artículo 84.
 
@@ -775,7 +776,7 @@ La Comisión Estatal tendrá las siguientes funciones y facultades:
 
 I. Ejecutar y dar seguimiento a los acuerdos y resoluciones adoptadas por el Sistema Estatal;
 
-II. Garantizar el acceso a los servicios multidisciplinarios y especializados que el Estado proporcionará a las víctimas del hecho victimizante, para lograr su reincorporación a la vida social;
+II. Garantizar el acceso a los servicios multidisciplinarios y especializados que el Estado proporcionará a las víctimas del hecho victimizante, para lograr su reincorporación a la vida social;
 
 III. Elaborar anualmente el proyecto de Programa de Atención Integral a Víctimas del Estado de Hidalgo con el objeto de crear, reorientar, dirigir, planear, coordinar, ejecutar y supervisar las políticas públicas en materia de atención a víctimas, y proponerlo para su aprobación al Sistema Estatal;
 
@@ -795,7 +796,7 @@ X. Establecer mecanismos para la capacitación, formación, actualización y esp
 
 XI. Realizar las acciones necesarias para la adecuada operación del Registro Estatal de Víctimas, que incluye el registro y la Asesoría Jurídica;
 
-XII. Establecer las directrices para alimentar de información el Registro Estatal de Víctimas. La Comisión Estatal dictará los lineamientos para la transmisión de información de las instituciones que forman parte del Sistema, incluidas las autoridades estatales, cuidando la confidencialidad de la información, pero permitiendo que pueda haber un seguimiento y revisión de los casos que lo lleguen a requerir;
+XII. Establecer las directrices para alimentar de información el Registro Estatal de Víctimas. La Comisión Estatal dictará los lineamientos para la transmisión de información de las instituciones que forman parte del Sistema, incluidas las autoridades estatales, cuidando la confidencialidad de la información, pero permitiendo que pueda haber un seguimiento y revisión de los casos que lo lleguen a requerir;
 
 XIII. Rendir un informe anual ante el Sistema Estatal, sobre los avances del Programa y demás obligaciones previstas en esta Ley;
 
@@ -805,7 +806,7 @@ XV. Solicitar al órgano competente se apliquen las medidas disciplinarias y san
 
 XVI. Elaborar anualmente las tabulaciones de montos compensatorios en los términos de esta Ley y su Reglamento;
 
-XVII. Hacer recomendaciones al Sistema, mismo que deberá́ dar respuesta oportuna a aquellas;
+XVII. Hacer recomendaciones al Sistema, mismo que deberá dar respuesta oportuna a aquellas;
 
 XVIII. Emitir opinión sobre el proyecto de Reglamento de la presente Ley y sus reformas y adiciones;
 
@@ -821,7 +822,7 @@ XXIII. Proponer al Sistema Estatal las directrices o lineamientos que faciliten 
 
 XXIV. Emitir los lineamientos para la canalización oportuna y eficaz de los recursos humanos, técnicos, administrativos y económicos que sean necesarios para el cumplimiento de las acciones, planes, proyectos y programas de atención, asistencia, acceso a la justicia, a la verdad y reparación integral del daño de las víctimas en el ámbito local y municipal;
 
-XXV. Crear una plataforma que permita integrar, desarrollar y consolidar la información sobre las víctimas a nivel local a fin de orientar políticas, programas, planes y demás acciones a favor de las víctimas para la prevención del delito y de violaciones a los derechos humanos, atención, asistencia, acceso a la verdad, justicia y reparación integral del daño con el fin de llevar a cabo el monitoreo, seguimiento y evaluación del cumplimiento de las políticas, acciones y responsabilidades establecidas en esta Ley. La Comisión Estatal dictará los lineamientos para la transmisión de información de las instituciones que forman parte del Sistema, cuidando la confidencialidad de la información, pero permitiendo que pueda haber un seguimiento y revisión de los casos que lo lleguen a requerir;
+XXV. Crear una plataforma que permita integrar, desarrollar y consolidar la información sobre las víctimas a nivel local a fin de orientar políticas, programas, planes y demás acciones a favor de las víctimas para la prevención del delito y de violaciones a los derechos humanos, atención, asistencia, acceso a la verdad, justicia y reparación integral del daño con el fin de llevar a cabo el monitoreo, seguimiento y evaluación del cumplimiento de las políticas, acciones y responsabilidades establecidas en esta Ley. La Comisión Estatal dictará los lineamientos para la transmisión de información de las instituciones que forman parte del Sistema, cuidando la confidencialidad de la información, pero permitiendo que pueda haber un seguimiento y revisión de los casos que lo lleguen a requerir;
 
 XXVI. Adoptar las acciones necesarias para garantizar el ingreso de las víctimas al Registro Estatal;
 
@@ -855,7 +856,7 @@ Estos programas también podrán ser creados por la Comisión Estatal a propuest
 
 Los diagnósticos que elabore la Comisión Estatal deberán ser situacionales y focalizados a las circunstancias específicas que se enfrenten en determinado territorio del Estado o que enfrentan ciertos grupos de víctimas que aunado a su condición de vulnerabilidad, se cometió en su agravio los delitos de violencia familiar, sexual, secuestro, homicidio, feminicidio, desaparición cometida por particulares o de determinadas violaciones a derechos humanos tales como desaparición forzada, tortura, tratos crueles, inhumanos o degradantes, detención arbitraria, entre otros.
 
-Los diagnósticos servirán de base para crear programas especiales, reorganizar o re direccionar acciones, políticas públicas o leyes que de acuerdo a su naturaleza y competencia llevan a cabo los integrantes del Sistema Estatal, así́́ como para canalizar o distribuir los recursos necesarios.
+Los diagnósticos servirán de base para crear programas especiales, reorganizar o re direccionar acciones, políticas públicas o leyes que de acuerdo a su naturaleza y competencia llevan a cabo los integrantes del Sistema Estatal, así como para canalizar o distribuir los recursos necesarios.
 
 La Comisión Estatal podrá también contar con la asesoría de grupos de expertos en temas específicos, solicitar opiniones de organismos nacionales o internacionales públicos de derechos humanos, instituciones u organizaciones públicas o privadas nacionales o extranjeros con amplia experiencia en cierta problemática relacionada con la atención, asistencia, justicia, verdad y reparación integral del daño a las víctimas. Los recursos destinados para tal efecto deberán ser públicos, monitoreables y de fácil acceso para la sociedad civil.
 
@@ -863,7 +864,7 @@ Se deberá procurar en todo momento, además de la especialización técnica y c
 
 ###### Artículo 89.
 
-La Comisión Estatal contará con un Comité Interdisciplinario Evaluador con las siguientes facultades:
+La Comisión Estatal contará con un Comité Interdisciplinario Evaluador con las siguientes facultades:
 
 I. Elaborar los proyectos de dictamen para el otorgamiento de los fondos del Recurso de Ayuda;
 
@@ -923,11 +924,11 @@ Las y los integrantes referidos en la fracción I, serán las personas titulares
 
 ###### Artículo 94.
 
-La Junta de Gobierno celebrará sesiones ordinarias por lo menos cuatro veces al año y las extraordinarias que propondrá quien la presida, el Comisionado Estatal o al menos 3 de sus integrantes.
+La Junta de Gobierno celebrará sesiones ordinarias por lo menos cuatro veces al año y las extraordinarias que propondrá quien la presida, el Comisionado Estatal o al menos 3 de sus integrantes.
 
 ###### Artículo 95.
 
-La Junta de Gobierno sesionará válidamente con la asistencia de la mayoría de sus integrantes, siempre que esté presente quien ocupe la presidencia de la Junta de Gobierno. Los acuerdos se adoptarán por mayoría de votos de los miembros presentes.
+La Junta de Gobierno sesionará válidamente con la asistencia de la mayoría de sus integrantes, siempre que esté presente quien ocupe la presidencia de la Junta de Gobierno. Los acuerdos se adoptarán por mayoría de votos de los miembros presentes.
 
 ###### Artículo 96.
 

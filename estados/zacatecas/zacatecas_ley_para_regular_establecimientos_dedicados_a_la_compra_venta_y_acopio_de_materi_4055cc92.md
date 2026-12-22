@@ -3,7 +3,7 @@ title: Ley para Regular Establecimientos Dedicados a la Compra, Venta y Acopio d
 slug: zacatecas_ley_para_regular_establecimientos_dedicados_a_la_compra_venta_y_acopio_de_materi_4055cc92
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2016-08-25'
+last_reform: '2016-08-24'
 articles: 24
 source: https://www.congresozac.gob.mx/65/ley&cual=221&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

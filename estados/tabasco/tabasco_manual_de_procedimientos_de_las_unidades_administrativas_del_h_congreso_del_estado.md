@@ -3,13 +3,14 @@ title: Manual de Procedimientos de las Unidades Administrativas del H. Congreso 
 slug: tabasco_manual_de_procedimientos_de_las_unidades_administrativas_del_h_congreso_del_estado
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2021-12-31'
+last_reform: '2008-12-03'
 articles: 1
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2022/02/6912D_Manual_Procedimientos.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2021-12-31'
 ---
 
 # Manual de Procedimientos de las Unidades Administrativas del H. Congreso del Estado
@@ -36,9 +37,7 @@ MANUAL DE PROCE S DE LAS UNIDADES
 
 ADMINISTRATIVAS D GRESO DEL ESTADO
 
-H. CONGRESO DEL ESTADO
-
-TABASCO
+H. CONGRESO DEL ESTADO TABASCO
 
 MANUAL DE PROCEDIMIENTOS DE LAS UNIDADES ADMINISTRATIVAS DEL H. CONGRESO DEL ESTADO.
 
@@ -70,9 +69,7 @@ DECRETO Y REGLAMENTOS. :
 
 1.0.5. INSTITUTO DE INVESTIGACIONES LEGISLATIVAS..
 
-1\. ACTIVIDAD: ANALISiS DE INICIATIVAS Y PUNTOS DE ACUERDO
-
-2\. ACTIVIDAD: ASESORÍA Y APOYO EN MATERIA LEGISLATIVA A LAS COMISIONES PERMANENTES YA LOS DIPUTADOS.
+1\. ACTIVIDAD: ANALISiS DE INICIATIVAS Y PUNTOS DE ACUERDO 2. ACTIVIDAD: ASESORÍA Y APOYO EN MATERIA LEGISLATIVA A LAS COMISIONES PERMANENTES YA LOS DIPUTADOS.
 
 3\. ACTIVIDAD: ELABORACIÓN DE ANTEPROYECTOS DE INICIATIVAS DE
 
@@ -278,6 +275,8 @@ INTEGRA EXPEDIENTE
 
 3 DE DICIEMBRE DE 2008
 
+DIAGRAMA DE FLUJO
+
 INTERESADO UNIDAD DE ACCESO A ENLACES DE LAS
 
 LA INFORMACIÓN UNIDADES
@@ -359,6 +358,8 @@ FIN 10 2. OFICIALÍA MAYOR
 1\. ACTIVIDAD: PROCESO LEGISLATIVO
 
 ÁREA ACTIVIDAD DOCUMENTO 0
+
+FORMATO
 
 1\. Recibe las iniciativas de leyes, decretos, y reglamentos que
 
@@ -468,11 +469,7 @@ FIN 1.0.2.1.1.3. DEPARTAMENTO DE APOYO PARLAMENTARIO
 
 ÁREA ACTIVIDAD DOCUMENTO 0
 
-FORMATO
-
-\>
-
-Departamento de 1. Entrega las Iniciativas o Propuestas
+FORMATO > Departamento de 1. Entrega las Iniciativas o Propuestas
 
 Apoyo con Punto de Acuerdo presentadas en Documento
 
@@ -668,8 +665,6 @@ DIRECCIÓN SUBDIRECCION JEFE DE ANALISTA
 
 GENERAL DEPARTAMENTO
 
-■□
-
 REVISA Y ENVÍA
 
 APRUEBA
@@ -784,6 +779,8 @@ FIN
 
 ÁREA ACTIVIDAD DOCUMENTO 0
 
+FORMATO
+
 Dirección 1 .Propone convenio con institución Convenio General
 
 2.. Establece contacto con institución y
@@ -896,8 +893,6 @@ ANTEPROYECTO INICIATIVA
 
 Oficio: HCE/ML /08
 
-■ ■ •
-
 Villahermosa. Tabasco. . . - . ' . . .
 
 LIC.
@@ -906,7 +901,7 @@ SUBDIRECTOR DEL INSTITUTO DE INVESTIGACIONES
 
 LEGISLATIVAS DEL H. CONGRESO DEL ESTADO
 
-P R E S E N T É
+PRESENTÉ
 
 Por medio del presente escrito y de la manera más atenta le solicito, la elaboración de una propuesta de anteproyecto de iniciativa, referente ai tema de
 
@@ -916,7 +911,7 @@ legislación vigente en el Estado en materia de .
 
 Sin otro particular, quedo de usted.
 
-A t e n t a m e n t e
+Atentamente
 
 "Sufragio Efectivo. No Reelección."
 
@@ -936,7 +931,7 @@ DE INVESTIGACIONES LEGISLATIVAS •
 
 DEL H. CONGRESO DEL ESTADO
 
-P R E S E N T E
+PRESENTE
 
 Por instrucciones de\\ C. Director General ■ '"■ - y para dar
 
@@ -946,7 +941,7 @@ anteproyecto de iniciativa, referente al tema de. — • • "'.".
 
 Sin otro particular, quedo de usted.
 
-A t e n t a m e n t e
+Atentamente
 
 "Sufragio Efectivo. No Reelección."
 
@@ -962,9 +957,7 @@ C.cp. Archivo
 
 FORMATO ANTEPROYECTO INICIATIVA
 
-REPORTE DE AVANCES DE ANTEPROYECTO DE INICIATIVA DE
-
-LEY
+REPORTE DE AVANCES DE ANTEPROYECTO DE INICIATIVA DE LEY
 
 LEGISLACIÓN VIGENTE:
 
@@ -982,7 +975,7 @@ DIPUTADO PRESIDENTE DE LA JUNTA DE COORDINACIÓN POLÍTICA DEL
 
 H. CONGRESO DEL ESTADO DE TABASCO.
 
-P R E S E N T É ,
+PRESENTÉ,
 
 En ejercicio de las facultades qué me confiere el artículo 109bis, fracción V del Reglamento Interior del H Congreso del Estado de Tábasco, someto a su
 
@@ -1026,7 +1019,7 @@ PRESIDENTE DE LA JUNTA DE COORDINACIÓN POLÍTICA
 
 DEL H. CONGRESO DEL ESTADO DE TABASCO
 
-P R E S E N T E
+PRESENTE
 
 Por medio del presenté escrito, de la manera más atenta y con las facultades qué me confiere el artículo 109bis, fracción V del Reglamento Interior del H; Congreso del Estado de Tabásco, le envío propuesta de anteproyecto de iniciativa de
 
@@ -1054,7 +1047,7 @@ Oficio: HCE/IIL /08
 
 Villahermosa, Tabasco.
 
-P R E S E N T E
+PRESENTE
 
 Por medid del presente escrito, y de la manera más atenta, y en el Seguimiento de
 
@@ -1066,7 +1059,7 @@ Estada de Tabasco, lo anterior con la finalidad de enriquecer la cultura parlame
 
 Sin otro particular, quedo de usted.
 
-A t e n t a m e n t e
+Atentamente
 
 "Sufragio Efectivo. No Reelección."
 
@@ -1084,7 +1077,7 @@ PRESIDENTE DÉ L^ JUNTA DÉ COORDINACIÓN POLÍTICA
 
 DEL H.CONGRESO DEL ESTADO DE TABASCO ¡
 
-P R E S E N T E
+PRESENTE
 
 Por medio del presente escrito, de la manera más atenta y con las facultades que me confiere el artículo 109bis, fracción VI del Reglamento Interior del H. Congreso del Estado de Tabasco, le envío propuesta de CONFERENCIA
 
@@ -1144,9 +1137,7 @@ INSTITUTO DE INVESTIGACIONES LEGISLATIVAS
 
 DEL H. CONGRESO DE TABASCO
 
-FORMATO TALLERES Y CONFERENCIAS
-
-INFORME DEL EVENTO
+FORMATO TALLERES Y CONFERENCIAS INFORME DEL EVENTO
 
 PERSONAS QUE ASISTIERON AL EVENTO:
 
@@ -1168,7 +1159,7 @@ LIC.
 
 RECTOR DE LA UNIVERSIDAD
 
-P R E S E N T E
+PRESENTE
 
 Por medio del presente escrito, y en seguimiento a la celebración del CONVENIO GENERAL DE COLABORACIÓN ACADÉMICA, CIENTÍFICA, CULTURAL, TECNOLÓGICA Y DE MUTUO APOYO', que pretende celebrar la
 
@@ -1178,7 +1169,7 @@ lleve a cabo una reunión entre el Director General del Instituto de Investigaci
 
 Sin otro particular, quedo de usted.
 
-A t e n t a m e n t e
+Atentamente
 
 "Sufragio Efectivo. No Reelección."
 
@@ -1304,8 +1295,6 @@ DECIMA PRIMERA. MODIFICACIONES. El presente convenio podrá ser modificado o adi
 
 DECIMA SEGUNDA. TERMINACIÓN ANTICIPADA. Cualquiera
 
-' ■■■■- ■ ' « ■ - ■ ■ ■
-
 de las partes podrá dar por terminado este convenio con antelación a su vencimiento, mediante aviso por escrito a la. contraparte notificándolo con treinta días de anticipación. En tal caso, ambas partes tomaran las medidas necesarias para evitar perjuicios tanto a ellas como a terceros, en la inteligencia de qué las acciones iniciadas durante la vigencia del presente convenio y sus anexos deberán ser concluidas.
 
 DECIMA TERCERA. CONTROVERSIAS E INTERPRETACIÓN. Las partes convienen que el presente instrumento es producto de la buena fe por lo que toda controversia derivada del mismo, respecto a su operación, formalización y cumplimiento, será resuelta por la Gomisión Técnica a que se refiere la cláusula quinta del presente convenio.
@@ -1322,11 +1311,9 @@ COORDINACIÓN POLÍTICA DEL H.
 
 CONGRESO DEL ESTADO DE TABASCO
 
-T E S T I G O S
+TESTIGOS
 
-DIRECTOR GENERAL DEL INSTITUTO DE INVESTIGACIONES
-
-LEGISLATIVAS DEL HONORABLE CONGRESO
+DIRECTOR GENERAL DEL INSTITUTO DE INVESTIGACIONES LEGISLATIVAS DEL HONORABLE CONGRESO
 
 DEL ESTADO DE TABAácÓ
 
@@ -1340,7 +1327,7 @@ LIC.
 
 RECTOR DE LA UNIVERSIDAD^ .
 
-P R E S E N T E
+PRESENTE
 
 Por medio del presente escrito, y en seguimiento a la celebración del CONVENIO GENERAL DE COLABORACIÓN ACADÉMICA, CIENTÍFICA, CULTURAL, TECNOLÓGICA Y DE MUTUO APOYO, que pretende celebrar la
 
@@ -1352,7 +1339,7 @@ Legislativas y el Representante Jurídico de la Universidad ..
 
 Sin otro particular, quedo de usted.
 
-A t e n t a m e n t e
+Atentamente
 
 "Sufragio Efectivo. No Reelección."
 
@@ -1420,9 +1407,7 @@ Presupuesto
 
 4\. Imprime la orden de pago y relación de
 
-documentos Orden de pago
-
-5\. Elabora la relación de envío de ordenes
+documentos Orden de pago 5. Elabora la relación de envío de ordenes
 
 de pago Relación dé envío 6. Rubrica la orden de pago y firma relación
 
@@ -1465,6 +1450,8 @@ FIN
 1\. ACTIVIDAD: ELABORACIÓN DE CHEQUES
 
 ÁREA ACTIVIDAD DOCUMENTO 0
+
+FORMATO
 
 1 .Recibe y revisa orden de pago
 
@@ -1509,6 +1496,8 @@ c FIN 1.0.6.1.1.4. DEPARTAMENTO DE CONTABILIDAD
 1\. ACTIVIDAD: ELABORACIÓN DE INFORMES-PRESUPUÉSTALES
 
 ÁREA ACTIVIDAD DOCUMENTO 0
+
+FORMATO
 
 1\. Verifica que todos los pagos y Pólizas de egreso
 
@@ -1582,17 +1571,13 @@ PRESIDENCIA ÓSFE í|
 
 CONTABILIDAD TESORERÍA PPTO. FINANZAS FINANZAS
 
-\- ; . : v }, i! ■ 0 ■'-■'
-
-FIRMA Y TURNA FIRMA Y TURNA ■■ :■ ■■ :■ l ' ¡ l ' ¡
+\- ; . : v }, i! ■ 0 ■'-■' ■-. 8 8 FIRMA Y TURNA FIRMA Y TURNA ■■ :■ ■■ :■ l ' ¡ l ' ¡
 
 9 \_^ FIRMA Y TURNA j:
 
 :,..>r\*ÉbBEÍÍ\*-| ■IÑFOR MESj¡, ; MESj¡, ;
 
-\> ■ . ■ ■
-
-I'i I'i
+\> ■ . ■ ■ I'i I'i
 
 FIN FIN ; : ! ■' i ■ 1.0,6.1.1.5. DEPARTAMENTO DE ADQUISICIONES, ARRENDAMIENTOS Y
 
@@ -1602,9 +1587,7 @@ SERVICIOS
 
 ÁREA ACTIVIDAD DOCUMENTO O
 
-Dirección de 1 .Solicita licitación Solicitud administración
-
-2.Recibe solicitud Presidente del Solicitud
+FORMATO Dirección de 1 .Solicita licitación Solicitud administración 2.Recibe solicitud Presidente del Solicitud
 
 comité 3. Ana liza, turna y solicita elaboración de
 
@@ -1644,9 +1627,7 @@ Propuestas Propuestas Comité Comité Propuesta Propuesta
 
 14,Apertura sobres y verifica que cumplan
 
-conilás especificaciones técnicas; ■';;" " ecbjnÓnHicaP ecbjnÓnHicaP
-
-15 .Analiza propuestas técnicas
+conilás especificaciones técnicas; ■';;" " ecbjnÓnHicaP ecbjnÓnHicaP 15 .Analiza propuestas técnicas
 
 16.Apertura sobres de propuestas
 
@@ -1740,8 +1721,6 @@ Asesoría Jurídica
 
 Fin del procedimiento.
 
-\-
-
 PETICIONARIO DIRECCIÓN DE DEPTO. DE ASESORÍA
 
 ASUNTOS JURÍDICOS JURÍDICA
@@ -1798,13 +1777,13 @@ RECIBE DOCUMENTO
 
 INTEGRA EXPEDIENTE Y REALIZA DENUNCIA
 
-FIN
-
-\\ \\
+FIN \\ \\
 
 3\. PROCEDIMIENTOS PARA LA ELABORACIÓN DE CONTRATOS Y CONVENIOS DOCUMENTO
 
 ÁREA ACTIVIDAD
+
+0 FORMATO
 
 1\. Recibe oficio del Comité de Adquisiciones, Arrendamientos y Servicios del H. Congreso o del Presidente de la
 
@@ -1922,6 +1901,8 @@ FIN
 
 ÁREA ACTIVIDAD
 
+0 FORMATO
+
 1\. Recibe demanda u oficio y documentos Oficio
 
 anexos, en que el H. Congreso es señalado
@@ -1992,6 +1973,8 @@ DOCUMENTO
 
 ÁREA ACTIVIDAD
 
+0 FORMATO
+
 9\. Presenta en tiempo y forma, la demanda Escrito
 
 o contestación de demanda debidamente firmada y sellada, junto con la documentación anexa correspondiente,
@@ -2052,9 +2035,7 @@ DOCUMENTO DOCUMENTO
 
 ;;':;::J:"'"AREÁ" ACTIVIDAD
 
-0 FORMATO 0 FORMATO
-
-17\. Recibe notificación de la sentencia, y en
+0 FORMATO 0 FORMATO 17. Recibe notificación de la sentencia, y en
 
 caso de ser favorable para el H. Congreso, Sentencia Sentencia lo turna al Departamento Litigioso para esperar que el tribunal del trabajo dicte
 
@@ -2093,6 +2074,8 @@ Dirección de al Departamento Litigioso lo turne a la Administración Dirección
 DOCUMENTO
 
 ÁREA ACTIVIDAD
+
+0 FORMATO
 
 24\. Recibe el oficio de respuesta del Departamento de Recursos Humanos o en
 
@@ -2182,7 +2165,7 @@ DIRECCIÓN DE SUBDIRECCION DE DEPARTAMENTO
 
 ASUNTOS JURÍDICOS ASUNTOS JURÍDICOS LITIGIOSO
 
-V 18 ESPERA NOTIFICACIÓN
+4 V 18 ESPERA NOTIFICACIÓN
 
 19
 
@@ -2207,6 +2190,8 @@ ENVÍA PARA FIRMA Y SELLO
 DIRECCIÓN DE SUBDIRECCION DE DEPARTAMENTO
 
 ASUNTOS JURÍDICOS ASUNTOS JURÍDICOS LITIGIOSO
+
+6
 
 24 RECIBE RESPUESTA
 
@@ -2284,6 +2269,8 @@ DIRECCIÓN DE SUBDIRECCION DE
 
 PROMOVENTE ASUNTOS JURÍDICOS ASUNTOS JURÍDICOS
 
+1
+
 REMITE DENUNCIA O SOLICITUD
 
 FIN
@@ -2291,6 +2278,8 @@ FIN
 '«.-. PROCEDIMIENTOS PARA LA ATENCIÓN Y SEGUIMIENTO DE LOS JUICIOS DE AMPARO DOCUMENTO 0
 
 ÁREA ACTIVIDAD
+
+FORMATO
 
 1\. Recibe notificación y copia de la Notificación.
 
@@ -2374,6 +2363,8 @@ DOCUMENTO 0
 
 ÁREA ACTIVIDAD
 
+FORMATO
+
 : J ■ i —
 
 10\. Analiza el sentido de los Sentencia.
@@ -2442,6 +2433,8 @@ DOCUMENTO 0
 
 ÁREA ACTIVIDAD
 
+FORMATO
+
 j —
 
 20\. Presenta ante el Juez de Oficio.
@@ -2484,9 +2477,7 @@ DIRECCIÓN DE SUBDIRECCION DE DEPARTAMENTO
 
 ASUNTOS JURÍDICOS ASUNTOS JURÍDICOS CONSTITUCIONAL
 
-8 PRESENTA CONTESTACIÓN • I
-
-, ' -
+1 8 PRESENTA CONTESTACIÓN • I
 
 9
 
@@ -2506,11 +2497,11 @@ INFORMA
 
 2 .v"
 
-\-
-
 DIRECCIÓN DE SUBDIRECCION DE DEPARTAMENTO
 
 ASUNTOS JURÍDICOS ASUNTOS JURÍDICOS LITIGIOSO
+
+2
 
 12 -PROCEDE Y ELABORA PROYECTO
 
@@ -2530,6 +2521,8 @@ DIRECCIÓN DE SUBDIRECCION DE DEPARTAMENTO
 
 ASUNTOS JURÍDICOS ASUNTOS JURÍDICOS LITIGIOSO
 
+3
+
 17 NOTIFICA CUMPLIMIENTO
 
 18 ELABORA CONTESTACIÓN
@@ -2544,11 +2537,11 @@ FIRMA Y SELLA k
 
 c FIN
 
-)
-
 7\. PROCEDIMIENTOS PARA LA ATENCIÓN Y SEGUIMIENTO DE CONTROVERSIAS CONSTITUCIONALES Y ACCIONES DE INCONSTITUCIONALIDAD.
 
 ÁREA ACTIVIDAD DOCUMENTO 0
+
+FORMATO
 
 1\. Recibe notificación y copia de Oficio
 
@@ -2690,6 +2683,8 @@ DIRECCIÓN DE SUBDIRECCiON DE DEPARTAMENTO
 
 ASUNTOS JURÍDICOS ASUNTOS JURÍDICOS CONSTITUCIONAL
 
+1
+
 RECIBE NOTICICACION, PRESENTA PROMOCIÓN Y ELABORA PROYECTO
 
 REVISA
@@ -2704,17 +2699,13 @@ DIRECCIÓN DE SUBDIRECCION DE DEPARTAMENTO
 
 ASUNTOS JURÍDICOS ASUNTOS JURÍDICOS CONSTITUCIONAL
 
-V 12 PRESENTA CONTESTACIÓN
+2 V 12 PRESENTA CONTESTACIÓN
 
 13 ASISTE A AUDIENCIA
-
-',•
 
 14
 
 RECIBE NOTIFICACIÓN E INFO RMA
-
-/ —►
 
 ( \_, .: 15 INFORMA
 
@@ -2723,6 +2714,8 @@ RECIBE NOTIFICACIÓN E INFO RMA
 DIRECCIÓN DE SUBDIRECCION DE DEPARTAMENTO
 
 ASUNTOS JURÍDICOS ASUNTOS JURÍDICOS CONSTITUCIONAL
+
+3
 
 16 ARCHIVA EXPEDIENTE
 
@@ -2780,8 +2773,6 @@ i ' 4 FIRMA SOLICITUD DE SUFICIENCIA
 
 1
 
-^ ■ ■
-
 DEPARTAMENTO DE SERVICIOS DIRECCIÓN DE ADMINISTRACIÓN GENÉRALES Y/O RECURSOS MATERIALES
 
 FIRMA SOLICITUD DE PAGO
@@ -2820,9 +2811,7 @@ Recursos proveedores.
 
 Materiales
 
-Solicitud
-
-Departamento de 8. Integra documentación y envía al Memorándum
+Solicitud Departamento de 8. Integra documentación y envía al Memorándum
 
 Recursos Departamento de Control y Análisis para
 
@@ -2872,8 +2861,6 @@ Autorización presupuestal original
 
 Fin del procedimiento.
 
-\-
-
 DEPARTAMENTO DEPARTAMENTO
 
 DIRECCIÓN DE
@@ -2902,8 +2889,6 @@ RECÍBE INVITACIÓN B
 
 RECIBE COTIZACIÓN (ES)
 
-\-
-
 V
 
 r I r r 8
@@ -2924,9 +2909,7 @@ ORDEN
 
 INVITACIÓN
 
-Villahermosa, Tabasco; 04 de Enero de 2008.
-
-DATOS DEL PROVEEDOR
+Villahermosa, Tabasco; 04 de Enero de 2008. DATOS DEL PROVEEDOR
 
 El H. Congreso del Estado de Tabasco, por conducto de la Dirección de Administración; le hace una cordial invitación a participar en la cotización de Herramientas Menores y Accesorios de la Partida Presupuestal 52601, estas compras serán financiadas con los recursos asignados al Poder Legislativo en su presupuesto de egresos del 2008.
 
@@ -2936,15 +2919,13 @@ Los datos que debe contener dicha cotización son las siguientes: descripción, 
 
 No. DESCRIPCIÓN UNIDAD CANTIDAD UNITARIO - IMPUESTO
 
-\-
-
 Agradeceremos que la cotización sea presentada en diez días hábiles como máximo la cual deberá ser entregada en la Calle Independencia Núm. 303 de la Col. Centro de esta ciudad.
 
 "La convocante se reserva el derecho de reducir o cancelar lotes o partidas cuando advierta que existe insuficiencia presupuestal o por rebasar todas las proposiciones los montos previstos para la licitación."
 
 Sin otro particular, me es grato enviarle un cordial saludo
 
-A T E N T A M E N T E
+ATENTAMENTE
 
 DIRECTOR DE ADMINISTRACIÓN
 
@@ -2954,9 +2935,7 @@ CUADRO COMPARATIVO
 
 LVIII Legislatura L I X
 
-Honorable Congreso del Estado Libre y Soberano de Tabasco
-
-I A II A S i" O PARTIDA PRESUPUESTA! No.
+Honorable Congreso del Estado Libre y Soberano de Tabasco I A II A S i" O PARTIDA PRESUPUESTA! No.
 
 NOMBRE PROVEEDORES NOMBRE PROVEEDORES. NOMBRE PROVEEDORES NOMBRE PROVEEDORES
 
@@ -2991,8 +2970,6 @@ FECHA ORDEN PROVEEDOR CONDICIONES .
 REQUISICIÓN CRÉDITO CRÉDITO CRÉDITO
 
 CANTIDAD UNIDAD DESCRIPCIÓN DEL PRODUCTO PRECIO IMPORTE IMPUESTO ■ TOTAL
-
-.
 
 TOTA TOTAL DE LA ORDEN DE SERVICIO CON LETRA:
 
@@ -3042,8 +3019,6 @@ ENTREGA FACTURA DEL MATERIAL
 
 REVISA LA LISTA DE LOS MATERIALES E INSUMOS
 
-•
-
 ' r 3 RECEPCIONA MATERIAL u u
 
 PROVEEDOR DEPARTAMENTO DE ALMACÉN
@@ -3054,7 +3029,7 @@ INTEGRA Y ENVÍA DOCUMENTACIÓN REQUISICIÓN DE MATERIAL
 
 NO. DE REQUISICIÓN H .CONGRESO DEL ESTADO DE TABASCO DIRECCIÓN DE ADMINISTRACIÓN
 
-REQUISICIÓN DE COMPRA T A B A S C O DEPARTAMENTO:
+REQUISICIÓN DE COMPRA TABASCO DEPARTAMENTO:
 
 COMPROMISO PRESUPUESTA!. DIRECCIÓN, SUBDIRECCION :
 
@@ -3132,9 +3107,7 @@ NOMBRE PARTIDA:
 
 I.- 2- 3.- 4.- 5- 6.- 7.- 8.-
 
-e.- '
-
-17.-
+e.- ' 17.-
 
 FECHADE ENTREGA DE MATERIAL: ACUSE
 
@@ -3212,6 +3185,8 @@ DOCUMENTO O
 
 ÁREA ACTIVIDAD
 
+FORMATO »
+
 11\. Entrega la autorización de Autorización suficiencia presupuestal.
 
 Departamento de 12. Solicita factura al proveedor de Factura
@@ -3284,7 +3259,9 @@ GENERALES ANÁLISIS
 
 14 RECIBE Y ELABORA CONFORMIDAD
 
-15 INTEGRA Y ENTREGA DOC.
+15 INTEGRA Y
+
+ENTREGA DOC.
 
 FIN FORMATOS
 
@@ -3294,7 +3271,7 @@ LIX
 
 H. Congreso del Estado H. Congreso del Estado Libre y Soberano de Tabasco Libre y Soberano de Tabasco
 
-H. CONGRESO DEL ESTADO T A B A S C O FECHA
+H. CONGRESO DEL ESTADO TABASCO FECHA
 
 PROGRAMA
 
@@ -3334,7 +3311,7 @@ Agradeceremos que la cotización sea presentada en quince días hábiles como m�
 
 Sin otro particular, me es grato enviarle un cordial saludo
 
-A T E N T A M E N T E
+ATENTAMENTE
 
 DIRECTOR DE ADMINISTRACIÓN
 
@@ -3354,7 +3331,7 @@ Departamento de Servicios Generales Wm
 
 Orden de Servicio wSs
 
-H. CONGRESO DEL ESTADO T A B A S C ü FECHA ORDEN PROVEEDOR ARRENDAMIENTOS Y SERVICIOS
+H. CONGRESO DEL ESTADO TABASCü FECHA ORDEN PROVEEDOR ARRENDAMIENTOS Y SERVICIOS
 
 REQUISICIÓN CRÉDITO
 
@@ -3380,8 +3357,6 @@ CONFORMIDAD DE SERVICIO
 
 ÁREA SOLICITANTE:
 
-■
-
 NOMBRE DEL PRESTADOR DEL DIRECCIÓN FECHA
 
 SERVICIO
@@ -3391,6 +3366,8 @@ SERVICIO(S) SOLICITADO(S) CONTROL VEHICULAR
 DOCUMENTO 0
 
 ÁREA ACTIVIDAD
+
+FORMATO
 
 1\. Presenta solicitud por escrito a la Solicitud
 
@@ -3454,6 +3431,8 @@ DOCUMENTO 0
 
 ÁREA ACTIVIDAD
 
+FORMATO
+
 13\. Realiza y entrega factura Factura
 
 Proveedor original.
@@ -3502,21 +3481,15 @@ RECIBE, ELABORA Y ENTREGA ■^s ■ 0 ■'
 
 RECIBE COTIZACIÓN
 
-•
-
 T
 
 8
 
 ELABORA OR □EN
 
-'
-
 1 1 9
 
 INTEGRA Y ENTREGA DOC.
-
-.
 
 10 ► RECIRP v
 
@@ -3548,15 +3521,13 @@ INTEGRA Y ENTREGA DOC.
 
 FIN
 
-FORMATOS o SOLICITUD DE REPARACIÓN Y/O SERVICIO
-
-sinos .1
+FORMATOS o SOLICITUD DE REPARACIÓN Y/O SERVICIO sinos .1
 
 H. Congreso del Estado Libre y Soberano de Tabasco
 
 \- ■^ s
 
-H. CONGRESO DEL ESTADO T A B A S C O FECHA
+H. CONGRESO DEL ESTADO TABASCO FECHA
 
 PROGRAMA
 
@@ -3594,7 +3565,7 @@ Agradeceremos que la cotización sea presentada en quince días hábiles como m�
 
 Sin otro particular, me es grato enviarle un cordial saludo
 
-A T E N T A M E N T E
+ATENTAMENTE
 
 DIRECTOR DE ADMINISTRACIÓN
 
@@ -3621,8 +3592,6 @@ DESCRIPCIÓN
 CANTIDAD UNIDAD PRECIO IMPORTE IMPUESTO TOTAL
 
 DEL SERVICIO
-
-\-.
 
 TOTAL
 
@@ -3655,6 +3624,8 @@ SERVICIO(S) SOLICITADO(S) OBSERVACIONES
 1\. ACTIVIDAD: TRAMITE DE ADQUISICIONES Y/O SERVICIOS
 
 ÁREA ACTIVIDAD DOCUMENTO 0
+
+FORMATO
 
 1\. Integra documentación y envía a Memorándum Departamento de revisión para el trámite de. suficiencia Requisición y/o Recursos
 
@@ -3728,21 +3699,13 @@ DOCUMENTACIÓN QUE SE ANEXA:
 
 ( ) Copia de solicitud recibida.
 
-() cotización e invitación girada a proveedor para cotizar (compras menores de \$9,999.00)
+() cotización e invitación girada a proveedor para cotizar (compras menores de \$9,999.00) () tres cotizaciones, cuadro comparativo e invitaciones giradas a proveedor para cotizar (compras de \$10,000 a \$49,203.85) ~ En caso de autorización para celebrar concursos se anexara a la presente solicitud:
 
-() tres cotizaciones, cuadro comparativo e invitaciones giradas a proveedor para cotizar (compras de \$10,000 a \$49,203.85) ~
-
-En caso de autorización para celebrar concursos se anexara a la presente solicitud:
-
-() Expediente técnico
-
-() Presupuesto analítico.
+() Expediente técnico () Presupuesto analítico.
 
 SOLICITA: RECIBE:
 
-NOMBRE
-
-DIRECTOR DE ADMINISTRACIÓN
+NOMBRE DIRECTOR DE ADMINISTRACIÓN
 
 H. CONGRESO DEL ESTADO ■ SOLICITUD DE PAGO
 
@@ -3768,7 +3731,11 @@ NOMBRE DIRECCIÓN DE FINANZAS
 
 DIRECTOR DE ADMINISTRACIÓN
 
-H. CONGRESO DEL ESTADO 1.0.8.1.1.4. DEPARTAMENTO DE BIENES MUEBLES
+H. CONGRESO DEL ESTADO
+
+3 DE DICIEMBRE DE 2008 PERIÓDICO OFICIAL 1.51
+
+1.0.8.1.1.4. DEPARTAMENTO DE BIENES MUEBLES
 
 1\. ACTIVIDAD: SOLICITUD DE RESGUARDO DE ALTA
 
@@ -3918,6 +3885,8 @@ PROVEEDOR:
 
 ÁREA ACTIVIDAD DOCUMENTO 0
 
+FORMATO
+
 1\. Envía solicitud de baja de mobiliario,
 
 Área Solicitante Solicitud ■
@@ -3968,7 +3937,7 @@ RESGUARDO DE BAJA
 
 LIX H. CONGRESO DEL ESTADO DE TABASCO
 
-l u j u u r m
+lujuurm
 
 ATEA DE BEJCS MJEH.E5
 
@@ -3987,6 +3956,8 @@ NOTA/\\CEPWACSMRESroi'yS4BUD/ÜOaW^ QUE LSDSMISMOSPEUDAN SUFRIR 1.0.8.1.1.5. DEP
 1\. ACTIVIDAD: ELABORACIÓN DE LA NOMINA QUINCENAL DOCUMENTO 0
 
 ÁREA ACTIVIDAD
+
+FORMATO
 
 1\. Presenta oficio para trámites Oficio
 
@@ -4016,8 +3987,6 @@ Oficio del SITCET quincena correspondiente.
 
 Oficio del SUTSET Departamento de Recursos Humanos
 
-
-
 Reporte 7. Cuantifica las incidencias emitidas por el control de asistencias que tiene el personal
 
 8\. Entrega oficio de descuentos a Oficio
@@ -4029,6 +3998,8 @@ OSFE Tarjetas de control •asistencia de los trabajadores de
 de asistencia DOCUMENTO 0
 
 ÁREA ACTIVIDAD
+
+FORMATO
 
 esa área.
 
@@ -4084,6 +4055,8 @@ Recursos Humanos DOCUMENTO 0
 
 ARÉA ACTIVIDAD
 
+FORMATO
+
 19\. Recibe, revisa y devuelve para Nomina
 
 Finanzas trámite de firmas. \*
@@ -4112,9 +4085,7 @@ Fin de Procedimiento FINANZAS PRESIDENCIA ACREEDORES OSFE DIVERSOS
 
 ENTREGA PARA APLICAR
 
-(3
-
-6 RECIBE DEDUCCIONES
+(3 6 RECIBE DEDUCCIONES
 
 ■ ■ ■ ■ -- 1
 
@@ -4126,9 +4097,7 @@ r .
 
 9 RECIBE RECIBE REPORTE REPORTE
 
-10 INTEGRA REPORTES
-
-i ' ELABORA REPORTES
+10 INTEGRA REPORTES ■ i ' 11 ELABORA REPORTES
 
 I : %
 
@@ -4156,7 +4125,7 @@ JEFA DEL DEPTO. DE RECURSOS HUMANOS
 
 CONGRESO DEL ESTADO
 
-P R E S E N T E .
+PRESENTE.
 
 Por este medio, me permito informar a usted, que a la C. ,
 
@@ -4168,7 +4137,7 @@ mes como económico.
 
 Sin otro particular por el momento, reciba un cordial saludo.
 
-A T E N T A M E N T E
+ATENTAMENTE
 
 C. -- —— -
 
@@ -4190,7 +4159,7 @@ JEFA DEL DEPTO. DE RECURSOS HUMANOS
 
 CONGRESO DEL ESTADO
 
-P R E S E N T E .
+PRESENTE.
 
 Por este medio, me permito solicitar a usted, que a la\_ \_ ,
 
@@ -4202,7 +4171,7 @@ del año en curso por las .
 
 Sin otro particular por el momento, reciba un cordial saludo.
 
-A T E N T A M E N T E
+ATENTAMENTE
 
 JEFE DEL DEPTO. DE "
 
@@ -4222,7 +4191,7 @@ PRESIDENTE DE LA JUNTA DE COORDINACIÓN POLÍTICA
 
 DEL H. CONGRESO DEL ESTADO
 
-P R E S E N T E .
+PRESENTE.
 
 Por medio de la presente me dirijo a usted, solicitando la baja del
 
@@ -4236,7 +4205,7 @@ documentación.
 
 Sin otro particular por el momento, reciba un cordial saludo.
 
-A T E N T A M E N T E
+ATENTAMENTE
 
 C. ^ ~-
 
@@ -4526,9 +4495,7 @@ Coordinación de
 
 de la página Web del H. Congreso.
 
-síntesis local
-
-Fin de Procedimiento COORDINACIÓN DE
+síntesis local Fin de Procedimiento COORDINACIÓN DE
 
 PROVEEDOR DIPUTADOS
 
@@ -4668,6 +4635,8 @@ DOCUMENTO 0
 
 ÁREA ÁREA ACTIVIDAD;..
 
+FORMATO
+
 13\. Archiva la documentación. Documentación
 
 Dirección de Petición, Dirección de Petición, Gestoría y Quejas Gestoría y Quejas 14. Registra de manera Informática Documentación la Gestión.
@@ -4734,7 +4703,7 @@ FIN
 
 ÁREA ACTIVIDAD DOCUMENTO 0
 
-1\. Entrega el bien mueble que se le Vale de salida Proveedor
+FORMATO 1. Entrega el bien mueble que se le Vale de salida Proveedor
 
 hizo reparación y/o mantenimiento.
 

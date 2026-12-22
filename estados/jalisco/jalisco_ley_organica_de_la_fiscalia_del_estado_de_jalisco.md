@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-09-08'
 ---
 
 # Ley Orgánica de la Fiscalía del Estado de Jalisco
@@ -886,13 +887,13 @@ ROBERTO LÓPEZ LARA
 
 (Rubrica)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27227/LXII/185
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27227/LXII/185**
 
 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 Segundo. Para las áreas de la Fiscalía del Estado que se prevén en este decreto, no se autoriza la creación de nuevas plazas ni contratación de más personal, por lo que para tal efecto se deberá llevar a cabo una reingeniería al interior de dicha dependencia.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27922/LXII/20
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27922/LXII/20**
 
 PRIMERO. El presente decreto entrará en vigor el día de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -904,7 +905,7 @@ CUARTO. La Secretaría de Igualdad Sustantiva entre Mujeres y Hombres del Gobier
 
 QUINTO. El Congreso del Estado deberá realizar, en un término de 60 días naturales, las adecuaciones suficientes para garantizar la creación y operación de la Base Estadística Estatal de Violencia Política prevista por la fracción XXXV del artículo 8 de la presente Ley.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29585/LXIII/24
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29585/LXIII/24**
 
 PRIMERO. El presente decreto entrará en vigor el día 1 de enero de 2025, previa publicación en el periódico oficial en “El Estado de Jalisco”.
 
@@ -1172,7 +1173,7 @@ DÉCIMO PRIMERO. El Titular del Poder Ejecutivo, deberá aprobar y publicar las 
 
 En el caso de la Secretaría de Seguridad y de la Fiscalía del Estado, sus reglamentos deberán prever la colaboración con la Secretaría de Inteligencia y Búsqueda, en los términos que disponga la ley.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 30123/LXIV/26
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 30123/LXIV/26**
 
 PRIMERO. El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -1201,5 +1202,3 @@ APROBACIÓN: 4 de Diciembre de 2018
 PUBLICACIÓN: 5 de Diciembre de 2018 sec. Quinquies
 
 VIGENCIA: 6 de Diciembre de 2018
-
-PAGE \\\* MERGEFORMAT 27

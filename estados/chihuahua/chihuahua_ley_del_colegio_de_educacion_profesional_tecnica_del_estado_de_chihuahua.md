@@ -3,7 +3,7 @@ title: Ley del Colegio de Educación Profesional Técnica del Estado de Chihuahu
 slug: chihuahua_ley_del_colegio_de_educacion_profesional_tecnica_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2016-10-03'
+last_reform: '2019-03-13'
 articles: 32
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/109.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -418,7 +418,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO TRIGÉSIMO TERCERO.- Se reforman los artículos 7; 8; 9, primer párrafo; 11, fracción III; 14 y 32, segundo párrafo de la Ley del Colegio de Educación Profesional Técnica del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -476,7 +476,7 @@ Publicado en el Periódico Oficial del Estado No. 21 del 13 de marzo de 2019
 
 ARTÍCULO SEGUNDO.- Se REFORMAN los artículos 7, 8, 9; 11, párrafo primero, las fracciones I, II, IV, V y VI, y su párrafo segundo; 32, párrafo segundo; se ADICIONA al artículo 11, un párrafo tercero; y se DEROGA del artículo 11, primer párrafo, la fracción III; todos de la Ley del Colegio de Educación Profesional Técnica del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -512,6 +512,6 @@ CAPÍTULO SÉPTIMO DE LA EXTINCIÓN DEL ORGANISMO | DEL 31 AL 32
 
 TRANSITORIOS | DEL PRIMERO AL CUARTO
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0032/2018 I P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0032/2018 I P.O. | PRIMERO Y SEGUNDO**

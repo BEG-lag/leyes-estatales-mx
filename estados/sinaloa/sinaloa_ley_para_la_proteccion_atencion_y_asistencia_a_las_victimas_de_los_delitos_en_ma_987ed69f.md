@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-01-20'
 ---
 
 # Ley para la Protección, Atención y Asistencia a las Víctimas de los Delitos en Materia de Trata de Personas
@@ -714,7 +715,7 @@ La Secretaria de Desarrollo Social El Secretario de Salud
 
 ROSA ELENA MILLÁN BUENO ALFREDO ROMÁN MESSINA
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, ADICIONES O DEROGACIONES
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, ADICIONES O DEROGACIONES**
 
 (Decreto No. 3, publicado en el P.O. No. 131, Primera Sección, del 29 de octubre de 2021). NOTA: Las reformas inherentes a la presente Ley se encuentran contenidas en el Artículo Quinto de Contenido.
 

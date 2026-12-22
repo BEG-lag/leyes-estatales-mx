@@ -3,13 +3,15 @@ title: Ley que Crea la Procuraduria Ambiental del Estado de Sonora
 slug: sonora_ley_que_crea_la_procuraduria_ambiental_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2016-08-16'
+last_reform: '2016-08-08'
 articles: 22
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/60ICmTWwS6Al8kuqsEeWFLXlBUHudj_d.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2016-08-16'
 ---
 
 # Ley que Crea la Procuraduria Ambiental del Estado de Sonora
@@ -280,7 +282,7 @@ ARTÍCULO SEXTO.- El Reglamento Interior de la Procuraduría deberá ser expedid
 
 ARTÍCULO SÉPTIMO.- En todo caso, la Procuraduría no podrá iniciar sus funciones sino hasta en tanto la Secretaría de la Contraloría General designe al o los organismos de control y vigilancia correspondientes.
 
-TRANSITORIO DEL DECRETO 76
+**TRANSITORIO DEL DECRETO 76**
 
 ARTÍCULO ÚNICO. - El presente Decreto entrará en vigor al siguiente día de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -290,7 +292,7 @@ LEY 165, B. O. 37, sección II, de fecha 7 de noviembre de 2011.
 
 DECRETO No. 76; B. O. No. 11, sección II, de fecha 08 de agosto de 2016, que reforma la fracción I del artículo 6.
 
-I N D I C E
+INDICE
 
 LEY QUE CREA LA PROCURADURÍA AMBIENTAL DEL ESTADO DE SONORA……….…5
 
@@ -324,4 +326,4 @@ CAPÍTULO VII…………………………………………………………�
 
 DEL RÉGIMEN LABORAL…………………………………………………………………………...11
 
-T R A N S I T O R I O S………………………………………………………………………………11
+TRANSITORIO S………………………………………………………………………………11

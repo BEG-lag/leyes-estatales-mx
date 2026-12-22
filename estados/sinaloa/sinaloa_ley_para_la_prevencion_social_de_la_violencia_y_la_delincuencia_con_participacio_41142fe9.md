@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2015-01-16'
 ---
 
 # Ley para la Prevención Social de la Violencia y la Delincuencia, con Participación Ciudadana

@@ -8,11 +8,31 @@ articles: 138
 source: https://www.congresocdmx.gob.mx/archivo-0f196ec439d71c3ff5a57ffd1b85a720a8f71c8e.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2024-03-15'
+pending_reforms:
+- published: '2025-10-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-10-25'
+  articles:
+  - '3'
+  - '7'
+  - 33 Bis
+  - '37'
+- published: '2026-07-22'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-23'
+  articles:
+  - '59'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 22-07-2026 que este texto no incluye.
 ---
 
 # Ley de Desarrollo Urbano del Distrito Federal
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 1.
 
@@ -136,9 +156,9 @@ XXXIX. Zona Conurbada: la parte del territorio de la Ciudad con una continuidad 
 
 XL. Zona Metropolitana: ámbito inmediato de influencia socioeconómica y físico-espacial de la zona urbana del Valle de México; integrada por las 16 demarcaciones territoriales del Distrito Federal y los municipios correspondientes del Estado de México y del Estado de Hidalgo.
 
-T Í T U L O S E G U N D O D E L A C O M P E T E N C I A
+### TÍTULO SEGUNDO · DE LA COMPETENCIA
 
-C A P Í T U L O P R I M E R O D E L A S A U T O R I D A D E S E N M A T E R I A D E D E S A R R O L L O U R B A N O
+#### CAPÍTULO PRIMERO · DE LAS AUTORIDADES EN MATERIA DE DESARROLLO URBANO
 
 ###### Artículo 4.
 
@@ -308,9 +328,7 @@ VIII. Informar a la Secretaría sobre acciones u omisiones de los Directores Res
 
 IX. Las demás que le otorguen esta Ley y otros ordenamientos aplicables.
 
-C A P Í T U L O S E G U N D O
-
-D E L R E G I S T R O D E P L A N E S Y P R O G R A M A S D E D E S A R R O L L O U R B A N O
+#### CAPÍTULO SEGUNDO · DEL REGISTRO DE PLANES Y PROGRAMAS DE DESARROLLO URBANO
 
 ###### Artículo 9.
 
@@ -356,7 +374,7 @@ Los registradores y certificadores serán designados mediante concurso de selecc
 
 Los registradores y certificadores serán sujetos de responsabilidad patrimonial por acciones u omisiones relacionadas con el Registro, que vulneren los derechos de particulares, en los términos que dispongan las normas aplicables.
 
-C A P Í T U L O T E R C E R O D E L O S Ó R G A N O S A U X I L I A R E S D E L D E S A R R O L L O U R B A N O
+#### CAPÍTULO TERCERO · DE LOS ÓRGANOS AUXILIARES DEL DESARROLLO URBANO
 
 ###### Artículo 16.
 
@@ -586,9 +604,9 @@ La Comisión de Límites del Distrito Federal es el órgano que tiene a su cargo
 
 La integración y funciones de los órganos auxiliares del desarrollo urbano, se regirán por las disposiciones de esta Ley y su reglamento.
 
-T Í T U L O T E R C E R O D E L A P L A N E A C I Ó N D E L D E S A R R O L L O U R B A N O
+### TÍTULO TERCERO · DE LA PLANEACIÓN DEL DESARROLLO URBANO
 
-C A P Í T U L O P R I M E R O D I S P O S I C I O N E S G E N E R A L E S
+#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 ###### Artículo 28.
 
@@ -612,9 +630,7 @@ El Sistema de Información y Evaluación del Desarrollo Urbano que integre y ope
 
 El Consejo Consultivo de Desarrollo Urbano de la Ciudad de México tendrá en cualquier tiempo libre acceso al Sistema al que se refiere el párrafo anterior, ya sea por vía electrónica si el Sistema fuera virtual, o previa solicitud a la Secretaría, si el Sistema se conformara de documentos impresos. En todo caso, la Secretaría deberá facilitarle al Consejo Consultivo la información que requiera del Sistema.
 
-C A P Í T U L O S E G U N D O
-
-D E L O S I N S T R U M E N T O S D E P L A N E A C I Ó N Y O R D E N A M I E N T O D E L D E S A R R O L L O U R B A N O
+#### CAPÍTULO SEGUNDO · DE LOS INSTRUMENTOS DE PLANEACIÓN Y ORDENAMIENTO DEL DESARROLLO URBANO
 
 ###### Artículo 33.
 
@@ -642,7 +658,7 @@ III. Establecer usos del suelo, número de niveles, porcentaje de área libre y 
 
 IV. En general, modificar el contenido de los Programas, contravenir sus disposiciones u omitir la observancia de los mismos.
 
-C A P Í T U L O T E R C E R O D E L O S P R O G R A M A S
+#### CAPÍTULO TERCERO · DE LOS PROGRAMAS
 
 ###### Artículo 34.
 
@@ -1030,7 +1046,7 @@ XII. La representación de dos expertos en el tema que pueden ser académicos, g
 
 El Comité sesionará de manera ordinaria por lo menos una vez al mes, y de manera extraordinaria las veces que sean necesarias para dictaminar en tiempo y forma las solicitudes que se presenten. A las sesiones se podrá invitar a representantes de la iniciativa privada relacionados con el asunto a tratar.
 
-C A P Í T U L O Q U I N T O D E L A S N O R M A S D E O R D E N A C I Ó N
+#### CAPÍTULO QUINTO · DE LAS NORMAS DE ORDENACIÓN
 
 ###### Artículo 47.
 
@@ -1160,9 +1176,9 @@ En términos de lo antes previsto serán señalados como responsables: el propie
 
 La Secretaría independientemente de las sanciones administrativas que resulten procedentes y se impongan por las violaciones a los preceptos de esta Ley, derivadas de la construcción de una edificación que incumpla con lo establecido por la Norma para Impulsar y Facilitar la Construcción de Vivienda para los Trabajadores Derechohabientes de los Organismos de Vivienda, deberá también presentar la denuncia penal correspondiente y solicitar al Registro Público de la Propiedad y de Comercio la custodia de los folios reales del inmueble.
 
-T Í T U L O C U A R T O D E L O R D E N A M I E N T O T E R R I T O R I A L
+### TÍTULO CUARTO · DEL ORDENAMIENTO TERRITORIAL
 
-C A P Í T U L O P R I M E R O D I S P O S I C I O N E S G E N E R A L E S
+#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 ###### Artículo 48.
 
@@ -1172,7 +1188,7 @@ El ordenamiento territorial comprende el conjunto de disposiciones que tienen po
 
 Para coordinar las acciones en materia de reservas territoriales para el desarrollo urbano y vivienda, la Administración Pública determinará la constitución de reservas territoriales, considerando preferentemente los terrenos urbanos sin construcción y los que sean adecuados para utilizarse como receptores en acciones de reciclamiento.
 
-C A P Í T U L O S E G U N D O D E L S U E L O Y D E L A Z O N I F I C A C I Ó N
+#### CAPÍTULO SEGUNDO · DEL SUELO Y DE LA ZONIFICACIÓN
 
 ###### Artículo 50.
 
@@ -1224,7 +1240,9 @@ Las acciones sobre la zonificación quedarán determinadas en los Programas corr
 
 La zonificación determinará los usos, destinos y reservas de suelo para las diversas zonas, así como la especificación de aquellos usos sujetos a dictamen de impacto urbano.
 
-Los usos del suelo se clasificarán en el reglamento y se reproducirán a detalle en los Programas respectivos. C A P Í T U L O T E R C E R O D E L A S C O N S T R U C C I O N E S Y D E L E Q U I P A M I E N T O U R B A N O
+Los usos del suelo se clasificarán en el reglamento y se reproducirán a detalle en los Programas respectivos.
+
+#### CAPÍTULO TERCERO · DE LAS CONSTRUCCIONES Y DEL EQUIPAMIENTO URBANO
 
 ###### Artículo 52.
 
@@ -1242,7 +1260,7 @@ Asimismo, se deberá recolectar y transportar los residuos generados por las obr
 
 La regulación del equipamiento urbano se referirá al conjunto de inmuebles, así como de las instalaciones, construcciones y mobiliario, utilizados para prestar a la población los servicios urbanos y desarrollar las actividades económicas y sociales.
 
-C A P Í T U L O C U A R T O D E L A V A L I D A C I Ó N T É C N I C A D E L A S C O N S T R U C C I O N E S
+#### CAPÍTULO CUARTO · DE LA VALIDACIÓN TÉCNICA DE LAS CONSTRUCCIONES
 
 ###### Artículo 54.
 
@@ -1256,7 +1274,7 @@ Los requisitos y procedimientos para obtener la calidad de Directores Responsabl
 
 La evaluación, admisión y supervisión de los Directores Responsables de Obra y de los Corresponsables quedará a cargo de la Comisión de Admisión de Directores Responsables de Obra y Corresponsables, el cual funcionará de conformidad con el reglamento.
 
-C A P Í T U L O Q U I N T O D E L A V Í A P Ú B L I C A Y L A I N F R A E S T R U C T U R A U R B A N A
+#### CAPÍTULO QUINTO · DE LA VÍA PÚBLICA Y LA INFRAESTRUCTURA URBANA
 
 ###### Artículo 55.
 
@@ -1300,7 +1318,7 @@ Para la instalación y uso de la infraestructura, su mantenimiento o el retiro d
 
 Sólo mediante convenio en el que, según sea el caso, se fije el tiempo necesario, se expresen las razones o finalidad de la medida, la oportunidad en que en su caso se hará la devolución y el estado en el que los bienes deban ser devueltos, la autoridad podrá ocupar parcial o totalmente, en forma temporal, los predios o los bienes de propiedad particular necesarios para la ejecución de las obras o propósitos calificados de utilidad o de interés públicos. Toda modalidad, limitación o restricción del dominio, cuando la causa fundada sea la utilidad o el interés públicos, se transmitirán o resolverán con apego a las disposiciones constitucionales y legales aplicables.
 
-C A P Í T U L O S E X T O D E L A F U S I Ó N , S U B D I V I S I Ó N Y R E L O T I F I C A C I Ó N D E P R E D I O S
+#### CAPÍTULO SEXTO · DE LA FUSIÓN, SUBDIVISIÓN Y RELOTIFICACIÓN DE PREDIOS
 
 ###### Artículo 61.
 
@@ -1350,9 +1368,7 @@ Los avalúos se solicitarán al área competente.
 
 Cuando se trate de licencia de subdivisión, previamente a su expedición, el interesado deberá cumplir con lo señalado en este artículo; si se trata de construcciones que requieran de dictamen de impacto urbano, previamente a la autorización de uso y ocupación, el interesado deberá cumplir con lo señalado en este artículo.
 
-C A P Í T U L O S É P T I M O
-
-D E L P A T R I M O N I O C U L T U R A L U R B A N O
+#### CAPÍTULO SÉPTIMO · DEL PATRIMONIO CULTURAL URBANO
 
 ###### Artículo 65.
 
@@ -1372,9 +1388,7 @@ Se otorgará un estímulo fiscal a los propietarios de inmuebles con valor patri
 
 El estímulo fiscal será equivalente al cien por ciento del impuesto predial, y podrá ser aplicado durante el año fiscal o años fiscales en los que se lleven al cabo las acciones de restauración.
 
-C A P Í T U L O O C T A V O
-
-D E L O R D E N A M I E N T O D E L P A I S A J E U R B A N O
+#### CAPÍTULO OCTAVO · DEL ORDENAMIENTO DEL PAISAJE URBANO
 
 ###### Artículo 68.
 
@@ -1420,9 +1434,9 @@ El dictamen al que se refiere este artículo deberá ser emitido en un plazo no 
 
 *Reforma publicada en la GOCDMX el 28 de marzo de 2023*
 
-T Í T U L O Q U I N T O D E L A E J E C U C I Ó N D E L O S I N S T R U M E N T O S D E P L A N E A C I Ó N
+### TÍTULO QUINTO · DE LA EJECUCIÓN DE LOS INSTRUMENTOS DE PLANEACIÓN
 
-C A P Í T U L O P R I M E R O D E L O S P O L Í G O N O S D E A C T U A C I Ó N
+#### CAPÍTULO PRIMERO · DE LOS POLÍGONOS DE ACTUACIÓN
 
 ###### Artículo 76.
 
@@ -1436,7 +1450,7 @@ I. Por un predio o dos o más predios colindantes, en cuyo caso será necesario 
 
 II. Por dos o más predios no colindantes, en cuyo caso deberán ser autorizados por la Secretaría, por medio de un dictamen.
 
-C A P Í T U L O S E G U N D O D E L O S S I S T E M A S D E A C T U A C I Ó N
+#### CAPÍTULO SEGUNDO · DE LOS SISTEMAS DE ACTUACIÓN
 
 ###### Artículo 77.
 
@@ -1464,7 +1478,7 @@ La transmisión a la Administración Pública de los terrenos destinados a equip
 
 Para la ejecución de acciones mediante el sistema de actuación por cooperación, en que los propietarios, los poseedores a título de dueño y la Administración Pública participen conjuntamente, se podrá optar por las modalidades que establezca el reglamento.
 
-C A P Í T U L O T E R C E R O D E L A T R A N S F E R E N C I A D E P O T E N C I A L I D A D
+#### CAPÍTULO TERCERO · DE LA TRANSFERENCIA DE POTENCIALIDAD
 
 ###### Artículo 82.
 
@@ -1494,9 +1508,7 @@ La Secretaría autorizará y supervisará dichas operaciones, mediante una resol
 
 Las operaciones de transferencias que celebren los particulares sólo podrán realizarse de acuerdo a las disposiciones de esta Ley, el reglamento y los programas vigentes.
 
-C A P Í T U L O C U A R T O
-
-D E L O S E S T Í M U L O S A L A E J E C U C I Ó N D E L O S I N S T R U M E N T O S D E P L A N E A C I Ó N
+#### CAPÍTULO CUARTO · DE LOS ESTÍMULOS A LA EJECUCIÓN DE LOS INSTRUMENTOS DE PLANEACIÓN
 
 ###### Artículo 86.
 
@@ -1504,11 +1516,9 @@ La Secretaría promoverá, conjuntamente con la Secretaría de Finanzas, el otor
 
 La Secretaría, además de los estímulos previstos en el párrafo anterior, podrá promover por sí o con otras instancias otro tipo de estímulos para el cumplimiento de los instrumentos de planeación del desarrollo urbano.
 
-T Í T U L O S E X T O
+### TÍTULO SEXTO · DE LOS ACTOS ADMINISTRATIVOS EN MATERIA DE DESARROLLO URBANO
 
-D E L O S A C T O S A D M I N I S T R A T I V O S E N M A T E R I A D E D E S A R R O L L O U R B A N O
-
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 87.
 
@@ -1666,9 +1676,9 @@ XI. Transcurrido el plazo de publicitación sin que haya mediado manifestaciones
 
 XII. En caso de que se considere fundada la manifestación de inconformidad, cuando el proyecto no cumpla con las disposiciones legales aplicables, o contravenga lo establecido en la presente Ley, no procederá la entrega de Constancia de Publicitación Vecinal, por lo que el proyecto deberá ajustarse a la normatividad aplicable en materia de desarrollo urbano y de volverse a intentar su aprobación requerirá nuevamente la consulta para la obtención de la constancia de publicitación.
 
-T Í T U L O S É P T I M O D E L A S M E D I D A S D E S E G U R I D A D Y D E L A S S A N C I O N E S
+### TÍTULO SÉPTIMO · DE LAS MEDIDAS DE SEGURIDAD Y DE LAS SANCIONES
 
-C A P Í T U L O P R I M E R O D E L A S M E D I D A S D E S E G U R I D A D
+#### CAPÍTULO PRIMERO · DE LAS MEDIDAS DE SEGURIDAD
 
 ###### Artículo 95.
 
@@ -1692,7 +1702,7 @@ Las medidas de seguridad serán ordenadas por las autoridades competentes del Di
 
 También podrán ordenar la custodia del folio real del predio, relacionado con desarrollo urbano, construcciones, inmuebles u ordenamiento territorial, para evitar la inscripción de actos que impidan la ejecución de la resolución del fondo del asunto.
 
-C A P Í T U L O S E G U N D O D E L A S S A N C I O N E S
+#### CAPÍTULO SEGUNDO · DE LAS SANCIONES
 
 ###### Artículo 96.
 
@@ -1802,9 +1812,9 @@ II. Las condiciones económicas del infractor; y
 
 III. La reincidencia.
 
-T Í T U L O O C T A V O D E L O S M E D I O S D E I M P U G N A C I Ó N
+### TÍTULO OCTAVO · DE LOS MEDIOS DE IMPUGNACIÓN
 
-C A P I T U L O Ú N I C O
+#### CAPITULO ÚNICO
 
 ###### Artículo 105.
 
@@ -1816,9 +1826,9 @@ La acción pública es el instrumento jurídico por medio del cual el Tribunal, 
 
 Para dar trámite a la acción pública se deberá estar conforme a lo dispuesto en el título XVI de la Ley Orgánica del Tribunal de lo Contencioso Administrativo del Distrito Federal.
 
-T Í T U L O N O V E N O D E L O S D E L I T O S C O N T R A L A R E G U L A C I Ó N U R B A N A
+### TÍTULO NOVENO · DE LOS DELITOS CONTRA LA REGULACIÓN URBANA
 
-C A P I T U L O Ú N I C O
+#### CAPITULO ÚNICO
 
 ###### Artículo 107.
 
@@ -1882,7 +1892,7 @@ SEGUNDO.- El presente Decreto entrará en vigor al día siguiente de su publicac
 
 TERCERO.- Publíquese en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN Y REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 6 DE SEPTIEMBRE DE 2013.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN Y REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 6 DE SEPTIEMBRE DE 2013.**
 
 PRIMERO. Túrnese el presente Decreto al Jefe de Gobierno para efectos de su promulgación y debido cumplimiento.
 
@@ -1890,13 +1900,13 @@ SEGUNDO. El presente Decreto entrara en vigor al día siguiente de su publicaci�
 
 TERCERO. Los trámites ingresados y en proceso de modificación se sujetaran al procedimiento vigente al momento de inicio del trámite administrativo.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY REGISTRAL PARA EL DISTRITO FEDERAL, DE LA LEY ORGÁNICA DEL TRIBUNAL DE LO CONTENCIOSO ADMINISTRATIVO DEL DISTRITO FEDERAL, DE LA LEY DEL INSTITUTO DE VERIFICACIÓN ADMINISTRATIVA DEL DISTRITO FEDERAL, DE LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL Y DE LA LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 10 DE ENERO DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY REGISTRAL PARA EL DISTRITO FEDERAL, DE LA LEY ORGÁNICA DEL TRIBUNAL DE LO CONTENCIOSO ADMINISTRATIVO DEL DISTRITO FEDERAL, DE LA LEY DEL INSTITUTO DE VERIFICACIÓN ADMINISTRATIVA DEL DISTRITO FEDERAL, DE LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL Y DE LA LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 10 DE ENERO DE 2014.**
 
 ARTÍCULO PRIMERO. Publíquese en la Gaceta Oficial del Distrito Federal.
 
 ARTÍCULO SEGUNDO. El presente Decreto entrará en vigor al día siguiente de su publicación.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADOS EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADOS EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal.
 
@@ -1906,7 +1916,7 @@ TERCERO.- Las reformas contenidas en el presente decreto no se aplicarán de man
 
 CUARTO.- Las referencias que se hagan del salario mínimo en las normas locales vigentes, incluso en aquellas pendientes de publicar o de entrar en vigor, se entenderán hechas a la Unidad de Cuenta de la Ciudad de México, a partir de la entrada en vigor del presente Decreto.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES A LA LEY DE AGUAS DEL DISTRITO FEDERAL; A LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL; A LA LEY DE SALUD DEL DISTRITO FEDERAL Y A LA LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 23 DE MARZO DE 2015.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES A LA LEY DE AGUAS DEL DISTRITO FEDERAL; A LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL; A LA LEY DE SALUD DEL DISTRITO FEDERAL Y A LA LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 23 DE MARZO DE 2015.**
 
 PRIMERO.- Remítase al Jefe de Gobierno del Distrito Federal para su debida promulgación y publicación en la Gaceta Oficial del Distrito Federal y para su mayor difusión, en el Diario Oficial de la Federación.
 
@@ -1916,7 +1926,7 @@ TERCERO.- Los titulares y/o administradores de las plazas comerciales a que se r
 
 CUARTO.- La presente reforma entrará en vigor, al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 92 DE LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 24 DE MARZO DE 2015.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 92 DE LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 24 DE MARZO DE 2015.**
 
 PRIMERO.- Remítase al Jefe de Gobierno del Distrito Federal para su publicación en el diario oficial del Distrito Federal para su debida observancia y aplicación.
 
@@ -1924,7 +1934,7 @@ SEGUNDO.- El Jefe de Gobierno del Distrito Federal, en uso de su facultad reglam
 
 TERCERO.- La Secretaría de Desarrollo Urbano y Vivienda deberá instrumentar la expedición de Certificados Únicos de Zonificación de Uso del Suelo Digitales, en un plazo de 365 días, para lo cual se le deberá de asignar los recursos necesarios para su implementación.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA EL ARTÍCULO 67 BIS A LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 6 DE OCTUBRE DE 2016.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA EL ARTÍCULO 67 BIS A LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 6 DE OCTUBRE DE 2016.**
 
 PRIMERO.- Los diputados de la Asamblea Legislativa del Distrito Federal, presentarán ante el Pleno, en un plazo máximo de 90 días, una iniciativa de decreto por el que se reforma el Código Fiscal para el Distrito Federal con objeto de armonizar, en lo conducente, las disposiciones adicionadas mediante el presente decreto.
 
@@ -1932,7 +1942,7 @@ SEGUNDO: El presente decreto entrará en vigor el mismo día en que lo haga, a s
 
 TERCERO: Publíquese en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO QUE CONTIENE LAS OBSERVACIONES AL DIVERSO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 16 DE MARZO DE 2017.
+**TRANSITORIOS DEL DECRETO QUE CONTIENE LAS OBSERVACIONES AL DIVERSO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 16 DE MARZO DE 2017.**
 
 PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -1942,7 +1952,7 @@ TERCERO. Las Comisiones de Regulación Especial: para Álvaro Obregón; para Gus
 
 CUARTO. Remítase el presente Decreto al Jefe de Gobierno del Distrito Federal, para su respectiva promulgación, refrendo y publicación en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO QUE CONTIENE LAS OBSERVACIONES AL DIVERSO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 23 DE MARZO DE 2017.
+**TRANSITORIOS DEL DECRETO QUE CONTIENE LAS OBSERVACIONES AL DIVERSO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 23 DE MARZO DE 2017.**
 
 PRIMERO.- Publíquese el presente Decreto en la Gaceta Oficial de la Ciudad de México, y para su mayor difusión publíquese en el Diario Oficial de la Federación.
 
@@ -1952,13 +1962,15 @@ TERCERO.- Todas las disposiciones legales que contravengan esta reforma, se enti
 
 CUARTO.- El Jefe de Gobierno tendrá ciento treinta días hábiles a partir de la entrada en vigor del presente decreto, para realizar las adecuaciones necesarias al Reglamento de Construcciones del Distrito Federal y demás ordenamientos vinculados.
 
-TRANSITORIOS DEL DECRETO QUE CONTIENE LAS OBSERVACIONES AL DIVERSO POR EL QUE SE REFORMAN,
+**TRANSITORIOS DEL DECRETO QUE CONTIENE LAS OBSERVACIONES AL DIVERSO POR EL QUE SE REFORMAN,**
 
-*ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DEL TRIBUNAL DE LO CONTENCIOSO ADMINISTRATIVO DEL DISTRITO FEDERAL Y DE LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 24 DE MARZO DE PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en la Gaceta Oficial de la Ciudad de México.*
+*ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DEL TRIBUNAL DE LO CONTENCIOSO ADMINISTRATIVO DEL DISTRITO FEDERAL Y DE LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 24 DE MARZO DE 2017.*
+
+PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en la Gaceta Oficial de la Ciudad de México.
 
 SEGUNDO. Remítase el presente Decreto al Jefe de Gobierno de la Ciudad de México, para su respectiva promulgación, refrendo y publicación en la Gaceta Oficial de la Ciudad de México.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES A LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 25 DE ABRIL DE 2017.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES A LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 25 DE ABRIL DE 2017.**
 
 PRIMERO. Hasta que no se actualice la Norma Técnica Complementaria para el Proyecto arquitectónico del Reglamento de Construcciones del distrito Federal, en materia de cajones de estacionamiento, las viviendas que se construyan bajo la NORMA PARA IMPULSAR Y FACILITAR LA CONSTRUCCIÓN DE VIVIENDA PARA LOS TRABAJADORES DERECHOHABIENTES DE LOS ORGANISMOS NACIONALES DE VIVIENDA EN SUELO URBANO deberán cumplir máximo con el 30% de los cajones de estacionamiento que dicha norma señala.
 
@@ -1974,7 +1986,7 @@ SEXTO. La Secretaría de Desarrollo Urbano y Vivienda de la Ciudad de México, t
 
 SÉPTIMO. Remítase el presente Decreto al Jefe de Gobierno, para su respectiva promulgación, refrendo y publicación en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO QUE CONTIENE LAS OBSERVACIONES AL DIVERSO POR EL QUE SE REFORMAN,
+**TRANSITORIOS DEL DECRETO QUE CONTIENE LAS OBSERVACIONES AL DIVERSO POR EL QUE SE REFORMAN,**
 
 *ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL Y DE LA LEY ORGÁNICA DE LA ASAMBLEA LEGISLATIVA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 5 DE MAYO DE 2017.*
 
@@ -1992,7 +2004,7 @@ SEXTO. En tanto se instale el Consejo Consultivo de Desarrollo Urbano de la Ciud
 
 SÉPTIMO. Remítase el presente Decreto al Jefe de Gobierno, para su respectiva promulgación, refrendo y publicación en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DEL SISTEMA DE PROTECCIÓN CIVIL DEL DISTRITO FEDERAL Y DE LA LEY DE DESARROLLO URBANO PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 22 DE MARZO DE 2018.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DEL SISTEMA DE PROTECCIÓN CIVIL DEL DISTRITO FEDERAL Y DE LA LEY DE DESARROLLO URBANO PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 22 DE MARZO DE 2018.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial de la Ciudad de México y para su mayor difusión en el Diario Oficial de la Federación.
 
@@ -2004,7 +2016,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los diecinueve días del mes de febrero del año dos mil dieciocho.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, FELIPE DE JESÚS GUTIÉRREZ GUTIÉRREZ.- FIRMA.- EL SECRETARIO DE PROTECCIÓN CIVIL, FAUSTO LUGO GARCÍA.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMAN LA FRACCIÓN IV DEL ARTÍCULO 24 QUATER; PRIMER PÁRRAFO Y FRACCIÓN X DEL ARTÍCULO 24 QUINQUIES, DE LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 20 DE AGOSTO DE 2021.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMAN LA FRACCIÓN IV DEL ARTÍCULO 24 QUATER; PRIMER PÁRRAFO Y FRACCIÓN X DEL ARTÍCULO 24 QUINQUIES, DE LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 20 DE AGOSTO DE 2021.**
 
 PRIMERO. – Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2032,7 +2044,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los treinta días de
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los treinta y un días del mes de agosto del año dos mil veintiuno.-LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, CARLOS ALBERTO ULLOA PÉREZ.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, NÉSTOR VARGAS SOLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA EL ARTÍCULO 75 BIS A LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 28 DE MARZO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA EL ARTÍCULO 75 BIS A LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 28 DE MARZO DE 2023.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2046,7 +2058,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintisiete día
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintiocho días del mes de marzo del año dos mil veintitrés.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, CARLOS ALBERTO ULLOA PÉREZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 94 BIS; SE ADICIONA LA FRACCIÓN XXI BIS AL ARTÍCULO 3 Y LA FRACCIÓN XXXVI BIS AL ARTÍCULO 7, TODOS DE LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL , PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 15 DE MAYO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 94 BIS; SE ADICIONA LA FRACCIÓN XXI BIS AL ARTÍCULO 3 Y LA FRACCIÓN XXXVI BIS AL ARTÍCULO 7, TODOS DE LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL , PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 15 DE MAYO DE 2023.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2064,7 +2076,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los dos días del me
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los doce días del mes de mayo del año dos mil veintitrés.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, CARLOS ALBERTO ULLOA PÉREZ.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UN SEGUNDO PÁRRAFO Y UN TERCER PÁRRAFO AL ARTÍCULO 52 A LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL Y SE ADICIONA UN SEGUNDO PÁRRAFO Y UN TERCER PÁRRAFO, RECORRIENDO EN SU ORDEN EL SUBSECUENTE, AL ARTÍCULO 18 DE LA LEY DE OBRAS PÚBLICAS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 15 DE MARZO DE 2024.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UN SEGUNDO PÁRRAFO Y UN TERCER PÁRRAFO AL ARTÍCULO 52 A LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL Y SE ADICIONA UN SEGUNDO PÁRRAFO Y UN TERCER PÁRRAFO, RECORRIENDO EN SU ORDEN EL SUBSECUENTE, AL ARTÍCULO 18 DE LA LEY DE OBRAS PÚBLICAS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 15 DE MARZO DE 2024.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

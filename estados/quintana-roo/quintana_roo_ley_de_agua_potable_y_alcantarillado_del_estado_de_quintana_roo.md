@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-05-28'
 numbering_gaps:
   missing: 2
   duplicated: 0
@@ -193,7 +194,7 @@ Antes de iniciar el procedimiento administrativo de ejecución y se apliquen las
 
 *Fracción reformada POE 09-04-1996*
 
-VII.- Antes de iniciar el procedimiento administrativo de ejecución y se apliquen las medidas establecidas por esta Ley, la Dirección General del organismo considerará las posibilidades de pago de los usuarios de consumo doméstico que tengan adeudos hasta de dieciocho mensualidades, para celebrar convenios de pago, en los términos que señale el Reglamento respectivo.
+VII.- Antes de iniciar el procedimiento administrativo de ejecución y se apliquen las medidas establecidas por esta Ley, la Dirección General del organismo considerará las posibilidades de pago de los usuarios de consumo doméstico que tengan adeudos hasta de dieciocho mensualidades, para celebrar convenios de pago, en los términos que señale el Reglamento respectivo.
 
 *Fracción reformada POE 15-06-2017*
 
@@ -735,7 +736,7 @@ Cuando existían fugas visibles en las tuberías de conexión a las tomas domici
 
 ###### ARTICULO 68.
 
-Los servicios de agua potable y alcantarillado se cobrarán a los usuarios con base a las cuotas y tarifas que sean aprobadas y expedidas por la Legislatura del Estado, de conformidad con esta Ley, las que serán diferenciales en razón del consumo y uso autorizado observando lo dispuesto en el presente Capítulo y en la Ley de Cuotas y Tarifas para los Servicios Públicos de Agua Potable, Alcantarillado, Tratamiento y Disposición de Aguas Residuales del Estado
+Los servicios de agua potable y alcantarillado se cobrarán a los usuarios con base a las cuotas y tarifas que sean aprobadas y expedidas por la Legislatura del Estado, de conformidad con esta Ley, las que serán diferenciales en razón del consumo y uso autorizado observando lo dispuesto en el presente Capítulo y en la Ley de Cuotas y Tarifas para los Servicios Públicos de Agua Potable, Alcantarillado, Tratamiento y Disposición de Aguas Residuales del Estado de Quintana Roo.
 
 *Artículo reformado POE 31-12-1992, 30-09-2008*
 
@@ -1303,7 +1304,7 @@ Diputado Presidente: Diputado Secretario:
 
 Candido Solis Torres. Mario E. Chuc Aguilar. DECRETO 162 DE LA VII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 09 DE ABRIL DE 1996.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -1419,7 +1420,7 @@ ARTICULO UNICO.- Se reforman los Artículos 13, 19 en sus Decreto No. 162 fracci
 
 Decreto No. 039 ARTÍCULO ÚNICO.- Se reforman los artículos 6º, 12, 18, 24, 25, 26, 30 de septiembre de 2008 XII Legislatura 30, 68, 71, 72, 74 y 105 bis; y se deroga la fracción VI del artículo 26.
 
-ARTÍCULO ÚNICO. Se reforman: el artículo 15, la fracción II y III del artículo 24, el primer párrafo del artículo 25, el primer párrafo del artículo 30, la denominación del Capítulo V para quedar como “De la Verificación, del Medidor y Pago de Servicios”, la denominación de la Decreto No. 394 Sección Primera del Capítulo V para quedar como “De la 05 de abril de 2016 XIV Legislatura Verificación”, el artículo 83, el primer párrafo del artículo 84, el primer párrafo del artículo 85, el artículo 90, 91, el primer párrafo del artículo 92, la denominación de la Sección Segunda del Capítulo V para quedar como “Del Medidor” y el artículo 114; Se derogan: los artículos 86, 87, 88, 89, 115, 116, 117 y 118.
+ARTÍCULO ÚNICO. Se reforman: el artículo 15, la fracción II y III del artículo 24, el primer párrafo del artículo 25, el primer párrafo del artículo 30, la denominación del Capítulo V para quedar como “De la Verificación, del Medidor y Pago de Servicios”, la denominación de la Decreto No. 394 Sección Primera del Capítulo V para quedar como “De la 05 de abril de 2016 XIV Legislatura Verificación”, el artículo 83, el primer párrafo del artículo 84, el primer párrafo del artículo 85, el artículo 90, 91, el primer párrafo del artículo 92, la denominación de la Sección Segunda del Capítulo V para quedar como “Del Medidor” y el artículo 114; Se derogan: los artículos 86, 87, 88, 89, 115, 116, 117 y 118.
 
 ÚNICO: Se reforman: la fracción VII del artículo 19; la fracción VI del Decreto No. 079 artículo 34; el artículo 81; y la fracción I del artículo 105 bis. Se 15 de junio de 2017 XV Legislatura adiciona: la fracción XXIV del artículo 33 recorriendo en su orden la última fracción.
 

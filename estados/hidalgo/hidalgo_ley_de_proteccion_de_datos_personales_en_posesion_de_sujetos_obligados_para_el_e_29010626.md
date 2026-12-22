@@ -3,13 +3,14 @@ title: Ley de Protección de Datos Personales en Posesión de Sujetos Obligados 
 slug: hidalgo_ley_de_proteccion_de_datos_personales_en_posesion_de_sujetos_obligados_para_el_e_29010626
 kind: ley
 jurisdiction: Hidalgo
-last_reform: '2017-07-24'
+last_reform: '2026-10-06'
 articles: 131
 source: https://www.congreso-hidalgo.gob.mx/biblioteca_legislativa/leyes_cintillo/Ley%20de%20Proteccion%20de%20Datos%20Personales%20en%20posesion%20de%20sujetos%20obligados.docx
 publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2017-07-24'
 ---
 
 # Ley de Protección de Datos Personales en Posesión de Sujetos Obligados para el Estado de Hidalgo

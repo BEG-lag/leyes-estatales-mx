@@ -3,7 +3,7 @@ title: Ley que Regula los Fideicomisos con Participación Estatal
 slug: oaxaca_ley_que_regula_los_fideicomisos_con_participacion_estatal
 kind: ley
 jurisdiction: Oaxaca
-last_reform: '2016-12-31'
+last_reform: '2005-04-16'
 articles: 14
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_que_Regula_los_Fideicomisos_con_Participacion_Estatal.pdf
 publisher: H. Congreso del Estado de Oaxaca

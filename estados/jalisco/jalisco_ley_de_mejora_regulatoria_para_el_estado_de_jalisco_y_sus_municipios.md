@@ -8,9 +8,10 @@ articles: 117
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20de%20Mejora%20Regulatoria%20para%20el%20Estado%20de%20Jalisco%20y%20sus%20Municipios%20-031225.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2021-07-29'
+audit_note: La Ley Nacional para Eliminar Trámites Burocráticos (DOF 16-07-2025), en su transitorio Décimo Tercero, abroga las leyes locales derivadas de la Ley General de Mejora Regulatoria dentro de los 180 días naturales siguientes a su entrada en vigor; el plazo venció alrededor del 13-01-2026. Esta ley es posterior a la general (se publicó el 20-07-2019) y la menciona, pero falta confirmar si deriva de ella y si el congreso local ya la sustituyó.
 ---
 
 # Ley de Mejora Regulatoria para el Estado de Jalisco y sus Municipios

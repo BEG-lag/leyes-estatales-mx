@@ -4,15 +4,13 @@ slug: san_luis_potosi_ley_de_transporte_publico_del_estado_de_san_luis_potosi
 kind: ley
 jurisdiction: San Luis Potosí
 last_reform: '2025-11-14'
-articles: 146
+articles: 149
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2025/11/Ley%20de%20Transporte%20Publico%20del%20Estado%20de%20San%20Luis%20Potosi%20%28al%2014%20noviembre%202025%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 2
-  duplicated: 0
+congress_last_reform: '2025-11-14'
 ---
 
 # Ley de Transporte Publico del Estado de San Luis Potosi
@@ -45,7 +43,9 @@ III. Calidad del servicio, y
 
 IV. Formación del elemento humano con perspectiva de derechos humanos, género y no discriminación.
 
-ARTICULO 3·. Para los efectos de esta Ley se entenderá por movilidad sustentable:
+###### ARTÍCULO 3.
+
+·. Para los efectos de esta Ley se entenderá por movilidad sustentable:
 
 *REFORMADO, P.O. 18 DE JUNIO DE 2015*
 
@@ -1673,7 +1673,9 @@ Previo pago de los derechos correspondientes, se les expedirá un gafete de iden
 
 *REFORMADO, P.O. 08 DE NOVIEMBRE DE 2019*
 
-ARTÍCULO 71 QUINQUE. Los vehículos dados de alta por las Empresas de Redes de Transporte, en los términos de esta Ley, previo pago de derechos que determine la Ley de Hacienda para el Estado de San Luis Potosí, deberán cumplir de manera anual con el programa de revisión que lleve a cabo la Secretaría, en las fechas que dé a conocer, debiendo cumplir para ello los requisitos que determine la misma.
+###### ARTÍCULO 71 QUINQUE.
+
+Los vehículos dados de alta por las Empresas de Redes de Transporte, en los términos de esta Ley, previo pago de derechos que determine la Ley de Hacienda para el Estado de San Luis Potosí, deberán cumplir de manera anual con el programa de revisión que lleve a cabo la Secretaría, en las fechas que dé a conocer, debiendo cumplir para ello los requisitos que determine la misma.
 
 De igual forma, deberán portar la identificación u hologramas que, en su caso, determine la Secretaría.
 
@@ -2917,7 +2919,9 @@ En caso de reincidencia, se podrá imponer una multa que oscilará entre el cinc
 
 *REFORMADO, P.O. 12 DE JULIO DE 2012*
 
-ARTICULO .131. EI mal uso comprobado fehacientemente de las tarifas especiales a que hacen referencia los artículos, 96, y 97 de la presente Ley, dará lugar en primera instancia, a la suspensión del infractor del goce de las mismas durante noventa días; la reincidencia se sancionará con la revocación del beneficio de las tarifas especiales.
+###### ARTICULO 131.
+
+EI mal uso comprobado fehacientemente de las tarifas especiales a que hacen referencia los artículos, 96, y 97 de la presente Ley, dará lugar en primera instancia, a la suspensión del infractor del goce de las mismas durante noventa días; la reincidencia se sancionará con la revocación del beneficio de las tarifas especiales.
 
 *REFORMADO, P.O. 12 DE JULIO DE 2012*
 

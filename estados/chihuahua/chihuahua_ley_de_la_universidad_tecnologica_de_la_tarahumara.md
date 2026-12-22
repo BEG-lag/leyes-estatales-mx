@@ -3,7 +3,7 @@ title: Ley de la Universidad Tecnologica de la Tarahumara
 slug: chihuahua_ley_de_la_universidad_tecnologica_de_la_tarahumara
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2016-10-03'
+last_reform: '2025-10-29'
 articles: 23
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/461.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -332,7 +332,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO VIGÉSIMO SEGUNDO.- Se reforma el artículo 6 fracción I, y último párrafo de la Ley de la Universidad Tecnológica de la Tarahumara.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 

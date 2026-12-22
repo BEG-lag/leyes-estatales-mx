@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-11-25'
 ---
 
 # Ley para la Prevención de la Violencia en el entorno Escolar del Estado de Tamaulipas
@@ -253,8 +254,6 @@ VI. Las demás que le señale esta Ley, su Reglamento y las disposiciones legale
 ###### ARTÍCULO 9.
 
 Corresponde a la Secretaría de Seguridad Pública:
-
-.
 
 I. Intervenir y, en su caso, dar parte a las autoridades correspondientes, en situaciones flagrantes de violencia en el entorno escolar;
 
@@ -978,7 +977,7 @@ Dado en la residencia del Poder Ejecutivo, en Victoria, Capital del Estado de Ta
 
 ATENTAMENTE.- SUFRAGIO EFECTIVO. NO REELECCIÓN.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- EGIDIO TORRE CANTÚ.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.- HERMINIO GARZA PALACIOS.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. LXIV-554, DEL 30 DE JUNIO DE 2021 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 83, DEL 14 DE JULIO DE 2021.
 

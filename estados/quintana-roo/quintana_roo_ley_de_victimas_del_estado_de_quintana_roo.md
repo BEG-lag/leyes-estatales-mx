@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-10'
 ---
 
 # Ley de Víctimas del Estado de Quintana Roo
@@ -2512,7 +2513,7 @@ Diputado Presidente: Diputada Secretaria:
 
 C. Sergio Bolio Rosado Profra. Maritza Aracelly Medina Díaz
 
-ARTICULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTICULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 403 DE LA XIV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 30 DE MAYO DE 2016.
 
@@ -2564,7 +2565,7 @@ TERCERO. A los ciento ochenta días hábiles siguientes, a la entrada en vigor d
 
 CUARTO. La Comisión Ejecutiva Estatal realizará las adecuaciones necesarias a su estructura orgánica en un plazo no mayor de noventa días naturales posteriores a la entrada en vigor de las adecuaciones realizadas al Reglamento.
 
-QUINTO. La Comisión Ejecutiva Estatal, en un plazo no mayor a sesenta días naturales a partir de la entrada en vigor del presente Decreto publicará la Convocatoria y designará a los miembros de la Asamblea Consultiva a que se refiere el artículo 89 Quinquies de la
+QUINTO. La Comisión Ejecutiva Estatal, en un plazo no mayor a sesenta días naturales a partir de la entrada en vigor del presente Decreto publicará la Convocatoria y designará a los miembros de la Asamblea Consultiva a que se refiere el artículo 89 Quinquies de la Ley de Víctimas del Estado de Quintana Roo.
 
 SEXTO. Constituida la Asamblea Consultiva, ésta deberá elegir a los miembros que formarán parte del Consejo Directivo, a que se refiere el artículo 89 Bis de la Ley de Víctimas del Estado de Quintana Roo, dentro de los diez días siguientes.
 
@@ -2666,7 +2667,7 @@ Diputado Presidente: Diputada Secretaria:
 
 C. Issac Janix Alanís. Lic. Guillermina Verdejo Rosas.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 184 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO DE QUINTANA ROO, EL 10 DE DICIEMBRE DE 2025.
 

@@ -10,6 +10,7 @@ publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Mor
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-09-30'
 ---
 
 # Ley de Protección, Apoyo y Promoción de la Lactancia Materna para el Estado de Morelos
@@ -18,7 +19,7 @@ audit_date: '2026-12-19'
 
 ###### Artículo 1.
 
-Esta Ley es de orden público, interés social, de aplicación obligatoria y observancia general en el estado de Morelos, reglamentaria del Artículo 88 Duocedies de la Ley de Salud del Estado de Morelos, y tiene por objeto proteger, apoyar y promover la lactancia materna, así́ como prácticas óptimas de alimentación para las infancias lactantes, con el propósito de crear las condiciones que garanticen su salud, crecimiento y su desarrollo integral, con base al principio del interés superior de la niñez.
+Esta Ley es de orden público, interés social, de aplicación obligatoria y observancia general en el estado de Morelos, reglamentaria del Artículo 88 Duocedies de la Ley de Salud del Estado de Morelos, y tiene por objeto proteger, apoyar y promover la lactancia materna, así como prácticas óptimas de alimentación para las infancias lactantes, con el propósito de crear las condiciones que garanticen su salud, crecimiento y su desarrollo integral, con base al principio del interés superior de la niñez.
 
 ###### Artículo 2.
 
@@ -204,9 +205,9 @@ NOTA.
 
 *REFORMA VIGENTE.- Se reforma la fracción I del artículo 12 del presente ordenamiento, por ARTICULO ÚNICO, del Decreto No.1155, publicado en el Periódico Oficial “Tierra y Libertad”, número 6610 Sexta Sección, de fecha 2026/09/30. Vigencia 2026/10/01. Antes Decía: Articulo 12.*
 
-I. Concientizar y sensibilizar al personal de salud sobre la importancia de promover la lactancia materna desde la etapa prenatal;
+*I. Concientizar y sensibilizar al personal de salud sobre la importancia de promover la lactancia materna desde la etapa prenatal;*
 
-II. a la XIII. …
+*II. a la XIII. …*
 
 ###### Artículo 13.
 

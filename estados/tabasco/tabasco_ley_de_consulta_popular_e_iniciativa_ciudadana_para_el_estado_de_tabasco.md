@@ -3,7 +3,6 @@ title: Ley de Consulta Popular e Iniciativa Ciudadana para el Estado de Tabasco
 slug: tabasco_ley_de_consulta_popular_e_iniciativa_ciudadana_para_el_estado_de_tabasco
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2023-10-11'
 articles: 77
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2023/10/Ley-de-Consulta-Popular-e-Iniciativa-Ciudadana-para-el-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-04'
 ---
 
 # Ley de Pesca y Acuacultura Sustentables del Estado de Tamaulipas
@@ -1288,7 +1289,7 @@ Dado en la residencia del Poder Ejecutivo, en Victoria, Capital del Estado de Ta
 
 ATENTAMENTE.- SUFRAGIO EFECTIVO. NO REELECCIÓN.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- EGIDIO TORRE CANTÚ.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.- MORELOS CANSECO GÓMEZ.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. LXII-228, DEL 11 DE ABRIL DE 2014 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 51, DEL 29 DE ABRIL DE 2014.
 
@@ -1365,8 +1366,6 @@ ARTÍCULO TERCERO. Se reforma el artículo 18, fracción III.
 P.O. No. 107, del 8 de septiembre de 2021.
 
 ARTÍCULO PRIMERO. Se reforma la fracción XI del artículo 8
-
-.
 
 6\. Decreto No. 66-303, del 29 de abril de 2025
 

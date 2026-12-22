@@ -3,7 +3,7 @@ title: Ley de Catastro para el Estado de Querétaro
 slug: queretaro_ley_de_catastro_para_el_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2025-01-01'
+last_reform: '2024-09-20'
 articles: 112
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-006.pdf
 publisher: Legislatura del Estado de Querétaro

@@ -3,7 +3,7 @@ title: Ley Orgánica de la Fiscalía General del Estado de Michoacán
 slug: michoacan_ley_organica_de_la_fiscalia_general_del_estado_de_michoacan
 kind: ley
 jurisdiction: Michoacán
-last_reform: '2024-01-29'
+last_reform: '2019-02-19'
 articles: 66
 source: http://congresomich.gob.mx/file/NUEVA-LEY-ORG%C3%81NICA-DE-LA-FISCAL%C3%8DA-GENERAL-DEL-ESTADO-19-FEB-2019.pdf
 publisher: H. Congreso del Estado de Michoacán

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Michoacán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-12-29'
 ---
 
 # Ley Inquilinaria del Estado de Michoacán
@@ -268,7 +269,7 @@ Sufragio Efectivo. No Reelección.- El Gobernador Constitucional del Estado.- In
 
 N. DE E. A CONTINUACION SE TRANSCRIBEN LOS ARTICULOS
 
-TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE LEY.
+**TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE LEY.**
 
 P.O. 30 DE SEPTIEMBRE DE 1986.
 

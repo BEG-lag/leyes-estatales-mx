@@ -3,7 +3,7 @@ title: Ley para Exigir Responsabilidad Patrimonial a Jueces y Funcionarios del M
 slug: chihuahua_ley_para_exigir_responsabilidad_patrimonial_a_jueces_y_funcionarios_del_ministerio_publico
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '1995-01-04'
+last_reform: '2017-02-22'
 articles: 13
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/140.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -144,7 +144,7 @@ Publicado en el Periódico Oficial del Estado No. 15 del 22 de febrero de 2017
 
 ARTÍCULO VIGÉSIMO TERCERO.- Se reforman los artículos 5 y 11, fracción I, ambos de la Ley para Exigir Responsabilidad Patrimonial a Jueces y Funcionarios del Ministerio Público.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, de conformidad a lo dispuesto por el último párrafo del artículo 202 de la Constitución Política del Estado de Chihuahua.
 

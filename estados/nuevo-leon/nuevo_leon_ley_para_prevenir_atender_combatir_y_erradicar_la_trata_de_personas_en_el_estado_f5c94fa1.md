@@ -3,13 +3,14 @@ title: Ley para Prevenir, Atender, Combatir y Erradicar la Trata de Personas en 
 slug: nuevo_leon_ley_para_prevenir_atender_combatir_y_erradicar_la_trata_de_personas_en_el_estado_f5c94fa1
 kind: ley
 jurisdiction: Nuevo León
-last_reform: '2024-04-22'
+last_reform: '2023-01-16'
 articles: 28
 source: https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/LEY%20PARA%20PREVENIR%2C%20ATENDER%2C%20COMBATIR%20Y%20ERRADICAR%20LA%20TRATA%20DE%20PERSONAS%20EN%20EL%20ESTADO%20DE%20NUEVO%20LEON.doc
 publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-01-16'
 ---
 
 # Ley para Prevenir, Atender, Combatir y Erradicar la Trata de Personas en el Estado de Nuevo León

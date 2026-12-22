@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-11-25'
 ---
 
 # Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Quintana Roo
@@ -586,7 +587,7 @@ La persona titular podrá autorizar dentro de una cláusula del testamento a las
 
 ###### Artículo 50.
 
-En la acreditación de la persona titular o su representante, el responsable deberá́ seguir las siguientes reglas:
+En la acreditación de la persona titular o su representante, el responsable deberá seguir las siguientes reglas:
 
 I. La persona titular podrá acreditar su identidad a través de los siguientes medios:
 
@@ -970,7 +971,7 @@ Cuando a juicio del Sujeto Obligado se puedan comprometer los efectos que se pre
 
 ###### Artículo 86.
 
-La Autoridad Garante Estatal podrá́ llevar a cabo evaluaciones de impacto a la privacidad de oficio respecto de aquellos programas, políticas públicas, servicios, sistemas o plataformas informáticas, aplicaciones electrónicas o cualquier otra tecnología que impliquen el tratamiento intensivo o relevante de datos personales, conforme a los lineamientos que para tal efecto emita.
+La Autoridad Garante Estatal podrá llevar a cabo evaluaciones de impacto a la privacidad de oficio respecto de aquellos programas, políticas públicas, servicios, sistemas o plataformas informáticas, aplicaciones electrónicas o cualquier otra tecnología que impliquen el tratamiento intensivo o relevante de datos personales, conforme a los lineamientos que para tal efecto emita.
 
 #### Capítulo II · De las Bases de Datos en Posesión de Instancias de Seguridad, Procuración y Administración de Justicia
 
@@ -1060,7 +1061,7 @@ En la designación de la persona titular de la Unidad de Transparencia, el respo
 
 Cuando alguna unidad administrativa del responsable se negara a colaborar con la Unidad de Transparencia en la atención de las solicitudes para el ejercicio de los derechos ARCO, ésta dará aviso al Comité de Transparencia para que le ordene realizar sin demora las acciones conducentes.
 
-Cuando persista la negativa de colaboración, la Unidad de Transparencia lo hará́ del conocimiento de la autoridad competente para que ésta inicie, en su caso, el procedimiento de responsabilidad respectivo.
+Cuando persista la negativa de colaboración, la Unidad de Transparencia lo hará del conocimiento de la autoridad competente para que ésta inicie, en su caso, el procedimiento de responsabilidad respectivo.
 
 #### Capítulo III · De las Autoridades Garantes Estatales
 
@@ -1400,7 +1401,7 @@ La etapa de Conciliación tendrá el efecto de interrumpir el plazo que tiene la
 
 La Autoridad Garante Estatal resolverá el Recurso de Revisión en un plazo que no podrá exceder de cuarenta días, contados a partir de la admisión del mismo, el cual podrá ampliarse hasta por veinte días por una sola vez.
 
-En caso de que la Autoridad Garante Estatal amplíe el plazo para emitir la resolución correspondiente, deberá́ emitir un acuerdo donde funde y motive las circunstancias de la ampliación.
+En caso de que la Autoridad Garante Estatal amplíe el plazo para emitir la resolución correspondiente, deberá emitir un acuerdo donde funde y motive las circunstancias de la ampliación.
 
 El plazo a que se refiere el presente artículo solo podrá ser suspendido cuando se prevenga a la persona titular conforme a lo dispuesto en la presente Ley, o bien, durante el periodo de cumplimiento del acuerdo de conciliación, cuando resulte aplicable.
 
@@ -1604,7 +1605,7 @@ En los requerimientos de información y/o visitas de inspección que realicen la
 
 Las visitas de verificación que lleve a cabo la Autoridad Garante Estatal podrán ser una o varias en el curso de un mismo procedimiento, las cuales se deberán desarrollar conforme a las siguientes reglas y requisitos:
 
-I. Cada visita de verificación tendrá́ un objeto y alcance distinto y su duración no podrá exceder de cinco días;
+I. Cada visita de verificación tendrá un objeto y alcance distinto y su duración no podrá exceder de cinco días;
 
 II. La orden de visita de verificación contendrá:
 
@@ -1652,7 +1653,7 @@ En las actas de visitas de verificación, las Autoridades Garantes Estatales deb
 
 I. La denominación del responsable verificado;
 
-II. La hora, día, mes y año en que se inició́ y concluyó la diligencia;
+II. La hora, día, mes y año en que se inició y concluyó la diligencia;
 
 III. Los datos que identifiquen plenamente el lugar en donde se practicó la visita de verificación, tales como calle, número, población o colonia, municipio o delegación, código postal y entidad federativa, así como número telefónico u otra forma de comunicación disponible con el responsable verificado;
 
@@ -1732,9 +1733,7 @@ I. La Autoridad Garante Estatal tenga conocimiento de una denuncia, o bien, est�
 
 II. El responsable sea seleccionado de oficio para ser verificado por parte de la Autoridad Garante Estatal.
 
-TIT́ULO DÉCIMO
-
-CUMPLIMIENTO DE LAS RESOLUCIONES DE LAS AUTORIDADES GARANTES
+### TITULO DÉCIMO · CUMPLIMIENTO DE LAS RESOLUCIONES DE LAS AUTORIDADES GARANTES
 
 #### Capítulo Único · Del Cumplimiento de las Resoluciones
 

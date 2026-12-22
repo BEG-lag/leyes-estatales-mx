@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-11'
 ---
 
 # Ley Orgánica de la Fiscalía General del Estado de Veracruz de Ignacio de la Llave
@@ -62,7 +63,7 @@ III. Código Nacional: El Código Nacional de Procedimientos Penales;
 
 IV. Código Penal: El Código Penal para el Estado Libre y Soberano de Veracruz de Ignacio de la Llave;
 
-V. Ley de Seguridad: La Ley del Sistema Estatal de Seguridad Pública para el Estado de Veracruz
+V. Ley de Seguridad: La Ley del Sistema Estatal de Seguridad Pública para el Estado de Veracruz de Ignacio de la Llave;
 
 VI. Fiscal General: El Fiscal General del Estado de Veracruz de Ignacio de la Llave;
 
@@ -2024,7 +2025,7 @@ RÚBRICA. RÚBRICA.
 
 POR LO TANTO, EN ATENCIÓN A LO DISPUESTO POR EL ARTÍCULO 49 FRACCIÓN II DE LA CONSTITUCIÓN POLÍTICA DEL ESTADO, Y EN CUMPLIMIENTO DEL OFICIO SG/00000127 DE LAS DIPUTADAS PRESIDENTA Y SECRETARIA DE LA SEXAGÉSIMA TERCERA LEGISLATURA DEL HONORABLE CONGRESO DEL ESTADO, MANDO SE PUBLIQUE Y SE LE DÉ CUMPLIMIENTO. RESIDENCIA DEL PODER EJECUTIVO ESTATAL, A LOS VEINTIOCHO DÍAS DEL MES DE ENERO DEL AÑO DOS MIL QUINCE.
 
-A T E N T A M E N T E
+ATENTAMENTE
 
 DR. JAVIER DUARTE DE OCHOA GOBERNADOR DEL ESTADO RÚBRICA.
 
@@ -2258,7 +2259,9 @@ REFORMA ARTÍCULO PRIMERO. …
 
 ARTÍCULO TERCERO. Se adiciona la fracción XIII Bis al artículo 15, así como el artículo 34 Ter, a la Ley Orgánica de la Fiscalía General del Estado de Veracruz de Ignacio de la Llave, para quedar como sigue:
 
-TRANSITORIOS Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+**TRANSITORIOS**
+
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
 Segundo. En los procesos pendientes de dictarse sentencia en primera y segunda instancia, a partir de la entrada en vigor de este Decreto, el órgano jurisdiccional podrá efectuar la traslación del tipo en beneficio de la persona a sentenciar, de conformidad con la conducta delictiva de extorsión, sus modalidades o agravantes que se hayan acreditado.
 

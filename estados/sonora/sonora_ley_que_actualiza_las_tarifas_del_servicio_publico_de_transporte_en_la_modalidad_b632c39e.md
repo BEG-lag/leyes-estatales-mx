@@ -3,13 +3,16 @@ title: Ley que actualiza las tarifas del servicio público de transporte en la m
 slug: sonora_ley_que_actualiza_las_tarifas_del_servicio_publico_de_transporte_en_la_modalidad_b632c39e
 kind: ley
 jurisdiction: Sonora
-last_reform: '2008-12-05'
+last_reform: '2008-12-04'
 articles: 1
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/ZSzRuhzf8LZnamQOsJz6zd9DOoQj_PIc.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2008-12-05'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley que actualiza las tarifas del servicio público de transporte en la modalidad de pasaje en los sistemas suburbano y foráneo en el Estado de Sonora

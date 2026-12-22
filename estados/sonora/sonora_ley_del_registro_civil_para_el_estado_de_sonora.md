@@ -6,10 +6,12 @@ jurisdiction: Sonora
 last_reform: '2022-06-06'
 articles: 143
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/MAYHsNmEKwUtw_4wK0KA047SkgnQY0F.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-06-06'
 ---
 
 # Ley del Registro Civil Para el Estado de Sonora
@@ -1090,7 +1092,7 @@ TRANSITORIO DECRETO 48
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIOS DEL DECRETO 149
+**TRANSITORIOS DEL DECRETO 149**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor a partir del 1º de enero del año 2018, previa su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -1098,39 +1100,39 @@ ARTÍCULO SEGUNDO.- Dentro de los 30 días anteriores a que el presente Decreto 
 
 ARTÍCULO TERCERO.- Dentro de los 30 días posteriores a la publicación en el Boletín Oficial del Gobierno del Estado el documento con la información jurídica, sensible y socialmente responsable, que habrá de contener las disposiciones en torno a la prevención y atención a la violencia en la familia que se leerá a los contrayentes del matrimonio en el Estado, la Secretaría de la Consejería Jurídica del Gobierno del Estado con el apoyo y participación del DIF Sonora, del Instituto Sonorense de las Mujeres y la Secretaría de Gobierno, procederán a la capacitación de los Oficiales del Registro Civil en el Estado, en su carácter de encargados de autorizar los matrimonios en la entidad.
 
-TRANSITORIO DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIO DEL DECRETO 207
+**TRANSITORIO DEL DECRETO 207**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día 01 de enero de 2019, previa su publicación el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 231
+**TRANSITORIO DEL DECRETO 231**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigencia al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 82
+**TRANSITORIO DEL DECRETO 82**
 
 ARTÍCULO UNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIOS DEL DECRETO 74
+**TRANSITORIOS DEL DECRETO 74**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
 ARTÍCULO SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-TRANSITORIO DEL DECRETO 106
+**TRANSITORIO DEL DECRETO 106**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIO DEL DECRETO 142
+**TRANSITORIO DEL DECRETO 142**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
 ARTÍCULO SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-TRANSITORIO DEL DECRETO 32
+**TRANSITORIO DEL DECRETO 32**
 
 ARTÍCULO ÚNICO. - El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -1160,7 +1162,7 @@ DECRETO No. 142; B. O. No. 9, sección I, de fecha 02 de febrero de 2021, que re
 
 DECRETO No.32; B. O. No. 45, sección II, de fecha 06 de junio de 2022, que reforma el artículo 45.
 
-Í N D I C E
+ÍNDICE
 
 LEY DEL REGISTRO CIVIL PARA EL ESTADO DE SONORA………………………………………17
 

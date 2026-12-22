@@ -8,7 +8,7 @@ articles: 90
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20PARA%20EL%20EJERCICIO%20DE%20LAS%20PROFESIONES.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2025-12-11'
 ---
@@ -843,13 +843,11 @@ DIP. OCTAVIANO RENDÓN ARCE, PRESIDENTE; DIP. MA. DEL ROSARIO CASTRO LOZANO, SEC
 
 DECRETO 267, 62 LEGISLATURA, PERIÓDICO OFICIAL No. 16, DE FECHA 24 DE AGOSTO DE 2003.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 90, LXVII LEGISLATURA, PERIODICO OFICIAL No. 19 DE FECHA 5 DE MARZO DE 2017.
 
 ARTÍCULO ÚNICO. Se reforman los artículos 69, 74, 75, y 76 de la Ley para el Ejercicio de las Profesiones en el Estado de Durango, para quedar como sigue:
 
-A R T Í C U L O S T R A N S I T O R I O S
+**ARTÍCULOS TRANSITORIOS**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -864,8 +862,6 @@ El Ciudadano Gobernador Constitucional del Estado sancionará, promulgará y dis
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo. a los (31) treinta y un días del mes de enero de (2017) dos mil diecisiete.
 
 DIP. JORGE ALEJANDRO SALUM DEL PALACIO, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. SILVIA PATRICIA JIMÉNEZ DELGADO, SECRETARIA. RÚBRICAS.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 528, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 40 DE FECHA 20 DE MAYO DE 2021.
 
@@ -883,8 +879,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MARÍA ELENA GONZÁLEZ RIVERA, PRESIDENTE; DIP. LUIS GREGORIO MORENO MORALES, SECRETARIO; DIP. NANCI CAROLINA VÁSQUEZ LUNA, SECRETARIA. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 433, LXIX LEGISLATURA, PERIODICO OFICIAL No. 88 DE FECHA 2 DE NOVIEMBRE DE 2023.
 
 ARTÍCULO PRIMERO: Se reforma el artículo 28 de la Ley para el Ejercicio de las Profesiones en el Estado de Durango.
@@ -900,8 +894,6 @@ El Ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (17) diecisiete días del mes de octubre del año (2023) dos mil veintitrés.
 
 DIP. susy carolina torrecillas salazar presidenta. dip. marisol carrillo quiriga secretaria. dip verónica pérez herrera secretaria.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 435, LXIX LEGISLATURA, PERIODICO OFICIAL No. 89 DE FECHA 5 DE NOVIEMBRE DE 2023.
 
@@ -919,8 +911,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. susy carolina torrecillas salazar presidenta. dip. marisol carrillo quiriga secretaria. dip verónica pérez herrera secretaria.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 566, LXIX LEGISLATURA, PERIODICO OFICIAL No. 40 DE FECHA 19 DE MAYO DE 2024.
 
 Artículo Único. - Se adiciona un segundo párrafo al artículo 7, de la Ley para el Ejercicio de las Profesiones en el Estado de Durango.
@@ -936,8 +926,6 @@ El Ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (30) treinta días del mes de abril del año (2024) dos mil veinticuatro.
 
 DIP. ricardo fidel pacheco rodríguez PRESIDENTE. DIP. marisol carrillo quiroga SECRETARIA. dip. francisco londres botello CASTRO SECRETARIO.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 288, LXX LEGISLATURA, PERIODICO OFICIAL No. 99 DE FECHA 11 DE DICIEMBRE DE 2025.
 

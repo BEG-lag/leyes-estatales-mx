@@ -6,10 +6,12 @@ jurisdiction: Sonora
 last_reform: '2017-11-27'
 articles: 39
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/C4oTz5fCAXpl8HyjON5aImR_WIBHhPVT.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-11-27'
 ---
 
 # Ley de Cambio Climático del Estado de Sonora
@@ -646,7 +648,7 @@ A P E N D I C E
 
 LEY No. 199.-B. O. 43 Sección VII, de fecha 27 de noviembre de 2017.
 
-I N D I C E
+INDICE
 
 LEY DE CAMBIO CLIMÁTICO DEL ESTADO DE SONORA 12
 

@@ -3,6 +3,7 @@ title: Ley para Prevenir, Atender y Erradicar la Violencia Escolar del Estado de
 slug: chihuahua_ley_para_prevenir_atender_y_erradicar_la_violencia_escolar_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2024-03-02'
 articles: 39
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1444.doc
 publisher: H. Congreso del Estado de Chihuahua

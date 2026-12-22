@@ -3,7 +3,7 @@ title: Ley de Mecenazgo Cultural del Estado de Zacatecas
 slug: zacatecas_ley_de_mecenazgo_cultural_del_estado_de_zacatecas
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2025-10-05'
+last_reform: '2025-10-04'
 articles: 22
 source: https://www.congresozac.gob.mx/65/ley&cual=378&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas
@@ -109,8 +109,6 @@ III. Cumplir con los requisitos que fijen el Instituto y la Secretaría de Finan
 Las personas físicas y morales que otorguen recursos en términos de esta Ley, a creadores, agentes y organizaciones culturales, para la realización de proyectos que mediante expresiones artísticas y culturales promuevan la integración comunitaria, podrán recibir una retribución del proyecto beneficiado.
 
 Para efecto de lo anterior, el Instituto, por cada aportación realizada por las personas físicas y morales en términos de lo señalado en el párrafo que antecede, otorgará un subsidio económico en coinversión a los creadores zacatecanos de acuerdo con lo establecido en el Presupuesto de Egresos que corresponda y las reglas que para tal efecto expida el Titular del Ejecutivo del Estado.
-
-.
 
 #### CAPÍTULO QUINTO · LOS PATROCINIOS CULTURALES
 

@@ -1568,7 +1568,7 @@ ARTÍCULO QUINTO.- Todos los procedimientos y recursos administrativos relaciona
 
 DADO EN LA SALA DE SESIONES DEL PODER LEGISLATIVO.- La Paz, Baja California Sur, a los veintidós días del mes de julio de mil novecientos noventa y cuatro. Presidente.- Dip Profra. Teresita De Jesús González González, Secretario.- Dip. Carlos Alfredo Godínez León.- Rubricas.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 1043
 

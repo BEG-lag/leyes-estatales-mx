@@ -3,13 +3,20 @@ title: Ley de Entidades Paraestatales del Estado de Durango
 slug: durango_ley_de_entidades_paraestatales_del_estado_de_durango
 kind: ley
 jurisdiction: Durango
-last_reform: '2024-12-26'
+last_reform: '2025-01-09'
 articles: 83
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20ENTIDADES%20PARAESTATALES.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2024-12-26'
+pending_reforms:
+- published: '2026-12-17'
+  gazette: Periódico Oficial del Estado de Durango
+  decree: '535'
+  articles:
+  - '42'
 ---
 
 # Ley de Entidades Paraestatales del Estado de Durango
@@ -852,13 +859,9 @@ DIP. JOSÉ ANTONIO RAMÍREZ GUZMÁN, PRESIDENTE.- DIP. JOSÉ TEODORO ORTIZ PARRA
 
 DECRETO 57, LEGISLATURA LXIII, PERIODICO OFICIAL No. 49 BIS, DE FECHA 16/12/2004.
 
-\----------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 73, LEGISLATURA LXIII, PERIÓDICO OFICIAL No. 40, DE FECHA 19/05/2005.
 
 SE REFORMAN LOS ARTÍCULOS 42, 51, 77 Y 78
-
-\----------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 489, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 44 DE FECHA 3 DE JUNIO DE 2010
 
@@ -876,13 +879,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. JUAN MORENO ESPINOZA, PRESIDENTE.- DIP. OMAR JOSÉ JIMÉNEZ HERRERA, SECRETARIO.- DIP. JULIO ALBERTO CASTAÑEDA CASTAÑEDA, SECRETARIO.- RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 312, LXV LEGISLATURA, PERIÓDICO OFICIAL No. 25, DE FECHA 23 DE SEPTIEMBRE DE 2012.
 
 ARTÍCULO ÚNICO: Se reforman los artículos 17, 19, 20, 21, 23, 25, 26 de la Ley de Entidades Paraestatales del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -896,13 +897,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado en Victoria de D
 
 DIP. ADRIAN VALLES MARTÍNEZ.-PRESIDENTE, DIP. JORGE ALEJANDRO SALUM DEL PALACIO.- SECRETARIO, DIP. MIGUEL ÁNGEL OLVERA ESCALERA.-SECRETARIO.
 
-\---------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO NO. 368, LXVI LEGISLATURA, PERIÓDICO OFICIAL NO. 53, DE FECHA 2 DE JULIO DE 2015.
 
 ARTÍCULO ÚNICO.- Se reforman los artículos: 1, 5 en su fracción I, 7, 11, 27 en su fracción XI, 35, 45, 59, 61 en su primer párrafo, y el artículo 63, todos de la Ley de Entidades Paraestatales del Estado de Durango, para quedar en los siguientes términos:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
@@ -912,13 +911,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BEATRIZ BARRAGÁN GONZÁLEZ, PRESIDENTE; DIP. RICARDO DEL RIVERO MARTÍNEZ, SECRETARIO; DIP. JOSÉ ENCARNACIÓN LUJÁN SOTO, SECRETARIO.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 03, LXIX LEGISLATURA, PERIODICO OFICIAL No. 83 DE FECHA 17 DE OCTUBRE DE 2021.
 
 ARTÍCULO ÚNICO. - Se adiciona y reforma el artículo 27 de la Ley de Entidades Paraestatales del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -930,15 +927,13 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GERARDO GALAVIZ MARTÍNEZ, PRESIDENTE; DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ, SECRETARIA; DIP. ALEJANDRA DEL VALLE RAMÍREZ, SECRETARIA. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 123, LXX LEGISLATURA, PERIODICO OFICIAL No. 103 BIS DE FECHA 26 DE DICIEMBRE DE 2024.
 
 ARTÍCULO ÚNICO. Se reforman, el segundo párrafo del artículo 7, el primer párrafo del artículo 11, el primer y tercer párrafo del artículo 55, el primer párrafo del artículo 56, el primer párrafo del artículo 57, el primero y segundo párrafo del artículo 59, las fracciones II, XI, XIII y XV del artículo 60; Se adicionan, un segundo párrafo al artículo 1, un cuarto párrafo al artículo 55, un segundo párrafo al artículo 56, un segundo párrafo, un tercer párrafo, un cuarto párrafo y un quinto párrafo al artículo 57, las fracciones XVI, XVII, XVIII, XIX, XX, XXI, XXII, XXIII, XXIV, y XXV, recorriéndose la subsecuente a la fracción XXVI del artículo 60; Se deroga la fracción II del artículo 9, todos de la Ley de Entidades Paraestatales del Estado de Durango.
 
 *FE DE ERRATAS AL DEC. 123, P. O. No. 3 DE 9 DE ENERO DE 2025.*
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -949,7 +944,5 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (13) trece días del mes de diciembre del año (2024) dos mil veinticuatro.
 
 DIP. MARÍA DEL ROCÍO REBOLLO MENDOZA PRESIDENTA. DIP. DELIA LETICIA ENRIQUEZ ARRIAGA SECRETARIA. DIP. VERÓNICA GONZÁLEZ OLGUÍN SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 *FE DE ERRATAS AL DECRETO 123, LXX LEGISLATURA, PERIODICO OFICIAL No. 3 DE FECHA 9 DE ENERO DE 2025.*

@@ -8,7 +8,7 @@ articles: 137
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20para%20los%20Centros%20Integrales%20de%20Justicia%20Regional.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2005-10-04'
 numbering_gaps:

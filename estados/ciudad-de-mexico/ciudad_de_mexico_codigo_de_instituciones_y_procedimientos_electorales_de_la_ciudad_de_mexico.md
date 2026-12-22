@@ -4,18 +4,42 @@ slug: ciudad_de_mexico_codigo_de_instituciones_y_procedimientos_electorales_de_l
 kind: codigo
 jurisdiction: Ciudad de México
 last_reform: '2023-11-13'
-articles: 465
+articles: 466
 source: https://www.congresocdmx.gob.mx/archivo-10e1731cd909366e2cf826df6d55a84828f9fc13.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2023-06-02'
+pending_reforms:
+- published: '2026-04-09'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-04-10'
+  articles:
+  - '19'
+  - '20'
+  - '86'
+  - '176'
+  - '213'
+- published: '2026-07-13'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-14'
+  exceptions: true
+  articles:
+  - '4'
+  - 106 Bis
+  - 202 Bis
+  - '215'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 13-07-2026 que este texto no incluye.
 ---
 
 # Código de Instituciones y Procedimientos Electorales de la Ciudad de México
+
+## LIBRO PRIMERO · DISPOSICIONES GENERALES
+
+### TÍTULO PRIMERO · OBJETO Y SUJETOS DEL CÓDIGO
+
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 1.
 
@@ -253,9 +277,9 @@ De igual modo, la difusión que por los diversos medios realicen, bajo cualquier
 
 Para los efectos de lo dispuesto por el párrafo octavo del artículo 134 de la Constitución Federal, el informe anual de labores o gestión de las personas servidoras públicas, así como los mensajes que para darlos a conocer se difundan en los medios de comunicación social, no serán considerados como propaganda, siempre que la difusión se limite a una vez al año, en estaciones y canales con cobertura regional correspondiente al ámbito geográfico de responsabilidad de la persona servidora pública, y no exceda de los siete días anteriores y cinco posteriores a la fecha en que se rinda el informe. En ningún caso la difusión de tales informes podrá tener fines electorales, de realizarse dentro del periodo de campaña electoral.
 
-T Í T U L O S E G U N D O D E L A P A R T I C I P A C I Ó N P O L Í T I C A D E L A C I U D A D A N Í A
+### TÍTULO SEGUNDO · DE LA PARTICIPACIÓN POLÍTICA DE LA CIUDADANÍA
 
-C A P Í T U L O Ú N I C O D E L O S D E R E C H O S Y O B L I G A C I O N E S
+#### CAPÍTULO ÚNICO · DE LOS DERECHOS Y OBLIGACIONES
 
 ###### Artículo 6.
 
@@ -339,9 +363,9 @@ VI. Participar en la vida política, cívica y comunitaria, de manera honesta y 
 
 VII. Las demás que establezcan las Leyes y demás ordenamientos aplicables.
 
-T Í T U L O T E R C E R O D E L R É G I M E N P O L Í T I C O E L E C T O R A L
+### TÍTULO TERCERO · DEL RÉGIMEN POLÍTICO ELECTORAL
 
-C A P Í T U L O Ú N I C O D E L O S F I N E S D E L A D E M O C R A C I A E L E C T O R A L
+#### CAPÍTULO ÚNICO · DE LOS FINES DE LA DEMOCRACIA ELECTORAL
 
 ###### Artículo 8.
 
@@ -387,9 +411,9 @@ En los casos de referéndum, plebiscito, consulta popular, iniciativa ciudadana,
 
 Este Código reconoce el derecho de los pueblos y barrios originarios y comunidades indígenas, residentes a ser consultadas en los términos de la Constitución Federal los tratados internacionales y la Constitución Local.
 
-T Í T U L O C U A R T O D E L O S C A R G O S D E E L E C C I Ó N P O P U L A R
+### TÍTULO CUARTO · DE LOS CARGOS DE ELECCIÓN POPULAR
 
-C A P Í T U L O P R I M E R O D E L A I N T E G R A C I Ó N D E L C O N G R E S O L O C A L
+#### CAPÍTULO PRIMERO · DE LA INTEGRACIÓN DEL CONGRESO LOCAL
 
 ###### Artículo 11.
 
@@ -445,7 +469,7 @@ Asimismo, procurarán incluir al menos una fórmula de otros grupos de atención
 
 *Artículo modificado y publicado en la GOCDMX el 02 de junio de 2023*
 
-C A P Í T U L O S E G U N D O D E L P O D E R E J E C U T I V O L O C A L
+#### CAPÍTULO SEGUNDO · DEL PODER EJECUTIVO LOCAL
 
 ###### Artículo 15.
 
@@ -461,7 +485,7 @@ Quien haya ocupado la titularidad del ejecutivo local designado o electo, en nin
 
 Las personas originarias de la Ciudad de México residentes en el extranjero, podrán emitir su voto en la elección de la Jefatura de Gobierno, conforme a lo establecido en el artículo 329 de la Ley General, la Constitución Local y este Código.
 
-C A P Í T U L O T E R C E R O D E L A S A L C A L D Í A S
+#### CAPÍTULO TERCERO · DE LAS ALCALDÍAS
 
 ###### Artículo 16.
 
@@ -539,9 +563,9 @@ b) El 40 por ciento restante será determinado por la vía de representación pr
 
 Ningún partido político o coalición electoral podrá contar con más del sesenta por ciento de concejales; y
 
-T Í T U L O Q U I N T O R E Q U I S I T O S D E E L E G I B I L I D A D P A R A O C U P A R C A R G O S D E E L E C C I O N P O P U L A R
+### TÍTULO QUINTO · REQUISITOS DE ELEGIBILIDAD PARA OCUPAR CARGOS DE ELECCION POPULAR
 
-C A P Í T U L O Ú N I C O R E Q U I S I T O S D E E L E G I B I L I D A D P A R A O C U P A R C A R G O S D E E L E C C I Ó N P O P U L A R
+#### CAPÍTULO ÚNICO · REQUISITOS DE ELEGIBILIDAD PARA OCUPAR CARGOS DE ELECCIÓN POPULAR
 
 ###### Artículo 18.
 
@@ -703,11 +727,11 @@ Quien hubiese sido reelecto de manera consecutiva por el límite establecido nof
 
 El Congreso de la Ciudad de México solo concederá licencias, siempre y cuando medie escrito fundado y motivado a fin de preservar lo dispuesto en la presente disposición, en los términos que señalen los ordenamientos respectivos.
 
-T Í T U L O S E X T O D E L A R E P R E S E N T A C I Ó N P R O P O R C I O N A L
+### TÍTULO SEXTO · DE LA REPRESENTACIÓN PROPORCIONAL
 
-C A P Í T U L O I P R I N C I P I O S D E A S I G N A C I Ó N P O R R E P R E S E N T A C I Ó N P R O P O R C I O N A L
+#### CAPÍTULO I · PRINCIPIOS DE ASIGNACIÓN POR REPRESENTACIÓN PROPORCIONAL
 
-S e c c i ó n P r i m e r a P a r a L a s D i p u t a c i o n e s
+##### Sección Primera · Para Las Diputaciones
 
 ###### Artículo 24.
 
@@ -757,7 +781,7 @@ Lo anterior, sin menoscabo que lo aprobado y publicado en la Gaceta Oficial de l
 
 *Fe de erratas opublicada en la GOCDMX el 13 de noviembre de 2023*
 
-S e c c i ó n S e g u n d a P a r a C o n c e j a l e s
+##### Sección Segunda · Para Concejales
 
 ###### Artículo 25.
 
@@ -777,7 +801,7 @@ III. Cociente natural por alcaldía: Es el resultado de dividir la votación aju
 
 IV. Resto mayor por alcaldía: Es el remanente más alto entre los restos de las votaciones de cada partido, coalición o candidatura común y candidaturas sin partido, una vez hecha la distribución de espacios mediante cociente natural por alcaldía, el cual se utilizará cuando aún existan concejales por distribuir;
 
-C A P Í T U L O I I D E L A I N T E G R A C I Ó N D E L C O N G R E S O D E L A C I U D A D D E M É X I C O P O R E L P R I N C I P I O D E R E P R E S E N T A C I Ó N P R O P O R C I O N A L
+#### CAPÍTULO II · DE LA INTEGRACIÓN DEL CONGRESO DE LA CIUDAD DE MÉXICO POR EL PRINCIPIO DE REPRESENTACIÓN PROPORCIONAL
 
 ###### Artículo 26.
 
@@ -849,7 +873,7 @@ Las vacantes de integrantes titulares del Congreso de la Ciudad de México elect
 
 *Artículo modificado y publicado en la GOCDMX el 02 de junio de 2023*
 
-C A P Í T U L O I I I D E L A I N T E G R A C I Ó N D E L L A S A L C A L D Í A S P O R E L P R I N C I P I O D E R E P R E S E N T A C I Ó N P R O P O R C I O N A L
+#### CAPÍTULO III · DE LA INTEGRACIÓN DEL LAS ALCALDÍAS POR EL PRINCIPIO DE REPRESENTACIÓN PROPORCIONAL
 
 ###### Artículo 28.
 
@@ -895,9 +919,9 @@ En los casos en que la o el suplente no asuma el cargo, la vacante será cubiert
 
 La o el concejal titular podrá asumir nuevamente sus funciones en el momento que haya cesado el motivo de su suplencia, siempre y cuando no exista impedimento legal alguno.
 
-L I B R O S E G U N D O D E L A S A U T O R I D A D E S E L E C T O R A L E S
+## LIBRO SEGUNDO · DE LAS AUTORIDADES ELECTORALES
 
-T Í T U L O P R I M E R O D I S P O S I C I O N E S C O M U N E S
+### TÍTULO PRIMERO · DISPOSICIONES COMUNES
 
 ###### Artículo 30.
 
@@ -933,9 +957,9 @@ III. Limitar su intervención en los asuntos internos de los partidos políticos
 
 Las autoridades electorales podrán requerir el apoyo y colaboración de los órganos de gobierno y autónomos de la Ciudad de México, así como de las autoridades federales, estatales y municipales, en sus respectivos ámbitos de competencia, para lo cual se estará a lo dispuesto en la legislación aplicable.
 
-T Í T U L O S E G U N D O D E L I N S T I T U T O E L E C T O R A L D E L A C I U D A D D E M É X I C O
+### TÍTULO SEGUNDO · DEL INSTITUTO ELECTORAL DE LA CIUDAD DE MÉXICO
 
-C A P Í T U L O I D I S P O S I C I O N E S G E N E R A L E S
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 36.
 
@@ -1115,9 +1139,9 @@ Las y los titulares de los Órganos Ejecutivos, Técnicos y con Autonomía de Ge
 
 Las vacantes de las personas titulares de los Órganos Ejecutivos y Técnicos, así como de la Unidad Técnica Especializada de Fiscalización, serán cubiertas temporalmente por nombramiento realizado por la o el Consejero Presidente con carácter de encargados del despacho; debiendo realizar la nueva propuesta de Titular, dentro de los cuarenta y cinco días posteriores a que se genere la vacante.
 
-C A P Í T U L O I I D E L A I N T E G R A C I Ó N Y F U N C I O N A M I E N T O D E L C O N S E J O G E N E R A L
+#### CAPÍTULO II · DE LA INTEGRACIÓN Y FUNCIONAMIENTO DEL CONSEJO GENERAL
 
-S e c c i ó n P r i m e r a D e L a I n t e g r a c i ó n D e l C o n s e j o G e n e r a l
+##### Sección Primera · De La Integración Del Consejo General
 
 ###### Artículo 41.
 
@@ -1185,7 +1209,7 @@ Los representantes de los mencionados Candidatos sin partido serán notificados 
 
 El Instituto Electoral no tendrá con los representantes de Candidatos sin partido vínculo de tipo laboral o administrativo, ni les otorgará recursos humanos o materiales.
 
-S e c c i ó n S e g u n d a D e l F u n c i o n a m i e n t o D e l C o n s e j o G e n e r a l
+##### Sección Segunda · Del Funcionamiento Del Consejo General
 
 ###### Artículo 47.
 
@@ -1219,7 +1243,7 @@ En caso de ausencia del titular de la Secretaría Ejecutiva, las funciones de Se
 
 Cuando el tratamiento de un asunto particular así lo requiera, quien preside podrá solicitar la intervención de los titulares de los Órganos Ejecutivos, Técnicos o con Autonomía de Gestión, únicamente con derecho a voz.
 
-S e c c i ó n T e r c e r a D e L a s A t r i b u c i o n e s D e l C o n s e j o G e n e r a l
+##### Sección Tercera · De Las Atribuciones Del Consejo General
 
 ###### Artículo 50.
 
@@ -1401,9 +1425,9 @@ En las mesas de sesiones de los consejos sólo ocuparán lugar y tomarán parte 
 
 Las autoridades federales, de las entidades federativas, de la Ciudad de México, de las Demarcaciones Territoriales y municipales están obligadas a proporcionar a los órganos del Instituto Electoral, a petición de los presidentes respectivos, los informes, las certificaciones y el auxilio de la fuerza pública necesarios para el cumplimiento de sus funciones y resoluciones.
 
-C A P Í T U L O I I I D E L A S C O M I S I O N E S Y C O M I T É S D E L C O N S E J O G E N E R A L
+#### CAPÍTULO III · DE LAS COMISIONES Y COMITÉS DEL CONSEJO GENERAL
 
-S e c c i ó n P r i m e r a D i s p o s i c i o n e s C o m u n e s
+##### Sección Primera · Disposiciones Comunes
 
 ###### Artículo 52.
 
@@ -1441,7 +1465,7 @@ Las Comisiones Permanentes elaborarán un programa anual de trabajo y el calenda
 
 Las Comisiones Permanentes y Provisionales, rendirán al Consejo General un informe trimestral de sus labores, por conducto de su Presidente.
 
-S e c c i ó n S e g u n d a D e L a s C o m i s i o n e s P e r m a n e n t e s
+##### Sección Segunda · De Las Comisiones Permanentes
 
 ###### Artículo 58.
 
@@ -1775,7 +1799,7 @@ Se deroga.
 
 *Artículo derogado y publicado en la GOCDMX el 02 de junio de 2022*
 
-S e c c i ó n T e r c e r a D e L a s C o m i s i o n e s P r o v i s i o n a l e s
+##### Sección Tercera · De Las Comisiones Provisionales
 
 ###### Artículo 69.
 
@@ -1827,7 +1851,7 @@ En estas Comisiones Provisionales participarán como integrantes, sólo con dere
 
 Al concluir sus actividades o el periodo de su vigencia, las Comisiones Provisionales deberán rendir un informe al Consejo General, sobre las actividades realizadas, en el que se incluya una valoración cuantitativa y cualitativa respecto del cumplimiento de la tarea encomendada.
 
-S e c c i ó n C u a r t a D e L o s C o m i t é s
+##### Sección Cuarta · De Los Comités
 
 ###### Artículo 73.
 
@@ -1879,9 +1903,9 @@ En el ejercicio de sus atribuciones, el Consejo General observará los lineamien
 
 El Comité observará en el ejercicio de sus atribuciones los lineamientos que al efecto emita el Instituto Nacional, cuando esto sea aplicable.
 
-C A P Í T U L O I V D E L A S A T R I B U C I O N E S D E L O S I N T E G R A N T E S D E L C O N S E J O G E N E R A L
+#### CAPÍTULO IV · DE LAS ATRIBUCIONES DE LOS INTEGRANTES DEL CONSEJO GENERAL
 
-S e c c i ó n P r i m e r a D e L a P r e s i d e n c i a D e l C o n s e j o
+##### Sección Primera · De La Presidencia Del Consejo
 
 ###### Artículo 77.
 
@@ -1925,7 +1949,7 @@ XVIII. Celebrar a más tardar el día 31 de diciembre del año anterior al de la
 
 XIX. Las demás que le confiera este Código.
 
-S e c c i ó n S e g u n d a D e L o s C o n s e j e r o s E l e c t o r a l e s
+##### Sección Segunda · De Los Consejeros Electorales
 
 ###### Artículo 78.
 
@@ -1949,7 +1973,7 @@ VIII. Guardar reserva y discreción de aquellos asuntos, que por razón de su en
 
 IX. Las demás que le confiere este Código.
 
-S e c c i ó n T e r c e r a D e L a S e c r e t a r í a D e l C o n s e j o
+##### Sección Tercera · De La Secretaría Del Consejo
 
 ###### Artículo 79.
 
@@ -1981,7 +2005,7 @@ X. Llevar el archivo del Consejo General y expedir copia certificada, previo cot
 
 XI. Las demás que le confiera este Código y el Reglamento Interno del Instituto Electoral o acuerde el Consejo General.
 
-S e c c i ó n C u a r t a D e L o s R e p r e s e n t a n t e s D e P a r t i d o s P o l í t i c o s Y G r u p o s P a r l a m e n t a r i o s
+##### Sección Cuarta · De Los Representantes De Partidos Políticos Y Grupos Parlamentarios
 
 ###### Artículo 80.
 
@@ -2007,9 +2031,9 @@ IX. Ser convocados a las actividades institucionales vinculadas a los asuntos co
 
 X. Solicitar a la Secretaría Ejecutiva las copias certificadas que estime pertinentes, las cuales serán expedidas sin costo alguno.
 
-C A P Í T U L O V D E L A J U N T A A D M I N I S T R A T I V A
+#### CAPÍTULO V · DE LA JUNTA ADMINISTRATIVA
 
-S e c c i ó n P r i m e r a N a t u r a l e z a E I n t e g r a c i ó n
+Sección Primera N a t u r a l e z a E I n t e g r a c i ó n
 
 ###### Artículo 81.
 
@@ -2019,7 +2043,7 @@ Se integra por la Presidencia del Consejo, quien también preside la Junta Admin
 
 Asimismo, formará parte de la Junta Administrativa, con derecho a voz y voto, el titular de la Secretaría Administrativa, quien será Secretario de la Junta Administrativa.
 
-S e c c i ó n S e g u n d a D e l F u n c i o n a m i e n t o
+##### Sección Segunda · Del Funcionamiento
 
 ###### Artículo 82.
 
@@ -2035,7 +2059,7 @@ El Secretario de la Junta tiene a su cargo vigilar que se cumplan los acuerdos a
 
 Cuando el tratamiento de los asuntos de la Junta Administrativa así lo requiera, podrá solicitarse la intervención de funcionarios del Instituto Electoral o invitados especiales, únicamente con derecho a voz.
 
-S e c c i ó n T e r c e r a D e L a s A t r i b u c i o n e s
+##### Sección Tercera · De Las Atribuciones
 
 ###### Artículo 83.
 
@@ -2173,9 +2197,9 @@ XXVIII. Aprobar los lineamientos y demás normas relativas al Ingreso, inducció
 
 XXIX. Las que le confiera este Código, el Estatuto del Servicio, el Reglamento en materia de Relaciones Laborales y demás normativa que le sea aplicable.
 
-C A P Í T U L O V I D E L O S Ó R G A N O S E J E C U T I V O S
+#### CAPÍTULO VI · DE LOS ÓRGANOS EJECUTIVOS
 
-S e c c i ó n P r i m e r a D e L a S e c r e t a r í a E j e c u t i v a
+##### Sección Primera · De La Secretaría Ejecutiva
 
 ###### Artículo 84.
 
@@ -2263,7 +2287,7 @@ Fracción añadida y publicada en la GOCDMX el 02 de junio de 2022
 
 XX. Las demás que le sean conferidas por este Código.
 
-S e c c i ó n S e g u n d a D e L a S e c r e t a r í a A d m i n i s t r a t i v a
+##### Sección Segunda · De La Secretaría Administrativa
 
 ###### Artículo 87.
 
@@ -2353,7 +2377,7 @@ Fracción añadida y publicada en la GOCDMX el 02 de junio de 2022
 
 XXV. Las demás que le confiere este Código.
 
-S e c c i ó n T e r c e r a D e L a s D i r e c c i o n e s E j e c u t i v a s
+##### Sección Tercera · De Las Direcciones Ejecutivas
 
 ###### Artículo 89.
 
@@ -2637,7 +2661,7 @@ XVII. Dar seguimiento a las actividades y necesidades de los Comités Ciudadanos
 
 XVIII. Las demás que le encomienden el Consejo General, su Presidente, el Director, este Código y la normatividad interna del Instituto.
 
-S e c c i ó n C u a r t a D e L a s U n i d a d e s T é c n i c a s
+##### Sección Cuarta · De Las Unidades Técnicas
 
 ###### Artículo 98.
 
@@ -2677,9 +2701,9 @@ Para efectos administrativos y orgánicos, las Unidades Técnicas dependerán de
 
 Las atribuciones de las Unidades Técnicas serán determinadas en la normatividad interna del Instituto Electoral, así como las relaciones, actividades de colaboración y apoyo que deban brindar. En dicha Normatividad Interna se determinarán las áreas que les apoyen en el cumplimiento de sus funciones.
 
-C A P Í T U L O V I I Ó R G A N O S C O N A U T O N O M Í A T É C N I C A Y D E G E S T I Ó N
+#### CAPÍTULO VII · ÓRGANOS CON AUTONOMÍA TÉCNICA Y DE GESTIÓN
 
-S e c c i ó n P r i m e r a D i s p o s i c i o n e s C o m u n e s
+##### Sección Primera · Disposiciones Comunes
 
 ###### Artículo 102.
 
@@ -2703,7 +2727,7 @@ Se deroga
 
 Para efectos administrativos y orgánicos, la Contraloría Interna estará adscrita al Consejo General..
 
-S e c c i ó n S e g u n d a D e L a C o n t r a l o r í a I n t e r n a
+##### Sección Segunda · De La Contraloría Interna
 
 ###### Artículo 103.
 
@@ -2799,7 +2823,9 @@ XXVIII. Las demás que le confiera este Código, las Leyes aplicables y el Regla
 
 ###### Artículo 106.
 
-Durante los procesos electorales y de participación ciudadana, la o el contralor interno deberá asumir e implementar, bajo su estricta responsabilidad, todas las medidas necesarias para que el cumplimiento de las atribuciones encomendadas a su área, en ningún caso, incida en la preparación y desarrollo de dichos procesos, ni retrasen la realización de las actividades vinculadas con los mismos. S e c c i ó n T e r c e r a D e L a U n i d a d T é c n i c a E s p e c i a l i z a d a D e F i s c a l i z a c i ó n
+Durante los procesos electorales y de participación ciudadana, la o el contralor interno deberá asumir e implementar, bajo su estricta responsabilidad, todas las medidas necesarias para que el cumplimiento de las atribuciones encomendadas a su área, en ningún caso, incida en la preparación y desarrollo de dichos procesos, ni retrasen la realización de las actividades vinculadas con los mismos.
+
+##### Sección Tercera · De La Unidad Técnica Especializada De Fiscalización
 
 ###### Artículo 107.
 
@@ -2835,7 +2861,7 @@ Se deroga
 
 *Artículo derogado y publicado en la GOCDMX el 02 de junio de 2022*
 
-C A P Í T U L O V I I I D E L O S Ó R G A N O S D E S C O N C E N T R A D O S
+#### CAPÍTULO VIII · DE LOS ÓRGANOS DESCONCENTRADOS
 
 ###### Artículo 110.
 
@@ -2847,7 +2873,7 @@ II. Los Consejos Distritales instalados sólo durante los procesos electorales l
 
 III. Las autoridades federales, de las entidades federativas, municipales y de la Ciudad de México están obligadas a proporcionar a los órganos desconcentrados del Instituto Electoral, los informes, las certificaciones y el auxilio de la fuerza pública que les soliciten y sean necesarios para el cumplimiento de sus atribuciones y resoluciones.
 
-C A P Í T U L O I X D E L A S D I R E C C I O N E S D I S T R I T A L E S
+C A P Í T U L O I X DE LAS DIRECCIONES DISTRITALES
 
 ###### Artículo 111.
 
@@ -2907,7 +2933,7 @@ XIV. Las demás que les confiera este Código, el Reglamento Interior del Instit
 
 Las atribuciones de los integrantes de las Direcciones Distritales son las previstas en el presente Código, en el Estatuto del Servicio y demás normativa aplicable.
 
-S e c c i ó n P r i m e r a D e L o s C o n s e j o s D i s t r i t a l e s
+##### Sección Primera · De Los Consejos Distritales
 
 ###### Artículo 115.
 
@@ -3185,7 +3211,7 @@ Las atribuciones de los Consejeros Distritales y representantes de Partidos Pol�
 
 Los Consejeros Distritales deben participar en el Programa de Capacitación que imparta la Unidad Técnica del Centro de Formación y Desarrollo.
 
-C A P Í T U L O X D E L A S M E S A S D I R E C T I V A S D E C A S I L L A
+C A P Í T U L O X DE LAS MESAS DIRECTIVAS DE CASILLA
 
 ###### Artículo 131.
 
@@ -3237,9 +3263,9 @@ En las mesas de sesiones de los consejos sólo ocuparán lugar y tomarán parte 
 
 Las autoridades federales, de las entidades federativas y municipales están obligadas a proporcionar a los órganos del Instituto Electoral, a petición de los presidentes respectivos, los informes, las certificaciones y el auxilio de la fuerza pública necesarios para el cumplimiento de sus funciones y resoluciones.
 
-C A P Í T U L O X I D E L O S S E R V I D O R E S D E L I N S T I T U T O E L E C T O R A L
+C A P Í T U L O X I DE LOS SERVIDORES DEL INSTITUTO ELECTORAL
 
-S e c c i ó n P r i m e r a D i s p o s i c i o n e s C o m u n e s
+##### Sección Primera · Disposiciones Comunes
 
 ###### Artículo 139.
 
@@ -3329,13 +3355,13 @@ El Instituto Electoral podrá acordar con sus servidores públicos, dar por term
 
 El personal del Instituto Electoral que deje de pertenecer al mismo, debe efectuar la entrega de los documentos, bienes y recursos bajo su custodia y rendir los informes de los asuntos que tenga bajo su responsabilidad. Para ello, en cada caso, deberá elaborarse el acta administrativa de entrega-recepción, con la intervención de la Contraloría Interna.
 
-S e c c i ó n S e g u n d a D e L a s B a s e s D e l E s t a t u t o D e L o s S e r v i d o r e s D e l I n s t i t u t o E l e c t o r a l
+##### Sección Segunda · De Las Bases Del Estatuto De Los Servidores Del Instituto Electoral
 
 ###### Artículo 151.
 
 El Consejo General emitirá las normas que regirán al personal eventual así como las que sean necesarias para cumplir las establecidas en el Estatuto del Servicio y demás disposiciones aplicables
 
-S e c c i ó n T e r c e r a D e l S e r v i c i o P r o f e s i o n a l E l e c t o r a l
+##### Sección Tercera · Del Servicio Profesional Electoral
 
 ###### Artículo 152.
 
@@ -3345,13 +3371,13 @@ Para asegurar el desempeño profesional de las actividades, los servidores públ
 
 Para cumplir el objeto del Servicio Profesional Electoral Nacional, el Instituto Electoral observará lo que establezca la Ley General, el Estatuto del Servicio y demás normativa aplicable.
 
-S e c c i ó n C u a r t a D e S u O r g a n i z a c i ó n
+##### Sección Cuarta · De Su Organización
 
 ###### Artículo 154.
 
 El Servicio Profesional Electoral Nacional se organizará de acuerdo a las bases que determinen la Ley General, el Estatuto del Servicio y demás normativa aplicable.
 
-S e c c i ó n Q u i n t a S i s t e m a s D e I n g r e s o , P e r m a n e n c i a Y S e p a r a c i ó n
+##### Sección Quinta · Sistemas De Ingreso, Permanencia Y Separación
 
 ###### Artículo 155.
 
@@ -3377,7 +3403,7 @@ La separación de las y los integrantes del Servicio Profesional Electoral Nacio
 
 Los actos y resoluciones derivados de los procedimientos de ingreso, permanencia y separación de los integrantes del Servicio Profesional Electoral Nacional del Instituto podrán ser controvertidos ante el Tribunal Electoral, a través de los procedimientos previstos en la ley de la materia, así como en las disposiciones de la Ley General, el Estatuto del Servicio y demás normas aplicables, una vez agotadas las instancias que establezca el Estatuto.
 
-S e c c i ó n S e x t a D e r e c h o s Y O b l i g a c i o n e s
+##### Sección Sexta · Derechos Y Obligaciones
 
 ###### Artículo 161.
 
@@ -3399,7 +3425,7 @@ IV. Proporcionar a los órganos competentes del Instituto Electoral, los datos p
 
 V. Excusarse de conocer asuntos que puedan implicar conflicto de intereses con las funciones que desempeña dentro del Servicio Profesional Electoral Nacional.
 
-C A P Í T U L O X I I R A M A A D M I N I S T R A T I V A
+#### CAPÍTULO XII · RAMA ADMINISTRATIVA
 
 ###### Artículo 163.
 
@@ -3409,9 +3435,9 @@ Se considerará como personal de la Rama Administrativa a aquél que ha obtenido
 
 El personal de la Rama Administrativa podrá inconformarse ante la Junta Administrativa por la violación a sus derechos laborales.
 
-T Í T U L O T E R C E R O D E L T R I B U N A L E L E C T O R A L D E L A C I U D A D D E M É X I C O
+### TÍTULO TERCERO · DEL TRIBUNAL ELECTORAL DE LA CIUDAD DE MÉXICO
 
-C A P Í T U L O I D I S P O S I C I O N E S G E N E R A L E S
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 165.
 
@@ -3507,9 +3533,9 @@ Particularmente, deben observar las previsiones y prohibiciones contempladas en 
 
 Así mismo, deben conducirse con imparcialidad y velar por la aplicación irrestricta del principio de legalidad en todas las diligencias y actuaciones en que intervengan y actividades vinculadas al cumplimiento del objeto y fines del Tribunal Electoral.
 
-C A P Í T U L O I I D E L P L E N O
+#### CAPÍTULO II · DEL PLENO
 
-S e c c i ó n P r i m e r a N a t u r a l e z a E I n t e g r a c i ó n
+Sección Primera N a t u r a l e z a E I n t e g r a c i ó n
 
 ###### Artículo 171.
 
@@ -3531,7 +3557,9 @@ El nombramiento de las y los Magistrados Electorales se ajustará a las bases qu
 
 De producirse la ausencia definitiva de alguna Magistrada o Magistrado Electoral, se notificará al Senado de la República para que actúe en ejercicio de sus competencias.
 
-Artículos 175. Los requisitos para ser Magistrada o Magistrado Electoral son los que contempla la Ley General.
+###### Artículo 175.
+
+Los requisitos para ser Magistrada o Magistrado Electoral son los que contempla la Ley General.
 
 ###### Artículo 176.
 
@@ -3581,7 +3609,7 @@ IX. Las demás que determine la Constitución de la Ciudad de México o las leye
 
 Las y los Magistrados Electorales gozarán de todas las garantías judiciales previstas en el artículo 17 de la Constitución a efecto de garantizar su independencia y autonomía, cuyo contenido mínimo se integra por la permanencia, la estabilidad en el ejercicio del cargo por el tiempo de su duración y la seguridad económica.
 
-S e c c i ó n S e g u n d a F u n c i o n a m i e n t o Y A t r i b u c i o n e s
+##### Sección Segunda · Funcionamiento Y Atribuciones
 
 ###### Artículo 178.
 
@@ -3687,7 +3715,7 @@ Las reuniones privadas se sujetarán a la regulación que se establezca en el Re
 
 La Presidencia del Tribunal podrá convocar a sesiones públicas o reuniones privadas en el momento y con la anticipación que considere pertinente para tratar asuntos urgentes, relevantes o que por cualquier circunstancia, a su juicio, sea necesario tratar o resolver.
 
-S e c c i ó n T e r c e r a D e L a M a g i s t r a d a O E l M a g i s t r a d o P r e s i d e n t e
+##### Sección Tercera · De La Magistrada O El Magistrado Presidente
 
 ###### Artículo 183.
 
@@ -3741,7 +3769,7 @@ XX. Las demás que prevea la Ley Electoral, este Código, la Ley Procesal Electo
 
 XXI. Proponer al Congreso de la Ciudad de México una terna para la elección de la persona titular de la Defensoría Pública de Participación Ciudadana y de Procesos Democráticos.
 
-S e c c i ó n C u a r t a D e L a s M a g i s t r a d a s Y L o s M a g i s t r a d o s E l e c t o r a l e s
+##### Sección Cuarta · De Las Magistradas Y Los Magistrados Electorales
 
 ###### Artículo 185.
 
@@ -3779,7 +3807,7 @@ XV. Nombrar y remover al personal jurídico y administrativo de su ponencia, pro
 
 XVI. Las demás que prevea este Código, la Ley Procesal y el Reglamento Interior del Tribunal Electoral.
 
-C A P Í T U L O I I I D E L A S P O N E N C I A S
+#### CAPÍTULO III · DE LAS PONENCIAS
 
 ###### Artículo 186.
 
@@ -3839,7 +3867,9 @@ V. Las demás previstas en este Código, el Reglamento Interior del Tribunal o q
 
 Las diligencias que deban practicarse fuera del Tribunal Electoral podrán ser realizadas por las y los Secretarios y Secretarias de Estudio y Cuenta, Secretarias y Secretarios Auxiliares o Actuarios. También podrán desahogarse diligencias con el apoyo de los juzgados federales o locales.
 
-C A P Í T U L O I V D E L A D E F E N S O R Í A P Ú B L I C A D E P A R T I C I P A C I Ó N C I U D A D A N A Y D E P R O C E S O S D E M O C R Á T I C O S S e c c i ó n P r i m e r a D i s p o s i c i o n e s C o m u n e s
+#### CAPÍTULO IV · DE LA DEFENSORÍA PÚBLICA DE PARTICIPACIÓN CIUDADANA Y DE PROCESOS DEMOCRÁTICOS
+
+##### Sección Primera · Disposiciones Comunes
 
 ###### Artículo 192.
 
@@ -3875,7 +3905,7 @@ Para la conformación de la estructura de la Defensoría será necesario contar 
 
 El Pleno del Tribunal acordará lo conducente para que se le proporcione a la Defensoría Pública de Participación Ciudadana y de Procesos Democráticos los recursos humanos y materiales necesarios para el cumplimiento de sus atribuciones, así como un espacio físico dentro de sus instalaciones para atención a la ciudadanía con diseño de acceso universal.
 
-S e c c i ó n S e g u n d a D e L a P e r s o n a T i t u l a r D e L a D e f e n s o r í a P ú b l i c a D e P a r t i c i p a c i ó n C i u d a d a n a Y D e P r o c e s o s D e m o c r á t i c o s
+##### Sección Segunda · De La Persona Titular De La Defensoría Pública De Participación Ciudadana Y De Procesos Democráticos
 
 ###### Artículo 194.
 
@@ -3923,7 +3953,7 @@ IV. No se conduzca observando los principios en materia electoral, y
 
 V. Incumpla reiteradamente con sus atribuciones.
 
-S e c c i ó n T e r c e r a F a c u l t a d e s D e L a P e r s o n a T i t u l a r D e L a D e f e n s o r í a P ú b l i c a D e P a r t i c i p a c i ó n C i u d a d a n a Y D e P r o c e s o D e m o c r á t i c o
+##### Sección Tercera · Facultades De La Persona Titular De La Defensoría Pública De Participación Ciudadana Y De Proceso Democrático
 
 ###### Artículo 197.
 
@@ -3983,7 +4013,7 @@ f) Con base en las evaluaciones, el Programa se modificará y/o adicionará en l
 
 g) Las demás que establece la presente Ley y la Ley de Participación Ciudadana.
 
-S e c c i ó n C u a r t a D e L a s Y L o s A b o g a d o s D e f e n s o r e s
+##### Sección Cuarta · De Las Y Los Abogados Defensores
 
 ###### Artículo 198.
 
@@ -3993,7 +4023,7 @@ Para ser designado abogado defensor se requiere, contar con título y cédula pr
 
 Las abogadas y abogados defensores serán nombrados por la persona Titular de la Defensoría Pública de Participación Ciudadana y de Procesos Democráticos por conducto de la o el Presidente del Tribunal, en dichas designaciones se garantizará la paridad de género.
 
-C A P Í T U L O V D E L A C O N T R A L O R Í A I N T E R N A D E L T R I B U N A L E L E C T O R A L
+#### CAPÍTULO V · DE LA CONTRALORÍA INTERNA DEL TRIBUNAL ELECTORAL
 
 ###### Artículo 200.
 
@@ -4059,9 +4089,9 @@ XXII. Requerir fundada y motivadamente a los órganos y servidores públicos del
 
 XXIII. Las demás que le confiera este Código y la normatividad aplicable.
 
-C A P Í T U L O V I D E L O S Ó R G A N O S E J E C U T I V O S
+#### CAPÍTULO VI · DE LOS ÓRGANOS EJECUTIVOS
 
-S e c c i ó n P r i m e r a D e L a S e c r e t a r í a G e n e r a l
+##### Sección Primera · De La Secretaría General
 
 ###### Artículo 203.
 
@@ -4127,7 +4157,7 @@ Para el desempeño de sus atribuciones, la Secretaría General cuenta con el apo
 
 La organización, funcionamiento y atribuciones de las áreas referidas, se rige por las disposiciones contenidas en el Reglamento Interior del Tribunal Electoral.
 
-S e c c i ó n S e g u n d a D e L a S e c r e t a r í a A d m i n i s t r a t i v a
+##### Sección Segunda · De La Secretaría Administrativa
 
 ###### Artículo 206.
 
@@ -4167,7 +4197,7 @@ VIII. Proveer lo necesario para que se publiquen los acuerdos y resoluciones del
 
 IX. Las demás previstas en este Código, el Reglamento Interior del Tribunal o las que le encomiende el Pleno o el Magistrado Presidente, o la Magistrada o el Magistrado Presidente.
 
-S e c c i ó n T e r c e r a D e L a D i r e c c i ó n G e n e r a l J u r í d i c a
+##### Sección Tercera · De La Dirección General Jurídica
 
 ###### Artículo 208.
 
@@ -4197,9 +4227,9 @@ VII. Preparar los proyectos de convenios de apoyo y colaboración que le solicit
 
 VIII. Las demás que le sean conferidas en el Reglamento Interior del Tribunal Electoral.
 
-C A P Í T U L O V I I D E L O S Ó R G A N O S A U X I L I A R E S
+#### CAPÍTULO VII · DE LOS ÓRGANOS AUXILIARES
 
-S e c c i ó n P r i m e r a C o o r d i n a c i o n e s
+##### Sección Primera · Coordinaciones
 
 ###### Artículo 211.
 
@@ -4227,7 +4257,7 @@ Corresponde a la Magistrada o Magistrado Presidente supervisar las actividades d
 
 Las funciones de las Coordinaciones estarán determinadas en el Reglamento Interior del Tribunal Electoral.
 
-S e c c i ó n S e g u n d a D e L a C o o r d i n a c i ó n D e A r c h i v o Y D o c u m e n t a c i ó n
+##### Sección Segunda · De La Coordinación De Archivo Y Documentación
 
 ###### Artículo 213.
 
@@ -4265,7 +4295,7 @@ XV. Supervisar el registro y organización del material documental que ingresa a
 
 XVI. Aquellas que se determinen en la legislación y la normatividad interna aplicable; así como las que su superior jerárquico le encomiende en relación con su puesto.
 
-S e c c i ó n T e r c e r a D e L a C o o r d i n a c i ó n D e D i f u s i ó n Y P u b l i c a c i ó n
+##### Sección Tercera · De La Coordinación De Difusión Y Publicación
 
 ###### Artículo 214.
 
@@ -4299,7 +4329,7 @@ XIII. Fortalecer la imagen institucional, a través de la difusión intra e inte
 
 XIV. Aquellas que se determinen en la normatividad interna aplicable; así como las que su superior jerárquico le encomiende en relación con su puesto.
 
-S e c c i ó n C u a r t a D e L a C o o r d i n a c i ó n D e T r a n s p a r e n c i a
+##### Sección Cuarta · De La Coordinación De Transparencia
 
 ###### Artículo 215.
 
@@ -4323,7 +4353,7 @@ VIII. Coadyuvar, apoyar y asesorar a todas las áreas del Tribunal en el cumplim
 
 IX. Aquellas que se determinen en la legislación y la normatividad interna aplicable; así como las que su superior/a jerárquico/a le encomiende en relación con su puesto.
 
-S e c c i ó n Q u i n t a D e L a C o o r d i n a c i ó n D e C o m u n i c a c i ó n S o c i a l
+##### Sección Quinta · De La Coordinación De Comunicación Social
 
 ###### Artículo 216.
 
@@ -4359,13 +4389,13 @@ XIV. Coordinar con la Unidad de Tecnologías de la Información la transmisión 
 
 XV. Aquellas que se determinen en la normatividad interna aplicable; así como las que su superior jerárquico le encomiende en relación con su puesto.
 
-S e c c i ó n S e x t a D e L a C o o r d i n a c i ó n D e V i n c u l a c i ó n
+##### Sección Sexta · De La Coordinación De Vinculación
 
 ###### Artículo 217.
 
 La Coordinación de Vinculación tendrá las facultades que mediante acuerdo el Pleno determine.
 
-S e c c i ó n S é p t i m a D e L a C o o r d i n a c i ó n D e G é n e r o Y D e r e c h o s H u m a n o s
+##### Sección Séptima · De La Coordinación De Género Y Derechos Humanos
 
 ###### Artículo 218.
 
@@ -4395,7 +4425,7 @@ XI. Incidir en la cultura de promover las medidas de protección de derechos hum
 
 XII. Revisar las políticas laborales para eliminar la discriminación basada en el género.
 
-S e c c i ó n O c t a v a D e l I n s t i t u t o D e F o r m a c i ó n Y C a p a c i t a c i ó n D e l T r i b u n a l E l e c t o r a l
+##### Sección Octava · Del Instituto De Formación Y Capacitación Del Tribunal Electoral
 
 ###### Artículo 219.
 
@@ -4407,9 +4437,9 @@ Para el correcto ejercicio de sus atribuciones, el Instituto de Formación y Cap
 
 Las y los Magistrados, las y los Secretarios de Estudio y Cuenta, Coordinadores y demás personal jurídico o administrativo, según corresponda, podrán participar en las actividades del Instituto de Formación y Capacitación, sin demérito de sus funciones.
 
-C A P Í T U L O V I I I D E L A S U N I D A D E S T É C N I C A S D E L T R I B U N A L E L E C T O R A L
+#### CAPÍTULO VIII · DE LAS UNIDADES TÉCNICAS DEL TRIBUNAL ELECTORAL
 
-S e c c i ó n P r i m e r a D i s p o s i c i o n e s C o m u n e s
+##### Sección Primera · Disposiciones Comunes
 
 ###### Artículo 221.
 
@@ -4425,7 +4455,7 @@ La o el Presidente del Tribunal Electoral, propondrá al Pleno el nombramiento o
 
 Sus ausencias serán cubiertas de acuerdo a lo establecido en el Reglamento Interior del Tribunal Electoral.
 
-S e c c i ó n S e g u n d a D e L a U n i d a d E s p e c i a l i z a d a D e P r o c e d i m i e n t o s S a n c i o n a d o r e s
+##### Sección Segunda · De La Unidad Especializada De Procedimientos Sancionadores
 
 ###### Artículo 223.
 
@@ -4457,7 +4487,7 @@ Los requisitos e impedimentos para ser designado titular de la Unidad Especializ
 
 La Unidad Especializada de Procesos Sancionadores estará adscrita a la Ponencia de la o el Magistrado Presidente. Para el adecuado cumplimiento de las tareas jurisdiccionales, sustanciación y resolución de los procedimientos sancionadores, esta Unidad Especializada estará integrada cuando menos por cuatro Secretarias o Secretarios de Estudio y Cuenta y cuatro Secretarias o Secretarios Auxiliares, entre otros servidores públicos, los cuales serán designados de manera directa por la o el Magistrado Presidente del Tribunal Electoral.
 
-S e c c i ó n T e r c e r a D e L a U n i d a d D e S e r v i c i o s I n f o r m á t i c o s
+##### Sección Tercera · De La Unidad De Servicios Informáticos
 
 ###### Artículo 227.
 
@@ -4487,7 +4517,7 @@ XI. Coordinar los mecanismos de transmisión de las sesiones públicas del Pleno
 
 XII. Las demás previstas en la normativa aplicable o las que le encomiende el Pleno o el Magistrado Presidente.
 
-S e c c i ó n C u a r t a D e L a U n i d a d D e E s t a d í s t i c a Y J u r i s p r u d e n c i a
+##### Sección Cuarta · De La Unidad De Estadística Y Jurisprudencia
 
 ###### Artículo 228.
 
@@ -4511,7 +4541,7 @@ VIII. Las demás previstas en la normativa aplicable.
 
 La información cuantitativa de la actividad jurisdiccional del Tribunal considerará los grupos de población conforme al enfoque de derechos humanos y la perspectiva de género.
 
-C A P Í T U L O I X D E L A S R E L A C I O N E S L A B O R A L E S
+C A P Í T U L O I X DE LAS RELACIONES LABORALES
 
 ###### Artículo 229.
 
@@ -4583,7 +4613,7 @@ Con independencia del nivel tabular, el Tribunal Electoral podrá acordar con su
 
 En caso de despido injustificado, el personal del Tribunal Electoral tendrá derecho a una indemnización de tres meses de salario más veinte días de salario por cada año de servicio prestados.
 
-S e c c i ó n P r i m e r a D e l P e r s o n a l E v e n t u a l
+##### Sección Primera · Del Personal Eventual
 
 ###### Artículo 234.
 
@@ -4593,7 +4623,7 @@ El personal eventual del Tribunal Electoral disfrutará de las medidas de protec
 
 La relación laboral del Tribunal Electoral con el personal eventual termina con la conclusión de la vigencia del contrato o con la reincorporación de la persona reemplazada temporalmente, en ambos casos, sólo procede el pago del finiquito correspondiente.
 
-S e c c i ó n S e g u n d a D e L a P r e s t a c i ó n D e S e r v i c i o s P r o f e s i o n a l e s
+##### Sección Segunda · De La Prestación De Servicios Profesionales
 
 ###### Artículo 235.
 
@@ -4601,13 +4631,13 @@ El Pleno del Tribunal Electoral podrá autorizar la contratación de personas po
 
 La relación jurídica entre el Tribunal Electoral y las personas físicas contratas por honorarios será estrictamente de naturaleza civil, y se sujetará a las leyes de la materia.
 
-S e c c i ó n T e r c e r a D e L a s R e s p o n s a b i l i d a d e s A d m i n i s t r a t i v a s
+##### Sección Tercera · De Las Responsabilidades Administrativas
 
 ###### Artículo 236.
 
 Las personas que desempeñen un empleo, cargo o comisión en el Instituto Electoral o en el Tribunal Electoral están sujetas al régimen de responsabilidades de los servidores públicos establecido en la Constitución Federal, la Constitución Local, la Ley General de Responsabilidades Administrativas, y la Ley de Responsabilidades Administrativas de la Ciudad de México.
 
-S e c c i ó n C u a r t a D e L a C o m i s i ó n D e C o n t r o v e r s i a s L a b o r a l e s Y A d m i n i s t r a t i v a s
+##### Sección Cuarta · De La Comisión De Controversias Laborales Y Administrativas
 
 ###### Artículo 237.
 
@@ -4639,9 +4669,9 @@ VI. Las demás que les confiera el Reglamento Interior del Tribunal Electoral.
 
 Las resoluciones que en materia laboral y de responsabilidad administrativa determine esta Comisión derivado de sus atribuciones, podrán ser recurribles por el interesado ante las instancias competentes, en términos de las leyes aplicables.
 
-L I B R O T E R C E R O D E L A S A S O C I A C I O N E S P O L Í T I C A S
+## LIBRO TERCERO · DE LAS ASOCIACIONES POLÍTICAS
 
-T Í T U L O P R I M E R O D I S P O S I C I O N E S P R E L I M I N A R E S
+### TÍTULO PRIMERO · DISPOSICIONES PRELIMINARES
 
 ###### Artículo 239.
 
@@ -4675,11 +4705,11 @@ Los partidos políticos respetarán los derechos de militancia, asociación y li
 
 Los Partidos Políticos con registro nacional y los Partidos Políticos con registro local en la Ciudad de México tienen el derecho a solicitar el registro de candidaturas a cargos locales de elección popular, sin perjuicio de las candidaturas sin partidos y en los términos y condiciones establecidas en la Ley de Partidos, el presente ordenamiento y las demás disposiciones aplicables, una vez que hayan acreditado ante el Instituto Electoral el respectivo Protocolo para Prevenir, Atender y Erradicar la Violencia Política en Razón de Género al interior del partido político.
 
-T Í T U L O S E G U N D O D E L A N A T U R A L E Z A , C O N S T I T U C I Ó N Y R E G I S T R O D E L A S A S O C I A C I O N E S P O L Í T I C A S
+### TÍTULO SEGUNDO · DE LA NATURALEZA, CONSTITUCIÓN Y REGISTRO DE LAS ASOCIACIONES POLÍTICAS
 
-C A P Í T U L O Ú N I C O D E L A S A G R U P A C I O N E S P O L Í T I C A S L O C A L E S
+#### CAPÍTULO ÚNICO · DE LAS AGRUPACIONES POLÍTICAS LOCALES
 
-S e c c i ó n P r i m e r a N a t u r a l e z a Y F i n e s
+##### Sección Primera · Naturaleza Y Fines
 
 ###### Artículo 243.
 
@@ -4795,7 +4825,7 @@ El Consejo General determinará el procedimiento de verificación de los requisi
 
 El Consejo General verificará que una Agrupación Política Local mantenga su existencia efectiva, por lo menos cada tres años, contados a partir de la fecha de su registro. La Comisión de Asociaciones Políticas presentará a la aprobación del Consejo General un dictamen relativo al procedimiento de verificación y, en los casos en que se determine la pérdida de registro, un proyecto de resolución por cada una de las agrupaciones que se encuentren en tal supuesto.
 
-S e c c i ó n S e g u n d a D e L o s D e r e c h o s Y O b l i g a c i o n e s
+##### Sección Segunda · De Los Derechos Y Obligaciones
 
 ###### Artículo 250.
 
@@ -4851,7 +4881,7 @@ XIII. No utilizar en su promoción los símbolos patrios, símbolos religiosos, 
 
 XIV. No utilizar bajo ninguna circunstancia, las denominaciones de "partido" o "partido político".
 
-S e c c i ó n T e r c e r a D e L a F u s i ó n
+##### Sección Tercera · De La Fusión
 
 ###### Artículo 252.
 
@@ -4865,7 +4895,7 @@ Para todos los efectos legales, la vigencia del registro de la nueva Agrupación
 
 El convenio de fusión deberá ser aprobado o rechazado por el Consejo General, dentro del término de treinta días hábiles siguientes al de su presentación.
 
-S e c c i ó n C u a r t a D e L a P é r d i d a D e R e g i s t r o
+##### Sección Cuarta · De La Pérdida De Registro
 
 ###### Artículo 254.
 
@@ -4901,9 +4931,9 @@ II. Una vez que la Agrupación Política Local afectada manifieste lo que a su d
 
 Cuando se determine la pérdida del registro de una Agrupación Política, se aplicará en lo conducente, tomando en cuenta su naturaleza jurídica y el modo de adquisición de sus bienes, el procedimiento para Partidos Políticos establecido en el presente Código y será publicada en la Gaceta Oficial de la Ciudad de México.
 
-T Í T U L O T E R C E R O D E L O S P A R T I D O S P O L Í T I C O S
+### TÍTULO TERCERO · DE LOS PARTIDOS POLÍTICOS
 
-C A P Í T U L O I N A T U R A L E Z A Y F I N E S
+#### CAPÍTULO I · NATURALEZA Y FINES
 
 ###### Artículo 256.
 
@@ -4961,7 +4991,7 @@ Siendo firme la declaración hecha por la autoridad competente, en el sentido de
 
 La declaratoria del Consejo General surtirá sus efectos en forma inmediata, salvo el caso de que se esté desarrollando un proceso electoral. En esta circunstancia, la resolución surtirá efectos, una vez que aquel haya concluido.
 
-C A P Í T U L O I I D E L A C O N S T I T U C I Ó N Y R E G I S T R O D E L O S P A R T I D O S P O L Í T I C O S L O C A L E S
+#### CAPÍTULO II · DE LA CONSTITUCIÓN Y REGISTRO DE LOS PARTIDOS POLÍTICOS LOCALES
 
 ###### Artículo 260.
 
@@ -5143,7 +5173,7 @@ Para el caso de que la solicitante no cumpla con los requisitos y criterios, el 
 
 Los Partidos Políticos de nuevo registro no podrán convenir frentes, coaliciones, fusiones o Candidaturas Comunes con otro Partido Político antes de la conclusión de la primera elección federal o local inmediata posterior a su registro, según corresponda.
 
-C A P Í T U L O I I I D E L A S P R E R R O G A T I V A S Y O B L I G A C I O N E S
+#### CAPÍTULO III · DE LAS PRERROGATIVAS Y OBLIGACIONES
 
 ###### Artículo 272.
 
@@ -5279,7 +5309,7 @@ XXIII. Garantizar la participación política de los integrantes de pueblos y co
 
 XXIV. Las demás que establezcan este Código y los ordenamientos aplicables.
 
-C A P Í T U L O I V D E L O S P R O C E S O S D E S E L E C C I Ó N I N T E R N A
+#### CAPÍTULO IV · DE LOS PROCESOS DE SELECCIÓN INTERNA
 
 ###### Artículo 274.
 
@@ -5465,9 +5495,9 @@ I. Que haya sido sancionado por actos anticipados de campaña o precampaña; y
 
 II. Que haya presentado su informe de gastos de precampaña después del límite establecido por la autoridad electoral competente.
 
-C A P Í T U L O V F R E N T E S , C O A L I C I O N E S E L E C T O R A L E S , C A N D I D A T U R A S C O M U N E S
+#### CAPÍTULO V · FRENTES, COALICIONES ELECTORALES, CANDIDATURAS COMUNES
 
-S e c c i ó n P r i m e r a D e L o s F r e n t e s
+##### Sección Primera · De Los Frentes
 
 ###### Artículo 291.
 
@@ -5485,7 +5515,7 @@ IV. Los propósitos que persiguen.
 
 El convenio que se celebre para integrar un Frente deberá presentarse al Instituto Electoral, el que dentro del término de diez días hábiles, resolverá si cumple los requisitos legales, y en su caso, disponer su publicación en la Gaceta Oficial de la Ciudad de México para que surta sus efectos. Las Asociaciones Políticas que integren un Frente, conservarán su personalidad jurídica, su registro y su identidad.
 
-S e c c i ó n S e g u n d a D e L a s C o a l i c i o n e s E l e c t o r a l e s
+##### Sección Segunda · De Las Coaliciones Electorales
 
 ###### Artículo 292.
 
@@ -5573,7 +5603,7 @@ Para efectos de fiscalización de gastos de campaña o procedimientos de aplicac
 
 En ningún caso las coaliciones electorales se considerarán como un solo partido para efectos de asignación de diputados por el principio de representación proporcional.
 
-S e c c i ó n T e r c e r a D e L a s C a n d i d a t u r a s C o m u n e s
+##### Sección Tercera · De Las Candidaturas Comunes
 
 ###### Artículo 298.
 
@@ -5623,9 +5653,9 @@ Los partidos políticos que postulen candidaturas comunes no podrán postular ca
 
 Artículo añadido y publicado en la GOCDMX el 02 de junio de 2023
 
-C A P Í T U L O V I D E L O S G O B I E R N O S D E C O A L I C I Ó N
+#### CAPÍTULO VI · DE LOS GOBIERNOS DE COALICIÓN
 
-S e c c i ó n P r i m e r a D i s p o s i c i o n e s G e n e r a l e s
+##### Sección Primera · Disposiciones Generales
 
 ###### Artículo 299.
 
@@ -5699,7 +5729,7 @@ La persona titular de la Jefatura de Gobierno hará del conocimiento del Congres
 
 Es deber de cada Partido Político coaligado apoyar el Programa de Gobierno de la Coalición en el Congreso de la Ciudad.
 
-C A P Í T U L O V I I D E L A S C A N D I D A T U R A S S I N P A R T I D O
+#### CAPÍTULO VII · DE LAS CANDIDATURAS SIN PARTIDO
 
 ###### Artículo 310.
 
@@ -5975,9 +6005,9 @@ El financiamiento privado de que dispongan los candidatos sin partido, estará s
 
 Son prerrogativas y derechos de las y los candidatos sin partido registrados las que establece la Constitución Federal, Constitución Local, Ley General de Instituciones y Procedimientos Electorales y este Código.
 
-C A P Í T U L O V I I I D E L F I N A N C I A M I E N T O D E L O S P A R T I D O S P O L Í T I C O S
+#### CAPÍTULO VIII · DEL FINANCIAMIENTO DE LOS PARTIDOS POLÍTICOS
 
-S e c c i ó n P r i m e r a D i s p o s i c i o n e s G e n e r a l e s
+##### Sección Primera · Disposiciones Generales
 
 ###### Artículo 327.
 
@@ -6011,7 +6041,7 @@ VII. Tampoco podrán recibir aportaciones de personas no identificadas, con exce
 
 Los Partidos Políticos informarán permanentemente al Instituto Electoral del responsable que hayan designado para la obtención y administración de sus recursos generales.
 
-S e c c i ó n S e g u n d a D e l F i n a n c i a m i e n t o P ú b l i c o
+##### Sección Segunda · Del Financiamiento Público
 
 ###### Artículo 331.
 
@@ -6071,7 +6101,7 @@ Las cantidades a que se refiere la fracción I de este artículo serán entregad
 
 Las partidas de financiamiento público federal podrán ser utilizadas para sufragar los gastos generados por las actividades ordinarias permanentes que realicen los Partidos Políticos. Los recursos podrán ser aplicados en las campañas electorales siempre y cuando dichas asignaciones no rebasen el tope de gastos en los términos de la normatividad aplicable por el Consejo General del Instituto Nacional, y en caso de delegación por el Instituto Electoral; y su origen, monto y destino se reporte a la autoridad competente, en los informes respectivos.
 
-S e c c i ó n T e r c e r a D e l F i n a n c i a m i e n t o P ú b l i c o E n E s p e c i e
+##### Sección Tercera · Del Financiamiento Público En Especie
 
 ###### Artículo 336.
 
@@ -6137,7 +6167,7 @@ Los Partidos Políticos podrán otorgar reconocimientos en efectivo a sus milita
 
 La cantidad máxima que podrá erogar un Partido Político para dicho concepto, no podrá exceder hasta 20 veces la Unidad de Cuenta de la Ciudad de México vigente.
 
-S e c c i ó n C u a r t a D e l F i n a n c i a m i e n t o P r i v a d o
+##### Sección Cuarta · Del Financiamiento Privado
 
 ###### Artículo 342.
 
@@ -6203,7 +6233,7 @@ III. Para el caso de las aportaciones de militantes, el dos por ciento de financ
 
 IV. Las aportaciones en dinero podrán realizarse en parcialidades y en cualquier tiempo, pero el monto total aportado durante un año por una persona física no podrá rebasar, según corresponda los límites establecidos en la fracción anterior.
 
-S e c c i ó n Q u i n t a D e l F i n a n c i a m i e n t o P r i v a d o E n E s p e c i e
+##### Sección Quinta · Del Financiamiento Privado En Especie
 
 ###### Artículo 346.
 
@@ -6243,7 +6273,7 @@ c) Los rendimientos financieros obtenidos a través de esta modalidad deberán d
 
 Los partidos políticos no podrán solicitar créditos provenientes de la banca de desarrollo para el financiamiento de sus actividades.
 
-C A P Í T U L O I X D E L A F I S C A L I Z A C I Ó N
+C A P Í T U L O I X DE LA FISCALIZACIÓN
 
 ###### Artículo 348.
 
@@ -6377,7 +6407,7 @@ Para el ejercicio de sus atribuciones, las autoridades de la Ciudad de México, 
 
 *Párrafo modificado y publicado en la GOCDMX el 02 de junio de 2022*
 
-C A P Í T U L O X D E L A P É R D I D A D E R E G I S T R O Y D E L A E X T I N C I Ó N D E L O S D E R E C H O S Y O B L I G A C I O N E S D E L O S P A R T I D O S P O L Í T I C O S
+C A P Í T U L O X DE LA PÉRDIDA DE REGISTRO Y DE LA EXTINCIÓN DE LOS DERECHOS Y OBLIGACIONES DE LOS PARTIDOS POLÍTICOS
 
 ###### Artículo 354.
 
@@ -6445,11 +6475,11 @@ f) Si realizado lo anterior quedasen bienes o recursos remanentes, los mismos se
 
 g) En todo tiempo deberá garantizarse al partido político de que se trate el ejercicio de las garantías que la Constitución Federal, la Constitución Local y las leyes establezcan para estos casos. Los acuerdos del Consejo General serán impugnables ante el Tribunal Electoral.
 
-L I B R O C U A R T O D E L O S P R O C E D I M I E N T O S E L E C T O R A L E S
+## LIBRO CUARTO · DE LOS PROCEDIMIENTOS ELECTORALES
 
-T Í T U L O P R I M E R O D E L O S P R O C E S O S E L E C T O R A L E S Y L O S P R O C E D I M I E N T O S D E P A R T I C I P A C I O N C I U D A D A N A
+### TÍTULO PRIMERO · DE LOS PROCESOS ELECTORALES Y LOS PROCEDIMIENTOS DE PARTICIPACION CIUDADANA
 
-C A P I T U L O I D I S P O S I C I O N E S G E N E R A L E S
+#### CAPITULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 356.
 
@@ -6465,7 +6495,7 @@ El día en que se reciba la votación de las elecciones ordinarias será conside
 
 Durante los procesos electorales y de participación ciudadana todos los días y horas son hábiles. Los plazos se contarán por días completos y cuando se señalen por horas se contarán de momento a momento.
 
-C A P Í T U L O I I D E L P R O C E S O E L E C T O R A L O R D I N A R I O
+#### CAPÍTULO II · DEL PROCESO ELECTORAL ORDINARIO
 
 ###### Artículo 358.
 
@@ -6491,7 +6521,7 @@ IV. Declaratorias de validez, que se inicia al concluir el cómputo de cada elec
 
 En el caso de la elección de Jefatura de Gobierno, esta etapa concluirá con el bando expedido por el Congreso de la Ciudad de México, para dar a conocer a los habitantes de la Ciudad de México, la declaración de titular de la Jefatura de Gobierno electo que hubiere hecho el Tribunal Electoral de la Ciudad de México en términos de la Constitución Local y del presente Código.
 
-C A P Í T U L O I I I D E L P R O C E S O E L E C T O R A L E X T R A O R D I N A R I O
+#### CAPÍTULO III · DEL PROCESO ELECTORAL EXTRAORDINARIO
 
 ###### Artículo 360.
 
@@ -6509,7 +6539,7 @@ Las convocatorias para la celebración de procesos electorales y de participaci�
 
 En ningún caso podrá participar en elecciones ordinarias o extraordinarias el partido político que hubiese perdido su registro con anterioridad a la fecha en que éstas deban realizarse. No obstante, podrá participar en una elección extraordinaria el partido que hubiese perdido su registro, siempre y cuando hubiera participado con candidato en la elección ordinaria que fue anulada.
 
-C A P Í T U L O I V D E L O S P R O C E D I M I E N T O S Y M E C A N I S M O S D E P A R T I C I P A C I Ó N C I U D A D A N A
+#### CAPÍTULO IV · DE LOS PROCEDIMIENTOS Y MECANISMOS DE PARTICIPACIÓN CIUDADANA
 
 ###### Artículo 362.
 
@@ -6539,9 +6569,9 @@ Para la realización e implementación de los procedimientos y mecanismos de par
 
 Para la recepción de la votación u opinión, se instalará un centro de votación, en el interior de cada colonia, barrio originario, pueblo o unidad habitacional, de tal manera, que la ciudadanía pueda emitir su voto u opinión, en lugares céntricos y de fácil acceso. Los Partidos Políticos que integran el Consejo General fungirán como garantes de los procesos de participación ciudadana.
 
-T Í T U L O S E G U N D O D E L A D E M O C R A C I A
+### TÍTULO SEGUNDO · DE LA DEMOCRACIA
 
-C A P Í T U L O Ú N I C O D E M O C R A C I A P A R T I C I P A T I V A
+#### CAPÍTULO ÚNICO · DEMOCRACIA PARTICIPATIVA
 
 ###### Artículo 364.
 
@@ -6581,9 +6611,9 @@ Para la recepción de la votación u opinión, se instalará un centro de votaci
 
 Los Partidos Políticos que integran el Consejo General fungirán como garantes de los procesos de participación ciudadana.
 
-T Í T U L O T E R C E R O D E L A G E O G R A F Í A E L E C T O R A L , L A C O L A B O R A C I Ó N R E G I S T R A L Y E L E C T O R A L
+### TÍTULO TERCERO · DE LA GEOGRAFÍA ELECTORAL, LA COLABORACIÓN REGISTRAL Y ELECTORAL
 
-C A P Í T U L O I A M B I T O T E R R I T O R I A L D E V A L I D E Z R E S P E C T O A L O S C A R G O S D E E L E C C I O N P O P U L A R
+#### CAPÍTULO I · AMBITO TERRITORIAL DE VALIDEZ RESPECTO A LOS CARGOS DE ELECCION POPULAR
 
 ###### Artículo 368.
 
@@ -6603,7 +6633,7 @@ Para efectos de este Libro se entenderá como colaboración registral al conjunt
 
 De conformidad con el artículo 41 de la Constitución Federal y la Ley General, el Instituto Electoral podrá celebrar convenios con el Instituto Nacional para la organización de los procesos electorales locales.
 
-C A P Í T U L O I I D E L A S L I S T A S N O M I N A L E S D E E L E C T O R E S Y S U R E V I S I Ó N
+#### CAPÍTULO II · DE LAS LISTAS NOMINALES DE ELECTORES Y SU REVISIÓN
 
 ###### Artículo 372.
 
@@ -6647,7 +6677,7 @@ En su caso, la Dirección Ejecutiva de Organización y Geoestadística Electoral
 
 Las Listas Nominales de Electores que se entreguen a los Partidos Políticos serán para su uso exclusivo y no podrán destinarse a finalidad u objeto distinto al de la revisión del Padrón Electoral y Listado Nominal. Cuando un Partido Político no desee conservarlas, deberá reintegrarlas al Instituto Electoral.
 
-C A P Í T U L O I I I T É C N I C A C E N S A L
+#### CAPÍTULO III · TÉCNICA CENSAL
 
 ###### Artículo 378.
 
@@ -6677,9 +6707,9 @@ Las listas nominales de electores del Padrón Electoral son las relaciones con l
 
 Durante el año de la elección y a fin de entregarlas a los representantes de los Partidos Políticos nacionales y a los candidatos sin partido, acreditados ante el Consejo General, el Instituto Electoral realizará las acciones tendientes a obtener de las autoridades nacionales electorales, las Listas Nominales de Electores. Los Partidos Políticos acreditados ante el Consejo General podrán presentar las observaciones que consideren pertinentes al Padrón Electoral conforme al procedimiento señalado en la Ley General y el Reglamento de Elecciones.
 
-T Í T U L O C U A R T O D I S P O S I C I O N E S P R E L I M I N A R E S
+### TÍTULO CUARTO · DISPOSICIONES PRELIMINARES
 
-C A P I T U L O I A C T O S P R E V I O S A L A J O R N A D A E L E C T O R A L
+#### CAPITULO I · ACTOS PREVIOS A LA JORNADA ELECTORAL
 
 ###### Artículo 379.
 
@@ -6821,7 +6851,7 @@ Los Partidos Políticos o Coaliciones al realizar la sustitución de candidatos 
 
 Los Candidatos sin partido que obtengan su registro no podrán ser sustituidos en ninguna de las etapas del proceso electoral. Tratándose de la fórmula de Diputaciones al Congreso de la Ciudad de México, será cancelado el registro de la fórmula completa cuando falte el propietario. La ausencia del suplente no invalidará la fórmula.
 
-C A P Í T U L O I I D E L A D O C U M E N T A C I Ó N Y M A T E R I A L E L E C T O R A L
+#### CAPÍTULO II · DE LA DOCUMENTACIÓN Y MATERIAL ELECTORAL
 
 ###### Artículo 386.
 
@@ -6937,9 +6967,9 @@ IV. Los destinados con motivo de la contratación de agencias y servicios person
 
 No se considerarán dentro de los topes de campaña los gastos que realicen los Partidos para su operación ordinaria y para el sostenimiento de sus órganos directivos, institutos y fundaciones.
 
-T Í T U L O Q U I N T O C A M P A Ñ A S E L E C T O R A L E S
+### TÍTULO QUINTO · CAMPAÑAS ELECTORALES
 
-C A P Í T U L O I D I S P O S I C I O N E S G E N E R A L E S
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 395.
 
@@ -6961,7 +6991,7 @@ II. Sesenta días antes del término previsto para finalizar las campañas elect
 
 Las campañas electorales deberán concluir tres días antes de celebrarse la jornada electoral. El día de la jornada electoral y durante los tres días anteriores no se permitirá la celebración ni la difusión de reuniones o actos públicos de campaña, de propaganda o de proselitismo electorales. La contravención a esta disposición, será sancionada en los términos de la Ley Procesal.
 
-C A P Í T U L O I I D I S P O S I C I O N E S P A R A E L C O N T R O L D E L A P R O P A G A N D A E L E C T O R A L
+#### CAPÍTULO II · DISPOSICIONES PARA EL CONTROL DE LA PROPAGANDA ELECTORAL
 
 ###### Artículo 397.
 
@@ -7093,7 +7123,7 @@ La Dirección Ejecutiva de Asociaciones Políticas y Fiscalización del Institut
 
 El Instituto Electoral podrá convenir con el órgano electoral federal medidas para la coordinación e intercambio de información respecto a lo establecido en el presente Capítulo.
 
-C A P Í T U L O I I I R E G L A S G E N E R A L E S P A R A L A C E L E B R A C I O N D E D E B A T E S Y E N C U E S T A S D E O P I N I Ó N
+#### CAPÍTULO III · REGLAS GENERALES PARA LA CELEBRACION DE DEBATES Y ENCUESTAS DE OPINIÓN
 
 ###### Artículo 409.
 
@@ -7133,9 +7163,9 @@ El cumplimiento de las disposiciones establecidas en el presente Capítulo, no i
 
 Los resultados oficiales de las elecciones, son exclusivamente los que den a conocer el Instituto Electoral, según corresponda y, en su caso, las autoridades jurisdiccionales competentes.
 
-T Í T U L O S E X T O D E L A S C A S I L L A S E L E C T O R A L E S
+### TÍTULO SEXTO · DE LAS CASILLAS ELECTORALES
 
-C A P Í T U L O I D E L A U B I C A C I Ó N D E C A S I L L A S
+#### CAPÍTULO I · DE LA UBICACIÓN DE CASILLAS
 
 ###### Artículo 411.
 
@@ -7173,7 +7203,7 @@ III. En sesión del Consejo Distrital que se celebre en la última semana del me
 
 IV. La Secretaría Ejecutiva del Consejo General ordenará la publicación de la lista de ubicación de casillas aprobadas, a más tardar el 15 de junio del año de la elección y ordenará una segunda publicación de la lista, en su caso, con los ajustes correspondientes, la última semana de junio del año de la elección. Quien presida los Consejos Distritales harán lo propio en los lugares públicos comprendidos en su distrito.
 
-C A P Í T U L O I I D E L A D E S I G N A C I Ó N D E L O S F U N C I O N A R I O S D E L A S M E S A S D I R E C T I V A S D E C A S I L L A
+#### CAPÍTULO II · DE LA DESIGNACIÓN DE LOS FUNCIONARIOS DE LAS MESAS DIRECTIVAS DE CASILLA
 
 ###### Artículo 414.
 
@@ -7219,7 +7249,7 @@ Durante el procedimiento para la designación de funcionarios de casilla deberá
 
 El Instituto Electoral, promoverá la participación de los ciudadanos en las tareas electorales. Los ciudadanos designados para integrar las mesas directivas de casilla, podrán excusarse de su responsabilidad, únicamente por causa justificada o de fuerza mayor, presentando dicha excusa por escrito ante el organismo que lo designó.
 
-C A P Í T U L O I I I D E L O S R E P R E S E N T A N T E S D E L O S P A R T I D O S P O L Í T I C O S Y C A N D I D A T O S S I N P A R T I D O
+#### CAPÍTULO III · DE LOS REPRESENTANTES DE LOS PARTIDOS POLÍTICOS Y CANDIDATOS SIN PARTIDO
 
 ###### Artículo 416.
 
@@ -7311,7 +7341,7 @@ g) En todo tiempo podrán presentar escritos de incidentes que se susciten duran
 
 h) Podrán comprobar la presencia de los representantes de su Partido Político en las Mesas Directivas de Casilla y recibir de ellos los informes relativos a su desempeño.
 
-C A P Í T U L O I V D E L O S O B S E R V A D O R E S E L E C T O R A L E S
+#### CAPÍTULO IV · DE LOS OBSERVADORES ELECTORALES
 
 ###### Artículo 419.
 
@@ -7377,9 +7407,9 @@ Si de la revisión referida se advirtiera la omisión de algún documento o requ
 
 La actuación de los observadores se sujetará a las normas y lineamientos que emita el Instituto Nacional. Asimismo, el Instituto Electoral podrá celebrar convenios sobre esta materia con el Instituto Nacional para llevar a cabo la coordinación de visitantes extranjeros en elecciones concurrentes y extraordinarias.
 
-T Í T U L O S É P T I M O D E L A J O R N A D A E L E C T O R A L
+### TÍTULO SÉPTIMO · DE LA JORNADA ELECTORAL
 
-C A P Í T U L O I G E N E R A L I D A D E S
+#### CAPÍTULO I · GENERALIDADES
 
 ###### Artículo 423.
 
@@ -7449,7 +7479,7 @@ Se considerará que existe una causa justificada para que los paquetes con los e
 
 Cuando medie caso fortuito o causa de fuerza mayor, se considerará que existe una causa justificada para que los paquetes con los expedientes de casilla o los instrumentos electrónicos para la recepción de la votación no sean entregados inmediatamente al Consejo Distrital. Los Consejos Distritales durante los tres días previos a la elección y el mismo día de la elección solicitarán por escrito a los Partidos Políticos, Coaliciones y Candidatos sin partido retirar su propaganda de los lugares en donde se instalarán las casillas. En forma complementaria, los Consejos Distritales tomarán las medidas necesarias para el retiro de la propaganda en dichos lugares, en términos de lo dispuesto por este Código. En todo caso, se hará bajo la vigilancia y supervisión de los Consejeros Electorales y representantes de los Partidos Políticos, Coaliciones y Candidatos sin partido.
 
-C A P Í T U L O I I D E L A I N S T A L A C I Ó N Y A P E R T U R A D E L A S C A S I L L A S
+#### CAPÍTULO II · DE LA INSTALACIÓN Y APERTURA DE LAS CASILLAS
 
 ###### Artículo 430.
 
@@ -7507,7 +7537,7 @@ III. Las boletas electorales serán rubricadas o selladas en la parte posterior 
 
 En el supuesto de que el representante del Partido Político o Candidato sin partido que resultó facultado en el sorteo se negare a rubricar o sellar las boletas, el representante que lo solicite tendrá ese derecho.
 
-C A P Í T U L O I I I D E L A V O T A C I Ó N
+#### CAPÍTULO III · DE LA VOTACIÓN
 
 ###### Artículo 433.
 
@@ -7579,7 +7609,7 @@ Quien presida declarará cerrada la votación al cumplirse alguno de los extremo
 
 El acta deberá ser firmada por los funcionarios y representantes de los Partidos Políticos y Candidatos sin partido; de conformidad con lo dispuesto en este Código y en su caso por la normatividad aplicable.
 
-C A P Í T U L O I V D E L E S C R U T I N I O Y C Ó M P U T O E N L A S C A S I L L A S
+#### CAPÍTULO IV · DEL ESCRUTINIO Y CÓMPUTO EN LAS CASILLAS
 
 ###### Artículo 442.
 
@@ -7693,7 +7723,7 @@ La Secretaría de la Mesa Directiva de Casilla correspondiente estará encargado
 
 Cumplidas las acciones a que se refiere el artículo anterior, quienes presidan las Mesas Directivas de Casilla, fijarán avisos en lugar visible del exterior de las mismas, con los resultados de cada una de las elecciones, los que serán firmados por ellos y los representantes que así deseen hacerlo.
 
-C A P Í T U L O V D E L A C L A U S U R A D E L A C A S I L L A Y L A R E M I S I Ó N A L C O N S E J O D I S T R I T A L
+#### CAPÍTULO V · DE LA CLAUSURA DE LA CASILLA Y LA REMISIÓN AL CONSEJO DISTRITAL
 
 ###### Artículo 448.
 
@@ -7719,7 +7749,7 @@ Se considerará que existe causa justificada para que los paquetes con los exped
 
 El Consejo General podrá establecer criterios con base en los cuales los Consejos Distritales autoricen a los auxiliares electorales para auxiliar a los Presidentes de las Mesas Directivas de Casilla en la entrega de los paquetes electorales.
 
-C A P Í T U L O V I D E L A S E G U R I D A D E N E L D E S A R R O L L O D E L A J O R N A D A E L E C T O R A L
+#### CAPÍTULO VI · DE LA SEGURIDAD EN EL DESARROLLO DE LA JORNADA ELECTORAL
 
 ###### Artículo 450.
 
@@ -7743,9 +7773,9 @@ Los juzgados de distrito y los de la Ciudad de México, permanecerán abiertos d
 
 Los titulares de las Notarías Públicas en ejercicio mantendrán abiertas sus oficinas el día de la elección y deberán atender las solicitudes que les hagan las autoridades electorales, los funcionarios de casilla, las y los ciudadanos y representantes de partidos políticos y de Candidatas o Candidatos sin partido, para dar fe de hechos o certificar documentos concernientes a la elección. Para estos efectos, el Colegio de Notarios publicará, cinco días antes del día de la elección, los nombres de sus miembros y los domicilios de sus oficinas.
 
-T Í T U L O O C T A V O O B T E N C I O N D E R E S U L T A D O S E L E C T O R A L E S
+### TÍTULO OCTAVO · OBTENCION DE RESULTADOS ELECTORALES
 
-C A P Í T U L O I R E A L I Z A C I O N D E L O S C Ó M P U T O S D I S T R I T A L E S
+#### CAPÍTULO I · REALIZACION DE LOS CÓMPUTOS DISTRITALES
 
 ###### Artículo 451.
 
@@ -7887,7 +7917,7 @@ Asimismo y en presencia de los representantes de los Partidos Políticos, Coalic
 
 Se podrá exceptuar de lo anterior el material electoral que pueda ser reutilizado en otros procesos electorales o de participación ciudadana.
 
-C A P Í T U L O I I D E L O S C Ó M P U T O S F I N A L E S
+#### CAPÍTULO II · DE LOS CÓMPUTOS FINALES
 
 ###### Artículo 459.
 
@@ -8027,15 +8057,17 @@ Para tal efecto, se deberá acreditar la residencia efectiva de los candidatos a
 
 El orden en el que se presenten los candidatos a concejales en las planillas será decidido por el partido político, coalición, candidatura común o candidatura sin partido.
 
-TRANSITORIOS DE LA NOTA ACLARATORIA AL DECRETO QUE CONTIENE LAS OBSERVACIONES DEL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO RESPECTO DEL DIVERSO POR EL QUE SE ABROGA EL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DEL DISTRITO FEDERAL Y LA LEY PROCESAL ELECTORAL DEL DISTRITO FEDERAL Y SE EXPIDE EL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO Y LA LEY PROCESAL ELECTORAL PARA CIUDAD DE MÉXICO; Y SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE PARTICIPACIÓN CIUDADANA DEL DISTRITO FEDERAL Y DEL CÓDIGO PENAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 7 DE JUNIO DE 2017, TOMO II, PUBLICADO EN LA GACETA OFICIAL EL 21 DE JUNIO DE 2017.
+**TRANSITORIOS DE LA NOTA ACLARATORIA AL DECRETO QUE CONTIENE LAS OBSERVACIONES DEL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO RESPECTO DEL DIVERSO POR EL QUE SE ABROGA EL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DEL DISTRITO FEDERAL Y LA LEY PROCESAL ELECTORAL DEL DISTRITO FEDERAL Y SE EXPIDE EL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO Y LA LEY PROCESAL ELECTORAL PARA CIUDAD DE MÉXICO; Y SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE PARTICIPACIÓN CIUDADANA DEL DISTRITO FEDERAL Y DEL CÓDIGO PENAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 7 DE JUNIO DE 2017, TOMO II, PUBLICADO EN LA GACETA OFICIAL EL 21 DE JUNIO DE 2017.**
 
-TRANSITORIO ÚNICO.- Publíquese en la Gaceta Oficial de la Ciudad de México.
+**TRANSITORIO**
+
+ÚNICO.- Publíquese en la Gaceta Oficial de la Ciudad de México.
 
 Recinto de la Asamblea Legislativa del Distrito Federal, a los catorce días del mes de junio del año dos mil diecisiete.
 
 POR LA MESA DIRECTIVA PRESIDENTE DIP. MAURICIO ALONSO TOLEDO GUTIÉRREZ (Firma) SECRETARIA DIP. REBECA PERALTA LEÓN (Firma) SECRETARIO DIP. LUCIANO JIMENO HUANOSTA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 111, Y SE DEROGA EL ARTÍCULO DÉCIMO SEGUNDO TRANSITORIO DEL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO, EN MATERIA ELECTORAL PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 02 DE ABRIL DE 2019.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 111, Y SE DEROGA EL ARTÍCULO DÉCIMO SEGUNDO TRANSITORIO DEL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO, EN MATERIA ELECTORAL PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 02 DE ABRIL DE 2019.**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -8045,7 +8077,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los 28 días del mes
 
 Con fundamento en lo dispuesto por los artículos 122, Apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7, párrafo primero, 10 fracción II, 12, y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los seis días del mes de marzo del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.-FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE DEROGA EL NUMERAL 1 Y SE REFORMA EL NUMERAL 2 AMBOS DEL ARTÍCULO 457 DEL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO PUBLICADO EN LA GACETA OFIAL DE LA CIUDAD DE MÉXICO EL 30 DE DICIEMBRE DE 2019.
+**TRANSITORIO DEL DECRETO POR EL QUE SE DEROGA EL NUMERAL 1 Y SE REFORMA EL NUMERAL 2 AMBOS DEL ARTÍCULO 457 DEL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO PUBLICADO EN LA GACETA OFIAL DE LA CIUDAD DE MÉXICO EL 30 DE DICIEMBRE DE 2019.**
 
 Primero. Túrnese a la Jefatura de Gobierno de la Ciudad de México para su correspondiente promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -8055,7 +8087,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintiocho días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintisiete días del mes de diciembre del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE REFORMAN EL ARTÍCULO 6, FRACCIÓN I, ARTÍCULO 13, PÁRRAFO PRIMERO, ARTÍCULO 76, FRACCIÓN VII; Y SE DEROGAN EL ARTÍCULO 4, APARTADO B, FRACCIÓN III, ARTÍCULO 13, PÁRRAFO TERCERO, ARTÍCULO 76, FRACCIÓN V, Y ARTÍCULO VIGÉSIMO QUINTO TRANSITORIO, DEL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 09 DE ENERO DE 2020.
+**TRANSITORIO DEL DECRETO POR EL QUE REFORMAN EL ARTÍCULO 6, FRACCIÓN I, ARTÍCULO 13, PÁRRAFO PRIMERO, ARTÍCULO 76, FRACCIÓN VII; Y SE DEROGAN EL ARTÍCULO 4, APARTADO B, FRACCIÓN III, ARTÍCULO 13, PÁRRAFO TERCERO, ARTÍCULO 76, FRACCIÓN V, Y ARTÍCULO VIGÉSIMO QUINTO TRANSITORIO, DEL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 09 DE ENERO DE 2020.**
 
 Primero.- Publíquese en la Gaceta Oficial de la Ciudad de México para su debida difusión.
 
@@ -8065,7 +8097,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintiocho días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los once días del mes de diciembre del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMAN EL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO Y LA LEY PROCESAL ELECTORAL PARA LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL EL 29 DE JULIO DE 2020.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMAN EL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO Y LA LEY PROCESAL ELECTORAL PARA LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL EL 29 DE JULIO DE 2020.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial de la Ciudad de México.
 
@@ -8085,7 +8117,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veinticuatro dí
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintiocho días del mes de julio del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID AURORA GÓMEZ SARACÍBAR.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO 403 DEL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 06 DE MAYO DE 2022.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO 403 DEL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 06 DE MAYO DE 2022.**
 
 Transitorios Primero. Remítase el presente Decreto a Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -8095,7 +8127,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintiocho días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los cinco días del mes de mayo del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL SE REFORMAN LOS ARTÍCULOS 33; 36; EL PRIMER PÁRRAFO Y LA FRACCIÓN IV DEL ARTÍCULO 37; LA FRACCIÓN XI DEL ARTÍCULO 50; LAS FRACCIONES I, IV Y V ASÍ COMO EL ÚLTIMO PÁRRAFO DEL ARTÍCULO 59; EL PRIMER PÁRRAFO DEL ART. 60; EL ARTÍCULO 61; LA FRACCIÓN IV DEL ARTÍCULO 63; EL ARTÍCULO 64; LA FRACCIÓN IV DEL ARTÍCULO 67; LA FRACCIÓN V DEL ARTÍCULO 80; LOS INCISOS N) Y Ñ) DE LA FRACCIÓN II, ASÍ COMO LA FRACCIÓN XVII DEL ARTÍCULO 83; PRIMER Y ÚLTIMO PÁRRAFO DEL ARTÍCULO 94; PRIMER PÁRRAFO, LAS FRACCIONES XIII, XIV Y XV DEL ARTÍCULO 95; EL ARTÍCULO 103; EL ARTÍCULO 107; LAS FRACCIONES I, II, IV, VII, VIII Y IX DEL ARTÍCULO 109; TERCER PÁRRAFO DEL ARTÍCULO 121; LA FRACCIÓN III DEL ARTÍCULO 124; LA FRACCIÓN II DEL ARTÍCULO 162; LA FRACCIÓN VI DEL ARTÍCULO 251; EL ARTÍCULO 265; LA FRACCIÓN V DEL ARTÍCULO 273;EL PRIMER PÁRRAFO Y LA FRACCIÓN V DEL ARTÍCULO 323; EL PRIMER PÁRRAFO DEL ARTÍCULO 348; EL ARTÍCULO 350; 351; PRIMER PÁRRAFO, FRACCIÓN I Y ÚLTIMO PÁRRAFO DEL ARTÍCULO 352; PRIMER Y ÚLTIMO PÁRRAFO DEL ARTÍCULO 353; FRACCIÓN III DEL ARTÍCULO 383; EL ARTÍCULO 406; Y PRIMER PÁRRAFO DEL ARTÍCULO 408. SE ADICIONA LA FRACCIÓN X BIS, UN PÁRRAFO Y LOS INCISOS A), B), C), D), E) Y F) AL ARTÍCULO 60; SE ADICIONA EL ARTÍCULO 60 BIS, LOS INCISOS A), B), C), D), E), F), G), H), I) Y J) A LA FRACCIÓN XII DEL ARTÍCULO 63; LA FRACCIÓN IV BIS AL ARTÍCULO 67; LOS INCISOS O), P) Y Q) A LA FRACCIÓN II DEL ARTÍCULO 83; LAS FRACCIONES XIX BIS, XIX TER Y XIX QUÁTER AL ARTÍCULO 86; LAS FRACCIONES XXIV BIS, XXIV TER Y XXIV QUÁTER AL ARTÍCULO 88; LAS FRACCIONES XXII BIS, XXII TER, XXII QUÁTER, XXII QUINQUIES Y XXII SEXIES AL ARTÍCULO 94; LAS FRACCIONES XV BIS CON LOS INCISOS A) Y B), XV TER, XV QUÁTER, XV QUINQUIES, XV SEXIES, XV SEPTIES, XV OCTIES Y XV NONIES DEL ARTÍCULO 95; SE AGREGAN LOS INCISOS A) Y B) DEL ARTÍCULO 103. SE DEROGA EL INCISO C) DE LA FRACCIÓN XI DEL ARTÍCULO 50; LAS FRACCIONES VII Y IX DEL ARTÍCULO 59; SE DEROGAN LAS FRACCIONES III Y X DEL ARTÍCULO 60; EL ARTÍCULO 65; EL ARTÍCULO 68; EL INCISO N) DE LA FRACCIÓN II DEL ARTÍCULO 83; EL SEGUNDO PÁRRAFO DEL ARTÍCULO 84; LA FRACCIÓN XVII DEL ARTÍCULO 86; LAS FRACCIONES III, V Y VI, ASÍ COMO EL ÚLTIMO PÁRRAFO DEL ARTÍCULO 98; LA FRACCIÓN II Y DOS PÁRRAFOS DEL ARTÍCULO 102, LOS PARRAFOS 2, 3, 4 Y 5 DEL ARTÍCULO 107; EL ARTÍCULO 108; EL ARTÍCULO 109. TODOS DEL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 02 DE JUNIO DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL SE REFORMAN LOS ARTÍCULOS 33; 36; EL PRIMER PÁRRAFO Y LA FRACCIÓN IV DEL ARTÍCULO 37; LA FRACCIÓN XI DEL ARTÍCULO 50; LAS FRACCIONES I, IV Y V ASÍ COMO EL ÚLTIMO PÁRRAFO DEL ARTÍCULO 59; EL PRIMER PÁRRAFO DEL ART. 60; EL ARTÍCULO 61; LA FRACCIÓN IV DEL ARTÍCULO 63; EL ARTÍCULO 64; LA FRACCIÓN IV DEL ARTÍCULO 67; LA FRACCIÓN V DEL ARTÍCULO 80; LOS INCISOS N) Y Ñ) DE LA FRACCIÓN II, ASÍ COMO LA FRACCIÓN XVII DEL ARTÍCULO 83; PRIMER Y ÚLTIMO PÁRRAFO DEL ARTÍCULO 94; PRIMER PÁRRAFO, LAS FRACCIONES XIII, XIV Y XV DEL ARTÍCULO 95; EL ARTÍCULO 103; EL ARTÍCULO 107; LAS FRACCIONES I, II, IV, VII, VIII Y IX DEL ARTÍCULO 109; TERCER PÁRRAFO DEL ARTÍCULO 121; LA FRACCIÓN III DEL ARTÍCULO 124; LA FRACCIÓN II DEL ARTÍCULO 162; LA FRACCIÓN VI DEL ARTÍCULO 251; EL ARTÍCULO 265; LA FRACCIÓN V DEL ARTÍCULO 273;EL PRIMER PÁRRAFO Y LA FRACCIÓN V DEL ARTÍCULO 323; EL PRIMER PÁRRAFO DEL ARTÍCULO 348; EL ARTÍCULO 350; 351; PRIMER PÁRRAFO, FRACCIÓN I Y ÚLTIMO PÁRRAFO DEL ARTÍCULO 352; PRIMER Y ÚLTIMO PÁRRAFO DEL ARTÍCULO 353; FRACCIÓN III DEL ARTÍCULO 383; EL ARTÍCULO 406; Y PRIMER PÁRRAFO DEL ARTÍCULO 408. SE ADICIONA LA FRACCIÓN X BIS, UN PÁRRAFO Y LOS INCISOS A), B), C), D), E) Y F) AL ARTÍCULO 60; SE ADICIONA EL ARTÍCULO 60 BIS, LOS INCISOS A), B), C), D), E), F), G), H), I) Y J) A LA FRACCIÓN XII DEL ARTÍCULO 63; LA FRACCIÓN IV BIS AL ARTÍCULO 67; LOS INCISOS O), P) Y Q) A LA FRACCIÓN II DEL ARTÍCULO 83; LAS FRACCIONES XIX BIS, XIX TER Y XIX QUÁTER AL ARTÍCULO 86; LAS FRACCIONES XXIV BIS, XXIV TER Y XXIV QUÁTER AL ARTÍCULO 88; LAS FRACCIONES XXII BIS, XXII TER, XXII QUÁTER, XXII QUINQUIES Y XXII SEXIES AL ARTÍCULO 94; LAS FRACCIONES XV BIS CON LOS INCISOS A) Y B), XV TER, XV QUÁTER, XV QUINQUIES, XV SEXIES, XV SEPTIES, XV OCTIES Y XV NONIES DEL ARTÍCULO 95; SE AGREGAN LOS INCISOS A) Y B) DEL ARTÍCULO 103. SE DEROGA EL INCISO C) DE LA FRACCIÓN XI DEL ARTÍCULO 50; LAS FRACCIONES VII Y IX DEL ARTÍCULO 59; SE DEROGAN LAS FRACCIONES III Y X DEL ARTÍCULO 60; EL ARTÍCULO 65; EL ARTÍCULO 68; EL INCISO N) DE LA FRACCIÓN II DEL ARTÍCULO 83; EL SEGUNDO PÁRRAFO DEL ARTÍCULO 84; LA FRACCIÓN XVII DEL ARTÍCULO 86; LAS FRACCIONES III, V Y VI, ASÍ COMO EL ÚLTIMO PÁRRAFO DEL ARTÍCULO 98; LA FRACCIÓN II Y DOS PÁRRAFOS DEL ARTÍCULO 102, LOS PARRAFOS 2, 3, 4 Y 5 DEL ARTÍCULO 107; EL ARTÍCULO 108; EL ARTÍCULO 109. TODOS DEL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 02 DE JUNIO DE 2022.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -8109,7 +8141,7 @@ QUINTO. Las comisiones actuales permanecerán vigentes hasta en tanto sean const
 
 Palacio Legislativo del Congreso de la Ciudad de México, a los veintiséis días del mes de mayo del año dos mil veintidós. POR LA MESA DIRECTIVA, DIPUTADO HÉCTOR DIAZ POLANCO, PRESIDENTE. - DIPUTADA MARCELA FUENTE CASTILLO, SECRETARIA. - DIPUTADA FRIDA JIMENA GUILLÉN ORTIZ, SECRETARIA. - (Firmas) Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, al primer día del mes de junio del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 29, EN SUS APARTADOS A, NUMERAL 2 Y C, INCISO B) DE LA CONSTITUCIÓN POLÍTICA DE LA CIUDAD DE MÉXICO. SE REFORMA LA FRACCIÓN III DEL ARTÍCULO 4; LA FRACCIÓN I DEL ARTÍCULO 6; EL PRIMER PÁRRAFO DEL ARTÍCULO 11; EL PRIMER Y ÚLTIMO PÁRRAFO DEL ARTÍCULO 13; LA FRACCIÓN I DEL ARTÍCULO 17; EL PRIMER PÁRRAFO Y LA FRACCIÓN V DEL ARTÍCULO 76 Y SE ADICIONA UN I. BIS AL ARTÍCULO 17; Y UN PÁRRAFO A LA FRACCIÓN III DEL ARTÍCULO 20 DEL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 30 DE NOVIEMBRE DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 29, EN SUS APARTADOS A, NUMERAL 2 Y C, INCISO B) DE LA CONSTITUCIÓN POLÍTICA DE LA CIUDAD DE MÉXICO. SE REFORMA LA FRACCIÓN III DEL ARTÍCULO 4; LA FRACCIÓN I DEL ARTÍCULO 6; EL PRIMER PÁRRAFO DEL ARTÍCULO 11; EL PRIMER Y ÚLTIMO PÁRRAFO DEL ARTÍCULO 13; LA FRACCIÓN I DEL ARTÍCULO 17; EL PRIMER PÁRRAFO Y LA FRACCIÓN V DEL ARTÍCULO 76 Y SE ADICIONA UN I. BIS AL ARTÍCULO 17; Y UN PÁRRAFO A LA FRACCIÓN III DEL ARTÍCULO 20 DEL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 30 DE NOVIEMBRE DE 2022.**
 
 PRIMERO. Remítase el presente Decreto a la Jefatura de Gobierno de la Ciudad de México para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -8121,7 +8153,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los ocho días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintinueve días del mes de noviembre del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA LA FRACCIÓN III Y SE ADICIONAN LAS FRACCIONES IV Y V DEL ARTÍCULO 18 DEL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 02 DE JUNIO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA LA FRACCIÓN III Y SE ADICIONAN LAS FRACCIONES IV Y V DEL ARTÍCULO 18 DEL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 02 DE JUNIO DE 2023.**
 
 PRIMERO. Remítase el presente Decreto a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -8131,7 +8163,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los treinta y un dí
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, al primer día del mes de junio del año dos mil veintitrés.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID AURORA GÓMEZ SARACÍBAR.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, NÉSTOR VARGAS SOLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL PÁRRAFO TERCERO Y SE ADICIONAN LOS PÁRRAFOS CUARTO, QUINTO Y SEXTO DEL ARTÍCULO 459 DEL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 02 DE JUNIO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL PÁRRAFO TERCERO Y SE ADICIONAN LOS PÁRRAFOS CUARTO, QUINTO Y SEXTO DEL ARTÍCULO 459 DEL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 02 DE JUNIO DE 2023.**
 
 PRIMERO. - Remítase el presente Decreto a la persona titular de la Jefatura de Gobierno de la Ciudad de México para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -8141,7 +8173,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los treinta y un dí
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, al primer día del mes de junio del año dos mil veintitrés.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN II BIS DEL APARTADO C DEL ARTÍCULO 4, SE MODIFICA LA FRACCIÓN X DEL ARTÍCULO 251, SE MODIFICA LA FRACCIÓN XII DEL ARTÍCULO 273 Y SE MODIFICA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 317, TODOS DEL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO, Y SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 1, 3 Y 8 DE LA LEY PROCESAL ELECTORAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 02 DE JUNIO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN II BIS DEL APARTADO C DEL ARTÍCULO 4, SE MODIFICA LA FRACCIÓN X DEL ARTÍCULO 251, SE MODIFICA LA FRACCIÓN XII DEL ARTÍCULO 273 Y SE MODIFICA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 317, TODOS DEL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO, Y SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 1, 3 Y 8 DE LA LEY PROCESAL ELECTORAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 02 DE JUNIO DE 2023.**
 
 PRIMERO. Remítase el presente decreto a la persona titular de la Jefatura de Gobierno de la Ciudad de México para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -8151,7 +8183,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los treinta y un dí
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, al primer día del mes de junio del año dos mil veintitrés.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID AURORA GÓMEZ SARACÍBAR.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA EL ARTÍCULO 4, APARTADO C), FRACCIÓN X; SE MODIFICA EL ARTÍCULO 16, SEGUNDO PÁRRAFO; Y SE MODIFICA EL ARTÍCULO 382, EN SU PÁRRAFO PRIMERO, DEL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 02 DE JUNIO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA EL ARTÍCULO 4, APARTADO C), FRACCIÓN X; SE MODIFICA EL ARTÍCULO 16, SEGUNDO PÁRRAFO; Y SE MODIFICA EL ARTÍCULO 382, EN SU PÁRRAFO PRIMERO, DEL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 02 DE JUNIO DE 2023.**
 
 PRIMERO.- Remítase el presente Decreto a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -8161,7 +8193,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los treinta y un dí
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, al primer día del mes de junio del año dos mil veintitrés.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN UNA FRACCIÓN II BIS AL INCISO C) DEL ARTÍCULO 4, UN TERCER PÁRRAFO A LA FRACCIÓN I DEL ARTÍCULO 6; UN SEGUNDO PÁRRAFO A LA FRACCIÓN XXX DEL ARTÍCULO 50 Y UNA FRACCIÓN XII BIS DEL ARTÍCULO 63; SE REFORMAN: EL INCISO S) DE LA FRACCIÓN XI DEL ARTÍCULO 36; EL SEGUNDO PÁRRAFO DEL INCISO E), FRACCIÓN II Y LA FRACCIÓN XXX, AMBOS DEL ARTÍCULO 50; EL PRIMER PÁRRAFO DEL ARTÍCULO 76 Y EL INCISO Q) DE LA FRACCIÓN II DEL ARTÍCULO 83; TODOS DEL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 02 DE JUNIO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN UNA FRACCIÓN II BIS AL INCISO C) DEL ARTÍCULO 4, UN TERCER PÁRRAFO A LA FRACCIÓN I DEL ARTÍCULO 6; UN SEGUNDO PÁRRAFO A LA FRACCIÓN XXX DEL ARTÍCULO 50 Y UNA FRACCIÓN XII BIS DEL ARTÍCULO 63; SE REFORMAN: EL INCISO S) DE LA FRACCIÓN XI DEL ARTÍCULO 36; EL SEGUNDO PÁRRAFO DEL INCISO E), FRACCIÓN II Y LA FRACCIÓN XXX, AMBOS DEL ARTÍCULO 50; EL PRIMER PÁRRAFO DEL ARTÍCULO 76 Y EL INCISO Q) DE LA FRACCIÓN II DEL ARTÍCULO 83; TODOS DEL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 02 DE JUNIO DE 2023.**
 
 PRIMERO. Remítase el presente decreto a la Jefatura de Gobierno de la Ciudad de México para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -8181,7 +8213,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los treinta y un dí
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, al primer día del mes de junio del año dos mil veintitrés.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA LA FRACCIÓN I DEL ARTÍCULO 6; LA FRACCIÓN I DEL ARTÍCULO 8; EL PÁRRAFO TERCERO Y LA FRACCIÓN III DEL ARTÍCULO 36; LA FRACCIÓN LII DEL ARTÍCULO 50; Y SE ADICIONA LA FRACCIÓN III BIS DEL ARTÍCULO 36; LA FRACCIÓN LIII DEL ARTÍCULO 50 Y EL ARTÍCULO 70 BIS, TODOS DEL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 02 DE JUNIO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA LA FRACCIÓN I DEL ARTÍCULO 6; LA FRACCIÓN I DEL ARTÍCULO 8; EL PÁRRAFO TERCERO Y LA FRACCIÓN III DEL ARTÍCULO 36; LA FRACCIÓN LII DEL ARTÍCULO 50; Y SE ADICIONA LA FRACCIÓN III BIS DEL ARTÍCULO 36; LA FRACCIÓN LIII DEL ARTÍCULO 50 Y EL ARTÍCULO 70 BIS, TODOS DEL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 02 DE JUNIO DE 2023.**
 
 PRIMERO.- Remítase el presente Decreto a la Jefatura de Gobierno de la Ciudad de México para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -8197,7 +8229,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los treinta días de
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, al primer día del mes de junio del año dos mil veintitrés.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID AURORA GÓMEZ SARACÍBAR.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 4, APARTADO C), FRACCIÓN III Y SE RECORREN LAS FRACCIONES SUBSECUENTES; ARTÍCULOS 14, 16, 22 Y 24 DEL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 02 DE JUNIO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 4, APARTADO C), FRACCIÓN III Y SE RECORREN LAS FRACCIONES SUBSECUENTES; ARTÍCULOS 14, 16, 22 Y 24 DEL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 02 DE JUNIO DE 2023.**
 
 PRIMERO. Remítase el presente Decreto a Jefatura de Gobierno para su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -8207,7 +8239,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veinticinco día
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, al primer día del mes de junio del año dos mil veintitrés.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID AURORA GÓMEZ SARACÍBAR.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 24, FRACCIÓN III y IV; 26, FRACCIONES II Y IV; 27, FRACCIONES V, INCISO A), VI, INCISOS G), H) E I); Y SE ADICIONA UNA FRACCIÓN XII AL ARTÍCULO 24, TODOS DEL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 02 DE JUNIO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 24, FRACCIÓN III y IV; 26, FRACCIONES II Y IV; 27, FRACCIONES V, INCISO A), VI, INCISOS G), H) E I); Y SE ADICIONA UNA FRACCIÓN XII AL ARTÍCULO 24, TODOS DEL CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 02 DE JUNIO DE 2023.**
 
 PRIMERO. REMÍTASE EL PRESENTE DECRETO A LA PERSONA TITULAR DE LA JEFATURA DE GOBIERNO DE LA CIUDAD DE MÉXICO PARA EFECTOS DE SU PUBLICACIÓN EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO. SEGUNDO. EL PRESENTE DECRETO ENTRARÁ EN VIGOR AL DÍA SIGUIENTE DE SU PUBLICACIÓN EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO.
 

@@ -3,16 +3,14 @@ title: Ley de Gobierno Digital y Firma Electrónica para el Estado de Tabasco y 
 slug: tabasco_ley_de_gobierno_digital_y_firma_electronica_para_el_estado_de_tabasco_y_sus_municipios
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2026-01-01'
-articles: 77
+last_reform: '2025-12-24'
+articles: 83
 source: https://congresotabasco.gob.mx/wp-content/uploads/2025/12/Ley-de-Gobierno-Digital-y-Firma-Electronica-para-el-Estado-de-Tabasco-y-sus-Municipios.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2025-12-24'
 ---
 
 # Ley de Gobierno Digital y Firma Electrónica para el Estado de Tabasco y sus Municipios
@@ -153,6 +151,8 @@ V. Igualdad: El uso de medios electrónicos en ningún caso implicará la existe
 
 VI. Cooperación: Comprende la necesaria colaboración interinstitucional en la utilización de medios electrónicos, a fin de garantizar tanto la interoperabilidad de los sistemas y soluciones adoptados por cada una de ellas como, en su caso, la prestación conjunta de servicios a los usuarios. En particular, se garantizará el reconocimiento mutuo de los documentos electrónicos y de los medios de identificación y autenticación que se ajusten a lo dispuesto en la presente Ley; y
 
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
+
 VII. Seguridad: Disponer de adecuados niveles de seguridad en la implantación y utilización de los medios electrónicos por los Sujetos Obligados, en cuya virtud se exigirá al menos el mismo nivel de garantías y seguridad que se requiere para la utilización de medios no electrónicos en la actividad administrativa.
 
 *DEROGADO P.O. 8692 SPTO. V 24-DIC-2025*
@@ -206,6 +206,8 @@ b) La persona titular de la Secretaría de Administración y Finanzas;
 c) La persona titular de la Secretaría Anticorrupción y Buen Gobierno;
 
 d) La persona titular de la Consejería Jurídica del Poder Ejecutivo del Estado;
+
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 e) La persona titular de la Secretaría de Educación;
 
@@ -304,6 +306,8 @@ I. Aprobar la Estrategia Digital y ordenar su publicación en el Periódico Ofic
 II. Impulsar los instrumentos que garanticen a los usuarios el derecho permanente de realizar trámites y servicios digitales, incluyendo aquellos que sirvan de orientación sobre los derechos y obligaciones que les otorga este ordenamiento, así como la protección de sus datos personales;
 
 III. Aprobar el Proyecto General de Estándares en materia de TIC y ordenar su publicación en el Periódico Oficial del Estado;
+
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 IV. Evaluar las acciones y avances de los Sujetos Obligados en la aplicación de criterios, normas y procedimientos relativos a la política de simplificación y digitalización;
 
@@ -443,6 +447,8 @@ X. Las demás que considere el Consejo Estatal, con motivo de avances tecnológi
 
 ##### SECCIÓN TERCERA · DE LOS PORTALES INFORMATIVOS A LOS PORTALES TRANSACCIONALES
 
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
+
 *Reformado P.O. 8412 SPTO. D 19-Abril-2023*
 
 ###### ARTÍCULO 19.
@@ -514,6 +520,8 @@ X. Contar con módulos de atención de la Ventanilla Digital Estatal en al menos
 *REFORMADO P.O. 8412 SPTO. D 19-ABRIL-2023*
 
 XI. Se deroga.
+
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 *ADICIONADO P.O. 8412 SPTO. D 19-ABRIL-2023*
 
@@ -607,9 +615,13 @@ Los Sujetos Obligados, en el ámbito de sus respectivas competencias, propiciar�
 
 ##### SECCIÓN SEGUNDA · DE LA INCLUSIÓN DIGITAL
 
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
+
 ###### ARTÍCULO 32.
 
 Los Sujetos Obligados establecerán estrategias de inclusión digital para los usuarios, reduciendo la brecha digital y eliminando las barreras existentes para el acceso a los servicios digitales, en concordancia con lo establecido en la Ley Nacional para Eliminar Trámites Burocráticos y los Estándares en materia de TIC que establece la presente ley.
+
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 ###### ARTÍCULO 33.
 
@@ -851,31 +863,43 @@ Las notificaciones electrónicas derivadas del uso de la Ventanilla Digital Esta
 
 *ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
 
-ARTÍCULO 47 SEXDECIES. El Expediente Digital Ciudadano, es la herramienta tecnológica, que constituye el conjunto de documentos electrónicos asociados a personas físicas o jurídicas colectivas, que pueden ser utilizados por cualquier autoridad competente para resolver trámites y servicios.
+###### ARTÍCULO 47 SEXDECIES.
+
+El Expediente Digital Ciudadano, es la herramienta tecnológica, que constituye el conjunto de documentos electrónicos asociados a personas físicas o jurídicas colectivas, que pueden ser utilizados por cualquier autoridad competente para resolver trámites y servicios.
 
 *ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
 
-ARTÍCULO 47 SEPTENDECIES. En la Ventanilla Digital Estatal serán resguardados los datos de los usuarios, mismos que deberán estandarizarse para promover la interoperabilidad y trazabilidad.
+###### ARTÍCULO 47 SEPTENDECIES.
+
+En la Ventanilla Digital Estatal serán resguardados los datos de los usuarios, mismos que deberán estandarizarse para promover la interoperabilidad y trazabilidad.
 
 *ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
 
-ARTÍCULO 47 OCTODECIES. La operación de la Ventanilla Digital Estatal debe acatar lo establecido en la legislación en materia de protección de datos personales.
+###### ARTÍCULO 47 OCTODECIES.
+
+La operación de la Ventanilla Digital Estatal debe acatar lo establecido en la legislación en materia de protección de datos personales.
 
 *ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
 
-ARTÍCULO 47 NOVODECIES. Los documentos electrónicos que se integren a la Ventanilla Digital Estatal, producirán los mismos efectos que las leyes otorgan a los documentos firmados autógrafamente y, en consecuencia, tendrán el mismo valor probatorio que las disposiciones aplicables les otorgan a estos.
+###### ARTÍCULO 47 NOVODECIES.
+
+Los documentos electrónicos que se integren a la Ventanilla Digital Estatal, producirán los mismos efectos que las leyes otorgan a los documentos firmados autógrafamente y, en consecuencia, tendrán el mismo valor probatorio que las disposiciones aplicables les otorgan a estos.
 
 La Ventanilla Digital Estatal deberá considerar mecanismos confiables de seguridad, disponibilidad, integridad, autenticidad, confidencialidad y custodia; como controles de acceso, bitácoras electrónicas, medidas criptográficas, evaluaciones de riesgo y auditorias técnicas, con base en la legislación en materia de gobierno digital.
 
 *ADICIONADO P.O. 8692 SPTO. V 24-DIC-2025*
 
-ARTÍCULO 47 VICIES. La Firma Electrónica Avanzada podrá ser utilizada por los usuarios en la Ventanilla Digital Estatal y con ello garantizar la acreditación de la personalidad jurídica, con base en la legislación y acuerdos correspondientes.
+###### ARTÍCULO 47 VICIES.
+
+La Firma Electrónica Avanzada podrá ser utilizada por los usuarios en la Ventanilla Digital Estatal y con ello garantizar la acreditación de la personalidad jurídica, con base en la legislación y acuerdos correspondientes.
 
 #### CAPÍTULO XII · DE LA FIRMA ELECTRÓNICA
 
 *REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
-ARTÍCUO 48. En los actos, comunicaciones, procedimientos administrativos, trámites y servicios que corresponda a los Sujetos Obligados, podrá emplearse la Firma Electrónica Avanzada, la cual tendrá los mismos efectos jurídicos que la firma autógrafa.
+###### ARTÍCULO 48.
+
+En los actos, comunicaciones, procedimientos administrativos, trámites y servicios que corresponda a los Sujetos Obligados, podrá emplearse la Firma Electrónica Avanzada, la cual tendrá los mismos efectos jurídicos que la firma autógrafa.
 
 ###### ARTÍCULO 49.
 
@@ -955,6 +979,8 @@ VIII. Por haberse comprobado que en el momento en que se expidió el certificado
 
 IX. Cancelación o suspensión del certificado a solicitud del interesado.
 
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
+
 ###### ARTÍCULO 57.
 
 Cuando un servidor público deje de prestar sus servicios y cuente con un certificado de Firma Electrónica Avanzada de acuerdo a las funciones que se le confirieron, el sujeto obligado que corresponda ordenará la cancelación de manera inmediata de todos los accesos que le permiten el desahogo de Firma Electrónica Avanzada para los trámites o servicios que le fueron encomendados en el ejercicio de sus funciones.
@@ -987,9 +1013,13 @@ Los datos personales proporcionados por los Sujetos Obligados deberán ser prote
 
 Las personas servidoras públicas de los Sujetos Obligados serán directamente responsables del manejo, disposición, protección y seguridad de los datos personales que se proporcionen para la realización de los trámites y servicios digitales, por lo que no los podrán ceder a terceros, salvo autorización expresa en contrario.
 
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
+
 Las disposiciones establecidas en este capítulo serán complementarias y deberán observar lo dispuesto en las disposiciones jurídicas aplicables en materia de protección de datos personales.
 
 #### CAPÍTULO XIV · RESPONSABILIDADES Y SANCIONES
+
+*REFORMADO P.O. 8692 SPTO. V 24-DIC-2025*
 
 ###### ARTÍCULO 63.
 

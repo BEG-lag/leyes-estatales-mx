@@ -3,13 +3,14 @@ title: Ley para la Protección de los Derechos de las Personas con Discapacidad 
 slug: yucatan_ley_para_la_proteccion_de_los_derechos_de_las_personas_con_discapacidad_del_esta_9861e922
 kind: ley
 jurisdiction: Yucatán
-last_reform: '2021-07-06'
+last_reform: '2021-07-05'
 articles: 120
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/7a7587_LEY%20PARA%20LA%20PROTECCI%C3%93N%20DE%20LOS%20DERECHOS%20DE%20LAS%20PERSONAS%20CON%20DISCAPACIDAD%20DEL%20ESTADO%20DE%20YUCAT%C3%81N%20(%C3%9Altima%20Ref%2005-07-21).doc
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2021-07-06'
 ---
 
 # Ley para la Protección de los Derechos de las Personas con Discapacidad del Estado de Yucatán
@@ -1562,7 +1563,7 @@ Derechos de las Personas con Discapacidad del Estado de Yucatán.
 
 Artículo Único. - Se adiciona el artículo 26 ter de la Ley para la Protección de los Derechos de las Personas con Discapacidad del Estado de Yucatán, para quedar como sigue:
 
-Artículo transitorio:
+**Artículo transitorio:**
 
 Primero.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -1700,7 +1701,7 @@ Artículo cuadragésimo tercero. Se reforma el inciso d) y se adiciona el inciso
 
 Artículo cuadragésimo cuarto. Se deroga el inciso c) de la fracción IV del artículo 25 de la Ley de Salud Mental del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s:**
+**Transitorio s:**
 
 Artículo primero. Entrada en vigor
 

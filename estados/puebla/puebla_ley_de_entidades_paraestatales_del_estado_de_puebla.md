@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-07-16'
 ---
 
 # Ley de Entidades Paraestatales del Estado de Puebla
@@ -250,6 +251,8 @@ La fusión o disolución de las empresas de participación estatal mayoritaria s
 
 Los fideicomisos públicos serán creados por Decreto de la persona titular del Poder Ejecutivo del Estado, contarán con una estructura orgánica análoga a la de un Organismo Público Descentralizado, que permita considerar a la mayoría de su personal como personas servidoras públicas y deberán participar dos o más dependencias en su Órgano de Gobierno.
 
+*Párrafo reformado el 09/mar/2011.*
+
 *Párrafo reformado el 09/mar/2011 y el 16/jul/2024.*
 
 *Párrafo reformado el 16/jul/2024.*
@@ -442,6 +445,8 @@ X.- Proponer al Titular del Poder Ejecutivo, de manera conjunta con las Secretar
 
 XI.- Nombrar y remover a propuesta de la o el Director General, a las personas servidoras públicas de la Entidad Paraestatal que ocupen
 
+*Fracción reformada el 27/jul/2018.*
+
 *Fracción reformada el 09/mar/2011 y el 16/jul/2024.*
 
 *Fracción reformada el 09/mar/2011.*
@@ -530,6 +535,10 @@ En aquellos casos en los que el Órgano de Gobierno o el Director General de la 
 
 En aquellas empresas en que el Gobierno del Estado participe con la suscripción del veinticinco al cincuenta por ciento (25 al 50%) del capital, las inversiones estatales se vigilarán a través del titular del órgano interno de control.
 
+*Fracción reformada el 16/jul/2024.*
+
+*Artículo reformado el 09/mar/2011.*
+
 *Párrafo adicionado el 30/mar/2012.*
 
 *Articulo reformado el 27/jul/2018.*
@@ -544,7 +553,9 @@ La enajenación de los títulos representativos del capital social propiedad del
 
 *Artículo reformado el 09/mar/2011 y el 16/jul/2024.*
 
-(Del DECRETO del Honorable Congreso del Estado, que expide la Ley de Entidades Paraestatales del Estado de Puebla, publicado en el Periódico Oficial del Estado el 19 de diciembre de 2003, Número 9, Sexta Sección, Tomo CCCXLIV).
+## TRANSITORIOS
+
+**(Del DECRETO del Honorable Congreso del Estado, que expide la Ley de Entidades Paraestatales del Estado de Puebla, publicado en el Periódico Oficial del Estado el 19 de diciembre de 2003, Número 9, Sexta Sección, Tomo CCCXLIV).**
 
 ARTÍCULO PRIMERO.- La presente Ley se publicará en el Periódico Oficial del Estado y entrará en vigor a partir del primero de enero de dos mil cuatro.
 
@@ -572,7 +583,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos.- Dado en el Palacio del Poder Ejecutivo, en la Heroica Puebla de Zaragoza, a los ocho días del mes de marzo de dos mil once.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. FERNANDO MANZANILLA PRIETO.- Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, que autoriza al Ejecutivo del Estado, para que durante el periodo correspondiente a su gestión gubernamental tramite y contrate ante el Banco Nacional de Obras y Servicios Públicos, S.N.C. o ante cualquier Institución de Crédito autorizada por la Legislación Federal aplicable, financiamientos hasta por la cantidad de Un Mil Quinientos Millones de Pesos, relativo al Fondo de Apoyo para Infraestructura y Seguridad y al Fondo Nacional de Infraestructura; a que modifique su deuda pública vigente y a contratar uno o varios financiamientos y/o empréstitos por la cantidad de \$750,000,000.00 (Setecientos Cincuenta Millones de Pesos 00/100 M.N.) o el equivalente al veinticinco por ciento de los ingresos correspondientes a los recursos del Fondo de Aportaciones para el Fortalecimiento de las Entidades Federativas que sean susceptibles de aceptación conforme a la ley; constituya un Fideicomiso cuyo objeto sea adquirir por cualquier título, de forma irrevocable, hasta la totalidad de los ingresos presentes y futuros provenientes del Impuesto Sobre Erogaciones por Remuneraciones al Trabajo Personal, así como la contratación de créditos, prestamos (Sic), empréstitos o financiamientos de cualquier naturaleza, incluyendo la emisión de valores, hasta por un monto de Tres Mil Quinientos Millones de Pesos; que reforma y adiciona diversas disposiciones de la Ley de Entidades Paraestatales del Estado de Puebla, y de la Ley de Deuda Pública para el Estado Libre y Soberano de Puebla; y que autoriza al Instituto Registral y Catastral del Estado de Puebla para que en la presente Administración Estatal constituya un Fideicomiso cuyo objeto sea adquirir por cualquier título, de forma irrevocable, hasta la totalidad de sus ingresos, presentes y futuros, derivados de los servicios prestados con relación al Registro Público de la Propiedad, así como la contratación de créditos, préstamos, empréstitos o financiamientos de cualquier naturaleza, incluyendo la emisión de valores hasta por un monto de Un Mil Quinientos Millones de Pesos, publicado en el Periódico Oficial del Estado el viernes 30 de marzo de 2012, Número 12, Sexta Sección, Tomo CDXLIII).
+**(Del DECRETO del Honorable Congreso del Estado, que autoriza al Ejecutivo del Estado, para que durante el periodo correspondiente a su gestión gubernamental tramite y contrate ante el Banco Nacional de Obras y Servicios Públicos, S.N.C. o ante cualquier Institución de Crédito autorizada por la Legislación Federal aplicable, financiamientos hasta por la cantidad de Un Mil Quinientos Millones de Pesos, relativo al Fondo de Apoyo para Infraestructura y Seguridad y al Fondo Nacional de Infraestructura; a que modifique su deuda pública vigente y a contratar uno o varios financiamientos y/o empréstitos por la cantidad de \$750,000,000.00 (Setecientos Cincuenta Millones de Pesos 00/100 M.N.) o el equivalente al veinticinco por ciento de los ingresos correspondientes a los recursos del Fondo de Aportaciones para el Fortalecimiento de las Entidades Federativas que sean susceptibles de aceptación conforme a la ley; constituya un Fideicomiso cuyo objeto sea adquirir por cualquier título, de forma irrevocable, hasta la totalidad de los ingresos presentes y futuros provenientes del Impuesto Sobre Erogaciones por Remuneraciones al Trabajo Personal, así como la contratación de créditos, prestamos (Sic), empréstitos o financiamientos de cualquier naturaleza, incluyendo la emisión de valores, hasta por un monto de Tres Mil Quinientos Millones de Pesos; que reforma y adiciona diversas disposiciones de la Ley de Entidades Paraestatales del Estado de Puebla, y de la Ley de Deuda Pública para el Estado Libre y Soberano de Puebla; y que autoriza al Instituto Registral y Catastral del Estado de Puebla para que en la presente Administración Estatal constituya un Fideicomiso cuyo objeto sea adquirir por cualquier título, de forma irrevocable, hasta la totalidad de sus ingresos, presentes y futuros, derivados de los servicios prestados con relación al Registro Público de la Propiedad, así como la contratación de créditos, préstamos, empréstitos o financiamientos de cualquier naturaleza, incluyendo la emisión de valores hasta por un monto de Un Mil Quinientos Millones de Pesos, publicado en el Periódico Oficial del Estado el viernes 30 de marzo de 2012, Número 12, Sexta Sección, Tomo CDXLIII).**
 
 ARTÍCULO PRIMERO.- El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.
 
@@ -586,7 +597,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Heroica Puebla de Zaragoza, a los doce días del mes de marzo de dos mil doce. El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. FERNANDO LUIS MANZANILLA PRIETO.- Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona el artículo 49 Bis a la Ley de Entidades Paraestatales del Estado de Puebla, en materia de Gobierno Digital e Incorporación del Uso y Aprovechamiento Estratégico de las Tecnologías de la Información; publicado en el Periódico Oficial del Estado de Puebla el día lunes 19 de octubre de 2015, Número 13, Quinta Sección, Tomo CDLXXXVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona el artículo 49 Bis a la Ley de Entidades Paraestatales del Estado de Puebla, en materia de Gobierno Digital e Incorporación del Uso y Aprovechamiento Estratégico de las Tecnologías de la Información; publicado en el Periódico Oficial del Estado de Puebla el día lunes 19 de octubre de 2015, Número 13, Quinta Sección, Tomo CDLXXXVI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -596,7 +607,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los seis días del mes de julio de dos mil quince. El Gobernador Constitucional del Estado. C. RAFAEL MORENO VALLE ROSAS. Rúbrica. El Encargado de Despacho de la Secretaría General de Gobierno. C. JORGE BENITO CRUZ BERMÚDEZ. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones VI y XIV del artículo 52, la fracción XI del 53, el 54 y el 58, todos de la Ley de Entidades Paraestatales del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 27 de julio de 2018, Número 20, Séptima Sección, Tomo DXIX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones VI y XIV del artículo 52, la fracción XI del 53, el 54 y el 58, todos de la Ley de Entidades Paraestatales del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 27 de julio de 2018, Número 20, Séptima Sección, Tomo DXIX).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.
 
@@ -606,7 +617,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintisiete días del mes de julio de dos mil dieciocho. El Gobernador Constitucional del Estado. C. JOSÉ ANTONIO GALI FAYAD. Rúbrica. El Secretario General de Gobierno. C. DIÓDORO HUMBERTO CARRASCO ALTAMIRANO. Rúbrica. El Secretario de la Contraloría. C. RODOLFO SÁNCHEZ CORRO. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción VII del artículo 10, el artículo 18, el segundo párrafo del artículo 27, el primer párrafo del artículo 28, la fracción V del artículo 39, las fracciones IX y XI del artículo 52, la fracción III del artículo 55 y el artículo 59, todos de la Ley de Entidades Paraestatales del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 16 de julio de 2024, Número 12, Cuarta Sección, Tomo DXCI). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción VII del artículo 10, el artículo 18, el segundo párrafo del artículo 27, el primer párrafo del artículo 28, la fracción V del artículo 39, las fracciones IX y XI del artículo 52, la fracción III del artículo 55 y el artículo 59, todos de la Ley de Entidades Paraestatales del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 16 de julio de 2024, Número 12, Cuarta Sección, Tomo DXCI). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 SEGUNDO. Se derogan todas las disposiciones legales que se opongan al presente Decreto.
 

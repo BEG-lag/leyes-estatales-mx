@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-31'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Hacienda del Municipio de Kaua, Yucatán
@@ -2240,7 +2242,7 @@ Articulo Segundo.- EL cobro de los derechos, así como las tasas, cuotas y tarif
 
 Artículo Tercero.- Se abroga la Ley de Hacienda del Municipio de Kaua, Yucatán, publicada en el Diario Oficial del Gobierno del Estado de Yucatán, el 24 de diciembre de 2019, mediante Decreto número 150.
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 
@@ -2298,7 +2300,7 @@ Artículo décimo segundo.- Se reforman los artículos 31, 32, 41, 67; se adicio
 
 Artículo décimo tercero. Se reforma la fracción V y se adicionan las fracciones VII y VIII al artículo 27; se reforma el cuarto párrafo del artículo 37; se adiciona el artículo 118 bis; se reforma el artículo 119, se adicionan los artículos 124-I, 124-J y 124-K, todos de la Ley de Hacienda del municipio de Ticul, Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero.- Este decreto entrará en vigor el día primero de enero del año dos mil veintiséis, previa publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 

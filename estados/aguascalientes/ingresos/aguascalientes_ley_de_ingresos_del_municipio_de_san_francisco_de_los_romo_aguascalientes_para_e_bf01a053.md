@@ -3,13 +3,15 @@ title: Ley de Ingresos del Municipio de San Francisco de los Romo, Aguascaliente
 slug: aguascalientes_ley_de_ingresos_del_municipio_de_san_francisco_de_los_romo_aguascalientes_para_e_bf01a053
 kind: ley
 jurisdiction: Aguascalientes
-last_reform: '2026-06-30'
+last_reform: '2025-12-26'
 articles: 281
 source: https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/2537
 publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-26'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de San Francisco de los Romo, Aguascalientes, para el Ejercicio Fiscal del Año 2026

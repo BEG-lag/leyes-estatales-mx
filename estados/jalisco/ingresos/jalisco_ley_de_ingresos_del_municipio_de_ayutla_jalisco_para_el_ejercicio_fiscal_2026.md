@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-23'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Ayutla, Jalisco para el ejercicio fiscal 2026
@@ -695,8 +697,6 @@ IV. En la construcción de obras nuevas o ampliaciones de fincas existentes ubic
 Los contribuyentes que acrediten tener la calidad de pensionados, jubilados, personas con discapacidad, viudos o que tengan 60 años o más y que sean ciudadanos mexicanos, serán beneficiados con la aplicación de una tarifa de factor 0.5 sobre el valor de las autorizaciones, permisos y del impuesto sobre negocios jurídicos, respecto de la casa que habiten, de la cual se compruebe que sean propietarios y que ésta sea su única propiedad mediante un certificado catastral.
 
 También se aplicara la tarifa señalada en el párrafo que antecede a las instituciones privadas, sociedades o asociaciones civiles dedicadas a las labores de asistencia o beneficencia social, siempre y cuando estén debida y legalmente autorizadas por las leyes correspondientes y a su vez, acrediten dedicarse a la atención a personas que por sus carencias socioeconómicas o por problemas de discapacidad, se vean impedidas para satisfacer sus propias necesidades básicas de subsistencia y desarrollo, así como la atención especializada a menores, adultos mayores y personas con discapacidad
-
-.
 
 V. Cuando se haya otorgado permisos de urbanización, y no se haga el pago de los derechos correspondientes, ni se deposite la fianza, dentro de los 90 días siguientes a la fecha de notificación del acuerdo de la Dependencia Municipal, el permiso quedará cancelado.
 
@@ -3444,8 +3444,6 @@ I. Por gastos de ejecución:
 
 Por la notificación de requerimiento de pago de créditos fiscales, no cubiertos en los plazos establecidos:
 
-\+
-
 a) Cuando se realicen en la cabecera municipal, el 5% sin que su importe sea menor al valor diario de una Unidad de Medida y Actualización.
 
 b) Cuando se realice fuera de la cabecera municipal el 8%, sin que su importe sea menor al valor diario de la Unidad de Medida y Actualización.
@@ -4000,8 +3998,6 @@ K. Convenios | - | | - | -
 
 L. Otros Ingresos de Libre Disposición | - | - | - | -
 
-\| | - | |
-
 2\. Transferencias Federales Etiquetadas | 32,115,650 | 33,721,433 | 32,115,650 | 32,115,650
 
 A. Aportaciones | 26,115,650 | 26,115,650 | 26,115,650 | 26,115,650.00
@@ -4014,13 +4010,9 @@ D. Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilac
 
 E. Otras Transferencias Federales Etiquetadas | - | - | - | -
 
-\| | - | |
-
 3\. Ingresos Derivados de Financiamientos | - | - | - | -
 
 A. Ingresos Derivados de Financiamientos | - | - | - | -
-
-\| | - | |
 
 4\. Total de Ingresos Proyectados | 103,141,061 | 100,988,858 | 101,401,096 | 103,479,659
 

@@ -11,7 +11,7 @@ captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 superseded_by: Código Nacional de Procedimientos Penales
-audit_note: Tiene cambios posteriores a la ley nacional de la materia (Código Nacional de Procedimientos Penales, DOF 2014-03-05), que abrogó las locales. Confirma si rige.
+audit_note: El Código Nacional de Procedimientos Penales (DOF 05-03-2014, transitorio Tercero) abrogó los códigos procesales penales de los estados para los procedimientos iniciados desde su entrada en vigor, a más tardar el 18-06-2016. Este texto sólo puede aplicar a asuntos anteriores.
 ---
 
 # Código de Procedimientos Penales para el Estado de Veracruz de Ignacio de la Llave
@@ -3228,7 +3228,7 @@ Felipe Amadeo Flores Espinosa, diputado presidente.-Rúbrica. Natalio Alejandro 
 
 Por tanto, en atención a lo dispuesto por los artículos 35 párrafo segundo y 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/01341, de los diputados presidente y secretario de la Quincuagésima Novena Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los veinticuatro días del mes de octubre del año dos mil tres.
 
-A t e n t a m e n t e
+Atentamente
 
 Sufragio efectivo. No reelección.
 

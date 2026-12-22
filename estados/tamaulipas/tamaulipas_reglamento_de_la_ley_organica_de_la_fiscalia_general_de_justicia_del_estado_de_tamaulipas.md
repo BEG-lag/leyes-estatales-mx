@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-12-19'
 ---
 
 # Reglamento de la Ley Orgánica de la Fiscalía General de Justicia del Estado de Tamaulipas
@@ -116,7 +117,7 @@ XII. Ministerio Público: La institución encargada de la prevención, investiga
 
 XIII. Peritos: Las personas con conocimientos especiales de la ciencia, arte, técnica, oficio o industria de que se trate;
 
-XIV. Policía: La Policía Ministerial, así como la de Investigación de la Fiscalía General y los agentes que formen parte de ella, así́ como todos los policías que pertenecen a las Instituciones de Seguridad Pública del Estado y sus municipios, que en el ámbito de sus respectivas competencias actúan bajo el mando y conducción del Ministerio Público, en la investigación de los delitos competencia de éste;
+XIV. Policía: La Policía Ministerial, así como la de Investigación de la Fiscalía General y los agentes que formen parte de ella, así como todos los policías que pertenecen a las Instituciones de Seguridad Pública del Estado y sus municipios, que en el ámbito de sus respectivas competencias actúan bajo el mando y conducción del Ministerio Público, en la investigación de los delitos competencia de éste;
 
 XV. Policía de Investigación: El cuerpo de policía adscrita a la Fiscalía General y considerados de manera particular, los agentes que forman parte de ella;
 
@@ -5192,7 +5193,7 @@ Artículo Décimo Quinto. Los asuntos que se encuentren en trámite a la entrada
 
 Artículo Décimo Sexto. Los recursos materiales y financieros de la Fiscalía General, asignados a unidades administrativas que dejen de requerirlos, serán reasignados a las unidades administrativas que por el presente ordenamiento se reestructuran o de nueva creación, que los requieran para el desempeño de sus funciones.
 
-Artículo Décimo Séptimo. La sesión de instalación del Consejo de Participación Ciudadana de la Fiscalía General, se llevará a cabo a convocatoria del Fiscal General, quien la presidirá, con la finalidad de elegir y designar a la persona Titular de la Presidencia del citado órgano colegiado, mediante acuerdo adoptado por mayoría de votos de los miembros presentes y, en caso de empate, la Presidencia tendrá́ el voto de calidad.
+Artículo Décimo Séptimo. La sesión de instalación del Consejo de Participación Ciudadana de la Fiscalía General, se llevará a cabo a convocatoria del Fiscal General, quien la presidirá, con la finalidad de elegir y designar a la persona Titular de la Presidencia del citado órgano colegiado, mediante acuerdo adoptado por mayoría de votos de los miembros presentes y, en caso de empate, la Presidencia tendrá el voto de calidad.
 
 El resultado de la designación a que se refiere el presente artículo, deberá notificarse por escrito al Consejo de Fiscales, por conducto de la Secretaría Técnica.
 

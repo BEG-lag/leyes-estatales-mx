@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-12-08'
 ---
 
 # Reglamento para la Organización, Promoción y Difusión de Debates entre las Candidaturas Registradas a los Distintos Cargos de Elección Popular en el Estado de Tamaulipas

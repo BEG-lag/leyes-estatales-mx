@@ -3,13 +3,14 @@ title: Ley de Mejora Regulatoria del Estado de Chihuahua
 slug: chihuahua_ley_de_mejora_regulatoria_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2015-08-08'
+last_reform: '2019-08-10'
 articles: 99
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1411.doc
 publisher: H. Congreso del Estado de Chihuahua
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
+audit_note: La Ley Nacional para Eliminar Trámites Burocráticos (DOF 16-07-2025), en su transitorio Décimo Tercero, abroga las leyes locales derivadas de la Ley General de Mejora Regulatoria dentro de los 180 días naturales siguientes a su entrada en vigor; el plazo venció alrededor del 13-01-2026. Esta ley es posterior a la general (se publicó el 10-08-2019) y la menciona, pero falta confirmar si deriva de ella y si el congreso local ya la sustituyó.
 ---
 
 # Ley de Mejora Regulatoria del Estado de Chihuahua

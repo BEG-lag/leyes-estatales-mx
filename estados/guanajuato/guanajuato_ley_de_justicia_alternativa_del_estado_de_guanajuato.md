@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-12-30'
+audit_note: 'La Ley General de Mecanismos Alternativos de Solución de Controversias (DOF 26-01-2024) dio un año a los congresos locales para actualizar sus leyes; si no lo hicieron, la ley general se aplica de manera directa (transitorios Tercero y Cuarto). No se encontró una actualización de este texto posterior a esa fecha: confirma qué rige.'
 ---
 
 # Ley de Justicia Alternativa del Estado de Guanajuato
@@ -203,8 +205,6 @@ II. El nombre, edad, nacionalidad, estado civil, profesión u oficio y domicilio
 III. Un capítulo de declaraciones, si se juzga necesario;
 
 IV. Un capítulo de los antecedentes que motivaron el trámite de la mediación y conciliación;
-
-\+
 
 *REFORMADA, P.O. 21 DE JUNIO DE 2011*
 

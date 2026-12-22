@@ -8,11 +8,25 @@ articles: 46
 source: https://www.congresocdmx.gob.mx/archivo-7cf599f30bd879082e11a4b10416bf40c0ada299.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2022-10-27'
+pending_reforms:
+- published: '2026-07-13'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-14'
+  articles:
+  - '6'
+  - '17'
+  - '21'
+  - '37'
+  - '45'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 13-07-2026 que este texto no incluye.
 ---
 
 # Ley de Operación e Innovación Digital para la Ciudad de México
+
+#### CAPÍTULO I · Consideraciones Generales
 
 ###### Artículo 1.
 
@@ -238,7 +252,7 @@ LXIX. Transparencia proactiva: Información que genere conocimiento público út
 
 LXX. Usabilidad: Las herramientas, procedimientos gubernamentales o interfaces de contacto ciudadano, digitales o presenciales, elaboradas por los Entes que buscarán la facilidad, sencillez, claridad y adaptabilidad de su uso por parte del usuario final de conformidad con las capacidades técnicas, económicas, administrativas y operativas de las redes del Gobierno de la Ciudad de México.
 
-C A P Í T U L O I I D e l a A g e n c i a D i g i t a l d e I n n o v a c i ó n P ú b l i c a
+#### CAPÍTULO II · De la Agencia Digital de Innovación Pública
 
 ###### Artículo 07.
 
@@ -350,7 +364,7 @@ XXIX. Contar con un Registro Electrónico de Trámites y Servicios de la Ciudad 
 
 XXX. Las demás que le otorgue la presente ley y otros ordenamientos jurídicos.
 
-C A P Í T U L O I I I D e l a G e s t i ó n d e D a t o s
+#### CAPÍTULO III · De la Gestión de Datos
 
 ###### Artículo 15.
 
@@ -424,7 +438,7 @@ XXII. Llevar a cabo la representación de la Ciudad de México en foros, institu
 
 XXIII. Las demás que las leyes señalen.
 
-C A P Í T U L O I V D e l G o b i e r n o A b i e r t o
+#### CAPÍTULO IV · Del Gobierno Abierto
 
 ###### Artículo 18.
 
@@ -594,7 +608,7 @@ IV. Una vez terminado el proceso de colaboración, se publicará el Plan de Acci
 
 V. Se llevará a cabo una evaluación trimestral de los avances en materia de gobierno abierto y la misma será entregada al Consejo de Gobierno Abierto.
 
-C A P Í T U L O V D e l G o b i e r n o D i g i t a l
+#### CAPÍTULO V · Del Gobierno Digital
 
 ###### Artículo 27.
 
@@ -684,7 +698,7 @@ XXXI. Formular normatividad y políticas en materia de tecnología, desarrollar 
 
 XXXII. Las demás que le señalen otros ordenamientos jurídicos.
 
-C A P Í T U L O V I D e l a G o b e r n a n z a T e c n o l ó g i c a
+#### CAPÍTULO VI · De la Gobernanza Tecnológica
 
 ###### Artículo 30.
 
@@ -974,7 +988,7 @@ III. Implementar los acuerdos del Consejo, así como dar seguimiento a los Plane
 
 IV. Las que le otorguen las Reglas de Operación Interna del Consejo.
 
-C A P Í T U L O V I I I D e l a s R e s p o n s a b i l i d a d e s A d m i n i s t r a t i v a s e n M a t e r i a d e D a t o s , G o b i e r n o A b i e r t o , G o b i e r n o D i g i t a l y G o b e r n a n z a D i g i t a l e n l a C i u d a d d e M é x i c o
+#### CAPÍTULO VIII · De las Responsabilidades Administrativas en Materia de Datos, Gobierno Abierto, Gobierno Digital y Gobernanza Digital en la Ciudad de México
 
 ###### Artículo 42.
 
@@ -1000,7 +1014,7 @@ V. Ocultar, omitir o falsear información de contratos, ingresos, egresos y decl
 
 VI. Obstruir el acceso a la información, gestión y procesamiento de datos atribución de la Agencia de acuerdo con la presente Ley.
 
-C A P Í T U L O I X D e l a s R e s p o n s a b i l i d a d e s e n M a t e r i a d e T r a n s p a r e n c i a
+C A P Í T U L O I X De las Responsabilidades en Materia de Transparencia
 
 ###### Artículo 45.
 
@@ -1034,7 +1048,7 @@ FIRMA DE LA FE DE ERRATAS AL DECRETO APROBADO POR EL PLENO DEL CONGRESO DE LA CI
 
 Palacio Legislativo del Congreso de la Ciudad de México, a los veinticinco días del mes de enero del año dos mil diecinueve. - DIPUTADO JOSÉ DE JESÚS MARTÍN DEL CAMPO CASTAÑEDA. – PRESIDENTE
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ABROGAN LA LEY DE FIRMA ELECTRÓNICA DEL DISTRITO FEDERAL, PUBLICADA EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 04 DE NOVIEMBRE DE 2009 Y LA LEY DE GOBIERNO ELECTRÓNICO DE LA CIUDAD DE MÉXICO, PUBLICADA EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 07 DE OCTUBRE DE 2015; SE DEROGA EL ARTÍCULO 33 DE LA LEY DE OPERACIÓN E INNOVACIÓN DIGITAL PARA LA CIUDAD DE MÉXICO. SE REFORMA EL ARTÍCULO 1803 DEL CÓDIGO CIVIL PARA EL DISTRITO FEDERAL. SE EXPIDE LA LEY DE CIUDADANÍA DIGITAL DE LA CIUDAD DE MÉXICO PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 09 DE ENERO DE 2020.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ABROGAN LA LEY DE FIRMA ELECTRÓNICA DEL DISTRITO FEDERAL, PUBLICADA EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 04 DE NOVIEMBRE DE 2009 Y LA LEY DE GOBIERNO ELECTRÓNICO DE LA CIUDAD DE MÉXICO, PUBLICADA EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 07 DE OCTUBRE DE 2015; SE DEROGA EL ARTÍCULO 33 DE LA LEY DE OPERACIÓN E INNOVACIÓN DIGITAL PARA LA CIUDAD DE MÉXICO. SE REFORMA EL ARTÍCULO 1803 DEL CÓDIGO CIVIL PARA EL DISTRITO FEDERAL. SE EXPIDE LA LEY DE CIUDADANÍA DIGITAL DE LA CIUDAD DE MÉXICO PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 09 DE ENERO DE 2020.**
 
 ARTÍCULO PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1060,7 +1074,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los trece días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los ocho días del mes enero del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- EL SECRETARIO DE CULTURA, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.- LA SECRETARIA DE DESARROLLO URBANO Y VIVIENDA, ILEANA AUGUSTA VILLALOBOS ESTRADA.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUIZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, GABRIELA RODRÍGUEZ RAMÍREZ.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, JESÚS ANTONIO ESTEVA MEDINA.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LARISA ORTÍZ QUINTERO.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, HAYDEÉ SOLEDAD ARAGÓN MARTÍNEZ.- FIRMA.- EL SECRETARIO DE TURISMO, CARLOS MACKINLAY GROHMANN.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, NÉSTOR VARGAS SOLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 6, FRACCIÓN LII DE LA LEY DE OPERACIÓN E INNOVACIÓN DIGITAL PARA LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE OCTUBRE DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 6, FRACCIÓN LII DE LA LEY DE OPERACIÓN E INNOVACIÓN DIGITAL PARA LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE OCTUBRE DE 2022.**
 
 PRIMERO. Remítase el presente Decreto a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

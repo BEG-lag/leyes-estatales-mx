@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2015-09-01'
 audit_note: Ley Nacional de Extinción de Dominio (DOF 2019-08-09) abrogó las leyes locales de esta materia. Puede seguir rigiendo asuntos anteriores.
 superseded_by: Ley Nacional de Extinción de Dominio
 ---
@@ -87,6 +88,8 @@ III.- Aquéllos que estén siendo utilizados para la comisión de delitos por un
 IV.- Aquellos que estén intitulados a nombre de terceros, pero existan suficientes elementos para determinar que son producto de delitos de delincuencia organizada, y el acusado por estos delitos se comporte como dueño.
 
 Se deroga
+
+8 Fracción reformada el 01/09/2015.
 
 9 Denominación reformada el 01/09/2015.
 

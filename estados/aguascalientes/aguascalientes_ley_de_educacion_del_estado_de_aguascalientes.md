@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-07'
+audit_note: 'El congreso aprobó el 10-12-2026 el decreto 728, que la reforma. No se pudo confirmar si ya se publicó: revisa el periódico oficial.'
 ---
 
 # Ley de Educación del Estado de Aguascalientes
@@ -18,7 +20,7 @@ audit_date: '2026-12-19'
 
 #### Capítulo IV · Del recurso administrativo
 
-T R A N S I T O R I O S
+TRANSITORIOS
 
 LEY DE EDUCACIÓN DEL ESTADO DE AGUASCALIENTES
 

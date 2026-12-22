@@ -3,13 +3,30 @@ title: Ley para la Operación y Funcionamiento de Establecimientos de Bebidas Al
 slug: tamaulipas_ley_para_la_operacion_y_funcionamiento_de_establecimientos_de_bebidas_alcoholica_d7f4d9b3
 kind: ley
 jurisdiction: Tamaulipas
-last_reform: '2026-01-01'
+last_reform: '2025-12-16'
 articles: 85
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20para%20la%20Operacion%20y%20Funcionamiento%2016-dic-2025-.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2025-12-16'
+pending_reforms:
+- published: '2026-12-18'
+  gazette: Periódico Oficial del Estado de Tamaulipas
+  decree: 66-1730
+  in_force: '2027-01-01'
+  articles:
+  - '6'
+  - '11'
+  - '14'
+  - '15'
+  - '17'
+  - '21'
+  - '30'
+  - '36'
+  - '40'
+  - '52'
 ---
 
 # Ley para la Operación y Funcionamiento de Establecimientos de Bebidas Alcohólicas para el Estado de Tamaulipas
@@ -100,9 +117,9 @@ Queda prohibido que en los establecimientos comerciales sea cual fuere su giro t
 
 ###### ARTÍCULO 10.
 
-En todo lo relacionado con la Fabricación, Envasamiento, Almacenamiento, Distribución, Enajenación y Consumo de Bebidas Alcohólicas, deberán observarse las prevenciones establecidas en la Ley General y Estatal de Salud y sus reglamentos, así́ como, a las normas oficiales y demás disposiciones que se expidan por las autoridades competentes.
+En todo lo relacionado con la Fabricación, Envasamiento, Almacenamiento, Distribución, Enajenación y Consumo de Bebidas Alcohólicas, deberán observarse las prevenciones establecidas en la Ley General y Estatal de Salud y sus reglamentos, así como, a las normas oficiales y demás disposiciones que se expidan por las autoridades competentes.
 
-#### CAPÍTULO III · DE LA CLASIFICACIÓN, DEFINICIÓN, CARACTERÍSTICAS Y REQUISITOS DE LOS GIROS
+#### CAPÍTULO III · DE LA CLASIFICACIÓN, DEFINICIÓN, CARACTERÍSTICAS Y REQUISITOS DE LOS GIROS
 
 ###### ARTÍCULO 11.
 
@@ -188,7 +205,7 @@ Los Establecimientos similares a los señalados en el artículo 11 de la present
 
 ###### ARTÍCULO 13.
 
-Con relación con la Venta de Bebidas Alcohólicas, se entenderá́ por:
+Con relación con la Venta de Bebidas Alcohólicas, se entenderá por:
 
 I. Mayoreo: Venta de Bebidas Alcohólicas en cartón o caja cerrada cuando esta sea mayor de cinco cajas o cartones; y
 
@@ -1034,7 +1051,7 @@ Dado en la residencia del Poder Ejecutivo, en Victoria, Capital del Estado de Ta
 
 ATENTAMENTE.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE TAMAULIPAS.- AMÉRICO VILLARREAL ANAYA.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.-HÉCTOR JOEL VILLEGAS GONZÁLEZ.- Rúbrica
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. 66-907, DEL 15 DE DICIEMBRE DE 2025 Y PUBLICADO EN EL PERIÓDICO OFICIAL EDICIÓN VESPETINA No. 150, DEL 16 DE DICIEMBRE DE 2025.
 

@@ -3,12 +3,14 @@ title: Ley de Ingresos del Municipio de El Carmen Tequexquitla, para el ejercici
 slug: tlaxcala_ley_de_ingresos_del_municipio_de_el_carmen_tequexquitla_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Tlaxcala
+last_reform: '2025-11-07'
 articles: 87
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/m13.docx
 publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de El Carmen Tequexquitla, para el ejercicio fiscal 2026
@@ -103,7 +105,77 @@ Para los efectos de esta Ley, son autoridades fiscales municipales aquellas a qu
 
 Es facultad de la Tesorería, a través del departamento de ingresos, la aplicación de esta
 
-Otros Derechos0.00Accesorios de Derechos0.00Productos7,895.98Productos7,895.98Productos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes deLiquidación o Pago0.00Aprovechamientos7,791.15Aprovechamientos7,791.15Aprovechamientos Patrimoniales0.00Accesorios de Aprovechamientos0.00Aprovechamientos no Comprendidos en la Ley de IngresosVigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago0.00Ingresos por Venta de Bienes, Prestación de Servicios y Otros Ingresos0.00Ingresos por Venta de Bienes y Prestación de Servicios deInstituciones Públicas de Seguridad Social0.00Ingresos por Venta de Bienes y Prestación de Servicios deEmpresas Productivas del Estado0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales y Fideicomisos No Empresariales y NoFinancieros0.00Ingresos por Venta de Bienes y Prestación de Servicios deEntidades Paraestatales Empresariales No Financieras con Participación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras Monetariascon Participación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios deEntidades Paraestatales Empresariales Financieras No Monetarias con Participación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios deFideicomisos Financieros Públicos con Participación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de losPoderes Legislativo y Judicial, y de los Órganos Autónomos0.00Otros Ingresos0.00Participaciones, Aportaciones, Convenios, Incentivos Derivados de laColaboración Fiscal y Fondos Distintos de Aportaciones\$ 94,053,438.00Participaciones42,162,462Aportaciones51,890,976Convenios0.00Incentivos Derivados de la Colaboración Fiscal0.00Fondos Distintos de Aportaciones0.00Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones yJubilaciones0.00Transferencias y Asignaciones0.00Subsidios y Subvenciones0.00Pensiones y Jubilaciones0.00Transferencias del Fondo Mexicano del Petróleo para laEstabilización y el Desarrollo0.00Ingresos Derivados de Financiamientos0.00Endeudamiento Interno0.00Endeudamiento Externo0.00Financiamiento Interno0.00Otros Derechos0.00Accesorios de Derechos0.00Productos7,895.98Productos7,895.98Productos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes deLiquidación o Pago0.00Aprovechamientos7,791.15Aprovechamientos7,791.15Aprovechamientos Patrimoniales0.00Accesorios de Aprovechamientos0.00Aprovechamientos no Comprendidos en la Ley de IngresosVigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago0.00Ingresos por Venta de Bienes, Prestación de Servicios y Otros Ingresos0.00Ingresos por Venta de Bienes y Prestación de Servicios deInstituciones Públicas de Seguridad Social0.00Ingresos por Venta de Bienes y Prestación de Servicios deEmpresas Productivas del Estado0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales y Fideicomisos No Empresariales y NoFinancieros0.00Ingresos por Venta de Bienes y Prestación de Servicios deEntidades Paraestatales Empresariales No Financieras con Participación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras Monetariascon Participación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios deEntidades Paraestatales Empresariales Financieras No Monetarias con Participación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios deFideicomisos Financieros Públicos con Participación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de losPoderes Legislativo y Judicial, y de los Órganos Autónomos0.00Otros Ingresos0.00Participaciones, Aportaciones, Convenios, Incentivos Derivados de laColaboración Fiscal y Fondos Distintos de Aportaciones\$ 94,053,438.00Participaciones42,162,462Aportaciones51,890,976Convenios0.00Incentivos Derivados de la Colaboración Fiscal0.00Fondos Distintos de Aportaciones0.00Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones yJubilaciones0.00Transferencias y Asignaciones0.00Subsidios y Subvenciones0.00Pensiones y Jubilaciones0.00Transferencias del Fondo Mexicano del Petróleo para laEstabilización y el Desarrollo0.00Ingresos Derivados de Financiamientos0.00Endeudamiento Interno0.00Endeudamiento Externo0.00Financiamiento Interno0.00Ley y del reglamento de dicho departamento. Los requerimientos y ejecuciones en materia fiscal son funciones de orden público del Ayuntamiento, que invariablemente serán determinadas y ordenadas por la Tesorería con auxilio del departamento de ingresos.
+Ley y del reglamento de dicho departamento. Los requerimientos y ejecuciones en materia fiscal son funciones de orden público del Ayuntamiento, que invariablemente serán determinadas y ordenadas por la Tesorería con auxilio del departamento de ingresos.
+
+Otros Derechos | 0.00
+
+Accesorios de Derechos | 0.00
+
+Productos | 7,895.98
+
+Productos | 7,895.98
+
+Productos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago | 0.00
+
+Aprovechamientos | 7,791.15
+
+Aprovechamientos | 7,791.15
+
+Aprovechamientos Patrimoniales | 0.00
+
+Accesorios de Aprovechamientos | 0.00
+
+Aprovechamientos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago | 0.00
+
+Ingresos por Venta de Bienes, Prestación de Servicios y Otros Ingresos | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Instituciones Públicas de Seguridad Social | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Empresas Productivas del Estado | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales y Fideicomisos No Empresariales y No Financieros | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales No Financieras con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras Monetarias con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras No Monetarias con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Fideicomisos Financieros Públicos con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de los Poderes Legislativo y Judicial, y de los Órganos Autónomos | 0.00
+
+Otros Ingresos | 0.00
+
+Participaciones, Aportaciones, Convenios, Incentivos Derivados de la Colaboración Fiscal y Fondos Distintos de Aportaciones | \$ 94,053,438.00
+
+Participaciones | 42,162,462
+
+Aportaciones | 51,890,976
+
+Convenios | 0.00
+
+Incentivos Derivados de la Colaboración Fiscal | 0.00
+
+Fondos Distintos de Aportaciones | 0.00
+
+Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones | 0.00
+
+Transferencias y Asignaciones | 0.00
+
+Subsidios y Subvenciones | 0.00
+
+Pensiones y Jubilaciones | 0.00
+
+Transferencias del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo | 0.00
+
+Ingresos Derivados de Financiamientos | 0.00
+
+Endeudamiento Interno | 0.00
+
+Endeudamiento Externo | 0.00
+
+Financiamiento Interno | 0.00
 
 El departamento de ingresos municipal, tendrá como principal función la de vigilar y aplicar los procedimientos correspondientes a las personas físicas y morales que están obligadas a contribuir para el gasto público, conforme a las leyes y demás disposiciones fiscales y reglamentarias, aplicables a nivel municipal.
 
@@ -709,7 +781,131 @@ c) Por cambio de giro, se aplicará la tarifa del inciso b) de esta fracción.
 
 Para el otorgamiento de autorización inicial, eventual y refrendo de licencias de funcionamiento para establecimientos comerciales, industriales, mercantiles y de servicios, la Administración Municipal expedirá
 
-Paletería y heladería10Panificadora15Pastelería20Pollería15Pollos asados al carbón con venta de cerveza en consumo de alimentos30Pollos asados o rosticería10.30Tortillería de comal3Recaudería10Productos naturistas y plantas medicinales15Purificadora de agua17SERVICIOS DE EDUCACIÓNEscuela20.60Educación preescolar (particular)20.60Escuela de estilismo profesional50Estancia infantil16Estudio fotográfico15TALLERES, MANTENIMIENTO, MATERIALES Y REMODELACIÓN DE BIENESFerretería36.05Materiales para construcción51.50Ferretería y tlapalería36.05Material electrónico15.45Muebles para baño y recubrimientos15.45Tlapalería15.45Balconería y herrería15.45Artesanías y talleres de artesanías4Reparadora de calzado10.30Carpintería11.33Compra y venta de madera acerada y materiales para carpintería11.33Autopartes eléctricas25Electricidad y plomería15Hojalatería y pinturas15Mecánico automotriz15Talachería / vulcanizadora10Troquelados10Compra venta de refacciones usadas10Refaccionaria20.60Venta de aceites y lubricantes20Vidriería y aluminios20Cerrajería10Compra venta de pinturas y solventes15HOSPEDAJEHotel150Hotel restaurante170Motel200Motel con servicio de vinos y licores400Auto hotel250SERVICIOS PROFESIONALESDespachos jurídicos61.8Despachos contables61.8Buffet de trámites y servicios80Buffet profesional de construcción80MATERIAL DE PAPELERÍA, OFICINA, TECNOLOGÍA Y REGALOSPapelería8.24Papelería e internet10Papelería, mercería y novedades12Papelería y regalos13Compra venta de teléfonos y accesorios15Videojuegos17Café internet19Internet21Internet y papelería23Internet y regalos25Paletería y heladería10Panificadora15Pastelería20Pollería15Pollos asados al carbón con venta de cerveza en consumo de alimentos30Pollos asados o rosticería10.30Tortillería de comal3Recaudería10Productos naturistas y plantas medicinales15Purificadora de agua17SERVICIOS DE EDUCACIÓNEscuela20.60Educación preescolar (particular)20.60Escuela de estilismo profesional50Estancia infantil16Estudio fotográfico15TALLERES, MANTENIMIENTO, MATERIALES Y REMODELACIÓN DE BIENESFerretería36.05Materiales para construcción51.50Ferretería y tlapalería36.05Material electrónico15.45Muebles para baño y recubrimientos15.45Tlapalería15.45Balconería y herrería15.45Artesanías y talleres de artesanías4Reparadora de calzado10.30Carpintería11.33Compra y venta de madera acerada y materiales para carpintería11.33Autopartes eléctricas25Electricidad y plomería15Hojalatería y pinturas15Mecánico automotriz15Talachería / vulcanizadora10Troquelados10Compra venta de refacciones usadas10Refaccionaria20.60Venta de aceites y lubricantes20Vidriería y aluminios20Cerrajería10Compra venta de pinturas y solventes15HOSPEDAJEHotel150Hotel restaurante170Motel200Motel con servicio de vinos y licores400Auto hotel250SERVICIOS PROFESIONALESDespachos jurídicos61.8Despachos contables61.8Buffet de trámites y servicios80Buffet profesional de construcción80MATERIAL DE PAPELERÍA, OFICINA, TECNOLOGÍA Y REGALOSPapelería8.24Papelería e internet10Papelería, mercería y novedades12Papelería y regalos13Compra venta de teléfonos y accesorios15Videojuegos17Café internet19Internet21Internet y papelería23Internet y regalos25las licencias y refrendos para negocios de acuerdo con la siguiente tarifa:
+las licencias y refrendos para negocios de acuerdo con la siguiente tarifa:
+
+Paletería y heladería | 10
+
+Panificadora | 15
+
+Pastelería | 20
+
+Pollería | 15
+
+Pollos asados al carbón con venta de cerveza en consumo de alimentos | 30
+
+Pollos asados o rosticería | 10.30
+
+Tortillería de comal | 3
+
+Recaudería | 10
+
+Productos naturistas y plantas medicinales | 15
+
+Purificadora de agua | 17
+
+SERVICIOS DE EDUCACIÓN
+
+Escuela | 20.60
+
+Educación preescolar (particular) | 20.60
+
+Escuela de estilismo profesional | 50
+
+Estancia infantil | 16
+
+Estudio fotográfico | 15
+
+TALLERES, MANTENIMIENTO, MATERIALES Y REMODELACIÓN DE BIENES
+
+Ferretería | 36.05
+
+Materiales para construcción | 51.50
+
+Ferretería y tlapalería | 36.05
+
+Material electrónico | 15.45
+
+Muebles para baño y recubrimientos | 15.45
+
+Tlapalería | 15.45
+
+Balconería y herrería | 15.45
+
+Artesanías y talleres de artesanías | 4
+
+Reparadora de calzado | 10.30
+
+Carpintería | 11.33
+
+Compra y venta de madera acerada y materiales para carpintería | 11.33
+
+Autopartes eléctricas | 25
+
+Electricidad y plomería | 15
+
+Hojalatería y pinturas | 15
+
+Mecánico automotriz | 15
+
+Talachería / vulcanizadora | 10
+
+Troquelados | 10
+
+Compra venta de refacciones usadas | 10
+
+Refaccionaria | 20.60
+
+Venta de aceites y lubricantes | 20
+
+Vidriería y aluminios | 20
+
+Cerrajería | 10
+
+Compra venta de pinturas y solventes | 15
+
+HOSPEDAJE
+
+Hotel | 150
+
+Hotel restaurante | 170
+
+Motel | 200
+
+Motel con servicio de vinos y licores | 400
+
+Auto hotel | 250
+
+SERVICIOS PROFESIONALES
+
+Despachos jurídicos | 61.8
+
+Despachos contables | 61.8
+
+Buffet de trámites y servicios | 80
+
+Buffet profesional de construcción | 80
+
+MATERIAL DE PAPELERÍA, OFICINA, TECNOLOGÍA Y REGALOS
+
+Papelería | 8.24
+
+Papelería e internet | 10
+
+Papelería, mercería y novedades | 12
+
+Papelería y regalos | 13
+
+Compra venta de teléfonos y accesorios | 15
+
+Videojuegos | 17
+
+Café internet | 19
+
+Internet | 21
+
+Internet y papelería | 23
+
+Internet y regalos | 25
 
 I. Por la expedición de la licencia de funcionamiento de los diferentes establecimientos, se aplicará la tarifa del siguiente tabulador:
 
@@ -809,7 +1005,65 @@ Restaurante | 25
 
 Carnicería | 25
 
-Internet y videojuegos28Imprenta18.54Florería12.36ROPA, CALZADO E IMAGENVenta de calzado (zapatería)15.45Estética unisex14.42Peluquería10Sastrería11Tintorería y planchado13.39Gimnasio12.36OTROS GIROS COMERCIALESCompra venta de desperdicios industriales100Venta de alimentos y forrajes para animales20Funeraria20Funeraria (embalsamiento, traslado, velación)35Lavado de autos15Lavanderías20Televisión de paga30Alquiler de vajillas y eventos sociales20Gasera400Gasolinera500Baños públicos10Industrias químicas800Instituciones bancarias o financieras300Telecomunicaciones300Autotransporte250Hidrocarburos300Almacenes o bodegas250Generadoras eléctricas y redes eléctricas1500Internet y videojuegos28Imprenta18.54Florería12.36ROPA, CALZADO E IMAGENVenta de calzado (zapatería)15.45Estética unisex14.42Peluquería10Sastrería11Tintorería y planchado13.39Gimnasio12.36OTROS GIROS COMERCIALESCompra venta de desperdicios industriales100Venta de alimentos y forrajes para animales20Funeraria20Funeraria (embalsamiento, traslado, velación)35Lavado de autos15Lavanderías20Televisión de paga30Alquiler de vajillas y eventos sociales20Gasera400Gasolinera500Baños públicos10Industrias químicas800Instituciones bancarias o financieras300Telecomunicaciones300Autotransporte250Hidrocarburos300Almacenes o bodegas250Generadoras eléctricas y redes eléctricas1500159.14 UMA, esto se determinará a consideración de la comisión de hacienda municipal tomando en cuenta las circunstancias, condiciones, ubicación, calidad de mercancías, servicios, instalaciones o declaración anual, mensual o bimestral del ejercicio o periodo inmediato anterior, y
+159.14 UMA, esto se determinará a consideración de la comisión de hacienda municipal tomando en cuenta las circunstancias, condiciones, ubicación, calidad de mercancías, servicios, instalaciones o declaración anual, mensual o bimestral del ejercicio o periodo inmediato anterior, y
+
+Internet y videojuegos | 28
+
+Imprenta | 18.54
+
+Florería | 12.36
+
+ROPA, CALZADO E IMAGEN
+
+Venta de calzado (zapatería) | 15.45
+
+Estética unisex | 14.42
+
+Peluquería | 10
+
+Sastrería | 11
+
+Tintorería y planchado | 13.39
+
+Gimnasio | 12.36
+
+OTROS GIROS COMERCIALES
+
+Compra venta de desperdicios industriales | 100
+
+Venta de alimentos y forrajes para animales | 20
+
+Funeraria | 20
+
+Funeraria (embalsamiento, traslado, velación) | 35
+
+Lavado de autos | 15
+
+Lavanderías | 20
+
+Televisión de paga | 30
+
+Alquiler de vajillas y eventos sociales | 20
+
+Gasera | 400
+
+Gasolinera | 500
+
+Baños públicos | 10
+
+Industrias químicas | 800
+
+Instituciones bancarias o financieras | 300
+
+Telecomunicaciones | 300
+
+Autotransporte | 250
+
+Hidrocarburos | 300
+
+Almacenes o bodegas | 250
+
+Generadoras eléctricas y redes eléctricas | 1500
 
 V. Tratándose del comercio ambulante o móvil se otorgará un permiso provisional para el ejercicio del comercio en zonas que el Municipio destine, siempre que no afecten a terceros o a la vía pública, y se cobrará de acuerdo a la siguiente tarifa:
 

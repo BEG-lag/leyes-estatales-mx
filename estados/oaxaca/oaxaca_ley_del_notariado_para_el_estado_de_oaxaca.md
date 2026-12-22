@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-10-10'
 ---
 
 # Ley del Notariado para el Estado de Oaxaca
@@ -74,7 +75,7 @@ Las autoridades competentes conjuntamente con el Colegio de Notarios, mediante c
 
 En casos de emergencia sanitarias declaradas por la autoridad competente, el programa anual también deberá prever mecanismos de difusión y orientación respecto del testamento privado, así como contar con formatos ajustados a la legislación civil vigente y disponibles para ser descargados de forma gratuita.
 
-*Artículo adicionado mediante decreto número 1682, aprobado por la LXIV Legislatura del Estado el 9 de septiembre del 2020 y publicado en el Periódico Oficial número 41 Quinta Sección, de fecha 10 de octubre del*
+*Artículo adicionado mediante decreto número 1682, aprobado por la LXIV Legislatura del Estado el 9 de septiembre del 2020 y publicado en el Periódico Oficial número 41 Quinta Sección, de fecha 10 de octubre del 2020*
 
 ### TITULO SEGUNDO · ORGANIZACION DE LOS NOTARIOS
 
@@ -1164,7 +1165,7 @@ P.O. 16 ABRIL DEL 2010
 
 ARTÍCULO ÚNICO.- Se REFORMA la fracción III del artículo 12 de la Ley del Notariado para el Estado de Oaxaca.
 
-**T R A N S I T O R I O**
+**TRANSITORIO**
 
 ÚNICO.- Este Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 

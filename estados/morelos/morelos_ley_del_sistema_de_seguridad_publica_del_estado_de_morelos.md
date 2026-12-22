@@ -3,9 +3,9 @@ title: Ley del Sistema de Seguridad Pública del Estado de Morelos
 slug: morelos_ley_del_sistema_de_seguridad_publica_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2026-01-22'
 articles: 243
 source: https://marcojuridico.morelos.gob.mx/documentos/2866/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
 audit: publicado

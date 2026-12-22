@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-24'
 ---
 
 # Ley en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Estatal de Búsqueda de Personas de Sinaloa
@@ -1396,9 +1397,7 @@ El Secretario de Seguridad Pública
 
 CRISTÓBAL CASTAÑEDA CAMARILLO
 
-\---------------------------------------------------
-
-ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS, ADICIONES Y DEROGACIONES.
+**ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS, ADICIONES Y DEROGACIONES.**
 
 (Sentencia de fecha 18 de enero de 2021, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 88/2019, notificada en fecha 17 de febrero de 2021).
 
@@ -1412,6 +1411,6 @@ CUARTO. Publíquese esta resolución en el Diario Oficial de la Federación, en 
 
 Decreto No. 270, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 155, de fecha 24 de diciembre de 2025.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ARTÍCULO ÚNICO. El presente Decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.

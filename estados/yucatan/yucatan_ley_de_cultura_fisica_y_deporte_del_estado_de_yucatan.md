@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-29'
 ---
 
 # Ley de Cultura Física y Deporte del Estado de Yucatán
@@ -1582,7 +1583,7 @@ Artículo cuadragésimo tercero. Se reforma el inciso d) y se adiciona el inciso
 
 Artículo cuadragésimo cuarto. Se deroga el inciso c) de la fracción IV del artículo 25 de la Ley de Salud Mental del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s:**
+**Transitorio s:**
 
 Artículo primero. Entrada en vigor
 
@@ -1708,7 +1709,7 @@ Por el que se adicionan diversas disposiciones de la Ley de Cultura Física y De
 
 Artículo único. Se adiciona el capítulo XII ter denominado “De la organización de eventos deportivos en la vía pública“, que contiene los artículos 51 quinquies, 51 sexies, 51 septies, 51 octies y 51 nonies, todos de la Ley de Cultura Física y Deporte del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor
 

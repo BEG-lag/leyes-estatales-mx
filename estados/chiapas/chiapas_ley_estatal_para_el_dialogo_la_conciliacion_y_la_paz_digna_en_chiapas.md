@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1995-03-11'
 ---
 
 # Ley Estatal para el Dialogo, la Conciliación y la Paz Digna en Chiapas

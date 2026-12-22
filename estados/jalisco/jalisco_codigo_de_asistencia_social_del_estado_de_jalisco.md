@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-11-14'
 ---
 
 # Código de Asistencia Social del Estado de Jalisco
@@ -1592,7 +1593,7 @@ El Secretario General de Gobierno
 
 (RÚBRICA)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27972/LXll/20
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27972/LXll/20**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco".
 
@@ -1602,7 +1603,7 @@ TERCERO. El organismo público descentralizado Hogar Cabañas deberá llevar a c
 
 CUARTO. El organismo público descentralizado Hogar Cabañas deberá llevar a cabo las acciones necesarias para armonizar su normatividad interna, en un plazo no mayor a 60 días hábiles contados a partir de la entrada en vigor del presente decreto.
 
-ARTÍCULOS TRANSITORIOS AL DECRETO 28852/LXIII/22
+**ARTÍCULOS TRANSITORIOS AL DECRETO 28852/LXIII/22**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -1622,7 +1623,7 @@ SEXTO. El Titular del Poder Ejecutivo identificará dentro del Anexo Transversal
 
 SÉPTIMO. Los gobiernos municipales, con base en su autonomía y libertad de administración presupuestal, podrán incluir en sus respectivos presupuestos de egresos, los recursos suficientes para la implementación y ejecución de los Programas y acciones generadas por la Estrategia Estatal para la Atención Integral en Primera Infancia.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29585/LXIII/24
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29585/LXIII/24**
 
 PRIMERO. El presente decreto entrará en vigor el día 1 de enero de 2025, previa publicación en el periódico oficial en “El Estado de Jalisco”.
 
@@ -1770,7 +1771,7 @@ DÉCIMO PRIMERO. El Titular del Poder Ejecutivo, deberá aprobar y publicar las 
 
 En el caso de la Secretaría de Seguridad y de la Fiscalía del Estado, sus reglamentos deberán prever la colaboración con la Secretaría de Inteligencia y Búsqueda, en los términos que disponga la ley.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 30253/LXIV/26
+**ARTÍCULO TRANSITORIO DEL DECRETO 30253/LXIV/26**
 
 ÚNICO. El presente Decreto entrará en vigor de conformidad con la declaratoria de incorporación del Código Nacional de Procedimientos Civiles y Familiares al orden jurídico del Estado de Jalisco que al efecto emita el Congreso del Estado de Jalisco, previa su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

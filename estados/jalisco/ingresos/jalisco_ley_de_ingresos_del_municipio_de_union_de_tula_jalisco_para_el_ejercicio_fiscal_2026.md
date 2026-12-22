@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-25'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Unión de Tula, Jalisco para el ejercicio fiscal 2026
@@ -3810,15 +3812,11 @@ H. Participaciones | 47.853.076,00 | 50.245.729,80 | 52.758.016,29 | 55.395.917,
 
 I. Incentivos Derivados de la Colaboración Fiscal | | | | | |
 
-\| - | - | - | - | - | -
-
 J. Transferencias y Asignaciones | | | | | |
 
 K. Convenios | - | - | - | - | - | -
 
 L. Otros Ingresos de Libre Disposición | - | - | - | - | - | -
-
-\| - | - | - | - | - | -
 
 2\. Transferencias Federales Etiquetadas | 20.771.783,00 | 21.810.372,15 | 22.900.890,76 | 24.045.935,30 | 25.248.232,06 | 26.510.643,66
 
@@ -3838,8 +3836,6 @@ E. Otras Transferencias Federales Etiquetadas | - | - | - | - | - | -
 
 A. Ingresos Derivados de Financiamientos | | | | | |
 
-\| - | - | - | - | - | -
-
 4\. Total de Ingresos Proyectados | 80.888.521,00 | 84.932.947,05 | 89.179.594,40 | 93.638.574,12 | 98.320.502,83 | 103.236.527,97
 
 Datos Informativos | | | | | |
@@ -3853,10 +3849,6 @@ Pago de Recursos de Libre Disposición \*\* | | | | | |
 Pago de Transferencias Federales Etiquetadas | - | - | - | - | - | -
 
 3\. Ingresos Derivados de Financiamiento | | | | | |
-
-\| - | - | - | - | - | -
-
-\| - | - | - | - | - | -
 
 FORMATO 7 c) Resultados de Ingresos - LDF
 
@@ -3888,8 +3880,6 @@ H. Participaciones | 41.480.508,10 | 37.403.893,89 | 51.124.556,25 | 43.970.711,
 
 I. Incentivos Derivados de la Colaboración Fiscal | 524.456,51 | 682.535,35 | 863.376,26 | 1.052.409,61 | 1.036.922,61 |
 
-\| | | | | | -
-
 J. Transferencias y Asignaciones | | | | | |
 
 K. Convenios | - | - | 2.375.000,00 | 370.000,00 | | -
@@ -3914,8 +3904,6 @@ E. Otras Transferencias Federales Etiquetadas | - | - | - | - | - | -
 
 A. Ingresos Derivados de Financiamientos | | | | | |
 
-\| - | - | - | - | - | -
-
 4\. Total de Resultados de Ingresos | 69.267.737,17 | 75.860.587,41 | 85.202.711,16 | 88.117.089,75 | 80.046.581,30 | 49.466.283,50
 
 Datos Informativos | | | | | |
@@ -3929,8 +3917,6 @@ Pago de Recursos de Libre Disposición \*\* | | | | | |
 Pago de Transferencias Federales Etiquetadas | - | - | - | - | | -
 
 3\. Ingresos Derivados de Financiamiento | | | | | |
-
-\| - | - | - | - | - | -
 
 1\. Los importes corresponden al momento contable de los ingresos devengados.
 

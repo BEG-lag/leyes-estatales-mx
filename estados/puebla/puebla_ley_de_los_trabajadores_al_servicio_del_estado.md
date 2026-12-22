@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-07-28'
 ---
 
 # Ley de los Trabajadores al Servicio del Estado
@@ -1024,7 +1025,9 @@ Para los efectos de la prescripción, los meses se regularán por el número de 
 
 *Fracción adicionada el 28/jul/2026*
 
-(De la Ley de los Trabajadores al Servicio del Estado, que expide el H. XLIII Congreso Constitucional del Estado Libre y Soberano de Puebla; publicada en el Periódico Oficial del Estado, el viernes 18 de noviembre de 1966, Número 41, Tomo CXCVII).
+## TRANSITORIOS
+
+**(De la Ley de los Trabajadores al Servicio del Estado, que expide el H. XLIII Congreso Constitucional del Estado Libre y Soberano de Puebla; publicada en el Periódico Oficial del Estado, el viernes 18 de noviembre de 1966, Número 41, Tomo CXCVII).**
 
 ARTÍCULO PRIMERO. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1040,7 +1043,7 @@ El Gobernador hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Departamento Ejecutivo en la Heroica Puebla de Zaragoza, a los dieciocho días del mes de agosto de mil novecientos sesenta y seis. El Gobernador Interino del Estado, Ing. Aarón Merino Fernández Rúbrica.- El Secretario General de Gobierno, Lic.- Enrique Molina Johnson.- Rúbrica.
 
-(Del Decreto que reforma el Artículo 1o de la Ley de los Trabajadores al Servicio del Estado; publicado en el Periódico Oficial del Estado, el martes 28 de diciembre de 1971, Número 52, Tomo CCVII).
+**(Del Decreto que reforma el Artículo 1o de la Ley de los Trabajadores al Servicio del Estado; publicado en el Periódico Oficial del Estado, el martes 28 de diciembre de 1971, Número 52, Tomo CCVII).**
 
 ARTÍCULO 1º Las presentes REFORMAS entran en vigor a partir del 1º de Enero de 1972.
 
@@ -1050,7 +1053,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por tanto mando se imprima, publique y circule, para sus efectos. Dado en el Palacio del Departamento Ejecutivo, en la Heroica Puebla de Zaragoza, a los diecisiete días del mes de diciembre de mil novecientos setenta y uno.- El Gobernador Constitucional del Estado, Dr. y Gral. Rafael Moreno Valle.- Rúbrica.- El Secretario General de Gobierno. Lic. Mario Mellado García.- Rúbrica.
 
-(Del Decreto que reforma los artículos 1º de la Ley de Trabajadores al Servicio del Estado y el diverso 114 de la Ley Orgánica del Departamento Judicial del Estado; publicado en el Periódico Oficial del Estado, el martes 17 de octubre de 1972).
+**(Del Decreto que reforma los artículos 1º de la Ley de Trabajadores al Servicio del Estado y el diverso 114 de la Ley Orgánica del Departamento Judicial del Estado; publicado en el Periódico Oficial del Estado, el martes 17 de octubre de 1972).**
 
 PRIMERO. Este Decreto empezará a surtir sus efectos, hecha la publicación en el Periódico Oficial del Estado, inmediatamente después que se consume la sesión gratuita del Ejecutivo del Estado a favor de la Universidad Autónoma de Puebla de la Unidad Hospitalaria “Hospital Civil de Puebla”.
 
@@ -1058,9 +1061,9 @@ SEGUNDO. Todas las disposiciones legales que se opongan al presente Decreto qued
 
 Por tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Departamento Ejecutivo, en la Heroica Puebla de Zaragoza, a los dieciséis días del mes de octubre de mil novecientos setenta y dos. El Gobernador del Estado, Dr. Gonzalo Bautista O’Farril.- Rúbrica El Secretario General de Gobierno, Lic Eduardo Langle Martínez.- Rúbrica.
 
-## TRANSITORIOS
+**TRANSITORIO**
 
-(Del Decreto por el cual se reforma y adiciona el Artículo 7o de la Ley de los Trabajadores al Servicio de los Poderes del Estado; publicado en el Periódico Oficial del Estado, el jueves 1 de febrero de 1973, Número 10, Tomo CCX).
+**(Del Decreto por el cual se reforma y adiciona el Artículo 7o de la Ley de los Trabajadores al Servicio de los Poderes del Estado; publicado en el Periódico Oficial del Estado, el jueves 1 de febrero de 1973, Número 10, Tomo CCX).**
 
 ÚNICO.- El presente Decreto entrará en vigor a partir de la fecha de su publicación en el Periódico Oficial del Estado.
 
@@ -1068,7 +1071,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Departamento Ejecutivo, en la Heroica Puebla de Zaragoza, a los treinta días del mes de enero de mil novecientos setenta y tres. El Gobernador Interino del Estado, Dr. Gonzalo Bautista O’Farril.- Rúbrica.- El Secretario Gral. De Gobierno, Lic. Eduardo Langle Martínez.- Rúbrica.
 
-(Del Decreto del H. Congreso del Estado, por el que reforma el Artículo 1° y adiciona la fracción IV del Artículo 7° de la Ley de los Trabajadores al Servicio del Estado; publicado en el Periódico Oficial del Estado, el viernes 12 de agosto de 1983, Número 13, Tomo CDXXIX).
+**(Del Decreto del H. Congreso del Estado, por el que reforma el Artículo 1° y adiciona la fracción IV del Artículo 7° de la Ley de los Trabajadores al Servicio del Estado; publicado en el Periódico Oficial del Estado, el viernes 12 de agosto de 1983, Número 13, Tomo CDXXIX).**
 
 ARTÍCULO UNICO.- Este Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1076,7 +1079,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por tanto mando se imprima, publique y circule para sus efectos.- Dado en el Palacio del Poder Ejecutivo en la Heroica Puebla de Zaragoza, a los once días del mes de agosto de mil novecientos ochenta y tres.- El Gobernador Constitucional del Estado.- Lic. Guillermo Jiménez Morales.- Rúbrica.- El Secretario de Gobernación.- Lic. Carlos Palafox Vázquez.- Rúbrica.
 
-(Del Decreto que reforma los artículos 27 de la Ley de los Trabajadores al Servicio del Estado, 5 de la Ley Orgánica del Poder Judicial del Estado de Puebla y 16 del Código Fiscal del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 29 de marzo de 2006, Número 13, Tercera Sección, Tomo CCCLXXI).
+**(Del Decreto que reforma los artículos 27 de la Ley de los Trabajadores al Servicio del Estado, 5 de la Ley Orgánica del Poder Judicial del Estado de Puebla y 16 del Código Fiscal del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 29 de marzo de 2006, Número 13, Tercera Sección, Tomo CCCLXXI).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1086,7 +1089,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición, dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Heroica Puebla de Zaragoza, a los dieciséis días del mes de marzo de dos mil seis.- El Gobernador Constitucional del Estado. LICENCIADO MARIO P. MARÍN TORRES.- Rúbrica.- El Secretario de Gobernación.- LICENCIADO JAVIER LÓPEZ ZAVALA.- Rúbrica.
 
-(Del Decreto del Honorable Congreso del Estado, por el que reforma el artículo 26 de la Ley de los Trabajadores al Servicio del Estado; publicado en el Periódico Oficial del Estado, el día miércoles 28 de marzo de 2012, Número 11, Quinta Sección, Tomo CDXLIII).
+**(Del Decreto del Honorable Congreso del Estado, por el que reforma el artículo 26 de la Ley de los Trabajadores al Servicio del Estado; publicado en el Periódico Oficial del Estado, el día miércoles 28 de marzo de 2012, Número 11, Quinta Sección, Tomo CDXLIII).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1096,7 +1099,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Heroica Puebla de Zaragoza, a los dieciséis días del mes de marzo de dos mil doce.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. FERNANDO LUIS MANZANILLA PRIETO.- Rúbrica.
 
-(Del Decreto del Honorable Congreso del Estado, por el que reforma el artículo 44 y se adiciona un segundo párrafo al artículo 9 de la Ley de los Trabajadores al Servicio del Estado; publicado en el Periódico Oficial del Estado, el lunes 31 de diciembre de 2012, Número 13, Vigésima Tercera Sección, Tomo CDLII).
+**(Del Decreto del Honorable Congreso del Estado, por el que reforma el artículo 44 y se adiciona un segundo párrafo al artículo 9 de la Ley de los Trabajadores al Servicio del Estado; publicado en el Periódico Oficial del Estado, el lunes 31 de diciembre de 2012, Número 13, Vigésima Tercera Sección, Tomo CDLII).**
 
 PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Puebla.
 
@@ -1110,7 +1113,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 Idem.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el primer párrafo del artículo 26 de la Ley de los Trabajadores al Servicio del Estado; publicado en el Periódico Oficial del Estado, el jueves 13 de noviembre de 2014, Número 9, Octava Sección, Tomo CDLXXV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el primer párrafo del artículo 26 de la Ley de los Trabajadores al Servicio del Estado; publicado en el Periódico Oficial del Estado, el jueves 13 de noviembre de 2014, Número 9, Octava Sección, Tomo CDLXXV).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1122,7 +1125,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los trece días del mes de noviembre de dos mil catorce.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. LUIS MALDONADO VENEGAS.- Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma diversas disposiciones de la Ley Estatal de Salud; de la Ley de los Trabajadores al Servicio del Estado; de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores al Servicio de los Poderes del Estado; de la Ley para la Protección de los Derechos de las Niñas, Niños y Adolescentes del Estado de Puebla, y de la Ley para el Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 18 de noviembre de 2014, Número 10, Tercera Sección, Tomo CDLXXV). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma diversas disposiciones de la Ley Estatal de Salud; de la Ley de los Trabajadores al Servicio del Estado; de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores al Servicio de los Poderes del Estado; de la Ley para la Protección de los Derechos de las Niñas, Niños y Adolescentes del Estado de Puebla, y de la Ley para el Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 18 de noviembre de 2014, Número 10, Tercera Sección, Tomo CDLXXV). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
@@ -1130,7 +1133,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los trece días del mes de noviembre de dos mil catorce.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. LUIS MALDONADO VENEGAS.- Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el tercer párrafo del artículo 26 y se le adiciona un último párrafo, de la Ley de los Trabajadores al Servicio del Estado; publicado en el Periódico Oficial del Estado, el martes 16 de julio de 2019, Numero 12, Sexta Sección, Tomo DXXXI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el tercer párrafo del artículo 26 y se le adiciona un último párrafo, de la Ley de los Trabajadores al Servicio del Estado; publicado en el Periódico Oficial del Estado, el martes 16 de julio de 2019, Numero 12, Sexta Sección, Tomo DXXXI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1142,7 +1145,7 @@ EL GOBERNADOR INTERINO hará publicar y cumplir la presente disposición. Dada e
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintinueve días del mes de mayo de dos mil diecinueve. El Gobernador Interino del Estado Libre y Soberano de Puebla. C. GUILLERMO PACHECO PULIDO. Rúbrica. El Secretario General de Gobierno. C. FERNANDO LUIS MANZANILLA PRIETO. Rúbrica. El Secretario de Finanzas y Administración. C. CHARBEL JORGE ESTEFAN CHIDIAC. Rúbrica. La Secretaria de Salud. C. INOCENCIA LUCÍA OJEDA LARA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el primer párrafo del artículo 26 de la Ley de los Trabajadores al Servicio del Estado; publicado en el Periódico Oficial del Estado, el martes 16 de julio de 2019, Número 12, Sexta Sección, Tomo DXXXI). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el primer párrafo del artículo 26 de la Ley de los Trabajadores al Servicio del Estado; publicado en el Periódico Oficial del Estado, el martes 16 de julio de 2019, Número 12, Sexta Sección, Tomo DXXXI). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
@@ -1152,7 +1155,7 @@ EL GOBERNADOR INTERINO hará publicar y cumplir la presente disposición. Dada e
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintinueve días del mes de mayo de dos mil diecinueve. El Gobernador Interino del Estado Libre y Soberano de Puebla. C. GUILLERMO PACHECO PULIDO. Rúbrica. El Secretario General de Gobierno. C. FERNANDO LUIS MANZANILLA PRIETO. Rúbrica. El Secretario de Finanzas y Administración. C. CHARBEL JORGE ESTEFAN CHIDIAC. Rúbrica. La Secretaria de Salud. C. INOCENCIA LUCÍA OJEDA LARA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona la fracción IX al artículo 39 y la fracción X al 40 de la Ley de los Trabajadores al Servicio del Estado; publicado en el Periódico Oficial del Estado, el jueves 28 de octubre de 2021, Número 20, Cuarta Sección, Tomo DLVIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona la fracción IX al artículo 39 y la fracción X al 40 de la Ley de los Trabajadores al Servicio del Estado; publicado en el Periódico Oficial del Estado, el jueves 28 de octubre de 2021, Número 20, Cuarta Sección, Tomo DLVIII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1162,7 +1165,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los dieciséis días del mes de agosto de dos mil veintiuno. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. La Secretaria de Gobernación. CIUDADANA ANA LUCÍA HILL MAYORAL. Rúbrica. El Secretario de Trabajo. CIUDADANO ABELARDO CUÉLLAR DELGADO. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona el párrafo segundo al artículo 77 de la Ley de los Trabajadores al Servicio del Estado; publicado en el Periódico Oficial del Estado, el miércoles 22 de junio de 2022, Número 16, Tercera Sección, Tomo DLXVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona el párrafo segundo al artículo 77 de la Ley de los Trabajadores al Servicio del Estado; publicado en el Periódico Oficial del Estado, el miércoles 22 de junio de 2022, Número 16, Tercera Sección, Tomo DLXVI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1170,7 +1173,7 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los dos días del mes de junio de dos mil veintidós. Diputada Presidenta. AURORA GUADALUPE SIERRA RODRÍGUEZ. Rúbrica. Diputado Vicepresidente. EDUARDO CASTILLO LÓPEZ. Rúbrica. Diputado Vicepresidente. JUAN ENRIQUE RIVERA REYES. Rúbrica. Diputada Secretaria. MÓNICA SILVA RUÍZ. Rúbrica. Diputada Secretaria. AZUCENA ROSAS TAPIA. Rúbrica. Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los tres días del mes de junio de dos mil veintidós. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. La Secretaria de Gobernación. CIUDADANA ANA LUCÍA HILL MAYORAL. Rúbrica. El Secretario de Trabajo. CIUDADANO GABRIEL JUAN MANUEL BIESTRO MEDINILLA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona la fracción V al artículo 42 de la Ley de los Trabajadores al Servicio del Estado; publicado en el Periódico Oficial del Estado, el martes 11 de abril de 2023, Número 5, Quinta Sección, Tomo DLXXVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona la fracción V al artículo 42 de la Ley de los Trabajadores al Servicio del Estado; publicado en el Periódico Oficial del Estado, el martes 11 de abril de 2023, Número 5, Quinta Sección, Tomo DLXXVI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1180,7 +1183,7 @@ EL GOBERNADOR SUBSTITUTO hará publicar y cumplir la presente disposición. Dada
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los dieciséis días del mes de marzo de dos mil veintitrés. El Gobernador Substituto del Estado Libre y Soberano de Puebla. LICENCIADO SERGIO SALOMÓN CÉSPEDES PEREGRINA. Rúbrica. El Secretario de Gobernación. CIUDADANO JULIO MIGUEL HUERTA GÓMEZ. Rúbrica. El Secretario de la Función Pública. CIUDADANO JUAN CARLOS MORENO VALLE ABDALA. Rúbrica. El Secretario del Trabajo. CIUDADANO GABRIEL JUAN MANUEL BIESTRO MEDINILLA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el segundo párrafo del artículo 30, el último párrafo del artículo 42, el párrafo segundo del artículo 43 y el primer párrafo del artículo 86; adiciona los párrafos tercero, cuarto y quinto al artículo 43, y deroga el segundo párrafo de la fracción III del artículo 40, todos de la Ley de los Trabajadores al Servicio del Estado; publicado en el Periódico Oficial del Estado, el miércoles 7 de febrero de 2024, Número 4, Sexta Sección, Tomo DLXXXVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el segundo párrafo del artículo 30, el último párrafo del artículo 42, el párrafo segundo del artículo 43 y el primer párrafo del artículo 86; adiciona los párrafos tercero, cuarto y quinto al artículo 43, y deroga el segundo párrafo de la fracción III del artículo 40, todos de la Ley de los Trabajadores al Servicio del Estado; publicado en el Periódico Oficial del Estado, el miércoles 7 de febrero de 2024, Número 4, Sexta Sección, Tomo DLXXXVI).**
 
 PRIMERO. El presente Decreto se publicará en el Periódico Oficial del Estado, y entrará en vigor al día hábil siguiente de su publicación. SEGUNDO. Los juicios iniciados antes de la entrada en vigor del presente Decreto continuarán tramitándose hasta su total conclusión, conforme a las disposiciones aplicables a su inicio.
 
@@ -1190,17 +1193,17 @@ EL GOBERNADOR SUBSTITUTO hará publicar y cumplir la presente disposición. Dada
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, al primer día del mes de diciembre de dos mil veintitrés. El Gobernador Substituto del Estado Libre y Soberano de Puebla. LICENCIADO SERGIO SALOMÓN CÉSPEDES PEREGRINA. Rúbrica. El Secretario de Gobernación. CIUDADANO JAVIER AQUINO LIMÓN. Rúbrica. La Secretaria de Planeación y Finanzas. CIUDADANA JOSEFINA MORALES GUERRERO. Rúbrica. El Secretario de Administración. CIUDADANO JESUS RAMÍREZ DÍAZ. Rúbrica. El Secretario de Trabajo. CIUDADANO GABRIEL JUAN MANUIEL BIESTRO MEDINILLA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el primer párrafo y adiciona un segundo párrafo, recorriéndose en su orden los subsecuentes, del artículo 26 de la Ley de los Trabajadores al Servicio del Estado.; publicado en el Periódico Oficial del Estado, el viernes 24 de abril de 2026, Número 16, Sexta Sección, Tomo DCXII). PRIMERO. El presente Decreto se publicará en el Periódico Oficial del Estado, y entrará en vigor al día hábil siguiente de su publicación. SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el primer párrafo y adiciona un segundo párrafo, recorriéndose en su orden los subsecuentes, del artículo 26 de la Ley de los Trabajadores al Servicio del Estado.; publicado en el Periódico Oficial del Estado, el viernes 24 de abril de 2026, Número 16, Sexta Sección, Tomo DCXII). PRIMERO. El presente Decreto se publicará en el Periódico Oficial del Estado, y entrará en vigor al día hábil siguiente de su publicación. SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.**
 
 EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los quince días del mes de marzo de dos mil veintiséis. Diputado Presidente. ELÍAS LOZADA ORTEGA. Rúbrica. Diputada Vicepresidenta. NAYELI SALVATORI BOJALIL. Rúbrica. Diputada Vicepresidenta. CELIA BONAGA RUIZ. Rúbrica. Diputada Secretaria. ANA LAURA GÓMEZ RAMÍREZ. Rúbrica. Diputada Secretaria. ARACELI CELESTINO ROSAS. Rúbrica.
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los diecisiete días del mes de marzo de dos mil veintiséis. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. CIUDADANO ALEJANDRO ARMENTA MIER. Rúbrica. El Secretario de Gobernación. CIUDADANO JOSÉ SAMUEL AGUILAR PALA. Rúbrica. El Secretario de Salud CIUDADANO JUSTINO JOAQUÍN ESPIDIO CAMARILLO. Rúbrica. El Secretario de Desarrollo Económico y Trabajo CIUDADANO VICTOR GERARDO GABRIEL CHEDRAHUI. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que por el que adiciona el artículo 60 Bis a la Ley de los Trabajadores al Servicio del Estado; publicado en el Periódico Oficial del Estado, el lunes 8 de junio de 2026, Número 6, Segunda Edición Vespertina, Tomo DCXIV). PRIMERO. El presente Decreto se publicará en el Periódico Oficial del Estado, y entrará en vigor al día hábil siguiente de su publicación. SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
+**(Del DECRETO del Honorable Congreso del Estado, por el que por el que adiciona el artículo 60 Bis a la Ley de los Trabajadores al Servicio del Estado; publicado en el Periódico Oficial del Estado, el lunes 8 de junio de 2026, Número 6, Segunda Edición Vespertina, Tomo DCXIV). PRIMERO. El presente Decreto se publicará en el Periódico Oficial del Estado, y entrará en vigor al día hábil siguiente de su publicación. SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.**
 
 EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los quince días del mes de mayo de dos mil veintiséis. Diputado Presidente. MARCOS CASTRO MARTÍNEZ. Rúbrica. Diputada Vicepresidenta. ELISA LIMON BALDERRABANO. Rúbrica. Diputada Vicepresidenta. KATHYA SÁNCHEZ RODRÍGUEZ. Rúbrica. Diputada Secretaria. XEL ARIANNA HERNÁNDEZ GARCÍA. Rúbrica. Diputado Secretario. ROBERTO ZATARÁIN LEAL. Rúbrica. Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los quince días del mes de mayo de dos mil veintiséis. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. CIUDADANO ALEJANDRO ARMENTA MIER. Rúbrica. El Secretario de Gobernación. CIUDADANO JOSÉ SAMUEL AGUILAR PALA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que por el que se reforman las fracciones II y III del artículo 116; y se adiciona la fracción IV al artículo 116; de la Ley de los Trabajadores al Servicio del Estado; publicado en el Periódico Oficial del Estado, el martes 28 de julio de 2026, Número 20, Novena Sección, Tomo DCXV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que por el que se reforman las fracciones II y III del artículo 116; y se adiciona la fracción IV al artículo 116; de la Ley de los Trabajadores al Servicio del Estado; publicado en el Periódico Oficial del Estado, el martes 28 de julio de 2026, Número 20, Novena Sección, Tomo DCXV).**
 
 PRIMERO. El presente Decreto se publicará en el Periódico Oficial del Estado, y entrará en vigor al día hábil siguiente de su publicación. SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 

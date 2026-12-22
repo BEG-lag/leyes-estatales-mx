@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-11-25'
 ---
 
 # Ley de Cambio Climático del Estado de Nuevo León
@@ -110,7 +111,7 @@ XXV. Fuente móvil: son los aviones, helicópteros, ferrocarriles, tranvías, tr
 
 *ADICIONADA, P.O. 25 DE NOVIEMBRE DE 2022*
 
-XXV Bis.- Movilidad activa o no motorizada: Desplazamiento de personas y bienes que requiere de esfuerzo físico, utilizando ayudas técnicas o mediante el uso de vehículos no motorizados;
+XXV Bis.- Movilidad activa o no motorizada: Desplazamiento de personas y bienes que requiere de esfuerzo físico, utilizando ayudas técnicas o mediante el uso de vehículos no motorizados;
 
 XXVI. Fuente natural: Incluye a los volcanes, océanos, planas, suspensión de suelos, emisiones por digestión anaerobia y aerobia de sistemas naturales. En particular a todo la vegetación y la actividad microbiana en suelos y océanos;
 
@@ -778,7 +779,7 @@ e) Fortalecer la tecnología e infraestructura para el combate de incendios fore
 
 *REFORMADO, P.O. 25 DE NOVIEMBRE DE 2022*
 
-f) Fomentar el mercado Estatal de bonos de carbono, el cual será́ independiente del mercado nacional;
+f) Fomentar el mercado Estatal de bonos de carbono, el cual será independiente del mercado nacional;
 
 *ADICIONADO, P.O. 25 DE NOVIEMBRE DE 2022*
 
@@ -802,7 +803,7 @@ b) Implementar mecanismos para la diversificación del mercado de residuos a tra
 
 *ADICIONADO, P.O. 25 DE NOVIEMBRE DE 2022*
 
-c) Desarrollar acciones y promover el desarrollo y la instalación de infraestructura para minimizar y valorizar los residuos, así́ como para reducir y evitar las emisiones de metano provenientes de los residuos sólidos urbanos.
+c) Desarrollar acciones y promover el desarrollo y la instalación de infraestructura para minimizar y valorizar los residuos, así como para reducir y evitar las emisiones de metano provenientes de los residuos sólidos urbanos.
 
 *REFORMADA, P.O. 25 DE NOVIEMBRE DE 2022*
 
@@ -820,7 +821,7 @@ c) Fomentar que el alumbrado público, cuente con sistemas ahorradores de energ�
 
 *REFORMADO, P.O. 25 DE NOVIEMBRE DE 2022*
 
-d) Fomentar edificaciones sustentables que incluyan sistemas de eficiencia energética, así́ como un envolvente término adecuado que cumpla con las Normas Oficiales Mexicanas, con Normas Ambientales Estatales, captación de agua pluvial, reúso y descarga de aguas residuales, reducción de emisiones contaminantes al aire y manejo de residuos sólidos sustentables;
+d) Fomentar edificaciones sustentables que incluyan sistemas de eficiencia energética, así como un envolvente término adecuado que cumpla con las Normas Oficiales Mexicanas, con Normas Ambientales Estatales, captación de agua pluvial, reúso y descarga de aguas residuales, reducción de emisiones contaminantes al aire y manejo de residuos sólidos sustentables;
 
 *ADICIONADO, P.O. 25 DE NOVIEMBRE DE 2022*
 
@@ -858,7 +859,7 @@ l) Desarrollar instrumentos económicos para que las empresas otorguen el servic
 
 m) Incorporación gradual de más ecosistemas a esquemas de conservación.
 
-Al adoptar medidas para hacer frente al cambio climático, se deberán respetar irrestrictamente los derechos humanos, el derecho a la salud, los derechos de los pueblos indígenas, las comunidades locales, los niños, niñas y adolescentes, las personas con discapacidad y las personas en situaciones de vulnerabilidad y el derecho al desarrollo, así́ como la igualdad de género, el empoderamiento de la mujer y la equidad intergeneracional.
+Al adoptar medidas para hacer frente al cambio climático, se deberán respetar irrestrictamente los derechos humanos, el derecho a la salud, los derechos de los pueblos indígenas, las comunidades locales, los niños, niñas y adolescentes, las personas con discapacidad y las personas en situaciones de vulnerabilidad y el derecho al desarrollo, así como la igualdad de género, el empoderamiento de la mujer y la equidad intergeneracional.
 
 V. (DEROGADA, P.O. 25 DE NOVIEMBRE DE 2022)
 
@@ -1070,7 +1071,7 @@ P.O. 30 DE DICIEMBRE DE 2020. DEC. 421. ART. QUINTO TRANSITORIO.
 
 P.O. 26 DE OCTUBRE DE 2022. DEC. 171. ART. 31
 
-ÚNICO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
+ÚNICO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
 P.O. 25 DE NOVIEMBRE DE 2022. DEC. 240.
 

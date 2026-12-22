@@ -8,7 +8,7 @@ articles: 39
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DEL%20GOBIERNO%20DIGITAL.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2018-07-19'
 ---
@@ -537,8 +537,6 @@ DIP. RAÚL ANTONIO MERAZ RAMÍREZ, PRESIDENTE; DIP. ROSA MARÍA GALVÁN RODRÍGU
 
 DECRETO 518, LXV LEGISLATURA, PERIÓDICO OFICIAL 14 DE FECHA 16 DE FEBRERO DE 2014.
 
-\-------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 372, LXVII LEGISLATURA, PERIODICO OFICIAL No. 38 DE FECHA 13 DE MAYO DE 2018.
 
 UNICO.- Se reforma el inciso a) de la fracción III del artículo 7, así como el párrafo primero del artículo 11 de la Ley del Gobierno Digital del Estado de Durango.
@@ -550,8 +548,6 @@ UNICO.- Se reforma el inciso a) de la fracción III del artículo 7, así como e
 Sala de Comisiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los 21 días del mes de marzo de 2018.
 
 DIP. JESÚS EVER MEJORADO REYES, PRESIDENTE; DIP. rodolfo dorador pérez gavilán, SECRETARIo; DIP. rosa maría triana martínez, SECRETARIa. RÚBRICAS.
-
-\--------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 421, LXVII LEGISLATURA, PERIODICO OFICIAL No. 57 DE FECHA 19 DE JULIO DE 2018.
 

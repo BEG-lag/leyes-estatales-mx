@@ -3,14 +3,19 @@ title: Ley de Profesiones del Estado de Sonora
 slug: sonora_ley_de_profesiones_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2021-03-05'
+last_reform: '2020-12-21'
 articles: 46
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/zvUkUzvRqROI16w7FnO1licVWW2U1DZG.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2021-03-05'
+pending_reforms:
+- published: '2025-04-10'
+  gazette: Boletín Oficial del Estado de Sonora
+  decree: '37'
 ---
 
 # Ley de Profesiones del Estado de Sonora
@@ -523,7 +528,7 @@ ARTÍCULO SEXTO.- Los colegios de profesionistas con registro a la entrada en vi
 
 ARTÍCULO SÉPTIMO.- Todo trámite o procedimiento en cualquiera de las materias reguladas por esta ley, que se encuentre pendiente de resolución a la fecha de entrada en vigor de la misma, continuará desahogándose conforme a la normatividad que estaba vigente al momento de inicio del trámite o procedimiento correspondiente.
 
-TRANSITORIOS DEL DECRETO 182
+**TRANSITORIOS DEL DECRETO 182**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente a su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -531,19 +536,19 @@ ARTÍCULO SEGUNDO.- La Secretaría de Educación y Cultura tendrá un periodo de
 
 ARTÍCULO TERCERO.- Aquellos profesionales y técnicos en medicina tradicional china y acupuntura humana que cuenten con los conocimientos y experiencia sin estar certificados por la Secretaría de Educación y Cultura, contarán con un plazo no mayor a 6 meses contados a partir de la entrada en vigor del presente decreto, para acreditar ante una instancia educativa autorizada que poseen los conocimientos que los hagan acreedores de los títulos y/o certificados que los autorizarán para el ejercicio de las actividades respectivas.
 
-TRANSITORIO DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIO DEL DECRETO 209
+**TRANSITORIO DEL DECRETO 209**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIO DEL DECRETO 57
+**TRANSITORIO DEL DECRETO 57**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 152
+**TRANSITORIO DEL DECRETO 152**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -561,7 +566,7 @@ DECRETO No. 57; B. O. No. 28, sección I, de fecha 03 de octubre de 2019, que re
 
 DECRETO No. 152; B. O. No. 50, sección VI, de fecha 21 de diciembre de 2020, que adiciona el artículo 20 BIS.
 
-I N D I C E
+INDICE
 
 LEY DE PROFESIONES DEL ESTADO DE SONORA………………………………………………….7
 

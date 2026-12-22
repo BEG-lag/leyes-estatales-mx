@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-05-22'
 ---
 
 # Ley de Firma Electrónica Avanzada para el Estado de Tamaulipas
@@ -706,7 +707,7 @@ Dado en la residencia del Poder Ejecutivo, en Victoria, Capital del Estado de Ta
 
 ATENTAMENTE.- SUFRAGIO EFECTIVO. NO REELECCIÓN.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- EGIDIO TORRE CANTÚ.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.- HERMINIO GARZA PALACIOS.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. LXIII-817, DEL 6 DE AGOSTO DE 2019 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 100, DEL 20 DE AGOSTO DE 2019.
 
@@ -735,8 +736,6 @@ Decreto No. LXI-892, del 25 de agosto de 2013.
 P.O. No. 112, del 17 de septiembre de 2013.
 
 En su artículo primero transitorio establece que la presente Ley entrará en vigor a los 60 días posteriores al de su publicación en el Periódico Oficial del Estado.
-
-.
 
 REFORMAS:
 

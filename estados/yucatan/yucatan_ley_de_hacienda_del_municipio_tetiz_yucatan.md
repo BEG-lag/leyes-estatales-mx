@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-31'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Hacienda del Municipio Tetiz, Yucatán
@@ -2378,7 +2380,7 @@ Artículo Tercero.- En lo no previsto por esta Ley, se aplicará supletoriamente
 
 Artículo Cuarto.- Los derechos y obligaciones derivados del contenido de la presente Ley que hagan alusión a la Dirección de Catastro del Municipio de Tetiz, no entrarán en vigor hasta en tanto no exista Catastro Municipal en el municipio de Tetiz y serán aplicables, en su caso, las disposiciones de la Ley de Catastro del Estado de Yucatán.
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2013-04-08'
 ---
 
 # Ley de Promoción e Impulso a la Juventud Emprendedora del Estado de Oaxaca

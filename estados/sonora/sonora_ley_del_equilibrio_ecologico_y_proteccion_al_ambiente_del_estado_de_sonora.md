@@ -6,10 +6,12 @@ jurisdiction: Sonora
 last_reform: '2024-07-01'
 articles: 261
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2025/09/hbOYl0zmwfPGrzKomUliXAWHDM1AXNqh.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-07-01'
 ---
 
 # Ley del Equilibrio Ecológico y Protección al Ambiente del Estado de Sonora
@@ -3120,7 +3122,7 @@ ARTÍCULO OCTAVO.- El Titular del Poder Ejecutivo y los ayuntamientos de la Enti
 
 ARTÍCULO NOVENO.- Durante la vigencia de una declaratoria de emergencia, contingencia sanitaria, epidemiológica, desastre o cualquier otra medida urgente encaminada a la conservación de la vida, salud o supervivencia humana en general las obligaciones a que refiere el artículo 191 de la presente Ley, se suspenderá hasta que exista un balance presupuestal que permita retomar su vigencia y ejecución.
 
-T R A N S I T O R I O DEL DECRETO 155
+**TRANSITORIO DEL DECRETO 155**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -3130,25 +3132,25 @@ ARTÍCULO PRIMERO.- El presente decreto entrará en vigor el día de su publicac
 
 ARTÍCULOSEGUNDO.- Los ayuntamientos tendrán un plazo de 120 días naturales contados a partir de la publicación del presente decreto, para emitir el procedimiento de solicitud y los requisitos que mitiguen el impacto a los recursos naturales y a propiedades colindantes, para la obtención de la licencia de quema controlada.
 
-T R A N S I T O R I O S DEL DECRETO 129
+**TRANSITORIOS DEL DECRETO 129**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-T R A N S I T O R I O S DEL DECRETO 152
+**TRANSITORIOS DEL DECRETO 152**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
 ARTÍCULO SEGUNDO.- El sistema de indicadores deberá definirse y publicarse en un plazo máximo de 90 días naturales siguientes a la entrada en vigor del presente decreto.
 
-T R A N S I T O R I O DEL DECRETO 223
+**TRANSITORIO DEL DECRETO 223**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
 
-T R A N S I T O R I O DEL DECRETO 225
+**TRANSITORIO DEL DECRETO 225**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor a los doce meses contado a partir de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-T R A N S I T O R I O S DEL DECRETO 227
+**TRANSITORIOS DEL DECRETO 227**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -3160,23 +3162,23 @@ ARTÍCULO CUARTO.- El Ejecutivo Estatal deberá expedir en un plazo no mayor a u
 
 El Reglamento del Fondo Ambiental Estatal y el Reglamento de la Ley del Equilibrio Ecológico y Protección al Ambiente del Estado de Sonora en materia de Licencia Ambiental Integral se consideran prioritarios, por lo que deberán emitirse dentro de los noventa días hábiles contados a partir de la publicación del presente Decreto en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-T R A N S I T O R I O DEL DECRETO 268
+**TRANSITORIO DEL DECRETO 268**
 
 ARTICULO ÚNICO.- El presente Decreto entrará en vigor a los 45 días naturales, posteriores al de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-T R A N S I T O R I O DEL DECRETO 260
+**TRANSITORIO DEL DECRETO 260**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-T R A N S I T O R I O DEL DECRETO 144
+**TRANSITORIO DEL DECRETO 144**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Sonora.
 
-T R A N S I T O R I O DEL DECRETO 162
+**TRANSITORIO DEL DECRETO 162**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-T R A N S I T O R I O S DEL DECRETO 168
+**TRANSITORIOS DEL DECRETO 168**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor en todo el Estado de Sonora a partir del 1 de enero de 2021, previa su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -3184,11 +3186,11 @@ ARTÍCULO SEGUNDO.- Se derogan todas aquellas disposiciones que se opongan al pr
 
 ARTÍCULO TERCERO.- La Secretaría de Hacienda, a más tardar el día 20 de febrero de 2021 y previa consulta con las Comisiones de Hacienda del Congreso del Estado, deberá emitir las reglas de carácter general para la distribución de los recursos que se recuden con motivo de la contribución para el fortalecimiento y sostenimiento de los cuerpos de bomberos contenida en los artículos 292 BIS-6, 292 BIS-7 y 292 Bis-8 de la Ley de Hacienda del Estado.
 
-T R A N S I T O R I O S DEL DECRETO 196
+**TRANSITORIOS DEL DECRETO 196**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Sonora.
 
-T R A N S I T O R I O S DEL DECRETO 62
+**TRANSITORIOS DEL DECRETO 62**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor a partir del día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -3232,7 +3234,7 @@ DECRETO 196; B. O. Edición Especial, de fecha 14 de mayo de 2021, que adiciona 
 
 DECRETO 62; B. O. No. 1, sección I, de fecha 01 de julio de 2024, que reforman los artículos 70, fracciones II, III y V; 71; 72, fracciones VII, VIII y IX; 76; 190, fracciones V y VI; se adicionan los artículos 61 BIS y 76 BIS, y las fracciones VII y VIII al artículo 190; y se deroga la fracción X del artículo 72.
 
-I N D I C E
+INDICE
 
 LEY DEL EQUILIBRIO ECOLÓGICO Y PROTECCIÓN AL
 
@@ -3506,6 +3508,6 @@ CAPITULO VI 92
 
 DE LAS OPCIONES DE PAGO 92
 
-T R A N S I T O R I O S 94
+TRANSITORIOS 94
 
 A P E N D I C E 96

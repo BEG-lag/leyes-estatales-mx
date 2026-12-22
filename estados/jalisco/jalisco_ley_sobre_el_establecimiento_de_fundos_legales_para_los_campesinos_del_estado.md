@@ -8,7 +8,7 @@ articles: 20
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20sobre%20el%20Establecimiento%20de%20Fundos%20Legales%20para%20los%20Campesinos%20del%20Estado-250626.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2004-02-10'
 ---

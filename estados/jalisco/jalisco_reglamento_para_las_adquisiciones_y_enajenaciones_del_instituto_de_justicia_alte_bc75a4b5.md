@@ -8,7 +8,7 @@ articles: 49
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20para%20las%20Adquisiciones%20y%20Enajenaciones%20del%20Instituto%20de%20Justicia%20Alternativa.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2011-11-12'
 ---

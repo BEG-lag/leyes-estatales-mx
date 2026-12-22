@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-08-25'
 ---
 
 # Ley Orgánica del Colegio de Sonora
@@ -322,7 +323,7 @@ ARTICULO SEGUNDO.- Los actuales integrantes de los órganos de Gobierno de El Co
 
 ARTICULO TERCERO.- El bien inmueble propiedad del Gobierno del Estado, que actualmente tiene en comodato el Colegio de Sonora, A. C., pasará a formar parte del patrimonio del organismos creado por la presente Ley, como bien del dominio público.
 
-TRANSITORIOS DEL DECRETO 56
+**TRANSITORIOS DEL DECRETO 56**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -334,7 +335,7 @@ LEY 110.- B. O. 12, SECCIÓN I, de fecha 8 de agosto de 1985
 
 Decreto No. 56; B.O. 16, sección II, de fecha 25 de agosto de 2022, que reforma el artículo 1º.
 
-I N D I C E
+INDICE
 
 LEY ORGANICA DEL COLEGIO DE SONORA 1
 

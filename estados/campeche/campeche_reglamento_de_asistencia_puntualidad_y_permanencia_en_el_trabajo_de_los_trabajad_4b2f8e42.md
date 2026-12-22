@@ -3,7 +3,6 @@ title: Reglamento de Asistencia, Puntualidad y Permanencia en el Trabajo de los 
 slug: campeche_reglamento_de_asistencia_puntualidad_y_permanencia_en_el_trabajo_de_los_trabajad_4b2f8e42
 kind: reglamento
 jurisdiction: Campeche
-last_reform: '2002-03-22'
 articles: 57
 source: https://legislacion.congresocam.gob.mx/~documents/reglamentos-internos/reglamento-de-asistencia-puntualidad-y-permanencia-en-trabajo-pod-legi-s-campeche/?layout=file
 publisher: H. Congreso del Estado de Campeche

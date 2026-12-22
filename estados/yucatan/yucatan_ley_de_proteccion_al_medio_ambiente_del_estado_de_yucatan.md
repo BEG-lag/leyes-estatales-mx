@@ -4,12 +4,13 @@ slug: yucatan_ley_de_proteccion_al_medio_ambiente_del_estado_de_yucatan
 kind: ley
 jurisdiction: Yucatán
 last_reform: '2025-10-14'
-articles: 169
+articles: 175
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/a0a212_LEY%20DE%20PROTECCI%C3%93N%20AL%20MEDIO%20AMBIENTE%20DEL%20ESTADO%20DE%20YUCAT%C3%81N%20(%C3%9Atima%20Ref%2014-10-2025).doc
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-10-14'
 ---
 
 # Ley de Protección al Medio Ambiente del Estado de Yucatán
@@ -1874,7 +1875,9 @@ Queda prohibido el uso del distintivo que identifique a los paisajes biocultural
 
 *Artículo adicionado D.O. 31-07-2024*
 
-Artículo 114 sexdecies.- El Estado y los ayuntamientos tomarán en cuenta las estrategias y medidas de gestión territorial establecidas en la carta territorial, para la conformación de nuevas áreas naturales protegidas y la planeación del territorio, cuando estos actos se refieran a las superficies consideradas en los certificados de los paisajes bioculturales.
+###### Artículo 114 sexdecies.
+
+El Estado y los ayuntamientos tomarán en cuenta las estrategias y medidas de gestión territorial establecidas en la carta territorial, para la conformación de nuevas áreas naturales protegidas y la planeación del territorio, cuando estos actos se refieran a las superficies consideradas en los certificados de los paisajes bioculturales.
 
 Las estrategias y medidas de gestión territorial que adopte el paisaje biocultural y que sean validadas por la Secretaría, por ser compatibles con la planeación del territorio, serán tomadas en cuenta en la planeación de políticas y acciones que realicen el Poder Ejecutivo del Estado y los ayuntamientos, en el ámbito de sus respectivas competencias. De igual forma, los paisajes bioculturales, por conducto de sus órganos de representación, podrán fungir como representantes de la colectividad ante las instancias de coordinación intergubernamental y los diversos órganos auxiliares existentes, de acuerdo con la reglamentación aplicable.
 
@@ -1884,7 +1887,9 @@ Las estrategias y medidas de gestión territorial que adopte el paisaje biocultu
 
 *Capítulo adicionado D.O. 14-10-2025*
 
-Artículo 114 septendecies.- Se entenderá como flora nativa y endémica del Estado de Yucatán, a todas aquellas especies de árboles y plantas que, por su naturaleza, condiciones y particularidades, solo puedan encontrarse de manera natural, en el área geográfica comprendida dentro del territorio estatal.
+###### Artículo 114 septendecies.
+
+Se entenderá como flora nativa y endémica del Estado de Yucatán, a todas aquellas especies de árboles y plantas que, por su naturaleza, condiciones y particularidades, solo puedan encontrarse de manera natural, en el área geográfica comprendida dentro del territorio estatal.
 
 Para lo cual, el Poder Ejecutivo por conducto de la Secretaria de Desarrollo Sustentable y aquellos entes públicos locales competentes en la materia, mantendrán actualizado el Listado Estatal de Flora Nativa y Endémica, que contendrá la información de todas y cada una de las especies de árboles y plantas que puedan catalogarse como endémicas del Estado de Yucatán.
 
@@ -1892,19 +1897,27 @@ Sin perjuicio de lo anterior, se mantendrá en constante actualización, un list
 
 *Artículo adicionado D.O. 14-10-2025*
 
-Artículo 114 octodecies.- Para efectos de clasificación científica, las especies comprendidas en el Listado Estatal de Flora Nativa y Endémica serán registradas conforme al sistema de nomenclatura binominal, indicando género, especie, en su caso subespecie y nombre común.
+###### Artículo 114 octodecies.
+
+Para efectos de clasificación científica, las especies comprendidas en el Listado Estatal de Flora Nativa y Endémica serán registradas conforme al sistema de nomenclatura binominal, indicando género, especie, en su caso subespecie y nombre común.
 
 *Artículo adicionado 14-10-2025*
 
-Artículo 114 novodecies.- El Poder Ejecutivo, en conjunto con los poderes públicos estatales, organismos autónomos y los ayuntamientos, implementará políticas públicas dirigidas a la reforestación, cuidado y preservación de la flora nativa y endémica de Yucatán, con el objetivo de impulsar la cultura de respeto al medio ambiente.
+###### Artículo 114 novodecies.
+
+El Poder Ejecutivo, en conjunto con los poderes públicos estatales, organismos autónomos y los ayuntamientos, implementará políticas públicas dirigidas a la reforestación, cuidado y preservación de la flora nativa y endémica de Yucatán, con el objetivo de impulsar la cultura de respeto al medio ambiente.
 
 *Artículo adicionado 14-10-2025*
 
-Artículo 114 vicies.- La Secretaría de Educación deberá fomentar campañas educativas, con el objetivo de dar a conocer la flora nativa y endémica local, e incentivar y crear conciencia respecto su preservación y cuidado.
+###### Artículo 114 vicies.
+
+La Secretaría de Educación deberá fomentar campañas educativas, con el objetivo de dar a conocer la flora nativa y endémica local, e incentivar y crear conciencia respecto su preservación y cuidado.
 
 *Artículo adicionado 14-10-2025*
 
-Artículo 114 unvicies.- La sociedad civil y la sociedad en general, podrán colaborar de manera conjunta y responsable en los términos que para tal fin acuerde el Poder Ejecutivo del Estado.
+###### Artículo 114 unvicies.
+
+La sociedad civil y la sociedad en general, podrán colaborar de manera conjunta y responsable en los términos que para tal fin acuerde el Poder Ejecutivo del Estado.
 
 *Artículo adicionado 14-10-2025*
 
@@ -2526,7 +2539,7 @@ Artículo cuadragésimo tercero. Se reforma el inciso d) y se adiciona el inciso
 
 Artículo cuadragésimo cuarto. Se deroga el inciso c) de la fracción IV del artículo 25 de la Ley de Salud Mental del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s:**
+**Transitorio s:**
 
 Artículo primero. Entrada en vigor
 
@@ -2564,7 +2577,7 @@ Publicado en el Diario Oficial del Gobierno del Estado
 
 el 04 de enero de 2021.
 
-D E C R E T O
+DECRETO
 
 Por el que se modifica la Ley de Mejora Regulatoria para el Estado de Yucatán, la Ley de Salud del Estado de Yucatán, la Ley de Vías Terrestres del Estado de Yucatán, la Ley de Actos y Procedimientos Administrativos del Estado de Yucatán, la Ley de Protección al Medio Ambiente del Estado de Yucatán, la Ley de Gestión Integral de los Residuos en el Estado de Yucatán y la Ley que crea el Instituto de Seguridad Jurídica Patrimonial del Estado de Yucatán, en materia de mejora regulatoria y simplificación administrativa.
 
@@ -2678,7 +2691,7 @@ Artículo Primero. Se reforma la fracción II y se adicionan las fracciones III,
 
 Artículo Segundo. Se reforma el penúltimo párrafo del artículo 9; se reforma la fracción II del artículo 12, se adiciona la fracción V al artículo 54; se adiciona la fracción VII al primer párrafo del artículo 56; se reforman los incisos a) y c) de la fracción XX del artículo 58, y se adiciona un último párrafo al artículo 99, todos de la Ley de Conservación y Desarrollo del Arbolado Urbano del Estado de Yucatán, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Entrada en vigor.
 

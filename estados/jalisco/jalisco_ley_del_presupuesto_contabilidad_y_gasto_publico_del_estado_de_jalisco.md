@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-10-12'
 ---
 
 # Ley del Presupuesto, Contabilidad y Gasto Público del Estado de Jalisco
@@ -1140,17 +1141,17 @@ El C. Secretario General de Gobierno
 
 Lic. Raúl Octavio Espinoza Martínez
 
-ARTICULOS TRANSITORIOS DEL DECRETO 18267
+**ARTICULOS TRANSITORIOS DEL DECRETO 18267**
 
 PRIMERO.- Envíese copia certificada del presente dictamen de decreto a los 124 Ayuntamientos del Estado, con el diario de debates, en el que conste las discusiones que hubiere provocado, para que con fundamento en lo establecido por el artículo 117 de la Constitución Política del Estado de Jalisco en vigor, procedan conforme a derecho corresponda en lo relativo a la adición de la fracción VIII del artículo 15 de la misma Constitución.
 
 SEGUNDO.- El presente Decreto entrará en vigor 60 días después de su publicación en el Periódico Oficial El Estado de Jalisco.
 
-ARTICULO TRANSITORIO DEL DECRETO 18764
+**ARTICULO TRANSITORIO DEL DECRETO 18764**
 
 UNICO.- Este decreto entrará en vigor a los 60 sesenta días siguientes de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-ARTICULOS TRANSITORIOS DEL DECRETO 19453
+**ARTICULOS TRANSITORIOS DEL DECRETO 19453**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -1158,7 +1159,7 @@ SEGUNDO.- Se derogan todas las disposiciones legales que se opongan al presente 
 
 TERCERO.- Para el ejercicio fiscal del 2002, el Comité Técnico de Valoración Salarial del Estado de Jalisco y sus Municipios, será convocado de inmediato, para que a más tardar el 31 de marzo del 2002, evalúe las percepciones aprobadas en los presupuestos respectivos, sin que esta evaluación pueda afectar las prestaciones ya aprobadas.
 
-ARTICULOS TRANSITORIOS DEL DECRETO 20089
+**ARTICULOS TRANSITORIOS DEL DECRETO 20089**
 
 PRIMERO.- El presente decreto entrará en vigor el 1 de enero del año 2004, previa su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -1168,13 +1169,13 @@ TERCERO.- Los asuntos que se encuentren en trámite en las dependencias o entida
 
 CUARTO.- El Gobierno del Estado y los ayuntamientos deberán incluir en sus respectivos presupuestos de egresos para el ejercicio fiscal del año 2004, una partida que haga frente a su responsabilidad patrimonial.
 
-ARTICULOS TRANSITORIOS DEL DECRETO 20566
+**ARTICULOS TRANSITORIOS DEL DECRETO 20566**
 
 PRIMERO.- Este decreto entrará en vigor al día siguiente a la entrada en vigor del decreto número 20514 que contiene reformas al art. 111 de la Constitución Política del Estado de Jalisco, previa su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO.- El Comité Técnico de Transparencia y Valoración Salarial, deberá reunirse de forma inmediata a fin de aprobar su reglamento interno. El reglamento deberá ser aprobado dentro de los noventa días siguientes a la enterada en vigor del presente decreto.
 
-ARTICULOS TRANSITORIOS DEL DECRETO 22213
+**ARTICULOS TRANSITORIOS DEL DECRETO 22213**
 
 PRIMERO. El presente decreto tendrá vigencia treinta días después de su publicación en el periódico oficial El Estado de Jalisco.
 
@@ -1184,19 +1185,19 @@ TERCERO. Los gobiernos municipales podrán expedir sus propios reglamentos o, en
 
 CUARTO. No se podrán celebrar contratos de asociación público-privada, tratándose de proyectos cuya programación, presupuestación, adjudicación o contratación se haya iniciado antes de la entrada en vigor de este decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 24801/LX/13
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24801/LX/13**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO. Lo previsto en el artículo 29-Bis que se adiciona mediante este decreto a la Ley del Presupuesto, Contabilidad y Gasto Público del Estado de Jalisco, será aplicable para la preparación del presupuesto del ejercicio fiscal de 2015.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25904/LXI/16
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25904/LXI/16**
 
 PRIMERO. El presente decreto entrará vigor al siguiente día de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. La reforma del artículo 46 bis de la Ley para los Servidores Públicos del Estado de Jalisco y sus Municipios, entrará en vigor el 31 de octubre de 2018.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25916/LXI/16
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25916/LXI/16**
 
 PRIMERO. El presente decreto entrará en vigor a partir del día 1º de enero de 2017, previa publicación en el periódico oficial “El Estado de Jalisco”, con las salvedades establecidas en los artículos transitorios de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, así como los siguientes artículos Transitorios establecidos en este Decreto.
 
@@ -1208,7 +1209,7 @@ Las nuevas leyes federales o reformas a las mismas, a que se refiere el último 
 
 TERCERO. El porcentaje a que se refiere el artículo 28 de esta Ley, relativo a los adeudos del ejercicio fiscal anterior del Poder Ejecutivo, será del 5 por ciento para el ejercicio fiscal 2017, 4 por ciento para el 2018, 3 por ciento para el 2019 y a partir del 2020 se observará el porcentaje establecido en el artículo citado.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 26359/LXI/17
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 26359/LXI/17**
 
 ÚNICO. El presente decreto entrará en vigor a los 90 días siguientes a partir del inicio de la vigencia del Presupuesto de Egresos del Estado de Jalisco para el año 2018.
 

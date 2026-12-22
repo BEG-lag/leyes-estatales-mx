@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-12-20'
 ---
 
 # Ley de Organizaciones Agrícolas
@@ -1386,7 +1387,7 @@ EL SECRETARIO DE DESARROLLO AGROPECUARIO
 
 Lauro Díaz Castro
 
-ARTÍCULOS TRANSITORIOS DE LAS REFORMAS
+**ARTÍCULOS TRANSITORIOS DE LAS REFORMAS**
 
 (Decreto No. 58, publicado en el P.O. No. 158 del 28 de diciembre de 2016).
 

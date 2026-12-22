@@ -4,15 +4,17 @@ slug: veracruz_codigo_hacendario_para_el_municipio_de_orizaba_estado_de_veracruz
 kind: codigo
 jurisdiction: Veracruz
 last_reform: '2021-03-10'
-articles: 483
+articles: 489
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/CORIZABA10032021F.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-03-10'
 numbering_gaps:
-  missing: 7
+  missing: 1
   duplicated: 0
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Código Hacendario para el Municipio de Orizaba, Estado de Veracruz de Ignacio de la Llave
@@ -387,7 +389,11 @@ El aviso de cambio de domicilio fiscal se presentará a la Tesorería dentro de 
 
 En caso de cambio de nomenclatura o numeración oficial, la autoridad fiscal actualizará los datos correspondientes, sin que el contribuyente deba presentar el aviso de cambio de domicilio fiscal.
 
-#### CAPÍTULO II · DEL NACIMIENTO Y EXTINCIÓN DE LAS OBLIGACIONES Y DE LOS CRÉDITOS FISCALES Artículo 34.- La obligación fiscal nace cuando se realizan las situaciones jurídicas o de hecho, previstas en las leyes fiscales vigentes durante el lapso en que ocurran.
+#### CAPÍTULO II · DEL NACIMIENTO Y EXTINCIÓN DE LAS OBLIGACIONES Y DE LOS CRÉDITOS FISCALES
+
+###### Artículo 34.
+
+La obligación fiscal nace cuando se realizan las situaciones jurídicas o de hecho, previstas en las leyes fiscales vigentes durante el lapso en que ocurran.
 
 Las contribuciones se determinarán y liquidarán conforme a las disposiciones vigentes en el momento de su causación, pero le serán aplicables las normas sobre procedimiento que se expidan con posterioridad.
 
@@ -1755,11 +1761,15 @@ No causarán este impuesto la Federación, los Estados, los Municipios, los Part
 
 El Ayuntamiento podrá autorizar el pago de cuotas fijas como impuesto, cuando no sea posible su determinación y pago en la forma y términos establecidos en este Capítulo o cuando no se compense el sostenimiento de su interventor.
 
-CAPÍTULO V DEL IMPUESTO SOBRE JUEGOS PERMITIDOS Y EN GENERAL LA EXPLOTACIÓN COMERCIAL DE CUALQUIER EQUIPO MECÁNICO, ELECTRÓNICO O SIMILAR Artículo 161.- Es objeto de este impuesto, la explotación comercial de los juegos o aparatos siguientes: billar, dominó, dados, ajedrez, damas, boliche, aparatos electrónicos, tragamonedas, sinfonolas o similares, excepto cuando se trate de torneos gratuitos, lo cual se notificará y se comprobará previamente ante la Tesorería Municipal.
+#### CAPÍTULO V · DEL IMPUESTO SOBRE JUEGOS PERMITIDOS Y EN GENERAL LA EXPLOTACIÓN COMERCIAL DE CUALQUIER EQUIPO MECÁNICO, ELECTRÓNICO O SIMILAR
+
+###### Artículo 161.
+
+Es objeto de este impuesto, la explotación comercial de los juegos o aparatos siguientes: billar, dominó, dados, ajedrez, damas, boliche, aparatos electrónicos, tragamonedas, sinfonolas o similares, excepto cuando se trate de torneos gratuitos, lo cual se notificará y se comprobará previamente ante la Tesorería Municipal.
 
 ###### Artículo 162.
 
-Son sujetos de este impuesto, las personas físicas o morales, ya sean propietarias o arrendatarias de los establecimientos donde tenga acceso el público, en que se practiquen los juegos a que se refiere este capítulo o se instale algún equipo de los enumerados en el artículo
+Son sujetos de este impuesto, las personas físicas o morales, ya sean propietarias o arrendatarias de los establecimientos donde tenga acceso el público, en que se practiquen los juegos a que se refiere este capítulo o se instale algún equipo de los enumerados en el artículo 161.
 
 ###### Artículo 163.
 
@@ -2245,7 +2255,7 @@ caso 0.25
 
 c) De uso de suelo por metro cuadrado se cobrará de la siguiente manera:
 
- Residencial 0.03  Medio  Interés Social  Popular  Comercial  Industrial
+ Residencial 0.03  Medio 0.25  Interés Social 0.10  Popular 0.05  Comercial 0.25  Industrial 0.25
 
 d) Por demolición por metro cuadrado, se cobrará de la
 
@@ -2293,7 +2303,7 @@ Residencial Alto 0.03
 
 Campestre Urbano 0.03
 
-Campestre Agropecuario  Abasto, Comercio y Servicios  Industrial o agroindustrial Cementerios Mixtos 0.04 Por deslinde de predios, por metro cuadrado se cobrará de la siguiente manera:
+Campestre Agropecuario 0.0125  Abasto, Comercio y Servicios 0.04  Industrial o agroindustrial 0.05 Cementerios 0.00625 Mixtos 0.04 Por deslinde de predios, por metro cuadrado se cobrará de la siguiente manera:
 
  Residencial 0.03
 
@@ -2567,7 +2577,7 @@ TARIFA 13 Hotel Alto consumo 809.0
 
 El alcantarillado sanitario se cobrará anualmente al 25% sobre el importe del consumo de agua. La cuota fija anual antes señalada se causará hasta en tanto se establezca el cobro del suministro de agua por servicio medido, mismo que se causará tomando como base para ello el catálogo de tarifas a que se refiere el artículo 213 del presente Código, la que se determinará y causará de manera mensual en pesos mexicanos, por metro cúbico de agua consumido, establecido en el rango, con excepción de aquellos que consuman agua en un rango que no exceda de los diez metros cúbicos, cuya tarifa será única, causándose esta de la siguiente forma:
 
-H A B I T A C I O N A L
+HABITACIONAL
 
 RANGO TARIFA 1 TARIFA 2 TARIFA 3 TARIFA 4 TARIFA 5 TARIFA 6
 
@@ -2593,7 +2603,7 @@ RANGO TARIFA 1 TARIFA 2 TARIFA 3 TARIFA 4 TARIFA 5 TARIFA 6
 
 0-9999 3.87 4.37 4.87 5.41 5.91 6.41
 
-H O T E L E S
+HOTELES
 
 C O M E R C I A L INDUSTRIAL
 
@@ -2701,7 +2711,11 @@ b) Además de los derechos que establece esta fracción, se cobrará por la bús
 
 III. En los casos no especificados, la tarifa por la expedición de verificaciones, constancias o dictámenes, por cada uno, tres salarios mínimos.
 
-CAPÍTULO VI DE LOS DERECHOS POR SERVICIOS DE RASTRO O LUGARES AUTORIZADOS Artículo 226.- Son objeto de estos derechos los servicios que se presten en el Rastro Municipal o en los lugares autorizados, relativos al sacrificio de animales para el consumo humano, así como por el uso de los espacios e instalaciones del Rastro Municipal.
+#### CAPÍTULO VI · DE LOS DERECHOS POR SERVICIOS DE RASTRO O LUGARES AUTORIZADOS
+
+###### Artículo 226.
+
+Son objeto de estos derechos los servicios que se presten en el Rastro Municipal o en los lugares autorizados, relativos al sacrificio de animales para el consumo humano, así como por el uso de los espacios e instalaciones del Rastro Municipal.
 
 ###### Artículo 227.
 
@@ -3935,7 +3949,11 @@ VIII. Las demás que le indique el Presidente y las que se deriven de otros orde
 
 El registro de las operaciones y la preparación de informes financieros de las dependencias y entidades, deberá llevarse a cabo de acuerdo con los principios de contabilidad gubernamental, así como de las normas políticas y lineamientos que dicte el H. Congreso.
 
-SECCIÓN II DE LOS CATÁLOGOS DE CUENTAS Y DEL REGISTRO DE LAS OPERACIONES Artículo 363.- El H. Congreso, para efectos de la revisión de las cuentas públicas, emitirá los catálogos de cuentas a que se sujetarán las dependencias y entidades para el registro de sus operaciones financieras y presupuestales. Dichos catálogos estarán integrados por los siguientes grupos de cuentas:
+##### SECCIÓN II · DE LOS CATÁLOGOS DE CUENTAS Y DEL REGISTRO DE LAS OPERACIONES
+
+###### Artículo 363.
+
+El H. Congreso, para efectos de la revisión de las cuentas públicas, emitirá los catálogos de cuentas a que se sujetarán las dependencias y entidades para el registro de sus operaciones financieras y presupuestales. Dichos catálogos estarán integrados por los siguientes grupos de cuentas:
 
 I. Activo;
 
@@ -4461,7 +4479,11 @@ V. Que el Ayuntamiento haya acreditado que cuenta con elementos económicos sufi
 
 VI. Que el Ayuntamiento esté al corriente en el cumplimiento de sus obligaciones de información al Registro de Deuda Pública Municipal y, en su caso, Estatal. Todo esto sin perjuicio de los requisitos que para tal efecto señale el Código Financiero para el Estado.
 
-CAPÍTULO VI DE LA VIGILANCIA Y REGISTRO DE LAS OPERACIONES DE FINANCIAMIENTO Artículo 427.- Es responsabilidad de la Tesorería la vigilancia del cumplimiento de las obligaciones asumidas por el Municipio al contratar operaciones de financiamiento, y de las entidades a que se refieren las fracciones II a IV del artículo 402 de este Código, en el caso de que el Municipio actúe como su garante.
+#### CAPÍTULO VI · DE LA VIGILANCIA Y REGISTRO DE LAS OPERACIONES DE FINANCIAMIENTO
+
+###### Artículo 427.
+
+Es responsabilidad de la Tesorería la vigilancia del cumplimiento de las obligaciones asumidas por el Municipio al contratar operaciones de financiamiento, y de las entidades a que se refieren las fracciones II a IV del artículo 402 de este Código, en el caso de que el Municipio actúe como su garante.
 
 Para tal efecto, las dependencias del Ayuntamiento y, en su caso, las entidades referidas, deberán proporcionar información a la Tesorería en la forma y términos que le sean requeridos.
 
@@ -4541,7 +4563,11 @@ La inscripción en el Registro de Deuda Pública Municipal de las obligaciones a
 
 Las operaciones de crédito autorizadas, sólo podrán modificarse con los mismos requisitos y formalidades relativos a su autorización.
 
-CAPÍTULO VII DE LA AFECTACIÓN DE INGRESOS DERIVADOS DE LA COORDINACIÓN FISCAL Artículo 438.- Las participaciones que corresponden al Municipio son inembargables, no pueden afectarse para fines específicos, ni estar sujetas a retención, salvo para el pago de obligaciones derivadas o contraídas, con apego a las disposiciones legales, por el Municipio o sus entidades, que hayan requerido de afectación en garantía de dichas participaciones.
+#### CAPÍTULO VII · DE LA AFECTACIÓN DE INGRESOS DERIVADOS DE LA COORDINACIÓN FISCAL
+
+###### Artículo 438.
+
+Las participaciones que corresponden al Municipio son inembargables, no pueden afectarse para fines específicos, ni estar sujetas a retención, salvo para el pago de obligaciones derivadas o contraídas, con apego a las disposiciones legales, por el Municipio o sus entidades, que hayan requerido de afectación en garantía de dichas participaciones.
 
 El Municipio podrá afectar como fuente de garantía, pago, o ambas, de sus obligaciones, el derecho, los ingresos, o ambos, a las aportaciones federales que le correspondan, susceptibles de destinarse a dichos fines, en los términos de la legislación aplicable.
 
@@ -5021,7 +5047,7 @@ HUGO ALBERTO VÁSQUEZ ZÁRATE DIPUTADO SECRETARIO
 
 Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG s/n de los diputados presidente y secretario de la Sexagésima Primera Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los dos días del mes de abril del año dos mil nueve.
 
-A t e n t a m e n t e Sufragio efectivo. No reelección.
+Atentamente Sufragio efectivo. No reelección.
 
 Licenciado Fidel Herrera Beltrán.
 

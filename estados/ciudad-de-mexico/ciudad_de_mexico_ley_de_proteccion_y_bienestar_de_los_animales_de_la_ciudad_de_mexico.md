@@ -8,11 +8,46 @@ articles: 103
 source: https://www.congresocdmx.gob.mx/archivo-d46a311809b989d4bb9b047d991aee2a56a606f2.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2024-09-27'
+pending_reforms:
+- published: '2025-05-02'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-05-03'
+  articles:
+  - '4'
+  - 4 Bis
+  - '35'
+  - '73'
+- published: '2025-06-27'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-06-28'
+  articles:
+  - 10 Bis
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-12-25'
+  articles:
+  - '1'
+  - 4 Bis 1
+  - 16 Bis
+  - '17'
+  - '25'
+  - 27 Bis
+  - 28 Bis
+  - '65'
+- published: '2025-12-30'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-12-31'
+  articles:
+  - '12'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 30-12-2025 que este texto no incluye.
 ---
 
 # Ley de Protección y Bienestar de los Animales de la Ciudad de México
+
+#### CAPÍTULO I · DE LAS DISPOSICIONES GENERALES
 
 ###### Artículo 1.
 
@@ -496,7 +531,7 @@ Toda persona tiene derecho a que las autoridades competentes pongan a su disposi
 
 Asimismo, toda persona física o moral que maneje animales, tiene la obligación de proporcionar la información que le sea requerida por la autoridad, siempre que se formule por escrito y sea suscrita por autoridad competente, que funde y motive la causa legal del procedimiento.
 
-C A P Í T U L O I I D E L A C O M P E T E N C I A
+#### CAPÍTULO II · DE LA COMPETENCIA
 
 ###### Artículo 7.
 
@@ -804,7 +839,7 @@ VIII. Prestar los servicios siguientes: Consulta veterinaria, animal en observac
 
 *Fracción modificada y publicada en la GOCDMX el 27 de marzo de 2024*
 
-C A P Í T U L O I I I D E L A P A R T I C I P A C I Ó N S O C I A L
+#### CAPÍTULO III · DE LA PARTICIPACIÓN SOCIAL
 
 ###### Artículo 13.
 
@@ -860,9 +895,7 @@ La Secretaría de Salud y las Alcaldías, según corresponda, autorizarán la pr
 
 La participación ciudadana de los habitantes será fundamental para difundir la cultura y protección a los animales, y esta podrá darse a través de los comités ciudadanos y consejos del pueblo electos en los términos del artículo 171 fracción IV de la Ley de Participación Ciudadana del Distrito Federal.
 
-C A P Í T U L O I V
-
-D E L A S D I S P O S I C I O N E S C O M P L E M E N T A R I A S A L F O N D O A M B I E N T A L P Ú B L I C O
+#### CAPÍTULO IV · DE LAS DISPOSICIONES COMPLEMENTARIAS AL FONDO AMBIENTAL PÚBLICO
 
 ###### Artículo 17.
 
@@ -900,7 +933,7 @@ VII. Un investigador de universidades o centros de investigación experto en la 
 
 Este Consejo se reunirá por lo menos cada seis meses, previa convocatoria que para tal efecto expida el presidente del mismo, notificándose con quince días de anticipación a la celebración de la sesión que incluya el orden del día de los asuntos a tratar.
 
-C A P Í T U L O V D E L A S D I S P O S I C I O N E S C O M P L E M E N T A R I A S A L A S N O R M A S A M B I E N T A L E S P A R A E L D I S T R I T O F E D E R A L
+#### CAPÍTULO V · DE LAS DISPOSICIONES COMPLEMENTARIAS A LAS NORMAS AMBIENTALES PARA EL DISTRITO FEDERAL
 
 ###### Artículo 19.
 
@@ -922,7 +955,7 @@ Los procedimientos para la elaboración de estas normas se conducirán por los e
 
 *Párrafo modificado y publicado en la GOCDMX el 27 de marzo de 2024*
 
-C A P Í T U L O V I D E L A C U L T U R A P A R A L A P R O T E C C I Ó N A L O S A N I M A L E S
+#### CAPÍTULO VI · DE LA CULTURA PARA LA PROTECCIÓN A LOS ANIMALES
 
 ###### Artículo 20.
 
@@ -938,7 +971,7 @@ Todas las autoridades competentes para la aplicación de la presente Ley promove
 
 *Artículo modificado y publicado en la GOCDMX el 26 de diciembre de 2023*
 
-C A P Í T U L O V I I D E L T R A T O D I G N O Y R E S P E T U O S O A L O S A N I M A L E S
+#### CAPÍTULO VII · DEL TRATO DIGNO Y RESPETUOSO A LOS ANIMALES
 
 ###### Artículo 23.
 
@@ -1590,7 +1623,7 @@ En las zonas de resguardo temporal se deberán brindar las condiciones de bienes
 
 *Artículo adicionado y publicado en la GOCDMX el 27 de marzo de 2024*
 
-C A P Í T U L O V I I I D E L A D E N U N C I A Y V I G I L A N C I A
+#### CAPÍTULO VIII · DE LA DENUNCIA Y VIGILANCIA
 
 ###### Artículo 56.
 
@@ -1656,7 +1689,7 @@ Las visitas de verificación que estas autoridades realicen deberán sujetarse a
 
 El personal designado al efecto debe contar con conocimientos en las materias que regula la presente Ley y cumplir con los requisitos de aprobación que emita la Secretaria.
 
-C A P Í T U L O I X D E L A S M E D I D A S D E S E G U R I D A D
+C A P Í T U L O I X DE LAS MEDIDAS DE SEGURIDAD
 
 ###### Artículo 59.
 
@@ -1706,7 +1739,7 @@ Las autoridades competentes podrán ordenar o proceder a la vacunación, atenci�
 
 Cuando la autoridad competente ordene algunas de las medidas de seguridad previstas en esta Ley, su reglamento y demás disposiciones jurídicas aplicables, indicará a la o el interesado, cuando proceda, las acciones que deberá llevar a cabo para subsanar las irregularidades que motivaron la imposición de dichas medidas, así como los plazos para su realización, a fin de que una vez cumplidas éstas, se ordene al retiro de la medida de seguridad impuesta.
 
-C A P Í T U L O X D E L A S S A N C I O N E S
+C A P Í T U L O X DE LAS SANCIONES
 
 ###### Artículo 62.
 
@@ -1884,7 +1917,7 @@ De lo recaudado por concepto de multas derivadas de violaciones a esta Ley, el G
 
 *Artículo modificado y publicado en la GOCDMX el 18 de abril de 2024*
 
-C A P Í T U L O X I D E L R E C U R S O D E I N C O N F O R M I D A D
+C A P Í T U L O X I DEL RECURSO DE INCONFORMIDAD
 
 ###### Artículo 71.
 
@@ -1892,9 +1925,7 @@ Las resoluciones dictadas en los procedimientos administrativos con motivo de la
 
 *Artículo modificado y publicado en la GOCDMX el 27 de marzo de 2024*
 
-C A P Í T U L O X I I
-
-D E L A A G E N C I A D E A T E N C I Ó N A N I M A L D E L A C I U D A D D E M É X I C O
+#### CAPÍTULO XII · DE LA AGENCIA DE ATENCIÓN ANIMAL DE LA CIUDAD DE MÉXICO
 
 ###### Artículo 72.
 
@@ -2108,7 +2139,7 @@ El Reglamento de la Agencia establecerá, entre otros aspectos, las reglas a que
 
 *Artículo modificado y publicado en la GOCDMX el 27 de marzo de 2024*
 
-C A P Í T U L O X I I I D E L O S I N S T R U M E N T O S E C O N Ó M I C O S
+#### CAPÍTULO XIII · DE LOS INSTRUMENTOS ECONÓMICOS
 
 *Capítulo adicionado y publicado en la GOCDMX el 07 de junio de 2024*
 
@@ -2154,7 +2185,7 @@ Recinto Legislativo, a 20 de diciembre de 2001.
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II del Estatuto de Gobierno del Distrito Federal, y para su debida publicación y observancia, expido el presente Decreto Promulgatorio, en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los ocho días del mes de enero de dos mil dos.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL. ANDRÉS MANUEL LÓPEZ OBRADOR.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE SALUD, ASA EBBA CHRISTINA LAURELL.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA Y ADICIONA LA LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 13 DE OCTUBRE DE 2006.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA Y ADICIONA LA LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 13 DE OCTUBRE DE 2006.**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -2164,7 +2195,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veintisiete días
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II del Estatuto de Gobierno del Distrito Federal, y para su debida publicación y observancia, expido el presente Decreto Promulgatorio, en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México a los dieciocho días del mes de septiembre de dos mil seis.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, ALEJANDRO DE JESÚS ENCINAS RODRÍGUEZ.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUÍZ SUÁREZ.- FIRMA.- EL SECRETARIO DEL MEDIO AMBIENTE, EDUARDO VEGA LÓPEZ.- FIRMA.-EL SECRETARIO DE SALUD, RICARDO ARTURO BARREIRO PERERA.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, JOEL ORTEGA CUEVAS.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA Y ADICIONA LA LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2008.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA Y ADICIONA LA LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2008.**
 
 PRIMERO.- El presente Decreto, entrara en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal y en el Diario Oficial de la Federación, para su mayor difusión.
 
@@ -2178,7 +2209,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veintiocho días 
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio, en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los dieciocho días del mes de septiembre del año dos mil ocho.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ÁNGEL ÁVILA PÉREZ.- FIRMA.- LA SECRETARIA DE MEDIO AMBIENTE, MARTHA DELGADO PERALTA.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE EDUCACIÓN, AXEL DIDRIKSSON TAKAYANAGUI.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, MANUEL MONDRAGÓN Y KALB.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 62 DE LA LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 24 DE FEBRERO DE 2009.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 62 DE LA LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 24 DE FEBRERO DE 2009.**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -2188,7 +2219,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los cuatro días del 
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio, en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los dieciséis días del mes de enero del año dos mil nueve.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSE ÁNGEL ÁVILA PEREZ.- FIRMA.- EL SECRETARIO DE SALUD, ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE EDUCACIÓN, AXEL DIDRIKSSON TAKAYANAGUI.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARTHA DELGADO PERALTA.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, MANUEL MONDRAGÓN Y KALB.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UN INCISO H) A LA FRACCIÓN II DEL ARTÍCULO 10 BIS DE LA LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 30 DE MARZO DE 2012.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UN INCISO H) A LA FRACCIÓN II DEL ARTÍCULO 10 BIS DE LA LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 30 DE MARZO DE 2012.**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -2200,7 +2231,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los cuatro días del 
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio, en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los dieciséis días del mes de enero del año dos mil nueve.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSE ÁNGEL ÁVILA PEREZ.- FIRMA.- EL SECRETARIO DE SALUD, ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE EDUCACIÓN, AXEL DIDRIKSSON TAKAYANAGUI.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARTHA DELGADO PERALTA.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, MANUEL MONDRAGÓN Y KALB.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 18 DE JUNIO DE 2012.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 18 DE JUNIO DE 2012.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal y en el Diario Oficial de la Federación, para su mayor difusión.
 
@@ -2210,7 +2241,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veinticuatro día
 
 En cumplimiento a lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los trece días del mes de junio de dos mil doce.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO,HÉCTOR SERRANO CORTÉS.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JESÚS VALDÉS PEÑA.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE,MARTHA TERESA DELGADO PERALTA.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FRIMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, MANUEL MONDRAGÓN Y KALB.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 42 DE LA LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 27 DE SEPTIEMBRE DE 2012.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 42 DE LA LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 27 DE SEPTIEMBRE DE 2012.**
 
 ÚNICO.- El presente decreto entrará en vigor al siguiente día de su publicación en la Gaceta Oficial del Distrito Federal, y para su mayor difusión en el Diario Oficial de la Federación.
 
@@ -2218,7 +2249,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los quince días del 
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio, en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veinticinco días del mes de septiembre del año dos mil doce.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, HÉCTOR SERRANO CORTÉS.- FIRMA.- EL SECRETARIO DE SALUD, ARMANDO AHUED ORTEGA.- FIRMA
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 24 BIS DE LA LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 2 DE NOVIEMBRE DE 2012.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 24 BIS DE LA LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 2 DE NOVIEMBRE DE 2012.**
 
 PRIMERO.- El presente decreto entrará en vigor al siguiente día de su publicación en la Gaceta Oficial del Distrito Federal, y para su mayor difusión en el Diario Oficial de la Federación.
 
@@ -2226,7 +2257,7 @@ SEGUNDO.- Se derogan todas las disposiciones contrarias a este decreto.
 
 Recinto de la Asamblea Legislativa del Distrito Federal, a los quince días del mes de noviembre del año dos mil once.- POR LA MESA DIRECTIVA.- DIP. EMILIANO AGUILAR ESQUIVEL, PRESIDENTE.- DIP. CLAUDIA ELENA ÁGUILA TORRES, SECRETARIA.- DIP. JOSÉ GIOVANNI GUTIÉRREZ AGUILAR, SECRETARIO.- FIRMAS. En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio, en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veinticinco días del mes de septiembre del año dos mil doce.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, HÉCTOR SERRANO CORTÉS.- FIRMA.- EL SECRETARIO DE SALUD, ARMANDO AHUED ORTEGA.- FIRMA
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal.
 
@@ -2238,7 +2269,7 @@ CUARTO.- Las referencias que se hagan del salario mínimo en las normas locales 
 
 Recinto de la Asamblea Legislativa del Distrito Federal, a los quince días del mes de noviembre del año dos mil once.- POR LA MESA DIRECTIVA.- DIP. EMILIANO AGUILAR ESQUIVEL, PRESIDENTE.- DIP. CLAUDIA ELENA ÁGUILA TORRES, SECRETARIA.- DIP. JOSÉ GIOVANNI GUTIÉRREZ AGUILAR, SECRETARIO.- FIRMAS. En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio, en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veinticinco días del mes de septiembre del año dos mil doce.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, HÉCTOR SERRANO CORTÉS.- FIRMA.- EL SECRETARIO DE SALUD, ARMANDO AHUED ORTEGA.- FIRMA
 
-TRANSITORIOS DEL DECRETO POR EL QUE REFORMAN, ADICIONAN Y DEROGAN, DIVERSOS ARTÍCULOS DEL CÓDIGO CIVIL PARA EL DISTRITO FEDERAL; CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DEL DISTRITO FEDERAL; CÓDIGO FISCAL DEL DISTRITO FEDERAL; CÓDIGO PENAL PARA EL DISTRITO FEDERAL; LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL;
+**TRANSITORIOS DEL DECRETO POR EL QUE REFORMAN, ADICIONAN Y DEROGAN, DIVERSOS ARTÍCULOS DEL CÓDIGO CIVIL PARA EL DISTRITO FEDERAL; CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DEL DISTRITO FEDERAL; CÓDIGO FISCAL DEL DISTRITO FEDERAL; CÓDIGO PENAL PARA EL DISTRITO FEDERAL; LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL;**
 
 LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL; LEY DE ASISTENCIA Y PREVENCIÓN DE LA VIOLENCIA FAMILIAR; LEY DE CENTROS DE RECLUSIÓN PARA EL DISTRITO FEDERAL; LEY DE CULTURA CÍVICA DEL DISTRITO FEDERAL; LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL; LEY DE EXTINCIÓN DE DOMINIO PARA EL DISTRITO FEDERAL; LEY DE FISCALIZACIÓN SUPERIOR DE LA CIUDAD DE MÉXICO; LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA DEL TRIBUNAL SUPERIOR DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA EN LA PROCURACIÓN DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA PARA ADOLESCENTES PARA EL DISTRITO FEDERAL; LEY DE PARTICIPACIÓN CIUDADANA DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LAS VÍCTIMAS DEL DELITO DE SECUESTRO PARA EL DISTRITO FEDERAL; LEY DE PRESTACIÓN DE SERVICIOS INMOBILIARIOS DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN DE DATOS PERSONALES PARA EL DISTRITO FEDERAL; LEY DE SALUD DEL DISTRITO FEDERAL; LEY DE SALUD MENTAL DEL DISTRITO FEDERAL; LEY DE SEGURIDAD PRIVADA PARA EL DISTRITO FEDERAL; LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA ADMINISTRACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA PROCURACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL; LEY DEL INSTITUTO DE ESTUDIOS CIENTÍFICOS PARA LA PREVENCIÓN DEL DELITO EN EL DISTRITO FEDERAL; LEY DEL INSTITUTO DE VERIFICACIÓN ADMINISTRATIVA DEL DISTRITO FEDERAL; LEY DEL NOTARIADO PARA EL DISTRITO FEDERAL; LEY DE LA COMISIÓN DE DERECHOS HUMANOS DEL DISTRITO FEDERAL; LEY DE LA DEFENSORÍA PÚBLICA DEL DISTRITO FEDERAL; LEY DE LOS DERECHOS DE LAS PERSONAS ADULTAS MAYORES EN EL DISTRITO FEDERAL; LEY ORGÁNICA DEL TRIBUNAL SUPERIOR DE JUSTICIA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL; LEY PARA LA ATENCIÓN INTEGRAL DEL CONSUMO DE SUSTANCIAS PSICOACTIVAS DEL DISTRITO FEDERAL; LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DEL DISTRITO FEDERAL; LEY PARA LA PROMOCIÓN DE LA CONVIVENCIA LIBRE DE VIOLENCIA EN EL ENTORNO ESCOLAR DEL DISTRITO FEDERAL; LEY PARA LA PROTECCIÓN, ATENCIÓN Y ASISTENCIA A LAS VÍCTIMAS DE LOS DELITOS EN MATERIA DE TRATA DE PERSONAS DEL DISTRITO FEDERAL; LEY PARA PREVENIR LA VIOLENCIA EN LOS ESPECTÁCULOS DEPORTIVOS EN EL DISTRITO FEDERAL; LEY QUE ESTABLECE EL PROCEDIMIENTO DE REMOCIÓN DE LOS SERVIDORES PÚBLICOS QUE DESIGNA LA ASAMBLEA LEGISLATIVA DEL DISTRITO FEDERAL Y DE LOS TITULARES DE LOS ÓRGANOS POLÍTICO ADMINISTRATIVOS DEL DISTRITO FEDERAL; Y LEY REGISTRAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 18 DE DICIEMBRE DE 2014.
 
@@ -2254,7 +2285,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veinticinco días
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veintiocho días del mes de noviembre del año dos mil catorce.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, DR. MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- EL SECRETARIO DE GOBIERNO, HÉCTOR SERRANO CORTÉS.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.- LA SECRETARIA DE DESARROLLO SOCIAL, ROSA ÍCELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, SALOMÓN CHERTORIVSKI WOLDENBERG.- LA SECRETARIA DE EDUCACIÓN, MARA NADIEZHDA ROBLES VILLASEÑOR.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, FELIPE DE JESÚS GUTIÉRREZ GUTIÉRREZ .- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, JESÚS RODRÍGUEZ ALMEIDA.- FIRMA.- EL SECRETARIO DE FINANZAS, EDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.- LA SECRETARIA DE MEDIO AMBIENTE, TANYA MÜLLER GARCÍA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO QUE CONTIENE LAS OBSERVACIONES AL DIVERSO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE JUNIO DE 2017.
+**TRANSITORIOS DEL DECRETO QUE CONTIENE LAS OBSERVACIONES AL DIVERSO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE JUNIO DE 2017.**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2294,7 +2325,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los treinta y un días del mes de mayo del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, TANYA MÜLLER GARCÍA.- FIRMA.- EL SECRETARIO DE CULTURA, EDUARDO VÁZQUEZ MARTÍN.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, HIRAM ALMEIDA ESTRADA.- FIRMA.- EL SECRETARIO DE EDUCACIÓN, MAURICIO RODRÍGUEZ ALONSO.- FIRMA.- EL SECRETARIO DE FINANZAS, EDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE MAYO DE 2018.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE MAYO DE 2018.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal.
 
@@ -2306,7 +2337,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los treinta días del mes de abril del año dos mil dieciocho.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, JOSÉ RAMÓN AMIEVA GÁLVEZ, FIRMA.- EL SECRETARIO DE GOBIERNO, GUILLERMO OROZCO LORETO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, TANYA MÜLLER GARCÍA.- FIRMA.- EL SECRETARIO DE SALUD, ROMÁN ROSALES AVILÉS.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICONAN, DEROGAN Y REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE PROTECCIÓN A LOS ANIMALES DE LA CIUDAD DE MÉXICO Y DE LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE MAYO DE 2018.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICONAN, DEROGAN Y REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE PROTECCIÓN A LOS ANIMALES DE LA CIUDAD DE MÉXICO Y DE LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE MAYO DE 2018.**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -2320,7 +2351,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los treinta días del mes de abril del año dos mil dieciocho.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.- EL SECRETARIO DE GOBIERNO, GUILLERMO OROZCO LORETO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, TANYA MÜLLER GARCÍA.- FIRMA.- EL SECRETARIO DE PROTECCIÓN CIVIL, FAUSTO LUGO GARCÍA.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN XX BIS DEL ARTÍCULO 4; SE ADICIONA UNA FRACCIÓN IX, RECORRIÉNDOSE LAS SUBSECUENTES DEL ARTÍCULO 9; ASIMISMO, SE ADICIONA UNA FRACCIÓN XXVI, RECORRIÉNDOSE LAS SUBSECUENTES DEL ARTÍCULO 73; TODOS DE LA LEY DE PROTECCIÓN A LOS ANIMALES DE LA CIUDAD DE MÉXICO, PUBLICADA EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 17 DE DICIEMBRE DE 2019.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN XX BIS DEL ARTÍCULO 4; SE ADICIONA UNA FRACCIÓN IX, RECORRIÉNDOSE LAS SUBSECUENTES DEL ARTÍCULO 9; ASIMISMO, SE ADICIONA UNA FRACCIÓN XXVI, RECORRIÉNDOSE LAS SUBSECUENTES DEL ARTÍCULO 73; TODOS DE LA LEY DE PROTECCIÓN A LOS ANIMALES DE LA CIUDAD DE MÉXICO, PUBLICADA EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 17 DE DICIEMBRE DE 2019.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial de la Ciudad de México.
 
@@ -2336,7 +2367,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los quince días del
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3, fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los dieciocho días del mes de octubre del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA EL INCISO “i)” A LA FRACCIÓN II DEL ARTÍCULO 10 BIS DE LA LEY DE PROTECCIÓN A LOS ANIMALES DE LA CIUDAD DE MÉXICO PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÈXICO EL DÌA 16 DE DICIEMBRE DE 2020.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA EL INCISO “i)” A LA FRACCIÓN II DEL ARTÍCULO 10 BIS DE LA LEY DE PROTECCIÓN A LOS ANIMALES DE LA CIUDAD DE MÉXICO PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÈXICO EL DÌA 16 DE DICIEMBRE DE 2020.**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Gobierno de la Ciudad de México.
 
@@ -2344,7 +2375,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veinticuatro dí
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7párrafo primero, 10 fracción II, 12 y 21, párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública dela Ciudad de México, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los catorce días del mes de diciembre del año dos mil veinte.- LA JEFA DEGOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA. EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA LA NOMENCLATURA DE LOS NUMERALES Y EL PÁRRAFO SEGUNDO DEL INCISO I Y SE ADICIONA EL INCISO J A LA FRACCIÓN II DEL ARTÍCULO 10 BIS; SE REFORMAN LAS FRACCIONES XXIII Y XXIV Y SE ADICIONA LA FRACCIÓN XXV AL ARTÍCULO 25; SE REFORMAN LOS PÁRRAFOS PRIMERO Y TERCERO DEL ARTÍCULO 56 Y SE REFORMA LA FRACCIÓN I DEL ARTÍCULO 65 DE LA LEY DE PROTECCIÓN A LOS ANIMALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 27 DE MAYO DE 2021.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA LA NOMENCLATURA DE LOS NUMERALES Y EL PÁRRAFO SEGUNDO DEL INCISO I Y SE ADICIONA EL INCISO J A LA FRACCIÓN II DEL ARTÍCULO 10 BIS; SE REFORMAN LAS FRACCIONES XXIII Y XXIV Y SE ADICIONA LA FRACCIÓN XXV AL ARTÍCULO 25; SE REFORMAN LOS PÁRRAFOS PRIMERO Y TERCERO DEL ARTÍCULO 56 Y SE REFORMA LA FRACCIÓN I DEL ARTÍCULO 65 DE LA LEY DE PROTECCIÓN A LOS ANIMALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 27 DE MAYO DE 2021.**
 
 PRIMERO. Remítase a la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2354,7 +2385,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintisiete día
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintiséis días del mes de mayo del año dos mil veintiuno.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE SE ADICIONAN LOS ARTÍCULOS 226 BIS, 226 TER, 350 QUÁTER Y 350 QUINQUIES, ASÍ COMO UN PÁRRAFO CUARTO Y QUINTO RECORRIÉNDOSE EL SUBSECUENTE DEL ARTÍCULO 350 TER; ASIMISMO, SE REFORMAN LOS ARTÍCULOS 350 BIS Y 350 TER; TODOS DEL CÓDIGO PENAL PARA EL DISTRITO FEDERAL. SE REFORMAN LAS FRACCIONES III Y IX DEL ARTÍCULO 24, EL PÁRRAFO SEGUNDO DEL ARTÍCULO 24 BIS, LAS FRACCIONES XXIV Y XXV DEL ARTÍCULO 25, LA FRACCIÓN III DEL ARTÍCULO 63, LA FRACCIÓN I Y LOS INCISOS B) Y C) DE LA FRACCIÓN III DEL ARTÍCULO 65; ASIMISMO; SE ADICIONAN LAS FRACCIONES X Y XI RECORRIÉNDOSE LAS SUBSECUENTES, AL ARTÍCULO 24, UN PÁRRAFO TERCERO AL ARTÍCULO 24 BIS, LAS FRACCIONES XXVI, XXVII Y XXVIII AL ARTÍCULO 25; UNA FRACCIÓN III BIS AL ARTÍCULO 63; Y EL INCISO D) A LA FRACCIÓN III DEL ARTÍCULO 65, TODOS DE LA LEY DE PROTECCIÓN A LOS ANIMALES DE LA CIUDAD DE MÉXICO. SE REFORMAN LAS FRACCIONES XIV Y XV, SE ADICIONA LA FRACCIÓN XVI, TODOS DEL ARTÍCULO 29, SE REFORMA EL NUMERAL 29 DEL ARTÍCULO 32 DE LA LEY DE CULTURA CÍVICA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 1 DE MARZO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE SE ADICIONAN LOS ARTÍCULOS 226 BIS, 226 TER, 350 QUÁTER Y 350 QUINQUIES, ASÍ COMO UN PÁRRAFO CUARTO Y QUINTO RECORRIÉNDOSE EL SUBSECUENTE DEL ARTÍCULO 350 TER; ASIMISMO, SE REFORMAN LOS ARTÍCULOS 350 BIS Y 350 TER; TODOS DEL CÓDIGO PENAL PARA EL DISTRITO FEDERAL. SE REFORMAN LAS FRACCIONES III Y IX DEL ARTÍCULO 24, EL PÁRRAFO SEGUNDO DEL ARTÍCULO 24 BIS, LAS FRACCIONES XXIV Y XXV DEL ARTÍCULO 25, LA FRACCIÓN III DEL ARTÍCULO 63, LA FRACCIÓN I Y LOS INCISOS B) Y C) DE LA FRACCIÓN III DEL ARTÍCULO 65; ASIMISMO; SE ADICIONAN LAS FRACCIONES X Y XI RECORRIÉNDOSE LAS SUBSECUENTES, AL ARTÍCULO 24, UN PÁRRAFO TERCERO AL ARTÍCULO 24 BIS, LAS FRACCIONES XXVI, XXVII Y XXVIII AL ARTÍCULO 25; UNA FRACCIÓN III BIS AL ARTÍCULO 63; Y EL INCISO D) A LA FRACCIÓN III DEL ARTÍCULO 65, TODOS DE LA LEY DE PROTECCIÓN A LOS ANIMALES DE LA CIUDAD DE MÉXICO. SE REFORMAN LAS FRACCIONES XIV Y XV, SE ADICIONA LA FRACCIÓN XVI, TODOS DEL ARTÍCULO 29, SE REFORMA EL NUMERAL 29 DEL ARTÍCULO 32 DE LA LEY DE CULTURA CÍVICA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 1 DE MARZO DE 2023.**
 
 PRIMERO. Remítase el presente Decreto a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2366,7 +2397,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los dos días del me
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los dieciocho días del mes de enero del año dos mil veintitrés.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.-LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTICULOS A LA LEY DE PROTECCIÓN Y BIENESTAR DE LOS ANIMALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 26 DE DICIEMBREDE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTICULOS A LA LEY DE PROTECCIÓN Y BIENESTAR DE LOS ANIMALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 26 DE DICIEMBREDE 2023.**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2376,7 +2407,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los catorce días de
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, base III, de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a), de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3, fracciones XVII y XVIII, 7, párrafo primero, 10, fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintidós días del mes de diciembre del año dos mil veintitrés.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, DR. MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUIZ SUÁREZ.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, PABLO VÁZQUEZ CAMACHO.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, NÉSTOR VARGAS SOLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTICULOS A LA LEY DE PROTECCIÓN Y BIENESTAR DE LOS ANIMALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 26 DE DICIEMBREDE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTICULOS A LA LEY DE PROTECCIÓN Y BIENESTAR DE LOS ANIMALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 26 DE DICIEMBREDE 2023.**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2386,7 +2417,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los catorce días de
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, base III, de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a), de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3, fracciones XVII y XVIII, 7, párrafo primero, 10, fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintidós días del mes de diciembre del año dos mil veintitrés.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, DR. MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUIZ SUÁREZ.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, PABLO VÁZQUEZ CAMACHO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTICULOS A LA LEY DE PROTECCIÓN Y BIENESTAR DE LOS ANIMALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 26 DE DICIEMBREDE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTICULOS A LA LEY DE PROTECCIÓN Y BIENESTAR DE LOS ANIMALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 26 DE DICIEMBREDE 2023.**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2396,7 +2427,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los catorce días de
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, base III, de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a), de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3, fracciones XVII y XVIII, 7, párrafo primero, 10, fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintidós días del mes de diciembre del año dos mil veintitrés.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, DR. MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUIZ SUÁREZ.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, PABLO VÁZQUEZ CAMACHO.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, NÉSTOR VARGAS SOLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DEROGA Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE PROTECCIÓN A LOS ANIMALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE MARZO DE 2024.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DEROGA Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE PROTECCIÓN A LOS ANIMALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE MARZO DE 2024.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2414,7 +2445,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los cinco días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, base III, de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a), de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3, fracciones XVII y XVIII, 7, párrafo primero, 10, fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veinticinco días del mes de marzo del año dos mil veinticuatro.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, DR. MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUIZ SUÁREZ.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, JESÚS OFELIA ANGULO GUERRERO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, PABLO VÁZQUEZ CAMACHO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ACEPTAN PARCIALMENTE LAS OBSERVACIONES QUE REALIZA EL JEFE DE GOBIERNO AL DECRETO POR EL QUE SE MODIFICA LA DENOMINACIÓN; SE REFORMA EL PÁRRAFO PRIMERO DEL ARTÍCULO 4; EL PÁRRAFO PRIMERO Y LAS FRACCIONES XIII Y XIV DEL ARTÍCULO 12; LA FRACCIÓN XXI DEL ARTÍCULO 25; EL ARTÍCULO 38; EL PÁRRAFO SEGUNDO DEL ARTÍCULO 65 BIS; EL ARTÍCULO 66 Y EL ARTÍCULO 70; ASIMISMO, SE ADICIONA LA FRACCIÓN 1 BIS AL ARTÍCULO 4; LAS FRACCIONES IX BIS XV Y XVI AL ARTÍCULO 12; Y, SE DEROGA LA FRACCIÓN XXIII DEL ARTÍCULO 4, TODOS DE LA LEY DE PROTECCIÓN A LOS ANIMALES DE LA CIUDAD DE MÉXICO. SE MODIFICA LA DENOMINACIÓN DE LA LEY; SE REFORMA EL PÁRRAFO PRIMERO DEL ARTÍCULO 4; EL PÁRRAFO PRIMERO Y LA FRACCIÓN XIII DEL ARTÍCULO 12; EL ARTÍCULO 38; EL PÁRRAFO SEGUNDO DEL ARTÍCULO 65 BIS; EL ARTÍCULO 66 Y, EL ARTÍCULO 70; ASIMISMO, SE ADICIONA LA FRACCIÓN 1 BIS AL ARTÍCULO 4; LAS FRACCIONES IX BIS, XII BIS, XII BIS Y 13 TER AL ARTÍCULO 12; Y SE DEROGA LA FRACCIÓN XXIII DEL ARTÍCULO 4, TODOS DE LA LEY DE PROTECCIÓN A LOS ANIMALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 18 DE ABRIL DE 2024.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ACEPTAN PARCIALMENTE LAS OBSERVACIONES QUE REALIZA EL JEFE DE GOBIERNO AL DECRETO POR EL QUE SE MODIFICA LA DENOMINACIÓN; SE REFORMA EL PÁRRAFO PRIMERO DEL ARTÍCULO 4; EL PÁRRAFO PRIMERO Y LAS FRACCIONES XIII Y XIV DEL ARTÍCULO 12; LA FRACCIÓN XXI DEL ARTÍCULO 25; EL ARTÍCULO 38; EL PÁRRAFO SEGUNDO DEL ARTÍCULO 65 BIS; EL ARTÍCULO 66 Y EL ARTÍCULO 70; ASIMISMO, SE ADICIONA LA FRACCIÓN 1 BIS AL ARTÍCULO 4; LAS FRACCIONES IX BIS XV Y XVI AL ARTÍCULO 12; Y, SE DEROGA LA FRACCIÓN XXIII DEL ARTÍCULO 4, TODOS DE LA LEY DE PROTECCIÓN A LOS ANIMALES DE LA CIUDAD DE MÉXICO. SE MODIFICA LA DENOMINACIÓN DE LA LEY; SE REFORMA EL PÁRRAFO PRIMERO DEL ARTÍCULO 4; EL PÁRRAFO PRIMERO Y LA FRACCIÓN XIII DEL ARTÍCULO 12; EL ARTÍCULO 38; EL PÁRRAFO SEGUNDO DEL ARTÍCULO 65 BIS; EL ARTÍCULO 66 Y, EL ARTÍCULO 70; ASIMISMO, SE ADICIONA LA FRACCIÓN 1 BIS AL ARTÍCULO 4; LAS FRACCIONES IX BIS, XII BIS, XII BIS Y 13 TER AL ARTÍCULO 12; Y SE DEROGA LA FRACCIÓN XXIII DEL ARTÍCULO 4, TODOS DE LA LEY DE PROTECCIÓN A LOS ANIMALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 18 DE ABRIL DE 2024.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno de la Ciudad de México, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2424,7 +2455,7 @@ TERCERO. Dentro de los 180 días siguientes a la publicación del presente Decre
 
 Palacio Legislativo del Congreso de la Ciudad de México, a los siete días del mes de marzo del año dos mil veinticuatro.- POR LA MESA DIRECTIVA.- DIPUTADA MARÍA GABRIELA SALIDO MAGOS, PRESIDENTA.- DIPUTADA MARCELA FUENTE CASTILLO, SECRETARIA.- DIPUTADA ANA JOCELYN VILLAGRÁN VILLASANA, SECRETARIA.- (Firmas) Con fundamento en lo dispuesto por los artículos 122, apartado A, base III, de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a), de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3, fracciones XVII y XVIII, 7, párrafo primero, 10, fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los dieciséis días del mes de abril del año dos mil veinticuatro.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, DR. MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUIZ SUÁREZ.- FIRMA LA SECRETARIA DE ADMINISTRACIÓN Y FIANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN XXVI DEL ARTÍCULO 4; SE REFORMA LA FRACCIÓN IV DEL ARTÍCULO 8; Y SE ADICIONA UN CAPÍTULO XIII “DE LOS INSTRUMENTOS ECONÓMICOS” CON LOS ARTÍCULOS 78 Y 79; TODO ELLO EN LA LEY DE PROTECCIÓN Y BIENESTAR DE LOS ANIMALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 7 DE JUNIO DE 2024.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN XXVI DEL ARTÍCULO 4; SE REFORMA LA FRACCIÓN IV DEL ARTÍCULO 8; Y SE ADICIONA UN CAPÍTULO XIII “DE LOS INSTRUMENTOS ECONÓMICOS” CON LOS ARTÍCULOS 78 Y 79; TODO ELLO EN LA LEY DE PROTECCIÓN Y BIENESTAR DE LOS ANIMALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 7 DE JUNIO DE 2024.**
 
 PRIMERO.- Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2436,7 +2467,7 @@ CUARTO.- De considerarse viable, la emisión de estímulos fiscales, financieros
 
 Palacio Legislativo del Congreso de la Ciudad de México, a los dos días del mes de mayo del año dos mil veinticuatro.- POR LA MESA DIRECTIVA.- DIPUTADA MARÍA GABRIELA SALIDO MAGOS, PRESIDENTA.- DIPUTADA MARCELA FUENTE CASTILLO, SECRETARIA.- DIPUTADA FRIDA FERNANDA ALCÁNTARA CABRERA, SECRETARIA.- (Firmas) Con fundamento en lo dispuesto por los artículos 122, apartado A, base III, de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a), de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3, fracciones XVII y XVIII, 7, párrafo primero, 10, fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los cinco días del mes de junio del año dos mil veinticuatro.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, DR. MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUIZ SUÁREZ.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, BERTHA MARÍA ELENA GÓMEZ CASTRO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN EL PÁRRAFO PRIMERO DEL ARTÍCULO 3°; LAS FRACCIONES VI BIS Y XXXIX BIS DEL ARTÍCULO 4°; LA FRACCIÓN XV DEL ARTÍCULO 25; Y, EL PÁRRAFO TERCERO DEL ARTÍCULO 28; ASIMISMO, SE ADICIONAN LAS FRACCIONES XX BIS 2 Y XX BIS 3 AL ARTÍCULO 4°, TODOS DE LA LEY DE PROTECCIÓN Y BIENESTAR DE LOS ANIMALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 7 DE JUNIO DE 2024.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN EL PÁRRAFO PRIMERO DEL ARTÍCULO 3°; LAS FRACCIONES VI BIS Y XXXIX BIS DEL ARTÍCULO 4°; LA FRACCIÓN XV DEL ARTÍCULO 25; Y, EL PÁRRAFO TERCERO DEL ARTÍCULO 28; ASIMISMO, SE ADICIONAN LAS FRACCIONES XX BIS 2 Y XX BIS 3 AL ARTÍCULO 4°, TODOS DE LA LEY DE PROTECCIÓN Y BIENESTAR DE LOS ANIMALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 7 DE JUNIO DE 2024.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación Oficial de la Ciudad de México.
 
@@ -2448,7 +2479,7 @@ CUARTO. Dentro de los 180 días siguientes a la publicación del presente Decret
 
 Palacio Legislativo del Congreso de la Ciudad de México, a los dos días del mes de mayo del año dos mil veinticuatro.- POR LA MESA DIRECTIVA.- DIPUTADA MARÍA GABRIELA SALIDO MAGOS, PRESIDENTA.- DIPUTADA MARCELA FUENTE CASTILLO, SECRETARIA.- DIPUTADA FRIDA FERNANDA ALCÁNTARA CABRERA, SECRETARIA.- (Firmas) Con fundamento en lo dispuesto por los artículos 122, apartado A, base III, de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a), de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3, fracciones XVII y XVIII, 7, párrafo primero, 10, fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los cinco días del mes de junio del año dos mil veinticuatro.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, DR. MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUIZ SUÁREZ.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LAS FRACCIONES VI Y XIV DEL ARTÍCULO 2; LAS FRACCIONES IV, VIII, X BIS, XVII BIS Y XXXV BIS DEL ARTÍCULO 4; EL ARTÍCULO 34; EL ARTÍCULO 34 BIS; EL ARTÍCULO 34 TER; EL PÁRRAFO PRIMERO, LAS FRACCIONES I, IV, V, VI, VIII, IX, XI Y ÚLTIMO PÁRRAFO DEL ARTÍCULO 34 QUÁTER; EL PÁRRAFO PRIMERO DEL ARTÍCULO 35 Y EL INCISO B) DE LA FRACCIÓN III DEL ARTÍCULO 65; ASIMISMO, SE ADICIONAN LAS FRACCIONES IV BIS Y XXXV TER AL ARTÍCULO 4 Y LAS FRACCIONES XXVI BIS Y XXVI TER AL ARTÍCULO 73; Y, SE DEROGA EL ARTÍCULO 34 QUINTUS, TODO ELLO DE LA LEY DE PROTECCIÓN Y BIENESTAR DE LOS ANIMALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE SEPTIEMBRE DE 2024.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LAS FRACCIONES VI Y XIV DEL ARTÍCULO 2; LAS FRACCIONES IV, VIII, X BIS, XVII BIS Y XXXV BIS DEL ARTÍCULO 4; EL ARTÍCULO 34; EL ARTÍCULO 34 BIS; EL ARTÍCULO 34 TER; EL PÁRRAFO PRIMERO, LAS FRACCIONES I, IV, V, VI, VIII, IX, XI Y ÚLTIMO PÁRRAFO DEL ARTÍCULO 34 QUÁTER; EL PÁRRAFO PRIMERO DEL ARTÍCULO 35 Y EL INCISO B) DE LA FRACCIÓN III DEL ARTÍCULO 65; ASIMISMO, SE ADICIONAN LAS FRACCIONES IV BIS Y XXXV TER AL ARTÍCULO 4 Y LAS FRACCIONES XXVI BIS Y XXVI TER AL ARTÍCULO 73; Y, SE DEROGA EL ARTÍCULO 34 QUINTUS, TODO ELLO DE LA LEY DE PROTECCIÓN Y BIENESTAR DE LOS ANIMALES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE SEPTIEMBRE DE 2024.**
 
 PRIMERO.- Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

@@ -3,13 +3,14 @@ title: Ley de Deuda Pública del Estado de Michoacán de Ocampo
 slug: michoacan_ley_de_deuda_publica_del_estado_de_michoacan_de_ocampo
 kind: ley
 jurisdiction: Michoacán
-last_reform: '2018-01-01'
+last_reform: '2017-12-28'
 articles: 39
 source: http://congresomich.gob.mx/file/LEY-DE-DEUDA-PUBLICA-REF-28-DIC-2017.pdf
 publisher: H. Congreso del Estado de Michoacán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-12-28'
 ---
 
 # Ley de Deuda Pública del Estado de Michoacán de Ocampo

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-11-20'
 ---
 
 # Ley para el Desarrollo Economico Sustentable y la Competitividad del Estado de San Luis Potosi
@@ -1122,7 +1123,7 @@ El recurso de revisión tiene por objeto que la Secretaría revoque, modifique o
 
 Lo dispuesto en los capítulos XIII y XIV de esta Ley, será aplicable a los ayuntamientos de los municipios del Estado, en el ámbito de sus respectivas competencias.
 
-T R A N S I T O R l O S
+TRANSITORlOS
 
 PRIMERO. Esta Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

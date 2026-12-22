@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2019-07-31'
 ---
 
 # Ley de Fomento a las Actividades de las Organizaciones de la Sociedad Civil en el Estado de Yucatàn
@@ -90,7 +91,7 @@ XV.- Impulsar el avance del conocimiento y el desarrollo cultural.
 
 XVI.- Desarrollar y promover la investigación científica y tecnológica.
 
-XVII.- Promover las bellas artes, las tradiciones populares y la restauración y mantenimiento de monumentos y sitios arqueológicos, artísticos e históricos, así́ como la preservación del patrimonio cultural, conforme a la legislación aplicable.
+XVII.- Promover las bellas artes, las tradiciones populares y la restauración y mantenimiento de monumentos y sitios arqueológicos, artísticos e históricos, así como la preservación del patrimonio cultural, conforme a la legislación aplicable.
 
 XVIII.- Proporcionar servicios de apoyo a la creación y el fortalecimiento de las organizaciones mediante el uso de los medios de comunicación, la presentación de asesoría y asistencia técnica y fomento a la capacitación.
 
@@ -328,7 +329,7 @@ La secretaría, en coordinación con las dependencias y entidades, deberá elabo
 
 Registro
 
-La secretaría deberá́ integrar el Registro Estatal de Organizaciones de la Sociedad Civil, en el que se inscribirán, cuando así́ lo soliciten, las organizaciones. Dicho registro tendrá carácter público.
+La secretaría deberá integrar el Registro Estatal de Organizaciones de la Sociedad Civil, en el que se inscribirán, cuando así lo soliciten, las organizaciones. Dicho registro tendrá carácter público.
 
 ###### Artículo 20.
 
@@ -526,7 +527,7 @@ En contra de las resoluciones que se dicten conforme a esta ley y demás disposi
 
 Primero.- Entrada en vigor
 
-Este decreto entrará en vigor el 1 de agosto de 2018, previa su publicación en el diario oficial del estado.
+Este decreto entrará en vigor el 1 de agosto de 2018, previa su publicación en el diario oficial del estado.
 
 Segundo.- Obligación normativa
 
@@ -650,7 +651,7 @@ Artículo cuadragésimo tercero. Se reforma el inciso d) y se adiciona el inciso
 
 Artículo cuadragésimo cuarto. Se deroga el inciso c) de la fracción IV del artículo 25 de la Ley de Salud Mental del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s:**
+**Transitorio s:**
 
 Artículo primero. Entrada en vigor
 

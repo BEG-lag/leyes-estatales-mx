@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-02-27'
 ---
 
 # Ley para la Prevención Social de la Violencia y la Delincuencia del Estado de Baja California
@@ -716,7 +717,7 @@ ARTÍCULO 51.- Fue reformado por Decreto No. 220, publicado en el Periódico Ofi
 
 ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO No. 220, POR EL QUE SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 2, 6, 36, 42, 50 Y 51; ASIMISMO, SE ADICIONA LA SECCIÓN SEXTA AL CAPÍTULO SEGUNDO Y EL ARTÍCULO 20 BIS; PUBLICADO EN EL PERIÓDICO OFICIAL No. 13, ÍNDICE, DE FECHA 27 DE FEBRERO DE 2026, TOMO CXXXIII, EXPEDIDO POR LA H. XXV LEGISLATURA, SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California
 

@@ -1,5 +1,5 @@
 ---
-title: Ley de la Comisiion Estatal de Derechos Humanos del Estado de San Luis Potosi
+title: Ley de la Comisión Estatal de Derechos Humanos del Estado de San Luis Potosi
 slug: san_luis_potosi_ley_de_la_comisiion_estatal_de_derechos_humanos_del_estado_de_san_luis_potosi
 kind: ley
 jurisdiction: San Luis Potosí
@@ -10,9 +10,10 @@ publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-11-18'
 ---
 
-# Ley de la Comisiion Estatal de Derechos Humanos del Estado de San Luis Potosi
+# Ley de la Comisión Estatal de Derechos Humanos del Estado de San Luis Potosi
 
 ### TITULO PRIMERO · DISPOSICIONES GENERALES
 
@@ -1031,8 +1032,6 @@ II. Realizar visitas periódicas a los pueblos, albergues o zonas de concentraci
 *REFORMADA, P.O. 22 DE NOVIEMBRE DE 2011*
 
 III. Contar con personal que domine las lenguas de los pueblos en su jurisdicción, o tener acceso expedito a personal de estas características, mediante acuerdos con instituciones públicas o privadas.
-
-.
 
 *REFORMADO EN EL P.O. DEL 02 DE OCTUBRE 2025*
 

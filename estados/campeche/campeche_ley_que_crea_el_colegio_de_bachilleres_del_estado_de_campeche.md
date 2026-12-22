@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2014-03-10'
 ---
 
 # Ley que Crea el Colegio de Bachilleres del Estado de Campeche
@@ -46,7 +47,7 @@ El ingreso, permanencia, promoción y reconocimiento del personal docente, así 
 
 En lo que se refiere al personal administrativo su ingreso, permanencia y nombramientos definitivos, se regularán por el Reglamento del Personal Administrativo del Colegio y por la Comisión Mixta de Escalafón y Transferencia.
 
-*Nota: Se reformó mediante decreto 233 de la LVIII Legislatura, publicado en el P.O. del gobierno del Estado No.3474 de fecha 23*
+*Nota: Se reformó mediante decreto 233 de la LVIII Legislatura, publicado en el P.O. del gobierno del Estado No.3474 de fecha 23 de diciembre de 2005.*
 
 *Nota: Se reformó mediante decreto 122 de la XI Legislatura, publicado en el P.O. del gobierno del Estado No.5441 Segunda Sección de fecha 10 de marzo de 2014.*
 
@@ -294,7 +295,7 @@ XV. Aprobar la realización de actos de dominio, o que importen gravamen, sobre 
 
 XVI. Las demás facultades y obligaciones que esta Ley y las disposiciones reglamentarias del Colegio le atribuyan, así como resolver las cuestiones no previstas en ellas.
 
-*Nota: Se adicionó mediante decreto 233 de la LVIII Legislatura, publicado en el P.O. del gobierno del Estado No.3474 de fecha 23*
+*Nota: Se adicionó mediante decreto 233 de la LVIII Legislatura, publicado en el P.O. del gobierno del Estado No.3474 de fecha 23 de diciembre de 2005.*
 
 *Nota: Se reformaron las fracciones IV, VI y XIII y se derogaron las fracciones VII y XII mediante decreto 122 de la XI Legislatura, publicado en el P.O. del gobierno del Estado No.5441 Segunda Sección de fecha 10 de marzo de 2014.*
 
@@ -338,7 +339,7 @@ El secretario técnico de la Junta de Gobierno, de común acuerdo con el preside
 
 El Director General del Colegio será nombrado por el Gobernador, por sí o a propuesta de la Junta de Gobierno y durará en su encargo seis años, pudiendo ser ratificado por una sola ocasión para continuar en el cargo por otro período de seis años.
 
-*Nota: Se adicionó mediante decreto 233 de la LVIII Legislatura, publicado en el P.O. del gobierno del Estado No.3474 de fecha 23*
+*Nota: Se adicionó mediante decreto 233 de la LVIII Legislatura, publicado en el P.O. del gobierno del Estado No.3474 de fecha 23 de diciembre de 2005.*
 
 *Nota: Se reformó mediante decreto 122 de la XI Legislatura, publicado en el P.O. del gobierno del Estado No.5441 Segunda Sección de fecha 10 de marzo de 2014.*
 
@@ -448,7 +449,7 @@ Segunda Sección de fecha 10 de marzo de 2014.
 
 El Director de Área será nombrado por la Junta de Gobierno, a propuesta del Director General, y durará en el cargo seis años, pudiendo ser ratificado para otro periodo de seis años. Los requisitos que se ameritan para ser Director de Área serán los señalados en las fracciones I a III y V del artículo 30
 
-*Nota: Se adicionó mediante decreto 233 de la LVIII Legislatura, publicado en el P.O. del gobierno del Estado No.3474 de fecha 23*
+*Nota: Se adicionó mediante decreto 233 de la LVIII Legislatura, publicado en el P.O. del gobierno del Estado No.3474 de fecha 23 de diciembre de 2005.*
 
 *Nota: Se reformó mediante decreto 122 de la XI Legislatura, publicado en el P.O. del gobierno del Estado No.5441 Segunda Sección de fecha 10 de marzo de 2014.*
 
@@ -554,7 +555,7 @@ I. El Consejo Consultivo de Directores; y
 
 II. Los Consejos Técnicos Consultivos de cada plantel.
 
-*Nota: Se adicionó mediante decreto 233 de la LVIII Legislatura, publicado en el P.O. del gobierno del Estado No.3474 de fecha 23*
+*Nota: Se adicionó mediante decreto 233 de la LVIII Legislatura, publicado en el P.O. del gobierno del Estado No.3474 de fecha 23 de diciembre de 2005.*
 
 ###### ARTÍCULO 42.
 
@@ -652,7 +653,7 @@ No se podrán celebrar sesiones ordinarias ni extraordinarias del Consejo Consul
 
 Cada uno de los planteles del Colegio, contará con un Consejo Técnico Consultivo.
 
-*Nota: Se adicionó mediante decreto 233 de la LVIII Legislatura, publicado en el P.O. del gobierno del Estado No.3474 de fecha 23*
+*Nota: Se adicionó mediante decreto 233 de la LVIII Legislatura, publicado en el P.O. del gobierno del Estado No.3474 de fecha 23 de diciembre de 2005.*
 
 ###### ARTÍCULO 53.
 
@@ -768,7 +769,7 @@ Dado en el Palacio de Gobierno del Estado, en Campeche, a los treinta días del 
 
 DECRETO 233, QUE REFORMÓ LOS ARTÍCULOS DEL 1 AL 16 Y ADICIONÓ LOS ARTÍCULOS 17 AL 64, EXPEDIDO POR LA LVIII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 3474 DE FECHA 23 DE DICIEMBRE DE 2005.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Primero.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periodo Oficial del Estado.
 

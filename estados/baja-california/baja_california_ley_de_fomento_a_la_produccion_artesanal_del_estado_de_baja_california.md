@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-03-28'
 ---
 
 # Ley de Fomento a la Producción Artesanal del Estado de Baja California
@@ -322,7 +323,7 @@ Artículo 26.- Fue adicionado por Decreto No. 56, publicado en el Periódico Ofi
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 210, POR EL QUE SE ADICIONA LA FRACCIÓN IV AL ARTÍCULO 4, PUBLICADO EN EL PERIÓDICO OFICIAL No. 09, SECCIÓN III, TOMO CXXII, DE FECHA 20 DE FEBRERO DE 2015, EXPEDIDO POR LA H. XXI LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LA MADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- La presente adición entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

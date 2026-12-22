@@ -138,7 +138,7 @@ XX. Las demás que le confieran esta ley, la LEEPAEC, otras disposiciones aplica
 
 ###### Artículo 7 Bis.
 
-La Procuraduría en cualquier momento de sus procedimientos, solicitará a las autoridades competentes la revocación y/o el inicio del juicio de lesividad, en los casos que sean procedentes.
+La Procuraduría en cualquier momento de sus procedimientos, solicitará a las autoridades competentes la revocación y/o el inicio del juicio de lesividad, en los casos que sean procedentes.
 
 En caso de iniciarse el juicio de lesividad, la Procuraduría podrá intervenir como tercero interesado.
 
@@ -146,7 +146,7 @@ En caso de iniciarse el juicio de lesividad, la Procuraduría podrá intervenir 
 
 ###### Artículo 7 Bis 1.
 
-Para la defensa de los derechos ambientales de los habitantes del Estado, la Procuraduría a través de la Subprocuraduría de Asuntos Jurídicos, representará el interés legítimo de las personas ante el Tribunal de Justicia Fiscal y Administrativa y otros órganos jurisdiccionales o administrativos federales o locales, en los términos previstos en las disposiciones legales aplicables, para lo cual, de manera enunciativa más no limitativa, podrá:
+Para la defensa de los derechos ambientales de los habitantes del Estado, la Procuraduría a través de la Subprocuraduría de Asuntos Jurídicos, representará el interés legítimo de las personas ante el Tribunal de Justicia Fiscal y Administrativa y otros órganos jurisdiccionales o administrativos federales o locales, en los términos previstos en las disposiciones legales aplicables, para lo cual, de manera enunciativa más no limitativa, podrá:
 
 I. Presentar las acciones correspondientes ante el Tribunal de Justicia Fiscal y Administrativa y otros órganos jurisdiccionales para demandar los actos dictados en contra del orden público y el interés social a consecuencia de violaciones a las disposiciones jurídicas en materia ambiental;
 
@@ -406,7 +406,7 @@ ING. ISMAEL E. RAMOS FLORES
 
 P.O. 9 - 30 DE ENERO DE 2024 - DECRETO 582
 
-ARTÍCULO PRIMERO.- La presente Ley entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial de Gobierno del Estado de Coahuila.
+ARTÍCULO PRIMERO.- La presente Ley entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial de Gobierno del Estado de Coahuila.
 
 ARTÍCULO SEGUNDO.- Se derogan todas las disposiciones de igual o menor jerarquía que se opongan a la presente Ley.
 

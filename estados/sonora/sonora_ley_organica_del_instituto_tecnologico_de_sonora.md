@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-07-05'
 ---
 
 # Ley Orgánica del Instituto Tecnológico de Sonora
@@ -386,7 +387,7 @@ ARTÍCULO CUARTO.- La persona que venía desempeñando el cargo de Director Gene
 
 ARTÍCULO QUINTO.- Las personas que actualmente integran el Patronato del Instituto Tecnológico de Sonora continuará en sus funciones; deberán designar a su representante al nuevo Consejo Directivo, designarán de entre sus miembros a la persona que deberá presidirlo, y en fin, en plazo no mayor de 30 días, deberá estructurarse conforme a las bases de esta ley y deberá proceder a expedir sus reglamentos.
 
-TRANSITORIOS DEL DECRETO No. 44
+**TRANSITORIOS DEL DECRETO No. 44**
 
 ARTICULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -396,7 +397,7 @@ ARTÍCULO TERCERO.- La rectoría que inició funciones en el año 1999, ejercer�
 
 ARTICULO CUARTO.- Si al entrar en vigor el presente Decreto, una persona se encuentra desempeñando el cargo de Rector después de haberlo ejercido por más de dos periodos, convocará la elección que corresponda en los términos de Ley y dentro de un plazo no mayor de sesenta días naturales, sin que pueda participar en dicho proceso, ni aquél que llegare a ocupar el cargo de Rector provisionalmente.
 
-TRANSITORIOS DEL DECRETO No. 57
+**TRANSITORIOS DEL DECRETO No. 57**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -420,7 +421,7 @@ DECRETO No. 44; B.O. Edición Especial No. 6, de fecha 22 de octubre de 2003, qu
 
 DECRETO No. 57; B.O. Edición Especial, de fecha 05 de julio de 2022, que reforma el artículo 2º.
 
-I N D I C E
+INDICE
 
 NUMERO 2 1
 
@@ -458,6 +459,6 @@ TITULO OCTAVO 7
 
 DE LAS RESPONSABILIDADES Y SANCIONES 7
 
-T R A N S I T O R I O S 7
+TRANSITORIOS 7
 
-I N D I C E 9
+INDICE 9

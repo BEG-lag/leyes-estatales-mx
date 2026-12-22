@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-07'
 ---
 
 # Ley Estatal de Planeación
@@ -76,7 +77,7 @@ VII.- El equilibrio de los factores de la producción, que proteja y promueva el
 
 Para los efectos de esta ley, se entiende por planeación estatal del desarrollo, la ordenación racional y sistemática de acciones que con base en el ejercicio de las atribuciones del Ejecutivo Estatal y de los Ayuntamientos, en materia de regulación y promoción de la actividad económica, social, política, cultural, de protección al medio ambiente y desarrollo sustentable, tiene como propósito el mejoramiento de la realidad del Estado, de acuerdo a las normas, principios y objetivos que la Constitución Política de los Estados Unidos Mexicanos, la Constitución del Estado de Tamaulipas y las leyes de la materia establecen.
 
-Se entiende por Perspectiva de Familia. La categoría de análisis que parte de la familia como unidad, que busca conocer el papel de la familia en la problemática estudiada, así́ como el impacto que las decisiones públicas tienen en ésta. Es transversal, integral e integradora y está basada en la inviolabilidad de la intimidad familiar, así́ como en el papel subsidiario del Estado y de los demás actores con respecto a ella.
+Se entiende por Perspectiva de Familia. La categoría de análisis que parte de la familia como unidad, que busca conocer el papel de la familia en la problemática estudiada, así como el impacto que las decisiones públicas tienen en ésta. Es transversal, integral e integradora y está basada en la inviolabilidad de la intimidad familiar, así como en el papel subsidiario del Estado y de los demás actores con respecto a ella.
 
 *Párrafo adicionado, P.O. Extraordinario No. 15, del 30 de marzo del 2026.*
 

@@ -3,9 +3,10 @@ title: Ley Que Declara el Día 29 de Noviembre de Cada Año, Como el Día Estata
 slug: sonora_ley_que_declara_el_dia_29_de_noviembre_de_cada_ano_como_el_dia_estatal_del_jorna_9130ec77
 kind: ley
 jurisdiction: Sonora
-last_reform: '2022-03-24'
+last_reform: '2015-11-26'
 articles: 2
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/AQcQ452jTwpw_PyMpKpwURwmKwVGAZ6M.doc
+source_note: El archivo del congreso es la iniciativa con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: publicado

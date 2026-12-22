@@ -526,9 +526,7 @@ III.- De rehabilitación, que incluyen acciones tendientes a corregir los estado
 
 IV.- De atención prehospitalaria, por conducto de organismos e instituciones públicas, sociales y privadas que utilicen unidades móviles tipo ambulancias.
 
-SECCIÓN I
-
-SERVICIOS DE ATENCIÓN PREHOSPITALARIA
+##### SECCIÓN I · SERVICIOS DE ATENCIÓN PREHOSPITALARIA
 
 ###### ARTÍCULO 37 BIS.
 
@@ -544,7 +542,7 @@ II. Calidad.- Las acciones y prácticas realizadas deben de adaptarse a las cara
 
 III. Continuidad.- El sistema debe permitir la integración de todos los eslabones de la cadena entre estos servicios y la red de dispositivos tanto de atención prehospitalaria, como de urgencias y emergencias. En este sentido, debe permitir el traslado a los establecimientos más apropiados según el caso y directamente, cuando sea necesario, a los centros más cercanos y especializados. Privilegiando el principio de no discriminación.
 
-IV. Líneas estratégicas.- Los servicios de atención médica prehospitalaria deberá́ evaluarse y considerar la capacitación técnica del recurso humano responsable de proporcionar el apoyo asistencial médico en la atención de servicios prehospitalarios de urgencias y emergencias.
+IV. Líneas estratégicas.- Los servicios de atención médica prehospitalaria deberá evaluarse y considerar la capacitación técnica del recurso humano responsable de proporcionar el apoyo asistencial médico en la atención de servicios prehospitalarios de urgencias y emergencias.
 
 #### CAPÍTULO IV · DE LOS PRESTADORES DE SERVICIOS DE SALUD
 
@@ -3300,7 +3298,7 @@ TRANSITORIOS DECRETO 2693
 
 PRIMERO.- El presente Decreto entrara en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
-SEGUNDO.- Ley de Atención Prehospitalaria para el Estado de Baja California Sur entrará en vigor a los noventa días de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
+SEGUNDO.- Ley de Atención Prehospitalaria para el Estado de Baja California Sur entrará en vigor a los noventa días de su publicación en el Boletín Oficial del Gobierno del Estado de Baja California Sur.
 
 TERCERO.- Se derogan todas aquellas disposiciones que se opongan al presente Decreto.
 

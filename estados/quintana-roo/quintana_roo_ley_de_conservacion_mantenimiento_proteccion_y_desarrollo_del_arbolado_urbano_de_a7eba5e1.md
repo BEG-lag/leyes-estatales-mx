@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-09-08'
 ---
 
 # Ley de Conservación, Mantenimiento, Protección y Desarrollo del Arbolado Urbano del Estado de Quintana Roo
@@ -972,7 +973,7 @@ Diputado Presidente: Diputada Secretaria:
 
 Lic. Fernando Levin Zelaya Espinoza. C. Eugenia Guadalupe Solís Salazar.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 267 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 08 DE SEPTIEMBRE DE 2022.
 

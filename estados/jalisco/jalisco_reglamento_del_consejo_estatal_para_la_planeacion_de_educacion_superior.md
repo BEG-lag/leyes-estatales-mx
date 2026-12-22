@@ -8,7 +8,7 @@ articles: 32
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20del%20Consejo%20Estatal%20para%20la%20Planeaci%C3%B3n%20de%20Educaci%C3%B3n%20Superior.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2010-12-14'
 ---

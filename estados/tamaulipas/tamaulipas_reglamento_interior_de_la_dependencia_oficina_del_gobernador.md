@@ -8,11 +8,15 @@ articles: 120
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Reglamentos/Reglamento%20de%20la%20Oficina%20del%20Gobernador%2015%20de%20nov%202024-%20(2).doc
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2024-11-15'
 numbering_gaps:
   missing: 1
   duplicated: 0
+pending_reforms:
+- published: '2026-05-26'
+  gazette: Periódico Oficial del Estado de Tamaulipas
 ---
 
 # Reglamento Interior de la dependencia Oficina del Gobernador
@@ -2687,9 +2691,9 @@ XIV. Diseñar protocolos y procesos de atención, implementaciones y retroalimen
 
 XVI. Coordinar la elaboración de los reportes de evaluación de las áreas correspondientes a la Agencia de Innovación e Inteligencia Digital de Tamaulipas;
 
-XVII. Informar permanentemente al área superior inmediata de las actividades programadas, en proceso y concluidas, y así́ unificar criterios para el cumplimiento de los objetivos;
+XVII. Informar permanentemente al área superior inmediata de las actividades programadas, en proceso y concluidas, y así unificar criterios para el cumplimiento de los objetivos;
 
-XVIII. Las demás que en el ámbito de su competencia le confiera la normatividad aplicable, así́ como las que le asigne su superior.
+XVIII. Las demás que en el ámbito de su competencia le confiera la normatividad aplicable, así como las que le asigne su superior.
 
 #### CAPÍTULO ÚNICO
 

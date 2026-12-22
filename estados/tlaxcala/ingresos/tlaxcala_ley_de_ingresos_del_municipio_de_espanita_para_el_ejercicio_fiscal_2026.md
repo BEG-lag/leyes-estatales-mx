@@ -3,15 +3,14 @@ title: Ley de Ingresos del Municipio de Españita, para el ejercicio fiscal 2026
 slug: tlaxcala_ley_de_ingresos_del_municipio_de_espanita_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Tlaxcala
-articles: 74
+last_reform: '2025-11-07'
+articles: 75
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/m15.docx
 publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Españita, para el ejercicio fiscal 2026
@@ -98,7 +97,79 @@ r) Multa: Sanción administrativa para una persona física o moral por infraccio
 
 ordenamientos del Municipio, consistente en pagar una cantidad determinada de dinero;
 
-s) Municipio de EspañitaLey de Ingresos para el Ejercicio Fiscal 2026Ingresos EstimadosTotal\$ 59,184,975.54Impuestos439,022.40Impuestos Sobre los Ingresos0.00Impuesto Sobre el Patrimonio413,528.05Impuestos Sobre Producción, el Consumo y las Transacciones0.00Impuestos al Comercio Exterior0.00Impuestos Sobre Nóminas y Asimilables0.00Impuestos Ecológicos0.00Accesorios de Impuestos25,494.35Otros Impuestos0.00Impuestos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales AnterioresPendientes de Liquidación o Pago0.00Cuotas y Aportaciones de Seguridad Social0.00Aportaciones para Fondos deVivienda0.00Cuotas para la Seguridad Social0.00Cuotas de Ahorro para el Retiro0.00Otras Cuotas y Aportaciones para la Seguridad Social0.00Accesorios de Cuotas y Aportacionesde Seguridad Social0.00Contribuciones De Mejoras0.00Contribuciones de Mejoras Por Obras Públicas0.00Contribuciones de Mejoras no Comprendidas en la Ley de Ingresos Vigente, Causadas en EjerciciosFiscales Anteriores Pendientes de Liquidación o Pago0.00Derechos618,849.00Derechos por el Uso, Goce,Aprovechamiento o Explotación de Bienes de Dominio Público0.00Derechos por Prestación de Servicios610,354.59Otros Derechos8,494.41Accesorios de Derechos0.00Derechos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales AnterioresPendientes de Liquidación o Pago0.00Productos5,632.98Productos5,632.98Productos no Comprendidos en La Ley de Ingresos Vigente, Causadosen Ejercicios Fiscales Anteriores Pendientes de Liquidación O Pago0.00Aprovechamientos0.00Aprovechamientos0.00Aprovechamientos Patrimoniales0.00Accesorios de Aprovechamientos0.00Aprovechamientos no Comprendidos en La Ley De Ingresos Vigente, Causados En Ejercicios FiscalesAnteriores Pendientes De Liquidación O Pago0.00Municipio de EspañitaLey de Ingresos para el Ejercicio Fiscal 2026Ingresos EstimadosTotal\$ 59,184,975.54Impuestos439,022.40Impuestos Sobre los Ingresos0.00Impuesto Sobre el Patrimonio413,528.05Impuestos Sobre Producción, el Consumo y las Transacciones0.00Impuestos al Comercio Exterior0.00Impuestos Sobre Nóminas y Asimilables0.00Impuestos Ecológicos0.00Accesorios de Impuestos25,494.35Otros Impuestos0.00Impuestos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales AnterioresPendientes de Liquidación o Pago0.00Cuotas y Aportaciones de Seguridad Social0.00Aportaciones para Fondos deVivienda0.00Cuotas para la Seguridad Social0.00Cuotas de Ahorro para el Retiro0.00Otras Cuotas y Aportaciones para la Seguridad Social0.00Accesorios de Cuotas y Aportacionesde Seguridad Social0.00Contribuciones De Mejoras0.00Contribuciones de Mejoras Por Obras Públicas0.00Contribuciones de Mejoras no Comprendidas en la Ley de Ingresos Vigente, Causadas en EjerciciosFiscales Anteriores Pendientes de Liquidación o Pago0.00Derechos618,849.00Derechos por el Uso, Goce,Aprovechamiento o Explotación de Bienes de Dominio Público0.00Derechos por Prestación de Servicios610,354.59Otros Derechos8,494.41Accesorios de Derechos0.00Derechos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales AnterioresPendientes de Liquidación o Pago0.00Productos5,632.98Productos5,632.98Productos no Comprendidos en La Ley de Ingresos Vigente, Causadosen Ejercicios Fiscales Anteriores Pendientes de Liquidación O Pago0.00Aprovechamientos0.00Aprovechamientos0.00Aprovechamientos Patrimoniales0.00Accesorios de Aprovechamientos0.00Aprovechamientos no Comprendidos en La Ley De Ingresos Vigente, Causados En Ejercicios FiscalesAnteriores Pendientes De Liquidación O Pago0.00Participaciones, Aportaciones, Convenios, Incentivos Derivados de la Colaboración Fiscal y Fondos Distintos de Aportaciones: Son los recursos que reciben las Entidades Federativas y los Municipios por concepto de participaciones, aportaciones, convenios, incentivos derivados de la colaboración fiscal y fondos distintos de aportaciones;
+s) Participaciones, Aportaciones, Convenios, Incentivos Derivados de la Colaboración Fiscal y Fondos Distintos de Aportaciones: Son los recursos que reciben las Entidades Federativas y los Municipios por concepto de participaciones, aportaciones, convenios, incentivos derivados de la colaboración fiscal y fondos distintos de aportaciones;
+
+Municipio de Españita |
+
+Ley de Ingresos para el Ejercicio Fiscal 2026 | Ingresos Estimados
+
+Total | \$ 59,184,975.54
+
+Impuestos | 439,022.40
+
+Impuestos Sobre los Ingresos | 0.00
+
+Impuesto Sobre el Patrimonio | 413,528.05
+
+Impuestos Sobre Producción, el Consumo y las Transacciones | 0.00
+
+Impuestos al Comercio Exterior | 0.00
+
+Impuestos Sobre Nóminas y Asimilables | 0.00
+
+Impuestos Ecológicos | 0.00
+
+Accesorios de Impuestos | 25,494.35
+
+Otros Impuestos | 0.00
+
+Impuestos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago | 0.00
+
+Cuotas y Aportaciones de Seguridad Social | 0.00
+
+Aportaciones para Fondos de Vivienda | 0.00
+
+Cuotas para la Seguridad Social | 0.00
+
+Cuotas de Ahorro para el Retiro | 0.00
+
+Otras Cuotas y Aportaciones para la Seguridad Social | 0.00
+
+Accesorios de Cuotas y Aportaciones de Seguridad Social | 0.00
+
+Contribuciones De Mejoras | 0.00
+
+Contribuciones de Mejoras Por Obras Públicas | 0.00
+
+Contribuciones de Mejoras no Comprendidas en la Ley de Ingresos Vigente, Causadas en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago | 0.00
+
+Derechos | 618,849.00
+
+Derechos por el Uso, Goce, Aprovechamiento o Explotación de Bienes de Dominio Público | 0.00
+
+Derechos por Prestación de Servicios | 610,354.59
+
+Otros Derechos | 8,494.41
+
+Accesorios de Derechos | 0.00
+
+Derechos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago | 0.00
+
+Productos | 5,632.98
+
+Productos | 5,632.98
+
+Productos no Comprendidos en La Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación O Pago | 0.00
+
+Aprovechamientos | 0.00
+
+Aprovechamientos | 0.00
+
+Aprovechamientos Patrimoniales | 0.00
+
+Accesorios de Aprovechamientos | 0.00
+
+Aprovechamientos no Comprendidos en La Ley De Ingresos Vigente, Causados En Ejercicios Fiscales Anteriores Pendientes De Liquidación O Pago | 0.00
 
 t) Presidencias de Comunidad: Se entenderá todas las que se encuentran legalmente constituidas en el territorio del Municipio;
 
@@ -120,7 +191,59 @@ aa) UMA: Unidad de Medida y Actualización que se utiliza como unidad de cuenta,
 
 Los ingresos mencionados en el artículo 2 de esta Ley, se detallan en las cantidades estimadas siguientes:
 
-Ingresos por Venta de Bienes, Prestación de Servicios y OtrosIngresos0.00Ingresos por Venta de Bienes y Prestación de Servicios de Instituciones Públicas de SeguridadSocial0.00Ingresos por venta de Bienes y Prestación de Servicios de Empresas Productivas del Estado0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales y Fideicomisos No Empresariales yNo Financieros0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales no Financieras conParticipación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades ParaestatalesEmpresariales Financieras Monetarias con ParticipaciónEstatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras No Monetarias con ParticipaciónEstatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Fideicomisos Financieros Públicos con Participación EstatalMayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de los Poderes Legislativo y Judicial, y delos Órganos Autónomos0.00Otros Ingresos0.00Participaciones, Aportaciones, Convenios, Incentivos Derivados de la Colaboración Fiscal y FondosDistintos de Aportaciones58,121,471.16Participaciones31,322,772.00Aportaciones25,726,693.00Convenios915,006.16Incentivos Derivados de la Colaboración Fiscal157,000.00Fondos Distintos de Aportaciones0.00Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones0.00Transferencias y Asignaciones0.00Subsidios y Subvenciones0.00Pensiones y Jubilaciones0.00Transferencias del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo0.00Ingresos Derivados deFinanciamientos0.00Endeudamiento Interno0.00Endeudamiento Externo0.00Financiamiento Interno0.00Ingresos por Venta de Bienes, Prestación de Servicios y OtrosIngresos0.00Ingresos por Venta de Bienes y Prestación de Servicios de Instituciones Públicas de SeguridadSocial0.00Ingresos por venta de Bienes y Prestación de Servicios de Empresas Productivas del Estado0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales y Fideicomisos No Empresariales yNo Financieros0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales no Financieras conParticipación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades ParaestatalesEmpresariales Financieras Monetarias con ParticipaciónEstatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras No Monetarias con ParticipaciónEstatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Fideicomisos Financieros Públicos con Participación EstatalMayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de los Poderes Legislativo y Judicial, y delos Órganos Autónomos0.00Otros Ingresos0.00Participaciones, Aportaciones, Convenios, Incentivos Derivados de la Colaboración Fiscal y FondosDistintos de Aportaciones58,121,471.16Participaciones31,322,772.00Aportaciones25,726,693.00Convenios915,006.16Incentivos Derivados de la Colaboración Fiscal157,000.00Fondos Distintos de Aportaciones0.00Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones0.00Transferencias y Asignaciones0.00Subsidios y Subvenciones0.00Pensiones y Jubilaciones0.00Transferencias del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo0.00Ingresos Derivados deFinanciamientos0.00Endeudamiento Interno0.00Endeudamiento Externo0.00Financiamiento Interno0.00Artículo 5. Corresponde a la Tesorería la administración y recaudación de los ingresos municipales, incluyendo a todas y cada una de sus comunidades, de conformidad con el artículo 73 de la Ley Municipal, así como con los organismos públicos o privados conforme a lo dispuesto en el Código Financiero.
+###### Artículo 5.
+
+Corresponde a la Tesorería la administración y recaudación de los ingresos municipales, incluyendo a todas y cada una de sus comunidades, de conformidad con el artículo 73 de la Ley Municipal, así como con los organismos públicos o privados conforme a lo dispuesto en el Código Financiero.
+
+Ingresos por Venta de Bienes, Prestación de Servicios y Otros Ingresos | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Instituciones Públicas de Seguridad Social | 0.00
+
+Ingresos por venta de Bienes y Prestación de Servicios de Empresas Productivas del Estado | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales y Fideicomisos No Empresariales y No Financieros | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales no Financieras con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras Monetarias con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras No Monetarias con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Fideicomisos Financieros Públicos con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de los Poderes Legislativo y Judicial, y de los Órganos Autónomos | 0.00
+
+Otros Ingresos | 0.00
+
+Participaciones, Aportaciones, Convenios, Incentivos Derivados de la Colaboración Fiscal y Fondos Distintos de Aportaciones | 58,121,471.16
+
+Participaciones | 31,322,772.00
+
+Aportaciones | 25,726,693.00
+
+Convenios | 915,006.16
+
+Incentivos Derivados de la Colaboración Fiscal | 157,000.00
+
+Fondos Distintos de Aportaciones | 0.00
+
+Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones | 0.00
+
+Transferencias y Asignaciones | 0.00
+
+Subsidios y Subvenciones | 0.00
+
+Pensiones y Jubilaciones | 0.00
+
+Transferencias del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo | 0.00
+
+Ingresos Derivados de Financiamientos | 0.00
+
+Endeudamiento Interno | 0.00
+
+Endeudamiento Externo | 0.00
+
+Financiamiento Interno | 0.00
 
 ###### Artículo 6.
 

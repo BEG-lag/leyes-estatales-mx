@@ -3,16 +3,27 @@ title: Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Media
 slug: ciudad_de_mexico_ley_para_el_desarrollo_de_la_competitividad_de_la_micro_pequena_y_mediana_empres_3d36af8b
 kind: ley
 jurisdiction: Ciudad de México
-last_reform: '2021-03-27'
+last_reform: '2021-03-02'
 articles: 29
 source: https://www.congresocdmx.gob.mx/archivo-3e30f80b8de43c3e27eb691eae4798c5e3a12888.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2021-03-27'
+pending_reforms:
+- published: '2026-08-21'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-08-22'
+  articles:
+  - '11'
+  - '12'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 21-08-2026 que este texto no incluye.
 ---
 
 # Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Mediana Empresa del Distrito Federal
+
+#### CAPÍTULO PRIMERO · Del ámbito de aplicación y objeto de la ley
 
 ###### Artículo 1.
 
@@ -104,7 +115,7 @@ h) Que la creación y desarrollo de las MIPYMES sea en el marco de la normativa 
 
 i) La cooperación y asociación de las MIPYMES, a través de sus cámaras empresariales en el ámbito del Distrito Federal, así como de sectores y cadenas productivas.
 
-C A P Í T U L O S E G U N D O D e l f o m e n t o d e l a m i c r o , p e q u e ñ a y m e d i a n a e m p r e s a
+#### CAPÍTULO SEGUNDO · Del fomento de la micro, pequeña y mediana empresa
 
 ###### Artículo 5.
 
@@ -254,9 +265,7 @@ XII. El acceso a la información con el propósito de fortalecer las oportunidad
 
 XIII. La ejecución y evaluación de una estrategia para generar las condiciones que permitan una oferta exportable.
 
-C A P Í T U L O T E R C E R O
-
-D e l S i s t e m a L o c a l p a r a e l D e s a r r o l l o d e l a C o m p e t i t i v i d a d d e l a M i c r o , P e q u e ñ a y M e d i a n a E m p r e s a
+#### CAPÍTULO TERCERO · Del Sistema Local para el Desarrollo de la Competitividad de la Micro, Pequeña y Mediana Empresa
 
 ###### Artículo 15.
 
@@ -266,9 +275,7 @@ Para el cumplimiento de los objetivos de la presente Ley se establece el Sistema
 
 El Sistema comprende el conjunto de acciones que realice el sector público del Distrito Federal y los sectores que participen en los objetivos de esta Ley para el desarrollo de las MIPYMES, considerando las opiniones del Consejo y coordinados por la Secretaría en el ámbito de su competencia.
 
-C A P Í T U L O C U A R T O
-
-D e l C o n s e j o p a r a l a C o m p e t i t i v i d a d d e l a M i c r o , P e q u e ñ a y M e d i a n a E m p r e s a
+#### CAPÍTULO CUARTO · Del Consejo para la Competitividad de la Micro, Pequeña y Mediana Empresa
 
 ###### Artículo 17.
 
@@ -354,9 +361,7 @@ XIV. Divulgar los compromisos asumidos por el Estado Mexicano en los instrumento
 
 XV. Las demás que le encomiende el Jefe de Gobierno del Distrito Federal, para favorecer la operación y aplicación de los acuerdos tomados al seno del Consejo.
 
-C A P Í T U L O Q U I N T O
-
-D e l e s t u d i o d e v i a b i l i d a d t é c n i c a , e c o n ó m i c a y f i n a n c i e r a d e l o s p r o y e c t o s p a r a l o s c u a l e s s e s o l i c i t e n l o s a p o y o s y e n t r e g a d e l F O N D O P Y M E
+#### CAPÍTULO QUINTO · Del estudio de viabilidad técnica, económica y financiera de los proyectos para los cuales se soliciten los apoyos y entrega del FONDO PYME
 
 ###### Artículo 23.
 
@@ -370,7 +375,7 @@ Las autoridades en la materia publicarán los lineamientos y guías necesarias p
 
 Los estudios de viabilidad técnica, económica y financiera para los cuales se solicitaron los apoyos del FONDO PyME, serán realizados por Instituciones Públicas y Colegios de Profesionales en el ramo.
 
-C A P Í T U L O V I I D e l f o r t a l e c i m i e n t o a l o s c o m e r c i o s d e b a r r i o
+#### CAPÍTULO VII · Del fortalecimiento a los comercios de barrio
 
 ###### Artículo 25.
 
@@ -388,7 +393,7 @@ La Secretaría de Educación, Ciencia, Tecnología e Innovación, proporcionará
 
 La Secretaría, a través del uso de sus instrumentos y entidades, proveerá para la ejecución de las acciones, fondos y capacitación necesarios y eficientes para cumplir con el objetivo.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 Artículo Primero. Publíquese en la Gaceta Oficial del Distrito Federal y para su mayor conocimiento en el Diario Oficial de la Federación.
 
@@ -404,7 +409,7 @@ Artículo Sexto. La presente ley se llevará a cabo sin menoscabo de las atribuc
 
 Recinto de la Asamblea Legislativa del Distrito Federal, a los diecisiete días del mes de marzo del año dos mil nueve.- POR LA MESA DIRECTIVA.- DIP. CARLA ALEJANDRA SÁNCHEZARMAS GARCÍA, PRESIDENTA.- DIP. REBECA PARADA ORTEGA, SECRETARIA.- DIP. LAURA PIÑA OLMEDO, SECRETARIA.- FIRMAS En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67 fracción II del Estatuto de Gobierno del Distrito Federal, expido el presente decreto promulgatorio en la residencia oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veintidós días del mes de abril del año dos mil nueve.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ÁNGEL ÁVILA PÉREZ.- FIRMA.- LA SECRETARIA DE DESARROLLO ECONÓMICO, LAURA VELÁZQUEZ ALZÚA.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARTHA DELGADO PERALTA.- FIRMA.- FIRMA.- EL SECRETARIO DE FINANZAS, MARIO MARTÍN DELGADO CARRILLO.- FIRMA.- EL SECRETARIO DE TURISMO, ALEJANDRO ROJAS DÍAZ DURÁN.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO, BENITO MIRÓN LINCE.- FIRMA.- EL SECRETARIO DE EDUCACIÓN, AXEL DIDRIKSSON TAKAYANAGUI.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY PARA EL DESARROLLO DE LA COMPETITIVIDAD DE LA MICRO, PEQUEÑA Y MEDIANA EMPRESA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 14 DE SEPTIEMBRE DE 2012.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY PARA EL DESARROLLO DE LA COMPETITIVIDAD DE LA MICRO, PEQUEÑA Y MEDIANA EMPRESA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 14 DE SEPTIEMBRE DE 2012.**
 
 PRIMERO.- Túrnese el presente Decreto al Jefe de Gobierno del Distrito Federal, para su promulgación y debido cumplimiento.
 
@@ -418,7 +423,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veintiséis días
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los once días del mes de septiembre del año dos mil doce.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, HÉCTOR SERRANO CORTÉS.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO.- EN AUSENCIA DEL SECRETARIO DE DESARROLLO ECONÓMICO, CON FUNDAMENTO EN LOS ARTÍCULOS 17 DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL Y 24, FRACCIÓN I DEL REGLAMENTO INTERIOR DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL FIRMA: EL SUBSECRETARIO DE FOMENTO DE EMPRESAS ECOLÓGICAS, ALFREDO MIGUEL MORAN MOGUEL.- FIRMA.- EL SECRETARIO DE FINANZAS, ARMANDO LÓPEZ CÁRDENAS.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY PARA EL DESARROLLO ECONÓMICO DEL DISTRITO FEDERAL Y DE LA LEY PARA EL DESARROLLO DE LA COMPETITIVIDAD DE LA MICRO, PEQUEÑA Y MEDIANA EMPRESA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 07 DE DICIEMBRE DE 2017.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY PARA EL DESARROLLO ECONÓMICO DEL DISTRITO FEDERAL Y DE LA LEY PARA EL DESARROLLO DE LA COMPETITIVIDAD DE LA MICRO, PEQUEÑA Y MEDIANA EMPRESA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 07 DE DICIEMBRE DE 2017.**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -430,7 +435,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los treinta y un días del mes de octubre del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, SALOMÓN CHERTORIVSKI WOLDENBERG.- FIRMA
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA LEY PARA EL DESARROLLO DE LA COMPETITIVIDAD DE LA MICRO, PEQUEÑA Y MEDIANA EMPRESA DEL DISTRITO FEDERAL, CON LA ADICIÓN DE UN ARTÍCULO 23 BIS Y LA MODIFICACIÓN DE SU ARTÍCULO 27 PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 02 DE MARZO DE 2021.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA LEY PARA EL DESARROLLO DE LA COMPETITIVIDAD DE LA MICRO, PEQUEÑA Y MEDIANA EMPRESA DEL DISTRITO FEDERAL, CON LA ADICIÓN DE UN ARTÍCULO 23 BIS Y LA MODIFICACIÓN DE SU ARTÍCULO 27 PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 02 DE MARZO DE 2021.**
 
 PRIMERO. – Remítase a la Jefa de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

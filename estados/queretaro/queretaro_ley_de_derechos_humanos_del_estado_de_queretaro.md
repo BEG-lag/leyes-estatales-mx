@@ -554,7 +554,7 @@ sobre Derechos Humanos de Querétaro
 
 La Defensoría podrá realizar acciones de capacitación y formación académica en materia de Derechos Humanos y temas afines, para lo cual contará con una unidad administrativa denominada Centro de Estudios sobre Derechos Humanos de Querétaro, en lo sucesivo el CEDHQ que además tendrá a su cargo enriquecer, mantener y custodiar el acervo documental de la Defensoría. La formación académica que imparta será de nivel superior, conforme a los planes y programas de estudio que éste diseñe. (Adición P. O. No. 98, 18-X-24)
 
-Las acciones de capacitación y formación académica, así como la organización, operación y funcionamiento del CEDHQ, se regirá́ conforme a las disposiciones reglamentarias que para tal efecto emita el Presidente de la Defensoría. (Adición P. O. No. 98, 18-X-24)
+Las acciones de capacitación y formación académica, así como la organización, operación y funcionamiento del CEDHQ, se regirá conforme a las disposiciones reglamentarias que para tal efecto emita el Presidente de la Defensoría. (Adición P. O. No. 98, 18-X-24)
 
 ###### Artículo 38 Quáter.
 
@@ -660,9 +660,9 @@ e) Expedición de Título: 4 UMA. (Adición P. O. No. 98, 18-X-24)
 
 Las cuotas de recuperación que no se encuentren previstas en los incisos anteriores, se determinarán por el Presidente de la Defensoría y se publicarán. (Adición P. O. No. 98, 18-X-24)
 
-El monto de la cuota de recuperación por servicios de capacitación y formación académica que corresponda, deberá́ ser señalado en la respectiva convocatoria, con el objeto de que se tenga conocimiento del mismo. Las cuotas de recuperación por servicios de gestión escolar, deberán exhibirse en los medios de difusión de la Defensoría. (Adición P. O. No. 98, 18-X-24)
+El monto de la cuota de recuperación por servicios de capacitación y formación académica que corresponda, deberá ser señalado en la respectiva convocatoria, con el objeto de que se tenga conocimiento del mismo. Las cuotas de recuperación por servicios de gestión escolar, deberán exhibirse en los medios de difusión de la Defensoría. (Adición P. O. No. 98, 18-X-24)
 
-El tabulador de cuotas de recuperación por servicios de capacitación y formación académica se aplicará a todos los usuarios, sin excepción alguna, salvo en caso de que se trate de personal de la Defensoría o se suscriba convenio institucional de colaboración administrativa, pudiendo aplicarse descuento de hasta un 50% del costo tabulado tratándose de licenciatura y maestría, y de hasta el 100% tratándose de Talleres, Cursos, Seminarios y Diplomados. Dicho descuento será́ autorizado por el Presidente de la Defensoría. (Adición P. O. No. 98, 18-X-24)
+El tabulador de cuotas de recuperación por servicios de capacitación y formación académica se aplicará a todos los usuarios, sin excepción alguna, salvo en caso de que se trate de personal de la Defensoría o se suscriba convenio institucional de colaboración administrativa, pudiendo aplicarse descuento de hasta un 50% del costo tabulado tratándose de licenciatura y maestría, y de hasta el 100% tratándose de Talleres, Cursos, Seminarios y Diplomados. Dicho descuento será autorizado por el Presidente de la Defensoría. (Adición P. O. No. 98, 18-X-24)
 
 El cobro de los derechos y las cuotas de recuperación se realizará conforme a los procedimientos y formatos autorizados, debiendo expedirse el correspondiente comprobante con requisitos fiscales. (Adición P. O. No. 98, 18-X-24) La Defensoría, con base en la autonomía de gestión con que cuenta, está facultada para recaudar y administrar libremente sus ingresos derivados de cuotas de recuperación y derechos. (Adición P. O. No. 98, 18-X-24)
 
@@ -696,7 +696,7 @@ Cuando los quejosos o denunciantes se encuentren recluidos en un centro de deten
 
 ###### Artículo 48.
 
-El nombre del quejoso se mantendrá bajo la más estricta reserva a menos de que manifieste su voluntad por hacerlo público; de igual forma, se mantendrá bajo reserva los nombres de los testigos, quienes solo por petición expresa podrán hacerlo público. (Ref. P. O. No. 42, 22-VII-
+El nombre del quejoso se mantendrá bajo la más estricta reserva a menos de que manifieste su voluntad por hacerlo público; de igual forma, se mantendrá bajo reserva los nombres de los testigos, quienes solo por petición expresa podrán hacerlo público. (Ref. P. O. No. 42, 22-VII- 16)
 
 ###### Artículo 49.
 
@@ -1234,7 +1234,7 @@ Artículo Cuarto. Dentro de los siguientes 120 días naturales posteriores a la 
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO DEL ESTADO DE QUERÉTARO, A LOS DIECISÉIS DÍAS DEL MES DE JUNIO DEL AÑO DOS MIL QUINCE.
 
-A T E N T A M E N T E
+ATENTAMENTE
 
 QUINCUAGÉSIMA SÉPTIMA LEGISLATURA
 

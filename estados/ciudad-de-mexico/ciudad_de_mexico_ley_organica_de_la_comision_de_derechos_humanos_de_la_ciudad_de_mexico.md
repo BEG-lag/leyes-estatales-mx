@@ -8,11 +8,27 @@ articles: 135
 source: https://www.congresocdmx.gob.mx/archivo-611a64ec531424b1a2f871baf642ab21ae03262f.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2021-03-02'
+pending_reforms:
+- published: '2026-07-13'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-14'
+  exceptions: true
+  articles:
+  - '2'
+  - '33'
+  - 125 Bis
+  - 125 Ter
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 13-07-2026 que este texto no incluye.
 ---
 
 # Ley Orgánica de la Comisión de Derechos Humanos de la Ciudad de México
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 1.
 
@@ -82,11 +98,9 @@ VII. Se deberán establecer formularios idóneos, accesibles, fáciles de entend
 
 VIII. Se manejará de manera confidencial la información o documentación relativa a los asuntos de su competencia en los términos de esta Ley, el Reglamento Interno y demás disposiciones legales aplicables.
 
-T Í T U L O S E G U N D O
+### TÍTULO SEGUNDO · DE LA COMISIÓN DE DERECHOS HUMANOS DE LA CIUDAD DE MÉXICO
 
-D E L A C O M I S I Ó N D E D E R E C H O S H U M A N O S D E L A C I U D A D D E M É X I C O
-
-C A P Í T U L O I D e l a s a t r i b u c i o n e s e i n t e g r a c i ó n d e l a C o m i s i ó n
+#### CAPÍTULO I · De las atribuciones e integración de la Comisión
 
 ###### Artículo 5.
 
@@ -156,7 +170,7 @@ La Comisión no podrá conocer de asuntos concernientes a:
 
 I. Actos y resoluciones de organismos y autoridades electorales;
 
-II. Resoluciones de naturaleza jurisdiccional, con excepción de los actos u omisiones de carácter administrativo. La Comisión por ningún motivo podrá́ examinar cuestiones jurisdiccionales de fondo;
+II. Resoluciones de naturaleza jurisdiccional, con excepción de los actos u omisiones de carácter administrativo. La Comisión por ningún motivo podrá examinar cuestiones jurisdiccionales de fondo;
 
 III. Quejas relacionadas con el cumplimiento o incumplimiento de resoluciones jurisdiccionales o sus equivalentes, donde las autoridades que emitan la resolución de referencia cuenten con medidas de apremio y de ejecución para hacerlas cumplir, con excepción de aquellas que estén vinculadas con la libertad y/o integridad personal; y
 
@@ -182,7 +196,7 @@ VII. Las direcciones, coordinaciones y demás áreas que se establezcan en el Re
 
 VIII. El personal profesional, técnico y administrativo necesario para el desarrollo de sus actividades.
 
-C A P Í T U L O I I D e l a P r e s i d e n c i a
+#### CAPÍTULO II · De la Presidencia
 
 ###### Artículo 8.
 
@@ -334,7 +348,7 @@ Las declaraciones y hechos a que se refiere el párrafo anterior, se harán cons
 
 En caso de falta absoluta de la persona titular de la Presidencia de la Comisión, será sustituida, en tanto permanezca la falta, por la personas que ocupe la titularidad de la primera visitaduría general, quien realizará todas las acciones que sean necesarias para dar continuidad y evitar la dilación de los asuntos.
 
-C A P Í T U L O I I I D e l C o n s e j o
+#### CAPÍTULO III · Del Consejo
 
 ###### Artículo 17.
 
@@ -444,7 +458,7 @@ Para que el Consejo pueda sesionar válidamente se requiere la presencia de por 
 
 Las resoluciones del Consejo se tomarán por mayoría de los presentes, teniendo voto de calidad la persona titular de la Presidencia de la Comisión para el caso de empate.
 
-C A P Í T U L O I V D e l a S e c r e t a r í a E j e c u t i v a
+#### CAPÍTULO IV · De la Secretaría Ejecutiva
 
 ###### Artículo 23.
 
@@ -478,7 +492,7 @@ VI. Colaborar con la persona Presidenta de la Comisión en la elaboración de lo
 
 VII. Las demás que sean necesarias para el mejor cumplimiento de sus funciones y que se señalen en la presente Ley, por la persona Presidenta de la Comisión y por el Consejo.
 
-C A P Í T U L O V D e l a s V i s i t a d u r í a s G e n e r a l e s
+#### CAPÍTULO V · De las Visitadurías Generales
 
 ###### Artículo 25.
 
@@ -532,9 +546,7 @@ IX. Coordinar y supervisar a las personas servidoras públicas a su cargo; y
 
 X. Las demás que le sean conferidas en éste y otros ordenamientos legales.
 
-C A P Í T U L O V I
-
-D e l a s D e l e g a c i o n e s d e l a C o m i s i ó n e n l a s D e m a r c a c i o n e s T e r r i t o r i a l e s
+#### CAPÍTULO VI · De las Delegaciones de la Comisión en las Demarcaciones Territoriales
 
 ###### Artículo 28.
 
@@ -556,9 +568,9 @@ Para la instalación de las Delegaciones de la Comisión en las demarcaciones te
 
 La Comisión contará con un área encargada de coordinar y supervisar las Delegaciones de la Comisión en términos de lo que establezca su Reglamento Interno.
 
-T Í T U L O T E R C E R O D E L O S P R O C E D I M I E N T O S
+### TÍTULO TERCERO · DE LOS PROCEDIMIENTOS
 
-C A P Í T U L O I D i s p o s i c i o n e s G e n e r a l e s
+#### CAPÍTULO I · Disposiciones Generales
 
 ###### Artículo 31.
 
@@ -618,7 +630,7 @@ g) La emisión de una recomendación, su aceptación, proceso de cumplimiento o 
 
 h) La resolución de los procedimientos.
 
-C A P Í T U L O I I D e l a s Q u e j a s
+#### CAPÍTULO II · De las Quejas
 
 ###### Artículo 37.
 
@@ -830,7 +842,7 @@ La Comisión informará de la manera que considere pertinente sobre los avances 
 
 La Comisión podrá dar seguimiento a las actuaciones y diligencias que se practiquen en las carpetas de investigación, procedimientos penales y administrativos que se integren o instruyan con motivo de su intervención en términos de la presente Ley, haciendo o promoviendo las diligencias conducentes para su resolución.
 
-C A P Í T U L O I I I D e l a s R e c o m e n d a c i o n e s
+#### CAPÍTULO III · De las Recomendaciones
 
 ###### Artículo 68.
 
@@ -916,7 +928,7 @@ Para la determinación sobre el cumplimiento o incumplimiento de las recomendaci
 
 Serán causales de conclusión de las recomendaciones, de manera enunciativa más no limitativa, las siguientes: el cumplimiento o incumplimiento de los puntos recomendatorios, la falta de materia, la falta de interés de las personas víctimas, por cambio de las circunstancias de hecho o de derecho, por la no localización de las personas víctimas, por haberse excedido el plazo otorgado para el cumplimiento de los puntos recomendatorios y las demás que se establezcan en el Reglamento Interno.
 
-C A P Í T U L O I V D e l a c o n c i l i a c i ó n , m e d i a c i ó n y j u s t i c i a r e s t a u r a t i v a
+#### CAPÍTULO IV · De la conciliación, mediación y justicia restaurativa
 
 ###### Artículo 81.
 
@@ -1000,7 +1012,7 @@ IX. Privilegiar el acceso a la verdad y observar los principios de proporcionali
 
 X. Recomponer el tejido social.
 
-C A P Í T U L O V D e l a a s e s o r í a , a s i s t e n c i a y a c o m p a ñ a m i e n t o
+#### CAPÍTULO V · De la asesoría, asistencia y acompañamiento
 
 ###### Artículo 93.
 
@@ -1034,7 +1046,7 @@ El personal de la Comisión podrá realizar también acompañamientos o presenci
 
 El apoyo también podrá ser solicitado por particulares, por grupos de personas o por alguna dependencia que estime pertinente contar con la presencia de la Comisión como un elemento disuasorio frente a la posible comisión de violaciones a los derechos humanos.
 
-C A P Í T U L O V I D e l a s i n c o n f o r m i d a d e s
+#### CAPÍTULO VI · De las inconformidades
 
 ###### Artículo 99.
 
@@ -1044,11 +1056,9 @@ Proceden los recursos de queja e impugnación ante la Comisión Nacional por las
 
 Los recursos de queja e impugnación serán sustanciados en términos de lo establecido el Capítulo IV del Título III de la Ley de la Comisión Nacional y demás normatividad aplicable.
 
-T Í T U L O C U A R T O
+### TÍTULO CUARTO · DE LOS PROCESOS DE PROMOCIÓN, EDUCACIÓN, DIFUSIÓN, DIVULGACIÓN, INVESTIGACIÓN E INCIDENCIA EN DERECHOS HUMANOS
 
-D E L O S P R O C E S O S D E P R O M O C I Ó N , E D U C A C I Ó N , D I F U S I Ó N , D I V U L G A C I Ó N , I N V E S T I G A C I Ó N E I N C I D E N C I A E N D E R E C H O S H U M A N O S
-
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 101.
 
@@ -1176,9 +1186,9 @@ XI. Contar con espacios y plataformas de diálogo y creación conjunta, y
 
 XII. Ofrecerá a los gobernados información relevante sobre los aspectos relacionados con los procesos de democracia participativa, incluyendo en qué medida se toman en cuenta sus aportaciones.
 
-T Í T U L O Q U I N T O D E L P E R S O N A L D E L A C O M I S I Ó N
+### TÍTULO QUINTO · DEL PERSONAL DE LA COMISIÓN
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 111.
 
@@ -1200,9 +1210,9 @@ La Comisión contará con un servicio profesional en derechos humanos que abarca
 
 Serán integrantes del servicio profesional en derechos humanos las personas que hayan cumplido con el proceso de selección e ingreso. Se exceptúan del servicio profesional y, por tanto, serán de libre designación los cargos de dirección y superiores de la Comisión. El servicio profesional de la Comisión se regirá por las disposiciones del Estatuto respectivo, que será aprobado por el Consejo a propuesta de la persona titular de la Presidencia.
 
-T Í T U L O S E X T O D E L P A T R I M O N I O Y P R E S U P U E S T O D E L A C O M I S I Ó N
+### TÍTULO SEXTO · DEL PATRIMONIO Y PRESUPUESTO DE LA COMISIÓN
 
-C A P Í T U L O Ú N I C O
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 115.
 
@@ -1252,9 +1262,9 @@ A ninguna persona servidora pública de la Comisión se le autorizarán, con car
 
 Para efectos de lo establecido en el párrafo anterior y demás disposiciones legales relacionadas con la austeridad, la Comisión emitirá la normatividad interna aplicable.
 
-T Í T U L O S É P T I M O D E L Ó R G A N O I N T E R N O D E C O N T R O L Y D E L A S R E S P O N S A B I L I D A D E S
+### TÍTULO SÉPTIMO · DEL ÓRGANO INTERNO DE CONTROL Y DE LAS RESPONSABILIDADES
 
-C A P Í T U L O I D e l Ó r g a n o I n t e r n o d e C o n t r o l
+#### CAPÍTULO I · Del Órgano Interno de Control
 
 ###### Artículo 121.
 
@@ -1348,9 +1358,7 @@ XXV. Cumplir con las disposiciones jurídicas y administrativas aplicables en ma
 
 XXVI. Las demás que le confiera esta Ley, las Leyes aplicables, el Reglamento Interno y otras disposiciones legales aplicables.
 
-C A P Í T U L O I I
-
-D e l a s r e s p o n s a b i l i d a d e s d e l a s p e r s o n a s s e r v i d o r a s p ú b l i c a s d e l a C o m i s i ó n
+#### CAPÍTULO II · De las responsabilidades de las personas servidoras públicas de la Comisión
 
 ###### Artículo 126.
 
@@ -1364,9 +1372,9 @@ La Contraloría Interna de la Comisión será la encargada de recibir, iniciar, 
 
 Las personas servidoras públicas de la Comisión están obligadas a presentar y comprobar, ante la Contraloría Interna de la Comisión, sus declaraciones sobre situación patrimonial, cumplimiento de obligaciones fiscales y de posibles conflictos de intereses.
 
-T Í T U L O O C T A V O D E L A C O L A B O R A C I Ó N Y R E S P O N S A B I L I D A D E S D E L A S A U T O R I D A D E S Y P E R S O N A S S E R V I D O R A S P Ú B L I C A S D E L A C I U D A D D E M É X I C O
+### TÍTULO OCTAVO · DE LA COLABORACIÓN Y RESPONSABILIDADES DE LAS AUTORIDADES Y PERSONAS SERVIDORAS PÚBLICAS DE LA CIUDAD DE MÉXICO
 
-C A P Í T U L O I D e l a c o l a b o r a c i ó n
+#### CAPÍTULO I · De la colaboración
 
 ###### Artículo 128.
 
@@ -1378,7 +1386,7 @@ La Comisión podrá solicitar a las autoridades y personas servidoras públicas 
 
 Las autoridades y personas servidoras públicas de la Ciudad están obligadas a proporcionar a la Comisión, en los plazos señalados por ésta, la información y documentación que les sea requerida.
 
-C A P Í T U L O I I D e l a s r e s p o n s a b i l i d a d e s
+#### CAPÍTULO II · De las responsabilidades
 
 ###### Artículo 130.
 
@@ -1386,7 +1394,7 @@ Las autoridades y las personas servidoras públicas de la Ciudad serán responsa
 
 ###### Artículo 131.
 
-La Comisión hará del conocimiento de las autoridades superiores competentes, para efectos de la aplicación de las sanciones administrativas conducentes, los actos u omisiones en que incurran las autoridades y las personas servidoras públicas de la Ciudad de México con motivo de los procedimientos a que se refiere esta Ley. La autoridad superior deberá́ informar a la Comisión sobre las medidas o sanciones disciplinarias impuestas.
+La Comisión hará del conocimiento de las autoridades superiores competentes, para efectos de la aplicación de las sanciones administrativas conducentes, los actos u omisiones en que incurran las autoridades y las personas servidoras públicas de la Ciudad de México con motivo de los procedimientos a que se refiere esta Ley. La autoridad superior deberá informar a la Comisión sobre las medidas o sanciones disciplinarias impuestas.
 
 La Comisión solicitará al órgano interno de control competente, el inicio del procedimiento de responsabilidades que deba instruirse en contra de la persona servidora pública respectiva de conformidad con lo establecido en la Ley de Responsabilidades Administrativas.
 
@@ -1440,7 +1448,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintiocho días
 
 Con fundamento en lo dispuesto por los artículos 122, Apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2, 3, fracciones XVII y XVIII, 7, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los diez días del mes de junio del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 72 DE LA LEY ORGÁNICA DE LA COMISIÓN DE DERECHOS HUMANOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 02 DE MARZO DE 2021.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 72 DE LA LEY ORGÁNICA DE LA COMISIÓN DE DERECHOS HUMANOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 02 DE MARZO DE 2021.**
 
 PRIMERO.- Remítase a Jefatura de Gobierno de la Ciudad de México para su Publicación en la Gaceta oficial de la Ciudad de México.
 

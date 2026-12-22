@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-11-26'
 ---
 
 # Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Chiapas
@@ -2458,7 +2459,7 @@ Manuel Velasco Coello, Gobernador del Estado de Chiapas.- Juan Carlos Gómez Ara
 
 (SE REFORMA MEDIANTE P. O. NÚM, 245 SEGUNDA SECCIÓN DE FECHA 6 DE JULIO DE 2016)
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2476,7 +2477,7 @@ Manuel Velasco Coello, Gobernador del Estado.- Rubricas
 
 *REFORMA PUBLICADA MEDIANTE P. O. NÚM 279 2ª. SECCIÓN DE FECHA 01 DE FEBRERO DE 2017*
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- EL PRESENTE DECRETO ENTRARÁ EN VIGOR AL DÍA SIGUIENTE DE SU PUBLICACIÓN EN EL PERIÓDICO OFICIAL DEL ESTADO.
 
@@ -2522,7 +2523,7 @@ De conformidad con la fracción I del artículo 59 de la Constitución Política
 
 *REFORMA PUBLICADA MEDIANTE P. O. NÚM 040 DE FECHA 14 DE MAYO DEL 2025*
 
-**T r a n si t o r i o s**
+**Transitorios**
 
 Artículo Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial.
 

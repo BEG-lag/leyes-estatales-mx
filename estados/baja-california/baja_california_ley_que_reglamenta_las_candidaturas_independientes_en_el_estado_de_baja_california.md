@@ -4,15 +4,13 @@ slug: baja_california_ley_que_reglamenta_las_candidaturas_independientes_en_el_e
 kind: ley
 jurisdiction: Baja California
 last_reform: '2020-03-27'
-articles: 64
+articles: 65
 source: https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_I/20200327_LEYCANDINDEPE.DOC
 publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2020-03-27'
 ---
 
 # Ley que Reglamenta las Candidaturas Independientes en el Estado de Baja California
@@ -695,7 +693,9 @@ III. El 30% restante, veinte días antes de la jornada electoral.
 
 Los Candidatos Independientes deberán nombrar una persona encargada del manejo de los recursos financieros y administración de los recursos generales y de campaña, así como de la presentación de los informes a que se refiere esta Ley.
 
-Artículos 49.- Los candidatos independientes que no utilicen la totalidad del financiamiento público que les sea otorgado para gastos de campaña deberán reintegrar el remanente al Instituto, dentro del plazo de diez días posteriores a la fecha de la jornada electoral. El trámite a seguir para tales efectos será notificado a los Candidatos Independientes o sus representantes mediante oficio, en la misma fecha en que dicho financiamiento sea puesto a su disposición.
+###### Artículo 49.
+
+Los candidatos independientes que no utilicen la totalidad del financiamiento público que les sea otorgado para gastos de campaña deberán reintegrar el remanente al Instituto, dentro del plazo de diez días posteriores a la fecha de la jornada electoral. El trámite a seguir para tales efectos será notificado a los Candidatos Independientes o sus representantes mediante oficio, en la misma fecha en que dicho financiamiento sea puesto a su disposición.
 
 ##### Sección Segunda · Del Acceso a Radio y Televisión
 
@@ -927,7 +927,7 @@ ARTÍCULO 64.- Fue reformado por Decreto No. 281, publicado en el Periódico Ofi
 
 ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO No. 244, POR EL QUE SE APRUEBA LA REFORMA DE LOS ARTÍCULOS 4, 8, 9, 10, 14, 25, 28, 29, 30, 34, 36, 39, 51 Y 61; PUBLICADO EN EL PERIÓDICO OFICIAL No. 28, NÚMERO ESPECIAL, TOMO CXXV, DE FECHA 09 DE JUNIO DE 2018, EXPEDIDO POR LA H. XXII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 PRIMERO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -965,7 +965,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO TRIGÉSIMO NOVENO TRANSITORIO DEL DECRETO No. 281, POR EL QUE SE REFORMA LA FRACCIÓN II DEL ARTÍCULO 64, PUBLICADO EN EL PERIÓDICO OFICIAL No. 55, SECCIÓN IV, TOMO CXXV, DE FECHA 30 DE NOVIEMBRE DE 2018, EXPEDIDO POR LA H. XXII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado de Baja California.
 

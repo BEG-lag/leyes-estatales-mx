@@ -3,13 +3,14 @@ title: Ley del Sistema Anticorrupción del Estado de Colima
 slug: colima_sistema_anticorrupcion_del_estado_de_colima_ley_del
 kind: otro
 jurisdiction: Colima
-last_reform: '2020-05-18'
+last_reform: '2019-05-18'
 articles: 59
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/SistemaAnticorrupcionEstadoColima_18may2020.doc
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2017-07-15'
 ---
 
 # Ley del Sistema Anticorrupción del Estado de Colima

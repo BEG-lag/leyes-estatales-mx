@@ -3,7 +3,7 @@ title: Ley de Responsabilidad Patrimonial del Estado y Municipios de Zacatecas
 slug: zacatecas_ley_de_responsabilidad_patrimonial_del_estado_y_municipios_de_zacatecas
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2023-04-30'
+last_reform: '2023-04-29'
 articles: 30
 source: https://www.congresozac.gob.mx/65/ley&cual=366&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

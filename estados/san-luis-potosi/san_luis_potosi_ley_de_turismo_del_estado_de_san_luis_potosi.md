@@ -4,12 +4,26 @@ slug: san_luis_potosi_ley_de_turismo_del_estado_de_san_luis_potosi
 kind: ley
 jurisdiction: San Luis Potosí
 last_reform: '2026-12-15'
-articles: 105
+articles: 106
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/12/Ley%20de%20Turismo%20del%20Estado%20%28al%2015%20de%20diciembre%20de%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2026-12-15'
+pending_reforms:
+- published: '2026-12-16'
+  gazette: Periódico Oficial del Estado de San Luis Potosí
+  decree: 0695
+  in_force: '2026-12-17'
+  articles:
+  - '68'
+- published: '2026-12-16'
+  gazette: Periódico Oficial del Estado de San Luis Potosí
+  decree: 0696
+  in_force: '2026-12-17'
+  articles:
+  - '9'
 ---
 
 # Ley de Turismo del Estado de San Luis Potosi
@@ -132,7 +146,7 @@ Son tipos de turismo, entre otros, los siguientes:
 
 a) Ecoturismo: producto turístico dirigido a los turistas que disfrutan de la historia natural, y que desean apoyar y participar activamente en la conservación del medio ambiente, realizando viajes que tienen como fin el realizar actividades recreativas de apreciación y conocimiento de la naturaleza, a través del contacto con la misma, generando beneficios económicos, ofreciendo oportunidades y alternativas de empleo.
 
-b) Enoturismo: tipo de turismo que tiene por propósito visitar y conocer zonas de cultivos y producción vinícola, así́como participar en la realización de catas, eventos y festivales en torno a la cultura de la vid.
+b) Enoturismo: tipo de turismo que tiene por propósito visitar y conocer zonas de cultivos y producción vinícola, asícomo participar en la realización de catas, eventos y festivales en torno a la cultura de la vid.
 
 c)Turismo alternativo: los viajes que tienen como fin realizar actividades recreativas en contacto directo con la naturaleza y las expresiones culturales que le envuelven, con una actitud y compromiso de conocer, respetar, disfrutar y participar en la conservación de los recursos naturales y culturales.
 
@@ -746,7 +760,9 @@ La Secretaría podrá actuar en coordinación con los prestadores de los servici
 
 #### Capitulo IX · Del Enoturismo
 
-ARTÍCULO 62 QUÁTER. La Secretaría y las entidades de la Administración Pública Estatal promoverán en coordinación con los municipios y el sector privado, el fomento del enoturismo.
+###### ARTÍCULO 62 QUÁTER.
+
+La Secretaría y las entidades de la Administración Pública Estatal promoverán en coordinación con los municipios y el sector privado, el fomento del enoturismo.
 
 ### TITULO SEPTIMO · DE LA PRESTACION DE SERVICIOS TURISTICOS; Y LOS TURISTAS
 
@@ -1550,7 +1566,7 @@ SEGUNDO. Se derogan todas las disposiciones que contravengan lo dispuesto en el 
 
 P.O DEL EDO. DEL 21 DE MARZO DE 2025
 
-PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan a este Decreto.
 

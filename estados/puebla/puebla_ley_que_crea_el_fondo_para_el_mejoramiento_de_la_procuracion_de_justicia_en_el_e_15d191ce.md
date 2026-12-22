@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-12-11'
 ---
 
 # Ley que crea el Fondo para el Mejoramiento de la Procuración de Justicia en el Estado de Puebla
@@ -150,7 +151,7 @@ V.- Los gastos generados por la custodia, mantenimiento y vigilancia de los bien
 
 ## TRANSITORIOS
 
-(Del Decreto del H. Congreso del Estado, que aprueba la Ley que crea el Fondo para el Mejoramiento de la Procuración de Justicia en el Estado de Puebla, publicado en el Periódico Oficial del Estado, el martes 4 de junio de 1996, Número 52, Tercera Sección, Tomo CCLIV).
+**(Del Decreto del H. Congreso del Estado, que aprueba la Ley que crea el Fondo para el Mejoramiento de la Procuración de Justicia en el Estado de Puebla, publicado en el Periódico Oficial del Estado, el martes 4 de junio de 1996, Número 52, Tercera Sección, Tomo CCLIV).**
 
 Artículo primero. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -164,7 +165,7 @@ Por lo tanto, mando se imprima, publique y circule para sus efectos, Dado en el 
 
 **TRANSITORIOS**
 
-(Del Decreto del Honorable Congreso del Estado, por el que se Reforman los incisos b), c) y d) de la fracción I y los incisos b) y c) de la fracción II del artículo 5, el 15 y la fracción IV del 16; y se Adicionan el inciso e) a la fracción I del artículo 5 y la fracción V al 16, todos de la Ley que crea el Fondo para el Mejoramiento de la Procuración de Justicia en el Estado de Puebla, publicado en el Periódico Oficial del Estado, el miércoles 25 de julio de 2012, Número 11, Segunda Sección, Tomo CDXLVII).
+**(Del Decreto del Honorable Congreso del Estado, por el que se Reforman los incisos b), c) y d) de la fracción I y los incisos b) y c) de la fracción II del artículo 5, el 15 y la fracción IV del 16; y se Adicionan el inciso e) a la fracción I del artículo 5 y la fracción V al 16, todos de la Ley que crea el Fondo para el Mejoramiento de la Procuración de Justicia en el Estado de Puebla, publicado en el Periódico Oficial del Estado, el miércoles 25 de julio de 2012, Número 11, Segunda Sección, Tomo CDXLVII).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -176,7 +177,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del Decreto del Honorable Congreso del Estado, por el que se REFORMA el primer párrafo del artículo 4, los incisos b), d) y e) del artículo 5, y el artículo 6; y se ADICIONA el inciso f) a la fracción I del artículo 5 de la Ley que crea el Fondo para el Mejoramiento de la Procuración de Justicia del Estado, publicado en el Periódico Oficial del Estado, el lunes 30 de diciembre de 2013, Número 12, Trigésima Quinta Sección, Tomo CDLXIV).
+**(Del Decreto del Honorable Congreso del Estado, por el que se REFORMA el primer párrafo del artículo 4, los incisos b), d) y e) del artículo 5, y el artículo 6; y se ADICIONA el inciso f) a la fracción I del artículo 5 de la Ley que crea el Fondo para el Mejoramiento de la Procuración de Justicia del Estado, publicado en el Periódico Oficial del Estado, el lunes 30 de diciembre de 2013, Número 12, Trigésima Quinta Sección, Tomo CDLXIV).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -190,7 +191,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma los artículos 1, el primer párrafo del 4, la fracción II inciso c) del 5, y las fracciones III y IV del 16 de la Ley que Crea el Fondo para el Mejoramiento de la Procuración de Justicia en el Estado de Puebla., publicado en el Periódico Oficial del Estado, el viernes 11 de diciembre de 2020, Número 9, Quinta Sección, Tomo DXLVIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma los artículos 1, el primer párrafo del 4, la fracción II inciso c) del 5, y las fracciones III y IV del 16 de la Ley que Crea el Fondo para el Mejoramiento de la Procuración de Justicia en el Estado de Puebla., publicado en el Periódico Oficial del Estado, el viernes 11 de diciembre de 2020, Número 9, Quinta Sección, Tomo DXLVIII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

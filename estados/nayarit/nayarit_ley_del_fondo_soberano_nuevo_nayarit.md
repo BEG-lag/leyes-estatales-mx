@@ -6,6 +6,7 @@ jurisdiction: Nayarit
 last_reform: '2024-02-21'
 articles: 70
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/fondo_soberano_nuevo_nayarit_ley_del.docx
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
 audit: publicado
@@ -50,7 +51,7 @@ VII. Sociedades de Proyecto: Significa cada una de las entidades a las que el Fi
 
 ###### Artículo 5.
 
-La organización, el funcionamiento y la operación administrativa del Fondo Soberano, se sujetará a esta Ley y a los Estatutos sociales, así como a los lineamientos, reglamentos, políticas y el contrato del FINN, siempre y cuando no se opongan a las disposiciones de la presente Ley.
+La organización, el funcionamiento y la operación administrativa del Fondo Soberano, se sujetará a esta Ley y a los Estatutos sociales, así como a los lineamientos, reglamentos, políticas y el contrato del FINN, siempre y cuando no se opongan a las disposiciones de la presente Ley.
 
 El Fondo Soberano tendrá las atribuciones siguientes:
 

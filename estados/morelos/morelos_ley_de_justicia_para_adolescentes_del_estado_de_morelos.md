@@ -3,16 +3,17 @@ title: Ley de Justicia para Adolescentes del Estado de Morelos
 slug: morelos_ley_de_justicia_para_adolescentes_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-30'
+last_reform: '2017-03-01'
 articles: 134
 source: https://marcojuridico.morelos.gob.mx/documentos/2762/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '2024-10-30'
 superseded_by: Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes
-audit_note: Tiene cambios posteriores a la ley nacional de la materia (Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes, DOF 2016-06-16), que abrogó las locales. Confirma si rige.
+audit_note: 'La Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes (DOF 16-06-2016, transitorio Segundo) abrogó las leyes estatales de la materia para los hechos ocurridos desde su entrada en vigor. Su congreso la reformó después (última nota del texto: 01-03-2017): confirma qué parte rige, si alguna.'
 ---
 
 # Ley de Justicia para Adolescentes del Estado de Morelos
@@ -115,7 +116,7 @@ Si el trastorno se presenta en la fase de ejecución, el Juez de Ejecución podr
 
 *REFORMA VIGENTE.- Reformados los párrafos segundo y tercero por artículo SEXTO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decían: El proceso que se instruya al adolescente infractor con trastorno mental, será el que establece el Código de Procedimientos Penales para inimputables.*
 
-Si el trastorno se presenta en la fase de ejecución, el Magistrado podrá resolver sobre la adecuación de la medida impuesta, considerando las características del trastorno y las necesidades del tratamiento.
+*Si el trastorno se presenta en la fase de ejecución, el Magistrado podrá resolver sobre la adecuación de la medida impuesta, considerando las características del trastorno y las necesidades del tratamiento.*
 
 ###### Artículo 10.
 
@@ -133,7 +134,7 @@ Sólo en lo no previsto por esta Ley, podrán aplicarse supletoriamente las disp
 
 *REFORMA VIGENTE.- Reformado por artículo SEXTO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decía: Supletoriedad.*
 
-Sólo en lo no previsto por esta Ley, podrán aplicarse supletoriamente las disposiciones del Código de Procedimientos Penales del Estado de Morelos, siempre que no se opongan a los principios rectores y ordenamientos referidos, protegiendo la integridad de los derechos y garantías de los adolescentes.
+*Sólo en lo no previsto por esta Ley, podrán aplicarse supletoriamente las disposiciones del Código de Procedimientos Penales del Estado de Morelos, siempre que no se opongan a los principios rectores y ordenamientos referidos, protegiendo la integridad de los derechos y garantías de los adolescentes.*
 
 #### CAPÍTULO II · PRINCIPIOS Y DERECHOS
 
@@ -275,11 +276,11 @@ XIII. Las demás que señalen las leyes.
 
 *REFORMA VIGENTE.- Reformadas las fracciones III y VII por artículo SEXTO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decían: III. Dictar, cuando correspondiere, en los plazos y términos previstos por esta Ley, la vinculación a proceso y, en su caso, las medidas cautelares que solicite el Ministerio Público Especializado;*
 
-VII. Presidir la audiencia de anticipo de prueba en los términos previstos por esta Ley y el Código de Procedimientos Penales para el Estado de Morelos;
+*VII. Presidir la audiencia de anticipo de prueba en los términos previstos por esta Ley y el Código de Procedimientos Penales para el Estado de Morelos;*
 
 *REFORMA VIGENTE.- Reformado el párrafo primero por artículo Tercero del Decreto No. 275 publicado en el Periódico Oficial “Tierra y Libertad” No. 5075 de fecha 2013/03/13. Vigencia 2013/03/14. Antes decía: De los jueces de garantía.*
 
-Corresponde a los Jueces de Garantía especializados en adolescentes:
+*Corresponde a los Jueces de Garantía especializados en adolescentes:*
 
 ###### Artículo 25.
 
@@ -321,9 +322,9 @@ VI.- Atender las solicitudes que hagan los adolescentes sancionados cuando así 
 
 *REFORMA VIGENTE.- Reformado y se adicionan las fracciones I, II, III, IV, V y VI por artículo SEXTO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decía: Del Juez de Ejecución:*
 
-El Juez de Ejecución es la autoridad judicial responsable del control y supervisión de la legalidad de la aplicación y ejecución de las medidas impuestas a los adolescentes; vigilará el respeto a las finalidades constitucionales y legales de la sanción impuesta y de las medidas de seguridad.
+*El Juez de Ejecución es la autoridad judicial responsable del control y supervisión de la legalidad de la aplicación y ejecución de las medidas impuestas a los adolescentes; vigilará el respeto a las finalidades constitucionales y legales de la sanción impuesta y de las medidas de seguridad.*
 
-En lo que no contravenga los principios que rigen el Sistema de Justicia para Adolescentes, el Juez de Ejecución tendrá las atribuciones previene la Ley de Reinserción Social y Seguimiento de Medidas Cautelares vigente en el Estado y la Ley de Justicia para Adolescentes del Estado de Morelos.
+*En lo que no contravenga los principios que rigen el Sistema de Justicia para Adolescentes, el Juez de Ejecución tendrá las atribuciones previene la Ley de Reinserción Social y Seguimiento de Medidas Cautelares vigente en el Estado y la Ley de Justicia para Adolescentes del Estado de Morelos.*
 
 *REFORMA SIN VIGENCIA.- Adicionado por artículo Tercero del Decreto No. 275 publicado en el Periódico Oficial “Tierra y Libertad” No. 5075 de fecha 2013/03/13. Vigencia 2013/03/14.*
 
@@ -349,17 +350,17 @@ VI.- Las demás que le confieran las leyes.
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 163, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5362, de fecha 2016/01/20. Vigencia 2016/01/21. Antes decía: I. Controlar que la ejecución de toda medida sancionadora se aplique de conformidad con la sentencia definitiva que la impuso, salvaguardando la legalidad y demás derechos y garantías que asisten al adolescente sancionado durante la ejecución de la medida;*
 
-II. Previo dictamen del equipo multidisciplinario, revisar las medidas sancionadoras a solicitud de parte, o de oficio, por lo menos una vez cada tres meses, para cesarlas, modificarlas o sustituirlas por otras menos graves, cuando no cumplan con los objetivos para las que fueron impuestas o por ser contrarias al proceso de reinserción social del adolescente;
+*II. Previo dictamen del equipo multidisciplinario, revisar las medidas sancionadoras a solicitud de parte, o de oficio, por lo menos una vez cada tres meses, para cesarlas, modificarlas o sustituirlas por otras menos graves, cuando no cumplan con los objetivos para las que fueron impuestas o por ser contrarias al proceso de reinserción social del adolescente;*
 
-III. Controlar el otorgamiento o denegación de cualquier beneficio relacionado con las medidas impuestas en sentencia definitiva;
+*III. Controlar el otorgamiento o denegación de cualquier beneficio relacionado con las medidas impuestas en sentencia definitiva;*
 
-IV. Ordenar la cesación de la medida sancionadora una vez transcurrido el plazo fijado por la sentencia;
+*IV. Ordenar la cesación de la medida sancionadora una vez transcurrido el plazo fijado por la sentencia;*
 
-V. Atender las solicitudes que hagan los adolescentes sancionados cuando así lo amerite la situación y resolver lo que corresponda; así como resolver los recursos que se interpongan en los términos que señala la ley;
+*V. Atender las solicitudes que hagan los adolescentes sancionados cuando así lo amerite la situación y resolver lo que corresponda; así como resolver los recursos que se interpongan en los términos que señala la ley;*
 
-VI. Visitar los centros de ejecución de medidas privativas de libertad para adolescentes por lo menos una vez al mes; y,
+*VI. Visitar los centros de ejecución de medidas privativas de libertad para adolescentes por lo menos una vez al mes; y,*
 
-VII. Las demás atribuciones que determinen la Constitución del Estado y las leyes.
+*VII. Las demás atribuciones que determinen la Constitución del Estado y las leyes.*
 
 #### CAPÍTULO II · DEL MINISTERIO PÚBLICO
 
@@ -421,15 +422,15 @@ XXIV. Las demás que le confieran las leyes.
 
 *REFORMA VIGENTE.- Reformados los párrafos primero y segundo y la actual fracción XVIII, y se adiciona la fracción XVIII recorriéndose en su orden las subsecuentes hasta llegar a XXV por artículo SEXTO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decían: Ministerio Público Especializado.*
 
-La Fiscalía General del Estado de Morelos, contará con Agentes del Ministerio Público especializados en adolescentes que tendrán los siguientes deberes y atribuciones:
+*La Fiscalía General del Estado de Morelos, contará con Agentes del Ministerio Público especializados en adolescentes que tendrán los siguientes deberes y atribuciones:*
 
-XVIII. Solicitar la imposición de medidas cautelares en los casos y por los tiempos previstos en esta ley;
+*XVIII. Solicitar la imposición de medidas cautelares en los casos y por los tiempos previstos en esta ley;*
 
 *REFORMA VIGENTE.- Reformadas las fracciones XI, XII y XIV por artículo Tercero del Decreto No. 275 publicado en el Periódico Oficial “Tierra y Libertad” No. 5075 de fecha 2013/03/13. Vigencia 2013/03/14. Antes decían: XI. Someter a la aprobación del Juez de Garantía los acuerdos reparatorios que el adolescente y la víctima u ofendido hayan alcanzado;*
 
-XII: Solicitar al Juez de Garantía las ordenes de aprehensión y comparecencia del adolescente cuando procediere;
+*XII: Solicitar al Juez de Garantía las ordenes de aprehensión y comparecencia del adolescente cuando procediere;*
 
-XIV. Ejercitar la acción penal y poner inmediatamente al adolescente a disposición del Juez de Garantía, en los casos en que resulte procedente;
+*XIV. Ejercitar la acción penal y poner inmediatamente al adolescente a disposición del Juez de Garantía, en los casos en que resulte procedente;*
 
 *REFORMA SIN VIGENCIA.- Reformado el párrafo segundo por artículo ÚNICO del Decreto No. 1757, publicado en el Periódico Oficial “Tierra y Libertad” No. 5236 de fecha 2014/11/12. Vigencia 2014/11/13. Antes decía: La Procuraduría General de Justicia del Estado, contará con agentes del Ministerio Público especializados en adolescentes que tendrán los siguientes deberes y atribuciones:*
 
@@ -471,7 +472,7 @@ La Unidad de Ejecución de Medidas para Adolescentes es la dependencia del Poder
 
 *REFORMA VIGENTE.- Reformado por artículo SEXTO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decía: Dirección de Ejecución de Medidas para Adolescentes.*
 
-La Dirección de Ejecución de Medidas para Adolescentes es la dependencia del Poder Ejecutivo Estatal encargada de aplicar y verificar el cumplimiento de las medidas cautelares y sancionadoras decretadas por la autoridad jurisdiccional, en los términos regulados por esta Ley.
+*La Dirección de Ejecución de Medidas para Adolescentes es la dependencia del Poder Ejecutivo Estatal encargada de aplicar y verificar el cumplimiento de las medidas cautelares y sancionadoras decretadas por la autoridad jurisdiccional, en los términos regulados por esta Ley.*
 
 ###### Artículo 30.
 
@@ -515,13 +516,13 @@ XVI. Las demás atribuciones que esta ley le asigne y las que se establezcan med
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 163, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5362, de fecha 2016/01/20. Vigencia 2016/01/21. Antes decía: XI. Informar al Magistrado trimestralmente sobre el avance en el Programa Individual de Ejecución de la medida sancionadora, de cada uno de los adolescentes que se encuentre bajo su responsabilidad;*
 
-XIV. Solicitar al Magistrado, modificar la sanción impuesta al adolescente por otra menos grave, cuando lo considere pertinente;
+*XIV. Solicitar al Magistrado, modificar la sanción impuesta al adolescente por otra menos grave, cuando lo considere pertinente;*
 
 *REFORMA VIGENTE.- Reformadas las fracciones II, IX y XII por artículo SEXTO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decían: II. Asegurar el cumplimiento y garantía de los derechos que asisten a los adolescentes a quienes les ha sido impuesta medida cautelar o sancionadora, en coordinación con el Magistrado;*
 
-IX. Velar, en lo administrativo, y en coordinación con el Magistrado para que la ejecución de toda medida cautelar o sancionadora, sea aplicada de conformidad con el auto o la sentencia definitiva que la impuso, garantizando los derechos que asisten al adolescente;
+*IX. Velar, en lo administrativo, y en coordinación con el Magistrado para que la ejecución de toda medida cautelar o sancionadora, sea aplicada de conformidad con el auto o la sentencia definitiva que la impuso, garantizando los derechos que asisten al adolescente;*
 
-XII. Brindar toda la información que requiera el Magistrado y acatar las instrucciones que formule sobre la ejecución de las medidas cautelares o sancionadoras, programas y proyectos así como el manejo de los centros especializados de ejecución de medidas privativas de libertad para adolescentes;
+*XII. Brindar toda la información que requiera el Magistrado y acatar las instrucciones que formule sobre la ejecución de las medidas cautelares o sancionadoras, programas y proyectos así como el manejo de los centros especializados de ejecución de medidas privativas de libertad para adolescentes;*
 
 ### TÍTULO TERCERO · PROCESO ESPECIAL PARA ADOLESCENTES
 
@@ -537,9 +538,9 @@ El proceso especial para adolescentes se regirá, en lo que no esté expresament
 
 *REFORMA VIGENTE.- Reformado por artículo SEXTO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decía: Normatividad aplicable.*
 
-El proceso especial para adolescentes se regirá, en lo que no esté expresamente previsto por esta Ley y en lo que no contravenga sus principios, derechos y garantías, por el Código de Procedimientos Penales del Estado de Morelos.
+*El proceso especial para adolescentes se regirá, en lo que no esté expresamente previsto por esta Ley y en lo que no contravenga sus principios, derechos y garantías, por el Código de Procedimientos Penales del Estado de Morelos.*
 
-También procederá lo dispuesto en el párrafo anterior en los casos en que los órganos del sistema integral de justicia para adolescentes conozcan de asuntos de naturaleza federal, por así disponerlo la Ley o los convenios que al efecto se celebren.
+*También procederá lo dispuesto en el párrafo anterior en los casos en que los órganos del sistema integral de justicia para adolescentes conozcan de asuntos de naturaleza federal, por así disponerlo la Ley o los convenios que al efecto se celebren.*
 
 ###### Artículo 32.
 
@@ -561,7 +562,7 @@ En caso de duda, se aplicarán las presunciones de edad previstas por esta Ley.
 
 *REFORMA VIGENTE.- Reformado el párrafo primero por artículo Tercero del Decreto No. 275 publicado en el Periódico Oficial “Tierra y Libertad” No. 5075 de fecha 2013/03/13. Vigencia 2013/03/14. Antes decía: Comprobación de edad e identidad.*
 
-El acta de nacimiento emitida por el Registro Civil correspondiente es el instrumento válido para la acreditación de la edad de las personas y, ante la inexistencia de ésta, podrá recurrirse a otros medios probatorios. En caso de que sea necesario, el Juez de Garantía podrá ordenar, a solicitud de parte interesada, las diligencias para la identificación física, estudios médicos, en las cuales se utilizarán los datos personales conocidos, las impresiones dactilares y señas particulares. También se podrá ordenar la identificación mediante testigos u otros medios idóneos.
+*El acta de nacimiento emitida por el Registro Civil correspondiente es el instrumento válido para la acreditación de la edad de las personas y, ante la inexistencia de ésta, podrá recurrirse a otros medios probatorios. En caso de que sea necesario, el Juez de Garantía podrá ordenar, a solicitud de parte interesada, las diligencias para la identificación física, estudios médicos, en las cuales se utilizarán los datos personales conocidos, las impresiones dactilares y señas particulares. También se podrá ordenar la identificación mediante testigos u otros medios idóneos.*
 
 ###### Artículo 34.
 
@@ -627,7 +628,7 @@ En caso de excusa del Magistrado, se procederá conforme a lo previsto en la Ley
 
 *REFORMA VIGENTE.- Reformado el párrafo primero por artículo Tercero del Decreto No. 275 publicado en el Periódico Oficial “Tierra y Libertad” No. 5075 de fecha 2013/03/13. Vigencia 2013/03/14. Antes decía: Recusaciones y Excusas.*
 
-De las recusaciones y excusas de los jueces de garantía y de juicio oral, conocerá el Magistrado del Tribunal Unitario de Justicia para Adolescentes.
+*De las recusaciones y excusas de los jueces de garantía y de juicio oral, conocerá el Magistrado del Tribunal Unitario de Justicia para Adolescentes.*
 
 #### CAPÍTULO II · DERECHOS PROCESALES
 
@@ -685,7 +686,7 @@ Por ningún motivo el adolescente podrá ser retenido en los mismos lugares dest
 
 *REFORMA VIGENTE.- Reformado el párrafo primero por artículo Tercero del Decreto No. 275 publicado en el Periódico Oficial “Tierra y Libertad” No. 5075 de fecha 2013/03/13. Vigencia 2013/03/14. Antes decía: Garantías de la detención.*
 
-Todo adolescente tiene derecho a ser presentado inmediatamente y sin demora ante el Juez de garantía o el Ministerio Público, siempre dentro de los plazos que establece esta ley, así como a no ser conducido o apresado por la comunidad de modo que se afecte su dignidad o se le exponga a algún peligro.
+*Todo adolescente tiene derecho a ser presentado inmediatamente y sin demora ante el Juez de garantía o el Ministerio Público, siempre dentro de los plazos que establece esta ley, así como a no ser conducido o apresado por la comunidad de modo que se afecte su dignidad o se le exponga a algún peligro.*
 
 ###### Artículo 49.
 
@@ -801,7 +802,7 @@ Desde su primera intervención, el Ministerio Público o, en su caso, el Juez de
 
 *REFORMA VIGENTE.- Reformado por artículo Tercero del Decreto No. 275 publicado en el Periódico Oficial “Tierra y Libertad” No. 5075 de fecha 2013/03/13. Vigencia 2013/03/14. Antes decía: Obligaciones del Ministerio Público y del Juez.*
 
-Desde su primera intervención, el Ministerio Público o, en su caso, el Juez de Garantía, exhortará a los interesados a utilizar las formas alternativas de justicia en los casos en que procedan, y les explicará los efectos y los mecanismos disponibles.
+*Desde su primera intervención, el Ministerio Público o, en su caso, el Juez de Garantía, exhortará a los interesados a utilizar las formas alternativas de justicia en los casos en que procedan, y les explicará los efectos y los mecanismos disponibles.*
 
 ###### Artículo 61.
 
@@ -975,11 +976,11 @@ El Juez Especializado prevendrá al adolescente sobre las reglas de conducta imp
 
 *REFORMA VIGENTE.- Reformados el párrafo segundo y las fracciones XII y XIII, el párrafo tercero, y adicionada la fracción XV segundo por artículo SEXTO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decían: El Juez Especializado fijará el plazo de suspensión del proceso a prueba, que no podrá ser inferior a seis meses ni superior a un año, y determinará una o varias de las condiciones que deberá cumplir el adolescente, entre las siguientes:*
 
-XII. En caso de adolescentes emancipados, cumplir con los deberes de deudor alimentario, y
+*XII. En caso de adolescentes emancipados, cumplir con los deberes de deudor alimentario, y*
 
-XIII. En caso de conductas tipificadas como delitos sexuales, la obligación de integrarse a programas de educación sexual que incorporen la perspectiva de género.
+*XIII. En caso de conductas tipificadas como delitos sexuales, la obligación de integrarse a programas de educación sexual que incorporen la perspectiva de género.*
 
-Cuando se acredite plenamente que el adolescente no puede cumplir con alguna de las obligaciones anteriores por ser contrarias a su salud, sus creencias religiosas o alguna otra causa de especial relevancia, el Juez de Garantía podrá substituirlas, fundada y motivadamente, por otra u otras análogas que resulten razonables.
+*Cuando se acredite plenamente que el adolescente no puede cumplir con alguna de las obligaciones anteriores por ser contrarias a su salud, sus creencias religiosas o alguna otra causa de especial relevancia, el Juez de Garantía podrá substituirlas, fundada y motivadamente, por otra u otras análogas que resulten razonables.*
 
 *OBSERVACIÓN GENERAL.- El artículo SEXTO del Decreto arriba señalado, establece que se adiciona la fracción XV; sin embargo, dentro del cuerpo del mismo además de la adición, reforma los párrafos segundo y tercero, y las fracciones XII y XIII. No encontrándose fe de erratas a la fecha.*
 
@@ -1107,9 +1108,9 @@ Si el detenido es menor de doce años, el Ministerio Público lo pondrá inmedia
 
 *REFORMA VIGENTE.- Reformado por Artículo Segundo del Decreto No. 883 publicado en el Periódico Oficial “Tierra y Libertad” No. 4860 de 2010/12/29. Vigencia: 2010/12/30. Antes decía:*
 
-Detenido menor de doce años.
+*Detenido menor de doce años.*
 
-Si el detenido es menor de doce años, el Ministerio Público lo pondrá inmediatamente en libertad entregándoselo a sus padres o responsables. En ausencia de éstos o en caso de que resulte notoriamente perjudicial entregárselo a sus padres por ser ello contrario a los derechos del menor, lo remitirá a la institución encargada por la ley de la protección de los menores de edad.
+*Si el detenido es menor de doce años, el Ministerio Público lo pondrá inmediatamente en libertad entregándoselo a sus padres o responsables. En ausencia de éstos o en caso de que resulte notoriamente perjudicial entregárselo a sus padres por ser ello contrario a los derechos del menor, lo remitirá a la institución encargada por la ley de la protección de los menores de edad.*
 
 ###### Artículo 81.
 
@@ -1125,13 +1126,13 @@ Cuando el adolescente haya sido aprehendido después de habérsele formulado la 
 
 *REFORMA VIGENTE.- Reformados los párrafos tercero y cuarto por artículo SEXTO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decían: A esta audiencia deberá concurrir el Ministerio Público quien deberá justificar ante el juez los motivos de la detención. La ausencia injustificada del Ministerio Público en la audiencia dará lugar a la liberación del adolescente.*
 
-Cuando el adolescente haya sido aprehendido después de habérsele formulado la imputación, el juez convocará a una audiencia inmediatamente después de que aquel ha sido puesto a su disposición, en la que, a solicitud del Ministerio Público, podrá revocar, modificar o sustituir la medida cautelar decretada con anterioridad.
+*Cuando el adolescente haya sido aprehendido después de habérsele formulado la imputación, el juez convocará a una audiencia inmediatamente después de que aquel ha sido puesto a su disposición, en la que, a solicitud del Ministerio Público, podrá revocar, modificar o sustituir la medida cautelar decretada con anterioridad.*
 
 *REFORMA VIGENTE.- Reformado el párrafo segundo por artículo Tercero del Decreto No. 275 publicado en el Periódico Oficial “Tierra y Libertad” No. 5075 de fecha 2013/03/13. Vigencia 2013/03/14. Antes decía: Inmediatamente de que el adolescente detenido en flagrancia o caso urgente sea puesto a disposición del juez de garantía, éste deberá convocar a una audiencia en la que le informará de sus derechos constitucionales y legales sino se le hubiese informado de los mismos con anterioridad y procederá a calificar la detención, ratificándola en caso de encontrarse ajustada a la ley o decretando la libertad con las reservas de ley. Si se ordena la libertad del imputado y el Ministerio Público desea formularle imputación, ésta podrá llevarse a cabo de forma inmediata.*
 
 *REFORMA SIN VIGENCIA.- Reformado el párrafo primero por Artículo Segundo del Decreto No. 883 publicado en el Periódico Oficial “Tierra y Libertad” No. 4860 de 2010/12/29. Vigencia: 2010/12/30. Antes decía: Calificación de la detención.*
 
-Inmediatamente de que el adolescente detenido en flagrancia o caso urgente sea puesto a disposición del juez de garantía, éste deberá convocar a una audiencia en la que le informará de sus derechos constitucionales y legales si no se le hubiese informado de los mismos con anterioridad y procederá a calificar la detención, ratificándola en caso de encontrarse ajustada a la ley o decretando la libertad con las reservas de ley. Si se ordena la libertad del imputado y el Ministerio Público desea formularle imputación, ésta deberá llevarse a cabo en audiencia diversa.
+*Inmediatamente de que el adolescente detenido en flagrancia o caso urgente sea puesto a disposición del juez de garantía, éste deberá convocar a una audiencia en la que le informará de sus derechos constitucionales y legales si no se le hubiese informado de los mismos con anterioridad y procederá a calificar la detención, ratificándola en caso de encontrarse ajustada a la ley o decretando la libertad con las reservas de ley. Si se ordena la libertad del imputado y el Ministerio Público desea formularle imputación, ésta deberá llevarse a cabo en audiencia diversa.*
 
 *OBSERVACIÓN GENERAL- El artículo SEXTO del Decreto No. 2048, establece que se reforma el presente artículo; sin embargo dentro del cuerpo del mismo, reforma solamente los párrafos tercero y cuarto. No encontrándose fe de erratas a la fecha.*
 
@@ -1187,7 +1188,7 @@ Antes de concluir la audiencia de vinculación a proceso el Juez de Control de o
 
 *REFORMA VIGENTE.- Reformado por artículo Tercero del Decreto No. 275 publicado en el Periódico Oficial “Tierra y Libertad” No. 5075 de fecha 2013/03/13. Vigencia 2013/03/14. Antes decía: Fijación de plazo.*
 
-Antes de concluir la audiencia de vinculación a proceso el Juez de Garantía de oficio ó a petición de parte fijará un plazo no mayor a sesenta días naturales para que el Ministerio Público cierre la investigación y las partes identifiquen los elementos de convicción que se proponen ofrecer en juicio.
+*Antes de concluir la audiencia de vinculación a proceso el Juez de Garantía de oficio ó a petición de parte fijará un plazo no mayor a sesenta días naturales para que el Ministerio Público cierre la investigación y las partes identifiquen los elementos de convicción que se proponen ofrecer en juicio.*
 
 ###### Artículo 86.
 
@@ -1227,13 +1228,13 @@ La Etapa Intermedia se desarrollará en los términos previstos en la codificaci
 
 *REFORMA VIGENTE.- Reformado por artículo SEXTO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decía: Audiencia intermedia.*
 
-Presentada la acusación, el Juez tendrá un plazo de veinticuatro horas para notificar la acusación y citar a la audiencia intermedia. Dicha audiencia deberá celebrarse dentro de un plazo no menor a diez ni superior a quince días, contados a partir de la notificación.
+*Presentada la acusación, el Juez tendrá un plazo de veinticuatro horas para notificar la acusación y citar a la audiencia intermedia. Dicha audiencia deberá celebrarse dentro de un plazo no menor a diez ni superior a quince días, contados a partir de la notificación.*
 
-Hasta cinco días antes de la fecha fijada para la realización de la audiencia intermedia la víctima u ofendido podrá hacer valer los derechos que establece el Código de Procedimientos Penales para la etapa intermedia, debiendo correr traslado en un plazo no mayor de veinticuatro horas al adolescente y a su defensa.
+*Hasta cinco días antes de la fecha fijada para la realización de la audiencia intermedia la víctima u ofendido podrá hacer valer los derechos que establece el Código de Procedimientos Penales para la etapa intermedia, debiendo correr traslado en un plazo no mayor de veinticuatro horas al adolescente y a su defensa.*
 
-En la audiencia intermedia se decidirá sobre la admisibilidad de las pruebas que se desahogarán en la audiencia de juicio oral. Antes de terminar la audiencia el Juez dictará el auto de apertura a juicio.
+*En la audiencia intermedia se decidirá sobre la admisibilidad de las pruebas que se desahogarán en la audiencia de juicio oral. Antes de terminar la audiencia el Juez dictará el auto de apertura a juicio.*
 
-La Audiencia Intermedia se desarrollará en los términos previstos en el Código de Procedimientos Penales, en lo que no contravenga las disposiciones de ésta Ley.
+*La Audiencia Intermedia se desarrollará en los términos previstos en el Código de Procedimientos Penales, en lo que no contravenga las disposiciones de ésta Ley.*
 
 #### CAPÍTULO VIII · DECLARACIÓN DEL ADOLESCENTE
 
@@ -1257,9 +1258,9 @@ Las mismas reglas se observarán, en lo aplicable, en las entrevistas que volunt
 
 *REFORMA VIGENTE.- Reformados el párrafo primero del inciso a) y el segundo párrafo del inciso b) por artículo Tercero del Decreto No. 275 publicado en el Periódico Oficial “Tierra y Libertad” No. 5075 de fecha 2013/03/13. Vigencia 2013/03/14. Antes decían: a) Rendida únicamente ante el Juez de Garantía especializado para adolescentes;*
 
-b)…
+*b)…*
 
-El defensor podrá solicitar la asistencia de un profesional capaz de detectar fenómenos de ansiedad, fatiga o daño psicológico producidos por la declaración. El Juez de Garantía resolverá sobre la procedencia de la solicitud y, en su caso, suspenderá la audiencia, reanudándola a la brevedad posible.
+*El defensor podrá solicitar la asistencia de un profesional capaz de detectar fenómenos de ansiedad, fatiga o daño psicológico producidos por la declaración. El Juez de Garantía resolverá sobre la procedencia de la solicitud y, en su caso, suspenderá la audiencia, reanudándola a la brevedad posible.*
 
 ###### Artículo 89.
 
@@ -1469,7 +1470,7 @@ El Juez de Ejecución podrá modificar las órdenes impuestas, en caso de que el
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 163, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5362, de fecha 2016/01/20. Vigencia 2016/01/21. Antes decía: Las ordenes de orientación y supervisión, consisten en mandamientos o prohibiciones impuestas por el Magistrado para promover y asegurar la formación integral y reinserción social del adolescente. Dichos mandamientos y prohibiciones no podrán ordenarse por un plazo menor a tres meses ni superior a dos años y su cumplimiento deberá iniciarse a más tardar siete días después de ordenados.*
 
-El Magistrado podrá modificar las órdenes impuestas, en caso de que el adolescente las incumpla.
+*El Magistrado podrá modificar las órdenes impuestas, en caso de que el adolescente las incumpla.*
 
 #### CAPÍTULO III · MEDIDAS SANCIONADORAS PRIVATIVAS DE LIBERTAD
 
@@ -1561,9 +1562,9 @@ Al ejecutar una medida sancionadora de privación de la libertad en un centro es
 
 *REFORMA VIGENTE.- Reformados el párrafo primero, segundo párrafo de la fracción I y segundo párrafo de la fracción II por artículo Tercero del Decreto No. 275 publicado en el Periódico Oficial “Tierra y Libertad” No. 5075 de fecha 2013/03/13. Vigencia 2013/03/14. Antes decían: La privación de libertad en un centro especializado de internamiento se utilizará sólo como medida extrema y por el tiempo más breve que proceda y se aplicará únicamente a los adolescentes mayores de catorce años de edad, por la comisión de las conductas tipificadas como delito expresamente previstas en este artículo.*
 
-En estos casos la privación de libertad no podrá exceder los tres años.
+*En estos casos la privación de libertad no podrá exceder los tres años.*
 
-En estos casos la pena privativa de la libertad será de hasta cinco años.
+*En estos casos la pena privativa de la libertad será de hasta cinco años.*
 
 ###### Artículo 110.
 
@@ -1605,7 +1606,7 @@ En los términos de las leyes aplicables, incurre en responsabilidad la autorida
 
 *REFORMA VIGENTE.- Reformado el párrafo primero y adicionados los párrafos segundo y tercero pasando el actual párrafo segundo a ser cuarto por artículo Tercero del Decreto No. 275 publicado en el Periódico Oficial “Tierra y Libertad” No. 5075 de fecha 2013/03/13. Vigencia 2013/03/14. Antes decían: El Magistrado del Tribunal Unitario es la autoridad judicial responsable del control y supervisión de la legalidad de la aplicación y ejecución de las medidas; debe por tanto resolver los incidentes que se presenten durante esta fase, así como vigilar y garantizar el cumplimiento de los objetivos fijados por esta Ley.*
 
-En los términos de las leyes aplicables, incurre en responsabilidad la autoridad administrativa que no cumpla las órdenes del Magistrado del Tribunal Unitario de Justicia para Adolescentes.
+*En los términos de las leyes aplicables, incurre en responsabilidad la autoridad administrativa que no cumpla las órdenes del Magistrado del Tribunal Unitario de Justicia para Adolescentes.*
 
 ###### Artículo 114.
 
@@ -1639,7 +1640,7 @@ El Juez de Ejecución aprobará el contenido del programa individualizado de eje
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo Tercero del Decreto No. 275 publicado en el Periódico Oficial “Tierra y Libertad” No. 5075 de fecha 2013/03/13. Vigencia 2013/03/14. Antes decía: Aprobación del Programa individualizado de ejecución.*
 
-El Magistrado aprobará el contenido del programa individualizado de ejecución, sus objetivos y consecuencias, asegurándose de que no limiten derechos o añadan obligaciones que excedan lo estrictamente determinado en la sentencia. En los casos en que no ocurriera así, ordenará a la Dirección General de Ejecución de Medidas para Adolescentes las modificaciones a las que haya lugar.
+*El Magistrado aprobará el contenido del programa individualizado de ejecución, sus objetivos y consecuencias, asegurándose de que no limiten derechos o añadan obligaciones que excedan lo estrictamente determinado en la sentencia. En los casos en que no ocurriera así, ordenará a la Dirección General de Ejecución de Medidas para Adolescentes las modificaciones a las que haya lugar.*
 
 ###### Artículo 117.
 
@@ -1677,7 +1678,7 @@ El Juez de Ejecución hará constar, en acta circunstanciada, la fecha, hora y l
 
 *REFORMA VIGENTE.- Reformado por artículo Tercero del Decreto No. 275 publicado en el Periódico Oficial “Tierra y Libertad” No. 5075 de fecha 2013/03/13. Vigencia 2013/03/14. Antes decía: Inicio de la ejecución.*
 
-El Magistrado hará constar, en acta circunstanciada, la fecha, hora y lugar en que se inicie el cumplimiento de la medida. En ese momento le informará personalmente al adolescente los derechos y garantías que le asisten durante dicho cumplimiento, así como sus deberes y obligaciones.
+*El Magistrado hará constar, en acta circunstanciada, la fecha, hora y lugar en que se inicie el cumplimiento de la medida. En ese momento le informará personalmente al adolescente los derechos y garantías que le asisten durante dicho cumplimiento, así como sus deberes y obligaciones.*
 
 ###### Artículo 120.
 
@@ -1695,9 +1696,9 @@ El titular de la Dirección de Ejecución de Medidas para Adolescentes deberá s
 
 *REFORMA VIGENTE.- Reformados los párrafos primero, segundo y cuarto por artículo Tercero del Decreto No. 275 publicado en el Periódico Oficial “Tierra y Libertad” No. 5075 de fecha 2013/03/13. Vigencia 2013/03/14. Antes decían: La Dirección General de Ejecución de Medidas para Adolescentes y los responsables de los centros de internamiento, tomarán las decisiones administrativas necesarias para garantizar el cumplimiento de las medidas, pero no podrán hacerlo cuando se involucren cambios en la situación jurídica de los adolescentes sujetos a éstas, ni cuando se comprometan sus derechos. El Magistrado vigilará el adecuado cumplimiento de esta disposición.*
 
-Todas las decisiones que tomen las autoridades administrativas referidas en este artículo, deberán estar debidamente fundadas y motivadas; deberán ser notificadas inmediatamente a la persona sujeta a la medida, a su defensor y al Magistrado y surtirán efecto hasta que queden firmes.
+*Todas las decisiones que tomen las autoridades administrativas referidas en este artículo, deberán estar debidamente fundadas y motivadas; deberán ser notificadas inmediatamente a la persona sujeta a la medida, a su defensor y al Magistrado y surtirán efecto hasta que queden firmes.*
 
-El titular de la Dirección de Ejecución de Medidas para Adolescentes deberá supervisar continuamente que estos centros cumplan con los fines de la medida. Asimismo, deberá informar mensualmente al Magistrado sobre su cumplimiento.
+*El titular de la Dirección de Ejecución de Medidas para Adolescentes deberá supervisar continuamente que estos centros cumplan con los fines de la medida. Asimismo, deberá informar mensualmente al Magistrado sobre su cumplimiento.*
 
 ###### Artículo 121.
 
@@ -1713,9 +1714,9 @@ En caso de ser necesario, el Juez de Ejecución podrá ordenar al organismo enca
 
 *REFORMA VIGENTE.- Reformados los párrafos primero, tercero y cuarto por artículo Tercero del Decreto No. 275 publicado en el Periódico Oficial “Tierra y Libertad” No. 5075 de fecha 2013/03/13. Vigencia 2013/03/14. Antes decían: Evaluación periódica del programa individualizado de ejecución e informes al Magistrado.*
 
-Ésta deberá informar al Magistrado trimestralmente sobre los avances u obstáculos para el cumplimiento del programa individual de ejecución así como el ambiente familiar y social en que el adolescente se desarrolla.
+*Ésta deberá informar al Magistrado trimestralmente sobre los avances u obstáculos para el cumplimiento del programa individual de ejecución así como el ambiente familiar y social en que el adolescente se desarrolla.*
 
-En caso de ser necesario, el Magistrado podrá ordenar al organismo encargado de la ejecución de la medida que adopte las acciones necesarias para el efectivo cumplimiento de los programas establecidos en el programa individualizado de ejecución.
+*En caso de ser necesario, el Magistrado podrá ordenar al organismo encargado de la ejecución de la medida que adopte las acciones necesarias para el efectivo cumplimiento de los programas establecidos en el programa individualizado de ejecución.*
 
 *OBSERVACIÓN GENERAL.- El texto del Decreto No. 275 publicado en el Periódico Oficial “Tierra y Libertad” No. 5075 de fecha 2013/03/13. Vigencia 2013/03/14, establece que se reforman los párrafos segundo y tercero, sin embargo en el cuerpo del mismo reforma a los párrafos primero, tercero y cuarto, no existiendo fe de erratas a la fecha.*
 
@@ -1743,7 +1744,7 @@ La Dirección de Ejecución de Medidas para Adolescentes podrá celebrar conveni
 
 *REFORMA VIGENTE.- Reformado el párrafo primero por artículo Tercero del Decreto No. 275 publicado en el Periódico Oficial “Tierra y Libertad” No. 5075 de fecha 2013/03/13. Vigencia 2013/03/14. Antes decía: Intervención de quienes ejercen la patria potestad o custodia de los adolescentes sentenciados.*
 
-El Magistrado del Tribunal Unitario podrá conminar a los padres, familiares, responsables, tutores, o a quienes ejerzan la patria potestad o custodia, para que brinden apoyo y asistencia al adolescente durante el cumplimiento de las medidas impuestas. Para estos efectos la Dirección de Ejecución de Medidas procurará lo necesario para que se cuente con:
+*El Magistrado del Tribunal Unitario podrá conminar a los padres, familiares, responsables, tutores, o a quienes ejerzan la patria potestad o custodia, para que brinden apoyo y asistencia al adolescente durante el cumplimiento de las medidas impuestas. Para estos efectos la Dirección de Ejecución de Medidas procurará lo necesario para que se cuente con:*
 
 ###### Artículo 123.
 
@@ -1755,7 +1756,7 @@ Las instituciones públicas y privadas encargadas de ejecutar las medidas regula
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 163, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5362, de fecha 2016/01/20. Vigencia 2016/01/21. Antes decía: Deberes de la comunidad y de las instituciones públicas en la ejecución de las medidas sancionadoras.*
 
-Las instituciones públicas y privadas encargadas de ejecutar las medidas reguladas en este capítulo colaborarán con el Magistrado, en la concreción de los fines establecidos en esta Ley.
+*Las instituciones públicas y privadas encargadas de ejecutar las medidas reguladas en este capítulo colaborarán con el Magistrado, en la concreción de los fines establecidos en esta Ley.*
 
 ###### Artículo 124.
 
@@ -1891,7 +1892,7 @@ VII. Esta disposición tendrá vigencia en tanto no entre en vigor la Ley Federa
 
 *REFORMA VIGENTE.- Reformadas las fracciones I y III por artículo Tercero del Decreto No. 275 publicado en el Periódico Oficial “Tierra y Libertad” No. 5075 de fecha 2013/03/13. Vigencia 2013/03/14. Antes decían: I. Para los efectos de esta Ley, en los casos de delitos del orden federal, se considerará Conducta Antisocial Grave a aquella tipificada como delito grave en la legislación federal aplicable;*
 
-III. Cuando se trate de conductas antisociales graves, del orden federal, la medida sancionadora de privación de la libertad será hasta de tres años a los adolescentes a que se refiere la fracción II del artículo 6° y hasta de cinco años a los adolescentes a que se refiere la fracción III del artículo 6° de esta Ley
+*III. Cuando se trate de conductas antisociales graves, del orden federal, la medida sancionadora de privación de la libertad será hasta de tres años a los adolescentes a que se refiere la fracción II del artículo 6° y hasta de cinco años a los adolescentes a que se refiere la fracción III del artículo 6° de esta Ley*
 
 *REFORMA VIGENTE.- Adicionadas las fracciones IV, V y VI, recorriéndose la actual IV para ser VII, por artículo Primero del Decreto No. 2116 publicado en el Periódico Oficial “Tierra y Libertad” No. 5010 de fecha 2012/08/08. Vigencia 2012/08/09.*
 

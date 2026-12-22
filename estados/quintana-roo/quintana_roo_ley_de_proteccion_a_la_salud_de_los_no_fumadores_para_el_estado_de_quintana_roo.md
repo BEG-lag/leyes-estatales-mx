@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2007-08-07'
 ---
 
 # Ley de Protección a la Salud de los no Fumadores para el Estado de Quintana Roo
@@ -440,7 +441,7 @@ El caso de que se expidan licencias, permisos, autorizaciones o concesiones cont
 
 En todo lo no previsto en este Capítulo, se aplicará supletoriamente el Código de Procedimientos Civiles para el Estado de Quintana Roo.
 
-ARTICULO TRANSITORIOS.
+## TRANSITORIOS
 
 PRIMERO.- La presente Ley entrará en vigor el 1º de enero del año 2008.
 

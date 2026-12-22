@@ -3,7 +3,7 @@ title: Ley para el Desarrollo de la Competitividad de las Micro, Pequeñas y Med
 slug: zacatecas_ley_para_el_desarrollo_de_la_competitividad_de_las_micro_pequenas_y_medianas_emp_1400ed26
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2022-06-09'
+last_reform: '2022-06-08'
 articles: 70
 source: https://www.congresozac.gob.mx/65/ley&cual=357&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

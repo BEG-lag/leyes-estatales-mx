@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-09-04'
 ---
 
 # Ley Orgánica del Poder Judicial
@@ -1306,7 +1307,7 @@ EL SECRETARIO GENERAL DE GOBIERNO
 
 Francisco C. Frías Castro
 
-TRANSITORIOS DE LAS REFORMAS:
+**TRANSITORIOS DE LAS REFORMAS:**
 
 (Del Decreto 344, publicado en el P.O. de fecha 30 de Junio de 2000)
 
@@ -1356,15 +1357,15 @@ ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su
 
 ARTÍCULO SEGUNDO. Se derogan todas las disposiciones jurídicas que se opongan al presente decreto
 
-(Del Decreto 646 de 26 de septiembre de 2007, publicado en el P.O. No. 119 de 03 de octubre de 2007).
+**(Del Decreto 646 de 26 de septiembre de 2007, publicado en el P.O. No. 119 de 03 de octubre de 2007).**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial AEl Estado de Sinaloa@.
 
-(Del Decreto 299 del 12 de marzo del 2009, publicado en el P.O. No. 038 del 30 de marzo del 2009)
+**(Del Decreto 299 del 12 de marzo del 2009, publicado en el P.O. No. 038 del 30 de marzo del 2009)**
 
 ARTÍCULO ÚNICO. El presente Decreto entra en vigor el día siguiente de su publicación en el Periódico Oficial AEl Estado de Sinaloa@.
 
-(Del Decreto 322 del 29 de julio de 2011 y publicado en el P.O. No. 103 del 29 de agosto del 2011).
+**(Del Decreto 322 del 29 de julio de 2011 y publicado en el P.O. No. 103 del 29 de agosto del 2011).**
 
 PRIMERO. El presente decreto entrará en vigor el día de su publicación, salvo para la competencia en el delito de narcomenudeo.
 
@@ -1372,7 +1373,7 @@ SEGUNDO. En materia de narcomenudeo, las autoridades competentes de la entidad c
 
 TERCERO. Durante la vacatio legis, los poderes Ejecutivo y Judicial deberán realizar las acciones necesarias para su debida observancia e instrumentación.
 
-(Del Decreto 968 del 21 de noviembre de 2013 y publicado en el P.O. No. 143 del 27 de noviembre del 2013).
+**(Del Decreto 968 del 21 de noviembre de 2013 y publicado en el P.O. No. 143 del 27 de noviembre del 2013).**
 
 **ARTÍCULOS TRANSITORIOS**
 

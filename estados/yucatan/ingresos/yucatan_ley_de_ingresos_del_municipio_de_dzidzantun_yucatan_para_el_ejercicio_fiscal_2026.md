@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-31'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Dzidzantún, Yucatán, para el Ejercicio Fiscal 2026
@@ -21,8 +23,6 @@ audit_date: '2026-12-19'
 ###### Artículo 1.
 
 La presente Ley es de orden público y de interés social, y tiene por objeto establecer los ingresos que percibirá el H. Ayuntamiento de Dzidzantún, Yucatán, a través de la Tesorería Municipal, durante el Ejercicio Fiscal del año 2026.
-
-\|
 
 ###### Artículo 2.
 
@@ -206,7 +206,7 @@ Las contribuciones se causarán, liquidarán y recaudarán en los términos de l
 
 Artículo único.- Para poder percibir aprovechamientos vía infracciones por faltas administrativas, el Ayuntamiento deberá contar con los reglamentos municipales respectivos, los que establecerán los montos de las sanciones correspondientes.
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero. Este decreto y las leyes contenidas en él, entrarán en vigor el día primero de enero del año dos mil veintiseis, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán, y tendrán vigencia hasta el treinta y uno de diciembre del mismo año.
 

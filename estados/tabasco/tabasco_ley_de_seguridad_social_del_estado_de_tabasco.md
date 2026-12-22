@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-04-11'
 ---
 
 # Ley de Seguridad Social del Estado de Tabasco
@@ -1409,8 +1410,6 @@ DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA CIUDAD DE 
 Decreto 192 P.O. 8092 “D” 25-MARZO-2020
 
 **TRANSITORIOS**
-
-.
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

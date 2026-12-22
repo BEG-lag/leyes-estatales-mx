@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-10-04'
 ---
 
 # Ley de Protección a las Personas Adultas Mayores para el Estado de Puebla
@@ -35,6 +36,8 @@ II.- Participación: Consiste en la inserción de las personas adultas mayores e
 III.- Equidad y no discriminación: Consiste en el trato justo y proporcional en las condiciones de acceso y disfrute de los satisfactores necesarios, así como en las medidas que se dirigen para superar las desigualdades existentes, para el bienestar de las personas adultas mayores, el otorgamiento de oportunidades y
 
 *Denominación reformada el 3/mar/2015.*
+
+*Artículo reformado el 3/mar/2015.*
 
 *Artículo reformado el 3/mar/2015 y el 2/oct/2020.*
 
@@ -144,6 +147,8 @@ I.- Tener acceso a toda la información gerontológica, geriátrica y tanatológ
 
 II.- Recibir de manera oportuna orientación jurídica y social, por parte de los “SEDIF” o “SMDIF” quienes, en forma conjunta con otros organismos públicos y privados, implementarán programas de
 
+*Fracción reformada el 2/oct/2020.*
+
 *Fracción reformada el 4/nov/2021.*
 
 *Capitulo reformado en su Denominación, el 3/mar/2015.*
@@ -206,6 +211,8 @@ XX.- Los demás previstos en la presente Ley y otras disposiciones aplicables.
 
 *Fracción reformada el 2/oct/2020.*
 
+*Fracción reformada el 2/oct/2020.*
+
 *Fracción adicionada el 2/oct/2020 y reformada el 22/ago/2022.*
 
 *Fracción adicionada el 22/ago/2022.*
@@ -239,6 +246,8 @@ VI.- Implementar servicios a la comunidad en las áreas sociales, educativas y r
 VII.- Alcanzar su participación activa con plena conciencia en la toma de decisiones en materia de atención a su salud y a la administración de sus recursos económicos, para lo cual las acciones de estos
 
 *Capítulo reformado en su Denominación, el 3/mar/2015.*
+
+*Artículo reformado el 3/mar/2015.*
 
 *Párrafo reformado el 3/mar/2015.*
 
@@ -310,6 +319,8 @@ III.- La atención psicológica, psiquiátrica o neurológica;
 
 IV.- La supervisión de las imposibilidades físicas y funcionales, cualquiera que sea su origen; y
 
+*Artículo reformado el 3/mar/2015.*
+
 *Capítulo reformado en su Denominación, el 3/mar/2015.*
 
 *Articulo reformado el 3/mar/2015.*
@@ -343,6 +354,8 @@ Cuando se requiera localizar a una persona adulta mayor, las autoridades compete
 ###### ARTÍCULO 17.
 
 Los SMDIF y las instituciones públicas, privadas y sociales, que se dediquen a la atención de las personas adultas mayores, contarán con personal plenamente capacitado para tal fin.
+
+*Artículo reformado el 3/mar/2015.*
 
 *Artículo reformado el 3/mar/2015.*
 
@@ -382,6 +395,10 @@ Se deroga.
 
 Cuando una institución otorgue atención a una persona adulta mayor, examinará, en primer término, la posibilidad de su reintegración familiar.
 
+*Artículo reformado el 3/mar/2015.*
+
+*Artículo reformado el 3/mar/2015.*
+
 *Párrafo reformado el 3/mar/2015.*
 
 *Artículo derogado el 7/feb/2019.*
@@ -414,6 +431,10 @@ V.- Carecer de habitación.
 
 Los SMDIF, previo convenio que celebre con el Instituto Nacional de las Personas Adultas Mayores y con otras instituciones públicas, privadas y sociales, implementarán cursos sobre diversas materias para que las personas adultas mayores y sus familiares alcancen mejores conocimientos y aptitudes.
 
+*Artículo reformado el 3/mar/2015.*
+
+*Artículo reformado el 3/mar/2015.*
+
 *Párrafo reformado el 3/mar/2015.*
 
 *Artículo reformado el 25/nov/2013 y 3/mar/2015.*
@@ -440,6 +461,8 @@ Cuando las personas adultas mayores se encuentren viviendo con un familiar, no s
 
 Las personas adultas mayores tienen derecho a que sus familiares cubran oportuna y adecuadamente su alimentación, vestido, habitación y el cuidado de su salud física y mental, de acuerdo a sus
 
+*Artículo reformado el 3/mar/2015.*
+
 *Artículo reformado el 25/nov/2013 y 3/mar/2015.*
 
 *Artículo reformado el 25/nov/2013 y 3/mar/2015.*
@@ -463,6 +486,8 @@ I.- Evitar que alguno de sus integrantes cometa cualquier acto de discriminació
 II.- Abstenerse de obligar a la persona adulta mayor a realizar cualquier acto que ponga en riesgo su persona, salud, bienes o derechos;
 
 III.- Abstenerse de forzar a la persona adulta mayor a realizar actos de mendicidad o a efectuar un trabajo que atente a su dignidad o que implique un esfuerzo que perjudique su salud física o mental, o que pueda provocarle la muerte;
+
+*Artículo reformado el 3/mar/2015.*
 
 *Artículo reformado el 3/mar/2015.*
 
@@ -518,6 +543,8 @@ En las Dependencias y Entidades de la Administración Pública Estatal en las qu
 
 Las oficinas de la Administración Pública Estatal y Municipal donde se presten servicios al público, establecerán mecanismos para la efectiva atención de las personas adultas mayores, incluyendo aquéllos que aclaren y especifiquen la atención preferente, y en su caso, la adaptación de dichas oficinas.
 
+*Artículo reformado el 3/mar/2015.*
+
 *Capítulo adicionado el 31/dic/2012.*
 
 *Artículo adicionado el 31/dic/2012 y reformado el 3/mar/2015.*
@@ -572,7 +599,9 @@ Cualquier persona que tenga conocimiento del maltrato, abandono o violencia cont
 
 *Artículo adicionado el 7/feb/2019, y reformado el 2/oct/2020.*
 
-(Del Decreto del Honorable Congreso del Estado, que expide la Ley de Protección a los Adultos Mayores para el Estado de Puebla, publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2000, Número 11, Primera Sección, Tomo CCCVIII).
+## TRANSITORIOS
+
+**(Del Decreto del Honorable Congreso del Estado, que expide la Ley de Protección a los Adultos Mayores para el Estado de Puebla, publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2000, Número 11, Primera Sección, Tomo CCCVIII).**
 
 PRIMERO.- La presente Ley entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -580,7 +609,7 @@ SEGUNDO.- El Titular del Poder Ejecutivo del Estado, en ejercicio de las faculta
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Heroica Puebla de Zaragoza, a los quince días del mes de diciembre de dos mil. El Gobernador Constitucional del Estado. LICENCIADO MELQUIADES MORALES FLORES. Rúbrica. El Secretario de Gobernación. LICENCIADO CARLOS ALBERTO JULIÁN Y NÁCER. Rúbrica.
 
-(Del Decreto del Honorable Congreso del Estado, por el que se adiciona el Capítulo IX denominado de la Atención a los Adultos Mayores, con sus artículos 38 y 39 a la Ley de Protección a los Adultos Mayores para el Estado de Puebla, publicado el lunes 31 de diciembre de 2012, Número 13, Sexta Sección, Tomo CDLII).
+**(Del Decreto del Honorable Congreso del Estado, por el que se adiciona el Capítulo IX denominado de la Atención a los Adultos Mayores, con sus artículos 38 y 39 a la Ley de Protección a los Adultos Mayores para el Estado de Puebla, publicado el lunes 31 de diciembre de 2012, Número 13, Sexta Sección, Tomo CDLII).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -590,7 +619,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Heroica Puebla de Zaragoza, a los siete días del mes de diciembre de dos mil doce.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. FERNANDO LUIS MANZANILLA PRIETO.- Rúbrica.
 
-(Del Decreto del Honorable Congreso del Estado, por el que se REFORMAN el acápite y las fracciones VI, VII, IX, XVII, XIX y XX del artículo 3, el acápite y la fracción III del 4, la fracción IX del 6, el 26, el 28 y el 29; se ADICIONAN las fracciones XXI, XXII y XXIII al artículo 3 y la fracción XII al 6 de la Ley de Protección a los Adultos Mayores para el Estado de Puebla, publicado el lunes 25 de noviembre de 2013, Número 9, Tercera Sección, Tomo CDLXII).
+**(Del Decreto del Honorable Congreso del Estado, por el que se REFORMAN el acápite y las fracciones VI, VII, IX, XVII, XIX y XX del artículo 3, el acápite y la fracción III del 4, la fracción IX del 6, el 26, el 28 y el 29; se ADICIONAN las fracciones XXI, XXII y XXIII al artículo 3 y la fracción XII al 6 de la Ley de Protección a los Adultos Mayores para el Estado de Puebla, publicado el lunes 25 de noviembre de 2013, Número 9, Tercera Sección, Tomo CDLXII).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

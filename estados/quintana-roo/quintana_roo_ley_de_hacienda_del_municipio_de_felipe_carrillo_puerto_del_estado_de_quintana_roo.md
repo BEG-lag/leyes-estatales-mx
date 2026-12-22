@@ -3,13 +3,15 @@ title: Ley de Hacienda del Municipio de Felipe Carrillo Puerto, del Estado de Qu
 slug: quintana_roo_ley_de_hacienda_del_municipio_de_felipe_carrillo_puerto_del_estado_de_quintana_roo
 kind: ley
 jurisdiction: Quintana Roo
-last_reform: '2025-10-28'
+last_reform: '2024-12-16'
 articles: 172
 source: https://documentos.congresoqroo.gob.mx/leyes/L291-XVIII-20241216-L1820241216064-Ley-de-Hacienda-del-Mpio-de-FCP.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-12-16'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Hacienda del Municipio de Felipe Carrillo Puerto, del Estado de Quintana Roo
@@ -152,7 +154,7 @@ En caso de que haya sido cubierto el pago del impuesto predial antes de cualquie
 
 El Impuesto Predial se determinará aplicando al valor considerado conforme al artículo 14 de esta ley, la siguiente tarifa:
 
-T A R I F A
+TARIFA
 
 Se aplicarán las siguientes tasas por cada año:
 
@@ -2176,7 +2178,7 @@ Para efectos de lo dispuesto en el presente capítulo, se dará la reincidencia 
 
 Cuando el Municipio realice los servicios de desmonte, desyerbado o limpieza de inmuebles, se causarán los derechos conforme a la siguiente:
 
-T A R I F A
+TARIFA
 
 a) Por cada metro cuadrado 0.5 U.M.A.
 
@@ -2876,7 +2878,7 @@ Diputado Presidente: Diputada Secretaria:
 
 C. Issac Janix Alanís. Profra. Mildred Concepción Ávila Vera.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 227 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 05 DE JUNIO DE 2024.
 

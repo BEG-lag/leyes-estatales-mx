@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2015-10-30'
 ---
 
 # Ley para el Fomento de la Cultura de Donación Voluntaria de Sangre del Estado de Quintana Roo
@@ -316,9 +317,9 @@ Diputada Presidenta: Diputada Secretaria:
 
 Lic. Freyda Marybel Villegas Canché Profa. Maritza Aracelly Medina Díaz
 
-ARTICULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTICULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
-DECRETO 329 DE LA XIV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 30 DE OCTUBRE DE
+DECRETO 329 DE LA XIV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 30 DE OCTUBRE DE 2015.
 
 **TRANSITORIOS**
 
@@ -346,9 +347,9 @@ Estado
 
 SEGUNDO.- Se reforman el artículo 1; el primer párrafo del artículo 2; el articulo 3; el primer párrafo del artículo 4; el artículo 6; el articulo 7; el primer párrafo del artículo 8 y la fracción 1; el artículo 9; el primer párrafo del artículo 10 y las fracciones IV, V, VIl, VIII, IX; Decreto No. 329 el primer párrafo del artículo 11 y las fracciones III, V, y VI; el 30 de octubre de 2015 XIV Legislatura artículo 14; el artículo.15; la denominación del Capitulo VI denominado "de la Donación Voluntaria de Sangre" para quedar como Capítulo VI denominado "de la Donación Voluntaria de Sangre Componentes Sanguíneos, Hemoderivados, Tejidos y Células Troncales", el articulo 18 y el artículo 20.
 
-ARTICULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTICULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
-DECRETO 329 DE LA XIV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 30 DE OCTUBRE DE
+DECRETO 329 DE LA XIV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 30 DE OCTUBRE DE 2015.
 
 **TRANSITORIOS**
 

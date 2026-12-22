@@ -10,8 +10,25 @@ articles: 333
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=5165&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-10'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2026-11-06'
+  gazette: Periódico Oficial del Estado de Guerrero
+  decree: '584'
+  in_force: '2026-11-07'
+  exceptions: true
+  articles:
+  - '29'
+  - '32'
+  - '36'
+  - '41'
+  - '46'
+  - '60'
+  - '66'
+  - '77'
+  - 109 Bis 4
+  - '201'
 ---
 
 # Ley Orgánica del Municipio Libre del Estado de Guerrero

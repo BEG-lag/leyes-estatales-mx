@@ -8,8 +8,9 @@ articles: 50
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/LPCULTURAL21042021F.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2021-04-21'
 ---
 
 # Ley del Patrimonio Cultural del Estado de Veracruz de Ignacio de la Llave
@@ -462,7 +463,9 @@ LEY 859 G.O. 26 DE AGOSTO DE 2004
 
 DEL PATRIMONIO CULTURAL DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE
 
-TRANSITORIOS PRIMERO. La presente Ley entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
+**TRANSITORIOS**
+
+PRIMERO. La presente Ley entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
 
 SEGUNIDO. El Reglamento de esta Ley deberá expedirse en un plazo que no exceda de ciento ochenta días posteriores a la entrada en vigor del presente ordenamiento.
 
@@ -472,7 +475,9 @@ DECRETO 532 G.O. 4 DE FEBRERO DE 2020
 
 QUE REFORMA, DEROGA Y ADICIONA DIVERSAS DISPOSICIONES DE LEYES DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE ARTÍCULO PRIMERO A VIGÉSIMO SEXTO. … ARTÍCULO VIGÉSIMO SÉPTIMO. Se reforma el último párrafo del artículo 45 de la Ley del Patrimonio Cultural del Estado de Veracruz de Ignacio de la Llave, para quedar como sigue: … ARTÍCULO VIGÉSIMO OCTAVO A TRIGÉSIMO TERCERO
 
-TRANSITORIOS PRIMERO. El presente Decreto entrará en vigor a partir del día siguiente a su publicación en la Gaceta Oficial del Estado de Veracruz de Ignacio de la Llave.
+**TRANSITORIOS**
+
+PRIMERO. El presente Decreto entrará en vigor a partir del día siguiente a su publicación en la Gaceta Oficial del Estado de Veracruz de Ignacio de la Llave.
 
 REFORMA SEGUNDO. Para los efectos legales procedentes, todas las leyes, decretos, códigos 1 u ordenamientos estatales de observancia general, vigentes al momento de la entrada en vigor del presente Decreto y que en su denominación contengan la expresión “... salario mínimo”, se entenderán referidas a la Unidad de Medida y Actualización que deberá ser utilizada como unidad de cuenta, índice, base, medida o referencia para determinar la cuantía del pago de las obligaciones y supuestos previstos en las leyes del Estado de Veracruz de Ignacio de la Llave, así como en las disposiciones jurídicas que emanen de todas las anteriores.
 
@@ -488,7 +493,9 @@ QUE REFORMA EL ARTÍCULO 28 Y SE ADICIONA LA FRACCIÓN XIV DEL ARTÍCULO 5 AMBOS
 
 2 … …
 
-TRANSITORIOS PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
+**TRANSITORIOS**
+
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado.
 
 SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 

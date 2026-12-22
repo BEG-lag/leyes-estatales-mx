@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2019-03-12'
 ---
 
 # Ley de Derechos, Cultura y Organización de los Pueblos y Comunidades Indígenas del Estado de Campeche
@@ -496,7 +497,7 @@ Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Franc
 
 C. Víctor Manuel Méndez Lanz, Diputado Presidente.- C. Ana Martha Escalante Castillo, Diputada Secretaria.- C. Enrique Kú Herrera, Diputado Secretario.- Rúbricas.
 
-DECRETO 291, QUE REFORMÓ EL ARTÍCULO 8 BIS DE LA LXI LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO No. 0028 DE FECHA 14 DE SEPTIEMBRE DE
+DECRETO 291, QUE REFORMÓ EL ARTÍCULO 8 BIS DE LA LXI LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO No. 0028 DE FECHA 14 DE SEPTIEMBRE DE 2015.
 
 **TRANSITORIOS**
 

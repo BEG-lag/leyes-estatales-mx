@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-07'
 numbering_gaps:
   missing: 2
   duplicated: 0
@@ -4511,7 +4512,7 @@ Dado en la residencia del Poder Ejecutivo, en Ciudad Victoria, Capital del Estad
 
 ATENTAMENTE -“SUFRAGIO EFECTIVO. NO REELECCIÓN”.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- EUGENIO HERNÁNDEZ FLORES.- Rúbrica.-EL SECRETARIO GENERAL DE GOBIERNO.- ANTONIO MARTÍNEZ TORRES.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO NÚMERO LIX-963, DEL 29 DE JUNIO DE 2007 Y PUBLICADO EN EL PERIÓDICO OFICIAL NÚMERO 101, DEL 22 DE AGOSTO DE 2007.
 
@@ -4663,7 +4664,7 @@ ARTÍCULO CUARTO. Los Decretos de creación de los organismos públicos municipa
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-ARTÍCULO SEGUNDO. El Estado y los Ayuntamientos deberán prever en el ejercicio fiscal del próximo año, los recursos necesarios para la implementación del presente Decreto.
+ARTÍCULO SEGUNDO. El Estado y los Ayuntamientos deberán prever en el ejercicio fiscal del próximo año, los recursos necesarios para la implementación del presente Decreto.
 
 31\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. 66-251 DEL 25 DE FEBRERO DEL 2025 Y PUBLICADO EN EL PERIODICO OFICIAL NUMERO 29, DEL 6 DE MARZO DE 2025.
 
@@ -4883,7 +4884,7 @@ ARTÍCULO PRIMERO. Se reforman los artículos 28, párrafo 1, fracción IV; y 29
 
 P.O. Extraordinario No. 30, del 27 de noviembre de 2023.
 
-ARTÍCULO ÚNICO. Se reforma la fracción XLVIII, y se adicionan las fracciones XLIX y L, recorriéndose la actual XLIX para ser LI, del artículo 6.
+ARTÍCULO ÚNICO. Se reforma la fracción XLVIII, y se adicionan las fracciones XLIX y L, recorriéndose la actual XLIX para ser LI, del artículo 6.
 
 26\. Decreto No. 65-813, del 6 de febrero de 2024.
 
@@ -4905,13 +4906,13 @@ a) P.O. No. 30, del 07 de marzo de 2024.
 
 P.O. No. 56, del 08 de mayo de 2024.
 
-ARTÍCULO ÚNICO. Se reforma la fracción XXI, y se adiciona una fracción XXII, recorriéndose la actual en su orden natural para ser XXIII, del artículo 34.
+ARTÍCULO ÚNICO. Se reforma la fracción XXI, y se adiciona una fracción XXII, recorriéndose la actual en su orden natural para ser XXIII, del artículo 34.
 
 28\. Decreto No. 65-864, del 26 de junio de 2024.
 
 P.O. No. 80, del 03 de julio de 2024.
 
-ARTÍCULO ÚNICO. Se reforma la fracción VII, del párrafo 1, del artículo 6.
+ARTÍCULO ÚNICO. Se reforma la fracción VII, del párrafo 1, del artículo 6.
 
 29\. Decreto No. 65-883, del 14 de agosto de 2024.
 
@@ -4923,7 +4924,7 @@ ARTÍCULO PRIMERO. Se reforman los artículos 22, párrafo 2; 28, párrafo 1, fr
 
 P.O. No. 101, del 21 de agosto de 2024.
 
-ARTÍCULO ÚNICO. Se reforman los artículos 2, fracciones VIII, XVIII, XXIII, Lll, LVII, LXI, LXII, LXIV y LXV; 18, fracción XX; 26, párrafos 1, fracción I, 2 y 3; 42; 46, fracción I; 49, fracción XVII; 68, párrafos 1, fracción VI, y 2; 88, párrafo 1; 89, párrafo 2, fracciones IV, letra f., y XVI; 115, párrafo 1; la denominación del Capítulo III del Título Sexto; 117, párrafo 1 y sus fracciones III y IV, y los párrafos 2 y 3; 118, párrafo 1; 119; 120; 121, párrafos 2 y 3; 123, párrafo 1; 124, párrafo 1; 127, párrafo 1; 131, párrafo 2; 139, párrafos 1 y 2; 140, letra c. de la fracción III, y la letra g. de la fracción IV; 141, párrafo 1; 142, párrafo 1; 143, párrafos 1 y 2; 144; 145; 151, párrafo 4; la denominación del Capítulo I del Título Séptimo; 152; 154, fracciones I, III, IV, V, VI y VIl; 155; 156, párrafo 1; 157; 160; 191, fracciones III, X, XVI, XVII, XVIII y XIX; 192, párrafo 1 y su fracción IV, y párrafo 3; y se adicionan la fracción V al artículo 117; el párrafo 2 con las fracciones I a la V al artículo 118; los párrafos 4, 5 y 6 al artículo 121; el párrafo 3 al artículo 139; el numeral 3 a la fracción I del artículo 140; el párrafo 3 al artículo 143; y las fracciones XX y XXI al artículo 191.
+ARTÍCULO ÚNICO. Se reforman los artículos 2, fracciones VIII, XVIII, XXIII, Lll, LVII, LXI, LXII, LXIV y LXV; 18, fracción XX; 26, párrafos 1, fracción I, 2 y 3; 42; 46, fracción I; 49, fracción XVII; 68, párrafos 1, fracción VI, y 2; 88, párrafo 1; 89, párrafo 2, fracciones IV, letra f., y XVI; 115, párrafo 1; la denominación del Capítulo III del Título Sexto; 117, párrafo 1 y sus fracciones III y IV, y los párrafos 2 y 3; 118, párrafo 1; 119; 120; 121, párrafos 2 y 3; 123, párrafo 1; 124, párrafo 1; 127, párrafo 1; 131, párrafo 2; 139, párrafos 1 y 2; 140, letra c. de la fracción III, y la letra g. de la fracción IV; 141, párrafo 1; 142, párrafo 1; 143, párrafos 1 y 2; 144; 145; 151, párrafo 4; la denominación del Capítulo I del Título Séptimo; 152; 154, fracciones I, III, IV, V, VI y VIl; 155; 156, párrafo 1; 157; 160; 191, fracciones III, X, XVI, XVII, XVIII y XIX; 192, párrafo 1 y su fracción IV, y párrafo 3; y se adicionan la fracción V al artículo 117; el párrafo 2 con las fracciones I a la V al artículo 118; los párrafos 4, 5 y 6 al artículo 121; el párrafo 3 al artículo 139; el numeral 3 a la fracción I del artículo 140; el párrafo 3 al artículo 143; y las fracciones XX y XXI al artículo 191.
 
 31\. Decreto No. 66-251, del 25 de febrero del 2025.
 

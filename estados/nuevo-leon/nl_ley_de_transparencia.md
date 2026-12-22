@@ -12,6 +12,7 @@ publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
 audit: coincide
 audit_date: '2026-12-19'
+audit_note: 'La Ley General de Transparencia y Acceso a la Información Pública (DOF 20-03-2025) cambió las reglas y las autoridades de la materia. No abroga por sí sola esta ley, pero no se encontró que el congreso local la haya armonizado: confirma qué autoridad y qué procedimiento aplican.'
 ---
 
 # Ley de Transparencia y Acceso a la Información Pública del Estado de Nuevo León

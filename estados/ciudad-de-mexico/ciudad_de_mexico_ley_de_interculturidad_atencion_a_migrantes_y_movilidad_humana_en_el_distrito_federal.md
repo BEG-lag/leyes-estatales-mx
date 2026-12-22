@@ -1,5 +1,5 @@
 ---
-title: Ley de Interculturidad, Atención a Migrantes y Movilidad Humana en el Distrito Federal
+title: Ley de Interculturalidad, Atención a Migrantes y Movilidad Humana en el Distrito Federal
 slug: ciudad_de_mexico_ley_de_interculturidad_atencion_a_migrantes_y_movilidad_humana_en_el_distrito_federal
 kind: ley
 jurisdiction: Ciudad de México
@@ -8,11 +8,15 @@ articles: 39
 source: https://www.congresocdmx.gob.mx/archivo-d52c850cbaed17d808e6d1896ec3cb42489bdd7f.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
+congress_last_reform: '2011-04-07'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
-# Ley de Interculturidad, Atención a Migrantes y Movilidad Humana en el Distrito Federal
+# Ley de Interculturalidad, Atención a Migrantes y Movilidad Humana en el Distrito Federal
+
+#### CAPÍTULO I · De las disposiciones generales
 
 ###### Artículo 1º.
 
@@ -62,7 +66,7 @@ La presente Ley es aplicable a las y los sujetos de la ley sin distinción algun
 
 La atención, beneficios, ayudas, becas y apoyos que se derivan del cumplimiento de esta Ley se definirán mediante programas de acuerdo a los lineamientos y mecanismos que el Reglamento de esta Ley establezca aplicables a personas de distinto origen nacional, huéspedes, y migrantes y sus familiares.
 
-C A P Í T U L O I I D e l a M o v i l i d a d H u m a n a
+#### CAPÍTULO II · De la Movilidad Humana
 
 ###### Artículo 5º.
 
@@ -90,7 +94,7 @@ En la Ciudad de México ninguna persona será objeto de discriminación o exclus
 
 El criterio de atención a familiares de migrantes consiste en permitir el goce y disfrute de los programas y servicios del Gobierno del Distrito Federal independientemente del lugar donde se encuentren sus migrantes.
 
-C A P Í T U L O I I I D e l a H o s p i t a l i d a d
+#### CAPÍTULO III · De la Hospitalidad
 
 ###### Artículo 9º.
 
@@ -108,7 +112,7 @@ La Secretaría creará un padrón de huéspedes de la Ciudad como un instrumento
 
 La Secretaría creará programas de ayudas y apoyos para la atención social a huéspedes, así como para las comunidades de distinto origen nacional en materia social, económica, política y cultural que promuevan su visibilización y fortalecimiento en la Ciudad de México. El reglamento de la Ley establecerá las formas y criterios para el acceso a estos programas.
 
-C A P Í T U L O I V D e l o s D e r e c h o s
+#### CAPÍTULO IV · De los Derechos
 
 ###### Artículo 13.
 
@@ -146,7 +150,7 @@ XV. Contar con interpretación y traducción cuando su idioma sea distinto al es
 
 XVI. Los demás que establecen esta Ley, su reglamento y demás disposiciones jurídicas aplicables.
 
-C A P Í T U L O V D e l a I n t e r c u l t u r a l i d a d
+#### CAPÍTULO V · De la Interculturalidad
 
 ###### Artículo 14.
 
@@ -216,7 +220,7 @@ La Secretaría fomentará la realización de diagnósticos sobre la presencia en
 
 La Secretaría, en coordinación con la Secretaría de Educación, elaborarán materiales didácticos para la comunidad estudiantil en el Distrito Federal que promueva la interculturalidad y el respeto a los derechos humanos de las personas migrantes.
 
-C A P Í T U L O V I D e l a C o m p e t e n c i a y C o o r d i n a c i ó n
+#### CAPÍTULO VI · De la Competencia y Coordinación
 
 ###### Artículo 24.
 
@@ -268,7 +272,7 @@ Las delegaciones ejercerán una coordinación institucional con la Secretaría y
 
 Las dependencias y entidades de la administración pública, incluidas las delegaciones, que ejerzan atribuciones que les confieren otros ordenamientos cuyas disposiciones se relacionan con el objeto de la presente Ley, ajustarán su ejercicio a los criterios de interculturalidad, hospitalidad, atención a migrantes y movilidad humana en ella incluidos, así como a las disposiciones de los reglamentos, normas técnicas, programas y demás normatividad que de la misma se derive.
 
-C A P Í T U L O V I I D e l a C o m i s i ó n d e I n t e r c u l t u r a l i d a d y M o v i l i d a d H u m a n a
+#### CAPÍTULO VII · De la Comisión de Interculturalidad y Movilidad Humana
 
 ###### Artículo 29.
 
@@ -338,9 +342,7 @@ El funcionamiento de dicha Comisión y sus procedimientos se establecerán en el
 
 La Secretaría promoverá la participación corresponsable de la sociedad en la planificación, ejecución, evaluación y vigilancia de la política hospitalaria, intercultural y de movilidad humana mediante la convocatoria a las organizaciones sociales y civiles, obreras, empresariales, pueblos y comunidades indígenas y originarias, de comunidades de distinto origen nacional, de campesinos y productores agropecuarios; comunidades agrarias, instituciones educativas, y demás personas interesadas para que manifiesten su opinión y propuestas La Secretaría podrá integrar órganos de consulta, junto con la participación de entidades y dependencias de la Administración Pública, quienes tendrán funciones de asesoría, evaluación y seguimiento. Su organización y funcionamiento se sujetará al reglamento que para el efecto expida la Secretaría.
 
-C A P Í T U L O V I I I
-
-D e l a p o l í t i c a d e h o s p i t a l i d a d , i n t e r c u l t u r a l i d a d , a t e n c i ó n a m i g r a n t e s y m o v i l i d a d h u m a n a
+#### CAPÍTULO VIII · De la política de hospitalidad, interculturalidad, atención a migrantes y movilidad humana
 
 ###### Artículo 32.
 
@@ -412,7 +414,7 @@ La Secretaría publicará bianualmente el Informe sobre la situación que guarda
 
 Las infracciones por parte de servidores públicos de la Administración Pública, de las Delegaciones y de la Comisión de Derechos Humanos del Distrito Federal, a lo previsto en esta Ley, serán sancionadas en términos de lo establecido por la por la legislación aplicable en materia de responsabilidad de servidores públicos del Distrito Federal, sin perjuicio aquellas contenidas en otras disposiciones legales aplicables.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO.- La presente Ley entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 

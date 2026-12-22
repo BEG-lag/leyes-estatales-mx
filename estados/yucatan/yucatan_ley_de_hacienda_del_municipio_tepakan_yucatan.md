@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-31'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Hacienda del Municipio Tepakán, Yucatán
@@ -1616,7 +1618,7 @@ b) Tratándose de infracciones que impliquen la falta de cumplimiento de obligac
 
 ARTÍCULO ÚNICO.- Se abroga la Ley de Hacienda del Municipio de Tepakán, Yucatán publicada en el Diario Oficial del Gobierno del Estado el día 29 de Diciembre de 2018.
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 

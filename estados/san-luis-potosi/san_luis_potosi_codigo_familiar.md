@@ -10,8 +10,35 @@ articles: 569
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=65689&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2026-12-17'
+  gazette: Periódico Oficial del Estado de San Luis Potosí
+  decree: '0700'
+  in_force: '2026-12-18'
+  articles:
+  - '9'
+  - '11'
+  - 13 Bis
+  - '45'
+  - '79'
+  - 86 Bis
+  - '91'
+  - '92'
+  - '109'
+  - '150'
+  - '208'
+  - '252'
+  - '257'
+  - '259'
+  - '267'
+  - '269'
+  - '276'
+  - '287'
+  - '300'
+  - '313'
+  - '360'
 ---
 
 # Código Familiar para el Estado de San Luis Potosí

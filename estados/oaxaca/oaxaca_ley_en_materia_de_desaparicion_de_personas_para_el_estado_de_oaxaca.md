@@ -4,15 +4,13 @@ slug: oaxaca_ley_en_materia_de_desaparicion_de_personas_para_el_estado_de_oaxaca
 kind: ley
 jurisdiction: Oaxaca
 last_reform: '2026-06-13'
-articles: 136
+articles: 137
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_en_Materia_de_Desaparicion_de_Personas_para_el_Estado_de_Oaxaca_(dto_ref_1403_aprob_LXVI_Legis_3_marzo_2026_PO_24_6a_seccion_13_junio_2026).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2026-06-13'
 ---
 
 # Ley en Materia de Desaparición de Personas para el Estado de Oaxaca
@@ -293,7 +291,7 @@ El Instituto Nacional Electoral, previa suscripción del convenio correspondient
 
 Dicha información comprenderá, conforme a la Ley General de Instituciones y Procedimientos Electorales, entre otros, la firma, huellas dactilares, fotografía, domicilio y demás datos identificativos que obren en las bases de datos y sistemas de información del Instituto Nacional Electoral, exclusivamente para las acciones de investigación, búsqueda, localización e identificación de Personas Desaparecidas o No Localizadas, en coordinación con las diligencias ministeriales respectivas y conforme a los fines de esta Ley, en observancia de la Ley General en la materia y la protección de datos personales.
 
-*Artículo adicionado mediante decreto número 1403, aprobado por la LXVI Legislatura del Estado el 3 de marzo*
+*Artículo adicionado mediante decreto número 1403, aprobado por la LXVI Legislatura del Estado el 3 de marzo del 2026 y publicado en el Periódico Oficial número 24 Sexta sección, de fecha 13 de junio del 2026*
 
 ###### Artículo 12 Septies.
 
@@ -791,7 +789,7 @@ En ausencias del Comisionado Estatal mayores a quince días naturales o cuando e
 
 ###### Artículo 33.
 
-La Comisión Estatal de Búsqueda estará a cargo de un Comisionado Estatal elegido por el voto de las dos terceras partes de los miembros presentes del Honorable Congreso del Estado, de la terna que enviará el Titular del Poder Ejecutivo Estatal, previa consulta a los colectivos de familias, expertos y organizaciones de la sociedad civil especializadas en la materia mediante una convocatoria emitida por el Ejecutivo.
+La Comisión Estatal de Búsqueda estará a cargo de un Comisionado Estatal elegido por el voto de las dos terceras partes de los miembros presentes del Honorable Congreso del Estado, de la terna que enviará el Titular del Poder Ejecutivo Estatal, previa consulta a los colectivos de familias, expertos y organizaciones de la sociedad civil especializadas en la materia mediante una convocatoria emitida por el Ejecutivo.
 
 (Este artículo conserva su redacción original, establecida en el Decreto 785 del índice de la Sexagésima Cuarta Legislatura del Estado, y que queda firme conforme lo dispuesto en el Artículo primero del Decreto 826, publicado en el Periódico Oficial Extra, de fecha 15 de noviembre del 2019)
 
@@ -1751,7 +1749,7 @@ La autoridad que recabe la información, documentos y elementos a que se refiere
 
 La autoridad que recabe la Denuncia, Reporte o Noticia, debe transmitirlo inmediatamente a través de cualquier medio tecnológico o de telecomunicación, a la Comisión Estatal de Búsqueda en términos de lo dispuesto en esta Ley. Asimismo, se encuentra obligada a aplicar todas las medidas necesarias para evitar la revictimización. Las autoridades que reciban la Denuncia, el Reporte o Noticia deberán implementar, inmediatamente, las acciones de búsqueda que les correspondan, de conformidad con lo dispuesto en el protocolo correspondiente. El incumplimiento por parte de la autoridad obligada a la transmisión inmediata será sancionado de conformidad con la legislación en materia de responsabilidades administrativas.
 
-*Artículo adicionado mediante decreto número 1403, aprobado por la LXVI Legislatura del Estado el 3 de marzo*
+*Artículo adicionado mediante decreto número 1403, aprobado por la LXVI Legislatura del Estado el 3 de marzo del 2026 y publicado en el Periódico Oficial número 24 Sexta sección, de fecha 13 de junio del 2026*
 
 ###### Artículo 98.
 
@@ -1777,7 +1775,9 @@ En todos los casos, de manera inmediata y sin dilación alguna, al momento de la
 
 *Artículo adicionado mediante decreto número 1403, aprobado por la LXVI Legislatura del Estado el 3 de marzo del 2026 y publicado en el Periódico Oficial número 24 Sexta sección, de fecha 13 de junio del 2026*
 
-Artículo 100, Cuando la Comisión Estatal de Búsqueda tenga Noticia o Reporte de una Persona Desaparecida o No Localizada, iniciará la búsqueda de inmediato e informará sin dilación a la fiscalía especializada, en términos del artículo 49 de esta ley.
+###### Artículo 100.
+
+Cuando la Comisión Estatal de Búsqueda tenga Noticia o Reporte de una Persona Desaparecida o No Localizada, iniciará la búsqueda de inmediato e informará sin dilación a la fiscalía especializada, en términos del artículo 49 de esta ley.
 
 *Artículo adicionado mediante decreto número 1403, aprobado por la LXVI Legislatura del Estado el 3 de marzo del 2026 y publicado en el Periódico Oficial número 24 Sexta sección, de fecha 13 de junio del 2026*
 

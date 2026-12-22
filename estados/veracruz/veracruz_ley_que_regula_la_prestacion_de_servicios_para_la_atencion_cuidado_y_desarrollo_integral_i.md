@@ -4,15 +4,13 @@ slug: veracruz_ley_que_regula_la_prestacion_de_servicios_para_la_atencion_cuidad
 kind: ley
 jurisdiction: Veracruz
 last_reform: '2020-11-03'
-articles: 72
+articles: 73
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/LSERVICIOSCUIDADOINFANTIL03112020.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2020-11-03'
 ---
 
 # Ley que Regula la Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil en el Estado de Veracruz de Ignacio de la Llave
@@ -443,7 +441,11 @@ IX. Capacidad instalada y, en su caso, ocupada.
 
 Siendo requisito indispensable que esta información sea proporcionada al Registro Nacional, por conducto del Sistema para el Desarrollo Integral de la Familia del Estado, en términos de la Ley General, esta Ley y su Reglamento y demás disposiciones aplicables.
 
-#### CAPÍTULO VII · DE LAS MODALIDADES Y TIPOS DE LOS CENTROS DE ATENCIÓN INFANTIL Artículo 36. Los Centros de Atención Infantil, de acuerdo con su modalidad, pueden ser:
+#### CAPÍTULO VII · DE LAS MODALIDADES Y TIPOS DE LOS CENTROS DE ATENCIÓN INFANTIL
+
+###### Artículo 36.
+
+Los Centros de Atención Infantil, de acuerdo con su modalidad, pueden ser:
 
 I. Públicos: Aquellos creados, financiados y administrados por el Gobierno Federal, el Estado, los Ayuntamientos o sus Instituciones;
 
@@ -805,7 +807,7 @@ RUBÉN RÍOS URIBE DIPUTADO PRESIDENTE RÚBRICA JORGE MORENO SALINAS DIPUTADO SE
 
 Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/000543 de los diputados Presidente y Secretario de la Sexagésima Quinta Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento.
 
-Residencia del Poder Ejecutivo Estatal, a los trece días del mes de octubre del año dos mil veinte. A t e n t a m e n t e Cuitláhuac García Jiménez Gobernador del Estado Rúbrica.
+Residencia del Poder Ejecutivo Estatal, a los trece días del mes de octubre del año dos mil veinte. Atentamente Cuitláhuac García Jiménez Gobernador del Estado Rúbrica.
 
 folio 1090 NOTA DEL EDITOR:
 

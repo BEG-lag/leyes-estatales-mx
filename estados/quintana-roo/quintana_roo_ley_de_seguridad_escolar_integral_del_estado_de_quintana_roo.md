@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-10'
 ---
 
 # Ley de Seguridad Escolar Integral del Estado de Quintana Roo
@@ -244,7 +245,7 @@ Para los efectos de la presente Ley, son situaciones de riesgo como consecuencia
 
 ###### Artículo 16.
 
-El Sistema Educativo Estatal instrumentará en todos los niveles y modalidades educativas, un Programa de Emergencia Escolar, que será coordinado por la Secretaría, con apoyo de la Coordinación Estatal de Protección Civil y de las demás instancias gubernamentales que se requieran.
+El Sistema Educativo Estatal instrumentará en todos los niveles y modalidades educativas, un Programa de Emergencia Escolar, que será coordinado por la Secretaría, con apoyo de la Coordinación Estatal de Protección Civil y de las demás instancias gubernamentales que se requieran.
 
 ###### Artículo 17.
 
@@ -480,7 +481,7 @@ La Brigada de Atención y Protección Estudiantil es el grupo organizado de apoy
 
 ###### Artículo 44.
 
-Cada plantel educativo contará con una Brigada de Atención y Protección Estudiantil, la cual se sujetará a lo previsto en la presente Ley.
+Cada plantel educativo contará con una Brigada de Atención y Protección Estudiantil, la cual se sujetará a lo previsto en la presente Ley.
 
 Las escuelas particulares que cuenten con autorización y reconocimiento de validez oficial de estudios, otorgados por la Secretaría, respectivamente, se sujetarán a las disposiciones que ésta emita en la materia.
 
@@ -528,7 +529,7 @@ VIII. Solicitar a la autoridad competente, con apego a las disposiciones aplicab
 
 IX. Promover y difundir entre la comunidad educativa las actividades y capacitaciones que realicen;
 
-X. Promover la colaboración en la vigilancia vecinal tendiente a proteger al alumnado del centro escolar que corresponda, así́ como la infraestructura educativa, especialmente en periodos vacacionales y días inhábiles, y
+X. Promover la colaboración en la vigilancia vecinal tendiente a proteger al alumnado del centro escolar que corresponda, así como la infraestructura educativa, especialmente en periodos vacacionales y días inhábiles, y
 
 XI. Las demás atribuciones que conforme a esta ley y otras disposiciones aplicables le correspondan.
 
@@ -594,9 +595,9 @@ Diputada Presidenta: Diputada Secretaria:
 
 L.A.E. Euterpe Alicia Gutiérrez Valasis. Lic. Kira Iris San.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
-DECRETO 184 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO DE QUINTANA ROO, EL 10 DE DICIEMBRE DE
+DECRETO 184 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO DE QUINTANA ROO, EL 10 DE DICIEMBRE DE 2025.
 
 **TRANSITORIOS**
 

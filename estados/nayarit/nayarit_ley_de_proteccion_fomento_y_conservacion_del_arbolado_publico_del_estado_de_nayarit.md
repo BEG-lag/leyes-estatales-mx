@@ -6,6 +6,7 @@ jurisdiction: Nayarit
 last_reform: '2019-12-16'
 articles: 97
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/Proteccion_Fomento_y_Conservacion_del_Arbolado_Publico_del_Estado_de_Nayarit_Ley_de.docx
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
 audit: publicado

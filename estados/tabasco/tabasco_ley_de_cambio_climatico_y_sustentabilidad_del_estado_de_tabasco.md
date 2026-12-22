@@ -3,7 +3,6 @@ title: Ley de Cambio Climático y Sustentabilidad del Estado de Tabasco
 slug: tabasco_ley_de_cambio_climatico_y_sustentabilidad_del_estado_de_tabasco
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2020-12-08'
 articles: 105
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2021/04/Ley-de-Cambio-Clima%CC%81tico-y-Sustentabilidad-del-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco

@@ -3,7 +3,7 @@ title: Código de Procedimientos Familiares para el Estado de Coahuila de Zarago
 slug: coahuila_codigo_de_procedimientos_familiares_para_el_estado_de_coahuila_de_zaragoza
 kind: codigo
 jurisdiction: Coahuila
-last_reform: '2019-11-12'
+last_reform: '2019-10-18'
 articles: 272
 source: https://congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa234.docx
 publisher: H. Congreso del Estado de Coahuila de Zaragoza

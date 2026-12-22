@@ -4,16 +4,14 @@ slug: veracruz_ley_de_proteccion_de_datos_personales_en_posesion_de_sujetos_obli
 kind: ley
 jurisdiction: Veracruz
 last_reform: '2019-05-30'
-articles: 183
+articles: 184
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/LPDPPSOSCJN300519F.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2019-05-30'
 audit_note: 'Ley de Protección de Datos Personales en Posesión de Sujetos Obligados para el Estado de Veracruz de Ignacio de la Llave. (Ley abrogada por el artículo segundo '
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Ley de Protección de Datos Personales en Posesión de Sujetos Obligados para el Estado de Veracruz de Ignacio de la Llave. (Ley abrogada por el artículo segundo transitorio de la Ley 251 de protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Veracruz de Ignacio de la Llave, publicada el 30 de junio de 2025)
@@ -762,7 +760,11 @@ El responsable no podrá llevar a cabo tratamientos automatizados de datos perso
 
 ### TÍTULO III · DERECHOS DE LOS TITULARES Y SU EJERCICIO
 
-CAPÍTULO I DE LOS DERECHOS DE ACCESO, RECTIFICACIÓN, CANCELACIÓN Y OPOSICIÓN Artículo 60. En todo momento el titular o su representante podrán solicitar al responsable, el acceso, rectificación, cancelación u oposición al tratamiento de los datos personales que le conciernen, de conformidad con lo establecido en el presente Título. El ejercicio de cualquiera de los derechos ARCO no es requisito previo, ni impide el ejercicio de otro.
+#### CAPÍTULO I · DE LOS DERECHOS DE ACCESO, RECTIFICACIÓN, CANCELACIÓN Y OPOSICIÓN
+
+###### Artículo 60.
+
+En todo momento el titular o su representante podrán solicitar al responsable, el acceso, rectificación, cancelación u oposición al tratamiento de los datos personales que le conciernen, de conformidad con lo establecido en el presente Título. El ejercicio de cualquiera de los derechos ARCO no es requisito previo, ni impide el ejercicio de otro.
 
 ###### Artículo 61.
 
@@ -2052,7 +2054,7 @@ Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la
 
 Residencia del Poder Ejecutivo Estatal, a los veintisiete días del mes de julio del año dos mil diecisiete.
 
-A t e n t a m e n t e Miguel Ángel Yunes Linares Gobernador del Estado Rúbrica.
+Atentamente Miguel Ángel Yunes Linares Gobernador del Estado Rúbrica.
 
 folio 1048 SECCIÓN DE ACTUALIZACIONES A CONTINUACIÓN SE TRANSCRIBEN LOS PUNTOS RESOLUTIVOS DE LA SENTENCIA DE ACCIÓN DE INCONSTITUCIONALIDAD NÚMERO 1147/2017, DICTADA POR EL TRIBUNAL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, PROMOVIDA POR EL INSTITUTO NACIONAL DE TRANSPARENCIA, ACCESO A LA INFORMACIÓN Y PROTECCIÓN DE DATOS PERSONALES. NOTIFICADA AL PODER LEGISLATIVO DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE CON FECHA 30 DE MAYO DE 2019 ACCIÓN DE INCONSTITUCIONALIDAD 114/2017 PROMOVENTE: INSTITUTO NACIONAL DE TRANSPARENCIA, ACCESO A LA INFORMACIÓN Y PROTECCIÓN DE DATOS PERSONALES.
 

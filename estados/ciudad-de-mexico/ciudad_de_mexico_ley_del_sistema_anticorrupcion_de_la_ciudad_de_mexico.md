@@ -8,11 +8,24 @@ articles: 59
 source: https://www.congresocdmx.gob.mx/archivo-87ad097ab506d3779ee017a4748e324c66b0927a.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2020-11-13'
+pending_reforms:
+- published: '2026-07-13'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-14'
+  articles:
+  - '10'
+  - '31'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 13-07-2026 que este texto no incluye.
 ---
 
 # Ley del Sistema Anticorrupción de la Ciudad de México
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO I · Objeto de la Ley
 
 ###### Artículo 1.
 
@@ -90,7 +103,7 @@ XIX. Transparencia: Conjunto de acciones que conlleva a que la información gene
 
 Son sujetos de la presente Ley, los entes públicos que integran el Sistema Anticorrupción de la Ciudad de México.
 
-C A P Í T U L O I I P r i n c i p i o s q u e r i g e n e l s e r v i c i o p ú b l i c o
+#### CAPÍTULO II · Principios que rigen el servicio público
 
 ###### Artículo 5.
 
@@ -98,9 +111,9 @@ Son principios que rigen el servicio público los siguientes: austeridad, econom
 
 Los entes públicos de la Ciudad de México están obligados a crear y mantener condiciones estructurales y normativas que permitan su adecuado funcionamiento en su conjunto, y la actuación ética y responsable de las personas servidoras públicas.
 
-T Í T U L O S E G U N D O D E L S I S T E M A A N T I C O R R U P C I Ó N D E L A C I U D A D D E M É X I C O
+### TÍTULO SEGUNDO · DEL SISTEMA ANTICORRUPCIÓN DE LA CIUDAD DE MÉXICO
 
-C A P Í T U L O I D e l o b j e t o d e l S i s t e m a A n t i c o r r u p c i ó n d e l a C i u d a d d e M é x i c o
+#### CAPÍTULO I · Del objeto del Sistema Anticorrupción de la Ciudad de México
 
 ###### Artículo 6.
 
@@ -120,7 +133,7 @@ II., El Comité de Participación Ciudadana; y
 
 III. El Comité Rector del Sistema Local de Fiscalización.
 
-C A P Í T U L O I I D e l C o m i t é C o o r d i n a d o r
+#### CAPÍTULO II · Del Comité Coordinador
 
 ###### Artículo 8.
 
@@ -248,7 +261,7 @@ Las determinaciones del Comité Coordinador, se tomarán por mayoría de votos, 
 
 La persona que presida el Comité Coordinador tendrá voto de calidad en caso de empate. Las personas integrantes del Comité Coordinador podrán emitir voto particular de los asuntos que se aprueben al interior del mismo.
 
-C A P Í T U L O I I I D e l C o m i t é d e P a r t i c i p a c i ó n C i u d a d a n a
+#### CAPÍTULO III · Del Comité de Participación Ciudadana
 
 ###### Artículo 15.
 
@@ -390,9 +403,9 @@ IV. Garantizar el seguimiento de los temas que como representante del Comité de
 
 El Comité de Participación Ciudadana podrá solicitar al Comité Coordinador la emisión de exhortos públicos cuando algún hecho de corrupción requiera de aclaración pública. Los exhortos tendrán por objeto requerir a las autoridades competentes información sobre la atención al asunto de que se trate.
 
-C A P Í T U L O I V D e l a S e c r e t a r í a E j e c u t i v a d e l S i s t e m a A n t i c o r r u p c i ó n d e l a C i u d a d d e M é x i c o
+#### CAPÍTULO IV · De la Secretaría Ejecutiva del Sistema Anticorrupción de la Ciudad de México
 
-S e c c i ó n I D e s u o r g a n i z a c i ó n y f u n c i o n a m i e n t o
+##### Sección I · De su organización y funcionamiento
 
 ###### Artículo 25.
 
@@ -504,7 +517,7 @@ XI. Analizar y aprobar en su caso, los informes periódicos que rinda la Secreta
 
 XII. Las demás que le establezca la Ley General, la presente ley y demás disposiciones relativas a la materia.
 
-S e c c i ó n I I D e l a p e r s o n a t i t u l a r d e l a S e c r e t a r í a T é c n i c a
+##### Sección II · De la persona titular de la Secretaría Técnica
 
 ###### Artículo 34.
 
@@ -578,7 +591,7 @@ XIV. Diseñar, implementar y administrar el Sistema Local de Información, con b
 
 XV. Las demás que le confieran la Ley General, la presente Ley y demás disposiciones aplicables.
 
-C A P Í T U L O V D e l a C o m i s i ó n E j e c u t i v a
+#### CAPÍTULO V · De la Comisión Ejecutiva
 
 ###### Artículo 37.
 
@@ -620,9 +633,9 @@ Por las labores que realicen como miembros de la Comisión Ejecutiva, las person
 
 La Comisión Ejecutiva podrá, en el ámbito de sus atribuciones, emitir los exhortos que considere necesarios a las autoridades integrantes del Comité Coordinador Local, a través de la Secretaría Técnica local.
 
-T Í T U L O T E R C E R O D E L S I S T E M A D E F I S C A L I Z A C I Ó N D E L A C I U D A D D E M É X I C O
+### TÍTULO TERCERO · DEL SISTEMA DE FISCALIZACIÓN DE LA CIUDAD DE MÉXICO
 
-C A P Í T U L O Ú N I C O D e s u i n t e g r a c i ó n y f u n c i o n a m i e n t o
+#### CAPÍTULO ÚNICO · De su integración y funcionamiento
 
 ###### Artículo 40.
 
@@ -748,9 +761,9 @@ Corresponderá al Comité Rector del Sistema de Fiscalización de la Ciudad de M
 
 Las personas integrantes del Sistema de Fiscalización de la Ciudad de México celebrarán reuniones ordinarias por lo menos cada seis meses y extraordinarias cuantas veces sea necesario, a fin de dar seguimiento al cumplimiento de los objetivos y acciones planteados en la Ley General, la presente Ley y demás legislación aplicable.
 
-T Í T U L O C U A R T O P L A T A F O R M A D I G I T A L L O C A L
+### TÍTULO CUARTO · PLATAFORMA DIGITAL LOCAL
 
-C A P Í T U L O Ú N I C O D e l a P l a t a f o r m a D i g i t a l L o c a l
+#### CAPÍTULO ÚNICO · De la Plataforma Digital Local
 
 ###### Artículo 53.
 
@@ -762,9 +775,9 @@ Asimismo, estará facultado para establecer formatos, criterios, políticas y pr
 
 En todos los casos, los formatos, criterios, políticas y protocolos que para efectos de la recepción y gestión de información integre el Sistema Local, deberán sujetarse a los lineamientos que para dichos efectos emita el Sistema Nacional Anticorrupción a través de las instancias facultadas para ello, sin detrimento de la innovación en los procesos que en la Ciudad de México pueda desarrollar por encima de los estándares nacionales.
 
-T Í T U L O Q U I N T O D E L A S R E C O M E N D A C I O N E S D E L C O M I T É C O O R D I N A D O R
+### TÍTULO QUINTO · DE LAS RECOMENDACIONES DEL COMITÉ COORDINADOR
 
-C A P Í T U L O Ú N I C O D e l a s R e c o m e n d a c i o n e s
+#### CAPÍTULO ÚNICO · De las Recomendaciones
 
 ###### Artículo 54.
 
@@ -792,9 +805,9 @@ Toda la información relacionada con la emisión, cumplimiento y supervisión de
 
 En caso de que el Comité Coordinador considere que las medidas de atención a la recomendación no están justificadas con suficiencia, que la autoridad destinataria no realizó las acciones necesarias para su debida implementación o cuando ésta sea omisa en los informes a que se refieren los artículos anteriores, podrá solicitar a dicha autoridad la información que considere relevante, y la implementación de las acciones que considere necesarias para la atención de las mismas, independientemente de las responsabilidades a que haya a lugar conforme la legislación aplicable.
 
-T Í T U L O S E X T O D E L O S O R G A N I S M O S A U T Ó N O M O S
+### TÍTULO SEXTO · DE LOS ORGANISMOS AUTÓNOMOS
 
-C A P Í T U L O Ú N I C O D e l a d e s i g n a c i ó n d e l a s p e r s o n a s t i t u l a r e s d e l o s Ó r g a n o s I n t e r n o s d e C o n t r o l d e l o s Ó r g a n o s C o n s t i t u c i o n a l e s A u t ó n o m o s
+#### CAPÍTULO ÚNICO · De la designación de las personas titulares de los Órganos Internos de Control de los Órganos Constitucionales Autónomos
 
 ###### Artículo 58.
 
@@ -862,7 +875,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veinte días del
 
 Dado en la Residencia Oficial de la Jefa de Gobierno de la Ciudad de México, a los veinticuatro días del mes de febrero del año dos mil veinte .-LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- EL SECRETARIO DE CULTURA, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.- LA SECRETARIA DE DESARROLLO URBANO Y VIVIENDA, ILEANA AUGUSTA VILLALOBOS ESTRADA.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUIZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA.- LA SECRETARIA DE LAS MUJERES,INGRID AURORA GÓMEZ SARACÍBAR.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, JESÚS ANTONIO ESTEVA MEDINA.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LARISA ORTIZ QUINTERO.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, HAYDEÉ SOLEDAD ARAGÓN MARTÍNEZ.- FIRMA.- EL SECRETARIO DE TURISMO, CARLOS MACKINLAY GROHMANN.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, NÉSTOR VARGAS SOLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL PÁRRAFO SEGUNDO Y SE ADICIONAN DOS PÁRRAFOS AL ARTÍCULO 58 DE LA LEY DEL SISTEMA ANTICORRUPCIÓN DE LA CIUDAD DE MÉXICO PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÈXICO EL DÌA 13 DE NOVIEMBRE DE 2020.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL PÁRRAFO SEGUNDO Y SE ADICIONAN DOS PÁRRAFOS AL ARTÍCULO 58 DE LA LEY DEL SISTEMA ANTICORRUPCIÓN DE LA CIUDAD DE MÉXICO PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÈXICO EL DÌA 13 DE NOVIEMBRE DE 2020.**
 
 ARTÍCULO PRIMERO. Remítase a la Jefatura de Gobierno para efectos de su publicación en la Gaceta Oficial de la Ciudad de México.
 

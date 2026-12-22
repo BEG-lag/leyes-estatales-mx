@@ -3,7 +3,7 @@ title: Ley de Ciencia y Tecnología del Estado de Durango
 slug: durango_ley_de_ciencia_y_tecnologia_del_estado_de_durango
 kind: ley
 jurisdiction: Durango
-last_reform: '2025-04-24'
+last_reform: '2026-11-15'
 articles: 69
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20CIENCIA%20Y%20TECNOLOGIA.docx
 publisher: H. Congreso del Estado de Durango
@@ -867,8 +867,6 @@ DIP. JESÚS EDMUNDO RAVELO DUARTE.- PRESIDENTE, DIP. SERGIO URIBE RODRÍGUEZ.- S
 
 DECRETO 296, LXIII LEGISLATURA, PERIÓDICO OFICIAL No. 34, DE FECHA 26 DE OCTUBRE DE 2006.
 
-\--------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 216, LXVII LEGISLATURA, PERIODICO OFICIAL No. 92 DE FECHA 16 DE NOVIEMBRE DE 2017.
 
 ARTÍCULO ÚNICO. Se adiciona un segundo párrafo al artículo 10 de la LEY DE CIENCIA Y TECNOLOGÍA DEL ESTADO DE DURANGO, para quedar como sigue:
@@ -885,8 +883,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE; DIP. Rosa maría Triana martínez, SECRETARIa; DIP. Elia estrada macias, SECRETARIA. RÚBRICAS.
 
-\------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 289, LXVII LEGISLATURA, PERIODICO OFICIAL No. 98 DE FECHA 7 DE DICIEMBRE DE 2017.
 
 ARTÍCULO ÚNICO. Se adiciona un párrafo al artículo 64 de la Ley de Ciencia y Tecnología del Estado de Durango para quedar de la siguiente manera:
@@ -900,8 +896,6 @@ SEGUNDO.- Se derogan todas las disposiciones que se opongan a lo dispuesto en el
 El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se publique, circule y observe.
 
 DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE; DIP. ROSA MARÍA TRIANA MARTÍNEZ, SECRETARIA; DIP. ELIA ESTRADA MACÍAS, SECRETARIA. RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 345, LXVII LEGISLATURA, PERIODICO OFICIAL No. 105 BIS DE FECHA 31 DE DICIEMBRE DE 2017.
 
@@ -921,8 +915,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 Dip. Sergio Uribe rodríguez, presidente; dip. rosa maría triana martínez, secretaria; dip. elia estrada macías, secretaria. RÚBRICAS.
 
-\-------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 243, LXIX LEGISLATURA, PERIODICO OFICIAL No. 93 DE FECHA 20 DE NOVIEMBRE DE 2022.
 
 ARTÍCULO ÚNICO: se reforma las fracciones V y VI y se adiciona la fracción VII al artículo 11 de la ley de ciencia y tecnología del estado de Durango.
@@ -936,8 +928,6 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 El ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publique, circule y observe.
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 154, LXX LEGISLATURA, PERIODICO OFICIAL No. 33 DE FECHA 24 DE ABRIL DE 2025.
 
@@ -954,8 +944,6 @@ El Ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a (1ro.) primero del mes de abril del año (2025) dos mil veinticinco.
 
 DIP. MARÍA DEL ROCÍO REBOLLO MENDOZA PRESIDENTA. DIP. OCTAVIO ULISES ADAME DE LA FUENTE SECRETARIO. DIP. VERÓNICA GONZÁLEZ OLGUÍN SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 510, LXX LEGISLATURA, PERIODICO OFICIAL No. 92 DE FECHA 15 DE NOVIEMBRE DE 2026.
 
@@ -976,8 +964,6 @@ El Ciudadano Gobernador del Estado sancionará, promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (28) veintiocho días del mes de octubre del año (2026) dos mil veintiséis.
 
 DIP. OTNIEL GARCÍA NAVARRO, PRESIDENTE. DIP. VERÓNICA GONZÁLEZ OLGUÍN, SECRETARIA. DIP. IVÁN SOTO MENDÍA, SECRETARIO.
-
-\----------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 511, LXX LEGISLATURA, PERIODICO OFICIAL No. 92 DE FECHA 15 DE NOVIEMBRE DE 2026.
 

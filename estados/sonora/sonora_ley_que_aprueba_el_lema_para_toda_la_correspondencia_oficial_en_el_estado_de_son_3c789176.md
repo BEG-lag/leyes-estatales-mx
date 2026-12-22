@@ -3,13 +3,15 @@ title: Ley Que Aprueba el Lema para Toda la Correspondencia Oficial en el Estado
 slug: sonora_ley_que_aprueba_el_lema_para_toda_la_correspondencia_oficial_en_el_estado_de_son_3c789176
 kind: ley
 jurisdiction: Sonora
-last_reform: '2022-01-17'
+last_reform: '2021-12-30'
 articles: 2
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/OPtbLdMzgzy7KxK_45_Dcof3Qy_AfKhZ.doc
+source_note: El archivo del congreso es la iniciativa con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2022-01-17'
 ---
 
 # Ley Que Aprueba el Lema para Toda la Correspondencia Oficial en el Estado de Sonora Durante el Año 2022

@@ -34,6 +34,9 @@ updated_articles:
 - Artículo 3166
 - Artículo 3168
 - Artículo 3171
+numbering_gaps:
+  missing: 1
+  duplicated: 1
 ---
 
 # Código Civil para el Estado de Quintana Roo

@@ -760,7 +760,7 @@ La atención materno-infantil tiene carácter prioritario y comprende las siguie
 
 *REFORMADA, P.O. 08 DE DICIEMBRE DE 2023) (REFORMADA, P.O. 29 DE OCTUBRE DE 2019*
 
-I. La atención de la mujer durante el embarazo, parto y puerperio, informando del derecho al acompañamiento de una persona de su confianza en las consultas prenatales y en el proceso de parto, incluida la cesárea y el puerperio;
+I. La atención de la mujer durante el embarazo, parto y puerperio, informando del derecho al acompañamiento de una persona de su confianza en las consultas prenatales y en el proceso de parto, incluida la cesárea y el puerperio;
 
 *ADICIONADO, P.O. 19 DE MAYO DE 2026*
 

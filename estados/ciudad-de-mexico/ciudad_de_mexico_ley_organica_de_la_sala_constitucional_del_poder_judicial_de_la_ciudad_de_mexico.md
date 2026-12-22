@@ -8,11 +8,17 @@ articles: 36
 source: https://www.congresocdmx.gob.mx/archivo-04ccd602d1951bd74d18fdee528092202efd4f4b.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
+congress_last_reform: '2019-11-15'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley Orgánica de la Sala Constitucional del Poder Judicial de la Ciudad de México
+
+### TÍTULO PRIMERO · DISPOSICIONES COMUNES
+
+#### CAPÍTULO I · Disposiciones Generales
 
 ###### Artículo 1.
 
@@ -84,9 +90,7 @@ IV. Criterio de interpretación procesal, considerando que el objeto de los proc
 
 V. Impulsar de manera oficiosa el proceso, durante cada una de sus etapas.
 
-C A P Í T U L O I I
-
-D e l a i n t e g r a c i ó n y f u n c i o n a m i e n t o d e l a S a l a C o n s t i t u c i o n a l
+#### CAPÍTULO II · De la integración y funcionamiento de la Sala Constitucional
 
 ###### Artículo 7.
 
@@ -170,9 +174,9 @@ Ambas Secretarías tendrán las atribuciones y obligaciones propias del encargo 
 
 El Consejo de la Judicatura dispondrá lo necesario para que la Sala Constitucional pueda contar con espacios para celebrar sus sesiones, así como recursos materiales para su funcionamiento.
 
-T Í T U L O S E G U N D O D E L O S M E D I O S D E C O N T R O L C O N S T I T U C I O N A L
+### TÍTULO SEGUNDO · DE LOS MEDIOS DE CONTROL CONSTITUCIONAL
 
-C A P Í T U L O I D e l a s C o n t r o v e r s i a s C o n s t i t u c i o n a l e s
+#### CAPÍTULO I · De las Controversias Constitucionales
 
 ###### Artículo 10.
 
@@ -208,7 +212,7 @@ Las sentencias producirán sus efectos a partir de la fecha que en las mismas se
 
 La declaración de inconstitucionalidad no tendrá efectos retroactivos, salvo en materia penal, en la que regirán los principios generales y disposiciones legales aplicables en esta materia.
 
-C A P Í T U L O I I D e l a s A c c i o n e s d e I n c o n s t i t u c i o n a l i d a d
+#### CAPÍTULO II · De las Acciones de Inconstitucionalidad
 
 ###### Artículo 14.
 
@@ -230,7 +234,7 @@ V. Los partidos políticos en materia electoral; y
 
 VI. La ciudadanía que considere afectados sus derechos por la vigencia de dicha Ley, siempre que la solicitud cuente con al menos cinco mil firmas de las personas inscritas en la lista nominal de electores de la Ciudad.
 
-C A P Í T U L O I I I D e l a s A c c i o n e s p o r O m i s i ó n L e g i s l a t i v a
+#### CAPÍTULO III · De las Acciones por Omisión Legislativa
 
 ###### Artículo 16.
 
@@ -258,7 +262,7 @@ VI. La ciudadanía, siempre que la solicitud cuente con al menos cinco mil firma
 
 En las acciones por omisión legislativa se aplicarán en todo aquello que no se encuentre previsto en este Título, en lo conducente, las disposiciones contenidas en la Ley Procesal de la Sala Constitucional.
 
-C A P Í T U L O I V D e l a s A c c i o n e s d e C u m p l i m i e n t o
+#### CAPÍTULO IV · De las Acciones de Cumplimiento
 
 ###### Artículo 19.
 
@@ -286,9 +290,7 @@ Excepcionalmente se podrá prescindir del requisito a que se refiere el artícul
 
 La Acción de Cumplimiento no procederá cuando la persona afectada tenga o haya tenido otro instrumento judicial para lograr el efectivo cumplimiento de la resolución y en el caso de cumplimiento de obligaciones constitucionales, cuando estas no sean materia de otro medio de control constitucional local.
 
-C A P Í T U L O V
-
-D e l a I m p u g n a c i ó n d e r e s o l u c i o n e s d e f i n i t i v a s d i c t a d a s p o r J u e c e s d e T u t e l a
+#### CAPÍTULO V · De la Impugnación de resoluciones definitivas dictadas por Jueces de Tutela
 
 ###### Artículo 25.
 
@@ -306,9 +308,7 @@ II. Se haya establecido la interpretación directa de un precepto de la Constitu
 
 Los criterios de resoluciones de la Sala Constitucional con relación a la acción de protección efectiva de derechos humanos serán vinculantes para las juezas y jueces de Tutela
 
-C A P Í T U L O V I
-
-D e l a s i m p u g n a c i o n e s r e l a t i v a s a l p r o c e d i m i e n t o d e R e f e r é n d u m
+#### CAPÍTULO VI · De las impugnaciones relativas al procedimiento de Referéndum
 
 ###### Artículo 28.
 
@@ -354,21 +354,21 @@ V. Las demás que se presenten en el desarrollo del procedimiento previstas en l
 
 Las decisiones legislativas en las materias de derechos humanos, penal o tributaria, no serán sometidas a referéndum, así como las reservadas a la Federación, y las adecuaciones a la Constitución Local, provenientes de la Constitución Política de los Estados Unidos Mexicanos y las leyes federales.
 
-T Í T U L O T E R C E R O D I S P O S I C I O N E S C O M P L E M E N T A R I A S
+### TÍTULO TERCERO · DISPOSICIONES COMPLEMENTARIAS
 
-C A P Í T U L O I D e l a s D e c l a r a t o r i a s d e I n c o n s t i t u c i o n a l i d a d
+#### CAPÍTULO I · De las Declaratorias de Inconstitucionalidad
 
 ###### Artículo 34.
 
 La declaratoria de inconstitucionalidad tendrá efectos generales de invalidez respecto de la norma local impugnada o parte de ella, cuando hubiere sido aprobada por una mayoría de por lo menos cinco votos.
 
-C A P Í T U L O I I D e l a J u r i s p r u d e n c i a
+#### CAPÍTULO II · De la Jurisprudencia
 
 ###### Artículo 35.
 
 Los criterios de resoluciones y jurisprudencia que establezca la Sala Constitucional con relación a la acción de protección efectiva de derechos humanos, será vinculante para las Juezas y los Jueces de Tutela.
 
-C A P Í T U L O I I I D e l a r e s p o n s a b i l i d a d d e l a s p e r s o n a s M a g i s t r a d a s
+#### CAPÍTULO III · De la responsabilidad de las personas Magistradas
 
 ###### Artículo 36.
 

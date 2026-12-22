@@ -4,15 +4,14 @@ slug: veracruz_codigo_hacendario_para_el_municipio_de_misantla_estado_de_veracru
 kind: codigo
 jurisdiction: Veracruz
 last_reform: '2021-03-10'
-articles: 479
+articles: 486
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/CMISANTLA10032021.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 7
-  duplicated: 0
+congress_last_reform: '2021-03-10'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Código Hacendario para el Municipio de Misantla, Estado de Veracruz de Ignacio de la Llave
@@ -3401,7 +3400,11 @@ II. Copias de documentos que obren en los archivos de oficinas municipales, incl
 
 III. Evaluación de impacto ambiental, 20 UMAs.
 
-CAPÍTULO VI DE LOS DERECHOS POR SERVICIOS DE RASTRO O LUGARES AUTORIZADOS Artículo 215. Son objeto de estos derechos los servicios que se presten en el Rastro Municipal o en los lugares autorizados, relativos al sacrificio de animales para el consumo humano, así como por el uso de los espacios e instalaciones del Rastro Municipal.
+#### CAPÍTULO VI · DE LOS DERECHOS POR SERVICIOS DE RASTRO O LUGARES AUTORIZADOS
+
+###### Artículo 215.
+
+Son objeto de estos derechos los servicios que se presten en el Rastro Municipal o en los lugares autorizados, relativos al sacrificio de animales para el consumo humano, así como por el uso de los espacios e instalaciones del Rastro Municipal.
 
 ###### Artículo 216.
 
@@ -3469,7 +3472,11 @@ XII. Apertura de Fosa o Permiso para sepultar.
 
 El Ayuntamiento, por acuerdo del Cabildo, podrá exentar del pago del derecho por la prestación de los servicios de inhumaciones y refrendo de fosas a que se refiere este artículo cuando se trate de los restos mortales de las víctimas directas e indirectas del delito de desaparición forzada de personas y la cometida por particulares, a efecto de garantizar el derecho previsto en la fracción IX del artículo 73 de la Ley en Materia de Desaparición de Personas para el Estado de Veracruz de Ignacio de la Llave.
 
-CAPÍTULO VIII DE LOS DERECHOS POR SERVICIOS DE RECOLECCIÓN, TRANSPORTE Y DISPOSICIÓN FINAL DE DESECHOS SÓLIDOS Artículo 221. Son objeto de estos derechos los servicios de recolección, transporte y disposición final de los residuos sólidos que preste el Ayuntamiento a casa habitación, condominios, departamentos, unidades habitacionales o a sus similares; así como a comercios, industrias, prestadores de servicios.
+#### CAPÍTULO VIII · DE LOS DERECHOS POR SERVICIOS DE RECOLECCIÓN, TRANSPORTE Y DISPOSICIÓN FINAL DE DESECHOS SÓLIDOS
+
+###### Artículo 221.
+
+Son objeto de estos derechos los servicios de recolección, transporte y disposición final de los residuos sólidos que preste el Ayuntamiento a casa habitación, condominios, departamentos, unidades habitacionales o a sus similares; así como a comercios, industrias, prestadores de servicios.
 
 ###### Artículo 222.
 
@@ -3671,7 +3678,11 @@ XIV. Copia del Libro Certificada, normal 1 UMA y urgentes 3 UMAs; y
 
 XV. Anotaciones marginales, normal 1 UMA y urgentes 3 UMAs.
 
-CAPÍTULO XIII DE LOS DERECHOS POR OCUPACIÓN DE INMUEBLES DEL DOMINIO PÚBLICO Artículo 237. Es objeto de estos derechos la ocupación de inmuebles del dominio público del Municipio y sujetos de aquéllos las personas físicas o morales que reciban los servicios correspondientes.
+#### CAPÍTULO XIII · DE LOS DERECHOS POR OCUPACIÓN DE INMUEBLES DEL DOMINIO PÚBLICO
+
+###### Artículo 237.
+
+Es objeto de estos derechos la ocupación de inmuebles del dominio público del Municipio y sujetos de aquéllos las personas físicas o morales que reciban los servicios correspondientes.
 
 Las personas que utilicen espacios en mercados, así como en tianguis, deberán acreditar ante el Ayuntamiento, el permiso correspondiente al área que ocupen, a efecto de conformarse un padrón por cada mercado, debiendo el Ayuntamiento expedir una Cédula de Registro, previo el pago de derechos correspondientes.
 
@@ -3687,7 +3698,11 @@ III. La ocupación temporal de la vía pública o áreas municipales, exceptuand
 
 IV. El estacionamiento en la vía pública se pagará, mediante utilización de parquímetros, a razón de 0.125 UMAs por hora o fracción.
 
-#### CAPÍTULO XIV · DE LOS DERECHOS POR SERVICIOS PRESTADOS EN MATERIA DE PROTECCIÓN CIVIL Artículo 239. Por los servicios prestados en materia de Protección Civil se causarán y cobrarán en Unidades de Medida y Actualización, los siguientes derechos:
+#### CAPÍTULO XIV · DE LOS DERECHOS POR SERVICIOS PRESTADOS EN MATERIA DE PROTECCIÓN CIVIL
+
+###### Artículo 239.
+
+Por los servicios prestados en materia de Protección Civil se causarán y cobrarán en Unidades de Medida y Actualización, los siguientes derechos:
 
 Constancia de factibilidad, para micro, pequeña y mediana empresa, así como para construcciones particulares por riesgo y vulnerabilidad del lugar donde se habita o exista un local comercial donde existan instalaciones públicas y privadas, existentes y futuras, se pagará:
 
@@ -4625,7 +4640,11 @@ VIII. Las demás que le indique el Presidente y las que se deriven de otros orde
 
 El registro de las operaciones y la preparación de informes financieros de las dependencias y entidades deberán llevarse a cabo de acuerdo con los postulados básicos de contabilidad gubernamental, así como con las normas, reglas técnicas, criterios, lineamientos y demás disposiciones de observancia general que aprueben las autoridades o instancias competentes.
 
-SECCIÓN II DE LOS CATÁLOGOS DE CUENTAS Y DEL REGISTRO DE LAS OPERACIONES Artículo 359. El H. Congreso del Estado, para efectos de la revisión de las cuentas públicas, emitirá los catálogos de cuentas y clasificadores por rubros de ingresos y por objeto del gasto a que se sujetarán las dependencias y entidades para el registro de sus operaciones financieras y presupuestales. Los catálogos y clasificadores se sujetarán a lo establecido en la Ley General de Contabilidad Gubernamental, este Código y demás disposiciones aplicables. Los catálogos contables se integran por los siguientes grupos de cuentas:
+##### SECCIÓN II · DE LOS CATÁLOGOS DE CUENTAS Y DEL REGISTRO DE LAS OPERACIONES
+
+###### Artículo 359.
+
+El H. Congreso del Estado, para efectos de la revisión de las cuentas públicas, emitirá los catálogos de cuentas y clasificadores por rubros de ingresos y por objeto del gasto a que se sujetarán las dependencias y entidades para el registro de sus operaciones financieras y presupuestales. Los catálogos y clasificadores se sujetarán a lo establecido en la Ley General de Contabilidad Gubernamental, este Código y demás disposiciones aplicables. Los catálogos contables se integran por los siguientes grupos de cuentas:
 
 I. Activo;
 
@@ -5145,7 +5164,11 @@ VI. Que el Ayuntamiento esté al corriente en el cumplimiento de sus obligacione
 
 Todo esto sin perjuicio de los requisitos que para tal efecto señale el Código Financiero para el Estado.
 
-CAPÍTULO VI DE LA VIGILANCIA Y REGISTRO DE LAS OPERACIONES DE FINANCIAMIENTO Artículo 423. Es responsabilidad de la Tesorería la vigilancia del cumplimiento de las obligaciones asumidas por el Municipio al contratar operaciones de financiamiento, y de las entidades a que se refieren las fracciones II a IV del artículo 398 de este Código, en el caso de que el Municipio actúe como su garante.
+#### CAPÍTULO VI · DE LA VIGILANCIA Y REGISTRO DE LAS OPERACIONES DE FINANCIAMIENTO
+
+###### Artículo 423.
+
+Es responsabilidad de la Tesorería la vigilancia del cumplimiento de las obligaciones asumidas por el Municipio al contratar operaciones de financiamiento, y de las entidades a que se refieren las fracciones II a IV del artículo 398 de este Código, en el caso de que el Municipio actúe como su garante.
 
 Para tal efecto, las dependencias del Ayuntamiento y, en su caso, las entidades referidas, deberán proporcionar información a la Tesorería en la forma y términos que le sean requeridos.
 
@@ -5223,7 +5246,11 @@ La inscripción en el Registro de Deuda Pública Municipal de las obligaciones a
 
 Las operaciones de crédito autorizadas, sólo podrán modificarse con los mismos requisitos y formalidades relativos a su autorización.
 
-CAPÍTULO VII DE LA AFECTACIÓN DE INGRESOS DERIVADOS DE LA COORDINACIÓN FISCAL Artículo 434. Las participaciones que corresponden al Municipio son inembargables, no pueden afectarse para fines específicos, ni estar sujetas a retención, salvo para el pago de obligaciones derivadas o contraídas, con apego a las disposiciones legales, por el Municipio o sus entidades, que hayan requerido de afectación en garantía de dichas participaciones.
+#### CAPÍTULO VII · DE LA AFECTACIÓN DE INGRESOS DERIVADOS DE LA COORDINACIÓN FISCAL
+
+###### Artículo 434.
+
+Las participaciones que corresponden al Municipio son inembargables, no pueden afectarse para fines específicos, ni estar sujetas a retención, salvo para el pago de obligaciones derivadas o contraídas, con apego a las disposiciones legales, por el Municipio o sus entidades, que hayan requerido de afectación en garantía de dichas participaciones.
 
 Las operaciones deberán estar debidamente inscritas en el registro de la Secretaría de Hacienda y Crédito Público, en el Registro Público de Deuda Municipal y en el Registro de Deuda Pública Estatal correspondiente, tratándose en este último de adeudos avalados por el Estado.
 
@@ -5677,7 +5704,7 @@ Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la
 
 Residencia del Poder Ejecutivo Estatal, a los diecisiete días del mes de mayo del año dos mil diecinueve.
 
-A T E N T A M E N T E Cuitláhuac García Jiménez Gobernador del Estado Rúbrica.
+ATENTAMENTE Cuitláhuac García Jiménez Gobernador del Estado Rúbrica.
 
 folio 568 N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMA AL PRESENTE CÓDIGO.
 

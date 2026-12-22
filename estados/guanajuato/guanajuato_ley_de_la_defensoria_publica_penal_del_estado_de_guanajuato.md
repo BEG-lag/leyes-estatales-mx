@@ -3,13 +3,14 @@ title: Ley de la Defensoría Pública Penal del Estado de Guanajuato
 slug: guanajuato_ley_de_la_defensoria_publica_penal_del_estado_de_guanajuato
 kind: ley
 jurisdiction: Guanajuato
-last_reform: '2016-06-01'
+last_reform: '2014-11-28'
 articles: 35
 source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/1382/Ley_de_la_Defensor_a_P_blica_Penal_del_Estado_de_Guanajuato_20141128.doc
 publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2014-11-28'
 ---
 
 # Ley de la Defensoría Pública Penal del Estado de Guanajuato
@@ -718,7 +719,7 @@ Garantía e impedimentos de la defensa
 
 Artículo Segundo. El contenido de los artículos 8 Bis y 17 Bis, entrarán en vigencia el 1 de junio de 2016.
 
-TRANSITORIOS DEL DECRETO
+**TRANSITORIOS DEL DECRETO**
 
 Inicio de vigencia
 

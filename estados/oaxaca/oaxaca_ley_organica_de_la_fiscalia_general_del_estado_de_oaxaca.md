@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-13'
 ---
 
 # Ley Orgánica de la Fiscalía General del Estado de Oaxaca
@@ -1824,7 +1825,7 @@ DÉCIMO SEXTO. Para efectos de lo previsto en el artículo 45, fracción I, inci
 
 N . d e l E .
 
-D E C R E T O S D E R E F O R M A D E L A L E Y D E L A F I S C A L Í A G E N E R A L D E L E S T A D O D E O A X A C A
+DECRETOS DE REFORMA DE LA LEY DE LA FISCALÍA GENERAL DEL ESTADO DE OAXACA
 
 DECRETO NÚMERO 755 APROBADO POR LA LXIII LEGISLATURA EL 8 DE NOVIEMBRE DEL 2017 PUBLICADO EN EL PERIÓDICO OFICIAL EXTRA DEL 24 DE ENERO DEL 2018
 

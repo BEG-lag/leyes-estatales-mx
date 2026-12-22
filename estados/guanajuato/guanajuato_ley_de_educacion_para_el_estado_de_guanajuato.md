@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-05-14'
 ---
 
 # Ley de Educación para el Estado de Guanajuato
@@ -3278,7 +3279,7 @@ A fin de que la autoridad que dictó la resolución adopte las medidas necesaria
 
 Procedimiento Administrativo Disciplinario
 
-La Secretaría de oficio o a petición de parte, podrá iniciar el procedimiento administrativo disciplinario en contra de las instituciones educativas particulares, y determinará, en su caso, la instauración del mismo en los términos, etapas y plazos previstos en el reglamento que para tal efecto se emita y demás disposiciones aplicables.
+La Secretaría de oficio o a petición de parte, podrá iniciar el procedimiento administrativo disciplinario en contra de las instituciones educativas particulares, y determinará, en su caso, la instauración del mismo en los términos, etapas y plazos previstos en el reglamento que para tal efecto se emita y demás disposiciones aplicables.
 
 Lo no previsto en el procedimiento administrativo disciplinario se atenderá conforme a lo establecido en el Código de Procedimiento y Justicia Administrativa para el Estado y los Municipios de Guanajuato.
 

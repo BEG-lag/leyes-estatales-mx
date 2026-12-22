@@ -8,11 +8,17 @@ articles: 27
 source: https://www.congresocdmx.gob.mx/archivo-932fa68f622e3e6d0ddb2e62c491876522325f30.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
+congress_last_reform: '2020-03-09'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley de Responsabilidad Social Mercantil de la Ciudad de México
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO ÚNICO · Del Objeto y Definiciones
 
 ###### Artículo 1.
 
@@ -68,9 +74,9 @@ Para todo lo no previsto por la presente Ley se aplicará de manera supletoria l
 
 Los plazos establecidos en la presente Ley se computarán en días hábiles.
 
-T Í T U L O S E G U N D O D E L A S A C C I O N E S P A R A L A R E S P O N S A B I L I D A D S O C I A L M E R C A N T I L
+### TÍTULO SEGUNDO · DE LAS ACCIONES PARA LA RESPONSABILIDAD SOCIAL MERCANTIL
 
-C a p í t u l o P r i m e r o D e l a P l a t a f o r m a D i g i t a l
+#### Capítulo Primero · De la Plataforma Digital
 
 ###### Artículo 6.
 
@@ -136,9 +142,9 @@ La cédula confiable será emitida por la Secretaría a través de la plataforma
 
 La plataforma digital se podrá vincular con los sistemas análogos a nivel federal, con la finalidad de que aquellas personas beneficiarias del padrón sean acreedoras de los beneficios que otorgue el sistema análogo, de conformidad con los términos y condiciones que al efecto se establezcan en los convenios de coordinación que celebren las autoridades federales y locales en la materia.
 
-T Í T U L O T E R C E R O D E L A C O O R D I N A C I Ó N I N S T I T U C I O N A L P A R A L A R E S P O N S A B I L I D A D S O C I A L M E R C A N T I L
+### TÍTULO TERCERO · DE LA COORDINACIÓN INSTITUCIONAL PARA LA RESPONSABILIDAD SOCIAL MERCANTIL
 
-C a p í t u l o Ú n i c o D e l a C o l a b o r a c i ó n I n s t i t u c i o n a l
+#### Capítulo Único · De la Colaboración Institucional
 
 ###### Artículo 20.
 
@@ -182,9 +188,9 @@ VI. Otorgar las facilidades de acceso al Padrón Único de Verificadores a la Ag
 
 VII. Las demás que le confieran la presente Ley y disposiciones jurídicas aplicables.
 
-T Í T U L O C U A R T O D E L O S I N C E N T I V O S
+### TÍTULO CUARTO · DE LOS INCENTIVOS
 
-C a p í t u l o Ú n i c o D e l o s B e n e f i c i o s p o r p e r t e n e c e r a l P a d r ó n
+#### Capítulo Único · De los Beneficios por pertenecer al Padrón
 
 ###### Artículo 23.
 
@@ -204,9 +210,9 @@ VI. Ser acreedoras a los beneficios que otorguen otros sistemas análogos al ám
 
 VII. Los demás que establezca la presente Ley u otras disposiciones o instrumentos jurídicos aplicables.
 
-T Í T U L O Q U I N T O D E L A S S A N C I O N E S
+### TÍTULO QUINTO · DE LAS SANCIONES
 
-C a p í t u l o Ú n i c o D e l P r o c e d i m i e n t o p o r I n c u m p l i m i e n t o
+#### Capítulo Único · Del Procedimiento por Incumplimiento
 
 ###### Artículo 24.
 
@@ -218,9 +224,9 @@ II. Quedarán sujetas de nueva cuenta al Programa Anual de Verificación Ordinar
 
 III. Las personas beneficiarias que se encuentren en este supuesto, no podrán volver a solicitar su ingreso al Padrón por un lapso de cinco años.
 
-T Í T U L O S E X T O D E L A S V I S I T A S D E V E R I F I C A C I Ó N
+### TÍTULO SEXTO · DE LAS VISITAS DE VERIFICACIÓN
 
-C a p í t u l o P r i m e r o D e l a V i s i t a d e V e r i f i c a c i ó n A l e a t o r i a
+#### Capítulo Primero · De la Visita de Verificación Aleatoria
 
 ###### Artículo 25.
 
@@ -234,7 +240,7 @@ III. La Secretaría, el Instituto y las Alcaldías, en el ámbito de sus atribuc
 
 IV. La Secretaría de la Contraloría General designará a las personas Contraloras Ciudadanas de la Red de Contralorías Ciudadanas para que vigilen, en el marco de su competencia, que la visita de verificación sea ejecutada de forma transparente, eficaz y eficiente.
 
-C a p í t u l o S e g u n d o D e l a V i s i t a d e V e r i f i c a c i ó n V o l u n t a r i a
+#### Capítulo Segundo · De la Visita de Verificación Voluntaria
 
 ###### Artículo 26.
 
@@ -246,17 +252,15 @@ El resultado de la visita de verificación no tendrá como consecuencia sanción
 
 En caso de que el resultado de la visita de verificación voluntaria determine la existencia de alguna irregularidad o incumplimiento, la autoridad verificadora deberá asesorar, acompañar y orientar en forma gratuita a las personas beneficiarias, a fin de que atiendan y subsanen las irregularidades detectadas en la visita.
 
-T Í T U L O S É P T I M O D E L O S D A T O S P E R S O N A L E S
+### TÍTULO SÉPTIMO · DE LOS DATOS PERSONALES
 
-C a p í t u l o Ú n i c o
-
-D e l S i s t e m a d e D a t o s P e r s o n a l e s y l a I n f o r m a c i ó n P ú b l i c a q u e o b r e e n l a P l a t a f o r m a D i g i t a l
+#### Capítulo Único · Del Sistema de Datos Personales y la Información Pública que obre en la Plataforma Digital
 
 ###### Artículo 27.
 
 La información que se capture en la plataforma digital, deberá sujetarse a lo establecido por la Ley de Transparencia, Acceso a la Información Pública y Rendición de Cuentas de la Ciudad de México, la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados de la Ciudad de México y demás normatividad aplicable.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO.- Publíquese el presente Decreto en la Gaceta Oficial de la Ciudad de México.
 

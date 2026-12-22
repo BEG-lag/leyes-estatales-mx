@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-07-08'
 ---
 
 # Ley para la Regularización de la Tenencia de la Tierra en el Estado de Guanajuato y sus Municipios

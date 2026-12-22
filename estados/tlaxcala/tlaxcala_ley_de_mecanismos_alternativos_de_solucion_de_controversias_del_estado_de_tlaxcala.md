@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-03-12'
 ---
 
 # Ley de Mecanismos Alternativos de Solución de Controversias del Estado de Tlaxcala
@@ -26,7 +27,7 @@ En todo lo no previsto por esta Ley, será aplicable de manera supletoria el Có
 
 Los Mecanismos Alternativos de Solución de Controversias previstos en la presente
 
-Ley, son aplicables por conducto de las Personas Facilitadoras en los ámbitos público o privado, así́ como por las Personas Abogadas Colaborativas certificadas por el Poder Judicial del Estado de Tlaxcala; podrán tramitarse de manera presencial en los Centros Públicos o Privados de Mecanismos Alternativos, o mediante el uso de Tecnologías de la Información y Comunicación, conforme a lo establecido en la presente Ley.
+Ley, son aplicables por conducto de las Personas Facilitadoras en los ámbitos público o privado, así como por las Personas Abogadas Colaborativas certificadas por el Poder Judicial del Estado de Tlaxcala; podrán tramitarse de manera presencial en los Centros Públicos o Privados de Mecanismos Alternativos, o mediante el uso de Tecnologías de la Información y Comunicación, conforme a lo establecido en la presente Ley.
 
 ###### Artículo 3.
 
@@ -50,7 +51,7 @@ I. Acciones Preventivas: A las obligaciones de dar, hacer o no hacer, solicitada
 
 II. Apoyo: Formas de asistir en el Procedimiento a las personas para facilitar su comprensión, ejercicio y manifestación de voluntad, derechos y obligaciones;
 
-III. Centro Estatal: Al Centro Estatal de Mecanismos Alternativos de Solución de Controversias, el cual es un órgano del Poder Judicial; con independencia técnica operativa y de gestión; el cual podrá́ contar con diversas sedes regionales al interior del Estado;
+III. Centro Estatal: Al Centro Estatal de Mecanismos Alternativos de Solución de Controversias, el cual es un órgano del Poder Judicial; con independencia técnica operativa y de gestión; el cual podrá contar con diversas sedes regionales al interior del Estado;
 
 IV. Centro Público de Mecanismos Alternativos de Solución de Controversias en materia de Justicia Administrativa: El Órgano especializado del Tribunal de Justicia Administrativa del Estado de Tlaxcala, facultado para el ejercicio de los Mecanismos Alternativos de Solución de Controversias, de conformidad con lo dispuesto en esta Ley y demás que resulten aplicables en sus respectivos ámbitos de competencia;
 
@@ -88,15 +89,15 @@ XX. Persona Facilitadora: A la persona física certificada, para el ejercicio p�
 
 XXI. Poder Judicial: Al Poder Judicial del Estado de Tlaxcala;
 
-XXII. Plataforma Nacional de Personas Facilitadoras: Al resguardo electrónico a cargo del Órgano de Administración Judicial Federal, que contiene los datos e información respecto del otorgamiento de certificación de las Personas Facilitadoras públicas y privadas en todo el territorio nacional, así́ como de las personas abogadas colaborativas;
+XXII. Plataforma Nacional de Personas Facilitadoras: Al resguardo electrónico a cargo del Órgano de Administración Judicial Federal, que contiene los datos e información respecto del otorgamiento de certificación de las Personas Facilitadoras públicas y privadas en todo el territorio nacional, así como de las personas abogadas colaborativas;
 
-XXIII. Procesos de Justicia Restaurativa: Al conjunto de sesiones, encuentros e intervenciones metodológicas, multidisciplinarias y especializadas enfocadas en gestionar el conflicto mediante el reconocimiento de su existencia y los daños que se generaron, así́ como la identificación de las necesidades de las partes, su momento de vida y sus mutuas responsabilidades, con la finalidad de adoptar y acordar el despliegue de conductas enfocadas en reparar los daños existentes y prevenir los futuros, bajo la expectativa de no repetición;
+XXIII. Procesos de Justicia Restaurativa: Al conjunto de sesiones, encuentros e intervenciones metodológicas, multidisciplinarias y especializadas enfocadas en gestionar el conflicto mediante el reconocimiento de su existencia y los daños que se generaron, así como la identificación de las necesidades de las partes, su momento de vida y sus mutuas responsabilidades, con la finalidad de adoptar y acordar el despliegue de conductas enfocadas en reparar los daños existentes y prevenir los futuros, bajo la expectativa de no repetición;
 
 XXIV. Procesos de Justicia Terapéutica: A las herramientas metodológicas e interdisciplinarias aplicadas en el abordaje y resolución de conflictos, mediante el acompañamiento, guía e interacción de agentes terapéuticos con las personas involucradas en el conflicto, ello con la finalidad de fomentar el bienestar físico, psicológico y emocional de las personas interesadas en la solución del conflicto;
 
 XXV. Registro de Convenios: Al resguardo del registro de los convenios, a cargo del Centro Estatal;
 
-XXVI. Registro de Personas Facilitadoras: Al resguardo electrónico de datos respecto del otorgamiento o modificación de la certificación de las Personas Facilitadoras públicas y privadas, así́ como de las personas abogadas colaborativas, a cargo del Centro Estatal de Justicia Alternativa;
+XXVI. Registro de Personas Facilitadoras: Al resguardo electrónico de datos respecto del otorgamiento o modificación de la certificación de las Personas Facilitadoras públicas y privadas, así como de las personas abogadas colaborativas, a cargo del Centro Estatal de Justicia Alternativa;
 
 XXVII. Sistemas en Línea: A los dispositivos electrónicos, programas informáticos, aplicaciones, herramientas tecnológicas, plataformas, protocolos, sistemas de justicia descentralizada, sistemas automatizados y demás tecnologías de la información y comunicación, utilizados para llevar a cabo la solución de controversias en línea;
 
@@ -118,13 +119,13 @@ II. Autonomía de la Voluntad: Es la libertad que voluntariamente detentan las p
 
 III. Buena Fe: Implica que las partes, en un procedimiento de Mecanismos Alternativos de Solución de Controversias, participen con probidad y honradez, libre de vicios, dolo, defectos y sin intención de engañar;
 
-IV. Confidencialidad: Implica que la información aportada, compartida o expuesta por las partes y que es de conocimiento de las Personas Facilitadoras, abogadas colaborativas y terceros que participen en los Mecanismos Alternativos de Solución de Controversias, no podrá́ ser divulgada, de conformidad con lo dispuesto en esta Ley y la legislación estatal en materia de protección de datos personales. Se exceptúa de este principio, la información que revele un delito que se esté́ cometiendo o cuya consumación sea inminente;
+IV. Confidencialidad: Implica que la información aportada, compartida o expuesta por las partes y que es de conocimiento de las Personas Facilitadoras, abogadas colaborativas y terceros que participen en los Mecanismos Alternativos de Solución de Controversias, no podrá ser divulgada, de conformidad con lo dispuesto en esta Ley y la legislación estatal en materia de protección de datos personales. Se exceptúa de este principio, la información que revele un delito que se esté cometiendo o cuya consumación sea inminente;
 
 V. Equidad: Las Personas Facilitadoras propiciaran la igualdad y equilibrio entre las partes en el procedimiento a fin de que los acuerdos alcanzados respeten derechos humanos, sean leales, proporcionales y equitativos;
 
 VI. Flexibilidad: Los Mecanismos Alternativos de Solución de Controversias se desarrollarán sin formalidades y trámites rígidos o excesivos para las partes;
 
-VII. Gratuidad: La tramitación de los Mecanismos Alternativos de Solución de Controversias en el ámbito público, es decir, en el Centro Estatal, deberá́ ser gratuitos, a fin de garantizar el acceso a la Justicia Alternativa efectiva. Salvo la tramitación hecha ante los Centros Privados, en cuyo caso sus honorarios no deberán ser excesivos o desproporcionales, ni se advierta en su cuantificación un daño o lesión;
+VII. Gratuidad: La tramitación de los Mecanismos Alternativos de Solución de Controversias en el ámbito público, es decir, en el Centro Estatal, deberá ser gratuitos, a fin de garantizar el acceso a la Justicia Alternativa efectiva. Salvo la tramitación hecha ante los Centros Privados, en cuyo caso sus honorarios no deberán ser excesivos o desproporcionales, ni se advierta en su cuantificación un daño o lesión;
 
 VIII. Honestidad: Las partes, las Personas Facilitadoras, la Abogada o Abogado colaborativo y terceros, deberán conducir su participación durante el Mecanismo Alternativo de Solución de Controversias con apego a la verdad, con profesionalismo respecto a las Personas Facilitadoras;
 
@@ -224,7 +225,7 @@ Tampoco podrán ser Notarios Públicos, ni Corredores Públicos, salvo que tenga
 
 ###### Artículo 15.
 
-La Directora o el Director tendrá́ las facultades siguientes:
+La Directora o el Director tendrá las facultades siguientes:
 
 I. Asumir la dirección técnica y administrativa del Centro Estatal;
 
@@ -238,7 +239,7 @@ V. Revisar y supervisar que los Convenios celebrados por las Personas Facilitado
 
 VI. Realizar la asignación y control en forma equitativa y distributiva de las cargas de trabajo de las Personas Facilitadoras a su cargo, adscritas al Centro Estatal;
 
-VII. Coadyuvar con la instancia competente del Consejo Nacional y con el Comité de Certificación en Mecanismos Alternativos de Solución de Controversias del Poder Judicial, en las evaluaciones de Personas Facilitadoras, así́ como los actos necesarios para el procedimiento de certificación, de conformidad con los Lineamientos que al efecto expida el Consejo Nacional;
+VII. Coadyuvar con la instancia competente del Consejo Nacional y con el Comité de Certificación en Mecanismos Alternativos de Solución de Controversias del Poder Judicial, en las evaluaciones de Personas Facilitadoras, así como los actos necesarios para el procedimiento de certificación, de conformidad con los Lineamientos que al efecto expida el Consejo Nacional;
 
 VIII. Coordinarse con el Comité de Certificación, en la aplicación de exámenes, en los concursos de oposición para seleccionar a las Personas Facilitadoras en los términos de los Lineamientos que para tal efecto emita el Consejo Nacional;
 
@@ -250,7 +251,7 @@ XI. Evaluar y supervisar el desempeño de las personas servidoras públicas adsc
 
 XII. Autorizar, evaluar y supervisar el desempeño de los Centros Privados, de conformidad con la normatividad aplicable;
 
-XIII. Remitir al Registro de Personas Facilitadoras, en un plazo no mayor a quince días hábiles, contados a partir de la expedición de la certificación, la información de las Personas Facilitadoras para su inscripción; así́ como remitir cualquier modificación al respecto;
+XIII. Remitir al Registro de Personas Facilitadoras, en un plazo no mayor a quince días hábiles, contados a partir de la expedición de la certificación, la información de las Personas Facilitadoras para su inscripción; así como remitir cualquier modificación al respecto;
 
 XIV. Dar aviso a la Plataforma Nacional de Personas Facilitadoras, de las sanciones impuestas para su inscripción en el mismo;
 
@@ -292,7 +293,7 @@ V. Las demás que establezca la presente Ley, su Reglamento y demás disposicion
 
 ###### Artículo 18.
 
-Para garantizar la agilidad de los Mecanismos Alternativos de Solución de Controversias, la Directora o el Director podrá́ formular a las Personas Facilitadoras requerimientos mediante el uso de tecnologías de la información y comunicación o sistemas en línea.
+Para garantizar la agilidad de los Mecanismos Alternativos de Solución de Controversias, la Directora o el Director podrá formular a las Personas Facilitadoras requerimientos mediante el uso de tecnologías de la información y comunicación o sistemas en línea.
 
 ###### Artículo 19.
 
@@ -326,11 +327,11 @@ VI. Remitir en el plazo establecido los Convenios al Centro Estatal para su regi
 
 VII. Vigilar que durante la tramitación y desahogo de los procesos de Mecanismos Alternativos de Solución de Controversias en los que intervengan no se afecten derechos humanos, derechos irrenunciables de las partes, de terceros y disposiciones de orden público;
 
-VIII. Contar con certificación vigente expedida por el Poder Judicial, misma que deberá́ actualizarse en términos de la normatividad aplicable;
+VIII. Contar con certificación vigente expedida por el Poder Judicial, misma que deberá actualizarse en términos de la normatividad aplicable;
 
-IX. Capacitarse continuamente, lo cual deberá́ ser comprobable en términos de los Lineamientos que expida el Consejo Nacional y el Consejo;
+IX. Capacitarse continuamente, lo cual deberá ser comprobable en términos de los Lineamientos que expida el Consejo Nacional y el Consejo;
 
-X. Informar a las partes, desde el inicio del proceso de Mecanismo Alternativo de Solución de Controversias a su cargo, de la naturaleza y objeto del trámite de éstos, así́ como el alcance jurídico del Convenio al que podrían llegar, explicando con claridad las consecuencias de su eventual incumplimiento;
+X. Informar a las partes, desde el inicio del proceso de Mecanismo Alternativo de Solución de Controversias a su cargo, de la naturaleza y objeto del trámite de éstos, así como el alcance jurídico del Convenio al que podrían llegar, explicando con claridad las consecuencias de su eventual incumplimiento;
 
 XI. Redactar y suscribir los Convenios a los que hayan llegado las partes a través de los procesos de Mecanismos Alternativos de Solución de Controversias;
 
@@ -370,7 +371,7 @@ Las Personas Facilitadoras podrán auxiliarse de otras Personas Facilitadoras Ce
 
 ###### Artículo 26.
 
-Las Personas Facilitadoras y demás partes, deberán mantener la confidencialidad de la información que involucre el trámite de los Mecanismos Alternativos de Solución de Controversias en los que participen. Cualquier contravención será́ sancionada en los términos previstos en esta Ley y demás ordenamientos que resulten aplicables.
+Las Personas Facilitadoras y demás partes, deberán mantener la confidencialidad de la información que involucre el trámite de los Mecanismos Alternativos de Solución de Controversias en los que participen. Cualquier contravención será sancionada en los términos previstos en esta Ley y demás ordenamientos que resulten aplicables.
 
 ###### Artículo 27.
 
@@ -448,7 +449,7 @@ IV. Acreditar la capacitación y aprobar las evaluaciones que al efecto determin
 
 V. Cualquier otra disposición que se establezca en los Lineamientos y demás normativa jurídica aplicable.
 
-Lo dispuesto para las Personas Facilitadoras será́ aplicable a las personas Abogadas o Abogados Colaborativos que participen en los Mecanismos Alternativos de Solución de Controversias.
+Lo dispuesto para las Personas Facilitadoras será aplicable a las personas Abogadas o Abogados Colaborativos que participen en los Mecanismos Alternativos de Solución de Controversias.
 
 ###### Artículo 32.
 
@@ -456,7 +457,7 @@ Las certificaciones otorgadas por el Centro Estatal a las Personas Facilitadoras
 
 ###### Artículo 33.
 
-La vigencia de la certificación tendrá́ una duración de cinco años sin perjuicio de la revisión periódica que establezca el Poder Judicial, de conformidad con la Ley General y los Lineamientos emitidos por el Consejo Nacional.
+La vigencia de la certificación tendrá una duración de cinco años sin perjuicio de la revisión periódica que establezca el Poder Judicial, de conformidad con la Ley General y los Lineamientos emitidos por el Consejo Nacional.
 
 En caso de que haya concluido la vigencia de la certificación expedida a una Persona Facilitadora y no se emita la convocatoria para la renovación o recertificación en los términos de esta Ley y demás disposiciones jurídicas aplicables, la certificación continuará vigente hasta en tanto se lleven a cabo los actos y procedimientos dispuestos para tal fin.
 
@@ -466,15 +467,15 @@ Las Personas Facilitadoras de otras entidades federativas podrán actuar en tér
 
 ###### Artículo 35.
 
-La capacitación de las personas que aspiren a obtener la certificación como Facilitadoras Públicas o Privadas, en ningún caso podrá́ ser menor de ciento veinte horas.
+La capacitación de las personas que aspiren a obtener la certificación como Facilitadoras Públicas o Privadas, en ningún caso podrá ser menor de ciento veinte horas.
 
 La Persona Facilitadora pública o privada, para efectos de especialización, acreditará las horas que para tal efecto estipulen los Lineamientos.
 
-En caso de que la Persona Facilitadora pretenda implementar, dirigir o participar en Procesos de Justicia Restaurativa, además de la capacitación señalada en los párrafos que anteceden, deberá́ contar con sesenta horas más, de capacitación especializada en Procesos Restaurativos.
+En caso de que la Persona Facilitadora pretenda implementar, dirigir o participar en Procesos de Justicia Restaurativa, además de la capacitación señalada en los párrafos que anteceden, deberá contar con sesenta horas más, de capacitación especializada en Procesos Restaurativos.
 
 ###### Artículo 36.
 
-El Consejo, mediante acuerdo, podrá́ solicitar que la Persona Facilitadora Privada, que haya obtenido una certificación, presente una garantía al inicio de sus funciones.
+El Consejo, mediante acuerdo, podrá solicitar que la Persona Facilitadora Privada, que haya obtenido una certificación, presente una garantía al inicio de sus funciones.
 
 El monto de la garantía será determinado por el Consejo y podrá otorgarse mediante billete de depósito, fianza, prenda, hipoteca o cualquier otra garantía legalmente constituida, designándose como beneficiario al Poder Judicial.
 
@@ -574,7 +575,7 @@ VI. Las demás previstas por esta Ley y demás disposiciones jurídicas aplicabl
 
 ###### Artículo 45.
 
-En atención al principio de autonomía progresiva, las NNA podrán emitir su opinión y que ésta se tome en cuenta, e intervenir en los Mecanismos Alternativos de Solución de Controversias y en los Procesos de Justicia Restaurativa, siempre que sea en su mejor interés, no implique la vulneración de sus derechos, que así́ sea su voluntad, que su intervención se lleve a cabo con el auxilio de una persona especializada en derechos de la niñez. Asimismo, podrán estar acompañadas de una persona de su confianza.
+En atención al principio de autonomía progresiva, las NNA podrán emitir su opinión y que ésta se tome en cuenta, e intervenir en los Mecanismos Alternativos de Solución de Controversias y en los Procesos de Justicia Restaurativa, siempre que sea en su mejor interés, no implique la vulneración de sus derechos, que así sea su voluntad, que su intervención se lleve a cabo con el auxilio de una persona especializada en derechos de la niñez. Asimismo, podrán estar acompañadas de una persona de su confianza.
 
 ##### Sección Segunda · De los Deberes
 
@@ -604,11 +605,11 @@ Alternativos de Solución de Controversias
 
 ###### Artículo 47.
 
-Cualquier persona podrá́ solicitar la atención y acceso al trámite de los Mecanismos Alternativos de Solución de Controversias de manera verbal, escrita o en línea ante el Centro Estatal, los Centros Públicos Regionales y/o los Centros Privados. En los Centros Privados, se estará́ a los honorarios que las Personas Facilitadoras privadas acuerden con las partes, sin que resulten excesivos o desproporcionales, ni se advierta en su cuantificación un daño o lesión, de las solicitudes de atención deberá́ quedar registro físico o electrónico.
+Cualquier persona podrá solicitar la atención y acceso al trámite de los Mecanismos Alternativos de Solución de Controversias de manera verbal, escrita o en línea ante el Centro Estatal, los Centros Públicos Regionales y/o los Centros Privados. En los Centros Privados, se estará a los honorarios que las Personas Facilitadoras privadas acuerden con las partes, sin que resulten excesivos o desproporcionales, ni se advierta en su cuantificación un daño o lesión, de las solicitudes de atención deberá quedar registro físico o electrónico.
 
 ###### Artículo 48.
 
-Para el caso de las personas morales, la solicitud del procedimiento podrá́ realizarse por medio de su representante o apoderado legal con facultades para convenir, de conformidad con lo establecido por las leyes que resulten aplicables.
+Para el caso de las personas morales, la solicitud del procedimiento podrá realizarse por medio de su representante o apoderado legal con facultades para convenir, de conformidad con lo establecido por las leyes que resulten aplicables.
 
 ###### Artículo 49.
 
@@ -652,7 +653,7 @@ La tramitación de los Mecanismos Alternativos de Solución de Controversias que
 
 ###### Artículo 52.
 
-La autoridad jurisdiccional deberá́ informar a las partes la posibilidad y el derecho que tienen en cualquier momento, hasta antes del dictado de la sentencia o resolución que ponga fin al procedimiento, de acudir al Centro Estatal o Regional correspondiente, para resolver su conflicto, mediante la celebración de un Convenio. También deberá informar a las partes la posibilidad y el derecho que tienen a acudir ante el Centro Estatal o Regional correspondiente, para convenir la forma de ejecución de la sentencia o resolución.
+La autoridad jurisdiccional deberá informar a las partes la posibilidad y el derecho que tienen en cualquier momento, hasta antes del dictado de la sentencia o resolución que ponga fin al procedimiento, de acudir al Centro Estatal o Regional correspondiente, para resolver su conflicto, mediante la celebración de un Convenio. También deberá informar a las partes la posibilidad y el derecho que tienen a acudir ante el Centro Estatal o Regional correspondiente, para convenir la forma de ejecución de la sentencia o resolución.
 
 En los casos que la solicitud de trámite de Mecanismos Alternativos de Solución de Controversias emane de un procedimiento jurisdiccional, el facilitador público podrá solicitar al Juez de origen el expediente respectivo.
 
@@ -662,25 +663,25 @@ La suspensión otorgada por la Autoridad Jurisdiccional durante el trámite de l
 
 ###### Artículo 53.
 
-Recibida la solicitud, la Persona Facilitadora deberá́ examinar la controversia y determinar si es susceptible de ser tramitada a través de los Mecanismos Alternativos de Solución de Controversias.
+Recibida la solicitud, la Persona Facilitadora deberá examinar la controversia y determinar si es susceptible de ser tramitada a través de los Mecanismos Alternativos de Solución de Controversias.
 
 En el supuesto de no ser susceptible de admisión a trámite, la Persona Facilitadora se lo comunicará a la persona solicitante, dentro de los tres días hábiles siguientes.
 
 ###### Artículo 54.
 
-Una vez admitida la solicitud, dará́ inicio el trámite del Mecanismo Alternativo de Solución de Controversias que corresponda, procediendo a la apertura del expediente respectivo.
+Una vez admitida la solicitud, dará inicio el trámite del Mecanismo Alternativo de Solución de Controversias que corresponda, procediendo a la apertura del expediente respectivo.
 
 ###### Artículo 55.
 
-La Persona Facilitadora a la que corresponda conocer del asunto en el Centro Estatal, el Centro Público Regional o el Centro Privado, invitará a las partes, dentro del plazo máximo de cinco días hábiles siguientes a la fecha de apertura del expediente, a participar en el procedimiento de mecanismos alternativos de que se trate. La invitación podrá́ hacerse personalmente o por medios electrónicos.
+La Persona Facilitadora a la que corresponda conocer del asunto en el Centro Estatal, el Centro Público Regional o el Centro Privado, invitará a las partes, dentro del plazo máximo de cinco días hábiles siguientes a la fecha de apertura del expediente, a participar en el procedimiento de mecanismos alternativos de que se trate. La invitación podrá hacerse personalmente o por medios electrónicos.
 
 ###### Artículo 56.
 
-Las Personas Facilitadoras podrán llevar a cabo reuniones con las partes, conjunta o separadamente, cuando las características del asunto así́ lo requieran. En caso de que las reuniones se lleven a cabo en forma separada, las partes tendrán conocimiento de las mismas, más no de su contenido y ambas tendrán, si lo solicitan, las mismas oportunidades de reunirse separadamente.
+Las Personas Facilitadoras podrán llevar a cabo reuniones con las partes, conjunta o separadamente, cuando las características del asunto así lo requieran. En caso de que las reuniones se lleven a cabo en forma separada, las partes tendrán conocimiento de las mismas, más no de su contenido y ambas tendrán, si lo solicitan, las mismas oportunidades de reunirse separadamente.
 
 ###### Artículo 57.
 
-La invitación a una sesión de Mecanismos Alternativos de Solución de Controversias, deberá́ contener al menos lo siguiente:
+La invitación a una sesión de Mecanismos Alternativos de Solución de Controversias, deberá contener al menos lo siguiente:
 
 I. Nombre de las partes y, en su caso, domicilio o dirección electrónica de la persona invitada;
 
@@ -702,13 +703,13 @@ Las sesiones deberán realizarse con presencia de las partes, personalmente o po
 
 ###### Artículo 60.
 
-La asistencia técnica, jurídica o de cualquier especialidad, de la que se hagan acompañar las partes, deberá́ llevarse a cabo fuera de la sesión de los Mecanismos Alternativos de Solución de Controversias.
+La asistencia técnica, jurídica o de cualquier especialidad, de la que se hagan acompañar las partes, deberá llevarse a cabo fuera de la sesión de los Mecanismos Alternativos de Solución de Controversias.
 
 ###### Artículo 61.
 
-Cualquiera de las partes o la Persona Facilitadora, podrá́ solicitar un receso de la sesión, para efectos de consulta o asesoría.
+Cualquiera de las partes o la Persona Facilitadora, podrá solicitar un receso de la sesión, para efectos de consulta o asesoría.
 
-En los casos de fuerza mayor y por acuerdo de las partes, la Persona Facilitadora podrá́ diferir la sesión las veces que sean necesarias, sin que exceda el plazo establecido en el artículo 51 de la presente Ley.
+En los casos de fuerza mayor y por acuerdo de las partes, la Persona Facilitadora podrá diferir la sesión las veces que sean necesarias, sin que exceda el plazo establecido en el artículo 51 de la presente Ley.
 
 ###### Artículo 62.
 
@@ -744,7 +745,7 @@ La suspensión otorgada por la autoridad jurisdiccional durante el trámite de l
 
 ###### Artículo 65.
 
-La solución de controversias en línea se regirá́ por lo dispuesto en el presente Capítulo. Las partes se someterán a la plataforma que para tal caso implemente el Consejo.
+La solución de controversias en línea se regirá por lo dispuesto en el presente Capítulo. Las partes se someterán a la plataforma que para tal caso implemente el Consejo.
 
 ###### Artículo 66.
 
@@ -776,7 +777,7 @@ Las partes deberán señalar específicamente la modalidad del sistema en línea
 
 ###### Artículo 69.
 
-Para iniciar la solución de controversias en línea deberá́ atenderse a lo pactado por las partes, en los lineamientos que se expidan para tal efecto, así́ como a lo previsto en esta Ley.
+Para iniciar la solución de controversias en línea deberá atenderse a lo pactado por las partes, en los lineamientos que se expidan para tal efecto, así como a lo previsto en esta Ley.
 
 El procedimiento podrá continuarse, si así lo determinan las partes, en línea, presencial o mixta.
 
@@ -800,17 +801,17 @@ VI. Ser informados si se utilizará de alguna forma sistemas automatizados o sis
 
 Además de las señaladas en esta Ley, son obligaciones de las Personas Facilitadoras, administradoras y proveedoras del Sistema en Línea, en el ámbito de sus respectivas actividades, las siguientes:
 
-I. Dar a conocer a las partes, en forma detallada, los lineamientos y demás reglas de operación y funcionamiento de los Sistemas en Línea, así́ como los requerimientos técnicos que las partes deban cumplir para participar en los mismos;
+I. Dar a conocer a las partes, en forma detallada, los lineamientos y demás reglas de operación y funcionamiento de los Sistemas en Línea, así como los requerimientos técnicos que las partes deban cumplir para participar en los mismos;
 
 II. Asistir y orientar a las partes en el uso de los Sistemas en Línea;
 
 III. Contar con la infraestructura, capacitación y requerimientos técnicos necesarios para llevar a cabo los Sistemas en Línea;
 
-IV. Garantizar la seguridad de la información de los Sistemas en Línea, así́ como de los datos personales y la información que se comunique a través de ellos;
+IV. Garantizar la seguridad de la información de los Sistemas en Línea, así como de los datos personales y la información que se comunique a través de ellos;
 
 V. Resguardar de forma segura y confidencial las bitácoras o registros de grabaciones y demás comunicaciones, y
 
-VI. En caso de que no se garantice la comunicación debido a cierta falla en el sistema en línea, se deberá́ de reagendar la sesión, sin que esto implique responsabilidad para las partes.
+VI. En caso de que no se garantice la comunicación debido a cierta falla en el sistema en línea, se deberá de reagendar la sesión, sin que esto implique responsabilidad para las partes.
 
 ###### Artículo 72.
 
@@ -858,7 +859,7 @@ Controversias.
 
 ###### Artículo 76.
 
-Para el ejercicio de los procesos restaurativos se podrá́ contar con la participación de especialistas en disciplinas diversas, bajo la coordinación en todos los casos de las Personas Facilitadoras encargadas de los Mecanismos Alternativos de Solución de Controversias que corresponda, con la finalidad de fomentar el bienestar psicológico y emocional de las partes involucradas en el conflicto.
+Para el ejercicio de los procesos restaurativos se podrá contar con la participación de especialistas en disciplinas diversas, bajo la coordinación en todos los casos de las Personas Facilitadoras encargadas de los Mecanismos Alternativos de Solución de Controversias que corresponda, con la finalidad de fomentar el bienestar psicológico y emocional de las partes involucradas en el conflicto.
 
 ###### Artículo 77.
 
@@ -876,17 +877,17 @@ El Convenio deberá contener al menos los requisitos siguientes:
 
 I. Lugar y fecha de su celebración;
 
-II. Nombre, edad, nacionalidad, estado civil, profesión u oficio y domicilio de cada una de las partes. En caso de representante o apoderado legal, se hará́ constar la documentación con la que se haya acreditado dicho carácter;
+II. Nombre, edad, nacionalidad, estado civil, profesión u oficio y domicilio de cada una de las partes. En caso de representante o apoderado legal, se hará constar la documentación con la que se haya acreditado dicho carácter;
 
 III. Número de folio o identificador que corresponda;
 
 IV. En el caso de las personas morales, la documentación que acredite su legal existencia y representación;
 
-V. Las cláusulas que contengan las obligaciones de dar, hacer o no hacer a que se sujetarán las partes, así́ como la forma, tiempo y lugar de cumplimiento;
+V. Las cláusulas que contengan las obligaciones de dar, hacer o no hacer a que se sujetarán las partes, así como la forma, tiempo y lugar de cumplimiento;
 
 VI. Fecha y firma autógrafa, electrónica avanzada o huella digital de cada una de las partes de quien las representa. En caso de que una o más personas no sepan o no puedan firmar, sus huellas digitales sustituirán a las firmas y se acompañaran de copia simple o electrónica de la identificación oficial y el nombre de la persona o personas que hayan firmado a su nombre y ruego, y el sello del Centro respectivo;
 
-VII. En el caso de los Convenios que versen sobre derechos de NNA, además se deberá́ incorporar nombre y firma autógrafa o electrónica avanzada de la persona facultada por el Centro Estatal del que se trate para la validación del Convenio, en términos de lo previsto por esta Ley;
+VII. En el caso de los Convenios que versen sobre derechos de NNA, además se deberá incorporar nombre y firma autógrafa o electrónica avanzada de la persona facultada por el Centro Estatal del que se trate para la validación del Convenio, en términos de lo previsto por esta Ley;
 
 VIII. Los efectos del incumplimiento y las formas de obtener su cumplimiento en vía jurisdiccional;
 
@@ -902,7 +903,7 @@ Los Convenios firmados ante
 
 Persona Facilitadora que no ejerza la profesión en derecho, deberá estar acompañados de la firma de una persona licenciada en derecho o abogada con cédula profesional expedida por Autoridad facultada para ello, a efecto de que haga constar la revisión técnico jurídica del mismo.
 
-De las nulidades, negligencias, faltas o defectos de procedencia en torno a derechos y obligaciones acordadas por las partes en el Convenio respectivo, responderá́ la Persona Facilitadora, abogada o abogado colaborativo y la Persona Abogada o Abogado auxiliar conforme a las leyes aplicables.
+De las nulidades, negligencias, faltas o defectos de procedencia en torno a derechos y obligaciones acordadas por las partes en el Convenio respectivo, responderá la Persona Facilitadora, abogada o abogado colaborativo y la Persona Abogada o Abogado auxiliar conforme a las leyes aplicables.
 
 Lo anterior sin perjuicio de la revisión oficiosa que la Autoridad competente, realice ante el eventual incumplimiento o ejecución del
 
@@ -912,7 +913,7 @@ Convenio respectivo.
 
 Concluido el Mecanismo Alternativo de Solución de Controversias, la Persona
 
-Facilitadora deberá́ dejar constancia electrónica o escrita del Convenio en el expediente de conformidad con las leyes de archivos que corresponda y expedirá́ en copia certificada un tanto para cada una de las partes.
+Facilitadora deberá dejar constancia electrónica o escrita del Convenio en el expediente de conformidad con las leyes de archivos que corresponda y expedirá en copia certificada un tanto para cada una de las partes.
 
 ##### Sección Segunda · De los Efectos del Convenio
 
@@ -920,7 +921,7 @@ Facilitadora deberá́ dejar constancia electrónica o escrita del Convenio en e
 
 Los Convenios firmados por las partes y suscritos por las Personas Facilitadoras Privadas, en los que se involucren derechos de NNA, derechos de terceros, derechos de personas víctimas de violencia, deberán además ser presentados ante el Centro Estatal, para su revisión y validación, en los términos de esta Ley y demás que resulten aplicables.
 
-Para los efectos de validación prevista en el párrafo anterior, la Directora o el Director tendrá́ un plazo máximo de treinta días hábiles, contados a partir del día siguiente a su recepción para pronunciarse sobre la validación.
+Para los efectos de validación prevista en el párrafo anterior, la Directora o el Director tendrá un plazo máximo de treinta días hábiles, contados a partir del día siguiente a su recepción para pronunciarse sobre la validación.
 
 ###### Artículo 82.
 
@@ -928,15 +929,15 @@ Los Convenios firmados por las partes y suscritos por la Persona Facilitadora, q
 
 ###### Artículo 83.
 
-Cuando por la sola manifestación de la voluntad de las partes, en el Convenio se acuerde un acto que conforme a la Ley deba constar en escritura pública, los Convenios podrán ser anotados en el Registro Público de la Propiedad y del Comercio o su equivalente, de conformidad con las leyes aplicables. Los efectos de la anotación estarán limitados y quedarán sujetos al otorgamiento del instrumento acordado por las partes en el Convenio. La Persona Facilitadora por sí misma, no podrá́ hacer, ni ordenar ningún tipo de anotación, salvo autorización expresa de las partes así́ señalada en el Convenio.
+Cuando por la sola manifestación de la voluntad de las partes, en el Convenio se acuerde un acto que conforme a la Ley deba constar en escritura pública, los Convenios podrán ser anotados en el Registro Público de la Propiedad y del Comercio o su equivalente, de conformidad con las leyes aplicables. Los efectos de la anotación estarán limitados y quedarán sujetos al otorgamiento del instrumento acordado por las partes en el Convenio. La Persona Facilitadora por sí misma, no podrá hacer, ni ordenar ningún tipo de anotación, salvo autorización expresa de las partes así señalada en el Convenio.
 
-Tratándose de Convenios donde se contemplen obligaciones de transmisión, constitución y modificación de derechos reales o garantías sobre inmuebles, se deberá́ cumplir para su validez, con los requisitos de forma que establezca la legislación aplicable.
+Tratándose de Convenios donde se contemplen obligaciones de transmisión, constitución y modificación de derechos reales o garantías sobre inmuebles, se deberá cumplir para su validez, con los requisitos de forma que establezca la legislación aplicable.
 
 ###### Artículo 84.
 
 Una vez que las partes se den por satisfechas de las obligaciones de dar, hacer o no hacer pactadas en el Convenio, solicitarán a la Persona Facilitadora que informe al Registro Público de la Propiedad y de Comercio, o su equivalente, en los términos previstos por las leyes que resulten aplicables, la cancelación de las anotaciones que en su caso se hayan realizado. La anotación quedará cancelada con el otorgamiento de la escritura convenida o al cumplirse el plazo de caducidad de las inscripciones que señalen las leyes aplicables. Los derechos y costos de los trámites correspondientes correrán por cuenta de las partes.
 
-La anotación preventiva de los Convenios derivados de los Mecanismos Alternativos de Solución de Controversias, estará́ sujeta a caducidad, la cual no podrá́ exceder de tres años.
+La anotación preventiva de los Convenios derivados de los Mecanismos Alternativos de Solución de Controversias, estará sujeta a caducidad, la cual no podrá exceder de tres años.
 
 ###### Artículo 85.
 
@@ -952,11 +953,11 @@ En materia familiar, los Convenios podrán ser modificados cuando cambien las ci
 
 ###### Artículo 87.
 
-Si de la revisión a la que se refieren los artículos 78 y 83 de esta Ley, se advierte que dicho Convenio no cumple con algún requisito de Ley, se deberá́ prevenir a la Persona Facilitadora, para que en el plazo máximo de diez días hábiles lo subsane.
+Si de la revisión a la que se refieren los artículos 78 y 83 de esta Ley, se advierte que dicho Convenio no cumple con algún requisito de Ley, se deberá prevenir a la Persona Facilitadora, para que en el plazo máximo de diez días hábiles lo subsane.
 
-Transcurrido dicho plazo sin que se dé cumplimiento a lo anterior y sin que medie causa justificada, se prevendrá́ directamente a las partes para que se subsane directamente ante el Centro Público Regional o Centro Privado en el que se originó el Convenio.
+Transcurrido dicho plazo sin que se dé cumplimiento a lo anterior y sin que medie causa justificada, se prevendrá directamente a las partes para que se subsane directamente ante el Centro Público Regional o Centro Privado en el que se originó el Convenio.
 
-En caso de no atenderse la prevención, se tendrá́ por no presentado el Convenio, no se inscribirá́ en el Sistema de Convenios y en consecuencia no alcanzará el efecto de cosa juzgada.
+En caso de no atenderse la prevención, se tendrá por no presentado el Convenio, no se inscribirá en el Sistema de Convenios y en consecuencia no alcanzará el efecto de cosa juzgada.
 
 ###### Artículo 88.
 
@@ -978,7 +979,7 @@ Los Convenios registrados en el Estado de Tlaxcala, serán ejecutables por el Ju
 
 ###### Artículo 92.
 
-La Persona Facilitadora Pública o Privada, tendrá́ la obligación de monitorear e impulsar el cumplimiento de los acuerdos alcanzados por las partes en el mecanismo alternativo a través del área respectiva, y el seguimiento podrá́ consistir en:
+La Persona Facilitadora Pública o Privada, tendrá la obligación de monitorear e impulsar el cumplimiento de los acuerdos alcanzados por las partes en el mecanismo alternativo a través del área respectiva, y el seguimiento podrá consistir en:
 
 I. Realizar visitas de verificación;
 
@@ -996,21 +997,21 @@ Lo descrito en las fracciones de este artículo, se hará constar en el expedien
 
 ###### Artículo 93.
 
-El área encargada de dar seguimiento se comunicará periódicamente con las partes, de acuerdo con la naturaleza del caso, para verificar o facilitar el cumplimiento de las obligaciones contraídas. En caso de incumplimiento, el área encargada o la Persona Facilitadora podrá́ exhortar a las partes o citar a una reunión de revisión ante la Persona Facilitadora correspondiente.
+El área encargada de dar seguimiento se comunicará periódicamente con las partes, de acuerdo con la naturaleza del caso, para verificar o facilitar el cumplimiento de las obligaciones contraídas. En caso de incumplimiento, el área encargada o la Persona Facilitadora podrá exhortar a las partes o citar a una reunión de revisión ante la Persona Facilitadora correspondiente.
 
-La Persona Facilitadora y las partes revisarán los motivos por los que se ha producido el incumplimiento, así́ como su eventual justificación, y, en su caso, propondrán las modificaciones que deban realizarse, en cuanto resulten satisfactorias para todos, sin afectar sus derechos.
+La Persona Facilitadora y las partes revisarán los motivos por los que se ha producido el incumplimiento, así como su eventual justificación, y, en su caso, propondrán las modificaciones que deban realizarse, en cuanto resulten satisfactorias para todos, sin afectar sus derechos.
 
-En caso de considerar que no fuera pertinente una reunión de revisión o bien, si una vez llevada a cabo se concluyera que no podrá́ haber cumplimiento, o éste se torne imposible, la Persona Facilitadora dejará a salvo los derechos de las partes, para los efectos establecidos en el artículo 91 de esta Ley.
+En caso de considerar que no fuera pertinente una reunión de revisión o bien, si una vez llevada a cabo se concluyera que no podrá haber cumplimiento, o éste se torne imposible, la Persona Facilitadora dejará a salvo los derechos de las partes, para los efectos establecidos en el artículo 91 de esta Ley.
 
 #### Capítulo X · Del Registro de Convenios
 
 ###### Artículo 94.
 
-El Centro Estatal contará con un Registro de Convenios administrado por el personal que se designe, y contendrá́ la información relativa a los Convenios que al efecto se hayan suscrito por las Personas Facilitadoras Públicas y Privadas. La información del sistema podrá ser comunicada a los órganos jurisdiccionales cuando así lo requieran.
+El Centro Estatal contará con un Registro de Convenios administrado por el personal que se designe, y contendrá la información relativa a los Convenios que al efecto se hayan suscrito por las Personas Facilitadoras Públicas y Privadas. La información del sistema podrá ser comunicada a los órganos jurisdiccionales cuando así lo requieran.
 
 ###### Artículo 95.
 
-El Registro de Convenios deberá́ prever la inscripción del Convenio y el estado que guarda su última actuación, de conformidad con lo dispuesto por las leyes de transparencia y protección de datos personales.
+El Registro de Convenios deberá prever la inscripción del Convenio y el estado que guarda su última actuación, de conformidad con lo dispuesto por las leyes de transparencia y protección de datos personales.
 
 ###### Artículo 96.
 
@@ -1018,13 +1019,13 @@ La inscripción del Convenio en el Registro de Convenios, será efectiva una vez
 
 ###### Artículo 97.
 
-En los casos en que, transcurrido el plazo máximo de treinta días hábiles, los Convenios no fueren inscritos en el Registro de Convenios o devueltos para las rectificaciones que corresponda, la Persona Facilitadora podrá́ solicitar su inscripción directa.
+En los casos en que, transcurrido el plazo máximo de treinta días hábiles, los Convenios no fueren inscritos en el Registro de Convenios o devueltos para las rectificaciones que corresponda, la Persona Facilitadora podrá solicitar su inscripción directa.
 
 Ante dicha omisión, el titular del Centro Estatal dará vista al Consejo para que proceda de conformidad con la Ley General de Responsabilidades Administrativas y demás que resulten aplicables.
 
 ###### Artículo 98.
 
-La información que conste en el Registro de Convenios, así́ como en el Registro de Personas Facilitadoras, será́ tratada de conformidad con lo dispuesto en las leyes en materia de transparencia y protección de datos personales.
+La información que conste en el Registro de Convenios, así como en el Registro de Personas Facilitadoras, será tratada de conformidad con lo dispuesto en las leyes en materia de transparencia y protección de datos personales.
 
 #### Capítulo XI · Régimen de Responsabilidades y Sanciones
 
@@ -1032,9 +1033,9 @@ La información que conste en el Registro de Convenios, así́ como en el Regist
 
 La Directora o el Director, Subdirectora o Subdirector, las Personas Facilitadoras Públicas y Privadas Certificadas, Abogadas o Abogados Colaborativos y Abogadas o Abogados Auxiliares, estarán sujetas al sistema de responsabilidades y sanciones previsto en el presente Capítulo, la Ley General, a falta de estipulación al respecto, el Consejo emitirá en su caso los acuerdos generales para su regulación correspondiente.
 
-Sin perjuicio de lo anterior, la Directora o el Director, la Subdirectora o el Subdirector, la Coordinadora o el Coordinador Jurídico y las Personas Facilitadoras Públicas, quedarán sujetas a las sanciones que le imponga el Consejo, con base en las responsabilidades y sanciones previstas en la presente Ley, al régimen de responsabilidad de los servidores públicos previstos en la legislación de la materia, así́ como en la Ley Orgánica del Poder Judicial del Estado de Tlaxcala.
+Sin perjuicio de lo anterior, la Directora o el Director, la Subdirectora o el Subdirector, la Coordinadora o el Coordinador Jurídico y las Personas Facilitadoras Públicas, quedarán sujetas a las sanciones que le imponga el Consejo, con base en las responsabilidades y sanciones previstas en la presente Ley, al régimen de responsabilidad de los servidores públicos previstos en la legislación de la materia, así como en la Ley Orgánica del Poder Judicial del Estado de Tlaxcala.
 
-Asimismo, las Personas Facilitadoras Privadas, así́ como las Abogadas o Abogados auxiliares estarán sujetas a la Legislación Civil y Penal aplicable en materia de prestación de servicios profesionales.
+Asimismo, las Personas Facilitadoras Privadas, así como las Abogadas o Abogados auxiliares estarán sujetas a la Legislación Civil y Penal aplicable en materia de prestación de servicios profesionales.
 
 ###### Artículo 100.
 
@@ -1044,7 +1045,7 @@ Administrativas. Lo anterior sin perjuicio de las responsabilidades penales o ci
 
 ###### Artículo 101.
 
-El Consejo será́ el encargado de sustanciar el procedimiento administrativo, e impondrá las sanciones correspondientes a las Personas Facilitadoras Públicas o Privadas, sin perjuicio de las responsabilidades administrativas, civiles o penales que en su caso se determinen.
+El Consejo será el encargado de sustanciar el procedimiento administrativo, e impondrá las sanciones correspondientes a las Personas Facilitadoras Públicas o Privadas, sin perjuicio de las responsabilidades administrativas, civiles o penales que en su caso se determinen.
 
 ###### Artículo 102.
 

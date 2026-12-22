@@ -8,7 +8,7 @@ articles: 50
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20Marco%20de%20Informaci%C3%B3n%20P%C3%BAblica.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2012-06-02'
 ---

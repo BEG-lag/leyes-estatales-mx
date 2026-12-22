@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-05'
 ---
 
 # Ley de Fiscalización Superior y Rendición de Cuentas del Estado de Tlaxcala y sus Municipios
@@ -658,7 +659,7 @@ Una vez que el OFS valore las justificaciones, aclaraciones y demás informació
 
 *REFORMADO, P.O. 05 DE JUNIO DE 2026*
 
-En el año de elecciones para la renovación de los ayuntamientos de los municipios, el OFS emitirá los Resultados de Solventació n y notificará dentro del plazo de quince días naturales contados a partir de la fecha de recepción de las propuestas de solventació n a los entes fiscalizables correspondientes.
+En el año de elecciones para la renovación de los ayuntamientos de los municipios, el OFS emitirá los Resultados de Solventació n y notificará dentro del plazo de quince días naturales contados a partir de la fecha de recepción de las propuestas de solventació n a los entes fiscalizables correspondientes.
 
 *ADICIONADO, P.O. 05 DE JUNIO DE 2026*
 

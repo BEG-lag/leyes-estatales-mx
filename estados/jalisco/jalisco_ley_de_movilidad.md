@@ -10,8 +10,17 @@ articles: 430
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=160670&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-10'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2026-12-04'
+  gazette: Periódico Oficial «El Estado de Jalisco»
+  decree: 30217/LXIV/26
+  in_force: '2026-12-05'
+  articles:
+  - '5'
+  - '119'
+  - 376 Bis
 ---
 
 # Ley de Movilidad, Seguridad Vial y Transporte del Estado de Jalisco

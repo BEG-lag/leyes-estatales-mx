@@ -8,7 +8,7 @@ articles: 36
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20de%20Protecci%C3%B3n%20contra%20la%20Exposici%C3%B3n%20al%20Humo%20de%20Tabaco%20para%20el%20Estado%20de%20Jalisco-240223.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2022-07-16'
 ---
@@ -351,7 +351,7 @@ Secretario General de Gobierno
 
 (RÚBRICA)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28800/LXIII/22
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28800/LXIII/22**
 
 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2013-11-20'
 ---
 
 # Reglamento de Ordenamiento Ecológico Regional para el Estado de Tamaulipas
@@ -152,7 +153,7 @@ III. La formulación del estudio técnico con el que se sustentará la propuesta
 
 IV. El diseño, operación y actualización de la bitácora ambiental, en la que se registrará el progreso y desarrollo de las etapas que conforman el procedimiento de ordenamiento ecológico regional.
 
-###### Artículo 13.
+###### ARTÍCULO 13.
 
 1\. Los convenios de coordinación serán celebrados por el Poder Ejecutivo del Estado, a través de la Secretaría, con las instancias de las Administraciones Públicas Federal, Estatal y Municipales, interesadas en el proceso de ordenamiento ecológico materia del presente Reglamento.
 

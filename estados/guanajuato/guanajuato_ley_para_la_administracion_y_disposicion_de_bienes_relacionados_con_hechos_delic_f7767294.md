@@ -3,13 +3,14 @@ title: Ley para la Administración y disposición de bienes relacionados con hec
 slug: guanajuato_ley_para_la_administracion_y_disposicion_de_bienes_relacionados_con_hechos_delic_f7767294
 kind: ley
 jurisdiction: Guanajuato
-last_reform: '2016-06-01'
+last_reform: '2014-11-28'
 articles: 42
 source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/1245/20141128.doc
 publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2014-11-28'
 numbering_gaps:
   missing: 1
   duplicated: 0
@@ -563,7 +564,7 @@ Artículo Segundo. El Ejecutivo del Estado deberá realizar los ajustes en los r
 
 P.O. 28 DE NOVIEMBRE DE 2014.
 
-TRANSITORIOS DEL ARTÍCULO CUARTO DEL DECRETO.
+**TRANSITORIOS DEL ARTÍCULO CUARTO DEL DECRETO.**
 
 Inicio de vigencia
 
@@ -573,7 +574,7 @@ Administración y disposición de bienes no vinculan a procedimientos substancia
 
 Artículo Segundo. La administración y disposición de los bienes abandonados, asegurados, decomisados, embargados o que se hayan puesto a disposición de la autoridad por cualquier medio legal en virtud de un procedimiento penal o de extinción de dominio en el Estado, relacionados con procedimientos iniciados antes de la entrada en vigor del presente Decreto, o posteriores al mismo que se rijan por el Código de Procedimientos Penales para el Estado de Guanajuato y la Ley del Proceso Penal para el Estado de Guanajuato, se sujetarán a las disposiciones que mediante el mismo se modifican y las contenidas en la legislación procesal penal aplicable.
 
-TRANSITORIOS DEL DECRETO
+**TRANSITORIOS DEL DECRETO**
 
 Inicio de vigencia
 

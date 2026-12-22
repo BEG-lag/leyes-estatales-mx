@@ -3,13 +3,15 @@ title: Ley Para la Prevención Social de la Violencia y la Delincuencia, con Par
 slug: sonora_ley_para_la_prevencion_social_de_la_violencia_y_la_delincuencia_con_participacio_2e29d1a4
 kind: ley
 jurisdiction: Sonora
-last_reform: '2022-06-17'
+last_reform: '2022-06-06'
 articles: 65
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/RsS5s9MJtG3aw7rguHBcBjBQ3wQ0gaI.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2022-06-17'
 ---
 
 # Ley Para la Prevención Social de la Violencia y la Delincuencia, con Participación Ciudadana para el Estado de Sonora
@@ -712,7 +714,7 @@ A P E N D I C E
 
 LEY 82.- B. O. No. 45; sección II, de fecha 06 de junio de 2022.
 
-Í N D I C E
+ÍNDICE
 
 LEY PARA LA PREVENCIÓN SOCIAL DE LA VIOLENCIA Y LA DELINCUENCIA, CON PARTICIPACIÓN CIUDADANA PARA EL ESTADO DE SONORA 10
 

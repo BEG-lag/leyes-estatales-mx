@@ -3,7 +3,7 @@ title: Ley del Instituto Municipal de Pensiones
 slug: chihuahua_ley_del_instituto_municipal_de_pensiones
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2017-12-20'
+last_reform: '2023-06-21'
 articles: 105
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1130.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -996,7 +996,7 @@ Publicado en el Periódico Oficial del Estado No. 49 del 21 de junio de 2023
 
 ARTÍCULO ÚNICO.- Se REFORMAN los artículos 26 y 27; y se ADICIONAN a los artículos 4, la fracción XIII; 10 Bis; 24, un segundo párrafo; 25 Bis, 27 Bis, 34 Bis y 50 Bis; todos de la Ley del Instituto Municipal de Pensiones.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

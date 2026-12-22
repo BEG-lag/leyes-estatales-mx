@@ -3,13 +3,14 @@ title: Ley de Concesiones de Servicios e Infraestructura Pública para el Estado
 slug: chiapas_ley_de_concesiones_de_servicios_e_infraestructura_publica_para_el_estado_de_chiapas
 kind: ley
 jurisdiction: Chiapas
-last_reform: '2019-05-23'
+last_reform: '2018-05-23'
 articles: 57
 source: https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0024.pdf?v=NQ==
 publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2019-05-23'
 ---
 
 # Ley de Concesiones de Servicios e Infraestructura Pública para el Estado de Chiapas
@@ -708,7 +709,7 @@ MANUEL VELASCO COELLO, GOBERNADOR DEL ESTADO.- OSCAR EDUARDO RAMIREZ AGUILAR, SE
 
 (ÚLTIMA REFORMA PUBLICADA EN EL P. O. NUM 368-3ª. SECC. DE FECHA 23 DE MAYO 2018.)
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

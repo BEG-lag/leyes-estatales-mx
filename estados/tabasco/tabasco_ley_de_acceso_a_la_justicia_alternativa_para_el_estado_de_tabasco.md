@@ -8,11 +8,13 @@ articles: 48
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-de-Acceso-a-la-Justicia-Alternativa-para-el-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2013-10-01'
 numbering_gaps:
   missing: 1
   duplicated: 0
+audit_note: 'La Ley General de Mecanismos Alternativos de Solución de Controversias (DOF 26-01-2024) dio un año a los congresos locales para actualizar sus leyes; si no lo hicieron, la ley general se aplica de manera directa (transitorios Tercero y Cuarto). No se encontró una actualización de este texto posterior a esa fecha: confirma qué rige.'
 ---
 
 # Ley de Acceso a la Justicia Alternativa para el Estado de Tabasco
@@ -211,7 +213,7 @@ XIII. Las demás que establezca esta ley y cualquier otro ordenamiento aplicable
 
 Los Centros contarán con una plantilla de especialistas capacitados y formados en la conducción de los mecanismos alternativos de solución de controversias previstos en esta ley.
 
-ARTÍCUL0 16. Para el cumplimiento de sus funciones, los Centros contarán con las áreas especializadas que el servicio requiera. Su organización y funcionamiento deberán regularse por lo que disponga esta ley y su reglamento.
+ARTÍCULO 0 16. Para el cumplimiento de sus funciones, los Centros contarán con las áreas especializadas que el servicio requiera. Su organización y funcionamiento deberán regularse por lo que disponga esta ley y su reglamento.
 
 ###### ARTÍCULO 17.
 

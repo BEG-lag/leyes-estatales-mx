@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-07-06'
 ---
 
 # Ley para la Protección y Apoyo de las Madres Jefas de Familia del Estado de Jalisco
@@ -312,7 +313,7 @@ Víctor Manuel González Romero
 
 (rúbrica)
 
-ARTICULOS TRANSITORIOS DEL DECRETO 26261/LXI/17
+**ARTICULOS TRANSITORIOS DEL DECRETO 26261/LXI/17**
 
 PRIMERO. El presente decreto entrará en vigor a los ciento ochenta días siguientes de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -322,7 +323,7 @@ TERCERO. Se autoriza al titular del Poder Ejecutivo, para que por conducto de la
 
 CUARTO. Los apoyos derivados de la reforma del presente decreto estarán sujetos a la suficiencia presupuestal con que se cuente.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 26854/LXI/18
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 26854/LXI/18**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -332,7 +333,7 @@ TERCERO. El Ejecutivo del Estado deberá realizar las adecuaciones necesarias al
 
 CUARTO. El Presupuesto de Egresos del Estado de Jalisco del próximo año deberá tomar en cuenta el presente decreto.
 
-TRANSITORIO DEL DECRETO 28410/LXII/21
+**TRANSITORIO DEL DECRETO 28410/LXII/21**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

@@ -8,8 +8,9 @@ articles: 20
 source: https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/39.doc
 publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '1994-03-28'
 ---
 
 # Ley de Expropiacion por Causa de Utilidad Pública

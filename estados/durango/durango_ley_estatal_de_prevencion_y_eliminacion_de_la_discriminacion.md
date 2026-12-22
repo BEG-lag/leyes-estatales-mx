@@ -8,7 +8,7 @@ articles: 60
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20ESTATAL%20DE%20PREVENCION%20Y%20ELIMINACION%20DE%20LA%20DISCRIMINACION.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2024-03-24'
 ---
@@ -587,8 +587,6 @@ DIP. MARCO AURELIO ROSALES SARACCO, PRESIDENTE., DIP. RENÉ CARREÓN GÓMEZ, SEC
 
 DECRETO 447, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 51 BIS, DE FECHA 24 DE DICIEMBRE DE 2009.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 118, LXVI LEGISLATURA, PERIÓDICO OFICIAL 14 DE FECHA 16 DE FEBRERO DE 2014.
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 1, 2 y 10 de la Ley Estatal de Prevención y Eliminación de la Discriminación, para quedar en los siguientes términos:
@@ -605,13 +603,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. CARLOS MATUK LÓPEZ DE NAVA, PRESIDENTE; DIP. JULIO RAMÍREZ FERNÁNDEZ, SECRETARIO; DIP. FERNANDO BARRAGÁN GUTIÉRREZ, SECRETARIO. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 395, LXVI LEGISLATURA, PERIÓDICO OFICIAL 72 DE FECHA 6 DE SEPTIEMBRE DE 2015.
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 15, 26, 30, 33, 35, 38 y 49 se adiciona un artículo 27 Bis; y se deroga el artículo 44; todos de la Ley Estatal de Prevención y Eliminación de la Discriminación, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTICULO PRIMERO. El presente Decreto entrara en vigor al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -620,8 +616,6 @@ ARTICULO SEGUNDO. Se derogan todas las disposiciones legales que se opongan al c
 El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se publique, circule y observe. Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (18) dieciocho días del mes de Agosto del año (2015) dos mil quince.
 
 DIP. LUIS IVÁN GURROLA VEGA, PRESIDENTE; DIP. AGUSTÍN BERNARDO BONILLA SAUCEDO, SECRETARIO; DIP. ARTURO KAMPFNER DÍAZ, SECRETARIO.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 537, LXVI LEGISLATURA, PERIÓDICO OFICIAL No. 19 DE FECHA 6 DE MARZO DE 2016.
 
@@ -639,8 +633,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. ISRAEL SOTO PEÑA, PRESIDENTE; DIP. FELIPE MERAZ SILVA, SECRETARIO; DIP. MARCO AURELIO ROSALES SARACCO, SECRETARIO. RÚBRICAS
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 288, LXVII LEGISLATURA, PERIODICO OFICIAL No. 7 DE FECHA 7 DE DICIEMBRE DE 2017.
 
 ARTÍCULO ÚNICO.- Se adiciona un artículo 55 Bis a la Ley Estatal de Prevención y Eliminación de la Discriminación, para quedar como sigue:
@@ -654,8 +646,6 @@ SEGUNDO.- Se derogan todas las disposiciones que opongan al contenido del presen
 El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se publique, circule y observe.
 
 DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE; DIP. ROSA MARÍA TRIANA MARTÍNEZ, SECRETARIA; DIP. ELIA ESTRADA MACÍAS, SECRETARIA. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 46, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 42 EXTRAORDINARIO DE FECHA 25 DE DICIEMBRE DE 2018.
 
@@ -673,8 +663,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. JOSÉ ANTONIO OCHOA RODRÍGUEZ, PRESIDENTE; DIP. GABRIELA HERNÁNDEZ LÓPEZ, SECRETARIA; DIP. ELIA DEL CARMEN TOVAR VALERO, SECRETARIA. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 355, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 79 DE FECHA 1 DE OCTUBRE DE 2020.
 
 ÚNICO. Se reforma el primer párrafo del artículo 9 de la Ley Estatal de Prevención y Eliminación de la Discriminación.
@@ -690,8 +678,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (15) quince días del mes de septiembre del año (2020) dos mil veinte.
 
 DIP. RIGOBERTO QUIÑONEZ SAMANIEGO, PRESIDENTE; DIP. CLAUDIA JULIETA DOMÍNGUEZ ESPINOZA, SECRETARIA; DIP. JOSÉ LUIS ROCHA MEDINA, SECRETARIO. RÚBRICAS.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 547, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 48 BIS DE FECHA 17 DE JUNIO DE 2021.
 
@@ -709,8 +695,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTE; DIP. NANCI CAROLINA VÁSQUEZ LUNA, SECRETARIA; DIP. RAMÓN ROMÁN VÁZQUEZ, SECRETARIO. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 300, LXIX LEGISLATURA, PERIODICO OFICIAL No. 102 DE FECHA 22 DE DICIEMBRE DE 2022.
 
 Artículo Único. - Se reforman los artículos 6, 18, 27, 55, 55 Bis y 57 de la Ley Estatal de Prevención y Eliminación de la Discriminación.
@@ -727,8 +711,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 329, LXIX LEGISLATURA, PERIODICO OFICIAL No. 23 DE FECHA 19 DE MARZO DE 2023.
 
 Artículo Único. - Se reforma la fracción XXIX del artículo 18 de la Ley Estatal de Prevención y Eliminación de la Discriminación vigente en el Estado de Durango.
@@ -744,8 +726,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (28) veintiocho días del mes de febrero del año (2023) dos mil veintitrés.
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 558, LXIX LEGISLATURA, PERIODICO OFICIAL No. 24 DE FECHA 24 DE MARZO DE 2024.
 

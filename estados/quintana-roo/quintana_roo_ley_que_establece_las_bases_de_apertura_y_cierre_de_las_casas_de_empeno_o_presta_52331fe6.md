@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2010-04-26'
 ---
 
 # Ley que establece las Bases de Apertura y Cierre de las Casas de Empeño o Préstamo en el Estado de Quintana Roo
@@ -332,7 +333,7 @@ Diputado Presidente: Diputada Secretaria:
 
 M.V.Z. Froylan Sosa Flota. Lic. Maria Hadad Castillo.
 
-ARTICULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTICULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 263 DE LA XII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 26 DE ABRIL DE 2010.
 

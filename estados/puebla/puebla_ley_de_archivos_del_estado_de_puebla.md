@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-02-28'
 ---
 
 # Ley de Archivos del Estado de Puebla
@@ -1264,7 +1265,7 @@ Los Tribunales Estatales serán los competentes para sancionar los delitos estab
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE ARCHIVOS DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el miércoles 28 de febrero de 2024, Número 19, Tercera Sección, Tomo DLXXXVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE ARCHIVOS DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el miércoles 28 de febrero de 2024, Número 19, Tercera Sección, Tomo DLXXXVI).**
 
 PRIMERO. El presente ordenamiento entrará en vigor al día hábil siguiente de su publicación en el Periódico Oficial del Estado.
 

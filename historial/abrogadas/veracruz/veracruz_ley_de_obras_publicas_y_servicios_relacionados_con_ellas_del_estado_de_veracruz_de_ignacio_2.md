@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2020-02-04'
 audit_note: Ley de Obras Públicas y Servicios Relacionados con Ellas del Estado de Veracruz de Ignacio de la Llave (ABROGADA por el artículo segundo transitorio de la Ley d
 ---
 
@@ -1379,7 +1380,7 @@ Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la
 
 Residencia del Poder Ejecutivo Estatal, a los cinco días del mes de abril del año dos mil trece.
 
-A t e n t a m e n t e Sufragio efectivo. No reelección
+Atentamente Sufragio efectivo. No reelección
 
 Dr. Javier Duarte de Ochoa Gobernador del Estado Rúbrica.
 

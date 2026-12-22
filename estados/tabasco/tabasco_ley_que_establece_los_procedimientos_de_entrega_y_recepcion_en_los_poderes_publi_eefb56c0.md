@@ -8,8 +8,9 @@ articles: 46
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-que-establece-los-Procedimientos-de-Entrega-y-Recepcion-en-los-Poderes-P%C3%BAblicos-los-Ayuntami.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2016-03-22'
 ---
 
 # Ley que establece los Procedimientos de Entrega y Recepción en los Poderes Públicos, los Ayuntamientos y los Órganos Constitucionales Autónomos del Estado de Tabasco

@@ -8,11 +8,24 @@ articles: 34
 source: https://www.congresocdmx.gob.mx/archivo-8213619d91f2bbbadee1f95db7dd8b76647cc7c6.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2023-06-15'
+pending_reforms:
+- published: '2025-08-27'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-08-28'
+  articles:
+  - '5'
+  - '24'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 27-08-2025 que este texto no incluye.
 ---
 
 # Ley de Protección y Fomento al Empleo para la Ciudad de México
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES, FACULTADES Y OBLIGACIONES
+
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 1.
 
@@ -78,7 +91,7 @@ X. Secretaría de Administración y Finanzas.- A la Secretaría de Administraci�
 
 XI. Seguro: Al Seguro de Desempleo.
 
-C A P Í T U L O I I D E L A S F A C U L T A D E S Y O B L I G A C I O N E S
+#### CAPÍTULO II · DE LAS FACULTADES Y OBLIGACIONES
 
 ###### Artículo 5.
 
@@ -182,9 +195,9 @@ III. Dar publicidad de la demanda existente de puestos de trabajo, y
 
 IV. Las demás que le confiera esta Ley y su Reglamento.
 
-T Í T U L O S E G U N D O D E L S E G U R O D E D E S E M P L E O
+### TÍTULO SEGUNDO · DEL SEGURO DE DESEMPLEO
 
-C A P Í T U L O I D I S P O S I C I O N E S G E N E R A L E S
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 8.
 
@@ -198,7 +211,7 @@ Los Beneficiarios sólo pueden acceder al Seguro durante un plazo no mayor a sei
 
 El monto del Seguro ascenderá a 30 veces la Unidad de Cuenta de la Ciudad de México vigente y será entregado mensualmente al beneficiario.
 
-C A P Í T U L O I I D E L S E G U R O D E D E S E M P L E O
+#### CAPÍTULO II · DEL SEGURO DE DESEMPLEO
 
 ###### Artículo 10.
 
@@ -236,9 +249,7 @@ VI. Sean demandantes activas de empleo, y
 
 VII. Cumplan con el resto de los requisitos establecidos en esta Ley y demás disposiciones reglamentarias aplicables.
 
-C A P Í T U L O I I I
-
-D E L A S O B L I G A C I O N E S D E L A S E C R E T A R Í A , L O S B E N E F I C I A R I O S Y L A P E R S O N A T I T U L A R D E L A J E F A T U R A D E G O B I E R N O
+#### CAPÍTULO III · DE LAS OBLIGACIONES DE LA SECRETARÍA, LOS BENEFICIARIOS Y LA PERSONA TITULAR DE LA JEFATURA DE GOBIERNO
 
 ###### Artículo 12.
 
@@ -304,7 +315,7 @@ La persona titular de la Jefatura de Gobierno, deberá incluir en el Proyecto de
 
 *Reforma publicada en la GOCDMX el 27 de Octubre de 2022*
 
-C A P Í T U L O I V D I S P O S I C I O N E S C O M P L E M E N T A R I A S
+#### CAPÍTULO IV · DISPOSICIONES COMPLEMENTARIAS
 
 ###### Artículo 17.
 
@@ -314,9 +325,9 @@ Las reglas de operación fijarán la forma como se hará valer el Seguro, así c
 
 El beneficio del Seguro será entregado por la Secretaría, a través de una tarjeta de débito u otro mecanismo que se considere pertinente conforme a la Ley.
 
-T Í T U L O T E R C E R O D E L F O M E N T O A L E M P L E O
+### TÍTULO TERCERO · DEL FOMENTO AL EMPLEO
 
-C A P Í T U L O I D E L O S E S T Í M U L O S F I S C A L E S
+#### CAPÍTULO I · DE LOS ESTÍMULOS FISCALES
 
 ###### Artículo 19.
 
@@ -368,7 +379,7 @@ Fracción añadida y publicada en la GOCDMX el 15 de junio de 2023
 
 Las empresas beneficiadas por los estímulos fiscales, deberán hallarse al corriente en el cumplimiento de sus obligaciones tributarias, de conformidad con lo establecido en los ordenamientos jurídicos aplicables.
 
-C A P Í T U L O I I D E L C O N S E J O
+#### CAPÍTULO II · DEL CONSEJO
 
 ###### Artículo 26.
 
@@ -440,7 +451,7 @@ El Presidente del Consejo, convocará por lo menos tres veces al año, a los int
 
 Los titulares que conforman el Consejo podrán nombrar a un representante suplente de su área respectiva, con conocimientos en la materia de fomento y protección al empleo.
 
-C A P Í T U L O I I I D E L P A D R Ó N D E P E R S O N A S Q U E S O L I C I T E N E M P L E O
+#### CAPÍTULO III · DEL PADRÓN DE PERSONAS QUE SOLICITEN EMPLEO
 
 ###### Artículo 31.
 
@@ -462,9 +473,9 @@ La Secretaría deberá informar anualmente al Congreso de la Ciudad de México s
 
 *Reforma publicada en la GOCDMX el 27 de Octubre de 2022*
 
-T Í T U L O C U A R T O D E L R E C U R S O D E I N C O N F O R M I D A D
+### TÍTULO CUARTO · DEL RECURSO DE INCONFORMIDAD
 
-C A P Í T U L O Ú N I C O D E L R E C U R S O D E I N C O N F O R M I D A D
+#### CAPÍTULO ÚNICO · DEL RECURSO DE INCONFORMIDAD
 
 ###### Artículo 34.
 
@@ -486,7 +497,7 @@ SEXTO.- Sólo podrán ser beneficiarios del Seguro, aquellas personas que cumpla
 
 Recinto de la Asamblea Legislativa del Distrito Federal, a los veintiocho días del mes de agosto del año dos mil ocho.- POR LA MESA DIRECTIVA.- DIP. AGUSTÍN CARLOS CASTILLA MARROQUÍN, PRESIDENTE.- SECRETARIA, DIP. LETICIA QUEZADA CONTRERAS.- SECRETARIO, DIP. ALFREDO VINALAY MORA.- FIRMA. En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida aplicación y observancia, expido el presente decreto promulgatorio en la residencia oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los treinta días del mes de septiembre del año dos mil ocho.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ÁNGEL ÁVILA PÉREZ.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO, BENITO MIRÓN LINCE.-FIRMA.- LA SECRETARIA DE DESARROLLO ECONÓMICO, LAURA VELÁZQUEZ ALZÚA.-FIRMA.- EL SECRETARIO DE FINANZAS, MARIO MARTÍN DELGADO CARRILLO.-FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, MARTÍ BATRES GUADARRAMA.-FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal.
 
@@ -500,7 +511,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veinticinco días
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción 11, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 Y 67, fracción 11, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veintiocho días del mes de noviembre del año dos mil catorce.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, DR. MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- EL SECRETARIO DE GOBIERNO, HÉCTOR SERRANO CORTÉS.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, SALOMÓN CHERTORIVSKI WOLDENBERG.- FIRMA.- EL SECRETARIO DE FINANZAS, EDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES A LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL Y A LA LEY DE PROTECCIÓN Y FOMENTO AL EMPLEO PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 13 DE NOVIEMBRE DE 2015.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES A LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL Y A LA LEY DE PROTECCIÓN Y FOMENTO AL EMPLEO PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 13 DE NOVIEMBRE DE 2015.**
 
 PRIMERO.- Remítase al Jefe de Gobierno del Distrito Federal para su debida promulgación y publicación en la Gaceta Oficial del Distrito Federal y para su mayor difusión, en el Diario Oficial de la Federación.
 
@@ -512,7 +523,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los nueve días del m
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los trece días del mes de agosto del año dos mil quince.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, AMALIA DOLORES GARCÍA MEDINA.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, SALOMÓN CHERTORIVSKI WOLDENBERG.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN XVIII DEL ARTÍCULO 5, DE LA LEY DE PROTECCIÓN Y FOMENTO AL EMPLEO PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 14 DE FEBRERO DE 2020.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN XVIII DEL ARTÍCULO 5, DE LA LEY DE PROTECCIÓN Y FOMENTO AL EMPLEO PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 14 DE FEBRERO DE 2020.**
 
 ÚNICO. – El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -520,7 +531,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los trece días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los trece días del mes febrero del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, HAYDEÉ SOLEDAD ARAGÓN MARTÍNEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA EL ARTÍCULO 206 DEL CÓDIGO PENAL PARA EL DISTRITO FEDERAL. SE REFORMA EL ARTICULO 12 DE LA LEY PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN DE LA CIUDAD DE MÉXICO. SE MODIFICA LA FRACCIÓN I DEL ARTÍCULO 26 DE LA LEY DE CULTURA CÍVICA DE LA CIUDAD DE MÉXICO. SE MODIFICA EL PRIMER PÁRRAFO DEL ARTÍCULO 10, 65 Y 66 PÁRRAFO PRIMERO Y SE ADICIONA LA FRACCIÓN VIII BIS, AL APARTADO A, DEL ARTÍCULO 10, TODOS DE LA LEY DE ESTABLECIMIENTOS MERCANTILES PARA LA CIUDAD DE MÉXICO. SE MODIFICA EL PÁRRAFO PRIMERO DEL ARTÍCULO 7 Y SE LE ADICIONA LA FRACCIÓN I BIS AL ARTÍCULO 49, TODOS DE LA LEY DE RESPONSABILIDADES ADMINISTRATIVAS DE LA CIUDAD DE MÉXICO. SE MODIFICA EL PRIMER PÁRRAFO Y SE ADICIONA LA FRACCIÓN III BIS, AMBAS AL ARTÍCULO 5 DE LA LEY DE PROTECCIÓN Y FOMENTO AL EMPLEO DEL DISTRITO FEDERAL. Y SE ADICIONA LA FRACCIÓN XXXVIII BIS AL ARTÍCULO 9, LA FRACCIÓN VII AL ARTÍCULO 77, LA FRACCIÓN XI AL ARTÍCULO 86, LA FRACCIÓN XIX AL ARTÍCULO 129, Y SE MODIFICAN LAS FRACCIONES V Y VI DEL ARTÍCULO 77, LAS FRACCIONES IX Y X DEL ARTÍCULO 86, EL ARTÍCULO 117, LAS FRACCIONES XVII Y XVIII DEL ARTÍCULO 129, TODOS DE LA LEY DE EDUCACIÓN DE LA CIUDAD DE MÉXICO EL 15 DE JUNIO DE 2022 Primero. - Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA EL ARTÍCULO 206 DEL CÓDIGO PENAL PARA EL DISTRITO FEDERAL. SE REFORMA EL ARTICULO 12 DE LA LEY PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN DE LA CIUDAD DE MÉXICO. SE MODIFICA LA FRACCIÓN I DEL ARTÍCULO 26 DE LA LEY DE CULTURA CÍVICA DE LA CIUDAD DE MÉXICO. SE MODIFICA EL PRIMER PÁRRAFO DEL ARTÍCULO 10, 65 Y 66 PÁRRAFO PRIMERO Y SE ADICIONA LA FRACCIÓN VIII BIS, AL APARTADO A, DEL ARTÍCULO 10, TODOS DE LA LEY DE ESTABLECIMIENTOS MERCANTILES PARA LA CIUDAD DE MÉXICO. SE MODIFICA EL PÁRRAFO PRIMERO DEL ARTÍCULO 7 Y SE LE ADICIONA LA FRACCIÓN I BIS AL ARTÍCULO 49, TODOS DE LA LEY DE RESPONSABILIDADES ADMINISTRATIVAS DE LA CIUDAD DE MÉXICO. SE MODIFICA EL PRIMER PÁRRAFO Y SE ADICIONA LA FRACCIÓN III BIS, AMBAS AL ARTÍCULO 5 DE LA LEY DE PROTECCIÓN Y FOMENTO AL EMPLEO DEL DISTRITO FEDERAL. Y SE ADICIONA LA FRACCIÓN XXXVIII BIS AL ARTÍCULO 9, LA FRACCIÓN VII AL ARTÍCULO 77, LA FRACCIÓN XI AL ARTÍCULO 86, LA FRACCIÓN XIX AL ARTÍCULO 129, Y SE MODIFICAN LAS FRACCIONES V Y VI DEL ARTÍCULO 77, LAS FRACCIONES IX Y X DEL ARTÍCULO 86, EL ARTÍCULO 117, LAS FRACCIONES XVII Y XVIII DEL ARTÍCULO 129, TODOS DE LA LEY DE EDUCACIÓN DE LA CIUDAD DE MÉXICO EL 15 DE JUNIO DE 2022 Primero. - Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.**
 
 Segundo. - El presente Decreto entrará en vigor al día siguiente al de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -528,7 +539,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los nueve días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los catorce días del mes de junio del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- LA SECRETARIA DE CULTURA, CLAUDIA STELLA CURIEL DE ICAZA.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUIZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, CARLOS ALBERTO ULLOA PÉREZ.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID GÓMEZ SARACÍBAR.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, JESÚS ANTONIO ESTEVA MEDINA.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LAURA ITA ANDEHUI RUIZ MONDRAGÓN.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO, JOSÉ LUIS RODRÍGUEZ DÍAZ DE LEÓN.- FIRMA.- LA SECRETARIA DE TURISMO, REBECA OLIVIA SÁNCHEZ SANDÍN.- FIRMA.- EL CONSEJERO JURÍDICO, NÉSTOR VARGAS SOLANO.- FIRMA.-.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA LA DENOMINACIÓN DE LA LEY Y DEL CAPÍTULO TERCERO DEL TÍTULO SEGUNDO; SE REFORMAN LOS ARTÍCULOS 1, 3, 4, FRACCIONES I, II Y III, V, VI, VII, VIII, IX Y X; 5 FRACCIONES II, III, VI Y IX INCISO A); 6, 7, 8, 10 FRACCIONES II Y III; 11 FRACCIONES II Y V; 13, 15 FRACCIÓN VI; 16, 19, 20, 21, 24 FRACCION I; 26, 27 FRACCIÓN III; 28 FRACCIONES I, II, III, INCISOS A), B) Y C) Y ÚLTIMO PÁRRAFO; 31, 32, 33 Y 34; TODOS DE LA LEY DE PROTECCIÓN Y FOMENTO AL EMPLEO PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 27 DE OCTUBRE DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA LA DENOMINACIÓN DE LA LEY Y DEL CAPÍTULO TERCERO DEL TÍTULO SEGUNDO; SE REFORMAN LOS ARTÍCULOS 1, 3, 4, FRACCIONES I, II Y III, V, VI, VII, VIII, IX Y X; 5 FRACCIONES II, III, VI Y IX INCISO A); 6, 7, 8, 10 FRACCIONES II Y III; 11 FRACCIONES II Y V; 13, 15 FRACCIÓN VI; 16, 19, 20, 21, 24 FRACCION I; 26, 27 FRACCIÓN III; 28 FRACCIONES I, II, III, INCISOS A), B) Y C) Y ÚLTIMO PÁRRAFO; 31, 32, 33 Y 34; TODOS DE LA LEY DE PROTECCIÓN Y FOMENTO AL EMPLEO PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 27 DE OCTUBRE DE 2022.**
 
 PRIMERO.- Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -538,7 +549,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, los cuatro días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintiséis días del mes de octubre del año dos mil veintidós.-LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.- EL ENCARGADO DE DESPACHO DE LA SECRETARÍA DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO, JOSÉ LUIS RODRÍGUEZ DÍAZ DE LEÓN.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN VI BIS AL ARTÍCULO 4o, SE REFORMA LA FRACCIÓN IV, SE MODIFICAN LOS INCISOS C) Y D) Y SE ADICIONA UN INCISO E), A LA FRACCIÓN IX, SE ADICIONA UNA FRACCIÓN XXIII, TODOS DEL ARTÍCULO 5o; SE MODIFICA LA FRACCIÓN V Y SE ADICIONA UNA FRACCIÓN VI AL ARTÍCULO 24, TODOS DE LA LEY DE PROTECCIÓN Y FOMENTO AL EMPLEO PARA LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 15 DE JUNIO DE 2023. PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno, para su publicación en la Gaceta Oficial de la Ciudad de México.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN VI BIS AL ARTÍCULO 4o, SE REFORMA LA FRACCIÓN IV, SE MODIFICAN LOS INCISOS C) Y D) Y SE ADICIONA UN INCISO E), A LA FRACCIÓN IX, SE ADICIONA UNA FRACCIÓN XXIII, TODOS DEL ARTÍCULO 5o; SE MODIFICA LA FRACCIÓN V Y SE ADICIONA UNA FRACCIÓN VI AL ARTÍCULO 24, TODOS DE LA LEY DE PROTECCIÓN Y FOMENTO AL EMPLEO PARA LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 15 DE JUNIO DE 2023. PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno, para su publicación en la Gaceta Oficial de la Ciudad de México.**
 
 SEGUNDO. El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 

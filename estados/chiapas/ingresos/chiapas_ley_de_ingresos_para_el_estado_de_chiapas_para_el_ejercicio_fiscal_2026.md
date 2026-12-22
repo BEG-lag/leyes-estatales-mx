@@ -3,13 +3,15 @@ title: Ley de Ingresos para el Estado de Chiapas para el Ejercicio Fiscal 2026
 slug: chiapas_ley_de_ingresos_para_el_estado_de_chiapas_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Chiapas
-last_reform: '2026-01-01'
+last_reform: '2025-12-30'
 articles: 8
 source: https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0114.pdf?v=MjM=
 publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-30'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos para el Estado de Chiapas para el Ejercicio Fiscal 2026

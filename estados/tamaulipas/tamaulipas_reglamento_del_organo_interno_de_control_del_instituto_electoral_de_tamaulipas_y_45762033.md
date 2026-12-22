@@ -8,8 +8,12 @@ articles: 163
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Reglamentos/Reglamento%20del%20Organo%20interno%20ietam%20procedimientos%20de%20responsabilidad%20administrativa%202024_.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2024-04-10'
+pending_reforms:
+- published: '2025-09-16'
+  gazette: Periódico Oficial del Estado de Tamaulipas
 ---
 
 # Reglamento del Órgano Interno de Control del Instituto Electoral de Tamaulipas y del Procedimiento de Responsabilidad Administrativa

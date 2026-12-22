@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-09-23'
 ---
 
 # Ley Orgánica de la Comisión Estatal de Derechos Humanos
@@ -1208,7 +1209,7 @@ El Secretario General de Gobierno
 
 GONZALO GÓMEZ FLORES
 
-ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS, ADICIONES Y DEROGACIONES.
+**ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS, ADICIONES Y DEROGACIONES.**
 
 (Del Decreto No. 487, publicado en el P.O. No. 110, Primera Sección del 11 de Septiembre de 2020). NOTA: La reforma inherente a la presente Ley se encuentra contenida en el Artículo Sexto de contenido.
 

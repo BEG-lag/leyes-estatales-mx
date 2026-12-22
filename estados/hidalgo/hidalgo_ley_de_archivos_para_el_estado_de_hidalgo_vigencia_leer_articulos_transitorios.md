@@ -3,13 +3,14 @@ title: LEY DE ARCHIVOS PARA EL ESTADO DE HIDALGO. *Vigencia, leer artículos tra
 slug: hidalgo_ley_de_archivos_para_el_estado_de_hidalgo_vigencia_leer_articulos_transitorios
 kind: ley
 jurisdiction: Hidalgo
-last_reform: '2026-01-01'
+last_reform: '2025-01-28'
 articles: 114
 source: https://www.congreso-hidalgo.gob.mx/biblioteca_legislativa/leyes_cintillo/Ley%20de%20Archivos%20del%20Estado%20de%20Hidalgo.doc
 publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-01-28'
 ---
 
 # LEY DE ARCHIVOS PARA EL ESTADO DE HIDALGO. *Vigencia, leer artículos transitorios

@@ -4,14 +4,15 @@ slug: tamaulipas_reglamento_de_la_ley_de_ganaderia_para_el_estado_de_tamaulipas
 kind: reglamento
 jurisdiction: Tamaulipas
 last_reform: '2025-06-18'
-articles: 134
+articles: 135
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Reglamentos/Reglamento%20Interior%20de%20la%20Ley%20de%20Ganederia.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-06-18'
 numbering_gaps:
-  missing: 3
+  missing: 2
   duplicated: 0
 ---
 
@@ -593,7 +594,11 @@ Los corrales de acopio para exportación además de estar inscritos ante el SENA
 
 ###### Artículo 70.
 
-Los propietarios de los corrales de exportación deberán de informar mensualmente, vía correo electrónico los documentos firmados y sellados por el MVRA ante la Subsecretaría de Desarrollo Pecuario y Forestal, donde manifestara los movimientos efectuados del ganado. Artículo 71. El MVRA deberá entregar los identificadores SINIDA de los decesos en los corrales de acopio de exportación ante el inspector autorizado por la Secretaría.
+Los propietarios de los corrales de exportación deberán de informar mensualmente, vía correo electrónico los documentos firmados y sellados por el MVRA ante la Subsecretaría de Desarrollo Pecuario y Forestal, donde manifestara los movimientos efectuados del ganado.
+
+###### Artículo 71.
+
+El MVRA deberá entregar los identificadores SINIDA de los decesos en los corrales de acopio de exportación ante el inspector autorizado por la Secretaría.
 
 ###### Artículo 72.
 

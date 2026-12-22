@@ -3,13 +3,14 @@ title: Ley de Ingresos del Municipio de Benito Juárez, del Estado de Quintana R
 slug: quintana_roo_ley_de_ingresos_del_municipio_de_benito_juarez_del_estado_de_quintana_roo_para_e_cd623077
 kind: ley
 jurisdiction: Quintana Roo
-last_reform: '2025-12-10'
+last_reform: '2025-10-10'
 articles: 7
 source: https://documentos.congresoqroo.gob.mx/leyes/L347-XVIII-20251210-L1820251210171-Ley-de-Ingresos-de-Benito-Juarez-2026.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-10'
 ---
 
 # Ley de Ingresos del Municipio de Benito Juárez, del Estado de Quintana Roo, para el Ejercicio Fiscal 2026
@@ -124,7 +125,11 @@ Derechos por el Uso, Goce, Aprovechamiento o
 
 41 47,700,931
 
-Explotación de Bienes de Dominio Público De los Derechos de Cooperación para obras públicas que realice el Municipio Del Uso de la Vía Pública o de otros bienes de uso
+Explotación de Bienes de Dominio Público De los Derechos de Cooperación para obras públicas
+
+1 0
+
+que realice el Municipio Del Uso de la Vía Pública o de otros bienes de uso
 
 2 47,700,931
 
@@ -268,7 +273,11 @@ empresas municipales
 
 4 De los Créditos a favor del Municipio 0
 
-De la Venta de objetos recogidos por el departamento de limpia y transporte
+De la Venta de objetos recogidos por el departamento
+
+5 0
+
+de limpia y transporte
 
 6 De los Productos diversos 100,862,297
 
@@ -330,7 +339,15 @@ Fideicomisos No Empresariales y No Financieros Ingresos por Venta de Bienes y Pr
 
 74 0
 
-Empresariales No Financieras con Participación Estatal Mayoritaria Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras Monetarias con Participación Estatal Mayoritaria Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras No Monetarias con Participación Estatal Mayoritaria Ingresos por Venta de Bienes y Prestación de
+Empresariales No Financieras con Participación Estatal Mayoritaria Ingresos por Venta de Bienes y Prestación de
+
+75 0
+
+Servicios de Entidades Paraestatales Empresariales Financieras Monetarias con Participación Estatal Mayoritaria Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales
+
+76 0
+
+Empresariales Financieras No Monetarias con Participación Estatal Mayoritaria Ingresos por Venta de Bienes y Prestación de
 
 77 Servicios de Fideicomisos Financieros Públicos 0
 

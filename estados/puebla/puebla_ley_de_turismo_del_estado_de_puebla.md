@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-11-04'
 ---
 
 # Ley de Turismo del Estado de Puebla
@@ -1318,7 +1319,9 @@ Las infracciones a lo dispuesto en la Ley General de Turismo, su Reglamento, las
 
 Turismo Federal, de conformidad con lo que dispone la Ley General, su Reglamento y demás disposiciones legales aplicables.
 
-(Del DECRETO del Honorable Congreso del Estado, que expide la LEY DE TURISMO DEL ESTADO DE PUEBLA, publicado en el Periódico Oficial del Estado el día viernes 31 de diciembre de 2010, Número 14, Trigésima Segunda Sección, Tomo CDXXVIII).
+## TRANSITORIOS
+
+**(Del DECRETO del Honorable Congreso del Estado, que expide la LEY DE TURISMO DEL ESTADO DE PUEBLA, publicado en el Periódico Oficial del Estado el día viernes 31 de diciembre de 2010, Número 14, Trigésima Segunda Sección, Tomo CDXXVIII).**
 
 PRIMERO.- La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1342,7 +1345,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Heroica Puebla de Zaragoza, a los dieciséis días del mes de marzo de dos mil doce.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. FERNANDO LUIS MANZANILLA PRIETO.- Rúbrica.
 
-(Del Decreto del Honorable Congreso del Estado, por el que reforma la denominación del Capítulo IX, y se adicionan los artículos 43 Bis y 43 Ter a la Ley de Turismo del Estado de Puebla, publicado en el Periódico Oficial del Estado el día lunes 31 de diciembre de 2012, Número 13, Cuadragésima Segunda Sección, Tomo CDLII).
+**(Del Decreto del Honorable Congreso del Estado, por el que reforma la denominación del Capítulo IX, y se adicionan los artículos 43 Bis y 43 Ter a la Ley de Turismo del Estado de Puebla, publicado en el Periódico Oficial del Estado el día lunes 31 de diciembre de 2012, Número 13, Cuadragésima Segunda Sección, Tomo CDLII).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1352,7 +1355,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Heroica Puebla de Zaragoza, a los cinco días del mes de diciembre de dos mil doce.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. FERNANDO LUIS MANZANILLA PRIETO.- Rúbrica.
 
-(Del Decreto del Honorable Congreso del Estado, por el Se reforma la fracción XVIII del artículo 3; se adicionan las fracciones XX y XXI al artículo 3, el Capítulo VIII Ter denominado del Turismo de Salud, con los artículos 41 Quinquies y 41 Sexies a la Ley de Turismo del Estado de Puebla, publicado en el Periódico Oficial del Estado el día lunes 1o de abril de 2013, Número 1, Sexta Sección, Tomo CDLVI).
+**(Del Decreto del Honorable Congreso del Estado, por el Se reforma la fracción XVIII del artículo 3; se adicionan las fracciones XX y XXI al artículo 3, el Capítulo VIII Ter denominado del Turismo de Salud, con los artículos 41 Quinquies y 41 Sexies a la Ley de Turismo del Estado de Puebla, publicado en el Periódico Oficial del Estado el día lunes 1o de abril de 2013, Número 1, Sexta Sección, Tomo CDLVI).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1368,9 +1371,9 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los doce días del mes de marzo de dos mil quince. El Gobernador Constitucional del Estado. C. RAFAEL MORENO VALLE ROSAS. Rúbrica. El Encargado del Despacho de la Secretaria General de Gobierno. C. JORGE BENITO CRUZ BERMÚDEZ. Rúbrica.
 
-## TRANSITORIOS
+**TRANSITORIO**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona el artículo 70 Bis a la Ley de Turismo del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 10 de noviembre de 2016, número 7, Cuarta Sección, Tomo CDXCIX.) ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona el artículo 70 Bis a la Ley de Turismo del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 10 de noviembre de 2016, número 7, Cuarta Sección, Tomo CDXCIX.) ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 ARTÍCULO SEGUNDO. El Congreso del Estado, dentro de los noventa días naturales siguientes contados a partir de la fecha de entrada en vigor de este Decreto, a propuesta de la Comisión de Turismo, aprobará los lineamientos con base en los cuáles se otorgue el galardón materia del artículo 70 Bis de la Ley de Turismo del Estado de Puebla.
 
@@ -1462,7 +1465,7 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los nueve días del mes de junio de dos mil veintidós. Diputada Presidenta. AURORA GUADALUPE SIERRA RODRÍGUEZ. Rúbrica. Diputado Vicepresidente. EDUARDO CASTILLO LÓPEZ. Rúbrica. Diputado Vicepresidente. JUAN ENRIQUE RIVERA REYES. Rúbrica. Diputada Secretaria. MÓNICA SILVA RUÍZ. Rúbrica. Diputada Secretaria. AZUCENA ROSAS TAPIA. Rúbrica. Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los nueve días del mes de junio de dos mil veintidós. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. La Secretaria de Gobernación. CIUDADANA ANA LUCÍA HILL MAYORAL. Rúbrica. La Secretaria de Planeación y Finanzas. CIUDADANA MARÍA TERESA CASTRO CORRO. Rúbrica. La Secretaria de Turismo. CIUDADANA MARTA TERESA ORNELAS GUERRERO. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona un último párrafo a los artículos 33 y 34 de la Ley de Turismo del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 10 de abril de 2023, Número 4, Tercera Sección, Tomo DLXXVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona un último párrafo a los artículos 33 y 34 de la Ley de Turismo del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 10 de abril de 2023, Número 4, Tercera Sección, Tomo DLXXVI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1472,7 +1475,7 @@ EL GOBERNADOR SUBSTITUTO hará publicar y cumplir la presente disposición. Dada
 
 Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los tres días del mes de marzo de dos mil veintitrés. El Gobernador Substituto del Estado Libre y Soberano de Puebla. LICENCIADO SERGIO SALOMÓN CÉSPEDES PEREGRINA. Rúbrica. El Secretario de Gobernación. CIUDADANO JULIO MIGUEL HUERTA GÓMEZ. Rúbrica. La Secretaria de Turismo. CIUDADANA MARTA TERESA ORNELAS GUERRERO. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción XXVII del artículo 3, el primer párrafo del 27, y adiciona las fracciones XXVIII y XXIX al artículo 3 y un tercer párrafo al artículo 27 de la Ley de Turismo del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 20 de abril de 2023, Número 12, Edición Vespertina, Tomo DLXXVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción XXVII del artículo 3, el primer párrafo del 27, y adiciona las fracciones XXVIII y XXIX al artículo 3 y un tercer párrafo al artículo 27 de la Ley de Turismo del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 20 de abril de 2023, Número 12, Edición Vespertina, Tomo DLXXVI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

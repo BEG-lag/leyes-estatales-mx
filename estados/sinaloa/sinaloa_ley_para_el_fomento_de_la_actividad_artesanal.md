@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2018-06-06'
 ---
 
 # Ley para el Fomento de la Actividad Artesanal
@@ -327,5 +328,3 @@ JAVIER LIZARRAGA MERCADO
 El Secretario de Turismo
 
 MARCO ANTONIO GARCÍA CASTRO
-
-\---------------------------------------------------

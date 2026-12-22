@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-02-26'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Código Hacendario para el Municipio de Tlalixcoyan estado de Veracruz de Ignacio de la Llave
@@ -4598,7 +4600,7 @@ V. Que el Ayuntamiento haya acreditado que cuenta con elementos económicos sufi
 
 VI. Que el Ayuntamiento esté al corriente en el cumplimiento de sus obligaciones de información al Registro de Deuda Pública Municipal y, en su caso, Estatal.
 
-Todo esto sin perjuicio de los requisitos que para tal efecto señale el Código Financiero para el
+Todo esto sin perjuicio de los requisitos que para tal efecto señale el Código Financiero para el Estado de Veracruz de Ignacio de la Llave.
 
 #### CAPÍTULO VI · DE LA VIGILANCIA Y REGISTRO DE LAS OPERACIONES DE FINANCIAMIENTO
 
@@ -5100,7 +5102,7 @@ Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la
 
 Residencia del Poder Ejecutivo Estatal, a los catorce días del mes de febrero del año dos mil veinticuatro.
 
-A t e n t a m e n t e
+Atentamente
 
 CUITLÁHUAC GARCÍA JIMÉNEZ GOBERNADOR DEL ESTADO RÚBRICA.
 

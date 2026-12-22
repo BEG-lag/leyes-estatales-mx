@@ -3,13 +3,14 @@ title: Ley de Desarrollo Constitucional del Congreso del Estado de Chiapas
 slug: chiapas_ley_de_desarrollo_constitucional_del_congreso_del_estado_de_chiapas
 kind: ley
 jurisdiction: Chiapas
-last_reform: '2026-08-05'
+last_reform: '2025-08-06'
 articles: 255
 source: https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0068.pdf?v=MTg=
 publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-08-06'
 ---
 
 # Ley de Desarrollo Constitucional del Congreso del Estado de Chiapas
@@ -1052,9 +1053,7 @@ I. Tener ciudadanía chiapaneca, en pleno goce de sus derechos civiles y políti
 
 II. Poseer título de nivel licenciatura en las áreas de informática, con la experiencia comprobada de al menos cinco años en el ámbito profesional.
 
-L I B R O S E G U N D O
-
-DE LOS PROCEDIMIENTOS PARLAMENTARIOS
+## LIBRO SEGUNDO · DE LOS PROCEDIMIENTOS PARLAMENTARIOS
 
 ### Título Primero · De la Cámara de Diputados
 

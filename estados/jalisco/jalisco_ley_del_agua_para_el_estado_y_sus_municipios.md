@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-18'
 ---
 
 # Ley del Agua para el Estado y sus Municipios
@@ -1660,7 +1661,7 @@ C.P. JOSÉ RAFAEL RÍOS MARTÍNEZ
 
 (RÚBRICA)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 24083/LIX/12
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24083/LIX/12**
 
 PRIMERO. El presente decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -1684,13 +1685,13 @@ NOVENO. En el supuesto de que los Ayuntamientos, y en su caso, los organismos op
 
 Los municipios que hayan remitido al Congreso del Estado las tarifas de agua potable, alcantarillado y saneamiento en sus Leyes de Ingresos antes de la entrada en vigor del presente decreto de reforma, serán autorizadas por el Congreso del Estado las tarifas para el ejercicio 2014 en los términos de las Leyes hacendarías aplicables.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 24466/LX/13
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24466/LX/13**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial del Estado de Jalisco.
 
 SEGUNDO. Los gobiernos municipales del Estado de Jalisco, conforme a la soberanía que les señala el artículo 115 de la Constitución Política de los Estados Unidos Mexicanos, deberá realizar las adecuaciones necesarias en sus reglamentos relacionados con el tema, dentro de los 90 días contados a partir de la entrada en vigor del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 24673/LX/13
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24673/LX/13**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -1702,17 +1703,17 @@ CUARTO. En términos de lo dispuesto por las nuevas disposiciones contenidas en 
 
 QUINTO. Para efectos del presente decreto, las propuestas presentadas por los municipios al Congreso del Estado se les reconoce el carácter de iniciativa, en materia de agua.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27253/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27253/LXII/19**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. Los delitos cometidos antes de la entrada en vigor de la presente reforma, se perseguirán, juzgarán y resolverán conforme a lo dispuesto por dichos artículos hasta antes del inicio de la vigencia de la presente reforma.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28750/LXIII/22
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28750/LXIII/22**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29168/LXIII/23
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29168/LXIII/23**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -1720,7 +1721,7 @@ SEGUNDO. Los Ayuntamientos en el estado de Jalisco dispondrán de 90 días natur
 
 TERCERO. De las labores de exploración para la identificación de los veneros o nacimientos de agua, se recopilará la información y se entregará a la Comisión Estatal del Agua para que sea incorporada a las bases de datos del Sistema Estatal de Información del Agua.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 30159/LXIV/26
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 30159/LXIV/26**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

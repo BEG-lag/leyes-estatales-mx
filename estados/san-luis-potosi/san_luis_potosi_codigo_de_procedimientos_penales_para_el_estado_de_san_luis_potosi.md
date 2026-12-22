@@ -4,14 +4,15 @@ slug: san_luis_potosi_codigo_de_procedimientos_penales_para_el_estado_de_san_lui
 kind: codigo
 jurisdiction: San Luis Potosí
 last_reform: '2017-02-07'
-articles: 547
+articles: 548
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/codigos/2025/10/Codigo%20de%20Procedimientos%20Penales%20para%20Estado%20%28al%2007%20Feb%202017%29.doc
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-02-07'
 superseded_by: Código Nacional de Procedimientos Penales
-audit_note: Tiene cambios posteriores a la ley nacional de la materia (Código Nacional de Procedimientos Penales, DOF 2014-03-05), que abrogó las locales. Confirma si rige.
+audit_note: El Código Nacional de Procedimientos Penales (DOF 05-03-2014, transitorio Tercero) abrogó los códigos procesales penales de los estados para los procedimientos iniciados desde su entrada en vigor, a más tardar el 18-06-2016. Este texto sólo puede aplicar a asuntos anteriores. El congreso todavía le hizo una reforma el 07-02-2017.
 ---
 
 # Codigo de Procedimientos Penales para el Estado de San Luis Potosi
@@ -1084,7 +1085,9 @@ En caso de que la recolección, levantamiento y traslado de los indicios, huella
 
 *ADICIONADO, P.O. 10 DE NOVIEMBRE DE 2011*
 
-ARTICULO 154 QUINQUE. Los peritos se cerciorarán del correcto manejo de los indicios, huellas o vestigios del hecho delictuoso, así como de los instrumentos, objetos o productos del delito, y realizarán los peritajes que se le instruyan.
+###### ARTICULO 154 QUINQUE.
+
+Los peritos se cerciorarán del correcto manejo de los indicios, huellas o vestigios del hecho delictuoso, así como de los instrumentos, objetos o productos del delito, y realizarán los peritajes que se le instruyan.
 
 Los dictámenes respectivos serán enviados al Ministerio Público del fuero común para efectos de la averiguación. La evidencia restante será devuelta a la propia autoridad ministerial, quien ordenará su resguardo para posteriores diligencias, o su destrucción si resulta procedente.
 

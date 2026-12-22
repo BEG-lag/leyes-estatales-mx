@@ -8,11 +8,57 @@ articles: 164
 source: https://www.congresocdmx.gob.mx/archivo-0198c0e2ce8907ae6d7f12c9f2ec5f74385a6d2b.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2024-07-19'
+pending_reforms:
+- published: '2025-03-31'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-04-01'
+  articles:
+  - 49 Bis
+- published: '2025-04-02'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-04-03'
+  articles:
+  - '6'
+  - '13'
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-12-25'
+  articles:
+  - '13'
+  - '47'
+  - 47 Bis
+  - '58'
+  - '115'
+  - '116'
+- published: '2026-07-23'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-24'
+  articles:
+  - 20 Bis
+  - '34'
+  - '35'
+  - '44'
+- published: '2026-08-20'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-08-21'
+  articles:
+  - '59'
+- published: '2026-08-21'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-08-22'
+  articles:
+  - '47'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 21-08-2026 que este texto no incluye.
 ---
 
 # Ley de los Derechos de Niñas, Niños y Adolescentes de la Ciudad de México
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO ÚNICO · OBJETO Y ÁMBITO DE APLICACIÓN DE LA LEY
 
 ###### Artículo 1.
 
@@ -276,7 +322,7 @@ Las autoridades en la Ciudad de México y de los órganos político administrati
 
 Asimismo, lo anterior se garantizará conforme a la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados de la Ciudad de México y de la Ley de Transparencia, Acceso a la Información Pública y Rendición de Cuentas de la Ciudad de México, mismas que podrán utilizarse de manera supletoria en los casos que se requiera, mediante el mecanismo que el reglamento establezca.
 
-T Í T U L O S E G U N D O D E L O S D E R E C H O S D E N I Ñ A S , N I Ñ O S Y A D O L E S C E N T E S
+### TÍTULO SEGUNDO · DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES
 
 ###### Artículo 13.
 
@@ -334,9 +380,7 @@ En la aplicación de la presente Ley se tomarán en cuenta las condiciones parti
 
 Las autoridades de la Ciudad de México y los órganos político administrativos, en el ámbito de sus respectivas competencias, adoptarán medidas de protección especial de derechos humanos de niñas, niños y adolescentes que se encuentren en situación de vulnerabilidad de conformidad con lo previsto en el artículo 115 de la presente ley.
 
-C A P Í T U L O P R I M E R O
-
-D E L D E R E C H O A L A V I D A , A L A P A Z , A L A S U P E R V I V E N C I A Y A L D E S A R R O L L O
+#### CAPÍTULO PRIMERO · DEL DERECHO A LA VIDA, A LA PAZ, A LA SUPERVIVENCIA Y AL DESARROLLO
 
 ###### Artículo 15.
 
@@ -360,7 +404,7 @@ II. Impulsar dentro de su demarcación las acciones de defensa y representación
 
 III. Promover la concertación entre los sectores público, privado y social, para mejorar su calidad de vida en la demarcación territorial.
 
-C A P Í T U L O S E G U N D O D E R E C H O D E P R I O R I D A D
+#### CAPÍTULO SEGUNDO · DERECHO DE PRIORIDAD
 
 ###### Artículo 17.
 
@@ -376,7 +420,7 @@ IV. Se garantice la prevalencia de sus derechos ante una situación de conflicto
 
 V. Se actúe bajo el principio de debida diligencia estricta en todos los procedimientos judiciales y administrativos que conciernen a la protección de sus derechos humanos; particularmente, en aquellos procesos judiciales relacionados con la adopción y la guarda y custodia de las niñas y niños que se encuentran en su primera infancia. De igual manera, en los procesos judiciales de adolescentes en conflicto con la ley penal.
 
-C A P Í T U L O T E R C E R O D E L D E R E C H O A L A I D E N T I D A D
+#### CAPÍTULO TERCERO · DEL DERECHO A LA IDENTIDAD
 
 ###### Artículo 18.
 
@@ -406,7 +450,7 @@ Niñas, niños y adolescentes de nacionalidad extranjera que se encuentren en te
 
 Para efectos del reconocimiento de maternidad y paternidad de niñas, niños y adolescentes, así como en relación con los derechos y obligaciones derivados de la filiación y parentesco, se estará a la legislación civil aplicable. Ante la negativa de la prueba de paternidad o maternidad, la autoridad competente, salvo prueba en contrario, presumirá que es el padre o la madre respectivamente.
 
-C A P Í T U L O C U A R T O D E L D E R E C H O A V I V I R E N F A M I L I A
+#### CAPÍTULO CUARTO · DEL DERECHO A VIVIR EN FAMILIA
 
 ###### Artículo 21.
 
@@ -810,7 +854,7 @@ XV. Brindar las facilidades a la Procuraduría de Protección a fin de dar segui
 
 En caso de incumplimiento, se solicitarán las medidas de apremio y sanciones administrativas que correspondan.
 
-C A P Í T U L O Q U I N T O D E L D E R E C H O A L A I G U A L D A D S U S T A N T I V A
+#### CAPÍTULO QUINTO · DEL DERECHO A LA IGUALDAD SUSTANTIVA
 
 ###### Artículo 33.
 
@@ -844,7 +888,7 @@ X. Elaborar y aplicar protocolos de investigación, que tengan perspectiva de g�
 
 Las normas aplicables a las niñas y a las adolescentes deberán estar dirigidas a visibilizar, promover, respetar, proteger, garantizar y restituir en su caso, sus derechos en aras de alcanzar la igualdad sustantiva con respecto a los niños y a los adolescentes; y, en general, con toda la sociedad.
 
-C A P Í T U L O S E X T O D E L D E R E C H O A N O S E R D I S C R I M I N A D O
+#### CAPÍTULO SEXTO · DEL DERECHO A NO SER DISCRIMINADO
 
 ###### Artículo 36.
 
@@ -864,7 +908,7 @@ Las instancias públicas de los órganos de gobierno, así como los órganos aut
 
 Las autoridades y los órganos político administrativos, en el ámbito de sus respectivas competencias, adoptarán medidas para la eliminación de usos, costumbres, prácticas culturales o prejuicios que atenten contra la igualdad de niñas, niños y adolescentes por razón de género o que promuevan cualquier tipo de discriminación, atendiendo al interés superior.
 
-C A P Í T U L O S É P T I M O D E L D E R E C H O A V I V I R E N C O N D I C I O N E S D E B I E N E S T A R Y A U N S A N O D E S A R R O L L O I N T E G R A L
+#### CAPÍTULO SÉPTIMO · DEL DERECHO A VIVIR EN CONDICIONES DE BIENESTAR Y A UN SANO DESARROLLO INTEGRAL
 
 ###### Artículo 40.
 
@@ -880,7 +924,7 @@ Corresponde a quienes ejerzan la patria potestad, tutela o guarda y custodia de 
 
 La edad mínima para contraer matrimonio en la Ciudad de México, serán los 18 años de edad cumplidos, en términos de la legislación civil aplicable.
 
-C A P Í T U L O O C T A V O D E L D E R E C H O D E A C C E S O A U N A V I D A L I B R E D E V I O L E N C I A Y A L A I N T E G R I D A D P E R S O N A L
+#### CAPÍTULO OCTAVO · DEL DERECHO DE ACCESO A UNA VIDA LIBRE DE VIOLENCIA Y A LA INTEGRIDAD PERSONAL
 
 ###### Artículo 43.
 
@@ -962,7 +1006,7 @@ Para el cumplimiento de lo dispuesto en el párrafo anterior, el Sistema de Prot
 
 Verificando con toda oportunidad que los sentenciados a que se refiere la legislación penal, por delitos vinculados a la violencia sexual, en dichas sentencias, el juez penal ordene su inscripción al Registro Público de Personas Agresores Sexuales.
 
-C A P Í T U L O N O V E N O D E L D E R E C H O A L A P R O T E C C I Ó N D E L A S A L U D Y A L A S E G U R I D A D S O C I A L
+#### CAPÍTULO NOVENO · DEL DERECHO A LA PROTECCIÓN DE LA SALUD Y A LA SEGURIDAD SOCIAL
 
 ###### Artículo 47.
 
@@ -1058,7 +1102,7 @@ IV. Desarrollar campañas de comunicación masiva para prevenir el abuso sexual 
 
 Las autoridades deben disponer lo necesario a fin de que el cuerpo médico, de enfermería, trabajo social y administrativo de clínicas, establecimientos de salud y hospitales del sector público y privado que atienden a niñas, niños y adolescentes, estén debidamente capacitados y sensibilizados en materia de sus derechos humanos.
 
-C A P Í T U L O D É C I M O D E L O S D E R E C H O S D E N I Ñ A S , N I Ñ O S Y A D O L E S C E N T E S C O N D I S C A P A C I D A D
+#### CAPÍTULO DÉCIMO · DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES CON DISCAPACIDAD
 
 ###### Artículo 52.
 
@@ -1118,7 +1162,7 @@ VIII. Impulsar políticas, programas y acciones específicos que amplíen y mejo
 
 Niñas, niños y adolescentes con discapacidad tienen derecho en todo momento a que se les facilite un intérprete o aquellos medios tecnológicos que les permitan obtener información de forma comprensible en los diversos aspectos de la vida cotidiana.
 
-C A P Í T U L O D É C I M O P R I M E R O D E L D E R E C H O A L A E D U C A C I Ó N
+#### CAPÍTULO DÉCIMO PRIMERO · DEL DERECHO A LA EDUCACIÓN
 
 ###### Artículo 57.
 
@@ -1222,9 +1266,7 @@ Fracción añadida y publicada en la GOCDMX el 26 de diciembre de 2023
 
 En materia de educación y cultura las niñas, niños y adolescentes tienen el derecho inalienable a las mismas oportunidades de acceso y permanencia a la educación obligatoria.
 
-C A P Í T U L O D É C I M O S E G U N D O
-
-D E L O S D E R E C H O S A L D E S C A N S O , A L J U E G O Y A L E S P A R C I M I E N T O
+#### CAPÍTULO DÉCIMO SEGUNDO · DE LOS DERECHOS AL DESCANSO, AL JUEGO Y AL ESPARCIMIENTO
 
 ###### Artículo 61.
 
@@ -1260,7 +1302,7 @@ VI. El desarrollo de grupos infantiles y juveniles para la recreación.
 
 La Secretaría de Turismo fomentará el turismo de las niñas, niños y adolescentes dentro de la Ciudad de México.
 
-C A P Í T U L O D É C I M O T E R C E R O D E L O S D E R E C H O D E L A L I B E R T A D D E C O N V I C C I O N E S É T I C A S , P E N S A M I E N T O , C O N C I E N C I A , R E L I G I Ó N Y C U L T U R A
+#### CAPÍTULO DÉCIMO TERCERO · DE LOS DERECHO DE LA LIBERTAD DE CONVICCIONES ÉTICAS, PENSAMIENTO, CONCIENCIA, RELIGIÓN Y CULTURA
 
 ###### Artículo 65.
 
@@ -1282,9 +1324,7 @@ El derecho a la cultura propia de las niñas, niños y adolescentes pertenecient
 
 Como un derecho fundamental de estas niñas, niños y adolescentes, y en términos del artículo 5º de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas, en la Ciudad de México con carácter prioritario se reconocerá, protegerá y promoverá la preservación, desarrollo y uso de la lengua materna indígena nacional entre niñas, niños y adolescentes etnohablantes de origen, residentes o huéspedes de la Ciudad de México; y como parte de las acciones afirmativas prescritas en el Capítulo Sexto de esta ley, el Gobierno de la Ciudad les proporcionará un intérprete o traductor de la misma, con el solo requisito de que así lo justifique su necesidad o circunstancia.
 
-C A P Í T U L O D É C I M O C U A R T O
-
-D E L O S D E R E C H O S A L A L I B E R T A D D E E X P R E S I Ó N Y D E A C C E S O A L A I N F O R M A C I Ó N
+#### CAPÍTULO DÉCIMO CUARTO · DE LOS DERECHOS A LA LIBERTAD DE EXPRESIÓN Y DE ACCESO A LA INFORMACIÓN
 
 ###### Artículo 68.
 
@@ -1314,7 +1354,7 @@ Asimismo, la Procuraduría de Protección estará facultada para promover accion
 
 Lo anterior, sin perjuicio de cualquier otra responsabilidad a la que hubiere lugar de conformidad con las disposiciones aplicables.
 
-C A P Í T U L O D É C I M O Q U I N T O D E L D E R E C H O A L A P A R T I C I P A C I Ó N
+#### CAPÍTULO DÉCIMO QUINTO · DEL DERECHO A LA PARTICIPACIÓN
 
 ###### Artículo 72.
 
@@ -1352,7 +1392,7 @@ Niñas, niños y adolescentes también tienen derecho a que las autoridades de l
 
 *Artículo modificado y publicado en la GOCDMX el 29 de abril de 2024*
 
-C A P Í T U L O D É C I M O S E X T O D E L D E R E C H O D E A S O C I A C I Ó N Y R E U N I Ó N
+#### CAPÍTULO DÉCIMO SEXTO · DEL DERECHO DE ASOCIACIÓN Y REUNIÓN
 
 ###### Artículo 77.
 
@@ -1362,7 +1402,7 @@ Quienes ejerzan la patria potestad, tutela o guarda y custodia representarán a 
 
 Las autoridades y de los órganos político administrativos fomentarán el ejercicio del derecho de asociación y reunión; asimismo establecerán las condiciones para que puedan hacer efectivo este derecho en un marco de seguridad y respeto a su integridad.
 
-C A P Í T U L O D É C I M O S É P T I M O D E L D E R E C H O A L A I N T I M I D A D
+#### CAPÍTULO DÉCIMO SÉPTIMO · DEL DERECHO A LA INTIMIDAD
 
 ###### Artículo 78.
 
@@ -1428,9 +1468,7 @@ Las niñas, niños o adolescentes, a través de persona de su confianza, podrán
 
 La autoridad competente, con base en este artículo y en las disposiciones aplicables, podrá requerir a las empresas de prestación de servicios en materia de medios electrónicos que realicen las acciones necesarias para el cumplimiento de las medidas cautelares que ordene.
 
-C A P Í T U L O D É C I M O O C T A V O
-
-D E L D E R E C H O A L A S E G U R I D A D J U R Í D I C A , A C C E S O A L A J U S T I C I A Y A L D E B I D O P R O C E S O
+#### CAPÍTULO DÉCIMO OCTAVO · DEL DERECHO A LA SEGURIDAD JURÍDICA, ACCESO A LA JUSTICIA Y AL DEBIDO PROCESO
 
 ###### Artículo 84.
 
@@ -1506,9 +1544,7 @@ VI. Adoptar en todas las etapas del procedimiento las medidas necesarias para ev
 
 Siempre que se encuentre una niña, niño o adolescente en el contexto de la comisión de un delito, se notificará de inmediato a quienes ejerzan la patria potestad, tutela o guarda y custodia, así como a la Procuraduría de Protección.
 
-C A P Í T U L O D É C I M O N O V E N O
-
-D E R E C H O D E A C C E S O A L A S T E C N O L O G Í A S D E L A I N F O R M A C I Ó N Y C O M U N I C A C I Ó N
+#### CAPÍTULO DÉCIMO NOVENO · DERECHO DE ACCESO A LAS TECNOLOGÍAS DE LA INFORMACIÓN Y COMUNICACIÓN
 
 ###### Artículo 88 Bis.
 
@@ -1524,11 +1560,9 @@ Las autoridades correspondientes, rendirán un informe escrito anual ante la Com
 
 Niñas, niños y adolescentes tienen derecho al acceso y uso seguro del Internet como medio efectivo para ejercer los derechos a la información, comunicación, educación, salud, esparcimiento, no discriminación, de conformidad con el principio de interdependencia, en términos de las disposiciones aplicables. Asimismo, tendrán derecho a recibir información suficiente y necesaria sobre el uso responsable, respetuoso y adecuado de las tecnologías.
 
-T Í T U L O T E R C E R O D E L A S O B L I G A C I O N E S
+### TÍTULO TERCERO · DE LAS OBLIGACIONES
 
-C A P Í T U L O Ú N I C O
-
-D E Q U I E N E S E J E R C E N L A P A T R I A P O T E S T A D , T U T E L A O G U A R D A Y C U S T O D I A O C U I D A D O S A L T E R N A T I V O S D E N I Ñ A S , N I Ñ O S Y A D O L E S C E N T E S
+#### CAPÍTULO ÚNICO · DE QUIENES EJERCEN LA PATRIA POTESTAD, TUTELA O GUARDA Y CUSTODIA O CUIDADOS ALTERNATIVOS DE NIÑAS, NIÑOS Y ADOLESCENTES
 
 ###### Artículo 89.
 
@@ -1606,11 +1640,9 @@ El Ministerio Público tendrá la intervención que las leyes dispongan en los p
 
 No podrá declararse la caducidad ni la prescripción en perjuicio de niñas, niños y adolescentes.
 
-T Í T U L O C U A R T O
+### TÍTULO CUARTO · DE LA PROTECCIÓN Y RESTITUCIÓN INTEGRAL DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES
 
-D E L A P R O T E C C I Ó N Y R E S T I T U C I Ó N I N T E G R A L D E L O S D E R E C H O S D E N I Ñ A S , N I Ñ O S Y A D O L E S C E N T E S
-
-C A P Í T U L O P R I M E R O D E L A S A U T O R I D A D E S
+#### CAPÍTULO PRIMERO · DE LAS AUTORIDADES
 
 ###### Artículo 97.
 
@@ -1744,7 +1776,7 @@ XIII. Impulsar la participación de las organizaciones privadas dedicadas a la p
 
 XIV. Las demás que establezcan los ordenamientos locales y aquéllas que deriven de los acuerdos que, de conformidad con la presente Ley.
 
-S e c c i ó n P r i m e r a D e l D I F d e l a C i u d a d d e M é x i c o
+##### Sección Primera · Del DIF de la Ciudad de México
 
 ###### Artículo 102.
 
@@ -1770,7 +1802,7 @@ VIII Bis. Promover y difundir medidas de disciplina adecuadas, positivas y no vi
 
 IX. Las demás que establezcan otras disposiciones en relación con la protección de niñas, niños y adolescentes que sean del ámbito de su competencia.
 
-C A P Í T U L O S E G U N D O D E L S I S T E M A D E P R O T E C C I Ó N I N T E G R A L D E N I Ñ A S , N I Ñ O S Y A D O L E S C E N T E S D E L A C I U D A D D E M É X I C O
+#### CAPÍTULO SEGUNDO · DEL SISTEMA DE PROTECCIÓN INTEGRAL DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO
 
 ###### Artículo 103.
 
@@ -1834,7 +1866,7 @@ XXVI. Las demás que sean necesarias para el cumplimiento de esta Ley.
 
 La coordinación, en un marco de respeto a las atribuciones entre las instancias del Gobierno del Distrito Federal y sus órganos político administrativos, será el eje del Sistema de Protección.
 
-S e c c i ó n P r i m e r a D e l o s I n t e g r a n t e s
+##### Sección Primera · De los Integrantes
 
 ###### Artículo 105.
 
@@ -1948,7 +1980,7 @@ Si acude en representación una persona que no cumpla con los requisitos previst
 
 Para el mejor cumplimiento de sus funciones, el Sistema de Protección podrá constituir comisiones encargadas de atender asuntos o materias específicas y emitirá los lineamientos para su integración, organización y funcionamiento, las cuales deberán ser publicadas en la Gaceta Oficial del Gobierno del Distrito Federal.
 
-S e c c i ó n S e g u n d a D e l a S e c r e t a r i a E j e c u t i v a
+##### Sección Segunda · De la Secretaria Ejecutiva
 
 ###### Artículo 109.
 
@@ -2000,7 +2032,7 @@ IV. Contar con al menos cinco años de experiencia en las áreas correspondiente
 
 V. No haber sido sentenciado por delito doloso o inhabilitado como servidor público.
 
-S e c c i ó n T e r c e r a D e l a P r o c u r a d u r í a d e P r o t e c c i ó n
+##### Sección Tercera · De la Procuraduría de Protección
 
 ###### Artículo 111.
 
@@ -2130,9 +2162,7 @@ V. No tener sentencia por delito doloso o inhabilitación como servidor público
 
 El nombramiento de la persona Titular de la Procuraduría de Protección deberá ser aprobado por la Junta de Gobierno del DIF-CDMX, a propuesta de su Titular.
 
-S e c c i ó n C u a r t a
-
-D e l a s M e d i d a s d e P r o t e c c i ó n E s p e c i a l
+##### Sección Cuarta · De las Medidas de Protección Especial
 
 ###### Artículo 115.
 
@@ -2150,7 +2180,7 @@ Las medidas de protección especial deberán ajustarse a las situaciones especí
 
 Las autoridades y de los órganos político administrativos, están obligadas a presentar ante el Sistema de Protección un informe anual sobre las medidas de protección especial que hayan adoptado de conformidad con las facultades señaladas en esta sección.
 
-S e c c i ó n Q u i n t a D e l a E v a l u a c i ó n y D i a g n ó s t i c o
+##### Sección Quinta · De la Evaluación y Diagnóstico
 
 ###### Artículo 118.
 
@@ -2168,15 +2198,13 @@ De acuerdo con los resultados de las evaluaciones, el EVALUA CDMX emitirá, en s
 
 Los resultados de las evaluaciones serán entregados a la Asamblea Legislativa del Distrito Federal y presentados en sesión ordinaria del Sistema de Protección para la revisión de sus indicadores de cumplimiento.
 
-S e c c i ó n S e x t a
-
-D e l a C o m i s i ó n d e D e r e c h o s H u m a n o s d e l D i s t r i t o d e l F e d e r a l
+##### Sección Sexta · De la Comisión de Derechos Humanos del Distrito del Federal
 
 ###### Artículo 122.
 
 La Comisión de Derechos Humanos del Distrito Federal a través de sus áreas especializadas según las atribuciones que su propia ley establece, apoyará los trabajos para la transversalización de la protección efectiva, observancia, promoción, estudio y divulgación de los derechos de niñas, niños y adolescentes.
 
-S e c c i ó n S é p t i m a D e l P r o g r a m a d e P r o t e c c i ó n I n t e g r a l
+##### Sección Séptima · Del Programa de Protección Integral
 
 ###### Artículo 123.
 
@@ -2194,9 +2222,7 @@ El Programa deberá incluir líneas estratégicas específicas sobre las medidas
 
 El Programa de Protección Integral incluirá mecanismos transparentes que permitan su evaluación y seguimiento, así como de participación ciudadana y será publicado en la Gaceta Oficial del Gobierno del Distrito Federal.
 
-C A P Í T U L O T E R C E R O
-
-D E L O S S I S T E M A S D E P R O T E C C I Ó N D E L O S Ó R G A N O S P O L Í T I C O A D M I N I S T R A T I V O S
+#### CAPÍTULO TERCERO · DE LOS SISTEMAS DE PROTECCIÓN DE LOS ÓRGANOS POLÍTICO ADMINISTRATIVOS
 
 ###### Artículo 127.
 
@@ -2214,9 +2240,9 @@ Las instancias a que se refiere este artículo deberán ejercer, sin perjuicio d
 
 El Sistema de Protección de la Ciudad de México y los Sistemas de Protección Delegacionales contarán con órganos consultivos de apoyo, en los que participarán las autoridades competentes y representantes de los sectores social y privado, para la implementación y aplicación de los programas.
 
-T Í T U L O Q U I N T O D E L A S I N F R A C C I O N E S A D M I N I S T R A T I V A S
+### TÍTULO QUINTO · DE LAS INFRACCIONES ADMINISTRATIVAS
 
-C A P Í T U L O P R I M E R O D E L A S S A N C I O N E S A D M I N I S T R A T I V A S
+#### CAPÍTULO PRIMERO · DE LAS SANCIONES ADMINISTRATIVAS
 
 ###### Artículo 130.
 
@@ -2276,9 +2302,7 @@ Contra las sanciones impuestas con motivo de esta Ley, se podrá interponer recu
 
 Para los efectos de este capítulo, a falta de disposición expresa y en lo que no contravenga esta Ley, se aplicará supletoriamente la Ley de Procedimiento Administrativo de la Ciudad de México.
 
-C A P Í T U L O S E G U N D O
-
-D E L F I D E I C O M I S O D E R E S T I T U C I Ó N D E D E R E C H O S D E N I Ñ A S , N I Ñ O S Y A D O L E S C E N T E S
+#### CAPÍTULO SEGUNDO · DEL FIDEICOMISO DE RESTITUCIÓN DE DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES
 
 ###### Artículo 138.
 
@@ -2294,7 +2318,7 @@ II. Enviar de manera trimestral al Congreso de la Ciudad de México por conducto
 
 El Fideicomiso de Restitución de Derechos de Niñas, Niños y Adolescentes se constituirá, operará y se registrará de conformidad con lo dispuesto en la Ley de Austeridad, Transparencia en Remuneraciones, Prestaciones y Ejercicio de Recursos de la Ciudad de México y su Reglamento.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. Publíquese en la Gaceta Oficial del Gobierno del Distrito Federal.
 
@@ -2324,7 +2348,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los nueve días del m
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los trece días del mes de agosto del año dos mil quince.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, HIRAM ALMEIDA ESTRADA.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, AMALIA DOLORES GARCÍA MEDINA.- FIRMA.- LA SECRETARIA DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES, ROSA ÍCELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- EL SECRETARIO DE MOVILIDAD, HÉCTOR SERRANO CORTÉS, FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, FELIPE DE JESÚS GUTIÉRREZ GUTIÉRREZ.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, SALOMÓN CHERTORIVSKI WOLDENBERG.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, TANYA MÜLLER GARCÍA.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, EDGAR OSWALDO TUNGÜÍ RODRÍGUEZ.- FIRMA.- EL SECRETARIO DE TURISMO, MIGUEL TORRUCO MÁRQUES.- FIRMA.- EL SECRETARIO DE CULTURA, EDUARDO VÁZQUEZ MARTÍN.- FIRMA.- EL SECRETARIO DE PROTECCIÓN CIVIL, FAUSTO LUGO GARCÍA.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, MARÍA ALEJANDRA BARRALES MAGDALENO.- FIRMA.- EL SECRETARIO DE FINANZAS, ÉDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE CIENCIA, TECNOLOGÍA E INNOVACIÓN, RENÉ RAÚL DRUCKER COLÍN.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN Y REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE LOS DERECHOS DE LAS NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE NOVIEMBRE DE 2016.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN Y REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE LOS DERECHOS DE LAS NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE NOVIEMBRE DE 2016.**
 
 PRIMERO.- El presente Decreto entrará en vigor el día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2336,7 +2360,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los tres días del mes de noviembre del año dos mil dieciséis.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE CULTURA CÍVICA DEL DISTRITO FEDERAL, DE LA LEY PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN EN EL DISTRITO FEDERAL, DE LA LEY DE SALUD DEL DISTRITO FEDERAL Y DE LA LEY DE LOS DERECHOS DE LOS NIÑOS, NIÑAS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 24 DE ABRIL DE 2017.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE CULTURA CÍVICA DEL DISTRITO FEDERAL, DE LA LEY PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN EN EL DISTRITO FEDERAL, DE LA LEY DE SALUD DEL DISTRITO FEDERAL Y DE LA LEY DE LOS DERECHOS DE LOS NIÑOS, NIÑAS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 24 DE ABRIL DE 2017.**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -2346,7 +2370,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los treinta y un días del mes de marzo del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.-
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 10 DE MAYO DE 2017.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 10 DE MAYO DE 2017.**
 
 Artículo Primero.- El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -2360,7 +2384,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los quince días del mes de marzo del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL.- JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, HIRAM ALMEIDA ESTRADA.- FIRMA.- EL SECRETARIO DE CULTURA, EDUARDO VÁZQUEZ MARTÍN.- FIRMA.- LA SECRETARIA DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES, ROSA ÍCELA RODRÍGUEZ VELÁZQUEZ.-FIRMA.- EL SECRETARIO DE FINANZAS, EDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.- EL SECRETARIO DE EDUCACIÓN, MAURICIO RODRÍGUEZ ALONSO.-FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, AMALIA DOLORES GARCÍA MEDINA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 12 DE MAYO DE 2017.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 12 DE MAYO DE 2017.**
 
 PRIMERO.- El presente Decreto entrará en vigor el día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2374,7 +2398,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los treinta días del mes de marzo del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.- EL SECRETARIO DE CULTURA, EDUARDO VÁZQUEZ MARTÍN.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, HIRAM ALMEIDA ESTRADA.- FIRMA.- LA SECRETARIA DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES, ROSA ÍCELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 111 DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 12 DE MAYO DE 2017.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 111 DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 12 DE MAYO DE 2017.**
 
 Artículo Primero.- El presente decreto entrara en vigor el día siguiente de su publicación en la Gaceta Oficial del Distrito Federal y para su mayor difusión en el Diario Oficial de la Federación.
 
@@ -2386,7 +2410,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los treinta días del mes de marzo del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.- EL SECRETARIO DE CULTURA, EDUARDO VÁZQUEZ MARTÍN.- FIRMA.- EL SECRETARIO DE EDUCACIÓN, MAURICIO RODRÍGUEZ ALONSO.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE SALUD DEL DISTRITO FEDERAL Y DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 29 DE DICIEMBRE DE 2017.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE SALUD DEL DISTRITO FEDERAL Y DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 29 DE DICIEMBRE DE 2017.**
 
 PRIMERO.- El presente Decreto entrará en vigor el día siguiente a su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2408,7 +2432,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los veintiséis días del mes de diciembre del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GALVEZ.- FIRMA.- EL SECRETARIO DE FINANZAS, EDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.- EL SECRETARIO DE SALUD, ROMÁN ROSALES AVILÉS.- FIRMA.- EL SECRETARIO DE EDUCACIÓN, MAURICIO RODRÍGUEZ ALONSO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA Y ADICIONA, DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL DEL DISTRITO FEDERAL, DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MEXICO Y DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 20 DE MARZO DE 2020.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA Y ADICIONA, DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL DEL DISTRITO FEDERAL, DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MEXICO Y DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 20 DE MARZO DE 2020.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial de la Ciudad de México.
 
@@ -2426,7 +2450,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los diez días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los diecinueve días del mes marzo del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UN TERCER PÁRRAFO AL ARTÍCULO 15 DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 12 DE OCTUBRE DE 2020.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UN TERCER PÁRRAFO AL ARTÍCULO 15 DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 12 DE OCTUBRE DE 2020.**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2436,7 +2460,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los diez días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los nueve días del mes de octubre del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE ADICIONA UN PÁRRAFO SEGUNDO A LA FRACCIÓN IX DEL ARTÍCULO 44 DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 01 DE DICIEMBRE DE 2020.
+**TRANSITORIO DEL DECRETO POR EL QUE SE ADICIONA UN PÁRRAFO SEGUNDO A LA FRACCIÓN IX DEL ARTÍCULO 44 DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 01 DE DICIEMBRE DE 2020.**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2444,7 +2468,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los diez días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado a, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la ciudad de México, para su debida publicación y observancia, expido el presente decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintisiete días del mes de noviembre del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO. FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN XXIII AL ARTÍCULO 13; Y, UNA FRACCIÓN VIII AL ARTÍCULO 102, RECORRIENDO LA ACTUAL FRACCIÓN VIII PARA CONVERTIRSE EN IX; AMBOS DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 01 DE DICIEMBRE DE 2020.
+**TRANSITORIO DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN XXIII AL ARTÍCULO 13; Y, UNA FRACCIÓN VIII AL ARTÍCULO 102, RECORRIENDO LA ACTUAL FRACCIÓN VIII PARA CONVERTIRSE EN IX; AMBOS DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 01 DE DICIEMBRE DE 2020.**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2454,7 +2478,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los diez días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado a, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la ciudad de México, para su debida publicación y observancia, expido el presente decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintisiete días del mes de noviembre del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.-FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL SE REFORMAN Y ADICIONAN DIVERSOS ARTÍCULOS DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO PUBLICADO EN LA GACETA OFICIAL EL DÍA 10 DE FEBRERO DE 2021
+**TRANSITORIO DEL DECRETO POR EL SE REFORMAN Y ADICIONAN DIVERSOS ARTÍCULOS DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO PUBLICADO EN LA GACETA OFICIAL EL DÍA 10 DE FEBRERO DE 2021**
 
 Primero. El presente Decreto entrará en vigor el día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2476,7 +2500,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los dos días del me
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los nueve días del mes de febrero del año dos mil veintiuno.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.-LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES.- NÉSTOR VARGAS SOLANO.-FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE ADICIONA AL ARTÍCULO 2 UNA FRACCIÓN I RECORRIENDO EN SU ORDEN LAS SUBSECUENTES, AL ARTÍCULO 89 UNA FRACCIÓN I RECORRIENDO EN SU ORDEN LAS SUBSECUENTES; SE REFORMA EL ARTÍCULO 2 EN SU ÚLTIMO PÁRRAFO, ARTÍCULO 4 FRACCIÓN VIII, ARTÍCULO 6 FRACCIÓN VI, ARTÍCULO 13 FRACCIÓN I, ARTÍCULO 15 EN SU PÁRRAFO PRIMERO Y SEGUNDO, ARTÍCULO 99 FRACCIÓN VI, ASÍ COMO LA DENOMINACIÓN DEL CAPÍTULO PRIMERO DEL TÍTULO SEGUNDO; TODOS ELLOS DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 07 DE MAYO DE 2021.
+**TRANSITORIO DEL DECRETO POR EL QUE SE ADICIONA AL ARTÍCULO 2 UNA FRACCIÓN I RECORRIENDO EN SU ORDEN LAS SUBSECUENTES, AL ARTÍCULO 89 UNA FRACCIÓN I RECORRIENDO EN SU ORDEN LAS SUBSECUENTES; SE REFORMA EL ARTÍCULO 2 EN SU ÚLTIMO PÁRRAFO, ARTÍCULO 4 FRACCIÓN VIII, ARTÍCULO 6 FRACCIÓN VI, ARTÍCULO 13 FRACCIÓN I, ARTÍCULO 15 EN SU PÁRRAFO PRIMERO Y SEGUNDO, ARTÍCULO 99 FRACCIÓN VI, ASÍ COMO LA DENOMINACIÓN DEL CAPÍTULO PRIMERO DEL TÍTULO SEGUNDO; TODOS ELLOS DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 07 DE MAYO DE 2021.**
 
 ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2484,7 +2508,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los seis días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los seis días del mes de mayo del año dos mil veintiuno. LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN XX DEL ARTÍCULO 13; LA FRACCIÓN XVIII DEL ARTÍCULO 58; LA FRACCIÓN XI Y XII DEL ARTÍCULO 89 Y SE ADICIONA: UN CAPÍTULO DÉCIMO NOVENO TITULADO “DERECHO DE ACCESO A LAS TECNOLOGÍAS DE LA INFORMACIÓN Y COMUNICACIÓN” QUE CONTIENE LOS ARTÍCULOS 88 BIS, 88 TER, 88 QUÁTER;Y, LA FRACCIÓN XIII AL ARTÍCULO 89 DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 09 JUNIO DE 2021.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN XX DEL ARTÍCULO 13; LA FRACCIÓN XVIII DEL ARTÍCULO 58; LA FRACCIÓN XI Y XII DEL ARTÍCULO 89 Y SE ADICIONA: UN CAPÍTULO DÉCIMO NOVENO TITULADO “DERECHO DE ACCESO A LAS TECNOLOGÍAS DE LA INFORMACIÓN Y COMUNICACIÓN” QUE CONTIENE LOS ARTÍCULOS 88 BIS, 88 TER, 88 QUÁTER;Y, LA FRACCIÓN XIII AL ARTÍCULO 89 DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 09 JUNIO DE 2021.**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2504,7 +2528,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veinticinco día
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los diez días del mes de junio del año dos mil veintiuno.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN LAS FRACCIONES XIII BIS Y XIII TER AL ARTÍCULO 4; ASÍ COMO UN TERCER PÁRRAFO AL ARTÍCULO 43; SE MODIFICA LA FRACCIÓN X Y SE ADICIONA UNA FRACCIÓN XI AL ARTÍCULO 44; SE MODIFICA LA FRACCIÓN VIII Y SE ADICIONA LA FRACCIÓN VIII BIS AL ARTÍCULO 102 DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 23 DE FEBRERO DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN LAS FRACCIONES XIII BIS Y XIII TER AL ARTÍCULO 4; ASÍ COMO UN TERCER PÁRRAFO AL ARTÍCULO 43; SE MODIFICA LA FRACCIÓN X Y SE ADICIONA UNA FRACCIÓN XI AL ARTÍCULO 44; SE MODIFICA LA FRACCIÓN VIII Y SE ADICIONA LA FRACCIÓN VIII BIS AL ARTÍCULO 102 DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 23 DE FEBRERO DE 2022.**
 
 PRIMERO.- Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2562,7 +2586,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintiocho días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veinte días del mes de abril del año dos mil veintitrés.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID GÓMEZ SARACÍBAR.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, NÉSTOR VARGAS SOLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN III BIS AL ARTÍCULO 32 DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 21 DE ABRIL DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN III BIS AL ARTÍCULO 32 DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 21 DE ABRIL DE 2023.**
 
 Primero. Remítase a la Jefa de Gobierno de la Ciudad de México para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2576,7 +2600,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintiocho días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veinte días del mes de abril del año dos mil veintitrés.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN I BIS AL ARTÍCULO 44 DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 22 DE MAYO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN I BIS AL ARTÍCULO 44 DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 22 DE MAYO DE 2023.**
 
 PRIMERO.- Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2586,7 +2610,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los nueve días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los diecinueve días del mes de mayo del año dos mil veintitrés.-LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, NÉSTOR VARGAS SOLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN XVII DEL ARTÍCULO 58 DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETAOFICIAL DE LA CIUDAD DE MÉXICO EL 12 DE JUNIO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN XVII DEL ARTÍCULO 58 DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETAOFICIAL DE LA CIUDAD DE MÉXICO EL 12 DE JUNIO DE 2023.**
 
 PRIMERO.- Remítase a la persona titular de la Jefatura de Gobierno de la Ciudad de México para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2596,7 +2620,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los treinta y un dí
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los nueve días del mes de junio del año dos mil veintitrés.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, JESÚS OFELIA ANGULO GUERRERO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN VI Y SE ADICIONA UNA FRACCIÓN VI BIS AL ARTÍCULO 59 DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO , PUBLICADO EN LA GACETAOFICIAL DE LA CIUDAD DE MÉXICO EL 12 DE JUNIO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN VI Y SE ADICIONA UNA FRACCIÓN VI BIS AL ARTÍCULO 59 DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO , PUBLICADO EN LA GACETAOFICIAL DE LA CIUDAD DE MÉXICO EL 12 DE JUNIO DE 2023.**
 
 PRIMERO.- Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2606,7 +2630,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los treinta y un dí
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los nueve días del mes de junio del año dos mil veintitrés.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, .- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN X DEL ARTÍCULO 58 DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 10 DE OCTUBRE DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN X DEL ARTÍCULO 58 DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 10 DE OCTUBRE DE 2023.**
 
 PRIMERO.- Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2616,7 +2640,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los siete días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, base III, de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a), de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3, fracciones XVII y XVIII, 7, párrafo primero, 10, fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los nueve días del mes de octubre del año dos mil veintitrés.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MTRO. MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUIZ SUÁREZ.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, JESÚS OFELIA ANGULO GUERRERO.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL PRIMER PÁRRAFO Y SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 48 DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 10 DE OCTUBRE DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL PRIMER PÁRRAFO Y SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 48 DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 10 DE OCTUBRE DE 2023.**
 
 PRIMERO.- Remítase a la persona titular de la Jefatura de Gobierno de la Ciudad de México para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2626,7 +2650,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los siete días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, base III, de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a), de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3, fracciones XVII y XVIII, 7, párrafo primero, 10, fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los nueve días del mes de octubre del año dos mil veintitrés.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MTRO. MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUIZ SUÁREZ.- FIRMA- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN XXXV BIS AL ARTÍCULO 4 Y SE MODIFICA LA FRACCIÓN VI DEL ARTÍCULO 58, AMBOS DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 10 DE OCTUBRE DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN XXXV BIS AL ARTÍCULO 4 Y SE MODIFICA LA FRACCIÓN VI DEL ARTÍCULO 58, AMBOS DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 10 DE OCTUBRE DE 2023.**
 
 PRIMERO.- Remítase a la persona titular de la Jefatura de Gobierno de la Ciudad de México para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2636,7 +2660,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los siete días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, base III, de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a), de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3, fracciones XVII y XVIII, 7, párrafo primero, 10, fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los nueve días del mes de octubre del año dos mil veintitrés.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MTRO. MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUIZ SUÁREZ.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, JESÚS OFELIA ANGULO GUERRERO.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UN ARTÍCULO 47 BIS A LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 17 DE NOVIEMBRE DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UN ARTÍCULO 47 BIS A LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 17 DE NOVIEMBRE DE 2023.**
 
 PRIMERO.- Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2646,7 +2670,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, al primer día del mes
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, base III, de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a), de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3, fracciones XVII y XVIII, 7, párrafo primero, 10, fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los diecisiete días del mes de noviembre del año dos míl veintitrés. EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MTRO. MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUIZ SUÁREZ.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN,JESÚS OFELIA ANGULO GUERRERO.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA LA FRACCIÓN IX Y X, Y SE ADICIONA LA FRACCIÓN XI AL ARTÍCULO 59 DE LA LEY DE DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 26 DE DICIEMBRE DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA LA FRACCIÓN IX Y X, Y SE ADICIONA LA FRACCIÓN XI AL ARTÍCULO 59 DE LA LEY DE DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 26 DE DICIEMBRE DE 2023.**
 
 PRIMERO. Remítase a la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2654,7 +2678,7 @@ SEGUNDO. El presente decreto entrará en vigor al día siguiente de su publicaci
 
 Palacio Legislativo del Congreso de la Ciudad de México, a los catorce días del mes de noviembre del año dos mil veintitrés. POR LA MESA DIRECTIVA.- DIPUTADA MARÍA GABRIELA SALIDO MAGOS, PRESIDENTA.- DIPUTADA MARCELA FUENTE CASTILLO, SECRETARIA.- DIPUTADA ANA JOCELYN VILLAGRÁN VILLASANA, SECRETARIA.- (Firmas) Con fundamento en lo dispuesto por los artículos 122, apartado A, base III, de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a), de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3, fracciones XVII y XVIII, 7, párrafo primero, 10, fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintidós días del mes de diciembre del año dos mil veintitrés.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, DR. MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUIZ SUÁREZ.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, JESÚS OFELIA ANGULO GUERRERO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE SE ADICIONA UNA FRACCIÓN X BIS AL ARTÍCULO 47 DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE MARZO DE 2024..
+**TRANSITORIOS DEL DECRETO POR EL QUE SE SE ADICIONA UNA FRACCIÓN X BIS AL ARTÍCULO 47 DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE MARZO DE 2024..**
 
 PRIMERO. - Remítase a la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2664,7 +2688,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los seis días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, base III, de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a), de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3, fracciones XVII y XVIII, 7, párrafo primero, 10, fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, al primer día del mes de marzo del año dos mil veinticuatro.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, DR. MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUIZ SUÁREZ.- FIRMA.-EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, JUAN GERARDO LÓPEZ HERNÁNDEZ.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA EL PÁRRAFO PRIMERO DEL ARTÍCULO 31 BIS; SE MODIFICA LA FRACCIÓN VIII Y SE ADICIONA UN QUINTO PÁRRAFO, RECORRIENDO EL SUBSECUENTE DEL ARTÍCULO 44; SE MODIFICA EL INCISO B) Y SE ADICIONA UN INCISO C) A LA FRACCIÓN VI DEL ARTÍCULO 112; SE ADICIONA UN ARTÍCULO 113 BIS, Y SE MODIFICA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 115, TODOS DE LA LEY DE LOS DERECHOS DE LAS NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 15 DE MARZO DE 2024..
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA EL PÁRRAFO PRIMERO DEL ARTÍCULO 31 BIS; SE MODIFICA LA FRACCIÓN VIII Y SE ADICIONA UN QUINTO PÁRRAFO, RECORRIENDO EL SUBSECUENTE DEL ARTÍCULO 44; SE MODIFICA EL INCISO B) Y SE ADICIONA UN INCISO C) A LA FRACCIÓN VI DEL ARTÍCULO 112; SE ADICIONA UN ARTÍCULO 113 BIS, Y SE MODIFICA EL SEGUNDO PÁRRAFO DEL ARTÍCULO 115, TODOS DE LA LEY DE LOS DERECHOS DE LAS NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 15 DE MARZO DE 2024..**
 
 PRIMERO. - Remítase a la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2676,7 +2700,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los seis días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, base III, de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a), de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3, fracciones XVII y XVIII, 7, párrafo primero, 10, fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los catorce días del mes de marzo del año dos mil veinticuatro.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, DR. MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUIZ SUÁREZ.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, JUAN GERARDO LÓPEZ HERNÁNDEZ.- FIRMA.- LA SECRETARIA DE MUJERES, INGRID AURORA GÓMEZ SARACÍBAR.- FIRMA. .
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL PRIMER PÁRRAFO Y SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 75; SE REFORMA EL ARTÍCULO 76; LAS FRACCIONES III Y IV DEL ARTÍCULO 85; EL PRIMER PÁRRAFO, LAS FRACCIONES I Y VI Y SE ADICIONA UNA FRACCIÓN I BIS, AL ARTÍCULO 87, DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 29 DE ABRIL DE 2024..
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL PRIMER PÁRRAFO Y SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 75; SE REFORMA EL ARTÍCULO 76; LAS FRACCIONES III Y IV DEL ARTÍCULO 85; EL PRIMER PÁRRAFO, LAS FRACCIONES I Y VI Y SE ADICIONA UNA FRACCIÓN I BIS, AL ARTÍCULO 87, DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 29 DE ABRIL DE 2024..**
 
 PRIMERO.- Remítase a la Jefatura de Gobierno de la Ciudad de México para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2686,7 +2710,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los diecinueve días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, base III, de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a), de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3, fracciones XVII y XVIII, 7, párrafo primero, 10, fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintinueve días del mes de abril del año dos mil veinticuatro.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, DR. MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUIZ SUÁREZ.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, JUAN GERARDO LÓPEZ HERNÁNDEZ.- FIRMA.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, NÉSTOR VARGAS SOLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICAN LAS FRACCIONES XVII Y XVIII, Y SE ADICIONA UNA FRACCIÓN XIX, DEL ARTÍCULO 47 DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, EN MATERIA DE SUICIDIO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 29 DE ABRIL DE 2024..
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICAN LAS FRACCIONES XVII Y XVIII, Y SE ADICIONA UNA FRACCIÓN XIX, DEL ARTÍCULO 47 DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, EN MATERIA DE SUICIDIO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 29 DE ABRIL DE 2024..**
 
 PRIMERO. Remítase a la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2696,7 +2720,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los diecinueve días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, base III, de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a), de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3, fracciones XVII y XVIII, 7, párrafo primero, 10, fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintinueve días del mes de abril del año dos mil veinticuatro.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, DR. MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUIZ SUÁREZ.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, JUAN GERARDO LÓPEZ HERNÁNDEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LAS FRACCIONES I, II, III, V, VI Y VII DEL ARTÍCULO 1, SE ADICIONA UNA FRACCIÓN XVIII BIS AL ARTÍCULO 4, Y SE REFORMAN LOS ARTÍCULOS 41 Y 43 DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 29 DE ABRIL DE 2024..
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LAS FRACCIONES I, II, III, V, VI Y VII DEL ARTÍCULO 1, SE ADICIONA UNA FRACCIÓN XVIII BIS AL ARTÍCULO 4, Y SE REFORMAN LOS ARTÍCULOS 41 Y 43 DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 29 DE ABRIL DE 2024..**
 
 PRIMERO.- Remítase a la Jefatura de Gobierno de la Ciudad de México para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2706,7 +2730,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los diecinueve días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, base III, de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a), de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3, fracciones XVII y XVIII, 7, párrafo primero, 10, fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintinueve días del mes de abril del año dos mil veinticuatro.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, DR. MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUIZ SUÁREZ.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, JUAN GERARDO LÓPEZ HERNÁNDEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN TRES ÚLTIMOS PÁRRAFOS AL ARTÍCULO 2 DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 29 DE ABRIL DE 2024..
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN TRES ÚLTIMOS PÁRRAFOS AL ARTÍCULO 2 DE LA LEY DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 29 DE ABRIL DE 2024..**
 
 PRIMERO.- Remítase a la Jefatura de Gobierno de la Ciudad de México para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

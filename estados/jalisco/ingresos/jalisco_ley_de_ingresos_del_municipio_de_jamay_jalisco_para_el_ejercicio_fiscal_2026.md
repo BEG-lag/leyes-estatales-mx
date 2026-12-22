@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-25'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Jamay, Jalisco para el ejercicio fiscal 2026
@@ -3992,39 +3994,15 @@ Año en cuestión de (de iniciativa de Ley)
 
 \$ 99,277,068.56
 
-\$ -
-
-\$ -
-
 A. Impuestos
 
 \$ 9,083,398.17
 
 \$ 9,446,734.10
 
-\$ -
-
-\$ -
-
 B. Cuotas y Aportaciones de Seguridad Social
 
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
-
 C. Contribuciones de Mejoras
-
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
 
 D. Derechos
 
@@ -4032,19 +4010,11 @@ D. Derechos
 
 \$ 20,016,651.31
 
-\$ -
-
-\$ -
-
 E. Productos
 
 \$ 2,401,000.35
 
 \$ 2,497,040.36
-
-\$ -
-
-\$ -
 
 F. Aprovechamientos
 
@@ -4052,19 +4022,7 @@ F. Aprovechamientos
 
 \$ 2,337,328.22
 
-\$ -
-
-\$ -
-
 G. Ingresos por Venta de Bienes y Prestación de Servicios
-
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
 
 H. Participaciones
 
@@ -4072,29 +4030,9 @@ H. Participaciones
 
 \$ 59,239,523.01
 
-\$ -
-
-\$ -
-
 I. Incentivos Derivados de la Colaboración Fiscal
 
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
-
 J. Transferencias y Asignaciones
-
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
 
 K. Convenios
 
@@ -4102,25 +4040,7 @@ K. Convenios
 
 \$ 5,739,791.55
 
-\$ -
-
-\$ -
-
 L. Otros Ingresos de Libre Disposición
-
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
 
 2\. Transferencias Federales Etiquetadas
 
@@ -4128,81 +4048,23 @@ L. Otros Ingresos de Libre Disposición
 
 \$ 30,958,168.96
 
-\$ -
-
-\$ -
-
 A. Aportaciones
 
 \$ 29,767,470.15
 
 \$ 30,958,168.96
 
-\$ -
-
-\$ -
-
 B. Convenios
-
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
 
 C. Fondos Distintos de Aportaciones
 
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
-
 D. Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones
-
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
 
 E. Otras Transferencias Federales Etiquetadas
 
-\-
-
-\-
-
-\-
-
-\-
-
-\$ -
-
 3\. Ingresos Derivados de Financiamientos
 
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
-
 A. Ingresos Derivados de Financiamientos
-
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
 
 4\. Total de Ingresos Proyectados
 
@@ -4210,41 +4072,13 @@ A. Ingresos Derivados de Financiamientos
 
 \$ 130,235,237.52
 
-\$ -
-
-\$ -
-
 Datos Informativos
 
 1\. Ingresos Derivados de Financiamientos con Fuente de Pago de Recursos de Libre Disposición \*\*
 
-\-
-
-\-
-
-\-
-
-\-
-
 2\. Ingresos Derivados de Financiamientos con Fuente de Pago de Transferencias Federales Etiquetadas
 
-\-
-
-\-
-
-\-
-
-\-
-
 3\. Ingresos Derivados de Financiamiento
-
-\-
-
-\-
-
-\-
-
-\-
 
 Formato 7 c) Resultados de Ingresos - LDF
 
@@ -4266,19 +4100,11 @@ Año del Ejercicio Vigente
 
 1\. Ingresos de Libre Disposición
 
-\$ -
-
-\$ -
-
 \$ 85,857,733.56
 
 \$ 65,219,851.73
 
 A. Impuestos
-
-\$ -
-
-\$ -
 
 \$ 10,492,883.27
 
@@ -4286,29 +4112,9 @@ A. Impuestos
 
 B. Cuotas y Aportaciones de Seguridad Social
 
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
-
 C. Contribuciones de Mejoras
 
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
-
 D. Derechos
-
-\$ -
-
-\$ -
 
 \$ 14,420,569.80
 
@@ -4316,19 +4122,11 @@ D. Derechos
 
 E. Productos
 
-\$ -
-
-\$ -
-
 \$ 325,454.30
 
 \$ 405,260.86
 
 F. Aprovechamientos
-
-\$ -
-
-\$ -
 
 \$ 4,203,499.58
 
@@ -4336,19 +4134,7 @@ F. Aprovechamientos
 
 G. Ingresos por Venta de Bienes y Prestación de Servicios
 
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
-
 H. Participaciones
-
-\$ -
-
-\$ -
 
 \$ 56,415,326.61
 
@@ -4356,49 +4142,13 @@ H. Participaciones
 
 I. Incentivos Derivados de la Colaboración Fiscal
 
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
-
 J. Transferencias y Asignaciones
-
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
 
 K. Convenios
 
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
-
 L. Otros Ingresos de Libre Disposición
 
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
-
 2\. Transferencias Federales Etiquetadas
-
-\$ -
-
-\$ -
 
 \$ 33,135,084.47
 
@@ -4406,79 +4156,25 @@ L. Otros Ingresos de Libre Disposición
 
 A. Aportaciones
 
-\$ -
-
-\$ -
-
 \$ 32,431,204.81
 
 \$ 17,945,451.40
 
 B. Convenios
 
-\$ -
-
-\$ -
-
 \$ 703,879.66
-
-\$ -
 
 C. Fondos Distintos de Aportaciones
 
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
-
 D. Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones
-
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
 
 E. Otras Transferencias Federales Etiquetadas
 
-\-
-
-\-
-
-\-
-
-\-
-
 3\. Ingresos Derivados de Financiamientos
-
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
 
 A. Ingresos Derivados de Financiamientos
 
-\$ -
-
-\$ -
-
-\$ -
-
-\$ -
-
 4\. Total de Resultados de Ingresos
-
-\$ -
-
-\$ -
 
 \$ 118,992,818.03
 
@@ -4488,33 +4184,9 @@ Datos Informativos
 
 1\. Ingresos Derivados de Financiamientos con Fuente de Pago de Recursos de Libre Disposición \*\*
 
-\-
-
-\-
-
-\-
-
-\-
-
 2\. Ingresos Derivados de Financiamientos con Fuente de Pago de Transferencias Federales Etiquetadas
 
-\-
-
-\-
-
-\-
-
-\-
-
 3\. Ingresos Derivados de Financiamiento
-
-\-
-
-\-
-
-\-
-
-\-
 
 2\. Los importes corresponden a los ingresos devengados al cierre trimestral más reciente disponible y estimados para el resto del ejercicio.
 
@@ -4527,5 +4199,3 @@ APROBACIÓN: 28 de noviembre de 2025
 PUBLICACIÓN: 25 de diciembre de 2025 sec. LXXIII
 
 VIGENCIA: 1 de enero de 2026
-
-PAGE \\\* MERGEFORMAT103

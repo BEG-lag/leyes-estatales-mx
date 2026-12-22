@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-04'
 ---
 
 # Ley de Ordenamiento Territorial y Desarrollo Urbano del Estado de Puebla
@@ -2916,7 +2917,7 @@ En caso de que se expidan licencias, permisos, autorizaciones o concesiones cont
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE ORDENAMIENTO TERRITORIAL Y DESARROLLO URBANO DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el Viernes 29 de diciembre de 2017, Número 20, Décima Quinta Sección, Tomo DXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE ORDENAMIENTO TERRITORIAL Y DESARROLLO URBANO DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el Viernes 29 de diciembre de 2017, Número 20, Décima Quinta Sección, Tomo DXII).**
 
 PRIMERO. La presente Ley entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2934,7 +2935,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción XXXVI del artículo 3 y el inciso d) de la fracción III del 35 de la Ley de Ordenamiento Territorial y Desarrollo Urbano del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 28 de noviembre de 2019, Número 18, Sexta Sección, Tomo DXXXV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción XXXVI del artículo 3 y el inciso d) de la fracción III del 35 de la Ley de Ordenamiento Territorial y Desarrollo Urbano del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 28 de noviembre de 2019, Número 18, Sexta Sección, Tomo DXXXV).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2946,7 +2947,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona la fracción XXXV Bis al artículo 3 de la Ley de Ordenamiento Territorial y Desarrollo Urbano del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 2 de octubre de 2020, Número 2, Décima Tercera Sección, Tomo DXLVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona la fracción XXXV Bis al artículo 3 de la Ley de Ordenamiento Territorial y Desarrollo Urbano del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 2 de octubre de 2020, Número 2, Décima Tercera Sección, Tomo DXLVI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2958,7 +2959,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el primer párrafo del artículo 115 y la fracción V del 116 de la Ley de Ordenamiento Territorial y Desarrollo Urbano del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 2 de octubre de 2020, Número 2, Décima Octava Sección, Tomo DXLVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el primer párrafo del artículo 115 y la fracción V del 116 de la Ley de Ordenamiento Territorial y Desarrollo Urbano del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 2 de octubre de 2020, Número 2, Décima Octava Sección, Tomo DXLVI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2968,7 +2969,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones V y VIII del artículo 6, la fracción XXXVIII del 16, los incisos d) y e) de la fracción II y la fracción XI del 35, la fracción II del 117 y el segundo párrafo del 127, y adiciona el inciso f) a la fracción II del artículo 35, todos de la Ley de Ordenamiento Territorial y Desarrollo Urbano del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 17 de febrero de 2021, Número 12, Quinta Sección, Tomo DL).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones V y VIII del artículo 6, la fracción XXXVIII del 16, los incisos d) y e) de la fracción II y la fracción XI del 35, la fracción II del 117 y el segundo párrafo del 127, y adiciona el inciso f) a la fracción II del artículo 35, todos de la Ley de Ordenamiento Territorial y Desarrollo Urbano del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 17 de febrero de 2021, Número 12, Quinta Sección, Tomo DL).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2980,7 +2981,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el segundo párrafo del artículo 32 de la Ley de Ordenamiento Territorial y Desarrollo Urbano del Estado de Puebla.; publicado en el Periódico Oficial del Estado, el viernes 9 de abril de 2021, Número 5, Cuarta Sección, Tomo DLII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el segundo párrafo del artículo 32 de la Ley de Ordenamiento Territorial y Desarrollo Urbano del Estado de Puebla.; publicado en el Periódico Oficial del Estado, el viernes 9 de abril de 2021, Número 5, Cuarta Sección, Tomo DLII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2990,7 +2991,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción XXX del artículo 3, la fracción I del 4, las fracciones III y XV del 16, el segundo párrafo del 115 y el 118 de la Ley de Ordenamiento Territorial y Desarrollo Urbano del Estado de Puebla; asimismo reforma la fracción XXIX del artículo 4, y la fracción I del 18, de la Ley de Vialidad para el Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 9 de junio de 2021, Número 7, Tercera Sección, Tomo DLIV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción XXX del artículo 3, la fracción I del 4, las fracciones III y XV del 16, el segundo párrafo del 115 y el 118 de la Ley de Ordenamiento Territorial y Desarrollo Urbano del Estado de Puebla; asimismo reforma la fracción XXIX del artículo 4, y la fracción I del 18, de la Ley de Vialidad para el Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 9 de junio de 2021, Número 7, Tercera Sección, Tomo DLIV).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3002,7 +3003,7 @@ Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III 
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones XLI y XLII del artículo 16 y se adiciona la fracción XLIII al artículo 16 de la Ley de Ordenamiento Territorial y Desarrollo Urbano del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 3 de noviembre de 2021, Número 2, Undécima Sección, Tomo DLIX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones XLI y XLII del artículo 16 y se adiciona la fracción XLIII al artículo 16 de la Ley de Ordenamiento Territorial y Desarrollo Urbano del Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 3 de noviembre de 2021, Número 2, Undécima Sección, Tomo DLIX).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3028,7 +3029,7 @@ Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III 
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona la fracción XVI Bis al artículo 14 y la XV Bis al artículo 16 de la Ley de Ordenamiento Territorial y Desarrollo Urbano del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 22 de marzo de 2024, Número 15, Tercera Edición Vespertina, Tomo DLXXXVII PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona la fracción XVI Bis al artículo 14 y la XV Bis al artículo 16 de la Ley de Ordenamiento Territorial y Desarrollo Urbano del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 22 de marzo de 2024, Número 15, Tercera Edición Vespertina, Tomo DLXXXVII PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
@@ -3038,7 +3039,7 @@ Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones IX y X y adiciona la fracción XI al artículo 4 de la Ley de Ordenamiento Territorial y Desarrollo Urbano del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 4 de diciembre de 2025, Número 4, Décima Séptima Edición Vespertina, Tomo DCVIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones IX y X y adiciona la fracción XI al artículo 4 de la Ley de Ordenamiento Territorial y Desarrollo Urbano del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 4 de diciembre de 2025, Número 4, Décima Séptima Edición Vespertina, Tomo DCVIII).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.
 
@@ -3050,7 +3051,7 @@ Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones XLII y XLIII del artículo 16, el artículo 110, el inciso a) de la fracción I del 130, y la fracción II del 132; y adiciona la fracción XXIV Bis al artículo 3 y la XLIV al 16 de la Ley de Ordenamiento Territorial y Desarrollo Urbano del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 4 de diciembre de 2025, Número 4, Décima Octava Edición Vespertina, Tomo DCVIII). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones XLII y XLIII del artículo 16, el artículo 110, el inciso a) de la fracción I del 130, y la fracción II del 132; y adiciona la fracción XXIV Bis al artículo 3 y la XLIV al 16 de la Ley de Ordenamiento Territorial y Desarrollo Urbano del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 4 de diciembre de 2025, Número 4, Décima Octava Edición Vespertina, Tomo DCVIII). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 

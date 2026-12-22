@@ -3,13 +3,14 @@ title: Ley de Hacienda del Municipio de Huhí, Yucatán
 slug: yucatan_ley_de_hacienda_del_municipio_de_huhi_yucatan
 kind: ley
 jurisdiction: Yucatán
-last_reform: '2016-12-31'
+last_reform: '2020-12-28'
 articles: 159
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/81878a_LEY%20DE%20HACIENDA%20HUHI.docx
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2016-12-31'
 ---
 
 # Ley de Hacienda del Municipio de Huhí, Yucatán

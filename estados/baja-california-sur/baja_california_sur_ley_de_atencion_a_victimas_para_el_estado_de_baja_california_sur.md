@@ -10,6 +10,9 @@ publisher: H. Congreso del Estado de Baja California Sur
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
+numbering_gaps:
+  missing: 5
+  duplicated: 0
 ---
 
 # Ley de Atención a Víctimas para el Estado de Baja California Sur
@@ -908,7 +911,7 @@ QUINTO.- El Fidecomiso del Fondo Estatal deberá quedar constituido dentro de lo
 
 DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO, DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS VEINTISIETE DÍAS DEL MES DE NOVIEMBRE DEL AÑO DOS MIL CATORCE. PRESIDENTA.- DIP. EDITH AGUILAR VILLAVICENCIO.- Rúbrica. SECRETARIA.- DIP. DORA ELDA OROPEZA VILLALEJO.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 2379
 

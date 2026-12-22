@@ -3,7 +3,7 @@ title: Ley para la Prevención y Atención del Desplazamiento Forzado Interno en
 slug: zacatecas_ley_para_la_prevencion_y_atencion_del_desplazamiento_forzado_interno_en_el_estad_b758385c
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2022-10-02'
+last_reform: '2022-10-01'
 articles: 73
 source: https://www.congresozac.gob.mx/65/ley&cual=361&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

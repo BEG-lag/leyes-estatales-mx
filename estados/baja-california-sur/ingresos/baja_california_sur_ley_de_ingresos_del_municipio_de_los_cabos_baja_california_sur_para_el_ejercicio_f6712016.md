@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California Sur
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Los Cabos, Baja California Sur, para el Ejercicio Fiscal 2026
@@ -322,7 +323,7 @@ ARTÍCULO CUARTO.- Se derogan todas las disposiciones que se opongan a la presen
 
 DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 11 DÍAS DEL MES DE DICIEMBRE DEL AÑO 2025. PRESIDENTA.- DIP. MARÍA CRISTINA CONTRERAS REBOLLO.- Rúbrica. SECRETARIA.- DIP. KARINA OLIVAS PARRA.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 3298
 

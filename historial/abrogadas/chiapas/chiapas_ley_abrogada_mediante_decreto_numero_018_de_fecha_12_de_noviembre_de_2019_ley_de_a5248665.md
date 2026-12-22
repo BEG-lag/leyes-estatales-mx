@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2015-12-31'
 audit_note: LEY ABROGADA MEDIANTE DECRETO NUMERO 018 DE FECHA 12 DE NOVIEMBRE DE 2019. LEY DE PREVENCIÓN INTEGRAL PARA LAS COMUNIDADES SEGURAS EN EL ESTADO DE CHIAPAS
 ---
 

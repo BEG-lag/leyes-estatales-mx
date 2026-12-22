@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-07-31'
 ---
 
 # Ley de Desarrollo Económico y Fomento al Empleo del Estado de Yucatán
@@ -812,7 +813,7 @@ Publicado en el Diario Oficial el 11 de Agosto de 2010
 
 LEY DE MEJORA REGULATORIA DEL ESTADO DE YUCATÁN
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 ARTÍCULO PRIMERO.- Esta Ley entrará en vigor el primero de enero del año 2011, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -862,7 +863,7 @@ Publicado en el Diario Oficial el 15 de Febrero de 2013
 
 ARTÍCULO ÚNICO.- Se reforma la numeración y se deroga la denominación del Capítulo I, del Título Primero para quedar como “Capítulo Único”; se reforma el párrafo primero del artículo 2; se reforman los artículos 3 y 4; se reforman las fracciones II y XVIII del artículo 5; se reforma el artículo 6; se reforman las fracciones I, IV, V y VI del artículo 8; se reforma la denominación del Capítulo II, del Título Segundo, “De de la Secretaría” para quedar como “De la Secretaría”; se reforma la fracción IV del artículo 10; se reforma la denominación del Capítulo IV, del Título Segundo, “Del Consejo Estatal Consultivo para el Desarrollo Económico y Fomento al Empleo” para quedar como “Del Consejo Consultivo”; se reforman los artículos 11, 12 y 13; se adiciona un artículo 13 Bis; se reforma la denominación del Capítulo I, del Título Tercero, “Del Programa Rector para el Desarrollo Económico” para quedar como “Del Programa Rector”; se reforman los artículos 15, 16, 17, 20 y 22; se reforma el párrafo primero del artículo 45, y se reforma el artículo 46, todos de la Ley de Desarrollo Económico y Fomento al Empleo del Estado de Yucatán, para quedar como sigue:
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 Artículo Primero.-Este Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -1016,7 +1017,7 @@ Artículo cuadragésimo tercero. Se reforma el inciso d) y se adiciona el inciso
 
 Artículo cuadragésimo cuarto. Se deroga el inciso c) de la fracción IV del artículo 25 de la Ley de Salud Mental del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s:**
+**Transitorio s:**
 
 Artículo primero. Entrada en vigor
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Michoacán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2018-10-05'
 ---
 
 # Ley de Pensiones Civiles para el Estado de Michoacán
@@ -774,7 +775,7 @@ Firmado.
 
 N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS
 
-TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE LEY.
+**TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE LEY.**
 
 P.O. 31 DE ENERO DE 1983.
 

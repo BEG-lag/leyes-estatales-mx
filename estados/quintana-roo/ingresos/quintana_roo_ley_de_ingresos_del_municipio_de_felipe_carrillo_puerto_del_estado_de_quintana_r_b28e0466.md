@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-10'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Felipe Carrillo Puerto, del Estado de Quintana Roo, para el Ejercicio Fiscal 2026
@@ -126,7 +128,7 @@ Anteriores Pendientes de Liquidación o Pago
 
 5 Panteones 69,842
 
-Alineamientos de predios, cartas de factibilidad y/o 6 constancias del uso de suelo, número oficial, medición de predios y/o solares del fundo legal y servicios catastrales
+837,489 Alineamientos de predios, cartas de factibilidad y/o 6 constancias del uso de suelo, número oficial, medición de predios y/o solares del fundo legal y servicios catastrales
 
 0 Licencias y refrendos de funcionamiento comercial, industrial 7 y de servicios
 
@@ -150,13 +152,11 @@ Rastro e inspección sanitaria 217,500
 
 20 De la verificación, control y fiscalización de obra pública 655,317
 
-21 Servicios en materia de ecología y protección al ambiente
-
-22 De los servicios en materia de protección civil 4,952,097 23 De los servicios que presta la unidad de vinculación
+21 Servicios en materia de ecología y protección al ambiente 1,248 22 De los servicios en materia de protección civil 4,952,097 23 De los servicios que presta la unidad de vinculación
 
 24 De los derechos por la ejecución de la Obra Pública 0
 
-De los Derechos de Saneamiento Ambiental 355,182
+De los Derechos de Saneamiento Ambiental 25 355,182
 
 26 De los servicios que Presta la Unidad de Control Animal 1
 
@@ -196,7 +196,7 @@ Arrendamiento, explotación o enajenación de empresas 3 municipales 0 4 Crédit
 
 6 Productos diversos 3,851,133
 
-Productos no Comprendidos en la Ley de Ingresos
+Productos no Comprendidos en la Ley de Ingresos 0
 
 59 Vigente, Causados en Ejercicios Fiscales Anteriores
 
@@ -212,7 +212,7 @@ Pendientes de Liquidación o Pago
 
 62 Aprovechamientos Patrimoniales 0
 
-Venta o explotación de bienes muebles e inmuebles propiedad del municipio
+0 Venta o explotación de bienes muebles e inmuebles 1 propiedad del municipio
 
 63 Accesorios de Aprovechamientos 326,637
 
@@ -276,7 +276,7 @@ No Monetarias con Participación Estatal Mayoritaria Ingresos por Venta de Biene
 
 Estatal Mayoritaria
 
-Ingresos por Venta de Bienes y Prestación de Servicios
+Ingresos por Venta de Bienes y Prestación de Servicios 0
 
 78 de los Poderes Legislativo y Judicial, y de los Órganos
 
@@ -338,7 +338,11 @@ preservación y limpieza de la zona federal marítimo terrestre
 
 85 Fondos Distintos de Aportaciones
 
-TRANSFERENCIAS, ASIGNACIONES, SUBSIDIOS Y SUBVENCIONES, Y PENSIONES Y JUBILACIONES
+TRANSFERENCIAS, ASIGNACIONES, SUBSIDIOS Y
+
+9 0
+
+SUBVENCIONES, Y PENSIONES Y JUBILACIONES
 
 91 Transferencias y Asignaciones 0
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-07-12'
 ---
 
 # Ley de Obras Públicas del Estado de Campeche
@@ -838,7 +839,7 @@ C. Merck Lenín Estrada Mendoza, Diputado Presidente.- C. María del Carmen Guad
 
 DECRETO 122, QUE REFORMÓ EL ARTÍCULO 4 Y EL PÁRRAFO PRIMERO DEL ARTÍCULO 22, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 1749 SEGUNDA SECCIÓN DE FECHA 22 DE AGOSTO DE 2022.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -852,7 +853,7 @@ C. Alejandro Gómez Cazarín, Diputado Presidente.- C. Jorge Pérez Falconi, Dip
 
 DECRETO 249, QUE REFORMÓ LA DENOMINACIÓN DEL CAPÍTULO VIII PARA QUEDAR COMO “DE LOS MEDIOS DE DEFENSA”; ADICIONÓ UN ARTÍCULO 72 Y DEROGÓ EL PÁRRAFO SEGUNDO DEL ARTÍCULO 48, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 1975, TERCERA SECCIÓN, DE FECHA 27 DE JULIO DE 2023.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 

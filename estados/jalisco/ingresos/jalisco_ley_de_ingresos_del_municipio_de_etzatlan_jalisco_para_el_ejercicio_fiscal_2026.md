@@ -10,9 +10,11 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-25'
 numbering_gaps:
   missing: 1
   duplicated: 0
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Etzatlán, Jalisco para el ejercicio fiscal 2026
@@ -4973,9 +4975,279 @@ FORMATOS CONAC
 
 (Artículo 18 de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios
 
-Concepto 2025202620272028202920301. Ingresos de Libre Disposición 94,013,58091,994,18995,673,957 - - - A. Impuestos10,337,28815,265,12915,875 ,734- - - B. Cuotas y Aportaciones de Seguridad Social- - - - - - C. Contribuciones de Mejoras- - - - - - D. Derechos13,910,67214,467,09915,045,783 - - - E. Productos392,732408,441424,779- - - F. Aprovechamientos92,16595,85199,685 - - - G. Ingresos por Venta de Bienes y Prestación de Servicios- 0- - - - H. Participaciones69,280,72361,757,66964,227,976 - - - I. Incentivos Derivados de la Colaboración Fiscal- - - - - - J. Transferencias y Asignaciones- - - - - - K. Convenios- - - - - - L. Otros Ingresos de Libre Disposición- - - - - - - 2. Transferencias Federales Etiquetadas 26,393,99829,781,08630,972.329 - - - A. Aportaciones26,393,99829,781,08630,972,329 - - - B. Convenios- - - - - - C. Fondos Distintos de Aportaciones- - - - - - D. Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones- - - - - - E. Otras Transferencias Federales Etiquetadas- - - - - - 3. Ingresos Derivados de Financiamientos - - - - - - A. Ingresos Derivados de Financiamientos- - - - - - 4. Total de Ingresos Proyectados120,407,578121,775,276126,646,286 - - - Datos Informativos1. Ingresos Derivados de Financiamientos con Fuente de Pago de Recursos de Libre Disposición \*\*- - - - - - 2. Ingresos Derivados de Financiamientos con Fuente de Pago de Transferencias Federales Etiquetadas- - - - - - 3. Ingresos Derivados de Financiamiento MUNICIPIO DE ETZATLÁN JALISCOProyecciones de Ingresos - LDF (PESOS)(CIFRAS NOMINALES)Concepto 2025202620272028202920301. Ingresos de Libre Disposición 94,013,58091,994,18995,673,957 - - - A. Impuestos10,337,28815,265,12915,875 ,734- - - B. Cuotas y Aportaciones de Seguridad Social- - - - - - C. Contribuciones de Mejoras- - - - - - D. Derechos13,910,67214,467,09915,045,783 - - - E. Productos392,732408,441424,779- - - F. Aprovechamientos92,16595,85199,685 - - - G. Ingresos por Venta de Bienes y Prestación de Servicios- 0- - - - H. Participaciones69,280,72361,757,66964,227,976 - - - I. Incentivos Derivados de la Colaboración Fiscal- - - - - - J. Transferencias y Asignaciones- - - - - - K. Convenios- - - - - - L. Otros Ingresos de Libre Disposición- - - - - - - 2. Transferencias Federales Etiquetadas 26,393,99829,781,08630,972.329 - - - A. Aportaciones26,393,99829,781,08630,972,329 - - - B. Convenios- - - - - - C. Fondos Distintos de Aportaciones- - - - - - D. Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones- - - - - - E. Otras Transferencias Federales Etiquetadas- - - - - - 3. Ingresos Derivados de Financiamientos - - - - - - A. Ingresos Derivados de Financiamientos- - - - - - 4. Total de Ingresos Proyectados120,407,578121,775,276126,646,286 - - - Datos Informativos1. Ingresos Derivados de Financiamientos con Fuente de Pago de Recursos de Libre Disposición \*\*- - - - - - 2. Ingresos Derivados de Financiamientos con Fuente de Pago de Transferencias Federales Etiquetadas- - - - - - 3. Ingresos Derivados de Financiamiento MUNICIPIO DE ETZATLÁN JALISCOProyecciones de Ingresos - LDF (PESOS)(CIFRAS NOMINALES)
+Concepto
 
-Concepto 2018 2019 2020 2022 2023 2024 1. Ingresos de Libre Disposición - - - 104,406,849 53,527,786107,444,775A. Impuestos- - - 12,302,357 9,037,69514,944,821B. Cuotas y Aportaciones de Seguridad Social- - - - - - C. Contribuciones de Mejoras- - - - - - D. Derechos- - - 11,448,416 110,629,44513,820,057E. Productos- - - 68,696 25,616442,545F. Aprovechamientos- - - - 7,719,74916,441,210G. Ingresos por Venta de Bienes y Prestación de Servicios- - - 40,178,471 - - H. Participaciones- - - 40,408,909 26,115,28161,796,142I. Incentivos Derivados de la Colaboración Fiscal- - - - - - J. Transferencias y Asignaciones- - - - - - K. Convenios- - - - - - L. Otros Ingresos de Libre Disposición- - - - - - 2. Transferencias Federales Etiquetadas - - - 36,730,20714,720,27890,772766A. Aportaciones- - - 23,319,207 14,683,27827,476,552B. Convenios- - - - 37,0002,796,214C. Fondos Distintos de Aportaciones- - - 13,411,000 - - D. Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones- - - - - - E. Otras Transferencias Federales Etiquetadas- - - - - - 3. Ingresos Derivados de Financiamientos - - - - - - A. Ingresos Derivados de Financiamientos- - - - - - 4. Total de Resultados de Ingresos- - - 141,137,055 68,248,065137,717,541Datos Informativos1. Ingresos Derivados de Financiamientos con Fuente de Pago de Recursos de Libre Disposición \*\*- - - - - - 2. Ingresos Derivados de Financiamientos con Fuente de Pago de Transferencias Federales Etiquetadas- - - - - - 3. Ingresos Derivados de Financiamiento (PESOS)MUNICIPIO DE ETZATLAN JALISCOResultados de Ingresos - LDFConcepto 2018 2019 2020 2022 2023 2024 1. Ingresos de Libre Disposición - - - 104,406,849 53,527,786107,444,775A. Impuestos- - - 12,302,357 9,037,69514,944,821B. Cuotas y Aportaciones de Seguridad Social- - - - - - C. Contribuciones de Mejoras- - - - - - D. Derechos- - - 11,448,416 110,629,44513,820,057E. Productos- - - 68,696 25,616442,545F. Aprovechamientos- - - - 7,719,74916,441,210G. Ingresos por Venta de Bienes y Prestación de Servicios- - - 40,178,471 - - H. Participaciones- - - 40,408,909 26,115,28161,796,142I. Incentivos Derivados de la Colaboración Fiscal- - - - - - J. Transferencias y Asignaciones- - - - - - K. Convenios- - - - - - L. Otros Ingresos de Libre Disposición- - - - - - 2. Transferencias Federales Etiquetadas - - - 36,730,20714,720,27890,772766A. Aportaciones- - - 23,319,207 14,683,27827,476,552B. Convenios- - - - 37,0002,796,214C. Fondos Distintos de Aportaciones- - - 13,411,000 - - D. Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones- - - - - - E. Otras Transferencias Federales Etiquetadas- - - - - - 3. Ingresos Derivados de Financiamientos - - - - - - A. Ingresos Derivados de Financiamientos- - - - - - 4. Total de Resultados de Ingresos- - - 141,137,055 68,248,065137,717,541Datos Informativos1. Ingresos Derivados de Financiamientos con Fuente de Pago de Recursos de Libre Disposición \*\*- - - - - - 2. Ingresos Derivados de Financiamientos con Fuente de Pago de Transferencias Federales Etiquetadas- - - - - - 3. Ingresos Derivados de Financiamiento (PESOS)MUNICIPIO DE ETZATLAN JALISCOResultados de Ingresos - LDF
+2025
+
+2026
+
+2027
+
+2028
+
+2029
+
+2030
+
+1\. Ingresos de Libre Disposición
+
+94,013,580
+
+91,994,189
+
+95,673,957
+
+A. Impuestos
+
+10,337,288
+
+15,265,129
+
+15,875 ,734
+
+B. Cuotas y Aportaciones de Seguridad Social
+
+C. Contribuciones de Mejoras
+
+D. Derechos
+
+13,910,672
+
+14,467,099
+
+15,045,783
+
+E. Productos
+
+392,732
+
+408,441
+
+424,779
+
+F. Aprovechamientos
+
+92,165
+
+95,851
+
+99,685
+
+G. Ingresos por Venta de Bienes y Prestación de Servicios
+
+0
+
+H. Participaciones
+
+69,280,723
+
+61,757,669
+
+64,227,976
+
+I. Incentivos Derivados de la Colaboración Fiscal
+
+J. Transferencias y Asignaciones
+
+K. Convenios
+
+L. Otros Ingresos de Libre Disposición
+
+2\. Transferencias Federales Etiquetadas
+
+26,393,998
+
+29,781,086
+
+30,972.329
+
+A. Aportaciones
+
+26,393,998
+
+29,781,086
+
+30,972,329
+
+B. Convenios
+
+C. Fondos Distintos de Aportaciones
+
+D. Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y
+
+Jubilaciones
+
+E. Otras Transferencias Federales Etiquetadas
+
+3\. Ingresos Derivados de Financiamientos
+
+A. Ingresos Derivados de Financiamientos
+
+4\. Total de Ingresos Proyectados
+
+120,407,578
+
+121,775,276
+
+126,646,286
+
+Datos Informativos
+
+1\. Ingresos Derivados de Financiamientos con Fuente de Pago de Recursos de Libre
+
+Disposición \*\*
+
+2\. Ingresos Derivados de Financiamientos con Fuente de Pago de Transferencias
+
+Federales Etiquetadas
+
+3\. Ingresos Derivados de Financiamiento
+
+MUNICIPIO DE ETZATLÁN JALISCO
+
+Proyecciones de Ingresos - LDF
+
+(PESOS)
+
+(CIFRAS NOMINALES)
+
+Concepto
+
+2018
+
+2019
+
+2020
+
+2022
+
+2023
+
+2024
+
+1\. Ingresos de Libre Disposición
+
+104,406,849
+
+53,527,786
+
+107,444,775
+
+A. Impuestos
+
+12,302,357
+
+9,037,695
+
+14,944,821
+
+B. Cuotas y Aportaciones de Seguridad Social
+
+C. Contribuciones de Mejoras
+
+D. Derechos
+
+11,448,416
+
+110,629,445
+
+13,820,057
+
+E. Productos
+
+68,696
+
+25,616
+
+442,545
+
+F. Aprovechamientos
+
+7,719,749
+
+16,441,210
+
+G. Ingresos por Venta de Bienes y Prestación de Servicios
+
+40,178,471
+
+H. Participaciones
+
+40,408,909
+
+26,115,281
+
+61,796,142
+
+I. Incentivos Derivados de la Colaboración Fiscal
+
+J. Transferencias y Asignaciones
+
+K. Convenios
+
+L. Otros Ingresos de Libre Disposición
+
+2\. Transferencias Federales Etiquetadas
+
+36,730,207
+
+14,720,278
+
+90,772766
+
+A. Aportaciones
+
+23,319,207
+
+14,683,278
+
+27,476,552
+
+B. Convenios
+
+37,000
+
+2,796,214
+
+C. Fondos Distintos de Aportaciones
+
+13,411,000
+
+D. Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y
+
+Jubilaciones
+
+E. Otras Transferencias Federales Etiquetadas
+
+3\. Ingresos Derivados de Financiamientos
+
+A. Ingresos Derivados de Financiamientos
+
+4\. Total de Resultados de Ingresos
+
+141,137,055
+
+68,248,065
+
+137,717,541
+
+Datos Informativos
+
+1\. Ingresos Derivados de Financiamientos con Fuente de Pago de Recursos de Libre
+
+Disposición \*\*
+
+2\. Ingresos Derivados de Financiamientos con Fuente de Pago de Transferencias
+
+Federales Etiquetadas
+
+3\. Ingresos Derivados de Financiamiento
+
+(PESOS)
+
+MUNICIPIO DE ETZATLAN JALISCO
+
+Resultados de Ingresos - LDF
 
 LEY DE INGRESOS DEL MUNICIPIO DE ETZATLÁN
 

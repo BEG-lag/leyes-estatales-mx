@@ -4,12 +4,16 @@ slug: durango_ley_de_proteccion_civil_del_estado_de_durango
 kind: ley
 jurisdiction: Durango
 last_reform: '2025-12-14'
-articles: 170
+articles: 171
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20PROTECCION%20CIVIL.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-14'
+numbering_gaps:
+  missing: 1
+  duplicated: 0
 ---
 
 # Ley de Protección Civil del Estado de Durango
@@ -1424,7 +1428,9 @@ Las autoridades estatales y municipales y los órganos político administrativos
 
 La autorización de permisos de uso de suelo o de utilización por parte de servidores públicos de cualquiera de los tres niveles de gobierno, que no cuenten con la aprobación correspondiente, se considerará una conducta grave, la cual se sancionará de acuerdo con la Ley de Responsabilidad de los Servidores Públicos respectiva, además de constituir un hecho delictivo en los términos de esta Ley y de las demás disposiciones legales aplicables.
 
-ARTÍCULO. 154. Cuando se pretenda realizar la construcción o ampliación de una empresa o inmueble el propietario, arrendador, gerente, responsable o poseedor del mismo está obligado a presentar ante la autoridad competente de protección civil el proyecto ejecutivo con las especificaciones establecidas en la normatividad aplicable en materia de protección civil.
+###### ARTÍCULO 154.
+
+Cuando se pretenda realizar la construcción o ampliación de una empresa o inmueble el propietario, arrendador, gerente, responsable o poseedor del mismo está obligado a presentar ante la autoridad competente de protección civil el proyecto ejecutivo con las especificaciones establecidas en la normatividad aplicable en materia de protección civil.
 
 #### CAPÍTULO XXIII · DE LA ATENCIÓN A LA POBLACIÓN RURAL AFECTADA POR CONTINGENCIAS CLIMATOLÓGICAS
 
@@ -1580,8 +1586,6 @@ DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE; DIP. ADRIANA DE JESÚS VILLA HUIZAR, S
 
 DECRETO 322, LXVII LEGISLATURA, PERIODICO OFICIAL No. 104 DE FECHA 28 DE DICIEMBRE DE 2017.
 
-\----------------------------------------------------------------------------------------------------------------------
-
 DECRETO 304, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 36 DE FECHA 3 DE MAYO DE 2020.
 
 ARTÍCULO ÚNICO: Se adiciona un cuarto párrafo al artículo 41 de la Ley de Protección Civil del Estado de Durango.
@@ -1597,8 +1601,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (21) veintiún días del mes de abril del año (2020) dos mil veinte.
 
 DIP. MARIA ELENA GONZÁLEZ RIVERA, PRESIDENTA; DIP. ALEJANDRO JURADO FLORES, SECRETARIO; DIP. MARIO ALFONSO DELGADO MENDOZA, SECRETARIO. RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 305, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 36 DE FECHA 3 DE MAYO DE 2020.
 
@@ -1616,8 +1618,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MARIA ELENA GONZÁLEZ RIVERA, PRESIDENTA; DIP. ALEJANDRO JURADO FLORES, SECRETARIO; DIP. MARIO ALFONSO DELGADO MENDOZA, SECRETARIO. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 230, LXIX LEGISLATURA, PERIODICO OFICIAL No. 21 EXT. DE FECHA 08 DE NOVIEMBRE DE 2022.
 
 Artículo Único. – Se reforma la fracción XIII del artículo 47 de la Ley de Protección Civil del Estado de Durango.
@@ -1634,8 +1634,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 234, LXIX LEGISLATURA, PERIODICO OFICIAL No. 90 DE FECHA 10 DE NOVIEMBRE DE 2022.
 
 ARTÍCULO ÚNICO. - Se reforman el artículo 3; el último párrafo del artículo 31, la fracción IV del artículo 62, la fracción IX del artículo 66 y el artículo 80, todos de la Ley de Protección Civil del Estado de Durango.
@@ -1651,8 +1649,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (26) veintiséis días del mes de octubre del año (2022) dos mil veintidós.
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 302, LXX LEGISLATURA, PERIODICO OFICIAL No. 100 DE FECHA 14 DE DICIEMBRE DE 2025.
 

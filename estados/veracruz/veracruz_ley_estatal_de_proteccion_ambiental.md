@@ -4,12 +4,13 @@ slug: veracruz_ley_estatal_de_proteccion_ambiental
 kind: ley
 jurisdiction: Veracruz
 last_reform: '2026-10-19'
-articles: 260
+articles: 261
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/LEYESTATALDEPROTECCIONAMBIENTAL19102026.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-10-19'
 ---
 
 # Ley Estatal de Protección Ambiental
@@ -2278,7 +2279,9 @@ IX. Cualquier otra práctica que se realice con la finalidad de modificar los re
 
 *REFORMADO, G.O. 16 DE JULIO DE 2014*
 
-Artículos 146 Bis 2.- Los concesionarios de verificentros deberán otorgar una fianza, a través de institución legalmente facultada para ello, para garantizar el cumplimiento de las obligaciones y condiciones establecidas en esta Ley, su Reglamento, el Programa de Verificación Vehicular y la concesión correspondiente, así como el buen uso de la documentación que acredite la verificación de los vehículos y el pago de multas correspondientes, por el equivalente a cinco mil días de salario mínimo general vigente en el área geográfica que corresponda. Esta garantía deberá mantenerse en vigor durante todo el período de la concesión.
+###### Artículo 146 Bis 2.
+
+Los concesionarios de verificentros deberán otorgar una fianza, a través de institución legalmente facultada para ello, para garantizar el cumplimiento de las obligaciones y condiciones establecidas en esta Ley, su Reglamento, el Programa de Verificación Vehicular y la concesión correspondiente, así como el buen uso de la documentación que acredite la verificación de los vehículos y el pago de multas correspondientes, por el equivalente a cinco mil días de salario mínimo general vigente en el área geográfica que corresponda. Esta garantía deberá mantenerse en vigor durante todo el período de la concesión.
 
 *REFORMADO, G.O. 16 DE JULIO DE 2014*
 
@@ -3530,7 +3533,9 @@ QUE REFORMA, DEROGA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY DE DESARROLLO FO
 
 *Reforma MUNICIPIO LIBRE, DE LA LEY ORGÁNICA DEL PODER EJECUTIVO Y DE LA LEY número ESTATAL DE PROTECCIÓN AMBIENTAL DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE, PARA QUEDAR COMO SIGUE:*
 
-ARTÍCULO PRIMERO: … ARTÍCULO SEGUNDO: … ARTICULO TERCERO: … ARTÍCULO CUARTO: Se reforma la fracción VIII y se deroga la fracción X, ambas del Apartado A, del artículo 7 de la Ley Estatal de Protección Ambiental, para quedar como sigue:
+7 ARTÍCULO PRIMERO: … ARTÍCULO SEGUNDO: … ARTICULO TERCERO: … ARTÍCULO CUARTO: Se reforma la fracción VIII y se deroga la fracción X, ambas del Apartado A, del artículo 7 de la Ley Estatal de Protección Ambiental, para quedar como sigue:
+
+…
 
 **TRANSITORIOS**
 

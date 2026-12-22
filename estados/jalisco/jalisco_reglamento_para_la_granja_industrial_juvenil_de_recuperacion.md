@@ -8,7 +8,7 @@ articles: 97
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20para%20la%20Granja%20Industrial%20Juvenil%20de%20Recuperaci%C3%B3n.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '1986-07-17'
 ---

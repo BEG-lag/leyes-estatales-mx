@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-11-10'
 ---
 
 # Ley para el Gobierno y Administración de los Municipios del Estado de Guanajuato
@@ -5152,7 +5153,7 @@ EL SECRETARIO DE GOBIERNO
 
 J. JESÚS OVIEDO HERRERA
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 P.O. 13 DE NOVIEMBRE DE 2025, DECRETO LEGISLATIVO 99
 

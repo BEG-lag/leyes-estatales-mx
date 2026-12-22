@@ -8,7 +8,7 @@ articles: 28
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20QUE%20CREA%20EL%20CENTRO%20CULTURAL%20Y%20DE%20CONVENCIONES.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2017-11-16'
 ---
@@ -327,8 +327,6 @@ DIP. JORGE HERRERA DELGADO, PRESIDENTE.- DIP. SONIA CATALINA MERCADO GALLEGOS, S
 
 DECRETO 465, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 23 DE FECHA 21 DE MARZO DE 2010.
 
-\---------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 135, LXVI LEGISLATURA, PERIODICO OFICIAL No. 38 DE FECHA 11 DE MAYO DE 2017.
 
 ARTÍCULO ÚNICO.- Se reforman los Artículos 12 en su fracción X y 26 de la Ley que Crea el Centro Cultural y de Convenciones del Estado de Durango, para quedar como sigue:
@@ -342,8 +340,6 @@ El Ciudadano Gobernador del Estado sancionará, promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo. a los (05) cinco días del mes de abril de (2017) dos mil diecisiete.
 
 DIP. GINA GERARDINA CAMPUZANO GONZÁLEZ, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. MAR GRECIA OLIVA GUERRERO, SECRETARIA. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 219, LXVII LEGISLATURA, PERIODICO OFICIAL 92 DE FECHA 16 DE NOVIEMBRE DE 2017.
 

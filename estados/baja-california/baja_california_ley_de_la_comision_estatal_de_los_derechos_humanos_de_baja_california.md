@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-02-14'
 ---
 
 # Ley de la Comisión Estatal de los Derechos Humanos de Baja California
@@ -1068,7 +1069,7 @@ ARTICULO 61.- Fue reformado por Decreto No. 376, publicado en el Periódico Ofic
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 523, POR EL QUE SE REFORMA EL ARTÍCULO 26; PUBLICADO EN EL PERIÓDICO OFICIAL No. 34, SECCIÓN VI, TOMO CXXIII, DE FECHA 29 DE JULIO DE 2016, EXPEDIDO POR LA H. XXI LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LA MADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado
 

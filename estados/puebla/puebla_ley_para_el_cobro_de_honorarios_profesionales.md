@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1934-11-13'
 ---
 
 # Ley para el Cobro de Honorarios Profesionales
@@ -372,15 +373,9 @@ Superficies de a 25 hectáreas “ 2.00 “
 
 “ “ “ 26 50 “ “ 1.75 “
 
-“
-
 “ “ “ 51 100 “ “ 1.50 “
 
-“
-
 “ “ “ 101 1000 “ “ 1.25 “
-
-“
 
 “ “ “ 1000 en adelante……………… “ 0.90 “
 
@@ -420,7 +415,7 @@ Las anteriores tarifas se aplicarán en climas benignos; si el lugar donde deban
 
 ## TRANSITORIOS
 
-(Del DECRETO del XXX Congreso Constitucional del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el martes 13 de noviembre de 1934, Numero 39, Tomo CXXXIII).
+**(Del DECRETO del XXX Congreso Constitucional del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el martes 13 de noviembre de 1934, Numero 39, Tomo CXXXIII).**
 
 Artículo 1. Los asuntos que se estén tramitando, se regirán conforme al arancel derogado, hasta su terminación, para lo cual, y sólo con ese único objeto entrará en vigor.
 

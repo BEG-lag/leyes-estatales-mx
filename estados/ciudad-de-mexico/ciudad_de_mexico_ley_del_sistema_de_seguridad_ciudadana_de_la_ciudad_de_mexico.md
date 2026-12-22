@@ -8,11 +8,20 @@ articles: 160
 source: https://www.congresocdmx.gob.mx/archivo-5c4eef20aa5da7f77cdc474be941efec73dc7d22.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2023-06-15'
+pending_reforms:
+- published: '2025-12-19'
+  gazette: Gaceta Oficial de la Ciudad de México
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 19-12-2025 que este texto no incluye.
 ---
 
 # Ley del Sistema de Seguridad Ciudadana de la Ciudad de México
+
+### TÍTULO PRIMERO
+
+#### CAPITULO ÚNICO · DISPOSICIONES GENERALES
 
 ###### Artículo 1.
 
@@ -224,7 +233,7 @@ Las Alcaldías tendrán competencia en materia de seguridad ciudadana dentro de 
 
 Las autoridades adoptarán medidas administrativas, presupuestales a fin de prevenir los riesgos que originan los delitos, mitigar sus consecuencias, rehabilitar a las víctimas, victimarios y aquellas personas que hubieren sido afectadas; desmantelar la estructura patrimonial de la delincuencia a fin de garantizar la reutilización social de los bienes asegurados que causen abandono en los términos de las disposiciones aplicables y de aquellos cuya extinción de dominio se declare en sentencia firme, así como la salvaguarda y restitución del patrimonio de las víctimas.
 
-T Í T U L O S E G U N D O S I S T E M A D E S E G U R I D A D C I U D A D A N A
+### TÍTULO SEGUNDO · SISTEMA DE SEGURIDAD CIUDADANA
 
 ###### Artículo 12.
 
@@ -418,9 +427,9 @@ Las personas titulares de las Alcaldías podrán realizar funciones de proximida
 
 El Cabildo adoptará acuerdos en materia de seguridad ciudadana y prevención social del delito. Dichos acuerdos serán el resultado de la información proporcionada por los gabinetes de seguridad de demarcación y en consulta con el Comité de Seguridad Ciudadana de demarcación.
 
-T Í T U L O T E R C E R O Ó R G A N O S D E C O O R D I N A C I Ó N E N M A T E R I A D E S E G U R I D A D C I U D A D A N A
+### TÍTULO TERCERO · ÓRGANOS DE COORDINACIÓN EN MATERIA DE SEGURIDAD CIUDADANA
 
-C A P Í T U L O I C O N S E J O D E S E G U R I D A D C I U D A D A N A
+#### CAPÍTULO I · CONSEJO DE SEGURIDAD CIUDADANA
 
 ###### Artículo 24.
 
@@ -638,9 +647,7 @@ XXV. Presentar quejas o denuncias ante las autoridades competentes por el incump
 
 XXVI .Las que en el ámbito de sus respectivas competencias le confiera la persona titular de la Jefatura de Gobierno, así como las demás disposiciones normativas aplicables.
 
-C A P Í T U L O I I
-
-G A B I N E T E D E S E G U R I D A D C I U D A D A N A Y P R O C U R A C I Ó N D E J U S T I C I A D E L A C I U D A D
+#### CAPÍTULO II · GABINETE DE SEGURIDAD CIUDADANA Y PROCURACIÓN DE JUSTICIA DE LA CIUDAD
 
 ###### Artículo 31.
 
@@ -706,9 +713,7 @@ XVII. Presentar de manera periódica informes y reportes a la persona Titular de
 
 XVIII. Las demás que le señalen las disposiciones jurídicas o administrativas y/o la persona Titular de la Jefatura de Gobierno de la Ciudad de México.
 
-C A P Í T U L O I I I
-
-G A B I N E T E S D E S E G U R I D A D C I U D A D A N A D E D E M A R C A C I O N E S T E R R I T O R I A L E S
+#### CAPÍTULO III · GABINETES DE SEGURIDAD CIUDADANA DE DEMARCACIONES TERRITORIALES
 
 ###### Artículo 35.
 
@@ -738,7 +743,7 @@ Asimismo, se extenderán invitaciones al Poder Ejecutivo Federal y al Gobierno d
 
 La organización y funcionamiento de los Gabinetes de demarcación se establecerá en el Reglamento correspondiente.
 
-C A P Í T U L O I V G A B I N E T E S D E L A S C O O R D I N A C I O N E S T E R R I T O R I A L E S
+#### CAPÍTULO IV · GABINETES DE LAS COORDINACIONES TERRITORIALES
 
 ###### Artículo 38.
 
@@ -766,11 +771,9 @@ VII. Un representante de la Alcaldía correspondiente.
 
 La organización y funcionamiento de los Gabinetes de Coordinaciones Territoriales se regirá por las disposiciones que al efecto establezca en el Reglamento correspondiente.
 
-T Í T U L O C U A R T O
+### TÍTULO CUARTO · ÓRGANOS DE PARTICIPACIÓN CIUDADANA EN MATERIA DE SEGURIDAD CIUDADANA
 
-Ó R G A N O S D E P A R T I C I P A C I Ó N C I U D A D A N A E N M A T E R I A D E S E G U R I D A D C I U D A D A N A
-
-C A P Í T U L O I C O N S E J O C I U D A D A N O P A R A L A S E G U R I D A D C I U D A D A N A Y P R O C U R A C I Ó N D E J U S T I C I A
+#### CAPÍTULO I · CONSEJO CIUDADANO PARA LA SEGURIDAD CIUDADANA Y PROCURACIÓN DE JUSTICIA
 
 ###### Artículo 41.
 
@@ -846,7 +849,7 @@ Las recomendaciones de dichas Comisiones se agregarán a los expedientes u hojas
 
 A través del Consejo Ciudadano se convocará periódicamente a representantes de la sociedad civil, la academia, organismos no gubernamentales y agrupaciones, representaciones o cámaras de la industria o el comercio para coordinar estrategias sectoriales de prevención y atención a los delitos por incidencia, para que, por su conducto, dichas acciones sean puestas en conocimiento del Consejo.
 
-C A P Í T U L O I I C O M I T É S D E S E G U R I D A D C I U D A D A N A D E D E M A R C A C I Ó N
+#### CAPÍTULO II · COMITÉS DE SEGURIDAD CIUDADANA DE DEMARCACIÓN
 
 ###### Artículo 47.
 
@@ -858,7 +861,7 @@ Su integración y funcionamiento será establecido en el Bando que al efecto est
 
 Los Comités de Seguridad Ciudadana estarán integrados de manera igualitaria por hombres y mujeres; en su integración se considerará la participación tanto de ciudadanas y ciudadanos de manera individual como de personas morales y organizaciones de la sociedad civil.
 
-C A P I T U L O I I I C O M I S I O N E S D E S E G U R I D A D C I U D A D A N A
+#### CAPITULO III · COMISIONES DE SEGURIDAD CIUDADANA
 
 ###### Artículo 49.
 
@@ -964,9 +967,9 @@ Las leyes orgánicas de las instituciones policiales, así como sus reglamentos 
 
 Los integrantes de los cuerpos policiales deberán llenar un Informe Policial Homologado con letra clara y legible que contendrá, cuando menos, los datos que estén contenidos en la Ley General y en las disposiciones jurídicas que para tal efecto se establezcan.
 
-T Í T U L O S E X T O D E L A S O B L I G A C I O N E S Y D E R E C H O S D E L O S C U E R P O S P O L I C I A L E S
+### TÍTULO SEXTO · DE LAS OBLIGACIONES Y DERECHOS DE LOS CUERPOS POLICIALES
 
-C A P Í T U L O I D E L A S O B L I G A C I O N E S
+#### CAPÍTULO I · DE LAS OBLIGACIONES
 
 ###### Artículo 59.
 
@@ -1046,7 +1049,7 @@ En el cumplimiento a sus obligaciones, los integrantes priorizarán el convencim
 
 El uso de la fuerza se sujetará a las disposiciones de la Ley Nacional sobre el Uso de la Fuerza. Será excepcional, se utilizará como último recurso y se sujetará a los principios constitucionales de legalidad, necesidad, proporcionalidad, racionalidad y oportunidad, en estricto apego a los derechos humanos. Adicionalmente, los integrantes de las instituciones de seguridad ciudadana observarán los principios de prevención y de rendición de cuentas y vigilancia, que prevé la Ley Nacional sobre el Uso de la Fuerza.
 
-C A P Í T U L O I I D E L O S D E R E C H O S
+#### CAPÍTULO II · DE LOS DERECHOS
 
 ###### Artículo 60.
 
@@ -1100,7 +1103,7 @@ XX. Contar con un sistema confidencial para la presentación de quejas y denunci
 
 XXI. Los demás que esta Ley y otros ordenamientos legales establezcan.
 
-T Í T U L O S É P T I M O S E R V I C I O S D E S E G U R I D A D P R I V A D A
+### TÍTULO SÉPTIMO · SERVICIOS DE SEGURIDAD PRIVADA
 
 ###### Artículo 61.
 
@@ -1148,7 +1151,7 @@ Los particulares que se dediquen a estos servicios, así como el personal que ut
 
 Las empresas privadas de seguridad, conforme con la normatividad aplicable, tendrán la obligación para que su personal sea sometido a procedimientos de evaluación y control de confianza.
 
-T Í T U L O O C T A V O P R O G R A M A D E S E G U R I D A D C I U D A D A N A
+### TÍTULO OCTAVO · PROGRAMA DE SEGURIDAD CIUDADANA
 
 ###### Artículo 69.
 
@@ -1186,9 +1189,7 @@ XII. Propuesta de distribución y aplicación de los recursos para la seguridad 
 
 El programa deberá elaborarse y, previamente a su aprobación por la persona titular de la Jefatura, someterse a la opinión del Consejo. Se revisará anualmente de conformidad con los lineamientos y criterios que establezca el Sistema de Planeación y Evaluación de la Ciudad de México.
 
-T Í T U L O N O V E N O
-
-M E C A N I S M O S D E C O O R D I N A C I Ó N E N T R E L A S I N S T I T U C I O N E S D E S E G U R I D A D C I U D A D A N A
+### TÍTULO NOVENO · MECANISMOS DE COORDINACIÓN ENTRE LAS INSTITUCIONES DE SEGURIDAD CIUDADANA
 
 ###### Artículo 71.
 
@@ -1284,11 +1285,9 @@ XIV. Las demás atribuciones específicas que se establezcan en la Ley y demás 
 
 El Gobierno de la Ciudad y las alcaldías tendrán a su cargo programas de seguridad ciudadana y trabajarán coordinados privilegiando la prevención. Asimismo, se coordinarán con los sistemas regionales y nacionales de seguridad en los términos de las constituciones federal y local y demás leyes que rijan la materia.
 
-T Í T U L O D É C I M O
+### TÍTULO DÉCIMO · SERVIDORES DE LAS INSTITUCIONES DE SEGURIDAD CIUDADANA
 
-S E R V I D O R E S D E L A S I N S T I T U C I O N E S D E S E G U R I D A D C I U D A D A N A
-
-C A P Í T U L O I D I S P O S I C I O N E S C O M U N E S
+#### CAPÍTULO I · DISPOSICIONES COMUNES
 
 ###### Artículo 77.
 
@@ -1324,7 +1323,7 @@ La permanencia de las y los servidores públicos del servicio profesional estar�
 
 Se considerará como personal de la rama administrativa a aquél que ha obtenido su nombramiento en una plaza presupuestal de las instituciones de seguridad ciudadana, preste sus servicios de manera regular y no pertenezca al Servicio Profesional.
 
-C A P Í T U L O I I S E R V I C I O P R O F E S I O N A L D E C A R R E R A
+#### CAPÍTULO II · SERVICIO PROFESIONAL DE CARRERA
 
 ###### Artículo 82.
 
@@ -1410,7 +1409,7 @@ Al concluir el servicio, el integrante deberá entregar al funcionario designado
 
 Los Integrantes de las Instituciones de Seguridad Ciudadana que hayan alcanzado las edades límite para la permanencia, previstas en las disposiciones que los rijan, podrán ser reubicados a consideración de las instancias que correspondan, en otras áreas de los servicios de las propias instituciones.
 
-C A P Í T U L O I I I D E S A R R O L L O P O L I C I A L
+#### CAPÍTULO III · DESARROLLO POLICIAL
 
 ###### Artículo 88.
 
@@ -1470,9 +1469,7 @@ Los cuerpos policiales y sus integrantes en funciones recibirán a través del �
 
 Cuando por el cumplimiento del deber incurran en responsabilidad civil, la institución a la que pertenezcan responderá solidariamente.
 
-}
-
-C A P Í T U L O I V S E R V I C I O D E C A R R E R A P O L I C I A L
+#### CAPÍTULO IV · SERVICIO DE CARRERA POLICIAL
 
 ###### Artículo 92.
 
@@ -1524,9 +1521,7 @@ XI. Las instancias establecerán los procedimientos relativos a cada una de las 
 
 El servicio de carrera Policial es independiente de los nombramientos para desempeñar cargos administrativos o de dirección que el integrante llegue a ejercer en las Instituciones de Seguridad Ciudadana. En ningún caso habrá inamovilidad en los cargos administrativos y de dirección.
 
-C A P Í T U L O V
-
-D E L P R O G R A M A D E P R O F E S I O N A L I Z A C I Ó N Y C E R T I F I C A C I Ó N
+#### CAPÍTULO V · DEL PROGRAMA DE PROFESIONALIZACIÓN Y CERTIFICACIÓN
 
 ###### Artículo 96.
 
@@ -1574,7 +1569,7 @@ El Centro será el responsable de efectuar el proceso de evaluación de control 
 
 La certificación de todos los integrantes de las Instituciones de Seguridad Ciudadana y la acreditación de las empresas de seguridad privada en la Ciudad estarán a cargo del Centro. Dichos integrantes deberán de ser evaluados de conformidad con los requisitos y procedimientos que para cada uno de ellos estén señalados en la presente Ley y demás disposiciones aplicables.
 
-C A P Í T U L O V I D E L R É G I M E N D I S C I P L I N A R I O
+#### CAPÍTULO VI · DEL RÉGIMEN DISCIPLINARIO
 
 ###### Artículo 101.
 
@@ -1710,7 +1705,7 @@ La Secretaría contará con una Unidad de Asuntos Internos encargada de la super
 
 Habrá un Consejo Asesor Externo de carácter ciudadano encargado de revisar la actuación de la Unidad de Asuntos Internos en casos de actuación policial de alto impacto en la opinión pública o de aquellos en que así lo determinen las personas titulares de la Jefatura de Gobierno o de la Secretaría. Se integrará por Consejeros Ciudadanos del Consejo Ciudadano para la Seguridad Ciudadana y Procuración de Justicia, así como por académicos y expertos de la sociedad civil, conforme lo disponga la Ley Orgánica de la Secretaría de Seguridad Ciudadana. Los resultados de sus investigaciones serán entregados a las personas titulares de la Jefatura de Gobierno y de la Secretaría.
 
-C A P Í T U L O V I I C O N D E C O R A C I O N E S , E S T Í M U L O S Y R E C O M P E N S A S
+#### CAPÍTULO VII · CONDECORACIONES, ESTÍMULOS Y RECOMPENSAS
 
 ###### Artículo 110.
 
@@ -1750,7 +1745,7 @@ Las características de las condecoraciones y el procedimiento para su otorgamie
 
 Los estímulos y recompensas se ajustarán a lo establecido en el Decreto de Presupuesto de Egresos, en lo relativo a su disponibilidad presupuestal, y se otorgarán a los integrantes que se hayan distinguido por su asistencia, puntualidad, buena conducta, antigüedad, disposición y eficacia en el desempeño de sus funciones.
 
-C A P Í T U L O V I I I C O M I S I Ó N D E H O N O R Y J U S T I C I A
+#### CAPÍTULO VIII · COMISIÓN DE HONOR Y JUSTICIA
 
 ###### Artículo 116.
 
@@ -1832,7 +1827,7 @@ La Comisión de Honor y Justicia de la Fiscalía y del Sistema Penitenciario se 
 
 El reglamento correspondiente regulará las controversias que se susciten con relación a los procedimientos de la Carrera Policial y el Régimen Disciplinario.
 
-C A P Í T U L O I X S I S T E M A D E A C R E D I T A C I Ó N Y C O N T R O L D E C O N F I A N Z A
+C A P Í T U L O I X SISTEMA DE ACREDITACIÓN Y CONTROL DE CONFIANZA
 
 ###### Artículo 121.
 
@@ -1854,7 +1849,7 @@ Las disposiciones relacionadas con el Sistema de Acreditación y Control de Conf
 
 C A P I T U L O X
 
-D E L A E V A L U A C I Ó N E N E L S I S T E M A D E S E G U R I D A D C I U D A D A N A
+DE LA EVALUACIÓN EN EL SISTEMA DE SEGURIDAD CIUDADANA
 
 ###### Artículo 125.
 
@@ -1862,7 +1857,7 @@ La evaluación en el sistema de seguridad ciudadana se realizará de conformidad
 
 El Consejo de evaluación de la Ciudad de México determinará mediante acuerdos generales el comité encargado de evaluar las políticas, programas y acciones en materia de Seguridad Ciudadana.
 
-T Í T U L O D É C I M O P R I M E R O U N I V E R S I D A D D E L A P O L I C Í A
+### TÍTULO DÉCIMO PRIMERO · UNIVERSIDAD DE LA POLICÍA
 
 ###### Artículo 126.
 
@@ -1914,11 +1909,9 @@ XVII. Las demás que establezcan las disposiciones legales aplicables.
 
 Sus atribuciones, funciones y estructura se establecerán en la normatividad que se expida para tal efecto, sin perjuicio de las funciones que la Ley General prevé para las Academias e Institutos.
 
-T Í T U L O D É C I M O S E G U N D O
+### TÍTULO DÉCIMO SEGUNDO · INFORMACIÓN SOBRE SEGURIDAD CIUDADANA DE LA CIUDAD
 
-I N F O R M A C I Ó N S O B R E S E G U R I D A D C I U D A D A N A D E L A C I U D A D
-
-C A P Í T U L O I P L A T A F O R M A D E S E G U R I D A D C I U D A D A N A
+#### CAPÍTULO I · PLATAFORMA DE SEGURIDAD CIUDADANA
 
 ###### Artículo 127.
 
@@ -1970,7 +1963,7 @@ XI. Los sistemas de información del Instituto de Ciencias Forenses de la Ciudad
 
 XII. El Sistema Unificado de Información de la Ciudad de México.
 
-C A P Í T U L O I I I N T E R C A M B I O D E I N F O R M A C I Ó N E N T R E A U T O R I D A D E S
+#### CAPÍTULO II · INTERCAMBIO DE INFORMACIÓN ENTRE AUTORIDADES
 
 ###### Artículo 129.
 
@@ -1986,7 +1979,7 @@ Los integrantes del Sistema estarán obligados con base en los convenios de cola
 
 La información contenida en las bases de datos del sistema de información sobre seguridad ciudadana, será certificada o autenticada por la autoridad respectiva y tendrá valor probatorio.
 
-C A P Í T U L O I I I S O C I A L I Z A C I Ó N D E L A I N F O R M A C I Ó N
+#### CAPÍTULO III · SOCIALIZACIÓN DE LA INFORMACIÓN
 
 ###### Artículo 131.
 
@@ -2060,7 +2053,7 @@ XIII. Sentencias absolutorias; y
 
 XIV. Sentencias condenatorias.
 
-C A P Í T U L O I V R E G I S T R O D E P E R S O N A L D E S E G U R I D A D C I U D A D A N A
+#### CAPÍTULO IV · REGISTRO DE PERSONAL DE SEGURIDAD CIUDADANA
 
 ###### Artículo 136.
 
@@ -2086,7 +2079,7 @@ Cuando a los integrantes de las instituciones de seguridad ciudadana se les dict
 
 Le corresponde al Gobierno de la Ciudad por conducto de la Secretaría y en colaboración con la Fiscalía, la operación de dicho registro.
 
-C A P Í T U L O V R E G I S T R O D E A R M A M E N T O Y E Q U I P O
+#### CAPÍTULO V · REGISTRO DE ARMAMENTO Y EQUIPO
 
 ###### Artículo 137.
 
@@ -2118,7 +2111,7 @@ Las presentes disposiciones aplicarán también para el personal de los prestado
 
 El incumplimiento de las presentes disposiciones dará lugar a que la portación o posesión de armas se considere ilegal y sea sancionada en los términos de las normas aplicables.
 
-C A P Í T U L O V I R E G I S T R O D E I N F O R M A C I Ó N C R I M I N A L D E L A C I U D A D
+#### CAPÍTULO VI · REGISTRO DE INFORMACIÓN CRIMINAL DE LA CIUDAD
 
 ###### Artículo 142.
 
@@ -2138,7 +2131,7 @@ Las instituciones de procuración de justicia podrán reservarse la información
 
 El Registro de Información Penitenciaria es la base de datos que, dentro del Registro de Información criminal, contiene, administra y controla los registros de la población penitenciaria de la Ciudad. Dicho registro deberá contar, al menos, con elreporte de la ficha de identificación personal de cada persona privada de su libertad con fotografía y biométricos, debiendo agregarse los estudios técnicos interdisciplinarios, datos de los procesos penales y demás información necesaria para la integración de dicho sistema.
 
-C A P Í T U L O V I I R E G I S T R O D E E S T A D Í S T I C A S D E S E G U R I D A D
+#### CAPÍTULO VII · REGISTRO DE ESTADÍSTICAS DE SEGURIDAD
 
 ###### Artículo 146.
 
@@ -2150,7 +2143,7 @@ Las normas generales para la recepción de la información serán establecidas d
 
 La Agencia de Innovación Digital será la responsable de proveer de la información necesaria a las instancias que correspondan para una adecuada toma de decisiones en materia de seguridad ciudadana. Dicha dependencia será la responsable de alimentar el sistema de datos abiertos de la Ciudad. Presentará un informe estadístico de forma bimestral respecto del comportamiento delictivo en la Ciudad.
 
-C A P Í T U L O V I I I R E G I S T R O A D M I N I S T R A T I V O D E D E T E N C I O N E S
+#### CAPÍTULO VIII · REGISTRO ADMINISTRATIVO DE DETENCIONES
 
 ###### Artículo 148.
 
@@ -2206,7 +2199,7 @@ II. Las condiciones y perfiles de acceso de los sujetos obligados autorizados pa
 
 III. Revisión y control, con el objeto de garantizar un adecuado uso y tratamiento de los datos personales, en términos de la ley en la materia.
 
-C A P Í T U L O I X D E L R E G I S T R O D E M E D I D A S C A U T E L A R E S , P R O V I D E N C I A S P R E C A U T O R I A S , S O L U C I O N E S A L T E R N A S Y F O R M A S D E T E R M I N A C I Ó N A N T I C I P A D A
+C A P Í T U L O I X DEL REGISTRO DE MEDIDAS CAUTELARES, PROVIDENCIAS PRECAUTORIAS, SOLUCIONES ALTERNAS Y FORMAS DE TERMINACIÓN ANTICIPADA
 
 ###### Artículo 156.
 
@@ -2214,7 +2207,7 @@ El Tribunal Superior de Justicia de la Ciudad de México, de conformidad con la 
 
 En dicho registro obrará información respecto del cumplimiento o incumplimiento de dichos mecanismos, así como los incidentes que se hayan presentado en dicha materia y que deben formar parte del historial del imputado, procesado o sentenciado.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 Primero. La presente Ley entrará en vigor al día siguiente del de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2266,7 +2259,7 @@ Vigésimo Segundo. Todas las referencias hechas al Consejo de Honor y Justicia d
 
 Palacio Legislativo del Congreso de la Ciudad de México, a los treinta y un días del mes de julio del año dos mil diecinueve. - POR LA MESA DIRECTIVA.- DIPUTADO JOSÉ DE JESÚS MARTÍN DEL CAMPO CASTAÑEDA, PRESIDENTE.- DIPUTADA ISABELA ROSALES HERRERA, SECRETARIA.- DIPUTADA ANA PATRICIA BAEZ GUERRERO, SECRETARIA.- (Firmas) Con fundamento en lo dispuesto por los artículos 122, Apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7, 10 fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, el primer día del mes de agosto del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, JESÚS ORTA MARTÍNEZ.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, HÉCTOR VILLEGAS SANDOVAL.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE EXPIDE LA LEY POR LA QUE SE CREA EL BANCO DE ADN PARA USO FORENSE DE LA CIUDAD DE MÉXICO, SE ADICIONA UN ARTÍCULO 78 BIS A LA LEY DE CENTROS DE RECLUSIÓN PARA EL DISTRITO FEDERAL Y SE REFORMA EL ARTÍCULO 136 DE LA LEY DEL SISTEMA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO EN MATERIA DE REGISTRO DE IDENTIFICACIÓN BIOMÉTRICA, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÈXICO EL 24 DE DICIEMBRE DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE EXPIDE LA LEY POR LA QUE SE CREA EL BANCO DE ADN PARA USO FORENSE DE LA CIUDAD DE MÉXICO, SE ADICIONA UN ARTÍCULO 78 BIS A LA LEY DE CENTROS DE RECLUSIÓN PARA EL DISTRITO FEDERAL Y SE REFORMA EL ARTÍCULO 136 DE LA LEY DEL SISTEMA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO EN MATERIA DE REGISTRO DE IDENTIFICACIÓN BIOMÉTRICA, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÈXICO EL 24 DE DICIEMBRE DE 2019.**
 
 PRIMERO. Publíquese el presente decreto en la Gaceta Oficial de la Ciudad de México y en el sitio web del Congreso de la Ciudad de México para su mayor difusión.
 
@@ -2290,7 +2283,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los quince días del
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintitrés días del mes diciembre del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- LA SECRETARIA DE LAS MUJERES, GABRIELA RODRÍGUEZ RAMÍREZ.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES A LA LEY DEL SISTEMA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 24 DE DICIEMBRE DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES A LA LEY DEL SISTEMA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 24 DE DICIEMBRE DE 2019.**
 
 ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en Gaceta Oficial del Gobierno de la Ciudad de México.
 
@@ -2298,7 +2291,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los diez días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintitrés días del mes diciembre del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, NÉSTOR VARGAS SOLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA LA FRACCIÓN V AL ARTÍCULO 15, Y SE REFORMAN LOS ARTÍCULOS 17 Y 22 DE LA LEY DEL SISTEMA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO Y SE ADICIONA UNA FRACCIÓN AL ARTÍCULO 7 DE LA LEY QUE REGULA EL USO DE LA TECNOLOGÍA DEL DISTRITO FEDERAL PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÈXICO EL DÌA 16 DE DICIEMBRE DE 2020.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA LA FRACCIÓN V AL ARTÍCULO 15, Y SE REFORMAN LOS ARTÍCULOS 17 Y 22 DE LA LEY DEL SISTEMA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO Y SE ADICIONA UNA FRACCIÓN AL ARTÍCULO 7 DE LA LEY QUE REGULA EL USO DE LA TECNOLOGÍA DEL DISTRITO FEDERAL PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÈXICO EL DÌA 16 DE DICIEMBRE DE 2020.**
 
 PRIMERO. Publíquese el presente decreto en la Gaceta Oficial de la Ciudad de México.
 
@@ -2310,7 +2303,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veinticuatro dí
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7párrafo primero, 10 fracción II, 12 y 21, párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública dela Ciudad de México, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los catorce días del mes de diciembre del año dos mil veinte.- LA JEFA DEGOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 3 Y 131 DE LA LEY DEL SISTEMA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 09 DE JUNIO DE 2021.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 3 Y 131 DE LA LEY DEL SISTEMA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 09 DE JUNIO DE 2021.**
 
 PRIMERO. Remítase el presente Decreto a la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2320,7 +2313,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veinticinco día
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los siete días del mes de junio del año dos mil veintiuno.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE MODIFICA EL PRIMER PÁRRAFO DEL ARTÍCULO 26 Y SE DEROGAN LAS FRACCIONES XII, XIII Y XIV DE DICHO NUMERAL DE LA LEY ORGÁNICA DEL PODER EJECUTIVO Y DE LA ADMINISTRACIÓN PÚBLICA DE LA CIUDAD DE MÉXICO. SE MODIFICA LA FRACCIÓN XXVII DEL ARTÍCULO 3º Y SE ADICIONAN LAS FRACCIONES XXVII BIS, XXVII TER, XXVII QUÁTER Y XXVII QUINQUIES A DICHO NUMERAL, DE LA LEY ORGÁNICA DE LA SECRETARÍA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO. SE MODIFICA LA FRACCIÓN XIV DEL ARTÍCULO 18 Y SE ADICIONAN LAS FRACCIONES XIV BIS Y XIV TER A DICHO NUMERAL; SE ADICIONA UN PÁRRAFO AL ARTÍCULO 55, SE DEROGAN LOS ARTÍCULOS 20 Y 54, Y SE MODIFICA EL ARTÍCULO 119, DE LA LEY DEL SISTEMA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO. SE DEROGAN LAS FRACCIONES I, III Y IV DEL ARTÍCULO 15 BIS Y SE ADICIONAN AL ARTÍCULO 25 LAS FRACCIONES IV BIS, IV TER IV QUÁTER, VI BIS Y VI TER DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO. SE ABROGA LA LEY DE CENTROS DE RECLUSIÓN PARA EL DISTRITO FEDERAL Y SE EXPIDE LA LEY DE CENTROS PENITENCIARIOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 02 DE SEPTIEMBRE DE 2021.
+**TRANSITORIO DEL DECRETO POR EL QUE SE MODIFICA EL PRIMER PÁRRAFO DEL ARTÍCULO 26 Y SE DEROGAN LAS FRACCIONES XII, XIII Y XIV DE DICHO NUMERAL DE LA LEY ORGÁNICA DEL PODER EJECUTIVO Y DE LA ADMINISTRACIÓN PÚBLICA DE LA CIUDAD DE MÉXICO. SE MODIFICA LA FRACCIÓN XXVII DEL ARTÍCULO 3º Y SE ADICIONAN LAS FRACCIONES XXVII BIS, XXVII TER, XXVII QUÁTER Y XXVII QUINQUIES A DICHO NUMERAL, DE LA LEY ORGÁNICA DE LA SECRETARÍA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO. SE MODIFICA LA FRACCIÓN XIV DEL ARTÍCULO 18 Y SE ADICIONAN LAS FRACCIONES XIV BIS Y XIV TER A DICHO NUMERAL; SE ADICIONA UN PÁRRAFO AL ARTÍCULO 55, SE DEROGAN LOS ARTÍCULOS 20 Y 54, Y SE MODIFICA EL ARTÍCULO 119, DE LA LEY DEL SISTEMA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO. SE DEROGAN LAS FRACCIONES I, III Y IV DEL ARTÍCULO 15 BIS Y SE ADICIONAN AL ARTÍCULO 25 LAS FRACCIONES IV BIS, IV TER IV QUÁTER, VI BIS Y VI TER DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO. SE ABROGA LA LEY DE CENTROS DE RECLUSIÓN PARA EL DISTRITO FEDERAL Y SE EXPIDE LA LEY DE CENTROS PENITENCIARIOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 02 DE SEPTIEMBRE DE 2021.**
 
 PRIMERO. Remítase el presente Decreto a la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2358,7 +2351,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los treinta días de
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los treinta y un días del mes de agosto del año dos mil veintiuno.-LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS. - FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID GÓMEZ SARACÍBAR.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE MODIFICAN LOS PÁRRAFOS PRIMERO Y SEGUNDO DEL ARTÍCULO 79 DE LA LEY DEL SISTEMA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO Y SE ADICIONAN TRES PÁRRAFOS A DICHO PRECEPTO LEGAL. SE ADICIONAN DOS PÁRRAFOS AL ARTÍCULO 138 DE LA LEY DEL SISTEMA DE SEGURIDAD CIUDADANA, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 02 DE SEPTIEMBRE DE 2021.
+**TRANSITORIO DEL DECRETO POR EL QUE SE MODIFICAN LOS PÁRRAFOS PRIMERO Y SEGUNDO DEL ARTÍCULO 79 DE LA LEY DEL SISTEMA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO Y SE ADICIONAN TRES PÁRRAFOS A DICHO PRECEPTO LEGAL. SE ADICIONAN DOS PÁRRAFOS AL ARTÍCULO 138 DE LA LEY DEL SISTEMA DE SEGURIDAD CIUDADANA, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 02 DE SEPTIEMBRE DE 2021.**
 
 PRIMERO. Remítase el presente Decreto a la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2374,7 +2367,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los treinta días de
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los treinta y un días del mes de agosto del año dos mil veintiuno.-LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN XIX Y SE ADICIONA LA FRACCIÓN XIX BIS, DEL ARTÍCULO 60 DE LA LEY DEL SISTEMA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 21 DE FEBRERO DE 2022.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN XIX Y SE ADICIONA LA FRACCIÓN XIX BIS, DEL ARTÍCULO 60 DE LA LEY DEL SISTEMA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 21 DE FEBRERO DE 2022.**
 
 PRIMERO. Remítase el presente Decreto a la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2416,7 +2409,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintinueve día
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veinte días del mes octubre del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- EL ENCARGADO DE DESPACHO DE LA SECRETARÍA DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID AURORA GÓMEZ SARACÍBAR.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UN TERCER PÁRRAFO AL ARTÍCULO 96 Y UNA FRACCIÓN II BIS AL ARTÍCULO 126, AMBOS A LA LEY DEL SISTEMA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÈXICO, EL 15 DE JUNIO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UN TERCER PÁRRAFO AL ARTÍCULO 96 Y UNA FRACCIÓN II BIS AL ARTÍCULO 126, AMBOS A LA LEY DEL SISTEMA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÈXICO, EL 15 DE JUNIO DE 2023.**
 
 PRIMERO. Remítase a la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2430,7 +2423,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los dieciséis días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los catorce días del mes de junio del año dos mil veintitrés.-LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA LA FRACCIÓN XV AL ARTÍCULO 8 DE LA LEY DEL SISTEMA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÈXICO, EL 15 DE JUNIO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA LA FRACCIÓN XV AL ARTÍCULO 8 DE LA LEY DEL SISTEMA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÈXICO, EL 15 DE JUNIO DE 2023.**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 

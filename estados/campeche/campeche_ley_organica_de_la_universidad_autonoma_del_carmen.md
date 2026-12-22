@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2012-11-15'
 ---
 
 # Ley Orgánica de la Universidad Autónoma del Carmen
@@ -622,7 +623,7 @@ EXPEDIDA MEDIANTE DECRETO 144 DE LA XLV LEGISLATURA, PUBLICADO EN EL PERIÓDICO 
 
 DECRETO 63, QUE MODIFICÓ LA DENOMINACIÓN DE LA LEY ORGÁNICA DE LA UNIVERSIDAD DEL CARMEN PARA QUEDAR COMO “LEY ORGÁNICA DE LA UNIVERSIDAD AUTÓNOMA DEL CARMEN”, EXPEDIDO POR LA LIX LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No. 3825 DE FECHA 20 DE JUNIO DE 2007.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -634,7 +635,7 @@ C. Oscar Román Rosas González, Diputado Presidente.- C. Jorge Isaac Brown Fili
 
 DECRETO 262, QUE REFORMÓ EL ARTÍCULO 7, EXPEDIDO POR LA LX LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No.5120 DE FECHA 15 DE NOVIEMBRE DE 2012.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Primero.- El presente decreto entrará en vigor tres días después de su publicación en el Periódico Oficial del Estado.
 

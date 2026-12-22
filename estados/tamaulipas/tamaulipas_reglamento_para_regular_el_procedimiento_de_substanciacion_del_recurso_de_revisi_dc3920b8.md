@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2013-10-09'
 ---
 
 # Reglamento para Regular el Procedimiento de Substanciación del Recurso de Revisión (Instituto de Transparencia y Acceso a la Información de Tamaulipas)

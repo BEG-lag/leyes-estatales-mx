@@ -4,11 +4,12 @@ slug: morelos_ley_organica_para_el_congreso_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
 last_reform: '2026-12-09'
-articles: 188
+articles: 191
 source: https://marcojuridico.morelos.gob.mx/documentos/2736/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2026-12-09'
 ---
@@ -61,61 +62,61 @@ XI. Sistema electrónico “TableroCongreso”, al sistema electrónico de regis
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el párrafo segundo por ARTÍCULO PRIMERO dispositivo del Decreto No. 749, publicado en el Periódico Oficial “Tierra y Libertad”, número 6489 Segunda Sección, de fecha 2025/11/12. Vigencia: 2025/09/25. Antes decía: Artículo \*4.- …*
+*REFORMA VIGENTE.- Se reforma el párrafo segundo por ARTÍCULO PRIMERO dispositivo del Decreto No. 749, publicado en el Periódico Oficial “Tierra y Libertad”, número 6489 Segunda Sección, de fecha 2025/11/12. Vigencia: 2025/09/25. Antes decía: Artículo 4.- …*
 
-…
+*…*
 
-I. a la VII. …
+*I. a la VII. …*
 
-VIII. Derogado.
+*VIII. Derogado.*
 
-El órgano estará conformado por un Presidente, un Secretario y vocales.
+*El órgano estará conformado por un Presidente, un Secretario y vocales.*
 
-IX. Recinto Legislativo: las instalaciones del Congreso del Estado, en las que se encuentran las áreas legislativas y administrativas en su conjunto;
+*IX. Recinto Legislativo: las instalaciones del Congreso del Estado, en las que se encuentran las áreas legislativas y administrativas en su conjunto;*
 
-XII. Salón de Plenos: espacio físico en donde se realizan las sesiones del Congreso del Estado; y,
+*XII. Salón de Plenos: espacio físico en donde se realizan las sesiones del Congreso del Estado; y,*
 
-XI. Sesión: reunión de los Diputados que integran la legislatura en el lugar y la fecha formalmente convocados y con el quórum establecidos por la ley.
+*XI. Sesión: reunión de los Diputados que integran la legislatura en el lugar y la fecha formalmente convocados y con el quórum establecidos por la ley.*
 
 *REFORMA VIGENTE.- Se deroga la fracción VIII del artículo 4 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 2367, publicado en el Periódico Oficial “Tierra y Libertad” número 6343 Segunda Sección, de fecha 2024/09/04. Vigencia: 2024/07/15. Antes decía: Artículo 4.- …*
 
-…
+*…*
 
-I. a la VII. …
+*I. a la VII. …*
 
-VIII. Órgano Político Calificador: Órgano Político del Congreso del Estado encargado del proceso de designación de magistrados del Tribunal Superior de Justicia del Estado de Morelos, Tribunal Unitario de Justicia Penal para Adolescentes; y el Tribunal de Justicia Administrativa del Estado de Morelos. Estará conformado por nueve integrantes, procurando pluralidad.
+*VIII. Órgano Político Calificador: Órgano Político del Congreso del Estado encargado del proceso de designación de magistrados del Tribunal Superior de Justicia del Estado de Morelos, Tribunal Unitario de Justicia Penal para Adolescentes; y el Tribunal de Justicia Administrativa del Estado de Morelos. Estará conformado por nueve integrantes, procurando pluralidad.*
 
-…
+*…*
 
-*REFORMA VIGENTE.- Se Adiciona la fracción VIII y se recorren las subsecuentes en su orden natural del Artículo 4; por ARTÍCULO PRIMERO dispositivo del Decreto 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia: 2023/05/16. Antes decía: Artículo \*4.-. …*
+*REFORMA VIGENTE.- Se Adiciona la fracción VIII y se recorren las subsecuentes en su orden natural del Artículo 4; por ARTÍCULO PRIMERO dispositivo del Decreto 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia: 2023/05/16. Antes decía: Artículo 4.-. …*
 
-…
+*…*
 
-I. a la VII. …
+*I. a la VII. …*
 
-VIII. Recinto Legislativo: Las instalaciones del Congreso del Estado, en las que se encuentran las áreas legislativas y administrativas en su conjunto;
+*VIII. Recinto Legislativo: Las instalaciones del Congreso del Estado, en las que se encuentran las áreas legislativas y administrativas en su conjunto;*
 
-IX. Salón de Plenos: Espacio físico en donde se realizan las sesiones del Congreso del Estado; y,
+*IX. Salón de Plenos: Espacio físico en donde se realizan las sesiones del Congreso del Estado; y,*
 
-X. Sesión: Reunión de los Diputados que integran la legislatura en el lugar y la fecha formalmente convocados y con el quórum establecidos por la ley.
+*X. Sesión: Reunión de los Diputados que integran la legislatura en el lugar y la fecha formalmente convocados y con el quórum establecidos por la ley.*
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 100 publicado en el Periódico Oficial “Tierra y Libertad” No. 5707 Alcance, de fecha 2019/05/22. Antes decía: Para efectos de la presente Ley se entenderá por:*
 
-Congreso del Estado: El Poder Legislativo del Estado de Morelos.
+*Congreso del Estado: El Poder Legislativo del Estado de Morelos.*
 
-Recinto Legislativo: Las instalaciones del Congreso del Estado, en las que se encuentran las áreas legislativas y administrativas en su conjunto.
+*Recinto Legislativo: Las instalaciones del Congreso del Estado, en las que se encuentran las áreas legislativas y administrativas en su conjunto.*
 
-Sesión: Reunión de los diputados que integran la legislatura en el lugar y la fecha formalmente convocados y con el quórum establecidos por la ley.
+*Sesión: Reunión de los diputados que integran la legislatura en el lugar y la fecha formalmente convocados y con el quórum establecidos por la ley.*
 
-Asamblea: Reunión mayoritaria de los diputados integrantes de la legislatura.
+*Asamblea: Reunión mayoritaria de los diputados integrantes de la legislatura.*
 
-Salón de Plenos: Espacio físico en donde se realizan las sesiones del Congreso del Estado.
+*Salón de Plenos: Espacio físico en donde se realizan las sesiones del Congreso del Estado.*
 
-Legislatura: El periodo constitucional de tres años para el que fueron electos los diputados.
+*Legislatura: El periodo constitucional de tres años para el que fueron electos los diputados.*
 
-Conferencia: Conferencia para la Dirección y Programación de los Trabajos Legislativos.
+*Conferencia: Conferencia para la Dirección y Programación de los Trabajos Legislativos.*
 
-Entidades Fiscalizadas: Los poderes del Estado de Morelos, el Tribunal Electoral, Municipios Libres, organismos autónomos, entidades públicas, servidores públicos, persona físicas o morales públicas o privadas, fideicomisos, mandatos, fondos o cualquier otra figura jurídica que por su naturaleza o concepto reciba, administre o ejerza recursos públicos.
+*Entidades Fiscalizadas: Los poderes del Estado de Morelos, el Tribunal Electoral, Municipios Libres, organismos autónomos, entidades públicas, servidores públicos, persona físicas o morales públicas o privadas, fideicomisos, mandatos, fondos o cualquier otra figura jurídica que por su naturaleza o concepto reciba, administre o ejerza recursos públicos.*
 
 *REFORMA SIN VIGENCIA- Adicionado un último párrafo, por artículo único del Decreto No. 1803 publicado en el Periódico Oficial “Tierra y Libertad” No. 5491 de fecha 2017/04/26. Vigencia 2017/04/27.*
 
@@ -169,11 +170,11 @@ El Presidente de la Mesa Directiva comunicara al Instituto Morelense de Procesos
 
 *REFORMA VIGENTE.- Reformado el presente artículo por Artículo Primero del Decreto No. 1503, publicado en el Periódico Oficial “Tierra y Libertad” No. 4726 de fecha 2009/07/11. Antes decía: El Congreso del Estado en el último período ordinario de sesiones, integrará la Comisión Instaladora de la nueva legislatura que deba sucederla, esta Comisión tendrá la función de preparar la junta previa y el proceso de entrega recepción.*
 
-La Comisión Instaladora estará conformada por el Presidente de la Mesa Directiva del Congreso del Estado, así como por los coordinadores de cada uno de los grupos o fracciones parlamentarias.
+*La Comisión Instaladora estará conformada por el Presidente de la Mesa Directiva del Congreso del Estado, así como por los coordinadores de cada uno de los grupos o fracciones parlamentarias.*
 
-El Presidente de la Mesa Directiva, fungirá como Presidente de la Comisión Instaladora; esta comisión actuará válidamente con la presencia de la mayoría de sus integrantes.
+*El Presidente de la Mesa Directiva, fungirá como Presidente de la Comisión Instaladora; esta comisión actuará válidamente con la presencia de la mayoría de sus integrantes.*
 
-El Presidente de la Mesa Directiva comunicará al Instituto Estatal Electoral y al Tribunal Electoral del Estado la integración de dicha comisión.
+*El Presidente de la Mesa Directiva comunicará al Instituto Estatal Electoral y al Tribunal Electoral del Estado la integración de dicha comisión.*
 
 ###### Artículo 11.
 
@@ -199,13 +200,13 @@ IV.- Entregar por inventario a la primera Mesa Directiva de la legislatura entra
 
 *REFORMA VIGENTE.- Reformada la fracción I y los incisos a), b), c) y d), por artículo único del Decreto No. 1757 publicado en el Periódico Oficial “Tierra y Libertad” No. 5490 de fecha 2017/04/19. Vigencia 2017/04/20. Antes decía: I. Recibir del Instituto Estatal Electoral y del Tribunal Estatal Electoral:*
 
-a) Copia certificada de las constancias de mayoría y validez de las fórmulas de candidatos a diputados de mayoría relativa, así como un informe de los recursos que se hubieren interpuesto para cada una de las elecciones, de conformidad con lo señalado en el Código Electoral para el Estado de Morelos.
+*a) Copia certificada de las constancias de mayoría y validez de las fórmulas de candidatos a diputados de mayoría relativa, así como un informe de los recursos que se hubieren interpuesto para cada una de las elecciones, de conformidad con lo señalado en el Código Electoral para el Estado de Morelos.*
 
-b) Copia certificada de la asignación proporcional de diputados que el Consejo Estatal Electoral del Instituto Estatal Electoral hubiese entregado a cada partido político, de acuerdo con lo preceptuado en el Código Electoral para el Estado de Morelos.
+*b) Copia certificada de la asignación proporcional de diputados que el Consejo Estatal Electoral del Instituto Estatal Electoral hubiese entregado a cada partido político, de acuerdo con lo preceptuado en el Código Electoral para el Estado de Morelos.*
 
-c) Copia certificada de la constancia de mayoría y validez de la elección de Gobernador en los términos del Código Electoral para el Estado de Morelos, así como un informe de los recursos interpuestos.
+*c) Copia certificada de la constancia de mayoría y validez de la elección de Gobernador en los términos del Código Electoral para el Estado de Morelos, así como un informe de los recursos interpuestos.*
 
-d) La notificación en su caso de las resoluciones emitidas por el Tribunal Estatal Electoral y el Tribunal Electoral del Poder Judicial de la Federación, recaídas a los recursos interpuestos contra las elecciones de diputados de mayoría, de asignación de diputados de representación proporcional y de la elección de Gobernador.
+*d) La notificación en su caso de las resoluciones emitidas por el Tribunal Estatal Electoral y el Tribunal Electoral del Poder Judicial de la Federación, recaídas a los recursos interpuestos contra las elecciones de diputados de mayoría, de asignación de diputados de representación proporcional y de la elección de Gobernador.*
 
 *REFORMA VIGENTE.- Reformada la fracción II del presente artículo por Artículo Primero del Decreto No. 1574, publicado en el Periódico Oficial “Tierra y Libertad” No. 4736 de fecha 2009/08/26. Antes decía: II. Entregar credenciales de identificación y acceso a los diputados electos que integrarán la nueva legislatura.*
 
@@ -291,7 +292,7 @@ XV. Los demás que contemplen la Constitución Política del Estado, esta Ley, s
 
 *REFORMA VIGENTE.- Se reforma la fracción II del artículo 18 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 2367, publicado en el Periódico Oficial “Tierra y Libertad” número 6343 Segunda Sección, de fecha 2024/09/04. Vigencia: 2024/07/15. Antes decía:*
 
-II. Formar parte de por lo menos una comisión legislativa o comité;
+*II. Formar parte de por lo menos una comisión legislativa o comité;*
 
 *REFORMA VIGENTE.- Reformada la fracción XI por artículo único del Decreto No. 725, publicado en el Periódico Oficial “Tierra y Libertad” No.5870 de fecha 2020/10/22. Vigencia: 2020/07/15. Antes decía: XI. En caso de fallecimiento, sus beneficiarios percibirán el equivalente a seis meses del total de la dieta. Quien hubiera sido parte de una anterior legislatura, tendrá derecho después de los sesenta años de edad a recibir previa su solicitud la suma de ciento ocho días del equivalente al total de la dieta vigente en la legislatura en curso, reservándose los otros setenta y dos días restantes de esa prestación a sus beneficiarios por su fallecimiento, o bien, en su defecto aquellos últimos tendrán derecho a percibir el equivalente a los ciento ochenta días del total de la dieta, para lo cual se deberá hacer la designación en los términos del Reglamento para el Congreso del Estado de Morelos; si no se designa beneficiario, ésta se pagará a la persona física que acredite ser su heredero en términos de la legislación civil vigente. Este beneficio se aplicará sólo a los diputados que desarrollaron su labor por un mínimo de dos años en la legislatura correspondiente.*
 
@@ -341,21 +342,21 @@ XV. Los demás que confiere la Constitución Política del Estado, esta Ley y su
 
 *REFORMA VIGENTE. - Se reforma la fracción III del artículo 19 del presente ordenamiento, por ARTÍCULO ÚNICO del Acuerdo No. 1954, publicado en el Periódico Oficial “Tierra y Libertad” número 6634 de fecha /2026/12/09. Vigencia 2026/09/17. Antes decía: Artículo 19. Son obligaciones de los diputados:*
 
-I a la II. …
+*I a la II. …*
 
-III. Rendir sus declaraciones patrimoniales en los términos de la Constitución Política del Estado, de la Ley de Información Pública, Estadística y Protección de Datos Personales, así como de la Ley Estatal de Responsabilidades de los Servidores Públicos del Estado;
+*III. Rendir sus declaraciones patrimoniales en los términos de la Constitución Política del Estado, de la Ley de Información Pública, Estadística y Protección de Datos Personales, así como de la Ley Estatal de Responsabilidades de los Servidores Públicos del Estado;*
 
-IV a la XV. …
+*IV a la XV. …*
 
-*REFORMA VIGENTE.- Se adiciona la fracción XIV recorriéndose la vigente XIV para ser XV, por ARTÍCULO PRIMERO dispositivo del Decreto No. 491, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/07/10. Antes decía: Artículo \*19.- Son obligaciones de los diputados:*
+*REFORMA VIGENTE.- Se adiciona la fracción XIV recorriéndose la vigente XIV para ser XV, por ARTÍCULO PRIMERO dispositivo del Decreto No. 491, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/07/10. Antes decía: Artículo 19.- Son obligaciones de los diputados:*
 
-I. a la XIII. …
+*I. a la XIII. …*
 
-XIV. Los demás que confiere la Constitución Política del Estado, esta Ley y su Reglamento.
+*XIV. Los demás que confiere la Constitución Política del Estado, esta Ley y su Reglamento.*
 
 *REFORMA VIGENTE.- Reformadas las fracciones III y VI del presente artículo por Artículo Primero del Decreto No. 1503, publicado en el Periódico Oficial “Tierra y Libertad” No. 4726 de fecha 2009/07/11. Antes decía: III. Rendir sus declaraciones patrimoniales en los términos de la Constitución Política del Estado, de la Ley de Información Pública, Estadística y de Protección de Datos Personales, así como de la Ley de Responsabilidades de los Servidores Públicos del Estado;*
 
-VI. Responder por sus actos y omisiones en los términos de la Constitución Política del Estado y la Ley de Responsabilidades de los Servidores Públicos;
+*VI. Responder por sus actos y omisiones en los términos de la Constitución Política del Estado y la Ley de Responsabilidades de los Servidores Públicos;*
 
 ###### Artículo 20.
 
@@ -457,11 +458,11 @@ Con el propósito de no coartar el derecho constitucional a ser votado, cuando u
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 2497 publicado en el Periódico Oficial “Tierra y Libertad” No. 5564 de fecha 2017/12/27. Vigencia 2017/12/15. Antes decía: El diputado que solicite licencia deberá hacerlo por escrito dirigido al Presidente de la Junta Política y de Gobierno, especificando la temporalidad de la misma, fundando y motivando su petición.*
 
-La Junta Política y de Gobierno emitirá el dictamen correspondiente para otorgar la licencia y en su caso, tomará las medidas conducentes para mandar llamar al suplente antes de que transcurra el plazo a que se refiere el artículo 37 de la Constitución Local. El dictamen que conceda la licencia se enviará a la Conferencia para la Dirección y Programación de los Trabajos Legislativos, para que sea incluido en la orden del día de la sesión inmediata del Pleno.
+*La Junta Política y de Gobierno emitirá el dictamen correspondiente para otorgar la licencia y en su caso, tomará las medidas conducentes para mandar llamar al suplente antes de que transcurra el plazo a que se refiere el artículo 37 de la Constitución Local. El dictamen que conceda la licencia se enviará a la Conferencia para la Dirección y Programación de los Trabajos Legislativos, para que sea incluido en la orden del día de la sesión inmediata del Pleno.*
 
 *REFORMA SIN VIGENCIA.-Se reforma el presente artículo por Artículo Primero del Decreto No. 1156 publicado en el Periódico Oficial “Tierra y Libertad” No. 4681 de fecha 2009/02/11. Antes decía: El diputado que solicite licencia deberá hacerlo por escrito dirigido al Presidente de la Junta Política y de Gobierno, especificando la temporalidad de la misma, fundando y motivando su petición.*
 
-La Junta Política y de Gobierno, emitirá el dictamen correspondiente y lo turnará a la Conferencia para la Dirección y Programación de los Trabajos Legislativos, a efecto de que lo incluyan en la orden del día e inmediatamente lo someta a la consideración del pleno del Congreso del Estado, en la siguiente sesión a la recepción, para que éste resuelva con el voto de la mayoría de los integrantes de la legislatura.
+*La Junta Política y de Gobierno, emitirá el dictamen correspondiente y lo turnará a la Conferencia para la Dirección y Programación de los Trabajos Legislativos, a efecto de que lo incluyan en la orden del día e inmediatamente lo someta a la consideración del pleno del Congreso del Estado, en la siguiente sesión a la recepción, para que éste resuelva con el voto de la mayoría de los integrantes de la legislatura.*
 
 *OBSERVACIÓN: Fe de erratas publicada en el Periódico Oficial “Tierra y Libertad” No. 4685 de fecha 2009/03/04.*
 
@@ -473,9 +474,9 @@ En caso de licencia de un legislador, la Junta Política y de Gobierno emitirá 
 
 *REFORMA VIGENTE.-Se reforma el presente artículo por Artículo Primero del Decreto No. 1156 publicado en el Periódico Oficial “Tierra y Libertad” No. 4681 de fecha 2009/02/11. Antes decía: Inmediatamente que la licencia del diputado sea aprobada, se notificará de manera oficial al suplente para que rinda la protesta constitucional.*
 
-Cuando el suplente no se presente a la sesión siguiente a la que fue convocado, el pleno del Congreso del Estado, a través de su presidente, lo hará del conocimiento al diputado propietario para los efectos legales correspondientes.
+*Cuando el suplente no se presente a la sesión siguiente a la que fue convocado, el pleno del Congreso del Estado, a través de su presidente, lo hará del conocimiento al diputado propietario para los efectos legales correspondientes.*
 
-Si al término de la licencia no se presenta el propietario, se procederá conforme a lo dispuesto en la Constitución Política del Estado Libre y Soberano de Morelos.
+*Si al término de la licencia no se presenta el propietario, se procederá conforme a lo dispuesto en la Constitución Política del Estado Libre y Soberano de Morelos.*
 
 ###### Artículo 26.
 
@@ -531,9 +532,9 @@ b) Deberán privilegiar en todo momento, el contenido informativo y de rendició
 
 *REFORMA VIGENTE.- Se reforma el artículo 26 Bis del presente ordenamiento, por ARTÍCULO ÚNICO del Acuerdo No. 1953, publicado en el Periódico Oficial “Tierra y Libertad” número 6634 de fecha 2026/12/09. Vigencia 2026/09/17. Antes Decía: Artículo 26 Bis. Los Diputados deberán de informar anualmente a los ciudadanos del distrito donde fueron electos, o en su caso, a los de todo el Estado, tratándose de los electos por el principio de representación proporcional, de sus actividades legislativas, de gestión y de participación ciudadana.*
 
-Los informes de labores se llevarán a cabo en los meses de septiembre y octubre y se regirán por las siguientes bases:
+*Los informes de labores se llevarán a cabo en los meses de septiembre y octubre y se regirán por las siguientes bases:*
 
-…”.
+*…”.*
 
 *REFORMA VIGENTE.- Adicionado por artículo único del Decreto No. 2211 publicado en el Periódico Oficial “Tierra y Libertad” No. 5529 de fecha 2017/08/28. Vigencia 2017/08/31.*
 
@@ -581,39 +582,39 @@ A los Diputados sin partido deberán guardarse las consideraciones que a todos l
 
 *REFORMA VIGENTE.- Se reforma el párrafo segundo y tercero del artículo 28 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 2367, publicado en el Periódico Oficial “Tierra y Libertad” número 6343 Segunda Sección, de fecha 2024/09/04. Vigencia: 2024/07/15. Antes decía: Artículo 28.- …*
 
-Solo podrá existir un grupo parlamentario por cada partido político con representación en el Congreso del Estado. Cuando uno o más Diputados de un mismo partido dejen de pertenecer a un grupo parlamentario, podrán integrarse a otro de diferente partido en cualquier momento; si no lo hacen, serán considerados como Diputados sin partido.
+*Solo podrá existir un grupo parlamentario por cada partido político con representación en el Congreso del Estado. Cuando uno o más Diputados de un mismo partido dejen de pertenecer a un grupo parlamentario, podrán integrarse a otro de diferente partido en cualquier momento; si no lo hacen, serán considerados como Diputados sin partido.*
 
-Para tal efecto, deberán informarlo por escrito al presidente de la Mesa Directiva, quien, de inmediato, hará la declaratoria de modificación correspondiente, surtiendo sus efectos a partir de ese momento. De igual forma lo comunicarán a las y los integrantes del Grupo Parlamentario al que se pretendan adherir.
+*Para tal efecto, deberán informarlo por escrito al presidente de la Mesa Directiva, quien, de inmediato, hará la declaratoria de modificación correspondiente, surtiendo sus efectos a partir de ese momento. De igual forma lo comunicarán a las y los integrantes del Grupo Parlamentario al que se pretendan adherir.*
 
-…
+*…*
 
-…
+*…*
 
-…
+*…*
 
 *REFORMA VIGENTE.- - Se reforma el artículo 28, segundo y tercer párrafos, por ARTÍCULO ÚNICO DEL Decreto No. 1643, publicado en el Periódico Oficial “Tierra y Libertad” No. 6280, de fecha 2024/02/14. Vigencia. 2024/02/08. Antes decía: Artículo 28.- …*
 
-Solo podrá existir un grupo parlamentario por cada partido político con representación en el Congreso del Estado. Cuando uno o más Diputados de un mismo partido dejen de pertenecer a un grupo parlamentario, podrán integrarse a otro de diferente partido; si no lo hacen, serán considerados como Diputados sin partido.
+*Solo podrá existir un grupo parlamentario por cada partido político con representación en el Congreso del Estado. Cuando uno o más Diputados de un mismo partido dejen de pertenecer a un grupo parlamentario, podrán integrarse a otro de diferente partido; si no lo hacen, serán considerados como Diputados sin partido.*
 
-Las y los Legisladores que hayan sido declarados ante el Pleno como diputados sin partido al inicio del año legislativo, podrán adherirse en cualquier momento a un grupo parlamentario. Para tal efecto, deberán informarlo por escrito al presidente de la Mesa Directiva, surtiendo sus efectos a partir de ese momento. De igual forma lo comunicarán a las y los integrantes del Grupo Parlamentario al que se pretendan adherir.
+*Las y los Legisladores que hayan sido declarados ante el Pleno como diputados sin partido al inicio del año legislativo, podrán adherirse en cualquier momento a un grupo parlamentario. Para tal efecto, deberán informarlo por escrito al presidente de la Mesa Directiva, surtiendo sus efectos a partir de ese momento. De igual forma lo comunicarán a las y los integrantes del Grupo Parlamentario al que se pretendan adherir.*
 
-…
+*…*
 
-…
+*…*
 
-…
+*…*
 
 *REFORMA VIGENTE.- Se adicionan los párrafos tercero y cuarto, recorriéndose los subsecuentes párrafos del artículo 28, por Dispositivo ÚNICO del Decreto No. 763, publicado en el Periódico Oficial “Tierra y Libertad” No. 6178 Segunda Sección de fecha 2023/03/22. Vigencia. 2023/03/09. Antes decía: Artículo 28.- Los diputados electos bajo las siglas de un mismo partido, en un número de dos o más, constituirán un grupo parlamentario.*
 
-Solo podrá existir un grupo parlamentario por cada partido político con representación en el Congreso del Estado. Cuando uno o más Diputados de un mismo partido dejen de pertenecer a un grupo parlamentario, podrán integrarse a otro de diferente partido; si no lo hacen, serán considerados como Diputados sin partido.
+*Solo podrá existir un grupo parlamentario por cada partido político con representación en el Congreso del Estado. Cuando uno o más Diputados de un mismo partido dejen de pertenecer a un grupo parlamentario, podrán integrarse a otro de diferente partido; si no lo hacen, serán considerados como Diputados sin partido.*
 
-Si un diputado se separa o es separado del grupo parlamentario al que pertenece, el coordinador del grupo parlamentario, enviará la propuesta de sustitución en los cargos de las comisiones o comités de los que formaba parte.
+*Si un diputado se separa o es separado del grupo parlamentario al que pertenece, el coordinador del grupo parlamentario, enviará la propuesta de sustitución en los cargos de las comisiones o comités de los que formaba parte.*
 
-A los Diputados sin partido deberán guardarse las consideraciones que a todos los legisladores se les otorga para desempeñar sus funciones parlamentarias.
+*A los Diputados sin partido deberán guardarse las consideraciones que a todos los legisladores se les otorga para desempeñar sus funciones parlamentarias.*
 
 *REFORMA VIGENTE.- Reformado el párrafo segundo y cuarto por artículo único del Decreto No. 100 publicado en el Periódico Oficial “Tierra y Libertad” No. 5707 Alcance, de fecha 2019/05/22. Antes decía: Solo podrá existir un grupo parlamentario por cada partido político con representación en el Congreso del Estado. Cuando uno o más diputados de un mismo partido dejen de pertenecer a un grupo parlamentario, podrán integrarse a otro de diferente partido en cualquier momento; si no lo hacen, serán considerados como diputados independientes.*
 
-A los diputados independientes deberán guardarse las consideraciones que a todos los legisladores se les otorga para desempeñar sus funciones parlamentarias.
+*A los diputados independientes deberán guardarse las consideraciones que a todos los legisladores se les otorga para desempeñar sus funciones parlamentarias.*
 
 ###### Artículo 29.
 
@@ -625,7 +626,7 @@ En la Sesión de instalación del primer periodo de cada año legislativo, el Pr
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 100 publicado en el Periódico Oficial “Tierra y Libertad” No. 5707 Alcance, de fecha 2019/05/22. Antes decía: Los grupos parlamentarios deberán presentar a la Mesa Directiva electa, el acta en la que conste el nombre y firma de sus miembros, así como la designación de su coordinador y/o vice coordinador en su caso, con la finalidad de que el Presidente de la Mesa Directiva haga la verificación correspondiente.*
 
-En la sesión de instalación, el Presidente de la Mesa Directiva hará la declaratoria de la integración de los grupos parlamentarios para los efectos legales correspondientes.
+*En la sesión de instalación, el Presidente de la Mesa Directiva hará la declaratoria de la integración de los grupos parlamentarios para los efectos legales correspondientes.*
 
 *REFORMA SIN VIGENCIA.- Reformado el primer párrafo del presente artículo por Artículo Primero del Decreto No. 1503, publicado en el Periódico Oficial “Tierra y Libertad” No. 4726 de fecha 2009/07/11. Antes decía: Los grupos parlamentarios deberán presentar a la Mesa Directiva electa, el acta en la que conste el nombre y firma de sus miembros, así como la designación de su coordinador y/o vicecoordinador en su caso, con la finalidad de que el Presidente de la Mesa, haga la verificación correspondiente.*
 
@@ -639,11 +640,11 @@ En la Sesión de Instalación del primer periodo de cada año legislativo, el Pr
 
 *REFORMA VIGENTE.- Se reforma el segundo párrafo del artículo 30 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 2367, publicado en el Periódico Oficial “Tierra y Libertad” número 6343 Segunda Sección, de fecha 2024/09/04. Vigencia: 2024/07/15. Antes decía: Artículo.- …*
 
-En la Sesión de Instalación del primer periodo de cada año legislativo, el Presidente de la Mesa Directiva hará la declaratoria de la modificación en la integración de los grupos parlamentarios, surtiendo sus efectos a partir de ese momento; sin perjuicio de lo dispuesto por el artículo 28 de esta Ley.
+*En la Sesión de Instalación del primer periodo de cada año legislativo, el Presidente de la Mesa Directiva hará la declaratoria de la modificación en la integración de los grupos parlamentarios, surtiendo sus efectos a partir de ese momento; sin perjuicio de lo dispuesto por el artículo 28 de esta Ley.*
 
-*REFORMA VIGENTE.- - Se reforma el artículo 30, por ARTÍCULO ÚNICO DEL Decreto No. 1643, publicado en el Periódico Oficial “Tierra y Libertad” No. 6280, de fecha 2024/02/14. Vigencia. 2024/02/08. Antes decía: Artículo \*30.- Cualquier modificación a la estructura original de los grupos parlamentarios, deberá hacerse del conocimiento de la Junta Política y de Gobierno y del Presidente de la Mesa Directiva.*
+*REFORMA VIGENTE.- - Se reforma el artículo 30, por ARTÍCULO ÚNICO DEL Decreto No. 1643, publicado en el Periódico Oficial “Tierra y Libertad” No. 6280, de fecha 2024/02/14. Vigencia. 2024/02/08. Antes decía: Artículo 30.- Cualquier modificación a la estructura original de los grupos parlamentarios, deberá hacerse del conocimiento de la Junta Política y de Gobierno y del Presidente de la Mesa Directiva.*
 
-En la Sesión de Instalación del primer periodo de cada año legislativo, el Presidente de la Mesa Directiva hará la declaratoria de la modificación en la integración de los grupos parlamentarios, surtiendo sus efectos a partir de ese momento.
+*En la Sesión de Instalación del primer periodo de cada año legislativo, el Presidente de la Mesa Directiva hará la declaratoria de la modificación en la integración de los grupos parlamentarios, surtiendo sus efectos a partir de ese momento.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo único del Decreto No. 100 publicado en el Periódico Oficial “Tierra y Libertad” No. 5707 Alcance, de fecha 2019/05/22. Antes decía: Cualquier modificación a la estructura original de los grupos parlamentarios, deberá hacerse del conocimiento de la Junta Política y de Gobierno y del Presidente de la Mesa Directiva, quien dará cuenta de ello al Pleno del Congreso del Estado, para los efectos legales correspondientes.*
 
@@ -657,7 +658,7 @@ Los espacios físicos, los recursos humanos de asesoría, apoyo técnico y admin
 
 *REFORMA VIGENTE.- Se reforma el artículo 31 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 2367, publicado en el Periódico Oficial “Tierra y Libertad” número 6343 Segunda Sección, de fecha 2024/09/04. Vigencia: 2024/07/15. Antes decía: Artículo 31.- Los recursos económicos de que dispondrán los grupos parlamentarios, serán de hasta el diez por ciento del total del presupuesto anual del gasto corriente del Congreso del Estado, mismos que se asignarán mensualmente en relación al número de curules obtenidas en el proceso electoral.*
 
-Los espacios físicos, los recursos humanos de asesoría, apoyo técnico y administrativo, se asignarán de manera proporcional a cada grupo parlamentario.
+*Los espacios físicos, los recursos humanos de asesoría, apoyo técnico y administrativo, se asignarán de manera proporcional a cada grupo parlamentario.*
 
 ### TÍTULO QUINTO · DE LA ORGANIZACIÓN DEL PODER LEGISLATIVO
 
@@ -675,7 +676,7 @@ La Mesa Directiva observará en su actuación los principios de imparcialidad y 
 
 *REFORMA VIGENTE.- Reformados los párrafos primero y segundo por Artículo Primero del Decreto No. 570 publicado en el Periódico Oficial “Tierra y Libertad” No. 4836 de fecha 2010/09/15. Vigencia: 2010/08/31, con excepción del párrafo segundo que inicia su vigencia en el 2011/08/01. Antes decía: La Mesa Directiva será la responsable de coordinar los trabajos legislativos del pleno, así como de las comisiones y comités del Congreso del Estado.*
 
-El Presidente de la Mesa Directiva, conduce las sesiones del Congreso del Estado y asegura el debido desarrollo de los debates, discusiones y votaciones del pleno; garantiza que en los trabajos legislativos se aplique lo dispuesto en la Constitución y en la presente Ley.
+*El Presidente de la Mesa Directiva, conduce las sesiones del Congreso del Estado y asegura el debido desarrollo de los debates, discusiones y votaciones del pleno; garantiza que en los trabajos legislativos se aplique lo dispuesto en la Constitución y en la presente Ley.*
 
 ###### Artículo 33.
 
@@ -773,11 +774,11 @@ XXXII.- Las demás que se deriven de esta Ley, del Reglamento y de las disposici
 
 *REFORMA VIGENTE. Se reforma la fracción VII del artículo 36 del presente ordenamiento, por ARTICULO PRIMERO del DECRETO NÚMERO MIL CINCO, POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA Y DEL REGLAMENTO, AMBOS PARA EL CONGRESO DEL ESTADO DE MORELOS, EN MATERIA DE EFICIENCIA Y USO DE TECNOLOGÍAS EN EL DESARROLLO DE LAS SESIONES, publicando el Periódico Oficial “Tierra y Libertad” número 6611 de fecha 2026/10/07. Vigencia. 2026/10/08 2025/12/04. Antes Decía: Artículo 36. …*
 
-I… al VI. …
+*I… al VI. …*
 
-VII. Presentar para su aprobación al pleno del Congreso del Estado, el orden del día acordado con la Conferencia para la Dirección y Programación de los Trabajos Legislativos y en su caso complementarla;
+*VII. Presentar para su aprobación al pleno del Congreso del Estado, el orden del día acordado con la Conferencia para la Dirección y Programación de los Trabajos Legislativos y en su caso complementarla;*
 
-VIII. a la XXXII.
+*VIII. a la XXXII.*
 
 *REFORMA VIGENTE.- Reformada la fracción XXVIII por artículo primero del Decreto No. 726, publicado en el Periódico Oficial “Tierra y Libertad” No.5870 de fecha 2020/10/22. Vigencia: 2020/07/15. Antes decía: XXVIII. Designar a los Encargados de Despacho de la Secretaría del Congreso y/o de la Secretaría de Administración y Finanzas, así como a los encargados de despacho de aquéllas áreas del Congreso donde existan ausencias temporales o definitivas que sean de su competencia, con las excepciones previstas en la Ley y el Reglamento, y*
 
@@ -789,11 +790,11 @@ VIII. a la XXXII.
 
 *REFORMA VIGENTE.- Reformadas las fracciones XXIII, XXVI, XXVII, y se adiciona la fracción XXIX, recorriéndose la actual XXIX para pasar a ser XXX por Decreto No. 17 publicado en el Periódico Oficial “Tierra y Libertad” No. 5043 de fecha 2012/11/14. Vigencia 2012/10/23. Antes decían: XXIII.- Ejecutar las resoluciones administrativas y financieras que acuerde la Conferencia para la Dirección y Programación de los Trabajos Legislativos, para el uso adecuado de los recursos públicos del Congreso del Estado, vigilando el adecuado cumplimiento de su programa financiero, evaluando el desempeño de los servidores públicos a su cargo; tomando en cuenta los informes del Secretario General rinda para tal fin.*
 
-XXVI.- A través del Secretario General hacer cumplir al Secretario de Administración y Finanza, la exhibición de una fianza antes de iniciar el ejercicio de sus funciones, misma que deberá ser renovada en forma anual;
+*XXVI.- A través del Secretario General hacer cumplir al Secretario de Administración y Finanza, la exhibición de una fianza antes de iniciar el ejercicio de sus funciones, misma que deberá ser renovada en forma anual;*
 
-XXVII.- A través del Secretario General vigilar que el Secretario de Administración y Finanzas y los servidores públicos que manejen fondos o valores, otorguen y mantengan las fianzas a que hace referencia el presente ordenamiento y;
+*XXVII.- A través del Secretario General vigilar que el Secretario de Administración y Finanzas y los servidores públicos que manejen fondos o valores, otorguen y mantengan las fianzas a que hace referencia el presente ordenamiento y;*
 
-XXIX. Las demás que se deriven de esta Ley, del Reglamento y de las disposiciones o acuerdos que emita el Congreso del Estado.
+*XXIX. Las demás que se deriven de esta Ley, del Reglamento y de las disposiciones o acuerdos que emita el Congreso del Estado.*
 
 *REFORMA VIGENTE.- Adicionada la fracción XXVIII recorriéndose la actual XXVIII para ser fracción XXIX del presente artículo por Artículo Primero del Decreto No. 1574, publicado en el Periódico Oficial “Tierra y Libertad” No. 4736 de fecha 2009/08/26.*
 
@@ -803,9 +804,9 @@ XXIX. Las demás que se deriven de esta Ley, del Reglamento y de las disposicion
 
 *REFORMA SIN VIGENCIA.- Reformadas las fracciones XXIII, XXVI y XXVII por Artículo Primero del Decreto No. 2 publicado en el Periódico oficial “Tierra y Libertad” No. 4743 de fecha 2009/09/16. Antes decían: XXIII. Ejecutar las resoluciones administrativas y financieras que acuerde la Conferencia para la Dirección y Programación de los Trabajos Legislativos, para el uso adecuado de los recursos públicos del Congreso del Estado, vigilando el adecuado cumplimiento de su programa financiero, evaluando el desempeño de los servidores públicos a su cargo;*
 
-XXVI. Exigir al Secretario de Administración y Finanzas, la exhibición de una fianza antes de iniciar el ejercicio de sus funciones, misma que deberá ser renovada en forma anual;
+*XXVI. Exigir al Secretario de Administración y Finanzas, la exhibición de una fianza antes de iniciar el ejercicio de sus funciones, misma que deberá ser renovada en forma anual;*
 
-XXVII. Vigilar que el Secretario de Administración y Finanzas y los servidores públicos que manejen fondos o valores, otorguen y mantengan vigentes las fianzas a que hace referencia el presente ordenamiento;
+*XXVII. Vigilar que el Secretario de Administración y Finanzas y los servidores públicos que manejen fondos o valores, otorguen y mantengan vigentes las fianzas a que hace referencia el presente ordenamiento;*
 
 *OBSERVACIÓN GENERAL.- El Decreto No. 17 publicado en el Periódico Oficial “Tierra y Libertad” No. 5043 de fecha 2012/11/14. Vigencia 2012/10/23, establece que se reforma la fracción XXX sin embargo el artículo solo contiene XXIX fracciones, por lo tanto se considera que se adiciona la fracción XXIX recorriéndose la actual XXIX para pasar a ser XXX, no existiendo fe de erratas a la fecha.*
 
@@ -863,11 +864,11 @@ XIII. Las demás que les confiera esta Ley, su Reglamento y demás disposiciones
 
 *REFORMA VIGENTE.- Se reforma la fracción II por ARTÍCULO PRIMERO dispositivo del Decreto No. 749, publicado en el Periódico Oficial “Tierra y Libertad”, número 6489 Segunda Sección, de fecha 2025/11/12. Vigencia: 2025/09/25. Antes decía: Artículo 40.- …*
 
-I. …
+*I. …*
 
-II. Pasar lista a los diputados al inicio de cada sesión a fin de registrar su asistencia y verificar el quórum a petición del Presidente de la Mesa Directiva;
+*II. Pasar lista a los diputados al inicio de cada sesión a fin de registrar su asistencia y verificar el quórum a petición del Presidente de la Mesa Directiva;*
 
-III. a la XIII. …
+*III. a la XIII. …*
 
 *OBSERVACIÓN GENERAL.- En el cuerpo del Decreto No. 749, hace referencia que las fracciones I a la XII del presente artículo quedan en su término vigente; sin embargo, derivado del análisis al articulado permanente, se observa que el artículo está integrado hasta la fracción XIII, por lo que debió contemplarse como vigente. Sin que a la fecha exista fe de erratas al respecto.*
 
@@ -911,15 +912,15 @@ El Secretario Técnico de la Conferencia, será el Secretario de Servicios Legis
 
 *REFORMA VIGENTE.- Reformados los párrafos segundo y quinto por Decreto No.17 publicado en el Periódico Oficial “Tierra y Libertad” No. 5043 de fecha 2012/11/14. Vigencia 2012/10/23. Antes decían:*
 
-El Presidente de la Mesa Directiva del Congreso del Estado, será quien presida la Conferencia y supervise el cumplimiento de sus acuerdos a través del Secretario General del Congreso.
+*El Presidente de la Mesa Directiva del Congreso del Estado, será quien presida la Conferencia y supervise el cumplimiento de sus acuerdos a través del Secretario General del Congreso.*
 
-El Secretario Técnico de la Conferencia, será el Secretario General del Congreso, quien asistirá a las reuniones con voz pero sin voto, preparará los documentos necesarios, levantará el acta correspondiente y llevará el registro de los acuerdos.
+*El Secretario Técnico de la Conferencia, será el Secretario General del Congreso, quien asistirá a las reuniones con voz pero sin voto, preparará los documentos necesarios, levantará el acta correspondiente y llevará el registro de los acuerdos.*
 
 *REFORMA VIGENTE.-Se reforma el párrafo tercero del presente artículo por Artículo Primero del Decreto No. 1158 publicado en el Periódico Oficial “Tierra y Libertad” No. 4684 de fecha 2009/02/25. Antes decía: La Conferencia deberá quedar integrada a más tardar al día siguiente de que se haya constituido la Junta Política y de Gobierno. Se reunirá por lo menos una vez a la semana en periodos ordinarios de sesiones y cuando así lo determine durante los recesos; en ambos casos, a convocatoria de su Presidente o a solicitud de los coordinadores de por lo menos dos grupos parlamentarios.*
 
 *REFORMA SIN VIGENCIA.- Reformados los párrafos segundo y quinto por Artículo Primero del Decreto No. 2 publicado en el Periódico oficial “Tierra y Libertad” No. 4743 de fecha 2009/09/16. Antes decían: El Presidente de la Mesa Directiva del Congreso del Estado, será quien presida la Conferencia y supervise el cumplimiento de sus acuerdos a través del Secretario del Congreso y del Secretario de Administración y Finanzas.*
 
-El Secretario Técnico de la Conferencia, será el Secretario del Congreso, quien asistirá a las reuniones con voz pero sin voto, preparará los documentos necesarios, levantará el acta correspondiente y llevará el registro de los acuerdos.
+*El Secretario Técnico de la Conferencia, será el Secretario del Congreso, quien asistirá a las reuniones con voz pero sin voto, preparará los documentos necesarios, levantará el acta correspondiente y llevará el registro de los acuerdos.*
 
 ###### Artículo 43.
 
@@ -953,11 +954,11 @@ A las sesiones de la Junta Política y de Gobierno deberá asistir el Secretario
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se Reforma el segundo párrafo del Artículo 45; por ARTÍCULO PRIMERO del Decreto 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia: 2023/05/16. Antes decía: Artículo \*45.- . …*
+*REFORMA VIGENTE.- Se Reforma el segundo párrafo del Artículo 45; por ARTÍCULO PRIMERO del Decreto 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia: 2023/05/16. Antes decía: Artículo 45.- . …*
 
-La Junta Política y de Gobierno contará con un Secretario Técnico, que tendrá las facultades y obligaciones que en general se establezcan para los Secretarios Técnicos de las comisiones y comités en el Reglamento del Congreso del Estado, además de las que específicamente le señale el Presidente de la Junta Política y de Gobierno.
+*La Junta Política y de Gobierno contará con un Secretario Técnico, que tendrá las facultades y obligaciones que en general se establezcan para los Secretarios Técnicos de las comisiones y comités en el Reglamento del Congreso del Estado, además de las que específicamente le señale el Presidente de la Junta Política y de Gobierno.*
 
-…
+*…*
 
 *REFORMA VIGENTE.- Reformado el párrafo tercero por Decreto No.17 publicado en el Periódico Oficial “Tierra y Libertad” No. 5043 de fecha 2012/11/14. Vigencia 2012/10/23. Antes decía: A las sesiones de la Junta Política y de Gobierno deberá asistir el Secretario General del Congreso con voz pero sin voto para proporcionar la información que se le requiera de la dependencia a su cargo.*
 
@@ -985,17 +986,17 @@ En caso de ausencia temporal o definitiva del Presidente de la Junta Política y
 
 *REFORMA VIGENTE.- Se adiciona la fracción V al artículo 46 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 2367, publicado en el Periódico Oficial “Tierra y Libertad” número 6343 Segunda Sección, de fecha 2024/09/04. Vigencia: 2024/07/15.*
 
-*REFORMA VIGENTE.- Se Reforma el Artículo 46 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 1325, publicado en el Periódico Oficial “Tierra y Libertad” No. 6235, de fecha 2023/09/27. Vigencia. 2023/09/20. Antes decía: Artículo \*46.- La Junta Política y de Gobierno, se integrará por:*
+*REFORMA VIGENTE.- Se Reforma el Artículo 46 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 1325, publicado en el Periódico Oficial “Tierra y Libertad” No. 6235, de fecha 2023/09/27. Vigencia. 2023/09/20. Antes decía: Artículo 46.- La Junta Política y de Gobierno, se integrará por:*
 
-I. Los Diputados Coordinadores de cada uno de los grupos parlamentarios;
+*I. Los Diputados Coordinadores de cada uno de los grupos parlamentarios;*
 
-II. Los Diputados cuyo partido político no integren grupo parlamentario y estén constituidos como fracción parlamentaria, en los términos preceptuados por esta Ley; y
+*II. Los Diputados cuyo partido político no integren grupo parlamentario y estén constituidos como fracción parlamentaria, en los términos preceptuados por esta Ley; y*
 
-III. Derogada.
+*III. Derogada.*
 
-IV. La Presidencia de la Junta Política y de gobierno será rotativa y anual, al Pleno del Congreso, por el voto de las dos terceras partes de sus integrantes, designará al grupo parlamentario que deba presidirla, siempre y cuando el Grupo Parlamentario esté integrado por lo menos del quince por ciento de los Diputados integrantes de la Legislatura.
+*IV. La Presidencia de la Junta Política y de gobierno será rotativa y anual, al Pleno del Congreso, por el voto de las dos terceras partes de sus integrantes, designará al grupo parlamentario que deba presidirla, siempre y cuando el Grupo Parlamentario esté integrado por lo menos del quince por ciento de los Diputados integrantes de la Legislatura.*
 
-En caso de ausencia temporal o definitiva del Presidente de la Junta Política y de Gobierno, el grupo parlamentario al que pertenezca, informará oportunamente tanto al Presidente del Congreso, como a la propia Junta Política y de Gobierno el nombre del diputado que lo sustituirá.
+*En caso de ausencia temporal o definitiva del Presidente de la Junta Política y de Gobierno, el grupo parlamentario al que pertenezca, informará oportunamente tanto al Presidente del Congreso, como a la propia Junta Política y de Gobierno el nombre del diputado que lo sustituirá.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo único del Decreto No. 100 publicado en el Periódico Oficial “Tierra y Libertad” No. 5707 Alcance, de fecha 2019/05/22. Antes decía: IV. La Presidencia de la Junta Política y de gobierno será rotativa y anual, el Pleno del Congreso, por el voto de las dos terceras partes de sus integrantes, designará al grupo parlamentario que deba presidirla, siempre y cuando el Grupo Parlamentario esté integrado por lo menos del veinte por ciento de los diputados integrantes de la Legislatura.*
 
@@ -1005,7 +1006,7 @@ En caso de ausencia temporal o definitiva del Presidente de la Junta Política y
 
 *REFORMA SIN VIGENCIA.- Derogada la fracción III y reformado el párrafo segundo por Artículo Segundo del Decreto No. 570 publicado en el Periódico Oficial “Tierra y Libertad” No. 4836 de fecha 2010/09/15. Vigencia: 2010/08/31. Antes decía: III. Será Presidente de la Junta Política y de Gobierno, por la duración de la legislatura el coordinador del grupo parlamentario que por sí mismo, cuente con la mayoría absoluta de diputados del Congreso del Estado.*
 
-En caso de que ningún grupo parlamentario se encuentre en el supuesto de la fracción III del artículo anterior, la responsabilidad de presidir la Junta Política y de Gobierno tendrá una duración anual. Esta encomienda se desempeñará sucesivamente por los coordinadores de los grupos parlamentarios en orden decreciente al número de legisladores que los integren, siempre y cuando cuenten cuando menos con cinco diputados de la legislatura.
+*En caso de que ningún grupo parlamentario se encuentre en el supuesto de la fracción III del artículo anterior, la responsabilidad de presidir la Junta Política y de Gobierno tendrá una duración anual. Esta encomienda se desempeñará sucesivamente por los coordinadores de los grupos parlamentarios en orden decreciente al número de legisladores que los integren, siempre y cuando cuenten cuando menos con cinco diputados de la legislatura.*
 
 ###### Artículo 47.
 
@@ -1099,39 +1100,39 @@ c) y d) …
 
 V. a XII. …
 
-*REFORMA VIGENTE.- Se reforma el inciso d) de la fracción IV, por ARTÍCULO ÚNICO del Decreto No. 579, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/07/10. Antes decía: Artículo \*50.- …*
+*REFORMA VIGENTE.- Se reforma el inciso d) de la fracción IV, por ARTÍCULO ÚNICO del Decreto No. 579, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/07/10. Antes decía: Artículo 50.- …*
 
-I.- a la III.- …
+*I.- a la III.- …*
 
-IV.- …
+*IV.- …*
 
-a) a la c). …
+*a) a la c). …*
 
-d) A los encargados de despacho de los auditores especiales y directores generales de la Entidad Superior de Auditoria y Fiscalización, así como al titular del Instituto de Investigaciones Legislativas y Coordinación de Comunicación Social del Congreso del Estado de Morelos;
+*d) A los encargados de despacho de los auditores especiales y directores generales de la Entidad Superior de Auditoria y Fiscalización, así como al titular del Instituto de Investigaciones Legislativas y Coordinación de Comunicación Social del Congreso del Estado de Morelos;*
 
-V. a la XIII. …
+*V. a la XIII. …*
 
 *REFORMA VIGENTE.- Se reforma el inciso g) de la fracción III del artículo 50 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 2367, publicado en el Periódico Oficial “Tierra y Libertad” número 6343 Segunda Sección, de fecha 2024/09/04. Vigencia: 2024/07/15. Antes decía: g) Derogado.*
 
-*REFORMA VIGENTE.- Se Deroga el inciso g) de la fracción III del Artículo \*50, por ARTÍCULO PRIMERO del Decreto No. 1019 publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Antes decía: Artículo \*50.- …*
+*REFORMA VIGENTE.- Se Deroga el inciso g) de la fracción III del Artículo 50, por ARTÍCULO PRIMERO del Decreto No. 1019 publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Antes decía: Artículo 50.- …*
 
-I. a la II.
+*I. a la II.*
 
-III. Proponer al pleno del Congreso del Estado para su aprobación:
+*III. Proponer al pleno del Congreso del Estado para su aprobación:*
 
-a). a la f). …
+*a). a la f). …*
 
-g) Las designaciones de los Magistrados que integran el Poder Judicial, para lo cual la Junta Política y de Gobierno establecerá los criterios para las designaciones conforme lo establece la Constitución del Estado y esta Ley, y
+*g) Las designaciones de los Magistrados que integran el Poder Judicial, para lo cual la Junta Política y de Gobierno establecerá los criterios para las designaciones conforme lo establece la Constitución del Estado y esta Ley, y*
 
-h) …
+*h) …*
 
-IV.- a la XIII.- …
+*IV.- a la XIII.- …*
 
 *REFORMA VIGENTE.- Reformada la fracción IV, inciso c), por artículo único del Decreto No. 617, publicado en el Periódico Oficial “Tierra y Libertad” No. 6147, de fecha 2022/12/07. Vigencia: 2022/11/09. Antes decía: IV.- Designar a los siguientes servidores públicos:*
 
-c) A los auditores especiales y directores generales de la Entidad Superior de Auditoría y Fiscalización del Congreso del Estado, por un periodo de cuatro años y a propuesta de la Comisión de Hacienda, Presupuesto y Cuenta Pública, en términos de lo dispuesto por la Ley de Fiscalización y Rendición de Cuentas del Estado de Morelos.
+*c) A los auditores especiales y directores generales de la Entidad Superior de Auditoría y Fiscalización del Congreso del Estado, por un periodo de cuatro años y a propuesta de la Comisión de Hacienda, Presupuesto y Cuenta Pública, en términos de lo dispuesto por la Ley de Fiscalización y Rendición de Cuentas del Estado de Morelos.*
 
-La remoción de los servidores públicos a que se refiere el presente inciso se realizará por la Junta Política y de Gobierno, previa acreditación de responsabilidad administrativa por sentencia que cause ejecutoria emitida por el Tribunal de Justicia Administrativa, por las causas previstas y aplicables por el artículo 78 de la Ley de Fiscalización y Rendición de Cuentas del Estado de Morelos, y
+*La remoción de los servidores públicos a que se refiere el presente inciso se realizará por la Junta Política y de Gobierno, previa acreditación de responsabilidad administrativa por sentencia que cause ejecutoria emitida por el Tribunal de Justicia Administrativa, por las causas previstas y aplicables por el artículo 78 de la Ley de Fiscalización y Rendición de Cuentas del Estado de Morelos, y*
 
 REFORMA CON VIGENCIA PARCIAL.- Reformada la fracción IV artículo único del Decreto No. 1310, publicado en el Periódico Oficial “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/07/14. Antes decía: IV.- Designar al Secretario Técnico de la propia Junta Política y de Gobierno, al Coordinador del área de Comunicación Social del Congreso del Estado, a los Directores y Titular de la Unidad General Administrativa de la Entidad Superior de Auditoría y Fiscalización del Congreso del Estado, así como a los Encargados de Despacho del Instituto de Investigaciones Legislativas y Coordinación de Comunicación Social;
 
@@ -1149,49 +1150,49 @@ REFORMA CON VIGENCIA PARCIAL.- Reformada la fracción IV artículo único del De
 
 *REFORMA VIGENTE.-Se reforma el presente artículo por Artículo Primero del Decreto No. 1156 publicado en el Periódico Oficial “Tierra y Libertad” No. 4681 de fecha 2009/02/11. Antes decía: Artículo 50.- La Junta Política y de Gobierno, tendrá las siguientes atribuciones:*
 
-I. Conducir las relaciones políticas con los demás poderes del Estado, los ayuntamientos de la Entidad, los poderes de la Federación o de otros estados y demás organismos y entidades públicas, nacionales e internacionales;
+*I. Conducir las relaciones políticas con los demás poderes del Estado, los ayuntamientos de la Entidad, los poderes de la Federación o de otros estados y demás organismos y entidades públicas, nacionales e internacionales;*
 
-II. Proponer al pleno del Congreso del Estado para su aprobación:
+*II. Proponer al pleno del Congreso del Estado para su aprobación:*
 
-a) Las designaciones de los servidores públicos y de cualquier otro funcionario que la Ley confiera al Congreso del Estado y que no sea facultad de alguna Comisión;
+*a) Las designaciones de los servidores públicos y de cualquier otro funcionario que la Ley confiera al Congreso del Estado y que no sea facultad de alguna Comisión;*
 
-b) Las solicitudes de permisos y licencias del Gobernador, Magistrados del Poder Judicial, de los diputados y demás servidores públicos;
+*b) Las solicitudes de permisos y licencias del Gobernador, Magistrados del Poder Judicial, de los diputados y demás servidores públicos;*
 
-c) El dictamen relativo a la designación de Gobernador Interino o Sustituto en los casos previstos por la Constitución Política del Estado;
+*c) El dictamen relativo a la designación de Gobernador Interino o Sustituto en los casos previstos por la Constitución Política del Estado;*
 
-d) La integración de las comisiones ordinarias y especiales, así como de los comités; y en su caso, nombrar a quienes los sustituyan cuando así proceda;
+*d) La integración de las comisiones ordinarias y especiales, así como de los comités; y en su caso, nombrar a quienes los sustituyan cuando así proceda;*
 
-e) La designación y remoción de los titulares de los órganos administrativos del Congreso del Estado, en términos de esta Ley, se hará por los votos de mayoría calificada del pleno del Congreso del Estado;
+*e) La designación y remoción de los titulares de los órganos administrativos del Congreso del Estado, en términos de esta Ley, se hará por los votos de mayoría calificada del pleno del Congreso del Estado;*
 
-f) La terna de ciudadanos que envíe el Gobernador del Estado para designar al Procurador General de Justicia;
+*f) La terna de ciudadanos que envíe el Gobernador del Estado para designar al Procurador General de Justicia;*
 
-g) El proyecto de presupuesto de egresos del Congreso del Estado; y
+*g) El proyecto de presupuesto de egresos del Congreso del Estado; y*
 
-h) Las designaciones de los Magistrados que integran el Poder Judicial, para lo cual la Junta Política y de Gobierno establecerá los criterios para las designaciones conforme lo establece la Constitución del Estado y esta Ley.
+*h) Las designaciones de los Magistrados que integran el Poder Judicial, para lo cual la Junta Política y de Gobierno establecerá los criterios para las designaciones conforme lo establece la Constitución del Estado y esta Ley.*
 
-III. Designar al Secretario Técnico de la propia Junta Política y de Gobierno y al Coordinador del área de Comunicación Social del Congreso del Estado;
+*III. Designar al Secretario Técnico de la propia Junta Política y de Gobierno y al Coordinador del área de Comunicación Social del Congreso del Estado;*
 
-IV. Impulsar la conformación de puntos de acuerdo relacionados con el contenido de las propuestas, iniciativas, dictámenes o minutas que requieran de su votación en el pleno del Congreso del Estado, a fin de agilizar el trabajo legislativo;
+*IV. Impulsar la conformación de puntos de acuerdo relacionados con el contenido de las propuestas, iniciativas, dictámenes o minutas que requieran de su votación en el pleno del Congreso del Estado, a fin de agilizar el trabajo legislativo;*
 
-V. Conforme a la declaración de validez de la elección de Gobernador del Estado de Morelos, que hiciere el Instituto Estatal Electoral o el Tribunal Estatal Electoral, el Presidente de la Junta Política y de Gobierno, deberá solicitar al Presidente de la Mesa Directiva del Congreso del Estado, de a conocer al pleno del Congreso del Estado en la sesión más próxima, la elaboración inmediata del Bando Solemne, y ordene su publicación en el Periódico Oficial “Tierra y Libertad”; así mismo tome las medidas necesarias para que se difunda en los periódicos de mayor circulación en el Estado;
+*V. Conforme a la declaración de validez de la elección de Gobernador del Estado de Morelos, que hiciere el Instituto Estatal Electoral o el Tribunal Estatal Electoral, el Presidente de la Junta Política y de Gobierno, deberá solicitar al Presidente de la Mesa Directiva del Congreso del Estado, de a conocer al pleno del Congreso del Estado en la sesión más próxima, la elaboración inmediata del Bando Solemne, y ordene su publicación en el Periódico Oficial “Tierra y Libertad”; así mismo tome las medidas necesarias para que se difunda en los periódicos de mayor circulación en el Estado;*
 
-VI. Presentar a la Mesa Directiva y al pleno del Congreso del Estado, proyectos de puntos de acuerdo, pronunciamientos, dictámenes y declaraciones del Congreso del Estado, que entrañen una posición política del órgano colegiado o la agilización de los trabajos legislativos del Congreso del Estado;
+*VI. Presentar a la Mesa Directiva y al pleno del Congreso del Estado, proyectos de puntos de acuerdo, pronunciamientos, dictámenes y declaraciones del Congreso del Estado, que entrañen una posición política del órgano colegiado o la agilización de los trabajos legislativos del Congreso del Estado;*
 
-VII. Conocer de las solicitudes de juicio político, ejerciendo las atribuciones que la Ley de Responsabilidades de los Servidores Públicos del Estado de Morelos encomienda al órgano político del Congreso del Estado;
+*VII. Conocer de las solicitudes de juicio político, ejerciendo las atribuciones que la Ley de Responsabilidades de los Servidores Públicos del Estado de Morelos encomienda al órgano político del Congreso del Estado;*
 
-VIII. Revisar y autorizar los trabajos de la Coordinación de Comunicación Social;
+*VIII. Revisar y autorizar los trabajos de la Coordinación de Comunicación Social;*
 
-IX. Asignar en los términos de esta Ley los recursos humanos, materiales y financieros así como los lugares que correspondan a los grupos parlamentarios;
+*IX. Asignar en los términos de esta Ley los recursos humanos, materiales y financieros así como los lugares que correspondan a los grupos parlamentarios;*
 
-X. Presentar al pleno del Congreso del Estado, para su aprobación la Agenda Legislativa;
+*X. Presentar al pleno del Congreso del Estado, para su aprobación la Agenda Legislativa;*
 
-XI. Revisar y aprobar de los órganos administrativos del Congreso del Estado, los Programas Operativos Anuales y sus Manuales de Organización y Procedimientos, en los términos establecidos en el Reglamento del Congreso del Estado; y
+*XI. Revisar y aprobar de los órganos administrativos del Congreso del Estado, los Programas Operativos Anuales y sus Manuales de Organización y Procedimientos, en los términos establecidos en el Reglamento del Congreso del Estado; y*
 
-XII. Las demás que le confiera el pleno del Congreso del Estado, esta Ley y sus disposiciones reglamentarias y no sean competencia de alguna comisión o comité.
+*XII. Las demás que le confiera el pleno del Congreso del Estado, esta Ley y sus disposiciones reglamentarias y no sean competencia de alguna comisión o comité.*
 
 *REFORMA SIN VIGENCIA.- Reformado el inciso a) y adicionado el inciso h) de la fracción II por Artículo Único del Decreto No. 889, publicado en el Periódico Oficial “Tierra y Libertad” No. 4629 de fecha 2008/07/23. Antes decía:*
 
-a) Los nombramientos o designaciones de los servidores públicos, así como las ratificaciones de los Magistrados del Tribunal Superior de Justicia y del Tribunal de lo Contencioso Administrativo y de cualquier otro funcionario que la Ley confiera al Congreso del Estado y que no sea facultad de alguna Comisión;
+*a) Los nombramientos o designaciones de los servidores públicos, así como las ratificaciones de los Magistrados del Tribunal Superior de Justicia y del Tribunal de lo Contencioso Administrativo y de cualquier otro funcionario que la Ley confiera al Congreso del Estado y que no sea facultad de alguna Comisión;*
 
 *REFORMA SIN VIGENCIA.- Reformadas las fracciones IV por Artículo Primero del Decreto No. 1503, publicado en el Periódico Oficial “Tierra y Libertad” No. 4726 de fecha 2009/07/11. Antes decía: IV. Designar al Secretario Técnico de la propia Junta Política y de Gobierno y al Coordinador del área de Comunicación Social del Congreso del Estado;*
 
@@ -1267,23 +1268,23 @@ Las comisiones legislativas quedarán legalmente instaladas a partir de la sesi�
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el párrafo primero y tercero del artículo 55, del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 2367, publicado en el Periódico Oficial “Tierra y Libertad” número 6343 Segunda Sección, de fecha 2024/09/04. Vigencia: 2024/07/15. Antes decía: Artículo \*55.- Las comisiones legislativas se integran de por lo menos tres diputados y su composición deberá reflejar en lo posible la pluralidad política del Congreso del Estado. De los diputados que integren las comisiones legislativas habrá un presidente, por lo menos un secretario y vocales que sean designados. Ningún diputado podrá presidir más de cinco comisiones ordinarias o comités.*
+*REFORMA VIGENTE.- Se reforma el párrafo primero y tercero del artículo 55, del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 2367, publicado en el Periódico Oficial “Tierra y Libertad” número 6343 Segunda Sección, de fecha 2024/09/04. Vigencia: 2024/07/15. Antes decía: Artículo 55.- Las comisiones legislativas se integran de por lo menos tres diputados y su composición deberá reflejar en lo posible la pluralidad política del Congreso del Estado. De los diputados que integren las comisiones legislativas habrá un presidente, por lo menos un secretario y vocales que sean designados. Ningún diputado podrá presidir más de cinco comisiones ordinarias o comités.*
 
-…
+*…*
 
-En el caso de la Comisión de Hacienda, Presupuesto y Cuenta Pública, la Presidencia será anual, para ello la Junta Política y de Gobierno propondrá al pleno, mediante acuerdo aprobado por mayoría calificada de sus integrantes por voto ponderado, la conformación de dicha comisión; mediante el mismo procedimiento, podrá proponer al pleno las comisiones que considere conveniente que sean rotativas y anuales, especificando el motivo y la conformación de las comisiones en su caso.
+*En el caso de la Comisión de Hacienda, Presupuesto y Cuenta Pública, la Presidencia será anual, para ello la Junta Política y de Gobierno propondrá al pleno, mediante acuerdo aprobado por mayoría calificada de sus integrantes por voto ponderado, la conformación de dicha comisión; mediante el mismo procedimiento, podrá proponer al pleno las comisiones que considere conveniente que sean rotativas y anuales, especificando el motivo y la conformación de las comisiones en su caso.*
 
-…
+*…*
 
-…
+*…*
 
-…
+*…*
 
-DECLARACIÓN DE INVALIDEZ: Mediante resolución del Pleno de la Suprema Corte de Justicia de la Nación con fecha 11 de agosto de 2022, dictada en la acción de inconstitucionalidad 126/2020, se declaró la invalidez del párrafo primero, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6149, de fecha 2022/12/14. La declaratoria de invalidez surtirá sus efectos a partir de la notificación de los puntos resolutivos al Congreso del Estado de Morelos, dando lugar a la reviviscencia.
+*DECLARACIÓN DE INVALIDEZ: Mediante resolución del Pleno de la Suprema Corte de Justicia de la Nación con fecha 11 de agosto de 2022, dictada en la acción de inconstitucionalidad 126/2020, se declaró la invalidez del párrafo primero, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6149, de fecha 2022/12/14. La declaratoria de invalidez surtirá sus efectos a partir de la notificación de los puntos resolutivos al Congreso del Estado de Morelos, dando lugar a la reviviscencia.*
 
 *REFORMA VIGENTE.- Reformados párrafos primero y tercero, por artículo único del Decreto No. 577, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6130 Extraordinaria, de fecha 2022/10/20. Vigencia 2022/09/29. Antes decía: Las Comisiones Legislativas se integran de por lo menos tres Diputados y su composición deberá reflejar en lo posible la pluralidad política del Congreso del Estado. De los Diputados que integren las Comisiones Legislativas habrá un Presidente, por lo menos un Secretario y Vocales que sean designados. Ningún Diputado podrá presidir más de cinco Comisiones Ordinarias o Comités.*
 
-En el caso de la Comisión de Hacienda, Presupuesto y Cuenta Pública, la Presidencia será rotativa y anual, para ello la Junta Política y de Gobierno propondrá al Pleno, mediante acuerdo aprobado por mayoría calificada de sus integrantes por voto ponderado, la conformación de dicha Comisión; mediante el mismo procedimiento, podrá proponer al Pleno las Comisiones que considere conveniente que sean rotativas y anuales, especificando el motivo y la conformación de las comisiones en su caso.
+*En el caso de la Comisión de Hacienda, Presupuesto y Cuenta Pública, la Presidencia será rotativa y anual, para ello la Junta Política y de Gobierno propondrá al Pleno, mediante acuerdo aprobado por mayoría calificada de sus integrantes por voto ponderado, la conformación de dicha Comisión; mediante el mismo procedimiento, podrá proponer al Pleno las Comisiones que considere conveniente que sean rotativas y anuales, especificando el motivo y la conformación de las comisiones en su caso.*
 
 *REFORMA SIN VIGENCIA.- Se reforma el primer párrafo del artículo 55 por artículo único del Decreto No. 647 publicado en el Periódico Oficial “Tierra y Libertad” No. 5783 de fecha 2020/02/12. Vigencia: 2019/11/29. Antes decía: Las comisiones legislativas se integran de por lo menos tres diputados y su composición deberá reflejar en lo posible la pluralidad política del Congreso del Estado. De los diputados que integren las comisiones legislativas habrá un presidente, por lo menos un secretario y vocales que sean designados; ningún diputado podrá participar en más de diez comisiones ordinarias y comités. Ningún Diputado podrá presidir más de dos Comisiones ordinarias o Comités.*
 
@@ -1379,31 +1380,31 @@ Las Comisiones Ordinarias serán las siguientes:
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforman los numerales 19, 27 y 28, y se adiciona el numeral 29, por ARTÍCULO ÚNICO del Decreto No. 1159, publicado en el Periódico Oficial “Tierra y Libertad”, número 6576, de fecha 2026/07/01. Vigencia: 2026/03/25. Antes decía: Artículo \*59.- …*
+*REFORMA VIGENTE.- Se reforman los numerales 19, 27 y 28, y se adiciona el numeral 29, por ARTÍCULO ÚNICO del Decreto No. 1159, publicado en el Periódico Oficial “Tierra y Libertad”, número 6576, de fecha 2026/07/01. Vigencia: 2026/03/25. Antes decía: Artículo 59.- …*
 
-1\. a la 18. …
+*1\. a la 18. …*
 
-19\. Fortalecimiento Municipal, Desarrollo Regional, Pueblos y Comunidades Indígenas y Afromexicanas;
+*19\. Fortalecimiento Municipal, Desarrollo Regional, Pueblos y Comunidades Indígenas y Afromexicanas;*
 
-20\. a la 26.- …
+*20\. a la 26.- …*
 
-27.- Ética Legislativa, y
+*27.- Ética Legislativa, y*
 
-28\. Atención a las Personas Migrantes.
+*28\. Atención a las Personas Migrantes.*
 
-*REFORMA VIGENTE.- Se reforma el artículo 59 por ARTÍCULO PRIMERO dispositivo del Decreto No. 09, publicado en el Periódico Oficial “Tierra y Libertad” número 6364, de fecha 2024/11/06. Vigencia: 2024/10/11. Antes decía: Artículo \*59.- …*
+*REFORMA VIGENTE.- Se reforma el artículo 59 por ARTÍCULO PRIMERO dispositivo del Decreto No. 09, publicado en el Periódico Oficial “Tierra y Libertad” número 6364, de fecha 2024/11/06. Vigencia: 2024/10/11. Antes decía: Artículo 59.- …*
 
-1\. a la 17. …
+*1\. a la 17. …*
 
-18\. Atención a Grupos Vulnerables, Migrantes y Personas con Discapacidad.
+*18\. Atención a Grupos Vulnerables, Migrantes y Personas con Discapacidad.*
 
-19\. Fortalecimiento Municipal, Desarrollo Regional y Pueblos Indígenas;
+*19\. Fortalecimiento Municipal, Desarrollo Regional y Pueblos Indígenas;*
 
-20\. a la 25. …
+*20\. a la 25. …*
 
-26.- Desarrollo y Conflictos Agrarios; y
+*26.- Desarrollo y Conflictos Agrarios; y*
 
-27.- Ética Legislativa.
+*27.- Ética Legislativa.*
 
 *REFORMA VIGENTE: Reformado por artículo primero del Decreto No. 668, publicado en el Periódico Oficial “Tierra y Libertad” No. 6160, de fecha 2023/01/11. Vigencia. 2022/11/30.*
 
@@ -1413,61 +1414,61 @@ Las Comisiones Ordinarias serán las siguientes:
 
 *REFORMA VIGENTE.- Reformado el numeral 24, por artículo único del Decreto No. 724, publicado en el Periódico Oficial “Tierra y Libertad” No. 5896 de fecha 2020/12/23. Vigencia: 2020/07/15. Antes decía: 24. De la Familia;*
 
-30\. Familia
+*30\. Familia*
 
 *OBSERVACIÓN GENERAL.- El artículo único del Decreto No. 724 señala una reforma al numeral 24 del artículo 59 de la presente Ley, sin embargo, dentro del cuerpo del Decreto se prevé la derogación del numeral 30 sin que tal modificación se prevea en el artículo dispositivo del Decreto. No encontrándose fe de erratas a la fecha.*
 
 *REFORMA VIGENTE.- Reformado (SIN VIGENCIA EL NUMERAL 20) por artículo único del Decreto No. 2 publicado en el Periódico Oficial “Tierra y Libertad” No. 5632 de fecha 2018/09/14. Vigencia 2018/09/13. Antes decía:*
 
-3\. Gobernación, Gran Jurado y Ética Legislativa.
+*3\. Gobernación, Gran Jurado y Ética Legislativa.*
 
-6\. Reglamentos y Prácticas Parlamentarias.
+*6\. Reglamentos y Prácticas Parlamentarias.*
 
-7\. Justicia y Derechos Humanos.
+*7\. Justicia y Derechos Humanos.*
 
-10\. Planeación para el Desarrollo y Asentamientos Humanos.
+*10\. Planeación para el Desarrollo y Asentamientos Humanos.*
 
-13\. Salud.
+*13\. Salud.*
 
-14\. Desarrollo Agropecuario.
+*14\. Desarrollo Agropecuario.*
 
-15\. Medio Ambiente.
+*15\. Medio Ambiente.*
 
-16\. Recursos Naturales y Agua.
+*16\. Recursos Naturales y Agua.*
 
-17\. Pueblos Indígenas.
+*17\. Pueblos Indígenas.*
 
-18\. Igualdad de Género.
+*18\. Igualdad de Género.*
 
-19\. De la Juventud.
+*19\. De la Juventud.*
 
-20\. Participación Ciudadana y Reforma Política.
+*20\. Participación Ciudadana y Reforma Política.*
 
-21\. Atención a Grupos Vulnerables y Personas con Discapacidad.
+*21\. Atención a Grupos Vulnerables y Personas con Discapacidad.*
 
-22\. Fortalecimiento Municipal y Desarrollo Regional.
+*22\. Fortalecimiento Municipal y Desarrollo Regional.*
 
-23\. Desarrollo Metropolitano y Zonas Conurbadas.
+*23\. Desarrollo Metropolitano y Zonas Conurbadas.*
 
-24\. Tránsito, Transporte y Vías de Comunicación.
+*24\. Tránsito, Transporte y Vías de Comunicación.*
 
-25\. Turismo.
+*25\. Turismo.*
 
-26\. De Migración.
+*26\. De Migración.*
 
-27\. Deporte.
+*27\. Deporte.*
 
-28\. Investigación y Relaciones Interparlamentarias
+*28\. Investigación y Relaciones Interparlamentarias*
 
-29\. Transparencia, Protección de Datos personales y Anticorrupción.
+*29\. Transparencia, Protección de Datos personales y Anticorrupción.*
 
-30\. Derogado.
+*30\. Derogado.*
 
-31\. Atención a la Diversidad Sexual.
+*31\. Atención a la Diversidad Sexual.*
 
-32\. Conflictos Agrarios.
+*32\. Conflictos Agrarios.*
 
-33\. Atención a Víctimas.
+*33\. Atención a Víctimas.*
 
 *OBSERVACIÓN GENERAL.- Atendiendo a lo establecido en el artículo único del Decreto No. 2, referente a la reforma del artículo 59, se modifican los numerales 3, 6, 7, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25,26 y 27; asimismo, aunque no existe la mención en el artículo único, se derogan los numerales 28, 29, 30, 31, 32 y 33, en apego a lo indicado en el último párrafo del apartado IV, denominado “VALORACIÓN DE LA INICIATIVA”, mediante el cual se menciona que dichas comisiones legislativas pasarán de 33 a 27.*
 
@@ -1475,61 +1476,61 @@ Las Comisiones Ordinarias serán las siguientes:
 
 *REFORMA VIGENTE.- Reformado ( SIN VIGENCIA LOS NUMERALES 3, 6, 7, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25,26 y 27) por artículo único del Decreto No. 736, publicado en el Periódico Oficial “Tierra y Libertad” No. 5409 de fecha 2016/07/06. Antes decía: Las Comisiones Ordinarias serán las siguientes:*
 
-1\. Puntos Constitucionales y Legislación.
+*1\. Puntos Constitucionales y Legislación.*
 
-2\. Hacienda, Presupuesto y Cuenta Pública.
+*2\. Hacienda, Presupuesto y Cuenta Pública.*
 
-3\. Gobernación y Gran Jurado.
+*3\. Gobernación y Gran Jurado.*
 
-4\. Educación y Cultura.
+*4\. Educación y Cultura.*
 
-5\. Ciencia e Innovación Tecnológica.
+*5\. Ciencia e Innovación Tecnológica.*
 
-6\. Reglamentos y Prácticas Parlamentarias.
+*6\. Reglamentos y Prácticas Parlamentarias.*
 
-7\. Justicia y Derechos Humanos.
+*7\. Justicia y Derechos Humanos.*
 
-8\. Trabajo, Previsión y Seguridad Social.
+*8\. Trabajo, Previsión y Seguridad Social.*
 
-9\. Seguridad Pública y Protección Civil.
+*9\. Seguridad Pública y Protección Civil.*
 
-10\. Planeación para el Desarrollo y Asentamientos Humanos.
+*10\. Planeación para el Desarrollo y Asentamientos Humanos.*
 
-11\. Desarrollo Económico.
+*11\. Desarrollo Económico.*
 
-12\. Desarrollo Social.
+*12\. Desarrollo Social.*
 
-13\. Salud.
+*13\. Salud.*
 
-14\. Desarrollo Agropecuario.
+*14\. Desarrollo Agropecuario.*
 
-15\. Medio Ambiente.
+*15\. Medio Ambiente.*
 
-16\. Recursos Naturales y Agua.
+*16\. Recursos Naturales y Agua.*
 
-17\. Pueblos Indígenas.
+*17\. Pueblos Indígenas.*
 
-18\. Igualdad de Género.
+*18\. Igualdad de Género.*
 
-19\. De la Juventud.
+*19\. De la Juventud.*
 
-20\. Participación Ciudadana y Reforma Política.
+*20\. Participación Ciudadana y Reforma Política.*
 
-21\. Atención a Grupos Vulnerables y Personas con Discapacidad.
+*21\. Atención a Grupos Vulnerables y Personas con Discapacidad.*
 
-22\. Fortalecimiento Municipal y Desarrollo Regional.
+*22\. Fortalecimiento Municipal y Desarrollo Regional.*
 
-23\. Desarrollo Metropolitano y Zonas Conurbadas.
+*23\. Desarrollo Metropolitano y Zonas Conurbadas.*
 
-24\. Tránsito, Transporte y Vías de Comunicación.
+*24\. Tránsito, Transporte y Vías de Comunicación.*
 
-25\. Turismo.
+*25\. Turismo.*
 
-26\. De Migración.
+*26\. De Migración.*
 
-27\. Deporte.
+*27\. Deporte.*
 
-28\. Investigación y Relaciones Interparlamentarias.
+*28\. Investigación y Relaciones Interparlamentarias.*
 
 *REFORMA SIN VIGENCIA.- Reformado el numeral 18, por artículo único del Decreto No. 633, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5403, de fecha 2016/06/08. Vigencia 2016/05/11. Antes decía: 18. Equidad de Género.*
 
@@ -1537,53 +1538,53 @@ Las Comisiones Ordinarias serán las siguientes:
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo Único del Decreto No. 4, publicado en el Periódico Oficial “Tierra y Libertad” No. 5028 de fecha 2012/09/26. Vigencia 2012/09/019. Antes decía: Las comisiones ordinarias serán las siguientes:*
 
-1\. Puntos Constitucionales y Legislación.
+*1\. Puntos Constitucionales y Legislación.*
 
-2\. Hacienda, Presupuesto y Cuenta Pública.
+*2\. Hacienda, Presupuesto y Cuenta Pública.*
 
-3\. Gobernación y Gran Jurado.
+*3\. Gobernación y Gran Jurado.*
 
-4\. Educación y Cultura.
+*4\. Educación y Cultura.*
 
-5\. Ciencia y Tecnología.
+*5\. Ciencia y Tecnología.*
 
-6\. Reglamentos y Prácticas Parlamentarias.
+*6\. Reglamentos y Prácticas Parlamentarias.*
 
-7\. Justicia y Derechos Humanos.
+*7\. Justicia y Derechos Humanos.*
 
-8\. Trabajo, Previsión y Seguridad Social.
+*8\. Trabajo, Previsión y Seguridad Social.*
 
-9\. Seguridad Pública y Protección Civil.
+*9\. Seguridad Pública y Protección Civil.*
 
-10\. Planeación para el Desarrollo y Asentamientos Humanos.
+*10\. Planeación para el Desarrollo y Asentamientos Humanos.*
 
-11\. Desarrollo Económico.
+*11\. Desarrollo Económico.*
 
-12\. Salud.
+*12\. Salud.*
 
-13\. Desarrollo Agropecuario.
+*13\. Desarrollo Agropecuario.*
 
-14\. Medio Ambiente y Recursos Naturales.
+*14\. Medio Ambiente y Recursos Naturales.*
 
-15\. Grupos Indígenas.
+*15\. Grupos Indígenas.*
 
-16\. Equidad de Género.
+*16\. Equidad de Género.*
 
-17\. De la Juventud.
+*17\. De la Juventud.*
 
-18\. Participación Ciudadana.
+*18\. Participación Ciudadana.*
 
-19\. Atención a Grupos Vulnerables y Personas con Discapacidad.
+*19\. Atención a Grupos Vulnerables y Personas con Discapacidad.*
 
-20\. Fortalecimiento Municipal y Desarrollo Regional.
+*20\. Fortalecimiento Municipal y Desarrollo Regional.*
 
-21\. Tránsito, Transporte y Vías de Comunicación.
+*21\. Tránsito, Transporte y Vías de Comunicación.*
 
-22\. Turismo.
+*22\. Turismo.*
 
-23\. De Migración.
+*23\. De Migración.*
 
-24\. Deporte.
+*24\. Deporte.*
 
 ###### Artículo 59 BIS.
 
@@ -1649,35 +1650,35 @@ XI. Los demás asuntos que le sean turnados y que no sean competencia de otra co
 
 *REFORMA VIGENTE.- Reformado (SIN VIGENCIA LA FRACCIÓN IV) por artículo único del Decreto No. 1803 publicado en el Periódico Oficial “Tierra y Libertad” No. 5491 de fecha 2017/04/26. Vigencia 2017/04/27. Antes decía: Corresponde a la Comisión de Hacienda, Presupuesto y Cuenta Pública, el conocimiento y dictamen de los asuntos siguientes:*
 
-I. Conocer sobre la cuenta pública trimestral del Poder Ejecutivo;
+*I. Conocer sobre la cuenta pública trimestral del Poder Ejecutivo;*
 
-II. Conocer y dictaminar sobre el Presupuesto de Egresos del Gobierno del Estado;
+*II. Conocer y dictaminar sobre el Presupuesto de Egresos del Gobierno del Estado;*
 
-III. Conocer sobre la Cuenta Pública Anual que rindan los Ayuntamientos;
+*III. Conocer sobre la Cuenta Pública Anual que rindan los Ayuntamientos;*
 
-IV. Solicitar del Órgano de Auditoría Superior de Fiscalización, la información sobre el ejercicio de los recursos públicos por parte del Gobierno del Estado y de los Ayuntamientos;
+*IV. Solicitar del Órgano de Auditoría Superior de Fiscalización, la información sobre el ejercicio de los recursos públicos por parte del Gobierno del Estado y de los Ayuntamientos;*
 
-V. Recibir de la Mesa Directiva los informes sobre las revisiones de las Cuentas Públicas que haya practicado la Auditoría Superior de Fiscalización y remitir los mismos al pleno para ordenar su publicación en el Periódico Oficial “Tierra y Libertad”;
+*V. Recibir de la Mesa Directiva los informes sobre las revisiones de las Cuentas Públicas que haya practicado la Auditoría Superior de Fiscalización y remitir los mismos al pleno para ordenar su publicación en el Periódico Oficial “Tierra y Libertad”;*
 
-VI.- Recibir de la Mesa Directiva los informes sobre las revisiones de las Cuentas Públicas que haya practicado la Auditoría Superior de Fiscalización y remitir los mismos al pleno para ordenar su publicación en el Periódico Oficial “Tierra y Libertad”;
+*VI.- Recibir de la Mesa Directiva los informes sobre las revisiones de las Cuentas Públicas que haya practicado la Auditoría Superior de Fiscalización y remitir los mismos al pleno para ordenar su publicación en el Periódico Oficial “Tierra y Libertad”;*
 
-VII. Dictaminar lo relativo a los empréstitos que el Ejecutivo Estatal y los Ayuntamientos soliciten, estos últimos cuando su duración exceda del término de su administración;
+*VII. Dictaminar lo relativo a los empréstitos que el Ejecutivo Estatal y los Ayuntamientos soliciten, estos últimos cuando su duración exceda del término de su administración;*
 
-VIII. Representar al Congreso del Estado ante los organismos hacendarios reconocidos por las Leyes del Estado;
+*VIII. Representar al Congreso del Estado ante los organismos hacendarios reconocidos por las Leyes del Estado;*
 
-IX. Analizar y dictaminar los asuntos relativos a la autorización que el Gobierno del Estado solicite para enajenar, ceder, permutar, gravar o ejercer cualquier acto de dominio sobre sus bienes inmuebles;
+*IX. Analizar y dictaminar los asuntos relativos a la autorización que el Gobierno del Estado solicite para enajenar, ceder, permutar, gravar o ejercer cualquier acto de dominio sobre sus bienes inmuebles;*
 
-X. Dictaminar los asuntos que se refieran a la desincorporación de bienes de dominio público del Estado; y
+*X. Dictaminar los asuntos que se refieran a la desincorporación de bienes de dominio público del Estado; y*
 
-XI. Todas aquellas que la Constitución Política del Estado, la presente Ley y las leyes relativas a la materia hacendaría, le confieran.
+*XI. Todas aquellas que la Constitución Política del Estado, la presente Ley y las leyes relativas a la materia hacendaría, le confieran.*
 
-XII.- Todas aquellas que la Constitución Política del Estado, la presente Ley y las leyes relativas a la materia hacendaria, le confieran.
+*XII.- Todas aquellas que la Constitución Política del Estado, la presente Ley y las leyes relativas a la materia hacendaria, le confieran.*
 
 *REFORMA SIN VIGENCIA.- Reformadas las fracciones VI y XII (SIC) del presente artículo por Artículo Primero del Decreto No. 1503, publicado en el Periódico Oficial “Tierra y Libertad” No. 4726 de fecha 2009/07/11. Antes decía: VI. Dictaminar las iniciativas o proyectos de Leyes de Ingresos y las que se refieran a la creación de impuestos extraordinarios o especiales, ya sean estatales o municipales;*
 
 *REFORMA SIN VIGENCIA.- Reformadas las fracciones IV y V por Artículo Primero del Decreto No. 986, publicado en el Periódico Oficial “Tierra y Libertad” No. 4654 de fecha 2008/11/05. Antes decía: IV. Solicitar del Órgano de Auditoría Superior Gubernamental, la información sobre el ejercicio de los recursos públicos por parte del Gobierno del Estado y de los Ayuntamientos;*
 
-V. Recibir de la Mesa Directiva los informes sobre las revisiones de las Cuentas Públicas que haya practicado la Auditoría Superior Gubernamental y remitir los mismos al pleno para ordenar su publicación en el Periódico Oficial “Tierra y Libertad”;
+*V. Recibir de la Mesa Directiva los informes sobre las revisiones de las Cuentas Públicas que haya practicado la Auditoría Superior Gubernamental y remitir los mismos al pleno para ordenar su publicación en el Periódico Oficial “Tierra y Libertad”;*
 
 ###### Artículo 62.
 
@@ -1701,51 +1702,51 @@ VII. Las demás que el pleno del Congreso del Estado le confiera.
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 2 publicado en el Periódico Oficial “Tierra y Libertad” No. 5632 de fecha 2018/09/14. Vigencia 2018/09/13. Antes decía: La Comisión de Gobernación, Gran Jurado Y Ética Legislativa conocerá y dictaminará de los asuntos siguientes:*
 
-I. Los que se relacionen con la división territorial del estado y de los municipios;
+*I. Los que se relacionen con la división territorial del estado y de los municipios;*
 
-II. Los relativos al cambio de residencia de los poderes del estado, conforme a lo establecido en la Constitución Política del Estado;
+*II. Los relativos al cambio de residencia de los poderes del estado, conforme a lo establecido en la Constitución Política del Estado;*
 
-III. Los referentes a la convocatoria para elecciones extraordinarias;
+*III. Los referentes a la convocatoria para elecciones extraordinarias;*
 
-IV. Los asuntos que impliquen conflictos políticos, que sean competencia del Congreso del Estado;
+*IV. Los asuntos que impliquen conflictos políticos, que sean competencia del Congreso del Estado;*
 
-V. Los asuntos relacionados con la responsabilidad de los servidores públicos que se mencionan en el Título Séptimo de la Constitución Política del Estado y la Ley Estatal de Responsabilidades de los Servidores Públicos, incluso los de declaración de procedencia de responsabilidad penal;
+*V. Los asuntos relacionados con la responsabilidad de los servidores públicos que se mencionan en el Título Séptimo de la Constitución Política del Estado y la Ley Estatal de Responsabilidades de los Servidores Públicos, incluso los de declaración de procedencia de responsabilidad penal;*
 
-VI. Los relacionados con la desaparición de un ayuntamiento, la revocación del mandato de alguno de sus miembros, la suspensión de la totalidad de sus integrantes; o la suspensión de alguno de ellos;
+*VI. Los relacionados con la desaparición de un ayuntamiento, la revocación del mandato de alguno de sus miembros, la suspensión de la totalidad de sus integrantes; o la suspensión de alguno de ellos;*
 
-VII. Los relativos a la creación, desaparición o fusión de municipios;
+*VII. Los relativos a la creación, desaparición o fusión de municipios;*
 
-VIII. Promoverá le Ética Legislativa;
+*VIII. Promoverá le Ética Legislativa;*
 
-IX. prevenir actos contrarios a los señalados en el Código de ética del Congreso del estado;
+*IX. prevenir actos contrarios a los señalados en el Código de ética del Congreso del estado;*
 
-X. Absolver las consultas que se le interpongan y resolver en primera instancia las denuncias que se formulen de acuerdo con el Código de ética del Congreso del estado.
+*X. Absolver las consultas que se le interpongan y resolver en primera instancia las denuncias que se formulen de acuerdo con el Código de ética del Congreso del estado.*
 
-XI. Organizar cursos de ética y valores, para los diputados y el personal del Congreso del Estado;
+*XI. Organizar cursos de ética y valores, para los diputados y el personal del Congreso del Estado;*
 
-XII. Presentar y dictaminar iniciativas relativas a la ética legislativa;
+*XII. Presentar y dictaminar iniciativas relativas a la ética legislativa;*
 
-XIII. Los demás que señale el código de Ética del Congreso del Estado de Morelos; y
+*XIII. Los demás que señale el código de Ética del Congreso del Estado de Morelos; y*
 
-XIV. Las demás que el pleno del Congreso del Estado le confiera.
+*XIV. Las demás que el pleno del Congreso del Estado le confiera.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo único del Decreto No. 736, publicado en el Periódico Oficial “Tierra y Libertad” No. 5409 de fecha 2016/07/06. Antes decía: La Comisión de Gobernación y Gran Jurado conocerá y dictaminará de los asuntos siguientes:*
 
-I. Los que se relacionen con la división territorial del estado y de los municipios;
+*I. Los que se relacionen con la división territorial del estado y de los municipios;*
 
-II. Los relativos al cambio de residencia de los poderes del estado, conforme a lo establecido en la Constitución Política del Estado;
+*II. Los relativos al cambio de residencia de los poderes del estado, conforme a lo establecido en la Constitución Política del Estado;*
 
-III. Los referentes a la convocatoria para elecciones extraordinarias;
+*III. Los referentes a la convocatoria para elecciones extraordinarias;*
 
-IV. Los asuntos que impliquen conflictos políticos, que sean competencia del Congreso del Estado;
+*IV. Los asuntos que impliquen conflictos políticos, que sean competencia del Congreso del Estado;*
 
-V.- Los asuntos relacionados con la responsabilidad de los servidores públicos que se mencionan en el Título Séptimo de la Constitución Política del Estado y la Ley Estatal de Responsabilidades de los Servidores Públicos, incluso los de declaración de procedencia de responsabilidad penal;
+*V.- Los asuntos relacionados con la responsabilidad de los servidores públicos que se mencionan en el Título Séptimo de la Constitución Política del Estado y la Ley Estatal de Responsabilidades de los Servidores Públicos, incluso los de declaración de procedencia de responsabilidad penal;*
 
-VI. Los relacionados con la desaparición de un ayuntamiento, la revocación del mandato de alguno de sus miembros, la suspensión de la totalidad de sus integrantes; o la suspensión de alguno de ellos;
+*VI. Los relacionados con la desaparición de un ayuntamiento, la revocación del mandato de alguno de sus miembros, la suspensión de la totalidad de sus integrantes; o la suspensión de alguno de ellos;*
 
-VII. Los relativos a la creación, desaparición o fusión de municipios; y
+*VII. Los relativos a la creación, desaparición o fusión de municipios; y*
 
-VIII. Las demás que el pleno del Congreso del Estado le confiera.
+*VIII. Las demás que el pleno del Congreso del Estado le confiera.*
 
 *REFORMA SIN VIGENCIA.- Reformada la fracción V del presente artículo por Artículo Primero del Decreto No. 1503, publicado en el Periódico Oficial “Tierra y Libertad” No. 4726 de fecha 2009/07/11. Antes decía: V. Los asuntos relacionados con la responsabilidad de los servidores públicos que se mencionan en el Título Séptimo de la Constitución Política del Estado y la Ley de Responsabilidades de los Servidores Públicos, incluso los de declaración de procedencia de responsabilidad penal;*
 
@@ -1783,11 +1784,11 @@ VII. Todos aquellos que le sean turnados.
 
 *REFORMA VIGENTE.- Reformado por artículo Único del Decreto No. 4, publicado en el Periódico Oficial “Tierra y Libertad” No. 5028 de fecha 2012/09/26. Vigencia 2012/09/019. Antes decía: A la Comisión de Ciencia y Tecnología, corresponde el conocimiento y en su caso el dictamen de los asuntos siguientes:*
 
-I. Los derivados de las leyes relacionadas con la ciencia y la tecnología en el Estado;
+*I. Los derivados de las leyes relacionadas con la ciencia y la tecnología en el Estado;*
 
-II. Los relativos a la creación de instituciones científicas y tecnológicas que son competencia del Estado; y
+*II. Los relativos a la creación de instituciones científicas y tecnológicas que son competencia del Estado; y*
 
-III. Todos aquellos que le sean turnados.
+*III. Todos aquellos que le sean turnados.*
 
 ###### Artículo 65.
 
@@ -1815,17 +1816,17 @@ IX. Todas aquellas que tiendan al mejoramiento de las prácticas parlamentarias 
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 2 publicado en el Periódico Oficial “Tierra y Libertad” No. 5632 de fecha 2018/09/14. Vigencia 2018/09/13. Antes decía: La Comisión de Reglamentos y Prácticas Parlamentarias se ocupará de los asuntos siguientes:*
 
-I. Proponer la actualización de las normas de discusión y debate en el Congreso del Estado;
+*I. Proponer la actualización de las normas de discusión y debate en el Congreso del Estado;*
 
-II. Implementar programas e impulsar foros que coadyuven a enriquecer las actividades legislativas;
+*II. Implementar programas e impulsar foros que coadyuven a enriquecer las actividades legislativas;*
 
-III. Promover la formación de un acervo bibliográfico del Congreso del Estado;
+*III. Promover la formación de un acervo bibliográfico del Congreso del Estado;*
 
-IV. Actualizar en su caso el Reglamento de esta Ley;
+*IV. Actualizar en su caso el Reglamento de esta Ley;*
 
-V. Promover la edición de publicaciones que se consideren de interés en el desarrollo de la actividad parlamentaria; y
+*V. Promover la edición de publicaciones que se consideren de interés en el desarrollo de la actividad parlamentaria; y*
 
-VI. Todas aquellas que tiendan al mejoramiento de las prácticas parlamentarias.
+*VI. Todas aquellas que tiendan al mejoramiento de las prácticas parlamentarias.*
 
 ###### Artículo 66.
 
@@ -1855,25 +1856,25 @@ X. Todos aquellos asuntos que le sean turnados y no sean materia de otra Comisi�
 
 *REFORMA VIGENTE.- Se reforma la fracción III del artículo 66 del presente ordenamiento, por ARTÍCULO ÚNICO del Acuerdo No. 1952, publicado en el Periódico Oficial “Tierra y Libertad” número 6634 de fecha /2026/12/09. Vigencia 2026/09/17. Antes Decía: Artículo 66. …*
 
-I a la II. …
+*I a la II. …*
 
-III. Observar el desempeño de los integrantes de la Procuraduría General de Justicia y opinar lo que corresponda, así como solicitar al pleno del Congreso del Estado, la comparecencia de su Titular;
+*III. Observar el desempeño de los integrantes de la Procuraduría General de Justicia y opinar lo que corresponda, así como solicitar al pleno del Congreso del Estado, la comparecencia de su Titular;*
 
-IV a la X . …
+*IV a la X . …*
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 2 publicado en el Periódico Oficial “Tierra y Libertad” No. 5632 de fecha 2018/09/14. Vigencia 2018/09/13. Antes decía: Corresponde a la Comisión de Justicia y Derechos Humanos:*
 
-I. Conocer y dictaminar sobre las iniciativas concernientes a la legislación orgánica de la Fiscalía General del Estado de Morelos y del Poder Judicial, a la de la Comisión de Derechos Humanos del Estado de Morelos;
+*I. Conocer y dictaminar sobre las iniciativas concernientes a la legislación orgánica de la Fiscalía General del Estado de Morelos y del Poder Judicial, a la de la Comisión de Derechos Humanos del Estado de Morelos;*
 
-II. Dar seguimiento a las recomendaciones emitidas por las Comisiones tanto Nacional, como a la Comisión de Derechos Humanos del Estado de Morelos;
+*II. Dar seguimiento a las recomendaciones emitidas por las Comisiones tanto Nacional, como a la Comisión de Derechos Humanos del Estado de Morelos;*
 
-III. Observar el desempeño de los integrantes de la Procuraduría General de Justicia y opinar lo que corresponda, así como solicitar al pleno del Congreso del Estado, la comparecencia de su Titular;
+*III. Observar el desempeño de los integrantes de la Procuraduría General de Justicia y opinar lo que corresponda, así como solicitar al pleno del Congreso del Estado, la comparecencia de su Titular;*
 
-IV. Conocer y opinar sobre los asuntos relacionados con la violación a derechos humanos y con la procuración e impartición de justicia;
+*IV. Conocer y opinar sobre los asuntos relacionados con la violación a derechos humanos y con la procuración e impartición de justicia;*
 
-V. Conocer y opinar sobre el ejercicio de las funciones relacionadas con la readaptación social en el Estado y dictaminar las iniciativas sobre la materia; y
+*V. Conocer y opinar sobre el ejercicio de las funciones relacionadas con la readaptación social en el Estado y dictaminar las iniciativas sobre la materia; y*
 
-VI. Todos aquellos asuntos que le sean turnados y no sean materia de otra Comisión.
+*VI. Todos aquellos asuntos que le sean turnados y no sean materia de otra Comisión.*
 
 *REFORMA SIN VIGENCIA.- Reformada la fracción I por artículo ÚNICO del Decreto No. 1756, publicado en el Periódico Oficial “Tierra y Libertad” No. 5236 de fecha 2014/11/12. Vigencia 2014/11/13. Antes decía: I. Conocer y dictaminar sobre las iniciativas concernientes a la legislación orgánica de la Procuraduría General de Justicia y del Poder Judicial, a la de la Comisión de Derechos Humanos del Estado de Morelos;*
 
@@ -1933,15 +1934,15 @@ XI. Todos aquellos asuntos que le sean turnados y no sean materia de otra Comisi
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 2 publicado en el Periódico Oficial “Tierra y Libertad” No. 5632 de fecha 2018/09/14. Vigencia 2018/09/13. Antes decía: La Comisión de Planeación para el Desarrollo y Asentamientos Humanos, será competente para conocer y dictaminar, en su caso, los siguientes asuntos:*
 
-I. Conocer, opinar y en su caso proponer al Titular del Poder Ejecutivo las modificaciones o adiciones al plan estatal y los planes municipales de desarrollo, en los términos establecidos por la Ley de Planeación del Estado de Morelos;
+*I. Conocer, opinar y en su caso proponer al Titular del Poder Ejecutivo las modificaciones o adiciones al plan estatal y los planes municipales de desarrollo, en los términos establecidos por la Ley de Planeación del Estado de Morelos;*
 
-II. Participar en los foros de consulta relacionados con la planeación democrática;
+*II. Participar en los foros de consulta relacionados con la planeación democrática;*
 
-III. Conocer y dictaminar sobre la legislación en materia de planeación y desarrollo urbano, vivienda y asentamientos humanos;
+*III. Conocer y dictaminar sobre la legislación en materia de planeación y desarrollo urbano, vivienda y asentamientos humanos;*
 
-IV. Conocer los asuntos relacionados con la creación de centros de población, declaratorias sobre provisiones, reservas, uso de suelo y destinos de áreas; y
+*IV. Conocer los asuntos relacionados con la creación de centros de población, declaratorias sobre provisiones, reservas, uso de suelo y destinos de áreas; y*
 
-V. Todos aquellos que le sean turnados y que no sean competencia de otra Comisión.
+*V. Todos aquellos que le sean turnados y que no sean competencia de otra Comisión.*
 
 ###### Artículo 70.
 
@@ -1967,27 +1968,27 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por artículo único del Decreto No. 2 publicado en el Periódico Oficial “Tierra y Libertad” No. 5632 de fecha 2018/09/14. Vigencia 2018/09/13. Antes decía: La Comisión de Desarrollo Social será competente para conocer y dictaminar, en su caso, los siguientes asuntos:*
 
-I. Analizar, revisar y dar seguimiento a los temas enfocados en el desarrollo social tales como educación, salud, empleo, vivienda, alimentación, desigualdad y pobreza y adultos mayores.
+*I. Analizar, revisar y dar seguimiento a los temas enfocados en el desarrollo social tales como educación, salud, empleo, vivienda, alimentación, desigualdad y pobreza y adultos mayores.*
 
-II. Impulsar la transparencia en la asignación y aplicación de los recursos destinados a los diversos programas del sector social, con el fin de cuidar que lleguen a sus destinatarios con suficiencia, oportunidad y sin condicionamientos políticos.
+*II. Impulsar la transparencia en la asignación y aplicación de los recursos destinados a los diversos programas del sector social, con el fin de cuidar que lleguen a sus destinatarios con suficiencia, oportunidad y sin condicionamientos políticos.*
 
-III. Promover un enlace entre los tres órdenes de gobierno, los tres poderes y las fuerzas políticas representadas, para alcanzar consensos que se traduzcan en acciones para el combate efectivo de la pobreza y la desigualdad.
+*III. Promover un enlace entre los tres órdenes de gobierno, los tres poderes y las fuerzas políticas representadas, para alcanzar consensos que se traduzcan en acciones para el combate efectivo de la pobreza y la desigualdad.*
 
-IV. Gestionar, incrementar y supervisar la aplicación de los recursos destinados a los programas sociales
+*IV. Gestionar, incrementar y supervisar la aplicación de los recursos destinados a los programas sociales*
 
-V. En general de todos los asuntos que en cumplimiento de sus funciones y atribuciones le sean turnados, para su atención y todos aquellos que le encomiende la normatividad de la materia.
+*V. En general de todos los asuntos que en cumplimiento de sus funciones y atribuciones le sean turnados, para su atención y todos aquellos que le encomiende la normatividad de la materia.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo único del Decreto No. 736, publicado en el Periódico Oficial “Tierra y Libertad” No. 5409 de fecha 2016/07/06. Antes decía: La Comisión de Desarrollo Social será competente para conocer y dictaminar, en su caso, los siguientes asuntos:*
 
-I. Analizar, revisar y dar seguimiento a los temas enfocados en el desarrollo social tales como educación, salud, empleo, vivienda, alimentación, desigualdad y pobreza, adultos mayores y familia.
+*I. Analizar, revisar y dar seguimiento a los temas enfocados en el desarrollo social tales como educación, salud, empleo, vivienda, alimentación, desigualdad y pobreza, adultos mayores y familia.*
 
-II. Impulsar la transparencia en la asignación y aplicación de los recursos destinados a los diversos programas del sector social, con el fin de cuidar que lleguen a sus destinatarios con suficiencia, oportunidad y sin condicionamientos políticos.
+*II. Impulsar la transparencia en la asignación y aplicación de los recursos destinados a los diversos programas del sector social, con el fin de cuidar que lleguen a sus destinatarios con suficiencia, oportunidad y sin condicionamientos políticos.*
 
-III. Promover un enlace entre los tres órdenes de gobierno, los tres poderes y las fuerzas políticas representadas, para alcanzar consensos que se traduzcan en acciones para el combate efectivo de la pobreza y la desigualdad.
+*III. Promover un enlace entre los tres órdenes de gobierno, los tres poderes y las fuerzas políticas representadas, para alcanzar consensos que se traduzcan en acciones para el combate efectivo de la pobreza y la desigualdad.*
 
-IV. Gestionar, incrementar y supervisar la aplicación de los recursos destinados a los programas sociales
+*IV. Gestionar, incrementar y supervisar la aplicación de los recursos destinados a los programas sociales*
 
-V. En general de todos los asuntos que en cumplimiento de sus funciones y atribuciones le sean turnados, para su atención y todos aquellos que le encomiende la normatividad de la materia.
+*V. En general de todos los asuntos que en cumplimiento de sus funciones y atribuciones le sean turnados, para su atención y todos aquellos que le encomiende la normatividad de la materia.*
 
 *REFORMA VIGENTE.- Adicionado por artículo Único del Decreto No. 4, publicado en el Periódico Oficial “Tierra y Libertad” No. 5028 de fecha 2012/09/26. Vigencia 2012/09/019.*
 
@@ -2011,17 +2012,17 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por artículo único del Decreto No. 2 publicado en el Periódico Oficial “Tierra y Libertad” No. 5632 de fecha 2018/09/14. Vigencia 2018/09/13. Antes decía: A la Comisión de Pueblos Indígenas, le corresponde conocer y dictaminar los siguientes asuntos:*
 
-I. Dictaminar las iniciativas para proteger y preservar todos los elementos que integran la cultura de los pueblos indígenas del Estado;
+*I. Dictaminar las iniciativas para proteger y preservar todos los elementos que integran la cultura de los pueblos indígenas del Estado;*
 
-II. Organizar foros de participación ciudadana para conocer el punto de vista de las comunidades indígenas en relación con su problemática social;
+*II. Organizar foros de participación ciudadana para conocer el punto de vista de las comunidades indígenas en relación con su problemática social;*
 
-III. Conocer y opinar de todos los asuntos relacionados con las comunidades indígenas de la entidad;
+*III. Conocer y opinar de todos los asuntos relacionados con las comunidades indígenas de la entidad;*
 
-IV. Convertirse en coadyuvante con las autoridades federales, estatales y municipales, para promover el desarrollo de los pueblos indígenas del Estado, vigilando las políticas que para el caso se instrumenten;
+*IV. Convertirse en coadyuvante con las autoridades federales, estatales y municipales, para promover el desarrollo de los pueblos indígenas del Estado, vigilando las políticas que para el caso se instrumenten;*
 
-V. Dictaminar, en unión con la Comisión de Gobernación, Gran Jurado y Ética Legislativa, los relativos a la creación, desaparición o fusión de municipios indígenas a que se refiere el Título Décimo Primero de esta Ley, y
+*V. Dictaminar, en unión con la Comisión de Gobernación, Gran Jurado y Ética Legislativa, los relativos a la creación, desaparición o fusión de municipios indígenas a que se refiere el Título Décimo Primero de esta Ley, y*
 
-VI. Todos aquellos asuntos que le sean turnados y que no sean competencia de otra Comisión.
+*VI. Todos aquellos asuntos que le sean turnados y que no sean competencia de otra Comisión.*
 
 *REFORMA SIN VIGENCIA.- Reformada la fracción IV, por artículo primero y se adiciona una fracción V, recorriéndose en su orden la actual para ser VI, por artículo segundo del Decreto No. 1866 publicado en el Periódico Oficial “Tierra y Libertad” No. 5497 de fecha 2017/05/24. Vigencia 2017/05/25. Antes decía: IV. Convertirse en coadyuvante con las autoridades federales, estatales y municipales, para promover el desarrollo de los pueblos indígenas del Estado, vigilando las políticas que para el caso se instrumenten; y*
 
@@ -2045,7 +2046,7 @@ V. Todos aquellos asuntos que le sean turnados y que no sean competencia de otra
 
 *REFORMA VIGENTE.- Reformadas las fracciones II y III, y adicionada la fracción IV recorriéndose la actual IV para quedar como fracción V del artículo 73, por Decreto No. 114 publicado en el Periódico Oficial “Tierra y Libertad” No. 5050 de fecha 2012/12/14. Vigencia 2012/11/21. Antes decían: I. Los relacionados con los programas y acciones en materia de desarrollo rural sustentable y de desarrollo agropecuario que ejecute el gobierno del estado en favor de ejidatarios, comuneros o pequeños propietarios agrícolas, forestales y ganaderos que sean de competencia estatal, de conformidad con las disposiciones de las leyes de la materia;*
 
-III. Lo relacionado a políticas de inversión, financiamiento, subsidios, apoyo técnico e investigación en la producción, industrialización y comercialización de productos agropecuarios; y
+*III. Lo relacionado a políticas de inversión, financiamiento, subsidios, apoyo técnico e investigación en la producción, industrialización y comercialización de productos agropecuarios; y*
 
 ###### Artículo 74.
 
@@ -2065,29 +2066,29 @@ V. Todos aquellos asuntos que le sean turnados y que no sean competencia de otra
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 2 publicado en el Periódico Oficial “Tierra y Libertad” No. 5632 de fecha 2018/09/14. Vigencia 2018/09/13. Antes decía: Corresponde a la Comisión de Medio Ambiente:*
 
-I. Participar, conocer y dictaminar, de manera enunciativa y no limitativa, sobre los asuntos relativos a la prevención y control de la contaminación, a la conservación y restauración del medio ambiente.
+*I. Participar, conocer y dictaminar, de manera enunciativa y no limitativa, sobre los asuntos relativos a la prevención y control de la contaminación, a la conservación y restauración del medio ambiente.*
 
-II. Coordinar y promover acciones de protección de los animales;
+*II. Coordinar y promover acciones de protección de los animales;*
 
-III. Investigar y coordinar acciones que propicien el encuentro y trabajo conjunto entre las comisiones de Medio Ambiente o sus homólogas de las entidades federativas, que permitan a los integrantes de esta comisión legislativa ampliar su visión acerca de la problemática ambiental que aqueja a nuestra entidad con el fin de mejorar e innovar el marco normativo en la materia;
+*III. Investigar y coordinar acciones que propicien el encuentro y trabajo conjunto entre las comisiones de Medio Ambiente o sus homólogas de las entidades federativas, que permitan a los integrantes de esta comisión legislativa ampliar su visión acerca de la problemática ambiental que aqueja a nuestra entidad con el fin de mejorar e innovar el marco normativo en la materia;*
 
-IV. Conocer y dictaminar en su caso, los asuntos relacionados con la legislación en materia de ecología y biodiversidad;
+*IV. Conocer y dictaminar en su caso, los asuntos relacionados con la legislación en materia de ecología y biodiversidad;*
 
-V. Conocer y opinar sobre los casos relacionados con la afectación del entorno ambiental que puedan producir los establecimientos industriales, comerciales, los desarrollos urbanos y en los casos que le confieren las leyes relacionadas con la ecología, y la biodiversidad vigente;
+*V. Conocer y opinar sobre los casos relacionados con la afectación del entorno ambiental que puedan producir los establecimientos industriales, comerciales, los desarrollos urbanos y en los casos que le confieren las leyes relacionadas con la ecología, y la biodiversidad vigente;*
 
-VI. Coadyuvar con las políticas y programas educativos sobre ecología y preservación del medio ambiente; y
+*VI. Coadyuvar con las políticas y programas educativos sobre ecología y preservación del medio ambiente; y*
 
-VII. Todos aquellos asuntos que le sean turnados y que no sean competencia de otra Comisión.
+*VII. Todos aquellos asuntos que le sean turnados y que no sean competencia de otra Comisión.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo Único del Decreto No. 4, publicado en el Periódico Oficial “Tierra y Libertad” No. 5028 de fecha 2012/09/26. Vigencia 2012/09/019. Antes decía: Corresponde a la Comisión de Medio Ambiente y Recursos Naturales:*
 
-I. Conocer y dictaminar en su caso, los asuntos relacionados con la legislación en materia de ecología, biodiversidad y recursos naturales;
+*I. Conocer y dictaminar en su caso, los asuntos relacionados con la legislación en materia de ecología, biodiversidad y recursos naturales;*
 
-II. Conocer y opinar sobre los casos relacionados con la afectación del entorno ambiental que puedan producir los establecimientos industriales, comerciales, los desarrollos urbanos y en los casos que le confieren las leyes relacionadas con la ecología, los recursos naturales y la biodiversidad vigente;
+*II. Conocer y opinar sobre los casos relacionados con la afectación del entorno ambiental que puedan producir los establecimientos industriales, comerciales, los desarrollos urbanos y en los casos que le confieren las leyes relacionadas con la ecología, los recursos naturales y la biodiversidad vigente;*
 
-III. Coadyuvar con las políticas y programas educativos sobre ecología y preservación del medio ambiente; y
+*III. Coadyuvar con las políticas y programas educativos sobre ecología y preservación del medio ambiente; y*
 
-IV. Todos aquellos asuntos que le sean turnados y que no sean competencia de otra Comisión.
+*IV. Todos aquellos asuntos que le sean turnados y que no sean competencia de otra Comisión.*
 
 ###### Artículo 74 bis.
 
@@ -2097,21 +2098,21 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por artículo único del Decreto No. 2 publicado en el Periódico Oficial “Tierra y Libertad” No. 5632 de fecha 2018/09/14. Vigencia 2018/09/13. Antes decía: Corresponde a la Comisión de Recursos Naturales y Agua:*
 
-I. Conocer y dictaminar en su caso, los asuntos relacionados con la legislación en materia de agua y recursos naturales;
+*I. Conocer y dictaminar en su caso, los asuntos relacionados con la legislación en materia de agua y recursos naturales;*
 
-II. Mantener un contacto directo y permanente con la Comisión Estatal del Agua y Medio Ambiente y dependencias involucradas, así como con los diversos órganos que la integran, con el propósito de conocer sus programas de operación y la problemática que enfrentan y brindar soluciones legislativas;
+*II. Mantener un contacto directo y permanente con la Comisión Estatal del Agua y Medio Ambiente y dependencias involucradas, así como con los diversos órganos que la integran, con el propósito de conocer sus programas de operación y la problemática que enfrentan y brindar soluciones legislativas;*
 
-III. Impulsar la transparencia en la asignación y aplicación de los recursos destinados a los diversos programas destinados a la protección y cuidado de los recursos naturales y el agua;
+*III. Impulsar la transparencia en la asignación y aplicación de los recursos destinados a los diversos programas destinados a la protección y cuidado de los recursos naturales y el agua;*
 
-IV. Conocer y opinar sobre los casos relacionados con la afectación del entorno de recursos naturales y agua que puedan producir los establecimientos industriales, comerciales, los desarrollos urbanos y en los casos que le confieren las leyes relacionadas con los recursos naturales y el agua;
+*IV. Conocer y opinar sobre los casos relacionados con la afectación del entorno de recursos naturales y agua que puedan producir los establecimientos industriales, comerciales, los desarrollos urbanos y en los casos que le confieren las leyes relacionadas con los recursos naturales y el agua;*
 
-V. Emitir opiniones y atender las consultas que los órganos facultados para ello hagan llegar a la Comisión;
+*V. Emitir opiniones y atender las consultas que los órganos facultados para ello hagan llegar a la Comisión;*
 
-VI. Conocer y atender todos los asuntos relacionados con la problemática del agua en la entidad;
+*VI. Conocer y atender todos los asuntos relacionados con la problemática del agua en la entidad;*
 
-VII. Los referentes a las acciones que se realicen en materia de preservación y el cuidado de los recursos naturales y el agua; y
+*VII. Los referentes a las acciones que se realicen en materia de preservación y el cuidado de los recursos naturales y el agua; y*
 
-VIII. Todos aquellos asuntos que le sean turnados y que no sean competencia de otra Comisión.
+*VIII. Todos aquellos asuntos que le sean turnados y que no sean competencia de otra Comisión.*
 
 *REFORMA SIN VIGENCIA.- Adicionado por artículo Único del Decreto No. 4, publicado en el Periódico Oficial “Tierra y Libertad” No. 5028 de fecha 2012/09/26. Vigencia 2012/09/019.*
 
@@ -2141,7 +2142,7 @@ IX. Todos aquellos asuntos que le sean turnados y que sean materia de tratamient
 
 *REFORMA VIGENTE.- Reformadas las fracciones II, III y VI, por artículo único del Decreto No. 633, publicado en el Periódico Oficial “Tierra y Libertad” No. 5403, de fecha 206/06/08. Vigencia 2016/05/11. Antes decía: II. Las propuestas y medidas legislativas para dar cumplimiento a los acuerdos, convenios y convenciones internacionales suscritos y ratificados por México en materia de apoyo a la mujer, a la equidad de género, así como darle seguimiento a los mismos;*
 
-VIII. Participar, en representación del Congreso del Estado, en los organismos públicos o sociales que atiendan la problemática de género, cuando así las disposiciones normativas lo permitan; y
+*VIII. Participar, en representación del Congreso del Estado, en los organismos públicos o sociales que atiendan la problemática de género, cuando así las disposiciones normativas lo permitan; y*
 
 *OBSERVACIÓN.- El artículo primero del Decreto No. 633 arriba señalado, establece que se reforman las fracciones II, III y VI; sin embargo, dentro del cuerpo del mismo se reforman únicamente las fracciones II y VIII, no encontrándose fe de erratas a la fecha.*
 
@@ -2201,39 +2202,39 @@ XI. Coadyuvar en el ámbito de sus atribuciones con el Instituto Morelense de Pr
 
 *REFORMA VIGENTE. Se reforma la fracción III y se deroga la fracción VII del artículo 77 del presente ordenamiento, por ARTÍCULO PRIMERO Y SEGUNDO del Acuerdo No. 1956, publicado en el Periódico Oficial “Tierra y Libertad” número 6634 de fecha /2026/12/09. Vigencia 2026/09/17. Antes decía: Artículo 77. …*
 
-I a la II. …
+*I a la II. …*
 
-III. Ser eje de vinculación y coordinación del Congreso con el Consejo Estatal de Participación Ciudadana; así como generar vinculación con el Instituto Nacional de Estadística y Geografía con el objeto de integrar datos generados por el referido instituto para fortalecer el trabajo legislativo que se realiza en el Congreso del Estado;
+*III. Ser eje de vinculación y coordinación del Congreso con el Consejo Estatal de Participación Ciudadana; así como generar vinculación con el Instituto Nacional de Estadística y Geografía con el objeto de integrar datos generados por el referido instituto para fortalecer el trabajo legislativo que se realiza en el Congreso del Estado;*
 
-IV a la XI. …
+*IV a la XI. …*
 
-VII. Ser el órgano permanente de representación del Congreso en los trabajos de la Comisión para la Reforma del Estado;
+*VII. Ser el órgano permanente de representación del Congreso en los trabajos de la Comisión para la Reforma del Estado;*
 
-VIII a la XI. …
+*VIII a la XI. …*
 
 *REFORMA VIGENTE.- Se reforma el artículo 77 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 1969, publicado en el Periódico Oficial “Tierra y Libertad” número 6334, de fecha 2024/07/24. Vigencia: 2024/06/13. Antes decía: Artículo 77.- …*
 
-I. a II. …
+*I. a II. …*
 
-III. Ser eje de vinculación y coordinación del Congreso del Estado, con la Comisión de Participación Ciudadana del Instituto Morelense de Procesos Electorales y Participación Ciudadana;
+*III. Ser eje de vinculación y coordinación del Congreso del Estado, con la Comisión de Participación Ciudadana del Instituto Morelense de Procesos Electorales y Participación Ciudadana;*
 
-IV. a XI. …
+*IV. a XI. …*
 
 *REFORMA VIGENTE: Reformada la fracción III y adicionada la fracción XI, por artículo tercero del Decreto No. 668, publicado en el Periódico Oficial “Tierra y Libertad” No. 6160, de fecha 2023/01/11. Vigencia. 2022/11/30. Antes decía: III. Ser eje de vinculación y coordinación del Congreso con el Consejo Estatal de Participación Ciudadana.*
 
 *REFORMA VIGENTE (excepto fracción III).- Reformado por artículo Único del Decreto No. 4, publicado en el Periódico Oficial “Tierra y Libertad” No. 5028 de fecha 2012/09/26. Vigencia 2012/09/019. Antes decía: La Comisión de Participación Ciudadana, será competente para conocer y dictaminar, en su caso, de los siguientes asuntos:*
 
-I. Conocer y dictaminar las iniciativas en materia de participación ciudadana;
+*I. Conocer y dictaminar las iniciativas en materia de participación ciudadana;*
 
-II. Conocer los asuntos en que de manera directa e indirecta participe la ciudadanía;
+*II. Conocer los asuntos en que de manera directa e indirecta participe la ciudadanía;*
 
-III. Conocer los mecanismos institucionales para facilitar la intervención de los ciudadanos en la elaboración de políticas y programas de gobierno;
+*III. Conocer los mecanismos institucionales para facilitar la intervención de los ciudadanos en la elaboración de políticas y programas de gobierno;*
 
-IV. Turnar a las dependencias correspondientes del gobierno del estado y los municipios, las demandas de los ciudadanos;
+*IV. Turnar a las dependencias correspondientes del gobierno del estado y los municipios, las demandas de los ciudadanos;*
 
-V. Los relacionados con el otorgamiento de premios, estímulos y recompensas al mérito ciudadano; y
+*V. Los relacionados con el otorgamiento de premios, estímulos y recompensas al mérito ciudadano; y*
 
-VI. Todos aquellos asuntos que le sean turnados y que no sean competencia de otra comisión.
+*VI. Todos aquellos asuntos que le sean turnados y que no sean competencia de otra comisión.*
 
 ###### ARTÍCULO 78.
 
@@ -2257,41 +2258,41 @@ VIII. Todos aquellos asuntos en la materia que le sean turnados y no sean compet
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se adiciona la fracción VII recorriéndose la vigente VII para ser VIII, por ARTÍCULO PRIMERO dispositivo del Decreto No. 491, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/07/10. Antes decía: Artículo \*78.- Corresponde a la Comisión de Atención a Grupos Vulnerables y Personas con Discapacidad:*
+*REFORMA VIGENTE.- Se adiciona la fracción VII recorriéndose la vigente VII para ser VIII, por ARTÍCULO PRIMERO dispositivo del Decreto No. 491, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/07/10. Antes decía: Artículo 78.- Corresponde a la Comisión de Atención a Grupos Vulnerables y Personas con Discapacidad:*
 
-I. a la VI. …
+*I. a la VI. …*
 
-VII. Todos aquellos asuntos en la materia que le sean turnados y no sean competencia de otra comisión.
+*VII. Todos aquellos asuntos en la materia que le sean turnados y no sean competencia de otra comisión.*
 
-*REFORMA VIGENTE.- Se reforma el artículo 78 por ARTÍCULO PRIMERO dispositivo del Decreto No. 09, publicado en el Periódico Oficial “Tierra y Libertad” número 6364, de fecha 2024/11/06. Vigencia: 2024/10/11. Antes decía: Artículo \*78.- Corresponde a la Comisión de Atención a Grupos Vulnerables, Migrantes y Personas con Discapacidad:*
+*REFORMA VIGENTE.- Se reforma el artículo 78 por ARTÍCULO PRIMERO dispositivo del Decreto No. 09, publicado en el Periódico Oficial “Tierra y Libertad” número 6364, de fecha 2024/11/06. Vigencia: 2024/10/11. Antes decía: Artículo 78.- Corresponde a la Comisión de Atención a Grupos Vulnerables, Migrantes y Personas con Discapacidad:*
 
-I. Analizar y dictaminar, en su caso, sobre la legislación relacionada con los derechos de los grupos vulnerables, los migrantes y las personas con discapacidad, que no sean materia de otra Comisión;
+*I. Analizar y dictaminar, en su caso, sobre la legislación relacionada con los derechos de los grupos vulnerables, los migrantes y las personas con discapacidad, que no sean materia de otra Comisión;*
 
-II. Conocer y dictaminar en su caso, los asuntos relacionados con el cuidado y atención que merecen los grupos vulnerables, los migrantes y las personas con discapacidad;
+*II. Conocer y dictaminar en su caso, los asuntos relacionados con el cuidado y atención que merecen los grupos vulnerables, los migrantes y las personas con discapacidad;*
 
-III. Conocer e impulsar acciones que conlleven a la realización de planes y programas ante el Gobierno del Estado de Morelos, que coadyuven al bienestar y mejora en las condiciones de vida de los grupos vulnerables, los migrantes y sus familias, así como, las personas con discapacidad;
+*III. Conocer e impulsar acciones que conlleven a la realización de planes y programas ante el Gobierno del Estado de Morelos, que coadyuven al bienestar y mejora en las condiciones de vida de los grupos vulnerables, los migrantes y sus familias, así como, las personas con discapacidad;*
 
-IV. Atender y dar seguimiento ante las instancias públicas federal, estatal y municipal, así como privadas y sociales, la problemática que en materia de educación, salud, empleo, vivienda, cultura y desarrollo presenten los grupos vulnerables, los migrantes y sus familias, así como, las personas con discapacidad;
+*IV. Atender y dar seguimiento ante las instancias públicas federal, estatal y municipal, así como privadas y sociales, la problemática que en materia de educación, salud, empleo, vivienda, cultura y desarrollo presenten los grupos vulnerables, los migrantes y sus familias, así como, las personas con discapacidad;*
 
-V. Realizar foros, estudios y mesas de trabajo con los tres niveles de gobierno y proponer en el ámbito de su competencia, las medidas que mejoren la inserción social y productiva en la sociedad de los grupos vulnerables, migrantes y personas con discapacidad, para garantizar una situación de vida más digna;
+*V. Realizar foros, estudios y mesas de trabajo con los tres niveles de gobierno y proponer en el ámbito de su competencia, las medidas que mejoren la inserción social y productiva en la sociedad de los grupos vulnerables, migrantes y personas con discapacidad, para garantizar una situación de vida más digna;*
 
-VI. Los asuntos relacionados con los planes, programas, estrategias y políticas de apoyo a favor de los grupos vulnerables, migrantes y personas con discapacidad, así como, el fortalecimiento de la vinculación intergubernamental para su desarrollo; y
+*VI. Los asuntos relacionados con los planes, programas, estrategias y políticas de apoyo a favor de los grupos vulnerables, migrantes y personas con discapacidad, así como, el fortalecimiento de la vinculación intergubernamental para su desarrollo; y*
 
-VII. Todos aquellos asuntos en la materia que le sean turnados y no sean competencia de otra comisión.
+*VII. Todos aquellos asuntos en la materia que le sean turnados y no sean competencia de otra comisión.*
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 2 publicado en el Periódico Oficial “Tierra y Libertad” No. 5632 de fecha 2018/09/14. Vigencia 2018/09/13. Antes decía: Corresponde a la Comisión de Atención a Grupos Vulnerables y a Personas con Discapacidad:*
 
-I. Analizar y dictaminar, en su caso, sobre la legislación relacionada con las personas con discapacidad, que no sean materia de otra Comisión;
+*I. Analizar y dictaminar, en su caso, sobre la legislación relacionada con las personas con discapacidad, que no sean materia de otra Comisión;*
 
-II. Conocer y dictaminar en su caso, los asuntos relacionados con el cuidado y atención que merecen los grupos vulnerables y las personas con discapacidad;
+*II. Conocer y dictaminar en su caso, los asuntos relacionados con el cuidado y atención que merecen los grupos vulnerables y las personas con discapacidad;*
 
-III. Conocer e impulsar acciones que conlleven a la realización de planes y programas que contribuyan a mejorar la inserción productiva en la sociedad de las personas con discapacidad, para garantizar una situación de vida más digna a estos grupos;
+*III. Conocer e impulsar acciones que conlleven a la realización de planes y programas que contribuyan a mejorar la inserción productiva en la sociedad de las personas con discapacidad, para garantizar una situación de vida más digna a estos grupos;*
 
-IV. Promover la coordinación entre los niveles federal, estatal y municipal, así como, con las instituciones y organizaciones especializadas que brindan servicios de promoción y atención a personas con discapacidad;
+*IV. Promover la coordinación entre los niveles federal, estatal y municipal, así como, con las instituciones y organizaciones especializadas que brindan servicios de promoción y atención a personas con discapacidad;*
 
-V. Organizar foros de consulta, a efecto de recibir y realizar propuestas que tiendan a mejorar la aplicación o adecuación de la legislación en materia de personas con discapacidad y lograr el cumplimiento de sus objetivos; y
+*V. Organizar foros de consulta, a efecto de recibir y realizar propuestas que tiendan a mejorar la aplicación o adecuación de la legislación en materia de personas con discapacidad y lograr el cumplimiento de sus objetivos; y*
 
-VI. Conocer y dictaminar en su caso, los demás asuntos que le turne el Presidente del Congreso del Estado.
+*VI. Conocer y dictaminar en su caso, los demás asuntos que le turne el Presidente del Congreso del Estado.*
 
 ###### Artículo 78 Bis.
 
@@ -2347,49 +2348,49 @@ IX. Conocer los demás asuntos que le sean turnados y que no sean competencia de
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 1159, publicado en el Periódico Oficial “Tierra y Libertad”, número 6576, de fecha 2026/07/01. Vigencia: 2026/03/25. Antes decía: Artículo \*79.- A la Comisión de Fortalecimiento Municipal, Desarrollo Regional, Pueblos y Comunidades Indígenas y Afromexicanas le corresponde conocer y dictaminar los siguientes asuntos:*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 1159, publicado en el Periódico Oficial “Tierra y Libertad”, número 6576, de fecha 2026/07/01. Vigencia: 2026/03/25. Antes decía: Artículo 79.- A la Comisión de Fortalecimiento Municipal, Desarrollo Regional, Pueblos y Comunidades Indígenas y Afromexicanas le corresponde conocer y dictaminar los siguientes asuntos:*
 
-I. Conocer y dictaminar sobre los asuntos de carácter municipal, regional y los relativos a preservar y proteger todos los elementos que integran la cultura de los pueblos y comunidades indígenas y afromexicanas;
+*I. Conocer y dictaminar sobre los asuntos de carácter municipal, regional y los relativos a preservar y proteger todos los elementos que integran la cultura de los pueblos y comunidades indígenas y afromexicanas;*
 
-II. Promover la corresponsabilidad entre el gobierno municipal, la sociedad, los pueblos y comunidades indígenas y afromexicanas para el logro de los objetivos municipales;
+*II. Promover la corresponsabilidad entre el gobierno municipal, la sociedad, los pueblos y comunidades indígenas y afromexicanas para el logro de los objetivos municipales;*
 
-III. Organizar foros de participación ciudadana para conocer el punto de vista de la sociedad de las comunidades indígenas y afromexicanas para contribuir a una mayor participación de estas dentro del desarrollo municipal en los programas de desarrollo regional;
+*III. Organizar foros de participación ciudadana para conocer el punto de vista de la sociedad de las comunidades indígenas y afromexicanas para contribuir a una mayor participación de estas dentro del desarrollo municipal en los programas de desarrollo regional;*
 
-IV. Contribuir al fortalecimiento y autonomía municipal;
+*IV. Contribuir al fortalecimiento y autonomía municipal;*
 
-V. Promover la coordinación y colaboración entre las comunidades indígenas y afromexicanas, los ayuntamientos y entre éstos y los gobiernos estatal y federal, así como con otras instancias de gobierno y de la sociedad, para elaborar y ejecutar planes, programas, obras y servicios de interés regional;
+*V. Promover la coordinación y colaboración entre las comunidades indígenas y afromexicanas, los ayuntamientos y entre éstos y los gobiernos estatal y federal, así como con otras instancias de gobierno y de la sociedad, para elaborar y ejecutar planes, programas, obras y servicios de interés regional;*
 
-VI. Dictaminar, en unión con la Comisión de Gobernación, Gran Jurado y Ética Legislativa, los relativos a la creación, desaparición o fusión de municipios a que se refiere el Título Décimo Primero de esta Ley; y
+*VI. Dictaminar, en unión con la Comisión de Gobernación, Gran Jurado y Ética Legislativa, los relativos a la creación, desaparición o fusión de municipios a que se refiere el Título Décimo Primero de esta Ley; y*
 
-VII. Todos aquellos asuntos que le sean turnados y que no sean competencia de otra Comisión.
+*VII. Todos aquellos asuntos que le sean turnados y que no sean competencia de otra Comisión.*
 
-*REFORMA VIGENTE.- Se reforma el artículo 79 por ARTÍCULO PRIMERO dispositivo del Decreto No. 09, publicado en el Periódico Oficial “Tierra y Libertad” número 6364, de fecha 2024/11/06. Vigencia: 2024/10/11. Antes decía: Artículo \*79.- A la Comisión de Fortalecimiento Municipal, Desarrollo Regional y Pueblos Indígenas, le corresponde conocer y dictaminar los siguientes asuntos:*
+*REFORMA VIGENTE.- Se reforma el artículo 79 por ARTÍCULO PRIMERO dispositivo del Decreto No. 09, publicado en el Periódico Oficial “Tierra y Libertad” número 6364, de fecha 2024/11/06. Vigencia: 2024/10/11. Antes decía: Artículo 79.- A la Comisión de Fortalecimiento Municipal, Desarrollo Regional y Pueblos Indígenas, le corresponde conocer y dictaminar los siguientes asuntos:*
 
-I. Conocer y dictaminar sobre los asuntos de carácter municipal, regional y los relativos a preservar y proteger todos los elementos que integran la cultura de los pueblos indígenas del Estado;
+*I. Conocer y dictaminar sobre los asuntos de carácter municipal, regional y los relativos a preservar y proteger todos los elementos que integran la cultura de los pueblos indígenas del Estado;*
 
-II. Promover la corresponsabilidad entre el gobierno municipal, la sociedad y los pueblos indígenas para el logro de los objetivos municipales;
+*II. Promover la corresponsabilidad entre el gobierno municipal, la sociedad y los pueblos indígenas para el logro de los objetivos municipales;*
 
-III. Organizar foros de participación ciudadana para conocer el punto de vista de la sociedad y de las comunidades indígenas para contribuir a una mayor participación de estas dentro del desarrollo municipal en los programas de desarrollo regional;
+*III. Organizar foros de participación ciudadana para conocer el punto de vista de la sociedad y de las comunidades indígenas para contribuir a una mayor participación de estas dentro del desarrollo municipal en los programas de desarrollo regional;*
 
-IV. …
+*IV. …*
 
-V. Promover la coordinación y colaboración entre las comunidades indígenas, los ayuntamientos y entre éstos y los gobiernos estatal y federal, así como con otras instancias de gobierno y de la sociedad, para elaborar y ejecutar planes, programas, obras y servicios de interés regional;
+*V. Promover la coordinación y colaboración entre las comunidades indígenas, los ayuntamientos y entre éstos y los gobiernos estatal y federal, así como con otras instancias de gobierno y de la sociedad, para elaborar y ejecutar planes, programas, obras y servicios de interés regional;*
 
-VI. y VII. …
+*VI. y VII. …*
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 2 publicado en el Periódico Oficial “Tierra y Libertad” No. 5632 de fecha 2018/09/14. Vigencia 2018/09/13. Antes decía: Corresponde a la Comisión de Fortalecimiento Municipal y Desarrollo Regional:*
 
-I. Conocer y dictaminar sobre los asuntos de carácter municipal y regional que no sean competencia de otra Comisión;
+*I. Conocer y dictaminar sobre los asuntos de carácter municipal y regional que no sean competencia de otra Comisión;*
 
-II. Promover la corresponsabilidad entre gobierno municipal y sociedad para el logro de los objetivos municipales;
+*II. Promover la corresponsabilidad entre gobierno municipal y sociedad para el logro de los objetivos municipales;*
 
-III. Contribuir a una mayor participación municipal en los programas de desarrollo regional;
+*III. Contribuir a una mayor participación municipal en los programas de desarrollo regional;*
 
-IV. Contribuir al fortalecimiento y autonomía municipal;
+*IV. Contribuir al fortalecimiento y autonomía municipal;*
 
-V. Promover la coordinación y colaboración entre dos o más ayuntamientos y entre éstos y los gobiernos estatal y federal, así como con otras instancias de gobierno y de la sociedad, para elaborar y ejecutar planes, programas, obras y servicios de interés regional; y
+*V. Promover la coordinación y colaboración entre dos o más ayuntamientos y entre éstos y los gobiernos estatal y federal, así como con otras instancias de gobierno y de la sociedad, para elaborar y ejecutar planes, programas, obras y servicios de interés regional; y*
 
-VI. Conocer de los demás asuntos que le sean turnados y que no sean materia de otra comisión.
+*VI. Conocer de los demás asuntos que le sean turnados y que no sean materia de otra comisión.*
 
 ###### Artículo 79 bis.
 
@@ -2399,21 +2400,21 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por artículo único del Decreto No. 2 publicado en el Periódico Oficial “Tierra y Libertad” No. 5632 de fecha 2018/09/14. Vigencia 2018/09/13. Antes decía: La Comisión de Desarrollo Metropolitano y Zonas Conurbadas, será competente para conocer y dictaminar, en su caso, los siguientes asuntos:*
 
-I. Los referidos a la expedición, reformas y adiciones a la Legislación de Desarrollo Metropolitano y Zonas Conurbadas y Obra Pública;
+*I. Los referidos a la expedición, reformas y adiciones a la Legislación de Desarrollo Metropolitano y Zonas Conurbadas y Obra Pública;*
 
-II. Las normas jurídicas relacionadas con las construcciones, la vivienda, la fusión, subdivisión, fraccionamiento y Metropolización.
+*II. Las normas jurídicas relacionadas con las construcciones, la vivienda, la fusión, subdivisión, fraccionamiento y Metropolización.*
 
-III. El marco normativo relacionado con la obra pública de Gobierno del Estado y los Municipios que refieran a la Metropolización y conurbación;
+*III. El marco normativo relacionado con la obra pública de Gobierno del Estado y los Municipios que refieran a la Metropolización y conurbación;*
 
-IV. Los Referentes a la autorización al Ejecutivo y los ayuntamientos para incorporar, desafectar, enajenar, permutar o gravar bienes del dominio público o uso común municipal y Estatal.
+*IV. Los Referentes a la autorización al Ejecutivo y los ayuntamientos para incorporar, desafectar, enajenar, permutar o gravar bienes del dominio público o uso común municipal y Estatal.*
 
-V. Emitir opiniones y en su caso proponer al Titular del Poder Ejecutivo, a los Ayuntamientos y al Consejo para el Desarrollo Metropolitano las modificaciones o adiciones al Plan Estatal, Planes Municipales y Proyectos de Desarrollo Metropolitano y Zonas Conurbadas;
+*V. Emitir opiniones y en su caso proponer al Titular del Poder Ejecutivo, a los Ayuntamientos y al Consejo para el Desarrollo Metropolitano las modificaciones o adiciones al Plan Estatal, Planes Municipales y Proyectos de Desarrollo Metropolitano y Zonas Conurbadas;*
 
-VI. Atender los asuntos relacionados con la creación de centros de población, declaratorias sobre provisiones, reservas, uso de suelo y destinos de áreas;
+*VI. Atender los asuntos relacionados con la creación de centros de población, declaratorias sobre provisiones, reservas, uso de suelo y destinos de áreas;*
 
-VII. Solicitar la información necesaria al Gobierno del Estado, los municipios, Consejo para el Desarrollo Metropolitano y a la Coordinación cuando sea requerido, sobre la aplicación y desarrollo de los planes, programas, proyectos, obras y acciones de desarrollo metropolitano.
+*VII. Solicitar la información necesaria al Gobierno del Estado, los municipios, Consejo para el Desarrollo Metropolitano y a la Coordinación cuando sea requerido, sobre la aplicación y desarrollo de los planes, programas, proyectos, obras y acciones de desarrollo metropolitano.*
 
-VIII. En general de todos los asuntos que en cumplimiento de sus funciones y atribuciones le sean turnados, para su atención y todos aquellos que le encomiende esta Ley y la normatividad de la materia.
+*VIII. En general de todos los asuntos que en cumplimiento de sus funciones y atribuciones le sean turnados, para su atención y todos aquellos que le encomiende esta Ley y la normatividad de la materia.*
 
 *REFORMA SIN VIGENCIA.- Adicionado por artículo Único del Decreto No. 4, publicado en el Periódico Oficial “Tierra y Libertad” No. 5028 de fecha 2012/09/26. Vigencia 2012/09/019.*
 
@@ -2447,15 +2448,15 @@ XI. Conocer de los demás asuntos que le sean turnados.
 
 *REFORMA VIGENTE.- Reformado el párrafo primero y las fracciones I, II, III, V y VI y adicionadas las fracciones VII, VIII, IX, X, y XI por artículo único del Decreto No. 1333, publicado en el Periódico Oficia “Tierra y Libertad” No. 5994 de fecha 2021/10/06. Vigencia: 2021/07/14. Antes decía: Corresponde a la Comisión de Tránsito, Transporte y Vías de Comunicación;*
 
-I. Conocer y dictaminar sobre las iniciativas en materia de tránsito, transporte, vialidad y vías de comunicación en el Estado;
+*I. Conocer y dictaminar sobre las iniciativas en materia de tránsito, transporte, vialidad y vías de comunicación en el Estado;*
 
-II. Promover las iniciativas o acciones para consolidar la estructura del transporte público de pasajeros y de carga;
+*II. Promover las iniciativas o acciones para consolidar la estructura del transporte público de pasajeros y de carga;*
 
-III. Emitir opinión sobre los programas de expansión y mejoramiento del transporte público implementados por el Ejecutivo del Estado;
+*III. Emitir opinión sobre los programas de expansión y mejoramiento del transporte público implementados por el Ejecutivo del Estado;*
 
-VI. Opinar sobre los convenios que celebren las autoridades federales, del Estado, sus municipios o de otras entidades federativas, en materia de sistemas de tránsito, control de vehículos, de conductores y de transportes, cuando se trate de servicios en que tenga interés el Estado y coadyuve a la solución de conflictos en la materia;
+*VI. Opinar sobre los convenios que celebren las autoridades federales, del Estado, sus municipios o de otras entidades federativas, en materia de sistemas de tránsito, control de vehículos, de conductores y de transportes, cuando se trate de servicios en que tenga interés el Estado y coadyuve a la solución de conflictos en la materia;*
 
-VI. Emitir opinión y en su caso impulsar ante el pleno acuerdos para fijar posturas en relación a las tarifas por el servicio público de transporte concesionado; y
+*VI. Emitir opinión y en su caso impulsar ante el pleno acuerdos para fijar posturas en relación a las tarifas por el servicio público de transporte concesionado; y*
 
 ###### Artículo 81.
 
@@ -2487,19 +2488,19 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por artículo único del Decreto No. 2 publicado en el Periódico Oficial “Tierra y Libertad” No. 5632 de fecha 2018/09/14. Vigencia 2018/09/13. Antes decía: Corresponde a la Comisión de Migración:*
 
-I. Conocer y dictaminar aquellas iniciativas en donde se encuentren involucrados los derechos de los migrantes;
+*I. Conocer y dictaminar aquellas iniciativas en donde se encuentren involucrados los derechos de los migrantes;*
 
-II. Impulsar acciones ante el Gobierno del Estado de Morelos, que coadyuven al bienestar y prosperidad de las familias de los migrantes;
+*II. Impulsar acciones ante el Gobierno del Estado de Morelos, que coadyuven al bienestar y prosperidad de las familias de los migrantes;*
 
-III. Atender y dar seguimiento ante las instancias públicas federal, estatal y municipal, así como privadas y sociales, a la problemática que en materia de educación, salud, cultura y desarrollo presenten los morelenses migrados y sus familiares residentes en el territorio estatal;
+*III. Atender y dar seguimiento ante las instancias públicas federal, estatal y municipal, así como privadas y sociales, a la problemática que en materia de educación, salud, cultura y desarrollo presenten los morelenses migrados y sus familiares residentes en el territorio estatal;*
 
-IV. Realizar foros y estudios sobre las causas de migración de los morelenses y proponer las medidas para la atención de estas;
+*IV. Realizar foros y estudios sobre las causas de migración de los morelenses y proponer las medidas para la atención de estas;*
 
-V. Los asuntos relacionados con los planes, programas, estrategias y políticas de apoyo a favor de los migrantes, así como el fortalecimiento de la vinculación intergubernamental para su desarrollo;
+*V. Los asuntos relacionados con los planes, programas, estrategias y políticas de apoyo a favor de los migrantes, así como el fortalecimiento de la vinculación intergubernamental para su desarrollo;*
 
-VI. Los relativos a programas de atención a familias migrantes en las comunidades morelenses en el extranjero y en las comunidades de origen para propiciar el desarrollo de sus habitantes; y
+*VI. Los relativos a programas de atención a familias migrantes en las comunidades morelenses en el extranjero y en las comunidades de origen para propiciar el desarrollo de sus habitantes; y*
 
-VII. Todos aquellos asuntos en la materia que le sean turnados.
+*VII. Todos aquellos asuntos en la materia que le sean turnados.*
 
 ###### Artículo 83.
 
@@ -2523,21 +2524,21 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por artículo único del Decreto No. 2 publicado en el Periódico Oficial “Tierra y Libertad” No. 5632 de fecha 2018/09/14. Vigencia 2018/09/13. Antes decía: A la Comisión de Investigación y Relaciones Interparlamentarias, le corresponde:*
 
-I. Conocer y dictaminar las iniciativas de reforma a la Ley Orgánica para el Congreso del Estado;
+*I. Conocer y dictaminar las iniciativas de reforma a la Ley Orgánica para el Congreso del Estado;*
 
-II. Organizar actos y eventos que propicien el encuentro entre las Comisiones de Investigación y Relaciones Interparlamentarias u homologas de las entidades federativas, de los cuales puedan prefigurarse reformas constitucionales o de normatividad interna del Congreso.
+*II. Organizar actos y eventos que propicien el encuentro entre las Comisiones de Investigación y Relaciones Interparlamentarias u homologas de las entidades federativas, de los cuales puedan prefigurarse reformas constitucionales o de normatividad interna del Congreso.*
 
-III. Divulgar las ideas, propuestas y debates de los actos y eventos interparlamentarios;
+*III. Divulgar las ideas, propuestas y debates de los actos y eventos interparlamentarios;*
 
-IV. Fomentar las relaciones y mecanismos de cooperación y coordinación entre el Congreso del Estado y los Congresos de los Estados;
+*IV. Fomentar las relaciones y mecanismos de cooperación y coordinación entre el Congreso del Estado y los Congresos de los Estados;*
 
-V. Coordinar e impulsar acuerdos y convenios de investigación, cooperación y estudio entre el Congreso del Estado y los Congresos Estatales;
+*V. Coordinar e impulsar acuerdos y convenios de investigación, cooperación y estudio entre el Congreso del Estado y los Congresos Estatales;*
 
-VI. Fomentar las relaciones y cooperación con los organismos parlamentarios municipales, estatales, nacionales, regionales e internacionales;
+*VI. Fomentar las relaciones y cooperación con los organismos parlamentarios municipales, estatales, nacionales, regionales e internacionales;*
 
-VII. Realizar estudios e investigaciones al marco normativo del Congreso y de los Congresos Estatales; y
+*VII. Realizar estudios e investigaciones al marco normativo del Congreso y de los Congresos Estatales; y*
 
-VIII. Los demás asuntos que le sean turnados y que no sean competencia de otra comisión.
+*VIII. Los demás asuntos que le sean turnados y que no sean competencia de otra comisión.*
 
 *REFORMA SIN VIGENCIA.- Adicionado por artículo Único del Decreto No. 4, publicado en el Periódico Oficial “Tierra y Libertad” No. 5028 de fecha 2012/09/26. Vigencia 2012/09/019.*
 
@@ -2669,29 +2670,33 @@ VII. En general de todos los asuntos que en cumplimiento de sus funciones y atri
 
 *REFORMA VIGENTE.- Adicionado por artículo tercero del Decreto No. 736, publicado en el Periódico Oficial “Tierra y Libertad” No. 5409 de fecha 2016/07/06.*
 
-Artículo 83 Octavus.- Derogado.
+###### Artículo 83 Octavus.
+
+Derogado.
 
 *NOTAS:*
 
 *REFORMA VIGENTE.- Derogado por artículo único del Decreto No. 2 publicado en el Periódico Oficial “Tierra y Libertad” No. 5632 de fecha 2018/09/14. Vigencia 2018/09/13. Antes decía: Corresponde a la Comisión de Atención a Víctimas, el conocimiento y dictamen de los asuntos siguientes:*
 
-I. Conocer y dictaminar sobre las iniciativas concernientes a la legislación en materia de víctimas del delito;
+*I. Conocer y dictaminar sobre las iniciativas concernientes a la legislación en materia de víctimas del delito;*
 
-II. Conocer y opinar sobre los asuntos relacionados con la violación de los derechos y garantías de las víctimas;
+*II. Conocer y opinar sobre los asuntos relacionados con la violación de los derechos y garantías de las víctimas;*
 
-III. Los relativos a la creación de instituciones y organizaciones de apoyo a las víctimas en el estado;
+*III. Los relativos a la creación de instituciones y organizaciones de apoyo a las víctimas en el estado;*
 
-IV. Ser el enlace legislativo con la Comisión Ejecutiva de Atención a Víctimas del delito y de Violaciones a los Derechos Humanos para la Atención a las Víctimas;
+*IV. Ser el enlace legislativo con la Comisión Ejecutiva de Atención a Víctimas del delito y de Violaciones a los Derechos Humanos para la Atención a las Víctimas;*
 
-V. Otorgar seguimiento a los acuerdos y resoluciones adoptadas por la Comisión Ejecutiva de Atención a Víctimas del Delito y de Violaciones a los Derechos Humanos;
+*V. Otorgar seguimiento a los acuerdos y resoluciones adoptadas por la Comisión Ejecutiva de Atención a Víctimas del Delito y de Violaciones a los Derechos Humanos;*
 
-VI. Atención, canalización y seguimiento de las víctimas a las instituciones correspondientes de atención a víctimas; y,
+*VI. Atención, canalización y seguimiento de las víctimas a las instituciones correspondientes de atención a víctimas; y,*
 
-VII. Todos aquellos asuntos que le sean turnados y no sean materia de otra Comisión.
+*VII. Todos aquellos asuntos que le sean turnados y no sean materia de otra Comisión.*
 
 *REFORMA SIN VIGENCIA.- Adicionado por artículo tercero del Decreto No. 736, publicado en el Periódico Oficial “Tierra y Libertad” No. 5409 de fecha 2016/07/06.*
 
-Artículo 83 Novenus.- A la Comisión de ética legislativa le corresponde conocer y dictaminar los siguientes asuntos:
+###### Artículo 83 Novenus.
+
+A la Comisión de ética legislativa le corresponde conocer y dictaminar los siguientes asuntos:
 
 I.- Promoverá la Ética Legislativa;
 
@@ -2767,19 +2772,19 @@ e) El titular de la contraloría interna u órgano de control interno.
 
 *REFORMA VIGENTE. - Se reforma primer párrafo y sus fracciones, segundo párrafo del artículo 85, por ARTÍCULO PRIMERO del Decreto 1170, publicado en el Periódico Oficial “Tierra y Libertad” número 6612 de fecha 2026/10/08. Vigencia. 2026/03/25. Antes Decía: Artículo 85. El Congreso del Estado contará con los siguientes comités:*
 
-I. Comité de Vigilancia;
+*I. Comité de Vigilancia;*
 
-II. Comité de Régimen Administrativo; y
+*II. Comité de Régimen Administrativo; y*
 
-III.- Comité Editorial
+*III.- Comité Editorial*
 
-IV. Comité de Transparencia.
+*IV. Comité de Transparencia.*
 
-Los Comités de Vigilancia, Régimen Administrativo y Comité Editorial se integran de la misma forma que las comisiones legislativas.
+*Los Comités de Vigilancia, Régimen Administrativo y Comité Editorial se integran de la misma forma que las comisiones legislativas.*
 
-…
+*…*
 
-a) a la e) …
+*a) a la e) …*
 
 *REFORMA VIGENTE.- Adicionada la fracción IV y se reforma el último párrafo por artículo único del Decreto No. 1393 publicado en el Periódico Oficial “Tierra y Libertad” No. 5479 de fecha 2017/03/08. Vigencia 2017/03/09. Antes decía: Los comités se integran de la misma forma que las comisiones legislativas.*
 
@@ -2795,11 +2800,11 @@ Derogado.
 
 *REFORMA VIGENTE.- se deroga el artículo 86 por ARTÍCULO PRIMERO del Decreto No. 1170 publicado en el Periódico Oficial “Tierra y Libertad” número 6612 de fecha 2026/10/08. Vigencia. 2026/03/25. Antes Decía: Artículo 86. Son atribuciones del Comité de Vigilancia:*
 
-I. Vigilar la correcta administración y aplicación de los recursos económicos del Congreso del Estado, de conformidad con el presupuesto de egresos aprobado por el pleno del Congreso del Estado;
+*I. Vigilar la correcta administración y aplicación de los recursos económicos del Congreso del Estado, de conformidad con el presupuesto de egresos aprobado por el pleno del Congreso del Estado;*
 
-II. Revisar los inventarios de los recursos materiales con que cuente el Congreso del Estado, y
+*II. Revisar los inventarios de los recursos materiales con que cuente el Congreso del Estado, y*
 
-III. Someter a consideración del pleno del Congreso del Estado, la revisión de la cuenta pública trimestral del Congreso del Estado, previo análisis y Dictamen de la Entidad Superior de Auditoría y Fiscalización del Congreso del Estado, para efectos de su aprobación cuando así proceda.
+*III. Someter a consideración del pleno del Congreso del Estado, la revisión de la cuenta pública trimestral del Congreso del Estado, previo análisis y Dictamen de la Entidad Superior de Auditoría y Fiscalización del Congreso del Estado, para efectos de su aprobación cuando así proceda.*
 
 *REFORMA VIGENTE.- Reformada la fracción III por artículo único del Decreto No. 675 publicado en el Periódico Oficial “Tierra y Libertad” No. 5793, de fecha 2020/03/11. Vigencia: 2020/03/12. Antes decía: III. Someter a consideración del pleno del Congreso del Estado, la revisión de la cuenta pública trimestral del Congreso del Estado, previo análisis y dictamen de la Auditoría Superior de Fiscalización, para efectos de su aprobación cuando así proceda.*
 
@@ -2847,27 +2852,27 @@ VI. Las demás que sean acordadas por el Pleno, la Diputación Permanente y la J
 
 *REFORMA SIN VIGENCIA.- Derogado por artículo Segundo del Decreto No. 7 publicado en el Periódico Oficial “Tierra y Libertad” No. 5037 de fecha 2012/10/24. Vigencia 2012/10/04. Antes decía: Son atribuciones del Comité de Radio y Televisión:*
 
-I. Proponer a la Junta Política y de Gobierno, los planes y programas a los que se debe sujetar el Sistema Morelense de Radio y Televisión;
+*I. Proponer a la Junta Política y de Gobierno, los planes y programas a los que se debe sujetar el Sistema Morelense de Radio y Televisión;*
 
-II. Aprobar junto con la Conferencia para la Dirección y Programación de los Trabajos Legislativos, los acuerdos y convenios de producción e intercambio que celebre el Sistema Morelense de Radio y Televisión;
+*II. Aprobar junto con la Conferencia para la Dirección y Programación de los Trabajos Legislativos, los acuerdos y convenios de producción e intercambio que celebre el Sistema Morelense de Radio y Televisión;*
 
-III. Establecer los criterios y políticas de los programas radiofónicos y de televisión;
+*III. Establecer los criterios y políticas de los programas radiofónicos y de televisión;*
 
-IV. Autorizar conjuntamente con el Presidente de la Mesa Directiva, al Director del Sistema Morelense de Radio y Televisión, la celebración de acuerdos y convenios con los sectores sociales y privados para auspiciar la producción y transmisión de programas de radio y televisión; y
+*IV. Autorizar conjuntamente con el Presidente de la Mesa Directiva, al Director del Sistema Morelense de Radio y Televisión, la celebración de acuerdos y convenios con los sectores sociales y privados para auspiciar la producción y transmisión de programas de radio y televisión; y*
 
-V. Los demás asuntos que le sean turnados
+*V. Los demás asuntos que le sean turnados*
 
 *REFORMA SIN VIGENCIA.- Reformado por Artículo Único del Decreto No. 357 publicado en el Periódico Oficial “Tierra y Libertad” No. 4804 de fecha 2010/05/12. Antes decía: Son atribuciones del Comité de Radio y Televisión:*
 
-I. Proponer a la Junta Política y de Gobierno, los planes y programas a los que se debe sujetar la Dirección de Radio y Televisión;
+*I. Proponer a la Junta Política y de Gobierno, los planes y programas a los que se debe sujetar la Dirección de Radio y Televisión;*
 
-II. Aprobar junto con la Conferencia para la Dirección y Programación de los Trabajos Legislativos, los acuerdos y convenios de producción e intercambio que celebre la Dirección de Radio y Televisión;
+*II. Aprobar junto con la Conferencia para la Dirección y Programación de los Trabajos Legislativos, los acuerdos y convenios de producción e intercambio que celebre la Dirección de Radio y Televisión;*
 
-III. Establecer los criterios y políticas de los programas radiofónicos y de televisión;
+*III. Establecer los criterios y políticas de los programas radiofónicos y de televisión;*
 
-IV. Autorizar conjuntamente con el Presidente de la Mesa Directiva, al Director de Radio y Televisión, la celebración de acuerdos y convenios con los sectores sociales y privados para auspiciar la producción y transmisión de programas de radio y televisión; y
+*IV. Autorizar conjuntamente con el Presidente de la Mesa Directiva, al Director de Radio y Televisión, la celebración de acuerdos y convenios con los sectores sociales y privados para auspiciar la producción y transmisión de programas de radio y televisión; y*
 
-V. Los demás asuntos que le sean turnados.
+*V. Los demás asuntos que le sean turnados.*
 
 *OBSERVACIÓN GENERAL.- El Decreto No.17 publicado en el Periódico Oficial “Tierra y Libertad” No. 5043 de fecha 2012/11/14. Vigencia 2012/10/23, establece que se deroga el presente artículo, sin embargo el mismo fue derogado Decreto No. 7 publicado en el Periódico Oficial “Tierra y Libertad” No. 5037 de fecha 2012/10/24. Vigencia 2012/10/04.*
 
@@ -2911,11 +2916,11 @@ Derogado
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se deroga el artículo 88 Ter del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 2367, publicado en el Periódico Oficial “Tierra y Libertad” número 6343 Segunda Sección, de fecha 2024/09/04. Vigencia: 2024/07/15. Antes decía: Artículo \*88. Ter. - El Órgano Político Calificador estará conformado por nueve integrantes procurando la pluralidad, con derecho a voz y voto, propuestos por dos o más diputados y aprobados por las dos terceras partes del Pleno del Congreso mediante votación por cédula.*
+*REFORMA VIGENTE.- Se deroga el artículo 88 Ter del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 2367, publicado en el Periódico Oficial “Tierra y Libertad” número 6343 Segunda Sección, de fecha 2024/09/04. Vigencia: 2024/07/15. Antes decía: Artículo 88. Ter. - El Órgano Político Calificador estará conformado por nueve integrantes procurando la pluralidad, con derecho a voz y voto, propuestos por dos o más diputados y aprobados por las dos terceras partes del Pleno del Congreso mediante votación por cédula.*
 
-La propuesta deberá contemplar a la diputada o diputado que Presidirá y la Secretaría, respectivamente. La Presidencia del Congreso del Estado podrá acudir a las sesiones del órgano con derecho a voz, pero sin voto.
+*La propuesta deberá contemplar a la diputada o diputado que Presidirá y la Secretaría, respectivamente. La Presidencia del Congreso del Estado podrá acudir a las sesiones del órgano con derecho a voz, pero sin voto.*
 
-*REFORMA VIGENTE.- Se adiciona el Artículo \*88. Ter, por ARTÍCULO PRIMERO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia 2023/05/16.*
+*REFORMA VIGENTE.- Se adiciona el Artículo 88. Ter, por ARTÍCULO PRIMERO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia 2023/05/16.*
 
 ### TÍTULO OCTAVO · DE LOS ÓRGANOS ADMINISTRATIVOS DEL CONGRESO DEL ESTADO
 
@@ -2941,45 +2946,45 @@ VI. Unidad Técnica de Igualdad de Género.
 
 *REFORMA VIGENTE. - Se reforman las fracciones III y IV y se adiciona la fracción V del artículo 89, por ARTÍCULO PRIMERO del Decreto 1170 publicado en el Periódico Oficial “Tierra y Libertad” número 6612 de fecha 2026/10/08. Vigencia. 2026/03/25. Antes Decía: Artículo 89. Para su funcionamiento, el Congreso del Estado, contará con los órganos siguientes:*
 
-I. al II. …
+*I. al II. …*
 
-III. Coordinación General del Instituto de Investigaciones Legislativas
+*III. Coordinación General del Instituto de Investigaciones Legislativas*
 
-IV. Entidad Superior de Auditoría y Fiscalización del Congreso del Estado, y
+*IV. Entidad Superior de Auditoría y Fiscalización del Congreso del Estado, y*
 
-*REFORMA VIGENTE.- Se reforma el primer párrafo, las fracciones III y IV, y se adiciona la fracción V, por ARTÍCULO ÚNICO del Decreto No. 579, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/07/10. Antes decía: Artículo \*89.- Para su funcionamiento, el Congreso del Estado, contará con los Órganos siguientes:*
+*REFORMA VIGENTE.- Se reforma el primer párrafo, las fracciones III y IV, y se adiciona la fracción V, por ARTÍCULO ÚNICO del Decreto No. 579, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/07/10. Antes decía: Artículo 89.- Para su funcionamiento, el Congreso del Estado, contará con los Órganos siguientes:*
 
-I. y II. …
+*I. y II. …*
 
-III. Coordinación General del Instituto de Investigaciones Legislativas, y
+*III. Coordinación General del Instituto de Investigaciones Legislativas, y*
 
-IV. Entidad Superior de Auditoría y Fiscalización del Congreso del Estado;
+*IV. Entidad Superior de Auditoría y Fiscalización del Congreso del Estado;*
 
 *OBSERVACIÓN GENERAL: El ARTÍCULO ÚNICO del Decreto No. 579, únicamente prevé la adición de la fracción V; sin embargo, dentro del cuerpo de dicho Decreto, se observa también la reforma al párrafo inicial y a las fracciones III y IV. Sin que a la fecha exista fe de erratas al respecto.*
 
-*REFORMA VIGENTE.- Se reforma el artículo 89 por ARTÍCULO PRIMERO dispositivo del Decreto No. 09, publicado en el Periódico Oficial “Tierra y Libertad” número 6364, de fecha 2024/11/06. Vigencia: 2024/10/11. Antes decía: Artículo \*89.- Para su funcionamiento, el Congreso del Estado, contará con los órganos siguientes:*
+*REFORMA VIGENTE.- Se reforma el artículo 89 por ARTÍCULO PRIMERO dispositivo del Decreto No. 09, publicado en el Periódico Oficial “Tierra y Libertad” número 6364, de fecha 2024/11/06. Vigencia: 2024/10/11. Antes decía: Artículo 89.- Para su funcionamiento, el Congreso del Estado, contará con los órganos siguientes:*
 
-I. Secretaría de Servicios Legislativos y Parlamentarios;
+*I. Secretaría de Servicios Legislativos y Parlamentarios;*
 
-II. Secretaría de Administración y Finanzas; e
+*II. Secretaría de Administración y Finanzas; e*
 
-III. Instituto de Investigaciones Legislativas;
+*III. Instituto de Investigaciones Legislativas;*
 
-IV. Entidad Superior de Auditoría y Fiscalización del Congreso del Estado;
+*IV. Entidad Superior de Auditoría y Fiscalización del Congreso del Estado;*
 
 *REFORMA VIGENTE.- Reformada la fracción IV por artículo único del Decreto No. 675 publicado en el Periódico Oficial “Tierra y Libertad” No. 5793, de fecha 2020/03/11. Vigencia: 2020/03/12. Antes decía: IV. Auditoria Superior de Fiscalización;*
 
 *REFORMA VIGENTE.- Reformado (SIN VIGENCIA FRACCIÓN IV) por Decreto No.17 publicado en el Periódico Oficial “Tierra y Libertad” No. 5043 de fecha 2012/11/14. Vigencia 2012/10/23. Antes decía: Para su funcionamiento el Congreso del Estado contará con los órganos siguientes:*
 
-I. Secretaría General del Congreso;
+*I. Secretaría General del Congreso;*
 
-II. Secretaría de Servicios Legislativos y Parlamentarios;
+*II. Secretaría de Servicios Legislativos y Parlamentarios;*
 
-III. Secretaría de Administración y Finanzas;
+*III. Secretaría de Administración y Finanzas;*
 
-IV. Auditoria Superior de Fiscalización;
+*IV. Auditoria Superior de Fiscalización;*
 
-V. Instituto de Investigaciones Legislativas; y
+*V. Instituto de Investigaciones Legislativas; y*
 
 *REFORMA SIN VIGENCIA.- Derogada la fracción VI por artículo Segundo del Decreto No. 7 publicado en el Periódico Oficial “Tierra y Libertad” No. 5037 de fecha 2012/10/24. Vigencia 2012/10/04. Antes decía: VI.- Sistema Morelense de Radio y Televisión.*
 
@@ -2987,19 +2992,19 @@ V. Instituto de Investigaciones Legislativas; y
 
 *REFORMA SIN VIGENCIA.- Reformado por Artículo Primero del Decreto No. 2 publicado en el Periódico oficial “Tierra y Libertad” No. 4743 de fecha 2009/09/16. Antes decía: Para su funcionamiento, el Congreso del Estado, contará con los órganos siguientes:*
 
-I. Secretaría del Congreso;
+*I. Secretaría del Congreso;*
 
-II. Secretaría de Administración y Finanzas;
+*II. Secretaría de Administración y Finanzas;*
 
-III. Auditoría Superior de Fiscalización;
+*III. Auditoría Superior de Fiscalización;*
 
-IV. Instituto de Investigaciones Legislativas; y
+*IV. Instituto de Investigaciones Legislativas; y*
 
-V. Dirección de Radio y Televisión;
+*V. Dirección de Radio y Televisión;*
 
-Los órganos del Congreso del Estado, deberán presentar a la Junta Política y de Gobierno para su conocimiento y aprobación, los Programas Operativos anuales y sus Manuales de Organización y Procedimientos, en los términos establecidos en el Reglamento del Congreso del Estado.
+*Los órganos del Congreso del Estado, deberán presentar a la Junta Política y de Gobierno para su conocimiento y aprobación, los Programas Operativos anuales y sus Manuales de Organización y Procedimientos, en los términos establecidos en el Reglamento del Congreso del Estado.*
 
-Los órganos del Congreso del Estado deberán presentar a la Junta Política y de Gobierno, al término de cada año de ejercicio constitucional, un informe anual de las actividades que por ley les corresponden.
+*Los órganos del Congreso del Estado deberán presentar a la Junta Política y de Gobierno, al término de cada año de ejercicio constitucional, un informe anual de las actividades que por ley les corresponden.*
 
 *REFORMA SIN VIGENCIA.- Reformada la fracción III, por Artículo Primero del Decreto No. 986, publicado en el Periódico Oficial “Tierra y Libertad” No. 4654 de fecha 2008/11/05. Antes decía: III. Auditoría Superior Gubernamental*
 
@@ -3021,7 +3026,7 @@ En caso de ausencia temporal o definitiva de las personas titulares de la Coordi
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 579, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/07/10. Antes decía: Artículo \*89 ter.- En caso de ausencia temporal o definitiva de los titulares de la Dirección del Instituto de Investigaciones Legislativas y Coordinación de Comunicación Social, la Junta Política y de Gobierno procederá a designar, mediante acuerdo a un Encargado de Despacho, en tanto se designa en su caso al nuevo titular.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 579, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/07/10. Antes decía: Artículo 89 ter.- En caso de ausencia temporal o definitiva de los titulares de la Dirección del Instituto de Investigaciones Legislativas y Coordinación de Comunicación Social, la Junta Política y de Gobierno procederá a designar, mediante acuerdo a un Encargado de Despacho, en tanto se designa en su caso al nuevo titular.*
 
 *REFORMA VIGENTE.- Reformado por artículo Segundo del Decreto No. 7 publicado en el Periódico Oficial “Tierra y Libertad” No. 5037 de fecha 2012/10/24. Vigencia 2012/10/04. Antes decía: En caso de ausencia temporal o definitiva de los titulares de la Dirección del Instituto de Investigaciones Legislativas, del Sistema Morelense de Radio y Televisión y Coordinación de Comunicación Social, la Junta Política y de Gobierno procederá a designar, mediante acuerdo a un Encargado de Despacho, en tanto se designa en su caso al nuevo titular.*
 
@@ -3057,9 +3062,9 @@ Derogado
 
 *REFORMA VIGENTE.- Derogado por Decreto No.17 publicado en el Periódico Oficial “Tierra y Libertad” No. 5043 de fecha 2012/11/14. Vigencia 2012/10/23. Antes decía: Para la coordinación, ejecución y evaluación de las tareas que permitan el mejor cumplimiento de los servicios legislativos, parlamentarios, administrativos y financieros, el Congreso contará con una Secretaría General.*
 
-I. La Secretaría General es el órgano responsable de la coordinación, supervisión y evaluación de los servicios del Congreso para ello contará con las Secretarías de Servicios Legislativos y Parlamentarios y de Servicios Administrativos y Financieros. Las que tendrán la organización y funcionamiento que señale la presente Ley y su Reglamento.
+*I. La Secretaría General es el órgano responsable de la coordinación, supervisión y evaluación de los servicios del Congreso para ello contará con las Secretarías de Servicios Legislativos y Parlamentarios y de Servicios Administrativos y Financieros. Las que tendrán la organización y funcionamiento que señale la presente Ley y su Reglamento.*
 
-II. El Secretario General del Congreso será nombrado por el Pleno con el voto de la mayoría calificada de sus integrantes a propuesta de la Junta Política y de Gobierno por el término de una Legislatura, podrá ser reelecto al concluir la Legislatura para la que fue designado; o continuará en funciones durante la nueva legislatura en tanto se realice la elección correspondiente.
+*II. El Secretario General del Congreso será nombrado por el Pleno con el voto de la mayoría calificada de sus integrantes a propuesta de la Junta Política y de Gobierno por el término de una Legislatura, podrá ser reelecto al concluir la Legislatura para la que fue designado; o continuará en funciones durante la nueva legislatura en tanto se realice la elección correspondiente.*
 
 *REFORMA SIN VIGENCIA.- Reformado por Artículo Primero del Decreto No. 2 publicado en el Periódico oficial “Tierra y Libertad” No. 4743 de fecha 2009/09/16. Antes decía: Los encargados de despacho deberán cumplir y acreditar los mismos requisitos que se prevén para los titulares y tendrán las mismas atribuciones que los titulares en tanto funjan como tales.*
 
@@ -3073,75 +3078,77 @@ Derogado
 
 *REFORMA VIGENTE.- Derogado por Decreto No.17 publicado en el Periódico Oficial “Tierra y Libertad” No. 5043 de fecha 2012/11/14. Vigencia 2012/10/23. Antes decía: Para ser Secretario General del Congreso se requiere:*
 
-I. Ser ciudadano mexicano en pleno goce de sus derechos civiles y políticos;
+*I. Ser ciudadano mexicano en pleno goce de sus derechos civiles y políticos;*
 
-II. No haber sido condenado en sentencia firme por delito intencional que amerite pena privativa de la libertad;
+*II. No haber sido condenado en sentencia firme por delito intencional que amerite pena privativa de la libertad;*
 
-III. Acreditar los conocimientos y tener experiencia parlamentaria y/o legislativa Estatal y/o Nacional; y
+*III. Acreditar los conocimientos y tener experiencia parlamentaria y/o legislativa Estatal y/o Nacional; y*
 
-IV. Las demás que señale la presente Ley y el Reglamento.
+*IV. Las demás que señale la presente Ley y el Reglamento.*
 
 *REFORMA SIN VIGENCIA.- Adicionado por Artículo Primero del Decreto No. 2 publicado en el Periódico oficial “Tierra y Libertad” No. 4743 de fecha 2009/09/16.*
 
-Artículo 91 quarter.- Derogado
+###### Artículo 91 quarter.
+
+Derogado
 
 *NOTAS:*
 
 *REFORMA VIGENTE.- Derogado por Decreto No.17 publicado en el Periódico Oficial “Tierra y Libertad” No. 5043 de fecha 2012/11/14. Vigencia 2012/10/23. Antes decía: El Secretario General deberá presentar para su aprobación:*
 
-I.- A la Comisión Instaladora del Congreso:
+*I.- A la Comisión Instaladora del Congreso:*
 
-a) Los cursos de inducción de los Diputados electos a la siguiente Legislatura;
+*a) Los cursos de inducción de los Diputados electos a la siguiente Legislatura;*
 
-b) La orden del día de la reunión de información anterior a la junta previa y las credenciales y pases de acceso a los Diputados electos al Congreso;
+*b) La orden del día de la reunión de información anterior a la junta previa y las credenciales y pases de acceso a los Diputados electos al Congreso;*
 
-c) Preparar los documentos normativos que sirvan de base a la inducción de los Diputados Electos;
+*c) Preparar los documentos normativos que sirvan de base a la inducción de los Diputados Electos;*
 
-d) La orden del día de la Junta Previa tal y como lo establece la Constitución Política del Estado Libre y Soberano de Morelos, esta Ley y su Reglamento; y
+*d) La orden del día de la Junta Previa tal y como lo establece la Constitución Política del Estado Libre y Soberano de Morelos, esta Ley y su Reglamento; y*
 
-e) El protocolo correspondiente a la Junta Previa para la distribución de las curules en el Pleno para la misma de acuerdo a la costumbre parlamentaria.
+*e) El protocolo correspondiente a la Junta Previa para la distribución de las curules en el Pleno para la misma de acuerdo a la costumbre parlamentaria.*
 
-II.- A la Mesa Directiva:
+*II.- A la Mesa Directiva:*
 
-a) El proyecto de organización y protocolo para la celebración de la sesión de instalación del Congreso y de todas aquellas sesiones solemnes con la presencia de los Poderes del Estado;
+*a) El proyecto de organización y protocolo para la celebración de la sesión de instalación del Congreso y de todas aquellas sesiones solemnes con la presencia de los Poderes del Estado;*
 
-b) La propuesta de órdenes del día de las sesiones ordinarias y extraordinarias del Congreso;
+*b) La propuesta de órdenes del día de las sesiones ordinarias y extraordinarias del Congreso;*
 
-c) Auxiliar a la Mesa Directiva en las reuniones que celebre cuando no funcione ante el Pleno;
+*c) Auxiliar a la Mesa Directiva en las reuniones que celebre cuando no funcione ante el Pleno;*
 
-d) Formular los programa anuales de naturaleza legislativa, administrativa y financiera;
+*d) Formular los programa anuales de naturaleza legislativa, administrativa y financiera;*
 
-e) Preparar en el año de la renovación del Congreso del Estado la documentación relativa al proceso de entrega y recepción conforme a lo dispuesto en la Ley de la materia; y
+*e) Preparar en el año de la renovación del Congreso del Estado la documentación relativa al proceso de entrega y recepción conforme a lo dispuesto en la Ley de la materia; y*
 
-f) Informar anualmente sobre el cumplimiento de las políticas, lineamientos y acuerdos adoptados por esta y respecto al desempeño en la prestación de los servicios legislativos y financieros así como de las áreas que están bajo la coordinación de las Secretarías respectivas.
+*f) Informar anualmente sobre el cumplimiento de las políticas, lineamientos y acuerdos adoptados por esta y respecto al desempeño en la prestación de los servicios legislativos y financieros así como de las áreas que están bajo la coordinación de las Secretarías respectivas.*
 
-III.- A la Junta Política y de Gobierno:
+*III.- A la Junta Política y de Gobierno:*
 
-a) La información correspondiente al cumplimiento de la Agenda Legislativa de la anterior Legislatura;
+*a) La información correspondiente al cumplimiento de la Agenda Legislativa de la anterior Legislatura;*
 
-b) El proyecto de Agenda Legislativa que integre las vertientes de los Poderes del Estado, los Ayuntamientos, el sector privado y social así como las propuestas concretas de los diferentes Grupos y Fracciones Parlamentarias del Congreso;
+*b) El proyecto de Agenda Legislativa que integre las vertientes de los Poderes del Estado, los Ayuntamientos, el sector privado y social así como las propuestas concretas de los diferentes Grupos y Fracciones Parlamentarias del Congreso;*
 
-c) La información relativa a cualquier procedimiento parlamentario o legislativo que amerite el cumplimiento de alguna atribución del Congreso;
+*c) La información relativa a cualquier procedimiento parlamentario o legislativo que amerite el cumplimiento de alguna atribución del Congreso;*
 
-d) La información relativa a la situación que guarde el avance de la Agenda Legislativa en forma anual para su evaluación y ejecución correspondiente;
+*d) La información relativa a la situación que guarde el avance de la Agenda Legislativa en forma anual para su evaluación y ejecución correspondiente;*
 
-e) La información relativa al desempeño de los servidores públicos a su cargo cuando así lo requiera;
+*e) La información relativa al desempeño de los servidores públicos a su cargo cuando así lo requiera;*
 
-f) El proyecto de presupuesto de egresos del Poder Legislativo para el ejercicio fiscal siguiente;
+*f) El proyecto de presupuesto de egresos del Poder Legislativo para el ejercicio fiscal siguiente;*
 
-g) La situación financiera que tenga el Poder Legislativo debiendo ser de una periodicidad mensual anterior a la fecha del requerimiento; y
+*g) La situación financiera que tenga el Poder Legislativo debiendo ser de una periodicidad mensual anterior a la fecha del requerimiento; y*
 
-h) La situación que guarde el patrimonio, los recursos materiales y humanos cuando así se le requiera.
+*h) La situación que guarde el patrimonio, los recursos materiales y humanos cuando así se le requiera.*
 
-IV.- Expedir previa autorización de la Mesa Directiva los nombramientos del personal que se requieran y las certificaciones documentales que se le soliciten.
+*IV.- Expedir previa autorización de la Mesa Directiva los nombramientos del personal que se requieran y las certificaciones documentales que se le soliciten.*
 
-V.- Remitir las reformas a la Constitución Política del Estado Libre y Soberano de Morelos, y las reformas a las leyes estatales o a la creación de nuevas normas al Poder Ejecutivo para su promulgación y publicación.
+*V.- Remitir las reformas a la Constitución Política del Estado Libre y Soberano de Morelos, y las reformas a las leyes estatales o a la creación de nuevas normas al Poder Ejecutivo para su promulgación y publicación.*
 
-VI.- Recibir las ratificaciones de escritos de denuncias, acciones y controversias que señalen las leyes como competencia del Poder Legislativo del Estado y establecer el procedimiento para su resolución.
+*VI.- Recibir las ratificaciones de escritos de denuncias, acciones y controversias que señalen las leyes como competencia del Poder Legislativo del Estado y establecer el procedimiento para su resolución.*
 
-VII.- Participar con voz pero sin voto en las reuniones de la Junta Política y de Gobierno y de la Conferencia para la Dirección y Programación de los trabajos legislativos.
+*VII.- Participar con voz pero sin voto en las reuniones de la Junta Política y de Gobierno y de la Conferencia para la Dirección y Programación de los trabajos legislativos.*
 
-VIII.- Las demás que esta Ley, su Reglamento y el Pleno del Congreso le confieran.
+*VIII.- Las demás que esta Ley, su Reglamento y el Pleno del Congreso le confieran.*
 
 *REFORMA SIN VIGENCIA.- Adicionado por Artículo Primero del Decreto No. 2 publicado en el Periódico Oficial “Tierra y Libertad” No. 4743 de fecha 2009/09/16.*
 
@@ -3151,9 +3158,9 @@ LEGISLATIVOS Y PARLAMENTARIOS.
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por Decreto No.17 publicado en el Periódico Oficial “Tierra y Libertad” No. 5043 de fecha 2012/11/14. Vigencia 2012/10/23. Antes decía: \*CAPÍTULO II*
+*REFORMA VIGENTE.- Reformado por Decreto No.17 publicado en el Periódico Oficial “Tierra y Libertad” No. 5043 de fecha 2012/11/14. Vigencia 2012/10/23. Antes decía: CAPÍTULO II*
 
-DE LA SECRETARÍA DE SERVICIOS LEGISLATIVOS Y PARLAMENTARIOS
+*DE LA SECRETARÍA DE SERVICIOS LEGISLATIVOS Y PARLAMENTARIOS*
 
 *REFORMA SIN VIGENCIA.- Se modifica la denominación del presente capítulo por Artículo Primero del Decreto No. 2 publicado en el Periódico oficial “Tierra y Libertad” No. 4743 de fecha 2009/09/16. Antes decía: DE LA SECRETARÍA DEL CONGRESO.*
 
@@ -3183,19 +3190,19 @@ Mismas que contarán con las atribuciones establecidas en la normativa aplicable
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el artículo 92 por ARTÍCULO PRIMERO dispositivo del Decreto No. 09, publicado en el Periódico Oficial “Tierra y Libertad” número 6364, de fecha 2024/11/06. Vigencia: 2024/10/11. Antes decía: Artículo \*92.- La Secretaría de Servicios Legislativos y Parlamentarios es el órgano profesional de carácter institucional, de asesoría, asistencia y apoyo parlamentario del Poder Legislativo, cuyo propósito fundamental es brindar el apoyo profesional y técnico a los órganos políticos y de dirección así como a las comisiones y comités del Congreso para el mejor desempeño de sus funciones.*
+*REFORMA VIGENTE.- Se reforma el artículo 92 por ARTÍCULO PRIMERO dispositivo del Decreto No. 09, publicado en el Periódico Oficial “Tierra y Libertad” número 6364, de fecha 2024/11/06. Vigencia: 2024/10/11. Antes decía: Artículo 92.- La Secretaría de Servicios Legislativos y Parlamentarios es el órgano profesional de carácter institucional, de asesoría, asistencia y apoyo parlamentario del Poder Legislativo, cuyo propósito fundamental es brindar el apoyo profesional y técnico a los órganos políticos y de dirección así como a las comisiones y comités del Congreso para el mejor desempeño de sus funciones.*
 
-La Secretaría de Servicios Legislativos y Parlamentarios estará al servicio de la Presidencia de la Mesa Directiva y su titular será designado en los términos que establece la presente Ley.
+*La Secretaría de Servicios Legislativos y Parlamentarios estará al servicio de la Presidencia de la Mesa Directiva y su titular será designado en los términos que establece la presente Ley.*
 
 *REFORMA VIGENTE.- Reformado por Decreto No.17 publicado en el Periódico Oficial “Tierra y Libertad” No. 5043 de fecha 2012/11/14. Vigencia 2012/10/23. Antes decía: La Secretaría de Servicios Legislativos y Parlamentarios es el órgano profesional de carácter institucional de asesoría, asistencia y apoyo parlamentario del Poder Legislativo cuyo propósito fundamental es brindar el apoyo profesional y técnico a los órganos políticos y de dirección así como a las comisiones y comités del Congreso para el mejor desempeño de sus funciones.*
 
-La Secretaría de Servicios Legislativos y Parlamentarios se coordinará con el Secretario General del Congreso y estará al servicio de la Presidencia de la Mesa Directiva y su titular será designado en los términos que establece la presente Ley.
+*La Secretaría de Servicios Legislativos y Parlamentarios se coordinará con el Secretario General del Congreso y estará al servicio de la Presidencia de la Mesa Directiva y su titular será designado en los términos que establece la presente Ley.*
 
 *REFORMA SIN VIGENCIA.- Reformado por Artículo Primero del Decreto No. 2 publicado en el Periódico oficial “Tierra y Libertad” No. 4743 de fecha 2009/09/16. Antes decía: La Secretaría del Congreso es el órgano profesional, de carácter institucional, de asesoría, asistencia y apoyo técnico-parlamentario del Poder Legislativo, cuyo propósito fundamental es brindar el apoyo profesional y técnico a los órganos políticos y de dirección así como a las Comisiones y Comités del Congreso, para el mejor desempeño de sus funciones.*
 
-La secretaría del Congreso depende de la Presidencia de la Mesa Directiva y su titular será designado en los términos que señala la presente Ley.
+*La secretaría del Congreso depende de la Presidencia de la Mesa Directiva y su titular será designado en los términos que señala la presente Ley.*
 
-El personal adscrito a las unidades institucionales y profesionales de asesoría y apoyo técnico-parlamentario de la Secretaría del Congreso, gozará de los derechos contenidos en los artículos 107 y 108 del presente ordenamiento, además de los que establezcan otros ordenamientos jurídicos.
+*El personal adscrito a las unidades institucionales y profesionales de asesoría y apoyo técnico-parlamentario de la Secretaría del Congreso, gozará de los derechos contenidos en los artículos 107 y 108 del presente ordenamiento, además de los que establezcan otros ordenamientos jurídicos.*
 
 *REFORMA SIN VIGENCIA.- Reformado por Artículo Primero del Decreto No. 1503, publicado en el Periódico Oficial “Tierra y Libertad” No. 4726 de fecha 2009/07/11. Antes decía: La Secretaría del Congreso depende de la Presidencia de la Mesa Directiva y su titular será nombrado en los términos que señale este ordenamiento.*
 
@@ -3329,43 +3336,43 @@ XXVII. Las demás que esta Ley, su Reglamento y el Pleno del Congreso del Estado
 
 *REFORMA VIGENTE.- Reformado por Decreto No.17 publicado en el Periódico Oficial “Tierra y Libertad” No. 5043 de fecha 2012/11/14. Vigencia 2012/10/23. Antes decía: Son atribuciones del Secretario General del Congreso:*
 
-I. Preparar los elementos necesarios para celebrar las sesiones del Congreso del Estado, en los términos previstos por esta Ley, vigilando además la entrega oportuna de los citatorios para las sesiones a los diputados;
+*I. Preparar los elementos necesarios para celebrar las sesiones del Congreso del Estado, en los términos previstos por esta Ley, vigilando además la entrega oportuna de los citatorios para las sesiones a los diputados;*
 
-II. Prestar servicios de asistencia técnica a la Presidencia de la Mesa Directiva durante las sesiones y fuera de éstas, comprendiendo: comunicaciones y correspondencia, turnos y control de documentos; instrumentos de identificación y diligencias relacionadas con el fuero de los legisladores, el libro del registro biográfico de los integrantes de cada una de las legislaturas, protocolo, ceremonial, relaciones públicas, así como verificar en las sesiones el quórum de asistencia, cómputo y registro de las votaciones, información y estadística de las actividades que adopte el Pleno del Congreso del Estado, elaboración, registro y publicación de las actas de las sesiones y registro de leyes y resoluciones que se adopten por la Asamblea;
+*II. Prestar servicios de asistencia técnica a la Presidencia de la Mesa Directiva durante las sesiones y fuera de éstas, comprendiendo: comunicaciones y correspondencia, turnos y control de documentos; instrumentos de identificación y diligencias relacionadas con el fuero de los legisladores, el libro del registro biográfico de los integrantes de cada una de las legislaturas, protocolo, ceremonial, relaciones públicas, así como verificar en las sesiones el quórum de asistencia, cómputo y registro de las votaciones, información y estadística de las actividades que adopte el Pleno del Congreso del Estado, elaboración, registro y publicación de las actas de las sesiones y registro de leyes y resoluciones que se adopten por la Asamblea;*
 
-III. Cumplir con las atribuciones y el correcto funcionamiento de los servicios legislativos;
+*III. Cumplir con las atribuciones y el correcto funcionamiento de los servicios legislativos;*
 
-IV. Ejecutar y supervisar las políticas y lineamientos de los servicios legislativos, emitidos por la Junta Política y de Gobierno;
+*IV. Ejecutar y supervisar las políticas y lineamientos de los servicios legislativos, emitidos por la Junta Política y de Gobierno;*
 
-V. Imprimir, publicar y distribuir el semanario de los debates, la gaceta legislativa y los documentos que requieran su difusión y publicación por el Congreso del Estado;
+*V. Imprimir, publicar y distribuir el semanario de los debates, la gaceta legislativa y los documentos que requieran su difusión y publicación por el Congreso del Estado;*
 
-VI. Formular y presentar su programa operativo anual;
+*VI. Formular y presentar su programa operativo anual;*
 
-VII. Preparar y presentar los proyectos para cada sesión a la Conferencia para la Dirección y Programación de los Trabajos Legislativos, registrando las iniciativas de leyes o decretos, dando seguimiento al estado legislativo que guarden, distribuyendo al pleno los documentos sujetos a conocimiento;
+*VII. Preparar y presentar los proyectos para cada sesión a la Conferencia para la Dirección y Programación de los Trabajos Legislativos, registrando las iniciativas de leyes o decretos, dando seguimiento al estado legislativo que guarden, distribuyendo al pleno los documentos sujetos a conocimiento;*
 
-VIII. Proporcionar los servicios de archivo legislativo;
+*VIII. Proporcionar los servicios de archivo legislativo;*
 
-IX. Cumplir a solicitud de las comisiones, el requerimiento técnico que éstas le soliciten para la preparación y desarrollo de sus trabajos, registro y seguimiento de las iniciativas o minutas de ley o de decreto, distribución de los documentos sujetos a su conocimiento en coordinación con los secretarios técnicos de las mismas;
+*IX. Cumplir a solicitud de las comisiones, el requerimiento técnico que éstas le soliciten para la preparación y desarrollo de sus trabajos, registro y seguimiento de las iniciativas o minutas de ley o de decreto, distribución de los documentos sujetos a su conocimiento en coordinación con los secretarios técnicos de las mismas;*
 
-X. Proporcionar asesoría y asistencia jurídica, que comprende la atención de los asuntos legales del Congreso en sus aspectos consultivos, administrativos y contenciosos;
+*X. Proporcionar asesoría y asistencia jurídica, que comprende la atención de los asuntos legales del Congreso en sus aspectos consultivos, administrativos y contenciosos;*
 
-XI. Coordinar la unidad de información pública y verificar el cumplimiento a la Ley respectiva;
+*XI. Coordinar la unidad de información pública y verificar el cumplimiento a la Ley respectiva;*
 
-XII. Derogada;
+*XII. Derogada;*
 
-XIII.- Derogada;
+*XIII.- Derogada;*
 
-XIV. Derogada; y
+*XIV. Derogada; y*
 
-XV. Las demás que esta Ley, su Reglamento y el Pleno del Congreso del Estado le confieran.
+*XV. Las demás que esta Ley, su Reglamento y el Pleno del Congreso del Estado le confieran.*
 
 *REFORMA SIN VIGENCIA.- Reformado y derogadas las fracciones XIII, XIV y XV por Artículo Primero del Decreto No. 2 publicado en el Periódico oficial “Tierra y Libertad” No. 4743 de fecha 2009/09/16. Antes decía: Son atribuciones del Secretario del Congreso.*
 
-XII. Expedir, previa autorización del Presidente de la Mesa Directiva, las certificaciones que se soliciten;
+*XII. Expedir, previa autorización del Presidente de la Mesa Directiva, las certificaciones que se soliciten;*
 
-XIII. Remitir las normas al Poder Ejecutivo para su promulgación y publicación correspondiente;
+*XIII. Remitir las normas al Poder Ejecutivo para su promulgación y publicación correspondiente;*
 
-XIV.- Recibir las ratificaciones de escritos, denuncias y controversias que señalen las leyes como competencia del Congreso del Estado; y
+*XIV.- Recibir las ratificaciones de escritos, denuncias y controversias que señalen las leyes como competencia del Congreso del Estado; y*
 
 *REFORMA SIN VIGENCIA.- Se adiciona la fracción XIV recorriéndose la actual para pasar a ser XV del presente artículo por Artículo Primero del Decreto No. 1503, publicado en el Periódico Oficial “Tierra y Libertad” No. 4726 de fecha 2009/07/11.*
 
@@ -3381,7 +3388,7 @@ La Secretaría de Administración y Finanzas se coordinará con el Secretario de
 
 *REFORMA SIN VIGENCIA.- Reformado por Artículo Primero del Decreto No. 2 publicado en el Periódico oficial “Tierra y Libertad” No. 4743 de fecha 2009/09/16. Antes decía: La Secretaría de Administración y Finanzas, depende del Presidente de la Mesa Directiva y tiene a su cargo los servicios administrativos y de los fondos del presupuesto del Congreso del Estado.*
 
-El personal adscrito a las unidades administrativas de la Secretaría de Administración y Finanzas del Congreso, gozará de los derechos contenidos en los artículos 107 y 108 del presente ordenamiento, además de los que establezcan otros ordenamientos jurídicos.
+*El personal adscrito a las unidades administrativas de la Secretaría de Administración y Finanzas del Congreso, gozará de los derechos contenidos en los artículos 107 y 108 del presente ordenamiento, además de los que establezcan otros ordenamientos jurídicos.*
 
 *REFORMA SIN VIGENCIA.- Se adiciona el párrafo segundo del presente artículo por Artículo Primero del Decreto No. 1503, publicado en el Periódico Oficial “Tierra y Libertad” No. 4726 de fecha 2009/07/11.*
 
@@ -3451,35 +3458,35 @@ XVII. Las demás que la presente Ley y su Reglamento le confieran.
 
 *REFORMA VIGENTE.- Reformado por Decreto No.17 publicado en el Periódico Oficial “Tierra y Libertad” No. 5043 de fecha 2012/11/14. Vigencia 2012/10/23. Antes decía: Son atribuciones del Secretario de Administración y Finanzas:*
 
-I.- Elaborar y presentar a la Secretaría General del Congreso el anteproyecto de presupuesto de egresos del Congreso del Estado y coordinar las adquisiciones, servicios y suministros de los diversos órganos legislativos, directivos y administrativos del Congreso del Estado.
+*I.- Elaborar y presentar a la Secretaría General del Congreso el anteproyecto de presupuesto de egresos del Congreso del Estado y coordinar las adquisiciones, servicios y suministros de los diversos órganos legislativos, directivos y administrativos del Congreso del Estado.*
 
-II. Considerar en la elaboración del Programa Operativo Anual el trabajo de las comisiones y comités del Congreso del Estado;
+*II. Considerar en la elaboración del Programa Operativo Anual el trabajo de las comisiones y comités del Congreso del Estado;*
 
-III. Atender el desarrollo del personal administrativo y las relaciones laborales con los trabajadores del Congreso del Estado;
+*III. Atender el desarrollo del personal administrativo y las relaciones laborales con los trabajadores del Congreso del Estado;*
 
-IV. Mantener actualizados los sistemas administrativos que sirvan de base para la evaluación y control de los recursos humanos y financieros, definiendo los centros responsables de gasto, la apertura programática, presupuestal y los criterios de clasificación del gasto del Congreso del Estado;
+*IV. Mantener actualizados los sistemas administrativos que sirvan de base para la evaluación y control de los recursos humanos y financieros, definiendo los centros responsables de gasto, la apertura programática, presupuestal y los criterios de clasificación del gasto del Congreso del Estado;*
 
-V. Mantener actualizados los inventarios y resguardos de los bienes muebles e inmuebles propiedad del Congreso del Estado;
+*V. Mantener actualizados los inventarios y resguardos de los bienes muebles e inmuebles propiedad del Congreso del Estado;*
 
-VI. Dirigir los trabajos y supervisar su cumplimiento en los servicios administrativos y financieros, debiendo informar trimestralmente a la Presidencia de la Mesa Directiva de su programación y cumplimiento;
+*VI. Dirigir los trabajos y supervisar su cumplimiento en los servicios administrativos y financieros, debiendo informar trimestralmente a la Presidencia de la Mesa Directiva de su programación y cumplimiento;*
 
-VII. Prestar los servicios de recursos humanos, que comprenden: aspectos administrativos de contratación, promoción y evaluación permanente del personal, pago de nóminas, prestaciones sociales y expedientes laborales;
+*VII. Prestar los servicios de recursos humanos, que comprenden: aspectos administrativos de contratación, promoción y evaluación permanente del personal, pago de nóminas, prestaciones sociales y expedientes laborales;*
 
-VIII. Proporcionar los servicios de recursos materiales, que comprenden: inventario, provisión y control de bienes muebles, materiales de oficina, papelería y adquisiciones de recursos materiales;
+*VIII. Proporcionar los servicios de recursos materiales, que comprenden: inventario, provisión y control de bienes muebles, materiales de oficina, papelería y adquisiciones de recursos materiales;*
 
-IX. Proporcionar servicios médicos básicos de emergencia a diputados y personal, al interior del Congreso del Estado;
+*IX. Proporcionar servicios médicos básicos de emergencia a diputados y personal, al interior del Congreso del Estado;*
 
-X. Prestar los servicios generales que comprenden entre otras cosas: mantenimiento de bienes inmuebles, muebles, apoyo técnico para adquisiciones de bienes informáticos, instalación y mantenimiento del equipo de cómputo, asesoría y planificación informática y construcción, remodelación o reparación de bienes muebles e inmuebles;
+*X. Prestar los servicios generales que comprenden entre otras cosas: mantenimiento de bienes inmuebles, muebles, apoyo técnico para adquisiciones de bienes informáticos, instalación y mantenimiento del equipo de cómputo, asesoría y planificación informática y construcción, remodelación o reparación de bienes muebles e inmuebles;*
 
-XI. Proporcionar los servicios de tesorería que comprende: programación y presupuesto, control presupuestal, contabilidad y cuenta pública, finanzas y formulación de manuales de organización y procedimientos administrativos;
+*XI. Proporcionar los servicios de tesorería que comprende: programación y presupuesto, control presupuestal, contabilidad y cuenta pública, finanzas y formulación de manuales de organización y procedimientos administrativos;*
 
-XII. Proporcionar el auxilio operativo a los diputados para el buen desarrollo de sus trabajos;
+*XII. Proporcionar el auxilio operativo a los diputados para el buen desarrollo de sus trabajos;*
 
-XIII. Controlar los servicios de seguridad y protección que comprenden: vigilancia y cuidado de bienes muebles e inmuebles, seguridad y control de accesos, así como el personal que al efecto se requiera;
+*XIII. Controlar los servicios de seguridad y protección que comprenden: vigilancia y cuidado de bienes muebles e inmuebles, seguridad y control de accesos, así como el personal que al efecto se requiera;*
 
-XIV. Tendrá a su cargo el resguardo y el manejo de la agenda de eventos en las instalaciones del Congreso del Estado, así como la administración de los recursos humanos y materiales que sean necesarios para el funcionamiento de las mismas; y
+*XIV. Tendrá a su cargo el resguardo y el manejo de la agenda de eventos en las instalaciones del Congreso del Estado, así como la administración de los recursos humanos y materiales que sean necesarios para el funcionamiento de las mismas; y*
 
-XV. Las demás que la presente Ley y su Reglamento le confieran.
+*XV. Las demás que la presente Ley y su Reglamento le confieran.*
 
 *REFORMA SIN VIGENCIA.- Reformada la fracción I por Artículo Primero del Decreto No. 2 publicado en el Periódico oficial “Tierra y Libertad” No. 4743 de fecha 2009/09/16. Antes decía: I. Elaborar y presentar a la Junta Política y de Gobierno, el proyecto de presupuesto de egresos del Congreso del Estado y coordinar las adquisiciones, servicios y suministros de las diversas comisiones y dependencias del Congreso del Estado;*
 
@@ -3627,9 +3634,9 @@ XIII. Las demás que se deriven de esta Ley y las que el Reglamento le confieran
 
 *REFORMA VIGENTE.- Se reforma la fracción I por ARTÍCULO PRIMERO dispositivo del Decreto No. 491, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/07/10. Antes decía: Artículo 103.- Son atribuciones del Director del Instituto de Investigaciones Legislativas:*
 
-I. Realizar investigaciones documentales y de campo relacionadas con la materia legislativa;
+*I. Realizar investigaciones documentales y de campo relacionadas con la materia legislativa;*
 
-II. a la XIII. …
+*II. a la XIII. …*
 
 ###### Artículo 103 Bis.
 
@@ -3681,11 +3688,11 @@ La Unidad Técnica de Igualdad de Género del Congreso del Estado, es un órgano
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Adicionado por ARTÍCULO ÚNICO del Decreto No. 579, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/07/10. Antes decía: Artículo \*104.- Derogado*
+*REFORMA VIGENTE.- Adicionado por ARTÍCULO ÚNICO del Decreto No. 579, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/07/10. Antes decía: Artículo 104.- Derogado*
 
 *REFORMA VIGENTE.- Derogado por artículo Segundo del Decreto No. 7 publicado en el Periódico Oficial “Tierra y Libertad” No. 5037 de fecha 2012/10/24. Vigencia 2012/10/04. Antes decía: El Sistema Morelense de Radio y Televisión depende de la Junta Política y de Gobierno y es el órgano que a través de sus medios, difunde la actividad del Congreso de Estado, refleja la pluralidad de su integración y en sus emisiones promoverá la identidad de los morelenses, la educación cívica y difusión cultural.*
 
-Tendrá bajo su cargo la operación y administración de las estaciones de radio y televisión a cargo del Congreso del Estado, bajo la coordinación del Comité de Radio y Televisión.
+*Tendrá bajo su cargo la operación y administración de las estaciones de radio y televisión a cargo del Congreso del Estado, bajo la coordinación del Comité de Radio y Televisión.*
 
 *REFORMA SIN VIGENCIA.- Reformado el párrafo primero por Artículo Único del Decreto No. 357 publicado en el Periódico Oficial “Tierra y Libertad” No. 4804 de fecha 2010/05/12. Antes decía: La Dirección de Radio y Televisión depende de la Junta Política y de Gobierno y es el órgano que a través de sus medios, difunde la actividad del Congreso de Estado, refleja la pluralidad de su integración y en sus emisiones promoverá la identidad de los morelenses, la educación cívica y difusión cultural.*
 
@@ -3705,15 +3712,15 @@ Además, la Unidad Técnica de Igualdad de Género se integrará con dos persona
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Adicionado por ARTÍCULO ÚNICO del Decreto No. 579, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/07/10. Antes decía: Artículo \*105.- Derogado*
+*REFORMA VIGENTE.- Adicionado por ARTÍCULO ÚNICO del Decreto No. 579, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/07/10. Antes decía: Artículo 105.- Derogado*
 
 *REFORMA VIGENTE.- Derogado por artículo Segundo del Decreto No. 7 publicado en el Periódico Oficial “Tierra y Libertad” No. 5037 de fecha 2012/10/24. Vigencia 2012/10/04. Antes decía: Para ocupar el cargo de Director del Sistema Morelense de Radio y Televisión, se requiere:*
 
-I. Ser ciudadano mexicano en pleno goce de sus derechos políticos y civiles;
+*I. Ser ciudadano mexicano en pleno goce de sus derechos políticos y civiles;*
 
-II. No haber sido condenado en sentencia firme por delito intencional que amerite pena privativa de libertad; y
+*II. No haber sido condenado en sentencia firme por delito intencional que amerite pena privativa de libertad; y*
 
-III. Acreditar los conocimientos, experiencia y capacidad en el ámbito de la comunicación y contar con título y cédula a nivel licenciatura; con una antigüedad mínima de cinco años.
+*III. Acreditar los conocimientos, experiencia y capacidad en el ámbito de la comunicación y contar con título y cédula a nivel licenciatura; con una antigüedad mínima de cinco años.*
 
 *REFORMA SIN VIGENCIA.- Reformado el párrafo primero por Artículo Único del Decreto No. 357 publicado en el Periódico Oficial “Tierra y Libertad” No. 4804 de fecha 2010/05/12. Antes decía: Para ocupar el cargo de Director de Radio y Televisión, se requiere:*
 
@@ -3761,31 +3768,31 @@ XIX. Las demás que le señalen otras disposiciones legales o reglamentarias y s
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Adicionado por ARTÍCULO ÚNICO del Decreto No. 579, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/07/10. Antes decía: Artículo \*106.- Derogado*
+*REFORMA VIGENTE.- Adicionado por ARTÍCULO ÚNICO del Decreto No. 579, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/07/10. Antes decía: Artículo 106.- Derogado*
 
 *REFORMA VIGENTE.- Derogado por artículo Segundo del Decreto No. 7 publicado en el Periódico Oficial “Tierra y Libertad” No. 5037 de fecha 2012/10/24. Vigencia 2012/10/04. Antes decía:*
 
-Son atribuciones del Director del Sistema Morelense de Radio y Televisión las siguientes:
+*Son atribuciones del Director del Sistema Morelense de Radio y Televisión las siguientes:*
 
-I. Operar y administrar las estaciones de radio y televisión a cargo del Congreso del Estado;
+*I. Operar y administrar las estaciones de radio y televisión a cargo del Congreso del Estado;*
 
-II. Acordar con el Comité correspondiente los planes y programas de trabajo que se requieran;
+*II. Acordar con el Comité correspondiente los planes y programas de trabajo que se requieran;*
 
-III. Celebrar con la aprobación de la Presidencia de la Mesa Directiva y el comité correspondiente, los convenios de cooperación, coproducción e intercambio con las dependencias y entidades de la Federación, del Estado y de los municipios, instituciones electorales, culturales y de educación, para difundir programas y acciones que favorezcan el desarrollo democrático del Estado, así como los que se requieran con empresas de radio y de televisión nacionales y extranjeras en los términos de la Ley Federal de Radio y Televisión;
+*III. Celebrar con la aprobación de la Presidencia de la Mesa Directiva y el comité correspondiente, los convenios de cooperación, coproducción e intercambio con las dependencias y entidades de la Federación, del Estado y de los municipios, instituciones electorales, culturales y de educación, para difundir programas y acciones que favorezcan el desarrollo democrático del Estado, así como los que se requieran con empresas de radio y de televisión nacionales y extranjeras en los términos de la Ley Federal de Radio y Televisión;*
 
-IV. Promover la participación de los ciudadanos para que la programación del canal refleje la conformación social y política del Estado;
+*IV. Promover la participación de los ciudadanos para que la programación del canal refleje la conformación social y política del Estado;*
 
-V. Apoyar, como instrumento de divulgación, los programas y acciones del Comité de Planeación para el Desarrollo del Estado de Morelos;
+*V. Apoyar, como instrumento de divulgación, los programas y acciones del Comité de Planeación para el Desarrollo del Estado de Morelos;*
 
-VI. Celebrar por acuerdo de la Junta Política y de Gobierno y el comité respectivo, convenios con los sectores social y privado de la entidad para auspiciar la producción y transmisión de programas de radio y televisión que informen sobre la potencialidad económica de los distintos sectores de la población como forma de propiciar el desarrollo del Estado;
+*VI. Celebrar por acuerdo de la Junta Política y de Gobierno y el comité respectivo, convenios con los sectores social y privado de la entidad para auspiciar la producción y transmisión de programas de radio y televisión que informen sobre la potencialidad económica de los distintos sectores de la población como forma de propiciar el desarrollo del Estado;*
 
-VII. Promover de forma prioritaria la producción y transmisión de programas de radio y televisión que contribuyan a elevar el nivel de vida de la población del Estado;
+*VII. Promover de forma prioritaria la producción y transmisión de programas de radio y televisión que contribuyan a elevar el nivel de vida de la población del Estado;*
 
-VIII. Definir y establecer con acuerdo del comité respectivo, los criterios y políticas de los programas radiofónicos y de televisión que difunda el Congreso del Estado;
+*VIII. Definir y establecer con acuerdo del comité respectivo, los criterios y políticas de los programas radiofónicos y de televisión que difunda el Congreso del Estado;*
 
-IX. Elaborar y someter a la consideración del comité respectivo, su Reglamento; y
+*IX. Elaborar y someter a la consideración del comité respectivo, su Reglamento; y*
 
-X. Las demás que se deriven de la presente Ley, del Reglamento o de los acuerdos de la Junta Política y de Gobierno y así como del Comité de Radio y Televisión.
+*X. Las demás que se deriven de la presente Ley, del Reglamento o de los acuerdos de la Junta Política y de Gobierno y así como del Comité de Radio y Televisión.*
 
 *REFORMA SIN VIGENCIA.- Reformado el párrafo primero por Artículo Único del Decreto No. 357 publicado en el Periódico Oficial “Tierra y Libertad” No. 4804 de fecha 2010/05/12. Antes decía: Son atribuciones del Director de Radio y Televisión del Congreso del Estado las siguientes:*
 
@@ -3935,11 +3942,11 @@ El presidente del órgano político calificador deberá nombrar a un representan
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el primer párrafo del artículo 112 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 2367, publicado en el Periódico Oficial “Tierra y Libertad” número 6343 Segunda Sección, de fecha 2024/09/04. Vigencia: 2024/07/15. Antes decía: Artículo \*112.- El secretario de Servicios Legislativos, dará fe de los actos que realice el Órgano Político Calificador y fungirá como secretario técnico de dicho órgano. Asimismo, en todos los asuntos relacionados con este título, deberá estar presente el director jurídico del Congreso del Estado, quien podrá hacer uso de la palabra para asesorar y orientar a los integrantes del Órgano Político Calificador.*
+*REFORMA VIGENTE.- Se reforma el primer párrafo del artículo 112 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 2367, publicado en el Periódico Oficial “Tierra y Libertad” número 6343 Segunda Sección, de fecha 2024/09/04. Vigencia: 2024/07/15. Antes decía: Artículo 112.- El secretario de Servicios Legislativos, dará fe de los actos que realice el Órgano Político Calificador y fungirá como secretario técnico de dicho órgano. Asimismo, en todos los asuntos relacionados con este título, deberá estar presente el director jurídico del Congreso del Estado, quien podrá hacer uso de la palabra para asesorar y orientar a los integrantes del Órgano Político Calificador.*
 
-…
+*…*
 
-*REFORMA VIGENTE.- Se Reforma el Artículo 112, por ARTÍCULO PRIMERO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia: 2023/05/16 Antes decía: Artículo \*112.- El secretario técnico de la Junta Política y de Gobierno, dará fe de los actos que la misma realice. Asimismo, en todos los asuntos relacionados con este título, deberá estar presente el Director Jurídico del Congreso del Estado, quien podrá hacer uso de la palabra para asesorar y orientar a los integrantes de la Junta Política y de Gobierno.*
+*REFORMA VIGENTE.- Se Reforma el Artículo 112, por ARTÍCULO PRIMERO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia: 2023/05/16 Antes decía: Artículo 112.- El secretario técnico de la Junta Política y de Gobierno, dará fe de los actos que la misma realice. Asimismo, en todos los asuntos relacionados con este título, deberá estar presente el Director Jurídico del Congreso del Estado, quien podrá hacer uso de la palabra para asesorar y orientar a los integrantes de la Junta Política y de Gobierno.*
 
 *REFORMA VIGENTE.- Se adiciona el presente artículo por Artículo Primero del Decreto No. 1503, publicado en el Periódico Oficial “Tierra y Libertad” No. 4726 de fecha 2009/07/11.*
 
@@ -3957,9 +3964,9 @@ La Junta Política y de Gobierno emitirá una convocatoria pública a la socieda
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el artículo 113 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 2367, publicado en el Periódico Oficial “Tierra y Libertad” número 6343 Segunda Sección, de fecha 2024/09/04. Vigencia: 2024/07/15. Antes decía: Artículo \*113.- El Órgano Político Calificador emitirá una convocatoria pública a la sociedad, a efecto de recibir propuestas para la designación de magistraturas del Tribunal Superior de Justicia.*
+*REFORMA VIGENTE.- Se reforma el artículo 113 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 2367, publicado en el Periódico Oficial “Tierra y Libertad” número 6343 Segunda Sección, de fecha 2024/09/04. Vigencia: 2024/07/15. Antes decía: Artículo 113.- El Órgano Político Calificador emitirá una convocatoria pública a la sociedad, a efecto de recibir propuestas para la designación de magistraturas del Tribunal Superior de Justicia.*
 
-*REFORMA VIGENTE.- Se Reforma el Artículo 113, por ARTÍCULO PRIMERO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Antes decía: Artículo \*113.- La Junta Política y de Gobierno emitirá una convocatoria pública a la sociedad, a efecto de recibir propuestas para la designación de Magistrados Numerarios y/o Supernumerarios del Tribunal Superior de Justicia.*
+*REFORMA VIGENTE.- Se Reforma el Artículo 113, por ARTÍCULO PRIMERO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Antes decía: Artículo 113.- La Junta Política y de Gobierno emitirá una convocatoria pública a la sociedad, a efecto de recibir propuestas para la designación de Magistrados Numerarios y/o Supernumerarios del Tribunal Superior de Justicia.*
 
 *REFORMA VIGENTE.- Se adiciona el presente artículo por Artículo Primero del Decreto No. 1503, publicado en el Periódico Oficial “Tierra y Libertad” No. 4726 de fecha 2009/07/11.*
 
@@ -3969,7 +3976,7 @@ Derogado.
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se deroga el artículo 113 Bis del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 2367, publicado en el Periódico Oficial “Tierra y Libertad” número 6343 Segunda Sección, de fecha 2024/09/04. Vigencia: 2024/07/15. Antes decía: Artículo \*113 Bis.- Serán conducidos los trabajos del Órgano Político Calificador por el Presidente designado.*
+*REFORMA VIGENTE.- Se deroga el artículo 113 Bis del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 2367, publicado en el Periódico Oficial “Tierra y Libertad” número 6343 Segunda Sección, de fecha 2024/09/04. Vigencia: 2024/07/15. Antes decía: Artículo 113 Bis.- Serán conducidos los trabajos del Órgano Político Calificador por el Presidente designado.*
 
 *REFORMA VIGENTE.- Se Adiciona el Artículo 113 Bis, por ARTÍCULO PRIMERO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia 2023/05/16.*
 
@@ -3985,9 +3992,9 @@ El incumplimiento de dichos ordenamientos en cualquier etapa del procedimiento s
 
 *REFORMA VIGENTE.- Se adiciona un segundo párrafo al artículo 114 del presente ordenamiento, por ARTÍCULO CUARTO dispositivo del Decreto No. 2352, publicado en el Periódico Oficial “Tierra y Libertad” número 6343 Segunda Sección, de fecha 2024/09/04. Vigencia: 2024/09/05.*
 
-*REFORMA VIGENTE.- Se Reforma el primer párrafo del Artículo 114, por ARTÍCULO PRIMERO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia 2023/05/16. Antes decía: Artículo \*114.- Para ser designado Magistrado Numerario o Supernumerario del Tribunal Superior de Justicia, es necesario cumplir con los requisitos establecidos en la Constitución del Estado, esta Ley y la convocatoria que al efecto se expida.*
+*REFORMA VIGENTE.- Se Reforma el primer párrafo del Artículo 114, por ARTÍCULO PRIMERO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia 2023/05/16. Antes decía: Artículo 114.- Para ser designado Magistrado Numerario o Supernumerario del Tribunal Superior de Justicia, es necesario cumplir con los requisitos establecidos en la Constitución del Estado, esta Ley y la convocatoria que al efecto se expida.*
 
-…
+*…*
 
 *REFORMA VIGENTE.- Se adiciona el presente artículo por Artículo Primero del Decreto No. 1503, publicado en el Periódico Oficial “Tierra y Libertad” No. 4726 de fecha 2009/07/11.*
 
@@ -4005,15 +4012,15 @@ Los aspirantes que no acrediten los requisitos establecidos en una fase no pasar
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se Reforma el primer párrafo y la fracción II del Artículo 115, por ARTÍCULO PRIMERO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia 2023/05/16. Antes decía: Artículo \*115.- El procedimiento para la designación de Magistrados Numerarios y Supernumerarios del Tribunal Superior de Justicia se llevará a cabo en las siguientes fases:*
+*REFORMA VIGENTE.- Se Reforma el primer párrafo y la fracción II del Artículo 115, por ARTÍCULO PRIMERO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia 2023/05/16. Antes decía: Artículo 115.- El procedimiento para la designación de Magistrados Numerarios y Supernumerarios del Tribunal Superior de Justicia se llevará a cabo en las siguientes fases:*
 
-I.- …
+*I.- …*
 
-II.- Comparecencia personal de los aspirantes ante la Junta Política y de Gobierno.
+*II.- Comparecencia personal de los aspirantes ante la Junta Política y de Gobierno.*
 
-III.- …
+*III.- …*
 
-…
+*…*
 
 *REFORMA VIGENTE.- Se adiciona el presente artículo por Artículo Primero del Decreto No. 1503, publicado en el Periódico Oficial “Tierra y Libertad” No. 4726 de fecha 2009/07/11.*
 
@@ -4045,13 +4052,13 @@ En caso de que ninguno de los aspirantes propuestos reúna la votación requerid
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el segundo párrafo del artículo 117 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 2367, publicado en el Periódico Oficial “Tierra y Libertad” número 6343 Segunda Sección, de fecha 2024/09/04. Vigencia: 2024/07/15. Antes decía: Artículo \*117.- …*
+*REFORMA VIGENTE.- Se reforma el segundo párrafo del artículo 117 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 2367, publicado en el Periódico Oficial “Tierra y Libertad” número 6343 Segunda Sección, de fecha 2024/09/04. Vigencia: 2024/07/15. Antes decía: Artículo 117.- …*
 
-En caso de que ninguno de los aspirantes propuestos reúna la votación requerida, el dictamen se regresará al Órgano Político Calificador, a efecto de que en tres días hábiles presente uno nuevo.
+*En caso de que ninguno de los aspirantes propuestos reúna la votación requerida, el dictamen se regresará al Órgano Político Calificador, a efecto de que en tres días hábiles presente uno nuevo.*
 
-*REFORMA VIGENTE.- Se Reforma el Artículo 117, por ARTÍCULO PRIMERO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia: 2023/05/16. Antes decía: Artículo \*117.- En la sesión en que sea presentado al Pleno el dictamen con la propuesta de aspirantes, el Congreso designará por el voto de las dos terceras partes de sus integrantes, a los Magistrados Numerarios y/o Supernumerarios, en su caso, del Tribunal Superior de Justicia del Estado.*
+*REFORMA VIGENTE.- Se Reforma el Artículo 117, por ARTÍCULO PRIMERO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia: 2023/05/16. Antes decía: Artículo 117.- En la sesión en que sea presentado al Pleno el dictamen con la propuesta de aspirantes, el Congreso designará por el voto de las dos terceras partes de sus integrantes, a los Magistrados Numerarios y/o Supernumerarios, en su caso, del Tribunal Superior de Justicia del Estado.*
 
-En caso de que ninguno de los aspirantes propuestos reúna la votación requerida, el dictamen se regresará a la Junta Política y de Gobierno, a efecto de que en tres días hábiles presente uno nuevo.
+*En caso de que ninguno de los aspirantes propuestos reúna la votación requerida, el dictamen se regresará a la Junta Política y de Gobierno, a efecto de que en tres días hábiles presente uno nuevo.*
 
 *REFORMA VIGENTE.- Se adiciona el presente artículo por Artículo Primero del Decreto No. 1503, publicado en el Periódico Oficial “Tierra y Libertad” No. 4726 de fecha 2009/07/11.*
 
@@ -4059,7 +4066,7 @@ En caso de que ninguno de los aspirantes propuestos reúna la votación requerid
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se Reforma la denominación del CAPITULO III DEL TÍTULO DÉCIMO, por ARTÍCULO PRIMERO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia. 2023/05/16. Antes decía: \*CAPÍTULO III DEL PROCEDIMIENTO PARA LA DESIGNACIÓN DE MAGISTRADOS DEL TRIBUNAL SUPERIOR DE JUSTICIA DEL ESTADO*
+*REFORMA VIGENTE.- Se Reforma la denominación del CAPITULO III DEL TÍTULO DÉCIMO, por ARTÍCULO PRIMERO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia. 2023/05/16. Antes decía: CAPÍTULO III DEL PROCEDIMIENTO PARA LA DESIGNACIÓN DE MAGISTRADOS DEL TRIBUNAL SUPERIOR DE JUSTICIA DEL ESTADO*
 
 *REFORMA VIGENTE.- Se adiciona el presente Capítulo por Artículo Primero del Decreto No. 1503, publicado en el Periódico Oficial “Tierra y Libertad” No. 4726 de fecha 2009/07/11.*
 
@@ -4121,27 +4128,27 @@ VI.- Documentos que acrediten la preparación académica y experiencia laboral d
 
 *REFORMA VIGENTE.- Se reforma la fracción IV del artículo 118 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 2367, publicado en el Periódico Oficial “Tierra y Libertad” número 6343 Segunda Sección, de fecha 2024/09/04. Vigencia: 2024/07/15. Antes decía: Artículo 118.- …*
 
-I.- a la III.- …
+*I.- a la III.- …*
 
-IV.- Escrito en el que se autorice al Órgano Político Calificador para que en caso de ser necesario, lleve a cabo investigaciones para corroborar por los medios legales que juzgue convenientes, la información a que se refieren los numerales anteriores.
+*IV.- Escrito en el que se autorice al Órgano Político Calificador para que en caso de ser necesario, lleve a cabo investigaciones para corroborar por los medios legales que juzgue convenientes, la información a que se refieren los numerales anteriores.*
 
-V.- y VI.- …
+*V.- y VI.- …*
 
-*REFORMA VIGENTE.- Se Reforma el primer párrafo y las fracciones II, IV y V del Artículo 118, por ARTÍCULO PRIMERO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia. 2023/05/16. Antes decía: Artículo \*118.- Para la integración de los expedientes de los aspirantes a que se refiere la primera fase del procedimiento para la designación de Magistrados Numerarios y Supernumerarios del Tribunal Superior de Justicia, establecido en el artículo 115 de esta Ley, los aspirantes deberán reunir lo siguiente:*
+*REFORMA VIGENTE.- Se Reforma el primer párrafo y las fracciones II, IV y V del Artículo 118, por ARTÍCULO PRIMERO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia. 2023/05/16. Antes decía: Artículo 118.- Para la integración de los expedientes de los aspirantes a que se refiere la primera fase del procedimiento para la designación de Magistrados Numerarios y Supernumerarios del Tribunal Superior de Justicia, establecido en el artículo 115 de esta Ley, los aspirantes deberán reunir lo siguiente:*
 
-I.- …
+*I.- …*
 
-II.- Presentar la solicitud respectiva y el formato de registro debidamente llenado, en el horario y fecha que se señale en la convocatoria, así como entregar la documentación correspondiente y el currículum vitae por duplicado en el siguiente orden:
+*II.- Presentar la solicitud respectiva y el formato de registro debidamente llenado, en el horario y fecha que se señale en la convocatoria, así como entregar la documentación correspondiente y el currículum vitae por duplicado en el siguiente orden:*
 
-…
+*…*
 
-III.- …
+*III.- …*
 
-IV.- Escrito en el que se autorice a la Junta Política y de Gobierno para que en caso de ser necesario, lleve a cabo investigaciones para corroborar por los medios legales que juzgue convenientes, la información a que se refieren los numerales anteriores.
+*IV.- Escrito en el que se autorice a la Junta Política y de Gobierno para que en caso de ser necesario, lleve a cabo investigaciones para corroborar por los medios legales que juzgue convenientes, la información a que se refieren los numerales anteriores.*
 
-V.- Entrega de Ensayo científico jurídico por escrito y con respaldo electrónico en disco compacto en formato Word Windows XP o Vista.
+*V.- Entrega de Ensayo científico jurídico por escrito y con respaldo electrónico en disco compacto en formato Word Windows XP o Vista.*
 
-VI.- …
+*VI.- …*
 
 *REFORMA VIGENTE.- Reformado el inciso c) de la fracción III por artículo ÚNICO del Decreto No. 1756, publicado en el Periódico Oficial “Tierra y Libertad” No. 5236 de fecha 2014/11/12. Vigencia 2014/11/13. Antes decía: c) No haber ocupado el cargo de Secretario de Despacho del Poder Ejecutivo, Procurador General de Justicia o diputado local, durante el año previo al día de su designación.*
 
@@ -4153,9 +4160,9 @@ La Junta Política y de Gobierno formará un expediente de los aspirantes que ha
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el artículo 119 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 2367, publicado en el Periódico Oficial “Tierra y Libertad” número 6343 Segunda Sección, de fecha 2024/09/04. Vigencia: 2024/07/15. Antes decía: Artículo \*119.- El Órgano Político Calificador formará un expediente de los aspirantes que hayan acreditado los requisitos establecidos en el artículo anterior, procediendo a publicar la lista respectiva en la Gaceta Legislativa y el portal del Congreso, comunicándoles por este medio, así como vía correo electrónico a todos los aspirantes, si pasaron a la siguiente etapa de la convocatoria.*
+*REFORMA VIGENTE.- Se reforma el artículo 119 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 2367, publicado en el Periódico Oficial “Tierra y Libertad” número 6343 Segunda Sección, de fecha 2024/09/04. Vigencia: 2024/07/15. Antes decía: Artículo 119.- El Órgano Político Calificador formará un expediente de los aspirantes que hayan acreditado los requisitos establecidos en el artículo anterior, procediendo a publicar la lista respectiva en la Gaceta Legislativa y el portal del Congreso, comunicándoles por este medio, así como vía correo electrónico a todos los aspirantes, si pasaron a la siguiente etapa de la convocatoria.*
 
-*REFORMA VIGENTE.- Se Reforma el Artículo 119, por ARTÍCULO PRIMERO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia. 2023/05/16. Antes decía: Artículo \*119.- La Junta Política y de Gobierno formará un expediente por duplicado de los aspirantes que hayan acreditado los requisitos establecidos en el artículo anterior, procediendo a publicar la lista respectiva en la Gaceta Legislativa y el portal del Congreso, comunicándoles por este medio, así como vía correo electrónico a todos los aspirantes, si pasaron a la siguiente etapa de la convocatoria.*
+*REFORMA VIGENTE.- Se Reforma el Artículo 119, por ARTÍCULO PRIMERO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia. 2023/05/16. Antes decía: Artículo 119.- La Junta Política y de Gobierno formará un expediente por duplicado de los aspirantes que hayan acreditado los requisitos establecidos en el artículo anterior, procediendo a publicar la lista respectiva en la Gaceta Legislativa y el portal del Congreso, comunicándoles por este medio, así como vía correo electrónico a todos los aspirantes, si pasaron a la siguiente etapa de la convocatoria.*
 
 *REFORMA VIGENTE.- Se adiciona el presente artículo por Artículo Primero del Decreto No. 1503, publicado en el Periódico Oficial “Tierra y Libertad” No. 4726 de fecha 2009/07/11.*
 
@@ -4195,17 +4202,17 @@ VIII.- La Junta Política y de Gobierno al cierre de la convocatoria, calificar�
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma la fracción VIII del artículo 120 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 2367, publicado en el Periódico Oficial “Tierra y Libertad” número 6343 Segunda Sección, de fecha 2024/09/04. Vigencia: 2024/07/15. Antes decía: Artículo \*120.- …*
+*REFORMA VIGENTE.- Se reforma la fracción VIII del artículo 120 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 2367, publicado en el Periódico Oficial “Tierra y Libertad” número 6343 Segunda Sección, de fecha 2024/09/04. Vigencia: 2024/07/15. Antes decía: Artículo 120.- …*
 
-I.- a la VII.- …
+*I.- a la VII.- …*
 
-VIII.- El Órgano Político Calificador al cierre de la convocatoria, calificará la originalidad, calidad e integridad del ensayo, y podrá investigar las fuentes utilizadas y en su caso requerir la presentación de las fuentes utilizadas a los sustentantes, procediendo a desechar los trabajos que presenten irregularidades o no cumplan con las disposiciones que marca la Constitución, la ley o la convocatoria. Su decisión será inapelable.
+*VIII.- El Órgano Político Calificador al cierre de la convocatoria, calificará la originalidad, calidad e integridad del ensayo, y podrá investigar las fuentes utilizadas y en su caso requerir la presentación de las fuentes utilizadas a los sustentantes, procediendo a desechar los trabajos que presenten irregularidades o no cumplan con las disposiciones que marca la Constitución, la ley o la convocatoria. Su decisión será inapelable.*
 
-*REFORMA VIGENTE.- Se Reforma la fracción VIII del Artículo 120, por ARTÍCULO PRIMERO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia. 2023/05/16. Antes decía: Artículo \*120.- …*
+*REFORMA VIGENTE.- Se Reforma la fracción VIII del Artículo 120, por ARTÍCULO PRIMERO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia. 2023/05/16. Antes decía: Artículo 120.- …*
 
-I.- a la VII. …
+*I.- a la VII. …*
 
-VIII.- La Junta Política y de Gobierno al cierre de la convocatoria, calificará la originalidad, calidad e integridad del ensayo, y podrá investigar las fuentes utilizadas y en su caso requerir la presentación de las fuentes utilizadas a los sustentantes, procediendo a desechar los trabajos que presenten irregularidades o no cumplan con las disposiciones que marca la Constitución, la Ley o la convocatoria. Su decisión será inapelable.
+*VIII.- La Junta Política y de Gobierno al cierre de la convocatoria, calificará la originalidad, calidad e integridad del ensayo, y podrá investigar las fuentes utilizadas y en su caso requerir la presentación de las fuentes utilizadas a los sustentantes, procediendo a desechar los trabajos que presenten irregularidades o no cumplan con las disposiciones que marca la Constitución, la Ley o la convocatoria. Su decisión será inapelable.*
 
 *NOTAS:*
 
@@ -4219,13 +4226,13 @@ En la referida publicación se convocará a los aspirantes acreditados a sesión
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el artículo 121 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 2367, publicado en el Periódico Oficial “Tierra y Libertad” número 6343 Segunda Sección, de fecha 2024/09/04. Vigencia: 2024/07/15. Antes decía: Artículo \*121.- Una vez realizada la calificación de los ensayos científicos, el Órgano Político Calificador publicará la lista de los aspirantes que acreditaron esta fase, en la Gaceta Legislativa y el portal de Internet del Congreso, la cual tendrá efectos de notificación a los interesados. Asimismo, les comunicará vía correo electrónico a todos los aspirantes si pasaron a la siguiente etapa de la convocatoria.*
+*REFORMA VIGENTE.- Se reforma el artículo 121 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 2367, publicado en el Periódico Oficial “Tierra y Libertad” número 6343 Segunda Sección, de fecha 2024/09/04. Vigencia: 2024/07/15. Antes decía: Artículo 121.- Una vez realizada la calificación de los ensayos científicos, el Órgano Político Calificador publicará la lista de los aspirantes que acreditaron esta fase, en la Gaceta Legislativa y el portal de Internet del Congreso, la cual tendrá efectos de notificación a los interesados. Asimismo, les comunicará vía correo electrónico a todos los aspirantes si pasaron a la siguiente etapa de la convocatoria.*
 
-En la referida publicación se convocará a los aspirantes acreditados a sesión del Órgano Político Calificador, en la que comparecerán, en estricto orden alfabético, para entrevistarse en un tiempo máximo de diez minutos con los integrantes del órgano, mismos que podrán hacer preguntas sobre su ensayo científico, el ejercicio profesional y el perfil del aspirante o aquellos temas que consideren pertinentes respecto al cargo que aspira y a las constancias que obren en el expediente.
+*En la referida publicación se convocará a los aspirantes acreditados a sesión del Órgano Político Calificador, en la que comparecerán, en estricto orden alfabético, para entrevistarse en un tiempo máximo de diez minutos con los integrantes del órgano, mismos que podrán hacer preguntas sobre su ensayo científico, el ejercicio profesional y el perfil del aspirante o aquellos temas que consideren pertinentes respecto al cargo que aspira y a las constancias que obren en el expediente.*
 
-*REFORMA VIGENTE.- Se Reforma el Artículo 121, por ARTÍCULO PRIMERO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia. 2023/05/16. Antes decía: Artículo \*121.- Una vez realizada la calificación de los ensayos científicos, la Junta Política y de Gobierno publicará la lista de los aspirantes que acreditaron esta fase, en la Gaceta Legislativa y el portal de Internet del Congreso, la cual tendrá efectos de notificación a los interesados. Asimismo, les comunicará vía correo electrónico a todos los aspirantes si pasaron a la siguiente etapa de la convocatoria.*
+*REFORMA VIGENTE.- Se Reforma el Artículo 121, por ARTÍCULO PRIMERO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia. 2023/05/16. Antes decía: Artículo 121.- Una vez realizada la calificación de los ensayos científicos, la Junta Política y de Gobierno publicará la lista de los aspirantes que acreditaron esta fase, en la Gaceta Legislativa y el portal de Internet del Congreso, la cual tendrá efectos de notificación a los interesados. Asimismo, les comunicará vía correo electrónico a todos los aspirantes si pasaron a la siguiente etapa de la convocatoria.*
 
-En la referida publicación se convocará a los aspirantes acreditados a sesión de la Junta Política y de Gobierno, en la que comparecerán, en estricto orden alfabético, para entrevistarse en un tiempo máximo de diez minutos con los integrantes del órgano de gobierno, mismos que podrán hacer preguntas sobre su ensayo científico, el ejercicio profesional y el perfil del aspirante o aquellos temas que consideren pertinentes respecto al cargo que aspira y a las constancias que obren en el expediente.
+*En la referida publicación se convocará a los aspirantes acreditados a sesión de la Junta Política y de Gobierno, en la que comparecerán, en estricto orden alfabético, para entrevistarse en un tiempo máximo de diez minutos con los integrantes del órgano de gobierno, mismos que podrán hacer preguntas sobre su ensayo científico, el ejercicio profesional y el perfil del aspirante o aquellos temas que consideren pertinentes respecto al cargo que aspira y a las constancias que obren en el expediente.*
 
 *REFORMA VIGENTE.- Se adiciona el presente artículo por Artículo Primero del Decreto No. 1503, publicado en el Periódico Oficial “Tierra y Libertad” No. 4726 de fecha 2009/07/11.*
 
@@ -4235,9 +4242,9 @@ Concluida la etapa anterior, la Junta Política y de Gobierno analizará y calif
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el artículo 122 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 2367, publicado en el Periódico Oficial “Tierra y Libertad” número 6343 Segunda Sección, de fecha 2024/09/04. Vigencia: 2024/07/15. Antes decía: Artículo \*122.- Concluida la etapa anterior, el Órgano Político Calificador analizará y calificará todos los elementos que contengan los expedientes de los aspirantes que hayan acreditado las dos primeras fases, con base en lo establecido en el artículo 116 de la Ley Orgánica para el Congreso del Estado.*
+*REFORMA VIGENTE.- Se reforma el artículo 122 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 2367, publicado en el Periódico Oficial “Tierra y Libertad” número 6343 Segunda Sección, de fecha 2024/09/04. Vigencia: 2024/07/15. Antes decía: Artículo 122.- Concluida la etapa anterior, el Órgano Político Calificador analizará y calificará todos los elementos que contengan los expedientes de los aspirantes que hayan acreditado las dos primeras fases, con base en lo establecido en el artículo 116 de la Ley Orgánica para el Congreso del Estado.*
 
-*REFORMA VIGENTE.- Se Reforma el Artículo 122, por ARTÍCULO PRIMERO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia. 2023/05/16. Antes decía: Artículo \*122.- Concluida la etapa anterior, la Junta Política y de Gobierno analizará y calificará todos los elementos que contengan los expedientes de los aspirantes que hayan acreditado las dos primeras fases, con base en lo establecido en el artículo 116 de la Ley Orgánica para el Congreso del Estado.*
+*REFORMA VIGENTE.- Se Reforma el Artículo 122, por ARTÍCULO PRIMERO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia. 2023/05/16. Antes decía: Artículo 122.- Concluida la etapa anterior, la Junta Política y de Gobierno analizará y calificará todos los elementos que contengan los expedientes de los aspirantes que hayan acreditado las dos primeras fases, con base en lo establecido en el artículo 116 de la Ley Orgánica para el Congreso del Estado.*
 
 *REFORMA VIGENTE.- Se adiciona el presente artículo por Artículo Primero del Decreto No. 1503, publicado en el Periódico Oficial “Tierra y Libertad” No. 4726 de fecha 2009/07/11.*
 
@@ -4247,11 +4254,11 @@ La Junta Política y de Gobierno, reunida en sesión, por consenso o en su caso 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el artículo 123 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 2367, publicado en el Periódico Oficial “Tierra y Libertad” número 6343 Segunda Sección, de fecha 2024/09/04. Vigencia: 2024/07/15. Antes decía: Artículo \*123.- El Órgano Político Calificador, reunida en sesión, por consenso o en su caso por mayoría simple de sus integrantes, seleccionará a los aspirantes que considere son los más idóneos para ser designados magistradas o magistrados del Tribunal Superior de Justicia, los cuales propondrá en el dictamen correspondiente, al Pleno del Congreso.*
+*REFORMA VIGENTE.- Se reforma el artículo 123 del presente ordenamiento, por ARTÍCULO ÚNICO del Decreto No. 2367, publicado en el Periódico Oficial “Tierra y Libertad” número 6343 Segunda Sección, de fecha 2024/09/04. Vigencia: 2024/07/15. Antes decía: Artículo 123.- El Órgano Político Calificador, reunida en sesión, por consenso o en su caso por mayoría simple de sus integrantes, seleccionará a los aspirantes que considere son los más idóneos para ser designados magistradas o magistrados del Tribunal Superior de Justicia, los cuales propondrá en el dictamen correspondiente, al Pleno del Congreso.*
 
-Una vez que las designaciones de Magistradas o Magistrados por el Pleno del Congreso, hayan quedado firmes se darán por concluidos los trabajos del Órgano Político Calificador.
+*Una vez que las designaciones de Magistradas o Magistrados por el Pleno del Congreso, hayan quedado firmes se darán por concluidos los trabajos del Órgano Político Calificador.*
 
-*REFORMA VIGENTE.- Se Reforma el primer párrafo y se Adiciona un segundo párrafo del Artículo 123, por ARTÍCULO PRIMERO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia. 2023/05/16. Antes decía: Artículo \*123.- La Junta Política y de Gobierno, reunida en sesión, por consenso o en su caso por mayoría calificada mediante el sistema de voto ponderado de los coordinadores de los grupos parlamentarios, seleccionará a los aspirantes que considere son los más idóneos para ser designados Magistrados del Tribunal Superior de Justicia, los cuales propondrá en el dictamen correspondiente, al Pleno del Congreso.*
+*REFORMA VIGENTE.- Se Reforma el primer párrafo y se Adiciona un segundo párrafo del Artículo 123, por ARTÍCULO PRIMERO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia. 2023/05/16. Antes decía: Artículo 123.- La Junta Política y de Gobierno, reunida en sesión, por consenso o en su caso por mayoría calificada mediante el sistema de voto ponderado de los coordinadores de los grupos parlamentarios, seleccionará a los aspirantes que considere son los más idóneos para ser designados Magistrados del Tribunal Superior de Justicia, los cuales propondrá en el dictamen correspondiente, al Pleno del Congreso.*
 
 *REFORMA VIGENTE.- Se adiciona el presente artículo por Artículo Primero del Decreto No. 1503, publicado en el Periódico Oficial “Tierra y Libertad” No. 4726 de fecha 2009/07/11.*
 
@@ -4261,11 +4268,11 @@ Derogado.
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se Deroga el Artículo 124, por ARTÍCULO SEGUNDO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia. 2023/05/16. Antes decía: Artículo \*124.- La designación de Magistrados Interinos, procederá para cubrir las ausencias temporales o definitivas de los Magistrados Numerarios del Tribunal Superior de Justicia del Estado de Morelos, en los términos previstos en la fracción XXXVII, del artículo 40, de la Constitución Local.*
+*REFORMA VIGENTE.- Se Deroga el Artículo 124, por ARTÍCULO SEGUNDO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia. 2023/05/16. Antes decía: Artículo 124.- La designación de Magistrados Interinos, procederá para cubrir las ausencias temporales o definitivas de los Magistrados Numerarios del Tribunal Superior de Justicia del Estado de Morelos, en los términos previstos en la fracción XXXVII, del artículo 40, de la Constitución Local.*
 
-En el caso de que la ausencia sea temporal, durarán en su cargo el tiempo que dure la licencia.
+*En el caso de que la ausencia sea temporal, durarán en su cargo el tiempo que dure la licencia.*
 
-En tratándose de ausencias definitivas, durarán en su cargo hasta en tanto el Congreso del Estado de Morelos, haga la designación de los Magistrados Numerarios respectivos y éstos entren en funciones.
+*En tratándose de ausencias definitivas, durarán en su cargo hasta en tanto el Congreso del Estado de Morelos, haga la designación de los Magistrados Numerarios respectivos y éstos entren en funciones.*
 
 *REFORMA SIN VIGENCIA. - Adicionado por artículo Primero del Decreto No. 1371, publicado en el Periódico Oficial “Tierra y Libertad” No. 5187 de fecha 2014/05/21. Vigencia 2014/05/22.*
 
@@ -4275,13 +4282,13 @@ Derogado.
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se Deroga el Artículo 125, por ARTÍCULO SEGUNDO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia. 2023/05/16. Antes decía: Artículo \*125.- El procedimiento para la designación de Magistrados Interinos, será el siguiente:*
+*REFORMA VIGENTE.- Se Deroga el Artículo 125, por ARTÍCULO SEGUNDO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia. 2023/05/16. Antes decía: Artículo 125.- El procedimiento para la designación de Magistrados Interinos, será el siguiente:*
 
-I.- Convocatoria e integración de expedientes. En esta fase la Junta Política y de Gobierno, publicará una convocatoria pública, a efecto de recibir propuestas para la designación respectiva.
+*I.- Convocatoria e integración de expedientes. En esta fase la Junta Política y de Gobierno, publicará una convocatoria pública, a efecto de recibir propuestas para la designación respectiva.*
 
-II.- Por tratarse de una designación con carácter de interino y con la finalidad de que no se vean afectadas las labores cotidianas del Tribunal Superior de Justicia, se procurará que la convocatoria contemple plazos abreviados.
+*II.- Por tratarse de una designación con carácter de interino y con la finalidad de que no se vean afectadas las labores cotidianas del Tribunal Superior de Justicia, se procurará que la convocatoria contemple plazos abreviados.*
 
-III.- Dictamen con Lista de Aspirantes a Magistrados para aprobación del Pleno del Congreso.
+*III.- Dictamen con Lista de Aspirantes a Magistrados para aprobación del Pleno del Congreso.*
 
 *REFORMA SIN VIGENCIA. - Adicionado por artículo Primero del Decreto No. 1371, publicado en el Periódico Oficial “Tierra y Libertad” No. 5187 de fecha 2014/05/21. Vigencia 2014/05/22.*
 
@@ -4291,21 +4298,21 @@ Derogado.
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se Deroga el Artículo 126, por ARTÍCULO SEGUNDO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia. 2023/05/16. Antes decía: Artículo \*126.- Para la integración de los expedientes de los aspirantes a que se refiere la primera fase del procedimiento a que hace mención el artículo que antecede, los aspirantes deberán reunir lo siguiente:*
+*REFORMA VIGENTE.- Se Deroga el Artículo 126, por ARTÍCULO SEGUNDO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia. 2023/05/16. Antes decía: Artículo 126.- Para la integración de los expedientes de los aspirantes a que se refiere la primera fase del procedimiento a que hace mención el artículo que antecede, los aspirantes deberán reunir lo siguiente:*
 
-I.- Cumplir con los requisitos establecidos en los artículos 89 y 90, de la Constitución del Estado y esta Ley, así como los que señale la convocatoria respectiva;
+*I.- Cumplir con los requisitos establecidos en los artículos 89 y 90, de la Constitución del Estado y esta Ley, así como los que señale la convocatoria respectiva;*
 
-II.- Presentar la solicitud respectiva y el formato de registro debidamente llenado, en el horario y fecha que se señale en la convocatoria, así como entregar la documentación correspondiente y el currículum vitae;
+*II.- Presentar la solicitud respectiva y el formato de registro debidamente llenado, en el horario y fecha que se señale en la convocatoria, así como entregar la documentación correspondiente y el currículum vitae;*
 
-III.- Escrito firmado y con huella dactilar en el que se manifieste bajo protesta de decir verdad:
+*III.- Escrito firmado y con huella dactilar en el que se manifieste bajo protesta de decir verdad:*
 
-a) No haber sido condenado por delito que amerite pena corporal;
+*a) No haber sido condenado por delito que amerite pena corporal;*
 
-b) Haber residido en el Estado durante los diez años inmediatos anteriores a la publicación de la convocatoria respectiva, con excepción de lo señalado en el artículo 90, fracción II, de la Constitución del Estado;
+*b) Haber residido en el Estado durante los diez años inmediatos anteriores a la publicación de la convocatoria respectiva, con excepción de lo señalado en el artículo 90, fracción II, de la Constitución del Estado;*
 
-c) No haber ocupado el cargo de Secretario de Despacho del Poder Ejecutivo, Fiscal General o Diputado local, durante el año previo al día de su designación.
+*c) No haber ocupado el cargo de Secretario de Despacho del Poder Ejecutivo, Fiscal General o Diputado local, durante el año previo al día de su designación.*
 
-IV.- Los documentos que acrediten la preparación académica y experiencia laboral del aspirante.
+*IV.- Los documentos que acrediten la preparación académica y experiencia laboral del aspirante.*
 
 *REFORMA SIN VIGENTE. - Adicionado por artículo Primero del Decreto No. 1371, publicado en el Periódico Oficial “Tierra y Libertad” No. 5187 de fecha 2014/05/21. Vigencia 2014/05/22.*
 
@@ -4315,11 +4322,11 @@ Derogado.
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se Deroga el Artículo 127, por ARTÍCULO SEGUNDO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia. 2023/05/16. Antes decía: Artículo \*127.- La Junta Política y de Gobierno, formará un expediente por cada uno de los aspirantes que hayan acreditado los requisitos establecidos en el artículo anterior y procederá a emitir el Dictamen respectivo, comunicando en todo caso, a los aspirantes que pasaron a la segunda etapa, dicha determinación mediante lista que se fijará en las oficinas de dicho cuerpo colegiado.*
+*REFORMA VIGENTE.- Se Deroga el Artículo 127, por ARTÍCULO SEGUNDO del Decreto No. 1019, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha 2023/06/21. Vigencia. 2023/05/16. Antes decía: Artículo 127.- La Junta Política y de Gobierno, formará un expediente por cada uno de los aspirantes que hayan acreditado los requisitos establecidos en el artículo anterior y procederá a emitir el Dictamen respectivo, comunicando en todo caso, a los aspirantes que pasaron a la segunda etapa, dicha determinación mediante lista que se fijará en las oficinas de dicho cuerpo colegiado.*
 
-La Junta Política y de Gobierno seleccionará a los aspirantes que considere son los más idóneos para ser designados en el cargo de Magistrado Interino, los cuales propondrá en el Dictamen correspondiente al Pleno del Congreso.
+*La Junta Política y de Gobierno seleccionará a los aspirantes que considere son los más idóneos para ser designados en el cargo de Magistrado Interino, los cuales propondrá en el Dictamen correspondiente al Pleno del Congreso.*
 
-La votación requerida para ser designado como Magistrado Interino, será la contemplada en la fracción XXXVII, del artículo 40, de la Constitución Local.
+*La votación requerida para ser designado como Magistrado Interino, será la contemplada en la fracción XXXVII, del artículo 40, de la Constitución Local.*
 
 *REFORMA VIGENTE. - Adicionado por artículo Primero del Decreto No. 1371, publicado en el Periódico Oficial “Tierra y Libertad” No. 5187 de fecha 2014/05/21. Vigencia 2014/05/22.*
 
@@ -5213,7 +5220,7 @@ POEM No. 6147 de fecha 2022/12/07
 
 PRIMERA. Remítase el presente decreto al titular del Poder Ejecutivo del Estado, para los efectos de lo dispuesto por los artículos 44, 47 y 70, fracción XVII, inciso a) de la Constitución Política del Estado Libre y Soberano de Morelos.
 
-SEGUNDA. El presente decreto iniciará su vigencia a partir de la aprobación por el pleno del Congreso del Estado de Morelos.
+SEGUNDA. El presente decreto iniciará su vigencia a partir de la aprobación por el pleno del Congreso del Estado de Morelos.
 
 TERCERA. Se derogan todas las disposiciones de igual o menor rango jerárquico que se opongan a la presente reforma.
 
@@ -5379,7 +5386,7 @@ POEM No. 6364, de fecha 2024/11/06
 
 PRIMERA. Remítase el presente decreto al Titular del Poder Ejecutivo del Estado para su publicación en el Periódico Oficial “Tierra y Libertad”, órgano de difusión del Gobierno del Estado de Morelos.
 
-SEGUNDA. El presente Decreto entrará en vigor al momento de su aprobación por el Pleno del Congreso del Estado, en términos de lo establecido por el segundo párrafo del artículo 38 de la Constitución Política del Estado Libre y Soberano de Morelos.
+SEGUNDA. El presente Decreto entrará en vigor al momento de su aprobación por el Pleno del Congreso del Estado, en términos de lo establecido por el segundo párrafo del artículo 38 de la Constitución Política del Estado Libre y Soberano de Morelos.
 
 TERCERA. Las Secretarías a que se refiere el presente Decreto contarán con un plazo de 30 días naturales para someter a la consideración y, en su caso, aprobación, los manuales de operación de cada una de las unidades administrativas que las integran; así como remitir a la Comisión de Reglamentos, Investigación, Prácticas y Relaciones Parlamentarias el proyecto de armonización al Reglamento para el Congreso del Estado de Morelos, para, en su momento, ser presentada la iniciativa respectiva.
 

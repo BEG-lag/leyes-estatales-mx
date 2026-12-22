@@ -3,13 +3,13 @@ title: Reglamento de las Condiciones Generales de Trabajo
 slug: tamaulipas_reglamento_de_las_condiciones_generales_de_trabajo
 kind: reglamento
 jurisdiction: Tamaulipas
-last_reform: '2003-09-04'
 articles: 192
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Reglamentos/Reglamento%20de%20las%20Condiciones%20Generales%20de%20Trabajo.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2003-09-04'
 ---
 
 # Reglamento de las Condiciones Generales de Trabajo

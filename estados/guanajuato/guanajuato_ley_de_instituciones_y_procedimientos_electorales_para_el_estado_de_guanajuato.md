@@ -4,12 +4,13 @@ slug: guanajuato_ley_de_instituciones_y_procedimientos_electorales_para_el_estad
 kind: ley
 jurisdiction: Guanajuato
 last_reform: '2026-05-29'
-articles: 555
+articles: 559
 source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3720/LIPEEG_REF29Mayo2026.doc
 publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-05-29'
 ---
 
 # Ley de Instituciones y Procedimientos Electorales para el Estado de Guanajuato
@@ -6830,7 +6831,9 @@ Las pruebas diversas a las documentales deberán anunciarse y ofrecerse en la de
 
 *ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
-Artículo 426 Cuaterdecies. En el escrito a través del cual el particular tercero interesado se apersone en juicio, deberá precisar si desea que el juicio se continúe substanciando en línea y señalar en tal caso, su buzón electrónico previamente avalado por el Tribunal Estatal Electoral.
+###### Artículo 426 Cuaterdecies.
+
+En el escrito a través del cual el particular tercero interesado se apersone en juicio, deberá precisar si desea que el juicio se continúe substanciando en línea y señalar en tal caso, su buzón electrónico previamente avalado por el Tribunal Estatal Electoral.
 
 Si el particular tercero interesado expresamente se opone a la modalidad del juicio en línea, el Tribunal Estatal Electoral procederá a la digitalización de la promoción y los anexos que presente, los integrará al expediente electrónico, continuará con la substanciación del juicio en línea respecto del resto de las partes, y a su vez, ordenará la impresión y certificación de las constancias de las actuaciones y documentación electrónica que corresponda, para la conformación en la vía tradicional del expediente del particular tercero interesado.
 
@@ -6842,19 +6845,25 @@ Las notificaciones que se practiquen dentro del juicio en línea se efectuarán 
 
 *ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
-Artículo 426 Sexiesdecies. Para los efectos del juicio en línea son hábiles las 24 horas de los días hábiles del Tribunal Estatal Electoral y en los términos previstos en el artículo 357 de esta Ley.
+###### Artículo 426 Sexiesdecies.
+
+Para los efectos del juicio en línea son hábiles las 24 horas de los días hábiles del Tribunal Estatal Electoral y en los términos previstos en el artículo 357 de esta Ley.
 
 Las promociones se considerarán, salvo prueba en contrario, presentadas el día y hora que conste en el recibo electrónico que emitan los medios electrónicos del Tribunal Estatal Electoral, en el lugar en donde el promovente tenga su domicilio y, por recibidas, en el lugar de la sede del Tribunal Estatal Electoral. Fuera del proceso electoral y tratándose de un día inhábil se tendrán por presentadas el día hábil siguiente.
 
 *ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
-Artículo 426 Septedecies. Para la presentación y trámite de los medios de impugnación que resulten procedentes y que estén previstos en la Ley General del Sistema de Medios de Impugnación en Materia Electoral, no serán aplicables las disposiciones del juicio en línea, debiendo tramitarse en los términos establecidos en el capítulo VIII de la Ley General referida.
+###### Artículo 426 Septedecies.
+
+Para la presentación y trámite de los medios de impugnación que resulten procedentes y que estén previstos en la Ley General del Sistema de Medios de Impugnación en Materia Electoral, no serán aplicables las disposiciones del juicio en línea, debiendo tramitarse en los términos establecidos en el capítulo VIII de la Ley General referida.
 
 En aquellos casos en que así lo solicite la autoridad jurisdiccional federal en materia electoral, se podrá remitir la información a través de medios electrónicos.
 
 *ADICIONADO, P.O. 29 DE MAYO DE 2020*
 
-Artículo 426 Octodecies. Cuando por caso fortuito, fuerza mayor o por fallas técnicas se interrumpa el funcionamiento de los medios electrónicos del Tribunal Estatal Electoral, haciendo imposible el cumplimiento de los plazos establecidos en la Ley, las partes deberán dar aviso en la misma promoción sujeta a término, quien pedirá un reporte al área tecnológica del Tribunal Estatal Electoral que opere los medios electrónicos sobre la existencia de la interrupción del servicio.
+###### Artículo 426 Octodecies.
+
+Cuando por caso fortuito, fuerza mayor o por fallas técnicas se interrumpa el funcionamiento de los medios electrónicos del Tribunal Estatal Electoral, haciendo imposible el cumplimiento de los plazos establecidos en la Ley, las partes deberán dar aviso en la misma promoción sujeta a término, quien pedirá un reporte al área tecnológica del Tribunal Estatal Electoral que opere los medios electrónicos sobre la existencia de la interrupción del servicio.
 
 El reporte que determine que existió interrupción en los medios electrónicos, deberá señalar la causa y el tiempo de dicha interrupción, indicando la fecha y hora de inicio y término de la misma. Los plazos se suspenderán, únicamente, el tiempo que dure la interrupción del sistema. Para tal efecto, la ponencia hará constar esta situación mediante acuerdo en el expediente electrónico y, considerando el tiempo de la interrupción, realizará el cómputo correspondiente, para determinar si hubo o no incumplimiento de los plazos legales. No obstante, las partes podrán presentar sus promociones como si se tratara de un juicio en vía tradicional, mismas que se deberán digitalizar y agregarse al expediente electrónico, sin perjuicio de lo señalado en el artículo 357 de esta Ley, durante el proceso electoral.
 

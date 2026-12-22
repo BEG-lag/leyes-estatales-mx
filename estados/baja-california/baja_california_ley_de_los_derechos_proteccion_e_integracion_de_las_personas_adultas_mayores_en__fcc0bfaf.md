@@ -4,15 +4,13 @@ slug: baja_california_ley_de_los_derechos_proteccion_e_integracion_de_las_person
 kind: ley
 jurisdiction: Baja California
 last_reform: '2026-07-03'
-articles: 66
+articles: 67
 source: https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_III/20260703_LEYPERSONASADULTAS.DOC
 publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2026-07-03'
 ---
 
 # Ley de los Derechos, Protección e Integración de las Personas Adultas Mayores en el Estado de Baja California
@@ -1073,7 +1071,9 @@ Toda persona física, grupo social, organización no gubernamental, asociación 
 
 *Artículo Reformado*
 
-Artículo. 62.- Cuando los responsables del daño o afectación de los derechos de la persona adulta mayor, sean servidores públicos en ejercicio de sus funciones, se deberá dar aviso al superior jerárquico de manera inmediata para su conocimiento, sujetándolos al procedimiento administrativo que para tal efecto contempla la Ley de Responsabilidades Administrativas del Estado de Baja California.
+###### Artículo 62.
+
+Cuando los responsables del daño o afectación de los derechos de la persona adulta mayor, sean servidores públicos en ejercicio de sus funciones, se deberá dar aviso al superior jerárquico de manera inmediata para su conocimiento, sujetándolos al procedimiento administrativo que para tal efecto contempla la Ley de Responsabilidades Administrativas del Estado de Baja California.
 
 *Artículo Reformado*
 
@@ -1233,7 +1233,7 @@ Artículo 63.- Fue reformado por Decreto No. 140, publicado en el Periódico Ofi
 
 ARTÍCULO PRIMERO TRANSITORIO DEL DECRETO No. 457, POR EL QUE SE REFORMAN LAS FRACCIONES XI, XII Y LA ADICIÓN DE UNA FRACCIÓN XIII AL ARTÍCULO 17; LA REFORMA A LAS FRACCIONES IX, X Y LA ADICIÓN DE UNA FRACCIÓN XI AL ARTÍCULO 20; LA ADICIÓN DE UNA SECCIÓN IX DEL TÍTULO CUARTO DENOMINADO “DE LA SECRETARÍA DE DESARROLLO ECONÓMICO”, ASÍ COMO UN ARTÍCULO 44 BIS, PUBLICADO EN EL PERIÓDICO OFICIAL No. 25, TOMO CXX, SECCION I, DE FECHA 31 DE MAYO DE 2013, EXPEDIDO POR LA H. XX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSÉ GUADALUPE OSUNA MILLÁN 2007-2013.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO: Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1307,7 +1307,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO UNICO TRANSITORIO DEL DECRETO No. 330, POR EL QUE SE REFORMAN LOS ARTÍCULOS 49, 52 Y 61, PUBLICADO EN EL PERIÓDICO OFICIAL No. 54, TOMO CXXII, DE FECHA 27 DE NOVIEMBRE DE 2015, EXPEDIDO POR LA H. XXI LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1345,7 +1345,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO UNICO TRANSITORIO DEL DECRETO No. 415, POR EL QUE SE ADICIONA LA FRACCIÓN IV AL ARTÍCULO 6, Y FRACCIÓN XIX AL ARTÍCULO 53, RECORRIÉNDOSE EN SU ORDEN LAS SUBSECUENTES; ASÍ MISMO SE REFORMA LA FRACCIÓN XXI DEL ARTÍCULO 8, EL ARTÍCULO 24 Y LA FRACCIÓN II DEL NUMERAL 41, PUBLICADO EN EL PERIÓDICO OFICIAL No. 58, SECCION IV, TOMO CXXII, DE FECHA 18 DE DICIEMBRE DE 2015, EXPEDIDO POR LA H. XXI LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1381,7 +1381,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO UNICO TRANSITORIO DEL DECRETO No. 417, POR EL QUE SE REFORMA LA FRACCIÓN II DEL ARTÍCULO 17, PUBLICADO EN EL PERIÓDICO OFICIAL No. 58, SECCION IV, TOMO CXXII, DE FECHA 18 DE DICIEMBRE DE 2015, EXPEDIDO POR LA H. XXI LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- El presente decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1453,7 +1453,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 130, POR EL QUE SE APRUEBA LA REFORMA Y ADICIÓN DE LA FRACCIÓN XV AL ARTÍCULO 17; PUBLICADO EN EL PERIÓDICO OFICIAL No. 50, SECCIÓN III, TOMO CXXIV, DE FECHA 10 DE NOVIEBRE DE 2017, EXPEDIDO POR LA H. XXII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- El presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -1489,7 +1489,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 317, POR EL QUE SE APRUEBA LA REFORMA A LOS ARTÍCULOS 27 Y 35; PUBLICADO EN EL PERIÓDICO OFICIAL No. 10, SECCIÓN III, TOMO CXXVI, DE FECHA 22 DE FEBRERO DE 2019, EXPEDIDO POR LA H. XXII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1525,7 +1525,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 73, POR EL QUE SE APRUEBA LA REFORMA A LOS ARTÍCULOS 8 Y 39; PUBLICADO EN EL PERIÓDICO OFICIAL No. 36, NÚMERO ESPECIAL, TOMO CXXVII, DE FECHA 22 DE JUNIO DE 2020, EXPEDIDO POR LA H. XXIII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JAIME BONILLA VALDEZ 2019-2021.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1563,7 +1563,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 130, POR EL QUE SE APRUEBA LA REFORMA AL ARTÍCULO 26; PUBLICADO EN EL PERIÓDICO OFICIAL No. 35, SECCIÓN III, TOMO CXXIX, DE FECHA 19 DE SEPTIEMBRE DE 2022, EXPEDIDO POR LA H. XXIV LEGISLATURA, SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -1883,7 +1883,7 @@ DEL ESTADO DE BAJA CALIFORNIA
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 193, POR EL QUE APRUEBA LA ADICIÓN DE UNA SECCIÓN X DENOMINADA “DE LA SECRETARÍA DE CULTURA”, ASÍ COMO EL ARTÍCULO 44 TER AL CAPÍTULO II “FACULTADES Y OBLIGACIONES DE LAS AUTORIDADES”; PUBLICADO EN EL PERIÓDICO OFICIAL No. 72, DE FECHA 12 DE DICIEMBRE DE 2025, TOMO CXXXII; EXPEDIDO POR LA H. XXV LEGISLATURA, SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO. La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -1923,7 +1923,7 @@ DEL ESTADO DE BAJA CALIFORNIA
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 293, POR EL QUE SE APRUEBA LA REFORMA AL ARTÍCULO 29; PUBLICADO EN EL PERIÓDICO OFICIAL No. 38, ÍNDICE, DE FECHA 03 DE JULIO DE 2026, TOMO CXXXIII; EXPEDIDO POR LA H. XXV LEGISLATURA; SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- La presente reforma entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado de Baja California.
 

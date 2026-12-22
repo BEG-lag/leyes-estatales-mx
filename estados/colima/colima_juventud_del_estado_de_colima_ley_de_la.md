@@ -8,8 +8,9 @@ articles: 101
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Juventud_del_Estado_de_Colima_02marzo2024.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2014-07-12'
 ---
 
 # Ley de la Juventud del Estado de Colima

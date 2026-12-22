@@ -8,8 +8,19 @@ articles: 6
 source: https://www.congresocdmx.gob.mx/archivo-f6e0c6a83fa83f9bf2b37b3858abefb516115b3b.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2014-11-28'
+pending_reforms:
+- published: '2025-10-30'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-10-31'
+  articles:
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 30-10-2025 que este texto no incluye.
 ---
 
 # Ley del Seguro Educativo para el Distrito Federal
@@ -54,7 +65,7 @@ Ninguna persona o servidor público podrá en ningún caso, negar o condicionar 
 
 Se cancelará el derecho que consagra esta ley a la persona que proporcione información falsa para solicitar o mantener la pensión.
 
-A R T I C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO.- Remítase al Jefe de Gobierno para su promulgación y publicación en la Gaceta Oficial del Distrito Federal y para su mayor difusión también en el Diario Oficial de la Federación.
 
@@ -70,7 +81,7 @@ INS TITUTO D E INVEST IG ACIO NES LEG ISLATIVA S
 
 LEY DEL SEGURO EDUCATIVO PARA EL DISTRITO FEDERAL
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal.
 

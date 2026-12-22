@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-10-06'
 ---
 
 # Ley Orgánica de la Administración Pública para el Estado de Hidalgo
@@ -76,7 +77,7 @@ La Persona Titular del Poder Ejecutivo del Estado para el mejor despacho de los 
 
 Las Entidades de la Administración Pública Paraestatal podrán integrarse a dichos órganos cuando se trate de asuntos relacionados con su objeto.
 
-Las comisiones podrán ser intersecretariales, interinstitucionales o consultivas y el cargo de cualquiera de sus miembros será honorífico, por lo que no inhabilitará la posibilidad de desempeñar ninguna otra función pública o actividad privada.
+Las comisiones podrán ser intersecretariales, interinstitucionales o consultivas y el cargo de cualquiera de sus miembros será honorífico, por lo que no inhabilitará la posibilidad de desempeñar ninguna otra función pública o actividad privada.
 
 Las comisiones intersecretariales serán aquellas creadas para el despacho de asuntos en los que deban intervenir varias Dependencias y estarán integradas por sus titulares.
 
@@ -1770,7 +1771,7 @@ Los Organismos Auxiliares son los entes jurídicos con personalidad jurídica, a
 
 La Persona Titular del Poder Ejecutivo del Estado podrá adscribir las Entidades a las Dependencias según sus respectivas atribuciones y objetivos institucionales, a fin de coordinar su programación y presupuestación, conocer y evaluar su operación y participar en sus órganos de gobierno.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

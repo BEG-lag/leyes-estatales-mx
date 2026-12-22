@@ -3,13 +3,15 @@ title: Ley de Ordenamiento Territorial y Desarrollo Urbano del Estado de Sonora
 slug: sonora_ley_de_ordenamiento_territorial_y_desarrollo_urbano_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2021-06-15'
+last_reform: '2021-05-14'
 articles: 186
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/6pIKd7aduOEOlhd4vaTBsgIkVSokZyol.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2021-06-15'
 ---
 
 # Ley de Ordenamiento Territorial y Desarrollo Urbano del Estado de Sonora
@@ -2082,23 +2084,23 @@ Artículo Quinto.- En un plazo de tres años a partir de la entrada en vigor de 
 
 Artículo Sexto. - El Gobierno del Estado y los municipios deberán realizar las previsiones y adecuaciones presupuestales necesarias para dar cumplimiento a las obligaciones establecidas en la presenta Ley.
 
-TRANSITORIO DEL DECRETO 67
+**TRANSITORIO DEL DECRETO 67**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 139
+**TRANSITORIO DEL DECRETO 139**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 147
+**TRANSITORIO DEL DECRETO 147**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 144
+**TRANSITORIO DEL DECRETO 144**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 196
+**TRANSITORIO DEL DECRETO 196**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Sonora.
 

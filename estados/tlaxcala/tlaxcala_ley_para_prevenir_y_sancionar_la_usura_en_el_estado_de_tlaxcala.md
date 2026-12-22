@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2013-05-31'
+audit_note: 'El Código Penal del estado (Periódico Oficial, 31-05-2013) la abroga al día siguiente de que entre en vigor un nuevo código procesal penal del estado. Hoy rige el Código Nacional de Procedimientos Penales: es probable que ya no aplique, pero falta confirmarlo.'
 ---
 
 # Ley para Prevenir y Sancionar la Usura en el Estado de Tlaxcala

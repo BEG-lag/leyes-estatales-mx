@@ -6,10 +6,12 @@ jurisdiction: Sonora
 last_reform: '2024-01-31'
 articles: 51
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/Ir1HcSIzDTnZmD9AENQrvWUKPhwremeB.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-01-31'
 ---
 
 # Ley de la Defensoría Pública
@@ -708,11 +710,11 @@ Artículo Primero.- La presente Ley entrará en vigor, previa su publicación en
 
 Artículo Segundo.- Se abroga la Ley Orgánica de la Defensoría de Oficio publicada en el Boletín Oficial del Gobierno del Estado el 28 de julio de 1973.
 
-TRANSITORIO DEL DECRETO 176
+**TRANSITORIO DEL DECRETO 176**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 153
+**TRANSITORIOS DEL DECRETO 153**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -728,7 +730,7 @@ Decreto 176; B.O No. 17 sección III, de fecha 01 de marzo de 2021, que reforman
 
 Decreto 153; B.O Edición Especial, de fecha 31 de enero de 2024, que reforman los artículos 1, párrafo segundo, 2, fracciones II y III, 3, fracciones IX, X, 4, párrafo segundo, 6, fracciones V, VI, VII, VIII y IX, 9, fracciones I, II, III, IV, V, VI y VIII, 10, párrafos primero y segundo, 11, párrafo segundo, 12, párrafo segundo y las fracciones IV, VI, X, XI, XV y XVI, 13, la denominación del capítulo III, 14, párrafo segundo y las fracciones III, V, VI y VII, 15, 16, párrafo primero y fracciones III y IV, 17, 18, 19, 20, 21, 24, párrafo segundo, 25, fracciones I y V, 26, fracciones I, IV, V y VI, 27, párrafo segundo, 32, fracción III, 33, párrafo primero y las fracciones IV y VI ,37, párrafo tercero, la denominación del capítulo IX, 39, párrafo segundo, 41, párrafo segundo, 42, párrafo segundo, 43, 47, párrafo segundo y 48, fracción VII; asimismo, se adicionan una fracción XI al artículo 3, una fracción X al artículo 6, una fracción XVII al artículo 12, un artículo 17 Bis y un artículo 31 Bis, y se derogan el capítulo IV, los artículos 22 y 23 que lo integran y el artículo 40.
 
-I N D I C E
+INDICE
 
 LEY DE LA DEFENSORIA PúBLICA………………………………………………………………………. 6
 

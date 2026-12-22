@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-12-28'
 ---
 
 # Ley de Catastro
@@ -862,7 +863,7 @@ EL SECRETARIO DE HACIENDA PÚBLICA Y TESORERÍA
 
 Marco Antonio Fox Cruz
 
-ARTÍCULOS TRANSITORIOS DE LAS REFORMAS
+**ARTÍCULOS TRANSITORIOS DE LAS REFORMAS**
 
 (Del Decreto No. 650, publicado en el P.O. No. 113 del 19 de septiembre del 2001).
 
@@ -972,8 +973,6 @@ QUINTO. El Ejecutivo del Estado y los municipios contarán con un plazo máximo 
 
 SEXTO. Se derogan todas las disposiciones que se opongan a lo establecido en el presente decreto, excepto las relativas a la unidad de cuenta denominada Unidad de Inversión o UDI.
 
-\- - - - - - - - - -
-
 DECRETOS QUE REFORMAN LA LEY DE CATASTRO DEL
 
 ESTADO DE SINALOA.
@@ -991,5 +990,3 @@ Decreto Número 309, publicado en el P.O. No. 102 del 26 de agosto de 2011.
 Decreto Número 562, publicado en el P.O. No. 077 del 24 de junio de 2016.
 
 Decreto No. 58, publicado en el P.O. No. 158 del 28 de diciembre de 2016.
-
-\- - - - - - - -

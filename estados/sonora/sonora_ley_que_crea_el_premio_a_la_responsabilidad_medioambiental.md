@@ -3,13 +3,15 @@ title: Ley Que Crea el Premio a la Responsabilidad Medioambiental
 slug: sonora_ley_que_crea_el_premio_a_la_responsabilidad_medioambiental
 kind: ley
 jurisdiction: Sonora
-last_reform: '2022-06-16'
+last_reform: '2022-06-06'
 articles: 9
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/jjQGCIUsG3OD4vHBUaICoWYG08mUpVta.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2022-06-16'
 ---
 
 # Ley Que Crea el Premio a la Responsabilidad Medioambiental

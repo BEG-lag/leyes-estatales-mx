@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-05-25'
 ---
 
 # Ley de Procuración de Justicia Ambiental y Urbana del Estado de Yucatán
@@ -1388,7 +1389,7 @@ Artículo primero. Se reforman el párrafo primero del artículo segundo transit
 
 Artículo segundo. Se reforman el párrafo primero del artículo segundo transitorio, y el artículo tercero transitorio, ambos contenidos en el Decreto 721/2023 que modifica la Ley de Gobierno de los Municipios del Estado de Yucatán, la Ley de Desarrollos Inmobiliarios del Estado de Yucatán, la Ley de Vivienda del Estado de Yucatán y la Ley sobre el Régimen de Propiedad en Condominio del Estado de Yucatán, en materia de asentamientos humanos y desarrollo urbano, publicado en el Diario Oficial del Gobierno del Estado de Yucatán en fecha 3 de enero de 2024, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor
 
@@ -1448,7 +1449,7 @@ Artículo décimo. Se reforma la fracción XX del artículo 25 de la Ley Orgáni
 
 Artículo décimo primero. Se reforma el párrafo segundo del artículo 22 de la Ley de Bienestar Energético para el Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor
 
@@ -1526,7 +1527,7 @@ Que modifica el decreto 702/2023 por el que se expide la Ley de Asentamientos Hu
 
 Artículo único. Se adiciona el párrafo segundo al artículo décimo tercero transitorio del Decreto 702/2023 por el que se expide la Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado de Yucatán y la Ley de Procuración de Justicia Ambiental y Urbana del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero. Entrada en vigor
 

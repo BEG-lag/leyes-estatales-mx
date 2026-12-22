@@ -8,8 +8,9 @@ articles: 108
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Inclusion_Discapacidad_22oct2022.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2005-05-07'
 ---
 
 # Ley para la Inclusión de las Personas con Discapacidad para el Estado de Colima

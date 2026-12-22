@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-11'
 ---
 
 # Ley de Ingresos del Municipio de Othón P. Blanco, del Estado de Quintana Roo, para el Ejercicio Fiscal 2026
@@ -146,7 +147,7 @@ De las licencias y refrendos de funcionamiento comercial,
 
 7 0
 
-industrial y de servicios De las licencias para funcionamiento de establecimientos
+industrial y de servicios De las licencias para funcionamiento de establecimientos 8
 
 mercantiles en horas extraordinarias 1,636,778
 
@@ -228,11 +229,17 @@ Liquidación o Pago
 
 Del arrendamiento, explotación o enajenación de empresas
 
+3 0
+
 municipales
 
 4 De los créditos a favor del Municipio 0
 
-De la venta de objetos recogidos por el departamento de limpia y transporte
+De la venta de objetos recogidos por el departamento de
+
+5 0
+
+limpia y transporte
 
 6 De los productos diversos 9,888,720
 

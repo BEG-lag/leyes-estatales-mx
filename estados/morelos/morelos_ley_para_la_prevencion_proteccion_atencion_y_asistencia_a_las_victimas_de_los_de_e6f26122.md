@@ -3,14 +3,18 @@ title: Ley para la Prevención, Protección, Atención y Asistencia a las Vícti
 slug: morelos_ley_para_la_prevencion_proteccion_atencion_y_asistencia_a_las_victimas_de_los_de_e6f26122
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2024-03-06'
 articles: 26
 source: https://marcojuridico.morelos.gob.mx/documentos/2841/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '2024-10-29'
+numbering_gaps:
+  missing: 2
+  duplicated: 0
 ---
 
 # Ley para la Prevención, Protección, Atención y Asistencia a las Víctimas de los Delitos en Materia de Trata de Personas del Estado de Morelos
@@ -67,11 +71,11 @@ XV. Víctima, a la persona titular del bien jurídico lesionado o puesto en peli
 
 *REFORMA VIGENTE: Se deroga la fracción VII del artículo 3 del presente ordenamiento, por ARTÍCULO ÚNICO dispositivo del Decreto 1723, publicado en el Periódico Oficial “Tierra y Libertad” No. 6288, de fecha 2024/03/06. Vigencia: 2024/03/07. Antes decía: Artículo 3. …*
 
-I. a II. …
+*I. a II. …*
 
-III. Comisión Intersecretarial, a la Comisión Intersecretarial para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos a que se refiere la Ley General;
+*III. Comisión Intersecretarial, a la Comisión Intersecretarial para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos a que se refiere la Ley General;*
 
-IV. a la XV. …
+*IV. a la XV. …*
 
 #### CAPÍTULO SEGUNDO · DE LA PARTICIPACIÓN DE LOS MUNICIPIOS
 
@@ -165,27 +169,27 @@ Todos los integrantes de la Comisión, ejercerán su función de manera honoríf
 
 *REFORMA VIGENTE: Se Adiciona una fracción XII al Artículo 8, por ARTÍCULO ÚNICO del Decreto número 1098, publicado en el Periódico Oficial “Tierra y Libertad” No. 6208, de fecha 2023/07/12. Vigencia: 2023/07/13. Antes decía: Artículo 8. …*
 
-I. a la XI. …
+*I. a la XI. …*
 
-XII. El Instituto de la Mujer para el Estado de Morelos;
+*XII. El Instituto de la Mujer para el Estado de Morelos;*
 
-XIII. El Instituto Morelense de las Personas Adolescentes y Jóvenes;
+*XIII. El Instituto Morelense de las Personas Adolescentes y Jóvenes;*
 
-XIV. El Sistema para el Desarrollo Integral de la Familia del Estado de Morelos;
+*XIV. El Sistema para el Desarrollo Integral de la Familia del Estado de Morelos;*
 
-XV. La Comisión de Derechos Humanos del Estado de Morelos;
+*XV. La Comisión de Derechos Humanos del Estado de Morelos;*
 
-XVI. Los Municipios representados por el titular de la Dirección del Instituto de Desarrollo y Fortalecimiento Municipal del Estado de Morelos (IDEFOMM);
+*XVI. Los Municipios representados por el titular de la Dirección del Instituto de Desarrollo y Fortalecimiento Municipal del Estado de Morelos (IDEFOMM);*
 
-XVII. La oficina de representación del Instituto Nacional de Migración en Morelos;
+*XVII. La oficina de representación del Instituto Nacional de Migración en Morelos;*
 
-XVIII. Un representante del Poder Judicial, designado entre las o los Magistrados por el Pleno del Tribunal Superior de Justicia;
+*XVIII. Un representante del Poder Judicial, designado entre las o los Magistrados por el Pleno del Tribunal Superior de Justicia;*
 
-XIX. Un representante del Congreso del Estado de Morelos, que será la Diputada o Diputado que presida la Comisión que se encargue de los asuntos de atención a las víctimas.
+*XIX. Un representante del Congreso del Estado de Morelos, que será la Diputada o Diputado que presida la Comisión que se encargue de los asuntos de atención a las víctimas.*
 
-…
+*…*
 
-…
+*…*
 
 ###### Artículo 9.
 
@@ -393,11 +397,11 @@ Derogado.
 
 *REFORMA VIGENTE: Se deroga el artículo 25 del presente ordenamiento, por ARTÍCULO ÚNICO dispositivo del Decreto 1723, publicado en el Periódico Oficial “Tierra y Libertad” No. 6288, de fecha 2024/03/06. Vigencia: 2024/03/07. Antes decía: Artículo 25. El Fondo de Ayuda, Asistencia y Reparación Integral del Estado de Morelos, contemplará lo correspondiente a las víctimas de los delitos en materia de trata de personas.*
 
-Mismo que podrá ser constituido en los términos y porcentajes que establezca el Reglamento respectivo y se integrarán de la siguiente manera:
+*Mismo que podrá ser constituido en los términos y porcentajes que establezca el Reglamento respectivo y se integrarán de la siguiente manera:*
 
-I. Recursos previstos expresamente para dicho fin en el Presupuesto de Egresos del Estado de Morelos en el rubro correspondiente, y
+*I. Recursos previstos expresamente para dicho fin en el Presupuesto de Egresos del Estado de Morelos en el rubro correspondiente, y*
 
-II. Donaciones o aportaciones en efectivo o especie realizadas por terceros, personas físicas o morales, de carácter público, privado o social, nacional o extranjera, de manera altruista.
+*II. Donaciones o aportaciones en efectivo o especie realizadas por terceros, personas físicas o morales, de carácter público, privado o social, nacional o extranjera, de manera altruista.*
 
 ###### Artículo 28.
 

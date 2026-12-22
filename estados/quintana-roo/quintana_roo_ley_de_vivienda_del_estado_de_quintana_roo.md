@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-05-28'
 ---
 
 # Ley de Vivienda del Estado de Quintana Roo
@@ -110,6 +111,8 @@ X. Ley: La Ley de Vivienda del Estado de Quintana Roo;
 
 XI. Mejoramiento de Vivienda: La acción tendiente a consolidar o renovar las viviendas deterioradas física o funcionalmente, mediante actividades de ampliación, reparación, reforzamiento estructural o rehabilitación que propicien una vivienda adecuada;
 
+*Fracción reformada POE 28-05-2026*
+
 XII. Organismos especializados: Los Colegios de Arquitectos, Ingenieros, Abogados, Consejo de Notarios Públicos, la representación de la Cámara Nacional de la Industria y promoción del desarrollo de la vivienda, y de la Cámara de la industria de la Construcción, y de Empresas de Consultoría, las Asociaciones de Promotores Inmobiliarios y otras Agrupaciones legalmente constituidas, que por su naturaleza estén vinculadas con el desarrollo habitacional;
 
 XIII. Personas de bajos ingresos: aquéllas cuyo nivel de percepciones económicas es insuficiente para acceder a una solución habitacional, a través de ahorro propio o de apoyo financiero, cuyo ingreso sea hasta de 4.5 salarios mínimos vigentes en la zona;
@@ -135,6 +138,8 @@ XIX. Sector Privado: Toda persona física y/o moral que produzca bienes o servic
 XX. Sector Público: Toda Dependencia o Entidad de la Administración Pública Estatal o municipal, cuyas atribuciones comprendan el financiamiento y la gestión del proceso habitacional o la ordenación del territorio que incluya la vivienda;
 
 XXI. Sector Social: Toda persona física o moral, familia o grupo social, aún sin personalidad jurídica que, sin fines preponderantes de lucro, realicen acciones o procesos habitacionales en beneficio de personas con ingresos iguales o inferiores a los que se requieren para adquirir una vivienda social, ya sea económica, popular o tradicional;
+
+*Fracción reformada POE 21-04-2026*
 
 XXII. Suelo para Vivienda: Los terrenos física y legalmente susceptibles de ser destinados a incrementar o mejorar el inventario habitacional;
 
@@ -169,6 +174,8 @@ Con el objeto de hacer más rápidos y expeditos los trámites para vivienda, el
 ###### Artículo 10.
 
 Sin menoscabo de lo establecido en la Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado de Quintana Roo, la persona Titular del Poder Ejecutivo del Estado, a través de la Secretaría, tiene las siguientes atribuciones:
+
+*Párrafo reformado POE 16-08-2018, 16-07-2021, 21-04-2026*
 
 I. Formular y evaluar la política y programas de suelo y vivienda en el Estado, de conformidad con la Estrategia Estatal de Ordenamiento Territorial, el Plan Estatal de Desarrollo y en concordancia con demás ordenamientos y programas que incidan en la acción habitacional y de suelo a que se refiere este ordenamiento;
 
@@ -239,6 +246,8 @@ XIV. Adecuar los sistemas administrativos para lograr la simplificación de trá
 XV. Celebrar convenios o acuerdos de coordinación para la ejecución de programas y acciones de suelo y vivienda con la Federación y los Municipios;
 
 XVI. Apoyar a las Autoridades Municipales que lo soliciten, en la elaboración, planeación, gestión de recursos, operación de programas y en ejecución de acciones en materia de suelo y vivienda;
+
+*Fracción reformada POE 16-07-2021*
 
 XVII. Establecer y mantener actualizado el Registro de Demandantes y Beneficiarios de Suelo y Vivienda;
 
@@ -321,6 +330,8 @@ IV. Establecer las zonas para el desarrollo de vivienda social, de conformidad c
 V. Coordinarse con el Ejecutivo del Estado en la ejecución y seguimiento del Programa Estatal de Vivienda, en el ámbito de su circunscripción;
 
 VI. Participar en la constitución y adquisición de reservas territoriales para fines habitacionales, en los términos de esta ley, la Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado y de los Programas de Desarrollo Urbano aplicables;
+
+*Fracción reformada POE 16-08-2018*
 
 VII. Crear incentivos fiscales y facilidades administrativas para quienes desarrollen acciones de vivienda social en beneficio de la población en situación de pobreza;
 
@@ -414,7 +425,11 @@ II. Participar durante el proceso de formulación y aprobar los programas y acci
 
 III. Participar en coordinación con los tres órdenes de Gobierno en el Estado, en la elaboración y evaluación del Programa Estatal de Suelo y Vivienda;
 
+*Fracción reformada POE 16-08-2018*
+
 IV. Elaborar y Aprobar el Programa Operativo Anual de Suelo y Vivienda del Estado;
+
+*Fracción reformada POE 16-08-2018*
 
 V. Vincular las acciones de fomento al crecimiento económico, de desarrollo social, desarrollo urbano, desarrollo rural, ordenación del territorio, mejoramiento ambiental y aprovechamiento óptimo de los recursos naturales, con la Política Estatal de Suelo y Vivienda;
 
@@ -449,6 +464,8 @@ XIII. Las demás que le determine esta Ley, así como el Reglamento del Consejo.
 La Política Estatal de Suelo y Vivienda es el conjunto de disposiciones, criterios, lineamientos y medidas de carácter general que se establecen para coordinar las acciones de vivienda que realicen las autoridades Estatales y Municipales, así como su concertación con los sectores privado y social, con la finalidad de garantizar el derecho a la vivienda. Y para su formulación, deberán considerarse los siguientes lineamientos:
 
 I. Mantener congruencia con el Programa Estatal de Ordenamiento Territorial, Ecológico y Desarrollo Urbano, así como con los demás programas de desarrollo económico, social, urbano y de medio ambiente del Estado;
+
+*Fracción reformada POE 16-08-2018*
 
 II. Promover el acceso de la población que resida en el territorio del Estado, a una vivienda adecuada, preferentemente para aquella de bajos ingresos o que se encuentre en situación de pobreza, riesgo o vulnerabilidad;
 
@@ -541,6 +558,8 @@ V. Se deroga.
 *Fracción derogada POE 16-08-2018*
 
 VI. Los Programas Municipales de Suelo y Vivienda.
+
+*Fracción reformada POE 16-08-2018*
 
 Los instrumentos de planeación a que se refiere este artículo se elaborarán de conformidad a ésta ley y en congruencia con los programas de ordenamiento territorial, ecológico y desarrollo urbano.
 
@@ -661,6 +680,8 @@ En materia de suelo, el Programa Estatal de Suelo y Vivienda comprenderá las si
 *Párrafo reformado POE 16-08-2018*
 
 I. La adquisición de suelo, se hará como lo establecen los programas de ordenamiento territorial, ecológico y desarrollo urbano, en zonas con potencial de desarrollo, de mejoramiento y de reciclamiento, mismos que definen la delimitación, zonificación y normatividad aplicable en dichas áreas;
+
+*Fracción reformada POE 16-08-2018*
 
 II. Garantizar oferta de suelo a precios accesibles para la población popular que deba beneficiarse con las desincorporaciones;
 
@@ -910,6 +931,8 @@ Cuando se trate de la asignación de lotes por concepto de regularización de as
 
 En la determinación de sus ingresos, corresponde al beneficiario entregar la documentación que respalde su dicho, quien además está obligado a permitir por parte de las autoridades de la Secretaría la verificación de la información que proporcione.
 
+*Párrafo reformado POE 16-08-2018, 16-07-2021*
+
 En el caso de la población informal la determinación de sus ingresos se ajustará a lo que establezcan las reglas de operación de la Secretaría.
 
 *Párrafo reformado POE 16-08-2018, 16-07-2021*
@@ -1098,6 +1121,8 @@ Se declaran de orden público e interés social la adquisición de tierra para l
 
 Los apoyos e instrumentos que el Gobierno del Estado y los Municipios establezcan en materia de suelo y reservas territoriales para la vivienda, en coordinación con el Consejo, además de lo previsto en la Ley del Patrimonio del Estado y de la Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado se dirigirán preferentemente a:
 
+*Párrafo reformado POE 16-08-2018*
+
 l. Participar en el mercado inmobiliario con el fin de generar una oferta pública de suelo para el desarrollo de acciones de vivienda; y
 
 II. Fomentar esquemas y programas que contemplen recursos provenientes de crédito, ahorro y subsidio, para la adquisición de suelo.
@@ -1127,6 +1152,8 @@ III. Se verifique la existencia del programa de financiamiento o la partida pres
 La AGEPRO, en coordinación con la Secretaría fijará los mecanismos de información, calificación y clasificación de los bienes del dominio privado del Estado, susceptibles de aprovechamiento social para programas y acciones de vivienda.
 
 Con base en lo anterior, la Secretaría en coordinación con la AGEPRO, elaborará un catálogo de terrenos aptos para destinar a Programas de Suelo y Vivienda considerando las condiciones básicas de equipamiento urbano y factibilidad de introducción de los servicios de agua potable, drenaje sanitario, drenaje pluvial y electricidad, con el menor costo posible.
+
+*Párrafo reformado POE 16-07-2021*
 
 *Artículo reformado POE 16-08-2018*
 
@@ -1261,6 +1288,8 @@ Las Organizaciones de la Sociedad Civil que tengan por objeto la adquisición, m
 Los acuerdos y convenios que se celebren con los sectores social y privado sin fines de lucro deberán tener por objeto:
 
 I. Buscar el acceso del mayor número de personas al suelo y vivienda, estableciendo mecanismos que beneficien preferentemente a la población en situación de pobreza;
+
+*Fracción reformada POE 16-08-2018*
 
 II. Promover la creación de fondos e instrumentos para la generación oportuna y competitiva de vivienda y suelo;
 

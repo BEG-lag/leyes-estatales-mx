@@ -10,12 +10,130 @@ publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-26'
 numbering_gaps:
   missing: 1
   duplicated: 0
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Asientos para el Ejercicio Fiscal 2026
+
+### TITULO I · DE LOS INGRESOS MUNICIPALES
+
+Proyecto ley de Ingresos | 2026
+
+I. | IMPUESTOS | 11,300,000.00
+
+1 | IMPUESTOS SOBRE LOS INGRESOS | 50,000.00
+
+a) | Sobre diversiones y espectáculos | 40,000.00
+
+b) | Sobre juegos permitidos | 10,000.00
+
+2 | IMPUESTOS SOBRE EL PATRIMONIO | 7,000,000.00
+
+a) | Impuesto a la Propiedad Raíz | 7,000,000.00
+
+3 | IMPUESTO SOBRE LA PRODUCCIÓN, EL CONSUMO Y LAS TRANSACCIONES | 2,100,000.00
+
+a) | Impuesto Sobre Adquisición de Inmuebles | 2,100,000.00
+
+4 | ACCESORIOS DE LOS IMPUESTOS | 2,150,000.00
+
+a) | Gastos de ejecución | 20,000.00
+
+b) | Recargos | 1,000,000.00
+
+c) | Actualización | 1,000,000.00
+
+d) | Gastos de cobranza | 130,000.00
+
+II. | DERECHOS | 22,690,000.00
+
+1 | DERECHOS POR PRESTACIÓN DE SERVICIOS |
+
+a) | Por el empadronamiento y otorgamiento de licencias y permisos para el funcionamiento de actividades comerciales, industriales y/o de servicios | 5,000,000.00
+
+b) | Por los servicios prestados en materia de desarrollo urbano | 400,000.00
+
+c) | Por los servicios prestados en materia de ecología y salud | 10,000.00
+
+d) | Por servicios prestados por el rastro municipal | 350,000.00
+
+e) | Por de servicios prestados en materia de panteones | 140,000.00
+
+f) | Por los servicios prestados por la Secretaría de Seguridad Pública, Tránsito Municipal y el Departamento de Bomberos | 5,000.00
+
+g) | Por la expedición de certificados, certificaciones, legalizaciones, constancias, actas y copias de documentos. | 30,000.00
+
+h) | POR SERVICIOS PRESTADOS DE ALUMBRADO PUBLICO | 6,500,000.00
+
+i) | Por servicios prestados de agua potable y alcantarillado | 10,000,000.00
+
+j) | Permiso Para Construcción | 150,000.00
+
+k) | Número Oficial | 100,000.00
+
+l) | MERCADOS | 5,000.00
+
+III. | PRODUCTOS | 35,000.00
+
+1 | PRODUCTOS DE TIPO CORRIENTE | 35,000.00
+
+\| ENAJENACIÓN DE BIENES MUEBLES NO SUJETOS A SER INVENTARIADOS | 35,000.00
+
+a) | Enajenación de bienes muebles e inmuebles del dominio privado pertenecientes al patrimonio municipal | 5,000.00
+
+b) | POR CUOTAS DE RECUPERACION POR LOS SERVICIOS QUE PRESTE EL MUNICIPIO | 30,000.00
+
+IV. | APROVECHAMIENTOS | 230,000.00
+
+1 | APROVECHAMIENTOS DE TIPO CORRIENTE | 200,000.00
+
+a) | Multas Municipales | 200,000.00
+
+2 | OTROS APROVECHAMIENTOS | 30,000.00
+
+a) | Venta de bases de licitaciones o por invitación | 30,000.00
+
+V. | PARTICIPACIONES Y APORTACIONES | 292,270,100.00
+
+1 | Participaciones Federales | 153,270,100.00
+
+a) | Fondo General de Participaciones | 94,000,000.00
+
+b) | Fondo de Fomento Municipal | 27,000,000.00
+
+c) | Impuesto Especial Sobre Producción y Servicios | 3,000,000.00
+
+d) | Fondo de Compensacion del Impuesto Sobre Automoviles Nuevos | 420,000.00
+
+e) | Impuesto Sobre Automóviles Nuevos | 2,600,000.00
+
+f) | Fondo de Fiscalización | 7,500,000.00
+
+g) | Impuesto Federal a la Gasolina y Diésel | 1,000,000.00
+
+h) | Impuesto Sobre Tenencia o Uso de Vehículos | 50.00
+
+i | Fondo Resarcitorio | 7,000,000.00
+
+j) | Fondo Especial Para el Fortalecimiento de las Haciendas Municipales | 50.00
+
+k) | Impuesto a la venta final de bebidas con contenido alcohólico | 250,000.00
+
+l) | Impuesto sobre la renta participable | 8,000,000.00
+
+m) | Impuesto sobre la renta participable por enajenación de bienes inmuebles | 2,500,000.00
+
+2 | Aportaciones Federales | 139,000,000.00
+
+a) | Fondo de Aportaciones para la Infraestructura Social Municipal | 83,000,000.00
+
+b) | Fondo de Aportaciones para el Fortalecimiento de los Municipios | 56,000,000.00
+
+TOTAL DE INGRESOS | 326,525,100.00
 
 #### CAPÍTULO II · Impuesto Sobre Diversiones Espectáculos
 
@@ -2606,8 +2724,6 @@ ARTÍCULO DÉCIMO SEGUNDO. – Se faculta al H. Ayuntamiento para hacer un Progr
 ANEXO 1 DE LA LEY DE INGRESOS DEL MUNICIPIO DE ASIENTOS, AGS; PARA EL EJERCICIO FISCAL DEL AÑO 2026.
 
 TABLA DE VALORES UNITARIOS DE SUELO Y/O CONSTRUCCIONES VIGENTE, QUE CONSTITUYE LA BASE PARA DETERMINAR EL IMPUESTO A LA PROPIEDAD RAIZ EN EL MUNICIPIO DE ASIENTOS, AGS. DURANTE EL EJERCICIO FISCAL DEL AÑO 2026.
-
-VALORES DE CONSTRUCCION POR \$/m2 PARA PREDIOS URBANOS, RURALES Y EN TRANSICION
 
 VALORES DE CONSTRUCCION POR \$/m2 PARA PREDIOS URBANOS, RURALES Y EN TRANSICION
 

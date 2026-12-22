@@ -3,15 +3,13 @@ title: Ley de Transporte del Estado de Chihuahua
 slug: chihuahua_ley_de_transporte_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-articles: 188
+last_reform: '2026-11-21'
+articles: 189
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1419.docx
 publisher: H. Congreso del Estado de Chihuahua
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Ley de Transporte del Estado de Chihuahua
@@ -506,7 +504,9 @@ IV. Vigilar la vigencia del programa informático que realizará la captura, alm
 
 #### CAPÍTULO IV · DEL FONDO DE MOVILIDAD
 
-Artículo. 21. El Ejecutivo constituirá el Fondo de Movilidad que tendrá los siguientes objetivos:
+###### Artículo 21.
+
+El Ejecutivo constituirá el Fondo de Movilidad que tendrá los siguientes objetivos:
 
 I. Reservar recursos para la modernización del Transporte Público y la operación del Sistema Integrado de Transporte.
 

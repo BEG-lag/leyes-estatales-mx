@@ -6,10 +6,11 @@ jurisdiction: Estado de México
 last_reform: '2026-11-24'
 articles: 146
 source: https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/vig/leyvig013.pdf
-publisher: Legislatura del Estado de México
+publisher: LEGISTEL, Periódico Oficial Gaceta del Gobierno (Consejería Jurídica del Gobierno del Estado de México)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-11-24'
 ---
 
 # Ley de la Universidad Autónoma del Estado de México

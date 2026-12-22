@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-11'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Hacienda del Municipio de Benito Juárez, del Estado de Quintana Roo
@@ -1638,11 +1640,11 @@ a) Quedarán exentas las de interés social cuando sea autoconstrucción o ampli
 
 *Inciso reformado POE 21-12-2023*
 
-b) De interés medio, con más de 55 m hasta 90 m de construcción, se pagará por m de construcción: 0.20 UMA.
+b) De interés medio, con más de 55 m² hasta 90 m² de construcción, se pagará por m² de construcción: 0.20 UMA.
 
 *Inciso reformado POE 28-12-2021, 23-12-2022, 21-12-2023, 16-12-2024, 10-12-2025*
 
-c) Residencial, se pagará por m de construcción:
+c) Residencial, se pagará por m² de construcción:
 
 1\. Zona Urbana: 0.33 UMA.
 
@@ -1660,7 +1662,7 @@ d) Por revisión, validación, aprobación de planos y prototipos de vivienda:
 
 *Numeral reformado POE 28-12-2021, 23-12-2022. Derogado POE 21-12-2023*
 
-II. Cuando se trate de construcciones destinadas a fines comerciales y/o de servicios, industriales o de cualquier otra índole distinta a la establecida en la fracción anterior, se pagará por m de construcción:
+II. Cuando se trate de construcciones destinadas a fines comerciales y/o de servicios, industriales o de cualquier otra índole distinta a la establecida en la fracción anterior, se pagará por m² de construcción:
 
 a) Comercial y/o de servicios Zona Urbana: 0.40 UMA.
 
@@ -1712,7 +1714,7 @@ I. Cuando se trate de casa habitación:
 
 a) Quedarán exentas las de interés social cuando sea autoconstrucción o ampliación, previa verificación de la autoridad correspondiente, y la superficie total de construcción no exceda de 55 m2 de construcción.
 
-b) De interés medio, con más de 55 mhasta 90 m de construcción, se pagará por m de construcción: 0.19 UMA.
+b) De interés medio, con más de 55 m² hasta 90 m² de construcción, se pagará por m² de construcción: 0.19 UMA.
 
 *Inciso reformado POE 21-12-2023, 16-12-2024, 10-12-2025*
 
@@ -1788,11 +1790,11 @@ Las licencias de demolición se conferirán previa expedición de las autorizaci
 
 TARIFA
 
-I. Cuando se trata de casa-habitación cualquiera que sea su tipo por m: 0.20 UMA.
+I. Cuando se trata de casa-habitación cualquiera que sea su tipo por m²: 0.20 UMA.
 
 *Fracción reformada POE 28-12-2021, 23-12-2022, 21-12-2023, 16-12-2024, 10-12-2025*
 
-II. Tratándose de construcciones determinadas a fines distintos a lo señalado en el inciso anterior, se cobrará por m: 0.40 UMA.
+II. Tratándose de construcciones determinadas a fines distintos a lo señalado en el inciso anterior, se cobrará por m²: 0.40 UMA.
 
 *Fracción reformada POE 28-12-2021, 23-12-2022, 21-12-2023, 16-12-2024, 10-12-2025*
 
@@ -1888,7 +1890,7 @@ Por el permiso de utilización de suelo para operación; los contribuyentes debe
 
 I. ZONA HOTELERA
 
-a) De 1 m a 50 m2. 27 UMA.
+a) De 1 m² a 50 m2. 27 UMA.
 
 b) De 50.01 m2 a 200 m2. 36 UMA.
 
@@ -1916,7 +1918,7 @@ g) De 5000.01 m2 en adelante. 300 UMA.
 
 II. ZONA URBANA
 
-a) De 1 m a 50 m2. 14 UMA.
+a) De 1 m² a 50 m2. 14 UMA.
 
 b) De 50.01 m2 a 200 m2. 30 UMA.
 
@@ -5794,7 +5796,7 @@ El valor comercial a que hace alusión el presente artículo, será elegido o de
 
 ## TRANSITORIOS
 
-PRIMERO. La presente ley, entrará en vigor el día de su publicación en el Periódico Oficial
+PRIMERO. La presente ley, entrará en vigor el día de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
 SEGUNDO. Se derogan todas aquellas disposiciones que contravengan lo dispuesto en la presente ley.
 
@@ -5852,7 +5854,7 @@ Diputado Presidente: Diputada Secretaria:
 
 Lic. Fernando Levin Zelaya Espinoza. Mtra. Adriana del Rosario Chan Canul. ARTÍCULO TRANSITORIOS DE DECRETOS DE REFORMA
 
-DECRETO 006 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 27 DE DICIEMBRE DE
+DECRETO 006 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 27 DE DICIEMBRE DE 2019.
 
 **TRANSITORIOS**
 
@@ -5880,7 +5882,7 @@ Diputado Presidente: Diputada Secretaria:
 
 C. Erick Gustavo Miranda García. Ing. Linda Saray Cobos Castro.
 
-DECRETO 079 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 23 DE DICIEMBRE DE
+DECRETO 079 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 23 DE DICIEMBRE DE 2020.
 
 **TRANSITORIOS**
 
@@ -5896,7 +5898,7 @@ C. Luis Fernando Chávez Zepeda. Profr. Hernán Villatoro Barrios.
 
 DECRETO 117 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 15 DE JUNIO DE 2021.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO. El presente decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -5906,7 +5908,7 @@ Diputada Presidenta: Diputada Secretaria:
 
 Lic. Judith Villanueva Rodríguez. Lic. Iris Adriana Mora Vallejo.
 
-DECRETO 195 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 28 DE DICIEMBRE DE
+DECRETO 195 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 28 DE DICIEMBRE DE 2021.
 
 **TRANSITORIOS**
 
@@ -5936,7 +5938,7 @@ Diputada Presidenta: Diputada Secretaria:
 
 Profra. Mildred Concepción Avila Vera. L.C.P. Cristina Del Carmen Alcérreca Manzanero.
 
-DECRETO 127 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 25 DE NOVIEMBRE DE
+DECRETO 127 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 25 DE NOVIEMBRE DE 2023.
 
 **ARTÍCULOS TRANSITORIOS**
 
@@ -5964,7 +5966,7 @@ Diputado Presidente: Diputada Secretaria:
 
 Lic. Renán Eduardo Sánchez Tajonar. Profra. Mildred Concepción Avila Vera.
 
-DECRETO 141 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 21 DE DICIEMBRE DE
+DECRETO 141 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 21 DE DICIEMBRE DE 2023.
 
 **ARTÍCULOS TRANSITORIOS**
 
@@ -6048,7 +6050,7 @@ Diputada Presidenta: Diputado Secretario:
 
 Lic. Silvia Dzul Sánchez. Dr. Hugo Alday Nieto.
 
-DECRETO 287 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 11 DE DICIEMBRE DE
+DECRETO 287 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 11 DE DICIEMBRE DE 2026.
 
 **ARTÍCULOS TRANSITORIOS:**
 

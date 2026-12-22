@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2018-05-25'
 ---
 
 # Ley que Establece el Catálogo de Pueblos y Comunidades Indígenas
@@ -608,9 +609,7 @@ El Secretario de Desarrollo Social
 
 RAÚL CARRILLO CASTAÑOS
 
-\---------------------------------------------------
-
-ARTÍCULO TRANSITORIOS DE LAS REFORMAS
+**ARTÍCULO TRANSITORIOS DE LAS REFORMAS**
 
 (Del Decreto No. 508, publicado en el P.O. No. 065 del 25 de mayo de 2018).
 

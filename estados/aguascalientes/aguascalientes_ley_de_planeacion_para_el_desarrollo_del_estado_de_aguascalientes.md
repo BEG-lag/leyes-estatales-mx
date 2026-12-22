@@ -4,15 +4,13 @@ slug: aguascalientes_ley_de_planeacion_para_el_desarrollo_del_estado_de_aguascal
 kind: ley
 jurisdiction: Aguascalientes
 last_reform: '2024-05-27'
-articles: 113
+articles: 114
 source: https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/373
 publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2024-05-27'
 ---
 
 # Ley de Planeacion para el Desarrollo del Estado de Aguascalientes
@@ -63,7 +61,9 @@ VII. Las bases para promover y fomentar la participación activa y responsable d
 
 El Titular del Poder Ejecutivo del Estado, a través de la Secretaría de Planeación, Participación y Desarrollo del Estado de Aguascalientes, es el responsable de la conducción del desarrollo de la planeación y de su ejercicio democrático, al efecto proveerá lo necesario para instituir canales de participación en el proceso de planeación y para establecer relaciones equitativas con la federación y con los municipios del Estado.
 
-Artículo 4°, Son autoridades, instancias u organismos encargados de la aplicación de esta Ley, en materia de planeación para el desarrollo, dentro de su ámbito de competencia:
+###### Artículo 4°.
+
+Son autoridades, instancias u organismos encargados de la aplicación de esta Ley, en materia de planeación para el desarrollo, dentro de su ámbito de competencia:
 
 I. El Titular del Poder Ejecutivo del Estado;
 

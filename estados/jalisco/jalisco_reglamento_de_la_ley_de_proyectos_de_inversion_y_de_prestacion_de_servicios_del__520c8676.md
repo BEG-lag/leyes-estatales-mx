@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2009-06-25'
 ---
 
 # Reglamento de la Ley de Proyectos de Inversión y de Prestación de Servicios del Estado de Jalisco y sus Municipios
@@ -28,7 +29,7 @@ I. Análisis Costo Beneficio: análisis mediante el cual se identifican, cuantif
 
 II. Análisis del Comparador Público Privado-Valor por Dinero: estudio mediante el cual se identifica, cuantifica y estima si el proyecto que se pretende contratar como Proyecto de Inversión y Prestación de Servicios, genera mayores ahorros y beneficios técnicos y financieros tanto en calidad como en oportunidad, que los que se obtendrían en caso de que el proyecto fuere ejecutado con recursos presupuestales provenientes de recursos fiscales o de financiamientos;
 
-III. Análisis de transferencia de riesgos: estudio mediante el cual se identifica la distribución de riesgos técnicos, de ejecución de la obra, financieros, por caso fortuito o fuerza mayor y de cualquier otra naturaleza, entre las partes, en las diferentes etapas del proyecto;
+III. Análisis de transferencia de riesgos: estudio mediante el cual se identifica la distribución de riesgos técnicos, de ejecución de la obra, financieros, por caso fortuito o fuerza mayor y de cualquier otra naturaleza, entre las partes, en las diferentes etapas del proyecto;
 
 IV. Contraloría: la Contraloría del Estado;
 
@@ -526,15 +527,15 @@ Secretario de Planeación
 
 ARTÍCULOS TRANSITRIOS AL ACUERDO DIELAG/026/2022
 
-Primero. El presente Acuerdo entrará en vigor el día de su publicación en el Periódico
+Primero. El presente Acuerdo entrará en vigor el día de su publicación en el Periódico
 
 Oficial “El Estado de Jalisco”.
 
-Segundo. La Secretaría de la Hacienda Pública dentro del plazo de 30 días siguientes a la entrada en vigor de este Acuerdo deberá emitir los Lineamientos que contengan las disposiciones para determinan la conveniencia para llevar a cabo un proyecto bajo la modalidad de asociación público privada.
+Segundo. La Secretaría de la Hacienda Pública dentro del plazo de 30 días siguientes a la entrada en vigor de este Acuerdo deberá emitir los Lineamientos que contengan las disposiciones para determinan la conveniencia para llevar a cabo un proyecto bajo la modalidad de asociación público privada.
 
-Tercero. El Comité de Adjudicación dentro del plazo de 30 días siguientes a la entrada en vigor de este Acuerdo deberá emitir el Manual de Adjudicación de Proyectos.
+Tercero. El Comité de Adjudicación dentro del plazo de 30 días siguientes a la entrada en vigor de este Acuerdo deberá emitir el Manual de Adjudicación de Proyectos.
 
-Así lo acordó el Gobernador Constitucional del Estado de Jalisco ante el Secretario General de Gobierno, el Consejero Jurídico del Poder Ejecutivo, el Secretario de lsa Hacienda Pública, el Secretario de Administración y la Secretaria de Planeación y Participación Ciudadana, quienes lo refrendan.
+Así lo acordó el Gobernador Constitucional del Estado de Jalisco ante el Secretario General de Gobierno, el Consejero Jurídico del Poder Ejecutivo, el Secretario de lsa Hacienda Pública, el Secretario de Administración y la Secretaria de Planeación y Participación Ciudadana, quienes lo refrendan.
 
 ENRIQUE ALFARO RAMÍREZ Gobernador Constitucional del Estado de Jalisco JUAN ENRIQUE IBARRA PEDROZA Secretario General de Gobierno JOSÉ LUIS TOSTADO BASTIDAS Consejero Jurídico del Poder Ejecutivo JUAN PARTIDA MORALES Secretario de la Hacienda Pública 13 ENRIQUE ALFARO RAMÍREZ Gobernador Constitucional del Estado de Jalisco (RÚBRICA) JUAN ENRIQUE IBARRA PEDROZA Secretario General de Gobierno (RÚBRICA) JOSÉ LUIS TOSTADO BASTIDAS Consejero Jurídico del Poder Ejecutivo (RÚBRICA) JUAN PARTIDA MORALES Secretario de la Hacienda Pública (RÚBRICA) RICARDO RODRÍGUEZ JIMÉNEZ Secretario de Administración (RÚBRICA) MARGARITA SIERRA DÍAZ DE RIVERA Secretaria de Planeación y Participación Ciudadana (RÚBRICA) RICARDO RODRÍGUEZ JIMÉNEZ Secretario de Administración MARGARITA SIERRA DÍAZ DE RIVERA
 

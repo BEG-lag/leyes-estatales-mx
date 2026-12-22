@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-12-31'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Hacienda del Municipio de Sotuta, Yucatán
@@ -1077,8 +1079,6 @@ El monto de la contribución, se determinará, multiplicando la cuota unitaria q
 ###### Artículo 132.
 
 Respecto de las obras de instalación de alumbrado público, introducción de agua potable, construcción de drenaje o alcantarillado público y electrificación en baja tensión, pagarán las contribuciones a que se refiere este Capítulo, los propietarios, fideicomitentes, fideicomisarios o poseedores de los predios beneficiados, y ubicados en ambos costados de la vía pública, donde se hubiese realizado la obra, y se determinará su monto, multiplicando la cuota unitaria que corresponda, por el número de metros lineales de lindero con la obra de cada predio
-
-.
 
 En el caso de predios interiores beneficiados el importe de la cuota unitaria será determinado en cada caso por la Dirección de Obras Públicas o la Dependencia Municipal encargada de la realización de tales obras.
 

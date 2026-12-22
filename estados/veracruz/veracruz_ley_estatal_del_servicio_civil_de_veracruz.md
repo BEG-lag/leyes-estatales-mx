@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-10-07'
 ---
 
 # Ley Estatal del Servicio Civil de Veracruz
@@ -1902,7 +1903,9 @@ REFORMA Artículo único. Se adicionan dos párrafos al artículo 51 de la Ley E
 
 3 Servicio Civil de Veracruz, para quedar como sigue:…
 
-TRANSITORIOS Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta oficial del estado.
+**TRANSITORIOS**
+
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta oficial del estado.
 
 Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
@@ -1936,7 +1939,9 @@ QUE ADICIONA UN CAPÍTULO QUINTO, DE LA CAPACITACIÓN Y ADIESTRAMIENTO DE LOS TR
 
 REFORMA Artículo Único. Se adiciona un Capítulo Quinto, de la Capacitación y Adiestramiento de los Trabajadores, al Título Segundo, y los artículos 45 Bis al 45 5 Nonies, a la Ley Estatal del Servicio Civil de Veracruz de Ignacio de la Llave; para quedar como sigue:
 
-TRANSITORIOS Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+**TRANSITORIOS**
+
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
 Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto. Decreto:
 

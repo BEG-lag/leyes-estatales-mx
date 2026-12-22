@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-08-06'
 numbering_gaps:
   missing: 1
   duplicated: 0
@@ -897,7 +898,7 @@ Los Municipios del Estado de Hidalgo tendrán las facultades en materia de cienc
 
 Los Ayuntamientos, podrán integrar Comisiones de Ciencias, Tecnologías, Innovación y Humanidades, con el objeto de apoyar el cumplimiento de la Ley General y la Presente Ley, así como, en la formulación y conducción de la política municipal en materia de ciencias, tecnologías, innovación y humanidades.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado de Hidalgo.
 

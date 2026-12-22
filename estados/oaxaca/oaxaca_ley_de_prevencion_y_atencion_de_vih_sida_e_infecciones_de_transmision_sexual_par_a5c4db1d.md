@@ -10,9 +10,12 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-10-17'
 ---
 
 # Ley de Prevención y Atención de VIH SIDA e Infecciones de Transmisión Sexual para el Estado de Oaxaca
+
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 1.
 
@@ -42,7 +45,7 @@ IX. Articular la participación de la Administración Pública del Gobierno del 
 
 ###### Artículo 3.
 
-Para los efectos de la presente ley, se entenderá́ por:
+Para los efectos de la presente ley, se entenderá por:
 
 I. Atención Integral: Conjunto de intervenciones, herramientas y programas públicos que tienen el objetivo de proporcionar en condiciones de equidad, calidad y oportunidad, los servicios médicos y psicológicos que sean necesarios a la población afectada por el VIH o Sida y otras ITS;
 
@@ -52,15 +55,15 @@ III. COESIDA: Al Consejo Estatal para la prevención y control del sida.
 
 IV. Decreto de Creación: Al Decreto del Ejecutivo del Estado, por el que se crea el Organismo Público Descentralizado denominado Consejo Estatal para la prevención y control del sida publicado en el Periódico Oficial del Gobierno del Estado número 27, Segunda Sección de fecha 04 de julio de 1998 y sus reformas;
 
-V. Diagnóstico Integral: Detección y confirmación de la presencia del VIH en una persona, así́ como la determinación de la condición inmunológica y virológica que presenta al momento del diagnóstico;
+V. Diagnóstico Integral: Detección y confirmación de la presencia del VIH en una persona, así como la determinación de la condición inmunológica y virológica que presenta al momento del diagnóstico;
 
 VI. Discriminación: Toda distinción, exclusión, restricción o preferencia, por acción u omisión, con intención o sin ella, que no sea objetiva, racional ni proporcional y que, basada en uno o más de los siguientes motivos: origen étnico o nacional, el sexo, el género, identidad sexo genérica, preferencia sexual, edad, apariencia física, color de piel, características genéticas, discapacidades, condición social, económica, de salud o jurídica, condición migratoria, embarazo, idioma, lengua o dialecto, religión, opiniones, identidad, ideas o filiación política, estado civil, cultura, situación familiar, antecedentes penales o cualquier otra condición, que tenga por objeto o resultado obstaculizar, restringir, impedir o anular el reconocimiento o el ejercicio de los derechos humanos y la igualdad real de oportunidades de las personas.
 
-También se entenderá́ como discriminación la homofobia, misoginia, lesbofobia, transfobia, cualquier manifestación de xenofobia, antisemitismo, así́ como de discriminación racial y de otras formas conexas de intolerancia, incluyendo el impedimento del acceso a la participación en el ámbito político.
+También se entenderá como discriminación la homofobia, misoginia, lesbofobia, transfobia, cualquier manifestación de xenofobia, antisemitismo, así como de discriminación racial y de otras formas conexas de intolerancia, incluyendo el impedimento del acceso a la participación en el ámbito político.
 
 VII. Equidad: Principio conforme al cual toda persona accede con justicia e igualdad al uso, disfrute y beneficio de los bienes, servicios, recursos y oportunidades de la sociedad, así como en la participación en todos los ámbitos de la vida social, económica, política, cultural y familiar;
 
-VIII. Equidad de género: Concepto que se refiere al principio conforme al cual mujeres y hombres acceden con justicia e igualdad al uso, control y beneficio de los bienes, servicios, recursos y oportunidades de la sociedad, así́ como a la toma de decisiones en todos los ámbitos de la vida social, económica, política, cultural y familiar;
+VIII. Equidad de género: Concepto que se refiere al principio conforme al cual mujeres y hombres acceden con justicia e igualdad al uso, control y beneficio de los bienes, servicios, recursos y oportunidades de la sociedad, así como a la toma de decisiones en todos los ámbitos de la vida social, económica, política, cultural y familiar;
 
 IX. Igualdad: Acceso al mismo trato y oportunidades, para el reconocimiento, goce o ejercicio de los derechos humanos y las libertades fundamentales;
 
@@ -98,9 +101,9 @@ En las acciones de prevención y atención a que se refiere la presente Ley, las
 
 ###### Artículo 5.
 
-En todo lo no previsto por esta Ley, será de aplicación supletoria la Ley Estatal de Salud, la Ley para Atender, Prevenir y Eliminar la discriminación en el Estado de Oaxaca, y la Ley de Procedimiento y Justicia Administrativa para el Estado de Oaxaca. CAPÍTULO II.
+En todo lo no previsto por esta Ley, será de aplicación supletoria la Ley Estatal de Salud, la Ley para Atender, Prevenir y Eliminar la discriminación en el Estado de Oaxaca, y la Ley de Procedimiento y Justicia Administrativa para el Estado de Oaxaca.
 
-DE LOS PRINCIPIOS Y DERECHOS EN MATERIA DE PREVENCIÓN Y PROGRAMAS DE ATENCIÓN INTEGRAL DEL VIH/SIDA Y OTRAS ITS.
+#### CAPÍTULO II · DE LOS PRINCIPIOS Y DERECHOS EN MATERIA DE PREVENCIÓN Y PROGRAMAS DE ATENCIÓN INTEGRAL DEL VIH/SIDA Y OTRAS ITS.
 
 ###### Artículo 6.
 
@@ -180,7 +183,7 @@ Los servicios de salud públicos están obligados a ofrecer la prueba de VIH de 
 
 Las pruebas rápidas de detección del VIH se promoverán como parte de la prevención primaria que incluye campañas de la promoción de la salud sexual dirigidas a las poblaciones más afectadas señaladas por esta ley.
 
-*Artículo reformado mediante decreto número 1702, aprobado por la LXVI Legislatura del Estado el 8 de septiembre del 2026 y publicado en el Periódico Oficial número 42 Novena Sección de fecha 17 de octubre del*
+*Artículo reformado mediante decreto número 1702, aprobado por la LXVI Legislatura del Estado el 8 de septiembre del 2026 y publicado en el Periódico Oficial número 42 Novena Sección de fecha 17 de octubre del 2026*
 
 ###### Artículo 15.
 
@@ -210,7 +213,7 @@ X. Personas en situación de calle; y
 
 XI. Parejas serodiscordantes o en estado mixto.
 
-*Artículo reformado mediante decreto número 1702, aprobado por la LXVI Legislatura del Estado el 8 de septiembre del 2026 y publicado en el Periódico Oficial número 42 Novena Sección de fecha 17 de octubre del*
+*Artículo reformado mediante decreto número 1702, aprobado por la LXVI Legislatura del Estado el 8 de septiembre del 2026 y publicado en el Periódico Oficial número 42 Novena Sección de fecha 17 de octubre del 2026*
 
 ###### Artículo 16.
 
@@ -224,11 +227,9 @@ El Gobierno del Estado, establecerá medidas generales a favor de la igualdad su
 
 En los programas que se deriven de la presente Ley, las autoridades responsables de su aplicación observarán la protección de datos personales de las personas beneficiarias en términos de la Ley General de Transparencia y Acceso a la Información Pública; la Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados, la Ley de Transparencia y Acceso a la Información Pública para el Estado de Oaxaca, y la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Oaxaca.
 
-Las autoridades encargadas de la aplicación de dichos programas dispondrán de las medidas necesarias para difundir el diseño, ejecución, montos asignados, así́ como criterios de acceso.
+Las autoridades encargadas de la aplicación de dichos programas dispondrán de las medidas necesarias para difundir el diseño, ejecución, montos asignados, así como criterios de acceso.
 
-CAPÍTULO III.
-
-DEL CONSEJO ESTATAL PARA LA PREVENCIÓN Y CONTROL
+#### CAPÍTULO III · DEL CONSEJO ESTATAL PARA LA PREVENCIÓN Y CONTROL
 
 ###### Artículo 19.
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-09-19'
 ---
 
 # Ley para la Prevención y Atención de la Violencia Intrafamiliar del Estado de Jalisco
@@ -648,7 +649,7 @@ Lic. Héctor Pérez Plazola
 
 (rúbrica)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 22219
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 22219**
 
 PRIMERO. El presente decreto entrará en vigor a los treinta días siguientes de su publicación en el periódico oficial El Estado de Jalisco.
 
@@ -662,7 +663,7 @@ QUINTO. El Ejecutivo del Estado y los gobiernos municipales, acorde a su disponi
 
 SEXTO. Los procedimientos de mediación y conciliación contemplados en la Ley para la Prevención y Atención de la Violencia Intrafamiliar del estado de Jalisco, se llevarán a cabo de conformidad con el procedimiento vigente hasta su conclusión, aplicándose los métodos alternos para la prevención y en su caso la solución de conflictos, a partir de que entre en vigor la Ley de Justicia Alternativa del estado de Jalisco.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 22747
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 22747**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente al de su publicación en el periódico oficial El Estado de Jalisco.
 
@@ -672,7 +673,7 @@ TERCERA. En las demás disposiciones legales y reglamentarias en las que se haga
 
 CUARTO. A partir de la entrada en vigor de este decreto, el Poder Ejecutivo deberá actualizar su clasificador por objeto del gasto antes de la presentación del proyecto de presupuesto de egresos para el ejercicio fiscal del 2010.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 30231/LXIV/26
+**ARTÍCULO TRANSITORIO DEL DECRETO 30231/LXIV/26**
 
 ÚNICO. El presente Decreto entrará en vigor a los ciento ochenta días siguientes a su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

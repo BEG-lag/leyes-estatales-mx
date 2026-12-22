@@ -3,7 +3,7 @@ title: Arancel de Honorarios de los Notarios en el Estado
 slug: zacatecas_arancel_de_honorarios_de_los_notarios_en_el_estado
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '1990-01-14'
+last_reform: '1989-12-30'
 articles: 27
 source: https://www.congresozac.gob.mx/65/ley&cual=38&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2012-07-02'
 ---
 
 # Decreto que Establece la Organización y Funcionamiento del Consejo de Armonización Contable del Estado de Yucatán

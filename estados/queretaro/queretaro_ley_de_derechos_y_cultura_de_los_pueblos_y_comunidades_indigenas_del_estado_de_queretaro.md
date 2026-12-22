@@ -50,7 +50,7 @@ VI. Huimilpan: Apapátaro, Carranza, El Garruñal, La Haciendita, Los Bordos, Lo
 
 VII. Jalpan de Serra: Agua Fría, Carrizal de los Durán, Carrizalito, El Cañón, El Pocito, El Rincón, Espadañuela, Guayabos de Saucillo, La Arena, La Cercada, La Esperanza, Laguna de Pitzquintla, Las Flores, Las Nuevas Flores, Los Jasso, Mesa de Pino, Mesa del Sauz, Ojo de Agua, Orilla del Plan (La Laguna), Rancho Nuevo, Salvideña, San Antonio Tancoyol, San Isidro, San Juan de los Durán, Tancoyol, Tierra Fría, Valle Verde y Zoyapilca; (Ref. P. O. No. 8, 21-I-19)
 
-VIII. Landa de Matamoros: El Sabinito, Lagunita de San Diego, Mesa del Corozo, Neblinas, Rincón de Piedra Blanca y Tres Lagunas del Valle; (Ref. P. O. No. 8, 21-I-
+VIII. Landa de Matamoros: El Sabinito, Lagunita de San Diego, Mesa del Corozo, Neblinas, Rincón de Piedra Blanca y Tres Lagunas del Valle; (Ref. P. O. No. 8, 21-I- 19)
 
 IX. Pedro Escobedo: La D, La Lira y San Clemente; (Ref. P. O. No. 6, 24-I-14)
 
@@ -334,7 +334,7 @@ El Gobernador del Estado promoverá la conservación y desarrollo de la medicina
 
 ###### Artículo 44 Bis.
 
-El reconocimiento y la regulación de la medicina tradicional será facultad de la Secretaría de Salud, la cual indicará su denominación, sustentada en el reconocimiento a la diversidad cultural del Estado; y diseñará las estrategias y programas indispensables para su ejercicio, incrementando el impacto clínico de los servicios de salud. (Adición P. O. No. 64, 30-XI-
+El reconocimiento y la regulación de la medicina tradicional será facultad de la Secretaría de Salud, la cual indicará su denominación, sustentada en el reconocimiento a la diversidad cultural del Estado; y diseñará las estrategias y programas indispensables para su ejercicio, incrementando el impacto clínico de los servicios de salud. (Adición P. O. No. 64, 30-XI- 16)
 
 La Secretaría de Salud será también la encargada de establecer las formas de supervisión de la medicina tradicional, para que se lleve a cabo de acuerdo a los lineamientos que establece la Ley de Salud del Estado de Querétaro. (Adición P. O. No. 64, 30-XI-16)
 
@@ -480,7 +480,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉ
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO DEL ESTADO DE QUERÉTARO, A LOS OCHO DÍAS DEL MES DE ENERO DEL AÑO DOS MIL NUEVE.
 
-A T E N T A M E N T E LV LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
+ATENTAMENTE LV LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
 DIP. MIGUEL MARTÍNEZ PEÑALOZA PRESIDENTE Rúbrica
 

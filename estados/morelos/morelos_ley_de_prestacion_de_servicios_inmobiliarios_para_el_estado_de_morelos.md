@@ -3,9 +3,10 @@ title: Ley de Prestación de Servicios Inmobiliarios para el Estado de Morelos
 slug: morelos_ley_de_prestacion_de_servicios_inmobiliarios_para_el_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2026-09-04'
+last_reform: '2026-10-16'
 articles: 40
 source: https://marcojuridico.morelos.gob.mx/documentos/5564/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
 audit: publicado

@@ -4,15 +4,13 @@ slug: nuevo_leon_ley_que_crea_el_instituto_de_control_vehicular_del_estado_de_nu
 kind: ley
 jurisdiction: Nuevo León
 last_reform: '2026-06-26'
-articles: 47
+articles: 49
 source: https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/LEY%20QUE%20CREA%20EL%20INSTITUTO%20DE%20CONTROL%20VEHICULAR.doc
 publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 0
-  duplicated: 1
+congress_last_reform: '2026-06-26'
 ---
 
 # Ley que Crea el Instituto de Control Vehicular del Estado de Nuevo León
@@ -159,9 +157,9 @@ El Observatorio Ciudadano de Seguridad Vial podrá emitir recomendaciones no vin
 
 *ADICIONADO, P.O. 12 DE ENERO DE 2018*
 
-###### Artículo 3 Bis.
+###### Artículo 3 Bis II.
 
-II.- El Observatorio tendrá las siguientes facultades:
+El Observatorio tendrá las siguientes facultades:
 
 I. Emitir su Reglamento Interior;
 
@@ -195,7 +193,9 @@ El Observatorio Ciudadano de Movilidad y Seguridad Vial emitirá su Reglamento I
 
 *REFORMADO, P.O. 24 DE NOVIEMBRE DE 2023*
 
-Artículo 3 Bis III. El Presidente del Observatorio Ciudadano de Movilidad y Seguridad Vial, tendrá las siguientes facultades:
+###### Artículo 3 Bis III.
+
+El Presidente del Observatorio Ciudadano de Movilidad y Seguridad Vial, tendrá las siguientes facultades:
 
 l. Notificar a todos los miembros de las convocatorias de las sesiones del mismo;
 
@@ -213,7 +213,9 @@ V. Dar cumplimiento a los acuerdos del Pleno del Observatorio Ciudadano de Movil
 
 *REFORMADO, P.O. 24 DE NOVIEMBRE DE 2023*
 
-Artículo 3 Bis IV. El Secretario Técnico del Observatorio Ciudadano de Movilidad y Seguridad Vial tendrá las siguientes facultades y atribuciones:
+###### Artículo 3 Bis IV.
+
+El Secretario Técnico del Observatorio Ciudadano de Movilidad y Seguridad Vial tendrá las siguientes facultades y atribuciones:
 
 I. Elaborar el Proyecto del Reglamento Interior;
 

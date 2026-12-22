@@ -1,5 +1,5 @@
 ---
-title: Ley de Archivos Públicos para el Estado de Coahuila de Zaragoza
+title: Ley de Archivos para el Estado de Coahuila de Zaragoza
 slug: coahuila_ley_de_archivos_publicos_para_el_estado_de_coahuila_de_zaragoza
 kind: ley
 jurisdiction: Coahuila
@@ -12,7 +12,7 @@ audit: publicado
 audit_date: '2026-12-19'
 ---
 
-# Ley de Archivos Públicos para el Estado de Coahuila de Zaragoza
+# Ley de Archivos para el Estado de Coahuila de Zaragoza
 
 ### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 

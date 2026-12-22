@@ -4,15 +4,12 @@ slug: nayarit_ley_de_coordinacion_fiscal_y_de_gasto_publico_del_estado_de_nayari
 kind: ley
 jurisdiction: Nayarit
 last_reform: '2020-09-14'
-articles: 36
+articles: 37
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/coordinacion_fiscal_y_de_gasto_publico_del_estado_de_nayarit_ley_de.doc
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Ley de Coordinación Fiscal y de Gasto Público del Estado de Nayarit
@@ -203,7 +200,9 @@ El Ejecutivo del Estado tendrá la facultad de establecer los criterios generale
 
 El Gobierno del Estado, por conducto de la Secretaría, y de conformidad con las leyes de la materia, propondrá a través de la Asamblea, los criterios para eficientar la aplicación y ejercicio del gasto que contribuya a un balance presupuestario sostenible, lograr la homologación de la presentación de la información de las finanzas públicas, establecer mejores prácticas presupuestarias, lograr el saneamiento financiero, y orientar la contratación y pago de Deuda Pública conforme a la Ley de Deuda Pública del Estado de Nayarit.
 
-ARTlCULO 20.- El Gobierno del Estado, por conducto de la Secretaría, a través de convenios específicos, podrá otorgar apoyos extraordinarios a los Municipios cuando lo estime necesario, los cuales no se considerarán como participaciones.
+###### Artículo 20.
+
+El Gobierno del Estado, por conducto de la Secretaría, a través de convenios específicos, podrá otorgar apoyos extraordinarios a los Municipios cuando lo estime necesario, los cuales no se considerarán como participaciones.
 
 En ningún caso los recursos adicionales otorgados a los Municipios, disminuirán los montos que les correspondan por concepto de participaciones o incentivos de colaboración administrativa.
 
@@ -403,4 +402,4 @@ Capítulo Sexto
 
 DE LA VlGlLANClA DEL SISTEMA DE COORDINACION FISCAL DEL ESTADO DE NAYARIT 9
 
-T R A N S I T O R I O S: 9
+TRANSITORIO S: 9

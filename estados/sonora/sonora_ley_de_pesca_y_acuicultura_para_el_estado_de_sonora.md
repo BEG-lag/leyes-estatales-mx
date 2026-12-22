@@ -3,9 +3,10 @@ title: Ley de Pesca y Acuicultura para el Estado de Sonora
 slug: sonora_ley_de_pesca_y_acuicultura_para_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2017-09-19'
+last_reform: '2017-08-03'
 articles: 173
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/uPbiBqYsei50g8FZ8Ul9BMZZJfcYmEy.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: publicado
@@ -1889,7 +1890,7 @@ ARTÍCULO SEXTO.- El reglamento de la presente ley deberá ser expedido por el G
 
 ARTÍCULO SÉPTIMO.- La información que de acuerdo con la Ley número 167 de Acuicultura para el Estado de Sonora esté a cargo del Registro Estatal Acuícola y del Consejo Estatal de Acuicultura, pasarán a formar parte del Registro Estatal de Pesca y Acuicultura y del Consejo Estatal de Pesca y Acuicultura, respectivamente, previstos en la presente ley.
 
-TRANSITORIO DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -1899,7 +1900,7 @@ Ley 169, B. O. No. 17 sección IV, de fecha 28 de agosto de 2008.
 
 DECRETO No. 148; B. O. No. 10, sección III, de fecha 03 de agosto de 2017, que reforman los artículos 158, fracción II y 165.
 
-I N D I C E
+INDICE
 
 LEY DE PESCA Y ACUICULTURA PARA EL ESTADO DE SONORA……………………………….6
 

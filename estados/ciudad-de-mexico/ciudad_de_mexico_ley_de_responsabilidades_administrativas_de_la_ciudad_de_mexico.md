@@ -8,11 +8,41 @@ articles: 230
 source: https://www.congresocdmx.gob.mx/archivo-94e4e681f6ee477d1fcb67995f7e67fb31489e86.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2022-06-15'
+pending_reforms:
+- published: '2025-08-27'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-08-28'
+  articles:
+  - 63 Bis
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-12-25'
+  articles:
+  - '7'
+- published: '2026-07-13'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-14'
+  articles:
+  - '3'
+  - '34'
+- published: '2026-07-23'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-24'
+  articles:
+  - 64 Bis
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 23-07-2026 que este texto no incluye.
 ---
 
 # Ley de Responsabilidades Administrativas de la Ciudad de México
+
+## LIBRO PRIMERO · DISPOSICIONES SUSTANTIVAS
+
+### TÍTULO PRIMERO · Disposiciones Generales
+
+#### CAPÍTULO I · Objeto, ámbito de aplicación y sujetos de la ley
 
 ###### Artículo 1.
 
@@ -116,9 +146,7 @@ IV. El monto de los honorarios que se cubran por su participación en los órgan
 
 V. Cuenten, al menos, con los mismos deberes de diligencia y lealtad aplicables a los consejeros independientes de las empresas productivas del Estado. En todo caso, serán responsables por los daños y perjuicios que llegaren a causar a la entidad, derivados de los actos, hechos u omisiones en que incurran, incluyendo el incumplimiento a dichos deberes.
 
-C A P Í T U L O I I
-
-P r i n c i p i o s y d i r e c t r i c e s q u e r i g e n l a a c t u a c i ó n d e l a s P e r s o n a s S e r v i d o r a s P ú b l i c a s
+#### CAPÍTULO II · Principios y directrices que rigen la actuación de las Personas Servidoras Públicas
 
 ###### Artículo 6.
 
@@ -148,7 +176,7 @@ IX. Evitar y dar cuenta de los intereses que puedan entrar en conflicto con el d
 
 X. Abstenerse de realizar cualquier trato o promesa privada que comprometa al Gobierno de la Ciudad de México.
 
-C A P Í T U L O I I I A u t o r i d a d e s c o m p e t e n t e s p a r a a p l i c a r l a p r e s e n t e L e y
+#### CAPÍTULO III · Autoridades competentes para aplicar la presente Ley
 
 ###### Artículo 8.
 
@@ -216,11 +244,9 @@ Cuando los actos u omisiones de las Personas Servidoras Públicas materia de den
 
 La atribución del Tribunal para imponer sanciones a particulares en términos de esta Ley, no limita las facultades de otras autoridades para imponer sanciones administrativas a particulares, conforme a la legislación aplicable.
 
-T Í T U L O S E G U N D O
+### TÍTULO SEGUNDO · MECANISMOS DE PREVENCIÓN E INSTRUMENTOS DE RENDICIÓN DE CUENTAS
 
-M E C A N I S M O S D E P R E V E N C I Ó N E I N S T R U M E N T O S D E R E N D I C I Ó N D E C U E N T A S
-
-C A P Í T U L O I M e c a n i s m o s G e n e r a l e s d e P r e v e n c i ó n
+#### CAPÍTULO I · Mecanismos Generales de Prevención
 
 ###### Artículo 15.
 
@@ -290,11 +316,11 @@ VI. Políticas de recursos humanos tendientes a evitar la incorporación de pers
 
 VII. Mecanismos que aseguren en todo momento la transparencia y publicidad de sus intereses.
 
-C A P Í T U L O I I I D e l o s i n s t r u m e n t o s d e r e n d i c i ó n d e c u e n t a s
+#### CAPÍTULO III · De los instrumentos de rendición de cuentas
 
-S e c c i ó n P r i m e r a D e l s i s t e m a d e e v o l u c i ó n p a t r i m o n i a l , d e d e c l a r a c i ó n d e
+##### Sección Primera · Del sistema de evolución patrimonial, de declaración de
 
-i n t e r e s e s y c o n s t a n c i a d e p r e s e n t a c i ó n d e d e c l a r a c i ó n f i s c a l
+intereses y constancia de presentación de declaración fiscal
 
 ###### Artículo 26.
 
@@ -328,15 +354,13 @@ La Secretaría y los Órganos internos de control, según sea el caso, deberán 
 
 La Secretaría, así como los Órganos internos de control, serán los responsables de inscribir y mantener actualizada en el sistema de evolución patrimonial, de declaración de intereses y constancia de presentación de declaración fiscal, la información correspondiente a los Declarantes a su cargo y del suministro de información a la Secretaría Ejecutiva para el sistema correspondiente de la Plataforma Digital de la Ciudad de México. Asimismo, verificarán la situación o posible actualización de algún Conflicto de Interés, según la información proporcionada, llevarán el seguimiento de la evolución y la verificación de la situación patrimonial de dichos Declarantes, en los términos de la presente Ley. Para tales efectos, la Secretaría y los Órganos internos de control, podrán firmar convenios con las distintas autoridades que tengan a su disposición datos, información o documentos que puedan servir para verificar la información declarada por las Personas Servidoras Públicas.
 
-S e c c i ó n S e g u n d a
-
-D e l o s s u j e t o s o b l i g a d o s a p r e s e n t a r d e c l a r a c i ó n p a t r i m o n i a l y d e i n t e r e s e s
+##### Sección Segunda · De los sujetos obligados a presentar declaración patrimonial y de intereses
 
 ###### Artículo 32.
 
 Estarán obligados a presentar las declaraciones de situación patrimonial y de intereses, bajo protesta de decir verdad, las Personas Servidoras Públicas ante la Secretaría o su respectivo Órgano Interno de Control, que determinen sus respectivas disposiciones generales, en los términos previstos en la presente Ley. Asimismo, deberán presentar su declaración fiscal anual, en los términos que disponga la legislación de la materia.
 
-S e c c i ó n T e r c e r a P l a z o s y m e c a n i s m o s d e r e g i s t r o a l s i s t e m a d e e v o l u c i ó n p a t r i m o n i a l , d e d e c l a r a c i ó n d e i n t e r e s e s y c o n s t a n c i a d e p r e s e n t a c i ó n d e d e c l a r a c i ó n f i s c a l
+##### Sección Tercera · Plazos y mecanismos de registro al sistema de evolución patrimonial, de declaración de intereses y constancia de presentación de declaración fiscal
 
 ###### Artículo 33.
 
@@ -418,9 +442,7 @@ La Secretaría y los Órganos internos de control, según corresponda, tendrán 
 
 Cuando las Autoridades investigadoras, en el ámbito de sus competencias, llegaren a formular denuncias ante el Ministerio Público correspondiente, éstas serán coadyuvantes del mismo en el procedimiento penal respectivo.
 
-S e c c i ó n C u a r t a
-
-R é g i m e n d e l a s P e r s o n a s S e r v i d o r a s P ú b l i c a s q u e p a r t i c i p a n e n c o n t r a t a c i o n e s p ú b l i c a s
+##### Sección Cuarta · Régimen de las Personas Servidoras Públicas que participan en contrataciones públicas
 
 ###### Artículo 43.
 
@@ -430,9 +452,7 @@ Los formatos y mecanismos para registrar la información serán determinados por
 
 La información a que se refiere el presente artículo deberá ser puesta a disposición de todo público a través de un portal de Internet.
 
-S e c c i ó n Q u i n t a
-
-D e l p r o t o c o l o d e a c t u a c i ó n e n c o n t r a t a c i o n e s
+##### Sección Quinta · Del protocolo de actuación en contrataciones
 
 ###### Artículo 44.
 
@@ -448,7 +468,7 @@ Para efectos de lo anterior, la Secretaría y los órganos internos de control y
 
 La Secretaría y los Órganos internos de control deberán supervisar la ejecución de los procedimientos de contratación pública por parte de los contratantes para garantizar que se lleva a cabo en los términos de las disposiciones en la materia, llevando a cabo las verificaciones procedentes si descubren anomalías.
 
-S e c c i ó n S e x t a D e l a d e c l a r a c i ó n d e i n t e r e s e s
+##### Sección Sexta · De la declaración de intereses
 
 ###### Artículo 46.
 
@@ -468,11 +488,9 @@ La declaración de intereses deberá presentarse en los plazos a que se refiere 
 
 Las personas servidoras públicas deberán presentar la constancia de presentación de declaración fiscal, en el plazo a que se refiere el artículo 33 fracción II de esta Ley.
 
-T Í T U L O T E R C E R O
+### TÍTULO TERCERO · DE LA RESPONSABILIDAD ADMINISTRATIVA Y SUS SANCIONES
 
-D E L A R E S P O N S A B I L I D A D A D M I N I S T R A T I V A Y S U S S A N C I O N E S
-
-C A P Í T U L O I D e l a s F a l t a s a d m i n i s t r a t i v a s n o g r a v e s d e l a s P e r s o n a s S e r v i d o r a s P ú b l i c a s
+#### CAPÍTULO I · De las Faltas administrativas no graves de las Personas Servidoras Públicas
 
 ###### Artículo 49.
 
@@ -526,9 +544,7 @@ La autoridad resolutora podrá abstenerse de imponer la sanción que corresponda
 
 En los casos en los que se actualice el supuesto previsto en el párrafo anterior, la Autoridad resolutora en su caso, deberá dar por concluido el expediente dictando la resolución correspondiente en los términos de este artículo.
 
-C A P Í T U L O I I
-
-D e l a s f a l t a s a d m i n i s t r a t i v a s g r a v e s d e l a s P e r s o n a s S e r v i d o r a s P ú b l i c a s
+#### CAPÍTULO II · De las faltas administrativas graves de las Personas Servidoras Públicas
 
 ###### Artículo 51.
 
@@ -616,7 +632,7 @@ Para efectos de la fracción anterior, las Personas Servidoras Públicas que den
 
 Los Servidores públicos que denuncien una falta administrativa grave o faltas de particulares, o sean testigos en el procedimiento, podrán solicitar medidas de protección que resulten razonables. La solicitud deberá ser evaluada y atendida de manera oportuna por el Ente público donde presta sus servicios el denunciante, sin perjuicio de las medidas que establezca el Sistema Anticorrupción de la Ciudad de México para la protección de denunciantes, testigos y afectos por hechos de corrupción.
 
-C A P Í T U L O I I I D e l o s a c t o s d e p a r t i c u l a r e s v i n c u l a d o s c o n f a l t a s a d m i n i s t r a t i v a s g r a v e s
+#### CAPÍTULO III · De los actos de particulares vinculados con faltas administrativas graves
 
 ###### Artículo 65.
 
@@ -660,7 +676,7 @@ También se considera uso indebido de recursos públicos la omisión de rendir c
 
 Será responsable de contratación indebida de ex Personas Servidoras Públicas, el particular que contrate a quien haya sido una persona servidora pública durante el año previo, que posea información privilegiada que directamente haya adquirido con motivo de su empleo, cargo o comisión en el servicio público, y directamente permita que el contratante se beneficie en el mercado o se coloque en situación ventajosa frente a sus competidores. En este supuesto también será sancionado la ex persona servidora pública contratado.
 
-C A P Í T U L O I V D e l a s F a l t a s d e p a r t i c u l a r e s e n s i t u a c i ó n e s p e c i a l
+#### CAPÍTULO IV · De las Faltas de particulares en situación especial
 
 ###### Artículo 73.
 
@@ -668,7 +684,7 @@ Se consideran Faltas de particulares en situación especial, aquéllas realizada
 
 A los particulares que se encuentren en situación especial conforme al presente Capítulo, incluidos los directivos y empleados de los sindicatos, podrán ser sancionados cuando incurran en las conductas a que se refiere el Capítulo anterior.
 
-C A P Í T U L O V D e l a p r e s c r i p c i ó n d e l a r e s p o n s a b i l i d a d a d m i n i s t r a t i v a
+#### CAPÍTULO V · De la prescripción de la responsabilidad administrativa
 
 ###### Artículo 74.
 
@@ -686,9 +702,9 @@ En ningún caso, en los procedimientos de responsabilidad administrativa podrá 
 
 Los plazos a los que se refiere el presente artículo se computarán en días naturales.
 
-T Í T U L O C U A R T O S A N C I O N E S
+### TÍTULO CUARTO · SANCIONES
 
-C A P Í T U L O I S a n c i o n e s p o r f a l t a s a d m i n i s t r a t i v a s n o g r a v e s
+#### CAPÍTULO I · Sanciones por faltas administrativas no graves
 
 ###### Artículo 75.
 
@@ -740,9 +756,7 @@ II. No haya actuado de forma dolosa.
 
 La Secretaría o los Órganos internos de control dejarán constancia de la no imposición de la sanción a que se refiere el párrafo anterior.
 
-C A P Í T U L O I I
-
-S a n c i o n e s p a r a l a s P e r s o n a s S e r v i d o r a s P ú b l i c a s p o r F a l t a s G r a v e s
+#### CAPÍTULO II · Sanciones para las Personas Servidoras Públicas por Faltas Graves
 
 ###### Artículo 78.
 
@@ -784,7 +798,7 @@ V. La reincidencia en el incumplimiento de obligaciones, y
 
 VI. El monto del beneficio derivado de la infracción que haya obtenido el responsable.
 
-C a p í t u l o I I I S a n c i o n e s p o r F a l t a s d e p a r t i c u l a r e s
+#### Capítulo III · Sanciones por Faltas de particulares
 
 ###### Artículo 81.
 
@@ -840,9 +854,7 @@ El fincamiento de responsabilidad administrativa por la comisión de Faltas de p
 
 Las personas morales serán sancionadas por la comisión de Faltas de particulares, con independencia de la responsabilidad a la que sean sujetos a este tipo de procedimientos las personas físicas que actúen a nombre o representación de la persona moral o en beneficio de ella.
 
-C A P Í T U L O I V
-
-D i s p o s i c i o n e s c o m u n e s p a r a l a i m p o s i c i ó n d e s a n c i o n e s p o r f a l t a s a d m i n i s t r a t i v a s g r a v e s y F a l t a s d e p a r t i c u l a r e s
+#### CAPÍTULO IV · Disposiciones comunes para la imposición de sanciones por faltas administrativas graves y Faltas de particulares
 
 ###### Artículo 84.
 
@@ -892,13 +904,11 @@ El Comité Coordinador podrá recomendar mecanismos de coordinación efectiva a 
 
 Si el presunto infractor confiesa su responsabilidad sobre los actos que se le imputan una vez iniciado el procedimiento de responsabilidad administrativa a que se refiere esta Ley, le aplicará una reducción de hasta treinta por ciento del monto de la sanción aplicable y, en su caso, una reducción de hasta el treinta por ciento del tiempo de inhabilitación que corresponda.
 
-L I B R O S E G U N D O D I S P O S I C I O N E S A D J E T I V A S
+## LIBRO SEGUNDO · DISPOSICIONES ADJETIVAS
 
-T Í T U L O P R I M E R O
+### TÍTULO PRIMERO · DE LA INVESTIGACIÓN Y CALIFICACIÓN DE LAS FALTAS GRAVES Y N O G R A V E S
 
-D E L A I N V E S T I G A C I Ó N Y C A L I F I C A C I Ó N D E L A S F A L T A S G R A V E S Y N O G R A V E S
-
-C A P Í T U L O I I n i c i o d e l a i n v e s t i g a c i ó n
+#### CAPÍTULO I · Inicio de la investigación
 
 ###### Artículo 90.
 
@@ -922,7 +932,7 @@ Las autoridades investigadoras establecerán áreas de fácil acceso, para que c
 
 La denuncia deberá contener los datos o indicios que permitan advertir la presunta responsabilidad administrativa por la comisión de Faltas administrativas, y podrán ser presentadas de manera electrónica a través de los mecanismos que para tal efecto establezcan las Autoridades investigadoras, lo anterior sin menoscabo de la Plataforma Digital de la Ciudad de México que determine, para tal efecto, el Sistema Anticorrupción de la Ciudad de México.
 
-C A P Í T U L O I I D e l a I n v e s t i g a c i ó n
+#### CAPÍTULO II · De la Investigación
 
 ###### Artículo 94.
 
@@ -970,7 +980,7 @@ La Auditoría Superior, investigará y, en su caso substanciarán en los términ
 
 En caso de que la Auditoría Superior tenga conocimiento de la presunta comisión de Faltas administrativas no graves, darán vista a la Secretaría o a los Órganos internos de control que correspondan, a efecto de que procedan conforme a sus atribuciones. El resultado de las auditorías, verificaciones, revisiones e inspecciones que en el ámbito de sus atribuciones lleven los Órganos internos de control y la Auditoría Superior que deriven en presuntas faltas administrativas se remitirán a la autoridad investigadora correspondiente.
 
-C A P Í T U L O I I I D e l a c a l i f i c a c i ó n d e F a l t a s a d m i n i s t r a t i v a s
+#### CAPÍTULO III · De la calificación de Faltas administrativas
 
 ###### Artículo 100.
 
@@ -990,7 +1000,7 @@ II. Que el acto u omisión fue corregido o subsanado de manera espontánea por l
 
 La abstención se notificará al denunciante y a la autoridad investigadora, quienes podrán impugnar la abstención, en los términos de lo dispuesto por el siguiente Capítulo.
 
-C A P Í T U L O I V I m p u g n a c i ó n d e l a c a l i f i c a c i ó n d e f a l t a s n o g r a v e s
+#### CAPÍTULO IV · Impugnación de la calificación de faltas no graves
 
 ###### Artículo 102.
 
@@ -1046,15 +1056,11 @@ I. Confirmar la calificación o abstención, o
 
 II. Dejar sin efectos la calificación o abstención, para lo cual la autoridad encargada para resolver el recurso, estará facultada para recalificar el acto u omisión; o bien ordenar se inicie el procedimiento correspondiente.
 
-T Í T U L O S E G U N D O
+### TÍTULO SEGUNDO · DEL PROCEDIMIENTO DE RESPONSABILIDAD ADMINISTRATIVA
 
-D E L P R O C E D I M I E N T O D E R E S P O N S A B I L I D A D A D M I N I S T R A T I V A
+#### CAPÍTULO I · Disposiciones comunes al procedimiento de responsabilidad administrativa
 
-C A P Í T U L O I
-
-D i s p o s i c i o n e s c o m u n e s a l p r o c e d i m i e n t o d e r e s p o n s a b i l i d a d a d m i n i s t r a t i v a
-
-S e c c i ó n P r i m e r a P r i n c i p i o s , i n t e r r u p c i ó n d e l a p r e s c r i p c i ó n , p a r t e s y a u t o r i z a c i o n e s
+##### Sección Primera · Principios, interrupción de la prescripción, partes y autorizaciones
 
 ###### Artículo 111.
 
@@ -1112,7 +1118,7 @@ En lo que no se oponga a lo dispuesto en el procedimiento de responsabilidad adm
 
 En los procedimientos de responsabilidad administrativa se estimarán como días hábiles todos los del año, con excepción de aquellos días que, por virtud de ley, algún decreto o disposición administrativa, se determine como inhábil, durante los que no se practicará actuación alguna. Serán horas hábiles las que medien entre las 9:00 y las 18:00 horas. Las autoridades substanciadoras o resolución del asunto, podrán habilitar días y horas inhábiles para la práctica de aquellas diligencias que, a su juicio, lo requieran.
 
-S e c c i ó n S e g u n d a M e d i o s d e a p r e m i o
+##### Sección Segunda · Medios de apremio
 
 ###### Artículo 120.
 
@@ -1132,7 +1138,7 @@ Las medidas de apremio podrán ser decretadas sin seguir rigurosamente el orden 
 
 En caso de que pese a la aplicación de las medidas de apremio no se logre el cumplimiento de las determinaciones ordenadas, se dará vista a la autoridad penal competente para que proceda en los términos de la legislación aplicable.
 
-S e c c i ó n T e r c e r a M e d i d a s c a u t e l a r e s
+##### Sección Tercera · Medidas cautelares
 
 ###### Artículo 123.
 
@@ -1184,7 +1190,7 @@ Las medidas cautelares que tengan por objeto impedir daños a la Hacienda Públi
 
 Se podrá solicitar la suspensión de las medidas cautelares en cualquier momento del procedimiento, debiéndose justificar las razones por las que se estime innecesario que éstas continúen, para lo cual se deberá seguir el procedimiento incidental descrito en esta sección. Contra la resolución que niegue la suspensión de las medidas cautelares no procederá recurso alguno.
 
-S e c c i ó n C u a r t a D e l a s p r u e b a s
+##### Sección Cuarta · De las pruebas
 
 ###### Artículo 130.
 
@@ -1242,7 +1248,7 @@ Las autoridades resolutoras del asunto podrán ordenar la realización de dilige
 
 Cuando la preparación o desahogo de las pruebas deba tener lugar fuera del ámbito jurisdiccional de la Autoridad resolutora del asunto, podrá solicitar, mediante exhorto o carta rogatoria, la colaboración de las autoridades competentes del lugar. Tratándose de cartas rogatorias se estará a lo dispuesto en los tratados y convenciones de los que México sea parte.
 
-S e c c i ó n Q u i n t a D e l a s p r u e b a s e n p a r t i c u l a r
+##### Sección Quinta · De las pruebas en particular
 
 ###### Artículo 144.
 
@@ -1410,7 +1416,7 @@ Para el desahogo de la prueba de inspección, la autoridad resolutora citará a 
 
 De la inspección realizada se levantará un acta que deberá ser firmada por quienes en ella intervinieron. En caso de no querer hacerlo, o estar impedidos para ello, la Autoridad resolutora del asunto firmará el acta respectiva haciendo constar tal circunstancia.
 
-S e c c i ó n S e x t a D e l o s i n c i d e n t e s
+##### Sección Sexta · De los incidentes
 
 ###### Artículo 182.
 
@@ -1424,7 +1430,7 @@ Cuando los incidentes tengan por objeto tachar testigos, o bien, objetar pruebas
 
 Salvo que el incidente se refiera a la legalidad del emplazamiento, ningún otro incidente suspenderá la tramitación del procedimiento principal, en todo caso lo que en él se resuelva se tomará en consideración al momento de dictar resolución definitiva o bien dará pie a que se regularice el procedimiento.
 
-S e c c i ó n S é p t i m a D e l a a c u m u l a c i ó n
+##### Sección Séptima · De la acumulación
 
 ###### Artículo 185.
 
@@ -1438,7 +1444,7 @@ II. Cuando se trate de procedimientos de responsabilidad administrativa donde se
 
 Cuando sea procedente la acumulación, será competente para conocer del asunto aquella Autoridad substanciadora que tenga conocimiento de la falta cuya sanción sea mayor. Si la Falta administrativa amerita la misma sanción, será competente la autoridad encargada de substanciar el asunto que primero haya admitido el Informe de Presunta Responsabilidad Administrativa.
 
-S e c c i ó n O c t a v a D e l a s n o t i f i c a c i o n e s
+##### Sección Octava · De las notificaciones
 
 ###### Artículo 187.
 
@@ -1482,9 +1488,7 @@ VI. La resolución definitiva que se pronuncie en el procedimiento de responsabi
 
 VII. Las demás que así se determinen en la ley, o que las autoridades substanciadoras o resolutoras del asunto consideren pertinentes para el mejor cumplimiento de sus resoluciones.
 
-S e c c i ó n N o v e n a
-
-D e l o s I n f o r m e s d e P r e s u n t a R e s p o n s a b i l i d a d A d m i n i s t r a t i v a
+##### Sección Novena · De los Informes de Presunta Responsabilidad Administrativa
 
 ###### Artículo 194.
 
@@ -1512,7 +1516,7 @@ IX. Firma autógrafa de Autoridad investigadora.
 
 En caso de que la Autoridad substanciadora advierta que el Informe de Presunta Responsabilidad Administrativa adolece de alguno o algunos de los requisitos señalados en el artículo anterior, o que la narración de los hechos fuere obscura o imprecisa, prevendrá a la Autoridad investigadora para que los subsane en un término de tres días. En caso de no hacerlo se tendrá por no presentado dicho informe, sin perjuicio de que la Autoridad investigadora podrá presentarlo nuevamente siempre que la sanción prevista para la Falta administrativa en cuestión no hubiera prescrito.
 
-S e c c i ó n D é c i m a D e l a i m p r o c e d e n c i a y e l s o b r e s e i m i e n t o
+##### Sección Décima · De la improcedencia y el sobreseimiento
 
 ###### Artículo 196.
 
@@ -1540,7 +1544,7 @@ III. Cuando el señalado como presunto responsable muera durante el procedimient
 
 Cuando las partes tengan conocimiento de alguna causa de sobreseimiento, la comunicarán de inmediato a la Autoridad substanciadora o resolutora, según corresponda, y de ser posible, acompañarán las constancias que la acrediten.
 
-S e c c i ó n D é c i m o P r i m e r a D e l a s a u d i e n c i a s
+##### Sección Décimo Primera · De las audiencias
 
 ###### Artículo 198.
 
@@ -1558,7 +1562,7 @@ Las autoridades substanciadoras o resolutoras del asunto tienen el deber de mant
 
 Cuando la infracción llegare a tipificar un delito, se procederá contra quienes lo cometieren, con arreglo a lo dispuesto en la legislación penal.
 
-S e c c i ó n D é c i m o S e g u n d a D e l a s a c t u a c i o n e s y r e s o l u c i o n e s
+##### Sección Décimo Segunda · De las actuaciones y resoluciones
 
 ###### Artículo 200.
 
@@ -1634,9 +1638,7 @@ IX. La existencia o inexistencia que en términos de esta Ley constituyen Faltas
 
 X. Los puntos resolutivos, donde deberá precisarse la forma en que deberá cumplirse la resolución.
 
-C A P Í T U L O I I
-
-D e l p r o c e d i m i e n t o d e r e s p o n s a b i l i d a d a d m i n i s t r a t i v a a n t e L a S e c r e t a r í a y Ó r g a n o s i n t e r n o s d e c o n t r o l
+#### CAPÍTULO II · Del procedimiento de responsabilidad administrativa ante La Secretaría y Órganos internos de control
 
 ###### Artículo 208.
 
@@ -1666,9 +1668,7 @@ XI. La resolución, deberá notificarse personalmente al presunto responsable. E
 
 Asimismo, se notificará a los denunciantes únicamente para su conocimiento, y al superior jerárquico o al titular del ente público en el que, en su caso, a la persona servidora pública se encuentre desempeñando empleo, cargo o comisión, para los efectos de su ejecución en términos de esta Ley, en un plazo no mayor de diez días hábiles.
 
-C A P Í T U L O I I I
-
-D e l p r o c e d i m i e n t o d e r e s p o n s a b i l i d a d a d m i n i s t r a t i v a c u y a r e s o l u c i ó n c o r r e s p o n d a a l o s T r i b u n a l e s
+#### CAPÍTULO III · Del procedimiento de responsabilidad administrativa cuya resolución corresponda a los Tribunales
 
 ###### Artículo 209.
 
@@ -1694,7 +1694,7 @@ V. La resolución, deberá notificarse personalmente a la Persona Servidora Púb
 
 Asimismo, se notificará a los denunciantes únicamente para su conocimiento, y al superior jerárquico o al titular del ente público en el que, en su caso, a la persona servidora pública que se encuentre desempeñando empleo, cargo o comisión, para los efectos de su ejecución en términos de esta Ley, en un plazo no mayor de diez días hábiles.
 
-S e c c i ó n P r i m e r a D e l a r e v o c a c i ó n
+##### Sección Primera · De la revocación
 
 ###### Artículo 210.
 
@@ -1730,7 +1730,7 @@ Cuando con la suspensión puedan afectarse derechos del tercero interesado que n
 
 La autoridad deberá de acordar en un plazo no mayor de veinticuatro horas respecto a la suspensión que solicite el recurrente.
 
-S e c c i ó n S e g u n d a D e l a R e c l a m a c i ó n
+##### Sección Segunda · De la Reclamación
 
 ###### Artículo 213.
 
@@ -1746,7 +1746,7 @@ De la reclamación conocerá la Autoridad substanciadora o resolutora que haya e
 
 La resolución de la reclamación no admitirá recurso legal alguno.
 
-S e c c i ó n T e r c e r a D e l a A p e l a c i ó n
+##### Sección Tercera · De la Apelación
 
 ###### Artículo 215.
 
@@ -1784,7 +1784,7 @@ En el caso de ser revocada la sentencia o de que su modificación así lo dispon
 
 Se exceptúan del párrafo anterior, los Agentes del Ministerio Público, peritos oficiales y miembros de las instituciones policiales de la Ciudad de México; casos en los que la Procuraduría General de Justicia de la Ciudad de México e instituciones policiales de la Ciudad de México, sólo estarán obligadas a pagar la indemnización y demás prestaciones a que tengan derecho, sin que en ningún caso proceda la reincorporación al servicio, en los términos previstos en el apartado B, fracción XIII, del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos.
 
-S e c c i ó n C u a r t a D e l a R e v i s i ó n
+##### Sección Cuarta · De la Revisión
 
 ###### Artículo 220.
 
@@ -1792,9 +1792,9 @@ Las resoluciones definitivas que emita la Sección Especializada de la Sala Supe
 
 La tramitación del recurso de revisión se sujetará a lo establecido en la Ley de Amparo, Reglamentaria de los Artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos, para la substanciación de la revisión en amparo indirecto, y en contra de la resolución dictada por el Tribunal Colegiado de Circuito no procederá juicio ni recurso alguno.
 
-C A P Í T U L O I V D e l a E j e c u c i ó n
+#### CAPÍTULO IV · De la Ejecución
 
-S e c c i ó n P r i m e r a C u m p l i m i e n t o y e j e c u c i ó n d e s a n c i o n e s p o r F a l t a s a d m i n i s t r a t i v a s n o g r a v e s
+##### Sección Primera · Cumplimiento y ejecución de sanciones por Faltas a d m i n i s t r a t i v a s n o g r a v e s
 
 ###### Artículo 221.
 
@@ -1806,9 +1806,7 @@ Tratándose de las obligaciones resarcitorias impuestas por la Secretaría o los
 
 Tratándose de las personas Servidoras Públicas de base, la suspensión y la destitución se ejecutarán por el titular del Ente público correspondiente.
 
-S e c c i ó n S e g u n d a
-
-C u m p l i m i e n t o y e j e c u c i ó n d e s a n c i o n e s p o r F a l t a s a d m i n i s t r a t i v a s g r a v e s y F a l t a s d e p a r t i c u l a r e s
+##### Sección Segunda · Cumplimiento y ejecución de sanciones por Faltas administrativas graves y Faltas de particulares
 
 ###### Artículo 223.
 
@@ -1878,7 +1876,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los treinta y un días del mes de agosto del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, FELIPE DE JESÚS GUTIÉRREZ GUTIÉRREZ.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, SALOMÓN CHERTORIVSKI WOLDENBERG.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, TANYA MÜLLER GARCÍA.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, EDGAR OSWALDO TUNGÜI RODRÍGUEZ.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.- EL SECRETARIO DE MOVILIDAD, HÉCTOR SERRANO CORTES.- FIRMA.- EL SECRETARIO DE TURISMO, ARMANDO LÓPEZ CÁRDENAS.- FIRMA.- EL SECRETARIO DE CULTURA, EDUARDO VÁZQUEZ MARTÍN.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, HIRAM ALMEIDA ESTRADA.- FIRMA.- EL SECRETARIO DE PROTECCIÓN CIVIL, FAUSTO LUGO GARCÍA.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, AMALIA DOLORES GARCÍA MEDINA.- FIRMA.- EL SECRETARIO DE EDUCACIÓN, MAURICIO RODRÍGUEZ ALONSO.- FIRMA.- LA SECRETARIA DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES, ROSA ÍCELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- EL SECRETARIO DE FINANZAS, EDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE CIENCIA, TECNOLOGÍA E INNOVACIÓN, RENÉ RAÚL DRUCKER COLÍN.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE EXPIDE LA LEY DE AUSTERIDAD, TRANSPARENCIA EN REMUNERACIONES, PRESTACIONES Y EJERCICIO DE RECURSOS DE LA CIUDAD DE MÉXICO, SE
+**TRANSITORIOS DEL DECRETO POR EL QUE SE EXPIDE LA LEY DE AUSTERIDAD, TRANSPARENCIA EN REMUNERACIONES, PRESTACIONES Y EJERCICIO DE RECURSOS DE LA CIUDAD DE MÉXICO, SE**
 
 *ADICIONA UN ARTÍCULO 63-BIS A LA LEY DE RESPONSABILIDADES ADMINISTRATIVAS DE LA CIUDAD DE MÉXICO Y SE ADICIONA UN CAPÍTULO XIV AL TÍTULO DÉCIMO OCTAVO DEL LIBRO SEGUNDO, UN ARTÍCULO 276-BIS Y UN ARTÍCULO 276-TER AL CÓDIGO PENAL PARA EL DISTRITO FEDERAL.*
 
@@ -1902,7 +1900,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintiocho días
 
 Con fundamento en lo dispuesto por los artículos 122, Apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2° fracciones XVII y XVIII, 6°, 9° fracción I, 18 y 20 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintiocho días del mes de diciembre del año dos mil dieciocho.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- LA SECRETARIA DE PROTECCIÓN CIVIL Y DE LA GESTIÓN INTEGRAL DE RIESGOS, MYRIAM VILMA URZÚA VENEGAS.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, HAYDEÉ SOLEDAD ARAGÓN MARTÍNEZ.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, ROSAURA RUÍZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES, LARISA ORTÍZ QUINTERO.- FIRMA.- LA SECRETARIA DE DESARROLLO URBANO Y VIVIENDA, ILEANA AUGUSTA VILLALOBOS ESTRADA.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, JOSÉ LUIS BEATO GONZÁLEZ.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, JESÚS ANTONIO ESTEVA MEDINA.-FIRMA.- LA SECRETARIA DE DESARROLLO SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA.- EL SECRETARIO DE TURISMO, CARLOS MACKINLAY GROHMANN.- FIRMA.- EL SECRETARIO DE CULTURA, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, JESÚS ORTA MARTÍNEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DEL TRIBUNAL DE JUSTICIA ADMINISTRATIVA DE LA CIUDAD DE MÉXICO Y SE
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DEL TRIBUNAL DE JUSTICIA ADMINISTRATIVA DE LA CIUDAD DE MÉXICO Y SE**
 
 *REFORMA EL ARTÍCULO 3, EN SU FRACCIÓN XIX DE LA LEY DE RESPONSABILIDADES ADMINISTRATIVAS DE LA CIUDAD DE MÉXICO, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE MARZO DE 2019.*
 
@@ -1918,7 +1916,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los 19 días del mes
 
 Con fundamento en lo dispuesto por los artículos 122, Apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7, párrafo primero, 10 fracción II, 12, y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, al primer día del mes de marzo del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UN ARTÍCULO 23 BIS A LA LEY DE RESPONSABILIDADES ADMINISTRATIVAS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 18 DE NOVIEMBRE DE 2020.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UN ARTÍCULO 23 BIS A LA LEY DE RESPONSABILIDADES ADMINISTRATIVAS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 18 DE NOVIEMBRE DE 2020.**
 
 PRIMERO.- El presente Decreto entrará en vigor 180 días hábiles posteriores a su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1932,7 +1930,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los seis días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los trece días del mes de noviembre del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL PÁRRAFO CUARTO Y SE ADICIONA EL PÁRRAFO QUINTO DEL ARTÍCULO 50, DE LA LEY DE RESPONSABILIDADES ADMINISTRATIVAS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 18 DE NOVIEMBRE DE 2020.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL PÁRRAFO CUARTO Y SE ADICIONA EL PÁRRAFO QUINTO DEL ARTÍCULO 50, DE LA LEY DE RESPONSABILIDADES ADMINISTRATIVAS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 18 DE NOVIEMBRE DE 2020.**
 
 PRIMERO.- Remítase a la Jefatura de Gobierno para efectos de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1940,7 +1938,7 @@ SEGUNDO.- El presente decreto entrará en vigor el día siguiente de su publicac
 
 Palacio Legislativo del Congreso de la Ciudad de México, a los seis días del mes de octubre del año dos mil veinte.- POR LA MESA DIRECTIVA.- DIPUTADA MARGARITA SALDAÑA HERNÁNDEZ, PRESIDENTA.- DIPUTADA DONAJI OFELIA OLIVERA REYES, SECRETARIA.- DIPUTADO HÉCTOR BARRERA MARMOLEJO, SECRETARIO.- (Firmas) Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los trece días del mes de noviembre del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA EL ARTÍCULO 206 DEL CÓDIGO PENAL PARA EL DISTRITO FEDERAL. SE REFORMA EL ARTICULO 12 DE LA LEY PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN DE LA CIUDAD DE MÉXICO. SE MODIFICA LA FRACCIÓN I DEL ARTÍCULO 26 DE LA LEY DE CULTURA CÍVICA DE LA CIUDAD DE MÉXICO. SE MODIFICA EL PRIMER PÁRRAFO DEL ARTÍCULO 10, 65 Y 66 PÁRRAFO PRIMERO Y SE ADICIONA LA FRACCIÓN VIII BIS, AL APARTADO A, DEL ARTÍCULO 10, TODOS DE LA LEY DE ESTABLECIMIENTOS MERCANTILES PARA LA CIUDAD DE MÉXICO. SE MODIFICA EL PÁRRAFO PRIMERO DEL ARTÍCULO 7 Y SE LE ADICIONA LA FRACCIÓN I BIS AL ARTÍCULO 49, TODOS DE LA LEY DE RESPONSABILIDADES ADMINISTRATIVAS DE LA CIUDAD DE MÉXICO. SE MODIFICA EL PRIMER PÁRRAFO Y SE ADICIONA LA FRACCIÓN III BIS, AMBAS AL ARTÍCULO 5 DE LA LEY DE PROTECCIÓN Y FOMENTO AL EMPLEO DEL DISTRITO FEDERAL. Y SE ADICIONA LA FRACCIÓN XXXVIII BIS AL ARTÍCULO 9, LA FRACCIÓN VII AL ARTÍCULO 77, LA FRACCIÓN XI AL ARTÍCULO 86, LA FRACCIÓN XIX AL ARTÍCULO 129, Y SE MODIFICAN LAS FRACCIONES V Y VI DEL ARTÍCULO 77, LAS FRACCIONES IX Y X DEL ARTÍCULO 86, EL ARTÍCULO 117, LAS FRACCIONES XVII Y XVIII DEL ARTÍCULO 129, TODOS DE LA LEY DE EDUCACIÓN DE LA CIUDAD DE MÉXICO EL 15 DE JUNIO DE 2022
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA EL ARTÍCULO 206 DEL CÓDIGO PENAL PARA EL DISTRITO FEDERAL. SE REFORMA EL ARTICULO 12 DE LA LEY PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN DE LA CIUDAD DE MÉXICO. SE MODIFICA LA FRACCIÓN I DEL ARTÍCULO 26 DE LA LEY DE CULTURA CÍVICA DE LA CIUDAD DE MÉXICO. SE MODIFICA EL PRIMER PÁRRAFO DEL ARTÍCULO 10, 65 Y 66 PÁRRAFO PRIMERO Y SE ADICIONA LA FRACCIÓN VIII BIS, AL APARTADO A, DEL ARTÍCULO 10, TODOS DE LA LEY DE ESTABLECIMIENTOS MERCANTILES PARA LA CIUDAD DE MÉXICO. SE MODIFICA EL PÁRRAFO PRIMERO DEL ARTÍCULO 7 Y SE LE ADICIONA LA FRACCIÓN I BIS AL ARTÍCULO 49, TODOS DE LA LEY DE RESPONSABILIDADES ADMINISTRATIVAS DE LA CIUDAD DE MÉXICO. SE MODIFICA EL PRIMER PÁRRAFO Y SE ADICIONA LA FRACCIÓN III BIS, AMBAS AL ARTÍCULO 5 DE LA LEY DE PROTECCIÓN Y FOMENTO AL EMPLEO DEL DISTRITO FEDERAL. Y SE ADICIONA LA FRACCIÓN XXXVIII BIS AL ARTÍCULO 9, LA FRACCIÓN VII AL ARTÍCULO 77, LA FRACCIÓN XI AL ARTÍCULO 86, LA FRACCIÓN XIX AL ARTÍCULO 129, Y SE MODIFICAN LAS FRACCIONES V Y VI DEL ARTÍCULO 77, LAS FRACCIONES IX Y X DEL ARTÍCULO 86, EL ARTÍCULO 117, LAS FRACCIONES XVII Y XVIII DEL ARTÍCULO 129, TODOS DE LA LEY DE EDUCACIÓN DE LA CIUDAD DE MÉXICO EL 15 DE JUNIO DE 2022**
 
 Primero. - Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

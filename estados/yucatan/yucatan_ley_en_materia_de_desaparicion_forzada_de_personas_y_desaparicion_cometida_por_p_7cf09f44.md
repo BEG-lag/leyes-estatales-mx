@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-29'
 ---
 
 # Ley en Materia de Desaparición Forzada de Personas y Desaparición Cometida por Particulares para el Estado de Yucatán
@@ -1622,7 +1623,7 @@ Por el que se modifica la Ley en Materia de Desaparición Forzada de Personas y 
 
 Artículo único. Se adicionan las fracciones VIII y IX al artículo 2; se reforma el artículo 4; se reforma la fracción I, se adicionan la XIV y el último párrafo al artículo 5; se adicionan el Capítulo III denominado “De la Plataforma Única de Identidad”, conformado por los artículos 12 Bis y 12 Ter; el Capítulo IV denominado “De las obligaciones comunes”, conformado por los artículos del 12 Quater al 12 Nonies; el Capítulo V denominado “De la ficha de búsqueda, localización e identificación”, conformado por el artículo 12 Decies, todos los capítulos al Título Primero; se reforma el artículo 13; se adicionan los artículos del 13 Bis al 13 Septies; el Capítulo I Bis denominado “De la competencia de los delitos” al Título Segundo, conformado por los artículos 13 Octies y 13 Nonies; se adiciona el artículo 15 Bis; se reforma la fracción XXIV y se deroga la fracción XLVII del artículo 27; se reforma el párrafo segundo del artículo 45; se reforma la fracción I, y se adicionan las fracciones III Bis, XXVII y XXVIII, recorriéndose la actual XXVII para ser XXIX del artículo 47; se adicionan los artículos 50 Bis y 50 Ter; se reforman el párrafo segundo del artículo 58, el artículo 60; se adiciona el artículo 61 Bis; se reforma el segundo párrafo y se adiciona el sexto párrafo al artículo 62; se reforman el párrafo cuarto del artículo 72, la fracción III del artículo 81, el artículo 86; se adiciona el párrafo tercero al artículo 89, y se reforman los artículos 102, 104 y 107, todos de la Ley en Materia de Desaparición Forzada de Personas y Desaparición Cometida por Particulares para el Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor
 

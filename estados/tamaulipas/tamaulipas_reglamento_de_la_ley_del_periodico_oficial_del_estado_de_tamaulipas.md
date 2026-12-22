@@ -3,13 +3,14 @@ title: Reglamento de la Ley del Periódico Oficial del Estado de Tamaulipas
 slug: tamaulipas_reglamento_de_la_ley_del_periodico_oficial_del_estado_de_tamaulipas
 kind: reglamento
 jurisdiction: Tamaulipas
-last_reform: '2022-06-13'
+last_reform: '2022-06-09'
 articles: 31
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Reglamentos/Reg%20de%20la%20Ley%20del%20Periodico%20oficial%20del%20Estado%20de%20Tamaulipas%2013%20junio%2022.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-06-09'
 ---
 
 # Reglamento de la Ley del Periódico Oficial del Estado de Tamaulipas

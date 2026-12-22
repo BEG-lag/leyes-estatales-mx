@@ -8,7 +8,7 @@ articles: 13
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20Org%C3%A1nico%20para%20la%20implementaci%C3%B3n%20de%20la%20econom%C3%ADa%20digital%20de%20Jalisco%20%204.0.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2018-04-10'
 ---

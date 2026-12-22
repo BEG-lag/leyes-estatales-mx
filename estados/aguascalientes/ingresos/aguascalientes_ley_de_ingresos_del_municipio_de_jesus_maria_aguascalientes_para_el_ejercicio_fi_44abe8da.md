@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-26'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Jesús María, Aguascalientes para el Ejercicio Fiscal del Año 2026
@@ -4102,7 +4104,7 @@ Núm. | Concepto | Importe \$
 
 \| d) Mayor a 51 especies | 632.00
 
-7 | Por expedición de permiso para poda, trasplante, derribo o retiro de árbol caído, por cada árbol. NOMBRE COMÚN NOMBRE CIENTÍFICO Mezquite Prosopis laevigata Huizache Acacia farnesiana Encino Quercus Tepame Acacia pennatula Varaduz Eysenhardtia polystachya Mimbre Salix viminalis Laurel Laurus nobilis Palo bobo Annona glabra Tepozán Buddleja cordata Sauce Salix Sabino Taxodium mucronatum Álamo Populus Jacaranda Jacaranda mimosifolia Las especies que se incluyen en esta tabla, pagarán adicionalmente un 30.00% (treinta por ciento) más. |
+7 | Por expedición de permiso para poda, trasplante, derribo o retiro de árbol caído, por cada árbol. Las especies que se incluyen en esta tabla, pagarán adicionalmente un 30.00% (treinta por ciento) más. |
 
 NOMBRE COMÚN | NOMBRE CIENTÍFICO
 
@@ -6346,7 +6348,7 @@ Tratándose de violaciones a las disposiciones existentes en materia de Segurida
 
 Tratándose de la multa, se cuantificará conforme a la Unidad de Medida y Actualización (UMA) y podrá conmutarse total o parcialmente con trabajo en favor a la comunidad.
 
-El trabajo en favor a la comunidad se realizará conforme a los requisitos que establezca el Juzgado Cívico, las actividades disponibles y a la normatividad aplicable para el Municipio de Jesús María.
+El trabajo en favor a la comunidad se realizará conforme a los requisitos que establezca el Juzgado Cívico, las actividades disponibles y a la normatividad aplicable para el Municipio de Jesús María.
 
 Se otorgará un descuento por pronto pago, equivalente al 50.00% (cincuenta por ciento), en las multas de tránsito, a los contribuyentes infractores que paguen la multa dentro de los 5 (cinco) días hábiles posteriores a la emisión de la infracción, el descuento no aplica en infracciones que sean realizadas por motivo del uso de sustancias tóxicas, prohibidas o etílicas.
 

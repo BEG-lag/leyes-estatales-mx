@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-01-20'
 ---
 
 # Ley del Sistema Estatal de Protección Civil
@@ -1804,7 +1805,7 @@ El área a que se refiere este artículo mandará reponer el procedimiento, cuan
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que se expide la LEY DEL SISTEMA ESTATAL DE PROTECCIÓN CIVIL; publicado en el Periódico Oficial del Estado, el miércoles 20 de marzo de 2013, Número 8, Décima Sección, Tomo CDLV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que se expide la LEY DEL SISTEMA ESTATAL DE PROTECCIÓN CIVIL; publicado en el Periódico Oficial del Estado, el miércoles 20 de marzo de 2013, Número 8, Décima Sección, Tomo CDLV).**
 
 PRIMERO.- La presente Ley deberá publicarse en el Periódico Oficial del Estado y entrará al día siguiente de su publicación.
 
@@ -1820,7 +1821,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley del Sistema Estatal de Protección Civil, en materia de Gobierno Digital e Incorporación del Uso y Aprovechamiento Estratégico de las Tecnologías de la Información; publicado en el Periódico Oficial del Estado, el lunes 19 de octubre de 2015, Número 13, Sexta Sección, Tomo CDLXXXVI). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley del Sistema Estatal de Protección Civil, en materia de Gobierno Digital e Incorporación del Uso y Aprovechamiento Estratégico de las Tecnologías de la Información; publicado en el Periódico Oficial del Estado, el lunes 19 de octubre de 2015, Número 13, Sexta Sección, Tomo CDLXXXVI). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
@@ -1830,7 +1831,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1844,7 +1845,7 @@ C. DIÓDORO HUMBERTO CARRASCO ALTAMIRANO. Rúbrica. El Encargado de Despacho de 
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción XXVII del artículo 2 de la Ley del Sistema Estatal de Protección Civil; publicado en el Periódico Oficial del Estado, el miércoles 22 de enero de 2020, Número 15, Tercera Sección, Tomo DXXXVII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción XXVII del artículo 2 de la Ley del Sistema Estatal de Protección Civil; publicado en el Periódico Oficial del Estado, el miércoles 22 de enero de 2020, Número 15, Tercera Sección, Tomo DXXXVII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1856,7 +1857,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma los artículos 14, las fracciones I, II, III, IV, los incisos a), b) y el segundo párrafo de la fracción V del 20, el acápite del 24, el 29 y el segundo párrafo del 44 de la Ley del Sistema Estatal de Protección Civil.; publicado en el Periódico Oficial del Estado, el martes 2 de febrero de 2021, Número 1, Cuarta Sección, Tomo DL).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma los artículos 14, las fracciones I, II, III, IV, los incisos a), b) y el segundo párrafo de la fracción V del 20, el acápite del 24, el 29 y el segundo párrafo del 44 de la Ley del Sistema Estatal de Protección Civil.; publicado en el Periódico Oficial del Estado, el martes 2 de febrero de 2021, Número 1, Cuarta Sección, Tomo DL).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1868,7 +1869,7 @@ Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III 
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona los artículos 105 Bis y 105 Ter a la Ley del Sistema Estatal de Protección Civil; publicado en el Periódico Oficial del Estado, el martes 2 de febrero de 2021, Número 1, Quinta Sección, Tomo DL). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona los artículos 105 Bis y 105 Ter a la Ley del Sistema Estatal de Protección Civil; publicado en el Periódico Oficial del Estado, el martes 2 de febrero de 2021, Número 1, Quinta Sección, Tomo DL). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
@@ -1878,7 +1879,7 @@ Por lo tanto con fundamento en los establecido por el artículo 79 fracción III
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción VII del artículo 37 de la Ley del Sistema Estatal de Protección Civil; publicado en el Periódico Oficial del Estado, el viernes 8 de abril de 2022, Número 6, Tercera Edición Vespertina, Tomo DLXIV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción VII del artículo 37 de la Ley del Sistema Estatal de Protección Civil; publicado en el Periódico Oficial del Estado, el viernes 8 de abril de 2022, Número 6, Tercera Edición Vespertina, Tomo DLXIV).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1890,7 +1891,7 @@ Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III 
 
 **TRANSITORIO**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley de Ordenamiento Territorial y Desarrollo Urbano del Estado de Puebla, Ley para la Protección del Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla, Ley del Sistema Estatal de Protección Civil y del Código Penal del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el viernes 21 de octubre de 2022, Número 15, Edición Vespertina, Tomo DLXX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones de la Ley de Ordenamiento Territorial y Desarrollo Urbano del Estado de Puebla, Ley para la Protección del Ambiente Natural y el Desarrollo Sustentable del Estado de Puebla, Ley del Sistema Estatal de Protección Civil y del Código Penal del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el viernes 21 de octubre de 2022, Número 15, Edición Vespertina, Tomo DLXX).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1902,7 +1903,7 @@ Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III 
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción VI del artículo 30 y la fracción IX del artículo 63, de la Ley del Sistema Estatal de Protección Civil; publicado en el Periódico Oficial del Estado, el miércoles 21 de diciembre de 2022, Número 15, Vigésima Séptima Sección, Tomo DLXXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción VI del artículo 30 y la fracción IX del artículo 63, de la Ley del Sistema Estatal de Protección Civil; publicado en el Periódico Oficial del Estado, el miércoles 21 de diciembre de 2022, Número 15, Vigésima Séptima Sección, Tomo DLXXII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

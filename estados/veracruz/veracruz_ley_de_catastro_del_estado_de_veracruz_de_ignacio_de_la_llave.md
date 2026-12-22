@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-11-05'
 ---
 
 # Ley de Catastro del Estado de Veracruz de Ignacio de la Llave
@@ -882,9 +883,7 @@ https://legislacion.scjn.gob.mx/consulta/detalle- buscador?consArts=true&tPub=2&
 
 DECRETO 542 G.O. 21 DE MARZO DE 2003.
 
-CODIGO HACENDARIO PARA EL MUNICIPIO DE CORDOBA ESTADO DE VERACRUZ- LLAVE
-
-REFO
+CODIGO HACENDARIO PARA EL MUNICIPIO DE CORDOBA ESTADO DE VERACRUZ- LLAVE … REFO
 
 RMA TRANSITORIOS
 

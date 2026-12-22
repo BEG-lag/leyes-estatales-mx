@@ -3,7 +3,7 @@ title: Ley de Coordinación para la Sanidad Vegetal e Inocuidad Agrícola del Es
 slug: zacatecas_ley_de_coordinacion_para_la_sanidad_vegetal_e_inocuidad_agricola_del_estado_de_zacatecas
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2026-09-17'
+last_reform: '2026-09-16'
 articles: 151
 source: https://www.congresozac.gob.mx/65/ley&cual=380&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

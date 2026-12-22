@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-25'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Sayula, Jalisco para el ejercicio fiscal 2026
@@ -1268,7 +1270,9 @@ e) En todos los casos para aplicar estos beneficios, se deberá presentar copia 
 
 ###### Artículo 39.
 
-Este impuesto se causará y pagará, respecto de los actos o contratos, cuando su objeto sea la construcción, reconstrucción o ampliación de inmuebles, y de conformidad con lo previsto en el capítulo correspondiente de la Ley de Hacienda Municipal del Estado de Jalisco, aplicando la tasa de: | 1.40%;
+Este impuesto se causará y pagará, respecto de los actos o contratos, cuando su objeto sea la construcción, reconstrucción o ampliación de inmuebles, y de conformidad con lo previsto en el capítulo correspondiente de la Ley de Hacienda Municipal del Estado de Jalisco, aplicando la tasa de:
+
+1.40%;
 
 El porcentaje se aplicará sobre los costos de construcción publicados en las tablas de valores unitarios de terrenos y construcciones, ubicados en el Municipio de Sayula, Jalisco.
 
@@ -1330,7 +1334,7 @@ Los conceptos del artículo anterior son accesorios de las contribuciones y part
 
 ###### Artículo 44.
 
-Las multas derivadas del incumplimiento en el pago de contribuciones en la forma, fecha y términos que establezcan en esta ley y en las disposiciones fiscales respectivas, siempre que no esté considerado otro porcentaje en alguna otra disposición de esta ley o en alguna otra disposición fiscal, sobre el monto total de la obligación fiscal omitida, del: 25% a 55%. |
+Las multas derivadas del incumplimiento en el pago de contribuciones en la forma, fecha y términos que establezcan en esta ley y en las disposiciones fiscales respectivas, siempre que no esté considerado otro porcentaje en alguna otra disposición de esta ley o en alguna otra disposición fiscal, sobre el monto total de la obligación fiscal omitida, del: 25% a 55%.
 
 ###### Artículo 45.
 

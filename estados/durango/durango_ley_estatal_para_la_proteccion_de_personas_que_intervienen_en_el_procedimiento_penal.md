@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-03-05'
 ---
 
 # Ley Estatal para la Protección de Personas que Intervienen en el Procedimiento Penal
@@ -443,8 +444,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 DIP. MARÍA LUISA GONZÁLEZ ACHEM, PRESIDENTE; DIP. ALICIA GARCÍA VALENZUELA, SECRETARIA; DIP. RICARDO DEL RIVERO MARTÍNEZ, SECRETARIO. RÚBRICAS.
 
 DECRETO 262, LXVI LEGISLATURA, PERIÓDICO OFICIAL 95 BIS DE FECHA 27 DE NOVIEMBRE DE 2014.
-
-\-------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 62, LXVI LEGISLATURA, PERIODICO OFICIAL No. 19 DE FECHA 5 DE MARZO DE 2017.
 

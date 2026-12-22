@@ -11,7 +11,7 @@ captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 superseded_by: Código Nacional de Procedimientos Penales
-audit_note: Tiene cambios posteriores a la ley nacional de la materia (Código Nacional de Procedimientos Penales, DOF 2014-03-05), que abrogó las locales. Confirma si rige.
+audit_note: 'El Código Nacional de Procedimientos Penales (DOF 05-03-2014, transitorio Tercero) abrogó los códigos procesales penales de los estados para los procedimientos iniciados desde su entrada en vigor, a más tardar el 18-06-2016. Este texto sólo puede aplicar a asuntos anteriores. Una declaratoria local lo confirma: sigue rigiendo, en lo conducente, los procedimientos anteriores y queda abrogado conforme éstos se agotan.'
 ---
 
 # Código de Procedimientos Penales para el Estado de Zacatecas
@@ -3454,7 +3454,7 @@ El Secretario General de Gobierno,
 
 Lic. Alejandro Borrego Acuña.
 
-ARTICULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE CÓDIGO.
+**ARTICULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE CÓDIGO.**
 
 PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (19 DE JULIO DE 1967). PUBLICACIÓN ORIGINAL.
 
@@ -3662,7 +3662,7 @@ I. A las cero horas del día cinco de enero de dos mil quince, para los Distrito
 
 II. A las cero horas del día cuatro de enero de dos mil dieciséis, para los Distritos Judiciales de Pinos, Loreto, Sombrerete y Fresnillo.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo primero.- Publíquese la presente Declaratoria en el Periódico Oficial, Órgano del Gobierno del Estado, sesenta días naturales anteriores a la entrada en vigor en esta entidad federativa, del Código Nacional de Procedimientos Penales.
 

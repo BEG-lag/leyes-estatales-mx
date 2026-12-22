@@ -1,5 +1,5 @@
 ---
-title: Reglamento Interior de la Unidad de Evaluación y Control de la Comisión de Vigilancia de la Auditoría Superior del Edo. de Baja Califiornia Sur
+title: Reglamento Interior de la Unidad de Evaluación y Control de la Comisión de Vigilancia de la Auditoría Superior del Edo. de Baja California Sur
 slug: baja_california_sur_reglamento_interior_de_la_unidad_de_evaluacion_y_control_de_la_comision_de_vigil_12c1bd96
 kind: reglamento
 jurisdiction: Baja California Sur
@@ -12,7 +12,7 @@ audit: publicado
 audit_date: '2026-12-19'
 ---
 
-# Reglamento Interior de la Unidad de Evaluación y Control de la Comisión de Vigilancia de la Auditoría Superior del Edo. de Baja Califiornia Sur
+# Reglamento Interior de la Unidad de Evaluación y Control de la Comisión de Vigilancia de la Auditoría Superior del Edo. de Baja California Sur
 
 #### Capítulo I · Disposiciones Generales
 
@@ -736,7 +736,7 @@ Dado en el Salón de Sesiones del Poder Legislativo del Estado, en La Paz, Baja 
 
 *Párrafo reformado BOGE 31-05-2019*
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 *FE DE ERRATAS AL DECRETO No. 2599*
 

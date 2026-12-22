@@ -3,13 +3,14 @@ title: Ley de Ingresos del Municipio de El Limón, Jalisco para el ejercicio fis
 slug: jalisco_ley_de_ingresos_del_municipio_de_el_limon_jalisco_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Jalisco
-last_reform: '2025-12-23'
 articles: 106
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Ingresos/Ley%20de%20Ingresos%20del%20Municipio%20de%20El%20Lim%C3%B3n,%20Jalisco%20para%20el%20ejercicio%20fiscal%202026-300126.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-23'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de El Limón, Jalisco para el ejercicio fiscal 2026
@@ -3088,8 +3089,6 @@ IV. Enajenación de bienes inmuebles, siempre y cuando se cumplan las disposicio
 
 V. Otros productos de capital no especificados.
 
-.
-
 ### TÍTULO SEXTO · APROVECHAMIENTOS
 
 #### CAPÍTULO PRIMERO · APROVECHAMIENTOS DE TIPO CORRIENTE
@@ -3620,21 +3619,9 @@ Datos Informativos
 
 1\. Ingresos Derivados de Financiamientos con Fuente de Pago de Recursos de Libre Disposición \*\*
 
-\-
-
-\-
-
 2\. Ingresos Derivados de Financiamientos con Fuente de Pago de Transferencias Federales Etiquetadas
 
-\-
-
-\-
-
 3\. Ingresos Derivados de Financiamiento
-
-\-
-
-\-
 
 Formato 7 c) Resultados de Ingresos - LDF
 
@@ -3726,15 +3713,7 @@ Datos Informativos
 
 1\. Ingresos Derivados de Financiamientos con Fuente de Pago de Recursos de Libre Disposición \*\*
 
-\-
-
-\-
-
 2\. Ingresos Derivados de Financiamientos con Fuente de Pago de Transferencias Federales Etiquetadas
-
-\-
-
-\-
 
 3\. Ingresos Derivados de Financiamiento
 
@@ -3751,5 +3730,3 @@ APROBACIÓN: 28 de noviembre de 2025
 PUBLICACIÓN: 23 de diciembre de 2028 sec. XVIII
 
 VIGENCIA: 1 de enero de 2026
-
-PAGE \\\* MERGEFORMAT99

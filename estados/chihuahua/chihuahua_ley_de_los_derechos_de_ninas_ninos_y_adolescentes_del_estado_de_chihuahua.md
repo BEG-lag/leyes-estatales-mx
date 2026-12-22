@@ -3,7 +3,7 @@ title: Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Chihua
 slug: chihuahua_ley_de_los_derechos_de_ninas_ninos_y_adolescentes_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2025-04-09'
+last_reform: '2026-11-21'
 articles: 216
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1058.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -2612,7 +2612,7 @@ Publicado en el Periódico Oficial del Estado No. 15 del 22 de febrero de 2017
 
 ARTÍCULO QUINCUAGÉSIMO SEGUNDO.- Se reforma el artículo 193, segundo párrafo, de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, de conformidad a lo dispuesto por el último párrafo del artículo 202 de la Constitución Política del Estado de Chihuahua.
 
@@ -2636,7 +2636,7 @@ Publicado en el Periódico Oficial del Estado No. 10 del 1 de febrero de 2020
 
 ARTÍCULO ÚNICO.- Se REFORMAN los artículos 18, fracción I; 20, párrafo primero; 152; y la denominación del Capítulo Primero del Título Segundo; se ADICIONA el CAPÍTULO CUARTO BIS denominado De los Consejos Consultivos Estatal y Municipales, y los artículos 145 Bis al 145 Quinquies; todos de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el periódico Oficial del Estado.
 
@@ -2692,7 +2692,7 @@ ARTÍCULO SEGUNDO.- Se reforman los artículos 18, fracción XVIII; 88; 131, fra
 
 ARTÍCULO TERCERO.- Se reforman los artículos 16; y 61, fracción VIII. Se adicionan a los artículos 11, el párrafo segundo; 17, la fracción X; y 19 BIS; todos de la Ley que Regula la Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día 01 de enero del año 2022.
 
@@ -2716,7 +2716,7 @@ Publicado en el Periódico Oficial del Estado No. 36 del 4 de mayo de 2022
 
 ARTÍCULO ÚNICO.- Se ADICIONA al artículo 29, el párrafo sexto, de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2740,7 +2740,7 @@ ARTÍCULO PRIMERO.- Se REFORMAN los artículos 13, fracción XXXVIII; 14, segund
 
 ARTÍCULO SEGUNDO.- Se REFORMA el artículo 65, fracción IX de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Chihuahua.
 
-A R T Í C U L O S T R A N S I T O R I O S
+**ARTÍCULOS TRANSITORIOS**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2762,7 +2762,7 @@ Publicado en el Periódico Oficial del Estado No. 93 del 21 de noviembre de 2026
 
 ARTÍCULO ÚNICO.- Se REFORMA el artículo 7, fracción XV Bis; y se ADICIONAN al artículo 7, la fracción XV Ter; y los artículos 68 Bis, y 106 Quinquies; de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2858,11 +2858,11 @@ CAPÍTULO DÉCIMO MEDIOS DE DEFENSA | 200 Y 201
 
 TRANSITORIOS | DEL PRIMERO AL SÉPTIMO
 
-TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.E. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.E. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0588/2019 I P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0588/2019 I P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLYC/0758/2020 I P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLYC/0758/2020 I P.O. | DEL PRIMERO AL TERCERO**
 
 TRANSITORIOS DECRETO LXVI/RFLEY/1051/2021/XIII P.E. | DEL PRIMERO AL TERCERO
 

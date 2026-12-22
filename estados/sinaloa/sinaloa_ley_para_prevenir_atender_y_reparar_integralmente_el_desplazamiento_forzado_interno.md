@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-10-29'
 ---
 
 # Ley para Prevenir, Atender y Reparar Integralmente el Desplazamiento Forzado Interno
@@ -502,7 +503,7 @@ RICARDO MADRID PÉREZ
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_-
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, ADICIONES Y ADICIONES
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, ADICIONES Y ADICIONES**
 
 (Decreto No. 3, publicado en el P.O. No. 131, Primera Sección, del 29 de Octubre de 2021) NOTA: Las reformas y adición inherentes a la presente Ley se encuentran contenidas en el Artículo Séptimo de contenido.
 

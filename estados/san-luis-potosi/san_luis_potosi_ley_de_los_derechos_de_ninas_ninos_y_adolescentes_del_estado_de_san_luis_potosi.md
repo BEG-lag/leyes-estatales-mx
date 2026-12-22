@@ -4,12 +4,13 @@ slug: san_luis_potosi_ley_de_los_derechos_de_ninas_ninos_y_adolescentes_del_esta
 kind: ley
 jurisdiction: San Luis Potosí
 last_reform: '2026-12-03'
-articles: 160
+articles: 163
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/12/Ley%20de%20los%20Derechos%20Ni%C3%B1as%20y%20Ni%C3%B1os%20y%20Adolescentes%20%28al%20%2003%20de%20diciembre%20de%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-03'
 ---
 
 # Ley de los Derechos de Niñas Niños y Adolescentes del Estado de San Luis Potosi
@@ -670,7 +671,9 @@ Las autoridades podrán suspender el proceso de adopción cuando tengan razones 
 
 *ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
 
-ARTÍCULO 30 QUINQUE. Pueden ser adoptados niñas, niños y adolescentes que:
+###### ARTÍCULO 30 QUINQUE.
+
+Pueden ser adoptados niñas, niños y adolescentes que:
 
 I. No tengan quien ejerza sobre ellas o ellos la patria potestad;
 
@@ -752,11 +755,15 @@ En caso de que el adoptante sea extranjero con residencia permanente en el terri
 
 *ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
 
-ARTÍCULO 30 SEXDECIES. La adopción en todo caso será plena e irrevocable.
+###### ARTÍCULO 30 SEXDECIES.
+
+La adopción en todo caso será plena e irrevocable.
 
 *ADICIONADO, P.O. 27 DE OCTUBRE DE 2020*
 
-ARTÍCULO 30 SEPTENDECIES. El Sistema Estatal DIF y la Procuraduría de Protección celebrarán los convenios de colaboración que se consideren necesarios, para garantizar el derecho a vivir en familia, con las autoridades que se requiera.
+###### ARTÍCULO 30 SEPTENDECIES.
+
+El Sistema Estatal DIF y la Procuraduría de Protección celebrarán los convenios de colaboración que se consideren necesarios, para garantizar el derecho a vivir en familia, con las autoridades que se requiera.
 
 ###### ARTÍCULO 31.
 
@@ -2926,19 +2933,19 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 P.O. DEL EDO. DEL 13 DE MAYO DE 2025
 
-PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan a este Decreto.
 
 P.O DEL EDO. EL 29 DE MAYO DE 2025
 
-PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan a este Decreto.
 
 P.O. DEL EDO. EL 23 DE JUNIO DE 2025
 
-PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 

@@ -3,7 +3,7 @@ title: Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urban
 slug: chihuahua_ley_de_asentamientos_humanos_ordenamiento_territorial_y_desarrollo_urbano_del_es_0a80e98f
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2022-05-04'
+last_reform: '2026-04-18'
 articles: 382
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1429.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -5656,7 +5656,7 @@ Publicado en el Periódico Oficial del Estado No. 36 del 04 de mayo de 2022
 
 ARTÍCULO ÚNICO.- Se adicionan el artículo 190 Bis; y al artículo 349, fracción I, el inciso d), de la Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

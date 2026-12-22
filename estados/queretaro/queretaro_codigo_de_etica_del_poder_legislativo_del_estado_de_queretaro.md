@@ -3,6 +3,7 @@ title: Código de Ética del Poder Legislativo del Estado de Querétaro
 slug: queretaro_codigo_de_etica_del_poder_legislativo_del_estado_de_queretaro
 kind: codigo
 jurisdiction: Querétaro
+last_reform: '2019-07-26'
 articles: 10
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Codigos/COD-ID-03.pdf
 publisher: Legislatura del Estado de Querétaro
@@ -193,7 +194,9 @@ El Comité deberá sesionar por lo menos dos veces al año, previa convocatoria 
 
 La persona titular de la Secretaría Ejecutiva levantará un acta de los acuerdos y el seguimiento a los mismos, que se hayan sometido al Comité.
 
-TRANSITORIOS Artículo Primero. El presente Código entrará en vigor el día siguiente de su aprobación en el Pleno de la Quincuagésima Novena Legislatura del Estado de Querétaro.
+## TRANSITORIOS
+
+Artículo Primero. El presente Código entrará en vigor el día siguiente de su aprobación en el Pleno de la Quincuagésima Novena Legislatura del Estado de Querétaro.
 
 Artículo Segundo. Deberá crearse el Comité de Ética del Poder Legislativo del Estado de Querétaro, como un cuerpo colegiado encargado de vigilar el cumplimiento del presente Código, dentro los siguientes 30 días a partir de su aprobación
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2013-10-16'
 ---
 
 # Reglamento de la Ley de Desarrollo Forestal Sustentable para el Estado de Tamaulipas
@@ -711,8 +712,6 @@ Para la integración del Fondo para el Desarrollo Forestal del Estado, se podrá
 El Servicio Estatal Forestal propiciará la celebración de acuerdos y convenios de colaboración con instituciones de educación superior y de investigación de los sectores público y privado nacionales e internacionales, a fin de sumar esfuerzos financieros y humanos para el desarrollo de la investigación y fomento de los mecanismos de validación y transferencia de tecnología forestal.
 
 ###### ARTÍCULO 61.
-
-.
 
 El Servicio Estatal Forestal promoverá la ejecución de programas de cooperación internacional en materia forestal que coadyuven a la conservación y desarrollo de los recursos forestales en el Estado.
 

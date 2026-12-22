@@ -8,11 +8,44 @@ articles: 108
 source: https://www.congresocdmx.gob.mx/archivo-0ea260404b62f238091c18bcf0b984d0377f1f21.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2021-03-02'
+pending_reforms:
+- published: '2025-03-25'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-03-26'
+  articles:
+  - '4'
+  - '13'
+  - '42'
+  - '43'
+  - '44'
+  - '45'
+  - '47'
+  - '48'
+  - 48 Bis
+  - 48 Ter
+  - 48 Quater
+  - '82'
+- published: '2026-08-20'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-08-21'
+  articles:
+  - '4'
+  - '12'
+  - '20'
+  - '25'
+  - 55 Ter
+  - 55 Quater
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 20-08-2026 que este texto no incluye.
 ---
 
 # Ley para la Celebración de Espectáculos Públicos en la Ciudad de México
+
+### TÍTULO PRIMERO · DE LAS DISPOSICIONES GENERALES, COMPETENCIA Y ESPECTÁCULOS PÚBLICOS EN GENERAL
+
+#### CAPÍTULO I · De las Disposiciones Generales
 
 ###### Artículo 1o.
 
@@ -80,7 +113,7 @@ Los sujetos de la Ley son los Titulares, quienes están obligados a observar y c
 
 Cuando en los procedimientos que establece esta Ley, obren pruebas obtenidas por la Secretaría de Seguridad Ciudadana de la Ciudad de México con equipos y sistemas tecnológicos, las mismas se apreciarán y valorarán en términos de la Ley que regula el uso de tecnología para la Seguridad Pública vigente en la Ciudad de México. Para lo conducente deberá observarse lo establecido en la Ley de Protección a los Datos Personales en Posesión de Sujetos Obligados de la Ciudad de México.
 
-C A P Í T U L O I I D e l a C o m p e t e n c i a
+#### CAPÍTULO II · De la Competencia
 
 ###### Artículo 6o.
 
@@ -164,7 +197,7 @@ Las Ventanillas única y la de gestión proporcionarán gratuitamente a las pers
 
 La solicitud y el formato deberán ser los que determine la Administración y su contenido será lo suficientemente claro para su fácil llenado. La Alcaldía, a través de la Ventanilla única estará obligada a brindar la asesoría y orientación que al respecto solicite el interesado.
 
-C A P Í T U L O I I I D e l o s E s p e c t á c u l o s P ú b l i c o s e n G e n e r a l
+#### CAPÍTULO III · De los Espectáculos Públicos en General
 
 ###### Artículo 12.
 
@@ -228,9 +261,9 @@ XXV. Poner a disposición de las personas adultas mayores y personas con discapa
 
 XXVI. Las demás que se establezcan en la Ley y otras disposiciones aplicables.
 
-T Í T U L O S E G U N D O D E L A C E L E B R A C I Ó N D E L O S E S P E C T Á C U L O S P Ú B L I C O S
+### TÍTULO SEGUNDO · DE LA CELEBRACIÓN DE LOS ESPECTÁCULOS PÚBLICOS
 
-C A P Í T U L O I D i s p o s i c i o n e s G e n e r a l e s
+#### CAPÍTULO I · Disposiciones Generales
 
 ###### Artículo 13.
 
@@ -278,7 +311,7 @@ Cuando un Espectáculo público que haya sido notificado a la Alcaldía o cuente
 
 La Alcaldía podrá ordenar, en los casos en que sea factible, la devolución al público que lo solicite, de los importes que hayan pagado por el acceso.
 
-C A P Í T U L O I I D e l o s A v i s o s
+#### CAPÍTULO II · De los Avisos
 
 ###### Artículo 19.
 
@@ -328,7 +361,7 @@ La Alcaldía no podrá requerir que se anexe algún documento adicional al seña
 
 El aviso para la presentación de Espectáculos públicos se presentará por duplicado ante la Delegación con diez días hábiles de anticipación a la fecha en que se pretenda celebrar el Espectáculo público, a través de las Ventanillas única o la de gestión, y una copia del mismo se deberá devolver al interesado en forma inmediata, debidamente sellada.
 
-C A P Í T U L O I I I D e l o s P e r m i s o s
+#### CAPÍTULO III · De los Permisos
 
 ###### Artículo 24.
 
@@ -422,7 +455,7 @@ V. Que se cuente con espacio suficiente para estacionamiento.
 
 Cuando las Alcaldías autoricen la venta de cualquier tipo de bebida alcohólica, lo deberá hacer constar en el permiso correspondiente. Asimismo, deberá quedar consignada la forma en que se garantizó el cumplimiento a lo dispuesto por el artículo anterior.
 
-C A P Í T U L O I V D e l a V e n t a d e B o l e t o s
+#### CAPÍTULO IV · De la Venta de Boletos
 
 ###### Artículo 33.
 
@@ -476,11 +509,9 @@ I. Otorgar fianza a satisfacción de la Secretaría de Administración y Finanza
 
 II. El derecho de apartado es personal, pero podrá transferirse entre los particulares y dará preferencia a su poseedor para la adquisición del boleto específico de entrada, hasta 48 horas antes de la celebración del Espectáculo público.
 
-T Í T U L O T E R C E R O
+### TÍTULO TERCERO · DE LAS DISPOSICIONES APLICABLES A LOS DIFERENTES TIPOS DE ESPECTÁCULOS PÚBLICOS
 
-D E L A S D I S P O S I C I O N E S A P L I C A B L E S A L O S D I F E R E N T E S T I P O S D E E S P E C T Á C U L O S P Ú B L I C O S
-
-C A P Í T U L O I D e l o s E s p e c t á c u l o s D e p o r t i v o s
+#### CAPÍTULO I · De los Espectáculos Deportivos
 
 ###### Artículo 38.
 
@@ -502,7 +533,7 @@ En los Espectáculos deportivos en que participen equipos profesionales de tres 
 
 La Comisión del Espectáculo deportivo de que se trate nombrará a un comisionado que vigilará el cumplimiento del reglamento correspondiente.
 
-C A P Í T U L O I I D e l o s E s p e c t á c u l o s T a u r i n o s
+#### CAPÍTULO II · De los Espectáculos Taurinos
 
 ###### Artículo 42.
 
@@ -576,9 +607,7 @@ Las reses destinadas a la lidia en corridas de toros habrán de tener como míni
 
 No podrán lidiarse en corridas de toros o novilladas con picadores, reses que no estén inscritas en el Registro Obligatorio de Edades.
 
-C A P Í T U L O I I I
-
-D e l o s E s p e c t á c u l o s M u s i c a l e s , T e a t r a l e s , A r t í s t i c o s , C u l t u r a l e s y R e c r e a t i v o s
+#### CAPÍTULO III · De los Espectáculos Musicales, Teatrales, Artísticos, Culturales y Recreativos
 
 ###### Artículo 49.
 
@@ -616,7 +645,7 @@ En caso de que con antelación a la celebración de un Espectáculo público és
 
 Asimismo, deberá comunicarlo al público, por los mismos medios que utilizó para su difusión, indicando el domicilio y los horarios a los que podrá acudir el público para obtener la devolución de su dinero, lo cual deberá ser hecho en un plazo máximo de tres días hábiles.
 
-C A P Í T U L O I V D e l o s E s p e c t á c u l o s T r a d i c i o n a l e s
+#### CAPÍTULO IV · De los Espectáculos Tradicionales
 
 ###### Artículo 55.
 
@@ -722,7 +751,7 @@ En caso de que la autorización delegacional no se pronuncie dentro del plazo qu
 
 Los Titulares estarán obligados al cumplimiento de las disposiciones contenidas en el presente Título, en lo que les resulten aplicables.
 
-C A P Í T U L O V D e l o s E s p e c t á c u l o s M a s i v o s
+#### CAPÍTULO V · De los Espectáculos Masivos
 
 ###### Artículo 57.
 
@@ -750,9 +779,9 @@ III. Las medidas especiales de seguridad y logística que se instrumentarán par
 
 IV. Haber obtenido autorización de la Alcaldía para el aforo que se pretenda.
 
-T Í T U L O C U A R T O D E L A S C O M I S I O N E S D E E S P E C T Á C U L O S P Ú B L I C O S
+### TÍTULO CUARTO · DE LAS COMISIONES DE ESPECTÁCULOS PÚBLICOS
 
-C A P Í T U L O I D e l a s D i s p o s i c i o n e s G e n e r a l e s
+#### CAPÍTULO I · De las Disposiciones Generales
 
 ###### Artículo 61.
 
@@ -798,7 +827,7 @@ IV. El número de vocales que corresponda de acuerdo con el número total de sus
 
 Las personas que ocupen el cargo de presidentes, secretarios y tesoreros de las Comisiones serán designadas por la persona titular de la Jefatura de Gobierno de la Ciudad de México de entre sus miembros, de conformidad con lo dispuesto en el Reglamento del Espectáculo que corresponda.
 
-C A P Í T U L O I I D e l a s C o m i s i o n e s d e E s p e c t á c u l o s D e p o r t i v o s
+#### CAPÍTULO II · De las Comisiones de Espectáculos Deportivos
 
 ###### Artículo 65.
 
@@ -826,7 +855,7 @@ IV. Nombrar al comisionado en turno, para la realización de los Espectáculos d
 
 V. Las demás que se señalen en los Reglamentos correspondientes.
 
-C A P Í T U L O I I I D e l a C o m i s i ó n T a u r i n a
+#### CAPÍTULO III · De la Comisión Taurina
 
 ###### Artículo 68.
 
@@ -862,7 +891,7 @@ X. Fomentar el conocimiento, investigación y difusión de las raíces, antecede
 
 XI. Las demás que se señalen en el Reglamento respectivo.
 
-C A P Í T U L O I V D e l a C o m i s i ó n d e E s p e c t á c u l o s M u s i c a l e s , T e a t r a l e s , A r t í s t i c o s , C u l t u r a l e s y R e c r e a t i v o s
+#### CAPÍTULO IV · De la Comisión de Espectáculos Musicales, Teatrales, Artísticos, Culturales y Recreativos
 
 ###### Artículo 70.
 
@@ -924,11 +953,9 @@ I. Asesorar a la Administración en todo lo relacionado con la presentación, ce
 
 II. Las demás que se señalen en los Reglamentos correspondientes.
 
-T Í T U L O Q U I N T O
+### TÍTULO QUINTO · VERIFICACIÓN, MEDIDAS DE SEGURIDAD, SANCIONES Y RECURSO DE INCONFORMIDAD
 
-V E R I F I C A C I Ó N , M E D I D A S D E S E G U R I D A D , S A N C I O N E S Y R E C U R S O D E I N C O N F O R M I D A D
-
-C A P Í T U L O I D e l a V e r i f i c a c i ó n
+#### CAPÍTULO I · De la Verificación
 
 ###### Artículo 75.
 
@@ -938,7 +965,7 @@ Corresponde a las Alcaldías y a la Secretaría de Gestión Integral de Riesgos 
 
 La contravención a las disposiciones de la Ley dará lugar a la imposición de medidas de seguridad, sanciones económicas, clausura del establecimiento mercantil, suspensión del Espectáculo público, y revocación de oficio del permiso correspondiente, según sea el caso, de conformidad con las siguientes disposiciones.
 
-C A P Í T U L O I I D e l a s M e d i d a s d e S e g u r i d a d
+#### CAPÍTULO II · De las Medidas de Seguridad
 
 ###### Artículo 77.
 
@@ -960,7 +987,7 @@ Las medidas de seguridad tendrán la duración estrictamente necesaria para la c
 
 La imposición de medidas de seguridad se sujetará a lo dispuesto por la Ley de Procedimiento Administrativo de la Ciudad de México.
 
-C A P Í T U L O I I I D e l a s S a n c i o n e s
+#### CAPÍTULO III · De las Sanciones
 
 ###### Artículo 79.
 
@@ -1078,7 +1105,7 @@ Así como las establecidas en la Ley de Gestión Integral de Riesgos y Protecci�
 
 En los casos no previstos en el artículo anterior, la Alcaldía no podrá revocar de oficio el permiso y tendrá que interponer para su anulación el procedimiento de lesividad ante el Tribunal de Justicia Administrativa de la Ciudad de México, en los términos de la Ley de Procedimiento Administrativo de la Ciudad de México.
 
-C A P Í T U L O I V D e l a R e v o c a c i ó n d e O f i c i o d e l o s P e r m i s o s
+#### CAPÍTULO IV · De la Revocación de Oficio de los Permisos
 
 ###### Artículo 92.
 
@@ -1102,7 +1129,7 @@ Concluido el desahogo de las pruebas y, en su caso, formulados los alegatos, la 
 
 La simple notificación de la resolución en la que se determine la revocación de oficio del permiso, obliga a los Titulares a la suspensión del Espectáculo público de que se trate y, en consecuencia, a proceder conforme a las disposiciones de la Ley sobre el particular.
 
-C A P Í T U L O V D e l a s N o t i f i c a c i o n e s
+#### CAPÍTULO V · De las Notificaciones
 
 ###### Artículo 97.
 
@@ -1128,7 +1155,7 @@ Si habiendo dejado citatorio el interesado no se encuentra presente en la fecha 
 
 En caso de que en el establecimiento mercantil o lugar en el que se presente el Espectáculo público no se encuentre persona alguna con quién atender la diligencia, ésta se efectuará con cualquier vecino.
 
-C A P Í T U L O V I D e l R e c u r s o d e I n c o n f o r m i d a d
+#### CAPÍTULO VI · Del Recurso de Inconformidad
 
 ###### Artículo 102.
 
@@ -1152,7 +1179,7 @@ RECINTO DE LA ASAMBLEA DE REPRESENTANTES DEL DISTRITO FEDERAL, a dieciocho de di
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintisiete días del mes de diciembre de mil novecientos noventa y seis.- Ernesto Zedillo Ponce de León.- Rúbrica.- El Jefe del Departamento del Distrito Federal, Óscar Espinosa Villarreal.- Rúbrica.
 
-TRANSITORIOS DEL DECRETO QUE REFORMA LOS ARTÍCULOS 43, 68 Y 69 FRACCIÓN II DE LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 21 DE ENERO DE 2005.
+**TRANSITORIOS DEL DECRETO QUE REFORMA LOS ARTÍCULOS 43, 68 Y 69 FRACCIÓN II DE LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 21 DE ENERO DE 2005.**
 
 PRIMERO.- El presente decreto entrará en vigor el día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -1160,7 +1187,7 @@ SEGUNDO.- En tanto se expidan las disposiciones reglamentarias que se deriven de
 
 TERCERO.- Se derogan todas aquellas disposiciones que contravengan al presente Decreto.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN I DEL ARTÍCULO 43 y 47; SE ADICIONA UN PÁRRAFO A LA FRACCIÓN VIII DEL ARTÍCULO 4º, DE LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 12 DE JUNIO DE 2006.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN I DEL ARTÍCULO 43 y 47; SE ADICIONA UN PÁRRAFO A LA FRACCIÓN VIII DEL ARTÍCULO 4º, DE LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 12 DE JUNIO DE 2006.**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -1168,17 +1195,17 @@ SEGUNDO.- El Jefe de Gobierno del Distrito Federal, con motivos del presente Dec
 
 TERCERO.- Se derogan todas aquellas disposiciones que se opongan al presente decreto.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 14 DE JUNIO DE 2006.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 14 DE JUNIO DE 2006.**
 
 ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA Y ADICIONA LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 14 DE ENERO DE 2008.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA Y ADICIONA LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 14 DE ENERO DE 2008.**
 
 PRIMERO.- El presente Decreto entrará en vigor al siguiente día de su publicación en la Gaceta Oficial del Distrito Federal.
 
 SEGUNDO.- Publíquese en la Gaceta Oficial del Distrito Federal y para su mayor difusión en el Diario Oficial de la Federación.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN Y REFORMAN DIVERSAS DISPOSICIONES DE LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS DEL DISTRITO FEDERAL Y SE
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN Y REFORMAN DIVERSAS DISPOSICIONES DE LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS DEL DISTRITO FEDERAL Y SE**
 
 *ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE PROTECCIÓN CIVIL PARA EL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 10 DE DICIEMBRE DE 2008.*
 
@@ -1188,7 +1215,7 @@ SEGUNDO. El Gobierno del Distrito Federal deberá expedir la reglamentación y p
 
 TERCERO. Publíquese para su mayor difusión en el Diario Oficial de la Federación.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE EXPIDE LA LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL; SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL; SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE PROCEDIMIENTO ADMINISTRATIVO DEL DISTRITO FEDERAL; SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS EN EL DISTRITO FEDERAL Y SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE PROTECCIÓN CIVIL PARA EL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 26 DE ENERO DE 2009.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE EXPIDE LA LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL; SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL; SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE PROCEDIMIENTO ADMINISTRATIVO DEL DISTRITO FEDERAL; SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS EN EL DISTRITO FEDERAL Y SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE PROTECCIÓN CIVIL PARA EL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 26 DE ENERO DE 2009.**
 
 PRIMERO. Publíquese en el Gaceta Oficial del Distrito Federal y para su mayor difusión en el Diario Oficial de la Federación.
 
@@ -1220,19 +1247,19 @@ OCTAVO.- Los procedimientos iniciados con anterioridad a la entrada en vigor del
 
 NOVENO.- Los establecimientos mercantiles que actualmente para su funcionamiento cuentan con licencia de funcionamiento ya sea tipo “A”, o tipo “B” y requieran de Licencia de Funcionamiento ordinaria o especial según corresponda, al momento de la revalidación se les sustituirá por el tipo de licencia según atañe.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA EL ARTÍCULO 5 BIS A LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS DEL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 13 DE ABRIL DEL 2009.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA EL ARTÍCULO 5 BIS A LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS DEL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 13 DE ABRIL DEL 2009.**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
 SEGUNDO.- Se derogan todas las disposiciones legales y administrativas que se opongan a la presente.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS EN EL DISTRITO FEDERAL PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 18 DE NOVIEMBRE DE 2011.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS EN EL DISTRITO FEDERAL PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 18 DE NOVIEMBRE DE 2011.**
 
 PRIMERO.- Publíquese el presente decreto en la Gaceta Oficial del Distrito Federal.
 
 SEGUNDO.- El presente decreto entrara en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 15 DE JULIO DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 15 DE JULIO DE 2014.**
 
 PRIMERO.- Túrnese al Jefe de Gobierno del Distrito Federal para su promulgación y publicación en la Gaceta Oficial del Distrito Federal y en el Diario Oficial de la Federación, para su mayor difusión.
 
@@ -1240,7 +1267,7 @@ SEGUNDO.- El presente Decreto entrará en vigor a los 365 días posteriores a su
 
 TERCERO.- Los empleados y los titulares de espectáculos públicos que presenten un espectáculo circense en el Distrito Federal que cuenten con registro, permiso, autorización de posesión y traslado de animales silvestres, así como el certificado de cumplimiento de la legislación en materia de bienestar animal expedido por la autoridad federal correspondiente, tendrán un plazo de 365 días para adecuar su espectáculo en el territorio del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal.
 
@@ -1250,7 +1277,7 @@ TERCERO.- Las reformas contenidas en el presente decreto no se aplicarán de man
 
 CUARTO.- Las referencias que se hagan del salario mínimo en las normas locales vigentes, incluso en aquellas pendientes de publicar o de entrar en vigor, se entenderán hechas a la Unidad de Cuenta de la Ciudad de México, a partir de la entrada en vigor del presente Decreto.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 02 DE NOVIEMBRE DE 2017.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 02 DE NOVIEMBRE DE 2017.**
 
 Primero.- La Secretaría de Protección Civil de la Ciudad de México diseñará en un plazo no mayor a 90 días hábiles un registro electrónico que se actualizará de manera mensual y será dado a conocer al público en general en el portal de la dependencia anteriormente señalada. El registro deberá de contener lo siguiente:
 
@@ -1270,7 +1297,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los treinta días del mes de octubre del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA. FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE PROTECCIÓN CIVIL, FAUSTO LUGO GARCÍA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICONAN, DEROGAN Y REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE PROTECCIÓN A LOS ANIMALES DE LA CIUDAD DE MÉXICO Y DE LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE MAYO DE 2018.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICONAN, DEROGAN Y REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE PROTECCIÓN A LOS ANIMALES DE LA CIUDAD DE MÉXICO Y DE LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE MAYO DE 2018.**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -1284,7 +1311,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los treinta días del mes de abril del año dos mil dieciocho.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.- EL SECRETARIO DE GOBIERNO, GUILLERMO OROZCO LORETO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, TANYA MÜLLER GARCÍA.- FIRMA.- EL SECRETARIO DE PROTECCIÓN CIVIL, FAUSTO LUGO GARCÍA.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE MODIFICA LA DENOMINACIÓN DE LA LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL Y DE LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS EN EL DISTRITO FEDERAL; Y SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL DE LA CIUDAD DE MÉXICO, DE LA LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL, DE LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS EN EL DISTRITO FEDERAL, ASÍ COMO DEL CÓDIGO CIVIL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 02 DE MARZO DE 2021.
+**TRANSITORIO DEL DECRETO POR EL QUE SE MODIFICA LA DENOMINACIÓN DE LA LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL Y DE LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS EN EL DISTRITO FEDERAL; Y SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL DE LA CIUDAD DE MÉXICO, DE LA LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL, DE LA LEY PARA LA CELEBRACIÓN DE ESPECTÁCULOS PÚBLICOS EN EL DISTRITO FEDERAL, ASÍ COMO DEL CÓDIGO CIVIL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 02 DE MARZO DE 2021.**
 
 PRIMERO. - Publíquese en la Gaceta Oficial de la Ciudad de México para su conocimiento y en el Diario Oficial de la Federación para su mayor difusión.
 

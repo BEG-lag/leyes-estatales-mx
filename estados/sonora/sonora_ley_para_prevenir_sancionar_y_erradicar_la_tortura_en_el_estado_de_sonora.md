@@ -3,9 +3,10 @@ title: Ley para Prevenir, Sancionar y Erradicar la Tortura en el Estado de Sonor
 slug: sonora_ley_para_prevenir_sancionar_y_erradicar_la_tortura_en_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2017-09-26'
+last_reform: '2017-08-03'
 articles: 14
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/qJm_RL6GTTbFkVbvCDe0kV4kCcmioZEy.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: publicado
@@ -167,7 +168,7 @@ En todo lo no previsto en la presente Ley regirán supletoriamente, siempre que 
 
 Artículo Único.- La presente Ley entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -177,7 +178,7 @@ LEY 182; B. O. No. 43 SECCIÓN VI de fecha 27 de noviembre de 2014.
 
 DECRETO No. 148; B. O. No. 10, sección III, de fecha 03 de agosto de 2017, que reforma el párrafo primero del artículo 5.
 
-I N D I C E
+INDICE
 
 LEY PARA PREVENIR, SANCIONAR Y ERRADICAR LA TORTURA EN EL ESTADO DE SONORA……………………………………………………………………………………..5
 

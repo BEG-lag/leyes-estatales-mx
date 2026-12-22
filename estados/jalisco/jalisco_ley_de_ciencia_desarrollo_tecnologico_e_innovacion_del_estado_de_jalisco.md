@@ -8,7 +8,7 @@ articles: 65
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20de%20Ciencia,%20Desarrollo%20Tecnol%C3%B3gico%20e%20Innovaci%C3%B3n%20del%20Estado%20de%20Jalisco-250424.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2023-10-07'
 ---
@@ -933,25 +933,25 @@ ROBERTO LÓPEZ LARA
 
 (RÚBRICA)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27259/LXII
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27259/LXII**
 
 PRIMERO. El presente decreto entrará en vigor el día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-ARTICULOS TRANSITORIOS DEL DECRETO 27857/LXII/19
+**ARTICULOS TRANSITORIOS DEL DECRETO 27857/LXII/19**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco".
 
 SEGUNDO. En un plazo que no excederá de ciento ochenta días hábiles a partir de la vigencia del presente Decreto, el Ejecutivo del Estado deberá realizar las adecuaciones reglamentarias necesarias para su cumplimiento.
 
-TRANSITORIOS DEL DECRETO 28314/LXII/21
+**TRANSITORIOS DEL DECRETO 28314/LXII/21**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
 SEGUNDO. El Ejecutivo del Estado deberá realizar las adecuaciones reglamentarias en materia de educación a efecto de estar en aptitud de implementar mecanismos, acciones y metodologías que considere necesarias para llevar a cabo lo establecido en este decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29250/LXIII/23
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29250/LXIII/23**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

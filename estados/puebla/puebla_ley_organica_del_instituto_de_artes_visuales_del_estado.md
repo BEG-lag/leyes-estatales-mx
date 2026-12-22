@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1979-11-30'
 ---
 
 # Ley Orgánica del Instituto de Artes Visuales del Estado
@@ -718,7 +719,7 @@ El Consejo Técnico Consultivo integrará la Comisión de Honor compuesta de cin
 
 ## TRANSITORIOS
 
-(Del Decreto que aprueba la Ley Orgánica del Instituto de Artes Visuales del Estado de Puebla, publicado en el Periódico Oficial el día viernes 30 de noviembre de 1979, numero 44, tomo CCXXIII).
+**(Del Decreto que aprueba la Ley Orgánica del Instituto de Artes Visuales del Estado de Puebla, publicado en el Periódico Oficial el día viernes 30 de noviembre de 1979, numero 44, tomo CCXXIII).**
 
 Artículo primero. El Consejo Técnico Consultivo, dentro de los 90 días de la promulgación de esta Ley, elaborará y presentará al Titular de la Secretaría de Educación y Bienestar Social, para su aprobación, el Reglamento de la propia Ley.
 

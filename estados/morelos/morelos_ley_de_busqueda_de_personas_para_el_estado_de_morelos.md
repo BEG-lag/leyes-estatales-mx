@@ -3,7 +3,7 @@ title: Ley de Búsqueda de Personas para el Estado de Morelos
 slug: morelos_ley_de_busqueda_de_personas_para_el_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2026-01-21'
+last_reform: '2025-12-31'
 articles: 134
 source: https://marcojuridico.morelos.gob.mx/documentos/2850/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
@@ -53,17 +53,17 @@ IX. Reconocer la existencia y funciones del Centro Nacional de Identificación H
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO PRIMERO dispositivo del Decreto No. 1102, publicado en el Periódico Oficial “Tierra y Libertad”, número 6510 Alcance, de fecha 2025/12/31. Vigencia: 2026/01/01. Antes decía: Artículo 2.- La presente Ley tiene por objeto:*
 
-I. Determinar la distribución de competencias y la forma de coordinación entre las autoridades federales, estatales y municipales, así como con las de otras entidades federativas, para buscar a las personas desaparecidas y esclarecer los hechos; prevenir, investigar y erradicar los delitos en materia de desaparición forzada de personas, desaparición cometida por particulares, y los demás delitos vinculados que establece la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas.
+*I. Determinar la distribución de competencias y la forma de coordinación entre las autoridades federales, estatales y municipales, así como con las de otras entidades federativas, para buscar a las personas desaparecidas y esclarecer los hechos; prevenir, investigar y erradicar los delitos en materia de desaparición forzada de personas, desaparición cometida por particulares, y los demás delitos vinculados que establece la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas.*
 
-II. Establecer el Sistema de Búsqueda de Personas del Estado de Morelos;
+*II. Establecer el Sistema de Búsqueda de Personas del Estado de Morelos;*
 
-III. Regular a la Comisión de Búsqueda de Personas del Estado de Morelos;
+*III. Regular a la Comisión de Búsqueda de Personas del Estado de Morelos;*
 
-IV. Garantizar la protección integral de los derechos de las personas desaparecidas hasta que se conozca su destino o paradero; la atención, la asistencia, la protección y, en su caso, la reparación integral y las garantías de no repetición, en términos de la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas, esta Ley y la legislación aplicable;
+*IV. Garantizar la protección integral de los derechos de las personas desaparecidas hasta que se conozca su destino o paradero; la atención, la asistencia, la protección y, en su caso, la reparación integral y las garantías de no repetición, en términos de la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas, esta Ley y la legislación aplicable;*
 
-V. Crear el Registro de Personas Desaparecidas del Estado de Morelos como parte integrante del Registro Nacional; y,
+*V. Crear el Registro de Personas Desaparecidas del Estado de Morelos como parte integrante del Registro Nacional; y,*
 
-VI. Establecer la forma de participación de los Familiares y demás víctimas indirectas en el diseño, implementación, monitoreo y evaluación de las acciones de búsqueda e identificación de Personas Desaparecidas, garantizando la coadyuvancia en las etapas de la investigación, de manera que puedan verter sus opiniones, recibir información, aportar indicios o evidencias.
+*VI. Establecer la forma de participación de los Familiares y demás víctimas indirectas en el diseño, implementación, monitoreo y evaluación de las acciones de búsqueda e identificación de Personas Desaparecidas, garantizando la coadyuvancia en las etapas de la investigación, de manera que puedan verter sus opiniones, recibir información, aportar indicios o evidencias.*
 
 ###### Artículo 3.
 
@@ -161,79 +161,79 @@ XL. Víctimas, aquellas personas a las que hace referencia la Ley General de Ví
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO PRIMERO dispositivo del Decreto No. 1102, publicado en el Periódico Oficial “Tierra y Libertad”, número 6510 Alcance, de fecha 2025/12/31. Vigencia: 2026/01/01. Antes decía: Artículo 4.- Para efectos de esta Ley se entiende por:*
 
-I. Alerta Amber: el protocolo que establece una herramienta eficaz de difusión, que ayuda a la pronta localización y recuperación de niñas, niños y adolescentes que se encuentren en riesgo inminente de sufrir daño grave por motivo de no localización o cualquier circunstancia donde se presuma la comisión de algún delito ocurrido en territorio nacional;
+*I. Alerta Amber: el protocolo que establece una herramienta eficaz de difusión, que ayuda a la pronta localización y recuperación de niñas, niños y adolescentes que se encuentren en riesgo inminente de sufrir daño grave por motivo de no localización o cualquier circunstancia donde se presuma la comisión de algún delito ocurrido en territorio nacional;*
 
-II. Alerta Plateada: a la alerta sobre la desaparición de adultos mayores;
+*II. Alerta Plateada: a la alerta sobre la desaparición de adultos mayores;*
 
-III. Banco Nacional de Datos Forenses: a la herramienta del Sistema Nacional que concentra las bases de datos de las entidades federativas y de la federación; así como, otras bases de datos que tengan información forense relevante para la búsqueda e identificación de Personas Desaparecidas;
+*III. Banco Nacional de Datos Forenses: a la herramienta del Sistema Nacional que concentra las bases de datos de las entidades federativas y de la federación; así como, otras bases de datos que tengan información forense relevante para la búsqueda e identificación de Personas Desaparecidas;*
 
-IV. Búsqueda inmediata: el inicio de las acciones de búsqueda de oficio, sin dilación y con celeridad de la persona desaparecida por parte de las autoridades del Estado de Morelos luego de que han tomado conciencia de los hechos, mediante la denuncia, el reporte o la noticia.
+*IV. Búsqueda inmediata: el inicio de las acciones de búsqueda de oficio, sin dilación y con celeridad de la persona desaparecida por parte de las autoridades del Estado de Morelos luego de que han tomado conciencia de los hechos, mediante la denuncia, el reporte o la noticia.*
 
-V. Centro Nacional: al Centro Nacional de Identificación Humana, herramienta del Sistema Nacional, adscrito orgánicamente a la Comisión Nacional;
+*V. Centro Nacional: al Centro Nacional de Identificación Humana, herramienta del Sistema Nacional, adscrito orgánicamente a la Comisión Nacional;*
 
-VI. Comisión Estatal de Seguridad: a la Comisión Estatal de Seguridad Pública del Estado de Morelos;
+*VI. Comisión Estatal de Seguridad: a la Comisión Estatal de Seguridad Pública del Estado de Morelos;*
 
-VII. Comisión de Víctimas: a la Comisión Ejecutiva de Atención y Reparación a Víctimas del Estado de Morelos;
+*VII. Comisión de Víctimas: a la Comisión Ejecutiva de Atención y Reparación a Víctimas del Estado de Morelos;*
 
-VIII. Comisión Nacional: a la Comisión Nacional de Búsqueda de Personas;
+*VIII. Comisión Nacional: a la Comisión Nacional de Búsqueda de Personas;*
 
-IX. Comisión de Búsqueda: a la Comisión de Búsqueda de Personas del Estado de Morelos;
+*IX. Comisión de Búsqueda: a la Comisión de Búsqueda de Personas del Estado de Morelos;*
 
-X. Consejo Ciudadano: Al Consejo Ciudadano de la Comisión de Búsqueda de Personas del Estado de Morelos, órgano del Sistema de Búsqueda de Personas del Estado de Morelos;
+*X. Consejo Ciudadano: Al Consejo Ciudadano de la Comisión de Búsqueda de Personas del Estado de Morelos, órgano del Sistema de Búsqueda de Personas del Estado de Morelos;*
 
-XI. Coordinación General de Servicios Periciales: a los Servicios Periciales de la Fiscalía General del Estado de Morelos;
+*XI. Coordinación General de Servicios Periciales: a los Servicios Periciales de la Fiscalía General del Estado de Morelos;*
 
-XII. Declaración Especial de Ausencia: a la Declaración Especial de Ausencia por Desaparición;
+*XII. Declaración Especial de Ausencia: a la Declaración Especial de Ausencia por Desaparición;*
 
-XIII. Familiares: a las personas que, en términos de la legislación aplicable, tengan parentesco con la Persona Desaparecida por consanguinidad o afinidad, en línea recta ascendente y descendente sin limitación de grado; en línea transversal hasta el cuarto grado; él o la cónyuge, la concubina o concubinario o, en su caso, quienes estén sujetos al régimen de sociedad en convivencia u otras figuras jurídicas análogas.
+*XIII. Familiares: a las personas que, en términos de la legislación aplicable, tengan parentesco con la Persona Desaparecida por consanguinidad o afinidad, en línea recta ascendente y descendente sin limitación de grado; en línea transversal hasta el cuarto grado; él o la cónyuge, la concubina o concubinario o, en su caso, quienes estén sujetos al régimen de sociedad en convivencia u otras figuras jurídicas análogas.*
 
-XIV. Fiscalía Especializada: a la Fiscalía Especializada para la Investigación y Persecución de los delitos de Desaparición Forzada de Personas y Desaparición Cometida por Particulares y búsqueda de personas desaparecidas de la Fiscalía General del Estado de Morelos;
+*XIV. Fiscalía Especializada: a la Fiscalía Especializada para la Investigación y Persecución de los delitos de Desaparición Forzada de Personas y Desaparición Cometida por Particulares y búsqueda de personas desaparecidas de la Fiscalía General del Estado de Morelos;*
 
-XV. Fiscalía General: a la Fiscalía General del Estado de Morelos;
+*XV. Fiscalía General: a la Fiscalía General del Estado de Morelos;*
 
-XVI. Ley de Víctimas: a la Ley de Víctimas para el Estado de Morelos;
+*XVI. Ley de Víctimas: a la Ley de Víctimas para el Estado de Morelos;*
 
-XVII. Ley General: a la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas;
+*XVII. Ley General: a la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas;*
 
-XVIII. Noticia: a la comunicación hecha por cualquier medio, distinto al reporte o la denuncia, mediante la cual, la autoridad competente conoce de la desaparición de una persona;
+*XVIII. Noticia: a la comunicación hecha por cualquier medio, distinto al reporte o la denuncia, mediante la cual, la autoridad competente conoce de la desaparición de una persona;*
 
-XIX. Patrón: término empleado cuando hay dos o más casos que presentan similitudes. Es decir, cuando un conjunto de desapariciones puede ser interpretadas o explicadas a partir de la existencia de dos o más factores que se relacionan de forma similar produciendo efectos parecidos.
+*XIX. Patrón: término empleado cuando hay dos o más casos que presentan similitudes. Es decir, cuando un conjunto de desapariciones puede ser interpretadas o explicadas a partir de la existencia de dos o más factores que se relacionan de forma similar produciendo efectos parecidos.*
 
-XX. Persona Desaparecida: a la persona cuyo paradero y/o ubicación se desconoce;
+*XX. Persona Desaparecida: a la persona cuyo paradero y/o ubicación se desconoce;*
 
-XXI. Principios Rectores para la Búsqueda de Personas Desaparecidas: a los Principios Rectores para la Búsqueda de Personas Desaparecidas aprobados por el Comité Contra la Desaparición Forzada, de la Organización de las Naciones Unidas;
+*XXI. Principios Rectores para la Búsqueda de Personas Desaparecidas: a los Principios Rectores para la Búsqueda de Personas Desaparecidas aprobados por el Comité Contra la Desaparición Forzada, de la Organización de las Naciones Unidas;*
 
-XXII. Protocolo Homologado de Búsqueda: Al Protocolo Homologado para la Búsqueda de Personas Desaparecidas;
+*XXII. Protocolo Homologado de Búsqueda: Al Protocolo Homologado para la Búsqueda de Personas Desaparecidas;*
 
-XXIII. Protocolo Homologado de Investigación: protocolo Homologado para la investigación de los delitos de Desaparición Forzada y desaparición cometida por particulares;
+*XXIII. Protocolo Homologado de Investigación: protocolo Homologado para la investigación de los delitos de Desaparición Forzada y desaparición cometida por particulares;*
 
-XXIV. Protocolo de Búsqueda de Niñas, Niños y Adolescentes: al Protocolo Adicional para la Búsqueda de Niñas, Niños y Adolescentes;
+*XXIV. Protocolo de Búsqueda de Niñas, Niños y Adolescentes: al Protocolo Adicional para la Búsqueda de Niñas, Niños y Adolescentes;*
 
-XXV. Protocolo Alba: Al Protocolo de Búsqueda de mujeres y niñas;
+*XXV. Protocolo Alba: Al Protocolo de Búsqueda de mujeres y niñas;*
 
-XXVI. Registro Nacional: al Registro Nacional de Personas Desaparecidas que concentra la información de los registros de Personas Desaparecidas, tanto de la Federación como de las Entidades Federativas, señalado en la Ley General;
+*XXVI. Registro Nacional: al Registro Nacional de Personas Desaparecidas que concentra la información de los registros de Personas Desaparecidas, tanto de la Federación como de las Entidades Federativas, señalado en la Ley General;*
 
-XXVII. Registro Nacional de Personas Fallecidas y No Identificadas, por sus siglas RNPD: al Registro Nacional de Personas Fallecidas No Identificadas y No Reclamadas que concentra la información forense procesada de la localización, recuperación, identificación y destino final de los restos tanto de la Federación como de las entidades federativas, cualquiera que sea su origen;
+*XXVII. Registro Nacional de Personas Fallecidas y No Identificadas, por sus siglas RNPD: al Registro Nacional de Personas Fallecidas No Identificadas y No Reclamadas que concentra la información forense procesada de la localización, recuperación, identificación y destino final de los restos tanto de la Federación como de las entidades federativas, cualquiera que sea su origen;*
 
-XXVIII. Registro de Personas Fallecidas: al Registro de Personas Fallecidas No Identificadas y No Reclamadas en el Estado de Morelos;
+*XXVIII. Registro de Personas Fallecidas: al Registro de Personas Fallecidas No Identificadas y No Reclamadas en el Estado de Morelos;*
 
-XXIX. Registro de Personas Desaparecidas: al Registro de Personas Desaparecidas en el Estado de Morelos;
+*XXIX. Registro de Personas Desaparecidas: al Registro de Personas Desaparecidas en el Estado de Morelos;*
 
-XXX. Registro Nacional de Fosas: al Registro Nacional de Fosas Comunes y de Fosas Clandestinas, que concentra la información respecto de las fosas comunes que existen en los cementerios y panteones de todos los municipios del país, así como de las fosas clandestinas que la Fiscalía General de la República y las Fiscalías Locales localicen;
+*XXX. Registro Nacional de Fosas: al Registro Nacional de Fosas Comunes y de Fosas Clandestinas, que concentra la información respecto de las fosas comunes que existen en los cementerios y panteones de todos los municipios del país, así como de las fosas clandestinas que la Fiscalía General de la República y las Fiscalías Locales localicen;*
 
-XXXI. Registro de Fosas: al Registro de Fosas Comunes y de Fosas Clandestinas en el Estado de Morelos, que concentra la información respecto de las fosas comunes que existen en los cementerios y panteones de los treinta y seis municipios, así como de las fosas clandestinas que la Fiscalía Especializada localice;
+*XXXI. Registro de Fosas: al Registro de Fosas Comunes y de Fosas Clandestinas en el Estado de Morelos, que concentra la información respecto de las fosas comunes que existen en los cementerios y panteones de los treinta y seis municipios, así como de las fosas clandestinas que la Fiscalía Especializada localice;*
 
-XXXII. Reporte: a la comunicación mediante la cual la autoridad competente conoce de la desaparición de una persona;
+*XXXII. Reporte: a la comunicación mediante la cual la autoridad competente conoce de la desaparición de una persona;*
 
-XXXIII. Sistema de Búsqueda: al Sistema de Búsqueda de Personas del Estado de Morelos;
+*XXXIII. Sistema de Búsqueda: al Sistema de Búsqueda de Personas del Estado de Morelos;*
 
-XXXIV. Sistema Nacional: Al Sistema Nacional de Búsqueda de Personas;
+*XXXIV. Sistema Nacional: Al Sistema Nacional de Búsqueda de Personas;*
 
-XXXV. Tratados: a los tratados internacionales de los que el Estado Mexicano sea parte;
+*XXXV. Tratados: a los tratados internacionales de los que el Estado Mexicano sea parte;*
 
-XXXVI. Unidades de Búsqueda: a las Unidades de Derechos Humanos, Búsqueda de Personas y Atención a Víctimas de los municipios; y,
+*XXXVI. Unidades de Búsqueda: a las Unidades de Derechos Humanos, Búsqueda de Personas y Atención a Víctimas de los municipios; y,*
 
-XXXVII. Víctimas: aquellas personas a las que hace referencia la Ley General de Víctimas y la Ley de Víctimas para el Estado de Morelos y demás disposiciones aplicables.
+*XXXVII. Víctimas: aquellas personas a las que hace referencia la Ley General de Víctimas y la Ley de Víctimas para el Estado de Morelos y demás disposiciones aplicables.*
 
 ###### Artículo 5.
 
@@ -243,35 +243,35 @@ Las acciones, medidas y procedimientos establecidos en esta Ley son diseñados, 
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO PRIMERO dispositivo del Decreto No. 1102, publicado en el Periódico Oficial “Tierra y Libertad”, número 6510 Alcance, de fecha 2025/12/31. Vigencia: 2026/01/01. Antes decía: Artículo 5.- Las acciones, medidas y procedimientos establecidos en esta Ley son diseñados, implementados y evaluados aplicando los siguientes principios:*
 
-I. Debida diligencia: todas las autoridades deben utilizar los medios necesarios para realizar con prontitud aquellas actuaciones esenciales y oportunas dentro de un plazo razonable para lograr el objeto de esta Ley, en especial la búsqueda de la persona desaparecida; así como la ayuda, atención, asistencia, derecho a la verdad, justicia y reparación integral a fin de que la víctima sea tratada y considerada como titular de derechos. En toda investigación y proceso penal que se inicie por los delitos previstos en la Ley General, las autoridades deben garantizar su desarrollo de manera autónoma, independiente, inmediata, imparcial, eficaz, con oportunidad, exhaustividad, respeto a los derechos humanos y máximo nivel de profesionalismo;
+*I. Debida diligencia: todas las autoridades deben utilizar los medios necesarios para realizar con prontitud aquellas actuaciones esenciales y oportunas dentro de un plazo razonable para lograr el objeto de esta Ley, en especial la búsqueda de la persona desaparecida; así como la ayuda, atención, asistencia, derecho a la verdad, justicia y reparación integral a fin de que la víctima sea tratada y considerada como titular de derechos. En toda investigación y proceso penal que se inicie por los delitos previstos en la Ley General, las autoridades deben garantizar su desarrollo de manera autónoma, independiente, inmediata, imparcial, eficaz, con oportunidad, exhaustividad, respeto a los derechos humanos y máximo nivel de profesionalismo;*
 
-II. Efectividad y exhaustividad: todas las diligencias que se realicen para la búsqueda de la persona desaparecida se harán de manera inmediata, oportuna, transparente, con base en información útil y científica, encaminadas a la localización y, en su caso, identificación, atendiendo a todas las posibles líneas de investigación. Bajo ninguna circunstancia se podrán invocar condiciones particulares de la persona desaparecida o la actividad que realizaba previa o al momento de la desaparición, para no ser buscada de manera inmediata;
+*II. Efectividad y exhaustividad: todas las diligencias que se realicen para la búsqueda de la persona desaparecida se harán de manera inmediata, oportuna, transparente, con base en información útil y científica, encaminadas a la localización y, en su caso, identificación, atendiendo a todas las posibles líneas de investigación. Bajo ninguna circunstancia se podrán invocar condiciones particulares de la persona desaparecida o la actividad que realizaba previa o al momento de la desaparición, para no ser buscada de manera inmediata;*
 
-III. Enfoque diferencial y especializado: al aplicar esta Ley, las autoridades deben tener en cuenta la existencia de grupos de población con características particulares o con mayor situación de vulnerabilidad en razón de su origen étnico o nacional, idioma o lengua, religión, edad, género, preferencia u orientación sexual, identidad de género, condición de discapacidad, condición social, económica, histórica y cultural, así como otras circunstancias diferenciadoras, que requieran de una atención especializada y responda a las particularidades y grado de vulnerabilidad de las víctimas. De igual manera, tratándose de las acciones, mecanismos y procedimientos para la búsqueda, localización y desarrollo de las investigaciones, las autoridades deberán tomar en cuenta las características, contexto y circunstancias de la comisión de los delitos materia de la Ley General;
+*III. Enfoque diferencial y especializado: al aplicar esta Ley, las autoridades deben tener en cuenta la existencia de grupos de población con características particulares o con mayor situación de vulnerabilidad en razón de su origen étnico o nacional, idioma o lengua, religión, edad, género, preferencia u orientación sexual, identidad de género, condición de discapacidad, condición social, económica, histórica y cultural, así como otras circunstancias diferenciadoras, que requieran de una atención especializada y responda a las particularidades y grado de vulnerabilidad de las víctimas. De igual manera, tratándose de las acciones, mecanismos y procedimientos para la búsqueda, localización y desarrollo de las investigaciones, las autoridades deberán tomar en cuenta las características, contexto y circunstancias de la comisión de los delitos materia de la Ley General;*
 
-IV. Enfoque humanitario: atención centrada en el alivio del sufrimiento y de la incertidumbre, basada en la necesidad de respuestas a los familiares;
+*IV. Enfoque humanitario: atención centrada en el alivio del sufrimiento y de la incertidumbre, basada en la necesidad de respuestas a los familiares;*
 
-V. Gratuidad: todas las acciones, los procedimientos y cualquier otro trámite que implique el acceso a la justicia y demás derechos reconocidos en esta Ley, no tendrán costo alguno para las personas;
+*V. Gratuidad: todas las acciones, los procedimientos y cualquier otro trámite que implique el acceso a la justicia y demás derechos reconocidos en esta Ley, no tendrán costo alguno para las personas;*
 
-VI. Igualdad y no discriminación: para garantizar el acceso y ejercicio de los derechos y garantías de las víctimas a los que se refiere esta Ley, las actuaciones y diligencias deben ser conducidas sin distinción, exclusión, restricción o preferencia que tenga por objeto o efecto impedir o anular el reconocimiento o el ejercicio de los derechos o la igualdad real de oportunidades de las personas. Toda garantía o mecanismo especial debe fundarse en razones de enfoque diferencial y especializado;
+*VI. Igualdad y no discriminación: para garantizar el acceso y ejercicio de los derechos y garantías de las víctimas a los que se refiere esta Ley, las actuaciones y diligencias deben ser conducidas sin distinción, exclusión, restricción o preferencia que tenga por objeto o efecto impedir o anular el reconocimiento o el ejercicio de los derechos o la igualdad real de oportunidades de las personas. Toda garantía o mecanismo especial debe fundarse en razones de enfoque diferencial y especializado;*
 
-VII. Interés superior de la niñez: las autoridades deberán proteger primordialmente los derechos de niñas, niños y adolescentes, y velar para que cuando tengan la calidad de víctimas o testigos, la protección que se les brinde sea armónica e integral, atendiendo a su desarrollo evolutivo y cognitivo, de conformidad con la Ley General de los Derechos de Niñas, Niños y Adolescentes y la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Morelos;
+*VII. Interés superior de la niñez: las autoridades deberán proteger primordialmente los derechos de niñas, niños y adolescentes, y velar para que cuando tengan la calidad de víctimas o testigos, la protección que se les brinde sea armónica e integral, atendiendo a su desarrollo evolutivo y cognitivo, de conformidad con la Ley General de los Derechos de Niñas, Niños y Adolescentes y la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Morelos;*
 
-VIII. Interrelación entre la búsqueda e investigación: todas las diligencias que se realicen para la búsqueda de las personas desaparecidas se correlacionarán entre las autoridades que realizan la búsqueda y las autoridades que tienen a cargo la investigación de los delitos materia de la Ley General;
+*VIII. Interrelación entre la búsqueda e investigación: todas las diligencias que se realicen para la búsqueda de las personas desaparecidas se correlacionarán entre las autoridades que realizan la búsqueda y las autoridades que tienen a cargo la investigación de los delitos materia de la Ley General;*
 
-IX. Máxima protección: la obligación de adoptar y aplicar las medidas que proporcionen la protección más amplia para garantizar el trato digno, la seguridad, el bienestar físico y psicológico e intimidad de las víctimas a que se refiere esta Ley;
+*IX. Máxima protección: la obligación de adoptar y aplicar las medidas que proporcionen la protección más amplia para garantizar el trato digno, la seguridad, el bienestar físico y psicológico e intimidad de las víctimas a que se refiere esta Ley;*
 
-X. No revictimización: la obligación de aplicar las medidas necesarias y justificadas de conformidad con los principios en materia de derechos humanos establecidos en la Constitución Política de los Estados Unidos Mexicanos y en los Tratados Internacionales, para evitar que la persona desaparecida y las víctimas a que se refiere esta Ley, sean revictimizadas o criminalizadas en cualquier forma, agravando su condición, obstaculizando o impidiendo el ejercicio de sus derechos o exponiéndolas a sufrir un nuevo daño;
+*X. No revictimización: la obligación de aplicar las medidas necesarias y justificadas de conformidad con los principios en materia de derechos humanos establecidos en la Constitución Política de los Estados Unidos Mexicanos y en los Tratados Internacionales, para evitar que la persona desaparecida y las víctimas a que se refiere esta Ley, sean revictimizadas o criminalizadas en cualquier forma, agravando su condición, obstaculizando o impidiendo el ejercicio de sus derechos o exponiéndolas a sufrir un nuevo daño;*
 
-XI. Participación conjunta: las autoridades de los distintos órdenes de gobierno, en sus respectivos ámbitos de competencia, permitirán la participación directa de los familiares, en los términos previstos en esta Ley y demás disposiciones aplicables, en las tareas de búsqueda, incluido el diseño, implementación y evaluación de las acciones en casos particulares, políticas públicas y prácticas institucionales;
+*XI. Participación conjunta: las autoridades de los distintos órdenes de gobierno, en sus respectivos ámbitos de competencia, permitirán la participación directa de los familiares, en los términos previstos en esta Ley y demás disposiciones aplicables, en las tareas de búsqueda, incluido el diseño, implementación y evaluación de las acciones en casos particulares, políticas públicas y prácticas institucionales;*
 
-XII. Perspectiva de género: las diligencias que se practiquen para la búsqueda de la persona desaparecida, así como para investigar y juzgar los delitos previstos en la Ley General, deberán garantizar que su ejecución esté libre de prejuicios, estereotipos y de cualquier otro elemento que, por cuestiones del sexo, género, identidad u orientación sexual de las personas, propicien situaciones de desventaja, discriminación, violencia o se impida la igualdad;
+*XII. Perspectiva de género: las diligencias que se practiquen para la búsqueda de la persona desaparecida, así como para investigar y juzgar los delitos previstos en la Ley General, deberán garantizar que su ejecución esté libre de prejuicios, estereotipos y de cualquier otro elemento que, por cuestiones del sexo, género, identidad u orientación sexual de las personas, propicien situaciones de desventaja, discriminación, violencia o se impida la igualdad;*
 
-XIII. Presunción de vida: en las acciones, mecanismos y procedimientos para la búsqueda, localización y desarrollo de las investigaciones, las autoridades deben presumir que la persona desaparecida está con vida; y,
+*XIII. Presunción de vida: en las acciones, mecanismos y procedimientos para la búsqueda, localización y desarrollo de las investigaciones, las autoridades deben presumir que la persona desaparecida está con vida; y,*
 
-XIV. Verdad: el derecho de conocer con certeza lo sucedido y recibir información sobre las circunstancias en que se cometieron los hechos constitutivos de los delitos previstos en la Ley General, en tanto que el objeto de la misma es el esclarecimiento de los hechos, la protección de las víctimas, el castigo de las personas responsables y la reparación de los daños causados, en términos de los artículos 1o. y 20 de la Constitución Política de los Estados Unidos Mexicanos.
+*XIV. Verdad: el derecho de conocer con certeza lo sucedido y recibir información sobre las circunstancias en que se cometieron los hechos constitutivos de los delitos previstos en la Ley General, en tanto que el objeto de la misma es el esclarecimiento de los hechos, la protección de las víctimas, el castigo de las personas responsables y la reparación de los daños causados, en términos de los artículos 1o. y 20 de la Constitución Política de los Estados Unidos Mexicanos.*
 
-Además de los antes mencionados, también serán principios rectores para la búsqueda de personas desaparecidas los aprobados por el Comité Contra la Desaparición Forzada, de la Organización de las Naciones Unidas.
+*Además de los antes mencionados, también serán principios rectores para la búsqueda de personas desaparecidas los aprobados por el Comité Contra la Desaparición Forzada, de la Organización de las Naciones Unidas.*
 
 ###### Artículo 6.
 
@@ -407,47 +407,47 @@ Las instancias y las personas que integran el Sistema de Búsqueda están obliga
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO PRIMERO dispositivo del Decreto No. 1102, publicado en el Periódico Oficial “Tierra y Libertad”, número 6510 Alcance, de fecha 2025/12/31. Vigencia: 2026/01/01. Antes decía: Artículo 17.- El Sistema de Búsqueda se integra por:*
 
-I. La persona titular de la Secretaría de Gobierno, quien lo presidirá;
+*I. La persona titular de la Secretaría de Gobierno, quien lo presidirá;*
 
-II. La persona titular de la Fiscalía General del Estado de Morelos;
+*II. La persona titular de la Fiscalía General del Estado de Morelos;*
 
-III. La persona titular de la Comisión de Búsqueda, quien fungirá como Secretaria Ejecutiva;
+*III. La persona titular de la Comisión de Búsqueda, quien fungirá como Secretaria Ejecutiva;*
 
-IV. La persona titular de la Comisión Estatal de Seguridad Pública Morelos;
+*IV. La persona titular de la Comisión Estatal de Seguridad Pública Morelos;*
 
-V. La persona titular del Instituto de la Mujer para el Estado de Morelos;
+*V. La persona titular del Instituto de la Mujer para el Estado de Morelos;*
 
-VI. La persona Titular de la Comisión Ejecutiva de Atención y Reparación a Víctimas del Estado de Morelos;
+*VI. La persona Titular de la Comisión Ejecutiva de Atención y Reparación a Víctimas del Estado de Morelos;*
 
-VII. La persona titular de la Coordinación General de Protección Civil del Estado de Morelos;
+*VII. La persona titular de la Coordinación General de Protección Civil del Estado de Morelos;*
 
-VIII. La persona titular de la Secretaría de Salud del Estado de Morelos;
+*VIII. La persona titular de la Secretaría de Salud del Estado de Morelos;*
 
-IX. Tres personas del Consejo Ciudadano;
+*IX. Tres personas del Consejo Ciudadano;*
 
-X. La persona titular de la Procuraduría de Protección de Derechos de Niñas, Niños y Adolescentes y la Familia del Sistema para el Desarrollo Integral de la Familia del Estado de Morelos;
+*X. La persona titular de la Procuraduría de Protección de Derechos de Niñas, Niños y Adolescentes y la Familia del Sistema para el Desarrollo Integral de la Familia del Estado de Morelos;*
 
-XI. La persona Titular del Secretariado Ejecutivo del Sistema Estatal de Seguridad Pública;
+*XI. La persona Titular del Secretariado Ejecutivo del Sistema Estatal de Seguridad Pública;*
 
-XII. Un representante del Tribunal Superior de Justicia del Estado de Morelos;
+*XII. Un representante del Tribunal Superior de Justicia del Estado de Morelos;*
 
-XIII. La diputada o el diputado que presida la Comisión de Justicia, Derechos Humanos y Atención a Víctimas del Congreso del Estado de Morelos, y
+*XIII. La diputada o el diputado que presida la Comisión de Justicia, Derechos Humanos y Atención a Víctimas del Congreso del Estado de Morelos, y*
 
-XIV. La persona titular del Consejo Ciudadano de Seguridad y Procuración de Justicia del Estado de Morelos.
+*XIV. La persona titular del Consejo Ciudadano de Seguridad y Procuración de Justicia del Estado de Morelos.*
 
-Así como un representante del Tribunal Unitario de Justicia para Adolescentes del Estado de Morelos, que deberá ser convocado a cada reunión del Sistema de Búsqueda, donde tendrá solo derecho a voz y no a voto.
+*Así como un representante del Tribunal Unitario de Justicia para Adolescentes del Estado de Morelos, que deberá ser convocado a cada reunión del Sistema de Búsqueda, donde tendrá solo derecho a voz y no a voto.*
 
-Las personas titulares de los Municipios serán integrantes con carácter no permanente del Sistema de Búsqueda, deberán ser convocadas para las reuniones del Sistema de Búsqueda en las que se traten asuntos de su competencia; en dichas reuniones tendrán solo derecho a voz.
+*Las personas titulares de los Municipios serán integrantes con carácter no permanente del Sistema de Búsqueda, deberán ser convocadas para las reuniones del Sistema de Búsqueda en las que se traten asuntos de su competencia; en dichas reuniones tendrán solo derecho a voz.*
 
-Las personas integrantes del Sistema de Búsqueda deben nombrar a sus respectivos suplentes, los cuales deben contar con el nivel jerárquico inmediato inferior.
+*Las personas integrantes del Sistema de Búsqueda deben nombrar a sus respectivos suplentes, los cuales deben contar con el nivel jerárquico inmediato inferior.*
 
-Tratándose de la persona titular de la Fiscalía General, será suplente la persona titular de la Fiscalía Especializada.
+*Tratándose de la persona titular de la Fiscalía General, será suplente la persona titular de la Fiscalía Especializada.*
 
-Las personas integrantes e invitadas del Sistema de Búsqueda no recibirán pago alguno por su participación en el mismo.
+*Las personas integrantes e invitadas del Sistema de Búsqueda no recibirán pago alguno por su participación en el mismo.*
 
-La persona que preside el Sistema de Búsqueda podrá invitar a las sesiones respectivas a representantes de los organismos constitucionalmente autónomos, quienes tendrán solo derecho a voz.
+*La persona que preside el Sistema de Búsqueda podrá invitar a las sesiones respectivas a representantes de los organismos constitucionalmente autónomos, quienes tendrán solo derecho a voz.*
 
-Las instancias y las personas que integran el Sistema de Búsqueda están obligadas, en el marco de sus competencias, a cumplir con las acciones que deriven del ejercicio de las atribuciones de dicho órgano.
+*Las instancias y las personas que integran el Sistema de Búsqueda están obligadas, en el marco de sus competencias, a cumplir con las acciones que deriven del ejercicio de las atribuciones de dicho órgano.*
 
 ###### Artículo 18.
 
@@ -507,33 +507,33 @@ XVI. Otros registros necesarios para su operación, en términos de lo que prev�
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO PRIMERO dispositivo del Decreto No. 1102, publicado en el Periódico Oficial “Tierra y Libertad”, número 6510 Alcance, de fecha 2025/12/31. Vigencia: 2026/01/01. Antes decía: Artículo 20.- El Sistema de Búsqueda para el ejercicio de sus facultades contará con las siguientes herramientas:*
 
-I. El Centro Nacional de Identificación Humana, adscrito orgánicamente a la Comisión Nacional;
+*I. El Centro Nacional de Identificación Humana, adscrito orgánicamente a la Comisión Nacional;*
 
-II. El Registro Nacional, a través de la Comisión Nacional;
+*II. El Registro Nacional, a través de la Comisión Nacional;*
 
-III. El Registro de Personas Desaparecidas;
+*III. El Registro de Personas Desaparecidas;*
 
-IV. El Banco Nacional de Datos Forenses, a través de la Fiscalía General de la república;
+*IV. El Banco Nacional de Datos Forenses, a través de la Fiscalía General de la república;*
 
-V. El Registro Nacional de Personas Fallecidas No Identificadas y No Reclamadas, a través de la Fiscalía General de la República;
+*V. El Registro Nacional de Personas Fallecidas No Identificadas y No Reclamadas, a través de la Fiscalía General de la República;*
 
-VI. El Registro de Personas Fallecidas;
+*VI. El Registro de Personas Fallecidas;*
 
-VII. El Registro Nacional de Fosas, a través de la Fiscalía General de la República;
+*VII. El Registro Nacional de Fosas, a través de la Fiscalía General de la República;*
 
-VIII. El Registro de Fosas;
+*VIII. El Registro de Fosas;*
 
-IX. El Registro Nacional de Detenciones, a través de la Secretaría de Seguridad y Protección Ciudadana;
+*IX. El Registro Nacional de Detenciones, a través de la Secretaría de Seguridad y Protección Ciudadana;*
 
-X. La Alerta Amber;
+*X. La Alerta Amber;*
 
-XI. La Alerta Plateada;
+*XI. La Alerta Plateada;*
 
-XII. El Protocolo Alba;
+*XII. El Protocolo Alba;*
 
-XIII. El Protocolo Homologado de Búsqueda y los protocolos previstos en el artículo 73 de la Ley General; y,
+*XIII. El Protocolo Homologado de Búsqueda y los protocolos previstos en el artículo 73 de la Ley General; y,*
 
-XIV. Otros registros necesarios para su operación, en términos de lo que prevé esta Ley y su reglamento.
+*XIV. Otros registros necesarios para su operación, en términos de lo que prevé esta Ley y su reglamento.*
 
 ###### Artículo 21.
 
@@ -939,9 +939,9 @@ Todas las autoridades, en el ámbito de su competencia, están obligadas a colab
 
 *REFORMA VIGENTE.- Se reforma el párrafo segundo por ARTÍCULO PRIMERO dispositivo del Decreto No. 1102, publicado en el Periódico Oficial “Tierra y Libertad”, número 6510 Alcance, de fecha 2025/12/31. Vigencia: 2026/01/01. Antes decía: Artículo 46.- …*
 
-La Fiscalía Especializada a que se refiere el primer párrafo de este artículo, debe contar con los recursos humanos, financieros, materiales y técnicos especializados y multidisciplinarios y una unidad de análisis de contexto para su efectiva operación, debiendo contar con personal sustantivo ministerial, policial, pericial y de apoyo psicosocial.
+*La Fiscalía Especializada a que se refiere el primer párrafo de este artículo, debe contar con los recursos humanos, financieros, materiales y técnicos especializados y multidisciplinarios y una unidad de análisis de contexto para su efectiva operación, debiendo contar con personal sustantivo ministerial, policial, pericial y de apoyo psicosocial.*
 
-…
+*…*
 
 ###### Artículo 47.
 
@@ -959,13 +959,13 @@ La Fiscalía General del Estado de Morelos debe capacitar, conforme a los más a
 
 *REFORMA VIGENTE.- Se reforma la fracción II, por ARTÍCULO PRIMERO dispositivo del Decreto No. 1102, publicado en el Periódico Oficial “Tierra y Libertad”, número 6510 Alcance, de fecha 2025/12/31. Vigencia: 2026/01/01. Antes decía: Artículo 47.- …*
 
-I. …
+*I. …*
 
-II. Tener el perfil que establezca la Conferencia Nacional de Procuración de Justicia; y,
+*II. Tener el perfil que establezca la Conferencia Nacional de Procuración de Justicia; y,*
 
-III. …
+*III. …*
 
-…
+*…*
 
 ###### Artículo 48.
 
@@ -1033,51 +1033,51 @@ XXIX. Las demás que establezcan otras disposiciones jurídicas aplicables.
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO PRIMERO dispositivo del Decreto No. 1102, publicado en el Periódico Oficial “Tierra y Libertad”, número 6510 Alcance, de fecha 2025/12/31. Vigencia: 2026/01/01. Antes decía: Artículo 48.- La Fiscalía Especializada tiene en el ámbito de su competencia, las atribuciones siguientes:*
 
-I. Recibir las denuncias relacionadas con la probable comisión de hechos constitutivos de los delitos materia de la Ley General y de esta Ley e iniciar la carpeta de investigación correspondiente;
+*I. Recibir las denuncias relacionadas con la probable comisión de hechos constitutivos de los delitos materia de la Ley General y de esta Ley e iniciar la carpeta de investigación correspondiente;*
 
-II. Mantener coordinación con la Comisión de Búsqueda para realizar todas las acciones relativas a la búsqueda, investigación y persecución de los delitos materia de la Ley General, conforme al Protocolo Homologado de Investigación y demás disposiciones aplicables;
+*II. Mantener coordinación con la Comisión de Búsqueda para realizar todas las acciones relativas a la búsqueda, investigación y persecución de los delitos materia de la Ley General, conforme al Protocolo Homologado de Investigación y demás disposiciones aplicables;*
 
-III. Dar aviso de manera inmediata a la Comisión de Búsqueda sobre el inicio de una investigación de los delitos materia de la Ley General, a fin de que se inicien las acciones correspondientes a la búsqueda; así como compartir la información relevante, de conformidad con el Protocolo Homologado de Investigación y demás disposiciones aplicables;
+*III. Dar aviso de manera inmediata a la Comisión de Búsqueda sobre el inicio de una investigación de los delitos materia de la Ley General, a fin de que se inicien las acciones correspondientes a la búsqueda; así como compartir la información relevante, de conformidad con el Protocolo Homologado de Investigación y demás disposiciones aplicables;*
 
-IV. Mantener comunicación continua y permanente con la Comisión de Búsqueda, a fin de compartir información que pudiera contribuir en las acciones para la búsqueda y localización de personas, en términos de las disposiciones aplicables;
+*IV. Mantener comunicación continua y permanente con la Comisión de Búsqueda, a fin de compartir información que pudiera contribuir en las acciones para la búsqueda y localización de personas, en términos de las disposiciones aplicables;*
 
-V. Informar de manera inmediata a la Comisión de Búsqueda, sobre la localización o identificación de una persona;
+*V. Informar de manera inmediata a la Comisión de Búsqueda, sobre la localización o identificación de una persona;*
 
-VI. Solicitar la localización geográfica en tiempo real o la entrega de los datos conservados, en los términos establecidos en el Código Nacional de Procedimientos Penales;
+*VI. Solicitar la localización geográfica en tiempo real o la entrega de los datos conservados, en los términos establecidos en el Código Nacional de Procedimientos Penales;*
 
-VII. Solicitar a través de la persona Titular de la Fiscalía General a la autoridad judicial competente, la autorización para ordenar la intervención de comunicaciones, en términos de las disposiciones aplicables;
+*VII. Solicitar a través de la persona Titular de la Fiscalía General a la autoridad judicial competente, la autorización para ordenar la intervención de comunicaciones, en términos de las disposiciones aplicables;*
 
-VIII. Realizar y comunicar sin dilación todos aquellos actos que requieran de autorización judicial que previamente hayan sido solicitados por la Comisión de Búsqueda que corresponda, para la búsqueda y localización de una Persona Desaparecida;
+*VIII. Realizar y comunicar sin dilación todos aquellos actos que requieran de autorización judicial que previamente hayan sido solicitados por la Comisión de Búsqueda que corresponda, para la búsqueda y localización de una Persona Desaparecida;*
 
-IX. Solicitar el apoyo policial a las autoridades competentes, para realizar las tareas de investigación en campo;
+*IX. Solicitar el apoyo policial a las autoridades competentes, para realizar las tareas de investigación en campo;*
 
-X. Recabar la información necesaria para la persecución e investigación de los delitos previstos en la Ley General;
+*X. Recabar la información necesaria para la persecución e investigación de los delitos previstos en la Ley General;*
 
-XI. Remitir la investigación y las actuaciones realizadas a las autoridades competentes cuando advierta la comisión de uno o varios delitos diferentes a los previstos en la Ley General;
+*XI. Remitir la investigación y las actuaciones realizadas a las autoridades competentes cuando advierta la comisión de uno o varios delitos diferentes a los previstos en la Ley General;*
 
-XII. Solicitar al Juez de Control competente las medidas cautelares que sean necesarias, de conformidad con el Código Nacional de Procedimientos Penales;
+*XII. Solicitar al Juez de Control competente las medidas cautelares que sean necesarias, de conformidad con el Código Nacional de Procedimientos Penales;*
 
-XIII. Solicitar la participación de la Comisión de Víctimas; así como a las instituciones y organizaciones de derechos humanos y de protección civil, en los términos de las disposiciones jurídicas aplicables;
+*XIII. Solicitar la participación de la Comisión de Víctimas; así como a las instituciones y organizaciones de derechos humanos y de protección civil, en los términos de las disposiciones jurídicas aplicables;*
 
-XIV. Establecer mecanismos de cooperación destinados al intercambio de información y adiestramiento continuo de los servidores públicos especializados en la materia;
+*XIV. Establecer mecanismos de cooperación destinados al intercambio de información y adiestramiento continuo de los servidores públicos especializados en la materia;*
 
-XV. Localizar a las familias de las personas fallecidas identificadas no reclamadas, en coordinación con las instituciones correspondientes, para hacer la entrega digna y humana de cadáveres o restos humanos, conforme a lo señalado por el Protocolo Homologado de Investigación y demás protocolos aplicables en la materia;
+*XV. Localizar a las familias de las personas fallecidas identificadas no reclamadas, en coordinación con las instituciones correspondientes, para hacer la entrega digna y humana de cadáveres o restos humanos, conforme a lo señalado por el Protocolo Homologado de Investigación y demás protocolos aplicables en la materia;*
 
-XVI. Solicitar a las autoridades jurisdiccionales competentes la autorización para la realización de las exhumaciones en cementerios, fosas u otros sitios en los que se encuentren o se tengan razones fundadas para considerar que se encuentran cadáveres o restos humanos de Personas Desaparecidas;
+*XVI. Solicitar a las autoridades jurisdiccionales competentes la autorización para la realización de las exhumaciones en cementerios, fosas u otros sitios en los que se encuentren o se tengan razones fundadas para considerar que se encuentran cadáveres o restos humanos de Personas Desaparecidas;*
 
-XVII. Solicitar a las autoridades jurisdiccionales competentes el traslado de las personas internas a otros centros de reclusión salvaguardando sus derechos humanos, siempre que esta medida favorezca la búsqueda o localización de las Personas Desaparecidas o la investigación de los delitos materia de la Ley General, en términos de la Ley Nacional de Ejecución Penal;
+*XVII. Solicitar a las autoridades jurisdiccionales competentes el traslado de las personas internas a otros centros de reclusión salvaguardando sus derechos humanos, siempre que esta medida favorezca la búsqueda o localización de las Personas Desaparecidas o la investigación de los delitos materia de la Ley General, en términos de la Ley Nacional de Ejecución Penal;*
 
-XVIII. Facilitar la participación de los Familiares en la investigación de los delitos previstos en la Ley General, incluido brindarles información periódicamente sobre los avances en el proceso de la investigación y persecución de los delitos previstos en la Ley General en términos del Código Nacional de Procedimientos Penales;
+*XVIII. Facilitar la participación de los Familiares en la investigación de los delitos previstos en la Ley General, incluido brindarles información periódicamente sobre los avances en el proceso de la investigación y persecución de los delitos previstos en la Ley General en términos del Código Nacional de Procedimientos Penales;*
 
-XIX. Celebrar convenios de colaboración o cooperación, para el óptimo cumplimiento de las atribuciones que le corresponden de conformidad con la presente Ley;
+*XIX. Celebrar convenios de colaboración o cooperación, para el óptimo cumplimiento de las atribuciones que le corresponden de conformidad con la presente Ley;*
 
-XX. Brindar la información que la Comisión de Búsqueda le solicite para coadyuvar en la búsqueda de personas, en términos de lo que establezcan las disposiciones aplicables;
+*XX. Brindar la información que la Comisión de Búsqueda le solicite para coadyuvar en la búsqueda de personas, en términos de lo que establezcan las disposiciones aplicables;*
 
-XXI. Brindar la información que la Comisión de Víctimas le solicite para mejorar la atención a las víctimas, en términos de lo que establezcan las disposiciones aplicables;
+*XXI. Brindar la información que la Comisión de Víctimas le solicite para mejorar la atención a las víctimas, en términos de lo que establezcan las disposiciones aplicables;*
 
-XXII. Brindar la información que el Consejo Ciudadano le solicite para el ejercicio de sus funciones, en términos de lo que establezcan las disposiciones aplicables; y,
+*XXII. Brindar la información que el Consejo Ciudadano le solicite para el ejercicio de sus funciones, en términos de lo que establezcan las disposiciones aplicables; y,*
 
-XXIII. Las demás que establezcan otras disposiciones jurídicas aplicables.
+*XXIII. Las demás que establezcan otras disposiciones jurídicas aplicables.*
 
 ###### Artículo 49.
 
@@ -1101,11 +1101,11 @@ La Fiscalía Especializada deberá generar criterios y metodología específica 
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO PRIMERO dispositivo del Decreto No. 1102, publicado en el Periódico Oficial “Tierra y Libertad”, número 6510 Alcance, de fecha 2025/12/31. Vigencia: 2026/01/01. Antes decía: Artículo 51.- La Fiscalía Especializada deberá generar criterios y metodología específica para la investigación y persecución de los delitos de desaparición forzada de personas. En el caso de las desapariciones forzadas por motivos políticos de décadas pasadas, de conformidad con el Protocolo Homologado de Investigación, la Ley General y esta Ley, las Fiscalías Especializadas deberán emitir criterios y metodología específicos que deberán permitir al menos, realizar, lo siguiente:*
 
-A).- Los procedimientos de búsqueda permanente que se lleven a cabo para buscar personas en cualquier lugar donde se presuma pudieran estar privadas de libertad, como son centros penitenciarios, centros clandestinos de detención, estaciones migratorias, centros de salud y cualquier otro lugar en donde se pueda presumir pueda estar la persona desaparecida;
+*A).- Los procedimientos de búsqueda permanente que se lleven a cabo para buscar personas en cualquier lugar donde se presuma pudieran estar privadas de libertad, como son centros penitenciarios, centros clandestinos de detención, estaciones migratorias, centros de salud y cualquier otro lugar en donde se pueda presumir pueda estar la persona desaparecida;*
 
-B).- Las diligencias pertinentes, cuando se sospeche que la víctima ha sido privada de la vida para la exhumación de los restos, en los lugares donde se presume pudieran estar, de acuerdo a los estándares internacionales, siendo derecho de los Familiares y demás víctimas indirectas, solicitar la participación de peritos especializados independientes.
+*B).- Las diligencias pertinentes, cuando se sospeche que la víctima ha sido privada de la vida para la exhumación de los restos, en los lugares donde se presume pudieran estar, de acuerdo a los estándares internacionales, siendo derecho de los Familiares y demás víctimas indirectas, solicitar la participación de peritos especializados independientes.*
 
-En la generación de los criterios y metodología específicos, se tomarán en cuenta las sentencias y resoluciones nacionales e internacionales en materia de búsqueda e investigación de los casos de desaparición forzada.
+*En la generación de los criterios y metodología específicos, se tomarán en cuenta las sentencias y resoluciones nacionales e internacionales en materia de búsqueda e investigación de los casos de desaparición forzada.*
 
 ###### Artículo 52.
 
@@ -1141,7 +1141,7 @@ Los mecanismos de búsqueda deberán agotarse totalmente hasta que se determine 
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO PRIMERO dispositivo del Decreto No. 1102, publicado en el Periódico Oficial “Tierra y Libertad”, número 6510 Alcance, de fecha 2025/12/31. Vigencia: 2026/01/01. Antes decía: Artículo 56.- La búsqueda tendrá por objeto realizar todas las acciones y diligencias tendientes para dar con destino o el paradero de la persona hasta su localización, incluidas aquellas para identificar plenamente sus restos en caso de que estos hayan sido localizados. La búsqueda a que se refiere la presente Ley se realizará de forma conjunta y coordinada por la Comisión de Búsqueda y las autoridades participantes. Los mecanismos de búsqueda deberán agotarse totalmente hasta que se determine el paradero de la persona.*
 
-La Comisión de Búsqueda garantizará que los mecanismos se apliquen conforme a las circunstancias propias de cada caso, de conformidad con esta Ley, el Protocolo Homologado de Búsqueda y demás protocolos aplicables.
+*La Comisión de Búsqueda garantizará que los mecanismos se apliquen conforme a las circunstancias propias de cada caso, de conformidad con esta Ley, el Protocolo Homologado de Búsqueda y demás protocolos aplicables.*
 
 ##### SECCIÓN PRIMERA BIS · DE LA FICHA DE BÚSQUEDA, LOCALIZACIÓN E IDENTIFICACIÓN
 
@@ -1157,13 +1157,13 @@ La autoridad competente del Estado de Morelos que reciba una Noticia, Reporte o 
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO PRIMERO dispositivo del Decreto No. 1102, publicado en el Periódico Oficial “Tierra y Libertad”, número 6510 Alcance, de fecha 2025/12/31. Vigencia: 2026/01/01. Antes decía: Artículo 57.- Cualquier persona puede solicitar la búsqueda de una Persona Desaparecida mediante:*
 
-I. Noticia;
+*I. Noticia;*
 
-II. Reporte, o
+*II. Reporte, o*
 
-III. Denuncia.
+*III. Denuncia.*
 
-La Noticia, el Reporte o la Denuncia pueden realizarse en forma anónima. Tratándose de Denuncia, no será necesaria su ratificación. Tanto la búsqueda como la investigación se llevarán a cabo sin dilación.
+*La Noticia, el Reporte o la Denuncia pueden realizarse en forma anónima. Tratándose de Denuncia, no será necesaria su ratificación. Tanto la búsqueda como la investigación se llevarán a cabo sin dilación.*
 
 ###### Artículo 58.
 
@@ -1173,21 +1173,21 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por ARTÍCULO TERCERO dispositivo del Decreto No. 1102, publicado en el Periódico Oficial “Tierra y Libertad”, número 6510 Alcance, de fecha 2025/12/31. Vigencia: 2026/01/01. Antes decía: Artículo 58.- El Reporte puede realizarse las veinticuatro horas del día, todos los días del año, a través de cualquiera de los siguientes medios:*
 
-I. Telefónico, a través de los números habilitados para tal efecto;
+*I. Telefónico, a través de los números habilitados para tal efecto;*
 
-II. Medios Digitales;
+*II. Medios Digitales;*
 
-III. Presencial, ante la Comisión de Búsqueda;
+*III. Presencial, ante la Comisión de Búsqueda;*
 
-IV. Tratándose de personas que no residen en el territorio nacional, a través de las oficinas consulares o embajadas de México en el extranjero, las cuales deberán remitir sin dilación el Reporte a la Comisión Nacional, o de manera directa a la Comisión de Búsqueda del Estado y/o a la Fiscalía Especializada que corresponda; y,
+*IV. Tratándose de personas que no residen en el territorio nacional, a través de las oficinas consulares o embajadas de México en el extranjero, las cuales deberán remitir sin dilación el Reporte a la Comisión Nacional, o de manera directa a la Comisión de Búsqueda del Estado y/o a la Fiscalía Especializada que corresponda; y,*
 
-V. El Sistema Estatal, mediante acuerdo publicado en el Periódico Oficial “Tierra y Libertad”, puede establecer medios adicionales a los previstos en este artículo para recibir Reportes.
+*V. El Sistema Estatal, mediante acuerdo publicado en el Periódico Oficial “Tierra y Libertad”, puede establecer medios adicionales a los previstos en este artículo para recibir Reportes.*
 
-Cuando la distancia o los medios de comunicación no permitan realizar el Reporte en términos de las fracciones anteriores, este puede realizarse ante las Unidades de Búsqueda que correspondan, la policía o la autoridad municipal que el Ayuntamiento designe para tal efecto y que cuente con la capacitación para aplicar el protocolo de búsqueda correspondiente.
+*Cuando la distancia o los medios de comunicación no permitan realizar el Reporte en términos de las fracciones anteriores, este puede realizarse ante las Unidades de Búsqueda que correspondan, la policía o la autoridad municipal que el Ayuntamiento designe para tal efecto y que cuente con la capacitación para aplicar el protocolo de búsqueda correspondiente.*
 
-En el caso de Reportes realizados en términos de la fracción I de este artículo, la autoridad que reciba el reporte deberá proporcionar el reporte de búsqueda a la Comisión de Búsqueda.
+*En el caso de Reportes realizados en términos de la fracción I de este artículo, la autoridad que reciba el reporte deberá proporcionar el reporte de búsqueda a la Comisión de Búsqueda.*
 
-En el caso de la fracción III, quien reciba el Reporte deberá entregar a la persona que lo realizó constancia por escrito en el que constará el folio único de búsqueda.
+*En el caso de la fracción III, quien reciba el Reporte deberá entregar a la persona que lo realizó constancia por escrito en el que constará el folio único de búsqueda.*
 
 ###### Artículo 59.
 
@@ -1205,9 +1205,9 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por ARTÍCULO TERCERO dispositivo del Decreto No. 1102, publicado en el Periódico Oficial “Tierra y Libertad”, número 6510 Alcance, de fecha 2025/12/31. Vigencia: 2026/01/01. Antes decía: Artículo 60.- Cuando se trate de una Noticia, las autoridades que tengan conocimiento de ésta, deben:*
 
-a). Recabar los datos mínimos que se desprendan de la Noticia, como se señala en el artículo 62, y
+*a). Recabar los datos mínimos que se desprendan de la Noticia, como se señala en el artículo 62, y*
 
-b). Transmitir la información de manera inmediata a la Comisión de Búsqueda.
+*b). Transmitir la información de manera inmediata a la Comisión de Búsqueda.*
 
 ###### Artículo 61.
 
@@ -1385,9 +1385,9 @@ Si la Persona Desaparecida ha sido encontrada viva o si fueron encontrados sus r
 
 *REFORMA VIGENTE.- Reformado el párrafo segundo por ARTÍCULO PRIMERO dispositivo del Decreto No. 1102, publicado en el Periódico Oficial “Tierra y Libertad”, número 6510 Alcance, de fecha 2025/12/31. Vigencia: 2026/01/01. Antes decía: Artículo 82.- …*
 
-La Fiscalía Especializada competente debe actualizar el Registro de Personas Desaparecidas, indicando si la carpeta corresponde al delito de desaparición forzada de personas o desaparición cometida por particulares. Si de las investigaciones se desprende que se trata de un delito diferente a los previstos en la Ley General, así se hará constar en el Registro de Personas Desaparecidas actualizando el estado del folio, sin perjuicio de que continúe la investigación correspondiente.
+*La Fiscalía Especializada competente debe actualizar el Registro de Personas Desaparecidas, indicando si la carpeta corresponde al delito de desaparición forzada de personas o desaparición cometida por particulares. Si de las investigaciones se desprende que se trata de un delito diferente a los previstos en la Ley General, así se hará constar en el Registro de Personas Desaparecidas actualizando el estado del folio, sin perjuicio de que continúe la investigación correspondiente.*
 
-…
+*…*
 
 ###### Artículo 83.
 
@@ -1477,7 +1477,7 @@ En caso de emergencia sanitaria o desastres naturales, se adoptarán las medidas
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO PRIMERO dispositivo del Decreto No. 1102, publicado en el Periódico Oficial “Tierra y Libertad”, número 6510 Alcance, de fecha 2025/12/31. Vigencia: 2026/01/01. Antes decía: Artículo 97.- Los servicios periciales y médico forense de la Fiscalía General deben capturar en el Registro de Personas Fallecidas, la información que recaben, de conformidad con la Ley General y el protocolo homologado. Los cadáveres o restos de personas cuya identidad se desconozca o no hayan sido reclamados, no pueden ser incinerados, destruidos o desintegrados, ni disponerse de sus pertenencias. La Fiscalía General debe tener el registro del lugar donde sean colocados los cadáveres o restos de personas cuya identidad se desconozca o no hayan sido reclamados. Cuando las investigaciones revelen la identidad del cadáver o los restos de la persona, el agente del Ministerio Público competente autorizará que los Familiares dispongan de él y de sus pertenencias de manera inmediata, salvo que sean necesarios para continuar con las investigaciones o para el correcto desarrollo del proceso penal, en cuyo caso dictará las medidas correspondientes debidamente fundadas y motivadas.*
 
-En caso de emergencia sanitaria o desastres naturales, se adoptarán las medidas que establezcan la Secretaría de Salud Federal, la Secretaría de Salud y la Coordinación de Protección Civil, ambas del Estado de Morelos.
+*En caso de emergencia sanitaria o desastres naturales, se adoptarán las medidas que establezcan la Secretaría de Salud Federal, la Secretaría de Salud y la Coordinación de Protección Civil, ambas del Estado de Morelos.*
 
 ###### Artículo 98.
 
@@ -1657,9 +1657,9 @@ También deberán otorgar el apoyo ministerial, pericial, policial y de otras fu
 
 *REFORMA VIGENTE.- Reformado el párrafo tercero por ARTÍCULO PRIMERO dispositivo del Decreto No. 1102, publicado en el Periódico Oficial “Tierra y Libertad”, número 6510 Alcance, de fecha 2025/12/31. Vigencia: 2026/01/01. Antes decía: Artículo 114.- …*
 
-…
+*…*
 
-También deberán otorgar el apoyo ministerial, pericial, policial y de otras fuerzas de seguridad a las organizaciones de Familiares y a Familiares en las tareas de búsqueda de personas desaparecidas, garantizando todas las medidas de protección a su integridad física, a solicitud de la Comisión de Búsqueda o de la Fiscalía Especializada.
+*También deberán otorgar el apoyo ministerial, pericial, policial y de otras fuerzas de seguridad a las organizaciones de Familiares y a Familiares en las tareas de búsqueda de personas desaparecidas, garantizando todas las medidas de protección a su integridad física, a solicitud de la Comisión de Búsqueda o de la Fiscalía Especializada.*
 
 ###### Artículo 115.
 
@@ -1703,7 +1703,7 @@ La Fiscalía General debe administrar bases de datos estadísticas relativas a l
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO PRIMERO dispositivo del Decreto No. 1102, publicado en el Periódico Oficial “Tierra y Libertad”, número 6510 Alcance, de fecha 2025/12/31. Vigencia: 2026/01/01. Antes decía: Artículo 121.- La Fiscalía General debe administrar bases de datos estadísticas relativas a la incidencia de los delitos previstos en la Ley General, garantizando que los datos estén desagregados, al menos, por género, edad, nacionalidad, demarcación territorial, sujeto activo, rango y dependencia de adscripción, así como si se trata de desaparición forzada o desaparición cometida por particulares.*
 
-Las bases de datos a que se refiere el párrafo que antecede, deben permitir la identificación de circunstancias, grupos en condición de vulnerabilidad, modus operandi, delimitación territorial, rutas y zonas de alto riesgo, en los que aumente la probabilidad de comisión de alguno de los delitos previstos en la Ley General, para garantizar su prevención.
+*Las bases de datos a que se refiere el párrafo que antecede, deben permitir la identificación de circunstancias, grupos en condición de vulnerabilidad, modus operandi, delimitación territorial, rutas y zonas de alto riesgo, en los que aumente la probabilidad de comisión de alguno de los delitos previstos en la Ley General, para garantizar su prevención.*
 
 ###### Artículo 122.
 

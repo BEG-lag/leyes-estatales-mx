@@ -3,7 +3,7 @@ title: Ley Orgánica de la Universidad Autónoma de Zacatecas
 slug: zacatecas_ley_organica_de_la_universidad_autonoma_de_zacatecas
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2001-06-14'
+last_reform: '2001-06-13'
 articles: 74
 source: https://www.congresozac.gob.mx/65/ley&cual=60&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas
@@ -872,6 +872,6 @@ LA SECRETARIA GENERAL DE GOBIERNO
 
 LIC. ARTURO NAHLE GARCÍA.
 
-ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO
+**ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO**
 
 PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (13 DE JUNIO DE 2001). PUBLICACIÓN ORIGINAL.

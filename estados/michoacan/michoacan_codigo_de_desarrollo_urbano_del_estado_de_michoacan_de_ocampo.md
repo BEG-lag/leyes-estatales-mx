@@ -2876,6 +2876,8 @@ Derivado de los trabajos contenidos en el artículo anterior, la Secretaría ori
 
 *DEROGADA CON LOS ARTÍCULOS QUE LA INTEGRAN, P.O. 28 DE MAYO DE*
 
+2015\)
+
 ##### SECCIÓN VI
 
 ###### ARTÍCULO 261.

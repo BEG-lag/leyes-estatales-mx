@@ -12,6 +12,10 @@ publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-10'
 audit: coincide
 audit_date: '2026-12-19'
+audit_note: 'El congreso aprobó el 03-12-2026 los decretos 714, 715 y 716, que la reforman. No se pudo confirmar si ya se publicó: revisa el periódico oficial.'
+numbering_gaps:
+  missing: 0
+  duplicated: 1
 ---
 
 # Constitución Política del Estado de Aguascalientes

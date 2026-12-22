@@ -3310,7 +3310,7 @@ SÉPTIMO.- Los asuntos que se encuentren pendientes de dictamen o de resolución
 
 DADO EN LA SALA DE SESIONES “GRAL. JOSÉ MARÍA MORELOS Y PAVÓN” DEL PODER LEGISLATIVO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS DIECISIETE DÍAS DEL MES DE JUNIO DE 2021. Presidenta.- Dip. Ma. Mercedes Maciel Ortiz.- Rúbrica. Secretario.- Dip. Héctor Manuel Ortega Pillado.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 2803
 

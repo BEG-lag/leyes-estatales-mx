@@ -8,11 +8,20 @@ articles: 98
 source: https://www.congresocdmx.gob.mx/archivo-d9a88d2cc7a2b0f3d5cf61bd5db2e563584e6c14.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2024-03-27'
+pending_reforms:
+- published: '2026-07-23'
+  gazette: Gaceta Oficial de la Ciudad de México
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 23-07-2026 que este texto no incluye.
 ---
 
 # Ley de Acceso de las Mujeres a una Vida Libre de Violencia de la Ciudad de México
+
+### TÍTULO PRIMERO
+
+#### CAPÍTULO ÚNICO · DISPOSICIONES GENERALES
 
 ###### Artículo 1.
 
@@ -138,13 +147,9 @@ IX. Recibir información en su idioma o lengua materna sobre sus derechos y el p
 
 X. A la protección de su identidad y la de su familia.
 
-T Í T U L O S E G U N D O
+### TÍTULO SEGUNDO · TIPOS Y MODALIDADES DE VIOLENCIA CONTRA LAS MUJERES
 
-T I P O S Y M O D A L I D A D E S D E V I O L E N C I A C O N T R A L A S M U J E R E S
-
-C A P Í T U L O I
-
-D E L O S T I P O S D E V I O L E N C I A C O N T R A L A S M U J E R E S
+#### CAPÍTULO I · DE LOS TIPOS DE VIOLENCIA CONTRA LAS MUJERES
 
 ###### Artículo 6.
 
@@ -214,7 +219,7 @@ XI. Violencia por ataques con ácido, sustancias químicas o corrosivas: Es cual
 
 *Fracción adicionada y publicada en la GOCDMX el 19 de febrero de 2024*
 
-C A P Í T U L O I I D E L A S M O D A L I D A D E S D E L A V I O L E N C I A
+#### CAPÍTULO II · DE LAS MODALIDADES DE LA VIOLENCIA
 
 ###### Artículo 7.
 
@@ -312,13 +317,9 @@ La violencia digital se sanciona de acuerdo con lo establecido en el artículo 1
 
 Los conceptos, y sanciones anteriores se deben entender en términos del Código Penal, el Código de Instituciones y Procedimientos Electorales, la Ley de Movilidad, el Protocolo de Atención, Sanción y Erradicación de la Violencia Política en Razón de Género y demás Leyes aplicables y vigentes en la Ciudad de México.
 
-T Í T U L O T E R C E R O
+### TÍTULO TERCERO · DE LA DECLARATORIA DE ALERTA Y MEDIDAS POR VIOLENCIA CONTRA LAS MUJERES
 
-D E L A D E C L A R A T O R I A D E A L E R T A Y M E D I D A S P O R V I O L E N C I A C O N T R A L A S M U J E R E S
-
-C A P Í T U L O I
-
-D E L A D E C L A R A T O R I A D E A L E R T A P O R V I O L E N C I A C O N T R A L A S M U J E R E S
+#### CAPÍTULO I · DE LA DECLARATORIA DE ALERTA POR VIOLENCIA CONTRA LAS MUJERES
 
 ###### Artículo 8.
 
@@ -342,7 +343,7 @@ III. Asignar recursos presupuestales necesarios para hacer frente a la alerta de
 
 IV. Hacer del conocimiento público el motivo de la Declaratoria de Alerta de Violencia de Género contra las Mujeres y la zona territorial que abarcan las medidas a implementar.
 
-C A P Í T U L O I I D E L A S M E D I D A S E N L O S C A S O S D E V I O L E N C I A F E M I N I C I D A
+#### CAPÍTULO II · DE LAS MEDIDAS EN LOS CASOS DE VIOLENCIA FEMINICIDA
 
 ###### Artículo 10.
 
@@ -356,11 +357,11 @@ II Bis. Diseñar e instrumentar políticas públicas específicas e integrales p
 
 III. Todas aquellas que se consideren necesarias para atender, erradicar y sancionar la violencia contra las mujeres, atendiendo las observaciones y recomendaciones del grupo interinstitucional multidisciplinario que se conforme para atender la declaratoria de la Alerta de Violencia de Género contra Mujeres.
 
-T Í T U L O C U A R T O D E L G A B I N E T E D E I G U A L D A D S U S T A N T I V A Y
+### TÍTULO CUARTO · DEL GABINETE DE IGUALDAD SUSTANTIVA Y
 
-V I O L E N C I A C O N T R A L A S M U J E R E S Y L A S M E D I D A S D E P R E V E N C I Ó N Y A T E N C I Ó N
+VIOLENCIA CONTRA LAS MUJERES Y LAS MEDIDAS DE PREVENCIÓN Y ATENCIÓN
 
-C A P Í T U L O I D E L G A B I N E T E D E I G U A L D A D S U S T A N T I V A Y V I O L E N C I A C O N T R A L A S M U J E R E S
+#### CAPÍTULO I · DEL GABINETE DE IGUALDAD SUSTANTIVA Y VIOLENCIA CONTRA LAS MUJERES
 
 ###### Artículo 11.
 
@@ -372,7 +373,7 @@ El Gabinete de Igualdad Sustantiva y Violencia contra las Mujeres para la Ciudad
 
 Asimismo, diseñará un Plan Anual de Trabajo que contenga las acciones en materia de prevención, atención, sanción y erradicación de la violencia contra las mujeres.
 
-C A P Í T U L O I I D E L A P R E V E N C I Ó N
+#### CAPÍTULO II · DE LA PREVENCIÓN
 
 ###### Artículo 13.
 
@@ -748,7 +749,7 @@ V. Generar mecanismos y promover su implementación para la detección de violen
 
 VI. Las demás que le atribuyan otros ordenamientos legales.
 
-C A P Í T U L O I I I D E L A A T E N C I Ó N
+#### CAPÍTULO III · DE LA ATENCIÓN
 
 ###### Artículo 28.
 
@@ -930,7 +931,7 @@ IV. Canalizar oportunamente a las instancias competentes los casos de violencia 
 
 VI. Las demás que le atribuyan otras leyes y el Reglamento de la presente Ley
 
-C A P Í T U L O I V D E L S E G U I M I E N T O Y E V A L U A C I Ó N
+#### CAPÍTULO IV · DEL SEGUIMIENTO Y EVALUACIÓN
 
 ###### Artículo 43.
 
@@ -964,9 +965,7 @@ IV. De Protección y Registro de Agresores
 
 El Reglamento de la presente Ley establecerá el funcionamiento de la Comisión Interinstitucional en cuanto al seguimiento y evaluación de la presente Ley.
 
-C A P Í T U L O V
-
-D E L A S C A S A S D E E M E R G E N C I A , C E N T R O S D E R E F U G I O Y R E F U G I O S E S P E C I A L I Z A D O S P A R A M U J E R E S V Í C T I M A S D E V I O L E N C I A
+#### CAPÍTULO V · DE LAS CASAS DE EMERGENCIA, CENTROS DE REFUGIO Y REFUGIOS ESPECIALIZADOS PARA MUJERES VÍCTIMAS DE VIOLENCIA
 
 ###### Artículo 49.
 
@@ -1058,7 +1057,7 @@ Las Alcaldías deberán contemplar en su Plan de Egresos de cada año lo estable
 
 El Congreso de la Ciudad de México deberá considerar lo establecido por la presente ley para la asignación de recursos a las Alcaldías en cada ejercicio fiscal.
 
-C A P Í T U L O V I D E L A C C E S O A L A J U S T I C I A
+#### CAPÍTULO VI · DEL ACCESO A LA JUSTICIA
 
 ###### Artículo 54.
 
@@ -1202,11 +1201,11 @@ VI. Generar en el ámbito de su competencia, las acciones para el registro, proc
 
 VII. Las demás que le atribuyan otros ordenamientos legales.
 
-C A P Í T U L O V I I M E D I D A S U Ó R D E N E S D E P R O T E C C I Ó N
+#### CAPÍTULO VII · MEDIDAS U ÓRDENES DE PROTECCIÓN
 
 ###### Artículo 62.
 
-Las medidas u órdenes de protección son un derecho de todas las mujeres y niñas, son urgentes y de carácter temporal implementadas por autoridad competente en favor de las mujeres o niñas en situación de violencia, así́ como de las víctimas indirectas en situación de riesgo.
+Las medidas u órdenes de protección son un derecho de todas las mujeres y niñas, son urgentes y de carácter temporal implementadas por autoridad competente en favor de las mujeres o niñas en situación de violencia, así como de las víctimas indirectas en situación de riesgo.
 
 Las medidas u órdenes de protección vinculadas a casos de violencia contra la mujer se aplicarán en los términos y condiciones que se establecen en la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, esta Ley, y las legislaciones sustantivas y adjetivas aplicables a la Ciudad de México.
 
@@ -1234,9 +1233,9 @@ III. Principio de confidencialidad: toda la información y actividad administrat
 
 IV. Principio de oportunidad y eficacia: Las medidas deben ser otorgadas e implementadas de manera inmediata y durante el tiempo que garanticen su objetivo.
 
-V. Principio de accesibilidad: se deberá́ articular un procedimiento sencillo para garantizar la materialización de la protección inmediata a las víctimas de acuerdo con sus condiciones específicas, tomando en consideración el contexto de la violencia.
+V. Principio de accesibilidad: se deberá articular un procedimiento sencillo para garantizar la materialización de la protección inmediata a las víctimas de acuerdo con sus condiciones específicas, tomando en consideración el contexto de la violencia.
 
-Tratándose de mujeres y niñas indígenas, la información proporcionada deberá́ ser en su lengua, mediante un formato pertinente y culturalmente adecuado. En el caso de mujeres o niñas con discapacidad, este principio debe incluir la accesibilidad al entorno físico y también a las comunicaciones, considerando los diferentes tipos de necesidades para los diversos tipos de discapacidades reconocidas.
+Tratándose de mujeres y niñas indígenas, la información proporcionada deberá ser en su lengua, mediante un formato pertinente y culturalmente adecuado. En el caso de mujeres o niñas con discapacidad, este principio debe incluir la accesibilidad al entorno físico y también a las comunicaciones, considerando los diferentes tipos de necesidades para los diversos tipos de discapacidades reconocidas.
 
 VI. Principio de integralidad: El otorgamiento de la medida a favor de la víctima deberá garantizar la salvaguarda de todos los derechos de las víctimas, considerando los distintos aspectos que se presentan en cada caso.
 
@@ -1294,7 +1293,7 @@ XV. La interrupción, bloqueo, destrucción o eliminación de imágenes, audios,
 
 XVI. Además de los anteriores, aquellas y cuantas sean necesarias para salvaguardar la integridad, vida, libertad y seguridad de la mujer y las víctimas indirectas en situación de violencia
 
-C A P Í T U L O V I I M E D I D A S U Ó R D E N E S D E P R O T E C C I Ó N
+#### CAPÍTULO VII · MEDIDAS U ÓRDENES DE PROTECCIÓN
 
 ###### Artículo 64.
 
@@ -1388,9 +1387,9 @@ I.-La querella podrá presentarse vía electrónica o mediante escrito de manera
 
 II- El Ministerio Público ordenará de manera inmediata, las medidas de protección necesarias, ordenando vía electrónica o mediante escrito a las empresas de plataformas digitales, redes sociales o páginas electrónicas, personas físicas o morales, la interrupción, bloqueo, destrucción, o eliminación de imágenes, audios, o videos relacionados con la querella.
 
-C A P Í T U L O V I I I D E L A R E P A R A C I Ó N D E L D A Ñ O A L A S M U J E R E S
+#### CAPÍTULO VIII · DE LA REPARACIÓN DEL DAÑO A LAS MUJERES
 
-V Í C T I M A S D E V I O L E N C I A E N L A C I U D A D D E M É X I C O
+VÍCTIMAS DE VIOLENCIA EN LA CIUDAD DE MÉXICO
 
 ###### Artículo 73.
 
@@ -1406,9 +1405,7 @@ II. Solicitar al juez el embargo precautorio de los bienes del probable responsa
 
 III. Informar a la víctima sobre el derecho que tiene de acudir a la Comisión de Derechos Humanos del Distrito Federal cuando de los hechos que constituyen delito también se desprende la violación a sus derechos humanos y orientarla para que considere la opción de presentar su denuncia o queja ante la Fiscalía de Servidores Públicos u órgano de control interno de la dependencia que corresponda.
 
-T Í T U L O Q U I N T O
-
-D E L P R E S U P U E S T O P A R A L A I N S T R U M E N T A C I Ó N D E E S T A L E Y
+### TÍTULO QUINTO · DEL PRESUPUESTO PARA LA INSTRUMENTACIÓN DE ESTA LEY
 
 ###### Artículo 75.
 
@@ -1420,7 +1417,7 @@ El Proyecto de Presupuesto de Egresos Anual deberá incluir como prioritarios, c
 
 Asimismo, el Tribunal deberá integrar en su presupuesto los recursos necesarios para el cumplimiento de las atribuciones que le otorga esta Ley.
 
-T Í T U L O S E X T O D E L A R E S P O N S A B I L I D A D D E L A S P E R S O N A S S E R V I D O R A S P Ú B L I C A S
+### TÍTULO SEXTO · DE LA RESPONSABILIDAD DE LAS PERSONAS SERVIDORAS PÚBLICAS
 
 ###### Artículo 77.
 
@@ -1430,9 +1427,9 @@ Las personas servidoras públicas de la Ciudad de México serán responsables po
 
 La responsabilidad de los servidores públicos será sancionada por los órganos de control competentes de conformidad con la legislación aplicable, sin menoscabo de las acciones penales, civiles o cualquier otra que se derive de su incumplimiento.
 
-T Í T U L O S E P T I M O
+### TÍTULO SEPTIMO
 
-C A P Í T U L O U N I C O R E G I S T R O P Ú B L I C O D E P E R S O N A S A G R E S O R A S S E X U A L E S
+#### CAPÍTULO UNICO · REGISTRO PÚBLICO DE PERSONAS AGRESORAS SEXUALES
 
 ###### Artículo 79.
 
@@ -1508,7 +1505,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los trece días del m
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, base segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veinte días del mes de diciembre del año dos mil siete.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ÁNGEL ÁVILA PÉREZ.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, JESÚS ARTURO AISPURO CORONEL.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE SALUD, MANUEL MONDRAGÓN Y KALB.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, A. JOEL ORTEGA CUEVAS.- FIRMA.- LA SECRETARIA DE CULTURA, ELENA CEPEDA DE LEÓN.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO, BENITO MIRÓN LINCE.- FIRMA.- EL SECRETARIO DE EDUCACIÓN, AXEL DIDRIKSSON TAKAYANAGUI.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 18 DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 29 DE JULIO DE 2010.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 18 DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 29 DE JULIO DE 2010.**
 
 ÚNICO.-El Presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -1516,7 +1513,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veintinueve días
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los 28 días del mes de julio del año dos mil diez. EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ÁNGEL ÁVILA PÉREZ.- FIRMA.- EL SECRETARIO DE SALUD, DR. ARMANDO AHUED ORTEGA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES A LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 14 DE ENERO DE 2011.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES A LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 14 DE ENERO DE 2011.**
 
 PRIMERO.-Túrnese el presente Decreto al Jefe de Gobierno del Distrito Federal, para su promulgación y debido cumplimiento.
 
@@ -1530,7 +1527,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veinticinco días
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los trece días del mes de enero del año dos mil once.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ÁNGEL ÁVILA PÉREZ.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, MANUEL MONDRAGÓN Y KALB.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE EDUCACIÓN, MARIO M. DELGADO CARRILLO.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO, BENITO MIRÓN LINCE.- FIRMA.- EL SECRETARIO DE TURISMO, ALEJANDRO ROJAS DÍAZ DURÁN.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA PARA EL DISTRITO FEDERAL; PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 25 DE JULIO DE 2012.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA PARA EL DISTRITO FEDERAL; PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 25 DE JULIO DE 2012.**
 
 PRIMERO.-Publíquese en la Gaceta Oficial del Distrito Federal.
 
@@ -1542,7 +1539,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veinticinco días
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los trece días del mes de enero del año dos mil once.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ÁNGEL ÁVILA PÉREZ.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, MANUEL MONDRAGÓN Y KALB.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE EDUCACIÓN, MARIO M. DELGADO CARRILLO.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO, BENITO MIRÓN LINCE.- FIRMA.- EL SECRETARIO DE TURISMO, ALEJANDRO ROJAS DÍAZ DURÁN.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 9 DE AGOSTO DE 2013.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 9 DE AGOSTO DE 2013.**
 
 ARTÍCULO PRIMERO.-Remítase al Jefe de Gobierno del Distrito Federal para su publicación en la Gaceta Oficial del Distrito Federal y para su mayor difusión en el Diario Oficial de la Federación.
 
@@ -1552,7 +1549,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los treinta días del
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los nueve días del mes de julio del año dos mil trece.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.-ELSECRETARIO DE GOBIERNO, HÉCTOR SERRANO CORTÉS.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA DEL DISTRITO FEDERAL, SIMÓN NEUMANN LADENZON.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO DEL DISTRITO FEDERAL, SALOMÓN CHERTORIVSKI WOLDENBERG.- FIRMA.- LA SECRETARIA DE MEDIO AMBIENTE DEL DISTRITO FEDERAL, TANYA MÜLLER GARCÍA.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS DEL DISTRITO FEDERAL, LUIS ALBERTO RÁBAGO MARTÍNEZ.- FIRMA.- LA SECRETARIA DE DESARROLLO SOCIAL DEL DISTRITO FEDERAL, ROSA ÍCELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- EL SECRETARIO DE TRANSPORTES Y VIALIDAD DEL DISTRITO FEDERAL, RUFINO H. LEÓN TOVAR.- FIRMA.- EL SECRETARIO DE TURISMO DEL DISTRITO FEDERAL, MIGUEL TORRUCO MÁRQUES.- FIRMA.- LA SECRETARIA DE CULTURA DEL DISTRITO FEDERAL, LUCÍA GARCÍA NORIEGA Y NIETO.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA DEL DISTRITO FEDERAL, JESÚS RODRÍGUEZ ALMEIDA.- FIRMA.- EL SECRETARIO DE PROTECCIÓN CIVIL DEL DISTRITO FEDERAL, FAUSTO LUGO GARCÍA.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO DEL DISTRITO FEDERAL, CARLOS NAVARRETE RUÍZ.- FIRMA.- LA SECRETARIA DE EDUCACIÓN DEL DISTRITO FEDERAL, MARA ROBLES VILLASEÑOR.- FIRMA.- EL SECRETARIO DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES DEL DISTRITO FEDERAL, HEGEL CORTÉS MIRANDA.- FIRMA.- EL SECRETARIO DE FINANZAS DEL DISTRITO FEDERAL, EDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.- EL SECRETARIO DE SALUD DEL DISTRITO FEDERAL, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE CIENCIA, TECNOLOGÍA E INNOVACIÓN DEL DISTRITO FEDERAL, RENÉ RAÚL DRUCKER COLÍN.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE REFORMAN, ADICIONAN Y DEROGAN, DIVERSOS ARTÍCULOS DEL CÓDIGO CIVIL PARA EL DISTRITO FEDERAL; CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DEL DISTRITO FEDERAL; CÓDIGO FISCAL DEL DISTRITO FEDERAL; CÓDIGO PENAL PARA EL DISTRITO FEDERAL; LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL; LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL; LEY DE ASISTENCIA Y PREVENCIÓN DE LA VIOLENCIA FAMILIAR; LEY DE CENTROS DE RECLUSIÓN PARA EL DISTRITO FEDERAL; LEY DE CULTURA CÍVICA DEL DISTRITO FEDERAL; LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL; LEY DE EXTINCIÓN DE DOMINIO PARA EL DISTRITO FEDERAL; LEY DE FISCALIZACIÓN SUPERIOR DE LA CIUDAD DE MÉXICO; LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA DEL TRIBUNAL SUPERIOR DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA EN LA PROCURACIÓN DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA PARA ADOLESCENTES PARA EL DISTRITO FEDERAL; LEY DE PARTICIPACIÓN CIUDADANA DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LAS VÍCTIMAS DEL DELITO DE SECUESTRO PARA EL DISTRITO FEDERAL; LEY DE PRESTACIÓN DE SERVICIOS INMOBILIARIOS DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN DE DATOS PERSONALES PARA EL DISTRITO FEDERAL; LEY DE SALUD DEL DISTRITO FEDERAL; LEY DE SALUD MENTAL DEL DISTRITO FEDERAL; LEY DE SEGURIDAD PRIVADA PARA EL DISTRITO FEDERAL; LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA ADMINISTRACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA PROCURACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL; LEY DEL INSTITUTO DE ESTUDIOS CIENTÍFICOS PARA LA PREVENCIÓN DEL DELITO EN EL DISTRITO FEDERAL; LEY DEL INSTITUTO DE VERIFICACIÓN ADMINISTRATIVA DEL DISTRITO FEDERAL; LEY DEL NOTARIADO PARA EL DISTRITO FEDERAL; LEY DE LA COMISIÓN DE DERECHOS HUMANOS DEL DISTRITO FEDERAL; LEY DE LA DEFENSORÍA PÚBLICA DEL DISTRITO FEDERAL; LEY DE LOS DERECHOS DE LAS PERSONAS ADULTAS MAYORES EN EL DISTRITO FEDERAL; LEY ORGÁNICA DEL TRIBUNAL SUPERIOR DE JUSTICIA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL; LEY PARA LA ATENCIÓN INTEGRAL DEL CONSUMO DE SUSTANCIAS PSICOACTIVAS DEL DISTRITO FEDERAL; LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DEL DISTRITO FEDERAL; LEY PARA LA PROMOCIÓN DE LA CONVIVENCIA LIBRE DE VIOLENCIA EN EL ENTORNO ESCOLAR DEL DISTRITO FEDERAL; LEY PARA LA PROTECCIÓN, ATENCIÓN Y ASISTENCIA A LAS VÍCTIMAS DE LOS DELITOS EN MATERIA DE TRATA DE PERSONAS DEL DISTRITO FEDERAL; LEY PARA PREVENIR LA VIOLENCIA EN LOS ESPECTÁCULOS DEPORTIVOS EN EL DISTRITO FEDERAL; LEY QUE ESTABLECE EL PROCEDIMIENTO DE REMOCIÓN DE LOS SERVIDORES PÚBLICOS QUE DESIGNA LA ASAMBLEA LEGISLATIVA DEL DISTRITO FEDERAL Y DE LOS TITULARES DE LOS ÓRGANOS POLÍTICO ADMINISTRATIVOS DEL DISTRITO FEDERAL; Y LEY REGISTRAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 18 DE DICIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE REFORMAN, ADICIONAN Y DEROGAN, DIVERSOS ARTÍCULOS DEL CÓDIGO CIVIL PARA EL DISTRITO FEDERAL; CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DEL DISTRITO FEDERAL; CÓDIGO FISCAL DEL DISTRITO FEDERAL; CÓDIGO PENAL PARA EL DISTRITO FEDERAL; LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL; LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL; LEY DE ASISTENCIA Y PREVENCIÓN DE LA VIOLENCIA FAMILIAR; LEY DE CENTROS DE RECLUSIÓN PARA EL DISTRITO FEDERAL; LEY DE CULTURA CÍVICA DEL DISTRITO FEDERAL; LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL; LEY DE EXTINCIÓN DE DOMINIO PARA EL DISTRITO FEDERAL; LEY DE FISCALIZACIÓN SUPERIOR DE LA CIUDAD DE MÉXICO; LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA DEL TRIBUNAL SUPERIOR DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA EN LA PROCURACIÓN DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA PARA ADOLESCENTES PARA EL DISTRITO FEDERAL; LEY DE PARTICIPACIÓN CIUDADANA DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LAS VÍCTIMAS DEL DELITO DE SECUESTRO PARA EL DISTRITO FEDERAL; LEY DE PRESTACIÓN DE SERVICIOS INMOBILIARIOS DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN DE DATOS PERSONALES PARA EL DISTRITO FEDERAL; LEY DE SALUD DEL DISTRITO FEDERAL; LEY DE SALUD MENTAL DEL DISTRITO FEDERAL; LEY DE SEGURIDAD PRIVADA PARA EL DISTRITO FEDERAL; LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA ADMINISTRACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA PROCURACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL; LEY DEL INSTITUTO DE ESTUDIOS CIENTÍFICOS PARA LA PREVENCIÓN DEL DELITO EN EL DISTRITO FEDERAL; LEY DEL INSTITUTO DE VERIFICACIÓN ADMINISTRATIVA DEL DISTRITO FEDERAL; LEY DEL NOTARIADO PARA EL DISTRITO FEDERAL; LEY DE LA COMISIÓN DE DERECHOS HUMANOS DEL DISTRITO FEDERAL; LEY DE LA DEFENSORÍA PÚBLICA DEL DISTRITO FEDERAL; LEY DE LOS DERECHOS DE LAS PERSONAS ADULTAS MAYORES EN EL DISTRITO FEDERAL; LEY ORGÁNICA DEL TRIBUNAL SUPERIOR DE JUSTICIA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL; LEY PARA LA ATENCIÓN INTEGRAL DEL CONSUMO DE SUSTANCIAS PSICOACTIVAS DEL DISTRITO FEDERAL; LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DEL DISTRITO FEDERAL; LEY PARA LA PROMOCIÓN DE LA CONVIVENCIA LIBRE DE VIOLENCIA EN EL ENTORNO ESCOLAR DEL DISTRITO FEDERAL; LEY PARA LA PROTECCIÓN, ATENCIÓN Y ASISTENCIA A LAS VÍCTIMAS DE LOS DELITOS EN MATERIA DE TRATA DE PERSONAS DEL DISTRITO FEDERAL; LEY PARA PREVENIR LA VIOLENCIA EN LOS ESPECTÁCULOS DEPORTIVOS EN EL DISTRITO FEDERAL; LEY QUE ESTABLECE EL PROCEDIMIENTO DE REMOCIÓN DE LOS SERVIDORES PÚBLICOS QUE DESIGNA LA ASAMBLEA LEGISLATIVA DEL DISTRITO FEDERAL Y DE LOS TITULARES DE LOS ÓRGANOS POLÍTICO ADMINISTRATIVOS DEL DISTRITO FEDERAL; Y LEY REGISTRAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 18 DE DICIEMBRE DE 2014.**
 
 PRIMERO. - Publíquese en la Gaceta Oficial del Distrito Federal.
 
@@ -1574,7 +1571,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los treinta días del
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los doce días del mes de noviembre del año dos mil quince.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, HIRAM ALMEIDA ESTRADA.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, MARÍA ALEJANDRA BARRALES MAGDALENO.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 10 DE NOVIEMBRE DE 2016.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 10 DE NOVIEMBRE DE 2016.**
 
 PRIMERO.- El presente Decreto entrará en vigor el día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -1586,7 +1583,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los siete días del mes de noviembre del año dos mil dieciséis.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 11 DE JULIO DE 2017.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 11 DE JULIO DE 2017.**
 
 PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1598,7 +1595,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los treinta y un días del mes de mayo del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 13 DE JULIO DE 2017.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 13 DE JULIO DE 2017.**
 
 PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1610,7 +1607,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los treinta y un días del mes de mayo del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 17 DE JULIO DE 2017.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 17 DE JULIO DE 2017.**
 
 PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1622,7 +1619,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los treinta y un días del mes de mayo del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 19 DE JULIO DE 2017.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 19 DE JULIO DE 2017.**
 
 PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1634,7 +1631,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los treinta y un días del mes de mayo del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 08 DE MARZO DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 08 DE MARZO DE 2019.**
 
 PRIMERO. -A efecto de dar cumplimiento a lo dispuesto en el presente decreto, la persona Titular de la Jefatura de Gobierno de la Ciudad de México, contará con un plazo que no excederá de 30 días hábiles, para armonizar el contenido del Reglamento de la presente Ley.
 
@@ -1644,7 +1641,7 @@ TERCERO. - El presente decreto entrará en vigor el día siguiente al de su publ
 
 Palacio Legislativo del Congreso de la Ciudad de México, a los veintiocho días del mes de diciembre del año dos mil dieciocho. - POR LA MESA DIRECTIVA. - DIPUTADO JOSÉ DE JESÚS MARTÍN DEL CAMPO CASTAÑEDA, PRESIDENTE. - DIPUTADA ISABELA ROSALES HERRERA, SECRETARIA. - DIPUTADA ANA PATRICIA BAEZ GUERRERO, SECRETARIA. - (Firmas) Con fundamento en lo dispuesto por los artículos 122, Apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7, 10 fracción II, 16 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los seis días del mes de marzo del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- LA SECRETARIA DE LAS MUJERES, GABRIELA RODRÍGUEZ RAMÍREZ.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN X AL ARTÍCULO 7, UNA FRACCIÓN XV AL ARTÍCULO 63 Y UN ARTÍCULO 72 TER DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 22 DE ENERO DE 2020.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN X AL ARTÍCULO 7, UNA FRACCIÓN XV AL ARTÍCULO 63 Y UN ARTÍCULO 72 TER DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 22 DE ENERO DE 2020.**
 
 PRIMERO.- El presente decreto entrará en vigor, al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1670,7 +1667,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los diez días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los diecinueve días del mes marzo del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN IV Y SE ADICIONAN LAS FRACCIONES V Y VI, RECORRIENDOSE EN SU ORDEN LA SUBSECUENTE, DEL ARTÍCULO 24; Y SE REFORMA EL PRIMER PÁRRAFO, SE ADICIONAN LAS FRACCIONES III Y IV DEL ARTÍCULO 42, RECORRIÉNDOSE EN SU ORDEN LA SUBSECUENTE; AMBOS DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 14 DE OCTUBRE DE 2020 PRIMERO.- Túrnese al Ejecutivo Local para su publicación en la Gaceta Oficial de la Ciudad de México.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN IV Y SE ADICIONAN LAS FRACCIONES V Y VI, RECORRIENDOSE EN SU ORDEN LA SUBSECUENTE, DEL ARTÍCULO 24; Y SE REFORMA EL PRIMER PÁRRAFO, SE ADICIONAN LAS FRACCIONES III Y IV DEL ARTÍCULO 42, RECORRIÉNDOSE EN SU ORDEN LA SUBSECUENTE; AMBOS DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 14 DE OCTUBRE DE 2020 PRIMERO.- Túrnese al Ejecutivo Local para su publicación en la Gaceta Oficial de la Ciudad de México.**
 
 SEGUNDO.- El presente decreto entrará en vigor el día siguiente al de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1680,7 +1677,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los diez días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los doce días del mes de octubre del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA
 
-TRANSITORIO DEL DECRETO POR EL QUE SE DEROGA LA LEY DE ASISTENCIA Y PREVENCIÓN DE LA VIOLENCIA FAMILIAR PARA EL DISTRITO FEDERAL. Y SE MODIFICAN LOS ARTÍCULOS 2, 3, 8 FRACCIÓN III, 11, 12, 16, 35, 57, FRACCIONES I Y III, 64, 65 PRIMER PÁRRAFO, 67 Y 70, LA DENOMINACIÓN DEL TÍTULO CUARTO, ASÍ COMO EL NOMBRE DEL CAPÍTULO I DEL MISMO TÍTULO; Y SE AGREGA UNA FRACCIÓN V AL ARTÍCULO 71; TODOS ELLOS DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 19 DE OCTUBRE DE 2020.
+**TRANSITORIO DEL DECRETO POR EL QUE SE DEROGA LA LEY DE ASISTENCIA Y PREVENCIÓN DE LA VIOLENCIA FAMILIAR PARA EL DISTRITO FEDERAL. Y SE MODIFICAN LOS ARTÍCULOS 2, 3, 8 FRACCIÓN III, 11, 12, 16, 35, 57, FRACCIONES I Y III, 64, 65 PRIMER PÁRRAFO, 67 Y 70, LA DENOMINACIÓN DEL TÍTULO CUARTO, ASÍ COMO EL NOMBRE DEL CAPÍTULO I DEL MISMO TÍTULO; Y SE AGREGA UNA FRACCIÓN V AL ARTÍCULO 71; TODOS ELLOS DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 19 DE OCTUBRE DE 2020.**
 
 PRIMERO.- Remítase a la Jefatura de Gobierno para su conocimiento y efectos legales conducentes.
 
@@ -1690,7 +1687,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintidós días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los dieciséis días del mes de octubre del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- - EL SECRETARIO DE GOBIERNO, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.- LA ENCARGADA DEL DESPACHO DE LA SECRETARÍA DE CULTURA, MARÍA GUADALUPE LOZADA LEÓN.- FIRMA.- LA SECRETARIA DE DESARROLLO URBANO Y VIVIENDA, ILEANA AUGUSTA VILLALOBOS ESTRADA.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUIZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID AURORA GÓMEZ SARACÍBAR.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, HAYDEÉ SOLEDAD ARAGÓN MARTÍNEZ.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, NÉSTOR VARGAS SOLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, EL ARTÍCULO 3; LA FRACCIÓN VII DEL ARTÍCULO 7; LA FRACCIÓN III DEL ARTÍCULO 8; EL ARTÍCULO 11; EL PRIMER PÁRRAFO DEL ARTÍCULO 15; EL PRIMER PÁRRAFO DEL ARTÍCULO 17; EL PRIMER PÁRRAFO DEL ARTÍCULO 18; EL PRIMER PÁRRAFO DEL ARTÍCULO 19; EL PRIMER PÁRRAFO DEL ARTÍCULO 23; LA FRACCIÓN IV DEL ARTÍCULO 24; LA FRACCIÓN IX Y EL SEGUNDO PÁRRAFO DE LA FRACCIÓN XII DEL ARTÍCULO 26; LOS ARTÍCULOS 29, 35, 40, 41; EL PRIMER PÁRRAFO DEL ARTÍCULO 42; LOS ARTÍCULOS 43, 45; PRIMER PÁRRAFO DEL ARTÍCULO 50 BIS; EL ARTÍCULO 50 TER; EL ARTÍCULO 50 QUATER, LA FRACCIÓN III DEL ARTÍCULO 57; LOS ARTÍCULOS 58, 60, 61 BIS; EL SEGUNDO PÁRRAFO DEL ARTÍCULO 62; LAS FRACCIONES III Y VII DEL ARTÍCULO 63; LAS FRACCIONES II Y III DEL ARTÍCULO 71; SE REFORMA LA DENOMINACIÓN DEL CAPÍTULO VIII CORRESPONDIENTE AL TÍTULO CUARTO; SE REFORMA EL ARTÍCULO 73; SE REFORMA LA DENOMINACIÓN DEL TÍTULO SEXTO; Y SE REFORMA EL ARTÍCULO 77; TODOS DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 23 DE NOVIEMBRE DE 2020
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, EL ARTÍCULO 3; LA FRACCIÓN VII DEL ARTÍCULO 7; LA FRACCIÓN III DEL ARTÍCULO 8; EL ARTÍCULO 11; EL PRIMER PÁRRAFO DEL ARTÍCULO 15; EL PRIMER PÁRRAFO DEL ARTÍCULO 17; EL PRIMER PÁRRAFO DEL ARTÍCULO 18; EL PRIMER PÁRRAFO DEL ARTÍCULO 19; EL PRIMER PÁRRAFO DEL ARTÍCULO 23; LA FRACCIÓN IV DEL ARTÍCULO 24; LA FRACCIÓN IX Y EL SEGUNDO PÁRRAFO DE LA FRACCIÓN XII DEL ARTÍCULO 26; LOS ARTÍCULOS 29, 35, 40, 41; EL PRIMER PÁRRAFO DEL ARTÍCULO 42; LOS ARTÍCULOS 43, 45; PRIMER PÁRRAFO DEL ARTÍCULO 50 BIS; EL ARTÍCULO 50 TER; EL ARTÍCULO 50 QUATER, LA FRACCIÓN III DEL ARTÍCULO 57; LOS ARTÍCULOS 58, 60, 61 BIS; EL SEGUNDO PÁRRAFO DEL ARTÍCULO 62; LAS FRACCIONES III Y VII DEL ARTÍCULO 63; LAS FRACCIONES II Y III DEL ARTÍCULO 71; SE REFORMA LA DENOMINACIÓN DEL CAPÍTULO VIII CORRESPONDIENTE AL TÍTULO CUARTO; SE REFORMA EL ARTÍCULO 73; SE REFORMA LA DENOMINACIÓN DEL TÍTULO SEXTO; Y SE REFORMA EL ARTÍCULO 77; TODOS DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 23 DE NOVIEMBRE DE 2020**
 
 PRIMERO.- Remítase a la Jefatura de Gobierno para su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1704,7 +1701,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los diez días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veinte días del mes de noviembre del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID AURORA GÓMEZ SARACÍBAR.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE ADICIONA UN ÚLTIMO PÁRRAFO AL ARTÍCULO 49, SE REFORMA EL ARTÍCULO 53 Y LA FRACCIÓN V DEL ARTÍCULO 61 TER, TODOS DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 26 DE FEBRERO DE 2021.
+**TRANSITORIO DEL DECRETO POR EL QUE SE ADICIONA UN ÚLTIMO PÁRRAFO AL ARTÍCULO 49, SE REFORMA EL ARTÍCULO 53 Y LA FRACCIÓN V DEL ARTÍCULO 61 TER, TODOS DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 26 DE FEBRERO DE 2021.**
 
 PRIMERO.- Remítase a la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1718,7 +1715,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los once días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veinticinco días del mes de febrero del año dos mil veintiuno.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- - EL SECRETARIO DE GOBIERNO, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.-FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID AURORA GÓMEZ SARACÍBAR.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA EL PRIMER PÁRRAFO DEL ARTÍCULO 26 Y SE DEROGAN LAS FRACCIONES XII, XIII Y XIV DE DICHO NUMERAL DE LA LEY ORGÁNICA DEL PODER EJECUTIVO Y DE LA ADMINISTRACIÓN PÚBLICA DE LA CIUDAD DE MÉXICO. SE MODIFICA LA FRACCIÓN XXVII DEL ARTÍCULO 3º Y SE ADICIONAN LAS FRACCIONES XXVII BIS, XXVII TER, XXVII QUÁTER Y XXVII QUINQUIES A DICHO NUMERAL, DE LA LEY ORGÁNICA DE LA SECRETARÍA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO. SE MODIFICA LA FRACCIÓN XIV DEL ARTÍCULO 18 Y SE ADICIONAN LAS FRACCIONES XIV BIS Y XIV TER A DICHO NUMERAL; SE ADICIONA UN PÁRRAFO AL ARTÍCULO 55, SE DEROGAN LOS ARTÍCULOS 20 Y 54, Y SE MODIFICA EL ARTÍCULO 119, DE LA LEY DEL SISTEMA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO. SE DEROGAN LAS FRACCIONES I, III Y IV DEL ARTÍCULO 15 BIS Y SE ADICIONAN AL ARTÍCULO 25 LAS FRACCIONES IV BIS, IV TER IV QUÁTER, VI BIS Y VI TER DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO. SE ABROGA LA LEY DE CENTROS DE RECLUSIÓN PARA EL DISTRITO FEDERAL Y SE EXPIDE LA LEY DE CENTROS PENITENCIARIOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 02 DE SEPTIEMBRE DE 2021.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA EL PRIMER PÁRRAFO DEL ARTÍCULO 26 Y SE DEROGAN LAS FRACCIONES XII, XIII Y XIV DE DICHO NUMERAL DE LA LEY ORGÁNICA DEL PODER EJECUTIVO Y DE LA ADMINISTRACIÓN PÚBLICA DE LA CIUDAD DE MÉXICO. SE MODIFICA LA FRACCIÓN XXVII DEL ARTÍCULO 3º Y SE ADICIONAN LAS FRACCIONES XXVII BIS, XXVII TER, XXVII QUÁTER Y XXVII QUINQUIES A DICHO NUMERAL, DE LA LEY ORGÁNICA DE LA SECRETARÍA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO. SE MODIFICA LA FRACCIÓN XIV DEL ARTÍCULO 18 Y SE ADICIONAN LAS FRACCIONES XIV BIS Y XIV TER A DICHO NUMERAL; SE ADICIONA UN PÁRRAFO AL ARTÍCULO 55, SE DEROGAN LOS ARTÍCULOS 20 Y 54, Y SE MODIFICA EL ARTÍCULO 119, DE LA LEY DEL SISTEMA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO. SE DEROGAN LAS FRACCIONES I, III Y IV DEL ARTÍCULO 15 BIS Y SE ADICIONAN AL ARTÍCULO 25 LAS FRACCIONES IV BIS, IV TER IV QUÁTER, VI BIS Y VI TER DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO. SE ABROGA LA LEY DE CENTROS DE RECLUSIÓN PARA EL DISTRITO FEDERAL Y SE EXPIDE LA LEY DE CENTROS PENITENCIARIOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 02 DE SEPTIEMBRE DE 2021.**
 
 PRIMERO. Remítase el presente Decreto a la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1756,7 +1753,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los treinta días de
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los treinta y un días del mes de agosto del año dos mil veintiuno.-LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS. - FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID GÓMEZ SARACÍBAR.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICAN LOS ARTÍCULOS 62, PÁRRAFO PRIMERO, Y 62 BIS, FRACCIÓN V, Y SE ADICIONA UNA FRACCIÓN XV BIS AL ARTÍCULO 3; UNA FRACCIÓN I BIS Y UN PÁRRAFO SEGUNDO A LA FRACCIÓN V AL ARTÍCULO 62 BIS, ASÍ́ COMO UN ARTÍCULO 62 TER; TODOS DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 23 DE MARZO DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICAN LOS ARTÍCULOS 62, PÁRRAFO PRIMERO, Y 62 BIS, FRACCIÓN V, Y SE ADICIONA UNA FRACCIÓN XV BIS AL ARTÍCULO 3; UNA FRACCIÓN I BIS Y UN PÁRRAFO SEGUNDO A LA FRACCIÓN V AL ARTÍCULO 62 BIS, ASÍ COMO UN ARTÍCULO 62 TER; TODOS DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 23 DE MARZO DE 2022.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1766,7 +1763,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los quince días del
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintidós días del mes de marzo del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID GÓMEZ SARACÍBAR.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN FRACCIONES I, II, III, IV, V, VI, VII Y VIII DEL ARTÍCULO 6, LAS FRACCIONES I, II, III, IV, V, VI, VII, VIII, IX Y X DEL ARTÍCULO 7, EL PRIMER PÁRRAFO Y LAS FRACCIONES I Y III DEL ARTÍCULO 8, EL PRIMER PÁRRAFO Y LAS FRACCIONES I, II Y IV DEL ARTÍCULO 9, EL PRIMER PÁRRAFO Y LAS FRACCIONES I, II Y III DEL ARTÍCULO 10, EL PRIMER PÁRRAFO DEL ARTÍCULO 13, EL SEGUNDO PÁRRAFO DE LA FRACCIÓN II DEL ARTÍCULO 15, LA FRACCIÓN XII DEL ARTÍCULO 19, EL PRIMER PÁRRAFO DEL ARTÍCULO 64, EL ARTÍCULO 65, 66 Y 70; Y SE ADICIONA UN PARRAFO SEGUNDO AL ARTICULO 7; UNA FRACCIÓN II BIS AL ARTÍCULO 10, UN SEGUNDO PÁRRAFO AL ARTÍCULO 13 RECORRIÉNDOSE LOS SUBSECUENTES, UNA FRACCIÓN XI BIS AL ARTÍCULO 19, UN SEGUNDO PÁRRAFO AL ARTÍCULO 49 RECORRIÉNDOSE LOS SUBSECUENTES Y SE ADICIONA UN ARTÍCULO 69 BIS, TODOS DE LA DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 10 DE JUNIO DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN FRACCIONES I, II, III, IV, V, VI, VII Y VIII DEL ARTÍCULO 6, LAS FRACCIONES I, II, III, IV, V, VI, VII, VIII, IX Y X DEL ARTÍCULO 7, EL PRIMER PÁRRAFO Y LAS FRACCIONES I Y III DEL ARTÍCULO 8, EL PRIMER PÁRRAFO Y LAS FRACCIONES I, II Y IV DEL ARTÍCULO 9, EL PRIMER PÁRRAFO Y LAS FRACCIONES I, II Y III DEL ARTÍCULO 10, EL PRIMER PÁRRAFO DEL ARTÍCULO 13, EL SEGUNDO PÁRRAFO DE LA FRACCIÓN II DEL ARTÍCULO 15, LA FRACCIÓN XII DEL ARTÍCULO 19, EL PRIMER PÁRRAFO DEL ARTÍCULO 64, EL ARTÍCULO 65, 66 Y 70; Y SE ADICIONA UN PARRAFO SEGUNDO AL ARTICULO 7; UNA FRACCIÓN II BIS AL ARTÍCULO 10, UN SEGUNDO PÁRRAFO AL ARTÍCULO 13 RECORRIÉNDOSE LOS SUBSECUENTES, UNA FRACCIÓN XI BIS AL ARTÍCULO 19, UN SEGUNDO PÁRRAFO AL ARTÍCULO 49 RECORRIÉNDOSE LOS SUBSECUENTES Y SE ADICIONA UN ARTÍCULO 69 BIS, TODOS DE LA DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 10 DE JUNIO DE 2022.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1778,7 +1775,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los treinta días de
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los nueve días del mes de junio del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID GÓMEZ SARACÍBAR.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA EL TERCER PÁRRAFO DEL ARTÍCULO 49, Y EL TERCER PÁRRAFO DEL ARTÍCULO 53, DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 30 DE NOVIEMBRE DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA EL TERCER PÁRRAFO DEL ARTÍCULO 49, Y EL TERCER PÁRRAFO DEL ARTÍCULO 53, DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 30 DE NOVIEMBRE DE 2022.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1788,7 +1785,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los diez días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintinueve días del mes de noviembre del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID GÓMEZ SARACÍBAR.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA LA FRACCIÓN VI DEL ARTÍCULO 5, LA FRACCIÓN I DEL ARTÍCULO 7, SE ADICIONA UN SEGUNDO PÁRRAFO RECORRIÉNDOSE LOS SUBSECUENTES AL ARTÍCULO 13 TODOS DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 30 DE NOVIEMBRE DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA LA FRACCIÓN VI DEL ARTÍCULO 5, LA FRACCIÓN I DEL ARTÍCULO 7, SE ADICIONA UN SEGUNDO PÁRRAFO RECORRIÉNDOSE LOS SUBSECUENTES AL ARTÍCULO 13 TODOS DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 30 DE NOVIEMBRE DE 2022.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1800,7 +1797,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los diez días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintinueve días del mes de noviembre del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.-- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUIZ GUTIÉRREZ.- FIRMA.- EL ENCARGADO DE DESPACHO DE LA SECRETARÍA DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID GÓMEZ SARACÍBAR.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA LA FRACCIÓN X AL ARTÍCULO 6 DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 12 DE DICIEMBRE DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA LA FRACCIÓN X AL ARTÍCULO 6 DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 12 DE DICIEMBRE DE 2022.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1818,7 +1815,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los catorce días de
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintidós días del mes de diciembre del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- LA SECRETARIA DE CULTURA, CLAUDIA STELLA CURIEL DE ICAZA.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, CARLOS ALBERTO ULLOA PÉREZ.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUIZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID GÓMEZ SARACÍBAR.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, JESÚS ANTONIO ESTEVA MEDINA.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LAURA ITA ANDEHUI RUIZ MONDRAGÓN.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO, JOSÉ LUIS RODRÍGUEZ DÍAZ DE LEÓN.- FIRMA.- LA SECRETARÍA DE TURISMO, NATHALIE VERONIQUE DESPLAS PUEL.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, NÉSTOR VARGAS SOLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA LA FRACCIÓN IX DEL ARTÍCULO 6, EL PRIMER PÁRRAFO DE LA FRACCIÓN VIII DEL ARTÍCULO 7; SE ADICIONA UNA FRACCIÓN I BIS AL ARTÍCULO 3 Y UN PÁRRAFO SEGUNDO A LA FRACCIÓN VIII DEL ARTÍCULO 7, DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 06 DE OCTUBRE DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA LA FRACCIÓN IX DEL ARTÍCULO 6, EL PRIMER PÁRRAFO DE LA FRACCIÓN VIII DEL ARTÍCULO 7; SE ADICIONA UNA FRACCIÓN I BIS AL ARTÍCULO 3 Y UN PÁRRAFO SEGUNDO A LA FRACCIÓN VIII DEL ARTÍCULO 7, DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 06 DE OCTUBRE DE 2023.**
 
 PRIMERO. Remítase el presente decreto a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1828,7 +1825,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los cinco días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, base III, de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a), de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3, fracciones XVII y XVIII, 7, párrafo primero, 10, fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los 5 días del mes de octubre del año dos mil veintitrés. EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MTRO. MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUIZ SUÁREZ.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID AURORA GÓMEZ SARACÍBAR.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN XX BIS AL ARTÍCULO 3, UNA FRACCIÓN I BIS AL ARTÍCULO 24, UNA FRACCIÓN V BIS AL ARTÍCULO 25, UN PÁRRAFO TERCERO AL ARTÍCULO 53 RECORRIÉNDOSE EN SU ORDEN LOS SUBSECUENTES; Y SE MODIFICA LA FRACCIÓN III DEL ARTÍCULO 5, LA FRACCIÓN VI DEL ARTÍCULO 7, LAS FRACCIONES I Y IV DEL ARTÍCULO 24, LA FRACCIÓN II DEL ARTÍCULO 25, Y EL PÁRRAFO TERCERO DEL ARTÍCULO 53, TODOS DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 10 DE OCTUBRE DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN XX BIS AL ARTÍCULO 3, UNA FRACCIÓN I BIS AL ARTÍCULO 24, UNA FRACCIÓN V BIS AL ARTÍCULO 25, UN PÁRRAFO TERCERO AL ARTÍCULO 53 RECORRIÉNDOSE EN SU ORDEN LOS SUBSECUENTES; Y SE MODIFICA LA FRACCIÓN III DEL ARTÍCULO 5, LA FRACCIÓN VI DEL ARTÍCULO 7, LAS FRACCIONES I Y IV DEL ARTÍCULO 24, LA FRACCIÓN II DEL ARTÍCULO 25, Y EL PÁRRAFO TERCERO DEL ARTÍCULO 53, TODOS DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 10 DE OCTUBRE DE 2023.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1838,7 +1835,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los cinco días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, base III, de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a), de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3, fracciones XVII y XVIII, 7, párrafo primero, 10, fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los nueve días del mes de octubre del año dos mil veintitrés.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MTRO. MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUIZ SUÁREZ.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID AURORA GÓMEZ SARACÍBAR.- EL SECRETARIO DE SEGURIDAD CIUDADANA, PABLO VÁZQUEZ CAMACHO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA LA FRACCIÓN V BIS AL ARTÍCULO 36, LA FRACCIÓN VI Y UN SEGUNDO PÁRRAFO AL ARTÍCULO 71; SE MODIFICA LA FRACCIÓN I DEL ARTÍCULO 15, LA FRACCIÓN I DEL ARTÍCULO 19, Y LA FRACCIÓN V DEL ARTÍCULO 71, TODAS DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 10 DE OCTUBRE DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA LA FRACCIÓN V BIS AL ARTÍCULO 36, LA FRACCIÓN VI Y UN SEGUNDO PÁRRAFO AL ARTÍCULO 71; SE MODIFICA LA FRACCIÓN I DEL ARTÍCULO 15, LA FRACCIÓN I DEL ARTÍCULO 19, Y LA FRACCIÓN V DEL ARTÍCULO 71, TODAS DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 10 DE OCTUBRE DE 2023.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno de la Ciudad de México para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México, y
 
@@ -1848,7 +1845,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los cinco días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, base III, de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a), de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3, fracciones XVII y XVIII, 7, párrafo primero, 10, fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los nueve días del mes de octubre del año dos mil veintitrés.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MTRO. MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUIZ SUÁREZ.- FIRMA LA SECRETARIA DE ADMINISTRACIÓN Y FIANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, JESÚS OFELIA ANGULO GUERRERO.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID AURORA GÓMEZ SARACÍBAR.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN II DEL ARTÍCULO 6 Y LA FRACCIÓN V DEL ARTÍCULO 36, Y SE ADICIONA LA FRACCIÓN XI AL ARTÍCULO 6 Y LA FRACCIÓN V TER AL ARTÍCULO 36, DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO Y SE DEROGA LA FRACCIÓN V DEL ARTÍCULO 131; SE REFORMA LA FRACCIÓN II DEL 148 BIS; SE ADICIONA UN
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN II DEL ARTÍCULO 6 Y LA FRACCIÓN V DEL ARTÍCULO 36, Y SE ADICIONA LA FRACCIÓN XI AL ARTÍCULO 6 Y LA FRACCIÓN V TER AL ARTÍCULO 36, DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO Y SE DEROGA LA FRACCIÓN V DEL ARTÍCULO 131; SE REFORMA LA FRACCIÓN II DEL 148 BIS; SE ADICIONA UN**
 
 CAPÍTULO II BIS, LESIONES POR ATAQUES CON ÁCIDO, SUSTANCIAS QUÍMICAS O CORROSIVAS, AL TÍTULO PRIMERO, DELITOS CONTRA LA VIDA, LA INTEGRIDAD CORPORAL, LA DIGNIDAD Y EL ACCESO A UNA VIDA LIBRE DE VIOLENCIA, DEL LIBRO SEGUNDO PARTE ESPECIAL, Y LOS ARTÍCULOS 135 BIS, 135 TER, 135 QUÁTER Y 135 QUINQUIES, DEL CÓDIGO PENAL PARA EL DISTRITO FEDERAL, PÚBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 9 DE FEBRERO DE 2024.
 
@@ -1864,7 +1861,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los ocho días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, base III, de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a), de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3, fracciones XVII y XVIII, 7, párrafo primero, 10, fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los quince días del mes de febrero del año dos mil veinticuatro.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, DR. MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUIZ SUÁREZ.- FIRMA.-EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID AURORA GÓMEZ SARACÍBAR.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, PABLO VÁZQUEZ CAMACHO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN VI DEL ARTÍCULO 6, LA FRACCIÓN III DEL ARTÍCULO 18, LA FRACCIÓN VII DEL ARTÍCULO 19, LA FRACCIÓN V DEL ARTÍCULO 20, LA FRACCIÓN VI DEL ARTÍCULO 24, LA FRACCIÓN VI TER DEL ARTÍCULO 25, LA FRACCIÓN VIII DEL ARTÍCULO 52; SE ADICIONA UNA FRACCIÓN XIII BIS AL ARTÍCULO 16, UNA FRACCIÓN II BIS DEL ARTÍCULO 17, UN PÁRRAFO SEGUNDO A LA FRACCIÓN V DEL ARTÍCULO 20, LA FRACCIÓN VI BIS DEL ARTÍCULO 24, LA FRACCIÓN VI QUÁTER AL ARTÍCULO 25, LA FRACCIÓN VIII BIS AL ARTÍCULO 52, DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO, PÚBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE MARZO DE 2024.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN VI DEL ARTÍCULO 6, LA FRACCIÓN III DEL ARTÍCULO 18, LA FRACCIÓN VII DEL ARTÍCULO 19, LA FRACCIÓN V DEL ARTÍCULO 20, LA FRACCIÓN VI DEL ARTÍCULO 24, LA FRACCIÓN VI TER DEL ARTÍCULO 25, LA FRACCIÓN VIII DEL ARTÍCULO 52; SE ADICIONA UNA FRACCIÓN XIII BIS AL ARTÍCULO 16, UNA FRACCIÓN II BIS DEL ARTÍCULO 17, UN PÁRRAFO SEGUNDO A LA FRACCIÓN V DEL ARTÍCULO 20, LA FRACCIÓN VI BIS DEL ARTÍCULO 24, LA FRACCIÓN VI QUÁTER AL ARTÍCULO 25, LA FRACCIÓN VIII BIS AL ARTÍCULO 52, DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DE LA CIUDAD DE MÉXICO, PÚBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE MARZO DE 2024.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno de la Ciudad de México para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

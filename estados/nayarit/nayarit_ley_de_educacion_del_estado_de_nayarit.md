@@ -160,7 +160,7 @@ II.- Proteger y acrecentar los bienes y valores que constituyan el acervo cultur
 
 *ADICIONADO, P.O. 5 DE NOVIEMBRE DE 2020*
 
-El respeto y conservación del patrimonio cultural e histórico, así́ como de las tradiciones, usos y costumbres del Estado, y fomentar la identidad y el sentido de pertenencia como Nayarita, además del respeto desde la interculturalidad, para considerarse como parte de una nación pluricultural y plurilingüe con una historia que cimienta perspectivas del futuro, que promueva la convivencia armónica entre personas y comunidades para el respeto y reconocimiento de sus diferencias y derechos, en un marco de inclusión social;
+El respeto y conservación del patrimonio cultural e histórico, así como de las tradiciones, usos y costumbres del Estado, y fomentar la identidad y el sentido de pertenencia como Nayarita, además del respeto desde la interculturalidad, para considerarse como parte de una nación pluricultural y plurilingüe con una historia que cimienta perspectivas del futuro, que promueva la convivencia armónica entre personas y comunidades para el respeto y reconocimiento de sus diferencias y derechos, en un marco de inclusión social;
 
 *REFORMADA, P.O. 30 DE MARZO DE 2021*
 
@@ -836,7 +836,7 @@ Esta educación incluye orientación a las madres y padres o tutores, así como 
 
 En el Estado de Nayarit se procurara la educación indígena, así como el ejercicio de los derechos educativos, culturales, lingüísticos y el sentido de comunidad de los pueblos indígenas, migrantes y jornaleros agrícolas; contribuirá al conocimiento, aprendizaje, reconocimiento, valoración, preservación y desarrollo tanto de la tradición oral y escrita indígena, como de las lenguas indígenas estatales como medio de comunicación, de enseñanza, objeto y fuente de conocimiento.; además de basarse en el respeto, promoción y preservación del patrimonio histórico y de nuestras culturas respetando su autodeterminación en los términos del artículo 2o. de la Constitución Federal.
 
-La educación en sus distintos tipos, niveles, modalidades y opciones educativas responderá́ a la diversidad lingüística, regional, sociocultural y biocultural del Estado, así́ como de la población rural dispersa y grupos migratorios, además de las características y necesidades de los distintos sectores de la población del Estado.
+La educación en sus distintos tipos, niveles, modalidades y opciones educativas responderá a la diversidad lingüística, regional, sociocultural y biocultural del Estado, así como de la población rural dispersa y grupos migratorios, además de las características y necesidades de los distintos sectores de la población del Estado.
 
 ###### ARTICULO 29.
 

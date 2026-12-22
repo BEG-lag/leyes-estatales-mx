@@ -3,7 +3,7 @@ title: Ley de Desarrollo, Protección y Difusión de las Actividades Artesanales
 slug: zacatecas_ley_de_desarrollo_proteccion_y_difusion_de_las_actividades_artesanales_del_estad_a0c40483
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2020-08-30'
+last_reform: '2020-08-29'
 articles: 45
 source: https://www.congresozac.gob.mx/65/ley&cual=332&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

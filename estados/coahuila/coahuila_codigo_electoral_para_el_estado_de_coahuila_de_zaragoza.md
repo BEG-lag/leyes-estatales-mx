@@ -492,9 +492,9 @@ En el caso de las coaliciones electorales, esta se considerará como un solo par
 
 Los partidos políticos deberán postular preferentemente candidaturas que pertenezcan a los grupos de personas de pueblos y comunidades indígenas y afromexicanas; personas con discapacidad, personas que se autoadscriban como LGBTTTIQ+, personas adultas mayores y personas jóvenes. Las personas que integren la fórmula podrán pertenecer a cualquiera de los grupos.
 
-Para el caso de las candidaturas de personas pertenecientes a los pueblos y comunidades indígenas y afromexicanas, así como a las personas que se autoadscriban como LGBTTTIQ+, basta con su autoadscripción como requisito para tener por acreditada la pertenencia a dicho grupo en situación de vulnerabilidad.
+Para el caso de las candidaturas de personas pertenecientes a los pueblos y comunidades indígenas y afromexicanas, así como a las personas que se autoadscriban como LGBTTTIQ+, basta con su autoadscripción como requisito para tener por acreditada la pertenencia a dicho grupo en situación de vulnerabilidad.
 
-Cuando se tenga la presunción de fraude a la autoadscripción, al Instituto le corresponderá investigar y resolver lo conducente a partir de los elementos con que cuente, sin imponer cargas a las y los sujetos interesados, ni generar actos de molestia que impliquen la discriminación de la persona candidata. Por su parte, los fraudes a esta disposición provocarán la inelegibilidad de la candidatura correspondiente.
+Cuando se tenga la presunción de fraude a la autoadscripción, al Instituto le corresponderá investigar y resolver lo conducente a partir de los elementos con que cuente, sin imponer cargas a las y los sujetos interesados, ni generar actos de molestia que impliquen la discriminación de la persona candidata. Por su parte, los fraudes a esta disposición provocarán la inelegibilidad de la candidatura correspondiente.
 
 Los lineamientos, acuerdos o criterios que en su caso emita el Instituto, deberán apegarse a lo previsto en la presente disposición. No podrán solicitar requisitos adicionales que distorsionen las postulaciones referidas en los párrafos anteriores.
 
@@ -864,7 +864,7 @@ c) Ayuntamientos, cada tres años.
 
 *REFORMADO, P.O. 01 DE SEPTIEMBRE DE 2026) (REFORMADO, P.O. 29 DE AGOSTO DE 2025) (REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
-3\. Los partidos políticos promoverán los valores cívicos y la cultura democrática, la igualdad sustantiva entre niñas, niños y adolescentes, y garantizarán la participación paritaria y la perspectiva de género en la integración de sus órganos, así́ como en la postulación de candidaturas.
+3\. Los partidos políticos promoverán los valores cívicos y la cultura democrática, la igualdad sustantiva entre niñas, niños y adolescentes, y garantizarán la participación paritaria y la perspectiva de género en la integración de sus órganos, así como en la postulación de candidaturas.
 
 Los partidos políticos deberán realizar capacitaciones y la sensibilización correspondiente para promover los derechos político-electorales de las personas que pertenezcan a los grupos en situación de vulnerabilidad.
 
@@ -4430,7 +4430,7 @@ iii Con la pérdida del derecho de la precandidatura infractora a ser registrada
 
 *ADICIONADO, P.O. 20 DE DICIEMBRE DE 2024*
 
-En el caso de las candidaturas judiciales, con la pérdida, cancelación o suspensión del derecho a la aspiración, candidatura, postulación, registro y/o participación en las elecciones judiciales. En todo caso, los poderes del Estado, conforme a la Constitución Local y este Código, conservarán el derecho a sustituir libremente a la candidatura sancionada.
+En el caso de las candidaturas judiciales, con la pérdida, cancelación o suspensión del derecho a la aspiración, candidatura, postulación, registro y/o participación en las elecciones judiciales. En todo caso, los poderes del Estado, conforme a la Constitución Local y este Código, conservarán el derecho a sustituir libremente a la candidatura sancionada.
 
 *REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
@@ -5740,11 +5740,11 @@ g) Las demás que le confiera el Consejo General, este Código y las demás disp
 
 ###### Artículo 364 Bis.
 
-1\. La Comisión de Paridad de Género e Inclusión, tiene por objeto coadyuvar, asesorar, supervisar, monitorear y transparentar las actividades que contribuyan a consolidar el derecho a la paridad e inclusión, bajo los criterios de transversalidad, interseccionalidad, y de perspectiva de género con la misión de garantizar el ejercicio de los derechos político-electorales de todas las personas en contextos libres de discriminación y de promover la participación activa y el fortalecimiento de liderazgos políticos de las mujeres, así como de cualquier grupo históricamente vulnerado, con la finalidad de implementar acciones que contribuyan a visibilizar, reconocer y garantizar el ejercicio de los derechos político-electorales de todas las personas en contextos libres de discriminación y de promover la participación activa y el fortalecimiento de liderazgos políticos de los mismos.
+1\. La Comisión de Paridad de Género e Inclusión, tiene por objeto coadyuvar, asesorar, supervisar, monitorear y transparentar las actividades que contribuyan a consolidar el derecho a la paridad e inclusión, bajo los criterios de transversalidad, interseccionalidad, y de perspectiva de género con la misión de garantizar el ejercicio de los derechos político-electorales de todas las personas en contextos libres de discriminación y de promover la participación activa y el fortalecimiento de liderazgos políticos de las mujeres, así como de cualquier grupo históricamente vulnerado, con la finalidad de implementar acciones que contribuyan a visibilizar, reconocer y garantizar el ejercicio de los derechos político-electorales de todas las personas en contextos libres de discriminación y de promover la participación activa y el fortalecimiento de liderazgos políticos de los mismos.
 
 2\. La Comisión de paridad de género e inclusión, tendrá las siguientes atribuciones:
 
-a) Lograr que el personal del Instituto conozca qué es la igualdad, paridad y la inclusión y se los apropie como principios, a través de programas de capacitación especializada, según los requerimientos de las direcciones ejecutivas y unidades técnicas responsables;
+a) Lograr que el personal del Instituto conozca qué es la igualdad, paridad y la inclusión y se los apropie como principios, a través de programas de capacitación especializada, según los requerimientos de las direcciones ejecutivas y unidades técnicas responsables;
 
 b) Promover la incorporación de la paridad e inclusión en el diseño de los procedimientos del Instituto;
 
@@ -5756,7 +5756,7 @@ e) Asesorar respecto de la forma y contenidos de los diferentes materiales de la
 
 f) Informar trimestralmente al Consejo, sobre el avance en el cumplimiento de los programas implementados;
 
-g) Establecer la vinculación con las instancias gubernamentales, observatorios de paridad, organizaciones no gubernamentales, asociaciones civiles y demás organizaciones, con el fin de realizar actividades de difusión de la paridad, igualdad e inclusión;
+g) Establecer la vinculación con las instancias gubernamentales, observatorios de paridad, organizaciones no gubernamentales, asociaciones civiles y demás organizaciones, con el fin de realizar actividades de difusión de la paridad, igualdad e inclusión;
 
 h) Atraer a su conocimiento cualquier asunto relacionado con su objeto o misión;
 
@@ -5810,7 +5810,7 @@ d) Supervisar que los sistemas informáticos con los que cuente el Instituto ope
 
 e) Proponer la utilización de nuevas tecnologías informáticas, así como la mejora continua de las existentes;
 
-f) Establecer las reglas, políticas, procedimientos y estándares necesarios en materia de seguridad informática y continuidad de los sistemas y servicios informáticos institucionales;
+f) Establecer las reglas, políticas, procedimientos y estándares necesarios en materia de seguridad informática y continuidad de los sistemas y servicios informáticos institucionales;
 
 g) Establecer un mecanismo para la difusión inmediata en el Consejo General, de los resultados preliminares de las elecciones, para este efecto se dispondrá de un sistema de informática para recabar los resultados preliminares. Al sistema que se establezca tendrán acceso en forma permanente los consejeros y representantes de los partidos políticos acreditados ante el Consejo General, y
 
@@ -6054,7 +6054,7 @@ l) Las demás que sean necesarias para el cumplimiento del objeto y fines del In
 
 *REFORMADO, P.O. 26 DE DICIEMBRE DE 2023*
 
-1\. El Consejo General determinará el número de direcciones ejecutivas y unidades técnicas que sean necesarias para el cumplimiento de las atribuciones del Instituto, las cuales dependerán administrativa, jerárquica y operativamente de la Secretaría Ejecutiva, y cuyas atribuciones, se establecerán en el reglamento interior, de conformidad con las leyes aplicables.
+1\. El Consejo General determinará el número de direcciones ejecutivas y unidades técnicas que sean necesarias para el cumplimiento de las atribuciones del Instituto, las cuales dependerán administrativa, jerárquica y operativamente de la Secretaría Ejecutiva, y cuyas atribuciones, se establecerán en el reglamento interior, de conformidad con las leyes aplicables.
 
 *ADICIONADO, P.O. 26 DE DICIEMBRE DE 2023*
 
@@ -6894,7 +6894,7 @@ El Tribunal Electoral no podrá adquirir o contratar con recursos públicos segu
 
 *REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2023*
 
-5\. Si la ausencia de una Magistratura es definitiva, la Presidencia del Tribunal Electoral de inmediato lo comunicará a la Cámara de Senadores para que se prevea el procedimiento de sustitución. En este caso, mientras se hace la elección respectiva, la ausencia será suplida por quien determine el Pleno, entre las Coordinaciones de Ponencia y las Secretarías de Estudio y Cuenta. Si la ausencia es de la persona titular de la Presidencia del Tribunal Electora esta será cubierta por la Magistratura con Mayor Antigüedad, en tanto se realice la designación por parte de la Cámara de Senadores, la comunicación a la Cámara de Senadores se hará por quien corresponde de acuerdo a lo establecido en este Código y en el Reglamento Interior.
+5\. Si la ausencia de una Magistratura es definitiva, la Presidencia del Tribunal Electoral de inmediato lo comunicará a la Cámara de Senadores para que se prevea el procedimiento de sustitución. En este caso, mientras se hace la elección respectiva, la ausencia será suplida por quien determine el Pleno, entre las Coordinaciones de Ponencia y las Secretarías de Estudio y Cuenta. Si la ausencia es de la persona titular de la Presidencia del Tribunal Electora esta será cubierta por la Magistratura con Mayor Antigüedad, en tanto se realice la designación por parte de la Cámara de Senadores, la comunicación a la Cámara de Senadores se hará por quien corresponde de acuerdo a lo establecido en este Código y en el Reglamento Interior.
 
 *REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2023) (REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
@@ -7002,7 +7002,7 @@ p) Acordar, cuando lo estimen conveniente, la publicidad de algún proyecto de s
 
 *REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2023) (REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
-3\. Cada Magistratura del Tribunal Electoral contará permanentemente con el apoyo de la persona encargada de la Coordinación de la Ponencia, las Secretarías de Estudio y Cuenta “A” y “B” y auxiliares que sean necesarios para el desahogo de los asuntos de su competencia.
+3\. Cada Magistratura del Tribunal Electoral contará permanentemente con el apoyo de la persona encargada de la Coordinación de la Ponencia, las Secretarías de Estudio y Cuenta “A” y “B” y auxiliares que sean necesarios para el desahogo de los asuntos de su competencia.
 
 ###### Artículo 433.
 
@@ -7054,7 +7054,7 @@ k) Las demás que le señalen el Reglamento Interior y las leyes aplicables.
 
 *REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2023) (REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
-3\. Tanto la persona titular de la Coordinación de la Ponencia como las Secretarías de Estudio y Cuenta “A” y “B”, proyectarán, bajo la más absoluta reserva, las resoluciones que les encomiende la Magistratura a la que se adscriben, previo estudio que hagan del asunto. Para tal efecto, la Magistratura instruirá́ a la persona encargada de elaborar el proyecto sobre los motivos de hecho y de derecho que deban fundar la resolución. Así mismo tendrán las siguientes atribuciones:
+3\. Tanto la persona titular de la Coordinación de la Ponencia como las Secretarías de Estudio y Cuenta “A” y “B”, proyectarán, bajo la más absoluta reserva, las resoluciones que les encomiende la Magistratura a la que se adscriben, previo estudio que hagan del asunto. Para tal efecto, la Magistratura instruirá a la persona encargada de elaborar el proyecto sobre los motivos de hecho y de derecho que deban fundar la resolución. Así mismo tendrán las siguientes atribuciones:
 
 I. Apoyar a la Magistratura en la revisión de los requisitos y presupuestos constitucionales y legales de los medios de impugnación para su procedencia;
 
@@ -7222,7 +7222,7 @@ e) Designar, suspender o remover a la Secretaria o Secretario General de Acuerdo
 
 *REFORMADO, P.O. 29 DE SEPTIEMBRE DE 2023) (REFORMADO, P.O. 01 DE OCTUBRE DE 2020*
 
-f) Designar al personal del Tribunal Electoral, en los términos de las disposiciones aplicables y acordar lo relativo a su promoción, ascenso, suspensión, remoción, licencias, renuncias y vacaciones; salvo aquellas que de acuerdo con este mismo Código y/o el Reglamento Interior sean facultad de la Presidencia del Tribunal. Las Coordinaciones de Ponencia y las Secretarías de Estudio y Cuenta “A” y “B” serán designadas por las correspondientes Magistraturas a las que hayan de estar adscritos, cumpliendo con los requisitos que dispongan este Código y el Reglamento Interior;
+f) Designar al personal del Tribunal Electoral, en los términos de las disposiciones aplicables y acordar lo relativo a su promoción, ascenso, suspensión, remoción, licencias, renuncias y vacaciones; salvo aquellas que de acuerdo con este mismo Código y/o el Reglamento Interior sean facultad de la Presidencia del Tribunal. Las Coordinaciones de Ponencia y las Secretarías de Estudio y Cuenta “A” y “B” serán designadas por las correspondientes Magistraturas a las que hayan de estar adscritos, cumpliendo con los requisitos que dispongan este Código y el Reglamento Interior;
 
 g) Designar al personal jurisdiccional y administrativo que se haga acreedor a recibir estímulos y recompensas;
 
@@ -7310,7 +7310,7 @@ ii. Abierta la sesión por la Presidencia del Tribunal Electoral, la Secretaría
 
 *REFORMADA, P.O. 29 DE SEPTIEMBRE DE 2023*
 
-iii. Enseguida, la Magistratura ponente ya sea en lo personal o por medio de su Coordinadora de Ponencia o la Secretaría de Estudio y Cuenta “A” o “B”, hará una síntesis del asunto a tratar y explicará las consideraciones que fundamentan el proyecto de resolución.
+iii. Enseguida, la Magistratura ponente ya sea en lo personal o por medio de su Coordinadora de Ponencia o la Secretaría de Estudio y Cuenta “A” o “B”, hará una síntesis del asunto a tratar y explicará las consideraciones que fundamentan el proyecto de resolución.
 
 iv. A continuación, las Magistradas y los Magistrados procederán a analizar y, discutir el proyecto presentado por el magistrado ponente. De ser necesario, se dará lectura a determinadas constancias cuando así lo requiera alguno de las magistraturas.
 
@@ -8080,7 +8080,7 @@ i. Que hayan sido integrantes de dirigencias nacionales, estatales o municipales
 
 ii. Que hayan sido candidatas a puesto de elección popular en los últimos tres años anteriores a la elección.
 
-e) Las personas observadoras deberán asistir a los cursos de capacitación que impartan el Instituto o las propias organizaciones a las que pertenezcan los observadores electorales bajo los lineamientos y contenidos que dicten las autoridades competentes del Instituto, las que podrán supervisar dichos cursos. La falta de supervisión no imputable a la organización respectiva no será́ causa para que se niegue la acreditación.
+e) Las personas observadoras deberán asistir a los cursos de capacitación que impartan el Instituto o las propias organizaciones a las que pertenezcan los observadores electorales bajo los lineamientos y contenidos que dicten las autoridades competentes del Instituto, las que podrán supervisar dichos cursos. La falta de supervisión no imputable a la organización respectiva no será causa para que se niegue la acreditación.
 
 2\. Se permitirá la participación de organismos nacionales e internacionales de observación electoral, siempre y cuando cumplan con los requisitos y principios establecidos por la Comisión Especial de Elecciones Judiciales.
 
@@ -8106,7 +8106,7 @@ d) Declarar el triunfo de alguna candidatura.
 
 ###### Artículo 496.
 
-1\. Las personas observadoras electorales podrán presentarse el día de la jornada electoral con sus acreditaciones y gafetes en una o varias casillas o centros de votación, así́ como en los locales de los comités judiciales electorales, pudiendo observar los siguientes actos:
+1\. Las personas observadoras electorales podrán presentarse el día de la jornada electoral con sus acreditaciones y gafetes en una o varias casillas o centros de votación, así como en los locales de los comités judiciales electorales, pudiendo observar los siguientes actos:
 
 a) Instalación de la casilla o centro de votación;
 
@@ -8466,7 +8466,7 @@ DADO en la Ciudad de Saltillo, Coahuila de Zaragoza, a los diecinueve días del 
 
 P.O. 102 / 20 DE DICIEMBRE DE 2024 / DECRETO 224
 
-ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Gobierno del Estado, en los términos y modalidades establecidas por el Decreto que reforman, modifican, adicionan y derogan diversas disposiciones de la Constitución Política del Estado de Coahuila de Zaragoza, en materia de reforma del poder judicial.
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Gobierno del Estado, en los términos y modalidades establecidas por el Decreto que reforman, modifican, adicionan y derogan diversas disposiciones de la Constitución Política del Estado de Coahuila de Zaragoza, en materia de reforma del poder judicial.
 
 ARTÍCULO SEGUNDO. El Proceso Judicial Electoral Extraordinario 2024-2025 para el régimen local, por esta única ocasión y con la finalidad de garantizar la realización de la jornada electoral del primero de junio de 2025, se regirá, en lo conducente y aplicable, por las disposiciones de la Constitución y este Código con las bases, modalidades y excepciones transitorias establecidas en la reforma constitucional local, la Convocatoria General que expida el Congreso del Estado y demás disposiciones aplicables que emitan las autoridades competentes para implementar en forma extraordinaria dicha elección.
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2013-04-09'
 ---
 
 # Ley Orgánica de Justicia en Materia de Faltas de Policía y Buen Gobierno del Estado de Quintana Roo
@@ -348,7 +349,7 @@ Diputado Presidente: Diputado Secretario:
 
 Jesús Pérez Blas. Dr. Francisco Arana Tun.
 
-ARTICULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTICULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 250 DE LA XIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 09 DE ABRIL DE 2013.
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-10-07'
 ---
 
 # Ley Orgánica del Tribunal de Justicia Administrativa y Anticorrupción del Estado de Quintana Roo
@@ -46,7 +47,7 @@ IX. Pleno: Al Pleno del Tribunal de Justicia Administrativa y Anticorrupción de
 
 X. Titular de la Presidencia: A la persona Titular de la Presidencia del Tribunal de Justicia Administrativa y Anticorrupción del Estado de Quintana Roo;
 
-XI. Reglamento: Al Reglamento Interior del Tribunal de Justicia Administrativa y
+XI. Reglamento: Al Reglamento Interior del Tribunal de Justicia Administrativa y Anticorrupción del Estado de Quintana Roo;
 
 XII. Salas: A Las Salas Unitarias del Tribunal de Justicia Administrativa y Anticorrupción del Estado de Quintana Roo;
 
@@ -1396,7 +1397,7 @@ El personal adscrito a la Dirección de Archivo no podrá extraer documentos o e
 
 ###### Artículo 81.
 
-Cualquier defecto o irregularidad que advierta la persona titular de la Dirección de Archivo en los archivos, expedientes y documentos que se le remitan para su depósito, lo comunicará inmediatamente a la persona Titular del Órgano de Administración y Disciplina Jurisdiccional y a la persona Titular de la Presidencia.
+Cualquier defecto o irregularidad que advierta la persona titular de la Dirección de Archivo en los archivos, expedientes y documentos que se le remitan para su depósito, lo comunicará inmediatamente a la persona Titular del Órgano de Administración y Disciplina Jurisdiccional y a la persona Titular de la Presidencia.
 
 ### TÍTULO VI · DEL ÓRGANO INTERNO DE CONTROL
 

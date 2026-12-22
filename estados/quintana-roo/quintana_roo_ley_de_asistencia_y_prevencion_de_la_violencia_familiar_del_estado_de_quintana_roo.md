@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-09-07'
 ---
 
 # Ley de Asistencia y Prevención de la Violencia Familiar del Estado de Quintana Roo
@@ -564,7 +565,7 @@ Marcelo Carreón Mundo Ángel de J. Marín Carrillo
 
 DECRETO 226 DE LA XI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUINTANA ROO EL 27 DE NOVIEMBRE DE 2007.
 
-ARTÍCULO TRANSITORIO:
+**ARTÍCULO TRANSITORIO:**
 
 ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Quintana Roo.
 
@@ -574,7 +575,7 @@ Diputado Presidente: Diputado Secretario:
 
 Dr. Juan M. Chang Medina. Lic. Juan C. Pallares Bueno. DECRETO 311 DE LA XIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUINTANA ROO EL 30 DE SEPTIEMBRE DE 2013.
 
-ARTÍCULO TRANSITORIO:
+**ARTÍCULO TRANSITORIO:**
 
 ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado Libre y Soberano de Quintana Roo.
 
@@ -612,9 +613,7 @@ Lic. María Cristina Torres Gómez. C. Aurora Concepción Pool Cauich.
 
 HISTORIAL DE DECRETOS DE REFORMA:
 
-Ley de Asistencia y Prevención de la Violencia Intrafamiliar para el
-
-(Ley publicada POE 15-06-2000 Decreto 041)
+Ley de Asistencia y Prevención de la Violencia Intrafamiliar para el Estado de Quintana Roo (Ley publicada POE 15-06-2000 Decreto 041)
 
 Fecha de publicación en el Decreto y
 

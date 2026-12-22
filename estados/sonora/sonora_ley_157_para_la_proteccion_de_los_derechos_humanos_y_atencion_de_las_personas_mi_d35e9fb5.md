@@ -6,10 +6,12 @@ jurisdiction: Sonora
 last_reform: '2026-05-28'
 articles: 32
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2026/07/vEoPlGVxfPimu_Dg5cXBMNdBlsv_SgR.docx
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-05-28'
 ---
 
 # Ley 157, Para la Protección de los Derechos Humanos y Atención de las Personas Migrantes para el Estado de Sonora
@@ -392,7 +394,7 @@ A P E N D I C E
 
 LEY No. 157.- B.O. No. 43, Sección I, de fecha 28 de mayo de 2026.
 
-I N D I C E
+INDICE
 
 LEY 10
 

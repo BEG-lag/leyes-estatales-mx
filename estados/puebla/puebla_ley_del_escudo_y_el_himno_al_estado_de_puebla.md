@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-12-29'
 ---
 
 # Ley del Escudo y el Himno al Estado de Puebla
@@ -44,7 +45,7 @@ CUARTEL SUPERIOR DERECHO. Sobre fondo verde, azul y amarillo, representa a la Pl
 
 CUARTEL INFERIOR IZQUIERDO. Sobre fondo rojo en forma de llama, un brazo empuñado una carabina que simboliza la primera revolución social del siglo, iniciada en la casa de los hermanos Serdán.
 
-CUARTEL INFERIOR DERECHO. Sobre fondo verde y amarillo, una mano desnuda, en cuya palma se advierte una milpa o verdura, que representa el primer reparto agrario efectuado al amparo del Plan de Ayala, suscrito en Ayoxuxtla de Zapata, Puebla, el 28 de Noviembre de
+CUARTEL INFERIOR DERECHO. Sobre fondo verde y amarillo, una mano desnuda, en cuya palma se advierte una milpa o verdura, que representa el primer reparto agrario efectuado al amparo del Plan de Ayala, suscrito en Ayoxuxtla de Zapata, Puebla, el 28 de Noviembre de 1911.
 
 EN EL CENTRO O CORAZÓN. El contorno del Escudo de la Ciudad de Puebla, simbolizando en él la jornada heroica del 5 de Mayo de 1862, protagonizada en los Fuertes de Loreto y Guadalupe.
 
@@ -414,7 +415,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

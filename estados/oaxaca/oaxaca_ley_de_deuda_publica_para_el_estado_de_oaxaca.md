@@ -3,13 +3,14 @@ title: Ley de Deuda Pública para el Estado de Oaxaca
 slug: oaxaca_ley_de_deuda_publica_para_el_estado_de_oaxaca
 kind: ley
 jurisdiction: Oaxaca
-last_reform: '2024-01-01'
+last_reform: '2023-12-16'
 articles: 49
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_de_deuda_publica_para_el_Estado_de_Oaxaca_(Ref_dto_1610_aprob_LXV_Legis_6_dic_2023_PO_50_6a_secc_16_dic_2023).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-12-16'
 ---
 
 # Ley de Deuda Pública para el Estado de Oaxaca
@@ -142,9 +143,9 @@ La fiscalización sobre el cumplimiento de lo dispuesto en esta Ley, corresponde
 
 *Artículo reformado mediante decreto número 2269, aprobado por la LXIV Legislatura del Estado el 27 de enero del 2021 y publicado en el Periódico Oficial número 11 Décimo Octava Sección del 13 de marzo del 2021*
 
-*Artículo reformado mediante decreto número 2634, aprobado por la LXIV Legislatura del Estado el 11 de agosto del 2021, publicado en el Periódico Oficial número 38 Octava Sección de fecha 18 de septiembre del*
+*Artículo reformado mediante decreto número 2634, aprobado por la LXIV Legislatura del Estado el 11 de agosto del 2021, publicado en el Periódico Oficial número 38 Octava Sección de fecha 18 de septiembre del 2021*
 
-*Artículo reformado mediante decreto número 855, aprobado por la LXV Legislatura del estado el 8 de febrero del 2023 y publicado en el Periódico Oficial número 8 Vigésimo Primera Sección, de fecha 25 de febrero del*
+*Artículo reformado mediante decreto número 855, aprobado por la LXV Legislatura del estado el 8 de febrero del 2023 y publicado en el Periódico Oficial número 8 Vigésimo Primera Sección, de fecha 25 de febrero del 2023*
 
 #### CAPÍTULO SEGUNDO · DE LA COMPETENCIA Y OBLIGACIONES DE LOS ÓRGANOS EN MATERIA DE DEUDA PÚBLICA
 
@@ -626,7 +627,7 @@ SEGUNDO: Se abroga la Ley de Deuda Publica, publicada mediante el Decreto númer
 
 N . d e l E .
 
-A c o n t i n u a c i ó n s e t r a n s c r i b e n l o s d e c r e t o s d e r e f o r m a d e l a L e y d e D e u d a P ú b l i c a p a r a e l E s t a d o d e O a x a c a .
+A continuación se transcriben los decretos de reforma de la Ley de Deuda Pública para el Estado de Oaxaca.
 
 DECRETO NÚMERO 13
 

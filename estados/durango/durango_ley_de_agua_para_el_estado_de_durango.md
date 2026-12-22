@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-07'
 ---
 
 # Ley de Agua para el Estado de Durango
@@ -2554,19 +2555,13 @@ DIP. HÉCTOR EDUARDO VELA VALENZUELA, PRESIDENTE.- DIP. GLORIA GUADALUPE MARTÍN
 
 DECRETO 111, LXIII LEGISLATURA, P.O. 2 DE FECHA 7/07/2005.
 
-\----------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 146, LXIII LEGISLATURA, P.O. 25 DE FECHA 25/09/2005.
 
 SE REFORMAN LA FRACCIÓN I DEL ARTÍCULO 41; 53, 54; 239 FRACCIÓN III; 241 FRACCIONES III Y IV; 249 FRACCIÓN VII Y SE ADICIONAN CON UN PÁRRAFO COMO PENÚLTIMO AL ARTÍCULO TERCERO TRANSITORIO Y UN SEGUNDO PÁRRAFO AL ARTÍCULO SEXTO TRANSITORIO
 
-\----------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 376, LXIII LEGISLATURA, PERIÓDICO OFICIAL No. 47, DE FECHA 14 DE JUNIO DE 2007.
 
 SE ADICIONA UN ARTÍCULO 163 BIS
-
-\---------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 11, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 53 BIS, DE FECHA 30/12/2007.
 
@@ -2576,25 +2571,21 @@ SE REFORMAN LOS ARTÍCULOS 2, FRACCIONES XXII, XVII, XXVIII Y XXIX; 10 FRACCIÓN
 
 ÚNICO.- EL PRESENTE DECRETO ENTRARÁ EN VIGOR AL DÍA SIGUIENTE DE SU PUBLICACIÓN EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO.
 
-\------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 150, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 4, DE FECHA 13/07/2008.
 
 SE REFORMA EL ARTÍCULO 184.
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 PRIMERO.- LA PRESENTE REFORMA ENTRARÁ EN VIGOR AL DÍA SIGUIENTE DE SU PUBLICACIÓN EN EL PERIÓDICO OFICIAL DEL GOBIERNO CONSTITUCIONAL DEL ESTADO DE DURANGO.
 
 SEGUNDO.- SE DEROGAN TODAS AQUELLAS DISPOSICIONES QUE CONTRAVENGAN A LO ESTIPULADO POR LA PRESENTE.
 
-\------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 429, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 50 DE FECHA 20 DE DICIEMBRE DE 2009.
 
 ARTÍCULO PRIMERO.- SE DEROGAN LOS ARTÍCULOS 123, FRACCIÓN II Y 133, FRACCIONES III Y IV; Y SE REFORMAN LOS ARTÍCULOS 147 Y 188 DE LA LEY DE AGUA DEL ESTADO DE DURANGO
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 ARTÍCULO PRIMERO.- EL PRESENTE DECRETO ENTRARÁ EN VIGOR EL DÍA SIGUIENTE AL DE SU PUBLICACIÓN EN EL PERIÓDICO OFICIAL DEL GOBIERNO CONSTITUCIONAL DEL ESTADO DE DURANGO.
 
@@ -2605,8 +2596,6 @@ EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO, DISPONDRÁ SE PUBLIQUE, CIRCU
 DADO EN EL SALÓN DE SESIONES DEL HONORABLE CONGRESO DEL ESTADO, EN VICTORIA DE DURANGO, DGO., A LOS (09) NUEVE DÍAS DEL MES DE DICIEMBRE DEL AÑO (2009) DOS MIL NUEVE.
 
 DIP. MARCO AURELIO ROSALES SARACCO, PRESIDENTE.- DIP. RENÉ CARREÓN GÓMEZ, SECRETARIO.- DIP. JULIO ALBERTO CASTAÑEDA CASTAÑEDA, SECRETARIO.- RÚBRICAS.
-
-\--------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 480, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 32 DE FECHA 21 DE ABRIL DE 2013.
 
@@ -2624,13 +2613,11 @@ DADO EN EL SALÓN DE SESIONES DEL HONORABLE CONGRESO DEL ESTADO, EN VICTORIA DE 
 
 DIP. ADRIAN VALLES MARTÍNEZ, PRESIDENTE; DIP. ALEONSO PALACIO JAQUEZ, SECRETARIO; DIP. KARLA ALEJANDRA ZAMORA GARCÍA, SECRETARIA. RÚBRICAS
 
-\-------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 322, LXVI LEGISLATURA, PERIODICO OFICIAL 19 DE FECHA 5 DE MARZO DE 2015
 
 ARTÍCULO ÚNICO.- SE REFORMAN LOS ARTÍCULOS 1, 2 FRACCIÓN III, 7 FRACCIÓN II, 16, 26, 123, 133 FRACCIONES II, III Y IV, 186, 226 FRACCIÓN IV, 228 FRACCIÓN VI Y 254; ASÍ MISMO SE ADICIONAN LOS ARTÍCULOS 4 BIS, 168 BIS, EL CAPÍTULO VI DENOMINADO “DE LA INVESTIGACIÓN Y DESARROLLO TECNOLÓGICO DEL AGUA” DEL TÍTULO QUINTO QUE COMPRENDE EL ARTÍCULO 239 BIS, Y EL ARTÍCULO 253 BIS, TODOS DE LA LEY DE AGUA PARA EL ESTADO DE DURANGO, PARA QUEDAR COMO SIGUE:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. EL PRESENTE DECRETO ENTRARÁ EN VIGOR AL DÍA SIGUIENTE DE SU PUBLICACIÓN EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE DURANGO.
 
@@ -2641,8 +2628,6 @@ EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO SANCIONARÁ, PROMULGARÁ Y DIS
 DADO EN EL SALÓN DE SESIONES DEL HONORABLE CONGRESO DEL ESTADO, EN VICTORIA DE DURANGO, DGO., A LOS (17) DIECISIETE DÍAS DEL MES DE FEBRERO DEL AÑO (2015) DOS MIL QUINCE.
 
 DIP. JULIÁN SALVADOR REYES, PRESIDENTE; DIP. BEATRIZ BARRAGÁN GONZÁLEZ, SECRETARIA; DIP. FELIPE MERAZ SILVA, SECRETARIO. RÚBRICAS
-
-\-------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO No. 568, LXVI LEGISLATURA, PERIÓDICO OFICIAL No. 67 DE FECHA 21 DE AGOSTO DE 2016.
 
@@ -2659,8 +2644,6 @@ EL CIUDADANO GOBERNADOR DEL ESTADO SANCIONARÁ, PROMULGARÁ Y DISPONDRÁ SE PUBL
 DADO EN EL SALÓN DE SESIONES DEL HONORABLE CONGRESO DEL ESTADO, EN VICTORIA DE DURANGO, DGO., A LOS (13) TRECE DÍAS DEL MES DE JULIO DEL AÑO (2016) DOS MIL DIECISÉIS.
 
 DIP. ANAVEL FERNÁNDEZ MARTÍNEZ, PRESIDENTE; DIP. felipe francisco aguilar oviedo, secretario; dip. francisco javier martínez vázquez, secretario. RÚBRICAS.
-
-\--------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 73, LXVI LEGISLATURA, PERIODICO OFICIAL No. 19 DE FECHA 5 DE MARZO DE 2017.
 
@@ -2682,8 +2665,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. JORGE ALEJANDRO SALUM DEL PALACIO, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. SILVIA PATRICIA JIMÉNEZ DELGADO, SECRETARIA. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 546, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 48 BIS DE FECHA 17 DE JUNIO DE 2021.
 
 ARTÍCULO ÚNICO. - Se reforma la fracción XXXV del artículo 2, de la Ley de Agua para el Estado de Durango.
@@ -2700,8 +2681,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTE; DIP. NANCI CAROLINA VÁSQUEZ LUNA, SECRETARIA; DIP. RAMÓN ROMÁN VÁZQUEZ, SECRETARIO. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 07, LXIX LEGISLATURA, PERIODICO OFICIAL No. 93 DE FECHA 21 DE NOVIEMBRE DE 2021.
 
 ARTÍCULO ÚNICO. – Se adiciona una fracción VII, recorriéndose las subsecuentes al artículo 7 de la Ley de Agua para el Estado de Durango.
@@ -2715,8 +2694,6 @@ ARTÍCULO SEGUNDO. – Se derogan todas las disposiciones que se opongan al pres
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (19) diecinueve días del mes de octubre del año (2021) dos mil veintiuno.
 
 DIP. GERARDO GALAVIZ MARTÍNEZ PRESIDENTE. DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ SECRETARIA. DIP. ALEJANDRA DEL VALLE RAMÍREZ SECRETARIA. RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 410, LXX LEGISLATURA, PERIODICO OFICIAL No. 46 BIS DE FECHA 07 DE JUNIO DE 2026.
 

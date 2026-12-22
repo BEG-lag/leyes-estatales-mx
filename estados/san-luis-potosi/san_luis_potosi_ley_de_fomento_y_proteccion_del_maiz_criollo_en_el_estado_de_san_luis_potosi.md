@@ -3,13 +3,14 @@ title: Ley de Fomento y Proteccion del Maiz Criollo en el Estado de San Luis Pot
 slug: san_luis_potosi_ley_de_fomento_y_proteccion_del_maiz_criollo_en_el_estado_de_san_luis_potosi
 kind: ley
 jurisdiction: San Luis Potosí
-last_reform: '2026-11-20'
+last_reform: '2026-11-18'
 articles: 67
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/11/Ley%20de%20Fomento%20y%20Proteccion%20del%20Maiz%20Criollo%20%28al%2018%20de%20noviembre%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-11-18'
 numbering_gaps:
   missing: 1
   duplicated: 0

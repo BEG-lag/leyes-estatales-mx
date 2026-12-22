@@ -8,9 +8,12 @@ articles: 38
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Se%20crea%20el%20Organismo%20P%C3%BAblico%20Descentralizado%20denominado%20Instituto%20de%20Formaci%C3%B3n%20para%20el%20Trabajo%20en%20el%20Estado%20de%20Jalisco-171023.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2023-10-07'
+numbering_gaps:
+  missing: 1
+  duplicated: 0
 ---
 
 # Se crea el Organismo Público Descentralizado denominado Instituto de Formación para el Trabajo en el Estado de Jalisco
@@ -449,7 +452,7 @@ El Secretario General de Gobierno
 
 Lic. Fernando Antonio Guzmán Pérez Peláez
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 23029/LVIII/09
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 23029/LVIII/09**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -459,7 +462,7 @@ TERCERO. Los contratos y nombramientos de los trabajadores del Instituto de Form
 
 Las relaciones laborales entre el Instituto y su personal académico, técnico de apoyo y administrativo, que se establezcan con posterioridad a la entrada en vigor del presente decreto, se regirán completamente por las leyes y disposiciones laborales derivadas del apartado A del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29250/LXIII/23
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29250/LXIII/23**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

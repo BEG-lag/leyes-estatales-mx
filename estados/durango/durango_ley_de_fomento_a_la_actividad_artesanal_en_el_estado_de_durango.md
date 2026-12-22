@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2015-09-06'
 ---
 
 # Ley de Fomento a la Actividad Artesanal en el Estado de Durango
@@ -333,8 +334,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 DIP, JORGE HERRERA DELGADO, PRESIDENTE., DIP. ADÁN SORIA RAMÍREZ, SECRETARIO., DIP. FERNANDO ULISES ADAME DE LEÓN SECRETARIO., RUBRICAS.
 
 DECRETO 337, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 19, DE FECHA 3/09/2009.
-
-\---------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 393, LXVI LEGISLATURA, PERIODICO OFICIAL 72 DE FECHA 6 DE SEPTIEMBRE DE 2015.
 

@@ -1150,7 +1150,7 @@ En cumplimiento por lo dispuesto en la fracción I del artículo 60 de la Consti
 
 [N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS
 
-TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE LEY.] P.O. 31 DE AGOSTO DE 2007.
+**TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE LEY.] P.O. 31 DE AGOSTO DE 2007.**
 
 ARTÍCULO ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo.
 

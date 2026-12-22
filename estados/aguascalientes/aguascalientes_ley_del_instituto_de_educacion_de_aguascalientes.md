@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-05-26'
 ---
 
 # Ley del Instituto de Educación de Aguascalientes
@@ -22,7 +23,7 @@ audit_date: '2026-12-19'
 
 #### CAPÍTULO XI · Ausencias y Suplencias
 
-T R A N S I T O R I O S
+TRANSITORIOS
 
 LEY DEL INSTITUTO DE EDUCACIÓN DE AGUASCALIENTES
 

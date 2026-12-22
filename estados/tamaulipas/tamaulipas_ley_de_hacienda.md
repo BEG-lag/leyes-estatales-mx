@@ -10,8 +10,28 @@ articles: 185
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=59131&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2026-12-18'
+  gazette: Periódico Oficial del Estado de Tamaulipas
+  decree: 66-1730
+  in_force: '2027-01-01'
+  articles:
+  - 52 Unvicies
+  - 52 Novovicies
+  - '59'
+  - 59 Bis
+  - '62'
+  - '64'
+  - '73'
+  - '75'
+  - '81'
+  - '85'
+  - 85 Bis
+  - '93'
+  - 100 Bis
+  - '108'
 ---
 
 # Ley de Hacienda para el Estado de Tamaulipas

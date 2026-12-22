@@ -4,18 +4,24 @@ slug: campeche_ley_de_presupuesto_participativo_para_los_municipios_del_estado_d
 kind: ley
 jurisdiction: Campeche
 last_reform: '2024-12-10'
-articles: 40
+articles: 41
 source: https://legislacion.congresocam.gob.mx/~documents/codigos/ley-de-presupuesto-participativo-para-los-municipios-del-estado-de-campeche/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2024-12-10'
 ---
 
 # Ley de Presupuesto Participativo para los Municipios del Estado de Campeche
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO ÚNICO · DISPOSICIONES GENERALES
+
+###### Artículo 1.
+
+La presente Ley es de orden público e interés social y de observancia general en materia de Presupuesto Participativo para los Municipios del Estado de Campeche, y tiene por objeto la promoción de la participación ciudadana y el debate de la población en la identificación de obras y proyectos de interés público, en materia de infraestructura urbana, deportiva, cultural, ambiental y de servicios públicos, así como en la elaboración, elección, seguimiento, control, evaluación y, en su caso, aplicación y/o ejecución del Presupuesto Participativo en localidades de los municipios del Estado de Campeche.
 
 ###### Artículo 2.
 
@@ -77,7 +83,7 @@ VIII. Municipio: Al Órgano Político – Administrativo en cada una de las dema
 
 IX. Presupuesto Participativo: Al mecanismo mediante el cual la ciudadanía organizada por medio de asambleas ciudadanas en los Municipios del Estado, proponen y eligen los proyectos y obras a cargo del presupuesto de egresos municipal correspondiente en esta modalidad.
 
-TÍTULO SEGUNDO DE LAS AUTORIDADES Y ÓRGANOS EN MATERIA DE PRESUPUESTO PARTICIPATIVO
+### TÍTULO SEGUNDO · DE LAS AUTORIDADES Y ÓRGANOS EN MATERIA DE PRESUPUESTO PARTICIPATIVO
 
 #### CAPÍTULO PRIMERO · DE LAS AUTORIDADES EN MATERIA DE PRESUPUESTO PARTICIPATIVO
 
@@ -257,7 +263,7 @@ Es obligación de la Comisión de Administración y Vigilancia rendir los inform
 
 En los primeros diez días del mes de enero del ejercicio fiscal siguiente, deberá presentar un informe final con los resultados del ejercicio de los recursos y deberá señalar en su caso el reintegro de los recursos no ejercidos a la Tesorería Municipal para los efectos conducentes.
 
-TÍTULO TERCERO DEL PROCEDIMIENTO DEL PRESUPUESTO PARTICIPATIVO
+### TÍTULO TERCERO · DEL PROCEDIMIENTO DEL PRESUPUESTO PARTICIPATIVO
 
 #### CAPÍTULO PRIMERO · DE LA APLICACIÓN DEL PRESUPUESTO PARTICIPATIVO
 

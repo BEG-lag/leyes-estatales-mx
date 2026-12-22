@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-06-25'
 ---
 
 # Ley para las Personas de la Diversidad Sexual y de Género del Estado de Guanajuato y sus Municipios
@@ -94,7 +95,7 @@ I. Accesibilidad universal. Se garantizará a las personas de la diversidad sexu
 
 II. Autonomía. Las acciones que se realicen en beneficio de las personas de la diversidad sexual y de género deberán orientarse a fortalecer su independencia y su desarrollo personal y comunitario;
 
-III. Complementariedad. Los derechos reconocidos en los diversos cuerpos jurídicos internacionales, nacionales y locales no se excluyen entre sí, se perfeccionan en su coexistencia;
+III. Complementariedad. Los derechos reconocidos en los diversos cuerpos jurídicos internacionales, nacionales y locales no se excluyen entre sí, se perfeccionan en su coexistencia;
 
 IV. Dignidad humana. Implica la comprensión de la persona como titular y sujeto de derechos;
 

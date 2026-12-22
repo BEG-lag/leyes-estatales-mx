@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2014-04-26'
 ---
 
 # Ley de Mecanismos Alternativos de Solucion de Controversias en Materia Penal para el Estado de San Luis Potosi

@@ -8,8 +8,19 @@ articles: 169
 source: https://legislacion.congresocam.gob.mx/~documents/anticorrupcion/ley-organica-poder-legislativo/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2025-05-15'
+pending_reforms:
+- published: '2026-07-27'
+  gazette: Periódico Oficial del Estado de Campeche
+  decree: '263'
+  in_force: '2026-07-28'
+  articles:
+  - '141'
+  - '142'
+  - 145 Bis
+  - 145 Quater
 ---
 
 # Ley Orgánica del Poder Legislativo del Estado de Campeche
@@ -1496,7 +1507,7 @@ En la sesión en que se adopte la resolución de prorrogar un periodo ordinario 
 
 La apertura, prórroga y clausura de los períodos de sesiones se harán de conocimiento general mediante la publicación del respectivo decreto en el Periódico Oficial del Estado. Al Gobernador y al H. Tribunal Superior de Justicia del Estado, así como a los Poderes de la Unión y a las Legislaturas de los demás Estados de la República se les notificará el evento a través de oficio.
 
-*Nota: Se reformó mediante decreto 409 de la LXIV Legislatura, publicado en el P.O. del Estado No. 2268 Tercera Sección de fecha 9 de octubre de*
+*Nota: Se reformó mediante decreto 409 de la LXIV Legislatura, publicado en el P.O. del Estado No. 2268 Tercera Sección de fecha 9 de octubre de 2024.*
 
 ###### ARTÍCULO 113.
 

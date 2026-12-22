@@ -3,14 +3,16 @@ title: Ley de Protección de Datos Personales en Posesión de Sujetos Obligados 
 slug: morelos_ley_de_proteccion_de_datos_personales_en_posesion_de_sujetos_obligados_del_estad_c855984e
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-30'
+last_reform: '2018-03-21'
 articles: 168
 source: https://marcojuridico.morelos.gob.mx/documentos/2827/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '2024-10-30'
+audit_note: 'La Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados (DOF 20-03-2025) sustituyó a la de 2017 y cambió las autoridades de la materia. No abroga por sí sola esta ley, pero no se encontró que el congreso local la haya armonizado: confirma qué autoridad y qué procedimiento aplican.'
 ---
 
 # Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Morelos
@@ -803,7 +805,7 @@ En todos los casos anteriores, el responsable, a través de su Unidad de Transpa
 
 *REFORMA VIGENTE.- Derogadas las fracciones XI y XII por el artículo Único del Decreto No. 2494, publicado en el Periódico Oficial “Tierra y Libertad” No. 5589 de fecha 2018/03/21. Antes decía: XI. Cuando en función de sus atribuciones legales el uso cotidiano, resguardo y manejo sean necesarios y proporcionales para mantener la integridad, estabilidad y permanencia del Estado mexicano, o*
 
-XII. Cuando los datos personales sean parte de la información que las entidades sujetas a la regulación y supervisión financiera del sujeto obligado hayan proporcionado a éste, en cumplimiento a requerimientos de dicha información sobre sus operaciones, organización y actividades.
+*XII. Cuando los datos personales sean parte de la información que las entidades sujetas a la regulación y supervisión financiera del sujeto obligado hayan proporcionado a éste, en cumplimiento a requerimientos de dicha información sobre sus operaciones, organización y actividades.*
 
 ###### Artículo 75.
 

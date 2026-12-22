@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-09'
 ---
 
 # Ley de Ingresos del Municipio de Isla Mujeres, del Estado de Quintana Roo, para el Ejercicio Fiscal 2027
@@ -166,6 +167,8 @@ De los derechos de saneamiento ambiental 249,642,225
 
 Del registro civil 1,894,116
 
+3
+
 4 De las licencias para construcción 18,518,550
 
 De las certificaciones 163,971
@@ -238,6 +241,8 @@ marítimo terrestre
 
 Otros Derechos 928,486
 
+44
+
 Otros no especificados 928,486
 
 Accesorios de Derechos 764,572
@@ -246,7 +251,11 @@ Recargos 764,572
 
 Sanciones 0
 
+2
+
 Gastos de ejecución 0
+
+3
 
 Indemnizaciones 0
 
@@ -332,6 +341,8 @@ Gastos de ejecución 4,495
 
 Indemnizaciones 1
 
+4
+
 Aprovechamientos no Comprendidos en la Ley de 0
 
 Ingresos Vigente, Causados en Ejercicios Fiscales 64 Anteriores Pendientes de Liquidación o Pago.
@@ -406,7 +417,7 @@ Participaciones de gasolina y diésel 4,102,648
 
 Fondo del impuesto sobre la renta 64,864,785
 
-Del impuesto a la venta final de bebidas con contenido 7 alcohólico en envase cerrado
+6 Del impuesto a la venta final de bebidas con contenido 768,271 7 alcohólico en envase cerrado
 
 Aportaciones 56,195,109
 
@@ -416,9 +427,11 @@ Fondo de aportaciones para la infraestructura social 22,866,748
 
 Fondo de aportaciones para el fortalecimiento de los 33,328,361
 
-municipios
+2 municipios
 
 Convenios 35,551,734
+
+83
 
 Fondo para la vigilancia, administración, mantenimiento, 8,507,490
 

@@ -1,5 +1,5 @@
 ---
-title: Ley de los Cuerpos de Bomberos del Estado de Veracruz de Ignacio de la Lave
+title: Ley de los Cuerpos de Bomberos del Estado de Veracruz de Ignacio de la Llave
 slug: veracruz_ley_de_los_cuerpos_de_bomberos_del_estado_de_veracruz_de_ignacio_de_la_lave
 kind: ley
 jurisdiction: Veracruz
@@ -8,7 +8,7 @@ articles: 38
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/LBOMBEROSTO.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2018-08-20'
 numbering_gaps:
@@ -16,7 +16,7 @@ numbering_gaps:
   duplicated: 0
 ---
 
-# Ley de los Cuerpos de Bomberos del Estado de Veracruz de Ignacio de la Lave
+# Ley de los Cuerpos de Bomberos del Estado de Veracruz de Ignacio de la Llave
 
 ### Título I · Disposiciones Generales
 
@@ -430,6 +430,6 @@ María Elisa Manterola Sainz Diputada presidenta Rúbrica.
 
 Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/00001078 de los diputados presidenta y secretario de la Sexagésima Cuarta Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los seis días del mes de agosto del año dos mil dieciocho.
 
-A t e n t a m e n t e Miguel Ángel Yunes Linares Gobernador del Estado Rúbrica.
+Atentamente Miguel Ángel Yunes Linares Gobernador del Estado Rúbrica.
 
 folio 1450

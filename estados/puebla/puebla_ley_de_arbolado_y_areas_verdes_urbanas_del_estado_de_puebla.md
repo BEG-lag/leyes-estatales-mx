@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-06-05'
 ---
 
 # Ley de Arbolado y Áreas Verdes Urbanas del Estado de Puebla
@@ -656,7 +657,7 @@ La autoridad encargada de resolver el recurso podrá confirmar, modificar o revo
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE ARBOLADO Y ÁREAS VERDES URBANAS DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el martes 31 de diciembre de 2024, Número 21, Cuarta Sección, Tomo DXCVI). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Puebla.
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE ARBOLADO Y ÁREAS VERDES URBANAS DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el martes 31 de diciembre de 2024, Número 21, Cuarta Sección, Tomo DXCVI). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Puebla.**
 
 SEGUNDO. Los Ayuntamientos deberán armonizar su normatividad municipal atendiendo las disposiciones de la presente Ley en un lapso no mayor a 180 días hábiles, contados a partir de la vigencia del presente Decreto.
 
@@ -666,7 +667,7 @@ Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones V y VI del artículo 7, las fracciones XXI y XXII del 8, las fracciones V, VI, VII, VIII y IX del 23; y adiciona la fracción VII al 7, la fracción XXIII al 8, la fracción X al 23 y el 13 Bis; todos de la Ley de Arbolado y Áreas Verdes Urbanas del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 5 de junio de 2025, Número 4, Sexta Sección, Tomo DCII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones V y VI del artículo 7, las fracciones XXI y XXII del 8, las fracciones V, VI, VII, VIII y IX del 23; y adiciona la fracción VII al 7, la fracción XXIII al 8, la fracción X al 23 y el 13 Bis; todos de la Ley de Arbolado y Áreas Verdes Urbanas del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 5 de junio de 2025, Número 4, Sexta Sección, Tomo DCII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

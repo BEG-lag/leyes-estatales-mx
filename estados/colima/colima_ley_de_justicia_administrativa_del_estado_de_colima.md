@@ -8,8 +8,9 @@ articles: 148
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Ley_JA_27_septiembre_2025.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2018-06-16'
 ---
 
 # Ley de Justicia Administrativa del Estado de Colima

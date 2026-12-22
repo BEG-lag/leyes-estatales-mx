@@ -3,13 +3,14 @@ title: Ley que establece las Normas a que se Sujetaran los Contratos Celebrados 
 slug: quintana_roo_ley_que_establece_las_normas_a_que_se_sujetaran_los_contratos_celebrados_en_el_r_9608caba
 kind: ley
 jurisdiction: Quintana Roo
-last_reform: '1991-12-31'
+last_reform: '1991-07-01'
 articles: 59
 source: https://documentos.congresoqroo.gob.mx/leyes/L0619910701FE.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1991-07-01'
 ---
 
 # Ley que establece las Normas a que se Sujetaran los Contratos Celebrados en el Régimen de Tiempo Compartido Turístico del Estado de Quintana Roo

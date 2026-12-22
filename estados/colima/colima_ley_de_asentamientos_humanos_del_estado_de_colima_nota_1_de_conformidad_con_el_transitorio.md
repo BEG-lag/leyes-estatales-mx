@@ -4,17 +4,14 @@ slug: colima_ley_de_asentamientos_humanos_del_estado_de_colima_nota_1_de_conform
 kind: ley
 jurisdiction: Colima
 last_reform: '2022-12-31'
-articles: 415
+articles: 417
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/asentamientos_humanos_04sept2021.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '1994-05-07'
-audit_note: 'Ley de Asentamientos Humanos del Estado de Colima. (NOTA 1: DE CONFORMIDAD CON EL TRANSITORIO SEGUNDO DE LA LEY DE ASENTAMIENTOS HUMANOS, ORDENAMIENTO TERRITORIAL Y DESARROLLO URBANO DEL ESTADO DE COLIMA, PUBLICADA EN EL P.O. DE 31 DE DICIEMBRE DE 2022, EL PRESENTE ORDENAMIENTO HA SIDO ABROGADO.) (NOTA 2: DE CONFORMIDAD CON LAS SENTENCIAS DICTADAS EN LAS CONTROVERSIAS CONSTITUCIONALES 125/2023, 177/2023, 195/2023 Y 244/2023, SE DA LUGAR A LA REVIVISCENCIA DE LA PRESENTE LEY PARA LOS MUNICIPIOS DE COLIMA, CUAUHTÉMOC, VILLA DE ÁLVAREZ Y COMALA.)'
-numbering_gaps:
-  missing: 2
-  duplicated: 0
+audit_note: 'La Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del estado (Periódico Oficial, 31-12-2022) la abrogó, pero las controversias constitucionales 125/2023, 177/2023, 195/2023 y 244/2023 le devolvieron vigencia en Colima, Cuauhtémoc, Villa de Álvarez y Comala, según el propio archivo. Ley de Asentamientos Humanos del Estado de Colima. (NOTA 1: DE CONFORMIDAD CON EL TRANSITORIO SEGUNDO DE LA LEY DE ASENTAMIENTOS HUMANOS, ORDENAMIENTO TERRITORIAL Y DESARROLLO URBANO DEL ESTADO DE COLIMA, PUBLICADA EN EL P.O. DE 31 DE DICIEMBRE DE 2022, EL PRESENTE ORDENAMIENTO HA SIDO ABROGADO.) (NOTA 2: DE CONFORMIDAD CON LAS SENTENCIAS DICTADAS EN LAS CONTROVERSIAS CONSTITUCIONALES 125/2023, 177/2023, 195/2023 Y 244/2023, SE DA LUGAR A LA REVIVISCENCIA DE LA PRESENTE LEY PARA LOS MUNICIPIOS DE COLIMA, CUAUHTÉMOC, VILLA DE ÁLVAREZ Y COMALA.)'
 ---
 
 # Ley de Asentamientos Humanos del Estado de Colima
@@ -397,7 +394,11 @@ XXVII.- Promover la creación y funcionamiento de observatorios urbanos, con la 
 
 *REFORMADO DECRETO 619, P.O. 29 DICIEMBRE 2018*
 
-XXVIII.- Las demás que le confieran la presente Ley y otros ordenamientos. ARTICULO 20.- La Secretaría tendrá las siguientes atribuciones: (REFORMADA DECRETO 287, P.O. 14, SUPL. 2, 15 MARZO 2014)
+XXVIII.- Las demás que le confieran la presente Ley y otros ordenamientos.
+
+###### ARTICULO 20.
+
+La Secretaría tendrá las siguientes atribuciones: (REFORMADA DECRETO 287, P.O. 14, SUPL. 2, 15 MARZO 2014)
 
 I. Coordinar la elaboración, ejecución, control, modificación, actualización y evaluación de los Programas Estatales de Desarrollo Urbano y los de Ordenamiento Territorial, así como de los demás que de éstos se deriven;
 
@@ -2161,7 +2162,11 @@ En el caso de obras de equipamiento local, el Proyecto Definitivo además inclui
 
 I. La definición de la zona de beneficio, y
 
-II. La identificación de los predios y fincas cuya adquisición se requiera. ARTICULO 187.- Cuando para la ejecución de obras por este sistema se requiera la expropiación de bienes de propiedad privada por causa de utilidad pública, con fundamento en el Proyecto Definitivo autorizado, se solicitará al Ejecutivo Estatal lo declare expidiendo el decreto correspondiente, en los términos de la ley de la materia.
+II. La identificación de los predios y fincas cuya adquisición se requiera.
+
+###### ARTICULO 187.
+
+Cuando para la ejecución de obras por este sistema se requiera la expropiación de bienes de propiedad privada por causa de utilidad pública, con fundamento en el Proyecto Definitivo autorizado, se solicitará al Ejecutivo Estatal lo declare expidiendo el decreto correspondiente, en los términos de la ley de la materia.
 
 ###### ARTICULO 188.
 

@@ -4,18 +4,21 @@ slug: ciudad_de_mexico_ley_de_centros_penitenciarios_de_la_ciudad_de_mexico
 kind: ley
 jurisdiction: Ciudad de México
 last_reform: '2024-09-27'
-articles: 141
+articles: 142
 source: https://www.congresocdmx.gob.mx/archivo-411d7cdcf83e1827b31e0b3d4e28fe84a38c6058.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
-audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+audit_date: '2026-12-22'
+congress_last_reform: '2024-09-27'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra la misma última reforma.
 ---
 
 # Ley de Centros Penitenciarios de la Ciudad de México
+
+### TÍTULO PRIMERO · DEL SISTEMA PENITENCIARIO
+
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 1.
 
@@ -145,7 +148,7 @@ La Subsecretaría y la Secretaría de Salud, en el ámbito de sus respectivas co
 
 Asimismo, establecerá los procedimientos para la realización de las actividades laborales, de capacitación para el trabajo, médicas, asistenciales, educativas, culturales, recreativas, deportivas, sociales y para la comunicación con el exterior, así como la recepción de personas visitantes.
 
-C A P Í T U L O I I D E L A S A U T O R I D A D E S D E L S I S T E M A P E N I T E N C I A R I O
+#### CAPÍTULO II · DE LAS AUTORIDADES DEL SISTEMA PENITENCIARIO
 
 ###### Artículo 7.
 
@@ -179,7 +182,7 @@ No serán recibidas en los Centros Penitenciarios personas detenidas, sí su pue
 
 Las y los Jueces de Ejecución serán la autoridad judicial competente en materia de Ejecución de Sanciones Penales en los Centros Penitenciarios.
 
-C A P Í T U L O I I I D E L A S F U N C I O N E S , A T R I B U C I O N E S Y O B L I G A C I O N E S D E L A S A U T O R I D A D E S R E S P O N S A B L E S D E L S I S T E M A P E N I T E N C I A R I O
+#### CAPÍTULO III · DE LAS FUNCIONES, ATRIBUCIONES Y OBLIGACIONES DE LAS AUTORIDADES RESPONSABLES DEL SISTEMA PENITENCIARIO
 
 ###### Artículo 10.
 
@@ -333,7 +336,9 @@ II. Garantizar que las personas presentadas bajo arresto administrativo reciban 
 
 III. Coordinar y determinar la adecuada canalización de las personas arrestadas hacia las actividades de prevención, recreativas, culturales y deportivas que brinde la institución; y
 
-IV. Mantener coordinación con la autoridad en materia de cultura cívica para la realización de actividades relacionadas con la prevención de las conductas consideradas como infracciones. C A P Í T U L O I V D E L C O M I T É T É C N I C O
+IV. Mantener coordinación con la autoridad en materia de cultura cívica para la realización de actividades relacionadas con la prevención de las conductas consideradas como infracciones.
+
+#### CAPÍTULO IV · DEL COMITÉ TÉCNICO
 
 ###### Artículo 18.
 
@@ -367,11 +372,9 @@ VI. Los demás que determiné el Comité.
 
 El funcionamiento y operación del Comité Técnico será establecido en el Manual Específico de Operación de los Comités Técnicos de cada Centro Penitenciario, garantizando las reglas del debido proceso en favor de las partes involucradas.
 
-T Í T U L O S E G U N D O D E L A R E I N S E R C I Ó N S O C I A L
+### TÍTULO SEGUNDO · DE LA REINSERCIÓN SOCIAL
 
-C A P Í T U L O I
-
-D E L O S D E R E C H O S D E L A S P E R S O N A S P R I V A D A S D E L A L I B E R T A D
+#### CAPÍTULO I · DE LOS DERECHOS DE LAS PERSONAS PRIVADAS DE LA LIBERTAD
 
 ###### Artículo 21.
 
@@ -411,9 +414,7 @@ El sistema penitenciario no podrá imponer medidas disciplinarias ni restriccion
 
 El internamiento, independientemente de la razón, estará basado en la premisa de que la persona privada de la libertad regresará en algún momento a la vida en libertad, por lo que se reducirán, en la medida de lo posible, los efectos negativos del internamiento y se favorecerán los vínculos con el exterior.
 
-C A P Í T U L O I I
-
-D E L A S C O M U N I C A C I O N E S D E L A S P E R S O N A S P R I V A D A S D E L A L I B E R T A D C O N S U R E P R E S E N T A N T E L E G A L
+#### CAPÍTULO II · DE LAS COMUNICACIONES DE LAS PERSONAS PRIVADAS DE LA LIBERTAD CON SU REPRESENTANTE LEGAL
 
 ###### Artículo 27.
 
@@ -425,7 +426,7 @@ La visita de las personas defensoras se llevará a cabo en áreas especialmente 
 
 Las autoridades de los Centros Penitenciarios otorgarán todas las facilidades a las personas privadas de la libertad desde su ingreso, para que se comuniquen telefónicamente con sus familiares y las personas encargadas de su defensa. La comunicación con el exterior incluye la realización de llamadas telefónicas a través de casetas telefónicas que serán instaladas en cada uno de los dormitorios de los Centros Penitenciarios.
 
-C A P Í T U L O I I I D E L D E R E C H O A L A C A P A C I T A C I Ó N Y A L T R A B A J O
+#### CAPÍTULO III · DEL DERECHO A LA CAPACITACIÓN Y AL TRABAJO
 
 ###### Artículo 29.
 
@@ -491,15 +492,13 @@ La Subsecretaría podrá realizar convenios con el sector privado, con el objeto
 
 El Gobierno de la Ciudad de México podrá implementar un programa de incentivos fiscales para las personas físicas, morales o jurídicas con las que se celebren convenios para la realización de actividades laborales por parte de las personas privadas de la libertad en las instituciones del Sistema Penitenciario de la Ciudad de México.
 
-C A P Í T U L O I V D E L A E D U C A C I Ó N
+#### CAPÍTULO IV · DE LA EDUCACIÓN
 
 ###### Artículo 35.
 
 Toda persona privada de la libertad tiene derecho a la educación, para lo cual la Subsecretaría garantizará que se cumplan, en coordinación con las autoridades competentes, los programas de estudio correspondientes a los niveles alfabetización, básico, medio, medio superior y superior, mismos que tendrán validez oficial.
 
-C A P Í T U L O V
-
-D E L A S A C T I V I D A D E S D E P O R T I V A S , C U L T U R A L E S , R E C R E A T I V A S Y R E L I G I O S A S
+#### CAPÍTULO V · DE LAS ACTIVIDADES DEPORTIVAS, CULTURALES, RECREATIVAS Y RELIGIOSAS
 
 ###### Artículo 36.
 
@@ -513,7 +512,7 @@ Todas las personas privadas de la libertad tendrán derecho a profesar el culto 
 
 Las autoridades de los Centros Penitenciarios procurarán un espacio adecuado para que las actividades religiosas puedan llevarse a cabo, sin otorgar privilegios a culto alguno. Las personas titulares de las Direcciones de los Centros Penitenciarios podrán autorizar el ingreso temporal a ministros de culto religioso, siguiendo las normas de seguridad establecidas en esta Ley y su Reglamento.
 
-C A P Í T U L O V I D E L A S A L U D
+#### CAPÍTULO VI · DE LA SALUD
 
 ###### Artículo 38.
 
@@ -569,7 +568,7 @@ Todas las instalaciones de los Centros Penitenciarios deberán contar con luz na
 
 Todas las personas privadas de la libertad, dispondrán de una estancia digna para permanecer, pernoctar, realizar sus necesidades fisiológicas y llevar a cabo su higiene personal. Las estancias podrán alojar a varias personas privadas de la libertad y cada una dispondrá de una cama. Las estancias se encontrarán en los edificios que servirán como dormitorios, mismos que contarán con baños generales, regaderas y comedores.
 
-C A P Í T U L O V I I D E L A V I S I T A G E N E R A L Y V I S I T A Í N T I M A
+#### CAPÍTULO VII · DE LA VISITA GENERAL Y VISITA ÍNTIMA
 
 ###### Artículo 50.
 
@@ -611,7 +610,7 @@ La visita se podrá restringir temporalmente mediante resolución fundada y moti
 
 La persona privada de la libertad deberá contar previamente a la notificación con su audiencia de Ley, en la cual manifestará lo que a su derecho convenga. En caso de no estar conforme con dicha resolución, podrá presentar un escrito de queja ante la Dirección del Centro Penitenciario; para lo cual se le deberá garantizar la asesoría de su defensora o defensor, dicho procedimiento se detallará en el Reglamento.
 
-C A P Í T U L O V I I I D E L A S M U J E R E S E N P R I S I Ó N
+#### CAPÍTULO VIII · DE LAS MUJERES EN PRISIÓN
 
 ###### Artículo 58.
 
@@ -641,7 +640,7 @@ Si la hija o el hijo tuvieran alguna discapacidad, la madre privada de la libert
 
 C A P Í T U L O I X
 
-D E L T R A T A M I E N T O A P E R S O N A S I N I M P U T A B L E S Y C O N T R A S T O R N O S P S I Q U I Á T R I C O S
+DEL TRATAMIENTO A PERSONAS INIMPUTABLES Y CON TRASTORNOS PSIQUIÁTRICOS
 
 ###### Artículo 62.
 
@@ -657,9 +656,9 @@ La persona titular de la Dirección del Centro de Rehabilitación Psicosocial in
 
 Las autoridades penitenciarias deberán establecer las medidas adecuadas para verificar que las condiciones de cuidado, vigilancia y seguimiento médico de las personas privadas de la libertad que se entreguen a quienes corresponde, sean compatibles con su padecimiento, garantizando, por cualquier medio y a satisfacción de las mencionadas autoridades, el cumplimiento de las obligaciones contraídas.
 
-T Í T U L O T E R C E R O D E L P R O G R A M A D E A C T I V I D A D E S P E N I T E N C I A R I A S
+### TÍTULO TERCERO · DEL PROGRAMA DE ACTIVIDADES PENITENCIARIAS
 
-C A P Í T U L O I D E L P R O G R A M A D E A C T I V I D A D E S
+#### CAPÍTULO I · DEL PROGRAMA DE ACTIVIDADES
 
 ###### Artículo 64.
 
@@ -689,9 +688,7 @@ IV. Deberá contar con el seguimiento por parte de las autoridades penitenciaria
 
 V. El retraso en el plan general fijado no será motivo de sanciones disciplinarias ni de ninguna otra índole.
 
-C A P Í T U L O I I
-
-D E L A S I N S T I T U C I O N E S P Ú B L I C A S Y P R I V A D A S D E C O L A B O R A C I Ó N
+#### CAPÍTULO II · DE LAS INSTITUCIONES PÚBLICAS Y PRIVADAS DE COLABORACIÓN
 
 ###### Artículo 68.
 
@@ -701,7 +698,7 @@ Las autoridades del Sistema Penitenciario podrán colaborar con las institucione
 
 La Subsecretaría podrá autorizar y facilitar las labores de la sociedad civil organizada, a fin de localizar aquellos casos de las personas privadas de la libertad que necesiten de sus servicios para obtener algún beneficio penitenciario, así como terapias contra adicciones y en general, toda acción encaminada a mejorar la calidad de vida de las personas privadas de la libertad.
 
-C A P Í T U L O I I I D E L P A T R O N A T O
+#### CAPÍTULO III · DEL PATRONATO
 
 ###### Artículo 70.
 
@@ -709,15 +706,15 @@ Con el objeto de impulsar y apoyar las actividades laborales, educativas, deport
 
 Las reglas de operación deberán contener los requisitos para poder integrar el patronato, y criterios de evaluación de la participación de las personas mencionadas en el párrafo que antecede, en el cumplimiento de los fines de la presente ley.
 
-C A P Í T U L O I V D E L O S M E D I O S D E C O M U N I C A C I Ó N
+#### CAPÍTULO IV · DE LOS MEDIOS DE COMUNICACIÓN
 
 ###### Artículo 71.
 
 Podrá ingresar a los Centros Penitenciarios cualquier representante de medios de comunicación, previa autorización de la persona titular de la Subsecretaría, en consulta con el Comité Técnico del Centro Penitenciario de que se trate, asimismo, se deberá cumplir estrictamente con lo dispuesto por el Manual Específico de Operación de Acceso a los Centros Penitenciarios de la Ciudad de México; siempre que con ello no se vulnere la seguridad o los derechos de las personas privadas de la libertad o de sus familiares.
 
-T Í T U L O C U A R T O L O S C E N T R O S P E N I T E N C I A R I O S D E L A C I U D A D D E M É X I C O
+### TÍTULO CUARTO · LOS CENTROS PENITENCIARIOS DE LA CIUDAD DE MÉXICO
 
-C A P Í T U L O I D E L O S D I V E R S O S C E N T R O S P E N I T E N C I A R I O S
+#### CAPÍTULO I · DE LOS DIVERSOS CENTROS PENITENCIARIOS
 
 ###### Artículo 72.
 
@@ -755,21 +752,19 @@ Las personas mayores de sesenta años privadas de la libertad que cumplan senten
 
 El personal técnico penitenciario médico que labora en los Centros Penitenciarios, tendrá la obligación de brindar protección a la salud física y mental de las personas privadas de la libertad y de tratar sus enfermedades.
 
-C A P Í T U L O I I D E L O S C E N T R O S P E N I T E N C I A R I O S P R E V E N T I V O S
+#### CAPÍTULO II · DE LOS CENTROS PENITENCIARIOS PREVENTIVOS
 
 ###### Artículo 77.
 
 Los Centros Penitenciarios Preventivos son aquellos destinados a la custodia de las personas indiciadas, procesadas y depositadas con fines de extradición, por delitos del fuero federal o del fuero común. Estos Centros Penitenciarios no serán los mismos que los destinados para la ejecución de la sanciones penales.
 
-C A P Í T U L O I I I
-
-D E L O S C E N T R O S P E N I T E N C I A R I O S D E E J E C U C I Ó N D E S A N C I O N E S P E N A L E S
+#### CAPÍTULO III · DE LOS CENTROS PENITENCIARIOS DE EJECUCIÓN DE SANCIONES PENALES
 
 ###### Artículo 78.
 
 Los Centros Penitenciarios de Ejecución de Sanciones Penales de la Ciudad de México son aquellos destinados únicamente al cumplimiento de las sanciones privativas de libertad impuestas por autoridad judicial competente mediante sentencia ejecutoriada.
 
-C A P Í T U L O I V D E L O S C E N T R O S P E N I T E N C I A R I O S D E A L T A S E G U R I D A D
+#### CAPÍTULO IV · DE LOS CENTROS PENITENCIARIOS DE ALTA SEGURIDAD
 
 ###### Artículo 79.
 
@@ -779,9 +774,7 @@ Las personas privadas de la libertad que se encuentren procesadas y/o sentenciad
 
 Sin descuidar la seguridad que requieren estos Centros, se instrumentará lo necesario a fin de que, a las personas privadas de la libertad, se les garanticen los derechos que establece la presente Ley y su Reglamento.
 
-C A P Í T U L O V
-
-D E L O S C E N T R O S P E N I T E N C I A R I O S D E R E H A B I L I T A C I Ó N P S I C O S O C I A L
+#### CAPÍTULO V · DE LOS CENTROS PENITENCIARIOS DE REHABILITACIÓN PSICOSOCIAL
 
 ###### Artículo 80.
 
@@ -791,9 +784,7 @@ Los Centros Penitenciarios de Rehabilitación Psicosocial son instituciones peni
 
 Estos Centros Penitenciarios deberán contar con personal especializado en temas de salud mental, quienes, en coordinación con las autoridades penitenciarias, brindarán atención médica y farmacológica, además de diseñar programas de tratamiento y rehabilitación para la población ambulatoria y de origen del Centro Penitenciario.
 
-C A P Í T U L O V I
-
-D E L C E N T R O D E S A N C I O N E S A D M I N I S T R A T I V A S Y D E I N T E G R A C I Ó N S O C I A L
+#### CAPÍTULO VI · DEL CENTRO DE SANCIONES ADMINISTRATIVAS Y DE INTEGRACIÓN SOCIAL
 
 ###### Artículo 82.
 
@@ -801,15 +792,13 @@ El Centro de Sanciones Administrativas es la institución para el cumplimiento d
 
 La persona titular de esta Institución se apoyará en personal jurídico, técnico, administrativo y de seguridad que el presupuesto de egresos de la Ciudad de México autorice. No permitirá, bajo su estricta responsabilidad, el internamiento de personas que sean remitidas sin las resoluciones a que alude el párrafo anterior, debiendo verificar que se señale el tiempo exacto del arresto, computándose éste desde el momento de la detención.
 
-C A P Í T U L O V I I D E L A S I N S T I T U C I O N E S A B I E R T A S C A S A S D E M E D I O C A M I N O
+#### CAPÍTULO VII · DE LAS INSTITUCIONES ABIERTAS CASAS DE MEDIO CAMINO
 
 ###### Artículo 83.
 
 La Casa de Medio Camino está destinada a proporcionar a las personas beneficiadas un tratamiento técnico individualizado, asegurando el buen funcionamiento con base en la aplicación de políticas, normas y reglamentos, así como la adecuada ejecución de los programas de tratamiento técnico individualizado, basados en el respeto a la dignidad humana y los derechos humanos, coadyuvando en el proceso de reincorporación socio-familiar de la población beneficiada, procurando los medios para que no vuelva a delinquir.
 
-C A P Í T U L O V I I I
-
-D E L A G E S T I Ó N I N T E G R A L D E R I E S G O S Y L A P R O T E C C I Ó N C I V I L E N L O S C E N T R O S P E N I T E N C I A R I O S
+#### CAPÍTULO VIII · DE LA GESTIÓN INTEGRAL DE RIESGOS Y LA PROTECCIÓN CIVIL EN LOS CENTROS PENITENCIARIOS
 
 ###### Artículo 84.
 
@@ -819,15 +808,15 @@ Al interior de cada uno de los Centros Penitenciarios se contará con al menos u
 
 Las personas privadas de la libertad podrán formar parte del cuerpo de protección civil, para ello, deberán ser capacitadas por personal acreditado de la Secretaría de Gestión Integral de Riesgos y Protección Civil de la Ciudad de México, quien de manera coordinada con la Secretaría se encargará de actualizar los programas de capacitación y/o actividades que se realizan para el mejoramiento de dichas Unidades, así como de la dotación del material adecuado y seguro para las actividades correspondientes.
 
-T Í T U L O Q U I N T O R É G I M E N P E N I T E N C I A R I O
+### TÍTULO QUINTO · RÉGIMEN PENITENCIARIO
 
-C A P Í T U L O I C Ó M P U T O D E L A S E N T E N C I A
+#### CAPÍTULO I · CÓMPUTO DE LA SENTENCIA
 
 ###### Artículo 86.
 
 Un mes antes de que la persona privada de la libertad tenga fecha determinada para su egreso del Centro Penitenciario, la persona encargada de dicho Centro deberá comunicar a la Subsecretaría, quien a su vez lo hará del conocimiento al Instituto; lo anterior, con la finalidad de que éste último inicie las gestiones para incorporarle a programas de reinserción social y familiar. La Subsecretaría, por conducto del Centro Penitenciario, deberá notificar con cuando menos cinco días hábiles previos el compurgamiento de las penas de prisión a la persona Juzgadora competente, para que a su vez emita el oficio de compurgamiento.
 
-C A P Í T U L O I I D E L I N G R E S O
+#### CAPÍTULO II · DEL INGRESO
 
 ###### Artículo 87.
 
@@ -939,7 +928,7 @@ Los objetos de valor, ropa y otros bienes que la persona posea a su ingreso o tr
 
 La persona titular de la Dirección del Centro Penitenciario, en coordinación con el responsable del área médica y de conformidad con el padecimiento de la persona privada de la libertad, decidirán sobre el destino de los medicamentos que tuviere en su poder al momento de ingresar al Centro Penitenciario, disponiendo cuáles puede conservar para su persona y cuáles deben quedar depositados en enfermería, atendiendo las necesidades de la enfermedad que trate y las exigencias de seguridad.
 
-C A P Í T U L O I I I D E L A U B I C A C I Ó N
+#### CAPÍTULO III · DE LA UBICACIÓN
 
 ###### Artículo 92.
 
@@ -967,7 +956,7 @@ Una vez determinada la clasificación por parte del Comité Técnico, se procede
 
 Las personas privadas de la libertad que se encuentren en el área de ingreso, medidas cautelares y en el Centro de Diagnóstico, Ubicación y Determinación de Tratamiento, no podrán tener acceso a la población general; de igual forma, aquellos que se les haya asignado un dormitorio no podrán acceder a las áreas antes mencionadas, salvo casos en que el Comité Técnico autorice el acceso, bajo estricta supervisión de las áreas técnica y de seguridad del Centro Penitenciario de que se trate.
 
-C A P Í T U L O I V D E L O S T R A S L A D O S
+#### CAPÍTULO IV · DE LOS TRASLADOS
 
 ###### Artículo 97.
 
@@ -1025,7 +1014,7 @@ II. En casos de riesgo objetivo para la integridad y la salud de las personas pr
 
 III. En caso de que se ponga en riesgo la seguridad o gobernabilidad del Centro Penitenciario.
 
-C A P Í T U L O V D E L O S E G R E S O S
+#### CAPÍTULO V · DE LOS EGRESOS
 
 ###### Artículo 104.
 
@@ -1045,7 +1034,7 @@ Una vez que la persona privada de la libertad obtenga su libertad, si es el caso
 
 En el momento de la excarcelación se entregará a la persona liberada el saldo de su cuenta de peculio, los valores y efectos depositados a su nombre.
 
-C A P Í T U L O V I D E L A S E G U R I D A D
+#### CAPÍTULO VI · DE LA SEGURIDAD
 
 ###### Artículo 108.
 
@@ -1085,7 +1074,7 @@ La Dirección del Centro Penitenciario podrá ordenar revisiones de cualquier á
 
 Las revisiones serán exhaustivas y sin previo aviso en cualquier área del Centro Penitenciario, a fin de detectar y retener bienes u objetos o sustancias prohibidas por la normatividad. Éstas podrán llevarse a cabo con la frecuencia que la persona titular de la Dirección del Centro Penitenciario considere necesario, con estricto apego y respeto a los derechos humanos.
 
-C A P Í T U L O V I I D E L A S E G U R I D A D P R O C E S A L
+#### CAPÍTULO VII · DE LA SEGURIDAD PROCESAL
 
 ###### Artículo 116.
 
@@ -1101,9 +1090,9 @@ III. Las que establezca la autoridad judicial en el desarrollo de la audiencia.
 
 Los agentes de seguridad procesal estarán adscritos a la Dirección Ejecutiva de Agentes de Seguridad Procesal y se regirán por las disposiciones que al efecto se emitan por las autoridades competentes.
 
-T Í T U L O S E X T O D E L S E R V I C I O P R O F E S I O N A L D E C A R R E R A D E L A S Y L O S I N T E G R A N T E S D E L S I S T E M A P E N I T E N C I A R I O
+### TÍTULO SEXTO · DEL SERVICIO PROFESIONAL DE CARRERA DE LAS Y LOS INTEGRANTES DEL SISTEMA PENITENCIARIO
 
-C A P Í T U L O I D I S P O S I C I O N E S G E N E R A L E S
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 118.
 
@@ -1119,7 +1108,7 @@ Para efectos de este Título, los derechos y obligaciones establecidos en la Ley
 
 El personal de seguridad y custodia se regirá por los principios de legalidad, objetividad, eficiencia, profesionalismo, honradez y respeto a los derechos humanos reconocidos en la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política de la Ciudad de México y demás ordenamientos legales. De conformidad con el artículo 8º de la Ley Federal de Trabajadores al Servicio del Estado, al personal de seguridad y custodia le corresponde el régimen de las personas empleadas de confianza, con las prestaciones que establece la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores al Servicio del Estado, y las que la Administración Pública de la Ciudad de México otorga a sus trabajadores de confianza.
 
-C A P Í T U L O I I D E L A C A R R E R A P E N I T E N C I A R I A Y P R O F E S I O N A L I Z A C I Ó N
+#### CAPÍTULO II · DE LA CARRERA PENITENCIARIA Y PROFESIONALIZACIÓN
 
 ###### Artículo 121.
 
@@ -1139,7 +1128,7 @@ V. Los demás que establezcan las disposiciones que deriven de la Constitución 
 
 Las personas aspirantes a laborar en los Centros Penitenciarios de la Ciudad de México deberán presentar y aprobar los exámenes de selección que para tal efecto determine la Universidad de la Policía y que serán aplicados por la Dirección General del Centro de Evaluación y Control de Confianza de la Secretaría.
 
-C A P Í T U L O I I I D E L A C A P A C I T A C I Ó N P E N I T E N C I A R I A
+#### CAPÍTULO III · DE LA CAPACITACIÓN PENITENCIARIA
 
 ###### Artículo 123.
 
@@ -1151,7 +1140,7 @@ Es obligatorio para todo el personal que labore en los Centros Penitenciarios, p
 
 El personal de los Centros Penitenciarios estará conformado por las personas egresadas de la Universidad de la Policía de la Ciudad de México, y será seleccionada en consideración a su vocación, aptitudes físicas e intelectuales, preparación para la función penitenciaria y antecedentes personales.
 
-C A P Í T U L O I V D E L A C E R T I F I C A C I Ó N
+#### CAPÍTULO IV · DE LA CERTIFICACIÓN
 
 ###### Artículo 125.
 
@@ -1183,7 +1172,7 @@ El cumplimiento de los deberes establecidos en la Constitución Política de los
 
 Las personas encargadas de formar, capacitar, evaluar y certificar a los elementos adscritos al Sistema Penitenciario de la Ciudad de México, serán consideradas como personas trabajadoras de confianza y le serán aplicadas las mismas reglas previstas en esta ley.
 
-C A P Í T U L O V D E L P E R S O N A L D E S E G U R I D A D Y C U S T O D I A
+#### CAPÍTULO V · DEL PERSONAL DE SEGURIDAD Y CUSTODIA
 
 ###### Artículo 128.
 
@@ -1199,13 +1188,13 @@ Asimismo, no deberá portar armas de fuego al interior de los Centros Penitencia
 
 En el interior de los Centros Penitenciarios para mujeres, el personal de seguridad que por sus funciones requiera tener contacto físico con las personas privadas de la libertad, será exclusivamente del sexo femenino. Ésta misma disposición deberá observarse en los casos de revisiones a las personas privadas de la libertad y a visitantes mujeres en todos los Centros Penitenciarios.
 
-C A P Í T U L O V I D E L A S P E R S O N A S T É C N I C A S P E N I T E N C I A R I A S
+#### CAPÍTULO VI · DE LAS PERSONAS TÉCNICAS PENITENCIARIAS
 
 ###### Artículo 130.
 
 En los Centros Penitenciarios existirá la figura de las personas técnicas penitenciarias, que tendrán, de conformidad con el Reglamento y los manuales correspondientes, la función de aplicar en conjunto con las demás autoridades de los Centros Penitenciarios y de la Subsecretaría el tratamiento para llevar a cabo la reinserción social y familiar de las personas privadas de la libertad. Este personal formará parte del Servicio Profesional Penitenciario.
 
-C A P Í T U L O V I I D E L P E R S O N A L M É D I C O
+#### CAPÍTULO VII · DEL PERSONAL MÉDICO
 
 ###### Artículo 131.
 
@@ -1215,19 +1204,15 @@ Se brindará atención médica geriátrica especializada a las personas adultas 
 
 Su adscripción será en la Subsecretaría de Sistema Penitenciario, pero se coordinarán con las áreas médicas que dependerán administrativamente de la Secretaría de Salud, la cual proporcionará dentro del ámbito de su competencia, la atención médica que las personas privadas de la libertad requieran.
 
-C A P Í T U L O V I I I D E L P E R S O N A L S U P E R V I S O R D E A D U A N A S
+#### CAPÍTULO VIII · DEL PERSONAL SUPERVISOR DE ADUANAS
 
 ###### Artículo 132.
 
 En los Centros Penitenciarios existirá la figura de personas supervisores de aduana, quienes coadyuvarán en la supervisión y revisión en las aduanas de personas y de vehículos en los Centros Penitenciarios, así como en la revisión corporal y de pertenencias del personal que labora en los Centros Penitenciarios, respetando en todo momento los derechos humanos del personal. Este personal formará parte del Servicio Profesional Penitenciario.
 
-T Í T U L O S É P T I M O
+### TÍTULO SÉPTIMO · DE LAS OBLIGACIONES, PROHIBICIONES Y SANCIONES DEL PERSONAL PENITENCIARIO
 
-D E L A S O B L I G A C I O N E S , P R O H I B I C I O N E S Y S A N C I O N E S D E L P E R S O N A L P E N I T E N C I A R I O
-
-C A P Í T U L O I
-
-D E L R É G I M E N D I S C I P L I N A R I O P A R A E L P E R S O N A L P E N I T E N C I A R I O
+#### CAPÍTULO I · DEL RÉGIMEN DISCIPLINARIO PARA EL PERSONAL PENITENCIARIO
 
 ###### Artículo 133.
 
@@ -1247,9 +1232,7 @@ El otorgamiento de premios, estímulos y recompensas a las personas trabajadoras
 
 Independientemente de lo señalado en el párrafo anterior, la Administración Pública de la Ciudad de México podrá otorgar otros premios, estímulos y reconocimientos en numerario, especie, en ascensos y en distinciones honoríficas al personal que se hubiere distinguido en el cumplimiento de su deber, a propuesta de la persona titular de la Subsecretaría.
 
-C A P Í T U L O I I
-
-D E L A S O B L I G A C I O N E S D E L P E R S O N A L D E S E G U R I D A D Y C U S T O D I A
+#### CAPÍTULO II · DE LAS OBLIGACIONES DEL PERSONAL DE SEGURIDAD Y CUSTODIA
 
 ###### Artículo 136.
 
@@ -1283,7 +1266,7 @@ XIII. Acatar las indicaciones y disposiciones que reciba de sus superiores en el
 
 XIV. Dar buen uso y debido cuidado a todo el equipo, armamento o material que le sea asignado para el desempeño de sus funciones y actividades.
 
-C A P Í T U L O I I I D E L A S S A N C I O N E S A L P E R S O N A L D E S E G U R I D A D Y C U S T O D I A
+#### CAPÍTULO III · DE LAS SANCIONES AL PERSONAL DE SEGURIDAD Y CUSTODIA
 
 ###### Artículo 137.
 
@@ -1355,7 +1338,7 @@ XXXII. Tener tres retardos en el mes al momento del pase de lista, y
 
 XXXIII. Faltar a laborar por más de tres turnos en periodo de treinta días naturales, contados a partir del día en que se haya incurrido en la primera inasistencia.
 
-C A P Í T U L O I V D E L C O N S E J O D E H O N O R Y J U S T I C I A
+#### CAPÍTULO IV · DEL CONSEJO DE HONOR Y JUSTICIA
 
 ###### Artículo 138.
 
@@ -1363,7 +1346,9 @@ El Consejo de Honor y Justicia de la Subsecretaría es el órgano colegiado comp
 
 Las sanciones aplicables a las personas servidoras públicas a las que se refiere el presente artículo, serán impuestas mediante resolución del Consejo de Honor y Justicia de la Subsecretaría, con base en lo establecido por los principios previstos en el artículo 21 de la Constitución federal, en concordancia con los relativos de la Constitución de la Ciudad, la Ley General, la Ley del Sistema de Seguridad Ciudadana, esta Ley, el Código Nacional de Procedimientos Penales y demás disposiciones en la materia.
 
-Artículo. 139. Son atribuciones del Consejo de Honor y Justicia de la Subsecretaría del Sistema Penitenciario:
+###### Artículo 139.
+
+Son atribuciones del Consejo de Honor y Justicia de la Subsecretaría del Sistema Penitenciario:
 
 I. Conocer, sustanciar y resolver sobre las faltas en que incurra el personal de seguridad y custodia a los principios de actuación previstos en la presente Ley y las leyes Reglamentarias, así como a las normas disciplinarias que al efecto se expidan.
 
@@ -1379,9 +1364,9 @@ V. Las demás que establezca el Reglamento de la presente ley y el Reglamento de
 
 En todo momento se promoverá el respeto de los derechos humanos y sus garantías del personal, tanto de la Subsecretaría como de los Centros Penitenciarios.
 
-T Í T U L O O C T A V O D E L C O M I T É D E V I S I T A G E N E R A L
+### TÍTULO OCTAVO · DEL COMITÉ DE VISITA GENERAL
 
-C A P Í T U L O Ú N I C O D E L C O M I T É
+#### CAPÍTULO ÚNICO · DEL COMITÉ
 
 ###### Artículo 141.
 
@@ -1423,7 +1408,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los treinta días de
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los treinta y un días del mes de agosto del año dos mil veintiuno.-LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS. - FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID GÓMEZ SARACÍBAR.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN V DEL ARTÍCULO 19 Y SE ADICIONA UN TERCER PÁRRAFO AL ARTÍCULO 22, RECORRIÉNDOSE EN SU ÓRDEN EL SUBSECUENTE, AMBOS DE LA LEY DE CENTROS PENITENCIARIOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 27 DE OCTUBRE DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN V DEL ARTÍCULO 19 Y SE ADICIONA UN TERCER PÁRRAFO AL ARTÍCULO 22, RECORRIÉNDOSE EN SU ÓRDEN EL SUBSECUENTE, AMBOS DE LA LEY DE CENTROS PENITENCIARIOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 27 DE OCTUBRE DE 2022.**
 
 PRIMERO. Remítase a la persona Titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1431,7 +1416,7 @@ SEGUNDO. El presente Decreto entrará en vigor al día siguiente de su publicaci
 
 Palacio Legislativo del Congreso de la Ciudad de México, a los veintiséis días del mes de septiembre del año dos mil veintidós.- POR LA MESA DIRECTIVA.- DIPUTADO FAUSTO MANUEL ZAMORANO ESPARZA, PRESIDENTE.- DIPUTADA MARCELA FUENTE CASTILLO, SECRETARIA.- DIPUTADA MARIA GABRIELA SALIDO MAGOS, SECRETARIA.- (Firmas) Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintiséis días del mes de octubre del año dos mil veintidós.-LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LAURA ITA ANDEHUI RUIZ MONDRAGÓN.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO 59 Y SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 61, AMBOS DE LA LEY DE CENTROS PENITENCIARIOS DE LA CIUDAD DE MÉXICO PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 27 DE SEPTIEMBRE DE 2024.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO 59 Y SE ADICIONA UN SEGUNDO PÁRRAFO AL ARTÍCULO 61, AMBOS DE LA LEY DE CENTROS PENITENCIARIOS DE LA CIUDAD DE MÉXICO PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 27 DE SEPTIEMBRE DE 2024.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-06-07'
 ---
 
 # Ley Orgánica del Sistema para el Desarrollo Integral de la Familia del Estado de Quintana Roo
@@ -532,7 +533,7 @@ Profr. Juan Carlos Huchín Serralta. Lic. Suemy Graciela Fuentes Manrique.
 
 DECRETO 060 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUINTANA ROO EL 28 DE JUNIO DE 2017.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 

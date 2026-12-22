@@ -3,13 +3,14 @@ title: Ley de Remuneraciones de los Servidores Públicos
 slug: sinaloa_ley_de_remuneraciones_de_los_servidores_publicos
 kind: ley
 jurisdiction: Sinaloa
-last_reform: '2025-01-21'
+last_reform: '2019-02-01'
 articles: 23
 source: https://gaceta.congresosinaloa.gob.mx:3001/pdfs/leyes/Leyword_75.docx
 publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2019-02-01'
 ---
 
 # Ley de Remuneraciones de los Servidores Públicos
@@ -281,8 +282,6 @@ GONZALO GÓMEZ FLORES
 El Secretario de Administración y Finanzas
 
 CARLOS GERARDO ORTEGA CARRICARTE
-
-\----------
 
 (Se declaran inválidos los artículos 19, 20, 21, párrafo primero, 22 y 23 por resolutivo de sentencia de la Suprema Corte de Justicia de la Nación, emitida en la Acción de Inconstitucionalidad 36/2019 y su acumulada 37/2019, en fecha de sesión 21 de enero de 2025.)
 

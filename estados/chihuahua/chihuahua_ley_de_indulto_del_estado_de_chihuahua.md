@@ -3,6 +3,7 @@ title: Ley de Indulto del Estado de Chihuahua
 slug: chihuahua_ley_de_indulto_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2025-11-08'
 articles: 13
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1457.doc
 publisher: H. Congreso del Estado de Chihuahua

@@ -3,8 +3,8 @@ title: Ley de Pensiones Civiles del Estado de Chihuahua
 slug: chihuahua_ley_de_pensiones_civiles_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2016-10-03'
-articles: 90
+last_reform: '2019-07-13'
+articles: 92
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/896.doc
 publisher: H. Congreso del Estado de Chihuahua
 captured: '2026-12-19'
@@ -698,9 +698,13 @@ Quienes integren las Instituciones de Seguridad Pública del Estado o sus benefi
 
 La pensión deberá resolverse dentro del plazo establecido en el artículo 28 de la presente Ley, una vez que hayan sido cumplidos los requisitos que para tal efecto requiera la Institución, en los cuales se incluirá el dictamen de la Fiscalía General del Estado, donde se haga constar la situación de hecho bajo la cual ocurrió la enfermedad, el accidente o la muerte de la o el integrante de las Instituciones de Seguridad Pública.
 
-Artículo 68 Octavus. La pensión se otorgará a quienes adquieran el carácter de beneficiario, en los términos y condiciones previstas en los artículos 57 y 58 de la presente Ley.
+###### Artículo 68 Octavus.
 
-Artículo 68 Novenus. A este Apartado se aplicarán las disposiciones del “Título Tercero”, denominado “De las Prestaciones”, en cuanto fueren compatibles con este régimen excepcional.
+La pensión se otorgará a quienes adquieran el carácter de beneficiario, en los términos y condiciones previstas en los artículos 57 y 58 de la presente Ley.
+
+###### Artículo 68 Novenus.
+
+A este Apartado se aplicarán las disposiciones del “Título Tercero”, denominado “De las Prestaciones”, en cuanto fueren compatibles con este régimen excepcional.
 
 APARTADO “F”
 
@@ -1128,7 +1132,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO VIGÉSIMO OCTAVO.- Se reforma el artículo 18 de la Ley de Pensiones Civiles del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -1228,4 +1232,4 @@ CAPÍTULO CUARTO PREVENCIONES GENERALES | 83 Y 84
 
 TRANSITORIOS | DEL PRIMERO AL VIGÉSIMO QUINTO
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO**

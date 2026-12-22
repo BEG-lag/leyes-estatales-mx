@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-12-29'
 ---
 
 # Ley para la Protección de los Sujetos en Riesgo que Intervienen en un Procedimiento Penal para el Estado Libre y Soberano de Puebla
@@ -474,7 +475,7 @@ Dichos presupuestos no podrán ser destinados u ocupados, empleados o ejecutados
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY PARA LA PROTECCIÓN DE LOS SUJETOS EN RIESGO QUE INTERVIENEN EN UN PROCEDIMIENTO PENAL para el Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el jueves 27 de noviembre de 2014, Número 17, Séptima Sección, Tomo CDLXXV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY PARA LA PROTECCIÓN DE LOS SUJETOS EN RIESGO QUE INTERVIENEN EN UN PROCEDIMIENTO PENAL para el Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el jueves 27 de noviembre de 2014, Número 17, Séptima Sección, Tomo CDLXXV).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -490,7 +491,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

@@ -4,15 +4,13 @@ slug: veracruz_ley_de_control_constitucional_para_el_estado_de_veracruz_de_ignac
 kind: ley
 jurisdiction: Veracruz
 last_reform: '2020-02-04'
-articles: 192
+articles: 193
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/LCCONSTITUCIONAL04022020.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2020-02-04'
 ---
 
 # Ley de Control Constitucional para el Estado de Veracruz de Ignacio de la Llave
@@ -1205,9 +1203,11 @@ Si la autoridad que ha incurrido o coadyuvado en el incumplimiento de la sentenc
 
 Ningún juicio para la protección de derechos humanos podrá archivarse si la sentencia que lo resolvió no está cumplida, salvo que ya no hubiera materia para su ejecución.
 
-### TÍTULO SÉPTIMO
+### TÍTULO SÉPTIMO · DEL PROCEDIMIENTO DE PROTECCIÓN PARA PUEBLOS Y COMUNIDADES INDÍGENAS
 
-DEL PROCEDIMIENTO DE PROTECCIÓN PARA PUEBLOS Y COMUNIDADES INDÍGENAS Artículo 190. El Procedimiento de Protección para Pueblos y Comunidades Indígenas tiene como propósito hacer eficaces los derechos humanos establecidos por la Constitución del Estado, y los Tratados Internacionales firmados por el Estado mexicano; así como, en su caso, reparar afectaciones a dichos derechos.
+###### Artículo 190.
+
+El Procedimiento de Protección para Pueblos y Comunidades Indígenas tiene como propósito hacer eficaces los derechos humanos establecidos por la Constitución del Estado, y los Tratados Internacionales firmados por el Estado mexicano; así como, en su caso, reparar afectaciones a dichos derechos.
 
 ###### Artículo 191.
 

@@ -11,7 +11,7 @@ captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 superseded_by: Ley Nacional de Ejecución Penal
-audit_note: Tiene cambios posteriores a la ley nacional de la materia (Ley Nacional de Ejecución Penal, DOF 2016-06-16), que abrogó las locales. Confirma si rige.
+audit_note: 'La Ley Nacional de Ejecución Penal (DOF 16-06-2016, transitorio Tercero) abrogó las leyes estatales que regulan la ejecución de sanciones penales; los asuntos que ya estaban en trámite siguieron con la ley anterior. El encabezado da como última reforma el 10-05-2023: confirma qué parte rige, si alguna.'
 ---
 
 # Ley de Ejecución de Sanciones y Medidas de Seguridad para el Estado de Baja California Sur
@@ -2164,7 +2164,7 @@ QUINTO: Dentro de la vacatio legis del transitorio segundo de la Reforma Constit
 
 Sala de Sesiones del Poder Legislativo. La Paz, Baja California Sur a los 17 días del mes de junio del año dos mil once. PRESIDENTE.- DIP. LUIS MARTÍN PÉREZ MURRIETA.- Rúbrica. SECRETARIA.- DIP. ADELA GONZÁLEZ MORENO.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 2915
 

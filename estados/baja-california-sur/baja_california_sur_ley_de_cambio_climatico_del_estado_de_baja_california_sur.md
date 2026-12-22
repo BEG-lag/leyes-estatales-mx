@@ -176,7 +176,7 @@ XL. Sistema Estatal: El Sistema Estatal de Cambio Climático;
 
 XLI. Sistema de Información Ambiental Estatal: Es una herramienta que integra, actualiza y pone a disposición del público información estadística, geográfica e indicadores sobre el cambio climático en el Estado de Baja California Sur, incluyendo temas como clima, emisiones de gases y compuestos de efecto invernadero, proyectos de mitigación, vulnerabilidad, riesgos, población y biodiversidad, entre otros relacionados, en el Estado de Baja California Sur
 
-XLII. Sistema de Medición, Reporte y Verificación (MRV) – Monitoreo y Evaluación (ME): El Sistema para el seguimiento y avance de las acciones de mitigación, así́ como el monitoreo y la evaluación para el seguimiento y avance de las acciones de adaptación en materia de cambio climático del Estado, considerando las modalidades, procedimientos y directrices del Marco Reforzado de Transparencia;
+XLII. Sistema de Medición, Reporte y Verificación (MRV) – Monitoreo y Evaluación (ME): El Sistema para el seguimiento y avance de las acciones de mitigación, así como el monitoreo y la evaluación para el seguimiento y avance de las acciones de adaptación en materia de cambio climático del Estado, considerando las modalidades, procedimientos y directrices del Marco Reforzado de Transparencia;
 
 XLIII. Sostenibilidad: Consiste en satisfacer las necesidades de las generaciones actuales sin comprometer a las necesidades de las generaciones futuras, al mismo tiempo que se garantiza un equilibrio entre el crecimiento de la economía, el respeto al medioambiente y el bienestar social;
 
@@ -1022,7 +1022,7 @@ El Programa deberá ser congruente y estar coordinado con lo establecido por la 
 
 Obligatoriedad del Programa
 
-El Programa será de observancia obligatoria para las dependencias, entidades y organismos desconcentrados de la administración pública estatal, así́ como para los Municipios, quienes deberán a su vez programar y ejecutar en el ámbito de su competencia, los proyectos, acciones y medidas establecidas en el mismo.
+El Programa será de observancia obligatoria para las dependencias, entidades y organismos desconcentrados de la administración pública estatal, así como para los Municipios, quienes deberán a su vez programar y ejecutar en el ámbito de su competencia, los proyectos, acciones y medidas establecidas en el mismo.
 
 ###### Artículo 61.
 
@@ -1078,7 +1078,7 @@ En todo caso, deberán explicarse las desviaciones que, en su caso, se adviertan
 
 Informes bienales
 
-La Secretaría en coordinación con la Comisión elaborará informes bienales del cumplimiento del Programa que contengan los avances y resultados en los objetivos sectoriales, medidas, metas, tiempos, indicadores de seguimiento, verificación y evaluación para la mitigación y adaptación.
+La Secretaría en coordinación con la Comisión elaborará informes bienales del cumplimiento del Programa que contengan los avances y resultados en los objetivos sectoriales, medidas, metas, tiempos, indicadores de seguimiento, verificación y evaluación para la mitigación y adaptación.
 
 Los informes bienales se entregarán de manera formal al Consejo Ciudadano y un resumen ejecutivo del mismo se hará público por los medios de difusión que la Comisión estime más pertinentes a fin de que la población tenga conocimiento del estado de las cosas en relación con la implementación de la política estatal.
 
@@ -1274,17 +1274,17 @@ Para mitigar las emisiones de GyCEI, fortalecer la resiliencia y capacidad adapt
 
 Objeto
 
-Con la finalidad de atender los requerimientos en materia de mitigación y adaptación al cambio climático, se constituirá́ el Fondo Estatal Ambiental, como instrumento financiero que será́ administrado por la Secretaria, para los fines de esta Ley, con el objeto de captar y canalizar recursos económicos públicos, privados, nacionales e internacionales, así́ como las aportaciones de otros fondos públicos o privados, los ingresos que se obtengan de las multas previstas en la presente Ley, Ley de Equilibrio Ecológico y Protección del Ambiente del Estado de Baja California Sur y la Ley de Prevención y Gestión Integral de Residuos y Economía Circular del Estado de Baja California Sur, y las donaciones de personas físicas o morales, nacionales o internacionales, para lograr los objetivos de la Política Climática en el Estado.
+Con la finalidad de atender los requerimientos en materia de mitigación y adaptación al cambio climático, se constituirá el Fondo Estatal Ambiental, como instrumento financiero que será administrado por la Secretaria, para los fines de esta Ley, con el objeto de captar y canalizar recursos económicos públicos, privados, nacionales e internacionales, así como las aportaciones de otros fondos públicos o privados, los ingresos que se obtengan de las multas previstas en la presente Ley, Ley de Equilibrio Ecológico y Protección del Ambiente del Estado de Baja California Sur y la Ley de Prevención y Gestión Integral de Residuos y Economía Circular del Estado de Baja California Sur, y las donaciones de personas físicas o morales, nacionales o internacionales, para lograr los objetivos de la Política Climática en el Estado.
 
 *Párrafo reformado BOGE 05-02-2026*
 
-Su patrimonio, objeto, órganos normativos y demás disposiciones inherentes en materia de fideicomisos, estarán determinados en el Decreto que lo constituya, el cual deberá́ prever, al menos, los siguientes objetivos en el ejercicio de los recursos que lo conformen:
+Su patrimonio, objeto, órganos normativos y demás disposiciones inherentes en materia de fideicomisos, estarán determinados en el Decreto que lo constituya, el cual deberá prever, al menos, los siguientes objetivos en el ejercicio de los recursos que lo conformen:
 
 I. Aplicación de programas y acciones para la adaptación ante el cambio climático, atendiendo de manera especial a las poblaciones ubicadas en zonas de alto riesgo y grupos más vulnerables del Estado, pueblos indígenas, mujeres, niños y personas con discapacidad;
 
 II. Los proyectos que contribuyen simultáneamente a incrementar el capital natural, a la adaptación y mitigación ante el cambio climático, con acciones orientadas, entre otras, a revertir la deforestación y degradación, conservar y restaurar suelos, recargar los mantos acuíferos, preservar la integridad de playas, costas, dunas, zona federal marítimo terrestre, terrenos ganados al mar y cualquier otro depósito que se forme con aguas marítimas, humedales interiores y manglares, promover la conectividad de los ecosistemas a través de corredores biológicos y sitios prioritarios para la conservación, y para aprovechar sustentablemente la biodiversidad;
 
-III. Desarrollo e implementación de proyectos de eficiencia energética, de energías renovables como pueden ser los proyectos geotérmicos integrales tanto para la generación de electricidad como para usos diversos del calor en procesos industriales; así como para usos diversos del calor en procesos industriales; así como de bioenergéticos o de generación de electricidad en todas sus modalidades con diversas ecotecnologías, cuyo aprovechamiento contribuya significativamente a la reducción de emisiones de gases y compuesto de efecto invernadero, o la descarbonización del sector industrial dentro del Estado;
+III. Desarrollo e implementación de proyectos de eficiencia energética, de energías renovables como pueden ser los proyectos geotérmicos integrales tanto para la generación de electricidad como para usos diversos del calor en procesos industriales; así como para usos diversos del calor en procesos industriales; así como de bioenergéticos o de generación de electricidad en todas sus modalidades con diversas ecotecnologías, cuyo aprovechamiento contribuya significativamente a la reducción de emisiones de gases y compuesto de efecto invernadero, o la descarbonización del sector industrial dentro del Estado;
 
 IV. Programas de educación ambiental, concientización y difusión de información para transitar hacia una economía con bajas emisiones y de adaptación al cambio climático, y
 
@@ -1362,7 +1362,7 @@ Operación
 
 La Secretaria será la instancia encargada de operar y administrar el Fondo Estatal Ambiental, sujetándose a las disposiciones legales y administrativas que lo regulen.
 
-El Fondo Estatal Ambiental se sujetará a los mecanismos de control, auditoria, transparencia, evaluación y rendición de cuentas previstos por la legislación aplicable del Estado.
+El Fondo Estatal Ambiental se sujetará a los mecanismos de control, auditoria, transparencia, evaluación y rendición de cuentas previstos por la legislación aplicable del Estado.
 
 *Artículo reformado BOGE 05-02-2026*
 
@@ -1440,7 +1440,7 @@ SÉPTIMO. Con el objetivo de lograr la neutralidad en emisiones de carbono hacia
 
 DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 13 DÍAS DEL MES DE DICIEMBRE DE 2024. PRESIDENTA.- DIP. KARINA OLIVAS PARRA.- Rúbrica. SECRETARIA.- DIP. GUADALUPE VÁZQUEZ JACINTO.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 3251
 

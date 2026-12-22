@@ -1,5 +1,5 @@
 ---
-title: Ley que crea el Organismo Público Descentralizado denominado “Administración del Patrimonio de la Beneficiencia Pública del Estado de Durango”
+title: Ley que crea el Organismo Público Descentralizado denominado “Administración del Patrimonio de la Beneficencia Pública del Estado de Durango”
 slug: durango_ley_que_crea_el_organismo_publico_descentralizado_denominado_administracion_del__948b7698
 kind: ley
 jurisdiction: Durango
@@ -10,9 +10,10 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1998-06-14'
 ---
 
-# Ley que crea el Organismo Público Descentralizado denominado “Administración del Patrimonio de la Beneficiencia Pública del Estado de Durango”
+# Ley que crea el Organismo Público Descentralizado denominado “Administración del Patrimonio de la Beneficencia Pública del Estado de Durango”
 
 ###### ARTICULO 1°.
 
@@ -191,5 +192,3 @@ DADO EN EL PALACIO DEL PODER EJECUTIVO, EN VICTORIA DE DURANGO, DGO., A LOS TRES
 EL GOBERNADOR CONSTITUCIONAL DEL ESTADO, LIC. MAXIMILIANO SILERIO ESPARZA.- EL SECRETARIO GENERAL DE GOBIERNO, LIC. ALFREDO BRACHO BARBOSA.- RÚBRICAS.
 
 DECRETO N° 489 DE LA LX LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE DURANGO N° 48, FECHA 14 DE JUNIO DE 1998.
-
-\-------------------------------------------------------------------------------------------------------------------------------------

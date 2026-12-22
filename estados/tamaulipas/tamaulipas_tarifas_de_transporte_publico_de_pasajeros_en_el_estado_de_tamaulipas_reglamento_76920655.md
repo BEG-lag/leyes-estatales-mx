@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1997-02-08'
 ---
 
 # Tarifas de Transporte Público de Pasajeros en el Estado de Tamaulipas, Reglamento que Establece los Procedimientos y Criterios para la Fijación, Revisión y Modificación de las

@@ -3,6 +3,7 @@ title: Ley para la Transferencia de las Funciones y Servicios Públicos Municipa
 slug: chihuahua_ley_para_la_transferencia_de_las_funciones_y_servicios_publicos_municipales_en_e_8d120aff
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2008-10-25'
 articles: 15
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/147.doc
 publisher: H. Congreso del Estado de Chihuahua

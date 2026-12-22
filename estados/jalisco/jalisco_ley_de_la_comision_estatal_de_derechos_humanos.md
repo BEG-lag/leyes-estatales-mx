@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-03-09'
 ---
 
 # Ley de la Comisión Estatal de Derechos Humanos
@@ -1004,7 +1005,7 @@ Artículo Tercero.- El Consejo General tendrá un plazo de tres meses para la mo
 
 Artículo Cuarto.- Para efectos de los artículos 46 y 47 de esta Ley, los trabajadores podrán ser recontratados por la Comisión., más deberá quedar garantizada la antigüedad y demás derechos laborales adquiridos, en los términos de la Ley de Servidores Públicos del Estado y sus Municipios.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 18769
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 18769**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico Oficial “El Estado de Jalisco”.
 
@@ -1014,25 +1015,25 @@ El nombramiento de los Consejeros Ciudadanos en funciones designados con anterio
 
 TERCERO. Se derogan las disposiciones legales y administrativas que se opongan al presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 20566
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 20566**
 
 PRIMERO.- Este decreto entrará en vigor al día siguiente a la entrada en vigor del decreto número 20514 que contiene reformas al art. 111 de la Constitución Política del Estado de Jalisco, previa su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO.- El Comité Técnico de Transparencia y Valoración Salarial, deberá reunirse de forma inmediata a fin de aprobar su reglamento interno. El reglamento deberá ser aprobado dentro de los noventa días siguientes a la enterada en vigor del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 20896
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 20896**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO. Una vez publicado el presente decreto, notifíquese a los integrantes del Consejo Ciudadano de la Comisión Estatal de Derechos Humanos para su debido cumplimiento.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 21391
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 21391**
 
 PRIMERO. El Presente decreto entrará en vigor a los 30 días siguientes de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO. Las autoridades del Ministerio Público, Reclusorios y Sedes Judiciales, deberán exhibir en los recintos de detención los derechos que establece la Constitución Política de los Estados Unidos Mexicanos y en los tratados, acuerdos y convenciones internacionales que el Gobierno Federal haya firmado o de los que celebre o forme parte para los detenidos o procesados, dentro del plazo de la publicación del presente decreto y su entrada en vigor.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25334/LX/15
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25334/LX/15**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco” en los municipios a que se refieren las fracciones I y II del Decreto número 24864/LX/14.
 

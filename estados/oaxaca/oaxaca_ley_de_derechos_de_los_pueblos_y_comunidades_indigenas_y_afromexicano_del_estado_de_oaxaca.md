@@ -3,13 +3,14 @@ title: Ley de Derechos de los Pueblos y Comunidades Indígenas y Afromexicano de
 slug: oaxaca_ley_de_derechos_de_los_pueblos_y_comunidades_indigenas_y_afromexicano_del_estado_de_oaxaca
 kind: ley
 jurisdiction: Oaxaca
-last_reform: '2026-11-25'
+last_reform: '2026-01-03'
 articles: 72
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_de_Derechos_de_los_Pueblos_y_Comunidades_Indigenas_y_Afromexicano_del_Estado_de_Oaxaca_(Dto_ref_857_aprob_LXVI_Legis_25_noviembre_2025_PO_1_3a_secc_3_enero_2026).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-01-03'
 ---
 
 # Ley de Derechos de los Pueblos y Comunidades Indígenas y Afromexicano del Estado de Oaxaca
@@ -22,7 +23,7 @@ La presente Ley es reglamentaria del artículo 16 de la Constitución Política 
 
 Las disposiciones de la presente Ley regirán supletoriamente en materia de derechos y obligaciones de los pueblos y comunidades indígenas y afromexicanoas; así como en las atribuciones correspondientes de los poderes del Estado en sus distintos niveles de gobierno, para todos los casos no previstos en otras leyes locales.
 
-*Artículo reformado mediante decreto número 2908, aprobado el 22 de octubre del 2021 y publicado en el*
+*Artículo reformado mediante decreto número 2908, aprobado el 22 de octubre del 2021 y publicado en el Periódico Oficial número 50 Octava Sección de fecha 11 de diciembre del 2021*
 
 ###### Artículo 2°.
 
@@ -217,6 +218,8 @@ El Estado, a través de sus instituciones competentes, vigilará y en su caso ej
 ###### Artículo 22.
 
 Los pueblos y comunidades indígenas y afromexicanas tienen el derecho al respeto pleno de la propiedad, control y protección de su patrimonio cultural e intelectual. El Estado, por medio de sus instituciones competentes y en consenso con los pueblos y comunidades indígenas y afromexicanas, dictará las medidas idóneas para la eficaz protección de sus ciencias, tecnologías y manifestaciones culturales, comprendidos los recursos humanos y biológicos, así como el conocimiento de las propiedades de la fauna y la flora, minerales, tradiciones orales, literaturas, diseños, artes visuales y dramáticas.
+
+*Artículo reformado mediante decreto número 2908, aprobado el 22 de octubre del 2021 y publicado en el Periódico Oficial número 50 Octava Sección de fecha 11 de diciembre del 2021*
 
 ###### Artículo 23.
 
@@ -444,7 +447,7 @@ El Estado garantizará los derechos individuales de las niñas, niños y adolesc
 
 Los pueblos y comunidades indígenas y afromexicano tendrán acceso a los recursos naturales de sus tierras y territorios en los términos del artículo 27 de la Constitución Política de los Estados Unidos Mexicanos y la normatividad vigente.
 
-*Artículo reformado mediante decreto número 2908, aprobado el 22 de octubre del 2021 y publicado en el*
+*Artículo reformado mediante decreto número 2908, aprobado el 22 de octubre del 2021 y publicado en el Periódico Oficial número 50 Octava Sección de fecha 11 de diciembre del 2021*
 
 ###### Artículo 52.
 

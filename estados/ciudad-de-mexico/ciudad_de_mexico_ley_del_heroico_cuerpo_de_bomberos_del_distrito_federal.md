@@ -9,10 +9,16 @@ source: https://www.congresocdmx.gob.mx/archivo-5e9976d306cb123befc0883c8fed0195
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-22'
+congress_last_reform: '2014-12-18'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra la misma última reforma.
 ---
 
 # Ley del Heroico Cuerpo de Bomberos del Distrito Federal
+
+### TÍTULO I · DISPOSICIONES GENERALES
+
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 1°.
 
@@ -152,9 +158,9 @@ Por ningún motivo, se deberá interrumpir el servicio que presta a la població
 
 En el supuesto de cualquier acto u omisión que ponga en riesgo la continuidad del servicio, las instancias de Gobierno podrán instrumentar las acciones pertinentes para asegurar su prestación en los términos más convenientes para la población.
 
-T Í T U L O I I D E L A S I N S T A N C I A S A D M I N I S T R A T I V A S , O P E R A T I V A S , D E C O N S U L T A Y D E A P O Y O
+### TÍTULO II · DE LAS INSTANCIAS ADMINISTRATIVAS, OPERATIVAS, DE CONSULTA Y DE APOYO
 
-C A P Í T U L O I D i s p o s i c i o n e s G e n e r a l e s
+#### CAPÍTULO I · Disposiciones Generales
 
 ###### Artículo 7.
 
@@ -182,7 +188,7 @@ X.- PATRONATO DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL. Es el órgano
 
 XI.- CONTRALORÍA INTERNA. Es el órgano de vigilancia integrado por un Contralor Interno, designado por la Contraloría General del Distrito Federal.
 
-C A P Í T U L O I I D e l a J u n t a d e G o b i e r n o
+#### CAPÍTULO II · De la Junta de Gobierno
 
 ###### Artículo 8.
 
@@ -260,7 +266,7 @@ XXI.- Las demás que sean necesarias para el ejercicio de las facultades anterio
 
 La Junta de Gobierno se reunirá a convocatoria que haga el presidente de la misma, una vez cada tres meses y en forma extraordinaria cuando se traten asuntos de urgencia. Sesionará válidamente con la asistencia de por lo menos la mitad más uno de sus miembros, siempre que la mayoría de los asistentes sean representantes de la Administración Pública del Distrito Federal. Las resoluciones se tomarán por mayoría de los miembros presentes, teniendo el presidente voto de calidad en caso de empate.
 
-C A P Í T U L O I I I D e l a D i r e c c i ó n G e n e r a l
+#### CAPÍTULO III · De la Dirección General
 
 ###### Artículo 11.
 
@@ -328,7 +334,7 @@ El Director General, cuando hubiere concluido su encargo o fuere removido, deber
 
 En caso de ausencia temporal del Director General, el despacho y resolución de los asuntos de su competencia quedarán a cargo del titular de la Dirección Operativa, en los términos del Reglamento de la Ley.
 
-C A P Í T U L O I V D e L a s D i r e c c i o n e s D e Á r e a
+#### CAPÍTULO IV · De Las Direcciones De Área
 
 ###### Artículo 14.
 
@@ -452,7 +458,7 @@ IV.- Autorizar el pago y registro de los recursos ejercidos, así como los honor
 
 V.- Firmar reportes e informes administrativos, presupuestales, financieros, contables, entre otros, que se presenten a las autoridades correspondientes del Organismo, con la normatividad que al efecto se emita.
 
-C A P Í T U L O V D e l a s J e f a t u r a s d e E s t a c i ó n y S u b e s t a c i ó n
+#### CAPÍTULO V · De las Jefaturas de Estación y Subestación
 
 ###### Artículo 22.
 
@@ -486,7 +492,7 @@ X.- Coordinar y dirigir las actividades de los oficiales adscritos a la Estació
 
 XI.- Las demás que les sean conferidas por esta Ley y otros ordenamientos.
 
-C A P Í T U L O V I D e l C o n s e j o d e l H e r o i c o C u e r p o d e B o m b e r o s d e l D i s t r i t o F e d e r a l
+#### CAPÍTULO VI · Del Consejo del Heroico Cuerpo de Bomberos del Distrito Federal
 
 ###### Artículo 24.
 
@@ -536,9 +542,9 @@ Será Secretario, el que resulte electo por mayoría de los miembros del Consejo
 
 El Consejo se reunirá a convocatoria que haga el presidente del mismo, cuando menos una vez cada tres meses y en forma extraordinaria cuando se traten asuntos de urgencia. Sesionará válidamente con la asistencia de por lo menos la mitad más uno de sus miembros y sus decisiones serán tomadas por mayoría.
 
-T Í T U L O I I I D E L P A T R I M O N I O Y P R E S U P U E S T O
+### TÍTULO III · DEL PATRIMONIO Y PRESUPUESTO
 
-C A P Í T U L O I D e l P a t r i m o n i o
+#### CAPÍTULO I · Del Patrimonio
 
 ###### Artículo 26.
 
@@ -562,7 +568,7 @@ VII.- Todas aquellas aportaciones que haga el Patronato, y;
 
 VIII.- Cualquiera otra percepción respecto de la cual el organismo resulte beneficiado.
 
-C A P Í T U L O I I D e l P r e s u p u e s t o
+#### CAPÍTULO II · Del Presupuesto
 
 ###### Artículo 27.
 
@@ -582,7 +588,7 @@ Toda clase de aportaciones que reciba de los particulares el Organismo durante u
 
 Tales aportaciones se harán a una cuenta bancaria, que para dichos efectos deberá permanecer constante desde su apertura.
 
-C A P Í T U L O I I I D e l F i d e i c o m i s o d e B o m b e r o s
+#### CAPÍTULO III · Del Fideicomiso de Bomberos
 
 ###### Artículo 30 Bis.
 
@@ -608,9 +614,9 @@ III. Recursos provenientes de la organización de campañas de donación, colect
 
 IV. Las demás que acuerde la Junta de Gobierno.
 
-T Í T U L O I V D E L A A C A D E M I A D E B O M B E R O S
+### TÍTULO IV · DE LA ACADEMIA DE BOMBEROS
 
-C A P Í T U L O I D e l o s O b j e t i v o s d e l a A c a d e m i a
+#### CAPÍTULO I · De los Objetivos de la Academia
 
 ###### Artículo 31.
 
@@ -630,7 +636,7 @@ Derogado.
 
 Derogado.
 
-C A P Í T U L O I I D e l F u n c i o n a m i e n t o d e l a A c a d e m i a
+#### CAPÍTULO II · Del Funcionamiento de la Academia
 
 ###### Artículo 35.
 
@@ -656,7 +662,7 @@ IV.- Aquellos que permitan fortalecer conocimientos respecto de la condición f�
 
 La Academia de Bomberos de conformidad a la capacidad presupuestal y considerando la normatividad en materia de austeridad, podrá autorizar becas en el país y el extranjero que permitan a los miembros destacados del Organismo, sin preferencia de nivel, acceder a las técnicas y conocimientos más avanzados en su materia y con ello proporcionar más eficazmente los servicios previstos en la presente Ley.
 
-T Í T U L O V D E L A C O N D I C I Ó N D E B O M B E R O Y D E L O S P R I N C I P I O S D E A C T U A C I Ó N D E L O S I N T E G R A N T E S D E L O R G A N I S M O
+### TÍTULO V · DE LA CONDICIÓN DE BOMBERO Y DE LOS PRINCIPIOS DE ACTUACIÓN DE LOS INTEGRANTES DEL ORGANISMO
 
 ###### Artículo 39.
 
@@ -758,9 +764,9 @@ V.- A la continuidad anual en el servicio.
 
 Todo miembro del Heroico Cuerpo de Bomberos del Distrito Federal, tendrá derecho a ascender al nivel inmediato superior. Los requisitos mínimos y la forma de solicitar los ascensos, se contemplarán en el Reglamento de esta Ley.
 
-T Í T U L O V I D E L A O R G A N I Z A C I Ó N I N T E R N A
+### TÍTULO VI · DE LA ORGANIZACIÓN INTERNA
 
-C A P Í T U L O I D e l a D i s c i p l i n a y l o s N i v e l e s
+#### CAPÍTULO I · De la Disciplina y los Niveles
 
 ###### Artículo 46.
 
@@ -816,7 +822,7 @@ II.- Jefe de Servicio por Turno, mismo que tendrá el nivel de Primer inspector;
 
 III.- Oficiales adscritos a la Estación.
 
-C A P Í T U L O I I D e l a s I n s t r u c c i o n e s y R e p o r t e s
+#### CAPÍTULO II · De las Instrucciones y Reportes
 
 ###### Artículo 50.
 
@@ -826,7 +832,7 @@ Se entiende por instrucción aquella indicación para ser cumplida que se emite 
 
 Toda instrucción para prestar algún servicio deberá expedirla el superior por escrito a su personal; en ella se contendrá la propuesta de tratamiento a la emergencia, y sólo cuando las circunstancias lo impidan, podrá expedirse verbalmente en presencia de dos testigos del propio Organismo.
 
-C A P Í T U L O I I I D e l a s I n s t a l a c i o n e s d e l O r g a n i s m o
+#### CAPÍTULO III · De las Instalaciones del Organismo
 
 ###### Artículo 52.
 
@@ -854,7 +860,7 @@ Las Subestaciones son las que cuentan con el equipo mínimo que permite hacer un
 
 Quedan exceptuadas las subestaciones de bomberos forestales, las cuales deberán contar con el equipo suficiente y especializado de protección y atención de incendios.
 
-T Í T U L O V I I D E L A S E G U R I D A D D E L O S E S T A B L E C I M I E N T O S M E R C A N T I L E S , I N D U S T R I A S Y L A S E M P R E S A S C L A S I F I C A D A S D E R I E S G O D E I N C E N D I O E I N D U S T R I A S D E A L M A C E N A M I E N T O O T R A N S P O R T E D E M A T E R I A L E S F L A M A B L E S O P E L I G R O S O S
+### TÍTULO VII · DE LA SEGURIDAD DE LOS ESTABLECIMIENTOS MERCANTILES, INDUSTRIAS Y LAS EMPRESAS CLASIFICADAS DE RIESGO DE INCENDIO E INDUSTRIAS DE ALMACENAMIENTO O TRANSPORTE DE MATERIALES FLAMABLES O PELIGROSOS
 
 ###### Artículo 57.
 
@@ -886,9 +892,9 @@ En caso de que transcurrido el término para subsanar las irregularidades detect
 
 El inspector de bomberos procederá a realizar el dictamen correspondiente cuando se hayan cumplido los requisitos establecidos en las disposiciones aplicables, a efecto de que el Director General proceda a realizar su entrega.
 
-T Í T U L O V I I I D E L C U E R P O D E B O M B E R O S V O L U N T A R I O S D E L D I S T R I T O F E D E R A L
+### TÍTULO VIII · DEL CUERPO DE BOMBEROS VOLUNTARIOS DEL DISTRITO FEDERAL
 
-C A P Í T U L O I D e s u F u n c i o n a m i e n t o
+#### CAPÍTULO I · De su Funcionamiento
 
 ###### Artículo 64.
 
@@ -906,13 +912,13 @@ Para obtener el nombramiento de bombero voluntario será necesario acreditar los
 
 El número de bomberos voluntarios estará determinado por las condiciones materiales de la Academia de Bomberos, para tal efecto, anualmente se dará a conocer el número de voluntarios a los que se les dará capacitación.
 
-C A P Í T U L O I I D e l a C a p a c i t a c i ó n p a r a N i ñ o s y J ó v e n e s B o m b e r o s V o l u n t a r i o s
+#### CAPÍTULO II · De la Capacitación para Niños y Jóvenes Bomberos Voluntarios
 
 ###### Articulo 67.
 
 Con el propósito de implementar en la Ciudad de México una Cultura de la Protección Civil, la Academia de Bomberos instrumentará un programa permanente de capacitación para la prevención de incendios, fugas, derrames, dirigido a niños y jóvenes de la ciudad a quienes se les darán cursos básicos para que prevean situaciones de peligro y aprendan a denunciarlas.
 
-C A P Í T U L O I I I D e l C u e r p o d e B o m b e r o s F o r e s t a l e s
+#### CAPÍTULO III · Del Cuerpo de Bomberos Forestales
 
 ###### Artículo 67 Bis.
 
@@ -934,9 +940,9 @@ El número de bomberos forestales estará determinado por las condiciones materi
 
 Los bomberos forestales trabajarán de manera conjunta con la Secretaría del Medio Ambiente, la Secretaría de Seguridad Pública del Distrito Federal, y demás autoridades competentes, para proteger y resguardar el suelo de conservación de Distrito Federal y las áreas naturales protegidas, de los incendios y en la prevención de los mismos.
 
-T Í T U L O I X D E L A C O O P E R A C I Ó N Q U E D E B E N L O S P A R T I C U L A R E S A L H E R O I C O C U E R P O D E B O M B E R O S D E L D I S T R I T O F E D E R A L Y L A S R E S P O N S A B I L I D A D E S P O R D A Ñ O S A T E R C E R O S E N E L A T A Q U E Y E X T I N C I Ó N D E S I N I E S T R O S , E M E R G E N C I A S Y D E M Á S S E R V I C I O S Q U E P R E S T A E L O R G A N I S M O .
+T Í T U L O I X DE LA COOPERACIÓN QUE DEBEN LOS PARTICULARES AL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL Y LAS RESPONSABILIDADES POR DAÑOS A TERCEROS EN EL ATAQUE Y EXTINCIÓN DE SINIESTROS, EMERGENCIAS Y DEMÁS SERVICIOS QUE PRESTA EL ORGANISMO.
 
-C A P Í T U L O Ú N I C O O b l i g a c i o n e s d e l o s P a r t i c u l a r e s
+#### CAPÍTULO ÚNICO · Obligaciones de los Particulares
 
 ###### Artículo 68.
 
@@ -946,9 +952,9 @@ Las intervenciones de los servicios que presta el Organismo, se entenderán just
 
 Los particulares están obligados a prestar ayuda sin restricciones a los miembros del Organismo cuando se encuentren prestando servicio, aún en los casos en los que por las situaciones de emergencia específicas tengan que causarse daños al patrimonio de terceros, quienes podrán reclamar la reparación de los daños a quien haya resultado causante del origen de la emergencia.
 
-T Í T U L O X D E L P A T R O N A T O D E L H E R O I C O C U E R P O D E B O M B E R O S D E L D I S T R I T O F E D E R A L
+T Í T U L O X DEL PATRONATO DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL
 
-C A P Í T U L O I D e l a m i s i ó n d e l P a t r o n a t o
+#### CAPÍTULO I · De la misión del Patronato
 
 ###### Artículo 70.
 
@@ -964,7 +970,7 @@ A través del Patronato se propiciará la adquisición de equipo especializado y
 
 El Patronato organizará campañas de donación, colectas, rifas, sorteos y otras actividades lícitas con el propósito de obtener recursos en apoyo de proyectos específicos para el cumplimiento de las funciones del Organismo.
 
-C A P Í T U L O I I D e l f u n c i o n a m i e n t o d e l P a t r o n a t o
+#### CAPÍTULO II · Del funcionamiento del Patronato
 
 ###### Artículo 73.
 
@@ -1048,7 +1054,7 @@ Salón de Sesiones de la Asamblea Legislativa del Distrito Federal, Primera Legi
 
 En cumplimiento de lo dispuesto en el artículo 122, apartado C, Base Segunda, fracción II, inciso b) de la Constitución Política de los Estados Unidos Mexicanos; 48 49 y 67 fracción II, del Estatuto de Gobierno del Distrito Federal, y para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los seis días del mes de noviembre de mil novecientos noventa y ocho.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, CUAUHTÉMOC CÁRDENAS SOLÓRZANO.- RÚBRICA.- LA SECRETARIA DE GOBIERNO, ROSARIO ROBLES BERLANGA.- RÚBRICA.
 
-TRANSITORIOS DEL DECRETO DE REFORMAS Y ADICIONES A LA LEY DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 10 DE ENERO DE 2005.
+**TRANSITORIOS DEL DECRETO DE REFORMAS Y ADICIONES A LA LEY DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 10 DE ENERO DE 2005.**
 
 PRIMERO: Las presentes modificaciones a la Ley entrarán en vigor al día siguiente de su publicación en la Gaceta del Distrito Federal.
 
@@ -1060,13 +1066,13 @@ QUINTO: Los dictámenes a que se refiere el Título Séptimo de la presente Ley 
 
 SEXTO: Publíquese en la Gaceta Oficial del Distrito Federal y en el Diario Oficial de la Federación para su más amplia difusión.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA LEY DEL HERÓICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL, SE REFORMA LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL, SE REFORMA LA LEY DE PROTECCIÓN CIVIL PARA EL DISTRITO FEDERAL, SE REFORMA LA LEY AMBIENTAL DEL DISTRITO FEDERAL, SE REFORMA LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL, SE REFORMA LA LEY DE LA PROCURADURÍA SOCIAL DEL DISTRITO FEDERAL, SE REFORMA LA LEY DE AGUAS DEL DISTRITO FEDERAL, SE REFORMA LA LEY DE TURISMO DEL DISTRITO FEDERAL, SE REFORMA LA LEY DE LOS DERECHOS DE LAS NIÑAS Y NIÑOS DEL DISTRITO FEDERAL, SE REFORMA LA LEY DEL DEPORTE PARA EL DISTRITO FEDERAL Y SE REFORMA LA LEY DEL INSTITUTO DE CIENCIA Y TECNOLOGÍA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 30 DE ABRIL DE 2007.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA LEY DEL HERÓICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL, SE REFORMA LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL, SE REFORMA LA LEY DE PROTECCIÓN CIVIL PARA EL DISTRITO FEDERAL, SE REFORMA LA LEY AMBIENTAL DEL DISTRITO FEDERAL, SE REFORMA LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL, SE REFORMA LA LEY DE LA PROCURADURÍA SOCIAL DEL DISTRITO FEDERAL, SE REFORMA LA LEY DE AGUAS DEL DISTRITO FEDERAL, SE REFORMA LA LEY DE TURISMO DEL DISTRITO FEDERAL, SE REFORMA LA LEY DE LOS DERECHOS DE LAS NIÑAS Y NIÑOS DEL DISTRITO FEDERAL, SE REFORMA LA LEY DEL DEPORTE PARA EL DISTRITO FEDERAL Y SE REFORMA LA LEY DEL INSTITUTO DE CIENCIA Y TECNOLOGÍA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 30 DE ABRIL DE 2007.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal, y en el Diario Oficial de la Federación para su mayor difusión.
 
 SEGUNDO.- Las presentes reformas y adiciones entrarán en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA Y ADICIONA LA LEY ORGÁNICA DE LA SECRETARÍA DE SEGURIDAD PÚBLICA DEL DISTRITO FEDERAL; SE REFORMA Y ADICIONA LA LEY DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL Y SE REFORMA Y ADICIONA LA LEY AMBIENTAL DEL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 31 DE OCTUBRE DE 2008.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA Y ADICIONA LA LEY ORGÁNICA DE LA SECRETARÍA DE SEGURIDAD PÚBLICA DEL DISTRITO FEDERAL; SE REFORMA Y ADICIONA LA LEY DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL Y SE REFORMA Y ADICIONA LA LEY AMBIENTAL DEL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 31 DE OCTUBRE DE 2008.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal y para su mayor difusión en el Diario Oficial de la Federación.
 
@@ -1078,7 +1084,7 @@ CUARTO.- A partir de la entrada en vigor de la presente ley, en la aprobación d
 
 QUINTO.- La Secretaría de Seguridad Pública del Gobierno del Distrito Federal, establecerá la estructura administrativa, así como los recursos humanos y materiales necesarios para la creación del cuerpo de policía ambiental con los recursos adicionales que le sean autorizados.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA LEY DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 17 DE FEBRERO DE 2009.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA LEY DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 17 DE FEBRERO DE 2009.**
 
 PRIMERO. Publíquese en la Gaceta del Distrito Federal y en el Diario Oficial de la Federación para su mayor difusión.
 
@@ -1086,19 +1092,19 @@ SEGUNDO. El presente decreto entrará en vigor a los 30 días siguientes de su p
 
 TERCERO. El Reglamento de la Ley del Heroico Cuerpo de Bomberos del Distrito Federal, deberá actualizarse dentro de los 30 días siguientes a la publicación de las modificaciones a esta Ley.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 23 DE AGOSTO DE 2012.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 23 DE AGOSTO DE 2012.**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial
 
 SEGUNDO.- Publíquese en la Gaceta Oficial del Distrito Federal y en el Diario Oficial de la Federación para su mayor difusión.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 5 Y 8 DE LA LEY DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 26 DE JUNIO DE 2013.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 5 Y 8 DE LA LEY DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 26 DE JUNIO DE 2013.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal y en el Diario Oficial de la Federación para su mayor difusión.
 
 SEGUNDO.- La presente reforma entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE REFORMAN, ADICIONAN Y DEROGAN, DIVERSOS ARTÍCULOS DEL CÓDIGO CIVIL PARA EL DISTRITO FEDERAL; CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DEL DISTRITO FEDERAL; CÓDIGO FISCAL DEL DISTRITO FEDERAL; CÓDIGO PENAL PARA EL DISTRITO FEDERAL; LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL; LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL; LEY DE ASISTENCIA Y PREVENCIÓN DE LA VIOLENCIA FAMILIAR; LEY DE CENTROS DE RECLUSIÓN PARA EL DISTRITO FEDERAL; LEY DE CULTURA CÍVICA DEL DISTRITO FEDERAL; LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL; LEY DE EXTINCIÓN DE DOMINIO PARA EL DISTRITO FEDERAL; LEY DE FISCALIZACIÓN SUPERIOR DE LA CIUDAD DE MÉXICO; LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA DEL TRIBUNAL SUPERIOR DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA EN LA PROCURACIÓN DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA PARA ADOLESCENTES PARA EL DISTRITO FEDERAL; LEY DE PARTICIPACIÓN CIUDADANA DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LAS VÍCTIMAS DEL DELITO DE SECUESTRO PARA EL DISTRITO FEDERAL; LEY DE PRESTACIÓN DE SERVICIOS INMOBILIARIOS DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN DE DATOS PERSONALES PARA EL DISTRITO FEDERAL; LEY DE SALUD DEL DISTRITO FEDERAL; LEY DE SALUD MENTAL DEL DISTRITO FEDERAL; LEY DE SEGURIDAD PRIVADA PARA EL DISTRITO FEDERAL; LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA ADMINISTRACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA PROCURACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL; LEY DEL INSTITUTO DE ESTUDIOS CIENTÍFICOS PARA LA PREVENCIÓN DEL DELITO EN EL DISTRITO FEDERAL; LEY DEL INSTITUTO DE VERIFICACIÓN ADMINISTRATIVA DEL DISTRITO FEDERAL; LEY DEL NOTARIADO PARA EL DISTRITO FEDERAL; LEY DE LA COMISIÓN DE DERECHOS HUMANOS DEL DISTRITO FEDERAL; LEY DE LA DEFENSORÍA PÚBLICA DEL DISTRITO FEDERAL; LEY DE LOS DERECHOS DE LAS PERSONAS ADULTAS MAYORES EN EL DISTRITO FEDERAL; LEY ORGÁNICA DEL TRIBUNAL SUPERIOR DE JUSTICIA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL; LEY PARA LA ATENCIÓN INTEGRAL DEL CONSUMO DE SUSTANCIAS PSICOACTIVAS DEL DISTRITO FEDERAL; LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DEL DISTRITO FEDERAL; LEY PARA LA PROMOCIÓN DE LA CONVIVENCIA LIBRE DE VIOLENCIA EN EL ENTORNO ESCOLAR DEL DISTRITO FEDERAL; LEY PARA LA PROTECCIÓN, ATENCIÓN Y ASISTENCIA A LAS VÍCTIMAS DE LOS DELITOS EN MATERIA DE TRATA DE PERSONAS DEL DISTRITO FEDERAL; LEY PARA PREVENIR LA VIOLENCIA EN LOS ESPECTÁCULOS DEPORTIVOS EN EL DISTRITO FEDERAL; LEY QUE ESTABLECE EL PROCEDIMIENTO DE REMOCIÓN DE LOS SERVIDORES PÚBLICOS QUE DESIGNA LA ASAMBLEA LEGISLATIVA DEL DISTRITO FEDERAL Y DE LOS TITULARES DE LOS ÓRGANOS POLÍTICO ADMINISTRATIVOS DEL DISTRITO FEDERAL; Y LEY REGISTRAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 18 DE DICIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE REFORMAN, ADICIONAN Y DEROGAN, DIVERSOS ARTÍCULOS DEL CÓDIGO CIVIL PARA EL DISTRITO FEDERAL; CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DEL DISTRITO FEDERAL; CÓDIGO FISCAL DEL DISTRITO FEDERAL; CÓDIGO PENAL PARA EL DISTRITO FEDERAL; LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL; LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL; LEY DE ASISTENCIA Y PREVENCIÓN DE LA VIOLENCIA FAMILIAR; LEY DE CENTROS DE RECLUSIÓN PARA EL DISTRITO FEDERAL; LEY DE CULTURA CÍVICA DEL DISTRITO FEDERAL; LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL; LEY DE EXTINCIÓN DE DOMINIO PARA EL DISTRITO FEDERAL; LEY DE FISCALIZACIÓN SUPERIOR DE LA CIUDAD DE MÉXICO; LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA DEL TRIBUNAL SUPERIOR DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA EN LA PROCURACIÓN DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA PARA ADOLESCENTES PARA EL DISTRITO FEDERAL; LEY DE PARTICIPACIÓN CIUDADANA DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LAS VÍCTIMAS DEL DELITO DE SECUESTRO PARA EL DISTRITO FEDERAL; LEY DE PRESTACIÓN DE SERVICIOS INMOBILIARIOS DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN DE DATOS PERSONALES PARA EL DISTRITO FEDERAL; LEY DE SALUD DEL DISTRITO FEDERAL; LEY DE SALUD MENTAL DEL DISTRITO FEDERAL; LEY DE SEGURIDAD PRIVADA PARA EL DISTRITO FEDERAL; LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA ADMINISTRACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA PROCURACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL; LEY DEL INSTITUTO DE ESTUDIOS CIENTÍFICOS PARA LA PREVENCIÓN DEL DELITO EN EL DISTRITO FEDERAL; LEY DEL INSTITUTO DE VERIFICACIÓN ADMINISTRATIVA DEL DISTRITO FEDERAL; LEY DEL NOTARIADO PARA EL DISTRITO FEDERAL; LEY DE LA COMISIÓN DE DERECHOS HUMANOS DEL DISTRITO FEDERAL; LEY DE LA DEFENSORÍA PÚBLICA DEL DISTRITO FEDERAL; LEY DE LOS DERECHOS DE LAS PERSONAS ADULTAS MAYORES EN EL DISTRITO FEDERAL; LEY ORGÁNICA DEL TRIBUNAL SUPERIOR DE JUSTICIA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL; LEY PARA LA ATENCIÓN INTEGRAL DEL CONSUMO DE SUSTANCIAS PSICOACTIVAS DEL DISTRITO FEDERAL; LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DEL DISTRITO FEDERAL; LEY PARA LA PROMOCIÓN DE LA CONVIVENCIA LIBRE DE VIOLENCIA EN EL ENTORNO ESCOLAR DEL DISTRITO FEDERAL; LEY PARA LA PROTECCIÓN, ATENCIÓN Y ASISTENCIA A LAS VÍCTIMAS DE LOS DELITOS EN MATERIA DE TRATA DE PERSONAS DEL DISTRITO FEDERAL; LEY PARA PREVENIR LA VIOLENCIA EN LOS ESPECTÁCULOS DEPORTIVOS EN EL DISTRITO FEDERAL; LEY QUE ESTABLECE EL PROCEDIMIENTO DE REMOCIÓN DE LOS SERVIDORES PÚBLICOS QUE DESIGNA LA ASAMBLEA LEGISLATIVA DEL DISTRITO FEDERAL Y DE LOS TITULARES DE LOS ÓRGANOS POLÍTICO ADMINISTRATIVOS DEL DISTRITO FEDERAL; Y LEY REGISTRAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 18 DE DICIEMBRE DE 2014.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal.
 

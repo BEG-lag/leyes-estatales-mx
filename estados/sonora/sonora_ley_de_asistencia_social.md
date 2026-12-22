@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2018-09-27'
 ---
 
 # Ley de Asistencia Social
@@ -680,21 +681,21 @@ ARTICULO PRIMERO.- La presente Ley entrará en vigor al día siguiente de su pub
 
 ARTICULO SEGUNDO.- Se abroga el Decreto que reestructura el Sistema para el Desarrollo Integral de la Familia del Estado de Sonora, publicado en el Boletín Oficial del Gobierno del Estado con fecha 14 de Noviembre de 1984.
 
-TRANSITORIOS DEL DECRETO 85
+**TRANSITORIOS DEL DECRETO 85**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado.
 
 ARTÍCULO SEGUNDO.- El Ejecutivo Estatal deberá expedir el reglamento para la operación y funcionamiento del esquema de aportación de apoyo financiero del Gobierno del Estado a las Organizaciones de la Sociedad Civil, en un plazo no mayor a 120 días, contado a partir de la fecha de entrada en vigor del presente Decreto.
 
-TRANSITORIOS DEL DECRETO 115
+**TRANSITORIOS DEL DECRETO 115**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIOS DEL DECRETO 238
+**TRANSITORIOS DEL DECRETO 238**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 267
+**TRANSITORIOS DEL DECRETO 267**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -716,7 +717,7 @@ DECRETO 238.- B. O. Edición Especial, de fecha 31 de julio de 2018, que reforma
 
 DECRETO 267.- B. O. No. 26, sección VIII, de fecha 27 de septiembre de 2018, que reforma el artículo 3o y se adicionan los artículos 11 BIS, 11 BIS 1 y 11 BIS 2.
 
-I N D I C E
+INDICE
 
 LEY DE ASISTENCIA SOCIAL 1
 

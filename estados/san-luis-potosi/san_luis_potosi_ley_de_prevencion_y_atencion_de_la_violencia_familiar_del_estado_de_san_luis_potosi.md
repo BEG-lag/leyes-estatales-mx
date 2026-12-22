@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-06-23'
 ---
 
 # Ley de Prevencion y Atencion de la Violencia Familiar del Estado de San Luis Potosi
@@ -840,6 +841,6 @@ SEGUNDO. Se derogan las disposiciones que se opongan al presente Decreto.
 
 P.O. DEL EDO. 23 DE JUNIO DE 2025
 
-PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.

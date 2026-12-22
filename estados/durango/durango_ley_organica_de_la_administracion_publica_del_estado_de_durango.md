@@ -8,8 +8,13 @@ articles: 61
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20ORGANICA%20DE%20LA%20ADMINISTRACION%20PUBLICA.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2026-06-07'
+pending_reforms:
+- published: '2026-12-17'
+  gazette: Periódico Oficial del Estado de Durango
+  decree: '536'
 ---
 
 # Ley Orgánica de la Administración Pública del Estado de Durango
@@ -121,8 +126,6 @@ IV. No haber sido sentenciada o sentenciado con resolución firme de autoridad j
 *REFORMADO POR SENTENCIA EMITIDA POR EL TRIBUNAL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN SESIÓN CORRESPONDIENTE AL 22 DE OCTUBRE DE 2023, DECLARANDO PROCEDENTE Y FUNDADA LA ACCIÓN DE INCONSTITUCIONALIDAD NÚMERO 155/2022.*
 
 V. No ser deudora o deudor alimentario moroso; y
-
-.
 
 VI. Rendir la protesta de ley conforme lo dispone al artículo 174 de la Constitución del Estado.
 
@@ -494,7 +497,7 @@ V. Someter a la consideración de la persona titular del Ejecutivo, las solicitu
 
 VI. Construir, operar, vigilar y conservar los servicios de telefonía y radiotelefonía del Estado y los demás medios que no estén considerados como vías de comunicación de jurisdicción federal, así como fomentar las telecomunicaciones;
 
-VII. De acuerdo a las leyes federal y estatal en materia de obras públicas y en coordinación con la Secretaría de Contraloría y Transparencia Gubernamental, expedir las bases a que deberán sujetarse los concursos para la realización de obras en la entidad, debiendo informar a los participantes de los resultados de los mismos, así́ como vigilar el cumplimiento de los contratos celebrados;
+VII. De acuerdo a las leyes federal y estatal en materia de obras públicas y en coordinación con la Secretaría de Contraloría y Transparencia Gubernamental, expedir las bases a que deberán sujetarse los concursos para la realización de obras en la entidad, debiendo informar a los participantes de los resultados de los mismos, así como vigilar el cumplimiento de los contratos celebrados;
 
 *FRACCIÓN REFORMADA POR DEC. 298, P.O. 100 DEL 14 DE DICIEMBRE DE 2025.*
 
@@ -1068,7 +1071,7 @@ L. Conocer e investigar las conductas de las personas servidoras públicas de la
 
 LI. Sancionar el proceso de entrega-recepción de las dependencias y entidades, en los términos de la legislación y normatividad respectivas; así como llevar registro de las actas de entrega-recepción y de las sanciones administrativas que se deriven de las mismas;
 
-LII. Recibir y registrar las declaraciones patrimoniales y de intereses que deban presentar, así́ como verificar su contenido mediante las investigaciones que resulten pertinentes de acuerdo con las disposiciones normativas aplicables.
+LII. Recibir y registrar las declaraciones patrimoniales y de intereses que deban presentar, así como verificar su contenido mediante las investigaciones que resulten pertinentes de acuerdo con las disposiciones normativas aplicables.
 
 LIII. Aplicar las sanciones procedentes por el incumplimiento en la presentación extemporánea de las declaraciones de situación patrimonial y de intereses, inicial, modificación o de conclusión de encargo. De igual manera, llevar registro de la información sobre las sanciones administrativas que, en su caso, les hayan sido impuestas;
 
@@ -2080,13 +2083,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARIA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\----------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 371, LXIX LEGISLATURA, PERIODICO OFICIAL No. 36 DE FECHA 4 DE MAYO DE 2023.
 
 ARTÍCULO ÚNICO. Se reforma el artículo 23 de la Ley Orgánica de la Administración Pública del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado Durango.
 
@@ -2098,13 +2099,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BERNABÉ AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 372, LXIX LEGISLATURA, PERIODICO OFICIAL No. 36 DE FECHA 4 DE MAYO DE 2023.
 
 ARTÍCULO ÚNICO. Se reforman las fracciones LXXXV y LXXXVI, se adiciona la fracción LXXXVII, recorriéndose de manera subsecuente la anterior fracción LXXXVI para ser LXXXVIII todas pertenecientes al artículo 21 de la Ley Orgánica de la Administración Pública del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado Durango.
 
@@ -2122,13 +2121,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BERNABÉ AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 125, LXX LEGISLATURA, PERIODICO OFICIAL No. 103 BIS DE FECHA 26 DE DICIEMBRE DE 2024.
 
 ARTÍCULO ÚNICO. Se reforman los artículos 41, 45, y se adiciona el artículo 45-A de la Ley Orgánica de la Administración Pública del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -2139,8 +2136,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (13) trece días del mes de diciembre del año (2024) dos mil veinticuatro.
 
 DIP. MARIA DEL ROCÍO REBOLLO MENDOZA PRESIDENTA. DIP. DELIA LETICIA ENRIQUEZ ARRIAGA SECRETARIA. DIP. VERÓNICA GONZÁLEZ OLGUÍN SECRETARIA.
-
-\----------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 127, LXX LEGISLATURA, PERIODICO OFICIAL No. 103 BIS DE FECHA 26 DE DICIEMBRE DE 2024.
 
@@ -2158,8 +2153,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MARIA DEL ROCÍO REBOLLO MENDOZA PRESIDENTA. DIP. DELIA LETICIA ENRIQUEZ ARRIAGA SECRETARIA. DIP. VERÓNICA GONZÁLEZ OLGUÍN SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 297, LXX LEGISLATURA, PERIODICO OFICIAL No. 100 DE FECHA 14 DE DICIEMBRE DE 2025.
 
 ÚNICO. Se reforman las fracciones VI, VII, XVIII y XIX, del artículo 44; y Se adicionan las fracciones XX, XXI, XXII, XXIII, XXIV, XXV y XXVI, al artículo 44, de la Ley Orgánica de la Administración Pública del Estado De Durango.
@@ -2175,8 +2168,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (02) dos días del mes de diciembre del año (2025) dos mil veinticinco.
 
 DIP. GABRIELA VÁZQUEZ CHACÓN, PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
-
-\----------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 298, LXX LEGISLATURA, PERIODICO OFICIAL No. 100 DE FECHA 14 DE DICIEMBRE DE 2025.
 
@@ -2198,8 +2189,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GABRIELA VÁZQUEZ CHACÓN, PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 437, LXX LEGISLATURA, PERIODICO OFICIAL No. 46 BIS DE FECHA 07 DE JUNIO DE 2026.
 
 ARTÍCULO ÚNICO: Se reforman las fracciones LIII y LIV y se adicionan las fracciones LV, LVI, LVII y LVIII todas al artículo 28 del CAPÍTULO II “FACULTADES DE LAS DEPENDENCIAS” de la Ley Orgánica de la Administración Pública del Estado de Durango.
@@ -2220,13 +2209,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GABRIELA VÁZQUEZ CHACÓN, PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
 
-\----------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 438, LXX LEGISLATURA, PERIODICO OFICIAL No. 46 BIS DE FECHA 07 DE JUNIO DE 2026.
 
 ARTÍCULO ÚNICO. Se derogan las fracciones LXXXVI y LXXXVII del artículo 21, se reforman las fracciones XLI, XLII y XLIII y se adicionan las fracciones XLIV y XLV, al artículo 23; de la Ley Orgánica de la Administración Pública del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango, con excepción de lo contenido en el artículo 23 del presente Decreto, el cual, será a partir del primero de enero de dos mil veintisiete.
 
@@ -2238,13 +2225,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GABRIELA VÁZQUEZ CHACÓN, PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 440, LXX LEGISLATURA, PERIODICO OFICIAL No. 46 BIS DE FECHA 07 DE JUNIO DE 2026.
 
 ARTÍCULO ÚNICO. Se reforma el artículo 8 de la Ley Orgánica de la Administración Pública del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado Durango.
 

@@ -4,12 +4,13 @@ slug: quintana_roo_ley_del_consejo_estatal_de_poblacion_de_quintana_roo
 kind: ley
 jurisdiction: Quintana Roo
 last_reform: '2013-08-19'
-articles: 41
+articles: 43
 source: https://documentos.congresoqroo.gob.mx/leyes/L1320130819306.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2013-08-19'
 ---
 
 # Ley del Consejo Estatal de Población de Quintana Roo
@@ -470,9 +471,17 @@ Los Presidentes Municipales, en su carácter de Presidentes de los Consejos de P
 
 SE DEROGA
 
-*Artículo derogado POE 19-08-2013 Artículo 41.- SE DEROGA*
+*Artículo derogado POE 19-08-2013*
 
-*Artículo derogado POE 19-08-2013 Artículo 42.- SE DEROGA*
+###### Artículo 41.
+
+SE DEROGA
+
+*Artículo derogado POE 19-08-2013*
+
+###### Artículo 42.
+
+SE DEROGA
 
 *Artículo derogado POE 19-08-2013*
 
@@ -504,11 +513,11 @@ Diputado Presidente: Diputado Secretario:
 
 Juan Manuel Herrera Pablo De J. Rivero Arceo
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 306 DE LA XIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIODICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUINTANA ROO, EL 19 DE AGOSTO DE 2013.
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 

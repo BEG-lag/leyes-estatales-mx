@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Guerrero
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley Arancelaria para el Cobro de Honorarios de los Abogados, Depositarios, Interpretes, Traductores, Peritos Valuadores y Arbitros, Numero 47

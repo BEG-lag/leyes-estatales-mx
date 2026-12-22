@@ -8,8 +8,12 @@ articles: 30
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Reglamentos/REGLAMENTO%20INTERIOR%20DEL%20INSTITUTO%20TAMAULIPECO%20PARA%20LOS%20MIGRANTES.doc
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2025-09-25'
+pending_reforms:
+- published: '2026-06-04'
+  gazette: Periódico Oficial del Estado de Tamaulipas
 ---
 
 # Reglamento Interior del Instituto Tamaulipeco para los Migrantes

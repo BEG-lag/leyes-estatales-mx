@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-05-22'
 ---
 
 # Ley de Ciencia, Tecnología e Innovación del Estado de Nuevo León
@@ -120,7 +121,7 @@ I. Acceso Abierto: el acceso digital y sin requerimientos de suscripción, regis
 
 *REFORMADA, P.O. 03 DE SEPTIEMBRE DE 2021*
 
-II. Clúster: concentración geográfica de empresas e instituciones asociadas en un campo particular, vinculados por características comunes y complementarias, que compiten, pero también cooperan y que su misión es impulsar la competitividad y crecimiento del sector en la región a través de la colaboración, vinculación y sinergias entre gobierno, academia y empresa;
+II. Clúster: concentración geográfica de empresas e instituciones asociadas en un campo particular, vinculados por características comunes y complementarias, que compiten, pero también cooperan y que su misión es impulsar la competitividad y crecimiento del sector en la región a través de la colaboración, vinculación y sinergias entre gobierno, academia y empresa;
 
 *REFORMADA, P.O. 03 DE SEPTIEMBRE DE 2021*
 

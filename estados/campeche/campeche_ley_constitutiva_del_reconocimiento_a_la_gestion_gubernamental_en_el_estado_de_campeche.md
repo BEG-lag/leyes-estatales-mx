@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2003-07-02'
 ---
 
 # Ley Constitutiva del Reconocimiento a la Gestion Gubernamental en el Estado de Campeche

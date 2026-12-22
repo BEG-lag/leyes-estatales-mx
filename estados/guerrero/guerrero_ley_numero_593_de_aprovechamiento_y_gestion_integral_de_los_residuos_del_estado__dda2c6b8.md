@@ -1586,7 +1586,7 @@ Las autoridades correspondientes, podrán solicitar el auxilio de la fuerza púb
 
 La SEMAREN y los municipios podrán promover ante autoridades competentes, si ocurriere alguna contingencia ambiental, la adopción de las medidas de seguridad que correspondan y se encuentren previstas en otros ordenamientos aplicables.
 
-###### Artículo 145.
+###### ARTÍCULO 145.
 
 Las autoridades competentes que dicten las medidas de seguridad a las que hace referencia el artículo 144, podrán ordenar acciones al infractor para que subsane las irregularidades que motivaron la imposición de esas medidas, así como los plazos para su realización. Una vez cumplidas estas acciones y asegurada la protección del medio ambiente y la salud, se ordenará el retiro de las medidas de seguridad impuestas.
 

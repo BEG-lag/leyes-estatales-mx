@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-04-21'
 ---
 
 # Ley de Entrega Recepción del Estado de Jalisco y sus Municipios
@@ -30,7 +31,7 @@ La entrega-recepción se hará:
 
 I. Al tomar posesión del empleo, cargo o comisión el servidor público entrante;
 
-II. Por cualquier causa por la que concluya o se suspenda el ejercicio del servidor público de que se trate; y
+II. Por cualquier causa por la que concluya o se suspenda el ejercicio del servidor público de que se trate; y
 
 III. Al término de un ejercicio constitucional, o legal de las entidades.
 
@@ -296,7 +297,7 @@ VÍCTOR MANUEL GONZÁLEZ ROMERO
 
 (rúbrica)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27589/LXI/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27589/LXI/19**
 
 Primero.- El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -316,7 +317,7 @@ Octavo.- La integración de las auditorías archivísticas en el programa anual 
 
 Noveno.- Para aquellos sujetos obligados que a la entrada en vigor del presente decreto no cuenten con un portal electrónico al que se refiere el artículo 65 de la Ley de Archivos del Estado de Jalisco y sus Municipios que se expide a través de este decreto, la publicación de los expedientes de disposición documental y transferencia secundaria se realizará a través del portal del Archivo General del Estado en los términos de las disposiciones legales aplicables.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27878
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27878**
 
 Primero. El presente decreto entrará en vigor el día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

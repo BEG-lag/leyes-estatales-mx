@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2018-10-10'
 ---
 
 # Ley de Protección Civil para el Estado de Guanajuato
@@ -1262,7 +1263,7 @@ P.O. 5 DE DICIEMBRE DE 2017.
 
 Artículo Único. El presente Decreto entrará en vigor el 1 de enero de 2018.
 
-TRANSITORIO DEL DECRETO
+**TRANSITORIO DEL DECRETO**
 
 Inicio de vigencia del Decreto
 

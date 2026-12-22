@@ -3,7 +3,6 @@ title: Ley para la Declaración Especial de Asuencia por Desaparación de Person
 slug: tlaxcala_ley_para_la_declaracion_especial_de_asuencia_por_desaparacion_de_personas_del_es_55ccb436
 kind: ley
 jurisdiction: Tlaxcala
-last_reform: '2025-05-20'
 articles: 35
 source: https://congresodetlaxcala.gob.mx/archivo/leyes2020/doc/141_Ley_para_la_Decl.docx
 publisher: H. Congreso del Estado de Tlaxcala

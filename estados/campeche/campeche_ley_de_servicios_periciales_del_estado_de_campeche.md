@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2015-05-08'
 ---
 
 # Ley de Servicios Periciales del Estado de Campeche
@@ -598,7 +599,7 @@ APROBADO MEDIANTE DECRETO 179 PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO No. 5
 
 DECRETO 244 QUE REFORMÓ LOS ARTÍCULOS 14 Y 18, EXPEDIDO POR LA LXI LEGISLATURA, PUBLICADO EN EL PERIODICO OFICIAL No. 5724 DE FECHA 8 DE MAYO DE 2015.
 
-**T R A N S I T O R I O S.**
+**TRANSITORIO S.**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

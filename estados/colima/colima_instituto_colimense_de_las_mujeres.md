@@ -8,8 +8,9 @@ articles: 17
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/insituto_colimense_mujeres_14jun2003.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2003-06-14'
 ---
 
 # Instituto Colimense de las Mujeres

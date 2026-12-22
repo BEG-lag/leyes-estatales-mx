@@ -1,5 +1,5 @@
 ---
-title: Ley de Educaicón de la Ciudad de México
+title: Ley de Educación de la Ciudad de México
 slug: ciudad_de_mexico_ley_de_educaicon_de_la_ciudad_de_mexico
 kind: ley
 jurisdiction: Ciudad de México
@@ -8,11 +8,18 @@ articles: 150
 source: https://www.congresocdmx.gob.mx/archivo-70417d0683db9612be5cb1823be9899bccbd70ef.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2023-08-04'
+pending_reforms:
+- published: '2026-08-21'
+  gazette: Gaceta Oficial de la Ciudad de México
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 21-08-2026 que este texto no incluye.
 ---
 
-# Ley de Educaicón de la Ciudad de México
+# Ley de Educación de la Ciudad de México
+
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 1.
 
@@ -294,7 +301,7 @@ XXXVIII Ter. Velar por que en el interior de los planteles educativos no se dist
 
 XXXIX. Las demás que establezcan otras disposiciones legales en materia educativa.
 
-C A P Í T U L O I I D E L S I S T E M A E D U C A T I V O D E L A C I U D A D D E M É X I C O
+#### CAPÍTULO II · DEL SISTEMA EDUCATIVO DE LA CIUDAD DE MÉXICO
 
 ###### Artículo 10.
 
@@ -350,9 +357,7 @@ XXI. Todos los actores que participen en la prestación del servicio público de
 
 La persona titular de la Secretaría presidirá el Sistema Educativo de la Ciudad; los lineamientos para su funcionamiento y operación se determinarán en las disposiciones reglamentarias correspondientes.
 
-C A P Í T U L O I I I
-
-D E L O S T I P O S , N I V E L E S , M O D A L I D A D E S Y O P C I O N E S E D U C A T I V A S
+#### CAPÍTULO III · DE LOS TIPOS, NIVELES, MODALIDADES Y OPCIONES EDUCATIVAS
 
 ###### Artículo 11.
 
@@ -374,7 +379,9 @@ La educación inicial, preescolar, primaria, secundaria, media superior y superi
 
 ###### Artículo 13.
 
-Ninguna escuela pública o particular podrá emplear a las personas educadoras o permitir que alguna de éstas imparta clases, mientras no cuente con la certificación que le acredite para la docencia. S e c c i ó n P r i m e r a E d u c a c i ó n B á s i c a
+Ninguna escuela pública o particular podrá emplear a las personas educadoras o permitir que alguna de éstas imparta clases, mientras no cuente con la certificación que le acredite para la docencia.
+
+##### Sección Primera · Educación Básica
 
 ###### Artículo 14.
 
@@ -412,7 +419,7 @@ IV. La educación secundaria comprende tres grados educativos; tendrá carácter
 
 El Gobierno de la Ciudad, a través de la Secretaría, generará condiciones para atender la demanda de educación inicial, fomentará una cultura favorable a este nivel educativo y promoverá que las madres y padres de familia o tutores decidan que sus hijas, hijos o pupilos accedan a ella; generará las acciones necesarias para asegurar la permanencia de los menores hasta la conclusión de la educación básica y combatirá el rezago educativo en la entidad.
 
-S e c c i ó n S e g u n d a E d u c a c i ó n M e d i a S u p e r i o r
+##### Sección Segunda · Educación Media Superior
 
 ###### Artículo 17.
 
@@ -456,7 +463,7 @@ IV. Los servicios de apoyo y asesoría a las personas que cursan estudios de bac
 
 *Fracción reformada y publicada en la GOCDMX el 02 de junio de 2023*
 
-S e c c i ó n T e r c e r a E d u c a c i ó n S u p e r i o r
+##### Sección Tercera · Educación Superior
 
 ###### Artículo 22.
 
@@ -552,7 +559,7 @@ Para su operación, el órgano contará con un Reglamento Interno aprobado por l
 
 *Artículo adicionado y publicado en la GOCDMX el 02 de junio de 2023*
 
-S e c c i ó n C u a r t a E d u c a c i ó n I n c l u s i v a y E s p e c i a l
+##### Sección Cuarta · Educación Inclusiva y Especial
 
 ###### Artículo 30.
 
@@ -604,7 +611,7 @@ Para la identificación y atención educativa de educandos con aptitudes sobresa
 
 La Secretaría promoverá la inclusión de las personas adultas y de las personas mayores en las instituciones educativas del Sistema Educativo de la Ciudad, realizará una difusión amplia de los planes y programas de estudio con oferta educativa específica para este sector de la población y les brindará capacitación en el uso de tecnologías digitales de información, comunicación y redes sociales.
 
-S e c c i ó n Q u i n t a E d u c a c i ó n I n d í g e n a
+##### Sección Quinta · Educación Indígena
 
 ###### Artículo 38.
 
@@ -622,9 +629,7 @@ La Secretaría, como parte de los programas, proyectos y acciones a realizar par
 
 En el caso de los docentes de educación indígena que no tengan licenciatura como nivel mínimo de formación, deberán participar en los programas de capacitación que diseñe la autoridad educativa y certificar su bilingüismo en la lengua indígena que corresponda y el español.
 
-S e c c i ó n S e x t a
-
-E d u c a c i ó n p a r a P e r s o n a s A d u l t a s y p a r a P e r s o n a s M a y o r e s
+##### Sección Sexta · Educación para Personas Adultas y para Personas Mayores
 
 ###### Artículo 41.
 
@@ -652,7 +657,7 @@ El Gobierno de la Ciudad podrá, sin perjuicio de las atribuciones de la Autorid
 
 La Secretaría podrá celebrar convenios para que la formación para el trabajo se imparta por particulares a través de instituciones, empresas, organizaciones sindicales, organizaciones sociales, patrones y otros agentes, en el marco de la Ley General, la presente Ley y demás disposiciones aplicables.
 
-S e c c i ó n S é p t i m a S e r v i c i o s E d u c a t i v o s E x t r a e s c o l a r e s
+##### Sección Séptima · Servicios Educativos Extraescolares
 
 ###### Artículo 47.
 
@@ -676,7 +681,7 @@ VI. Establecer programas educativos para la protección del medio ambiente, así
 
 VII. Las demás que coadyuven al desarrollo armónico e integral de las personas.
 
-S e c c i ó n O c t a v a D e l a R e d d e P I L A R E S
+##### Sección Octava · De la Red de PILARES
 
 ###### Artículo 48.
 
@@ -834,15 +839,13 @@ IV. Ponte Pila. Promueve actividades recreativas, físicas o deportivas en los e
 
 La Secretaría está facultada para iniciar nuevos programas así como para cancelar o modificar los existentes, en función de las necesidades de la Red de PILARES y la suficiencia presupuestal disponible. A tal efecto se emitirán, en forma anual, las convocatorias y lineamientos correspondientes.
 
-S e c c i ó n N o v e n a O t r o s S e r v i c i o s E d u c a t i v o s
+##### Sección Novena · Otros Servicios Educativos
 
 ###### Artículo 58.
 
 En el Sistema Educativo de la Ciudad se consideran escuelas con funciones educativas específicas las que no están comprendidas en la categoría de centros de escolarización regular, como son las de reinserción social para personas privadas de su libertad, las de rehabilitación y reinserción social de personas con algún tipo de adicción, las correspondientes a la educación especial, las escuelas de artes, oficios e industrias, entre otras.
 
-C A P Í T U L O I I I B I S
-
-F O M E N T O D E L A I N V E S T I G A C I Ó N E N C I E N C I A S , H U M A N I D A D E S , T E C N O L O G Í A S E I N N O V A C I Ó N
+#### CAPÍTULO III BIS · FOMENTO DE LA INVESTIGACIÓN EN CIENCIAS, HUMANIDADES, T E C N O L O G Í A S E I N N O V A C I Ó N
 
 *Capítulo adicionado y publicado en la GOCDMX el 02 de junio de 2023*
 
@@ -928,7 +931,7 @@ Para el financiamiento de las actividades de investigación básica y aplicada, 
 
 *Artículo adicionado y publicado en la GOCDMX el 02 de junio de 2023*
 
-C A P Í T U L O I V D E L O S P L A N E S Y P R O G R A M A S D E E S T U D I O
+#### CAPÍTULO IV · DE LOS PLANES Y PROGRAMAS DE ESTUDIO
 
 ###### Artículo 59.
 
@@ -988,7 +991,7 @@ En la elaboración de planes y programas de estudio que le correspondan, la Secr
 
 La Secretaría promoverá la innovación pedagógica y didáctica para la mejora continua de los procesos de enseñanza y aprendizaje en las instituciones educativas de la Ciudad, para lo cual podrá suscribir convenios con instituciones y centros especializados en la materia.
 
-C A P Í T U L O V D E L O S P L A N T E L E S E D U C A T I V O S
+#### CAPÍTULO V · DE LOS PLANTELES EDUCATIVOS
 
 ###### Artículo 68.
 
@@ -1016,7 +1019,7 @@ En caso de daños ocasionados por emergencias o desastres, se considerará prior
 
 En aquellos planteles educativos situados en áreas de la Ciudad con abasto hidráulico insuficiente se promoverá, en coordinación con el Sistemas de Aguas de la Ciudad de México, la instalación para el aprovechamiento de aguas pluviales.
 
-C A P Í T U L O V I D E L A E D U C A C I Ó N I M P A R T I D A P O R P A R T I C U L A R E S
+#### CAPÍTULO VI · DE LA EDUCACIÓN IMPARTIDA POR PARTICULARES
 
 ###### Artículo 74.
 
@@ -1100,7 +1103,7 @@ Los particulares que presten servicios por los que impartan estudios sin reconoc
 
 Para impartir educación virtual o a distancia por cualquier medio de comunicación, que no requiera autorización o no sea susceptible de reconocimiento de validez oficial de estudios, los prestadores de este servicio deberán cumplir con los requisitos establecidos por la Secretaría, así como con las leyes y reglamentos relativos al medio de comunicación que utilicen.
 
-C A P Í T U L O V I I D E L A E Q U I D A D E D U C A T I V A
+#### CAPÍTULO VII · DE LA EQUIDAD EDUCATIVA
 
 ###### Artículo 84.
 
@@ -1142,7 +1145,7 @@ X. Crear bibliotecas en los centros educativos, en las colonias y barrios, dotá
 
 XI. Promover cursos en materia de derechos humanos, igualdad y no discriminación en la educación, así como la eliminación de todo tipo de estereotipos, prejuicios, detrimentos y estigmas de los grupos de atención prioritaria.
 
-C A P Í T U L O V I I I D E L O S P R O G R A M A S S O C I A L E S C O N E N F O Q U E E D U C A T I V O
+#### CAPÍTULO VIII · DE LOS PROGRAMAS SOCIALES CON ENFOQUE EDUCATIVO
 
 ###### Artículo 87.
 
@@ -1212,7 +1215,7 @@ La ejecución y aplicación de los programas sociales será de acuerdo con las r
 
 C A P Í T U L O I X
 
-D E L A E V A L U A C I Ó N D E L S I S T E M A E D U C A T I V O D E L A C I U D A D D E M É X I C O
+DE LA EVALUACIÓN DEL SISTEMA EDUCATIVO DE LA CIUDAD DE MÉXICO
 
 ###### Artículo 93.
 
@@ -1294,7 +1297,7 @@ La evaluación diagnóstica de las maestras y los maestros adscritos a las insti
 
 Los procesos de evaluación del personal docente y de apoyo a la docencia, para efectos de ingreso, promoción, reconocimiento y formación continua, en las instituciones educativas dependientes del Gobierno de la Ciudad, se llevará a cabo conforme a las disposiciones reglamentarias y los lineamientos que para tal efecto expida la Secretaría.
 
-C A P Í T U L O X D E L A V A L I D E Z Y L A C E R T I F I C A C I Ó N D E E S T U D I O S
+C A P Í T U L O X DE LA VALIDEZ Y LA CERTIFICACIÓN DE ESTUDIOS
 
 ###### Artículo 103.
 
@@ -1316,9 +1319,9 @@ Las personas que hayan cursado sus estudios en el extranjero podrán obtener la 
 
 C A P Í T U L O X I
 
-D E L O S D E R E C H O S Y O B L I G A C I O N E S D E L A S P E R S O N A S Q U E P A R T I C I P A N E N E L P R O C E S O E D U C A T I V O
+DE LOS DERECHOS Y OBLIGACIONES DE LAS PERSONAS QUE PARTICIPAN EN EL PROCESO EDUCATIVO
 
-S e c c i ó n P r i m e r a D e r e c h o s y o b l i g a c i o n e s d e q u i e n e s e j e r c e n l a p a t r i a p o t e s t a d , t u t e l a o g u a r d a y c u s t o d i a
+##### Sección Primera · Derechos y obligaciones de quienes ejercen la patria potestad, tutela o guarda y custodia
 
 ###### Artículo 106.
 
@@ -1366,7 +1369,7 @@ VII. Sujetarse a las disposiciones del reglamento escolar y, en su caso, a las m
 
 VIII. Colaborar en actividades que sean de su competencia, con los planteles educativos en los que estén inscritos sus hijas, hijos o pupilos.
 
-S e c c i ó n S e g u n d a D e r e c h o s y O b l i g a c i o n e s d e l o s E d u c a n d o s
+##### Sección Segunda · Derechos y Obligaciones de los Educandos
 
 ###### Artículo 109.
 
@@ -1432,7 +1435,7 @@ XXIV. Los demás que sean reconocidos en la Constitución Local, la Ley de Atenc
 
 Es deber de los educandos cumplir con las normas de las instituciones educativas en las que están inscritos.
 
-S e c c i ó n T e r c e r a D e r e c h o s y O b l i g a c i o n e s d e l P e r s o n a l D o c e n t e
+##### Sección Tercera · Derechos y Obligaciones del Personal Docente
 
 ###### Artículo 113.
 
@@ -1456,7 +1459,7 @@ El personal que ejerce la docencia, así como el personal que labora en los plan
 
 *Artículo reformado y publicado en la GOCDMX el 15 de junio de 2022*
 
-C A P Í T U L O X I I D E L C A L E N D A R I O E S C O L A R
+#### CAPÍTULO XII · DEL CALENDARIO ESCOLAR
 
 ###### Artículo 118.
 
@@ -1472,9 +1475,7 @@ En caso de suspensión de labores escolares, obligada por contingencias sociales
 
 La suspensión extraordinaria de las actividades escolares sólo podrá ser autorizada por la autoridad escolar competente.
 
-C A P Í T U L O X I I I
-
-D E L A P A R T I C I P A C I Ó N D E L O S A C T O R E S S O C I A L E S E N E L S I S T E M A E D U C A T I V O D E L A C I U D A D D E M É X I C O
+#### CAPÍTULO XIII · DE LA PARTICIPACIÓN DE LOS ACTORES SOCIALES EN EL SISTEMA EDUCATIVO DE LA CIUDAD DE MÉXICO
 
 ###### Artículo 121.
 
@@ -1534,7 +1535,7 @@ En la Ciudad se podrá instalar y operar un consejo local de participación esco
 
 Este consejo podrá promover y apoyar actividades extraescolares de carácter cultural, cívico, deportivo y de bienestar social; coadyuvar en actividades de protección civil y emergencia escolar; conocer las demandas y necesidades que emanen de los consejos escolares y los de las Alcaldías, gestionar ante las instancias competentes su resolución y apoyo, así como colaborar en actividades que influyan en la excelencia y la cobertura de la educación.
 
-C A P Í T U L O X I V D E L F I N A N C I A M I E N T O A L A E D U C A C I Ó N
+#### CAPÍTULO XIV · DEL FINANCIAMIENTO A LA EDUCACIÓN
 
 ###### Artículo 125.
 
@@ -1562,7 +1563,7 @@ La Secretaría se sujetará a la normatividad federal y local en materia de tran
 
 C A P Í T U L O X V
 
-D E L A S I N F R A C C I O N E S Y S A N C I O N E S D E L O S P R E S T A D O R E S D E S E R V I C I O S E D U C A T I V O S
+DE LAS INFRACCIONES Y SANCIONES DE LOS PRESTADORES DE SERVICIOS EDUCATIVOS
 
 ###### Artículo 129.
 
@@ -1646,7 +1647,7 @@ La autoridad que dicte la resolución adoptará las medidas necesarias para evit
 
 En el caso del retiro de autorizaciones, cuando la revocación se dicte durante un ejercicio lectivo, la institución podrá seguir funcionando, a juicio y bajo la vigilancia de la autoridad, hasta que aquel concluya.
 
-C A P Í T U L O X V I D E L R E C U R S O D E I N C O N F O R M I D A D
+#### CAPÍTULO XVI · DEL RECURSO DE INCONFORMIDAD
 
 ###### Artículo 133.
 
@@ -1690,7 +1691,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintisiete día
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los cuatro días del mes de junio del año dos mil veintiuno.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.- LA SECRETARIA DE CULTURA, VANNESA BOHÓRQUEZ LÓPEZ.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUIZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LAURA ITA ANDEHUI RUIZ MONDRAGÓN.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA LA FRACCIÓN X BIS AL ARTÍCULO 7, DE LA LEY DE EDUCACIÓN DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 06 DE ABRIL DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA LA FRACCIÓN X BIS AL ARTÍCULO 7, DE LA LEY DE EDUCACIÓN DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 06 DE ABRIL DE 2022.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1706,7 +1707,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintidós días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los cinco días del mes abril del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUIZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA EL ARTÍCULO 206 DEL CÓDIGO PENAL PARA EL DISTRITO FEDERAL. SE REFORMA EL ARTICULO 12 DE LA LEY PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN DE LA CIUDAD DE MÉXICO. SE MODIFICA LA FRACCIÓN I DEL ARTÍCULO 26 DE LA LEY DE CULTURA CÍVICA DE LA CIUDAD DE MÉXICO. SE MODIFICA EL PRIMER PÁRRAFO DEL ARTÍCULO 10, 65 Y 66 PÁRRAFO PRIMERO Y SE ADICIONA LA FRACCIÓN VIII BIS, AL APARTADO A, DEL ARTÍCULO 10, TODOS DE LA LEY DE ESTABLECIMIENTOS MERCANTILES PARA LA CIUDAD DE MÉXICO. SE MODIFICA EL PÁRRAFO PRIMERO DEL ARTÍCULO 7 Y SE LE ADICIONA LA FRACCIÓN I BIS AL ARTÍCULO 49, TODOS DE LA LEY DE RESPONSABILIDADES ADMINISTRATIVAS DE LA CIUDAD DE MÉXICO. SE MODIFICA EL PRIMER PÁRRAFO Y SE ADICIONA LA FRACCIÓN III BIS, AMBAS AL ARTÍCULO 5 DE LA LEY DE PROTECCIÓN Y FOMENTO AL EMPLEO DEL DISTRITO FEDERAL. Y SE ADICIONA LA FRACCIÓN XXXVIII BIS AL ARTÍCULO 9, LA FRACCIÓN VII AL ARTÍCULO 77, LA FRACCIÓN XI AL ARTÍCULO 86, LA FRACCIÓN XIX AL ARTÍCULO 129, Y SE MODIFICAN LAS FRACCIONES V Y VI DEL ARTÍCULO 77, LAS FRACCIONES IX Y X DEL ARTÍCULO 86, EL ARTÍCULO 117, LAS FRACCIONES XVII Y XVIII DEL ARTÍCULO 129, TODOS DE LA LEY DE EDUCACIÓN DE LA CIUDAD DE MÉXICO EL 15 DE JUNIO DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA EL ARTÍCULO 206 DEL CÓDIGO PENAL PARA EL DISTRITO FEDERAL. SE REFORMA EL ARTICULO 12 DE LA LEY PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN DE LA CIUDAD DE MÉXICO. SE MODIFICA LA FRACCIÓN I DEL ARTÍCULO 26 DE LA LEY DE CULTURA CÍVICA DE LA CIUDAD DE MÉXICO. SE MODIFICA EL PRIMER PÁRRAFO DEL ARTÍCULO 10, 65 Y 66 PÁRRAFO PRIMERO Y SE ADICIONA LA FRACCIÓN VIII BIS, AL APARTADO A, DEL ARTÍCULO 10, TODOS DE LA LEY DE ESTABLECIMIENTOS MERCANTILES PARA LA CIUDAD DE MÉXICO. SE MODIFICA EL PÁRRAFO PRIMERO DEL ARTÍCULO 7 Y SE LE ADICIONA LA FRACCIÓN I BIS AL ARTÍCULO 49, TODOS DE LA LEY DE RESPONSABILIDADES ADMINISTRATIVAS DE LA CIUDAD DE MÉXICO. SE MODIFICA EL PRIMER PÁRRAFO Y SE ADICIONA LA FRACCIÓN III BIS, AMBAS AL ARTÍCULO 5 DE LA LEY DE PROTECCIÓN Y FOMENTO AL EMPLEO DEL DISTRITO FEDERAL. Y SE ADICIONA LA FRACCIÓN XXXVIII BIS AL ARTÍCULO 9, LA FRACCIÓN VII AL ARTÍCULO 77, LA FRACCIÓN XI AL ARTÍCULO 86, LA FRACCIÓN XIX AL ARTÍCULO 129, Y SE MODIFICAN LAS FRACCIONES V Y VI DEL ARTÍCULO 77, LAS FRACCIONES IX Y X DEL ARTÍCULO 86, EL ARTÍCULO 117, LAS FRACCIONES XVII Y XVIII DEL ARTÍCULO 129, TODOS DE LA LEY DE EDUCACIÓN DE LA CIUDAD DE MÉXICO EL 15 DE JUNIO DE 2022.**
 
 Primero. - Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1716,7 +1717,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los nueve días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los catorce días del mes de junio del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- LA SECRETARIA DE CULTURA, CLAUDIA STELLA CURIEL DE ICAZA.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUIZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, CARLOS ALBERTO ULLOA PÉREZ.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID GÓMEZ SARACÍBAR.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, JESÚS ANTONIO ESTEVA MEDINA.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LAURA ITA ANDEHUI RUIZ MONDRAGÓN.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO, JOSÉ LUIS RODRÍGUEZ DÍAZ DE LEÓN.- FIRMA.- LA SECRETARIA DE TURISMO, REBECA OLIVIA SÁNCHEZ SANDÍN.- FIRMA.- EL CONSEJERO JURÍDICO, NÉSTOR VARGAS SOLANO.- FIRMA.-.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LAS FRACCIONES XXII Y XIII DEL ARTÍCULO 2; EL ARTÍCULO 3; LAS FRACCIONES IX, XI Y XIII DEL ARTÍCULO 10; LAS FRACCIONES I, III Y IV DEL ARTÍCULO 15; LAS FRACCIONES II Y IV DEL ARTÍCULO 21; EL ARTÍCULO 23; EL PÁRRAFO PRIMERO Y LA FRACCIÓN I DEL ARTÍCULO 26; EL PÁRRAFO PRIMERO Y LA FRACCIÓN I DEL ARTÍCULO 27; EL ARTÍCULO 49; EL ARTÍCULO 50; LAS FRACCIONES III Y IV DEL ARTÍCULO 54; EL PÁRRAFO PRIMERO DEL ARTÍCULO 57; LA FRACCIÓN III DEL ARTÍCULO 77; EL PÁRRAFO PRIMERO Y LAS FRACCIONES I Y IV DEL ARTÍCULO 89; LA FRACCIONES IV Y V DEL ARTÍCULO 95; Y EL PÁRRAFO PRIMERO DEL ARTÍCULO 126. SE ADICIONA LAS FRACCIONES IV BIS, IV TER, IX BIS Y XXIV AL ARTÍCULO 2; UN PÁRRAFO SEGUNDO RECORRIENDO EL SUBSECUENTE AL ARTÍCULO 4; LOS ARTÍCULOS 6 BIS; 24 BIS; 29 BIS; 29 TER; 29 QUÁTER; 49 BIS; 49 TER; LAS FRACCIONES I BIS Y V AL ARTÍCULO 54; UNA FRACCIÓN IV AL ARTÍCULO 57; EL CAPÍTULO III BIS Y SU DENOMINACIÓN CON LOS ARTÍCULOS 58 BIS, 58 TER, 58 QUÁTER, 58 QUINQUIES, 58 SEXIES, 58 SEPTIES, 58 OCTIES, 58 NONIES, 58 DECIES Y 58 UNDECIES; UN PÁRRAFO SEGUNDO A LA FRACCIÓN III DEL ARTÍCULO 77; Y UNA FRACCIÓN VI AL ARTÍCULO 95. SE DEROGA LA FRACCIÓN III DEL ARTÍCULO 21; LAS FRACCIONES II Y III, ASÍ COMO LOS PÁRRAFOS SEGUNDO, TERCERO Y CUARTO DEL ARTÍCULO 89; EL ARTÍCULO 91; Y EL PÁRRAFO SEGUNDO DEL ARTÍCULO 126; TODOS DE LA LEY DE EDUCACIÓN DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÈXICO EL 02 DE JUNIO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LAS FRACCIONES XXII Y XIII DEL ARTÍCULO 2; EL ARTÍCULO 3; LAS FRACCIONES IX, XI Y XIII DEL ARTÍCULO 10; LAS FRACCIONES I, III Y IV DEL ARTÍCULO 15; LAS FRACCIONES II Y IV DEL ARTÍCULO 21; EL ARTÍCULO 23; EL PÁRRAFO PRIMERO Y LA FRACCIÓN I DEL ARTÍCULO 26; EL PÁRRAFO PRIMERO Y LA FRACCIÓN I DEL ARTÍCULO 27; EL ARTÍCULO 49; EL ARTÍCULO 50; LAS FRACCIONES III Y IV DEL ARTÍCULO 54; EL PÁRRAFO PRIMERO DEL ARTÍCULO 57; LA FRACCIÓN III DEL ARTÍCULO 77; EL PÁRRAFO PRIMERO Y LAS FRACCIONES I Y IV DEL ARTÍCULO 89; LA FRACCIONES IV Y V DEL ARTÍCULO 95; Y EL PÁRRAFO PRIMERO DEL ARTÍCULO 126. SE ADICIONA LAS FRACCIONES IV BIS, IV TER, IX BIS Y XXIV AL ARTÍCULO 2; UN PÁRRAFO SEGUNDO RECORRIENDO EL SUBSECUENTE AL ARTÍCULO 4; LOS ARTÍCULOS 6 BIS; 24 BIS; 29 BIS; 29 TER; 29 QUÁTER; 49 BIS; 49 TER; LAS FRACCIONES I BIS Y V AL ARTÍCULO 54; UNA FRACCIÓN IV AL ARTÍCULO 57; EL CAPÍTULO III BIS Y SU DENOMINACIÓN CON LOS ARTÍCULOS 58 BIS, 58 TER, 58 QUÁTER, 58 QUINQUIES, 58 SEXIES, 58 SEPTIES, 58 OCTIES, 58 NONIES, 58 DECIES Y 58 UNDECIES; UN PÁRRAFO SEGUNDO A LA FRACCIÓN III DEL ARTÍCULO 77; Y UNA FRACCIÓN VI AL ARTÍCULO 95. SE DEROGA LA FRACCIÓN III DEL ARTÍCULO 21; LAS FRACCIONES II Y III, ASÍ COMO LOS PÁRRAFOS SEGUNDO, TERCERO Y CUARTO DEL ARTÍCULO 89; EL ARTÍCULO 91; Y EL PÁRRAFO SEGUNDO DEL ARTÍCULO 126; TODOS DE LA LEY DE EDUCACIÓN DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÈXICO EL 02 DE JUNIO DE 2023.**
 
 PRIMERO. Remítase a la persona Titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1734,7 +1735,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veinticinco día
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, al primer día del mes de junio del año dos mil veintitrés.-LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- LA SECRETARIA DE CULTURA, CLAUDIA STELLA CURIEL DE ICAZA.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, JESÚS OFELIA ANGULO GUERRERO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID AURORA GÓMEZ SARACÍBAR.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO, JOSÉ LUIS RODRÍGUEZ DÍAZ DE LEÓN.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN IX DEL ARTÍCULO 9; LA FRACCIÓN V DEL ARTÍCULO 47; Y LA FRACCIÓN I DEL ARTÍCULO 52; Y SE ADICIONA UNA FRACCIÓN V AL ARTÍCULO 56; DE LA LEY DE EDUCACIÓN DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE AGOSTO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN IX DEL ARTÍCULO 9; LA FRACCIÓN V DEL ARTÍCULO 47; Y LA FRACCIÓN I DEL ARTÍCULO 52; Y SE ADICIONA UNA FRACCIÓN V AL ARTÍCULO 56; DE LA LEY DE EDUCACIÓN DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE AGOSTO DE 2023.**
 
 PRIMERO. Remítase a la persona Titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1744,7 +1745,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintiún días 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, base III, de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a), de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3 fracciones XVII y XVIII, 7, párrafo primero, 10, fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los 3 días del mes de agosto del año dos mil veintitrés. EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MTRO. MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUIZ SUÁREZ.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, JESÚS OFELIA ANGULO GUERRERO.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID AURORA GÓMEZ SARACÍBAR.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN XXIII DEL ARTÍCULO 7; EL PRIMER PÁRRAFO DEL ARTÍCULO 15; LA FRACCIÓN VI DEL ARTÍCULO 47; Y EL ARTÍCULO 63; DE LA LEY DE EDUCACIÓN DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE AGOSTO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN XXIII DEL ARTÍCULO 7; EL PRIMER PÁRRAFO DEL ARTÍCULO 15; LA FRACCIÓN VI DEL ARTÍCULO 47; Y EL ARTÍCULO 63; DE LA LEY DE EDUCACIÓN DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE AGOSTO DE 2023.**
 
 PRIMERO. Remítase a la persona Titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1754,7 +1755,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintiún días 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, base III, de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a), de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3 fracciones XVII y XVIII, 7, párrafo primero, 10, fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los 3 días del mes de agosto del año dos mil veintitrés. EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MTRO. MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUIZ SUÁREZ.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, JESÚS OFELIA ANGULO GUERRERO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LAS FRACCIONES XXXII Y XXXVIII BIS, Y SE ADICIONA LA FRACCIÓN XXXVIII TER AL ARTÍCULO 9 DE LA LEY DE EDUCACIÓN DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE AGOSTO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LAS FRACCIONES XXXII Y XXXVIII BIS, Y SE ADICIONA LA FRACCIÓN XXXVIII TER AL ARTÍCULO 9 DE LA LEY DE EDUCACIÓN DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE AGOSTO DE 2023.**
 
 PRIMERO. Remítase a la persona Titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

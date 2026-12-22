@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2011-06-17'
 superseded_by: Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes
 audit_note: Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes (DOF 2016-06-16) abrogó las leyes locales de esta materia. Puede seguir rigiendo asuntos anteriores.
 ---
@@ -1536,7 +1537,7 @@ IV.- Evasión de presos, previsto en el artículo 173;
 
 *Fracción reformada el 17/jun/2011*
 
-V.- Ataque a los medios de transporte, previsto en los artículos 191 y
+V.- Ataque a los medios de transporte, previsto en los artículos 191 y 192;
 
 VI.- Corrupción y pornografía de menores e incapaces o personas que no pudieren resistir, cuando se encuentren en los supuestos previstos por los artículos 217, 220 y 229 Ter;
 
@@ -1936,6 +1937,8 @@ IV.- El Juez encargado de la etapa de Ejecución, una vez recibido el Plan Indiv
 
 V.- La inobservancia de estas obligaciones por parte de los servidores públicos competentes, será comunicada por el Juez al superior administrativo correspondiente, sin perjuicio de las sanciones administrativas a las que se haga acreedor;
 
+*Artículo reformado el 04/feb/2011*
+
 *Fracción reformada el 17/jun/2011*
 
 *Fracción reformada el 17/jun/2011*
@@ -2109,6 +2112,8 @@ El Consejo General Técnico Interdisciplinario celebrará sesiones ordinarias po
 ###### ARTÍCULO 214 Ter.
 
 El Consejo General Técnico Interdisciplinario, estará integrado por especialistas en las siguientes áreas:
+
+*Artículo reformado el 04/feb/2011*
 
 *Denominación reformada el 04/feb/2011 y el 17/jun/2011*
 
@@ -2471,6 +2476,10 @@ Durante el periodo de estudio y diagnóstico, el Consejo Técnico Interdisciplin
 ###### ARTÍCULO 239.
 
 El tratamiento preliberacional es un periodo del régimen progresivo técnico, que podrá concederse al interno, después de cumplir una parte de la medida que le fue impuesta, consistente en su sujeción a un tratamiento asistencial y terapéutico y a un método gradual de aplicación de las medidas que se consideren más adecuadas para
+
+*Artículo reformado el 04/feb/2011*
+
+*Artículo reformado el 04/feb/2011*
 
 *Párrafo reformado el 17/jun/2011*
 
@@ -2950,6 +2959,8 @@ II.- La Secretaría de Seguridad Pública, a través del área competente, será
 
 III.-Una vez que se dé entrada al recurso, se asentará en el acuerdo de
 
+*Artículo reformado el 04/feb/2011*
+
 *Párrafo reformado el 17/jun/2011*
 
 *Fracción reformada el 17/jun/2011*
@@ -3076,7 +3087,7 @@ Artículo noveno. Las erogaciones que deriven de la aplicación de este ordenami
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por virtud del cual reforma y adiciona diversas disposiciones del Código de Justicia para Adolescentes del Estado Libre y Soberano de Puebla, publicado en el periódico oficial el día miércoles 25 de marzo de 2009, número 10 quinta sección, Tomo CDVII)
+**(Del DECRETO del Honorable Congreso del Estado, por virtud del cual reforma y adiciona diversas disposiciones del Código de Justicia para Adolescentes del Estado Libre y Soberano de Puebla, publicado en el periódico oficial el día miércoles 25 de marzo de 2009, número 10 quinta sección, Tomo CDVII)**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

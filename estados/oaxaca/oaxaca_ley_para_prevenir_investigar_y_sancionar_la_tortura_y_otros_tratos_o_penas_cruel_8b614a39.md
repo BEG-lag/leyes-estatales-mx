@@ -4,15 +4,13 @@ slug: oaxaca_ley_para_prevenir_investigar_y_sancionar_la_tortura_y_otros_tratos_
 kind: ley
 jurisdiction: Oaxaca
 last_reform: '2018-04-05'
-articles: 84
+articles: 85
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_prevenir_investigar_sancionar_tortura_otros_tratos_o_penas_crueles_inhumanos_degrad_edo_Oax_(Txt_orig_dto_1330_aprob_LXIII_legis_20_dic_2017_PO_Extra_5_abril_2018).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2018-04-05'
 ---
 
 # Ley para Prevenir, Investigar y Sancionar la Tortura y otros Tratos o Penas Crueles, Inhumanos o Degradantes del Estado de Oaxaca
@@ -725,7 +723,11 @@ XI. Las demás que dispongan esta y otras leyes.
 
 ###### Artículo 82.
 
-Las víctimas del delito de tortura, tienen derecho a ser reparadas integralmente conforme a las medidas de restitución, rehabilitación, compensación, satisfacción y medidas de no repetición, en sus dimensiones individual, colectiva, material, moral y simbólica, en términos de la Ley General de Víctimas y de la Ley de Atención a Víctimas del Estado de Oaxaca. Artículo 83. El Estado de Oaxaca, en el ámbito de su respectiva competencia atribuciones, es responsable de asegurar la reparación del daño a la víctima del delito de tortura, cuando sean responsables sus Servidores Públicos o particulares bajo la instigación, autorización o consentimiento de éstos.
+Las víctimas del delito de tortura, tienen derecho a ser reparadas integralmente conforme a las medidas de restitución, rehabilitación, compensación, satisfacción y medidas de no repetición, en sus dimensiones individual, colectiva, material, moral y simbólica, en términos de la Ley General de Víctimas y de la Ley de Atención a Víctimas del Estado de Oaxaca.
+
+###### Artículo 83.
+
+El Estado de Oaxaca, en el ámbito de su respectiva competencia atribuciones, es responsable de asegurar la reparación del daño a la víctima del delito de tortura, cuando sean responsables sus Servidores Públicos o particulares bajo la instigación, autorización o consentimiento de éstos.
 
 En caso de no contar con disponibilidad de recursos, podrá solicitar a la Federación el pago de manera subsidiaria en términos del artículo 94 de la Ley General para Prevenir, Investigar y Sancionar la Tortura y Otros Tratos o Penas Crueles, Inhumanos o Degradantes.
 

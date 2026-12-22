@@ -8,8 +8,9 @@ articles: 223
 source: http://congresomich.gob.mx/file/LEY-DE-RESPONSABILIDADES-ADMINISTRATIVAS-13-MAYO-2021.pdf
 publisher: H. Congreso del Estado de Michoacán
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2021-05-13'
 ---
 
 # Ley de Responsabilidades Administrativas para el Estado de Michoacán de Ocampo

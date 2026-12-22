@@ -6,10 +6,12 @@ jurisdiction: Sonora
 last_reform: '2019-06-13'
 articles: 16
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/07/BJdZ5cTvKuXGfqEXYVv8itlme30e1N1w.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2019-06-13'
 ---
 
 # Decreto que crea el Instituto Sonorense para la Atención de los Adultos Mayores
@@ -214,7 +216,7 @@ A P E N D I C E
 
 Decreto 28; B.O No. 47 sección II, de fecha 13 de junio de 2019.
 
-I N D I C E
+INDICE
 
 DECRETO QUE CREA EL INSTITUTO SONORENSE PARA LA ATENCIÓN DE LOS ADULTOS MAYORES 7
 
@@ -234,4 +236,4 @@ CAPÍTULO IV 11
 
 DE LA INTEGRACIÓN Y FUNCIONAMIENTO DEL PATRONATO. 11
 
-T R A N S I T O R I O S 11
+TRANSITORIOS 11

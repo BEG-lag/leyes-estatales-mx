@@ -8,8 +8,15 @@ articles: 99
 source: https://congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa116.docx
 publisher: H. Congreso del Estado de Coahuila de Zaragoza
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2026-12-15'
+  gazette: Periódico Oficial del Estado de Coahuila
+  decree: '543'
+  in_force: '2026-12-16'
+  articles:
+  - '10'
 ---
 
 # Ley de Prevención, Asistencia y Atención de la Violencia Familiar

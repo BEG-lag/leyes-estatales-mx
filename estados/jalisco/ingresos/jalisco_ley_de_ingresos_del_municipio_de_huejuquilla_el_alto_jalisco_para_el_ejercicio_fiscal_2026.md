@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-20'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Huejuquilla el Alto, Jalisco para el ejercicio fiscal 2026
@@ -278,29 +280,29 @@ Quedan comprendidos dentro de estos incentivos fiscales, las personas físicas o
 
 ###### Artículo 13.
 
-Para la aplicación de los incentivos señalados en el artículo que antecede, no se considerará que existe el inicio o ampliación de actividades o una nueva inversión de personas físicas o jurídicas, si ésta estuviere ya constituida antes del año 2026, por el solo hecho de que cambie su nombre, denominación o razón social, y en el caso de los establecimientos que con anterioridad a la entrada en vigor de esta ley, ya se encontraban operando y sean adquiridos por un tercero que solicite en su beneficio la aplicación de esta disposición, o en tratándose de las personas jurídicas que resulten de la fusión o escisión de otras personas jurídicas ya constituidas. |
+Para la aplicación de los incentivos señalados en el artículo que antecede, no se considerará que existe el inicio o ampliación de actividades o una nueva inversión de personas físicas o jurídicas, si ésta estuviere ya constituida antes del año 2026, por el solo hecho de que cambie su nombre, denominación o razón social, y en el caso de los establecimientos que con anterioridad a la entrada en vigor de esta ley, ya se encontraban operando y sean adquiridos por un tercero que solicite en su beneficio la aplicación de esta disposición, o en tratándose de las personas jurídicas que resulten de la fusión o escisión de otras personas jurídicas ya constituidas.
 
 ###### Artículo 14.
 
-En los casos en que se compruebe que las personas físicas o jurídicas que hayan sido beneficiadas por estos incentivos fiscales no hubiesen cumplido con los presupuestos de creación de las nuevas fuentes de empleos directas correspondientes al esquema de incentivos fiscales que promovieron, que es irregular la constitución del derecho de superficie o el arrendamiento de inmuebles, deberán enterar al ayuntamiento, por medio de la hacienda municipal las cantidades que conforme a la Ley de Ingresos del municipio debieron haber pagado por los conceptos de impuestos y derechos causados originalmente, además de los accesorios que procedan conforme a la ley. |
+En los casos en que se compruebe que las personas físicas o jurídicas que hayan sido beneficiadas por estos incentivos fiscales no hubiesen cumplido con los presupuestos de creación de las nuevas fuentes de empleos directas correspondientes al esquema de incentivos fiscales que promovieron, que es irregular la constitución del derecho de superficie o el arrendamiento de inmuebles, deberán enterar al ayuntamiento, por medio de la hacienda municipal las cantidades que conforme a la Ley de Ingresos del municipio debieron haber pagado por los conceptos de impuestos y derechos causados originalmente, además de los accesorios que procedan conforme a la ley.
 
 ###### Artículo 15.
 
-Las liquidaciones en efectivo de obligaciones y créditos fiscales, cuyo importe comprenda fracciones de la unidad monetaria, que no sean múltiplos de cinco centavos, se harán ajustando el monto del pago, al múltiplo de cinco centavos, más próximo a dicho importe. |
+Las liquidaciones en efectivo de obligaciones y créditos fiscales, cuyo importe comprenda fracciones de la unidad monetaria, que no sean múltiplos de cinco centavos, se harán ajustando el monto del pago, al múltiplo de cinco centavos, más próximo a dicho importe.
 
 ###### Artículo 16.
 
-En todo lo no previsto por la presente ley, para su interpretación, se estará a lo dispuesto por las Leyes de Hacienda Municipal y las disposiciones legales federales y estatales en materia fiscal. De manera supletoria se estará a lo que señala el Código de Procedimientos Civiles del Estado de Jalisco, el Código Civil del Estado de Jalisco, el Código Penal del Estado de Jalisco y el Código de Comercio, cuando su aplicación no sea contraria a la naturaleza propia del Derecho Fiscal y la Jurisprudencia. |
+En todo lo no previsto por la presente ley, para su interpretación, se estará a lo dispuesto por las Leyes de Hacienda Municipal y las disposiciones legales federales y estatales en materia fiscal. De manera supletoria se estará a lo que señala el Código de Procedimientos Civiles del Estado de Jalisco, el Código Civil del Estado de Jalisco, el Código Penal del Estado de Jalisco y el Código de Comercio, cuando su aplicación no sea contraria a la naturaleza propia del Derecho Fiscal y la Jurisprudencia.
 
 ###### Artículo 17.
 
-El municipio percibirá ingresos por los impuestos, contribuciones de mejora, derechos, productos y aprovechamientos no comprendidos en las fracciones de la Ley de Ingresos causados en ejercicios fiscales anteriores pendientes de liquidación de pago. |
+El municipio percibirá ingresos por los impuestos, contribuciones de mejora, derechos, productos y aprovechamientos no comprendidos en las fracciones de la Ley de Ingresos causados en ejercicios fiscales anteriores pendientes de liquidación de pago.
 
 ### TÍTULO SEGUNDO · IMPUESTOS CAPÍTULO PRIMERO IMPUESTOS SOBRE EL PATRIMONIO SECCIÓN PRIMERA Del Impuesto Predial |
 
 ###### Artículo 18.
 
-Este impuesto se causará y pagará de conformidad con las bases, tasas, cuotas y tarifas a que se refiere este capítulo: |
+Este impuesto se causará y pagará de conformidad con las bases, tasas, cuotas y tarifas a que se refiere este capítulo:
 
 Tasa bimestral al millar |
 
@@ -352,7 +354,7 @@ A las cantidades determinadas mediante la aplicación de las tasas señaladas en
 
 ###### Artículo 19.
 
-A los contribuyentes que se encuentren comprendidos en las fracciones siguientes y dentro de los supuestos que se indican en los incisos d), de la fracción II; f) y g), de la fracción III, del artículo 18, de esta ley se les otorgarán con efectos a partir del bimestre en que sean entregados los documentos completos que acrediten el derecho a los siguientes beneficios: |
+A los contribuyentes que se encuentren comprendidos en las fracciones siguientes y dentro de los supuestos que se indican en los incisos d), de la fracción II; f) y g), de la fracción III, del artículo 18, de esta ley se les otorgarán con efectos a partir del bimestre en que sean entregados los documentos completos que acrediten el derecho a los siguientes beneficios:
 
 I. A las instituciones privadas de asistencia o de beneficencia social constituidas y autorizadas de conformidad con las leyes de la materia, así como las sociedades o asociaciones civiles que tengan como actividades las que se señalan en los siguientes incisos, se les otorgará una reducción del 50% en el pago del impuesto predial, sobre los primeros \$415,000.00 de valor fiscal, respecto de los predios que sean propietarios: |
 
@@ -378,7 +380,7 @@ II. A los contribuyentes que acrediten ser propietarios de uno o varios bienes i
 
 ###### Artículo 20.
 
-A los contribuyentes de este impuesto, que efectúen el pago correspondiente al año 2026, en una sola exhibición se les concederán los siguientes beneficios: |
+A los contribuyentes de este impuesto, que efectúen el pago correspondiente al año 2026, en una sola exhibición se les concederán los siguientes beneficios:
 
 a) Si efectúan el pago durante los meses de enero y febrero del año 2026, se les concederá una reducción del 10% |
 
@@ -388,7 +390,7 @@ A los contribuyentes que efectúen su pago en los términos del inciso anterior 
 
 ###### Artículo 21.
 
-A los contribuyentes que acrediten tener la calidad de personas pensionadas, jubiladas, con discapacidad, viudas o que tengan 60 años o más, serán beneficiados con una reducción del 50% del impuesto a pagar sobre los primeros \$441,000.00 del valor fiscal, respecto de la casa que habitan y de la que comprueben ser propietarios. Podrán efectuar el pago bimestralmente o en una sola exhibición, lo correspondiente al año 2026. |
+A los contribuyentes que acrediten tener la calidad de personas pensionadas, jubiladas, con discapacidad, viudas o que tengan 60 años o más, serán beneficiados con una reducción del 50% del impuesto a pagar sobre los primeros \$441,000.00 del valor fiscal, respecto de la casa que habitan y de la que comprueben ser propietarios. Podrán efectuar el pago bimestralmente o en una sola exhibición, lo correspondiente al año 2026.
 
 En todos los casos se otorgará la reducción antes citada, tratándose exclusivamente de una sola casa habitación para lo cual, los beneficiarios deberán entregar, según sea su caso la siguiente documentación: |
 
@@ -410,11 +412,11 @@ En los casos que el contribuyente del impuesto predial, acredite el derecho a m�
 
 ###### Artículo 22.
 
-En el caso de predios, que durante el presente año fiscal se actualice su valor fiscal con motivo de la transmisión de propiedad o se modifiquen sus valores por los supuestos establecidos en las fracciones IV, V, VII y IX, del artículo 66, de la Ley de Catastro Municipal del Estado de Jalisco, el impuesto a pagar será el que resulte de la aplicación de las tasas y cuotas fijas a que se refiere la presente sección. |
+En el caso de predios, que durante el presente año fiscal se actualice su valor fiscal con motivo de la transmisión de propiedad o se modifiquen sus valores por los supuestos establecidos en las fracciones IV, V, VII y IX, del artículo 66, de la Ley de Catastro Municipal del Estado de Jalisco, el impuesto a pagar será el que resulte de la aplicación de las tasas y cuotas fijas a que se refiere la presente sección.
 
 ###### Artículo 23.
 
-Tratándose de actos de transmisión de propiedad realizados en el presente ejercicio fiscal y que hubiesen pagado la anualidad completa en los términos del artículo 20 de esta ley, la liberación en el incremento del pago del impuesto predial surtirá efectos hasta el siguiente ejercicio fiscal. |
+Tratándose de actos de transmisión de propiedad realizados en el presente ejercicio fiscal y que hubiesen pagado la anualidad completa en los términos del artículo 20 de esta ley, la liberación en el incremento del pago del impuesto predial surtirá efectos hasta el siguiente ejercicio fiscal.
 
 LÍMITE INFERIOR | LÍMITE SUPERIOR | CUOTA FIJA | TASA MARGINAL SOBRE EXCEDENTE LIMITE INFERIOR
 
@@ -466,7 +468,7 @@ Del Impuesto sobre Negocios Jurídicos |
 
 ###### Artículo 24.
 
-Este impuesto se causará y pagará respecto de los actos o contratos, cuando su objeto sea la construcción, reconstrucción o ampliación de inmuebles, y de conformidad con lo previsto en el capítulo correspondiente de la Ley de Hacienda Municipal del Estado de Jalisco, aplicando la tasa del 1% |
+Este impuesto se causará y pagará respecto de los actos o contratos, cuando su objeto sea la construcción, reconstrucción o ampliación de inmuebles, y de conformidad con lo previsto en el capítulo correspondiente de la Ley de Hacienda Municipal del Estado de Jalisco, aplicando la tasa del 1%
 
 Quedan exentos de este impuesto, los actos o contratos a que se refiere la fracción VI, de artículo 131 bis, de la Ley de Hacienda Municipal del Estado de Jalisco. |
 
@@ -474,7 +476,7 @@ Quedan exentos de este impuesto, los actos o contratos a que se refiere la fracc
 
 ###### Artículo 25.
 
-Este impuesto se causará y pagará de acuerdo con las siguientes tarifas: |
+Este impuesto se causará y pagará de acuerdo con las siguientes tarifas:
 
 I. Funciones de circo, sobre el monto de los ingresos que se obtengan por la venta de boletos de entrada, el: 5% |
 
@@ -492,13 +494,13 @@ No se consideran objeto de este impuesto los ingresos que obtengan la Federació
 
 ###### Artículo 26.
 
-El municipio percibirá los impuestos extraordinarios establecidos o que se establezcan por las leyes fiscales, durante el ejercicio fiscal 2026 en la cuantía y sobre las fuentes impositivas que se determinen, y conforme al procedimiento que se señale para su recaudación. |
+El municipio percibirá los impuestos extraordinarios establecidos o que se establezcan por las leyes fiscales, durante el ejercicio fiscal 2026 en la cuantía y sobre las fuentes impositivas que se determinen, y conforme al procedimiento que se señale para su recaudación.
 
 #### CAPÍTULO IV · ACCESORIOS DE LOS IMPUESTOS |
 
 ###### Artículo 27.
 
-Los ingresos por concepto de accesorios derivados de la falta de pago de los impuestos señalados en el presente título, son los que se perciben por: |
+Los ingresos por concepto de accesorios derivados de la falta de pago de los impuestos señalados en el presente título, son los que se perciben por:
 
 I. Recargos; Los recargos se causarán conforme a lo establecido por la Ley de Hacienda Municipal del Estado de Jalisco, en vigor. |
 
@@ -514,23 +516,23 @@ VI. Otros no especificados. |
 
 ###### Artículo 28.
 
-Dichos conceptos son accesorios de los impuestos y participan de la naturaleza de éstos. |
+Dichos conceptos son accesorios de los impuestos y participan de la naturaleza de éstos.
 
 ###### Artículo 29.
 
-Multas derivadas del incumplimiento en la forma, fecha y términos, que establezcan las disposiciones fiscales, del pago de los impuestos, siempre que no esté considerada otra sanción en las demás disposiciones establecidas en la presente ley, sobre el crédito omitido, del: 30% |
+Multas derivadas del incumplimiento en la forma, fecha y términos, que establezcan las disposiciones fiscales, del pago de los impuestos, siempre que no esté considerada otra sanción en las demás disposiciones establecidas en la presente ley, sobre el crédito omitido, del: 30%
 
 ###### Artículo 30.
 
-La tasa de recargos por falta de pago oportuno de los créditos fiscales derivados de la falta de pago de los impuestos señalados en el presente título, será del 1% mensual. |
+La tasa de recargos por falta de pago oportuno de los créditos fiscales derivados de la falta de pago de los impuestos señalados en el presente título, será del 1% mensual.
 
 ###### Artículo 31.
 
-Cuando se concedan plazos para cubrir créditos fiscales derivados de la falta de pago de los impuestos señalados en el presente título, la tasa de interés será el costo porcentual promedio (C.P.P.), del mes inmediato anterior, que determine el Banco de México. |
+Cuando se concedan plazos para cubrir créditos fiscales derivados de la falta de pago de los impuestos señalados en el presente título, la tasa de interés será el costo porcentual promedio (C.P.P.), del mes inmediato anterior, que determine el Banco de México.
 
 ###### Artículo 32.
 
-Los gastos de ejecución y de embargo derivados de la falta de pago de los impuestos señalados en el presente título, se cubrirán a la hacienda municipal, conjuntamente con el crédito fiscal, conforme a las siguientes bases: |
+Los gastos de ejecución y de embargo derivados de la falta de pago de los impuestos señalados en el presente título, se cubrirán a la hacienda municipal, conjuntamente con el crédito fiscal, conforme a las siguientes bases:
 
 I. Por gastos de ejecución: |
 
@@ -648,19 +650,19 @@ VII. Arrendamiento de inmuebles, por metro cuadrado de: | \$ 4.62 |
 
 ###### Artículo 38.
 
-El importe de las rentas o de los ingresos por las concesiones de otros bienes muebles o inmuebles, propiedad del municipio de dominio público, no especificados en el artículo anterior, será fijado en los contratos respectivos, previo acuerdo del ayuntamiento, y en los términos del artículo 180 de la Ley de Hacienda Municipal del Estado de Jalisco. | |
+El importe de las rentas o de los ingresos por las concesiones de otros bienes muebles o inmuebles, propiedad del municipio de dominio público, no especificados en el artículo anterior, será fijado en los contratos respectivos, previo acuerdo del ayuntamiento, y en los términos del artículo 180 de la Ley de Hacienda Municipal del Estado de Jalisco.
 
 ###### Artículo 39.
 
-En los casos de traspaso de giros instalados en locales de propiedad municipal, el ayuntamiento se reserva la facultad de autorizar éstos, mediante acuerdo del ayuntamiento, y fijar los derechos correspondientes de conformidad con lo dispuesto por el artículo 37 de esta ley, o rescindir los convenios que, en lo particular celebren los interesados. | |
+En los casos de traspaso de giros instalados en locales de propiedad municipal, el ayuntamiento se reserva la facultad de autorizar éstos, mediante acuerdo del ayuntamiento, y fijar los derechos correspondientes de conformidad con lo dispuesto por el artículo 37 de esta ley, o rescindir los convenios que, en lo particular celebren los interesados.
 
 ###### Artículo 40.
 
-El gasto de luz y fuerza motriz de los locales arrendados, será calculado de acuerdo con el consumo visible de cada uno, y se acumulará al importe del arrendamiento. | |
+El gasto de luz y fuerza motriz de los locales arrendados, será calculado de acuerdo con el consumo visible de cada uno, y se acumulará al importe del arrendamiento.
 
 ###### Artículo 41.
 
-Las personas que hagan uso de bienes inmuebles propiedad del municipio, pagarán los derechos correspondientes conforme a la siguiente: | |
+Las personas que hagan uso de bienes inmuebles propiedad del municipio, pagarán los derechos correspondientes conforme a la siguiente:
 
 I. Excusados y baños públicos en bienes de dominio público, cada vez que se usen, excepto por niños menores de 12 años, los cuales quedan exentos: | \$ 5.89 |
 
@@ -670,13 +672,13 @@ III. Los ingresos que se obtengan de los parques y unidades deportivas municipal
 
 ###### Artículo 42.
 
-El importe de los derechos de otros bienes muebles e inmuebles del municipio de dominio púbico no especificado en el artículo anterior, será fijado en los contratos respectivos, previa aprobación por el ayuntamiento en los términos de los reglamentos municipales respectivos. | |
+El importe de los derechos de otros bienes muebles e inmuebles del municipio de dominio púbico no especificado en el artículo anterior, será fijado en los contratos respectivos, previa aprobación por el ayuntamiento en los términos de los reglamentos municipales respectivos.
 
 ##### SECCIÓN CUARTA · De los Cementerios de Dominio Público
 
 ###### Artículo 43.
 
-Las personas físicas o jurídicas que soliciten en uso a perpetuidad o uso temporal lotes en los cementerios municipales de dominio público para la construcción de fosas, pagarán los derechos correspondientes de acuerdo a las siguientes: | |
+Las personas físicas o jurídicas que soliciten en uso a perpetuidad o uso temporal lotes en los cementerios municipales de dominio público para la construcción de fosas, pagarán los derechos correspondientes de acuerdo a las siguientes:
 
 I. Lotes en uso a perpetuidad, por metro cuadrado: | \$ 211.60 |
 
@@ -896,7 +898,9 @@ XII. Licencias similares no previstos en este artículo, por metro cuadrado o fr
 
 ###### Artículo 47.
 
-En apoyo del artículo 115, fracción V, de la Constitución General de la República, las regularizaciones de predios se llevarán a cabo mediante la aplicación de las disposiciones contenidas en el Código Urbano para el Estado de Jalisco; hecho lo anterior, se autorizarán las licencias de construcciones que al efecto se soliciten. La indebida autorización de licencias para inmuebles no urbanizados, de ninguna manera implicará la regularización de los mismos.
+En apoyo del artículo 115, fracción V, de la Constitución General de la República, las regularizaciones de predios se llevarán a cabo mediante la aplicación de las disposiciones contenidas en el Código Urbano para el Estado de Jalisco; hecho lo anterior, se autorizarán las licencias de construcciones que al efecto se soliciten.
+
+La indebida autorización de licencias para inmuebles no urbanizados, de ninguna manera implicará la regularización de los mismos.
 
 ##### SECCIÓN QUINTA · Alineamiento, Designación de Número Oficial e Inspección
 
@@ -1024,7 +1028,15 @@ IV. Servicios similares no previstos en este artículo, por metro cuadrado, de |
 
 ###### Artículo 49.
 
-Por las obras destinadas a casa habitación para uso del propietario que no excedan de 25 veces el valor diario de la Unidad de Medida y Actualización, se pagará el 2% sobre los derechos de licencias y permisos correspondientes, incluyendo alineamiento y número oficial. Para tener derecho al beneficio señalado en el párrafo anterior, será necesario la presentación del certificado catastral en donde conste que el interesado es propietario de un solo inmueble en este municipio. Para tales efectos se requerirá peritaje de la dependencia competente en materia de obras públicas y desarrollo urbano, el cual será gratuito siempre y cuando no se rebase la cantidad señalada. Quedan comprendidos en este beneficio los supuestos a que se refiere el artículo 147 de la Ley de Hacienda Municipal del Estado de Jalisco. Los términos de vigencia de las licencias y permisos a que se refiere el artículo 46, serán hasta por 24 meses; transcurrido este término, el solicitante pagará el 10% del costo de su licencia o permiso por cada bimestre de prorroga; no será necesario el pago de éste cuando se haya dado aviso de suspensión de la obra.
+Por las obras destinadas a casa habitación para uso del propietario que no excedan de 25 veces el valor diario de la Unidad de Medida y Actualización, se pagará el 2% sobre los derechos de licencias y permisos correspondientes, incluyendo alineamiento y número oficial.
+
+Para tener derecho al beneficio señalado en el párrafo anterior, será necesario la presentación del certificado catastral en donde conste que el interesado es propietario de un solo inmueble en este municipio.
+
+Para tales efectos se requerirá peritaje de la dependencia competente en materia de obras públicas y desarrollo urbano, el cual será gratuito siempre y cuando no se rebase la cantidad señalada.
+
+Quedan comprendidos en este beneficio los supuestos a que se refiere el artículo 147 de la Ley de Hacienda Municipal del Estado de Jalisco.
+
+Los términos de vigencia de las licencias y permisos a que se refiere el artículo 46, serán hasta por 24 meses; transcurrido este término, el solicitante pagará el 10% del costo de su licencia o permiso por cada bimestre de prorroga; no será necesario el pago de éste cuando se haya dado aviso de suspensión de la obra.
 
 ##### SECCIÓN SEXTA · Licencias de cambio de régimen de propiedad y urbanización
 
@@ -2768,7 +2780,11 @@ g) Por obstaculizar el espacio de un estacionamiento cubierto por estacionó met
 
 ###### Artículo 87.
 
-A quienes adquieran bienes muebles o inmuebles, contraviniendo lo dispuesto en el artículo 301 de la Ley de Hacienda Municipal en vigor, se les sancionará con una multa, de: | \$ 715.08 | \$5,282.41
+A quienes adquieran bienes muebles o inmuebles, contraviniendo lo dispuesto en el artículo 301 de la Ley de Hacienda Municipal en vigor, se les sancionará con una multa, de:
+
+\$ 715.08
+
+\$5,282.41
 
 ###### Artículo 88.
 
@@ -2810,7 +2826,11 @@ q) Por la dilución o mezcla de residuos sólidos urbanos o de manejo especial c
 
 ###### Artículo 89.
 
-Todas aquellas infracciones por violaciones a esta Ley, demás Leyes y Ordenamientos Municipales, que no se encuentren previstas en los artículos anteriores, serán sancionadas, según la gravedad de la infracción, con una multa, de: | \$ 427.59 | \$2,693.02
+Todas aquellas infracciones por violaciones a esta Ley, demás Leyes y Ordenamientos Municipales, que no se encuentren previstas en los artículos anteriores, serán sancionadas, según la gravedad de la infracción, con una multa, de:
+
+\$ 427.59
+
+\$2,693.02
 
 ###### Artículo 90.
 
@@ -2878,7 +2898,9 @@ IV. Otras transferencias, asignaciones, subsidios y otras ayudas no especificada
 
 Son los ingresos obtenidos por el municipio por la contratación de empréstitos, en los términos de la Ley de Deuda Pública y Disciplina Financiera del Estado de Jalisco y sus Municipios para el financiamiento del presupuesto de egresos del municipio para el ejercicio fiscal 2026.
 
-TRANSITORIOS PRIMERO. - La presente ley comenzará a surtir sus efectos a partir del día primero de enero del año 2026, previa su publicación en el Periódico Oficial “El Estado de Jalisco”.
+## TRANSITORIOS
+
+PRIMERO. - La presente ley comenzará a surtir sus efectos a partir del día primero de enero del año 2026, previa su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO.- Se exime a los contribuyentes la obligación de anexar a los avisos traslativos de dominio de regularizaciones de la Comisión para la Regularización de la Tenencia de la Tierra (CORETT)ahora Instituto Nacional del Suelo Sustentable (INSUS)del Programa de Certificación de Derechos Ejidales (PROCEDE) y/o FANAR o de la Comisión Especial Transitoria para la Regularización de Fraccionamientos o Asentamientos Irregulares en Predios de Propiedad Privada en el Municipio, mediante los Decretos 16664, 19580 y 20920, emitidos por el Congreso del Estado de Jalisco, el avalúo a que se refiere el artículo 119 fracción I, de la Ley de Hacienda Municipal y el artículo 81 fracción I, de la Ley de Catastro Municipal del Estado de Jalisco.
 

@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-12-05'
+audit_note: 'La Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados (DOF 20-03-2025) sustituyó a la de 2017 y cambió las autoridades de la materia. No abroga por sí sola esta ley, pero no se encontró que el congreso local la haya armonizado: confirma qué autoridad y qué procedimiento aplican.'
 ---
 
 # Ley de Protección de Datos Personales en Posesión de Sujetos Obligados para el Estado de Guanajuato

@@ -3,9 +3,10 @@ title: Ley de Fomento Apícola y Protección a las Abejas como Agentes Polinizad
 slug: sonora_ley_de_fomento_apicola_y_proteccion_a_las_abejas_como_agentes_polinizadores_para_2ab6495b
 kind: ley
 jurisdiction: Sonora
-last_reform: '2020-02-27'
+last_reform: '2019-07-08'
 articles: 77
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/1IYCyaTqiy5yqGtwbIWY1c8bUoBhWNuE.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: publicado
@@ -855,7 +856,7 @@ A P É N D I C E
 
 LEY 80; B. O. No. 3 Sección IV; de fecha 8 de julio de 2019.
 
-Í N D I C E
+ÍNDICE
 
 LEY DE FOMENTO APÍCOLA Y PROTECCIÓN A LAS ABEJAS COMO AGENTES POLINIZADORES PARA EL ESTADO DE SONORA 7
 

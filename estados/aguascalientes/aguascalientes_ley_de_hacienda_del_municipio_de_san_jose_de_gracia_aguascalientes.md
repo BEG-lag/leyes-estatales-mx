@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-05-15'
 ---
 
 # Ley de Hacienda del Municipio de San José de Gracia, Aguascalientes

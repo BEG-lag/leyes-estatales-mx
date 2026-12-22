@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2015-02-11'
 ---
 
 # Ley de Gobernanza Regulatoria para el Estado de Puebla
@@ -786,7 +787,7 @@ Para la aplicación de las sanciones a las infracciones establecidas en el prese
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE GOBERNANZA REGULATORIA PARA EL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el miércoles 11 de febrero de 2015, Número 7, Tercera Sección, Tomo CDLXXVIII). PRIMERO. La presente Ley deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE GOBERNANZA REGULATORIA PARA EL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el miércoles 11 de febrero de 2015, Número 7, Tercera Sección, Tomo CDLXXVIII). PRIMERO. La presente Ley deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.**
 
 SEGUNDO. Se abroga la Ley de Mejora Regulatoria del Estado de Puebla, publicada en el Periódico Oficial del Estado, con fecha 25 de noviembre del 2002.
 

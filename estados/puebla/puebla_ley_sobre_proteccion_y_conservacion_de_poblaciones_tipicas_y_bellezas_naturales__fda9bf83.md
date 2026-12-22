@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-12-29'
 ---
 
 # Ley sobre Protección y Conservación de Poblaciones Típicas y Bellezas Naturales del Estado de Puebla
@@ -246,6 +247,8 @@ II). Proponer al Ejecutivo del Estado, en escrito debidamente fundado, del que r
 
 III). Coadyuvar con las autoridades municipales de las poblaciones declaradas "Zona Típica Monumental", en la elaboración de los
 
+*Articulo reformado el 25/nov/2013.*
+
 *Denominación reformada el 25/nov/2013.*
 
 Acápite reformado el 25/nov/2013.
@@ -388,7 +391,7 @@ Estas sanciones serán independientes a las que correspondan por ilícitos conte
 
 ## TRANSITORIOS
 
-(Del Decreto del Honorable Congreso del Estado, que expide la Ley sobre Protección y Conservación de Poblaciones Típicas y Bellezas Naturales del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 8 de abril de 1986, Número 28, Segunda Sección, Tomo CCXXXIV).
+**(Del Decreto del Honorable Congreso del Estado, que expide la Ley sobre Protección y Conservación de Poblaciones Típicas y Bellezas Naturales del Estado de Puebla; publicado en el Periódico Oficial del Estado, el martes 8 de abril de 1986, Número 28, Segunda Sección, Tomo CCXXXIV).**
 
 Primero. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -402,7 +405,7 @@ Por tanto mando se imprima, publique y circule para sus efectos. Dado en el Pala
 
 **TRANSITORIO**
 
-(Del Decreto que reforma, adiciona y deroga diversos artículos de la Ley sobre Protección y Conservación de Poblaciones Típicas y Bellezas Naturales del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 24 de marzo de 1995, Número 24, Tercera Sección, Tomo CCLII).
+**(Del Decreto que reforma, adiciona y deroga diversos artículos de la Ley sobre Protección y Conservación de Poblaciones Típicas y Bellezas Naturales del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 24 de marzo de 1995, Número 24, Tercera Sección, Tomo CCLII).**
 
 Único. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Puebla.
 
@@ -412,7 +415,7 @@ Por tanto mando se imprima, publique y circule para sus efectos. Dado en el Pala
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma diversas disposiciones de la Ley sobre Protección y Conservación de Poblaciones Típicas y Bellezas Naturales del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 25 de noviembre de 2013, Número 9, Tercera Sección, Tomo CDLXIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma diversas disposiciones de la Ley sobre Protección y Conservación de Poblaciones Típicas y Bellezas Naturales del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 25 de noviembre de 2013, Número 9, Tercera Sección, Tomo CDLXIII).**
 
 PRIMERO.- El presente Decreto entrará en vigor, al día siguiente de su publicación en el Periódico Oficial del Estado de Puebla.
 
@@ -426,7 +429,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

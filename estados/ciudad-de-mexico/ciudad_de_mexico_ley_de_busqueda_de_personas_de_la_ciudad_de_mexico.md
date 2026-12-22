@@ -9,10 +9,16 @@ source: https://www.congresocdmx.gob.mx/archivo-5e3a8d47e66c14ccaadfb897f3ad958d
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-22'
+congress_last_reform: '2021-04-09'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra la misma última reforma.
 ---
 
 # Ley de Búsqueda de Personas de la Ciudad de México
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO PRIMERO
 
 ###### Artículo 1°.
 
@@ -112,9 +118,7 @@ Las acciones, medidas y procedimientos establecidos en esta Ley y su reglamento 
 
 En todo lo no previsto en la presente Ley, son aplicables supletoriamente las disposiciones establecidas en la Ley de Víctimas, la Ley de Declaración Especial de Ausencia de la Ciudad de México y la legislación civil aplicable en la Ciudad de México.
 
-C A P Í T U L O S E G U N D O
-
-D i s p o s i c i o n e s G e n e r a l e s p a r a P e r s o n a s D e s a p a r e c i d a s M e n o r e s d e 1 8 A ñ o s
+#### CAPÍTULO SEGUNDO · Disposiciones Generales para Personas Desaparecidas Menores d e 1 8 A ñ o s
 
 ###### Artículo 7°.
 
@@ -156,15 +160,15 @@ La Comisión de Víctimas deberá tomar en cuenta y considerar las causas, efect
 
 Para el diseño y la aplicación de las acciones, herramientas y el Protocolo Especializado para la Búsqueda e Investigación de Niñas, Niños y Adolescentes, el Sistema de Búsqueda tomará en cuenta la opinión de las autoridades del Sistema de Protección Integral de los Derechos de las Niñas, Niños y Adolescentes de la Ciudad de México.
 
-T Í T U L O S E G U N D O D E L O S D E L I T O S Y D E L A S R E S P O N S A B I L I D A D E S A D M I N I S T R A T I V A S
+### TÍTULO SEGUNDO · DE LOS DELITOS Y DE LAS RESPONSABILIDADES ADMINISTRATIVAS
 
-C A P Í T U L O P R I M E R O D e l o s D e l i t o s
+#### CAPÍTULO PRIMERO · De los Delitos
 
 ###### Artículo 13.
 
 Los tipos penales en materia de desaparición forzada de personas, desaparición cometida por particulares y de los delitos vinculados con la desaparición de personas, serán investigados, perseguidos y sancionados de acuerdo con las disposiciones generales, los criterios de competencia y las sanciones, previstas por la Ley General, en el ámbito de la competencia concurrente que dicha Ley establece.
 
-C A P Í T U L O S E G U N D O D e l a s R e s p o n s a b i l i d a d e s A d m i n i s t r a t i v a s
+#### CAPÍTULO SEGUNDO · De las Responsabilidades Administrativas
 
 ###### Artículo 14.
 
@@ -174,13 +178,9 @@ Los servidores públicos que incumplan injustificadamente con alguna de las obli
 
 Para efectos de lo previsto en esta Ley, se considerará grave el incumplimiento injustificado o la actuación negligente ante cualquier obligación relacionada con la búsqueda inmediata de personas, en la investigación ministerial, pericial y policial, así como en los procedimientos establecidos en los protocolos correspondientes.
 
-T Í T U L O T E R C E R O
+### TÍTULO TERCERO · DEL SISTEMA DE BÚSQUEDA DE PERSONAS DE LA CIUDAD DE MÉXICO
 
-D E L S I S T E M A D E B Ú S Q U E D A D E P E R S O N A S D E L A C I U D A D D E M É X I C O
-
-C A P Í T U L O P R I M E R O
-
-D E L S I S T E M A D E B Ú S Q U E D A D E P E R S O N A S D E L A C I U D A D D E M É X I C O
+#### CAPÍTULO PRIMERO · DEL SISTEMA DE BÚSQUEDA DE PERSONAS DE LA CIUDAD DE MÉXICO
 
 ###### Artículo 16.
 
@@ -312,7 +312,7 @@ XV. Las demás que se requieran para el cumplimiento de los objetivos de la Ley 
 
 El Sistema de Búsqueda deberá conducir todas sus decisiones, actividades y políticas de conformidad con los principios establecidos en el artículo 5° de esta Ley.
 
-C A P Í T U L O S E G U N D O D e l a C o m i s i ó n d e B ú s q u e d a
+#### CAPÍTULO SEGUNDO · De la Comisión de Búsqueda
 
 ###### Artículo 22.
 
@@ -550,7 +550,7 @@ La Comisión de Búsqueda proporcionará asistencia a las autoridades o instituc
 
 Los establecimientos que presten servicios de salud, los profesionales, técnicos y auxiliares de la salud, que realicen las actividades a que se refieren los Títulos décimo segundo y décimo cuarto de la Ley General de Salud, llevarán las estadísticas que les señalen la Secretaría de Salud Federal y Local, proporcionarán a éstas, a la Comisión de Búsqueda y a la Fiscalía Especializada, la información a la que hace referencia el artículo anterior, sin perjuicio de las obligaciones de suministrar la información que les señalen otras disposiciones legales.
 
-C A P Í T U L O T E R C E R O D e l C o n s e j o C i u d a d a n o
+#### CAPÍTULO TERCERO · Del Consejo Ciudadano
 
 ###### Artículo 34.
 
@@ -626,7 +626,7 @@ IV. Contribuir, de acuerdo a lo establecido en la Ley General, la presente Ley, 
 
 V. Las demás que determine el Consejo Ciudadano, en el marco de sus atribuciones.
 
-C A P Í T U L O C U A R T O D e l o s G r u p o s d e B ú s q u e d a
+#### CAPÍTULO CUARTO · De los Grupos de Búsqueda
 
 ###### Artículo 40.
 
@@ -656,7 +656,7 @@ La Secretaria de Seguridad Ciudadana, en el ámbito de sus respectivas competenc
 
 El personal al que se refiere el párrafo anterior, además de cumplir con la certificación respectiva, debe acreditar los criterios de idoneidad que emita la Comisión Nacional.
 
-C A P Í T U L O Q U I N T O D e l a F i s c a l í a E s p e c i a l i z a d a
+#### CAPÍTULO QUINTO · De la Fiscalía Especializada
 
 ###### Artículo 43.
 
@@ -762,7 +762,7 @@ Las personas físicas o jurídicas que cuenten con información que pueda contri
 
 La Fiscalía Especializada no puede condicionar la recepción de la información a que se refiere el párrafo anterior al cumplimiento de formalidad alguna.
 
-C A P Í T U L O S E X T O D e l a B ú s q u e d a d e P e r s o n a s
+#### CAPÍTULO SEXTO · De la Búsqueda de Personas
 
 ###### Artículo 53.
 
@@ -780,11 +780,11 @@ Las acciones y procedimientos de búsqueda, localización e identificación de P
 
 La investigación y persecución de los delitos previstos por la Ley General se hará conforme a ésta y a los Protocolos a los que hace referencia el artículo 99 de la misma.
 
-C A P Í T U L O S É P T I M O D e l o s R e g i s t r o s d e l a C i u d a d d e M é x i c o
+#### CAPÍTULO SÉPTIMO · De los Registros de la Ciudad de México
 
-A p a r t a d o P r i m e r o
+Apartado Primero
 
-D e l R e g i s t r o d e P e r s o n a s D e s a p a r e c i d a s e n l a C i u d a d d e M é x i c o
+Del Registro de Personas Desaparecidas en la Ciudad de México
 
 ###### Artículo 55.
 
@@ -836,9 +836,9 @@ II. Persona localizada víctima de un delito materia de la Ley General, y
 
 III. Persona localizada víctima de un delito diverso.
 
-A p a r t a d o S e g u n d o
+Apartado Segundo
 
-D e l R e g i s t r o d e P e r s o n a s F a l l e c i d a s N o I d e n t i f i c a d a s y N o R e c l a m a d a s e n l a C i u d a d d e M é x i c o
+Del Registro de Personas Fallecidas No Identificadas y No Reclamadas en la Ciudad de México
 
 ###### Artículo 63.
 
@@ -878,7 +878,7 @@ El Registro de Personas Fallecidas y No Identificadas deberá contar con las her
 
 Ninguna autoridad podrá ordenar la inhumación, en fosas comunes, de cadáveres o restos humanos sin identificar, antes de cumplir obligatoriamente con lo que establece el protocolo homologado aplicable.
 
-C A P Í T U L O O C T A V O D e l a D i s p o s i c i ó n d e C a d á v e r e s d e P e r s o n a s
+#### CAPÍTULO OCTAVO · De la Disposición de Cadáveres de Personas
 
 ###### Artículo 71.
 
@@ -910,9 +910,7 @@ Todo propietario, encargado o titular de un hospital, clínica, centro o institu
 
 El Ministerio Público de la Ciudad de México, deberá informar de inmediato a la Comisión de Búsqueda de la inhumación de los restos o el cadáver de una persona no identificada, de la cual no se tenga certeza de su identidad o no haya sido reclamada, en alguna de las fosas comunes de la Ciudad de México, remitiendo para tal efecto todos los antecedentes con los que cuente, así como todos los datos relacionados con el destino final del cadáver o de los restos humanos, incluyendo aquellos que permitan su inmediata localización y disposición.
 
-C A P Í T U L O N O V E N O
-
-D e l P r o g r a m a d e B ú s q u e d a y L o c a l i z a c i ó n d e l a C i u d a d d e M é x i c o
+#### CAPÍTULO NOVENO · Del Programa de Búsqueda y Localización de la Ciudad de México
 
 ###### Artículo 77.
 
@@ -946,7 +944,7 @@ XIII. Los objetivos del Programa y sus indicadores de gestión, proceso y result
 
 XIV. El cronograma de implementación del Programa, estableciendo acciones a corto, mediano y largo plazo
 
-C A P Í T U L O D É C I M O D e l P r o g r a m a N a c i o n a l d e E x h u m a c i o n e s e I d e n t i f i c a c i ó n F o r e n s e
+#### CAPÍTULO DÉCIMO · Del Programa Nacional de Exhumaciones e Identificación Forense
 
 ###### Artículo 78.
 
@@ -954,9 +952,9 @@ Las autoridades encargadas de la búsqueda y la investigación, en los términos
 
 Dichas autoridades estarán obligadas a procesar y proporcionar la información solicitada por la Comisión Nacional de Búsqueda y la Fiscalía Especializada de la Fiscalía General de República para la elaboración de los programas nacionales. Asimismo, están obligadas a colaborar con dichas autoridades para realizar las acciones que resulten necesarias en la elaboración de los programas.
 
-T Í T U L O C U A R T O D E L O S D E R E C H O S D E L A S V Í C T I M A S
+### TÍTULO CUARTO · DE LOS DERECHOS DE LAS VÍCTIMAS
 
-C A P Í T U L O P R I M E R O D i s p o s i c i o n e s G e n e r a l e s
+#### CAPÍTULO PRIMERO · Disposiciones Generales
 
 ###### Artículo 79.
 
@@ -1012,7 +1010,7 @@ XIII. Acceder a los programas y servicios especializados que las autoridades com
 
 XIV. Participar en las investigaciones, sin que esto les represente una carga procesal de algún tipo.
 
-C A P Í T U L O S E G U N D O D e l a s M e d i d a s d e A y u d a , A s i s t e n c i a y A t e n c i ó n
+#### CAPÍTULO SEGUNDO · De las Medidas de Ayuda, Asistencia y Atención
 
 ###### Artículo 82.
 
@@ -1028,15 +1026,13 @@ La Comisión de Víctimas debe proporcionar las medidas de ayuda, asistencia y a
 
 Cuando durante la búsqueda o investigación, exista un cambio de fuero, las Víctimas deben seguir recibiendo las medidas de ayuda, asistencia y atención por la Comisión de Víctimas que le atienda al momento del cambio, en tanto se establece el mecanismo de atención a Víctimas del fuero que corresponda.
 
-C A P Í T U L O T E R C E R O
-
-D e l a D e c l a r a c i ó n E s p e c i a l d e A u s e n c i a
+#### CAPÍTULO TERCERO · De la Declaración Especial de Ausencia
 
 ###### Artículo 85.
 
 Los Familiares, otras personas legitimadas por la ley y el Ministerio Público podrán solicitar a la Jueza o Juez de lo Familiar que emita la Declaración Especial de Ausencia para Personas Desaparecidas, en términos de lo dispuesto en la Ley General, la Ley Federal de Declaración Especial de Ausencia para Personas Desaparecidas y la Ley de Declaración Especial de Ausencia para Personas Desaparecidas en la Ciudad de México.
 
-C A P Í T U L O C U A R T O D e l a s M e d i d a s d e R e p a r a c i ó n I n t e g r a l a l a s V í c t i m a s
+#### CAPÍTULO CUARTO · De las Medidas de Reparación Integral a las Víctimas
 
 ###### Artículo 86.
 
@@ -1066,7 +1062,7 @@ El Gobierno de la Ciudad de México, es responsable de asegurar la reparación i
 
 El Gobierno de la Ciudad de México, compensará de forma subsidiaria el daño causado a las Víctimas de desaparición cometida por particulares en los términos establecidos en la Ley de Víctimas para la Ciudad de México.
 
-C A P Í T U L O Q U I N T O D e l a P r o t e c c i ó n d e P e r s o n a s
+#### CAPÍTULO QUINTO · De la Protección de Personas
 
 ###### Artículo 89.
 
@@ -1092,9 +1088,9 @@ La incorporación a los programas de protección de personas a que se refiere el
 
 La información y documentación relacionada con las personas protegidas debe ser tratada con estricta reserva o confidencialidad, según corresponda.
 
-T Í T U L O Q U I N T O D E L A P R E V E N C I Ó N D E L O S D E L I T O S
+### TÍTULO QUINTO · DE LA PREVENCIÓN DE LOS DELITOS
 
-C A P Í T U L O P R I M E R O D i s p o s i c i o n e s G e n e r a l e s
+#### CAPÍTULO PRIMERO · Disposiciones Generales
 
 ###### Artículo 94.
 
@@ -1152,7 +1148,7 @@ La Fiscalía General debe diseñar los mecanismos de colaboración que correspon
 
 El Sistema Búsqueda, a través de la Secretaría de Gobierno y con la participación de la Comisión de Búsqueda, debe coordinar el diseño y aplicación de programas que permitan combatir las causas que generan condiciones de mayor riesgo y vulnerabilidad frente a los delitos previstos en la Ley General, con especial referencia a la marginación, las condiciones de pobreza, la violencia comunitaria, la presencia de grupos delictivos, la operación de redes de trata, los antecedentes de otros delitos conexos y la desigualdad social.
 
-C A P Í T U L O S E G U N D O D e l a P r o g r a m a c i ó n
+#### CAPÍTULO SEGUNDO · De la Programación
 
 ###### Artículo 101.
 
@@ -1162,7 +1158,7 @@ Los programas de prevención a que se refiere el presente Título deben incluir 
 
 El Gobierno de la Ciudad de México y las Alcaldías están obligados a remitir anualmente al Centro Nacional de Prevención del Delito y Participación Ciudadana, conforme a los acuerdos generados en el marco del Sistema Nacional de Seguridad Pública, estudios sobre las causas, distribución geográfica de la frecuencia delictiva, estadísticas, tendencias históricas y patrones de comportamiento que permitan perfeccionar la investigación para la prevención de los delitos previstos en la Ley General, así como su programa de prevención sobre los mismos. Estos estudios deberán ser públicos y podrán consultarse en la página de Internet del Sistema Nacional de Seguridad Pública, de conformidad con la legislación aplicable en materia de transparencia, acceso a la información pública y protección de datos personales.
 
-C A P Í T U L O T E R C E R O D e l a C a p a c i t a c i ó n
+#### CAPÍTULO TERCERO · De la Capacitación
 
 ###### Artículo 103.
 
@@ -1236,7 +1232,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los tres días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3, fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los treinta días del mes de noviembre del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL.- MYRIAM VILMA URZÚA VENEGAS.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- LA SECRETARIA DE LAS MUJERES, GABRIELA RODRÍGUEZ RAMÍREZ.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA.- OMAR HAMID GARCÍA HARFUCH.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICOS LEGALES, NÉSTOR VARGAS SOLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 45, FRACCIÓN VII, DE LA LEY DE BÚSQUEDA DE PERSONAS DE LA CIUDAD DE MÉXICO PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÈXICO, EL DÌA 13 DE OCTUBRE DE 2020.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 45, FRACCIÓN VII, DE LA LEY DE BÚSQUEDA DE PERSONAS DE LA CIUDAD DE MÉXICO PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÈXICO, EL DÌA 13 DE OCTUBRE DE 2020.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial de la Ciudad de México y en el Diario Oficial de la Federación para su mayor difusión.
 
@@ -1246,7 +1242,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los ocho días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los nueve días del mes de octubre del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMAN LA FRACCIÓN VI DEL ARTÍCULO 2°, 6º, 7º, EL PRIMER PÁRRAFO Y SE ADICIONAN LOS PÁRRAFOS SEGUNDO Y TERCERO RECORRIENDO LOS SUBSECUENTES DEL ARTÍCULO 40 Y SE DEROGA LA FRACCIÓN II DEL ARTÍCULO 23 DE LA LEY DE BÚSQUEDA DE PERSONAS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL EL DÌA 19 DE MARZO DE 2021.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMAN LA FRACCIÓN VI DEL ARTÍCULO 2°, 6º, 7º, EL PRIMER PÁRRAFO Y SE ADICIONAN LOS PÁRRAFOS SEGUNDO Y TERCERO RECORRIENDO LOS SUBSECUENTES DEL ARTÍCULO 40 Y SE DEROGA LA FRACCIÓN II DEL ARTÍCULO 23 DE LA LEY DE BÚSQUEDA DE PERSONAS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL EL DÌA 19 DE MARZO DE 2021.**
 
 PRIMERO. – Remítase a la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México y publíquese en el Diario Oficial de la Federación para su mayor difusión.
 
@@ -1256,7 +1252,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los cuatro días del
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los dieciocho días del mes de marzo del año dos mil veintiuno. LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN VII DEL ARTÍCULO 4° Y SE REFORMA EL ARTÍCULO 85, AMBOS DE LA LEY DE BÚSQUEDA DE PERSONAS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL EL DÍA 09 DE ABRIL DE 2021.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN VII DEL ARTÍCULO 4° Y SE REFORMA EL ARTÍCULO 85, AMBOS DE LA LEY DE BÚSQUEDA DE PERSONAS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL EL DÍA 09 DE ABRIL DE 2021.**
 
 PRIMERO. Remítase a la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

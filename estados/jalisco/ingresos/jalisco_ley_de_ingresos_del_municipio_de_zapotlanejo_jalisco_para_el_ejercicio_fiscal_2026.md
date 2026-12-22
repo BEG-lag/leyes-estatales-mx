@@ -10,9 +10,11 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2026-11-10'
 numbering_gaps:
   missing: 2
   duplicated: 0
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Zapotlanejo, Jalisco para el ejercicio fiscal 2026
@@ -3293,8 +3295,6 @@ a) Poda de árboles hasta de 10 metros de altura, por cada uno: \$2,122.00
 
 b) Poda de árboles de más de 10 metros de altura, por cada uno: \$3,325.00
 
-\----------------------------------
-
 c) Derribo de árboles de hasta 10 metros de altura, por cada uno: \$3,325.00
 
 d) Derribo de árboles de más de 10 metros de altura, por cada uno:\$5,789.00
@@ -4455,8 +4455,6 @@ K. Convenios | - | - | -
 
 L. Otros Ingresos de Libre Disposición | - | - | -
 
-\| - | - | -
-
 2\. Transferencias Federales Etiquetadas (2=A+B+C+D+E) | 137,698,160 | 144,583,068 | 151,812,222
 
 A. Aportaciones | 94,481,381 | 99,205,450 | 104,165,723
@@ -4471,17 +4469,11 @@ Pensiones y Jubilaciones | - | - | -
 
 E. Otras Transferencias Federales Etiquetadas | - | - | -
 
-\| - | - | -
-
 3\. Ingresos Derivados de Financiamientos (3=A) | - | - | -
 
 A. Ingresos Derivados de Financiamientos | - | - | -
 
-\| - | - | -
-
 4\. Total de Resultados de Ingresos (4=1+2+3) | 533,219,369 | 559,880,337 | 587,874,355
-
-\| | - | -
 
 Datos Informativos | | - | -
 
@@ -4494,8 +4486,6 @@ Recursos de Libre Disposición | | - | -
 Transferencias Federales Etiquetadas | | - | -
 
 3\. Ingresos Derivados de Financiamiento (3 = 1 + 2) | | - | -
-
-\| | - | -
 
 TOTAL | 533,219,369 | 559,880,337 | 587,874,355
 

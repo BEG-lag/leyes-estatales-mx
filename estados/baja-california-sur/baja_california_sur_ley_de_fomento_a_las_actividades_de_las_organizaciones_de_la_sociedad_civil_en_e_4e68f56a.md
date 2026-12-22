@@ -386,7 +386,7 @@ CUARTO.- Para efectos de la inscripción de las organizaciones a que se refiere 
 
 Dado en el Salón de Sesiones del Poder Legislativo del Estado, en La Paz, Baja California Sur, a los 11 días del mes de Diciembre de 2012. PRESIDENTA.- DIP. EDITH AGUILAR VILLAVICENCIO.- Rubrica. SECRETARIO.- DIP. PABLO SERGIO BARRÓN PINTO.- Rubrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 2278
 

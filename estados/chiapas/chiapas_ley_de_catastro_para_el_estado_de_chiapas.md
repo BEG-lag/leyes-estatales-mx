@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-12-09'
 ---
 
 # Ley de Catastro para el Estado de Chiapas
@@ -113,6 +114,8 @@ I. Urbanos.
 II. Rústicos.
 
 #### Capítulo Segundo · De la Terminología
+
+*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
 
 ###### Artículo 6.
 
@@ -259,6 +262,8 @@ LXIX. Zona Rústica: Al área o superficie que se ubica fuera del perímetro y d
 LXX. Zona Urbana: Al área o superficie comprendida dentro del perímetro urbano y que generalmente cuenta con vialidades y servicios públicos.
 
 #### Capítulo Tercero · De las Autoridades Catastrales y sus Atribuciones
+
+*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
 
 ###### Artículo 7.
 
@@ -446,6 +451,8 @@ XIV. Las demás que les señalen esta Ley, su Reglamento y los ordenamientos jur
 
 La Dirección, es el órgano administrativo de la Secretaría, encargado del cumplimiento de esta Ley, su Reglamento y disposiciones relativas y tendrá bajo su dirección y control, la ejecución general de actividades catastrales en el Estado, regulando el funcionamiento técnico y administrativo.
 
+*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
+
 ###### Artículo 13.
 
 Corresponde a la Dirección el ejercicio de las siguientes atribuciones:
@@ -496,9 +503,17 @@ XXII. Las demás que le confiere la presente Ley, su Reglamento y los ordenamien
 
 Capítulo Quinto de las Operaciones Catastrales
 
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
+
+*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
+
 ###### Artículo 14.
 
 Las operaciones catastrales son los actos o procedimientos para la identificación, descripción, mensura, valuación, inscripción, registro y asignación de clave catastral y conformación de la base de datos utilizada por el Sistema de Gestión Catastral, de acuerdo a lo establecido en los manuales correspondientes.
+
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
+
+*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
 
 ###### Artículo 15.
 
@@ -537,6 +552,8 @@ La localización y levantamiento y asignación de clave catastral de bienes inmu
 El levantamiento topográfico de bienes inmuebles, comprende los trabajos de campo y gabinete necesario para determinar los elementos físicos existentes, tales como linderos, cercos, bardas, drenes, canales, carreteras, postes, etcétera, mediante la medición de ángulos y distancias, los cuales deberán ligarse a puntos del sistema de coordenadas o cualquier otro punto oficial georeferenciado.
 
 El levantamiento geodésico de bienes inmuebles, comprende los trabajos de campo y gabinete destinado a determinar las coordenadas geodésicas de puntos físicos sobre el terreno, mediante observaciones diferenciales GPS y con relación al sistema de referencia establecido.
+
+*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
 
 ###### Artículo 17.
 
@@ -818,6 +835,8 @@ X. Cuando lo solicite el propietario, poseedor, usufructuario o el representante
 
 XI. Cuando el bien inmueble sufra un cambio de uso de suelo o urbanización, además de ser modificado el registro o clave catastral, es decir, de rústico a urbano.
 
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
+
 XII. Cuando se pague una indemnización parcial o total por dicho predio, por las dependencias de gobierno federales y estatales; debiendo adoptarse en lo sucesivo el valor unitario con que se pagó la indemnización.
 
 *Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
@@ -938,6 +957,8 @@ La Secretaría, a través de la Dirección, deberá expedir y revalidar cuando p
 
 La Secretaría, a través de la Dirección, deberá expedir y revalidar cuando sea procedente, el registro de perito topógrafo y/o geomático catastral; así como controlar y verificar la veracidad de los datos asentados en los levantamientos topográficos y/o geodésicos; evaluar el desempeño de los peritos, independientemente de la fecha de elaboración del levantamiento; y en su caso aplicar las sanciones procedentes, suspender o cancelar el registro, conforme a lo dispuesto en esta Ley y su Reglamento.
 
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
+
 ###### Artículo 52.
 
 La Dirección, tendrá en cualquier tiempo la atribución para verificar las características de los bienes inmuebles, revisar y en su caso ratificar o rectificar el valor de los mismos.
@@ -972,6 +993,8 @@ En todos los casos, el área de terreno sujeto a fraccionamiento o régimen de p
 
 Las autoridades competentes deberán comunicar por escrito a la Dirección, la aprobación de los proyectos de fraccionamientos o condominios que, en los términos de la Ley respectiva, le hayan sido presentados. Esta comunicación deberá hacerse dentro del término de los quince días siguientes a la fecha en que se hubiese dado la aprobación de los proyectos y deberá acompañarse del permiso y de los planos aprobados; así como cualquier modificación que se autorice a los proyectos aprobados con anterioridad.
 
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
+
 ###### Artículo 55.
 
 Concluidas las obras de urbanización del fraccionamiento o condominio, las autoridades competentes, comunicarán por escrito a la Dirección, dentro del término de quince días.
@@ -1003,6 +1026,8 @@ Para efectos del registro catastral de los lotes y áreas resultantes de un frac
 ###### Artículo 59.
 
 En los casos de los fraccionamientos o condominios, que se desarrollen total o parcialmente sin la autorización de lotificación respectiva, y que la Dirección tenga conocimiento, comunicará de inmediato a las autoridades competentes para que se apliquen a los infractores las sanciones que sean procedentes y se tomen las medidas que la propia autoridad determine.
+
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 ###### Artículo 59 A.
 
@@ -1138,6 +1163,8 @@ Debiendo asentar invariablemente los datos contemplados por la Ley del Notariado
 
 La omisión de lo establecido en el artículo anterior, será suficiente para que no se efectúe la traslación de dominio, inscripción, modificación o corrección de los registros.
 
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
+
 ###### Artículo 69.
 
 Los Notarios Públicos, Corredores Públicos o cualquier otro funcionario que tenga fe pública, que intervengan en el otorgamiento de contratos que transmitan o modifiquen el dominio directo de un bien inmueble tienen la obligación de manifestar por escrito a la Dirección, en los formatos oficiales respectivos, el tipo de operaciones que con su intervención se hubieren realizado, dentro de los 30 días naturales siguientes a la fecha de los contratos.
@@ -1166,9 +1193,13 @@ Las dependencias y entidades oficiales que conozcan o autoricen actos que modifi
 
 Las autoridades judiciales están obligadas a dar aviso a la Dirección, de todas las resoluciones que causen ejecutoria en las que se traslade el dominio de un bien inmueble en el Estado, o cambie de situación jurídica del titular del bien a favor de alguna persona física o moral, es decir, que de posesionario se convierta en propietario, dentro de los treinta días naturales siguientes a la fecha en que causen estado.
 
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
+
 ###### Artículo 73.
 
 La Dirección, deberá efectuar invariablemente la verificación de los datos manifestados, mediante inspección a los bienes inmuebles que se inscriben al catastro por vez primera y de aquellos que difieran a los contenidos en los registros catastrales con anterioridad.
+
+*Reforma Publicada en el P.O. No 208 de fecha 31 de Diciembre de 2009*
 
 ###### Artículo 74.
 
@@ -1390,6 +1421,8 @@ En este caso se presentará la denuncia correspondiente ante las autoridades com
 
 Los propietarios o poseedores legalmente reconocidos, de bienes inmuebles ubicados en el territorio del Estado, así como los peritos valuadores de bienes inmuebles, peritos topógrafos y/o geomáticos catastrales registrados a través de la Dirección, podrán interponer por sí o por conducto de sus representantes legales, el recurso de revocación conforme a lo establecido en el Código de la Hacienda Pública para el Estado de Chiapas y la Ley de Procedimientos Administrativos para el Estado de Chiapas, en contra de actos emitidos por las autoridades catastrales.
 
+*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
+
 ###### Artículo 85.
 
 El recurso de revocación será procedente en los siguientes casos:
@@ -1427,6 +1460,8 @@ La Secretaría a través de la Dirección, previa solicitud de los ayuntamientos
 ###### Artículo 87.
 
 La Secretaría, a través de la Dirección, previa solicitud de los Ayuntamientos y mediante convenio, podrá formular el proyecto de valores unitarios de terrenos y construcciones, y coadyuvar a la adecuación de las cuotas, tarifas y tasas de las contribuciones inmobiliarias, las cuales entregará al Ayuntamiento correspondiente, a efecto de que si lo considera pertinente las presente al H. Congreso del Estado, para su aprobación.
+
+*Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
 
 ###### Artículo 88.
 
@@ -1482,7 +1517,7 @@ Tercero.- Se abroga el Reglamento del Registro de Peritos Valuadores, Publicado 
 
 *Reforma publicada en el P.O. No 141 de fecha 09 de diciembre de 2020*
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial.
 

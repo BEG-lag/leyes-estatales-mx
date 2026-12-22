@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1987-04-17'
 ---
 
 # Ley de Estímulos Cívicos
@@ -96,7 +97,7 @@ Orden Jurídico Poblano
 
 ## TRANSITORIOS
 
-(Del Decreto del H. Congreso del Estado por el que se aprueba la iniciativa de LEY DE ESTIMULOS CIVICOS, publicado en el Periódico Oficial el día viernes 17 de abril de 1987, Número 31, Segunda sección, Tomo CCXXXVI).
+**(Del Decreto del H. Congreso del Estado por el que se aprueba la iniciativa de LEY DE ESTIMULOS CIVICOS, publicado en el Periódico Oficial el día viernes 17 de abril de 1987, Número 31, Segunda sección, Tomo CCXXXVI).**
 
 Artículo primero. Se abroga la Ley de Estímulos y Premios Cívicos “5 de Mayo” y “18 de Noviembre”, publicada en el Periódico Oficial de fecha 19 de noviembre de 1976.
 

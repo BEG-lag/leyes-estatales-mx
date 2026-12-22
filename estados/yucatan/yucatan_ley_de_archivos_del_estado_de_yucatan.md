@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-08-28'
 ---
 
 # Ley de Archivos del Estado de Yucatán
@@ -1544,7 +1545,7 @@ Por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de 
 
 Artículo único. Se deroga la fracción LII del artículo 5; se reforman las fracciones III y XIV del artículo 10; se derogan la fracción XIII del artículo 30, los artículos 56, 57, 58, 59, 60, 61, 62, 63 y la fracción XIV del artículo 87; se reforman las fracciones I, II, III, VI, VIII y X, el párrafo segundo, tercero y cuarto, se deroga la fracción XIV y se adiciona el último párrafo del artículo 88; se reforma el séptimo párrafo del artículo 89; se derogan los artículos 95, 96, 97, 98 y 111; se reforma la fracción II y se deroga la fracción XIV del artículo 116; se adicionan el artículo 116 Bis, el Capítulo II “DEL ÓRGANO DE GOBIERNO” con sus artículos 116 Ter y 116 Quater, el Capítulo III “DEL ÓRGANO DE VIGILANCIA” con su artículo 116 Quinquies y el Capítulo IV “DEL CONSEJO TÉCNICO ESPECIALIZADO ARCHIVÍSTICO” con su artículo 116 Sexies, todos del TÍTULO SEXTO; se reforman el párrafo primero y la fracción VII del artículo 117; se reforman el párrafo primero del artículo 118 y el último párrafo del artículo 119, todos de la Ley de Archivos del Estado de Yucatán, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. Publíquese el presente Decreto en el Diario Oficial del Estado de Yucatán.
 

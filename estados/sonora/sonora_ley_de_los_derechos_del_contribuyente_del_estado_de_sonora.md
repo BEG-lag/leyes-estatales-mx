@@ -3,9 +3,10 @@ title: Ley de los Derechos del Contribuyente del Estado de Sonora
 slug: sonora_ley_de_los_derechos_del_contribuyente_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2019-01-21'
+last_reform: '2017-08-03'
 articles: 22
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/r3rtBpErGEPQGUNI2l7uQuqxpzNKD.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: publicado
@@ -157,8 +158,6 @@ En todo caso, la actuación de los contribuyentes se presume realizada de buena 
 
 Los contribuyentes cuyos ingresos, en el ejercicio inmediato anterior, no hayan superado un monto equivalente a treinta Unidades de Medida y Actualización elevado al año, cuando garanticen el interés fiscal mediante embargo, en la vía administrativa, deberán ser designados como depositarios de los bienes y el embargo no podrá comprender las mercancías que integren el inventario circulante del negocio, excepto cuando se trate de mercancías de origen extranjero, respecto de la cual no se acredite, con la documentación correspondiente, su legal estancia en el país.
 
-.
-
 #### CAPÍTULO V · MEDIOS DE DEFENSA DEL CONTRIBUYENTE
 
 ###### Artículo 21.
@@ -179,7 +178,7 @@ Artículo Segundo.- Las disposiciones previstas en la presente Ley, sólo serán
 
 Artículo Tercero.- El Congreso del Estado, en forma complementaria a las disposiciones de esta Ley, deberá crear la Procuraduría de la Defensa del Contribuyente.
 
-TRANSITORIO DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -189,7 +188,7 @@ LEY 174.- B.O. No. 46, Sección III, de fecha 9 de junio de 2014.
 
 DECRETO No. 148; B. O. No. 10, sección III, de fecha 03 de agosto de 2017, que reforma el artículo 20.
 
-I N D I C E
+INDICE
 
 LEY DE LOS DERECHOS DE LOS CONTRIBUYENTES DEL ESTADO DE SONORA 5
 
@@ -213,4 +212,4 @@ CAPITULO V 9
 
 MEDIOS DE DEFENSA DEL CONTRIBUYENTE 9
 
-T R A N S I T O R I O S 10
+TRANSITORIOS 10

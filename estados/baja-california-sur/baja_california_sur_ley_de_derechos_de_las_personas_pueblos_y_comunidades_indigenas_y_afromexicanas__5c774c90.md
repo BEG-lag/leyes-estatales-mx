@@ -1094,7 +1094,7 @@ DÉCIMO SEGUNDO. Se abroga el decreto 2620, publicado en el Boletín Oficial del
 
 DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS 16 DÍAS DEL MES DE OCTUBRE DE 2025. Presidenta.- Dip. María Cristina Contreras Rebollo.- Rúbrica. Secretaria.- Dip. Karina Olivas Parra.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 3363
 

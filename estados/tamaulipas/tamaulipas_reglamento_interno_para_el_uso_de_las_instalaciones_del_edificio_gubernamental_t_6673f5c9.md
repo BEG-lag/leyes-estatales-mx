@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1997-07-05'
 ---
 
 # Reglamento Interno para el Uso de las Instalaciones del Edificio Gubernamental Tiempo Nuevo
@@ -332,7 +333,7 @@ El personal técnico y administrativo que sea necesario para el buen funcionamie
 
 El personal de seguridad que se requiera para el buen funcionamiento del Edificio será capacitado, supervisado y nombrado por la Secretaría de Seguridad Pública.
 
-ARTÍCULO TRANSITORIO
+## TRANSITORIOS
 
 ÚNICO.- El presente reglamento entrará en vigor a partir de su publicación en el Periódico Oficial del Estado.
 

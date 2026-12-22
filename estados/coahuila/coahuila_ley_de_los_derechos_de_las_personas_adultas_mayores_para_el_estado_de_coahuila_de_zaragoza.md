@@ -20,7 +20,7 @@ audit_date: '2026-12-19'
 
 ###### Artículo 1.
 
-La presente ley es de orden público, de interés social y de observancia general en el Estado de Coahuila de Zaragoza. Tiene por objeto reconocer, garantizar y proteger el pleno goce y ejercicio, en condiciones de igualdad, de todos los derechos humanos y libertades fundamentales de las personas adultas mayores, con perspectiva de género, establecidos en la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado de Coahuila de Zaragoza, los tratados y convenciones Internacionales en materia de derechos humanos de los que el Estado Mexicano sea parte, a efecto de elevar su calidad de vida y contribuir a su plena inclusión, integración y participación en la sociedad y en el desarrollo social, económico, político y cultural de la entidad, así́ como establecer las bases y disposiciones para su cumplimiento, a través de:
+La presente ley es de orden público, de interés social y de observancia general en el Estado de Coahuila de Zaragoza. Tiene por objeto reconocer, garantizar y proteger el pleno goce y ejercicio, en condiciones de igualdad, de todos los derechos humanos y libertades fundamentales de las personas adultas mayores, con perspectiva de género, establecidos en la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado de Coahuila de Zaragoza, los tratados y convenciones Internacionales en materia de derechos humanos de los que el Estado Mexicano sea parte, a efecto de elevar su calidad de vida y contribuir a su plena inclusión, integración y participación en la sociedad y en el desarrollo social, económico, político y cultural de la entidad, así como establecer las bases y disposiciones para su cumplimiento, a través de:
 
 *REFORMADA, P.O. 30 DE ENERO DE 2024*
 
@@ -66,7 +66,7 @@ La Secretaría de Inclusión y Desarrollo Social coordinará el diseño, instrum
 
 *REFORMADO, P.O. 30 DE ENERO DE 2024*
 
-Asimismo, la Secretaria de Inclusión y Desarrollo Social promoverá, ejecutará y coordinará con los distintos órdenes de gobierno la suscripción de convenios de colaboración, con el objeto de implementar programas preventivos hacia las personas adultas mayores, brindar información gerontológica en los ámbitos médico, psicológico, jurídico, social, cultural y económico, entre otros, con el objeto de incrementar la cultura de las personas adultas mayores.
+Asimismo, la Secretaria de Inclusión y Desarrollo Social promoverá, ejecutará y coordinará con los distintos órdenes de gobierno la suscripción de convenios de colaboración, con el objeto de implementar programas preventivos hacia las personas adultas mayores, brindar información gerontológica en los ámbitos médico, psicológico, jurídico, social, cultural y económico, entre otros, con el objeto de incrementar la cultura de las personas adultas mayores.
 
 ###### Artículo 5.
 
@@ -380,7 +380,7 @@ II. A la propiedad y certeza jurídica, por tanto, se reconoce que tienen derech
 
 *REFORMADO, P.O. 30 DE ENERO DE 2024*
 
-En los procedimientos que señala el párrafo anterior, se deberá́ tener atención preferente en la protección del patrimonio personal y familiar de la persona adulta mayor y, cuando sea el caso, se le asesorará y orientará para testar o ejercer cualquier acto de posesión o dominio sobre la propiedad de sus bienes sin presiones ni violencia.
+En los procedimientos que señala el párrafo anterior, se deberá tener atención preferente en la protección del patrimonio personal y familiar de la persona adulta mayor y, cuando sea el caso, se le asesorará y orientará para testar o ejercer cualquier acto de posesión o dominio sobre la propiedad de sus bienes sin presiones ni violencia.
 
 III. A la salud, alimentación y a la familia, por tanto, se reconoce que tienen derecho a:
 
@@ -420,7 +420,7 @@ Las evaluaciones geriátricas deberán realizarse de manera periódica con el fi
 
 *REFORMADO, P.O. 30 DE ENERO DE 2024*
 
-10\. Expresar su opinión libremente y tener acceso a la información, en igualdad de condiciones y por los medios de su elección; a conocer sus derechos y a participar en el ámbito familiar y comunitario, así́ como en todo procedimiento administrativo o judicial, que afecte sus esferas personal, familiar y social.
+10\. Expresar su opinión libremente y tener acceso a la información, en igualdad de condiciones y por los medios de su elección; a conocer sus derechos y a participar en el ámbito familiar y comunitario, así como en todo procedimiento administrativo o judicial, que afecte sus esferas personal, familiar y social.
 
 *REFORMADO, P.O. 01 DE DICIEMBRE DE 2017*
 
@@ -1152,7 +1152,7 @@ El Instituto Coahuilense de Cultura en coordinación con el Instituto, diseñar�
 
 ###### Artículo 60.
 
-La Secretaria de Turismo del Estado promoverá́ actividades de recreación y turísticas diseñadas para las personas adultas mayores y realizará acciones a fin de que en lugares públicos destinados a la recreación se cuente con los espacios y actividades que faciliten la integración de las personas adultas mayores, difundiendo permanentemente a través de los medios masivos de comunicación, las actividades, que se realicen a su favor para lo cual promoverá́:
+La Secretaria de Turismo del Estado promoverá actividades de recreación y turísticas diseñadas para las personas adultas mayores y realizará acciones a fin de que en lugares públicos destinados a la recreación se cuente con los espacios y actividades que faciliten la integración de las personas adultas mayores, difundiendo permanentemente a través de los medios masivos de comunicación, las actividades, que se realicen a su favor para lo cual promoverá:
 
 I. La recreación turística de las personas adultas mayores con tarifas preferentes.
 
@@ -1190,11 +1190,11 @@ La Secretaría de Inclusión y Desarrollo Social del Estado fomentará la partic
 
 ###### Artículo 66.
 
-La Secretaria de Educación garantizará a las personas adultas mayores:
+La Secretaria de Educación garantizará a las personas adultas mayores:
 
 *REFORMADA, P.O. 30 DE ENERO DE 2024*
 
-I. El acceso a la educación publica en todos sus niveles y modalidades, así como a programas de alfabetización y postalfabetización, de formación técnica y profesional, a la educación permanente continua y a cualquier otra actividad académica o cultural que contribuya a su desarrollo académico o intelectual y que le permita conservar una actitud de aprendizaje constante y aprovechar toda oportunidad de educación y capacitación que tienda a su realización personal, facilitando los trámites administrativos y difundiendo la oferta general educativa.
+I. El acceso a la educación publica en todos sus niveles y modalidades, así como a programas de alfabetización y postalfabetización, de formación técnica y profesional, a la educación permanente continua y a cualquier otra actividad académica o cultural que contribuya a su desarrollo académico o intelectual y que le permita conservar una actitud de aprendizaje constante y aprovechar toda oportunidad de educación y capacitación que tienda a su realización personal, facilitando los trámites administrativos y difundiendo la oferta general educativa.
 
 II. Promover la formulación de programas educativos de licenciatura y postgrado en geriatría y gerontología, en todos los niveles de atención en salud, así como de atención integral a las personas adultas mayores dirigidos a personal técnico profesional y velará porque las instituciones de educación superior y de investigación científica incluyan la geriatría en sus currículas de medicina, y la gerontología en las demás carreras pertenecientes a las áreas de salud y ciencias sociales.
 

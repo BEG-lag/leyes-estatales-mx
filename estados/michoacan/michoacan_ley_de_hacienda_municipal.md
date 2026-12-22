@@ -14,6 +14,9 @@ audit: mas_reciente
 audit_date: '2026-12-19'
 congress_last_reform: '2022-12-22'
 audit_note: Incluye una reforma posterior a la que muestra el congreso del estado en su propia versión.
+numbering_gaps:
+  missing: 0
+  duplicated: 1
 ---
 
 # Ley de Hacienda Municipal del Estado de Michoacán de Ocampo

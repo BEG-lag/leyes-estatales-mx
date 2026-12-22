@@ -8,7 +8,7 @@ articles: 40
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20CAMBIO%20CLIMATICO.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2025-10-30'
 ---
@@ -587,8 +587,6 @@ DIP. JOSÉ FRANCISCO ACOSTA LLANES, PRESIDENTE; DIP. MA. DEL REFUGIO VÁZQUEZ RO
 
 DECRETO 508, LXV LEGISLATURA, PERIODICO OFICIAL 54 DE FECHA DOMINGO 7 DE JULIO DE 2013.
 
-\--------------------------------------------------------------------------------------------------------------
-
 DECRETO 126, LXVI LEGISLATURA, PERIODICO OFICIAL 4 EXTRAORDINARIO DE FECHA 18 DE MARZO DE 2014.
 
 ARTÍCULO ÚNICO.- Se reforman los artículos, 1, 3, 4 y 30 así mismo se adiciona el Capítulo XI y el artículo 40 de la Ley de Cambio Climático del Estado de Durango, para quedar como sigue:
@@ -604,8 +602,6 @@ El Ciudadano Gobernador Constitucional del Estado sancionará, promulgará y dis
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (25) veinticinco días del mes de Febrero del año (2014) dos mil catorce.
 
 DIP. CARLOS MATUK LÓPEZ DE NAVA, PRESIDENTE; DIP. JULIO RAMÍREZ FERNÁNDEZ, SECRETARIO; DIP. FERNANDO BARRAGÁN GUTIÉRREZ, SECRETARIO. RÚBRICAS.
-
-\------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 143, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 28 EXTRAORDINARIO DE FECHA 15 DE OCTUBRE DE 2019.
 
@@ -625,8 +621,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GABRIELA HERNÁNDEZ LÓPEZ, PRESIDENTA; DIP. ALEJANDRO JURADO FLORES, SECRETARIO; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------
-
 DECRETO 362, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 92 BIS DE FECHA 15 DE NOVIEMBRE DE 2020.
 
 ARTÍCULO SEGUNDO. - SE REFORMAN Y ADICIONAN LAS FRACCIONES XXV, XXVI Y XXVII AL ARTÍCULO 2, Y SE REFORMAN Y ADICIONAN LAS FRACIIONES VII, VIII Y IX DEL ARTÍCULO 14 DE LA LEY DE CAMBIO CLIMÁTICO DEL ESTADO DE DURANGO.
@@ -645,8 +639,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. RIGOBERTO QUIÑONEZ SAMANIEGO, PRESIDENTE; DIP. FRANCISCO JAVIER IBARRA JAQUEZ, SECRETARIO; DIP. JOSÉ LUIS ROCHA MEDINA, SECRETARIO. RÚBRICAS.
 
-\------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 497, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 11 EXTRAORDINARIO DE FECHA 23 DE MARZO DE 2021.
 
 ÚNICO. – SE ADICIONA LA FRACCION XXVII Y XXVIII AL ARTÍCULO 2; SE ADICIONA UN SEGUNDO PARRAFO AL ARTÍCULO 4; SE REFORMA LA FRACCIÓN VIII DEL ARTÍCULO 11, TODOS DE LA LEY DE CAMBIO CLIMATICO DEL ESTADO DE DURANGO.
@@ -663,11 +655,9 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. OTNIEL GARCÍA NAVARRO, PRESIDENTE; DIP. MARÍA ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. CINTHYA LETICIA MARTELL NEVAREZ, SECRETARIA. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------
-
 ÚNICO: Se Reforman la fracción III del artículo 7, el segundo párrafo del artículo 10, la fracción XI del artículo 11, la fracción VI del artículo 14, los artículos 32, 33, 34, 38, 39 primer párrafo y 40; Se Derogan la fracción XIX del artículo 2 y IV del artículo 8 todos de la LEY DE CAMBIO CLIMÁTICO DEL ESTADO DE DURANGO.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -697,8 +687,6 @@ Dado en el Salón de Sesiones del Congreso del Estado, en Victoria de Durango, D
 
 DIP. GABRIELA VÁZQUEZ CHACÓN PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO. SECRETARIO.
 
-\------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 204, LXX LEGISLATURA, PERIODICO OFICIAL No. 87 DE FECHA 30 DE OCTUBRE DE 2025.
 
 ARTÍCULO ÚNICO. –Se reforma el primer párrafo del artículo 3, la fracción IV del artículo 13, la fracción III del artículo 14 y la fracción XI del artículo 15; se adicionan las fracciones XII y XIII, recorriéndose la anterior XII de manera subsecuentes para ser la fracción XIV del artículo 15, todos de la Ley de Cambio Climático del Estado de Durango.
@@ -714,8 +702,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Congreso del Estado, en Victoria de Durango, Dgo., a los 08 (ocho) días del mes de octubre del año de 2025 (dos mil veinticinco).
 
 DIP. GABRIELA VÁZQUEZ CHACÓN PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO. SECRETARIO.
-
-\------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 207, LXX LEGISLATURA, PERIODICO OFICIAL No. 87 DE FECHA 30 DE OCTUBRE DE 2025.
 

@@ -6,6 +6,7 @@ jurisdiction: Nayarit
 last_reform: '2026-03-06'
 articles: 295
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/responsabilidades_administrativas_del_estado_de_nayarit_ley_de.docx
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
 audit: publicado
@@ -1843,8 +1844,6 @@ II. La que determine que no existe responsabilidad administrativa por parte de l
 Admisión o improcedencia del recurso de apelación. La Sala Colegiada de Recursos, deberá resolver en el plazo de tres días hábiles si admite el recurso, o lo desecha por encontrar motivo manifiesto e indudable de improcedencia.
 
 Si hubiera irregularidades en el escrito del recurso por no haber satisfecho los requisitos establecidos en el artículo 221 de esta Ley, se señalará al promovente en un plazo que no excederá de tres días hábiles, para que subsane las omisiones o corrija los defectos precisados en la providencia relativa.
-
-\|
 
 La Sala Colegiada de Recursos, dará vista a las partes para que en el término de tres días hábiles, manifiesten lo que a su derecho convenga; vencido este término se procederá a resolver con los elementos que obren en autos.
 

@@ -6,6 +6,7 @@ jurisdiction: Nayarit
 last_reform: '2015-11-25'
 articles: 33
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/prevencion_social_de_la_violencia_y_la_delincuencia_del_estado_de_nayarit_ley_para_la.doc
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
 audit: publicado

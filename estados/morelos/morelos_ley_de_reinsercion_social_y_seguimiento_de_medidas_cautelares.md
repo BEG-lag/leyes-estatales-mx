@@ -3,14 +3,17 @@ title: Ley de Reinserción Social y Seguimiento de Medidas Cautelares
 slug: morelos_ley_de_reinsercion_social_y_seguimiento_de_medidas_cautelares
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-30'
+last_reform: '2016-06-01'
 articles: 202
 source: https://marcojuridico.morelos.gob.mx/documentos/2773/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '2024-10-30'
+superseded_by: Ley Nacional de Ejecución Penal
+audit_note: 'La Ley Nacional de Ejecución Penal (DOF 16-06-2016, transitorio Tercero) abrogó las leyes estatales que regulan la ejecución de sanciones penales; los asuntos que ya estaban en trámite siguieron con la ley anterior. La última nota de reforma del texto es del 01-06-2016: confirma qué parte rige, si alguna.'
 ---
 
 # Ley de Reinserción Social y Seguimiento de Medidas Cautelares
@@ -93,17 +96,17 @@ XV.- Ley de Adolescentes.- Ley de Justicia para Adolescentes del Estado de Morel
 
 *REFORMA VIGENTE.- Reformadas las fracciones III y VIII por artículo DÉCIMO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decían: III.- Código de Procedimientos.- Los Capítulos Primero, Tercero, Quinto, y Séptimo del Título Décimo Cuarto del Código de Procedimientos Penales para el Estado Libre y Soberano de Morelos, publicado el 31 de marzo de 1946; el Código de Procedimientos Penales para el Estado de Morelos publicado el 7 de octubre de 1996 y el Código de Procedimientos Penales del Estado de Morelos vigente, publicado el 22 de noviembre de 2007, según corresponda de conformidad con el régimen transitorio para la entrada en vigor de éste último;*
 
-VIII.- Medidas Cautelares.- Las medidas cautelares personales, reales y las condiciones por cumplir restrictivas de la libertad personal o de otros derechos durante la suspensión condicional del proceso a prueba, así como las medidas de seguridad, impuestas por la autoridad judicial;
+*VIII.- Medidas Cautelares.- Las medidas cautelares personales, reales y las condiciones por cumplir restrictivas de la libertad personal o de otros derechos durante la suspensión condicional del proceso a prueba, así como las medidas de seguridad, impuestas por la autoridad judicial;*
 
 *REFORMA VIGENTE.- Reformadas las fracciones III, IV, V, VII y XIII por artículo Segundo del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decían: III.- Código de Procedimientos.- El Código de Procedimientos Penales del Estado de Morelos publicado el 7 de octubre de 1996 y el Código de Procedimientos Penales del Estado de Morelos vigente publicado el 22 de noviembre de 2007, según corresponda de conformidad con el régimen transitorio para la entrada en vigor de éste último;*
 
-IV. La Secretaría.- La Secretaría de Seguridad Pública del Estado de Morelos;
+*IV. La Secretaría.- La Secretaría de Seguridad Pública del Estado de Morelos;*
 
-V.-Subsecretaría.- La Subsecretaría de Reinserción Social, dependiente de la Secretaría de Seguridad Pública;
+*V.-Subsecretaría.- La Subsecretaría de Reinserción Social, dependiente de la Secretaría de Seguridad Pública;*
 
-VII.- Establecimientos penitenciarios.- Los Centros de Reinserción Social área varonil y femenil y Establecimientos Distritales, así como los centro especiales para la reclusión preventiva
+*VII.- Establecimientos penitenciarios.- Los Centros de Reinserción Social área varonil y femenil y Establecimientos Distritales, así como los centro especiales para la reclusión preventiva*
 
-XIII.- Dirección General para Adolescentes.- Dirección General de Ejecución de Medidas para Adolescentes
+*XIII.- Dirección General para Adolescentes.- Dirección General de Ejecución de Medidas para Adolescentes*
 
 *REFORMA SIN VIGENCIA.- Reformada la fracción III por artículo Segundo del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decía: III.- Código de Procedimientos.- El Código de Procedimientos Penales del Estado de Morelos publicado el 7 de octubre de 1996 y el Código de Procedimientos Penales del Estado de Morelos vigente publicado el 22 de noviembre de 2007, según corresponda de conformidad con el régimen transitorio para la entrada en vigor de éste último;*
 
@@ -215,11 +218,11 @@ VII. De la resolución pronunciada en la audiencia a que se refieren los incisos
 
 *REFORMA VIGENTE.- Reformadas las fracciones IV y V por artículo DÉCIMO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decían: IV. Tendrá las facultades, para el orden y disciplina en las audiencias contenidas en el Código de Procedimientos Penales.*
 
-V. Las resoluciones deberán emitirse inmediatamente después de concluido el debate. Excepcionalmente, en casos de extrema complejidad, el Juez podrá retirarse a deliberar su fallo en la forma establecida en el Código de Procedimientos Penales.
+*V. Las resoluciones deberán emitirse inmediatamente después de concluido el debate. Excepcionalmente, en casos de extrema complejidad, el Juez podrá retirarse a deliberar su fallo en la forma establecida en el Código de Procedimientos Penales.*
 
 *REFORMA VIGENTE.- Reformadas las fracciones I y VII por artículo Segundo del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decían: I. Notificará previamente a los intervinientes, entre ellos a la víctima u ofendido, al menos con siete días de anticipación a la celebración de la audiencia. Es imprescindible la presencia del Agente del Ministerio Público, el, o los funcionarios de la Subsecretaría que sean designados para tal efecto, el, o la sentenciada y su defensor. La presencia de la víctima u ofendido no será requisito de validez para la celebración de la audiencia, cuando por cualquier circunstancia no pudiere comparecer, o no sea su deseo hacerlo y quede constancia de ello.*
 
-VII. De la resolución pronunciada en la audiencia a que se refieren los incisos anteriores, deberá entregarse copia del archivo a la Subsecretaría y a la Procuraduría General de Justicia del Estado, para su conocimiento.
+*VII. De la resolución pronunciada en la audiencia a que se refieren los incisos anteriores, deberá entregarse copia del archivo a la Subsecretaría y a la Procuraduría General de Justicia del Estado, para su conocimiento.*
 
 ###### Artículo 11.
 
@@ -261,7 +264,7 @@ Las resoluciones emitidas por los Jueces de Ejecución de Sanciones respecto a l
 
 *REFORMA VIGENTE.- Reformada la denominación del Capítulo por artículo Segundo del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decía: CAPÍTULO TERCERO*
 
-DE LA SUBSECRETARÍA DE REINSERCIÓN SOCIAL
+*DE LA SUBSECRETARÍA DE REINSERCIÓN SOCIAL*
 
 ###### Artículo 14.
 
@@ -275,11 +278,11 @@ Esta Coordinación, contara con una Unidad de Asuntos Internos y un Consejo de H
 
 *REFORMA VIGENTE.- Reformado por artículo segundo del Decreto No. 583, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5401, de fecha 2016/06/01. Vigencia 2016/06/02. Antes decía: De la integración.*
 
-La Unidad de Reinserción Social estará integrada por las áreas necesarias para su adecuado funcionamiento en el marco de la Reinserción Social, normada en el artículo 18 Constitucional.
+*La Unidad de Reinserción Social estará integrada por las áreas necesarias para su adecuado funcionamiento en el marco de la Reinserción Social, normada en el artículo 18 Constitucional.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo Segundo del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decía: De la integración.*
 
-La Subsecretaría estará integrada por las Direcciones Generales necesarias para su adecuado funcionamiento en el marco, de la Reinserción Social normada en el Artículo 18 Constitucional.
+*La Subsecretaría estará integrada por las Direcciones Generales necesarias para su adecuado funcionamiento en el marco, de la Reinserción Social normada en el Artículo 18 Constitucional.*
 
 ###### Artículo 15.
 
@@ -329,21 +332,21 @@ i) Las demás que otras leyes y reglamentos establezcan.
 
 *REFORMA VIGENTE.- Reformados los incisos a), b), c) y d) de la fracción I por artículo DÉCIMO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decían: a) Realizar la evaluación de riesgos de cada imputado cuando esté detenido por el Ministerio Público antes de la audiencia de control de la detención.*
 
-b) Proporcionar información necesaria al Ministerio Público y la Defensa sugiriendo la medida cautelar más apropiada basada en el análisis de factores, circunstancias y perfil de cada detenido;
+*b) Proporcionar información necesaria al Ministerio Público y la Defensa sugiriendo la medida cautelar más apropiada basada en el análisis de factores, circunstancias y perfil de cada detenido;*
 
-c) Proporcionar a las partes la información necesaria para que éstas aporten los antecedentes necesarios a los jueces para que decidan sobre la necesidad de imponer, modificar, adicionar o extinguir medidas cautelares, de modo que el imputado cumpla con sus obligaciones procesales.
+*c) Proporcionar a las partes la información necesaria para que éstas aporten los antecedentes necesarios a los jueces para que decidan sobre la necesidad de imponer, modificar, adicionar o extinguir medidas cautelares, de modo que el imputado cumpla con sus obligaciones procesales.*
 
-d) Ejecutar las medidas cautelares de prisión preventiva, presentación periódica, en su caso, y localización electrónica;
+*d) Ejecutar las medidas cautelares de prisión preventiva, presentación periódica, en su caso, y localización electrónica;*
 
 *REFORMA VIGENTE.- Reformados los párrafos primero y segundo, el inciso d) de la fracción III por artículo Segundo del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decían: De las facultades de la Subsecretaria:*
 
-A la Subsecretaría de Reinserción Social le corresponderá:
+*A la Subsecretaría de Reinserción Social le corresponderá:*
 
-d) Elaborar los proyectos y proponer al titular del Poder Ejecutivo, por conducto del Secretario de Seguridad Pública las disposiciones normativas en materia penitenciaria; vigilar el cumplimiento de la Ley, su Reglamento y demás lineamientos de carácter interno de los establecimientos penitenciarios, con estricto apego al principio de no discriminación por género o de cualquier tipo y vigilar su exacta aplicación;
+*d) Elaborar los proyectos y proponer al titular del Poder Ejecutivo, por conducto del Secretario de Seguridad Pública las disposiciones normativas en materia penitenciaria; vigilar el cumplimiento de la Ley, su Reglamento y demás lineamientos de carácter interno de los establecimientos penitenciarios, con estricto apego al principio de no discriminación por género o de cualquier tipo y vigilar su exacta aplicación;*
 
 *REFORMA SIN VIGENCIA.- Reformado el inciso b) de la fracción I por artículo Segundo del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decía:*
 
-b) Proponer información necesaria al Ministerio Público y la Defensa sugiriendo la medida cautelar más apropiada basada en el análisis de factores, circunstancias y perfil de cada detenido;
+*b) Proponer información necesaria al Ministerio Público y la Defensa sugiriendo la medida cautelar más apropiada basada en el análisis de factores, circunstancias y perfil de cada detenido;*
 
 ###### Artículo 16.
 
@@ -373,7 +376,7 @@ Si la sentencia en procedimiento abreviado resulta absolutoria para el imputado,
 
 *REFORMA VIGENTE.- Reformados los párrafos segundo y tercero por artículo Segundo del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decían: Cuando el Juez de Control dicte sentencia en procedimiento abreviado que resulte condenatoria para el acusado, la Subsecretaría tendrá a su cargo la vigilancia de la ejecución de las penas o medidas de seguridad impuestas en la resolución.*
 
-Si la sentencia en procedimiento abreviado resulta absolutoria para el imputado, el propio Juez de Control remitirá su resolución a la Subsecretaría, para que se ejecute la revocación de las medidas cautelares impuestas, en su caso.
+*Si la sentencia en procedimiento abreviado resulta absolutoria para el imputado, el propio Juez de Control remitirá su resolución a la Subsecretaría, para que se ejecute la revocación de las medidas cautelares impuestas, en su caso.*
 
 #### CAPÍTULO CUARTO · AUTORIDADES AUXILIARES
 
@@ -405,11 +408,11 @@ VIII. La Secretaría de Desarrollo Social.
 
 *REFORMA VIGENTE.- Reformado el párrafo segundo y las fracciones I, III y VIII por artículo Segundo del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decían: Las autoridades auxiliares en materia de reinserción social deberán de coordinarse con la subsecretaría y el poder judicial a efecto de brindar auxilio en la ejecución de las medidas de seguridad y sanciones, en sus respectivos ámbitos de competencia y de conformidad con lo que establezca la presente Ley y su Reglamento. Serán autoridades auxiliares las siguientes:*
 
-I. La Secretaría de Finanzas y Planeación;
+*I. La Secretaría de Finanzas y Planeación;*
 
-III. La Secretaría del Trabajo y Productividad;
+*III. La Secretaría del Trabajo y Productividad;*
 
-VIII. La Secretaría de Desarrollo Humano y Social.
+*VIII. La Secretaría de Desarrollo Humano y Social.*
 
 ### TÍTULO TERCERO · DE LA REINSERCIÓN SOCIAL Y MEDIDAS CAUTELARES PARA ADULTOS
 
@@ -427,9 +430,9 @@ La Unidad de Reinserción Social, a través del área de evaluación de la unida
 
 *REFORMA VIGENTE.- Reformado por artículo DÉCIMO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decía: Evaluación de Riesgos.*
 
-La evaluación de riesgos es el análisis de las circunstancias personales, y socieconómicas y las demás que la autoridad determine, a petición de las partes, a efecto de imponer la medida cautelar idónea al imputado.
+*La evaluación de riesgos es el análisis de las circunstancias personales, y socieconómicas y las demás que la autoridad determine, a petición de las partes, a efecto de imponer la medida cautelar idónea al imputado.*
 
-La Unidad de Reinserción realizará la evaluación conforme al Reglamento de esta Ley.
+*La Unidad de Reinserción realizará la evaluación conforme al Reglamento de esta Ley.*
 
 *REFORMA SIN VIGENCIA.- Reformado el párrafo tercero por artículo Segundo del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decía: La Subsecretaría realizará la evaluación conforme al reglamento de esta Ley.*
 
@@ -449,7 +452,7 @@ A fin de verificar el cumplimiento a tal imposición, la Unidad de Reinserción 
 
 *REFORMA VIGENTE.- Reformado por artículo DÉCIMO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decía: Los medios para garantizar la libertad personal.*
 
-Cuando durante el procedimiento el Juez de Control haya impuesto la medida cautelar de garantía respecto a la libertad personal, esta se podrá hacer en cualquiera de las formas previstas en el Código de Procedimientos Penales.
+*Cuando durante el procedimiento el Juez de Control haya impuesto la medida cautelar de garantía respecto a la libertad personal, esta se podrá hacer en cualquiera de las formas previstas en el Código de Procedimientos Penales.*
 
 ##### SECCIÓN 2 · PROHIBICIÓN DE SALIR DEL PAÍS, DE LA LOCALIDAD DE LA CUAL RESIDE, O DEL ÁMBITO TERRITORIAL
 
@@ -465,9 +468,9 @@ El aviso a la autoridad señalada también se realizará en caso de sustitución
 
 *REFORMA VIGENTE.- Reformado por artículo DÉCIMO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decía: Prohibición de salir del país.*
 
-Cuando se determine la medida cautelar de prohibición de salir del país, se requerirá la entrega del pasaporte y demás documentos que permitan la salida del territorio nacional, remitiendo constancia de la resolución a la Secretaría de Gobierno para que, de conformidad con sus atribuciones, de aviso a las autoridades en materia de relaciones exteriores y a las consulares de otros países, para hacer efectiva la medida. El aviso a las autoridades señaladas también se realizará en caso de sustitución, modificación o cancelación de la medida.
+*Cuando se determine la medida cautelar de prohibición de salir del país, se requerirá la entrega del pasaporte y demás documentos que permitan la salida del territorio nacional, remitiendo constancia de la resolución a la Secretaría de Gobierno para que, de conformidad con sus atribuciones, de aviso a las autoridades en materia de relaciones exteriores y a las consulares de otros países, para hacer efectiva la medida. El aviso a las autoridades señaladas también se realizará en caso de sustitución, modificación o cancelación de la medida.*
 
-La Secretaría establecerá un lugar específico para el resguardo del pasaporte y demás documentos requeridos por la autoridad judicial para el fin de esta medida.
+*La Secretaría establecerá un lugar específico para el resguardo del pasaporte y demás documentos requeridos por la autoridad judicial para el fin de esta medida.*
 
 ###### Artículo 22.
 
@@ -499,9 +502,9 @@ La presentación a que se refiere este artículo se hará sin perjuicio de que e
 
 *REFORMA VIGENTE.- Reformado por artículo DÉCIMO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decía: Presentación periódica ante el Juez de Control.*
 
-Al dictarse la medida cautelar de presentación periódica, el sometido a la medida, acudirá ante la autoridad que designe el Juez de Control, con la periodicidad que autoridad judicial haya determinado, a efecto de informar sobre sus actividades.
+*Al dictarse la medida cautelar de presentación periódica, el sometido a la medida, acudirá ante la autoridad que designe el Juez de Control, con la periodicidad que autoridad judicial haya determinado, a efecto de informar sobre sus actividades.*
 
-La presentación a que se refiere el párrafo anterior se hará sin perjuicio de que el imputado pueda ser requerido en cualquier momento por el juzgador.
+*La presentación a que se refiere el párrafo anterior se hará sin perjuicio de que el imputado pueda ser requerido en cualquier momento por el juzgador.*
 
 ###### Artículo 24.
 
@@ -511,15 +514,15 @@ Derogado
 
 *REFORMA VIGENTE.- Derogado por artículo DÉCIMO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decía: Presentación ante la Unidad de Reinserción u otra autoridad.*
 
-Si corresponde aplicar la medida cautelar de presentación periódica ante la Unidad de Reinserción u otra autoridad, la persona sometida a la medida acudirá ante la Dependencia que se señale, con la periodicidad que se haya determinado, a efecto de informar sobre sus actividades.
+*Si corresponde aplicar la medida cautelar de presentación periódica ante la Unidad de Reinserción u otra autoridad, la persona sometida a la medida acudirá ante la Dependencia que se señale, con la periodicidad que se haya determinado, a efecto de informar sobre sus actividades.*
 
-La presentación a que se refiere el párrafo anterior se hará sin perjuicio de que el imputado pueda ser requerido en cualquier momento por el juzgador. Al dictarse la medida, el Juez de Control dará aviso inmediato a la Unidad de Reinserción, a efecto de estar en posibilidades de ejecutarla. Cuando la medida deba ejecutarse en algún distrito judicial donde la Unidad de Reinserción no tenga representación administrativa, dicha dependencia coordinará y vigilará su ejecución, por conducto de las autoridades municipales con las que tenga celebrados convenios de colaboración, llevando un registro permanente sobre el cumplimiento de la medida en aquellas instancias. En cualquier caso, la Unidad de Reinserción informará oportunamente al Ministerio Público sobre el cumplimiento de la medida, quien integrará el informe a la carpeta de investigación, para hacerlo del conocimiento de la Defensa.
+*La presentación a que se refiere el párrafo anterior se hará sin perjuicio de que el imputado pueda ser requerido en cualquier momento por el juzgador. Al dictarse la medida, el Juez de Control dará aviso inmediato a la Unidad de Reinserción, a efecto de estar en posibilidades de ejecutarla. Cuando la medida deba ejecutarse en algún distrito judicial donde la Unidad de Reinserción no tenga representación administrativa, dicha dependencia coordinará y vigilará su ejecución, por conducto de las autoridades municipales con las que tenga celebrados convenios de colaboración, llevando un registro permanente sobre el cumplimiento de la medida en aquellas instancias. En cualquier caso, la Unidad de Reinserción informará oportunamente al Ministerio Público sobre el cumplimiento de la medida, quien integrará el informe a la carpeta de investigación, para hacerlo del conocimiento de la Defensa.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo Segundo del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decía: Presentación ante la Subsecretaría u otra autoridad.*
 
-Si corresponde aplicar la medida cautelar de presentación periódica ante la Subsecretaría u otra autoridad, la persona sometida a la medida acudirá ante la Dependencia que se señale, con la periodicidad que se haya determinado, a efecto de informar sobre sus actividades.
+*Si corresponde aplicar la medida cautelar de presentación periódica ante la Subsecretaría u otra autoridad, la persona sometida a la medida acudirá ante la Dependencia que se señale, con la periodicidad que se haya determinado, a efecto de informar sobre sus actividades.*
 
-La presentación a que se refiere el párrafo anterior se hará sin perjuicio de que el imputado pueda ser requerido en cualquier momento por el juzgador. Al dictarse la medida, el Juez de Control dará aviso inmediato a la Subsecretaría, a efecto de estar en posibilidades de ejecutarla. Cuando la medida deba ejecutarse en algún distrito judicial donde la Subsecretaría no tenga representación administrativa, dicha dependencia coordinará y vigilará su ejecución, por conducto de las autoridades municipales con las que tenga celebrados convenios de colaboración, llevando un registro permanente sobre el cumplimiento de la medida en aquellas instancias. En cualquier caso, la Subsecretaría informará oportunamente al Ministerio Público sobre el cumplimiento de la medida, quien integrará el informe a la carpeta de investigación, para hacerlo del conocimiento de la Defensa.
+*La presentación a que se refiere el párrafo anterior se hará sin perjuicio de que el imputado pueda ser requerido en cualquier momento por el juzgador. Al dictarse la medida, el Juez de Control dará aviso inmediato a la Subsecretaría, a efecto de estar en posibilidades de ejecutarla. Cuando la medida deba ejecutarse en algún distrito judicial donde la Subsecretaría no tenga representación administrativa, dicha dependencia coordinará y vigilará su ejecución, por conducto de las autoridades municipales con las que tenga celebrados convenios de colaboración, llevando un registro permanente sobre el cumplimiento de la medida en aquellas instancias. En cualquier caso, la Subsecretaría informará oportunamente al Ministerio Público sobre el cumplimiento de la medida, quien integrará el informe a la carpeta de investigación, para hacerlo del conocimiento de la Defensa.*
 
 ##### SECCIÓN 4 · LOCALIZADORES ELECTRÓNICOS
 
@@ -535,13 +538,13 @@ La ejecución de la medida estará sujeta a la normatividad reglamentaria sobre 
 
 *REFORMA VIGENTE.- Reformado por artículo DÉCIMO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decía: Sistema de monitoreo electrónico.*
 
-Al dictarse la medida cautelar de fijación de localizadores electrónicos a distancia al imputado, la resolución del Juez de Control se comunicará directamente a la Unidad de Reinserción, a efecto de que dicha autoridad la ejecute.
+*Al dictarse la medida cautelar de fijación de localizadores electrónicos a distancia al imputado, la resolución del Juez de Control se comunicará directamente a la Unidad de Reinserción, a efecto de que dicha autoridad la ejecute.*
 
-La ejecución de la medida estará sujeta a la normatividad reglamentaria sobre el Programa de Monitoreo Electrónico a Distancia, que al efecto emita el Poder Ejecutivo del Estado.
+*La ejecución de la medida estará sujeta a la normatividad reglamentaria sobre el Programa de Monitoreo Electrónico a Distancia, que al efecto emita el Poder Ejecutivo del Estado.*
 
 *REFORMA SIN VIGENCIA.- Reformados los párrafo segundo y tercero por artículo Segundo del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decían: Al dictarse la medida cautelar de fijación de localizadores electrónicos a distancia al imputado, la resolución del Juez de Control se comunicará directamente a la Subsecretaría, a efecto de que dicha autoridad la ejecute.*
 
-La ejecución de la medida estará sujeta a la normatividad reglamentaria sobre el Programa de Monitoreo Electrónico a Distancia, que al efecto emita la Secretaría
+*La ejecución de la medida estará sujeta a la normatividad reglamentaria sobre el Programa de Monitoreo Electrónico a Distancia, que al efecto emita la Secretaría*
 
 ##### SECCIÓN 5 · SOMETIMIENTO AL CUIDADO O VIGILANCIA DE UNA PERSONA O INSTITUCIÓN DETERMINADA O INTERNAMIENTO A INSTITUCIÓN DETERMINADA
 
@@ -561,7 +564,7 @@ En caso de ser una Institución determinada la que se queda al cuidado del imput
 
 *REFORMA VIGENTE.- Reformado por artículo DÉCIMO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decía: Ejecución de la medida.*
 
-Cuando durante el procedimiento penal se determine la medida cautelar de someterse al cuidado o vigilancia, de alguna persona o institución determinada por el Juez de Control, o dicha particularidad se imponga como condición en la suspensión condicional del proceso a prueba, se señalará, a quien resulte responsable de la ejecución, las modalidades que con la medida o condición se habrán de cumplir, así como la periodicidad con la que deberá informar de dichas modalidades a la Unidad de Reinserción.
+*Cuando durante el procedimiento penal se determine la medida cautelar de someterse al cuidado o vigilancia, de alguna persona o institución determinada por el Juez de Control, o dicha particularidad se imponga como condición en la suspensión condicional del proceso a prueba, se señalará, a quien resulte responsable de la ejecución, las modalidades que con la medida o condición se habrán de cumplir, así como la periodicidad con la que deberá informar de dichas modalidades a la Unidad de Reinserción.*
 
 *REFORMA SIN VIGENCIA.- Reformado el párrafo segundo por artículo Segundo del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decía: Cuando durante el procedimiento penal se determine la medida cautelar de someterse al cuidado o vigilancia, de alguna persona o institución determinada por el Juez de Control, o dicha particularidad se imponga como condición en la suspensión condicional del proceso a prueba, se señalará, a quien resulte responsable de la ejecución, las modalidades que con la medida o condición se habrán de cumplir, así como la periodicidad con la que deberá informar de dichas modalidades a la Subsecretaría.*
 
@@ -581,7 +584,7 @@ Cuando el Juzgador decrete la presente medida, establecerá el lugar, tiempo y l
 
 *REFORMA VIGENTE.- Reformado por artículo DÉCIMO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decía: Arraigo Domiciliario sin vigilancia.*
 
-Cuando se decrete el Arraigo Domiciliario sin vigilancia, el Juez de control establecerá el lugar en donde habrá de cumplirse. El Juez de Control comunicará en su resolución el tiempo por el que habrá de mantenerse la medida y, en su caso, las condiciones particulares de su cumplimiento.
+*Cuando se decrete el Arraigo Domiciliario sin vigilancia, el Juez de control establecerá el lugar en donde habrá de cumplirse. El Juez de Control comunicará en su resolución el tiempo por el que habrá de mantenerse la medida y, en su caso, las condiciones particulares de su cumplimiento.*
 
 ###### Artículo 28.
 
@@ -591,7 +594,7 @@ Derogado
 
 *REFORMA VIGENTE.- Derogado por artículo Décimo Tercero del Decreto No. 1310, publicado en el Periódico Oficial “Tierra y Libertad” No. 5172 de fecha 2014/03/26. Vigencia 2014/03/27. Antes decía: Arraigo Domiciliario con modalidades.*
 
-Si se decreta el Arraigo Domiciliario con modalidades, además de cumplir con lo dispuesto en el artículo anterior, el Juez de Control determinará en su resolución las modalidades que acompañen al cumplimiento de dicha medida, las cuales no podrán desvirtuar la naturaleza de la misma. Si la modalidad se trata de vigilancia de la autoridad, se comunicará el proveído a la Secretaría de Seguridad Pública Estatal o Municipal, en su caso, en donde se determine la vigilancia permanente o intermitente del imputado en el domicilio señalado.
+*Si se decreta el Arraigo Domiciliario con modalidades, además de cumplir con lo dispuesto en el artículo anterior, el Juez de Control determinará en su resolución las modalidades que acompañen al cumplimiento de dicha medida, las cuales no podrán desvirtuar la naturaleza de la misma. Si la modalidad se trata de vigilancia de la autoridad, se comunicará el proveído a la Secretaría de Seguridad Pública Estatal o Municipal, en su caso, en donde se determine la vigilancia permanente o intermitente del imputado en el domicilio señalado.*
 
 ##### SECCIÓN 7 · PROHIBICIÓN DE CONCURRIR A DETERMINADAS REUNIONES,
 
@@ -611,9 +614,9 @@ Cuando esta medida sea impuesta, la unidad competente en medidas cautelares y sa
 
 *REFORMA VIGENTE.- Reformado por artículo DÉCIMO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decía: Ejecución de la medida.*
 
-Al determinarse la prohibición de acudir a determinadas reuniones o de visitar ciertos lugares, se comunicará la resolución a las policías municipales y en su defecto a la estatal o a otros cuerpos de seguridad pública en el Estado, en su caso, con la finalidad de que sea ejercida la vigilancia pertinente sobre el imputado en el cumplimiento de esa determinación, en la que indicará específicamente las restricciones impuestas.
+*Al determinarse la prohibición de acudir a determinadas reuniones o de visitar ciertos lugares, se comunicará la resolución a las policías municipales y en su defecto a la estatal o a otros cuerpos de seguridad pública en el Estado, en su caso, con la finalidad de que sea ejercida la vigilancia pertinente sobre el imputado en el cumplimiento de esa determinación, en la que indicará específicamente las restricciones impuestas.*
 
-La autoridad ejecutora informará sobre el cumplimiento de la medida con la periodicidad determinada por la autoridad judicial.
+*La autoridad ejecutora informará sobre el cumplimiento de la medida con la periodicidad determinada por la autoridad judicial.*
 
 ##### SECCIÓN 8 · PROHIBICIÓN DE CONVIVIR, ACERCARSE O COMUNICARSE CON DETERMINADAS PERSONAS, CON LAS VÍCTIMAS U OFENDIDOS O TESTIGOS, SIEMPRE QUE NO SE AFECTE EL DERECHO DE DEFENSA
 
@@ -633,7 +636,7 @@ Se girará oficio a la Comisión Estatal de Seguridad Pública, a efecto de que 
 
 *REFORMA VIGENTE.- Reformado por artículo DÉCIMO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decía: Ejecución de la medida.*
 
-Al imponerse la medida de prohibición de convivencia, comunicación o acercamiento a personas determinadas, se aplicará, en lo conducente, lo dispuesto en el artículo anterior.
+*Al imponerse la medida de prohibición de convivencia, comunicación o acercamiento a personas determinadas, se aplicará, en lo conducente, lo dispuesto en el artículo anterior.*
 
 ##### SECCIÓN 9 · OTRAS MEDIDAS CAUTELARES
 
@@ -679,7 +682,7 @@ La unidad competente en medidas cautelares y salidas alternas, mediante los medi
 
 *REFORMA VIGENTE.- Reformado por artículo DÉCIMO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decía: Ejecución de la medida.*
 
-Si se decreta la medida cautelar de separación del domicilio del imputado, se comunicará el proveído a las corporaciones municipales y en su defecto a la estatal o a otros cuerpos de Seguridad Pública en el Estado, para su efectivo cumplimiento.
+*Si se decreta la medida cautelar de separación del domicilio del imputado, se comunicará el proveído a las corporaciones municipales y en su defecto a la estatal o a otros cuerpos de Seguridad Pública en el Estado, para su efectivo cumplimiento.*
 
 ##### SECCIÓN 2 · INTERNAMIENTO
 
@@ -693,7 +696,7 @@ Derogado
 
 *REFORMA VIGENTE.- Derogado por artículo DÉCIMO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decía: Ejecución de la medida.*
 
-Al pronunciarse sobre la imposición de medidas cautelares, el Juez de Control podrá decretar el internamiento del imputado en centro de salud u hospital psiquiátrico, cuando su estado de salud así lo amerite. De verificarse lo anterior, se remitirá la resolución a la Secretaría de Salud, que auxiliará a la Unidad de Reinserción en la vigilancia de la medida en centros de salud u hospitales públicos o privados, tomando en cuenta la elección del imputado o de sus representantes, y de acuerdo con las posibilidades económicas del mismo. Durante la ejecución, la Secretaría de Salud informará periódicamente y en su caso podrá opinar sobre la conveniencia de mantener, revisar, sustituir, modificar o cancelar la medida.
+*Al pronunciarse sobre la imposición de medidas cautelares, el Juez de Control podrá decretar el internamiento del imputado en centro de salud u hospital psiquiátrico, cuando su estado de salud así lo amerite. De verificarse lo anterior, se remitirá la resolución a la Secretaría de Salud, que auxiliará a la Unidad de Reinserción en la vigilancia de la medida en centros de salud u hospitales públicos o privados, tomando en cuenta la elección del imputado o de sus representantes, y de acuerdo con las posibilidades económicas del mismo. Durante la ejecución, la Secretaría de Salud informará periódicamente y en su caso podrá opinar sobre la conveniencia de mantener, revisar, sustituir, modificar o cancelar la medida.*
 
 *REFORMA SIN VIGENCIA.- Reformado el párrafo segundo por artículo Segundo del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decía: Al pronunciarse sobre la imposición de medidas cautelares, el Juez de Control podrá decretar el internamiento del imputado en centro de salud u hospital psiquiátrico, cuando su estado de salud así lo amerite. De verificarse lo anterior, se remitirá la resolución a la Secretaría de Salud, que auxiliará a la Subsecretaría en la vigilancia de la medida en centros de salud u hospitales públicos o privados, tomando en cuenta la elección del imputado o de sus representantes, y de acuerdo con las posibilidades económicas del mismo. Durante la ejecución, la Secretaría de Salud informará periódicamente y en su caso podrá opinar sobre la conveniencia de mantener, revisar, sustituir, modificar o cancelar la medida.*
 
@@ -711,7 +714,7 @@ Derogado
 
 *REFORMA VIGENTE.- Derogado por artículo DÉCIMO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decía: Ejecución de la medida.*
 
-Al determinarse la medida de observación de buena conducta individual, familiar y social, se comunicará la resolución a la Secretaría de Desarrollo Social para que por conducto del Sistema DIF Morelos o las autoridades correspondientes sea ejercida la vigilancia pertinente sobre el imputado en el cumplimiento de esa determinación, realizando las visitas domiciliarias y entrevistas que las autoridades estimen pertinentes. La autoridad ejecutora informará sobre el cumplimiento.
+*Al determinarse la medida de observación de buena conducta individual, familiar y social, se comunicará la resolución a la Secretaría de Desarrollo Social para que por conducto del Sistema DIF Morelos o las autoridades correspondientes sea ejercida la vigilancia pertinente sobre el imputado en el cumplimiento de esa determinación, realizando las visitas domiciliarias y entrevistas que las autoridades estimen pertinentes. La autoridad ejecutora informará sobre el cumplimiento.*
 
 *REFORMA SIN VIGENCIA.- Reformado el párrafo segundo por artículo Segundo del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decía: Al determinarse la medida de observación de buena conducta individual, familiar y social, se comunicará la resolución a la secretaría de Desarrollo Humano y Social para que por conducto del Sistema DIF Morelos o las autoridades correspondientes sea ejercida la vigilancia pertinente sobre el imputado en el cumplimiento de esa determinación, realizando las visitas domiciliarias y entrevistas que las autoridades estimen pertinentes. La autoridad ejecutora informará sobre el cumplimiento.*
 
@@ -729,7 +732,7 @@ Derogado
 
 *REFORMA VIGENTE.- Derogado por artículo DÉCIMO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decía: Ejecución de la medida.*
 
-Al determinarse la medida de prohibición de salir de un lugar determinado entre ciertas horas del día o la noche, se comunicará la resolución a las policías municipales y en su defecto a la estatal o a otros cuerpos de seguridad pública en el Estado, en su caso, con la finalidad de que sea ejercida la vigilancia pertinente sobre el imputado en el cumplimiento de esa determinación, en la que indicará específicamente las restricciones impuestas. La autoridad ejecutora informará sobre el cumplimiento de la medida con la periodicidad determinada por la autoridad judicial.
+*Al determinarse la medida de prohibición de salir de un lugar determinado entre ciertas horas del día o la noche, se comunicará la resolución a las policías municipales y en su defecto a la estatal o a otros cuerpos de seguridad pública en el Estado, en su caso, con la finalidad de que sea ejercida la vigilancia pertinente sobre el imputado en el cumplimiento de esa determinación, en la que indicará específicamente las restricciones impuestas. La autoridad ejecutora informará sobre el cumplimiento de la medida con la periodicidad determinada por la autoridad judicial.*
 
 ##### SECCIÓN 5 · PRISIÓN PREVENTIVA
 
@@ -793,7 +796,7 @@ Cuando durante el procedimiento el Juez de control haya impuesto la medida caute
 
 *REFORMA VIGENTE.- Reformado por artículo DÉCIMO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decía: Embargo precautorio.*
 
-Al decretarse la medida cautelar de embargo precautorio, se remitirá la resolución a la Secretaría de Hacienda, para los efectos del Capítulo Quinto del Título VII, del Código de Procedimientos Penales del Estado de Morelos, publicado el 22 de noviembre de 2007.
+*Al decretarse la medida cautelar de embargo precautorio, se remitirá la resolución a la Secretaría de Hacienda, para los efectos del Capítulo Quinto del Título VII, del Código de Procedimientos Penales del Estado de Morelos, publicado el 22 de noviembre de 2007.*
 
 *REFORMA SIN VIGENCIA.- Reformado el párrafo segundo por artículo Segundo del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decía: Al decretarse la medida cautelar de embargo precautorio, se remitirá la resolución a la Secretaría de Finanzas y Planeación, para los efectos del Capítulo V, Título Séptimo, del Código de Procedimientos Penales.*
 
@@ -859,43 +862,43 @@ El Juez de control preguntará al imputado si se obliga a cumplir con las condic
 
 *REFORMA VIGENTE.- Reformado por artículo DÉCIMO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decía: Coordinación para la ejecución y vigilancia de las condiciones.*
 
-La coordinación interinstitucional para la ejecución y vigilancia de las condiciones por cumplir, durante la suspensión del proceso a prueba, en los términos del Código de Procedimientos Penales referido en el artículo precedente, se llevará a cabo de la siguiente manera:
+*La coordinación interinstitucional para la ejecución y vigilancia de las condiciones por cumplir, durante la suspensión del proceso a prueba, en los términos del Código de Procedimientos Penales referido en el artículo precedente, se llevará a cabo de la siguiente manera:*
 
-I.- Residir en un lugar determinado.- Se sujetará a las disposiciones de ejecución de la medida cautelar de prohibición de salir del ámbito territorial que fije el Juez de Control;
+*I.- Residir en un lugar determinado.- Se sujetará a las disposiciones de ejecución de la medida cautelar de prohibición de salir del ámbito territorial que fije el Juez de Control;*
 
-II.- Frecuentar o dejar de frecuentar determinados lugares o personas.- Se sujetará a las disposiciones de ejecución de las medidas cautelares de prohibición de concurrir a determinadas reuniones o de visitar ciertos lugares y de convivir o comunicarse con personas determinadas;
+*II.- Frecuentar o dejar de frecuentar determinados lugares o personas.- Se sujetará a las disposiciones de ejecución de las medidas cautelares de prohibición de concurrir a determinadas reuniones o de visitar ciertos lugares y de convivir o comunicarse con personas determinadas;*
 
-III.- Abstenerse de consumir drogas o estupefacientes o de abusar de las bebidas alcohólicas.- Quedará sujeta a la revisión de la Unidad de Reinserción con el auxilio de la Secretaría de Salud, la que por conducto de las instituciones correspondientes, y a solicitud de la Unidad de Reinserción, practicará periódicamente exámenes, evaluaciones u otro tipo de procedimientos de demostración, informando oportunamente de ello, para los efectos procesales conducentes;
+*III.- Abstenerse de consumir drogas o estupefacientes o de abusar de las bebidas alcohólicas.- Quedará sujeta a la revisión de la Unidad de Reinserción con el auxilio de la Secretaría de Salud, la que por conducto de las instituciones correspondientes, y a solicitud de la Unidad de Reinserción, practicará periódicamente exámenes, evaluaciones u otro tipo de procedimientos de demostración, informando oportunamente de ello, para los efectos procesales conducentes;*
 
-IV.- Participar en programas especiales para la prevención y tratamiento de adicciones.- Quedará sujeta a la revisión por parte de la Unidad de Reinserción con el auxilio de la Secretaría de Salud, que incorporará al imputado para su participación en dichos programas, informando sobre su cumplimiento;
+*IV.- Participar en programas especiales para la prevención y tratamiento de adicciones.- Quedará sujeta a la revisión por parte de la Unidad de Reinserción con el auxilio de la Secretaría de Salud, que incorporará al imputado para su participación en dichos programas, informando sobre su cumplimiento;*
 
-V.- Comenzar o finalizar la escolaridad básica si no la ha cumplido; aprender una profesión u oficio o seguir cursos de capacitación en el lugar o la institución que determine el Juez de Control.- Quedará sujeta a la revisión por parte de la Unidad de Reinserción con el auxilio de la Secretaría de Educación, que dará seguimiento a la incorporación del imputado a alguno de los establecimientos penitenciarios que ofrezcan servicios educativos o de capacitación para el trabajo, informando a la mencionada Unidad sobre los avances programáticos que alcance el imputado, así como de la culminación de los estudios, en su caso;
+*V.- Comenzar o finalizar la escolaridad básica si no la ha cumplido; aprender una profesión u oficio o seguir cursos de capacitación en el lugar o la institución que determine el Juez de Control.- Quedará sujeta a la revisión por parte de la Unidad de Reinserción con el auxilio de la Secretaría de Educación, que dará seguimiento a la incorporación del imputado a alguno de los establecimientos penitenciarios que ofrezcan servicios educativos o de capacitación para el trabajo, informando a la mencionada Unidad sobre los avances programáticos que alcance el imputado, así como de la culminación de los estudios, en su caso;*
 
-VI.- Prestar servicio social a favor del Estado o de instituciones de beneficencia pública o privada.- Quedará sujeta a la revisión de la Unidad de Reinserción con auxilio de la Secretaría de Desarrollo Social, la que inscribirá al imputado en un listado especial de prestadores de servicio y le indicará la institución en la que deba realizarse, el horario en el que se cumplirá, así como las labores que desempeñará. Asimismo, auxiliará en la supervisión en el trabajo del imputado periódicamente, e informará sobre su cumplimiento;
+*VI.- Prestar servicio social a favor del Estado o de instituciones de beneficencia pública o privada.- Quedará sujeta a la revisión de la Unidad de Reinserción con auxilio de la Secretaría de Desarrollo Social, la que inscribirá al imputado en un listado especial de prestadores de servicio y le indicará la institución en la que deba realizarse, el horario en el que se cumplirá, así como las labores que desempeñará. Asimismo, auxiliará en la supervisión en el trabajo del imputado periódicamente, e informará sobre su cumplimiento;*
 
-VII.- Someterse a tratamiento médico o psicológico, de preferencia en instituciones públicas.- Se sujetará, en lo conducente, a las disposiciones de ejecución de la medida cautelar de internamiento en centro de salud u hospital psiquiátrico;
+*VII.- Someterse a tratamiento médico o psicológico, de preferencia en instituciones públicas.- Se sujetará, en lo conducente, a las disposiciones de ejecución de la medida cautelar de internamiento en centro de salud u hospital psiquiátrico;*
 
-VIII.- Permanecer en un trabajo o empleo, o adquirir, en el plazo que el Juez de Control determine, un oficio, arte, industria o profesión, si no tiene medios propios de subsistencia.- Se sujetará, en lo conducente, a lo dispuesto en la fracción V del presente artículo. Si la condición consiste en conseguir empleo, se dará intervención a la dependencia de la Secretaría del Trabajo del Estado;
+*VIII.- Permanecer en un trabajo o empleo, o adquirir, en el plazo que el Juez de Control determine, un oficio, arte, industria o profesión, si no tiene medios propios de subsistencia.- Se sujetará, en lo conducente, a lo dispuesto en la fracción V del presente artículo. Si la condición consiste en conseguir empleo, se dará intervención a la dependencia de la Secretaría del Trabajo del Estado;*
 
-IX.- Someterse a la vigilancia que determine el Juez de Control - Se sujetará a las disposiciones de ejecución de la medida cautelar de sometimiento al cuidado o vigilancia de una persona o institución determinada que informe regularmente al Juez;
+*IX.- Someterse a la vigilancia que determine el Juez de Control - Se sujetará a las disposiciones de ejecución de la medida cautelar de sometimiento al cuidado o vigilancia de una persona o institución determinada que informe regularmente al Juez;*
 
-X.- No poseer ni portar armas.- Al decretarse esta condición, se dará aviso a los cuerpos de Seguridad Pública en el Estado, para llevar un registro de la condición impuesta, a efecto de que en un evento posterior en el que constate su incumplimiento, se dé aviso al Juez de Control para los efectos procesales correspondientes;
+*X.- No poseer ni portar armas.- Al decretarse esta condición, se dará aviso a los cuerpos de Seguridad Pública en el Estado, para llevar un registro de la condición impuesta, a efecto de que en un evento posterior en el que constate su incumplimiento, se dé aviso al Juez de Control para los efectos procesales correspondientes;*
 
-XI.- Abstenerse de viajar al extranjero.- Se sujetará a las disposiciones de ejecución de la medida cautelar de prohibición de salir del país;
+*XI.- Abstenerse de viajar al extranjero.- Se sujetará a las disposiciones de ejecución de la medida cautelar de prohibición de salir del país;*
 
-XII.- Cumplir con los deberes de deudor alimentario.- En su cumplimiento, quedará sujeta al aviso que los acreedores alimentarios o sus representantes formulen al Juez de Control.
+*XII.- Cumplir con los deberes de deudor alimentario.- En su cumplimiento, quedará sujeta al aviso que los acreedores alimentarios o sus representantes formulen al Juez de Control.*
 
 *REFORMA SIN VIGENCIA.- Reformado el párrafo segundo y las fracciones III, IV, V, VI, y VIII por artículo Segundo del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decían: La coordinación interinstitucional para la ejecución y vigilancia de las condiciones por cumplir, durante la suspensión del proceso a prueba, en los términos del Código de Procedimientos Penales, se llevará a cabo de la siguiente manera:*
 
-III.- Abstenerse de consumir drogas o estupefacientes o de abusar de las bebidas alcohólicas; Quedará sujeta a la revisión de la Subsecretaría con el auxilio de la Secretaría de Salud, la que por conducto de las instituciones correspondientes, y a solicitud de la Subsecretaría, practicará periódicamente exámenes, evaluaciones u otro tipo de procedimientos de demostración, informando oportunamente de ello, para los efectos procesales conducentes;
+*III.- Abstenerse de consumir drogas o estupefacientes o de abusar de las bebidas alcohólicas; Quedará sujeta a la revisión de la Subsecretaría con el auxilio de la Secretaría de Salud, la que por conducto de las instituciones correspondientes, y a solicitud de la Subsecretaría, practicará periódicamente exámenes, evaluaciones u otro tipo de procedimientos de demostración, informando oportunamente de ello, para los efectos procesales conducentes;*
 
-IV.- Participar en programas especiales para la prevención y tratamiento de adicciones.- Quedará sujeta a la revisión por parte de la Subsecretaria con el auxilio de la Secretaría de Salud, que incorporará al imputado para su participación en dichos programas, informando sobre su cumplimiento;
+*IV.- Participar en programas especiales para la prevención y tratamiento de adicciones.- Quedará sujeta a la revisión por parte de la Subsecretaria con el auxilio de la Secretaría de Salud, que incorporará al imputado para su participación en dichos programas, informando sobre su cumplimiento;*
 
-V.- Comenzar o finalizar la escolaridad básica si no la ha cumplido; aprender una profesión u oficio o seguir cursos de capacitación en el lugar o la institución que determine el Juez de Control.- Quedará sujeta a la revisión por parte de la Subsecretaría con el auxilio de la Secretaría de Educación, que dará seguimiento a la incorporación del imputado a alguno de los establecimientos penitenciarios que ofrezcan servicios educativos o de capacitación para el trabajo, informando a la Subsecretaria sobre los avances programáticos que alcance el imputado, así como de la culminación de los estudios, en su caso;
+*V.- Comenzar o finalizar la escolaridad básica si no la ha cumplido; aprender una profesión u oficio o seguir cursos de capacitación en el lugar o la institución que determine el Juez de Control.- Quedará sujeta a la revisión por parte de la Subsecretaría con el auxilio de la Secretaría de Educación, que dará seguimiento a la incorporación del imputado a alguno de los establecimientos penitenciarios que ofrezcan servicios educativos o de capacitación para el trabajo, informando a la Subsecretaria sobre los avances programáticos que alcance el imputado, así como de la culminación de los estudios, en su caso;*
 
-VI.- Prestar servicio social a favor del Estado o de instituciones de beneficencia pública o privada.- Quedará sujeta a la revisión de la Subsecretaría con auxilio de la Secretaría de Desarrollo Humano, la que inscribirá al imputado en un listado especial de prestadores de servicio y le indicará la institución en la que deba realizarse, el horario en el que se cumplirá, así como las labores que desempeñará. Asimismo, auxiliará en la supervisión en el trabajo del imputado periódicamente, e informará sobre su cumplimiento;
+*VI.- Prestar servicio social a favor del Estado o de instituciones de beneficencia pública o privada.- Quedará sujeta a la revisión de la Subsecretaría con auxilio de la Secretaría de Desarrollo Humano, la que inscribirá al imputado en un listado especial de prestadores de servicio y le indicará la institución en la que deba realizarse, el horario en el que se cumplirá, así como las labores que desempeñará. Asimismo, auxiliará en la supervisión en el trabajo del imputado periódicamente, e informará sobre su cumplimiento;*
 
-VIII.- Permanecer en un trabajo o empleo, o adquirir, en el plazo que el Juez de Control determine, un oficio, arte, industria o profesión, si no tiene medios propios de subsistencia.- Se sujetará, en lo conducente, a lo dispuesto en la fracción V del presente artículo. Si la condición consiste en conseguir trabajo, oficio o empleo, se dará intervención a la dependencia de la Secretaría del Trabajo y Productividad del Estado;
+*VIII.- Permanecer en un trabajo o empleo, o adquirir, en el plazo que el Juez de Control determine, un oficio, arte, industria o profesión, si no tiene medios propios de subsistencia.- Se sujetará, en lo conducente, a lo dispuesto en la fracción V del presente artículo. Si la condición consiste en conseguir trabajo, oficio o empleo, se dará intervención a la dependencia de la Secretaría del Trabajo y Productividad del Estado;*
 
 #### CAPÍTULO SEXTO · DISPOSICIONES COMUNES A LAS MEDIDAS CAUTELARES
 
@@ -915,7 +918,7 @@ También a petición de parte emitirá reportes a las partes respecto del seguim
 
 *REFORMA VIGENTE.- Reformado por artículo DÉCIMO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decía: Irregularidades o incumplimiento de las medidas.*
 
-Si durante el período de cumplimiento de las medidas cautelares o condiciones, la autoridad, persona o institución auxiliar observa o da cuenta de incumplimiento o de cualquier irregularidad, dará aviso inmediato a la Unidad de Reinserción, que a su vez informará al Ministerio Público para los efectos legales procesales.
+*Si durante el período de cumplimiento de las medidas cautelares o condiciones, la autoridad, persona o institución auxiliar observa o da cuenta de incumplimiento o de cualquier irregularidad, dará aviso inmediato a la Unidad de Reinserción, que a su vez informará al Ministerio Público para los efectos legales procesales.*
 
 *REFORMA SIN VIGENCIA.- Reformado el párrafo segundo por artículo Segundo del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decía: Si durante el período de cumplimiento de las medidas cautelares o condiciones, la autoridad, persona o institución auxiliar observa o da cuenta de incumplimiento o de cualquier irregularidad, dará aviso inmediato a la Subsecretaría, que a su vez informará al Ministerio Público para los efectos legales procesales.*
 
@@ -929,7 +932,7 @@ La unidad competente en medidas cautelares y salidas alternas suspenderá la sup
 
 *REFORMA VIGENTE.- Reformado por artículo DÉCIMO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decía: Sustitución, modificación o cancelación de las medidas cautelares o condiciones.*
 
-Cuando se modifiquen, sustituyan o cancelen las medidas cautelares impuestas al imputado, el Juez de Control informará a la Unidad de Reinserción dicha determinación, así como de la revocación o cesación provisional de los efectos de la suspensión del proceso a prueba, en su caso.
+*Cuando se modifiquen, sustituyan o cancelen las medidas cautelares impuestas al imputado, el Juez de Control informará a la Unidad de Reinserción dicha determinación, así como de la revocación o cesación provisional de los efectos de la suspensión del proceso a prueba, en su caso.*
 
 *REFORMA SIN VIGENCIA.- Reformado el párrafo segundo por artículo Segundo del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decía: Cuando se modifiquen, sustituyan o cancelen las medidas cautelares impuestas al imputado, el Juez de Control informará a la Subsecretaría dicha determinación, así como de la revocación o cesación provisional de los efectos de la suspensión del proceso a prueba, en su caso.*
 
@@ -943,11 +946,11 @@ La comunicación entre el Ministerio Público, la defensa y las autoridades señ
 
 *REFORMA VIGENTE.- Reformado por artículo DÉCIMO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decía: Coordinación de comunicaciones.*
 
-La comunicación entre el Ministerio Público y la Defensa y las autoridades señaladas como auxiliares, salvo disposición en contrario, se llevará a cabo por conducto de la Unidad de Reinserción, quien además llevará un registro general sobre las medidas cautelares y condiciones decretadas, la sustitución, modificación o cancelación de las primeras, así como de la revocación o cesación provisional de las segundas.
+*La comunicación entre el Ministerio Público y la Defensa y las autoridades señaladas como auxiliares, salvo disposición en contrario, se llevará a cabo por conducto de la Unidad de Reinserción, quien además llevará un registro general sobre las medidas cautelares y condiciones decretadas, la sustitución, modificación o cancelación de las primeras, así como de la revocación o cesación provisional de las segundas.*
 
 *REFORMA SIN VIGENTE.- Reformado por artículo Segundo del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decía: Ente coordinador.*
 
-La comunicación entre el Ministerio Público y la Defensa y las autoridades señaladas como auxiliares, salvo disposición en contrario, se llevará a cabo por conducto de la Subsecretaría, quien además llevará un registro general sobre las medidas cautelares y condiciones decretadas, la sustitución, modificación o cancelación de las primeras, así como de la revocación o cesación provisional de las segundas.
+*La comunicación entre el Ministerio Público y la Defensa y las autoridades señaladas como auxiliares, salvo disposición en contrario, se llevará a cabo por conducto de la Subsecretaría, quien además llevará un registro general sobre las medidas cautelares y condiciones decretadas, la sustitución, modificación o cancelación de las primeras, así como de la revocación o cesación provisional de las segundas.*
 
 #### CAPITULO SÉPTIMO · DE LA EJECUCIÓN DE LAS PENAS Y MEDIDAS DE SEGURIDAD
 
@@ -1053,9 +1056,9 @@ V.- Durante el tiempo que permanezca en semilibertad, el sentenciado deberá ded
 
 *REFORMA VIGENTE.- Reformadas las fracciones II, III y V por artículo Segundo del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decían: II.- Su cumplimiento se verificará en el establecimiento penitenciario que designe la Subsecretaría, separadamente a los internos que compurgan la pena de prisión sin modalidades;*
 
-III.- Si el sentenciado incurre en una ausencia no justificada, la Subsecretaría lo comunicará al Juez de Ejecución de Sanciones, a efecto de que revoque el internamiento de fin de semana y lo sustituya;
+*III.- Si el sentenciado incurre en una ausencia no justificada, la Subsecretaría lo comunicará al Juez de Ejecución de Sanciones, a efecto de que revoque el internamiento de fin de semana y lo sustituya;*
 
-V.- Durante el tiempo que permanezca en semilibertad, el sentenciado deberá dedicarse al desarrollo de una actividad lícita, a realizar estudios no concluidos y en su caso a recibir el tratamiento de salud especificado. En casos de tratamientos de salud, el Juez de Ejecución de Medidas, por conducto de la Subsecretaría, ordenará a la institución correspondiente que aplique el tratamiento requerido, en su caso, y en general, que informe con la periodicidad indicada sobre sus avances.
+*V.- Durante el tiempo que permanezca en semilibertad, el sentenciado deberá dedicarse al desarrollo de una actividad lícita, a realizar estudios no concluidos y en su caso a recibir el tratamiento de salud especificado. En casos de tratamientos de salud, el Juez de Ejecución de Medidas, por conducto de la Subsecretaría, ordenará a la institución correspondiente que aplique el tratamiento requerido, en su caso, y en general, que informe con la periodicidad indicada sobre sus avances.*
 
 ###### Artículo 54.
 
@@ -1169,7 +1172,7 @@ La libertad preparatoria no se concederá al sentenciado por los delitos calific
 
 *REFORMA VIGENTE.- Reformado por artículo DÉCIMO del Decreto No. 2048, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 Alcance de fecha 2014/12/10. Antes decía: Improcedencia del beneficio.*
 
-La libertad preparatoria no se concederá al sentenciado por los delitos calificados como graves señalados en el Código de Procedimientos Penales, ni en los casos de sentenciados que incurran reincidencia de delito doloso, o sean considerados delincuentes habituales.
+*La libertad preparatoria no se concederá al sentenciado por los delitos calificados como graves señalados en el Código de Procedimientos Penales, ni en los casos de sentenciados que incurran reincidencia de delito doloso, o sean considerados delincuentes habituales.*
 
 ###### Artículo 63.
 
@@ -1287,9 +1290,9 @@ Recibidos los estudios, el Juez de Ejecución de Sanciones fijará fecha dentro 
 
 *REFORMA VIGENTE.- Reformados los párrafos segundo, cuarto y quinto por artículo Segundo del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decían: El procedimiento para la concesión de beneficios, se iniciará de oficio por el Ministerio Público o a petición de parte. En ambos casos, la Subsecretaría estará obligada a remitir la solicitud al Juez de Ejecución de Sanciones.*
 
-Una vez recibida la solicitud por el Juez de Ejecución de Sanciones, solicitará a la Subsecretaría, que por conducto del Consejo, se remitan los Estudios de personalidad del sentenciado, dentro de los sesenta días siguientes a la recepción de la misma.
+*Una vez recibida la solicitud por el Juez de Ejecución de Sanciones, solicitará a la Subsecretaría, que por conducto del Consejo, se remitan los Estudios de personalidad del sentenciado, dentro de los sesenta días siguientes a la recepción de la misma.*
 
-Recibidos los estudios, el Juez de Ejecución de Sanciones fijará fecha dentro de los cinco días hábiles siguientes, para la celebración de la audiencia en la que se dará lectura a los Estudios de personalidad; se le dará uso de la palabra al sentenciado y a su defensor; al Ministerio Público y al Representante de la Subsecretaría; concluida la audiencia el Juez de Ejecución de Sanciones emitirá resolución en un plazo que no excederá de cinco días, concediendo o negando el beneficio. La resolución a que se refiere este artículo será notificada el día de su emisión a la Subsecretaría, para que le dé cumplimiento.
+*Recibidos los estudios, el Juez de Ejecución de Sanciones fijará fecha dentro de los cinco días hábiles siguientes, para la celebración de la audiencia en la que se dará lectura a los Estudios de personalidad; se le dará uso de la palabra al sentenciado y a su defensor; al Ministerio Público y al Representante de la Subsecretaría; concluida la audiencia el Juez de Ejecución de Sanciones emitirá resolución en un plazo que no excederá de cinco días, concediendo o negando el beneficio. La resolución a que se refiere este artículo será notificada el día de su emisión a la Subsecretaría, para que le dé cumplimiento.*
 
 ###### Artículo 72.
 
@@ -1493,7 +1496,7 @@ En caso de negativa a restituirlo, el Juez de Ejecución de Sanciones ordenará 
 
 *REFORMA VIGENTE.- Reformadas las fracciones I y III por artículo Segundo del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decían: I.- Si no se pagó la reparación del daño en los términos fijados en la sentencia, el Juez de Ejecución de Sanciones dará inicio al procedimiento administrativo de ejecución en los términos del Código Fiscal del Estado;*
 
-III.- Dentro de los tres días siguientes a la notificación, se enviarán los documentos relativos a la ejecución de la garantía a la Secretaría de Finanzas y Planeación para que, en el plazo de los tres días siguientes, mediante resolución fundada y motivada, la Secretaría de Finanzas y Planeación, haga efectiva esa garantía a favor de la víctima u ofendido o de su representante, y
+*III.- Dentro de los tres días siguientes a la notificación, se enviarán los documentos relativos a la ejecución de la garantía a la Secretaría de Finanzas y Planeación para que, en el plazo de los tres días siguientes, mediante resolución fundada y motivada, la Secretaría de Finanzas y Planeación, haga efectiva esa garantía a favor de la víctima u ofendido o de su representante, y*
 
 ##### SECCIÓN 2 · MULTA
 
@@ -1649,7 +1652,7 @@ III.- Sin prejuicio de que se realice en cualquier momento, por lo menos cada se
 
 *REFORMA VIGENTE.- Reformadas las fracciones I y II por artículo Segundo del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decían: I.- El progreso del tratamiento tendrá como indicador la modificación de aquellos rasgos de la personalidad directamente relacionados con la actividad delictiva; deberá manifestarse en la conducta global de la persona interna y tendrá como consecuencias: el aumento en la confianza depositada en el interno, la atribución de las responsabilidades cada vez más importantes, y mayor libertad. Los parámetros para la definición de éstos indicadores se establecerán conforme a los estudios técnicos que se realicen y que al efecto expida la Subsecretaría;*
 
-II.- La regresión de grado tendrá como indicador actitudes negativas o de rechazo del interno en relación al tratamiento; los parámetros para la definición de éstos indicadores se establecerán conforme a los estudios técnicos que se realicen y que al efecto expida la Subsecretaría, y
+*II.- La regresión de grado tendrá como indicador actitudes negativas o de rechazo del interno en relación al tratamiento; los parámetros para la definición de éstos indicadores se establecerán conforme a los estudios técnicos que se realicen y que al efecto expida la Subsecretaría, y*
 
 ###### Artículo 113.
 
@@ -1801,7 +1804,7 @@ Los programas educativos deberán incorporar también enseñanzas para el uso de
 
 *REFORMA VIGENTE.- Reformados los párrafos tercero y cuarto por artículo Segundo del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decían: El personal técnico de cada uno de los establecimientos penitenciarios, con apego a lo lineamientos que al efecto expida la Subsecretaría, implementará programas tendientes a incorporar a los internos a las actividades laborales, de capacitación, educativas, recreativas y culturales.*
 
-Los programas educativos deberán incorporar también enseñanzas para el uso de tecnologías, así como contener componentes de educación en valores y habilidades para la vida, con el objeto de dotar a los individuos de las herramientas necesarias para la reinserción exitosa a la sociedad y evitar su reincidencia delictiva. La Subsecretaría definirá, en coordinación con las autoridades competentes, de qué manera se implementarán estos componentes dentro de los programas educativos.
+*Los programas educativos deberán incorporar también enseñanzas para el uso de tecnologías, así como contener componentes de educación en valores y habilidades para la vida, con el objeto de dotar a los individuos de las herramientas necesarias para la reinserción exitosa a la sociedad y evitar su reincidencia delictiva. La Subsecretaría definirá, en coordinación con las autoridades competentes, de qué manera se implementarán estos componentes dentro de los programas educativos.*
 
 #### CAPÍTULO QUINTO · DEL TRABAJO REALIZADO POR LOS INTERNOS
 
@@ -1833,7 +1836,7 @@ El Reglamento establecerá la integración, funciones, objetivos y formas de ses
 
 *REFORMA VIGENTE.- Reformados los párrafos primero y segundo por artículo Segundo del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decían: Del salario.*
 
-Los internos pagarán su sostenimiento en el establecimiento penitenciario con cargo a la percepción que tengan por el trabajo que desempeñen. El pago se establecerá con base en los descuentos correspondientes a una proporción adecuada de la remuneración, proporción que debe ser equitativa para todos los internos de un mismo establecimiento. En consecuencia, el Ejecutivo del Estado por conducto de la Subsecretaría, promoverá que los internos cuenten con trabajo suficiente y adecuado a sus condiciones particulares, para lo anterior el Titular del Poder Ejecutivo, por conducto de la Subsecretaría, convocará a la creación de un Consejo Empresarial para la Reinserción Social, integrado por representantes del Sector Empresarial, que tendrá por objeto coadyuvar con el Estado a través de convenios, a la dotación de trabajo a los internos para su adecuada reinserción social. La subsecretaría podrá realizar convenios con instituciones públicas o privadas a efecto de emplear a los internos productivamente. Para lo anterior se creará una unidad administrativa denominada Dirección de Industria Penitenciaria, misma que dependerá de la Subsecretaría de Reinserción Social.
+*Los internos pagarán su sostenimiento en el establecimiento penitenciario con cargo a la percepción que tengan por el trabajo que desempeñen. El pago se establecerá con base en los descuentos correspondientes a una proporción adecuada de la remuneración, proporción que debe ser equitativa para todos los internos de un mismo establecimiento. En consecuencia, el Ejecutivo del Estado por conducto de la Subsecretaría, promoverá que los internos cuenten con trabajo suficiente y adecuado a sus condiciones particulares, para lo anterior el Titular del Poder Ejecutivo, por conducto de la Subsecretaría, convocará a la creación de un Consejo Empresarial para la Reinserción Social, integrado por representantes del Sector Empresarial, que tendrá por objeto coadyuvar con el Estado a través de convenios, a la dotación de trabajo a los internos para su adecuada reinserción social. La subsecretaría podrá realizar convenios con instituciones públicas o privadas a efecto de emplear a los internos productivamente. Para lo anterior se creará una unidad administrativa denominada Dirección de Industria Penitenciaria, misma que dependerá de la Subsecretaría de Reinserción Social.*
 
 ###### Artículo 132.
 
@@ -2203,7 +2206,7 @@ La Unidad de Reinserción por conducto del Patronato, en coordinación con la Se
 
 *REFORMA VIGENTE.- Reformados los párrafos tercero y cuarto por artículo Segundo del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decían: La Subsecretaría de Reinserción Social por conducto del Patronato firmará convenios de colaboración interinstitucionales con organismos gubernamentales u organismos no gubernamentales con el objeto de canalizar a los liberados hacia empleos de acuerdo a sus capacidades.*
 
-La Subsecretaría por conducto del Patronato, en coordinación con la Secretaría del Trabajo y Productividad establecerá un programa permanente de capacitación y de empleo para liberados.
+*La Subsecretaría por conducto del Patronato, en coordinación con la Secretaría del Trabajo y Productividad establecerá un programa permanente de capacitación y de empleo para liberados.*
 
 ###### Artículo 174.
 
@@ -2273,17 +2276,17 @@ Los Consejeros Patronos a que se refieren los incisos i) y j) se incorporarán a
 
 *REFORMA VIGENTE.- Reformadas las fracciones I y II, y los incisos a), d), e), i) y j); y adicionados los dos últimos párrafos por artículo Segundo del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decían: I. Un Presidente que será el Secretario de Seguridad Pública;*
 
-II. Un Secretario Ejecutivo que será el Subsecretario de Reinserción Social;
+*II. Un Secretario Ejecutivo que será el Subsecretario de Reinserción Social;*
 
-a) Secretaría de Gobierno;
+*a) Secretaría de Gobierno;*
 
-d) Secretaría del Trabajo y productividad;
+*d) Secretaría del Trabajo y productividad;*
 
-e) Secretaria de Desarrollo Humano y Social;
+*e) Secretaria de Desarrollo Humano y Social;*
 
-i) Confederación Patronal de la República Mexicana;
+*i) Confederación Patronal de la República Mexicana;*
 
-j) La Asociaciones de Abogados del Estado de Morelos.
+*j) La Asociaciones de Abogados del Estado de Morelos.*
 
 *REFORMA SIN VIGENCIA.- Reformado el inciso h) por artículo Segundo del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decía: h) Cámara Nacional para la Industria y Transformación;*
 
@@ -2309,7 +2312,7 @@ Corresponde a la Unidad de Reinserción, a través del Área de Adolescentes, re
 
 *REFORMA VIGENTE.- Reformados los párrafos primero y tercero por artículo Segundo del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decían: De la aplicación y ejecución de sanciones y medidas cautelares competencia de la Subsecretaría de Reinserción Social.*
 
-Corresponde a la Subsecretaría, a través de la Dirección General de Ejecución de Medidas para Adolescentes, realizar la evaluación de riesgos para fijar las medidas cautelares idóneas a cada adolescente, dar seguimiento a las medidas cautelares impuestas durante el proceso, así como la aplicación y ejecución de las medidas sancionadoras impuestas por el Juez de Juicio Oral.
+*Corresponde a la Subsecretaría, a través de la Dirección General de Ejecución de Medidas para Adolescentes, realizar la evaluación de riesgos para fijar las medidas cautelares idóneas a cada adolescente, dar seguimiento a las medidas cautelares impuestas durante el proceso, así como la aplicación y ejecución de las medidas sancionadoras impuestas por el Juez de Juicio Oral.*
 
 ###### Artículo 180.
 
@@ -2323,7 +2326,7 @@ Corresponde a la Unidad de Reinserción, a través del Área de Adolescentes, da
 
 *REFORMA VIGENTE.- Reformados los párrafos primero y tercero por artículo Segundo del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decían: De la aplicación y ejecución de sanciones y medidas cautelares competencia de la Subsecretaría de Reinserción Social.*
 
-Corresponde a la Subsecretaría, a través de la Dirección General de Ejecución de Medidas para Adolescentes, dar seguimiento a las medidas cautelares impuestas durante el proceso, así como la aplicación y ejecución de las medidas sancionadoras impuestas por el Juez de Juicio Oral.
+*Corresponde a la Subsecretaría, a través de la Dirección General de Ejecución de Medidas para Adolescentes, dar seguimiento a las medidas cautelares impuestas durante el proceso, así como la aplicación y ejecución de las medidas sancionadoras impuestas por el Juez de Juicio Oral.*
 
 ###### Artículo 181.
 
@@ -2347,7 +2350,7 @@ VI. Cualquier otra acción que permita a los padres, familiares, responsables, t
 
 *REFORMA VIGENTE.- Reformado el párrafo segundo y la fracción VI por artículo Segundo del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decían: La Subsecretaría coordinará a la Dirección General de Ejecución de Medidas para Adolescentes para que, durante la ejecución de las medidas se cuente con:*
 
-VI. Cualquier otra acción que permita a los padres, familiares, responsables, tutores, o quienes ejerzan la patria potestad o custodia, contribuir a asegurar el desarrollo integral de los adolescentes. La Dirección General de Ejecución de Medidas para Adolescentes, podrá celebrar convenios con las instituciones públicas, privadas u organismos no gubernamentales, para la implementación de los programas a que se refiere este artículo, los cuales serán autorizados previa autorización de la Subsecretaría.
+*VI. Cualquier otra acción que permita a los padres, familiares, responsables, tutores, o quienes ejerzan la patria potestad o custodia, contribuir a asegurar el desarrollo integral de los adolescentes. La Dirección General de Ejecución de Medidas para Adolescentes, podrá celebrar convenios con las instituciones públicas, privadas u organismos no gubernamentales, para la implementación de los programas a que se refiere este artículo, los cuales serán autorizados previa autorización de la Subsecretaría.*
 
 ###### Artículo 182.
 

@@ -3,7 +3,7 @@ title: Ley de la Universidad Tecnológica de Parral
 slug: chihuahua_ley_de_la_universidad_tecnologica_de_parral
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2016-10-03'
+last_reform: '2025-10-29'
 articles: 27
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/710.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -350,7 +350,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO VIGÉSIMO CUARTO.- Se reforman los artículos 6 fracción I, último párrafo y 23 de la Ley de la Universidad Tecnológica de Parral.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 

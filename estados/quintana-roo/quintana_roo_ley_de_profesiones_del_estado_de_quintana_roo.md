@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-07'
 ---
 
 # Ley de Profesiones del Estado de Quintana Roo
@@ -50,7 +51,11 @@ V.- Profesionista: Persona con título legalmente expedido o revalidado que haya
 
 VI.- Colegio de Profesionistas: Asociación civil constituida por profesionistas de una misma profesión, rama o especialidad, registrada ante la Dirección de Profesiones de la Secretaría de Educación.
 
+*Fracción reformada POE 07-12-2026*
+
 VII.- Persona Especialista, maestra o doctora: Profesionista que ha realizado estudios o adquirido formación con posterioridad a la licenciatura.
+
+*Fracción reformada POE 07-12-2026*
 
 VIII.- Ejercicio Profesional: La prestación habitual, a título oneroso o gratuito, de cualquier servicio propio de una profesión, aunque se trate de simple consulta. No se reputará como ejercicio profesional cualquier acto realizado en los casos graves con propósitos de auxilio inmediato.
 
@@ -85,6 +90,8 @@ El Poder Ejecutivo Estatal por conducto de la Secretaría de Educación, podrá 
 *Párrafo reformado POE 07-12-2026*
 
 I.- Reconocer para el ejercicio profesional en el Estado de Quintana Roo, la cédula y autorizaciones expedidas por la Secretaría de Educación Pública y, consecuentemente, reconocer para el ejercicio profesional en los Estados de la República, las cédulas expedidas por el Estado de Quintana Roo;
+
+*Fracción reformada POE 07-12-2026*
 
 II.- Establecer los requisitos necesarios para el reconocimiento de los títulos profesionales, diplomas de especialidad y grados académicos, así como los de forma y contenido que los mismos deberán satisfacer;
 
@@ -254,6 +261,8 @@ IV.- Proponer los aranceles profesionales;
 
 V.- Emitir opinión respecto a los conflictos entre las personas profesionistas, o entre éstas y sus clientes o clientas;
 
+*Fracción reformada POE 07-12-2026*
+
 VI.- Fomentar la cultura y las relaciones con los colegios similares del país o del extranjero;
 
 VII.- Prestar la más amplia colaboración al poder público como cuerpos consultores;
@@ -416,9 +425,9 @@ Diputada Presidente Diputado Secretario
 
 Elina Coral Castilla Israel Barbosa Heredia
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
-DECRETO 102 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 05 DE OCTUBRE DE
+DECRETO 102 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 05 DE OCTUBRE DE 2023.
 
 **ARTÍCULOS TRANSITORIOS**
 

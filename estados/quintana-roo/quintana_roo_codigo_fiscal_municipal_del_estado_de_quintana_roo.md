@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-10'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Código Fiscal Municipal del Estado de Quintana Roo
@@ -2176,7 +2178,7 @@ Diputado Presidente: Diputada Secretaria:
 
 Profr. Manuel Jesús Tzab Castro. Lic. Alondra Maribell Herrera Pavón. ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
 
-DECRETO 156 DE LA XIV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 09 DE DICIEMBRE DE
+DECRETO 156 DE LA XIV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 09 DE DICIEMBRE DE 2014.
 
 **TRANSITORIOS**
 
@@ -2204,7 +2206,7 @@ Diputada Presidenta: Diputado Secretario:
 
 Lic. Luz Gabriela Mora Castillo. C. Ricardo Velazco Rodríguez.
 
-DECRETO 090 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 16 DE ENERO DE
+DECRETO 090 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 16 DE ENERO DE 2025.
 
 **TRANSITORIOS**
 

@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-04-11'
 ---
 
 # Código de Instituciones y Procesos Electorales del Estado de Puebla
@@ -214,6 +215,8 @@ Es derecho de la ciudadanía a ser votadas y votados para todos los puestos de e
 
 El voto constituye un derecho y una obligación ciudadana. Es el instrumento único de expresión de la voluntad popular para integrar el Poder Legislativo, elegir a la o el Titular del Poder Ejecutivo, a las y los miembros de los Ayuntamientos, así como para participar en los procesos de plebiscito y referéndum. También es derecho de la ciudadanía y obligación para los partidos políticos promover y garantizar la igualdad de oportunidades; la prevención, atención, sanción y erradicación de la violencia política contra las mujeres en razón de género, y garantizar la paridad entre hombres y mujeres
 
+*Párrafo reformado el 22/ago/2015.*
+
 *Párrafo adicionado el 05/dic/2003.*
 
 *Párrafo adicionado el 29/jul/2020.*
@@ -266,7 +269,11 @@ II.- No formar parte de los órganos electorales del Instituto, en el proceso el
 
 III.- No ser Magistrada o Magistrado, Secretaria o Secretario General, Secretaria o Secretario Instructor, o Secretaria o Secretario de estudio y cuenta del Poder Judicial de la Federación, ni del Tribunal, salvo que se separen definitivamente del cargo un año antes del inicio del proceso electoral en el que sean postulados candidatos;
 
+*Fracción reformada el 22/ago/2015.*
+
 *Párrafo reformado el 29/jul/2020.*
+
+*Fracción reformada el 22/ago/2015.*
 
 *Fracción reformada el 05/dic/2003.*
 
@@ -508,6 +515,8 @@ En el caso de que un partido político nacional haya perdido su registro por no 
 
 El referido partido político deberá presentar el aviso de intención correspondiente, así como su solicitud de registro como partido político estatal en los plazos previstos en los artículos 32 y 33 de este Código, acompañando a la referida solicitud la documentación que acredite los requisitos que para tal efecto se exigen, con excepción del indicado en el párrafo anterior.
 
+*Fracción reformada el 22/ago/2015.*
+
 *Párrafo reformado el 20/feb/2012 y el 22/ago/2015.*
 
 *Párrafo adicionado el 22/ago/2015.*
@@ -535,6 +544,8 @@ III.- Se deroga.
 IV.- Acreditar ante el órgano electoral, a través de constancia de quien tenga facultades de Fedatario Público, tener domicilio y órganos de representación, en las tres cuartas partes de las cabeceras de los distritos electorales uninominales del Estado;
 
 *Artículo reformado el 03/ago/2009, el 03/sep/2012 y el 22/ago/2015.*
+
+*Párrafo reformado el 22/ago/2015.*
 
 *Fracción derogada el 22/ago/2015 y reformada el 29/jul/2020.*
 
@@ -602,6 +613,8 @@ VI.- La formación ideológica y política a sus militantes.
 
 *Fracción adicionada el 29/jul/2020.*
 
+*Fracción reformada el 22/ago/2015.*
+
 *Fracción reformada el 22/ago/2015 y el 29/jul/2020.*
 
 *Fracción adicionada el 22/ago/2015 y reformada el 29/jul/2020.*
@@ -627,6 +640,8 @@ d) Un órgano de decisión colegiada, democráticamente integrado, responsable d
 e) Un órgano de decisión colegiada, responsable de la impartición de justicia intrapartidaria, el cual deberá ser independiente, imparcial, objetivo y aplicará la perspectiva de género en todas las resoluciones que emita.
 
 *Fracción adicionada el 29/jul/2020.*
+
+*Fracción reformada el 22/ago/2015.*
 
 *Fracción reformada el 22/ago/2015.*
 
@@ -740,6 +755,8 @@ Los partidos políticos estatales podrán apoyar candidaturas comunes, o fusiona
 
 *Artículo reformado el 22/ago/2015.*
 
+*Párrafo reformado el 22/ago/2015.*
+
 *Párrafo adicionado el 22/ago/2015.*
 
 *Artículo reformado el 22/ago/2015 y el 31/jul/2017.*
@@ -812,6 +829,10 @@ IV.- Se deroga.
 
 *Fracción reformada el 22/ago/2015.*
 
+*Fracción reformada el 22/ago/2015.*
+
+*Fracción reformada el 22/ago/2015.*
+
 *Fracción adicionada el 22/ago/2015.*
 
 *Fracción reformada el 03/ago/2009 y derogada el 22/ago/2015.*
@@ -871,6 +892,8 @@ Los partidos políticos destinarán anualmente el cinco por ciento de su financi
 II.- Para las actividades tendientes a la obtención del voto, en el año en que se trate de elección para el cargo de Gobernador, así como
 
 *Artículo reformado el 20/feb/2012.*
+
+*Fracción reformada el 22/ago/2015.*
 
 *Fracción reformada el 03/ago/2009 y el 20/feb/2012.*
 
@@ -966,6 +989,8 @@ I.- Los poderes Ejecutivo, Legislativo y Judicial de la Federación y de las ent
 
 II.- Las dependencias, entidades u organismos de la administración pública del Gobierno Federal, Estatal, Municipal, centralizadas o paraestatales y en general todos aquellos organismos o instituciones que ejerzan fondos públicos;
 
+*Párrafo reformado el 22/ago/2015.*
+
 *Inciso reformado el 22/ago/2015.*
 
 *Párrafo adicionado el 22/ago/2015.*
@@ -995,6 +1020,8 @@ Se prohíbe que los partidos políticos acepten aportaciones anónimas. Igualmen
 Los partidos políticos deberán contar con un órgano interno encargado de la administración de los recursos con que cuenten, que obtengan por cualquier modalidad de financiamiento reconocido en el Código, así como de la presentación de los informes justificatorios de conformidad a las modalidades que establezca la normatividad aplicable para la fiscalización del financiamiento a los Partidos Políticos.
 
 Dicho órgano se constituirá en los términos, características y modalidades que cada partido político determine según sus estatutos.
+
+*Fracción reformada el 22/ago/2015.*
 
 *Fracción reformada el 22/ago/2015.*
 
@@ -1076,7 +1103,11 @@ XIV.- Promover, de conformidad con sus estatutos y programas, la paridad horizon
 
 *Fracción reformada el 22/ago/2015.*
 
+*Fracción reformada el 22/ago/2015.*
+
 *Fracción reformada el 29/jul/2020.*
+
+*Fracción reformada el 22/ago/2015.*
 
 *Fracción reformada el 12/dic/2006 y el 22/ago/2015.*
 
@@ -1113,6 +1144,10 @@ No podrán ser representantes de los partidos políticos ante los órganos del I
 *Fracción adicionada el 29/jul/2020.*
 
 *Fracción adicionada el 29/jul/2020.*
+
+*Fracción reformada el 03/ago/2009.*
+
+*Fracción reformada el 03/ago/2009.*
 
 *Fracción adicionada el 03/ago/2009 y reformada el 22/ago/2015.*
 
@@ -1279,6 +1314,8 @@ Los derechos y prerrogativas que correspondan al nuevo partido le serán reconoc
 *Artículo adicionado el 20/feb/2012, reformado el 22/ago/2015, el 31/jul/2017 y derogado el 29/jul/2020.*
 
 *Denominación reformada el 20/feb/2012.*
+
+*Artículo reformado el 22/ago/2015.*
 
 *Artículo reformado el 05/dic/2003.*
 
@@ -1578,6 +1615,8 @@ XI.- Determinar de conformidad con lo que establecen la Constitución Local, est
 
 *Fracción reformada el 12/dic/2006.*
 
+*Fracción reformada el 22/ago/2015.*
+
 *Fracción reformada el 20/feb/2012, el 22/ago/2015 y el 29/jul/2020.*
 
 *Fracción reformada el 20/feb/2012 y el 28/jun/2012.*
@@ -1607,6 +1646,10 @@ XX.- Vigilar que en lo relativo a las prerrogativas de los partidos políticos s
 *Fracción reformada el 28/jun/2012 y el 22/ago/2015.*
 
 *Fracción reformada el 20/feb/2012.*
+
+*Fracción reformada el 22/ago/2015.*
+
+*Fracción reformada el 22/ago/2015.*
 
 *Fracción reformada el 20/feb/2012, el 22/ago/2015, el 31/jul/2017 y el 29/jul/2020.*
 
@@ -1845,6 +1888,8 @@ XXII.- Solicitar a las autoridades correspondientes la fuerza pública necesaria
 XXIII.- Firmar junto con el Secretario Ejecutivo las boletas electorales;
 
 XXIV.- Velar por el buen uso del patrimonio del Instituto, vigilando que las auditorías que realice la Contraloría Interna se lleven a cabo conforme a la normatividad aplicable, asimismo deberá informar anualmente de dichas auditorías y de sus resultados a los integrantes del Consejo General, una vez concluidos dichos procesos de revisión,
+
+*Fracción reformada el 22/ago/2015.*
 
 *Fracción reformada el 03/ago/2009 y el 22/ago/2015.*
 
@@ -2123,6 +2168,8 @@ Se deroga.
 Se deroga.
 
 *Fracción derogada el 22/ago/2015.*
+
+*Fracción reformada el 22/ago/2015.*
 
 *Fracción reformada el 22/ago/2015.*
 
@@ -2698,6 +2745,8 @@ XV.- Prestar y recibir los apoyos establecidos en los convenios a que se refiere
 
 *Fracción reformada el 22/ago/2015.*
 
+*Fracción reformada el 22/ago/2015.*
+
 *Fracción reformada el 28/jun/2012 y el 22/ago/2015.*
 
 *Fracción derogada el 22/ago/2015.*
@@ -2983,6 +3032,8 @@ I.- Ser ciudadano mexicano en pleno goce de sus derechos civiles y políticos;
 II.- Ser originario o residente en el Distrito Electoral de que se trate cuando menos con tres años anteriores a la fecha de su designación;
 
 *Fracción reformada el 20/feb/2012.*
+
+*Artículo reformado el 22/ago/2015.*
 
 *Artículo reformado el 05/dic/2003.*
 
@@ -3538,6 +3589,8 @@ V.- Hayan sido sancionadas por violencia política contra las mujeres en razón 
 
 Para las sesiones que deban celebrar el Consejo General, y los Consejos Distritales o Municipales, el Consejero Presidente convocará a sus integrantes cuando menos con cuarenta y ocho horas de anticipación, requiriéndose para la validez de la misma que asistan por lo menos la mitad más uno de sus integrantes, debiendo contarse siempre con la presencia del Consejero Presidente o quien, en su caso, lo supla en términos de este Código.
 
+*Artículo reformado el 22/ago/2015.*
+
 *Párrafo reformado el 22/ago/2015 y el 29/jul/2020.*
 
 *Fracción reformada el 29/jul/2020.*
@@ -3814,6 +3867,12 @@ II.- Procederá otorgar el registro a los solicitantes que además cumplan con l
 
 a) Ser ciudadanos mexicanos en pleno goce de sus derechos civiles y políticos.
 
+*Artículo reformado el 22/ago/2015.*
+
+*Párrafo reformado el 22/ago/2015.*
+
+*Fracción reformada el 22/ago/2015.*
+
 *Inciso reformado el 22/ago/2015.*
 
 *Inciso reformado el 22/ago/2015.*
@@ -3906,6 +3965,8 @@ A. Para los efectos de este Código se entenderá por:
 
 I.- Precampaña Electoral. Al conjunto de actividades que de manera previa al registro de candidatos, son llevadas a cabo por ciudadanos que aspiran a ser candidatos para algún cargo de elección popular y dentro de un proceso de selección interna organizado por un partido político con el propósito de ser postulados por éste. Las precampañas forman parte del proceso electoral y se circunscriben a la etapa preparatoria de la elección;
 
+*Artículo reformado el 22/ago/2015.*
+
 *Artículo adicionado el 12/dic/2006.*
 
 *Párrafo reformado el 20/feb/2012 y el 22/ago/2015.*
@@ -3927,6 +3988,10 @@ II.- En el caso de que el proceso electoral tenga como fin la renovación de los
 En el caso de que el proceso electoral tenga como fin la renovación del Poder Legislativo y miembros de Ayuntamientos, las precampañas no podrán exceder de diez días, y deberán iniciar veinte días previos al inicio del periodo de presentación del registro de candidatos.
 
 Ningún ciudadano podrá participar simultáneamente en procesos de selección interna de candidatos a cargos de elección popular por
+
+*Fracción reformada el 22/ago/2015.*
+
+*Fracción reformada el 22/ago/2015.*
 
 *Fracción reformada el 03/ago/2009, el 20/feb/2012 y el 31/jul/2017.*
 
@@ -4003,6 +4068,12 @@ Capítulo III, Título Tercero del Libro Quinto de este Código, así como la le
 IX.- Utilizar en su propaganda símbolos, distintivos, emblemas o figuras con motivo religioso; y
 
 X.- Utilizar expresiones verbales o escritas que injurien a las autoridades, a los demás partidos políticos, precandidatas o precandidatos, que tiendan a incitar a la violencia y al desorden, o
+
+*Fracción reformada el 22/ago/2015.*
+
+*Fracción reformada el 22/ago/2015.*
+
+*Fracción reformada el 22/ago/2015.*
 
 *Fracción reformada el 22/ago/2015.*
 
@@ -4222,6 +4293,8 @@ c) Para la elección de planillas de ayuntamientos de municipios y para todas la
 
 En municipios que cuenten con un listado nominal de hasta cinco mil ciudadanos inscritos, se conformará por lo menos con el 3% de
 
+*Fracción reformada el 22/ago/2015.*
+
 *Inciso reformado el 09/ene/2016.*
 
 *Inciso reformado el 31/jul/2017.*
@@ -4416,6 +4489,8 @@ En todo caso, el Consejo General podrá ajustar los plazos de registro con la fi
 
 El Consejo General hará pública la apertura del registro de candidatos, los plazos y los órganos competentes para recibir y resolver sobre las solicitudes, así como los casos de excepción en que procederá el registro supletorio.
 
+*Artículo reformado el 03/ago/2009.*
+
 *Párrafo reformado el 20/feb/2012, el 22/ago/2015 y el 31/jul/2017.*
 
 *Párrafo adicionado el 22/ago/2015.*
@@ -4453,6 +4528,8 @@ e) Declaración, bajo protesta de decir verdad, de que cumple con los requisitos
 f) Tratándose de candidatos a diputados, Presidentes Municipales, Regidores y Síndicos que busquen reelegirse en sus cargos, además deberán acompañar una carta que especifique los periodos por los que han sido electos en ese cargo y la manifestación de estar cumpliendo los límites establecidos por la Constitución, en materia de reelección.
 
 Para poder ser registrado como candidato a Gobernador, el Instituto deberá verificar que el candidato postulado cumpla con los requisitos,
+
+*Fracción reformada el 22/ago/2015.*
 
 *Inciso reformado el 22/ago/2015.*
 
@@ -4708,6 +4785,10 @@ Está estrictamente prohibido a los partidos, candidatos, sus equipos de campañ
 
 *Fracción reformada el 22/ago/2015, el 31/jul/2017 y el 29/jul/2020.*
 
+*Fracción reformada el 22/ago/2015.*
+
+*Fracción reformada el 22/ago/2015.*
+
 *Fracción adicionada el 22/ago/2015.*
 
 *Artículo adicionado el 22/ago/2015.*
@@ -4770,6 +4851,8 @@ Ninguna persona física o moral, sea a título propio o por cuenta de terceros, 
 
 En los casos previstos en los dos artículos anteriores, los órganos del Instituto y las autoridades correspondientes, dentro del ámbito de su competencia, velarán por la observancia de las disposiciones de este Código y demás legislación aplicable, adoptando las medidas a que hubiere lugar, con el fin de asegurar a partidos políticos, coaliciones, en su caso, y candidatas y candidatos, el pleno ejercicio de sus derechos y el cumplimiento de sus obligaciones en esta materia.
 
+*Fracción reformada el 22/ago/2015.*
+
 *Párrafo reformado el 22/ago/2015, el 31/jul/2017 y el 29/jul/2020.*
 
 *Párrafo derogado el 20/feb/2012.*
@@ -4805,6 +4888,8 @@ VI.- El número de ciudadanos inscritos en el Padrón; y
 VII.- La duración de las campañas.
 
 En ningún caso, el monto de los topes a los gastos de campaña, para cada elección, será superior a los topes fijados para las campañas de dos Senadores de la República, de la elección inmediata anterior,
+
+*Párrafo reformado el 22/ago/2015.*
 
 *Párrafo reformado el 31/jul/2017 y el 29/jul/2020.*
 
@@ -4973,6 +5058,8 @@ Los representantes de los partidos políticos podrán vigilar invariablemente el
 ###### Artículo 252.
 
 Los ciudadanos avecindados en el Estado podrán participar en cada proceso electoral como integrantes de las Casillas, en la forma y
+
+*Fracción reformada el 22/ago/2015.*
 
 *Fracción reformada el 03/ago/2009 y el 22/ago/2015.*
 
@@ -5200,6 +5287,8 @@ II.- El personal autorizado por el Consejo General entregará las boletas electo
 
 III.- El Secretario del Consejo Municipal levantará acta circunstanciada de la entrega y recepción de las boletas electorales,
 
+*Párrafo reformado el 22/ago/2015.*
+
 *Párrafo derogado el 22/ago/2015.*
 
 *Párrafo reformado el 05/dic/2003.*
@@ -5318,6 +5407,10 @@ A los Presidentes de Casillas especiales les será entregada la documentación y
 
 *Fracción reformada el 22/ago/2015.*
 
+*Fracción reformada el 22/ago/2015.*
+
+*Fracción reformada el 22/ago/2015.*
+
 *Fracción adicionada el 22/ago/2015.*
 
 *Fracción adicionada el 22/ago/2015.*
@@ -5407,6 +5500,12 @@ a) La presencia de Fedatario Público quien tendrá la obligación de acudir y d
 b) En ausencia de Fedatario Público bastará que los representantes de los partidos políticos y candidatos independientes, expresen su conformidad para designar, de común acuerdo, a los miembros de la Casilla, haciéndolo constar en la parte conducente del acta de la jornada electoral.
 
 VII.- En todo caso, integrada conforme a los anteriores supuestos, la mesa directiva de casilla, iniciará sus actividades, recibirá válidamente la votación y funcionará hasta su clausura.
+
+*Fracción reformada el 22/ago/2015.*
+
+*Fracción reformada el 22/ago/2015.*
+
+*Fracción reformada el 22/ago/2015.*
 
 *Inciso reformado el 22/ago/2015.*
 
@@ -6290,6 +6389,8 @@ Se deroga.
 
 *Párrafo adicionado el 22/ago/2015.*
 
+*Artículo reformado el 22/ago/2015.*
+
 *Párrafo reformado el 29/jul/2020.*
 
 *Artículo derogado el 22/ago/2015.*
@@ -6450,6 +6551,8 @@ XI.- Establecer en el ámbito de sus atribuciones, mecanismos para prevenir, ate
 
 *Fracción reformada el 22/ago/2015.*
 
+*Fracción reformada el 22/ago/2015.*
+
 *Fracción reformada el 28/jun/2012.*
 
 *Fracción reformada el 28/jun/2012 y el 29/jul/2020.*
@@ -6518,6 +6621,10 @@ VI.- Excusarse de conocer asuntos en los que tenga interés por cualquier razón
 
 VII.- Realizar tareas de docencia e investigación en el Tribunal;
 
+*Fracción reformada el 22/ago/2015.*
+
+*Fracción reformada el 22/ago/2015.*
+
 *Fracción adicionada el 22/ago/2015.*
 
 *Fracción reformada el 05/dic/2003.*
@@ -6578,6 +6685,8 @@ Las diligencias que se desahoguen fuera de las instalaciones del Tribunal estar�
 
 El Secretario General de Acuerdos, los Secretarios Instructores y demás personal técnico y administrativo deberán conducirse con eficacia, eficiencia, diligencia e imparcialidad en todos los casos y deberán guardar absoluta reserva sobre los asuntos del Tribunal.
 
+*Artículo reformado el 22/ago/2015.*
+
 *Fracción reformada el 05/dic/2003 y el 22/ago/2015.*
 
 *Fracción reformada el 05/dic/2003.*
@@ -6626,7 +6735,7 @@ interponerlo será de tres días, contados a partir del día siguiente a aquél 
 
 ###### Artículo 350.
 
-La apelación es el recurso jurisdiccional a través del cual se combaten los actos o resoluciones del Consejo General o aquellos que produzcan efectos similares así́ como los actos u omisiones de la Presidencia del Consejo General o de la Secretaría Ejecutiva del Instituto así como aquellos asuntos internos de partidos políticos relacionados con:
+La apelación es el recurso jurisdiccional a través del cual se combaten los actos o resoluciones del Consejo General o aquellos que produzcan efectos similares así como los actos u omisiones de la Presidencia del Consejo General o de la Secretaría Ejecutiva del Instituto así como aquellos asuntos internos de partidos políticos relacionados con:
 
 I.- La elaboración y en su caso, modificación de sus documentos básicos;
 
@@ -6688,7 +6797,7 @@ El plazo para la interposición del juicio será de cuatro días contados a part
 
 Tratándose de controversias relacionadas con los asuntos internos de los partidos políticos éstas serán resueltas por los órganos establecidos en sus estatutos para tales efectos, debiendo resolver en tiempo para garantizar los derechos de los militantes. Solo una vez que se agoten los medios partidistas de defensa los militantes tendrán derecho de acudir ante el Tribunal.
 
-En el caso de que se acredite, que agotar los medios partidistas de defensa, pueda causar un perjuicio de imposible reparación en el goce de esos derechos o requieran de mayores requisitos a los establecidos en el presente ordenamiento, no será́ necesario agotar el principio de definitividad.
+En el caso de que se acredite, que agotar los medios partidistas de defensa, pueda causar un perjuicio de imposible reparación en el goce de esos derechos o requieran de mayores requisitos a los establecidos en el presente ordenamiento, no será necesario agotar el principio de definitividad.
 
 Las resoluciones que recaigan a los juicios para la protección de los derechos políticos electorales del ciudadano local serán definitivas e inatacables.
 
@@ -6960,6 +7069,8 @@ Los recursos que se presenten dentro de los cinco días anteriores al de la jorn
 
 El Tribunal, o en su caso el Consejo General, para hacer cumplir las disposiciones del presente ordenamiento, los acuerdos, las sentencias
 
+*Fracción reformada el 22/ago/2015.*
+
 *Párrafo reformado el 22/ago/2015, el 31/jul/2017 y el 29/jul/2020.*
 
 *Fracción reformada el 05/dic/2003.*
@@ -7023,6 +7134,10 @@ Una elección será nula, cuando:
 I.- Se declare nula la votación recibida de las Casillas en por lo menos el veinte por ciento de las secciones electorales de un municipio, de un distrito o del Estado, según la elección de que se trate;
 
 II.- No se instalen las Casillas en el veinte por ciento de las secciones y consecuentemente la votación no hubiese sido recibida;
+
+*Fracción reformada el 22/ago/2015.*
+
+*Fracción reformada el 22/ago/2015.*
 
 *Fracción reformada el 22/ago/2015.*
 
@@ -7341,6 +7456,8 @@ III.- Realizar actos u omisiones que constituyan violencia política contra las 
 *Fracción reformada el 29/jul/2020.*
 
 *Fracción adicionada el 29/jul/2020.*
+
+*Artículo reformado el 22/ago/2015.*
 
 *Artículo adicionado el 22/ago/2015.*
 
@@ -7908,7 +8025,7 @@ En lo procedente, el desarrollo de la audiencia de pruebas y alegatos y su trasl
 
 ## TRANSITORIOS
 
-(Del Decreto del H. Congreso del Estado, que expide el Código de Instituciones y Procesos Electorales del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 2 de octubre de 2000, Número 1, Segunda Sección, Tomo CCCVI).
+**(Del Decreto del H. Congreso del Estado, que expide el Código de Instituciones y Procesos Electorales del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 2 de octubre de 2000, Número 1, Segunda Sección, Tomo CCCVI).**
 
 ARTÍCULO PRIMERO.- El presente Código de Instituciones y Procesos Electorales del Estado de Puebla, entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -7936,7 +8053,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del Decreto por virtud del cual se reforman, derogan y adicionan diversas disposiciones del Código de Instituciones y Procesos Electorales del Estado de Puebla, publicado en el Periódico Oficial del Estado el viernes 5 de diciembre de 2003, Número 3, Segunda Sección, Tomo CCCXLIV).
+**(Del Decreto por virtud del cual se reforman, derogan y adicionan diversas disposiciones del Código de Instituciones y Procesos Electorales del Estado de Puebla, publicado en el Periódico Oficial del Estado el viernes 5 de diciembre de 2003, Número 3, Segunda Sección, Tomo CCCXLIV).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -7948,7 +8065,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del Decreto que reforma, adiciona y deroga diversas disposiciones del Código de Instituciones y Procesos Electorales del Estado de Puebla, publicado en el Periódico Oficial del Estado el martes 12 de diciembre de 2006, Segunda Edición Extraordinaria, Tomo CCCLXXX).
+**(Del Decreto que reforma, adiciona y deroga diversas disposiciones del Código de Instituciones y Procesos Electorales del Estado de Puebla, publicado en el Periódico Oficial del Estado el martes 12 de diciembre de 2006, Segunda Edición Extraordinaria, Tomo CCCLXXX).**
 
 PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -8112,7 +8229,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del Decreto del Honorable Congreso del Estado, por el que reforma diversas disposiciones del Código de Instituciones y Procesos Electorales del Estado de Puebla, publicado en el Periódico Oficial del Estado ,el lunes 3 de septiembre de 2012, Número 1, Tercera Sección, Tomo CDXLIX).
+**(Del Decreto del Honorable Congreso del Estado, por el que reforma diversas disposiciones del Código de Instituciones y Procesos Electorales del Estado de Puebla, publicado en el Periódico Oficial del Estado ,el lunes 3 de septiembre de 2012, Número 1, Tercera Sección, Tomo CDXLIX).**
 
 PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado y no aplicará para el proceso electoral que inicia en la segunda semana del mes de noviembre del año dos mil doce.
 
@@ -8126,7 +8243,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del Decreto del Honorable Congreso del Estado, que reforma el Artículo Primero Transitorio del Decreto por el que reforma diversas disposiciones del Código de Instituciones y Procesos Electorales del Estado de Puebla, publicado en el Periódico Oficial del Estado, el jueves 11 de octubre de 2012, Primera Edición Extraordinaria, Tomo CDL).
+**(Del Decreto del Honorable Congreso del Estado, que reforma el Artículo Primero Transitorio del Decreto por el que reforma diversas disposiciones del Código de Instituciones y Procesos Electorales del Estado de Puebla, publicado en el Periódico Oficial del Estado, el jueves 11 de octubre de 2012, Primera Edición Extraordinaria, Tomo CDL).**
 
 PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -8166,7 +8283,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del Decreto del Honorable Congreso del Estado, por el que se Reforman las fracciones LV, LVI y LVII del artículo 89, la fracción I del 316; y se Adicionan un segundo párrafo al artículo 23; la fracción LVIII al 89, y el Título Séptimo denominado Del Voto de los Poblanos Residentes en el Extranjero al Libro Quinto, con sus artículos 324 Bis al 324 Nonies, todos del Código de Instituciones y Procesos Electorales del Estado de Puebla, publicado en el Periódico Oficial del Estado, el viernes 29 de noviembre de 2013, Número 11, Quinta Sección, Tomo CDLXIII).
+**(Del Decreto del Honorable Congreso del Estado, por el que se Reforman las fracciones LV, LVI y LVII del artículo 89, la fracción I del 316; y se Adicionan un segundo párrafo al artículo 23; la fracción LVIII al 89, y el Título Séptimo denominado Del Voto de los Poblanos Residentes en el Extranjero al Libro Quinto, con sus artículos 324 Bis al 324 Nonies, todos del Código de Instituciones y Procesos Electorales del Estado de Puebla, publicado en el Periódico Oficial del Estado, el viernes 29 de noviembre de 2013, Número 11, Quinta Sección, Tomo CDLXIII).**
 
 PRIMERO.- El presente Decreto entrará en vigor, al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -8196,7 +8313,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del Decreto del Honorable Congreso del Estado, por el que adiciona diversas disposiciones al Código de Instituciones y Procesos Electorales del Estado de Puebla, publicado en el Periódico Oficial del Estado, el , lunes 31 de Marzo de 2014, Número 12, Cuarta Sección, Tomo CDLXII).
+**(Del Decreto del Honorable Congreso del Estado, por el que adiciona diversas disposiciones al Código de Instituciones y Procesos Electorales del Estado de Puebla, publicado en el Periódico Oficial del Estado, el , lunes 31 de Marzo de 2014, Número 12, Cuarta Sección, Tomo CDLXII).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día de su publicación en el Periódico Oficial del Estado.
 
@@ -8256,7 +8373,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma diversas disposiciones del Código de Instituciones y Procesos Electorales del Estado de Puebla, publicado en el Periódico Oficial del Estado, el sábado 09 de enero de 2016, Primera Edición Extraordinaria, Tomo CDLXXXIX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma diversas disposiciones del Código de Instituciones y Procesos Electorales del Estado de Puebla, publicado en el Periódico Oficial del Estado, el sábado 09 de enero de 2016, Primera Edición Extraordinaria, Tomo CDLXXXIX).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -8282,7 +8399,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones del Código de Instituciones y Procesos Electorales del Estado de Puebla, publicado en el Periódico Oficial del Estado, el lunes 31 de julio de 2017, Número 21 Séptima Sección, Tomo DVII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones del Código de Instituciones y Procesos Electorales del Estado de Puebla, publicado en el Periódico Oficial del Estado, el lunes 31 de julio de 2017, Número 21 Séptima Sección, Tomo DVII).**
 
 PRIMERO. El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -8294,7 +8411,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma diversas disposiciones del Código de Instituciones y Procesos Electorales del Estado de Puebla, publicado en el Periódico Oficial del Estado, el lunes 31 de julio de 2017, Número 21 Octava Sección, Tomo DVII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma diversas disposiciones del Código de Instituciones y Procesos Electorales del Estado de Puebla, publicado en el Periódico Oficial del Estado, el lunes 31 de julio de 2017, Número 21 Octava Sección, Tomo DVII).**
 
 PRIMERO. El presente Decreto entra en vigor el día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -8306,7 +8423,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción IV, se adiciona la fracción IV Bis al artículo 232 del Código de Instituciones y Procesos Electorales del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 24 de julio de 2020, Número 18, Tercera Sección, Tomo DXLIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción IV, se adiciona la fracción IV Bis al artículo 232 del Código de Instituciones y Procesos Electorales del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 24 de julio de 2020, Número 18, Tercera Sección, Tomo DXLIII).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.
 
@@ -8356,7 +8473,7 @@ EL GOBERNADOR SUBSTITUTO hará publicar y cumplir la presente disposición. Dada
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el cuarto párrafo del artículo 201, el primer párrafo del 202 y el 324 Sexies y se adiciona la fracción VIII Bis, al artículo 2, el 15 Bis, un quinto párrafo al 201, recorriéndose en el orden los subsecuentes y el 208 BIS, todos del Código de Instituciones y Procesos Electorales del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 11 de abril de 2025, Número 9, Quinta Sección, Tomo DC). PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor una vez que entren en vigor las disposiciones constitucionales en materia de la diputación migrante, en términos del artículo transitorio vigésimo sexto del Decreto del Congreso del Estado por el que se reforman, adicionan y derogan diversas disposiciones de la Constitución Política del Estado Libre y Soberano de Puebla, en materia judicial, entre otros.
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el cuarto párrafo del artículo 201, el primer párrafo del 202 y el 324 Sexies y se adiciona la fracción VIII Bis, al artículo 2, el 15 Bis, un quinto párrafo al 201, recorriéndose en el orden los subsecuentes y el 208 BIS, todos del Código de Instituciones y Procesos Electorales del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 11 de abril de 2025, Número 9, Quinta Sección, Tomo DC). PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor una vez que entren en vigor las disposiciones constitucionales en materia de la diputación migrante, en términos del artículo transitorio vigésimo sexto del Decreto del Congreso del Estado por el que se reforman, adicionan y derogan diversas disposiciones de la Constitución Política del Estado Libre y Soberano de Puebla, en materia judicial, entre otros.**
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 

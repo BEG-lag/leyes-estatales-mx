@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2008-04-12'
 ---
 
 # Reglamento para la Operación del Sistema Estatal de Ahorro para el Retiro de los servidores públicos del Estado de Jalisco (SEDAR)
@@ -462,7 +463,7 @@ El C. Secretario General de Gobierno
 
 Lic. Raúl Octavio Espinoza Martínez
 
-ARTÍCULOS TRANSITORIOS DEL ACUERDO DE REFORMAS
+**ARTÍCULOS TRANSITORIOS DEL ACUERDO DE REFORMAS**
 
 PUBLICADO EL 12 DE ABRIL DE 2008 SEC. II.
 

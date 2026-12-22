@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-07-02'
 ---
 
 # Ley que Establece las Bases para la Emision de Bandos de Policia y Gobierno y Ordenamientos de los Municipios del Estado de San Luis Potosi

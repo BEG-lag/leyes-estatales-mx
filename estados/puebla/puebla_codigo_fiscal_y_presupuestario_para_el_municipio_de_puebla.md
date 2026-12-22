@@ -4,12 +4,13 @@ slug: puebla_codigo_fiscal_y_presupuestario_para_el_municipio_de_puebla
 kind: codigo
 jurisdiction: Puebla
 last_reform: '2023-12-18'
-articles: 488
+articles: 489
 source: https://ojp.puebla.gob.mx/media/k2/attachments/Codigo_Fiscal_y_Presupuestario_para_el_Municipio_de_Puebla_EV_18122023.pdf
 publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-12-18'
 ---
 
 # Código Fiscal y Presupuestario para el Municipio de Puebla
@@ -748,6 +749,10 @@ VI. Se deroga.
 
 El derecho de los particulares a la compensación o devolución de las cantidades pagadas indebidamente o en cantidad mayor a la debida,
 
+*Párrafo adicionado el 31/dic/2007.*
+
+*Fracción reformada el 31/dic/2007.*
+
 *Fracción reformada el 08/feb/2023.*
 
 *Fracción reformada el 08/feb/2023.*
@@ -939,6 +944,8 @@ VIII. EL JEFE DEL DEPARTAMENTO DE ACTUALIZACIÓN PREDIAL Y EL JEFE DEL DEPARTAME
 IX. EL JEFE DEL DEPARTAMENTO DE LICENCIAS Y PADRÓN DE CONTRIBUYENTES:
 
 1.- Ejercerá coordinadamente con el Director de Ingresos las facultades señaladas en la fracción III de este artículo.105
+
+*Fracción reformada el 30/dic/2013.*
 
 *Fracción reformado el 30/dic/2013.*
 
@@ -1706,6 +1713,10 @@ a) Imponer la multa que corresponda en los términos de este Código;
 
 *Fracción reformada el 31/dic/2012.*
 
+*Fracción reformada el 31/dic/2012.*
+
+*Fracción reformada el 31/dic/2012.*
+
 *Fracción reformada el 31/dic/2007 y el 31/dic/2012.*
 
 *Fracción reformada el 31/dic/2007 y el 31/dic/2012.*
@@ -2211,6 +2222,10 @@ Las notificaciones a través de medios electrónicos se podrán hacer en cualqui
 ###### ARTÍCULO 105.
 
 Las notificaciones surtirán sus efectos a partir del día hábil siguiente a aquél en que fueron hechas y al practicarlas por medios físicos y mediante documentos impresos deberá proporcionarse al interesado o
+
+*Fracción reformada el 31/dic/2012.*
+
+*Fracción reformada el 31/dic/2012.*
 
 *Fracción adicionada el 31/dic/2012.*
 
@@ -3716,6 +3731,10 @@ El pago de este derecho se efectuará en Industrial de Abasto Puebla, previo a l
 
 Industrial de Abasto de Puebla, no será responsable por la suspensión de los servicios que presta o retrasos de los mismos,
 
+*Fracción reformada el 31/dic/2012.*
+
+*Fracción reformada el 31/dic/2012.*
+
 *Artículo reformado el 31/dic/2012.*
 
 *Artículo reformado el 31/dic/2012.*
@@ -3843,6 +3862,8 @@ Son sujetos de estos derechos, las personas físicas o morales que soliciten los
 ###### ARTÍCULO 265.
 
 Son objeto de este derecho, la prestación de los Servicios de Supervisión sobre la explotación de bancos de mármoles, canteras,
+
+*Párrafo reformado el 30/dic/2005.*
 
 *Denominación reformada el 30/dic/2011.*
 
@@ -4004,6 +4025,8 @@ Son objeto de este derecho:
 
 I. El otorgamiento y refrendo anual de licencias de funcionamiento de establecimientos o locales cuyo giro implique la enajenación o
 
+*Fracción reformada el 31/dic/2008.*
+
 *Fracción adicionada el 31/dic/2008.*
 
 *Capítulo adicionado el 30/dic/2005.*
@@ -4025,6 +4048,8 @@ ARTÍCULO 274 Ter 1 Es objeto de este derecho la recepción, custodia, protecci�
 Igualmente es objeto de este derecho el servicio de supervisión que realice la autoridad municipal a la recepción, guarda, custodia, protección y devolución de vehículos automotores, que realizan las negociaciones autorizadas para funcionar como estacionamientos públicos.
 
 También se considera objeto de este derecho, todo edificio o construcción cualquiera que sea su uso, el número de niveles plantas o pisos cuya construcción, adaptación, cambio de giro o de situación jurídica se realice a partir del año 2012 y no cuenten con los cajones suficientes para el estacionamiento de vehículos.
+
+*Artículo adicionado el 30/dic/2005.*
 
 *Capítulo adicionado el 29/dic/2006 y reformado el 30/dic/2011.*
 
@@ -4056,7 +4081,9 @@ ARTÍCULO 274 Ter 4 Forma de pago, la que se establezca en la Ley de Ingresos y/
 
 La base gravable de este derecho son las licencias o refrendos que correspondan a cada uno de los giros que impliquen enajenación o expendio de bebidas alcohólicas en envase cerrado o abierto, previstas en el Capítulo 14 Título II del Código Reglamentario para el Municipio de Puebla
 
-ARTÍCULO 274 Qinquies Este derecho se causará conforme a la cuota que señale anualmente la Ley de Ingresos del Municipio, aplicado a la base a que se refiere el artículo anterior.
+###### ARTÍCULO 274 Qinquies.
+
+Este derecho se causará conforme a la cuota que señale anualmente la Ley de Ingresos del Municipio, aplicado a la base a que se refiere el artículo anterior.
 
 ### TÍTULO CUARTO · DE LOS PRODUCTOS
 
@@ -6000,7 +6027,7 @@ Contra los actos y resoluciones de las autoridades encargadas de la aplicación 
 
 ## TRANSITORIOS
 
-(Del Decreto que expide el Código Fiscal y Presupuestario para el Municipio de Puebla, publicado en el Periódico Oficial del Estado, el viernes 17 de diciembre de 1999, Número 8, Tercera Sección, Tomo CCXCVI).
+**(Del Decreto que expide el Código Fiscal y Presupuestario para el Municipio de Puebla, publicado en el Periódico Oficial del Estado, el viernes 17 de diciembre de 1999, Número 8, Tercera Sección, Tomo CCXCVI).**
 
 Transitorios Generales
 
@@ -6042,7 +6069,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **ARTÍCULOS TRANSITORIOS**
 
-(Del Decreto por virtud del cual reforma y deroga diversas disposiciones del Código Fiscal y Presupuestario para el Municipio de Puebla, publicado en el Periódico Oficial del Estado, el miércoles 27 de julio de 2005, Número 12, Tercera Sección, Tomo CCCLXIII).
+**(Del Decreto por virtud del cual reforma y deroga diversas disposiciones del Código Fiscal y Presupuestario para el Municipio de Puebla, publicado en el Periódico Oficial del Estado, el miércoles 27 de julio de 2005, Número 12, Tercera Sección, Tomo CCCLXIII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -6054,7 +6081,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **ARTÍCULOS TRANSITORIOS**
 
-(Del Decreto que reforma, adiciona y deroga diversas disposiciones del Código Fiscal y Presupuestario para el Municipio de Puebla, publicado en el Periódico Oficial del Estado, el viernes 30 de diciembre de 2005, Número 13, Sexta Sección, Tomo CCCLXVIII).
+**(Del Decreto que reforma, adiciona y deroga diversas disposiciones del Código Fiscal y Presupuestario para el Municipio de Puebla, publicado en el Periódico Oficial del Estado, el viernes 30 de diciembre de 2005, Número 13, Sexta Sección, Tomo CCCLXVIII).**
 
 PRIMERO. El presente Decreto entrará en vigor el al día siguiente de su publicación en el Periódico Oficial.
 
@@ -6074,7 +6101,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del Decreto del H. Congreso que reforma el párrafo segundo del artículo 35 del Código Fiscal y Presupuestario para el Municipio de Puebla, publicado en el Periódico Oficial del Estado, el miércoles 14 de junio de 2006, Número 6, Segunda Sección, Tomo CCCLXXXIV). ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del Decreto del H. Congreso que reforma el párrafo segundo del artículo 35 del Código Fiscal y Presupuestario para el Municipio de Puebla, publicado en el Periódico Oficial del Estado, el miércoles 14 de junio de 2006, Número 6, Segunda Sección, Tomo CCCLXXXIV). ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 ARTÍCULO SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
@@ -6084,7 +6111,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del Decreto que reforma y adiciona diversas disposiciones del Código Fiscal y Presupuestario para el Municipio de Puebla, publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2006, Número 11, Quincuagésima Cuarta Sección, Tomo CCCLXXX).
+**(Del Decreto que reforma y adiciona diversas disposiciones del Código Fiscal y Presupuestario para el Municipio de Puebla, publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2006, Número 11, Quincuagésima Cuarta Sección, Tomo CCCLXXX).**
 
 ARTÍCULO PRIMERO. El presente Decreto se publicará en el Periódico Oficial del Estado y entrará en vigor el día primero de enero de dos mil siete.
 
@@ -6136,7 +6163,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por virtud del cual se reforman, adicionan y derogan diversas disposiciones del Código Fiscal y Presupuestario para el Municipio de Puebla, publicado en el Periódico Oficial del Estado, el miércoles 30 de diciembre de 2009, Número 12, Trigésima Primera Sección, Tomo CDXVI).
+**(Del DECRETO del Honorable Congreso del Estado, por virtud del cual se reforman, adicionan y derogan diversas disposiciones del Código Fiscal y Presupuestario para el Municipio de Puebla, publicado en el Periódico Oficial del Estado, el miércoles 30 de diciembre de 2009, Número 12, Trigésima Primera Sección, Tomo CDXVI).**
 
 ARTÍCULO PRIMERO. El presente Decreto se publicará en el Periódico Oficial del Estado y entrará en vigor a partir del primero de enero de dos mil diez.
 
@@ -6148,7 +6175,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **ARTÍCULOS TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por virtud del cual se reforman y adicionan diversas disposiciones del Código Fiscal y Presupuestario para el Municipio de Puebla, publicado en el Periódico Oficial del Estado, el viernes 10 de diciembre de 2010, Número 5, Tercera Sección, Tomo CDXXVIII).
+**(Del DECRETO del Honorable Congreso del Estado, por virtud del cual se reforman y adicionan diversas disposiciones del Código Fiscal y Presupuestario para el Municipio de Puebla, publicado en el Periódico Oficial del Estado, el viernes 10 de diciembre de 2010, Número 5, Tercera Sección, Tomo CDXXVIII).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -6162,7 +6189,7 @@ Por lo tanto mando se imprime, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones del Código Fiscal y Presupuestario para el Municipio de Puebla, publicado en el Periódico Oficial del Estado, el viernes 30 de diciembre de 2011, Número 13, Vigésima Sección, Tomo CDXL).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y adiciona diversas disposiciones del Código Fiscal y Presupuestario para el Municipio de Puebla, publicado en el Periódico Oficial del Estado, el viernes 30 de diciembre de 2011, Número 13, Vigésima Sección, Tomo CDXL).**
 
 PRIMERO.- El presente Decreto se publicará en el Periódico Oficial del Estado y entrará en vigor el día siguiente de su publicación. SEGUNDO.-Se derogan todas las disposiciones que se opongan al presente Decreto.
 
@@ -6186,7 +6213,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que se REFORMAN la fracción III del artículo 26; la fracción I del 36; el 49; el párrafo primero, fracciones I a la XI del 50; el párrafo primero y tercero del 105; el párrafo segundo y tercero del 106; la fracción III del 127; el segundo párrafo del 180; la fracción II del 203; el Título del Capítulo V del Título Tercero “DE LOS DERECHOS POR SERVICIOS PRESTADOS POR EL SISTEMA OPERADOR DE LOS SERVICIOS DE AGUA POTABLE Y ALCANTARILLADO DEL MUNICIPIO”; el artículo 239; el 246; el Título del Capítulo X del Título Tercero “DE LOS DERECHOS POR SERVICIOS DE RECOLECCIÓN, TRANSPORTE Y DISPOSICIÓN FINAL DE DESECHOS Y/O RESIDUOS SÓLIDOS QUE PRESTE EL ORGANISMO OPERADOR DEL SERVICIO DE LIMPIA DEL MUNICIPIO”; la fracción I del 253; el segundo párrafo, las fracciones I y II del 256; la fracción VII del artículo 274; SE ADICIONAN un quinto párrafo al artículo 107; un segundo párrafo al 245; un último párrafo al 256; SE DEROGAN las fracciones XII, XIII, XIV, XV y XVI del artículo 50; y el segundo párrafo del 58, todos del Código Fiscal y Presupuestario para el Municipio de Puebla, publicado en el Periódico Oficial del Estado. el lunes 30 de diciembre de 2013, Número 12, Vigésima Cuarta Sección, Tomo CDLXIV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que se REFORMAN la fracción III del artículo 26; la fracción I del 36; el 49; el párrafo primero, fracciones I a la XI del 50; el párrafo primero y tercero del 105; el párrafo segundo y tercero del 106; la fracción III del 127; el segundo párrafo del 180; la fracción II del 203; el Título del Capítulo V del Título Tercero “DE LOS DERECHOS POR SERVICIOS PRESTADOS POR EL SISTEMA OPERADOR DE LOS SERVICIOS DE AGUA POTABLE Y ALCANTARILLADO DEL MUNICIPIO”; el artículo 239; el 246; el Título del Capítulo X del Título Tercero “DE LOS DERECHOS POR SERVICIOS DE RECOLECCIÓN, TRANSPORTE Y DISPOSICIÓN FINAL DE DESECHOS Y/O RESIDUOS SÓLIDOS QUE PRESTE EL ORGANISMO OPERADOR DEL SERVICIO DE LIMPIA DEL MUNICIPIO”; la fracción I del 253; el segundo párrafo, las fracciones I y II del 256; la fracción VII del artículo 274; SE ADICIONAN un quinto párrafo al artículo 107; un segundo párrafo al 245; un último párrafo al 256; SE DEROGAN las fracciones XII, XIII, XIV, XV y XVI del artículo 50; y el segundo párrafo del 58, todos del Código Fiscal y Presupuestario para el Municipio de Puebla, publicado en el Periódico Oficial del Estado. el lunes 30 de diciembre de 2013, Número 12, Vigésima Cuarta Sección, Tomo CDLXIV).**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Puebla.
 
@@ -6200,7 +6227,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que se REFORMAN la fracción VI del artículo 47, las fracciones I y II del 95, el 97, el 99, el 101, las fracciones I y II del 103, el párrafo tercero del 143, el párrafo segundo y tercero del 175, el párrafo último del 268, el 319, el párrafo primero del 320, el 353, el 403, el párrafo tercero del 410, el 421 y el 424, todos del Código Fiscal y Presupuestario para el Municipio de Puebla, publicado en el Periódico Oficial del Estado, el martes 28 de marzo de 2017, Número 19, Quinta Sección, Tomo DIII). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Puebla.
+**(Del DECRETO del Honorable Congreso del Estado, por el que se REFORMAN la fracción VI del artículo 47, las fracciones I y II del 95, el 97, el 99, el 101, las fracciones I y II del 103, el párrafo tercero del 143, el párrafo segundo y tercero del 175, el párrafo último del 268, el 319, el párrafo primero del 320, el 353, el 403, el párrafo tercero del 410, el 421 y el 424, todos del Código Fiscal y Presupuestario para el Municipio de Puebla, publicado en el Periódico Oficial del Estado, el martes 28 de marzo de 2017, Número 19, Quinta Sección, Tomo DIII). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Puebla.**
 
 SEGUNDO. Queda sin efecto cualquier acto o disposición que se oponga al presente Decreto.
 
@@ -6210,7 +6237,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma los artículos 240, 241, 242 y 243, y adiciona el artículo 243 Bis del Código Fiscal y Presupuestario para el Municipio de Puebla; publicado en el Periódico Oficial del Estado, el viernes 24 de diciembre de 2021, Número 18, Edición Vespertina, Tomo DLX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma los artículos 240, 241, 242 y 243, y adiciona el artículo 243 Bis del Código Fiscal y Presupuestario para el Municipio de Puebla; publicado en el Periódico Oficial del Estado, el viernes 24 de diciembre de 2021, Número 18, Edición Vespertina, Tomo DLX).**
 
 PRIMERO. El presente Decreto entrará en vigor, al día siguiente de su publicación en el Periódico Oficial del Estado Libre y Soberano de Puebla.
 
@@ -6222,7 +6249,7 @@ Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III 
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones IV y V del artículo 47, el primer párrafo del 63, la fracción I del 104 y el 274 Quáter; adiciona un segundo párrafo al artículo 2 y el artículo 107 Ter; y deroga el último párrafo del artículo 29, la fracción VI del 47 y la fracción III del 52 Ter, todos del Código Fiscal y Presupuestario para el Municipio de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 8 de febrero de 2023, Número 5, Tercera Sección, Tomo DLXXIV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones IV y V del artículo 47, el primer párrafo del 63, la fracción I del 104 y el 274 Quáter; adiciona un segundo párrafo al artículo 2 y el artículo 107 Ter; y deroga el último párrafo del artículo 29, la fracción VI del 47 y la fracción III del 52 Ter, todos del Código Fiscal y Presupuestario para el Municipio de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 8 de febrero de 2023, Número 5, Tercera Sección, Tomo DLXXIV).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -6234,7 +6261,7 @@ Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III 
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el segundo párrafo del artículo 59 de la Ley de Hacienda Municipal del Estado Libre y Soberano de Puebla; el segundo párrafo del artículo 60 de la Ley de Hacienda para el Municipio de Tehuacán; el segundo párrafo del artículo 242 del Código Fiscal y Presupuestario para el Municipio de Puebla, y el segundo párrafo del artículo 201 del Código Fiscal y Hacendario para el Municipio de San Andrés Cholula; publicado en el Periódico Oficial del Estado, el viernes 15 de diciembre de 2023, Número 11, Sexta Sección, Tomo DLXXXIV). PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el segundo párrafo del artículo 59 de la Ley de Hacienda Municipal del Estado Libre y Soberano de Puebla; el segundo párrafo del artículo 60 de la Ley de Hacienda para el Municipio de Tehuacán; el segundo párrafo del artículo 242 del Código Fiscal y Presupuestario para el Municipio de Puebla, y el segundo párrafo del artículo 201 del Código Fiscal y Hacendario para el Municipio de San Andrés Cholula; publicado en el Periódico Oficial del Estado, el viernes 15 de diciembre de 2023, Número 11, Sexta Sección, Tomo DLXXXIV). PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.**
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
@@ -6244,7 +6271,7 @@ Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción X del artículo 1, las fracciones I y X del 36, el 62, las fracciones VIII y XXIV del 82, el 87, la fracción I del 219 y el 222; adiciona un quinto párrafo al 52 Bis, y deroga el cuarto párrafo del 52 Bis, todos del Código Fiscal y Presupuestario para el Municipio de Puebla; publicado en el Periódico Oficial del Estado, el lunes 18 de diciembre de 2023, Número 12, Edición Vespertina, Tomo DLXXXIV) PRIMERO. Se deroga toda disposición que se oponga al presente Decreto.
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción X del artículo 1, las fracciones I y X del 36, el 62, las fracciones VIII y XXIV del 82, el 87, la fracción I del 219 y el 222; adiciona un quinto párrafo al 52 Bis, y deroga el cuarto párrafo del 52 Bis, todos del Código Fiscal y Presupuestario para el Municipio de Puebla; publicado en el Periódico Oficial del Estado, el lunes 18 de diciembre de 2023, Número 12, Edición Vespertina, Tomo DLXXXIV) PRIMERO. Se deroga toda disposición que se oponga al presente Decreto.**
 
 SEGUNDO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

@@ -10,9 +10,11 @@ publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-01-12'
 numbering_gaps:
   missing: 1
   duplicated: 0
+audit_note: 'El congreso aprobó el 03-12-2026 el decreto 717, que la reforma. No se pudo confirmar si ya se publicó: revisa el periódico oficial.'
 ---
 
 # Ley para el Desarrollo Pecuario del Estado de Aguascalientes

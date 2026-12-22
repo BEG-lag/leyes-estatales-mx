@@ -3,6 +3,7 @@ title: Ley de Atención y Apoyo a Personas Trabajadoras del Campo del Estado de 
 slug: chihuahua_ley_de_atencion_y_apoyo_a_personas_trabajadoras_del_campo_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2023-09-09'
 articles: 19
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1440.doc
 publisher: H. Congreso del Estado de Chihuahua

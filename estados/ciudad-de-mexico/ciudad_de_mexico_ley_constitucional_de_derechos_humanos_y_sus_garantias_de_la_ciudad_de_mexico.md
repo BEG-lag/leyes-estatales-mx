@@ -9,10 +9,16 @@ source: https://www.congresocdmx.gob.mx/archivo-00f6c2af2814d4a11acee4b707fe30de
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-22'
+congress_last_reform: '2019-06-07'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra la misma última reforma.
 ---
 
 # Ley Constitucional de Derechos Humanos y sus Garantías de la Ciudad de México
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO ÚNICO · Disposiciones Generales
 
 ###### Artículo 1.
 
@@ -146,11 +152,9 @@ Las autoridades del Gobierno de la Ciudad y de las Alcaldías en el ámbito de s
 
 A falta de disposición expresa en la Constitución Federal, en los tratados internacionales, en la Constitución Local, en esta Ley o en las demás disposiciones aplicables, se atenderá a los principios generales que deriven de dichos ordenamientos y a falta de éstos, a los principios generales del derecho, privilegiando en todo momento los principios rectores de esta Ley.
 
-T Í T U L O S E G U N D O
+### TÍTULO SEGUNDO · DEL DESARROLLO DE LOS PRINCIPIOS Y CARACTERÍSTICAS DE LOS DERECHOS HUMANOS
 
-D E L D E S A R R O L L O D E L O S P R I N C I P I O S Y C A R A C T E R Í S T I C A S D E L O S D E R E C H O S H U M A N O S
-
-C A P Í T U L O I D e l d e s a r r o l l o d e l o s p r i n c i p i o s r e c t o r e s
+#### CAPÍTULO I · Del desarrollo de los principios rectores
 
 ###### Artículo 8.
 
@@ -180,7 +184,7 @@ Son principios rectores de los derechos humanos:
 
 7\. No regresividad: las autoridades se abstendrán de adoptar medidas que disminuyan el nivel de protección de los derechos reconocidos por el orden jurídico.
 
-C A P Í T U L O I I D e l a s c a r a c t e r í s t i c a s
+#### CAPÍTULO II · De las características
 
 ###### Artículo 11.
 
@@ -200,11 +204,9 @@ Son características de los derechos humanos:
 
 7\. Intransferibles: No pueden ser transmitidos a otra persona.
 
-T Í T U L O T E R C E R O
+### TÍTULO TERCERO · DE LAS RESPONSABILIDADES DE LA AUTORIDADES Y DE LOS MECANISMOS PARA LA EXIGIBILIDAD Y JUSTICIABILIDAD
 
-D E L A S R E S P O N S A B I L I D A D E S D E L A A U T O R I D A D E S Y D E L O S M E C A N I S M O S P A R A L A E X I G I B I L I D A D Y J U S T I C I A B I L I D A D
-
-C A P Í T U L O I D i s p o s i c i o n e s c o m u n e s
+#### CAPÍTULO I · Disposiciones comunes
 
 ###### Artículo 12.
 
@@ -242,7 +244,7 @@ Corresponde al Congreso de la Ciudad:
 
 El Tribunal y el Tribunal Administrativo, como instancias jurisdiccionales, son responsables de la protección y salvaguarda de los derechos humanos y sus garantías reconocidos por la Constitución Local y por los tratados e instrumentos internacionales de los que el Estado mexicano sea parte. Además deberán destinar los recursos humanos y económicos necesarios para la implementación de las líneas de acción que establezca el Sistema y el Programa.
 
-C A P Í T U L O I I M e c a n i s m o s d e E x i g i b i l i d a d
+#### CAPÍTULO II · Mecanismos de Exigibilidad
 
 ###### Artículo 16.
 
@@ -268,7 +270,7 @@ En la Ciudad, toda persona tiene derecho a que se le garanticen las condiciones 
 
 El desarrollo sustentable constituye el eje central de las políticas públicas y acciones del Gobierno de la Ciudad, las que siempre estarán orientadas a garantizar el uso y disfrute de los bienes y servicios públicos para la ciudadanía y para las futuras generaciones. El Congreso y el Gobierno, de acuerdo con las atribuciones correspondientes, aprobarán planes, programas y presupuestos con enfoque de derechos humanos.
 
-C a p í t u l o I I I M e c a n i s m o s d e J u s t i c i a b i l i d a d
+#### Capítulo III · Mecanismos de Justiciabilidad
 
 ###### Artículo 21.
 
@@ -298,9 +300,9 @@ El Instituto de Defensoría Pública será el órgano autónomo responsable de p
 
 La Comisión es el organismo encargado de la protección, promoción y garantía de los derechos humanos que ampara el orden jurídico mexicano, la Constitución Local y las leyes. Conocerá, investigará y resolverá de las quejas por violaciones a derechos humanos causadas por entes públicos locales. Contará con visitadurías especializadas que consideren las situaciones específicas, presentes y emergentes de los derechos humanos en la Ciudad.
 
-T Í T U L O C U A R T O D E L A C A R T A D E D E R E C H O S
+### TÍTULO CUARTO · DE LA CARTA DE DERECHOS
 
-C A P Í T U L O I D e l a C i u d a d d e l i b e r t a d e s y d e r e c h o s
+#### CAPÍTULO I · De la Ciudad de libertades y derechos
 
 ###### Artículo 25.
 
@@ -424,7 +426,7 @@ Asimismo, la libertad de religión implica el derecho a:
 
 5\. No ser objeto de inquisición judicial o administrativa por la manifestación de ideas religiosas.
 
-C A P Í T U L O I I D e l a C i u d a d D e m o c r á t i c a
+#### CAPÍTULO II · De la Ciudad Democrática
 
 ###### Artículo 36.
 
@@ -582,7 +584,7 @@ Las autoridades de la Ciudad de México tienen la obligación de establecer en t
 
 Con el fin de garantizar el principio del Parlamento Abierto que establece el apartado A.4 del artículo 29 de la Constitución Local, el Congreso establecerá en su ley orgánica, los instrumentos y procedimientos para que la ciudadanía tenga acceso a la información sobre las iniciativas de ley, presente sus propuestas y las dialogue con las comisiones legislativas, así como también conozca el resultado de sus propuestas y diálogos.
 
-C A P Í T U L O I I I D e l a C i u d a d E d u c a d o r a y d e l C o n o c i m i e n t o
+#### CAPÍTULO III · De la Ciudad Educadora y del Conocimiento
 
 ###### Artículo 45.
 
@@ -684,7 +686,7 @@ El derecho al deporte consiste en que toda persona tenga la posibilidad de pract
 
 El Gobierno de la Ciudad garantizará la existencia y mantenimiento de espacios públicos deportivos, los que deberán ser seguros, suficientes, de calidad, próximos, accesibles, en óptimas condiciones de uso y mantenimiento, y que posibiliten que el mayor número de personas puedan usar dichos servicios sin exclusiones.
 
-C A P Í T U L O I V D e l a C i u d a d S o l i d a r i a
+#### CAPÍTULO IV · De la Ciudad Solidaria
 
 ###### Artículo 55.
 
@@ -758,7 +760,7 @@ Los particulares son corresponsables en la garantía del derecho al agua; la ley
 
 El Gobierno, por conducto del Sistema de Aguas, realizará las acciones necesarias para garantizar de manera progresiva el saneamiento adecuado, la potabilización y el abasto de agua potable a todas las personas, de manera constante, equitativa, asequible, accesible, suficiente, de calidad y privilegiando el derecho al consumo de las personas.
 
-C A P Í T U L O V D e l a C i u d a d p r o d u c t i v a
+#### CAPÍTULO V · De la Ciudad productiva
 
 ###### Artículo 62.
 
@@ -798,7 +800,7 @@ En la Ciudad se garantiza el pleno respeto a la propiedad social, colectiva y pr
 
 El Gobierno garantizará este derecho mediante el desarrollo de estrategias y mecanismos que impulsen la producción, comercialización y distribución de los productos agropecuarios y tradicionales; las figuras asociativas para la producción rural con respeto al medio ambiente y desarrollo sustentable, y bajo una perspectiva de seguridad alimentaria; y las demás que se establezcan en las leyes de la materia. De igual modo, garantizará el bienestar y desarrollo de las personas campesinas y pequeños propietarios.
 
-C A P Í T U L O V I D e l a C i u d a d i n c l u y e n t e
+#### CAPÍTULO VI · De la Ciudad incluyente
 
 ###### Artículo 67.
 
@@ -1138,7 +1140,7 @@ El Gobierno garantizará los siguientes derechos y libertades en materia religio
 
 4\. Tomar medidas para la creación de condiciones favorables, de manera proporcional, para las minorías; a fin de que las personas pertenecientes a éstas puedan expresar sus características y desarrollar su religión, tradiciones y costumbres sin ningún tipo de preferencia, restricción, exclusión, distinción o privilegio a favor de alguna religión.
 
-C A P Í T U L O V I I E l D e r e c h o a L a C i u d a d
+#### CAPÍTULO VII · El Derecho a La Ciudad
 
 ###### Artículo 93.
 
@@ -1154,7 +1156,7 @@ Privilegia la accesibilidad, el transporte público de calidad sobre el privado 
 
 Reconoce la participación ciudadana en la vida pública, la producción social de la Ciudad y del hábitat, así como la producción privada, la economía solidaria, los emprendimientos cooperativos, las expresiones culturales, tanto las tradicionales como las innovadoras.
 
-C A P Í T U L O V I I I D e l a C i u d a d H a b i t a b l e
+#### CAPÍTULO VIII · De la Ciudad Habitable
 
 ###### Artículo 94.
 
@@ -1234,7 +1236,7 @@ Se garantizará que las personas, pueblos, barrios originarios, comunidades y co
 
 Será responsabilidad del Gobierno local y el Congreso, la elaboración de políticas o instrumentos que garanticen el derecho a la cultura según las características de los grupos de población.
 
-C A P Í T U L O I X D e l a C i u d a d S e g u r a
+C A P Í T U L O I X De la Ciudad Segura
 
 ###### Artículo 101.
 
@@ -1278,13 +1280,13 @@ Las autoridades, en el ámbito de sus respectivas competencias, deberán:
 
 5\. Promover e implementar programas y acciones destinadas a la convivencia pacífica y a aumentar las capacidades y habilidades para la conciliación y solución pacífica de conflictos, así como a la prevención social de las violencias.
 
-C A P Í T U L O X D e l a r e p a r a c i ó n i n t e g r a l
+C A P Í T U L O X De la reparación integral
 
 ###### Artículo 103.
 
 Para la protección de los derechos de las víctimas del delito y de violaciones a derechos humanos en cualquier materia, las autoridades de la Ciudad de México deberán actuar conforme a los principios de asesoría jurídica adecuada, buena fe, complementariedad, confidencialidad, consentimiento informado, cultura jurídica, debida diligencia, debido proceso, desvictimización, dignidad, gratuidad, principio pro víctima, interés superior de la niñez, máxima protección, no criminalización, no victimización secundaria y participación conjunta; además de los señalados en las demás leyes. Asimismo, brindarán atención inmediata en especial en materias de salud, educación y asistencia social.
 
-El Gobierno implementará medidas de ayuda inmediata, asistencia, atención e inclusión, así́ como reparación integral, las cuales serán proporcionadas con enfoque transversal de género y diferencial, de conformidad con lo dispuesto en esta Ley y las demás en la materia.
+El Gobierno implementará medidas de ayuda inmediata, asistencia, atención e inclusión, así como reparación integral, las cuales serán proporcionadas con enfoque transversal de género y diferencial, de conformidad con lo dispuesto en esta Ley y las demás en la materia.
 
 La Comisión de Atención a Víctimas de la Ciudad de México será la encargada de desarrollar mecanismos de coordinación entre dependencias, instituciones públicas y privadas, con el objetivo de garantizar el acceso efectivo de las víctimas a los derechos, mecanismos, procedimientos y servicios que establece esta ley en la materia y demás normas aplicables.
 
@@ -1306,7 +1308,7 @@ El Gobierno garantizará a las personas víctimas de algún tipo de violencia, l
 
 ###### Artículo 105.
 
-La reparación integral contemplará medidas de restitución, indemnización, rehabilitación, satisfacción y garantías de no repetición, en sus dimensiones individual, colectiva, material, moral y simbólica, conforme a lo previsto por la ley. Cada una de estas medidas será́ implementada a favor de la víctima teniendo en cuenta la gravedad y magnitud del hecho victimizante cometido o la gravedad y magnitud de la violación de sus derechos, así́ como las circunstancias y características del hecho victimizante.
+La reparación integral contemplará medidas de restitución, indemnización, rehabilitación, satisfacción y garantías de no repetición, en sus dimensiones individual, colectiva, material, moral y simbólica, conforme a lo previsto por la ley. Cada una de estas medidas será implementada a favor de la víctima teniendo en cuenta la gravedad y magnitud del hecho victimizante cometido o la gravedad y magnitud de la violación de sus derechos, así como las circunstancias y características del hecho victimizante.
 
 Los concesionarios de servicios públicos y las empresas que provean bienes y servicios a las autoridades de la Ciudad están obligados a reparar el daño por violaciones a los derechos, que resulten del desempeño de sus actividades, sin perjuicio de las demás responsabilidades previstas por la ley.
 
@@ -1328,9 +1330,9 @@ Para llevar a cabo una reparación integral de daño efectiva se deberá tomar e
 
 4\. Aplicación de medidas de reparación integral que contemplen la restitución, rehabilitación, satisfacción de garantías de no repetición, obligación de investigar los hechos, determinar responsables, sancionar y la indemnización compensatoria.
 
-T Í T U L O Q U I N T O O B L I G A C I O N E S E N M A T E R I A D E D E R E C H O S
+### TÍTULO QUINTO · OBLIGACIONES EN MATERIA DE DERECHOS
 
-C A P Í T U L O I D e l a s o b l i g a c i o n e s d e l a s a u t o r i d a d e s l o c a l e s
+#### CAPÍTULO I · De las obligaciones de las autoridades locales
 
 ###### Artículo 107.
 
@@ -1450,7 +1452,7 @@ La Comisión de Derechos Humanos coadyuvará en el cumplimiento de las obligacio
 
 El Consejo para Prevenir y Eliminar la Discriminación de la Ciudad de México podrá, en términos de la ley que lo crea, desarrollar mecanismos para coordinar, diseñar, implementar y promover políticas públicas para prevenir y eliminar la discriminación en la Ciudad de México, así como para desarrollar mecanismos de coordinación con entes públicos, instituciones académicas y organizaciones de la sociedad civil y dar seguimiento y evaluar las acciones de los entes públicos en materia de prevención y erradicación de la discriminación.
 
-C A P Í T U L O I I C o r r e s p o n s a b i l i d a d d e l a s p e r s o n a s y l o s p a r t i c u l a r e s e n m a t e r i a d e d e r e c h o s h u m a n o s
+#### CAPÍTULO II · Corresponsabilidad de las personas y los particulares en materia de derechos humanos
 
 ###### Artículo 114.
 
@@ -1480,11 +1482,9 @@ Toda persona tiene deberes respecto de la comunidad y dentro de ella, puesto que
 
 12\. Denunciar todo acto que atente contra el ejercicio de los derechos humanos ante las autoridades correspondientes.
 
-T Í T U L O S E X T O E N F O Q U E D E D E R E C H O S H U M A N O S
+### TÍTULO SEXTO · ENFOQUE DE DERECHOS HUMANOS
 
-C A P Í T U L O I
-
-L i n e a m i e n t o s p a r a l a i m p l e m e n t a c i ó n d e l e n f o q u e d e d e r e c h o s h u m a n o s
+#### CAPÍTULO I · Lineamientos para la implementación del enfoque de derechos humanos
 
 ###### Artículo 115.
 
@@ -1542,7 +1542,7 @@ j) Considerar la territorialidad en la elaboración de las políticas públicas,
 
 k) Asignar los recursos adecuados para el avance progresivo en el cumplimiento de los derechos humanos, satisfaciendo los niveles mínimos esenciales de los derechos, bajo los principios del máximo uso de recursos disponibles y no regresividad, a través de objetivos, metas e indicadores.
 
-C A P Í T U L O I I P e r s p e c t i v a s t r a n s v e r s a l e s
+#### CAPÍTULO II · Perspectivas transversales
 
 ###### Artículo 118.
 
@@ -1590,7 +1590,7 @@ a) Se emplearán en todas las actuaciones y procesos de la actividad pública; y
 
 b) Se considerarán los efectos de la actividad pública en el bienestar de grupos de personas, así como la importancia de fortalecer su autonomía y la participación en la toma de decisiones.
 
-C A P Í T U L O I I I N i v e l e s e s e n c i a l e s d e l o s d e r e c h o s
+#### CAPÍTULO III · Niveles esenciales de los derechos
 
 ###### Artículo 121.
 
@@ -1602,7 +1602,7 @@ En caso de incumplimiento de obligaciones, las autoridades de la Ciudad de Méxi
 
 El sistema de indicadores de derechos humanos será el instrumento de información, medición, evaluación y seguimiento sobre la situación de dichos derechos en la Ciudad de México.
 
-C A P Í T U L O I V D e l a s m e d i d a s d e n i v e l a c i ó n y a c c i o n e s a f i r m a t i v a s
+#### CAPÍTULO IV · De las medidas de nivelación y acciones afirmativas
 
 ###### Artículo 123.
 
@@ -1662,7 +1662,7 @@ Las acciones afirmativas son las medidas especiales, específicas y de carácter
 
 Las acciones afirmativas podrán incluir, entre otras, medidas para favorecer el acceso, permanencia y promoción de personas pertenecientes a grupos de atención prioritaria y subrepresentados, en espacios educativos, laborales y cargos de elección popular a través del establecimiento de porcentajes o cuotas.
 
-C A P Í T U L O V P o l í t i c a s p ú b l i c a s
+#### CAPÍTULO V · Políticas públicas
 
 ###### Artículo 127.
 
@@ -1688,9 +1688,7 @@ Las entidades dedicadas a la generación de estadística e información en la Ci
 
 6\. La publicación de los resultados de sus actividades.
 
-C A P Í T U L O V I
-
-D e l o s r e c u r s o s e c o n ó m i c o s e n m a t e r i a d e d e r e c h o s h u m a n o s
+#### CAPÍTULO VI · De los recursos económicos en materia de derechos humanos
 
 ###### Artículo 130.
 
@@ -1734,7 +1732,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintiocho días
 
 Con fundamento en lo dispuesto por los artículos 122, Apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2, 3, fracciones XVII y XVIII, 7, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los cinco días del mes febrero del año dos mil diecinueve. LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.-LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.-FIRMA.-LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.-EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.-FIRMA.-EL SECRETARIO DE CULTURA, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.-FIRMA.-EL SECRETARIO DE DESARROLLO ECONÓMICO, JOSÉ LUIS BEATO GONZÁLEZ.-FIRMA.-LA SECRETARIA DE DESARROLLO URBANO Y VIVIENDA, ILEANA AUGUSTA VILLALOBOS ESTRADA.-FIRMA.-LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUÍZ GUTIÉRREZ.- FIRMA.-LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS.-FIRMA.-LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.-LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.-EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.-FIRMA.-LA SECRETARIA DE LAS MUJERES, GABRIELA RODRÍGUEZ RAMÍREZ.-FIRMA.-EL SECRETARIO DE OBRAS Y SERVICIOS, JESÚS ANTONIO ESTEVA MEDINA.-FIRMA.-LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LARISA ORTIZ QUINTERO.-FIRMA.-LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.-FIRMA.-EL SECRETARIO DE SEGURIDAD CIUDADANA, JESÚS ORTA MARTÍNEZ.-FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, HAYDEÉ SOLEDAD ARAGÓN MARTÍNEZ.- FIRMA.-EL SECRETARIO DE TURISMO, CARLOS MACKINLAY GROHMANN.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS: ARTÍCULO 1 APARTADO C NUMERALES 1 Y 2 ; ARTÍCULO 2 PRIMER PÁRRAFO; ARTÍCULO 3 NUMERALES 2,13, 22 Y 27; ARTÍCULO 4; ARTÍCULO 5;ARTÍCULO 8 SEGUNDO PÁRRAFO; ARTÍCULO 11 NUMERAL 6; ARTÍCULO 12 PRIMER PÁRRAFO; ARTÍCULO 13 NUMERAL 4; ARTÍCULO 15; ARTÍCULO 19; ARTÍCULO 21 CUARTO PÁRRAFO; ARTÍCULO 23 PRIMER PÁRRAFO, ARTÍCULO 27 PRIMER PÁRRAFO; ARTÍCULO 28 TERCER PÁRRAFO; ARTÍCULO 30 QUINTO PÁRRAFO; ARTÍCULO 31 NUMERAL 8;ARTÍCULO 32 CUARTO PÁRRAFO; ARTÍCULO 39 NUMERAL 21;ARTÍCULO 40 NUMERALES 1 Y 2; ARTÍCULO 56; ARTÍCULO 58 CUARTO PÁRRAFO; ARTÍCULO 60 PRIMER PÁRRAFO; ARTÍCULO 61 CUARTO PÁRRAFO; ARTÍCULO 67 PRIMER PÁRRAFO; ARTÍCULO 80 PRIMER PÁRRAFO; ARTÍCULO 84 NUMERAL 4; ARTÍCULO 88; ARTÍCULO 112 Y ARTÍCULO 118 DE LA LEY CONSTITUCIONAL DE DERECHOS HUMANOS Y SUS GARANTÍAS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 07 DE JUNIO DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS: ARTÍCULO 1 APARTADO C NUMERALES 1 Y 2 ; ARTÍCULO 2 PRIMER PÁRRAFO; ARTÍCULO 3 NUMERALES 2,13, 22 Y 27; ARTÍCULO 4; ARTÍCULO 5;ARTÍCULO 8 SEGUNDO PÁRRAFO; ARTÍCULO 11 NUMERAL 6; ARTÍCULO 12 PRIMER PÁRRAFO; ARTÍCULO 13 NUMERAL 4; ARTÍCULO 15; ARTÍCULO 19; ARTÍCULO 21 CUARTO PÁRRAFO; ARTÍCULO 23 PRIMER PÁRRAFO, ARTÍCULO 27 PRIMER PÁRRAFO; ARTÍCULO 28 TERCER PÁRRAFO; ARTÍCULO 30 QUINTO PÁRRAFO; ARTÍCULO 31 NUMERAL 8;ARTÍCULO 32 CUARTO PÁRRAFO; ARTÍCULO 39 NUMERAL 21;ARTÍCULO 40 NUMERALES 1 Y 2; ARTÍCULO 56; ARTÍCULO 58 CUARTO PÁRRAFO; ARTÍCULO 60 PRIMER PÁRRAFO; ARTÍCULO 61 CUARTO PÁRRAFO; ARTÍCULO 67 PRIMER PÁRRAFO; ARTÍCULO 80 PRIMER PÁRRAFO; ARTÍCULO 84 NUMERAL 4; ARTÍCULO 88; ARTÍCULO 112 Y ARTÍCULO 118 DE LA LEY CONSTITUCIONAL DE DERECHOS HUMANOS Y SUS GARANTÍAS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 07 DE JUNIO DE 2019.**
 
 PRIMERO.- Publíquese el presente Decreto en la Gaceta Oficial de la Ciudad de México y en el Diario Oficial de la Federación para su mayor difusión.
 
@@ -1744,7 +1742,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los siete días del 
 
 Con fundamento en lo dispuesto por los artículos 122, Apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7, 10 fracción II, 12, y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veinte de mayo del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 60 DE LA LEY CONSTITUCIONAL DE DERECHOS HUMANOS Y SUS GARANTÍAS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 07 DE JUNIO DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 60 DE LA LEY CONSTITUCIONAL DE DERECHOS HUMANOS Y SUS GARANTÍAS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 07 DE JUNIO DE 2019.**
 
 PRIMERO.- Publíquese el presente Decreto en la Gaceta Oficial de la Ciudad de México y en el Diario Oficial de la Federación para su mayor difusión.
 

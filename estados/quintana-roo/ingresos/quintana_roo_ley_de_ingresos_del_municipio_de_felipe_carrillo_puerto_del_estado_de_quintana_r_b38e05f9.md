@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-09'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Felipe Carrillo Puerto, del Estado de Quintana Roo, para el Ejercicio Fiscal 2027
@@ -68,7 +70,7 @@ consuman gasolina ni otro derivado del petróleo
 
 18 Otros Impuestos 0
 
-Impuestos no Comprendidos en la Ley de Ingresos 19 Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago
+0 Impuestos no Comprendidos en la Ley de Ingresos 19 Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago
 
 2 CUOTAS Y APORTACIONES DE SEGURIDAD SOCIAL 0
 
@@ -102,7 +104,7 @@ Impuestos no Comprendidos en la Ley de Ingresos 19 Vigente, Causados en Ejercici
 
 43 Derechos por Prestación de Servicios 25,672,638
 
-1 Servicio de tránsito 1,840,553 2 Registro civil municipal 3 Servicios en materia de desarrollo urbano 1,723,765
+1 Servicio de tránsito 1,840,553 2 Registro civil municipal 859,364 3 Servicios en materia de desarrollo urbano 1,723,765
 
 4 De las certificaciones 650,000
 
@@ -138,11 +140,9 @@ Impuestos no Comprendidos en la Ley de Ingresos 19 Vigente, Causados en Ejercici
 
 24 De los derechos por la ejecución de la obra pública 0
 
-De los derechos de saneamiento ambiental
+De los derechos de saneamiento ambiental 265,048
 
-26 De los servicios que presta la unidad de control animal
-
-27 Promoción y publicidad turística 0
+26 De los servicios que presta la unidad de control animal 1 27 Promoción y publicidad turística 0
 
 44 Otros Derechos 4,730,891
 
@@ -184,7 +184,7 @@ Arrendamiento, explotación o enajenación de empresas 3 municipales 0 4 Crédit
 
 62 Aprovechamientos Patrimoniales 0
 
-Venta o explotación de bienes muebles e inmuebles propiedad del municipio
+0 Venta o explotación de bienes muebles e inmuebles propiedad 1 del municipio
 
 63 Accesorios de Aprovechamientos 430,182
 
@@ -196,7 +196,7 @@ Venta o explotación de bienes muebles e inmuebles propiedad del municipio
 
 4 Indemnizaciones 0
 
-Aprovechamientos no Comprendidos en la Ley de 69 Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago
+0 Aprovechamientos no Comprendidos en la Ley de 69 Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago
 
 INGRESOS POR VENTA DE BIENES, PRESTACIÓN DE
 
@@ -284,7 +284,7 @@ SUBVENCIONES, Y PENSIONES Y JUBILACIONES
 
 2 Del gobierno del estado 0
 
-95 Pensiones y Jubilaciones Transferencias del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo
+95 Pensiones y Jubilaciones 0 Transferencias del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo
 
 0 INGRESOS DERIVADOS DE FINANCIAMIENTOS 0
 
@@ -692,7 +692,7 @@ ACCESORIOS, JOYERÍA, PERFUMERÍA Y OTROS).
 
 ###### Artículo 8.
 
-Para los efectos de la valuación catastral prevista en la Ley de Catastro del Estado de Quintana Roo y su Reglamento, se aplicarán durante el ejercicio fiscal 2027, las Tablas de Valores Unitarios de Suelo y Construcción, que servirán de base para el cobro de las contribuciones sobre la propiedad inmobiliaria, en el Municipio de Felipe Carrillo Puerto, Quintana Roo, para el Ejercicio Fiscal 2024, expedidas mediante el Decreto número 152, publicado en el Periódico Oficial del Estado el 21 de diciembre de
+Para los efectos de la valuación catastral prevista en la Ley de Catastro del Estado de Quintana Roo y su Reglamento, se aplicarán durante el ejercicio fiscal 2027, las Tablas de Valores Unitarios de Suelo y Construcción, que servirán de base para el cobro de las contribuciones sobre la propiedad inmobiliaria, en el Municipio de Felipe Carrillo Puerto, Quintana Roo, para el Ejercicio Fiscal 2024, expedidas mediante el Decreto número 152, publicado en el Periódico Oficial del Estado el 21 de diciembre de 2023.
 
 ## TRANSITORIOS
 

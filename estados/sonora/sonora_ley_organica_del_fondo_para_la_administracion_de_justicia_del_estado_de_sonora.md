@@ -3,7 +3,7 @@ title: Ley Orgánica del Fondo para la Administración de Justicia del Estado de
 slug: sonora_ley_organica_del_fondo_para_la_administracion_de_justicia_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2007-03-02'
+last_reform: '1992-01-30'
 articles: 24
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/eqnjVRDUjRrDUDAzyXNUc1SDYm8BOAA.doc
 publisher: H. Congreso del Estado de Sonora
@@ -203,7 +203,7 @@ A P E N D I C E
 
 LEY 98.- B.O. No. 9, de fecha 30 de enero de 1992.
 
-I N D I C E
+INDICE
 
 LEY ORGANICA DEL FONDO PARA LA ADMINISTRACION DE JUSTICIA DEL ESTADO DE SONORA. 1
 

@@ -3,7 +3,7 @@ title: Ley de la Secretaría de las Mujeres
 slug: queretaro_ley_de_la_secretaria_de_las_mujeres
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2025-01-01'
+last_reform: '2024-09-27'
 articles: 30
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-112.pdf
 publisher: Legislatura del Estado de Querétaro

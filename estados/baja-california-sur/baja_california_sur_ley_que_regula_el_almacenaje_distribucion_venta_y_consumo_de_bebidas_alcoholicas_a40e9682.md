@@ -776,7 +776,7 @@ TERCERO.- Las autoridades materia de esta Ley adecuarán los reglamentos respect
 
 DADO EN EL SALON DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO DE BAJA CALIFORNIA SUR, en La Paz, Baja California Sur, a primero de noviembre del año dos mil uno. Presidente.- Dip. Alvarado Gerardo Higuera, Secretaria.- Dip. Dominga zumaya Alucano.- Rubricas.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 1775
 

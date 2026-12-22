@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-20'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Atemajac de Brizuela, Jalisco para el ejercicio fiscal 2026
@@ -2019,8 +2021,6 @@ El cuarto de servicio se considerará recámara y el medio baño, como baño inc
 Se excluyen del cobro de servicio doméstico aquellas cuentas o tomas donde por su predio o casa habitación pasen líneas de conducción de agua potable o de drenaje, o se encuentren tanques de almacenamiento de agua en su propiedad, según convenios previos firmados.
 
 b) Vecindades, con vivienda de una habitación y servicios sanitarios comunes:
-
-1.- Hasta por ocho viviendas: \$ 117.86 |
 
 1.- Hasta por ocho viviendas: \$ 117.86
 

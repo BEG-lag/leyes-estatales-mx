@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2007-08-08'
 ---
 
 # Ley de Juicio Político y Declaración de Procedencia para el Estado de Veracruz de Ignacio de la Llave
@@ -340,7 +341,7 @@ Folio 904
 
 Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la constitución Política del Estado, y en cumplimiento del oficio SG/5096, de los diputados presidente y secretario de la Sexagésima Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo estatal, a los treinta y un días del mes de julio del año dos mil seis.
 
-A t e n t a m e n t e
+Atentamente
 
 Sufragio efectivo. No reelección.
 

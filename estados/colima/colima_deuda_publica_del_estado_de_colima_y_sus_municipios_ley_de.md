@@ -8,8 +8,9 @@ articles: 50
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/DeudaPublica_07nov2020.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2016-11-16'
 ---
 
 # Ley de Deuda Publica del Estado de Colima y sus Municipios
@@ -225,8 +226,6 @@ XIII. Las demás atribuciones que en materia de Deuda pública le confieran la C
 Atribuciones del Ejecutivo del Estado
 
 1\. Corresponde al Ejecutivo del Estado, las siguientes atribuciones:
-
-.
 
 I. Incluir en las iniciativas de Ley de Ingresos y Presupuesto de Egresos del Estado, que presente al Congreso del Estado para su aprobación, los montos de ingresos que se pretendan obtener por la contratación de Financiamientos u Obligaciones, así como en las partidas presupuestales para su destino y pago correspondiente;
 

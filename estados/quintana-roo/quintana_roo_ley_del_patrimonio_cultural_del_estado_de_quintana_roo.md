@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2014-12-23'
 ---
 
 # Ley del Patrimonio Cultural del Estado de Quintana Roo
@@ -734,9 +735,9 @@ Diputada Presidenta: Diputada Secretaria:
 
 Lic. Marilyn Rodríguez Marrufo Lic. Alondra Maribell Herrera Pavón
 
-ARTICULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTICULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
-DECRETO 221 DE LA XIV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 23 DE DICIEMBRE DE
+DECRETO 221 DE LA XIV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 23 DE DICIEMBRE DE 2014.
 
 **TRANSITORIOS**
 

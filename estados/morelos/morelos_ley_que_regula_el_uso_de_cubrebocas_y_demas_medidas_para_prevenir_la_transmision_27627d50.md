@@ -3,9 +3,10 @@ title: Ley que Regula el Uso de Cubrebocas y Demás Medidas para Prevenir la Tra
 slug: morelos_ley_que_regula_el_uso_de_cubrebocas_y_demas_medidas_para_prevenir_la_transmision_27627d50
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2022-11-30'
 articles: 19
 source: https://marcojuridico.morelos.gob.mx/documentos/2838/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
 audit: publicado
@@ -47,7 +48,7 @@ Uso obligatorio de cubrebocas. El uso de cubrebocas es obligatorio para todas la
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 571, publicado en el Periódico Oficial “Tierra y Libertad” No. 6145, de fecha 2022/11/30. Vigencia: 2022/12/01. Antes decía: Uso obligatorio de cubrebocas. El uso de cubrebocas es obligatorio para todas las personas que se encuentren en el territorio del estado de Morelos, en vías y espacios públicos o de uso común cerrados o al aire libre; en el interior de establecimientos ya sea de comercio, industria o servicios; centros de trabajo de cualquier ramo; lugares de culto religioso; centros comerciales y todos aquellos en donde no se puedan aplicar medidas de contención como el distanciamiento físico; así como para usuarios, operadores y conductores de los servicios de transporte de pasajeros y de carga, de conformidad con lo dispuesto por la normativa aplicable.*
 
-Además del uso de cubrebocas se deberán observar las medidas adicionales dictadas por la autoridad federal correspondiente y las establecidas en la presente Ley.
+*Además del uso de cubrebocas se deberán observar las medidas adicionales dictadas por la autoridad federal correspondiente y las establecidas en la presente Ley.*
 
 ###### Artículo 4.
 
@@ -69,13 +70,13 @@ Para tal efecto, valorará el comportamiento de la situación epidemiológica po
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 571, publicado en el Periódico Oficial “Tierra y Libertad” No. 6145, de fecha 2022/11/30. Vigencia: 2022/12/01. Antes decía: Excepciones. Quedan excluidos del uso obligatorio de cubrebocas:*
 
-I. Menores de 4 años de edad;
+*I. Menores de 4 años de edad;*
 
-II. Personas con problemas para respirar;
+*II. Personas con problemas para respirar;*
 
-III. Personas que requieran de ayuda para colocar y retirar el cubrebocas; y
+*III. Personas que requieran de ayuda para colocar y retirar el cubrebocas; y*
 
-IV. Personas que se encuentren en el interior de un vehículo sin compañía.
+*IV. Personas que se encuentren en el interior de un vehículo sin compañía.*
 
 ###### Artículo 4-Bis.
 

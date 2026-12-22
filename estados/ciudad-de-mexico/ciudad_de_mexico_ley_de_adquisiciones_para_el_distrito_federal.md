@@ -8,11 +8,23 @@ articles: 96
 source: https://www.congresocdmx.gob.mx/archivo-099e3e62fda0cda8ce17d9d7ce7e37306af7a93e.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2018-02-26'
+pending_reforms:
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-12-25'
+  articles:
+  - '39'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 24-12-2025 que este texto no incluye.
 ---
 
 # Ley de Adquisiciones para el Distrito Federal
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES Y PADRÓN DE PROVEEDORES
+
+#### CAPÍTULO ÚNICO · Disposiciones Generales
 
 ###### Artículo 1.
 
@@ -192,7 +204,7 @@ Los actos, contratos y convenios que se realicen en contravención a lo dispuest
 
 En los contratos y convenios que celebren las dependencias, órganos desconcentrados, delegaciones y entidades fuera del territorio nacional, la aplicación de esta Ley será sin perjuicio de lo dispuesto por la legislación del lugar donde se formalice el acto y de los tratados.
 
-C A P Í T U L O I I D e l P a d r ó n d e P r o v e e d o r e s
+#### CAPÍTULO II · Del Padrón de Proveedores
 
 ###### Artículo 14 Bis.
 
@@ -266,11 +278,9 @@ I. Cuando se haya limitado una persona física o moral para participar en licita
 
 II. Cuando la persona física o moral no comunique a la Oficialía los cambios y/o modificaciones a que se refiere el artículo anterior.
 
-T Í T U L O S E G U N D O
+### TÍTULO SEGUNDO · DE LA PLANEACIÓN, PROGRAMACIÓN Y PRESUPUESTACIÓN
 
-D E L A P L A N E A C I Ó N , P R O G R A M A C I Ó N Y P R E S U P U E S T A C I Ó N
-
-C A P Í T U L O Ú N I C O D e l a P l a n e a c i ó n , P r o g r a m a c i ó n y P r e s u p u e s t a c i ó n
+#### CAPÍTULO ÚNICO · De la Planeación, Programación y Presupuestación
 
 ###### Artículo 15.
 
@@ -328,11 +338,9 @@ Las dependencias, órganos desconcentrados, delegaciones y entidades enviarán a
 
 Las dependencias, órganos desconcentrados, delegaciones y entidades a más tardar el 31 de enero de cada año, publicarán en la Gaceta Oficial del Distrito Federal, sus programas anuales de Adquisiciones, Arrendamientos y Prestación de Servicios. El documento que contenga los programas será de carácter informativo; no implicará compromiso alguno de contratación y podrá ser adicionado, modificado, suspendido o cancelado, sin responsabilidad alguna para la dependencia, órgano desconcentrado, delegación o entidad de que se trate.
 
-T Í T U L O T E R C E R O D E L O S P R O C E D I M I E N T O S D E A D Q U I S I C I O N
+### TÍTULO TERCERO · DE LOS PROCEDIMIENTOS DE ADQUISICION
 
-C A P Í T U L O I
-
-D e l C o m i t é d e A d q u i s i c i o n e s , A r r e n d a m i e n t o s y P r e s t a c i ó n d e S e r v i c i o s
+#### CAPÍTULO I · Del Comité de Adquisiciones, Arrendamientos y Prestación de Servicios
 
 ###### Artículo 20.
 
@@ -396,7 +404,7 @@ Sin perjuicio de lo anterior, las dependencias, órganos desconcentrados, delega
 
 La Secretaría de Desarrollo Económico deberá publicar a más tardar el 31 de enero de cada año, una lista de los bienes y servicios con grado de integración nacional mayor al 0 % que no requieran autorización por parte de ésta para su adquisición o arrendamiento.
 
-C A P Í T U L O I I D e l C o n s e j o C o n s u l t i v o d e A b a s t e c i m i e n t o
+#### CAPÍTULO II · Del Consejo Consultivo de Abastecimiento
 
 ###### Artículo 24.
 
@@ -416,7 +424,7 @@ IV. Proponer la elaboración de programas para la óptima utilización y aprovec
 
 V. Proponer políticas de financiamiento, estímulos y fomento para la participación de los sectores industriales, comerciales y prestadores de servicios, orientándolos al desarrollo de la micro, pequeña y mediana empresa, preferentemente local.
 
-C A P Í T U L O I I I D e l a L i c i t a c i ó n P ú b l i c a
+#### CAPÍTULO III · De la Licitación Pública
 
 ###### Artículo 26.
 
@@ -676,7 +684,7 @@ Asimismo, podrán suspender definitivamente el procedimiento de una licitación 
 
 En todos los casos las dependencias, órganos desconcentrados, delegaciones y entidades deberán fundar y motivar la toma de decisión.
 
-C A P Í T U L O I V D e l p r o c e d i m i e n t o d e C o n t r a t a c i ó n d e A d q u i s i c i o n e s , A r r e n d a m i e n t o s y P r e s t a c i ó n d e S e r v i c i o s
+#### CAPÍTULO IV · Del procedimiento de Contratación de Adquisiciones, Arrendamientos y Prestación de Servicios
 
 ###### Artículo 43.
 
@@ -760,7 +768,7 @@ Para determinar que los precios ofertados no resultan convenientes, la convocant
 
 Una vez que se declare desierta la licitación o alguna de sus partidas, la convocante procederá conforme a lo previsto por el artículo 54, fracción IV de esta Ley.
 
-C A P Í T U L O V D e l a s E x c e p c i o n e s a l a L i c i t a c i ó n P ú b l i c a
+#### CAPÍTULO V · De las Excepciones a la Licitación Pública
 
 ###### Artículo 52.
 
@@ -876,7 +884,7 @@ III. Que los precios aumenten de forma tal que no sea posible la adquisición de
 
 IV. Que por circunstancias naturales o antrópicas, se pierda la producción de alimentos y subproductos alimenticios producidos en Distrito Federal.
 
-C A P Í T U L O V I D e l O t o r g a m i e n t o d e l o s C o n t r a t o s
+#### CAPÍTULO VI · Del Otorgamiento de los Contratos
 
 ###### Artículo 58.
 
@@ -992,7 +1000,7 @@ A los proveedores corresponderá el pago de los impuestos, derechos y aranceles,
 
 Las dependencias, órganos desconcentrados, delegaciones y entidades estarán obligados a mantener los bienes adquiridos o arrendados en condiciones apropiadas de operación, así como vigilar que se destinen al cumplimiento de los programas y acciones previamente determinados.
 
-C A P Í T U L O V I I D e l a s G a r a n t í a s
+#### CAPÍTULO VII · De las Garantías
 
 ###### Artículo 73.
 
@@ -1034,9 +1042,9 @@ VI. Las que determine la Secretaría.
 
 Las garantías a que se refiere este artículo deberán ser expedidas a nombre de la Secretaría, para el caso de las entidades se otorgaran a favor de estas; respecto de los cheques, estos serán no negociables.
 
-T Í T U L O C U A R T O D E L A I N F O R M A C I Ó N Y L A V E R I F I C A C I Ó N
+### TÍTULO CUARTO · DE LA INFORMACIÓN Y LA VERIFICACIÓN
 
-C A P Í T U L O I D e l a I n f o r m a c i ó n
+#### CAPÍTULO I · De la Información
 
 ###### Artículo 76.
 
@@ -1044,7 +1052,7 @@ La forma y términos en que las dependencias, órganos desconcentrados, delegaci
 
 Las dependencias, órganos desconcentrados, delegaciones y entidades conservarán en forma ordenada y sistemática toda la documentación original comprobatoria de los actos y contratos, cuando menos por un lapso de cinco años contados a partir de la fecha de su recepción y en el caso de la documentación con carácter devolutivo para los licitantes, deberán conservar copia certificada.
 
-C A P Í T U L O I I D e l a V e r i f i c a c i ó n
+#### CAPÍTULO II · De la Verificación
 
 ###### Artículo 77.
 
@@ -1058,9 +1066,9 @@ La comprobación de la calidad de las especificaciones de los bienes muebles se 
 
 El resultado de las comprobaciones se hará constar en un dictamen que será firmado por quien haya realizado la verificación, así como por el proveedor y el representante de la dependencia, órgano desconcentrado, delegación y entidad adquirente, si hubieren intervenido. No se invalidará el dictamen en caso de que el proveedor se niegue a firmar el mismo siempre y cuando se le haya notificado de la diligencia.
 
-T Í T U L O Q U I N T O D E L A S I N F R A C C I O N E S Y S A N C I O N E S
+### TÍTULO QUINTO · DE LAS INFRACCIONES Y SANCIONES
 
-C A P Í T U L O Ú N I C O D e l a s I n f r a c c i o n e s y S a n c i o n e s
+#### CAPÍTULO ÚNICO · De las Infracciones y Sanciones
 
 ###### Artículo 79.
 
@@ -1128,15 +1136,17 @@ Los servidores públicos de las dependencias, órganos desconcentrados, delegaci
 
 Derogado.
 
-T Í T U L O S E X T O D E L A S I N C O N F O R M I D A D E S
+### TÍTULO SEXTO · DE LAS INCONFORMIDADES
 
-C A P Í T U L O Ú N I C O D e l a s I n c o n f o r m i d a d e s
+#### CAPÍTULO ÚNICO · De las Inconformidades
 
 ###### Artículo 88.
 
 Los interesados afectados por cualquier acto o resolución emitida por las dependencias, órganos desconcentrados, delegaciones y entidades de la Administración Pública del Distrito Federal, en los procedimientos de licitación pública e invitación restringida a cuando menos tres proveedores que contravengan las disposiciones que rigen la materia objeto de esta Ley podrán interponer el recurso de inconformidad ante la Contraloría General del Distrito Federal, dentro del término de 5 días hábiles contados a partir del día siguiente a la notificación del acto o resolución que se recurra, o de que el recurrente tenga conocimiento del mismo, para lo cual deberá cumplir con los requisitos que marca la Ley de Procedimiento Administrativo del Distrito Federal.
 
-A R T Í C U L O S T R A N S I T O R I O S D E L A L E Y D E A D Q U I S I C I O N E S P A R A E L D I S T R I T O F E D E R A L .
+## TRANSITORIOS
+
+**ARTÍCULOS TRANSITORIOS DE LA LEY DE ADQUISICIONES PARA EL DISTRITO FEDERAL.**
 
 (Publicada en la Gaceta Oficial del Distrito Federal el 28 de septiembre de 1998).
 
@@ -1152,13 +1162,13 @@ QUINTO.- En cumplimiento a lo dispuesto en el artículo 20 de esta Ley, el Jefe 
 
 Hasta en tanto el Jefe de Gobierno del Distrito Federal no establezca el Comité a que se refiere el párrafo anterior, el Comité de Adquisiciones, Arrendamientos y Prestación de Servicios, así como los Subcomités existentes antes de la entrada en vigor de esta Ley, continuarán su operación, debiendo en su caso, aplicar las disposiciones de la presente Ley.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE ADQUISICIONES. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 24 DE DICIEMBRE DE 1998.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE ADQUISICIONES. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 24 DE DICIEMBRE DE 1998.**
 
 PRIMERO.- Este Decreto de reformas y adiciones de la Ley de Adquisiciones para el Distrito Federal, entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del distrito Federal.
 
 SEGUNDO.- Publíquese en el Diario Oficial de la Federación, para su mayor difusión.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO POR EL QUE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE ADQUISICIONES, PUBLICADA EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 11 DE JULIO DEL 2002.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO POR EL QUE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE ADQUISICIONES, PUBLICADA EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 11 DE JULIO DEL 2002.**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal. Para su mayor difusión publíquese en el Diario Oficial de la Federación.
 
@@ -1168,7 +1178,7 @@ TERCERO.- Los procedimientos de adquisiciones iniciados con anterioridad a la en
 
 CUARTO.- Dentro de los 60 días siguientes a la entrada en vigor de este Decreto, deberán emitirse las disposiciones administrativas previstas en el mismo.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE ADQUISICIONES PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 17 DE MAYO DE 2004.
+**ARTÍCULOS TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE ADQUISICIONES PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 17 DE MAYO DE 2004.**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal, salvo lo previsto en los Artículos Tercero y Cuarto transitorios del presente Decreto.
 
@@ -1184,7 +1194,7 @@ QUINTO.- El presente Decreto será aplicable para las adquisiciones y contrataci
 
 SEXTO.- Publíquese en el Diario Oficial de la Federación para su mayor difusión.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LA LEY DE ADQUISICIONES PARA EL DISTRITO FEDERAL Y LA LEY DE FOMENTO PARA EL DESARROLLO ECONÓMICO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 4 DE JUNIO DE 2008.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LA LEY DE ADQUISICIONES PARA EL DISTRITO FEDERAL Y LA LEY DE FOMENTO PARA EL DESARROLLO ECONÓMICO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 4 DE JUNIO DE 2008.**
 
 PRIMERO.- El presente Decreto entrará en vigor el 1º de enero de 2008 y deberá publicarse en la Gaceta Oficial del Distrito Federal, así como en el Diario Oficial de la Federación para su mayor difusión.
 
@@ -1194,11 +1204,11 @@ Los procedimientos de adquisiciones iniciados con anterioridad a la entrada en v
 
 TERCERO.- El Jefe de Gobierno sesionará de manera conjunta con sus Gabinetes de Desarrollo Económico Sustentable y de Educación, Cultura y Ciencia y Tecnología; por lo menos dos veces por año fiscal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA, ADICIONA Y DEROGA LA LEY DE OBRAS PÚBLICAS DEL DISTRITO FEDERAL; SE REFORMA Y ADICIONA LA LEY DEL RÉGIMEN PATRIMONIAL Y DEL SERVICIO PÚBLICO Y SE ADICIONA LA LEY DE ADQUISICIONES PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 15 DE SEPTIEMBRE DE 2008.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA, ADICIONA Y DEROGA LA LEY DE OBRAS PÚBLICAS DEL DISTRITO FEDERAL; SE REFORMA Y ADICIONA LA LEY DEL RÉGIMEN PATRIMONIAL Y DEL SERVICIO PÚBLICO Y SE ADICIONA LA LEY DE ADQUISICIONES PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 15 DE SEPTIEMBRE DE 2008.**
 
 PRIMERO.- Las presentes reformas y adiciones, entrarán en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE ADQUISICIONES DEL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITIO FEDERAL EL 19 DE ENERO DE 2010.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE ADQUISICIONES DEL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITIO FEDERAL EL 19 DE ENERO DE 2010.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal para su debida difusión.
 
@@ -1206,7 +1216,7 @@ SEGUNDO.- Se abrogan todas las disposiciones que se opongan al presente Decreto.
 
 TERCERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE PROCEDIMIENTO ADMINISTRATIVO DEL DISTRITO FEDERAL, DE LA LEY DE ADQUISICIONES DEL DISTRITO FEDERAL Y DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 7 DE ABRIL DE 2011.
+**TRANSITORIOS DEL DECRETO QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE PROCEDIMIENTO ADMINISTRATIVO DEL DISTRITO FEDERAL, DE LA LEY DE ADQUISICIONES DEL DISTRITO FEDERAL Y DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 7 DE ABRIL DE 2011.**
 
 PRIMERO: El presente Decreto entrará en vigor al día siguiente de su publicación.
 
@@ -1214,7 +1224,7 @@ SEGUNDO: En el ejercicio fiscal 2011, las dependencias, órganos desconcentrados
 
 TERCERO: Publíquese en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE ADQUISICIONES PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 10 DE JUNIO DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE ADQUISICIONES PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 10 DE JUNIO DE 2014.**
 
 PRIMERO.- Túrnese al Jefe de Gobierno del Distrito Federal para su publicación en la Gaceta Oficial del Distrito Federal y para su mayor difusión en el Diario Oficial de la Federación.
 
@@ -1224,7 +1234,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los quince días del 
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los tres días del mes de junio del año dos mil catorce.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- EL SECRETARIO DE GOBIERNO, HÉCTOR SERRANO CORTÉS.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, SIMÓN NEUMANN LADENZON.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, SALOMÓN CHERTORIVSKI WOLDENBERG.- FIRMA.- LA SECRETARIA DE MEDIO AMBIENTE, TANYA MÜLLER GARCÍA.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, ALFREDO HERNÁNDEZ GARCÍA.- FIRMA.- LA SECRETARIA DE DESARROLLO SOCIAL, ROSA ÍSELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- EL SECRETARIO DE TRANSPORTES Y VIALIDAD, RUFINO H. LEÓN TOVAR.- FIRMA.- EL SECRETARIO DE TURISMO, MIGUEL TORRUCO MÁRQUES.- FIRMA.- EL SECRETARIO DE CULTURA, EDUARDO VÁZQUEZ MARTÍN.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, JESÚS RODRÍGUEZ ALMEIDA.- FIRMA.- EL SECRETARIO DE PROTECCIÓN CIVIL, FAUSTO LUGO GARCÍA.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, PATRICIA MERCADO CASTRO.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, MARA ROBLES VILLASEÑOR.- FIRMA.- EL SECRETARIO DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES, HEGEL CORTÉS MIRANDA.- FIRMA.-EL SECRETARIO DE FINANZAS, EDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE CIENCIA, TECNOLOGÍA E INNOVACIÓN, RENÉ RAÚL DRUCKER COLÍN.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE ADQUISICIONES PARA EL DISTRITO FEDERAL; DE LA LEY DE OBRAS PÚBLICAS DEL DISTRITO FEDERAL Y DE LA LEY DEL RÉGIMEN PATRIMONIAL Y DEL SERVICIO PÚBLICO, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 7 DE SEPTIEMBRE DE 2015.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE ADQUISICIONES PARA EL DISTRITO FEDERAL; DE LA LEY DE OBRAS PÚBLICAS DEL DISTRITO FEDERAL Y DE LA LEY DEL RÉGIMEN PATRIMONIAL Y DEL SERVICIO PÚBLICO, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 7 DE SEPTIEMBRE DE 2015.**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -1240,7 +1250,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los diecinueve días 
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los catorce días del mes de julio del año dos mil quince.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- EL SECRETARIO DE GOBIERNO, HÉCTOR SERRANO CORTÉS.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, FELIPE DE JESÚS GUTIÉRREZ GUTIÉRREZ.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, SALOMÓN CHERTORIVSKI WOLDENBERG.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, TANYA MÜLLER GARCÍA.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, EDGAR OSWALDO TUNGÜI RODRÍGUEZ.- FIRMA.- LA SECRETARIA DE DESARROLLO SOCIAL, ROSA ÍCELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE FINANZAS, EDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.- EL SECRETARIO DE MOVILIDAD, RUFINO H. LEÓN TOVAR.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, HIRAM ALMEIDA ESTRADA.- FIRMA.- EL SECRETARIO DE TURISMO, MIGUEL TORRUCO MARQUÉS.- FIRMA.- EL SECRETARIO DE CULTURA, EDUARDO VÁZQUEZ MARTÍN.- FIRMA.- EL SECRETARIO DE PROTECCIÓN CIVIL, FAUSTO LUGO GARCÍA.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES, HEGEL CORTES MIRANDA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN Y REFORMAN DIVERSAS DISPOSICIONES DE LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL; DE LA LEY DE MITIGACIÓN Y ADAPTACIÓN AL CAMBIO CLIMÁTICO Y DESARROLLO SUSTENTABLE PARA EL DISTRITO FEDERAL; DE LA LEY DE FOMENTO DE PROCESOS PRODUCTIVOS EFICIENTES PARA EL DISTRITO FEDERAL; DE LA LEY DE ADQUISICIONES PARA EL DISTRITO FEDERAL Y DE LA LEY DE GOBIERNO ELECTRÓNICO DEL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 15 DE SEPTIEMBRE DE 2016.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN Y REFORMAN DIVERSAS DISPOSICIONES DE LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL; DE LA LEY DE MITIGACIÓN Y ADAPTACIÓN AL CAMBIO CLIMÁTICO Y DESARROLLO SUSTENTABLE PARA EL DISTRITO FEDERAL; DE LA LEY DE FOMENTO DE PROCESOS PRODUCTIVOS EFICIENTES PARA EL DISTRITO FEDERAL; DE LA LEY DE ADQUISICIONES PARA EL DISTRITO FEDERAL Y DE LA LEY DE GOBIERNO ELECTRÓNICO DEL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 15 DE SEPTIEMBRE DE 2016.**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -1252,7 +1262,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los catorce días del mes de septiembre del año dos mil dieciséis.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, FELIPE DE JESÚS GUTIÉRREZ GUTIÉRREZ.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, SALOMÓN CHERTORIVSKI WOLDENBERG.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, TANYA MÜLLER GARCÍA.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, EDGAR OSWALDO TUNGÜI RODRÍGUEZ.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.- EL SECRETARIO DE MOVILIDAD, HÉCTOR SERRANO CORTES.- FIRMA.- EL SECRETARIO DE TURISMO, MIGUEL TORRUCO MÁRQUES.- FIRMA.- EL SECRETARIO DE CULTURA, EDUARDO VÁZQUEZ MARTÍN.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, HIRAM ALMEIDA ESTRADA.- FIRMA.- EL SECRETARIO DE PROTECCIÓN CIVIL, FAUSTO LUGO GARCÍA.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, AMALIA DOLORES GARCÍA MEDINA.- FIRMA.- EL SECRETARIO DE EDUCACIÓN, MAURICIO RODRÍGUEZ ALONSO.- FIRMA.- LA SECRETARIA DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES, ROSA ÍCELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- EL SECRETARIO DE FINANZAS, ÉDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE CIENCIA, TECNOLOGÍA E INNOVACIÓN, RENÉ RAÚL DRUCKER COLÍN.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES A LA LEY DE ADQUISICIONES PARA EL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 05 DE SEPTIEMBRE DE 2017.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES A LA LEY DE ADQUISICIONES PARA EL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 05 DE SEPTIEMBRE DE 2017.**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1264,7 +1274,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los treinta y un días del mes de julio del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, SALOMÓN CHERTORIVSKI WOLDENBERG.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE ADQUISICIONES PARA EL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 26 DE FEBRERO DE 2018.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE ADQUISICIONES PARA EL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 26 DE FEBRERO DE 2018.**
 
 PRIMERO.- El presente Decreto entrará en vigor a partir del día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1276,7 +1286,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los veintiún días del mes de febrero del año dos mil dieciocho.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, TANYA MÜLLER GARCÍA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE ADQUISICIONES PARA EL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 26 DE FEBRERO DE 2018.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE ADQUISICIONES PARA EL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 26 DE FEBRERO DE 2018.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial de la Ciudad de México y para su mayor difusión en el diario Oficial de la Federación.
 

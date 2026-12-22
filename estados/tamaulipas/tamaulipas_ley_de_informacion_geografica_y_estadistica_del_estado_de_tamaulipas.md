@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-12-21'
 ---
 
 # Ley de Información Geográfica y Estadística del Estado de Tamaulipas
@@ -516,7 +517,7 @@ Dado en la residencia del Poder Ejecutivo, en Ciudad Victoria, Tamaulipas, a los
 
 ATENTAMENTE.- SUFRAGIO EFECTIVO. NO REELECCIÓN.-El Gobernador Constitucional del Estado, MANUEL CAVAZOS LERMA.- El Secretario General de Gobierno, JAIME RODRÍGUEZ INURRIGARRO.- Rúbricas.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO NÚMERO LIX-563, DEL 8 DE AGOSTO DE 2006 Y PUBLICADO EN EL ANEXO AL PERIÓDICO OFICIAL NÚMERO 107, DEL 6 DE SEPTIEMBRE DE 2016.
 

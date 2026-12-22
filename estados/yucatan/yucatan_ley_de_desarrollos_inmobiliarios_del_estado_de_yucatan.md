@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-04-17'
 ---
 
 # Ley de Desarrollos Inmobiliarios del Estado de Yucatán
@@ -392,7 +393,7 @@ IV. Las condiciones para una vivienda adecuada, en términos de la Ley de Vivien
 
 V. Las áreas verdes urbanas o áreas verdes de uso común para la prestación de servicios ambientales.
 
-En los desarrollos inmobiliarios se deberá́ considerar, de igual forma, la construcción de la menor cantidad posible de muros ciegos o bardas hacia el exterior del desarrollo, minimizando el uso continuado de los mismos y alternándolos con elementos arquitectónicos que permitan la visibilidad hacia el exterior del desarrollo inmobiliario. Se podrá́ permitir la mezcla o alternancia de tramos de muros verdes con muros ciegos o bardas.
+En los desarrollos inmobiliarios se deberá considerar, de igual forma, la construcción de la menor cantidad posible de muros ciegos o bardas hacia el exterior del desarrollo, minimizando el uso continuado de los mismos y alternándolos con elementos arquitectónicos que permitan la visibilidad hacia el exterior del desarrollo inmobiliario. Se podrá permitir la mezcla o alternancia de tramos de muros verdes con muros ciegos o bardas.
 
 *Artículo adicionado D.O. 03-01-2024*
 
@@ -744,7 +745,7 @@ Artículo segundo. Se reforma el artículo 699 del Código Civil del Estado de Y
 
 Artículo tercero. Se reforma la fracción V del artículo 2 y el artículo 8 de la Ley de Desarrollos Inmobiliarios del Estado de Yucatán, para quedar de la siguiente manera:
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 Artículo Primero. Entrada en vigor
 
@@ -936,7 +937,7 @@ Artículo Primero.- Se adicionan las fracciones IX Bis, XI Bis y XVII Bis y se r
 
 Artículo Segundo.- Se reforma el párrafo cuarto y se adiciona el párrafo quinto del artículo 16, de la Ley de Desarrollos Inmobiliarios del Estado de Yucatán, para quedar como sigue:
 
-Artículo transitorio:
+**Artículo transitorio:**
 
 Único. Entrada en vigor.
 
@@ -1112,7 +1113,7 @@ Artículo cuadragésimo tercero. Se reforma el inciso d) y se adiciona el inciso
 
 Artículo cuadragésimo cuarto. Se deroga el inciso c) de la fracción IV del artículo 25 de la Ley de Salud Mental del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s:**
+**Transitorio s:**
 
 Artículo primero. Entrada en vigor
 
@@ -1248,7 +1249,7 @@ Artículo primero. Se reforman el párrafo primero del artículo segundo transit
 
 Artículo segundo. Se reforman el párrafo primero del artículo segundo transitorio, y el artículo tercero transitorio, ambos contenidos en el Decreto 721/2023 que modifica la Ley de Gobierno de los Municipios del Estado de Yucatán, la Ley de Desarrollos Inmobiliarios del Estado de Yucatán, la Ley de Vivienda del Estado de Yucatán y la Ley sobre el Régimen de Propiedad en Condominio del Estado de Yucatán, en materia de asentamientos humanos y desarrollo urbano, publicado en el Diario Oficial del Gobierno del Estado de Yucatán en fecha 3 de enero de 2024, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor
 

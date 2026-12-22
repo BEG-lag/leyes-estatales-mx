@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-10-02'
 ---
 
 # Ley Orgánica de la Universidad Autónoma de Sinaloa
@@ -530,8 +531,6 @@ IV. Someter a la consideración del Rector y del H. Consejo Universitario un pla
 
 V. Las demás que le confiera esta Ley, el Estatuto General y los reglamentos de la Universidad.
 
-.
-
 ##### SECCIÓN IV · DE LAS VICERRECTORÍAS DE UNIDAD REGIONAL
 
 (Ref. Según Decreto No. 879, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 120 Edición Vespertina, de fecha 02 de octubre de 2024).
@@ -868,9 +867,9 @@ El Secretario General de Gobierno
 
 Lic. Rafael Oceguera Ramos.
 
-TRANSITORIOS DE LAS REFORMAS:
+**TRANSITORIOS DE LAS REFORMAS:**
 
-(Del Decreto 459, de fecha 12 de Enero de 2010, publicada en el P. O. No. 18 de fecha 10 de Febrero de 2010).
+**(Del Decreto 459, de fecha 12 de Enero de 2010, publicada en el P. O. No. 18 de fecha 10 de Febrero de 2010).**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
@@ -880,7 +879,7 @@ PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicaci
 
 SEGUNDO. El H. Consejo Universitario deberá realizar las modificaciones correspondientes a la legislación universitaria, en un plazo que no excederá de un mes, contado a partir del inicio de la vigencia del presente Decreto.
 
-(Del Decreto No. 879, de fecha 20 de septiembre de 2024, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 120 Edición Vespertina, de fecha 02 de octubre de 2024).
+**(Del Decreto No. 879, de fecha 20 de septiembre de 2024, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 120 Edición Vespertina, de fecha 02 de octubre de 2024).**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
 

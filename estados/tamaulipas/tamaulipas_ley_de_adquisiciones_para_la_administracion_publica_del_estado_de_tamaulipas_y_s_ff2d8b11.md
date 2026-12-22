@@ -8,8 +8,16 @@ articles: 115
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20de%20Adquisiones%20para%20la%20administracion%20Publica%2025-06-26.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2026-06-25'
+pending_reforms:
+- published: '2026-12-18'
+  gazette: Periódico Oficial del Estado de Tamaulipas
+  decree: 66-1732
+  in_force: '2026-12-19'
+  articles:
+  - '1'
 ---
 
 # Ley de Adquisiciones para la Administración Pública del Estado de Tamaulipas y sus Municipios
@@ -1268,7 +1276,7 @@ Dado en la residencia del Poder Ejecutivo, en Ciudad Victoria, Capital del Estad
 
 ATENTAMENTE.- SUFRAGIO EFECTIVO. NO REELECCIÓN.- GOBERNADOR CONSTITUCIONAL DEL ESTADO.- EUGENIO HERNÁNDEZ FLORES.- Rúbrica.- SECRETARIO GENERAL DE GOBIERNO.- HUGO ANDRÉS ARAUJO DE LA TORRE.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. LXIII-103, DEL 14 DE DICIEMBRE DE 2016 Y PUBLICADO EN EL ANEXO AL PERIÓDICO OFICIAL No. 152, DEL 21 DE DICIEMBRE DE 2016.
 

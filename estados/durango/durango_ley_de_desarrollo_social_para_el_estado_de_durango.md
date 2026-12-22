@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-12-18'
 ---
 
 # Ley de Desarrollo Social para el Estado de Durango
@@ -718,8 +719,6 @@ DIP. HÉCTOR EDUARDO VELA VALENZUELA, PRESIDENTE.- DIP. GLORIA GUADALUPE MARTÍN
 
 DEC 113, LXIII LEGISLATURA, P.O. 5 DE FECHA 17/07/2005
 
-\------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 193, LXV LEGISLATURA, PERIODICO OFICIAL No. 38, DE FECHA 10 DE NOVIEMBRE DE 2011.
 
 ARTÍCULO UNICO.- Se reforma la fracción XIV y se adiciona una XV al artículo 6; se reforma la fracción X y se adiciona una XI al artículo 13; se adiciona un segundo párrafo al Artículo 20 y un segundo párrafo al Artículo 23 de la Ley de Desarrollo Social para el Estado de Durango.
@@ -744,13 +743,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GILBERTO CANDELARIO ZALDÍVAR HERNÁNDEZ.-PRESIDENTE, DIP. FELIPE DE JESÚS GARZA GONZÁLEZ.-SECRETARIO, DIP. KARLA ALEJANDRA ZAMORA GARCÍA.-SECRETARIA. RUBRICAS.
 
-\------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 99, LXVI LEGISLATURA, PERIODICO OFICIAL 100 BIS DE FECHA 15 DE DICIEMBRE DE 2013.
 
 ARTÍCULO ÚNICO.- Se reforma el segundo párrafo del artículo 20, de la Ley de Desarrollo Social para el Estado de Durango, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -762,13 +759,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MANUEL HERRERA RUIZ, PRESIDENTE; DIP. RICARDO DEL RIVERO MARTÍNEZ, SECRETARIO; DIP. MARÍA LUISA GONZÁLEZ ACHEM, SECRETARIA. RÚBRICAS.
 
-\--------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 167, LXVI LEGISLATURA, PERIODICO OFICIAL No. 54 DE FECHA 6 DE JULIO DE 2014.
 
 ARTÍCULO ÚNICO.- Se adiciona la fracción IX y se recorren en orden consecutivo las demás del artículo 6, se adiciona la fracción XXVIII al artículo 7, recorriéndose en su orden subsecuente las demás; de la Ley de Desarrollo Social para el Estado de Durango, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -779,8 +774,6 @@ El Ciudadano Gobernador Constitucional del Estado, sancionará, promulgará y di
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (04) cuatro días del mes de Junio del año (2014) dos mil catorce.
 
 DIP. EUSEBIO CEPEDA SOLÍS, PRESIDENTE; DIP. ANAVEL FERNÁNDEZ MARTÍNEZ, SECRETARIA; DIP. ARTURO KAMPFNER DÍAZ, SECRETARIO. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 402, LXVI LEGISLATURA, PERIODICO OFICIAL No. 72, DE FECHA 6 DE SEPTIEMBRE DE 2015.
 
@@ -798,13 +791,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. LUIS IVÁN GURROLA VEGA, PRESIDENTE; DIP. AGUSTÍN BERNARDO BONILLA SAUCEDO, SECRETARIO; DIP. ARTURO KAMPFNER DÍAZ, SECRETARIO.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 478, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 105 BIS DE FECHA 24 DE DICIEMBRE DE 2020.
 
 ARTÍCULO ÚNICO: Se reforma el artículo 4, la fracción X del artículo 13, la fracción I del artículo 15, la fracción II del artículo 21, adiciona una fracción al artículo 7 y la fracción XII recorriéndose la sucesiva del artículo 28 de la Ley de Desarrollo Social para el Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -815,8 +806,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los 15 (quince) días del mes de diciembre del año 2020 (dos mil veinte).
 
 DIP. RIGOBERTO QUIÑONEZ SAMANIEGO, PRESIDENTE; DIP. CLAUDIA JULIETA DOMINGUEZ ESPINOZA, SECRETARIA; DIP. RAMÓN ROMÁN VÁZQUEZ, SECRETARIO. RÚBRICAS.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 479, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 105 BIS DE FECHA 24 DE DICIEMBRE DE 2020.
 
@@ -834,8 +823,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. RIGOBERTO QUIÑONEZ SAMANIEGO, PRESIDENTE; DIP. CLAUDIA JULIETA DOMINGUEZ ESPINOZA, SECRETARIA; DIP. RAMÓN ROMÁN VÁZQUEZ, SECRETARIO. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 481, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 105 BIS DE FECHA 24 DE DICIEMBRE DE 2020.
 
 ARTÍCULO ÚNICO: Se reforma los artículos 4 y 7 de la Ley de Desarrollo Social para el Estado de Durango.
@@ -851,8 +838,6 @@ El Ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los 15 (quince) días del mes de diciembre del año 2020 (dos mil veinte).
 
 DIP. RIGOBERTO QUIÑONEZ SAMANIEGO, PRESIDENTE; DIP. CLAUDIA JULIETA DOMINGUEZ ESPINOZA, SECRETARIA; DIP. RAMÓN ROMÁN VÁZQUEZ, SECRETARIO. RÚBRICAS.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 496, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 11 EXTRAORDINARIO DE FECHA 23 DE MARZO DE 2021.
 
@@ -871,8 +856,6 @@ El Ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (23) veintitres días del mes de febrero del año (2021) dos mil veintiuno.
 
 DIP. OTNIEL GARCÍA NAVARRO, PRESIDENTE; DIP. MARÍA ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. CINTHYA LETICIA MARTELL NEVAREZ, SECRETARIA. RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 281, LXIX LEGISLATURA, PERIODICO OFICIAL No. 101 DE FECHA 18 DE DICIEMBRE DE 2022.
 

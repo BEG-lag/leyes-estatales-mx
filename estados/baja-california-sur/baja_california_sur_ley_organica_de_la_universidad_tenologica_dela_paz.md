@@ -1,5 +1,5 @@
 ---
-title: LEY Orgánica de la Universidad Tenológica dela Paz
+title: Ley Orgánica de la Universidad Tecnológica de La Paz
 slug: baja_california_sur_ley_organica_de_la_universidad_tenologica_dela_paz
 kind: ley
 jurisdiction: Baja California Sur
@@ -12,7 +12,7 @@ audit: publicado
 audit_date: '2026-12-19'
 ---
 
-# LEY Orgánica de la Universidad Tenológica dela Paz
+# Ley Orgánica de la Universidad Tecnológica de La Paz
 
 #### CAPÍTULO PRIMERO · NATURALEZA Y OBJETO
 

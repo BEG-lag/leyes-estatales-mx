@@ -3,7 +3,7 @@ title: Ley de Fomento a la Competitividad de la Micro, Pequeña y Mediana Empres
 slug: chihuahua_ley_de_fomento_a_la_competitividad_de_la_micro_pequena_y_mediana_empresa_del_est_ed276bb6
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2012-02-22'
+last_reform: '2022-11-26'
 articles: 63
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1146.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -740,7 +740,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO DÉCIMO TERCERO.- Se reforma el artículo 178, fracción III de la Ley de Equilibrio Ecológico y Protección al Ambiente del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -820,4 +820,4 @@ CAPÍTULO DUODÉCIMO DE LAS SANCIONES | 63
 
 TRANSITORIOS | ÚNICO
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO**

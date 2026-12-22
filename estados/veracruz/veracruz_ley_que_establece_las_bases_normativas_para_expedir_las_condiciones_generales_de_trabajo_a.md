@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2003-02-28'
 ---
 
 # Ley que Establece las Bases Normativas para expedir las condiciones generales de trabajo a las que se sujetarán los trabajadores de confianza de los Poderes Públicos, Organismos Autónomos y Municipios del Estado de Veracruz - Llave
@@ -84,7 +85,7 @@ DADA EN EL SALÓN DE SESIONES DE LA H. LIX LEGISLATURA DEL CONGRESO DEL ESTADO, 
 
 Por tanto, en atención a lo dispuesto por los artículos 35, párrafo segundo, y 49, fracción II de la Constitución Política del Estado, y en cumplimiento del oficio número 00045, de los diputados presidente y secretario de la Quincuagésima Novena Legislatura del honorable Congreso del Estado mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los veintisiete días del mes de febrero del año dos mil tres.
 
-A t e n t a m e n t e
+Atentamente
 
 “Sufragio efectivo. No reelección.”
 

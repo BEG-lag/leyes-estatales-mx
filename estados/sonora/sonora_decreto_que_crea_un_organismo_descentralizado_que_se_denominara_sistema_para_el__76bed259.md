@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1978-03-29'
 ---
 
 # Decreto que crea un Organismo Descentralizado que se denominará Sistema para el Desarrollo Integral de la Familia en el Estado de Sonora
@@ -204,7 +205,7 @@ DECRETO 51; B.O. No. 46, de fecha 8 de junio de 1977.
 
 DECRETO 131; B.O. No. 25, de fecha 29 de marzo de 1978.
 
-I N D I C E
+INDICE
 
 DECRETO QUE CREA UN ORGANISMO DESCENTRALIZADOQUE SE DENOMINARA SISTEMA PARA EL DESARROLLO INTEGRAL DE LA FAMILIA EN EL ESTADO DE SONORA 1
 

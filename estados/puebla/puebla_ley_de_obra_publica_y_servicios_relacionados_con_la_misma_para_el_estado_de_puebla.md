@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-07-31'
 ---
 
 # Ley de Obra Pública y Servicios Relacionados con la Misma para el Estado de Puebla
@@ -946,6 +947,10 @@ Si la persona contratista no presenta la información requerida dentro del plazo
 
 *Párrafo derogado el 16/mar/2005 y adicionado el 18/dic/2013(Sic).*
 
+*Párrafo reformado el 16/mar/2005.*
+
+*Fracción reformada el 16/mar/2005.*
+
 *Párrafo adicionado el 31/jul/2026.*
 
 *Párrafo adicionado el 31/jul/2026.*
@@ -967,6 +972,10 @@ Las personas solicitantes que se encuentren dentro del supuesto previsto en el p
 ###### ARTÍCULO 59.
 
 La vigencia de la calificación será de un año contado a partir del primero de junio al treinta y uno de mayo del año siguiente y causará
+
+*Fracción reformada el 16/mar/2005.*
+
+*Fracción reformada el 16/mar/2005.*
 
 *Párrafo adicionado el 31/jul/2026.*
 
@@ -1109,6 +1118,8 @@ II.- Una vez transcurrido el término señalado en la fracción anterior, dentro
 III.- La resolución que se dicte deberá estar debidamente fundada, motivada y será notificada al contratista dentro de los cinco días
 
 *Párrafo reformado el 18/dic/2013.*
+
+*Párrafo reformado el 16/mar/2005.*
 
 *Fracción reformada el 18/dic/2013.*
 
@@ -1318,6 +1329,8 @@ VI.- Aquellos quienes hayan celebrado contratos en contravención a lo dispuesto
 
 VII.- Los contratistas que, siendo contratados para realizar actividades de laboratorios o supervisión, hayan avalado conceptos
 
+*Fracción reformada el 16/mar/2005.*
+
 *Fracción reformada el 18/dic/2013.*
 
 *Fracción reformada el 18/dic/2013.*
@@ -1492,7 +1505,9 @@ Si el acto que se impugna consiste en la imposición de multas por disposición 
 
 En los casos en que resulte procedente la suspensión del acto que se reclama, pero con ella se puedan ocasionar daños o perjuicios a terceros, la misma surtirá sus efectos, si el recurrente otorga garantía en la forma que señala el presente artículo, para reparar el daño e indemnizar los perjuicios que con ella se causaren si no obtiene resolución favorable. La autoridad deberá acordar en su caso, la suspensión o la denegación de la suspensión, dentro de los cinco días hábiles siguientes al del otorgamiento de la garantía.
 
-(Del DECRETO del H. Congreso del Estado, que expide la LEY DE OBRA PÚBLICA Y SERVICIOS RELACIONADOS CON LA MISMA PARA EL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el miércoles 26de marzo de 2003, Número 10, Segunda Sección, Tomo CCCXXXV).
+## TRANSITORIOS
+
+**(Del DECRETO del H. Congreso del Estado, que expide la LEY DE OBRA PÚBLICA Y SERVICIOS RELACIONADOS CON LA MISMA PARA EL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el miércoles 26de marzo de 2003, Número 10, Segunda Sección, Tomo CCCXXXV).**
 
 PRIMERO.- La presente Ley entrará en vigor el día primero de abril del dos mil tres; por lo tanto quedan derogadas a partir de esa fecha la Ley de Obra Pública y Servicios Relacionados con la Misma para el Estado de Puebla, publicada en el Periódico Oficial el veintidós de diciembre del año dos mil, así como todas las disposiciones que se opongan al presente Decreto.
 
@@ -1514,7 +1529,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Heroica Puebla de Zaragoza, a los catorce días del mes de marzo del año dos mil tres.- El Gobernador Constitucional del Estado.- LICENCIADO MELQUIADES MORALES FLORES.- Rúbrica.- El Secretario de Gobernación.- MAESTRO EN DERECHO CARLOS ARREDONDO CONTRERAS.- Rúbrica.
 
-(Del DECRETO del H. Congreso del Estado, que reforma, adiciona y deroga diversas disposiciones de la Ley de Obra Pública y Servicios Relacionados con la Misma para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 16 de marzo de 2005, Número 7, Tercera Sección, Tomo CCCLIX).
+**(Del DECRETO del H. Congreso del Estado, que reforma, adiciona y deroga diversas disposiciones de la Ley de Obra Pública y Servicios Relacionados con la Misma para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 16 de marzo de 2005, Número 7, Tercera Sección, Tomo CCCLIX).**
 
 PRIMERO.- El presente Decreto, entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1542,7 +1557,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Heroica Puebla de Zaragoza, a los quince días del mes de marzo del año dos mil cinco.- El Gobernador Constitucional del Estado.- LICENCIADO MARIO P. MARÍN TORRES.- Rúbrica.- El Secretario de Gobernación.- LICENCIADO JAVIER LÓPEZ ZAVALA.- Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por virtud del cual reforma diversas disposiciones de la Ley de Obra Pública y Servicios Relacionados con la Misma para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 20 de marzo de 2009, Número 8, Quinta Sección, Tomo CDVII).
+**(Del DECRETO del Honorable Congreso del Estado, por virtud del cual reforma diversas disposiciones de la Ley de Obra Pública y Servicios Relacionados con la Misma para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 20 de marzo de 2009, Número 8, Quinta Sección, Tomo CDVII).**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1562,7 +1577,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en Palaci
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Heroica Puebla de Zaragoza, a los veintiséis días del mes de noviembre de dos mil diez.- El Gobernador Constitucional del Estado.- LICENCIADO MARIO P. MARÍN TORRES.- Rúbrica.- El Secretario de Gobernación.- LICENCIADO VALENTÍN JORGE MENESES ROJAS.- Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que se adiciona un último párrafo al artículo 1 y un último párrafo al artículo 48 de la Ley de Obra Pública y Servicios Relacionados con la Misma para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 19 de septiembre de 2012, Número 8, tercera Sección, Tomo CDXLIX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que se adiciona un último párrafo al artículo 1 y un último párrafo al artículo 48 de la Ley de Obra Pública y Servicios Relacionados con la Misma para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 19 de septiembre de 2012, Número 8, tercera Sección, Tomo CDXLIX).**
 
 PRIMERO.- El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.
 
@@ -1580,7 +1595,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los dieciséis días del mes de diciembre de dos mil trece.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. LUIS MALDONADO VENEGAS.- Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1592,7 +1607,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 C. DIÓDORO HUMBERTO CARRASCO ALTAMIRANO. Rúbrica. El Encargado de Despacho de la Secretaría de Finanzas y Administración. C. ENRIQUE ROBLEDO RUBIO. Rúbrica. El Secretario de Competitividad, Trabajo y Desarrollo Económico. C. MICHEL CHAÍN CARRILLO. Rúbrica. El Secretario de Desarrollo Rural, Sustentabilidad y Ordenamiento Territorial. C. RODRIGO RIESTRA PIÑA. Rúbrica. El Secretario de Desarrollo Social. C. GERARDO ISLAS MALDONADO. Rúbrica. La Secretaria de Infraestructura, Movilidad y Transportes. C. MARTHA VÉLEZ XAXALPA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona el artículo 16 Bis de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público Estatal y Municipal; así como reforma el artículo 27 Bis y adiciona el artículo 42 Bis de la Ley de Obra Pública y Servicios Relacionados con la Misma para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 22 de enero de 2020, Número 15, Tercera Sección, Tomo DXXXVII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona el artículo 16 Bis de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público Estatal y Municipal; así como reforma el artículo 27 Bis y adiciona el artículo 42 Bis de la Ley de Obra Pública y Servicios Relacionados con la Misma para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 22 de enero de 2020, Número 15, Tercera Sección, Tomo DXXXVII).**
 
 SEGUNDO. Todo instrumento jurídico, que a la entrada en vigor del presente Decreto, se refiera a la Secretaría de la Contraloría se entenderá a la Secretaría de la Función Pública conforme al presente Decreto.
 
@@ -1602,7 +1617,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veinticinco días del mes de noviembre de dos mil diecinueve. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. El Secretario de Gobernación. CIUDADANO FERNANDO LUIS MANZANILLA PRIETO. Rúbrica. La Secretaria de Administración. CIUDADANA ROSA DE LA PAZ URTUZUÁSTEGUI CARRILLO. Rúbrica. La Secretaria de la Función Pública. CIUDADANA LAURA OLIVIA VILLASEÑOR ROSALES. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que deroga el artículo 16 Bis de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público Estatal y Municipal; así mismo deroga el artículo 42 Bis de la Ley de Obra Pública y Servicios Relacionados con la Misma para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 22 de septiembre de 2021, Número 15, Edición Vespertina, Tomo DLVII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que deroga el artículo 16 Bis de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público Estatal y Municipal; así mismo deroga el artículo 42 Bis de la Ley de Obra Pública y Servicios Relacionados con la Misma para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el miércoles 22 de septiembre de 2021, Número 15, Edición Vespertina, Tomo DLVII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1612,13 +1627,13 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veinte días del mes de julio de dos mil veintiuno. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. La Secretaria de Gobernación. CIUDADANA ANA LUCÍA HILL MAYORAL. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción I del artículo 13 de la Ley de Obra Pública y Servicios Relacionados con la Misma para el Estado de Puebla, y el artículo 7 de la Ley de Fraccionamientos y Acciones Urbanísticas del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el 22 de diciembre de 2022, Número 16, Trigésima Primera Sección, Tomo DLXXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción I del artículo 13 de la Ley de Obra Pública y Servicios Relacionados con la Misma para el Estado de Puebla, y el artículo 7 de la Ley de Fraccionamientos y Acciones Urbanísticas del Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el 22 de diciembre de 2022, Número 16, Trigésima Primera Sección, Tomo DLXXII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los quince días del mes de julio de dos mil veintidós. Diputada Presidenta. AURORA GUADALUPE SIERRA RODRÍGUEZ. Rúbrica. Diputado Vicepresidente. EDUARDO CASTILLO LÓPEZ. Rúbrica. Diputado Vicepresidente. JUAN ENRIQUE RIVERA REYES. Rúbrica. Diputada Secretaria. MÓNICA SILVA RUÍZ. Rúbrica. Diputada Secretaria. AZUCENA ROSAS TAPIA. Rúbrica. Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintidós días del mes de diciembre de dos mil veintidós. El Gobernador Substituto del Estado Libre y Soberano de Puebla. LICENCIADO SERGIO SALOMÓN CÉSPEDES PEREGRINA. Rúbrica. El Secretario de Gobernación. CIUDADANO JULIO MIGUEL HUERTA GÓMEZ. Rúbrica. La Secretaria de Medio Ambiente, Desarrollo Sustentable y Ordenamiento Territorial. CIUDADANA BEATRIZ MANRIQUE GUEVERA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma el primer párrafo del artículo 44 de la Ley de Obra Pública y Servicios Relacionados con la Misma para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 7 de agosto de 2023, Número 5, Segunda Sección, Tomo DLXXX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma el primer párrafo del artículo 44 de la Ley de Obra Pública y Servicios Relacionados con la Misma para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 7 de agosto de 2023, Número 5, Segunda Sección, Tomo DLXXX).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1634,7 +1649,7 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto. 
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, instruyo se publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los quince días del mes de marzo de dos mil veintiséis. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. CIUDADANO ALEJANDRO ARMENTA MIER. Rúbrica. El Secretario de Gobernación. CIUDADANO JOSÉ SAMUEL AGUILAR PALA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que se reforman los párrafos cuarto y quinto del artículo 1, la fracción II del 2, el 7, el primer párrafo del 57; y se adicionan dos párrafos a la fracción II y el párrafo segundo a la fracción V del 58 y el 58 Bis, todos de la Ley de Obra Pública y Servicios Relacionados con la Misma para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 31 de julio de 2026, Número 23, Quinta Edición Vespertina, Tomo DCXV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que se reforman los párrafos cuarto y quinto del artículo 1, la fracción II del 2, el 7, el primer párrafo del 57; y se adicionan dos párrafos a la fracción II y el párrafo segundo a la fracción V del 58 y el 58 Bis, todos de la Ley de Obra Pública y Servicios Relacionados con la Misma para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 31 de julio de 2026, Número 23, Quinta Edición Vespertina, Tomo DCXV).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor el día siguiente de su publicación.
 

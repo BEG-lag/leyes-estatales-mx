@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-11-24'
 ---
 
 # Reglamento de la Ley de Igualdad de Género en Tamaulipas
@@ -198,7 +199,7 @@ Gubernamental.
 
 ###### ARTÍCULO 11.
 
-El Sistema Estatal se reunirá́ cuando menos dos veces al año, a convocatoria de su Presidente.
+El Sistema Estatal se reunirá cuando menos dos veces al año, a convocatoria de su Presidente.
 
 ###### ARTÍCULO 12.
 

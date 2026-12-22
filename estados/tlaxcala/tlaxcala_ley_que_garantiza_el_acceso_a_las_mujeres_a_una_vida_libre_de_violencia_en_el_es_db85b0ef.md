@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-05'
 ---
 
 # Ley que Garantiza el Acceso a las Mujeres a una Vida Libre de Violencia en el Estado de Tlaxcala
@@ -1557,8 +1558,6 @@ En contra de los actos y resoluciones administrativas, dictadas con base en esta
 ###### Artículo 74.
 
 (DEROGADO, P.O. 03 DE MAYO DE 2023)
-
-.
 
 ## TRANSITORIOS
 

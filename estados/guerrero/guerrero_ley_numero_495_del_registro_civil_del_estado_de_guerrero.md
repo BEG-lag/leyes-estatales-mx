@@ -4,15 +4,12 @@ slug: guerrero_ley_numero_495_del_registro_civil_del_estado_de_guerrero
 kind: ley
 jurisdiction: Guerrero
 last_reform: '2026-06-12'
-articles: 140
+articles: 143
 source: https://congresogro.gob.mx/legislacion/ordinarias/ARCHI/ley-numero-495-del-registro-civil-del-estado-de-guerrero.pdf
 publisher: H. Congreso del Estado de Guerrero
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 3
-  duplicated: 0
 ---
 
 # Ley Número 495 del Registro Civil del Estado de Guerrero
@@ -639,7 +636,7 @@ XII. Presentar dos testigos mayores de dieciocho años con identificación ofici
 
 *REFORMADO ÚLTIMO PÁRRAFO, P.O. EDICIÓN No. 98, 08 DE DICIEMBRE DE 2023*
 
-El nombre propio del registrado estará́ constituido invariablemente por el nombre o nombres propio y los apellidos de los progenitores en el orden de prelación que ellos convengan, asimismo el Oficial del Registro Civil, deberá́ exigir el certificado de nacimiento y lo cancelará, para evitar la duplicidad de los registros.
+El nombre propio del registrado estará constituido invariablemente por el nombre o nombres propio y los apellidos de los progenitores en el orden de prelación que ellos convengan, asimismo el Oficial del Registro Civil, deberá exigir el certificado de nacimiento y lo cancelará, para evitar la duplicidad de los registros.
 
 ###### Artículo 47.
 
@@ -743,7 +740,11 @@ I. Oficio dirigido al Oficial del Registro Civil; y
 
 II. Copia certificada de la sentencia judicial ejecutoriada.
 
-(REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 13 DE FEBRERO DE 2026) D-485 Artículo 53. Para llevar a cabo los registros de inscripción relativos a los actos celebrados en el extranjero, se deberá establecer como requisito la transcripción al español del documento extranjero, el cual deberá de realizarse preferentemente por los peritos autorizados por el Tribunal Superior de Justicia del Estado de Guerrero, así como lo que establezca el Código Nacional de Procedimientos Civiles y Familiares y demás normatividad aplicable.
+*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 13 DE FEBRERO DE 2026) D-485*
+
+###### Artículo 53.
+
+Para llevar a cabo los registros de inscripción relativos a los actos celebrados en el extranjero, se deberá establecer como requisito la transcripción al español del documento extranjero, el cual deberá de realizarse preferentemente por los peritos autorizados por el Tribunal Superior de Justicia del Estado de Guerrero, así como lo que establezca el Código Nacional de Procedimientos Civiles y Familiares y demás normatividad aplicable.
 
 #### CAPÍTULO III · DE LOS APÉNDICES DE LOS ACTOS REGISTRALES
 
@@ -795,9 +796,17 @@ Las campañas a que se refiere el artículo anterior tendrán la temporalidad qu
 
 #### CAPÍTULO II · DEL REGISTRO EXTEMPORÁNEO DE DEFUNCIÓN
 
-*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 13 DE FEBRERO DE 2026) D-486 Artículo 63. Los registros de defunción serán autorizados por los oficiales del Registro Civil, cuando el fallecimiento no rebase el termino de 12 meses de haber ocurrido.*
+*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 13 DE FEBRERO DE 2026) D-486*
 
-*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 13 DE FEBRERO DE 2026) D-486 Artículo 64. Los registros de defunción deberán ser autorizados de manera extemporánea por el Coordinador Técnico del Sistema Estatal del Registro Civil, cuando el fallecimiento rebase los 12 o hasta los 18 meses de haber ocurrido, los cuales se tramitarán en la forma que dispone la presente Ley en sus artículos respectivos.*
+###### Artículo 63.
+
+Los registros de defunción serán autorizados por los oficiales del Registro Civil, cuando el fallecimiento no rebase el termino de 12 meses de haber ocurrido.
+
+*REFORMADO, P.O. EDICIÓN No. 13 ALCANCE II, VIERNES 13 DE FEBRERO DE 2026) D-486*
+
+###### Artículo 64.
+
+Los registros de defunción deberán ser autorizados de manera extemporánea por el Coordinador Técnico del Sistema Estatal del Registro Civil, cuando el fallecimiento rebase los 12 o hasta los 18 meses de haber ocurrido, los cuales se tramitarán en la forma que dispone la presente Ley en sus artículos respectivos.
 
 ###### Artículo 65.
 
@@ -1639,7 +1648,7 @@ TERCERO. - Remítase a las Administraciones Públicas Estatal y Municipales, as�
 
 CUARTO. - Publíquese el presente Decreto, en el Periódico Oficial del Gobierno del Estado, y en el portal electrónico de este Poder Legislativo, para conocimiento general y efectos legales procedentes.
 
-10.- DECRETO NÚMERO 681 POR EL QUE SE ADICIONAN LOS PÁRRAFOS SEGUNDO, TERCERO Y CUARTO AL ARTÍCULO 40 DE LEY NÚMERO 495 DEL REGISTRO CIVIL DEL ESTADO DE GUERRERO. ARTÍCULO ÚNICO. (Se adicionan los párrafos segundo, tercero y cuarto al Artículo
+10.- DECRETO NÚMERO 681 POR EL QUE SE ADICIONAN LOS PÁRRAFOS SEGUNDO, TERCERO Y CUARTO AL ARTÍCULO 40 DE LEY NÚMERO 495 DEL REGISTRO CIVIL DEL ESTADO DE GUERRERO. ARTÍCULO ÚNICO. (Se adicionan los párrafos segundo, tercero y cuarto al Artículo 40)
 
 P.O. EDICIÓN No. 21 ALCANCE II, DE FECHA 12 DE MARZO DE 2024.
 

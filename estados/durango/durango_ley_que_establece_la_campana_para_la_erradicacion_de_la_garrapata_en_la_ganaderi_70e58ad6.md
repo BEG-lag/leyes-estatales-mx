@@ -8,7 +8,7 @@ articles: 25
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20QUE%20ESTABLECE%20LA%20CAMPANA%20PARA%20LA%20ERRADICACION%20DE%20LA%20GARRAPATA.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '1962-11-04'
 ---

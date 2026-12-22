@@ -3,9 +3,10 @@ title: Ley que Crea la Procuraduría de la Defensa del Menor y la Familia en el 
 slug: nayarit_ley_que_crea_la_procuraduria_de_la_defensa_del_menor_y_la_familia_en_el_estado_de_nayarit
 kind: ley
 jurisdiction: Nayarit
-last_reform: '2006-09-13'
+last_reform: '2006-09-07'
 articles: 13
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/crea_la_procuraduria_de_la_defensa_del_menor_y_la_familia_en_el_estado_de_nayarit_ley_que.doc
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
 audit: publicado
@@ -24,7 +25,7 @@ DECRETO NUMERO 5987
 
 El H. Congreso del Estado Libre y Soberano de Nayarit, representado por su XVIII Legislatura,
 
-D E C R E T A :
+DECRETA :
 
 LEY QUE CREA LA PROCURADURIA DE LA DEFENSA DEL MENOR Y LA FAMILIA EN EL ESTADO DE NAYARIT
 

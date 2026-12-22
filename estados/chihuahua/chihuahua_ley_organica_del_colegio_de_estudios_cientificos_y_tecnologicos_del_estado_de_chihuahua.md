@@ -3,7 +3,7 @@ title: Ley Orgánica del Colegio de Estudios Científicos y Tecnológicos del Es
 slug: chihuahua_ley_organica_del_colegio_de_estudios_cientificos_y_tecnologicos_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '1993-10-20'
+last_reform: '2018-10-06'
 articles: 39
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1326.doc
 publisher: H. Congreso del Estado de Chihuahua

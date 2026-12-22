@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1941-09-13'
 ---
 
 # Ley de Fomento y Protección de la Vainilla
@@ -92,7 +93,7 @@ III.-Dar cuenta al Gobierno del Estado por conducto del Departamento de Agricult
 
 IV.-Informar al Gobierno del Estado, Departamento de Agricultura y Economía, de las dificultades que se susciten por la aplicación de esta Ley y sugerir las medidas y disposiciones que a su juicio deban dictarse para subsanarlas.
 
-#### CAPITULO IV · S A N C I O N E S .
+#### CAPITULO IV · SANCIONES.
 
 ###### Artículo 12.
 

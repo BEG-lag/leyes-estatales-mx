@@ -8,8 +8,18 @@ articles: 297
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20de%20Salud%2007-12-2026.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2026-12-07'
+pending_reforms:
+- published: '2026-12-18'
+  gazette: Periódico Oficial del Estado de Tamaulipas
+  decree: 66-1570
+  in_force: '2026-12-19'
+  articles:
+  - 35 Bis
+  - '205'
+  - '206'
 ---
 
 # Ley de Salud para el Estado de Tamaulipas
@@ -142,7 +152,7 @@ X.- Ser atendido cuando se inconforme por la atención medica recibida; y
 
 https://po.tamaulipas.gob.mx/wp-content/uploads/2025/04/cl-45-150425.pdf
 
-XI.- Derecho a una atención primaria de salud basada en la persona y la comunidad, promovida a través de una colaboración intersectorial donde los sectores de salud, desarrollo social, privado, educación, y trabajo se involucren en la planeación y ejecución de programas de salud. Las acciones incluirán brigadas de atención domiciliaria, jornadas de salud comunitarias, centros de atención móvil, y programas de prevención, promoción y autocuidado, atención a la salud, rehabilitación y cuidados paliativos, en los que la población participe activamente en la construcción de su salud.
+XI.- Derecho a una atención primaria de salud basada en la persona y la comunidad, promovida a través de una colaboración intersectorial donde los sectores de salud, desarrollo social, privado, educación, y trabajo se involucren en la planeación y ejecución de programas de salud. Las acciones incluirán brigadas de atención domiciliaria, jornadas de salud comunitarias, centros de atención móvil, y programas de prevención, promoción y autocuidado, atención a la salud, rehabilitación y cuidados paliativos, en los que la población participe activamente en la construcción de su salud.
 
 *Fracción adicionada, P.O. No. 45, del 15 de abril de 2023.*
 
@@ -3866,7 +3876,7 @@ Dado en la residencia del Poder Ejecutivo, en Ciudad Victoria; Capital del Estad
 
 ATENTAMENTE -“SUFRAGIO EFECTIVO. NO REELECCIÓN”. EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.-TOMÁS YARRINGTON RUVALCABA.- Rúbrica.- El SECRETARIO GENERAL DE GOBIERNO.- HOMERO DÍAZ RODRÍGUEZ.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO NÚMERO 377, DEL 21 DE OCTUBRE DE 2003 Y PUBLICADO EN EL PERIÓDICO OFICIAL NÚMERO 128, DEL 23 DE OCTUBRE DE 2003.
 
@@ -4168,7 +4178,7 @@ ARTÍCULO ÚNICO. El presente Decreto entrará en vigor el día siguiente al de 
 
 62\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. 66-277, DEL 3 DE ABRIL DEL 2025 Y PUBLICADO EN PERIÓDICO OFICIAL No. 45, DEL 15 DE ABRIL DEL 2025.
 
-ARTÍCULO ÚNICO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO ÚNICO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
 63\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. 66-336, DEL 3 DE JUNIO DEL 2025 Y PUBLICADO EN PERIÓDICO OFICIAL No. 70, DEL 11 DE JUNIO DEL 2025.
 
@@ -4284,7 +4294,7 @@ ARTÍCULO ÚNICO. El presente Decreto entrará en vigor el día siguiente al de 
 
 83\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. 66-1453, DEL 03 DE NOVIEMBRE DEL 2026 Y PUBLICADO EN PERIÓDICO OFICIAL No. 136, DEL 12 DE NOVIEMBRE DEL 2026.
 
-ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
 ARTÍCULO SEGUNDO. La Secretaría de Salud, por conducto de la Unidad Técnica Estatal de Salud Mental y Bienestar Psicosocial, deberá emitir los lineamientos necesarios para la integración y actualización del apartado especializado relativo a especialistas en salud mental infantil y juvenil, dentro de los ciento veinte días naturales siguientes a la entrada en vigor del presente Decreto.
 
@@ -4716,7 +4726,7 @@ ARTÍCULO ÚNICO. Se reforman los artículos 3°, fracción I, inciso P); 17, fr
 
 P.O. No. 45, del 15 de abril del 2025.
 
-ARTÍCULO ÚNICO. Se reforman las fracciones IX, X y se adiciona una fracción XI, al artículo 2º Ter
+ARTÍCULO ÚNICO. Se reforman las fracciones IX, X y se adiciona una fracción XI, al artículo 2º Ter
 
 . 63. Decreto No. 66-336, del 3 de junio del 2025
 

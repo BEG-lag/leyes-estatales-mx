@@ -8,7 +8,7 @@ articles: 56
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DEL%20SISTEMA%20LOCAL%20ANTICORRUPCION.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2025-12-04'
 ---
@@ -739,8 +739,6 @@ DIP. GINA GERARDINA CAMPUZANO GONZÁLEZ, PRESIDENTA; DIP. MARISOL PEÑA RODRÍGU
 
 DECRETO 150, LXVII LEGISLATURA, PERIODICO OFICIAL No. 42 DE FECHA 25 DE MAYO DE 2017.
 
-\-----------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 247, LXVII LEGISLATURA, PERIODICO OFICIAL No. 95 DE FECHA 26 DE NOVIEMBRE DE 2017.
 
 ARTÍCULO ÚNICO. Se adicionan dos párrafos al artículo 24 de la Ley del Sistema Local Anticorrupción del Estado de Durango, para quedar como sigue:
@@ -757,13 +755,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE; DIP. adriana de jesús villa huizar, SECRETARIa; DIP. elia estrada macias, SECRETARIA. rúbricas.
 
-\---------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 491, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 105 BIS DE FECHA 24 DE DICIEMBRE DE 2020.
 
 ARTÍCULO ÚNICO. - Se reforma el primer párrafo del artículo 17 y el primer párrafo del artículo 24 de la Ley del Sistema Local Anticorrupción del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará el 1 de enero de 2021 previa publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -778,8 +774,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (23) veintitrés días del mes de diciembre del año (2020) dos mil veinte.
 
 DIP. GERARDO VILLARREAL SOLÍS, PRESIDENTE; DIP. ESTEBÁN ALEJANDRO VILLEGAS VILLARREAL, SECRETARIO; DIP. MARIO ALFONSO DELGADO MENDOZA, SECRETARIO. RÚBRICAS.
-
-\------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 388, LXIX LEGISLATURA, PERIODICO OFICIAL No. 49 DE FECHA 18 DE JUNIO DE 2023.
 
@@ -797,8 +791,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BERNABÉ AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 161, LXX LEGISLATURA, PERIODICO OFICIAL No. 35 DE FECHA 1 DE MAYO DE 2025.
 
 ARTÍCULO ÚNICO: Se reforman los artículos 9, 10, 27, 36, 38 y 49, de la Ley del Sistema Local Anticorrupción del Estado de Durango.
@@ -814,8 +806,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (09) nueve días del mes de abril del año (2025) dos mil veinticinco.
 
 DIP. MARÍA DEL ROCÍO REBOLLO MENDOZA, PRESIDENTA. DIP. OCTAVIO ULISES ADAME DE LA FUENTE, SECRETARIO. DIP. VERÓNICA GONZÁLEZ OLGUÍN SECRETARIA.
-
-\------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 287, LXX LEGISLATURA, PERIODICO OFICIAL No. 97 DE FECHA 04 DE DICIEMBRE DE 2025.
 

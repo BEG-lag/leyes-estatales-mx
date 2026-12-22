@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-11'
 ---
 
 # Ley de Ingresos del Municipio de Benito Juárez, del Estado de Quintana Roo, para el Ejercicio Fiscal 2027
@@ -70,7 +71,7 @@ gasolina ni otro derivado del petróleo 931,217,720 Impuestos Sobre la Producci�
 
 Del Impuesto adicional para el fomento turístico, desarrollo integral
 
-de la familia, desarrollo social y promoción de la cultura 298,486,292 Impuestos no Comprendidos en la Ley de Ingresos Vigente,
+1 de la familia, desarrollo social y promoción de la cultura 298,486,292 Impuestos no Comprendidos en la Ley de Ingresos Vigente,
 
 19 Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago
 
@@ -132,11 +133,9 @@ número oficial, medición de bienes inmuebles y servicios catastrales
 
 71,805,769 De las licencias y refrendos de funcionamiento comercial, industrial y
 
-7 de servicios
+7 de servicios 0 Del derecho para establecimientos mercantiles en horas
 
-Del derecho para establecimientos mercantiles en horas
-
-extraordinarias 107,620,669
+8 extraordinarias 107,620,669
 
 9 Del rastro e inspección sanitaria 0
 
@@ -144,7 +143,7 @@ extraordinarias 107,620,669
 
 11 Del Registro y búsqueda de fierros y señales para ganado 0
 
-12 De la expedición de constancias de vecindad, de residencia y de supervivencia
+12 De la expedición de constancias de vecindad, de residencia y de supervivencia 631,771
 
 13 De los servicios para estacionamientos 400,731
 
@@ -206,9 +205,7 @@ Del impacto vial objeto de la evaluación y dictamen de impacto vial 0
 
 Del arrendamiento, explotación o enajenación de empresas
 
-municipales 4 De los créditos a favor del municipio
-
-De la venta de objetos recogidos por el departamento de limpia y
+3 municipales 0 4 De los créditos a favor del municipio 0 De la venta de objetos recogidos por el departamento de limpia y
 
 5 transporte 0
 
@@ -260,9 +257,7 @@ SERVICIOS Y OTROS INGRESOS 0 Ingresos por Venta de Bienes y Prestación de Servi
 
 74 Entidades Paraestatales Empresariales No Financieras con Participación Estatal Mayoritaria Ingresos por Venta de Bienes y Prestación de Servicios de
 
-75 Entidades Paraestatales Empresariales Financieras Monetarias con Participación Estatal Mayoritaria
-
-Ingresos por Venta de Bienes y Prestación de Servicios de
+75 Entidades Paraestatales Empresariales Financieras Monetarias con Participación Estatal Mayoritaria 0 Ingresos por Venta de Bienes y Prestación de Servicios de
 
 76 Entidades Paraestatales Empresariales Financieras No Monetarias con Participación Estatal Mayoritaria 0 Ingresos por Venta de Bienes y Prestación de Servicios de
 

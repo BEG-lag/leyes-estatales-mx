@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-26'
 ---
 
 # Ley de Fomento de la Sociedad Civil Organizada para el Estado de Nuevo León
@@ -756,7 +757,7 @@ VI. En general no cumplir con cualquiera de las obligaciones, reglas y disposici
 
 ###### Artículo 43.
 
-Cuando una organización de la sociedad civil con registro vigente, cometa alguna de las infracciones a que hace referencia el artículo anterior, la Secretaría de Igualdad e Inclusión, impondrá́ a la organización, según sea el caso, las siguientes medidas disciplinarias:
+Cuando una organización de la sociedad civil con registro vigente, cometa alguna de las infracciones a que hace referencia el artículo anterior, la Secretaría de Igualdad e Inclusión, impondrá a la organización, según sea el caso, las siguientes medidas disciplinarias:
 
 I. Apercibimiento: En el caso de que la organización haya incurrido por primera vez en alguna de las conductas que constituyen infracciones conforme a lo dispuesto por el artículo anterior, se le apercibirá para que, en un plazo no mayor a quince días hábiles, contados a partir de la notificación respectiva, subsane la irregularidad;
 

@@ -8,7 +8,7 @@ articles: 23
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20para%20la%20Administraci%C3%B3n%20de%20Bienes%20Asegurados,%20Decomisados%20o%20Abandonados%20para%20el%20Estado%20de%20Jalisco-280323.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2019-12-28'
 ---

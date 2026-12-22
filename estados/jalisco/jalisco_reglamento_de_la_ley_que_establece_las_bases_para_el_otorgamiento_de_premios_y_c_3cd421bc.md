@@ -3,7 +3,7 @@ title: Reglamento de la Ley que establece las bases para el otorgamiento de Prem
 slug: jalisco_reglamento_de_la_ley_que_establece_las_bases_para_el_otorgamiento_de_premios_y_c_3cd421bc
 kind: reglamento
 jurisdiction: Jalisco
-last_reform: '2005-02-24'
+last_reform: '2005-06-07'
 articles: 26
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20de%20la%20Ley%20que%20establece%20las%20bases%20para%20el%20otorgamiento%20de%20Premios%20y%20Condecoraciones%20en%20el%20Estado%20de%20Jalisco.doc
 publisher: H. Congreso del Estado de Jalisco

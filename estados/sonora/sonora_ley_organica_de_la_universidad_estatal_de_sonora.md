@@ -3,9 +3,10 @@ title: Ley Orgánica de la Universidad Estatal de Sonora
 slug: sonora_ley_organica_de_la_universidad_estatal_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2023-03-10'
+last_reform: '2012-05-17'
 articles: 23
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/fCQYOn1hokk5PUslhaUTU2xHsQPo0vEA.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: publicado
@@ -379,7 +380,7 @@ ARTÍCULO SEXTO.- Las Secretarías de Hacienda, de la Contraloría General y de 
 
 ARTÍCULO SÉPTIMO.- Los derechos de los trabajadores serán respetados conforme a las disposiciones de la Ley del Servicio Civil del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 172
+**TRANSITORIOS DEL DECRETO 172**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor a partir del día primero de septiembre del año dos mil doce, previa su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -403,7 +404,7 @@ LEY 165; B. O. No. 1 sección I, de fecha 3 de Julio de 2008.
 
 DECRETO 172; B. O. No. 40, sección I, de fecha 17 de mayo de 2012, que reforma, la denominación de la Ley, los artículos 1, 2, 3, la denominación del Capítulo II, el primer párrafo del artículo 4, el primer párrafo del artículo 5, el primer y segundo párrafos del artículo 6, la denominación del Capítulo IV, el primer párrafo y la fracción III del artículo 7, el artículo 8, las fracciones V, VI, y VII del artículo 9, el primer párrafo del artículo 10, el primer párrafo del artículo 11, las fracciones I, II, III, IV, V, VI, VII, IX, XIV, XV, XVII, XIX y XXIV del artículo 12, el primer párrafo del artículo 13, el primer párrafo y las fracciones I, II, III, IV, V, VI, VII, VIII, IX, X, XII, XX y XXI del artículo 14, el primer párrafo del artículo 15, las fracciones I, II y VI del artículo 18, el primer párrafo del artículo 20, el primer párrafo del artículo 21, el artículo 22 y el artículo 23.
 
-I N D I C E
+INDICE
 
 LEY ORGANICA DEL CENTRO DE ESTUDIOS SUPERIORES DEL ESTADO DE SONORA…....5
 

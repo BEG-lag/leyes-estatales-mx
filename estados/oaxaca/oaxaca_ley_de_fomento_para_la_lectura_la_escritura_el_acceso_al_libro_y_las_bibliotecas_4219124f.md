@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-03-21'
 ---
 
 # Ley de Fomento para la lectura, la escritura, el acceso al libro y las bibliotecas
@@ -658,6 +659,8 @@ DECRETO NÚMERO 1397 APROBADO POR LA LXVI LEGISLATURA DEL ESTADO EL 24 DE FEBRER
 
 ARTÍCULO ÚNICO.- Se REFORMA el primer párrafo del artículo 11 y la fracción I del artículo 22 de la Ley de Fomento para la Lectura, la Escritura, el Acceso al Libro y las Bibliotecas en el Estado y Municipios de Oaxaca.
 
-TRANSITORIOS PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación.
+**TRANSITORIOS**
+
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación.
 
 SEGUNDO.- Publíquese el presente Decreto en la Gaceta Parlamentaria del Honorable Congreso del Estado Libre y Soberano de Oaxaca y en el Periódico Oficial del Gobierno del Estado de Oaxaca.

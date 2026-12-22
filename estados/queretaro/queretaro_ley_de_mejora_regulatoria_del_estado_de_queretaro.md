@@ -10,6 +10,7 @@ publisher: Legislatura del Estado de Querétaro
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
+audit_note: La Ley Nacional para Eliminar Trámites Burocráticos (DOF 16-07-2025), en su transitorio Décimo Tercero, abroga las leyes locales derivadas de la Ley General de Mejora Regulatoria dentro de los 180 días naturales siguientes a su entrada en vigor; el plazo venció alrededor del 13-01-2026. Esta ley menciona a la general, pero falta confirmar si deriva de ella y si el congreso local ya la sustituyó.
 ---
 
 # Ley de Mejora Regulatoria del Estado de Querétaro
@@ -458,7 +459,7 @@ XXIV. Promover el estudio, la divulgación y la aplicación de la política púb
 
 XXV. Coordinar la celebración de acuerdos y convenios de colaboración, concertación y coordinación que contribuyan al cumplimiento de sus objetivos con autoridades de los tres órdenes de gobierno, así como con particulares;
 
-XXVI. Organizar y participar en foros, conferencias, coloquios, diplomados, seminarios, talleres, reuniones, eventos, convenciones y congresos que se lleven a cabo con autoridades estatales, nacionales y extranjeras, así́ como con organismos y organizaciones municipales, estatales, nacionales e internacionales en el ámbito de su competencia de conformidad con lo establecido en esta Ley y demás disposiciones normativas aplicables;
+XXVI. Organizar y participar en foros, conferencias, coloquios, diplomados, seminarios, talleres, reuniones, eventos, convenciones y congresos que se lleven a cabo con autoridades estatales, nacionales y extranjeras, así como con organismos y organizaciones municipales, estatales, nacionales e internacionales en el ámbito de su competencia de conformidad con lo establecido en esta Ley y demás disposiciones normativas aplicables;
 
 XXVII. Promover el desarrollo de una plataforma estatal que se vincule con los sistemas de apertura rápida de empresas que implementen y operen los Municipios del Estado; y
 
@@ -548,7 +549,7 @@ XX. Promover el estudio, la divulgación y la aplicación de la política públi
 
 XXI. Suscribir acuerdos y convenios de colaboración, concertación y coordinación que contribuyan al cumplimiento de sus objetivos con autoridades de los tres órdenes de gobierno, así como con particulares;
 
-XXII. Organizar y participar en foros, conferencias, coloquios, diplomados, seminarios, talleres, reuniones, eventos, convenciones y congresos que se lleven a cabo con autoridades municipales, estatales, nacionales y extranjeras, así́ como con organismos y organizaciones municipales, estatales, nacionales e internacionales en el ámbito de su competencia de conformidad con lo establecido en esta Ley; y
+XXII. Organizar y participar en foros, conferencias, coloquios, diplomados, seminarios, talleres, reuniones, eventos, convenciones y congresos que se lleven a cabo con autoridades municipales, estatales, nacionales y extranjeras, así como con organismos y organizaciones municipales, estatales, nacionales e internacionales en el ámbito de su competencia de conformidad con lo establecido en esta Ley; y
 
 XXIII. Las demás facultades que establezcan su Reglamento, esta Ley, la Ley General, la Estrategia y otras disposiciones jurídicas aplicables.
 
@@ -1046,7 +1047,7 @@ La Autoridad de Mejora Regulatoria emitirá los criterios para determinar la apl
 
 El Análisis de Impacto Regulatorio es una herramienta que tiene por objeto garantizar que los beneficios de las Regulaciones sean superiores a sus costos, al tiempo que éstas representen la mejor alternativa para atender una problemática específica.
 
-La finalidad del Análisis de Impacto Regulatorio es garantizar que las Regulaciones salvaguarden el interés general, considerando los impactos o riesgos de la actividad a regular, así́ como las condiciones institucionales de los Sujetos Obligados.
+La finalidad del Análisis de Impacto Regulatorio es garantizar que las Regulaciones salvaguarden el interés general, considerando los impactos o riesgos de la actividad a regular, así como las condiciones institucionales de los Sujetos Obligados.
 
 La implementación del Análisis de Impacto Regulatorio es de carácter obligatorio para todos los Sujetos Obligados que, dentro del ámbito de su competencia, pretendan emitir una nueva regulación, salvo las excepciones señaladas en esta Ley, la Ley General y la normatividad que para tal efecto se emita.
 
@@ -1152,9 +1153,9 @@ Tomando en consideración los elementos anteriormente descritos la Autoridad de 
 
 ###### Artículo 70.
 
-Cuando la Autoridad de Mejora Regulatoria que corresponda reciba un Análisis de Impacto Regulatorio que a su juicio no sea satisfactorio, podrá́ solicitar a los Sujetos Obligados, dentro de los diez días siguientes a que reciba dicho Análisis de Impacto Regulatorio, que realice las ampliaciones o correcciones a que haya lugar.
+Cuando la Autoridad de Mejora Regulatoria que corresponda reciba un Análisis de Impacto Regulatorio que a su juicio no sea satisfactorio, podrá solicitar a los Sujetos Obligados, dentro de los diez días siguientes a que reciba dicho Análisis de Impacto Regulatorio, que realice las ampliaciones o correcciones a que haya lugar.
 
-Cuando, a criterio de la Autoridad de Mejora Regulatoria que corresponda, el Análisis de Impacto Regulatorio siga sin ser satisfactorio y la Propuesta Regulatoria de que se trate pudiera tener un amplio impacto en la economía o un efecto sustancial sobre un sector específico, podrá́ solicitar al Sujeto Obligado que con cargo a su presupuesto efectúe la designación de un experto, quien deberá́ ser aprobado por la misma Autoridad. El experto deberá́ revisar el Análisis de Impacto Regulatorio y entregar comentarios a la Autoridad de Mejora Regulatoria que corresponda y al propio Sujeto Obligado dentro de los cuarenta días siguientes a su contratación.
+Cuando, a criterio de la Autoridad de Mejora Regulatoria que corresponda, el Análisis de Impacto Regulatorio siga sin ser satisfactorio y la Propuesta Regulatoria de que se trate pudiera tener un amplio impacto en la economía o un efecto sustancial sobre un sector específico, podrá solicitar al Sujeto Obligado que con cargo a su presupuesto efectúe la designación de un experto, quien deberá ser aprobado por la misma Autoridad. El experto deberá revisar el Análisis de Impacto Regulatorio y entregar comentarios a la Autoridad de Mejora Regulatoria que corresponda y al propio Sujeto Obligado dentro de los cuarenta días siguientes a su contratación.
 
 ###### Artículo 71.
 
@@ -1166,7 +1167,7 @@ Los Sujetos Obligados podrán solicitar a la Autoridad de Mejora Regulatoria, se
 
 ###### Artículo 72.
 
-Cuando a solicitud de un Sujeto Obligado, la Autoridad de Mejora Regulatoria que corresponda determine que la publicidad de la Propuesta Regulatoria pueda comprometer los efectos que se pretenden lograr con la Regulación, ésta no consultará a otras autoridades, ni hará́ pública la información respectiva sino hasta el momento en que se publique la Regulación en el Medio de Difusión Oficial. También se aplicará esta regla cuando lo determine la Consejería Jurídica o su equivalente, previa opinión de aquella, respecto de las propuestas regulatorias que se pretendan someter a la consideración de la persona Titular del Poder Ejecutivo. Lo anterior se aplicará sin perjuicio de los tratados internacionales de los que los Estados Unidos Mexicanos sea parte.
+Cuando a solicitud de un Sujeto Obligado, la Autoridad de Mejora Regulatoria que corresponda determine que la publicidad de la Propuesta Regulatoria pueda comprometer los efectos que se pretenden lograr con la Regulación, ésta no consultará a otras autoridades, ni hará pública la información respectiva sino hasta el momento en que se publique la Regulación en el Medio de Difusión Oficial. También se aplicará esta regla cuando lo determine la Consejería Jurídica o su equivalente, previa opinión de aquella, respecto de las propuestas regulatorias que se pretendan someter a la consideración de la persona Titular del Poder Ejecutivo. Lo anterior se aplicará sin perjuicio de los tratados internacionales de los que los Estados Unidos Mexicanos sea parte.
 
 Cuando la Autoridad de Mejora Regulatoria determine que la publicidad de la Propuesta Regulatoria no se ubica en alguno de los supuestos de excepción del párrafo anterior, se estará a lo dispuesto en el Manual del Análisis de Impacto Regulatorio que emita la Autoridad de Mejora Regulatoria.
 
@@ -1202,7 +1203,7 @@ Los Sujetos Obligados darán aviso a la Autoridad de Mejora Regulatoria correspo
 
 La Autoridad de Mejora Regulatoria deberá emitir y entregar al Sujeto Obligado un dictamen del Análisis de Impacto Regulatorio y de la Propuesta Regulatoria respectiva, dentro de los treinta días siguientes a la recepción del Análisis de Impacto Regulatorio, de las ampliaciones o correcciones al mismo, o de los comentarios de los expertos a que se refiere esta Sección.
 
-El dictamen a que se refiere el párrafo anterior será́ preliminar cuando existan comentarios derivados de la consulta pública o de la propia Autoridad de Mejora Regulatoria que corresponda y que requieran ser evaluados por el Sujeto Obligado que ha promovido la Propuesta Regulatoria.
+El dictamen a que se refiere el párrafo anterior será preliminar cuando existan comentarios derivados de la consulta pública o de la propia Autoridad de Mejora Regulatoria que corresponda y que requieran ser evaluados por el Sujeto Obligado que ha promovido la Propuesta Regulatoria.
 
 El dictamen preliminar deberá considerar los comentarios que en su caso reciba la Autoridad de Mejora Regulatoria y comprenderá, entre otros aspectos, una valoración sobre si se justifican las acciones contenidas en la Propuesta Regulatoria, así como el cumplimiento de los principios y objetivos de la política de mejora regulatoria establecidos en esta Ley.
 
@@ -1220,7 +1221,7 @@ En caso de discrepancia entre el Sujeto Obligado y Autoridad de Mejora Regulator
 
 ###### Artículo 75.
 
-La Secretaría de Gobierno del Poder Ejecutivo del Estado de Querétaro u homólogo en el ámbito municipal únicamente publicará las regulaciones que expidan los Sujetos Obligados cuando estos acrediten contar con una resolución definitiva de la Autoridad de Mejora Regulatoria respectiva, o en su caso, la exención respectiva. La versión que publiquen los Sujetos Obligados deberá coincidir íntegramente con la contenida en la resolución antes señalada, salvo en el caso de las disposiciones que se emitan por la persona Titular del Poder Ejecutivo en cuyo caso la Consejería Jurídica o su equivalente en los municipios, resolverá́ el contenido definitivo.
+La Secretaría de Gobierno del Poder Ejecutivo del Estado de Querétaro u homólogo en el ámbito municipal únicamente publicará las regulaciones que expidan los Sujetos Obligados cuando estos acrediten contar con una resolución definitiva de la Autoridad de Mejora Regulatoria respectiva, o en su caso, la exención respectiva. La versión que publiquen los Sujetos Obligados deberá coincidir íntegramente con la contenida en la resolución antes señalada, salvo en el caso de las disposiciones que se emitan por la persona Titular del Poder Ejecutivo en cuyo caso la Consejería Jurídica o su equivalente en los municipios, resolverá el contenido definitivo.
 
 La Secretaría de Gobierno del Poder Ejecutivo del Estado de Querétaro u homóloga en los municipios, dentro de los siete primeros días de cada mes, publicará en el Medio de Difusión Oficial que corresponda la lista que le proporcionen las Autoridades de Mejora Regulatoria con los títulos de las Regulaciones y los documentos consistentes en:
 
@@ -1282,7 +1283,7 @@ Los Sujetos Obligados deberán manifestar por los medios que se establezcan para
 
 Los Programas de Mejora Regulatoria son una herramienta de mejora que tiene por objeto perfeccionar la Regulación vigente e implementar acciones de simplificación, mejora y digitalización de Trámites y Servicios.
 
-Los Sujetos Obligados presentarán a la Autoridad de Mejora Regulatoria correspondiente un Programa de Mejora Regulatoria, con una vigencia anual, bienal o por el tiempo que dure la administración, respecto de la mejora de las regulaciones existentes y acciones de simplificación y digitalización de los Trámites y Servicios que apliquen, así́ como reportes periódicos sobre los avances correspondientes cuando les sea requerido.
+Los Sujetos Obligados presentarán a la Autoridad de Mejora Regulatoria correspondiente un Programa de Mejora Regulatoria, con una vigencia anual, bienal o por el tiempo que dure la administración, respecto de la mejora de las regulaciones existentes y acciones de simplificación y digitalización de los Trámites y Servicios que apliquen, así como reportes periódicos sobre los avances correspondientes cuando les sea requerido.
 
 La Autoridad de Mejora Regulatoria en el ámbito de su competencia emitirá los Lineamientos que establezcan la operación, calendarios, mecanismos, formularios e indicadores para la implementación de los Programas de Mejora Regulatoria.
 
@@ -1328,7 +1329,7 @@ Los Órganos Internos de Control de cada Sujeto Obligado deberán, de conformida
 
 ###### Artículo 88.
 
-Los Programas Específicos de Simplificación y Mejora Regulatoria son herramientas, cuya función es impulsar que las Regulaciones, Trámites y Servicios de los Sujetos Obligados cumplan con el objeto de esta Ley, a través de certificaciones otorgadas por la Autoridad de Mejora Regulatoria competente, así́ como fomentar la aplicación de buenas prácticas nacionales e internacionales en materia de Mejora Regulatoria.
+Los Programas Específicos de Simplificación y Mejora Regulatoria son herramientas, cuya función es impulsar que las Regulaciones, Trámites y Servicios de los Sujetos Obligados cumplan con el objeto de esta Ley, a través de certificaciones otorgadas por la Autoridad de Mejora Regulatoria competente, así como fomentar la aplicación de buenas prácticas nacionales e internacionales en materia de Mejora Regulatoria.
 
 En el ámbito local, los Programas Específicos de Simplificación y Mejora Regulatoria quedarán sujetos a los lineamientos que al efecto expida la Comisión Estatal.
 

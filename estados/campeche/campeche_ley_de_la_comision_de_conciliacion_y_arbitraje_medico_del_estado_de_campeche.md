@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-10-13'
 ---
 
 # Ley de la Comisión de Conciliación y Arbitraje Médico del Estado de Campeche
@@ -230,7 +231,7 @@ La formulación de quejas, así como los procedimientos que se sigan ante la Com
 
 *Nota: Se reformó el segundo párrafo mediante decreto 60 de la LX Legislatura, publicado en el P.O. No. 4636 de fecha 19 de noviembre de 2010.*
 
-*Nota: Se reformó mediante decreto 80 de la LXII Legislatura, publicado en el P.O. del Estado No.0297 de fecha 13 de octubre de*
+*Nota: Se reformó mediante decreto 80 de la LXII Legislatura, publicado en el P.O. del Estado No.0297 de fecha 13 de octubre de 2016.*
 
 ###### ARTÍCULO 14.
 

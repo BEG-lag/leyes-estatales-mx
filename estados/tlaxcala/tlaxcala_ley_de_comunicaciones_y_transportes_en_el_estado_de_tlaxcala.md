@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-12-18'
 ---
 
 # Ley de Comunicaciones y Transportes en el Estado de Tlaxcala
@@ -1038,7 +1039,7 @@ El Consejo Estatal de Mejora regulatoria deberá elegir a los cuatro presidentes
 
 El Consejo, en su primera sesión, designará a los integrantes del Observatorio Ciudadano y de los Comités Técnicos Especializados; así como aprobará su normatividad interna.
 
-ARTÍCULO CUARTO. El Plan Estatal de Gobernanza Digital deberá́ ser sometido a consideración del Consejo Estatal de Gobernanza Digital en el tiempo que al efecto se establezca en la declaratoria señalada en el párrafo segundo del ARTÍCULO PRIMERO TRANSITORIO de este Decreto.
+ARTÍCULO CUARTO. El Plan Estatal de Gobernanza Digital deberá ser sometido a consideración del Consejo Estatal de Gobernanza Digital en el tiempo que al efecto se establezca en la declaratoria señalada en el párrafo segundo del ARTÍCULO PRIMERO TRANSITORIO de este Decreto.
 
 ARTÍCULO QUINTO. El titular de la Agencia Estatal de Gobernanza Digital deberá ser designado por la persona titular del Poder Ejecutivo del Estado previamente a la instalación del Consejo.
 

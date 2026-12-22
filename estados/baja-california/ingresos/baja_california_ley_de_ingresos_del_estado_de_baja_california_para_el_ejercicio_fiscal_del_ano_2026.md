@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-18'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Estado de Baja California, para el Ejercicio Fiscal del Año 2026
@@ -5632,7 +5634,7 @@ ARTÍCULO 4.- Fue reformado por Decreto No. 290, publicado en el Periódico Ofic
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 219, POR EL SE APRUEBA LA REFORMA AL ARTÍCULO TRANSITORIO VIGÉSIMO TERCERO; PUBLICADO EN EL PERIÓDICO OFICIAL No. 10, NÚMERO ESPECIAL, DE FECHA 17 DE FEBRERO DE 2026, TOMO CXXXIII; EXPEDIDO POR LA H. XXV LEGISLATURA; SIENDO GOBERNADORA LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 

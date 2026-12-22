@@ -4,18 +4,58 @@ slug: coahuila_ley_de_asentamientos_humanos_ordenamiento_territorial_y_desarroll
 kind: ley
 jurisdiction: Coahuila
 last_reform: '2026-05-19'
-articles: 327
+articles: 328
 source: https://congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa261.docx
 publisher: H. Congreso del Estado de Coahuila de Zaragoza
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+audit: atrasado
+audit_date: '2026-12-22'
+audit_note: 'El documento oficial no trae escrito el número del artículo 1: se dedujo por el orden.'
+pending_reforms:
+- published: '2026-12-04'
+  gazette: Periódico Oficial del Estado de Coahuila
+  decree: '560'
+  in_force: '2026-12-05'
+  articles:
+  - '119'
+  - '121'
 ---
 
 # Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado de Coahuila de Zaragoza
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO ÚNICO · DISPOSICIONES GENERALES
+
+###### Artículo 1.
+
+Las disposiciones de esta Ley son de orden público e interés social y de observancia general en todo el territorio estatal y tienen por objeto:
+
+I. Fijar las disposiciones básicas e instrumentos de gestión de observancia general para ordenar el uso del territorio, la planeación y la regulación del desarrollo urbano y los asentamientos humanos en el Estado, así como para determinar las atribuciones de las autoridades competentes en la aplicación de esta Ley, con pleno respeto a los derechos humanos;
+
+II. Regular las acciones y fijar los criterios para que exista una efectiva congruencia, coordinación y participación entre, las autoridades estatales y municipales a que se sujetará la planeación de la fundación, crecimiento, mejoramiento, consolidación y conservación de los centros de población en la entidad y asentamientos humanos, garantizando en todo momento la protección y el acceso equitativo a los espacios públicos;
+
+III. Regular la concurrencia que establece la Constitución Política de los Estados Unidos Mexicanos entre el Estado y los municipios, para la planeación, ordenación y regulación de los asentamientos humanos;
+
+IV. Establecer los criterios para armonizar la planeación y la ordenación de los asentamientos humanos con el ordenamiento ecológico del territorio y la seguridad de sus habitantes;
+
+V. Establecer las bases y definir los principios conforme a las cuales el Estado y los municipios ejercerán sus atribuciones para zonificar el territorio y determinar las correspondientes provisiones, usos del suelo, reservas y destinos de áreas y predios que regulan la propiedad en los centros de población;
+
+VI. Prescribir las normas conforme a las cuales se dará la política del suelo y reservas territoriales en el Estado, así como definir los instrumentos para su gestión y administración en los centros de población;
+
+VII. Determinar las normas conforme a las cuales se sujetará la autorización de las acciones urbanísticas en la entidad;
+
+*REFORMADA, P.O. 23 DE FEBRERO DE 2021*
+
+VIII. Establecer las normas generales para reglamentar, autorizar y vigilar la urbanización de áreas y predios, contemplando básicamente acciones de construcción, ampliación, remodelación, reparación, demolición y reconstrucción de inmuebles de propiedad pública o privada, así como de obras de equipamiento, infraestructura y servicios urbanos en la entidad;
+
+Igualmente, fijar los derechos, deberes y obligaciones de los propietarios o poseedores de inmuebles privados.
+
+IX. Fijar las normas básicas para la prevención de riesgos y contingencias en los asentamientos humanos, tendiente a garantizar la seguridad y protección civil de sus habitantes;
+
+X. Determinar las bases y propiciar mecanismos que permitan la participación ciudadana en particular para las mujeres, jóvenes y personas en situación de vulnerabilidad, en los procesos de planeación y gestión del territorio con base en el acceso a información transparente, completa y oportuna, así como la creación de espacios e instrumentos que garanticen la corresponsabilidad del gobierno y la ciudadanía en la formulación, seguimiento y evaluación de la política pública en la materia.
+
+En todo lo no previsto en la presente Ley, se aplicará supletoriamente la Ley del Equilibrio Ecológico y la Protección al Ambiente del Estado de Coahuila de Zaragoza, la Ley de Procedimiento Administrativo para el Estado de Coahuila de Zaragoza y en su defecto el Código Procesal Civil para el Estado de Coahuila de Zaragoza.
 
 ###### Artículo 2.
 
@@ -847,7 +887,7 @@ IX. Los lineamientos y estrategias que orienten la inversión pública y privada
 
 *REFORMADA, P.O. 27 DE NOVIEMBRE DE 2020*
 
-X. Las metas generales en cuanto a la calidad de vida en las zonas metropolitanas y áreas conurbadas, en los centros de población urbanos y rurales, así́ como en las comunidades indígenas y afromexicanas;
+X. Las metas generales en cuanto a la calidad de vida en las zonas metropolitanas y áreas conurbadas, en los centros de población urbanos y rurales, así como en las comunidades indígenas y afromexicanas;
 
 XI. Las medidas para el desarrollo sustentable de las regiones del Estado, en función de sus recursos naturales, de sus actividades productivas y del equilibrio entre los asentamientos humanos y sus condiciones ambientales;
 
@@ -3673,8 +3713,6 @@ La licencia provisional de construcción es el documento expedido por las autori
 
 Para la expedición de la licencia provisional, el solicitante únicamente deberá cumplir con los siguientes requisitos:
 
-\|
-
 I. La documentación que acredite fehacientemente la propiedad o legítima posesión sobre el inmueble de que se trate, en los términos que establezcan las normas aplicables;
 
 II. La constancia de libertad de gravámenes expedida por la Oficina del Registro Público que corresponda;
@@ -3741,7 +3779,7 @@ VI. Aquellos otros fines que se consideren contrarios al interés público.
 
 ###### Artículo 285.
 
-En las construcciones destinadas a comercio, servicios, salud, educación, cultura, recreación, deportes y en general los equipamientos públicos y privados, así́ como en las banquetas en las vías públicas, deberán dejarse rampas para la circulación peatonal de personas con discapacidad, adultos mayores y personas gestantes, así como lugares especiales en los estacionamientos, conforme a las disposiciones que rigen en esta materia en el Estado.
+En las construcciones destinadas a comercio, servicios, salud, educación, cultura, recreación, deportes y en general los equipamientos públicos y privados, así como en las banquetas en las vías públicas, deberán dejarse rampas para la circulación peatonal de personas con discapacidad, adultos mayores y personas gestantes, así como lugares especiales en los estacionamientos, conforme a las disposiciones que rigen en esta materia en el Estado.
 
 ###### Artículo 286.
 

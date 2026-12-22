@@ -8,11 +8,18 @@ articles: 43
 source: https://www.congresocdmx.gob.mx/archivo-6325cc9a4d50c48b3eb67b850a3e4e91b443f69f.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2014-11-28'
+pending_reforms:
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 24-12-2025 que este texto no incluye.
 ---
 
 # Ley de Responsabilidad Patrimonial del Distrito Federal
+
+#### CAPÍTULO I · Disposiciones Generales
 
 ###### Artículo 1º.
 
@@ -64,7 +71,7 @@ Se exceptúan de la obligación de indemnizar por parte de los Entes Públicos d
 
 Los daños y perjuicios materiales que constituyan la lesión patrimonial reclamada, incluidos los personales y morales, habrán de ser reales, evaluables en dinero.
 
-C A P Í T U L O I I D e l a P r e v i s i ó n P r e s u p u e s t a l
+#### CAPÍTULO II · De la Previsión Presupuestal
 
 ###### Artículo 6.
 
@@ -104,7 +111,7 @@ Si con motivo de una impugnación posterior se determinara que la reclamación d
 
 A falta de disposición expresa en esta ley, se aplicarán supletoriamente las disposiciones contenidas en la Ley de Procedimiento Administrativo del Distrito Federal; el Código Fiscal; el Código Civil para el Distrito Federal y los principios generales del Derecho.
 
-C A P Í T U L O I I I D e l a s I n d e m n i z a c i o n e s
+#### CAPÍTULO III · De las Indemnizaciones
 
 ###### Artículo 13.
 
@@ -170,7 +177,7 @@ Los órganos autónomos, deberán llevar registros propios a efecto de implement
 
 En cualquier caso, los Registros previstos por el presente artículo deberán ser publicados en los respectivos portales de Internet de los entes públicos obligados.
 
-C A P Í T U L O I V D e l P r o c e d i m i e n t o
+#### CAPÍTULO IV · Del Procedimiento
 
 ###### Artículo 22.
 
@@ -238,7 +245,7 @@ En el caso de que el particular hubiese intentado la nulidad o anulabilidad de a
 
 Los reclamantes afectados podrán celebrar convenio con las dependencias, entidades de la administración pública, órganos autónomos u órganos locales de gobierno del Distrito Federal, a fin de dar por concluida la controversia, mediante la fijación y el pago de la indemnización que las partes acuerden. Para la validez de dicho convenio se requerirá, según sea el caso, la aprobación por parte de la Contraloría General, la contraloría interna o del órgano de vigilancia, según corresponda.
 
-C A P Í T U L O V D e l a C o n c u r r e n c i a
+#### CAPÍTULO V · De la Concurrencia
 
 ###### Artículo 34.
 
@@ -276,9 +283,7 @@ En los casos de concurrencia de dos o más dependencias y entidades en la produc
 
 Cuando una dependencia o entidad presuntamente responsable reciba una reclamación, de acuerdo con el artículo 22 de esta Ley, que suponga concurrencia de agentes causantes de lesión patrimonial, deberá remitirla a la Contraloría General del Distrito Federal para los efectos mencionados en el párrafo anterior.
 
-C A P Í T U L O V I
-
-D e l D e r e c h o d e l E n t e P ú b l i c o d e r e p e t i r c o n t r a l o s S e r v i d o r e s P ú b l i c o s
+#### CAPÍTULO VI · Del Derecho del Ente Público de repetir contra los Servidores Públicos
 
 ###### Artículo 39.
 
@@ -324,7 +329,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veintisiete días
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida aplicación y observancia, expido el presente decreto promulgatorio en la residencia oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los diecisiete días del mes de octubre del año dos mil ocho.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ÁNGEL ÁVILA PÉREZ.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, ARQ. J. ARTURO AISPURO CORONEL.- FIRMA.- LA SECRETARIA DE DESARROLLO ECONÓMICO, LAURA VELÁZQUEZ ALZÚA.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARTHA TERESA DELGADO PERALTA.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, JORGE ARGANIS DÍAZ LEAL.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE SALUD, ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE FINANZAS, MARIO DELGADO CARRILLO.- FIRMA.- EL SECRETARIO DE TRANSPORTES Y VIALIDAD, ARMANDO QUINTERO MARTÍNEZ.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, MANUEL MONDRAGÓN Y KALB.- FIRMA.- EL SECRETARIO DE TURISMO, ALEJANDRO ROJAS DÍAZ DURÁN.- FIRMA.- LA SECRETARIA DE CULTURA, ELENA CEPEDA DE LEÓN.- FIRMA.- EL SECRETARIO DE PROTECCIÓN CIVIL, ELÍAS MIGUEL MORENO BRIZUELA.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO, BENITO MIRÓN LINCE.- FIRMA.- EL SECRETARIO DE EDUCACIÓN, AXEL DIDRIKSSON TAKAYANAGUI.- FIRMA.- LA SECRETARIA DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES, MARÍA ROSA MÁRQUEZ CABRERA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE RESPONSABILIDAD PATRIMONIAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 17 DE FEBRERO DE 2012.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE RESPONSABILIDAD PATRIMONIAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 17 DE FEBRERO DE 2012.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal para su debida difusión.
 
@@ -332,7 +337,7 @@ SEGUNDO.- Se abrogan todas las disposiciones que se opongan al presente Decreto.
 
 TERCERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal.
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2019-07-22'
 ---
 
 # Lineamientos para Efectuar el Procedimiento de Entrega-recepción en el Poder Legislativo del Estado de Aguascalientes

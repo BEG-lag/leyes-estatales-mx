@@ -3,7 +3,7 @@ title: Ley de la Defensoría Pública del Estado de Oaxaca
 slug: oaxaca_ley_de_la_defensoria_publica_del_estado_de_oaxaca
 kind: ley
 jurisdiction: Oaxaca
-last_reform: '2024-12-14'
+last_reform: '2024-09-14'
 articles: 36
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_de_la_Defensoria_Publica_del_Estado_de_Oaxaca_(Ref_dto_2387_aprob_LXV_Legis_28_ago_2024_PO_37_11a_secc_14_sep_2024).pdf
 publisher: H. Congreso del Estado de Oaxaca
@@ -571,7 +571,9 @@ El mismo criterio se aplicará para los titulares de dichas instancias. Las obli
 
 DECRETO NÚMERO 2889 APROBADO POR LA LXIV LEGISLATURA EL 22 DE OCTUBRE DEL 2021 PUBLICADO EN EL PERIÓDICO OFICIAL NÚMERO 49 SEXTA SECCIÓN DE FECHA 4 DE DICIEMBRE DEL 2021 ARTÍCULO ÚNICO.- Se REFORMAN el párrafo segundo del artículo 1, la fracción I del artículo 6, los párrafos primero, segundo y la fracción II del artículo 21, el párrafo segundo del artículo 24 y la fracción IV del artículo 25; y se ADICIONA la fracción IV al artículo 6, recorriéndose las subsecuentes de la Ley de la Defensoría Pública del Estado de Oaxaca.
 
-TRANSITORIOS PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Oaxaca.
+**TRANSITORIOS**
+
+PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Oaxaca.
 
 SEGUNDO.- Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado de Oaxaca.
 
@@ -579,4 +581,6 @@ DECRETO NÚMERO 2387 APROBADO POR LA LXV LEGISLATURA DEL ESTADO EL 28 DE AGOSTO 
 
 ARTÍCULO SEGUNDO.- Se REFORMA la fracción IX y se ADICIONA la fracción X al artículo 6 de la Ley de la Defensoría Pública del Estado de Oaxaca.
 
-TRANSITORIOS PRIMERO.- Publíquese en el Periódico Oficial del Gobierno del Estado de Oaxaca. SEGUNDO.- El presente Decreto entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Oaxaca.
+**TRANSITORIOS**
+
+PRIMERO.- Publíquese en el Periódico Oficial del Gobierno del Estado de Oaxaca. SEGUNDO.- El presente Decreto entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Oaxaca.

@@ -3,13 +3,15 @@ title: Ley de Protección a los Animales para el Estado de Sonora
 slug: sonora_ley_de_proteccion_a_los_animales_para_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2024-11-05'
+last_reform: '2024-09-12'
 articles: 90
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/11/opDWtLZaN98owy__yEcsh6FPFYRSYt.docx
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2024-11-05'
 ---
 
 # Ley de Protección a los Animales para el Estado de Sonora
@@ -826,7 +828,7 @@ I. Brindar servicio médico veterinario preventivo y de urgencia;
 
 II. Proveer comida y agua suficiente durante su jornada laboral.
 
-III. Resguardarlos en los casos que sea posible, de los climas extremos, tales como lluvia, calor y frío;
+III. Resguardarlos en los casos que sea posible, de los climas extremos, tales como lluvia, calor y frío;
 
 IV. Proveer descanso suficiente durante la jornada laboral y después de ella;
 
@@ -836,7 +838,7 @@ VI. Al final de la jornada de trabajo, se deberán dar los cuidados propios de l
 
 ###### Artículo 48.
 
-Con relación a los animales de trabajo, está prohibido lo siguiente:
+Con relación a los animales de trabajo, está prohibido lo siguiente:
 
 I. Sobrecargar a los animales;
 
@@ -1342,7 +1344,7 @@ ARTÍCULO NOVENO. El Ejecutivo del Estado de Sonora, deberá realizar las adecua
 
 ARTÍCULO DÉCIMO. Para efectos de la fracción I del artículo 16 del presente ordenamiento, la Fiscalía General de Justicia del Estado de Sonora, contará con un plazo no mayor a doce meses para establecer agencias que se especialicen en delitos contra los animales, por actos de maltrato o crueldad, realizando las adecuaciones presupuestales para tales efectos.
 
-TRANSITORIO DEL DECRETO 06
+**TRANSITORIO DEL DECRETO 06**
 
 ARTÍCULO ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora, con excepción de la fracción XXVI del artículo 44 del presente Decreto, la cual, entrará en vigor el 22 de octubre de 2027.
 
@@ -1352,7 +1354,7 @@ LEY 02.- B.O. Número 22, Sección II; de fecha 12 de septiembre de 2024.
 
 Decreto No. 06, Edición Especial; fecha 05 de noviembre de 2024, que REFORMAN los artículos 1, párrafo primero y fracción IX; 4, fracciones II, VIII, IX, XXXII, XXXIV y XLV; 6, fracciones I, II, V, VII y VIII; 12, fracciones XV, XVIII y XIX; 17, párrafo primero y fracciones XXXIV y XXXVII; 21, párrafo primero; 23; 26, párrafo segundo; 27, párrafo primero; 32; 33; 35; 36; 43; 44, fracciones I, VII, XIV, XIX, XXIV y XXV; 45; artículo 47, párrafo primero y fracción III; 48; 49; 50; 51; 53, fracción IV; 54; 57; 58; 60; 62, párrafo primero; 63; 64, párrafo primero; 66; 83, párrafo tercero; y 84, fracción I, incisos b y c; así como, las denominaciones de los capítulos IV, V y VIII del Título Tercero; se ADICIONAN un segundo párrafo al artículo 1 recorriéndose los subsecuentes, una fracción XX al artículo 12, un segundo párrafo a la fracción XII del artículo 17, un segundo párrafo a las fracciones III, IV y XIII, así como una fracción XXVI, todas del artículo 44; y se DEROGAN la fracción IX del artículo 6, la fracción XXIII del artículo 44.
 
-Í N D I C E
+ÍNDICE
 
 LEY 7
 

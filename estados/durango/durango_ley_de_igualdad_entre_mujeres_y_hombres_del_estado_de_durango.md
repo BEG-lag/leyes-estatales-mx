@@ -3,13 +3,14 @@ title: Ley de Igualdad entre Mujeres y Hombres del Estado de Durango
 slug: durango_ley_de_igualdad_entre_mujeres_y_hombres_del_estado_de_durango
 kind: ley
 jurisdiction: Durango
-last_reform: '2025-11-16'
+last_reform: '2026-11-19'
 articles: 53
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20IGUALDAD%20ENTRE%20MUJERES%20Y%20HOMBRES.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2025-11-16'
 ---
 
 # Ley de Igualdad entre Mujeres y Hombres del Estado de Durango
@@ -836,13 +837,11 @@ DIP. MARIBEL AGUILERA CHÁIREZ, PRESIDENTE.- DIP. RENÉ CARREÓN GÓMEZ, SECRETA
 
 DECRETO 240, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 1, DE FECHA 1/01/2009
 
-\----------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 189, LXVI LEGISLATURA, PERIODICO OFICIAL 92 DE FECHA 16 DE NOVIEMBRE DE 2014.
 
 ÚNICO.- Se adiciona una fracción VIII al artículo 2, se reforma el artículo 7, se derogan las fracciones II, II y IV y se reforma la fracción IV del artículo 17 y se reforma el artículo 38, de la Ley de Igualdad entre Mujeres y Hombres del Estado de Durango, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente Decreto entrará en vigor, al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -853,8 +852,6 @@ El Ciudadano Gobernador Constitucional del Estado sancionará, promulgará y dis
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (26) veintiséis días del mes de Agosto del año (2014) dos mil catorce.
 
 DIP. PABLO CESAR AGUILAR PALACIO, PRESIDENTE; DIP. RICARDO DEL RIVERO MARTÍNEZ, SECRETARIO, DIP. BEATRIZ BARRAGÁN GONZÁLEZ, SECRETARIA. RÚBRICAS.
-
-\------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 407, LXVII LEGISLATURA, PERIODICO OFICIAL No. 57 DE FECHA 19 DE JULIO DE 2018.
 
@@ -874,8 +871,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. JESÚS EVER MEJORADO REYES, PRESIDENTE; DIP. OMAR MATA VALADEZ, SECRETARIO; DIP. marisol peña rodríguez, SECRETARIA. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 115, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 55 DE FECHA 11 DE JULIO DE 2019.
 
 ARTÍCULO ÚNICO. Se adiciona una fracción VI al artículo 31; se adiciona un segundo párrafo al artículo 33, se adiciona un segundo párrafo al artículo 34, se reforma el artículo 35 y sus fracciones y se adicionan los artículos 35 Bis y 35Bis1 de la Ley de Igualdad entre Mujeres y Hombres del Estado de Durango.
@@ -891,8 +886,6 @@ El Ciudadano Gobernador del Estado sancionará, promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (31) treinta y un días del mes de mayo del año (2019) dos mil diecinueve.
 
 DIP. CLAUDIA JULIETA DOMÍNGUEZ ESPINOZA, PRESIDENTE; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. SONIA CATALINA MERCADO GALLEGOS, SECRETARIA. RÚBRICAS.
-
-\------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 265, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 20 DE FECHA 8 DE MARZO DE 2020.
 
@@ -910,8 +903,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MARIA ELENA GONZÁLEZ RIVERA, PRESIDENTA; DIP. NANCI CAROLINA VÁSQUEZ LUNA, SECRETARIA; DIP. MARIO ALFONSO DELGADO MENDOZA, SECRETARIO. RUBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 504, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 28 DE FECHA 8 DE ABRIL DE 2021.
 
 ARTÍCULO ÚNICO. Se adiciona la fracción VII del artículo 24 de la Ley de Igualdad entre Hombres y Mujeres del Estado de Durango.
@@ -928,21 +919,19 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTA; DIP. MARIA ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. CINTHYA LETICIA MARTELL NEVÁREZ, SECRETARIA. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 110, LXIX LEGISLATURA, PERIODICO OFICIAL No. 26 BIS DE FECHA 31 DE MARZO DE 2022.
 
 ARTÍCULO ÚNICO. Se reforman los artículos 5, 6 y 10 de la Ley de Igualdad entre Mujeres y Hombres del Estado de Durango.
 
-ARTÍCULOS TRANSITORIOS ARTICULO PRIMERO. - El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
+**ARTÍCULOS TRANSITORIOS**
+
+ARTICULO PRIMERO. - El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
 ARTICULO SEGUNDO. - Se derogan todas las disposiciones que se opongan al presente Decreto. El Ciudadano Gobernador del Estado sancionará, promulgará y dispondrá se publique, circule y observe.
 
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (03) tres días del mes de marzo del año (2022) dos mil veintidós.
 
 DIP. ALEJANDRO MOJICA NARVAEZ PRESIDENTE. DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ SECRETARIA. DIP. ALEJANDRA DEL VALLE RAMÍREZ SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 239, LXX LEGISLATURA, PERIODICO OFICIAL No. 92 BIS DE FECHA 16 DE NOVIEMBRE DE 2025.
 
@@ -959,8 +948,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (14) catorce días del mes de octubre del año (2025) dos mil veinticinco.
 
 DIP. GABRIELA VÁZQUEZ CHACÓN PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO. SECRETARIO.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 526, LXX LEGISLATURA, PERIODICO OFICIAL No. 93 DE FECHA 19 DE NOVIEMBRE DE 2026.
 

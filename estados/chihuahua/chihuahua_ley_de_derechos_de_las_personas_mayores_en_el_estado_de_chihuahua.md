@@ -3,7 +3,7 @@ title: Ley de Derechos de las Personas Mayores en el Estado de Chihuahua
 slug: chihuahua_ley_de_derechos_de_las_personas_mayores_en_el_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2021-09-04'
+last_reform: '2026-04-15'
 articles: 158
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1325.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -1924,4 +1924,4 @@ TÍTULO SEXTO DE LAS INFRACCIONES Y SANCIONES | DEL 150 AL 158
 
 TRANSITORIOS | DEL ARTÍCULO PRIMERO AL ARTÍCULO DÉCIMO
 
-TRANSITORIOS DEL DECRETO LXVI/RFLEY/1057/XIV P.E. | DEL PRIMERO AL DÉCIMO
+**TRANSITORIOS DEL DECRETO LXVI/RFLEY/1057/XIV P.E. | DEL PRIMERO AL DÉCIMO**

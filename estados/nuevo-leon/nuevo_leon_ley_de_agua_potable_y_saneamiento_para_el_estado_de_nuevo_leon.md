@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-10-11'
 ---
 
 # Ley de Agua Potable y Saneamiento para el Estado de Nuevo Leon
@@ -92,7 +93,7 @@ IV. Los Organismos Operadores Intermunicipales.
 
 V. Los particulares que obtengan la concesión para la prestación de los servicios, o que por diverso acto administrativo se les faculte para construir, operar o administrar los servicios públicos de agua potable, drenaje sanitario y saneamiento.
 
-###### Artículo 6o.
+###### ARTÍCULO 6o.
 
 La administración a que se refiere el Artículo anterior comprenderá las siguientes acciones, conforme a la distribución de competencia prevista en esta Ley:
 
@@ -918,7 +919,7 @@ EL C. SECRETARIO GENERAL DE GOBIERNO
 
 JUAN FRANCISCO RIVERA BEDOYA
 
-ARTICULO TRANSITORIO DEL DECRETO 53, P.O. 07 de Febrero de 2007.
+**ARTICULO TRANSITORIO DEL DECRETO 53, P.O. 07 de Febrero de 2007.**
 
 Artículo Único.- El presente Decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Nuevo León.
 

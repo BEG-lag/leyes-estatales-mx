@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1980-11-22'
 ---
 
 # Ley Orgánica de la Universidad de Colima
@@ -398,13 +399,13 @@ Las relaciones laborales entre la Universidad y sus trabajadores se regirán con
 
 ## TRANSITORIOS
 
-Art. 1.- Se faculta al Consejo Universitario para tomar los acuerdos procedentes que tiendan a adecuar la situación actual de la Universidad a los Ordenamientos señalados en la presente Ley.
+Artículo 1.- Se faculta al Consejo Universitario para tomar los acuerdos procedentes que tiendan a adecuar la situación actual de la Universidad a los Ordenamientos señalados en la presente Ley.
 
-Art. 2.- El Ejecutivo del Estado proveerá lo necesario, para que la Universidad pueda tomar posesión desde luego de los bienes que deban integrar su patrimonio y que actualmente se encuentra bajo cualquier otra jurisdicción.
+Artículo 2.- El Ejecutivo del Estado proveerá lo necesario, para que la Universidad pueda tomar posesión desde luego de los bienes que deban integrar su patrimonio y que actualmente se encuentra bajo cualquier otra jurisdicción.
 
-Art. 3.- Se abroga la Ley Orgánica de la Universidad de Colima, de fecha 25 de agosto de 1962 y se derogan las demás disposiciones legales expedidas con anterioridad a la presente Ley, en lo que a la misma se oponga.
+Artículo 3.- Se abroga la Ley Orgánica de la Universidad de Colima, de fecha 25 de agosto de 1962 y se derogan las demás disposiciones legales expedidas con anterioridad a la presente Ley, en lo que a la misma se oponga.
 
-Art. 4.- La presente Ley entrará en vigor al día siguiente de su publicación en el periódico oficial “EL ESTADO DE COLIMA”.
+Artículo 4.- La presente Ley entrará en vigor al día siguiente de su publicación en el periódico oficial “EL ESTADO DE COLIMA”.
 
 La Gobernadora Constitucional del Estado dispondrá se publique, circule y observe.
 

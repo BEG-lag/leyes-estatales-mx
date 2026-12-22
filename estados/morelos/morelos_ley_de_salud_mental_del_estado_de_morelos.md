@@ -6,9 +6,10 @@ jurisdiction: Morelos
 last_reform: '2026-10-07'
 articles: 73
 source: https://marcojuridico.morelos.gob.mx/documentos/2847/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2026-10-07'
 ---
@@ -161,137 +162,137 @@ XLII.- Unidad de hospitalización de corta estancia. - Unidad Médica integrada 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1578, publicado en el Periódico Oficial “Tierra y Libertad”, número 6611 Segunda Sección, de fecha 2026/10/07. Vigencia: 2026/10/08. Antes decía: Artículo \*7.- …*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1578, publicado en el Periódico Oficial “Tierra y Libertad”, número 6611 Segunda Sección, de fecha 2026/10/07. Vigencia: 2026/10/08. Antes decía: Artículo 7.- …*
 
-I.- y II.- …
+*I.- y II.- …*
 
-III.- Consejo: Consejo Estatal de Salud Mental del Estado de Morelos;
+*III.- Consejo: Consejo Estatal de Salud Mental del Estado de Morelos;*
 
-IV.- Derecho a la salud mental: derecho de toda persona al bienestar psíquico y físico, identidad, dignidad, respeto y un tratamiento integral con el propósito de una óptima integración social, para lo cual el Gobierno del Estado tiene la obligación de planear, organizar, operar y supervisar el funcionamiento de los servicios a los que se refiere la presente Ley;.
+*IV.- Derecho a la salud mental: derecho de toda persona al bienestar psíquico y físico, identidad, dignidad, respeto y un tratamiento integral con el propósito de una óptima integración social, para lo cual el Gobierno del Estado tiene la obligación de planear, organizar, operar y supervisar el funcionamiento de los servicios a los que se refiere la presente Ley;.*
 
-V.- Diagnóstico clínico: es la opinión multidisciplinaria sobre los aspectos físicos y psíquicos del paciente, para definir el curso del tratamiento, así como de los métodos a seguir para su integración a la sociedad.
+*V.- Diagnóstico clínico: es la opinión multidisciplinaria sobre los aspectos físicos y psíquicos del paciente, para definir el curso del tratamiento, así como de los métodos a seguir para su integración a la sociedad.*
 
-VI.- Trastorno Mental: afectación de la salud mental de una persona debido a la presencia de un comportamiento derivado de un grupo de síntomas identificables en la práctica clínica que en la mayoría de los casos se acompaña de malestar e interfieren en la actividad cotidiana del individuo y su entorno;
+*VI.- Trastorno Mental: afectación de la salud mental de una persona debido a la presencia de un comportamiento derivado de un grupo de síntomas identificables en la práctica clínica que en la mayoría de los casos se acompaña de malestar e interfieren en la actividad cotidiana del individuo y su entorno;*
 
-VII.- Equipo: Equipo de atención en salud mental: grupo de profesionales para la atención integral en salud mental, conformado por una persona profesional en psiquiatría, una en psicología, una en enfermería y una en trabajo social y/o con experiencia en talleres de formación psicoeducacional o terapias alternativas;
+*VII.- Equipo: Equipo de atención en salud mental: grupo de profesionales para la atención integral en salud mental, conformado por una persona profesional en psiquiatría, una en psicología, una en enfermería y una en trabajo social y/o con experiencia en talleres de formación psicoeducacional o terapias alternativas;*
 
-VIII.- Espacio físico o presencial: en el que interactúan el psicoterapeuta, el paciente y sus familiares, el cual deberá estar equipado y amueblado adecuadamente, sólo en casos excepcionales, se adaptará de acuerdo a las condiciones posibles;
+*VIII.- Espacio físico o presencial: en el que interactúan el psicoterapeuta, el paciente y sus familiares, el cual deberá estar equipado y amueblado adecuadamente, sólo en casos excepcionales, se adaptará de acuerdo a las condiciones posibles;*
 
-IX.- Evaluación Clínica: conjunto de exámenes mentales que realiza un equipo multidisciplinario, para estudiar el comportamiento humano en su interacción recíproca con el ambiente físico y social para describir, clasificar, predecir y explicar su comportamiento e identificar las variables que conforman la estructura intelectual, emocional, conductual, perceptual, sensorial, familiar, psicoeducativa y neuropsicológica;
+*IX.- Evaluación Clínica: conjunto de exámenes mentales que realiza un equipo multidisciplinario, para estudiar el comportamiento humano en su interacción recíproca con el ambiente físico y social para describir, clasificar, predecir y explicar su comportamiento e identificar las variables que conforman la estructura intelectual, emocional, conductual, perceptual, sensorial, familiar, psicoeducativa y neuropsicológica;*
 
-X.- Familiar: persona con parentesco por consanguinidad, afinidad o civil con la persona usuaria de los servicios de salud mental;
+*X.- Familiar: persona con parentesco por consanguinidad, afinidad o civil con la persona usuaria de los servicios de salud mental;*
 
-XI.- Derogada;
+*XI.- Derogada;*
 
-XII.- Gobierno: Gobierno del Estado de Morelos;
+*XII.- Gobierno: Gobierno del Estado de Morelos;*
 
-XIII.- Información de la salud mental: promoción de acciones encaminadas a mejorar la salud mental y a eliminar el estigma y la discriminación de las personas con algún trastorno mental.
+*XIII.- Información de la salud mental: promoción de acciones encaminadas a mejorar la salud mental y a eliminar el estigma y la discriminación de las personas con algún trastorno mental.*
 
-XIV.- Infraestructura: conjunto de instalaciones, construcciones, mobiliario y equipo, así como personal de salud, cuyo objeto sea otorgar los servicios de salud mental a la población;
+*XIV.- Infraestructura: conjunto de instalaciones, construcciones, mobiliario y equipo, así como personal de salud, cuyo objeto sea otorgar los servicios de salud mental a la población;*
 
-XV.- Ley General: Ley General de Salud ;
+*XV.- Ley General: Ley General de Salud ;*
 
-XVI.- Ley de Salud: Ley de Salud del Estado de Morelos;
+*XVI.- Ley de Salud: Ley de Salud del Estado de Morelos;*
 
-XVII.- Ley: Ley de Salud Mental del Estado de Morelos.
+*XVII.- Ley: Ley de Salud Mental del Estado de Morelos.*
 
-XVIII.- Ludopatía: es una enfermedad que se caracteriza por el fracaso crónico y progresivo en resistir los impulsos de jugar apostando dinero.
+*XVIII.- Ludopatía: es una enfermedad que se caracteriza por el fracaso crónico y progresivo en resistir los impulsos de jugar apostando dinero.*
 
-XIX.- Paciente bajo custodia: persona con algún trastorno mental que requiere atención médica hospitalaria encontrándose privada de la libertad o sometida a cualquier forma de detención o prisión, el que tenga la calidad de presentado, indiciado, probable responsable, procesado o sentenciado;
+*XIX.- Paciente bajo custodia: persona con algún trastorno mental que requiere atención médica hospitalaria encontrándose privada de la libertad o sometida a cualquier forma de detención o prisión, el que tenga la calidad de presentado, indiciado, probable responsable, procesado o sentenciado;*
 
-XX.- Persona usuaria: toda persona que recibe el beneficio de cualquier programa o campaña de promoción de salud mental, de prevención o manejo de trastornos mentales, encaminadas a la preservación de su salud mental y calidad de vida.
+*XX.- Persona usuaria: toda persona que recibe el beneficio de cualquier programa o campaña de promoción de salud mental, de prevención o manejo de trastornos mentales, encaminadas a la preservación de su salud mental y calidad de vida.*
 
-XXI.- Personal de salud: profesionales, especialistas, técnicos, auxiliares y demás trabajadores que laboran en la prestación de los servicios de salud, actualizados en temas de neuropsiquiatría;
+*XXI.- Personal de salud: profesionales, especialistas, técnicos, auxiliares y demás trabajadores que laboran en la prestación de los servicios de salud, actualizados en temas de neuropsiquiatría;*
 
-XXII.- Prevención de riesgos en salud mental: conjunto de acciones contenidas en los planes, programas, campañas y proyectos gubernamentales, nacionales e internacionales, con la finalidad de informar y educar a la población en relación a cualquier aspecto vinculado a la salud mental, e intervenir en las comunidades para evitar situaciones de riesgo y dar a conocer procedimientos con el propósito principal de preservar la calidad de vida;
+*XXII.- Prevención de riesgos en salud mental: conjunto de acciones contenidas en los planes, programas, campañas y proyectos gubernamentales, nacionales e internacionales, con la finalidad de informar y educar a la población en relación a cualquier aspecto vinculado a la salud mental, e intervenir en las comunidades para evitar situaciones de riesgo y dar a conocer procedimientos con el propósito principal de preservar la calidad de vida;*
 
-XXIII.- Primer nivel de atención: atención otorgada por los Servicios de Salud de Morelos, el Sistema para el Desarrollo Integral de la Familia del Gobierno del Estado de Morelos, los Sistemas Municipales para el Desarrollo Integral de los Municipios, las Unidades Especializadas en Salud Mental (UNEMES-CISAME) y cualquier otra institución de Gobierno, que preste algún servicio de salud a la población en general; mismos que deben estar actualizados en temas neuropsiquiátricos;
+*XXIII.- Primer nivel de atención: atención otorgada por los Servicios de Salud de Morelos, el Sistema para el Desarrollo Integral de la Familia del Gobierno del Estado de Morelos, los Sistemas Municipales para el Desarrollo Integral de los Municipios, las Unidades Especializadas en Salud Mental (UNEMES-CISAME) y cualquier otra institución de Gobierno, que preste algún servicio de salud a la población en general; mismos que deben estar actualizados en temas neuropsiquiátricos;*
 
-XXIV.- Promoción de la Salud Mental: estrategia concreta, concebida como la suma de las acciones de los distintos sectores de la población, las autoridades sanitarias y los prestadores de servicios de salud pública, privada y social, encaminadas al desarrollo de mejores condiciones de salud mental individual y colectiva, priorizando la atención en primer nivel;
+*XXIV.- Promoción de la Salud Mental: estrategia concreta, concebida como la suma de las acciones de los distintos sectores de la población, las autoridades sanitarias y los prestadores de servicios de salud pública, privada y social, encaminadas al desarrollo de mejores condiciones de salud mental individual y colectiva, priorizando la atención en primer nivel;*
 
-XXV.- Psicofarmacoterapia: tratamiento médico psiquiátrico dirigido a algún trastorno mental, que se apoya en el empleo de medicamentos de diseño específico;
+*XXV.- Psicofarmacoterapia: tratamiento médico psiquiátrico dirigido a algún trastorno mental, que se apoya en el empleo de medicamentos de diseño específico;*
 
-XXVI.- Psicoterapia: conjunto de métodos y recursos utilizados para el tratamiento psicológico de las personas, mediante los cuales interacciona la persona usuaria y el psicólogo con el propósito de promover la adaptación al entorno, la salud física o psíquica, la integridad de la identidad psicológica, el bienestar de las personas y el mejoramiento de su calidad de vida.
+*XXVI.- Psicoterapia: conjunto de métodos y recursos utilizados para el tratamiento psicológico de las personas, mediante los cuales interacciona la persona usuaria y el psicólogo con el propósito de promover la adaptación al entorno, la salud física o psíquica, la integridad de la identidad psicológica, el bienestar de las personas y el mejoramiento de su calidad de vida.*
 
-XXVII.- Red: grupo de psicólogos para la atención de la salud mental en el Estado de Morelos.
+*XXVII.- Red: grupo de psicólogos para la atención de la salud mental en el Estado de Morelos.*
 
-XXVIII.- Red de Salud: Red Estatal de Salud Mental. - La estructura de servicios de atención en salud mental conformada por el primero, segundo y tercer nivel de atención en salud.
+*XXVIII.- Red de Salud: Red Estatal de Salud Mental. - La estructura de servicios de atención en salud mental conformada por el primero, segundo y tercer nivel de atención en salud.*
 
-XXIX.- Reglamento: Reglamento de la Ley de Salud Mental del Estado de Morelos.
+*XXIX.- Reglamento: Reglamento de la Ley de Salud Mental del Estado de Morelos.*
 
-XXX.- Rehabilitación: conjunto de procedimientos dirigidos a las personas usuarias de los servicios de salud mental, los cuales se ocupan de la evolución del padecimiento y de aquellos factores como la calidad de las relaciones interpersonales y el desempeño en la vida cotidiana. Su objetivo es mejorar la calidad de vida, para que el usuario en salud mental, pueda actuar en comunidad tan activamente como sea posible y de manera independiente en su entorno social.
+*XXX.- Rehabilitación: conjunto de procedimientos dirigidos a las personas usuarias de los servicios de salud mental, los cuales se ocupan de la evolución del padecimiento y de aquellos factores como la calidad de las relaciones interpersonales y el desempeño en la vida cotidiana. Su objetivo es mejorar la calidad de vida, para que el usuario en salud mental, pueda actuar en comunidad tan activamente como sea posible y de manera independiente en su entorno social.*
 
-XXXI.- Secretaría: Secretaría de Salud del Estado de Morelos.
+*XXXI.- Secretaría: Secretaría de Salud del Estado de Morelos.*
 
-XXXII.- Secretaría de Educación: Secretaría de Educación del Estado de Morelos.
+*XXXII.- Secretaría de Educación: Secretaría de Educación del Estado de Morelos.*
 
-XXXIII.- Segundo nivel de atención: atención hospitalaria y ambulatoria otorgada por las unidades médicas dependientes de la Secretaría.
+*XXXIII.- Segundo nivel de atención: atención hospitalaria y ambulatoria otorgada por las unidades médicas dependientes de la Secretaría.*
 
-XXXIV. Servicios de Salud de Morelos: Organismo Público Descentralizado de la Secretaría de Salud del Estado de Morelos, dedicado a la operación de programas preventivos, así como a la atención médica y a la protección contra riesgos sanitarios.
+*XXXIV. Servicios de Salud de Morelos: Organismo Público Descentralizado de la Secretaría de Salud del Estado de Morelos, dedicado a la operación de programas preventivos, así como a la atención médica y a la protección contra riesgos sanitarios.*
 
-XXXV.- Sistema de Información: Sistema de Información, Vigilancia y Evaluación en Salud Mental, centro de información técnico, permanente y estratégico de consulta, dependiente de los Servicios de Salud en Morelos.
+*XXXV.- Sistema de Información: Sistema de Información, Vigilancia y Evaluación en Salud Mental, centro de información técnico, permanente y estratégico de consulta, dependiente de los Servicios de Salud en Morelos.*
 
-XXXVI.- Tercer nivel de atención: atención hospitalaria y ambulatoria otorgada por las Unidades Médicas de Especialidades dependientes de los Servicios de Salud en Morelos.
+*XXXVI.- Tercer nivel de atención: atención hospitalaria y ambulatoria otorgada por las Unidades Médicas de Especialidades dependientes de los Servicios de Salud en Morelos.*
 
-XXXVII.- Titular de la Secretaría: persona titular de la Secretaría de Salud del Estado de Morelos.
+*XXXVII.- Titular de la Secretaría: persona titular de la Secretaría de Salud del Estado de Morelos.*
 
-XXXVIII.- Tratamiento: diseño, planeación, instrumentación y conducción de estrategias médicas, farmacológicas y psicológicas encaminadas a restaurar, mejorar o mantener la calidad de vida de la persona que presenta algún trastorno mental.
+*XXXVIII.- Tratamiento: diseño, planeación, instrumentación y conducción de estrategias médicas, farmacológicas y psicológicas encaminadas a restaurar, mejorar o mantener la calidad de vida de la persona que presenta algún trastorno mental.*
 
-XXXIX.- Tratamiento combinado: sistema terapéutico que integra los aspectos farmacológicos y de reintegración psicosocial sobre el funcionamiento cognitivo, la psicopatología y la calidad de vida de pacientes con diagnóstico de trastorno mental.
+*XXXIX.- Tratamiento combinado: sistema terapéutico que integra los aspectos farmacológicos y de reintegración psicosocial sobre el funcionamiento cognitivo, la psicopatología y la calidad de vida de pacientes con diagnóstico de trastorno mental.*
 
-XL.- Unidad de Atención Ambulatoria Inmediata. - Unidad médica integrada por terapeutas especializados en el tratamiento médico de emergencia y en la prestación de atención psiquiátrica, para pacientes que requieren atención inmediata no hospitalaria; y,
+*XL.- Unidad de Atención Ambulatoria Inmediata. - Unidad médica integrada por terapeutas especializados en el tratamiento médico de emergencia y en la prestación de atención psiquiátrica, para pacientes que requieren atención inmediata no hospitalaria; y,*
 
-XLI.- Unidad de hospitalización de corta estancia. - Unidad Médica integrada por terapeutas especializados en el tratamiento médico de emergencia y en la prestación de atención psiquiátrica para pacientes agudos que por el trastorno mental que presenten, requieran de hospitalización inmediata.
+*XLI.- Unidad de hospitalización de corta estancia. - Unidad Médica integrada por terapeutas especializados en el tratamiento médico de emergencia y en la prestación de atención psiquiátrica para pacientes agudos que por el trastorno mental que presenten, requieran de hospitalización inmediata.*
 
-*REFORMA VIGENTE.- Se adiciona una fracción XVII, recorriéndose en su orden las subsecuentes, por ARTÍCULO PRIMERO dispositivo del Decreto No. 624, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo \*7.- …*
+*REFORMA VIGENTE.- Se adiciona una fracción XVII, recorriéndose en su orden las subsecuentes, por ARTÍCULO PRIMERO dispositivo del Decreto No. 624, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo 7.- …*
 
-I. a la XVII. …
+*I. a la XVII. …*
 
-XVIII.- Paciente bajo custodia: persona con algún trastorno mental que requiere atención médica hospitalaria encontrándose privada de la libertad o sometida a cualquier forma de detención o prisión, el que tenga la calidad de presentado, indiciado, probable responsable, procesado o sentenciado;
+*XVIII.- Paciente bajo custodia: persona con algún trastorno mental que requiere atención médica hospitalaria encontrándose privada de la libertad o sometida a cualquier forma de detención o prisión, el que tenga la calidad de presentado, indiciado, probable responsable, procesado o sentenciado;*
 
-XIX.- Persona usuaria: toda persona que recibe el beneficio de cualquier programa o campaña de promoción de salud mental, de prevención o manejo de trastornos mentales, encaminadas a la preservación de su salud mental y calidad de vida.
+*XIX.- Persona usuaria: toda persona que recibe el beneficio de cualquier programa o campaña de promoción de salud mental, de prevención o manejo de trastornos mentales, encaminadas a la preservación de su salud mental y calidad de vida.*
 
-XX.- Personal de salud: profesionales, especialistas, técnicos, auxiliares y demás trabajadores que laboran en la prestación de los servicios de salud, actualizados en temas de neuropsiquiatria;
+*XX.- Personal de salud: profesionales, especialistas, técnicos, auxiliares y demás trabajadores que laboran en la prestación de los servicios de salud, actualizados en temas de neuropsiquiatria;*
 
-XXI.- Prevención de riesgos en salud mental: conjunto de acciones contenidas en los planes, programas, campañas y proyectos gubernamentales, nacionales e internacionales, con la finalidad de informar y educar a la población en relación a cualquier aspecto vinculado a la salud mental, e intervenir en las comunidades para evitar situaciones de riesgo y dar a conocer procedimientos con el propósito principal de preservar la calidad de vida;
+*XXI.- Prevención de riesgos en salud mental: conjunto de acciones contenidas en los planes, programas, campañas y proyectos gubernamentales, nacionales e internacionales, con la finalidad de informar y educar a la población en relación a cualquier aspecto vinculado a la salud mental, e intervenir en las comunidades para evitar situaciones de riesgo y dar a conocer procedimientos con el propósito principal de preservar la calidad de vida;*
 
-XXII.- Primer nivel de atención: atención otorgada por los Servicios de Salud de Morelos, el Sistema para el Desarrollo Integral de la Familia del Gobierno del Estado de Morelos, los Sistemas Municipales para el Desarrollo Integral de los Municipios, las Unidades Especializadas en Salud Mental (UNEMES-CISAME) y cualquier otra institución de Gobierno, que preste algún servicio de salud a la población en general; mismos que deben estar actualizados en temas neuropsiquiatricos;
+*XXII.- Primer nivel de atención: atención otorgada por los Servicios de Salud de Morelos, el Sistema para el Desarrollo Integral de la Familia del Gobierno del Estado de Morelos, los Sistemas Municipales para el Desarrollo Integral de los Municipios, las Unidades Especializadas en Salud Mental (UNEMES-CISAME) y cualquier otra institución de Gobierno, que preste algún servicio de salud a la población en general; mismos que deben estar actualizados en temas neuropsiquiatricos;*
 
-XXIII.- Promoción de la Salud Mental: estrategia concreta, concebida como la suma de las acciones de los distintos sectores de la población, las autoridades sanitarias y los prestadores de servicios de salud pública, privada y social, encaminadas al desarrollo de mejores condiciones de salud mental individual y colectiva, priorizando la atención en primer nivel;
+*XXIII.- Promoción de la Salud Mental: estrategia concreta, concebida como la suma de las acciones de los distintos sectores de la población, las autoridades sanitarias y los prestadores de servicios de salud pública, privada y social, encaminadas al desarrollo de mejores condiciones de salud mental individual y colectiva, priorizando la atención en primer nivel;*
 
-XXIV.- Psicofarmacoterapia: tratamiento médico psiquiátrico dirigido a algún trastorno mental, que se apoya en el empleo de medicamentos de diseño específico;
+*XXIV.- Psicofarmacoterapia: tratamiento médico psiquiátrico dirigido a algún trastorno mental, que se apoya en el empleo de medicamentos de diseño específico;*
 
-XXV.- Psicoterapia: conjunto de métodos y recursos utilizados para el tratamiento psicológico de las personas, mediante los cuales interacciona la persona usuaria y el psicólogo con el propósito de promover la adaptación al entorno, la salud física o psíquica, la integridad de la identidad psicológica, el bienestar de las personas y el mejoramiento de su calidad de vida.
+*XXV.- Psicoterapia: conjunto de métodos y recursos utilizados para el tratamiento psicológico de las personas, mediante los cuales interacciona la persona usuaria y el psicólogo con el propósito de promover la adaptación al entorno, la salud física o psíquica, la integridad de la identidad psicológica, el bienestar de las personas y el mejoramiento de su calidad de vida.*
 
-XXVI.- Red: grupo de psicólogos para la atención de la salud mental en el Estado de Morelos.
+*XXVI.- Red: grupo de psicólogos para la atención de la salud mental en el Estado de Morelos.*
 
-XXVII.- Red de Salud: Red Estatal de Salud Mental.- La estructura de servicios de atención en salud mental conformada por el primero, segundo y tercer nivel de atención en salud.
+*XXVII.- Red de Salud: Red Estatal de Salud Mental.- La estructura de servicios de atención en salud mental conformada por el primero, segundo y tercer nivel de atención en salud.*
 
-XXVIII.- Reglamento: Reglamento de la Ley de Salud Mental del Estado de Morelos.
+*XXVIII.- Reglamento: Reglamento de la Ley de Salud Mental del Estado de Morelos.*
 
-XXIX.- Rehabilitación: conjunto de procedimientos dirigidos a las personas usuarias de los servicios de salud mental, los cuales se ocupan de la evolución del padecimiento y de aquellos factores como la calidad de las relaciones interpersonales y el desempeño en la vida cotidiana. Su objetivo es mejorar la calidad de vida, para que el usuario en salud mental, pueda actuar en comunidad tan activamente como sea posible y de manera independiente en su entorno social.
+*XXIX.- Rehabilitación: conjunto de procedimientos dirigidos a las personas usuarias de los servicios de salud mental, los cuales se ocupan de la evolución del padecimiento y de aquellos factores como la calidad de las relaciones interpersonales y el desempeño en la vida cotidiana. Su objetivo es mejorar la calidad de vida, para que el usuario en salud mental, pueda actuar en comunidad tan activamente como sea posible y de manera independiente en su entorno social.*
 
-XXX.- Secretaría: Secretaría de Salud del Estado de Morelos.
+*XXX.- Secretaría: Secretaría de Salud del Estado de Morelos.*
 
-XXXI.- Secretaría de Educación: Secretaría de Educación del Estado de Morelos.
+*XXXI.- Secretaría de Educación: Secretaría de Educación del Estado de Morelos.*
 
-XXXII.- Segundo nivel de atención: atención hospitalaria y ambulatoria otorgada por las unidades médicas dependientes de la Secretaría.
+*XXXII.- Segundo nivel de atención: atención hospitalaria y ambulatoria otorgada por las unidades médicas dependientes de la Secretaría.*
 
-XXXIII. Servicios de Salud de Morelos: Organismo Público Descentralizado de la Secretaría de Salud del Estado de Morelos, dedicado a la operación de programas preventivos, así como a la atención médica y a la protección contra riesgos sanitarios.
+*XXXIII. Servicios de Salud de Morelos: Organismo Público Descentralizado de la Secretaría de Salud del Estado de Morelos, dedicado a la operación de programas preventivos, así como a la atención médica y a la protección contra riesgos sanitarios.*
 
-XXXIV.- Sistema de Información: Sistema de Información, Vigilancia y Evaluación en Salud Mental, centro de información técnico, permanente y estratégico de consulta, dependiente de los Servicios de Salud en Morelos.
+*XXXIV.- Sistema de Información: Sistema de Información, Vigilancia y Evaluación en Salud Mental, centro de información técnico, permanente y estratégico de consulta, dependiente de los Servicios de Salud en Morelos.*
 
-XXXV.- Tercer nivel de atención: atención hospitalaria y ambulatoria otorgada por las Unidades Médicas de Especialidades dependientes de los Servicios de Salud en Morelos.
+*XXXV.- Tercer nivel de atención: atención hospitalaria y ambulatoria otorgada por las Unidades Médicas de Especialidades dependientes de los Servicios de Salud en Morelos.*
 
-XXXVI.- Titular de la Secretaría: persona titular de la Secretaría de Salud del Estado de Morelos.
+*XXXVI.- Titular de la Secretaría: persona titular de la Secretaría de Salud del Estado de Morelos.*
 
-XXXVII.- Tratamiento: diseño, planeación, instrumentación y conducción de estrategias médicas, farmacológicas y psicológicas encaminadas a restaurar, mejorar o mantener la calidad de vida de la persona que presenta algún trastorno mental.
+*XXXVII.- Tratamiento: diseño, planeación, instrumentación y conducción de estrategias médicas, farmacológicas y psicológicas encaminadas a restaurar, mejorar o mantener la calidad de vida de la persona que presenta algún trastorno mental.*
 
-XXXVIII.- Tratamiento combinado: sistema terapéutico que integra los aspectos farmacológico y de reintegración psicosocial sobre el funcionamiento cognitivo, la psicopatología y la calidad de vida de pacientes con diagnóstico de trastorno mental.
+*XXXVIII.- Tratamiento combinado: sistema terapéutico que integra los aspectos farmacológico y de reintegración psicosocial sobre el funcionamiento cognitivo, la psicopatología y la calidad de vida de pacientes con diagnóstico de trastorno mental.*
 
-XXXIX.- Unidad de Atención Ambulatoria Inmediata.- Unidad médica integrada por terapeutas especializados en el tratamiento médico de emergencia y en la prestación de atención psiquiátrica, para pacientes que requieren atención inmediata no hospitalaria; y,
+*XXXIX.- Unidad de Atención Ambulatoria Inmediata.- Unidad médica integrada por terapeutas especializados en el tratamiento médico de emergencia y en la prestación de atención psiquiátrica, para pacientes que requieren atención inmediata no hospitalaria; y,*
 
-XL.- Unidad de hospitalización de corta estancia.- Unidad Médica integrada por terapeutas especializados en el tratamiento médico de emergencia y en la prestación de atención psiquiátrica para pacientes agudos que por el trastorno mental que presenten, requieran de hospitalización inmediata.
+*XL.- Unidad de hospitalización de corta estancia.- Unidad Médica integrada por terapeutas especializados en el tratamiento médico de emergencia y en la prestación de atención psiquiátrica para pacientes agudos que por el trastorno mental que presenten, requieran de hospitalización inmediata.*
 
 *OBSERVACIÓN GENERAL.- El ARTÍCULO PRIMERO dispositivo del Decreto No. 624, establece la adición de la fracción XVII, recorriéndose en su orden las subsecuentes; sin embargo, la adición correcta corresponde a la fracción XVIII. Sin que a la fecha exista fe de erratas al respecto.*
 
@@ -299,9 +300,9 @@ XL.- Unidad de hospitalización de corta estancia.- Unidad Médica integrada por
 
 *REFORMA VIGENTE.- Reformadas las fracciones XXXIII, XXXIV y XXXV por artículo único del Decreto No. 2139, publicado en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia 2015/04/23. Antes decían: XXXIII. Servicios de Salud en Morelos: Organismo Público Descentralizado de la Secretaría de Salud del Estado de Morelos, dedicado a la operación de programas preventivos, así como a la atención médica y a la protección contra riesgos sanitarios.*
 
-XXXIV.- Sistema de Información: Sistema de Información, Vigilancia y Evaluación en Salud Mental, centro de información técnico, permanente y estratégico de consulta, dependiente de los Servicios de Salud en Morelos.
+*XXXIV.- Sistema de Información: Sistema de Información, Vigilancia y Evaluación en Salud Mental, centro de información técnico, permanente y estratégico de consulta, dependiente de los Servicios de Salud en Morelos.*
 
-XXXV.- Tercer nivel de atención: atención hospitalaria y ambulatoria otorgada por las Unidades Médicas de Especialidades dependientes de los Servicios de Salud en Morelos.
+*XXXV.- Tercer nivel de atención: atención hospitalaria y ambulatoria otorgada por las Unidades Médicas de Especialidades dependientes de los Servicios de Salud en Morelos.*
 
 ### TÍTULO II · DE LOS PRINCIPIOS Y DERECHOS FUNDAMENTALES
 
@@ -349,19 +350,19 @@ q) Derechos y participación de las familias y los usuarios de salud mental.
 
 *REFORMA VIGENTE.- - Se reforman los incisos a), b), c), d), e), f), j) y p) por artículo único del Decreto No. 2972, publicado en el Periódico Oficial “Tierra y Libertad” No. 5637 de fecha 2018/09/26. Vigencia 2018/09/27. Antes decía: a) El respeto irrestricto a los derechos humanos de las personas con trastornos mentales.*
 
-b) La universalidad en el acceso de todas las personas con trastornos mentales en el Estado, en condiciones de igualdad efectiva y no discriminación, en los términos establecidos en esta Ley.
+*b) La universalidad en el acceso de todas las personas con trastornos mentales en el Estado, en condiciones de igualdad efectiva y no discriminación, en los términos establecidos en esta Ley.*
 
-c) La prevención de los trastornos mentales con carácter prioritario para el Sistema Estatal de Salud.
+*c) La prevención de los trastornos mentales con carácter prioritario para el Sistema Estatal de Salud.*
 
-d) El carácter público de las prestaciones que señala esta Ley.
+*d) El carácter público de las prestaciones que señala esta Ley.*
 
-e) La atención a las personas que padezcan trastornos mentales, en forma integral.
+*e) La atención a las personas que padezcan trastornos mentales, en forma integral.*
 
-f) La transversalidad de las políticas de atención a las personas con trastornos mentales.
+*f) La transversalidad de las políticas de atención a las personas con trastornos mentales.*
 
-j) Ingreso voluntario e involuntario;
+*j) Ingreso voluntario e involuntario;*
 
-p) Acreditación para los profesionales en salud mental;
+*p) Acreditación para los profesionales en salud mental;*
 
 ###### Artículo 9.
 
@@ -465,9 +466,9 @@ VIII.- Elaborar, difundir y llevar a cabo los programas de salud mental; así co
 
 *REFORMA VIGENTE.- Reformados el párrafo inicial y se adiciona una fracción para ser la VI recorriéndose en su orden las actuales VI y VII para ser VII y VIII, por artículo primero del Decreto No. 2147, publicado en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia 2015/04/23. Antes decían: Para la prevención y promoción de la salud mental, la Secretaría a través de los Servicios de Salud en Morelos deberá:*
 
-VI.- Participar en las acciones de atención psicológica a personas afectadas en situación de emergencia o desastre en el Estado de Morelos, y
+*VI.- Participar en las acciones de atención psicológica a personas afectadas en situación de emergencia o desastre en el Estado de Morelos, y*
 
-VII.- Elaborar, difundir y llevar a cabo los programas de salud mental; así como contribuir en su elaboración y aplicación cuando sea requerido por otras instancias de gobierno o instituciones, de acuerdo con la normatividad aplicable.
+*VII.- Elaborar, difundir y llevar a cabo los programas de salud mental; así como contribuir en su elaboración y aplicación cuando sea requerido por otras instancias de gobierno o instituciones, de acuerdo con la normatividad aplicable.*
 
 ###### Artículo 12.
 
@@ -509,43 +510,43 @@ XVII.- Las demás acciones que contribuyan a la promoción y fomento de la salud
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforman las fracciones V, XIV, XV y XVI, por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1578, publicado en el Periódico Oficial “Tierra y Libertad”, número 6611 Segunda Sección, de fecha 2026/10/07. Vigencia: 2026/10/08. Antes decía: Artículo \*12. …*
+*REFORMA VIGENTE.- Se reforman las fracciones V, XIV, XV y XVI, por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1578, publicado en el Periódico Oficial “Tierra y Libertad”, número 6611 Segunda Sección, de fecha 2026/10/07. Vigencia: 2026/10/08. Antes decía: Artículo 12. …*
 
-I.- a la IV.- …
+*I.- a la IV.- …*
 
-V.- Coordinar y supervisar la Red Estatal de Salud Mental.
+*V.- Coordinar y supervisar la Red Estatal de Salud Mental.*
 
-VI.- a la XIII.- …
+*VI.- a la XIII.- …*
 
-XIV.- Presentar un informe anual sobre las políticas públicas implementadas en materia de salud mental, así como el estado de avance en el cumplimiento del Programa de Salud Mental para el Estado de Morelos y los diversos programas generados, el cual deberán remitir al Consejo y al Congreso del Estado;
+*XIV.- Presentar un informe anual sobre las políticas públicas implementadas en materia de salud mental, así como el estado de avance en el cumplimiento del Programa de Salud Mental para el Estado de Morelos y los diversos programas generados, el cual deberán remitir al Consejo y al Congreso del Estado;*
 
-XV.- Crear, elaborar, implementar y aplicar mecanismos, protocolos, campañas y programas especializados para la prestación de servicios en materia de salud mental y atención psicológica a las personas afectadas por situaciones críticas, desastres naturales, emergencias, contingencias y por condiciones de aislamiento o distanciamiento social; procurando su promoción y difusión utilizando las tecnologías de la información y demás medios de difusión masiva, con el objeto de reducir los niveles de estrés, ansiedad, depresión y los diversos tipos de trastornos mentales o cualquier otra condición psicológica negativa que se origine como consecuencia de dichas situaciones críticas, desastres o emergencias, y
+*XV.- Crear, elaborar, implementar y aplicar mecanismos, protocolos, campañas y programas especializados para la prestación de servicios en materia de salud mental y atención psicológica a las personas afectadas por situaciones críticas, desastres naturales, emergencias, contingencias y por condiciones de aislamiento o distanciamiento social; procurando su promoción y difusión utilizando las tecnologías de la información y demás medios de difusión masiva, con el objeto de reducir los niveles de estrés, ansiedad, depresión y los diversos tipos de trastornos mentales o cualquier otra condición psicológica negativa que se origine como consecuencia de dichas situaciones críticas, desastres o emergencias, y*
 
-XVI.- llevar a cabo todas las acciones necesarias, a fin de implementar un programa para prevenir y atender los problemas de salud relacionados con la ludopatía, así como para realizar campañas permanentes de información en donde se destaquen las consecuencias graves de este problema y las formas en que los afectados pueden ser apoyados a través de este programa; y
+*XVI.- llevar a cabo todas las acciones necesarias, a fin de implementar un programa para prevenir y atender los problemas de salud relacionados con la ludopatía, así como para realizar campañas permanentes de información en donde se destaquen las consecuencias graves de este problema y las formas en que los afectados pueden ser apoyados a través de este programa; y*
 
-XVII.- …
+*XVII.- …*
 
-*REFORMA VIGENTE.- Se adiciona una fracción XVI, recorriéndose en su orden las subsecuentes, por ARTÍCULO SEGUNDO dispositivo del Decreto No. 624, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo \*12. …*
+*REFORMA VIGENTE.- Se adiciona una fracción XVI, recorriéndose en su orden las subsecuentes, por ARTÍCULO SEGUNDO dispositivo del Decreto No. 624, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo 12. …*
 
-I. a la XV. …
+*I. a la XV. …*
 
-XVI.- Las demás acciones que contribuyan a la promoción y fomento de la salud mental de la población.
+*XVI.- Las demás acciones que contribuyan a la promoción y fomento de la salud mental de la población.*
 
 *REFORMA VIGENTE.- - Se reforma la fracción VIII del artículo 12 del presente ordenamiento, por ARTÍCULO UNICO del Decreto No. 1967, publicado en el Periódico Oficial “Tierra y Libertad” número 6334, de fecha 2024/07/24. Vigencia: 2024/07/25. Antes decía: Artículo 12. …*
 
-I.- a la VII.- …
+*I.- a la VII.- …*
 
-VIII.- Instalar, administrar y operar la línea telefónica de Salud Mental y la página electrónica para brindar orientación y canalización, a los servicios de atención mental, en su caso;
+*VIII.- Instalar, administrar y operar la línea telefónica de Salud Mental y la página electrónica para brindar orientación y canalización, a los servicios de atención mental, en su caso;*
 
-IX.- a la XVI.- …
+*IX.- a la XVI.- …*
 
 *REFORMA VIGENTE.- Reformada la fracción XIV por artículo primero y adicionada la fracción XV recorriéndose la actual para ser XVI del Decreto No. 1160, publicado en el Periódico Oficial “Tierra y Libertad” No. 5954 de fecha 2021/06/16. Vigencia: 2021/06/17. Antes decía: XIV.- Presentar un informe anual sobre las políticas públicas implementadas en materia de salud mental, así como el estado de avance en el cumplimiento del Programa de Salud Mental para el Estado de Morelos y los diversos programas generados, el cual deberán remitir al Consejo y al Congreso del Estado; y*
 
 *REFORMA VIGENTE.- Reformados el párrafo inicial y las fracciones IX y XIII por artículo único del Decreto No. 2139, publicado en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia 2015/04/23. Antes decía: Corresponden a los Servicios de Salud en Morelos, en el ámbito de su competencia, sin menoscabo de las demás que se encuentren estipuladas en esta Ley y demás ordenamientos legales, las siguientes acciones:*
 
-IX.- Instalar, administrar y operar las unidades de atención ambulatoria inmediata y las unidades de hospitalización de corta estancia en los hospitales y centros de salud dependientes de los Servicios de Salud en Morelos, de manera progresiva de acuerdo a las disponibilidades presupuestales;
+*IX.- Instalar, administrar y operar las unidades de atención ambulatoria inmediata y las unidades de hospitalización de corta estancia en los hospitales y centros de salud dependientes de los Servicios de Salud en Morelos, de manera progresiva de acuerdo a las disponibilidades presupuestales;*
 
-XIII.- Coordinarse con la Secretaría del Trabajo y Productividad, a efecto de establecer acciones y convenios para que las personas con trastornos mentales, puedan ser incluidos como parte de la plantilla laboral de las empresas e instituciones de Gobierno, mismas que se especificarán en el Reglamento de la presente Ley;
+*XIII.- Coordinarse con la Secretaría del Trabajo y Productividad, a efecto de establecer acciones y convenios para que las personas con trastornos mentales, puedan ser incluidos como parte de la plantilla laboral de las empresas e instituciones de Gobierno, mismas que se especificarán en el Reglamento de la presente Ley;*
 
 ###### Artículo 12 Bis.
 
@@ -731,7 +732,7 @@ Asimismo, la secretaría, garantizará el derecho de las mujeres a recibir atenc
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por artículo ÚNICO del Decreto No. 1100, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo \*39.- Derivado de las trastornos mentales que presentan los diversos sectores de la sociedad y en virtud de que requieren cada uno de ellos atención especializada, los tipos de atención en salud mental que proporcione la secretaría buscarán dar prioridad a la niñez, adolescencia, juventud, mujeres en condiciones de embarazo y puerperio, menopausia, adultos mayores y personas que se encuentran en situación de calle, en casos de desastres, emergencias, contingencias, y en condiciones de aislamiento o distanciamiento social.*
+*REFORMA VIGENTE.- Reformado por artículo ÚNICO del Decreto No. 1100, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo 39.- Derivado de las trastornos mentales que presentan los diversos sectores de la sociedad y en virtud de que requieren cada uno de ellos atención especializada, los tipos de atención en salud mental que proporcione la secretaría buscarán dar prioridad a la niñez, adolescencia, juventud, mujeres en condiciones de embarazo y puerperio, menopausia, adultos mayores y personas que se encuentran en situación de calle, en casos de desastres, emergencias, contingencias, y en condiciones de aislamiento o distanciamiento social.*
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 1160, publicado en el Periódico Oficial “Tierra y Libertad” No. 5954 de fecha 2021/06/16. Vigencia: 2021/06/17. Antes decía: Derivado de las trastornos mentales que presentan los diversos sectores de la sociedad y en virtud de que requieren cada uno de ellos atención especializada, los tipos de atención en salud mental que proporcione la Secretaría buscarán dar prioridad a la niñez, adolescencia, juventud, mujeres en condiciones de embarazo y puerperio, menopausia, adultos mayores y personas que se encuentran en situación de calle, de emergencia o desastre.*
 
@@ -815,11 +816,11 @@ III.- El internamiento por orden de autoridad se lleva a cabo cuando lo solicita
 
 *REFORMA VIGENTE.- - Se reforman el primer párrafo, las fracciones I, II, III y se adiciona un segundo párrafo a la fracción II) por artículo único del Decreto No. 2972, publicado en el Periódico Oficial “Tierra y Libertad” No. 5637 de fecha 2018/09/26. Vigencia 2018/09/27. Antes decía: El ingreso de las personas usuarias a las unidades que prestan servicios de atención integral hospitalaria médico-psiquiátrica podrá ser voluntario, de emergencia o por orden de autoridad y se ajustará a los procedimientos siguientes:*
 
-I.- El ingreso voluntario requiere de la indicación del médico tratante y de la autorización de la persona usuaria, ambas por escrito, informando a sus familiares o a su representante legal;
+*I.- El ingreso voluntario requiere de la indicación del médico tratante y de la autorización de la persona usuaria, ambas por escrito, informando a sus familiares o a su representante legal;*
 
-II.- El ingreso de emergencia se presenta en el caso de personas con trastornos mentales severos que requieran atención urgente o representen un peligro grave o inmediato para sí mismos o para los demás. Requiere la indicación de un médico psiquiatra y la autorización de un familiar responsable, tutor o representante legal, ambas por escrito. En caso de extrema urgencia, la persona usuaria puede ingresar por indicación escrita del médico a cargo del servicio de admisión de la Unidad Hospitalaria. En cuanto las condiciones de la persona usuaria lo permitan, deberá ser informado de su situación de internamiento, para que en su caso, su condición cambie a la de ingreso voluntario, y
+*II.- El ingreso de emergencia se presenta en el caso de personas con trastornos mentales severos que requieran atención urgente o representen un peligro grave o inmediato para sí mismos o para los demás. Requiere la indicación de un médico psiquiatra y la autorización de un familiar responsable, tutor o representante legal, ambas por escrito. En caso de extrema urgencia, la persona usuaria puede ingresar por indicación escrita del médico a cargo del servicio de admisión de la Unidad Hospitalaria. En cuanto las condiciones de la persona usuaria lo permitan, deberá ser informado de su situación de internamiento, para que en su caso, su condición cambie a la de ingreso voluntario, y*
 
-III.- El ingreso por orden de autoridad se lleva a cabo cuando lo solicita la autoridad competente, siempre y cuando el paciente lo amerite de acuerdo con el examen médico psiquiátrico.
+*III.- El ingreso por orden de autoridad se lleva a cabo cuando lo solicita la autoridad competente, siempre y cuando el paciente lo amerite de acuerdo con el examen médico psiquiátrico.*
 
 ###### Artículo 48.
 
@@ -887,41 +888,41 @@ La persona titular de la Presidencia del Órgano Colegiado podrá invitar a las 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1578, publicado en el Periódico Oficial “Tierra y Libertad”, número 6611 Segunda Sección, de fecha 2026/10/07. Vigencia: 2026/10/08. Antes decía: Artículo \*52.- El Consejo Estatal de Salud Mental de Morelos, es un órgano de consulta, análisis y asesoría para el desarrollo de planes, programas y proyectos que en materia de salud mental aplique el Gobierno federal y estatal y será integrado por las y los titulares de las siguientes Secretarías de la Administración Pública del Estado:*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1578, publicado en el Periódico Oficial “Tierra y Libertad”, número 6611 Segunda Sección, de fecha 2026/10/07. Vigencia: 2026/10/08. Antes decía: Artículo 52.- El Consejo Estatal de Salud Mental de Morelos, es un órgano de consulta, análisis y asesoría para el desarrollo de planes, programas y proyectos que en materia de salud mental aplique el Gobierno federal y estatal y será integrado por las y los titulares de las siguientes Secretarías de la Administración Pública del Estado:*
 
-I.- Gobernador del Estado, quien lo Presidirá;
+*I.- Gobernador del Estado, quien lo Presidirá;*
 
-II.- Secretaría de Salud, que asumirá la vicepresidencia;
+*II.- Secretaría de Salud, que asumirá la vicepresidencia;*
 
-III.- Secretaría de Gobierno, representada por el Comisionado Estatal de Seguridad Pública;
+*III.- Secretaría de Gobierno, representada por el Comisionado Estatal de Seguridad Pública;*
 
-IV.- Secretaría de Desarrollo Social;
+*IV.- Secretaría de Desarrollo Social;*
 
-V.- Secretaría de Educación;
+*V.- Secretaría de Educación;*
 
-VI.- Secretaría de Finanzas y Planeación.
+*VI.- Secretaría de Finanzas y Planeación.*
 
-Las personas titulares asistirán a las reuniones del Consejo, los cuales podrán nombrar a un suplente quien deberá tener como cargo mínimo un nivel inmediato inferior al del titular.
+*Las personas titulares asistirán a las reuniones del Consejo, los cuales podrán nombrar a un suplente quien deberá tener como cargo mínimo un nivel inmediato inferior al del titular.*
 
-La Secretaría invitará a formar parte del Consejo de manera permanente, a un representante de la Secretaría de Salud del Gobierno Federal, del Instituto Nacional de Salud Pública, de la Universidad Autónoma del Estado de Morelos así como de Organizaciones Civiles que tengan amplia y reconocida experiencia en el tema.
+*La Secretaría invitará a formar parte del Consejo de manera permanente, a un representante de la Secretaría de Salud del Gobierno Federal, del Instituto Nacional de Salud Pública, de la Universidad Autónoma del Estado de Morelos así como de Organizaciones Civiles que tengan amplia y reconocida experiencia en el tema.*
 
-Los integrantes del Consejo tendrán derecho a voz y voto.
+*Los integrantes del Consejo tendrán derecho a voz y voto.*
 
-Serán invitados permanentes del Consejo las y los Diputados Presidentes de las Comisiones de Salud, Justicia y Derechos Humanos, Atención a Grupos Vulnerables y Personas con Discapacidad, Equidad de Género y Participación Ciudadana y Reforma Política, todas ellas del Congreso del Estado de Morelos.
+*Serán invitados permanentes del Consejo las y los Diputados Presidentes de las Comisiones de Salud, Justicia y Derechos Humanos, Atención a Grupos Vulnerables y Personas con Discapacidad, Equidad de Género y Participación Ciudadana y Reforma Política, todas ellas del Congreso del Estado de Morelos.*
 
-A las sesiones podrán asistir como invitados, personas expertas en materia de salud mental, de los sectores público, social y privado que el pleno del Consejo considere para emitir opiniones, aportar información, o apoyar acciones sobre el tema que se defina.
+*A las sesiones podrán asistir como invitados, personas expertas en materia de salud mental, de los sectores público, social y privado que el pleno del Consejo considere para emitir opiniones, aportar información, o apoyar acciones sobre el tema que se defina.*
 
-El Reglamento determinará los lineamientos de operación del Consejo.
+*El Reglamento determinará los lineamientos de operación del Consejo.*
 
-Los cargos en el Consejo serán honoríficos, con excepción del Secretario Técnico, quien dependerá de la Secretaría de Salud.
+*Los cargos en el Consejo serán honoríficos, con excepción del Secretario Técnico, quien dependerá de la Secretaría de Salud.*
 
 *REFORMA VIGENTE.- Reformadas las fracciones III, IV y Vi y el quinto párrafo por artículo Cuarto del Decreto No. 1310, publicado en el Periódico Oficial “Tierra y Libertad” No. 5172 de fecha 2014/03/26. Vigencia 2014/03/27. Antes decían: III.- Secretaría de Seguridad Pública;*
 
-IV.- Secretaría de Desarrollo Humano y Social,
+*IV.- Secretaría de Desarrollo Humano y Social,*
 
-VI.- Secretaría de Finanzas y Planeación.
+*VI.- Secretaría de Finanzas y Planeación.*
 
-Serán invitados permanentes del Consejo las y los Presidentes de las Comisiones de Salud, Justicia y Derechos Humanos, Atención a Grupos Vulnerables y Personas con Discapacidad, Equidad de Género y Participación Ciudadana del Congreso del Estado de Morelos.
+*Serán invitados permanentes del Consejo las y los Presidentes de las Comisiones de Salud, Justicia y Derechos Humanos, Atención a Grupos Vulnerables y Personas con Discapacidad, Equidad de Género y Participación Ciudadana del Congreso del Estado de Morelos.*
 
 ###### Artículo 53.
 
@@ -929,7 +930,7 @@ El Órgano Colegiado se integrará con una Secretaría Técnica, cuyas facultade
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1578, publicado en el Periódico Oficial “Tierra y Libertad”, número 6611 Segunda Sección, de fecha 2026/10/07. Vigencia: 2026/10/08. Antes decía: Artículo \*53.- El Consejo contará con una Secretaría Técnica, cuyas facultades así como las del Presidente y demás integrantes, se establecerán en el Reglamento Interno que emita el propio Consejo.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1578, publicado en el Periódico Oficial “Tierra y Libertad”, número 6611 Segunda Sección, de fecha 2026/10/07. Vigencia: 2026/10/08. Antes decía: Artículo 53.- El Consejo contará con una Secretaría Técnica, cuyas facultades así como las del Presidente y demás integrantes, se establecerán en el Reglamento Interno que emita el propio Consejo.*
 
 *REFORMA VIGENTE.- Reformado por artículo cuarto del Decreto No. 2146, publicado en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia 2015/04/23. Antes decía: El Consejo, contará con una Secretaría Técnica, cuyas facultades, así como las del Presidente y demás integrantes, se establecerán en el Reglamento Interno que para tal efecto se expida*
 
@@ -983,27 +984,27 @@ V.- Atender los asuntos que correspondan e implementar las instrucciones que emi
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1578, publicado en el Periódico Oficial “Tierra y Libertad”, número 6611 Segunda Sección, de fecha 2026/10/07. Vigencia: 2026/10/08. Antes decía: Artículo \*54.- El Consejo tendrá las siguientes funciones:*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1578, publicado en el Periódico Oficial “Tierra y Libertad”, número 6611 Segunda Sección, de fecha 2026/10/07. Vigencia: 2026/10/08. Antes decía: Artículo 54.- El Consejo tendrá las siguientes funciones:*
 
-I.- Diseñar y evaluar políticas de prevención y atención integral en materia de promoción a la salud mental, educación para la salud mental, atención integral médico-psiquiátrica, rehabilitación integral y participación ciudadana;
+*I.- Diseñar y evaluar políticas de prevención y atención integral en materia de promoción a la salud mental, educación para la salud mental, atención integral médico-psiquiátrica, rehabilitación integral y participación ciudadana;*
 
-II.- Solicitar a la Secretaría el informe a que se refiere el artículo 12, fracción XIV de la presente Ley, para realizar su análisis y observaciones;
+*II.- Solicitar a la Secretaría el informe a que se refiere el artículo 12, fracción XIV de la presente Ley, para realizar su análisis y observaciones;*
 
-III.- Solicitar en cualquier momento datos relativos a la erogación de los recursos asignados en materia de salud mental y, en su caso, podrá proponer estrategias para optimizar su ejecución, conforme a la realidad social;
+*III.- Solicitar en cualquier momento datos relativos a la erogación de los recursos asignados en materia de salud mental y, en su caso, podrá proponer estrategias para optimizar su ejecución, conforme a la realidad social;*
 
-IV.- Solicitar información relativa a la gestión llevada a cabo por el Fideicomiso en Salud Mental;
+*IV.- Solicitar información relativa a la gestión llevada a cabo por el Fideicomiso en Salud Mental;*
 
-V.- Suscribir convenios, acuerdos o cualquier instrumento jurídico de coordinación con los Estados y Municipios del Centro y Sur del país a efecto de mejorar la atención en materia de salud mental;
+*V.- Suscribir convenios, acuerdos o cualquier instrumento jurídico de coordinación con los Estados y Municipios del Centro y Sur del país a efecto de mejorar la atención en materia de salud mental;*
 
-VI.- Analizar y asesorar los planes y proyectos de las acciones para la atención de la salud mental en el Estado de Morelos, así como la participación ciudadana;
+*VI.- Analizar y asesorar los planes y proyectos de las acciones para la atención de la salud mental en el Estado de Morelos, así como la participación ciudadana;*
 
-VII.- Funcionar como un organismo de consulta permanente de planes, proyectos y programas encaminados hacia la atención integral de la salud mental;
+*VII.- Funcionar como un organismo de consulta permanente de planes, proyectos y programas encaminados hacia la atención integral de la salud mental;*
 
-VIII.- Desempeñarse como un organismo de vinculación entre los sectores público, social y privado, en materia de salud mental, para la implementación de estrategias que beneficien a la población;
+*VIII.- Desempeñarse como un organismo de vinculación entre los sectores público, social y privado, en materia de salud mental, para la implementación de estrategias que beneficien a la población;*
 
-IX.- La realización y vigilancia de programas específicos de prevención, atención, apoyo y seguimiento, dirigidos tanto para el personal del sector salud público o privado, como para la población en general, con el fin de evitar problemas de salud mental derivados de su participación en situaciones críticas tales como, emergencias, desastres naturales, emergencias sanitarias o contingencias y por condiciones de aislamiento o distanciamiento social, y
+*IX.- La realización y vigilancia de programas específicos de prevención, atención, apoyo y seguimiento, dirigidos tanto para el personal del sector salud público o privado, como para la población en general, con el fin de evitar problemas de salud mental derivados de su participación en situaciones críticas tales como, emergencias, desastres naturales, emergencias sanitarias o contingencias y por condiciones de aislamiento o distanciamiento social, y*
 
-X.- Las demás que le reconozca la presente ley y demás disposiciones normativas aplicables.
+*X.- Las demás que le reconozca la presente ley y demás disposiciones normativas aplicables.*
 
 *REFORMA VIGENTE.- Adicionada la fracción IX, recorriéndose la actual para ser la X, por artículo segundo del Decreto No. 1160, publicado en el Periódico Oficial “Tierra y Libertad” No. 5954 de fecha 2021/06/16. Vigencia: 2021/06/17. Antes decía: VIII.- Desempeñarse como un organismo de vinculación entre los sectores público, social y privado, en materia de salud mental, para la implementación de estrategias que beneficien a la población, y*
 
@@ -1057,11 +1058,11 @@ c) Tercer nivel de atención: atención hospitalaria y ambulatoria otorgada por 
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 2139, publicado en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia 2015/04/23. Antes decía: La Red de Salud estará integrada por los siguientes niveles de atención:*
 
-a) Primer nivel de atención: atención otorgada por los Servicios de Salud en Morelos, el Sistema para el Desarrollo Integral de la Familia del Gobierno del Estado de Morelos, los Sistemas Municipales para el Desarrollo Integral de los Municipios, las Unidades Especializadas en Salud Mental (UNEMES-CISAME) y cualquier otra institución de Gobierno, que preste algún servicio de salud a la población en general; mismos que deben estar actualizados en temas neuropsiquiatricos;
+*a) Primer nivel de atención: atención otorgada por los Servicios de Salud en Morelos, el Sistema para el Desarrollo Integral de la Familia del Gobierno del Estado de Morelos, los Sistemas Municipales para el Desarrollo Integral de los Municipios, las Unidades Especializadas en Salud Mental (UNEMES-CISAME) y cualquier otra institución de Gobierno, que preste algún servicio de salud a la población en general; mismos que deben estar actualizados en temas neuropsiquiatricos;*
 
-b) Segundo nivel de atención: atención hospitalaria y ambulatoria otorgada por las unidades médicas dependientes de de los Servicios de Salud en Morelos.
+*b) Segundo nivel de atención: atención hospitalaria y ambulatoria otorgada por las unidades médicas dependientes de de los Servicios de Salud en Morelos.*
 
-c) Tercer nivel de atención: atención hospitalaria y ambulatoria otorgada por las Unidades Médicas de Especialidades dependientes de los Servicios de Salud en Morelos.
+*c) Tercer nivel de atención: atención hospitalaria y ambulatoria otorgada por las Unidades Médicas de Especialidades dependientes de los Servicios de Salud en Morelos.*
 
 ###### Artículo 58.
 
@@ -1083,7 +1084,7 @@ La inversión pública en materia de salud mental constituye una acción de inte
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por artículo ÚNICO del Decreto No. 914, publicado en el Periódico Oficial “Tierra y Libertad” No. 6194 de fecha 2023/05/10. Antes decía: Artículo \*60.- Derogado.*
+*REFORMA VIGENTE.- Reformado por artículo ÚNICO del Decreto No. 914, publicado en el Periódico Oficial “Tierra y Libertad” No. 6194 de fecha 2023/05/10. Antes decía: Artículo 60.- Derogado.*
 
 *REFORMA SIN VIGENCIA.- Derogado por disposición transitoria séptima del DECRETO NÚMERO MIL TRESCIENTOS SETENTA Y UNO.- Por el que se aprueba el Presupuesto de Egresos del Gobierno del Estado de Morelos para el Ejercicio Fiscal del 1 de enero al 31 de diciembre de 2017, publicada en el Periódico Oficial “Tierra y Libertad” No. 5458 de fecha 2016/12/22. Antes decía: La inversión en materia de salud mental constituye una acción de interés social, por ello resulta indispensable el financiamiento de las acciones y fines a que se refiere la presente Ley.*
 
@@ -1093,7 +1094,7 @@ El titular del Poder Ejecutivo al remitir al congreso local la Iniciativa de dec
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por artículo ÚNICO del Decreto No. 914, publicado en el Periódico Oficial “Tierra y Libertad” No. 6194 de fecha 2023/05/10. Antes decía: Artículo \*61.- Derogado.*
+*REFORMA VIGENTE.- Reformado por artículo ÚNICO del Decreto No. 914, publicado en el Periódico Oficial “Tierra y Libertad” No. 6194 de fecha 2023/05/10. Antes decía: Artículo 61.- Derogado.*
 
 *REFORMA SIN VIGENCIA.- Derogado por disposición transitoria séptima del DECRETO NÚMERO MIL TRESCIENTOS SETENTA Y UNO.- Por el que se aprueba el Presupuesto de Egresos del Gobierno del Estado de Morelos para el Ejercicio Fiscal del 1 de enero al 31 de diciembre de 2017, publicada en el Periódico Oficial “Tierra y Libertad” No. 5458 de fecha 2016/12/22. Antes decía: El Titular del Poder Ejecutivo al remitir al Congreso Local la Iniciativa de Decreto por el que se apruebe el Presupuesto de Egresos del Estado para el ejercicio fiscal que corresponda, deberá considerar dentro del rubro asignado a la Secretaría de Salud, los recursos suficientes para la operación, organización, planeación, supervisión y evaluación de los servicios en materia de salud mental.*
 
@@ -1103,11 +1104,11 @@ La Secretaría deberá considerar, en la erogación del recurso asignado, los pr
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por artículo ÚNICO del Decreto No. 914, publicado en el Periódico Oficial “Tierra y Libertad” No. 6194 de fecha 2023/05/10. Antes decía: Artículo \*62.- Derogado.*
+*REFORMA VIGENTE.- Reformado por artículo ÚNICO del Decreto No. 914, publicado en el Periódico Oficial “Tierra y Libertad” No. 6194 de fecha 2023/05/10. Antes decía: Artículo 62.- Derogado.*
 
 *REFORMA SIN VIGENCIA.- Derogado por disposición transitoria séptima del DECRETO NÚMERO MIL TRESCIENTOS SETENTA Y UNO.- Por el que se aprueba el Presupuesto de Egresos del Gobierno del Estado de Morelos para el Ejercicio Fiscal del 1 de enero al 31 de diciembre de 2017, publicada en el Periódico Oficial “Tierra y Libertad” No. 5458 de fecha 2016/12/22. Antes decía:*
 
-La Secretaría deberá considerar en la erogación del recurso asignado, medidas a mediano y largo plazo para la creación de Unidades Especializadas en Salud Mental, Unidades de Atención Ambulatoria Inmediata y Unidades de hospitalización de corta estancia, a efecto de cubrir la totalidad de las personas que habitan en el Estado de Morelos.
+*La Secretaría deberá considerar en la erogación del recurso asignado, medidas a mediano y largo plazo para la creación de Unidades Especializadas en Salud Mental, Unidades de Atención Ambulatoria Inmediata y Unidades de hospitalización de corta estancia, a efecto de cubrir la totalidad de las personas que habitan en el Estado de Morelos.*
 
 #### CAPÍTULO II · DEL FIDEICOMISO PÚBLICO DE SALUD MENTAL
 
@@ -1119,7 +1120,7 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria séptima del DECRETO NÚMERO MIL TRESCIENTOS SETENTA Y UNO.- Por el que se aprueba el Presupuesto de Egresos del Gobierno del Estado de Morelos para el Ejercicio Fiscal del 1 de enero al 31 de diciembre de 2017, publicada en el Periódico Oficial “Tierra y Libertad” No. 5458 de fecha 2016/12/22. Antes decía: Se autoriza la creación de un fideicomiso público de administración e inversión que será un instrumento de financiamiento para el cumplimiento de los fines contenidos en la presente ley, y adicionalmente tendrá por objeto apoyar acciones sobre programas, estudios y proyectos para el desarrollo de infraestructura en salud mental en beneficio de las personas y familiares que padecen una enfermedad mental.*
 
-El fideicomiso que se crea por virtud de la presente ley no mantendrá estructura administrativa.
+*El fideicomiso que se crea por virtud de la presente ley no mantendrá estructura administrativa.*
 
 ###### Artículo 64.
 
@@ -1129,15 +1130,15 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria séptima del DECRETO NÚMERO MIL TRESCIENTOS SETENTA Y UNO.- Por el que se aprueba el Presupuesto de Egresos del Gobierno del Estado de Morelos para el Ejercicio Fiscal del 1 de enero al 31 de diciembre de 2017, publicada en el Periódico Oficial “Tierra y Libertad” No. 5458 de fecha 2016/12/22. Antes decía: El fideicomiso público cuya creación se autoriza a través de este ordenamiento, tendrá la estructura básica siguiente:*
 
-I.- Fideicomitente.- El Gobierno del Estado de Morelos, a través de la persona titular de la Secretaría de Hacienda
+*I.- Fideicomitente.- El Gobierno del Estado de Morelos, a través de la persona titular de la Secretaría de Hacienda*
 
-II.- Fiduciaria.- La institución del sistema financiero mexicano que le ofrezca al Gobierno del Estado de Morelos, las mejores condiciones del mercado.
+*II.- Fiduciaria.- La institución del sistema financiero mexicano que le ofrezca al Gobierno del Estado de Morelos, las mejores condiciones del mercado.*
 
-III.- Fideicomisarios: Se señalan en el orden de prelación siguiente:
+*III.- Fideicomisarios: Se señalan en el orden de prelación siguiente:*
 
-a).- En Primer Lugar.- Serán los pacientes de trastornos mentales y sus familiares, que sean atendidos con los recursos humanos materiales y financieros, que se constituyan por virtud de la entrada en vigor de la presente ley.
+*a).- En Primer Lugar.- Serán los pacientes de trastornos mentales y sus familiares, que sean atendidos con los recursos humanos materiales y financieros, que se constituyan por virtud de la entrada en vigor de la presente ley.*
 
-b).- En Segundo Lugar.- Lo será el propio fideicomitente, o sea, el Gobierno del Estado de Morelos.
+*b).- En Segundo Lugar.- Lo será el propio fideicomitente, o sea, el Gobierno del Estado de Morelos.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo único del Decreto No. 2139, publicado en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia 2015/04/23. Antes decía: I.- Fideicomitente.- El Gobierno del Estado de Morelos, a través del Secretario de Finanzas y Planeación.*
 
@@ -1149,7 +1150,7 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria séptima del DECRETO NÚMERO MIL TRESCIENTOS SETENTA Y UNO.- Por el que se aprueba el Presupuesto de Egresos del Gobierno del Estado de Morelos para el Ejercicio Fiscal del 1 de enero al 31 de diciembre de 2017, publicada en el Periódico Oficial “Tierra y Libertad” No. 5458 de fecha 2016/12/22. Antes decía:*
 
-El patrimonio del Fideicomiso se constituirá con las aportaciones que autorice el Congreso Local, a través del Presupuesto de Egresos del Gobierno del Estado de Morelos, para el ejercicio fiscal que corresponda, así como con los recursos que obtenga tanto de instituciones públicas como privadas.
+*El patrimonio del Fideicomiso se constituirá con las aportaciones que autorice el Congreso Local, a través del Presupuesto de Egresos del Gobierno del Estado de Morelos, para el ejercicio fiscal que corresponda, así como con los recursos que obtenga tanto de instituciones públicas como privadas.*
 
 ###### Artículo 66.
 
@@ -1159,11 +1160,11 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por disposición transitoria séptima del DECRETO NÚMERO MIL TRESCIENTOS SETENTA Y UNO.- Por el que se aprueba el Presupuesto de Egresos del Gobierno del Estado de Morelos para el Ejercicio Fiscal del 1 de enero al 31 de diciembre de 2017, publicada en el Periódico Oficial “Tierra y Libertad” No. 5458 de fecha 2016/12/22. Antes decía: El fideicomiso contará con un Comité Técnico en cuya integración estará incluida la persona titular de la Secretaría Hacienda, quien lo presidirá, la persona titular de la Secretaría de Salud, la persona titular de la Secretaría de la Contraloría y los demás miembros que se establezcan en el contrato de fideicomiso que al efecto se celebre.*
 
-Las facultades del Comité Técnico, se determinarán de manera específica en el instrumento legal a que se refiere el párrafo anterior, y estarán circunscritas al cumplimiento de los objetivos a que se refiere el artículo 63 de la presente Ley.
+*Las facultades del Comité Técnico, se determinarán de manera específica en el instrumento legal a que se refiere el párrafo anterior, y estarán circunscritas al cumplimiento de los objetivos a que se refiere el artículo 63 de la presente Ley.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo ÚNICO del Decreto No. 1819, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 de fecha 2014/12/10. Vigencia 2014/12/11. Antes decía: El fideicomiso contará con un Comité Técnico en cuya integración estará incluido el Secretario de Finanzas y Planeación, quien lo presidirá, el Secretario de Salud, el Secretario de la Contraloría y los demás miembros que se establezcan en el contrato de fideicomiso que al efecto se celebre.*
 
-Las facultades del Comité Técnico se determinarán de manera específica en el instrumento legal a que se refiere el párrafo anterior, y estarán circunscritas al cumplimiento de los objetivos a que se refiere el artículo 76 de la presente Ley.
+*Las facultades del Comité Técnico se determinarán de manera específica en el instrumento legal a que se refiere el párrafo anterior, y estarán circunscritas al cumplimiento de los objetivos a que se refiere el artículo 76 de la presente Ley.*
 
 ### TÍTULO VII · DE LAS SANCIONES Y EL RECURSO DE INCONFORMIDAD
 

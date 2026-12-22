@@ -8,7 +8,7 @@ articles: 20
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20EXPROPIACION.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '1960-03-24'
 ---
@@ -144,8 +144,6 @@ Por tanto mando se imprima, publique, circule y comuníquese a quiénes correspo
 Dado en el Palacio del Poder Ejecutivo del Estado de Durango, a los veintiocho días del mes de julio de mil novecientos cuarenta y uno.- ELPIDIO G. VELÁZQUEZ.- El Secretario, Lic. JESUS DORADOR IBARRA.- Rúbricas.
 
 DECRETO 178. 41 LEGISLATURA. PERIÓDICO OFICIAL 10. FECHA 1941/08/03.
-
-\--------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 77. PERIÓDICO OFICIAL 24. FECHA 1960/03/24.
 

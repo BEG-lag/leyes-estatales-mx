@@ -4,12 +4,14 @@ slug: sinaloa_ley_de_justicia_administrativa
 kind: ley
 jurisdiction: Sinaloa
 last_reform: '2021-09-27'
-articles: 164
+articles: 165
 source: https://gaceta.congresosinaloa.gob.mx:3001/pdfs/leyes/Leyword_48.doc
 publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-09-27'
+audit_note: 'El documento oficial no trae escrito el número del artículo 3: se dedujo por el orden.'
 ---
 
 # Ley de Justicia Administrativa
@@ -24,7 +26,9 @@ La presente Ley tiene por objeto regular la impartición de la justicia administ
 
 Derogado. (Por Dec. 831, publicado en el P.O. No. 121 de 01 de octubre del 2018).
 
-*ARTÍCULO Derogado. (Por Dec. 831, publicado en el P.O. No. 121 de 01 de octubre del 2018).*
+###### ARTÍCULO 3.
+
+Derogado. (Por Dec. 831, publicado en el P.O. No. 121 de 01 de octubre del 2018).
 
 ###### ARTÍCULO 3o BIS.
 
@@ -1564,7 +1568,7 @@ EL SECRETARIO GENERAL DE GOBIERNO
 
 Dr. Francisco C. Frías Castro
 
-TRANSITORIOS DE LAS REFORMAS:
+**TRANSITORIOS DE LAS REFORMAS:**
 
 (De la Reforma según Decreto No. 480, publicado en el P. O. No. 155 de 26 de diciembre de 1994).
 
@@ -1621,8 +1625,6 @@ El Tribunal diseñará un Sistema de Justicia en Línea que garantice seguridad,
 ARTÍCULO NOVENO. Para la promoción, substanciación y resolución del Juicio de lo Contencioso Administrativo del Estado a través del Sistema de Justicia en Línea, prevalecerán las disposiciones contenidas en EL CAPÍTULO ÚNICO, DEL TÍTULO SÉPTIMO de esta Ley respecto de otras que se contrapongan a lo establecido en dicho capítulo.
 
 ARTÍCULO DÉCIMO. Los recursos necesarios para la implementación y cumplimiento de lo dispuesto en el presente Decreto provendrán de recursos autorizados en el presupuesto del Tribunal de lo Contencioso Administrativo del Estado de Sinaloa para el presente ejercicio y los subsecuentes.
-
-\- - - - - - - - - - - - - -
 
 REFORMAS Y ADICIONES:
 

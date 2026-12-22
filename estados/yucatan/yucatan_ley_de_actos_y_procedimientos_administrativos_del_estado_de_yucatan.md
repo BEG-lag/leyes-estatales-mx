@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-05-25'
 ---
 
 # Ley de Actos y Procedimientos Administrativos del Estado de Yucatán
@@ -1502,7 +1503,7 @@ Artículo tercero: se reforma el párrafo primero del artículo 40 de la Ley del
 
 Artículo cuarto: Se derogan las fracciones I y II y se reforma la fracción IV, todas del artículo 66 de la Ley General de Hacienda del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero. Entrada en vigor
 
@@ -1544,7 +1545,7 @@ Artículo segundo. Se reforma el artículo 10 de la Ley de Actos y Procedimiento
 
 Artículo tercero. Se reforman el inciso d) de la fracción II del artículo 7, el artículo 12; las fracciones I, II, III, IV, el párrafo segundo, la fracción VIII del artículo 29 y se adiciona un último párrafo al artículo 14; la denominación del Capítulo V; los artículos 23, 24, 25, 26, 27, 28, 40, 65, el párrafo primero del artículo 68 y se reforman los artículos 69, 70, 71, 72, 73 y 74 y se adiciona el artículo 75, todos de la Ley de lo Contencioso Administrativo del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Primero. Entrada en vigor
 

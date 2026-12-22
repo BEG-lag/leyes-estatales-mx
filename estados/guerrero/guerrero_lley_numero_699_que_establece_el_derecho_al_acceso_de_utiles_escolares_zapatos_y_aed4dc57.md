@@ -1,5 +1,5 @@
 ---
-title: Lley Número 699 que Establece el Derecho al Acceso de Útiles Escolares, Zapatos y Uniformes Gratuitos, para las Niñas y los Niños de los Niveles de Preescolar, Primaria y Secundaria del Estado de Guerrero
+title: Ley Número 699 que Establece el Derecho al Acceso de Útiles Escolares, Zapatos y Uniformes Gratuitos, para las Niñas y los Niños de los Niveles de Preescolar, Primaria y Secundaria del Estado de Guerrero
 slug: guerrero_lley_numero_699_que_establece_el_derecho_al_acceso_de_utiles_escolares_zapatos_y_aed4dc57
 kind: ley
 jurisdiction: Guerrero
@@ -12,7 +12,7 @@ audit: publicado
 audit_date: '2026-12-19'
 ---
 
-# Lley Número 699 que Establece el Derecho al Acceso de Útiles Escolares, Zapatos y Uniformes Gratuitos, para las Niñas y los Niños de los Niveles de Preescolar, Primaria y Secundaria del Estado de Guerrero
+# Ley Número 699 que Establece el Derecho al Acceso de Útiles Escolares, Zapatos y Uniformes Gratuitos, para las Niñas y los Niños de los Niveles de Preescolar, Primaria y Secundaria del Estado de Guerrero
 
 #### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 

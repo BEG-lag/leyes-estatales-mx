@@ -3,7 +3,6 @@ title: Ley que Regula el Servicio de Limpia Pública en los Municipios del Estad
 slug: veracruz_ley_que_regula_el_servicio_de_limpia_publica_en_los_municipios_del_estado_de_veracruz_de_i
 kind: ley
 jurisdiction: Veracruz
-last_reform: '2016-11-09'
 articles: 58
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/LLIMPIAPUBLICA2016.pdf
 publisher: H. Congreso del Estado de Veracruz
@@ -531,6 +530,6 @@ Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la
 
 Residencia del Poder Ejecutivo Estatal, a los siete días del mes de noviembre del año dos mil dieciséis.
 
-A t e n t a m e n t e Dr. Flavino Ríos Alvarado Gobernador del Estado Rúbrica.
+Atentamente Dr. Flavino Ríos Alvarado Gobernador del Estado Rúbrica.
 
 folio 1387

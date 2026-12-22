@@ -1304,7 +1304,7 @@ Y para que llegue al conocimiento de todos y se le dé el debido cumplimiento, m
 
 Dado en el Despacho del Poder Ejecutivo del Estado, a primero de agosto del año dos mil dieciséis. Gobernador del Estado de Zacatecas.- LIC. MIGUEL ALEJANDRO ALONSO REYES Y SECRETARIO GENERAL DE GOBIERNO.- LIC. JAIME SANTOYO CASTRO. Rúbricas
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO DE REFORMAS AL PRESENTE ORDENAMIENTO
+**ARTÍCULOS TRANSITORIOS DEL DECRETO DE REFORMAS AL PRESENTE ORDENAMIENTO**
 
 PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (24 DE AGOSTO DE 2016). PUBLICACIÓN ORIGINAL.
 

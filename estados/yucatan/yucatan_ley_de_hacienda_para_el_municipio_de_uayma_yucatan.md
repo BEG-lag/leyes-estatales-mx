@@ -4,12 +4,14 @@ slug: yucatan_ley_de_hacienda_para_el_municipio_de_uayma_yucatan
 kind: ley
 jurisdiction: Yucatán
 last_reform: '2024-12-30'
-articles: 163
+articles: 164
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/de6cf5_LEY%20DE%20HACIENDA%20UAYMA%20(%C3%BAltima%20ref%2030-12-24).docx
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-12-30'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial. El congreso publica otra Ley de Hacienda del Municipio de Uayma, del 31-12-2025: confirma cuál rige.'
 ---
 
 # Ley de Hacienda para el Municipio de Uayma, Yucatan
@@ -1902,7 +1904,9 @@ IX. Bodegas industriales, bancos de materiales, granjas de cualquier tipo. | 100
 
 *Artículo adicionado D.O. 22-06-2022*
 
-ARTÍCULO 111 -Ñ.- Por el otorgamiento de la revalidación anual de licencias para el funcionamiento de los establecimientos referidos en el artículo anterior, se pagarán derechos conforme a las siguientes tarifas:
+###### ARTÍCULO 111 -Ñ.
+
+Por el otorgamiento de la revalidación anual de licencias para el funcionamiento de los establecimientos referidos en el artículo anterior, se pagarán derechos conforme a las siguientes tarifas:
 
 I. Billares; bisuterías; boneterías; cocinas económicas; dulcerías; establecimientos de venta de hamburguesas; expendios de alimentos balanceados; expendios de pollos asados; expendios de refrescos naturales; fondas; gimnasios; invernaderos; lavanderías; loncherías; misceláneas; peleterías; puestos de venta de revistas, periódicos, casetas, discos compactos de cualquier formato; relojerías; sastrerías; subagencias de refrescos; talabartería; talleres de reparación de aparatos electrónicos; talleres de reparación de bicicletas; talleres de reparación de motos; talleres de torno general; taquerías; tendejones; tiendas de novedades, juguetes y regalos; tiendas de plásticos; y zapaterías | 2.50 UMA
 
@@ -2330,7 +2334,7 @@ ARTÍCULO ÚNICO.- Este decreto entrará en vigor el día primero de enero del a
 
 DADO EN LA SEDE DEL RECINTO DEL PODER LEGISLATIVO EN LA CIUDAD DE MÉRIDA, YUCATÁN, ESTADOS UNIDOS MEXICANOS A LOS OCHO DÍAS DEL MES DE DICIEMBRE DEL AÑO DOS MIL QUINCE.- PRESIDENTE DIPUTADO ANTONIO HOMÁ SERRANO.- SECRETARIA DIPUTADA MARÍA ESTER ALONZO MORALES.- SECRETARIO DIPUTADO RAFAEL GERARDO MONTALVO MATA. RÚBRICA.
 
-D E C R E T O 429
+DECRETO 429
 
 Publicado en el Diario Oficial del Estado el 28 de Diciembre de 2016
 
@@ -2440,7 +2444,7 @@ ARTÍCULO DÉCIMO SEXTO.- Se reforma la tabla relativa a predios rústicos conte
 
 ARTÍCULO DÉCIMO SÉPTIMO.- Se reforman la denominación de la Sección Segunda, Capitulo Segundo, Título Segundo y el artículo 74, ambos de la Ley de Hacienda del Municipio de Yaxcabá, Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo Primero.- Este decreto entrará en vigor el día siguiente de su publicación, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -2488,7 +2492,7 @@ ARTÍCULO SÉPTIMO.- Se adiciona un párrafo segundo al Artículo 67; se reforma
 
 ARTÍCULO OCTAVO.- Se reforma los artículos 7 en su párrafo segundo, 40 en su fracción IX, y 46; y adiciona el artículo 37 Bis, todos de la Ley de Hacienda del Municipio de Yobaín Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo Primero.- Este Decreto, entrará en vigor el primero de enero del año 2025, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 

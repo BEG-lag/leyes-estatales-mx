@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2005-08-05'
 ---
 
 # Ley que Establece las Bases Normativas a que se Sujetarán los Reglamentos en Materia de Faltas de Policía que Expidan los Ayuntamientos del Estado de Veracruz - Llave
@@ -146,7 +147,7 @@ El Ayuntamiento, por conducto de la Comisión de Policía y Prevención Social s
 
 Los Ediles, los Oficiales Calificadores y los Agentes Municipales, que ejerzan esta función rendirán un informe semestral de labores y llevarán un índice y estadística de las faltas de policía ocurridas en su jurisdicción, incidencia y frecuencia de hechos que influyen en su realización, para que el Ayuntamiento adopte las medidas preventivas necesarias.
 
-#### CAPITULO V · P R O C E D I M I E N T O S
+#### CAPITULO V · PROCEDIMIENTOS
 
 ###### ARTICULO 23.
 

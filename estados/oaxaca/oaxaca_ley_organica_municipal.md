@@ -15,6 +15,7 @@ audit_date: '2026-12-19'
 congress_source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_Organica_Municipal_(Ref_dto_1689_aprob_LXVI_Legis_8_septiembre_2026_PO_42_IX_secc_17_octubre_2026).pdf
 updated_articles:
 - ARTÍCULO 43
+audit_note: 'El congreso aprobó el 24-11-2026 y el 01-12-2026 los decretos 1750, 1751 y 1773, que cambian los artículos 43 y 190. No se pudo confirmar si ya se publicó: revisa el periódico oficial.'
 ---
 
 # Ley Orgánica Municipal del Estado de Oaxaca

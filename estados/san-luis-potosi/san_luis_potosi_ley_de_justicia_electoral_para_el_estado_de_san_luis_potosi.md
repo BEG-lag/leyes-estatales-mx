@@ -4,15 +4,13 @@ slug: san_luis_potosi_ley_de_justicia_electoral_para_el_estado_de_san_luis_potos
 kind: ley
 jurisdiction: San Luis Potosí
 last_reform: '2026-06-29'
-articles: 78
+articles: 81
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/07/Ley%20de%20Justicia%20Electoral%20para%20el%20Estado%20%28al%2029%20de%20junio%20de%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 2
-  duplicated: 0
+congress_last_reform: '2026-06-29'
 ---
 
 # Ley de Justicia Electoral para el Estado de san Luis Potosi
@@ -53,7 +51,7 @@ VI. Ley: la presente Ley de Justicia Electoral para el Estado de San Luis Potos�
 
 *REFORMADA EN EL P.O DEL 22 DICIEMBRE DE 2024*
 
-VII. Las personas juzgadoras del Poder Judicial del Estado: las personas Magistradas del Supremo Tribunal de Justicia, las personas magistradas del Tribunal de Disciplina Judicial, y las personas juzgadoras de Primera Instancia del Poder Judicial del Estado de San Luis Potosí;
+VII. Las personas juzgadoras del Poder Judicial del Estado: las personas Magistradas del Supremo Tribunal de Justicia, las personas magistradas del Tribunal de Disciplina Judicial, y las personas juzgadoras de Primera Instancia del Poder Judicial del Estado de San Luis Potosí;
 
 VIII.- Medios de impugnación o recursos: los previstos en el artículo 5º de esta Ley;
 
@@ -575,7 +573,7 @@ Durante el tiempo que transcurra entre dos procesos electorales, y dentro de un 
 
 *REFORMADO EN EL P.O. DEL EDO, EL 19 DICIEMBRE DE 2024*
 
-Durante el proceso electoral, en la etapa de resultados y declaraciones de validez de las elecciones, los actos o resoluciones de los órganos electorales del Consejo que causen un perjuicio real al interés jurídico del partido político recurrente o a las personas candidatas a juzgadoras del Poder Judicial del Estado, cuya naturaleza sea diversa a los que puedan recurrirse por la vía del juicio de nulidad electoral, y que no guarden relación con el proceso electoral y los resultados del mismo, serán resueltos por el Pleno del Consejo.
+Durante el proceso electoral, en la etapa de resultados y declaraciones de validez de las elecciones, los actos o resoluciones de los órganos electorales del Consejo que causen un perjuicio real al interés jurídico del partido político recurrente o a las personas candidatas a juzgadoras del Poder Judicial del Estado, cuya naturaleza sea diversa a los que puedan recurrirse por la vía del juicio de nulidad electoral, y que no guarden relación con el proceso electoral y los resultados del mismo, serán resueltos por el Pleno del Consejo.
 
 ##### Sección Segunda · De la Legitimación
 
@@ -583,7 +581,7 @@ Durante el proceso electoral, en la etapa de resultados y declaraciones de valid
 
 ###### ARTÍCULO 42.
 
-Podrán interponer el recurso de revocación, los representantes de los partidos políticos que estuvieran acreditados ante el organismo respectivo, las personas candidatas a juzgadoras del Poder Judicial del Estado, o bien, aquéllos quienes cuenten con un interés jurídico, por causarle agravio la resolución o acto a impugnar.
+Podrán interponer el recurso de revocación, los representantes de los partidos políticos que estuvieran acreditados ante el organismo respectivo, las personas candidatas a juzgadoras del Poder Judicial del Estado, o bien, aquéllos quienes cuenten con un interés jurídico, por causarle agravio la resolución o acto a impugnar.
 
 ##### Sección Tercera · Del Trámite y de la Resolución
 
@@ -667,7 +665,7 @@ I. A los partidos políticos o las coaliciones que no tengan representantes acre
 
 *ADICIONADO EN EL P.O DEL EDO., EL 19 DICIEMBRE DE 2024*
 
-II. A las personas candidatas a juzgadoras del Poder Judicial del Estado, se le hará de manera personal en el domicilio que hubiere señalado, o por estrados, y
+II. A las personas candidatas a juzgadoras del Poder Judicial del Estado, se le hará de manera personal en el domicilio que hubiere señalado, o por estrados, y
 
 III. Al órgano de la autoridad electoral cuyo acto o resolución fue impugnado, se le hará por correo certificado o por oficio al cual se le anexará copia de la resolución.
 
@@ -759,11 +757,13 @@ VI. Las demás que señale la presente Ley y la Ley Electoral.
 
 *REFORMADO EN EL P.O. DEL EDO EL 19 DICIEMBRE DE 2024*
 
-ARTÍCULO 53. Las nulidades establecidas en este capítulo podrán afectar la votación emitida en una o varias casillas y, en consecuencia, los resultados del cómputo de la elección impugnada; o la elección en un distrito electoral uninominal para la fórmula de diputados de mayoría relativa; o la elección de ayuntamientos; la elección para Gobernador del Estado; o la elección de personas juzgadoras del Poder Judicial del Estado. Para la impugnación de la elección de diputados o regidores por el principio de representación proporcional, se estará a lo dispuesto por la parte aplicable de las fracciones II y III del artículo 58 de esta Ley.
+###### ARTÍCULO 53.
+
+Las nulidades establecidas en este capítulo podrán afectar la votación emitida en una o varias casillas y, en consecuencia, los resultados del cómputo de la elección impugnada; o la elección en un distrito electoral uninominal para la fórmula de diputados de mayoría relativa; o la elección de ayuntamientos; la elección para Gobernador del Estado; o la elección de personas juzgadoras del Poder Judicial del Estado. Para la impugnación de la elección de diputados o regidores por el principio de representación proporcional, se estará a lo dispuesto por la parte aplicable de las fracciones II y III del artículo 58 de esta Ley.
 
 *REFORMADO EN EL P.O. DEL EDO EL 19 DICIEMBRE DE 2024*
 
-Los efectos de las nulidades decretadas por el Tribunal, respecto de la votación emitida en una o varias casillas, o de una elección de Gobernador, de diputados, de ayuntamientos, o de personas juzgadoras del Poder Judicial del Estado, se contraen exclusivamente a la votación o elección para la que expresamente se haya hecho valer el juicio de nulidad electoral, tomando en cuenta lo dispuesto en la parte final del párrafo anterior.
+Los efectos de las nulidades decretadas por el Tribunal, respecto de la votación emitida en una o varias casillas, o de una elección de Gobernador, de diputados, de ayuntamientos, o de personas juzgadoras del Poder Judicial del Estado, se contraen exclusivamente a la votación o elección para la que expresamente se haya hecho valer el juicio de nulidad electoral, tomando en cuenta lo dispuesto en la parte final del párrafo anterior.
 
 ###### ARTÍCULO 54.
 
@@ -791,21 +791,23 @@ IV. Si se declara la inelegibilidad de candidatos a quien le correspondiera la a
 
 *ARTICULO Y FRACCIONES ADICIONADOS EN EL P.O. DEL EDO EL 19 DICIEMBRE DE 2024*
 
-ARTÍCULO 57 BIS. Serán causales de nulidad de la elección de personas juzgadoras del Poder Judicial del Estado, adicionalmente a las previstas en la base VI del artículo 41 de la Constitución Política de los Estados Unidos Mexicanos:
+###### ARTÍCULO 57 BIS.
 
-I. Cuando alguna o algunas de las causales de nulidad previstas en el párrafo primero del artículo 52 de esta Ley, se acrediten en por lo menos el veinticinco por ciento de las casillas instaladas en el Estado y no se hayan corregido durante el recuento de votos;
+Serán causales de nulidad de la elección de personas juzgadoras del Poder Judicial del Estado, adicionalmente a las previstas en la base VI del artículo 41 de la Constitución Política de los Estados Unidos Mexicanos:
 
-II. Cuando en el territorio del Estado o en el respectivo distrito judicial, no se instale el veinticinco por ciento o más de las casillas, y consecuentemente la votación no hubiere sido recibida;
+I. Cuando alguna o algunas de las causales de nulidad previstas en el párrafo primero del artículo 52 de esta Ley, se acrediten en por lo menos el veinticinco por ciento de las casillas instaladas en el Estado y no se hayan corregido durante el recuento de votos;
 
-III. Cuando la candidatura ganadora de la elección resulte inelegible;
+II. Cuando en el territorio del Estado o en el respectivo distrito judicial, no se instale el veinticinco por ciento o más de las casillas, y consecuentemente la votación no hubiere sido recibida;
 
-IV. Cuando se acredite el uso de financiamiento público o privado, con excepción del legalmente permitido por la Ley General, o
+III. Cuando la candidatura ganadora de la elección resulte inelegible;
 
-V. Cuando se acredite que partidos políticos o personas servidoras públicas beneficiaron o perjudicaron indebidamente una campaña de una persona candidata.
+IV. Cuando se acredite el uso de financiamiento público o privado, con excepción del legalmente permitido por la Ley General, o
 
-Las causales de nulidad señaladas en este artículo deberán estar plenamente acreditadas y se debe demostrar que las mismas fueron determinantes para el resultado de la elección.
+V. Cuando se acredite que partidos políticos o personas servidoras públicas beneficiaron o perjudicaron indebidamente una campaña de una persona candidata.
 
-Cuando la candidatura resulte inelegible o bien, en el caso de nulidad de la elección de personas juzgadoras, ocupará el lugar vacante la persona del mismo género que haya obtenido el segundo lugar en número de votos en la elección para ese cargo.
+Las causales de nulidad señaladas en este artículo deberán estar plenamente acreditadas y se debe demostrar que las mismas fueron determinantes para el resultado de la elección.
+
+Cuando la candidatura resulte inelegible o bien, en el caso de nulidad de la elección de personas juzgadoras, ocupará el lugar vacante la persona del mismo género que haya obtenido el segundo lugar en número de votos en la elección para ese cargo.
 
 ##### Sección Segunda · Del Objeto y de la Procedencia
 
@@ -823,7 +825,7 @@ III. En la elección de integrantes de ayuntamientos por ambos principios, los r
 
 *ADICIONADO EN EL P.O. DEL EDO. EL 19 DE DICIEMBRE DE 2024*
 
-IV. En la elección de integrantes de personas juzgadoras del Poder Judicial del Estado, los resultados consignados en las actas de cómputo municipal respectivas, por nulidad de la votación recibida en una o varias casillas, por error aritmético o por nulidad de la elección; la declaración de validez de la elección, o la expedición de las constancias de mayoría.
+IV. En la elección de integrantes de personas juzgadoras del Poder Judicial del Estado, los resultados consignados en las actas de cómputo municipal respectivas, por nulidad de la votación recibida en una o varias casillas, por error aritmético o por nulidad de la elección; la declaración de validez de la elección, o la expedición de las constancias de mayoría.
 
 ###### ARTÍCULO 59.
 
@@ -877,7 +879,7 @@ I. Los partidos políticos o las coaliciones a través de sus legítimos represe
 
 *REFORMADO EN EL P.O. DEL EDO.EL 19 DICIEMBRE DE 2024*
 
-II.-Las y los candidatos, así como las personas candidatas a juzgadoras del Poder Judicial del Estado, exclusivamente cuando por motivos de inelegibilidad, la autoridad electoral correspondiente decida no otorgarles la constancia de mayoría o de asignación. En todos los demás casos, sólo podrán intervenir como coadyuvantes en términos de lo establecido en el artículo 12 de la presente Ley.
+II.-Las y los candidatos, así como las personas candidatas a juzgadoras del Poder Judicial del Estado, exclusivamente cuando por motivos de inelegibilidad, la autoridad electoral correspondiente decida no otorgarles la constancia de mayoría o de asignación. En todos los demás casos, sólo podrán intervenir como coadyuvantes en términos de lo establecido en el artículo 12 de la presente Ley.
 
 ##### Sección Cuarta · Del Trámite y de la Resolución
 
@@ -911,7 +913,9 @@ Cuando en la sección de ejecución, por efecto de la acumulación de las senten
 
 *REFORMADO EN EL P.O. DEL EDO, EL 19 DICIEMBRE DE 2024*
 
-ARTÍCULO 66. Los juicios de nulidad electoral de las elecciones de diputaciones e integrantes de ayuntamientos deberán quedar resueltos los días, quince, y treinta de agosto, respectivamente; los relativos a la elección de Gobernador del Estado, y de personas juzgadoras del Poder Judicial del Estado, a más tardar el veinticinco de agosto, todas fechas del año de la elección que corresponda.
+###### ARTÍCULO 66.
+
+Los juicios de nulidad electoral de las elecciones de diputaciones e integrantes de ayuntamientos deberán quedar resueltos los días, quince, y treinta de agosto, respectivamente; los relativos a la elección de Gobernador del Estado, y de personas juzgadoras del Poder Judicial del Estado, a más tardar el veinticinco de agosto, todas fechas del año de la elección que corresponda.
 
 ##### Sección Quinta · De las Notificaciones
 
@@ -983,7 +987,7 @@ IV. Considere que los actos o resoluciones del partido político al que está af
 
 *ADICIONADO EN EL P.O DEL EDO, EL 19 DICIEMBRE DE 2024*
 
-V. Considere que un acto o resolución de la autoridad viola su derecho para ser electo o electa en la titularidad de los cargos del Poder Judicial del Estado electos por votación libre, directa y secreta.
+V. Considere que un acto o resolución de la autoridad viola su derecho para ser electo o electa en la titularidad de los cargos del Poder Judicial del Estado electos por votación libre, directa y secreta.
 
 ###### ARTÍCULO 76.
 
@@ -1047,7 +1051,7 @@ CUARTO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 Lo tendrá entendido el Ejecutivo del Estado, lo hará publicar, circular y obedecer.
 
-D A D O en el salón de sesiones “Ponciano Arriaga Leija” del Honorable Congreso del Estado, en Sesión Ordinaria por video conferencia, el once de junio del dos mil veinte.
+D A D O en el salón de sesiones “Ponciano Arriaga Leija” del Honorable Congreso del Estado, en Sesión Ordinaria por video conferencia, el once de junio del dos mil veinte.
 
 Honorable Congreso del Estado. Por la Directiva. Presidente: Diputado Martín Juárez Córdova; Primera Secretaria: Diputada Vianey Montes Colunga; Segunda Secretaria: Diputada Angélica Mendoza Camacho. (Rúbricas)
 
@@ -1073,17 +1077,17 @@ SEGUNDO. Se derogan todas las disposiciones legales que se opongan al presente D
 
 P.O. DEL 19 DICIEMBRE DE 2024
 
-PRIMERO. El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
+PRIMERO. El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
 
-SEGUNDO. Por única ocasión, el período de función del cargo de magistrados y magistradas del Supremo Tribunal de Justicia del Estado, que resulten electos en el proceso electoral local extraordinario 2025, será de once años, para efecto de que el proceso electoral se homologue al proceso electoral ordinario.
+SEGUNDO. Por única ocasión, el período de función del cargo de magistrados y magistradas del Supremo Tribunal de Justicia del Estado, que resulten electos en el proceso electoral local extraordinario 2025, será de once años, para efecto de que el proceso electoral se homologue al proceso electoral ordinario.
 
-TERCERO. Por única ocasión, el período de función del cargo de Magistrado o Magistrada del Tribunal Unitario de Disciplina Judicial que resulte electo o electa en el proceso electoral local extraordinario 2025, será de cinco años, para efecto de que el proceso electivo se homologue al proceso electoral ordinario.
+TERCERO. Por única ocasión, el período de función del cargo de Magistrado o Magistrada del Tribunal Unitario de Disciplina Judicial que resulte electo o electa en el proceso electoral local extraordinario 2025, será de cinco años, para efecto de que el proceso electivo se homologue al proceso electoral ordinario.
 
-CUARTO. Por única ocasión, el período de función del cargo de Juez o Jueza de Primera Instancia del Poder Judicial del Estado que resulten electas en el proceso electoral local extraordinario 2025, será de ocho años, para efecto de que el proceso electivo se homologue al proceso electoral ordinario.
+CUARTO. Por única ocasión, el período de función del cargo de Juez o Jueza de Primera Instancia del Poder Judicial del Estado que resulten electas en el proceso electoral local extraordinario 2025, será de ocho años, para efecto de que el proceso electivo se homologue al proceso electoral ordinario.
 
-QUINTO. Se faculta al Consejo Estatal Electoral y de Participación Ciudadana del Estado de San Luis Potosí para emitir los acuerdos, lineamientos y disposiciones de carácter general que sean necesarios para regular las situaciones no previstas en el presente Decreto a efecto de implementar el proceso electoral local extraordinario 2025.
+QUINTO. Se faculta al Consejo Estatal Electoral y de Participación Ciudadana del Estado de San Luis Potosí para emitir los acuerdos, lineamientos y disposiciones de carácter general que sean necesarios para regular las situaciones no previstas en el presente Decreto a efecto de implementar el proceso electoral local extraordinario 2025.
 
-Dichos acuerdos deberán garantizar el cumplimiento de los principios de certeza, legalidad, independencia, imparcialidad, máxima publicidad, objetividad y equidad que rigen los procesos electorales, y estarán vigentes durante el proceso electoral local extraordinario 2025.
+Dichos acuerdos deberán garantizar el cumplimiento de los principios de certeza, legalidad, independencia, imparcialidad, máxima publicidad, objetividad y equidad que rigen los procesos electorales, y estarán vigentes durante el proceso electoral local extraordinario 2025.
 
 SEXTO. Se derogan todas aquellas disposiciones que se opongan al presente Decreto.
 

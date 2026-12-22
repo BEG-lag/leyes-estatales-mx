@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-02-04'
 ---
 
 # Ley de Aguas del Estado de Veracruz de Ignacio de la Llave
@@ -1974,7 +1975,7 @@ JOSÉ LUIS SALAS TORRES DIPUTADO SECRETARIO RÚBRICA
 
 Por tanto, en atención a lo dispuesto por los artículos 35, párrafo segundo, y 49, fracción II, de la Constitución Política del Estado, y en cumplimiento del oficio número 001687, de los diputados presidente y secretario de la Quincuagésima Novena Legislatura del Honorable Congreso del Estado, mando se publique, y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los veintiocho días del mes de junio del año dos mil uno.
 
-A t e n t a m e n t e “Sufragio efectivo. No reelección.”
+Atentamente “Sufragio efectivo. No reelección.”
 
 Lic. Miguel Alemán Velazco Gobernador del Estado.
 

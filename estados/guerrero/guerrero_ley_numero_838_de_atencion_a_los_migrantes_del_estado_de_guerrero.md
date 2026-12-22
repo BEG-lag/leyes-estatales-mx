@@ -214,8 +214,6 @@ V. Proporcionar la información que les sea requerida por las autoridades según
 
 VI. Mantenerse al margen de cualquier condicionamiento de tipo político partidista en la ejecución de los programas de atención a migrantes.
 
-´
-
 ### TÍTULO SEGUNDO · Políticas Públicas
 
 *REFORMADA LA DENOMINACIÓN DEL CAPÍTULO, P. O. EDICIÓN No. 90 ALCANCE II,*
@@ -402,7 +400,7 @@ V. Aprobar su ordenamiento interior, y
 
 VI. Las demás que le señale la presente Ley y su Reglamento.
 
-*REFORMADO PRIMER PÁRRAFO, P. O. EDICIÓN No. 90 ALCANCE II, 11 DE NOVIEMBRE DE*
+*REFORMADO PRIMER PÁRRAFO, P. O. EDICIÓN No. 90 ALCANCE II, 11 DE NOVIEMBRE DE 2025*
 
 ###### Artículo 20.
 
@@ -584,7 +582,7 @@ ALCANCE II, MARTES 11 DE NOVIEMBRE DE 2025)
 
 #### CAPÍTULO PRIMERO · Medios de Protección para Migrantes
 
-*REFORMADO PRIMER PÁRRAFO, P. O. EDICIÓN No. 90 ALCANCE II, 11 DE NOVIEMBRE DE*
+*REFORMADO PRIMER PÁRRAFO, P. O. EDICIÓN No. 90 ALCANCE II, 11 DE NOVIEMBRE DE 2025*
 
 ###### Artículo 36.
 

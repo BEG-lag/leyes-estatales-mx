@@ -4,15 +4,13 @@ slug: san_luis_potosi_ley_de_cultura_fisica_y_deporte_del_estado_de_san_luis_pot
 kind: ley
 jurisdiction: San Luis Potosí
 last_reform: '2026-11-17'
-articles: 128
+articles: 131
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/11/Ley%20de%20Cultura%20Fisica%20y%20Deporte%20del%20Estado%20de%20San%20Luis%20Potosi%20%28al%2017%20de%20noviembre%20de%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 3
-  duplicated: 0
+congress_last_reform: '2026-11-17'
 ---
 
 # Ley de Cultura Fisica y Deporte del Estado de San Luis Potosi
@@ -1171,15 +1169,21 @@ El Instituto Potosino de Cultura Física y Deporte promoverá las acciones neces
 
 El Ejecutivo del Estado a través del Instituto Potosino de Cultura Física y Deporte, instituirá los Premios Estatales del Deporte en sus diferentes modalidades.
 
-ARTÍCULO. 103. El Ejecutivo del Estado creará el Salón de Honor del Deporte Potosino, como un estímulo y reconocimiento a quienes se hayan distinguido en la práctica, en la promoción o en la enseñanza del deporte.
+###### ARTÍCULO 103.
+
+El Ejecutivo del Estado creará el Salón de Honor del Deporte Potosino, como un estímulo y reconocimiento a quienes se hayan distinguido en la práctica, en la promoción o en la enseñanza del deporte.
 
 Asimismo, el Instituto premiará a las potosinas y potosinos que lleguen a representar por más de dos ocasiones al país en juegos olímpicos o mundiales en alguna disciplina deportiva, con fin de fomentar la participación en estos eventos.
 
 *REFORMADO EN EL P.O. DEL EDO. EL 05 DE MARZO DE 2026*
 
-ARTÍCULO. 104. Las personas deportistas potosinas que por sus merecimientos ingresen al Salón de Honor del Deporte, serán seleccionados a través de propuestas de las organizaciones deportivas de cada una de las diferentes disciplinas
+###### ARTÍCULO 104.
 
-ARTÍCULO. 105. El Instituto Potosino de Cultura Física y Deporte establecerá los requisitos, que deberán reunir las propuestas para que los deportistas distinguidos ingresen al Salón de Honor del Deporte Potosino
+Las personas deportistas potosinas que por sus merecimientos ingresen al Salón de Honor del Deporte, serán seleccionados a través de propuestas de las organizaciones deportivas de cada una de las diferentes disciplinas
+
+###### ARTÍCULO 105.
+
+El Instituto Potosino de Cultura Física y Deporte establecerá los requisitos, que deberán reunir las propuestas para que los deportistas distinguidos ingresen al Salón de Honor del Deporte Potosino
 
 ###### ARTÍCULO 106.
 

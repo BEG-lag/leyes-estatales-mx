@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California Sur
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
+audit_note: 'La Ley General de Mecanismos Alternativos de Solución de Controversias (DOF 26-01-2024) dio un año a los congresos locales para actualizar sus leyes; si no lo hicieron, la ley general se aplica de manera directa (transitorios Tercero y Cuarto). No se encontró una actualización de este texto posterior a esa fecha: confirma qué rige.'
 ---
 
 # Ley de Mecanismos Alternativos de Solución de Controversias del Estado de Baja California Sur
@@ -678,7 +679,7 @@ ARTÍCULO SEXTO.- Se derogan todas las disposiciones que se opongan al presente 
 
 DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR A LOS VEINTIOCHO DIAS DEL MES DE JUNIO DEL AÑO DOS MIL DIECISEIS. PRESIDENTE.- DIP. JOEL VARGAS AGUIAR.- Rúbrica. SECRETARIA.- DIP. JULIA HONORIA DAVIS MEZA.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 2816
 

@@ -3,7 +3,7 @@ title: Ley de Economía Circular para el Estado de Chihuahua
 slug: chihuahua_ley_de_economia_circular_para_el_estado_de_chihuahua_en_vigor_el_2025_07_07
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2025-07-07'
+last_reform: '2025-01-08'
 articles: 38
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1454.doc
 publisher: H. Congreso del Estado de Chihuahua

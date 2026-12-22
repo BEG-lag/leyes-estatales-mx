@@ -1500,7 +1500,9 @@ El superior jerárquico está obligado a informar a la Comisión sobre las medid
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo.
 
-ARTÍCULO SEGUNDO. Se abroga la Ley de La Comisión Estatal de los Derechos Humanos, publicada en el Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo el 24 de diciembre de 2007, mediante Decreto número ARTÍCULO TERCERO. La reglamentación de esta Ley deberá publicarse en un periodo no mayor de ciento veinte días.
+ARTÍCULO SEGUNDO. Se abroga la Ley de La Comisión Estatal de los Derechos Humanos, publicada en el Periódico Oficial del Gobierno Constitucional del Estado de Michoacán de Ocampo el 24 de diciembre de 2007, mediante Decreto número 271.
+
+ARTÍCULO TERCERO. La reglamentación de esta Ley deberá publicarse en un periodo no mayor de ciento veinte días.
 
 El Titular del Poder Ejecutivo del Estado, dispondrá se publique y observe.
 

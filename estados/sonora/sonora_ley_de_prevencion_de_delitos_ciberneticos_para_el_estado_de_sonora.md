@@ -3,9 +3,10 @@ title: Ley de Prevención de Delitos Cibernéticos para el Estado de Sonora
 slug: sonora_ley_de_prevencion_de_delitos_ciberneticos_para_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2020-02-11'
+last_reform: '2019-12-23'
 articles: 28
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/z23F4shWRpGtWzXZtTWUatbYUtEOHIYO.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: publicado
@@ -345,7 +346,7 @@ A P É N D I C E
 
 LEY 85; B. O. No. 51 SECCIÓN IV; de fecha 23 de diciembre de 2019.
 
-Í N D I C E
+ÍNDICE
 
 LEY 10
 

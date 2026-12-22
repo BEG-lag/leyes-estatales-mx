@@ -3,7 +3,7 @@ title: Ley de Cultura de la Legalidad para el Estado de Chihuahua
 slug: chihuahua_ley_de_cultura_de_la_legalidad_para_el_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2015-01-01'
+last_reform: '2026-08-08'
 articles: 23
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/686.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -412,8 +412,8 @@ TRANSITORIOS | DEL PRIMERO AL CUARTO
 
 ANEXOS |
 
-TRANSITORIOS DEL DECRETO No. 859-2012 VII P.E. | DEL PRIMERO AL SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 859-2012 VII P.E. | DEL PRIMERO AL SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. 799-2012 II P.O. | DEL PRIMERO AL SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 799-2012 II P.O. | DEL PRIMERO AL SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. 1390-2013 XIV P.E. | DEL PRIMERO AL DÉCIMO CUARTO
+**TRANSITORIOS DEL DECRETO No. 1390-2013 XIV P.E. | DEL PRIMERO AL DÉCIMO CUARTO**

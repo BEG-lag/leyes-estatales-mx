@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-08-28'
 ---
 
 # Ley de Educación Superior del Estado de Hidalgo
@@ -1334,7 +1335,7 @@ También podrá interponerse el recurso de revisión cuando la autoridad no dé 
 
 La tramitación y la resolución del recurso de revisión, se llevará a cabo conforme a la Ley Estatal del Procedimiento Administrativo para el Estado de Hidalgo, y en su caso se tomará supletoriamente lo establecido en la legislación adjetiva Civil.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Hidalgo.
 

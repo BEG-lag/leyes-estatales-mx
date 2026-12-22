@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-31'
 ---
 
 # Ley Orgánica de la Fiscalía General
@@ -1748,9 +1749,7 @@ El Secretario General de Gobierno
 
 GONZALO GÓMEZ FLORES
 
-\-------------------------------------------------
-
-TRANSITORIOS DE LAS REFORMAS
+**TRANSITORIOS DE LAS REFORMAS**
 
 (Del Decreto No. 260, publicado en el P.O. No. 089 del 22 de julio de 2019)
 

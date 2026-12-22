@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-31'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Estado Libre y Soberano de Hidalgo para el Ejercicio Fiscal del Año 2026

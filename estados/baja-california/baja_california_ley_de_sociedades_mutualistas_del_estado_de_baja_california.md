@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1957-11-30'
 ---
 
 # Ley de Sociedades Mutualistas del Estado de Baja California
@@ -132,7 +133,7 @@ ARTICULO CUARTO.- Fue reformado por Decreto No. 35, publicado en el Periódico O
 
 ARTICULO NOVENO.- Fue reformado por Decreto No. 35, publicado en el Periódico Oficial No. 145 de fecha 30 de Noviembre de 1957, expedido por la Honorable II Legislatura, siendo Gobernador Constitucional el C. Lic. Braulio Maldonado Sández, 1953-1959; para quedar vigente como sigue:
 
-ARTICULO TRANSITORIO DEL DECRETO No. 35, POR EL QUE SE REFORMAN LOS ARTICULOS 4o., 9o., PUBLICADO EN EL PERIODICO OFICIAL No. 145, DE FECHA 30 DE NOVIEMBRE DE 1957, EXPEDIDO POR LA H. II LEGISLATURA Y SIENDO GOBERNADOR CONSTITUCIONAL EL C. LIC. BRAULIO MALDONADO SANDEZ, 1953-1959.
+**ARTICULO TRANSITORIO DEL DECRETO No. 35, POR EL QUE SE REFORMAN LOS ARTICULOS 4o., 9o., PUBLICADO EN EL PERIODICO OFICIAL No. 145, DE FECHA 30 DE NOVIEMBRE DE 1957, EXPEDIDO POR LA H. II LEGISLATURA Y SIENDO GOBERNADOR CONSTITUCIONAL EL C. LIC. BRAULIO MALDONADO SANDEZ, 1953-1959.**
 
 DADO en el Salón de Sesiones del H. Poder Legislativo, en la Ciudad de Mexicali, Baja California, a los veintitrés días del mes de octubre de mil novecientos cincuenta y siete.
 

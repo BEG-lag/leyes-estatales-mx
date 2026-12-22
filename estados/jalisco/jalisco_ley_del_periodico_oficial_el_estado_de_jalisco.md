@@ -4,12 +4,13 @@ slug: jalisco_ley_del_periodico_oficial_el_estado_de_jalisco
 kind: ley
 jurisdiction: Jalisco
 last_reform: '2019-12-21'
-articles: 33
+articles: 35
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20del%20Peri%C3%B3dico%20Oficial%20El%20Estado%20de%20Jalisco-190326.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2019-12-21'
 ---
 
 # Ley del Periódico Oficial El Estado de Jalisco
@@ -102,7 +103,9 @@ IX. Las publicaciones del Diario Oficial de la Federación de importancia para n
 
 X. Los actos y resoluciones que la Constitución y demás leyes ordenen que se publiquen en el Periódico Oficial.
 
-Artículo 8 BlS. El Periódico Oficial "El Estado de Jalisco" se publicará en forma electrónica. Además de la versión electrónica, se imprimirán cuando menos seis ejemplares para efectos de evidencia documental física y consulta. Los seis ejemplares quedarán en custodia de las siguientes entidades:
+###### Artículo 8 BlS.
+
+El Periódico Oficial "El Estado de Jalisco" se publicará en forma electrónica. Además de la versión electrónica, se imprimirán cuando menos seis ejemplares para efectos de evidencia documental física y consulta. Los seis ejemplares quedarán en custodia de las siguientes entidades:
 
 I. El propio archivo del Periódico Oficial;
 
@@ -176,7 +179,9 @@ El Periódico Oficial será publicado y difundido de forma electrónica y gratui
 
 El Reglamento del Periódico Oficial regulará su edición, publicación, accesibilidad y disponibilidad.
 
-Artículo 16 BlS. El Director o a quien éste designe podrá, a petición de parte, expedir las Constancias de Publicación, impresiones de la edición electrónica del Periódico Oficial y otros documentos de su competencia. El costo de las mismas será el que se determine en la Ley de lngresos del Estado de Jalisco.
+###### Artículo 16 BlS.
+
+El Director o a quien éste designe podrá, a petición de parte, expedir las Constancias de Publicación, impresiones de la edición electrónica del Periódico Oficial y otros documentos de su competencia. El costo de las mismas será el que se determine en la Ley de lngresos del Estado de Jalisco.
 
 ###### Artículo 16 TER.
 
@@ -298,7 +303,7 @@ TRANSITORIOS EL DECRETO 21203/LVII/05
 
 ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27754/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27754/LXII/19**
 
 Primero. El presente decreto entrará en vigor el día primero de enero de 2020, previa publicación en el periódico oficial “El Estado de Jalisco”.
 

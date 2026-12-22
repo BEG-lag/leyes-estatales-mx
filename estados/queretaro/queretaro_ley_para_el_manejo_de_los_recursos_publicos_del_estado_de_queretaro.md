@@ -3,7 +3,7 @@ title: Ley para el Manejo de los Recursos Públicos del Estado de Querétaro
 slug: queretaro_ley_para_el_manejo_de_los_recursos_publicos_del_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2026-01-01'
+last_reform: '2025-12-23'
 articles: 135
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-082.pdf
 publisher: Legislatura del Estado de Querétaro
@@ -450,7 +450,7 @@ Los Sujetos de la Ley no podrán efectuar ningún egreso que no esté previsto e
 
 Los Presupuestos de Egresos del Estado y de los municipios no deberán contener partidas presupuestales secretas o confidenciales o cuyo fin no sea claro y específico.
 
-En los Presupuestos de Egresos del Estado y de los municipios, se incluirán las partidas necesarias para solventar obligaciones que constituyan deuda pública del Estado, y de las demás entidades que cuenten con la garantía del Estado, cuando dichas obligaciones hayan sido incurridas en ejercicios fiscales anteriores y comprendan dos o más ejercicios fiscales, conforme a lo autorizado por las leyes y decretos correspondientes, así como las que se deriven de compromisos plurianuales contratados en términos de la normatividad aplicable. (Ref. P. O. No. 37, 20-V-22) En los Presupuestos de Egresos del Estado y de los municipios se deberá prever, el gasto correspondiente a los compromisos plurianuales que se autoricen en los términos del artículo 55 TER de esta Ley, los cuales se deriven de contratos de obra pública, adquisiciones, arrendamientos, servicios de cualquier índole, así como concesiones. (Adición P. O. No. 37, 20-V-
+En los Presupuestos de Egresos del Estado y de los municipios, se incluirán las partidas necesarias para solventar obligaciones que constituyan deuda pública del Estado, y de las demás entidades que cuenten con la garantía del Estado, cuando dichas obligaciones hayan sido incurridas en ejercicios fiscales anteriores y comprendan dos o más ejercicios fiscales, conforme a lo autorizado por las leyes y decretos correspondientes, así como las que se deriven de compromisos plurianuales contratados en términos de la normatividad aplicable. (Ref. P. O. No. 37, 20-V-22) En los Presupuestos de Egresos del Estado y de los municipios se deberá prever, el gasto correspondiente a los compromisos plurianuales que se autoricen en los términos del artículo 55 TER de esta Ley, los cuales se deriven de contratos de obra pública, adquisiciones, arrendamientos, servicios de cualquier índole, así como concesiones. (Adición P. O. No. 37, 20-V- 22)
 
 Los compromisos excedentes no cubiertos, de los compromisos antes señalados, tendrán preferencia respecto de otras previsiones de gasto, quedando sujetos a la disponibilidad presupuestaria anual. (Adición P. O. No. 37, 20-V-22)
 
@@ -948,7 +948,7 @@ Las dependencias y entidades del Poder Ejecutivo del Estado, suministrarán a la
 
 ###### Artículo 94.
 
-Los sujetos de la Ley estarán a lo dispuesto en la Ley General de Contabilidad Gubernamental y demás disposiciones aplicables, para presentar la información financiera en los informes periódicos correspondientes y en su respectiva cuenta pública. (Ref. P. O. No. 95, 17-XII-
+Los sujetos de la Ley estarán a lo dispuesto en la Ley General de Contabilidad Gubernamental y demás disposiciones aplicables, para presentar la información financiera en los informes periódicos correspondientes y en su respectiva cuenta pública. (Ref. P. O. No. 95, 17-XII- 15)
 
 Para la fiscalización se estará a lo dispuesto en la Ley de Fiscalización Superior y Rendición de Cuentas para el Estado de Querétaro y demás ordenamientos aplicables. (Ref. P. O. No. 95, 17-
 
@@ -1096,7 +1096,7 @@ Para el trámite de inscripción de los financiamientos y obligaciones en el Reg
 
 ###### Artículo 115.
 
-Para la cancelación de la inscripción en el Registro Estatal de Deuda Pública de un financiamiento u obligación, se deberá presentar la documentación que acredite que el financiamiento u obligación ha sido liquidado o que no fue dispuesto. (Adición P. O. No. 95, 17-XII-
+Para la cancelación de la inscripción en el Registro Estatal de Deuda Pública de un financiamiento u obligación, se deberá presentar la documentación que acredite que el financiamiento u obligación ha sido liquidado o que no fue dispuesto. (Adición P. O. No. 95, 17-XII- 15)
 
 ###### Artículo 116.
 
@@ -1126,7 +1126,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉ
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES DE 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO, A LOS QUINCE DÍAS DEL MES DE DICIEMBRE DEL AÑO DOS MIL CATORCE.
 
-A T E N T A M E N T E QUINCUAGÉSIMA SÉPTIMA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
+ATENTAMENTE QUINCUAGÉSIMA SÉPTIMA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
 DIP. MARCO ANTONIO LEÓN HERNÁNDEZ PRESIDENTE Rúbrica
 
@@ -1280,7 +1280,7 @@ XI. Los derechos que correspondan a los servicios prestados por el Instituto del
 
 REDUCCIÓN SUPUESTO
 
-En los paquetes familiares (por lo menos tres personas en las diferentes disciplinas, previa entrega de una copia del acta de nacimiento de cada familiar).
+En los paquetes familiares (por lo menos tres personas en las diferentes disciplinas, previa entrega de una copia del acta de 30% nacimiento de cada familiar).
 
 Para adultos mayores.
 
@@ -1684,7 +1684,9 @@ Para efectos de lo anterior, previa opinión favorable de la Procuraduría Fisca
 
 La restitución prevista en esta fracción podrá realizarse antes de que se dicte sentencia que ponga fin al medio de defensa mencionado;
 
-VII. Las tarjetas de circulación a que hace referencia el artículo 157 de la Ley de Hacienda del Estado de Querétaro, que hubiesen sido expedidas para los ejercicios fiscales 2013, 2014, 2015, 2016, 2017, 2018 y 2019 continuarán vigentes hasta el 31 de marzo de Para efectos de lo anterior, los contribuyentes, tenedores o usuarios de vehículos deberán realizar el pago del Impuesto Sobre Tenencia o Uso de Vehículos y los derechos correspondientes al ejercicio fiscal 2020, que contempla la referida ley.
+VII. Las tarjetas de circulación a que hace referencia el artículo 157 de la Ley de Hacienda del Estado de Querétaro, que hubiesen sido expedidas para los ejercicios fiscales 2013, 2014, 2015, 2016, 2017, 2018 y 2019 continuarán vigentes hasta el 31 de marzo de 2021.
+
+Para efectos de lo anterior, los contribuyentes, tenedores o usuarios de vehículos deberán realizar el pago del Impuesto Sobre Tenencia o Uso de Vehículos y los derechos correspondientes al ejercicio fiscal 2020, que contempla la referida ley.
 
 Los citados contribuyentes, tenedores o usuarios, para comprobar la vigencia de las tarjetas de circulación señaladas en el primer párrafo de esta fracción, ante las autoridades que así se lo requieran, exhibirán la representación impresa del comprobante fiscal digital respectivo;
 
@@ -1980,7 +1982,7 @@ Los Notarios que tengan a su cargo protocolo con menor antigüedad dentro de una
 
 En congruencia con lo anterior, la asignación de números a los Notarios deberá comenzar de la siguiente manera:
 
-a) Para la demarcación notarial de Querétaro, la asignación comienza desde el número 39 al
+a) Para la demarcación notarial de Querétaro, la asignación comienza desde el número 39 al 76.
 
 b) Para la demarcación notarial de San Juan del Río, la asignación comienza desde el número 12 al 22.
 

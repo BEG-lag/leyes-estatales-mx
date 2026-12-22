@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-23'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Cihuatlán, Jalisco para el ejercicio fiscal 2026
@@ -4435,5 +4437,3 @@ APROBACIÓN: 28 de noviembre de 2025
 PUBLICACIÓN: 23 de diciembre de 2025 sec. XXXVI
 
 VIGENCIA: 1 de enero de 2026
-
-PAGE \\\* MERGEFORMAT99

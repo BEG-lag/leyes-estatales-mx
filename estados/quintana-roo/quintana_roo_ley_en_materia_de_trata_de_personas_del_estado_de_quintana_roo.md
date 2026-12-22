@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-10'
 ---
 
 # Ley en Materia de Trata de Personas del Estado de Quintana Roo
@@ -816,7 +817,7 @@ Diputado Presidente: Diputado Secretario:
 
 C. Mario Machuca Sánchez. Q.F.B. Filiberto Martínez Méndez.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 133 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 16 DE JULIO DE 2021.
 
@@ -844,7 +845,7 @@ Diputado Presidente: Diputada Secretaria:
 
 Profr. Hernán Villatoro Barrios. Lic. Kira Iris San.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 184 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO DE QUINTANA ROO, EL 10 DE DICIEMBRE DE 2025.
 

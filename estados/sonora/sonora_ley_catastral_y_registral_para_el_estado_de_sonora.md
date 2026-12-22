@@ -6,10 +6,12 @@ jurisdiction: Sonora
 last_reform: '2018-09-10'
 articles: 204
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/07/h9vac84IjZ592VXBwJVnaVFa_GCrOURF.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2018-09-10'
 ---
 
 # Ley Catastral y Registral para el Estado de Sonora
@@ -1808,7 +1810,7 @@ A P É N D I C E
 
 LEY 287.- B.O. No. 21, Sección II, de 10 de septiembre de 2018.
 
-I N D I C E
+INDICE
 
 LEY CATASTRAL Y REGISTRAL PARA EL ESTADO DE SONORA…………….……………………….19
 

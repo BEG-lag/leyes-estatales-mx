@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-12-21'
 ---
 
 # Ley para la Promoción del Humanismo, los Valores y la Cultura de la Legalidad del Estado de Tamaulipas
@@ -30,7 +31,7 @@ https://po.tamaulipas.gob.mx/wp-content/uploads/2024/12/cxlix-Ext.No\_.42-211224
 
 ###### ARTÍCULO 2.
 
-Las autoridades estatales y municipales, en el ámbito de sus respectivas competencias, promoverán el humanismo, los valores y la cultura de la legalidad en todos los ámbitos de la vida política, social, económica y educativa, mediante el establecimiento de programas y acciones en todas las dependencias de la administración pública estatal y municipal.
+Las autoridades estatales y municipales, en el ámbito de sus respectivas competencias, promoverán el humanismo, los valores y la cultura de la legalidad en todos los ámbitos de la vida política, social, económica y educativa, mediante el establecimiento de programas y acciones en todas las dependencias de la administración pública estatal y municipal.
 
 *Artículo reformado P.O.E. No. 42, del 21 de diciembre de 2024.*
 
@@ -38,7 +39,7 @@ https://po.tamaulipas.gob.mx/wp-content/uploads/2024/12/cxlix-Ext.No\_.42-211224
 
 ###### ARTÍCULO 3.
 
-Para la administración, gestión, asesoría, evaluación y coordinación de programas y acciones que impulsen el ejercicio del humanismo, los valores y la cultura de la legalidad, se establece como área rectora, de coordinación y de dirección a la Secretaría de Educación de Tamaulipas.
+Para la administración, gestión, asesoría, evaluación y coordinación de programas y acciones que impulsen el ejercicio del humanismo, los valores y la cultura de la legalidad, se establece como área rectora, de coordinación y de dirección a la Secretaría de Educación de Tamaulipas.
 
 *Artículo reformado P.O.E. No. 42, del 21 de diciembre de 2024.*
 
@@ -58,7 +59,7 @@ IV. Centro: el Centro de Promoción de los Valores y la Cultura de la Legalidad 
 
 V. Cultura de la legalidad: el Conocimiento del orden jurídico que genera el compromiso de los integrantes de la sociedad por la observancia de las disposiciones jurídicas que los rigen;
 
-V Bis. Humanismo: principio de que el ser humano es bueno por naturaleza, centrado en valores éticos y buenas intenciones;
+V Bis. Humanismo: principio de que el ser humano es bueno por naturaleza, centrado en valores éticos y buenas intenciones;
 
 *Fracción adicionada P.O.E. No. 42, del 21 de diciembre de 2024.*
 
@@ -98,7 +99,7 @@ V.- La construcción de ciudadanía a través de la instrumentación de procesos
 
 ###### ARTÍCULO 5.
 
-El Estado propiciará y apoyará la participación de las instituciones públicas, privadas y sociales, para la realización de acciones orientadas a la promoción del humanismo, los valores y la cultura de la legalidad, que defina y fortalezca la identidad y solidaridad de los 43 Municipios del Estado de Tamaulipas, además de alentar el respeto a las reglas de convivencia armónica en la sociedad.
+El Estado propiciará y apoyará la participación de las instituciones públicas, privadas y sociales, para la realización de acciones orientadas a la promoción del humanismo, los valores y la cultura de la legalidad, que defina y fortalezca la identidad y solidaridad de los 43 Municipios del Estado de Tamaulipas, además de alentar el respeto a las reglas de convivencia armónica en la sociedad.
 
 *Artículo reformado P.O.E. No. 42, del 21 de diciembre de 2024.*
 
@@ -114,7 +115,7 @@ Las acciones que se realicen al amparo de la presente Ley se ejercerán privileg
 
 ###### ARTÍCULO 7.
 
-El Ejecutivo del Estado establecerá́ un Consejo, el cual se denominará Consejo para la Promoción del Humanismo, los Valores y la Cultura de la Legalidad del Estado de Tamaulipas.
+El Ejecutivo del Estado establecerá un Consejo, el cual se denominará Consejo para la Promoción del Humanismo, los Valores y la Cultura de la Legalidad del Estado de Tamaulipas.
 
 *Artículo reformado P.O.E. No. 42, del 21 de diciembre de 2024.*
 
@@ -122,7 +123,7 @@ https://po.tamaulipas.gob.mx/wp-content/uploads/2024/12/cxlix-Ext.No\_.42-211224
 
 ###### ARTÍCULO 8.
 
-1\. El Consejo tendrá́ por objeto coordinar las acciones de los órganos que la integran para elaborar y poner en práctica el Programa, el cual deberá́ incluir políticas públicas de promoción del humanismo, los valores y la cultura de la legalidad.
+1\. El Consejo tendrá por objeto coordinar las acciones de los órganos que la integran para elaborar y poner en práctica el Programa, el cual deberá incluir políticas públicas de promoción del humanismo, los valores y la cultura de la legalidad.
 
 *Párrafo reformado P.O.E. No. 42, del 21 de diciembre de 2024.*
 
@@ -214,7 +215,7 @@ III. Promover la investigación científica y el intercambio de experiencias ent
 
 https://po.tamaulipas.gob.mx/wp-content/uploads/2024/12/cxlix-Ext.No\_.42-211224.pdf
 
-IV. Promover convenios con autoridades federales, estatales y municipales para la promoción y desarrollo del humanismo, los valores y la cultura de la legalidad, así́ como en la ampliación del alcance y formulación del Programa;
+IV. Promover convenios con autoridades federales, estatales y municipales para la promoción y desarrollo del humanismo, los valores y la cultura de la legalidad, así como en la ampliación del alcance y formulación del Programa;
 
 *Fracción reformada P.O.E. No. 42, del 21 de diciembre de 2024.*
 
@@ -286,7 +287,7 @@ XII. Las demás que le instruya el Presidente.
 
 ###### ARTÍCULO 16.
 
-1\. En cada municipio se integrará un Consejo como instancia de coordinación e implementación del Programa Estatal para la Promoción del Humanismo, los Valores y la Cultura de la Legalidad. Los Consejos Municipales se integrarán de la siguiente manera:
+1\. En cada municipio se integrará un Consejo como instancia de coordinación e implementación del Programa Estatal para la Promoción del Humanismo, los Valores y la Cultura de la Legalidad. Los Consejos Municipales se integrarán de la siguiente manera:
 
 *Párrafo reformado P.O.E. No. 42, del 21 de diciembre de 2024.*
 
@@ -302,7 +303,7 @@ IV. La Presidenta del DIF Municipal; y
 
 V. Las asociaciones de padres de familia del municipio.
 
-2\. La Presidencia del Consejo Municipal podrá́ invitar a personas, instituciones, organismos, dependencias municipales que por su experiencia, conocimientos o atribuciones, se vinculen con la materia de promoción del humanismo, los valores y cultura de la legalidad, previa aprobación de sus integrantes.
+2\. La Presidencia del Consejo Municipal podrá invitar a personas, instituciones, organismos, dependencias municipales que por su experiencia, conocimientos o atribuciones, se vinculen con la materia de promoción del humanismo, los valores y cultura de la legalidad, previa aprobación de sus integrantes.
 
 *Párrafo reformado P.O.E. No. 42, del 21 de diciembre de 2024.*
 
@@ -316,7 +317,7 @@ https://po.tamaulipas.gob.mx/wp-content/uploads/2024/12/cxlix-Ext.No\_.42-211224
 
 ###### ARTÍCULO 17.
 
-El Programa para la Promoción del Humanismo, los Valores y Cultura de la Legalidad del Estado de Tamaulipas, será́ el instrumento guía para orientar las políticas públicas y las acciones que en forma coordinada realicen los Poderes del Estado y los Ayuntamientos, así́ como las instituciones y organismos que integran el Consejo.
+El Programa para la Promoción del Humanismo, los Valores y Cultura de la Legalidad del Estado de Tamaulipas, será el instrumento guía para orientar las políticas públicas y las acciones que en forma coordinada realicen los Poderes del Estado y los Ayuntamientos, así como las instituciones y organismos que integran el Consejo.
 
 *Artículo reformado P.O.E. No. 42, del 21 de diciembre de 2024.*
 
@@ -326,7 +327,7 @@ https://po.tamaulipas.gob.mx/wp-content/uploads/2024/12/cxlix-Ext.No\_.42-211224
 
 El Consejo, en el diseño del Programa, deberá incluir los siguientes aspectos:
 
-I. Un diagnóstico de la situación que prevalezca en la materia de humanismo, valores en la familia y la sociedad, así́ como la identificación de la problemática a superar;
+I. Un diagnóstico de la situación que prevalezca en la materia de humanismo, valores en la familia y la sociedad, así como la identificación de la problemática a superar;
 
 *Fracción reformada P.O.E. No. 42, del 21 de diciembre de 2024.*
 
@@ -360,7 +361,7 @@ X. Establecer metodología de evaluación y seguimiento de las actividades que d
 
 ###### ARTÍCULO 19.
 
-Las autoridades encargadas de hacer cumplir el Programa colaborarán entre sí, intercambiando información, a fin de fortalecer las acciones encaminadas a promover el humanismo, los valores y la cultura de la legalidad.
+Las autoridades encargadas de hacer cumplir el Programa colaborarán entre sí, intercambiando información, a fin de fortalecer las acciones encaminadas a promover el humanismo, los valores y la cultura de la legalidad.
 
 *Artículo reformado P.O.E. No. 42, del 21 de diciembre de 2024.*
 
@@ -436,7 +437,7 @@ Dado en la residencia del Poder Ejecutivo, en Victoria, Capital del Estado de Ta
 
 ATENTAMENTE.- SUFRAGIO EFECTIVO. NO REELECCIÓN.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- EGIDIO TORRE CANTÚ.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.- HERMINIO GARZA PALACIOS.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. LXIV-524, DEL 21 DE ABRIL DE 2021 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 53, DEL 05 DE MAYO DE 2021.
 
@@ -446,7 +447,7 @@ ARTÍCULO ÚNICO. El presente Decreto entrará en vigor el día siguiente al de 
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
-ARTÍCULO SEGUNDO. El Consejo contará con un plazo de seis meses para realizar las modificaciones necesarias en el programa, en materia de humanismo.
+ARTÍCULO SEGUNDO. El Consejo contará con un plazo de seis meses para realizar las modificaciones necesarias en el programa, en materia de humanismo.
 
 LEY PARA LA PROMOCIÓN DE LOS VALORES Y LA CULTURA DE LA LEGALIDAD DEL ESTADO DE TAMAULIPAS.
 
@@ -468,4 +469,4 @@ Se adiciona el artículo 4 BIS.
 
 P.O. Extraordinario No. 42, del 21 de diciembre de 2024.
 
-ARTÍCULO ÚNICO. Se reforman la denominación de la Ley para la Promoción de los Valores y la Cultura de la Legalidad del Estado de Tamaulipas, y los artículos 1, párrafo 2; 2, 3; 4 BIS, fracciones I y IV; 5; 7; 8, párrafo 1; 13, fracciones I a la VI; 16, párrafo 1 y 2; 17; 18, fracciones I, III y IX; 19 y 20, fracciones I, II, III, V, y VII; y se adiciona una fracción V Bis al artículo 4.
+ARTÍCULO ÚNICO. Se reforman la denominación de la Ley para la Promoción de los Valores y la Cultura de la Legalidad del Estado de Tamaulipas, y los artículos 1, párrafo 2; 2, 3; 4 BIS, fracciones I y IV; 5; 7; 8, párrafo 1; 13, fracciones I a la VI; 16, párrafo 1 y 2; 17; 18, fracciones I, III y IX; 19 y 20, fracciones I, II, III, V, y VII; y se adiciona una fracción V Bis al artículo 4.

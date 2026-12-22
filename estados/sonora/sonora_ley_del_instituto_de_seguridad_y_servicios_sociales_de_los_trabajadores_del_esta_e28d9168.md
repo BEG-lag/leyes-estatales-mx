@@ -4,12 +4,13 @@ slug: sonora_ley_del_instituto_de_seguridad_y_servicios_sociales_de_los_trabajad
 kind: ley
 jurisdiction: Sonora
 last_reform: '2025-12-31'
-articles: 182
+articles: 183
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2026/03/L6S698WnCHvXcFGxMnCWteloO6aptvXd.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-31'
 ---
 
 # Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado de Sonora (ISSSTESON)
@@ -594,7 +595,9 @@ Se deroga.
 
 Se deroga.
 
-ARTICULO 50-Ñ.- Se deroga.
+###### ARTICULO 50-Ñ.
+
+Se deroga.
 
 ###### ARTICULO 50-O.
 
@@ -1714,49 +1717,49 @@ ARTÍCULO DÉCIMO SEGUNDO.- Durante un plazo no mayor de dos años contados a pa
 
 ARTÍCULO DÉCIMO TERCERO.- La Junta Directiva del Instituto Seguridad y Servicios Sociales de los trabajadores del Estado de Sonora deberá emitir, dentro de un plazo de cuarenta y cinco días hábiles contados a partir de la entrada en vigor de este Decreto, las Bases, Convocatorias y el Reglamento a que se refiere el artículo 120 BIS de la misma.
 
-TRANSITORIOS DEL DECRETO 86
+**TRANSITORIOS DEL DECRETO 86**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
 ARTÍCULO SEGUNDO.- A la entrada en vigor del presente Decreto, se derogan todas aquellas disposiciones que se contrapongan al mismo.
 
-TRANSITORIOS DEL DECRETO 114
+**TRANSITORIOS DEL DECRETO 114**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Sonora.
 
 ARTÍCULO SEGUNDO.- El Ejecutivo del Estado, en un plazo de 90 días naturales a partir de la entrada en vigor del presente Decreto, realizará las modificaciones pertinentes en las disposiciones reglamentarias de la materia.
 
-TRANSITORIOS DEL DECRETO 8
+**TRANSITORIOS DEL DECRETO 8**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 12
+**TRANSITORIOS DEL DECRETO 12**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 166
+**TRANSITORIOS DEL DECRETO 166**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado.
 
 ARTÍCULO SEGUNDO.- La titular del Ejecutivo del Estado, a través del Secretario del Ramo, deberá de difundir entre las y los sonorenses, el derecho que tienen las mujeres embarazadas de recibir la asistencia médica necesaria, cuando se encuentren ante una urgencia obstétrica independientemente de su derechohabiencia o afiliación a cualquier esquema de aseguramiento.
 
-TRANSITORIO DEL DECRETO 204
+**TRANSITORIO DEL DECRETO 204**
 
-ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
+ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIO DEL DECRETO 211
+**TRANSITORIO DEL DECRETO 211**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor a los seis meses contados a partir de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIO DEL DECRETO 146
+**TRANSITORIO DEL DECRETO 146**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 55
+**TRANSITORIO DEL DECRETO 55**
 
 ARTÍCULO UNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 84
+**TRANSITORIOS DEL DECRETO 84**
 
 ARTÍCULO PRIMERO. - El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -1814,7 +1817,7 @@ DECRETO 55; B. O. No. 2, sección I, de fecha 07 de julio de 2022, que reforman 
 
 DECRETO 84; B. O. EDICIÓN ESPECIAL, de fecha 31 de diciembre de 2025, que adiciona un artículo 9 Ter.
 
-I N D I C E
+INDICE
 
 LEY DEL INSTITUTO DE SEGURIDAD Y SERVICIOS SOCIALES DE LOS TRABAJADORES DEL ESTADO DE SONORA 1
 
@@ -1926,6 +1929,6 @@ CAPITULO DECIMOTERCERO 37
 
 DISPOSICIONES GENERALES 37
 
-T R A N S I T O R I O S 37
+TRANSITORIOS 37
 
-I N D I C E 44
+INDICE 44

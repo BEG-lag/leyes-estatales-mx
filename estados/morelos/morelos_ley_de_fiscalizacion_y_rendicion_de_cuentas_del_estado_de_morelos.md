@@ -3,9 +3,10 @@ title: Ley de Fiscalización y Rendición de Cuentas del Estado de Morelos
 slug: morelos_ley_de_fiscalizacion_y_rendicion_de_cuentas_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2024-09-04'
 articles: 111
 source: https://marcojuridico.morelos.gob.mx/documentos/2844/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
 audit: publicado
@@ -831,7 +832,7 @@ VIII. No haber sido inhabilitado para desempeñar un empleo, cargo o comisión e
 
 *REFORMA VIGENTE: Se reforma la fracción I y se adiciona una fracción VI al artículo 75, recorriéndose en su orden las subsecuentes, por ARTÍCULO QUINTO dispositivo del Decreto No. 2352, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343, de fecha 2024/09/04. Vigencia 2024/09/05. Antes decía: Artículo 73. …*
 
-I. Ser ciudadano mexicano por nacimiento, de preferencia morelense, y estar en pleno ejercicio de sus derechos políticos y civiles;
+*I. Ser ciudadano mexicano por nacimiento, de preferencia morelense, y estar en pleno ejercicio de sus derechos políticos y civiles;*
 
 *REFORMA VIGENTE.- Derogada la fracción III por el artículo sexto del Decreto No. 2589, publicado en el Periódico Oficial “Tierra y Libertad” número 5578 de fecha 2018/02/15. Antes decía: III. No tener más de sesenta y cinco años de edad, ni menos de treinta y cinco, el día de la designación;*
 

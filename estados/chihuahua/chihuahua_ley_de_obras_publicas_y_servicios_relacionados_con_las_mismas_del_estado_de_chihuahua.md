@@ -3,7 +3,7 @@ title: Ley de Obras Públicas y Servicios Relacionados con las Mismas del Estado
 slug: chihuahua_ley_de_obras_publicas_y_servicios_relacionados_con_las_mismas_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2019-01-01'
+last_reform: '2026-01-24'
 articles: 126
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1329.doc
 publisher: H. Congreso del Estado de Chihuahua

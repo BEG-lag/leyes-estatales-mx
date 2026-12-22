@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-09-04'
+audit_note: 'El congreso aprobó el 26-11-2026 el decreto 587, que la reforma. No se pudo confirmar si ya se publicó: revisa el periódico oficial.'
 ---
 
 # Ley del Notariado del Estado de Sinaloa
@@ -1840,9 +1842,7 @@ EL SECRETARIO GENERAL DE GOBIERNO
 
 JUAN LUIS TORRES VEGA
 
-\- - - - - - - - -
-
-TRANSITORIOS DE LAS REFORMAS:
+**TRANSITORIOS DE LAS REFORMAS:**
 
 *Fe de erratas publicada en el Periódico Oficial N° 126 de 21 de octubre de 1998.*
 

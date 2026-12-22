@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2011-06-29'
 ---
 
 # Ley de Centros Ecoturísticos de Autogestión Comunitaria para el Estado de Chiapas

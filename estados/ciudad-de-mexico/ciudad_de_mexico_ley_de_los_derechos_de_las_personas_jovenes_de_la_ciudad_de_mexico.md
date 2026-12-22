@@ -8,11 +8,23 @@ articles: 167
 source: https://www.congresocdmx.gob.mx/archivo-9d44de8a682f58dce332fe18f5b4e5cfeb9313b7.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2023-06-12'
+pending_reforms:
+- published: '2026-08-21'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-08-22'
+  articles:
+  - '16'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 21-08-2026 que este texto no incluye.
 ---
 
 # Ley de los Derechos de las Personas Jóvenes de la Ciudad de México
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO I · OBJETO Y ÁMBITO DE APLICACIÓN DE LA LEY
 
 ###### Artículo 1.
 
@@ -118,7 +130,7 @@ XXXVIII. Sistema: Sistema para el Desarrollo, Participación, Promoción y Prote
 
 XXXIX. Transversalidad. Es el proceso que permite garantizar la incorporación de la perspectiva de juvenil y de género con el objetivo de valorar las implicaciones que tiene para las mujeres y los hombres cualquier acción que se programe, tratándose de legislación, políticas públicas, actividades administrativas, económicas y culturales en las instituciones públicas y privadas;
 
-C A P Í T U L O I I D E L O S P R I N C I P I O S F U N D A M E N T A L E S
+#### CAPÍTULO II · DE LOS PRINCIPIOS FUNDAMENTALES
 
 ###### Artículo 3.
 
@@ -152,15 +164,15 @@ Las personas jóvenes tienen derecho a participar en los asuntos que les interes
 
 Se reconoce el derecho de las personas jóvenes a vivir de conformidad con prácticas culturales y comunitarias, incluyendo las relativas a su condición y costumbres como integrantes de un pueblo originario o indígena, siempre y cuando estas prácticas no sean contrarias o lesivas a otros derechos humanos reconocidos en el ordenamiento jurídico interno e instrumentos internacionales de derechos humanos que deban aplicarse en el Distrito Federal, de acuerdo a la Constitución Política de los Estados Unidos Mexicanos.
 
-T Í T U L O S E G U N D O D E L O S D E R E C H O S D E L A S P E R S O N A S J Ó V E N E S
+### TÍTULO SEGUNDO · DE LOS DERECHOS DE LAS PERSONAS JÓVENES
 
-C A P Í T U L O I D E R E C H O S Y S E G U R I D A D P E R S O N A L E S
+#### CAPÍTULO I · DERECHOS Y SEGURIDAD PERSONALES
 
 ###### Artículo 10.
 
 Las personas jóvenes tienen derecho a la igualdad ante la ley, al respeto de su libertad, al ejercicio de la misma, a una protección legal sin distinción alguna, así como al debido proceso. Prohibiéndose cualquier acto de persecución, represión del pensamiento y dignidad de la persona, así como, en general, todo acto que atente contra su seguridad e integridad física y mental.
 
-C A P Í T U L O I I D E L D E R E C H O A L A P R O M O C I Ó N D E L T R A B A J O
+#### CAPÍTULO II · DEL DERECHO A LA PROMOCIÓN DEL TRABAJO
 
 ###### Artículo 11.
 
@@ -220,7 +232,7 @@ b) Consolidar su incorporación a la actividad económica mediante una ocupació
 
 c) Establecer mecanismos para garantizar los derechos de las personas jóvenes en el área laboral en condiciones de igualdad y no discriminación.
 
-C A P Í T U L O I I I D E L F O R T A L E C I M I E N T O E I N C E N T I V O A J Ó V E N E S E M P R E N D E D O R E S
+#### CAPÍTULO III · DEL FORTALECIMIENTO E INCENTIVO A JÓVENES EMPRENDEDORES
 
 ###### Artículo 15.
 
@@ -264,7 +276,7 @@ IV. Aplicación de tecnologías de vanguardia en el desarrollo de sus procesos p
 
 VI. Proyectos productivos en las regiones o comunidades en los que se creen empleos para que los jóvenes se arraiguen en sus comunidades.
 
-C A P Í T U L O I V D E L D E R E C H O A L A E D U C A C I Ó N
+#### CAPÍTULO IV · DEL DERECHO A LA EDUCACIÓN
 
 ###### Artículo 20.
 
@@ -330,7 +342,7 @@ II. Se dispondrán con precisión las sanciones que ameritará cada una de estas
 
 El Gobierno implementará un programa de becas educativas que incentiven a las personas jóvenes a permanecer en el sistema educativo y desarrollar mecanismos de reinserción educativa para personas jóvenes que sean madres o padres.
 
-C A P Í T U L O V D E L D E R E C H O A L A S A L U D
+#### CAPÍTULO V · DEL DERECHO A LA SALUD
 
 ###### Artículo 28.
 
@@ -372,7 +384,7 @@ El Gobierno tomará las medidas necesarias para que se garantice el derecho de t
 
 Los servicios de interrupción legal del embarazo solicitados por las mujeres jóvenes, se realizarán en condiciones de atención médica segura, pertinente, oportuna y adecuada, con pleno respeto a su dignidad humana y autonomía, en los términos previstos en esta Ley y en las demás disposiciones jurídicas aplicables, y deberá prestarse libres de prejuicios y malos tratos.
 
-C A P Í T U L O V I P R E V E N C I Ó N Y A T E N C I Ó N D E L A O B E S I D A D Y P A T R O N E S A L I M E N T I C I O S Y D E A C T I V I D A D N O S A L U D A B L E S
+#### CAPÍTULO VI · PREVENCIÓN Y ATENCIÓN DE LA OBESIDAD Y PATRONES ALIMENTICIOS Y DE ACTIVIDAD NO SALUDABLES
 
 ###### Artículo 34.
 
@@ -390,9 +402,7 @@ La atención de estos trastornos alimenticios es prioritaria para el Sistema de 
 
 El Gobierno deberá promover que los medios de comunicación se comprometan a evitar las campañas con publicidad engañosa y estimulará mediante distintos mecanismos la difusión de publicidad que promueva hábitos y patrones de consumo informado y saludable.
 
-C A P Í T U L O V I I
-
-D E L O S D E R E C H O S S E X U A L E S Y D E R E C H O S R E P R O D U C T I V O S
+#### CAPÍTULO VII · DE LOS DERECHOS SEXUALES Y DERECHOS REPRODUCTIVOS
 
 ###### Artículo 37.
 
@@ -442,9 +452,7 @@ El Gobierno apoyará y orientará en el ámbito de sus facultades, a que las per
 
 El Gobierno proporcionará en la medida de sus posibilidades operativas y presupuestales los servicios de orientación sexual integral a las personas jóvenes que les permita abordar, asumir y ejercer su identidad sexo-genérica. Este artículo se ajustará a lo dispuesto en el artículo 135 Quater del Código Civil vigente en el Distrito Federal.
 
-C A P Í T U L O V I I I
-
-D E L D E R E C H O D E L A S P E R S O N A S J Ó V E N E S Q U E V I V E N C O N D I S C A P A C I D A D
+#### CAPÍTULO VIII · DEL DERECHO DE LAS PERSONAS JÓVENES QUE VIVEN CON DISCAPACIDAD
 
 ###### Artículo 41.
 
@@ -464,7 +472,7 @@ El Gobierno, a través del Plan dispondrá de los recursos y medios para asegura
 
 Las empresas que contraten a personas jóvenes con discapacidad recibirán los beneficios fiscales que para tal efecto establezca el Código Fiscal del Distrito Federal.
 
-C A P Í T U L O I X D E R E C H O A L A P R O T E C C I Ó N S O C I A L
+C A P Í T U L O I X DERECHO A LA PROTECCIÓN SOCIAL
 
 ###### Artículo 45.
 
@@ -476,7 +484,7 @@ Las autoridades darán trato especial y preferente a las personas jóvenes que s
 
 C A P Í T U L O X
 
-D E L A S P E R S O N A S J Ó V E N E S Q U E V I V E N Y S O B R E V I V E N E N C A L L E
+DE LAS PERSONAS JÓVENES QUE VIVEN Y SOBREVIVEN EN CALLE
 
 ###### Artículo 46.
 
@@ -508,7 +516,7 @@ El Gobierno, mediante la Secretaría de Desarrollo Social y el Sistema para el D
 
 El Gobierno en el Plan creará programas integrales dirigidos a las personas jóvenes que viven y sobreviven en calle, diseñados e implementados a partir de un enfoque de derechos humanos a fin de evitar su discriminación.
 
-C A P Í T U L O X I D E L D E R E C H O A L D E P O R T E
+C A P Í T U L O X I DEL DERECHO AL DEPORTE
 
 ###### Artículo 52.
 
@@ -524,9 +532,7 @@ El Gobierno a través del Plan, fomentará que las personas jóvenes cuenten con
 
 El Gobierno impulsará los mecanismos para el acceso de todas las personas jóvenes a la práctica deportiva y al disfrute de espectáculos deportivos así como un programa de promoción y apoyo para las iniciativas deportivas juveniles.
 
-C A P Í T U L O X I I
-
-D E L D E R E C H O A L A C U L T U R A , A L A R T E , A L A C I E N C I A Y A L A R E C R E A C I Ó N
+#### CAPÍTULO XII · DEL DERECHO A LA CULTURA, AL ARTE, A LA CIENCIA Y A LA RECREACIÓN
 
 ###### Artículo 54.
 
@@ -576,9 +582,7 @@ El Gobierno en el Plan diseñará y promoverá una política de recreación que,
 
 Las autoridades promoverán y garantizarán las expresiones culturales de las personas jóvenes y el intercambio cultural a nivel nacional e implementarán mecanismos para el acceso de éstas a distintas manifestaciones culturales, además de un sistema promotor de iniciativas culturales juveniles, poniendo énfasis en rescatar elementos culturales de los sectores populares y los pueblos y comunidades indígenas asentados en el territorio de la Ciudad de México.
 
-C A P Í T U L O X I I I
-
-D E L D E R E C H O A L A I D E N T I D A D , P E R S O N A L I D A D I N T I M I D A D E I M A G E N P R O P I A
+#### CAPÍTULO XIII · DEL DERECHO A LA IDENTIDAD, PERSONALIDAD INTIMIDAD E IMAGEN PROPIA
 
 ###### Artículo 62.
 
@@ -594,9 +598,7 @@ Como parte de este reconocimiento, el Gobierno a través del Plan, establecerá 
 
 El Gobierno formulará las medidas y políticas, en los términos de la legislación aplicable, para establecer programas de capacitación del servicio público con el fin de evitar cualquier tipo de explotación indebida de la imagen de las personas jóvenes que merme su dignidad personal. Asimismo, establecerá programas de capacitación del servicio público para evitar que las formas de identidad y expresión lícitas de las personas jóvenes, en lo individual o colectivo, sean motivo de discriminación.
 
-C A P Í T U L O X I V
-
-D E L D E R E C H O A L R E S P E T O Y F O R T A L E C I M I E N T O D E L A I D E N T I D A D C O L E C T I V A D E L A S P E R S O N A S J Ó V E N E S
+#### CAPÍTULO XIV · DEL DERECHO AL RESPETO Y FORTALECIMIENTO DE LA IDENTIDAD COLECTIVA DE LAS PERSONAS JÓVENES
 
 ###### Artículo 65.
 
@@ -608,7 +610,7 @@ El Gobierno, por medio del Instituto, promoverá mecanismos para que las persona
 
 La identidad juvenil debe contribuir al desarrollo armónico de la sociedad, al respeto de los derechos e intereses de terceros, sean éstos públicos o privados.
 
-C A P I T U L O X V D E R E C H O A L A P A Z Y A U N A V I D A L I B R E D E V I O L E N C I A
+C A P I T U L O X V DERECHO A LA PAZ Y A UNA VIDA LIBRE DE VIOLENCIA
 
 ###### Artículo 67.
 
@@ -618,9 +620,7 @@ Las personas jóvenes tienen derecho a la paz y a una vida libre de violencia, e
 
 El Gobierno en el Plan impulsará acciones para que las personas jóvenes tengan acceso a una vida libre de todo tipo de violencias, promoviendo el respeto a los Derechos Humanos y una cultura de legalidad y de paz, con enfoque de justicia, enfatizando la erradicación y prevención de la violencia de género, de manera específica, respecto a la vida sexual y reproductiva de las mujeres.
 
-C A P Í T U L O X V I
-
-D E L D E R E C H O A L A P L E N A P A R T I C I P A C I Ó N S O C I A L Y P O L Í T I C A Y A L A C C E S O A L A I N F O R M A C I Ó N
+#### CAPÍTULO XVI · DEL DERECHO A LA PLENA PARTICIPACIÓN SOCIAL Y POLÍTICA Y AL ACCESO A LA INFORMACIÓN
 
 ###### Artículo 69.
 
@@ -662,7 +662,7 @@ IV. Establecerán programas tendentes a contrarrestar los contenidos nocivos tra
 
 Las personas jóvenes tendrán derecho al acceso a la información pública y a la protección de sus datos personales, conforme a la legislación aplicable. Los funcionarios estarán obligados a proporcionarles todo tipo de información de acuerdo a las disposiciones legales en la materia, así como promover la accesibilidad a las nuevas tecnologías de información y las comunicaciones; homologando los criterios y espacios donde se proporcione, difunda o coloque información pública para personas jóvenes invidentes y débiles visuales, a quienes se les garantizará el acceso pleno a la información pública en los medios adecuados.
 
-C A P Í T U L O X V I I D E L D E R E C H O A L A L I B E R T A D , L I B R E A S O C I A C I Ó N Y O R G A N I Z A C I Ó N
+#### CAPÍTULO XVII · DEL DERECHO A LA LIBERTAD, LIBRE ASOCIACIÓN Y ORGANIZACIÓN
 
 ###### Artículo 76.
 
@@ -686,7 +686,7 @@ I. Atender a sus necesidades de reunión, asociación, expresión y participaci�
 
 II. Facilitar el movimiento dentro de su comunidad y de la Ciudad, así como el uso legítimo de los espacios públicos.
 
-C A P Í T U L O X V I I I D E L D E R E C H O A L A C C E S O , G E S T I Ó N Y P R O M O C I Ó N D E L A S T E C N O L O G Í A S D E L A I N F O R M A C I Ó N Y L A C O M U N I C A C I Ó N
+#### CAPÍTULO XVIII · DEL DERECHO AL ACCESO, GESTIÓN Y PROMOCIÓN DE LAS TECNOLOGÍAS DE LA INFORMACIÓN Y LA COMUNICACIÓN
 
 ###### Artículo 80.
 
@@ -698,7 +698,7 @@ El Gobierno, en coordinación con el Instituto, establecerá las políticas para
 
 A través de la Procuraduría General de Justicia del Distrito Federal y demás Secretarias u organismos que corresponda, se generarán campañas de prevención para evitar que las personas jóvenes sean víctimas de delitos informáticos, trata de personas o delitos sexuales.
 
-C A P Í T U L O X I X D E L D E R E C H O A U N M E D I O A M B I E N T E S A N O
+#### CAPÍTULO XIX · DEL DERECHO A UN MEDIO AMBIENTE SANO
 
 ###### Artículo 82.
 
@@ -706,7 +706,7 @@ Las personas jóvenes tienen derecho a un medio ambiente sano y equilibrado, as�
 
 Ante el ejercicio de este derecho deberán tomarse en cuenta los usos y costumbres de las comunidades indígenas y de los integrantes de un pueblo o barrio originario en el Distrito Federal.
 
-C A P Í T U L O X X D E L D E R E C H O A L A S F A M I L I A S
+C A P Í T U L O X X DEL DERECHO A LAS FAMILIAS
 
 ###### Artículo 83.
 
@@ -718,7 +718,7 @@ Las autoridades deberán crear políticas públicas y facilitar las condiciones 
 
 Las personas jóvenes tienen derecho a la formación de una familia, a la libre elección de la pareja, a la vida en común y al matrimonio dentro de un marco de igualdad entre sus integrantes de conformidad con la legislación aplicable, así como a la maternidad y paternidad responsable e informada.
 
-C A P Í T U L O X X I D E L D E R E C H O A L D E S A R R O L L O I N T E G R A L
+#### CAPÍTULO XXI · DEL DERECHO AL DESARROLLO INTEGRAL
 
 ###### Artículo 85.
 
@@ -726,7 +726,7 @@ Las personas jóvenes tienen derecho al desarrollo humano, social, económico, p
 
 El Gobierno adoptará las medidas adecuadas para impulsar y mantener programas enfocados a la promoción de los derechos humanos de las personas jóvenes en el área rural y urbana.
 
-C A P Í T U L O X X I I D E L D E R E C H O A L A V I V I E N D A
+#### CAPÍTULO XXII · DEL DERECHO A LA VIVIENDA
 
 ###### Artículo 86.
 
@@ -738,7 +738,7 @@ Por vivienda adecuada se entenderá aquella en que se garantice como mínimo la 
 
 El Gobierno fomentará el acceso de las personas jóvenes a recursos destinados a la obtención y mejoramiento de su vivienda, en términos de la legislación aplicable.
 
-C A P Í T U L O X X I I I D E L D E R E C H O A U N A A L I M E N T A C I Ó N A D E C U A D A
+#### CAPÍTULO XXIII · DEL DERECHO A UNA ALIMENTACIÓN ADECUADA
 
 ###### Artículo 88.
 
@@ -748,9 +748,9 @@ Las personas jóvenes tienen derecho a una alimentación y nutrición adecuadas 
 
 Las autoridades en el ámbito de sus competencias deberán garantizar la alimentación nutritiva, suficiente y de calidad de las personas jóvenes.
 
-T Í T U L O T E R C E R O
+### TÍTULO TERCERO · DE LA POLÍTICA PÚBLICA CON PERSPECTIVA DE JUVENTUD
 
-D E L A P O L Í T I C A P Ú B L I C A C O N P E R S P E C T I V A D E J U V E N T U D C A P Í T U L O I D E L A P O L Í T I C A D E L D I S T R I T O F E D E R A L E N M A T E R I A D E J U V E N T U D
+#### CAPÍTULO I · DE LA POLÍTICA DEL DISTRITO FEDERAL EN MATERIA DE JUVENTUD
 
 ###### Artículo 90.
 
@@ -776,7 +776,7 @@ VIII. Establecer medidas que aseguren la corresponsabilidad en los planes, progr
 
 IX. La utilización de políticas de trato no discriminatorio hacia las personas jóvenes en el ámbito administrativo y su fomento en la totalidad de las relaciones sociales;
 
-C A P Í T U L O I I D E L O S I N S T R U M E N T O S D E L A P O L Í T I C A E N M A T E R I A D E J U V E N T U D
+#### CAPÍTULO II · DE LOS INSTRUMENTOS DE LA POLÍTICA EN MATERIA DE JUVENTUD
 
 ###### Artículo 91.
 
@@ -804,11 +804,9 @@ El Instituto de la Juventud del Distrito Federal, fungirá como la Secretaría E
 
 La Comisión de Derechos Humanos del Distrito Federal, el Instituto De Acceso a la Información Pública del Distrito Federal, el Instituto Electoral del Distrito Federal, la Universidad Autónoma de la Ciudad de México, el Consejo de Evaluación del Desarrollo Social y el Consejo Joven son los encargados de la observancia en el seguimiento, evaluación y monitoreo de la Política del Distrito Federal en Materia de Juventud a través del Sistema.
 
-T Í T U L O C U A R T O
+### TÍTULO CUARTO · DEL SISTEMA DE PROMOCIÓN, DESARROLLO, PARTICIPACIÓN Y PROTECCIÓN DE LOS DERECHOS DE LAS PERSONAS JÓVENES EN EL DISTRITO FEDERAL
 
-D E L S I S T E M A D E P R O M O C I Ó N , D E S A R R O L L O , P A R T I C I P A C I Ó N Y P R O T E C C I Ó N D E L O S D E R E C H O S D E L A S P E R S O N A S J Ó V E N E S E N E L D I S T R I T O F E D E R A L
-
-C A P Í T U L O I R E G L A S G E N E R A L E S
+#### CAPÍTULO I · REGLAS GENERALES
 
 ###### Artículo 96.
 
@@ -844,11 +842,9 @@ V. Serán invitados permanentes del Sistema y el Gabinete de juventud, sin detri
 
 Las determinaciones de los integrantes del Sistema se tomarán por mayoría simple y el voto de calidad recaerá en su titular.
 
-T Í T U L O Q U I N T O D E L A S A T R I B U C I O N E S D E L O S Ó R G A N O S , A U T O R I D A D E S Y O R G A N I Z A C I O N E S I N T E G R A N T E S D E L S I S T E M A
+### TÍTULO QUINTO · DE LAS ATRIBUCIONES DE LOS ÓRGANOS, AUTORIDADES Y ORGANIZACIONES INTEGRANTES DEL SISTEMA
 
-C A P I T U L O I
-
-D E L A S A T R I B U C I O N E S D E L O S I N T E G R A N T E S D E L G A B I N E T E
+#### CAPITULO I · DE LAS ATRIBUCIONES DE LOS INTEGRANTES DEL GABINETE
 
 ###### Artículo 99.
 
@@ -1328,7 +1324,7 @@ II. Elaborar la Estrategia de Prevención de Embarazo Adolescente de la Ciudad d
 
 III. Las demás que prevea esta ley y demás ordenamientos jurídicos aplicables.
 
-C A P Í T U L O I I A T R I B U C I O N E S D E L Ó R G A N O J U R I S D I C C I O N A L
+#### CAPÍTULO II · ATRIBUCIONES DEL ÓRGANO JURISDICCIONAL
 
 ###### Artículo 126.
 
@@ -1348,7 +1344,7 @@ III.- Capacitar y difundir entre los jueces, magistrados y órganos jurisdiccion
 
 IV. Las demás que prevea esta Ley, y demás ordenamientos jurídicos aplicables.
 
-C A P Í T U L O I I I D E L C O N S E J O J O V E N Y L A C O N F E R E N C I A J U V E N I L
+#### CAPÍTULO III · DEL CONSEJO JOVEN Y LA CONFERENCIA JUVENIL
 
 ###### Artículo 127.
 
@@ -1406,13 +1402,9 @@ La Conferencia Juvenil tendrá, entre otras finalidades, generar propuestas sobr
 
 Los lineamientos de operación de la Conferencia Juvenil se preverán en el Reglamento de la presente Ley.
 
-T Í T U L O S E X T O
+### TÍTULO SEXTO · DE LAS FUNCIONES Y ATRIBUCIONES DEL INSTITUTO DE LA JUVENTUD
 
-D E L A S F U N C I O N E S Y A T R I B U C I O N E S D E L I N S T I T U T O D E L A J U V E N T U D
-
-C A P Í T U L O I
-
-D E L I N S T I T U T O D E L A J U V E N T U D D E L D I S T R I T O F E D E R A L
+#### CAPÍTULO I · DEL INSTITUTO DE LA JUVENTUD DEL DISTRITO FEDERAL
 
 ###### Artículo 135.
 
@@ -1518,7 +1510,7 @@ El patrimonio del Instituto está constituido por los bienes, derechos y obligac
 
 El Instituto deberá contar con los recursos humanos y materiales suficientes para garantizar el diseño, implementación y evaluación de las políticas públicas en el siguiente ejercicio fiscal después de la publicación de la presente Ley,
 
-S e c c i ó n P r i m e r a D e L a J u n t a D e G o b i e r n o
+##### Sección Primera · De La Junta De Gobierno
 
 ###### Artículo 142.
 
@@ -1572,7 +1564,7 @@ La Junta de Gobierno será presidida por la persona titular de la Jefatura de Go
 
 El Instituto realizará las funciones de Secretaría Técnica de la Junta de Gobierno y tendrá las atribuciones que se establezcan en el Reglamento de esta Ley.
 
-S e c c i ó n S e g u n d a D e L a P e r s o n a T i t u l a r D e l I n s t i t u t o
+##### Sección Segunda · De La Persona Titular Del Instituto
 
 ###### Artículo 147.
 
@@ -1612,7 +1604,7 @@ II. Las subdirecciones de área; y
 
 III. Las jefaturas de Unidad Departamental.
 
-C A P Í T U L O V D E L A P R O T E C C I Ó N , A T E N C I Ó N Y O R I E N T A C I Ó N D E L A S A L C A L D Í A S A L A J U V E N T U D
+#### CAPÍTULO V · DE LA PROTECCIÓN, ATENCIÓN Y ORIENTACIÓN DE LAS ALCALDÍAS A LA JUVENTUD
 
 ###### Artículo 150.
 
@@ -1636,9 +1628,9 @@ II. Planear, organizar, desarrollar, administrar, supervisar y dar seguimiento a
 
 III. Ejecutar y dar seguimiento al Plan General de Trabajo Territorial en materia de Juventud desde una perspectiva transversal e incluyente en su demarcación y que deberá sujetarse a lo que establezca el Plan Estratégico en materia de juventud.
 
-T Í T U L O S É P T I M O D E L A P A R T I C I P A C I Ó N C I U D A D A N A E N L A S P O L Í T I C A S D E J U V E N T U D C A P I T U L O I D E L A R E D D E I N T E R C A M B I O D E
+### TÍTULO SÉPTIMO · DE LA PARTICIPACIÓN CIUDADANA EN LAS POLÍTICAS DE JUVENTUD CAPITULO I DE LA RED DE INTERCAMBIO DE
 
-I N F O R M A C I Ó N S O B R E L A R E A L I D A D J U V E N I L E N L A C I U D A D D E M É X I C O
+INFORMACIÓN SOBRE LA REALIDAD JUVENIL EN LA CIUDAD DE MÉXICO
 
 ###### Artículo 152.
 
@@ -1656,9 +1648,7 @@ A la Red Juvenil le serán aplicables las disposiciones de la Ley de Transparenc
 
 Los integrantes de la Red Juvenil tienen derecho a proponer y presentar diagnósticos, programas y proyectos ante el Instituto y el Consejo, relacionados con las temáticas juveniles, y en particular, a conocer de la elaboración del Plan, en los términos de la legislación del Distrito Federal aplicable.
 
-C A P Í T U L O I I
-
-D E L P L A N E S T R A T É G I C O P A R A L A P R O M O C I Ó N , D E S A R R O L L O , P A R T I C I P A C I Ó N Y P R O T E C C I Ó N D E L O S D E R E C H O S D E L A S P E R S O N A S J Ó V E N E S E N L A C I U D A D D E M É X I C O
+#### CAPÍTULO II · DEL PLAN ESTRATÉGICO PARA LA PROMOCIÓN, DESARROLLO, PARTICIPACIÓN Y PROTECCIÓN DE LOS DERECHOS DE LAS PERSONAS JÓVENES EN LA CIUDAD DE MÉXICO
 
 ###### Artículo 155.
 
@@ -1768,7 +1758,7 @@ XXIV. En el Plan se incluirán políticas dirigidas a las personas jóvenes inte
 
 XXV. El Plan incluirá políticas de promoción y construcción de viviendas para personas jóvenes en las modalidades de primera vivienda, vivienda para estudiantes o vivienda para padres y madres jóvenes, además de establecer créditos accesibles y acciones de cooperativismo para que las personas jóvenes puedan acceder a ellas, en los términos de la legislación aplicable.
 
-C A P Í T U L O I I I D E L F O N D O D E A P O Y O A P R O Y E C T O S J U V E N I L E S
+#### CAPÍTULO III · DEL FONDO DE APOYO A PROYECTOS JUVENILES
 
 ###### Artículo 158.
 
@@ -1776,7 +1766,7 @@ El Gobierno del Distrito Federal por conducto de la Secretaria de Finanzas, en c
 
 Dicho Fondo tendrá el objetivo de apoyar iniciativas juveniles autónomas, que surjan desde las personas jóvenes, colectivos, cooperativas y organizaciones civiles que trabajen con y para las personas jóvenes y que den respuesta a sus intereses y proyectos.
 
-C A P Í T U L O I V D E L P R E M I O D E L A J U V E N T U D D E L A C I U D A D D E M É X I C O
+#### CAPÍTULO IV · DEL PREMIO DE LA JUVENTUD DE LA CIUDAD DE MÉXICO
 
 ###### Artículo 159.
 
@@ -1840,15 +1830,13 @@ El Premio de la Juventud de la Ciudad de México será entregado en sesión sole
 
 El Jurado tendrá las atribuciones que señale el Reglamento.
 
-C A P Í T U L O I V
-
-D E L A S S A N C I O N E S A P L I C A B L E S A L O S S E R V I D O R E S P Ú B L I C O S R E S P O N S A B L E S D E A P L I C A R L A P R E S E N T E L E Y
+#### CAPÍTULO IV · DE LAS SANCIONES APLICABLES A LOS SERVIDORES PÚBLICOS RESPONSABLES DE APLICAR LA PRESENTE LEY
 
 ###### Artículo 166.
 
 Los servidores públicos del Distrito Federal serán responsables por todo acto u omisión que viole, infrinja, incumpla o contraríe las disposiciones de esta Ley, y la Ley Federal de Responsabilidades de los Servidores Públicos.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO.- Se abroga la Ley de las y los Jóvenes del Distrito Federal, y su reglamento.
 
@@ -1866,7 +1854,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los nueve días del m
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los trece días del mes de agosto del año dos mil quince.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, HIRAM ALMEIDA ESTRADA.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, AMALIA DOLORES GARCÍA MEDINA.- FIRMA.- LA SECRETARIA DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES, ROSA ÍCELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- EL SECRETARIO DE MOVILIDAD, HÉCTOR SERRANO CORTÉS, FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, FELIPE DE JESÚS GUTIÉRREZ GUTIÉRREZ.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, SALOMÓN CHERTORIVSKI WOLDENBERG.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, TANYA MÜLLER GARCÍA.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, EDGAR OSWALDO TUNGÜÍ RODRÍGUEZ.- FIRMA.- EL SECRETARIO DE TURISMO, MIGUEL TORRUCO MÁRQUES.- FIRMA.- EL SECRETARIO DE CULTURA, EDUARDO VÁZQUEZ MARTÍN.- FIRMA.- EL SECRETARIO DE PROTECCIÓN CIVIL, FAUSTO LUGO GARCÍA.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, MARÍA ALEJANDRA BARRALES MAGDALENO.- FIRMA.- EL SECRETARIO DE FINANZAS, ÉDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE CIENCIA, TECNOLOGÍA E INNOVACIÓN, RENÉ RAÚL DRUCKER COLÍN.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE LOS DERECHOS DE LAS PERSONAS JÓVENES DE LA CIUDAD DE MÉXICO Y DE LA LEY DE PLANEACIÓN DEMOGRÁFICA Y ESTADÍSTICA PARA LA POBLACIÓN DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 19 DE ABRIL DE 2016.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE LOS DERECHOS DE LAS PERSONAS JÓVENES DE LA CIUDAD DE MÉXICO Y DE LA LEY DE PLANEACIÓN DEMOGRÁFICA Y ESTADÍSTICA PARA LA POBLACIÓN DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 19 DE ABRIL DE 2016.**
 
 PRIMERO.- Túrnese el presente Decreto al Jefe de Gobierno para efectos de su promulgación y publicación.
 
@@ -1880,7 +1868,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los quince días del 
 
 Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de la Constitución Política de los Estados Unidos Mexicanos; TRANSITORIOS PRIMERO, SEGUNDO y DÉCIMO CUARTO del Decreto por el que se declaran reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los treinta y un días del mes de marzo del año dos mil dieciséis.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE FINANZAS, ÉDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 159, 160, SE ADICIONA UNA FRACCIÓN VIII AL ARTÍCULO 161, Y SE REFORMA DEL ARTÍCULO 164 DE LA LEY DE LOS DERECHOS DE LAS PERSONAS JÓVENES EN LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 19 DE FEBRERO DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 159, 160, SE ADICIONA UNA FRACCIÓN VIII AL ARTÍCULO 161, Y SE REFORMA DEL ARTÍCULO 164 DE LA LEY DE LOS DERECHOS DE LAS PERSONAS JÓVENES EN LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 19 DE FEBRERO DE 2019.**
 
 PRIMERO. - El presente decreto entrará en vigor al día siguiente de su publicación.
 
@@ -1888,7 +1876,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintiocho días
 
 Con fundamento en lo dispuesto por los artículos 122, Apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7, párrafo primero, 10 fracción II, 12, y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los cinco días del mes de febrero del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ÍCELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUÍZ GUTIÉRREZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE LOS DERECHOS DE LAS PERSONAS JÓVENES, ASÍ COMO DE LA LEY ORGÁNICA DE LAS ALCALDÍAS, AMBOS ORDENAMIENTOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL DÍA 08 DE MAYO DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE LOS DERECHOS DE LAS PERSONAS JÓVENES, ASÍ COMO DE LA LEY ORGÁNICA DE LAS ALCALDÍAS, AMBOS ORDENAMIENTOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL DÍA 08 DE MAYO DE 2019.**
 
 PRIMERO. Publíquese en la Gaceta Oficial de la Ciudad de México y en el Diario Oficial de la Federación para su mayor difusión.
 
@@ -1912,7 +1900,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los siete días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3, fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintidós días del mes de noviembre del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 23, 25, 29 Y 30 DE LA LEY DE LOS DERECHOS DE LAS PERSONAS JÓVENES EN LA CIUDAD DE MÉXICO”. PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL DÍA 23 DE ENERO DE 2020.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 23, 25, 29 Y 30 DE LA LEY DE LOS DERECHOS DE LAS PERSONAS JÓVENES EN LA CIUDAD DE MÉXICO”. PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL DÍA 23 DE ENERO DE 2020.**
 
 PRIMERO.- Publíquese el presente Decreto en la Gaceta Oficial de la Ciudad de México y en el Diario Oficial de la Federación para su mayor difusión.
 
@@ -1922,7 +1910,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los siete días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintisiete días del mes noviembre del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUIZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 159, 161 Y 164 DE LA LEY DE LOS DERECHOS DE LAS PERSONAS JÓVENES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 24 DE MARZO DE 2020.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 159, 161 Y 164 DE LA LEY DE LOS DERECHOS DE LAS PERSONAS JÓVENES DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 24 DE MARZO DE 2020.**
 
 PRIMERO.- Publíquese el presente Decreto en la Gaceta Oficial de la Ciudad de México y en el Diario Oficial de la Federación para su mayor difusión.
 
@@ -1932,7 +1920,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los diecisiete días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintitrés días del mes marzo del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICAN LOS NUMERALES 4) Y 5) Y SE ADICIONAN LOS NUMERALES 6) Y 7) AL ARTÍCULO 159 DE LA LEY DE LOS DERECHOS DE LAS PERSONAS JÓVENES EN LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 02 DE JUNIO DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICAN LOS NUMERALES 4) Y 5) Y SE ADICIONAN LOS NUMERALES 6) Y 7) AL ARTÍCULO 159 DE LA LEY DE LOS DERECHOS DE LAS PERSONAS JÓVENES EN LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 02 DE JUNIO DE 2022.**
 
 Primero. Remítase a la persona titular de la Jefatura de Gobierno, para su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1942,7 +1930,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los diecisiete días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, al primer día del mes de junio del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 12; 14 INCISO B); 20 CUARTO PÁRRAFO; 25 FRACCIÓN I; 32 PRIMER PÁRRAFO; 157 FRACCIÓN VII, Y SE ADICIONAN UN TERCER PÁRRAFO RECORRIENDO EN SU ORDEN LOS SUBSECUENTES DEL ARTÍCULO 13, ASÍ COMO LOS PÁRRAFOS TERCERO Y CUARTO AL ARTÍCULO 38; TODOS DE LA LEY DE LOS DERECHOS DE LAS PERSONAS JÓVENES EN LA CIUDAD DE MÉXICO, PUBLICADO EN AL GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 12 DE JUNIO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 12; 14 INCISO B); 20 CUARTO PÁRRAFO; 25 FRACCIÓN I; 32 PRIMER PÁRRAFO; 157 FRACCIÓN VII, Y SE ADICIONAN UN TERCER PÁRRAFO RECORRIENDO EN SU ORDEN LOS SUBSECUENTES DEL ARTÍCULO 13, ASÍ COMO LOS PÁRRAFOS TERCERO Y CUARTO AL ARTÍCULO 38; TODOS DE LA LEY DE LOS DERECHOS DE LAS PERSONAS JÓVENES EN LA CIUDAD DE MÉXICO, PUBLICADO EN AL GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 12 DE JUNIO DE 2023.**
 
 Primero. Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

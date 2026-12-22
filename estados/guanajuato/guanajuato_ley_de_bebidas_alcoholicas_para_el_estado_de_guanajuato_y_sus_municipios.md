@@ -3,13 +3,14 @@ title: Ley de Bebidas Alcohólicas para el Estado de Guanajuato y sus Municipios
 slug: guanajuato_ley_de_bebidas_alcoholicas_para_el_estado_de_guanajuato_y_sus_municipios
 kind: ley
 jurisdiction: Guanajuato
-last_reform: '2026-01-01'
+last_reform: '2025-12-31'
 articles: 55
 source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3694/LBAEGM_REF_31Diciembre2025.doc
 publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-31'
 ---
 
 # Ley de Bebidas Alcohólicas para el Estado de Guanajuato y sus Municipios

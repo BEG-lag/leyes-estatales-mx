@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-14'
 ---
 
 # Ley de Transportes para el Estado de Durango
@@ -1804,8 +1805,6 @@ Dado en el Salón de Sesiones del H. Congreso del Estado, en Victoria de Durango
 
 DECRETO 70, 62 LEGISLATURA, PERIÓDICO OFICIAL 47 DE FECHA 13/06/2002
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 23, LXV LEGISLATURA, PERIÓDICO OFICIAL No. 48, DE FECHA 12 DE DICIEMBRE DE 2010.
 
 ARTÍCULO ÚNICO.‐ Se reforman el artículo 46, fracción XIV y 63 de la Ley de Transportes para el Estado de Durango.
@@ -1825,8 +1824,6 @@ El Ciudadano Gobernador Constitucional del Estado, sancionará, dispondrá se pu
 Dado en el Salón de Sesiones del Honorable Congreso del Estado en Victoria de Durango, Dgo., a los (30) treinta días del mes de noviembre del año (2010) dos mil diez.
 
 DIP. JOSÉ NIEVES GARCÍA CARO.-PRESIDENTE, DIP. ALEONSO PALACIO JAQUEZ.-SECRETARIO, DIP. FELIPE DE JESÚS GARZA GONZÁLEZ.-SECRETARIO. RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 84, LXVII LEGISLATURA, PERIODICO OFICIAL No. 19 DE 5 DE MARZO DE 2017.
 
@@ -1848,8 +1845,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. JORGE ALEJANDRO SALUM DEL PALACIO, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. SILVIA PATRICIA JIMÉNEZ DELGADO, SECRETARIA. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 536, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 17 EXTRAORDINARIO DE FECHA 25 DE MAYO DE 2021.
 
 ARTÍCULO ÚNICO: Se reforma la fracción I del artículo 19, y se reforma la fracción XII del artículo 46, todos de la Ley de Transportes para el Estado de Durango.
@@ -1868,8 +1863,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTE; DIP. MARIA ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. RAMON ROMÁN VÁSQUEZ, SECRETARIO. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 613, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 66 BIS DE FECHA 19 DE AGOSTO DE 2021.
 
 ÚNICO: Se adiciona una fracción XIV BIS al artículo 46, de la Ley de Transportes para el Estado de Durango.
@@ -1885,8 +1878,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (16) dieciséis días del mes de julio del año (2021) dos mil veintiuno.
 
 DIP. PABLO CESAR AGUILAR PALACIO PRESIDENTE. DIP. MARÍA ELENA GONZÁLEZ RIVERA SECRETARIA. DIP. CINTYHA LETICIA MARTELL NEVAREZ SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 116, LXIX LEGISLATURA, PERIODICO OFICIAL No. 26 BIS DE FECHA 31 DE MARZO DE 2022.
 
@@ -1904,13 +1895,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GERARDO GALAVIZ MARTÍNEZ PRESIDENTE. DIP. SANDRA LUZ REYES RODRÍGUEZ SECRETARIA. DIP. ALEJANDRA DEL VALLE RAMÍREZ SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 399, LXIX LEGISLATURA, PERIODICO OFICIAL No. 60 DE FECHA 27 DE JULIO DE 2023.
 
 ARTÍCULO ÚNICO: Se reforman las fracciones XXVIII, XXIX, XXXII, XXXIII y XXXIV del artículo 3, la fracción VIII del artículo 4, los artículos 5 y 8, las fracciones VII y VIII del artículo 13, las fracciones II, V, VII y X del artículo 14, la denominación del Capítulo IV “De la Dirección General de Transporte y sus Atribuciones” perteneciente al Título Segundo “De las Autoridades y sus Atribuciones” para titularse “De la Subsecretaría De Movilidad y Transportes y sus Atribuciones”, los artículos 15, 16 y 17, el primer párrafo del artículo 18, el primer párrafo del artículo 19, el primer párrafo del artículo 22, el primer párrafo del artículo 23, la fracción V del artículo 33, la fracción II del artículo 37, el artículo 45, la fracción XIV del artículo 46, los artículos 47, la fracción I inciso d) del artículo 48, 50, 51, 55, la fracción II del artículo 62, los artículos 64, 65 y 66, las fracciones VI y VII incisos a) y b) y VIII del artículo 67, la fracción III del artículo 68, la fracción V del artículo 70, los artículos 80, 89 y 94, la denominación del Capítulo II “De las Autorizaciones” perteneciente al Título Cuarto “De las Concesiones, Permisos y Autorizaciones” para intitularse Capítulo II “Del Servicio de Transporte Especializado”, el artículo 95, el primer párrafo del artículo 97, los artículos 98 y 99, la fracción III del artículo 102, la fracción I del artículo 103, el artículo 106, la fracción III del artículo 107, los artículos 109 y 110, el segundo párrafo de la fracción II del artículo 125, la fracción V del artículo 127, el primer párrafo del artículo 130, el primer párrafo del artículo 132, el primer párrafo del artículo 133, la fracción VI del artículo 134, las fracciones I y VII del artículo 135, el párrafo primero del artículo 136, los artículos 139, 144 y 146, así como el segundo párrafo del artículo147; se adicionan las fracciones XXXV, XXXVI, XXXVII y XXXVIII al artículo 3, las fracciones III y IV del artículo 11, recorriéndose las anteriores de manera subsecuente para ocupar el lugar correspondiente, el artículo 53 BIS, un último párrafo al artículo 54, un segundo y un tercer párrafo al artículo 56, un segundo párrafo al artículo 95, los artículos 95 BIS, 95 TER, 95 QUATER, 95 QUINQUIES, 95 SEXSIES, 95 SEPTIES, 95 OCTIES, 95 NONIES, 95 DECIES, 95 UNDECIES, 95 DUODECIES, 95 TERDECIES y 95 QUATERDECIES, las fracciones XXI, XXII, y XXIII del artículo 127; todos de la Ley de Transportes para el Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto, entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -1938,13 +1927,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MARISOL CARRILLO QUIROGA VICEPRESIDENTA. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 179, LXX LEGISLATURA, PERIODICO OFICIAL No. 54 DE FECHA 06 DE JULIO DE 2025.
 
 ÚNICO. – Se reforma la fracción III del artículo 13 de La Ley De Transportes para el Estado De Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -1955,8 +1942,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (27) veintisiete días del mes de mayo del año (2025) dos mil veinticinco.
 
 DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ PRESIDENTA DIP. DELIA LETICIA ENRÍQUEZ ARRIAGA SECRETARIA. DIP. VERÓNICA GONZÁLEZ OLGUÍN SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 199, LXX LEGISLATURA, PERIODICO OFICIAL No. 85 DE FECHA 23 DE OCTUBRE DE 2025.
 
@@ -1973,8 +1958,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los 07 (siete) días del mes de octubre del año 2025 (dos mil veinticinco).
 
 DIP. GABRIELA VÁZQUEZ CHACÓN PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO SECRETARIO.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 303, LXX LEGISLATURA, PERIODICO OFICIAL No. 100 DE FECHA 14 DE DICIEMBRE DE 2025.
 

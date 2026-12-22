@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2015-07-13'
 ---
 
 # Ley para la Protección de las Personas que Intervienen en el Enjuiciamiento Penal para el Estado de Aguascalientes

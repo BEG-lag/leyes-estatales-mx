@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-06-10'
 ---
 
 # Ley de Integración Social y Productiva de Personas con Discapacidad del Estado de Aguascalientes

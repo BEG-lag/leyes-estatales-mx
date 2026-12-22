@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2014-11-27'
 ---
 
 # Ley de la Defensoría Pública del Estado de Chiapas
@@ -272,6 +273,8 @@ Los Subdirectores del Instituto deberán reunir los mismos requisitos señalados
 
 El Subdirector General tendrá las facultades y obligaciones siguientes:
 
+*REFORMA PUBLICADA EN EL P.O. NÚMERO 152, DE FECHA 27 DE NOVIEMBRE DE 2014).*
+
 I. Coadyuvar con el Director en organizar, dirigir y controlar los servicios de defensoría pública, asesoría, y orientación jurídica que preste el Instituto, a través de las Subdirecciones Regionales.
 
 II. Calificar los casos en que proceda el patrocinio en asuntos civiles, familiares, y administrativos.
@@ -400,6 +403,8 @@ IX. Guardar el secreto profesional en el desempeño de sus funciones.
 
 X. Llevar un registro en donde se asienten todos los datos indispensables inherentes a los asuntos que se les encomienden, desde su inicio hasta su total resolución.
 
+*REFORMA PUBLICADA EN EL P.O. NÚMERO 152, DE FECHA 27 DE NOVIEMBRE DE 2014).*
+
 XI. Formar un expediente de control de cada uno de los asuntos a su cargo, que se integrará con cada una de las promociones y escritos derivados del asunto, así como con los acuerdos, resoluciones y demás actuaciones, documentos y elementos relacionados con el mismo.
 
 *REFORMA PUBLICADA EN EL P.O. NÚMERO 152, DE FECHA 27 DE NOVIEMBRE DE 2014).*
@@ -431,6 +436,8 @@ XVII. Participar activamente en las acciones de capacitación programadas y suge
 XVIII. Abstenerse de incurrir en prácticas que se opongan a la ética con que todo abogado debe desempeñar su profesión, o que no se apeguen a los principios que esta ley señala.
 
 XIX. Inhibirse de celebrar acuerdos o tratos ilegales, o que de algún modo perjudiquen al interesado, o bien ocultar o falsear a éste información relacionada con el asunto.
+
+*REFORMA PUBLICADA EN EL P.O. NÚMERO 152, DE FECHA 27 DE NOVIEMBRE DE 2014).*
 
 XX. Patrocinar con honestidad, responsabilidad y buen trato a sus representados.
 

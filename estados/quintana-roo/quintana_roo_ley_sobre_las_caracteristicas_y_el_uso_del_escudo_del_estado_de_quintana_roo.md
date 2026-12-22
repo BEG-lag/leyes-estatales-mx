@@ -3,13 +3,14 @@ title: Ley sobre las Características y el Uso del Escudo del Estado de Quintana
 slug: quintana_roo_ley_sobre_las_caracteristicas_y_el_uso_del_escudo_del_estado_de_quintana_roo
 kind: ley
 jurisdiction: Quintana Roo
-last_reform: '2016-01-06'
+last_reform: '2015-12-30'
 articles: 16
 source: https://documentos.congresoqroo.gob.mx/leyes/L1420151230377.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2015-12-30'
 ---
 
 # Ley sobre las Características y el Uso del Escudo del Estado de Quintana Roo
@@ -104,11 +105,11 @@ Diputado Presidente: Diputado Secretario:
 
 Enrique Lima Zuno Horacio de J. Coral Castilla
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
-DECRETO 029 DE LA VII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 15 DE DICIEMBRE DE
+DECRETO 029 DE LA VII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 15 DE DICIEMBRE DE 1993.
 
-ARTICULO TRANSITORIO:
+**ARTICULO TRANSITORIO:**
 
 ÚNICO.- El presente Decreto entrará en vigor el primer día de enero de 1994, previa su publicación en el Periódico Oficial del Gobierno del Estado.
 
@@ -132,7 +133,7 @@ Diputado Presidente: Diputada Secretaria:
 
 Lic. Bernardo N. Gutiérrez Rosado Lic. Maria Hadad Castillo
 
-DECRETO 426 DE LA XII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 25 DE FEBRERO DE
+DECRETO 426 DE LA XII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 25 DE FEBRERO DE 2011.
 
 **TRANSITORIOS**
 

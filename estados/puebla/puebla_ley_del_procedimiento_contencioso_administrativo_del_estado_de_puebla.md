@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-03-15'
 ---
 
 # Ley del Procedimiento Contencioso Administrativo del Estado de Puebla
@@ -49,6 +50,8 @@ VII. Contraseña: Conjunto único de caracteres alfanuméricos, asignados de man
 VIII. Dirección de Correo Electrónico: Sistema de comunicación a través de redes informáticas, señalado por las partes en el juicio contencioso administrativo para recibir aviso electrónico;
 
 IX. Dirección de Correo Electrónico Institucional: Sistema de comunicación a través de redes informáticas, dentro del dominio
+
+*Artículo reformado el 15/mar/2026.*
 
 *Fracción derogada el 15/mar/2026.*
 
@@ -395,6 +398,8 @@ Cuando no se lleve a cabo una actuación o diligencia en el día y hora señalad
 ###### ARTÍCULO 29 BIS.
 
 Las partes que hayan optado por la notificación a través de Boletín Jurisdiccional, deberán señalar expresamente en el primer escrito su
+
+*Párrafo reformado el 15/mar/2026.*
 
 *Párrafo reformado el 23/feb/2024.*
 
@@ -946,6 +951,8 @@ Las Magistradas o Magistrados que conozcan de una recusación son irrecusables p
 
 Si se declara infundada la recusación interpuesta, el Pleno decidirá de acuerdo con su prudente arbitrio, si hubo mala fe por parte de quien la haya hecho valer, y en tal caso, le impondrá una sanción consistente en multa por el importe de diez a cincuenta veces el valor diario de la Unidad de Medida y Actualización vigente en el momento en que se haya interpuesto la recusación.
 
+*Párrafo reformado el 15/mar/2026.*
+
 *Párrafo reformado el 23/feb/2024 y el 15/mar/2026.*
 
 *Párrafo reformado el 23/feb/2024 y el 15/mar/2026.*
@@ -979,6 +986,8 @@ La Magistrada o Magistrado de oficio o a petición de las partes, solicitará se
 Párrafo añadido el 15/mar/2026.
 
 *Párrafo reformado el 23/feb/2024.*
+
+*Párrafo reformado el 15/mar/2026.*
 
 *Párrafo reformado el 23/feb/2024 y el 15/mar/2026.*
 
@@ -1534,6 +1543,8 @@ Para el caso de las medidas cautelares provisionales, el plazo para desahogar la
 
 La Magistrada o Magistrado Instructor notificará a las partes y en el plazo de tres días someterá a la Sala Colegiada el proyecto de resolución.
 
+*Párrafo reformado el 15/mar/2026.*
+
 *Párrafo reformado el 23/feb/2024.*
 
 *Párrafo reformado el 23/feb/2024 y el 15/mar/2026.*
@@ -1683,6 +1694,8 @@ III. La Persona titular de la Actuaría enviará a la Dirección de Correo Elect
 IV. El Sistema de Justicia en Línea del Tribunal registrará la fecha y hora en que se efectúe el envío señalado en la fracción anterior;
 
 V. Se tendrá como legalmente practicada la notificación, conforme a lo señalado en las fracciones anteriores, cuando el Sistema de Justicia en Línea del Tribunal genere el Acuse de Recibo Electrónico donde conste la fecha y hora en que la o las partes notificadas ingresaron al Expediente Electrónico, lo que deberá suceder dentro del plazo de tres días hábiles siguientes a la fecha de envío del aviso a la Dirección de Correo Electrónico de la o las partes a notificar, y
+
+*Párrafo reformado el 15/mar/2026.*
 
 *Fracción reformada el 15/mar/2026.*
 
@@ -2008,7 +2021,7 @@ A falta de disposición expresa que establezca el plazo respectivo en la vía su
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DEL PROCEDIMIENTO CONTENCIOSO ADMINISTRATIVO DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el viernes 6 de enero de 2023, Número 5, Segunda Sección, Tomo DLXXIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DEL PROCEDIMIENTO CONTENCIOSO ADMINISTRATIVO DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el viernes 6 de enero de 2023, Número 5, Segunda Sección, Tomo DLXXIII).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado, y entrará en vigor treinta días hábiles después de su publicación.
 
@@ -2058,7 +2071,7 @@ Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que Se REFORMAN el párrafo primero del artículo 1, las fracciones I, VI, VII, XVII, XVIII, XIX, XX, XXI y XXII del artículo 2, el párrafo primero del artículo 3, los párrafos tercero y último del artículo 6, los párrafos primero, tercero, cuarto y último del artículo 8, el párrafo segundo del artículo 17, el párrafo último del artículo 18 BIS, los párrafos segundo, tercero y último del artículo 19, el párrafo primero del artículo 21, el artículo 22, el artículo 24, el primer párrafo del artículo 25, los párrafos segundo y último del artículo 29 TER, la fracción I del artículo 32, el párrafo primero del artículo 33, la fracción V y párrafo antepenúltimo del artículo 37, el párrafo segundo del artículo 38, el párrafo último del artículo 44, el párrafo último del artículo 50, el párrafo tercero del artículo 52, el párrafo primero del artículo 54, el artículo 55, las fracciones II y III del artículo 56, el artículo 59, los párrafos penúltimo y último del artículo 60, los párrafos primero, tercero, cuarto, quinto y último del artículo 62, los párrafos segundo y último del artículo 63, los párrafos segundo y último del artículo 64, el párrafo tercero del artículo 66, el párrafo último del artículo 68, el párrafo tercero del artículo 70, el párrafo segundo del artículo 81, la fracción V y párrafo último del artículo 82, el artículo 104, el artículo 105, los párrafos segundo, tercero y cuarto del artículo 106, el párrafo segundo de la fracción IV y el párrafo tercero el artículo 108, el párrafo último del artículo 110, el artículo 111, el artículo 112, el párrafo primero del artículo 113, el artículo 114, el párrafo primero del artículo 115, el párrafo primero y último del artículo 116, el párrafo primero y último del artículo 118, el artículo 119, los párrafos primero y último del artículo 120, la fracción II, y los párrafos tercero y último del artículo 121, el párrafo último del artículo 122, el párrafo penúltimo del artículo 125, el párrafo primero del artículo 126, el artículo 127, el artículo 130, el artículo 132, el párrafo último del artículo 133, el artículo 134, el párrafo último del artículo 135, las fracciones II, III y VI del artículo 136, el párrafo último del artículo 137, el párrafo primero del artículo 138, el artículo 139, el párrafo primero del artículo 141, el párrafo primero del artículo 143, la fracción III del artículo 145, el artículo 146, el párrafo segundo del artículo 148, el párrafo segundo del artículo 151, la fracción III y párrafo último del artículo 154, el párrafo penúltimo del artículo 157, el párrafo último del artículo 158, el párrafo segundo del artículo 162 y el artículo 167; se ADICIONAN las fracciones XXIII, XXIV, XXV, XXVI y XXVII al artículo 2, el capítulo XVI y el artículo 114 BIS, y se DEROGAN las fracciones II BIS, XVIII BIS y XX BIS del artículo 2, la fracción IV del artículo 56; todos de la Ley del Procedimiento Contencioso Administrativo del Estado de Puebla; publicado en el Periódico Oficial del Estado, el domingo 15 de marzo de 2026, Número 11, Octava Sección, Tomo DCXI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que Se REFORMAN el párrafo primero del artículo 1, las fracciones I, VI, VII, XVII, XVIII, XIX, XX, XXI y XXII del artículo 2, el párrafo primero del artículo 3, los párrafos tercero y último del artículo 6, los párrafos primero, tercero, cuarto y último del artículo 8, el párrafo segundo del artículo 17, el párrafo último del artículo 18 BIS, los párrafos segundo, tercero y último del artículo 19, el párrafo primero del artículo 21, el artículo 22, el artículo 24, el primer párrafo del artículo 25, los párrafos segundo y último del artículo 29 TER, la fracción I del artículo 32, el párrafo primero del artículo 33, la fracción V y párrafo antepenúltimo del artículo 37, el párrafo segundo del artículo 38, el párrafo último del artículo 44, el párrafo último del artículo 50, el párrafo tercero del artículo 52, el párrafo primero del artículo 54, el artículo 55, las fracciones II y III del artículo 56, el artículo 59, los párrafos penúltimo y último del artículo 60, los párrafos primero, tercero, cuarto, quinto y último del artículo 62, los párrafos segundo y último del artículo 63, los párrafos segundo y último del artículo 64, el párrafo tercero del artículo 66, el párrafo último del artículo 68, el párrafo tercero del artículo 70, el párrafo segundo del artículo 81, la fracción V y párrafo último del artículo 82, el artículo 104, el artículo 105, los párrafos segundo, tercero y cuarto del artículo 106, el párrafo segundo de la fracción IV y el párrafo tercero el artículo 108, el párrafo último del artículo 110, el artículo 111, el artículo 112, el párrafo primero del artículo 113, el artículo 114, el párrafo primero del artículo 115, el párrafo primero y último del artículo 116, el párrafo primero y último del artículo 118, el artículo 119, los párrafos primero y último del artículo 120, la fracción II, y los párrafos tercero y último del artículo 121, el párrafo último del artículo 122, el párrafo penúltimo del artículo 125, el párrafo primero del artículo 126, el artículo 127, el artículo 130, el artículo 132, el párrafo último del artículo 133, el artículo 134, el párrafo último del artículo 135, las fracciones II, III y VI del artículo 136, el párrafo último del artículo 137, el párrafo primero del artículo 138, el artículo 139, el párrafo primero del artículo 141, el párrafo primero del artículo 143, la fracción III del artículo 145, el artículo 146, el párrafo segundo del artículo 148, el párrafo segundo del artículo 151, la fracción III y párrafo último del artículo 154, el párrafo penúltimo del artículo 157, el párrafo último del artículo 158, el párrafo segundo del artículo 162 y el artículo 167; se ADICIONAN las fracciones XXIII, XXIV, XXV, XXVI y XXVII al artículo 2, el capítulo XVI y el artículo 114 BIS, y se DEROGAN las fracciones II BIS, XVIII BIS y XX BIS del artículo 2, la fracción IV del artículo 56; todos de la Ley del Procedimiento Contencioso Administrativo del Estado de Puebla; publicado en el Periódico Oficial del Estado, el domingo 15 de marzo de 2026, Número 11, Octava Sección, Tomo DCXI).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor el quince de septiembre de dos mil veintisiete, sin perjuicio de lo establecido en el transitorio CUARTO.
 

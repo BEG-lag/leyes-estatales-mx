@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2013-12-20'
 ---
 
 # Ley de Resocialización de los Infractores Normativos
@@ -148,7 +149,7 @@ d) Porque incumpla con los deberes impuestos por el sistema de control.
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que se Expide la LEY DE RESOCIALIZACIÓN DE LOS INFRACTORES NORMATIVOS. publicado en el Periódico Oficial del Estado el día Viernes 20 de diciembre de 2013, Número Nueve, Cuadragecima Séptima Sección, Tomo CDLXIV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que se Expide la LEY DE RESOCIALIZACIÓN DE LOS INFRACTORES NORMATIVOS. publicado en el Periódico Oficial del Estado el día Viernes 20 de diciembre de 2013, Número Nueve, Cuadragecima Séptima Sección, Tomo CDLXIV).**
 
 PRIMERO.- La presente Ley entrará en vigor noventa días después de su publicación en el Periódico Oficial del Estado. Dentro del plazo señalado deberá expedirse el Reglamento respectivo.
 

@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-31'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Hacienda del Municipio Hoctún, Yucatán
@@ -2174,7 +2176,7 @@ Artículo Segundo.- Se abroga la Ley de Hacienda del Municipio de Hoctún, Yucat
 
 Artículo Tercero. - En lo no previsto por esta Ley, se aplicará supletoriamente lo establecido por el Código Fiscal del Estado de Yucatán.
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 

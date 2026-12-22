@@ -3,7 +3,7 @@ title: Ley para la Atención de las Migraciones en el Estado de Querétaro
 slug: queretaro_ley_para_la_atencion_de_las_migraciones_en_el_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2025-01-01'
+last_reform: '2024-09-27'
 articles: 14
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-083.pdf
 publisher: Legislatura del Estado de Querétaro
@@ -96,7 +96,7 @@ P. O. No. 12, 16-II-24)
 
 I. Reconocer la importancia de la diversidad cultural y el respeto a las diferencias: (Ref. P. O. No. 12, 16-II-24)
 
-II. Privilegiar el diálogo, concertación, mediación y debate público; (Ref. P. O. No. 12, 16-II-
+II. Privilegiar el diálogo, concertación, mediación y debate público; (Ref. P. O. No. 12, 16-II- 24)
 
 III. Transparentar y democratizar los procesos de toma de decisiones; (Ref. P. O. No. 12, 16-
 
@@ -274,7 +274,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉ
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO DEL ESTADO DE QUERÉTARO, A LOS DIEZ DÍAS DEL MES DE DICIEMBRE DEL AÑO DOS MIL VEINTE.
 
-A T E N T A M E N T E QUINCUAGÉSIMA NOVENA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
+ATENTAMENTE QUINCUAGÉSIMA NOVENA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
 DIP. LUIS GERARDO ÁNGELES HERRERA PRESIDENTE Rúbrica
 

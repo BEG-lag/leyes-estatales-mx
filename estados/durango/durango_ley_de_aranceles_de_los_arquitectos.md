@@ -3,13 +3,15 @@ title: Ley de Aranceles de los Arquitectos
 slug: durango_ley_de_aranceles_de_los_arquitectos
 kind: ley
 jurisdiction: Durango
-last_reform: '2017-03-05'
+last_reform: '2017-03-19'
 articles: 23
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20ARANCELES%20DE%20LOS%20ARQUITECTOS.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2017-03-05'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Aranceles de los Arquitectos
@@ -1269,8 +1271,6 @@ El Gobernador Constitucional del Estado.- Lic. José Ramírez Gamero.- Rúbrica.
 El Secretario General de Gobierno.- Lic. Salvador Mendívil Hernández.- Rúbrica.
 
 DECRETO 236. 57 LEGISLATURA. PERIÓDICO OFICIAL 48, 49, 50. FECHA 1988/12/15; 1988/12/18; 1988/12/22
-
-\-----------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 65, LXVII LEGISLATURA, PERIODICO OFICIAL No. 19 DE FECHA 5 DE MARZO DE 2017.
 

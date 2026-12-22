@@ -3,13 +3,14 @@ title: Ley de Gestión Ambiental Sustentable para el Estado de Durango
 slug: durango_ley_de_gestion_ambiental_sustentable_para_el_estado_de_durango
 kind: ley
 jurisdiction: Durango
-last_reform: '2026-05-24'
+last_reform: '2026-10-29'
 articles: 190
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20GESTION%20AMBIENTAL.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-05-24'
 ---
 
 # Ley de Gestión Ambiental Sustentable para el Estado de Durango
@@ -2452,8 +2453,6 @@ DIP. JUAN MORENO ESPINOZA, PRESIDENTE.- DIP. OMAR JOSÉ JIMÉNEZ HERRERA, SECRET
 
 DECRETO 499, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 50 DE FECHA 24 DE JUNIO DE 2010
 
-\--------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 163, LXVI LEGISLATURA, PERIODICO OFICIAL No. 54 DE FECHA 6 DE JULIO DE 2014.
 
 ARTÍCULO ÚNICO.- Se adicionan los incisos a) y b) a la fracción II del Artículo 2, el Artículo 8 bis y el artículo 14 bis de la Ley de Gestión Ambiental Sustentable del Estado de Durango, para quedar como sigue:
@@ -2470,8 +2469,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. fernando barragán gutiérrez, PRESIDENTE; DIP. ISRAEL SOTO PEÑA, SECRETARIO; DIP. ALICIA GARCÍA VALENZUELA, SECRETARIO. RÚBRICAS.
 
-\--------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 181, LXVI LEGISLATURA, PERIODICO OFICIAL 92 DE FECHA 16 DE NOVIEMBRE DE 2014.
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 1, 2, 5, 8, 44 fracción IV, 64, 130, 132, 152, 154, 157 y 163; así mismo se adiciona la fracción XXV del Artículo 5 recorriéndose en orden consecutivo las subsecuentes, la fracción V del Artículo 48 recorriéndose en orden consecutivo las subsecuentes, la fracción II del Artículo 50 recorriéndose en orden consecutivo las subsecuentes, el Artículo 84 bis de la Ley de Gestión Ambiental Sustentable del Estado de Durango, para quedar como sigue:
@@ -2487,8 +2484,6 @@ El Ciudadano Gobernador Constitucional del Estado sancionará, promulgará y dis
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (10) diez días del mes de julio del año (2014) dos mil catorce.
 
 DIP. israel soto peña, PRESIDENTE.; DIP. julio ramírez fernández, SECRETARIo; DIP. maría luisa gonzález achem, SECRETARIa. RÚBRICAS.
-
-\--------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 72, LXVII LEGISLATURA, PERIODICO OFICIAL No. 19 DE 5 DE MARZO DE 2017.
 
@@ -2510,8 +2505,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. JORGE ALEJANDRO SALUM DEL PALACIO, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. SILVIA PATRICIA JIMÉNEZ DELGADO, SECRETARIA. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 157, LXVII LEGISLATURA, PERIODICO OFICIAL No. 51 DE FECHA 25 DE JUNIO DE 2017.
 
 ARTÍCULO PRIMERO. Se reforma la fracción XXXVIII del artículo 5, y se adicionan al mismo, las fracciones XXXIX, XL y XL, recorriéndose la anterior para pasar a ser XLII, de la Ley de Gestión Ambiental Sustentable para el Estado de Durango, para quedar como sigue:
@@ -2530,8 +2523,6 @@ Durango, Dgo. a los (25) veinticinco días del mes de mayo de (2017) dos mil die
 
 DIP. GINA GERARDINA CAMPUZANO GONZÁLEZ, PRESIDENTA; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. MAR GRECIA OLIVA GUERRERO, SECRETARIA. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 06, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 92 DE FECHA 18 DE NOVIEMBRE DE 2018.
 
 ARTÍCULO ÚNICO: Se reforman las fracciones VII y VIII del artículo 111, y adicionan el artículo 96 BIS y una fracción IX al artículo 111, todos de la Ley de Gestión Ambiental Sustentable para el Estado de Durango.
@@ -2548,13 +2539,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. JOSÉ ANTONIO OCHO RODRÍGUEZ, PRESIDENTE; DIP. GABRIELA HERNÁNDEZ LÓPEZ, SECRETARIA; DIP. ELIA DEL CARMEN TOVAR VALERO, SECRETARIA. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 183, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 92 BIS DE FECHA 17 DE NOVIEMBRE DE 2019.
 
 ARTÍCULO ÚNICO.- Se reforma la fracción VII del artículo 5, la denominación del CAPÍTULO II del TÍTULO TERCERO para quedar como “DE LOS INSTRUMENTOS DE AUTORREGULACIÓN Y AUDITORIAS SUSTENTABLES” el primer párrafo del artículo 32, 33, las fracciones I, II, IV y V del 34 así como el primer párrafo, artículos 35, 36, 62, el inciso a) de la fracción II del 76, artículos 101, 116, párrafo tercero del 117, 118, 125, 126, cuarto párrafo del 127, primer párrafo del 128, tercero y cuarto párrafo del 130, segundo párrafo del 132, primero y segundo párrafo del 134, 135, segundo párrafo del 136, las fracciones V y XIV del 140, segundo párrafo del 142, primer y tercer párrafo del 148, 149, 150, 151, fracción II y segundo párrafo 160, 164, segundo párrafo del 165, 166, 167, 170; Se adicionan tres fracciones al artículo 2 recorriéndose las subsecuentes, el artículo 5 Bis, un CAPÍTULO IX al TÍTULO QUINTO denominado “DE LA PREVENCIÓN Y CONTROL DE LA CONTAMINACIÓN POR EL USO DE PLÁSTICOS”, los artículos 108 Bis, 108 ter, 108 quáter, 108 quinquies, 108 sixies, 108 septies, 108 octies y 108 nonies todos de la Ley de Gestión Ambiental Sustentable para el Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -2572,8 +2561,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GABRIELA HERNÁNDEZ LÓPEZ, PRESIDENTA; DIP. ELIA DEL CARMEN TOVAR VALERO, SECRETARIA; DIP. MARIA ELENA GONZALEZ RIVERA, SECRETARIA. RÚBRICAS.
 
-\--------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 360, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 93 DE FECHA 19 DE NOVIEMBRE DE 2020.
 
 ARTÍCULO ÚNICO. - Se reforma el párrafo tercero del artículo 142 de la Ley de Gestión Ambiental Sustentable para el Estado de Durango.
@@ -2589,8 +2576,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (13) trece días del mes de octubre del año (2020) dos mil veinte.
 
 DIP. RIGOBERTO QUIÑONEZ SAMANIEGO, PRESIDENTE; DIP. FRANCISCO JAVIER IBARRA JAQUEZ, SECRETARIO; DIP. JOSÉ LUIS ROCHA MEDINA, SECRETARIO. RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 362, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 92 BIS DE FECHA 15 DE NOVIEMBRE DE 2020.
 
@@ -2610,8 +2595,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. RIGOBERTO QUIÑONEZ SAMANIEGO, PRESIDENTE; DIP. FRANCISCO JAVIER IBARRA JAQUEZ, SECRETARIO; DIP. JOSÉ LUIS ROCHA MEDINA, SECRETARIO. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 363, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 92 BIS DE FECHA 15 DE NOVIEMBRE DE 2020.
 
 ÚNICO. – Se reforman las fracciones VI y VII y se adiciona la fracción VIII al artículo 146 de la Ley de Gestión Ambiental Sustentable para el Estado de Durango.
@@ -2627,8 +2610,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (13) trece días del mes de octubre del año (2020) dos mil veinte.
 
 DIP. RIGOBERTO QUIÑONEZ SAMANIEGO, PRESIDENTE; DIP. FRANCISCO JAVIER IBARRA JAQUEZ, SECRETARIO; DIP. JOSÉ LUIS ROCHA MEDINA, SECRETARIO.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 364, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 93 DE FECHA 19 DE NOVIEMBRE DE 2020.
 
@@ -2646,13 +2627,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. RIGOBERTO QUIÑONEZ SAMANIEGO, PRESIDENTE; DIP. FRANCISCO JAVIER IBARRA JAQUEZ, SECRETARIO; DIP. JOSÉ LUIS ROCHA MEDINA, SECRETARIO. RÚBRICAS.
 
-\-------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 365, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 93 DE FECHA 19 DE NOVIEMBRE DE 2020.
 
 UNICO. – Se adiciona artículo 99 Bis, 99 Ter con todas sus fracciones a la Ley de Gestión Ambiental Sustentable para el Estado de Durango.
 
-ARTICULO TRANSITORIOS
+**ARTICULO TRANSITORIOS**
 
 PRIMERO. - El presente decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -2664,13 +2643,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. RIGOBERTO QUIÑONEZ SAMANIEGO, PRESIDENTE; DIP. FRANCISCO JAVIER IBARRA JAQUEZ, SECRETARIO; DIP. JOSÉ LUIS ROCHA MEDINA, SECRETARIO. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 64, LXIX LEGISLATURA, PERIODICO OFICIAL No. 103 BIS DE FECHA 26 DE DICIEMBRE DE 2021.
 
 ÚNICO: Se Reforman los artículos 5 Bis, 32, 34, 35, 36, tercer párrafo del artículo 45, primer párrafo del artículo 47, fracción X del artículo 50, 62, 99 Bis primer párrafo, los artículos 101 primer párrafo, 102 segundo párrafo, 108 Quinquies, 108 Septies segundo párrafo, 108 Nonies, 116, 118, 125, 126, 127 cuarto párrafo, 128 primer párrafo, 130 tercer y cuarto párrafo, 134, 135, 136 inciso f) y tercer párrafo, 140, artículo 142 segundo y tercer párrafo, 146 fracción III, 148 primer y tercer párrafo, 149, 150, 151, 160 fracción II y tercer párrafo, 164, 165 tercer párrafo, 166, 167, y 170; Se Adicionan las fracciones LXIX al artículo 2, la fracción IX al artículo 45; y Se Derogan las fracciones XXXV y XLIX del artículo 2, la fracción III del artículo 5 BIS, el Capítulo V del Título Quinto Denominado “De la Prevención y Control de la Contaminación del Suelo y de la Erosión”, así como la fracción VI del articulo 141 todos de la Ley de Gestión Ambiental Sustentable para el Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -2684,13 +2661,11 @@ Dado en el Salón de Sesiones del Congreso del Estado, en Victoria de Durango, D
 
 DIP. GERARDO GALAVIZ MARTÍNEZ, PRESIDENTE; DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ, SECRETARIA; DIP. ALEJANDRA DEL VALLE RAMÍREZ, secretaria. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 233, LXIX LEGISLATURA, PERIODICO OFICIAL No. 90 DE FECHA 10 DE NOVIEMBRE DE 2022.
 
 ÚNICO: Se reforma la fracción IV del artículo 6 de la LEY DE GESTIÓN AMBIENTAL SUSTENTABLE PARA EL ESTADO DE DURANGO.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -2701,8 +2676,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (26) veintiséis días del mes de octubre del año (2022) dos mil veintidós.
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 249, LXIX LEGISLATURA, PERIODICO OFICIAL No. 93 DE FECHA 20 DE NOVIEMBRE DE 2022.
 
@@ -2718,8 +2691,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 254, LXIX LEGISLATURA, PERIODICO OFICIAL No. 93 DE FECHA 20 DE NOVIEMBRE DE 2022.
 
 ARTÍCULO ÚNICO: Se reforman las fracciones XXI y XXII, y se adiciona la fracción XXIII del artículo 6 de la Ley de Gestión Ambiental Sustentable para el Estado de Durango.
@@ -2733,8 +2704,6 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto. 
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (09) nueve días del mes de noviembre del año (2022) dos mil veintidós.
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 201, LXX LEGISLATURA, PERIODICO OFICIAL No. 85 DE FECHA 23 DE OCTUBRE DE 2025.
 
@@ -2752,8 +2721,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GABRIELA VÁZQUEZ CHACÓN, PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 234, LXX LEGISLATURA, PERIODICO OFICIAL No. 92 BIS DE FECHA 16 DE NOVIEMBRE DE 2025.
 
 ARTÍCULO ÚNICO.– Se reforman las fracciones XIV del artículo 5, las fracciones XXII y XXIII del artículo 6, las fracciones V y VI del artículo 14, el primer párrafo y las fracciones I y II del artículo 15, el segundo párrafo del artículo 45, el inciso a) fracción II del artículo 76, 108 Bis y 108 Quater; se adicionan una fracción XXIII recorriéndose la anterior de manera subsecuente del artículo 6, los párrafos segundo y tercero del artículo 11, las fracciones de la VII a la XI del artículo 14, las fracciones IV y la V, así como los párrafos sexto y séptimo del artículo 15, el artículo 23 bis y el segundo párrafo del artículo 81; Se derogan la fracción I del artículo 45 y IV del artículo 108 Sexies, todos de la Ley de Gestión Ambiental Sustentable para el Estado de Durango.
@@ -2769,8 +2736,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (14) catorce días del mes de octubre del año (2025) dos mil veinticinco.
 
 DIP. GABRIELA VÁZQUEZ CHACÓN, PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 235, LXX LEGISLATURA, PERIODICO OFICIAL No. 92 BIS DE FECHA 16 DE NOVIEMBRE DE 2025.
 
@@ -2788,8 +2753,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GABRIELA VÁZQUEZ CHACÓN, PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 286, LXX LEGISLATURA, PERIODICO OFICIAL No. 97 DE FECHA 04 DE DICIEMBRE DE 2025.
 
 ARTÍCULO ÚNICO. – Se reforman la fracción VII del artículo 5 y el artículo 42 de la Ley de Gestión Ambiental Sustentable para el Estado de Durango.
@@ -2805,8 +2768,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (19) diecinueve días del mes de noviembre del año (2025) dos mil veinticinco.
 
 DIP. FERNANDO ROCHA AMARO, PRESIDENTE. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 397, LXX LEGISLATURA, PERIODICO OFICIAL No. 42 DE FECHA 24 DE MAYO DE 2026.
 
@@ -2826,8 +2787,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GABRIELA VÁZQUEZ CHACÓN, PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 447, LXX LEGISLATURA, PERIODICO OFICIAL No. 87 BIS DE FECHA 29 DE OCTUBRE DE 2026.
 
 ARTÍCULO ÚNICO. – Se reforman las fracciones VI y VII; y se adiciona la fracción VIII todos del artículo 8, de la Ley de Gestión Ambiental Sustentable para el Estado de Durango.
@@ -2843,8 +2802,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (21) veintiún días del mes de octubre del año (2026) dos mil veintiséis.
 
 DIP. BERNABÉ AGUILAR CARRILLO, PRESIDENTE. DIP. JULIÁN CÉSAR RIVAS B. NEVÁREZ, SECRETARIO. DIP. IVÁN SOTO MENDÍA, SECRETARIO.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 448, LXX LEGISLATURA, PERIODICO OFICIAL No. 87 BIS DE FECHA 29 DE OCTUBRE DE 2026.
 

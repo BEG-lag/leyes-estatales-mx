@@ -1,9 +1,8 @@
 ---
-title: Lineamientos del Comité para la Institucionalidad de la Política de Igualdad y No Discriminación y del Procedimiento para Prevenir y Atender Actos de Violencia de Género al Interior del H. Congreso del Estado de Baja California Sur
+title: Lineamientos del Comité para la Institucionalización de la Política de Igualdad y No Discriminación y del Procedimiento para Prevenir y Atender Actos de Violencia de Género al Interior del H. Congreso del Estado de Baja California Sur
 slug: baja_california_sur_lineamientos_del_comite_para_la_institucionalidad_de_la_politica_de_igualdad_y_n_b8efcaa6
 kind: ley
 jurisdiction: Baja California Sur
-last_reform: '2026-06-16'
 articles: 46
 source: https://www.cbcs.gob.mx/REGLAMENTOS/IGUALDAD-GENERO/LINEAMIENTOS-16-06-2026.pdf
 publisher: H. Congreso del Estado de Baja California Sur
@@ -12,7 +11,7 @@ audit: publicado
 audit_date: '2026-12-19'
 ---
 
-# Lineamientos del Comité para la Institucionalidad de la Política de Igualdad y No Discriminación y del Procedimiento para Prevenir y Atender Actos de Violencia de Género al Interior del H. Congreso del Estado de Baja California Sur
+# Lineamientos del Comité para la Institucionalización de la Política de Igualdad y No Discriminación y del Procedimiento para Prevenir y Atender Actos de Violencia de Género al Interior del H. Congreso del Estado de Baja California Sur
 
 ### Título I · Disposiciones generales
 

@@ -3,6 +3,7 @@ title: Ley de Consulta a los Pueblos y Comunidades Indígenas en el Estado de Ch
 slug: chihuahua_ley_de_consulta_a_los_pueblos_y_comunidades_indigenas_en_el_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2024-09-21'
 articles: 52
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1451.doc
 publisher: H. Congreso del Estado de Chihuahua

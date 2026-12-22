@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-23'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Juchitlán, Jalisco para el ejercicio fiscal 2026
@@ -2080,8 +2082,6 @@ A los contribuyentes discapacitados, se le otorgará el beneficio siempre y cuan
 
 XIV.- En los casos en que el usuario de los servicios de agua potable y alcantarillado, acredite el derecho a más de un beneficio, solo se le otorgará el de mayor cuantía.
 
-.
-
 ##### SECCIÓN DÉCIMA PRIMERA · DEL RASTRO
 
 ###### Artículo 60.
@@ -3625,8 +3625,6 @@ J. Transferencias y Asignaciones | | - | - | - | - | -
 K. Convenios | | - | - | - | - | -
 
 L. Otros Ingresos de Libre Disposición | | - | - | - | - | -
-
-\| | | | | - | -
 
 2\. Transferencias Federales Etiquetadas | 11,604,438 | 12,184,659 | 12,793,892 | 13,433,587 | 14,105,266 | 14,810,530
 

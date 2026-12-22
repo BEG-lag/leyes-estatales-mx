@@ -3,13 +3,14 @@ title: Ley de Mecanismos Alternativos de Solución de Controversias para el Esta
 slug: puebla_ley_de_mecanismos_alternativos_de_solucion_de_controversias_para_el_estado_de_puebla
 kind: ley
 jurisdiction: Puebla
-last_reform: '2026-08-01'
+last_reform: '2026-07-31'
 articles: 131
 source: https://ojp.puebla.gob.mx/media/k2/attachments/Ley_de_Mecanismos_Alternativos_de_Soluci%C3%B3n_de_Controversias_para_el_Estado_Libre_y_Soberano_de_Puebla_EV_15122025_PDF.pdf
 publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-08-01'
 ---
 
 # Ley de Mecanismos Alternativos de Solución de Controversias para el Estado de Puebla
@@ -1272,7 +1273,7 @@ El Tribunal de Justicia Administrativa, establecerá el procedimiento para la su
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que se expide la Ley de Mecanismos Alternativos de Solución de Controversias para el Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el domingo 15 de marzo de 2026, Número 11, Séptima Sección, Tomo DCXI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que se expide la Ley de Mecanismos Alternativos de Solución de Controversias para el Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el domingo 15 de marzo de 2026, Número 11, Séptima Sección, Tomo DCXI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, sin perjuicio de lo previsto en los transitorios siguientes.
 
@@ -1302,7 +1303,7 @@ Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por él que se deroga la fracción III del artículo 33, de la Ley de Mecanismos Alternativos de Solución de Controversias para el Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el viernes 31 de julio de 2026, Número 23, Cuarta Edición Vespertina, Tomo DCXV).
+**(Del DECRETO del Honorable Congreso del Estado, por él que se deroga la fracción III del artículo 33, de la Ley de Mecanismos Alternativos de Solución de Controversias para el Estado Libre y Soberano de Puebla; publicado en el Periódico Oficial del Estado, el viernes 31 de julio de 2026, Número 23, Cuarta Edición Vespertina, Tomo DCXV).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

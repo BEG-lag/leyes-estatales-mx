@@ -3,13 +3,14 @@ title: Ley que Regula a los Trabajadores que Refiere la Fracción I, Apartado B,
 slug: baja_california_ley_que_regula_a_los_trabajadores_que_refiere_la_fraccion_i_apartado_b_del_artic_dc63fb60
 kind: ley
 jurisdiction: Baja California
-last_reform: '2016-01-15'
+last_reform: '2015-02-17'
 articles: 20
 source: https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_VI/LEYREGULATRABFRACCIB_15ENE2016.DOC
 publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2015-02-17'
 ---
 
 # Ley que Regula a los Trabajadores que Refiere la Fracción I, Apartado B, del Artículo 99 de la Constitución Política del Estado Libre y Soberano de Baja California, en Materia de Seguridad Social

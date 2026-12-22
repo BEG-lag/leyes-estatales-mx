@@ -6,10 +6,12 @@ jurisdiction: Sonora
 last_reform: '2026-09-10'
 articles: 120
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2026/09/XWxJ2cdXeuZKNbb_1moXSeRa_52VUb0.docx
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-09-10'
 ---
 
 # Ley 160, De la Alimentación Adecuada y Sostenible del Estado de Sonora
@@ -1176,7 +1178,7 @@ A P É N D I C E
 
 LEY No. 160.- B. O. 21 Sección I, de fecha 10 de septiembre de 2026.
 
-I N D I C E
+INDICE
 
 LEY 18
 

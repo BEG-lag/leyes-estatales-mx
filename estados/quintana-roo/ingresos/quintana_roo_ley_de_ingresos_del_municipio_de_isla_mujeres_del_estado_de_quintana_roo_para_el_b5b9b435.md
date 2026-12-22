@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-10'
 ---
 
 # Ley de Ingresos del Municipio de Isla Mujeres, del Estado de Quintana Roo, para el Ejercicio Fiscal 2026
@@ -172,7 +173,7 @@ enajenación de bebidas alcohólicas o la prestación de servicios que incluyan 
 
 26 De los Servicios que Presta la Unidad de Vinculación 0
 
-27 De los Servicios que presta la Dirección de Zona Federal Marítimo Terrestre
+27 De los Servicios que presta la Dirección de Zona Federal Marítimo 50,117 Terrestre
 
 44 Otros Derechos 691,743
 
@@ -237,6 +238,8 @@ Otros aprovechamientos 1,976,882
 Aprovechamientos no Comprendidos en la Ley de Ingresos 69 Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago.
 
 INGRESOS POR VENTA DE BIENES, PRESTACION DE
+
+7 0
 
 SERVICIOS Y OTROS INGRESOS 0 Ingresos por Venta de Bienes y Prestación de Servicios de 71 Instituciones Públicas de Seguridad Social
 
@@ -340,7 +343,11 @@ Del Gobierno del Estado 0
 
 95 Pensiones y Jubilaciones 0
 
-Transferencias del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo
+Transferencias del Fondo Mexicano del Petróleo para la
+
+97 0
+
+Estabilización y el Desarrollo
 
 0 INGRESOS DERIVADOS DE FINANCIAMIENTO 0
 

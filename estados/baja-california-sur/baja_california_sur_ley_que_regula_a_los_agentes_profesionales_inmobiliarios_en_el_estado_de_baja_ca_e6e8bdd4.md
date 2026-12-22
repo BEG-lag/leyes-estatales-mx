@@ -534,7 +534,7 @@ OCTAVO.- El Titular del Poder Ejecutivo del Estado de Baja California Sur, deber
 
 DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR A LOS VEINTISIETE DÍAS DEL MES DE JUNIO DEL AÑO DOS MIL DIECISIETE. Presidente.- Dip. Edson Jonathan Gallo Zavala.- Rúbrica. Secretaria.- Dip. Maritza Muñoz Vargas.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 2567
 
@@ -567,8 +567,6 @@ En el Decreto previamente citado, publicado en el Boletín Oficial del Gobierno 
 SE PÚBLICO:
 
 Artículo 30.- …
-
-. . .
 
 DEBE DECIR:
 

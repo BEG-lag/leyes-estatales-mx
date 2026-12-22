@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-07-28'
 ---
 
 # Ley Organica de la Agencia de Inteligencia Patrimonial y Economica del Estado de Yucatan
@@ -540,7 +541,7 @@ Durante la recolección, el procesamiento, el análisis y la clasificación de l
 
 Tratamiento de la información
 
-Las personas servidoras públicas de la agencia que conozcan información, documentación, datos o noticias de actos, hechos u operaciones objeto de esta ley, se abstendrán de divulgarlos o proporcionarlos, bajo cualquier medio, a quien no esté expresamente autorizado para ello, en términos de las disposiciones legales aplicables.
+Las personas servidoras públicas de la agencia que conozcan información, documentación, datos o noticias de actos, hechos u operaciones objeto de esta ley, se abstendrán de divulgarlos o proporcionarlos, bajo cualquier medio, a quien no esté expresamente autorizado para ello, en términos de las disposiciones legales aplicables.
 
 ### TÍTULO SEXTO · DISPOSICIONES FINALES
 
@@ -692,7 +693,7 @@ Artículo décimo. Se reforma la fracción XX del artículo 25 de la Ley Orgáni
 
 Artículo décimo primero. Se reforma el párrafo segundo del artículo 22 de la Ley de Bienestar Energético para el Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor
 

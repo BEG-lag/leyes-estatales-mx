@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-06-07'
 ---
 
 # Ley del Notariado del Estado de Yucatán
@@ -2082,7 +2083,7 @@ ARTÍCULO PRIMERO.- Se reforman las fracciones I, VII, VIII, IX y XI del artícu
 
 ARTÍCULO SEGUNDO.- Se reforman los artículos 1000 y 2099 del Código Civil del Estado de Yucatán, para quedar como sigue:
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 ARTÍCULO PRIMERO.- Este Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -2126,7 +2127,7 @@ Artículo único. Se reforma el artículo noveno transitorio de la Ley del Notar
 
 ARTÍCULO NOVENO.- Los escribanos públicos con residencia en la ciudad de Mérida y demás municipios del estado cuya población exceda de treinta mil habitantes, nombrados conforme la ley del notariado que se abroga, dejarán de ejercer sus funciones el 31 de diciembre de 2016. Los nombramientos de los escribanos públicos en los municipios con menos de treinta mil habitantes se harán de conformidad con los requisitos señalados en esta ley.
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 ARTÍCULO PRIMERO.- Este decreto entrará en vigor el día de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -2532,7 +2533,7 @@ Artículo cuadragésimo tercero. Se reforma el inciso d) y se adiciona el inciso
 
 Artículo cuadragésimo cuarto. Se deroga el inciso c) de la fracción IV del artículo 25 de la Ley de Salud Mental del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s:**
+**Transitorio s:**
 
 Artículo primero. Entrada en vigor
 

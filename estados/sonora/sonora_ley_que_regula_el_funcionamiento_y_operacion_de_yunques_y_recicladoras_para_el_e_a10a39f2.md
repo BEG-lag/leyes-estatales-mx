@@ -3,13 +3,15 @@ title: Ley que regula el Funcionamiento y Operación de Yunques y Recicladoras p
 slug: sonora_ley_que_regula_el_funcionamiento_y_operacion_de_yunques_y_recicladoras_para_el_e_a10a39f2
 kind: ley
 jurisdiction: Sonora
-last_reform: '2017-08-16'
+last_reform: '2017-07-13'
 articles: 30
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/Mk030UncsDyPGviE2MoCtSgM75tSMDH.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2017-08-16'
 ---
 
 # Ley que regula el Funcionamiento y Operación de Yunques y Recicladoras para el Estado de Sonora
@@ -362,11 +364,11 @@ Artículo Segundo.- El reglamento de la presente ley deberá ser expedido en un 
 
 Artículo Tercero.- Los Yunques y Recicladoras que se encuentren operando al momento de la entrada en vigor de esta ley, deberán realizar su inscripción en el Registro conforme a las disposiciones relativas que se establecen en esta ley, en un plazo de sesenta días hábiles, contados a partir de la entrada en vigor de la presente ley.
 
-TRANSITORIOS DEL DECRETO 152
+**TRANSITORIOS DEL DECRETO 152**
 
 Artículo Único.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 147
+**TRANSITORIOS DEL DECRETO 147**
 
 Artículo Primero.- El presente Decreto entrará en vigor en un plazo de sesenta días naturales, contado a partir de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -382,7 +384,7 @@ Decreto 152; B. O. No. 47, sección III, de fecha 11 de diciembre de 2014, que r
 
 Decreto 147; B. O. No. 4, sección III, de fecha 13 de julio de 2017, que reforman los artículos 4, fracciones IX y X, 7, fracciones IX y X, 8, fracción VII, y la denominación del Capítulo VII y se adiciona una fracción XI al artículo 4, un párrafo segundo al artículo 23, los artículos 23 BIS y 23 BIS 1 y las Secciones I y II al Capítulo VII, todos de la Ley que Regula el Funcionamiento y Operación de Yunques y Recicladoras para el Estado de Sonora.
 
-I N D I C E
+INDICE
 
 LEY QUE REGULA EL FUNCIONAMIENTO Y OPERACIÓN DE YUNQUES Y RECICLADORAS PARA EL ESTADO DE SONORA 5
 

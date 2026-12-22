@@ -2122,7 +2122,7 @@ Después de integrar la votación válida emitida referida en los incisos anteri
 
 2\. En ningún caso la postulación de candidaturas para la renovación de ayuntamientos debe contener más del cincuenta por ciento de personas candidatas de un mismo género, cuando el cálculo del porcentaje antes mencionado arroje un número fraccionado, éste se elevará al entero inmediato superior.
 
-3\. El número impar será́ alternado por mujeres y hombres cada periodo electivo, con base al proceso electoral anterior.
+3\. El número impar será alternado por mujeres y hombres cada periodo electivo, con base al proceso electoral anterior.
 
 4\. En el registro de candidaturas para las planillas de ayuntamientos, deberán observarse y garantizarse la paridad de género, tanto de manera vertical como horizontal. Se entenderá de manera vertical, la postulación alternada de candidaturas integrantes dentro de una planilla para un mismo ayuntamiento, iniciando la nominación en orden para presidencia, sindicaturas y regidurías municipales respetando la igual proporción de géneros; asimismo, deberá entenderse de manera horizontal, la postulación de planillas con garantías de paridad de género entre los diferentes ayuntamientos que forman parte del Estado, debiendo ser integrada de la siguiente manera:
 
@@ -4874,7 +4874,7 @@ DÉCIMO SÉPTIMO: Los Partidos Políticos y las agrupaciones políticas que part
 
 DADO EN LA SALA DE SESIONES DEL PODER LEGISLATIVO, EN LA CIUDAD DE LA PAZ, BAJA CALIFORNIA SUR, A LOS VEINTIUN DÍAS DEL MES DE JULIO DEL AÑO DOS MIL VEINTITRÉS. PRESIDENTA.- DIP. GUADALUPE VÁZQUEZ JACINTO.- Rúbrica. SECRETARIA.- DIP. MARÍA LUISA TREJO PIÑUELAS.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 3059
 

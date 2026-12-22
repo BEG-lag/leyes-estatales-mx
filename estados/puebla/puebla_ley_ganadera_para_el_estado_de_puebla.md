@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-12-29'
 ---
 
 # Ley Ganadera para el Estado de Puebla
@@ -41,6 +42,8 @@ IV. La conservación, protección y fomento de las plantas nectaríferas y polin
 V. El desarrollo de las actividades de sanidad animal;
 
 VI.- Vigilar el no uso de sustancias prohibidas en la engorda animal;
+
+*Articulo reformado el 22/nov/2013.*
 
 Acápite reformado el 22/nov/2013.
 
@@ -1430,7 +1433,7 @@ Sin perjuicio de las sanciones administrativas o penales que procedan, toda pers
 
 ## TRANSITORIOS
 
-(Del Decreto del honorable Congreso del Estado, por el que expide la LEY GANADERA PARA EL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el lunes 4 de septiembre de 2006, numero 2, Segunda Sección, Tomo CCCLXXVII).
+**(Del Decreto del honorable Congreso del Estado, por el que expide la LEY GANADERA PARA EL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el lunes 4 de septiembre de 2006, numero 2, Segunda Sección, Tomo CCCLXXVII).**
 
 Artículo primero. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1452,7 +1455,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del Decreto del honorable Congreso del Estado, por el que se REFORMAN los artículos 1, el acápite y las fracciones V y VI del 2, el 3, la fracción II del 7, las fracciones I, XXVIII y XXIX del 10, las fracciones V y VI del 11, el 19, el 25, el 53, la denominación del Capítulo II del Título Quinto, los artículos 68, 71, 74, 77, 78, y la denominación del Capítulo II del Título Sexto; y se ADICIONAN las fracciones VII, VIII, IX y X al artículo 2, las fracciones XXX, XXXI y XXXII al 10, las fracciones VII, VIII, IX, X, XI y XII al 11, los párrafos segundo y tercero al 14, un párrafo segundo al 18, los párrafos segundo, tercero con los incisos a) a d) y los párrafos cuarto, quinto y sexto al 57, los párrafos segundo, tercero y cuarto al 75, un segundo párrafo al 80, un segundo párrafo al 81, todos de la Ley Ganadera para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 22 de noviembre de 2013, Numero 8, Novena Sección, Tomo CDLXIII).
+**(Del Decreto del honorable Congreso del Estado, por el que se REFORMAN los artículos 1, el acápite y las fracciones V y VI del 2, el 3, la fracción II del 7, las fracciones I, XXVIII y XXIX del 10, las fracciones V y VI del 11, el 19, el 25, el 53, la denominación del Capítulo II del Título Quinto, los artículos 68, 71, 74, 77, 78, y la denominación del Capítulo II del Título Sexto; y se ADICIONAN las fracciones VII, VIII, IX y X al artículo 2, las fracciones XXX, XXXI y XXXII al 10, las fracciones VII, VIII, IX, X, XI y XII al 11, los párrafos segundo y tercero al 14, un párrafo segundo al 18, los párrafos segundo, tercero con los incisos a) a d) y los párrafos cuarto, quinto y sexto al 57, los párrafos segundo, tercero y cuarto al 75, un segundo párrafo al 80, un segundo párrafo al 81, todos de la Ley Ganadera para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 22 de noviembre de 2013, Numero 8, Novena Sección, Tomo CDLXIII).**
 
 PRIMERO.- El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.
 
@@ -1464,7 +1467,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

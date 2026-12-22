@@ -1150,6 +1150,8 @@ Corresponde a la Secretaría de Educación Guerrero:
 
 I. Definir en las políticas educativas los principios de igualdad, equidad y no discriminación entre mujeres y hombres y el respeto pleno a los derechos humanos;
 
+*REFORMADA P. O. No. 102 ALCANCE I, DE FECHA MARTES 21 DE DICIEMBRE DE 2010*
+
 II. Desarrollar programas educativos, en todos los niveles de escolaridad, que fomenten la cultura de una vida libre de violencia contra las mujeres, así como el respeto a su dignidad;
 
 *REFORMADA P. O. No. 102 ALCANCE I, DE FECHA MARTES 21 DE DICIEMBRE DE 2010*
@@ -1225,6 +1227,8 @@ Corresponde a la Secretaría de Salud:
 I. En el marco de la política de salud integral de las mujeres, diseñar con perspectiva de género, la política de prevención, atención y erradicación de la violencia en su contra;
 
 II. Brindar por medio de las instituciones del sector salud, de manera integral e interdisciplinaria, atención médica y psicológica de calidad y con perspectiva de género a las víctimas;
+
+*REFORMADA P. O. No. 102 ALCANCE I, DE FECHA MARTES 21 DE DICIEMBRE DE 2010.*
 
 III. Crear programas de capacitación para el personal del sector salud, respecto de la violencia contra las mujeres y se garanticen la atención a las víctimas y la aplicación de la NOM-046-SSA2-2005. Violencia familiar, sexual y contra las mujeres. Criterios para la prevención y atención;
 

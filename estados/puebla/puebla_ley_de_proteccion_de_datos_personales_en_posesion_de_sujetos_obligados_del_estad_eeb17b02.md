@@ -3,13 +3,14 @@ title: Ley de Protección de Datos Personales en Posesión de Sujetos Obligados 
 slug: puebla_ley_de_proteccion_de_datos_personales_en_posesion_de_sujetos_obligados_del_estad_eeb17b02
 kind: ley
 jurisdiction: Puebla
-last_reform: '2026-07-28'
+last_reform: '2026-06-30'
 articles: 199
 source: https://ojp.puebla.gob.mx/media/k2/attachments/Ley_de_Protecci%C3%B3n_de_Datos_Personales_en_Posesi%C3%B3n_de_Sujetos_Obligados_del_Estado_de_Puebla_28072026.pdf
 publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-30'
 ---
 
 # Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Puebla
@@ -2018,7 +2019,7 @@ Las autoridades garantes deberán denunciar el incumplimiento de las determinaci
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la Ley de Transparencia y Acceso a la Información Pública del Estado de Puebla; la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Puebla, así mismo se reforman las fracciones XLIV y XLV, y se adiciona la fracción XLVI, del artículo 34 de la Ley Orgánica de la Administración Pública del Estado de Puebla; publicado en el Periódico Oficial del estado, el jueves 31 de julio de 2025, Número 23, Segunda Sección, Tomo DCIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la Ley de Transparencia y Acceso a la Información Pública del Estado de Puebla; la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Puebla, así mismo se reforman las fracciones XLIV y XLV, y se adiciona la fracción XLVI, del artículo 34 de la Ley Orgánica de la Administración Pública del Estado de Puebla; publicado en el Periódico Oficial del estado, el jueves 31 de julio de 2025, Número 23, Segunda Sección, Tomo DCIII).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación. SEGUNDO. Se abroga la Ley de Transparencia y Acceso a la Información Pública del Estado de Puebla, publicada en el Periódico Oficial del Estado de Puebla, el cuatro de mayo de dos mil dieciséis y la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Puebla, publicada en el Periódico Oficial del Estado el veintiséis de julio de dos mil diecisiete.
 

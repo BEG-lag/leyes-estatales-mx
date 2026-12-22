@@ -3,7 +3,7 @@ title: Ley para el Control de la Contaminación Derivada del Uso de Productos De
 slug: zacatecas_ley_para_el_control_de_la_contaminacion_derivada_del_uso_de_productos_desechable_36bd14ac
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2022-04-01'
+last_reform: '2021-06-05'
 articles: 30
 source: https://www.congresozac.gob.mx/65/ley&cual=340&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas
@@ -226,7 +226,7 @@ Para efectos del artículo anterior, en la instalación y operación de los cent
 
 a) En ningún caso se deberán recibir residuos peligrosos y se deberá informar al generador de éstos sobre su manejo y disposición final;
 
-b) Definirán de manera conjunta la ubicación de los centros de acopio, cuidando que los espacios donde se dispongan los contenedores sean de fácil acceso y cuenten con la vigilancia necesaria para evitar se les dé un uso distinto a aquel para el que fueron instalados;
+b) Definirán de manera conjunta la ubicación de los centros de acopio, cuidando que los espacios donde se dispongan los contenedores sean de fácil acceso y cuenten con la vigilancia necesaria para evitar se les dé un uso distinto a aquel para el que fueron instalados;
 
 c) Los contenedores para los centros de acopio serán suministrados por la Secretaría debiendo cumplir con las especificaciones técnicas y de imagen que la misma determine; y
 

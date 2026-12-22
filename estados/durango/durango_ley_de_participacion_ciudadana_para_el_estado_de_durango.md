@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-07-07'
 ---
 
 # Ley de Participación Ciudadana para el Estado de Durango
@@ -686,8 +687,6 @@ DIP. ADRIÁN VALLES MARTÍNEZ.-PRESIDENTE, DIP. JORGE ALEJANDRO SALUM DEL PALACI
 
 DECRETO No. 319, LXV LEGISLATURA, PERIÓDICO OFICIAL No. 24 BIS, DE FECHA 20 DE SEPTIEMBRE DE 2012.
 
-\-------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 563, LXVI LEGISLATURA, PERIÓDICO OFICIAL No. 54 BIS, DE FECHA 7 DE JULIO DE 2016.
 
 Artículo Único. Se reforma el Artículo 6 de la LEY DE PARTICIPACIÓN CIUDADANA PARA EL ESTADO DE DURANGO, para quedar como sigue:
@@ -703,5 +702,3 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará, y dispondrá se pu
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (30) treinta días del mes de junio del año (2016) dos mil dieciséis.
 
 DIP. OCTAVIO CARRETE CARRETE, PRESIDENTE; DIP. MA. DEL CARMEN VILLALOBOS VALENZUELA, SECRETARIA; DIP. MARTÍN HERNÁNDEZ ORTÍZ, SECRETARIO.
-
-\-------------------------------------------------------------------------------------------------------------------------------------

@@ -3,7 +3,6 @@ title: Reglamento de las Comisiones del H. Congreso del Estado de Jalisco
 slug: jalisco_reglamento_de_las_comisiones_del_h_congreso_del_estado_de_jalisco
 kind: reglamento
 jurisdiction: Jalisco
-last_reform: '2001-06-07'
 articles: 48
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20de%20las%20Comisiones%20del%20H.%20Congreso%20del%20Estado%20de%20Jalisco.doc
 publisher: H. Congreso del Estado de Jalisco

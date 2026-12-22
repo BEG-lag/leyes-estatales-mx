@@ -8,15 +8,21 @@ articles: 17
 source: https://www.congresocdmx.gob.mx/archivo-f5d50fbcde8ba8aeebb370d7bfb8aaf363c04747.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2022-10-27'
+pending_reforms:
+- published: '2025-04-11'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-04-12'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 11-04-2025 que este texto no incluye.
 ---
 
 # Ley de Mejoramiento Barrial y Comunitario del Distrito Federal
 
-###### Artículo 1º.
+#### CAPÍTULO I · Disposiciones Generales
 
-C A P Í T U L O I D i s p o s i c i o n e s G e n e r a l e s
+###### Artículo 1º.
 
 La presente ley es de orden público y de observancia general en la Ciudad de México y tiene por objeto, establecer los lineamientos para que las y los habitantes de los barrios, colonias, pueblos y unidades habitacionales, tengan el derecho de presentar y ejecutar proyectos de mejoramiento barrial y comunitario que fomenten el uso, rehabiliten y recuperen los espacios públicos y/o la imagen urbana de sus territorios, así como los espacios de uso común de las unidades habitacionales.
 
@@ -68,9 +74,9 @@ XII.- Subsecretaría: La Subsecretaría de Participación Ciudadana dependiente 
 
 La aplicación de la presente Ley estará a cargo de la Secretaría a través de la Subsecretaría, sin perjuicio de las atribuciones que correspondan a los demás órganos de la Administración Pública.
 
-###### Artículo 4º.
+#### CAPÍTULO II · Del Mejoramiento Barrial y Comunitario
 
-C A P Í T U L O I I D e l M e j o r a m i e n t o B a r r i a l y C o m u n i t a r i o
+###### Artículo 4º.
 
 Los proyectos de mejoramiento barrial y comunitario deben ser congruentes con el programa de Ordenamiento Territorial de cada demarcación
 
@@ -102,9 +108,9 @@ Aprobado el proyecto de mejoramiento barrial y comunitario por el Comité Técni
 
 Si el proyecto fuera avalado, se procederá a elegir de entre las y los asistentes a la asamblea, a los integrantes de los Comités de Administración, de Supervisión y de Desarrollo Comunitario.
 
-###### Artículo 10.
+#### CAPÍTULO III · De los Comités
 
-C A P Í T U L O I I I D e l o s C o m i t é s
+###### Artículo 10.
 
 Los Comités de Administración, de Supervisión y de Desarrollo Comunitario; están obligados a dar seguimiento al proyecto de mejoramiento barrial y comunitario, debiendo proporcionar a la Secretaría la información requerida durante el ejercicio previsto en el proyecto aprobado o en el de continuidad y hasta su debida conclusión.
 
@@ -114,9 +120,9 @@ El Comité de Supervisión, vigila la correcta aplicación del recurso autorizad
 
 El Comité de Desarrollo Comunitario es el encargado de promover, potenciar y consolidar el proceso de participación vecinal que el proyecto de mejoramiento barrial y comunitario impulse.
 
-###### Artículo 11.
+#### CAPÍTULO IV · Del Financiamiento
 
-C A P Í T U L O I V D e l F i n a n c i a m i e n t o
+###### Artículo 11.
 
 La persona titular de la Jefatura de Gobierno deberá incluir en el Proyecto de Presupuesto de Egresos de la Ciudad de México la asignación que garantice, efectivamente, el derecho de los habitantes de barrios, colonias, pueblos y unidades habitacionales a acceder al mejoramiento barrial y comunitario, el cual no deberá de ser menor al del año inmediato anterior y tendrá una perspectiva de progresividad
 
@@ -134,9 +140,9 @@ La Secretaría promoverá la instalación de una Comisión Interinstitucional do
 
 La Secretaría apoyará con asesoría técnica, administrativa y legal en el diseño, presentación, gestión, financiamiento, ejecución y desarrollo de los proyectos de mejoramiento barrial y comunitario.
 
-###### Artículo 14.
+#### CAPÍTULO V · De las Sanciones
 
-C A P Í T U L O V D e l a s S a n c i o n e s
+###### Artículo 14.
 
 El incumplimiento de la presente Ley por parte de las personas servidoras públicas de la Ciudad de México será sancionado conforme a la Ley de Responsabilidades Administrativas de la Ciudad de México, sin perjuicio de la responsabilidad civil, penal o de cualquier otro tipo de carácter legal que llegara a causarse
 
@@ -152,9 +158,9 @@ En caso de que se presuma la posible responsabilidad civil, penal o de cualquier
 
 Para efectos del presente artículo se considera que hay incumplimiento, irregularidad o mal uso de los recursos, cuando éstos no se destinen exclusivamente a las actividades necesarias para la ejecución de los proyectos de mejoramiento barrial y comunitario.
 
-###### Artículo 16.
+#### CAPÍTULO VI · De la Transparencia y la Rendición de Cuentas
 
-C A P Í T U L O V I D e l a T r a n s p a r e n c i a y l a R e n d i c i ó n d e C u e n t a s
+###### Artículo 16.
 
 Los proyectos de mejoramiento barrial y comunitario presentados ante la Subsecretaría y aprobados, deberán ser publicados en la Gaceta Oficial de la Ciudad de México y en el portal de internet de la Secretaría a más tardar el 30 de noviembre de cada año
 
@@ -176,7 +182,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los diecinueve días 
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veintiocho días del mes de agosto del año dos mil quince.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, FELIPE DE JESÚS GUTIÉRREZ GUTIÉRREZ.- FIRMA.- EL SECRETARIO DE FINANZAS, ÉDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 1o; LAS FRACCIONES I, II, III, IV, VII, VIII Y XI, DEL ARTÍCULO 2o, 4o, 7o; 8o, 11, 12, 14, 15, PÁRRAFO PRIMERO, Y 16, ASÍ COMO LA DENOMINACIÓN, DE LA LEY DE MEJORAMIENTO BARRIAL Y COMUNITARIO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE OCTUBRE DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 1o; LAS FRACCIONES I, II, III, IV, VII, VIII Y XI, DEL ARTÍCULO 2o, 4o, 7o; 8o, 11, 12, 14, 15, PÁRRAFO PRIMERO, Y 16, ASÍ COMO LA DENOMINACIÓN, DE LA LEY DE MEJORAMIENTO BARRIAL Y COMUNITARIO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE OCTUBRE DE 2022.**
 
 PRIMERO.- Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

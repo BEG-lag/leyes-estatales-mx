@@ -3,6 +3,7 @@ title: Ley para la Atención y Protección a Personas con la Condición del Espe
 slug: chihuahua_ley_para_la_atencion_y_proteccion_a_personas_con_la_condicion_del_espectro_autis_0eadcb5b
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2026-07-01'
 articles: 40
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1319.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -529,7 +530,7 @@ Publicado en el Periódico Oficial del Estado No. 69 del 28 de agosto de 2024
 
 ARTÍCULO ÚNICO.- Se REFORMAN los artículos 2, párrafo segundo; 3, fracciones III, V y VII; 8, fracción VI; 26, párrafos primero y segundo; del Título Segundo, la denominación del Capítulo VI; y 33, párrafo primero; de la Ley para la Atención y Protección a Personas con la Condición del Espectro Autista del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

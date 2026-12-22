@@ -8,8 +8,9 @@ articles: 10
 source: https://gaceta.congresosinaloa.gob.mx:3001/pdfs/leyes/Leyword_102.docx
 publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '1985-06-12'
 ---
 
 # Ley Orgánica del Fondo Auxiliar para la Administración de Justicia

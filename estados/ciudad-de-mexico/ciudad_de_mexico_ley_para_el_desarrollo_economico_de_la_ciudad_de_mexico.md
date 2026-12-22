@@ -8,11 +8,29 @@ articles: 60
 source: https://www.congresocdmx.gob.mx/archivo-587e03779fe0c778e231271ba40c26c507a944ab.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2023-06-15'
+pending_reforms:
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-12-25'
+  articles:
+  - '3'
+  - '18'
+- published: '2026-08-21'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-08-22'
+  articles:
+  - '3'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 21-08-2026 que este texto no incluye.
 ---
 
 # Ley para el Desarrollo Económico de la Ciudad de México
+
+### TÍTULO PRIMERO
+
+#### CAPÍTULO ÚNICO · DISPOSICIONES GENERALES
 
 ###### Artículo 1.
 
@@ -138,9 +156,9 @@ XXII. Plan General de Desarrollo: El Plan General de Desarrollo de la Ciudad de 
 
 XXIII. Secretaría: La Secretaría de Desarrollo Económico de la Ciudad de México.
 
-T Í T U L O S E G U N D O
+### TÍTULO SEGUNDO
 
-C A P Í T U L O I D E L A S A U T O R I D A D E S E N M A T E R I A D E D E S A R R O L L O E C O N Ó M I C O D E L A C I U D A D D E M É X I C O
+#### CAPÍTULO I · DE LAS AUTORIDADES EN MATERIA DE DESARROLLO ECONÓMICO DE LA CIUDAD DE MÉXICO
 
 ###### Artículo 4.
 
@@ -162,7 +180,7 @@ VII. La Comisión Interdependencial para el Fomento y Promoción del Desarrollo 
 
 VIII. Las Alcaldías.
 
-C A P Í T U L O I I D E L A P E R S O N A T I T U L A R D E L A J E F A T U R A D E G O B I E R N O Y L A S E C R E T A R Í A D E D E S A R R O L L O E C O N Ó M I C O
+#### CAPÍTULO II · DE LA PERSONA TITULAR DE LA JEFATURA DE GOBIERNO Y LA SECRETARÍA DE DESARROLLO ECONÓMICO
 
 ###### Artículo 5.
 
@@ -284,7 +302,7 @@ La Comisión estará integrada por la persona Titular de la Jefatura de Gobierno
 
 El funcionamiento y operación de la Comisión se sujetará a lo dispuesto en la reglamentación que para tal efecto emita la Secretaría.
 
-C A P Í T U L O I V D E L O S C O M I T É S D E F O M E N T O E C O N Ó M I C O D E L A S A L C A L D Í A S
+#### CAPÍTULO IV · DE LOS COMITÉS DE FOMENTO ECONÓMICO DE LAS ALCALDÍAS
 
 ###### Artículo 13.
 
@@ -328,9 +346,9 @@ IV. La persona Concejal de la Alcaldía titular de la comisión dedicada a la ma
 
 V. Un representante de cada una de las organizaciones productivas; del medio ambiente; del sector privado y social; de la banca de desarrollo y comercial e intermediarios financieros no bancarios; de instituciones de investigación, así como representantes de educación técnica, media y superior, públicas y/o privadas; de Dependencias y Entidades del Gobierno Federal y otros sectores que sean propuestos por el Presidente del Comité.
 
-T Í T U L O T E R C E R O D E L O S I N S T R U M E N T O S Y E S T Í M U L O S P A R A L A P R O M O C I Ó N Y F O M E N T O P A R A E L D E S A R R O L L O E C O N Ó M I C O
+### TÍTULO TERCERO · DE LOS INSTRUMENTOS Y ESTÍMULOS PARA LA PROMOCIÓN Y FOMENTO PARA EL DESARROLLO ECONÓMICO
 
-C A P Í T U L O Ú N I C O D E L O S I N S T R U M E N T O S
+#### CAPÍTULO ÚNICO · DE LOS INSTRUMENTOS
 
 ###### Artículo 16.
 
@@ -358,9 +376,9 @@ VII. Los instrumentos de capacitación mejorarán los conocimientos y habilidade
 
 Las políticas y programas económicos se diseñarán, ejecutarán y evaluarán de acuerdo a los indicadores y criterios que definan el Instituto de Planeación Democrática y Prospectiva y el Consejo de Evaluación de la Ciudad de México, en el ámbito de sus respectivas competencias.
 
-T Í T U L O C U A R T O D E L O S P R O G R A M A S
+### TÍTULO CUARTO · DE LOS PROGRAMAS
 
-C A P Í T U L O Ú N I C O D E L P R O G R A M A S E C T O R I A L
+#### CAPÍTULO ÚNICO · DEL PROGRAMA SECTORIAL
 
 ###### Artículo 18.
 
@@ -392,7 +410,7 @@ Para la instrumentación de los programas señalados en el artículo anterior, e
 
 La Administración Pública, mediante el apoyo a las actividades productivas, se orientará a promover el empleo permanente y a disminuir la movilidad de los habitantes de las diversas zonas a efecto de elevar el nivel y calidad de vida de los habitantes de la Ciudad de México.
 
-T Í T U L O Q U I N T O D E L A S D I R E C T R I C E S P A R A E L F O M E N T O Y P R O M O C I Ó N D E L D E S A R R O L L O E C O N Ó M I C O
+### TÍTULO QUINTO · DE LAS DIRECTRICES PARA EL FOMENTO Y PROMOCIÓN DEL DESARROLLO ECONÓMICO
 
 ###### Artículo 21.
 
@@ -426,7 +444,7 @@ XII. Simplificación de procedimientos y trámites de apertura y funcionamiento 
 
 XIII. Fomento a la confianza ciudadana de conformidad con la Ley Federal en la materia y otros ordenamientos aplicables.
 
-C A P Í T U L O I D E L D E S A R R O L L O S U S T E N T A B L E
+#### CAPÍTULO I · DEL DESARROLLO SUSTENTABLE
 
 ###### Artículo 22.
 
@@ -450,7 +468,7 @@ VI. El impulso y desarrollo de la economía social y solidaria, y
 
 VII. El estímulo, acompañamiento y mejora regulatoria para emprendimientos, cooperativas y otras formas de producción de la economía social.
 
-C A P Í T U L O I I D E L A M E J O R A R E G U L A T O R I A P A R A E L F O M E N T O Y P R O M O C I Ó N D E L D E S A R R O L L O E C O N Ó M I C O
+#### CAPÍTULO II · DE LA MEJORA REGULATORIA PARA EL FOMENTO Y PROMOCIÓN DEL DESARROLLO ECONÓMICO
 
 ###### Artículo 24.
 
@@ -474,7 +492,7 @@ V. El desarrollo y establecimiento de mecanismos para la formalización continua
 
 Las Dependencias, Entidades de la Administración Pública, así como las Alcaldías, en el ámbito de sus respectivas competencias, promoverán la asistencia técnica regulatoria y resolución expedita de problemas de regulación que tengan los Agentes Económicos, con el propósito de que operen con oportunidad y en condiciones competitivas.
 
-C A P Í T U L O I I I D E L A P R O V E C H A M I E N T O T E R R I T O R I A L E N M A T E R I A E C O N Ó M I C A
+#### CAPÍTULO III · DEL APROVECHAMIENTO TERRITORIAL EN MATERIA ECONÓMICA
 
 ###### Artículo 27.
 
@@ -496,7 +514,7 @@ La Secretaría podrá proponer a la Comisión del Ordenamiento Territorial de la
 
 La Secretaría propondrá proyectos de aprovechamiento urbano para disminuir los tiempos de traslado de las personas hacia sus centros de trabajo, brindando actividades y oportunidades de desarrollo integral.
 
-C A P Í T U L O I V D E L A I N V E R S I Ó N
+#### CAPÍTULO IV · DE LA INVERSIÓN
 
 ###### Artículo 31.
 
@@ -564,7 +582,7 @@ La Secretaría se coordinará de manera permanente con las entidades, dependenci
 
 La Secretaría dispondrá de un área especializada que entre otros servicios ofrezca asesoría especializada en materia de infraestructura, financiamientos crediticios, aspectos fiscales, técnicos y jurídicos, así como información económica. Asimismo, la Secretaría habilitará un sitio electrónico accesible para difundir todas las inversiones que así lo decidan y que estén en curso dentro de la Ciudad de México, de modo que sean públicos sus avances, sus trámites cumplidos, sus trámites faltantes y los beneficios previstos por esos proyectos.
 
-C A P Í T U L O V D E L F O R T A L E C I M I E N T O D E L A S M I C R O , P E Q U E Ñ A S Y M E D I A N A S E M P R E S A S
+#### CAPÍTULO V · DEL FORTALECIMIENTO DE LAS MICRO, PEQUEÑAS Y MEDIANAS EMPRESAS
 
 ###### Artículo 37.
 
@@ -612,7 +630,7 @@ XVII. Las demás que se contemplan en las Leyes aplicables en la materia.
 
 Para que las micro, pequeñas y medianas empresas eleven su rentabilidad, el aprovechamiento de sus recursos e incrementen el empleo, se promoverán instrumentos y mecanismos de fomento y otros apoyos financieros, mediante la coordinación y concertación con las instituciones competentes para la reconversión productiva, la capitalización, investigación y desarrollo tecnológico.
 
-C A P Í T U L O V I D E L A P R O M O C I Ó N D E L E M P L E O P R O D U C T I V O P A R A E L F O M E N T O Y P R O M O C I Ó N D E L D E S A R R O L L O E C O N Ó M I C O
+#### CAPÍTULO VI · DE LA PROMOCIÓN DEL EMPLEO PRODUCTIVO PARA EL FOMENTO Y PROMOCIÓN DEL DESARROLLO ECONÓMICO
 
 ###### Artículo 40.
 
@@ -648,7 +666,7 @@ IV. Revalorar socialmente a los trabajadores en la Ciudad de México.
 
 Con el objeto de incorporar a las oportunidades de empleo y capacitación a los sectores más desprotegidos y desvinculados del mercado formal, se impulsará la modernización, ampliación y seguimiento eficientes de los programas de la administración pública relacionados con el empleo.
 
-C A P Í T U L O V I I D E L D E S A R R O L L O E N C I E N C I A , T E C N O L O G Í A E I N N O V A C I Ó N P A R A E L F O M E N T O Y P R O M O C I Ó N D E L D E S A R R O L L O E C O N Ó M I C O
+#### CAPÍTULO VII · DEL DESARROLLO EN CIENCIA, TECNOLOGÍA E INNOVACIÓN PARA EL FOMENTO Y PROMOCIÓN DEL DESARROLLO ECONÓMICO
 
 ###### Artículo 45.
 
@@ -698,7 +716,7 @@ La Secretaría contribuirá con las Dependencias y Entidades de la Administraci�
 
 La Secretaría contribuirá con las Dependencias y Entidades de la Administración Pública, así como con las Alcaldías, para la vinculación entre el uso racional de los recursos naturales y la protección del medio ambiente y la innovación tecnológica en los diversos sectores y ramas productivos de la Ciudad, particularmente los que presentan altos consumos de agua, energía y emisiones contaminantes.
 
-C A P Í T U L O V I I I D E L I M P U L S O A L A I N F R A E S T R U C T U R A Y C R E A C I Ó N D E B I E N E S D E U S O P Ú B L I C O P A R A E L F O M E N T O Y P R O M O C I Ó N D E L D E S A R R O L L O E C O N Ó M I C O
+#### CAPÍTULO VIII · DEL IMPULSO A LA INFRAESTRUCTURA Y CREACIÓN DE BIENES DE USO PÚBLICO PARA EL FOMENTO Y PROMOCIÓN DEL DESARROLLO ECONÓMICO
 
 ###### Artículo 50.
 
@@ -714,7 +732,7 @@ II. Promover la participación del sector social y privado en la construcción, 
 
 III. Propiciar que en la construcción, mantenimiento y rehabilitación de la infraestructura y bienes de uso público se utilicen, en igualdad de condiciones, los insumos y la mano de obra de la Ciudad de México, a fin de impulsar la generación de empleo.
 
-C A P Í T U L O I X D E L A I N T E G R A C I Ó N D E A C T I V I D A D E S P R O D U C T I V A S
+C A P Í T U L O I X DE LA INTEGRACIÓN DE ACTIVIDADES PRODUCTIVAS
 
 ###### Artículo 52.
 
@@ -734,7 +752,7 @@ VI. La generación de instrumentos y mecanismos de fomento y otros apoyos financ
 
 VII. Vincular sus necesidades con la oferta de tecnología adecuada.
 
-C A P Í T U L O X D E L A D E T E R M I N A C I Ó N D E L A S Á R E A S D E D E S A R R O L L O E C O N Ó M I C O
+C A P Í T U L O X DE LA DETERMINACIÓN DE LAS ÁREAS DE DESARROLLO ECONÓMICO
 
 ###### Artículo 53.
 
@@ -770,9 +788,9 @@ VIII. El acceso de las empresas a investigaciones e innovaciones tecnológicas, 
 
 IX. Impulsar la operación en economías de escala para mejorar su productividad y eficiencia.
 
-T Í T U L O S E X T O D E L O S S I S T E M A S
+### TÍTULO SEXTO · DE LOS SISTEMAS
 
-C A P Í T U L O Ú N I C O D E L O S S I S T E M A S D E I N F O R M A C I Ó N P A R A L A P R O M O C I Ó N Y F O M E N T O D E L D E S A R R O L L O E C O N Ó M I C O D E L A C I U D A D D E M É X I C O
+#### CAPÍTULO ÚNICO · DE LOS SISTEMAS DE INFORMACIÓN PARA LA PROMOCIÓN Y FOMENTO DEL DESARROLLO ECONÓMICO DE LA CIUDAD DE MÉXICO
 
 ###### Artículo 57.
 
@@ -816,7 +834,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veintiún días d
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los ocho días del mes de abril del año dos mil catorce.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- EL SECRETARIO DE GOBIERNO, HÉCTOR SERRANO CORTÉS.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO, SIMÓN NEUMANN LADENZON.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, SALOMÓN CHERTORIVSKI WOLDENBERG.- FIRMA.- LA SECRETARIA DEMEDIO AMBIENTE, TANYA MÜLLER GARCÍA.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, ALFREDO HERNÁNDEZ GARCÍA.- FIRMA.- LA SECRETARIA DE DESARROLLO SOCIAL, ROSA ÍCELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- EL SECRETARIO DE TRANSPORTES Y VIALIDAD, RUFINO H. LEÓN TOVAR.- FIRMA.- EL SECRETARIO DE TURISMO, MIGUEL TORRUCO MÁRQUES.- FIRMA.- EL SECRETARIO DE CULTURA, EDUARDO VÁZQUEZ MARTÍN.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, JESÚS RODRÍGUEZ ALMEIDA.- FIRMA.- EL SECRETARIO DE PROTECCIÓN CIVIL, FAUSTO LUGO GARCÍA.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, PATRICIA MERCADO CASTRO.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, MARA NADIEZHDA ROBLES VILLASEÑOR.- FIRMA.- EL SECRETARIO DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES, HEGEL CORTÉS MIRANDA.- FIRMA.- EL SECRETARIO DE FINANZAS, EDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE CIENCIA, TECNOLOGÍA E INNOVACIÓN, RENÉ RAÚL DRUCKER COLÍN.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY PARA EL DESARROLLO ECONÓMICO DEL DISTRITO FEDERAL Y DE LA LEY PARA EL DESARROLLO DE LA COMPETITIVIDAD DE LA MICRO, PEQUEÑA Y MEDIANA EMPRESA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 07 DE DICIEMBRE DE 2017.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY PARA EL DESARROLLO ECONÓMICO DEL DISTRITO FEDERAL Y DE LA LEY PARA EL DESARROLLO DE LA COMPETITIVIDAD DE LA MICRO, PEQUEÑA Y MEDIANA EMPRESA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 07 DE DICIEMBRE DE 2017.**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -828,7 +846,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los treinta y un días del mes de octubre del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, SALOMÓN CHERTORIVSKI WOLDENBERG.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY PARA EL DESARROLLO ECONÓMICO DEL DISTRITO FEDERAL Y DE LA LEY PARA EL DESARROLLO DE LA COMPETITIVIDAD DE LA MICRO, PEQUEÑA Y MEDIANA EMPRESA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 07 DE DICIEMBRE DE 2017.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY PARA EL DESARROLLO ECONÓMICO DEL DISTRITO FEDERAL Y DE LA LEY PARA EL DESARROLLO DE LA COMPETITIVIDAD DE LA MICRO, PEQUEÑA Y MEDIANA EMPRESA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 07 DE DICIEMBRE DE 2017.**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -840,7 +858,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los treinta y un días del mes de octubre del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, SALOMÓN CHERTORIVSKI WOLDENBERG.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY PARA EL DESARROLLO ECONÓMICO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 20 DE ABRIL DE 2018.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY PARA EL DESARROLLO ECONÓMICO DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 20 DE ABRIL DE 2018.**
 
 PRIMERO. El Presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -852,7 +870,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los veinte días del mes de febrero del año dos mil dieciocho.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, JOSÉ FRANCISCO CABALLERO GARCÍA.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA LA DENOMINACIÓN DE LA LEY PARA EL DESARROLLO ECONÓMICO DEL DISTRITO FEDERAL POR EL DE LEY PARA EL DESARROLLO ECONÓMICO DE LA CIUDAD DE MÉXICO, ASÍ COMO LA DENOMINACIÓN DEL CAPÍTULO I, II Y IV DEL TÍTULO SEGUNDO, SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 23, 24, 25, 26, 27, 28, 29, 31, 32, 33, 34, 38, 42, 46, 47, 47 BIS, 48, 49, 50, 51, 53, 54, 55, 56, 58 Y 59, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 09 DE JUNIO DE 2021.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA LA DENOMINACIÓN DE LA LEY PARA EL DESARROLLO ECONÓMICO DEL DISTRITO FEDERAL POR EL DE LEY PARA EL DESARROLLO ECONÓMICO DE LA CIUDAD DE MÉXICO, ASÍ COMO LA DENOMINACIÓN DEL CAPÍTULO I, II Y IV DEL TÍTULO SEGUNDO, SE REFORMAN Y ADICIONAN LOS ARTÍCULOS 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 21, 23, 24, 25, 26, 27, 28, 29, 31, 32, 33, 34, 38, 42, 46, 47, 47 BIS, 48, 49, 50, 51, 53, 54, 55, 56, 58 Y 59, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 09 DE JUNIO DE 2021.**
 
 PRIMERO. Remítase a la Jefa de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -874,7 +892,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los diez días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintiséis días del mes de mayo del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA TECNOLOGÍA E INNOVACIÓN.- ROSAURA RUIZ GUTIÉRREZ.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO, JOSÉ LUIS RODRIGUEZ DÍAZ DE LEÓN.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN XIX DEL ARTÍCULO 2º, SE ADICIONA UNA FRACCIÓN XIV BIS AL ARTÍCULO 3º, SE ADICIONA UN PÁRRAFO FINAL AL ARTÍCULO 18º Y SE REFORMA EL ARTÍCULO 21º, TODOS DE LA LEY PARA EL DESARROLLO ECONÓMICO DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÈXICO, EL 15 DE JUNIO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN XIX DEL ARTÍCULO 2º, SE ADICIONA UNA FRACCIÓN XIV BIS AL ARTÍCULO 3º, SE ADICIONA UN PÁRRAFO FINAL AL ARTÍCULO 18º Y SE REFORMA EL ARTÍCULO 21º, TODOS DE LA LEY PARA EL DESARROLLO ECONÓMICO DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÈXICO, EL 15 DE JUNIO DE 2023.**
 
 PRIMERO. Túrnese el Presente Decreto a la Persona Titular de la Jefatura de Gobierno, para los efectos de su publicación en la Gaceta Oficial del Gobierno de la Ciudad de México.
 

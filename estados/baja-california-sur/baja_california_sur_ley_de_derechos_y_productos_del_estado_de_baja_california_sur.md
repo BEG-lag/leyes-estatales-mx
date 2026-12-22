@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California Sur
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Derechos y Productos del Estado de Baja California Sur
@@ -1476,7 +1477,7 @@ QUINTO.- Se derogan todas las disposiciones que se opongan a la presente Ley.
 
 DADO EN LA SALA DE SESIONES DEL PODER LEGISLATIVO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS DIECISIETE DÍAS DEL MES DE DICIEMBRE DEL AÑO 2015. PRESIDENTA.- DIP. EDA MARÍA PALACIOS MÁRQUEZ.- Rúbrica. SECRETARIA.- DIP. NORMA ALICIA PEÑA RODRÍGUEZ.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 2337
 

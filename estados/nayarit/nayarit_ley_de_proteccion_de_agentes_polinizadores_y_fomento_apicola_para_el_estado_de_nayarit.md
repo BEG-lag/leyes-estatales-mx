@@ -6,6 +6,7 @@ jurisdiction: Nayarit
 last_reform: '2021-06-07'
 articles: 105
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/Proteccion_de_Agentes_Polinizadores_y_Fomento_Apicola_para_el_Estado_de_Nayarit_Ley_de.docx
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
 audit: publicado

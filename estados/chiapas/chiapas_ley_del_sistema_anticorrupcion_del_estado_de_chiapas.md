@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-12-31'
 ---
 
 # Ley del Sistema Anticorrupción del Estado de Chiapas
@@ -726,7 +727,7 @@ Manuel Velasco Coello, Gobernador del Estado de Chiapas.- Juan Carlos Gómez Ara
 
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 095 DE FECHA 01 DE ABRIL DE 2020, DECRETO 204*
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial.
 

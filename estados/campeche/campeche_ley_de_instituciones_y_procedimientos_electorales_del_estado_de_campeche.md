@@ -8,8 +8,63 @@ articles: 794
 source: https://legislacion.congresocam.gob.mx/~documents/anticorrupcion/ley-de-instituciones-y-procedimientos-electorales-del-estado-de-campeche/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2025-03-28'
+pending_reforms:
+- published: '2026-08-28'
+  gazette: Periódico Oficial del Estado de Campeche
+  decree: '283'
+  in_force: '2026-08-29'
+  exceptions: true
+  articles:
+  - '1'
+  - '4'
+  - '13'
+  - '16'
+  - '18'
+  - '19'
+  - '20'
+  - '23'
+  - '26'
+  - '27'
+  - '29'
+  - '31'
+  - '37'
+  - '40'
+  - '44'
+  - '49'
+  - '50'
+  - '51'
+  - '52'
+  - '53'
+  - '55'
+  - '56'
+  - '57'
+  - '58'
+  - '62'
+  - '99'
+  - '166'
+  - '167'
+  - '168'
+  - '169'
+  - '170'
+  - '171'
+  - '172'
+  - '173'
+  - '178'
+  - '182'
+  - '183'
+  - '220'
+  - '250'
+  - '388'
+  - '389'
+  - '391'
+  - '402'
+  - '416'
+  - '432'
+  - '558'
+  - '580'
 ---
 
 # Ley de Instituciones y Procedimientos Electorales del Estado de Campeche
@@ -133,8 +188,6 @@ Es derecho de la ciudadanía campechana constituir partidos políticos y agrupac
 ###### ARTÍCULO 8º.
 
 Es obligación de la ciudadanía campechana integrar las mesas directivas de casillas, libre de discriminación alguna por razones de género, discapacidad o por ser parte de una comunidad o pueblo indígena, en los términos de esta Ley de Instituciones.
-
-.
 
 *Nota: Se reformó mediante decreto 135 de la LXIII Legislatura, publicado en el P.O 1185 Segunda Sección de fecha 29 de mayo de 2020.*
 
@@ -275,8 +328,6 @@ Si se declarase nula la elección de Gobernador, se estará a lo dispuesto en el
 En el caso de vacantes de miembros del Congreso electos por el principio de Mayoría Relativa, la propia asamblea legislativa convocará a elecciones extraordinarias.
 
 Las vacantes de las diputaciones, asignados por el principio de Representación Proporcional, serán cubiertas por candidaturas del mismo Partido Político y género que les sigan en el orden de la lista respectiva, después de habérsele asignado las diputaciones que le hubieren correspondido.
-
-.
 
 *Nota: Se reformó mediante decreto 135 de la LXIII Legislatura, publicado en el P.O 1185 Segunda Sección de fecha 29 de mayo de 2020.*
 
@@ -7850,7 +7901,7 @@ C. Sandra Guadalupe Sánchez Díaz, Diputada Presidenta.- C. Fredy Fernando Mart
 
 DECRETO 184, QUE REFORMÓ LA DENOMINACIÓN DEL TITULO SEGUNDO “DE LOS ÓRGANOS CENTRALES DEL INSTITUTO ELECTORAL” PARA QUEDAR COMO TÍTULO SEGUNDO “DE LOS ÓRGANOS CENTRALES, DIRECCIONES EJECUTIVAS, ÓRGANOS TÉCNICOS, Y ÓRGANO INTERNO DE CONTROL DEL INSTITUTO ELECTORAL”; EL ARTÍCULO 266; LAS FRACCIONES V Y XXIV DEL ARTÍCULO 278; LAS FRACCIONES VI Y IX DEL ARTÍCULO 280; Y SE ADICIONA UN CAPÍTULO SEXTO DENOMINADO “DEL ÓRGANO INTERNO DE CONTROL” CON LOS ARTÍCULOS 290-1, 290-2, 290-3, 290- 4, 290-5, 290-6, 290-7, 290-8, 290-9, 290-10; Y SE DEROGA LA FRACCIÓN I DEL ARTÍCULO 257, EXPEDIDO POR LA LXII LEGISLATURA, PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO No. 0478 SEGUNDA SECCIÓN DE FECHA 13 DE JULIO DE 2017.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente hábil a la declaración de la conclusión del Proceso Electoral Estatal Ordinario 2017-2018.
 

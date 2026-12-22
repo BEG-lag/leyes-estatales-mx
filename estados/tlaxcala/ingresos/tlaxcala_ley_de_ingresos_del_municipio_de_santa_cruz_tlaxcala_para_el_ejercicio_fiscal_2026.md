@@ -3,12 +3,14 @@ title: Ley de Ingresos del Municipio de Santa Cruz Tlaxcala, para el ejercicio f
 slug: tlaxcala_ley_de_ingresos_del_municipio_de_santa_cruz_tlaxcala_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Tlaxcala
+last_reform: '2025-11-14'
 articles: 75
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/m41.docx
 publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Santa Cruz Tlaxcala, para el ejercicio fiscal 2026
@@ -730,8 +732,6 @@ a) Expedición de la cédula de empadronamiento, 150.00 UMA, e
 b) Refrendo de la misma, 100.00 UMA.
 
 Se consideran establecimientos comerciales o de servicio con puntos de venta y/o distribución, las personas físicas o morales que aun no teniendo su domicilio fiscal dentro del territorio del Municipio comercien, distribuyan, otorguen, almacenen, promocionen o ejerzan la venta de productos y/o servicios dentro del mismo; ya sea directamente, a través de terceros, en unidades móviles, o por cualquier medio de trasporte. Quedando sujetas las ventas a través de medios electrónicos o de tecnologías de la información, y
-
-.
 
 X. Tratándose del comercio ambulante o móvil se otorgará un permiso provisional para el ejercicio del comercio en zonas que el Municipio destine para ésto, siempre que no afecten a terceros o a la vía
 

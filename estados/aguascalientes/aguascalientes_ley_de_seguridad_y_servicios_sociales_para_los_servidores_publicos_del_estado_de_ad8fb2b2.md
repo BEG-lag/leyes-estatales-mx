@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-10-05'
 ---
 
 # Ley de Seguridad y Servicios Sociales para los Servidores Públicos del Estado de Aguascalientes

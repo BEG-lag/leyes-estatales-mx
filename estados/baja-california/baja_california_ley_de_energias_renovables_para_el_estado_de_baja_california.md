@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-11-27'
 ---
 
 # Ley de Energías Renovables para el Estado de Baja California
@@ -352,7 +353,7 @@ Artículo 15 Bis.- Fue reformado por Decreto No. 118, publicado en el Periódico
 
 ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO No. 223, POR EL QUE SE REFORMAN LOS ARTÍCULOS 9 Y 11, PUBLICADO EN EL PERIÓDICO OFICIAL No. 15, SECCIÓN II, TOMO CXXII, DE FECHA 27 DE MARZO DE 2015, EXPEDIDO POR LA H. XXI LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019;
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -388,7 +389,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 118, POR EL QUE SE REFORMAN LOS ARTÍCULOS 2 Y 15, PUBLICADO EN EL PERIÓDICO OFICIAL No. 75, ÍNDICE, TOMO CXXVII, DE FECHA 27 DE NOVIEMBRE DE 2020, EXPEDIDO POR LA H. XXIII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JAIME BONILLA VALDEZ 2019-2021;
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado de Baja California.
 

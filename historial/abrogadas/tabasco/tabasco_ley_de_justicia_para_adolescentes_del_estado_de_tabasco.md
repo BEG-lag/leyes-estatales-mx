@@ -4,15 +4,13 @@ slug: tabasco_ley_de_justicia_para_adolescentes_del_estado_de_tabasco
 kind: ley
 jurisdiction: Tabasco
 last_reform: '2013-03-23'
-articles: 230
+articles: 231
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-de-Justicia-para-Adolescentes-del-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2013-03-05'
 superseded_by: Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes
 audit_note: Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes (DOF 2016-06-16) abrogó las leyes locales de esta materia. Puede seguir rigiendo asuntos anteriores.
 ---
@@ -2503,7 +2501,9 @@ Del Consejo Técnico Interdisciplinario del centro de internamiento.
 
 El Consejo Técnico Interdisciplinario funcionará como órgano colegiado de apoyo del Juez de Ejecución Especializado, en aquellos asuntos que tengan relación con las conductas del adolescente y el desarrollo del Programa Personalizado de Ejecución, aplicable al mismo.
 
-Artículo. 215. Integración.
+###### Artículo 215.
+
+Integración.
 
 El Consejo Técnico Interdisciplinario se integrará por personal de las diversas áreas del centro de internamiento, de la forma siguiente:
 
@@ -2737,7 +2737,9 @@ IV. Vigilancia en el acceso a cantinas, casinos, juegos de azar, billares, disco
 
 ## TRANSITORIOS
 
-ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día 28 de septiembre de \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día 28 de septiembre de 2012.
+
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ARTÍCULO SEGUNDO. Se abroga la Ley que establece el Sistema Integral de Justicia para Adolescentes en el Estado de Tabasco publicada en el Periódico Oficial extraordinario 18 de fecha 12 de septiembre de 2006.
 

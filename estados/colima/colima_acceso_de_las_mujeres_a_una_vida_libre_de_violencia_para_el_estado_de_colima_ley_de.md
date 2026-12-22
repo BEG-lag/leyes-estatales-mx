@@ -4,12 +4,13 @@ slug: colima_acceso_de_las_mujeres_a_una_vida_libre_de_violencia_para_el_estado_
 kind: otro
 jurisdiction: Colima
 last_reform: '2025-09-13'
-articles: 116
+articles: 120
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Acceso_Mujeres_13_SEPTIEMBRE_2025.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2008-11-29'
 numbering_gaps:
   missing: 0
   duplicated: 1
@@ -815,7 +816,9 @@ Por lo que respecta a las mujeres menores de doce años, el Ministerio Público 
 
 *REFORMADO DECRETO 223, P.O. 31 DICIEMBRE 2022*
 
-Artículo 39 BlS.- Serán consideradas de extremada urgencia las ordenes que se tramiten por motivos de violencia sexual, así como a las mujeres en situación de riesgo dé ser víctimas de violencia en atención a su raza, origen étnico, edad, discapacidad, condición social, económica, de salud, embarazo, lengua, idioma, religión, opiniones, orientación sexual, estado civil; cuando tengan la calidad de migrante, refugiada, desplazada, sea víctima de trata de personas, turismo sexual, prostitución, pornografía, privación de la libertad o cualquier otra condición que anule o menoscabe sus derechos humanos o cualquier otro factor especial de vulnerabilidad
+###### Artículo 39 BlS.
+
+Serán consideradas de extremada urgencia las ordenes que se tramiten por motivos de violencia sexual, así como a las mujeres en situación de riesgo dé ser víctimas de violencia en atención a su raza, origen étnico, edad, discapacidad, condición social, económica, de salud, embarazo, lengua, idioma, religión, opiniones, orientación sexual, estado civil; cuando tengan la calidad de migrante, refugiada, desplazada, sea víctima de trata de personas, turismo sexual, prostitución, pornografía, privación de la libertad o cualquier otra condición que anule o menoscabe sus derechos humanos o cualquier otro factor especial de vulnerabilidad
 
 I.- Mujeres embarazadas;
 
@@ -1199,7 +1202,9 @@ XVIII.- Las demás previstas en esta Ley y en otras disposiciones aplicables.
 
 ##### SECCIÓN PRIMERA BIS · DEL SUPREMO TRIBUNAL DE JUSTICIA.
 
-ARTÍCULO 56 BlS.- Corresponde al Supremo Tribunal de Justicia:
+###### ARTÍCULO 56 BlS.
+
+Corresponde al Supremo Tribunal de Justicia:
 
 I.- Capacitar y especializar a su personal en materia de género y derechos humanos de las mujeres;
 
@@ -1451,7 +1456,9 @@ Y PREVISIÓN SOCIAL
 
 *REFORMADO DECRETO 68, P.O. 17, 19 MARZO 2016*
 
-ARTÍCULO 60 BlS.- Corresponde a la Secretaría del Trabajo y Previsión Social:
+###### ARTÍCULO 60 BlS.
+
+Corresponde a la Secretaría del Trabajo y Previsión Social:
 
 l.- Fomentar y difundir en el ámbito de su competencia una cultura libre de conductas misóginas, de roles y lenguaje sexista que atentan contra la dignidad de las mujeres;
 
@@ -1773,7 +1780,9 @@ XXI.- Las demás que le confieran esta Ley u otros ordenamientos aplicables.
 
 ##### SECCIÓN DÉCIMA · DEL CEPAVI
 
-ARTÍCULO.- 65- Al CEPAVI le Corresponde:
+###### ARTÍCULO 65.
+
+Al CEPAVI le Corresponde:
 
 I.- Proporcionar al Banco de Datos y a las instancias encargadas de realizar estadísticas, la información correspondiente de las mujeres receptoras de violencia atendidas, en los términos de la Ley de Transparencia y Acceso a la Información Pública del Estado de Colima;
 
@@ -2261,6 +2270,6 @@ DECRETO | RESOLUTIVO | TRANSITORIOS
 
 471 | ARTÍCULO PRIMERO. Se reforma la fracción II del artículo 31, así como se adiciona a este la fracción VIII; se adiciona una fracción al artículo 60 pasando a ser esta la XXIII, haciendo el corrimiento de la subsecuente fracción, todo a la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Colima | P.O. NÚM. 80, 09 SEPTIEMBRE DE 2024 TRANSITORIOS PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Colima”. SEGUNDO. La Secretaría de Salud contará con un lapso no mayor a 180 días a la entrada en vigor del presente Decreto para coordinarse con las autoridades correspondientes a efecto de llevar un registro y remitir información y estadísticas sobre las personas atendidas en caso de violencia por ataques con ácido, sustancias químicas o corrosivas.
 
-150 | ARTÍCULO ÚNICO: Se adicionan las fracciones IX y X al artículo 31 y se reforma el artículo 30 Sexies de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Colima | P.O. NÚM. 79, 09 AGOSTO DE 2025 T R A N S I T O R I O ARTÍCULO ÚNICO. - El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial “El Estado de Colima”.
+150 | ARTÍCULO ÚNICO: Se adicionan las fracciones IX y X al artículo 31 y se reforma el artículo 30 Sexies de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Colima | P.O. NÚM. 79, 09 AGOSTO DE 2025 TRANSITORIO ARTÍCULO ÚNICO. - El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial “El Estado de Colima”.
 
-156 | ARTÍCULO PRIMERO: Se reforma el segundo párrafo del artículo 119, y se adiciona el Capítulo V, denominado Acecho, que incluye los artículos 221 Bis y 221 Ter, al Título Octavo, todos del Código Penal para el Estado de Colima. ARTÍCULO SEGUNDO. – Se adiciona la Sección Decima Primera denominada Acecho, que incluye el artículo 30 Undecies, al Capítulo I, del Título Segundo, de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Colima. | PERIÓDICO OFICIAL NÚM. 87, 13 DE SEPTIEMBRE DE 2025. T R A N S I T O R I O ARTÍCULO ÚNICO. - El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial “El Estado de Colima”.
+156 | ARTÍCULO PRIMERO: Se reforma el segundo párrafo del artículo 119, y se adiciona el Capítulo V, denominado Acecho, que incluye los artículos 221 Bis y 221 Ter, al Título Octavo, todos del Código Penal para el Estado de Colima. ARTÍCULO SEGUNDO. – Se adiciona la Sección Decima Primera denominada Acecho, que incluye el artículo 30 Undecies, al Capítulo I, del Título Segundo, de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Colima. | PERIÓDICO OFICIAL NÚM. 87, 13 DE SEPTIEMBRE DE 2025. TRANSITORIO ARTÍCULO ÚNICO. - El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial “El Estado de Colima”.

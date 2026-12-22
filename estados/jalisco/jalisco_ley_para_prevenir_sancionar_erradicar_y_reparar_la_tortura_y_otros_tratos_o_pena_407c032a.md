@@ -8,7 +8,7 @@ articles: 21
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20para%20Prevenir,%20Sancionar,%20Erradicar%20y%20Reparar%20la%20Tortura%20y%20otros%20Tratos%20o%20Penas%20crueles%20e%20Inhumanos%20o%20degradantes%20del%20Estado%20de%20Jalisco-030926.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2019-12-28'
 ---
@@ -171,13 +171,13 @@ SÉPTIMO. La Fiscalía General del Estado deberá adoptar y publicar protocolos 
 
 OCTAVO. La Fiscalía General del Estado y los cuerpos de seguridad púbica (sic) municipales deberán capacitar a su personal investigador, peritos y agentes conforme a lo dispuesto en esta Ley dentro de un plazo de 180 días posteriores a la publicación del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27361/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27361/LXII/19**
 
 PRIMERO. El presente decreto entrará en vigor el día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-ARTÍCULO TRANSITORIOS DEL DECRETO 27738/LXII/19
+**ARTÍCULO TRANSITORIOS DEL DECRETO 27738/LXII/19**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -215,7 +215,7 @@ ROBERTO LÓPEZ LARA
 
 (RÚBRICA)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27361/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27361/LXII/19**
 
 PRIMERO. El presente decreto entrará en vigor el día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

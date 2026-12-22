@@ -6,10 +6,12 @@ jurisdiction: Sonora
 last_reform: '2026-04-27'
 articles: 162
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2026/07/xdBv9Jl1ywPV6BvOcNvaYLK2rNp3XFF.docx
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-04-27'
 ---
 
 # Ley 156, En Materia de Desaparición y Búsqueda de Personas Desaparecidas para el Estado de Sonora
@@ -530,11 +532,11 @@ Para la selección de la persona titular de la Comisión de Búsqueda, la Secret
 
 Para el nombramiento, la Secretaría de Gobierno deberá realizar una consulta pública previa con los colectivos de víctimas, personas expertas y organizaciones de la sociedad civil especializadas en la materia, que residan o lleven a cabo sus actividades en el Estado de Sonora, que consistirá en:
 
-I.- Generar un mecanismo a través del cual la sociedad civil presente candidatos;
+I.- Generar un mecanismo a través del cual la sociedad civil presente candidatos;
 
-II.- Publicar toda la información disponible sobre el perfil de las y los candidatos registrados; y
+II.- Publicar toda la información disponible sobre el perfil de las y los candidatos registrados; y
 
-III.- Hacer público el nombramiento sobre la persona titular de la Comisión Estatal, acompañada de una exposición fundada y motivada sobre la idoneidad del perfil elegido.
+III.- Hacer público el nombramiento sobre la persona titular de la Comisión Estatal, acompañada de una exposición fundada y motivada sobre la idoneidad del perfil elegido.
 
 ###### Artículo 43.
 
@@ -1852,7 +1854,7 @@ A P É N D I C E
 
 LEY 156.- B.O. No. 34, Sección IV, de 27 de abril de 2026.
 
-I N D I C E
+INDICE
 
 LEY 3
 

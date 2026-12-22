@@ -8,8 +8,16 @@ articles: 34
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20para%20el%20Reconocimiento%20y%20Atencion%20de%20las%20personas%20LGBTTTI%20Tamaulipas%2020-11-2026.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2026-11-20'
+pending_reforms:
+- published: '2026-12-18'
+  gazette: Periódico Oficial del Estado de Tamaulipas
+  decree: 66-1573
+  in_force: '2026-12-19'
+  articles:
+  - '29'
 ---
 
 # Ley para el Reconocimiento y Atención de las personas LGBTTTI+ para el Estado de Tamaulipas
@@ -494,7 +502,7 @@ Dado en la residencia del Poder Ejecutivo, en Victoria, Capital del Estado de Ta
 
 ATENTAMENTE.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE TAMAULIPAS.- AMÉRICO VILLARREAL ANAYA.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.- HÉCTOR JOEL VILLEGAS GONZÁLEZ.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. 66-1469, DEL 10 DE NOVIEMBRE DEL 2026 Y PUBLICADO EN EL PERIÓDICO OFICIAL EXTRAORDINARIO No. 43, DEL 20 DE NOVIEMBRE DEL 2026.
 

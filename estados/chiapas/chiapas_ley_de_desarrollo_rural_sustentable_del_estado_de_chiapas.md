@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-04-15'
 ---
 
 # Ley de Desarrollo Rural Sustentable del Estado de Chiapas
@@ -553,8 +554,6 @@ III. Para buscar la transformación tecnológica y la adaptación de tecnología
 ###### Artículo 51.
 
 El Gobierno Estatal y los Gobiernos Municipales, podrán destinar apoyos directos o complementar los apoyos del Gobierno Federal, destinados a los proyectos de desarrollo rural sustentable, complementando las capacidades económicas de los productores a fin de realizar inversiones para:
-
-.
 
 \- La tecnificación del riego y la reparación y adquisición de equipos e implementos, así como la adquisición de material vegetativo mejorado para su utilización en la producción;
 

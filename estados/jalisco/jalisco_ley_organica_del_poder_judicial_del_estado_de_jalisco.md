@@ -4,15 +4,16 @@ slug: jalisco_ley_organica_del_poder_judicial_del_estado_de_jalisco
 kind: ley
 jurisdiction: Jalisco
 last_reform: '2026-09-19'
-articles: 319
+articles: 326
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20Org%C3%A1nica%20del%20Poder%20Judicial%20del%20Estado%20de%20Jalisco-141026.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-09-19'
 numbering_gaps:
-  missing: 1
-  duplicated: 0
+  missing: 0
+  duplicated: 1
 ---
 
 # Ley Orgánica del Poder Judicial del Estado de Jalisco
@@ -65,13 +66,15 @@ III. La consecución del apoyo y la colaboración participativa de los sectores 
 
 Para tal efecto, los tribunales estarán expeditos para impartir justicia a toda persona en los plazos y términos que fijen las leyes, emitiendo sus resoluciones de manera pronta, completa, categórica, gratuita e imparcial, quedando en consecuencia, prohibidas las costas judiciales.
 
-Artículo 5. Los tribunales de justicia del fuero común del Estado de Jalisco, ejercerán su jurisdicción para aplicar las leyes en asuntos penales, laborales, familiares, civiles, mercantiles y cuanta especialidad lo permita el presupuesto, con las limitaciones en el lugar, grado y términos que señala esta ley y su reglamento. En los asuntos del orden federal podrán intervenir en los casos que expresamente las leyes de esa materia les confieran jurisdicción.
+###### Artículo 5.
+
+Los tribunales de justicia del fuero común del Estado de Jalisco, ejercerán su jurisdicción para aplicar las leyes en asuntos penales, laborales, familiares, civiles, mercantiles y cuanta especialidad lo permita el presupuesto, con las limitaciones en el lugar, grado y términos que señala esta ley y su reglamento. En los asuntos del orden federal podrán intervenir en los casos que expresamente las leyes de esa materia les confieran jurisdicción.
 
 En términos del artículo 73 fracción XXI de la Constitución Política de los Estados Unidos Mexicanos, los tribunales de justicia del fuero común del Estado de Jalisco conocerán de los delitos que las leyes federales les otorguen jurisdicción.
 
 Los órganos jurisdiccionales en materia penal del Estado, tomarán conocimiento de las consignaciones en materia de narcomenudeo de conformidad con los términos y formalidades establecidos en el Título Décimo Octavo, Capítulo VII, de la Ley General de Salud, así como llevarán un registro de las mismas y realizarán las actualizaciones concernientes. En los procedimientos penales que se sustancien con motivo de los mismos, se observarán las disposiciones previstas en el artículo 480 de dicho ordenamiento.
 
-Los juzgados laborales del Estado de Jalisco conocerán de los conflictos laborales de los cuales les otorgan jurisdicción la Constitución Política de los Estados Unidos Mexicanos y la Ley Federal del Trabajo.
+Los juzgados laborales del Estado de Jalisco conocerán de los conflictos laborales de los cuales les otorgan jurisdicción la Constitución Política de los Estados Unidos Mexicanos y la Ley Federal del Trabajo.
 
 ###### Artículo 5 Bis.
 
@@ -135,7 +138,7 @@ Serán inhábiles los sábados, domingos y demás días que establezca el Códig
 
 Los servidores públicos del Poder Judicial disfrutarán anualmente de dos períodos de vacaciones con goce de sueldo. El primero, será del dieciséis al treinta y uno de julio, y el segundo, del dieciséis al treinta y uno de diciembre.
 
-Los juzgados penales, laborales, mixtos, familiares y civiles que por disposición de la ley deban conocer actuaciones para las cuales no haya días y horas inhábiles, harán uso de ese derecho conforme lo disponga el Consejo de la Judicatura.
+Los juzgados penales, laborales, mixtos, familiares y civiles que por disposición de la ley deban conocer actuaciones para las cuales no haya días y horas inhábiles, harán uso de ese derecho conforme lo disponga el Consejo de la Judicatura.
 
 ###### Artículo 14.
 
@@ -861,13 +864,15 @@ Los conflictos de competencia que se susciten entre juzgados de la jurisdicción
 
 Las salas auxiliares y regionales mixtas en su caso, tendrán jurisdicción en los distritos judiciales que les adscriba el pleno, con las atribuciones y facultades que les sean asignadas.
 
-Artículo 51 bis. Las salas especializadas, auxiliares y regionales mixtas conocerán de:
+###### Artículo 51 bis.
+
+Las salas especializadas, auxiliares y regionales mixtas conocerán de:
 
 l. Los impedimentos, excusas y recusaciones de los jueces laborales;
 
 ll. Los conflictos de competencia que se susciten entre los juzqados laborales; y
 
-lll. Las demás que fijen las leyes.
+lll. Las demás que fijen las leyes.
 
 #### CAPÍTULO V · DEL PROCEDIMIENTO PARA LAS SUPLENCIAS DE LOS MAGISTRADOS
 
@@ -1165,9 +1170,13 @@ E INSTITUTO "PRISCILIANO SÁNCHEZ"
 
 (Derogado)
 
-Artículo 100 Ñ. (Derogado)
+###### Artículo 100 Ñ.
 
-Artículo 100 O. (Derogado)
+(Derogado)
+
+###### Artículo 100 O.
+
+(Derogado)
 
 ### TÍTULO QUINTO · DE LOS JUZGADOS Y JURADO POPULAR
 
@@ -1177,7 +1186,7 @@ DE PRIMERA INSTANCIA
 
 ###### Artículo 101.
 
-Los juzgados de la Entidad conocerán de los asuntos de materia penal, laboral, civil, familiar y mercantil, según determine el Pleno del Consejo de la Judicatura, conforme a las reglas siguientes:
+Los juzgados de la Entidad conocerán de los asuntos de materia penal, laboral, civil, familiar y mercantil, según determine el Pleno del Consejo de la Judicatura, conforme a las reglas siguientes:
 
 I. En materia penal, los diversos órganos jurisdiccionales de conformidad a lo dispuesto por el Código Nacional de Procedimientos Penales conocerán de toda clase de delitos del fuero común, y aquellos cuya competencia sea concurrente cual fuere la pena que les corresponda y ejercerán las facultades que la Constitución Política de los Estados Unidos Mexicanos, la particular del Estado y sus leyes reglamentarias les confiera;
 
@@ -1209,17 +1218,19 @@ g) De los alimentos, de los depósitos de menores, de separación de los cónyug
 
 h) De las cuestiones relativas a los asuntos que afecten en sus derechos personales a los menores e incapacitados, y en general, de todas las cuestiones familiares que requieran la intervención judicial, así como de los procedimientos acumulados al juicio universal;
 
-lV. Los juzgados de lo mercantil, conocerán de toda clase de juicios o trámites relacionados con dicha materia;
+lV. Los juzgados de lo mercantil, conocerán de toda clase de juicios o trámites relacionados con dicha materia;
 
-V. Los juzgados laborales conocerán de los conflictos laborales individuales y colectivos cuya jurisdicción les otorguen la Constitución Política de los Estados Unidos Mexicanos y las leyes federales; y
+V. Los juzgados laborales conocerán de los conflictos laborales individuales y colectivos cuya jurisdicción les otorguen la Constitución Política de los Estados Unidos Mexicanos y las leyes federales; y
 
-Vl. Los juzgados mixtos, conocerán de toda clase de asuntos mencionados en las fracciones anteriores.
+Vl. Los juzgados mixtos, conocerán de toda clase de asuntos mencionados en las fracciones anteriores.
 
 ###### Artículo 102.
 
 Los diversos órganos jurisdiccionales especializados en materia penal se integrarán con los servidores públicos de la administración de justicia, que determine el Consejo de la Judicatura y que permita el Presupuesto de Egresos.
 
-Artículo 102 bis. Los juzgados laborales se integrarán por:
+###### Artículo 102 bis.
+
+Los juzgados laborales se integrarán por:
 
 l. Un Juez laboral;
 
@@ -1415,21 +1426,23 @@ VII. Las demás que la ley o el Juez le encomiende.
 
 En los juzgados especializados y mixtos fuera del Primer Partido Judicial en los que solamente actúe un Secretario, tendrá las atribuciones que en lo conducente señala esta ley para los secretarios de acuerdos y conciliadores.
 
-Artículo 114 bis. Los secretarios instructores de los iuzgados laborales, además de las facultades que señala la Ley Federal del Trabajo tendrán las siguientes atribuciones:
+###### Artículo 114 bis.
 
-l. A petición del Juez Laboral, dictar los acuerdos relativos a la etapa escrita del procedimiento;
+Los secretarios instructores de los iuzgados laborales, además de las facultades que señala la Ley Federal del Trabajo tendrán las siguientes atribuciones:
 
-ll. Al inicio de las audiencias, hacer constar oralmente en el registro la fecha, hora y lugar de realización, el nombre de los servidores públicos del Juzgado y demás personas que intervendrán;
+l. A petición del Juez Laboral, dictar los acuerdos relativos a la etapa escrita del procedimiento;
 
-lll. Tomar protesta previa de que se conducirán con verdad las partes y los terceros que intervengan en el desarrollo de la audiencia, apercibiéndolos de las penas que se imponen a quienes declaran con falsedad;
+ll. Al inicio de las audiencias, hacer constar oralmente en el registro la fecha, hora y lugar de realización, el nombre de los servidores públicos del Juzgado y demás personas que intervendrán;
 
-lV. Certificar el medio en donde se encuentre registrada la audiencia respectiva, identificar dicho medio con el número de expediente y tomar las medidas necesarias para evitar que pueda alterarse;
+lll. Tomar protesta previa de que se conducirán con verdad las partes y los terceros que intervengan en el desarrollo de la audiencia, apercibiéndolos de las penas que se imponen a quienes declaran con falsedad;
 
-V. Firmar las resoluciones que así lo amreriten, el día en que se emitan;
+lV. Certificar el medio en donde se encuentre registrada la audiencia respectiva, identificar dicho medio con el número de expediente y tomar las medidas necesarias para evitar que pueda alterarse;
+
+V. Firmar las resoluciones que así lo amreriten, el día en que se emitan;
 
 Vl. Decretar las providencias cautelares previstas en la Ley Federal del Trabajo; y
 
-Vll. Las demás que determine la Ley o el Consejo de la Judicatura.
+Vll. Las demás que determine la Ley o el Consejo de la Judicatura.
 
 ###### Artículo 115.
 
@@ -2391,7 +2404,9 @@ XXVIII. Asignar a los servidores públicos judiciales labores ajenas a sus funci
 
 XXIX. Las demás que determinen el presente ordenamiento y la Ley de Responsabilidades Políticas y Administrativas del Estado de Jalisco.
 
-Artículo. 199.- Sin perjuicio de lo dispuesto al inicio del presente capítulo, incurrirán en faltas los secretarios de acuerdos, relatores y secretarios en general o quienes hagan sus veces, por las acciones u omisiones siguientes:
+###### Artículo 199.
+
+Sin perjuicio de lo dispuesto al inicio del presente capítulo, incurrirán en faltas los secretarios de acuerdos, relatores y secretarios en general o quienes hagan sus veces, por las acciones u omisiones siguientes:
 
 I. Realizar emplazamientos, en lugar distinto del señalado en autos, sin cerciorarse por cualquier medio que el demandado tiene su domicilio en donde se efectúa la diligencia;
 
@@ -3015,13 +3030,13 @@ El C. Secretario General de Gobierno
 
 Lic. Raúl Octavio Espinoza Martínez
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 18215
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 18215**
 
 PRIMERO.- En concordancia con el artículo cuarto transitorio del Decreto 18214, las Salas del Tribunal funcionarán simultáneamente de manera unitaria para conocer los asuntos iniciados bajo la vigencia de la Ley de Justicia Administrativa y, seguirán funcionando las Salas de manera colegiada, como hasta la fecha se encuentran integradas, única y exclusivamente y hasta en tanto se resuelvan los juicios cuyo trámite hubiese iniciado conforme a las disposiciones de la Ley del Procedimiento Administrativo del Estado, antes Ley del Procedimiento Contencioso administrativo del Estado de Jalisco.
 
 SEGUNDO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial El Estado de Jalisco.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 19117
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 19117**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -3037,13 +3052,13 @@ QUINTO. Se deberán realizar las adecuaciones presupuestales necesarias de acuer
 
 SEXTO. Remítase copia certificada del expediente que se integre con motivo de la presente iniciativa a los 124 Ayuntamientos de la Entidad para los efectos de lo dispuesto por el artículo 117 de la Constitución Política del Estado de Jalisco.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 19485
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 19485**
 
 PRIMERO.- Este decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO.- El Supremo Tribunal de Justicia, el Tribunal de lo Administrativo, el Tribunal Electoral y el Consejo General del Poder Judicial del Estado de Jalisco, deberán expedir sus reglamentos de adquisiciones y enajenaciones en un plazo de 90 días naturales contados a partir de la vigencia del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 20089
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 20089**
 
 PRIMERO.- El presente decreto entrará en vigor el 1 de enero del año 2004, previa su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -3053,25 +3068,25 @@ TERCERO.- Los asuntos que se encuentren en trámite en las dependencias o entida
 
 CUARTO.- El Gobierno del Estado y los ayuntamientos deberán incluir en sus respectivos presupuestos de egresos para el ejercicio fiscal del año 2004, una partida que haga frente a su responsabilidad patrimonial.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 20566
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 20566**
 
 PRIMERO.- Este decreto entrará en vigor al día siguiente a la entrada en vigor del decreto número 20514 que contiene reformas al art. 111 de la Constitución Política del Estado de Jalisco, previa su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO.- El Comité Técnico de Transparencia y Valoración Salarial, deberá reunirse de forma inmediata a fin de aprobar su reglamento interno. El reglamento deberá ser aprobado dentro de los noventa días siguientes a la enterada en vigor del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 20576
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 20576**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO.- Publíquese el presente decreto en uno de los diarios de mayor circulación en el Estado, de conformidad a lo previsto en el artículo 15 de la Ley para la Divulgación de la Legislación del Estado de Jalisco.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 21756/LVII/06
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 21756/LVII/06**
 
 PRIMERO. El presente decreto entrará en vigor a los sesenta días siguientes al de su publicación en el periódico oficial El Estado de Jalisco.
 
 SEGUNDO. Se abroga el decreto 21455 aprobado el día 7 de septiembre del año 2006, que contiene reformas y adiciones a la Ley Orgánica del Poder Judicial del Estado de Jalisco.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 21432/LVII/06
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 21432/LVII/06**
 
 PRIMERO.- El presente Decreto entrará en vigor a partir del 1 de enero del 2007, previa su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -3079,7 +3094,7 @@ SEGUNDO.- Las autoridades obligadas deberán emitir las disposiciones reglamenta
 
 TERCERO.- Las reformas contenidas en el artículo tercero del presente decreto relativas a la Ley del Registro Público de la Propiedad del Estado de Jalisco, entrarán en vigor a partir del día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 21455/LVII/06
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 21455/LVII/06**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de la entrada en vigor, de la reforma constitucional en materia del Consejo de la Judicatura, previa su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -3091,13 +3106,13 @@ CUARTO.- Las reformas al artículo 20 y demás relativos, de la Ley Orgánica de
 
 QUINTO.- A partir de la entrada en vigor del presente decreto, las referencias que hagan las leyes estatales al Consejo General del Poder Judicial se entenderán hechas al Consejo de la Judicatura del Estado de Jalisco.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 21695/LVII/06
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 21695/LVII/06**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO. El Reglamento de la Ley de Planeación para el Estado de Jalisco y sus Municipios deberá normar la periodicidad y formalidades para el funcionamiento del COPLADE en pleno y los subcomités.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 21755/LVII/06
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 21755/LVII/06**
 
 PRIMERO. El presente decreto entrará en vigor el día 10 de enero de 2008, previa su publicación en el Periódico Oficial "El Estado de Jalisco".
 
@@ -3107,25 +3122,25 @@ TERCERO. El nombramiento del Director General deberá realizarlo el Congreso del
 
 CUARTO. Los convenios que se celebren en municipios que no tengan instalada una sede regional del Instituto, será competente por acuerdo de las partes ya sea la sede regional más cercana, el Director General del Instituto o el juez de primera instancia del partido judicial que corresponda.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 21756/LVII/06
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 21756/LVII/06**
 
 PRIMERO. El presente decreto entrará en vigor a los sesenta días siguientes al de su publicación en el periódico oficial El Estado de Jalisco.
 
 SEGUNDO. Se abroga el decreto 21455 aprobado el día 7 de septiembre del año 2006, que contiene reformas y adiciones a la Ley Orgánica del Poder Judicial del Estado de Jalisco.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 21757/LVII/06
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 21757/LVII/06**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO. La aplicación del presente decreto está condicionada a la entrada en vigor de las reformas a las leyes federales que establecen competencia al Estado de Jalisco, para conocer y resolver delitos federales.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 21946/LVIII/07
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 21946/LVIII/07**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
 SEGUNDO. El presente decreto no se mandará publicar hasta en tanto no se haya publicado la reforma a los artículos 58 y 61 de la Constitución local que se dictaminó previamente y por separado, y producto de la misma iniciativa.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 22113/LVIII/07
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 22113/LVIII/07**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
@@ -3133,7 +3148,7 @@ SEGUNDO. El presente decreto no se mandará publicar hasta en tanto no se haya p
 
 TERCERO. Se derogan todas las normas y disposiciones que se opongan al presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 23448/LIX/10
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 23448/LIX/10**
 
 PRIMERO. El presente decreto entrará en vigor el 21 de agosto de 2012, previa su publicación en el periódico oficial El Estado de Jalisco.
 
@@ -3141,7 +3156,7 @@ SEGUNDO. Previa entrada en vigor del presente decreto, los poderes Ejecutivo y J
 
 De igual forma, se autoriza a las secretarías de Finanzas y de Administración a realizar las adecuaciones presupuestales y administrativas necesarias para el debido cumplimiento tanto del párrafo anterior como del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 23470/LIX/10
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 23470/LIX/10**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -3149,7 +3164,7 @@ SEGUNDO. En caso de presentarse solicitudes de haber por retiro durante el prese
 
 TERCERO. El presente decreto sólo aplicará para las solicitudes de haber por retiro que sean presentadas a partir de su entrada en vigor.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 23965/LIX/12
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 23965/LIX/12**
 
 PRIMERO. El presente decreto entrará en vigor a partir del 1 de enero del año 2013, previa su publicación en el periódico oficial El Estado de Jalisco.
 
@@ -3165,7 +3180,7 @@ SEXTO. Para el caso de lo contemplado en el artículo 66, párrafos primero y se
 
 SÉPTIMO. Las solicitudes de apoyo que presenten las personas físicas o jurídicas ante el Consejo de Promoción Económica del Estado de Jalisco, podrán hacer referencia al Expediente Único que contempla la Ley de Mejora Regulatoria del Estado de Jalisco.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 24086/LIX/12
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24086/LIX/12**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
@@ -3177,7 +3192,7 @@ CUARTO. En tanto se hagan las adecuaciones presupuestales necesarias, para el fu
 
 QUINTO. Las disposiciones contenidas en los artículos 75, 79, 85, 86 y 88 de la Ley Orgánica del Poder Judicial del Estado de Jalisco, relativas a los magistrados suplentes de los tribunales Electoral y Administrativo, no afectarán derechos adquiridos previamente.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 24470/LX/13
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24470/LX/13**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
@@ -3185,7 +3200,7 @@ SEGUNDO. En caso de presentarse solicitudes de haber por retiro durante el prese
 
 TERCERO. Se derogan todas las disposiciones legales que se opongan al presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 24842/LX/14
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24842/LX/14**
 
 PRIMERO. El presente decreto entrará en vigor a los treinta días siguientes de su publicación en el periódico oficial El Estado de Jalisco.
 
@@ -3207,7 +3222,7 @@ TERCERO. Para la creación y funcionamiento de los órganos judiciales encargado
 
 CUARTO. El Consejo de la Judicatura del Estado de Jalisco deberá efectuar las modificaciones correspondientes a sus reglamentos a más tardar el día 1ro de octubre de 2014.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 24906/LX/14
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24906/LX/14**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
@@ -3249,13 +3264,13 @@ DÉCIMO NOVENO. El Consejo General del Instituto Electoral emitirá los reglamen
 
 VIGÉSIMO. La implementación del nuevo Sistema Penal Acusatorio para los delitos establecidos en la Ley General en materia de Delitos Electorales entrará en vigor en los municipios del Estado, conforme a lo previsto por el decreto 24864/LX/14 publicado en el periódico oficial El Estado de Jalisco, el día 11 de abril de 2014.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 24923/LX/14
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 24923/LX/14**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 26433/LXI/17
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 26433/LXI/17**
 
 PRIMERO. El presente decreto entrará en vigor el primero de enero de 2018, previa su publicación en el periódico oficial “El Estado de Jalisco”, con excepción de:
 
@@ -3287,7 +3302,7 @@ QUINTO. Se faculta al Poder Ejecutivo del Estado para realizar todas las adecuac
 
 SEXTO. En tanto el Tribunal de Justicia Administrativa del Estado no expida o armonice sus disposiciones reglamentarias en los términos del presente decreto, se estará en lo que no lo contradiga a lo que determine el Reglamento vigente.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27391/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27391/LXII/19**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -3309,7 +3324,7 @@ OCTAVO. El Congreso del Estado de Jalisco tiene un plazo de 30 días naturales, 
 
 NOVENO. Los jueces de primera instancia que hayan adquirido la inamovilidad en el empleo previo a la entrada en vigor del presente decreto, estarán exentos de cumplir la segunda reelección del cargo, prevista por la fracción II del artículo 247 de la ley.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27938/LXII/20
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27938/LXII/20**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -3317,13 +3332,13 @@ SEGUNDO. El Poder Judicial tendrá un plazo de 180 días naturales para la migra
 
 TERCERO. El Poder Judicial deberá publicitar los Boletines Judiciales de por lo menos los últimos cinco años a la entrada en vigor del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28327/LXII/21
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28327/LXII/21**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”. Se derogan todas las disposiciones que se opongan al presente decreto.
 
 SEGUNDO. El Supremo Tribunal de Justicia, así como el Consejo de la Judicatura, ambos del Estado de Jalisco, deberán realizar las acciones que correspondan, a efecto que los juicios en línea inicien su operación a más tardar doce meses después de la entrada en vigor del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28487/LXII/21
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28487/LXII/21**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -3339,9 +3354,9 @@ QUINTO. A la Unidad Concentradora de notificaciones se integrarán los notificad
 
 SEXTO. La entrada en vigor del presente decreto no menoscabará o afectará la estabilidad laboral y demás condiciones de trabajo de las y los servidores públicos del Poder Judicial, por lo que se respetarán sus derechos laborales adquiridos, de acuerdo con lo dispuesto por la Constitución Política de los Estados Unidos Mexicanos, la particular del Estado y las leyes que de una y otra emanen.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28505/LXII/21
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28505/LXII/21**
 
-PRIMERO. El presente decreto entrará en vigor el día 1 de mayo de 2022, previa su publicación en el periódico oficial “El Estado de Jalisco”.
+PRIMERO. El presente decreto entrará en vigor el día 1 de mayo de 2022, previa su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. La Junta de Gobierno del Centro de Conciliación deberá instalarse en un plazo no mayor a tres días hábiles, contados a partir del día siguiente de la entrada en vigor del presente decreto.
 
@@ -3355,17 +3370,17 @@ SEXTO. Los expedientes que al momento de la entrada en vigor del presente decret
 
 SÉPTIMO. El Centro de Conciliación Laboral y los Tribunales Laborales del Poder Judicial del Estado entrarán en funciones el 2 de mayo de 2022, previa declaratoria del Congreso del Estado, de conformidad a lo establecido por el artículo transitorio Vigésimo Cuarto, del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal del Trabajo, de la Ley Orgánica del Poder Judicial de la Federación, de la Ley Federal de la Defensoría Pública, de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores y de la Ley del Seguro Social, en materia de Justicia Laboral, Libertad Sindical y Negociación Colectiva, publicado en el Diario Oficial de la Federación el 1 de mayo de 2019.
 
-OCTAVO. El Centro de Conciliación Laboral y los Tribunales Laborales del Poder Judicial del Estado deberán contar con los sistemas electrónicos para garantizar que los procedimientos a su cargo sean ágiles y efectivos. Asímismo, deberán crear las plataformas electrónicas que albergarán los buzones electrónicos y las aplicaciones digitales necesarios para operar la conectividad por medios electrónicos con las autoridades laborales.
+OCTAVO. El Centro de Conciliación Laboral y los Tribunales Laborales del Poder Judicial del Estado deberán contar con los sistemas electrónicos para garantizar que los procedimientos a su cargo sean ágiles y efectivos. Asímismo, deberán crear las plataformas electrónicas que albergarán los buzones electrónicos y las aplicaciones digitales necesarios para operar la conectividad por medios electrónicos con las autoridades laborales.
 
-NOVENO. Los Tribunales Laborales del Poder Judicial del Estado conocerán de los asuntos que les correspondan conforme a lo establecido por la Ley Federal del Trabajo y los artículos Transitorios del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal del Trabajo, de la Ley Orgánica del Poder Judicial de la Federación, de la Ley Federal de la Defensoría Pública, de la Ley del lnstituto del Fondo Nacional de la Vivienda para los Trabajadores y de la Ley del Seguro Social, en materia de Justicia Laboral, Libertad Sindical y Negociación Colectiva publicado en el Diario Oficial de la Federación el 1 de mayo de 2019, conforme a la competencia territorial que determine el Consejo de la Judicatura.
+NOVENO. Los Tribunales Laborales del Poder Judicial del Estado conocerán de los asuntos que les correspondan conforme a lo establecido por la Ley Federal del Trabajo y los artículos Transitorios del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal del Trabajo, de la Ley Orgánica del Poder Judicial de la Federación, de la Ley Federal de la Defensoría Pública, de la Ley del lnstituto del Fondo Nacional de la Vivienda para los Trabajadores y de la Ley del Seguro Social, en materia de Justicia Laboral, Libertad Sindical y Negociación Colectiva publicado en el Diario Oficial de la Federación el 1 de mayo de 2019, conforme a la competencia territorial que determine el Consejo de la Judicatura.
 
 DÉCIMO. El Poder Judicial del Estado deberá concretar y publicar las modificaciones al Reglamento de la Ley Orgánica del Poder Judicial del Estado de Jalisco y a su reglamento interno al día siguiente de la entrada en vigor del presente decreto.
 
-DÉCIMO PRIMERO. Los derechos laborales de las y los trabajadores que se vean involucradas en esta transición deberán ser respetados en su totalidad. Las autoridades llevarán a cabo todas las acciones de carácter administrativo para garantizar que se protejan y conserven los derechos de seguridad social, de acuerdo con las leyes aplicables.
+DÉCIMO PRIMERO. Los derechos laborales de las y los trabajadores que se vean involucradas en esta transición deberán ser respetados en su totalidad. Las autoridades llevarán a cabo todas las acciones de carácter administrativo para garantizar que se protejan y conserven los derechos de seguridad social, de acuerdo con las leyes aplicables.
 
-DÉCIMO SEGUNDO. El Consejo de la Judicatura deberá ajustar o expedir los acuerdos generales necesarios dentro de un plazo de 180 posteriores a la entrada en vigor del presente decreto.
+DÉCIMO SEGUNDO. El Consejo de la Judicatura deberá ajustar o expedir los acuerdos generales necesarios dentro de un plazo de 180 posteriores a la entrada en vigor del presente decreto.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 30227/LXIV/26
+**ARTÍCULO TRANSITORIO DEL DECRETO 30227/LXIV/26**
 
 ÚNICO. El presente Decreto entrará en vigor de conformidad con la declaratoria de incorporación del Código Nacional de Procedimientos Civiles y Familiares al orden jurídico del Estado de Jalisco que al efecto emita el Congreso del Estado de Jalisco, previa su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -3481,7 +3496,7 @@ AL-757-LXI-16 que aprueba la aclaración de error de la minuta de decreto 25840/
 
 28487/LXII/21.- Se modifica el artículo 112, y se adiciona una fracción a los artículos 16 y 30, un párrafo a los artículos 46 y 115, una fracción al artículo 158 y un Capítulo Segundo denominado ¨De la Unidad Concentradora de Notificaciones¨ y un Capítulo Tercero denominado “Sistema Único de Registro de Cédulas Profesionales” ambos dentro del Título Décimo Primero denominado “Disposiciones Finales”, y se recorren los subsecuentes del Título Décimo Segundo denominado “Del Juicio en Línea”, todos de la Ley Orgánica del Poder Judicial del Estado de Jalisco.- Oct. 30 de 2021 sec. VI.
 
-28505/LXII/21.- Se crea el Centro de Conciliación Laboral del Estado de Jalisco, como un organismo Público Descentralizado del Poder Ejecutivo del Gobierno del Estado de Jalisco; Se expide la Ley Orgánica del Organismo Público Descentralizado denominado Centro de Conciliación Laboral del Estado de Jalisco; Se reforman los artículos 5 primer párrafo, 13 segundo párrafo, 101 primer párrafo y fracciones lV y V, y 107; y se adicionan el párrafo quinto del artículo 5, artículo 51 bis, fracción Vl del artículo 101, artículo 102 bis, artículo 114 bis, de la Ley Orgánica del Poder Judicial del Estado de Jalisco.- Nov. 13 de 2021, sec. III.
+28505/LXII/21.- Se crea el Centro de Conciliación Laboral del Estado de Jalisco, como un organismo Público Descentralizado del Poder Ejecutivo del Gobierno del Estado de Jalisco; Se expide la Ley Orgánica del Organismo Público Descentralizado denominado Centro de Conciliación Laboral del Estado de Jalisco; Se reforman los artículos 5 primer párrafo, 13 segundo párrafo, 101 primer párrafo y fracciones lV y V, y 107; y se adicionan el párrafo quinto del artículo 5, artículo 51 bis, fracción Vl del artículo 101, artículo 102 bis, artículo 114 bis, de la Ley Orgánica del Poder Judicial del Estado de Jalisco.- Nov. 13 de 2021, sec. III.
 
 28728/LXIII/21.- Se reforma el artículo 196 de la Ley Orgánica del Poder Judicial del Estado de Jalisco.- Dic. 16 de 2021, sec. V.
 

@@ -4,15 +4,13 @@ slug: tabasco_ley_de_educacion_del_estado_de_tabasco
 kind: ley
 jurisdiction: Tabasco
 last_reform: '2026-09-23'
-articles: 212
+articles: 214
 source: https://congresotabasco.gob.mx/wp-content/uploads/2026/09/Ley-de-Educacion-del-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2026-08-08'
 ---
 
 # Ley de Educación del Estado de Tabasco
@@ -60,6 +58,8 @@ El Estado está obligado a prestar servicios de calidad que garanticen el máxim
 ###### Artículo 6.
 
 Todos los habitantes de la entidad deben cursar la educación preescolar, la primaria, la secundaria y la media superior, como mínimo.
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 Es obligación de los padres o tutores radicados en Tabasco, hacer que sus hijos o pupilos menores de edad cursen la educación preescolar, la primaria y la secundaria.
 
@@ -258,6 +258,8 @@ III.- Prestar y fomentar servicios de educación básica, incluyendo la inicial,
 IV.- Proponer a la autoridad educativa federal los contenidos regionales que hayan de incluirse en los planes y programas de estudio para la educación primaria, la secundaria, la normal y demás para la formación de docentes;
 
 V.- Ajustar, en su caso, el calendario escolar para cada ciclo lectivo de la educación preescolar, la primaria, la secundaria, la normal y demás para la formación de docentes de educación básica, con respeto al calendario fijado por la Secretaría de Educación Pública;
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 VI.- Prestar servicios de calidad para la formación, actualización, capacitación y superación profesional para docentes de educación básica, de conformidad con las disposiciones generales que la autoridad educativa federal determine, conforme a lo dispuesto por la Ley General del Servicio Profesional Docente;
 
@@ -475,7 +477,11 @@ El Gobierno del Estado promoverá la participación directa de los ayuntamientos
 
 ###### Artículo 21.
 
-Las autoridades educativas municipales podrán celebrar convenios con el Ejecutivo del Estado, para coordinar o unificar sus actividades educativas y cumplir eficientemente las responsabilidades a su cargo. (F. DE E., P.O. 1 DE MARZO DE 1997) Artículo 22 Las autoridades educativas estatal y municipales, se reunirán periódicamente con el propósito de analizar e intercambiar opiniones sobre el desarrollo del Sistema Educativo Estatal y formular recomendaciones para apoyar la función social educativa. Estas reuniones serán presididas por la Secretaría de Educación.
+Las autoridades educativas municipales podrán celebrar convenios con el Ejecutivo del Estado, para coordinar o unificar sus actividades educativas y cumplir eficientemente las responsabilidades a su cargo. (F. DE E., P.O. 1 DE MARZO DE 1997)
+
+###### Artículo 22.
+
+Las autoridades educativas estatal y municipales, se reunirán periódicamente con el propósito de analizar e intercambiar opiniones sobre el desarrollo del Sistema Educativo Estatal y formular recomendaciones para apoyar la función social educativa. Estas reuniones serán presididas por la Secretaría de Educación.
 
 *Reformado P.O. Extraordinario 175 21-Agosto-2020*
 
@@ -564,6 +570,8 @@ Las autoridades educativas, de conformidad con lo que establece la Ley General d
 Las autoridades educativas otorgarán reconocimientos, distinciones, estímulos y recompensas a los educadores que se destaquen en el ejercicio de su profesión y, en general, realizarán actividades que propicien mayor aprecio social por la labor desempeñada por los maestros. Además, establecerán mecanismos de estímulo a la labor docente con base en la evaluación.
 
 El otorgamiento de los reconocimientos, distinciones, estímulos y recompensas que se concedan al personal docente en instituciones establecidas por el Estado en educación básica y media superior, se realizará conforme a lo dispuesto en la Ley General del Servicio Profesional Docente.
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 ###### Artículo 25.
 
@@ -729,7 +737,11 @@ Todas las instituciones educativas, dependencias y organismos que integran el Si
 
 ###### Artículo 36.
 
-La planeación del desarrollo del Sistema Estatal de Educación se orientará a proporcionar un servicio educativo suficiente, eficiente, equitativo y de calidad en los tipos, niveles y modalidades que lo integran. Artículo 37 La planeación que realice la autoridad educativa estatal considerará las necesidades educativas del Estado, los indicadores y resultados que genere, en lo conducente, el Instituto Nacional para la Evaluación de la Educación, la coordinación de acciones con la Federación y los Municipios, la concertación con los sectores social y privado y la inducción de acciones de los particulares, de conformidad a lo previsto en la Ley Estatal de Planeación y la presente Ley.
+La planeación del desarrollo del Sistema Estatal de Educación se orientará a proporcionar un servicio educativo suficiente, eficiente, equitativo y de calidad en los tipos, niveles y modalidades que lo integran.
+
+###### Artículo 37.
+
+La planeación que realice la autoridad educativa estatal considerará las necesidades educativas del Estado, los indicadores y resultados que genere, en lo conducente, el Instituto Nacional para la Evaluación de la Educación, la coordinación de acciones con la Federación y los Municipios, la concertación con los sectores social y privado y la inducción de acciones de los particulares, de conformidad a lo previsto en la Ley Estatal de Planeación y la presente Ley.
 
 ###### Artículo 38.
 
@@ -848,6 +860,8 @@ II. Proporcionar oportunamente la información que se les requiera;
 III. Tomar las medidas que permitan la colaboración efectiva de alumnos, maestros, directivos y demás participantes en los procesos de evaluación; y
 
 IV. Facilitar que las autoridades educativas y al Instituto Nacional para la Evaluación de la Educación realicen actividades de evaluación para fines estadísticos y de diagnóstico y recaben directamente en las escuelas la información necesaria para realizar la evaluación.
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 ###### Artículo 46.
 
@@ -1375,6 +1389,8 @@ II. La toma de conciencia sobre el daño en la salud que provoca el consumo de b
 
 III. La promoción de mejores prácticas nutricionales y hábitos saludables de alimentación en la población, particularmente en la infantil.
 
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
+
 *Adicionado P.O. 7275 26-Mayo-2012*
 
 ###### Artículo 96-E.
@@ -1858,6 +1874,8 @@ II.- Colaborar con las autoridades escolares para el mejoramiento de la educaci�
 III.- Propiciar buenas relaciones entre docentes, alumnos y padres de familia;
 
 IV.- Comunicar y participar con las autoridades escolares cualquier problema relacionado con la educación de sus hijos o pupilos, a fin de que, en conjunto, se aboquen a la solución de los mismos;
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 V.- Formar parte de las asociaciones de padres de familia, así como de los Consejos de Participación Social en la Educación;
 
@@ -2499,8 +2517,6 @@ XIV.- Incumplir con lo dispuesto en los Artículos 9, 25, 57-A, 116, 117, y dem�
 
 XV.- Impartir la educación primaria, la secundaria, la normal y demás para la formación de docentes de educación básica, sin contar con la autorización correspondiente;
 
-.
-
 *Adicionado P.O. 7462 Spto. D 12-Marzo-2014*
 
 XVI.- Incumplir con las medidas correctivas derivadas de las visitas de inspección; y
@@ -2512,6 +2528,8 @@ XVII.- Expulsar o negarse a prestar el servicio educativo a personas que present
 *Adicionado P.O. 7462 Spto. D 12-Marzo-2014*
 
 A quienes participen y formen parte del Servicio Profesional Docente, les serán aplicables, en lo conducente, las normas establecidas en el Título IV de esta Ley y las correspondientes de la Ley General del Servicio Profesional Docente.
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 ###### Artículo 193.
 
@@ -2586,6 +2604,8 @@ En caso de incumplimiento de los requisitos antes señalados, la autoridad educa
 Al interponerse el recurso podrá proporcionarse toda clase de pruebas, excepto la confesional, y acompañarse con los documentos relativos.
 
 Si se proporcionan pruebas que requieran desahogo, se abrirá un plazo no menor de cinco, ni mayor de treinta días hábiles para tales efectos. La autoridad educativa que esté conociendo del recurso podrá allegarse los elementos de convicción adicional que considere necesarios.
+
+*Reformado P.O. 7462 Spto. D 12-Marzo-2014*
 
 ###### Artículo 200.
 
@@ -2677,7 +2697,7 @@ PRIMERO. El presente Decreto entrará en vigor a partir del día 01 de enero del
 
 SEGUNDO. Se derogan las disposiciones de observancia general que se opongan a este decreto.
 
-Decreto 203 aprobado por el Pleno de la Quincuagésima Novena Legislatura el 15 de octubre de 2009 y publicado en el Periódico Oficial del Estado número 7005 Suplemento “K” de fecha 24 de octubre de
+Decreto 203 aprobado por el Pleno de la Quincuagésima Novena Legislatura el 15 de octubre de 2009 y publicado en el Periódico Oficial del Estado número 7005 Suplemento “K” de fecha 24 de octubre de 2009.
 
 **TRANSITORIOS**
 

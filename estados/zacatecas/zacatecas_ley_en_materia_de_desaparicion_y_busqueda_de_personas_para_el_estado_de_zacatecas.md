@@ -3,7 +3,7 @@ title: Ley en Materia de Desaparición y Búsqueda de Personas para el Estado de
 slug: zacatecas_ley_en_materia_de_desaparicion_y_busqueda_de_personas_para_el_estado_de_zacatecas
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2026-11-01'
+last_reform: '2026-10-31'
 articles: 110
 source: https://www.congresozac.gob.mx/65/ley&cual=326&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

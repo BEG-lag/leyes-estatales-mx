@@ -3,6 +3,7 @@ title: Ley de Justicia Administrativa del Estado de Chihuahua
 slug: chihuahua_ley_de_justicia_administrativa_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2019-03-13'
 articles: 83
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1406.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -1079,7 +1080,7 @@ III. Si están señalados en periodos o tienen una fecha determinada para su ext
 
 IV. Cuando los plazos se fijen por mes o por año, sin especificar que sean de calendario se entenderá en el primer caso que el plazo vence el mismo día del mes de calendario posterior a aquel en que se inició y, en el segundo caso, el término vencerá el mismo día del siguiente año de calendario a aquel en que se inició. Cuando no exista el mismo día en los plazos que se fijen por mes, este se prorrogará hasta el primer día hábil del siguiente mes de calendario.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO.- El presente Decreto entrará en vigor el día en que se emita la declaratoria de instalación del Tribunal Estatal de Justicia Administrativa.
 
@@ -1101,38 +1102,38 @@ EL GOBERNADOR CONSTITUCIONAL DEL ESTADO. LIC. JAVIER CORRAL JURADO. Rúbrica. EL
 
 INDICE | No. ARTICULOS
 
-### TÍTULO PRIMERO · Del Juicio Contencioso Administrativo CAPÍTULO I Disposiciones Generales | DEL 1 AL 8
+TÍTULO PRIMERO Del Juicio Contencioso Administrativo CAPÍTULO I Disposiciones Generales | DEL 1 AL 8
 
-#### CAPÍTULO II · De la Improcedencia y del Sobreseimiento | 9 Y 10
+CAPÍTULO II De la Improcedencia y del Sobreseimiento | 9 Y 10
 
-#### CAPÍTULO III · De los Impedimentos y Excusas | DEL 11 AL 13
+CAPÍTULO III De los Impedimentos y Excusas | DEL 11 AL 13
 
-### TÍTULO SEGUNDO · De la Substanciación y Resolución del Juicio CAPÍTULO I De la Demanda | DEL 14 AL 19
+TÍTULO SEGUNDO De la Substanciación y Resolución del Juicio CAPÍTULO I De la Demanda | DEL 14 AL 19
 
-#### CAPÍTULO II · De la Contestación | DEL 20 AL 24
+CAPÍTULO II De la Contestación | DEL 20 AL 24
 
-#### CAPÍTULO III · De la conciliación como mecanismo alternativo de solución de controversias | DEL 25 AL 30
+CAPÍTULO III De la conciliación como mecanismo alternativo de solución de controversias | DEL 25 AL 30
 
-#### CAPÍTULO IV · De las Medidas Cautelares | DEL 31 AL 37
+CAPÍTULO IV De las Medidas Cautelares | DEL 31 AL 37
 
-#### CAPÍTULO V · De los Incidentes | DEL 38 AL 47
+CAPÍTULO V De los Incidentes | DEL 38 AL 47
 
-#### CAPÍTULO VI · De las Pruebas | DEL 48 AL 54
+CAPÍTULO VI De las Pruebas | DEL 48 AL 54
 
-#### CAPÍTULO VII · Del Cierre de la Instrucción | 55
+CAPÍTULO VII Del Cierre de la Instrucción | 55
 
-#### CAPÍTULO VIII · De la Sentencia | DEL 56 AL 64
+CAPÍTULO VIII De la Sentencia | DEL 56 AL 64
 
-#### CAPÍTULO IX · Del Cumplimiento de la Sentencia y de la Suspensión | 65 Y 66
+CAPÍTULO IX Del Cumplimiento de la Sentencia y de la Suspensión | 65 Y 66
 
-### TÍTULO TERCERO · De los Recursos CAPÍTULO I De la Reclamación | DEL 67 AL 70
+TÍTULO TERCERO De los Recursos CAPÍTULO I De la Reclamación | DEL 67 AL 70
 
-#### CAPÍTULO II · De la Reconsideración | DEL 71 AL 74
+CAPÍTULO II De la Reconsideración | DEL 71 AL 74
 
-### TÍTULO CUARTO · Disposiciones Finales CAPÍTULO I De las Notificaciones | DEL 75 AL 81
+TÍTULO CUARTO Disposiciones Finales CAPÍTULO I De las Notificaciones | DEL 75 AL 81
 
-#### CAPÍTULO II · De los Exhortos | 82
+CAPÍTULO II De los Exhortos | 82
 
-#### CAPÍTULO III · Del Cómputo de los Plazos | 83
+CAPÍTULO III Del Cómputo de los Plazos | 83
 
 TRANSITORIOS | DEL PRIMERO AL TERCERO

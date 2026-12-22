@@ -3,13 +3,14 @@ title: Ley de Protección para los No Fumadores del Estado de Tamaulipas
 slug: tamaulipas_ley_de_proteccion_para_los_no_fumadores_del_estado_de_tamaulipas
 kind: ley
 jurisdiction: Tamaulipas
-last_reform: '2023-06-20'
+last_reform: '2023-06-06'
 articles: 48
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20de%20Proteccion%20para%20los%20No%20Fumadores%206%20DE%20JUNIO%202023.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-06-06'
 ---
 
 # Ley de Protección para los No Fumadores del Estado de Tamaulipas
@@ -514,7 +515,7 @@ Dado en la residencia del Poder Ejecutivo, en Ciudad Victoria, Capital del Estad
 
 ATENTAMENTE.- SUFRAGIO EFECTIVO. NO REELECCIÓN.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- EUGENIO HERNÁNDEZ FLORES.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.- ANTONIO MARTÍNEZ TORRES.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. LXIII-103, DEL 14 DE DICIEMBRE DE 2016 Y PUBLICADO EN EL ANEXO AL PERIÓDICO OFICIAL No. 152, DEL 21 DE DICIEMBRE DE 2016.
 

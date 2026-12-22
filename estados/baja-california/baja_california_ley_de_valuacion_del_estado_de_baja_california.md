@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-03-11'
 ---
 
 # Ley de Valuación del Estado de Baja California
@@ -638,7 +639,7 @@ Artículo 45. Fue reformado por Decreto No. 451, publicado en el Periódico Ofic
 
 ARTÍCULO UNICO TRANSITORIO DEL DECRETO No. 451, POR EL QUE SE REFORMAN LOS ARTÍCULOS 1, 2, 3, 12, 13, 14, 15, 16, 17, 18, 19, 21, 23, 25, 26, 34, 35, 38, 39, 40, 41, 42, 44 y 45, PUBLICADO EN EL PERIÓDICO OFICIAL No. 13, SECCION IV, TOMO CXXIII, DE FECHA 11 DE MARZO DE 2016, EXPEDIDO POR LA H. XXI LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 UNICO.- Las presentes reformas entraran en vigor al día siguiente de su publicación en el Periódico Oficial del Estado Baja California.
 

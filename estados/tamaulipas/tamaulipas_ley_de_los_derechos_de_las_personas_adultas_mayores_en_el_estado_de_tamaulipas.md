@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-07'
 ---
 
 # Ley de Los Derechos de las Personas Adultas Mayores en el Estado de Tamaulipas
@@ -194,7 +195,7 @@ IV.- Corresponsabilidad: La concurrencia de los sectores público y social, y en
 
 V.- Atención diferenciada: Aquella que obliga a las autoridades del Gobierno del Estado a implementar programas acordes a las diferentes etapas, características y circunstancias de las personas adultas mayores;
 
-VI.- Atención preferencial: Aquella que obliga a directivos, personal de salud y administrativos de las instituciones que prestan servicios de salud, así́ como al resto de las dependencias y entidades de la Administración Pública estatal, a dar a la persona adulta mayor la preferencia en el turno y la atención por sobre los demás grupos de edad a manera de que las personas adultas mayores accedan a estos servicios de calidad cómodamente y perciban un trato amable y de amplia calidez;
+VI.- Atención preferencial: Aquella que obliga a directivos, personal de salud y administrativos de las instituciones que prestan servicios de salud, así como al resto de las dependencias y entidades de la Administración Pública estatal, a dar a la persona adulta mayor la preferencia en el turno y la atención por sobre los demás grupos de edad a manera de que las personas adultas mayores accedan a estos servicios de calidad cómodamente y perciban un trato amable y de amplia calidez;
 
 VII.- La dignificación y el respeto. Que habrán de orientar y dirigir los planes y programas gubernamentales, así como las acciones que emprendan a favor de las personas adultas mayores las organizaciones sociales y privadas;
 
@@ -1014,7 +1015,7 @@ Dado en la residencia del Poder Ejecutivo, en Ciudad Victoria, Capital del Estad
 
 ATENTAMENTE -“SUFRAGIO EFECTIVO. NO REELECCIÓN”. EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- TOMÁS YARRINGTON RUVALCABA.- Rúbrica.- El SECRETARIO GENERAL DE GOBIERNO.- HOMERO DÍAZ RODRÍGUEZ.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO NÚMERO LIX-563, DEL 8 DE AGOSTO DE 2006 Y PUBLICADO EN EL ANEXO AL PERIÓDICO OFICIAL NÚMERO 107, DEL 6 DE SEPTIEMBRE DE 2006.
 

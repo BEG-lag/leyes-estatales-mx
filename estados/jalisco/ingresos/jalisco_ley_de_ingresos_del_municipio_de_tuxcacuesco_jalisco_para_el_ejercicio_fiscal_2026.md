@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-25'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Tuxcacuesco, Jalisco para el ejercicio fiscal 2026
@@ -3544,8 +3546,6 @@ K Convenios | - | | - | - | -
 
 L Otros Ingresos de Libre Disposición | - | | - | - | -
 
-\| | - | - | - |
-
 2 Transferencias Federales Etiquetadas | | | 10,189,027 | 10,392,808. | -
 
 A Aportaciones | | | 10,189,027 | 10,392,808 | -
@@ -3558,17 +3558,11 @@ D Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaci
 
 E Otras Transferencias Federales Etiquetadas | - | | - | - | -
 
-\| | | - | - |
-
 3 Ingresos Derivados de Financiamientos | - | | - | - | -
 
 A Ingresos Derivados de Financiamientos | - | | - | - | -
 
-\| | | - | - |
-
 4 Total de Ingresos Proyectados | | | 76,211,867 | 77,736,104 | -
-
-\| | - | - | - |
 
 Datos Informativos | | - | - | - |
 
@@ -3577,8 +3571,6 @@ Datos Informativos | | - | - | - |
 2 Ingresos Derivados de Financiamientos con Fuente de Pago de Transferencias Federales Etiquetadas | - | | - | - | -
 
 3 Ingresos Derivados de Financiamiento | | | - | - |
-
-\| | | - | - |
 
 Formato 7 c) Resultados de Ingresos - LDF | | | |
 

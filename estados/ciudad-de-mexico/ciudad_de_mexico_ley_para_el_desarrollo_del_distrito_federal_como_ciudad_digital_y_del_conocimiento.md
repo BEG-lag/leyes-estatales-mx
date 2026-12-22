@@ -8,11 +8,29 @@ articles: 62
 source: https://www.congresocdmx.gob.mx/archivo-e2e1da768ca3b7589e42783a15879e827b9e3bf2.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2018-02-26'
+pending_reforms:
+- published: '2026-07-13'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-14'
+  articles:
+  - '5'
+  - '28'
+  - '30'
+  - '33'
+  - '36'
+  - '43'
+  - '44'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 13-07-2026 que este texto no incluye.
 ---
 
 # Ley para el Desarrollo del Distrito Federal Como Ciudad Digital y del Conocimiento
+
+### TÍTULO PRIMERO
+
+#### CAPÍTULO ÚNICO · Generalidades
 
 ###### Artículo 1º.
 
@@ -106,9 +124,9 @@ Sociedad de la Información y el Conocimiento.- Es la transformación de la vida
 
 Tecnologías de la Información y Comunicación.- Conjunto de dispositivos y sistemas utilizados para almacenar, recuperar, procesar, transmitir y recibir paquetes de datos en formato digital; y Usabilidad.- Es la característica de facilidad de uso de las herramientas, en este caso informáticas. La usabilidad presupone claridad y sencillez en las interfaces de acción entre el usuario y el sistema informático.
 
-T Í T U L O S E G U N D O D E L A S Á R E A S D E O P O R T U N I D A D E I M P A C T O
+### TÍTULO SEGUNDO · DE LAS ÁREAS DE OPORTUNIDAD E IMPACTO
 
-C A P Í T U L O I D e l a C i u d a d D i g i t a l y d e l C o n o c i m i e n t o
+#### CAPÍTULO I · De la Ciudad Digital y del Conocimiento
 
 ###### Artículo 6º.
 
@@ -126,7 +144,7 @@ En el ámbito social, las personas podrán hacer uso de las Tecnologías de la I
 
 La Administración Pública deberá incluir en su planeación programas y proyectos que impulsen el uso y aplicación de las Tecnologías de la Información y Comunicación y del Conocimiento, que contribuyan a reducir la brecha digital.
 
-C A P Í T U L O I I D e l a I n f r a e s t r u c t u r a T e c n o l ó g i c a y s u A c c e s o
+#### CAPÍTULO II · De la Infraestructura Tecnológica y su Acceso
 
 ###### Artículo 10.
 
@@ -174,9 +192,7 @@ Para cumplir con los objetivos de la presente ley, la Administración Pública f
 
 Para efectos del artículo anterior, la Administración Pública buscará el apoyo de la industria nacional, el sector académico y los organismos profesionales de tecnología e innovación.
 
-C A P Í T U L O I I I
-
-D e l a C u l t u r a y l a I n c l u s i ó n D i g i t a l a s í C o m o l a G e n e r a c i ó n d e C a p a c i d a d e s T e c n o l ó g i c a s e n l a P o b l a c i ó n
+#### CAPÍTULO III · De la Cultura y la Inclusión Digital así Como la Generación de Capacidades Tecnológicas en la Población
 
 ###### Artículo 18.
 
@@ -232,7 +248,7 @@ La Secretaría de Cultura y la Secretaria de Desarrollo Rural y Equidad para las
 
 Con la finalidad de que la población pueda acceder a contenidos educativos, la Secretaría de Educación pondrá a disposición de la población recursos tecnológicos diversos que permitan fortalecer las capacidades para la comprensión de los idiomas extranjeros.
 
-C A P Í T U L O I V D e l a I n f o r m a c i ó n , l o s C o n t e n i d o s y l a s A p l i c a c i o n e s
+#### CAPÍTULO IV · De la Información, los Contenidos y las Aplicaciones
 
 ###### Artículo 28.
 
@@ -272,9 +288,7 @@ La Secretaria de Salud apoyará particularmente la inversión y regulación nece
 
 Será obligatorio que todas las aplicaciones informáticas de la Administración Pública orientadas a la interacción con la ciudadanía, cuenten con interfaces que cumplan con altos índices de accesibilidad y usabilidad para los usuarios objetivo a los que van dirigidos. Todos los portales Web que se desarrollen desde Administración Pública, deberán observar las reglas que para tal efecto emita la Contraloría General.
 
-C A P Í T U L O V
-
-D e l D e s a r r o l l o E c o n ó m i c o B a s a d o e n e l C o n o c i m i e n t o y l a s T e c n o l o g í a s d e l a I n f o r m a c i ó n
+#### CAPÍTULO V · Del Desarrollo Económico Basado en el Conocimiento y las Tecnologías de la Información
 
 ###### Artículo 37.
 
@@ -304,9 +318,7 @@ La Secretaría del Trabajo y Fomento al Empleo promoverá a las Tecnologías de 
 
 La Secretaria de Desarrollo Económico, promoverá el desarrollo sostenible del Distrito Federal como Ciudad Digital y del Conocimiento,
 
-C A P Í T U L O V I
-
-D e l a I n v e s t i g a c i ó n , D e s a r r o l l o T e c n o l ó g i c o y l a I n n o v a c i ó n
+#### CAPÍTULO VI · De la Investigación, Desarrollo Tecnológico y la Innovación
 
 ###### Artículo 40.
 
@@ -342,7 +354,7 @@ La Contraloría General implementará un programa de innovación ciudadana y mod
 
 En el programa, deberá generarse sinergias entre proyectos similares y aprovechar la experiencia acumulada para disminuir los costos, a través de la documentación de todos los casos y la réplica de los casos de éxito, contribuyendo, además, a la implementación de estándares homologados de administración de proyectos.
 
-C A P Í T U L O V I I D e l G o b i e r n o E l e c t r ó n i c o
+#### CAPÍTULO VII · Del Gobierno Electrónico
 
 ###### Artículo 44.
 
@@ -352,7 +364,7 @@ La Administración Pública buscará soportar mediante las Tecnologías de la In
 
 Para alcanzar un desarrollo sostenible como Ciudad digital y del Conocimiento la Administración Pública reforzará su capacidad de innovación, investigación científica, investigación aplicada y desarrollo tecnológico en materia de Tecnologías de la Información y del Conocimiento a través de la Secretaría de Ciencia, Tecnología e Innovación del Distrito Federal.
 
-C A P Í T U L O V I I I D e l a A d m i n i s t r a c i ó n d e l C o n o c i m i e n t o
+#### CAPÍTULO VIII · De la Administración del Conocimiento
 
 ###### Artículo 46.
 
@@ -374,9 +386,9 @@ A través del Consejo, la Administración Pública diseñará, articulará, admi
 
 El Sistema de Administración del Conocimiento se integrará por el conocimiento estructurado y sistematizado de cada uno de los integrantes de la Administración Pública, mediante el uso de sistemas y esquemas tecnológicos con el fin de adquirir, organizar y comunicar el conocimiento en sus distintas etapas.
 
-T Í T U L O T E R C E R O D E L O S M E C A N I S M O S D E G E S T I Ó N
+### TÍTULO TERCERO · DE LOS MECANISMOS DE GESTIÓN
 
-C A P Í T U L O I D e l C o n s e j o E c o n ó m i c o y S o c i a l d e l a C i u d a d d e M é x i c o
+#### CAPÍTULO I · Del Consejo Económico y Social de la Ciudad de México
 
 ###### Artículo 51.
 
@@ -420,9 +432,7 @@ XVI. Convocará a todas las partes interesadas a manifestar su adhesión a la Ag
 
 La evaluación será insumo para sugerir correcciones, modificaciones, adiciones, reorientaciones o suspensiones totales o parciales en los programas o proyectos de Agenda.
 
-C A P Í T U L O I I
-
-D e l a A g e n d a p a r a e l D e s a r r o l l o d e l D i s t r i t o F e d e r a l c o m o C i u d a d D i g i t a l y d e l C o n o c i m i e n t o
+#### CAPÍTULO II · De la Agenda para el Desarrollo del Distrito Federal como Ciudad Digital y del Conocimiento
 
 ###### Artículo 53.
 
@@ -474,7 +484,7 @@ VIII. Gobierno electrónico; y
 
 IX. Seguridad informática.
 
-C A P Í T U L O I I I D e l F i n a n c i a m i e n t o
+#### CAPÍTULO III · Del Financiamiento
 
 ###### Artículo 58.
 
@@ -514,7 +524,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veinte días del 
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veintiséis días del mes de enero del año dos mil doce.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ÁNGEL ÁVILA PÉREZ.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, FELIPE LEAL FERNÁNDEZ.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARTHA TERESA DELGADO PERALTA.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, FERNANDO JOSÉ ABOITIZ SARO.- FIRMA.- EL SECRETARIO DE FINANZAS, ARMANDO LÓPEZ CÁRDENAS.- FIRMA.- EL SECRETARIO DE TRANSPORTES Y VIALIDAD, RAÚL ARMANDO QUINTERO MARTÍNEZ.- FIRMA.- EL SECRETARIO DE PROTECCIÓN CIVIL, ELÍAS MIGUEL MORENO BRIZUELA.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, MANUEL MONDRAGÓN Y KALB.- FIRMA.- LA SECRETARIA DE DESARROLLO ECONÓMICO, LAURA VELÁZQUEZ ALZÚA.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JESÚS VALDÉS PEÑA.- FIRMA.- EL SECRETARIO DE SALUD, ARMANDO AHUED ORTEGA.- FIRMA.- EL DIRECTOR GENERAL DE PROGRAMAS ESTRATÉGICOS DE LA SECRETARÍA DE TURISMO, POR AUSENCIA DE SU TITULAR, RICARDO VILLALPANDO OCHOA.- FIRMA.- LA SECRETARIA DE CULTURA, ELENA CEPEDA DE LEÓN.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO, BENITO MIRÓN LINCE.- FIRMA.- EL SECRETARIO DE EDUCACIÓN, MARIO MARTÍN DELGADO CARRILLO.- FIRMA.- LA SECRETARIA DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES, MARÍA ROSA MÁRQUEZ CABRERA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL; DE LA LEY PARA EL DESARROLLO DEL DISTRITO FEDERAL COMO CIUDAD DIGITAL Y DEL CONOCIMIENTO Y DE LA LEY DE CIENCIA, TECNOLOGÍA E INNOVACIÓN DEL DISTRITO FEDERAL.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL; DE LA LEY PARA EL DESARROLLO DEL DISTRITO FEDERAL COMO CIUDAD DIGITAL Y DEL CONOCIMIENTO Y DE LA LEY DE CIENCIA, TECNOLOGÍA E INNOVACIÓN DEL DISTRITO FEDERAL.**
 
 TRANSITORIOS 07/agosto/2014
 
@@ -528,7 +538,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veintinueve días
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los cuatro días del mes de julio del año dos mil catorce.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, DR. MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- EL SECRETARIO DE GOBIERNO, HÉCTOR SERRANO CORTÉS.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, SIMÓN NEUMANN LADENZON.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, SALOMÓN CHERTORIVSKI WOLDENBERG.- FIRMA.- LA SECRETARIA DE MEDIO AMBIENTE, TANYA MÜLLER GARCÍA.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, ALFREDO HERNÁNDEZ GARCÍA.- FIRMA.- LA SECRETARIA DE DESARROLLO SOCIAL, ROSA ÍCELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- EL SECRETARIO DE TRANSPORTES Y VIALIDAD, RUFINO H. LEÓN TOVAR.- FIRMA.- EL SECRETARIO DE TURISMO, MIGUEL TORRUCO MÁRQUES.- FIRMA.- EL SECRETARIO DE CULTURA, EDUARDO VÁZQUEZ MARTÍN.-FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, DR. JESÚS RODRÍGUEZ ALMEIDA.- FIRMA.- EL SECRETARIO DE PROTECCIÓN CIVIL, FAUSTO LUGO GARCÍA.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, PATRICIA MERCADO CASTRO.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, MARA NADIEZDHA ROBLES VILLASEÑOR.- FIRMA.- EL SECRETARIO DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES, HEGEL CORTÉS MIRANDA.- FIRMA.- EL SECRETARIO DE FINANZAS, EDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.-FIRMA.- EL SECRETARIO DE CIENCIA, TECNOLOGÍA E INNOVACIÓN.- RENÉ RAÚL DRUCKER COLÍN.-FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY PARA EL DESARROLLO DEL DISTRITO FEDERAL COMO CIUDAD DIGITAL Y DEL CONOCIMIENTO, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 26 DE FEBRERO DE 2018.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY PARA EL DESARROLLO DEL DISTRITO FEDERAL COMO CIUDAD DIGITAL Y DEL CONOCIMIENTO, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 26 DE FEBRERO DE 2018.**
 
 Primero. El presente Decreto entrará en vigor al día siguiente de su publicación.
 

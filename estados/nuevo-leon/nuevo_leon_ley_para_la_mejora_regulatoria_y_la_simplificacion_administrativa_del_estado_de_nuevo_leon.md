@@ -10,9 +10,11 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-06-10'
 numbering_gaps:
   missing: 1
   duplicated: 0
+audit_note: 'La Ley Nacional para Eliminar Trámites Burocráticos (DOF 16-07-2025), en su transitorio Décimo Tercero, abroga las leyes locales derivadas de la Ley General de Mejora Regulatoria dentro de los 180 días naturales siguientes a su entrada en vigor; el plazo venció alrededor del 13-01-2026. Esta ley se publicó el 18-01-2017, antes que la general (18-05-2018), y no la menciona: falta confirmar si se considera derivada de ella y si rige.'
 ---
 
 # Ley para la Mejora Regulatoria y la Simplificación Administrativa del Estado de Nuevo León
@@ -43,7 +45,7 @@ Se exceptúa la aplicación de esta Ley a las materias fiscales, en lo correspon
 
 *REFORMADO, P.O. 12 DE SEPTIEMBRE DE 2017*
 
-La presente Ley, no será́ aplicable en los procedimientos administrativos que se llevan en forma de juicio, Tribunal de Justicia Administrativa, Juicios Laborales ante la Junta de Conciliación y Arbitraje, Procedimientos de Responsabilidad de Servidores Públicos ante la Contraloría y Transparencia Gubernamental, Procedimiento de Arbitraje Médico ante la Comisión Estatal de Arbitraje Médico, Ministerio Público en ejercicio de sus atribuciones constitucionales.
+La presente Ley, no será aplicable en los procedimientos administrativos que se llevan en forma de juicio, Tribunal de Justicia Administrativa, Juicios Laborales ante la Junta de Conciliación y Arbitraje, Procedimientos de Responsabilidad de Servidores Públicos ante la Contraloría y Transparencia Gubernamental, Procedimiento de Arbitraje Médico ante la Comisión Estatal de Arbitraje Médico, Ministerio Público en ejercicio de sus atribuciones constitucionales.
 
 ###### Artículo 3.
 
@@ -321,7 +323,7 @@ El Consejo sesionará de forma ordinaria cuando menos tres veces al año y de fo
 
 *REFORMADO, P.O. 12 DE SEPTIEMBRE DE 2017*
 
-El Consejo sesionará válidamente con la asistencia de por lo menos la mitad más uno de sus miembros. Las resoluciones se tomarán por medio de las dos terceras partes de los miembros asistentes.
+El Consejo sesionará válidamente con la asistencia de por lo menos la mitad más uno de sus miembros. Las resoluciones se tomarán por medio de las dos terceras partes de los miembros asistentes.
 
 *ADICIONADO, P.O. 12 DE SEPTIEMBRE DE 2017*
 
@@ -587,7 +589,7 @@ Cuando la Comisión o la Comisión Municipal respectiva, reciba un análisis que
 
 ###### Artículo 32.
 
-La Comisión y las Comisiones Municipales harán públicos, desde que los reciban, las disposiciones y análisis, así como los dictámenes que emitan y las autorizaciones y exenciones previstas en el presente Capítulo, con la finalidad de recabar las opiniones y comentarios de los sectores interesados. Para tal efecto, deberán establecerse plazos mínimos de consulta pública que no podrán ser menores a veinte días hábiles, de conformidad con los instrumentos jurídicos que dichas Comisiones establezcan. La determinación de dichos plazos mínimos deberá́ tomar en consideración el impacto potencial de las disposiciones que se promueven, su naturaleza jurídica y ámbito de aplicación, entre otros elementos que se consideren pertinentes y que deberán establecerse mediante disposiciones de carácter general.
+La Comisión y las Comisiones Municipales harán públicos, desde que los reciban, las disposiciones y análisis, así como los dictámenes que emitan y las autorizaciones y exenciones previstas en el presente Capítulo, con la finalidad de recabar las opiniones y comentarios de los sectores interesados. Para tal efecto, deberán establecerse plazos mínimos de consulta pública que no podrán ser menores a veinte días hábiles, de conformidad con los instrumentos jurídicos que dichas Comisiones establezcan. La determinación de dichos plazos mínimos deberá tomar en consideración el impacto potencial de las disposiciones que se promueven, su naturaleza jurídica y ámbito de aplicación, entre otros elementos que se consideren pertinentes y que deberán establecerse mediante disposiciones de carácter general.
 
 Los sujetos obligados podrán solicitar a la Comisión y las Comisiones Municipales, en el ámbito de sus respectivas competencias, la aplicación de plazos mínimos de consulta menores a los previstos en esta Ley, siempre y cuando se determine a juicio de éstas, y conforme a los criterios que para tal efecto emitan, que los beneficios de la aplicación de dichos plazos exceden el impacto de brindar un tiempo menor para conocer las opiniones de los interesados.
 
@@ -881,7 +883,7 @@ Las obras que por sus características se encuentren reguladas en las condiciona
 
 *REFORMADO, P.O. 12 DE SEPTIEMBRE DE 2017*
 
-La VUC deberá́ solicitar visto bueno a las autoridades de desarrollo urbano, medio ambiente, protección civil y vialidad y la que previamente determine el Municipio y sea plasmado en el manual de operación descrito en el párrafo IV del Artículo 63 de esta Ley, según sea el caso, para la resolución de la Licencia de Construcción. Previendo como plazo máximo para la respuesta por parte de las autoridades competentes, 45 días hábiles, de lo contrario se elaborará un informe para conocimiento del solicitante y de la Comisión del Ayuntamiento respectivo para su atención y seguimiento.
+La VUC deberá solicitar visto bueno a las autoridades de desarrollo urbano, medio ambiente, protección civil y vialidad y la que previamente determine el Municipio y sea plasmado en el manual de operación descrito en el párrafo IV del Artículo 63 de esta Ley, según sea el caso, para la resolución de la Licencia de Construcción. Previendo como plazo máximo para la respuesta por parte de las autoridades competentes, 45 días hábiles, de lo contrario se elaborará un informe para conocimiento del solicitante y de la Comisión del Ayuntamiento respectivo para su atención y seguimiento.
 
 ###### Artículo 65.
 
@@ -905,7 +907,7 @@ VII. Las demás que le sean encomendadas.
 
 ###### Articulo 66.
 
-La VUC se someterá́ a certificación y evaluación al menos cada 3 años a través del Programa de Reconocimiento y Operación de la VUC operado por la COFEMER.
+La VUC se someterá a certificación y evaluación al menos cada 3 años a través del Programa de Reconocimiento y Operación de la VUC operado por la COFEMER.
 
 *REFORMADA SU DENOMINACIÓN, P.O. 10 DE JUNIO DE 2022*
 
@@ -1019,7 +1021,7 @@ II. Durante la inspección o verificación no podrá solicitarse a los usuarios 
 
 *REFORMADA, P.O. 12 DE SEPTIEMBRE DE 2017*
 
-III. No se realizará ningún cobro, pago o contraprestación durante la inspección o verificación; y
+III. No se realizará ningún cobro, pago o contraprestación durante la inspección o verificación; y
 
 *ADICIONADA, P.O. 12 DE SEPTIEMBRE DE 2017*
 

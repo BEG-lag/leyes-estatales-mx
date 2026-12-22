@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-12'
 ---
 
 # Ley de Justicia Administrativa del Estado de Tabasco
@@ -2138,13 +2139,19 @@ Conceptos Estímulos Ejercicio fiscal Periodo de pago
 
 Derecho de refrendo 01 al 31 de enero de
 
+20%
+
 anual de placas, de la 2027.
+
+2027
 
 tarjeta de circulación y 01 al 28 de febrero de
 
+15%
+
 de la calcomanía. 2027.
 
-01 al 31 de marzo de
+01 al 31 de marzo de 10% 2027.
 
 8% 01 al 30 de abril de 2027.
 

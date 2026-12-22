@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-09-01'
 ---
 
 # Reglamento de la Policía de Investigación de la Fiscalía General de Justicia del Estado de Tamaulipas

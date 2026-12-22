@@ -3,16 +3,17 @@ title: Ley de Ejecución de Sanciones Penales y Medidas de Seguridad del Estado 
 slug: sonora_ley_de_ejecucion_de_sanciones_penales_y_medidas_de_seguridad_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2017-09-26'
+last_reform: '2017-08-03'
 articles: 202
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/JeYNu7XIQicW6vAKaR0kKT0QZfC0rVcy.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '2017-09-26'
 superseded_by: Ley Nacional de Ejecución Penal
-audit_note: Tiene cambios posteriores a la ley nacional de la materia (Ley Nacional de Ejecución Penal, DOF 2016-06-16), que abrogó las locales. Confirma si rige.
+audit_note: 'La Ley Nacional de Ejecución Penal (DOF 16-06-2016, transitorio Tercero) abrogó las leyes estatales que regulan la ejecución de sanciones penales; los asuntos que ya estaban en trámite siguieron con la ley anterior. Su congreso la reformó después (última nota del texto: 03-08-2017): confirma qué parte rige, si alguna.'
 ---
 
 # Ley de Ejecución de Sanciones Penales y Medidas de Seguridad del Estado de Sonora
@@ -2411,7 +2412,7 @@ Artículo Quinto.
 
 El Congreso del Estado, en el presupuesto de Egresos del Gobierno del Estado del Ejercicio fiscal de 2013, previa propuesta del Poder Ejecutivo y Judicial del Estado, aprobará los recursos económicos necesarios para proveer los recursos humanos y materiales indispensables para implementar el nuevo sistema de ejecución de sanciones penales y medidas de seguridad en el Estado.
 
-TRANSITORIOS DEL DECRETO 18
+**TRANSITORIOS DEL DECRETO 18**
 
 Artículo Primero.-
 
@@ -2421,7 +2422,7 @@ Artículo Segundo.-
 
 Se derogan todas aquellas disposiciones que se opongan al presente Decreto.
 
-TRANSITORIO DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -2433,7 +2434,7 @@ Decreto 18; B. O. No. 48 sección VII, de fecha 14 de diciembre de 2015, que ref
 
 DECRETO No. 148; B. O. No. 10, sección III, de fecha 03 de agosto de 2017, que reforma el artículo 35 BIS C.
 
-I N D I C E
+INDICE
 
 LEY DE EJECUCIÓN DE SANCIONES PENALES Y MEDIDAS DE SEGURIDAD
 
@@ -2631,4 +2632,4 @@ CAPÍTULO ÚNICO………………………………………………………�
 
 CAUSAS DE EXTINCIÓN………………………………………………………………………………..67
 
-T R A N S I T O R I O S…………………………………………………………………………………68
+TRANSITORIO S…………………………………………………………………………………68

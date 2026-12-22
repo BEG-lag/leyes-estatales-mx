@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-10-17'
 ---
 
 # Ley de Encierros y Depósitos de Vehículos para el Estado de Oaxaca
@@ -76,7 +77,7 @@ XXI. Vehículo no motorizado: Vehículo de tracción humana como bicicleta, mono
 
 *Artículo reformado mediante decreto número 2369, aprobado por la LXV Legislatura del Estado el 14 de agosto del 2024 y publicado en el Periódico Oficial número 34 Décimo cuarta Sección, de fecha 24 de agosto del 2024*
 
-*Artículo reformado mediante decreto número 1707, aprobado por la LXVI Legislatura del Estado el 15 de septiembre del 2026 y publicado en el Periódico Oficial número 42 Novena Sección, de fecha 17 de octubre del*
+*Artículo reformado mediante decreto número 1707, aprobado por la LXVI Legislatura del Estado el 15 de septiembre del 2026 y publicado en el Periódico Oficial número 42 Novena Sección, de fecha 17 de octubre del 2026*
 
 ###### Artículo 4.
 

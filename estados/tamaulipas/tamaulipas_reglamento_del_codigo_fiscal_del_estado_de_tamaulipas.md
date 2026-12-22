@@ -4,12 +4,13 @@ slug: tamaulipas_reglamento_del_codigo_fiscal_del_estado_de_tamaulipas
 kind: reglamento
 jurisdiction: Tamaulipas
 last_reform: '2024-11-13'
-articles: 70
+articles: 71
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Reglamentos/Reglamento%20del%20Codigo%20Fiscal1%2013-nov-2024.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-11-13'
 ---
 
 # Reglamento del Código Fiscal del Estado de Tamaulipas
@@ -290,7 +291,9 @@ Derogado. (Acuerdo Gubernamental, P.O. No. 15, del 21 de febrero de 1998).
 
 Derogado. (Acuerdo Gubernamental, P.O. No. 15, del 21 de febrero de 1998).
 
-ARTÍCULO 26-Ñ.- Derogado. (Acuerdo Gubernamental, P.O. No. 15, del 21 de febrero de 1998).
+###### ARTÍCULO 26-Ñ.
+
+Derogado. (Acuerdo Gubernamental, P.O. No. 15, del 21 de febrero de 1998).
 
 #### CAPÍTULO IV · Del Procedimiento Administrativo de Ejecución
 

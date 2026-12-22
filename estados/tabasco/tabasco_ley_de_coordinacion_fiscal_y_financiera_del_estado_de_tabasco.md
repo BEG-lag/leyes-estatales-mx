@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-12'
 ---
 
 # Ley de Coordinación Fiscal y Financiera del Estado de Tabasco
@@ -264,7 +265,9 @@ I.- El 22 % del monto percibido por el Estado proveniente del Fondo General de P
 
 II.- El 100% del Fondo de Fomento Municipal a que se refiere la Ley de Coordinación Fiscal, en términos de lo siguiente:
 
-a) El 100% de la participación del Fondo de Fomento Municipal que recibió el Estado en el ejercicio fiscal b) La cantidad que resulte de aplicar el coeficiente de distribución del 70% del excedente del Fondo de Fomento Municipal con respecto a 2013 del Estado, en el año en que se efectúe el cálculo, en términos de la fórmula establecida en el artículo 2-A, fracción III, de la Ley de Coordinación Fiscal.
+a) El 100% de la participación del Fondo de Fomento Municipal que recibió el Estado en el ejercicio fiscal 2013.
+
+b) La cantidad que resulte de aplicar el coeficiente de distribución del 70% del excedente del Fondo de Fomento Municipal con respecto a 2013 del Estado, en el año en que se efectúe el cálculo, en términos de la fórmula establecida en el artículo 2-A, fracción III, de la Ley de Coordinación Fiscal.
 
 c) La cantidad que resulte de aplicar el coeficiente de distribución del 30% del excedente del Fondo de Fomento Municipal con respecto a 2013 del Estado en el año en que se efectúe el cálculo, en términos de la fórmula establecida en el artículo 2-A, fracción III, de la Ley de Coordinación Fiscal. Esta participación corresponderá a los municipios que se encuentren en los supuestos establecidos en el artículo 16 Quáter de la presente Ley.
 
@@ -1458,7 +1461,7 @@ Recargos y multas 75% Del 1 de julio al 31 de diciembre de 2021.
 
 Honorarios y gastos de Del 1 de enero al 31 de diciembre de 2021.
 
-ejecución
+30% ejecución
 
 III. Los determinados por concepto del derecho de refrendo anual de placa de circulación, tarjeta de circulación y calcomanía, así como por concepto de canje de placa y emisión de documentos que amparen a la unidad para que circule legalmente en la vía pública, establecidos en los artículos 85 fracción IV y V, y 86 fracción IV y V de la Ley de Hacienda del Estado de Tabasco, causados en los ejercicios anteriores al 2021.
 
@@ -1794,7 +1797,7 @@ Derecho de refrendo
 
 anual de placas, 01 al 28 de febrero de 2025.
 
-tarjeta de circulación y
+17% tarjeta de circulación y
 
 2025
 
@@ -1876,7 +1879,7 @@ QUINTO. Por el periodo comprendido del 1 de enero al 30 de abril de 2027, se oto
 
 Conceptos Estímulos Ejercicio fiscal Periodo de pago
 
-01 al 31 de enero de
+01 al 31 de enero de 20% 2027.
 
 Derecho de refrendo 01 al 28 de febrero de anual de placas, de la 15%
 

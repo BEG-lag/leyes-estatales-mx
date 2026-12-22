@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-23'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de La Huerta, Jalisco para el ejercicio fiscal 2026
@@ -312,7 +314,7 @@ c) Registro: La acción derivada de una inscripción o certificación que realiz
 
 d) Giro: Es todo tipo de actividad o grupo de actividades concretas ya sean económicas, comerciales, industriales o de prestación de servicios, según la clasificación de los padrones del Ayuntamiento.
 
-###### Artículo 9.
+###### ARTÍCULO 9.
 
 En los actos que originen modificaciones al padrón municipal de giros, se actuará conforme a las siguientes bases:
 
@@ -1956,8 +1958,6 @@ d) Servicios a la industria y comercio: | \$17.85
 
 XIV. Las cantidades que por concepto de pago de derechos por aprovechamiento de la infraestructura básica existente en el Municipio, han de ser cubiertas por los particulares a la Hacienda Municipal, respecto a los predios que anteriormente hubiesen Estado sujetos al régimen de propiedad comunal o ejidal que, siendo escriturados por la Comisión Reguladora de la Tenencia de la Tierra (CORETT) ahora Instituto Nacional del Suelo Sustentable (INSUS)o por el Programa de Certificación de Derechos Ejidales (PROCEDE),y/o Fondo de Apoyo para Núcleos Agrarios sin Regularizar (FANAR), estén ya sujetos al régimen de propiedad privada, serán reducidas en atención a la superficie del predio y a su uso establecido o propuesto, previa presentación de su título de propiedad, dictamen de uso de suelo y recibo de pago del impuesto predial según la siguiente tabla de reducciones:
 
-SUPERFICIE USO HABITACIONAL OTROS USOS CONSTRUÍDO BALDÍO CONSTRUÍDO BALDÍO 0 hasta 200 m2 99.30% 82.75% 55.17% 27.58% 201 hasta 400 m2 82.75% 55.17% 27.58% 16.55% 401 hasta 600 m2 66.20% 38.61% 22.06% 13.24% 601 hasta 1,000 m2 55.17% 27.58% 16.55% 11.03%
-
 SUPERFICIE | USO HABITACIONAL | OTROS USOS
 
 \| CONSTRUÍDO | BALDÍO | CONSTRUÍDO | BALDÍO
@@ -3148,7 +3148,9 @@ VI. Trámite de pasaportes, por cada uno: | \$378.00
 
 ###### Artículo 77 Bis.
 
-La prestación del Servicio Integral de Iluminación Municipal, se causará y liquidará de conformidad a lo siguiente: | \$10.50 a \$105.00
+La prestación del Servicio Integral de Iluminación Municipal, se causará y liquidará de conformidad a lo siguiente:
+
+\$10.50 a \$105.00
 
 #### CAPÍTULO CUARTO · DE LOS ACCESORIOS DE LOS DERECHOS
 
@@ -3834,8 +3836,6 @@ K. Convenios | - | - | - | -
 
 L. Otros Ingresos de Libre Disposición | - | - | - | -
 
-\| | - | |
-
 2\. Transferencias Federales Etiquetadas | 41,140,000 | 43,197,000 | 43,197,000 | 45,356,850
 
 A. Aportaciones | 39,140,000 | 41,097,000 | 41,097,000 | 43,151,850.00
@@ -3848,13 +3848,9 @@ D. Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilac
 
 E. Otras Transferencias Federales Etiquetadas | - | - | - | -
 
-\| | - | |
-
 3\. Ingresos Derivados de Financiamientos | - | - | - | -
 
 A. Ingresos Derivados de Financiamientos | - | - | - | -
-
-\| | - | |
 
 4\. Total de Ingresos Proyectados | 190,277,167 | 204,735,025 | 218,250,326 | 229,162,843
 

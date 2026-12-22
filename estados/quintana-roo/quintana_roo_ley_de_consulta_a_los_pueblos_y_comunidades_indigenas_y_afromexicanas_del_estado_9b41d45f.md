@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-08-24'
 ---
 
 # Ley de Consulta a los Pueblos y Comunidades Indígenas y Afromexicanas del Estado de Quintana Roo
@@ -774,7 +775,7 @@ VII. Cuando desahogado el proceso de mediación, no se alcancen los acuerdos per
 
 Primero. El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
-Segundo. El Titular del Poder Ejecutivo del Estado de Quintana Roo, dispondrá que el texto íntegro de la presente Ley que se expide se traduzca a las lenguas indígenas del Estado de Quintana Roo y ordenará su difusión en sus comunidades, lo cual se llevará a cabo de manera progresiva con el objeto de cumplir dicha traducción en la totalidad de las lenguas indígenas existentes en el territorio estatal.
+Segundo. El Titular del Poder Ejecutivo del Estado de Quintana Roo, dispondrá que el texto íntegro de la presente Ley que se expide se traduzca a las lenguas indígenas del Estado de Quintana Roo y ordenará su difusión en sus comunidades, lo cual se llevará a cabo de manera progresiva con el objeto de cumplir dicha traducción en la totalidad de las lenguas indígenas existentes en el territorio estatal.
 
 Tercero. Los demás Poderes del Estado y los Órgano Públicos Autónomos del Estado de Quintana Roo, armonizarán su marco normativo interno con lo establecido en la presente Ley que se expide, en un plazo de seis meses.
 

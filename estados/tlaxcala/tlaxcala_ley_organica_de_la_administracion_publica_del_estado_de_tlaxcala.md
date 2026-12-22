@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-04-13'
 ---
 
 # Ley Orgánica de la Administración Publica del Estado de Tlaxcala
@@ -68,7 +69,7 @@ Para el ejercicio de la función pública, la Persona Titular del Ejecutivo se a
 
 *REFORMADO, P.O. 03 DE OCTUBRE DE 2023*
 
-Los servicios jurídicos y de representación legal del Poder Ejecutivo, así́ como las funciones de control, auditoria, fiscalización, procedimientos relacionados con responsabilidades de los servidores públicos y desarrollo administrativo de la Administración Pública del Estado, así como de Gobernanza Digital se realizarán por las instancias o unidades administrativas que determine la persona titular del Poder Ejecutivo en términos de las leyes aplicables, conforme a lo previsto en el artículo 7 de la presente Ley y en los reglamentos y acuerdos administrativos que emita el titular del Ejecutivo en ejercicio de sus atribuciones.
+Los servicios jurídicos y de representación legal del Poder Ejecutivo, así como las funciones de control, auditoria, fiscalización, procedimientos relacionados con responsabilidades de los servidores públicos y desarrollo administrativo de la Administración Pública del Estado, así como de Gobernanza Digital se realizarán por las instancias o unidades administrativas que determine la persona titular del Poder Ejecutivo en términos de las leyes aplicables, conforme a lo previsto en el artículo 7 de la presente Ley y en los reglamentos y acuerdos administrativos que emita el titular del Ejecutivo en ejercicio de sus atribuciones.
 
 *REFORMADO PRIMER PÁRRAFO, P.O. 13 DE ABRIL DE 2026*
 
@@ -2388,7 +2389,7 @@ VI. Diseñar, gestionar, actualizar y administrar la infraestructura digital de 
 
 VII. Solicitar, a cada dependencia o entidad, la información necesaria para la operación de la Agencia, conforme a su objeto, y observando lo dispuesto en la Ley de Transparencia y Acceso a la Información Pública del Estado, así como las disposiciones relativas a seguridad establecidas en las leyes y políticas en la materia;
 
-VIII. Solicitar a las dependencias el acceso efectivo y los activos requeridos para la instalación y operación de las redes de telecomunicaciones, así́ como los recursos y equipos auxiliares y conexos solicitados en el modo, tiempo y forma establecidos por la normatividad y políticas en la materia;
+VIII. Solicitar a las dependencias el acceso efectivo y los activos requeridos para la instalación y operación de las redes de telecomunicaciones, así como los recursos y equipos auxiliares y conexos solicitados en el modo, tiempo y forma establecidos por la normatividad y políticas en la materia;
 
 IX. Coordinar actividades y proyectos con la sociedad civil y la industria en los temas relacionados con el gobierno abierto, el gobierno digital, la gestión de datos, la gobernanza tecnológica y gobernanza de la conectividad y la gestión de la infraestructura del Gobierno del Estado;
 

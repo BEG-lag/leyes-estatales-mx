@@ -3,13 +3,14 @@ title: Ley de Mejora Regulatoria del Estado de Zacatecas y sus Municipios
 slug: zacatecas_ley_de_mejora_regulatoria_del_estado_de_zacatecas_y_sus_municipios
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2020-08-20'
+last_reform: '2020-08-19'
 articles: 92
 source: https://www.congresozac.gob.mx/65/ley&cual=331&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
+audit_note: La Ley Nacional para Eliminar Trámites Burocráticos (DOF 16-07-2025), en su transitorio Décimo Tercero, abroga las leyes locales derivadas de la Ley General de Mejora Regulatoria dentro de los 180 días naturales siguientes a su entrada en vigor; el plazo venció alrededor del 13-01-2026. Esta ley es posterior a la general (se publicó el 19-08-2020) y la menciona, pero falta confirmar si deriva de ella y si el congreso local ya la sustituyó.
 ---
 
 # Ley de Mejora Regulatoria del Estado de Zacatecas y sus Municipios

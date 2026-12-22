@@ -8,11 +8,18 @@ articles: 95
 source: https://www.congresocdmx.gob.mx/archivo-3fc3ce103074da800388fc41c9dbff8b80a119a0.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2023-05-15'
+pending_reforms:
+- published: '2026-07-23'
+  gazette: Gaceta Oficial de la Ciudad de México
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 23-07-2026 que este texto no incluye.
 ---
 
 # Ley de Educación Física y Deporte de la Ciudad de México
+
+#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 ###### Artículo 1.
 
@@ -68,9 +75,7 @@ Se reconoce el derecho de todas las personas al conocimiento, difusión y práct
 
 Corresponde al Instituto del Deporte de la Ciudad de México ser el órgano rector de la política deportiva en esta ciudad. Para ello contará con las facultades que le otorga esta Ley, así como las que le otorguen otras disposiciones legales para el mejor desarrollo, fomento y promoción de la educación física y el deporte en la Ciudad de México.
 
-C A P Í T U L O S E G U N D O
-
-D E L S I S T E M A D E C U L T U R A F Í S I C A Y D E P O R T E D E L A C I U D A D D E M É X I C O
+#### CAPÍTULO SEGUNDO · DEL SISTEMA DE CULTURA FÍSICA Y DEPORTE DE LA CIUDAD DE MÉXICO
 
 ###### Artículo 8.
 
@@ -206,7 +211,7 @@ La constancia de inscripción se obtendrá, actualizará y revocará en los tér
 
 Los deportistas, agrupaciones, organismos deportivos y demás personas que tengan por objeto el desarrollo de actividades vinculadas con el deporte y que su fin no implique necesariamente la competencia deportiva, podrán inscribirse en el Registro del Deporte, siempre y cuando no tengan fines lucrativos.
 
-C A P Í T U L O T E R C E R O D E L I N S T I T U T O D E L D E P O R T E D E L A C I U D A D D E M É X I C O
+#### CAPÍTULO TERCERO · DEL INSTITUTO DEL DEPORTE DE LA CIUDAD DE MÉXICO
 
 ###### Artículo 22.
 
@@ -294,9 +299,7 @@ XXV. Promover la participación de las mujeres en el deporte y la actividad fís
 
 XXVI. Todas las demás que deriven del Sistema y Programas Nacionales del Deporte y de la operación y funcionamiento del Sistema; y en particular, las tendientes a dar seguimiento constante y puntual a los nuevos valores deportivos, estimulando su continuidad en la práctica de su deporte o actividad.
 
-C A P Í T U L O C U A R T O
-
-D E L C O N S E J O D E L D E P O R T E
+#### CAPÍTULO CUARTO · DEL CONSEJO DEL DEPORTE
 
 ###### Artículo 24.
 
@@ -364,7 +367,7 @@ El Comité de Arbitraje Deportivo deberá estar integrado por un Representante d
 
 XIII. Expedir sus lineamientos de organización y funcionamiento.
 
-C A P Í T U L O Q U I N T O D E L P R O G R A M A D E L D E P O R T E D E L A C I U D A D D E M É X I C O
+#### CAPÍTULO QUINTO · DEL PROGRAMA DEL DEPORTE DE LA CIUDAD DE MÉXICO
 
 ###### Artículo 27.
 
@@ -432,7 +435,7 @@ XI. Difusión de las culturas, investigaciones y desarrollo del deporte.
 
 El Premio al Mérito Deportivo que se entregará anualmente por la persona titular de la Jefatura de Gobierno de la Ciudad de México o la persona que éste designe, de conformidad con las bases y lineamientos que se expidan para tal efecto por el Consejo del Deporte.
 
-C A P Í T U L O S E X T O D E L A P A R T I C I P A C I Ó N D E L A S A L C A D Í A S É N E L S I S T E M A D E C U L T U R A F Í S I C A Y D E P O R T E D E L A C I U D A D D E M É X I C O
+#### CAPÍTULO SEXTO · DE LA PARTICIPACIÓN DE LAS ALCADÍAS ÉN EL SISTEMA DE CULTURA FÍSICA Y DEPORTE DE LA CIUDAD DE MÉXICO
 
 ###### Artículo 31.
 
@@ -580,9 +583,7 @@ Desaparecidas las causas que motivaron la pérdida de la condición de deportist
 
 La pérdida de la condición de deportista de alto rendimiento implicará también la de sus beneficios.
 
-C A P Í T U L O O C T A V O
-
-D E L A P A R T I C I P A C I Ó N D E L O S S E C T O R E S P Ú B L I C O , P R I V A D O Y S O C I A L .
+#### CAPÍTULO OCTAVO · DE LA PARTICIPACIÓN DE LOS SECTORES PÚBLICO, PRIVADO Y SOCIAL.
 
 ###### Artículo 48.
 
@@ -606,9 +607,7 @@ El Instituto del Deporte promoverá ante las diversas instancias del Gobierno, e
 
 Para ello, el Instituto promoverá entre la administración pública local y los sectores social y privado, convenios de colaboración que permitan la adecuación, equipamiento y uso de dichos espacios públicos con la finalidad de propiciar su rescate e incentivar el desarrollo de la cultura física de la comunidad.
 
-C A P Í T U L O N O V E N O
-
-D E L F O N D O D E A P O Y O P A R A D E P O R T I S T A S D E A L T O R E N D I M I E N T O
+#### CAPÍTULO NOVENO · DEL FONDO DE APOYO PARA DEPORTISTAS DE ALTO RENDIMIENTO
 
 ###### Artículo 50.
 
@@ -620,7 +619,7 @@ Dicho fondo tendrá como finalidad captar recursos financieros y materiales para
 
 El Titular del Instituto deberá enviar trimestralmente a la Comisión de Deporte del Congreso de la Ciudad de México, un informe detallado del estado financiero que guarda el Fondo de Apoyo para Deportistas de Alto Rendimiento.
 
-C A P Í T U L O D É C I M O D E L S E R V I C I O S O C I A L
+#### CAPÍTULO DÉCIMO · DEL SERVICIO SOCIAL
 
 ###### Artículo 52.
 
@@ -634,7 +633,7 @@ Para dar cabal cumplimiento a dicha función se establecerán mecanismos de coor
 
 El servicio social en materia del deporte se llevará a cabo prioritariamente en áreas de menor desarrollo económico y social, contando para ello con un incentivo mensual en dinero o en especie para la manutención y transportación del prestador del servicio.
 
-C A P Í T U L O U N D É C I M O D E L A C U L T U R A D E L D E P O R T E
+#### CAPÍTULO UNDÉCIMO · DE LA CULTURA DEL DEPORTE
 
 ###### Artículo 55.
 
@@ -652,9 +651,7 @@ Se promoverán programas de fomento deportivo y recreativo, para la participaci�
 
 La cultura del deporte en la Ciudad de México se asociará a la participación social, a la libre y respetuosa manifestación de las ideas y a la conveniencia del compromiso colectivo.
 
-C A P Í T U L O D U O D É C I M O
-
-D E L A S S A N C I O N E S A D M I N I S T R A T I V A S Y R E C U R S O S E N E L D E P O R T E
+#### CAPÍTULO DUODÉCIMO · DE LAS SANCIONES ADMINISTRATIVAS Y RECURSOS EN EL DEPORTE
 
 ###### Artículo 58.
 
@@ -692,7 +689,7 @@ En caso de diferencias entre los deportistas o, entre éstos y las autoridades e
 
 En caso de que los Deportistas no deseen promover o sujetarse al arbitraje, podrán promover los recursos o juicios establecidos en la Ley de Procedimiento Administrativo de la Ciudad de México, con los efectos correspondientes.
 
-C A P Í T U L O D E C I M O T E R C E R O D E L A S I N S T A L A C I O N E S D E P O R T I V A S , R E S P O N S A B I L I D A D E S Y C L A U S U R A
+#### CAPÍTULO DECIMOTERCERO · DE LAS INSTALACIONES DEPORTIVAS, RESPONSABILIDADES Y CLAUSURA
 
 ###### Artículo 62.
 
@@ -736,9 +733,7 @@ Debiendo realizarse verificaciones anuales o con anterioridad a petición de los
 
 Se procederá en las nuevas construcciones de instalaciones deportivas y en la rehabilitación de los actuales espacios, al acondicionamiento arquitectónico, de acceso y servicios, para la realización del deporte adaptado.
 
-C A P Í T U L O D E C I M O C U A R T O
-
-D E L A N T I D O P A J E , P R E V E N C I Ó N D E U S O D E S U S T A N C I A S P R O H I B I D A S Y S A N C I O N E S
+#### CAPÍTULO DECIMOCUARTO · DEL ANTIDOPAJE, PREVENCIÓN DE USO DE SUSTANCIAS PROHIBIDAS Y SANCIONES
 
 ###### Artículo 71.
 
@@ -766,7 +761,7 @@ III. Practicar directamente u ordenar la aplicación de los exámenes para deter
 
 \- Los deportistas a quienes se les haya comprobado que incurrieron en dopaje en competencias deportivas organizadas por el Gobierno de la Ciudad de México, así como los instructores, entrenadores y médicos integrantes del Sistema de Cultura Física y Deporte de la Ciudad de México que hayan inducido o administrado las sustancias o métodos prohibidos que dieron lugar a la determinación del dopaje, serán sancionados de conformidad con esta Ley.
 
-C A P Í T U L O D E C I M O Q U I N T O P R O T E C C I Ó N A L A S A L U D D E L O S D E P O R T I S T A S
+#### CAPÍTULO DECIMOQUINTO · PROTECCIÓN A LA SALUD DE LOS DEPORTISTAS
 
 ###### Artículo 76.
 
@@ -784,7 +779,7 @@ En el caso de existir contingencia ambiental declarada por las autoridades compe
 
 Las instalaciones deportivas integrantes del Sistema de Cultura Física y Deporte de la Ciudad de México deberán ofrecer un servicio de atención médica deportiva profesional, tanto para los usuarios como para aquellos deportistas que entrenen en sus instalaciones. Este servicio deberá estar disponible de manera permanente en todos los horarios mientras se realicen en dichas instalaciones actividades deportivas.
 
-C A P Í T U L O D E C I M O S E X T O D E L A S L I G A S D E P O R T I V A S
+#### CAPÍTULO DECIMOSEXTO · DE LAS LIGAS DEPORTIVAS
 
 ###### Artículo 80.
 
@@ -822,7 +817,7 @@ Las ligas deportivas deberán responsabilizarse del uso de las instalaciones dur
 
 La administración de las instalaciones deportivas será responsable de que las ligas deportivas que utilicen las instalaciones y los servicios que ofrece el deportivo lo hagan de acuerdo a las disposiciones de esta ley y acorde con la cultura deportiva.
 
-C A P Í T U L O D E C I M O S É P T I M O D E L D E P O R T E A D A P T A D O
+#### CAPÍTULO DECIMOSÉPTIMO · DEL DEPORTE ADAPTADO
 
 ###### Artículo 87.
 
@@ -866,25 +861,25 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veintisiete días
 
 En cumplimiento de lo dispuesto por el artículo 122, Apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II del Estatuto de Gobierno del Distrito Federal, y para su debida publicación y observancia expido el presente Decreto Promulgatorio, en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los doce días del mes de diciembre de dos mil siete.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ÁNGEL ÁVILA PÉREZ.- FIRMA.- EL SECRETARIO DE EDUCACIÓN, AXEL DIDRIKSSON TAKAYANAGÜI.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN AL ARTÍCULO 25 DE LA LEY DE EDUCACIÓN FÍSICA Y DEPORTE DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 3 DE FEBRERO DE 2011.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN AL ARTÍCULO 25 DE LA LEY DE EDUCACIÓN FÍSICA Y DEPORTE DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 3 DE FEBRERO DE 2011.**
 
 PRIMERO. Publíquese en la Gaceta Oficial del Distrito Federal y para su mayor conocimiento en el Diario Oficial de la Federación.
 
 SEGUNDO. La presente reforma entrará en vigor al día siguiente de su publicación.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 31 DE LA LEY DE EDUCACIÓN FÍSICA Y DEPORTE DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 2 DE NOVIEMBRE DE 2012.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 31 DE LA LEY DE EDUCACIÓN FÍSICA Y DEPORTE DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 2 DE NOVIEMBRE DE 2012.**
 
 PRIMERO.- El presente Decreto, entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
 SEGUNDO.- Publíquese en la Gaceta Oficial del Distrito Federal y en el Diario Oficial de la Federación, para su mayor difusión.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE EDUCACIÓN FÍSICA Y DEPORTE DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 8 DE AGOSTO DE 2013.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE EDUCACIÓN FÍSICA Y DEPORTE DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 8 DE AGOSTO DE 2013.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal, y en el Diario Oficial de la Federación para su mayor difusión.
 
 SEGUNDO.- Las presentes reformas y adiciones entrarán en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADOS EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADOS EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal.
 
@@ -896,7 +891,7 @@ CUARTO.- Las referencias que se hagan del salario mínimo en las normas locales 
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ \_\_\_\_\_\_
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LA FRACCIÓN IV DEL ARTÍCULO 31 Y SE MODIFICA Y ADICIONA UN PÁRRAFO AL ARTÍCULO 63 DE LA LEY DE EDUCACIÓN FÍSICA Y DEL DEPORTE DEL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 09 DE DICIEMBRE DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LA FRACCIÓN IV DEL ARTÍCULO 31 Y SE MODIFICA Y ADICIONA UN PÁRRAFO AL ARTÍCULO 63 DE LA LEY DE EDUCACIÓN FÍSICA Y DEL DEPORTE DEL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 09 DE DICIEMBRE DE 2019.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial de la Ciudad de México.
 
@@ -908,7 +903,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los tres días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3, fracciones XVII y XVIII, 7 párrafo primero, 10 fracción 11, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veinticinco días del mes de septiembre del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN I, DEL ARTÍCULO 31 DE LA LEY DE EDUCACIÓN FÍSICA Y DEPORTE DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 02 DE MARZO DE 2021.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN I, DEL ARTÍCULO 31 DE LA LEY DE EDUCACIÓN FÍSICA Y DEPORTE DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 02 DE MARZO DE 2021.**
 
 PRIMERO: Remítase el presente decreto a la persona Titular de la Jefatura de Gobierno de la Ciudad de México para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -920,7 +915,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los once días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, al primer día del mes de marzo del año dos mil veintiuno.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.-FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 6; 22; LA DENOMINACIÓN DEL
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 6; 22; LA DENOMINACIÓN DEL**
 
 CAPITULO TERCERO; LAS FRACCIONES I Y II DEL ARTÍCULO 22 BIS; SE ADICIONAN DOS FRACCIONES Y SE REFORMAN LAS FRACCIONES II, VI, VII, X, XI, XII, XVII, XIX, XXII, XXIII Y XXIV, QUE PASA A SER LA XXVI DEL ARTÍCULO 23, DE LA LEY DE EDUCACIÓN FÍSICA Y DEPORTE DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL EL DÍA 02 DE MARZO DE 2021.
 
@@ -934,7 +929,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los once días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, al primer día del mes de marzo del año dos mil veintiuno.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUIZ GUTIÉRREZ.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA EL TÍTULO DE LA LEY, EL ARTÍCULO 1, LAS FRACCIONES III, IV, V, VI, VII, VIII Y IX DEL ARTÍCULO 2; EL ARTÍCULO 7, EL TÍTULO DEL CAPÍTULO SEGUNDO, EL ARTÍCULO 8, EL ARTÍCULO 9, PÁRRAFO SEGUNDO DEL ARTÍCULO 10, EL ARTÍCULO 11; LA FRACCIÓN VII DEL INCISO B Y EL INCISO F DEL ARTÍCULO 12; PÁRRAFOS PRIMERO Y SEGUNDO DEL ARTÍCULO 13, EL ARTÍCULO 14, EL ARTÍCULO 15, FRACCIONES VIII Y IX DEL ARTÍCULO 16; FRACCIONES II Y IV DEL ARTÍCULO 17, ARTÍCULO 18, ARTÍCULO 19, PÁRRAFO PRIMERO DEL ARTÍCULO 20; FRACCIONES V, IX Y XVIII DEL ARTÍCULO 23, ARTÍCULO 24; FRACCIONES I, II, III, VII, IX, X Y PÁRRAFOS SEGUNDO Y CUARTO DEL ARTÍCULO 25; FRACCIONES I, II, IX, XI Y PÁRRAFO PRIMERO DE LA FRACCIÓN XII DEL ARTÍCULO 26, TÍTULO DEL
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA EL TÍTULO DE LA LEY, EL ARTÍCULO 1, LAS FRACCIONES III, IV, V, VI, VII, VIII Y IX DEL ARTÍCULO 2; EL ARTÍCULO 7, EL TÍTULO DEL CAPÍTULO SEGUNDO, EL ARTÍCULO 8, EL ARTÍCULO 9, PÁRRAFO SEGUNDO DEL ARTÍCULO 10, EL ARTÍCULO 11; LA FRACCIÓN VII DEL INCISO B Y EL INCISO F DEL ARTÍCULO 12; PÁRRAFOS PRIMERO Y SEGUNDO DEL ARTÍCULO 13, EL ARTÍCULO 14, EL ARTÍCULO 15, FRACCIONES VIII Y IX DEL ARTÍCULO 16; FRACCIONES II Y IV DEL ARTÍCULO 17, ARTÍCULO 18, ARTÍCULO 19, PÁRRAFO PRIMERO DEL ARTÍCULO 20; FRACCIONES V, IX Y XVIII DEL ARTÍCULO 23, ARTÍCULO 24; FRACCIONES I, II, III, VII, IX, X Y PÁRRAFOS SEGUNDO Y CUARTO DEL ARTÍCULO 25; FRACCIONES I, II, IX, XI Y PÁRRAFO PRIMERO DE LA FRACCIÓN XII DEL ARTÍCULO 26, TÍTULO DEL**
 
 CAPÍTULO QUINTO, EL PÁRRAFO PRIMERO Y FRACCIÓN II DEL ARTÍCULO 28, EL PÁRRAFO PRIMERO Y LA FRACCIÓN VIII DEL ARTÍCULO 29, EL ARTÍCULO 30, EL PÁRRAFO PRIMERO Y LAS FRACCIONES II Y V DEL ARTÍCULO 32; INCISOS A Y B DEL ARTÍCULO 34, ARTÍCULO 37, PÁRRAFO PRIMERO DEL ARTÍCULO 39, PÁRRAFO PRIMERO DEL ARTÍCULO 40; INCISO C DEL ARTÍCULO 41; PÁRRAFO PRIMERO Y FRACCIÓN I DEL ARTÍCULO 48, PÁRRAFO PRIMERO DEL ARTÍCULO 50, ARTÍCULO 51, ARTÍCULO 52; PÁRRAFO PRIMERO DEL ARTÍCULO 56, EL ARTÍCULO 57, EL ARTÍCULO 58; EL PÁRRAFO PRIMERO Y FRACCIONES III, V, VII Y X DEL ARTÍCULO 59, ARTÍCULO 61, ARTÍCULO 68; ARTÍCULO 69, PÁRRAFO PRIMERO DEL ARTÍCULO 70, ARTÍCULO 73; PÁRRAFO PRIMERO DEL ARTÍCULO 74, ARTÍCULO 75, ARTÍCULO 76, ARTÍCULO 77, ARTÍCULO 78, ARTÍCULO 79, ARTÍCULO 80, ARTÍCULO 82, ARTÍCULO 83, ARTÍCULO 88, ARTÍCULO 91, ARTÍCULO 92 Y EL ARTÍCULO 93; SE ADICIONA UNA FRACCIÓN IX BIS AL ARTÍCULO 23, UN PÁRRAFO TERCERO AL ARTÍCULO 56; TODOS DE LA LEY DE EDUCACIÓN FÍSICA Y DEPORTE DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 03 DE DICIEMBRE DE 2021.
 
@@ -946,7 +941,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los treinta días de
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los dos días del mes de diciembre del año dos mil veintiuno.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, DRA. ROSAURA RUIZ GUTIÉRREZ.- SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, CARLOS ALBERTO ULLOA PEREZ .- FIRMA
 
-TRANSITORIOS DEL SE REFORMAN LOS ARTÍCULOS 3, PÁRRAFO PRIMERO; 17, FRACCIONES V Y IX; 23, FRACCIONES XVIII Y XXIV; 25, SEGUNDO PÁRRAFO; 49 BIS, PÁRRAFO PRIMERO Y 64; Y SE ADICIONA LA FRACCIÓN XXIV BIS AL ARTÍCULO 23, TODOS DE LA LEY DE EDUCACIÓN FÍSICA Y DEPORTE DE LA CIUDAD DE MÉXICO; Y SE MODIFICA LA FRACCIÓN XIV Y SE ADICIONA LA FRACCIÓN XV AL ARTÍCULO 71 DE LA LEY ORGÁNICA DE ALCALDÍAS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL EL 13 DE ABRIL DE 2022.
+**TRANSITORIOS DEL SE REFORMAN LOS ARTÍCULOS 3, PÁRRAFO PRIMERO; 17, FRACCIONES V Y IX; 23, FRACCIONES XVIII Y XXIV; 25, SEGUNDO PÁRRAFO; 49 BIS, PÁRRAFO PRIMERO Y 64; Y SE ADICIONA LA FRACCIÓN XXIV BIS AL ARTÍCULO 23, TODOS DE LA LEY DE EDUCACIÓN FÍSICA Y DEPORTE DE LA CIUDAD DE MÉXICO; Y SE MODIFICA LA FRACCIÓN XIV Y SE ADICIONA LA FRACCIÓN XV AL ARTÍCULO 71 DE LA LEY ORGÁNICA DE ALCALDÍAS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL EL 13 DE ABRIL DE 2022.**
 
 PRIMERO. – Remítase el presente Decreto a la persona Titular de la Jefatura de Gobierno de la Ciudad de México para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -958,7 +953,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los quince días del
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los doce días del mes de abril del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUIZ GUTIÉRREZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICAN LOS ARTÍCULOS 2 FRACCIÓN X; 8; 23, FRACCIÓN III; 31 FRACCIONES VIII Y X; Y SE MODIFICA UNA FRACCIÓN IX TER AL ARTÍCULO 23, TODOS DE LA LEY DE EDUCACIÓN FÍSICA Y DEPORTE DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 15 DE MAYO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICAN LOS ARTÍCULOS 2 FRACCIÓN X; 8; 23, FRACCIÓN III; 31 FRACCIONES VIII Y X; Y SE MODIFICA UNA FRACCIÓN IX TER AL ARTÍCULO 23, TODOS DE LA LEY DE EDUCACIÓN FÍSICA Y DEPORTE DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 15 DE MAYO DE 2023.**
 
 PRIMERO. Remítase a la Jefatura de Gobierno de la Ciudad de México para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -968,7 +963,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintisiete día
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los doce días del mes de mayo del año dos mil veintitrés.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, JESÚS OFELIA ANGULO GUERRERO.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ESPECIFICA LA DENOMINACIÓN DE LA LEY Y SE MODIFICA LA FRACCIÓN XXI DEL ARTÍCULO 23 DE LA LEY DE EDUCACIÓN FÍSICA Y DEPORTE DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 15 DE MAYO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ESPECIFICA LA DENOMINACIÓN DE LA LEY Y SE MODIFICA LA FRACCIÓN XXI DEL ARTÍCULO 23 DE LA LEY DE EDUCACIÓN FÍSICA Y DEPORTE DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 15 DE MAYO DE 2023.**
 
 PRIMERO. Remítase a la Jefatura de Gobierno de la Ciudad de México para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

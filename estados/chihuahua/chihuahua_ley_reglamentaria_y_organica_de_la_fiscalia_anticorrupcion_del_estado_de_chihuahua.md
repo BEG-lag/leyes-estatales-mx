@@ -3,7 +3,7 @@ title: Ley Reglamentaria y Orgánica de la Fiscalía Anticorrupción del Estado 
 slug: chihuahua_ley_reglamentaria_y_organica_de_la_fiscalia_anticorrupcion_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2020-12-26'
+last_reform: '2024-01-10'
 articles: 100
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1422.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -1538,7 +1538,7 @@ VII. Una Vocalía, que ocupará una o un perito o analista en representación de
 
 VIII. Una Vocalía, que será otorgada a una o un elemento de la Policía Investigadora de la Dirección de Policía de Investigación de la Fiscalía Anticorrupción, con voz y voto.
 
-La Vocalía a que se refiere la fracción III de este artículo será́ designada por la o el Fiscal Anticorrupción; las demás, serán asignadas por quien ocupe la titularidad de la Unidad Administrativa a que pertenezcan. Todas estas personas deberán ser de probada experiencia, reconocida solvencia moral o destacadas en su función.
+La Vocalía a que se refiere la fracción III de este artículo será designada por la o el Fiscal Anticorrupción; las demás, serán asignadas por quien ocupe la titularidad de la Unidad Administrativa a que pertenezcan. Todas estas personas deberán ser de probada experiencia, reconocida solvencia moral o destacadas en su función.
 
 El Reglamento respectivo determinará las bases para la operación y funcionamiento de la Comisión, así como las atribuciones de sus integrantes.
 

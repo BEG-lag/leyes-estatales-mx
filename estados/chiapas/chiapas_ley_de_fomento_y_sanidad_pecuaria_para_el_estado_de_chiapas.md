@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-04-19'
 ---
 
 # Ley de Fomento y Sanidad Pecuaria para el Estado de Chiapas
@@ -254,6 +255,8 @@ V. La Guardia Nacional;
 
 VI. La Fiscalía General de la República;
 
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
+
 VII. La Secretaría de la Defensa Nacional;
 
 VIII. El Consejo Estatal de Seguridad Publica;
@@ -480,6 +483,8 @@ IV. Producir semen y embriones para la venta a costos accesibles;
 
 V. Prestar servicios de diagnóstico de gestación, extensionismo en medicina veterinaria, investigación, demostración y enseñanza zootécnica.
 
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
+
 VI. Contar con los servicios de un Médico Veterinario Zootecnista.
 
 ###### Artículo 21.
@@ -630,6 +635,8 @@ IV. Establecer y ejecutar acciones para la conservación y mejoramiento de la co
 
 V. Promover, en coordinación con las dependencias que correspondan, la realización de actividades relacionadas con el mejoramiento, producción, comercialización de Semovientes, productos y subproductos pecuarios;
 
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
+
 VI. Abstenerse de realizar y denunciar ante la Secretaría, todas aquellas situaciones que representen riesgo para la salud pública, sanidad animal, impacto ambiental y cualquier otro en demerito de la actividad pecuaria del Estado, así como las presuntas violaciones que se susciten de las disposiciones de esta Ley y su Reglamento;
 
 *REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
@@ -699,6 +706,8 @@ IV. Verificar que el aprovechamiento, transformación y transporte de los produc
 V. Coordinar e implementar operativos con apoyo de las corporaciones policíacas, estableciendo revisiones fijas y móviles en el Estado para verificar el cumplimiento de la normatividad en el transporte y movilización de animales, productos y subproductos pecuarios;
 
 VI. Vigilar la actuación de los integrantes de los grupos operativos, estableciendo los mecanismos legales necesarios para prevenir abusos de autoridad, actos de corrupción, descoordinación o desvinculación; así como la atención de eventos aislados que pudieran suscitarse en las actividades propias de los operativos;
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 VII. Las demás que señalen los Lineamientos Operativos de la comisión. (DEROGACIÓN PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023)
 
@@ -787,6 +796,8 @@ VI. Coordinar e implementar, con apoyo de las autoridades auxiliares, operativos
 VII. Integrar el grupo técnico que se encargará de la revisión de proyectos de construcción, equipamiento o remodelación de Centros de Sacrificio solicitados por autoridades municipales y particulares;
 
 VIII. Elaborar y expedir instructivos, manuales en buenas prácticas de higiene y procesos de limpieza, folletos, trípticos y anexos que se consideren necesarios para la regulación del sacrificio animal, así como para la movilización de productos y subproductos; y,
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 IX. Las demás que señalen los Lineamientos Operativos de la comisión.
 
@@ -1124,6 +1135,8 @@ Se entiende por ganado bovino productor de leche, a los semovientes de razas rec
 
 Se entiende por ganado bovino de doble propósito a los semovientes de razas reconocidas por sus cruzas que permiten la producción de carne y leche para su comercialización.
 
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
+
 ###### Artículo 83.
 
 Es obligación de los productores de ganado bovino, estar debidamente registrados ante el PGN, así como también que la totalidad de los semovientes que integren su hato ganadero cuenten con Identificador Oficial.
@@ -1199,6 +1212,8 @@ Se Deroga.
 ###### Artículo 94.
 
 Se entiende por avicultura a la práctica de cuidar y criar aves como animales domésticos con diferentes fines y la cultura que existe alrededor de esta actividad de crianza, centrándose no solamente en la crianza de aves, sino también a la producción de carne y huevo.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 ###### Artículo 95.
 
@@ -1294,6 +1309,8 @@ La inspección de los apiarios, colmenas, productos, subproductos, instalaciones
 
 La persona que movilice sus colmenas, según las épocas de cosecha, deberá cumplir con los requisitos establecidos en el reglamento de la presente ley.
 
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
+
 ###### Artículo 117.
 
 Todo embarque de miel, productos o subproductos, se realizará conforme a lo establecido en el Reglamento que al efecto se expida.
@@ -1380,6 +1397,8 @@ Para el control sanitario y movilización de Ovinos y Caprinos, productos y subp
 
 #### CAPÍTULO I · DE LA SANIDAD PECUARIA
 
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
+
 ###### Artículo 134.
 
 Se declara de interés público el diagnóstico, detención, prevención, control y erradicación de las enfermedades y plagas que afecten a las especies domésticas productivas, productos y subproductos, así como el control de la entrada, salida y movilización interna de los mismos en el Estado, sin perjuicio de lo que a este respecto establezcan la Ley Federal de Sanidad Animal y otros ordenamientos legales aplicables.
@@ -1409,6 +1428,8 @@ III. Comprar, vender, trasladar o realizar cualquier operación con animales o s
 La Secretaría, en coordinación con las autoridades auxiliares y de cooperación, promoverá la implementación de sistemas de desnaturalización y procesamiento de despojos de animales, productos y subproductos que representen un riesgo sanitario e implementará acciones para fomentar la sanidad e inocuidad de las especies domesticas productivas, apegándose a lo establecido por las NOM's.
 
 #### CAPÍTULO II · DE LAS CAMPAÑAS Y MEDIDAS ZOOSANITARIAS
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 ###### Artículo 138.
 
@@ -1497,6 +1518,8 @@ Se prohíbe la entrada o salida del Estado, de animales infectados de enfermedad
 ###### Artículo 153.
 
 Serán de observancia obligatoria las medidas que en materia de sanidad animal, establezcan la SADER, la Secretaría y demás autoridades competentes.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 ###### Artículo 154.
 
@@ -1640,6 +1663,8 @@ VIII. Declaración del visitado, si quisiera hacerla; y
 
 IX. Nombre y firma de quienes intervinieron en la diligencia incluyendo los de quien la hubiere llevado a cabo. Si se negaren a firmar el visitado o su representante legal, ello no afectará la validez del acta, debiendo el verificador asentar la razón relativa.
 
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
+
 ###### Artículo 171.
 
 Los visitados podrán formular observaciones en el acto de la diligencia y ofrecer pruebas en relación a los hechos contenidos en ella, o bien, presentarlas por escrito, para su defensa dentro del término de cinco días hábiles siguientes a la fecha en que se realizó la visita de verificación.
@@ -1675,6 +1700,8 @@ Los laboratorios públicos y privados deberán obtener de la Federación a trav�
 ###### Artículo 178.
 
 Las funciones y condiciones mínimas de bioseguridad de los laboratorios de diagnóstico clínico veterinario, se desarrollarán en los términos establecidos en el Reglamento de esta Ley.
+
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
 
 ###### Artículo 179.
 
@@ -1715,6 +1742,8 @@ Además del supuesto anterior, la Secretaría otorgará Guías de Tránsito a lo
 ###### Artículo 182.
 
 Para la expedición de las Guías de Tránsito, las Uniones Ganaderas y/o Asociaciones Ganaderas, deberán capturar la información relacionada al suministro de las Guías de Tránsito de manera correcta en el Sistema Informático para el control de los mismos, dentro de su demarcación territorial.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 ###### Artículo 183.
 
@@ -1920,6 +1949,8 @@ Cada propietario de ganado, podrá tener un fierro, marca, señal o tatuaje, aun
 
 La periodicidad con la que debe revalidarse el registro de fierro, marcas y señales, será al inicio de cada administración municipal, de conformidad con lo establecido en el Reglamento de la presente Ley.
 
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
+
 ###### Artículo 221.
 
 Los Ayuntamientos expedirán la constancia de registro de fierro marcador, el título de fierro y la credencial del registro respectivo, mediante el sistema de registro de fierro que determine la Secretaría, remitiendo las copias de los documentos a la Secretaría en la forma que establezca el Reglamento.
@@ -2008,6 +2039,8 @@ Cada centro de sacrificio privado, concesionado o municipal en el ámbito de su 
 
 La autoridad municipal, representante legal o concesionario del Centro de Sacrificio, deberá contratar los servicios de un Médico Veterinario Zootecnista, acreditado por la Secretaría, quien será el responsable de vigilar el cumplimiento de las disposiciones previstas en la presente Ley y su Reglamento, haciéndose acreedores a las sanciones que los mismos ordenamientos jurídicos establecen para el caso de su incumplimiento.
 
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
+
 ###### Artículo 235.
 
 Para la movilización de Animales con destino al sacrificio, se deberá entregar la Guía de Tránsito y demás documentos que exige la presente Ley al administrador del Centro de Sacrificio, esta documentación deberá permanecer en el Centro de Sacrificio a la disposición de las autoridades competentes, auxiliares y de cooperación. De no cumplir con lo establecido en este artículo se hará acreedor a las sanciones que la presente Ley, el Reglamento y demás disposiciones legales establezcan.
@@ -2085,6 +2118,8 @@ Toda persona que infrinja las disposiciones contenidas en esta Ley y su Reglamen
 ###### Artículo 247.
 
 La Secretaría a través de la Unidad de Apoyo Jurídico, podrá sancionar a los particulares por las infracciones cometidas, debiendo observar que el acto u omisión se encuentre dentro de los supuestos establecidos en la ley o su reglamento, fundando y motivando su resolución, tomando en cuenta la gravedad de la infracción, las circunstancias del caso o reincidencia del infractor, entendiéndose por reincidente al infractor que haya sido sancionado anteriormente, por el mismo hecho u omisión que prevé la presente Ley o su Reglamento.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 ###### Artículo 248.
 
@@ -2240,7 +2275,11 @@ XXXI. A las uniones ganaderas regionales o estatales que otorguen guías de trá
 
 XXXII. A las organizaciones ganaderas que intercambien o se otorguen guías de tránsito y pertenezcan a diferentes uniones ganaderas regionales o estatales.
 
+*REFORMA MEDIANTE DECRETO 204, PUBLICADA EN EL P.O. NO 304, 3ª.SECCIÓN DE FECHA 05 JULIO 2017).*
+
 XXXIII. Los Centros de Sacrificio que no proporcionen oportunamente la información requerida a través del Sistema que establezca la Secretaría.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 XXXIV. Al productor pecuario que viole una cuarentena precautoria o definitiva y movilice o comercialice bovinos a otras UPP, PSG y/o PG;
 
@@ -2429,6 +2468,8 @@ Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorabl
 De conformidad con la fracción I, del artículo 59 de la Constitución Política Local y para su observancia, promulgo el presente decreto en la Residencia del Poder Ejecutivo del Estado, en la ciudad de Tuxtla Gutiérrez, Chiapas a los cuatro días del mes de Julio del año dos mil diecisiete.
 
 Manuel Velasco Coello, Gobernador del Estado.- Juan Carlos Gómez Aranda, Secretario General de Gobierno.- Rubricas.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NÚM.278, DE FECHA 19 DE ABRIL DE 2023*
 
 **Transitorios**
 

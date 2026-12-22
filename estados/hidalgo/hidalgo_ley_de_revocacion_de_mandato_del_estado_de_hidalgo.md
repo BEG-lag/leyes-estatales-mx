@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-08-22'
 ---
 
 # Ley de Revocación de Mandato del Estado de Hidalgo
@@ -522,7 +523,7 @@ Corresponde al Instituto vigilar y, en su caso, sancionar las infracciones a la 
 
 Corresponde a las autoridades competentes conocer y sancionar cualquier otra conducta que infrinja la presente Ley, en términos de las disposiciones aplicables.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado de Hidalgo.
 

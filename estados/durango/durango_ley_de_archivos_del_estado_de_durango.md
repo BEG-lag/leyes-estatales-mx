@@ -3,13 +3,14 @@ title: Ley de Archivos del Estado de Durango
 slug: durango_ley_de_archivos_del_estado_de_durango
 kind: ley
 jurisdiction: Durango
-last_reform: '2024-04-07'
+last_reform: '2024-04-14'
 articles: 121
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20ARCHIVOS%20(N).docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2024-04-07'
 ---
 
 # Ley de Archivos del Estado de Durango
@@ -1453,7 +1454,5 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 DIP. ROSA MARÍA TRIANA MARTÍNEZ PRESIDENTA. DIP. MARISOL CARRILLO QUIROGA SECRETARIA. DIP. VERÓNICA PÉREZ HERRERA SECRETARIA.
 
 DECRETO 559, LXIX LEGISLATURA, PERIODICO OFICIAL No. 28 BIS DE FECHA 07 DE ABRIL DE 2024.
-
-\------------------------------------------------------------------------------------------------------------------------
 
 *FE DE ERRATAS AL CONTENIDO DEL ARTÍCULO 91 CORRESPONDIENTE AL DECRETO 559, LXIX LEGISLATURA, PERIODICO OFICIAL No. 30 BIS DE FECHA 14 DE ABRIL DE 2024.*

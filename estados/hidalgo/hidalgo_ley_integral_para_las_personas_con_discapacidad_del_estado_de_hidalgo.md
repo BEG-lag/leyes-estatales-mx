@@ -4,15 +4,13 @@ slug: hidalgo_ley_integral_para_las_personas_con_discapacidad_del_estado_de_hida
 kind: ley
 jurisdiction: Hidalgo
 last_reform: '2026-10-22'
-articles: 105
+articles: 106
 source: https://www.congreso-hidalgo.gob.mx/biblioteca_legislativa/leyes_cintillo/Ley%20Integral%20para%20las%20Personas%20con%20Discapacidad%20del%20Estado.doc
 publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2026-10-22'
 ---
 
 # Ley Integral para las Personas con Discapacidad del Estado de Hidalgo
@@ -395,7 +393,9 @@ V.- Coadyuvar en el financiamiento de prótesis, órtesis u otras ayudas funcion
 
 #### CAPÍTULO VII · DE LA EDUCACIÓN Y TRABAJO
 
-Atículo 36.- Toda persona con discapacidad tiene derecho a asistir a una institución o centro educativo para obtener educación, instrucción, capacitación o formación; siendo obligación del Estado garantizar una política de fomento de la educación y del proceso educativo, adecuado para las personas con discapacidad en los niveles de enseñanza básica, media y superior.
+###### Artículo 36.
+
+Toda persona con discapacidad tiene derecho a asistir a una institución o centro educativo para obtener educación, instrucción, capacitación o formación; siendo obligación del Estado garantizar una política de fomento de la educación y del proceso educativo, adecuado para las personas con discapacidad en los niveles de enseñanza básica, media y superior.
 
 ###### Artículo 37.
 
@@ -1122,8 +1122,6 @@ Tercero. El Ejecutivo Estatal expedirá los reglamentos y normatividad administr
 P.O. 14 DE MAYO DE 2018.
 
 ALCANCE.
-
-.
 
 ÚNICO. El presente Decreto entrará en vigor al siguiente día de su publicación en el Periódico Oficial del Estado de Hidalgo.
 

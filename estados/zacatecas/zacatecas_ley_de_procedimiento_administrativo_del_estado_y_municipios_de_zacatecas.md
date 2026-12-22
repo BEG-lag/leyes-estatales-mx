@@ -3,7 +3,7 @@ title: Ley de Procedimiento Administrativo del Estado y Municipios de Zacatecas
 slug: zacatecas_ley_de_procedimiento_administrativo_del_estado_y_municipios_de_zacatecas
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2011-01-03'
+last_reform: '2009-09-23'
 articles: 146
 source: https://www.congresozac.gob.mx/65/ley&cual=148&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

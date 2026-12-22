@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-08-05'
 ---
 
 # Ley para la Prevención y Gestión Integral de los Residuos Sólidos Urbanos y de Manejo Especial para el Estado de Puebla
@@ -154,6 +155,8 @@ XXXVI.- Sitio Contaminado: Lugar, espacio, suelo, cuerpo de agua, instalación o
 
 *Fracción reformada el 14/ago/2009 y el 27/feb/2012.*
 
+*Fracción reformada el 14/ago/2009 y el 27/feb/2012.*
+
 *Fracción reformada el 14/ago/2009, el 27/feb/2012, el 4/ago/2014, el 12/jul/2019 y el 5/ago/2024.*
 
 con materiales o residuos que, por sus cantidades y características, pueden representar un riesgo para la salud pública, a los organismos vivos y el aprovechamiento de los bienes o propiedades de las personas;
@@ -175,6 +178,8 @@ II. Sujetar las actividades relacionadas con la generación y manejo integral de
 III. Prevenir y minimizar la generación de residuos, en su liberación al ambiente, la transferencia de un medio a otro, y su manejo integral para evitar riesgos a la salud pública y daños a los ecosistemas;
 
 IV. Prever que los responsables del manejo integral de los residuos sólidos urbanos y de manejo especial, asuman los costos derivados de la reparación de los daños y lleven a cabo las acciones para tal fin;
+
+*Fracción reformada el 14/ago/2009 y el 27/feb/2012.*
 
 *Fracción adicionada el 14/ago/2009 y el 27/feb/2012.*
 
@@ -302,6 +307,10 @@ I. Formular por sí o con el apoyo de los representantes de los distintos sector
 
 *Fracción reformada el 5/ago/2024.*
 
+*Fracción reformada el 27/feb/2012.*
+
+*Fracción reformada el 27/feb/2012.*
+
 *Fracción adicionada el 27/feb/2012.*
 
 *Fracción adicionada el 27/feb/2012.*
@@ -325,6 +334,8 @@ VIII. Proporcionar a la Secretaría datos e indicadores relativos a la generaci�
 IX. Verificar el cumplimiento de las disposiciones de esta Ley, Normas Oficiales Mexicanas y demás ordenamientos jurídicos en materia de residuos sólidos urbanos e imponer las sanciones y medidas de seguridad que resulten aplicables en el ámbito de su competencia;
 
 X. Proponer la suscripción de convenios, en términos de la legislación aplicable, con las Autoridades competentes para participar en el control tanto de los residuos peligrosos como los de manejo especial, que se generen dentro su jurisdicción, así como imponer las sanciones que procedan de acuerdo con la normatividad aplicable y lo que establezcan dichos convenios;
+
+*Fracción reformada el 27/feb/2012.*
 
 *Fracción reformada el 28/mar/2012.*
 
@@ -395,6 +406,8 @@ II. Dar a conocer la relación existente entre las características físicas, qu
 III. Informar, con base en los indicadores proporcionados por los generadores y una vez validados éstos por parte de la Secretaría, sobre las características inherentes a los residuos, que permitan anticipar su comportamiento en el ambiente;
 
 IV. Identificar las fuentes generadoras, los diferentes tipos de residuos sólidos urbanos y de manejo especial, los distintos materiales que constituyen dichos residuos y los aspectos relacionados con los mercados de los materiales reciclables o reciclados, entre otros, para
+
+*Fracción reformada el 27/feb/2012.*
 
 *Fracción adicionada el 27/feb/2012.*
 
@@ -956,6 +969,8 @@ Las Autoridades competentes revocarán las autorizaciones otorgadas cuando las e
 
 *Fracción reformada el 27/feb/2012.*
 
+*Fracción reformada el 27/feb/2012.*
+
 *Fracción adicionada el 27/feb/2012.*
 
 *Fracción adicionada el 27/feb/2012.*
@@ -1416,7 +1431,7 @@ El término para demandar la responsabilidad civil del ambiente natural, será d
 
 ## TRANSITORIOS
 
-(Del Decreto que expide la Ley para la Prevención y Gestión Integral de los Residuos Sólidos Urbanos y de Manejo Especial para el Estado de Puebla, publicado en el Periódico Oficial del Estado, el lunes 11 de diciembre de 2006, Número 4, Tercera Sección, Tomo CCCLXXX). ARTÍCULO PRIMERO. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del Decreto que expide la Ley para la Prevención y Gestión Integral de los Residuos Sólidos Urbanos y de Manejo Especial para el Estado de Puebla, publicado en el Periódico Oficial del Estado, el lunes 11 de diciembre de 2006, Número 4, Tercera Sección, Tomo CCCLXXX). ARTÍCULO PRIMERO. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 ARTÍCULO SEGUNDO. Se derogan todas las disposiciones legales y reglamentarias que se opongan a la presente Ley.
 
@@ -1432,7 +1447,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por virtud del cual se reforman y adicionan diversas disposiciones de la Ley para la Prevención y Gestión Integral de los Residuos Sólidos Urbanos y de Manejo Especial para el Estado de Puebla, publicado en el Periódico Oficial del Estado, el viernes 14 de agosto de 2009, Número 6, Cuarta Sección, Tomo CDXII).
+**(Del DECRETO del Honorable Congreso del Estado, por virtud del cual se reforman y adicionan diversas disposiciones de la Ley para la Prevención y Gestión Integral de los Residuos Sólidos Urbanos y de Manejo Especial para el Estado de Puebla, publicado en el Periódico Oficial del Estado, el viernes 14 de agosto de 2009, Número 6, Cuarta Sección, Tomo CDXII).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1470,7 +1485,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del Decreto del Honorable Congreso del Estado, por el que reforma diversas disposiciones de la Ley para la Prevención y Gestión Integral de los Residuos Sólidos Urbanos y de Manejo Especial para el Estado de Puebla, publicado en el Periódico Oficial del Estado, el lunes 4 de agosto de 2014, Número 2, Quinta Sección, Tomo CDLXXII).
+**(Del Decreto del Honorable Congreso del Estado, por el que reforma diversas disposiciones de la Ley para la Prevención y Gestión Integral de los Residuos Sólidos Urbanos y de Manejo Especial para el Estado de Puebla, publicado en el Periódico Oficial del Estado, el lunes 4 de agosto de 2014, Número 2, Quinta Sección, Tomo CDLXXII).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1484,7 +1499,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1500,7 +1515,7 @@ C. ENRIQUE ROBLEDO RUBIO. Rúbrica. El Secretario de Competitividad, Trabajo y D
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción XXXIII del artículo 2 y el 40 Bis, y se adicionan el 40 Ter, 40 Quáter, 40 Quinquies, 40 Sexies, 40 Septies, 40 Octies y 40 Nonies, todos de la Ley para la Prevención y Gestión Integral de los Residuos Sólidos Urbanos y de Manejo Especial para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 12 de julio de 2019, Número 10, Séptima Sección, Tomo DXXXI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción XXXIII del artículo 2 y el 40 Bis, y se adicionan el 40 Ter, 40 Quáter, 40 Quinquies, 40 Sexies, 40 Septies, 40 Octies y 40 Nonies, todos de la Ley para la Prevención y Gestión Integral de los Residuos Sólidos Urbanos y de Manejo Especial para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 12 de julio de 2019, Número 10, Séptima Sección, Tomo DXXXI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1524,7 +1539,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción XXXIII del artículo 2, la fracción XX del 9, el párrafo segundo del 33, el párrafo segundo del 56 y el 77, todos de la Ley para la Prevención y Gestión Integral de los Residuos Sólidos Urbanos y de Manejo Especial para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 5 de agosto de 2024, Número 3, Quinta Sección, Tomo DXCII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción XXXIII del artículo 2, la fracción XX del 9, el párrafo segundo del 33, el párrafo segundo del 56 y el 77, todos de la Ley para la Prevención y Gestión Integral de los Residuos Sólidos Urbanos y de Manejo Especial para el Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 5 de agosto de 2024, Número 3, Quinta Sección, Tomo DXCII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

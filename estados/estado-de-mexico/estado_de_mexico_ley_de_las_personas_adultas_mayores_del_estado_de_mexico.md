@@ -6,10 +6,20 @@ jurisdiction: Estado de México
 last_reform: '2026-04-10'
 articles: 70
 source: https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/doc/leyvig138.doc
-publisher: Legislatura del Estado de México
+publisher: LEGISTEL, Periódico Oficial Gaceta del Gobierno (Consejería Jurídica del Gobierno del Estado de México)
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2026-04-10'
+pending_reforms:
+- published: '2026-12-17'
+  gazette: Gaceta del Gobierno del Estado de México
+  decree: '404'
+  in_force: '2026-12-18'
+  articles:
+  - '2'
+  - '5'
+  - '14'
 ---
 
 # Ley de las Personas Adultas Mayores del Estado de México

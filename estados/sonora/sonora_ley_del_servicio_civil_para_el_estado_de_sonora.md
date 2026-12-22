@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-02-26'
 ---
 
 # Ley del Servicio Civil para el Estado de Sonora
@@ -1018,7 +1019,7 @@ Tratándose de demandas interpuestas por trabajadores, si éstas fueren oscuras,
 
 ###### ARTICULO 115.
 
-La contestación de la demanda deberá́ reunir los mismos requisitos que ésta y será́ presentada en un término que no exceda de quince días hábiles contados a partir de la fecha en que aquella fuere notificada. El término se ampliará en dos días hábiles, cuando el demandado resida fuera de la capital del Estado.
+La contestación de la demanda deberá reunir los mismos requisitos que ésta y será presentada en un término que no exceda de quince días hábiles contados a partir de la fecha en que aquella fuere notificada. El término se ampliará en dos días hábiles, cuando el demandado resida fuera de la capital del Estado.
 
 ###### ARTICULO 116.
 
@@ -1170,53 +1171,53 @@ ARTICULO QUINTO.- Las Comisiones del Servicio civil seguirán conociendo de los 
 
 ARTICULO SEXTO.- En tanto se instala y constituye el Tribunal de Conciliación y Arbitraje conocerá de los asuntos previstos por el artículo 112 de la presente ley el Tribunal Unitario de lo Contencioso Administrativo del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 92
+**TRANSITORIOS DEL DECRETO 92**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
 ARTÍCULO SEGUNDO.- El Plan que propone el presente decreto deberá expedirse dentro de un plazo de sesenta días, contados a partir de la entrada en vigor del presente decreto.
 
-TRANSITORIOS DEL DECRETO 40
+**TRANSITORIOS DEL DECRETO 40**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado.
 
 ARTÍCULO SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 
-TRANSITORIOS DEL DECRETO 114
+**TRANSITORIOS DEL DECRETO 114**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Sonora.
 
 ARTÍCULO SEGUNDO.- El Ejecutivo del Estado, en un plazo de 90 días naturales a partir de la entrada en vigor del presente Decreto, realizará las modificaciones pertinentes en las disposiciones reglamentarias de la materia.
 
-TRANSITORIO DEL DECRETO 137
+**TRANSITORIO DEL DECRETO 137**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 8
+**TRANSITORIO DEL DECRETO 8**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 91
+**TRANSITORIO DEL DECRETO 91**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 122
+**TRANSITORIO DEL DECRETO 122**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 208
+**TRANSITORIO DEL DECRETO 208**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 132
+**TRANSITORIO DEL DECRETO 132**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 194
+**TRANSITORIO DEL DECRETO 194**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 77
+**TRANSITORIOS DEL DECRETO 77**
 
 ARTÍCULO PRIMERO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -1224,17 +1225,17 @@ ARTÍCULO SEGUNDO.- Por lo que se refiere al pago de salario del cincuenta por c
 
 ARTÍCULO TERCERO.- De conformidad con lo señalado en el tercer párrafo el artículo 26 del presente Decreto, será requisito indispensable que la mujer trabajadora que decida regresar a laborar tiempo completo dentro de los primeros seis meses de vida de la o el recién nacido, dé aviso previo a la dependencia o institución en la que labora, a fin de que ejerza plenamente los derechos relacionados con la lactancia y amamantamiento dentro de su lugar de trabajo.
 
-TRANSITORIOS DEL DECRETO 171
+**TRANSITORIOS DEL DECRETO 171**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor a partir de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
 ARTÍCULO SEGUNDO.- La presente reforma se aplicará a las demandas que sean presentadas ante el Tribunal de Justicia Administrativa del Estado de Sonora, con posterioridad a la entrada en vigor de esta reforma.
 
-TRANSITORIO DEL DECRETO 179
+**TRANSITORIO DEL DECRETO 179**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 94
+**TRANSITORIO DEL DECRETO 94**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -1282,7 +1283,7 @@ Decreto No. 179, B. O. Edición Especial, de fecha 13 noviembre de 2024, que ref
 
 Decreto No. 94, B. O. No. 17, sección IX, de fecha 26 de febrero de 2026, que se adiciona un artículo 61 Bis.
 
-I N D I C E
+INDICE
 
 LEY DEL SERVICIO CIVIL 1
 
@@ -1394,4 +1395,4 @@ TITULO DÉCIMO 23
 
 DE LA PROCURADURÍA DEL SERVICIO CIVIL 23
 
-T R A N S I T O R I O S 23
+TRANSITORIOS 23

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2015-12-29'
 ---
 
 # Ley de Hacienda del Municipio de Teabo, Yucatán
@@ -605,8 +606,6 @@ II.- Las licencias, permisos o autorizaciones para el funcionamiento de establec
 III.- Las licencias para instalación de anuncios de toda índole, conforme a la reglamentación municipal correspondiente, y
 
 IV.- Los permisos y autorizaciones de tipo provisional señalados en los reglamentos municipales del Municipio de Teabo, Yucatán
-
-.
 
 ###### Artículo 62.
 

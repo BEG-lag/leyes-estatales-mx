@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-04-02'
 ---
 
 # Ley de Desarrollo Constitucional para la Igualdad de Género y Acceso a una Vida Libre de Violencia para las Mujeres
@@ -832,7 +833,7 @@ La protección y asistencia a las mujeres víctimas o en situación de riesgo de
 
 ###### Artículo 52.
 
-Constituyen acciones y omisiones que configuran Violencia Política contra las mujeres en razón de género, en términos de la fracción IX del artículo 49; las que afecten desproporcionadamente o tengan un impacto diferenciado en ellas.
+Constituyen acciones y omisiones que configuran Violencia Política contra las mujeres en razón de género, en términos de la fracción IX del artículo 49; las que afecten desproporcionadamente o tengan un impacto diferenciado en ellas.
 
 Puede manifestarse en cualquiera de los tipos de violencia reconocidos en esta Ley y puede ser perpetrada indistintamente por agentes estatales, por superiores jerárquicos, colegas de trabajo, personas dirigentes de partidos políticos, militantes, simpatizantes, precandidatas, precandidatos, candidatas o candidatos postulados por los partidos políticos o representantes de los mismos; medios de comunicación y sus integrantes, por un particular o por un grupo de personas particulares.
 
@@ -1830,7 +1831,7 @@ Artículo Único. - El presente decreto entrará en vigor el día siguiente al d
 
 El Ejecutivo del Estado dispondrá se publique, circule y se dé el debido cumplimiento al presente Decreto.
 
-Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas a los 21 días del mes de Noviembre del año dos mil Diecinueve.- D. P. C. ROSA ELIZABETH BONILLA HIDALGO.- D. S. C. SILVIA TORREBLANCA ALFARO.- Rúbricas.
+Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas a los 21 días del mes de Noviembre del año dos mil Diecinueve.- D. P. C. ROSA ELIZABETH BONILLA HIDALGO.- D. S. C. SILVIA TORREBLANCA ALFARO.- Rúbricas.
 
 De conformidad con la fracción I del artículo 59 de la Constitución Política Local y para su observancia, promulgo el presente Decreto en la Residencia del Poder Ejecutivo del Estado, en la Ciudad de Tuxtla Gutiérrez, Chiapas; a los 27 días del mes de Noviembre del año dos mil diecinueve.- Rutilio Escandón Cadenas, Gobernador del Estado de Chiapas.- Ismael Brito Mazariegos, Secretario General de Gobierno.- Rúbricas.
 
@@ -1844,7 +1845,7 @@ Artículo Segundo. Se derogan todas las disposiciones que se opongan al presente
 
 El Ejecutivo del Estado dispondrá se publique, circule y dé el debido cumplimiento al presente Decreto.
 
-Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas, a los 26 días del mes de junio del año dos mil veinte. - D. P. C. Rosa Elizabeth Bonilla Hidalgo. - D. S. C. Rosa Netro Rodríguez. – Rúbricas.
+Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas, a los 26 días del mes de junio del año dos mil veinte. - D. P. C. Rosa Elizabeth Bonilla Hidalgo. - D. S. C. Rosa Netro Rodríguez. – Rúbricas.
 
 De conformidad con la fracción I del artículo 59 de la Constitución Política Local y para su observancia, promulgo el presente Decreto en la Residencia del Poder Ejecutivo del Estado, en la Ciudad de Tuxtla Gutiérrez, Chiapas; a los 29 días del mes de junio del año dos mil veinte. - Rutilio Escandón Cadenas, Gobernador del Estado de Chiapas. - Ismael Brito Mazariegos, Secretario General de Gobierno. – Rúbricas
 
@@ -1858,7 +1859,7 @@ Artículo Segundo.- Se derogan todas las disposiciones que se opongan a lo dispu
 
 El Ejecutivo del Estado dispondrá se publique, circule y se le dé el debido cumplimiento al presente Decreto.
 
-Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas a los 18 días del mes de abril del año dos mil veintitrés. D.P. C. SONIA CATALINA ÁLVAREZ.D.S. C. FLOR DE MARÍA ESPONDA TORRES.- RÚBRICAS.
+Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas a los 18 días del mes de abril del año dos mil veintitrés. D.P. C. SONIA CATALINA ÁLVAREZ.D.S. C. FLOR DE MARÍA ESPONDA TORRES.- RÚBRICAS.
 
 De conformidad con la fracción I del artículo 59 de la Constitución Política Local y para su observancia, promulgo el presente Decreto en la Residencia del Poder Ejecutivo del Estado, en la Ciudad de Tuxtla Gutiérrez, Chiapas; a los Veintiséis días del mes de Abril del año dos mil Veintitrés- Rutilio Escandón Cadenas, Gobernador del Estado de Chiapas.- Victoria Cecilia Flores Pérez, Secretaria General de Gobierno.- Rúbricas.
 
@@ -1878,7 +1879,7 @@ Artículo Quinto.- La Secretaría, dentro de los noventa días siguientes a la p
 
 El Ejecutivo del Estado dispondrá que se publique, circule y se dé el debido cumplimiento al presente Decreto.
 
-Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas, a los 06 días del mes de septiembre del año dos mil veintitrés. D. P. C. SONIA CATALINA ÁLVAREZ.- D. S. C. YOLANDA DEL ROSARIO CORREA GONZÁLEZ.- Rúbricas.
+Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas, a los 06 días del mes de septiembre del año dos mil veintitrés. D. P. C. SONIA CATALINA ÁLVAREZ.- D. S. C. YOLANDA DEL ROSARIO CORREA GONZÁLEZ.- Rúbricas.
 
 De conformidad con la fracción I del artículo 59 de la Constitución Política Local y para su observancia, promulgo el presente Decreto en la Residencia del Poder Ejecutivo del Estado, en la Ciudad de Tuxtla Gutiérrez, Chiapas; a los trece días del mes de Septiembre del año dos mil veintitrés.- Rutilio Escandón Cadenas, Gobernador del Estado de Chiapas.- Victoria Cecilia Flores Pérez, Secretaria General de Gobierno.- Rúbricas.
 
@@ -1894,7 +1895,7 @@ Artículo Tercero.- Cualquier erogación que se genere con motivo a la entrada e
 
 El Ejecutivo del Estado dispondrá se publique, circule y se dé el debido cumplimiento al presente Decreto.
 
-Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas a los 28 días del mes de febrero del año dos mil veinticuatro. D.P. C. SONIA CATALINA ÁLVAREZ. D. S. C. MARÍA REYES DIEGO GÓMEZ.
+Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas a los 28 días del mes de febrero del año dos mil veinticuatro. D.P. C. SONIA CATALINA ÁLVAREZ. D. S. C. MARÍA REYES DIEGO GÓMEZ.
 
 *FE DE ERRATAS AL ÙLTIMO PÀRRAFO DEL DECRETO 260, PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO NÚMERO 335, DE FECHA 06 DE MARZO DE 2024*
 
@@ -1902,7 +1903,7 @@ De conformidad con la fracción I del artículo 59 de la Constitución Política
 
 (SE REFORMA Y ADICIONA MEDIANTE P.O. NÚMERO 303 DE FECHA 02 DEABRIL DEL 2025).
 
-**T r a n si t o r i o s**
+**Transitorios**
 
 Artículo Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial.
 

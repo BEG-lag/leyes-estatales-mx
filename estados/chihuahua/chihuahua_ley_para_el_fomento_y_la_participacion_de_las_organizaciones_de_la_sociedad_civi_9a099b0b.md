@@ -3,6 +3,7 @@ title: Ley para el Fomento y la Participación de las Organizaciones de la Socie
 slug: chihuahua_ley_para_el_fomento_y_la_participacion_de_las_organizaciones_de_la_sociedad_civi_9a099b0b
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2026-08-08'
 articles: 32
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1426.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -525,7 +526,7 @@ En la Ciudad de Chihuahua, Palacio de Gobierno del Estado, a los doce días del 
 
 EL GOBERNADOR CONSTITUCIONAL DEL ESTADO. LIC. JAVIER CORRAL JURADO. Rúbrica. EL SECRETARIO GENERAL DE GOBIERNO. MTRO. LUIS FERNANDO MESTA SOULÉ. Rúbrica.
 
-INDICE POR ARTÍCULOS INDICE No. ARTICULOS Capítulo I Disposiciones Generales Del 1 al 4 Capítulo II De las Acciones de Fomento y la Participación de las Organizaciones de la Sociedad Civil, Agrupaciones y Redes Del 5 al 9 Capítulo III Del Registro Estatal de las Organizaciones de la Sociedad Civil, Agrupaciones y Redes Del 10 al 14 Capítulo IV De los Derechos y Obligaciones de las Organizaciones de la Sociedad Civil, Agrupaciones y Redes 15 y 16 Capítulo V Del Consejo Estatal para el Fomento y Participación de las Organizaciones de la Sociedad Civil, Agrupaciones y Redes Del 17 al 28 Capítulo VI De las Infracciones, Sanciones y Medios de Impugnación Del 29 al 32 TRANSITORIOS DEL PRIMERO AL CUARTO |
+INDICE POR ARTÍCULOS |
 
 INDICE | No. ARTICULOS
 

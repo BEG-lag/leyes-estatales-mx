@@ -3,7 +3,7 @@ title: Ley para la Inclusión y Desarrollo de las Personas con Discapacidad en e
 slug: chihuahua_ley_para_la_inclusion_y_desarrollo_de_las_personas_con_discapacidad_en_el_estado_07cb77fa
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2021-09-04'
+last_reform: '2026-11-21'
 articles: 68
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1310.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -1054,7 +1054,7 @@ Publicado en el Periódico Oficial del Estado No. 69 del 28 de agosto de 2024
 
 ARTÍCULO ÚNICO.- Se REFORMAN los artículos 7, fracción IX; y 62, fracción II; y se ADICIONAN al artículo 7, fracción IX, los incisos a), b) y c), ambos de la Ley para la Inclusión y Desarrollo de las Personas con Discapacidad en el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1078,7 +1078,7 @@ Publicado en el Periódico No.52 del 01 de julio de 2026
 
 ARTÍCULO ÚNICO.- Se REFORMA el artículo 19, fracción XIII; y se le ADICIONA la fracción XV, de la Ley para la Inclusión y Desarrollo de las Personas con Discapacidad en el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1102,7 +1102,7 @@ ARTÍCULO PRIMERO.- se REFORMAN los artículos 7, fracción IX, inciso c); y 62,
 
 ARTÍCULO SEGUNDO.- Se REFORMA el artículo 13, fracciones X y XI, de la Ley para Prevenir y Eliminar la Discriminación en el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

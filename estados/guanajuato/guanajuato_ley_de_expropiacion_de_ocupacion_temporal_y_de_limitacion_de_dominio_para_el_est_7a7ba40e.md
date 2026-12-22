@@ -3,13 +3,14 @@ title: Ley de Expropiación, de Ocupación Temporal y de Limitación de Dominio 
 slug: guanajuato_ley_de_expropiacion_de_ocupacion_temporal_y_de_limitacion_de_dominio_para_el_est_7a7ba40e
 kind: ley
 jurisdiction: Guanajuato
-last_reform: '2015-12-29'
+last_reform: '2002-06-14'
 articles: 35
 source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/1343/20020614.doc
 publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2002-06-14'
 ---
 
 # Ley de Expropiación, de Ocupación Temporal y de Limitación de Dominio para el Estado de Guanajuato

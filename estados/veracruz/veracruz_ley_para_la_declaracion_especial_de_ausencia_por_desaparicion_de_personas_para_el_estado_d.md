@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-06-30'
 ---
 
 # Ley para la Declaración Especial de Ausencia por Desaparición de Personas para el Estado de Veracruz de Ignacio de la Llave
@@ -374,7 +375,7 @@ Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la
 
 Residencia del Poder Ejecutivo Estatal, a los ocho días del mes de marzo del año dos mil diecinueve.
 
-A t e n t a m e n t e Cuitláhuac García Jiménez Gobernador del Estado Rúbrica.
+Atentamente Cuitláhuac García Jiménez Gobernador del Estado Rúbrica.
 
 folio 272 SECCIÓN DE REGISTRO DE REFORMAS O MODIFICACIONES
 

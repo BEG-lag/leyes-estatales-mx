@@ -3,7 +3,6 @@ title: Ley de Fomento para la Investigación Científica y Desarrollo Tecnológi
 slug: tabasco_ley_de_fomento_para_la_investigacion_cientifica_y_desarrollo_tecnologico_para_el_fc932e4c
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2006-09-12'
 articles: 48
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-de-Fomento-para-la-investigaci%C3%B3n-cient%C3%ADfica-y-desarrollo-tecnol%C3%B3gico-del-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco

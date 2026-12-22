@@ -3,9 +3,10 @@ title: Ley de Responsabilidad Ambiental del Estado de Sonora
 slug: sonora_ley_de_responsabilidad_ambiental_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2021-05-26'
+last_reform: '2021-03-29'
 articles: 52
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/VoBD4PRYnY5tzHRzlXqudxtIYRjJhNY.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: publicado
@@ -511,7 +512,7 @@ A P E N D I C E
 
 LEY 250, B. O. No. 25, sección IV, de fecha 29 de marzo de 2021.
 
-Í N D I C E
+ÍNDICE
 
 LEY DE RESPONSABILIDAD AMBIENTAL DEL ESTADO DE SONORA 6
 
@@ -555,4 +556,4 @@ CAPÍTULO VI 17
 
 MECANISMOS ALTERNATIVOS DE SOLUCIÓN DE CONTROVERSIAS 17
 
-T R A N S I T O R I O S 18
+TRANSITORIOS 18

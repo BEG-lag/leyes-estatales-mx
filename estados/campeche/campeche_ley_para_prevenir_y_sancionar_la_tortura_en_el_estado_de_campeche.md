@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2012-07-20'
 ---
 
 # Ley para Prevenir y Sancionar la Tortura en el Estado de Campeche

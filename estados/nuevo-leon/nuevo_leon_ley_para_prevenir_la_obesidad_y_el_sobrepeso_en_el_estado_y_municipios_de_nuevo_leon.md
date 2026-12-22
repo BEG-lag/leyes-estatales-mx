@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-10-26'
 ---
 
 # Ley para Prevenir la Obesidad y el Sobrepeso en el Estado y Municipios de Nuevo León
@@ -298,7 +299,7 @@ II. Llevar a cabo acciones específicas de orientación alimentaria, promoviendo
 
 *REFORMADA, P.O. 08 DE ENERO DE 2018*
 
-III.- Cumplir con los lineamientos federales y estatales de los programas de salud escolar, así́ como a lo establecido en las Normas Oficiales en materia de salud que sean aplicables, tanto en lo referente a los establecimientos de consumo, como de venta y acceso para los escolares; así́ como en los menús que se ofrezcan a las niñas, niños y adolescentes en las escuelas de tiempo completo;
+III.- Cumplir con los lineamientos federales y estatales de los programas de salud escolar, así como a lo establecido en las Normas Oficiales en materia de salud que sean aplicables, tanto en lo referente a los establecimientos de consumo, como de venta y acceso para los escolares; así como en los menús que se ofrezcan a las niñas, niños y adolescentes en las escuelas de tiempo completo;
 
 *REFORMADA, P.O. 26 DE OCTUBRE DE 2022*
 

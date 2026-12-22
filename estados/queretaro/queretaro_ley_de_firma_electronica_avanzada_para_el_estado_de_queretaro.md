@@ -3,13 +3,16 @@ title: Ley de Firma Electrónica Avanzada para el Estado de Querétaro
 slug: queretaro_ley_de_firma_electronica_avanzada_para_el_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2025-01-01'
+last_reform: '2024-09-20'
 articles: 44
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-020.pdf
 publisher: Legislatura del Estado de Querétaro
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2025-12-23'
+  gazette: Periódico Oficial del Estado de Querétaro
 ---
 
 # Ley de Firma Electrónica Avanzada para el Estado de Querétaro

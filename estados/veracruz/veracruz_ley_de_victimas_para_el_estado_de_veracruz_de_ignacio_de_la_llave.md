@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-03-07'
 ---
 
 # Ley de Víctimas para el Estado de Veracruz de Ignacio de la Llave
@@ -2426,7 +2427,7 @@ REGINA VÁZQUEZ SAUT DIPUTADA SECRETARIA
 
 Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/00000467 de las diputadas presidenta y secretaria de la Sexagésima Cuarta Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los treinta días del mes de marzo del año dos mil diecisiete.
 
-A t e n t a m e n t e
+Atentamente
 
 Miguel Ángel Yunes Linares Gobernador del Estado Rúbrica
 

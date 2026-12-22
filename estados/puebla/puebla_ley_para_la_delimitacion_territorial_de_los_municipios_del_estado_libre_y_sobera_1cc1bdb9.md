@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2009-12-14'
 ---
 
 # Ley para la Delimitación Territorial de los Municipios del Estado Libre y Soberano de Puebla
@@ -432,7 +433,7 @@ El Congreso proveerá lo necesario para que una vez que el Decreto adquiera firm
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, que expide la LEY PARA LA DELIMITACIÓN TERRITORIAL DE LOS MUNICIPIOS DEL ESTADO LIBRE Y SOBERANO DE PUEBLA; publicado en el Periódico Oficial del Estado, el lunes 14 de diciembre de 2009, Número 6 Segunda Sección).
+**(Del DECRETO del Honorable Congreso del Estado, que expide la LEY PARA LA DELIMITACIÓN TERRITORIAL DE LOS MUNICIPIOS DEL ESTADO LIBRE Y SOBERANO DE PUEBLA; publicado en el Periódico Oficial del Estado, el lunes 14 de diciembre de 2009, Número 6 Segunda Sección).**
 
 PRIMERO.-La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial Estado.
 

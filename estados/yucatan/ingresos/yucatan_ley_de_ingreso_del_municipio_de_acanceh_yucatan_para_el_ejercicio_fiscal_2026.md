@@ -10,6 +10,11 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2026-04-30'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
+numbering_gaps:
+  missing: 2
+  duplicated: 0
 ---
 
 # Ley de Ingreso del Municipio de Acanceh, Yucatán, para el Ejercicio Fiscal 2026
@@ -624,7 +629,7 @@ Artículo primero.- Para poder percibir aprovechamientos vía infracciones por f
 
 Artículo segundo.- El monto que se pretende ingresar al Municipio a través del rubro de ingresos extraordinarios, en el concepto por endeudamiento interno, éste será ejercido al amparo del Decreto 39/2024 por el que se autorizan los montos máximos de endeudamiento a los cuales podrán acceder los municipios del Estado de Yucatán, para contratar uno o varios financiamientos que se destinarán a inversiones públicas productivas; asimismo, se autoriza la afectación como fuente de pago de un porcentaje del derecho a recibir y los ingresos que individualmente les correspondan del Fondo de Aportaciones para la Infraestructura Social Municipal y de las Demarcaciones Territoriales del Distrito Federal, y la celebración de los mecanismos de pago de los financiamientos que contraten (FAIS municipal), junto con las modificaciones a dicho Decreto aprobadas por el H. Congreso del Estado.
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero. Este decreto y las leyes contenidas en él, entrarán en vigor el día primero de enero del año dos mil veintiséis, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán, y tendrán vigencia hasta el treinta y uno de diciembre del mismo año.
 
@@ -664,7 +669,7 @@ Artículo primero. Se deroga el Título Segundo denominado “De las tasas, cuot
 
 Artículo segundo. Se expide la Ley de Hacienda del Municipio de Acanceh, Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s:**
+**Transitorio s:**
 
 Entrada en vigor
 

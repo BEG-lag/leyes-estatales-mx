@@ -8,7 +8,7 @@ articles: 21
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20de%20Benem%C3%A9ritos%20del%20Estado%20de%20Jalisco-220124.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2023-01-14'
 ---
@@ -209,19 +209,19 @@ El Secretario General de Gobierno
 
 Dr. Mauricio Limón Aguirre
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 26381/LXI/17
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 26381/LXI/17**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. A partir de la entrada en vigor del presente decreto, el Ejecutivo del Estado deberá hacer las adecuaciones reglamentarias respectivas, en un término de sesenta días.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28313/LXII/21
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28313/LXII/21**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
 SEGUNDO. Se instruye al Poder Ejecutivo del Estado, al Ayuntamiento de Guadalajara y a la Comisión para Honrar la Memoria de los Beneméritos del Estado de Jalisco, a fin de que ejecuten las acciones necesarias en el ámbito de sus atribuciones, para que a la brevedad se honre a la totalidad de los Beneméritos del Estado, cuales quiera que sea el acto jurídico que les haya conferido ese carácter, acorde a lo dispuesto por los artículos 6, 14 segundo párrafo, 17, fracción Vl y relativos de la Ley de Beneméritos del Estado de Jalisco.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29128/LXIII/23
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29128/LXIII/23**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 

@@ -8,8 +8,9 @@ articles: 56
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/LDSH160819.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2019-08-16'
 ---
 
 # Ley de Desarrollo Social y Humano para el Estado de Veracruz de Ignacio de la Llave
@@ -872,7 +873,7 @@ LOTH MELCHISEDEC SEGURA JUÁREZ DIPUTADO SECRETARIO RÚBRICA.
 
 Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/001973 de los diputados Presidente y Secretario de la Sexagésima Segunda Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los catorce días del mes de octubre del año dos mil once.
 
-A t e n t a m e n t e
+Atentamente
 
 Sufragio efectivo. No reelección
 

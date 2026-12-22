@@ -8,8 +8,9 @@ articles: 38
 source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3705/LDFSEYMG_21Abril2026.doc
 publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-04-21'
 ---
 
 # Ley de Desarrollo Forestal Sustentable para el Estado y los Municipios de Guanajuato

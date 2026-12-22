@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-10-31'
 ---
 
 # Ley para la Conservación y Protección del Arbolado Urbano del Estado de Nuevo León
@@ -564,7 +565,7 @@ I. Si se trata de servidor público en extralimitación u omisión de sus atribu
 
 *REFORMADA, P.O. 29 DE JUNIO DE 2020*
 
-ll. Si el infractor es un particular le serán aplicables, según las circunstancias, la obligación de reponer los árboles dañados y plantarlos en el lugar donde cometió́ la infracción, o en otro a juicio de la autoridad municipal, de conformidad con lo establecido en la presente ley y en los reglamentos municipales en la materia, así como los cuidados necesarios con el fin de garantizar el éxito en la plantación y trabajo comunitario hasta por 36 horas, imposición de multa o arresto administrativo hasta por 36 horas, para las cuales procederá la conmutación al arbitrio de la Autoridad Municipal, en los términos del Artículo 21 de la Constitución Política de los Estados Unidos Mexicanos.
+ll. Si el infractor es un particular le serán aplicables, según las circunstancias, la obligación de reponer los árboles dañados y plantarlos en el lugar donde cometió la infracción, o en otro a juicio de la autoridad municipal, de conformidad con lo establecido en la presente ley y en los reglamentos municipales en la materia, así como los cuidados necesarios con el fin de garantizar el éxito en la plantación y trabajo comunitario hasta por 36 horas, imposición de multa o arresto administrativo hasta por 36 horas, para las cuales procederá la conmutación al arbitrio de la Autoridad Municipal, en los términos del Artículo 21 de la Constitución Política de los Estados Unidos Mexicanos.
 
 Las sanciones a que se refiere este Artículo, se aplicarán sin perjuicio de las sanciones penales que procedan.
 
@@ -574,7 +575,7 @@ La imposición de las multas a las personas físicas o morales a que se refiere 
 
 *REFORMADA, P.O. 29 DE JUNIO DE 2020*
 
-I. Con un equivalente de 100 a 500 el valor diario de la Unidad de Medida y Actualización, por cada árbol afectado, por la comisión de las infracciones señaladas en las fracciones l, ll ó III del Artículo 61, o a quien incurra en la conducta señalada en el Artículo 59 de esta Ley;
+I. Con un equivalente de 100 a 500 el valor diario de la Unidad de Medida y Actualización, por cada árbol afectado, por la comisión de las infracciones señaladas en las fracciones l, ll ó III del Artículo 61, o a quien incurra en la conducta señalada en el Artículo 59 de esta Ley;
 
 *REFORMADA, P.O. 29 DE JUNIO DE 2020*
 
@@ -782,7 +783,7 @@ P.O. 25 DE MARZO DE 2019. DEC. 105.
 
 P.O. 29 DE JUNIO DE 2020. DEC. 314. ARTS. 62 Y 63
 
-PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación, en el Periódico Oficial del Estado.
+PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación, en el Periódico Oficial del Estado.
 
 SEGUNDO.- Todos los procedimientos que actualmente se encuentran en resolución sobre las infracciones de carácter administrativo en la materia deberán seguir su curso hasta ser resueltos de conformidad con lo establecido en los reglamentos municipales vigentes antes de la entrada en vigor de este Decreto.
 

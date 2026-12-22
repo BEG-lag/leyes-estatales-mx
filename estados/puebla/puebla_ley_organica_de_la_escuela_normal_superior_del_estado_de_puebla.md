@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1963-09-20'
 ---
 
 # Ley Orgánica de la Escuela Normal Superior del Estado de Puebla

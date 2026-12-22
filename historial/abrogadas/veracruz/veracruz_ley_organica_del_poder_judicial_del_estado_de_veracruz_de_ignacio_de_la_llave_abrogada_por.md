@@ -1,5 +1,5 @@
 ---
-title: Ley Orgánica del Poder Judicial del Estado de Veracruz de Ignacio de la Llave (ABROGADA por el artículo segundo transitorio de la Ley número 231 Orgánica del Poder Judicial del Estado de Veracruz de Ignacio de la Lave publicada en la Gaceta Oficial de fecha 29 de enero de 2025)
+title: Ley Orgánica del Poder Judicial del Estado de Veracruz de Ignacio de la Llave (ABROGADA por el artículo segundo transitorio de la Ley número 231 Orgánica del Poder Judicial del Estado de Veracruz de Ignacio de la Llave publicada en la Gaceta Oficial de fecha 29 de enero de 2025)
 slug: veracruz_ley_organica_del_poder_judicial_del_estado_de_veracruz_de_ignacio_de_la_llave_abrogada_por
 kind: ley
 jurisdiction: Veracruz
@@ -10,10 +10,11 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2023-11-06'
 audit_note: Ley Orgánica del Poder Judicial del Estado de Veracruz de Ignacio de la Llave (ABROGADA por el artículo segundo transitorio de la Ley número 231 Orgánica del Po
 ---
 
-# Ley Orgánica del Poder Judicial del Estado de Veracruz de Ignacio de la Llave (ABROGADA por el artículo segundo transitorio de la Ley número 231 Orgánica del Poder Judicial del Estado de Veracruz de Ignacio de la Lave publicada en la Gaceta Oficial de fecha 29 de enero de 2025)
+# Ley Orgánica del Poder Judicial del Estado de Veracruz de Ignacio de la Llave (ABROGADA por el artículo segundo transitorio de la Ley número 231 Orgánica del Poder Judicial del Estado de Veracruz de Ignacio de la Llave publicada en la Gaceta Oficial de fecha 29 de enero de 2025)
 
 ### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
@@ -2729,7 +2730,7 @@ Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la
 
 Residencia del Poder Ejecutivo Estatal, a los seis días del mes de febrero del año dos mil dieciocho.
 
-A t e n t a m e n t e Miguel Ángel Yunes Linares Gobernador del Estado Rúbrica.
+Atentamente Miguel Ángel Yunes Linares Gobernador del Estado Rúbrica.
 
 folio 159
 

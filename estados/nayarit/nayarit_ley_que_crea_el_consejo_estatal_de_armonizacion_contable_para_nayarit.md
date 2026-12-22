@@ -6,6 +6,7 @@ jurisdiction: Nayarit
 last_reform: '2016-04-21'
 articles: 23
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/crea_el_consejo_de_armonizacion_contable_ley_que.doc
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
 audit: publicado

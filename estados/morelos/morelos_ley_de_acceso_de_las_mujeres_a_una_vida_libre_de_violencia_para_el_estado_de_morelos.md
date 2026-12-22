@@ -3,8 +3,8 @@ title: Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado
 slug: morelos_ley_de_acceso_de_las_mujeres_a_una_vida_libre_de_violencia_para_el_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2026-05-19'
-articles: 93
+last_reform: '2026-05-13'
+articles: 98
 source: https://marcojuridico.morelos.gob.mx/documentos/2831/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
@@ -33,7 +33,7 @@ Consecuentemente los municipios, en el ámbito de sus respectivas competencias, 
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 2.- Son sujetos de los derechos que establece esta ley, las mujeres sin discriminación alguna en los términos que señala la ley federal de la materia, que se encuentren dentro del territorio del Estado de Morelos.*
 
-…
+*…*
 
 *OBSERVACIÓN GENERAL.- En el ARTÍCULO ÚNICO del Decreto No. 535, precisa la reforma integral del presente artículo; sin embargo, dentro del cuerpo de dicho Decreto, se observa que únicamente se reforma el párrafo inicial. Sin que a la fecha exista fe de erratas al respecto.*
 
@@ -109,11 +109,11 @@ XXX.- Mesa de Armonización Legislativa: A la Mesa de Armonización Legislativa 
 
 *REFORMA VIGENTE.- Se reforma la fracción XIII y se adiciona la fracción XXXI, del artículo 4, por ARTÍCULO SEGUNDO, del Decreto 1233, publicado en el Periódico Oficial “Tierra y Libertad” No. 6285, de fecha 2024/02/28. Vigencia: 2024/02/29. Antes decía: Artículo.- …*
 
-I.- a la XII.- …
+*I.- a la XII.- …*
 
-VIII.- Sistema Estatal: Sistema Estatal para Prevenir, Atender, Sancionar y Erradicar la violencia contra las mujeres;
+*VIII.- Sistema Estatal: Sistema Estatal para Prevenir, Atender, Sancionar y Erradicar la violencia contra las mujeres;*
 
-IX.- a la XXX.- …
+*IX.- a la XXX.- …*
 
 *REFORMA VIGENTE.- Reformadas las fracciones XX, XXVII, XXIX y adicionada una fracción XXX por artículo primero del Decreto No. 14, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5695 Alcance, de fecha 2019/04/10. Vigencia 2019/04/11. Antes decía: XX.- Derechos Humanos de las Mujeres: Los derechos inalienables e imprescriptibles consagrados en las convenciones e instrumentos internacionales en la materia de no discriminación y violencia contra las mujeres; XXVII.- Celotipia.- Es la conducta de celos dirigidos a controlar, manipular y someter la voluntad de una persona a la propia y que genera un daño; y XXIX.- Noviazgo.- Es una vinculación que se establece entre dos personas que se sienten atraídas mutuamente; representa una oportunidad para conocerse, una etapa de experimentación y de búsqueda, con actividades, gustos y pensamientos en común, y es un preámbulo para una relación duradera.*
 
@@ -151,7 +151,7 @@ VII.- La protección y garantía de los derechos humanos.
 
 *REFORMA VIGENTE.- Reformadas las fracciones V y VI y adicionada la fracción VII, por artículo único del Decreto No. 703 publicado en el Periódico Oficial “Tierra y Libertad” No. 5862, de fecha 2020/09/11. Vigencia: 2020/09/12. Antes decía: V.- La multiculturalidad de las mujeres, y*
 
-VI.- La perspectiva de género que permite incorporar a la mujer como sujeto social
+*VI.- La perspectiva de género que permite incorporar a la mujer como sujeto social*
 
 ###### Artículo 7.
 
@@ -189,9 +189,9 @@ De igual manera, constituye violencia en el ámbito laboral la solicitud de cert
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo \*10.- La violencia en el ámbito laboral es toda acción u omisión realizada por el patrón o en su defecto por quien ejerza facultades de mando en dicho ámbito, encaminada a limitar, desacreditar, descalificar o nulificar el trabajo realizado por las mujeres, mediante la discriminación por su género, las amenazas, la intimidación, el impedimento de llevar a cabo el periodo de lactancia previsto en la legislación de la materia, y la explotación laboral, que afecte la permanencia, reconocimiento, salario y prestaciones de las mujeres en los espacios productivos.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 10.- La violencia en el ámbito laboral es toda acción u omisión realizada por el patrón o en su defecto por quien ejerza facultades de mando en dicho ámbito, encaminada a limitar, desacreditar, descalificar o nulificar el trabajo realizado por las mujeres, mediante la discriminación por su género, las amenazas, la intimidación, el impedimento de llevar a cabo el periodo de lactancia previsto en la legislación de la materia, y la explotación laboral, que afecte la permanencia, reconocimiento, salario y prestaciones de las mujeres en los espacios productivos.*
 
-…
+*…*
 
 *REFORMA VIGENTE.- Adicionado un párrafo segundo al artículo 10 por artículo único del Decreto No. 136 publicado en el Periódico Oficial “Tierra y Libertad” No. 6066 de fecha 2022/04/27. Vigencia: 2022/04/28.*
 
@@ -205,9 +205,9 @@ Son personas integrantes de las comunidades educativas las y los alumnos, las y 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo \*11.- …*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 11.- …*
 
-Son integrantes de las comunidades educativas las y los alumnos, las y los estudiantes, los ex alumnos y ex estudiantes; el personal docente, directivo, administrativo y de apoyo, autoridades educativas y locales, así como las madres, padres, tutores o personas cuidadoras.
+*Son integrantes de las comunidades educativas las y los alumnos, las y los estudiantes, los ex alumnos y ex estudiantes; el personal docente, directivo, administrativo y de apoyo, autoridades educativas y locales, así como las madres, padres, tutores o personas cuidadoras.*
 
 *OBSERVACIÓN GENERAL.- En el ARTÍCULO ÚNICO del Decreto No. 535, precisa la reforma integral del presente artículo; sin embargo, dentro del cuerpo de dicho Decreto, se observa que únicamente se reforma el párrafo segundo. Sin que a la fecha exista fe de erratas al respecto.*
 
@@ -221,15 +221,15 @@ El abuso sexual es una forma de violencia en la que, si bien no existe la subord
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo \*12.- Son manifestaciones de la violencia en el ámbito laboral y escolar, el hostigamiento y abuso sexual, entendiendo por hostigamiento sexual, el ejercicio del poder, mediante la violencia física, psicológica, sexual o económica sobre las mujeres a partir de la subordinación que se tiene respecto del patrón, directivo, personal administrativo, docente o cualquier persona con que la exista una relación de subordinación independientemente del tipo penal consagrado en las leyes respectivas.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 12.- Son manifestaciones de la violencia en el ámbito laboral y escolar, el hostigamiento y abuso sexual, entendiendo por hostigamiento sexual, el ejercicio del poder, mediante la violencia física, psicológica, sexual o económica sobre las mujeres a partir de la subordinación que se tiene respecto del patrón, directivo, personal administrativo, docente o cualquier persona con que la exista una relación de subordinación independientemente del tipo penal consagrado en las leyes respectivas.*
 
-…
+*…*
 
 *OBSERVACIÓN GENERAL.- En el ARTÍCULO ÚNICO del Decreto No. 535, precisa la reforma integral del presente artículo; sin embargo, dentro del cuerpo de dicho Decreto, se observa que únicamente se reforma el párrafo inicial. Sin que a la fecha exista fe de erratas al respecto.*
 
 *REFORMA VIGENTE: Se reforma el primer párrafo del artículo 12 del presente ordenamiento, por ARTÍCULO SEGUNDO dispositivo del Decreto 1870, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343, de fecha 2024/09/04. Vigencia: 2024/01/01. Antes decía: Artículo 12.- Son manifestaciones de la violencia en el ámbito laboral y docente, el hostigamiento y abuso sexual, entendiendo por hostigamiento sexual, el ejercicio del poder, mediante la violencia física, psicológica, sexual o económica sobre las mujeres a partir de la subordinación que se tiene respecto del patrón o docente independientemente del tipo penal consagrado en las leyes respectivas.*
 
-…
+*…*
 
 ###### Artículo 13.
 
@@ -247,13 +247,13 @@ IV.- La evaluación de sus políticas públicas.
 
 *REFORMA VIGENTE: Se reforman las fracciones II y III del artículo 13 del presente ordenamiento, por ARTÍCULO SEGUNDO dispositivo del Decreto 1870, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343, de fecha 2024/09/04. Vigencia: 2024/01/01. Antes decía: Artículo 13.- …*
 
-I. …
+*I. …*
 
-II.- Las diferentes formas de discriminación que se pueden presentar en razón del género, edad, condición de las mujeres, estado civil, preferencia sexual;
+*II.- Las diferentes formas de discriminación que se pueden presentar en razón del género, edad, condición de las mujeres, estado civil, preferencia sexual;*
 
-III.- La adhesión a convenios o protocolos para eliminar esta modalidad de violencia, por parte de sindicatos, empresas públicas o privadas y de la Administración Pública Paraestatal, y
+*III.- La adhesión a convenios o protocolos para eliminar esta modalidad de violencia, por parte de sindicatos, empresas públicas o privadas y de la Administración Pública Paraestatal, y*
 
-IV. …
+*IV. …*
 
 #### CAPÍTULO III · DE LA VIOLENCIA EN EL ÁMBITO INSTITUCIONAL
 
@@ -263,7 +263,7 @@ La violencia en el ámbito institucional comprende las acciones, prácticas u om
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo \*14.- La violencia en el ámbito institucional comprende las acciones, prácticas u omisiones de las y los servidores públicos del Estado y Municipios que discriminen, utilicen estereotipos de género, dilaten, obstaculicen o impidan que las mujeres accedan a los medios o mecanismos para el goce y ejercicio pleno de sus derechos fundamentales o políticas públicas destinadas a prevenir, atender, investigar, sancionar y erradicar los diferentes tipos de violencia contra las mujeres o aquellas necesarias para su desarrollo, de conformidad a lo dispuesto en la CEDAW.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 14.- La violencia en el ámbito institucional comprende las acciones, prácticas u omisiones de las y los servidores públicos del Estado y Municipios que discriminen, utilicen estereotipos de género, dilaten, obstaculicen o impidan que las mujeres accedan a los medios o mecanismos para el goce y ejercicio pleno de sus derechos fundamentales o políticas públicas destinadas a prevenir, atender, investigar, sancionar y erradicar los diferentes tipos de violencia contra las mujeres o aquellas necesarias para su desarrollo, de conformidad a lo dispuesto en la CEDAW.*
 
 *REFORMA VIGENTE: Se reforma el artículo 14 del presente ordenamiento, por ARTÍCULO TERCERO dispositivo del Decreto 2359, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6343 Segunda Sección, de fecha 2024/09/04. Antes decía: Artículo 14.- La violencia en el ámbito institucional comprende las acciones, prácticas u omisiones de las y los servidores públicos del Estado y Municipios que dilaten, obstaculicen o impidan que las mujeres accedan a los medios o mecanismos para el goce y ejercicio pleno de sus derechos fundamentales o políticas públicas destinadas a prevenir, atender, investigar, sancionar y erradicar los diferentes tipos de violencia contra las mujeres o aquellas necesarias para su desarrollo, de conformidad a lo dispuesto en la CEDAW.*
 
@@ -273,7 +273,7 @@ Las personas servidoras públicas que presten sus servicios para el Estado y los
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo \*15.- Los servidores públicos que presten sus servicios para el Estado y los municipios, deberán abstenerse de cualquier práctica discriminatoria o tolerancia de la violencia contra las mujeres, en el ejercicio de su cargo o comisión pudiendo incurrir en los supuestos que señala la Ley de Responsabilidades Administrativas para el Estado de Morelos, independientemente de los procedimientos de queja o reclamación que se les pudiera instaurar con motivo de dicha discriminación, por la autoridad competente.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 15.- Los servidores públicos que presten sus servicios para el Estado y los municipios, deberán abstenerse de cualquier práctica discriminatoria o tolerancia de la violencia contra las mujeres, en el ejercicio de su cargo o comisión pudiendo incurrir en los supuestos que señala la Ley de Responsabilidades Administrativas para el Estado de Morelos, independientemente de los procedimientos de queja o reclamación que se les pudiera instaurar con motivo de dicha discriminación, por la autoridad competente.*
 
 *REFORMA VIGENTE.- Se reforma el artículo 15, por ARTÍCULO SEXTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 15.- Los servidores públicos que presten sus servicios para el Estado y los municipios, deberán abstenerse de cualquier práctica discriminatoria o tolerancia de la violencia contra las mujeres, en el ejercicio de su cargo o comisión pudiendo incurrir en los supuestos que señala la Ley Estatal de Responsabilidades de los Servidores Públicos, independientemente de los procedimientos de queja o reclamación que se les pudiera instaurar con motivo de dicha discriminación, por la autoridad competente.*
 
@@ -295,11 +295,11 @@ V.- La celebración de bases de coordinación entre los Poderes del Estado y los
 
 *REFORMA VIGENTE.- Se reforma la fracción IV por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 16.- …*
 
-I.- a la III.- …
+*I.- a la III.- …*
 
-IV.- Los programas de capacitación para el personal adscrito a las instancias de procuración y administración de justicia, y
+*IV.- Los programas de capacitación para el personal adscrito a las instancias de procuración y administración de justicia, y*
 
-V.- …
+*V.- …*
 
 #### CAPÍTULO IV · DE LA VIOLENCIA EN EL ÁMBITO DE LA COMUNIDAD
 
@@ -423,25 +423,25 @@ La violencia política contra las mujeres en razón de género se sancionará en
 
 *REFORMA SIN VIGENCIA.- - Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:*
 
-Artículo 19 Quater.- La violencia política contra las mujeres en razón de género: es toda acción u omisión, incluida la tolerancia, basada en elementos de género y ejercida dentro de la esfera pública o privada, que tenga por objeto o resultado limitar, anular o menoscabar el ejercicio efectivo de los derechos políticos y electorales de una o varias mujeres, el acceso al pleno ejercicio de las atribuciones inherentes a su cargo, labor o actividad, el libre desarrollo de la función pública, la toma de decisiones, la libertad de organización, así como el acceso y ejercicio a las prerrogativas, tratándose de precandidaturas, candidaturas, funciones o cargos públicos del mismo tipo.
+*Artículo 19 Quater.- La violencia política contra las mujeres en razón de género: es toda acción u omisión, incluida la tolerancia, basada en elementos de género y ejercida dentro de la esfera pública o privada, que tenga por objeto o resultado limitar, anular o menoscabar el ejercicio efectivo de los derechos políticos y electorales de una o varias mujeres, el acceso al pleno ejercicio de las atribuciones inherentes a su cargo, labor o actividad, el libre desarrollo de la función pública, la toma de decisiones, la libertad de organización, así como el acceso y ejercicio a las prerrogativas, tratándose de precandidaturas, candidaturas, funciones o cargos públicos del mismo tipo.*
 
-Se entenderá que las acciones u omisiones se basan en elementos de género, cuando se dirijan a una mujer por su condición de mujer; le afecten desproporcionadamente o tengan un impacto diferenciado en ella.
+*Se entenderá que las acciones u omisiones se basan en elementos de género, cuando se dirijan a una mujer por su condición de mujer; le afecten desproporcionadamente o tengan un impacto diferenciado en ella.*
 
-Puede manifestarse en cualquiera de los tipos de violencia reconocidos en esta Ley y puede ser perpetrada indistintamente por agentes estatales, por superiores jerárquicos, colegas de trabajo, personas dirigentes de partidos políticos, militantes, simpatizantes, precandidatas, precandidatos, candidatas o candidatos postulados por los partidos políticos o representantes de los mismos; medios de comunicación y sus integrantes, por un particular o por un grupo de personas particulares.
+*Puede manifestarse en cualquiera de los tipos de violencia reconocidos en esta Ley y puede ser perpetrada indistintamente por agentes estatales, por superiores jerárquicos, colegas de trabajo, personas dirigentes de partidos políticos, militantes, simpatizantes, precandidatas, precandidatos, candidatas o candidatos postulados por los partidos políticos o representantes de los mismos; medios de comunicación y sus integrantes, por un particular o por un grupo de personas particulares.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo primero del Decreto No. 470, publicado en el Periódico Oficial “Tierra y Libertad” No. 5738 Alcance, de fecha 2019/08/28. Vigencia: 2019/08/29. Antes decía: La violencia contra las mujeres en el ámbito político es cualquier acto u omisión que limite, niegue, obstaculice, lesione, dañe la integridad y libertad de las mujeres a ejercer en plenitud sus derechos políticos en cuestiones como:*
 
-I.- Participación igualitaria en materia política;
+*I.- Participación igualitaria en materia política;*
 
-II.- Acceso a puestos públicos por elección o designación estatal como municipal, en agrupaciones, partidos políticos o función pública;
+*II.- Acceso a puestos públicos por elección o designación estatal como municipal, en agrupaciones, partidos políticos o función pública;*
 
-III.- Acceso a los medios, información, recursos presupuestarios y espacios públicos, necesarios para su desarrollo, promoción, capacitación y participación; IV.- El acceso a programas, proyectos, actividades a los que sean sujetas de derecho;
+*III.- Acceso a los medios, información, recursos presupuestarios y espacios públicos, necesarios para su desarrollo, promoción, capacitación y participación; IV.- El acceso a programas, proyectos, actividades a los que sean sujetas de derecho;*
 
-V.- La libre expresión de sus ideas, filiación o visión política;
+*V.- La libre expresión de sus ideas, filiación o visión política;*
 
-VI.- El respeto a sus opiniones, imagen, posturas y posicionamientos, y
+*VI.- El respeto a sus opiniones, imagen, posturas y posicionamientos, y*
 
-VII.- La erradicación al acoso, violencia y agresiones por razones políticas.
+*VII.- La erradicación al acoso, violencia y agresiones por razones políticas.*
 
 *REFORMA SIN VIGENCIA.- Adicionado por artículo primero del Decreto No. 14, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5695 Alcance, de fecha 2019/04/10. Vigencia 2019/04/11. Antes decía: La Violencia política es cualquier acción, conducta u omisión, que basada en elementos de género, tenga por objeto o resultado menoscabar, anular, obstaculizar o restringir el reconocimiento o ejercicio de los derechos políticos de las mujeres, su participación en asuntos públicos, o de las prerrogativas inherentes a un cargo público.*
 
@@ -457,19 +457,19 @@ Las autoridades de los distintos órdenes de gobierno, el Instituto Morelense de
 
 *REFORMA VIGENTE.- - Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:*
 
-Artículo 19 Quintus.- Las autoridades de los distintos órdenes de gobierno, el Instituto Morelense de Procedimientos Electorales y Participación Ciudadana, la Fiscalía General del Estado de Morelos, el Tribunal Electoral del Estado de Morelos y los demás integrantes del Sistema Estatal, coordinarán las acciones e instrumentos interinstitucionales que permitan avanzar en materia de combate de la violencia política contra las mujeres, y podrán solicitar a las autoridades competentes el otorgamiento de las medidas que sean necesarias, de protección y de urgente aplicación en función del interés superior de la Víctima.
+*Artículo 19 Quintus.- Las autoridades de los distintos órdenes de gobierno, el Instituto Morelense de Procedimientos Electorales y Participación Ciudadana, la Fiscalía General del Estado de Morelos, el Tribunal Electoral del Estado de Morelos y los demás integrantes del Sistema Estatal, coordinarán las acciones e instrumentos interinstitucionales que permitan avanzar en materia de combate de la violencia política contra las mujeres, y podrán solicitar a las autoridades competentes el otorgamiento de las medidas que sean necesarias, de protección y de urgente aplicación en función del interés superior de la Víctima.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo primero del Decreto No. 470, publicado en el Periódico Oficial “Tierra y Libertad” No. 5738 Alcance, de fecha 2019/08/28. Vigencia: 2019/08/29. Antes decía: El Estado y los Municipios, deberán garantizar e impulsar la defensa del pleno ejercicio de los derechos políticos de las mujeres, debiendo implementar políticas públicas con el fin de erradicar la violencia política, como una práctica que atenta contra los derechos de las mujeres. Con tal fin, en el ámbito de sus competencias, deberán:*
 
-I.- Realizar las reformas necesarias a sus ordenamientos jurídicos a fin de garantizar a las mujeres una vida libre de violencia en el ámbito político, con disposiciones que garanticen la protección de las mujeres que incursionan en las actividades políticas y sancionen las acciones u omisiones que impidan o dificulten su participación;
+*I.- Realizar las reformas necesarias a sus ordenamientos jurídicos a fin de garantizar a las mujeres una vida libre de violencia en el ámbito político, con disposiciones que garanticen la protección de las mujeres que incursionan en las actividades políticas y sancionen las acciones u omisiones que impidan o dificulten su participación;*
 
-II.- Establecer políticas públicas que garanticen a las mujeres el derecho a una vida libre de violencia en el ámbito político;
+*II.- Establecer políticas públicas que garanticen a las mujeres el derecho a una vida libre de violencia en el ámbito político;*
 
-III.- Establecer acciones a fin de que las mujeres conozcan y hagan uso de las instituciones y los instrumentos legales que existen para defender sus derechos político electorales y, si son víctimas de discriminación o violencia, denuncien, demanden o impugnen;
+*III.- Establecer acciones a fin de que las mujeres conozcan y hagan uso de las instituciones y los instrumentos legales que existen para defender sus derechos político electorales y, si son víctimas de discriminación o violencia, denuncien, demanden o impugnen;*
 
-IV.- Documentar los casos de violencia contra las mujeres en la actividad política, y
+*IV.- Documentar los casos de violencia contra las mujeres en la actividad política, y*
 
-V.- Impulsar la investigación en el tema en las instituciones de carácter público.
+*V.- Impulsar la investigación en el tema en las instituciones de carácter público.*
 
 *REFORMA SIN VIGENCIA.- Adicionado por artículo primero del Decreto No. 14, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5695 Alcance, de fecha 2019/04/10. Antes decía: Las autoridades de los distintos órdenes de gobierno, el Instituto Morelense de Procedimientos Electorales y Participación Ciudadana, la Fiscalía General del Estado de Morelos, el Tribunal Electoral del Estado de Morelos y los demás integrantes del Sistema Estatal, coordinarán las acciones e instrumentos interinstitucionales que permitan avanzar en materia de combate de la violencia política contra las mujeres.*
 
@@ -579,27 +579,27 @@ El Estado y los Municipios deberán de emprender las acciones necesarias para er
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se adiciona la fracción XI, recorriéndose en su orden la subsecuente fracción para ser XII, por ARTÍCULO SEGUNDO dispositivo del Decreto No. 309, publicado en el Periódico Oficial “Tierra y Libertad”, número 6443, de fecha 2025/07/02. Vigencia: 2025/07/03. Antes decía: Artículo \*20.- …*
+*REFORMA VIGENTE.- Se adiciona la fracción XI, recorriéndose en su orden la subsecuente fracción para ser XII, por ARTÍCULO SEGUNDO dispositivo del Decreto No. 309, publicado en el Periódico Oficial “Tierra y Libertad”, número 6443, de fecha 2025/07/02. Vigencia: 2025/07/03. Antes decía: Artículo 20.- …*
 
-I. a la X. …
+*I. a la X. …*
 
-XI.- Cualesquiera otras formas análogas que lesionen o sean susceptibles de dañar la dignidad, integridad o libertad de las mujeres.
+*XI.- Cualesquiera otras formas análogas que lesionen o sean susceptibles de dañar la dignidad, integridad o libertad de las mujeres.*
 
-*REFORMA VIGENTE.- Se Reforma la fracción X, del Artículo 20, por ARTÍCULO PRIMERO dispositivo del Decreto 1253, publicado en el Periódico Oficial “Tierra y Libertad” No. 6215, de fecha: 2023/08/02. Vigencia: 2023/08/03. Antes decía: Artículo \*20.-*
+*REFORMA VIGENTE.- Se Reforma la fracción X, del Artículo 20, por ARTÍCULO PRIMERO dispositivo del Decreto 1253, publicado en el Periódico Oficial “Tierra y Libertad” No. 6215, de fecha: 2023/08/02. Vigencia: 2023/08/03. Antes decía: Artículo 20.-*
 
-I.- a la IX.- …
+*I.- a la IX.- …*
 
-X.- violencia vicaria.- Es la violencia psicológica ejercida en contra de la mujer por quien sea o haya sido su cónyuge, concubino o pareja sentimental, quien por sí o por interpósita persona genere violencia sobre cualquier ascendiente o descendiente de la víctima, lo cual le provoca afectaciones o daño psicoemocional; y
+*X.- violencia vicaria.- Es la violencia psicológica ejercida en contra de la mujer por quien sea o haya sido su cónyuge, concubino o pareja sentimental, quien por sí o por interpósita persona genere violencia sobre cualquier ascendiente o descendiente de la víctima, lo cual le provoca afectaciones o daño psicoemocional; y*
 
-XI.- …
+*XI.- …*
 
-…
+*…*
 
 *REFORMA VIGENTE.- Reformadas las fracciones IX y X (Sin vigencia), y el contenido de la actual fracción X se recorre, para ser la fracción XI del artículo 20 por artículo único del Decreto No. 704, publicado en el Periódico Oficial “Tierra y Libertad” No. 6166 de fecha 2023/02/01. Vigencia 2023/02/02. Antes decía: IX.- Violencia digital.- Es cualquier acto que se presenta a través de las tecnologías de la información y la comunicación, plataformas de internet, redes sociales o correo electrónico, o cualquier otro espacio digitalizado que atente contra la integridad, la dignidad, la intimidad, la libertad, la vida privada de las mujeres o cause daño moral a ellas y/o su familia. Se manifiesta mediante al acoso, hostigamiento, amenazas, insultos, divulgación de información apócrifa, mensajes de odio, difusión sin consentimiento de contenido íntimo, textos, fotografías, videos y/o datos personales u otras impresiones gráficas o sonoras, verdaderas o alteradas, y*
 
-X.- Cualesquiera otras formas análogas que lesionen o sean susceptibles de dañar la dignidad, integridad o libertad de las mujeres.
+*X.- Cualesquiera otras formas análogas que lesionen o sean susceptibles de dañar la dignidad, integridad o libertad de las mujeres.*
 
-Nota aclaratoria: El Artículo Dispositivo Único del Decreto 704 establece literalmente que se reforman las fracciones IX y X, y el contenido de la actual fracción X se recorre, para ser la fracción XI; no obstante, del contenido del articulado permanente del propio Decreto 704, se observa únicamente la reforma de la fracción IX, y la adición de una fracción X, recorriéndose en su orden la vigente fracción X para ser XI.
+*Nota aclaratoria: El Artículo Dispositivo Único del Decreto 704 establece literalmente que se reforman las fracciones IX y X, y el contenido de la actual fracción X se recorre, para ser la fracción XI; no obstante, del contenido del articulado permanente del propio Decreto 704, se observa únicamente la reforma de la fracción IX, y la adición de una fracción X, recorriéndose en su orden la vigente fracción X para ser XI.*
 
 *REFORMA VIGENTE.- Derogada la fracción VII por artículo único del Decreto No. 135 publicado en el Periódico Oficial “Tierra y Libertad” No. 6066 de fecha 2022/04/27. Vigencia: 2022/04/28. Antes decía: VII.- Violencia Política.- Es cualquier acto u omisión que limite, niegue, obstaculice, lesione, dañe la integridad y libertad de las mujeres a ejercer en plenitud sus derechos políticos;*
 
@@ -611,29 +611,29 @@ Nota aclaratoria: El Artículo Dispositivo Único del Decreto 704 establece lite
 
 *REFORMA VIGENTE.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente.Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:*
 
-Artículo 20.- Los tipos de violencia contra las mujeres que pueden encontrarse en sus diferentes modalidades son:
+*Artículo 20.- Los tipos de violencia contra las mujeres que pueden encontrarse en sus diferentes modalidades son:*
 
-I a V.- …
+*I a V.- …*
 
-VII.- Derogada
+*VII.- Derogada*
 
 *REFORMA VIGENTE.- Adicionada una fracción IX recorriéndose la subsecuente para ser ahora la fracción X, ambas del artículo 20, por artículo segundo del Decreto No. 471, publicado en el Periódico Oficial “Tierra y Libertad” No. 5774, de fecha 2020/01/22. Vigencia: 2020/01/23.*
 
 *REFORMA VIGENTE.- Reformadas las fracciones V y VI y adicionada una fracción VII (SIN VIGENCIA) y un párrafo final, recorriéndose en su orden las subsecuentes hasta llegar de manera consecutiva a la fracción IX, por artículo primero del Decreto No. 14, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5695 Alcance, de fecha 2019/04/10. Vigencia 2019/04/11.Antes decía: V.- Violencia económica.- Es toda acción u omisión del agresor que afecta la supervivencia económica de la víctima. Se manifiesta a través de limitaciones encaminadas a controlar el ingreso de sus percepciones económicas, así como la percepción de un salario menor por igual trabajo, dentro de un mismo centro laboral, y VI.- Violencia obstétrica.- Es toda conducta, acción u omisión que ejerza el personal de salud, de manera directa o indirecta, y que afecte a las mujeres durante los procesos de embarazo, parto puerperio, expresados en:*
 
-a. Trato deshumanizado;
+*a. Trato deshumanizado;*
 
-b. Prácticas que no cuenten con el consentimiento informado de la mujer, como la esterilización forzada.
+*b. Prácticas que no cuenten con el consentimiento informado de la mujer, como la esterilización forzada.*
 
-c. Omisión de una atención oportuna y eficaz en urgencias obstétricas;
+*c. Omisión de una atención oportuna y eficaz en urgencias obstétricas;*
 
-d. No propiciar el apego precoz del niño con la madre, sin causa medica justificada.
+*d. No propiciar el apego precoz del niño con la madre, sin causa medica justificada.*
 
-e. Alterar el proceso natural del parto de bajo riesgo, mediante su patologización, abuso de medicación, uso de técnicas de aceleración, sin que ellas sean necesarias, y;
+*e. Alterar el proceso natural del parto de bajo riesgo, mediante su patologización, abuso de medicación, uso de técnicas de aceleración, sin que ellas sean necesarias, y;*
 
-f. Practicar el parto vía cesárea cuando existan condiciones para el parto natural, sin obtener el consentimiento expreso e informado e la mujer embarazada
+*f. Practicar el parto vía cesárea cuando existan condiciones para el parto natural, sin obtener el consentimiento expreso e informado e la mujer embarazada*
 
-VIII.- Violencia mediática en razón de género, toda acción u omisión tendiente a la publicación o difusión de mensajes e imágenes estereotipados a través de cualquier medio de comunicación, que de manera directa o indirecta promueva la explotación de mujeres o sus imágenes, injurie, difame, discrimine, deshonre, humille o atente contra la dignidad de las mujeres, así como la utilización de mujeres, adolescentes y niñas en mensajes e imágenes promoción sexualmente explicita, legitimando la desigualdad de trato o construya patrones socioculturales reproductores de la desigualdad o generadores de violencia contra las mujeres.
+*VIII.- Violencia mediática en razón de género, toda acción u omisión tendiente a la publicación o difusión de mensajes e imágenes estereotipados a través de cualquier medio de comunicación, que de manera directa o indirecta promueva la explotación de mujeres o sus imágenes, injurie, difame, discrimine, deshonre, humille o atente contra la dignidad de las mujeres, así como la utilización de mujeres, adolescentes y niñas en mensajes e imágenes promoción sexualmente explicita, legitimando la desigualdad de trato o construya patrones socioculturales reproductores de la desigualdad o generadores de violencia contra las mujeres.*
 
 *OBSERVACIÓN GENERAL.- Dentro del cuerpo del Decreto No. 14 arriba señalado se reforma la actual fracción VIII, máxime cuando el artículo primero del Decreto no señala dicha modificación. No encontrándose fe de erratas a la fecha.*
 
@@ -743,7 +743,7 @@ III.- Incorporar a las actividades escolares, talleres temáticos, sobre la no d
 
 *REFORMA VIGENTE: Se reforma el primer párrafo del artículo 27 del presente ordenamiento, por ARTÍCULO SEGUNDO dispositivo del Decreto 1870, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343, de fecha 2024/09/04. Vigencia: 2024/01/01. Antes decía: Artículo 27.- Para la atención de la violencia en el ámbito laboral y docente, el Estado y los Municipios buscarán:*
 
-I. a la III. …
+*I. a la III. …*
 
 ###### Artículo 28.
 
@@ -757,9 +757,9 @@ II.- Un subprograma anual de capacitación y modificación conductual para perso
 
 *REFORMA VIGENTE.- Se reforma la fracción II por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 28.- …*
 
-I.- …
+*I.- …*
 
-II.- Un subprograma anual de capacitación y modificación conductual para servidores públicos en materia de no discriminación y género, el cual se podrá hacer extensivo previa invitación al Poder Judicial del Estado.
+*II.- Un subprograma anual de capacitación y modificación conductual para servidores públicos en materia de no discriminación y género, el cual se podrá hacer extensivo previa invitación al Poder Judicial del Estado.*
 
 ##### SECCIÓN SEGUNDA · DE LOS REFUGIOS
 
@@ -797,17 +797,17 @@ Las mujeres indígenas serán asistidas gratuitamente en todo tiempo por persona
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforman las fracciones V y VI, por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo \*29.- …*
+*REFORMA VIGENTE.- Se reforman las fracciones V y VI, por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 29.- …*
 
-I.- a la IV.- …
+*I.- a la IV.- …*
 
-V.- La recepción para ellas y para sus hijos menores de edad, de los apoyos gratuitos de hospedaje, alimentación, vestido y calzado;
+*V.- La recepción para ellas y para sus hijos menores de edad, de los apoyos gratuitos de hospedaje, alimentación, vestido y calzado;*
 
-VI.- La aceptación y permanencia en un refugio con sus menores hijos, en un lapso no mayor a tres meses;
+*VI.- La aceptación y permanencia en un refugio con sus menores hijos, en un lapso no mayor a tres meses;*
 
-VII.- a la XI.- ...
+*VII.- a la XI.- ...*
 
-Las mujeres indígenas serán asistidas gratuitamente en todo tiempo por intérpretes y asesores jurídicos estatales que tengan conocimiento de su lengua y cultura. Las mujeres con discapacidad visual, auditiva u otra, serán asistidas gratuitamente en todo tiempo por intérpretes y asesores jurídicos estatales que tengan conocimientos del lenguaje necesario para su adecuada defensa.
+*Las mujeres indígenas serán asistidas gratuitamente en todo tiempo por intérpretes y asesores jurídicos estatales que tengan conocimiento de su lengua y cultura. Las mujeres con discapacidad visual, auditiva u otra, serán asistidas gratuitamente en todo tiempo por intérpretes y asesores jurídicos estatales que tengan conocimientos del lenguaje necesario para su adecuada defensa.*
 
 *OBSERVACIÓN GENERAL.- El ARTÍCULO ÚNICO del Decreto No. 535, únicamente prevé la reforma de las fracciones V y VI; sin embargo, dentro del cuerpo de dicho Decreto, se observa también la reforma al párrafo final. Sin que a la fecha exista fe de erratas al respecto.*
 
@@ -835,15 +835,15 @@ VII.- Cubrir los aspectos de protección y atención de las mujeres y de sus hij
 
 *REFORMA VIGENTE.- Se reforman las fracciones II, VI y VII, por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 30.- …*
 
-I.- …
+*I.- …*
 
-II.- Velar por la seguridad de las mujeres y de sus hijos, que se encuentren en ellos;
+*II.- Velar por la seguridad de las mujeres y de sus hijos, que se encuentren en ellos;*
 
-III.- a la V.- …
+*III.- a la V.- …*
 
-VI.- Contar con el personal debidamente capacitado y especializado en los modelos de abordaje exitosos y efectivos en materias psicológica y jurídica, y
+*VI.- Contar con el personal debidamente capacitado y especializado en los modelos de abordaje exitosos y efectivos en materias psicológica y jurídica, y*
 
-VII.- Cubrir los aspectos de protección y atención de las mujeres y sus hijos que se encuentren en ellos.
+*VII.- Cubrir los aspectos de protección y atención de las mujeres y sus hijos que se encuentren en ellos.*
 
 ###### Artículo 31.
 
@@ -885,13 +885,13 @@ La atención que se dé a la persona agresora, será reeducativa y ausente de cu
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo \*32 Bis.- Los agresores podrán optar por acudir voluntariamente a un Centro de Rehabilitación para obtener la asistencia adecuada e integrarse nuevamente a la sociedad.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 32 Bis.- Los agresores podrán optar por acudir voluntariamente a un Centro de Rehabilitación para obtener la asistencia adecuada e integrarse nuevamente a la sociedad.*
 
-Estarán obligados a asistir a dichos Centros cuando esta situación sea ordenada por determinación jurisdiccional.
+*Estarán obligados a asistir a dichos Centros cuando esta situación sea ordenada por determinación jurisdiccional.*
 
-La Secretaría de Salud, en coordinación con las demás Secretarías, Dependencias y Entidades del Sistema Estatal, elaborará y expedirá el Modelo de Intervención a Agresores.
+*La Secretaría de Salud, en coordinación con las demás Secretarías, Dependencias y Entidades del Sistema Estatal, elaborará y expedirá el Modelo de Intervención a Agresores.*
 
-La atención que se dé al agresor, será reeducativa y ausente de cualquier estereotipo, y tendrá como propósito la eliminación de rasgos violentos de los agresores, mediante el otorgamiento de servicios integrales y especializados.
+*La atención que se dé al agresor, será reeducativa y ausente de cualquier estereotipo, y tendrá como propósito la eliminación de rasgos violentos de los agresores, mediante el otorgamiento de servicios integrales y especializados.*
 
 *REFORMA VIGENTE.- Adicionado por artículo primero del Decreto No. 14, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5695 Alcance, de fecha 2019/04/10. Vigencia 2019/04/11.*
 
@@ -923,9 +923,9 @@ III.- En su caso, capacitación para que adquieran habilidades para el desempeñ
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el párrafo inicial por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo \*32 Quater.- Los Centros podrán brindar a los agresores los siguientes servicios:*
+*REFORMA VIGENTE.- Se reforma el párrafo inicial por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 32 Quater.- Los Centros podrán brindar a los agresores los siguientes servicios:*
 
-I.- a la III.- …
+*I.- a la III.- …*
 
 *REFORMA VIGENTE.- Adicionado por artículo primero del Decreto No. 14, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5695 Alcance, de fecha 2019/04/10. Vigencia 2019/04/11.*
 
@@ -947,9 +947,9 @@ IV.- La capacitación psicológica y jurídica transversal de las personas servi
 
 *REFORMA VIGENTE.- Se reforma la fracción IV por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 33.- …*
 
-I.- a la III.- …
+*I.- a la III.- …*
 
-IV.- La capacitación psicológica y jurídica transversal de los servidores públicos del Estado y sus Poderes, así como de los Municipios sobre esquemas de detección de factores de riesgo por lo menos una vez al año.
+*IV.- La capacitación psicológica y jurídica transversal de los servidores públicos del Estado y sus Poderes, así como de los Municipios sobre esquemas de detección de factores de riesgo por lo menos una vez al año.*
 
 ###### Artículo 34.
 
@@ -985,11 +985,11 @@ III.- La armonización normativa y judicial que revise las normas y la interpret
 
 *REFORMA VIGENTE.- Se reforma la fracción II por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 36.- …*
 
-I.- …
+*I.- …*
 
-II.- La evaluación anual de servidores públicos adscritos a cuerpos de seguridad, procuración de justicia o los dedicados a la atención de la violencia contra las mujeres, y
+*II.- La evaluación anual de servidores públicos adscritos a cuerpos de seguridad, procuración de justicia o los dedicados a la atención de la violencia contra las mujeres, y*
 
-III.- …
+*III.- …*
 
 ### TÍTULO CUARTO · DE LOS MECANISMOS GARANTES
 
@@ -1019,11 +1019,11 @@ La manera de sesionar, las atribuciones y funciones de la Mesa de Armonización 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el párrafo segundo, por ARTÍCULO SEXTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo \*39.- …*
+*REFORMA VIGENTE.- Se reforma el párrafo segundo, por ARTÍCULO SEXTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 39.- …*
 
-La Mesa de Armonización Legislativa estará presidida y coordinada por el Instituto de la Mujer para el Estado de Morelos, participando como integrantes de ella el Congreso del Estado y la Consejería Jurídica del Poder Ejecutivo Estatal. A sus sesiones se podrá invitar a instituciones, academias y organizaciones de la sociedad civil que se considere que su participación pueda aportar en el desarrollo de la misma.
+*La Mesa de Armonización Legislativa estará presidida y coordinada por el Instituto de la Mujer para el Estado de Morelos, participando como integrantes de ella el Congreso del Estado y la Consejería Jurídica del Poder Ejecutivo Estatal. A sus sesiones se podrá invitar a instituciones, academias y organizaciones de la sociedad civil que se considere que su participación pueda aportar en el desarrollo de la misma.*
 
-…
+*…*
 
 *REFORMA VIGENTE.- Adicionados dos párrafos por artículo primero del Decreto No. 14, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5695 Alcance, de fecha 2019/04/10. Vigencia 2019/04/11. Antes decía: Para los efectos anticipados de cualquier agravio comparado, la Consejería Jurídica del Estado conformará la Mesa de Armonización Legislativa para la No Discriminación y Erradicación de la Violencia contra las Mujeres, conjuntamente con el Instituto de la Mujer para el Estado de Morelos y el Congreso del Estado, con el objeto de revisar semestralmente los avances legislativos en el país, en la materia, a fin de evitar cualquier declaratoria de alerta de violencia contra las mujeres, con motivo del agravio comparado.*
 
@@ -1049,25 +1049,25 @@ En materia de violencia política contra las mujeres en razón de género, el In
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo \*41.- …*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 41.- …*
 
-Consecuentemente no dictan ni causan estado sobre los bienes o derechos de los probables responsables o infractores y duraran el tiempo que sean necesario, o que dicte la legislación aplicable.
+*Consecuentemente no dictan ni causan estado sobre los bienes o derechos de los probables responsables o infractores y duraran el tiempo que sean necesario, o que dicte la legislación aplicable.*
 
-…
+*…*
 
 *OBSERVACIÓN GENERAL.- En el ARTÍCULO ÚNICO del Decreto No. 535, precisa la reforma integral del presente artículo; sin embargo, dentro del cuerpo de dicho Decreto, se observa que únicamente se reforma el párrafo segundo. Sin que a la fecha exista fe de erratas al respecto.*
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 142 publicado en el Periódico Oficial “Tierra y Libertad” No. 6066 de fecha 2022/04/27. Vigencia: 2022/04/28. Antes decía: Las órdenes de protección son personalísimas e intransferibles, son actos de aplicación urgente en función del interés superior de la víctima de violencia en el ámbito familiar y sexual, son fundamentalmente precautorias y cautelares. Deberán otorgarse por la autoridad o autoridades competentes, inmediatamente que conozcan de los hechos probables constitutivos de infracciones o delitos que impliquen violencia contra las mujeres.*
 
-Consecuentemente no dicta ni causan estado sobre los bienes o derechos de los probables responsables o infractores y duraran por el tiempo que determine la legislación aplicable.
+*Consecuentemente no dicta ni causan estado sobre los bienes o derechos de los probables responsables o infractores y duraran por el tiempo que determine la legislación aplicable.*
 
 *REFORMA SIN VIGENCIA.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas, previas a la expedición del referido Decreto 690. Los puntos resolutivos de las referidas acciones fueron publicadas en el Periódico Oficial “Tierra y Libertad” No. 5868 de fecha 2020/10/14. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente. Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:*
 
-Artículo 41.- Las órdenes de protección son actos fundamentalmente precautorios y cautelares, de aplicación urgente en función del interés superior de la víctima de violencia, con carácter personalísimo e intransferible. Deberán otorgarse por la autoridad o autoridades competentes, inmediatamente que conozcan de los hechos probablemente constitutivos de infracciones o delitos que impliquen violencia contra las mujeres.
+*Artículo 41.- Las órdenes de protección son actos fundamentalmente precautorios y cautelares, de aplicación urgente en función del interés superior de la víctima de violencia, con carácter personalísimo e intransferible. Deberán otorgarse por la autoridad o autoridades competentes, inmediatamente que conozcan de los hechos probablemente constitutivos de infracciones o delitos que impliquen violencia contra las mujeres.*
 
-…
+*…*
 
-En materia de violencia política contra las mujeres en razón de género, el Instituto Morelense de Procesos Electorales y Participación Ciudadana y el Tribunal Electoral del Estado de Morelos, podrán solicitar a las autoridades competentes el otorgamiento de las órdenes a que se refiere este capítulo y decretar las que sean procedentes en el marco de sus atribuciones.
+*En materia de violencia política contra las mujeres en razón de género, el Instituto Morelense de Procesos Electorales y Participación Ciudadana y el Tribunal Electoral del Estado de Morelos, podrán solicitar a las autoridades competentes el otorgamiento de las órdenes a que se refiere este capítulo y decretar las que sean procedentes en el marco de sus atribuciones.*
 
 *REFORMA VIGENTE.- Reformado el párrafo primero y adicionado un párrafo tercero por artículo cuarto del Decreto No. 690, publicado en el Periódico Oficial “Tierra y Libertad” No. 5832, de fecha 2020/06/08. Vigencia: 2020/06/08. Antes decía: Las órdenes de protección son personalísimas e intransferibles, son actos de aplicación urgente en función del interés superior de la víctima de violencia en el ámbito familiar y sexual, son fundamentalmente precautorias y cautelares. Deberán otorgarse por la autoridad o autoridades competentes, inmediatamente que conozcan de los hechos probables constitutivos de infracciones o delitos que impliquen violencia contra las mujeres.*
 
@@ -1091,21 +1091,21 @@ Deberán expedirse de manera inmediata o a más tardar dentro de las 4 horas sig
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 142 publicado en el Periódico Oficial “Tierra y Libertad” No. 6066 de fecha 2022/04/27. Vigencia: 2022/04/28. Antes decía: Las órdenes de protección, señaladas por la presente Ley podrán ser:*
 
-I.- De emergencia: Se basan principalmente en la desocupación inmediata por el agresor del domicilio conyugal, o donde habite la victima independientemente de la acreditación de propiedad o posesión del inmueble, aún en los casos de arrendamiento del mismo; prohibición inmediata al probable responsable a acercarse al domicilio, lugar de trabajo, de estudios, del domicilio de las y los ascendientes o descendientes o cualquier otro que frecuente la víctima, prohibición del agresor a intimidar o molestar a la víctima en su entorno social, así como a cualquier integrante de su familia y el reingreso de la víctima al domicilio una vez que se salvaguarde su seguridad.
+*I.- De emergencia: Se basan principalmente en la desocupación inmediata por el agresor del domicilio conyugal, o donde habite la victima independientemente de la acreditación de propiedad o posesión del inmueble, aún en los casos de arrendamiento del mismo; prohibición inmediata al probable responsable a acercarse al domicilio, lugar de trabajo, de estudios, del domicilio de las y los ascendientes o descendientes o cualquier otro que frecuente la víctima, prohibición del agresor a intimidar o molestar a la víctima en su entorno social, así como a cualquier integrante de su familia y el reingreso de la víctima al domicilio una vez que se salvaguarde su seguridad.*
 
-II.- Preventivas: Se dan a través de la retención de armas de fuego, armas punzocortantes y punzocontundentes que independiente de su uso, hayan sido empleadas para amenazar o lesionar a la víctima o terceros protegidos del agresor, inventario de bienes muebles o inmuebles de propiedad común, uso y goce de bienes muebles que se encuentren en el inmueble que sirva de domicilio de la víctima, entrega de documentos de la víctima y de sus hijas e hijos, acceso al domicilio en común de autoridades que auxilien a la víctima a sacar sus pertenencias y las de sus hijas e hijos, auxilio policiaco de reacción inmediata, conceder a la víctima el resguardo y vigilancia policial que sea necesario para su seguridad y a brindar servicios reeducativos gratuitos, con perspectiva de género al agresor en instituciones públicas debidamente acreditadas.
+*II.- Preventivas: Se dan a través de la retención de armas de fuego, armas punzocortantes y punzocontundentes que independiente de su uso, hayan sido empleadas para amenazar o lesionar a la víctima o terceros protegidos del agresor, inventario de bienes muebles o inmuebles de propiedad común, uso y goce de bienes muebles que se encuentren en el inmueble que sirva de domicilio de la víctima, entrega de documentos de la víctima y de sus hijas e hijos, acceso al domicilio en común de autoridades que auxilien a la víctima a sacar sus pertenencias y las de sus hijas e hijos, auxilio policiaco de reacción inmediata, conceder a la víctima el resguardo y vigilancia policial que sea necesario para su seguridad y a brindar servicios reeducativos gratuitos, con perspectiva de género al agresor en instituciones públicas debidamente acreditadas.*
 
-III.- De Naturaleza Civil: Son todas aquellas que proporcionan alguna suspensión temporal al agresor a la convivencia con sus descendientes, prohibición al agresor a enajenar o hipotecar bienes de su propiedad cuando se trate del domicilio conyugal, posesión exclusiva de la víctima sobre el inmueble que sirvió de domicilio, embargo preventivo de bienes al agresor que deberán inscribirse en el Registro Público de la propiedad a fin de garantizar la pensión alimenticia y obligar a proporcionar alimentos de manera inmediata.
+*III.- De Naturaleza Civil: Son todas aquellas que proporcionan alguna suspensión temporal al agresor a la convivencia con sus descendientes, prohibición al agresor a enajenar o hipotecar bienes de su propiedad cuando se trate del domicilio conyugal, posesión exclusiva de la víctima sobre el inmueble que sirvió de domicilio, embargo preventivo de bienes al agresor que deberán inscribirse en el Registro Público de la propiedad a fin de garantizar la pensión alimenticia y obligar a proporcionar alimentos de manera inmediata.*
 
-Las órdenes de protección de emergencia y preventivas tendrán una temporalidad no mayor de 72 horas; las órdenes de emergencia y las preventivas deberán expedirse dentro de las 8 horas siguientes ambas al momento del conocimiento de los hechos que las generan.
+*Las órdenes de protección de emergencia y preventivas tendrán una temporalidad no mayor de 72 horas; las órdenes de emergencia y las preventivas deberán expedirse dentro de las 8 horas siguientes ambas al momento del conocimiento de los hechos que las generan.*
 
-Así mismo, los mayores de 12 años de edad tendrán la facultad para solicitar a las autoridades competentes designen a un representante para sus solicitudes y acciones, a efecto de que las autoridades correspondientes puedan de manera oficiosa dar el otorgamiento de las ordenes, quienes sean menores de 12 años, sólo podrán solicitar las ordenes a través de sus representantes legales.
+*Así mismo, los mayores de 12 años de edad tendrán la facultad para solicitar a las autoridades competentes designen a un representante para sus solicitudes y acciones, a efecto de que las autoridades correspondientes puedan de manera oficiosa dar el otorgamiento de las ordenes, quienes sean menores de 12 años, sólo podrán solicitar las ordenes a través de sus representantes legales.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo Único del Decreto No. 491 publicado en el Periódico Oficial “Tierra y Libertad” No. 5089 de fecha 2013/05/13. Vigencia 2013/05/14. Antes decía: Las órdenes de protección, emergentes y preventivas que consagra la Ley General, serán aplicadas e instrumentadas por el Sistema Estatal para el Desarrollo Integral de la Familia a través de la Procuraduría de la Defensa del Menor y la Familia, en tanto que las penales o familiares, por el Juez de la materia.*
 
-En el caso de los municipios la aplicación de las órdenes de protección corresponde a la delegación municipal de la Procuraduría de la Defensa del Menor y la Familia y en caso de no existir dicha delegación, serán aplicadas por el Síndico, ambos casos con el auxilio de la policía municipal respectiva de conformidad con el procedimiento y observancia que determine el reglamento o acuerdo conducente que al efecto se emita.
+*En el caso de los municipios la aplicación de las órdenes de protección corresponde a la delegación municipal de la Procuraduría de la Defensa del Menor y la Familia y en caso de no existir dicha delegación, serán aplicadas por el Síndico, ambos casos con el auxilio de la policía municipal respectiva de conformidad con el procedimiento y observancia que determine el reglamento o acuerdo conducente que al efecto se emita.*
 
-En caso de denuncia penal y dentro de la etapa de averiguación previa, la aplicación de las órdenes de protección corresponde al Ministerio Público, con auxilio de la policía, de conformidad con el procedimiento y observancia que determine el reglamento o acuerdo conducente que para tal efecto se emita.
+*En caso de denuncia penal y dentro de la etapa de averiguación previa, la aplicación de las órdenes de protección corresponde al Ministerio Público, con auxilio de la policía, de conformidad con el procedimiento y observancia que determine el reglamento o acuerdo conducente que para tal efecto se emita.*
 
 ###### Artículo 42 Bis.
 
@@ -1117,11 +1117,11 @@ Quien tenga el deber jurídico de denunciar y no lo haga, será acreedor a las s
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 142 publicado en el Periódico Oficial “Tierra y Libertad” No. 6066 de fecha 2022/04/27. Vigencia: 2022/04/28. Antes decía: Corresponde a las autoridades competentes en los ámbitos estatal y municipal, otorgar órdenes de emergencia y preventivas de la presente Ley, quienes deberán tomar en consideración lo siguiente:*
 
-I. El riesgo y peligro existente.
+*I. El riesgo y peligro existente.*
 
-II. La seguridad de la víctima.
+*II. La seguridad de la víctima.*
 
-III. Los elementos con que se cuente.
+*III. Los elementos con que se cuente.*
 
 *REFORMA VIGENTE.- Adicionado por artículo Único del Decreto No. 491 publicado en el Periódico Oficial “Tierra y Libertad” No. 5089 de fecha 2013/05/13. Vigencia 2013/05/14.*
 
@@ -1357,7 +1357,9 @@ Las órdenes de protección podrán ser dictadas de oficio o a solicitud de la m
 
 *REFORMA VIGENTE.- Adicionado por artículo segundo del Decreto No. 142 publicado en el Periódico Oficial “Tierra y Libertad” No. 6066 de fecha 2022/04/27. Vigencia: 2022/04/28.*
 
-Artículo 42 Sexdecies.- Por ninguna circunstancia las autoridades administrativas, el ministerio público o el órgano jurisdiccional notificará de sus actuaciones a la persona agresora a través de la víctima.
+###### Artículo 42 Sexdecies.
+
+Por ninguna circunstancia las autoridades administrativas, el ministerio público o el órgano jurisdiccional notificará de sus actuaciones a la persona agresora a través de la víctima.
 
 Cualquier notificación es responsabilidad exclusiva de la autoridad de conocimiento.
 
@@ -1367,25 +1369,33 @@ Las autoridades que intervengan en el cumplimiento de una orden, también serán
 
 *REFORMA VIGENTE.- Adicionado por artículo segundo del Decreto No. 142 publicado en el Periódico Oficial “Tierra y Libertad” No. 6066 de fecha 2022/04/27. Vigencia: 2022/04/28.*
 
-Artículo 42 Septendecies.- A ninguna mujer o niña y sus hijas e hijos en situación de violencia, que solicite orden de protección se le podrá requerir que acredite su situación migratoria, ni cualquier otro elemento que impida su derecho al acceso a la justicia y la protección.
+###### Artículo 42 Septendecies.
+
+A ninguna mujer o niña y sus hijas e hijos en situación de violencia, que solicite orden de protección se le podrá requerir que acredite su situación migratoria, ni cualquier otro elemento que impida su derecho al acceso a la justicia y la protección.
 
 *NOTAS:*
 
 *REFORMA VIGENTE.- Adicionado por artículo segundo del Decreto No. 142 publicado en el Periódico Oficial “Tierra y Libertad” No. 6066 de fecha 2022/04/27. Vigencia: 2022/04/28.*
 
-Artículo 42 Octodecies.- Las órdenes de protección, además de lo establecido en el artículo 18, fracción IV de esta Ley, deberán ser registradas en el Banco Nacional de Datos e Información sobre Casos de Violencia contra las Mujeres.
+###### Artículo 42 Octodecies.
+
+Las órdenes de protección, además de lo establecido en el artículo 18, fracción IV de esta Ley, deberán ser registradas en el Banco Nacional de Datos e Información sobre Casos de Violencia contra las Mujeres.
 
 *NOTAS:*
 
 *REFORMA VIGENTE.- Adicionado por artículo segundo del Decreto No. 142 publicado en el Periódico Oficial “Tierra y Libertad” No. 6066 de fecha 2022/04/27. Vigencia: 2022/04/28.*
 
-Artículo 42 Novodecies.- La Procuraduría de Protección de Niñas, Niños, Adolescentes y la Familia, deberá solicitar las órdenes de protección a las autoridades correspondientes de manera oficiosa de conformidad con las disposiciones normativas aplicables.
+###### Artículo 42 Novodecies.
+
+La Procuraduría de Protección de Niñas, Niños, Adolescentes y la Familia, deberá solicitar las órdenes de protección a las autoridades correspondientes de manera oficiosa de conformidad con las disposiciones normativas aplicables.
 
 *NOTAS:*
 
 *REFORMA VIGENTE.- Adicionado por artículo segundo del Decreto No. 142 publicado en el Periódico Oficial “Tierra y Libertad” No. 6066 de fecha 2022/04/27. Vigencia: 2022/04/28.*
 
-Artículo 42 Vicies.- En caso de que la persona agresora incumpla la orden de protección, se emitirán las medidas de apremio conforme a la legislación aplicable.
+###### Artículo 42 Vicies.
+
+En caso de que la persona agresora incumpla la orden de protección, se emitirán las medidas de apremio conforme a la legislación aplicable.
 
 Asimismo, se reforzarán las acciones que se contemplaron en un primer momento con la finalidad de salvaguardar la vida y seguridad de las mujeres y niñas.
 
@@ -1415,7 +1425,7 @@ Dichas comisiones estarán integradas por las personas que confirman el Sistema 
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 45.- …*
 
-Dichas comisiones estarán integradas por los miembros del Sistema Estatal, con arreglo a la presente ley y los que determinen los ordenamientos que crean los consejos temáticos, que mediante el acuerdo respectivo se adhieran a dicho Sistema.
+*Dichas comisiones estarán integradas por los miembros del Sistema Estatal, con arreglo a la presente ley y los que determinen los ordenamientos que crean los consejos temáticos, que mediante el acuerdo respectivo se adhieran a dicho Sistema.*
 
 *OBSERVACIÓN GENERAL.- En el ARTÍCULO ÚNICO del Decreto No. 535, precisa la reforma integral del presente artículo; sin embargo, dentro del cuerpo de dicho Decreto, se observa que únicamente se reforma el párrafo segundo. Sin que a la fecha exista fe de erratas al respecto.*
 
@@ -1459,89 +1469,89 @@ El Sistema Estatal sesionará de forma ordinaria cuando menos tres veces al año
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo \*46. El Sistema Estatal estará integrado por las personas titulares de las siguientes Secretarías, Dependencias y organismos auxiliares, recayendo su suplencia en el servidor público que designe al efecto con nivel jerárquico necesario para la toma de decisiones:*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 46. El Sistema Estatal estará integrado por las personas titulares de las siguientes Secretarías, Dependencias y organismos auxiliares, recayendo su suplencia en el servidor público que designe al efecto con nivel jerárquico necesario para la toma de decisiones:*
 
-I. a la XV. …
+*I. a la XV. …*
 
-…
+*…*
 
-…
+*…*
 
 *OBSERVACIÓN GENERAL.- En el ARTÍCULO ÚNICO del Decreto No. 535, precisa la reforma integral del presente artículo; sin embargo, dentro del cuerpo de dicho Decreto, se observa que únicamente se reforma el párrafo inicial. Sin que a la fecha exista fe de erratas al respecto.*
 
-*REFORMA VIGENTE.- Se reforma el artículo 46, por ARTÍCULO SEXTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo \*46.- - El Sistema Estatal estará integrado por las personas titulares de las siguientes Secretarías, Dependencias y Entidades, recayendo su suplencia en el servidor público que designe al efecto con nivel jerárquico necesario para la toma de decisiones:*
+*REFORMA VIGENTE.- Se reforma el artículo 46, por ARTÍCULO SEXTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 46.- - El Sistema Estatal estará integrado por las personas titulares de las siguientes Secretarías, Dependencias y Entidades, recayendo su suplencia en el servidor público que designe al efecto con nivel jerárquico necesario para la toma de decisiones:*
 
-I.- La Secretaría de Gobierno, que lo presidirá;
+*I.- La Secretaría de Gobierno, que lo presidirá;*
 
-II.- La Secretaría de Hacienda;
+*II.- La Secretaría de Hacienda;*
 
-III.- La Secretaría de Educación;
+*III.- La Secretaría de Educación;*
 
-IV.- La Secretaría de Salud;
+*IV.- La Secretaría de Salud;*
 
-V.- La Comisión Estatal de Seguridad Pública;
+*V.- La Comisión Estatal de Seguridad Pública;*
 
-VI.- La Comisión Ejecutiva de Atención y Reparación a Víctimas del Estado de Morelos;
+*VI.- La Comisión Ejecutiva de Atención y Reparación a Víctimas del Estado de Morelos;*
 
-VII.- La Fiscalía General del Estado de Morelos;
+*VII.- La Fiscalía General del Estado de Morelos;*
 
-VIII.- El Instituto de la Mujer para el Estado de Morelos, que ocupará la Secretaría Ejecutiva del Sistema;
+*VIII.- El Instituto de la Mujer para el Estado de Morelos, que ocupará la Secretaría Ejecutiva del Sistema;*
 
-IX.- El Sistema Estatal para el Desarrollo Integral de la Familia;
+*IX.- El Sistema Estatal para el Desarrollo Integral de la Familia;*
 
-X.- La Secretaría de Desarrollo Económico y del Trabajo;
+*X.- La Secretaría de Desarrollo Económico y del Trabajo;*
 
-XI.- La Secretaría de Desarrollo Social;
+*XI.- La Secretaría de Desarrollo Social;*
 
-XII.- La Secretaría de Desarrollo Agropecuario;
+*XII.- La Secretaría de Desarrollo Agropecuario;*
 
-XII.- El Instituto de Desarrollo y Fortalecimiento Municipal, y
+*XII.- El Instituto de Desarrollo y Fortalecimiento Municipal, y*
 
-XIV.- La Comisión de Igualdad de Género del Congreso del Estado de Morelos.
+*XIV.- La Comisión de Igualdad de Género del Congreso del Estado de Morelos.*
 
-Lo anterior sin perjuicio de la participación que se requiera de las personas titulares del resto de las Secretarías, Dependencias y Entidades que forman parte de la Administración Pública Estatal, quienes podrán ser convocadas cuando los asuntos a tratar en las sesiones correspondientes sean de su competencia y conforme a lo dispuesto en el Reglamento de la presente Ley.
+*Lo anterior sin perjuicio de la participación que se requiera de las personas titulares del resto de las Secretarías, Dependencias y Entidades que forman parte de la Administración Pública Estatal, quienes podrán ser convocadas cuando los asuntos a tratar en las sesiones correspondientes sean de su competencia y conforme a lo dispuesto en el Reglamento de la presente Ley.*
 
-El Sistema Estatal sesionará de forma ordinaria cuando menos tres veces al año, sin perjuicio de que celebre sesiones extraordinarias de acuerdo a lo que señale el Reglamento de la presente Ley.
+*El Sistema Estatal sesionará de forma ordinaria cuando menos tres veces al año, sin perjuicio de que celebre sesiones extraordinarias de acuerdo a lo que señale el Reglamento de la presente Ley.*
 
 *REFORMA VIGENTE.- Derivado de la resolución de la acción de inconstitucionalidad 139/2020 y sus acumuladas 142/2020, 223/2020 y 226/2020, se declaró la invalidez del Decreto Número seiscientos noventa, por el que se reforman diversos artículos, se adicionan y derogan diversas disposiciones del Código de Instituciones y Procedimientos Electorales para el Estado de Morelos; y de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Morelos, en materia de violencia política contra las mujeres en razón de género y paridad; publicado en el Periódico Oficial “Tierra y Libertad” No. 5832 de fecha 2020/06/08. La declaratoria de invalidez comenzó a surtir sus efectos a partir de la notificación de los puntos resolutivos de la sentencia al Congreso del Estado de Morelos, dando lugar a la reviviscencia de las normas, previas a la expedición del referido Decreto 690. Los puntos resolutivos y la sentencia definitiva fueron publicados en el Periódico Oficial “Tierra y Libertad” No. 5868, 5923 y 5938, de fechas 2020/10/14, 2021/03/03 y 2021/05/05, respectivamente.Las disposiciones jurídicas reformadas por el Decreto en comento y declaradas inválidas son las siguientes:*
 
-Artículo 46.- …
+*Artículo 46.- …*
 
-I.- a la XII.- …
+*I.- a la XII.- …*
 
-XIII.- El Instituto Morelense de Procesos Electorales y Participación Ciudadana;
+*XIII.- El Instituto Morelense de Procesos Electorales y Participación Ciudadana;*
 
-XIV.- El Instituto de Desarrollo y Fortalecimiento Municipal, y
+*XIV.- El Instituto de Desarrollo y Fortalecimiento Municipal, y*
 
-XV.- La Comisión de Igualdad de Género del Congreso del Estado de Morelos.
+*XV.- La Comisión de Igualdad de Género del Congreso del Estado de Morelos.*
 
 *REFORMA VIGENTE.- Reformadas las fracciones X y XIV por artículo primero del Decreto No. 470, publicado en el Periódico Oficial “Tierra y Libertad” No. 5738 Alcance, de fecha 2019/08/28. Vigencia: 2019/08/29. Antes decía: X.- La Secretaría del Trabajo;*
 
-XIV.- La Comisión de Equidad de Género del Congreso del Estado de Morelos.
+*XIV.- La Comisión de Equidad de Género del Congreso del Estado de Morelos.*
 
 *REFORMA VIGENTE.- Reformado (Sin vigencia fracciones X y XIV) por artículo primero del Decreto No. 14, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5695 Alcance, de fecha 2019/04/10. Antes decía: El Sistema Estatal estará integrado por las y los titulares de las siguientes dependencias, recayendo su suplencia en el servidor público de inmediata jerarquía inferior que éstos designen:*
 
-I.- Secretaría de Gobierno;
+*I.- Secretaría de Gobierno;*
 
-II.- Secretaría de Hacienda.
+*II.- Secretaría de Hacienda.*
 
-III.- Secretaría de Educación;
+*III.- Secretaría de Educación;*
 
-IV.- Secretaría de Salud;
+*IV.- Secretaría de Salud;*
 
-V.- Comisión Estatal de Seguridad Pública;
+*V.- Comisión Estatal de Seguridad Pública;*
 
-VI.- Fiscalía General del Estado de Morelos;
+*VI.- Fiscalía General del Estado de Morelos;*
 
-VII.- Instituto de la Mujer para el Estado de Morelos;
+*VII.- Instituto de la Mujer para el Estado de Morelos;*
 
-VIII.- El o la Directora General del Sistema Estatal para el Desarrollo Integral de la Familia, e
+*VIII.- El o la Directora General del Sistema Estatal para el Desarrollo Integral de la Familia, e*
 
-IX.- Instituto de Desarrollo y Fortalecimiento Municipal.
+*IX.- Instituto de Desarrollo y Fortalecimiento Municipal.*
 
-X.- La Presidenta de la Comisión de Equidad y Género del Congreso del Estado de Morelos.
+*X.- La Presidenta de la Comisión de Equidad y Género del Congreso del Estado de Morelos.*
 
-Dicho Sistema Estatal será presidido por el Secretario de Gobierno, recayendo la Secretaría Ejecutiva del mismo, en la titular del Instituto de la Mujer para el Estado de Morelos, el cual sesionará de forma ordinaria cuando menos tres veces al año, sin perjuicio de que celebre sesiones extraordinarias de acuerdo a lo que señale el reglamento de la presente ley.
+*Dicho Sistema Estatal será presidido por el Secretario de Gobierno, recayendo la Secretaría Ejecutiva del mismo, en la titular del Instituto de la Mujer para el Estado de Morelos, el cual sesionará de forma ordinaria cuando menos tres veces al año, sin perjuicio de que celebre sesiones extraordinarias de acuerdo a lo que señale el reglamento de la presente ley.*
 
 *REFORMA SIN VIGENCIA.- Reformada la fracción II, por artículo único del Decreto No. 2751, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5319, de fecha 2015/08/19. Vigencia: 2015/08/20. Antes decía: II.- Secretaría de Finanzas y Planeación;*
 
@@ -1589,11 +1599,11 @@ VIII.- El subprograma de capacitación.
 
 *REFORMA VIGENTE.- Se reforma la fracción VI por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 49.- …*
 
-I.- a la V.- …
+*I.- a la V.- …*
 
-VI.- Los responsables de ejecución;
+*VI.- Los responsables de ejecución;*
 
-VII.- y VIII.- …
+*VII.- y VIII.- …*
 
 ###### Artículo 50.
 
@@ -1625,9 +1635,9 @@ XI.- Las acciones y programas a ejecutar para la atención y rehabilitación de 
 
 *REFORMA VIGENTE.- Reformadas las fracciones VIII, IX, X y adicionada una fracción XI por artículo primero del Decreto No. 14, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5695 Alcance, de fecha 2019/04/10. Vigencia 2019/04/11. Antes decía: VIII.- Los avances en materia de armonización normativa y judicial, y*
 
-IX.- La operación de las dependencias e instituciones encargadas de la atención de la violencia contra las mujeres.
+*IX.- La operación de las dependencias e instituciones encargadas de la atención de la violencia contra las mujeres.*
 
-X.- Se llevará a cabo seguimiento a los medios de comunicación para evitar que se fomenten la violencia de género, estos deberán promover la erradicación de todo tipo de violencia, fortaleciendo el respeto a los derechos humanos y la dignidad de las mujeres.
+*X.- Se llevará a cabo seguimiento a los medios de comunicación para evitar que se fomenten la violencia de género, estos deberán promover la erradicación de todo tipo de violencia, fortaleciendo el respeto a los derechos humanos y la dignidad de las mujeres.*
 
 *REFORMA SIN VIGENCIA.- Adicionada la fracción X por artículo Único del Decreto No. 2171, publicado en el Periódico Oficial “Tierra y Libertad” No. 5224 de fecha 2014/10/08. Vigencia 2014/10/09.*
 
@@ -1653,15 +1663,15 @@ También deberán notificar sobre los acuerdos de reparación celebrados y las s
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado tácitamente por Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo \*50 ter. Las autoridades jurisdiccionales competentes notificarán de inmediato a la Secretaría de Seguridad y Protección Ciudadana, de los agresores que tengan sentencia firme por alguno de los delitos previstos en el artículo anterior.*
+*REFORMA VIGENTE.- Reformado tácitamente por Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 50 ter. Las autoridades jurisdiccionales competentes notificarán de inmediato a la Secretaría de Seguridad y Protección Ciudadana, de los agresores que tengan sentencia firme por alguno de los delitos previstos en el artículo anterior.*
 
-…
+*…*
 
 *OBSERVACIÓN GENERAL.- El ARTÍCULO ÚNICO del Decreto No. 535, no prevé expresamente la reforma del presente artículo; sin embargo, en el cuerpo del articulado si se prevé. Sin que a la fecha exista fe de erratas al respecto.*
 
 *REFORMA VIGENTE.- Se reforma el artículo 50 ter, por ARTÍCULO SEXTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 50 ter. Las autoridades jurisdiccionales competentes notificarán de inmediato a la Comisión Estatal de Seguridad Pública, de los agresores que tengan sentencia firme por alguno de los delitos previstos en el artículo anterior.*
 
-También deberán notificar sobre los acuerdos de reparación celebrados y las sentencias derivadas de procedimiento abreviado.
+*También deberán notificar sobre los acuerdos de reparación celebrados y las sentencias derivadas de procedimiento abreviado.*
 
 ###### Artículo 50 quater.
 
@@ -1681,15 +1691,15 @@ VI. Pena privativa de libertad estipulada.
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado tácitamente por Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo \*50 quater.- La Secretaría de Seguridad y Protección Ciudadana integrará una ficha del agresor sentenciado que deberá contener, cuando menos, lo siguiente:*
+*REFORMA VIGENTE.- Reformado tácitamente por Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 50 quater.- La Secretaría de Seguridad y Protección Ciudadana integrará una ficha del agresor sentenciado que deberá contener, cuando menos, lo siguiente:*
 
-I. a la IV. …
+*I. a la IV. …*
 
 *OBSERVACIÓN GENERAL.- El ARTÍCULO ÚNICO del Decreto No. 535, no prevé expresamente la reforma del presente artículo; sin embargo, en el cuerpo del articulado si se prevé. Sin que a la fecha exista fe de erratas al respecto.*
 
 *REFORMA VIGENTE.- Se reforma el párrafo primero, por ARTÍCULO SEXTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 50 quater.- La Comisión Estatal de Seguridad Pública, integrará una ficha del agresor sentenciado que deberá contener, cuando menos, lo siguiente:*
 
-I. a la VI. …
+*I. a la VI. …*
 
 ###### Artículo 50 quintus.
 
@@ -1733,9 +1743,9 @@ Las facultades antes señaladas serán desempeñadas a través de la Secretaría
 
 *REFORMA VIGENTE.- Se reforma el párrafo inicial y final, por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 51.- El Ejecutivo Estatal para el cumplimiento de los ejes de acción de prevención, atención, sanción y erradicación de la violencia contra las mujeres, deberá:*
 
-I.- a la XI.- …
+*I.- a la XI.- …*
 
-Las facultades antes señaladas serán desempeñadas a través de las dependencias de la Administración Pública Estatal, en el ámbito de sus respectivas competencias, debiendo en todo momento ser supervisadas por el Titular del Ejecutivo del Estado.
+*Las facultades antes señaladas serán desempeñadas a través de las dependencias de la Administración Pública Estatal, en el ámbito de sus respectivas competencias, debiendo en todo momento ser supervisadas por el Titular del Ejecutivo del Estado.*
 
 ##### SECCIÓN SEGUNDA · DE LA SECRETARÍA DE GOBIERNO
 
@@ -1773,11 +1783,11 @@ XIII.- Las demás previstas para el cumplimiento de la presente ley.
 
 *REFORMA VIGENTE.- Se reforma tácitamente la fracción VIII por Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 52.- …*
 
-I.- a la VII.- …
+*I.- a la VII.- …*
 
-VIII.- Para el cumplimiento de todas y cada una de las atribuciones que le confiere la ley, se vinculará con el Instituto de la Mujer para el Estado de Morelos, al que corresponde la ejecución de la política permanente de coordinación entre las dependencias e instancias de la Administración Pública Estatal así como de vinculación con las autoridades municipales;
+*VIII.- Para el cumplimiento de todas y cada una de las atribuciones que le confiere la ley, se vinculará con el Instituto de la Mujer para el Estado de Morelos, al que corresponde la ejecución de la política permanente de coordinación entre las dependencias e instancias de la Administración Pública Estatal así como de vinculación con las autoridades municipales;*
 
-IX.- a la XIII.- …
+*IX.- a la XIII.- …*
 
 *OBSERVACIÓN GENERAL.- El ARTÍCULO ÚNICO del Decreto No. 535, no prevé expresamente la reforma a la fracción VIII; sin embargo, en el cuerpo del articulado si se prevé. Sin que a la fecha exista fe de erratas al respecto.*
 
@@ -1841,19 +1851,19 @@ X.- Las demás previstas para el cumplimiento de la presente ley.
 
 *REFORMA VIGENTE: Se reforman las fracciones II, III, IV y VI del artículo 54 del presente ordenamiento, por ARTÍCULO SEGUNDO dispositivo del Decreto 1870, publicado en el Periódico Oficial “Tierra y Libertad” No. 6343, de fecha 2024/09/04. Vigencia: 2024/01/01. Antes decía: Artículo 54.- …*
 
-I. …
+*I. …*
 
-II.- Incluir en sus políticas, programas y contenidos educativos, los ejes de acción de prevención y erradicación de la violencia contra las mujeres, con apoyo en la equidad de género, el aprendizaje emocional y la resolución pacífica de conflictos.
+*II.- Incluir en sus políticas, programas y contenidos educativos, los ejes de acción de prevención y erradicación de la violencia contra las mujeres, con apoyo en la equidad de género, el aprendizaje emocional y la resolución pacífica de conflictos.*
 
-III.- Informar y sensibilizar a la población estudiantil, docente, comunidad de planteles, oficinas sobre género, equidad y violencia en sus diferentes tipos y ámbitos, dentro de las acciones que se realizan para apoyar el desarrollo integral de los estudiantes, impulsando un área especifica enfocada a estos aspectos;
+*III.- Informar y sensibilizar a la población estudiantil, docente, comunidad de planteles, oficinas sobre género, equidad y violencia en sus diferentes tipos y ámbitos, dentro de las acciones que se realizan para apoyar el desarrollo integral de los estudiantes, impulsando un área especifica enfocada a estos aspectos;*
 
-IV.- Incorporar específicamente en los programas educativos y contenidos, en todos los niveles de instrucción, el respeto a los derechos de las mujeres y modificar los conceptos culturales que impliquen prejuicios y fomenten la inferioridad o superioridad de uno de los sexos;
+*IV.- Incorporar específicamente en los programas educativos y contenidos, en todos los niveles de instrucción, el respeto a los derechos de las mujeres y modificar los conceptos culturales que impliquen prejuicios y fomenten la inferioridad o superioridad de uno de los sexos;*
 
-V. …
+*V. …*
 
-VI. Garantizar el derecho de acceso de las mujeres a la educación, a la alfabetización además de favorecer su permanencia y la conclusión de sus estudios en todos los niveles, a través del otorgamiento de becas, apoyos e incentivos;
+*VI. Garantizar el derecho de acceso de las mujeres a la educación, a la alfabetización además de favorecer su permanencia y la conclusión de sus estudios en todos los niveles, a través del otorgamiento de becas, apoyos e incentivos;*
 
-VII. a la X. …
+*VII. a la X. …*
 
 *REFORMA VIGENTE.- Reformadas la fracción I por artículo primero del Decreto No. 14, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5695 Alcance, de fecha 2019/04/10. Antes decía: I.- Contemplar en las políticas educativas los principios de igualdad, equidad y no discriminación entre mujeres y hombres y el respeto pleno a los derechos de las mujeres;*
 
@@ -1891,7 +1901,7 @@ XII.- Las demás previstas para el cumplimiento de la presente ley.
 
 *REFORMA VIGENTE.- Reformada la fracción VI y derogada la fracción VII por artículo ÚNICO del Decreto No. 2171, publicado en el Periódico Oficial “Tierra y Libertad” No. 5224 de fecha 2014/10/08. Vigencia 2014/10/09. Antes decían: VI.- Establecer programas de capacitación anual para el personal del sector salud, respecto de la detección de la violencia contra las mujeres, garantizando la atención a las víctimas;*
 
-VII.- Aplicar las normas oficiales mexicanas vigentes en materia de prestación de servicios de salud y criterios para la atención médica de la violencia en el ámbito familiar;
+*VII.- Aplicar las normas oficiales mexicanas vigentes en materia de prestación de servicios de salud y criterios para la atención médica de la violencia en el ámbito familiar;*
 
 ##### SECCIÓN SEXTA · DE LA SECRETARÍA DE SEGURIDAD Y PROTECCIÓN CIUDADANA
 
@@ -1929,9 +1939,9 @@ XI.- Cumplir con todas y cada una de las atribuciones que le confiere la normati
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el párrafo primero, por ARTÍCULO SEXTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo \*56.- Corresponde a la Comisión Estatal de Seguridad Pública:*
+*REFORMA VIGENTE.- Se reforma el párrafo primero, por ARTÍCULO SEXTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 56.- Corresponde a la Comisión Estatal de Seguridad Pública:*
 
-I. a la XI. …
+*I. a la XI. …*
 
 *REFORMA VIGENTE.- Reformado el primer párrafo por artículo Décimo del Decreto No.1310, publicado en el Periódico Oficial “Tierra y Libertad” No. 5172 de fecha 2014/03/26. Vigencia 2014/03/27. Antes decía: Corresponde a la Secretaría de Seguridad Pública:*
 
@@ -2023,15 +2033,15 @@ XXI. Las demás previstas en el cumplimiento de la presente ley.
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se adicionan las fracciones XIX y XX, recorriéndose en su orden la subsecuente para ser XXI, por ARTÍCULO ÚNICO del Decreto No. 1133, publicado en el Periódico Oficial “Tierra y Libertad”, número 6558, de fecha 2026/05/13. Vigencia: 2026/05/14. Antes decía: Artículo \*57.- …*
+*REFORMA VIGENTE.- Se adicionan las fracciones XIX y XX, recorriéndose en su orden la subsecuente para ser XXI, por ARTÍCULO ÚNICO del Decreto No. 1133, publicado en el Periódico Oficial “Tierra y Libertad”, número 6558, de fecha 2026/05/13. Vigencia: 2026/05/14. Antes decía: Artículo 57.- …*
 
-I. a la XVII. …
+*I. a la XVII. …*
 
-XVIII. …
+*XVIII. …*
 
-La información integrada en esta base deberá ser reguardada y únicamente podrá ser utilizada para la confrontación de información genética entre cuerpos no identificados y personas desaparecidas; y
+*La información integrada en esta base deberá ser reguardada y únicamente podrá ser utilizada para la confrontación de información genética entre cuerpos no identificados y personas desaparecidas; y*
 
-XIX. Las demás previstas en el cumplimiento de la presente ley.
+*XIX. Las demás previstas en el cumplimiento de la presente ley.*
 
 *REFORMA VIGENTE.- Reformada la fracción III por artículo único del Decreto No. 1769, publicado en el Periódico Oficial “Tierra y Libertad” No. 5237 de fecha 2014/11/19. Vigencia 2014/11/20. Antes decía: III.- Facilitar el ejercicio de los derechos de las víctimas de violencia contra las mujeres en sus diferentes tipos y modalidades, previstos en el apartado B del artículo 20 de la Constitución Política de los Estados Unidos Mexicanos, de acuerdo con la Ley Orgánica de la Procuraduría General de Justicia del Estado de Morelos;*
 
@@ -2121,7 +2131,7 @@ Corresponde a la Comisión de Igualdad de Género del Congreso del Estado:
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 58 bis.- Corresponde a la Comisión de Equidad de Género del Congreso del Estado:*
 
-1.- y 2.- …
+*1.- y 2.- …*
 
 *OBSERVACIÓN GENERAL.- En el ARTÍCULO ÚNICO del Decreto No. 535, precisa la reforma integral del presente artículo; sin embargo, dentro del cuerpo de dicho Decreto, se observa que únicamente se reforma el párrafo inicial. Sin que a la fecha exista fe de erratas al respecto.*
 
@@ -2155,13 +2165,13 @@ VIII.- Las demás previstas para el cumplimiento de esta ley.
 
 *REFORMA VIGENTE.- Se reforman las fracciones VI y VII, por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 59.- …*
 
-I.- a la V.- …
+*I.- a la V.- …*
 
-VI.- Capacitar anualmente al personal a su cargo sobre la igualdad de oportunidades, la no discriminación y erradicación de la violencia contra las mujeres;
+*VI.- Capacitar anualmente al personal a su cargo sobre la igualdad de oportunidades, la no discriminación y erradicación de la violencia contra las mujeres;*
 
-VII.- Capacitar y sensibilizar al personal para proporcionar una atención con perspectiva de género, en especial la atención urgente a las mujeres y niñas víctimas de la violencia, y
+*VII.- Capacitar y sensibilizar al personal para proporcionar una atención con perspectiva de género, en especial la atención urgente a las mujeres y niñas víctimas de la violencia, y*
 
-VIII.- …
+*VIII.- …*
 
 ##### SECCIÓN DÉCIMA · DE LA SECRETARÍA DE DESARROLLO ECONÓMICO Y
 
@@ -2195,13 +2205,13 @@ VIII.- Las demás previstas para el cumplimiento de la presente Ley
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformada la fracción II por ARTÍCULO SEGUNDO dispositivo del Decreto No. 543, publicado en el Periódico Oficial “Tierra y Libertad”, número 6476, de fecha 2025/10/15. Vigencia: 2025/10/16. Antes decía: Artículo \*59 Bis.- …*
+*REFORMA VIGENTE.- Reformada la fracción II por ARTÍCULO SEGUNDO dispositivo del Decreto No. 543, publicado en el Periódico Oficial “Tierra y Libertad”, número 6476, de fecha 2025/10/15. Vigencia: 2025/10/16. Antes decía: Artículo 59 Bis.- …*
 
-I.- …
+*I.- …*
 
-II.- Diseñar, con una visión transversal, la política integral con perspectiva de género orientada a la prevención, atención, sanción y erradicación de la violencia laboral contra las mujeres;
+*II.- Diseñar, con una visión transversal, la política integral con perspectiva de género orientada a la prevención, atención, sanción y erradicación de la violencia laboral contra las mujeres;*
 
-III.- a la VIII.- …
+*III.- a la VIII.- …*
 
 *REFORMA VIGENTE.- Reformado el párrafo primero por artículo primero del Decreto No. 470, publicado en el Periódico Oficial “Tierra y Libertad” No. 5738 Alcance, de fecha 2019/08/28. Vigencia: 2019/08/29. Antes decía: Corresponde a la Secretaría del Trabajo:*
 
@@ -2239,9 +2249,9 @@ IX.- Las demás previstas para el cumplimiento de la presente Ley
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el párrafo primero, por ARTÍCULO SEXTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo \*59 Ter.- Corresponde a la Secretaría de Desarrollo Social:*
+*REFORMA VIGENTE.- Se reforma el párrafo primero, por ARTÍCULO SEXTO dispositivo del Decreto No. 05, publicado en el Periódico Oficial “Tierra y Libertad” número 6349 Extraordinaria, de fecha 2024/09/30. Vigencia: 2024/09/30. Antes decía: Artículo 59 Ter.- Corresponde a la Secretaría de Desarrollo Social:*
 
-I. a la IX. …
+*I. a la IX. …*
 
 *REFORMA VIGENTE.- Adicionado por artículo primero del Decreto No. 14, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5695 Alcance, de fecha 2019/04/10. Vigencia 2019/04/11.*
 
@@ -2343,13 +2353,13 @@ XIII.-Los municipios que cuenten con alerta de violencia de género contra las m
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformada la fracción VI por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo \*60.- …*
+*REFORMA VIGENTE.- Reformada la fracción VI por ARTÍCULO ÚNICO del Decreto No. 535, publicado en el Periódico Oficial “Tierra y Libertad”, número 6474 Alcance, de fecha 2025/10/01. Vigencia: 2025/10/02. Antes decía: Artículo 60.- …*
 
-I.- a la V.- …
+*I.- a la V.- …*
 
-VI.- Promover en coordinación con el Estado cursos anuales de capacitación a servidores y funcionarios públicos que atiendan a mujeres víctimas de la violencia;
+*VI.- Promover en coordinación con el Estado cursos anuales de capacitación a servidores y funcionarios públicos que atiendan a mujeres víctimas de la violencia;*
 
-VII.- a la XIII.- …
+*VII.- a la XIII.- …*
 
 *REFORMA VIGENTE.- Se adiciona la fracción XIII del artículo 60, por artículo Único del Decreto No. 706, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6170, de fecha: 2023/02/15.*
 
@@ -2927,7 +2937,7 @@ SEXTA. Para el cumplimiento de la presente Ley, la Persona Titular del Poder Eje
 
 SÉPTIMA. Las atribuciones conferidas en otros ordenamientos jurídicos o instrumentos que se refieran a la Secretaría de Obras Públicas, Secretaría de Turismo y Cultura, a la Secretaría de Desarrollo Social y a la Comisión Estatal de Seguridad Pública, se entenderán asignadas y referidas a la Secretaría de Infraestructura, a la Secretaría de Turismo, a la Secretaría de Cultura, a la Secretaría de Bienestar y a la Secretaría de Seguridad y Protección Ciudadana, respectivamente; lo que implica también la asignación correspondiente de todos los recursos humanos, materiales, organizacionales, financieros y presupuestarios, en términos de la normativa aplicable.
 
-OCTAVA. Las funciones, facultades, derechos y obligaciones establecidos a cargo de la Secretaría de Obras Públicas, de la Secretaría de Desarrollo Social, de la Secretaría de Movilidad y Transporte, y a la Comisión Estatal de Seguridad Pública en cualquier ordenamiento legal, así como en contratos, convenios o acuerdos celebrados con Secretarías, Dependencias o Entidades de la Administración Pública Estatal, Federal y de los Municipios, o con cualquier persona física o moral, continuarán a cargo de la Secretaría de Infraestructura, de la Secretaría de Bienestar, de la Secretaría de Gobierno y de la Secretaría de Seguridad y Protección Ciudadana, respectivamente, por virtud de las facultades y atribuciones conferidas a éstas mediante el presente Decreto.
+OCTAVA. Las funciones, facultades, derechos y obligaciones establecidos a cargo de la Secretaría de Obras Públicas, de la Secretaría de Desarrollo Social, de la Secretaría de Movilidad y Transporte, y a la Comisión Estatal de Seguridad Pública en cualquier ordenamiento legal, así como en contratos, convenios o acuerdos celebrados con Secretarías, Dependencias o Entidades de la Administración Pública Estatal, Federal y de los Municipios, o con cualquier persona física o moral, continuarán a cargo de la Secretaría de Infraestructura, de la Secretaría de Bienestar, de la Secretaría de Gobierno y de la Secretaría de Seguridad y Protección Ciudadana, respectivamente, por virtud de las facultades y atribuciones conferidas a éstas mediante el presente Decreto.
 
 NOVENA. Cuando alguna atribución de las Secretarías o Dependencias establecidas en la Ley Orgánica de la Administración Pública del Estado Libre y Soberano de Morelos que se abroga pase a otra dependencia, se transferirán también los recursos humanos, materiales, organizacionales, informáticos, financieros, presupuestales autorizados en el Presupuesto Anual de Egresos del Estado y demás que resulten necesarios por virtud del presente Decreto; lo cual será coordinado y supervisado por las Secretarías de Hacienda, de Administración y de la Contraloría, así como de la Jefatura de la Oficina de la Gubernatura del Estado, en el ámbito de sus atribuciones, contando para ello con un plazo no mayor a 60 días hábiles, contados a partir de la entrada en vigor del presente Decreto.
 

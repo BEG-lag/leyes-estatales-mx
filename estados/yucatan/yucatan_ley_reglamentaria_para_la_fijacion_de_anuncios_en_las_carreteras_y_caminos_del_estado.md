@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1947-03-28'
 ---
 
 # Ley Reglamentaria para la Fijación de Anuncios en las Carreteras y Caminos del Estado

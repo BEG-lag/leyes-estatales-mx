@@ -3,9 +3,10 @@ title: Ley para la Prevención, Atención y Erradicación de la Violencia Escola
 slug: sonora_ley_para_la_prevencion_atencion_y_erradicacion_de_la_violencia_escolar_para_el_e_c2f0d725
 kind: ley
 jurisdiction: Sonora
-last_reform: '2019-03-11'
+last_reform: '2018-11-22'
 articles: 54
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/DguGEEuvc1m0sEGZnh9DBjJ3dhuKqeu0.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: publicado
@@ -597,7 +598,7 @@ A P E N D I C E
 
 LEY 290; B. O. 42 SECCIÓN III, de fecha 22 de Noviembre de 2018.
 
-Í N D I C E
+ÍNDICE
 
 LEY PARA LA PREVENCIÓN, ATENCIÓN Y ERRADICACIÓN DE LA VIOLENCIA ESCOLAR PARA EL ESTADO DE SONORA 7
 
@@ -639,4 +640,4 @@ CAPÍTULO VIII 20
 
 DE LAS RESPONSABILIDADES 20
 
-T R A N S I T O R I O S 20
+TRANSITORIOS 20

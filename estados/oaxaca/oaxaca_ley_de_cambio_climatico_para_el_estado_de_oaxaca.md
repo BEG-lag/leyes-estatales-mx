@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-10-17'
 ---
 
 # Ley de Cambio Climático para el Estado de Oaxaca
@@ -434,7 +435,7 @@ VI.- Promover e implementar y acompañar las iniciativas locales de mujeres en m
 
 VII.- Las demás que les señalen esta Ley y otras disposiciones jurídicas aplicables.
 
-*Artículo reformado mediante decreto número 1701, aprobado por la LXVI Legislatura del Estado el 8 de septiembre del 2026 y publicado en el Periódico Oficial número 42 Novena sección de fecha 17 de octubre del*
+*Artículo reformado mediante decreto número 1701, aprobado por la LXVI Legislatura del Estado el 8 de septiembre del 2026 y publicado en el Periódico Oficial número 42 Novena sección de fecha 17 de octubre del 2026*
 
 ###### Artículo 21.
 

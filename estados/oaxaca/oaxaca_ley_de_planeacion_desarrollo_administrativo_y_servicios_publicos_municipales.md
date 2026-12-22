@@ -4,14 +4,15 @@ slug: oaxaca_ley_de_planeacion_desarrollo_administrativo_y_servicios_publicos_mu
 kind: ley
 jurisdiction: Oaxaca
 last_reform: '2021-10-05'
-articles: 67
+articles: 68
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_de_Planeacion_Desarrollo_Administrativo_y_Servicios_Publicos_Municipales__(Dto_ref_2689_Aprob_LXIV_Legis_8_sep_2021_PO_Extra_5_oct_2.pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-10-05'
 numbering_gaps:
-  missing: 2
+  missing: 1
   duplicated: 0
 ---
 
@@ -335,7 +336,9 @@ IV.- Por acuerdo de las partes; y
 
 V.- Por vencimiento del plazo.
 
-ARÍCULO 35.- El Ayuntamiento podrá, en atención al interés público, revocar unilateral y anticipadamente la concesión cuando:
+###### ARTÍCULO 35.
+
+El Ayuntamiento podrá, en atención al interés público, revocar unilateral y anticipadamente la concesión cuando:
 
 I.- Se constate que el servicio se presta en una forma distinta a los términos de la concesión;
 

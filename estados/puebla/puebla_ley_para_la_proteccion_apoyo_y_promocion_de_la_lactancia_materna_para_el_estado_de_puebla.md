@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-10-12'
 ---
 
 # Ley para la Protección, Apoyo y Promoción de la Lactancia Materna para el Estado de Puebla
@@ -412,7 +413,7 @@ En caso de reincidencia se duplicará el monto de la multa y se podrán aplicar 
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY PARA LA PROTECCIÓN, APOYO Y PROMOCIÓN DE LA LACTANCIA MATERNA PARA EL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el martes 12 de octubre de 2021, Número 8, Quinta Sección, Tomo DLVIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY PARA LA PROTECCIÓN, APOYO Y PROMOCIÓN DE LA LACTANCIA MATERNA PARA EL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el martes 12 de octubre de 2021, Número 8, Quinta Sección, Tomo DLVIII).**
 
 PRIMERO. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

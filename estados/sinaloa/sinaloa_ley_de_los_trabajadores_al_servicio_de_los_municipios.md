@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-09-04'
 ---
 
 # Ley de los Trabajadores al Servicio de los Municipios
@@ -1162,7 +1163,7 @@ El Secretario de Gobierno
 
 LIC. ELEUTERIO RÍOS ESPINOZA
 
-TRANSITORIOS DE LAS REFORMAS
+**TRANSITORIOS DE LAS REFORMAS**
 
 (Decreto No. 58, publicado en el P.O. No. 158 del 28 de diciembre de 2016)
 
@@ -1295,5 +1296,3 @@ DÉCIMO SEXTO. Se derogan las disposiciones legales, administrativas y reglament
 (Decreto No. 523, publicado en el Periódico Oficial “El Estado de Sinaloa” No. 106, de fecha 4 de septiembre de 2026.)
 
 ARTÍCULO ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
-
-\------------------------

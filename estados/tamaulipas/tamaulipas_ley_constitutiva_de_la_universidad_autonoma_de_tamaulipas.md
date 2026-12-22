@@ -8,8 +8,9 @@ articles: 10
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/06%20Ley%20Constitutiva%20de%20la%20Universidad%20Autonoma%20de%20Tamaulipas%2015feb23.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2023-02-15'
 ---
 
 # Ley Constitutiva de la Universidad Autónoma de Tamaulipas
@@ -108,7 +109,7 @@ Por tanto, mando se imprima, publique, circule y se le dé el debido cumplimient
 
 Dado en el Palacio del Poder Ejecutivo, en Ciudad Victoria, Capital del Estado, a los cuatro días del mes de febrero de mil novecientos cincuenta y seis.- LIC. HORACIO TERÁN.- El Secretario General de Gobierno.- LIC PORFIRIO FLORES GARZA.- Rúbricas.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE 1967.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE 1967.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. 145, EXPEDIDO EL 11 DE MARZO DE 1967, Y PUBLICADO EN EL P.O. No. 21, DEL 15 DE MARZO DE 1967.
 

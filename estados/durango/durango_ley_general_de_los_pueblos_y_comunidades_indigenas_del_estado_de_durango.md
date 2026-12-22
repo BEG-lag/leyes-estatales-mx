@@ -8,7 +8,7 @@ articles: 99
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20GENERAL%20DE%20LOS%20PUEBLOS%20Y%20COMUNIDADES.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2023-03-30'
 ---
@@ -757,8 +757,6 @@ DIP. SALVADOR CALDERÓN GUZMÁN, PRESIDENTE.- DIP. LORENZO MARTÍNEZ DELGADILLO,
 
 DECRETO 391, LXIII LEGISLATURA, PERIÓDICO OFICIAL No. 7, DE FECHA 22 DE JULIO DE 2007.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 398, LXVI LEGISLATURA, PERIÓDICO OFICIAL NO. 72, DE FECHA 6 DE SEPTIEMBRE DE 2015.
 
 ARTICULO ÚNICO.- Se reforman los artículos 1, 3, 4, 5, fracciones V y VIII; 12, 17, 66, 87, 90, 91, 92 y 96, todos de la Ley General de los Pueblos y Comunidades Indígenas del Estado de Durango, para quedar como sigue:
@@ -772,8 +770,6 @@ SEGUNDO. Se derogan todas las disposiciones legales que se opongan al contenido 
 El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se publique, circule y observe. Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (18) dieciocho días del mes de Agosto del año (2015) dos mil quince
 
 DIP. LUIS IVÁN GURROLA VEGA, PRESIDENTE; DIP. AGUSTÍN BERNARDO BONILLA SAUCEDO, SECRETARIO.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 103, LXVI LEGISLATURA, PERIODICO OFICIAL No. 23 DE FECHA 19 DE MARZO DE 2017.
 
@@ -790,8 +786,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo. a los (31) treinta y un días del mes de enero de (2017) dos mil diecisiete.
 
 DIP. JORGE ALEJANDRO SALUM DEL PALACIO, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. SILVIA PATRICIA JIMÉNEZ DELGADO, SECRETARIA. RÚBRICAS
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 104, LXVI LEGISLATURA, PERIODICO OFICIAL No. 23 DE FECHA 19 DE MARZO DE 2017.
 
@@ -813,13 +807,11 @@ Sala de Comisiones del Honorable Congreso del Estado, en Victoria de Durango, Dg
 
 DIP. JORGE ALEJANDRO SALUM DEL PALACIO, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. SILVIA PATRICIA JIMÉNEZ DELGADO, SECRETARIA. RÚBRICAS
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 70, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 22 DE FECHA 17 DE MMARZO DE 2019.
 
 Artículo Único.- Se adiciona la fracciones VIII al artículo 29 y la fracción VII al artículo 30 y se reforma el segundo párrafo del artículo 32 de la Ley General de los Pueblos y Comunidades Indígenas del Estado de Durango, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -831,13 +823,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. LUIS IVÁN GURROLA VEGA, PRESIDENTE; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. FRANCISCO JAVIER IBARRA JAQUEZ, SECRETARIO. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 346, LXIX LEGISLATURA, PERIODICO OFICIAL No. 26 DE FECHA 30 DE MARZO DE 2023.
 
 ARTÍCULO ÚNICO: Se reforma el artículo 73 de la Ley General de los Pueblos y Comunidades Indígenas del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. - El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -849,13 +839,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 347, LXIX LEGISLATURA, PERIODICO OFICIAL No. 26 DE FECHA 30 DE MARZO DE 2023.
 
 ARTÍCULO ÚNICO: Se adiciona un párrafo al artículo 2° de la Ley General de los Pueblos y Comunidades Indígenas del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. - El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 

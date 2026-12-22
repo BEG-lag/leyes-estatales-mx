@@ -4,15 +4,14 @@ slug: sonora_ley_de_agua_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
 last_reform: '2026-06-30'
-articles: 196
+articles: 197
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2026/07/KLqeX3fKPbJv7_HPkzDaT7vpi0gnH5G.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2026-06-30'
 ---
 
 # Ley de Agua del Estado de Sonora
@@ -1125,7 +1124,9 @@ XIII.- Establecer, con sujeción a las disposiciones legales relativas, las norm
 
 XIV.- Las demás que le asigne la presente Ley, su instrumento de creación y demás legislación aplicable.
 
-artículo 80.- La Junta de Gobierno funcionará válidamente con la concurrencia de la mayoría de sus miembros, entre los cuales deberá estar su Presidente y, en ausencia de éste, el Secretario del Ayuntamiento.
+###### Artículo 80.
+
+La Junta de Gobierno funcionará válidamente con la concurrencia de la mayoría de sus miembros, entre los cuales deberá estar su Presidente y, en ausencia de éste, el Secretario del Ayuntamiento.
 
 Los acuerdos y resoluciones se tomarán por mayoría de votos de los asistentes y el Presidente tendrá voto de calidad.
 
@@ -2417,33 +2418,33 @@ I.- Las obras iniciadas con anterioridad a la entrada en vigor de esta Ley, se e
 
 II.- Las obras que se deben contratar e iniciar con posterioridad a la entrada en vigor de la presente Ley por el organismo operador o por la Comisión Estatal Agua, se deberán ajustar a lo dispuesto en esta Ley, en la de obras públicas del Estado y su reglamento.
 
-TRANSITORIOS DEL DECRETO No. 134
+**TRANSITORIOS DEL DECRETO No. 134**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día siguiente de su publicación en el Boletín Oficial de Gobierno del Estado de Sonora.
 
 ARTÍCULO SEGUNDO.- Por una única ocasión y en el supuesto de que algún municipio contemple más de ocho integrantes en su órgano de gobierno, los primeros tres integrantes adicionales durarán en su encargo cinco años, los siguientes dos durarán cuatro años y los dos restantes durarán tres años.
 
-TRANSITORIO DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIOS DEL DECRETO 122
+**TRANSITORIOS DEL DECRETO 122**
 
 ARTÍCULO PRIMERO. - El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
 ARTÍCULO SEGUNDO. - Los organismos operadores de agua potable, deberán elaborar un registro de los usuarios del servicio de uso doméstico que, durante el tiempo que dure la declaratoria de emergencia o contingencia sanitaria, no puedan realizar sus pagos correspondientes, para que, una vez levantada dicha declaratoria, puedan convenir con dichos usuarios los diferentes esquemas de pago para su regularización.
 
-TRANSITORIO DEL DECRETO 7
+**TRANSITORIO DEL DECRETO 7**
 
 ARTÍULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 60
+**TRANSITORIOS DEL DECRETO 60**
 
-ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Sonora.
+ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Sonora.
 
-ARTÍCULO SEGUNDO.- Las autoridades municipales deberán sustituir de manera paulatina la flora no nativa por flora nativa de su respectiva ecorregión, con excepción de los árboles ya plantados, mismos que deberán ser sustituidos por árboles nativos una vez que haya terminado su ciclo de vida.
+ARTÍCULO SEGUNDO.- Las autoridades municipales deberán sustituir de manera paulatina la flora no nativa por flora nativa de su respectiva ecorregión, con excepción de los árboles ya plantados, mismos que deberán ser sustituidos por árboles nativos una vez que haya terminado su ciclo de vida.
 
-TRANSITORIO DEL DECRETO 129
+**TRANSITORIO DEL DECRETO 129**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -2465,7 +2466,7 @@ DECRETO No. 60; B. O. No. 29, sección I, de fecha 09 de octubre de 2025, que re
 
 DECRETO No. 129; B. O. No. Edición Especial, de fecha 30 de junio 2026, que se reforma, el artículo 1°; el primer párrafo del artículo 2°; el primer párrafo del artículo 4°; las fracciones III y IV del artículo 8°; las fracciones VII y VIII del artículo 17; la fracción IV del artículo 21; el artículo 30; las fracciones II, III y IV del artículo 126; la fracción V del artículo 158; la fracción III del artículo 160; el primer párrafo del artículo 168; el artículo 170 y la fracción II del artículo 180; Se adicionan, las fracciones V, VI y VII al artículo 8°; las fracciones IX, X y XI al artículo 17; Se deroga, el tercer párrafo del artículo 168.
 
-I N D I C E
+INDICE
 
 LEY DE AGUA DEL ESTADO DE SONORA…………………………………………………………………...14
 
@@ -2671,4 +2672,4 @@ CAPITULO IV……………………………………………………………
 
 DE LA DENUNCIA POPULAR…………………………………………………………………………………….74
 
-T R A N S I T O R I O S …………………………………………………………………………………………...75
+TRANSITORIOS …………………………………………………………………………………………...75

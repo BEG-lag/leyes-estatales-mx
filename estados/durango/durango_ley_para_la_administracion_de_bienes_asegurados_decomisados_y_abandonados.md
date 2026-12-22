@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-12-26'
 numbering_gaps:
   missing: 1
   duplicated: 0
@@ -473,8 +474,6 @@ DIP. MARÍA LUISA GONZÁLEZ ACHEM, PRESIDENTE; DIP. ALICIA GARCÍA VALENZUELA, S
 
 DECRETO 271, LXVI LEGISLATURA, PERIÓDICO OFICIAL 95 BIS DE FECHA 27 DE NOVIEMBRE DE 2014.
 
-\--------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 117, LXVI LEGISLATURA, PERIODICO OFICIAL No. 23 DE FECHA 19 DE MARZO DE 2017.
 
 ARTÍCULO ÚNICO. Se reforman las fracciones III y IV del artículo 2; se reforma el artículo 3; se adicionan los artículos 3 bis 1, 3 bis 2, 3 bis 3, 3 bis 4; se adiciona una fracción VI al artículo 5; se adiciona una fracción VI al artículo 9 en el apartado B y recorriéndose la numerada como tal para quedar con el número VII; se reforma el artículo 10; se reforma el artículo 13; se reforma el artículo 26; y se adiciona un Capítulo IX, denominado Responsabilidades y Sanciones con los artículos del 30 al 37, de la Ley para la Administración de Bienes Asegurados, Decomisados o Abandonados del Estado de Durango, para quedar como sigue:
@@ -491,8 +490,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GINA GERARDINA CAMPUZANO GONZÁLEZ, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. MAR GRECIA OLIVA GUERRERO, SECRETARIA. RÚBRICAS.
 
-\--------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 218, LXIX LEGISLATURA, PERIODICO OFICIAL No. 85 DE FECHA 23 DE OCTUBRE DE 2022.
 
 ARTÍCULO ÚNICO. Se reforman los artículos 3, 3 BIS 2, 3 BIS 3, 4 Y 13 de la Ley para la Administración de Bienes Asegurados, Decomisados o Abandonados del Estado de Durango.
@@ -508,8 +505,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (21) veintiún días del mes de septiembre del año (2022) dos mil veintidós.
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARIA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
-
-\-------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 126, LXX LEGISLATURA, PERIODICO OFICIAL No. 103 BIS DE FECHA 26 DE DICIEMBRE DE 2024.
 

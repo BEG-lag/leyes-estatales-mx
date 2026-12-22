@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2019-11-27'
 ---
 
 # Ley Orgánica de la Universidad Autónoma Indígena de México
@@ -789,5 +790,3 @@ GONZALO GÓMEZ FLORES
 El Secretario de Educación Pública y Cultura
 
 JUAN ALFONSO MEJÍA LÓPEZ
-
-\---------------------------------------------------

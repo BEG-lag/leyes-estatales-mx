@@ -1062,7 +1062,7 @@ En todos los casos a que se refiere este artículo, la parte que obtuvo resoluci
 
 ###### Artículo 69 Ter.
 
-En el trámite y resolución del recurso de revisión se observarán, en lo conducente, las disposiciones contenidas en el Título Segundo de la presente Ley. (Adición P.O. No. 87, 30-IX-
+En el trámite y resolución del recurso de revisión se observarán, en lo conducente, las disposiciones contenidas en el Título Segundo de la presente Ley. (Adición P.O. No. 87, 30-IX- 21)
 
 ### Título Tercero Bis · De los Recursos en materia de Responsabilidades Administrativas (Adición P.O. No. 87, 30-IX-21)
 
@@ -1256,7 +1256,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉ
 
 DADO EN EL GIMNASIO AUDITORIO DEL INSTITUTO TECNOLÓGICO DE QUERÉTARO, RECINTO OFICIAL HABILITADO DEL PODER LEGISLATIVO DEL ESTADO DE QUERÉTARO, A LOS DIECIOCHO DÍAS DEL MES DE MAYO DEL AÑO DOS MIL DIECISIETE.
 
-A T E N T A M E N T E QUINCUAGÉSIMA OCTAVA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
+ATENTAMENTE QUINCUAGÉSIMA OCTAVA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
 DIP. MA. DEL CARMEN ZÚÑIGA HERNÁNDEZ PRESIDENTA Rúbrica
 

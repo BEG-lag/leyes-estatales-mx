@@ -4,15 +4,13 @@ slug: chiapas_ley_de_instituciones_y_procedimientos_electorales_del_estado_de_ch
 kind: ley
 jurisdiction: Chiapas
 last_reform: '2026-09-14'
-articles: 344
+articles: 345
 source: https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0145.pdf?v=MTI=
 publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2026-09-14'
 ---
 
 # Ley de Instituciones y Procedimientos Electorales del Estado de Chiapas
@@ -815,7 +813,7 @@ II. Promover la educación cívica de las y los habitantes del Estado y la parti
 
 I. Formular una declaración de principios y, en congruencia con ellos, su programa de acción y el estatuto que norme sus actividades.
 
-II. No podrán utilizar bajo ninguna circunstancia las denominaciones de “partido” o “partido político”, ni utilizar el slogan, lema o frase oficial del gobierno del estado, gobierno federal, gobierno municipal o de los partidos políticos con registro.
+II. No podrán utilizar bajo ninguna circunstancia las denominaciones de “partido” o “partido político”, ni utilizar el slogan, lema o frase oficial del gobierno del estado, gobierno federal, gobierno municipal o de los partidos políticos con registro.
 
 III. Contar con un mínimo de diez mil afiliadas y afiliados inscritos en el Padrón Electoral correspondiente al Estado de Chiapas.
 
@@ -2925,7 +2923,7 @@ VIII. Realizar los estudios tendentes a modernizar la organización y desarrollo
 
 IX. Coordinar la ejecución de los mecanismos de participación ciudadana.
 
-X. Recabar de los Consejos Distritales y Municipales electorales, la documentación relativa a sus sesiones y la de los respectivos procesos electorales, así́ como de los procedimientos de participación ciudadana, en los cuales tengan participación en términos de la presente Ley.
+X. Recabar de los Consejos Distritales y Municipales electorales, la documentación relativa a sus sesiones y la de los respectivos procesos electorales, así como de los procedimientos de participación ciudadana, en los cuales tengan participación en términos de la presente Ley.
 
 XI. Llevar la estadística de las elecciones estatales y de los procedimientos de participación ciudadana.
 
@@ -2935,7 +2933,7 @@ XIII. Coadyuvar con la elaboración de los Informes en materia de organización 
 
 XIV. Ejecutar los acuerdos y disposiciones relativas a la coordinación con el Instituto Nacional respecto de la organización del proceso electoral.
 
-XV. Elaborar y proponer a la Comisión de Organización Electoral el uso parcial o total de sistemas e instrumentos tecnológicos en los procesos de participación ciudadana. La Dirección Ejecutiva de Organización Electoral contará con el apoyo de las áreas ejecutivas y técnicas del Instituto de Elecciones involucradas para el cumplimiento de esta atribución.
+XV. Elaborar y proponer a la Comisión de Organización Electoral el uso parcial o total de sistemas e instrumentos tecnológicos en los procesos de participación ciudadana. La Dirección Ejecutiva de Organización Electoral contará con el apoyo de las áreas ejecutivas y técnicas del Instituto de Elecciones involucradas para el cumplimiento de esta atribución.
 
 XVI. Recibir para efectos de información y estadística electoral, copias de los expedientes de todas las elecciones, así como de los procedimientos de participación ciudadana.
 
@@ -4199,7 +4197,7 @@ II. Financiamiento público.
 
 2\. Las y los candidatos independientes no podrán solicitar créditos provenientes de la banca de desarrollo para el financiamiento de sus actividades. Tampoco podrán recibir aportaciones de personas no identificadas.
 
-3\. Todo egreso deberá cubrirse con cheque nominativo o transferencia electrónica. En el caso de los pagos por la prestación de bienes o servicios, adicionalmente el cheque deberá contener la leyenda “para abono a cuenta del beneficiario”. Las pólizas de los cheques deberán conservarse anexas a la documentación comprobatoria junto con la copia del cheque a que se hace referencia.
+3\. Todo egreso deberá cubrirse con cheque nominativo o transferencia electrónica. En el caso de los pagos por la prestación de bienes o servicios, adicionalmente el cheque deberá contener la leyenda “para abono a cuenta del beneficiario”. Las pólizas de los cheques deberán conservarse anexas a la documentación comprobatoria junto con la copia del cheque a que se hace referencia.
 
 4\. Los comprobantes que amparen los egresos que realicen los candidatos independientes, deberán ser expedidos a su nombre y constar en original como soporte a los informes financieros de las campañas electorales, los cuales estarán a disposición de la Unidad Técnica de Fiscalización del Instituto Nacional o en su caso del Instituto, para su revisión de conformidad con lo dispuesto por las disposiciones legales aplicables. Dicha documentación deberá cumplir con los requisitos que exigen las disposiciones fiscales aplicables, así como las establecidas por el Reglamento de Fiscalización del Instituto Nacional.
 
@@ -4269,7 +4267,7 @@ II. Un sesenta y cinco por ciento que se distribuirá de manera igualitaria entr
 
 3\. Ninguna persona física o jurídica sea a título propio o por cuenta de terceros, podrá contratar propaganda o tiempos en radio y televisión para promover a un candidato independiente o dirigida a influir en las preferencias electorales de los ciudadanos, a favor o en contra de los mismos o de los Partidos Políticos. Queda prohibida la transmisión en territorio estatal de este tipo de propaganda contratada en algún otro estado o en el extranjero.
 
-Artículo. 147
+###### Artículo 147.
 
 1\. El conjunto de candidatos independientes, según el tipo de elección, accederán a la radio y la televisión, como si se tratara de un partido de nuevo registro, únicamente en el porcentaje que se distribuye en forma igualitaria a los Partidos Políticos, en términos de lo dispuesto en la Constitución Federal. Los candidatos independientes sólo tendrán acceso a radio y televisión en campaña electoral.
 
@@ -5979,7 +5977,7 @@ a). Atender y dar trámite a las solicitudes que formulen los municipios, en mat
 
 b). Elaborar y actualizar el catálogo de pueblos indígenas, para la atención de solicitud de consulta y en su caso elección de autoridades municipales, bajo sus propios sistemas normativos internos, para someterlo a la aprobación del Consejo General a través del Secretario Ejecutivo.
 
-c) Dar cuenta al Secretario Ejecutivo, de las controversias que surjan en los procesos de elección de autoridades municipales, así́ como del procedimiento de mediación que se esté́ llevando a cabo con las partes.
+c) Dar cuenta al Secretario Ejecutivo, de las controversias que surjan en los procesos de elección de autoridades municipales, así como del procedimiento de mediación que se esté llevando a cabo con las partes.
 
 d). Elaborar el programa de trabajo para la consulta indígena y en su caso la elección de autoridades municipales, a través de la Comisión respectiva.
 
@@ -7207,7 +7205,7 @@ Artículo Séptimo.- Las Dependencias y Organismos normativos del Poder Ejecutiv
 
 El Ejecutivo del Estado dispondrá que se publique, circule y se dé el debido cumplimiento al presente Decreto.
 
-Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas a los 21 días del mes de septiembre del año dos mil veintitrés. D.P. C. SONIA CATALINA ÁLVAREZ. D.S. C. FLOR DE MARÍA ESPONDA TORRES. Rúbricas.
+Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas a los 21 días del mes de septiembre del año dos mil veintitrés. D.P. C. SONIA CATALINA ÁLVAREZ. D.S. C. FLOR DE MARÍA ESPONDA TORRES. Rúbricas.
 
 De conformidad con la fracción I del artículo 59 de la Constitución Política Local y para su observancia, promulgo el presente Decreto en la Residencia del Poder Ejecutivo del Estado, en la Ciudad de Tuxtla Gutiérrez, Chiapas; a los veintidós días del mes de Septiembre del año dos mil veintitrés.- Rutilio Escandón Cadenas, Gobernador del Estado de Chiapas.- Victoria Cecilia Flores Pérez, Secretaria General de Gobierno.- Rúbricas.
 
@@ -7221,7 +7219,7 @@ Artículo Segundo.- Se derogan todas las disposiciones que se opongan al present
 
 El Ejecutivo del Estado dispondrá se publique, circule y se dé el debido cumplimiento al presente Decreto.
 
-Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas, a los 04 días del mes de septiembre del año dos mil veinticinco.
+Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas, a los 04 días del mes de septiembre del año dos mil veinticinco.
 
 D. P.C. LUIS IGNACIO AVENDAÑO BERMÚDEZ.- D. S.C. WENDY ARLET HERNÁNDEZ ICHIN.- Rúbricas.-
 
@@ -7245,7 +7243,7 @@ c) Los criterios para que los partidos políticos garanticen la inclusión de ca
 
 El Ejecutivo del Estado dispondrá se publique, circule y se le dé el debido cumplimiento al presente Decreto.
 
-Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas, a los 30 días del mes de junio del año dos mil veintiséis. D.P.C. Alejandra Gómez Mendoza.- D.S.C. Juan Marcos Trinidad Palomares.- Rúbricas.- De conformidad con la fracción I del artículo 59 de la Constitución Política Local y para su observancia, promulgo el presente Decreto en la Residencia del Poder Ejecutivo del Estado, en la Ciudad de Tuxtla Gutiérrez, Chiapas; al primer día del mes de julio del año dos mil veintiséis.- Óscar Eduardo Ramírez Aguilar, Gobernador del Estado de Chiapas.- Dulce María Rodríguez Ovando, Secretaria General de Gobierno y Mediación.- Rúbricas.
+Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas, a los 30 días del mes de junio del año dos mil veintiséis. D.P.C. Alejandra Gómez Mendoza.- D.S.C. Juan Marcos Trinidad Palomares.- Rúbricas.- De conformidad con la fracción I del artículo 59 de la Constitución Política Local y para su observancia, promulgo el presente Decreto en la Residencia del Poder Ejecutivo del Estado, en la Ciudad de Tuxtla Gutiérrez, Chiapas; al primer día del mes de julio del año dos mil veintiséis.- Óscar Eduardo Ramírez Aguilar, Gobernador del Estado de Chiapas.- Dulce María Rodríguez Ovando, Secretaria General de Gobierno y Mediación.- Rúbricas.
 
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 119 DE FECHA 28 DE JULIO DEL 2026*
 
@@ -7259,7 +7257,7 @@ Artículo Tercero.- El Consejo General del Instituto de Elecciones y Participaci
 
 El Ejecutivo del Estado dispondrá se publique, circule y se dé el debido cumplimiento al presente Decreto.
 
-Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas a los 28 días del mes de julio del año dos mil veintiséis. D.P.C. Alejandra Gómez Mendoza.- D.S.C. Juan Marcos Trinidad Palomares.- Rúbricas.-
+Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas a los 28 días del mes de julio del año dos mil veintiséis. D.P.C. Alejandra Gómez Mendoza.- D.S.C. Juan Marcos Trinidad Palomares.- Rúbricas.-
 
 De conformidad con la fracción I del artículo 59 de la Constitución Política Local y para su observancia, promulgo el presente Decreto en la Residencia del Poder Ejecutivo del Estado, en la Ciudad de Tuxtla Gutiérrez, Chiapas; a los veintiocho días del mes de julio del año dos mil veintiséis.- Óscar Eduardo Ramírez Aguilar, Gobernador del Estado de Chiapas.- Dulce María Rodríguez Ovando, Secretaria General de Gobierno y Mediación.- Rúbricas.
 
@@ -7273,7 +7271,7 @@ Artículo Segundo. Se derogan todas las disposiciones que se contrapongan al con
 
 El Ejecutivo del Estado dispondrá se publique, circule y se dé el debido cumplimiento al presente Decreto.
 
-Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas, a los 03 días del mes de septiembre del año dos mil veintiséis.
+Dado en el Salón de Sesiones “Sergio Armando Valls Hernández” del Honorable Congreso del Estado Libre y Soberano de Chiapas, en la Ciudad de Tuxtla Gutiérrez, Chiapas, a los 03 días del mes de septiembre del año dos mil veintiséis.
 
 D. P.C. MARCELA CASTILLO ATRISTAIN.- D.S.C. JUAN MARCOS TRINIDAD PALOMARES.- Rúbricas.-
 

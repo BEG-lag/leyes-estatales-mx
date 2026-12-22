@@ -3,7 +3,7 @@ title: LEY Orgánica del Centro de Conciliación Laboral del Estado de Baja Cali
 slug: baja_california_sur_ley_organica_del_centro_de_conciliacion_laboral_del_estado_de_baja_california_sur
 kind: ley
 jurisdiction: Baja California Sur
-last_reform: '2022-10-03'
+last_reform: '2022-04-29'
 articles: 59
 source: https://www.cbcs.gob.mx/LEYES-BCS/LOrgCentroConciliacionLaboralBCS.doc
 publisher: H. Congreso del Estado de Baja California Sur
@@ -726,7 +726,7 @@ Artículo Octavo. Se derogan todas las disposiciones legales, reglamentarias y a
 
 DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO DEL ESTADO, EN LA PAZ, BAJA CALIFORNIA SUR A LOS NUEVE DÍAS DEL MES DE FEBRERO DEL AÑO DOS MIL VEINTIDÓS. PRESIDENTA.- DIP. LORENA MARBELLA GONZÁLEZ DÍAZ.- Rúbrica. SECRETARIA.- DIP. MARÍA GUADALUPE MORENO HIGUERA.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 2824
 

@@ -3,9 +3,10 @@ title: Ley de Vivienda del Estado Libre y Soberano de Morelos
 slug: morelos_ley_de_vivienda_del_estado_libre_y_soberano_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-30'
+last_reform: '2015-07-29'
 articles: 54
 source: https://marcojuridico.morelos.gob.mx/documentos/2786/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
 audit: publicado
@@ -123,31 +124,31 @@ XXIII. Sector Privado.- Son las empresas dedicadas y/o especializadas en la cons
 
 *REFORMA VIGENTE.- Adicionada la fracción XIX por artículo único del Decreto No. 2557, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5312, de fecha 2015/07/29. Vigencia 2015/07/30. Antes decía: XIX. Producción social de vivienda.- El conjunto de actividades de gestión, elaboración de bienes o prestación de servicios de vivienda de interés social y popular, que realizan personas físicas o morales, familias, instituciones académicas y organizaciones sociales, sin fines de lucro;*
 
-XX. Política Estatal de Vivienda.- El conjunto de disposiciones, criterios, lineamientos y medidas de carácter general que se establecen para coordinar las acciones de vivienda que realicen las autoridades del Estado y de los municipios, así como su concertación con los sectores privado y social, con la finalidad de cumplir con el mandato constitucional del derecho a la vivienda digna y decorosa;
+*XX. Política Estatal de Vivienda.- El conjunto de disposiciones, criterios, lineamientos y medidas de carácter general que se establecen para coordinar las acciones de vivienda que realicen las autoridades del Estado y de los municipios, así como su concertación con los sectores privado y social, con la finalidad de cumplir con el mandato constitucional del derecho a la vivienda digna y decorosa;*
 
-XXI. Sistema Estatal de Información e Indicadores de Vivienda.- El conjunto de datos producidos por los sectores público, social y privado, organizados bajo una estructura conceptual predeterminada, que permita mostrar la situación del suelo, vivienda y el mercado habitacional, así como los efectos de las políticas públicas en la materia; y
+*XXI. Sistema Estatal de Información e Indicadores de Vivienda.- El conjunto de datos producidos por los sectores público, social y privado, organizados bajo una estructura conceptual predeterminada, que permita mostrar la situación del suelo, vivienda y el mercado habitacional, así como los efectos de las políticas públicas en la materia; y*
 
-XXII. Sector Privado.- Son las empresas dedicadas y/o especializadas en la construcción de desarrollos de vivienda de forma ordenada y sustentable;
+*XXII. Sector Privado.- Son las empresas dedicadas y/o especializadas en la construcción de desarrollos de vivienda de forma ordenada y sustentable;*
 
 *REFORMA VIGENTE.- Reformada la fracción XIV por artículo único del Decreto No. 1328, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5181, de fecha 2014/04/30. Vigencia 2014/05/01. Antes decía: XIV. Tipos de Vivienda:*
 
-Clasificación | SMMGV Morelos
+*Clasificación | SMMGV Morelos*
 
-Popular | Hasta 158
+*Popular | Hasta 158*
 
-Económica | Hasta 180
+*Económica | Hasta 180*
 
-Interés social | Hasta 350
+*Interés social | Hasta 350*
 
-Interés medio | Hasta 750
+*Interés medio | Hasta 750*
 
-Residencial tipo A | Hasta 1500
+*Residencial tipo A | Hasta 1500*
 
-Residencial tipo B | Sin limite
+*Residencial tipo B | Sin limite*
 
 *REFORMA VIGENTE.- Reformadas las fracciones V y VI por artículo primero del Decreto No. 830 publicado en el Periódico Oficial “Tierra y Libertad”, No. 5118, de fecha 2013/09/25. Vigencia 2013/09/26. Antes decían: V. Secretaría: La Secretaría de Desarrollo Urbano y Obras Públicas;*
 
-VI. Instituto: El Instituto de Vivienda del Estado de Morelos;
+*VI. Instituto: El Instituto de Vivienda del Estado de Morelos;*
 
 ###### ARTÍCULO 4.
 
@@ -243,25 +244,25 @@ XVI. Promover políticas de re densificación de vivienda en los documentos norm
 
 *REFORMA VIGENTE.- Adicionada la fracción V por artículo único del Decreto No. 2557, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5312, de fecha 2015/07/29. Vigencia 2015/07/30. Antes decía: V. La previsión sobre la infraestructura y equipamiento urbano, así como los requerimientos de uso de suelo, reservas territoriales y mantos acuíferos para vivienda;*
 
-VI. La tipología de vivienda que oriente las acciones en la materia;
+*VI. La tipología de vivienda que oriente las acciones en la materia;*
 
-VII. Planeación de acciones de vivienda que permitan la reubicación de la población establecida en zonas de alto riesgo, en congruencia con la política de ordenamiento territorial;
+*VII. Planeación de acciones de vivienda que permitan la reubicación de la población establecida en zonas de alto riesgo, en congruencia con la política de ordenamiento territorial;*
 
-VIII. Los mecanismos de fomento a la instrumentación social de vivienda y a la vivienda de construcción progresiva con respeto absoluto a la normatividad en la materia;
+*VIII. Los mecanismos de fomento a la instrumentación social de vivienda y a la vivienda de construcción progresiva con respeto absoluto a la normatividad en la materia;*
 
-IX. Los mecanismos para facilitar el acceso al financiamiento público y privado para la construcción y mejoramiento de vivienda para la población en situación de pobreza, marginalidad y vulnerabilidad;
+*IX. Los mecanismos para facilitar el acceso al financiamiento público y privado para la construcción y mejoramiento de vivienda para la población en situación de pobreza, marginalidad y vulnerabilidad;*
 
-X. Los mecanismos para evitar prácticas indebidas que encarezcan el financiamiento, la adquisición, construcción, reparación, ampliación o mejoramientos de la vivienda;
+*X. Los mecanismos para evitar prácticas indebidas que encarezcan el financiamiento, la adquisición, construcción, reparación, ampliación o mejoramientos de la vivienda;*
 
-XI. Las acciones de normalización y certificación de materiales, insumos y procesos de construcción para la vivienda;
+*XI. Las acciones de normalización y certificación de materiales, insumos y procesos de construcción para la vivienda;*
 
-XII. Las medidas de mejora regulatoria encaminadas a fortalecer la seguridad jurídica y administrativa para disminuir costos y gastos de la vivienda;
+*XII. Las medidas de mejora regulatoria encaminadas a fortalecer la seguridad jurídica y administrativa para disminuir costos y gastos de la vivienda;*
 
-XIII. Los mecanismos de coordinación con la Federación y los Municipios, así como los de concertación de los sectores público, privado y social;
+*XIII. Los mecanismos de coordinación con la Federación y los Municipios, así como los de concertación de los sectores público, privado y social;*
 
-XIV. Las demás previsiones que señale el Plan Estatal de Desarrollo y otros ordenamientos legales; y
+*XIV. Las demás previsiones que señale el Plan Estatal de Desarrollo y otros ordenamientos legales; y*
 
-XV. Promover políticas de re densificación de vivienda en los documentos normativos en materia de desarrollo urbano sustentable.
+*XV. Promover políticas de re densificación de vivienda en los documentos normativos en materia de desarrollo urbano sustentable.*
 
 ###### ARTÍCULO 8.
 
@@ -407,7 +408,7 @@ VII.- Las demás que le encomiende la persona titular del Poder Ejecutivo del Es
 
 *REFORMA VIGENTE.- Adicionada la fracción V por artículo único del Decreto No. 2557, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5312, de fecha 2015/07/29. Vigencia 2015/07/30. Antes decía: V.- Proponer y en su caso, realizar estudios que sirvan de base para la elaboración, seguimiento y evaluación de acciones específicas de vivienda; y*
 
-VI.- Las demás que le encomiende el Gobernador del Estado.
+*VI.- Las demás que le encomiende el Gobernador del Estado.*
 
 ###### Artículo 17.
 
@@ -641,7 +642,7 @@ V.- Las dependencias y organismos del sector público, en particular la propia S
 
 *REFORMA VIGENTE.- Reformado el párrafo inicial y la fracción V por artículo primero del Decreto No. 830 publicado en el Periódico Oficial “Tierra y Libertad”, No. 5118, de fecha 2013/09/25. Vigencia 2013/09/26. Antes decían: El Instituto promoverá la asistencia técnica, especialmente la destinada a los productores sociales de vivienda, la cual se podrá proporcionar a través de programas y actividades que realicen:*
 
-V. Las dependencias y organismos del sector público, en particular el propio Instituto.
+*V. Las dependencias y organismos del sector público, en particular el propio Instituto.*
 
 ###### ARTÍCULO 43.
 

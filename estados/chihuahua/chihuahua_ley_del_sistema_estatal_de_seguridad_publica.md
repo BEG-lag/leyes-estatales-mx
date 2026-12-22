@@ -3,7 +3,7 @@ title: Ley del Sistema Estatal de Seguridad Pública
 slug: chihuahua_ley_del_sistema_estatal_de_seguridad_publica
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2025-03-01'
+last_reform: '2026-11-21'
 articles: 323
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/893.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -3738,7 +3738,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO CUADRAGÉSIMO PRIMERO.- Se REFORMA el artículo 222, fracción III de la Ley del Sistema Estatal de Seguridad Pública.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -3790,7 +3790,7 @@ Publicado en el Periódico Oficial del Estado No. 99 del 10 de diciembre de 2016
 
 ARTÍCULO ÚNICO.- Se adiciona un Título Décimo para denominarlo “Del Registro de las Personas Cuidadoras de Vehículos Estacionados en las Vías Públicas”, así como los artículos 301 al 304 a la Ley del Sistema Estatal de Seguridad Pública.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3812,7 +3812,7 @@ Publicado en el Periódico Oficial del Estado No. 45 del 07 de junio de 2017
 
 ARTÍCULO TERCERO.- Se REFORMAN los artículos 4, fracciones XVI, XXI y XXVI; 49, primer párrafo; 53, fracción IV; 60, fracción III, incisos a), b), c) y d); 63; 64, primer párrafo; 67, fracción III; la denominación del Capítulo XIV del Título Tercero; 137, primer párrafo, fracciones X y XIII; 138, primer párrafo; 140; 142, primer párrafo, fracciones I, II, III y IV, y el segundo párrafo;146, fracciones II, III y IV; 150, primer párrafo; 151, primer párrafo, fracciones I, II, III y IV; 152, primer párrafo, fracciones I, inciso a); y IV, inciso a); 153; 157, fracciones I, II y III; 161, primer párrafo; 162, 165, párrafo I, fracciones I, II, III, y IV y el segundo párrafo; 166, primer párrafo y fracción III; 192, fracción III; 193, fracciones VI, VII y VIII; 200, fracción IV; 202, segundo párrafo; 203, 206, 209, párrafo primero y segundo; 219, tercer párrafo; 228; 229, fracción V; 231 y 252, fracción IV; se ADICIONAN a los artículos 142, primer párrafo, una fracción V, y un tercer párrafo; 146, las fracciones V y VI, y dos párrafos; 151, las fracciones V, VI, y VII; 152, fracción I, los incisos b) y c), y los párrafos segundo y tercero; 157, fracción IV, y los párrafos segundo y tercero; 161 Bis; 165, fracciones V, VI, VII y VIII; 166, fracción II, un segundo párrafo; 202, un tercer párrafo, con cinco fracciones; el 209 Bis; 210, los párrafos segundo al quinto; 225, un segundo párrafo; y se DEROGAN de los artículos 60, fracción III, el inciso e); 144; 152, fracción IV, los incisos b), c) y d); 193, las fracciones IX, X y XI; 209, párrafos, tercero, cuarto, quinto y sexto; el Título Undécimo, denominado “DE LA SEGURIDAD Y PROTECCIÓN PERSONAL DE FUNCIONARIOS PÚBLICOS AL CONCLUIR SU ENCARGO O NOMBRAMIENTO”, así como el Capítulo Único, incluidos los artículos 305 al 308; todos ellos de la Ley del Sistema Estatal de Seguridad Pública.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3944,7 +3944,7 @@ ARTÍCULO PRIMERO. - Se reforman los artículos 17, fracción VI; 39, fracción 
 
 ARTÍCULO SEGUNDO.- Se reforma el Artículo Octavo, así como sus Lineamientos II, III, V, VI y VII, todos del Decreto 842/2012 VI P.E., publicado en el Periódico Oficial del Estado de fecha 22 de septiembre de 2012.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
@@ -3972,7 +3972,7 @@ Publicado en el Periódico Oficial del Estado No. 58 del 21 de julio de 2018
 
 ARTÍCULO PRIMERO.- Se reforman los artículos 4, fracción XXVI; 60, segundo párrafo, fracción III, inciso b); 146, primer párrafo, fracciones III y VI, y segundo párrafo; 151; 165, primer párrafo, fracción VII; y se adicionan al artículo 146, primer párrafo, las fracciones VII y VIII, y un cuarto párrafo; de la Ley del Sistema Estatal de Seguridad Pública.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -4028,7 +4028,7 @@ Publicado en el Periódico Oficial del Estado No. 54 de 06 de julio de 2019
 
 ARTÍCULO ÚNICO.- Se reforma el artículo 194, segundo y tercer párrafo; se adicionan al artículo 194, primer párrafo, las fracciones VIII, IX, X y XI, y un cuarto párrafo; todos de la Ley del Sistema Estatal de Seguridad Pública.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -4050,7 +4050,7 @@ Publicado en Periódico Oficial del Estado No. 01 del 01 de enero de 2020
 
 ARTÍCULO SEGUNDO.- Se REFORMAN los artículos 3, párrafos primero y segundo, y su fracción I; 4, fracciones XVI, XVIII, XXI, XXV y XXVI; 13; 17, fracción VIII; 28; 60, fracción III, inciso c); 120, segundo párrafo; 151, primer párrafo; 152, párrafos primero, segundo y tercero; 156; 157, segundo párrafo; 160, segundo párrafo; 161, primer párrafo; 162; 192, primer párrafo; 193, primer párrafo y fracciones I, III, IV, V, VI y VIII; 199, fracciones I, III, IV y V; 203, segundo párrafo; 221; 225, primer párrafo; 228; 231; 240, primer párrafo y fracción IV; 241; 264; 295; 300; 301, primer párrafo; y 302, fracción II; y se ADICIONAN a los artículos 4, la fracción XXXVIII; 28, un segundo párrafo; y 192, la fracción VIII; todos de la Ley del Sistema Estatal de Seguridad Pública.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -4258,7 +4258,7 @@ ARTÍCULO PRIMERO.- Se reforman los artículos 51 y 60; se adicionan a los artí
 
 ARTÍCULO SEGUNDO.- Se reforman los artículos 138, fracción V; y 291, segundo párrafo; se adiciona al artículo 138, la fracción VI; todos de la Ley del Sistema Estatal de Seguridad Pública.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor a los 180 días naturales posteriores a su publicación en el Periódico Oficial del Estado.
 
@@ -4418,7 +4418,7 @@ Publicado en el Periódico Oficial del Estado No. 18 del 01 de marzo de 2025
 
 ARTÍCULO ÚNICO.- Se ADICIONA al Título Tercero, denominado del Servicio Profesional de Carrera en las Instituciones de Seguridad Pública, el Capítulo VII Bis denominado “De los Estímulos Externos”, que contiene los artículos 90 Bis y 90 Ter, de la Ley del Sistema Estatal de Seguridad Pública.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -4444,7 +4444,7 @@ ARTÍCULO SEGUNDO.- Se ADICIONA al artículo 11 Bis 3, un tercer párrafo, de la
 
 ARTÍCULO TERCERO.- Se ADICIONAN a los artículos 35, segundo párrafo, apartado A, fracción I, un segundo párrafo; y 35 Quinquies, segundo párrafo, fracción V, un segundo párrafo; de la Ley Orgánica del Poder Ejecutivo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -4590,36 +4590,36 @@ TÍTULO UNDÉCIMO DE LA SEGURIDAD Y PROTECCIÓN PERSONAL DE FUNCIONARIOS PÚBLIC
 
 TRANSITORIOS | DEL PRIMERO AL DÉCIMO CUARTO
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO**
 
-TRANSITORIOS DEL DECRETO No. 1571-2016 XXI P.E. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 1571-2016 XXI P.E. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0340/2017 II P.O. | DEL PRIMERO AL DECIMO CUARTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0340/2017 II P.O. | DEL PRIMERO AL DECIMO CUARTO**
 
-TRANSITORIO DEL DECRETO No. LXV/RFDEC/0366/2017 VI P.E. | DEL PRIMERO AL CUARTO
+**TRANSITORIO DEL DECRETO No. LXV/RFDEC/0366/2017 VI P.E. | DEL PRIMERO AL CUARTO**
 
-TRANSITORIOS DEL DEC. LXV/RFLEY/0790/2018 XII P.E. | DEL PRIMERO AL SEXTO
+**TRANSITORIOS DEL DEC. LXV/RFLEY/0790/2018 XII P.E. | DEL PRIMERO AL SEXTO**
 
-TRANSITORIOS DEL DEC. LXVIRFLEY/0044/2018 I P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DEC. LXVIRFLEY/0044/2018 I P.O. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DEC. LXVI/RFLEY/0356/2019 II P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DEC. LXVI/RFLEY/0356/2019 II P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DEC. LXVI/RFLEY/0641/2019 I P.O. | DEL PRIMERO AL UNDÉCIMO
+**TRANSITORIOS DEL DEC. LXVI/RFLEY/0641/2019 I P.O. | DEL PRIMERO AL UNDÉCIMO**
 
-TRANSITORIOS DEL DEC. LXVI/RFLYC/0749/2020 IX P.E. | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DEC. LXVI/RFLYC/0749/2020 IX P.E. | DEL PRIMERO AL CUARTO**
 
-TRANSITORIOS DEL DEC. LXVI/RFLEY/1057/2021 XIV P.E. | DEL PRIMERO AL DÉCIMO
+**TRANSITORIOS DEL DEC. LXVI/RFLEY/1057/2021 XIV P.E. | DEL PRIMERO AL DÉCIMO**
 
-TRANSITORIOS DEL DEC. LXVII/RFLYC/0104/2021 I P.O. | DEL PRIMERO AL UNDÉCIMO
+**TRANSITORIOS DEL DEC. LXVII/RFLYC/0104/2021 I P.O. | DEL PRIMERO AL UNDÉCIMO**
 
-TRANSITORIOS DEL DEC. LXVII/RFLEY/1037/2021 XII P.E. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DEC. LXVII/RFLEY/1037/2021 XII P.E. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DEC. LXVII/RFLEY/0503/2023 V P.E. | DEL PRIMERO AL DÉCIMO PRIMERO
+**TRANSITORIOS DEL DEC. LXVII/RFLEY/0503/2023 V P.E. | DEL PRIMERO AL DÉCIMO PRIMERO**
 
-TRANSITORIOS DEL DEC. LXVII/RFLEY/0545/2023 II P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DEC. LXVII/RFLEY/0545/2023 II P.O. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DEC. LXVII/RFLYC/0650/2023 I P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DEC. LXVII/RFLYC/0650/2023 I P.O. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DEC. LXVIII/RFLEY/0166/2024 I P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DEC. LXVIII/RFLEY/0166/2024 I P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DE. LXVIII/RFLEY/0206/2025 II P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DE. LXVIII/RFLEY/0206/2025 II P.O. | PRIMERO Y SEGUNDO**

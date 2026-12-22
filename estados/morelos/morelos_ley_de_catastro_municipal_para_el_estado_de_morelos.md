@@ -3,7 +3,7 @@ title: Ley de Catastro Municipal para el Estado de Morelos
 slug: morelos_ley_de_catastro_municipal_para_el_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2017-03-01'
 articles: 134
 source: https://marcojuridico.morelos.gob.mx/documentos/2745/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
@@ -1221,25 +1221,25 @@ XII.- No conservar los registros y documentos que le sean dejados en calidad de 
 
 *REFORMA VIGENTE.- Se reforman las fracciones I, II, III, IV, V, VI, VII, VIII, IX, X, XI, por artículo único del Decreto No. 1469, publicado en el Periódico Oficial “Tierra y Libertad” No. 5478 de fecha 2017/03/01. Vigencia 2017/03/02. Antes decía: I.- Las personas que en cualquier forma entorpezcan o se resistan a la ejecución de las operaciones catastrales; sancionándose con una multa de cinco hasta veinte días de salario mínimo general vigente en el Estado de Morelos;*
 
-II.- Las que rehúsen exhibir títulos, planos, contratos, recibos o cualesquiera otros documentos, cuando para ello sean requeridos por el personal del Catastro debidamente autorizado; sancionándose con una multa de cinco hasta veinte días salario mínimo general vigente en el Estado de Morelos;
+*II.- Las que rehúsen exhibir títulos, planos, contratos, recibos o cualesquiera otros documentos, cuando para ello sean requeridos por el personal del Catastro debidamente autorizado; sancionándose con una multa de cinco hasta veinte días salario mínimo general vigente en el Estado de Morelos;*
 
-III.- Las que omitan la inscripción de un inmueble en el padrón catastral; sancionándose con una multa de cinco hasta veinte días de salario mínimo general vigente en el Estado de Morelos;
+*III.- Las que omitan la inscripción de un inmueble en el padrón catastral; sancionándose con una multa de cinco hasta veinte días de salario mínimo general vigente en el Estado de Morelos;*
 
-IV.- Las que omitan la manifestación de las nuevas construcciones o de la modificaciones a las ya existentes; multa de cinco hasta veinte días de salario mínimo general del área geográfica que corresponda;
+*IV.- Las que omitan la manifestación de las nuevas construcciones o de la modificaciones a las ya existentes; multa de cinco hasta veinte días de salario mínimo general del área geográfica que corresponda;*
 
-V.- No cumplir con las obligaciones que señala este ordenamiento de inscribirse, registrarse o hacerlo fuera de los plazos señalados; sancionándose con una multa de cinco hasta veinte días de salario mínimo general vigente en el Estado de Morelos;
+*V.- No cumplir con las obligaciones que señala este ordenamiento de inscribirse, registrarse o hacerlo fuera de los plazos señalados; sancionándose con una multa de cinco hasta veinte días de salario mínimo general vigente en el Estado de Morelos;*
 
-VI.- Obtener o usar más de un número del registro para el cumplimiento de sus obligaciones. Multa de diez hasta cincuenta días de salario mínimo general vigente en el Estado de Morelos;
+*VI.- Obtener o usar más de un número del registro para el cumplimiento de sus obligaciones. Multa de diez hasta cincuenta días de salario mínimo general vigente en el Estado de Morelos;*
 
-VII.- Utilizar interpósita persona para manifestar negociaciones propias. Multa de diez hasta cincuenta días de salario mínimo general vigente en el Estado de Morelos;
+*VII.- Utilizar interpósita persona para manifestar negociaciones propias. Multa de diez hasta cincuenta días de salario mínimo general vigente en el Estado de Morelos;*
 
-VIII.- No presentar o no proporcionar, o hacerlo extemporáneamente, los avisos, declaraciones, solicitudes, datos, informes, copias, libros o documentos que exija este ordenamiento; no comprobarlos, o no aclararlos, cuando las autoridades fiscales lo soliciten. Multa de uno a diez días de salario mínimo general vigente en el Estado de Morelos;
+*VIII.- No presentar o no proporcionar, o hacerlo extemporáneamente, los avisos, declaraciones, solicitudes, datos, informes, copias, libros o documentos que exija este ordenamiento; no comprobarlos, o no aclararlos, cuando las autoridades fiscales lo soliciten. Multa de uno a diez días de salario mínimo general vigente en el Estado de Morelos;*
 
-IX.- Presentar los avisos, declaraciones, solicitudes, datos, informes, copias, libros y documentos a que se refieren las dos fracciones anteriores, alteradas o falsificadas; Multa de diez hasta cincuenta días de salario mínimo general vigente en el Estado de Morelos;
+*IX.- Presentar los avisos, declaraciones, solicitudes, datos, informes, copias, libros y documentos a que se refieren las dos fracciones anteriores, alteradas o falsificadas; Multa de diez hasta cincuenta días de salario mínimo general vigente en el Estado de Morelos;*
 
-X.- Traficar con los documentos oficiales emitidos por las autoridades catastrales, o hacer uso ilegal de ellos. Multa de veinte hasta cien días de salario mínimo general vigente en el Estado de Morelos;
+*X.- Traficar con los documentos oficiales emitidos por las autoridades catastrales, o hacer uso ilegal de ellos. Multa de veinte hasta cien días de salario mínimo general vigente en el Estado de Morelos;*
 
-XI.- Resistirse por cualquier medio a las visitas de verificación; no proporcionar los datos, informes, libros, documentos, registros y en general los elementos necesarios para la práctica de la visita. Multa de veinte hasta cien días de salario mínimo general vigente en el Estado de Morelos;
+*XI.- Resistirse por cualquier medio a las visitas de verificación; no proporcionar los datos, informes, libros, documentos, registros y en general los elementos necesarios para la práctica de la visita. Multa de veinte hasta cien días de salario mínimo general vigente en el Estado de Morelos;*
 
 ###### Artículo 129.
 
@@ -1263,13 +1263,13 @@ Cuando en el ejercicio de sus facultades las autoridades catastrales municipales
 
 *REFORMA VIGENTE.- Reformadas las fracciones I, II, III, IV párrafo segundo y V primer párrafo por artículo único del Decreto No. 1469, publicado en el Periódico Oficial “Tierra y Libertad” No. 5478 de fecha 2017/03/01. Vigencia 2017/03/02. Antes decía: I.- Dejar de asentar los valores emitidos por autoridad catastral municipal respecto de las escrituras o cualquier contrato que se otorgue ante su fe, o efectuarla sin sujetarse a lo previsto por las disposiciones de este ordenamiento. Multa de cincuenta hasta cien días de salario mínimo general vigente en el Estado;*
 
-II.- Autorizar actos o escrituras en donde no se haya cumplido con las disposiciones de este ordenamiento. Multa de cincuenta hasta cien días de salario mínimo general del área geográfica que corresponda;
+*II.- Autorizar actos o escrituras en donde no se haya cumplido con las disposiciones de este ordenamiento. Multa de cincuenta hasta cien días de salario mínimo general del área geográfica que corresponda;*
 
-III.- Solicitar la inscripción o registro de documento o instrumentos que carezcan de las constancias o documentos que previamente debe obtenerse en los términos de este ordenamiento. Multa de cincuenta hasta cien días de salario mínimo general vigente en el Estado de Morelos;
+*III.- Solicitar la inscripción o registro de documento o instrumentos que carezcan de las constancias o documentos que previamente debe obtenerse en los términos de este ordenamiento. Multa de cincuenta hasta cien días de salario mínimo general vigente en el Estado de Morelos;*
 
-Proporcionar los informes, datos o documentos a que se refiere la fracción anterior, alterados o falsificados. Multa de ciento cincuenta hasta doscientos días de salario mínimo general vigente en el Estado de Morelos;
+*Proporcionar los informes, datos o documentos a que se refiere la fracción anterior, alterados o falsificados. Multa de ciento cincuenta hasta doscientos días de salario mínimo general vigente en el Estado de Morelos;*
 
-V.- Resistirse por cualquier medio a las visitas de verificación; no proporcionar los datos, informes, documentos, registro y en general los elementos necesarios para la práctica de la visita. Multa de setenta y cinco hasta ciento cincuenta días de salario mínimo general vigente en el Estado de Morelos.
+*V.- Resistirse por cualquier medio a las visitas de verificación; no proporcionar los datos, informes, documentos, registro y en general los elementos necesarios para la práctica de la visita. Multa de setenta y cinco hasta ciento cincuenta días de salario mínimo general vigente en el Estado de Morelos.*
 
 ###### Artículo 130.
 
@@ -1289,11 +1289,11 @@ V.- Los funcionarios, los jefes o empleados de las oficinas públicas estatales,
 
 *REFORMA VIGENTE.- Reformadas las fracciones I, II, III y V, por artículo único del Decreto No. 1469, publicado en el Periódico Oficial “Tierra y Libertad” No. 5478 de fecha 2017/03/01. Vigencia 2017/03/02. Antes decía: I.- No proporcionar avisos, informes, datos o documentos, o no exhibirlos en el plazo fijado por este ordenamiento, o cuando las autoridades los exijan con apoyo en sus facultades; no aclararlos cuando las mismas autoridades lo soliciten. Multa de cinco hasta cincuenta días de salario mínimo general vigente en el Estado de Morelos.*
 
-II.- Presentar los avisos, informes, datos o documentos de que se habla en la fracción anterior incompletos o inexactos, alterados o falsificados. Multa de cincuenta hasta cien días de salario mínimo general vigente en el Estado de Morelos;
+*II.- Presentar los avisos, informes, datos o documentos de que se habla en la fracción anterior incompletos o inexactos, alterados o falsificados. Multa de cincuenta hasta cien días de salario mínimo general vigente en el Estado de Morelos;*
 
-III.- Autorizar o hacer constar documentos, asientos o datos falsos, cuando actúen como contadores o peritos. Multa de ciento cincuenta hasta doscientos días de salario mínimo general vigente en el Estado de Morelos;
+*III.- Autorizar o hacer constar documentos, asientos o datos falsos, cuando actúen como contadores o peritos. Multa de ciento cincuenta hasta doscientos días de salario mínimo general vigente en el Estado de Morelos;*
 
-V.- Los funcionarios, los jefes o empleados de las oficinas públicas estatales, y los funcionarios o empleados de empresas o privadas a quienes esta Ley impone la obligación de auxiliar a las oficinas catastrales municipales, que no presten el auxilio a que están obligados cuando se los pida o que rindan informes falsos. Multa de cincuenta hasta cien días de salario mínimo general vigente en el Estado de Morelos.
+*V.- Los funcionarios, los jefes o empleados de las oficinas públicas estatales, y los funcionarios o empleados de empresas o privadas a quienes esta Ley impone la obligación de auxiliar a las oficinas catastrales municipales, que no presten el auxilio a que están obligados cuando se los pida o que rindan informes falsos. Multa de cincuenta hasta cien días de salario mínimo general vigente en el Estado de Morelos.*
 
 ###### Artículo 131.
 

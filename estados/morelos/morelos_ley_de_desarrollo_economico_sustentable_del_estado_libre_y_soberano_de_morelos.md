@@ -8,7 +8,7 @@ articles: 40
 source: https://marcojuridico.morelos.gob.mx/documentos/2803/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2026-12-09'
 ---
@@ -69,23 +69,23 @@ XI. Secretaría: La Secretaría de Economía del Estado de Morelos.
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se adiciona una fracción VI, recorriéndose en orden las subsecuentes fracciones, y se reforma la fracción IV por ARTÍCULOS PRIMERO y SEGUNDO dispositivos del Decreto No. 1126, publicado en el Periódico Oficial “Tierra y Libertad”, número 6560 Alcance, de fecha 2026/05/20. Vigencia: 2026/05/21. Antes decía: ARTÍCULO \*3. …*
+*REFORMA VIGENTE.- Se adiciona una fracción VI, recorriéndose en orden las subsecuentes fracciones, y se reforma la fracción IV por ARTÍCULOS PRIMERO y SEGUNDO dispositivos del Decreto No. 1126, publicado en el Periódico Oficial “Tierra y Libertad”, número 6560 Alcance, de fecha 2026/05/20. Vigencia: 2026/05/21. Antes decía: ARTÍCULO 3. …*
 
-I. a la III. …
+*I. a la III. …*
 
-IV. Consejo Intermunicipal: El Consejo Intermunicipal para el Desarrollo Económico del Estado de Morelos;
+*IV. Consejo Intermunicipal: El Consejo Intermunicipal para el Desarrollo Económico del Estado de Morelos;*
 
-V. …
+*V. …*
 
-VI. FODEPI: El Fondo de Desarrollo Empresarial y Promoción de la Inversión;
+*VI. FODEPI: El Fondo de Desarrollo Empresarial y Promoción de la Inversión;*
 
-VII. Ley: La Ley de Desarrollo Económico Sustentable del Estado Libre y Soberano de Morelos;
+*VII. Ley: La Ley de Desarrollo Económico Sustentable del Estado Libre y Soberano de Morelos;*
 
-VIII. MIPYMES: Las micro, pequeñas y medianas empresas morelenses legalmente constituidas, de conformidad con los criterios establecidos en el artículo 28 de la presente Ley;
+*VIII. MIPYMES: Las micro, pequeñas y medianas empresas morelenses legalmente constituidas, de conformidad con los criterios establecidos en el artículo 28 de la presente Ley;*
 
-IX. Reglamento: El Reglamento de la Ley de Desarrollo Económico Sustentable del Estado Libre y Soberano de Morelos; y
+*IX. Reglamento: El Reglamento de la Ley de Desarrollo Económico Sustentable del Estado Libre y Soberano de Morelos; y*
 
-X. Secretaría: La Secretaría de Economía del Estado de Morelos.
+*X. Secretaría: La Secretaría de Economía del Estado de Morelos.*
 
 *REFORMA VIGENTE.- Reformada la fracción X por Decreto No. 1295, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5172, de fecha 2014/03/26. Vigencia 2014/03/27. Antes decía: X. Secretaría: La Secretaría de Desarrollo Económico del Poder Ejecutivo del Estado de Morelos.*
 
@@ -133,23 +133,23 @@ XI. Las que determine la persona titular del Poder Ejecutivo del Estado mediante
 
 *REFORMA VIGENTE. - Se adiciona la fracción IX, recorriéndose en su orden las subsecuentes del artículo 5 del presente ordenamiento, por ARTÍCULO ÚNICO del Acuerdo No. 1959, publicado en el Periódico Oficial “Tierra y Libertad” número 6634 de fecha 2026/12/09. Vigencia 2026/12/10. Antes decía: Artículo 5. …*
 
-I. a la VIII. …
+*I. a la VIII. …*
 
-IX. Promover la integración preferente de pequeños productores locales en las cadenas de suministro del comercio establecido, a fin de fortalecer el desarrollo económico regional; y
+*IX. Promover la integración preferente de pequeños productores locales en las cadenas de suministro del comercio establecido, a fin de fortalecer el desarrollo económico regional; y*
 
-X. Las que determine la persona titular del Poder Ejecutivo del Estado mediante mandato o delegación expresa.
+*X. Las que determine la persona titular del Poder Ejecutivo del Estado mediante mandato o delegación expresa.*
 
-*REFORMA VIGENTE.- Se adiciona la fracción IX, recorriéndose en orden la subsecuente fracción, y se reforman las fracciones IV y VII, por ARTÍCULOS PRIMERO y SEGUNDO dispositivos del Decreto No. 1126, publicado en el Periódico Oficial “Tierra y Libertad”, número 6560 Alcance, de fecha 2026/05/20. Vigencia: 2026/05/21. Antes decía: ARTÍCULO \*5. …*
+*REFORMA VIGENTE.- Se adiciona la fracción IX, recorriéndose en orden la subsecuente fracción, y se reforman las fracciones IV y VII, por ARTÍCULOS PRIMERO y SEGUNDO dispositivos del Decreto No. 1126, publicado en el Periódico Oficial “Tierra y Libertad”, número 6560 Alcance, de fecha 2026/05/20. Vigencia: 2026/05/21. Antes decía: ARTÍCULO 5. …*
 
-I. a la III. …
+*I. a la III. …*
 
-IV. Otorgar incentivos para la instalación de empresas nuevas o la ampliación, modernización y/o mejoramiento de las ya existentes, en función del monto de inversión, de los empleos que se esperan generar y de las prioridades sectoriales del Estado;
+*IV. Otorgar incentivos para la instalación de empresas nuevas o la ampliación, modernización y/o mejoramiento de las ya existentes, en función del monto de inversión, de los empleos que se esperan generar y de las prioridades sectoriales del Estado;*
 
-V. a la VII. …
+*V. a la VII. …*
 
-VIII. Promover e impulsar la industria penitenciaria, fomentando esquemas de producción, asociación y comercialización modernas y eficientes que fortalezcan el sistema de reinserción social y beneficien a los empresarios participantes; y
+*VIII. Promover e impulsar la industria penitenciaria, fomentando esquemas de producción, asociación y comercialización modernas y eficientes que fortalezcan el sistema de reinserción social y beneficien a los empresarios participantes; y*
 
-IX. Las que determine la persona titular del Poder Ejecutivo del Estado mediante mandato o delegación expresa.
+*IX. Las que determine la persona titular del Poder Ejecutivo del Estado mediante mandato o delegación expresa.*
 
 *REFORMA VIGENTE.- Reformada la fracción VII y se adiciona una fracción VIII, recorriéndose la actual VIII para ser IX, por artículo Tercero del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decía: VII. Promover el fomento a la cultura emprendedora y empresarial que logren impulsar la creación de nuevas empresas; y*
 
@@ -205,37 +205,37 @@ La participación en la CREDE será con carácter honorífico
 
 *REFORMA VIGENTE.- Reformado por Decreto No. 3435 publicado en el Periódico Oficial “Tierra y Libertad” No. 5637 de fecha 2018/09/26. Vigencia 2018/09/27. Antes decía: La CREDE estará integrada por:*
 
-I. La persona titular del Poder Ejecutivo del Estado, quien fungirá como Presidente;
+*I. La persona titular del Poder Ejecutivo del Estado, quien fungirá como Presidente;*
 
-II. Las personas titulares de cada una de las dependencias encargadas de los siguientes ramos:
+*II. Las personas titulares de cada una de las dependencias encargadas de los siguientes ramos:*
 
-a) Desarrollo Económico;
+*a) Desarrollo Económico;*
 
-b) Turismo;
+*b) Turismo;*
 
-c) Desarrollo Agropecuario;
+*c) Desarrollo Agropecuario;*
 
-d) Educación;
+*d) Educación;*
 
-e) Desarrollo Urbano y Obras Públicas;
+*e) Desarrollo Urbano y Obras Públicas;*
 
-f) Salud;
+*f) Salud;*
 
-g) Finanzas y Planeación; y
+*g) Finanzas y Planeación; y*
 
-h) Agua y Medio Ambiente;
+*h) Agua y Medio Ambiente;*
 
-III. La persona titular de la Consejería Jurídica, y
+*III. La persona titular de la Consejería Jurídica, y*
 
-IV. Una persona designada por la persona titular del Poder Ejecutivo, integrante de la CREDE, quien fungirá como Secretario Técnico.
+*IV. Una persona designada por la persona titular del Poder Ejecutivo, integrante de la CREDE, quien fungirá como Secretario Técnico.*
 
-Todos los integrantes podrán designar a un suplente, el del Presidente será el Secretario de Economía, y en el caso de los demás deberá tener nivel jerárquico de Subsecretario o Director General.
+*Todos los integrantes podrán designar a un suplente, el del Presidente será el Secretario de Economía, y en el caso de los demás deberá tener nivel jerárquico de Subsecretario o Director General.*
 
-Los integrantes tendrán derecho a voz y voto, en caso de empate la persona que funja como Presidente tendrá voto de calidad.
+*Los integrantes tendrán derecho a voz y voto, en caso de empate la persona que funja como Presidente tendrá voto de calidad.*
 
-El Presidente y/o el Secretario Técnico podrán invitar a la sesión a las personas que consideren necesarias para el desahogo de los asuntos de que se trate, quienes sólo asistirán con derecho a voz.
+*El Presidente y/o el Secretario Técnico podrán invitar a la sesión a las personas que consideren necesarias para el desahogo de los asuntos de que se trate, quienes sólo asistirán con derecho a voz.*
 
-Los cargos en la CREDE serán honoríficos.
+*Los cargos en la CREDE serán honoríficos.*
 
 *REFORMA SIN VIGENCIA.- Reformado el párrafo segundo de la fracción IV por Decreto No. 994 publicado en el Periódico Oficial “Tierra y Libertad” No. 5142 de fecha 2013/11/20. Vigencia 2013/11/21. Antes decía: Todos los integrantes podrán designar a un suplente, el del Presidente será el Secretario de Desarrollo Económico, y en el caso de los demás deberá tener nivel jerárquico de Subsecretario o Director General.*
 
@@ -307,7 +307,7 @@ Los cargos en el Consejo Intermunicipal serán honoríficos.
 
 *REFORMA VIGENTE.- Reformados los párrafos tercero y quinto por Decreto No. 3435 publicado en el Periódico Oficial “Tierra y Libertad” No. 5637 de fecha 2018/09/26. Vigencia 2018/09/27. Antes decía: Los integrantes a que se refieren las fracciones I y II podrán designar a un suplente, en el primero de los casos deberá tener nivel jerárquico de Subsecretario y en el segundo de Secretario o Director General de Desarrollo Económico o su equivalente.*
 
-El Presidente y/o el Secretario Técnico podrán invitar a la sesión a las personas que consideren necesarias para el desahogo de los asuntos de que se trate, quienes sólo asistirán con derecho a voz.
+*El Presidente y/o el Secretario Técnico podrán invitar a la sesión a las personas que consideren necesarias para el desahogo de los asuntos de que se trate, quienes sólo asistirán con derecho a voz.*
 
 ###### ARTÍCULO 13.
 
@@ -359,7 +359,7 @@ Los programas y acciones de fomento y desarrollo económico se sujetarán en tod
 
 *REFORMA VIGENTE.- Reformadas las fracciones I y II y se adiciona una fracción III por artículo Tercero del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decían: I. Incentivos fiscales y tributarios; y*
 
-II. Apoyos directos al desarrollo empresarial y a la inversión.
+*II. Apoyos directos al desarrollo empresarial y a la inversión.*
 
 ###### ARTÍCULO 18.
 
@@ -377,19 +377,19 @@ El Reglamento establecerá las formas y procedimientos para la comprobación de 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma la fracción III por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1126, publicado en el Periódico Oficial “Tierra y Libertad”, número 6560 Alcance, de fecha 2026/05/20. Vigencia: 2026/05/21. Antes decía: ARTÍCULO \*18. …*
+*REFORMA VIGENTE.- Se reforma la fracción III por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1126, publicado en el Periódico Oficial “Tierra y Libertad”, número 6560 Alcance, de fecha 2026/05/20. Vigencia: 2026/05/21. Antes decía: ARTÍCULO 18. …*
 
-I. y II. …
+*I. y II. …*
 
-III. Comprobar que tales empresas, organizaciones sociales y privadas o personas físicas con actividad empresarial, según sea el caso, realizarán proyectos de inversión que impliquen la creación de empleos permanentes en el Estado; y
+*III. Comprobar que tales empresas, organizaciones sociales y privadas o personas físicas con actividad empresarial, según sea el caso, realizarán proyectos de inversión que impliquen la creación de empleos permanentes en el Estado; y*
 
-IV. …
+*IV. …*
 
-…
+*…*
 
 *REFORMA VIGENTE.- Reformadas las fracciones II y III y se adiciona una fracción IV por artículo Tercero del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decían: II. Comprobar que tales empresas, organizaciones sociales y privadas o personas físicas con actividad empresarial, según sea el caso, estén al corriente de sus obligaciones fiscales, laborales y de seguridad social, tanto federales como estatales; y*
 
-III. Comprobar que tales empresas, organizaciones sociales y privadas o personas físicas con actividad empresarial, según sea el caso, realizarán proyectos de inversión que impliquen la creación de empleos permanentes en el Estado.
+*III. Comprobar que tales empresas, organizaciones sociales y privadas o personas físicas con actividad empresarial, según sea el caso, realizarán proyectos de inversión que impliquen la creación de empleos permanentes en el Estado.*
 
 ###### ARTÍCULO 19.
 
@@ -423,9 +423,9 @@ XI. Que la inversión se destine a proyectos de integración al sistema de reins
 
 *REFORMA VIGENTE.- Reformadas las fracciones VIII, IX, y X y se adiciona una fracción XI por artículo Tercero del Decreto No. 490 publicado en el Periódico Oficial “Tierra y Libertad” No. 5085 de fecha 2013/04/24. Vigencia 2013/04/25. Antes decían: VIII. Que sean empresas que realicen reinversiones en el Estado de Morelos; y*
 
-IX. Que el desarrollo y/u operación del proyecto esté a cargo de comunidades indígenas o mujeres de escasos recursos.
+*IX. Que el desarrollo y/u operación del proyecto esté a cargo de comunidades indígenas o mujeres de escasos recursos.*
 
-X. Que el desarrollo y/u operación del proyecto esté a cargo de jóvenes emprendedores.
+*X. Que el desarrollo y/u operación del proyecto esté a cargo de jóvenes emprendedores.*
 
 *REFORMA SIN VIGENCIA.- Adicionada la fracción X por artículo Segundo de la Ley de Jóvenes Emprendedores del Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 5019 de fecha 2012/08/29. Vigencia 2012/08/30.*
 
@@ -487,13 +487,13 @@ El monto de las condonaciones y reducciones será acordado por el Consejo Interm
 
 *REFORMA VIGENTE.- Se reforma la fracción III por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1126, publicado en el Periódico Oficial “Tierra y Libertad”, número 6560 Alcance, de fecha 2026/05/20. Vigencia: 2026/05/21. Antes decía: ARTÍCULO 24. …*
 
-I. y II. …
+*I. y II. …*
 
-III. Que se generen nuevos empleos o se mantengan los existentes;
+*III. Que se generen nuevos empleos o se mantengan los existentes;*
 
-IV. y V. …
+*IV. y V. …*
 
-…
+*…*
 
 #### CAPÍTULO TERCERO · DE LOS APOYOS DIRECTOS AL DESARROLLO
 
@@ -577,7 +577,7 @@ Asimismo, la Secretaría brindará apoyo a las empresas con potencial exportador
 
 *REFORMA VIGENTE.- Se reforma el párrafo inicial por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1126, publicado en el Periódico Oficial “Tierra y Libertad”, número 6560 Alcance, de fecha 2026/05/20. Vigencia: 2026/05/21. Antes decía: ARTÍCULO 30. La Secretaría brindará apoyo a las inversiones estratégicas, de acuerdo a su impacto en la generación de empleos formales, monto y plazo de ejecución, e integración en la economía local, de conformidad con las reglas de operación del Fideicomiso Público del FODEPI.*
 
-…
+*…*
 
 ###### ARTÍCULO 31.
 

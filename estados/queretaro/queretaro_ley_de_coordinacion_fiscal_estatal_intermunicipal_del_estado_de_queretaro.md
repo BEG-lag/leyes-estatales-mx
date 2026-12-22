@@ -3,13 +3,14 @@ title: Ley de Coordinación Fiscal, Estatal Intermunicipal del Estado de Querét
 slug: queretaro_ley_de_coordinacion_fiscal_estatal_intermunicipal_del_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2026-01-01'
+last_reform: '2025-12-23'
 articles: 34
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-007.pdf
 publisher: Legislatura del Estado de Querétaro
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Coordinación Fiscal, Estatal Intermunicipal del Estado de Querétaro
@@ -364,7 +365,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉ
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO DEL ESTADO DE QUERÉTARO, A LOS VEINTISIETE DÍAS DEL MES DE OCTUBRE DEL AÑO DOS MIL OCHO.
 
-A T E N T A M E N T E LV LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA DIP. MIGUEL MARTÍNEZ PEÑALOZA PRESIDENTE Rúbrica
+ATENTAMENTE LV LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA DIP. MIGUEL MARTÍNEZ PEÑALOZA PRESIDENTE Rúbrica
 
 DIP. JOSÉ GUADALUPE GARCÍA RAMÍREZ PRIMER SECRETARIO Rúbrica
 
@@ -500,7 +501,7 @@ XVI. A los derechos que correspondan a los servicios prestados por el Instituto 
 
 REDUCCIÓN SUPUESTO
 
-En los paquetes familiares (por lo menos tres personas en las diferentes disciplinas, previa entrega de una copia del acta de nacimiento de cada familiar) Para adultos mayores.
+En los paquetes familiares (por lo menos tres personas en las diferentes disciplinas, previa entrega de una copia del acta de 30% nacimiento de cada familiar) Para adultos mayores.
 
 XVII. Para los efectos del impuesto sobre tenencia o uso de vehículos previsto en la Ley de Hacienda del Estado de Querétaro, el impuesto para el fomento de la educación pública en el Estado, para caminos y servicios sociales a que se refiere el Capítulo Cuarto del Título Tercero de dicho ordenamiento, se causará a la tasa del 0%, en los casos de aquellas personas que resulten beneficiarias de los apoyos contenidos en el Programa Querétaro cerca de tu economía familiar 2011.
 

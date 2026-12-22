@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-12-18'
 ---
 
 # Código de Ética del Congreso del Estado de Jalisco
@@ -658,7 +659,7 @@ Segundo. Las unidades administrativas mencionadas en el presente Código, serán
 
 Tercero. Las unidades administrativas mencionadas en el presente Código, deberán emitir sus respectivos Códigos de Conducta en un plazo no mayor a los 90 días naturales posteriores a la publicación del Presente Código.
 
-TRANSITORIOS AL ACUERDO 144/LXIII/21
+**TRANSITORIOS AL ACUERDO 144/LXIII/21**
 
 Primero. Las modificaciones contenidas en el presente acuerdo entrarán en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 

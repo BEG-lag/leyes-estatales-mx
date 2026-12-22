@@ -1,5 +1,5 @@
 ---
-title: Ley de Responsabilidades delos Servidores Públicos para el Estado de Tlaxcala
+title: Ley de Responsabilidades de los Servidores Públicos para el Estado de Tlaxcala
 slug: tlaxcala_ley_de_responsabilidades_delos_servidores_publicos_para_el_estado_de_tlaxcala
 kind: ley
 jurisdiction: Tlaxcala
@@ -10,9 +10,10 @@ publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2018-04-12'
 ---
 
-# Ley de Responsabilidades delos Servidores Públicos para el Estado de Tlaxcala
+# Ley de Responsabilidades de los Servidores Públicos para el Estado de Tlaxcala
 
 ### TÍTULO PRIMERO · GENERALIDADES
 

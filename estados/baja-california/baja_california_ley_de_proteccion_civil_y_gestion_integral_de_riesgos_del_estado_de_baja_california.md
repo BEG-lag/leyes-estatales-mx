@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-22'
 ---
 
 # Ley de Protección Civil y Gestión Integral de Riesgos del Estado de Baja California
@@ -2066,7 +2067,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 287, POR EL QUE SE APRUEBA LA REFORMA A LOS ARTÍCULOS 6, 10, 14, 15, 17, 19, 20, 22, 23, 24, 25, 27, 28, 32, 34, 35, 37, 39, 40, 42, 44, 49, 51, 53, 56, 67, 79, 84, 85, 87, 90, 91, 92, 93, 94, 97, 103, 104, 107, 111, 117, 124, 127, 140, 145, 148, 150, 152, 154, 156 Y 157; PUBLICADO EN EL PERIÓDICO OFICIAL No. 36, ÍNDICE, DE FECHA 22 DE JUNIO DE 2026, TOMO CXXXIII; EXPEDIDO POR LA H. XXV LEGISLATURA, SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- La presente reforma entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado de Baja California.
 

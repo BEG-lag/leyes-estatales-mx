@@ -3,7 +3,7 @@ title: Ley que Regula la Administración de Documentos Administrativos E Histór
 slug: sonora_ley_que_regula_la_administracion_de_documentos_administrativos_e_historicos
 kind: ley
 jurisdiction: Sonora
-last_reform: '2017-09-21'
+last_reform: '2017-08-03'
 articles: 45
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/EqsMMA13lJe8D6CLvlMdj8ykHK5oKNoY.doc
 publisher: H. Congreso del Estado de Sonora
@@ -313,7 +313,7 @@ ARTICULO QUINTO.- Los particulares, en cuyos archivos se encuentren documentos h
 
 ARTICULO SEXTO.- Los Archivos Generales, en cuyos acervos se encuentren documentos históricos, contarán con el plazo de un año, a partir del inicio de vigencia de esta Ley, para notificar su existencia al Archivo General del Estado, para su inclusión en el inventario de documentos históricos del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -323,7 +323,7 @@ LEY 167; B. O. EDICION ESPECIAL No. 1 de fecha 25 de abril de 1996.
 
 DECRETO No. 148; B. O. No. 10, sección III, de fecha 03 de agosto de 2017, que reforma la fracción II al artículo 43.
 
-i n d i c e
+indice
 
 LEY QUE REGULA LA ADMINISTRACION DE DOCUMENTOS ADMINISTRATIVOS E HISTORICOS DEL ESTADO DE SONORA 1
 

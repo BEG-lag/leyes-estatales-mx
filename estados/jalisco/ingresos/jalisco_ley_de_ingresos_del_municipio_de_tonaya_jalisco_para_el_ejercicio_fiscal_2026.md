@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-25'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Tonaya, Jalisco para el ejercicio fiscal 2026
@@ -3856,8 +3858,6 @@ K. Convenios | 7,000,000.00 | 7,350,000.00 | | | |
 
 L. Otros Ingresos de Libre Disposición | - | - | | | |
 
-\| | - | | | |
-
 2\. Transferencias Federales Etiquetadas | 10,507,473.10 | 11,032,846.76 | | | |
 
 A. Aportaciones | 10,507,473.10 | 11,032,846.76 | | | |
@@ -3870,13 +3870,9 @@ D. Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilac
 
 E. Otras Transferencias Federales Etiquetadas | - | - | | | |
 
-\| | - | | | |
-
 3\. Ingresos Derivados de Financiamientos | - | - | | | |
 
 A. Ingresos Derivados de Financiamientos | - | - | | | |
-
-\| | - | | | |
 
 4\. Total de Ingresos Proyectados | 70,387,283.87 | 73,906,648.06 | | | |
 
@@ -3923,8 +3919,6 @@ J. Transferencias y Asignaciones | | | | | - | -
 K. Convenios | | | | | 9,194,852.34 | -
 
 L. Otros Ingresos de Libre Disposición | | | | | 169,485.07 | -
-
-\| | | | - | |
 
 2\. Transferencias Federales Etiquetadas | - | - | - | - | 9,619,087.61 | 6,274,068.60
 

@@ -3,9 +3,9 @@ title: Ley para el Impulso de la Cultura de la Legalidad del Estado de Morelos
 slug: morelos_ley_para_el_impulso_de_la_cultura_de_la_legalidad_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
 articles: 15
 source: https://marcojuridico.morelos.gob.mx/documentos/2810/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
 audit: publicado

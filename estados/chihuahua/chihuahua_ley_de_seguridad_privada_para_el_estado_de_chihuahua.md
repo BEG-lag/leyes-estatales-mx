@@ -3,7 +3,7 @@ title: Ley de Seguridad Privada para el Estado de Chihuahua
 slug: chihuahua_ley_de_seguridad_privada_para_el_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2015-01-01'
+last_reform: '2018-07-21'
 articles: 121
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/814.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -1472,7 +1472,7 @@ Publicado en el Periódico Oficial del Estado No. 15 del 22 de febrero de 2017
 
 ARTÍCULO CUADRAGÉSIMO SEGUNDO.- Se reforman los artículos 34; 44; 95, fracción II; 97, primer párrafo; 100, fracción II, y 102, primer párrafo, de la Ley de Seguridad Privada para el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, de conformidad a lo dispuesto por el último párrafo del artículo 202 de la Constitución Política del Estado de Chihuahua.
 
@@ -1496,7 +1496,7 @@ Publicado en el Periódico Oficial del Estado No. 58 del 21 de julio de 2018
 
 ARTÍCULO TERCERO.- Se reforman los artículos 4, fracciones V y IX; 55, fracción II; 95, fracciones I, III y IV; 96, fracciones I y II; 97, fracciones I y XVII; 98, fracción I; 99, fracciones I y X; se adicionan a los artículos 95, la fracción V; 96, la fracción III; 97, las fracciones XIX y XX; y 98 Bis; y se deroga del artículo 98, la fracción II; todos de la Ley de Seguridad Privada para el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1578,8 +1578,8 @@ CAPÍTULO III DE LA EJECUCIÓN DE SANCIONES | DEL 115 AL 120
 
 TRANSITORIOS | DEL PRIMERO AL TERCERO
 
-TRANSITORIOS DEL DECRETO 1390-2013 XIV P.E. | DEL PRIMERO AL DÉCIMO CUARTO
+**TRANSITORIOS DEL DECRETO 1390-2013 XIV P.E. | DEL PRIMERO AL DÉCIMO CUARTO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.E. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.E. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0790/2018 XII P.E. | DEL PRIMERO AL SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0790/2018 XII P.E. | DEL PRIMERO AL SEXTO**

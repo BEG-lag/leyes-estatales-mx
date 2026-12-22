@@ -280,7 +280,7 @@ i) El titular de la Dirección del Instituto del Deporte y la Recreación del Es
 
 j) El titular de la Unidad de Servicios para la Educación Básica en el Estado de Querétaro.
 
-k) El titular de la Unidad de Comunicación Social. (Ref. P. O. No. 87, 30-IX-
+k) El titular de la Unidad de Comunicación Social. (Ref. P. O. No. 87, 30-IX- 21)
 
 l) El titular de la Secretaría de Cultura. (Ref. P. O. No. 87, 30-IX-21)
 
@@ -1124,7 +1124,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉ
 
 DADO EN EL AUDITORIO DEL CENTRO DE REHABILITACIÓN INTEGRAL DE QUERÉTARO, DECLARADO RECINTO OFICIAL DEL PODER LEGISLATIVO DEL ESTADO DE QUERÉTARO, A LOS QUINCE DÍAS DEL MES DE JULIO DEL AÑO DOS MIL ONCE.
 
-A T E N T A M E N T E QUINCUAGÉSIMA SEXTA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
+ATENTAMENTE QUINCUAGÉSIMA SEXTA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
 DIP. HIRAM RUBIO GARCÍA PRESIDENTE Rúbrica
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-03'
 ---
 
 # Ley de Cultura y Derechos Culturales del Estado de Hidalgo
@@ -18,7 +19,7 @@ audit_date: '2026-12-19'
 
 ###### Artículo 1.
 
-El derecho de acceso a la cultura y los derechos culturales a que se refiere esta Ley, son los reconocidos por la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado de Hidalgo y por las leyes que de ellas emanen, así ́ como los contenidos en los instrumentos internacionales vigentes.
+El derecho de acceso a la cultura y los derechos culturales a que se refiere esta Ley, son los reconocidos por la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado de Hidalgo y por las leyes que de ellas emanen, así como los contenidos en los instrumentos internacionales vigentes.
 
 Las disposiciones de esta Ley son de orden público, interés social y de observancia general en el territorio del Estado de Hidalgo.
 
@@ -584,7 +585,7 @@ XI. Transparente, las autoridades gubernamentales en la entidad garantizarán qu
 
 El Programa será de observancia general para todas las dependencias y entidades del sector, y podrá servir como referente para la elaboración de los Programas Municipales y sectores privado y social.
 
-Será el documento rector que contendrá́ las directrices de la política cultural en la entidad. Su elaboración estará́ a cargo del Ejecutivo Estatal a través de la Secretaría. En él, se incluirán los programas municipales, institucionales, regionales y especiales.
+Será el documento rector que contendrá las directrices de la política cultural en la entidad. Su elaboración estará a cargo del Ejecutivo Estatal a través de la Secretaría. En él, se incluirán los programas municipales, institucionales, regionales y especiales.
 
 ###### Artículo 24.
 
@@ -926,7 +927,7 @@ Por cultura urbana se entienden todas las expresiones y manifestaciones que comp
 
 La Secretaría y los Gobiernos Municipales establecerán programas y proyectos que atiendan las necesidades de fomento a las creaciones artísticas y culturales emanadas de las comunidades rurales y urbanas, como nuevas identidades y expresiones emergentes de la cultura popular.
 
-Además, promoverán la apertura y utilización de espacios públicos, para la práctica de las expresiones del patrimonio cultural inmaterial y de las culturales urbanas, así́ como la creación de concursos, exposiciones y festivales.
+Además, promoverán la apertura y utilización de espacios públicos, para la práctica de las expresiones del patrimonio cultural inmaterial y de las culturales urbanas, así como la creación de concursos, exposiciones y festivales.
 
 #### CAPÍTULO IX · DEL FINANCIAMIENTO A LA CULTURA
 
@@ -1026,7 +1027,7 @@ I. Proponer las bases y prioridades del Programa Estatal de Fomento a la Salvagu
 
 *Fracción reformada, P.O. Alcance uno del 20 de agosto de 2024.*
 
-II. Proponer la normatividad operativa y técnica a efecto de que el Estado y los Municipios, de manera coordinada, ejecuten políticas y acciones encaminadas a la eliminación de condiciones de riesgo para la salvaguarda y enriquecimiento de la diversidad de los usos, representaciones, expresiones, conocimientos y técnicas que las comunidades, los grupos y en algunos casos los individuos reconozcan como parte integrante de su identidad cultural; así́ como, para la conservación y preservación de los monumentos, conjuntos, lugares, espacios, instrumentos y objetos culturales, que les sean inherentes; y
+II. Proponer la normatividad operativa y técnica a efecto de que el Estado y los Municipios, de manera coordinada, ejecuten políticas y acciones encaminadas a la eliminación de condiciones de riesgo para la salvaguarda y enriquecimiento de la diversidad de los usos, representaciones, expresiones, conocimientos y técnicas que las comunidades, los grupos y en algunos casos los individuos reconozcan como parte integrante de su identidad cultural; así como, para la conservación y preservación de los monumentos, conjuntos, lugares, espacios, instrumentos y objetos culturales, que les sean inherentes; y
 
 III. Proponer mecanismos de fomento y apoyo a la formulación e instrumentación comunitaria de Planes de Salvaguardia del Patrimonio Cultural Inmaterial y biocultural.
 

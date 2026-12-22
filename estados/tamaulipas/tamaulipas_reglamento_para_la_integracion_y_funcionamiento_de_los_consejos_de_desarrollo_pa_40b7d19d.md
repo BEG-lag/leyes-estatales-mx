@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1996-06-01'
 ---
 
 # Reglamento para la integración y funcionamiento de los Consejos de Desarrollo para el Bienestar Social
@@ -259,5 +260,3 @@ REGLAMENTO PARA LA INTEGRACIÓN Y FUNCIONAMIENTO DE LOS CONSEJOS DE DESARROLLO P
 Acuerdo Gubernamental del 30 de mayo de 1996.
 
 P.O. No. 44, del 1o. de junio de 1996.
-
-.

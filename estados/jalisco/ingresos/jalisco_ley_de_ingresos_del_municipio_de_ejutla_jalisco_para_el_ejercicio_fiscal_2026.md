@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-25'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Ejutla, Jalisco para el ejercicio fiscal 2026
@@ -3057,8 +3059,6 @@ Datos Informativos | |
 2\. Ingresos Derivados de Financiamientos con Fuente de Pago de Transferencias Federales Etiquetadas | - | -
 
 3\. Ingresos Derivados de Financiamiento | |
-
-\| - | -
 
 LEY DE INGRESOS DEL MUNICIPIO DE EJUTLA
 

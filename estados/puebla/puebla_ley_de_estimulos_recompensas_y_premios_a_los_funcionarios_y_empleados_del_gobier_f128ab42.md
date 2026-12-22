@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1978-08-29'
 ---
 
 # Ley de Estímulos, Recompensas y Premios a los Funcionarios y Empleados del Gobierno del Estado de Puebla

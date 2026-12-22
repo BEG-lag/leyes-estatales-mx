@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-07-24'
 ---
 
 # Ley de Entrega y Recepción de los Poderes Públicos, Ayuntamientos, Órganos Públicos Autónomos y de las Entidades de la Administración Pública Paraestatal del Estado de Quintana Roo
@@ -136,6 +137,8 @@ La interpretación de esta Ley, así como la resolución de los casos no previst
 
 A falta de disposición expresa en esta Ley, se sujetará en forma supletoria a lo establecido en el Código de Justicia Administrativa del Estado de Quintana Roo y en el Código de Procedimientos Civiles para el Estado Libre y Soberano de Quintana Roo.
 
+*Artículo reformado POE 18-03-2022*
+
 #### CAPÍTULO II · OBJETO, ETAPAS Y SUJETOS DEL PROCESO DE ENTREGA RECEPCIÓN
 
 ###### Artículo 4.
@@ -228,6 +231,8 @@ El plazo máximo para celebrar el Acto Protocolario de Entrega Recepción Instit
 
 En el Proceso de Entrega Recepción Institucional, participará el Comité de Entrega y Recepción, mismo que se conformará por los integrantes de la Comisión de Entrega y los integrantes de la Comisión de Recepción, así como las personas servidoras públicas que la autoridad supervisora determine.
 
+*Artículo reformado POE 18-03-2022, 24-07-2024*
+
 ###### Artículo 9.
 
 La Comisión de Entrega será el órgano responsable de coadyuvar en los trabajos que deberán realizar cada una de las áreas que integran el Ente Público.
@@ -290,6 +295,8 @@ III. Para los Entes Públicos distintos a los señalados en las fracciones anter
 
 *Fracción adicionada POE 24-07-2024*
 
+*Artículo reformado POE 18-03-2022*
+
 ###### Artículo 12.
 
 La Comisión de Entrega contará con un coordinador técnico que estará a cargo de una persona servidora pública nombrada por el Titular saliente del Ente Público que corresponda y coordinará los trabajos de dicha Comisión en los términos de esta Ley.
@@ -336,6 +343,8 @@ b. Síndico electo, y
 
 c. Las personas que designe el titular electo de la Presidencia Municipal, que podrán ser hasta un máximo de tres.
 
+*Artículo reformado POE 18-03-2022*
+
 III. Para los Entes Públicos distintos a las fracciones anteriores su Comisión de Recepción estará conformada por las personas designadas por la persona Titular Entrante, pudiendo ser hasta un máximo de tres integrantes.
 
 *Fracción adicionada POE 24-07-2024*
@@ -372,6 +381,8 @@ I. Al solicitar licencia se ajustará al procedimiento de Entrega Recepción Ind
 
 II. En caso de que al concluir su periodo de licencia, se reintegre a su cargo, comisión o empleo, deberá iniciar un nuevo proceso de Entrega Recepción Individual, ahora en su carácter de servidor público entrante.
 
+*Artículo reformado POE 18-03-2022*
+
 ###### Artículo 18 Bis.
 
 En caso de que la persona servidora pública Titular del Ente Público se separe del cargo, empleo o comisión antes de concluir el periodo para el cual fue electa o designada, deberá realizar el Proceso de Entrega Recepción Individual con la persona que determine la normatividad aplicable.
@@ -404,6 +415,8 @@ La persona Titular de la unidad administrativa de recursos humanos será respons
 
 En este supuesto, la persona servidora pública que haya recibido los recursos y asuntos, deberá realizar la entrega correspondiente a la persona servidora pública entrante, una vez que ésta sea nombrada o designada.
 
+*Artículo reformado POE 18-03-2022, 24-07-2024*
+
 ###### Artículo 21 Bis.
 
 Las personas servidoras públicas que desempeñen un empleo, cargo o comisión en el área de adscripción de la persona servidora pública saliente deberán contribuir en la integración del Expediente de entrega recepción con la información que obra en su poder para ser integrada al mismo; en cuyo caso, dicha información deberá ser validada y rubricada por la persona servidora pública responsable de la misma. El personal que haya participado en la integración del expediente será responsable de la veracidad e integridad de la información que proporcionan en el ámbito de sus respectivas competencias a la persona superior jerárquica.
@@ -427,6 +440,8 @@ En caso de fallecimiento de la persona servidora pública saliente, la persona s
 En los supuestos señalados en este artículo, dentro de un plazo no mayor a cuatro días hábiles siguientes de la separación o ausencia del cargo, empleo o comisión de la persona servidora pública saliente, la persona superior jerárquica deberá levantar un Acta de Hechos para hacer constar el estado de los recursos financieros, materiales y humanos, así como de los documentos y en general de los asuntos que haya tenido bajo su responsabilidad la persona servidora pública saliente a la fecha de su separación o ausencia; debiendo informarlo a la persona Titular de la unidad administrativa de recursos humanos del Ente Público, para efectos de lo dispuesto en el párrafo primero del artículo 19 de la presente Ley.
 
 El Acta de Hechos deberá contener la causa que motivó su levantamiento, así como la información correspondiente a los Apartados y Anexos establecidos en el artículo 40 de la presente Ley, que resulten aplicables al ámbito de competencia de la persona servidora pública saliente.
+
+*Artículo reformado POE 18-03-2022, 24-07-2024*
 
 #### CAPÍTULO III · DISPOSICIONES COMUNES
 
@@ -894,6 +909,8 @@ ASUNTOS medio.
 
 84 (Información adicional o complementaria no considerada en ninguno de los anexos. Se deberá establecer el nombre del anexo con base en la información que contenga el formato libre).
 
+*Artículo reformado POE 18-03-2022, 24-07-2024*
+
 ###### Artículo 41.
 
 Si los servidores públicos salientes consideran que existe información complementaria o adicional que deba hacerse del conocimiento de los servidores públicos que reciben, ésta deberá incluirse en los formatos o anexos respectivos, en los términos de esta Ley.
@@ -954,9 +971,13 @@ Los recursos materiales deberán contener el valor de adquisición y/o registro 
 
 El apartado de obra pública comprenderá la ejecutada y en proceso.
 
+*Artículo reformado POE 18-03-2022*
+
 ###### Artículo 52.
 
 El apartado asuntos legales deberá contener la relación de procedimientos, juicios o asuntos en trámite ante autoridades judiciales, laborales o administrativas, precisando la etapa procesal, el pasivo contingente en su caso y toda la información que se estime relevante para garantizar la continuidad de la gestión institucional.
+
+*Artículo reformado POE 18-03-2022*
 
 ###### Artículo 53.
 
@@ -993,6 +1014,8 @@ Las Autoridades Supervisoras coordinarán en el ámbito de sus respectivas atrib
 ###### Artículo 59.
 
 El Expediente de Entrega Recepción se emitirá en un tanto original y tres copias digitales, de las cuales una es para la persona servidora pública entrante, otra para la persona servidora pública saliente y la tercera para la Autoridad Supervisora; el tanto original quedará en resguardo del Ente Público. La entrega de la versión digital del expediente estará a cargo del Ente Público en un término no mayor a cinco días hábiles, contados a partir del día siguiente de la firma del Acta Administrativa.
+
+*Artículo reformado POE 18-03-2022, 24-07-2024*
 
 ### TÍTULO QUINTO · PROTOCOLO DE LA ENTREGA RECEPCIÓN
 
@@ -1224,7 +1247,7 @@ Diputada Presidenta: Diputada Secretaria:
 
 L.A.E. Euterpe Alicia Gutiérrez Valasis. Lic. Kira Iris San.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 224 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 18 DE MARZO DE 2022.
 

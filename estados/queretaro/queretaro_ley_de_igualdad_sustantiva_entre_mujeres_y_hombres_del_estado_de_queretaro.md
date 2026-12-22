@@ -3,7 +3,7 @@ title: Ley de Igualdad Sustantiva entre Mujeres y Hombres del Estado de Queréta
 slug: queretaro_ley_de_igualdad_sustantiva_entre_mujeres_y_hombres_del_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2025-01-01'
+last_reform: '2024-09-27'
 articles: 41
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-029.pdf
 publisher: Legislatura del Estado de Querétaro
@@ -322,7 +322,7 @@ VI. Impulsar iniciativas destinadas a favorecer la promoción específica de la 
 
 VII. Integrar el principio de igualdad sustantiva en la formación del personal del servicio de salud, para atender situaciones de violencia de género;
 
-VIII. Promover campañas de concientización para mujeres y hombres sobre su participación equitativa en la vida familiar y en la atención de las personas dependientes de ellos. (Ref. P.O. No. 58, 28-X-165) El contenido de la publicidad gubernamental o institucional a través de la cual se difundan las campañas a que se refiere esta fracción, deberá estar desprovisto de estereotipos establecidos en función del sexo de las personas; (Ref. P.O. No. 58, 28-
+VIII. Promover campañas de concientización para mujeres y hombres sobre su participación equitativa en la vida familiar y en la atención de las personas dependientes de ellos. (Ref. P.O. No. 58, 28-X-165) El contenido de la publicidad gubernamental o institucional a través de la cual se difundan las campañas a que se refiere esta fracción, deberá estar desprovisto de estereotipos establecidos en función del sexo de las personas; (Ref. P.O. No. 58, 28- 10-16)
 
 IX. Incorporar la progresividad de los servicios de cuidado y atención del desarrollo integral de las niñas y los niños.
 
@@ -438,7 +438,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉ
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO DEL ESTADO DE QUERÉTARO, A LOS TREINTA Y UN DÍAS DEL MES DE MAYO DEL AÑO DOS MIL DOCE.
 
-A T E N T A M E N T E QUINCUAGÉSIMA SEXTA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
+ATENTAMENTE QUINCUAGÉSIMA SEXTA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
 DIP. HIRAM RUBIO GARCÍA PRESIDENTE Rúbrica
 

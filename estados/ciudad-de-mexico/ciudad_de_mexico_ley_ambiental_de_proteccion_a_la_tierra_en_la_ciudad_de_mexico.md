@@ -8,11 +8,15 @@ articles: 324
 source: https://www.congresocdmx.gob.mx/archivo-7b5d6d072257bd2e9f67310ccd2ae280324fed10.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
+congress_last_reform: '2023-11-28'
+audit_note: 'La Consejería Jurídica de la Ciudad de México la da por abrogada en la Gaceta Oficial del 18-07-2024, por la Ley Ambiental de la Ciudad de México. No se leyó la cláusula: confirma cuál rige. El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.'
 ---
 
 # Ley Ambiental de Protección a la Tierra en la Ciudad de México
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 ###### ARTÍCULO 1°.
 
@@ -342,7 +346,7 @@ ZONAS DE RECARGA DE MANTOS ACUÍFEROS: Las zonas en predios no construidos que p
 
 ZONAS DE RECARGA DE MANTOS ACUIFEROS: Toda pérdida, disminución, detrimento o menoscabo significativo inferido al ambiente o a uno o más de sus componentes;
 
-T Í T U L O S E G U N D O D E L A S A U T O R I D A D E S A M B I E N T A L E S
+### TÍTULO SEGUNDO · DE LAS AUTORIDADES AMBIENTALES
 
 ###### ARTÍCULO 6°.
 
@@ -646,9 +650,9 @@ II. Procurar que en los mismos se establezcan condiciones que faciliten el proce
 
 III. Las demás que tenga por objeto dar cumplimiento a lo dispuesto por la presente Ley.
 
-T Í T U L O T E R C E R O D E L A P O L Í T I C A D E D E S A R R O L L O S U S T E N T A B L E
+### TÍTULO TERCERO · DE LA POLÍTICA DE DESARROLLO SUSTENTABLE
 
-C A P Í T U L O I D E L O S P R I N C I P I O S E I N S T R U M E N T O S D E L A P O L Í T I C A D E D E S A R R O L L O S U S T E N T A B L E
+#### CAPÍTULO I · DE LOS PRINCIPIOS E INSTRUMENTOS DE LA POLÍTICA DE DESARROLLO SUSTENTABLE
 
 ###### ARTÍCULO 18.
 
@@ -714,7 +718,7 @@ XIII. La información sobre medio ambiente; y
 
 XIV. El fondo ambiental público.
 
-C A P Í T U L O I I P A R T I C I P A C I Ó N C I U D A D A N A
+#### CAPÍTULO II · PARTICIPACIÓN CIUDADANA
 
 ###### ARTÍCULO 20.
 
@@ -790,7 +794,9 @@ X. Denunciar todo acto que atente contra los recursos naturales de la Tierra, su
 
 XI. Fomentar el respeto por las especies animales y vegetales locales, endémicas, en riesgo y aquellas cuya presencia sea relevante para el equilibrio del ecosistema, como los polinizadores, carnívoros, entre otros.
 
-Fracción añadida y publicada en la GOCDMX el 28 de noviembre de 2023 C A P Í T U L O I I I P L A N E A C I Ó N D E L D E S A R R O L L O S U S T E N T A B L E
+Fracción añadida y publicada en la GOCDMX el 28 de noviembre de 2023
+
+#### CAPÍTULO III · PLANEACIÓN DEL DESARROLLO SUSTENTABLE
 
 ###### ARTÍCULO 24.
 
@@ -834,7 +840,7 @@ VII. Las determinaciones que establece el artículo 88 Bis 6 de la presente Ley.
 
 Fracción añadida y publicada en la GOCDMX el 28 de noviembre de 2023
 
-C A P Í T U L O I V O R D E N A M I E N T O E C O L Ó G I C O
+#### CAPÍTULO IV · ORDENAMIENTO ECOLÓGICO
 
 ###### Artículo 28.
 
@@ -920,7 +926,7 @@ IV. Los programas de desarrollo urbano; y
 
 V. La elaboración de políticas y programas en materia de promoción y fomento agrícola, agropecuario, turismo alternativo y programas del sector rural.
 
-C A P Í T U L O V N O R M A S A M B I E N T A L E S P A R A E L D I S T R I T O F E D E R A L
+#### CAPÍTULO V · NORMAS AMBIENTALES PARA EL DISTRITO FEDERAL
 
 ###### ARTÍCULO 36.
 
@@ -990,7 +996,7 @@ III. Desarrollo tecnológico y de ecotecnias; y
 
 IV. Procesos productivos y de consumo
 
-C A P Í T U L O V I E V A L U A C I Ó N D E I M P A C T O A M B I E N T A L
+#### CAPÍTULO VI · EVALUACIÓN DE IMPACTO AMBIENTAL
 
 ###### ARTÍCULO 44.
 
@@ -1302,9 +1308,7 @@ Las autorizaciones que se otorguen en materia de impacto ambiental estarán refe
 
 Las autoridades competentes deberán acudir al lugar especificado en el informe de impacto ambiental para inspeccionar, verificar y, llegado el caso, sancionar las irregularidades que existieran de acuerdo a lo previsto en el Título VII, Capítulo II de esta Ley.
 
-C A P Í T U L O V I B I S
-
-M A N I F E S T A C I Ó N A M B I E N T A L Ú N I C A P A R A L A C I U D A D D E M É X I C O
+#### CAPÍTULO VI BIS · MANIFESTACIÓN AMBIENTAL ÚNICA PARA LA CIUDAD DE MÉXICO
 
 ###### ARTÍCULO 61 Bis.
 
@@ -1430,7 +1434,7 @@ Las fuentes fijas que operen sin haber presentado su Manifestación Ambiental Ú
 
 *Reforma publicada en la GOCDMX el 27 de febrero de 2023*
 
-C A P Í T U L O V I I A U T O R R E G U L A C I Ó N Y A U D I T O R Í A S
+#### CAPÍTULO VII · AUTORREGULACIÓN Y AUDITORÍAS
 
 ###### ARTÍCULO 62.
 
@@ -1490,7 +1494,7 @@ La Secretaría podrá eximir de la obligación de realizar verificaciones en det
 
 Sin perjuicio de lo dispuesto en los artículos precedentes, la Secretaría podrá en todo momento, de oficio o a petición fundada y motivada de cualquier interesado, ordenar la realización de auditorías ambientales en forma obligatoria para cerciorarse del cumplimiento de las disposiciones de la presente Ley.
 
-C A P Í T U L O V I I I D E L F O N D O A M B I E N T A L P Ú B L I C O
+#### CAPÍTULO VIII · DEL FONDO AMBIENTAL PÚBLICO
 
 ###### ARTÍCULO 69.
 
@@ -1550,7 +1554,7 @@ El Presupuesto de Egresos del Distrito Federal establecerá los recursos del fon
 
 El Jefe de Gobierno emitirá un acuerdo que establezca la integración del consejo técnico del fondo ambiental, su organización y sus reglas de funcionamiento.
 
-C A P Í T U L O I X I N S T R U M E N T O S E C O N Ó M I C O S
+C A P Í T U L O I X INSTRUMENTOS ECONÓMICOS
 
 ###### ARTÍCULO 71 Bis.
 
@@ -1608,7 +1612,7 @@ V. El establecimiento, manejo y vigilancia de áreas naturales protegidas y áre
 
 VI. En general, aquellas actividades relacionadas con la preservación y restauración del equilibrio ecológico y la protección al ambiente.
 
-C A P Í T U L O X I N V E S T I G A C I Ó N Y E D U C A C I Ó N A M B I E N T A L E S
+C A P Í T U L O X INVESTIGACIÓN Y EDUCACIÓN AMBIENTALES
 
 ###### ARTÍCULO 73.
 
@@ -1642,7 +1646,7 @@ IV. La amplia relación, vinculación y coordinación entre los centros de inves
 
 Para efectos de lo dispuesto por el artículo anterior, dentro del año de la promulgación de la presente Ley, la Secretaría establecerá un conjunto de recomendaciones y directrices tendientes a que las autoridades e instituciones educativas y culturales, públicas y privadas, introduzcan en los procesos educativos formales y no formales, así como en los sistemas de capacitación de la administración pública y empresariales y en los medios de comunicación, contenidos y metodologías para el desarrollo en la población de conocimientos, hábitos de conducta y actitudes orientadas a favorecer las transformaciones necesarias para alcanzar el desarrollo sustentable, así como la conservación y restauración de los recursos naturales.
 
-C A P Í T U L O X I I N F O R M A C I Ó N A M B I E N T A L
+C A P Í T U L O X I INFORMACIÓN AMBIENTAL
 
 ###### ARTÍCULO 75.
 
@@ -1684,7 +1688,7 @@ III. Se trate de información aportada por terceros cuando los mismos no estén 
 
 IV. Se trate de información sobre inventarios e insumos y tecnología de proceso, incluyendo la descripción del mismo.
 
-C A P Í T U L O X I I D E N U N C I A C I U D A D A N A
+#### CAPÍTULO XII · DENUNCIA CIUDADANA
 
 ###### ARTÍCULO 80.
 
@@ -1724,9 +1728,9 @@ Sin perjuicio de la resolución señalada en el Artículo precedente, la Procura
 
 La autoridad estará obligada a informar al denunciante sobre el trámite que recaiga a su denuncia.
 
-T Í T U L O C U A R T O D E L A P R O T E C C I Ó N , R E S T A U R A C I Ó N Y A P R O V E C H A M I E N T O S U S T E N T A B L E D E L O S R E C U R S O S N A T U R A L E S
+### TÍTULO CUARTO · DE LA PROTECCIÓN, RESTAURACIÓN Y APROVECHAMIENTO SUSTENTABLE DE LOS RECURSOS NATURALES
 
-C A P Í T U L O I D I S P O S I C I O N E S G E N E R A L E S
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### ARTÍCULO 85.
 
@@ -1770,7 +1774,7 @@ El reglamento determinará los lineamientos para la ejecución de las acciones a
 
 En caso de que el titular de la delegación no proceda conforme las atribuciones que le brinda esta ley y como lo establece el artículo 86, para desalojar a quienes invadan suelo de conservación con el fin de asentarse irregularmente, o no finque acción penal en contra de quien destruya el mismo, será considerado coparticipe en esa acción y se le impondrá lo establecido en el articulo 343 BIS del Código Penal del Distrito Federal.
 
-C A P Í T U L O I B I S D E L A T I E R R A Y S U S R E C U R S O S N A T U R A L E S
+#### CAPÍTULO I BIS · DE LA TIERRA Y SUS RECURSOS NATURALES
 
 ###### Artículo 86 bis 1.
 
@@ -1820,7 +1824,7 @@ IV. Desarrollar políticas y campañas de promoción a fin de asegurar la susten
 
 V. Velar en el ámbito de sus atribuciones, por el reconocimiento de la necesidad de financiamiento y transferencia de tecnologías limpias, efectivas y compatibles con los recursos naturales de la Tierra, además de otros mecanismos.
 
-C A P Í T U L O I I Á R E A S V E R D E S
+#### CAPÍTULO II · ÁREAS VERDES
 
 ###### ARTÍCULO 87.
 
@@ -1938,7 +1942,7 @@ Excepcionalmente, en caso de que el daño realizado sea irreparable en términos
 
 Lo anterior, sin perjuicio de la aplicación de las medidas correctivas o sanciones adicionales que sean procedentes por infracciones a lo dispuesto en la presente ley.
 
-C A P Í T U L O I I B I S Á R E A S D E V A L O R A M B I E N T A L
+#### CAPÍTULO II BIS · ÁREAS DE VALOR AMBIENTAL
 
 ###### ARTÍCULO 90 Bis.
 
@@ -2018,7 +2022,7 @@ Los cuerpos de agua naturales y artificiales dentro del territorio y bajo las co
 
 *Reforma publicada en la GOCDMX el 27 de octubre de 2022*
 
-C A P Í T U L O I I I Á R E A S N A T U R A L E S P R O T E G I D A S
+#### CAPÍTULO III · ÁREAS NATURALES PROTEGIDAS
 
 ###### ARTÍCULO 91.
 
@@ -2184,7 +2188,7 @@ Cualquier persona podrá solicitar por escrito a la Secretaría, el establecimie
 
 La Secretaría integrará el Registro de Áreas Naturales Protegidas del Distrito Federal, en el que se inscribirán los decretos mediante los cuales se declaren las áreas naturales protegidas y los instrumentos que los modifiquen, el cual podrá ser consultado por cualquier persona que así lo solicite y deberá ser integrado al sistema de información ambiental del Distrito Federal.
 
-C A P Í T U L O I I I B i s Á R E A S C O M U N I T A R I A S D E C O N S E R V A C I Ó N E C O L Ó G I C A
+#### CAPÍTULO III Bis · ÁREAS COMUNITARIAS DE CONSERVACIÓN ECOLÓGICA
 
 ###### ARTÍCULO 103 Bis.
 
@@ -2248,9 +2252,7 @@ Para apoyar económicamente a los núcleos agrarios que determinen el establecim
 
 En dicho programa se establecerán los montos máximos y condiciones mínimas de las retribuciones provenientes del Fondo Ambiental Público, para que los pueblos, comunidades y ejidos realicen la administración, manejo, conservación y vigilancia de dichas áreas, e incluirá el pago de estímulos por la conservación de los servicios ambientales.
 
-C A P Í T U L O I V
-
-C O N S E R V A C I Ó N Y A P R O V E C H A M I E N T O S U S T E N T A B L E D E L A G U A
+#### CAPÍTULO IV · CONSERVACIÓN Y APROVECHAMIENTO SUSTENTABLE DEL AGUA
 
 ###### ARTÍCULO 104.
 
@@ -2330,9 +2332,7 @@ La Secretaría realizará las acciones necesarias para evitar o, en su caso, con
 
 Queda estrictamente prohibido el relleno, secado o uso diferente al que tienen, los cuerpos de agua superficiales del Distrito Federal.
 
-C A P Í T U L O V
-
-C O N S E R V A C I Ó N Y A P R O V E C H A M I E N T O S U S T E N T A B L E D E L S U E L O
+#### CAPÍTULO V · CONSERVACIÓN Y APROVECHAMIENTO SUSTENTABLE DEL SUELO
 
 ###### ARTÍCULO 111.
 
@@ -2372,7 +2372,7 @@ VII. La formulación del programa de ordenamiento ecológico; y
 
 VIII. La evaluación del impacto ambiental de las obras o proyectos que en su caso se sometan a consideración de la Secretaría.
 
-C A P Í T U L O V I R E S T A U R A C I Ó N D E Z O N A S A F E C T A D A S
+#### CAPÍTULO VI · RESTAURACIÓN DE ZONAS AFECTADAS
 
 ###### ARTÍCULO 113.
 
@@ -2388,7 +2388,7 @@ En los suelos de conservación que presenten deterioros ecológicos, la Secretar
 
 En la formulación, ejecución y seguimiento de dichos programas, la Secretaría deberá de promover la participación las instituciones federales a través de un convenio, de las delegaciones, propietarios, poseedores, organizaciones sociales, instituciones públicas o privadas y demás personas interesadas.
 
-C A P Í T U L O V I I P R O T E C C I Ó N Y A P R O V E C H A M I E N T O D E L A F L O R A Y F A U N A
+#### CAPÍTULO VII · PROTECCIÓN Y APROVECHAMIENTO DE LA FLORA Y FAUNA
 
 ###### ARTÍCULO 116.
 
@@ -2470,7 +2470,7 @@ Las acciones de inspección e imposición de medidas de seguridad, correctivas o
 
 La Secretaría establecerá en los programas respectivos las medidas necesarias para evitar los incendios forestales.
 
-C A P Í T U L O V I I I A P R O V E C H A M I E N T O D E L O S R E C U R S O S E N E R G É T I C O S
+#### CAPÍTULO VIII · APROVECHAMIENTO DE LOS RECURSOS ENERGÉTICOS
 
 ###### ARTÍCULO 122.
 
@@ -2480,17 +2480,15 @@ La Secretaría celebrará acuerdos y convenios para el establecimiento de progra
 
 Las Dependencias, delegaciones, órganos desconcentrados, entidades, órganos autónomos y órganos de gobierno del Distrito Federal, deberán en la medida de sus posibilidades presupuestarias, instalar algún tipo de tecnología solar, a fin de reducir el uso de energía y la emisión de gases de efecto invernadero.
 
-T I T U L O Q U I N T O D E L A P R E V E N C I Ó N , C O N T R O L Y A C C I O N E S C O N T R A L A C O N T A M I N A C I Ó N A M B I E N T A L
+### TITULO QUINTO · DE LA PREVENCIÓN, CONTROL Y ACCIONES CONTRA LA CONTAMINACIÓN AMBIENTAL
 
-C A P Í T U L O I D I S P O S I C I O N E S G E N E R A L E S
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### ARTÍCULO 123.
 
 Todas Las personas están obligadas a cumplir con los requisitos y límites de emisiones contaminantes a la atmósfera, agua, suelo, subsuelo, redes de drenaje y alcantarillado y cuerpos receptores del Distrito Federal establecidos por las normas aplicables o las condiciones particulares de descarga que emita la Secretaría, así como a utilizar los equipos, dispositivos y sistemas de reducción de emisiones que determine dicha dependencia. Quedan comprendidos la generación de residuos sólidos, de contaminantes visuales y de la emisión de contaminantes de ruido, vibraciones, energía térmica, lumínica y olores, de acuerdo con las disposiciones jurídicas aplicables.
 
-C A P I T U L O I I
-
-D E L A S A C C I O N E S C O R R E C T I V A S D E L A C O N T A M I N A C I Ó N A M B I E N T A L
+#### CAPITULO II · DE LAS ACCIONES CORRECTIVAS DE LA CONTAMINACIÓN AMBIENTAL
 
 ###### ARTÍCULO 124.
 
@@ -2522,11 +2520,9 @@ La Secretaría en coordinación con las autoridades federales y locales, estable
 
 La Secretaría podrá emitir lineamientos y criterios obligatorios para que la actividad de la administración pública del Distrito Federal en materia de obra pública y de adquisiciones de bienes muebles tome en consideración los aspectos de conservación ambiental, así como de ahorro de energía eléctrica y agua y de mínima generación de todo tipo de residuos sólidos y de aguas residuales.
 
-C A P Í T U L O I I I
+#### CAPÍTULO III · PREVENCIÓN Y CONTROL DE LA CONTAMINACIÓN DE LA ATMÓSFERA
 
-P R E V E N C I Ó N Y C O N T R O L D E L A C O N T A M I N A C I Ó N D E L A A T M Ó S F E R A
-
-S e c c i ó n I D i s p o s i c i o n e s G e n e r a l e s
+##### Sección I · Disposiciones Generales
 
 ###### ARTÍCULO 130.
 
@@ -2596,9 +2592,7 @@ XVIII. Fomentar la participación de la sociedad en el desarrollo de programas p
 
 Para prevenir y controlar la contaminación de la atmósfera, las Delegaciones, tomarán las medidas necesarias en coordinación con la Secretaría.
 
-S e c c i ó n I I
-
-C o n t r o l D e E m i s i o n e s C o n t a m i n a n t e s P r o v e n i e n t e s D e F u e n t e s F i j a s
+##### Sección II · Control De Emisiones Contaminantes Provenientes De Fuentes F i j a s
 
 ###### ARTÍCULO 135.
 
@@ -2636,7 +2630,7 @@ En materia de prevención y control de la contaminación atmosférica producida 
 
 Los responsables de las fuentes fijas podrán solicitar su exención al Programa de Contingencias Ambientales Atmosféricas, a través del formato que determine la Secretaría y que además demuestre cumplir con el marco normativo vigente y programas de contingencias correspondientes, así mismo podrán solicitarla todas las fuentes fijas que operen y apliquen tecnologías encaminadas a la reducción de sus emisiones a la atmósfera.
 
-S e c c i ó n I I I C o n t r o l D e E m i s i o n e s P r o v e n i e n t e s D e F u e n t e s M ó v i l e s
+##### Sección III · Control De Emisiones Provenientes De Fuentes Móviles
 
 ###### ARTÍCULO 139.
 
@@ -2696,7 +2690,7 @@ Los conductores y los propietarios de los vehículos serán solidariamente respo
 
 Para prevenir y reducir la emisión de contaminantes a la atmósfera, la Secretaría promoverá ante las autoridades competentes, programas de ordenamiento vial y de agilización del transito vehicular.
 
-S e c c i ó n I V R e g u l a c i ó n D e Q u e m a s A C i e l o A b i e r t o
+##### Sección IV · Regulación De Quemas A Cielo Abierto
 
 ###### ARTÍCULO 150.
 
@@ -2710,9 +2704,7 @@ III. En caso de quemas agrícolas, cuando medie autorización de alguna autorida
 
 La Secretaría establecerá las condicionantes y medidas de seguridad que deberán de observarse.
 
-S e c c i ó n V
-
-D e L a C o n t a m i n a c i ó n T é r m i c a , V i s u a l Y L a G e n e r a d a P o r R u i d o , O l o r e s , V a p o r e s Y F u e n t e s L u m i n o s a s
+##### Sección V · De La Contaminación Térmica, Visual Y La Generada Por Ruido, Olores, Vapores Y Fuentes Luminosas
 
 ###### ARTÍCULO 151.
 
@@ -2740,7 +2732,7 @@ La norma ambiental establecerá el procedimiento de medición, las especificacio
 
 Artículo añadido y publicado en la GOCDMX el 04 de mayo de 2023
 
-C A P Í T U L O I V P R E V E N C I Ó N Y C O N T R O L D E L A C O N T A M I N A C I Ó N D E L A G U A
+#### CAPÍTULO IV · PREVENCIÓN Y CONTROL DE LA CONTAMINACIÓN DEL AGUA
 
 ###### ARTÍCULO 152.
 
@@ -2826,7 +2818,7 @@ Cuando alguna descarga al sistema de drenaje, a pesar del cumplimiento de los l�
 
 La Secretaría establecerá y operará un sistema de monitoreo de las aguas residuales en el Distrito Federal.
 
-C A P Í T U L O V P R E V E N C I Ó N Y C O N T R O L D E L A C O N T A M I N A C I Ó N D E L S U E L O
+#### CAPÍTULO V · PREVENCIÓN Y CONTROL DE LA CONTAMINACIÓN DEL SUELO
 
 ###### ARTÍCULO 163.
 
@@ -2882,7 +2874,7 @@ III. Restaurar las áreas utilizadas una vez concluidos los trabajos respectivos
 
 Quienes realicen obras o actividades en las que se generen residuos de construcción deben presentar un informe a la Secretaría sobre el destino que le darán a dicho material. El cumplimiento de esta obligación debe ser considerado por las autoridades competentes en la expedición de las autorizaciones para el inicio de la obra respectiva.
 
-S e c c i ó n I R e s i d u o s N o P e l i g r o s o s
+##### Sección I R e s i d u o s N o P e l i g r o s o s
 
 ###### ARTÍCULO 169.
 
@@ -2946,9 +2938,7 @@ Son responsables solidarios por los daños que se produzcan tanto el generador c
 
 Los residuos no peligrosos que sean usados, tratados o reciclados, en un proceso distinto al que los generó, dentro del mismo predio, serán sujetos a un control interno por parte del generador, de acuerdo con lo que establezca la normatividad correspondiente.
 
-S e c c i ó n I I
-
-R e g l a s C o m p l e m e n t a r i a s E n M a t e r i a D e R e s i d u o s P e l i g r o s o s
+##### Sección II · Reglas Complementarias En Materia De Residuos Peligrosos
 
 ###### ARTÍCULO 175.
 
@@ -2968,7 +2958,7 @@ La vigilancia y aplicación de dichas medidas o restricciones corresponderá a l
 
 En caso de que se detecten irregularidades o violaciones en el manejo de los residuos peligrosos competencia de la Federación, la Secretaría levantará el acta respectiva, ordenará las medidas de seguridad y restauración inmediatamente enviará el expediente a la instancia correspondiente, independientemente de atender la situación de contingencia.
 
-S e c c i ó n I I I A c t i v i d a d e s R i e s g o s a s
+##### Sección III · Actividades Riesgosas
 
 ###### ARTÍCULO 176.
 
@@ -3024,7 +3014,7 @@ VI. La infraestructura para la dotación de servicios básicos.
 
 La Secretaría o las Delegaciones propondrán al Jefe de Gobierno el establecimiento de zonas intermedias de salvaguarda, con el objeto de prevenir y controlar el riesgo ambiental que puedan ocasionar las industrias, comercios y servicios que realicen actividades riesgosas en el territorio del Distrito Federal.
 
-C A P Í T U L O V I D E L A S C O N T I N G E N C I A S A M B I E N T A L E S
+#### CAPÍTULO VI · DE LAS CONTINGENCIAS AMBIENTALES
 
 ###### ARTÍCULO 182.
 
@@ -3046,7 +3036,7 @@ Los Programas de Contingencia Ambiental establecerán las condiciones bajo las c
 
 En situación de contingencia ambiental, los responsables de fuentes de contaminación estarán obligados a cumplir con las medidas de prevención y control establecidas en los programas de contingencia correspondientes.
 
-C A P Í T U L O V I I D E L A P R E V E N C I Ó N Y C O N T R O L D E R U I D O
+#### CAPÍTULO VII · DE LA PREVENCIÓN Y CONTROL DE RUIDO
 
 ###### ARTÍCULO 186 Bis.
 
@@ -3162,11 +3152,9 @@ VI. Los permisos para operar un giro con impacto vecinal o zonal.
 
 Las sanciones a las conductas previstas en el presente capítulo se resolverán en términos de lo establecido en el artículo 213 de la Ley, atendiendo a las circunstancias específicas del caso y de manera supletoria lo establecido en la Ley de Cultura Cívica de la Ciudad de México.
 
-T I T U L O S E X T O D E L O S P R E S T A D O R E S D E S E R V I C I O S A M B I E N T A L E S
+### TITULO SEXTO · DE LOS PRESTADORES DE SERVICIOS AMBIENTALES
 
-C A P Í T U L O I
-
-D E L O S P R E S T A D O R E S D E S E R V I C I O S D E I M P A C T O A M B I E N T A L
+#### CAPÍTULO I · DE LOS PRESTADORES DE SERVICIOS DE IMPACTO AMBIENTAL
 
 ###### ARTÍCULO 187.
 
@@ -3194,7 +3182,7 @@ El Reglamento correspondiente a la materia establecerá los procedimientos de co
 
 La falta de calidad técnica, ética, dolo, mala fe o la falsedad en la información presentada por un Prestador de Servicios Ambientales responsable de la elaboración de cualquier modalidad de los estudios de impacto ambiental, será sancionada conforme a lo previsto en la presente ley y en su Reglamento correspondiente a la materia.
 
-C A P Í T U L O I I D E L O S C E N T R O S D E V E R I F I C A C I Ó N
+#### CAPÍTULO II · DE LOS CENTROS DE VERIFICACIÓN
 
 ###### ARTÍCULO 191.
 
@@ -3318,15 +3306,15 @@ VII. Prestar sus servicios de conformidad con los contratos autorizados por la S
 
 VIII.- Dar una póliza de fianza a los centros de verificación, para garantizar el cumplimiento por sus servicios que incluya mano de obra y refacciones.
 
-C A P Í T U L O I I I D E L O S L A B O R A T O R I O S A M B I E N T A L E S
+#### CAPÍTULO III · DE LOS LABORATORIOS AMBIENTALES
 
 ###### ARTÍCULO 200.
 
 La Secretaría establecerá los lineamientos y procedimientos para autorizar laboratorios ambientales de análisis de contaminantes en el aire, agua, suelo, subsuelo, materiales o residuos, atendiendo las acreditaciones y reconocimientos que de conformidad con la Ley Federal sobre Metrología y Normalización, hayan obtenido dichos laboratorios.
 
-T I T U L O S É P T I M O M E D I D A S D E C O N T R O L , D E S E G U R I D A D Y S A N C I O N E S
+### TITULO SÉPTIMO · MEDIDAS DE CONTROL, DE SEGURIDAD Y SANCIONES
 
-C A P I T U L O I D I S P O S I C I O N E S G E N E R A L E S
+#### CAPITULO I · DISPOSICIONES GENERALES
 
 ###### ARTÍCULO 201.
 
@@ -3338,7 +3326,7 @@ Serán de aplicación supletoria al presente Título, en el orden que se indica,
 
 Cuando en el procedimiento correspondiente obre información obtenida por la Secretaría de Seguridad Pública del Distrito Federal con equipos y sistemas tecnológicos a que se refiere la Ley que regula el uso de tecnología para la Seguridad Pública del Distrito Federal serán valorados conforme a la legislación aplicable.
 
-C A P Í T U L O I I D E L A I N S P E C C I Ó N Y V I G I L A N C I A
+#### CAPÍTULO II · DE LA INSPECCIÓN Y VIGILANCIA
 
 ###### ARTÍCULO 201 Bis.
 
@@ -3478,7 +3466,7 @@ El reglamento conciliará la aplicación de los mecanismos anotados y los proced
 
 Corresponde a la Secretaría y a las delegaciones realizar la vigilancia de las actividades en vía pública, áreas naturales protegidas y suelo de conservación para prevenir y sancionar la comisión de infracciones a la presente Ley. Los vigilantes ecoguardas asignados a esta función deberán estar debidamente acreditados por la Secretaría en los términos del reglamento de esta Ley y en sus actuaciones observarán, en lo aplicable, las disposiciones relativas a las visitas domiciliarias y actos de inspección señaladas en este Título.
 
-C A P Í T U L O I I I M E D I D A S D E S E G U R I D A D
+#### CAPÍTULO III · MEDIDAS DE SEGURIDAD
 
 ###### ARTÍCULO 211.
 
@@ -3512,7 +3500,7 @@ Las personas responsables de los hechos que dan lugar a la imposición de las me
 
 Cuando la autoridad ordene alguna de las medidas de seguridad previstas en el artículo 211 de esta Ley, indicará al interesado, cuando procedan, las acciones que debe llevar a cabo para subsanar o corregir los hechos que motivaron la imposición de dichas medidas, así como los plazos para su realización, a fin de que una vez cumplidas éstas, se dejen sin efectos o se ordene el retiro de las medidas de seguridad impuestas.
 
-C A P Í T U L O I V S A N C I O N E S A D M I N I S T R A T I V A S
+#### CAPÍTULO IV · SANCIONES ADMINISTRATIVAS
 
 ###### ARTÍCULO 213.
 
@@ -3650,13 +3638,13 @@ En el caso de aquellas constancias, certificados, certificaciones, permisos, lic
 
 Los funcionarios públicos que contravengan las disposiciones de esta Ley, su reglamento y las demás disposiciones aplicables incurren en responsabilidad y serán sancionados en los términos de la Ley correspondiente.
 
-C A P Í T U L O V R E C U R S O D E I N C O N F O R M I D A D
+#### CAPÍTULO V · RECURSO DE INCONFORMIDAD
 
 ###### ARTÍCULO 220.
 
 Las resoluciones dictadas en los procedimientos administrativos con motivo de la aplicación de esta Ley, sus reglamentos, normas ambientales del Distrito Federal y disposiciones que de ella emanen, podrán ser impugnadas sin que se pruebe el interés jurídico, mediante el recurso de inconformidad conforme a las reglas establecidas en la Ley de Procedimiento Administrativo del Distrito Federal.
 
-C A P Í T U L O V I D E L A R E S P O N S A B I L I D A D P O R E L D A Ñ O A M B I E N T A L
+#### CAPÍTULO VI · DE LA RESPONSABILIDAD POR EL DAÑO AMBIENTAL
 
 ###### ARTÍCULO 221.
 
@@ -3718,7 +3706,7 @@ XII. Etapa o etapas de la obra o actividad que falta por concluir, con la finali
 
 XIII. El estudio de daño ambiental deberá presentarse en la secretaría de conformidad con los formatos y guías que al efecto se publiquen.
 
-C A P Í T U L O V I I D E L O S D E L I T O S A M B I E N T A L E S
+#### CAPÍTULO VII · DE LOS DELITOS AMBIENTALES
 
 ###### ARTÍCULO 225.
 
@@ -3756,7 +3744,7 @@ Salón de Sesiones de la Asamblea Legislativa del Distrito Federal, a 21 de dici
 
 En cumplimiento de lo dispuesto por lo dispuesto por los artículos 122, apartado C, base segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos mexicanos; 48, 49 y 67, fracción II del Estatuto de Gobierno del Distrito Federal, y para su debida publicación y observancia, expido el presente decreto promulgatorio, en la Residencia Oficial de la Jefa de Gobierno del Distrito Federal, en la Ciudad de México, a los treinta y un días del mes de diciembre de mil novecientos noventa y nueve.- La Jefa de Gobierno del Distrito Federal, Rosario Robles Berlanga.- Firma.- El Secretario de Gobierno, Leonel Godoy Rangel.-Firma.- El Secretario de Desarrollo Urbano y Vivienda, Roberto Eibenschutz Hartman.-Firma.- El Secretario del Medio Ambiente, Alejandro Encinas Rodríguez.- Firma.
 
-TRANSITORIOS DEL DECRETO QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL PÚBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 31 DE ENERO DE 2002.
+**TRANSITORIOS DEL DECRETO QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL PÚBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 31 DE ENERO DE 2002.**
 
 PRIMERO. El presente decreto entrará en vigor el día siguiente al de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -3768,19 +3756,19 @@ CUARTO. El Jefe de Gobierno del Distrito Federal, en cumplimiento a la fracción
 
 QUINTO. Para los efectos de este Decreto, se considerará Zona de Preservación Ecológica el área natural protegida denominada “Bosque de Tlalpan”. El Jefe de Gobierno enviará a la Asamblea Legislativa del Distrito Federal la propuesta por el cual se modifica la categoría de esta área natural protegida, en cumplimiento a la fracción IX del artículo 8º de la Ley Ambiental del Distrito Federal, dentro de los siguientes 90 días naturales a partir de la entrada en vigor del presente decreto.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL, DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL, DE LA LEY DE AGUAS DEL DISTRITO FEDERAL, DE LA LEY DE VIVIENDA DEL DISTRITO FEDERAL Y DE LA LEY DEL NOTARIADO PARA EL DISTRITO FEDERAL; PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 29 DE ENERO DE 2004.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL, DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL, DE LA LEY DE AGUAS DEL DISTRITO FEDERAL, DE LA LEY DE VIVIENDA DEL DISTRITO FEDERAL Y DE LA LEY DEL NOTARIADO PARA EL DISTRITO FEDERAL; PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 29 DE ENERO DE 2004.**
 
 PRIMERO.- En tanto se expidan las disposiciones administrativas que deriven de las presentes adiciones y modificaciones seguirán en vigor aquellas que no las contravengan.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSOS ARTÍCULOS DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL; PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 10 DE FEBRERO DE 2004.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSOS ARTÍCULOS DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL; PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 10 DE FEBRERO DE 2004.**
 
 ÚNICO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 4 DE JUNIO DE 2004.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 4 DE JUNIO DE 2004.**
 
 ÚNICO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA Y ADICIONA LA LEY AMBIENTAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 21 DE JUNIO DE 2006.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA Y ADICIONA LA LEY AMBIENTAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 21 DE JUNIO DE 2006.**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -3790,19 +3778,19 @@ TERCERO.-. Se exceptúan de la aplicación de las disposiciones a que se refiere
 
 CUARTO.- La instalación del Consejo Rector Ciudadano a que se refiere el artículo 90 Bis 7, se conformará dentro de los 120 días siguientes a la declaratoria que se emita de Bosque Urbano.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA LEY AMBIENTAL DEL DISTRITO FEDERAL, LA LEY DE SALUD PARA EL DISTRITO FEDERAL Y LA LEY PARA EL FUNCIONAMIENTO DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 9 DE FEBRERO DE 2007.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA LEY AMBIENTAL DEL DISTRITO FEDERAL, LA LEY DE SALUD PARA EL DISTRITO FEDERAL Y LA LEY PARA EL FUNCIONAMIENTO DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 9 DE FEBRERO DE 2007.**
 
 PRIMERO.-Se derogan todas las disposiciones que contravengan la presente iniciativa.
 
 SEGUNDO.- Las presentes reformas y adiciones entrarán en vigor al día siguiente al de su publicación en la Gaceta Oficial del Gobierno del Distrito Federal y para su mayor Difusión en el Diario Oficial de la Federación.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA LEY DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL, SE REFORMA LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL, SE REFORMA LA LEY DE PROTECCIÓN CIVIL PARA EL DISTRITO FEDERAL, SE REFORMA LA LEY AMBIENTAL DEL DISTRITO FEDERAL, SE REFORMA LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL, SE REFORMA LA LEY DE LA PROCURADURÍA SOCIAL DEL DISTRITO FEDERAL, SE REFORMA LA LEY DE AGUAS DEL DISTRITO FEDERAL, SE REFORMA LA LEY DE TURISMO DEL DISTRITO FEDERAL, SE REFORMA LA LEY DE LOS DERECHOS DE LAS NIÑAS Y NIÑOS DEL DISTRITO FEDERAL, SE REFORMA LA LEY DEL DEPORTE PARA EL DISTRITO FEDERAL Y SE REFORMA LA LEY DEL INSTITUTO DE CIENCIA Y TECNOLOGÍA DEL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 30 DE ABRIL DE 2007.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA LEY DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL, SE REFORMA LA LEY DE DESARROLLO URBANO DEL DISTRITO FEDERAL, SE REFORMA LA LEY DE PROTECCIÓN CIVIL PARA EL DISTRITO FEDERAL, SE REFORMA LA LEY AMBIENTAL DEL DISTRITO FEDERAL, SE REFORMA LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL, SE REFORMA LA LEY DE LA PROCURADURÍA SOCIAL DEL DISTRITO FEDERAL, SE REFORMA LA LEY DE AGUAS DEL DISTRITO FEDERAL, SE REFORMA LA LEY DE TURISMO DEL DISTRITO FEDERAL, SE REFORMA LA LEY DE LOS DERECHOS DE LAS NIÑAS Y NIÑOS DEL DISTRITO FEDERAL, SE REFORMA LA LEY DEL DEPORTE PARA EL DISTRITO FEDERAL Y SE REFORMA LA LEY DEL INSTITUTO DE CIENCIA Y TECNOLOGÍA DEL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 30 DE ABRIL DE 2007.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal, y en el Diario Oficial de la Federación para su mayor difusión.
 
 SEGUNDO.- Las presentes reformas y adiciones entrarán en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA Y ADICIONA LA LEY ORGÁNICA DE LA SECRETARÍA DE SEGURIDAD PÚBLICA DEL DISTRITO FEDERAL; SE REFORMA Y ADICIONA LA LEY DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL Y SE REFORMA Y ADICIONA LA LEY AMBIENTAL DEL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 31 DE OCTUBRE DE 2008.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA Y ADICIONA LA LEY ORGÁNICA DE LA SECRETARÍA DE SEGURIDAD PÚBLICA DEL DISTRITO FEDERAL; SE REFORMA Y ADICIONA LA LEY DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL Y SE REFORMA Y ADICIONA LA LEY AMBIENTAL DEL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 31 DE OCTUBRE DE 2008.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal y para su mayor difusión en el Diario Oficial de la Federación.
 
@@ -3814,13 +3802,13 @@ CUARTO.- A partir de la entrada en vigor de la presente ley, en la aprobación d
 
 QUINTO.- La Secretaría de Seguridad Pública del Gobierno del Distrito Federal, establecerá la estructura administrativa, así como los recursos humanos y materiales necesarios para la creación del cuerpo de policía ambiental con los recursos adicionales que le sean autorizados.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA LEY AMBIENTAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 13 DE ENERO DE 2009.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA LEY AMBIENTAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 13 DE ENERO DE 2009.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal y en el Diario Oficial de la Federación para su mayor difusión.
 
 SEGUNDO.- El presente decreto entrará en vigor al día siguiente de su publicación.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 201 DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 24 DE FREBRERO DE 2009.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 201 DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 24 DE FREBRERO DE 2009.**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -3830,7 +3818,7 @@ PRIMERO.- El presente decreto entrará en vigor en enero del 2012, después de s
 
 SEGUNDO.- Publíquese en la Gaceta Oficial del Distrito Federal y para su mayor difusión en el Diario Oficial de la Federación.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL; DE LA LEY DEL RÉGIMEN PATRIMONIAL Y DEL SERVICIO PÚBLICO DEL DISTRITO FEDERAL Y DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 27 DE DICIEMBRE DE 2010.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL; DE LA LEY DEL RÉGIMEN PATRIMONIAL Y DEL SERVICIO PÚBLICO DEL DISTRITO FEDERAL Y DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 27 DE DICIEMBRE DE 2010.**
 
 PRIMERO. El presente decreto entrará en vigor a partir del día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -3846,7 +3834,7 @@ Durante el primer año, cuando haya presupuesto asignado, las demarcaciones proc
 
 Las Delegaciones presentaran con 6 meses de anticipación en coordinación con la Secretaría de Medio Ambiente estos programas a su aprobación.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN LAS FRACCIONES IV Y V DEL ARTÍCULO 163 DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 14 DE FEBRERO DE 2011.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN LAS FRACCIONES IV Y V DEL ARTÍCULO 163 DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 14 DE FEBRERO DE 2011.**
 
 PRIMERO. El presente decreto entrará en vigor a partir del día siguiente al de su publicación en la Gaceta Oficial.
 
@@ -3854,13 +3842,13 @@ SEGUNDO.- La Secretaría del Medio Ambiente del Distrito Federal, cuenta con 9 m
 
 TERCERO.- Publíquese en la Gaceta Oficial del Distrito Federal y para su mayor difusión en el Diario Oficial de la Federación.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 18 DE FEBRERO DE 2011.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 18 DE FEBRERO DE 2011.**
 
 PRIMERO: El presente Decreto entrará en vigor a los 180 días de su publicación en la Gaceta Oficial del Distrito Federal.
 
 SEGUNDO: Publíquese en la Gaceta Oficial del Distrito Federal y en el Diario Oficial de la Federación para su mayor difusión.
 
-TRANSITORIOS DEL DECRETO QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE PROCEDIMIENTO ADMINISTRATIVO DEL DISTRITO FEDERAL, DE LA LEY DE ADQUISICIONES DEL DISTRITO FEDERAL Y DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL; PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 7 DE ABRIL DE 2011.
+**TRANSITORIOS DEL DECRETO QUE REFORMA, ADICIONA Y DEROGA DIVERSAS DISPOSICIONES DE LA LEY DE PROCEDIMIENTO ADMINISTRATIVO DEL DISTRITO FEDERAL, DE LA LEY DE ADQUISICIONES DEL DISTRITO FEDERAL Y DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL; PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 7 DE ABRIL DE 2011.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal.
 
@@ -3870,13 +3858,13 @@ TERCERO.- La Oficialía Mayor implementará el Padrón de Proveedores de la Admi
 
 CUARTO.- Este Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 3 DE MAYO DE 2011.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 3 DE MAYO DE 2011.**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente al de su publicación en la Gaceta Oficial del Distrito Federal.
 
 SEGUNDO.- Publíquese en la Gaceta Oficial del Distrito Federal y para su mayor difusión en el Diario Oficial de la Federación.
 
-TRANSITORIOS DEL DECRETO POR DECRETO POR EL QUE SE ADICIONA LA LEY AMBIENTAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 3 DE MAYO DE 2011.
+**TRANSITORIOS DEL DECRETO POR DECRETO POR EL QUE SE ADICIONA LA LEY AMBIENTAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 3 DE MAYO DE 2011.**
 
 PRIMERO. El presente Decreto entrará en vigor al siguiente día de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -3886,31 +3874,31 @@ PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicac
 
 SEGUNDO.- Publíquese en la Gaceta Oficial del Distrito Federal para su debida observancia y aplicación.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN IX AL ARTÍCULO 10 DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 15 DE MAYO DE 2012.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN IX AL ARTÍCULO 10 DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 15 DE MAYO DE 2012.**
 
 PRIMERO.- El presente Decreto, entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
 SEGUNDO.- Publíquese en la Gaceta Oficial del Distrito Federal y en el Diario Oficial de la Federación, para su mayor difusión.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE CULTURA CÍVICA DEL DISTRITO FEDERAL Y DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 31 DE MAYO DE 2012.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE CULTURA CÍVICA DEL DISTRITO FEDERAL Y DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 31 DE MAYO DE 2012.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal y en el Diario Oficial de la Federación, para su mayor difusión.
 
 SEGUNDO.- El presente Decreto, entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL Y POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 25 DE JULIO DE 2012.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL Y POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 25 DE JULIO DE 2012.**
 
 PRIMERO: Publíquese en la Gaceta Oficial del Distrito Federal y para su mayor difusión en el Diario Oficial de la Federación.
 
 SEGUNDO: El presente Decreto entrará en vigor a partir del día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 27 DE JUNIO DE 2013.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 27 DE JUNIO DE 2013.**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
 SEGUNDO.- El Jefe de Gobierno del Distrito Federal deberá hacer las adecuaciones necesarias a la normatividad reglamentaria aplicable dentro de los 180 días naturales siguientes a la entrada en vigor del presente Decreto.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE CAMBIA EL NOMBRE DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL POR LEY DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL Y SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL; ASÍ COMO SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 17 DE SEPTIEMBRE DE 2013.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE CAMBIA EL NOMBRE DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL POR LEY DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL Y SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY AMBIENTAL DEL DISTRITO FEDERAL; ASÍ COMO SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 17 DE SEPTIEMBRE DE 2013.**
 
 PRIMERO.- El presente decreto entrará en vigor a los treinta días siguientes de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -3922,7 +3910,7 @@ CUARTO.- Todos los procedimientos y recursos administrativos relacionados con la
 
 QUINTO.- Las reformas a la Ley Ambiental del Distrito Federal, turnadas a la Comisión de Preservación del Medio Ambiente, Protección Ecológica y Cambio Climático, durante el Primer Periodo Ordinario, el Primer Receso y el Segundo Periodo Ordinario, del Primer Año de Ejercicio, y las que se presenten en lo sucesivo, relativo a la Ley Ambiental del Distrito Federal, se entenderán referidas a la Ley Ambiental de Protección a la Tierra en el Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADOS EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADOS EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal.
 
@@ -3932,7 +3920,7 @@ TERCERO.- Las reformas contenidas en el presente decreto no se aplicarán de man
 
 CUARTO.- Las referencias que se hagan del salario mínimo en las normas locales vigentes, incluso en aquellas pendientes de publicar o de entrar en vigor, se entenderán hechas a la Unidad de Cuenta de la Ciudad de México, a partir de la entrada en vigor del presente Decreto.
 
-TRANSITORIOS DEL DECRETO POR EL QUE REFORMAN, ADICIONAN Y DEROGAN, DIVERSOS ARTÍCULOS DEL CÓDIGO CIVIL PARA EL DISTRITO FEDERAL; CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DEL DISTRITO FEDERAL; CÓDIGO FISCAL DEL DISTRITO FEDERAL; CÓDIGO PENAL PARA EL DISTRITO FEDERAL; LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL; LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL; LEY DE ASISTENCIA Y PREVENCIÓN DE LA VIOLENCIA FAMILIAR; LEY DE CENTROS DE RECLUSIÓN PARA EL DISTRITO FEDERAL; LEY DE CULTURA CÍVICA DEL DISTRITO FEDERAL; LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL; LEY DE EXTINCIÓN DE DOMINIO PARA EL DISTRITO FEDERAL; LEY DE FISCALIZACIÓN SUPERIOR DE LA CIUDAD DE MÉXICO; LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA DEL TRIBUNAL SUPERIOR DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA EN LA PROCURACIÓN DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA PARA ADOLESCENTES PARA EL DISTRITO FEDERAL; LEY DE PARTICIPACIÓN CIUDADANA DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LAS VÍCTIMAS DEL DELITO DE SECUESTRO PARA EL DISTRITO FEDERAL; LEY DE PRESTACIÓN DE SERVICIOS INMOBILIARIOS DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN DE DATOS PERSONALES PARA EL DISTRITO FEDERAL; LEY DE SALUD DEL DISTRITO FEDERAL; LEY DE SALUD MENTAL DEL DISTRITO FEDERAL; LEY DE SEGURIDAD PRIVADA PARA EL DISTRITO FEDERAL; LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA ADMINISTRACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA PROCURACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL; LEY DEL INSTITUTO DE ESTUDIOS CIENTÍFICOS PARA LA PREVENCIÓN DEL DELITO EN EL DISTRITO FEDERAL; LEY DEL INSTITUTO DE VERIFICACIÓN ADMINISTRATIVA DEL DISTRITO FEDERAL; LEY DEL NOTARIADO PARA EL DISTRITO FEDERAL; LEY DE LA COMISIÓN DE DERECHOS HUMANOS DEL DISTRITO FEDERAL; LEY DE LA DEFENSORÍA PÚBLICA DEL DISTRITO FEDERAL; LEY DE LOS DERECHOS DE LAS PERSONAS ADULTAS MAYORES EN EL DISTRITO FEDERAL; LEY ORGÁNICA DEL TRIBUNAL SUPERIOR DE JUSTICIA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL; LEY PARA LA ATENCIÓN INTEGRAL DEL CONSUMO DE SUSTANCIAS PSICOACTIVAS DEL DISTRITO FEDERAL; LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DEL DISTRITO FEDERAL; LEY PARA LA PROMOCIÓN DE LA CONVIVENCIA LIBRE DE VIOLENCIA EN EL ENTORNO ESCOLAR DEL DISTRITO FEDERAL; LEY PARA LA PROTECCIÓN, ATENCIÓN Y ASISTENCIA A LAS VÍCTIMAS DE LOS DELITOS EN MATERIA DE TRATA DE PERSONAS DEL DISTRITO FEDERAL; LEY PARA PREVENIR LA VIOLENCIA EN LOS ESPECTÁCULOS DEPORTIVOS EN EL DISTRITO FEDERAL; LEY QUE ESTABLECE EL PROCEDIMIENTO DE REMOCIÓN DE LOS SERVIDORES PÚBLICOS QUE DESIGNA LA ASAMBLEA LEGISLATIVA DEL DISTRITO FEDERAL Y DE LOS TITULARES DE LOS ÓRGANOS POLÍTICO ADMINISTRATIVOS DEL DISTRITO FEDERAL; Y LEY REGISTRAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 18 DE DICIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE REFORMAN, ADICIONAN Y DEROGAN, DIVERSOS ARTÍCULOS DEL CÓDIGO CIVIL PARA EL DISTRITO FEDERAL; CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DEL DISTRITO FEDERAL; CÓDIGO FISCAL DEL DISTRITO FEDERAL; CÓDIGO PENAL PARA EL DISTRITO FEDERAL; LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL; LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL; LEY DE ASISTENCIA Y PREVENCIÓN DE LA VIOLENCIA FAMILIAR; LEY DE CENTROS DE RECLUSIÓN PARA EL DISTRITO FEDERAL; LEY DE CULTURA CÍVICA DEL DISTRITO FEDERAL; LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL; LEY DE EXTINCIÓN DE DOMINIO PARA EL DISTRITO FEDERAL; LEY DE FISCALIZACIÓN SUPERIOR DE LA CIUDAD DE MÉXICO; LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA DEL TRIBUNAL SUPERIOR DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA EN LA PROCURACIÓN DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA PARA ADOLESCENTES PARA EL DISTRITO FEDERAL; LEY DE PARTICIPACIÓN CIUDADANA DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LAS VÍCTIMAS DEL DELITO DE SECUESTRO PARA EL DISTRITO FEDERAL; LEY DE PRESTACIÓN DE SERVICIOS INMOBILIARIOS DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN DE DATOS PERSONALES PARA EL DISTRITO FEDERAL; LEY DE SALUD DEL DISTRITO FEDERAL; LEY DE SALUD MENTAL DEL DISTRITO FEDERAL; LEY DE SEGURIDAD PRIVADA PARA EL DISTRITO FEDERAL; LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA ADMINISTRACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA PROCURACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL; LEY DEL INSTITUTO DE ESTUDIOS CIENTÍFICOS PARA LA PREVENCIÓN DEL DELITO EN EL DISTRITO FEDERAL; LEY DEL INSTITUTO DE VERIFICACIÓN ADMINISTRATIVA DEL DISTRITO FEDERAL; LEY DEL NOTARIADO PARA EL DISTRITO FEDERAL; LEY DE LA COMISIÓN DE DERECHOS HUMANOS DEL DISTRITO FEDERAL; LEY DE LA DEFENSORÍA PÚBLICA DEL DISTRITO FEDERAL; LEY DE LOS DERECHOS DE LAS PERSONAS ADULTAS MAYORES EN EL DISTRITO FEDERAL; LEY ORGÁNICA DEL TRIBUNAL SUPERIOR DE JUSTICIA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL; LEY PARA LA ATENCIÓN INTEGRAL DEL CONSUMO DE SUSTANCIAS PSICOACTIVAS DEL DISTRITO FEDERAL; LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DEL DISTRITO FEDERAL; LEY PARA LA PROMOCIÓN DE LA CONVIVENCIA LIBRE DE VIOLENCIA EN EL ENTORNO ESCOLAR DEL DISTRITO FEDERAL; LEY PARA LA PROTECCIÓN, ATENCIÓN Y ASISTENCIA A LAS VÍCTIMAS DE LOS DELITOS EN MATERIA DE TRATA DE PERSONAS DEL DISTRITO FEDERAL; LEY PARA PREVENIR LA VIOLENCIA EN LOS ESPECTÁCULOS DEPORTIVOS EN EL DISTRITO FEDERAL; LEY QUE ESTABLECE EL PROCEDIMIENTO DE REMOCIÓN DE LOS SERVIDORES PÚBLICOS QUE DESIGNA LA ASAMBLEA LEGISLATIVA DEL DISTRITO FEDERAL Y DE LOS TITULARES DE LOS ÓRGANOS POLÍTICO ADMINISTRATIVOS DEL DISTRITO FEDERAL; Y LEY REGISTRAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 18 DE DICIEMBRE DE 2014.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal.
 
@@ -3942,7 +3930,7 @@ TERCERO.- Los asuntos iniciados con anterioridad a la entrada en vigor del prese
 
 CUARTO.- La reforma al Código de Instituciones y Procedimientos Electorales del Distrito Federal prevista en el presente Decreto, entrará en vigor al día siguiente a aquél en que concluya el proceso electoral local de 2014-2015 en el Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UN ARTÍCULO 73 BIS A LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 20 DE AGOSTO DE 2015.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UN ARTÍCULO 73 BIS A LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 20 DE AGOSTO DE 2015.**
 
 **TRANSITORIOS**
 
@@ -3954,7 +3942,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los diez días del me
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los diez días del mes de agosto del año dos mil quince.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- SECRETARÍA DE GOBIERNO.- FIRMA.- SECRETARÍA DEL MEDIO AMBIENTE.- FIRMA.-SECRETARÍA DE CIENCIA, TECNOLOGÍA E INNOVACIÓN.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY AMBIENTAL Y DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 17 DE NOVIEMBRE DE 2015.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY AMBIENTAL Y DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 17 DE NOVIEMBRE DE 2015.**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -3964,7 +3952,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los catorce días del
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veintiocho días del mes de agosto del año dos mil quince.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, FELIPE DE JESÚS GUTIÉRREZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, TANYA MÜLLER GARCÍA.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, HIRAM ALMEIDA ESTRADA.- FIRMA.- LA SECRETARIA DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES, ROSA ÍCELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES A LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA DEL DISTRITO FEDERAL Y A LA LEY DE RESIDUOS SÓLIDOS DEL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 18 DE NOVIEMBRE DE 2015.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES A LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA DEL DISTRITO FEDERAL Y A LA LEY DE RESIDUOS SÓLIDOS DEL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 18 DE NOVIEMBRE DE 2015.**
 
 PRIMERO.- Túrnese el presente Decreto, al Jefe de Gobierno del Distrito Federal para su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -3980,7 +3968,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los diez días del me
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veinticuatro días del mes de agosto del año dos mil quince.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, TANYA MÜLLER GARCÍA.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, SALOMÓN CHERTORIVSKI WOLDENBERG.- FIRMA.- EL SECRETARIO DE FINANZAS, ÉDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, EDGAR OSWALDO TUNGÜÍ RODRÍGUEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN Y REFORMAN DIVERSAS DISPOSICIONES DE LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL; DE LA LEY DE MITIGACIÓN Y ADAPTACIÓN AL CAMBIO CLIMÁTICO Y DESARROLLO SUSTENTABLE PARA EL DISTRITO FEDERAL; DE LA LEY DE FOMENTO DE PROCESOS PRODUCTIVOS EFICIENTES PARA EL DISTRITO FEDERAL; DE LA LEY DE ADQUISICIONES PARA EL DISTRITO FEDERAL Y DE LA LEY DE GOBIERNO ELECTRÓNICO DEL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 15 DE SEPTIEMBRE DE 2016.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN Y REFORMAN DIVERSAS DISPOSICIONES DE LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL; DE LA LEY DE MITIGACIÓN Y ADAPTACIÓN AL CAMBIO CLIMÁTICO Y DESARROLLO SUSTENTABLE PARA EL DISTRITO FEDERAL; DE LA LEY DE FOMENTO DE PROCESOS PRODUCTIVOS EFICIENTES PARA EL DISTRITO FEDERAL; DE LA LEY DE ADQUISICIONES PARA EL DISTRITO FEDERAL Y DE LA LEY DE GOBIERNO ELECTRÓNICO DEL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 15 DE SEPTIEMBRE DE 2016.**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -3992,7 +3980,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los catorce días del mes de septiembre del año dos mil dieciséis.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, FELIPE DE JESÚS GUTIÉRREZ GUTIÉRREZ.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, SALOMÓN CHERTORIVSKI WOLDENBERG.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, TANYA MÜLLER GARCÍA.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, EDGAR OSWALDO TUNGÜI RODRÍGUEZ.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.- EL SECRETARIO DE MOVILIDAD, HÉCTOR SERRANO CORTES.- FIRMA.- EL SECRETARIO DE TURISMO, MIGUEL TORRUCO MÁRQUES.- FIRMA.- EL SECRETARIO DE CULTURA, EDUARDO VÁZQUEZ MARTÍN.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, HIRAM ALMEIDA ESTRADA.- FIRMA.- EL SECRETARIO DE PROTECCIÓN CIVIL, FAUSTO LUGO GARCÍA.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, AMALIA DOLORES GARCÍA MEDINA.- FIRMA.- EL SECRETARIO DE EDUCACIÓN, MAURICIO RODRÍGUEZ ALONSO.- FIRMA.- LA SECRETARIA DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES, ROSA ÍCELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- EL SECRETARIO DE FINANZAS, ÉDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE CIENCIA, TECNOLOGÍA E INNOVACIÓN, RENÉ RAÚL DRUCKER COLÍN.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE NOVIEMBRE DE 2016.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE NOVIEMBRE DE 2016.**
 
 PRIMERO.- Publíquese el presente Decreto en la Gaceta Oficial del Distrito Federal y para su mayor difusión en el Diario Oficial de la Federación.
 
@@ -4004,7 +3992,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los catorce días del
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los tres días del mes de noviembre del año dos mil dieciséis.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, TANYA MÜLLER GARCÍA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE CAMBIA EL NOMBRE DE LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL, POR EL DE LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DE LA CIUDAD DE MÉXICO; SE
+**TRANSITORIOS DEL DECRETO POR EL QUE SE CAMBIA EL NOMBRE DE LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL, POR EL DE LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DE LA CIUDAD DE MÉXICO; SE**
 
 *REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DE LA CIUDAD DE MÉXICO Y DE LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 20 DE JULIO DE 2017.*
 
@@ -4016,7 +4004,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los dieciocho días del mes de julio del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, FELIPE DE JESÚS GUTIÉRREZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE.- TANYA MÜLLER GARCÍA.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, HIRAM ALMEIDA ESTRADA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 08 DE SEPTIEMBRE DE 2017.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 08 DE SEPTIEMBRE DE 2017.**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -4028,7 +4016,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los seis días del mes de septiembre del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, TANYA MÜLLER GARCÍA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN LOS ARTÍCULOS 214 BIS, 214 TER, 214 QUATER, 214 QUINTIES Y 214 SEXIES A LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 25 DE JUNIO DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN LOS ARTÍCULOS 214 BIS, 214 TER, 214 QUATER, 214 QUINTIES Y 214 SEXIES A LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL, PUBLICADOS EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 25 DE JUNIO DE 2019.**
 
 Primero- El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Gobierno de la Ciudad de México.
 
@@ -4040,7 +4028,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veinticinco día
 
 Con fundamento en lo dispuesto por los artículos 122, Apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2, 3, fracciones XVII y XVIII, 7, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los diecisiete días del mes de mayo del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 23 DE ABRIL DE 2021.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 23 DE ABRIL DE 2021.**
 
 PRIMERO. Remítase a la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -4054,7 +4042,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintitrés día
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintidós días del mes de abril del año dos mil veintiuno.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 27 DE OCTUBRE DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 27 DE OCTUBRE DE 2022.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -4062,7 +4050,7 @@ SEGUNDO. El presente Decreto entrará en vigor al siguiente día de su publicaci
 
 Palacio Legislativo del Congreso de la Ciudad de México, los cuatro días del mes de octubre del año dos mil veintidós.- POR LA MESA DIRECTIVA.- DIPUTADO FAUSTO MANUEL ZAMORANO ESPARZA, PRESIDENTE.- DIPUTADA MARCELA FUENTE CASTILLO, SECRETARIA.- DIPUTADA MARIA GABRIELA SALIDO MAGOS, SECRETARIA.- (Firmas) Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintiséis días del mes de octubre del año dos mil veintidós.-LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UN PÁRRAFO AL ARTÍCULO 5 Y UN ARTÍCULO 61 BIS 6; SE MODIFICA LA FRACCIÓN VI DEL ARTÍCULO 19; LA DENOMINACIÓN DEL CAPÍTULO VI BIS, EL ARTÍCULO 61 BIS, EL ARTÍCULO 61 BIS 1, EL ARTÍCULO 61 BIS 2, EL ARTÍCULO 61 BIS 3, EL ARTÍCULO 61 BIS 4 Y EL ARTÍCULO 61 BIS 5, ARTÍCULO 135, ARTÍCULO 157, ARTÍCULO 160, ARTÍCULO 135, ARTÍCULO 172, ARTÍCULO 176, FRACCIÓN IV DEL ARTICULO 186 NONIES Y FRACCIÓN II DEL ARTÍCULO 214 QUATER Y; SE DEROGA EL ÚLTIMO PÁRRAFO DEL ARTÍCULO 61 BIS 3; TODOS DE LA LEY DE AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 27 DE FEBRERO DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UN PÁRRAFO AL ARTÍCULO 5 Y UN ARTÍCULO 61 BIS 6; SE MODIFICA LA FRACCIÓN VI DEL ARTÍCULO 19; LA DENOMINACIÓN DEL CAPÍTULO VI BIS, EL ARTÍCULO 61 BIS, EL ARTÍCULO 61 BIS 1, EL ARTÍCULO 61 BIS 2, EL ARTÍCULO 61 BIS 3, EL ARTÍCULO 61 BIS 4 Y EL ARTÍCULO 61 BIS 5, ARTÍCULO 135, ARTÍCULO 157, ARTÍCULO 160, ARTÍCULO 135, ARTÍCULO 172, ARTÍCULO 176, FRACCIÓN IV DEL ARTICULO 186 NONIES Y FRACCIÓN II DEL ARTÍCULO 214 QUATER Y; SE DEROGA EL ÚLTIMO PÁRRAFO DEL ARTÍCULO 61 BIS 3; TODOS DE LA LEY DE AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 27 DE FEBRERO DE 2022.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -4082,7 +4070,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los catorce días de
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veinticuatro días del mes de febrero del año dos mil veintitrés.-LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA LA DENOMINACIÓN DE LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL Y CON ELLO SE MODIFICA EL SEPTUAGÉSIMO PÁRRAFO DEL ARTÍCULO 5; LOS ARTÍCULOS 6, 11 PRIMER PÁRRAFO Y 12 TODOS DE LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 24 DE MARZO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA LA DENOMINACIÓN DE LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL Y CON ELLO SE MODIFICA EL SEPTUAGÉSIMO PÁRRAFO DEL ARTÍCULO 5; LOS ARTÍCULOS 6, 11 PRIMER PÁRRAFO Y 12 TODOS DE LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 24 DE MARZO DE 2023.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -4092,7 +4080,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los dos días del me
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintitrés días del mes de marzo del año dos mil veintitrés.-LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE MAYO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE MAYO DE 2023.**
 
 PRIMERO. Remítase a la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -4106,7 +4094,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veinticinco día
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los tres días del mes de mayo del año dos mil veintitrés.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FIANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, CARLOS ALBERTO ULLOA PÉREZ.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA EL ARTÍCULO 118 DE LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE AGOSTO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA EL ARTÍCULO 118 DE LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE AGOSTO DE 2023.**
 
 PRIMERO. Remítase a la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -4118,7 +4106,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintiún días 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, base III, de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a), de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3 fracciones XVII y XVIII, 7, párrafo primero, 10, fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los 3 días del mes de agosto del año dos mil veintitrés.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MTRO. MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUIZ SUÁREZ.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICAN LAS FRACCIONES V, IX Y X DEL ARTÍCULO 23; ASÍ COMO EL PÁRRAFO PRIMERO Y LA FRACCION VI DEL ARTÍCULO 27 BIS; SE ADICIONAN LAS FRACCIONES I BIS, VIII TER Y XI, DEL ARTÍCULO 23; Y LA ADICIÓN DE UN ARTÍCULO 88 BIS 6, TODAS ELLAS DE LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 28 DE NOVIEMBRE DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICAN LAS FRACCIONES V, IX Y X DEL ARTÍCULO 23; ASÍ COMO EL PÁRRAFO PRIMERO Y LA FRACCION VI DEL ARTÍCULO 27 BIS; SE ADICIONAN LAS FRACCIONES I BIS, VIII TER Y XI, DEL ARTÍCULO 23; Y LA ADICIÓN DE UN ARTÍCULO 88 BIS 6, TODAS ELLAS DE LA LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 28 DE NOVIEMBRE DE 2023.**
 
 PRIMERO. Remítase a la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

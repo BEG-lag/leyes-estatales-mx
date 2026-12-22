@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-31'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Hacienda del Municipio de Conkal, Yucatán
@@ -2918,7 +2920,7 @@ Artículo segundo. El cobro de los derechos, así como las tasas, cuotas y tarif
 
 Artículo tercero. Para poder percibir aprovechamientos vía infracciones por faltas administrativas, el Ayuntamiento deberá contar con los reglamentos municipales respectivos, los que establecerán los montos de las sanciones correspondientes.
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 
@@ -2942,7 +2944,7 @@ Mtro. Omar David Pérez Avilés
 
 Secretario general de Gobierno
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero.- Este decreto entrará en vigor el día primero de enero del año dos mil veintiséis, previa publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -2978,7 +2980,7 @@ Publicado en el Diario Oficial del Gobierno del Estado de Yucatán
 
 El 31 de diciembre de 2025
 
-D E C R E T O
+DECRETO
 
 Artículo primero. Se reforman los artículos 51, 80; se deroga el artículo 81; se reforman los artículos 88,89 y 109, todos de la Ley de Hacienda del Municipio de Conkal, Yucatán, para quedar como sigue:
 

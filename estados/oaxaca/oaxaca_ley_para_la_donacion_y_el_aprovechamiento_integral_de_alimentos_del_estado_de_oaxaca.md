@@ -3,13 +3,14 @@ title: Ley para la Donación y el Aprovechamiento Integral de Alimentos del Esta
 slug: oaxaca_ley_para_la_donacion_y_el_aprovechamiento_integral_de_alimentos_del_estado_de_oaxaca
 kind: ley
 jurisdiction: Oaxaca
-last_reform: '2018-04-10'
+last_reform: '2018-06-16'
 articles: 28
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/257.pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2018-04-10'
 ---
 
 # Ley para la Donación y el Aprovechamiento Integral de Alimentos del Estado de Oaxaca

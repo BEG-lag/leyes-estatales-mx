@@ -8,8 +8,16 @@ articles: 54
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20para%20la%20Igualdad%20Sutantiva%20entre%20Mujeres%20y%20Hombres%20en%20Tamaulipas1.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2026-11-12'
+pending_reforms:
+- published: '2026-12-07'
+  gazette: Periódico Oficial del Estado de Tamaulipas
+  decree: 66-1562
+  in_force: '2026-12-08'
+  articles:
+  - '17'
 ---
 
 # Ley para la Igualdad Sustantiva entre Mujeres y Hombres en Tamaulipas

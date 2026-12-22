@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1941-03-13'
 ---
 
 # Ley que Prohíbe Celebren Bailes Escolares o Públicos o Cualquier otro acto de Especulación
@@ -18,7 +19,7 @@ LEY QUE PROHIBE CELEBREN BAILES ESCOLARES O PUBLICOS O CUALQUIER OTRO ACTO DE ES
 
 ULTIMA REFORMA PUBLICADA EN LA GACETA OFICIAL: 13 DE MARZO DE 1941
 
-Ley publicada en la Gaceta Oficial del Gobierno del Estado de Veracruz-Llave, el 26 de octubre de
+Ley publicada en la Gaceta Oficial del Gobierno del Estado de Veracruz-Llave, el 26 de octubre de 1935.
 
 GUILLERMO REBOLLEDO, Gobernador Interino del Estado Libre y Soberano de Veracruz-Llave, a sus habitantes, sabed:
 

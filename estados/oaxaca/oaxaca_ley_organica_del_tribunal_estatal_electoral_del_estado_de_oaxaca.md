@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-08-01'
 ---
 
 # Ley Orgánica del Tribunal Estatal Electoral del Estado de Oaxaca
@@ -98,7 +99,7 @@ I. Conocer de los recursos y medios de impugnación que se interpongan en los pr
 
 II. Resolver en única instancia las impugnaciones que se presenten en contra de la elección de Gobernadora o Gobernador del Estado;
 
-III. Realizar el cómputo final y la calificación de la elección de Gobernadora o Gobernador del Estado, una vez resueltas las impugnaciones que se hubieren interpuesto sobre la misma, o cuando se tenga constancia de que no se presentó́ ningún recurso, procediendo a formular la declaratoria de Gobernadora o Gobernador electo, respecto de la candidata o candidato que hubiese obtenido el mayor número de votos, comunicándolo a la Legislatura para difundirlo mediante Bando Solemne y por otros medios idóneos;
+III. Realizar el cómputo final y la calificación de la elección de Gobernadora o Gobernador del Estado, una vez resueltas las impugnaciones que se hubieren interpuesto sobre la misma, o cuando se tenga constancia de que no se presentó ningún recurso, procediendo a formular la declaratoria de Gobernadora o Gobernador electo, respecto de la candidata o candidato que hubiese obtenido el mayor número de votos, comunicándolo a la Legislatura para difundirlo mediante Bando Solemne y por otros medios idóneos;
 
 IV. Resolver los procedimientos especiales sancionadores instruidos por el Instituto Estatal Electoral y de Participación Ciudadana de Oaxaca, en los términos previstos en la Ley General y la Ley Electoral;
 
@@ -306,7 +307,7 @@ En caso de renuncia, el Pleno procederá a elegir a una nueva Presidenta o Presi
 
 Las ausencias de la Presidenta o Presidente que no excedan de un mes, serán suplidas por la Magistrada o Magistrado que la Presidencia designe.
 
-Si la ausencia excediera de dicho plazo, pero fuere menor a tres meses, se designará a una Presidenta o Presidente Interino, y si fuere mayor, se nombrará una Presidenta o Presidente sustituto.
+Si la ausencia excediera de dicho plazo, pero fuere menor a tres meses, se designará a una Presidenta o Presidente Interino, y si fuere mayor, se nombrará una Presidenta o Presidente sustituto.
 
 ###### Artículo 24.
 
@@ -626,7 +627,7 @@ VIII. Proponer a la Comisión de Reglamentación los proyectos de manuales, line
 
 IX. Supervisar el adecuado funcionamiento de la Oficialía de Partes, la Oficina de Actuarios y el Archivo Jurisdiccional del Tribunal;
 
-X. Foliar, sellar y rubricar los expedientes, así́ como supervisar su correcta integración;
+X. Foliar, sellar y rubricar los expedientes, así como supervisar su correcta integración;
 
 XI. Publicar en los estrados del Tribunal, con veinticuatro horas de anticipación, la lista de los asuntos a resolver en la sesión pública correspondiente;
 
@@ -728,7 +729,7 @@ I. Recibir la documentación y correspondencia dirigida al Tribunal, asentando e
 
 II. Dar cuenta en forma inmediata a la Secretaria o Secretario de los expedientes, documentos y anexos que se reciban;
 
-III. Registrar en el Sistema de Información de la Secretaría General de Acuerdos, la documentación que se reciba. En los casos en que corresponda, se asentará la información relativa al medio de impugnación o la materia con que se relacione, el nombre del promovente; la fecha y hora de recepción, el organismo electoral o autoridad que lo remita;
+III. Registrar en el Sistema de Información de la Secretaría General de Acuerdos, la documentación que se reciba. En los casos en que corresponda, se asentará la información relativa al medio de impugnación o la materia con que se relacione, el nombre del promovente; la fecha y hora de recepción, el organismo electoral o autoridad que lo remita;
 
 IV. Turnar la documentación a la Secretaria o Secretario conforme a las disposiciones giradas al efecto;
 
@@ -746,7 +747,7 @@ Las Actuarias y Actuarios están investidos de fe pública con respecto de las a
 
 ###### Artículo 57.
 
-La Oficina de Actuaría contará con las actuarias y actuarios necesarios para el cumplimiento de sus funciones, de acuerdo con la disponibilidad presupuestaria y las necesidades del Tribunal.
+La Oficina de Actuaría contará con las actuarias y actuarios necesarios para el cumplimiento de sus funciones, de acuerdo con la disponibilidad presupuestaria y las necesidades del Tribunal.
 
 ###### Artículo 58.
 
@@ -892,7 +893,7 @@ La o el titular de la Unidad Administrativa será designado por la Presidencia.
 
 ###### Artículo 70.
 
-Para el eficaz y debido desempeño de sus funciones, de manera enunciativa y no limitativa, la Unidad Administrativa contará con los siguientes departamentos de apoyo, cuyos titulares serán nombrados por la Presidencia:
+Para el eficaz y debido desempeño de sus funciones, de manera enunciativa y no limitativa, la Unidad Administrativa contará con los siguientes departamentos de apoyo, cuyos titulares serán nombrados por la Presidencia:
 
 I. Departamento de Recursos Financieros;
 
@@ -942,7 +943,7 @@ XVIII. Elaborar el estado financiero mensual del Tribunal, así como los informe
 
 XIX. Informar a la Presidencia, conforme a los plazos legales y términos establecidos, los avances en el ejercicio presupuestal y propuestas de evaluación del mismo;
 
-XX. Presentar a la Presidencia el anteproyecto de cuenta pública que se enviará al Congreso;
+XX. Presentar a la Presidencia el anteproyecto de cuenta pública que se enviará al Congreso;
 
 XXI. Hacer del conocimiento a la Presidencia, cualquier irregularidad que advierta en las actividades que tiene encomendadas y corregirlas, sin perjuicio del fincamiento de la responsabilidad a que hubiera lugar;
 
@@ -1022,7 +1023,7 @@ La consulta de la información será gratuita; sin embargo, la reproducción de 
 
 ###### Artículo 79.
 
-La gestión y entrega de la información se realizará de lunes a viernes, en el horario establecido para tal efecto.
+La gestión y entrega de la información se realizará de lunes a viernes, en el horario establecido para tal efecto.
 
 #### CAPÍTULO CUARTO · DE LA UNIDAD DE COMUNICACIÓN SOCIAL
 
@@ -1112,7 +1113,7 @@ La Presidencia contará con el personal necesario para su adecuado funcionamient
 
 La relación de trabajo entre el Tribunal y su personal, se establece en virtud del nombramiento expedido por la Presidencia a toda persona que desempeñe un empleo, cargo o puesto que integre la estructura orgánica del Tribunal.
 
-Todo el personal del Tribunal será considerado de confianza y quedará sujeto al régimen establecido en la fracción XIV del apartado "B" del artículo 123 de la Constitución.
+Todo el personal del Tribunal será considerado de confianza y quedará sujeto al régimen establecido en la fracción XIV del apartado "B" del artículo 123 de la Constitución.
 
 El personal contratado para proceso electoral, por tiempo u obra determinada, será considerado como personal eventual. Los derechos y obligaciones de las personas contratadas de manera eventual, estarán determinadas en el contrato respectivo.
 
@@ -1362,11 +1363,11 @@ La o el Titular de la Contraloría, se denomina Contralora o Contralor y será a
 
 ###### Artículo 106.
 
-La Contralora o Contralor será nombrado por el Pleno, a propuesta de la Presidencia y durará en su cargo tres años, pudiendo ser ratificado por una sola vez. El nombramiento de un nuevo Contralor o Contralora garantizará la alternancia de género.
+La Contralora o Contralor será nombrado por el Pleno, a propuesta de la Presidencia y durará en su cargo tres años, pudiendo ser ratificado por una sola vez. El nombramiento de un nuevo Contralor o Contralora garantizará la alternancia de género.
 
 ###### Artículo 107.
 
-Los recursos que requiera la Contralaría para el cumplimiento de sus funciones serán previstos en el presupuesto de egresos del Tribunal. Asimismo, contará con oficinas adecuadas para el buen desempeño de sus funciones.
+Los recursos que requiera la Contralaría para el cumplimiento de sus funciones serán previstos en el presupuesto de egresos del Tribunal. Asimismo, contará con oficinas adecuadas para el buen desempeño de sus funciones.
 
 ###### Artículo 108.
 
@@ -1436,7 +1437,7 @@ Los criterios jurisprudenciales se establecerán cuando el Pleno, en cinco sente
 
 ###### Artículo 113.
 
-El Pleno hará la declaratoria de criterio jurisprudencial y ordenará su publicación en el Periódico Oficial del Gobierno del Estado a fin de que surta efectos legales.
+El Pleno hará la declaratoria de criterio jurisprudencial y ordenará su publicación en el Periódico Oficial del Gobierno del Estado a fin de que surta efectos legales.
 
 ###### Artículo 114.
 
@@ -1618,7 +1619,7 @@ QUINTO. Respecto a los dos años que durará la Magistrada o Magistrado en la Pr
 
 N . d e l E .
 
-A c o n t i n u a c i ó n s e t r a n s c r i b e n l o s d e c r e t o s d e r e f o r m a d e l a L e y O r g á n i c a d e l T r i b u n a l E s t a t a l E l e c t o r a l d e l E s t a d o d e O a x a c a :
+A continuación se transcriben los decretos de reforma de la Ley Orgánica del Tribunal Estatal Electoral del Estado de Oaxaca:
 
 DECRETO NÚMERO 677
 

@@ -8,11 +8,46 @@ articles: 70
 source: https://www.congresocdmx.gob.mx/archivo-5fd271a8a8d62a47b21b414c89e8b6390a77423a.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2014-12-18'
+pending_reforms:
+- published: '2025-03-31'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-04-01'
+  articles:
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - '10'
+  - '11'
+  - '12'
+  - '13'
+  - '15'
+  - '16'
+  - '24'
+  - '26'
+  - '27'
+  - 37 Bis
+  - '39'
+  - '49'
+  - '52'
+  - '57'
+  - '59'
+  - '62'
+  - '63'
+  - '66'
+  - '68'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 31-03-2025 que este texto no incluye.
 ---
 
 # Ley de Seguridad Privada para el Distrito Federal
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO I · Disposiciones Generales
 
 ###### Artículo 1.
 
@@ -142,7 +177,7 @@ Para efectos de lo anterior, las empresas, grupo empresariales, corporativos o f
 
 Las actividades inherentes a la Seguridad Privada son las relativas al diseño, fabricación, reparación, mantenimiento, instalación o comercialización de equipos, dispositivos, aparatos, sistemas o procedimientos técnicos especializados, establecidos en el reglamento o sus normas técnicas.
 
-C A P Í T U L O I I D e l a s F a c u l t a d e s
+#### CAPÍTULO II · De las Facultades
 
 ###### Artículo 10.
 
@@ -182,9 +217,9 @@ XVI. Expedir las constancias de registro, y
 
 XVII. Las demás que le confiere esta Ley y otros ordenamientos jurídicos y administrativos aplicables.
 
-T Í T U L O S E G U N D O D E L O S S E R V I C I O S D E S E G U R I D A D P R I V A D A
+### TÍTULO SEGUNDO · DE LOS SERVICIOS DE SEGURIDAD PRIVADA
 
-C A P Í T U L O I D e l a s M o d a l i d a d e s p a r a P r e s t a r S e r v i c i o s o R e a l i z a r A c t i v i d a d e s d e S e g u r i d a d P r i v a d a
+#### CAPÍTULO I · De las Modalidades para Prestar Servicios o Realizar Actividades de Seguridad Privada
 
 ###### Artículo 11.
 
@@ -204,7 +239,7 @@ b) Antecedentes y localización de bienes.
 
 V. Actividades inherentes a la seguridad privada. Relativas al diseño, fabricación, reparación, mantenimiento, instalación o comercialización de equipos, dispositivos, aparatos, sistemas o procedimientos técnicos especializados, establecidas en el reglamento o sus normas técnicas.
 
-C A P Í T U L O I I D e l o s P e r m i s o s p a r a e l S e r v i c i o d e S e g u r i d a d P r i v a d a
+#### CAPÍTULO II · De los Permisos para el Servicio de Seguridad Privada
 
 ###### Artículo 12.
 
@@ -296,7 +331,7 @@ b) Constará cuando menos de camisola y pantalón. La primera deberá ostentar f
 
 c) Las insignias, divisas y distintivos deberán ser de tela, en colores diferentes y contrastantes con el resto del uniforme.
 
-C A P Í T U L O I I I D e l a A u t o r i z a c i ó n p a r a R e a l i z a r A c t i v i d a d e s d e S e g u r i d a d P r i v a d a
+#### CAPÍTULO III · De la Autorización para Realizar Actividades de Seguridad Privada
 
 ###### Artículo 15.
 
@@ -334,7 +369,7 @@ VI. La persona física, socios, asociados o integrantes del órgano de administr
 
 VII. La persona física, socios, asociados o integrantes del órgano de administración, no deberán ser adictos al consumo de alcohol, sustancias psicotrópicas y estupefacientes ni otros productos que tengan efectos similares.
 
-C A P Í T U L O I V D e l A v i s o d e R e g i s t r o p a r a R e a l i z a r A c t i v i d a d e s d e S e g u r i d a d P r i v a d a
+#### CAPÍTULO IV · Del Aviso de Registro para Realizar Actividades de Seguridad Privada
 
 ###### Artículo 16.
 
@@ -362,7 +397,7 @@ b) Uso del equipo que los elementos de apoyo deben emplear en el desempeño del 
 
 c) En su caso, uso de perros.
 
-C A P Í T U L O V D e l a L i c e n c i a d e l S e r v i c i o d e S e g u r i d a d P r i v a d a
+#### CAPÍTULO V · De la Licencia del Servicio de Seguridad Privada
 
 ###### Artículo 17.
 
@@ -452,7 +487,7 @@ g) Por obligar a sus subalternos a entregarle dinero u otras dádivas bajo cualq
 
 En caso de que las personas físicas que presten sus servicios en las modalidades a que se refiere el artículo 11 fracciones II y IV utilicen armas de fuego o vehículos para tal efecto, se sujetarán a los requisitos señalados en el artículo anterior.
 
-C A P Í T U L O V I D e l a E x p e d i c i ó n , V i g e n c i a y R e v a l i d a c i ó n
+#### CAPÍTULO VI · De la Expedición, Vigencia y Revalidación
 
 ###### Artículo 19.
 
@@ -486,7 +521,7 @@ En el supuesto de que la solicitud resulte procedente y el solicitante haya acre
 
 En caso de que no exista respuesta de la Secretaría, se entenderá que procede la revalidación del permiso, autorización o licencia, y el titular deberá exhibir el pago de derechos, a efecto de que en un plazo de diez días hábiles le sea expedido el documento respectivo.
 
-C A P Í T U L O V I I D e l R e g i s t r o d e l a S e g u r i d a d P r i v a d a
+#### CAPÍTULO VII · Del Registro de la Seguridad Privada
 
 ###### Artículo 23.
 
@@ -536,7 +571,7 @@ El Registro proporcionará información de acuerdo con lo establecido en la Ley 
 
 De toda información, registro, folio o certificación que proporcione el Registro, deberá expedirse constancia por escrito debidamente firmada por el servidor público competente, previa exhibición y entrega del comprobante del pago de derechos que por este concepto realice el interesado, conforme a lo que disponga el Código Fiscal del Distrito Federal.
 
-C A P Í T U L O V I I I D e l a C a p a c i t a c i ó n B á s i c a y E s p e c i a l i z a d a
+#### CAPÍTULO VIII · De la Capacitación Básica y Especializada
 
 ###### Artículo 28.
 
@@ -562,7 +597,7 @@ Los titulares de permisos y autorizaciones deberán entregar a la Secretaría lo
 
 Los titulares de licencia deberán someterse a las pruebas, exámenes y evaluaciones que se determinen en esta Ley y su Reglamento, así como conservar los requisitos de expedición y permanencia que son necesarios para la vigencia de su licencia.
 
-C A P Í T U L O I X D e l a s O b l i g a c i o n e s y L i m i t a c i o n e s d e l a s P e r s o n a s F í s i c a s o M o r a l e s q u e P r e s t a n S e r v i c i o s o R e a l i z a n A c t i v i d a d e s d e S e g u r i d a d P r i v a d a
+C A P Í T U L O I X De las Obligaciones y Limitaciones de las Personas Físicas o Morales que Prestan Servicios o Realizan Actividades de Seguridad Privada
 
 ###### Artículo 31.
 
@@ -642,7 +677,7 @@ El personal operativo en todo momento deberá conducirse con profesionalismo, ho
 
 Dentro del marco de actuación que rige la prestación de servicios o de realización de actividades de seguridad privada, los titulares de permisos y autorizaciones deberán conservar los requisitos exigidos para su expedición.
 
-C A P Í T U L O X D e l a R e s p o n s a b i l i d a d y O b l i g a c i o n e s d e l P r e s t a t a r i o
+C A P Í T U L O X De la Responsabilidad y Obligaciones del Prestatario
 
 ###### Artículo 37 Bis.
 
@@ -654,15 +689,15 @@ II. En el caso de que su seguridad privada no cuente con los requisitos que exig
 
 III. Para los casos de lesiones y homicidio por parte del prestador del servicio de seguridad privada, el prestatario deberá denunciar los hechos, inmediatamente al Ministerio Público, proporcionando toda la información requerida del probable responsable o imputado, de lo contrario se hará acreedor a las sanciones que el Código Penal para el Distrito Federal señala.
 
-C A P Í T U L O X I D e l a S u s p e n s i ó n d e l a P r e s t a c i ó n d e l S e r v i c i o
+C A P Í T U L O X I De la Suspensión de la Prestación del Servicio
 
 ###### Artículo 38.
 
 Los prestadores de los servicios de seguridad privada, titulares de los permisos y licencias, deberán dar aviso a la Secretaría, en un plazo no mayor de tres días hábiles, cuando suspendan o terminen por decisión propia la prestación del servicio, haciéndole saber pormenorizadamente cuales han sido las causas que la originaron. En caso de suspensión, deberán informar a la Secretaría el tiempo estimado en el que consideran restablecer el servicio, el cual no deberá exceder de sesenta días naturales.
 
-T Í T U L O T E R C E R O D E L A V E R I F I C A C I Ó N A D M I N I S T R A T I V A
+### TÍTULO TERCERO · DE LA VERIFICACIÓN ADMINISTRATIVA
 
-C A P Í T U L O Ú N I C O D e l a V e r i f i c a c i ó n A d m i n i s t r a t i v a
+#### CAPÍTULO ÚNICO · De la Verificación Administrativa
 
 ###### Artículo 39.
 
@@ -754,9 +789,9 @@ Al momento de realizarse la visita, los visitados podrán formular las observaci
 
 A fin de llevar a cabo las visitas de verificación, la Secretaría podrá solicitar el auxilio de otras autoridades competentes para que se pueda efectuar la diligencia y en su oportunidad concluir con la misma, o en su caso, requerirles los informes o documentos que sean necesarios para el objeto de la verificación.
 
-T Í T U L O C U A R T O D E L A S S A N C I O N E S
+### TÍTULO CUARTO · DE LAS SANCIONES
 
-C A P Í T U L O I D e l A p e r c i b i m i e n t o , A m o n e s t a c i ó n y M u l t a
+#### CAPÍTULO I · Del Apercibimiento, Amonestación y Multa
 
 ###### Artículo 49.
 
@@ -784,7 +819,7 @@ V. La cuantía del daño o perjuicio económico causados a terceros o la graveda
 
 En caso de reincidencia, la Secretaría podrá imponer una multa que oscilará entre el 50% y el 100% adicional de las sanciones originalmente impuestas, de acuerdo con la gravedad de la infracción, las circunstancias de ejecución y las condiciones económicas.
 
-C A P Í T U L O I I D e l a S u s p e n s i ó n T e m p o r a l
+#### CAPÍTULO II · De la Suspensión Temporal
 
 ###### Artículo 51.
 
@@ -804,7 +839,7 @@ La suspensión temporal se aplicará independientemente de las sanciones a que h
 
 Cuando la Secretaría detecte que, con motivo de la prestación del servicio de seguridad privada, se ponga en peligro la salud y la seguridad pública, además de la suspensión temporal a que se refiere este artículo, podrá imponer las medidas de seguridad establecidas en el Reglamento de esta Ley.
 
-C A P Í T U L O I I I D e l a C a n c e l a c i ó n
+#### CAPÍTULO III · De la Cancelación
 
 ###### Artículo 52.
 
@@ -834,7 +869,7 @@ XI. Haber obtenido el permiso, autorización o licencia, mediante documentos, de
 
 La cancelación prevista en el presente artículo, se aplicará independientemente de las sanciones a que hayan dado lugar las irregularidades detectadas.
 
-C A P Í T U L O I V D e l a R e v o c a c i ó n
+#### CAPÍTULO IV · De la Revocación
 
 ###### Artículo 53.
 
@@ -852,7 +887,7 @@ V. Transgredir lo previsto en los artículos 33 y 34 de esta Ley.
 
 La revocación se aplicará independientemente de las sanciones a que hayan dado lugar las irregularidades detectadas.
 
-C A P Í T U L O V D e l P r o c e d i m i e n t o p a r a l a S u s p e n s i ó n T e m p o r a l , C a n c e l a c i ó n o R e v o c a c i ó n
+#### CAPÍTULO V · Del Procedimiento para la Suspensión Temporal, Cancelación o Revocación
 
 ###### Artículo 54.
 
@@ -864,7 +899,7 @@ II. Transcurrido dicho plazo, la Secretaría emitirá acuerdo en el que, en su c
 
 III. Concluido el periodo probatorio, la Secretaría cuenta con un plazo de quince días hábiles para dictar resolución, la cual deberá notificar personalmente y por escrito al titular del permiso, autorización o licencia o quien represente legalmente sus intereses.
 
-C A P Í T U L O V I D e l a C l a u s u r a
+#### CAPÍTULO VI · De la Clausura
 
 ###### Artículo 55.
 
@@ -912,15 +947,15 @@ Las demás causas que constituyan infracción a los ordenamientos jurídicos que
 
 Los prestatarios de servicios de seguridad privada, serán solidariamente responsables de la comisión de infracciones, cuando contraten personas físicas o morales que no cuenten con permiso, licencia o autorización de la Secretaría.
 
-C A P Í T U L O V I I D e l o s R e c u r s o s
+#### CAPÍTULO VII · De los Recursos
 
 ###### Artículo 59.
 
 Los afectados por los actos o resoluciones de la Secretaría podrán interponer a su elección, el recurso de inconformidad en los términos de la Ley de Procedimiento Administrativo del Distrito Federal o iniciar el juicio de nulidad ante el Tribunal de lo Contencioso Administrativo del Distrito Federal.
 
-T Í T U L O Q U I N T O D E L A S U N I D A D E S E S P E C I A L E S
+### TÍTULO QUINTO · DE LAS UNIDADES ESPECIALES
 
-C A P Í T U L O I D e l a U n i d a d d e V e r i f i c a c i ó n
+#### CAPÍTULO I · De la Unidad de Verificación
 
 ###### Artículo 60.
 
@@ -956,7 +991,7 @@ Los dictámenes expedidos por la Unidad de Verificación, tendrán carácter de 
 
 La Unidad de Verificación informará permanentemente al Titular de la Secretaría acerca de sus actividades y mantendrá estrecha comunicación con otras unidades administrativas internas y de otras dependencias.
 
-C A P Í T U L O I I D e l a U n i d a d d e E v a l u a c i ó n y C e r t i f i c a c i ó n
+#### CAPÍTULO II · De la Unidad de Evaluación y Certificación
 
 ###### Artículo 66.
 
@@ -966,7 +1001,9 @@ La Secretaría contará con una unidad administrativa de apoyo técnico operativ
 
 La Secretaría podrá autorizar a personas físicas o morales para que lleven a cabo las evaluaciones y expidan las constancias referidas en el artículo anterior, previo cumplimiento de los requisitos y bajo los lineamientos que al efecto emita la Secretaría.
 
-T Í T U L O S E X T O D E L A C O O R D I N A C I Ó N C O N A U T O R I D A D E S F E D E R A L E S , E S T A T A L E S Y M U N I C I P A L E S C A P Í T U L O Ú N I C O D e l a C o o r d i n a c i ó n c o n A u t o r i d a d e s F e d e r a l e s , E s t a t a l e s y M u n i c i p a l e s
+### TÍTULO SEXTO · DE LA COORDINACIÓN CON AUTORIDADES FEDERALES, ESTATALES Y MUNICIPALES
+
+#### CAPÍTULO ÚNICO · De la Coordinación con Autoridades Federales, Estatales y Municipales
 
 ###### Artículo 68.
 
@@ -984,7 +1021,9 @@ V. El apoyo permanente a fin de aplicar sanciones administrativas a infractores 
 
 VI. El suministro o intercambio de información obtenida con el uso de equipos y sistemas tecnológicos, así como los productos de inteligencia derivados de la misma con la Federación, Estados y Municipios del país o con prestatarios de servicios de seguridad privada, en términos de la Ley que regula el uso de tecnología para la Seguridad Pública del Distrito Federal.
 
-T R A N S I T O R I O S PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal para su debida aplicación y observancia, y en el Diario Oficial de la Federación para su mayor difusión.
+## TRANSITORIOS
+
+PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal para su debida aplicación y observancia, y en el Diario Oficial de la Federación para su mayor difusión.
 
 SEGUNDO.- La presente Ley entrará en vigor a los sesenta días después de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -1002,7 +1041,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los treinta días del
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67 fracción II, del Estatuto de Gobierno del Distrito Federal, y para su debida publicación y observancia, expido el presente Decreto Promulgatorio, en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los catorce días del mes de diciembre de dos mil cuatro.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, ANDRÉS MANUEL LÓPEZ OBRADOR.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, JOEL ORTEGA CUEVAS.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE SEGURIDAD PRIVADA PARA EL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 24 DE FEBRERO DE 2009.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE SEGURIDAD PRIVADA PARA EL DISTRITO FEDERAL. PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 24 DE FEBRERO DE 2009.**
 
 PRIMERO.- El presente decreto iniciará su vigencia a partir del día siguiente de su publicación, con excepción de las reformas a los artículos 10 y 24, relativas al Registro de Servicios de Seguridad Privada, que entrarán en vigor a los noventa días de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -1012,19 +1051,19 @@ TERCERO.- Se deroga toda disposición que se oponga al presente decreto.
 
 CUARTO.- Publíquese en la Gaceta Oficial del Distrito Federal y en el Diario Oficial de la Federación para mayor difusión.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DESEGURIDAD PRIVADA PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 26 DE JUNIO DE 2013.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DESEGURIDAD PRIVADA PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 26 DE JUNIO DE 2013.**
 
 Primero: Este decreto entrara en vigor al día siguiente de su publicación.
 
 Segundo: Publíquese en la Gaceta Oficial del Distrito Federal y para su mayor difusión en el Diario Oficial de la Federación.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE TRANSPORTE Y VIALIDAD DEL DISTRITO FEDERAL Y DE LA LEY DE SEGURIDAD PRIVADA PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 11 DE JULIO DE 2013.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE TRANSPORTE Y VIALIDAD DEL DISTRITO FEDERAL Y DE LA LEY DE SEGURIDAD PRIVADA PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 11 DE JULIO DE 2013.**
 
 PRIMERO. Publíquese en la Gaceta Oficial del Distrito Federal.
 
 SEGUNDO. El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal.
 
@@ -1034,7 +1073,7 @@ TERCERO.- Las reformas contenidas en el presente decreto no se aplicarán de man
 
 CUARTO.- Las referencias que se hagan del salario mínimo en las normas locales vigentes, incluso en aquellas pendientes de publicar o de entrar en vigor, se entenderán hechas a la Unidad de Cuenta de la Ciudad de México, a partir de la entrada en vigor del presente Decreto.
 
-TRANSITORIOS DEL DECRETO POR EL QUE REFORMAN, ADICIONAN Y DEROGAN, DIVERSOS ARTÍCULOS DEL CÓDIGO CIVIL PARA EL DISTRITO FEDERAL; CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DEL DISTRITO FEDERAL; CÓDIGO FISCAL DEL DISTRITO FEDERAL; CÓDIGO PENAL PARA EL DISTRITO FEDERAL; LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL; LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL; LEY DE ASISTENCIA Y PREVENCIÓN DE LA VIOLENCIA FAMILIAR; LEY DE CENTROS DE RECLUSIÓN PARA EL DISTRITO FEDERAL; LEY DE CULTURA CÍVICA DEL DISTRITO FEDERAL; LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL; LEY DE EXTINCIÓN DE DOMINIO PARA EL DISTRITO FEDERAL; LEY DE FISCALIZACIÓN SUPERIOR DE LA CIUDAD DE MÉXICO; LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA DEL TRIBUNAL SUPERIOR DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA EN LA PROCURACIÓN DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA PARA ADOLESCENTES PARA EL DISTRITO FEDERAL; LEY DE PARTICIPACIÓN CIUDADANA DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LAS VÍCTIMAS DEL DELITO DE SECUESTRO PARA EL DISTRITO FEDERAL; LEY DE PRESTACIÓN DE SERVICIOS INMOBILIARIOS DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN DE DATOS PERSONALES PARA EL DISTRITO FEDERAL; LEY DE SALUD DEL DISTRITO FEDERAL; LEY DE SALUD MENTAL DEL DISTRITO FEDERAL; LEY DE SEGURIDAD PRIVADA PARA EL DISTRITO FEDERAL; LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA ADMINISTRACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA PROCURACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL; LEY DEL INSTITUTO DE ESTUDIOS CIENTÍFICOS PARA LA PREVENCIÓN DEL DELITO EN EL DISTRITO FEDERAL; LEY DEL INSTITUTO DE VERIFICACIÓN ADMINISTRATIVA DEL DISTRITO FEDERAL; LEY DEL NOTARIADO PARA EL DISTRITO FEDERAL; LEY DE LA COMISIÓN DE DERECHOS HUMANOS DEL DISTRITO FEDERAL; LEY DE LA DEFENSORÍA PÚBLICA DEL DISTRITO FEDERAL; LEY DE LOS DERECHOS DE LAS PERSONAS ADULTAS MAYORES EN EL DISTRITO FEDERAL; LEY ORGÁNICA DEL TRIBUNAL SUPERIOR DE JUSTICIA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL; LEY PARA LA ATENCIÓN INTEGRAL DEL CONSUMO DE SUSTANCIAS PSICOACTIVAS DEL DISTRITO FEDERAL; LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DEL DISTRITO FEDERAL; LEY PARA LA PROMOCIÓN DE LA CONVIVENCIA LIBRE DE VIOLENCIA EN EL ENTORNO ESCOLAR DEL DISTRITO FEDERAL; LEY PARA LA PROTECCIÓN, ATENCIÓN Y ASISTENCIA A LAS VÍCTIMAS DE LOS DELITOS EN MATERIA DE TRATA DE PERSONAS DEL DISTRITO FEDERAL; LEY PARA PREVENIR LA VIOLENCIA EN LOS ESPECTÁCULOS DEPORTIVOS EN EL DISTRITO FEDERAL; LEY QUE ESTABLECE EL PROCEDIMIENTO DE REMOCIÓN DE LOS SERVIDORES PÚBLICOS QUE DESIGNA LA ASAMBLEA LEGISLATIVA DEL DISTRITO FEDERAL Y DE LOS TITULARES DE LOS ÓRGANOS POLÍTICO ADMINISTRATIVOS DEL DISTRITO FEDERAL; Y LEY REGISTRAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 18 DE DICIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE REFORMAN, ADICIONAN Y DEROGAN, DIVERSOS ARTÍCULOS DEL CÓDIGO CIVIL PARA EL DISTRITO FEDERAL; CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DEL DISTRITO FEDERAL; CÓDIGO FISCAL DEL DISTRITO FEDERAL; CÓDIGO PENAL PARA EL DISTRITO FEDERAL; LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL; LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL; LEY DE ASISTENCIA Y PREVENCIÓN DE LA VIOLENCIA FAMILIAR; LEY DE CENTROS DE RECLUSIÓN PARA EL DISTRITO FEDERAL; LEY DE CULTURA CÍVICA DEL DISTRITO FEDERAL; LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL; LEY DE EXTINCIÓN DE DOMINIO PARA EL DISTRITO FEDERAL; LEY DE FISCALIZACIÓN SUPERIOR DE LA CIUDAD DE MÉXICO; LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA DEL TRIBUNAL SUPERIOR DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA EN LA PROCURACIÓN DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA PARA ADOLESCENTES PARA EL DISTRITO FEDERAL; LEY DE PARTICIPACIÓN CIUDADANA DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LAS VÍCTIMAS DEL DELITO DE SECUESTRO PARA EL DISTRITO FEDERAL; LEY DE PRESTACIÓN DE SERVICIOS INMOBILIARIOS DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN DE DATOS PERSONALES PARA EL DISTRITO FEDERAL; LEY DE SALUD DEL DISTRITO FEDERAL; LEY DE SALUD MENTAL DEL DISTRITO FEDERAL; LEY DE SEGURIDAD PRIVADA PARA EL DISTRITO FEDERAL; LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA ADMINISTRACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA PROCURACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL; LEY DEL INSTITUTO DE ESTUDIOS CIENTÍFICOS PARA LA PREVENCIÓN DEL DELITO EN EL DISTRITO FEDERAL; LEY DEL INSTITUTO DE VERIFICACIÓN ADMINISTRATIVA DEL DISTRITO FEDERAL; LEY DEL NOTARIADO PARA EL DISTRITO FEDERAL; LEY DE LA COMISIÓN DE DERECHOS HUMANOS DEL DISTRITO FEDERAL; LEY DE LA DEFENSORÍA PÚBLICA DEL DISTRITO FEDERAL; LEY DE LOS DERECHOS DE LAS PERSONAS ADULTAS MAYORES EN EL DISTRITO FEDERAL; LEY ORGÁNICA DEL TRIBUNAL SUPERIOR DE JUSTICIA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL; LEY PARA LA ATENCIÓN INTEGRAL DEL CONSUMO DE SUSTANCIAS PSICOACTIVAS DEL DISTRITO FEDERAL; LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DEL DISTRITO FEDERAL; LEY PARA LA PROMOCIÓN DE LA CONVIVENCIA LIBRE DE VIOLENCIA EN EL ENTORNO ESCOLAR DEL DISTRITO FEDERAL; LEY PARA LA PROTECCIÓN, ATENCIÓN Y ASISTENCIA A LAS VÍCTIMAS DE LOS DELITOS EN MATERIA DE TRATA DE PERSONAS DEL DISTRITO FEDERAL; LEY PARA PREVENIR LA VIOLENCIA EN LOS ESPECTÁCULOS DEPORTIVOS EN EL DISTRITO FEDERAL; LEY QUE ESTABLECE EL PROCEDIMIENTO DE REMOCIÓN DE LOS SERVIDORES PÚBLICOS QUE DESIGNA LA ASAMBLEA LEGISLATIVA DEL DISTRITO FEDERAL Y DE LOS TITULARES DE LOS ÓRGANOS POLÍTICO ADMINISTRATIVOS DEL DISTRITO FEDERAL; Y LEY REGISTRAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 18 DE DICIEMBRE DE 2014.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal.
 

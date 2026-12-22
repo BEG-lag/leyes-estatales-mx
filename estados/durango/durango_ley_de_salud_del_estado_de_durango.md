@@ -3,13 +3,14 @@ title: Ley de Salud del Estado de Durango
 slug: durango_ley_de_salud_del_estado_de_durango
 kind: ley
 jurisdiction: Durango
-last_reform: '2026-06-07'
+last_reform: '2026-11-15'
 articles: 384
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20SALUD.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-07'
 ---
 
 # Ley de Salud del Estado de Durango
@@ -3820,13 +3821,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DECRETO No. 084 DE LA LXII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 3 DE FECHA 11 DE JULIO DE 2002.
 
-\--------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 146 DE LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 52 BIS, DE FECHA 29 DE JUNIO DE 2008.
 
 SE REFORMAN LOS ARTÍCULOS 3; SE ADICIONA UNA FRACCIÓN V AL ARTÍCULO 5; SE ADICIONA EL ARTÍCULO 17 BIS ; SE ADICIONA UN ARTÍCULO 17 BIS-1; SE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO 34; SE REFORMA EL ARTÍCULO 67; SE REFORMAN LOS ARTÍCULOS 180 Y 181; SE REFORMA EL ARTÍCULO 182; SE REFORMA EL ARTÍCULO 184; SE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO 185; SE REFORMA EL ARTÍCULO 186; SE REFORMAN LOS ARTÍCULOS 193 Y 195; SE REFORMA EL ARTÍCULO 197; SE REFORMAN LOS ARTÍCULOS 205 EN SU PRIMER PÁRRAFO Y 206; SE REFORMAN LOS ARTÍCULOS 230 PRIMER PÁRRAFO, 231 Y 233 PRIMERA PARTE DEL SEGUNDO PÁRRAFO; SE REFORMA EL ARTÍCULO 241; PRIMER PÁRRAFO DEL ARTÍCULO 242 Y 246; SE REFORMAN LOS ARTÍCULOS 252, 255, 256, 259 PRIMER PÁRRAFO Y 260 EN SU FRACCIÓN III; SE REFORMAN LOS ARTÍCULOS 264, 271 PRIMER PÁRRAFO, 272, 274 PRIMER PÁRRAFO Y 275 PRIMER PÁRRAFO; SE REFORMA EL ARTÍCULO 277; SE REFORMAN LOS ARTÍCULOS 294, 296, 297 Y 299; SE REFORMA EL ARTÍCULO 303.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
 
@@ -3834,13 +3833,11 @@ ARTÍCULO SEGUNDO.- El Decreto por el que se crea la Comisión para la Protecci�
 
 ARTÍCULO TERCERO.- Además de las disposiciones previstas en ésta Ley, la organización y distribución de competencias y atribuciones de la Comisión para la Protección contra Riesgos Sanitarios del Estado de Durango, se establecerán en el Reglamento que, para tal efecto expida el Gobernador Constitucional del Estado de Durango.
 
-\--------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 308 DE LA LXIV LEGISLATURA, PUBLICADA EN EL PERIÓDICO OFICIAL No. 28, DE FECHA 4 DE OCTUBRE DE 2009.
 
 SE REFORMA Y ADICIONA EL ARTÍCULO 81.
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
 
@@ -3851,8 +3848,6 @@ El Ciudadano Gobernador Constitucional del Estado, dispondrá se publique, circu
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (12) doce días del mes de agosto del año (2009) dos mil nueve.
 
 DIP. JORGE HERRERA DELGADO, PRESIDENTE.- DIP. ADÁN SORIA RAMÍREZ, SECRETARIO.- DIP. FERNANDO ULISES ADAME DE LEÓN, SECRETARIO.- RÚBRICAS.
-
-\-------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO No. 074 DE LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO No. 17 DE FECHA 27 DE FEBRERO DE 2011.
 
@@ -3870,13 +3865,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. ADRIÁN VALLES MARTÍNEZ.-PRESIDENTE, DIP. JORGE ALEJANDRO SALUM DEL .PALACIO.-SECRETARIO, DIP. PEDRO SILERIO GARCÍA.-SECRETARIO. RÚBRICAS.
 
-\--------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 088 DE LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 27 DE FECHA 3 DE ABRIL DE 2011.
 
 ARTÍCULO ÚNICO.- Se reforman y adicionan los artículos: 9, del Título Segundo, Capítulo Único; 34, del Título Tercero, Capítulo II; y 127, del Título Octavo, Capítulo III de la Ley de Salud del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
 
@@ -3885,8 +3878,6 @@ El Ciudadano Gobernador Constitucional del Estado, sancionará, promulgará y di
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (30) treinta días del mes de marzo del año (2011) dos mil once.
 
 DIP. GINA GERARDINA CAMPUZANO GONZÁLEZ.- PRESIDENTA, DIP. ELIA MARÍA MORELOS FAVELA.- SECRETARIA, DIP. KARLA ALEJANDRA ZAMORA GARCÍA.-SECRETARIA. RUBRICAS.
-
-\-------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO No. 094 DE LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 38, DE FECHA 12 DE MAYO DE 2011.
 
@@ -3904,8 +3895,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. RODOLFO BENITO GUERRERO GARCÍA.-PRESIDENTE, DIP. JOSÉ ANTONIO OCHOA RODRÍGUEZ.-SECRETARIO, DIP. CARLOS AGUILERA ANDRADE.-SECRETARIO. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 283 DE LA LXV LEGISLATURA, PUBLICADA EN EL PERIÓDICO OFICIAL No. 291, DE FECHA 5 DE JULIO DE 2012.
 
 ARTÍCULO ÚNICO.- Se adicionan, una fracción V, debiendo recorrerse las subsiguientes, al artículo 3 y un artículo 69 bis, a la Ley de Salud del Estado de Durango.
@@ -3920,13 +3909,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. EMILIANO HERNÁNDEZ CAMARGO.-PRESIDENTE, DIP. JOSÉ ANTONIO OCHOA RODRÍGUEZ.-SECRETARIO, DIP. MARCIAL SAÚL GARCÍA ABRAHAM.-SECRETARIO, RÚBRICAS.
 
-\--------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 310 DE LA LXV LEGISLATURA, PUBLICADA EN EL PERIÓDICO OFICIAL No. 18, DE FECHA 30 DE AGOSTO DE 2012.
 
 ARTÍCULO PRIMERO.-Se reforma y adiciona el artículo 164 de la Ley de Salud del Estado de Durango.
 
-A R T I C U L O S T R A N S I T O R I O S
+**ARTICULOS TRANSITORIOS**
 
 ARTICULO PRIMERO.-Publíquese el presente decreto en el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
 
@@ -3939,8 +3926,6 @@ El Ciudadano Gobernador Constitucional del Estado sancionará, promulgará y dis
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (24) veinticuatro días del mes de agosto del año (2012) dos mil doce.
 
 DIP. ADRIÁN VALLES MARTÍNEZ.-PRESIDENTE, DIP. JORGE ALEJANDRO SALUM DEL PALACIO.-SECRETARIO, DIP. MIGUEL ÁNGEL OLVERA ESCALERA.-SECRETARIO. RÚBRICAS.
-
-\------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO No. 360 DE LA LXV LEGISLATURA, PUBLICADA EN EL PERIÓDICO OFICIAL No. 46 BIS, DE FECHA 6 DE DICIEMBRE DE 2012.
 
@@ -3957,8 +3942,6 @@ El Ciudadano Gobernador Constitucional del Estado sancionará, promulgará y dis
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (31) treinta y un días del mes de octubre del año (2012) dos mil doce.
 
 DIP. JUDITH IRENE MURGUÍA CORRAL.- PRESENTE, DIP. GINA GERARDINA CAMPUZANO GONZÁLEZ.- SECRETARIA, DIP. JOSÉ FRANCISCO ACOSTA LLANES.-SECRETARIO.
-
-\--------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO No. 440 DE LA LXVI LEGISLATURA, PUBLICADA EN EL PERIÓDICO OFICIAL No. 51 BIS DE FECHA 23 DE DICIEMBRE DE 2012.
 
@@ -3980,13 +3963,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. DAGOBERTO LIMONES LÓPEZ, PRESIDENTE: DIP. JOSÉ ANTONIO OCHOA RODRÍGUEZ SECRETARIO; DIP. ELIA MARÍA MORELOS FAVELA, SECRETARIA. RÚBRICAS.
 
-\--------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 114 DE LA LXVI LEGISLATURA, PUBLICADA EN EL PERIÓDICO OFICIAL No. 14 DE FECHA 16 DE FEBRERO DE 2014.
 
 ARTÍCULO ÚNICO.- Se reforma el artículo 81 de la Ley de Salud del Estado de Durango, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -3998,13 +3979,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. JUAN CUITLÁHUAC AVALOS MÉNDEZ, PRESIDENTE; DIP. ISRAEL SOTO PEÑA, SECRETARIO; DIP. JOSÉ ÁNGEL BELTRÁN FÉLIX, SECRETARIO. RÚBRICAS.
 
-\------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 190 DE LA LXVI LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 92 DE FECHA 16 DE NOVIEMBRE DE 2014.
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 1, 2 fracción II, 4, 9 fracción VIII, 10 fracción V, 34 apartado A, fracción IX, 43 fracción IV, 46 y 47 y se adicionan la fracción VIII al artículo 2, la fracción IX al artículo 9, la fracción XVI al artículo 10, recorriéndose la subsecuente, la fracción III al artículo 46, recorriéndose la subsecuente y la fracción VII al artículo 89; todos de la Ley de Salud del Estado de Durango para quedar de la siguiente manera:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -4016,13 +3995,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. PABLO CESAR AGUILAR PALACIO, PRESIDENTE; DIP. RICARDO DEL RIVERO MARTÍNEZ, SECRETARIO; DIP. BEATRIZ BARRAGÁN GONZÁLEZ, SECRETARIA. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 403 DE LA LXVI LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 72, DE FECHA 6 DE SEPTIEMBRE DE 2015.
 
 ARTÍCULO ÚNICO.- Se reforman las fracciones IX y X, y se adicionan las fracciones XI y XII al artículo 9 de la Ley de Salud del Estado de Durango, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -4033,8 +4010,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (18) dieciocho días del mes de Agosto del año (2015) dos mil quince
 
 DIP. LUIS IVÁN GURROLA VEGA, PRESIDENTE; DIP. AGUSTÍN BERNARDO BONILLA SAUCEDO, SECRETARIO; DIP. ARTURO KAMPFNER DÍAZ, SECRETARIO.
-
-\---------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO No. 046 DE LA LXVII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 103, DE FECHA 25 DE DICIEMBRE DE 2016.
 
@@ -4051,8 +4026,6 @@ El ciudadano Gobernador del Estado de Durango, sancionará, promulgará y dispon
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (07) siete días del mes de diciembre del año (2016) dos mil dieciséis.
 
 DIP. JORGE ALEJANDRO SALUM DEL PALACIO, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. SILVIA PATRICIA JIMÉNEZ DELGADO, SECRETARIA.
-
-\---------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 105, LXVI LEGISLATURA, PERIODICO OFICIAL No. 23 DE FECHA 19 DE MARZO DE 2017.
 
@@ -4074,8 +4047,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. JORGE ALEJANDRO SALUM DEL PALACIO, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. SILVIA PATRICIA JIMÉNEZ DELGADO, SECRETARIA. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 124, LXVII LEGISLATURA, PERIODICO OFICIAL No. 26 DE FECHA 30 DE MARZO DE 2017.
 
 ARTÍCULO ÚNICO: Se reforman la fracción X del artículo 9, la fracción XVI del artículo 10, la fracción X del apartado A del artículo 34, el artículo 47 y las fracciones I, II y VII del artículo 127, todos de la Ley de Salud del Estado de Durango para quedar como sigue:
@@ -4092,8 +4063,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GINA GERARDINA CAMPUZANO GONZÁLEZ, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. MAR GRECIA OLIVA GUERRERO, SECRETARIA. RÚBRICAS.
 
-\-------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 125, LXVI LEGISLATURA, PERIODICO OFICIAL No. 26 DE FECHA 30 DE MARZO DE 2017.
 
 ARTÍCULO ÚNICO: Se reforma la fracción XI del artículo 9; y se adicionan las fracciones I Bis, II Bis, II Bis 1, II Bis 2 y II Bis 3 al Apartado A del artículo 34; así como la fracción II Bis al artículo 48, todos de la Ley de Salud del Estado de Durango para quedar como sigue:
@@ -4109,8 +4078,6 @@ El Ciudadano Gobernador del Estado de Durango, sancionará, promulgará y dispon
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo. a los (15) quince días del mes de marzo de (2017) dos mil diecisiete.
 
 DIP. GINA GERARDINA CAMPUZANO GONZÁLEZ, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. MAR GRECIA OLIVA GUERRERO, SECRETARIA. RÚBRICAS.
-
-\-------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 126, LXVI LEGISLATURA, PERIODICO OFICIAL No. 26 DE FECHA 30 DE MARZO DE 2017.
 
@@ -4130,8 +4097,6 @@ El ciudadano Gobernador del Estado de Durango, sancionará, promulgará y dispon
 
 DIP. GINA GERARDINA CAMPUZANO GONZÁLEZ, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. MAR GRECIA OLIVA GUERRERO, SECRETARIA. RÚBRICAS.
 
-\--------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 127, LXVI LEGISLATURA, PERIODICO OFICIAL No. 26 DE FECHA 30 DE MARZO DE 2017.
 
 ARTÍCULO ÚNICO: Se reforma la fracción II del artículo 84, y se adiciona una fracción V al artículo 81, recorriéndose consecutivamente la anterior, así como la subsiguiente, para pasar a ser VI y VII, respectivamente; y se adiciona una fracción III al artículo 84, recorriéndose consecutivamente la anterior, para pasar a ser la fracción IV; ambos artículos de la Ley de Salud del Estado de Durango, para quedar como sigue:
@@ -4148,8 +4113,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GINA GERARDINA CAMPUZANO GONZÁLEZ, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. MAR GRECIA OLIVA GUERRERO, SECRETARIA. RÚBRICAS.
 
-\--------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 156, LXVI LEGISLATURA, PERIODICO OFICIAL No. 51 DE FECHA 25 DE JUNIO DE 2017.
 
 ARTÍCULO ÚNICO: Se reforma la fracción XII del artículo 265; se adiciona la fracción XIII del artículo 265, recorriéndose consecutivamente la anterior, para pasar a ser la XIV; y se adicionan los artículos 276 BIS y 286 BIS todos de la Ley de Salud del Estado de Durango para quedar como sigue:
@@ -4163,8 +4126,6 @@ ARTÍCULO SEGUNDO. Se derogan todas las disposiciones que se opongan al presente
 El ciudadano Gobernador del Estado de Durango, sancionará, promulgará y dispondrá se publique circule y observe.
 
 DIP. GINA GERARDINA CAMPUZANO GONZÁLEZ, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. MAR GRECIA OLIVA GUERRERO, SECRETARIA. RÚBRICAS.
-
-\--------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 281, LXVII LEGISLATURA, PERIODICO OFICIAL No. 96 DE FECHA 30 DE NOVIEMBRE DE 2017.
 
@@ -4181,8 +4142,6 @@ El ciudadano Gobernador del Estado de Durango, sancionará, promulgará y dispon
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo. a los (07) siete días del mes de noviembre de (2017) dos mil diecisiete.
 
 DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE; DIP. rosa maría triana martínez, SECRETARIa; DIP. elia estrada macias, SECRETARIA. RÚBRICAS.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 320, LXVII LEGISLATURA, PERIODICO OFICIAL No. 103 BIS DE FECHA 24 DE DICIEMBRE DE 2017.
 
@@ -4202,8 +4161,6 @@ El Ciudadano Gobernador del Estado de Durango, sancionará, promulgará y dispon
 
 DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE; DIP. ROSA MARÍA TRIANA MARTÍNEZ, SECRETARIA; DIP. ROSA ISELA DE LA ROCHA NEVÁREZ, SECRETARIA. RÚBRICAS.
 
-\--------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 321, LXVII LEGISLATURA, PERIODICO OFICIAL No 103 BIS DE FECHA 24 DE DICIEMBRE DE 2017.
 
 ARTÍCULO ÚNICO: Se reforman la fracción IV del apartado B del artículo 18, y la fracción XII del artículo 43; y se adicionan la fracción XIII del artículo 43, recorriéndose la anterior de manera sucesiva, así como el Capítulo X al Título Cuarto, denominado “De la Atención Integral del Cáncer de Mama y Cáncer Cervicouterino” que comprende los artículos 96 Bis, 96 Bis 1, 96 Bis 2, 96 Bis 3, 96 Bis 4, 96 Bis 5 y 96 Bis 6; todos de la de la Ley de Salud del Estado de Durango, para quedar de la siguiente manera:
@@ -4220,13 +4177,11 @@ Dado en el Salón de sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE; DIP. ROSA MARÍA TRIANA MARTÍNEZ, SECRETARIA; DIP. ROSA ISELA DE LA ROCHA NEVÁREZ, SECRETARIA. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 391, LXVII LEGISLATURA, PERIODICO OFICIAL No. 50 DE FECHA 24 DE JUNIO DE 2018.
 
 ARTÍCULO ÚNICO.- Se reforma la fracción II del artículo 160, de la Ley de Salud del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- Este Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
@@ -4238,13 +4193,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. ROSA MARÍA TRIANA MARTÍNEZ, PRESIDENTA; DIP. OMAR MATA VALADEZ, SECRETARIO; DIP. marisol peña rodríguez, SECRETARIA. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 07, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 98 DE FECHA 9 DE DICIEMBRE DE 2018.
 
 ARTÍCULO ÚNICO.- Se reforman las fracciones LIX y LXI del artículo 3, para pasar a ser esta última la fracción LX; las fracciones VIII y XIII del artículo 9, la fracción III del artículo 43, así como la fracción III del artículo 123; y se adicionan la fracción LXI del artículo 3, y la fracción XIV del artículo 9, todas de la Ley de Salud del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -4255,8 +4208,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (30) treinta días del mes de octubre del año (2018) dos mil dieciocho.
 
 DIP. JOSÉ ANTONIO OCHOA RODRÍGUEZ, PRESIDENTE; DIP. GABRIELA HERNÁNDEZ LÓPEZ, SECRETARIA; DIP. ELIA DEL CARMEN TOVAR VALERO, SECRETARIA. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 296, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 26 DE FECHA 29 DE MARZO DE 2020.
 
@@ -4274,8 +4225,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MA. ELENA GONZÁLEZ RIVERA, PRESIDENTA; DIP. ALEJANDRO JURADO FLORES, SECRETARIO; DIP. MARIO ALFONSO DELGADO MENDOZA, SECRETARIO. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 297, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 36 DE FECHA 3 DE MAYO DE 2020.
 
 ARTÍCULO ÚNICO. Se reforman las fracciones II y IV del artículo 2; se adiciona la fracción XVII del artículo 9; se reforma el artículo 47; se reforman las fracciones I, II, III y se adiciona la fracción IV del artículo 93 y se recorre la anterior de forma subsecuente, pasando a ser la fracción V; y se adiciona la fracción III al artículo 94, todos de la Ley de Salud del Estado de Durango.
@@ -4291,8 +4240,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado en Victoria de Durango, Dgo., a los (13) trece días del mes de abril del año (2020) dos mil veinte.
 
 DIP. MA. ELENA GONZÁLEZ RIVERA, PRESIDENTA; DIP. ALEJANDRO JURADO FLORES, SECRETARIO; DIP. MARIO ALFONSO DELGADO MENDOZA, SECRETARIO. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 328, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 51 DE FECHA 25 DE JUNIO DE 2020.
 
@@ -4310,8 +4257,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MARIA ELENA GONZÁLEZ RIVERA, PRESIDENTA; DIP. NANCI CAROLINA VASQUEZ LUNA, SECRETARIA; DIP. MARIO ALFONSO DELGADO MENDOZA, SECRETARIO. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 329, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 51 DE FECHA 25 DE JUNIO DE 2020.
 
 ARTÍCULO ÚNICO. Se adiciona la fracción VI del artículo 18, recorriéndose de manera subsecuente la anterior, para pasar a ser la fracción VII de dicho artículo, y se reforma el artículo 47 de la Ley de Salud del Estado de Durango.
@@ -4327,8 +4272,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (29) veintinueve días del mes de mayo del año (2020) dos mil veinte.
 
 DIP. MARIA ELENA GONZÁLEZ RIVERA, PRESIDENTA; DIP. NANCI CAROLINA VASQUEZ LUNA, SECRETARIA; DIP. MARIO ALFONSO DELGADO MENDOZA, SECRETARIO. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 423, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 99 DE FECHA JUEVES 10 DE DICIEMBRE DE 2020.
 
@@ -4346,8 +4289,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. RIGOBETO QUIÑONEZ SAMANIEGO, PRESIDENTE; DIP. CLAUDIA JULIETA DOMINGUEZ ESPINOZA, SECRETARIA; DIP. JOSE LUIS ROCHA MEDINA, SECRETARIO. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 424, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 99 DE FECHA JUEVES 10 DE DICIEMBRE DE 2020.
 
 ARTÍCULO ÚNICO: Se adiciona la fracción XVIII al artículo 10, recorriéndose la anterior de forma subsecuente para pasar a ser la XIX; se reforma la fracción VII del artículo 89; ambos artículos de la Ley de Salud del Estado de Durango.
@@ -4363,8 +4304,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (24) veinticuatro días del mes de noviembre del año (2020), dos mil veinte.
 
 DIP. RIGOBERTO QUIÑONEZ SAMANIEGO, PRESIDENTE; DIP. CLAUDIA JULIETA DOMINGUEZ ESPINOZA, SECRETARIA; DIP. JOSE LUIS ROCHA MEDINA, SECRETARIO. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 425, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 99 DE FECHA JUEVES 10 DE DICIEMBRE DE 2020.
 
@@ -4382,8 +4321,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. RIGOBETO QUIÑONEZ SAMANIEGO, PRESIDENTE; DIP. CLAUDIA JULIETA DOMINGUEZ ESPINOZA, SECRETARIA; DIP. JOSE LUIS ROCHA MEDINA, SECRETARIO. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 558, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 48 BIS DE FECHA 17 DE JUNIO DE 2021.
 
 ARTÍCULO ÚNICO. Se adiciona la fracción XIX del artículo 9 de la Ley de Salud del Estado de Durango.
@@ -4399,8 +4336,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (13) trece días del mes de mayo del año (2021) dos mil veintiuno.
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTE; DIP. MARIA ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. RAMÓN ROMÁN VÁZQUEZ, SECRETARIO. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 582, LXVIII LEGISLATURA, PERIODICO OFICIAL 53 DE FECHA 4 DE JULIO DE 2021.
 
@@ -4418,8 +4353,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTA; DIP. MARÍA ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. CINTHYA LETICIA MARTELL NEVÁREZ, SECRETARIA. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 339, LXIX LEGISLATURA, PERIODICO OFICIAL 26 DE FECHA 30 DE MARZO DE 2023.
 
 ARTÍCULO ÚNICO: Se reforma la fracción XIV; y se adiciona la fracción XV y la XV vigente se recorre para pasar a ser la fracción XVI del artículo 14 BIS 4, y se adiciona el artículo 293 BIS, de la Ley de Salud del Estado de Durango.
@@ -4435,8 +4368,6 @@ El ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (15.) quince días del mes de marzo del año (2023) dos mil veintitres.
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 340, LXIX LEGISLATURA, PERIODICO OFICIAL 26 DE FECHA 30 DE MARZO DE 2023.
 
@@ -4454,13 +4385,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\----------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 341, LXIX LEGISLATURA, PERIODICO OFICIAL 26 DE FECHA 30 DE MARZO DE 2023.
 
 ARTÍCULO ÚNICO. - Se adicionan un segundo párrafo al artículo 170 y un segundo y tercer párrafo al artículo 171 de la Ley de Salud del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -4471,8 +4400,6 @@ El ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (15.) quince días del mes de marzo del año (2023) dos mil veintitres.
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 586, LXIX LEGISLATURA, PERIODICO OFICIAL 50 DE FECHA 23 DE JUNIO DE 2024.
 
@@ -4490,8 +4417,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. RICARDO FIDEL PACHECO RODRÍGUEZ PRESIDENTE. DIP. MARISOL CARRILLO QUIROGA SECRETARIA. DIP. FRANCISCO LONDRES BOTELLO CASTRO SECRETARIO.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 587, LXIX LEGISLATURA, PERIODICO OFICIAL 50 BIS DE FECHA 23 DE JUNIO DE 2024.
 
 ARTÍCULO ÚNICO: Se reforman las fracciones VII y VIII del artículo 2, y el artículo 8; y se adicionan la fracción IX al artículo 2, la fracción LXIII al artículo 3, y la fracción XXI recorriéndose la anterior de manera subsecuentes pasando a ser la XXII del artículo 10, de la Ley de Salud del Estado de Durango.
@@ -4507,8 +4432,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (31) treinta y un días del mes de mayo del año (2024) dos mil veinticuatro.
 
 DIP. RICARDO FIDEL PACHECO RODRÍGUEZ PRESIDENTE. DIP. MARISOL CARRILLO QUIROGA SECRETARIA. DIP. FRANCISCO LONDRES BOTELLO CASTRO SECRETARIO.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 168, LXX LEGISLATURA, PERIODICO OFICIAL 39 DE FECHA 15 DE MAYO DE 2025.
 
@@ -4526,8 +4449,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MARÍA DEL ROCÍO REBOLLO MENDOZA, PRESIDENTA. DIP. OCTAVIO ULISES ADAME DE LA FUENTE, SECRETARIO. DIP. GABRIELA VÁZQUEZ CHACÓN, SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 356, LXX LEGISLATURA, PERIODICO OFICIAL 103 BIS DE FECHA 25 DE DICIEMBRE DE 2025.
 
 ARTÍCULO ÚNICO. Se adiciona el artículo 302 Bis a la Ley de Salud del Estado de Durango.
@@ -4543,8 +4464,6 @@ El Ciudadano Gobernador del Estado sancionará, promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (09) nueve días del mes de diciembre del año (2025) dos mil veinticinco.
 
 DIP. GABRIELA VÁZQUEZ CHACÓN, PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 357, LXX LEGISLATURA, PERIODICO OFICIAL 103 BIS DE FECHA 25 DE DICIEMBRE DE 2025.
 
@@ -4562,8 +4481,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GABRIELA VÁZQUEZ CHACÓN, PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 358, LXX LEGISLATURA, PERIODICO OFICIAL 103 BIS DE FECHA 25 DE DICIEMBRE DE 2025.
 
 ARTÍCULO ÚNICO. Se reforma la fracción IV del artículo 18 y la fracción XIII del artículo 43 de la Ley de Salud del Estado de Durango.
@@ -4580,11 +4497,9 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GABRIELA VÁZQUEZ CHACÓN, PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 359, LXX LEGISLATURA, PERIODICO OFICIAL 103 BIS DE FECHA 25 DE DICIEMBRE DE 2025.
 
-ARTÍCULO ÚNICO. Se reforman las fracciones VIII y IX del artículo 2; las fracciones XXI y XXII del artículo 10, el artículo 168; el artículo 286; y la fracción VI del artículo 289, todos de la Ley de Salud del Estado de Durango; y se adicionan la fracción X al artículo 2; la fracción XXIII al artículo 10; el Capítulo IV “De las cirugías estéticas en niñas, niños y adolescentes” al Título Décimo Segundo, con los artículos 177 quinquies y 177 sexties; así como el Capítulo II Bis “De la responsabilidad médica por cirugías estéticas en niñas, niños y adolescentes” al Título Décimo Octavo, con el artículo 291 Bis, de la propia Ley.
+ARTÍCULO ÚNICO. Se reforman las fracciones VIII y IX del artículo 2; las fracciones XXI y XXII del artículo 10, el artículo 168; el artículo 286; y la fracción VI del artículo 289, todos de la Ley de Salud del Estado de Durango; y se adicionan la fracción X al artículo 2; la fracción XXIII al artículo 10; el Capítulo IV “De las cirugías estéticas en niñas, niños y adolescentes” al Título Décimo Segundo, con los artículos 177 quinquies y 177 sexties; así como el Capítulo II Bis “De la responsabilidad médica por cirugías estéticas en niñas, niños y adolescentes” al Título Décimo Octavo, con el artículo 291 Bis, de la propia Ley.
 
 **ARTÍCULOS TRANSITORIOS**
 
@@ -4601,8 +4516,6 @@ El Ciudadano Gobernador del Estado sancionará, promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (09) nueve días del mes de diciembre del año (2025) dos mil veinticinco.
 
 DIP. GABRIELA VÁZQUEZ CHACÓN, PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 360, LXX LEGISLATURA, PERIODICO OFICIAL 103 BIS DE FECHA 25 DE DICIEMBRE DE 2025.
 
@@ -4621,8 +4534,6 @@ El Ciudadano Gobernador del Estado sancionará, promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (09) nueve días del mes de diciembre del año (2025) dos mil veinticinco.
 
 DIP. GABRIELA VÁZQUEZ CHACÓN, PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 406, LXX LEGISLATURA, PERIODICO OFICIAL 46 BIS DE FECHA 07 DE JUNIO DE 2026.
 
@@ -4644,13 +4555,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GABRIELA VÁZQUEZ CHACÓN, PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 407, LXX LEGISLATURA, PERIODICO OFICIAL 46 BIS DE FECHA 07 DE JUNIO DE 2026.
 
 ARTÍCULO ÚNICO. Se adiciona el artículo 47 Bis y una fracción XIII al artículo 142, recorriéndose en su orden la actual fracción XIII, y se reforma la fracción XII del artículo 142, ambos de la Ley de Salud del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -4666,13 +4575,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GABRIELA VÁZQUEZ CHACÓN, PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 408, LXX LEGISLATURA, PERIODICO OFICIAL 46 BIS DE FECHA 07 DE JUNIO DE 2026.
 
 ARTÍCULO ÚNICO. Se adiciona un segundo párrafo a la fracción V del artículo 2; se adicionan un cuarto y quinto párrafos al artículo 62; y se adicionan los artículos 64 Bis y 73 Bis, todos de la Ley de Salud del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -4688,8 +4595,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GABRIELA VÁZQUEZ CHACÓN, PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 519, LXX LEGISLATURA, PERIODICO OFICIAL 92 DE FECHA 15 DE NOVIEMBRE DE 2026.
 
 ARTÍCULO ÚNICO. Se reforman las fracciones III y VI del artículo 96 BIS 1; se reforma el segundo párrafo del artículo 96 BIS 3; y, se adiciona una fracción VII y un último párrafo al artículo 96 BIS 1, un segundo párrafo al artículo 96 BIS 2, un segundo, cuarto y quinto párrafo al artículo 96 BIS 6 y el segundo párrafo se recorre para ser el tercero; todos de la Ley de Salud del Estado de Durango.
@@ -4703,8 +4608,6 @@ SEGUNDO. Dentro de los ciento ochenta días naturales siguientes a la entrada en
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (28) veintiocho días del mes de octubre del año (2026) dos mil veintiséis.
 
 DIP. OTNIEL GARCÍA NAVARRO, PRESIDENTE. DIP. JULIÁN CÉSAR RIVAS B. NEVÁREZ, SECRETARIO. DIP. IVÁN SOTO MENDÍA, SECRETARIO.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 520, LXX LEGISLATURA, PERIODICO OFICIAL 92 DE FECHA 15 DE NOVIEMBRE DE 2026.
 

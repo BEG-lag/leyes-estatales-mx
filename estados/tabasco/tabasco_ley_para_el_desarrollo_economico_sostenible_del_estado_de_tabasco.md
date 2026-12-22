@@ -8,8 +8,9 @@ articles: 45
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2023/01/Ley-para-el-Desarrollo-Economico-Sostenible-del-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2019-11-12'
 ---
 
 # Ley para el Desarrollo Económico Sostenible del Estado de Tabasco
@@ -630,7 +631,7 @@ Refrendo anual de la licencia de funcionamiento a que se refiere el artículo
 
 sub-inciso (o), de la Ley de 2023.
 
-Hacienda del Estado de Tabasco, para el ejercicio
+Hacienda del Estado de Tabasco, para el ejercicio 2023.
 
 A partir del 1 de febrero de 2023, a los licenciatarios que no efectúen el pago del refrendo antes señalado, se les aplicará lo establecido en la Ley que Regula la Venta, Distribución y Consumo de Bebidas Alcohólicas en el Estado de Tabasco y su Reglamento, sin perjuicio de los recargos, actualizaciones, gastos de ejecución y honorarios que en su caso se generen, de conformidad con el Código Fiscal del Estado de Tabasco.
 

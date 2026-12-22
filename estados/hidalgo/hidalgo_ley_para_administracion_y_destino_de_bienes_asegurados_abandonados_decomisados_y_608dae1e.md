@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-12-21'
 ---
 
 # Ley para Administración y Destino de Bienes Asegurados, Abandonados, Decomisados y Extinción de Dominio del Estado de Hidalgo
@@ -32,7 +33,7 @@ IV. Los que estando sujetos a uno de los procedimientos establecidos en la legis
 
 V. Los que pasen al Fisco Estatal;
 
-VI. Los títulos, valores, activos y demás derechos que sean susceptibles de enajenación, cuando así́ se disponga por las autoridades competentes;
+VI. Los títulos, valores, activos y demás derechos que sean susceptibles de enajenación, cuando así se disponga por las autoridades competentes;
 
 VII. Los bienes desincorporados del régimen de dominio público del Estado y los que constituyan el patrimonio de las entidades paraestatales;
 
@@ -108,7 +109,7 @@ Tratándose de inmuebles cuya administración competa a la Secretaría de Contra
 
 XI. Estado: Estado Libre y Soberano de Hidalgo;
 
-XII. Fondo de Administración: Cuenta en la que el Instituto depositará el remanente de los recursos derivados de los procedimientos de venta de los Bienes asegurados, abandonados, decomisados y extintos, junto con los frutos que generen los mismos, para solventar los costos de administración, mantenimiento, conservación, enajenación y destino de los Bienes, incluidos los gastos de las personas que funjan como depositarios, liquidadores, interventores, peritos, corredores, notarios y demás análogos, así como las previsiones que resultan necesarias para cubrir las obligaciones directas, solidarias o contingentes respecto de los Bienes, activos o Empresas a los que se refiere la presente Ley;
+XII. Fondo de Administración: Cuenta en la que el Instituto depositará el remanente de los recursos derivados de los procedimientos de venta de los Bienes asegurados, abandonados, decomisados y extintos, junto con los frutos que generen los mismos, para solventar los costos de administración, mantenimiento, conservación, enajenación y destino de los Bienes, incluidos los gastos de las personas que funjan como depositarios, liquidadores, interventores, peritos, corredores, notarios y demás análogos, así como las previsiones que resultan necesarias para cubrir las obligaciones directas, solidarias o contingentes respecto de los Bienes, activos o Empresas a los que se refiere la presente Ley;
 
 XIII. Fondo de Reserva: Cuenta a la que el Instituto transferirá el producto de la venta de los Bienes que, mediante sentencia definitiva, causaron extinción de dominio, los que causaron abandono o sobre los cuales se haya decretado su decomiso, cuyo monto no podrá ser menor al diez por ciento del producto de la venta. En el caso de los recursos obtenidos de la venta de Bienes en proceso de extinción de dominio o asegurados en un procedimiento penal, la reserva de los recursos no será menor al treinta por ciento del producto de las ventas;
 
@@ -132,7 +133,7 @@ XXII. Venta Anticipada: La enajenación de Bienes previo a la emisión de la sen
 
 ###### Artículo 8.
 
-A falta de disposición expresa, se aplicará supletoriamente:
+A falta de disposición expresa, se aplicará supletoriamente:
 
 I. El Código Nacional de Procedimientos Penales;
 
@@ -146,7 +147,7 @@ IV. La Ley Nacional de Extinción de Dominio.
 
 Para la Transferencia de los Bienes, activos o Empresas al Instituto, las Entidades Transferentes deberán:
 
-I. Entregar acta que incluya inventario con la descripción y el estado en que se encuentren los Bienes, activos o Empresas, señalando si se trata de Bienes propiedad o al cuidado de la Entidad Transferente, agregando original o copia certificada del documento en el que conste el título de propiedad o del que acredite la legítima posesión y la posibilidad de disponer de los Bienes. La Junta de Gobierno determinará los documentos adicionales que permitan realizar una Transferencia ordenada y transparente de los Bienes;
+I. Entregar acta que incluya inventario con la descripción y el estado en que se encuentren los Bienes, activos o Empresas, señalando si se trata de Bienes propiedad o al cuidado de la Entidad Transferente, agregando original o copia certificada del documento en el que conste el título de propiedad o del que acredite la legítima posesión y la posibilidad de disponer de los Bienes. La Junta de Gobierno determinará los documentos adicionales que permitan realizar una Transferencia ordenada y transparente de los Bienes;
 
 II. Identificar los bienes con sellos, marcas, cuños, fierros, señales u otros medios adecuados;
 
@@ -158,9 +159,9 @@ V. Poner los Bienes, activos y Empresas a disposición del Instituto, en la fech
 
 ###### Artículo 10.
 
-El Instituto diseñará e implementará los sistemas digitales de información que le permitan gestionar estratégicamente los Bienes, activos y Empresas, los cuales podrán ser consultados por la Autoridad Judicial, la Fiscalía General de Justicia del Estado de Hidalgo, las dependencias y entidades de la Administración Pública Estatal, y las personas que acrediten, a consideración de la persona titular de la Dirección General del Instituto, un interés legítimo para ello.
+El Instituto diseñará e implementará los sistemas digitales de información que le permitan gestionar estratégicamente los Bienes, activos y Empresas, los cuales podrán ser consultados por la Autoridad Judicial, la Fiscalía General de Justicia del Estado de Hidalgo, las dependencias y entidades de la Administración Pública Estatal, y las personas que acrediten, a consideración de la persona titular de la Dirección General del Instituto, un interés legítimo para ello.
 
-El diseño considerará la infraestructura de información necesaria para la rendición de cuentas sobre el cumplimiento de sus objetivos y de los resultados obtenidos.
+El diseño considerará la infraestructura de información necesaria para la rendición de cuentas sobre el cumplimiento de sus objetivos y de los resultados obtenidos.
 
 Toda la información que se genere, administre u obtenga con motivo de la observancia y cumplimiento del presente ordenamiento, se regirá en términos de las leyes aplicables en materia de transparencia y acceso a la información pública, y de protección de datos personales.
 
@@ -174,7 +175,7 @@ El Instituto es un organismo descentralizado de la Administración Pública Esta
 
 ###### Artículo 12.
 
-El patrimonio del Instituto está integrado por:
+El patrimonio del Instituto está integrado por:
 
 I. Los bienes muebles, inmuebles y demás derechos que le sean asignados o que por cualquier título adquiera para sí;
 
@@ -186,7 +187,7 @@ IV. Cualquier otro ingreso que la autoridad competente o las disposiciones aplic
 
 ###### Artículo 13.
 
-Para el cumplimiento de su objeto, el Instituto contará con las siguientes atribuciones:
+Para el cumplimiento de su objeto, el Instituto contará con las siguientes atribuciones:
 
 I. Recibir, administrar, enajenar, monetizar, y destruir los Bienes, activos y Empresas de las Entidades Transferentes conforme a lo previsto en la presente Ley, así como realizar todos los actos de administración, pleitos y cobranzas y de dominio respecto de los Bienes, activos o Empresas, aun cuando se trate de entidades paraestatales en proceso de desincorporación;
 
@@ -202,7 +203,7 @@ V. Fungir en su caso, como liquidador del Gobierno del Estado de las Empresas de
 
 VI. Ejecutar los mandatos y encargos en nombre y representación del Gobierno Estatal, incluyendo todos los actos jurídicos que les sean inherentes;
 
-VII. Fungir en su caso, como fiduciario sustituto en los fideicomisos constituidos en instituciones de crédito, instituciones de seguros, instituciones de fianzas, sociedades financieras de objeto limitado y almacenes generales de depósito, cuya liquidación sea encomendada al instituto, así́ como, en aquellos en los que actúe con el carácter de fideicomitente o fideicomisario el Gobierno Estatal o alguna entidad paraestatal de la Administración Pública Estatal, y
+VII. Fungir en su caso, como fiduciario sustituto en los fideicomisos constituidos en instituciones de crédito, instituciones de seguros, instituciones de fianzas, sociedades financieras de objeto limitado y almacenes generales de depósito, cuya liquidación sea encomendada al instituto, así como, en aquellos en los que actúe con el carácter de fideicomitente o fideicomisario el Gobierno Estatal o alguna entidad paraestatal de la Administración Pública Estatal, y
 
 VIII. Realizar todos los actos, contratos y convenios necesarios para llevar a cabo las atribuciones anteriores.
 
@@ -224,7 +225,7 @@ Las relaciones de trabajo entre el Instituto y su personal se regirán por la Le
 
 ###### Artículo 16.
 
-La Junta de Gobierno se integrará de la siguiente manera:
+La Junta de Gobierno se integrará de la siguiente manera:
 
 I. La persona Titular de la Secretaría de Finanzas Públicas, quien la presidirá;
 
@@ -298,7 +299,7 @@ XIV. Autorizar el monto excedente del Fondo de Reserva que se transferirá al Fo
 
 XV. Emitir los lineamientos necesarios para la destrucción de los Bienes en los términos de la presente Ley y el Reglamento, así como para las demás actividades relacionadas con el objeto del Instituto;
 
-XVI. Emitir los lineamientos para la venta en varias exhibiciones, para lo cual considerará las condiciones de mercado en operaciones similares;
+XVI. Emitir los lineamientos para la venta en varias exhibiciones, para lo cual considerará las condiciones de mercado en operaciones similares;
 
 XVII. Designar y facultar a las personas que realizarán las notificaciones respectivas en representación del Instituto;
 
@@ -390,9 +391,9 @@ La persona titular de la Dirección General deberá rendir un informe anual deta
 
 ###### Artículo 24.
 
-El Instituto contará con una Contraloría Interna, denominada Órgano Interno de Control, cuya persona titular será designada en los términos del artículo 33, fracción XXI, de la Ley Orgánica de la Administración Pública para el Estado de Hidalgo y que, en el ejercicio de sus facultades, se auxiliará por las personas Titulares de las Áreas que al efecto se constituyan por el Estatuto Orgánico.
+El Instituto contará con una Contraloría Interna, denominada Órgano Interno de Control, cuya persona titular será designada en los términos del artículo 33, fracción XXI, de la Ley Orgánica de la Administración Pública para el Estado de Hidalgo y que, en el ejercicio de sus facultades, se auxiliará por las personas Titulares de las Áreas que al efecto se constituyan por el Estatuto Orgánico.
 
-La persona Titular del Órgano Interno de Control dependerá de la Secretaría de Contraloría. Dicho órgano desarrollará sus funciones conforme a los lineamientos que emita esta última.
+La persona Titular del Órgano Interno de Control dependerá de la Secretaría de Contraloría. Dicho órgano desarrollará sus funciones conforme a los lineamientos que emita esta última.
 
 El Órgano Interno de Control, en el ámbito de sus respectivas competencias, ejercerá las facultades
 
@@ -406,7 +407,7 @@ la modernización continua y desarrollo eficiente de la gestión administrativa 
 
 ###### Artículo 26.
 
-La persona Titular del Órgano Interno de Control revisará los movimientos del Fondo de Administración y del Fondo de Reserva, a efecto de supervisar que los recursos de dichos fondos sean utilizados de conformidad con lo dispuesto en esta Ley.
+La persona Titular del Órgano Interno de Control revisará los movimientos del Fondo de Administración y del Fondo de Reserva, a efecto de supervisar que los recursos de dichos fondos sean utilizados de conformidad con lo dispuesto en esta Ley.
 
 ### TÍTULO TERCERO · CAPÍTULO I
 
@@ -428,7 +429,7 @@ Los bienes muebles e inmuebles que se encuentren al servicio de las Entidades Tr
 
 Todos los Bienes, activos y Empresas Asegurados, incluyendo los billetes y monedas de curso legal, divisas, metales preciosos, los bienes numismáticos o filatélicos y los Bienes con valor artístico o histórico, serán administrados por el Instituto.
 
-La autoridad competente depositará el numerario asegurado, decomisado, abandonado y el que esté sujeto al procedimiento de extinción de dominio en las cuentas que para tal efecto el Instituto determine.
+La autoridad competente depositará el numerario asegurado, decomisado, abandonado y el que esté sujeto al procedimiento de extinción de dominio en las cuentas que para tal efecto el Instituto determine.
 
 El Instituto podrá enajenar, convertir en numerario o liquidar los Bienes a que se refiere el primer párrafo, a fin de que, una vez que se levante el aseguramiento, se decrete su abandono o el decomiso, disponga del numerario conforme corresponda, sin perjuicio de que, en tanto ello sucede, administre y disponga de los recursos en los términos de esta Ley. Lo anterior, salvo cuando se trate de Bienes respecto de los cuales exista resolución de autoridad competente o disposición legal que ordene su conservación.
 
@@ -436,7 +437,7 @@ El Instituto podrá enajenar, convertir en numerario o liquidar los Bienes a que
 
 Salvo el Ministerio Público y la Autoridad Judicial, las Entidades Transferentes contarán con un plazo de treinta días naturales, contados a partir de la fecha de adjudicación o de que legalmente puedan disponer de los Bienes a que se refiere el artículo 27, para llevar a cabo la Transferencia de los mismos al Instituto.
 
-Una vez concluido el plazo a que se refiere al párrafo anterior, el Instituto, contará con un plazo de quinientos cuarenta días naturales, contados a partir de la primera publicación del evento comercial, para enajenar los Bienes o los derechos litigiosos sobre los mismos, de acuerdo con los procedimientos de enajenación establecidos en el Capítulo II del presente Título de esta Ley.
+Una vez concluido el plazo a que se refiere al párrafo anterior, el Instituto, contará con un plazo de quinientos cuarenta días naturales, contados a partir de la primera publicación del evento comercial, para enajenar los Bienes o los derechos litigiosos sobre los mismos, de acuerdo con los procedimientos de enajenación establecidos en el Capítulo II del presente Título de esta Ley.
 
 Si el Instituto excede los plazos establecidos en el presente artículo, deberá exponer las razones en los informes correspondientes.
 
@@ -482,7 +483,7 @@ En todo caso, los recursos que se obtengan de la administración de los Bienes, 
 
 Respecto de los Bienes, activos o Empresas, el Instituto, y en su caso, las personas que funjan como depositarios, comodatarios, interventores, liquidadores o administradores que hayan designado, tendrán, además de las obligaciones previstas en esta Ley, las que señala el Código Civil para el Estado de Hidalgo para la persona que funja como depositario, comodatario, y en general, para los usufructuarios.
 
-Para la debida conservación, y en su caso, buen funcionamiento de los Bienes, activos o Empresas, incluyendo el de los inmuebles destinados a actividades agropecuarias, Empresas, negociaciones o establecimientos, el Instituto tendrá́ todas las facultades y obligaciones de un mandatario para pleitos y cobranzas, actos de administración, para otorgar y suscribir títulos de crédito, y en los casos previstos en esta Ley, actos de dominio.
+Para la debida conservación, y en su caso, buen funcionamiento de los Bienes, activos o Empresas, incluyendo el de los inmuebles destinados a actividades agropecuarias, Empresas, negociaciones o establecimientos, el Instituto tendrá todas las facultades y obligaciones de un mandatario para pleitos y cobranzas, actos de administración, para otorgar y suscribir títulos de crédito, y en los casos previstos en esta Ley, actos de dominio.
 
 Las personas que funjan como depositarios, comodatarios, interventores, liquidadores o administradores que el Instituto designe, tendrán, dentro de las siguientes, solo las facultades que éste les otorgue:
 
@@ -520,7 +521,7 @@ Los bienes inmuebles susceptibles de destinarse a actividades lícitas que sean 
 
 ###### Artículo 42.
 
-El Instituto nombrará una persona administradora para las Empresas objeto de esta Ley.
+El Instituto nombrará una persona administradora para las Empresas objeto de esta Ley.
 
 La persona administradora de las Empresas a que se refiere el párrafo anterior, tendrá las facultades necesarias, en términos de las disposiciones aplicables, para mantenerlos en operación y rentables, pero no podrá enajenar ni gravar los Bienes que constituyan parte del activo fijo de la Empresa.
 
@@ -528,7 +529,7 @@ La Junta de Gobierno podrá autorizar a la persona administradora que proceda a 
 
 ###### Artículo 43.
 
-Tratándose de Empresas que no cuenten con las licencias, autorizaciones, permisos, concesiones o cualquier otro tipo de requisito necesario para operar lícitamente, la persona administradora procederá a su regularización. Si ello no fuere posible, procederá a la suspensión, cancelación y liquidación de dichas actividades en cuyo caso tendrá, únicamente para tales efectos, las facultades necesarias para la enajenación de activos, la que realizará de acuerdo con los procedimientos previstos en el Capítulo II del presente Título de esta Ley.
+Tratándose de Empresas que no cuenten con las licencias, autorizaciones, permisos, concesiones o cualquier otro tipo de requisito necesario para operar lícitamente, la persona administradora procederá a su regularización. Si ello no fuere posible, procederá a la suspensión, cancelación y liquidación de dichas actividades en cuyo caso tendrá, únicamente para tales efectos, las facultades necesarias para la enajenación de activos, la que realizará de acuerdo con los procedimientos previstos en el Capítulo II del presente Título de esta Ley.
 
 ###### Artículo 44.
 
@@ -542,7 +543,7 @@ La persona administradora deberá rendir un informe pormenorizado a la Direcció
 
 La Junta de Gobierno podrá autorizar a las personas que funjan como depositarios, comodatarios, administradores o interventores, según se refiere en el artículo 3 de esta Ley, para que estos utilicen los Bienes, activos o Empresas que hayan recibido, lo que, en su caso, harán de conformidad a lo establecido en el Reglamento interior así como a los lineamientos que expida dicha Junta.
 
-La Junta de Gobierno, a través de lineamientos especiales, fijará el monto de la contraprestación que las personas que funjan como depositarios, administradores o interventores deberán cubrir por el uso que se otorgue de acuerdo con el párrafo anterior. Dicha contraprestación se considerará como fruto de los Bienes o Empresas. El uso de flora, fauna, piezas de arte, piezas arqueológicas e inmuebles con alguna limitación de dominio, que sea otorgado a las personas que funjan como depositarios, administradores o interventores, no generará el pago de contraprestación alguna.
+La Junta de Gobierno, a través de lineamientos especiales, fijará el monto de la contraprestación que las personas que funjan como depositarios, administradores o interventores deberán cubrir por el uso que se otorgue de acuerdo con el párrafo anterior. Dicha contraprestación se considerará como fruto de los Bienes o Empresas. El uso de flora, fauna, piezas de arte, piezas arqueológicas e inmuebles con alguna limitación de dominio, que sea otorgado a las personas que funjan como depositarios, administradores o interventores, no generará el pago de contraprestación alguna.
 
 El Instituto podrá otorgar, previa autorización de la Junta de Gobierno, los Bienes en comodato a las dependencias, entidades paraestatales o a la Fiscalía General de Justicia del Estado para el desarrollo de sus funciones, cuando así lo solicite por escrito la persona titular de dichas instancias, o las personas servidoras públicas en quien delegue esta función.
 
@@ -608,11 +609,11 @@ Las personas servidoras públicas y terceros especializados que participen en la
 
 ###### Artículo 52.
 
-El destino del valor de realización de los Bienes, incluidos sus productos, rendimientos, frutos y accesorios a que se refiere este artículo, se sujetará a las disposiciones aplicables en materia de transparencia y de fiscalización.
+El destino del valor de realización de los Bienes, incluidos sus productos, rendimientos, frutos y accesorios a que se refiere este artículo, se sujetará a las disposiciones aplicables en materia de transparencia y de fiscalización.
 
 ###### Artículo 53.
 
-La enajenación de los bienes se realizará preferentemente, y atendiendo a las particularidades del caso y a las disposiciones de esta Ley, a través de los procedimientos de enajenación, conforme a la siguiente prelación:
+La enajenación de los bienes se realizará preferentemente, y atendiendo a las particularidades del caso y a las disposiciones de esta Ley, a través de los procedimientos de enajenación, conforme a la siguiente prelación:
 
 I. Licitación Pública;
 
@@ -646,7 +647,7 @@ El Instituto podrá vender los Bienes que le sean transferidos, a excepción de 
 
 Cuando se requieran avalúos, estos serán practicados por el Instituto o peritos, instituciones públicas, agentes especializados o corredores públicos y deberán consignar al menos el valor comercial y el de realización inmediata, en los términos que determine la Junta de Gobierno.
 
-El Instituto estará facultado para mantener en reserva el precio base de venta hasta el acto de presentación de ofertas de compra, en aquellos casos en que se considere que dicha reserva coadyuvará a estimular la
+El Instituto estará facultado para mantener en reserva el precio base de venta hasta el acto de presentación de ofertas de compra, en aquellos casos en que se considere que dicha reserva coadyuvará a estimular la
 
 competencia entre las personas interesadas y a maximizar el precio de venta.
 
@@ -670,7 +671,7 @@ V. Sorteo.
 
 ###### Artículo 57.
 
-El Instituto conducirá los procedimientos a los que se refiere el artículo anterior. Para tal efecto, podrá encomendar la enajenación de los Bienes a que se refiere este Capítulo, a las dependencias o entidades de la Administración Pública Estatal o Federal, a las autoridades estatales o municipales o personas, empresas, instituciones especializadas u organismos internacionales, en la promoción y venta de los mismos, cuando estime que su intervención, por la infraestructura tecnológica de que disponen, canales de venta y operación logística, entre otros, permitirá́ eficientar el procedimiento de venta, así como aumentar las alternativas de compradores potenciales y maximizar los precios.
+El Instituto conducirá los procedimientos a los que se refiere el artículo anterior. Para tal efecto, podrá encomendar la enajenación de los Bienes a que se refiere este Capítulo, a las dependencias o entidades de la Administración Pública Estatal o Federal, a las autoridades estatales o municipales o personas, empresas, instituciones especializadas u organismos internacionales, en la promoción y venta de los mismos, cuando estime que su intervención, por la infraestructura tecnológica de que disponen, canales de venta y operación logística, entre otros, permitirá eficientar el procedimiento de venta, así como aumentar las alternativas de compradores potenciales y maximizar los precios.
 
 ###### Artículo 58.
 
@@ -680,11 +681,11 @@ En la venta de los Bienes que se realice conforme a los procedimientos referidos
 
 ###### Artículo 59.
 
-Tratándose de la enajenación a través del procedimiento de licitación pública, los participantes deberán entregar al Instituto su postura en sobre cerrado. La postura más alta determinará el ganador y el precio de la transacción.
+Tratándose de la enajenación a través del procedimiento de licitación pública, los participantes deberán entregar al Instituto su postura en sobre cerrado. La postura más alta determinará el ganador y el precio de la transacción.
 
 ###### Artículo 60.
 
-Tratándose de la enajenación a través del procedimiento de subasta, los participantes ajustarán sus posturas en función de la de los competidores hasta llegar a un nivel donde ningún postor está dispuesto a ofrecer más. La última postura determina al ganador y el precio de transacción.
+Tratándose de la enajenación a través del procedimiento de subasta, los participantes ajustarán sus posturas en función de la de los competidores hasta llegar a un nivel donde ningún postor está dispuesto a ofrecer más. La última postura determina al ganador y el precio de transacción.
 
 ###### Artículo 61.
 
@@ -702,7 +703,7 @@ En estos casos y en el procedimiento de adjudicación directa a que se refiere e
 
 ###### Artículo 62.
 
-Tratándose de los frutos que se generen por la administración de Empresas o propiedades en producción, la enajenación se realizará mediante adjudicación directa, conforme a lo dispuesto por la Sección VI del presente Capítulo.
+Tratándose de los frutos que se generen por la administración de Empresas o propiedades en producción, la enajenación se realizará mediante adjudicación directa, conforme a lo dispuesto por la Sección VI del presente Capítulo.
 
 ###### Artículo 63.
 
@@ -710,17 +711,17 @@ Los gastos en que incurra el Instituto derivados de los procedimientos de venta,
 
 ###### Artículo 64.
 
-El Instituto se abstendrá de formalizar alguna venta cuando, de la información proporcionada por la autoridad competente, se tengan elementos para presumir que los recursos con los que se pagará el bien correspondiente, no tienen un origen lícito.
+El Instituto se abstendrá de formalizar alguna venta cuando, de la información proporcionada por la autoridad competente, se tengan elementos para presumir que los recursos con los que se pagará el bien correspondiente, no tienen un origen lícito.
 
-Al efecto, el Instituto incorporará los mecanismos de prevención e identificación de operaciones con recursos de procedencia ilícita en los procedimientos de venta de conformidad con las disposiciones aplicables.
+Al efecto, el Instituto incorporará los mecanismos de prevención e identificación de operaciones con recursos de procedencia ilícita en los procedimientos de venta de conformidad con las disposiciones aplicables.
 
 ###### Artículo 65.
 
-En las ventas que realice el Instituto, debe pactarse preferentemente el pago en una sola exhibición. La Junta de Gobierno aprobará los lineamientos para la venta en varias exhibiciones, las que considerarán las condiciones de mercado en operaciones similares, así como las garantías que en su caso procedan.
+En las ventas que realice el Instituto, debe pactarse preferentemente el pago en una sola exhibición. La Junta de Gobierno aprobará los lineamientos para la venta en varias exhibiciones, las que considerarán las condiciones de mercado en operaciones similares, así como las garantías que en su caso procedan.
 
 ###### Artículo 66.
 
-Una vez que la venta ha sido realizada y pagada la totalidad del precio, en caso de que el valor de venta sea menor al valor de registro contable, se considerará como minusvalía, la cual opera de manera automática y sin necesidad de procedimiento alguno, debiendo registrarse en la contabilidad respectiva.
+Una vez que la venta ha sido realizada y pagada la totalidad del precio, en caso de que el valor de venta sea menor al valor de registro contable, se considerará como minusvalía, la cual opera de manera automática y sin necesidad de procedimiento alguno, debiendo registrarse en la contabilidad respectiva.
 
 ###### Artículo 67.
 
@@ -740,11 +741,11 @@ El Instituto determinará las penas convencionales a cargo del adjudicatario por
 
 ###### Artículo 70.
 
-El pago de los Bienes deberá realizarse en la forma y plazos que se establezcan en las bases de licitación o avisos respectivos, a partir del día siguiente a aquel en que se dé a conocer la adjudicación.
+El pago de los Bienes deberá realizarse en la forma y plazos que se establezcan en las bases de licitación o avisos respectivos, a partir del día siguiente a aquel en que se dé a conocer la adjudicación.
 
-Tratándose de bienes inmuebles, el primer pago deberá cubrirse en el plazo de cinco días hábiles contados a partir del día en que se dé a conocer la adjudicación y representar, por lo menos, el veinticinco por ciento del valor de la operación, más el Impuesto al Valor Agregado que, en su caso, se genere, y el resto deberá quedar cubierto a la firma de la escritura pública correspondiente, o bien, en el plazo previsto en las bases de la licitación para la venta de Bienes. Tratándose de adjudicaciones directas, el primer pago deberá representar, cuando menos, el cuarenta por ciento del valor de la operación.
+Tratándose de bienes inmuebles, el primer pago deberá cubrirse en el plazo de cinco días hábiles contados a partir del día en que se dé a conocer la adjudicación y representar, por lo menos, el veinticinco por ciento del valor de la operación, más el Impuesto al Valor Agregado que, en su caso, se genere, y el resto deberá quedar cubierto a la firma de la escritura pública correspondiente, o bien, en el plazo previsto en las bases de la licitación para la venta de Bienes. Tratándose de adjudicaciones directas, el primer pago deberá representar, cuando menos, el cuarenta por ciento del valor de la operación.
 
-La entrega y recepción física de los bienes muebles deberá realizarse con posterioridad a la fecha en que se cubra la totalidad de su importe. Tratándose de activos financieros, la Junta de Gobierno determinará los términos y plazos para el pago, la entrega y la recepción de los mismos.
+La entrega y recepción física de los bienes muebles deberá realizarse con posterioridad a la fecha en que se cubra la totalidad de su importe. Tratándose de activos financieros, la Junta de Gobierno determinará los términos y plazos para el pago, la entrega y la recepción de los mismos.
 
 Se dará posesión de los bienes inmuebles dentro de los treinta días hábiles siguientes a la fecha en que sea cubierta la totalidad del precio de los mismos, salvo que se trate de operaciones a plazo, en cuyo caso la posesión será otorgada dentro de los treinta días hábiles siguientes al momento de cubrir el primer pago.
 
@@ -758,7 +759,7 @@ En caso de que la entrega recepción de los Bienes y la escrituración en el cas
 
 ###### Artículo 71.
 
-La licitación pública se realizará a través de una convocatoria en la que se establecerá, en su caso, el precio o precios y la forma de pago de las bases, mismo que será fijado en atención a la recuperación de las erogaciones por publicación de la convocatoria y por los documentos que al efecto se entreguen, así como de las circunstancias del procedimiento y Bien o Bienes a licitar. Las personas Interesadas solo podrán revisar las bases, en su caso, previo pago de las mismas.
+La licitación pública se realizará a través de una convocatoria en la que se establecerá, en su caso, el precio o precios y la forma de pago de las bases, mismo que será fijado en atención a la recuperación de las erogaciones por publicación de la convocatoria y por los documentos que al efecto se entreguen, así como de las circunstancias del procedimiento y Bien o Bienes a licitar. Las personas Interesadas solo podrán revisar las bases, en su caso, previo pago de las mismas.
 
 La publicación de un extracto de la convocatoria, así como sus modificaciones, podrán hacerse en el Periódico Oficial del Estado de Hidalgo y en al menos un diario de mayor circulación en el Estado, y deben divulgarse íntegramente a través de medios electrónicos, ópticos o de cualquier otra tecnología de la información y de la comunicación que permitan la difusión de la oferta.
 
@@ -796,7 +797,7 @@ XIII. La indicación de que no podrán participar las personas que se encuentren
 
 ###### Artículo 73.
 
-Se considerará desierta la licitación cuando se cumpla cualquiera de los siguientes supuestos:
+Se considerará desierta la licitación cuando se cumpla cualquiera de los siguientes supuestos:
 
 I. En su caso, ninguna persona adquiera las bases;
 
@@ -850,7 +851,7 @@ Los actos de presentación y de apertura de ofertas de compra se llevarán a cab
 
 I. Las personas licitantes entregarán sus ofertas de compra en sobre cerrado en forma inviolable, o por los medios electrónicos, ópticos o de cualquier otra tecnología que garanticen la confidencialidad de las ofertas hasta el acto de apertura;
 
-II. La apertura de las ofertas de compra se realizará en junta pública a más tardar al segundo día hábil siguiente a aquel en que venza el plazo de presentación de ofertas de compra;
+II. La apertura de las ofertas de compra se realizará en junta pública a más tardar al segundo día hábil siguiente a aquel en que venza el plazo de presentación de ofertas de compra;
 
 III. La convocante en un plazo no mayor de tres días hábiles, contados a partir del acto de apertura de ofertas de compra, procederá a la evaluación de las mismas, con pleno apego a lo dispuesto por el artículo 48 de esta Ley;
 
@@ -858,11 +859,11 @@ Concluido el análisis de las ofertas de compra, se procederá de inmediato a em
 
 IV. El fallo se dará a conocer por el mismo medio en que se hubiera hecho la convocatoria, en junta pública o mediante el uso de las tecnologías de la información y comunicación, según se determine en las bases, haciendo del conocimiento público el nombre del ganador y el monto de la oferta de compra ganadora. Asimismo, en su caso, se deberá informar a la dirección electrónica de las personas interesadas por correo certificado con acuse de recibo u otros medios que determine para tal efecto el Instituto, que sus propuestas fueron desechadas y las causas que motivaron tal determinación, y
 
-V. El Instituto levantará acta en la que se dejará constancia de la participación de los licitantes, del monto de sus ofertas de compra, de las ofertas aceptadas o desechadas, de las razones por las que en su caso fueron desechadas, del precio base de venta, del nombre del ganador por cada bien, del importe obtenido por cada venta, así́ como de aquellos aspectos, que, en su caso, sean relevantes y dignos de consignar en dicha acta.
+V. El Instituto levantará acta en la que se dejará constancia de la participación de los licitantes, del monto de sus ofertas de compra, de las ofertas aceptadas o desechadas, de las razones por las que en su caso fueron desechadas, del precio base de venta, del nombre del ganador por cada bien, del importe obtenido por cada venta, así como de aquellos aspectos, que, en su caso, sean relevantes y dignos de consignar en dicha acta.
 
 ###### Artículo 77.
 
-En caso de empate en el procedimiento de licitación pública, el bien se adjudicará al licitante que primero haya presentado su oferta.
+En caso de empate en el procedimiento de licitación pública, el bien se adjudicará al licitante que primero haya presentado su oferta.
 
 ###### Artículo 78.
 
@@ -872,17 +873,17 @@ En el supuesto de que la falta de formalización de la adjudicación sea imputab
 
 En el caso de enajenaciones no concretadas por causas atribuibles al Instituto, los compradores podrán solicitar que dichas operaciones queden sin efecto, y solicitar la devolución del importe pagado, observando las disposiciones emitidas para su enajenación.
 
-El atraso del Instituto en la formalización de la operación de compraventa, prorrogará en igual plazo la fecha de cumplimiento de las obligaciones asumidas por ambas partes.
+El atraso del Instituto en la formalización de la operación de compraventa, prorrogará en igual plazo la fecha de cumplimiento de las obligaciones asumidas por ambas partes.
 
 ##### SECCIÓN IV · DE LA SUBASTA
 
 ###### Artículo 79.
 
-El Instituto, de acuerdo con lo dispuesto por el artículo 60 de esta Ley, llevará a cabo el procedimiento de subasta pública, electrónica o presencial, el cual deberá efectuarse dentro de los diez días hábiles siguientes a la publicación de la convocatoria.
+El Instituto, de acuerdo con lo dispuesto por el artículo 60 de esta Ley, llevará a cabo el procedimiento de subasta pública, electrónica o presencial, el cual deberá efectuarse dentro de los diez días hábiles siguientes a la publicación de la convocatoria.
 
 ###### Artículo 80.
 
-El procedimiento se desarrollará en los siguientes términos:
+El procedimiento se desarrollará en los siguientes términos:
 
 I. El Instituto deberá mostrar a través de medios electrónicos el bien objeto de la subasta debiendo proporcionar una descripción del mismo;
 
@@ -890,7 +891,7 @@ II. El Instituto establecerá un periodo de al menos 240 horas para que los post
 
 III. Los interesados podrán mejorar sus ofertas durante la celebración de la subasta, para lo cual deberán manifestarlo en forma escrita a través de los medios electrónicos autentificados mediante controles de seguridad, y
 
-IV. Transcurrido el periodo que el Instituto determine para la realización de la subasta, el bien se adjudicará a la oferta que signifique las mejores condiciones de precio y oportunidad, atendiendo al tipo de subasta que se haya seguido.
+IV. Transcurrido el periodo que el Instituto determine para la realización de la subasta, el bien se adjudicará a la oferta que signifique las mejores condiciones de precio y oportunidad, atendiendo al tipo de subasta que se haya seguido.
 
 En las bases de la subasta se establecerá su tipo, las instrucciones para presentar ofertas de compra, así como la documentación y requisitos necesarios que el Instituto podrá exigir a los postores que hayan de participar en la subasta, a fin de garantizar el cumplimiento de sus ofertas.
 
@@ -902,11 +903,11 @@ Serán aplicables a la subasta las disposiciones que correspondan a la licitaci�
 
 ###### Artículo 82.
 
-El procedimiento de remate se realizará de acuerdo con lo dispuesto por el artículo 61 de esta Ley. Todo remate de bienes será público y deberá efectuarse dentro de los diez días hábiles siguientes a la publicación del aviso a que se refiere el artículo siguiente.
+El procedimiento de remate se realizará de acuerdo con lo dispuesto por el artículo 61 de esta Ley. Todo remate de bienes será público y deberá efectuarse dentro de los diez días hábiles siguientes a la publicación del aviso a que se refiere el artículo siguiente.
 
 ###### Artículo 83.
 
-Para la realización del remate de Bienes se anunciará su venta mediante la publicación de un aviso, indistintamente, en el Periódico Oficial del Estado de Hidalgo, en al menos un diario de mayor circulación en el Estado o a través de medios electrónicos, ópticos o de cualquier otra tecnología de la información y comunicación que garantice la mayor difusión posible.
+Para la realización del remate de Bienes se anunciará su venta mediante la publicación de un aviso, indistintamente, en el Periódico Oficial del Estado de Hidalgo, en al menos un diario de mayor circulación en el Estado o a través de medios electrónicos, ópticos o de cualquier otra tecnología de la información y comunicación que garantice la mayor difusión posible.
 
 ###### Artículo 84.
 
@@ -920,19 +921,19 @@ I. El nombre, capacidad legal y domicilio del postor, y
 
 II. La cantidad que se ofrezca por los bienes.
 
-El oferente, al formular su postura, deberá entregar como garantía al Instituto en el acto del remate, el porcentaje de la cantidad ofertada que el Instituto fije en el aviso correspondiente, el cual no podrá ser inferior al diez por ciento del precio del Bien, en cheque certificado o efectivo. El Instituto retendrá el importe referido hasta que se declare fincado el remate y después de esa fecha lo regresará a los oferentes que no han resultado ganadores. El porcentaje otorgado en garantía de la postura ganadora se aplicará al pago del bien adjudicado.
+El oferente, al formular su postura, deberá entregar como garantía al Instituto en el acto del remate, el porcentaje de la cantidad ofertada que el Instituto fije en el aviso correspondiente, el cual no podrá ser inferior al diez por ciento del precio del Bien, en cheque certificado o efectivo. El Instituto retendrá el importe referido hasta que se declare fincado el remate y después de esa fecha lo regresará a los oferentes que no han resultado ganadores. El porcentaje otorgado en garantía de la postura ganadora se aplicará al pago del bien adjudicado.
 
 ###### Artículo 86.
 
-Si en la primera almoneda no hubiere postura legal, se citará a otra, para lo cual se publicará un nuevo aviso. En la almoneda se tendrá como precio inicial el Precio Base de venta del bien, con deducción de un veinte por ciento.
+Si en la primera almoneda no hubiere postura legal, se citará a otra, para lo cual se publicará un nuevo aviso. En la almoneda se tendrá como precio inicial el Precio Base de venta del bien, con deducción de un veinte por ciento.
 
 ###### Artículo 87.
 
-Si en la segunda almoneda no hubiere postura legal, se citará a la tercera en la forma que dispone el artículo anterior, y de igual manera se procederá para las ulteriores, cuando obrare la misma causa, hasta efectuar legalmente el remate. En cada una de las almonedas se deducirá un cinco por ciento del precio que, en la anterior, haya servido de base.
+Si en la segunda almoneda no hubiere postura legal, se citará a la tercera en la forma que dispone el artículo anterior, y de igual manera se procederá para las ulteriores, cuando obrare la misma causa, hasta efectuar legalmente el remate. En cada una de las almonedas se deducirá un cinco por ciento del precio que, en la anterior, haya servido de base.
 
 ###### Artículo 88.
 
-Si el postor ganador no cumpliere sus obligaciones, el Instituto declarará sin efecto el remate y podrá convocar a un nuevo remate. El postor perderá la garantía exhibida, la cual se aplicará, como pena, a favor del Instituto.
+Si el postor ganador no cumpliere sus obligaciones, el Instituto declarará sin efecto el remate y podrá convocar a un nuevo remate. El postor perderá la garantía exhibida, la cual se aplicará, como pena, a favor del Instituto.
 
 ###### Artículo 89.
 
@@ -948,15 +949,15 @@ El Instituto decidirá de plano conforme a las disposiciones aplicables, bajo su
 
 ###### Artículo 92.
 
-El día del remate, a la hora señalada, se pasará lista a los postores iniciándose el remate. A partir de ese momento, no se admitirán nuevos postores. Acto seguido, se revisarán las propuestas desechando las que no contengan postura legal y las que no estuvieren debidamente garantizadas.
+El día del remate, a la hora señalada, se pasará lista a los postores iniciándose el remate. A partir de ese momento, no se admitirán nuevos postores. Acto seguido, se revisarán las propuestas desechando las que no contengan postura legal y las que no estuvieren debidamente garantizadas.
 
 ###### Artículo 93.
 
-Calificadas de legales las posturas, se dará lectura de ellas, para que los postores presentes puedan mejorarlas. Si hay varias posturas legales, se declarará preferente la que importe mayor cantidad y si varias se encontraren exactamente en las mismas condiciones, la preferencia se establecerá por sorteo, que se realizará en presencia de los postores asistentes al remate.
+Calificadas de legales las posturas, se dará lectura de ellas, para que los postores presentes puedan mejorarlas. Si hay varias posturas legales, se declarará preferente la que importe mayor cantidad y si varias se encontraren exactamente en las mismas condiciones, la preferencia se establecerá por sorteo, que se realizará en presencia de los postores asistentes al remate.
 
 ###### Artículo 94.
 
-Declarada preferente una postura, la persona servidora pública del Instituto preguntará si alguno de los postores mejora la puja. En caso de que alguno la mejore antes de transcurrir cinco minutos de hecha la pregunta, la persona servidora pública interrogará si algún otro postor desea mejorar la puja, y así sucesivamente se procederá con respecto a las pujas que se hagan. En caso de que pasados cinco minutos de hecha cualquiera de las mencionadas preguntas, no se mejorara la última postura, se declarará fincado el remate en favor del postor que la hizo.
+Declarada preferente una postura, la persona servidora pública del Instituto preguntará si alguno de los postores mejora la puja. En caso de que alguno la mejore antes de transcurrir cinco minutos de hecha la pregunta, la persona servidora pública interrogará si algún otro postor desea mejorar la puja, y así sucesivamente se procederá con respecto a las pujas que se hagan. En caso de que pasados cinco minutos de hecha cualquiera de las mencionadas preguntas, no se mejorara la última postura, se declarará fincado el remate en favor del postor que la hizo.
 
 Procederá juicio contencioso administrativo contra la resolución que finque el remate.
 
@@ -992,7 +993,7 @@ A la propuesta de pago a que se refiere la fracción VI de este artículo, se le
 
 ###### Artículo 96.
 
-De conformidad con el artículo 53 de la presente Ley, el Instituto realizará el procedimiento de asignación, conforme el acuerdo del Gabinete Social del Estado de Hidalgo, el cual consistirá en asignar gratuitamente los Bienes asegurados, abandonados, decomisados y que causaron extinción de dominio a favor de las dependencias y entidades de la Administración Pública Estatal y Federal, así como de los entes públicos del Estado de Hidalgo, los gobiernos de los municipios del Estado y de las demás entidades federativas y municipios, para que los utilicen en los servicios públicos locales, en programas sociales de prevención social del delito, programas para el fortalecimiento de las instituciones de seguridad pública y procuración de justicia, en fines educativos o de asistencia social, u otras políticas públicas prioritarias, que lo requieran para el desarrollo de sus actividades, de conformidad con el Reglamento y lineamientos que al efecto emita el Gabinete Social del Estado de Hidalgo.
+De conformidad con el artículo 53 de la presente Ley, el Instituto realizará el procedimiento de asignación, conforme el acuerdo del Gabinete Social del Estado de Hidalgo, el cual consistirá en asignar gratuitamente los Bienes asegurados, abandonados, decomisados y que causaron extinción de dominio a favor de las dependencias y entidades de la Administración Pública Estatal y Federal, así como de los entes públicos del Estado de Hidalgo, los gobiernos de los municipios del Estado y de las demás entidades federativas y municipios, para que los utilicen en los servicios públicos locales, en programas sociales de prevención social del delito, programas para el fortalecimiento de las instituciones de seguridad pública y procuración de justicia, en fines educativos o de asistencia social, u otras políticas públicas prioritarias, que lo requieran para el desarrollo de sus actividades, de conformidad con el Reglamento y lineamientos que al efecto emita el Gabinete Social del Estado de Hidalgo.
 
 #### CAPÍTULO IV · DE LA DESTRUCCIÓN DE BIENES
 
@@ -1002,7 +1003,7 @@ El Instituto podrá llevar a cabo la destrucción de los Bienes en los casos que
 
 En toda destrucción se deberán observar las disposiciones de seguridad, salud, protección al medio ambiente y demás que resulten aplicables.
 
-La destrucción de las sustancias psicotrópicas, psicoactivas, estupefacientes, drogas, narcóticos y precursores químicos, se sujetará a lo dispuesto en el Código Penal del Estado Hidalgo y el Código Nacional de Procedimientos Penales.
+La destrucción de las sustancias psicotrópicas, psicoactivas, estupefacientes, drogas, narcóticos y precursores químicos, se sujetará a lo dispuesto en el Código Penal del Estado Hidalgo y el Código Nacional de Procedimientos Penales.
 
 En todas las destrucciones, el Instituto deberá seleccionar el método o la forma de destrucción menos
 
@@ -1034,11 +1035,11 @@ II. Oficio de autorización de la persona titular de la Dirección General del I
 
 III. Notificación a la Fiscalía General de Justicia del Estado y al órgano jurisdiccional que conozca del procedimiento de la destrucción de Bienes, para que los agentes del Ministerio Público o el órgano jurisdiccional recaben, cuando sea factible, las muestras necesarias para que obren en la carpeta de investigación o expediente correspondiente, y
 
-IV. Acta de la destrucción del bien, que deberán suscribir los servidores públicos facultados del Instituto, así́ como otras autoridades que deban participar y un representante del Órgano Interno de Control del Instituto, quien, en ejercicio de sus atribuciones, se cerciorará de que se observen estrictamente las disposiciones legales aplicables al caso.
+IV. Acta de la destrucción del bien, que deberán suscribir los servidores públicos facultados del Instituto, así como otras autoridades que deban participar y un representante del Órgano Interno de Control del Instituto, quien, en ejercicio de sus atribuciones, se cerciorará de que se observen estrictamente las disposiciones legales aplicables al caso.
 
 ###### Artículo 100.
 
-El Instituto llevará el registro y control de todos los Bienes que haya destruido, así como de aquéllos que hayan sido destruidos por otras autoridades a petición suya en el ámbito de sus respectivas atribuciones. La persona titular de la Dirección General del Instituto, deberá informar a la Junta de Gobierno sobre cualquier operación de destrucción de Bienes que se haya llevado a cabo en estos términos.
+El Instituto llevará el registro y control de todos los Bienes que haya destruido, así como de aquéllos que hayan sido destruidos por otras autoridades a petición suya en el ámbito de sus respectivas atribuciones. La persona titular de la Dirección General del Instituto, deberá informar a la Junta de Gobierno sobre cualquier operación de destrucción de Bienes que se haya llevado a cabo en estos términos.
 
 ###### Artículo 101.
 
@@ -1056,7 +1057,7 @@ Los Bienes, activos o Empresas sobre los que se hubiere ejercido la acción de e
 
 ###### Artículo 103.
 
-Tratándose de Bienes tales como armas de fuego, municiones y explosivos, así́ como los narcóticos, flora y fauna protegidas, materiales peligrosos y demás Bienes cuya propiedad o posesión se encuentre prohibida, restringida o especialmente regulada, se procederá́ en los términos de la legislación federal aplicable.
+Tratándose de Bienes tales como armas de fuego, municiones y explosivos, así como los narcóticos, flora y fauna protegidas, materiales peligrosos y demás Bienes cuya propiedad o posesión se encuentre prohibida, restringida o especialmente regulada, se procederá en los términos de la legislación federal aplicable.
 
 ###### Artículo 104.
 
@@ -1134,7 +1135,7 @@ En el caso de los recursos obtenidos de la venta de Bienes que causaron extinci�
 
 ###### Artículo 116.
 
-Cuando proceda la devolución de los Bienes, activos o Empresas, la autoridad competente notificará personalmente tal situación al Instituto, a efecto de que queden a disposición de quien determine dicha autoridad. La autoridad competente notificará su resolución al interesado o al representante legal, de conformidad con lo previsto por las disposiciones aplicables, para que, en el plazo señalado en las mismas a partir de la notificación, se presente a recibirlo, bajo apercibimiento que, de no hacerlo, los Bienes causarán abandono a favor del Gobierno Estatal.
+Cuando proceda la devolución de los Bienes, activos o Empresas, la autoridad competente notificará personalmente tal situación al Instituto, a efecto de que queden a disposición de quien determine dicha autoridad. La autoridad competente notificará su resolución al interesado o al representante legal, de conformidad con lo previsto por las disposiciones aplicables, para que, en el plazo señalado en las mismas a partir de la notificación, se presente a recibirlo, bajo apercibimiento que, de no hacerlo, los Bienes causarán abandono a favor del Gobierno Estatal.
 
 ###### Artículo 117.
 
@@ -1154,7 +1155,7 @@ La devolución de los Bienes, activos o Empresas incluirá la entrega de los fru
 
 La devolución de numerario comprenderá la entrega del principal y de sus rendimientos durante el tiempo en que haya sido administrado, conforme a los términos y condiciones que correspondan de conformidad con las disposiciones aplicables.
 
-El Instituto, al devolver Empresas, rendirá cuentas de la administración que hubiere realizado a la persona que tenga derecho a ello, y le entregará los documentos, objetos, numerario, y en general, todo aquello que haya comprendido la administración.
+El Instituto, al devolver Empresas, rendirá cuentas de la administración que hubiere realizado a la persona que tenga derecho a ello, y le entregará los documentos, objetos, numerario, y en general, todo aquello que haya comprendido la administración.
 
 Previo a la recepción de los bienes por parte de la persona interesada, se dará oportunidad a ésta para que revise e inspeccione las condiciones en que se encuentren los mismos, a efecto de que verifique el inventario a que se refiere el artículo 117 de esta Ley, y en su caso, se proceda conforme a lo establecido por el artículo 120 de la misma.
 
@@ -1176,9 +1177,9 @@ A los recursos obtenidos por los procedimientos de venta a que se refiere el art
 
 El Fondo de Reserva se compondrá, al menos, de las siguientes:
 
-I. Subcuenta de bienes extintos o sujetos a un proceso de extinción: se integrará por los registros contables de todos los bienes sobre los que se hubiere declarado la extinción de dominio conforme a la ley respectiva pero que sean susceptibles de devolución; de los bienes que se encuentre bajo el procedimiento de extinción respectivo; así como, en su caso, la parte proporcional de los recursos provenientes de su venta según el estado procesal en el que se encuentren conforme a la presente Ley y las determinaciones de la Junta de Gobierno, y
+I. Subcuenta de bienes extintos o sujetos a un proceso de extinción: se integrará por los registros contables de todos los bienes sobre los que se hubiere declarado la extinción de dominio conforme a la ley respectiva pero que sean susceptibles de devolución; de los bienes que se encuentre bajo el procedimiento de extinción respectivo; así como, en su caso, la parte proporcional de los recursos provenientes de su venta según el estado procesal en el que se encuentren conforme a la presente Ley y las determinaciones de la Junta de Gobierno, y
 
-II. Subcuenta de Bienes Asegurados, Abandonados y Decomisados: se integrará por los registros contables de todos los bienes que se hubieren asegurados en un procedimiento de naturaleza penal; de los bienes que hubieren causado abandono o sobre los que se hubiere decretado su decomiso conforme a la ley correspondiente; así como, en su caso, de la parte proporcional de los recursos provenientes de su venta, la cual no podrá ser menor al treinta por ciento para el caso de los bienes asegurados y del diez por ciento en tratándose de los bienes abandonados y decomisados.
+II. Subcuenta de Bienes Asegurados, Abandonados y Decomisados: se integrará por los registros contables de todos los bienes que se hubieren asegurados en un procedimiento de naturaleza penal; de los bienes que hubieren causado abandono o sobre los que se hubiere decretado su decomiso conforme a la ley correspondiente; así como, en su caso, de la parte proporcional de los recursos provenientes de su venta, la cual no podrá ser menor al treinta por ciento para el caso de los bienes asegurados y del diez por ciento en tratándose de los bienes abandonados y decomisados.
 
 ###### Artículo 123.
 
@@ -1192,7 +1193,7 @@ La persona titular de la Dirección General deberá especificar en sus informes 
 
 ###### Artículo 124.
 
-En caso de que la persona Interesada acredite la legítima propiedad mediante sentencia firme de algún Bien asegurado, abandonado, decomisado o de extinción de dominio, y éste haya sido enajenado por el Instituto, se pagará a cargo de la subcuenta correspondiente del Fondo de Reserva el producto de la venta más los productos, rendimientos, frutos o accesorios, menos los gastos de administración que correspondan.
+En caso de que la persona Interesada acredite la legítima propiedad mediante sentencia firme de algún Bien asegurado, abandonado, decomisado o de extinción de dominio, y éste haya sido enajenado por el Instituto, se pagará a cargo de la subcuenta correspondiente del Fondo de Reserva el producto de la venta más los productos, rendimientos, frutos o accesorios, menos los gastos de administración que correspondan.
 
 Una vez entregados tales recursos, el Instituto no tendrá responsabilidad alguna en caso de reclamaciones.
 
@@ -1202,23 +1203,23 @@ Los recursos que no se destinen al Fondo de Reserva, derivados de los procedimie
 
 ###### Artículo 126.
 
-Los recursos correspondientes al Fondo de Administración deberán ser destinados a solventar los gastos de administración y de destino de los Bienes objeto de esta Ley, así como a financiar las operaciones del Instituto. La Junta de Gobierno determinará las cantidades del Fondo de Administración que se destinarán al financiamiento de las operaciones del Instituto y el remanente que se pondrá a disposición del Gabinete Social del Estado de Hidalgo, para que se destinen los recursos a programas
+Los recursos correspondientes al Fondo de Administración deberán ser destinados a solventar los gastos de administración y de destino de los Bienes objeto de esta Ley, así como a financiar las operaciones del Instituto. La Junta de Gobierno determinará las cantidades del Fondo de Administración que se destinarán al financiamiento de las operaciones del Instituto y el remanente que se pondrá a disposición del Gabinete Social del Estado de Hidalgo, para que se destinen los recursos a programas
 
 sociales u otras políticas públicas prioritarias de conformidad con lo dispuesto en el Reglamento del Gabinetes Social del Estado de Hidalgo y demás disposiciones aplicables en la materia.
 
 ## TRANSITORIOS
 
-PRIMERO. La Ley para la Administración y Destino de Bienes Asegurados, Abandonados, Decomisados y Extinción de Dominio del Estado, entrará en vigor a los sesenta días naturales de su publicación en el Periódico Oficial del Estado de Hidalgo.
+PRIMERO. La Ley para la Administración y Destino de Bienes Asegurados, Abandonados, Decomisados y Extinción de Dominio del Estado, entrará en vigor a los sesenta días naturales de su publicación en el Periódico Oficial del Estado de Hidalgo.
 
 SEGUNDO. Las reformas y adiciones a Ley Orgánica de la Administración Pública para el Estado de Hidalgo entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Hidalgo.
 
-TERCERO. Entrada la Ley para la Administración y Destino de Bienes Asegurados, Abandonados, Decomisados y Extinción de Dominio del Estado de Hidalgo en vigor, respecto de los Bienes sujetos a los procedimientos penales y/o de extinción de dominio que se encuentren en trámite, la administración, enajenación y destino de los mismos, se ajustará a lo dispuesto por ésta.
+TERCERO. Entrada la Ley para la Administración y Destino de Bienes Asegurados, Abandonados, Decomisados y Extinción de Dominio del Estado de Hidalgo en vigor, respecto de los Bienes sujetos a los procedimientos penales y/o de extinción de dominio que se encuentren en trámite, la administración, enajenación y destino de los mismos, se ajustará a lo dispuesto por ésta.
 
 CUARTO. El Reglamento de la Ley para la Administración y Destino de Bienes Asegurados, Abandonados, Decomisados y Extinción de Dominio del Estado de Hidalgo, el Reglamento del Gabinete Social del Estado de Hidalgo, así como el Estatuto Orgánico del Instituto Hidalguense para Devolver al Pueblo lo Robado, deberán ser emitidos dentro de los ochenta días naturales a la entrada en vigor del presente Decreto.
 
 QUINTO. La Junta de Gobierno del Instituto Hidalguense para Devolver al Pueblo lo Robado, deberá tener su primera sesión ordinaria a los primeros diez días hábiles de la entrada en vigor de la Ley para la Administración y Destino de Bienes Asegurados, Abandonados, Decomisados y Extinción de Dominio del Estado.
 
-SEXTO. La Secretaría de Finanzas Públicas otorgará, conforme a la disponibilidad presupuestal, los recursos que sean necesarios para la instalación y funcionamiento del Instituto Hidalguense para Devolver al Pueblo lo Robado, así como del Gabinete Social del Estado de Hidalgo, en tanto que el Congreso del Estado determine lo conducente en el Presupuesto de Egresos del ejercicio correspondiente.
+SEXTO. La Secretaría de Finanzas Públicas otorgará, conforme a la disponibilidad presupuestal, los recursos que sean necesarios para la instalación y funcionamiento del Instituto Hidalguense para Devolver al Pueblo lo Robado, así como del Gabinete Social del Estado de Hidalgo, en tanto que el Congreso del Estado determine lo conducente en el Presupuesto de Egresos del ejercicio correspondiente.
 
 SÉPTIMO. La Fiscalía General de Justicia del Estado de Hidalgo conservará en depósito, bajo su responsabilidad y con las obligaciones a que se refiere Ley para la Administración y Destino de Bienes Asegurados, Abandonados, Decomisados y Extinción de Dominio del Estado, los bienes asegurados, abandonados, decomisados y de extinción de dominio que se encuentren en su custodia a la entrada en vigor de este Decreto. Dichos bienes serán inventariados y entregados al Instituto Hidalguense para Devolver al Pueblo lo Robado, cuando éste los requiera.
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-07-28'
 ---
 
 # Arancel de Abogados para el Estado de Jalisco
@@ -220,7 +221,7 @@ El Secretario General de Gobierno
 
 Lic. Fernando Antonio Guzmán Pérez Peláez
 
-ARTÍCULO TRANSITORIO DEL DECRETO 30208/LXIV/26
+**ARTÍCULO TRANSITORIO DEL DECRETO 30208/LXIV/26**
 
 ÚNICO. El presente Decreto entrará en vigor de conformidad con la declaratoria de incorporación del Código Nacional de Procedimientos Civiles y Familiares al orden jurídico del Estado de Jalisco que al efecto emita el Congreso del Estado de Jalisco, previa su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

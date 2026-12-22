@@ -4,15 +4,13 @@ slug: veracruz_ley_de_derechos_y_culturas_indigenas_para_el_estado_de_veracruz_d
 kind: ley
 jurisdiction: Veracruz
 last_reform: '2019-12-16'
-articles: 100
+articles: 103
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/LDCI161219.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 3
-  duplicated: 0
+congress_last_reform: '2019-12-16'
 ---
 
 # Ley de Derechos y Culturas Indígenas para el Estado de Veracruz de Ignacio de la Llave
@@ -207,9 +205,11 @@ El Consejo Estatal realizará la definición de aquellas colectividades indígen
 
 ### TÍTULO II
 
-#### CAPÍTULO I
+#### CAPÍTULO I · DEL CONSEJO CONSULTIVO ESTATAL PARA EL DESARROLLO INTEGRAL DE LOS PUEBLOS Y COMUNIDADES DE INDÍGENAS DE VERACRUZ DE IGNACIO DE LA LLAVE
 
-DEL CONSEJO CONSULTIVO ESTATAL PARA EL DESARROLLO INTEGRAL DE LOS PUEBLOS Y COMUNIDADES DE INDÍGENAS DE VERACRUZ DE IGNACIO DE LA LLAVE Artículo 20.- El Consejo Consultivo Estatal para el Desarrollo Integral de los Pueblos y Comunidades de Indígenas de Veracruz de Ignacio de la Llave es un órgano de consulta obligada para la Administración Pública Estatal, en materia de desarrollo y política públicas para proveer al desarrollo integral de los pueblos y comunidades de indígenas.
+###### Artículo 20.
+
+El Consejo Consultivo Estatal para el Desarrollo Integral de los Pueblos y Comunidades de Indígenas de Veracruz de Ignacio de la Llave es un órgano de consulta obligada para la Administración Pública Estatal, en materia de desarrollo y política públicas para proveer al desarrollo integral de los pueblos y comunidades de indígenas.
 
 ###### Artículo 21.
 
@@ -623,9 +623,11 @@ El Estado establecerá convenios con la Federación para otorgar facilidades a l
 
 ### TÍTULO IV
 
-#### CAPÍTULO I
+#### CAPÍTULO I · DE LOS SISTEMAS DE PROCURACIÓN Y ADMINISTRACIÓN DE JUSTICIA INDÍGENAS
 
-DE LOS SISTEMAS DE PROCURACIÓN Y ADMINISTRACIÓN DE JUSTICIA INDÍGENAS Artículo 73.- El Estado reconoce la existencia de sistemas normativos internos en los pueblos y comunidades de indígenas, con las características propias y específicas de cada uno, basados en sus usos, costumbres y tradiciones.
+###### Artículo 73.
+
+El Estado reconoce la existencia de sistemas normativos internos en los pueblos y comunidades de indígenas, con las características propias y específicas de cada uno, basados en sus usos, costumbres y tradiciones.
 
 ###### Artículo 74.
 
@@ -687,9 +689,11 @@ En el Estado de Veracruz de Ignacio de la Llave, los indígenas podrán cumplir 
 
 Las autoridades deberán considerar la condición sociocultural y económica de los hombres y mujeres indígenas, al momento de establecer un pago de las sanciones pecuniarias y para la aplicación de los beneficios preliberatorios a que tengan derecho. Podrán incorporar el trabajo comunitario como forma de reparación del daño en los casos a que haya lugar.
 
-#### CAPÍTULO II
+#### CAPÍTULO II · DE LOS SISTEMAS NORMATIVOS DE LOS PUEBLOS Y COMUNIDADES DE INDÍGENAS
 
-DE LOS SISTEMAS NORMATIVOS DE LOS PUEBLOS Y COMUNIDADES DE INDÍGENAS Artículo 86.- El Estado reconoce jurisdicción de las Autoridades Indígenas que con base en sus sistemas normativos tengan la facultad de procurar y administrar justicia, de acuerdo con las formalidades siguientes:
+###### Artículo 86.
+
+El Estado reconoce jurisdicción de las Autoridades Indígenas que con base en sus sistemas normativos tengan la facultad de procurar y administrar justicia, de acuerdo con las formalidades siguientes:
 
 I. Los pueblos y comunidades de indígenas podrán elegir, de acuerdo con sus normas, procedimientos, costumbres y prácticas tradicionales, a las autoridades que los representen para el ejercicio de sus formas de gobierno interno o, en su caso, a los Jueces de Comunidad. En este proceso el Estado garantizará la participación de las mujeres en condiciones de igualdad con los hombres; y
 
@@ -881,7 +885,7 @@ Acela Servín Murrieta Diputada secretaria Rúbrica.
 
 Por lo tanto, en atención a lo dispuesto por el articulo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/001843 de los diputados presidente y secretario de la Sexagésima Primera Legislatura del Honorable Congreso del Estado, mando se publique y se le de cumplimiento. Residencia del Poder Ejecutivo estatal, a los tres días del mes de noviembre del año dos mil diez.
 
-A t e n t a m e n t e Sufragio efectivo. No reelección Licenciado Fidel Herrera Beltrán Gobernador del Estado Rúbrica.
+Atentamente Sufragio efectivo. No reelección Licenciado Fidel Herrera Beltrán Gobernador del Estado Rúbrica.
 
 *N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE LEY.*
 

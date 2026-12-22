@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-04-08'
 ---
 
 # Ley de Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Yucatán
@@ -1774,7 +1775,7 @@ el 22 de marzo de 2016
 
 Artículo único.- Se adiciona la fracción II al artículo 2, recorriéndose la numeración de las fracciones II, III, IV, V, VI, VII, VIII, IX y X, respectivamente; se adicionan las fracciones III, IV, V, VI y VII, y la actual fracción III pasa a ser la VIII del artículo 15, de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s:**
+**Transitorio s:**
 
 Artículo primero. Entrada en vigor
 
@@ -2018,7 +2019,7 @@ Artículo cuadragésimo tercero. Se reforma el inciso d) y se adiciona el inciso
 
 Artículo cuadragésimo cuarto. Se deroga el inciso c) de la fracción IV del artículo 25 de la Ley de Salud Mental del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s:**
+**Transitorio s:**
 
 Artículo primero. Entrada en vigor
 
@@ -2298,7 +2299,7 @@ Artículo Primero.- Se reforma y adiciona un párrafo a la fracción V del artí
 
 Artículo Segundo.- Se adiciona el capítulo X denominado “Violencia Institucional”, al título decimoprimero del libro segundo, conteniendo el artículo 243 Septies, al Código Penal del Estado de Yucatán, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo Primero.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial del Gobierno del Estado.
 
@@ -2626,7 +2627,7 @@ ARTÍCULO PRIMERO. Se modifica la fracción II del artículo 6 de la Ley de Acce
 
 ARTÍCULO SEGUNDO. Se adiciona un párrafo octavo al artículo 394 Quinquies, recorriéndose los actuales párrafos octavo y noveno para quedar como párrafos noveno y décimo ambos del Código Penal del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 
@@ -2660,7 +2661,7 @@ Que modifica la Ley de Acceso de las Mujeres a una Vida Libre de Violencia del E
 
 Artículo único. Se reforma el artículo 1; se reforma la fracción XI y se adiciona la fracción XIII al artículo 2; se adiciona la fracción VI al artículo 4; se adicionan las fracciones XV y XVI, recorriéndose la fracción XV vigente para ser XVII del artículo 5; se reforma la fracción I del artículo 6; se reforma el artículo 40; se adiciona la fracción III, recorriéndose las fracciones III y IV vigentes para ser IV y V del artículo 41; se adiciona al Título Tercero el Capítulo III Bis denominado “Del debido acompañamiento a las mujeres víctimas de violencia”, conteniendo los artículos 61 Bis, 61 Ter y 62 Quáter, todos de la Ley de Acceso de las mujeres a una vida libre de violencia para quedar como sigue:
 
-**T r a n s i t o r i o s:**
+**Transitorio s:**
 
 Entrada en vigor
 
@@ -2698,7 +2699,7 @@ Que modifica la Ley de Acceso de las Mujeres a una Vida Libre de Violencia del E
 
 Artículo único. Se reforman la denominación de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Yucatán para quedar como Ley de Acceso de las Mujeres a una Vida Libre de Violencias del Estado de Yucatán; el artículo 1; se reforma la fracción XIII, se adicionan las fracciones XIV, XV y XVI del artículo 2; se reforman las fracciones I, II, III, IV, V, VI, se adicionan la VII, VIII, IX y X al artículo 4; se reforma la fracción XVI del artículo 5; se reforma el epígrafe, el párrafo primero, y se adiciona la fracción VII recorriendo el actual VII para quedar como VIII del artículo 20; se reforma la fracción III del artículo 41; se adicionan los párrafos tercero y cuarto al artículo 61; se reforman la denominación del Capítulo III Bis, para quedar como ‘’De la debida diligencia a las mujeres víctimas de violencias’’, el epígrafe del artículo 61 Bis, el epígrafe, el párrafo primero, las fracciones II, III y IV del artículo 61 Ter, el epígrafe, el párrafo primero, las fracciones VI y IX del artículo 61 Quater, todos de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor
 

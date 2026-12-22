@@ -8,7 +8,7 @@ articles: 53
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20PROTECCION%20DE%20PERIODISTAS%20Y%20PERSONAS%20DEFENSORAS.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2025-11-16'
 ---
@@ -533,8 +533,6 @@ DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTA; DIP. MARIA ELENA GONZÁLEZ RIV
 
 DECRETO 580, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 48 DEL 17 DE JUNIO DE 2021.
 
-\------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 143, LXIX LEGISLATURA, PERIODICO OFICIAL No. 44 DEL 02 DE JUNIO DE 2022.
 
 ARTÍCULO ÚNICO. Se reforman y adicionan los artículos 2, 27, 28 y 39 de la Ley de Protección de Periodistas y Personas Defensoras de Derechos Humanos en el Estado de Durango.
@@ -548,8 +546,6 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente decreto. 
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (25) veinticinco días del mes de mayo del año (2022) dos mil veintidós.
 
 DIP. ALEJANDRO MOJICA NARVAEZ PRESIDENTE. DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ SECRETARIA. DIP. ALEJANDRA DEL VALLE RAMÍREZ SECRETARIA.
-
-\------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 244, LXX LEGISLATURA, PERIODICO OFICIAL No. 92 BIS DEL 16 DE NOVIEMBRE DE 2025.
 

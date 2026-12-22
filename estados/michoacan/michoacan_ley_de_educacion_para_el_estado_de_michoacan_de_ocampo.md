@@ -3,17 +3,14 @@ title: Ley de Educación para el Estado de Michoacán de Ocampo
 slug: michoacan_ley_de_educacion_para_el_estado_de_michoacan_de_ocampo
 kind: ley
 jurisdiction: Michoacán
-last_reform: '2024-09-05'
-articles: 237
+last_reform: '2020-05-29'
+articles: 238
 source: http://congresomich.gob.mx/file/NUEVA-LEY-DE-EDUCACION-29-MAYO-2020.pdf
 publisher: H. Congreso del Estado de Michoacán
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '2024-09-05'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Ley de Educación para el Estado de Michoacán de Ocampo
@@ -86,7 +83,11 @@ XXI. Saberes: Conjuntos diversos de conocimientos, habilidades y experiencias, d
 
 XXII. Secretaría: la Secretaría de Educación en el Estado; y,
 
-XXIII. Sistema: El Sistema Educativo Estatal. Artículo 5. Las autoridades educativas estatales y municipales, en el ámbito de su competencia, podrán establecer coordinación interestatal e intermunicipal para el desarrollo de proyectos regionales educativos que contribuyan a los principios y fines establecidos en esta Ley.
+XXIII. Sistema: El Sistema Educativo Estatal.
+
+###### Artículo 5.
+
+Las autoridades educativas estatales y municipales, en el ámbito de su competencia, podrán establecer coordinación interestatal e intermunicipal para el desarrollo de proyectos regionales educativos que contribuyan a los principios y fines establecidos en esta Ley.
 
 Para el cumplimiento de los fines y criterios previstos en esta Ley y de conformidad con las necesidades de la población en sus contextos locales y situacionales, la autoridad educativa estatal podrá llevar a cabo una regionalización en la prestación del servicio educativo, garantizando a las personas el acceso a una educación con equidad y excelencia.
 

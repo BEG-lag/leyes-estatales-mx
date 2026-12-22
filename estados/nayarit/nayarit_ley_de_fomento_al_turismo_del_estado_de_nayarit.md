@@ -4,7 +4,7 @@ slug: nayarit_ley_de_fomento_al_turismo_del_estado_de_nayarit
 kind: ley
 jurisdiction: Nayarit
 last_reform: '2025-07-15'
-articles: 100
+articles: 101
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/fomento_al_turismo_del_estado_de_nayarit_ley_de.doc
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
@@ -12,7 +12,7 @@ audit: publicado
 audit_date: '2026-12-19'
 numbering_gaps:
   missing: 1
-  duplicated: 0
+  duplicated: 1
 ---
 
 # Ley de Fomento al Turismo del Estado de Nayarit
@@ -1159,7 +1159,7 @@ XIII. Generar reportes mensuales al titular de la Secretaría, con la informaci�
 
 XIV. Desarrollar y ejecutar modelos integrales de gestión de destinos turísticos y pueblos mágicos, bajo criterios de sustentabilidad, competitividad, transversalidad y productividad, con el objetivo de consolidar al turismo como opción de desarrollo y fuente de bienestar social;
 
-XV. Coordinar los trabajos con la Secretaría, para promover los programas que contribuyan al desarrollo integral de los destinos que posea el municipio, así́ como generar las condiciones para la obtención de titularidades, como la Zona Turística de Alto Impacto y/o Zona de Desarrollo Turístico Sustentable, conforme a las disposiciones jurídicas aplicables;
+XV. Coordinar los trabajos con la Secretaría, para promover los programas que contribuyan al desarrollo integral de los destinos que posea el municipio, así como generar las condiciones para la obtención de titularidades, como la Zona Turística de Alto Impacto y/o Zona de Desarrollo Turístico Sustentable, conforme a las disposiciones jurídicas aplicables;
 
 XVI. Colaborar con las autoridades competentes en los destinos turísticos, en materia de seguridad y auxilio a los turistas nacionales y extranjeros, para proteger su integridad y patrimonio;
 
@@ -1175,11 +1175,11 @@ XXI. Asegurar el ejercicio adecuado y mantenimiento a las mejoras que genera la 
 
 XXII. Identificar las necesidades de señalización en las vías de acceso a los destinos turísticos de gran afluencia e informar a la Secretaría para la gestión ante las instancias correspondientes;
 
-XXIII. Coadyuvar con los comités ciudadanos que tengan enfoque en materia turística, como es el caso del Comité́ de Pueblo Mágico y el Consejo Consultivo Municipal, dando seguimiento a las gestiones articuladas;
+XXIII. Coadyuvar con los comités ciudadanos que tengan enfoque en materia turística, como es el caso del Comité de Pueblo Mágico y el Consejo Consultivo Municipal, dando seguimiento a las gestiones articuladas;
 
 XXIV. Gestionar la capacitación, actualización y profesionalización de los prestadores de servicios turísticos de las organizaciones y empresas de los sectores público, social y privado;
 
-XXV. Requerir a los prestadores de servicios turísticos, el cumplimiento de sus obligaciones establecidas en la Ley, así como de la Ley General de Turismo, las Normas Oficiales Mexicanas, las Normas Estatales, reglamentaciones y demás disposiciones jurídicas aplicables, en caso de incumplimiento, se deberá́ dar vista a la Secretaría a la inmediatez posible, para que esta pueda aplicar la sanción correspondiente;
+XXV. Requerir a los prestadores de servicios turísticos, el cumplimiento de sus obligaciones establecidas en la Ley, así como de la Ley General de Turismo, las Normas Oficiales Mexicanas, las Normas Estatales, reglamentaciones y demás disposiciones jurídicas aplicables, en caso de incumplimiento, se deberá dar vista a la Secretaría a la inmediatez posible, para que esta pueda aplicar la sanción correspondiente;
 
 *REFORMADA, P.O. 15 DE JULIO DE 2025*
 
@@ -1419,7 +1419,9 @@ Los establecimientos de prestadores de servicios deberán contar con una planeac
 
 La Secretaría con el objeto de optimizar la calidad y competitividad de los Servicios Turísticos, promoverá la certificación, así como el otorgamiento de distintivos, sellos, insignias y reconocimientos a los Prestadores de Servicios Turísticos que se distingan por adoptar mejores prácticas en sus procesos o altos estándares en sus servicios, a través de un proceso de autoevaluación y supervisión por parte de la Secretaría.
 
-ARTÍCULO 36 O.- Se promoverá el mejoramiento de la calidad de los destinos y servicios turísticos mediante los mecanismos que se establezcan en el Reglamento respectivo.
+###### ARTÍCULO 36 O.
+
+Se promoverá el mejoramiento de la calidad de los destinos y servicios turísticos mediante los mecanismos que se establezcan en el Reglamento respectivo.
 
 ###### ARTÍCULO 36 P.
 

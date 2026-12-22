@@ -3,13 +3,14 @@ title: Ley de Concesiones de Servicios e Infraestructura Pública para el Estado
 slug: guanajuato_ley_de_concesiones_de_servicios_e_infraestructura_publica_para_el_estado_de_guanajuato
 kind: ley
 jurisdiction: Guanajuato
-last_reform: '2018-09-26'
+last_reform: '2018-09-21'
 articles: 47
 source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/1300/20180921.doc
 publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2018-09-21'
 ---
 
 # Ley de Concesiones de Servicios e Infraestructura Pública para el Estado de Guanajuato

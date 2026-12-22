@@ -8,11 +8,17 @@ articles: 15
 source: https://www.congresocdmx.gob.mx/archivo-522f49799e6aba2f8dc3d9dc36f053d4afd12aea.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
+congress_last_reform: '2017-02-28'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley de Cunas de la Ciudad de México
+
+### TÍTULO ÚNICO
+
+#### CAPÍTULO I · Disposiciones Generales
 
 ###### Artículo 1.
 
@@ -34,7 +40,7 @@ IV. Los ciudadanos y la sociedad civil organizada, cualquiera que sea su forma o
 
 La aplicación de esta ley estará a cargo del Sistema para el Desarrollo Integral de la Familia de la Ciudad de México; quien definirá los mecanismos de acceso a las niñas y niños de hasta dos meses de edad a través de su madre, padre o tutor en términos de lo establecido en la presente ley y su reglamento.
 
-C A P Í T U L O I I D e l D e r e c h o a u n P a q u e t e d e M a t e r n i d a d
+#### CAPÍTULO II · Del Derecho a un Paquete de Maternidad
 
 ###### Artículo 4.
 
@@ -90,9 +96,7 @@ El Sistema para el Desarrollo Integral de la Familia de la Ciudad de México, se
 
 Para efectos de lo anterior, el DIF-CDMX difundirá los requisitos, derechos, obligaciones, procedimientos y plazos del programa Cunas CDMX, a través de volantes y carteles distribuidos en sus Centros Comunitarios, delegaciones y colonias de alta pobreza, bajo todo principio de inclusión social a través del lenguaje.
 
-C A P Í T U L O I I I
-
-D e l p r o c e d i m i e n t o d e Q u e j a o I n c o n f o r m i d a d y l a E x i g i b i l i d a d
+#### CAPÍTULO III · Del procedimiento de Queja o Inconformidad y la Exigibilidad
 
 ###### Artículo 11.
 
@@ -118,7 +122,7 @@ La Asamblea Legislativa de la CDMX deberá aprobar en el Decreto de Presupuesto 
 
 En el ámbito de sus facultades, el Jefe de Gobierno de la Ciudad de México elaborará la reglamentación del programa en la que se establezcan los requisitos y procedimientos necesarios para hacer efectivo el derecho que establece esta Ley, así como los mecanismos para su evaluación y fiscalización.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO.- La presente ley entrará en vigor al día siguiente de su publicación.
 

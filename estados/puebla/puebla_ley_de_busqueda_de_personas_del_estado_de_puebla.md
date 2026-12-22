@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-09-02'
 ---
 
 # Ley de Búsqueda de Personas del Estado de Puebla
@@ -1344,7 +1345,7 @@ La Comisión Ejecutiva Estatal debe capacitar a las personas servidoras pública
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE BÚSQUEDA DE PERSONAS DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el jueves 2 de septiembre de 2021, Número 2, Segunda Sección, Tomo DLVII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE BÚSQUEDA DE PERSONAS DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el jueves 2 de septiembre de 2021, Número 2, Segunda Sección, Tomo DLVII).**
 
 PRIMERO. La presente Ley deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día hábil siguiente de su publicación. SEGUNDO. A partir de la entrada en vigor de la presente Ley, el Ejecutivo del Estado tendrá noventa días naturales para armonizar el Reglamento Interior de la Comisión de Búsqueda de Personas del Estado de Puebla, publicado el diecisiete de octubre de dos mil diecinueve en el Periódico Oficial del Estado, así como las disposiciones reglamentarias necesarias en el ámbito de su competencia.
 

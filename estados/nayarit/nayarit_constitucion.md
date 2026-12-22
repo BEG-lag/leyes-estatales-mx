@@ -10,8 +10,16 @@ articles: 144
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=6823&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-10'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2026-11-27'
+  gazette: Periódico Oficial del Estado de Nayarit
+  in_force: '2026-11-28'
+  articles:
+  - '47'
+  - '69'
+  - '137'
 ---
 
 # Constitución Política del Estado Libre y Soberano de Nayarit

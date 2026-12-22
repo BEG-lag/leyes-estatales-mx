@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-10-12'
 ---
 
 # Ley del Instituto de la Mujer del Estado de Campeche
@@ -518,7 +519,7 @@ DECRETO 62, QUE REFORMÓ los artículos 1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 
 
 CAPÍTULO VIII “DEL ÓRGANO DE VIGILANCIA Y DEL ÓRGANO INTERNO DE CONTROL”, 28, 34, 35 y 36, EXPEDIDO POR LA LXII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO No.0228 DE FECHA 7 DE JULIO DE 2016.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor a los tres días siguientes de su publicación en el Periódico Oficial del Estado.
 

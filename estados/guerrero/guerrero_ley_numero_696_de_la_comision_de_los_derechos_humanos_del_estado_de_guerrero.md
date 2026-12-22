@@ -4,15 +4,12 @@ slug: guerrero_ley_numero_696_de_la_comision_de_los_derechos_humanos_del_estado_
 kind: ley
 jurisdiction: Guerrero
 last_reform: '2026-07-10'
-articles: 134
+articles: 135
 source: https://congresogro.gob.mx/legislacion/ordinarias/ARCHI/LEY-DE-LA-COMISION-DE-LOS-DERECHOS-HUMANOS-DEL-ESTADO-DE-GUERRERO-696.pdf
 publisher: H. Congreso del Estado de Guerrero
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Ley Numero 696 de la Comisión de los Derechos Humanos del Estado de Guerrero
@@ -1153,7 +1150,11 @@ La mediación y la conciliación son medios alternativos, auxiliares y complemen
 
 La mediación y la conciliación son voluntarias, por lo que no pueden ser impuestas a persona alguna.
 
-*REFORMADO, P.O. EDICIÓN No. 55 ALCANCE II, VIERNES 10 DE JULIO DE 2026) D-556 ARTÍCULO 76.- En cualquier momento y siempre que se trate de presuntas violaciones a derechos humanos, la Comisión deberá procurar la mediación y la conciliación entre las partes, excepto cuando se trate de violaciones graves a los derechos humanos y crímenes de lesa humanidad.*
+*REFORMADO, P.O. EDICIÓN No. 55 ALCANCE II, VIERNES 10 DE JULIO DE 2026) D-556*
+
+###### ARTÍCULO 76.
+
+En cualquier momento y siempre que se trate de presuntas violaciones a derechos humanos, la Comisión deberá procurar la mediación y la conciliación entre las partes, excepto cuando se trate de violaciones graves a los derechos humanos y crímenes de lesa humanidad.
 
 ###### ARTÍCULO 77.
 

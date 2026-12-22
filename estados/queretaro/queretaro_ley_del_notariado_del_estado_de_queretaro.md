@@ -3,7 +3,7 @@ title: Ley del Notariado del Estado de Querétaro
 slug: queretaro_ley_del_notariado_del_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2025-01-01'
+last_reform: '2024-09-20'
 articles: 185
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-070.pdf
 publisher: Legislatura del Estado de Querétaro
@@ -516,7 +516,7 @@ a) Volverá a asentar el instrumento en folios de numeración posterior en los m
 
 b) Si no fuera posible obtener nuevamente las firmas, hará la reposición con una copia certificada del testimonio, con el duplicado del instrumento que con firmas autógrafas de quienes en él intervinieron pudiera obrar en el apéndice o con la certificación del instrumento extraviado que obre en poder de las partes o alguna oficina pública, en razón de sus funciones, documento que protocolizará en folios que deberán ser intercalados en lugar de los faltantes, haciendo constar claramente al margen derecho del anverso de cada folio la palabra “reposición” y agregando la copia al Apéndice de la misma.
 
-El Poder Ejecutivo del Estado, a través de la Secretaría de Gobierno y del Archivo General de Notarías, en todo momento vigilarán el cumplimiento de los procedimientos citados, para lo cual, el Notario, en los supuestos de la fracción III del presente artículo, deberá solicitar autorización por escrito al Archivo General de Notarías para proceder a la reposición, la cual deberá efectuar dentro del plazo de tres días, contados a partir de que obtuvo dicha autorización. (Ref. P. O. No. 46, 1-VI- El procedimiento de reposición carecerá de validez, si no se obtiene previamente la autorización a que se refiere el párrafo anterior, de todo lo cual deberá dejarse constancia en el Apéndice.
+El Poder Ejecutivo del Estado, a través de la Secretaría de Gobierno y del Archivo General de Notarías, en todo momento vigilarán el cumplimiento de los procedimientos citados, para lo cual, el Notario, en los supuestos de la fracción III del presente artículo, deberá solicitar autorización por escrito al Archivo General de Notarías para proceder a la reposición, la cual deberá efectuar dentro del plazo de tres días, contados a partir de que obtuvo dicha autorización. (Ref. P. O. No. 46, 1-VI- 20) El procedimiento de reposición carecerá de validez, si no se obtiene previamente la autorización a que se refiere el párrafo anterior, de todo lo cual deberá dejarse constancia en el Apéndice.
 
 ###### Artículo 47.
 
@@ -644,7 +644,7 @@ Los cotejos que el Notario realice no serán asentados en los folios. Para estos
 
 El Notario deberá sellar y foliar todas las hojas que integren este registro y firmará las razones de su apertura y cierre anual. El registro de cotejos podrá llevarse en hojas sueltas, en cuyo caso, al asentar la razón de cierre, deberán ser ordenadas y empastadas sólidamente dentro de los primeros treinta días del año siguiente.
 
-El Registro de Cotejos podrá realizarse a través de medios electrónicos de conformidad con los lineamientos que para tal efecto emita el Archivo General de Notarías. (Ref. P. O. No. 46, 1-VI-
+El Registro de Cotejos podrá realizarse a través de medios electrónicos de conformidad con los lineamientos que para tal efecto emita el Archivo General de Notarías. (Ref. P. O. No. 46, 1-VI- 20)
 
 El Apéndice de Cotejos que se formará, también anualmente, se integrará con las copias de los documentos que el Notario certifique y éstas se empastarán en carpetas que de preferencia no excedan de un grosor de diez centímetros. (Ref. P. O. No. 46, 1-VI-20) El Apéndice de Cotejos podrá realizarse a través de medios electrónicos de conformidad con los lineamientos que para tal efecto emita el Archivo General de Notarías. (Adición P. O. No. 46, 1-
 
@@ -888,7 +888,7 @@ El Notario asentará los datos de identificación y localización de quién real
 
 ###### Artículo 83.
 
-Acta Notarial es el instrumento asentado en el Protocolo, que a petición de parte, es redactado por el Notario para hacer constar uno o varios hechos y que debe ser autorizado por éste, con su sello y firma autógrafa o electrónica notarial. (Ref. P. O. No. 46, 1-VI-
+Acta Notarial es el instrumento asentado en el Protocolo, que a petición de parte, es redactado por el Notario para hacer constar uno o varios hechos y que debe ser autorizado por éste, con su sello y firma autógrafa o electrónica notarial. (Ref. P. O. No. 46, 1-VI- 20)
 
 Si el acta se refiriera a la ratificación de contenido o firmas de un documento en el que conste un acto que deba asentarse en Escritura Pública, el Notario deberá abstenerse de intervenir.
 
@@ -1784,7 +1784,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉ
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO DEL ESTADO DE QUERÉTARO, A LOS NUEVE DÍAS DEL MES DE DICIEMBRE DEL AÑO DOS MIL OCHO.
 
-A T E N T A M E N T E LV LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
+ATENTAMENTE LV LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
 DIP. MIGUEL MARTÍNEZ PEÑALOZA PRESIDENTE Rúbrica
 
@@ -2100,7 +2100,9 @@ Los Notarios que tengan a su cargo protocolo con menor antigüedad dentro de una
 
 En congruencia con lo anterior, la asignación de números a los Notarios deberá comenzar de la siguiente manera:
 
-a) Para la demarcación notarial de Querétaro, la asignación comienza desde el número 39 al b) Para la demarcación notarial de San Juan del Río, la asignación comienza desde el número 12 al 22.
+a) Para la demarcación notarial de Querétaro, la asignación comienza desde el número 39 al 76.
+
+b) Para la demarcación notarial de San Juan del Río, la asignación comienza desde el número 12 al 22.
 
 c) Para la demarcación notarial de Cadereyta de Montes, la asignación comienza desde el número 3 al 4.
 

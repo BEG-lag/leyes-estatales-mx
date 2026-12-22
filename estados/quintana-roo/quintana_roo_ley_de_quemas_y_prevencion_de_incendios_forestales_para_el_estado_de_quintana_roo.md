@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2014-06-16'
 ---
 
 # Ley de Quemas y Prevención de Incendios Forestales para el Estado de Quintana Roo
@@ -492,9 +493,7 @@ Diputada Presidenta: Diputada Secretaria:
 
 Lic. Freyda Marybel Villegas Canché Profa. Maritza Aracelly Medina Díaz HISTORIAL DE DECRETOS DE REFORMA:
 
-Ley de Quemas y Prevención de Incendios Forestales para el
-
-(Ley publicada POE 30-04-2012. Decreto 108)
+Ley de Quemas y Prevención de Incendios Forestales para el Estado de Quintana Roo (Ley publicada POE 30-04-2012. Decreto 108)
 
 Fecha de publicación en el
 

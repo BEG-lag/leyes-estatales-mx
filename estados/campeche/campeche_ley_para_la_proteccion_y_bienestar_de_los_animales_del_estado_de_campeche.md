@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-10-09'
 ---
 
 # Ley para la Protección y Bienestar de los Animales del Estado de Campeche

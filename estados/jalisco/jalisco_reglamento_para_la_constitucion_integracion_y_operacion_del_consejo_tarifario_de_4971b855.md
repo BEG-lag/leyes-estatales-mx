@@ -1,5 +1,5 @@
 ---
-title: Reglamento para la Constitución, Integración y Operación del Consejo Tarifario del Organismo Público Descentralizado, Denominado Sistema Municipal de Agua Potalbe y Alcantarillado de Chapala
+title: Reglamento para la Constitución, Integración y Operación del Consejo Tarifario del Organismo Público Descentralizado, Denominado Sistema Municipal de Agua Potable y Alcantarillado de Chapala
 slug: jalisco_reglamento_para_la_constitucion_integracion_y_operacion_del_consejo_tarifario_de_4971b855
 kind: reglamento
 jurisdiction: Jalisco
@@ -8,12 +8,12 @@ articles: 36
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20para%20la%20Constituci%C3%B3n,%20Integraci%C3%B3n%20y%20Operaci%C3%B3n%20SIAPA%20Chapala.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2013-08-31'
 ---
 
-# Reglamento para la Constitución, Integración y Operación del Consejo Tarifario del Organismo Público Descentralizado, Denominado Sistema Municipal de Agua Potalbe y Alcantarillado de Chapala
+# Reglamento para la Constitución, Integración y Operación del Consejo Tarifario del Organismo Público Descentralizado, Denominado Sistema Municipal de Agua Potable y Alcantarillado de Chapala
 
 ### TÍTULO PRIMERO · Disposiciones Generales
 

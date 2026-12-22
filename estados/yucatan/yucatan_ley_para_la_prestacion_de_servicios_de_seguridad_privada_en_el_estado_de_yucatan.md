@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-10-20'
 ---
 
 # Ley para la Prestación de Servicios de Seguridad Privada en el Estado de Yucatán
@@ -568,7 +569,7 @@ Publicado en el Diario Oficial el 10 de Febrero de 2010
 
 ARTÍCULO ÚNICO.- Se reforma el artículo 2; se reforma las fracciones II y III del artículo 3; se reforman las fracciones I, II, III, V y se adiciona la fracción VI al artículo 4; se reforman los artículos 5 y 6; se reforma el primer párrafo y se adicionan los párrafos tercero y cuarto al artículo 7; se reforman los artículos 8, 9, 10, 11 y 12; se reforman las fracciones II, III y VII y se adiciona la fracción VIII del artículo 13; se reforman los artículos 14, 15, 16, 18, 19, 21, 23, 25, 27, 30, 31 y 34; se reforma el capítulo sexto para quedar como “De la Unidad Administrativa de Control de Servicios de Seguridad Privada” conteniendo el artículo 34 Bis; Se adiciona un Capitulo Séptimo denominado “De las Sanciones, de la Queja y del Recurso de Inconformidad” contiendo los artículos reformados del 35 al 40 y los artículos adicionados del 41 al 55; se adiciona un Capítulo Octavo denominado “De Los Prestadores del Servicio de Seguridad Privada con Registro Federal” que contiene el artículo 56 y se reforma el artículo segundo transitorio, todos de la Ley para la Prestación de Servicios de Seguridad Privada en el Estado de Yucatán, para quedar en los siguientes términos:
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 ARTÍCULO PRIMERO.- Este decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 

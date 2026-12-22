@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-26'
 ---
 
 # Ley de Asistencia Social para el Estado de Hidalgo
@@ -1079,8 +1080,6 @@ II. Implementar programas municipales en materia de asistencia social que atiend
 III. Garantizar, de manera permanente, la continuidad de los programas, proyectos y acciones en materia de asistencia social;
 
 IV. Conservar la infraestructura existente destinada a los programas en materia de asistencia social, o en su caso proporcionar los servicios en otros inmuebles que garanticen la continuidad de atención en beneficio de los sujetos que menciona esta ley;
-
-}
 
 V. Otorgar servicios y apoyo a la población sujeta de asistencia social que se menciona en esta ley, residentes en su municipio;
 

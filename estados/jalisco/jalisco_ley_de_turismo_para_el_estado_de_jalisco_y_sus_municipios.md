@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-11-15'
 ---
 
 # Ley de Turismo para el Estado de Jalisco y sus Municipios
@@ -297,8 +298,6 @@ VIII. La adecuada promoción turística en los ámbitos local, nacional e intern
 ###### Artículo 13.
 
 La Secretaría podrá emitir opinión técnica de los programas municipales en materia turística o sugerir mejoras a los mismos, cuando éstos se lo soliciten.
-
-.
 
 #### CAPÍTULO II · DE LAS RUTAS TURÍSTICAS
 
@@ -871,5 +870,3 @@ PUBLICACIÓN: 5 de junio de 2018 sec. VI.
 VIGENCIA: 6 de junio de 2018
 
 PAGE 1
-
-PAGE \\\* MERGEFORMAT 2

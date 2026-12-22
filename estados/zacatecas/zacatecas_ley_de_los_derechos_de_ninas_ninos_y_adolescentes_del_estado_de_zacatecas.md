@@ -94,9 +94,7 @@ XXII. Valores cívicos: son el conjunto de construcciones psicológicas y conduc
 
 *Fracción adicionada POG 09-01-2021 Decreto 413*
 
-CAPÍTULO II
-
-AUTORIDADES Y SUJETOS OBLIGADOS
+#### CAPÍTULO II · AUTORIDADES Y SUJETOS OBLIGADOS
 
 ###### Artículo 5.
 
@@ -168,7 +166,7 @@ El Estado y municipios deben adoptar las medidas legislativas y administrativas 
 
 XIII. Principio de vida libre de violencia: implica que niñas, niños y adolescentes tienen derecho a crecer y desarrollarse en un ambiente social y familiar libre de violencia física o psicológica. La familia, la sociedad y el Estado son corresponsables en el cumplimiento de este principio, respecto a cualquier acto que tenga relación directa o indirecta con el ejercicio de sus derechos.
 
-Ningún abuso, ni violación de sus derechos podrá́ considerarse válido ni justificado por la exigencia del cumplimiento de sus deberes;
+Ningún abuso, ni violación de sus derechos podrá considerarse válido ni justificado por la exigencia del cumplimiento de sus deberes;
 
 XIV. Principio de corresponsabilidad: de conformidad con el cual, la familia, la comunidad a la que pertenecen, las autoridades estatales, municipales y, en general, todos los integrantes de la sociedad, son corresponsables en el respeto y el auxilio para la protección de derechos de niñas, niños y adolescentes, así como garantizarles un nivel adecuado de vida;
 
@@ -178,7 +176,7 @@ XVI. Principio de accesibilidad: son las medidas pertinentes para asegurar el ac
 
 XVII. Otros principios rectores previstos en la Ley General.
 
-### TÍTULO SEGUNDO · DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES
+### TÍTULO SEGUNDO · DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES
 
 #### CAPÍTULO I · DERECHOS EN GENERAL
 
@@ -330,9 +328,7 @@ X. Los demás derechos que les reconozcan otros ordenamientos jurídicos.
 
 Las autoridades estatales y municipales, en el ámbito de sus respectivas competencias, adoptarán las medidas necesarias para garantizar estos derechos a todas las niñas, niños y adolescentes sin discriminación de ningún tipo o condición.
 
-CAPÍTULO II
-
-DERECHOS A LA VIDA, PRIORIDAD, IDENTIDAD IGUALDAD Y NO DISCRIMINACIÓN
+#### CAPÍTULO II · DERECHOS A LA VIDA, PRIORIDAD, IDENTIDAD IGUALDAD Y NO DISCRIMINACIÓN
 
 ###### Artículo 10.
 
@@ -366,7 +362,7 @@ Niñas, niños y adolescentes nacionales o extranjeros, podrán comprobar su ide
 
 Las autoridades estatales y municipales, a través del Registro Civil, tienen la obligación de:
 
-I. Facilitar la inscripción de forma inmediata de niñas, niños y adolescentes y a expedir de forma ágil y sin costo la primer copia certificada del acta correspondiente, así́ como a los repatriados que no cuenten con documentos de identidad;
+I. Facilitar la inscripción de forma inmediata de niñas, niños y adolescentes y a expedir de forma ágil y sin costo la primer copia certificada del acta correspondiente, así como a los repatriados que no cuenten con documentos de identidad;
 
 II. Disponer lo necesario para que madres o padres registren, sin distinción alguna en virtud de las circunstancias de su nacimiento;
 
@@ -626,9 +622,7 @@ Capítulo y artículos 29 Bis, 29 Ter, 29 Quáter,
 
 29 Quinquies y 29 Sexies adicionados POG 24-01-2026
 
-CAPÍTULO IV
-
-DERECHOS A UNA VIDA LIBRE DE VIOLENCIA, INTEGRIDAD PERSONAL Y PROTECCIÓN
+#### CAPÍTULO IV · DERECHOS A UNA VIDA LIBRE DE VIOLENCIA, INTEGRIDAD PERSONAL Y PROTECCIÓN
 
 ###### Artículo 30.
 
@@ -668,9 +662,7 @@ Las autoridades estatales y municipales deben garantizar que la seguridad públi
 
 En los casos en que niñas, niños y adolescentes sean víctimas de delitos se aplicarán las disposiciones de la Ley de Atención a Víctimas del Estado y demás disposiciones que resulten aplicables. En todo caso, los protocolos de atención deberán considerar su edad, desarrollo evolutivo, cognoscitivo y madurez para la implementación de las acciones de asistencia y protección respectivas, así como la reparación integral del daño.
 
-CAPÍTULO V
-
-DERECHOS DE PROTECCIÓN A LA INTIMIDAD Y RETENCIÓN ILÍCITA
+#### CAPÍTULO V · DERECHOS DE PROTECCIÓN A LA INTIMIDAD Y RETENCIÓN ILÍCITA
 
 ###### Artículo 32.
 
@@ -728,9 +720,7 @@ Cuando las autoridades estatales tengan conocimiento de casos de niñas, niños 
 
 Cuando una niña, niño o adolescente sea trasladado o retenido ilícitamente en territorio estatal o nacional, o haya sido trasladado legalmente pero retenido ilícitamente, las autoridades estatales y municipales, en el ámbito de sus respectivas competencias, estarán obligadas a coadyuvar en su localización, a través de los programas para la búsqueda, localización y recuperación, así como en la adopción de todas las medidas necesarias para prevenir que sufran mayores daños y en la sustanciación de los procedimientos de urgencia necesarios para garantizar su restitución inmediata, cuando la misma resulte procedente conforme a los tratados internacionales en materia de sustracción de menores.
 
-CAPÍTULO VI
-
-DERECHOS A LA SALUD, SEGURIDAD SOCIAL, ALIMENTOS Y SANO DESARROLLO INTEGRAL
+#### CAPÍTULO VI · DERECHOS A LA SALUD, SEGURIDAD SOCIAL, ALIMENTOS Y SANO DESARROLLO INTEGRAL
 
 ###### Artículo 34.
 
@@ -1254,7 +1244,7 @@ III. Ofrecer apoyos educativos y formativos para padres y familiares de niñas, 
 
 IV. Promover acciones interdisciplinarias para el estudio, diagnóstico temprano, tratamiento y rehabilitación de las discapacidades que en cada caso se necesiten, asegurando que sean accesibles a las posibilidades económicas de sus familiares;
 
-V. Fomentar centros educativos especiales y proyectos de educación especial que permitan a niñas, niños y adolescentes con discapacidad, integrarse en la medida de su capacidad a los sistemas educativos regulares. Disponer de cuidados elementales gratuitos, acceso a programas de estimulación temprana, servicios de salud, rehabilitación, esparcimiento, actividades ocupacionales, así́ como a la capacitación para el trabajo, para lo cual se promoverá́, de no contarse con estos servicios, a su creación;
+V. Fomentar centros educativos especiales y proyectos de educación especial que permitan a niñas, niños y adolescentes con discapacidad, integrarse en la medida de su capacidad a los sistemas educativos regulares. Disponer de cuidados elementales gratuitos, acceso a programas de estimulación temprana, servicios de salud, rehabilitación, esparcimiento, actividades ocupacionales, así como a la capacitación para el trabajo, para lo cual se promoverá, de no contarse con estos servicios, a su creación;
 
 VI. Dotar a las instalaciones que ofrezcan trámites y servicios a niñas, niños y adolescentes con discapacidad, de señalización en Braille y formatos accesibles de fácil lectura y comprensión y procurarán ofrecer otras medidas de asistencia e intermediarios, así como un intérprete o aquellos medios tecnológicos que les permitan obtener información de forma comprensible;
 
@@ -2014,7 +2004,7 @@ Cuando existan indicios de conflicto de intereses entre quienes ejerzan la repre
 
 ###### Artículo 111.
 
-Los particulares en ejercicio de su derecho a la libre asociación, podrán formar organizaciones, asociaciones y grupos dedicados a la protección y defensa de los derechos de niñas, niños y adolescentes. Las autoridades deben mantener constante comunicación con las mismas a través del Sistema de Protección Integral, con la salvedad de que ninguno de los actos que tales organizaciones lleven a cabo será́ supletoria, sustitutiva o subsidiaria de las obligaciones que conforme a la ley le corresponde al Estado y los municipios.
+Los particulares en ejercicio de su derecho a la libre asociación, podrán formar organizaciones, asociaciones y grupos dedicados a la protección y defensa de los derechos de niñas, niños y adolescentes. Las autoridades deben mantener constante comunicación con las mismas a través del Sistema de Protección Integral, con la salvedad de que ninguno de los actos que tales organizaciones lleven a cabo será supletoria, sustitutiva o subsidiaria de las obligaciones que conforme a la ley le corresponde al Estado y los municipios.
 
 ###### Artículo 112.
 
@@ -2036,7 +2026,7 @@ VII. Ofrecer instalaciones físicas en condiciones adecuadas de habitación, hig
 
 VIII. Potenciar la enseñanza acorde a su edad y circunstancias a fin de lograr la mejor preparación profesional;
 
-IX. Llevar un registro de los ingresos y egresos de niñas, niños y adolescentes atendidos, así́ como del seguimiento y evaluación;
+IX. Llevar un registro de los ingresos y egresos de niñas, niños y adolescentes atendidos, así como del seguimiento y evaluación;
 
 X. Contar con un proyecto o Plan de Atención Integral que describa el proceso y objetivos a desarrollar cada año, asimismo, los recursos técnicos, humanos y materiales indispensables para lograrlo;
 
@@ -2134,7 +2124,7 @@ El Parlamento Infantil contará con un Comité Organizador cuyos cargos serán h
 
 ###### Artículo 119.
 
-Por incumplir obligaciones o incurrir en prohibiciones señaladas en esta Ley, se sancionará de acuerdo a esta Ley, la Ley de Responsabilidades de los Servidores Públicos del Estado y Municipios de Zacatecas, y demás ordenamientos jurídicos aplicables.
+Por incumplir obligaciones o incurrir en prohibiciones señaladas en esta Ley, se sancionará de acuerdo a esta Ley, la Ley de Responsabilidades de los Servidores Públicos del Estado y Municipios de Zacatecas, y demás ordenamientos jurídicos aplicables.
 
 Respecto de un servidor público, personal de instituciones de salud, educación, deportiva o cultural, empleado o trabajador de establecimientos sujetos al control, administración o coordinación de aquellas, como centros de asistencia social o de cualquier otra índole de jurisdicción estatal, de acuerdo a sus funciones y responsabilidades y en el ámbito de sus respectivas competencias; se considerará como infracciones a la presente Ley:
 

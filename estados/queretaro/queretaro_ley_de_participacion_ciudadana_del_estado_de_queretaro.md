@@ -3,7 +3,7 @@ title: Ley de Participación Ciudadana del Estado de Querétaro
 slug: queretaro_ley_de_participacion_ciudadana_del_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2012-08-19'
+last_reform: '2025-02-21'
 articles: 116
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-044.pdf
 publisher: Legislatura del Estado de Querétaro
@@ -910,7 +910,7 @@ Si de la información que se presente para promover la ejecución de instrumento
 
 Artículo Primero. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado “La Sombra de Arteaga”.
 
-Artículo Segundo. Se abroga la Ley de Participación Ciudadana del Estado de Querétaro publicada en el Periódico Oficial del Gobierno del Estado “La Sombra de Arteaga” en fecha 19 de agosto de
+Artículo Segundo. Se abroga la Ley de Participación Ciudadana del Estado de Querétaro publicada en el Periódico Oficial del Gobierno del Estado “La Sombra de Arteaga” en fecha 19 de agosto de 2012.
 
 Artículo Tercero. Se derogan todas las disposiciones de igual o menor jerarquía que se opongan a la presente Ley.
 

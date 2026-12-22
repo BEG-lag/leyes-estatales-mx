@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-05-23'
 ---
 
 # Ley Orgánica de la Universidad Politécnica de la Zona Metropolitana de Guadalajara
@@ -496,11 +497,11 @@ PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicaci
 
 SEGUNDO. La Junta Directiva elaborará el Reglamento Interno de la Universidad dentro de un plazo máximo de seis meses, contados a partir de la fecha en que entre en vigor el presente ordenamiento. 28253
 
-TRANSITORIOS DEL DECRETO 28253/LXII/20
+**TRANSITORIOS DEL DECRETO 28253/LXII/20**
 
 ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
-TRANSITORIO DEL DECRETO 28400/LXII/21
+**TRANSITORIO DEL DECRETO 28400/LXII/21**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 

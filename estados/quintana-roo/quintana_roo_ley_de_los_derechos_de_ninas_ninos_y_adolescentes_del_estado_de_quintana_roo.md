@@ -4,15 +4,13 @@ slug: quintana_roo_ley_de_los_derechos_de_ninas_ninos_y_adolescentes_del_estado_
 kind: ley
 jurisdiction: Quintana Roo
 last_reform: '2024-12-09'
-articles: 126
+articles: 127
 source: https://documentos.congresoqroo.gob.mx/leyes/L97-XVIII-20241209-L1820241209045.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2024-12-09'
 ---
 
 # Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Quintana Roo
@@ -505,7 +503,9 @@ En consecuencia, niñas, niños y adolescentes deberán ser protegidos contra to
 
 Para tal efecto, el Sistema DIF Estatal establecerá programas permanentes y gratuitos de asistencia y atención integral a niñas, niños y adolescentes que hayan sido víctimas de maltrato físico y psicológico y abuso sexual.
 
-Artículos 34. Corresponde a quienes ejerzan la patria potestad, tutela o guarda y custodia de niñas, niños y adolescentes, la obligación primordial de adoptar prácticas de crianza positiva y de proporcionar, dentro de sus posibilidades y medios económicos, las condiciones de vida suficientes para su sano desarrollo, incluyendo su alimentación, con leche materna, de manera obligatoria en los primeros 6 meses de vida, y de manera preferencial, hasta los 2 años de edad, en los términos que dispongan las disposiciones aplicables.
+###### Artículo 34.
+
+Corresponde a quienes ejerzan la patria potestad, tutela o guarda y custodia de niñas, niños y adolescentes, la obligación primordial de adoptar prácticas de crianza positiva y de proporcionar, dentro de sus posibilidades y medios económicos, las condiciones de vida suficientes para su sano desarrollo, incluyendo su alimentación, con leche materna, de manera obligatoria en los primeros 6 meses de vida, y de manera preferencial, hasta los 2 años de edad, en los términos que dispongan las disposiciones aplicables.
 
 *Párrafo reformado POE 20-04-2022, 09-12-2024*
 
@@ -1969,7 +1969,7 @@ Diputada Presidenta: Diputado Secretario:
 
 Lic. Susana Hurtado Vallejo. Profr. Emilio Jiménez Ancona.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 115 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUINTANA ROO EL 29 DE DICIEMBRE DE 2017.
 
@@ -2073,7 +2073,7 @@ C. Issac Janix Alanis. Dra. Yohanet Teodula Torres Muñoz.
 
 DECRETO 208 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 03 DE ABRIL DE 2024.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO. El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -2099,7 +2099,7 @@ Diputado Presidente Diputada Secretaria
 
 C. Issac Janix Alanís. Lic. Guillermina Verdejo Rosas.
 
-DECRETO 045 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 09 DE DICIEMBRE DE
+DECRETO 045 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 09 DE DICIEMBRE DE 2024.
 
 **TRANSITORIOS**
 

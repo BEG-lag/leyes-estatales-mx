@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-08-29'
 ---
 
 # Ley de Transparencia y Acceso a la Información Pública del Estado de Sonora
@@ -2156,7 +2157,7 @@ A P É N D I C E
 
 LEY 81.- B.O. Edición Especial, de fecha 29 de agosto de 2025.
 
-Í N D I C E
+ÍNDICE
 
 LEY 1
 

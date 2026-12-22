@@ -8,7 +8,7 @@ articles: 54
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DEL%20INSTITUTO%20DE%20DEFENSORIA%20PUBLICA.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2023-06-18'
 ---
@@ -703,13 +703,11 @@ DIP. JORGE HERRERA DELGADO, PRESIDENTE.- DIP. ADÁN SORIA RAMÍREZ, SECRETARIO.-
 
 DECRETO 261, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 20 DE FECHA 8 DE MARZO DE 2009.
 
-\------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 281, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 50, DE FECHA 21 DE JUNIO DE 2009.
 
 SE REFORMAN LOS ARTÍCULOS: 15 FRACCIÓN II; 35; 42 EN SU FRACCIÓN II; PRIMERO TRANSITORIO Y SE ADICIONA UN ARTÍCULO SEXTO TRANSITORIO.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente decreto se publicará en el Periódico Oficial del Gobierno Constitucional del Estado de Durango y comenzará su vigencia, de conformidad con el contenido del artículo primero transitorio que se contiene en el decreto.
 
@@ -721,15 +719,13 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTA.- DIP. JUAN MORENO ESPINOZA, SECRETARIO.- DIP. MA. DE LOURDES BAYONA CALDERÓN, SECRETARIA.- RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 419, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 47, DE FECHA 10 DE DICIEMBRE DE 2009.
 
 ARTÍCULO PRIMERO.- Se reforman los artículos: primero, segundo, tercero y cuarto transitorios, del Decreto 261 del 18 de Febrero de 2009, publicado en el Periódico Oficial del Gobierno Constitucional del Estado de Durango, Nº 20, de fecha 8 de marzo de 2009.
 
 ARTÍCULO SEGUNDO.- Se reforman los artículos: primero y segundo transitorios, del Decreto 281, del 10 de junio de 2009, publicado en el Periódico Oficial del Gobierno Constitucional del Estado de Durango, N° 50, de fecha 21 de Junio de 2009.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo Primero.- El presente decreto se publicará en el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
 
@@ -742,8 +738,6 @@ El Ciudadano Gobernador Constitucional del Estado dispondrá se publique, circul
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (08) ocho días del mes de diciembre del año (2009) dos mil nueve.
 
 DIP. MARCO AURELIO ROSALES SARACCO, PRESIDENTE.- DIP. RENÉ CARREÓN GÓMEZ, SECRETARIO.- DIP. JULIO ALBERTO CASTAÑEDA CASTAÑEDA, SECRETARIO.- RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 158, LXVI LEGISLATURA, PERIÓDICO OFICIAL 7 EXTRAORDINARIO DE FECHA 6 DE MAYO DE 2014.
 
@@ -761,8 +755,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en la Ciudad de
 
 DIP. FERNANDO BARRAGÁN GUTIÉRREZ, PRESIDENTE; DIP. ISRAEL SOTO PEÑA, SECRETARIO, DIP. ALICIA GARCÍA VALENZUELA, SECRETARIA. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 272, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 23 DE FECHA 19 DE MARZO DE 2020.
 
 ARTICULO ÚNICO. - Se reforman el último párrafo del artículo 26 y las fracciones X, XI y XII del artículo 39 de la Ley del Instituto de Defensoría Pública del Estado de Durango.
@@ -779,8 +771,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MARIA ELENA GONZÁLEZ RIVERA, PRESIDENTA; DIP. NANCI CAROLINA VÁSQUEZ LUNA, SECRETARIA; DIP. MARIO ALFONSO DELGADO MENDOZA, SECRETARIO.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 326, LXIX LEGISLATURA, PERIODICO OFICIAL No. 23 DE FECHA 19 DE MARZO DE 2023.
 
 ARTÍCULO ÚNICO. – Se adiciona un párrafo a la fracción X del artículo 39 de la Ley del Instituto de Defensoría Pública del Estado de Durango.
@@ -796,8 +786,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (28) veintiocho días del mes de febrero del año (2023) dos mil veintitrés.
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 389, LXIX LEGISLATURA, PERIODICO OFICIAL No. 49 DE FECHA 18 DE JUNIO DE 2023.
 

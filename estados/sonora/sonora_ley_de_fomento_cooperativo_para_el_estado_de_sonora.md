@@ -6,10 +6,12 @@ jurisdiction: Sonora
 last_reform: '2024-10-15'
 articles: 31
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/11/Xl4gilkp4VshR3Fe3RCREnR6H0oYgpX.docx
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-10-15'
 ---
 
 # Ley de Fomento Cooperativo para el Estado de Sonora
@@ -396,7 +398,7 @@ ARTÍCULO CUARTO.- El Titular del Poder Ejecutivo del Estado de Sonora, deberá 
 
 ARTÍCULO QUINTO.- El Gobierno del Estado de Sonora adecuará dentro de los 15 días siguientes a la publicación del presente decreto, sus ordenamientos de adquisiciones, arrendamientos y obra pública para que las cooperativas accedan en igualdad de circunstancias a los procedimientos de licitación, invitación y asignación de los bienes y servicios que produzcan o comercien.
 
-T R A N S I T O R I O S DEL DECRETO 176
+**TRANSITORIOS DEL DECRETO 176**
 
 ARTICULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -408,7 +410,7 @@ LEY 247.- B.O. No. 17, sección III, de fecha 01 de marzo de 2021.
 
 DECRETO No. 176; B. O. Edición Especial, de fecha 15 de octubre de 2024, que reforman los artículos 2, fracciones VI y VII; fracciones V y VI; y se adicionan una fracción VIII al artículo 2, una fracción VII al artículo 7, un inciso E) al artículo 9.
 
-I N D I C E
+INDICE
 
 LEY 7
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-11-20'
 ---
 
 # Ley de Planeación del Estado de Durango
@@ -702,19 +703,15 @@ El Secretario General de Gobierno, Lic. Gustavo Rivera Ramos.- Rúbrica.
 
 DECRETO 14, 57 LEGISLATURA, PERIODICO OFICIAL 10, FECHA 1987/02/01.
 
-\------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 58, 63 LEGISLATURA, PERIODICO OFICIAL No. 51 DE FECHA 23/12/2004.
 
 SE REFORMAN LOS ARTÍCULOS 5º, 9º, 28º 43º Y 46º; SE ADICIONA UN CAPÍTULO SÉPTIMO, DENOMINADO “DEL COMITÉ DE PLANEACIÓN PARA EL DESARROLLO DEL ESTADO DE DURANGO”, CON SUS CORRESPONDIENTES ARTÍCULOS 54º, 55º, 56º, 57º, 58º, 59º, 60º, 61º, 62º Y 63º; Y SE RECORRE EL CAPÍTULO SÉPTIMO DENOMINADO “DE LAS RESPONSABILIDADES” PARA QUEDAR COMO CAPÍTULO OCTAVO.
-
-\--------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 266, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 23 DE FECHA 19 DE MARZO DE 2009.
 
 SE REFORMA EL ARTÍCULO 30º.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
 
@@ -726,13 +723,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. JORGE HERRERA DELGADO, PRESIDENTE.- DIP. ADÁN SORIA RAMÍREZ, SECRETARIO.- DIP. FERNANDO ULISES ADAME DE LEÓN, SECRETARIO.- RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 475, LXV LEGISLATURA, PERIÓDICO OFICIAL No. 7 EXT., DE FECHA 9 DE ABRIL DE 2013.
 
 ARTÍCULO SEGUNDO.- Se reforman los artículos 3, 5, 8, 9, 10, 11, 12, 13, 27, 28, 30, 43, 46, 54, 55 y 58 de la Ley de Planeación del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. El presente decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -754,13 +749,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. ADRIÁN VALLES MARTÍNEZ.-PRESIDENTE, DIP. ALEONSO PALACIO JAQUEZ.-SECRETARIO, DIP. KARLA ALEJANDRA ZAMORA GARCÍA.-SECRETARIA. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 136, LXVII LEGISLATURA, PERIODICO OFICIAL No. 38 DE FECHA 11 DE MAYO DE 2017.
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 1, 2, 4, 5, 7, 8, 9 fracción II; 11 fracción I; 12 fracción III; 18, 22, 28 fracción I; 36 primer párrafo; 38, 49, 54 fracciones III y IV; 57, 59 fracción III; 61 fracción II y 62 fracción II; se cambia la denominación de los Capítulos Segundo y Cuarto, todos de la Ley de Planeación del Estado de Durango, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -773,8 +766,6 @@ El Ciudadano Gobernador del Estado sancionará, promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo. a los (05) cinco días del mes de abril de (2017) dos mil diecisiete.
 
 DIP. GINA GERARDINA CAMPUZANO GONZÁLEZ, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. MAR GRECIA OLIVA GUERRERO, SECRETARIA. RÚBRICAS.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 244, LXVII LEGISLATURA, PERIODICO OFICIAL No. 92 DE FECHA 16 DE NOVIEMBRE DE 2017.
 
@@ -792,8 +783,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE; DIP. Rosa maría Triana martínez, SECRETARIa; DIP. Elia estrada macias, SECRETARIA. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 408, LXVII LEGISLATURA, PERIODICO OFICIAL No. 57 DE FECHA 19 DE JULIO DE 2018.
 
 **ARTÍCULOS TRANSITORIOS**
@@ -807,8 +796,6 @@ El Ciudadano Gobernador del Estado sancionará, promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo. a los (30) treinta días del mes de Mayo de (2018) dos mil dieciocho.
 
 DIP. JESÚS EVER MEJORADO REYES, PRESIDENTE; DIP. OMAR MATA VALADEZ, SECRETARIO; DIP. marisol peña rodríguez, SECRETARIA. RÚBRICAS.
-
-\--------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 77, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 26 DE FECHA 31 DE MARZO DE 2019.
 
@@ -824,8 +811,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. LUIS IVÁN GURROLA VEGA, PRESIDENTE; DIP. MA., ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. FRANCISCO JAVIER IBARRA JAQUEZ, SECRETARIO. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 551, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 48 BIS DE FECHA 17 DE JUNIO DE 2021.
 
 UNICO. – Se reforma el primer párrafo y la fracción I del artículo 34 de la Ley de Planeación del estado de Durango.
@@ -840,13 +825,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MARIA ELENA GONZÁLEZ RIVERA, PRESIDENTE; DIP. NANCI CAROLINA VÁSQUEZ LUNA, SECRETARIA; DIP. RAMÓN ROMÁN VÁZQUEZ, SECRETARIO. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 251, LXIX LEGISLATURA, PERIODICO OFICIAL No. 93 BIS DE FECHA 20 DE NOVIEMBRE DE 2022.
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 5 segundo párrafo; 6 segundo párrafo; 9 primer párrafo y se modifican las fracciones V, IX, X y XII; 10 primer párrafo; se modifica la fracción II, IV y VII del artículo 11; se modifica el primer párrafo y las fracciones II y IV del artículo 12, 28 fracciones I y IV; 46 y 49 primer párrafo; 55 se deroga la fracciones II y se reforma la III y IV; Se adicionan la fracción III y se recorren las subsecuentes del artículo 9; se adiciona la fracción VI y VIII y se recorren las subsecuentes del artículo 11; se adicionan las fracciones III y IV y se recorren las subsecuentes del artículo 12; todos de la Ley de Planeación del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. El presente decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 

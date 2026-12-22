@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-05-08'
 ---
 
 # Ley de Cultura de la Legalidad del Estado Libre y Soberano de Quintana Roo
@@ -310,7 +311,7 @@ Diputado Presidente: Diputada Secretaria:
 
 Profr. Manuel Jesús Tzab Castro. Lic. Alondra Maribell Herrera Pavón.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 122 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO DE QUINTANA ROO, EL 08 DE MAYO DE 2025.
 

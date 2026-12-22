@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2015-04-17'
+audit_note: La Ley para la Protección y Defensa de los Derechos de Niñas, Niños y Adolescentes del estado (Periódico Oficial, 17-04-2015) la abrogó, salvo lo que se refiere a la estructura y atribuciones de la Procuraduría, que siguen hasta que se expida su ley orgánica. Falta confirmar si ya se expidió.
 ---
 
 # Ley de Protección y Defensa de los Derechos de los Menores y la Familia en el Estado de Baja California
@@ -952,7 +954,7 @@ Artículo 41.- Fue reformado por Decreto No. 512, publicado en el Periódico Ofi
 
 ARTICULO SEGUNDO TRANSITORIO DEL DECRETO No. 302, POR EL QUE SE REFORMA LA FRACCIÓN FRACCIÓN VI DEL ARTÍCULO 5, PUBLICADO EN EL PERIODICO OFICIAL No. 51, SECCION II, TOMO CXVI, EXPEDIDO POR LA H. XIX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSE GUADALUPE OSUNA MILLAN 2007-2013.
 
-ARTÍCULO TRANSITORIO:
+**ARTÍCULO TRANSITORIO:**
 
 ÚNICO.- Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -988,7 +990,7 @@ JOSE FRANCISCO BLAKE MORA
 
 ARTICULO UNICO TRANSITORIO DEL DECRETO NO. 109, POR EL QUE SE APRUEBA LA REFORMA A LOS ARTÍCULOS 5, 12, 13 Y 14, PUBLICADO EN EL PERIODICO OFICIAL NO. 51, TOMO CXVIII, DE FECHA 28 DE OCTUBRE DE 2011, SECCION II, EXPEDIDO POR LA H. XX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSE GUADALUPE OSUNA MILLAN 2007-2013.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 PRIMERO.- Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -1024,7 +1026,7 @@ CUAUHTEMOC CARDONA BENAVIDES
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 202, POR EL QUE SE APRUEBAN LAS REFORMAS A LOS ARTÍCULOS 4, 12, Y 21, PUBLICADO EN EL PERIÓDICO OFICIAL No. 25, TOMO CXIX, DE FECHA 01 DE JUNIO DE 2012, EXPEDIDO POR LA H. XX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSE GUADALUPE OSUNA MILLAN 2007-2013.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- Las presentes reformas entrarán en vigor a los sesenta días siguientes de su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -1136,7 +1138,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO UNICO TRANSITORIO DEL DECRETO No. 480, POR EL QUE SE REFORMAN LOS ARTÍCULOS 16, 20 Y 38, PUBLICADO EN EL PERIÓDICO OFICIAL No. 29, TOMO CXX, DE FECHA 28 DE JUNIO DE 2013, EXPEDIDO POR LA H. XX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSÉ GUADALUPE OSUNA MILLÁN 2007-2013;
 
-ARTíCULO TRANSITORIO
+**ARTíCULO TRANSITORIO**
 
 Único: Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 

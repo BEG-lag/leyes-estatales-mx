@@ -3,7 +3,6 @@ title: Decreto por el que se crea la Central de Abasto de Villahermosa
 slug: tabasco_decreto_por_el_que_se_crea_la_central_de_abasto_de_villahermosa
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2026-08-08'
 articles: 13
 source: https://congresotabasco.gob.mx/wp-content/uploads/2026/08/Decreto-por-el-que-se-crea-la-Central-de-Abasto-de-Villahermosa.pdf
 publisher: H. Congreso del Estado de Tabasco

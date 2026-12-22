@@ -8,7 +8,7 @@ articles: 49
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/SANVEGETAL040816.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2016-08-04'
 ---
@@ -515,7 +515,7 @@ Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la
 
 Residencia del Poder Ejecutivo Estatal, al primer día del mes de agosto del año dos mil dieciséis.
 
-A t e n t a m e n t e Dr. Javier Duarte de Ochoa Gobernador del Estado
+Atentamente Dr. Javier Duarte de Ochoa Gobernador del Estado
 
 Rúbrica.
 

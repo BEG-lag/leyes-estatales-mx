@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Michoacán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2019-08-28'
 ---
 
 # Ley para Prevenir, Atender y Erradicar la Trata de Personas y para la Protección y Asistencia de las Víctimas en el Estado de Michoacán de Ocampo
@@ -68,6 +69,8 @@ X. Prohibición de devolución o expulsión. Las víctimas no serán repatriadas
 
 Para los efectos de la presente ley se entenderá por:
 
+(F. DE E., P.O. 15 DE MAYO DE 2017)
+
 I. Abuso de poder: Aprovechamiento que realiza el sujeto activo derivado de una relación o vínculo familiar, sentimental, de confianza, de custodia, laboral, formativo, educativo, de cuidado, religioso o de cualquier otro que implique dependencia o subordinación de la víctima respecto al victimario, incluyendo a quien tenga un cargo público o se ostente de él;
 
 (F. DE E., P.O. 15 DE MAYO DE 2017)
@@ -101,6 +104,8 @@ VIII. Ley General: Ley General para Prevenir, Sancionar y Erradicar los Delitos 
 (F. DE E., P.O. 15 DE MAYO DE 2017)
 
 IX. Ley: Ley para Prevenir, Atender y Erradicar la Trata de Personas y para la Protección y Asistencia de las Victimas en el Estado de Michoacán de Ocampo;
+
+(F. DE E., P.O. 15 DE MAYO DE 2017)
 
 X. Municipios: Los municipios del Estado de Michoacán de Ocampo;
 

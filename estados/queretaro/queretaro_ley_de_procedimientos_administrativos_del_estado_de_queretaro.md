@@ -3,7 +3,7 @@ title: Ley de Procedimientos Administrativos del Estado de Querétaro
 slug: queretaro_ley_de_procedimientos_administrativos_del_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2024-01-01'
+last_reform: '2023-12-27'
 articles: 123
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-047.pdf
 publisher: Legislatura del Estado de Querétaro
@@ -944,7 +944,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉ
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO DEL ESTADO DE QUERÉTARO, A LOS NUEVE DÍAS DEL MES DE DICIEMBRE DEL AÑO DOS MIL OCHO.
 
-A T E N T A M E N T E LV LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
+ATENTAMENTE LV LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
 DIP. MIGUEL MARTÍNEZ PEÑALOZA PRESIDENTE Rúbrica
 

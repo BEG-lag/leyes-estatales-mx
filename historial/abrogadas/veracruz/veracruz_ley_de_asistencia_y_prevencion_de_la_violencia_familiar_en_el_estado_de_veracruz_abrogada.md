@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2020-09-23'
 audit_note: Ley de Asistencia y Prevención de la Violencia Familiar en el Estado de Veracruz.( ABROGADA por la Ley de Prevención, Atención y Asistencia de la Violencia Fami
 ---
 
@@ -233,7 +234,9 @@ DECRETO 258 G.O. 15 AGOSTO DE 2005
 
 QUE REFORMA LOS ARTÍCULOS 140 Y 233 DEL CÓDIGO PENAL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE; LAS FRACCIONES II Y III DEL ARTÍCULO 2 DE LA LEY DE ASISTENCIA Y PREVENCIÓN DE LA VIOLENCIA FAMILIAR EN EL ESTADO DE VERACRUZ; EL PÁRRAFO SEGUNDO DEL ARTÍCULO 254 TER Y QUE ADICIONA LA FRACCIÓN VII AL ARTÍCULO 373 DEL CÓDIGO CIVIL PARA EL ESTADO LIBRE Y SOBERANO DE VERACRUZ DE IGNACIO DE LA LLAVE REFORMA Artículo segundo. Se reforman las fracciones II y III del artículo 2 de la Ley de 1 Asistencia y Prevención de la Violencia Familiar en el Estado de Veracruz.
 
-TRANSITORIOS Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del gobierno del estado.
+**TRANSITORIOS**
+
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del gobierno del estado.
 
 Segundo. Se derogan todas las disposiciones legales que se opongan al presente Decreto.
 
@@ -257,7 +260,9 @@ DECRETO 276 G.O. 8 DE AGOSTO DE 2019
 
 QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DEL CÓDIGO DE PROCEDIMIENTOS CIVILES, ASÍ COMO DE LAS LEYES DE MEDIOS ALTERNATIVOS PARA LA SOLUCIÓN DE CONFLICTOS, DE ASISTENCIA Y PREVENCIÓN DE LA VIOLENCIA FAMILIAR Y DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA, TODOS LOS ORDENAMIENTOS DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE EN MATERIA DE RESTRICCIÓN DEL USO DE CONCILIACIÓN, MEDIACIÓN Y EN GENERAL, TODAS LAS FORMAS DE REFORMA TERMINACIÓN DE PROCEDIMIENTOS EN CASOS DE VIOLENCIA FAMILIAR O DE GÉNERO CONTRA LAS MUJERES Y NIÑAS 3 ARTÍCULO TERCERO. Se reforman el párrafo segundo del artículo 17, así como el artículo 18, ambos de la Ley de Asistencia y Prevención de la Violencia Familiar en el Estado de Veracruz de Ignacio de la Llave.
 
-TRANSITORIOS PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado de Veracruz de Ignacio de la Llave.
+**TRANSITORIOS**
+
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Estado de Veracruz de Ignacio de la Llave.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto. GACETA OFICIAL DEL ESTADO, TOMO CC, NUM EXT 316 https://sisdti.segobver.gob.mx/siga/doc\_gaceta.php?id=2260 NOTA:
 

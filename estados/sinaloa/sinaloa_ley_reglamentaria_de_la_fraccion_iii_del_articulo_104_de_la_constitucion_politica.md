@@ -8,8 +8,9 @@ articles: 54
 source: https://gaceta.congresosinaloa.gob.mx:3001/pdfs/leyes/Leyword_132.docx
 publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '1998-10-16'
 ---
 
 # Ley Reglamentaria de la Fracción III, del Artículo 104 de la Constitución Política

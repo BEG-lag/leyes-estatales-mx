@@ -3,7 +3,7 @@ title: Ley Estatal del Derecho de las Mujeres a una Vida Libre de Violencia
 slug: chihuahua_ley_estatal_del_derecho_de_las_mujeres_a_una_vida_libre_de_violencia
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2023-12-20'
+last_reform: '2026-07-01'
 articles: 73
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/129.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -1334,7 +1334,7 @@ Decreto publicado el 25 de septiembre de 2010 en el P.O.E. No. 77
 
 ARTÍCULO DECIMOSEXTO.- Se deroga el artículo 31, y se reforman los artículos 1, fracción VII; 17, fracción III; 25, fracción III y 30, todos ellos de la de la Ley Estatal del Derecho de las Mujeres a una Vida Libre de Violencia.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- La reforma prevista en el presente Decreto, entrará en vigor el día cinco de octubre de dos mil diez, previa su publicación en el Periódico Oficial del Estado.
 
@@ -1392,7 +1392,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO QUINCUAGÉSIMO SEXTO.- Se reforman los artículos 17, fracción III y 32 de la Ley Estatal del Derecho de las Mujeres a una Vida Libre de Violencia.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -1450,7 +1450,7 @@ Publicado en el Periódico Oficial del Estado No. 14 del 18 de febrero de 2017
 
 ARTÍCULO TERCERO.- Se reforma la Ley Estatal del Derecho de las Mujeres a una Vida Libre de Violencia, expedida mediante el Decreto No. 664/06 I P.O., en sus artículos 17, fracciones II, III y VII; 29, párrafo primero; y 30, fracción XII.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1514,7 +1514,7 @@ ARTÍCULO SEGUNDO.- Se reforman los artículos 18, fracción XVIII; 88; 131, fra
 
 ARTÍCULO TERCERO.- Se reforman los artículos 16; y 61, fracción VIII. Se adicionan a los artículos 11, el párrafo segundo; 17, la fracción X; y 19 BIS; todos de la Ley que Regula la Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día 01 de enero del año 2022.
 
@@ -1529,8 +1529,6 @@ PRESIDENTA. DIP. BLANCA GÁMEZ GUTIÉRREZ. Rúbrica. SECRETARIA. DIP. ROCIO GUAD
 Por tanto mando se imprima, publique, circule y se le dé el debido cumplimiento.
 
 En la Ciudad de Chihuahua, Palacio de Gobierno del Estado, a los veintiséis días del mes del mes de agosto del año dos mil veintiuno.
-
-.
 
 EL GOBERNADOR CONSTITUCIONAL DEL ESTADO. LIC. JAVIER CORRAL JURADO. Rúbrica. EL SECRETARIO GENERAL DE GOBIERNO. MTRO. LUIS FERNANDO MESTA SOULÉ. Rúbrica.
 
@@ -1590,7 +1588,7 @@ Publicado en el Periódico Oficial del Estado No. 42 del 27 de mayo de 2026
 
 ARTÍCULO ÚNICO.- Se REFORMAN los artículos 27, fracción XII; 31, 33 y 35, fracción VIII; y se ADICIONAN a los artículos 27, la fracción XIII; 35, las fracciones IX y X, y el artículo 35 Ter, todos de la Ley Estatal del Derecho de las Mujeres a una Vida Libre de Violencia.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Chihuahua.
 
@@ -1628,18 +1626,18 @@ CAPÍTULO OCTAVO DE LOS CENTROS DE REHABILITACIÓN PARA AGRESORES | DEL 47 AL 50
 
 TRANSITORIOS | DEL PRIMERO AL CUARTO
 
-TRANSITORIOS DEL DECRETO No. 1142-2010 XII P.E. | DEL PRIMERO AL NOVENO
+**TRANSITORIOS DEL DECRETO No. 1142-2010 XII P.E. | DEL PRIMERO AL NOVENO**
 
-TRANSITORIOS DEL DECRETO No. 859-2012 VII P.E. | DEL PRIMERO AL SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 859-2012 VII P.E. | DEL PRIMERO AL SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0215/2016 I P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0215/2016 I P.O. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLYC/0749/2020 IX P.E. | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLYC/0749/2020 IX P.E. | DEL PRIMERO AL CUARTO**
 
-TRANSITORIOS DEL DEC. LXVI/RFLEY/1051/2021 XIII P.E. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DEC. LXVI/RFLEY/1051/2021 XIII P.E. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DEC. LXVI/RFLYC/0650/2023 I P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DEC. LXVI/RFLYC/0650/2023 I P.O. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DEC. LXVIII/RFLEY/0493/2026 II O,I, | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DEC. LXVIII/RFLEY/0493/2026 II O,I, | PRIMERO Y SEGUNDO**

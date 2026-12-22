@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-31'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Hacienda del Municipio Chichimilá, Yucatán
@@ -2060,7 +2062,7 @@ Artículo segundo.- El cobro de los derechos, así como las tasas, cuotas y tari
 
 Artículo tercero.- En el caso, que el Ayuntamiento de Chichimilá no cuente con reglamentos y demás normativas, se aplicará supletoriamente lo establecido en los reglamentos y leyes estatales para los cobros correspondientes.
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 

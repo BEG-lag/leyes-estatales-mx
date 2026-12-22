@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-22'
 ---
 
 # Ley del Fondo para el Mejoramiento de la Administración de Justicia del Estado de Quintana Roo
@@ -262,9 +263,9 @@ Diputado Presidente: Diputado Secretario.
 
 Nelson Lezama Mendoza. Manuel J. Tacu Escalante.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
-DECRETO 094 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 29 DE AGOSTO DE
+DECRETO 094 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 29 DE AGOSTO DE 2023.
 
 **TRANSITORIOS**
 

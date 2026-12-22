@@ -3,7 +3,6 @@ title: Ley de Control Constitucional Reglamentaria del Artículo 61 de la Consti
 slug: tabasco_ley_de_control_constitucional_reglamentaria_del_articulo_61_de_la_constitucion_p_6b10c93d
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2017-12-15'
 articles: 89
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-de-Control-Constitucional-Reglamntaria-del-Articulo-61-de-la-Constitucion-Politica-del-Estado.pdf
 publisher: H. Congreso del Estado de Tabasco

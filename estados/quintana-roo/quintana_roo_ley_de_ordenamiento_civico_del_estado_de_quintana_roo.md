@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-06-06'
 ---
 
 # Ley de Ordenamiento Cívico del Estado de Quintana Roo
@@ -506,11 +507,11 @@ Diputada Presidenta: Diputada Secretaria:
 
 Lic. Freyda Marybel Villegas Canché Profa. Maritza Aracelly Medina Díaz
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 EL DECRETO 126 DE LA XIV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 04 DE JUNIO DE 2014.
 
-**T R A N S I T O R I O S.**
+**TRANSITORIO S.**
 
 ÚNICO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 

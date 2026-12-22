@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2008-12-27'
 ---
 
 # Ley de Hacienda del Municipio de Calotmul, Yucatán
@@ -1310,7 +1311,7 @@ ARTÍCULO PRIMERO.- A partir de la entrada en vigor de la presente Ley quedan si
 
 ARTÍCULO SEGUNDO.- El cobro de los derechos, así como las tasas, cuotas y tarifas aplicables a los servicios que a la fecha de la publicación de la presente Ley, no hayan sido transferidos formalmente al Ayuntamiento por el Gobierno del Estado, entrarán en vigor hasta la celebración del convenio respectivo.
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 ARTÍCULO PRIMERO.- El presente Decreto y las Leyes contenidas en él, entrarán en vigor el día primero de enero del año dos mil ocho previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 

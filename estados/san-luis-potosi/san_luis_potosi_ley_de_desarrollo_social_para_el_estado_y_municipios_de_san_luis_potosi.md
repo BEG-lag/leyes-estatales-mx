@@ -4,15 +4,13 @@ slug: san_luis_potosi_ley_de_desarrollo_social_para_el_estado_y_municipios_de_sa
 kind: ley
 jurisdiction: San Luis Potosí
 last_reform: '2026-06-09'
-articles: 60
+articles: 61
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/06/Ley%20de%20Desarrollo%20Social%20para%20el%20Estado%20y%20Municipios%20%28al%2009%20de%20junio%20de%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2026-06-09'
 ---
 
 # Ley de Desarrollo Social para el Estado y Municipios de San Luis Potosi
@@ -787,7 +785,9 @@ El Estado y los municipios deberán hacer públicos en sus respectivos portales 
 
 #### CAPITULO I · De la Participación de los Beneficiarios y de la Sociedad
 
-ARTICULÓ 41. El Gobierno del Estado y los ayuntamientos garantizarán el derecho de los beneficiarios y de la sociedad, a participar de manera corresponsable en la instrumentación de su política de desarrollo social.
+###### Artículo 41.
+
+El Gobierno del Estado y los ayuntamientos garantizarán el derecho de los beneficiarios y de la sociedad, a participar de manera corresponsable en la instrumentación de su política de desarrollo social.
 
 ###### ARTICULO 42.
 

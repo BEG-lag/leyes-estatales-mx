@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-09-02'
 ---
 
 # Ley Electoral y de Partidos Políticos del Estado de Tabasco
@@ -23,6 +24,8 @@ audit_date: '2026-12-19'
 1\. Esta Ley es de orden público y de observancia general en el Estado de Tabasco. De conformidad con la distribución de competencias que establecen la Constitución \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 Federal, la Constitución local y las leyes generales en materia electoral, regula lo relativo a:
+
+*Reformado P.O. Extraordinario 174 17-Agosto-2020*
 
 I. Los derechos y obligaciones político-electorales de las ciudadanas y los ciudadanos;
 
@@ -152,6 +155,8 @@ Puede manifestarse en cualquiera de los tipos de violencia reconocidos en la Ley
 
 ###### ARTÍCULO 5.
 
+*Reformado P.O. Extraordinario 174 17-Agosto-2020*
+
 1\. Votar en las elecciones constituye un derecho y una obligación, que se ejerce para integrar los órganos de elección popular del Estado y de los Municipios. También es derecho de las ciudadanas y los ciudadanos y obligación para los Partidos Políticos la igualdad de oportunidades y la paridad entre hombres y mujeres para tener acceso a cargos de elección popular.
 
 2\. El voto es universal, libre, secreto, directo, personal e intransferible.
@@ -213,6 +218,8 @@ ellos libre e individualmente. Ninguna ciudadana o ciudadano podrá estar afilia
 2\. En ningún caso, los informes, juicios, opiniones o conclusiones de las observadoras y los observadores tendrán efectos jurídicos sobre el proceso electoral y sus resultados. \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ###### ARTÍCULO 10.
+
+*Reformado P.O. Extraordinario 174 17-Agosto-2020*
 
 1\. Es obligación de las ciudadanas y los ciudadanos integrar las mesas directivas de casillas en los términos establecidos en la Ley.
 
@@ -368,6 +375,8 @@ II. Cociente natural. Es el resultado de restar a la votación estatal emitida e
 
 repartir, que se obtiene después de haber deducido de las catorce curules por asignar, las diputaciones otorgadas mediante porcentaje mínimo;
 
+*Reformado P.O. Extraordinario 174 17-Agosto-2020*
+
 III. Cociente rectificado: Es el resultado de restar a la votación estatal emitida, el total de votos utilizados por los Partidos Políticos para alcanzar el porcentaje mínimo, y el total de votos obtenidos por el Partido Político al que se le hubiese aplicado alguno de los límites establecidos en las fracciones IV o V del artículo 14 de la Constitución Local, y dividir el resultado de esta operación, entre el número de diputaciones por asignar, que se obtiene después de haber deducido de las catorce curules por repartir, las diputaciones asignadas mediante porcentaje mínimo y las asignadas al Partido Político al que se le hubiese aplicado alguno de los límites establecidos en las referidas fracciones IV o V, y
 
 IV. Resto mayor: Es el remanente más alto entre los restos de las votaciones de cada Partido Político, una vez hecha la asignación de curules, aplicando el cociente natural o, en su caso, el cociente rectificado. El resto mayor se utilizará cuando aún hubiese diputaciones por distribuir.
@@ -438,6 +447,8 @@ V. En el supuesto de que al realizar la distribución de diputaciones conforme a
 
 ###### ARTÍCULO 23.
 
+*Reformado P.O. Extraordinario 174 17-Agosto-2020*
+
 1\. Los Ayuntamientos de los Municipios deberán tener regidurías conforme el Principio de Representación Proporcional de acuerdo a los requisitos y reglas de asignación que establece esta Ley.
 
 *Reformado P.O. Extraordinario 174 17-Agosto-2020*
@@ -477,6 +488,8 @@ V. En el supuesto de que al realizar la distribución de diputaciones conforme a
 I. Porcentaje mínimo. Es el equivalente al tres por ciento de la votación válida emitida en la elección de regidoras y regidores por el principio de representación proporcional; \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 II. Votación Total Emitida. Es el total de los votos depositados en las urnas para regidoras y regidores;
+
+*Reformado P.O. Extraordinario 174 17-Agosto-2020*
 
 III. Votación Municipal Emitida. Es la que resulte de restar a la votación total emitida los votos a favor de las candidatas y los candidatos no registrados, de las candidatas y los candidatos independientes, de los partidos que no hayan obtenido el tres por ciento de la votación y los votos nulos. Se restarán también los votos del partido o planilla de candidatas o candidatos independientes que haya obtenido la votación mayoritaria o, en caso de haber coalición, los de los partidos que hayan obtenido regidurías mediante el convenio suscrito;
 
@@ -1011,6 +1024,8 @@ III. Mantener el mínimo de afiliados en los municipios o distritos electorales 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 IV. Ostentarse con la denominación, emblema, color o colores que tengan registrados, los cuales no podrán ser iguales o semejantes a los utilizados por Partidos Políticos existentes;
+
+*Reformado P.O. Extraordinario 174 17-Agosto-2020*
 
 V. Cumplir con sus normas de afiliación y militancia y observar los procedimientos que señalen sus estatutos para la postulación de candidaturas;
 
@@ -1824,6 +1839,8 @@ La conformación del mismo deberá garantizar el principio de paridad de género
 
 ###### ARTÍCULO 108.
 
+*Reformado P.O. Extraordinario 174 17-Agosto-2020*
+
 1\. En caso que ocurra la vacante de Consejera o Consejero Presidente o electoral del Consejo Estatal, el Consejo General del Instituto Nacional Electoral hará la designación correspondiente de acuerdo a lo establecido en la Ley General.
 
 ###### ARTÍCULO 109.
@@ -2120,6 +2137,8 @@ XVI. Las demás que le confieran esta Ley y otros ordenamientos aplicables.
 
 ###### ARTÍCULO 117.
 
+*Reformado P.O. Extraordinario 174 17-Agosto-2020*
+
 1\. La Secretaria o Secretario Ejecutivo del Instituto Estatal lo es también del Consejo Estatal; coordina la Junta General, conduce la administración y supervisa el desarrollo adecuado de las actividades de los órganos ejecutivos y técnicos del Instituto Estatal.
 
 *Reformado P.O. Extraordinario 174 17-Agosto-2020*
@@ -2185,6 +2204,8 @@ XVIII. Proveer a los órganos del Instituto Estatal de elementos primordiales pa
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 XIX. Participar en los convenios que se celebren con las autoridades competentes respecto a la información y documentos que habrá de aportar la Dirección Ejecutiva del Registro Federal de Electores para los procesos electorales locales;
+
+*Reformado P.O. Extraordinario 174 17-Agosto-2020*
 
 *Reformado P.O. Extraordinário 167 26-Junio-2020*
 
@@ -2974,6 +2995,8 @@ III. La organización y realización de consultas populares y otros mecanismos d
 
 ###### ARTÍCULO 164.
 
+*Reformado P.O. Extraordinario 174 17-Agosto-2020*
+
 1\. El proceso electoral es el conjunto de actos previstos por la Constitución Local, la Ley General y esta Ley, ejecutados por las autoridades electorales nacionales y estatales, los Partidos Políticos, las candidatas y los candidatos, y la ciudadanía, que tiene por objeto la renovación periódica de los integrantes de los Poderes Legislativo y Ejecutivo del Estado, así como de los Ayuntamientos.
 
 En la elección e integración de los Ayuntamientos existirá la paridad de género tanto vertical como horizontal.
@@ -3159,6 +3182,8 @@ b) Cuando se elijan Diputadas y Diputados o Presidentas o Presidentes Municipale
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 1\. Cada partido deberá informar al Consejo Estatal, dentro de los cinco días siguientes a la conclusión del registro de precandidatas y precandidatos, lo siguiente:
+
+*Reformado P.O. Extraordinario 174 17-Agosto-2020*
 
 I. La relación de registros de precandidatas y precandidatos aprobados por el partido;
 

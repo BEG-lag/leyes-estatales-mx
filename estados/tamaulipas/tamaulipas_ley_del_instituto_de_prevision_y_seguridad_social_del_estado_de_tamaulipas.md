@@ -8,8 +8,9 @@ articles: 167
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20de%20IPSSET%2004-dic-2026.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-04'
 ---
 
 # Ley del Instituto de Previsión y Seguridad Social del Estado de Tamaulipas
@@ -3384,7 +3385,7 @@ Dado en la residencia del Poder Ejecutivo, en Victoria, Capital del Estado de Ta
 
 ATENTAMENTE.- SUFRAGIO EFECTIVO. NO REELECCIÓN.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- EGIDIO TORRE CANTÚ.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.-HERMINIO GARZA PALACIOS.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO NÚMERO LXIII-817, DEL 6 DE AGOSTO DE 2019 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 100, DEL 20 DE AGOSTO DE 2019.
 
@@ -3410,7 +3411,7 @@ ARTÍCULO PRIMERO. El presente Decreto entrará en vigor el día siguiente al de
 
 5\. ARTÍCULOS TRANSITORIOS DEL DECRETO NÚMERO 66-945, DEL 19 DE DICIEMBRE DE 2025 Y PUBLICADO EN EL PERIÓDICO OFICIAL EXTRAORDINARIO No. 61, DEL 20 DE DICIEMBRE DE 2025.
 
-ARTÍCULO PRIMERO. El presente Decreto se publicará en el Periódico Oficial del Estado, y entrará en vigor el 01 de enero de 2026.
+ARTÍCULO PRIMERO. El presente Decreto se publicará en el Periódico Oficial del Estado, y entrará en vigor el 01 de enero de 2026.
 
 ARTÍCULO SEGUNDO. Se derogan todas las disposiciones que se opongan a este ordenamiento.
 

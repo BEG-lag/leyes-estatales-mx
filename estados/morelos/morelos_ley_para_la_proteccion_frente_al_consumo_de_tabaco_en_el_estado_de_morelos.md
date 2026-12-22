@@ -6,9 +6,10 @@ jurisdiction: Morelos
 last_reform: '2026-10-07'
 articles: 45
 source: https://marcojuridico.morelos.gob.mx/documentos/2755/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2026-10-07'
 ---
@@ -99,29 +100,29 @@ XVII. Zonas exclusivamente para fumar: lugar al aire libre delimitado y designad
 
 *REFORMA VIGENTE: Adicionadas las fracciones III, IV, XI, XII y XVI, recorriéndose en su orden las subsecuentes, al artículo 5; por artículo segundo del Decreto No. 708, publicado en el Periódico Oficial “Tierra y Libertad” No. 6166 de fecha 2023/02/01. Vigencia 2023/02/02. Antes decían: III. Fumador Pasivo: Es el sujeto que, pese a no consumir directamente productos provenientes de las labores del tabaco, aspira las sustancias tóxicas y cancerígenas provenientes de su combustión y propagadas por el humo que desprende la misma.*
 
-IV. Humo de Tabaco: se refiere a las emisiones de los productos de tabaco originadas por encender o consumir cualquier producto del tabaco y que afecta la salud de la población;
+*IV. Humo de Tabaco: se refiere a las emisiones de los productos de tabaco originadas por encender o consumir cualquier producto del tabaco y que afecta la salud de la población;*
 
-V. Ley: Ley de Protección contra la exposición frente al humo de tabaco del Estado de Morelos.
+*V. Ley: Ley de Protección contra la exposición frente al humo de tabaco del Estado de Morelos.*
 
-VI. No fumadores: a quienes no fuman;
+*VI. No fumadores: a quienes no fuman;*
 
-VII. Municipio: Constituye el órgano político primario y autónomo dentro de la organización del Estado, establecida en una extensión de tierra determinada y en la que se divide al Estado de Morelos, y que se entenderá a esta Ley a través de sus Ayuntamientos;
+*VII. Municipio: Constituye el órgano político primario y autónomo dentro de la organización del Estado, establecida en una extensión de tierra determinada y en la que se divide al Estado de Morelos, y que se entenderá a esta Ley a través de sus Ayuntamientos;*
 
-VIII. Policía: elemento de la policía adscrito al Gobierno del Estado de Morelos y a sus Municipios.
+*VIII. Policía: elemento de la policía adscrito al Gobierno del Estado de Morelos y a sus Municipios.*
 
-IX. Secretaría de Salud: a la Secretaría de Salud del Estado de Morelos;
+*IX. Secretaría de Salud: a la Secretaría de Salud del Estado de Morelos;*
 
-X. Seguridad Pública: a la Comisión Estatal de Seguridad Pública;
+*X. Seguridad Pública: a la Comisión Estatal de Seguridad Pública;*
 
-XI. Sitios de Concurrencia colectiva: centros deportivos, recreativos, parques, alamedas, jardines y plazas cívicas, y
+*XI. Sitios de Concurrencia colectiva: centros deportivos, recreativos, parques, alamedas, jardines y plazas cívicas, y*
 
-XII. Zonas exclusivamente para fumar: lugar al aire libre delimitado y designado únicamente para fumar donde no se podrá servir alimentos y bebidas, ni habilitarse, ni utilizarse, como sitio de recreación, mismas que no deberán ser lugar de paso, no se permitirá el acceso a menores y a las mujeres embarazadas se les deberá notificar los riesgos a la salud que conlleva el ingresar a la misma.
+*XII. Zonas exclusivamente para fumar: lugar al aire libre delimitado y designado únicamente para fumar donde no se podrá servir alimentos y bebidas, ni habilitarse, ni utilizarse, como sitio de recreación, mismas que no deberán ser lugar de paso, no se permitirá el acceso a menores y a las mujeres embarazadas se les deberá notificar los riesgos a la salud que conlleva el ingresar a la misma.*
 
 *REFORMA VIGENTE.- Reformadas las fracciones X, XI y XII por artículo Octavo del Decreto No. 1310, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5172, de fecha 2014/03/26. Vigencia 2014/03/27. Antes decían: X. Seguridad Pública: a la Secretaría de Seguridad Pública del Estado de Morelos;*
 
-XI. Sitios de Concurrencia colectiva: centros deportivos, recreativos, parques, alamedas, jardines y plazas cívicas;
+*XI. Sitios de Concurrencia colectiva: centros deportivos, recreativos, parques, alamedas, jardines y plazas cívicas;*
 
-XII. Zonas exclusivamente para fumar: lugar al aire libre delimitado y designado únicamente para fumar donde no se podrá servir alimentos y bebidas, ni habilitarse, ni utilizarse, como sitio de recreación, mismas que no deberán ser lugar de paso, no se permitirá el acceso a menores y a las mujeres embarazadas se les deberá notificar los riesgos a la salud que conlleva el ingresar a la misma.
+*XII. Zonas exclusivamente para fumar: lugar al aire libre delimitado y designado únicamente para fumar donde no se podrá servir alimentos y bebidas, ni habilitarse, ni utilizarse, como sitio de recreación, mismas que no deberán ser lugar de paso, no se permitirá el acceso a menores y a las mujeres embarazadas se les deberá notificar los riesgos a la salud que conlleva el ingresar a la misma.*
 
 ### TÍTULO SEGUNDO · ATRIBUCIONES DE LA AUTORIDAD
 
@@ -151,7 +152,7 @@ VIII. Las demás que le otorgue la presente Ley y demás disposiciones jurídica
 
 *REFORMA VIGENTE: Adicionada la fracción VI, recorriéndose en su orden las subsecuentes, del artículo 6; por artículo segundo del Decreto No. 708, publicado en el Periódico Oficial “Tierra y Libertad” No. 6166 de fecha 2023/02/01. Vigencia 2023/02/02. Antes decían: VI. Informar a los órganos de control interno de las oficinas o instalaciones que pertenezcan a los Órganos de Gobierno del Estado de Morelos, la violación a la presente Ley de los servidores públicos, a efecto de que se inicien los procedimientos administrativos correspondientes; y*
 
-VII. Las demás que le otorgue la presente Ley y demás disposiciones jurídicas aplicables.
+*VII. Las demás que le otorgue la presente Ley y demás disposiciones jurídicas aplicables.*
 
 ###### Artículo 7.
 
@@ -189,7 +190,7 @@ VI. Las demás que le otorgue la presente Ley y demás disposiciones jurídicas 
 
 *REFORMA VIGENTE.- Reformado el párrafo inicial y la fracción III por artículo ÚNICO del Decreto No. 1823, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 de fecha 2014/12/10. Vigencia 2014/12/11. Antes decían: La Secretaría de Salud, a través del Organismo Público Descentralizado denominado Servicios de Salud del Estado de Morelos, ejercerá las siguientes atribuciones:*
 
-III. Promover con las autoridades educativas la inclusión de contenidos acerca del tabaquismo en programas y materiales educativos;
+*III. Promover con las autoridades educativas la inclusión de contenidos acerca del tabaquismo en programas y materiales educativos;*
 
 *REFORMA VIGENTE.- Reformada la fracción I por artículo Octavo del Decreto No. 1310, publicado en el Periódico Oficial “Tierra y Libertad” No. 5172 de fecha 2014/03/26. Vigencia 2014/03/27. Antes decía: I. Llevar a cabo en coordinación con la Secretaría de Seguridad Pública del Estado de Morelos y los municipios la operación del Programa contra el Tabaquismo;*
 

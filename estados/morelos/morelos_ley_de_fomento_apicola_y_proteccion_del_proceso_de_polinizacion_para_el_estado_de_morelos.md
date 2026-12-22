@@ -3,7 +3,6 @@ title: Ley de Fomento Apícola y Protección del Proceso de Polinización para e
 slug: morelos_ley_de_fomento_apicola_y_proteccion_del_proceso_de_polinizacion_para_el_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
 articles: 71
 source: https://marcojuridico.morelos.gob.mx/documentos/2848/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)

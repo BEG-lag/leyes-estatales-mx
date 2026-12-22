@@ -3,6 +3,7 @@ title: Ley de Responsabilidad Patrimonial del Estado de Chihuahua
 slug: chihuahua_ley_de_responsabilidad_patrimonial_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2017-02-22'
 articles: 53
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/816.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -381,7 +382,7 @@ Publicado en el Periódico Oficial del Estado No. 15 del 22 de febrero de 2017
 
 ARTÍCULO CUADRAGÉSIMO TERCERO.- Se reforman los artículos 15, fracción IV; 38 y 52 de la Ley de Responsabilidad Patrimonial del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, de conformidad a lo dispuesto por el último párrafo del artículo 202 de la Constitución Política del Estado de Chihuahua.
 
@@ -421,4 +422,4 @@ CAPÍTULO OCTAVO PREVENCIONES GENERALES | DEL 52 AL 53
 
 TRANSITORIOS | DEL PRIMERO AL TERCERO
 
-TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.E. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.E. | DEL PRIMERO AL TERCERO**

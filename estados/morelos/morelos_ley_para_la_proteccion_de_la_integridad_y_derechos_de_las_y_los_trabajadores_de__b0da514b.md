@@ -3,9 +3,9 @@ title: Ley para la Protección de la Integridad y Derechos de las y los Trabajad
 slug: morelos_ley_para_la_proteccion_de_la_integridad_y_derechos_de_las_y_los_trabajadores_de__b0da514b
 kind: ley
 jurisdiction: Morelos
-last_reform: '2026-02-12'
 articles: 11
 source: https://marcojuridico.morelos.gob.mx/documentos/2867/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
 audit: publicado

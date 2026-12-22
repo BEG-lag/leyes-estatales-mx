@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-03-19'
 ---
 
 # Ley de Seguridad Privada del Estado de Durango
@@ -637,8 +638,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 DIP. JORGE HERRERA DELGADO, PRESIDENTE.- DIP. ADÁN SORIA RAMÍREZ, SECRETARIO.- DIP. FERNANDO ULISES ADAME DE LEÓN, SECRETARIO.- RÚBRICAS
 
 DECRETO 258, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 17 BIS, DE FECHA 26 DE FEBRERO DE 2009.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 92, LXVII LEGISLATURA, PERIODICO OFICIAL No. 23 DE FECHA 19 DE MARZO DE 2017.
 

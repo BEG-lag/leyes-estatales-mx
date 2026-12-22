@@ -8,11 +8,20 @@ articles: 75
 source: https://www.congresocdmx.gob.mx/archivo-5bfbb6efaec3da2b330007b06baa311bd12f6cdc.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2021-02-17'
+pending_reforms:
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 24-12-2025 que este texto no incluye.
 ---
 
 # Ley del Servicio Público de Carrera de la Administración Pública de la Ciudad de México
+
+### TITULO PRIMERO · DEL SERVICIO PÚBLICO DE CARRERA
+
+#### CAPÍTULO PRIMERO · Disposiciones Generales
 
 ###### Artículo 1.
 
@@ -152,7 +161,7 @@ XVII. Sistema: Al Sistema que regula un procedimiento general del Servicio.
 
 Son de aplicación supletoria a la presente Ley, la Ley Federal de los Trabajadores al Servicio del Estado, la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México, la Ley de Responsabilidades Administrativas de la Ciudad de México y la Ley del Procedimiento Administrativo de la Ciudad de México.
 
-C A P Í T U L O S E G U N D O D e l o s Ó r g a n o s d e l S e r v i c i o
+#### CAPÍTULO SEGUNDO · De los Órganos del Servicio
 
 ###### Artículo 12.
 
@@ -330,9 +339,7 @@ V. Las que le confieran las demás disposiciones aplicables.
 
 Los titulares de las Dependencias y Órganos Desconcentrados deberán apoyar al Consejo, a los Comités, a la Contraloría y a la Escuela en la operación de los Cuerpos y en la coordinación de los Sistemas del Servicio.
 
-C A P Í T U L O T E R C E R O
-
-D e l C a t á l o g o O c u p a c i o n a l , T a b u l a d o r d e C o m p e n s a c i o n e s y R e g i s t r o
+#### CAPÍTULO TERCERO · Del Catálogo Ocupacional, Tabulador de Compensaciones y Registro
 
 ###### Artículo 20.
 
@@ -356,9 +363,7 @@ Las Dependencias y Órganos Desconcentrados deberán entregar la información qu
 
 La información contenida en el Registro será de carácter confidencial y sólo podrá ser proporcionada al Consejo, la Contraloría, los miembros del Servicio y a las autoridades competentes, en los términos previstos en la Ley de Transparencia, Acceso a la Información Pública y Rendición de Cuentas de la Ciudad de México, Ley de Protección de Datos Personales en Posesión de Sujetos Obligados de la Ciudad de México, Ley de Archivos de la Ciudad de México, el Reglamento y demás disposiciones aplicables.
 
-C A P Í T U L O C U A R T O
-
-D e l o s d e r e c h o s y o b l i g a c i o n e s d e l o s m i e m b r o s d e l S e r v i c i o
+#### CAPÍTULO CUARTO · De los derechos y obligaciones de los miembros del Servicio
 
 ###### Artículo 25.
 
@@ -392,9 +397,9 @@ II. Presentar y aprobar las evaluaciones de desempeño, de conocimientos, compet
 
 III. Cumplir con los requisitos de permanencia establecidos en esta Ley, el Reglamento y las demás disposiciones aplicables.
 
-T Í T U L O S E G U N D O D E L O S S I S T E M A S D E L S E R V I C I O
+### TÍTULO SEGUNDO · DE LOS SISTEMAS DEL SERVICIO
 
-C A P Í T U L O P R I M E R O D e l S i s t e m a d e P l a n e a c i ó n y E v a l u a c i ó n d e l S e r v i c i o
+#### CAPÍTULO PRIMERO · Del Sistema de Planeación y Evaluación del Servicio
 
 ###### Artículo 27.
 
@@ -418,7 +423,7 @@ VI. La evaluación anual de las relaciones laborales al interior del mismo; y
 
 VII. El desarrollo de estudios e investigaciones para la mejora permanente del Servicio.
 
-C A P Í T U L O S E G U N D O D e l S i s t e m a d e I n g r e s o
+#### CAPÍTULO SEGUNDO · Del Sistema de Ingreso
 
 ###### Artículo 29.
 
@@ -478,7 +483,7 @@ Una vez recibida la propuesta de la Contraloría, en su siguiente sesión ordina
 
 La persona Secretaria Técnica del Comité notificará inmediatamente esta resolución a la autoridad competente y a la Contraloría, remitirá el expediente correspondiente para que estas Dependencias, de acuerdo a su propio ámbito de competencias, expidan el nombramiento y el certificado de ingreso al Servicio Público de Carrera, dentro de los 3 días siguientes a su notificación.
 
-C A P Í T U L O T E R C E R O D e l S i s t e m a d e M o v i l i d a d
+#### CAPÍTULO TERCERO · Del Sistema de Movilidad
 
 ###### Artículo 38.
 
@@ -554,7 +559,7 @@ Este plazo se podrá prorrogar por única vez y de manera excepcional hasta por 
 
 Los servidores públicos externos que ocupen de manera temporal una plaza vacante del Servicio por ningún motivo formarán parte del mismo.
 
-C A P Í T U L O C U A R T O D e l S i s t e m a d e P r o f e s i o n a l i z a c i ó n
+#### CAPÍTULO CUARTO · Del Sistema de Profesionalización
 
 ###### Artículo 47.
 
@@ -582,7 +587,7 @@ Los miembros podrán solicitar a la Escuela la revisión de los resultados de la
 
 En el Reglamento se establecerá los supuestos y procedimientos de revisión de los resultados de las evaluaciones de los cursos de profesionalización.
 
-C A P Í T U L O Q U I N T O D e l S i s t e m a d e E v a l u a c i ó n d e l D e s e m p e ñ o
+#### CAPÍTULO QUINTO · Del Sistema de Evaluación del Desempeño
 
 ###### Artículo 51.
 
@@ -634,7 +639,7 @@ Los miembros podrán solicitar ante la Dirección o Dirección de Administració
 
 El Reglamento establecerá el procedimiento aplicable para la revisión de los resultados de la evaluación del desempeño.
 
-C A P Í T U L O S E X T O D e l S i s t e m a d e D e s a r r o l l o d e C a r r e r a
+#### CAPÍTULO SEXTO · Del Sistema de Desarrollo de Carrera
 
 ###### Artículo 59.
 
@@ -674,7 +679,7 @@ Los incentivos y reconocimientos serán determinados por la Contraloría y otorg
 
 Las compensaciones e incentivos otorgados a los miembros del Servicio no constituirán bonos o prestaciones extraordinarias, en términos de lo dispuesto en la Ley de Austeridad Transparencia en Remuneraciones, Prestaciones y Ejercicio de Recursos de la Ciudad de México.
 
-C A P Í T U L O S É P T I M O D e l S i s t e m a d e S a n c i ó n
+#### CAPÍTULO SÉPTIMO · Del Sistema de Sanción
 
 ###### Artículo 65.
 
@@ -804,7 +809,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veinte días del 
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los trece días del mes de enero del año dos mil doce.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ÁNGEL ÁVILA PÉREZ.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, FELIPE LEAL FERNÁNDEZ.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARTHA TERESA DELGADO PERALTA.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, FERNANDO JOSÉ ABOITIZ SARO.- FIRMA.- EL SECRETARIO DE FINANZAS, ARMANDO LÓPEZ CÁRDENAS.- FIRMA.- EL SECRETARIO DE TRANSPORTES Y VIALIDAD, RAÚL ARMANDO QUINTERO MARTÍNEZ.- FIRMA.- EL SECRETARIO DE PROTECCIÓN CIVIL, ELÍAS MIGUEL MORENO BRIZUELA.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, MANUEL MONDRAGÓN Y KALB.- FIRMA.- LA SECRETARIA DE DESARROLLO ECONÓMICO, LAURA VELÁZQUEZ ALZÚA.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JESÚS VALDÉS PEÑA.- FIRMA.- EL SECRETARIO DE SALUD, ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE TURISMO, ALEJANDRO ROJAS DÍAZ DURÁN.- FIRMA.- LA SECRETARIA DE CULTURA, ELENA CEPEDA DE LEÓN.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO, BENITO MIRÓN LINCE.- FIRMA.- EL SECRETARIO DE EDUCACIÓN, MARIO MARTÍN DELGADO CARRILLO.- FIRMA.- LA SECRETARIA DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES, MARÍA ROSA MÁRQUEZ CABRERA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA LA DENOMINACIÓN DE LA LEY DEL SERVICIO PÚBLICO DE CARRERA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL Y SE
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA LA DENOMINACIÓN DE LA LEY DEL SERVICIO PÚBLICO DE CARRERA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL Y SE**
 
 *REFORMAN DIVERSAS DISPOSICIONES DE LA MISMA, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 17 FEBRERO DE 2021.*
 

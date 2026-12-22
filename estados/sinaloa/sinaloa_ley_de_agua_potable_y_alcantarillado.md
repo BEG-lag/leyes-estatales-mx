@@ -3,13 +3,14 @@ title: Ley de Agua Potable y Alcantarillado
 slug: sinaloa_ley_de_agua_potable_y_alcantarillado
 kind: ley
 jurisdiction: Sinaloa
-last_reform: '2024-07-10'
+last_reform: '2022-02-09'
 articles: 99
 source: https://gaceta.congresosinaloa.gob.mx:3001/pdfs/leyes/Leyword_13.docx
 publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-02-09'
 ---
 
 # Ley de Agua Potable y Alcantarillado
@@ -1010,9 +1011,9 @@ LIC. DIEGO VALADÉS
 
 Secretario General de Gobierno
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
-(Del Decreto 502 de fecha 19 de mayo de 1998, publicado en el P.O. No. 63 de 27 de
+**(Del Decreto 502 de fecha 19 de mayo de 1998, publicado en el P.O. No. 63 de 27 de**
 
 mayo de 1998, Segunda sección.)
 
@@ -1058,7 +1059,7 @@ ADALBERTO CASTRO CASTRO
 
 **ARTÍCULOS TRANSITORIOS**
 
-(Del Decreto No. 85 de fecha 23 de abril y publicado en el P.O. No. 055
+**(Del Decreto No. 85 de fecha 23 de abril y publicado en el P.O. No. 055**
 
 de 06 de mayo de 2002)
 
@@ -1092,13 +1093,13 @@ El Secretario General de Gobierno
 
 Gonzalo M. Armienta Calderón.
 
-(Del Decreto No. 290 del 26 de julio del 2011 y publicado en el P.O. No. 102
+**(Del Decreto No. 290 del 26 de julio del 2011 y publicado en el P.O. No. 102**
 
 del 26 de agosto del 2011).
 
 Artículo Único. El presente decreto entrará en vigor treinta días después de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
-(Del Decreto No. 112 del 11 de junio de 2014 y publicado en el P.O. No. 080 del 04 de julio de 2014.)
+**(Del Decreto No. 112 del 11 de junio de 2014 y publicado en el P.O. No. 080 del 04 de julio de 2014.)**
 
 Artículo Único. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
@@ -1186,7 +1187,7 @@ ARTÍCULO DÉCIMO NOVENO. El Gobierno del Estado de Sinaloa y los Municipios deb
 
 ARTÍCULO VIGÉSIMO. Se derogan todas aquellas disposiciones legales, reglamentarias y administrativas que se opongan o de cualquier forma contravengan lo previsto en el presente Decreto.
 
-(Del Decreto No. 855 del 24 de septiembre de 2018 y publicado en el P.O. No. 119 del 26 de septiembre de 2018). NOTA: Las reformas contenidas en el Decreto referido inherentes a la presente Ley, se encuentran incluidas en el Artículo Primero de contenido.
+**(Del Decreto No. 855 del 24 de septiembre de 2018 y publicado en el P.O. No. 119 del 26 de septiembre de 2018). NOTA: Las reformas contenidas en el Decreto referido inherentes a la presente Ley, se encuentran incluidas en el Artículo Primero de contenido.**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Sinaloa".
 
@@ -1205,5 +1206,3 @@ En tanto los Ayuntamientos no comparezcan a este Congreso a proponer las tarifas
 TERCERO. En los Ayuntamientos que no definan los requisitos para la acreditación del derecho al pago de las tarifas y cuotas especiales o diferenciadas, se seguirán aplicando los mismos que actualmente han determinado para personas jubiladas y pensionadas las Juntas Municipales por conducto de sus órganos competentes.
 
 *Artículo transitorio declarado inválido únicamente para el Municipio de Culiacán, por resolutivo segundo de sentencia de la Suprema Corte de Justicia de la Nación, emitida en la Controversia Constitucional 58/2022, notificada el 10 de julio de 2024.*
-
-\- - - - - - - - - -

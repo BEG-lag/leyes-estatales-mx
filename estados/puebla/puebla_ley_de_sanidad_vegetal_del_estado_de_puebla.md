@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-12-29'
 ---
 
 # Ley de Sanidad Vegetal del Estado de Puebla
@@ -692,7 +693,7 @@ El Reglamento de la presente Ley establecerá el procedimiento completo para la 
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, que expide la LEY DE SANIDAD VEGETAL DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el viernes 31 de agosto de 2012, Número 14, Quinta Sección, Tomo CDXLVIII).
+**(Del DECRETO del Honorable Congreso del Estado, que expide la LEY DE SANIDAD VEGETAL DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el viernes 31 de agosto de 2012, Número 14, Quinta Sección, Tomo CDXLVIII).**
 
 PRIMERO.- La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -706,7 +707,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma y deroga distintas disposiciones de diversos ordenamientos, en materia de desindexación del salario mínimo; publicado en el Periódico Oficial del Estado, el viernes 29 de diciembre de 2017, Número 20, Décima Tercera Sección, Tomo DXII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

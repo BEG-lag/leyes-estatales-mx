@@ -3,13 +3,15 @@ title: Ley del Sistema Integral para Erradicar el Ausentismo y la Deserción en 
 slug: sonora_ley_del_sistema_integral_para_erradicar_el_ausentismo_y_la_desercion_en_la_educa_2cf4c5dd
 kind: ley
 jurisdiction: Sonora
-last_reform: '2020-03-02'
+last_reform: '2017-03-02'
 articles: 25
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/EMaRzTbq9JFDJHs6U5mDAcrKt80q8Y98.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2020-03-02'
 ---
 
 # Ley del Sistema Integral para Erradicar el Ausentismo y la Deserción en la Educación Básica y Media Superior Públicas en el Estado de Sonora
@@ -384,4 +386,4 @@ CAPÍTULO CUARTO 21
 
 DE LAS INFRACCIONES, SANCIONES Y RECURSOS 21
 
-T R A N S I T O R I O S 22
+TRANSITORIOS 22

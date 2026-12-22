@@ -4,15 +4,13 @@ slug: colima_participacion_ciudadana_del_estado_de_colima_ley_de
 kind: otro
 jurisdiction: Colima
 last_reform: '2019-11-02'
-articles: 105
+articles: 106
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/participacion_ciudadana_02nov2019.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2018-09-29'
 ---
 
 # Ley de Participación Ciudadana del Estado de Colima
@@ -743,7 +741,9 @@ III. Evaluar el desempeño del comité ciudadano correspondiente; y
 
 IV. La revisión y seguimiento de los programas y políticas públicas a desarrollarse en su lugar de residencia.
 
-Artículos 90.- Para efectos de votación sólo tendrán derecho a ella las y los ciudadanos que sean vecinos o propietarios de bienes inmuebles en la sección o fraccionamiento que corresponda, que mediante su credencial de elector vigente u otros documentos oficiales acrediten tener su domicilio dentro de la sección o fraccionamiento que corresponda a la asamblea ciudadana.
+###### Artículo 90.
+
+Para efectos de votación sólo tendrán derecho a ella las y los ciudadanos que sean vecinos o propietarios de bienes inmuebles en la sección o fraccionamiento que corresponda, que mediante su credencial de elector vigente u otros documentos oficiales acrediten tener su domicilio dentro de la sección o fraccionamiento que corresponda a la asamblea ciudadana.
 
 ###### Artículo 91.
 

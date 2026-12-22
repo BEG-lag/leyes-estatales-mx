@@ -3,7 +3,6 @@ title: Ley de Justicia Alternativa del Estado de Quintana Roo
 slug: quintana_roo_ley_de_justicia_alternativa_del_estado_de_quintana_roo
 kind: ley
 jurisdiction: Quintana Roo
-last_reform: '2021-08-13'
 articles: 157
 source: https://documentos.congresoqroo.gob.mx/leyes/L244-XVIII-20210813-L1620210813130-Ley-de-Justicia-Alternativa-del-Estado.pdf
 publisher: H. Congreso del Estado de Quintana Roo
@@ -11,6 +10,7 @@ captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '2021-08-13'
+audit_note: 'La Ley General de Mecanismos Alternativos de Solución de Controversias (DOF 26-01-2024) dio un año a los congresos locales para actualizar sus leyes; si no lo hicieron, la ley general se aplica de manera directa (transitorios Tercero y Cuarto). No se encontró una actualización de este texto posterior a esa fecha: confirma qué rige.'
 ---
 
 # Ley de Justicia Alternativa del Estado de Quintana Roo

@@ -1,5 +1,5 @@
 ---
-title: Ley para la Retribución por la Protección de los Servidores Ambientales del Suelo de Conservación de la Ciudad de México
+title: Ley para la Retribución por la Protección de los Servicios Ambientales del Suelo de Conservación de la Ciudad de México
 slug: ciudad_de_mexico_ley_para_la_retribucion_por_la_proteccion_de_los_servidores_ambientales_del_suel_a8b2e5c7
 kind: ley
 jurisdiction: Ciudad de México
@@ -9,10 +9,12 @@ source: https://www.congresocdmx.gob.mx/archivo-c2cc39f6ec5868fe14cbee2c6547d2ee
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-22'
+congress_last_reform: '2019-10-22'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra la misma última reforma.
 ---
 
-# Ley para la Retribución por la Protección de los Servidores Ambientales del Suelo de Conservación de la Ciudad de México
+# Ley para la Retribución por la Protección de los Servicios Ambientales del Suelo de Conservación de la Ciudad de México
 
 ###### Artículo 1.
 
@@ -100,7 +102,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veintisiete días
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II del Estatuto de Gobierno del Distrito Federal, y para su debida publicación y observancia, expido el presente Decreto Promulgatorio, en la residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México a los dieciocho días del mes de septiembre de dos mil seis.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, ALEJANDRO DE JESÚS ENCINAS RODRÍGUEZ.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUÍZ SUÁREZ.- FIRMA.- EL SECRETARIO DEL MEDIO AMBIENTE, EDUARDO VEGA LÓPEZ.- FIRMA.- EL SECRETARIO DE FINANZAS, ARTURO HERRERA GUTIÉRREZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL NOMBRE DE LA LEY PARA LA RETRIBUCIÓN POR LA PROTECCIÓN DE LOS SERVICIOS AMBIENTALES DEL SUELO DE CONSERVACIÓN DEL DISTRITO FEDERAL, POR EL DE LEY PARA LA RETRIBUCIÓN POR LA PROTECCIÓN DE LOS SERVICIOS AMBIENTALES DEL SUELO DE CONSERVACIÓN DE LA CIUDAD DE MÉXICO. ASIMISMO, SE REFORMAN LOS ARTÍCULOS 1, 2, 3, 4 Y 5 DE LA LEY PARA LA RETRIBUCIÓN POR LA PROTECCIÓN DE LOS SERVICIOS AMBIENTALES DEL SUELO DE CONSERVACIÓN DEL DISTRITO FEDERAL. EN LA REFORMA AL ARTÍCULO 5 SE ADICIONA UNA FRACCIÓN II, RECORRIÉNDOSE LAS SUBSECUENTES, Y SE SUPRIME LA FRACCIÓN V DEL MISMO PRECEPTO., PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 22 DE OCTUBRE DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL NOMBRE DE LA LEY PARA LA RETRIBUCIÓN POR LA PROTECCIÓN DE LOS SERVICIOS AMBIENTALES DEL SUELO DE CONSERVACIÓN DEL DISTRITO FEDERAL, POR EL DE LEY PARA LA RETRIBUCIÓN POR LA PROTECCIÓN DE LOS SERVICIOS AMBIENTALES DEL SUELO DE CONSERVACIÓN DE LA CIUDAD DE MÉXICO. ASIMISMO, SE REFORMAN LOS ARTÍCULOS 1, 2, 3, 4 Y 5 DE LA LEY PARA LA RETRIBUCIÓN POR LA PROTECCIÓN DE LOS SERVICIOS AMBIENTALES DEL SUELO DE CONSERVACIÓN DEL DISTRITO FEDERAL. EN LA REFORMA AL ARTÍCULO 5 SE ADICIONA UNA FRACCIÓN II, RECORRIÉNDOSE LAS SUBSECUENTES, Y SE SUPRIME LA FRACCIÓN V DEL MISMO PRECEPTO., PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 22 DE OCTUBRE DE 2019.**
 
 Primero. - El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Gobierno de la Ciudad de México.
 

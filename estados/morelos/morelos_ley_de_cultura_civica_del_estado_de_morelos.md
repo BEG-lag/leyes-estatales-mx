@@ -3,7 +3,7 @@ title: Ley de Cultura Cívica del Estado de Morelos
 slug: morelos_ley_de_cultura_civica_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2024-05-01'
 articles: 85
 source: https://marcojuridico.morelos.gob.mx/documentos/2760/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
@@ -107,11 +107,11 @@ VI. Lugares de uso común tales como plazas, áreas verdes, jardines, senderos, 
 
 *REFORMA VIGENTE: Se reforman las fracciones I y VI del artículo 7, por artículo PRIMERO dispositivo del Decreto No. 1786, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6305, de fecha 2024/05/01. Vigencia 2024/05/02. Antes decía: Artículo 7.- …*
 
-I. Lugares o espacios públicos de uso común o libre tránsito, como plazas, calles, avenidas, viaductos, calzadas, vías terrestres de comunicación, paseos, jardines, parques o áreas verdes y deportivas;
+*I. Lugares o espacios públicos de uso común o libre tránsito, como plazas, calles, avenidas, viaductos, calzadas, vías terrestres de comunicación, paseos, jardines, parques o áreas verdes y deportivas;*
 
-II. a la V. …
+*II. a la V. …*
 
-VI. Lugares de uso común tales como plazas, áreas verdes, jardines, senderos, calles, avenidas interiores y áreas deportivas, de recreo o esparcimiento, que formen parte de los inmuebles sujetos al régimen de propiedad en condominio, conforme a lo dispuesto por la ley de la materia.
+*VI. Lugares de uso común tales como plazas, áreas verdes, jardines, senderos, calles, avenidas interiores y áreas deportivas, de recreo o esparcimiento, que formen parte de los inmuebles sujetos al régimen de propiedad en condominio, conforme a lo dispuesto por la ley de la materia.*
 
 #### CAPÍTULO II · ATRIBUCIONES DE LAS AUTORIDADES
 
@@ -147,13 +147,13 @@ V. Las demás que determine esta Ley.
 
 *REFORMA VIGENTE.- Reformados el primer párrafo y las fracciones I, II, III y IV, por artículo cuarto del Decreto No. 2153, publicado en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia: 2015/04/23. Antes decía: Corresponde al Ejecutivo del Estado:*
 
-I. Implementar e impulsar a través de las Secretarías que comprenden la Administración Pública Estatal, las políticas públicas tendientes a la difusión de los valores y principios cívicos, éticos y morales como formas de una cultura cívica y de la legalidad;
+*I. Implementar e impulsar a través de las Secretarías que comprenden la Administración Pública Estatal, las políticas públicas tendientes a la difusión de los valores y principios cívicos, éticos y morales como formas de una cultura cívica y de la legalidad;*
 
-II. Promover la difusión de los valores y principios cívicos, éticos y morales como parte de la cultura cívica a través de campañas de información sobre sus objetivos y alcances;
+*II. Promover la difusión de los valores y principios cívicos, éticos y morales como parte de la cultura cívica a través de campañas de información sobre sus objetivos y alcances;*
 
-III. Fomentar en el Estado el conocimiento de los derechos y obligaciones, así como de los valores y principios cívicos, éticos y morales a que todo ser humano tiene derecho como forma y parte de la cultura cívica;
+*III. Fomentar en el Estado el conocimiento de los derechos y obligaciones, así como de los valores y principios cívicos, éticos y morales a que todo ser humano tiene derecho como forma y parte de la cultura cívica;*
 
-IV. Incluir en el Colegio Estatal de Seguridad Pública, un programa de formación policial en materia de cultura cívica;
+*IV. Incluir en el Colegio Estatal de Seguridad Pública, un programa de formación policial en materia de cultura cívica;*
 
 *REFORMA SIN VIGENCIA.- Reformada la fracción I por artículo Primero del Decreto No. 1280 publicado en el Periódico Oficial “Tierra y Libertad” No. 5172 de fecha 2014/03/26. Vigencia 2014/03/27. Antes decía: I. Implementar e impulsar a través de las Secretarías que comprenden la Administración Pública Estatal, las políticas públicas tendientes a la difusión de los valores y principios cívicos, éticos y morales como formas de una cultura cívica;*
 
@@ -185,9 +185,9 @@ X. Implementar y ejecutar programas preventivos relacionados con la comisión de
 
 *REFORMA VIGENTE.- Reformados el primer párrafo y las fracciones IV y IX, y se adiciona la fracción X, por artículo cuarto del Decreto No. 2153, publicado en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia: 2015/04/23. Antes decía: Corresponde al área de seguridad pública municipal, la prevención de la comisión de infracciones, preservación de la seguridad ciudadana, del orden público y de la tranquilidad de las personas, y contará con las siguientes atribuciones:*
 
-IV. Supervisar y evaluar el desempeño de sus elementos en la aplicación de la presente ley, considerando el intercambio de información con las autoridades correspondientes;
+*IV. Supervisar y evaluar el desempeño de sus elementos en la aplicación de la presente ley, considerando el intercambio de información con las autoridades correspondientes;*
 
-IX. Comisionar en cada uno de los turnos de los Juzgados, por lo menos a un policía.
+*IX. Comisionar en cada uno de los turnos de los Juzgados, por lo menos a un policía.*
 
 ###### Artículo 11.
 
@@ -337,9 +337,9 @@ XV.- Colaborar con las autoridades competentes en las acciones y programas que p
 
 *REFORMA VIGENTE: Se reforma la fracción IX del artículo 15 y se adiciona la fracción IX recorriéndose las subsecuentes en su orden del artículo 15, por artículos PRIMERO y SEGUNDO dispositivos del Decreto No. 1786, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6305, de fecha 2024/05/01. Vigencia 2024/05/02. Antes decía:*
 
-VIII. Conservar limpias las vías y espacios públicos;
+*VIII. Conservar limpias las vías y espacios públicos;*
 
-IX. Hacer uso adecuado de los bienes, espacios y servicios públicos conforme a su naturaleza y destino;
+*IX. Hacer uso adecuado de los bienes, espacios y servicios públicos conforme a su naturaleza y destino;*
 
 *REFORMA VIGENTE.- Reformada la fracción XIV, por artículo cuarto del Decreto No. 2153, publicado en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia: 2015/04/23. Antes decía: XIV.- Colaborar con las autoridades competentes en las acciones y programas que promuevan el mejoramiento de la salud, conservación del medio ambiente y la ecología, así como en las medidas en casos de siniestros y desastres para la prevención y protección civil.*
 
@@ -389,9 +389,9 @@ La infracción establecida en la fracción IV, se sancionará con arresto de 25 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforman los párrafos primero y segundo al Artículo 17, por ARTÍCULO ÚNICO del Decreto No. 1481, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6264, de fecha 2023/12/20. Vigencia 2023/12/20. Antes decía: Artículo \*17.- Las infracciones contra la dignidad de la persona establecidas en el artículo anterior se sancionarán de la siguiente manera: fracción I, multa por el equivalente de 1 a 10 veces el valor diario de la Unidad de Medida y Actualización o con arresto de 6 a 12 horas; fracciones II y III, multa por el equivalente de 11 a 20 veces el valor diario de la Unidad de Medida y Actualización o con arresto de 13 a 24 horas.*
+*REFORMA VIGENTE.- Se reforman los párrafos primero y segundo al Artículo 17, por ARTÍCULO ÚNICO del Decreto No. 1481, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6264, de fecha 2023/12/20. Vigencia 2023/12/20. Antes decía: Artículo 17.- Las infracciones contra la dignidad de la persona establecidas en el artículo anterior se sancionarán de la siguiente manera: fracción I, multa por el equivalente de 1 a 10 veces el valor diario de la Unidad de Medida y Actualización o con arresto de 6 a 12 horas; fracciones II y III, multa por el equivalente de 11 a 20 veces el valor diario de la Unidad de Medida y Actualización o con arresto de 13 a 24 horas.*
 
-La infracción establecida en la fracción IV, se sancionará con arresto de 25 a 36 horas. Sólo procederá la conciliación cuando el probable infractor repare el daño. Las partes de común acuerdo con la intervención del juez en su carácter de conciliador, fijarán el monto del daño.
+*La infracción establecida en la fracción IV, se sancionará con arresto de 25 a 36 horas. Sólo procederá la conciliación cuando el probable infractor repare el daño. Las partes de común acuerdo con la intervención del juez en su carácter de conciliador, fijarán el monto del daño.*
 
 *REFORMA SIN VIGENCIA.- Reformado el párrafo primero, por artículo único del Decreto No. 1471, publicado en el Periódico Oficial “Tierra y Libertad” No. 5478 de fecha 2017/03/01. Vigencia 2017/03/02. Antes decía: Las infracciones contra la dignidad de la persona establecidas en el artículo anterior se sancionarán de la siguiente manera: fracción I, multa por el equivalente de 1 a 10 días de salario mínimo o con arresto de 6 a 12 horas; fracciones II y III, multa por el equivalente de 11 a 20 días de salario mínimo o con arresto de 13 a 24 horas.*
 
@@ -475,11 +475,11 @@ Cuando se cause daño a un bien mueble o inmueble ajeno, en forma culposa y con 
 
 *REFORMA VIGENTE: Se reforma la fracción II del artículo 20, por artículo PRIMERO dispositivo del Decreto No. 1786, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6305, de fecha 2024/05/01. Vigencia 2024/05/02. Antes decía: Artículo 20.- …*
 
-I. …
+*I. …*
 
-II. Impedir o estorbar de cualquier forma el uso de la vía pública, la libertad de tránsito o de acción de las personas, siempre que no exista permiso ni causa justificada para ello.
+*II. Impedir o estorbar de cualquier forma el uso de la vía pública, la libertad de tránsito o de acción de las personas, siempre que no exista permiso ni causa justificada para ello.*
 
-III. a la XV. …
+*III. a la XV. …*
 
 *REFORMA VIGENTE.- Reformada la fracción IV, por artículo cuarto del Decreto No. 2153, publicado en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia: 2015/04/23. Antes decía: IV. Ingerir bebidas alcohólicas en lugares públicos no autorizados o consumir, ingerir, inhalar o aspirar estupefacientes, psicotrópicos, enervantes o sustancias tóxicas en lugares públicos, independientemente de los delitos en que se incurra por la posesión de los estupefacientes, psicotrópicos, enervantes o sustancias toxicas;*
 
@@ -493,7 +493,7 @@ Las infracciones establecidas en las fracciones IV a XIII se sancionarán con mu
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 1471, publicado en el Periódico Oficial “Tierra y Libertad” No. 5478 de fecha 2017/03/01. Vigencia 2017/03/02. Antes decía: Las infracciones contra la seguridad ciudadana, previstas en el artículo anterior se sancionarán: fracciones l, II y III, multa por el equivalente de 11 a 20 días de salario mínimo o con arresto de 13 a 24 horas.*
 
-Las infracciones establecidas en las fracciones IV a XIII se sancionarán con multa por el equivalente de 21 a 30 días de Salario Mínimo o con arresto de 25 a 36 horas; las establecidas en las fracciones XIV y XV se sancionarán con arresto de 20 a 36 horas.
+*Las infracciones establecidas en las fracciones IV a XIII se sancionarán con multa por el equivalente de 21 a 30 días de Salario Mínimo o con arresto de 25 a 36 horas; las establecidas en las fracciones XIV y XV se sancionarán con arresto de 20 a 36 horas.*
 
 *REFORMA VIGENTE.- Reformado el segundo párrafo por artículo Primero del Decreto No. 1280 publicado en el Periódico Oficial “Tierra y Libertad” No. 5172 de fecha 2014/03/26. Vigencia 2014/03/27. Antes decía: Las infracciones establecidas en las fracciones IV a XIII se sancionarán con multa por el equivalente de 21 a 30 días de salario mínimo o con arresto de 25 a 36 horas; las establecidas en las fracciones XIV, XV y XVI se sancionarán con arresto de 20 a 36 horas.*
 
@@ -549,7 +549,7 @@ En el caso de la fracción XIII del artículo anterior, además de la multa o ar
 
 *REFORMA VIGENTE.- Reformado y se adiciona un último párrafo, por artículo segundo del Decreto No. 323, publicado en el Periódico Oficial “Tierra y Libertad” No. 5378 de fecha 2016/03/09. Vigencia 2016/03/10. Antes decía: Las infracciones contra el entorno urbano a que se refiere el artículo anterior se sancionarán de la siguiente manera: fracciones I, II, III, V, VI y VII: multa por el equivalente de 11 a 20 días de Salario Mínimo o con arresto de 13 a 24 horas; fracciones VIII a XIV: multa por el equivalente de 21 a 30 días de Salario Mínimo o con arresto de 25 a 36 horas.*
 
-Lo referente a la fracción IV, se sancionará con multa de 5 a 99 días de salario mínimo.
+*Lo referente a la fracción IV, se sancionará con multa de 5 a 99 días de salario mínimo.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo Primero del Decreto No. 1280 publicado en el Periódico Oficial “Tierra y Libertad” No. 5172 de fecha 2014/03/26. Vigencia 2014/03/27. Antes decía: Las infracciones contra el entorno ciudadano a que se refiere el artículo anterior se sancionarán de la siguiente manera: fracciones I a VII: multa por el equivalente de 11 a 20 días de salario mínimo o con arresto de 13 a 24 horas; Fracciones VIII a XIV: multa por el equivalente de 21 a 30 días de salario mínimo o con arresto de 25 a 36 horas y fracción XV: arresto de 20 a 36 horas.*
 
@@ -731,9 +731,9 @@ Si a consideración del Juez el menor se encontrara en situación de riesgo, lo 
 
 *REFORMA VIGENTE.-Reformado por artículo tercero del Decreto 3450, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5628 de fecha 2018/08/30. Vigencia 2018/08/31. Antes decía: En caso de que el probable infractor sea menor de edad, el Juez citará a quien detente la custodia o tutela, legal o de hecho, en cuya presencia se desarrollará la audiencia y se dictará la resolución.*
 
-En tanto acude quien custodia o tutela al menor, éste deberá permanecer en la oficina del Juzgado, en la sección de menores. Si por cualquier causa no asistiera el responsable del menor en un plazo de dos horas, se otorgará una prórroga de cuatro horas. Si al término de la prórroga no asistiera el responsable, el Juez procederá a dar aviso a la Procuraduría de Protección de Niñas, Niños, Adolescentes y la Familia, a efecto de que éste designe un representante del menor, después de lo cual determinará su responsabilidad.
+*En tanto acude quien custodia o tutela al menor, éste deberá permanecer en la oficina del Juzgado, en la sección de menores. Si por cualquier causa no asistiera el responsable del menor en un plazo de dos horas, se otorgará una prórroga de cuatro horas. Si al término de la prórroga no asistiera el responsable, el Juez procederá a dar aviso a la Procuraduría de Protección de Niñas, Niños, Adolescentes y la Familia, a efecto de que éste designe un representante del menor, después de lo cual determinará su responsabilidad.*
 
-En caso de que el menor de edad resulte responsable, el Juez lo amonestara y le hará saber las consecuencias jurídicas y sociales de su conducta.
+*En caso de que el menor de edad resulte responsable, el Juez lo amonestara y le hará saber las consecuencias jurídicas y sociales de su conducta.*
 
 *OBSERVACIÓN GENERAL.- El artículo tercero del Decreto No. 3450 arriba mencionado establece que se reforma el segundo párrafo del presente artículo; sin embargo dentro del cuerpo del mismo, también se modifican el primero y tercero. Ahora bien, si bien es cierto que en el cuerpo del decreto no se contempla reforma alguna a los últimos dos párrafos, toda vez que son omitidos, se entiende que los mantienen vigentes a la fecha. No encontrándose fe de erratas a la fecha.*
 

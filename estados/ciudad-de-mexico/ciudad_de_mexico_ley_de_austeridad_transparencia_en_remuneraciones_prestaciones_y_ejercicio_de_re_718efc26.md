@@ -8,11 +8,31 @@ articles: 185
 source: https://www.congresocdmx.gob.mx/archivo-d95b264451de43886e7a13d85d49168d5e4ad4aa.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2022-10-27'
+pending_reforms:
+- published: '2024-12-27'
+  gazette: Gaceta Oficial de la Ciudad de México
+- published: '2025-08-27'
+  gazette: Gaceta Oficial de la Ciudad de México
+- published: '2026-07-13'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-14'
+  articles:
+  - '2'
+  - '100'
+  - '103'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 13-07-2026 que este texto no incluye.
 ---
 
 # Ley de Austeridad, Transparencia en Remuneraciones, Prestaciones y Ejercicio de Recursos de la Ciudad de México
+
+## LIBRO PRIMERO · DE LOS INGRESOS Y DEL PRESUPUESTO DE EGRESOS
+
+### TÍTULO PRIMERO · Disposiciones Generales
+
+#### CAPÍTULO I · Objeto, Definiciones y Unidades Responsables del Gasto
 
 ###### Artículo 1.
 
@@ -338,11 +358,11 @@ V. Incluir en sus programas y campañas de comunicación social contenidos que p
 
 VI. Elaborar diagnósticos sobre la situación de la niñez y adolescencia en los distintos ámbitos de su competencia.
 
-La Secretaria, en coordinación con la Secretaría Ejecutiva del Sistema de Protección Integral de Niñas, Niños y Adolescentes, y con base en la información que proporcionen las Unidades Responsables del Gasto, remitirá́ a la Comisión de Atención al Desarrollo de la Niñez del Congreso de la Ciudad de México, un informe trimestral de los avances financieros y programáticos, a más tardar a los 30 días naturales de concluido el trimestre que corresponda.
+La Secretaria, en coordinación con la Secretaría Ejecutiva del Sistema de Protección Integral de Niñas, Niños y Adolescentes, y con base en la información que proporcionen las Unidades Responsables del Gasto, remitirá a la Comisión de Atención al Desarrollo de la Niñez del Congreso de la Ciudad de México, un informe trimestral de los avances financieros y programáticos, a más tardar a los 30 días naturales de concluido el trimestre que corresponda.
 
-Dicho informe deberá́ contener las oportunidades de mejora que realice la Secretaría Ejecutiva del Sistema de Protección Integral de los Derechos de Niñas, Niños y Adolescentes de la Ciudad de México, en cuanto al impacto de las actividades mencionadas.
+Dicho informe deberá contener las oportunidades de mejora que realice la Secretaría Ejecutiva del Sistema de Protección Integral de los Derechos de Niñas, Niños y Adolescentes de la Ciudad de México, en cuanto al impacto de las actividades mencionadas.
 
-La Secretaría Ejecutiva del Sistema de Protección Integral de los Derechos de Niñas, Niños y Adolescentes de la Ciudad de México, en coordinación con la Secretaria podrá́ emitir recomendaciones a la Administración Publica sobre las oportunidades de mejora en materia de presupuesto con perspectiva de derechos de la niñez y adolescencia.
+La Secretaría Ejecutiva del Sistema de Protección Integral de los Derechos de Niñas, Niños y Adolescentes de la Ciudad de México, en coordinación con la Secretaria podrá emitir recomendaciones a la Administración Publica sobre las oportunidades de mejora en materia de presupuesto con perspectiva de derechos de la niñez y adolescencia.
 
 La Secretaría Ejecutiva del Sistema de Protección Integral de los Derechos de Niñas, Niños y Adolescentes de la Ciudad de México podrá emitir opinión a las Unidades Responsables del Gasto sobre los resultados alcanzados en las acciones enfocadas a la niñez y adolescencia.
 
@@ -358,7 +378,7 @@ II. Que las políticas públicas en materia presupuestal se sustenten en un enfo
 
 III. Que las personas servidoras públicas, en la aplicación de los programas, asignación de recursos y evaluación de los resultados, consideren los principios de no discriminación e igualdad.
 
-C A P Í T U L O I I F i d e i c o m i s o s P ú b l i c o s
+#### CAPÍTULO II · Fideicomisos Públicos
 
 ###### Artículo 15.
 
@@ -396,7 +416,7 @@ III. Que se encuentren autorizados los recursos en el Presupuesto de Egresos.
 
 Las Unidades Responsables del Gasto enviarán de manera trimestral al Congreso por conducto de la Secretaría, los informes sobre el estado que guardan los fideicomisos, las modificaciones a su objeto, las variaciones a los recursos disponibles, así como una relación del uso de recursos por destino y tipo de gasto.
 
-C A P Í T U L O I I I D e l E q u i l i b r i o P r e s u p u e s t a r i o y d e l o s P r i n c i p i o s d e R e s p o n s a b i l i d a d F i n a n c i e r a
+#### CAPÍTULO III · Del Equilibrio Presupuestario y de los Principios de Responsabilidad Financiera
 
 ###### Artículo 19.
 
@@ -478,9 +498,9 @@ Los calendarios de presupuesto deberán publicarse en la Gaceta Oficial de la Ci
 
 La Secretaría publicará en la Gaceta, a más tardar el 31 de enero del ejercicio fiscal de que se trate, el calendario mensual de recaudación desglosado por cada concepto de ingresos, de conformidad con lo establecido en la Ley de Ingresos aprobada por el Congreso. Las Dependencias, Órganos Desconcentrados, Alcaldías y Entidades cuya prestación de servicios dé origen a la recaudación de impuestos, aprovechamientos, derechos y productos, realizarán la previsión de los ingresos conforme a dicho calendario.
 
-T Í T U L O S E G U N D O D e l a P r o g r a m a c i ó n , P r e s u p u e s t a c i ó n y A p r o b a c i ó n
+### TÍTULO SEGUNDO · De la Programación, Presupuestación y Aprobación
 
-C A P Í T U L O I D e l a P r o g r a m a c i ó n y P r e s u p u e s t a c i ó n
+#### CAPÍTULO I · De la Programación y Presupuestación
 
 ###### Artículo 26.
 
@@ -600,7 +620,7 @@ La Secretaría elaborará un formato de seguimiento del ejercicio de los recurso
 
 Asimismo, la Secretaría elaborará un formato de seguimiento del ejercicio de los recursos asignados a las Alcaldías del Fondo Adicional de Financiamiento de las Alcaldías, a efecto de que éstas informen sobre el destino y los avances de su ejercicio. La información se incorporará en un Capítulo especial del Informe de Avance Trimestral que envía la Secretaría al Congreso.
 
-C A P Í T U L O I I D e l o s A s p e c t o s G e n e r a l e s d e l o s P r o g r a m a s
+#### CAPÍTULO II · De los Aspectos Generales de los Programas
 
 ###### Artículo 36.
 
@@ -642,7 +662,7 @@ El Congreso, a través de las comisiones de Hacienda Pública, y de Presupuesto 
 
 El Programa Operativo y aquéllos que de él deriven, especificarán las acciones que serán objeto de coordinación con los estados y municipios circunvecinos de las zonas conurbadas y serán obligatorios para las Dependencias, Órganos Desconcentrados y Alcaldías de la Administración Pública, en el ámbito de sus respectivas competencias. Conforme a las disposiciones legales que resulten aplicables, la obligatoriedad del Programa Operativo y aquellos que de él deriven será extensiva a las Entidades. Para estos efectos, los titulares de las Dependencias, en el ejercicio de las atribuciones de coordinadores de sector, proveerán lo conducente ante los órganos de gobierno de las propias Entidades.
 
-C A P Í T U L O I I I D e l o s I n g r e s o s y e l P r e s u p u e s t o d e E g r e s o s
+#### CAPÍTULO III · De los Ingresos y el Presupuesto de Egresos
 
 ###### Artículo 42.
 
@@ -748,9 +768,9 @@ El Poder Legislativo, Poder Judicial y Organismos Autónomos presentarán a la S
 
 En el año en que termina su encargo, la persona titular de la Jefatura de Gobierno saliente deberá elaborar los anteproyectos de Iniciativa de Ley de Ingresos y del Decreto en apoyo a la persona que ocupara la titularidad de la Jefatura de Gobierno electo, incluyendo sus recomendaciones, a efecto de que éste los presente al Congreso a más tardar en la fecha y en los términos a que se refiere el artículo 122 Apartado C, Base Primera, fracción V, inciso b) de la Constitución Política de los Estados Unidos Mexicanos.
 
-T Í T U L O T E R C E R O D e l E j e r c i c i o d e l G a s t o P ú b l i c o
+### TÍTULO TERCERO · Del Ejercicio del Gasto Público
 
-C A P Í T U L O I D e l E j e r c i c i o
+#### CAPÍTULO I · Del Ejercicio
 
 ###### Artículo 50.
 
@@ -912,9 +932,7 @@ II. Analizar el estado presupuestal para determinar los niveles de disponibilida
 
 El manejo financiero de los recursos recibidos por concepto de transferencias y aportaciones deberá ser congruente con los objetivos y metas de los programas a cargo de las Entidades, debiendo éstas destinar dichos recursos para cubrir precisamente las obligaciones para las cuales fueron autorizados.
 
-C A P Í T U L O I I
-
-D e l a M i n i s t r a c i ó n , e l P a g o y l a C o n c e n t r a c i ó n d e R e c u r s o s
+#### CAPÍTULO II · De la Ministración, el Pago y la Concentración de Recursos
 
 ###### Artículo 70.
 
@@ -1062,7 +1080,7 @@ Tratándose de contratos de prestación de servicios a largo plazo, la Comisión
 
 La Secretaría resolverá las solicitudes de autorización que presenten las Dependencias, Órganos Desconcentrados, Alcaldías y Entidades para admitir otra forma de garantía o eximir de ésta, respecto de actos y contratos que celebren materia de este artículo.
 
-C A P Í T U L O I I I D e l a s A d e c u a c i o n e s P r e s u p u e s t a r i a s
+#### CAPÍTULO III · De las Adecuaciones Presupuestarias
 
 ###### Artículo 85.
 
@@ -1114,7 +1132,7 @@ El Poder Legislativo, Poder Judicial y Organismos Autónomos, a través de sus r
 
 Dichas adecuaciones, deberán ser informadas a la persona titular de la Jefatura de Gobierno, por conducto de la Secretaría, para efectos de la integración de los Informes Trimestrales y de la Cuenta Pública.
 
-C A P Í T U L O I V D e l a D i s c i p l i n a P r e s u p u e s t a r i a
+#### CAPÍTULO IV · De la Disciplina Presupuestaria
 
 ###### Artículo 90.
 
@@ -1218,7 +1236,7 @@ Las áreas responsables que tengan a su cargo los inmuebles arrendados, deberán
 
 En caso de omisión a lo señalado, el titular será el responsable directo de su pago.
 
-C A P Í T U L O V P a g o d e R e m u n e r a c i o n e s y S e r v i c i o s
+#### CAPÍTULO V · Pago de Remuneraciones y Servicios
 
 ###### Artículo 99.
 
@@ -1274,7 +1292,7 @@ La Secretaría será responsable de que se lleve un registro del personal al ser
 
 Asimismo, las Dependencias, Órganos Desconcentrados y Alcaldías deberán mantener actualizados sus registros internos de plazas, empleos, los compromisos y pagos respectivos.
 
-C A P Í T U L O V I D e l a p r e s u p u e s t a c i ó n d e l a s r e m u n e r a c i o n e s
+#### CAPÍTULO VI · De la presupuestación de las remuneraciones
 
 ###### Artículo 106.
 
@@ -1396,7 +1414,7 @@ Asimismo, cuando se trate de readscripción de plazas, se deberá efectuar la tr
 
 Procederá la transferencia de asignaciones presupuestales a otras Alcaldías o al sector central, tratándose de readscripciones de plazas de base y cuando la propia Alcaldía solicite transferir sus recursos.
 
-C A P Í T U L O V I I D e l o s S u b s i d i o s , D o n a t i v o s , A p o y o s y A y u d a s
+#### CAPÍTULO VII · De los Subsidios, Donativos, Apoyos y Ayudas
 
 ###### Artículo 123.
 
@@ -1540,9 +1558,9 @@ Se deberá informar al Congreso y al Consejo de Evaluación, de los resultados d
 
 Las Dependencias, Órganos Desconcentrados, Alcaldías y Entidades que reciban donativos en dinero deberán enterar los recursos a la Tesorería; asimismo, para su aplicación deberán solicitar la ampliación correspondiente a su presupuesto conforme a las normas aplicables.
 
-T Í T U L O C U A R T O I n v e r s i o n e s a L a r g o P l a z o
+### TÍTULO CUARTO · Inversiones a Largo Plazo
 
-C A P Í T U L O I D e l p r e s u p u e s t o p l u r i a n u a l
+#### CAPÍTULO I · Del presupuesto plurianual
 
 ###### Artículo 133.
 
@@ -1574,9 +1592,7 @@ Una vez determinados los mínimos de operación, éstos, dentro de la presentaci
 
 De igual forma, podrán gozar de asignaciones plurianuales aquellos programas integrales que tengan por objeto llevar a cabo cambios estructurales a las decisiones políticas y económicas fundamentales de la Ciudad de México, siempre y cuando, la persona titular de la Jefatura de Gobierno, por conducto de la Secretaría proponga conjuntamente la estrategia de financiamiento necesaria para su instrumentación.
 
-C A P Í T U L O I I
-
-D e p r e s t a c i ó n d e S e r v i c i o s a L a r g o P l a z o y A r r e n d a m i e n t o s a L a r g o P l a z o
+#### CAPÍTULO II · De prestación de Servicios a Largo Plazo y Arrendamientos a Largo Plazo
 
 ###### Artículo 136.
 
@@ -1602,7 +1618,7 @@ En consecuencia, tomarán en cuenta y se adecuarán a las líneas del Presupuest
 
 En caso de incumplimiento de las obligaciones de pago de proyectos y contratos de prestación de servicios a largo plazo por parte de los Poderes Legislativo y Judicial, la Secretaría podrá afectar directamente las ministraciones correspondientes al pago de las contraprestaciones derivadas de los proyectos, contratos de prestación de servicios a largo plazo que les correspondan al Poder respectivo, conforme al presupuesto autorizado por el Congreso, hasta por el monto debido, sin perjuicio de las responsabilidades administrativas correspondientes.
 
-C A P Í T U L O I I I D e l o s p r o y e c t o s d e c o i n v e r s i ó n
+#### CAPÍTULO III · De los proyectos de coinversión
 
 ###### Artículo 140.
 
@@ -1624,11 +1640,9 @@ La Comisión de Presupuestación, Evaluación del Gasto Público y Recursos de F
 
 La evaluación financiera y presupuestal de los proyectos de coinversión corresponderá a la Secretaría.
 
-T Í T U L O Q U I N T O
+### TÍTULO QUINTO · De la evaluación del gasto
 
-D e l a e v a l u a c i ó n d e l g a s t o
-
-C A P Í T U L O Ú N I C O D e l a e v a l u a c i ó n d e l o s i n g r e s o s y e g r e s o s
+#### CAPÍTULO ÚNICO · De la evaluación de los ingresos y egresos
 
 ###### Artículo 144.
 
@@ -1666,11 +1680,11 @@ II. La Secretaría de la Contraloría deberá revisar los rubros de ingresos que
 
 III. Un reporte de los ingresos en especie en que se determine si correspondieron a la estimación anual y a su calendario autorizado y si los recursos captados se aplicaron conforme a lo dispuesto en el Presupuesto de Egresos.
 
-L I B R O S E G U N D O D E L A C O N T A B I L I D A D G U B E R N A M E N T A L
+## LIBRO SEGUNDO · DE LA CONTABILIDAD GUBERNAMENTAL
 
-T Í T U L O P R I M E R O D e l a c o n t a b i l i d a d
+### TÍTULO PRIMERO · De la contabilidad
 
-C A P Í T U L O I D i s p o s i c i o n e s G e n e r a l e s
+#### CAPÍTULO I · Disposiciones Generales
 
 ###### Artículo 150.
 
@@ -1720,9 +1734,7 @@ El Poder Legislativo, Poder Judicial y Organismos Autónomos, definirán al inte
 
 Será responsabilidad de las Unidades Responsables de Gasto la confiabilidad de las cifras consignadas en la contabilidad.
 
-C A P Í T U L O I I
-
-D e l o s C a t á l o g o s d e C u e n t a s y d e l R e g i s t r o C o n t a b l e d e l a s O p e r a c i o n e s
+#### CAPÍTULO II · De los Catálogos de Cuentas y del Registro Contable de las Operaciones
 
 ###### Artículo 156.
 
@@ -1764,9 +1776,9 @@ Los fondos que resulten del ejercicio de los derechos patrimoniales, inherentes 
 
 La Secretaría por conducto de la unidad administrativa responsable de concentrar los fondos y valores propiedad o al cuidado de la Ciudad de México, formulará las cuentas comprobadas y registrará los asientos que correspondan en el sistema contable, para efectos de la Cuenta Pública de la Ciudad de México.
 
-T Í T U L O S E G U N D O D e l a C u e n t a P ú b l i c a
+### TÍTULO SEGUNDO · De la Cuenta Pública
 
-C A P Í T U L O Ú N I C O D i s p o s i c i o n e s g e n e r a l e s
+#### CAPÍTULO ÚNICO · Disposiciones generales
 
 ###### Artículo 164.
 
@@ -1968,9 +1980,7 @@ Las Entidades que lleven a cabo el registro de sus operaciones financieras y pre
 
 La Secretaría agrupará, cuando sea necesario, la información armonizada contablemente que le proporcionen las Dependencias, Órganos Desconcentrados, Alcaldías y Entidades para efectos de consolidación y presentación de la Cuenta Pública. Asimismo, la Secretaría para efectos de consolidación presupuestal, estados financieros y presentación de la Cuenta Pública, podrá determinar los ajustes requeridos al presupuesto modificado de cierre.
 
-L I B R O T E R C E R O
-
-D E L C O N T R O L , D E L A S R E S P O N S A B I L I D A D E S D E L S E R V I D O R P Ú B L I C O Y D E L A S S A N C I O N E S
+## LIBRO TERCERO · DEL CONTROL, DE LAS RESPONSABILIDADES DEL SERVIDOR PÚBLICO Y DE LAS SANCIONES
 
 ###### Artículo 175.
 
@@ -2016,7 +2026,7 @@ Si el beneficio obtenido u otorgado en contradicción con las disposiciones de e
 
 Las Unidades Responsables del Gasto, en el manejo de los recursos públicos, deberán observar las disposiciones establecidas en la normatividad en materia de transparencia.
 
-L I B R O C U A R T O D E L A I N F O R M A C I Ó N Y T R A N S P A R E N C I A
+## LIBRO CUARTO · DE LA INFORMACIÓN Y TRANSPARENCIA
 
 ###### Artículo 184.
 
@@ -2044,7 +2054,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, fracción III
 
 FIRMA DE LA FE DE ERRATAS AL DECRETO APROBADO POR EL PLENO DEL CONGRESO DE LA CIUDAD DE MÉXICO EL 28 DE DICIEMBRE DE 2018, POR EL QUE SE EXPIDE LA LEY DE AUSTERIDAD, TRANSPARENCIA EN REMUNERACIONES, PRESTACIONES Y EJERCICIO DE RECURSOS DE LA CIUDAD DE MÉXICO, SE ADICIONA UN ARTÍCULO 63-BIS A LA LEY DE RESPONSABILIDADES ADMINISTRATIVAS DE LA CIUDAD DE MÉXICO Y SE ADICIONA UN CAPÍTULO XIV AL TÍTULO DÉCIMO OCTAVO DEL LIBRO SEGUNDO, UN ARTÍCULO 276-BIS Y UN ARTÍCULO 276-TER AL CÓDIGO PENAL PARA EL DISTRITO FEDERAL: Palacio Legislativo del Congreso de la Ciudad de México, a los veinticinco días del mes de enero del año dos mil diecinueve. - DIPUTADO JOSÉ DE JESÚS MARTÍN DEL CAMPO CASTAÑEDA PRESIDENTE
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 3, FRACCIÓN I; 4, FRACCIÓN XIII; 7; 39; 42 C, FRACCIÓN I Y XVI; SE ADICIONAN LAS FRACCIONES XVII Y XVIII, RECORRIÉNDOSE EN SU ORDEN LAS SUBSECUENTES DEL ARTÍCULO 42 C DE LA LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL; Y SE REFORMA EL ARTÍCULO 128 Y SE ADICIONAN LOS PÁRRAFOS OCTAVO, NOVENO, DÉCIMO, DÉCIMO PRIMERO Y DÉCIMO SEGUNDO AL ARTÍCULO 129 DE LA LEY DE AUSTERIDAD, TRANSPARENCIA EN REMUNERACIONES, PRESTACIONES Y EJERCICIO DE RECURSOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 22 DE AGOSTO DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 3, FRACCIÓN I; 4, FRACCIÓN XIII; 7; 39; 42 C, FRACCIÓN I Y XVI; SE ADICIONAN LAS FRACCIONES XVII Y XVIII, RECORRIÉNDOSE EN SU ORDEN LAS SUBSECUENTES DEL ARTÍCULO 42 C DE LA LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL; Y SE REFORMA EL ARTÍCULO 128 Y SE ADICIONAN LOS PÁRRAFOS OCTAVO, NOVENO, DÉCIMO, DÉCIMO PRIMERO Y DÉCIMO SEGUNDO AL ARTÍCULO 129 DE LA LEY DE AUSTERIDAD, TRANSPARENCIA EN REMUNERACIONES, PRESTACIONES Y EJERCICIO DE RECURSOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 22 DE AGOSTO DE 2019.**
 
 PRIMERO. El presente Decreto entrará en vigor el día siguiente de su publicación.
 
@@ -2066,7 +2076,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los treinta días de
 
 Con fundamento en lo dispuesto por los artículos 122, Apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2, 3, fracciones XVII y XVIII, 7, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los diecinueve días del mes de junio del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.-LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.-LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, JOSÉ LUIS BEATO GONZÁLEZ.- FIRMA.- LA SECRETARIA DE DESARROLLO URBANO Y VIVIENDA, ILEANA AUGUSTA VILLALOBOS ESTRADA.-FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.-LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, GABRIELA RODRÍGUEZ RAMÍREZ.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LARISA ORTIZ QUINTERO.-FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.-FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO.-FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO CUARTO TRANSITORIO DE LA LEY DE AUSTERIDAD, TRANSPARENCIA EN REMUNERACIONES, PRESTACIONES Y EJERCICIO DE RECURSOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 22 DE AGOSTO DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO CUARTO TRANSITORIO DE LA LEY DE AUSTERIDAD, TRANSPARENCIA EN REMUNERACIONES, PRESTACIONES Y EJERCICIO DE RECURSOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 22 DE AGOSTO DE 2019.**
 
 Único. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2090,7 +2100,7 @@ SEGUNDO.- Las reformas a las disposiciones relativas a los elementos que deben i
 
 Palacio Legislativo del Congreso de la Ciudad de México, a los siete días del mes de noviembre del año dos mil diecinueve.- POR LA MESA DIRECTIVA.- DIPUTADA ISABELA ROSALES HERRERA, PRESIDENTA.- DIPUTADA MARTHA SOLEDAD ÁVILA VENTURA, SECRETARIA.- DIPUTADA MARGARITA SALDAÑA HERNÁNDEZ, SECRETARIA.- (Firmas) Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veinte días del mes noviembre del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 104 Y SE AÑADE LA FRACCIÓN IV AL ARTÍCULO 115 DE LA LEY DE AUSTERIDAD, TRANSPARENCIA EN REMUNERACIONES, PRESTACIONES Y EJERCICIO DE RECURSOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE MARZO DE 2020.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 104 Y SE AÑADE LA FRACCIÓN IV AL ARTÍCULO 115 DE LA LEY DE AUSTERIDAD, TRANSPARENCIA EN REMUNERACIONES, PRESTACIONES Y EJERCICIO DE RECURSOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE MARZO DE 2020.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial de la Ciudad de México y en el Diario Oficial de la Federación para su mayor difusión.
 
@@ -2102,7 +2112,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los once días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los tres días del mes de marzo del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 321, 322 Y 323 DEL REGLAMENTO DEL CONGRESO DE LA CIUDAD DE MÉXICO. SE REFORMA EL ARTÍCULO 44 DE LA LEY DE AUSTERIDAD, TRANSPARENCIA EN REMUNERACIONES, PRESTACIONES Y EJERCICIO DE RECURSOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE MARZO DE 2020.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 321, 322 Y 323 DEL REGLAMENTO DEL CONGRESO DE LA CIUDAD DE MÉXICO. SE REFORMA EL ARTÍCULO 44 DE LA LEY DE AUSTERIDAD, TRANSPARENCIA EN REMUNERACIONES, PRESTACIONES Y EJERCICIO DE RECURSOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE MARZO DE 2020.**
 
 PRIMERO. - El presente Decreto entrará en vigor el día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2112,7 +2122,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los once días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los tres días del mes de marzo del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL SE ADICIONA EL ARTÍCULO 23 BIS Y UN ÚLTIMO PÁRRAFO AL ARTÍCULO 88 DE LA LEY DE AUSTERIDAD, TRANSPARENCIA EN REMUNERACIONES, PRESTACIONES Y EJERCICIO DE RECURSOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 22 DE JUNIO DE 2020.
+**TRANSITORIOS DEL DECRETO POR EL SE ADICIONA EL ARTÍCULO 23 BIS Y UN ÚLTIMO PÁRRAFO AL ARTÍCULO 88 DE LA LEY DE AUSTERIDAD, TRANSPARENCIA EN REMUNERACIONES, PRESTACIONES Y EJERCICIO DE RECURSOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 22 DE JUNIO DE 2020.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial de la Ciudad de México para su debida observancia y aplicación.
 
@@ -2126,7 +2136,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los diecinueve días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los diecinueve días del mes de junio del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN VI AL ARTÍCULO 2, RECORRIENDO EN SU ORDEN A LOS SUBSECUENTES; SE REFORMA EL ARTÍCULO 13 Y SE REFORMA LA FRACCIÓN IV Y SE ADICIONAN LAS FRACCIONES V, VI Y VII AL ARTÍCULO 47, RECORRIENDO EN SU ORDEN LAS SUBSECUENTES; TODOS ELLOS DE LA LEY DE AUSTERIDAD, TRANSPARENCIA EN REMUNERACIONES, PRESTACIONES Y EJERCICIO DE RECURSOS DE LA CIUDAD DE MÉXICO, QUE PRESENTAN LAS COMISIONES UNIDAS DE PRESUPUESTO Y CUENTA PÚBLICA Y DE ATENCIÓN AL DESARROLLO DE LA NIÑEZ, PUBLICADA EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 29 DE SEPTIEMBRE DE 2020.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UNA FRACCIÓN VI AL ARTÍCULO 2, RECORRIENDO EN SU ORDEN A LOS SUBSECUENTES; SE REFORMA EL ARTÍCULO 13 Y SE REFORMA LA FRACCIÓN IV Y SE ADICIONAN LAS FRACCIONES V, VI Y VII AL ARTÍCULO 47, RECORRIENDO EN SU ORDEN LAS SUBSECUENTES; TODOS ELLOS DE LA LEY DE AUSTERIDAD, TRANSPARENCIA EN REMUNERACIONES, PRESTACIONES Y EJERCICIO DE RECURSOS DE LA CIUDAD DE MÉXICO, QUE PRESENTAN LAS COMISIONES UNIDAS DE PRESUPUESTO Y CUENTA PÚBLICA Y DE ATENCIÓN AL DESARROLLO DE LA NIÑEZ, PUBLICADA EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 29 DE SEPTIEMBRE DE 2020.**
 
 PRIMERO. Publíquese en la Gaceta Oficial de la Ciudad de México.
 
@@ -2136,7 +2146,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los ocho días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintiocho días del mes de septiembre del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID AURORA GÓMEZ SARACÍBAR.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICAN DIVERSAS DISPOSICIONES A LA LEY DE AUSTERIDAD, TRANSPARENCIA EN REMUNERACIONES, PRESTACIONES Y EJERCICIO DE RECURSOS DE LA CIUDAD DE MÉXICO, QUE PRESENTÓ LA COMISIÓN DE PRESUPUESTO Y CUENTA PÚBLICA, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 01 DE OCTUBRE DE 2020.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICAN DIVERSAS DISPOSICIONES A LA LEY DE AUSTERIDAD, TRANSPARENCIA EN REMUNERACIONES, PRESTACIONES Y EJERCICIO DE RECURSOS DE LA CIUDAD DE MÉXICO, QUE PRESENTÓ LA COMISIÓN DE PRESUPUESTO Y CUENTA PÚBLICA, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 01 DE OCTUBRE DE 2020.**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2146,7 +2156,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los ocho días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintinueve días del mes de septiembre del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- LA ENCARGADA DEL DESPACHO DE LA SECRETARÍA DE CULTURA, MARÍA GUADALUPE LOZADA LEÓN.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.- LA SECRETARIA DE DESARROLLO URBANO Y VIVIENDA, ILEANA AUGUSTA VILLALOBOS ESTRADA.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUIZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- LA SECRETARIA DEL MEDIOAMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID AURORA GÓMEZ SARACÍBAR.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, JESÚS ANTONIO ESTEVA MEDINA.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LARISA ORTIZ QUINTERO.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, HAYDEÉ SOLEDAD ARAGÓN MARTÍNEZ.- FIRMA.- EL SECRETARIO DE TURISMO, CARLOS MACKINLAY GROHMANN.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, NÉSTOR VARGAS SOLANO.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 2, 7, 19, 26, 27, 28, 39 Y 40 DE LA LEY DE AUSTERIDAD, TRANSPARENCIA EN REMUNERACIONES, PRESTACIONES Y EJERCICIO DE RECURSOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 01 DE DICIEMBRE DE 2020.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 2, 7, 19, 26, 27, 28, 39 Y 40 DE LA LEY DE AUSTERIDAD, TRANSPARENCIA EN REMUNERACIONES, PRESTACIONES Y EJERCICIO DE RECURSOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 01 DE DICIEMBRE DE 2020.**
 
 PRIMERO. Publíquese en la Gaceta Oficial de la Ciudad de México, y para su mayor difusión en el Diario Oficial de la Federación.
 
@@ -2160,7 +2170,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintinueve día
 
 Con fundamento en lo dispuesto por los artículos 122, apartado a, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la ciudad de México, para su debida publicación y observancia, expido el presente decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintisiete días del mes de noviembre del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 93 Y 94 DE LA LEY DE AUSTERIDAD, TRANSPARENCIA EN REMUNERACIONES, PRESTACIONES Y EJERCICIO DE RECURSOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 01 DE DICIEMBRE DE 2020.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 93 Y 94 DE LA LEY DE AUSTERIDAD, TRANSPARENCIA EN REMUNERACIONES, PRESTACIONES Y EJERCICIO DE RECURSOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 01 DE DICIEMBRE DE 2020.**
 
 PRIMERO. El presente Decreto entrará en vigor el día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2172,7 +2182,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintinueve día
 
 Con fundamento en lo dispuesto por los artículos 122, apartado a, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la ciudad de México, para su debida publicación y observancia, expido el presente decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintisiete días del mes de noviembre del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 2, FRACCIONES XXII, XXIII,XXXVIII, XLV, L, LI, LXVIII, LXXXII; 5; 7, 8; 9; 10; 15; 17; 23; 23 BIS; 27; 47, FRACCIONES XIV,XV,XX; 48; 52; 62; 70; 80; 83; 89; 90; 91; 113; 139; 151; 153; 154; 158; 169 Y 178, TODOS DE LA LEY DE AUSTERIDAD, TRANSPARENCIA EN REMUNERACIONES, PRESTACIONES Y EJERCICIO DE RECURSOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 09 DE JUNIO DE 2021.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMAN LOS ARTÍCULOS 2, FRACCIONES XXII, XXIII,XXXVIII, XLV, L, LI, LXVIII, LXXXII; 5; 7, 8; 9; 10; 15; 17; 23; 23 BIS; 27; 47, FRACCIONES XIV,XV,XX; 48; 52; 62; 70; 80; 83; 89; 90; 91; 113; 139; 151; 153; 154; 158; 169 Y 178, TODOS DE LA LEY DE AUSTERIDAD, TRANSPARENCIA EN REMUNERACIONES, PRESTACIONES Y EJERCICIO DE RECURSOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 09 DE JUNIO DE 2021.**
 
 PRIMERO.- Remítase a la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -2184,7 +2194,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veinticinco día
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los siete días del mes de junio del año dos mil veintiuno.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ALFONSO SUÁREZ DEL REAL Y AGUILERA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.-
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UN PÁRRAFO TERCERO AL ARTÍCULO 32, Y UN PÁRRAFO TERCERO AL ARTÍCULO 90, AMBOS DE LA LEY DE AUSTERIDAD, TRANSPARENCIA EN REMUNERACIONES, PRESTACIONES Y EJERCICIO DE RECURSOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE OCTUBRE DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UN PÁRRAFO TERCERO AL ARTÍCULO 32, Y UN PÁRRAFO TERCERO AL ARTÍCULO 90, AMBOS DE LA LEY DE AUSTERIDAD, TRANSPARENCIA EN REMUNERACIONES, PRESTACIONES Y EJERCICIO DE RECURSOS DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE OCTUBRE DE 2022.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno de la Ciudad de México para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México, y
 

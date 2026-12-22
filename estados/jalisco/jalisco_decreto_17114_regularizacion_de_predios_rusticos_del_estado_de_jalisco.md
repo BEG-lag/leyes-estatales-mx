@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-07-03'
 ---
 
 # Decreto 17114, Regularización de Predios Rústicos del Estado de Jalisco
@@ -184,7 +185,7 @@ El C. Secretario General de Gobierno
 
 Lic. Raúl Octavio Espinoza Martínez
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29846/LXIV/25
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29846/LXIV/25**
 
 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco”.
 

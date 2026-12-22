@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2014-03-09'
 ---
 
 # Ley sobre el Escudo, La Bandera y El Himno del Estado de Durango
@@ -305,5 +306,3 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 DIP. carlos emilio contreras Galindo, PRESIDENTE; DIP. RICARDO DEL RIVERO MARTÍNEZ, SECRETARIO; DIP. LUIS IVÁN GURROLA VEGA, SECRETARIO.
 
 DECRETO N° 130 DE LA LXVI LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE DURANGO N° 20 BIS DE FECHA 9 DE MARZO DE 2014.
-
-\----------------------------------------------------------------------------------------------------------------------

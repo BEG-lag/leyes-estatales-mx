@@ -3,6 +3,7 @@ title: Ley del Voluntariado del Estado de Querétaro
 slug: queretaro_ley_del_voluntariado_del_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
+last_reform: '2017-09-05'
 articles: 24
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-076.pdf
 publisher: Legislatura del Estado de Querétaro

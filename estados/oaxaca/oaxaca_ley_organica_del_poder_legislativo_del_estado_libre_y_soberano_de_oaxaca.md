@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-04-07'
 ---
 
 # Ley Orgánica del Poder Legislativo del Estado Libre y Soberano de Oaxaca
@@ -30,7 +31,7 @@ Son principios rectores del Congreso del Estado de Oaxaca: la transparencia, má
 
 *Artículo reformado mediante decreto número 1729, aprobado por la LXIV Legislatura del Estado el 30 de septiembre del 2020 y publicado en el Periódico Oficial número 23 Cuarta Sección de fecha 5 de junio del 2021*
 
-*Artículo reformado mediante decreto número 743, aprobado por la LXVI Legislatura del Estado el 12 de agosto del*
+*Artículo reformado mediante decreto número 743, aprobado por la LXVI Legislatura del Estado el 12 de agosto del 2025.*
 
 ###### ARTÍCULO 3.
 
@@ -1170,7 +1171,7 @@ XIV. Las demás que se desprendan de esta Ley, su Reglamento y los Acuerdos Parl
 
 *Artículo reformado mediante decreto número 6, aprobado por la LXVI Legislatura del Estado el 26 de noviembre del 2024*
 
-*Artículo reformado mediante decreto número 1539, aprobado por la LXVI Legislatura del Estado el 7 de abril del*
+*Artículo reformado mediante decreto número 1539, aprobado por la LXVI Legislatura del Estado el 7 de abril del 2026*
 
 ###### ARTÍCULO 90.
 
@@ -1888,7 +1889,7 @@ ARTÍCULO PRIMERO. Se REFORMA el artículo 65 de la Ley Orgánica del Poder Legi
 
 ARTÍCULO SEGUNDO. Se REFORMA el artículo 42 y la fracción I del artículo 100 del Reglamento Interior del Congreso del Estado Libre y Soberano de Oaxaca.
 
-**T R A N S I T O R I O S:**
+**TRANSITORIOS:**
 
 PRIMERO. El presente Decreto entrará en vigor el día de su aprobación, en términos de lo dispuesto por el artículo 7 de la Ley Orgánica del Poder Legislativo del Estado Libre y Soberano de Oaxaca.
 

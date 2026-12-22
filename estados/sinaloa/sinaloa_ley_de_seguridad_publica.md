@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-07-22'
 ---
 
 # Ley de Seguridad Pública
@@ -3640,9 +3641,9 @@ El Secretario General de Gobierno La Secretaria de Seguridad Pública
 
 Lic. Rafael Oceguera Ramos Lic. Josefina de Jesús García Ruiz
 
-TRANSITORIOS DE LAS REFORMAS
+**TRANSITORIOS DE LAS REFORMAS**
 
-(Del Decreto No. 322 del 29 de julio de 2011 y publicado en el P.O. No. 103
+**(Del Decreto No. 322 del 29 de julio de 2011 y publicado en el P.O. No. 103**
 
 Del 29 de agosto del 2011).
 
@@ -3652,23 +3653,21 @@ SEGUNDO. En materia de narcomenudeo, las autoridades competentes de la entidad c
 
 TERCERO. Durante la vacatio legis, los poderes Ejecutivo y Judicial deberán realizar las acciones necesarias para su debida observancia e instrumentación.
 
-\- - - - - - - - -
-
-(Del Decreto No. 838 del 27 de marzo del 2013 y publicado en el P.O. No. 046 del 15 de abril del 2013).
+**(Del Decreto No. 838 del 27 de marzo del 2013 y publicado en el P.O. No. 046 del 15 de abril del 2013).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
 
 SEGUNDO.- Se derogan todas las disposiciones que se opongan a lo previsto en el presente Decreto.
 
-(Del Decreto No. 864 del 25 de junio del 2013 y publicado en el P.O. No. 086 del 17 de julio del 2013).
+**(Del Decreto No. 864 del 25 de junio del 2013 y publicado en el P.O. No. 086 del 17 de julio del 2013).**
 
 ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”.
 
-(Del Decreto No. 970, del 21 de noviembre del 2013 y publicado en el P.O. No. 143 de fecha 27 de Noviembre de 2013)
+**(Del Decreto No. 970, del 21 de noviembre del 2013 y publicado en el P.O. No. 143 de fecha 27 de Noviembre de 2013)**
 
 ARTÍCULO PRIMERO.- Las disposiciones relativas al régimen de modificación y duración de penas, entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Sinaloa”
 
-(Del Decreto 159, de fecha 30 de julio de 2014 y publicado en el Periódico Oficial “El Estado de Sinaloa”, No. 091 de fecha 30 de julio de 2014).
+**(Del Decreto 159, de fecha 30 de julio de 2014 y publicado en el Periódico Oficial “El Estado de Sinaloa”, No. 091 de fecha 30 de julio de 2014).**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor en los términos que establezca la Declaratoria que para tales efectos emita el H. Congreso del Estado de Sinaloa, de conformidad con lo dispuesto en el artículo segundo transitorio, tercer párrafo, del Decreto por el que se reforman y adicionan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, publicado en el Diario Oficial de la Federación de fecha 18 de junio de 2008, así como en el artículo segundo transitorio, segundo párrafo, del Decreto por el que se expide el Código Nacional de Procedimientos Penales, publicado en el Diario Oficial de la Federación de fecha 5 de marzo de 2014.
 

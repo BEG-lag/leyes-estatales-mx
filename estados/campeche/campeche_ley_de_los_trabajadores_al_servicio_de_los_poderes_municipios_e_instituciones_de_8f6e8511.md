@@ -4,12 +4,13 @@ slug: campeche_ley_de_los_trabajadores_al_servicio_de_los_poderes_municipios_e_i
 kind: ley
 jurisdiction: Campeche
 last_reform: '2025-08-08'
-articles: 39
+articles: 59
 source: https://legislacion.congresocam.gob.mx/~documents/leyes/ley-de-los-trabajadores-al-servicio-de-los-poderes-municipios-e-instituciones/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-08-08'
 numbering_gaps:
   missing: 1
   duplicated: 1
@@ -209,7 +210,7 @@ Entendiéndose como jornada flexible, aquella donde al trabajador se le permite,
 
 Los trabajadores del sexo masculino tendrán derecho a una licencia de paternidad con goce de sueldo por quince días laborables continuos, contados a partir del nacimiento del hijo con objeto de atender las necesidades de su cónyuge o concubina después del parto, y a petición del hombre trabajador, podrán disponer de quince días laborables continuos adicionales, sin goce de sueldo. Para hacer uso de este derecho se deberá presentar el comprobante de alumbramiento o nacimiento del hijo, dentro de los tres días hábiles siguientes.
 
-*Nota: Se adicionó mediante decreto 5 de la LXIII Legislatura, publicado en el P.O. del Estado No.0841 de fecha 24 de diciembre de*
+*Nota: Se adicionó mediante decreto 5 de la LXIII Legislatura, publicado en el P.O. del Estado No.0841 de fecha 24 de diciembre de 2018.*
 
 *Nota: Se reformó mediante decreto 137 de la LXIII Legislatura, publicado en el P.O. del Estado No.1345 Tercera Sección de fecha 21 de enero de 2021.*
 
@@ -235,7 +236,7 @@ Todos los trabajadores tendrán derecho de un permiso con goce de sueldo para ac
 
 Los permisos señalados en este artículo no podrán ser sujetos de compensación económica en caso de no ser ejercidos.
 
-*Nota: Se adicionó mediante decreto 5 de la LXIII Legislatura, publicado en el P.O. del Estado No.0841 de fecha 24 de diciembre de*
+*Nota: Se adicionó mediante decreto 5 de la LXIII Legislatura, publicado en el P.O. del Estado No.0841 de fecha 24 de diciembre de 2018.*
 
 ARTÍCULO TRIGÉSIMO quater.- PERMISOS PARA DONACIÓN DE SANGRE. Las personas trabajadoras tendrán derecho a un permiso con goce de sueldo, una vez cada seis meses, para ausentarse de sus labores por un día hábil, con el fin de acudir a una institución de salud pública o privada a realizar una donación altruista de sangre.
 
@@ -291,13 +292,19 @@ AUMENTOS PERIÓDICOS. De ser posible se otorgarán aumentos de salario por años
 
 LUGAR DE PAGO. Los pagos de sueldos se harán precisamente en el lugar de prestación de servicio del trabajador, en moneda del curso legal o mediante cheque.
 
-ARTÍCULO CUADRAGÉSIMO.- AGUINALDO. Se pagará a los trabajadores entre el 15 y el 20 de Diciembre un aguinaldo anual equivalente al importe de 45 días de salarios. El que no tenga un año de servicios recibirá la parte proporcional al tiempo trabajado.
+###### ARTÍCULO CUADRAGÉSIMO.
+
+AGUINALDO. Se pagará a los trabajadores entre el 15 y el 20 de Diciembre un aguinaldo anual equivalente al importe de 45 días de salarios. El que no tenga un año de servicios recibirá la parte proporcional al tiempo trabajado.
 
 *Nota: Se reformó mediante decreto 170 de la LI Legislatura, publicado en el P.O. del Estado No. 3489 de fecha 28 de diciembre de 1984.*
 
-ARTÍCULO CUADRAGÉSIMO PRIMERO.- Los plazos para el pago de sueldo no serán mayores de 15 días.
+###### ARTÍCULO CUADRAGÉSIMO PRIMERO.
 
-ARTÍCULO CUADRAGÉSIMO SEGUNDO.- RETENCIÓN DE SUELDOS. El sueldo de un trabajador no será objeto de retención, descuentos o reducciones, salvo en los casos de:
+Los plazos para el pago de sueldo no serán mayores de 15 días.
+
+###### ARTÍCULO CUADRAGÉSIMO SEGUNDO.
+
+RETENCIÓN DE SUELDOS. El sueldo de un trabajador no será objeto de retención, descuentos o reducciones, salvo en los casos de:
 
 I. Deudas frente a las Entidades Públicas por anticipo de sueldos, pagos en exceso de éste, errores o pérdidas debidamente comprobados;
 
@@ -313,15 +320,23 @@ VI. Sanciones por responsabilidad, en que incurren por el incumplimiento de sus 
 
 El monto total de los descuentos no podrá exceder del 30% del sueldo total, excepto en los casos previstos en las 3 últimas fracciones de este precepto.
 
-ARTÍCULO CUADRAGÉSIMO TERCERO.- SALARIO DOBLE. El trabajo extraordinario se pagará a razón de 200% del correspondiente a la hora de jornada ordinaria.
+###### ARTÍCULO CUADRAGÉSIMO TERCERO.
 
-ARTÍCULO CUADRAGÉSIMO CUARTO.- INEMBARGABILIDAD. El sueldo es inembargable judicial y administrativamente, salvo lo previsto en el ARTÍCULO 42.
+SALARIO DOBLE. El trabajo extraordinario se pagará a razón de 200% del correspondiente a la hora de jornada ordinaria.
 
-ARTÍCULO CUADRAGÉSIMO QUINTO.- INCEDIBILIDAD. Es nula la cesión de sueldos a tercera persona.
+###### ARTÍCULO CUADRAGÉSIMO CUARTO.
+
+INEMBARGABILIDAD. El sueldo es inembargable judicial y administrativamente, salvo lo previsto en el ARTÍCULO 42.
+
+###### ARTÍCULO CUADRAGÉSIMO QUINTO.
+
+INCEDIBILIDAD. Es nula la cesión de sueldos a tercera persona.
 
 TÍTULO V OBLIGACIONES DE LAS ENTIDADES PÚBLICAS
 
-ARTÍCULO CUADRAGÉSIMO SEXTO.- OBLIGACIONES. Las Entidades Públicas están obligadas a:
+###### ARTÍCULO CUADRAGÉSIMO SEXTO.
+
+OBLIGACIONES. Las Entidades Públicas están obligadas a:
 
 I. Dar preferencia, en igualdad de condiciones, género, conocimiento, aptitudes y antigüedad, a trabajadores sindicalizados frente a los que no lo sean; y entre aquellos, a los que con anterioridad hubieren prestado servicio satisfactoriamente. La igualdad de condiciones queda a juicio de las Entidades Públicas;
 
@@ -351,7 +366,9 @@ XI. Impedir que se haga propaganda pública o religiosa dentro de los recintos d
 
 TÍTULO VI OBLIGACIONES DE LOS TRABAJADORES
 
-ARTÍCULO CUADRAGÉSIMO SÉPTIMO.- OBLIGACIONES. El trabajador está obligado a:
+###### ARTÍCULO CUADRAGÉSIMO SÉPTIMO.
+
+OBLIGACIONES. El trabajador está obligado a:
 
 I. Prestar el servicio convenido con la eficacia, cuidado y esmero procedentes, bajo la dirección de sus jefes y al tenor de las Leyes y Reglamentos respectivos;
 
@@ -373,7 +390,9 @@ IX. En caso de incumplimiento de los trabajadores a sus obligaciones, las Entida
 
 TÍTULO VII DEL CESE Y TERMINACIÓN DE NOMBRAMIENTO
 
-ARTÍCULO CUADRAGÉSIMO OCTAVO.- TERMINACIÓN DE NOMBRAMIENTO. El nombramiento de un trabajador de base sólo dejará de surtir efectos, sin responsabilidad para el Estado, por:
+###### ARTÍCULO CUADRAGÉSIMO OCTAVO.
+
+TERMINACIÓN DE NOMBRAMIENTO. El nombramiento de un trabajador de base sólo dejará de surtir efectos, sin responsabilidad para el Estado, por:
 
 I. Renuncia;
 
@@ -407,9 +426,13 @@ j) En general si el trabajador incurre en cualquiera de las causas a que se refi
 
 TÍTULO VIII SUSPENSIÓN TEMPORAL DE EMPLEO
 
-ARTÍCULO CUADRAGÉSIMO NOVENO.- SUSPENSIÓN. La suspensión temporal en el empleo no implica cese del mismo.
+###### ARTÍCULO CUADRAGÉSIMO NOVENO.
 
-ARTÍCULO QUINCUAGÉSIMO.- CAUSAS. El trabajador será suspendido temporalmente cuando:
+SUSPENSIÓN. La suspensión temporal en el empleo no implica cese del mismo.
+
+###### ARTÍCULO QUINCUAGÉSIMO.
+
+CAUSAS. El trabajador será suspendido temporalmente cuando:
 
 I. Contraiga enfermedad que implique peligro para los que trabajan con él;
 
@@ -423,11 +446,17 @@ V. Apareciere irregularidad en la gestión del trabajador encargado del manejo d
 
 TÍTULO IX ESCALAFÓN
 
-ARTÍCULO QUINCUAGÉSIMO PRIMERO.- ESCALAFÓN OBLIGATORIO. Cada Dependencia constituirá un escalafón para los efectos de promociones y permutas que resulten en los términos de esta Ley.
+###### ARTÍCULO QUINCUAGÉSIMO PRIMERO.
 
-ARTÍCULO QUINCUAGÉSIMO SEGUNDO.- ASCENSOS. Todo trabajador de base con más de seis meses de servicio tiene derecho a participar en concursos y exámenes de oposición para ser ascendido a la categoría inmediata superior.
+ESCALAFÓN OBLIGATORIO. Cada Dependencia constituirá un escalafón para los efectos de promociones y permutas que resulten en los términos de esta Ley.
 
-ARTÍCULO QUINCUAGÉSIMO TERCERO.- FACTORES. Son factores escalafonarios que se aplicarán en su orden enumerativo, los siguientes:
+###### ARTÍCULO QUINCUAGÉSIMO SEGUNDO.
+
+ASCENSOS. Todo trabajador de base con más de seis meses de servicio tiene derecho a participar en concursos y exámenes de oposición para ser ascendido a la categoría inmediata superior.
+
+###### ARTÍCULO QUINCUAGÉSIMO TERCERO.
+
+FACTORES. Son factores escalafonarios que se aplicarán en su orden enumerativo, los siguientes:
 
 I. Conocimientos;
 
@@ -445,17 +474,29 @@ b) Aptitud: La suma de facultades físicas o mentales, iniciativa, laboriosidad 
 
 c) Antigüedad: Tiempo de servicios prestados a la dependencia correspondiente.
 
-ARTÍCULO QUINCUAGÉSIMO CUARTO.- VACANTES. Los puestos vacantes se otorgarán a los trabajadores de categoría inmediata inferior que demuestren mayor derecho en la evaluación y calificación correspondiente.
+###### ARTÍCULO QUINCUAGÉSIMO CUARTO.
 
-ARTÍCULO QUINCUAGÉSIMO QUINTO.- EVALUACIÓN DE FACTORES. Los factores escalafonarios se evaluarán mediante sistemas técnicos adecuados establecidos en los Reglamentos.
+VACANTES. Los puestos vacantes se otorgarán a los trabajadores de categoría inmediata inferior que demuestren mayor derecho en la evaluación y calificación correspondiente.
 
-ARTÍCULO QUINCUAGÉSIMO SEXTO.- JERARQUIZACIÓN. Cada Entidad clasificará escalafonariamente a su personal según las categorías consignadas técnicamente en los respectivos presupuestos de egresos.
+###### ARTÍCULO QUINCUAGÉSIMO QUINTO.
 
-ARTÍCULO QUINCUAGÉSIMO SÉPTIMO.- COMISIÓN DE ESCALAFÓN. En cada Entidad funcionará una Comisión Mixta de Escalafón, con igual número de representantes de aquélla y del Sindicato correspondiente. Los representantes designarán un árbitro que decida en caso de empate. Si no hay acuerdo para la designación, la hará el Tribunal de Arbitraje, dentro de 10 días seguidos al planteamiento de la cuestión, de una lista de 4 candidatos propuestos por las partes en conflicto.
+EVALUACIÓN DE FACTORES. Los factores escalafonarios se evaluarán mediante sistemas técnicos adecuados establecidos en los Reglamentos.
 
-ARTÍCULO QUINCUAGÉSIMO OCTAVO.- MATERIAL DE TRABAJO. Las Entidades proporcionarán a la Comisión mencionada en el artículo anterior elementos administrativos y materiales para su efectivo funcionamiento.
+###### ARTÍCULO QUINCUAGÉSIMO SEXTO.
 
-ARTÍCULO QUINCUAGÉSIMO NOVENO.- PROCEDIMIENTOS. Los procedimientos a seguir por las Comisiones Mixtas de Escalafón, para cumplir con las obligaciones y ejercitar los derechos que esta Ley les atribuye, serán establecidos en los Reglamentos y convenios respectivos.
+JERARQUIZACIÓN. Cada Entidad clasificará escalafonariamente a su personal según las categorías consignadas técnicamente en los respectivos presupuestos de egresos.
+
+###### ARTÍCULO QUINCUAGÉSIMO SÉPTIMO.
+
+COMISIÓN DE ESCALAFÓN. En cada Entidad funcionará una Comisión Mixta de Escalafón, con igual número de representantes de aquélla y del Sindicato correspondiente. Los representantes designarán un árbitro que decida en caso de empate. Si no hay acuerdo para la designación, la hará el Tribunal de Arbitraje, dentro de 10 días seguidos al planteamiento de la cuestión, de una lista de 4 candidatos propuestos por las partes en conflicto.
+
+###### ARTÍCULO QUINCUAGÉSIMO OCTAVO.
+
+MATERIAL DE TRABAJO. Las Entidades proporcionarán a la Comisión mencionada en el artículo anterior elementos administrativos y materiales para su efectivo funcionamiento.
+
+###### ARTÍCULO QUINCUAGÉSIMO NOVENO.
+
+PROCEDIMIENTOS. Los procedimientos a seguir por las Comisiones Mixtas de Escalafón, para cumplir con las obligaciones y ejercitar los derechos que esta Ley les atribuye, serán establecidos en los Reglamentos y convenios respectivos.
 
 ARTÍCULOS SEXAGÉSIMO.- NOTIFICACIÓN DE VACANTES. Las Dependencias darán a conocer expresamente y por escrito a las Comisiones Mixtas de Escalafón las vacantes que en cada caso se presenten, dentro de los 10 días siguientes al aviso de baja correspondiente o a la creación oficial de plazas de base.
 

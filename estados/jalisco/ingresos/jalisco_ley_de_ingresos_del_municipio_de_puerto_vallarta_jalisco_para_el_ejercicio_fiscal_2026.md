@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-25'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Puerto Vallarta, Jalisco para el ejercicio fiscal 2026
@@ -165,8 +167,6 @@ GASTOS DE NOTIFICACION DE LOS IMPUESTOS
 2
 
 CUOTAS Y APORTACIONES DE SEGURIDAD SOCIAL
-
-\$ -
 
 3
 
@@ -778,8 +778,6 @@ APROVECHAMIENTOS PROVENIENTES DE OBRAS PÚBLICAS
 
 INGRESOS POR VENTA DE BIENES, PRESTACIÓN DE SERVICIOS Y OTROS INGRESOS
 
-\$ -
-
 SUBTOTAL DE INGRESOS POR FISCALIZACION
 
 \$ 1,233,947,037.00
@@ -934,15 +932,11 @@ DERIVADOS DEL GOBIERNO ESTATAL
 
 TRANSFERENCIAS, ASIGNACIONES, SUBSIDIOS Y SUBVENCIONES Y PENSIONES
 
-\$ -
-
 Y JUBILACIONES
 
 10
 
 INGRESOS DERIVADOS DE FINANCIAMIENTO
-
-\$ -
 
 SUBTOTAL DE INGRESOS POR PARTICIPACIONES, APORTACIONES Y OTROS
 
@@ -1504,8 +1498,6 @@ Cuota fija
 
 Tasa para Aplicarse sobre el Excedente del Límite Inferior
 
-\$
-
 0.01
 
 584,775.00
@@ -1622,7 +1614,7 @@ II. Los contribuyentes de este impuesto tendrán derecho a la no causación de r
 
 A los contribuyentes que se encuentren dentro de los supuestos que se indican se les otorgarán con efectos a partir del bimestre en que sean entregados los documentos completos que acrediten el derecho, los siguientes beneficios:
 
-I. Las instituciones privadas de asistencia o de beneficencia autorizadas por las leyes de la materia, así́ como las sociedades y asociaciones civiles que tengan como actividad las que a continuación se señalan:
+I. Las instituciones privadas de asistencia o de beneficencia autorizadas por las leyes de la materia, así como las sociedades y asociaciones civiles que tengan como actividad las que a continuación se señalan:
 
 a) La atención a personas que, por su carencia socioeconómica o por problemas de discapacidad se vean impedidas para satisfacer sus requerimientos básicos de subsistencia y desarrollo;
 
@@ -1636,13 +1628,13 @@ e) La rehabilitación de fármaco dependientes de escasos recursos;
 
 f) Sociedades y asociaciones de carácter civil que se dediquen a la enseñanza gratuita, con autorización o reconocimiento de validez oficial de estudios en los términos de la Ley General de Educación.
 
-Se aplicará en el pago del impuesto predial que les resulte a cargo, sobre los primeros \$2’000,000.00 de valor fiscal, respecto de los predios de que sean propietarios y que destinen a alguno de los fines contenidos en los incisos de esta fracción, una tarifa de factor 0.50.
+Se aplicará en el pago del impuesto predial que les resulte a cargo, sobre los primeros \$2’000,000.00 de valor fiscal, respecto de los predios de que sean propietarios y que destinen a alguno de los fines contenidos en los incisos de esta fracción, una tarifa de factor 0.50.
 
 Las instituciones a que se refiere esta fracción, solicitaran a la Hacienda Municipal la aplicación de la tarifa establecida, acompañando a su solicitud dictamen practicado por la Dirección de Desarrollo Social Municipal.
 
-II. A las asociaciones religiosas legalmente constituidas, se les aplicará una tarifa de factor 0.50 sobre el monto del impuesto.
+II. A las asociaciones religiosas legalmente constituidas, se les aplicará una tarifa de factor 0.50 sobre el monto del impuesto.
 
-Las asociaciones o sociedades a que se refiere esta fracción solicitarán a la Hacienda Municipal la aplicación del beneficio al que tengan derecho, adjuntando a su solicitud los documentos en los que se acredite su legal constitución. Dicho beneficio, se otorgará a partir del bimestre siguiente en que lo solicite a la Hacienda Municipal y se liquide el impuesto anual en una sola exhibición.
+Las asociaciones o sociedades a que se refiere esta fracción solicitarán a la Hacienda Municipal la aplicación del beneficio al que tengan derecho, adjuntando a su solicitud los documentos en los que se acredite su legal constitución. Dicho beneficio, se otorgará a partir del bimestre siguiente en que lo solicite a la Hacienda Municipal y se liquide el impuesto anual en una sola exhibición.
 
 III. A los contribuyentes que acrediten ser ciudadanos mexicanos y tener la calidad de pensionados, jubilados, personas con discapacidad, viudas, viudos o que tengan de 60 a 74 años de edad serán beneficiados con la aplicación de una tarifa de factor 0.50 sobre el monto del impuesto predial, sobre los primeros \$2’000,000.00 de valor fiscal, respecto de la casa que habiten, de la cual comprueben ser propietarios y que la finca de que se trate sea utilizada en su totalidad para la habitación del beneficiado.
 

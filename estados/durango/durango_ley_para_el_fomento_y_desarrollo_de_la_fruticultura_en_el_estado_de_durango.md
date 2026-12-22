@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-10-23'
 ---
 
 # Ley para el Fomento y Desarrollo de la Fruticultura en el Estado de Durango
@@ -474,8 +475,6 @@ DIP. ARTURO KAMPFNER DÍAZ, PRESIDENTE; DIP. MARCO AURELIO ROSALES SARACCO, SECR
 
 DECRETO 620, LXVI LEGISLATURA, PERIÓDICO OFICIAL No. 76, DE FECHA 22 DE SEPTIEMBRE DE 2016.
 
-\------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 88, LXVII LEGISLATURA, PERIODICO OFICIAL No. 19 DE FECHA 5 DE MARZO DE 2017.
 
 ARTÍCULO ÚNICO: Se reforman los artículos 14 y 15 de la Ley de Fomento y Protección a la Fruticultura para el Estado de Durango, para quedar como sigue:
@@ -496,13 +495,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. JORGE ALEJANDRO SALUM DEL PALACIO, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. SILVIA PATRICIA JIMÉNEZ DELGADO, SECRETARIA. RÚBRICAS.
 
-\------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 222, LXIX LEGISLATURA, PERIODICO OFICIAL No. 85 DE FECHA 23 DE OCTUBRE DE 2022.
 
 ARTÍCULO ÚNICO: Se reforma el segundo y último párrafo del artículo 11 de la Ley para el Fomento y Desarrollo de la Fruticultura en el Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. - El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 

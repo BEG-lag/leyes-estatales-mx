@@ -3,12 +3,14 @@ title: Ley de Ingresos del Municipio de Tlaxcala, para el ejercicio fiscal 2026
 slug: tlaxcala_ley_de_ingresos_del_municipio_de_tlaxcala_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Tlaxcala
+last_reform: '2025-11-24'
 articles: 106
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/m50.docx
 publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Tlaxcala, para el ejercicio fiscal 2026
@@ -1853,7 +1855,7 @@ Son sujetos de este derecho y, consecuentemente, obligados a su pago, todas las 
 
 Es base de este derecho el gasto total anual que le genere al Ayuntamiento del Municipio en el ejercicio fiscal inmediato anterior la prestación del servicio de alumbrado público en el territorio municipal, traído a valor presente con la aplicación de un factor de actualización.
 
-El factor de actualización a que se refiere el párrafo anterior, se aplicará por el transcurso del tiempo y con motivo de los cambios de precios en el país. Dicho factor se obtendrá́ dividiendo el Índice de Precios del Genérico Electricidad del Índice Nacional de Precios al Consumidor del mes de noviembre del año anterior, al mes de noviembre más reciente.
+El factor de actualización a que se refiere el párrafo anterior, se aplicará por el transcurso del tiempo y con motivo de los cambios de precios en el país. Dicho factor se obtendrá dividiendo el Índice de Precios del Genérico Electricidad del Índice Nacional de Precios al Consumidor del mes de noviembre del año anterior, al mes de noviembre más reciente.
 
 Para los efectos del presente artículo, se entiende como gasto total del servicio de alumbrado público, la suma de las siguientes erogaciones anuales que haya realizado el Ayuntamiento en el ejercicio fiscal inmediato anterior para la prestación de este servicio:
 
@@ -2210,8 +2212,6 @@ SECRETARIO DE GOBIERNO
 LUIS ANTONIO RAMÍREZ HERNÁNDEZ
 
 Rúbrica y sello
-
-
 
 ANEXOS
 

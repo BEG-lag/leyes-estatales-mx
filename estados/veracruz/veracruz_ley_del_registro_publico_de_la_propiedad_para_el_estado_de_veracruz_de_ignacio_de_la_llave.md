@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2008-05-23'
 numbering_gaps:
   missing: 1
   duplicated: 0
@@ -967,7 +968,7 @@ LEOPOLDO TORRES GARCÍA DIPUTADO SECRETARIO RÚBRICA.
 
 Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/001624 de los diputados presidente y secretario de la Sexagésima Primera Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los veintisiete días del mes de abril del año dos mil ocho.
 
-A t e n t a m e n t e Sufragio efectivo. No reelección.
+Atentamente Sufragio efectivo. No reelección.
 
 Licenciado Fidel Herrera Beltrán Gobernador del Estado Rúbrica.
 

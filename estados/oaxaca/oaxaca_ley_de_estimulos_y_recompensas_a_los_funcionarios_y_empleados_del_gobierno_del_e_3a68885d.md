@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1984-11-24'
 ---
 
 # Ley de Estímulos y Recompensas a los Funcionarios y Empleados del Gobierno del Estado y Maestros Federalizados

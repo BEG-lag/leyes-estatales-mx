@@ -4,12 +4,16 @@ slug: durango_ley_de_justicia_administrativa_del_estado_de_durango
 kind: ley
 jurisdiction: Durango
 last_reform: '2022-05-26'
-articles: 255
+articles: 257
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20JUSTICIA%20ADMINISTRATIVA.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-05-26'
+numbering_gaps:
+  missing: 0
+  duplicated: 1
 ---
 
 # Ley de Justicia Administrativa del Estado de Durango
@@ -2022,8 +2026,6 @@ II. Asuntos cuya cuantía sea menor a cien veces el valor diario de la Unidad de
 
 III. Apertura de negocios o empresas de bajo impacto o riesgo.
 
-.
-
 Para la procedencia del juicio en vía sumaria, además de lo establecido en este artículo, el actor no deberá encontrarse en el supuesto de la fracción II del artículo 138 de esta Ley.
 
 *ARTICULO ADICIONADO POR DEC. 125, P.O. 42, DE 26 DE MAYO DE 2022.*
@@ -2132,11 +2134,15 @@ Sólo las partes, las personas autorizadas y los delegados de las autoridades te
 
 *ARTICULO ADICIONADO POR DEC. 125, P.O. 42, DE 26 DE MAYO DE 2022.*
 
-ARTÍCULO 221 Ñ. Los titulares de una Firma Electrónica, Clave de Acceso y Contraseña serán responsables de su uso, por lo que el acceso o recepción de las notificaciones, la consulta al Expediente Digital y el envío de información mediante la utilización de cualquiera de dichos instrumentos, les serán atribuibles y no admitirán prueba en contrario, salvo que se demuestren fallas del Sistema Digital de Juicios.
+###### ARTÍCULO 221 Ñ.
+
+Los titulares de una Firma Electrónica, Clave de Acceso y Contraseña serán responsables de su uso, por lo que el acceso o recepción de las notificaciones, la consulta al Expediente Digital y el envío de información mediante la utilización de cualquiera de dichos instrumentos, les serán atribuibles y no admitirán prueba en contrario, salvo que se demuestren fallas del Sistema Digital de Juicios.
 
 *ARTICULO ADICIONADO POR DEC. 125, P.O. 42, DE 26 DE MAYO DE 2022.*
 
-ARTÍCULO 221 O. Una vez recibida por vía digital cualquier promoción de las partes, el Sistema Digital de Juicios emitirá el Acuse de Recibo Electrónico correspondiente, señalando la fecha y la hora de recibido.
+###### ARTÍCULO 221 O.
+
+Una vez recibida por vía digital cualquier promoción de las partes, el Sistema Digital de Juicios emitirá el Acuse de Recibo Electrónico correspondiente, señalando la fecha y la hora de recibido.
 
 *ARTICULO ADICIONADO POR DEC. 125, P.O. 42, DE 26 DE MAYO DE 2022.*
 
@@ -2344,8 +2350,6 @@ DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE: DIP. luis enrique benítez, SECRETARIO
 
 DECRETO 194, LXVII LEGISLATURA, PERIODICO OFICIAL No. 63 DE FECHA 6 DE AGOSTO DE 2017.
 
-\-----------------------------------------------------------------------------------------------------------------------
-
 DECRETO 379, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 93 DE FECHA 19 DE NOVIEMBRE DE 2020.
 
 ARTÍCULO PRIMERO: Se reforman los artículos 80, 84, 98, 103, 105, 106, 107, 110, 111, 112, 113, 114, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 132, 133, 134, 136, 141, 143, 145, 150, 154, 155, 156, 159, 160, 161, 163, 166, 167, 169, 173, 177, 178, 180, 181, 182, 183, 186, 190, 191, 193, 195, 196, 197, 198, 199, 201, 203, 205, 207, 209, 214, 216, 217, 222, 223, 225, 226, 227, 228, 231 y 232 de la Ley de Justicia Administrativa del Estado de Durango.
@@ -2363,8 +2367,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (13) trece días del mes de octubre del año (2020) dos mil veinte.
 
 DIP. RIGOBERTO QUIÑONEZ SAMANIEGO, PRESIDENTE; DIP. CLAUDIA JULIETA DOMÍNGUEZ ESPINOZA, SECRETARIA; DIP. MARIA ELENA GONZÁLEZ RIVERA, SECRETARIA. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 125, LXIX LEGISLATURA, PERIODICO OFICIAL No. 42 DE FECHA 26 DE MAYO DE 2022.
 

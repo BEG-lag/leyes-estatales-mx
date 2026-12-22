@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-12-30'
 ---
 
 # Ley del Catastro
@@ -329,8 +330,6 @@ En caso de que la confusión sea parcial, sólo podrá ser objeto de trámites c
 *ADICIONADO, P.O. 13 DE ENERO DE 2007*
 
 La cancelación de una inscripción catastral por falta de título de propiedad revocará todos los efectos anteriores del registro.
-
-.
 
 #### CAPITULO CUARTO · De las Infracciones y de las Sanciones.
 

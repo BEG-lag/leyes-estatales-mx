@@ -3,13 +3,14 @@ title: Ley del Instituto de Seguridad Social de los Trabajadores del Estado de C
 slug: chiapas_ley_del_instituto_de_seguridad_social_de_los_trabajadores_del_estado_de_chiapas
 kind: ley
 jurisdiction: Chiapas
-last_reform: '2022-10-11'
+last_reform: '2022-10-05'
 articles: 164
 source: https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0105.pdf?v=Nw==
 publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-10-05'
 ---
 
 # Ley del Instituto de Seguridad Social de los Trabajadores del Estado de Chiapas

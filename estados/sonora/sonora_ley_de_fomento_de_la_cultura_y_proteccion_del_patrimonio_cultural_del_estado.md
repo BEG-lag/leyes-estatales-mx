@@ -3,13 +3,15 @@ title: Ley de Fomento de la Cultura y Protección del Patrimonio Cultural del Es
 slug: sonora_ley_de_fomento_de_la_cultura_y_proteccion_del_patrimonio_cultural_del_estado
 kind: ley
 jurisdiction: Sonora
-last_reform: '2021-05-28'
+last_reform: '2021-05-04'
 articles: 94
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/9MMxBHUcax4UIIChPt4ISPL9NoQT0KyX.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2021-05-28'
 ---
 
 # Ley de Fomento de la Cultura y Protección del Patrimonio Cultural del Estado
@@ -838,25 +840,25 @@ ARTÍCULO SEGUNDO.- Se abroga la Ley de Fomento a la Cultura y las Artes para el
 
 ARTÍCULO TERCERO.- El Reglamento de la presente ley deberá expedirse dentro de un plazo no mayor a 90 días hábiles siguientes a la fecha en que ésta entre en vigor.
 
-TRANSITORIO DEL DECRETO 146
+**TRANSITORIO DEL DECRETO 146**
 
 ARTÍCULO ÚNICO.-El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIOS DEL DECRETO 154
+**TRANSITORIOS DEL DECRETO 154**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
 ARTÍCULO SEGUNDO.- En aquellos Municipios en los que no haya Cronistas, los Presidentes Municipales en el Estado, deberán de emitir la convocatoria a que hace referencia el artículo 19 Bis 3, dentro del plazo de 30 días naturales siguientes a la entrada en vigor del presente Decreto.
 
-TRANSITORIO DEL DECRETO 176
+**TRANSITORIO DEL DECRETO 176**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 192
+**TRANSITORIOS DEL DECRETO 192**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -878,7 +880,7 @@ Decreto 176; B.O No. 17 sección III, de fecha 01 de marzo de 2021, que reforman
 
 Decreto 192; B.O No. Edición Especial, de fecha 04 de mayo de 2021, que reforman los artículos 7º, fracción XVIII, 25, párrafo segundo, 56, párrafo primero y 68; asimismo, se deroga el párrafo tercero del artículo 19 y se adicionan un artículo 19 BIS 6, un Capítulo XII BIS y los artículos 70 BIS, 70 BIS 1 y 70 BIS 2.
 
-I N D I C E
+INDICE
 
 LEY DE FOMENTO DE LA CULTURA Y PROTECCIÓN DEL PATRIMONIO
 

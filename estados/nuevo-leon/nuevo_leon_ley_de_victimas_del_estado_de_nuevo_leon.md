@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-01-26'
 ---
 
 # Ley de Víctimas del Estado de Nuevo León
@@ -408,7 +409,7 @@ Asimismo, siempre que sea posible, tratándose de atención médica, se procurar
 
 *ADICIONADO, P.O. 26 DE ENERO DE 2022*
 
-Las víctimas podrán requerir que las medidas materia de esta Ley le sean proporcionadas por una institución distinta a aquella o aquellas que hayan estado involucradas en el hecho victimizante, ya sea de carácter público o privado, a fin de evitar un nuevo proceso de victimización.
+Las víctimas podrán requerir que las medidas materia de esta Ley le sean proporcionadas por una institución distinta a aquella o aquellas que hayan estado involucradas en el hecho victimizante, ya sea de carácter público o privado, a fin de evitar un nuevo proceso de victimización.
 
 *ADICIONADO, P.O. 26 DE ENERO DE 2022*
 
@@ -436,7 +437,7 @@ Las medidas de atención, asistencia y protección que se proporcione a las víc
 
 ###### Artículo 15.
 
-Los servicios a que se refiere la presente Ley tomarán en cuenta si la víctima pertenece a un grupo en condiciones de vulnerabilidad, sus características y necesidades especiales, particularmente tratándose de los grupos expuestos a un mayor riesgo de violación de sus derechos, como niñas, niños y adolescentes, mujeres, personas adultas mayores, personas con discapacidad, personas en situación de migración, personas indígenas, personas defensoras de derechos humanos, periodistas, personas en situación de desplazamiento interno, entre otros. Las medidas previstas en el presente Capítulo podrán cubrirse con cargo al Fondo, cuando corresponda en coordinación con las autoridades correspondientes en el ámbito de su competencia.
+Los servicios a que se refiere la presente Ley tomarán en cuenta si la víctima pertenece a un grupo en condiciones de vulnerabilidad, sus características y necesidades especiales, particularmente tratándose de los grupos expuestos a un mayor riesgo de violación de sus derechos, como niñas, niños y adolescentes, mujeres, personas adultas mayores, personas con discapacidad, personas en situación de migración, personas indígenas, personas defensoras de derechos humanos, periodistas, personas en situación de desplazamiento interno, entre otros. Las medidas previstas en el presente Capítulo podrán cubrirse con cargo al Fondo, cuando corresponda en coordinación con las autoridades correspondientes en el ámbito de su competencia.
 
 *ADICIONADA LA SECCIÓN, P.O. 26 DE ENERO DE 2022*
 
@@ -634,7 +635,7 @@ XVI. En los casos que impliquen graves violaciones a los derechos humanos, a sol
 
 *ADICIONADO, P.O. 26 DE ENERO DE 2022*
 
-La Comisión podrá́ cubrir los costos de los exámenes a que se refiere el párrafo anterior, con cargo al Fondo. Solo se podrán contratar servicios de expertos independientes o peritos internacionales, cuando no se cuente con personal nacional capacitado en la materia, de conformidad a lo establecido en el Reglamento correspondiente.
+La Comisión podrá cubrir los costos de los exámenes a que se refiere el párrafo anterior, con cargo al Fondo. Solo se podrán contratar servicios de expertos independientes o peritos internacionales, cuando no se cuente con personal nacional capacitado en la materia, de conformidad a lo establecido en el Reglamento correspondiente.
 
 *ADICIONADO, P.O. 26 DE ENERO DE 2022*
 

@@ -1,5 +1,5 @@
 ---
-title: Ley de Atencion a Vicitmas para el Estado de San Luis Potosi
+title: Ley de Atencion a Víctimas para el Estado de San Luis Potosi
 slug: san_luis_potosi_ley_de_atencion_a_vicitmas_para_el_estado_de_san_luis_potosi
 kind: ley
 jurisdiction: San Luis Potosí
@@ -10,9 +10,10 @@ publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-06-14'
 ---
 
-# Ley de Atencion a Vicitmas para el Estado de San Luis Potosi
+# Ley de Atencion a Víctimas para el Estado de San Luis Potosi
 
 ### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 

@@ -3,7 +3,7 @@ title: Ley Reglamentaria de los Artículos 4o y 5o de la Constitución Federal, 
 slug: tabasco_ley_reglamentaria_de_los_articulos_4o_y_5o_de_la_constitucion_federal_relativa_a_47347955
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2018-09-30'
+last_reform: '1974-07-06'
 articles: 70
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-Reglamentaria-de-los-articulos-4-y-5-de-la-Constitucion-Federal-relativo-a-las-profesiones.pdf
 publisher: H. Congreso del Estado de Tabasco

@@ -6,10 +6,12 @@ jurisdiction: Sonora
 last_reform: '2024-01-08'
 articles: 55
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2025/07/pUhm4C3mkSgzZWwOT0sXSSp9VuIvWMZz.docx
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-01-08'
 ---
 
 # Ley que Crea el Centro de Conciliación Laboral del Estado de Sonora
@@ -38,7 +40,7 @@ I.- Centro: Centro de Conciliación Laboral del Estado de Sonora;
 
 II.- Conciliación: El proceso voluntario mediante el cual uno o más conciliadores asisten a las partes en conflicto para facilitar las vías de dialogo, proponiendo alternativas y soluciones al conflicto laboral;
 
-III.- Convenio: Acto voluntario que resuelve un conflicto laboral, y que tendrá́ respecto a las partes participantes la misma eficacia que una sentencia ejecutoriada; y
+III.- Convenio: Acto voluntario que resuelve un conflicto laboral, y que tendrá respecto a las partes participantes la misma eficacia que una sentencia ejecutoriada; y
 
 IV.- Tribunal Laboral: Los Juzgados Laborales que dependan del Supremo Tribunal de Justicia del Estado de Sonora.
 
@@ -120,11 +122,11 @@ El desempeño de los anteriores cargos será de carácter honorifico.
 
 ###### ARTÍCULO 11.
 
-La Junta de Gobierno sesionará válidamente con la asistencia de por lo menos la mitad más uno de sus miembros. Las resoluciones se tomarán por mayoría de los miembros presentes teniendo el Presidente voto de calidad para el caso de empate.
+La Junta de Gobierno sesionará válidamente con la asistencia de por lo menos la mitad más uno de sus miembros. Las resoluciones se tomarán por mayoría de los miembros presentes teniendo el Presidente voto de calidad para el caso de empate.
 
 ###### ARTÍCULO 12.
 
-La Junta de Gobierno del Centro tendrá́ las siguientes atribuciones indelegables:
+La Junta de Gobierno del Centro tendrá las siguientes atribuciones indelegables:
 
 I.- Establecer las políticas generales y las prioridades que deberá desarrollar el Centro, relativas a la prestación de los servicios públicos que le corresponden en los términos de la presente Ley, sobre desempeño, investigación, desarrollo tecnológico y administración general;
 
@@ -548,7 +550,7 @@ ARTÍCULO NOVENO.- La Secretaría del Trabajo del Estado de Sonora llevará a ca
 
 ARTÍCULO DÉCIMO.- El Poder Ejecutivo Estatal y el H. Congreso del Estado de Sonora realizarán las adecuaciones presupuestales que resulten necesarias a fin de dotar de los recursos materiales y financieros que permitan el cumplimiento de la presente Ley.
 
-TRANSITORIOS DEL DECRETO 151
+**TRANSITORIOS DEL DECRETO 151**
 
 ARTÍCULO PRIMERO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -560,7 +562,7 @@ LEY 253, B. O. Edición Especial, de fecha 04 de Mayo de 2021.
 
 Decreto 151, B. O. No. 3, sección I, de fecha 08 de enero de 2024, que reforman los artículos 10, fracciones I y II, y el 49, fracciones III, XI y XIII; y se adiciona una fracción VII al artículo 53.
 
-Í N D I C E
+ÍNDICE
 
 LEY QUE CREA EL CENTRO DE CONCILIACIÓN LABORAL DEL ESTADO DE SONORA 18
 

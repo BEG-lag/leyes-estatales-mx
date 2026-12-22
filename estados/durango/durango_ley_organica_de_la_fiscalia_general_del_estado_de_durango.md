@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-05-01'
 ---
 
 # Ley Orgánica de la Fiscalía General del Estado de Durango
@@ -680,8 +681,6 @@ En la designación de los Agentes del Ministerio Público, de los elementos de l
 
 *PÁRRAFO REFORMADO POR DEC. 47, LXVII, P. O. No. 99, 11 DE DICIEMBRE DE 2016.*
 
-.
-
 ###### ARTÍCULO 45.
 
 En la designación del personal auxiliar de la Fiscalía General se atenderá a las siguientes disposiciones:
@@ -918,13 +917,11 @@ DIP. JORGE HERRERA DELGADO, PRESIDENTE.- DIP. ADÁN SORIA RAMÍREZ, SECRETARIO.-
 
 DECRETO No. 256 DE LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 17 BIS, DE FECHA 26 DE FEBRERO DE 2009.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 282 DE LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 50 DE FECHA 21 DE JUNIO DE 2009
 
 SE REFORMAN LOS ARTÍCULOS 28 Y 45.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
 
@@ -935,8 +932,6 @@ El Ciudadano Gobernador Constitucional del Estado, dispondrá se publique, circu
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (10) diez días del mes de junio del año (2009) dos mil nueve.
 
 DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTA.- DIP. JUAN MORENO ESPINOZA, SECRETARIO.- DIP. MA. DE LOURDES BAYONA CALDERÓN, SECRETARIA.- RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO No. 003 DE LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 28 DE FECHA 3 DE OCTUBRE DE 2010.
 
@@ -990,8 +985,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. JUANA LETICIA HERRERA ALE.-PRESIDENTA, DIP. EMILIANO HERNÁNDEZ CAMARGO.- SECRETARIO, DIP. JUDITH IRENE MURGUÍA CORRAL.-SECRETARIA.- RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 124 DE LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 1 BIS, DE FECHA 11 DE JULIO DE 2011.
 
 ARTÍCULO PRIMERO: Se derogan los artículos 5 BIS, 5 BIS 1 y 14 BIS. Se reforman los artículos 1, 2, 5, 6, 8, 14, 15, 16, 25, 26, 27, 28, 29, se recorre de lugar el Capítulo VIII del Título l, se reforman los artículos 30, 42, 43, 44, 46, 48, 49, 50 y 53. Se adiciona un Capítulo IX del Título l y un artículo 31 BIS, todos ellos de la Ley Orgánica de la Fiscalía General del Estado de Durango.
@@ -1022,8 +1015,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. ADRIÁN VALLES MARTÍNEZ.-PRESIDENTE, DIP. JORGE ALEJANDRO SALUM DEL PALACIO.-SECRETARIO, DIP. MIGUEL ÁNGEL OLVERA ESCALERA.-SECRETARIO. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 311 DE LA LXV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 18, DE FECHA 30 DE AGOSTO DE 2012.
 
 ARTÍCULO ÚNICO: Se adiciona un tercer párrafo al artículo 6, se reforma el artículo 11 y se reforma la fracción X, adicionando una fracción XI, recorriendo esta última a la fracción XII del artículo 22, de la Ley Orgánica de la Fiscalía General del Estado de Durango.
@@ -1042,8 +1033,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. ADRIÁN VALLES MARTÍNEZ.-PRESIDENTE, DIP. JORGE ALEJANDRO SALUM DEL PALACIO.-SECRETARIO, DIP. MIGUEL ÁNGEL OLVERA ESCALERA.-SECRETARIO. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 153 DE LA LXVI LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 7 EXT. DE FECHA 6 DE MAYO DE 2014.
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 2 en su fracción I, 9, 10, 12, 13, 14 en su párrafo primero y su fracción XV, 22 en su párrafo primero y sus fracciones XI y XII; se adiciona un párrafo segundo al artículo 12, así como la adición de una fracción XIII al artículo 22, todos de la Ley Orgánica de la Fiscalía General del Estado de Durango, para quedar como sigue:
@@ -1059,8 +1048,6 @@ El Ciudadano Gobernador Constitucional del Estado, sancionará, promulgará y di
 Dado en el Salón del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (06) seis días del mes de Mayo del año (2014) dos mil catorce.
 
 DIP. FERNANDO BARRAGÁN GUTIÉRREZ, PRESIDENTE; DIP. ISRAEL SOTO PEÑA, SECRETARIO; DIP. ALICIA GARCÍA VALENZUELA, SECRETARIA. RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO No. 309 DE LA LXVI LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 103 DE FECHA 25 DE DICIEMBRE DE 2014.
 
@@ -1078,13 +1065,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. ALICIA GUADALUPE GAMBOA MARTÍNEZ, PRESIDENTA; DIP. PABLO CESAR AGUILAR PALACIO, SECRETARIO; DIP. ISRAEL SOTO PEÑA, SECRETARIO. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 047 DE LA LXVII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL No. 99 DE FECHA 11 DE DICIEMBRE DE 2016.
 
 Artículo Único: Se reforman los artículos 2 fracción VI; 5 fracciones VIII y XIII; 8, 14 primer párrafo; 16 fracción II, 18 fracción V, Capítulo V, 21 primer párrafo, 25 segundo párrafo; 27, Capitulo IX, 31 primero y segundo párrafo y fracción VI, 31 Bis primer párrafo; 44 segundo párrafo, 47 fracción III, 48 primer párrafo, 49, 53 fracción III, todos de la Ley Orgánica de la Fiscalía General del Estado de Durango, para quedar como sigue:
 
-A R T Í C U L O S T R A N S I T O R I O S
+**ARTÍCULOS TRANSITORIOS**
 
 PRIMERO.- El presente Decreto entrará en vigor al siguiente día de su publicación en el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
 
@@ -1102,8 +1087,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. JORGE ALEJANDRO SALUM DEL PALACIO, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. SILVIA PATRICIA JIMÉNEZ DELGADO, SECRETARIA. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 226, LXVII LEGISLATURA, PERIODICO OFICIAL No. 92 DE FECHA 16 DE NOVIEMBRE DE 2017.
 
 ARTÍCULO ÚNICO. Se reforma la fracción X de artículo 2 de la LEY ORGÁNICA DE LA FISCALÍA GENERAL DEL ESTADO DE DURANGO, para quedar como sigue:
@@ -1119,8 +1102,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo. a los (17) diecisiete días del mes de Octubre de (2017) dos mil diecisiete.
 
 DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE; DIP. Rosa maría Triana martínez, SECRETARIa; DIP. Elia estrada macias, SECRETARIA. RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 109, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 50 DE FECHA 23 DE JUNIO DE 2019.
 
@@ -1138,8 +1119,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. CLAUDIA JULIETA DOMÍNGUEZ ESPINOZA, PRESIDENTA; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. FRANCISCO JAVIER IBARRA JAQUEZ, SECRETARIO. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 289, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 26 DE FECHA 29 DE MARZO DE 2020.
 
 ARTICULO ÚNICO. - Se adiciona un párrafo al artículo 35 de la Ley Orgánica de la Fiscalía General del Estado de Durango.
@@ -1155,8 +1134,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (18) dieciocho días del mes de marzo del año (2020) dos mil veinte.
 
 DIP. MARIA ELENA GONZÁLEZ RIVERA, PRESIDENTA; DIP. NANCI CAROLINA VÁSQUEZ LUNA, SECRETARIA; DIP. MARIO ALFONSO DELGADO MENDOZA, SECRETARIO.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 325, LXIX LEGISLATURA, PERIODICO OFICIAL No. 23 DE FECHA 19 DE MARZO DE 2023.
 
@@ -1174,8 +1151,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 389, LXIX LEGISLATURA, PERIODICO OFICIAL No. 49 DE FECHA 18 DE JUNIO DE 2023.
 
 ARTÍCULO SEGUNDO: Se reforman las fracciones III y IV y se adiciona una fracción V al artículo 3; se reforman las fracciones XII y XIII y se adiciona la fracción XIV recorriéndose ésta de manera subsecuente pasando a ser fracción XV del artículo 22 de la Ley Orgánica de la Fiscalía General del Estado de Durango.
@@ -1189,8 +1164,6 @@ SEGUNDO. Se derogan todas aquellas disposiciones legales y reglamentarias que se
 El Ciudadano Gobernador del Estado sancionará, promulgará y dispondrá se publique, circule y observe.
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 159, LXX LEGISLATURA, PERIODICO OFICIAL No. 35 DE FECHA 1 DE MAYO DE 2025.
 

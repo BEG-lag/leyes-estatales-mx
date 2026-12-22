@@ -16,7 +16,10 @@ congress_source: https://congresoags.gob.mx/agenda_legislativa/leyes/descargarPd
 updated_articles:
 - Artículo 46
 - Artículo 53 Ter
-audit_note: El congreso no publica en ese documento los transitorios de la última reforma.
+audit_note: 'El congreso no publica en ese documento los transitorios de la última reforma. El congreso aprobó el 10-12-2026 los decretos 729 y 730, que lo reforman. No se pudo confirmar si ya se publicó: revisa el periódico oficial.'
+numbering_gaps:
+  missing: 0
+  duplicated: 1
 ---
 
 # Código Civil del Estado de Aguascalientes

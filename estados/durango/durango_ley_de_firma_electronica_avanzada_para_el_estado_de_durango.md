@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-12-26'
 ---
 
 # Ley de Firma Electrónica Avanzada para el Estado de Durango
@@ -290,7 +291,7 @@ VII. Que los datos de creación de la firma estén en el momento de la firma baj
 
 VIII. Que sea posible detectar cualquier alteración de la firma electrónica avanzada realizada después del momento de la firma.
 
-Lo dispuesto en el presente artículo se entenderá́ sin perjuicio de la posibilidad de que cualquier persona demuestre de cualquier otra manera la fiabilidad de una firma electrónica avanzada; o presente pruebas de que la misma no es fiable.
+Lo dispuesto en el presente artículo se entenderá sin perjuicio de la posibilidad de que cualquier persona demuestre de cualquier otra manera la fiabilidad de una firma electrónica avanzada; o presente pruebas de que la misma no es fiable.
 
 *REFORMADO POR DEC. 412 P.O. 57 DEL 19 DE JULIO DE 2018*
 
@@ -558,13 +559,11 @@ DIP. JUAN MORENO ESPINOZA, PRESIDENTE.- DIP. OMAR JOSÉ JIMÉNEZ HERRERA, SECRET
 
 DECRETO 491, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 44, DE FECHA 3 DE JUNIO DE 2010.
 
-\--------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 145, LXVII LEGISLATURA, PERIODICO OFICIAL No. 44 DE FECHA 1 DE JUNIO DE 2017.
 
 Artículo Primero.- Se reforman los artículos 1, fracción I, 2, fracción IV, 5, fracción X, 46, 52 de la Ley de Firma Electrónica Avanzada para el Estado de Durango para quedar en los siguientes términos:
 
-A R T Í C U L O S T R A N S I T O R I O S
+**ARTÍCULOS TRANSITORIOS**
 
 PRIMERO.- El presente Decreto entrará en vigor al siguiente día de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -577,8 +576,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo. a los (03) tres días del mes de mayo de (2017) dos mil diecisiete.
 
 DIP. GINA GERARDINA CAMPUZANO GONZÁLEZ, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. MAR GRECIA OLIVA GUERRERO, SECRETARIA. RÚBRICAS.
-
-\------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 412, LXVII LEGISLATURA, PERIODICO OFICIAL No. 57 DE FECHA 19 DE JULIO DE 2018.
 
@@ -600,13 +597,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. JESÚS EVER MEJORADO REYES, PRESIDENTE; DIP. OMAR MATA VALADEZ, SECRETARIO; DIP. marisol peña rodríguez, SECRETARIA. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 124, LXX LEGISLATURA, PERIODICO OFICIAL No. 103 BIS DE FECHA 26 DE DICIEMBRE DE 2024.
 
 ARTÍCULO ÚNICO. Se reforma la fracción VII del artículo 2; y se adiciona un segundo párrafo al artículo 48 Ley de Firma Electrónica Avanzada para el Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 

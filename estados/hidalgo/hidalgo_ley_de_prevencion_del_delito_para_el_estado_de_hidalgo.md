@@ -8,8 +8,15 @@ articles: 30
 source: https://www.congreso-hidalgo.gob.mx/biblioteca_legislativa/leyes_cintillo/Ley%20de%20Prevencion%20del%20Delito%20para%20el%20Estado%20de%20Hidalgo.doc
 publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2024-09-17'
+pending_reforms:
+- published: '2026-12-11'
+  gazette: Periódico Oficial del Estado de Hidalgo
+  decree: '770'
+  articles:
+  - '5'
 ---
 
 # Ley de Prevención del Delito para el Estado de Hidalgo

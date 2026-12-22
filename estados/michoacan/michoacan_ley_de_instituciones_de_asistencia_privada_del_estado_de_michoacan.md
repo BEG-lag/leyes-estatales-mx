@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Michoacán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-12-29'
 ---
 
 # Ley de Instituciones de Asistencia Privada del Estado de Michoacán
@@ -1260,7 +1261,7 @@ SUFRAGIO EFECTIVO. NO REELECCIÓN.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- L�
 
 N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS
 
-TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE LEY.
+**TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE LEY.**
 
 P.O. 23 DE AGOSTO DE 2007.
 

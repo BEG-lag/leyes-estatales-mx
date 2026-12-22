@@ -32,7 +32,7 @@ Para los efectos de esta Ley, se entiende por:
 
 I. Abanderamiento, señalización preventiva que debe realizar el prestador del servicio de salvamento y arrastre, para advertir a los usuarios del camino sobre la presencia de vehículos accidentados o descompuestos o de cualquier obstáculo que se encuentre sobre la carpeta asfáltica o el derecho de vía, pudiendo ser éste manual o con grúa;
 
-II. Arrastre y Salvamento, las maniobras manuales o mecánicas para poner un vehículo en condiciones necesarias para engancharlo o cargarlo y asegurarlo a la grúa; pudiendo ser dentro o fuera de carpeta asfáltica; así como el traslado del vehículo a su destino, sobre sus propias ruedas o sobre plataforma de grúa, por orden de la autoridad competente; (Ref. P. O. No. 1, 6-I-23)
+II. Arrastre y Salvamento, las maniobras manuales o mecánicas para poner un vehículo en condiciones necesarias para engancharlo o cargarlo y asegurarlo a la grúa; pudiendo ser dentro o fuera de carpeta asfáltica; así como el traslado del vehículo a su destino, sobre sus propias ruedas o sobre plataforma de grúa, por orden de la autoridad competente; (Ref. P. O. No. 1, 6-I-23)
 
 III. Arrastre, traslado de un vehículo de un lugar a otro sobre sus propias ruedas o sobre plataforma de grúa;
 
@@ -50,7 +50,7 @@ IX. Tarifa, la contraprestación económica autorizada por la Agencia que el usu
 
 X. Vehículo, el modo de transporte diseñado para facilitar la movilidad y tránsito de personas o bienes por la vía pública, propulsado por una fuerza humana directa o asistido para ello por un motor de combustión interna, eléctrico o cualquier fuerza motriz, así como aquellos autorizados a prestar el servicio de transporte en los términos de la Ley General y de la presente Ley; (Ref. P. O. No. 1, 6-I-23)
 
-XI. Agencia, la Agencia de Movilidad del Estado de Querétaro; (Adición P. O. No. 1, 6-I-
+XI. Agencia, la Agencia de Movilidad del Estado de Querétaro; (Adición P. O. No. 1, 6-I- 23)
 
 XII. UMA, la Unidad de Medida y Actualización; (Adición P. O. No. 1, 6-I-23)
 
@@ -656,7 +656,7 @@ VIII. La Agencia determinará mediante dictamen que al efecto se emita, el desti
 
 ###### Artículo 46.
 
-El procedimiento de remate no será aplicable a aquellos vehículos que presenten alteraciones en los números de identificación o sean objeto del delito de robo de vehículos. En estos casos, se notificará tal circunstancia a la Fiscalía General del Estado de Querétaro, para que se proceda a realizar la investigación correspondiente. (Ref. P. O. No. 1, 6-I-
+El procedimiento de remate no será aplicable a aquellos vehículos que presenten alteraciones en los números de identificación o sean objeto del delito de robo de vehículos. En estos casos, se notificará tal circunstancia a la Fiscalía General del Estado de Querétaro, para que se proceda a realizar la investigación correspondiente. (Ref. P. O. No. 1, 6-I- 23)
 
 Cuando la Fiscalía General del Estado de Querétaro considere que no es necesario preservar el vehículo para el desarrollo de la investigación y que no haya comparecido el legítimo propietario a reclamar su entrega, cualquiera que fuere su valor, se procederá conforme al procedimiento previsto por los artículos 44 y 45 de la ley. (Ref. P. O. No. 1, 6-I-23)
 
@@ -774,7 +774,7 @@ Además de las causas señaladas en la Ley de la Agencia de Movilidad y Modalida
 
 I. Dentro de un período de seis meses, contados a partir del día en que haya terminado una suspensión, se incurra en alguna conducta legalmente sancionable con multa superior a 50 veces el valor diario de la Unidad de Medida y Actualización (UMA), o en una nueva suspensión; (Ref. P. O. No. 1, 6-I-23)
 
-II. Tratándose de los prestadores del servicio de depósito y guarda de vehículos, cuando se pierda, por cualquier causa, en perjuicio del concesionario, la propiedad o posesión del predio o local destinado al servicio, salvo que se hubiere obtenido previamente la autorización de la Agencia para reubicar el sitio del depósito, en cuyo caso, se deberá expedir una nueva concesión con los datos del nuevo domicilio; (Ref. P. O. No. 1, 6-I-
+II. Tratándose de los prestadores del servicio de depósito y guarda de vehículos, cuando se pierda, por cualquier causa, en perjuicio del concesionario, la propiedad o posesión del predio o local destinado al servicio, salvo que se hubiere obtenido previamente la autorización de la Agencia para reubicar el sitio del depósito, en cuyo caso, se deberá expedir una nueva concesión con los datos del nuevo domicilio; (Ref. P. O. No. 1, 6-I- 23)
 
 III. Tratándose de personas morales, cambie el objeto social del concesionario, haciéndose incompatible con la prestación del servicio; y
 
@@ -806,7 +806,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉ
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO DEL ESTADO DE QUERÉTARO, A LOS VEINTIOCHO DÍAS DEL MES DE JUNIO DEL AÑO DOS MIL ONCE.
 
-A T E N T A M E N T E QUINCUAGÉSIMA SEXTA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
+ATENTAMENTE QUINCUAGÉSIMA SEXTA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
 DIP. ABEL ESPINOZA SUÁREZ PRESIDENTE Rúbrica
 
@@ -900,4 +900,4 @@ Artículo Cuarto. Las concesiones, permisos y demás autorizaciones expedidas co
 
 Artículo Quinto. Dentro del primer año de vigencia de esta Ley, la Agencia emitirá la convocatoria correspondiente para que se proceda a la declaración de abandono y procedimiento de remate de todos los vehículos que se encuentren bajo su depósito, que cumplan con las condiciones que señala el artículo 44 de esta Ley.
 
-Artículo Sexto. La Agencia contará con el plazo de 6 meses para determinar y autorizar las tarifas para el cobro de los servicios que esta Ley regula, por lo que hasta en tanto se emite el acuerdo correspondiente, continuarán vigentes las tarifas publicadas en el Periódico Oficial del Gobierno del Estado de Querétaro, “La Sombra de Arteaga” el 20 de agosto de 2010; mediante el “Acuerdo por el que se fijan las tarifas aplicables a la prestación del servicio auxiliar de transporte público concesionado de arrastre y salvamento.” y el “Acuerdo por el que se fijan las tarifas aplicables a la prestación del servicio auxiliar de transporte público concesionado de depósito o pensión”.
+Artículo Sexto. La Agencia contará con el plazo de 6 meses para determinar y autorizar las tarifas para el cobro de los servicios que esta Ley regula, por lo que hasta en tanto se emite el acuerdo correspondiente, continuarán vigentes las tarifas publicadas en el Periódico Oficial del Gobierno del Estado de Querétaro, “La Sombra de Arteaga” el 20 de agosto de 2010; mediante el “Acuerdo por el que se fijan las tarifas aplicables a la prestación del servicio auxiliar de transporte público concesionado de arrastre y salvamento.” y el “Acuerdo por el que se fijan las tarifas aplicables a la prestación del servicio auxiliar de transporte público concesionado de depósito o pensión”.

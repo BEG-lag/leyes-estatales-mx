@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-03-25'
 ---
 
 # Ley para la Protección de Árboles Patrimonio en el Estado de Tlaxcala
@@ -62,7 +63,7 @@ X. Ley. Ley para la Protección de Arboles Patrimonio en el Estado de Tlaxcala;
 
 XI. Lineamiento. Disposiciones administrativas emitidas por la Secretaría para el cumplimiento de esta Ley;
 
-XII. Preservación: El conjunto de políticas y medidas para mantener las condiciones que propicien la evolución y continuidad de los ecosistemas y hábitat naturales, así́ como conservar las poblaciones viables de especies en sus entornos naturales y los componentes de la biodiversidad fuera de su hábitat natural;
+XII. Preservación: El conjunto de políticas y medidas para mantener las condiciones que propicien la evolución y continuidad de los ecosistemas y hábitat naturales, así como conservar las poblaciones viables de especies en sus entornos naturales y los componentes de la biodiversidad fuera de su hábitat natural;
 
 XIII. Procuraduría: La Procuraduría de Protección al Ambiente del Estado de Tlaxcala;
 

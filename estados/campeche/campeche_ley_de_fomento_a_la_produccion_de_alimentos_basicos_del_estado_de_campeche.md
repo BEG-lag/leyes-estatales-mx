@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1981-04-04'
 ---
 
 # Ley de Fomento a la Producción de Alimentos Básicos del Estado de Campeche

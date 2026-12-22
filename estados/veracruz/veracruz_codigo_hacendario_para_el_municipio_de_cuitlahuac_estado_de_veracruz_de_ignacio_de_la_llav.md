@@ -3,16 +3,18 @@ title: Código Hacendario para el Municipio de Cuitláhuac, Estado de Veracruz d
 slug: veracruz_codigo_hacendario_para_el_municipio_de_cuitlahuac_estado_de_veracruz_de_ignacio_de_la_llav
 kind: codigo
 jurisdiction: Veracruz
-last_reform: '2026-06-01'
+last_reform: '2025-12-24'
 articles: 490
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/CODIGOHACENDARIOCUITLAHUAC01062026AI.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-01'
 numbering_gaps:
   missing: 1
   duplicated: 0
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Código Hacendario para el Municipio de Cuitláhuac, Estado de Veracruz de Ignacio de la Llave
@@ -2159,7 +2161,7 @@ El pago de derechos deberá hacerse por el contribuyente, salvo disposición exp
 
 ###### Artículo 192.
 
-Los administradores de bienes o servicios concesionados serán solidariamente responsables de que los concesionarios enteren con oportunidad y en los términos previstos en el título de concesión, los derechos respectivos
+Los administradores de bienes o servicios concesionados serán solidariamente responsables de que los concesionarios enteren con oportunidad y en los términos previstos en el título de concesión, los derechos respectivos .
 
 ###### Artículo 193.
 
@@ -5415,7 +5417,7 @@ LICENCIADO FERMIN SANTIAGO SANTIAGO
 
 SECREATARIO DE A SECCIÓN DE TRÁMITES DE CONTROVERSIAS CONSTITUCIONALES Y LAS ACCIONES DE INCONSTITUCIONALIDAD DE LA
 
-SUPREMA CORTE DE JUSTICIA DE LA NACION (fsantiago@scjn.gob.mx) P R E S E N T E
+SUPREMA CORTE DE JUSTICIA DE LA NACION (fsantiago@scjn.gob.mx) PRESENTE
 
 El Tribunal Pleno, en sesión ordinaria celebrada el veinticinco de mayo de dos mil veintiséis, resolvió la acción de inconstitucionalidad 16/2026, promovida por el Comisión Nacional de los Derechos Humanos, en los términos siguientes:
 

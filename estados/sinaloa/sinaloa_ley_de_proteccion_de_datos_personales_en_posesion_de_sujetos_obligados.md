@@ -3,13 +3,15 @@ title: Ley de Protección de Datos Personales en Posesión de Sujetos Obligados
 slug: sinaloa_ley_de_proteccion_de_datos_personales_en_posesion_de_sujetos_obligados
 kind: ley
 jurisdiction: Sinaloa
-last_reform: '2019-04-29'
+last_reform: '2017-07-26'
 articles: 199
 source: https://gaceta.congresosinaloa.gob.mx:3001/pdfs/leyes/Leyword_73.docx
 publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-07-26'
+audit_note: 'La Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados (DOF 20-03-2025) sustituyó a la de 2017 y cambió las autoridades de la materia. No abroga por sí sola esta ley, pero no se encontró que el congreso local la haya armonizado: confirma qué autoridad y qué procedimiento aplican.'
 ---
 
 # Ley de Protección de Datos Personales en Posesión de Sujetos Obligados
@@ -2186,9 +2188,7 @@ El Secretario General de Gobierno
 
 GONZALO GÓMEZ FLORES
 
-\--------
-
-ARTÍCULOS TRANSITORIOS DE LAS REFORMAS
+**ARTÍCULOS TRANSITORIOS DE LAS REFORMAS**
 
 (Sentencia de fecha 29 de abril de 2019, dictada por el Pleno de la Suprema Corte de Justicia de la Nación en la acción de inconstitucionalidad 112/2017, notificada en fecha 7 de octubre de 2019).
 

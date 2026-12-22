@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-12-16'
 ---
 
 # Ley Orgánica de la Secretaría de Seguridad Pública del Estado de Quintana Roo
@@ -1016,9 +1017,9 @@ Diputado Presidente: Diputada Secretaria:
 
 C. Sergio Bolio Rosado Profa. Maritza Aracelly Medina Díaz
 
-ARTÍCULO TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULO TRANSITORIOS DE DECRETOS DE REFORMA**
 
-DECRETO 354 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 13 DE SEPTIEMBRE DE
+DECRETO 354 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 13 DE SEPTIEMBRE DE 2019.
 
 **ARTÍCULOS TRANSITORIOS**
 

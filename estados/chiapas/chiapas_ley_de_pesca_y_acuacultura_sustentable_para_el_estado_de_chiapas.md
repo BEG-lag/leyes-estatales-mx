@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-10-08'
 ---
 
 # Ley de Pesca y Acuacultura Sustentable para el Estado de Chiapas
@@ -113,6 +114,8 @@ XIV. LGPAS: A la Ley General de Pesca y Acuacultura Sustentable.
 XV. Normas: A las normas expedidas de conformidad con la Ley Federal sobre Metrología y Normalización y la Ley General de Pesca y Acuacultura Sustentable.
 
 XVI. Ordenamiento pesquero: Al Conjunto de instrumentos cuyo objeto es regular y administrar las actividades pesqueras induciendo el aprovechamiento sustentable de los recursos pesqueros y acuícola basado en la disponibilidad de los recursos pesqueros, información histórica de niveles de extracción, usos y potencialidades de desarrollo de actividades, capacidad pesquera y acuícola, punto de referencia para el manejo de las pesquerías y en forma congruente con el ordenamiento ecológico del territorio.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 XVII. Permiso: Al documento que otorga la Secretaría de Agricultura y Desarrollo Rural, a las personas físicas o morales para llevar a cabo las actividades de pesca y acuacultura que se señalan en la presente Ley.
 
@@ -386,6 +389,8 @@ XI. Ponderar un Impulso regional equilibrado y equitativo, que priorice el desar
 
 El Estado y sus municipios en el ámbito de sus respectivas competencias, observarán y aplicarán los principios a que se refiere el artículo anterior.
 
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
+
 ###### Artículo 17.
 
 El Estado debe incorporar instrumentos de la política nacional de pesca y acuacultura, así como los lineamientos que en esta materia señala el Plan Estatal de Desarrollo, en la planeación para el desarrollo local del sector, de conformidad con las leyes y demás disposiciones en la materia.
@@ -424,6 +429,8 @@ XIII. Programas que promuevan la acuacultura rural e industrial, así como la re
 
 XIV. El Programa Integral de Inspección y Vigilancia para el Combate a la Pesca ilegal.
 
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
+
 ###### Artículo 19.
 
 Para las acciones de Inspección y Vigilancia, la SAGYP, Secretaría de Seguridad del Pueblo y la Fiscalía General del Estado, en su caso, establecerán mecanismos de coordinación con la Dependencia federal normativa en materia de pesca y acuacultura y otras competentes, las cuales tendrán como función la salvaguarda de los recursos pesqueros y acuícolas, así como la prevención de infracciones administrativas y delitos relacionados con la actividad.
@@ -447,6 +454,8 @@ Este Consejo, será el foro intersectorial de apoyo, coordinación, consulta, co
 El Consejo estará conformado por representantes de las Dependencias y Entidades de la administración pública estatal relacionadas con las atribuciones en la materia, representantes de las organizaciones sociales y de productores de los sectores pesquero y acuícola, así como por los responsables de los órganos competentes en los Ayuntamientos; debiendo pedir la representación de las Dependencias federales del ramo.
 
 De conformidad con lo dispuesto en el artículo 22 de la LGPAS, será a través del Consejo, el mecanismo mediante el cual, el Estado, tendrá participación en el Comité Mixto del Fondo Mexicano para el Desarrollo Pesquero y Acuícola.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 ###### Artículo 21.
 
@@ -600,9 +609,13 @@ VIII. La información que se determine en el reglamento de la presente Ley.
 
 La SEMAHN, participará en la revisión del proyecto del Sistema Estadístico Pesquero y Acuícola Estatal y sus actualizaciones, quien podrá hacer las observaciones y adecuaciones pertinentes; con el objeto de verificar que no se esté aprovechando o usufructuando especies en peligro de extinción, raras y amenazadas o durante períodos de veda temporal o permanente ya establecidos.
 
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
+
 ###### Artículo 31.
 
 La SAGYP, deberá durante la elaboración del proyecto y previo a la publicación del Sistema Estadístico Pesquero y Acuícola Estatal y sus actualizaciones, solicitar la opinión de las dependencias de la administración pública estatal y federal que deban intervenir, de conformidad con sus atribuciones, quienes tendrán un plazo de 35 días para emitirla.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 ###### Artículo 32.
 
@@ -722,6 +735,8 @@ II. Incorporar áreas improductivas susceptibles de aprovechamiento para la acua
 
 III. Rehabilitar y modernizar la infraestructura pesquera y acuícola implementando un programa de rehabilitación y desarrollo tecnológico de la infraestructura pesquera y acuícola existente.
 
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
+
 ###### Artículo 42.
 
 Para los casos descritos en el artículo anterior, la SAGYP, observará el cumplimiento de la normatividad aplicable en la LGPAS y las contenidas en la Ley General del Equilibrio Ecológico y Protección al Ambiente; y aquellas que tengan relación con la materia ambiental.
@@ -754,6 +769,8 @@ IX. Gestionar créditos y financiamientos para el desarrollo de las actividades 
 
 #### Capítulo VII · De los Permisos para la Pesca y Acuacultura
 
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
+
 ###### Artículo 44.
 
 La SAGYP, previo convenio con la Federación podrá autorizar permisos para la realización de la pesca deportivo-recreativa.
@@ -761,6 +778,8 @@ La SAGYP, previo convenio con la Federación podrá autorizar permisos para la r
 ###### Artículo 45.
 
 La SAGYP, implementará los mecanismos y las políticas necesarias para asesorar en la gestión y trámite de los permisos y concesiones a personas, organizaciones o grupos que estén interesados en el ejercicio de las actividades de pesca y acuacultura.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 ###### Artículo 46.
 
@@ -785,6 +804,8 @@ El personal de SAGYP que esté acreditado para ejercer acciones de inspección y
 I. La legal procedencia de los productos pesqueros y acuícolas, se acreditará con los avisos de arribo, de cosecha, de producción, de recolección, permiso de importación y con la guía de pesca, según corresponda, en los términos y con los requisitos que establezca esta Ley y su reglamento. Para las especies obtenidas al amparo de permisos de pesca deportivo-recreativa, la legal procedencia se comprobará con el permiso respectivo.
 
 Para la comercialización de los productos de la pesca y de la acuacultura, los comprobantes fiscales que emitan deberán incluir el número de permiso o concesión respectiva.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 II. El traslado por vía terrestre, marítima o aérea de productos pesqueros vivos, frescos, enhielados o congelados provenientes de la pesca o acuacultura deberá realizarse al amparo de la guía de pesca, de conformidad con el formato que expida la SADER-CONAPESCA. Se exceptúan de esta obligación las personas que hayan obtenido especies al amparo de permisos de pesca deportivo-recreativa, cuyo traslado se amparará con el propio permiso y el que traslade producto cuyo destino sea el consumo doméstico directo del que lo transporta.
 
@@ -857,6 +878,8 @@ VIII. Acciones de sanidad, inocuidad y calidad acuícola.
 IX. Acciones de crecimiento y tecnificación.
 
 X. El programa de prevención y control de contingencias, de monitoreo y las demás que por las características propias de la unidad de manejo acuícola se requieran.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 ###### Artículo 54.
 
@@ -976,6 +999,8 @@ La SAGYP, podrá formular y ejercer la política local de inspección y vigilanc
 
 La SAGYP en apego al convenio que celebre con la federación instrumentará las acciones de prevención y combate a la pesca ilegal.
 
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
+
 ###### Articulo 65.
 
 En el marco del convenio que se establezca con la SADER CONAPESCA; la SAGYP formulará y evaluará el Programa Integral de Inspección y Vigilancia para el Combate a la Pesca Ilegal.
@@ -1052,6 +1077,8 @@ XVI. Transportar o utilizar en embarcaciones destinadas a la pesca, instrumentos
 
 XVII. Utilizar o transportar instrumentos, artes o métodos de pesca prohibidos o no permitidos por la SAGYP.
 
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
+
 XVIII. Practicar la pesca con embarcaciones distintas de aquellas que haya permitido y registrado la SAGYP.
 
 *REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
@@ -1091,6 +1118,8 @@ XXX. Falsificar o alterar los títulos que amparan los derechos de los permisos 
 XXXI. Cualquier otra contravención a lo dispuesto en la presente Ley.
 
 #### Capítulo II · De las Sanciones Administrativas
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 ###### Artículo 69.
 
@@ -1170,6 +1199,8 @@ La imposición de las sanciones de clausura temporal o definitiva, parcial o tot
 
 I. Se cause daño a las especies acuícolas y pesqueras o a los ecosistemas en que dichas especies se encuentran.
 
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
+
 II. El infractor no hubiere cumplido en los plazos y condiciones impuestas por la SAGYP, con las medidas de seguridad o de urgente aplicación establecidas en la presente Ley, su reglamento o normas oficiales.
 
 *REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
@@ -1235,6 +1266,8 @@ Las responsabilidades a que se refiere este artículo se aplicarán sin perjuici
 ###### Artículo 84.
 
 Las resoluciones definitivas dictadas en los procedimientos administrativos instaurados con motivo de la aplicación de esta Ley, sus disposiciones reglamentarias y las normas oficiales que de ella deriven, podrán ser impugnadas por los afectados mediante el recurso de revisión, dentro de los quince días siguientes a la fecha de su notificación o ante las instancias jurisdiccionales competentes.
+
+*REFORMA PUBLICADA EN EL P.O. NUM. 065, DE FECHA 08 DE OCTUBRE DEL 2025*
 
 El recurso de revisión se interpondrá directamente ante la SAGYP a través del órgano administrativo que emitió la resolución impugnada, la que resolverá sobre su admisión y el otorgamiento o denegación de la suspensión del acto recurrido y turnará posteriormente el recurso a su superior jerárquico para su resolución definitiva.
 

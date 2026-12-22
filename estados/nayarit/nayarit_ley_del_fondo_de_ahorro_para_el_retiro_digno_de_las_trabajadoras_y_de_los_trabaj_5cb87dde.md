@@ -4,15 +4,16 @@ slug: nayarit_ley_del_fondo_de_ahorro_para_el_retiro_digno_de_las_trabajadoras_y
 kind: ley
 jurisdiction: Nayarit
 last_reform: '2023-03-16'
-articles: 185
+articles: 186
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/fondo_de_ahorro_para_el_retiro_digno_de_las_trabajadoras_y_de_los_trabajadores_del_estado_libre_y_soberano_de_nayarit_ley_del.docx
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2026-11-27'
+  gazette: Periódico Oficial del Estado de Nayarit
 ---
 
 # Ley del Fondo de Ahorro para el Retiro Digno de las Trabajadoras y de los Trabajadores del Estado Libre y Soberano de Nayarit
@@ -605,7 +606,9 @@ La Junta Directiva resolverá sobre las solicitudes de licencia que le presente 
 
 Impedimento. El Presidente de la Junta Directiva deberá informar al titular del Poder Ejecutivo y a la misma Junta sobre el incumplimiento de alguno de los requisitos que debe cubrir para su designación, así como sobre cualquier impedimento que le sobrevenga.
 
-Artículo. 45. Régimen laboral. Las relaciones laborales entre el Fondo y sus trabajadores de las áreas administrativas, independientemente de la naturaleza de su contratación, se regirán por lo dispuesto en la Ley de Derechos y Justicia Laboral para los Trabajadores al Servicio del Estado.
+###### Artículo 45.
+
+Régimen laboral. Las relaciones laborales entre el Fondo y sus trabajadores de las áreas administrativas, independientemente de la naturaleza de su contratación, se regirán por lo dispuesto en la Ley de Derechos y Justicia Laboral para los Trabajadores al Servicio del Estado.
 
 ###### Artículo 46.
 

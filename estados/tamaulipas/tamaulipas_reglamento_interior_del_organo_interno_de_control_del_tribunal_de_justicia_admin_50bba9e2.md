@@ -8,8 +8,12 @@ articles: 26
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Reglamentos/Reglamento%20Interior%20Organo%20Int%20de%20Control%2025ago22.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2022-08-25'
+pending_reforms:
+- published: '2025-08-07'
+  gazette: Periódico Oficial del Estado de Tamaulipas
 ---
 
 # Reglamento Interior del Órgano Interno de Control del Tribunal de Justicia Administrativa del Estado de Tamaulipas

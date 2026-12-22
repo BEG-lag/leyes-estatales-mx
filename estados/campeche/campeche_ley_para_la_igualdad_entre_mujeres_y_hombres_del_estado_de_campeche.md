@@ -8,8 +8,47 @@ articles: 44
 source: https://legislacion.congresocam.gob.mx/~documents/leyes/ley-para-igualdad-entre-mujeres-y-hombres/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2023-06-21'
+pending_reforms:
+- published: '2026-07-10'
+  gazette: Periódico Oficial del Estado de Campeche
+  decree: '256'
+  in_force: '2026-07-11'
+  articles:
+  - '2'
+  - '4'
+  - '5'
+  - '6'
+  - '8'
+  - '9'
+  - '12'
+  - '14'
+  - '15'
+  - '16'
+  - '17'
+  - '19'
+  - '20'
+  - '21'
+  - '22'
+  - '23'
+  - '24'
+  - '26'
+  - '29'
+  - '30'
+  - '32'
+  - '33'
+  - '34'
+  - '35'
+  - '36'
+  - '37'
+  - '38'
+  - '39'
+  - '40'
+  - '41'
+  - '42'
+  - '43'
 ---
 
 # Ley para la Igualdad entre Mujeres y Hombres del Estado de Campeche
@@ -634,7 +673,7 @@ Dado en el Salón de Sesiones del Palacio Legislativo, en la ciudad de San Franc
 
 C. Juan Carlos Damián Vera, Diputado Presidente.- C. Leticia del Rosario Enríquez Cachón, Diputada Secretaria.- C. Sandra Guadalupe Sánchez Diaz, Diputada Secretaria.- Rúbricas.- - - - - - - - - - - - - - - - -
 
-DECRETO 63, QUE REFORMÓ EL ARTÍCULO 4, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO NO. 1685 SEGUNDA SECCIÓN DE FECHA 23 DE MAYO DE
+DECRETO 63, QUE REFORMÓ EL ARTÍCULO 4, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO NO. 1685 SEGUNDA SECCIÓN DE FECHA 23 DE MAYO DE 2022.
 
 **TRANSITORIOS**
 
@@ -672,7 +711,7 @@ C. José Héctor Hernán Malavé Gamboa, Diputado Presidente.- C. Landy María V
 
 DECRETO 192, QUE REFORMÓ LAS FRACCIONES XII Y XIII DEL ARTÍCULO 15; LAS FRACCIONES II Y III DEL ARTÍCULO 29 Y, SE ADICIONA UNA FRACCIÓN XIV AL ARTÍCULO 15, DE LA LEY PARA LA IGUALDAD ENTRE MUJERES Y HOMBRES DEL ESTADO DE CAMPECHE, EXPEDIDO POR LA LXIV LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO NO. 1869 TERCERA SECCIÓN DE FECHA 15 DE FEBRERO DE 2023.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

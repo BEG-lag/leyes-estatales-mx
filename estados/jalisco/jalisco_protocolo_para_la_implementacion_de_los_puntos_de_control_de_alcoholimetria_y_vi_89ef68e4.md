@@ -8,7 +8,7 @@ articles: 1
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Protocolo%20para%20la%20Implementaci%C3%B3n%20de%20los%20Puntos%20de%20Control%20de%20Alcoholimetr%C3%ADa%20y%20Vigilancia%20Ordinaria.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2013-11-09'
 ---

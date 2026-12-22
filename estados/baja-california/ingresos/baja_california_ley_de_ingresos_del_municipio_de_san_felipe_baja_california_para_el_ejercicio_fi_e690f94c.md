@@ -3,16 +3,14 @@ title: Ley de Ingresos del Municipio de San Felipe, Baja California, para el Eje
 slug: baja_california_ley_de_ingresos_del_municipio_de_san_felipe_baja_california_para_el_ejercicio_fi_e690f94c
 kind: ley
 jurisdiction: Baja California
-last_reform: '2025-12-30'
-articles: 79
+articles: 80
 source: https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_II/20251230_LEYINGRESOSANFELIPE2026.PDF
 publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2025-12-30'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de San Felipe, Baja California, para el Ejercicio Fiscal del 2026
@@ -2263,8 +2261,6 @@ CONSTRUCCIÓN REGULARIZACIÓN
 
 a). - Casa-habitación por m²........ 0.063 veces 0.075 veces
 
-.
-
 c). - Industrial, naves de inventario, almacenes, bodegas por m² de construcción........ 0.26 veces 0.40 veces
 
 d). - Administrativo/Oficinas por m² de construcción............... 0.13 veces 0.16 veces
@@ -2701,7 +2697,11 @@ UNIDAD DE MEDIDA Y ACTUALIZACIÓN VIGENTE a). - Otros servicios no especificados
 
 A) CONTROL URBANO
 
-B) ARTÍCULO 38.- Los servicios que presta control urbano, por Licencias de Construcción se pagarán conforme a lo siguiente:
+B)
+
+###### ARTÍCULO 38.
+
+Los servicios que presta control urbano, por Licencias de Construcción se pagarán conforme a lo siguiente:
 
 C) D)
 
@@ -2733,9 +2733,9 @@ Fraccionamientos y colonias pagará por el
 
 total, por metro cuadrado................... 0.35 veces
 
-Las viviendas particulares mayores a 60 mque se inicien sin licencia de construcción, pagarán 50% por regularización adicional al costo de la licencia.
+Las viviendas particulares mayores a 60 m² que se inicien sin licencia de construcción, pagarán 50% por regularización adicional al costo de la licencia.
 
-Por las viviendas menores a 60 m propiedad de particulares, se pagará 50% menos presentando carta de no propiedad.
+Por las viviendas menores a 60 m² propiedad de particulares, se pagará 50% menos presentando carta de no propiedad.
 
 2.- Para la instalación de cada módulo prefabricado tipo casa móvil:
 
@@ -4057,7 +4057,7 @@ o cualquier uso similar................ 29.10 veces
 
 d). - En caso de tratarse de edificaciones existentes o
 
-regularizaciones, a la cuota respectiva se le agregará el
+regularizaciones, a la cuota respectiva se le agregará el 50%.
 
 III.- Por análisis y autorización de proyectos de señalamiento vial, se pagará de la forma siguiente:
 
@@ -5395,8 +5395,6 @@ b). Estacionamiento por vehículo en eventos . . . . . . . . .. . \$ 50.00 M.N.
 
 3). Renta de instalaciones y otros servicios:
 
-\-
-
 a). Palapa.......................... \$ 440.00 M.N.
 
 b). Áreas verdes................... \$1,500.00 a
@@ -5903,8 +5901,6 @@ horas máximo por día) ................. \$1,200.00 M.N.
 
 c). Canchas de Béisbol/Softbol:
 
-\-
-
 1.- Campo de Béisbol o Softbol por día (6
 
 horas máximo por día) ................. \$1,200.00 M.N.
@@ -5964,8 +5960,6 @@ Mensual:
 Por día: ................................... \$ 200.00 M.N.
 
 b). Por la renta de espectaculares:
-
-\-
 
 Anual:
 

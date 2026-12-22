@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-06-26'
 ---
 
 # Ley de Cultura del Estado de Puebla
@@ -826,7 +827,7 @@ El Consejo Ciudadano para la Cultura es un organismo de Participación Ciudadana
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, que expide la LEY DE CULTURA DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el lunes 12 de enero de 2009, Número 5, Cuarta Sección, Tomo CDV).
+**(Del DECRETO del Honorable Congreso del Estado, que expide la LEY DE CULTURA DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el lunes 12 de enero de 2009, Número 5, Cuarta Sección, Tomo CDV).**
 
 ARTÍCULO PRIMERO.- Esta Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -872,7 +873,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos.- Dado en el 
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones X y XI, y adiciona la fracción XII al artículo 9 de la Ley de Cultura del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 26 de junio de 2023, Número 18, Quinta Sección, Tomo DLXXVIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones X y XI, y adiciona la fracción XII al artículo 9 de la Ley de Cultura del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 26 de junio de 2023, Número 18, Quinta Sección, Tomo DLXXVIII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -880,7 +881,7 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto E
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones VI y VII, y adiciona la fracción VIII al artículo 34 de la Ley de Cultura del Estado de Puebla.; publicado en el Periódico Oficial del Estado, el lunes 26 de junio de 2023, Número 18, Quinta Sección, Tomo DLXXVIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones VI y VII, y adiciona la fracción VIII al artículo 34 de la Ley de Cultura del Estado de Puebla.; publicado en el Periódico Oficial del Estado, el lunes 26 de junio de 2023, Número 18, Quinta Sección, Tomo DLXXVIII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día hábil siguiente de su publicación en el Periódico Oficial del Estado.
 

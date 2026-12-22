@@ -120,7 +120,7 @@ VII.- Mantener y actualizar el portal visualizador de los bienes inmuebles del E
 
 *REFORMA VIGENTE.- Reformadas las fracciones IV y V y adicionadas las fracciones VI y VII por artículo primero del Decreto No. 10 publicado en el Periódico Oficial “Tierra y Libertad”, No. 5037, de fecha 2012/10/24. Vigencia: 2013/01/01. Antes decía: IV. Brindar servicios descentralizados en diversas regiones del estado de Morelos, y*
 
-V. Ajustar su desarrollo y operación al Plan Estatal de Desarrollo vigente en el Estado, a los Programas Sectoriales, a los Programas Operativos Anuales y al presupuesto aprobado para gasto y financiamiento.
+*V. Ajustar su desarrollo y operación al Plan Estatal de Desarrollo vigente en el Estado, a los Programas Sectoriales, a los Programas Operativos Anuales y al presupuesto aprobado para gasto y financiamiento.*
 
 ###### ARTÍCULO 6.
 
@@ -172,11 +172,11 @@ Los miembros de la Junta de Gobierno, a propuesta de su Presidente, designarán 
 
 *REFORMA VIGENTE.- Se reforman las fracciones II, III, IV y VI por artículo único del Decreto No. 1638 publicado en el Periódico Oficial “Tierra y Libertad”, No. 5272, de fecha 2015/03/18. Vigencia: 2015/03/19. Antes decía: II. La persona titular de la Secretaría de Finanzas y Planeación;*
 
-III. La persona titular de la Secretaría de Desarrollo Económico;
+*III. La persona titular de la Secretaría de Desarrollo Económico;*
 
-IV. La persona titular de la Secretaría de Desarrollo Urbano y Obras Públicas;
+*IV. La persona titular de la Secretaría de Desarrollo Urbano y Obras Públicas;*
 
-VI. La persona titular de la Oficialía Mayor, y
+*VI. La persona titular de la Oficialía Mayor, y*
 
 ###### ARTÍCULO 9.
 

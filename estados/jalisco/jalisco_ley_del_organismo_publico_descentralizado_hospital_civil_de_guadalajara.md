@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-07-29'
 ---
 
 # Ley del Organismo Público Descentralizado Hospital Civil de Guadalajara
@@ -308,7 +309,7 @@ El C. Secretario General de Gobierno
 
 Lic. Raúl Octavio Espinoza Martínez
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27949/LXII/20
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27949/LXII/20**
 
 Único. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

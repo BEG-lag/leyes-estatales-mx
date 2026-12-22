@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-24'
 ---
 
 # Ley para la Gestión Integral del Riesgo de Desastres y Protección Civil del Estado de Chiapas
@@ -2434,7 +2435,9 @@ Artículo Segundo.- Se derogan todas las disposiciones legales que se opongan a 
 
 Artículo Tercero.- Se abroga la Ley de Protección Civil del Estado de Chiapas, publicada en el Periódico Oficial número 138, mediante Decreto número 563, de fecha 18 de septiembre de 2014.
 
-Artículo Cuarto.- La Secretaría, en un término no mayor de 90 días hábiles, contados a partir de la entrada en vigor del presente Decreto, deberá someter a la consideración de la persona Titular del Poder Ejecutivo del Estado, el proyecto de Reglamento de la misma, para efectos de su expedición y publicación correspondiente; en tanto, seguirán siendo aplicables, en lo que resulte, las disposiciones contenidas en el Reglamento de la Ley de Protección Civil del Estado de Chiapas, expedido mediante Publicación número 1168-A-2015, consignada en el Periódico Oficial número 197, Segunda Sección, de fecha 9 de septiembre de Artículo Quinto.- El Consejo Estatal deberá quedar instalado, de acuerdo a su nueva conformación para el debido cumplimiento del presente Decreto, en un plazo de 30 días hábiles contados a partir de su publicación en el Periódico Oficial.
+Artículo Cuarto.- La Secretaría, en un término no mayor de 90 días hábiles, contados a partir de la entrada en vigor del presente Decreto, deberá someter a la consideración de la persona Titular del Poder Ejecutivo del Estado, el proyecto de Reglamento de la misma, para efectos de su expedición y publicación correspondiente; en tanto, seguirán siendo aplicables, en lo que resulte, las disposiciones contenidas en el Reglamento de la Ley de Protección Civil del Estado de Chiapas, expedido mediante Publicación número 1168-A-2015, consignada en el Periódico Oficial número 197, Segunda Sección, de fecha 9 de septiembre de 2015.
+
+Artículo Quinto.- El Consejo Estatal deberá quedar instalado, de acuerdo a su nueva conformación para el debido cumplimiento del presente Decreto, en un plazo de 30 días hábiles contados a partir de su publicación en el Periódico Oficial.
 
 Artículo Sexto.- Los Ayuntamientos deberán adecuar su marco normativo en materia de Gestión Integral del Riesgo de Desastre y Protección Civil, dentro de los 180 días naturales a la entrada en vigor del presente Decreto. Para el caso de que no se lleven a cabo las adecuaciones normativas dentro del plazo concedido, deberá cesar la aplicación de la normativa municipal que no se ajuste al contenido del presente Decreto, y en su caso, aplicarse, directamente el contenido de ésta.
 

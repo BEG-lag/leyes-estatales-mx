@@ -3,13 +3,14 @@ title: Ley de Ingresos del municipio de Guasave
 slug: sinaloa_ley_de_ingresos_del_municipio_de_guasave
 kind: ley
 jurisdiction: Sinaloa
-last_reform: '2026-12-10'
 articles: 9
 source: https://gaceta.congresosinaloa.gob.mx:3001/pdfs/leyes/Ley_149.pdf
 publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-10'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del municipio de Guasave

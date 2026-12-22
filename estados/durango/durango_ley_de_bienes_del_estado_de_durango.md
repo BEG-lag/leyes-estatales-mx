@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2014-05-15'
 ---
 
 # Ley de Bienes del Estado de Durango
@@ -483,8 +484,6 @@ El Gobernador Constitucional Substituto del Estado, Dr. Salvador Gámiz Fernánd
 El Secretario General de Gobierno, Lic. CARLOS GALINDO MARTÍNEZ. RÚBRICA.
 
 DECRETO 260, LIV LEGISLATURA, PERIÓDICO OFICIAL 25, FECHA 1980/09/25.
-
-\--------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 161, LXVI LEGISLATURA, PERIODICO OFICIAL 39 DE FECHA 15 DE MAYO DE 2014
 

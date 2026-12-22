@@ -8,7 +8,7 @@ articles: 30
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20de%20Incompatibilidades%20para%20los%20Servidores%20P%C3%BAblicos,%20Reglamentaria%20del%20Art%C3%ADculo%20112%20de%20la%20Constituci%C3%B3n%20del%20Estado%20de%20Jalisco-220223.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2019-08-10'
 ---
@@ -110,8 +110,6 @@ Las comisiones de que se habla en los dos artículos anteriores, propondrán el 
 ###### Artículo 20.
 
 En el Poder Ejecutivo, las incompatibilidades serán analizadas y resueltas por la Secretaría de Administración, a través de su Dirección de Personal. Los servidores públicos que se vean afectados con tal resolución podrán solicitar que ésta sea reconsiderada, por la misma Secretaría.
-
-.
 
 Cuando de los informes obtenidos en el desarrollo del procedimiento se advierta que algún servidor público ha incumplido sus labores, se hará extensiva esta información al Jefe del Departamento respectivo y a la Contraloría del Estado, para los efectos correspondientes.
 

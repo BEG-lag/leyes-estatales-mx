@@ -3,13 +3,14 @@ title: Ley que Regula las Casas de Empeño
 slug: sinaloa_ley_que_regula_las_casas_de_empeno
 kind: ley
 jurisdiction: Sinaloa
-last_reform: '2020-07-16'
+last_reform: '2019-12-25'
 articles: 62
 source: https://gaceta.congresosinaloa.gob.mx:3001/pdfs/leyes/Leyword_131.docx
 publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2019-12-25'
 ---
 
 # Ley que Regula las Casas de Empeño
@@ -658,7 +659,7 @@ C. Armando Villareal Ibarra
 
 0-0-0-0-0-0-0-0-0-0
 
-ARTÍCULOS TRANSITORIOS DE LAS REFORMAS
+**ARTÍCULOS TRANSITORIOS DE LAS REFORMAS**
 
 (Decreto 436, publicado en el P.O. NO. 156 BIS, quinta sección, del 25 de diciembre de 2019). NOTA: La reforma contenida en el Decreto referido inherente a la presente Ley se encuentra incluida en el artículo cuarto de contenido.
 

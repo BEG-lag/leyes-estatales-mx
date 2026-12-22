@@ -3,9 +3,10 @@ title: Ley que Regula la Producción, Manejo y Disposición Final de Residuos So
 slug: sonora_ley_que_regula_la_produccion_manejo_y_disposicion_final_de_residuos_solidos_urba_8dd08831
 kind: ley
 jurisdiction: Sonora
-last_reform: '2021-05-26'
+last_reform: '2021-04-26'
 articles: 80
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/BV33M8HawIrpFmMsjVM1nQgqy2qPclS.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: publicado
@@ -1191,7 +1192,7 @@ A P E N D I C E
 
 LEY 252, B. O. No. 33, sección VI, de fecha 26 de abril de 2021.
 
-Í N D I C E
+ÍNDICE
 
 LEY QUE REGULA LA PRODUCCIÓN, MANEJO Y DISPOSICIÓN FINAL DE RESIDUOS SOLIDOS URBANOS Y DE MANEJO ESPECIAL Y PRODUCTOS PLÁSTICOS DE UN SOLO USO EN EL ESTADO DE SONORA 14
 

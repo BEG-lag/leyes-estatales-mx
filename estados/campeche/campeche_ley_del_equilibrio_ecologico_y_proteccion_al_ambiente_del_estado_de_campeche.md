@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-12-05'
 ---
 
 # Ley del Equilibrio Ecológico y Protección al Ambiente del Estado de Campeche
@@ -1982,7 +1983,7 @@ Salón de Sesiones del Palacio Legislativo, Campeche, Cam., a 1o de julio de 199
 
 DECRETO 177, QUE REFORMÓ EL ARTÍCULO 52, EXPEDIDO POR LA LX LEGISLATURA, PUBLICADO EN EL P.O. 4884 DE FECHA 25 DE NOVIEMBRE DE 2011.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

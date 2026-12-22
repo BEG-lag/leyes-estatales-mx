@@ -8,8 +8,9 @@ articles: 102
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/02/Ley%20en%20Materias%20de%20Desaparicion%20Forzada%20%28al%2023%20de%20febrero%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-02-23'
 ---
 
 # Ley en Materia de Desaparicion Forzada de Personas Desaparicion Cometida por Particulares y del Sistema Estatal de Busqueda del Estado de San Luis Potosi

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2013-04-08'
 ---
 
 # Ley Orgánica de la Universidad Pedagógica del Estado de Sinaloa

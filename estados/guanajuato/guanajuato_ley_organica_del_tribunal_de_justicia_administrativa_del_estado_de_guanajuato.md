@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-12-13'
 ---
 
 # Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Guanajuato

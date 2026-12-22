@@ -10,8 +10,15 @@ articles: 146
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=7917&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2026-12-17'
+  gazette: Periódico Oficial del Estado de San Luis Potosí
+  decree: 0697
+  in_force: '2026-12-18'
+  articles:
+  - '8'
 ---
 
 # Constitución Política del Estado Libre y Soberano de San Luis Potosí

@@ -8,8 +8,9 @@ articles: 238
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/LEY_ORGANICA_PODER_JUDICIAL_18abril2026_.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2025-09-29'
 ---
 
 # Ley Orgánica del Poder Judicial del Estado de Colima

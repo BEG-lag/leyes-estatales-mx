@@ -234,7 +234,7 @@ Plaza Cívica de Zirándaro de los Natalicio del Dr. Ignacio Chávez.
 
 31 Chávez, Gro.
 
-F E B R E R O
+FEBRERO
 
 Aniversario de la
 
@@ -498,7 +498,7 @@ Chilpancingo, Gro.
 
 García.
 
-A G O S T O
+AGOSTO
 
 Cancha de Basquet bol de la Aniversario Luctuoso del Gral.
 
@@ -538,7 +538,7 @@ Aniversario del Natalicio del
 
 31 Poeta “Rubén Moral Gutiérrez”. Plaza Cívica de Cuautepec, Gro
 
-S E P T I E M B R E
+SEPTIEMBRE
 
 Glorieta del Gral. Nicolás Bravo.
 
@@ -638,7 +638,7 @@ Plaza Cívica Primer Congreso de Aniversario del natalicio del
 
 Pavón”
 
-O C T U B R E
+OCTUBRE
 
 Aniversario del natalicio del Rotonda de los Hombres Ilustres. 05
 
@@ -684,7 +684,7 @@ Guerrero”
 
 Ceremonia oficial de entrega de los Premios y Condecoraciones al Mérito Civil
 
-N O V I E M B R E
+NOVIEMBRE
 
 Aniversario de la Firma del
 
@@ -724,7 +724,7 @@ Alameda “Francisco Granados Aniversario del inicio de la
 
 Bravo.
 
-D I C I E M B R E
+DICIEMBRE
 
 Aniversario del Movimiento Plaza Cívica. Los Sauces, Mpio de Revolucionario donde se
 

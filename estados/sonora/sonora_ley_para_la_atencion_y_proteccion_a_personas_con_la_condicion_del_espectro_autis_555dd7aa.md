@@ -6,10 +6,12 @@ jurisdiction: Sonora
 last_reform: '2025-09-04'
 articles: 17
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2025/09/S5j6JyKbtZvdY5jw_wLnpNwoyWvTliPO.docx
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-09-04'
 ---
 
 # Ley para la Atención y Protección a Personas con la Condición del Espectro Autista para el Estado de Sonora
@@ -64,7 +66,7 @@ XVIII.- Seguridad jurídica: Garantía dada al individuo por el Estado de que su
 
 XIX.- Seguridad social: Conjunto de medidas para la protección de los ciudadanos ante riesgos, con carácter individual, que se presentan en uno u otro momento de sus vidas, en el nacimiento, por un accidente o en la enfermedad; y
 
-XX.- Transversalidad: Diversas formas de coordinación no jerárquica utilizadas para el diseño e implementación de políticas públicas, así́ como para la gestión y provisión de servicios públicos, que exige articulación, bilateral o multilateral, dentro de las atribuciones de las dependencias y entidades de la Administración Pública Federal y sus correlativas administraciones públicas locales y municipales.
+XX.- Transversalidad: Diversas formas de coordinación no jerárquica utilizadas para el diseño e implementación de políticas públicas, así como para la gestión y provisión de servicios públicos, que exige articulación, bilateral o multilateral, dentro de las atribuciones de las dependencias y entidades de la Administración Pública Federal y sus correlativas administraciones públicas locales y municipales.
 
 ###### Artículo 3.
 
@@ -162,13 +164,13 @@ XV.- Participar en la vida productiva con dignidad e independencia;
 
 XVI.- Recibir formación y capacitación para obtener un empleo adecuado, sin discriminación ni prejuicios;
 
-XVII.- Percibir la remuneración justa por la prestación de su colaboración laboral productiva, que les alcance para alimentarse, vestirse y alojarse adecuadamente, así́ como también para solventar cualquier otra necesidad vital, en los términos de las disposiciones constitucionales y de las correspondientes leyes;
+XVII.- Percibir la remuneración justa por la prestación de su colaboración laboral productiva, que les alcance para alimentarse, vestirse y alojarse adecuadamente, así como también para solventar cualquier otra necesidad vital, en los términos de las disposiciones constitucionales y de las correspondientes leyes;
 
 XVIII.- Utilizar el servicio del transporte público y privado como medio de libre desplazamiento;
 
 XIX.- Disfrutar de la cultura, de las distracciones, del tiempo libre, de las actividades recreativas y deportivas que coadyuven a su desarrollo físico y mental;
 
-XX.- Tomar decisiones por sí o a través de sus padres o tutores para el ejercicio de sus legítimos derechos;
+XX.- Tomar decisiones por sí o a través de sus padres o tutores para el ejercicio de sus legítimos derechos;
 
 XXI.- Gozar de una vida sexual digna y segura;
 
@@ -272,7 +274,7 @@ VI.- Coadyuvar a la actualización del Sistema de Información a cargo de la Sec
 
 La Secretaría de Educación y Cultura del Estado tendrá la obligación de garantizar que el Sistema Educativo Estatal sea inclusivo y equitativo, efectivo en cobertura, eficaz en la calidad y en la atención, apegado a la estrategia del diseño universal, garante de la plena inclusión social, educativa y laboral.
 
-Para esto deberá́ realizar las siguientes acciones:
+Para esto deberá realizar las siguientes acciones:
 
 I. Diseñar programas de capacitación, actualización y formación continua dirigidos a padres y madres de familia, cuidadores, docentes de Educación Básica y de Educación Especial, maestros y maestras de intervención o sombra;
 
@@ -284,7 +286,7 @@ V. Impulsar en el Sistema Educativo Estatal, la inclusión de contenidos para el
 
 VI. Establecer mecanismos de colaboración entre las áreas de Educación Especial de la Secretaría de Educación y Cultura con escuelas privadas, para favorecer el desarrollo de las personas con Trastorno de Espectro Autista en las escuelas;
 
-VII. Coadyuvar a la actualización del Sistema de Información a cargo de la Secretaría, mismo que deberá́ permitir contar con un padrón de las personas con Trastorno del Espectro Autista, que reciben atención por parte del Sistema Estatal de Salud en todo el territorio del Estado, así́ como de la infraestructura utilizada para ello, a fin de que permitan generar estadísticas y políticas públicas;
+VII. Coadyuvar a la actualización del Sistema de Información a cargo de la Secretaría, mismo que deberá permitir contar con un padrón de las personas con Trastorno del Espectro Autista, que reciben atención por parte del Sistema Estatal de Salud en todo el territorio del Estado, así como de la infraestructura utilizada para ello, a fin de que permitan generar estadísticas y políticas públicas;
 
 VIII. Brindar la prestación de un maestro o una maestra sombra para las aulas en la que se encuentre inscrito un alumno con la condición de espectro autista; y
 
@@ -334,17 +336,17 @@ ARTÍCULO TERCERO. - Las distintas secretarías integrantes de la Comisión Inte
 
 ARTÍCULO CUARTO. - Las acciones que las dependencias y entidades de la Administración Pública Estatal deban realizar para dar cumplimiento a lo establecido en la presente Ley, se sujetarán a la disponibilidad presupuestaria aprobada para tal fin en el Decreto del Presupuesto de Egresos del Gobierno del Estado para el ejercicio fiscal correspondiente.
 
-TRANSITORIOS DEL DECRETO 88
+**TRANSITORIOS DEL DECRETO 88**
 
-ARTÍCULO PRIMERO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Sonora.
+ARTÍCULO PRIMERO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Sonora.
 
-ARTÍCULO SEGUNDO. - El titular del Ejecutivo Estatal expedirá́ las disposiciones reglamentarias de la presente Ley en un plazo no mayor a sesenta días naturales a partir de la entrada en vigor de la misma.
+ARTÍCULO SEGUNDO. - El titular del Ejecutivo Estatal expedirá las disposiciones reglamentarias de la presente Ley en un plazo no mayor a sesenta días naturales a partir de la entrada en vigor de la misma.
 
-ARTÍCULO TERCERO. - La Secretaría de Salud, la Secretaría de Educación y el Sistema Estatal para el Desarrollo Integral de la Familia de manera coordinada, someterán a consideración del Titular del Ejecutivo Estatal las políticas y programas en materia de Trastorno del Espectro Autista en un plazo que no rebase los noventa días naturales a partir de la entrada en vigor del Reglamento a que se refiere el artículo segundo transitorio de la presente Ley.
+ARTÍCULO TERCERO. - La Secretaría de Salud, la Secretaría de Educación y el Sistema Estatal para el Desarrollo Integral de la Familia de manera coordinada, someterán a consideración del Titular del Ejecutivo Estatal las políticas y programas en materia de Trastorno del Espectro Autista en un plazo que no rebase los noventa días naturales a partir de la entrada en vigor del Reglamento a que se refiere el artículo segundo transitorio de la presente Ley.
 
-ARTÍCULO CUARTO. - En un plazo de noventa días naturales posteriores a la entrada en vigor del Reglamento a que se refiere el artículo segundo transitorio de la presente Ley, la Secretaría de Educación expedirá́ el “Manual de Apoyo a Docentes en Trastorno del Espectro Autista” y el “Protocolo de Actuación para la Atención de las Personas con Trastorno del Espectro Autista”.
+ARTÍCULO CUARTO. - En un plazo de noventa días naturales posteriores a la entrada en vigor del Reglamento a que se refiere el artículo segundo transitorio de la presente Ley, la Secretaría de Educación expedirá el “Manual de Apoyo a Docentes en Trastorno del Espectro Autista” y el “Protocolo de Actuación para la Atención de las Personas con Trastorno del Espectro Autista”.
 
-TRANSITORIOS DEL DECRETO 173
+**TRANSITORIOS DEL DECRETO 173**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -358,7 +360,7 @@ DECRETO 88.- B.O. Número 19, Sección III, de fecha 06 de marzo de 2023, que re
 
 DECRETO 173.- B.O. Número 19, Sección II, de fecha 04 de septiembre de 2025, que reforman las fracciones V y VI del artículo 10, y las fracciones V y VI del artículo 13; así mismo, se adiciona una fracción VII al artículo 10, y una fracción VII al artículo 13.
 
-I N D I C E
+INDICE
 
 CAPÍTULO CUARTO………………….……………………………….……………………….………..…13
 

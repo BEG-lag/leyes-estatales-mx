@@ -3,7 +3,7 @@ title: Ley de Notariado del Estado de Chihuahua
 slug: chihuahua_ley_de_notariado_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '1995-08-12'
+last_reform: '2020-10-31'
 articles: 206
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1416.doc
 publisher: H. Congreso del Estado de Chihuahua

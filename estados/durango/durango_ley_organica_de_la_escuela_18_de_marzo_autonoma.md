@@ -8,7 +8,7 @@ articles: 13
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20ORGANICA%20DE%20LA%20ESCUELA%2018%20DE%20MARZO.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '1980-04-27'
 ---
@@ -98,8 +98,6 @@ Dado en el Palacio del Poder Ejecutivo del Estado, a los nueve días del mes de 
 Enrique Calderón R.- El Srio. Gral. de Gobierno.- Lic. Raymundo Álvarez R.- Rúbricas.
 
 DECRETO 414. 41 LEGISLATURA. PERIÓDICO OFICIAL 39, FECHA 1940/05/16.
-
-\------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 176. 54 LEGISLATURA. PERIÓDICO OFICIAL 34, FECHA 1980/04/27.
 

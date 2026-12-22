@@ -3,13 +3,14 @@ title: Ley de Ingresos del Municipio de Cozumel, del Estado de Quintana Roo, par
 slug: quintana_roo_ley_de_ingresos_del_municipio_de_cozumel_del_estado_de_quintana_roo_para_el_ejer_adfb2fc7
 kind: ley
 jurisdiction: Quintana Roo
-last_reform: '2025-12-10'
+last_reform: '2025-12-11'
 articles: 7
 source: https://documentos.congresoqroo.gob.mx/leyes/L351-XVIII-20251210-L1820251211180-Ley-de-Ingresos-de-Cozumel-2026.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-10'
 ---
 
 # Ley de Ingresos del Municipio de Cozumel, del Estado de Quintana Roo, para el Ejercicio Fiscal 2026
@@ -138,7 +139,7 @@ predios y/o solares del fundo legal y servicios catastrales 7 Licencias y refren
 
 12 Registro y búsqueda de fierros y señales para ganado 0
 
-13 Expedición de certificados de vecindad, de residencia y de morada conyugal
+13 Expedición de certificados de vecindad, de residencia y 105,400 de morada conyugal
 
 14 Anuncios 5,408,636
 
@@ -194,7 +195,7 @@ Pendientes de Liquidación o Pago
 
 4 Créditos a favor del Municipio 0
 
-5 Venta de objetos recogidos por el departamento de limpia y transporte
+5 Venta de objetos recogidos por el departamento de 305,200 limpia y transporte
 
 6 Productos diversos 4,500,000
 
@@ -330,7 +331,11 @@ por Inspección y Vigilancia (Multas
 
 85 Fondos Distintos de Aportaciones 0
 
-TRANSFERENCIAS, ASIGNACIONES, SUBSIDIOS Y SUBVENCIONES, Y PENSIONES Y JUBILACIONES
+TRANSFERENCIAS, ASIGNACIONES, SUBSIDIOS Y
+
+9 0
+
+SUBVENCIONES, Y PENSIONES Y JUBILACIONES
 
 91 Transferencias y Asignaciones 0
 

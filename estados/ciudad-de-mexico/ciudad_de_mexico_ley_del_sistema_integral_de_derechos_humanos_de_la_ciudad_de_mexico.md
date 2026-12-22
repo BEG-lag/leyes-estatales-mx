@@ -8,11 +8,26 @@ articles: 47
 source: https://www.congresocdmx.gob.mx/archivo-8b8f05f916fa391f9fc476a35e3038b4c693a12a.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2019-12-02'
+pending_reforms:
+- published: '2026-07-13'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-14'
+  articles:
+  - '3'
+  - '11'
+  - '20'
+  - '34'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 13-07-2026 que este texto no incluye.
 ---
 
 # Ley del Sistema Integral de Derechos Humanos de la Ciudad de México
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO I · Objeto y Definiciones
 
 ###### Artículo 1.
 
@@ -142,7 +157,7 @@ VI. La Plataforma Integral de seguimiento a indicadores, y
 
 VII. Las recomendaciones de reorientación de acciones gubernamentales.
 
-C A P Í T U L O I I D e l E n f o q u e d e D e r e c h o s H u m a n o s
+#### CAPÍTULO II · Del Enfoque de Derechos Humanos
 
 ###### Artículo 5.
 
@@ -222,9 +237,9 @@ V. Los más altos estándares en materia de derechos humanos.
 
 El Sistema Integral coadyuvará que el proceso de planeación y toda acción gubernamental tengan por objeto contribuir directamente a la realización de uno o varios derechos humanos, y se guíe por las normas de derechos humanos y los principios de universalidad e inalienabilidad, indivisibilidad, interdependencia e interrelación, no discriminación e igualdad, participación e inclusión, rendición de cuentas, transversalidad e imperio de la ley. De esta manera, toda acción gubernamental deberá contribuir a la mejora de las capacidades de los entes obligados en materia de derechos humanos para el cumplimiento de sus deberes y las capacidades de las personas titulares de derechos para exigir su cumplimiento.
 
-T Í T U L O S E G U N D O D E L S I S T E M A I N T E G R A L D E D E R E C H O S H U M A N O S
+### TÍTULO SEGUNDO · DEL SISTEMA INTEGRAL DE DERECHOS HUMANOS
 
-C A P Í T U L O I D e l a s A t r i b u c i o n e s d e l S i s t e m a I n t e g r a l
+#### CAPÍTULO I · De las Atribuciones del Sistema Integral
 
 ###### Artículo 14.
 
@@ -264,7 +279,7 @@ I. Un Comité Coordinador, y
 
 II. Una Instancia Ejecutora.
 
-C A P Í T U L O I I D e l a I n t e g r a c i ó n , O r g a n i z a c i ó n y A t r i b u c i o n e s d e l C o m i t é C o o r d i n a d o r d e l S i s t e m a I n t e g r a l
+#### CAPÍTULO II · De la Integración, Organización y Atribuciones del Comité Coordinador del Sistema Integral
 
 ###### Artículo 17.
 
@@ -356,7 +371,7 @@ XIX. Fomentar la publicación de información adicional que genere conocimiento 
 
 XX. Las demás que establezcan en ésta y otras disposiciones legales.
 
-C A P Í T U L O I I I D e l a I n s t a n c i a E j e c u t o r a
+#### CAPÍTULO III · De la Instancia Ejecutora
 
 ###### Artículo 21.
 
@@ -436,7 +451,7 @@ En caso de incumplimiento en el tiempo previsto, la Instancia Ejecutora hará un
 
 De no cumplirse, dará vista a los órganos de control interno para los efectos que procedan.
 
-C A P Í T U L O I V D e l a S e c r e t a r í a T é c n i c a d e l C o m i t é C o o r d i n a d o r
+#### CAPÍTULO IV · De la Secretaría Técnica del Comité Coordinador
 
 ###### Artículo 26.
 
@@ -462,7 +477,7 @@ IX. Apoyar a las Comisiones del Comité y dar seguimiento a los acuerdos que der
 
 X. Las demás que establezca, la presente Ley, el Comité, y la persona que lo presida o las que sean necesarias para el mejor cumplimiento de los objetivos de la presente Ley.
 
-C A P Í T U L O V D e l o s E s p a c i o s d e P a r t i c i p a c i ó n
+#### CAPÍTULO V · De los Espacios de Participación
 
 ###### Artículo 27.
 
@@ -508,9 +523,9 @@ V. Publicar a través de los medios que tenga a su alcance, los resultados de lo
 
 VI. Las demás que se establezcan en la presente Ley y otras disposiciones legales.
 
-T Í T U L O T E R C E R O I N S T R U M E N T O S D E L S I S T E M A I N T E G R A L D E D E R E C H O S H U M A N O S
+### TÍTULO TERCERO · INSTRUMENTOS DEL SISTEMA INTEGRAL DE DERECHOS HUMANOS
 
-C A P Í T U L O I D e l P r o g r a m a d e D e r e c h o s H u m a n o s
+#### CAPÍTULO I · Del Programa de Derechos Humanos
 
 ###### Artículo 31.
 
@@ -592,7 +607,7 @@ V. Las perspectivas transversales de género, igualdad y no discriminación, inc
 
 VI. El derecho a la buena administración pública.
 
-C A P Í T U L O I I D e l a s M e d i d a s d e N i v e l a c i ó n , I n c l u s i ó n y A c c i o n e s A f i r m a t i v a s
+#### CAPÍTULO II · De las Medidas de Nivelación, Inclusión y Acciones Afirmativas
 
 ###### Artículo 35.
 
@@ -608,7 +623,7 @@ III. Con base en los resultados de las evaluaciones a programas, políticas púb
 
 La iniciativa de propuesta de medidas de nivelación, inclusión y acciones afirmativas podrá formularse, a petición de cualquiera de los entes obligados o sus instancias implementadoras, en términos de sus atribuciones sustantivas, así como por Organizaciones de Sociedad Civil e Instituciones de Educación Superior ubicadas en la Ciudad con experiencia en el tema a tratar, mediante el procedimiento para la creación de un Espacio de Participación.
 
-C A P Í T U L O I I I D e l o s I n d i c a d o r e s d e D e r e c h o s H u m a n o s , s u M o n i t o r e o y S e g u i m i e n t o
+#### CAPÍTULO III · De los Indicadores de Derechos Humanos, su Monitoreo y Seguimiento
 
 ###### Artículo 37.
 
@@ -674,9 +689,9 @@ b) Uso de indicadores cuantitativos que agilicen la presentación de informes, q
 
 c) Determinar valores de referencia o metas que obliguen a los entes obligados a comprometerse y cumplir.
 
-T Í T U L O C U A R T O D E L A A R T I C U L A C I Ó N C O N L A P L A N E A C I Ó N
+### TÍTULO CUARTO · DE LA ARTICULACIÓN CON LA PLANEACIÓN
 
-C A P Í T U L O Ú N I C O M e c a n i s m o s d e A r t i c u l a c i ó n c o n l o s I n s t r u m e n t o s d e P l a n e a c i ó n
+#### CAPÍTULO ÚNICO · Mecanismos de Articulación con los Instrumentos de Planeación
 
 ###### Artículo 40.
 
@@ -718,9 +733,9 @@ IV. Análisis de la designación de los recursos económicos para la implementac
 
 Para garantizar la inclusión del enfoque de derechos humanos, los instrumentos de planeación y programación presupuestal de los entes obligados deberán contar con la opinión de congruencia de la Instancia Ejecutora.
 
-T Í T U L O Q U I N T O D E L A S O B L I G A C I O N E S Y R E S P O N S A B I L I D A D E S
+### TÍTULO QUINTO · DE LAS OBLIGACIONES Y RESPONSABILIDADES
 
-C A P Í T U L O I D e l a s O b l i g a c i o n e s d e l o s I n t e r v i n i e n t e s e n e l S i s t e m a I n t e g r a l
+#### CAPÍTULO I · De las Obligaciones de los Intervinientes en el Sistema Integral
 
 ###### Artículo 45.
 
@@ -764,7 +779,7 @@ III. Las demás que se establezcan en otros ordenamientos legales.
 
 El Sistema Integral, en coordinación con las demás autoridades competentes, promoverá acciones de educación, formación y sensibilización en derechos humanos dirigidas a las autoridades y personas servidoras públicas, con la finalidad de concretar la perspectiva integral de derechos humanos en todos los niveles de gobierno y en los diferentes poderes de la Ciudad.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. Publíquese en la Gaceta Oficial de la Ciudad de México, y para su mayor difusión en el Diario Oficial de la Federación.
 

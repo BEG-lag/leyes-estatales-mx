@@ -4,12 +4,16 @@ slug: quintana_roo_ley_de_salud_del_estado_de_quintana_roo
 kind: ley
 jurisdiction: Quintana Roo
 last_reform: '2025-12-16'
-articles: 406
+articles: 411
 source: https://documentos.congresoqroo.gob.mx/leyes/L123-XVIII-20251216-L1820251216187-Ley-de-Salud.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-16'
+numbering_gaps:
+  missing: 0
+  duplicated: 1
 ---
 
 # Ley de Salud del Estado de Quintana Roo
@@ -1518,7 +1522,11 @@ El Gobierno del Estado, en coordinación con las autoridades federales, realizar
 
 #### CAPITULO II · Enfermedades Transmisibles
 
-*Fe de erratas POE 02-01-1995 ARTICULO 109.- El Gobierno del Estado, en coordinación con las autoridades sanitarias federales, elaborará programas o campañas temporales o permanentes, para la investigación, el controlo erradicación de aquellas enfermedades transmisibles que constituyan un problema real o potencial para la protección de la salud general a la población.*
+*Fe de erratas POE 02-01-1995*
+
+###### ARTICULO 109.
+
+El Gobierno del Estado, en coordinación con las autoridades sanitarias federales, elaborará programas o campañas temporales o permanentes, para la investigación, el controlo erradicación de aquellas enfermedades transmisibles que constituyan un problema real o potencial para la protección de la salud general a la población.
 
 *Párrafo reformado POE 30-04-1998*
 
@@ -1894,7 +1902,9 @@ VI. Garantizarán la capacitación y actualización permanente de los recursos h
 
 *Capítulo adicionado POE 06-09-2013*
 
-Artículo 127-Ñ. Los médicos tratantes y el equipo sanitario que preste los cuidados paliativos, para el mejor desempeño de sus servicios, deberán estar debidamente capacitados humana y técnicamente, por instituciones autorizadas para ello.
+###### Artículo 127-Ñ.
+
+Los médicos tratantes y el equipo sanitario que preste los cuidados paliativos, para el mejor desempeño de sus servicios, deberán estar debidamente capacitados humana y técnicamente, por instituciones autorizadas para ello.
 
 *Artículo adicionado POE 06-09-2013*
 
@@ -2540,7 +2550,9 @@ El Patronato para la Donación y Trasplantes de Órganos, Tejidos y celulas, pro
 
 *Artículo adicionado POE 30-06-2010*
 
-ARTÍCULO 157 LL.- El Patronato para la Donación y Trasplante de Órganos, Tejidos y celulas definirá la aplicación y los rubros en que se utilizarán los recursos financieros y materiales que se obtengan por la gestión, escuchando la opinión del Consejo Estatal de Trasplantes.
+###### ARTÍCULO 157 LL.
+
+El Patronato para la Donación y Trasplante de Órganos, Tejidos y celulas definirá la aplicación y los rubros en que se utilizarán los recursos financieros y materiales que se obtengan por la gestión, escuchando la opinión del Consejo Estatal de Trasplantes.
 
 *Artículo adicionado POE 30-06-2010*
 
@@ -2560,7 +2572,9 @@ El Registro Estatal de Donadores de Quintana Roo, estará a cargo de la Secretar
 
 *Artículo adicionado POE 30-06-2010*
 
-ARTÍCULO 157 Ñ.- El Registro Estatal de Donadores de Quintana Roo, tiene carácter confidencial, y únicamente tendrán acceso a esta información:
+###### ARTÍCULO 157 Ñ.
+
+El Registro Estatal de Donadores de Quintana Roo, tiene carácter confidencial, y únicamente tendrán acceso a esta información:
 
 1\. La Autoridad Judicial
 
@@ -2570,7 +2584,9 @@ ARTÍCULO 157 Ñ.- El Registro Estatal de Donadores de Quintana Roo, tiene cará
 
 *Artículo adicionado POE 30-06-2010*
 
-ARTÍCULO 157 O.- El Secretario de Salud del Estado, proporcionará al Consejo Estatal de Trasplantes, la información en materia de donaciones, trasplantes y lista de pacientes en espera de un órgano, tejido o célula en el Estado, contenida en el Registro Estatal de Donadores de Quintana Roo y en coordinación con el Registro Nacional de Trasplantes, se deberá integrar a la lista nacional de donadores, para que en su caso pueda cumplirse con la voluntad de las personas que han decidido donar sus órganos, tejidos o células.
+###### ARTÍCULO 157 O.
+
+El Secretario de Salud del Estado, proporcionará al Consejo Estatal de Trasplantes, la información en materia de donaciones, trasplantes y lista de pacientes en espera de un órgano, tejido o célula en el Estado, contenida en el Registro Estatal de Donadores de Quintana Roo y en coordinación con el Registro Nacional de Trasplantes, se deberá integrar a la lista nacional de donadores, para que en su caso pueda cumplirse con la voluntad de las personas que han decidido donar sus órganos, tejidos o células.
 
 *Artículo adicionado POE 30-06-2010*
 
@@ -3916,13 +3932,13 @@ Ing. Eduardo Manuel Ic Sandy. Lic. María Hadad Castillo.
 
 DECRETO 294 DE LA XII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 06 DE JUNIO DE 2010.
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado.
 
 SEGUNDO.- Se derogan todas aquellas disposiciones que se opongan al presente Decreto.
 
-ARTÍCULO TRANSITORIO:
+**ARTÍCULO TRANSITORIO:**
 
 ÚNICO.- Publíquese el presente Decreto en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -3930,9 +3946,9 @@ Salón de Sesiones del Honorable Poder Legislativo, en la ciudad de Chetumal, ca
 
 Diputado Presidente: Diputada Secretaria:
 
-Ing. Eduardo Manuel Ic Sandy. Lic. María Hadad Castillo. DECRETO 300 DE LA XII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 09 DE AGOSTO DE
+Ing. Eduardo Manuel Ic Sandy. Lic. María Hadad Castillo. DECRETO 300 DE LA XII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 09 DE AGOSTO DE 2010.
 
-ARTÍCULO TRANSITORIO:
+**ARTÍCULO TRANSITORIO:**
 
 ÚNICO.- Para los efectos de la entrada en vigor y el cumplimiento de lo dispuesto en el presente Decreto, el Estado deberá atender a lo dispuesto por el párrafo tercero del Artículo Primero Transitorio del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Salud, del Código Penal Federal y del Código Federal de Procedimientos Penales, publicado en el Diario Oficial de la Federación en fecha 20 de agosto de 2009.
 
@@ -3948,7 +3964,7 @@ C. William Alfonso Souza Calderón. Lic. Cintia Melissa López Guzmán.
 
 DECRETO 278 DE LA XIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 14 DE JUNIO DE 2013.
 
-ARTÍCULO TRANSITORIO:
+**ARTÍCULO TRANSITORIO:**
 
 ÚNICO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -3956,7 +3972,7 @@ Salón de Sesiones del Honorable Poder Legislativo, en la ciudad de Chetumal, ca
 
 Diputada Presidenta: Diputada Secretaria:
 
-Lic. Leslie Berenice Baeza Soto Lic. Alondra Maribell Herrera Pavón DECRETO 333 DE LA XIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 06 DE SEPTIEMBRE DE
+Lic. Leslie Berenice Baeza Soto Lic. Alondra Maribell Herrera Pavón DECRETO 333 DE LA XIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 06 DE SEPTIEMBRE DE 2013.
 
 **TRANSITORIOS**
 
@@ -3984,7 +4000,7 @@ Salón de Sesiones del Honorable Poder Legislativo, en la ciudad de Chetumal, ca
 
 Diputada Presidenta: Diputada Secretaria:
 
-Lic. Freyda Marybel Villegas Canché Profa. Maritza Aracelly Medina Díaz DECRETO 159 DE LA XIV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 09 DE DICIEMBRE DE
+Lic. Freyda Marybel Villegas Canché Profa. Maritza Aracelly Medina Díaz DECRETO 159 DE LA XIV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 09 DE DICIEMBRE DE 2014.
 
 **TRANSITORIOS**
 
@@ -4010,7 +4026,7 @@ Salón de Sesiones del Honorable Poder Legislativo, en la ciudad de Chetumal, ca
 
 Diputado Presidente: Diputada Secretaria:
 
-Profr. Juan Carlos Huchín Serralta Lic. Suemy Graciela Fuentes Manrique DECRETO 376 DE LA XIV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 15 DE DICIEMBRE DE
+Profr. Juan Carlos Huchín Serralta Lic. Suemy Graciela Fuentes Manrique DECRETO 376 DE LA XIV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 15 DE DICIEMBRE DE 2015.
 
 **TRANSITORIOS**
 
@@ -4072,7 +4088,7 @@ Lic. Jesús Alberto Zetina Tejero. Mtra. Adriana del Rosario Chan Canul.
 
 DECRETO 338 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 14 DE JUNIO DE 2019.
 
-**T R A N S I T O R I O**
+**TRANSITORIO**
 
 ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -4080,7 +4096,7 @@ Salón de Sesiones del Honorable Poder Legislativo, en la ciudad de Chetumal, ca
 
 Diputado Presidente: Diputada Secretaria:
 
-Profr. Ramón Javier Padilla Balam. Mtra. Adriana del Rosario Chan Canul. DECRETO 045 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 04 DE NOVIEMBRE DE
+Profr. Ramón Javier Padilla Balam. Mtra. Adriana del Rosario Chan Canul. DECRETO 045 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 04 DE NOVIEMBRE DE 2020.
 
 **TRANSITORIOS**
 
@@ -4110,7 +4126,7 @@ Diputado Presidente: Diputada Secretaria:
 
 Lic. Eduardo Lorenzo Martínez Arcila. Lic. Iris Adriana Mora Vallejo.
 
-DECRETO 137 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 21 DE OCTUBRE DE
+DECRETO 137 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 21 DE OCTUBRE DE 2021.
 
 **TRANSITORIOS**
 
@@ -4138,7 +4154,7 @@ ARTÍCULO TERCERO. Se otorga un plazo de noventa días a partir de la publicaci�
 
 ARTÍCULO CUARTO. La implementación de las acciones que resulten necesarias, derivado de la entrada en vigor del presente Decreto, deberán ser solventadas por las instancias públicas competentes, con cargo a los recursos financieros que les hayan sido asignados, en el ejercicio fiscal de que se trate, de conformidad a lo establecido en las disposiciones normativas aplicables, sin menoscabo de las ampliaciones presupuestales que les sean autorizadas, cuando así resulte conducente.
 
-La implementación de las acciones a las que se refiere el presente Decreto, deberán ser materializadas en su totalidad, a más tardar, en el ejercicio fiscal correspondiente al año
+La implementación de las acciones a las que se refiere el presente Decreto, deberán ser materializadas en su totalidad, a más tardar, en el ejercicio fiscal correspondiente al año 2023.
 
 Salón de Sesiones del Honorable Poder Legislativo, en la ciudad de Chetumal, capital del Estado de Quintana Roo, a los veintitrés días del mes de febrero del año dos mil veintidós.
 
@@ -4174,7 +4190,7 @@ Diputada Presidenta: Diputada Secretaria:
 
 Profra. Mildred Concepción Avila Vera. L.C.P. Cristina Del Carmen Alcérreca Manzanero.
 
-DECRETO 107 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 01 DE NOVIEMBRE DE
+DECRETO 107 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 01 DE NOVIEMBRE DE 2023.
 
 **ARTÍCULOS TRANSITORIOS**
 
@@ -4200,7 +4216,7 @@ Salón de Sesiones del Honorable Poder Legislativo, en la ciudad de Chetumal, ca
 
 Diputado Presidente: Diputada Secretaria:
 
-Lic. Renán Eduardo Sánchez Tajonar. Profa. Mildred Concepción Ávila Vera. DECRETO 187 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 16 DE DICIEMBRE DE
+Lic. Renán Eduardo Sánchez Tajonar. Profa. Mildred Concepción Ávila Vera. DECRETO 187 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 16 DE DICIEMBRE DE 2025.
 
 **ARTÍCULOS TRANSITORIOS**
 

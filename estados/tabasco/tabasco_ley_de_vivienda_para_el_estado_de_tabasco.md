@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-13'
 ---
 
 # Ley de Vivienda para el Estado de Tabasco
@@ -25,6 +26,8 @@ audit_date: '2026-12-19'
 La presente ley es reglamentaria del artículo 2, fracción XXXV, de la Constitución Política del Estado de Tabasco, y reconoce el derecho a la vivienda como un derecho humano, establecido en los artículos 1 y 4 de la Constitución Política de los Estados Unidos Mexicanos y en los tratados internacionales suscritos y ratificados por el Estado Mexicano, de conformidad con los párrafos segundo y tercero del artículo 2, de la Constitución estatal. Lo anterior, en relación con lo señalado por el artículo 76 de la propia Constitución, en materia de rectoría del desarrollo económico del Estado.
 
 *REFORMADA P.O. 8717 SPTO. K, 21-MARZO-2026*
+
+*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
 
 ###### Artículo 2.
 
@@ -90,6 +93,8 @@ V. Propiciar y fomentar la participación de los sectores social y privado para 
 
 VI. Establecer las bases mediante las cuales el Estado y las entidades públicas locales promuevan todo tipo de programas o esquemas de crédito y subsidio para vivienda, con el fin de que la población tenga acceso o pueda adherirse a ellos;
 
+*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
+
 VII. Crear los mecanismos y procedimientos, mediante la concertación con los sectores público y privado, para facilitar a los acreditados el acceso de los recursos financieros necesarios, a fin de que se amplíe la cobertura de acceso a los créditos de vivienda;
 
 VIII. Crear el Sistema Estatal de Información e Indicadores de Vivienda, el cual permitirá medir las necesidades y tendencias existentes en el Estado en materia de vivienda, acorde al Sistema Nacional de Información e Indicadores de Vivienda y demás normas aplicables en la materia;
@@ -113,6 +118,8 @@ XV. Fijar las bases para convenir con instituciones académicas la realización 
 *REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
 
 XVI. Constituirse como instrumento rector de vivienda en el Estado, promoviendo información y asesoría a todo desarrollador, previendo la sustentabilidad de los programas y proyectos habitacionales, con respeto al medio ambiente y considerando el cambio climático mediante estrategias de prevención, adaptación y mitigación; y
+
+*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
 
 XVII. Promover e incentivar la sana convivencia y conservación del entorno a los residentes de los fraccionamientos y/o conjuntos habitacionales administrados bajo el régimen de condominios.
 
@@ -152,6 +159,8 @@ X. INVITAB: Instituto de Vivienda de Tabasco;
 
 XI. LEY: Ley de Vivienda del Estado de Tabasco;
 
+*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
+
 XII. MEJORAMIENTO DE VIVIENDA: Acción tendiente a consolidar o renovar las viviendas deterioradas, física o funcionalmente, elevando su calidad, valor y/o superficie, mediante actividades de ampliación, reparación, reforzamiento estructural o rehabilitación que propicien una vivienda adecuada, digna y decorosa;
 
 XIII. PADRÓN ÚNICO DE BENEFICIARIOS EN MATERIA DE VIVIENDA: Base de datos que contiene un listado oficial de beneficiarios que incluye a las personas atendidas por los programas de vivienda, cuyo perfil socioeconómico se establece en la normatividad correspondiente;
@@ -174,6 +183,8 @@ XXI. PROGRAMA SECTORIAL DE VIVIENDA: Instrumento técnico en materia de vivienda
 
 XXII. PROGRAMA MUNICIPAL DE VIVIENDA: Instrumento técnico en materia de vivienda, que contempla la situación que impera en el ámbito habitacional, así como las políticas, estrategias, objetivos, productos y resultados a alcanzar por determinado municipio;
 
+*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
+
 XXIII. SECRETARÍA: Secretaría de Ordenamiento Territorial y Obras Públicas del Gobierno del Estado de Tabasco;
 
 XXIV. SECTOR PRIVADO: Toda persona física o jurídica colectiva, productor de bienes o servicios relacionados con la vivienda, con fines preponderantemente de lucro;
@@ -195,6 +206,8 @@ XXX. VIVIENDA TERMINADA: Vivienda completa y acabada en un proceso continuo y ú
 ### TÍTULO SEGUNDO · DE LA POLÍTICA ESTATAL DE VIVIENDA
 
 #### CAPÍTULO PRIMERO · DE LOS LINEAMIENTOS
+
+*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
 
 ###### Artículo 8.
 
@@ -322,6 +335,8 @@ I. Marco jurídico y normativo;
 
 II. Disposiciones estipuladas en el Programa Nacional de Vivienda, el Plan Estatal de Desarrollo y el Programa Estatal de Desarrollo Urbano en lo conducente;
 
+*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
+
 III. Diagnóstico Estatal, que deberá integrarse con los diagnósticos regionales elaborados por el Gobierno del Estado y con los diagnósticos municipales proporcionados por los Ayuntamientos;
 
 IV. Filosofía, Misión y Visión de la Política Estatal de Vivienda;
@@ -329,6 +344,8 @@ IV. Filosofía, Misión y Visión de la Política Estatal de Vivienda;
 V. Objetivos generales y particulares que regirán en la Administración Pública Estatal;
 
 VI. Estrategia general;
+
+*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
 
 VII. Metas de corto, mediano y largo plazo, mediante coordinación y consulta con los sectores público, social y privado;
 
@@ -386,6 +403,8 @@ V. Metas compatibles con los medios y recursos disponibles del Estado;
 
 VI. Estrategia general que comprenderá las acciones básicas, el señalamiento de prioridades y su previsible impacto en el sistema económico y social;
 
+*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
+
 VII. Lineamientos y la previsión de recursos para la programación institucional y anual con el señalamiento de metas y previsiones de recursos;
 
 VIII. Articulación del programa con el gasto público y su vinculación presupuestal;
@@ -393,6 +412,8 @@ VIII. Articulación del programa con el gasto público y su vinculación presupu
 IX. Bases de coordinación con el Ejecutivo Federal y los ayuntamientos;
 
 X. Bases de participación con los sectores social y privado;
+
+*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
 
 XI. Instrumentos de políticas económicas y sociales relacionados con la vivienda y los responsables de su ejecución; y
 
@@ -594,6 +615,8 @@ XII. Instrumentar mecanismos indicativos de las tendencias del desarrollo urbano
 
 XIII. Apoyar a las autoridades municipales que lo soliciten en la planeación, gestión de recursos, operación de programas y ejecución de acciones en materia de suelo y vivienda;
 
+*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
+
 XIV. Promover y apoyar la participación de los sectores social y privado en la instrumentación de los programas, acciones de suelo y vivienda, de conformidad con lo dispuesto en la presente Ley y en los demás ordenamientos aplicables;
 
 XV. Informar a la sociedad sobre las acciones que se realicen en materia de suelo y vivienda;
@@ -601,6 +624,8 @@ XV. Informar a la sociedad sobre las acciones que se realicen en materia de suel
 XVI. Establecer y proponer mecanismos y programas de financiamiento y fomento para la producción de vivienda en todas sus modalidades;
 
 *REFORMADA P.O. 8507 SPTO. G, 16-MARZO-2024*
+
+*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
 
 XVII. Identificar los inmuebles de propiedad estatal que puedan ser materia de enajenación en favor de instituciones públicas, sociales o privadas que tengan a su cargo resolver problemas de vivienda de interés social para atender las necesidades de Ia población, priorizando aquella que viva en situación de pobreza, vulnerabilidad, exclusión y marginación;
 
@@ -631,6 +656,8 @@ XXV. Las demás que contribuyan al cumplimiento de los fines de esta Ley.
 ###### Artículo 31.
 
 La asignación o la enajenación de suelo de propiedad estatal o municipal, para la ejecución de fraccionamientos de urbanización inmediata y progresiva para la producción social de vivienda, las viviendas de interés social y de autoconstrucción destinados para la población de bajos ingresos, una vez definidas las áreas necesarias para la infraestructura, el equipamiento y los servicios urbanos deberán sujetarse a los requisitos siguientes:
+
+*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
 
 I. Dirigirse a la población con ingreso máximo de hasta el límite de densidad previsto por los programas de fomento a la vivienda vigentes y atender preferentemente a los sectores de más bajo ingreso;
 
@@ -814,6 +841,8 @@ V. Incrementar la competitividad en el sector mediante el fomento de una mayor p
 
 El INVITAB ejecutará el Programa Sectorial de vivienda con base, a las siguientes modalidades de financiamiento:
 
+*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
+
 I. Crédito o préstamo con garantía hipotecaria, otorgado por personas morales, jurídico colectivas o por instituciones financieras legalmente establecidas;
 
 II. Inversión directa del Ejecutivo del Estado, cuya aplicación se hará a través del INVITAB;
@@ -937,6 +966,8 @@ XI. Aprovechar las tecnologías de información y comunicación, incluida la geo
 Con base en la información proporcionada por los beneficiarios y demás instancias que participen en cada programa de vivienda, se constituirán padrones o listados que servirán de base para el Padrón Único de Beneficiarios en materia de Vivienda, en los que se registrarán las personas beneficiarias, los apoyos que reciben y la información sociodemográfica que se requiera para la correcta operación de los programas, las evaluaciones de impacto de los mismos y la planeación para el desarrollo social.
 
 El INVITAB emitirá los lineamientos para la constitución, actualización, autenticidad, inalterabilidad, seguridad y difusión de la información del Padrón Único de Beneficiarios en materia de Vivienda.
+
+*REFORMADA P.O. 7576 SPTO. C, 15-ABRIL-2015*
 
 ###### Artículo 53.
 

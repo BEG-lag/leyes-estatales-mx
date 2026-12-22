@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-09'
 ---
 
 # Ley de Seguridad Pública y Protección Ciudadana para el Estado de Sonora
@@ -38,7 +39,7 @@ De conformidad con lo dispuesto en el artículo 21, de la Constitución Polític
 
 Para los efectos de esta Ley la Seguridad Pública es una función del Estado y los municipios, cuyos fines son salvaguardar la vida, los derechos, la integridad y el patrimonio de las personas, así como preservar las libertades, el orden público y la paz social, en el ámbito de sus respectivas competencias establecidas en la Constitución Política de los Estados Unidos Mexicanos y la Constitución Política del Estado de Sonora. Comprende la prevención, investigación, la persecución de los delitos, la reinserción social de las personas sentenciadas, así como la sanción de las infracciones administrativas, en términos de esta Ley.
 
-La función de la Seguridad Pública es una responsabilidad conjunta, que desarrollarán en sus respectivos ámbitos de competencia, el Estado y los municipios, por conducto de las instituciones de policía, Fiscalía General de Justicia del Estado, del Poder Judicial y de las autoridades responsables de la ejecución de penas, de las autoridades competentes en materia de justicia para adolescentes y de las encargadas de aplicar medidas de seguridad para inimputables, así́ como por las demás autoridades que en razón de sus atribuciones deban contribuir directa o indirectamente al objeto de esta Ley.
+La función de la Seguridad Pública es una responsabilidad conjunta, que desarrollarán en sus respectivos ámbitos de competencia, el Estado y los municipios, por conducto de las instituciones de policía, Fiscalía General de Justicia del Estado, del Poder Judicial y de las autoridades responsables de la ejecución de penas, de las autoridades competentes en materia de justicia para adolescentes y de las encargadas de aplicar medidas de seguridad para inimputables, así como por las demás autoridades que en razón de sus atribuciones deban contribuir directa o indirectamente al objeto de esta Ley.
 
 También intervendrán, coordinando, los sistemas educativos, de salud, de protección civil, de saneamiento ambiental, de cultura, del deporte, de protección a la mujer, de protección a la familia, representantes de las Fuerzas Armadas, de la Fiscalía General de la República, de la Guardia Nacional y cualquier otro que coadyuve a la preservación de la Seguridad Pública.
 
@@ -816,7 +817,7 @@ VI. Comprobar una experiencia mínima de cinco años en labores vinculadas con l
 
 ###### Artículo 52.
 
-La Policía Estatal de Seguridad Pública tendrá́ las siguientes atribuciones:
+La Policía Estatal de Seguridad Pública tendrá las siguientes atribuciones:
 
 I. Coordinarse con las autoridades municipales para la definición y ejecución de medidas preventivas con el propósito de inhibir los delitos en el territorio que se determine y con las policías de otras entidades cuando así se requiera, a través de las celebraciones de los convenios correspondientes;
 
@@ -866,7 +867,7 @@ Al exfuncionario en custodia, deberán proporcionarle aquellos instrumentos, her
 
 La integración y facultades del Comité de Evaluación de Riesgos, estarán contemplados en el marco reglamentario respectivo, y conforme a lo dispuesto a los protocolos de operación que al respecto se emitan.
 
-#### CAPÍTULO CUARTO · FUNCIÓN POLICIAL EN MATERIA DE INVESTIGACIÓN E INTELIGENCIA
+#### CAPÍTULO CUARTO · FUNCIÓN POLICIAL EN MATERIA DE INVESTIGACIÓN E INTELIGENCIA
 
 ###### Artículo 56.
 
@@ -880,7 +881,7 @@ Se podrán emplear medios de inteligencia aplicada a la Seguridad Pública y eje
 
 ###### Artículo 58.
 
-Para los efectos de la investigación la Policía tendrá́ las siguientes funciones:
+Para los efectos de la investigación la Policía tendrá las siguientes funciones:
 
 I. Recibir reportes y denuncias sobre hechos que puedan ser constitutivos de delitos y faltas administrativas e informar a la autoridad competente;
 
@@ -2836,7 +2837,7 @@ A P É N D I C E
 
 LEY 84.- B.O. Edición Especial, de fecha 09 de diciembre de 2025.
 
-Í N D I C E
+ÍNDICE
 
 LEY 1
 
@@ -2964,7 +2965,7 @@ POLICÍA ESTATAL DE SEGURIDAD PÚBLICA 17
 
 CAPÍTULO CUARTO 19
 
-FUNCIÓN POLICIAL EN MATERIA DE INVESTIGACIÓN E INTELIGENCIA 19
+FUNCIÓN POLICIAL EN MATERIA DE INVESTIGACIÓN E INTELIGENCIA 19
 
 CAPÍTULO QUINTO 20
 

@@ -3,13 +3,14 @@ title: Ley de Derechos Culturales para el Estado de Guanajuato
 slug: guanajuato_ley_de_derechos_culturales_para_el_estado_de_guanajuato
 kind: ley
 jurisdiction: Guanajuato
-last_reform: '2024-09-26'
+last_reform: '2024-09-17'
 articles: 54
 source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3590/LDCEG_REF_17Sep2024.doc
 publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-09-17'
 ---
 
 # Ley de Derechos Culturales para el Estado de Guanajuato

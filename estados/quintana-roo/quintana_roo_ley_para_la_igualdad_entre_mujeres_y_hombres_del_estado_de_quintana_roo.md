@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-10'
 ---
 
 # Ley para la Igualdad entre Mujeres y Hombres del Estado de Quintana Roo
@@ -134,7 +135,11 @@ XXII. Sistema Estatal: El Sistema Estatal para la Igualdad entre Mujeres y Hombr
 
 XXIII. Transversalidad: Es un proceso que permite garantizar la incorporación de la perspectiva de género con el objetivo de valorar las implicaciones que tiene para las mujeres y los hombres, cualquier acción que se programe, tratándose de legislación, políticas públicas, actividades administrativas, económicas y culturales en las instituciones públicas y privadas, y
 
+*Fracción reformada POE 04-07-2017*
+
 XXIV. Personas Dependientes: Personas que de forma temporal o permanente, por razones derivadas de la edad, enfermedad o la discapacidad, presentan falta o la pérdida de autonomía física, mental, intelectual o sensorial; por lo que precisan de la atención de otra u otras personas para realizar actividades básicas de la vida diaria o, en el caso de las personas con discapacidad intelectual o enfermedad mental, de otros apoyos para su autonomía personal.
+
+*Fracción adicionada POE 04-07-2017*
 
 ###### ARTÍCULO 6.
 
@@ -240,11 +245,15 @@ IV. Establecer medidas para fortalecer el acceso de las mujeres al empleo, super
 
 V. Instaurar el principio de la paridad genérica en la conformación de la planta laboral de la Administración Pública Estatal y Municipal;
 
+*Fracción reformada POE 04-07-2017, 18-12-2020*
+
 VI. Promover el trabajo en condiciones de dignidad para las trabajadoras y los trabajadores domésticos, y
 
 *Fracción adicionada POE 04-07-2017. Reformada 18-12-2020*
 
 VII. Promover la igualdad de oportunidades entre mujeres y hombres en el uso y aprovechamiento de los derechos reales de propiedad, así como el uso, goce y disfrute de la tierra, su participación en el desarrollo rural y en sus beneficios.
+
+*Fracción adicionada POE 18-12-2020*
 
 ###### ARTÍCULO 14.
 
@@ -282,6 +291,8 @@ X. Diseñar políticas y programas de desarrollo y de reducción de la pobreza c
 
 XI. Diseñar políticas y programas de desarrollo empresarial, industrial y comercial en favor del empoderamiento igualitario entre mujeres y hombres;
 
+*Fracción adicionada POE 16-06-2023*
+
 XII. Promover condiciones de trabajo que eviten el acoso sexual y su prevención por medio de la elaboración y difusión de códigos de buenas prácticas, campañas informativas o acciones de formación;
 
 *Fracción adicionada POE 16-06-2023. Reformada POE 10-12-2025*
@@ -315,6 +326,8 @@ II. Garantizar la participación paritaria de mujeres y hombres en altos cargos 
 III. Desarrollar y actualizar estadísticas desagregadas por sexo, sobre ocupación de cargos de elección popular y cargos directivos en los sectores público, privado y de la sociedad civil;
 
 IV. Vigilar que se garantice la participación e integración paritaria de mujeres y hombres en cargos de elección popular estatal y municipal;
+
+*Fracción reformada POE 04-07-2017*
 
 V. Promover la participación y representación paritaria de mujeres y hombres dentro de las estructuras de los sindicatos y partidos políticos en el Estado, y
 
@@ -402,7 +415,11 @@ III. Impulsar la aplicabilidad de la legislación en materia de igualdad y viole
 
 IV. Eliminar el trato discriminatorio en los sistemas de procuración y administración de justicia basados en estereotipos;
 
+*Fracción reformada POE 04-07-2017*
+
 V. Garantizar la seguridad pública de las mujeres;
+
+*Fracción reformada POE 04-07-2017*
 
 VI. Garantizar la reparación del daño a las mujeres y hombres víctimas de delitos, violencia o violación a sus derechos humanos;
 
@@ -437,6 +454,8 @@ I. Garantizar la existencia de abogados que otorguen asistencia jurídica a las 
 II. Impulsar la capacitación y sensibilización de las y los servidores públicos encargados de la procuración y administración de justicia, en materia de igualdad entre mujeres y hombres;
 
 III. Establecer los mecanismos para la atención en la reparación del daño y tratamiento psicológico a las víctimas en todos los tipos y modalidades de violencia;
+
+*Fracción reformada POE 04-07-2017*
 
 IV. Incorporar el servicio de traductores de la lengua maya en las áreas de la procuración y administración de justicia donde se requiera;
 
@@ -484,9 +503,13 @@ II. Apoyar las actividades de interlocución ciudadana respecto a la legislació
 
 III. Establecer los mecanismos para la atención de las víctimas de violencia;
 
+*Fracción reformada POE 04-07-2017*
+
 IV. Efectuar campañas con enfoque de derechos humanos y perspectiva de género sobre nuevas masculinidades;
 
 V. Implementar campañas de concientización para la participación de las mujeres indígenas;
+
+*Fracción adicionada POE 04-07-2017*
 
 VI. Implementar programas con perspectiva de género y enfoque Intercultural, y
 
@@ -556,6 +579,8 @@ X. Generar de manera conjunta con las autoridades que integran el Sistema Estata
 
 XI. Las demás acciones que esta Ley y otros ordenamientos aplicables le confieran. El Ejecutivo Estatal será el encargado de ejercer y operar estas atribuciones a través de la Administración Pública Estatal en su conjunto.
 
+*Fracción adicionada POE 04-07-2017*
+
 ###### ARTÍCULO 28.
 
 Corresponde a la Secretaría de las Mujeres:
@@ -597,6 +622,8 @@ XIV. Implementar los procedimientos de certificación de buenas prácticas de ig
 XV. Promover, coordinar y realizar la revisión de programas y servicios en materia de igualdad;
 
 XVI. Impulsar la participación de la sociedad civil en la promoción de la igualdad entre mujeres y hombres;
+
+*Fracción reformada POE 04-07-2017*
 
 XVII. La Secretaría, en su carácter de presidencia del Sistema Estatal se encargará de integrar la información de cada una de las autoridades del Sistema Estatal, respecto del informe anual, sobre el estado de ejecución que guarda el Programa Estatal, las acciones realizadas por esta autoridad, dirigidas a alcanzar la igualdad entre mujeres y hombres, en razón de lo establecido por la presente Ley y su Reglamento, incluyendo una revisión de resultados presupuestales aplicados, y
 
@@ -744,6 +771,8 @@ III. Promover el empoderamiento de las mujeres;
 
 IV. Fomentar el cumplimiento del principio de igualdad entre mujeres y hombres en todos los ámbitos de la vida: económico, político, de salud, social, cultural y deportivo;
 
+*Fracción reformada POE 16-06-2023, 03-11-2023*
+
 V. Asegurar la eliminación de la discriminación generada por estereotipos establecidos en función del sexo;
 
 VI. Promover el otorgamiento de estímulos y certificados de igualdad;
@@ -781,6 +810,8 @@ XVII. Incluir en la formulación, desarrollo y evaluación de políticas, estrat
 *Fracción adicionada POE 16-06-2023*
 
 XVIII. Promover que, en las prácticas de comunicación social de las dependencias de la Administración Pública Estatal, así como en los medios masivos de comunicación electrónicos e impresos, se eliminen el uso de estereotipos sexistas y discriminatorios e incorporen un lenguaje incluyente;
+
+*Fracción adicionada POE 16-06-2023*
 
 XIX. Fomentar la cultura física y la práctica del deporte en Niñas, Adolescentes y Mujeres, garantizando su adecuado desarrollo, participación y reconocimiento en las diferentes disciplinas deportivas, y
 
@@ -880,6 +911,8 @@ XIII. Tribunal Superior de Justicia del Estado; y
 
 XIV. Comisión de los Derechos Humanos del Estado de Quintana Roo.
 
+*Fracción reformada POE 04-07-2017*
+
 La persona Titular de la Secretaría, podrá invitar a participar en las sesiones del Sistema Estatal a las demás autoridades federales, estatales y municipales que estime conveniente, a especialistas en la materia y a las organizaciones de los sectores sociales y privados.
 
 *Párrafo reformado POE 09-10-2024*
@@ -908,9 +941,13 @@ V. Vigilar el cumplimiento de la observancia de la ley;
 
 VI. Emitir recomendaciones a la Secretaría para la implementación de los procedimientos administrativos contemplados en la presente Ley;
 
+*Fracción reformada POE 09-10-2024*
+
 VII. Conocer de los procedimientos administrativos que se inicien en los términos previstos por esta Ley; y
 
 VIII. Generar un informe anual, sobre el estado de ejecución que guarda el Programa Estatal, las acciones realizadas por esta Autoridad, dirigidas a alcanzar la igualdad entre mujeres y hombres, en razón de lo establecido por la presente Ley y su Reglamento, incluyendo una revisión de resultados presupuestales aplicados, y
+
+*Fracción reformada POE 04-07-2017*
 
 IX. Las demás que sean necesarias para cumplir los objetivos de esta Ley.
 
@@ -1090,7 +1127,7 @@ Diputado Presidente: Diputada Secretaria:
 
 M.V.Z. Froylan Sosa Flota. Lic. María Hadad Castillo.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 072 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO DE QUINTANA ROO, EL 04 DE JULIO DE 2017.
 
@@ -1148,7 +1185,7 @@ Diputado Presidente: Diputada Secretaria:
 
 Lic. Renán Eduardo Sánchez Tajonar. Profra. Mildred Concepción Avila Vera.
 
-DECRETO 022 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO DE QUINTANA ROO, EL 09 DE OCTUBRE DE
+DECRETO 022 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO DE QUINTANA ROO, EL 09 DE OCTUBRE DE 2024.
 
 **TRANSITORIOS**
 

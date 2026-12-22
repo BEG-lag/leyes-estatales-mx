@@ -4,15 +4,13 @@ slug: san_luis_potosi_ley_del_registro_civil_del_estado_de_san_luis_potosi
 kind: ley
 jurisdiction: San Luis Potosí
 last_reform: '2026-06-04'
-articles: 176
+articles: 177
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/06/Ley%20del%20Registro%20Civil%20del%20Estado%20%28al%2004%20de%20junio%20de%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2026-06-04'
 ---
 
 # Ley del Registro Civil del Estado de San Luis Potosi
@@ -509,7 +507,7 @@ Los oficiales tendrán fe pública en el desempeño de las labores propias de su
 
 *REFORMADO P.O. 31 DE DICIEMBRE DE 2013*
 
-Serán objeto de inscripción en el Registro Civil, el nacimiento, el reconocimiento de hijos, el matrimonio, la defunción, las sentencias ejecutorias que declaren la ausencia, la presunción de muerte, la tutela, la pérdida o la limitación de la capacidad legal para administrar bienes, la nulidad de matrimonio, el divorcio incausado, o voluntario en cualquiera de las formas previstas, la adopción, la nulidad de reconocimiento de hijas, o hijos, y las dictadas en las informaciones testimoniales para acreditar hechos relativos al nacimiento de los mexicanos, de las actas de los extranjeros residentes en el territorio del Estado, así como de los actos del estado civil de los mexicanos en el extranjero.
+Serán objeto de inscripción en el Registro Civil, el nacimiento, el reconocimiento de hijos, el matrimonio, la defunción, las sentencias ejecutorias que declaren la ausencia, la presunción de muerte, la tutela, la pérdida o la limitación de la capacidad legal para administrar bienes, la nulidad de matrimonio, el divorcio incausado, o voluntario en cualquiera de las formas previstas, la adopción, la nulidad de reconocimiento de hijas, o hijos, y las dictadas en las informaciones testimoniales para acreditar hechos relativos al nacimiento de los mexicanos, de las actas de los extranjeros residentes en el territorio del Estado, así como de los actos del estado civil de los mexicanos en el extranjero.
 
 ###### ARTÍCULO 36.
 
@@ -581,7 +579,7 @@ La formalidad de las anotaciones a que se refiere el artículo anterior, será e
 
 ###### ARTÍCULO 41.
 
-Las actas del estado civil de las personas solo se podrán asentar en los formatos suministrados por la Dirección del Registro Civil denominados “Formatos del Registro Civil”. La infracción a esta disposición producirá la nulidad del acta y se sancionara con la destitución del Oficial, independientemente de las acciones que se deriven de la Ley de responsabilidades para servidores públicos en el Estado.
+Las actas del estado civil de las personas solo se podrán asentar en los formatos suministrados por la Dirección del Registro Civil denominados “Formatos del Registro Civil”. La infracción a esta disposición producirá la nulidad del acta y se sancionara con la destitución del Oficial, independientemente de las acciones que se deriven de la Ley de responsabilidades para servidores públicos en el Estado.
 
 ###### ARTÍCULO 42.
 
@@ -601,7 +599,7 @@ En todo instrumento del Registro Civil se harán constar los datos relativos a u
 
 ###### ARTÍCULO 45.
 
-En las actas del Registro Civil intervendrán el Oficial del Registro Civil, o el funcionario que deba autorizarlas, los particulares interesados o sus representantes legales, en su caso, así como los testigos que intervengan en las actas del estado civil, quienes serán mayores de edad, prefiriéndose a los que designen los interesados aun cuando sean sus parientes; las actas deberán ser firmada en el espacio correspondiente en las que además se imprimirá el sello de la Oficialía que corresponda.
+En las actas del Registro Civil intervendrán el Oficial del Registro Civil, o el funcionario que deba autorizarlas, los particulares interesados o sus representantes legales, en su caso, así como los testigos que intervengan en las actas del estado civil, quienes serán mayores de edad, prefiriéndose a los que designen los interesados aun cuando sean sus parientes; las actas deberán ser firmada en el espacio correspondiente en las que además se imprimirá el sello de la Oficialía que corresponda.
 
 ###### ARTÍCULO 46.
 
@@ -765,7 +763,7 @@ Cuando el nacido se presente como hijo de matrimonio, se asentarán los nombres,
 
 La madre y el padre no tienen el derecho de dejar de reconocer a su hijo o hija. Tienen la obligación de que su nombre figure en el acta de nacimiento de su hijo o hija. Si al hacer la presentación se proporciona el nombre de la madre se pondrá éste, si no se proporciona se hará constar esta circunstancia, pero la investigación de la maternidad podrá hacerse ante los tribunales de acuerdo con las disposiciones del Código Familiar para el Estado. Cuando figure el nombre de la madre y del padre, se hará constar en el acta de nacimiento, las generales de ambos.
 
-Queda prohibido asentar en el acta de nacimiento alguna mención que califique la filiación de las personas, en forma alguna. Las palabras “hija o hijo legítimo”, “hija o hijo natural”, “hija o hijo ilegítimo”, “hija o hijo de padres desconocidos”, “hija o hijo de padre desconocido”, “hija de madre desconocida”, o “habido como consecuencia de cualquier método de fecundación humana asistida”, que se inserten con infracción de este artículo, se testarán de oficio, de manera que queden ilegibles.
+Queda prohibido asentar en el acta de nacimiento alguna mención que califique la filiación de las personas, en forma alguna. Las palabras “hija o hijo legítimo”, “hija o hijo natural”, “hija o hijo ilegítimo”, “hija o hijo de padres desconocidos”, “hija o hijo de padre desconocido”, “hija de madre desconocida”, o “habido como consecuencia de cualquier método de fecundación humana asistida”, que se inserten con infracción de este artículo, se testarán de oficio, de manera que queden ilegibles.
 
 ###### ARTÍCULO 70.
 
@@ -773,7 +771,7 @@ Si el padre o la madre no pudieren concurrir, ni tuvieren apoderado, pero solici
 
 ###### ARTÍCULO 71.
 
-Si el nacimiento aconteciere durante un viaje por tierra, podrá registrarse en el lugar en que ocurra, o en el domicilio de los progenitores, según las reglas antes establecidas; en el primer caso se remitirá copia del acta al Oficial, del domicilio de los progenitores, si éstos lo pidieren; y en el segundo, se dispondrá para hacer el registro el término de ciento ochenta días que señala el artículo 63 de esta Ley, con un día más por cada veinte kilómetros de distancia o fracción que exceda de la mitad.
+Si el nacimiento aconteciere durante un viaje por tierra, podrá registrarse en el lugar en que ocurra, o en el domicilio de los progenitores, según las reglas antes establecidas; en el primer caso se remitirá copia del acta al Oficial, del domicilio de los progenitores, si éstos lo pidieren; y en el segundo, se dispondrá para hacer el registro el término de ciento ochenta días que señala el artículo 63 de esta Ley, con un día más por cada veinte kilómetros de distancia o fracción que exceda de la mitad.
 
 *REFORMADO P.O. 26 DE NOVIEMBRE DE 2019*
 
@@ -865,7 +863,7 @@ Si el reconocimiento se hace por alguno de los otros medios establecidos en esta
 
 ###### ARTÍCULO 85.
 
-La omisión del registro, en el caso del artículo que precede, no quita los efectos legales al reconocimiento hecho conforme a las disposiciones de esta Ley y del Código de la materia; pero los responsables de la omisión quedarán sujetos a la sanción establecida en las disposiciones legales aplicables, la cual será impuesta por la autoridad judicial ante quien se haga valer el reconocimiento.
+La omisión del registro, en el caso del artículo que precede, no quita los efectos legales al reconocimiento hecho conforme a las disposiciones de esta Ley y del Código de la materia; pero los responsables de la omisión quedarán sujetos a la sanción establecida en las disposiciones legales aplicables, la cual será impuesta por la autoridad judicial ante quien se haga valer el reconocimiento.
 
 ###### ARTÍCULO 86.
 
@@ -1101,7 +1099,9 @@ Cumplidas todas las formalidades, el Oficial del Registro Civil dictará el acue
 
 *ADICIONADO P.O. 31 DE DICIEMBRE DE 2013*
 
-ARTÍCULO 111. En el acta de divorcio se expresará el nombre, apellidos, edad, domicilio, nacionalidad de los divorciados, lugar y fecha en que se celebró su matrimonio, la Clave Única del Registro Nacional de Población si la tuvieren, y los datos de ubicación de las actas de nacimiento de los divorciados. Tratándose de divorcio incausado, o voluntario en la vía judicial, la parte resolutiva de la sentencia judicial ejecutoria que lo decretó, fecha de la misma y la autoridad que la dictó; en los casos de divorcio administrativo, el acuerdo pronunciado, la fecha, y la autoridad del Registro Civil que emitió tal acuerdo.
+###### ARTÍCULO 111.
+
+En el acta de divorcio se expresará el nombre, apellidos, edad, domicilio, nacionalidad de los divorciados, lugar y fecha en que se celebró su matrimonio, la Clave Única del Registro Nacional de Población si la tuvieren, y los datos de ubicación de las actas de nacimiento de los divorciados. Tratándose de divorcio incausado, o voluntario en la vía judicial, la parte resolutiva de la sentencia judicial ejecutoria que lo decretó, fecha de la misma y la autoridad que la dictó; en los casos de divorcio administrativo, el acuerdo pronunciado, la fecha, y la autoridad del Registro Civil que emitió tal acuerdo.
 
 *REFORMADO P.O. 18 DE NOVIEMBRE DE 2014*
 
@@ -1133,9 +1133,9 @@ En el acta de defunción se asentarán los datos que el Oficial recabe de la dec
 
 El acta de defunción contendrá:
 
-I. El nombre, apellidos, edad, nacionalidad, sexo, domicilio y, en su caso, la Clave Única del Registro Nacional de Población, que tuvo el difunto;
+I. El nombre, apellidos, edad, nacionalidad, sexo, domicilio y, en su caso, la Clave Única del Registro Nacional de Población, que tuvo el difunto;
 
-II. El estado civil de éste, y si era casado o viudo, el nombre y apellido de su cónyuge;
+II. El estado civil de éste, y si era casado o viudo, el nombre y apellido de su cónyuge;
 
 *REFORMADA P.O. 09 DE ENERO DE 2014*
 
@@ -1195,7 +1195,7 @@ Cuando alguien falleciere en lugar distinto al del registro de su nacimiento, se
 
 ###### ARTÍCULO 124.
 
-El jefe de cualquier cuerpo o destacamento militar tiene obligación de dar parte al Oficial de los muertos que haya habido en campaña o en otro acto del servicio, especificándose la filiación; el Oficial observará en este caso, lo dispuesto en el artículo anterior.
+El jefe de cualquier cuerpo o destacamento militar tiene obligación de dar parte al Oficial de los muertos que haya habido en campaña o en otro acto del servicio, especificándose la filiación; el Oficial observará en este caso, lo dispuesto en el artículo anterior.
 
 ###### ARTÍCULO 125.
 
@@ -1249,7 +1249,7 @@ Los oficiales que no cumplan con estas prevenciones, o no realicen las anotacion
 
 ###### ARTÍCULO 133.
 
-Las actas a que se refiere el artículo 131 de esta Ley, contendrán el nombre, apellidos, edad, estado civil y nacionalidad de la persona de quien se trate; así como los puntos resolutivos de la sentencia, la fecha en que se dictó y aquélla en que causó estado, así como el tribunal que la pronunció.
+Las actas a que se refiere el artículo 131 de esta Ley, contendrán el nombre, apellidos, edad, estado civil y nacionalidad de la persona de quien se trate; así como los puntos resolutivos de la sentencia, la fecha en que se dictó y aquélla en que causó estado, así como el tribunal que la pronunció.
 
 *REFORMADO P.O. 09 DE ENERO DE 2014*
 
@@ -1561,7 +1561,7 @@ QUINTO. Se seguirán utilizando los formatos que obran en las oficialías hasta 
 
 Lo tendrá entendido el Ejecutivo del Estado, lo hará publicar, circular y obedecer.
 
-D A D O en el Salón de sesiones “Ponciano Arriaga Leija” del Honorable Congreso del Estado, el seis de septiembre de dos mil doce.
+D A D O en el Salón de sesiones “Ponciano Arriaga Leija” del Honorable Congreso del Estado, el seis de septiembre de dos mil doce.
 
 Diputado Presidente: Pedro Pablo Cepeda Sierra; Diputado Primer Secretario: José Guadalupe Rivera Rivera; Diputado Segundo Secretario: J. Jesús Soni Bulos (Rúbricas).
 
@@ -1705,7 +1705,7 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 P.O. 13 DE DICIEMBRE DE 2024
 
-PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan a este Decreto.
 

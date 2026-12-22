@@ -10,9 +10,11 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-31'
 numbering_gaps:
   missing: 1
   duplicated: 0
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Hacienda del Municipio Tekantó, Yucatán
@@ -2539,7 +2541,7 @@ Artículo primero.- Esta Ley entrará en vigor el 1 de enero de 2026, previa su 
 
 Artículo segundo.- En lo no previsto en esta ley, se aplicará supletoriamente, lo establecido por el Código Fiscal del Estado de Yucatán.
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 

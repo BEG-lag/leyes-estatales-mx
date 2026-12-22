@@ -3,12 +3,14 @@ title: Ley de Ingresos del Municipio de Ixtacuixtla de Mariano Matamoros, para e
 slug: tlaxcala_ley_de_ingresos_del_municipio_de_ixtacuixtla_de_mariano_matamoros_para_el_ejerci_355160aa
 kind: ley
 jurisdiction: Tlaxcala
+last_reform: '2025-11-26'
 articles: 98
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/m18.docx
 publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Ixtacuixtla de Mariano Matamoros, para el ejercicio fiscal 2026

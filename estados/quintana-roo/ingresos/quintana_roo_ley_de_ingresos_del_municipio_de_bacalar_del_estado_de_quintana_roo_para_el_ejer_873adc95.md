@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-09'
 ---
 
 # Ley de Ingresos del Municipio de Bacalar, del Estado de Quintana Roo, para el Ejercicio Fiscal 2027
@@ -131,6 +132,8 @@ Alineamiento de predios, constancias del uso del suelo, número oficial,
 medición de solares del fundo legal y servicios catastrales
 
 Licencias y refrendos de funcionamiento comercial, industrial y de
+
+7 1
 
 servicios
 
@@ -258,15 +261,11 @@ Y OTROS INGRESOS 0 71 Ingresos por Venta de Bienes y Prestación de Servicios de
 
 0 72 Ingresos por Venta de Bienes y Prestación de Servicios de Empresas Públicas del Estado 0 Ingresos por Venta de Bienes y Prestación de Servicios de
 
-73 Entidades Paraestatales y Fideicomisos No Empresariales y No Financieros
-
-Ingresos por Venta de Bienes y Prestación de Servicios de
+73 Entidades Paraestatales y Fideicomisos No Empresariales y No Financieros 0 Ingresos por Venta de Bienes y Prestación de Servicios de
 
 74 Entidades Paraestatales Empresariales No Financieras con Participación Estatal Mayoritaria Ingresos por Venta de Bienes y Prestación de Servicios de
 
-75 Entidades Paraestatales Empresariales Financieras Monetarias con Participación Estatal Mayoritaria
-
-Ingresos por Venta de Bienes y Prestación de Servicios de
+75 Entidades Paraestatales Empresariales Financieras Monetarias con Participación Estatal Mayoritaria 0 Ingresos por Venta de Bienes y Prestación de Servicios de
 
 76 Entidades Paraestatales Empresariales Financieras No Monetarias con Participación Estatal Mayoritaria 0 Ingresos por Venta de Bienes y Prestación de Servicios de
 
@@ -319,6 +318,8 @@ limpieza de la zona federal marítimo terrestre
 2 De la expedición de licencias y permisos para conducir 1,997,927
 
 Ministración de brigadas de protección civil, forestal e incendios
+
+3 1
 
 forestales
 

@@ -3,13 +3,21 @@ title: Ley para Regular la Apertura, Instalación y Funcionamiento de las Casas 
 slug: tamaulipas_ley_para_regular_la_apertura_instalacion_y_funcionamiento_de_las_casas_de_empeno_2d144149
 kind: ley
 jurisdiction: Tamaulipas
-last_reform: '2025-01-01'
+last_reform: '2024-12-20'
 articles: 45
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/128%20Ley%20Regular%20Apertura%20Instalacion%20y%20Funcionamiento%20Casas%20de%20Empeno%2020%20DIC%202024-1.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2024-12-20'
+pending_reforms:
+- published: '2026-12-18'
+  gazette: Periódico Oficial del Estado de Tamaulipas
+  decree: 66-1730
+  in_force: '2027-01-01'
+  articles:
+  - '9'
 ---
 
 # Ley para Regular la Apertura, Instalación y Funcionamiento de las Casas de Empeño en el Estado de Tamaulipas
@@ -646,7 +654,7 @@ Dado en la residencia del Poder Ejecutivo, en Victoria, Capital del Estado de Ta
 
 ATENTAMENTE.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- FRANCISCO JAVIER GARCÍA CABEZA DE VACA.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.- CÉSAR AUGUSTO VERÁSTEGUI OSTOS.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. LXIV-63, DEL 15 DE DICIEMBRE DE 2019 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 152, DEL 18 DE DICIEMBRE DE 2019.
 

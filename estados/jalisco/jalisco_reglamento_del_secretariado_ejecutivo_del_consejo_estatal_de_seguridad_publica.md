@@ -3,7 +3,7 @@ title: Reglamento del Secretariado Ejecutivo del Consejo Estatal de Seguridad P�
 slug: jalisco_reglamento_del_secretariado_ejecutivo_del_consejo_estatal_de_seguridad_publica
 kind: reglamento
 jurisdiction: Jalisco
-last_reform: '2016-04-18'
+last_reform: '2016-04-16'
 articles: 45
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20del%20Secretariado%20Ejecutivo%20del%20Consejo%20Estatal%20de%20Seguridad.doc
 publisher: H. Congreso del Estado de Jalisco
@@ -1053,7 +1053,7 @@ Secretario General de Gobierno
 
 (RÚBRICA)
 
-ARTÍCULOS TRANSITORIOS DEL ACUERDO DIGELAG ACU 004/2013
+**ARTÍCULOS TRANSITORIOS DEL ACUERDO DIGELAG ACU 004/2013**
 
 PRIMERO. El presente acuerdo iniciará su vigencia el día siguiente al de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

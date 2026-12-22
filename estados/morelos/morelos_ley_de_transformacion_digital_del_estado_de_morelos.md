@@ -3,13 +3,15 @@ title: Ley de Transformación Digital del Estado de Morelos
 slug: morelos_ley_de_transformacion_digital_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2025-10-07'
+last_reform: '2019-07-17'
 articles: 197
 source: https://marcojuridico.morelos.gob.mx/documentos/2862/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2025-10-07'
 ---
 
 # Ley de Transformación Digital del Estado de Morelos

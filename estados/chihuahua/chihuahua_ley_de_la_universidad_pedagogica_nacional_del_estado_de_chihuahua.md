@@ -3,7 +3,7 @@ title: Ley de la Universidad Pedagógica Nacional del Estado de Chihuahua
 slug: chihuahua_ley_de_la_universidad_pedagogica_nacional_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2016-10-03'
+last_reform: '2025-10-29'
 articles: 50
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/689.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -530,7 +530,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO DÉCIMO QUINTO.- Se reforman los artículos 1; 6, fracción I; 45; 46 y 50, primer párrafo de la Ley de la Universidad Pedagógica Nacional del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -612,4 +612,4 @@ TÍTULO SEXTO DE LA EXTINCIÓN O LIQUIDACIÓN DE LA UNIVERSIDAD CAPÍTULO ÚNICO
 
 TRANSITORIOS | DEL PRIMERO AL DECIMOCUARTO
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO**

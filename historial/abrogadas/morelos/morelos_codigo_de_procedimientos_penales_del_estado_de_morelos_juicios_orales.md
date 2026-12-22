@@ -3,13 +3,14 @@ title: Código de Procedimientos Penales del Estado de Morelos (Juicios Orales)
 slug: morelos_codigo_de_procedimientos_penales_del_estado_de_morelos_juicios_orales
 kind: codigo
 jurisdiction: Morelos
-last_reform: '2024-11-05'
+last_reform: '2014-10-08'
 articles: 467
 source: https://marcojuridico.morelos.gob.mx/documentos/1777/download-word
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2024-11-05'
 audit_note: Código Nacional de Procedimientos Penales (DOF 2014-03-05) abrogó las leyes locales de esta materia. Puede seguir rigiendo asuntos anteriores.
 superseded_by: Código Nacional de Procedimientos Penales
 ---
@@ -32,9 +33,9 @@ Se entenderán por derechos fundamentales a los reconocidos en la Constitución 
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Finalidad del proceso.*
 
-El proceso penal tiene por objeto establecer la verdad histórica, garantizar la justicia en la aplicación del derecho y resolver el conflicto surgido como consecuencia del delito, para contribuir a restaurar la armonía social, en un marco de respeto a los derechos fundamentales de las personas.
+*El proceso penal tiene por objeto establecer la verdad histórica, garantizar la justicia en la aplicación del derecho y resolver el conflicto surgido como consecuencia del delito, para contribuir a restaurar la armonía social, en un marco de respeto a los derechos fundamentales de las personas.*
 
-Se entenderá por derechos fundamentales a los reconocidos en las Constituciones Federal y Local, en los tratados internacionales ratificados conforme al artículo 133 Constitucional, por los Estados Unidos Mexicanos y en las leyes que de aquellas emanen.
+*Se entenderá por derechos fundamentales a los reconocidos en las Constituciones Federal y Local, en los tratados internacionales ratificados conforme al artículo 133 Constitucional, por los Estados Unidos Mexicanos y en las leyes que de aquellas emanen.*
 
 ###### Artículo 2.
 
@@ -46,7 +47,7 @@ Nadie podrá ser sentenciado a una sanción de las contempladas en la legislaci�
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero y Artículo Cuarto sustituyendo la palabra condenado por sentenciado del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Juicio previo y debido proceso.*
 
-Nadie podrá ser condenado a una sanción de las contempladas en el Código Penal del Estado, sino a consecuencia de una sentencia firme obtenida luego de un proceso tramitado con arreglo a este Código y con observancia estricta de los derechos fundamentales de las personas.
+*Nadie podrá ser condenado a una sanción de las contempladas en el Código Penal del Estado, sino a consecuencia de una sentencia firme obtenida luego de un proceso tramitado con arreglo a este Código y con observancia estricta de los derechos fundamentales de las personas.*
 
 ###### Artículo 3.
 
@@ -60,7 +61,7 @@ Los principios, derechos y garantías previstos por este Código serán observad
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Principios rectores.*
 
-En el proceso penal se observarán especialmente los principios de oralidad, publicidad, igualdad, inmediación, contradicción, continuidad y concentración, en las formas que este Código determine.
+*En el proceso penal se observarán especialmente los principios de oralidad, publicidad, igualdad, inmediación, contradicción, continuidad y concentración, en las formas que este Código determine.*
 
 ###### Artículo 4.
 
@@ -72,7 +73,7 @@ Las disposiciones legales que coarten o restrinjan de cualquier forma, incluso c
 
 *REFORMA VIGENTE.- Derogado el segundo párrafo por Artículo Tercero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía:*
 
-La analogía y mayoría de razón podrán aplicarse cuando favorezcan un derecho o el ejercicio de una facultad conferida a quienes intervienen, siempre y cuando ello no afecte a la contraparte o provoque desigualdad procesal. (DEROGADO)
+*La analogía y mayoría de razón podrán aplicarse cuando favorezcan un derecho o el ejercicio de una facultad conferida a quienes intervienen, siempre y cuando ello no afecte a la contraparte o provoque desigualdad procesal. (DEROGADO*
 
 ###### Artículo 5.
 
@@ -104,11 +105,11 @@ Cuando el imputado esté privado de su libertad, el encargado de custodiarlo com
 
 *REFORMA VIGENTE.- Reformados los párrafos primero, segundo y cuarto por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Inviolabilidad de la defensa.*
 
-La defensa es un derecho inviolable en toda etapa del procedimiento. Corresponde a los jueces garantizarla sin preferencias ni desigualdades.
+*La defensa es un derecho inviolable en toda etapa del procedimiento. Corresponde a los jueces garantizarla sin preferencias ni desigualdades.*
 
-Toda autoridad que intervenga en los actos iniciales del proceso deberá velar porque el imputado conozca inmediatamente los derechos que, en esa condición, prevén las Constituciones Federal y Local, los tratados internacionales ratificados conforme al artículo 133 Constitucional, por los Estados Unidos Mexicanos y las leyes que de aquellas emanen.
+*Toda autoridad que intervenga en los actos iniciales del proceso deberá velar porque el imputado conozca inmediatamente los derechos que, en esa condición, prevén las Constituciones Federal y Local, los tratados internacionales ratificados conforme al artículo 133 Constitucional, por los Estados Unidos Mexicanos y las leyes que de aquellas emanen.*
 
-Cuando el imputado esté privado de su libertad, el encargado de custodiarlo comunicará al juez o al tribunal, en forma inmediata, las peticiones u observaciones que aquel formule, y le asegurará la comunicación con su defensor. La falta de esta comunicación se sancionará por las leyes respectivas.
+*Cuando el imputado esté privado de su libertad, el encargado de custodiarlo comunicará al juez o al tribunal, en forma inmediata, las peticiones u observaciones que aquel formule, y le asegurará la comunicación con su defensor. La falta de esta comunicación se sancionará por las leyes respectivas.*
 
 ###### Artículo 7.
 
@@ -128,9 +129,9 @@ Se asegurará que los miembros de pueblos o comunidades indígenas a quienes se 
 
 *REFORMA VIGENTE.- Reformados los párrafos primero y quinto por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Defensa técnica.*
 
-Desde el momento de su detención o comparecencia ante la policía, el Ministerio Público o la autoridad judicial y hasta el fin de la ejecución de la sentencia que imponga una sanción penal, el imputado tendrá derecho a ser asistido y defendido por un licenciado en derecho.
+*Desde el momento de su detención o comparecencia ante la policía, el Ministerio Público o la autoridad judicial y hasta el fin de la ejecución de la sentencia que imponga una sanción penal, el imputado tendrá derecho a ser asistido y defendido por un licenciado en derecho.*
 
-Se procurará que los miembros de pueblos o comunidades indígenas a quienes se impute la comisión de un delito cuenten, además, con un defensor que posea conocimiento de su lengua y cultura.
+*Se procurará que los miembros de pueblos o comunidades indígenas a quienes se impute la comisión de un delito cuenten, además, con un defensor que posea conocimiento de su lengua y cultura.*
 
 ###### Artículo 8.
 
@@ -160,9 +161,9 @@ Asimismo, el Ministerio Público, el Juez o Tribunal, la Policía y los demás S
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Protección de la víctima.*
 
-El Ministerio Público estará obligado a velar por la protección de la víctima del delito en todas las etapas del procedimiento penal. Por su parte, el juez o tribunal garantizará conforme a la ley la vigencia de sus derechos durante el procedimiento.
+*El Ministerio Público estará obligado a velar por la protección de la víctima del delito en todas las etapas del procedimiento penal. Por su parte, el juez o tribunal garantizará conforme a la ley la vigencia de sus derechos durante el procedimiento.*
 
-El Ministerio Público deberá promover durante el curso del procedimiento acuerdos reparatorios, medidas cautelares u otros mecanismos que faciliten la reparación del daño causado a la víctima.
+*El Ministerio Público deberá promover durante el curso del procedimiento acuerdos reparatorios, medidas cautelares u otros mecanismos que faciliten la reparación del daño causado a la víctima.*
 
 *REFORMA SIN VIGENCIA.- Reformado el último párrafo por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Asimismo, el ministerio público, el juez o tribunal, la policía y los demás organismos auxiliares deberán otorgarle un trato acorde con su condición de víctima, procurando facilitar al máximo su participación en los trámites en que debiere intervenir.*
 
@@ -222,9 +223,9 @@ Los jueces, el Ministerio Público y los cuerpos policiacos en el Estado deberá
 
 *REFORMA VIGENTE.- Reformados los párrafos primero y tercero por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Igualdad entre las partes.*
 
-Se garantiza a las partes en condiciones de igualdad, el pleno e irrestricto ejercicio de las facultades y derechos previstos en las Constituciones Federal y Local, los Tratados Internacionales ratificados conforme al artículo 133 Constitucional, por los Estados Unidos Mexicanos, así como en este Código.
+*Se garantiza a las partes en condiciones de igualdad, el pleno e irrestricto ejercicio de las facultades y derechos previstos en las Constituciones Federal y Local, los Tratados Internacionales ratificados conforme al artículo 133 Constitucional, por los Estados Unidos Mexicanos, así como en este Código.*
 
-Corresponde a los jueces preservar el principio de igualdad procesal y despejar los obstáculos que impidan su vigencia o la debiliten.
+*Corresponde a los jueces preservar el principio de igualdad procesal y despejar los obstáculos que impidan su vigencia o la debiliten.*
 
 ###### Artículo 17.
 
@@ -242,7 +243,7 @@ No se podrán reabrir los procesos concluidos, salvo en caso de revisión de sen
 
 *REFORMA VIGENTE.- Reformado el primer párrafo por Artículo Primero y por Artículo Cuarto sustituyendo la palabra condenado por sentenciado del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Única persecución.*
 
-La persona condenada, absuelta o cuyo proceso haya sido sobreseído por sentencia ejecutoriada, no podrá ser sometida a un nuevo proceso penal por los mismos hechos.
+*La persona condenada, absuelta o cuyo proceso haya sido sobreseído por sentencia ejecutoriada, no podrá ser sometida a un nuevo proceso penal por los mismos hechos.*
 
 ###### Artículo 18.
 
@@ -306,7 +307,7 @@ Las pruebas serán valoradas por los jueces de manera libre conforme a la sana c
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Valoración de la prueba.*
 
-Las pruebas serán valoradas por los jueces según la sana crítica, observando las reglas de la lógica, los conocimientos científicos y las máximas de la experiencia.
+*Las pruebas serán valoradas por los jueces según la sana crítica, observando las reglas de la lógica, los conocimientos científicos y las máximas de la experiencia.*
 
 ###### Artículo 24.
 
@@ -376,11 +377,11 @@ Los documentos y las grabaciones en un idioma distinto al idioma español deber�
 
 *REFORMA VIGENTE.- Reformados los párrafos primero, segundo y quinto por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Idioma.*
 
-Los actos procesales deberán realizarse en castellano.
+*Los actos procesales deberán realizarse en castellano.*
 
-Cuando una persona no comprenda o no se exprese con facilidad en castellano, se le brindará la ayuda necesaria para que comprenda el contenido y naturaleza del acto.
+*Cuando una persona no comprenda o no se exprese con facilidad en castellano, se le brindará la ayuda necesaria para que comprenda el contenido y naturaleza del acto.*
 
-Si se trata de una persona muda, se le harán oralmente las preguntas y las responderá por escrito; si fuere sordomuda, las preguntas y respuestas serán escritas. Si dichas personas no supieren leer o escribir, se nombrará intérprete a un maestro de sordomudos o, a falta de él, a alguien que sepa comunicarse con el interrogado.
+*Si se trata de una persona muda, se le harán oralmente las preguntas y las responderá por escrito; si fuere sordomuda, las preguntas y respuestas serán escritas. Si dichas personas no supieren leer o escribir, se nombrará intérprete a un maestro de sordomudos o, a falta de él, a alguien que sepa comunicarse con el interrogado.*
 
 ###### Artículo 30.
 
@@ -908,7 +909,7 @@ En caso de medidas cautelares sufridas injustamente, el juez podrá imponer la o
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero y Artículo Cuarto sustituyendo la palabra “condenado” por “sentenciado” y adicionado un segundo párrafo por Artículo Segundo del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Obligación.*
 
-El Estado estará siempre obligado al pago de la indemnización a que haya sido condenado, sin perjuicio a su derecho a subrogarse.
+*El Estado estará siempre obligado al pago de la indemnización a que haya sido condenado, sin perjuicio a su derecho a subrogarse.*
 
 ### TÍTULO IV · ACCIONES
 
@@ -928,9 +929,9 @@ La acción penal privada será ejercida por la victima u ofendido en los casos y
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero y adicionado un tercer párrafo por Artículo Segundo del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Acción penal.*
 
-La acción penal es pública. Corresponde al Estado ejercerla a través del Ministerio Público, sin perjuicio de la participación que este Código concede a la víctima u ofendido.
+*La acción penal es pública. Corresponde al Estado ejercerla a través del Ministerio Público, sin perjuicio de la participación que este Código concede a la víctima u ofendido.*
 
-Su ejercicio no podrá suspenderse, interrumpirse, ni hacerse cesar salvo expresa disposición legal.
+*Su ejercicio no podrá suspenderse, interrumpirse, ni hacerse cesar salvo expresa disposición legal.*
 
 ###### Artículo 84.
 
@@ -982,7 +983,7 @@ IV. Los casos en que el Ministerio Público haya aplicado el criterio de oportun
 
 *REFORMA VIGENTE.- Derogadas las fracciones I y II por artículo Segundo del Decreto No. 993 publicado en el Periódico Oficial “Tierra y Libertad” No. 5142 de fecha 2013/11/20. Vigencia 2013/11/21. Antes decían: II. Difamación;*
 
-III. Adulterio, y
+*III. Adulterio, y*
 
 *REFORMA VIGENTE.- Adicionado por Artículo Segundo del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24.*
 
@@ -1284,7 +1285,7 @@ El Ministerio Público, podrá dar fe o certificar las actuaciones que se encuen
 
 *REFORMA VIGENTE.- Reformado el primer párrafo por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Funciones del Ministerio Público.*
 
-El Ministerio Público ejercerá la acción penal en la forma establecida por la ley y practicará u ordenará todos los actos de investigación necesarios para descubrir la verdad sobre los hechos materia de la denuncia o querella
+*El Ministerio Público ejercerá la acción penal en la forma establecida por la ley y practicará u ordenará todos los actos de investigación necesarios para descubrir la verdad sobre los hechos materia de la denuncia o querella*
 
 ###### Artículo 111.
 
@@ -1302,7 +1303,7 @@ III. Multa de diez a doscientos días de salario mínimo vigente en el Estado.
 
 *REFORMA VIGENTE.- Reformado el primer párrafo por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Poder coercitivo*
 
-Para el cumplimiento de los actos que ordene en el ejercicio de sus funciones y dentro de los límites que fijan las Constituciones Federal y Local, los Tratados Internacionales ratificados conforme al artículo 133 Constitucional, por los Estados Unidos Mexicanos y las leyes que de ellos emanen, el Ministerio Público podrá disponer discrecionalmente de cualquiera de las siguientes medidas:
+*Para el cumplimiento de los actos que ordene en el ejercicio de sus funciones y dentro de los límites que fijan las Constituciones Federal y Local, los Tratados Internacionales ratificados conforme al artículo 133 Constitucional, por los Estados Unidos Mexicanos y las leyes que de ellos emanen, el Ministerio Público podrá disponer discrecionalmente de cualquiera de las siguientes medidas:*
 
 ###### Artículo 112.
 
@@ -1364,13 +1365,13 @@ Así mismo, actuarán como auxiliares del Ministerio Público o de la autoridad 
 
 *REFORMA VIGENTE.- Reformados los párrafos segundo y tercero por artículo Segundo del Decreto No. 993 publicado en el Periódico Oficial “Tierra y Libertad” No. 5142 de fecha 2013/11/20. Vigencia 2013/11/21. Antes decían: Los integrantes de los cuerpos de seguridad pública, distintos a la policía investigadora, recabarán la información necesaria de los hechos delictuosos de que tengan noticia, dando inmediato aviso al Ministerio Público, sin que ello implique la realización de actos de molestia; impedirán que los hechos se lleven a consecuencias ulteriores; detendrán en flagrancia a quien realice un hecho que pueda constituir delito. En este caso o cuando reciban de cualquier persona o autoridad a una persona detenida, deberán ponerla de inmediato a disposición del Ministerio Público y realizaran el registro inmediato de la detención; identificarán y aprehenderán, por mandato judicial o ministerial, a los imputados.*
 
-Cuando los cuerpos de seguridad pública mencionados sean los primeros en conocer de un hecho delictuoso deberán ejercer las facultades previstas en el Artículo 118 fracciones III, V, VI, VII, XI, XII, y XIII de este Código, hasta que el Ministerio Público o la policía ministerial intervengan, debiendo informarles de lo actuado y entregarles los instrumentos, objetos y evidencias materiales que hayan asegurado. De todo lo actuado deberán elaborar un parte informativo.
+*Cuando los cuerpos de seguridad pública mencionados sean los primeros en conocer de un hecho delictuoso deberán ejercer las facultades previstas en el Artículo 118 fracciones III, V, VI, VII, XI, XII, y XIII de este Código, hasta que el Ministerio Público o la policía ministerial intervengan, debiendo informarles de lo actuado y entregarles los instrumentos, objetos y evidencias materiales que hayan asegurado. De todo lo actuado deberán elaborar un parte informativo.*
 
 *REFORMA SIN VIGENCIA.- Reformados los párrafos primero y segundo por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Función de los cuerpos de seguridad pública.*
 
-Los integrantes de los cuerpos de seguridad pública distintos a la policía ministerial recabarán la información necesaria de los hechos delictuosos de que tengan noticia, dando inmediato aviso al Ministerio Público y sin que ello implique la realización de actos de molestia; impedirán que los hechos se lleven a consecuencias ulteriores; detendrán en flagrancia a quien realice un hecho que pueda constituir un delito; identificarán, detendrán o aprehenderán, por mandamiento ministerial o judicial a los imputados.
+*Los integrantes de los cuerpos de seguridad pública distintos a la policía ministerial recabarán la información necesaria de los hechos delictuosos de que tengan noticia, dando inmediato aviso al Ministerio Público y sin que ello implique la realización de actos de molestia; impedirán que los hechos se lleven a consecuencias ulteriores; detendrán en flagrancia a quien realice un hecho que pueda constituir un delito; identificarán, detendrán o aprehenderán, por mandamiento ministerial o judicial a los imputados.*
 
-Cuando los cuerpos de seguridad pública mencionados sean los primeros en conocer de un hecho delictuoso deberán ejercer las facultades previstas en el Artículo 118 fracciones III, IV, V, VII, VIII y IX de este Código, hasta que el Ministerio Público o la policía ministerial intervengan, debiendo informarles de lo actuado y entregarles los instrumentos, objetos y evidencias materiales que hayan asegurado. De todo lo actuado deberán elaborar un parte informativo.
+*Cuando los cuerpos de seguridad pública mencionados sean los primeros en conocer de un hecho delictuoso deberán ejercer las facultades previstas en el Artículo 118 fracciones III, IV, V, VII, VIII y IX de este Código, hasta que el Ministerio Público o la policía ministerial intervengan, debiendo informarles de lo actuado y entregarles los instrumentos, objetos y evidencias materiales que hayan asegurado. De todo lo actuado deberán elaborar un parte informativo.*
 
 Observación General.- Fe de erratas publicada en el Periódico Oficial “Tierra y Libertad” No. 4594 de fecha 2008/02/20.
 
@@ -1472,9 +1473,9 @@ V. Los parientes colaterales, consanguíneos o civiles, hasta el segundo grado.
 
 *REFORMA VIGENTE.- Reformadas las fracciones I, IV y V por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: I. El cónyuge, concubina o concubinario;*
 
-IV. Los dependientes económicos;
+*IV. Los dependientes económicos;*
 
-V. Los parientes colaterales, consanguíneos o civiles, hasta el segundo grado; y,
+*V. Los parientes colaterales, consanguíneos o civiles, hasta el segundo grado; y,*
 
 ###### Artículo 125.
 
@@ -1542,31 +1543,31 @@ XXVI. Los demás que establezca la ley.
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Derechos de la víctima u ofendido.*
 
-Además de los previstos en la Constitución General de la República, los Tratados Internacionales ratificados conforme al artículo 133 Constitucional, por los Estados Unidos Mexicanos y otras leyes secundarias que de aquellas emanen, la víctima u ofendido tendrán los siguientes derechos:
+*Además de los previstos en la Constitución General de la República, los Tratados Internacionales ratificados conforme al artículo 133 Constitucional, por los Estados Unidos Mexicanos y otras leyes secundarias que de aquellas emanen, la víctima u ofendido tendrán los siguientes derechos:*
 
-I. A ser tratados con respeto y dignidad.
+*I. A ser tratados con respeto y dignidad.*
 
-II. Intervenir en el proceso, conforme se establece en este Código;
+*II. Intervenir en el proceso, conforme se establece en este Código;*
 
-III. A que el Ministerio Público le reciba todos los datos o elementos de prueba con los que cuente, o bien, a constituirse en acusador coadyuvante, para lo cual deberá nombrar a un licenciado en derecho, con cedula profesional, para que lo represente; Si carece de los recursos económicos para designarlo, se le designará un asesor jurídico gratuito.
+*III. A que el Ministerio Público le reciba todos los datos o elementos de prueba con los que cuente, o bien, a constituirse en acusador coadyuvante, para lo cual deberá nombrar a un licenciado en derecho, con cedula profesional, para que lo represente; Si carece de los recursos económicos para designarlo, se le designará un asesor jurídico gratuito.*
 
-IV. Ser informado de las resoluciones que finalicen o suspendan el procedimiento, siempre que lo haya solicitado y tenga señalado domicilio conocido;
+*IV. Ser informado de las resoluciones que finalicen o suspendan el procedimiento, siempre que lo haya solicitado y tenga señalado domicilio conocido;*
 
-V. Ser escuchado antes de cada decisión que decrete la extinción o suspensión de la acción penal y el sobreseimiento del proceso, siempre que lo solicite; salvo que la extinción de la acción penal se decrete en el auto de no vinculación del imputado a proceso.
+*V. Ser escuchado antes de cada decisión que decrete la extinción o suspensión de la acción penal y el sobreseimiento del proceso, siempre que lo solicite; salvo que la extinción de la acción penal se decrete en el auto de no vinculación del imputado a proceso.*
 
-VI. Si está presente en el debate de juicio oral, a tomar la palabra después de los alegatos de clausura y antes de concederle la palabra final al imputado;
+*VI. Si está presente en el debate de juicio oral, a tomar la palabra después de los alegatos de clausura y antes de concederle la palabra final al imputado;*
 
-VII. Si por su edad, condición física o psicológica, se le dificulta su comparecencia ante cualquier autoridad del proceso penal, a ser interrogado o a participar en el acto para el cual fue citado en el lugar en donde se encuentre;
+*VII. Si por su edad, condición física o psicológica, se le dificulta su comparecencia ante cualquier autoridad del proceso penal, a ser interrogado o a participar en el acto para el cual fue citado en el lugar en donde se encuentre;*
 
-VIII. A recibir asesoría jurídica, protección especial de su integridad física o psicológica, con inclusión de su familia inmediata, cuando reciba amenazas o corra peligro en razón del papel que cumple en el proceso penal;
+*VIII. A recibir asesoría jurídica, protección especial de su integridad física o psicológica, con inclusión de su familia inmediata, cuando reciba amenazas o corra peligro en razón del papel que cumple en el proceso penal;*
 
-IX. Solicitar la reapertura de la investigación cuando se haya decretado el archivo temporal;
+*IX. Solicitar la reapertura de la investigación cuando se haya decretado el archivo temporal;*
 
-X. Apelar del sobreseimiento; y
+*X. Apelar del sobreseimiento; y*
 
-XI. Los demás que en su favor establezcan las leyes.
+*XI. Los demás que en su favor establezcan las leyes.*
 
-La víctima u ofendido serán informados sobre sus derechos, en su primera intervención en el procedimiento.
+*La víctima u ofendido serán informados sobre sus derechos, en su primera intervención en el procedimiento.*
 
 ###### Artículo 126.
 
@@ -1622,11 +1623,11 @@ Los agentes de policía al detener a una persona o antes de entrevistarla en cal
 
 *REFORMA VIGENTE.- Reformado el primer párrafo y las fracciones I y VII por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Derechos del imputado.*
 
-Además de los previstos en la Constitución General de la República, los Tratados Internacionales ratificados conforme al artículo 133 Constitucional, por los Estados Unidos Mexicanos y otras leyes secundarias que de aquellas emanen, el imputado tendrá los siguientes derechos:
+*Además de los previstos en la Constitución General de la República, los Tratados Internacionales ratificados conforme al artículo 133 Constitucional, por los Estados Unidos Mexicanos y otras leyes secundarias que de aquellas emanen, el imputado tendrá los siguientes derechos:*
 
-I. Conocer desde el comienzo del procedimiento el motivo de su privación de libertad y el servidor público que la ordenó, exhibiéndosele, según corresponda, la orden emitida en su contra;
+*I. Conocer desde el comienzo del procedimiento el motivo de su privación de libertad y el servidor público que la ordenó, exhibiéndosele, según corresponda, la orden emitida en su contra;*
 
-VII. Tomar la decisión de declarar asistido por su defensor, entrevistarse previamente con él, y que su defensor esté presente en el momento de rendir su declaración;
+*VII. Tomar la decisión de declarar asistido por su defensor, entrevistarse previamente con él, y que su defensor esté presente en el momento de rendir su declaración;*
 
 ###### Artículo 129.
 
@@ -1644,7 +1645,7 @@ La identificación de los imputados deberá realizarse por los elementos de la p
 
 *REFORMA VIGENTE.- Reformados los párrafos segundo y cuarto por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Si no los proporciona o se estima necesario, se solicitará constancia a las instancias estatales y federales pertinentes, sin perjuicio de que una oficina técnica practique su identificación física utilizando sus datos personales, impresiones digitales y señas particulares. También podrá recurrirse a la identificación por testigos o a otros medios que se consideren útiles.*
 
-Estas medidas podrán aplicarse aún en contra de la voluntad del imputado.
+*Estas medidas podrán aplicarse aún en contra de la voluntad del imputado.*
 
 ###### Artículo 130.
 
@@ -1694,7 +1695,7 @@ El juez competente autorizará la práctica de la diligencia siempre que se cump
 
 *REFORMA VIGENTE.- Reformado el primer párrafo por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: La persona como objeto de prueba.*
 
-Si fuere necesario para la investigación, podrán efectuarse en la persona del imputado, el afectado por el hecho punible u otras personas, exámenes corporales, pruebas de carácter biológico, extracciones de sangre u otros análogos, siempre que no exista afectación para la salud o dignidad del interesado.
+*Si fuere necesario para la investigación, podrán efectuarse en la persona del imputado, el afectado por el hecho punible u otras personas, exámenes corporales, pruebas de carácter biológico, extracciones de sangre u otros análogos, siempre que no exista afectación para la salud o dignidad del interesado.*
 
 ###### Artículo 135.
 
@@ -1730,9 +1731,9 @@ En todos los casos, la declaración del imputado sólo tendrá validez si es pre
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Oportunidades y autoridad competente.*
 
-El imputado tendrá derecho a no declarar o a declarar cuantas veces quiera, siempre que su declaración sea pertinente y oportuna.
+*El imputado tendrá derecho a no declarar o a declarar cuantas veces quiera, siempre que su declaración sea pertinente y oportuna.*
 
-En todos los casos, la declaración del imputado sólo tendrá validez si es prestada libre, informada y voluntariamente ante el Ministerio Público o un juez y se encuentre asistido por su defensor. En el primer caso, deberán además cumplirse los requisitos que señala el artículo 296, fracciones II, IV y V.
+*En todos los casos, la declaración del imputado sólo tendrá validez si es prestada libre, informada y voluntariamente ante el Ministerio Público o un juez y se encuentre asistido por su defensor. En el primer caso, deberán además cumplirse los requisitos que señala el artículo 296, fracciones II, IV y V.*
 
 Observación General.- Fe de erratas publicada en el Periódico Oficial “Tierra y Libertad” No. 4594 de fecha 2008/02/20.
 
@@ -1780,7 +1781,7 @@ La policía no podrá recibir la declaración al imputado cuando éste se encuen
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Restricciones policiales.*
 
-La policía no podrá recibirle declaración al imputado cuando éste se encuentre detenido. En caso de que éste manifieste su deseo de declarar, deberá comunicar ese hecho al Ministerio Público para que éste le reciba su declaración, con las formalidades previstas por la ley.
+*La policía no podrá recibirle declaración al imputado cuando éste se encuentre detenido. En caso de que éste manifieste su deseo de declarar, deberá comunicar ese hecho al Ministerio Público para que éste le reciba su declaración, con las formalidades previstas por la ley.*
 
 ###### Artículo 142.
 
@@ -1800,7 +1801,7 @@ El imputado tendrá el derecho de elegir un defensor de su preferencia.
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Derecho de elección.*
 
-El imputado tendrá el derecho de elegir un defensor de su preferencia. Si el defensor elegido es persona de confianza y no estuviere autorizado para ejercer la profesión de licenciado en derecho, adicionalmente se le designará un defensor público desde el primer acto que intervenga.
+*El imputado tendrá el derecho de elegir un defensor de su preferencia. Si el defensor elegido es persona de confianza y no estuviere autorizado para ejercer la profesión de licenciado en derecho, adicionalmente se le designará un defensor público desde el primer acto que intervenga.*
 
 ###### Artículo 144.
 
@@ -1812,7 +1813,7 @@ Sólo podrán ser defensores los licenciados en derecho con cédula profesional 
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Habilitación profesional.*
 
-Sólo podrán ser defensores los licenciados en derecho autorizados por las leyes respectivas para ejercer la profesión.
+*Sólo podrán ser defensores los licenciados en derecho autorizados por las leyes respectivas para ejercer la profesión.*
 
 ###### Artículo 145.
 
@@ -1906,7 +1907,7 @@ Antes de las audiencias, el Ministerio Público deberá permitir al defensor el 
 
 *REFORMA VIGENTE.- Reformados los párrafos segundo y tercero por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: En los casos en que existan documentos, objetos o informes que resulten necesarios para la defensa del imputado en poder de un tercero que se niega a entregarlos, el juez en audiencia y en vista de lo que aleguen el tenedor y la defensa, resolverá si debe hacerse la exhibición o rendirse el informe. Si a pesar de haberse ordenado al tenedor exhibir el documento, objeto o informe, éste se negara o retardará la entrega, el juez podrá aplicarle las medidas de apremio que considere convenientes o decretar el cateo.*
 
-Asimismo, el juez de garantía, a petición del defensor podrá ordenar el cateo de lugares a fin de buscar determinados objetos o documentos que puedan favorecer la defensa del imputado. La orden de cateo deberá reunir los requisitos previstos en el artículo 245 de este Código y el mismo se practicará conforme lo disponen los artículos 246, 248 y 249.
+*Asimismo, el juez de garantía, a petición del defensor podrá ordenar el cateo de lugares a fin de buscar determinados objetos o documentos que puedan favorecer la defensa del imputado. La orden de cateo deberá reunir los requisitos previstos en el artículo 245 de este Código y el mismo se practicará conforme lo disponen los artículos 246, 248 y 249.*
 
 ###### Artículo 155.
 
@@ -2154,7 +2155,7 @@ El imputado contra quien se hubiere emitido la orden de aprehensión podrá ocur
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Presentación espontánea.*
 
-El imputado contra quien se hubiere emitido la orden de aprehensión podrá ocurrir ante el juez que correspondiere, para que se le formule la imputación. El juez podrá ordenar, según el caso, que se mantenga en libertad al imputado e incluso eximirlo de la aplicación de medidas cautelares personales.
+*El imputado contra quien se hubiere emitido la orden de aprehensión podrá ocurrir ante el juez que correspondiere, para que se le formule la imputación. El juez podrá ordenar, según el caso, que se mantenga en libertad al imputado e incluso eximirlo de la aplicación de medidas cautelares personales.*
 
 ###### Artículo 167.
 
@@ -2166,7 +2167,7 @@ Se entenderá que obran datos que establecen que se ha cometido un hecho que la 
 
 *REFORMA VIGENTE.- Reformado el epígrafe y el primer párrafo (sic), por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Concepto de cuerpo del delito y probable responsabilidad.*
 
-Se entenderá por cuerpo del delito, la existencia de los elementos objetivos y en su caso, los normativos que integran la figura típica de que se trate.
+*Se entenderá por cuerpo del delito, la existencia de los elementos objetivos y en su caso, los normativos que integran la figura típica de que se trate.*
 
 El segundo párrafo del presente artículo se derogó sin que lo señalara el Artículo Tercero del presente Decreto, sin que a la fecha exista fe de erratas al respecto. Antes decía: Se tendrá por acreditada la probable responsabilidad penal del imputado, cuando el Ministerio Público aporte datos suficientes para sostener como probable su intervención dolosa o culposa en el hecho punible, en alguna de las formas previstas en el Código Penal del Estado y en su caso, hagan probable la existencia de los elementos subjetivos cuando la figura típica de que se trate así lo requiera.
 
@@ -2186,11 +2187,11 @@ Una vez que el aprehendido o presentado por orden judicial sea puesto a disposic
 
 *REFORMA VIGENTE.- Reformados los párrafos primero, segundo y tercero por Artículo Primero y por Artículo Cuarto sustituyendo la palabra “Juez de garantía” por “juez de control” del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Detención por orden judicial.*
 
-Cuando exista denuncia o querella, se encuentre acreditado el cuerpo del delito y la probable responsabilidad del imputado y no se encuentre acreditada, por encima de toda duda razonable, una causa que excluya la incriminación del delito o extinga la pretensión punitiva conforme al Código Penal, el juez, a solicitud del Ministerio Público podrá ordenar la aprehensión del imputado para ser conducido a su presencia sin previa citación a fin de formularle la imputación, cuando de otra manera la comparecencia del imputado pudiera verse demorada o dificultada. No procederá la orden de aprehensión, en este caso, cuando el delito de que se trate no se encuentre sancionado con pena privativa de libertad o tenga señalada pena alternativa a la de prisión
+*Cuando exista denuncia o querella, se encuentre acreditado el cuerpo del delito y la probable responsabilidad del imputado y no se encuentre acreditada, por encima de toda duda razonable, una causa que excluya la incriminación del delito o extinga la pretensión punitiva conforme al Código Penal, el juez, a solicitud del Ministerio Público podrá ordenar la aprehensión del imputado para ser conducido a su presencia sin previa citación a fin de formularle la imputación, cuando de otra manera la comparecencia del imputado pudiera verse demorada o dificultada. No procederá la orden de aprehensión, en este caso, cuando el delito de que se trate no se encuentre sancionado con pena privativa de libertad o tenga señalada pena alternativa a la de prisión*
 
-También se decretará la aprehensión del imputado cuya presencia en una audiencia judicial fuere condición de ésta y que, legalmente citado, no compareciere sin causa justificada, siempre y cuando se reúnan los requisitos previstos en el párrafo anterior, salvo el relativo a la necesidad de la orden de aprehensión por la posibilidad de que la comparecencia del imputado pudiera verse demorada o dificultada, la cual se dará por acreditada. En caso de que se trataré de delito que no se encuentre sancionado con pena privativa de libertad o tenga señalada pena alternativa a la de prisión, procederá la orden de presentación, siempre y cuando no se hubiese decretado todavía la vinculación a proceso del imputado, exista denuncia o querella y el Ministerio Publico acredite el cuerpo del delito y la probable responsabilidad de aquel.
+*También se decretará la aprehensión del imputado cuya presencia en una audiencia judicial fuere condición de ésta y que, legalmente citado, no compareciere sin causa justificada, siempre y cuando se reúnan los requisitos previstos en el párrafo anterior, salvo el relativo a la necesidad de la orden de aprehensión por la posibilidad de que la comparecencia del imputado pudiera verse demorada o dificultada, la cual se dará por acreditada. En caso de que se trataré de delito que no se encuentre sancionado con pena privativa de libertad o tenga señalada pena alternativa a la de prisión, procederá la orden de presentación, siempre y cuando no se hubiese decretado todavía la vinculación a proceso del imputado, exista denuncia o querella y el Ministerio Publico acredite el cuerpo del delito y la probable responsabilidad de aquel.*
 
-Los agentes policiales que ejecuten una orden judicial de aprehensión o presentación pondrán inmediatamente a disposición del juez al detenido en lugar distinto al destinado para el cumplimiento de la prisión preventiva o de sanciones privativas de libertad.
+*Los agentes policiales que ejecuten una orden judicial de aprehensión o presentación pondrán inmediatamente a disposición del juez al detenido en lugar distinto al destinado para el cumplimiento de la prisión preventiva o de sanciones privativas de libertad.*
 
 ###### Artículo 169.
 
@@ -2208,9 +2209,9 @@ En caso de que el juez niegue la orden o que requiera la ampliación de la infor
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Solicitud de orden de aprehensión.*
 
-El Ministerio Público, podrá solicitar el libramiento de una orden de aprehensión del imputado, cuando concurran los requisitos que exige el artículo 16 de la Constitución Política de los Estados Unidos Mexicanos, y exista una presunción razonable, por apreciación de las circunstancias del caso particular, de que el imputado podría no someterse al proceso u obstaculizaría la averiguación de la verdad o su conducta represente un riesgo para la víctima o para la sociedad para lo cual deberá hacer una relación de los hechos que le atribuya, sustentarla en forma precisa y exponer las razones por las que considera que se actualizaron las exigencias legales.
+*El Ministerio Público, podrá solicitar el libramiento de una orden de aprehensión del imputado, cuando concurran los requisitos que exige el artículo 16 de la Constitución Política de los Estados Unidos Mexicanos, y exista una presunción razonable, por apreciación de las circunstancias del caso particular, de que el imputado podría no someterse al proceso u obstaculizaría la averiguación de la verdad o su conducta represente un riesgo para la víctima o para la sociedad para lo cual deberá hacer una relación de los hechos que le atribuya, sustentarla en forma precisa y exponer las razones por las que considera que se actualizaron las exigencias legales.*
 
-Las solicitudes para librar órdenes de aprehensión deberán ser atendidas por los jueces en un plazo no mayor de 12 horas a partir de que les fueron formuladas, para tales efectos se autorizan las audiencias privadas entre juez y Ministerio Público.
+*Las solicitudes para librar órdenes de aprehensión deberán ser atendidas por los jueces en un plazo no mayor de 12 horas a partir de que les fueron formuladas, para tales efectos se autorizan las audiencias privadas entre juez y Ministerio Público.*
 
 ###### Artículo 170.
 
@@ -2240,15 +2241,15 @@ Se podrá detener a una persona sin orden judicial en caso de flagrancia.
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero y adicionado un sexto párrafo por Artículo Segundo del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Detención en caso de flagrancia.*
 
-Cualquier persona podrá detener a quien sorprendiere en delito flagrante, debiendo entregar inmediatamente al detenido a la autoridad más próxima y ésta con la misma prontitud a la del Ministerio Público.
+*Cualquier persona podrá detener a quien sorprendiere en delito flagrante, debiendo entregar inmediatamente al detenido a la autoridad más próxima y ésta con la misma prontitud a la del Ministerio Público.*
 
-Los agentes policiales estarán obligados a detener a quienes sorprendieren en la comisión de un delito. En este caso o cuando reciban de cualquier persona o autoridad a una persona detenida, deberán ponerla de inmediato a disposición del Ministerio Público.
+*Los agentes policiales estarán obligados a detener a quienes sorprendieren en la comisión de un delito. En este caso o cuando reciban de cualquier persona o autoridad a una persona detenida, deberán ponerla de inmediato a disposición del Ministerio Público.*
 
-En todos los casos el Ministerio Público debe examinar inmediatamente después de que la persona es traída a su presencia, las condiciones en las que se realizó la detención. Si ésta no fue conforme a las disposiciones de la ley, dispondrá la libertad inmediata de la persona y en su caso velará por la aplicación de las sanciones disciplinarias o penales que correspondan.
+*En todos los casos el Ministerio Público debe examinar inmediatamente después de que la persona es traída a su presencia, las condiciones en las que se realizó la detención. Si ésta no fue conforme a las disposiciones de la ley, dispondrá la libertad inmediata de la persona y en su caso velará por la aplicación de las sanciones disciplinarias o penales que correspondan.*
 
-Cuando se detenga a una persona por un hecho que pudiera constituir un delito que requiera querella de parte ofendida, será informado inmediatamente quien pueda presentarla, y si ésta no se presenta en un plazo de veinticuatro horas, el detenido será puesto en libertad de inmediato.
+*Cuando se detenga a una persona por un hecho que pudiera constituir un delito que requiera querella de parte ofendida, será informado inmediatamente quien pueda presentarla, y si ésta no se presenta en un plazo de veinticuatro horas, el detenido será puesto en libertad de inmediato.*
 
-El Ministerio Público podrá dejar sin efecto la detención u ordenar que el detenido sea conducido ante el juez dentro del plazo a que se refiere el Artículo 16, párrafo séptimo, de la Constitución Política de los Estados Unidos Mexicanos. Deberá dejar sin efecto la detención cuando no pretenda solicitar prisión preventiva en contra del imputado y éste haya depositado la garantía fijada por el Ministerio Público para asegurar su comparecencia ante el juez, salvo que se le haya concedido la libertad bajo protesta. Para fijar el monto de la garantía, el Ministerio Público deberá observar lo dispuesto por el artículo 183 de este Código.
+*El Ministerio Público podrá dejar sin efecto la detención u ordenar que el detenido sea conducido ante el juez dentro del plazo a que se refiere el Artículo 16, párrafo séptimo, de la Constitución Política de los Estados Unidos Mexicanos. Deberá dejar sin efecto la detención cuando no pretenda solicitar prisión preventiva en contra del imputado y éste haya depositado la garantía fijada por el Ministerio Público para asegurar su comparecencia ante el juez, salvo que se le haya concedido la libertad bajo protesta. Para fijar el monto de la garantía, el Ministerio Público deberá observar lo dispuesto por el artículo 183 de este Código.*
 
 ###### Artículo 172.
 
@@ -2274,13 +2275,13 @@ Para determinar la existencia o falta de inmediatez o prontitud de la actuación
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero y adicionados los párrafos segundo, tercero, cuarto y quinto por Artículo Segundo del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Supuestos de Flagrancia.*
 
-Se entiende que hay delito flagrante cuando:
+*Se entiende que hay delito flagrante cuando:*
 
-I. La persona es sorprendida en el momento de estarlo cometiendo;
+*I. La persona es sorprendida en el momento de estarlo cometiendo;*
 
-II. Inmediatamente después de cometerlo, es perseguido materialmente sin interrupción;
+*II. Inmediatamente después de cometerlo, es perseguido materialmente sin interrupción;*
 
-III. Es señalado como responsable por la víctima, algún testigo presencial de los hechos o quien hubiese participado con él en la comisión del delito; o se encuentre en su poder el objeto, instrumento o producto del delito; o bien, aparezcan huellas o indicios que hagan presumir fundadamente su participación en el delito, siempre que se trate de alguno de los delitos contemplados en el artículo 173 de este ordenamiento, no hayan transcurrido más de cuarenta y ocho horas desde el momento de la comisión del hecho delictivo y éste se hubiese puesto en conocimiento de la policía o del Ministerio Público.
+*III. Es señalado como responsable por la víctima, algún testigo presencial de los hechos o quien hubiese participado con él en la comisión del delito; o se encuentre en su poder el objeto, instrumento o producto del delito; o bien, aparezcan huellas o indicios que hagan presumir fundadamente su participación en el delito, siempre que se trate de alguno de los delitos contemplados en el artículo 173 de este ordenamiento, no hayan transcurrido más de cuarenta y ocho horas desde el momento de la comisión del hecho delictivo y éste se hubiese puesto en conocimiento de la policía o del Ministerio Público.*
 
 ###### Artículo 173.
 
@@ -2300,67 +2301,67 @@ En estos casos el Ministerio Público bajo su responsabilidad podrá ordenar la 
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Supuesto de caso urgente.*
 
-Existe caso urgente cuando:
+*Existe caso urgente cuando:*
 
-I. Exista sospecha fundada de que el imputado ha participado en alguno de los delitos calificados como graves en este Artículo;
+*I. Exista sospecha fundada de que el imputado ha participado en alguno de los delitos calificados como graves en este Artículo;*
 
-II. Exista riesgo fundado de que el imputado pueda sustraerse a la acción de la justicia, y
+*II. Exista riesgo fundado de que el imputado pueda sustraerse a la acción de la justicia, y*
 
-III. Que por razón de la hora, lugar o cualquier otra circunstancia, no pueda el Ministerio Público ocurrir ante autoridad judicial para solicitar la orden de aprehensión.
+*III. Que por razón de la hora, lugar o cualquier otra circunstancia, no pueda el Ministerio Público ocurrir ante autoridad judicial para solicitar la orden de aprehensión.*
 
-Para los efectos de este artículo se califican como graves los delitos que a continuación se señalan, previstos en los siguientes artículos del Código Penal del estado de Morelos:
+*Para los efectos de este artículo se califican como graves los delitos que a continuación se señalan, previstos en los siguientes artículos del Código Penal del estado de Morelos:*
 
-1.- Homicidio simple, previsto en el artículo 106.
+*1.- Homicidio simple, previsto en el artículo 106.*
 
-2.- Homicidio doloso de ascendientes o descendientes por consanguinidad en línea recta, previsto por el artículo 107.
+*2.- Homicidio doloso de ascendientes o descendientes por consanguinidad en línea recta, previsto por el artículo 107.*
 
-3.- Homicidio calificado previsto en el artículo 108.
+*3.- Homicidio calificado previsto en el artículo 108.*
 
-4.- Homicidio doloso cometido durante la comisión de secuestro, robo o violación, previsto en el artículo 109.
+*4.- Homicidio doloso cometido durante la comisión de secuestro, robo o violación, previsto en el artículo 109.*
 
-5.- Lesiones dolosas previstas en la fracción IX del artículo 121.
+*5.- Lesiones dolosas previstas en la fracción IX del artículo 121.*
 
-6.- Secuestro previsto en el artículo 140.
+*6.- Secuestro previsto en el artículo 140.*
 
-7.- Extorsión prevista en el artículo 146.
+*7.- Extorsión prevista en el artículo 146.*
 
-8.- Violación previsto en los artículos 152, 153, 154, 155 y 156.
+*8.- Violación previsto en los artículos 152, 153, 154, 155 y 156.*
 
-9.- Inseminación artificial sin consentimiento, previsto en el artículo 157.
+*9.- Inseminación artificial sin consentimiento, previsto en el artículo 157.*
 
-10.- Hostigamiento sexual, previsto en el cuarto párrafo del artículo 158.
+*10.- Hostigamiento sexual, previsto en el cuarto párrafo del artículo 158.*
 
-11.- Abuso sexual en persona menor de edad, cuando se empleare violencia física, previsto en el primer párrafo del artículo 162.
+*11.- Abuso sexual en persona menor de edad, cuando se empleare violencia física, previsto en el primer párrafo del artículo 162.*
 
-12.- Robo previsto en la fracción IV del artículo 174.
+*12.- Robo previsto en la fracción IV del artículo 174.*
 
-13.- Robo calificado previsto en el artículo 176.
+*13.- Robo calificado previsto en el artículo 176.*
 
-14.- Robo de vehículo automotor o alguna de las conductas previstas en el artículo 176 bis.
+*14.- Robo de vehículo automotor o alguna de las conductas previstas en el artículo 176 bis.*
 
-15.- Robo previsto en el artículo 177.
+*15.- Robo previsto en el artículo 177.*
 
-16.- Abigeato, previsto en los artículos 179, 180 y 181.
+*16.- Abigeato, previsto en los artículos 179, 180 y 181.*
 
-17.- Despojo previsto en el artículo 185.
+*17.- Despojo previsto en el artículo 185.*
 
-18.- Delitos cometidos por fraccionadores previsto en el artículo 192.
+*18.- Delitos cometidos por fraccionadores previsto en el artículo 192.*
 
-19.- Operaciones con recursos de procedencia ilícita, previsto en el párrafo tercero del artículo 198.
+*19.- Operaciones con recursos de procedencia ilícita, previsto en el párrafo tercero del artículo 198.*
 
-20.- Corrupción de menores e incapaces previsto en los párrafos segundo y tercero del artículo 213 quater.
+*20.- Corrupción de menores e incapaces previsto en los párrafos segundo y tercero del artículo 213 quater.*
 
-21.- Asociación delictuosa prevista en los párrafos segundo y tercero del artículo 244.
+*21.- Asociación delictuosa prevista en los párrafos segundo y tercero del artículo 244.*
 
-22.- Rebelión cuando se realice en las circunstancias previstas en el artículo 259.
+*22.- Rebelión cuando se realice en las circunstancias previstas en el artículo 259.*
 
-23.- Terrorismo previsto en el artículo 263.
+*23.- Terrorismo previsto en el artículo 263.*
 
-24.- Todos los delitos dolosos cometidos por servidores públicos con motivo del ejercicio de su función.
+*24.- Todos los delitos dolosos cometidos por servidores públicos con motivo del ejercicio de su función.*
 
-25\. Delincuencia organizada prevista en los artículos 2 y 3 de la Ley Estatal contra la Delincuencia Organizada.
+*25\. Delincuencia organizada prevista en los artículos 2 y 3 de la Ley Estatal contra la Delincuencia Organizada.*
 
-Así mismo, los delitos graves en grado de tentativa serán considerados como graves; salvo aquellos que no admitan tentativa.
+*Así mismo, los delitos graves en grado de tentativa serán considerados como graves; salvo aquellos que no admitan tentativa.*
 
 ###### Artículo 174.
 
@@ -2460,7 +2461,7 @@ En los casos previstos en el presente artículo el juez ordenará la prisión pr
 
 *REFORMA VIGENTE.- Reformadas las fracciones XX y XXI y adicionada la XXII, todas del apartado B) por artículo SEGUNDO del Decreto No. 1640, publicado en el Periódico Oficial “Tierra y Libertad” No. 5224 de fecha 2014/10/08. Vigencia 2014/10/09. Antes decían: XX. Terrorismo previsto en el artículo 263, y*
 
-XXI. Asalto, previsto en el artículo 148.
+*XXI. Asalto, previsto en el artículo 148.*
 
 *REFORMA VIGENTE.- Reformada la fracción XIX por artículo Segundo del Decreto No. 993 publicado en el Periódico Oficial “Tierra y Libertad” No. 5142 de fecha 2013/11/20. Vigencia 2013/11/21. Antes decían: XIX. Rebelión cuando se realice en las circunstancias previstas en el artículo 259, y*
 
@@ -2468,41 +2469,41 @@ XXI. Asalto, previsto en el artículo 148.
 
 *REFORMA VIGENTE.- - Adicionada la fracción II recorriéndose en su orden las actuales de la II a la XIX para pasar a ser de la III a la XX, por artículo Segundo del Decreto No. 1250, publicado en el Periódico Oficial No. 4916 de 2011/09/01. Vigencia 2011/09/02. Antes decía: I. Homicidio simple doloso, previsto en el artículo 106;*
 
-II. Homicidio doloso de ascendientes o descendientes por consanguinidad en línea recta, previsto por el artículo 107;
+*II. Homicidio doloso de ascendientes o descendientes por consanguinidad en línea recta, previsto por el artículo 107;*
 
-III. Homicidio calificado previsto en el artículo 108;
+*III. Homicidio calificado previsto en el artículo 108;*
 
-IV. Homicidio doloso cometido durante la comisión de secuestro, robo o violación, previsto en el artículo 109;
+*IV. Homicidio doloso cometido durante la comisión de secuestro, robo o violación, previsto en el artículo 109;*
 
-V. Lesiones dolosas previstas en la fracción IX del artículo 121;
+*V. Lesiones dolosas previstas en la fracción IX del artículo 121;*
 
-VI. Secuestro previstos en los artículos 140 y 142;
+*VI. Secuestro previstos en los artículos 140 y 142;*
 
-VII. Extorsión prevista en el artículo 146;
+*VII. Extorsión prevista en el artículo 146;*
 
-VIII. Trata de personas a que se refiere el artículo 148 bis y 148 ter:
+*VIII. Trata de personas a que se refiere el artículo 148 bis y 148 ter:*
 
-IX. Violación previsto en los artículos 152, 153, 154, 155 y 156;
+*IX. Violación previsto en los artículos 152, 153, 154, 155 y 156;*
 
-X. Inseminación artificial sin consentimiento, previsto en el artículo 157;
+*X. Inseminación artificial sin consentimiento, previsto en el artículo 157;*
 
-XI. Hostigamiento sexual, previsto en el cuarto párrafo del artículo 158;
+*XI. Hostigamiento sexual, previsto en el cuarto párrafo del artículo 158;*
 
-XII. Abuso sexual en persona menor de edad, cuando se empleare violencia física, previsto en el primer párrafo del artículo 162;
+*XII. Abuso sexual en persona menor de edad, cuando se empleare violencia física, previsto en el primer párrafo del artículo 162;*
 
-XIII. Robo calificado previsto en el artículo 176 fracciones I y V;
+*XIII. Robo calificado previsto en el artículo 176 fracciones I y V;*
 
-XIV. Robo de vehículo automotor cuando se cometa en los términos de la fracción XI del artículo 176 bis;
+*XIV. Robo de vehículo automotor cuando se cometa en los términos de la fracción XI del artículo 176 bis;*
 
-XV. Abigeato, previsto en el artículo 181 fracción V;
+*XV. Abigeato, previsto en el artículo 181 fracción V;*
 
-XVI. Despojo previsto en el artículo 185 segundo párrafo;
+*XVI. Despojo previsto en el artículo 185 segundo párrafo;*
 
-XVII. Corrupción de menores e incapaces previsto en los párrafos segundo y tercero del artículo 213 quater;
+*XVII. Corrupción de menores e incapaces previsto en los párrafos segundo y tercero del artículo 213 quater;*
 
-XVIII. Rebelión cuando se realice en las circunstancias previstas en el artículo 259, y
+*XVIII. Rebelión cuando se realice en las circunstancias previstas en el artículo 259, y*
 
-XIX. Terrorismo previsto en el artículo 263.
+*XIX. Terrorismo previsto en el artículo 263.*
 
 *REFORMA SIN VIGENCIA.- Adicionado por Artículo Segundo del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24.*
 
@@ -2536,7 +2537,7 @@ Cuando el imputado ha sido aprehendido después de habérsele formulado la imput
 
 *REFORMA VIGENTE.- Reformado el primer párrafo por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Audiencia de Control de Detención.*
 
-Inmediatamente de que el imputado detenido en flagrancia o caso urgente sea puesto a disposición del juez de garantía, éste deberá convocar a una audiencia en la que le informara de sus derechos constitucionales y legales si no se le hubiese informado de los mismos con anterioridad y procederá a calificar la detención, ratificándola en caso de encontrarse ajustada a la ley o decretando la libertad con las reservas de ley. Si se ordena la libertad del imputado y el Ministerio Público desea formularle imputación, ésta deberá llevarse a cabo en audiencia diversa.
+*Inmediatamente de que el imputado detenido en flagrancia o caso urgente sea puesto a disposición del juez de garantía, éste deberá convocar a una audiencia en la que le informara de sus derechos constitucionales y legales si no se le hubiese informado de los mismos con anterioridad y procederá a calificar la detención, ratificándola en caso de encontrarse ajustada a la ley o decretando la libertad con las reservas de ley. Si se ordena la libertad del imputado y el Ministerio Público desea formularle imputación, ésta deberá llevarse a cabo en audiencia diversa.*
 
 #### Capítulo Tercero · Otras medidas cautelares personales
 
@@ -2594,11 +2595,11 @@ c) Cuando el imputado esté siendo procesado o haya sido sentenciado previamente
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero y Artículo Cuarto sustituyendo la palabra “condenado” por “sentenciado” del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Procedencia.*
 
-El juez podrá aplicar las medidas cautelares cuando concurran las circunstancias siguientes:
+*El juez podrá aplicar las medidas cautelares cuando concurran las circunstancias siguientes:*
 
-I. El imputado ha rendido su declaración preparatoria o ha manifestado su deseo de no declarar;
+*I. El imputado ha rendido su declaración preparatoria o ha manifestado su deseo de no declarar;*
 
-II. Que exista una presunción razonable, por apreciación de las circunstancias del caso particular, de que el imputado represente un riesgo para la sociedad, la víctima o el ofendido.
+*II. Que exista una presunción razonable, por apreciación de las circunstancias del caso particular, de que el imputado represente un riesgo para la sociedad, la víctima o el ofendido.*
 
 ###### Artículo 178.
 
@@ -2612,9 +2613,9 @@ En ningún caso el juez está autorizado a aplicar estas medidas desnaturalizand
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Imposición.*
 
-A solicitud del Ministerio Público, el juez podrá imponer una sola de las medidas cautelares personales previstas en este Código o combinar varias de ellas, según resulte adecuado al caso, y dictar las órdenes necesarias para garantizar su cumplimiento. La prisión preventiva, no podrá combinarse con otras medidas cautelares.
+*A solicitud del Ministerio Público, el juez podrá imponer una sola de las medidas cautelares personales previstas en este Código o combinar varias de ellas, según resulte adecuado al caso, y dictar las órdenes necesarias para garantizar su cumplimiento. La prisión preventiva, no podrá combinarse con otras medidas cautelares.*
 
-En ningún caso el juez está autorizado a aplicar estas medidas desnaturalizando su finalidad, ni a imponer otras más graves que las solicitadas o cuyo cumplimiento resulte imposible.
+*En ningún caso el juez está autorizado a aplicar estas medidas desnaturalizando su finalidad, ni a imponer otras más graves que las solicitadas o cuyo cumplimiento resulte imposible.*
 
 ###### Artículo 179.
 
@@ -2632,27 +2633,27 @@ III. El comportamiento del imputado durante el proceso o en otro anterior, en la
 
 *REFORMA VIGENTE.- Reformado el epígrafe y contenido por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Riesgo para la sociedad.*
 
-Se entiende que existe riesgo para la sociedad cuando haya presunción razonable de que el imputado se sustraiga a la acción de la justicia u obstaculice la investigación o el proceso.
+*Se entiende que existe riesgo para la sociedad cuando haya presunción razonable de que el imputado se sustraiga a la acción de la justicia u obstaculice la investigación o el proceso.*
 
-A) Para decidir acerca del peligro de sustracción a la acción de la justicia, el juez tomará en cuenta, entre otras, las siguientes circunstancias:
+*A) Para decidir acerca del peligro de sustracción a la acción de la justicia, el juez tomará en cuenta, entre otras, las siguientes circunstancias:*
 
-I. Arraigo en el Estado, determinado por el domicilio, residencia habitual, asiento de la familia, de sus negocios o trabajo y las facilidades para abandonar el Estado o el país o permanecer oculto. La falsedad o falta de información sobre el domicilio del imputado constituye presunción de sustracción a la acción de la justicia;
+*I. Arraigo en el Estado, determinado por el domicilio, residencia habitual, asiento de la familia, de sus negocios o trabajo y las facilidades para abandonar el Estado o el país o permanecer oculto. La falsedad o falta de información sobre el domicilio del imputado constituye presunción de sustracción a la acción de la justicia;*
 
-II. La importancia del daño que debe ser resarcido y la actitud que voluntariamente adopte el imputado ante éste;
+*II. La importancia del daño que debe ser resarcido y la actitud que voluntariamente adopte el imputado ante éste;*
 
-III. El comportamiento del imputado durante el proceso o en otro anterior, en la medida que indique su voluntad de someterse o no a la persecución penal;
+*III. El comportamiento del imputado durante el proceso o en otro anterior, en la medida que indique su voluntad de someterse o no a la persecución penal;*
 
-IV. La posible pena o medida de seguridad a imponer;
+*IV. La posible pena o medida de seguridad a imponer;*
 
-V. La existencia de procesos pendientes, condenas anteriores cuyo cumplimiento se encuentre pendiente, el hecho de encontrarse sujeto a alguna medida cautelar personal, gozando de la condena condicional, libertad preparatoria, semilibertad, medidas substitutivas de prisión o que el imputado cuente con antecedentes penales; y,
+*V. La existencia de procesos pendientes, condenas anteriores cuyo cumplimiento se encuentre pendiente, el hecho de encontrarse sujeto a alguna medida cautelar personal, gozando de la condena condicional, libertad preparatoria, semilibertad, medidas substitutivas de prisión o que el imputado cuente con antecedentes penales; y,*
 
-VI. El hecho de haber actuado con tres o más personas.
+*VI. El hecho de haber actuado con tres o más personas.*
 
-B) Para decidir acerca del peligro de obstaculización de la investigación o proceso se tendrá en cuenta, entre otras circunstancias, que existen elementos suficientes para estimar como probable que el imputado:
+*B) Para decidir acerca del peligro de obstaculización de la investigación o proceso se tendrá en cuenta, entre otras circunstancias, que existen elementos suficientes para estimar como probable que el imputado:*
 
-I. Destruya, modifique, oculte o falsifique elementos de prueba; o
+*I. Destruya, modifique, oculte o falsifique elementos de prueba; o*
 
-II. Influya para que coimputados, testigos o peritos informen falsamente o se comporten de manera evasiva, o induzca a otros a realizar tales comportamientos.
+*II. Influya para que coimputados, testigos o peritos informen falsamente o se comporten de manera evasiva, o induzca a otros a realizar tales comportamientos.*
 
 ###### Artículo 179 Bis.
 
@@ -2842,7 +2843,7 @@ El Juez de Control resolverá sobre la solicitud de embargo en audiencia privada
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Resolución.*
 
-El Juez de Garantía resolverá sobre la solicitud de embargo en audiencia privada con el Ministerio Público y la víctima u ofendido, en caso de que éstos hayan formulado la solicitud de embargo. El Juez decretará el embargo, siempre y cuando de los antecedentes expuestos por el Ministerio Público y la víctima u ofendido, se desprenda el posible daño o perjuicio y la probabilidad de que la persona en contra de la cual se pide el embargo precautorio sea responsable de reparar dicho daño.
+*El Juez de Garantía resolverá sobre la solicitud de embargo en audiencia privada con el Ministerio Público y la víctima u ofendido, en caso de que éstos hayan formulado la solicitud de embargo. El Juez decretará el embargo, siempre y cuando de los antecedentes expuestos por el Ministerio Público y la víctima u ofendido, se desprenda el posible daño o perjuicio y la probabilidad de que la persona en contra de la cual se pide el embargo precautorio sea responsable de reparar dicho daño.*
 
 ###### Artículo 195.
 
@@ -2938,7 +2939,7 @@ Si el delito afecta intereses difusos o colectivos, el Ministerio Público asumi
 
 *REFORMA VIGENTE.- Reformado el segundo párrafo por articulo Segundo del Decreto No. 1250. Publicado en el Periódico Oficial No. 4916 de 2011/09/01. Vigencia 2011/09/02. Antes decía:*
 
-Se exceptúan de esta disposición los homicidios culposos en los supuestos a que se refiere el artículo 128, el delito de aborto previsto en la fracción II del artículo 115, el de privación ilegal de la libertad previsto en el artículo 138, el de secuestro previsto en el artículo 141 párrafo primero, los delitos contra la libertad y el normal desarrollo psicosexual, el delito de robo cuando concurran las circunstancias a que se refieren las fracciones I, II, III, IV, V, VI, XI del inciso a y el inciso b del artículo 176, los previstos en el artículo 176bis, el equiparable al abigeato previsto en el artículo 180, el abigeato y su equiparable cuando concurran las circunstancias previstas en el artículo 181, el despojo cuando concurran las circunstancias previstas en el artículo 185, los fraudes previstos en el artículo 189, fracciones I y V, cuando se simule un acto judicial, el delito cometido por fraccionadores previsto en el artículo 192, el daño cuando se cometa por medio de inundación, incendio o explosivos en términos del artículo 194, el de operaciones con recursos de procedencia ilícita, previsto en el artículo 198, el de tráfico de menores previsto en el artículo 204, párrafo segundo, el de corrupción de menores previsto en el artículo 212, el de peligro de devastación, previsto en el artículo 243, todos ellos del Código Penal vigente en el Estado, así como los delitos cometidos por servidores públicos en el ejercicio de sus funciones o con motivo de ellas y los realizados por sujetos que pertenezcan a alguna asociación delictuosa de conformidad con el Código Penal.
+*Se exceptúan de esta disposición los homicidios culposos en los supuestos a que se refiere el artículo 128, el delito de aborto previsto en la fracción II del artículo 115, el de privación ilegal de la libertad previsto en el artículo 138, el de secuestro previsto en el artículo 141 párrafo primero, los delitos contra la libertad y el normal desarrollo psicosexual, el delito de robo cuando concurran las circunstancias a que se refieren las fracciones I, II, III, IV, V, VI, XI del inciso a y el inciso b del artículo 176, los previstos en el artículo 176bis, el equiparable al abigeato previsto en el artículo 180, el abigeato y su equiparable cuando concurran las circunstancias previstas en el artículo 181, el despojo cuando concurran las circunstancias previstas en el artículo 185, los fraudes previstos en el artículo 189, fracciones I y V, cuando se simule un acto judicial, el delito cometido por fraccionadores previsto en el artículo 192, el daño cuando se cometa por medio de inundación, incendio o explosivos en términos del artículo 194, el de operaciones con recursos de procedencia ilícita, previsto en el artículo 198, el de tráfico de menores previsto en el artículo 204, párrafo segundo, el de corrupción de menores previsto en el artículo 212, el de peligro de devastación, previsto en el artículo 243, todos ellos del Código Penal vigente en el Estado, así como los delitos cometidos por servidores públicos en el ejercicio de sus funciones o con motivo de ellas y los realizados por sujetos que pertenezcan a alguna asociación delictuosa de conformidad con el Código Penal.*
 
 *REFORMA VIGENTE.- Reformado el tercer párrafo por Artículo Primero y adicionado un cuarto párrafo por Artículo Segundo del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Tampoco procederán los acuerdos reparatorios en los casos en que el imputado haya celebrado anteriormente otros acuerdos por hechos de la misma naturaleza o si existiere un interés público prevaleciente en la continuación de la persecución penal. Se entenderá especialmente que concurre este interés si el imputado hubiere incurrido reiteradamente en hechos como los que se investigan en el caso particular.*
 
@@ -3078,9 +3079,9 @@ El juez preguntará al imputado si se obliga a cumplir con las condiciones impue
 
 *REFORMA VIGENTE.- Reformadas las fracciones II, IV y XII por Artículo Primero; por Artículo Cuarto se sustituye la palabra “juez de garantía” por “juez de control” y se adicionan las fracciones XIV, XV, XVI, XVII y XVIII por Artículo Segundo del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: II. Frecuentar o dejar de frecuentar determinados lugares o personas;*
 
-IV. Participar en programas especiales para la prevención y tratamiento de adicciones;
+*IV. Participar en programas especiales para la prevención y tratamiento de adicciones;*
 
-XII. Abstenerse de viajar al extranjero; y
+*XII. Abstenerse de viajar al extranjero; y*
 
 ###### Artículo 214.
 
@@ -3102,7 +3103,7 @@ Si la víctima ha recibido pagos durante la suspensión condicional del proceso 
 
 *REFORMA VIGENTE.- Reformados los párrafos primero y segundo por Artículo Primero y por Artículo Cuarto sustituyendo la palabra “condenado” por “sentenciado” del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Revocatoria de la suspensión.*
 
-Si el imputado se aparta, considerablemente y en forma injustificada de las condiciones impuestas, no cumple con el plan de reparación, o posteriormente es condenado en forma ejecutoriada por delito doloso o culposo cuando el proceso suspendido condicionalmente se refiera a delito de esta naturaleza, el juez, previa petición del agente del Ministerio Público, convocará a las partes a una audiencia en la que se debatirá sobre la revocatoria y resolverá de inmediato, fundada y motivadamente, acerca de la reanudación de la persecución penal. En lugar de la revocatoria, el juez podrá ampliar el plazo de la suspensión condicional hasta por dos años más. Esta extensión del término puede imponerse sólo por una vez.
+*Si el imputado se aparta, considerablemente y en forma injustificada de las condiciones impuestas, no cumple con el plan de reparación, o posteriormente es condenado en forma ejecutoriada por delito doloso o culposo cuando el proceso suspendido condicionalmente se refiera a delito de esta naturaleza, el juez, previa petición del agente del Ministerio Público, convocará a las partes a una audiencia en la que se debatirá sobre la revocatoria y resolverá de inmediato, fundada y motivadamente, acerca de la reanudación de la persecución penal. En lugar de la revocatoria, el juez podrá ampliar el plazo de la suspensión condicional hasta por dos años más. Esta extensión del término puede imponerse sólo por una vez.*
 
 ###### Artículo 216.
 
@@ -3156,7 +3157,7 @@ Estará a cargo del Ministerio Público, quien actuará con el auxilio de la pol
 
 *REFORMA VIGENTE.- Reformado el primer párrafo por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Finalidad.*
 
-La etapa de investigación tiene por objeto el esclarecimiento de los hechos materia de la denuncia o querella y determinar si hay fundamento para abrir un juicio penal contra una o varias personas, mediante la obtención de la información y la recolección de los elementos que permitan fundar, en su caso, la acusación y garantizar el derecho a la defensa del imputado.
+*La etapa de investigación tiene por objeto el esclarecimiento de los hechos materia de la denuncia o querella y determinar si hay fundamento para abrir un juicio penal contra una o varias personas, mediante la obtención de la información y la recolección de los elementos que permitan fundar, en su caso, la acusación y garantizar el derecho a la defensa del imputado.*
 
 ###### Artículo 219.
 
@@ -3194,7 +3195,7 @@ Sí podrán ser invocadas como elementos para motivar cualquier resolución prev
 
 *REFORMA VIGENTE.- Reformado el primer párrafo por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Valor de las actuaciones.*
 
-Las actuaciones practicadas durante la investigación carecen de valor probatorio para el dictado de la sentencia, salvo aquellas realizadas de conformidad con las reglas previstas en este Código para el anticipo de prueba, o bien aquellas que este Código autoriza a incorporar por lectura o reproducción durante el debate de juicio oral.
+*Las actuaciones practicadas durante la investigación carecen de valor probatorio para el dictado de la sentencia, salvo aquellas realizadas de conformidad con las reglas previstas en este Código para el anticipo de prueba, o bien aquellas que este Código autoriza a incorporar por lectura o reproducción durante el debate de juicio oral.*
 
 ###### Artículo 223.
 
@@ -3234,7 +3235,7 @@ El juez podrá dejar sin efecto la decisión del Ministerio Público y ordenarle
 
 *REFORMA VIGENTE.- Reformado el primer párrafo por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Control judicial.*
 
-Las decisiones del Ministerio Público sobre el archivo temporal, abstenerse de investigar y no ejercicio de la acción penal, podrán ser impugnadas en queja por la víctima u ofendido ante el juez de garantía. En este caso, el juez convocará a una audiencia para decidir en definitiva, citando al efecto a la víctima u ofendido, al Ministerio Público y, en caso de que la resolución impugnada sea la de no ejercicio de la acción penal, al imputado y a su defensor. En caso de incomparecencia a la audiencia por parte de la víctima, el ofendido o sus representantes legales, a pesar de haber sido debidamente citados, el juez de garantía declarará sin materia la impugnación y confirmará la decisión de archivo temporal, abstenerse de investigar o no ejercicio de la acción penal.
+*Las decisiones del Ministerio Público sobre el archivo temporal, abstenerse de investigar y no ejercicio de la acción penal, podrán ser impugnadas en queja por la víctima u ofendido ante el juez de garantía. En este caso, el juez convocará a una audiencia para decidir en definitiva, citando al efecto a la víctima u ofendido, al Ministerio Público y, en caso de que la resolución impugnada sea la de no ejercicio de la acción penal, al imputado y a su defensor. En caso de incomparecencia a la audiencia por parte de la víctima, el ofendido o sus representantes legales, a pesar de haber sido debidamente citados, el juez de garantía declarará sin materia la impugnación y confirmará la decisión de archivo temporal, abstenerse de investigar o no ejercicio de la acción penal.*
 
 #### Capítulo Segundo · Formas de inicio de la investigación
 
@@ -3260,7 +3261,7 @@ Cualquier persona deberá comunicar a la policía o al Ministerio Público el co
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Denuncia.*
 
-Cualquier persona deberá comunicar al Ministerio Público el conocimiento que tenga de la comisión de un hecho que revista caracteres de delito.
+*Cualquier persona deberá comunicar al Ministerio Público el conocimiento que tenga de la comisión de un hecho que revista caracteres de delito.*
 
 ###### Artículo 229.
 
@@ -3348,7 +3349,7 @@ Si la resolución de no ejercicio de acción penal resulta de la falta de datos 
 
 *REFORMA VIGENTE.- Reformado el primer párrafo por Artículo Primero y se adicionan los párrafos sexto, séptimo y octavo por Artículo Segundo del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Secreto de las actuaciones de investigación.*
 
-Los registros donde consten actuaciones de investigación realizadas por el Ministerio Público y por la policía serán secretas para los terceros ajenos al procedimiento. El imputado y los demás intervinientes en el procedimiento podrán examinar los registros y los documentos de la investigación y obtener copia de los mismos, salvo los casos exceptuados por la ley.
+*Los registros donde consten actuaciones de investigación realizadas por el Ministerio Público y por la policía serán secretas para los terceros ajenos al procedimiento. El imputado y los demás intervinientes en el procedimiento podrán examinar los registros y los documentos de la investigación y obtener copia de los mismos, salvo los casos exceptuados por la ley.*
 
 ###### Artículo 238.
 
@@ -3568,9 +3569,9 @@ En los casos urgentes, esta medida podrá delegarse por orden del Ministerio Pú
 
 *REFORMA VIGENTE.- Reformados los párrafos primero y segundo por Artículo Primero y adicionados los párrafos cuarto y quinto por Artículo Segundo del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Aseguramiento.*
 
-El Ministerio Público y la policía deberán disponer que sean recogidos y conservados los bienes y objetos relacionados con el delito y aquellos que puedan servir como medios de prueba; para ello, cuando sea necesario, ordenarán su aseguramiento.
+*El Ministerio Público y la policía deberán disponer que sean recogidos y conservados los bienes y objetos relacionados con el delito y aquellos que puedan servir como medios de prueba; para ello, cuando sea necesario, ordenarán su aseguramiento.*
 
-Quien tuviera en su poder objetos o documentos de los señalados, estará obligado a presentarlos y entregarlos cuando fuere requerido para ello. Ante la negativa del poseedor a presentarlos, el juez o el ministerio público podrán aplicar los medios de apremio conducentes, salvo que se trate del imputado.
+*Quien tuviera en su poder objetos o documentos de los señalados, estará obligado a presentarlos y entregarlos cuando fuere requerido para ello. Ante la negativa del poseedor a presentarlos, el juez o el ministerio público podrán aplicar los medios de apremio conducentes, salvo que se trate del imputado.*
 
 ###### Artículo 254.
 
@@ -3736,9 +3737,9 @@ En los casos en que no sea posible que los testigos comparezcan a la audiencia d
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero y adicionado un tercer párrafo por Artículo Segundo del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Anticipo de prueba.*
 
-Al concluir la declaración del testigo ante el Ministerio Público, éste le hará saber la obligación que tiene de comparecer y declarar durante la audiencia del juicio oral, así como de comunicar cualquier cambio de domicilio o de morada hasta esa oportunidad.
+*Al concluir la declaración del testigo ante el Ministerio Público, éste le hará saber la obligación que tiene de comparecer y declarar durante la audiencia del juicio oral, así como de comunicar cualquier cambio de domicilio o de morada hasta esa oportunidad.*
 
-Si, al hacérsele la prevención prevista en el párrafo anterior, el testigo manifestare la imposibilidad de concurrir a la audiencia de debate del juicio oral, por tener que ausentarse a larga distancia, vivir en el extranjero o exista motivo que hiciere temer su muerte, su incapacidad física o mental que le impidiese declarar o algún otro obstáculo semejante, el Ministerio Público o el defensor del imputado podrán solicitar al juez, o en su caso, al tribunal de juicio oral, que se reciba su declaración anticipadamente. La solicitud de desahogo de prueba anticipada podrá plantearse desde que se presenta la denuncia y hasta antes de la celebración de la audiencia de debate de juicio oral.
+*Si, al hacérsele la prevención prevista en el párrafo anterior, el testigo manifestare la imposibilidad de concurrir a la audiencia de debate del juicio oral, por tener que ausentarse a larga distancia, vivir en el extranjero o exista motivo que hiciere temer su muerte, su incapacidad física o mental que le impidiese declarar o algún otro obstáculo semejante, el Ministerio Público o el defensor del imputado podrán solicitar al juez, o en su caso, al tribunal de juicio oral, que se reciba su declaración anticipadamente. La solicitud de desahogo de prueba anticipada podrá plantearse desde que se presenta la denuncia y hasta antes de la celebración de la audiencia de debate de juicio oral.*
 
 ###### Artículo 266.
 
@@ -3848,7 +3849,7 @@ Rendida la declaración del imputado o manifestado su deseo de no declarar, el j
 
 *REFORMA VIGENTE.- Reformado el primer párrafo por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Formulación de la imputación.*
 
-En la audiencia correspondiente, el juez, después de haber verificado que el imputado conoce sus derechos fundamentales dentro del proceso penal o después de habérselos dado a conocer y, en su caso, después de haber ratificado la detención, ofrecerá la palabra al Ministerio Público para que exponga verbalmente el delito que se le imputare, la fecha, lugar y modo de su comisión, el grado de intervención que se le atribuye al imputado en el mismo, así como el nombre de su imputador. El juez a petición del imputado o su defensor, solicitará las aclaraciones o precisiones pertinentes respecto a la imputación formulada por el Ministerio Público.
+*En la audiencia correspondiente, el juez, después de haber verificado que el imputado conoce sus derechos fundamentales dentro del proceso penal o después de habérselos dado a conocer y, en su caso, después de haber ratificado la detención, ofrecerá la palabra al Ministerio Público para que exponga verbalmente el delito que se le imputare, la fecha, lugar y modo de su comisión, el grado de intervención que se le atribuye al imputado en el mismo, así como el nombre de su imputador. El juez a petición del imputado o su defensor, solicitará las aclaraciones o precisiones pertinentes respecto a la imputación formulada por el Ministerio Público.*
 
 Observación General.- Fe de erratas publicada en el Periódico Oficial “Tierra y Libertad” No. 4594 de fecha 2008/02/20.
 
@@ -3894,11 +3895,11 @@ Se entenderá que se ha dictado auto de formal prisión o sujeción a proceso pa
 
 *REFORMA VIGENTE.- Reformadas las fracciones II, III y V por Artículo Primero y se deroga la fracción IV, y se recorre la fracción V, pasando a ser la IV por Artículo Tercero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: II. Que el imputado haya rendido su declaración preparatoria o manifestado su deseo de no declarar.*
 
-III. Que de los antecedentes de la investigación, expuestos por el Ministerio Público, se desprenda la existencia del cuerpo del delito.
+*III. Que de los antecedentes de la investigación, expuestos por el Ministerio Público, se desprenda la existencia del cuerpo del delito.*
 
-V. Que no se encuentre demostrada, por encima de toda duda razonable, una causa de extinción de la acción penal o pretensión punitiva, o una excluyente de incriminación.
+*V. Que no se encuentre demostrada, por encima de toda duda razonable, una causa de extinción de la acción penal o pretensión punitiva, o una excluyente de incriminación.*
 
-IV. Que de los antecedentes de la investigación, expuestos por el Ministerio Público, se desprenda la probable responsabilidad del imputado en el delito de que se trate. (DEROGADA)
+*IV. Que de los antecedentes de la investigación, expuestos por el Ministerio Público, se desprenda la probable responsabilidad del imputado en el delito de que se trate. (DEROGADA*
 
 ###### Artículo 279.
 
@@ -3926,11 +3927,11 @@ La audiencia de vinculación a proceso deberá celebrarse, según sea el caso, d
 
 *REFORMA VIGENTE.- Reformados los párrafos primero, segundo y tercero por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Plazos para resolver sobre la vinculación a proceso.*
 
-Inmediatamente después de que el imputado haya rendido su declaración preparatoria o manifestado su derecho a no declarar, el juez le cuestionará respecto a si desea que se resuelva su situación jurídica en esa audiencia o bien si solicita la ampliación del plazo a que se refiere el artículo 19 de la Constitución Federal.
+*Inmediatamente después de que el imputado haya rendido su declaración preparatoria o manifestado su derecho a no declarar, el juez le cuestionará respecto a si desea que se resuelva su situación jurídica en esa audiencia o bien si solicita la ampliación del plazo a que se refiere el artículo 19 de la Constitución Federal.*
 
-En caso de que el imputado no hubiera solicitado la ampliación del plazo de setenta y dos horas, el Ministerio Público deberá solicitar y motivar en ese momento la vinculación del imputado a proceso, exponiendo en la misma audiencia los antecedentes de la investigación con los que considera se acreditan el cuerpo del delito y la probable responsabilidad del imputado. El juez resolverá lo conducente después de escuchar al imputado. Si se decreta la vinculación a proceso, el Ministerio Público a continuación deberá solicitar las medidas cautelares que considere procedentes y el juez resolverá lo conducente.
+*En caso de que el imputado no hubiera solicitado la ampliación del plazo de setenta y dos horas, el Ministerio Público deberá solicitar y motivar en ese momento la vinculación del imputado a proceso, exponiendo en la misma audiencia los antecedentes de la investigación con los que considera se acreditan el cuerpo del delito y la probable responsabilidad del imputado. El juez resolverá lo conducente después de escuchar al imputado. Si se decreta la vinculación a proceso, el Ministerio Público a continuación deberá solicitar las medidas cautelares que considere procedentes y el juez resolverá lo conducente.*
 
-Si el imputado solicita la prórroga del plazo señalado en el artículo 19 de la Constitución Federal, el Juez deberá señalar fecha para la celebración de la audiencia de vinculación a proceso dentro del plazo solicitado por el imputado, sin que pueda superar de setenta y dos horas. En este caso, el Ministerio Público puede solicitar en el acto se apliquen medidas cautelares al imputado.
+*Si el imputado solicita la prórroga del plazo señalado en el artículo 19 de la Constitución Federal, el Juez deberá señalar fecha para la celebración de la audiencia de vinculación a proceso dentro del plazo solicitado por el imputado, sin que pueda superar de setenta y dos horas. En este caso, el Ministerio Público puede solicitar en el acto se apliquen medidas cautelares al imputado.*
 
 ###### Artículo 281.
 
@@ -4090,7 +4091,7 @@ XI. En su caso, la acción contra la persona colectiva en los términos del art�
 
 *REFORMA VIGENTE.- Reformadas las fracciones IX y X por Artículo Primero y adicionada la fracción XI por Artículo Segundo del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: IX. El daño que en su caso se considere se haya causado a la víctima u ofendido y los medios de prueba que ofrezca para acreditar ese daño y su monto; y*
 
-X. En su caso, la solicitud de que se aplique el procedimiento abreviado.
+*X. En su caso, la solicitud de que se aplique el procedimiento abreviado.*
 
 ###### Artículo 293.
 
@@ -4132,19 +4133,19 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por Artículo Tercero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Declaración del imputado.*
 
-La declaración del imputado rendida ante el Ministerio Público, únicamente será admitida cuando éste acredite al juez de garantía lo siguiente:
+*La declaración del imputado rendida ante el Ministerio Público, únicamente será admitida cuando éste acredite al juez de garantía lo siguiente:*
 
-I. Se haya rendido en presencia de su defensor;
+*I. Se haya rendido en presencia de su defensor;*
 
-II. Haya sido video grabada;
+*II. Haya sido video grabada;*
 
-III. El Ministerio Público haya acreditado que se rindió en forma libre, voluntaria e informada, y que se informó previamente al imputado su derecho a no declarar;
+*III. El Ministerio Público haya acreditado que se rindió en forma libre, voluntaria e informada, y que se informó previamente al imputado su derecho a no declarar;*
 
-IV. El imputado no se encontrase ilícitamente detenido al momento de rendirla; y
+*IV. El imputado no se encontrase ilícitamente detenido al momento de rendirla; y*
 
-V. Se le hicieron saber sus derechos antes de que haya rendido su declaración.
+*V. Se le hicieron saber sus derechos antes de que haya rendido su declaración.*
 
-Estos requisitos no serán necesarios para admitir la declaración del imputado ante el juez de garantía en presencia de su defensor o de testigos
+*Estos requisitos no serán necesarios para admitir la declaración del imputado ante el juez de garantía en presencia de su defensor o de testigos*
 
 #### Capítulo Segundo · Desarrollo de la Etapa Intermedia
 
@@ -4164,7 +4165,7 @@ Presentada la acusación, el juez tendrá un plazo de 24 horas para notificar la
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Citación a la audiencia intermedia.*
 
-Presentada la acusación, el juez tendrá un plazo de 24 horas para notificar la acusación y citar a la audiencia intermedia. Dicha audiencia deberá celebrarse dentro de un plazo no menor a veinte ni superior a treinta días, contados a partir de la notificación. Al imputado se le entregará la copia de la acusación, en la que se dejará constancia de que se encuentran a su disposición los antecedentes acumulados durante la investigación. A la víctima u ofendido también le será notificada la acusación, entregándole copia de la misma.
+*Presentada la acusación, el juez tendrá un plazo de 24 horas para notificar la acusación y citar a la audiencia intermedia. Dicha audiencia deberá celebrarse dentro de un plazo no menor a veinte ni superior a treinta días, contados a partir de la notificación. Al imputado se le entregará la copia de la acusación, en la que se dejará constancia de que se encuentran a su disposición los antecedentes acumulados durante la investigación. A la víctima u ofendido también le será notificada la acusación, entregándole copia de la misma.*
 
 ###### Artículo 299.
 
@@ -4260,7 +4261,7 @@ III. Ofrecer los medios de prueba para su defensa.
 
 *REFORMA VIGENTE.- Reformado el epígrafe y el inciso A) por Artículo Primero y adicionado el inciso C) con sus fracciones I, II y III por Artículo Segundo del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Facultades del imputado y tercero demandado.*
 
-A) El imputado podrá:
+*A) El imputado podrá:*
 
 ###### Artículo 305.
 
@@ -4540,7 +4541,7 @@ Si alguna de las partes en el debate se queja, por vía de revocación, de una d
 
 *REFORMA VIGENTE.- Reformado el primer párrafo por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Dirección del debate de juicio oral.*
 
-El juez que presida el debate de juicio oral, ordenará y autorizará las lecturas pertinentes, hará las advertencias que correspondan, tomará las protestas legales y moderará la discusión; impedirá intervenciones impertinentes o que no conduzcan al esclarecimiento de la verdad o no resulten admisibles, sin coartar por ello el ejercicio de la persecución penal ni la libertad de defensa.
+*El juez que presida el debate de juicio oral, ordenará y autorizará las lecturas pertinentes, hará las advertencias que correspondan, tomará las protestas legales y moderará la discusión; impedirá intervenciones impertinentes o que no conduzcan al esclarecimiento de la verdad o no resulten admisibles, sin coartar por ello el ejercicio de la persecución penal ni la libertad de defensa.*
 
 ###### Artículo 330.
 
@@ -4586,7 +4587,7 @@ Los elementos de prueba no tendrán valor si han sido obtenidos por un medio il�
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Legalidad de la prueba.*
 
-Los elementos de prueba no tendrán valor si han sido obtenidos por un medio ilícito o si no fueron incorporados al proceso conforme a las disposiciones de este Código; tampoco tendrán valor las pruebas que sean consecuencia directa de aquéllas.
+*Los elementos de prueba no tendrán valor si han sido obtenidos por un medio ilícito o si no fueron incorporados al proceso conforme a las disposiciones de este Código; tampoco tendrán valor las pruebas que sean consecuencia directa de aquéllas.*
 
 ###### Artículo 334.
 
@@ -4646,7 +4647,7 @@ Tratándose de testigos que fueren servidores públicos, la dependencia en la qu
 
 *REFORMA VIGENTE.- Reformado el primer párrafo por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Citación de testigos.*
 
-Para el examen de testigos se librará orden de citación, salvo que el Ministerio Público se comprometa a presentar a los testigos propios. En esta última hipótesis, de no cumplir su ofrecimiento de presentar a los testigos, se le tendrá por desinteresado de la prueba. En cualquier caso el testigo podrá presentarse a declarar sin previa cita.
+*Para el examen de testigos se librará orden de citación, salvo que el Ministerio Público se comprometa a presentar a los testigos propios. En esta última hipótesis, de no cumplir su ofrecimiento de presentar a los testigos, se le tendrá por desinteresado de la prueba. En cualquier caso el testigo podrá presentarse a declarar sin previa cita.*
 
 ###### Artículo 340.
 
@@ -4698,13 +4699,13 @@ Estos procedimientos especiales deberán llevarse a cabo sin afectar el derecho 
 
 *REFORMA VIGENTE.- Reformado por Artículo Único del Decreto No. 586 publicado en el Periódico Oficial “Tierra y Libertad” No. 4844 de fecha 2010/10/20. Vigencia: 2010/10/21. Antes decía: Testimonios especiales.*
 
-Cuando deba recibirse testimonio de menores de edad, víctimas de los delitos de violación o secuestro, sin perjuicio de la fase en que se encuentre el proceso, el juzgador podrá ordenar su recepción en sesión privada y con el auxilio de familiares o peritos especializados. Para estas diligencias deberán utilizarse las técnicas audiovisuales adecuadas.
+*Cuando deba recibirse testimonio de menores de edad, víctimas de los delitos de violación o secuestro, sin perjuicio de la fase en que se encuentre el proceso, el juzgador podrá ordenar su recepción en sesión privada y con el auxilio de familiares o peritos especializados. Para estas diligencias deberán utilizarse las técnicas audiovisuales adecuadas.*
 
-La misma regla podrá aplicarse cuando algún menor de edad deba declarar por cualquier motivo.
+*La misma regla podrá aplicarse cuando algún menor de edad deba declarar por cualquier motivo.*
 
-Las personas que no puedan concurrir al tribunal, por estar físicamente impedidas, serán examinadas en el lugar donde se encuentren y su testimonio será trasmitido por sistemas de reproducción a distancia. De no ser posible, el testimonio se grabará por cualquier medio y se reproducirá en el momento oportuno en el tribunal.
+*Las personas que no puedan concurrir al tribunal, por estar físicamente impedidas, serán examinadas en el lugar donde se encuentren y su testimonio será trasmitido por sistemas de reproducción a distancia. De no ser posible, el testimonio se grabará por cualquier medio y se reproducirá en el momento oportuno en el tribunal.*
 
-Estos procedimientos especiales deberán llevarse a cabo sin afectar el derecho a la confrontación y a la defensa.
+*Estos procedimientos especiales deberán llevarse a cabo sin afectar el derecho a la confrontación y a la defensa.*
 
 ###### Artículo 343 bis.
 
@@ -4742,9 +4743,9 @@ Los sujetos a los que se refiere el párrafo anterior, serán consultados sobre 
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Protección a los testigos.*
 
-El tribunal, en casos graves y calificados, podrá disponer medidas especiales destinadas a proteger la seguridad del testigo. Dichas medidas durarán el tiempo razonable que el tribunal dispusiere y podrán ser renovadas cuantas veces fuere necesario.
+*El tribunal, en casos graves y calificados, podrá disponer medidas especiales destinadas a proteger la seguridad del testigo. Dichas medidas durarán el tiempo razonable que el tribunal dispusiere y podrán ser renovadas cuantas veces fuere necesario.*
 
-De igual forma, el Ministerio Público adoptará las medidas que fueren procedentes para conferir al testigo, antes o después de prestadas sus declaraciones, la debida protección.
+*De igual forma, el Ministerio Público adoptará las medidas que fueren procedentes para conferir al testigo, antes o después de prestadas sus declaraciones, la debida protección.*
 
 #### Capítulo Séptimo · Peritajes
 
@@ -4904,17 +4905,17 @@ Podrán introducirse al juicio oral, previa su lectura o reproducción, los regi
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Lectura de declaraciones anteriores en la audiencia del juicio oral.*
 
-Podrán introducirse al juicio oral, previa su lectura o reproducción, los registros en que constaren anteriores declaraciones o informes de testigos, peritos o imputados, en los siguientes casos:
+*Podrán introducirse al juicio oral, previa su lectura o reproducción, los registros en que constaren anteriores declaraciones o informes de testigos, peritos o imputados, en los siguientes casos:*
 
-I. Los testimonios que se hayan recibido conforme a las reglas de la prueba anticipada, sin perjuicio de que las partes exijan la comparecencia personal del testigo o experto, cuando sea posible;
+*I. Los testimonios que se hayan recibido conforme a las reglas de la prueba anticipada, sin perjuicio de que las partes exijan la comparecencia personal del testigo o experto, cuando sea posible;*
 
-II. Cuando el testigo de manera imprevista haya fallecido, perdido la razón o la capacidad para declarar en juicio y que no hubiese sido posible por esa razón solicitar su desahogo anticipado
+*II. Cuando el testigo de manera imprevista haya fallecido, perdido la razón o la capacidad para declarar en juicio y que no hubiese sido posible por esa razón solicitar su desahogo anticipado*
 
-III. Cuando la no comparecencia de los testigos, peritos o coimputados fuere atribuible al imputado;
+*III. Cuando la no comparecencia de los testigos, peritos o coimputados fuere atribuible al imputado;*
 
-IV. Los registros donde consten declaraciones de coimputados sustraídos a la acción de la justicia o que hayan sido sentenciados por el hecho punible objeto del debate, prestadas de conformidad con las reglas pertinentes ante el juzgador, sin perjuicio de que ellos declaren en el juicio, cuando presten su consentimiento; y
+*IV. Los registros donde consten declaraciones de coimputados sustraídos a la acción de la justicia o que hayan sido sentenciados por el hecho punible objeto del debate, prestadas de conformidad con las reglas pertinentes ante el juzgador, sin perjuicio de que ellos declaren en el juicio, cuando presten su consentimiento; y*
 
-V. Cuando constaren en registros o dictámenes que todas las partes acordaren incorporar al juicio con aprobación del tribunal.
+*V. Cuando constaren en registros o dictámenes que todas las partes acordaren incorporar al juicio con aprobación del tribunal.*
 
 ###### Artículo 363.
 
@@ -5002,7 +5003,7 @@ Una vez concluida la deliberación, el tribunal se constituirá nuevamente en la
 
 *REFORMA VIGENTE.- Reformado por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Decisión sobre absolución o condena.*
 
-Una vez concluida la deliberación, el tribunal se constituirá nuevamente en la sala de audiencias, después de ser convocados verbalmente todas las partes y será leída tan sólo la parte resolutiva respecto a la absolución y condena del imputado y el juez designado como relator informará, sintéticamente, los fundamentos de hecho y de derecho que la motivaron.
+*Una vez concluida la deliberación, el tribunal se constituirá nuevamente en la sala de audiencias, después de ser convocados verbalmente todas las partes y será leída tan sólo la parte resolutiva respecto a la absolución y condena del imputado y el juez designado como relator informará, sintéticamente, los fundamentos de hecho y de derecho que la motivaron.*
 
 ###### Artículo 373.
 
@@ -5818,57 +5819,57 @@ El presente Código iniciará su vigencia para efectos de aplicación supletoria
 
 *REFORMA SIN VIGENCIA.- Reformado el tercer párrafo por Artículo Primero del Decreto No. 1571, publicado en el Periódico Oficial “Tierra y Libertad” No. 4735 de fecha 2009/08/24. Antes decía: Y a partir de las cero horas del día 1 de febrero del 2010, en el Cuarto Distrito Judicial con sede en Jojutla, en el Segundo Distrito Judicial con sede en Tetecala, en el Tercer Distrito Judicial con sede en Puente de Ixtla y en el Séptimo Distrito Judicial con sede en Jonacatepec.*
 
-Artículo Tercero. Abrogación. El Código de Procedimientos Penales promulgado el 7 de octubre de mil novecientos noventa y seis seguirá rigiendo, en lo conducente, en los procedimientos iniciados con anterioridad a la aplicación del nuevo Código, y quedará abrogado en la medida en que aquellos queden agotados.
+*Artículo Tercero. Abrogación. El Código de Procedimientos Penales promulgado el 7 de octubre de mil novecientos noventa y seis seguirá rigiendo, en lo conducente, en los procedimientos iniciados con anterioridad a la aplicación del nuevo Código, y quedará abrogado en la medida en que aquellos queden agotados.*
 
-Artículo Cuarto. Derogación Tácita de Preceptos Incompatibles. Quedan derogados, en los términos señalados en los textos precedentes, los preceptos de la legislación de la Entidad que se opongan a las disposiciones de este Ordenamiento.
+*Artículo Cuarto. Derogación Tácita de Preceptos Incompatibles. Quedan derogados, en los términos señalados en los textos precedentes, los preceptos de la legislación de la Entidad que se opongan a las disposiciones de este Ordenamiento.*
 
-Artículo Quinto. Delitos Permanentes y Continuados. El procedimiento penal relativo a hechos delictuosos de carácter permanente o continuado que iniciaron bajo la vigencia del Código de Procedimientos Penales de mil novecientos noventa y seis y que continúen desarrollándose bajo el presente Código serán regulados por el abrogado.
+*Artículo Quinto. Delitos Permanentes y Continuados. El procedimiento penal relativo a hechos delictuosos de carácter permanente o continuado que iniciaron bajo la vigencia del Código de Procedimientos Penales de mil novecientos noventa y seis y que continúen desarrollándose bajo el presente Código serán regulados por el abrogado.*
 
-Artículo Sexto. Prohibición de Acumulación de Procesos. No procederá la acumulación de procesos sobre hechos delictuosos, cuando alguno de ellos esté sometido al presente Código y otro al abrogado.
+*Artículo Sexto. Prohibición de Acumulación de Procesos. No procederá la acumulación de procesos sobre hechos delictuosos, cuando alguno de ellos esté sometido al presente Código y otro al abrogado.*
 
-Artículo Séptimo. Eficacia Retroactiva. Siempre que sea oportuno dentro del trámite procesal, deberán aplicarse en el curso del procedimiento regido por el Código anterior las disposiciones del presente Ordenamiento que se refieran: A) indemnización al imputado, B) aplicación de los criterios oportunidad en el ejercicio de la acción penal, salvo la que aluda a casos de delincuencia organizada, C) imposición de medidas cautelares personales, D) acuerdos reparatorios y suspensión del proceso a prueba E) procedimiento abreviado, F) pueblos o comunidades indígenas, G) procedimiento para inimputables y H) recurso de revisión.
+*Artículo Séptimo. Eficacia Retroactiva. Siempre que sea oportuno dentro del trámite procesal, deberán aplicarse en el curso del procedimiento regido por el Código anterior las disposiciones del presente Ordenamiento que se refieran: A) indemnización al imputado, B) aplicación de los criterios oportunidad en el ejercicio de la acción penal, salvo la que aluda a casos de delincuencia organizada, C) imposición de medidas cautelares personales, D) acuerdos reparatorios y suspensión del proceso a prueba E) procedimiento abreviado, F) pueblos o comunidades indígenas, G) procedimiento para inimputables y H) recurso de revisión.*
 
-Artículo Octavo. Facultades del Tribunal Superior de Justicia. Para instrumentar la aplicación del presente Código, se autoriza al Pleno del Tribunal Superior de Justicia del Estado y o Consejo de la Judicatura del Poder Judicial Estatal, para que tome la medidas necesarias sobre: traslado de funcionarios, designación de jueces de garantía, integración de tribunales de juicio oral y salas de casación, redistribución de competencias territoriales, asignación del despacho de rezagos y creación de órganos que resulten pertinentes.
+*Artículo Octavo. Facultades del Tribunal Superior de Justicia. Para instrumentar la aplicación del presente Código, se autoriza al Pleno del Tribunal Superior de Justicia del Estado y o Consejo de la Judicatura del Poder Judicial Estatal, para que tome la medidas necesarias sobre: traslado de funcionarios, designación de jueces de garantía, integración de tribunales de juicio oral y salas de casación, redistribución de competencias territoriales, asignación del despacho de rezagos y creación de órganos que resulten pertinentes.*
 
-Lo establecido en este artículo deberá concluirse el treinta y uno de agosto del dos mil ocho.
+*Lo establecido en este artículo deberá concluirse el treinta y uno de agosto del dos mil ocho.*
 
-Recinto Legislativo a los trece días del mes de noviembre de dos mil siete.
+*Recinto Legislativo a los trece días del mes de noviembre de dos mil siete.*
 
-ATENTAMENTE.
+*ATENTAMENTE.*
 
-“SUFRAGIO EFECTIVO. NO REELECCIÓN“.
+*“SUFRAGIO EFECTIVO. NO REELECCIÓN“.*
 
-LOS CC. DIPUTADOS INTEGRANTES DE LA MESA DIRECTIVA DEL CONGRESO DEL ESTADO.
+*LOS CC. DIPUTADOS INTEGRANTES DE LA MESA DIRECTIVA DEL CONGRESO DEL ESTADO.*
 
-DIP. MARTHA PATRICIA FRANCO GUTIÉRREZ
+*DIP. MARTHA PATRICIA FRANCO GUTIÉRREZ*
 
-PRESIDENTA.
+*PRESIDENTA.*
 
-DIP. FRANCISCO ARTURO SANTILLÁN ARREDONDO.
+*DIP. FRANCISCO ARTURO SANTILLÁN ARREDONDO.*
 
-SECRETARIO.
+*SECRETARIO.*
 
-DIP. JESÚS ALBERTO MARTÍNEZ BARRÓN
+*DIP. JESÚS ALBERTO MARTÍNEZ BARRÓN*
 
-SECRETARIO.
+*SECRETARIO.*
 
-RÚBRICAS.
+*RÚBRICAS.*
 
-Por tanto mando se imprima, publique circule y se le dé el debido cumplimiento.
+*Por tanto mando se imprima, publique circule y se le dé el debido cumplimiento.*
 
-Dado en la Residencia del Poder Ejecutivo en la Ciudad de Cuernavaca, Capital del Estado de Morelos, a los diecinueve días del mes de Noviembre de dos mil siete.
+*Dado en la Residencia del Poder Ejecutivo en la Ciudad de Cuernavaca, Capital del Estado de Morelos, a los diecinueve días del mes de Noviembre de dos mil siete.*
 
-“SUFRAGIO EFECTIVO. NO REELECCIÓN”.
+*“SUFRAGIO EFECTIVO. NO REELECCIÓN”.*
 
-GOBERNADOR CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE MORELOS
+*GOBERNADOR CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE MORELOS*
 
-DR. MARCO ANTONIO ADAME CASTILLO
+*DR. MARCO ANTONIO ADAME CASTILLO*
 
-SECRETARIO DE GOBIERNO
+*SECRETARIO DE GOBIERNO*
 
-LIC. SERGIO ALVAREZ MATA
+*LIC. SERGIO ALVAREZ MATA*
 
-RÚBRICAS.
+*RÚBRICAS.*
 
 DECRETO NÚMERO OCHOCIENTOS OCHENTA Y TRES. POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DEL CÓDIGO DE PROCEDIMIENTOS PENALES DEL ESTADO DE MORELOS.
 

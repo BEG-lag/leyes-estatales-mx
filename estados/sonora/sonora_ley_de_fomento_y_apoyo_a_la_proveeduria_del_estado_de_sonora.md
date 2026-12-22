@@ -3,9 +3,10 @@ title: Ley De Fomento y Apoyo a la Proveeduría del Estado de Sonora
 slug: sonora_ley_de_fomento_y_apoyo_a_la_proveeduria_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2020-06-30'
+last_reform: '2020-04-16'
 articles: 52
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/x2prUvjazMXSigrMy_UlNMe_Nq_Mvuf.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: publicado
@@ -303,7 +304,7 @@ La Secretaría, en coordinación con las dependencias y entidades que en ámbito
 
 ###### ARTÍCULO 30.
 
-La Secretaría identificará y comunicará al Comité los principales factores que inhiben la competitividad en la proveeduría local, a fin de orientar las propuestas de política pública correspondientes, para lo cual considerará el análisis de los indicadores obtenidos.
+La Secretaría identificará y comunicará al Comité los principales factores que inhiben la competitividad en la proveeduría local, a fin de orientar las propuestas de política pública correspondientes, para lo cual considerará el análisis de los indicadores obtenidos.
 
 ### TÍTULO QUINTO · DE LOS ESTÍMULOS
 
@@ -405,7 +406,7 @@ Las Empresas interesadas en obtener los estímulos previstos en esta Ley, deber�
 
 ###### ARTÍCULO 43.
 
-La Secretaría de Hacienda, contará con un plazo máximo de 20 días hábiles para determinar en su caso, la procedencia de la solicitud del estímulo fiscal, contados a partir de que la Secretaría le remita la referida solicitud de estímulos debidamente integrada, con los anexos técnicos que correspondan en los términos de la petición.
+La Secretaría de Hacienda, contará con un plazo máximo de 20 días hábiles para determinar en su caso, la procedencia de la solicitud del estímulo fiscal, contados a partir de que la Secretaría le remita la referida solicitud de estímulos debidamente integrada, con los anexos técnicos que correspondan en los términos de la petición.
 
 La Secretaría de Hacienda resolverá las solicitudes de estímulos fiscales que incluyan los valores técnicos que determine la Secretaría mediante opinión técnica.
 
@@ -491,7 +492,7 @@ Las empresas afectadas por la cancelación de un estímulo fiscal, no fiscal u o
 
 ## TRANSITORIOS
 
-ARTÍCULO PRIMERO.- La presente Ley entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
+ARTÍCULO PRIMERO.- La presente Ley entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
 ARTÍCULO SEGUNDO.- El Reglamento de la presente Ley deberá ser expedido por el Ejecutivo del Estado dentro de los 120 días siguientes a la entrada en vigor de este ordenamiento legal.
 
@@ -509,7 +510,7 @@ A P E N D I C E
 
 LEY 162.- B.O. No. 31 Sección II, de fecha 16 de abril de 2020.
 
-Í N D I C E
+ÍNDICE
 
 LEY DE FOMENTO Y APOYO A LA PROVEEDURÍA DEL ESTADO DE SONORA 6
 

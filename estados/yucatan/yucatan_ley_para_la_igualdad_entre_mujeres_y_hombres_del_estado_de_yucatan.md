@@ -10,167 +10,16 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-06-20'
 ---
 
 # Ley para la Igualdad entre Mujeres y Hombres del Estado de Yucatán
 
-#### CAPÍTULO I · DISPOSICIONES GENERALES
-
-###### ARTÍCULO 1.
-
-Objeto ARTÍCULO 2. Definiciones ARTÍCULO 3. Aplicación ARTÍCULO 4. Principios rectores ARTÍCULO 5. Sujeto de los derecho ARTÍCULO 6. Interpretación de la ley
-
-#### CAPÍTULO II · DISTRIBUCIÓN DE COMPETENCIAS ARTÍCULO 7. Competencias
-
-#### CAPITULO III · INSTITUTO PARA LA IGUALDAD ENTRE MUJERES Y HOMBRES EN YUCATÁN
-
-##### SECCIÓN PRIMERA · DISPOSICIONES GENERALES ARTÍCULO 8. Objeto ARTÍCULO 9. Atribuciones ARTÍCULO 10. Patrimonio
-
-##### SECCIÓN SEGUNDO · ORGANIZACIÓN Y FUNCIONAMIENTO ARTÍCULO 11. Estructura orgánica ARTÍCULO 12. Atribuciones de la junta de gobierno ARTÍCULO 13. Integración de la junta de gobierno ARTÍCULO 14. Estatuto orgánico
-
-##### SECCIÓN TERCERA · DIRECCIÓN GENERAL ARTÍCULO 15. Nombramiento y remoción del Titular de la Dirección general ARTÍCULO 16. Facultades y obligaciones de la directora general
-
-##### SECCIÓN CUARTA · VIGILANCIA Y SUPERVISIÓN ARTÍCULO 17. Órgano de vigilancia y supervisión
-
-##### SECCIÓN QUINTA · RÉGIMEN LABORAL ARTÍCULO 18. Régimen laboral
-
-CAPÍTULO IV.- SISTEMA ESTATAL PARA LA IGUALDAD ENTRE MUJERES Y HOMBRE ARTÍCULO 19. Objeto del sistema estatal ARTÍCULO 20. Consejo estatal ARTÍCULO 21. Atribuciones del consejo estatal ARTÍCULO 22. Integración del consejo estatal ARTÍCULO 23. Acuerdos y resoluciones del consejo estatal ARTÍCULO 24. Reglamento interno ARTÍCULO 25. Consejo consultivo
-
-CAPÍTULO V.- POLÍTICA ESTATAL EN MATERIA DE IGUALDAD ENTRE MUJERES Y HOMBRES ARTÍCULO 26. Política estatal ARTÍCULO 27. Desarrollo de acciones ARTÍCULO 28. Programa especial ARTÍCULO 29. Elaboración del programa especial ARTÍCULO 30. Contenido del programa especial ARTÍCULO 31. Aprobación del programa especial ARTÍCULO 32. Ejecución del Programa especial Sección primera.- De los objetivos y acciones de la Política Estatal de Igualdad entre Mujeres y Hombres Artículo 32 Bis. De la igualdad entre mujeres y hombres en la vida económica estatal Artículo 32 Ter. De la participación y representación política equilibrada de las mujeres y los hombres Artículo 32 Quater. De la igualdad de acceso y el pleno disfrute de los derechos sociales y culturales para las mujeres y los hombres Artículo 32 Quinquies. De la igualdad entre mujeres y hombres en la vida civil Artículo 32 Sexies. De la eliminación de estereotipos establecidos en función del género Artículo 32 Septies. Del derecho a la información entre mujeres y hombres Artículo 32 Octies. De la igualdad entre mujeres y hombres en el ámbito educativo Artículo 32 Nonies. De la igualdad entre mujeres y hombres en el ámbito de acceso a la justicia y seguridad pública
-
-#### CAPÍTULO VI · OBSERVANCIA EN MATERIA DE IGUALDAD ENTRE MUJERES Y HOMBRES ARTÍCULO 33. Autoridad encargada de la observancia ARTÍCULO 34. Observancia
-
-#### CAPÍTULO VII · RESPONSABILIDADES ARTÍCULO 35. Responsabilidades de los servidores públicos
-
-TRANSITORIO
-
-Decreto 353
-
-Publicado en el Diario Oficial del Gobierno del Estado de Yucatán
-
-el 4 de marzo de 2016
-
-Rolando Rodrigo Zapata Bello, gobernador del estado de Yucatán, con fundamento en los artículos 38, 55, fracción II, y 60 de la Constitución Política del Estado de Yucatán; y 14, fracciones VII y IX, del Código de la Administración Pública de Yucatán, a sus habitantes hago saber, que el H. Congreso del Estado de Yucatán se ha servido dirigirme el siguiente:
-
-El Congreso del Estado Libre y Soberano de Yucatán, conforme a lo dispuesto en los Artículos 29 y 30 Fracción V de la Constitución Política, 18 y 34 Fracción XIII de la Ley de Gobierno del Poder Legislativo, 117 y 118 del Reglamento de la Ley de Gobierno del Poder Legislativo, Todos del Estado de Yucatán, emite el Siguiente;
-
-E X P O S I C I Ó N D E M O T I V O S:
-
-PRIMERA.- La citada iniciativa, fue presentada con fundamento en los artículos 35 fracción II y 55 fracción XI, ambos de la Constitución Política del Estado de Yucatán, que refieren a la facultad que tiene de iniciar leyes o decretos el titular del Poder Ejecutivo del Estado.
-
-Asimismo, con fundamento en el artículo 43, fracción XII inciso a) de la Ley de Gobierno del Poder Legislativo del Estado de Yucatán, esta Comisión Permanente, tiene la facultad de conocer sobre la presente iniciativa toda vez que versa sobre disposiciones legales que tienen relación con el trato igualitario entre mujeres y hombres, bajo los enfoques de igualdad, oportunidad y transversalidad.
-
-SEGUNDA.- La igualdad de género es un tema de gran relevancia sociocultural, que fue abordado con gran énfasis a mediados del siglo pasado, y que hoy se fortalece cada día más en aras de abarcar todos los sectores, teniendo como base, la existencia de herramientas internacionales obligatorias por mandato constitucional, que ayudan a eliminar toda clase de discriminación permitiendo la inclusión de mujeres y hombres en diversas actividades cotidianas, sin que ello implique afectación a cualquiera de éstos.
-
-En tal sentido, la lucha por la paridad ha sido un proceso continuo, en franco avance y dinamismo dentro de los ordenamientos jurídicos, sin embargo, a pesar de que se han realizado esfuerzos significativos en todos los ámbitos, siguen observándose signos de violencia y discriminación en contra de la mujer. Ello, obliga a tomar acciones para adecuar la normatividad local a todo cambio que resulte benéfico en materia de igualdad de género.
-
-Como parte del estudio en pro de la igualdad, en el ámbito internacional, la Organización de las Naciones Unidas ha discutido ampliamente la responsabilidad inherente a los estados miembros, de sumar esfuerzos para acortar las distancias entre géneros, todo ello, con un gran enfoque hacia los derechos fundamentales, sustentados en la dignidad y el valor de la persona.
-
-Por consiguiente, estimamos señalar que la Asamblea General de la Organización de las Naciones Unidas proclamó el 10 de diciembre de 1948 la Declaración Universal de los Derechos Humanos, a través de la cual se otorgó a los derechos de los individuos un reconocimiento jurídico internacional. En dicho instrumento internacional establece que todos los seres humanos nacen libres e iguales en dignidad y derechos y, dotados como están de razón y conciencia, deben comportarse fraternalmente los unos con los otros.
-
-Posteriormente, con el Tratado de Ámsterdam se introduce explícitamente la igualdad de oportunidades entre los hombres y las mujeres en la serie de tareas y acciones emprendidas por la comunidad Internacional y en las Convenciones proclamadas por la Asamblea General de las Naciones Unidas.
-
-Es preciso señalar, que en el Convenio sobre igualdad de remuneración de Ginebra se contempló la igualdad de salarios como medida internacional, cuyo alcance ha sido por demás fundamental en la diversificación de labores tanto de hombres como mujeres, con dicho instrumento, se rebasaron las diferencias entre la mano de obra femenina y masculina.
-
-De igual modo, con la Convención sobre “Todas las Formas de Discriminación contra la Mujer” se dio un paso fundamental hacia el pleno reconocimiento del derecho a la igualdad y no discriminación en cualquier ámbito, así como de las obligaciones del Estado para eliminar la discriminación, especialmente aquella originada en patrones culturales, sociales e históricos.
-
-Por otra parte, es preciso señalar que apoyados en la afirmación aristotélica de “tratar igual a los iguales y desigual a los desiguales”, quienes las defienden argumentan que el Estado está obligado no sólo a prohibir cualquier forma de discriminación ante la ley en un sentido formal, sino a remover los obstáculos que impiden el logro de una igualdad sustantiva entre las personas. En este sentido, las “medidas especiales de carácter temporal” se materializan a través de políticas de igualación en procesos de selección que favorecen a quienes forman parte de un grupo tradicionalmente discriminado en el acceso a la escuela, al empleo o a servicios de salud, así como en el establecimiento de cuotas reservadas a dichos grupos, como pueden ser espacios garantizados en las universidades y en el registro de candidaturas para puestos de elección popular.
-
-Si bien diversos instrumentos de derechos humanos, tanto en el sistema universal como en el sistema interamericano, han reconocido la necesidad de recurrir a acciones afirmativas para remediar situaciones estructurales de desigualdad, existen corrientes de pensamiento que cuestionan su legitimidad. Desde estas posturas se sostiene que estas disposiciones vulneran el principio de tratamiento igualitario y utilizan criterios prohibidos para establecer diferenciaciones en la ley, como son la raza y el sexo. Asimismo, denuncian que las acciones afirmativas no toman en cuenta el mérito de las personas, sino simplemente la pertenencia a un grupo determinado como factor decisivo en la distribución de los beneficios sociales. Lo anterior, afirman, es discriminatorio e injusto.
-
-TERCERA. - El Estado Mexicano, garante de los derechos fundamentales, cuenta con un amplio marco normativo para asegurar la igualdad sustantiva entre mujeres y hombres, pues como se estatuye en la propia Constitución Política de los Estados Unidos Mexicanos, la nación tiene la obligación de proteger y garantizar esta igualdad y aplicar los principios “Pro Personae” y convencionalidad, que permiten elevar el rango constitucional de los tratados internacionales de derechos humanos firmados por el Estado Mexicano.
-
-En este sentido, la legislación de nuestra nación refrenda la existencia de este derecho de igualdad, al contemplarlo propiamente en los artículos 1º y 4° de la Constitución Política de los Estados Unidos Mexicanos.
-
-El artículo 1º constitucional establece en su párrafo primero que “todas las personas gozarán de los derechos humanos reconocidos en esta Constitución y en los tratados internacionales de los que el Estado Mexicano sea parte”; de igual manera dispone en su último párrafo la prohibición a toda discriminación “motivada por origen étnico o nacional, el género, la edad, las discapacidades, la condición social, las condiciones de salud, la religión, las opiniones, las preferencias sexuales, el estado civil o cualquier otra que atente contra la dignidad humana y tenga por objeto anular o menoscabar los derechos y libertades de las personas.”
-
-Asimismo, en el artículo 4° Constitucional se manifiesta que “el varón y la mujer son iguales ante la ley”, por lo que con dichos artículos se plasma la directriz de nuestro país en referencia a los derechos humanos, y de manera más específica el relativo a la igualdad.
-
-Es por ello, que en el año 2006 se publicó la Ley General para la Igualdad entre Mujeres y Hombres, como norma reglamentaria del artículo 4° de nuestra Constitución Federal, teniendo como objetivos principales promover la igualdad entre géneros y contribuir a la erradicación de todo tipo de discriminación; contribuir al adelanto de las mujeres; coadyuvar a la modificación de estereotipos que discriminen y promuevan la violencia de género e impulsar el desarrollo de programas que fomenten todo lo antes mencionado.
-
-Sobre esta tesitura, y sumándose al fortalecimiento y protección de los derechos humanos, este Congreso Estatal aprobó en el año 2010 la Ley para la Igualdad entre Mujeres y Hombres del Estado de Yucatán, misma que se cita en el antecedente segundo de este dictamen, la cual tiene por objeto regular y garantizar la igualdad entre mujeres y hombres, y establecer los mecanismos institucionales que orienten las políticas públicas del Estado hacia el cumplimiento de la igualdad sustantiva en los ámbitos público y privado, promoviendo el empoderamiento de las mujeres. Lo anterior con la finalidad de que nuestra entidad contara con una norma complementaria y orientada hacia este citado derecho.
-
-En tal virtud y armonía con el marco normativo conformado por la Carta Magna, los tratados internacionales, la Ley General para la Igualdad entre Mujeres y Hombres, y considerando los ejes transversales de la política pública del Plan Estatal de Desarrollo 2012-2018, este H. Congreso del Estado reconoce la importancia de fortalecer continuamente aquellos mecanismos que previenen acciones afirmativas que nos permitan alcanzar una igualdad formal y material entre mujeres y hombres en Yucatán.
-
-En la iniciativa que nos ocupa, encontramos que en forma prioritaria se enfoca a promover la igualdad de género y la no discriminación en contra de las mujeres mediante la implementación de medidas y acciones afirmativas que permiten acelerar los efectos positivos en la sociedad; y en conjunto, instituyen temas prioritarios para erradicar prácticas discriminatorias contra las mujeres al tiempo que establece medidas, mecanismos y herramientas de política pública para garantizar sus derechos e incidir en el mejoramiento de las condiciones de vida de las mujeres.
-
-Por otra parte, la Suprema Corte de Justicia de la Nación también ha tomado postura en lo que respecta a la igualdad, no solo contemplándola como jurídica, sino de hecho, criterio que contenido en el rubro: DERECHO HUMANO A LA IGUALDAD JURÍDICA. CONTENIDO Y ALCANCES DE SU DIMENSIÓN SUSTANTIVA O, DE HECHO.
-
-La actual Dogmática Jurídica ha impulsado nuevas interpretaciones de corte constitucional respecto a la figura de la igualdad y su estrecha relación con la paridad de género, las reformas en este sentido, han permeado las distintas instituciones en México, en específico en materia electoral.
-
-Para mayor abundamiento es importante destacar que el Tribunal Electoral del Poder Judicial de la Federación se ha referido a través de la Jurisprudencia del rubro: “INTERÉS LEGÍTIMO. LAS MUJERES LO TIENEN PARA ACUDIR A SOLICITAR LA TUTELA DEL PRINCIPIO CONSTITUCIONAL DE PARIDAD DE GÉNERO EN LA POSTULACIÓN DE CANDIDATURAS A CARGOS DE ELECCIÓN POPULAR.”
-
-Este sentido, se afirma la imprescindible tarea de crear mecanismos que en su conjunto garanticen el acceso pleno a principios de igualdad y paridad, asimismo que estos sean tutelados por todo órgano que dimane del poder público, pues extendiendo su ámbito de aplicación lograremos un mayor impacto para generar mejores condiciones en las mujeres y hombres; en otras palabras, las decisiones de las máximas autoridades judiciales en México, no deben pasar desapercibidas para este Cuerpo Colegiado.
-
-Por otra parte, como principio constitucional la igualdad jurídica impone a las distintas autoridades del Estado Mexicano la obligación de llevar a cabo actos que tiendan a obtener una correspondencia de oportunidades entre distintos grupos sociales y sus integrantes. En este sentido, estamos obligados a través de acciones legislativas a promover toda mejora, cuyo objetivo sea evitar cualquier tipo de diferenciación injustificada o discriminación sistemática.
-
-En tal sentido, la presente reforma se presenta como una medida positiva que debe traducirse en políticas públicas que tengan como principal finalidad que las mujeres alcancen un mismo grado de oportunidades para el ejercicio de sus derechos.
-
-No obstante, la igualdad va más allá de circunstancias fácticas, sociales, económicas, culturales, políticas o jurídicas, pues ésta debe ser tomada como el mínimo margen de apreciación común a todo tipo de oportunidades para el goce y ejercicio de los derechos humanos, pues como se ha expresado, lo redactado en el Artículo Primero Constitucional sirve como punto de partida para su promoción y protección.
-
-Como podemos observar la igualdad es una premisa fundamental para el desarrollo pleno de una sociedad, es aquel a través del cual se debe concebir un estado de derecho acorde y respetuoso con quienes lo integran.
-
-Es decir, la igualdad de género representa el respeto a nuestros derechos como seres humanos y la tolerancia de nuestras diferencias como mujeres y hombres, representa la igualdad de oportunidades en todos los sectores importantes y en cualquier ámbito, sea social, económico, cultural o político.
-
-Los diputados de esta legislatura reconocemos que la búsqueda de una igualdad formal refiere a la adopción de leyes y políticas que traten a los hombres y las mujeres por igual, y por lo cual debemos buscar que a través de ellas se alcancen resultados, siendo éste el punto de referencia central para impulsar cambios en las normas y en las actitudes sociales, así como en las políticas adoptadas en el Estado, como las que se proponen.
-
-CUARTA.- Ahora bien, la transformación del actual Instituto para la Equidad de Género en Yucatán resulta necesaria, para lo cual se propone se convierta en el Instituto para la Igualdad entre Mujeres y Hombres de Yucatán que, si bien conserva la misma naturaleza de órgano descentralizado, su creación resulta de una norma emanada de este Poder Legislativo, lo que sin duda garantiza su permanencia como parte de la estructura fundamental de la Administración Pública.
-
-Es importante hacer notar que se respetan las disposiciones prescritas en el Código de la Administración Pública y la Ley de entidades paraestatales, ambas del Estado, de tal forma que se establece la competencia y las funciones de sus organismos internos: Junta de Gobierno y Dirección General, así como en el artículo cuarto del decreto y los artículos octavo, noveno, decimo, décimo primero, y décimo segundo y décimo tercero transitorios se define el procedimiento para su extinción y liquidación.
-
-La presente reforma impacta a la Ley de Acceso de las Mujeres a una Vida Libre de Violencia, pues dicho ordenamiento se enfocará a promover y fomentar las condiciones que posibiliten la no discriminación y la igualdad sustantiva y de género; así como el ejercicio pleno de todos los derechos de las mujeres y su participación equitativa en la vida política, cultural, económica y social en el Estado.
-
-Somos concientes que la presente reingeniería estatal, toma como base la necesidad de mejorar las acciones coordinadas entre las diversas instancias estatales, de ahí que la labor del Instituto deberá distinguirse por su eficiencia, eficacia y calidad, así como su estrecha relación con el fomento y promoción de los derechos de las mujeres en toda la entidad.
-
-Para tal efecto, la labor que se desarrolle al interior del Sistema Estatal para la Igualdad entre Mujeres y Hombres y el Consejo Estatal para la Igualdad entre Mujeres y Hombres es de suma importancia, pues desde ahí se articularán esfuerzos interinstitucionales y de colaboración, con efectos de gran alcance.
-
-Para hacer realidad el derecho de las mujeres no basta con una mera reforma jurídica, sino que debe traducirse en resultados equitativos, erradicar cualquier desigualdad profundamente arraigada, la existencia de normas sociales discriminatorias y de prácticas consuetudinarias perjudiciales, así como los patrones de desarrollo económico dominantes pueden socavar su aplicación e impedir que tengan efectos positivos.
-
-De ahí que el Programa Especial para la Igualdad entre Hombres y Mujeres como mecanismo de acción sitúe como eje central los derechos de las mujeres, de tal forma, que se fortalezca su poder de acción, voz y participación; sobre todo, que la intervención pública deba ser coordinada entre organismos, con los Municipios y con la sociedad civil organizada, desde donde se desenvuelve el compromiso institucional de llevar una agenda pública tras de la cual se establezca un sistema de planeación, programación que derive en una adecuada presupuestación y en su ejercicio óptimo; y en general, la observancia en materia de igualdad entre mujeres y hombres.
-
-Es deseable el empoderamiento de las mujeres yucatecas; para tal efecto, resulta fundamental definir la política estatal en materia de igualdad entre hombres y mujeres la cual considere aspectos de salud, capacitación, educación, política, atención a las necesidades y valores como la tolerancia, entre otros.
-
-QUINTA.- La nueva Ley de para la Igualdad entre Mujeres y Hombres del Estado de Yucatán que se somete a la consideración de esta Comisión Permanente, se compone de 34 artículos, divididos en siete capítulos, estructurados de la siguiente forma.
-
-En el capítulo I denominado “Disposiciones generales”, se establece el objeto de la ley, definiciones, aplicación, principios rectores, sujetos de los derechos e interpretación de la Ley.
-
-El capítulo II denominado “Distribución de competencias” esta integrado por un artículo relativo a las competencias de la Ley, entre las que se encuentra el Gobierno del Estado de Yucatán y aquellas que establezca la ley general.
-
-El capítulo III denominado “Instituto para la Igualdad entre Mujeres y Hombres en Yucatán” está integrado por 5 secciones. La sección primera “Disposiciones generales”, sección segunda “Organización y funcionamiento”, sección tercera “Directora general”, sección cuarta “Vigilancia y supervisión”, y sección quinta “Régimen laboral”.
-
-El capítulo IV denominado “Sistema Estatal para la Igualdad entre Mujeres y Hombres” establece el objeto del sistema estatal, consejo estatal, atribuciones del consejo estatal, integración del consejo estatal, acuerdos y resolución del consejo estatal, reglamento interno y consejo consultivo.
-
-El capítulo V denominado “Política estatal en materia de igualdad entre mujeres y hombres” hace referencia a todo lo relativo a la política estatal, al desarrollo de acciones, y al programa especial en la materia.
-
-El capítulo VI denominado “Observancia en materia de igualdad entre mujeres y hombres” se refiere a lo relativo a la autoridad encargada de vigilar el cumplimiento de los derechos humanos en materia de igualdad entre mujeres y hombres.
-
-Finalmente, en el capítulo VII denominado “Responsabilidades” se establece la responsabilidad administrativa derivada del incumplimiento de las obligaciones establecidas en la ley.
-
-SEXTA.- Como parte de una reforma integral, se consideró igualmente reformar la Ley de la Comisión de Derechos Humanos del Estado de Yucatán, a fin de dotar a este organismo de la competencia para vigilar el cumplimiento de los derechos humanos en materia de igualdad entre hombres y mujeres, con la inherente obligación de implementar mecanismos y acciones que nos permitan conocer la situación del estado en el tema que nos ocupa.
-
-Es con esto, que esta adecuación a nuestro marco jurídico local en materia de igualdad de género provoca sin duda alguna un paso de gran relevancia para la existencia del fortalecimiento y respeto a los derechos humanos de todos los habitantes de nuestra entidad, así como la armonización de esta normatividad con las disposiciones federales y tratados internacionales.
-
-Por otro lado, es importante mencionar que en sesiones de trabajo de esta Comisión dictaminadora, los diputados Verónica Noemí Camino Farjat y Marbellino Ángel Burgos Narváez, integrantes de esta comisión, realizaron diversas propuestas a la iniciativa, con el fin de obtener una Ley más completa y acorde a las necesidades que requiere nuestro Estado, mismas que se analizaron y se incluyeron las viables en el proyecto de Decreto.
-
-Asimismo los diputados María Beatriz Zavala Peniche y José Elías Lixa Abimerhi, propusieron que se enriqueciera el dictamen con la iniciativa de reformas a la Ley para la Igualdad entre Mujeres y Hombres del Estado de Yucatán, presentada por la entonces Diputada Adriana Cecilia Martín Sauma, situación que fue tomada en consideración en el presente dictamen.
-
-De lo anteriormente vertido y después de haber realizado un debido análisis a la multicitada iniciativa, los diputados integrantes de esta Comisión Permanente manifestamos la viabilidad de esta iniciativa, toda vez que proporcionan mayor veracidad al texto legal, así como claridad en su contenido y por consecuencia una mayor certeza jurídica, logrando con ello la existencia de disposiciones actualizadas que puedan ser debidamente entendidas y respetadas por todos los gobernados.
-
-Por todo lo expuesto y fundado, los diputados integrantes de esta Comisión Permanente de Igualdad de Género, consideramos que la nueva Ley para la Igualdad entre Mujeres y Hombres, así como las modificaciones tanto a la Ley de Acceso de las Mujeres a una Vida Libre de Violencia, como a la Ley de la Comisión de Derechos Humanos, todas del Estado de Yucatán, así como la extinción y liquidación del Instituto para la Equidad de Género en el Estado, deben ser aprobadas por los razonamientos antes expresados.
-
-En tal virtud, con fundamento en el artículo 30 fracción V de la Constitución Política, y artículos 18, 43 fracción XII inciso a) y 44 fracción VIII de la Ley de Gobierno del Poder Legislativo, y 71 fracción II del Reglamento de la Ley de Gobierno del Poder Legislativo, todos los ordenamientos del Estado de Yucatán, sometemos a consideración del Pleno del H. Congreso del Estado de Yucatán, el siguiente proyecto de:
-
-D E C R E T O
-
-Que aprueba la Ley para la Igualdad entre Mujeres y Hombres del Estado de Yucatán; modifica la Ley de Acceso de las Mujeres a una Vida Libre de Violencia y la Ley de la Comisión de Derechos Humanos, ambos del Estado de Yucatán; y que extingue y liquida el Instituto para la Equidad de Género en Yucatán
-
-Artículo primero. Se expide la Ley para la Igualdad entre Mujeres y Hombres del Estado de Yucatán.
-
-Ley para la Igualdad entre Mujeres y Hombres del Estado de Yucatán
-
 #### Capítulo I · Disposiciones generales
 
-Artículo 1. Objeto
+###### Artículo 1.
+
+Objeto
 
 Esta ley es de orden público, interés social y observancia general en el territorio del estado de Yucatán y tiene por objeto garantizar la igualdad de derechos, oportunidades y trato entre mujeres y hombres, a través de la regulación de los instrumentos, las autoridades, los mecanismos de coordinación interinstitucional y la política estatal en la materia y la eliminación de toda forma de discriminación directa o indirecta basada en el sexo.
 
@@ -1192,7 +1041,7 @@ Artículo cuadragésimo tercero. Se reforma el inciso d) y se adiciona el inciso
 
 Artículo cuadragésimo cuarto. Se deroga el inciso c) de la fracción IV del artículo 25 de la Ley de Salud Mental del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s:**
+**Transitorio s:**
 
 Artículo primero. Entrada en vigor
 
@@ -1424,7 +1273,7 @@ Que modifica la Ley para la Igualdad entre Mujeres y Hombres del Estado de Yucat
 
 Artículo único. Se reforman el inciso c) de la fracción II del artículo 32 bis y los incisos e) y g) de la fracción II del artículo 32 ter de la Ley para la Igualdad entre Mujeres y Hombres del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor.
 

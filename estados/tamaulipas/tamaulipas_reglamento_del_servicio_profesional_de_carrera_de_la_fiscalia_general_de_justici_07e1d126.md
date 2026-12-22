@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-11-03'
 ---
 
 # Reglamento del Servicio Profesional de Carrera de la Fiscalía General de Justicia del Estado de Tamaulipas
@@ -1818,7 +1819,7 @@ Los estímulos y reconocimientos tienen por objeto reconocer al personal ministe
 
 ###### Artículo 174.
 
-Los estímulos tienen como finalidad fomentar la calidad, efectividad y lealtad de las y los Integrantes del Servicio, mediante el reconocimiento por el desempeño sobresaliente de las actividades o funciones que tenga asignadas la o el Integrante, así́ como por cualquier acto excepcional que redunde en beneficio del Servicio al que estén adscritos y podrán consistir en el otorgamiento de apoyos en numerario o en especie, cuya cuantía y naturaleza determinará el Fiscal General.
+Los estímulos tienen como finalidad fomentar la calidad, efectividad y lealtad de las y los Integrantes del Servicio, mediante el reconocimiento por el desempeño sobresaliente de las actividades o funciones que tenga asignadas la o el Integrante, así como por cualquier acto excepcional que redunde en beneficio del Servicio al que estén adscritos y podrán consistir en el otorgamiento de apoyos en numerario o en especie, cuya cuantía y naturaleza determinará el Fiscal General.
 
 Los conceptos considerados en el presente capítulo, se otorgarán conforme la disponibilidad presupuestal lo permita.
 

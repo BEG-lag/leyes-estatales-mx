@@ -3,9 +3,10 @@ title: Ley que Regula el Uso y Control de Vehículos Oficiales al Servicio del E
 slug: sonora_ley_que_regula_el_uso_y_control_de_vehiculos_oficiales_al_servicio_del_estado_y__664a0ef7
 kind: ley
 jurisdiction: Sonora
-last_reform: '2019-09-30'
+last_reform: '2019-06-19'
 articles: 40
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/o7QbsDe1zCpaoKK4Mv7VZW0c1sSapEu.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: publicado
@@ -361,7 +362,7 @@ A P E N D I C E
 
 LEY 78. - B. O. Edición Especial, de fecha 19 de junio de 2019.
 
-I N D I C E
+INDICE
 
 LEY QUE REGULA EL USO Y CONTROL DE VEHÍCULOS OFICIALES AL SERVICIO DEL ESTADO Y DE LOS MUNICIPIOS 6
 
@@ -391,4 +392,4 @@ CAPÍTULO VI 13
 
 DE LAS RESPONSABILIDADES Y SANCIONES 13
 
-T R A N S I T O R I O S 14
+TRANSITORIOS 14

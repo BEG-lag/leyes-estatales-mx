@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-10-19'
 ---
 
 # Ley de Educación del Estado de Yucatán
@@ -2820,9 +2821,9 @@ Las autoridades competentes harán uso de las medidas legales necesarias, incluy
 
 Recurso de revisión
 
-En contra de las resoluciones emitidas por las autoridades educativas en materia de autorización y reconocimiento de validez oficial de estudios y los trámites y procedimientos relacionados con ellos, con fundamento en las disposiciones de esta ley y las normas que de ella deriven, el afectado podrá́ optar entre interponer el recurso de revisión o acudir a la autoridad jurisdiccional que corresponda.
+En contra de las resoluciones emitidas por las autoridades educativas en materia de autorización y reconocimiento de validez oficial de estudios y los trámites y procedimientos relacionados con ellos, con fundamento en las disposiciones de esta ley y las normas que de ella deriven, el afectado podrá optar entre interponer el recurso de revisión o acudir a la autoridad jurisdiccional que corresponda.
 
-También podrá interponerse el recurso cuando la autoridad que corresponda no dé respuesta en un plazo de sesenta días hábiles siguientes a la presentación de las solicitudes de autorización o de reconocimiento de validez oficial de estudios.
+También podrá interponerse el recurso cuando la autoridad que corresponda no dé respuesta en un plazo de sesenta días hábiles siguientes a la presentación de las solicitudes de autorización o de reconocimiento de validez oficial de estudios.
 
 ###### Artículo 157.
 
@@ -2980,7 +2981,7 @@ Publicado en el Diario Oficial del Gobierno del Estado
 
 el 09 de diciembre de 2020.
 
-D E C R E T O
+DECRETO
 
 Por el que se modifica la Ley de Salud, la Ley de Educación y la Ley de Nutrición y Combate a la Obesidad, todas del Estado de Yucatán, en materia de combate a la obesidad
 
@@ -2990,7 +2991,7 @@ Artículo segundo. Se adiciona la fracción XL al artículo 33 de la Ley de Educ
 
 Artículo tercero. Se adiciona la fracción XXII Bis al artículo 4; se reforma el párrafo segundo del artículo 17; se adiciona la fracción XIV Bis al artículo 18, y se reforma la fracción XXIV, se adicionan las fracciones XXV, XXVI y XVII, recorriéndose la actual fracción XXV para pasar a ser XXVIII del artículo 34, todos de la Ley de Nutrición y Combate a la Obesidad del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Vigencia
 
@@ -3028,7 +3029,7 @@ Publicado en el Diario Oficial del Gobierno del Estado
 
 el 09 de diciembre de 2020.
 
-D E C R E T O
+DECRETO
 
 Por el que se reforma la Ley de Salud y la Ley de Educación, ambas del Estado de Yucatán, en materia de salud bucodental.
 
@@ -3448,7 +3449,7 @@ Artículo segundo. Se reforman el párrafo primero del artículo 11, y las fracc
 
 Artículo tercero. Se reforman las fracciones I y XIV del artículo 36 de la Ley de Nutrición y Combate a la Obesidad para el Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor
 
@@ -3486,7 +3487,7 @@ Por el que se modifica la Ley de Educación del Estado de Yucatán, en materia d
 
 Artículo único. Se reforma la fracción XXXIV y se adiciona la XXXVI, recorriéndose la vigente para quedar como XXXVII, al artículo 16; se adiciona la fracción V, recorriéndose la vigente para quedar como VI, al artículo 32; se reforma la fracción X y se adicionan las fracciones XLVIII y XLIX, al artículo 33; se reforman las fracciones XXVIII, XXXII y se adicionan las fracciones de la XLVI a la L, al artículo 34; se adiciona, la fracción XII al artículo 37, y los artículos 135 Bis y 135 Ter, todos de la Ley de Educación del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor
 
@@ -3528,13 +3529,13 @@ Publicado en el Diario Oficial del Gobierno del Estado de Yucatán
 
 el 19 de octubre de 2026
 
-D E C R E T O
+DECRETO
 
 Por el que se modifica la Ley de Educación del Estado de Yucatán, en materia de políticas públicas integrales y preventivas a la violencia en el entorno escolar local
 
 Artículo único. Se adiciona la fracción XII, recorriéndose la vigente para quedar como XIII del artículo 7; se reforman la fracción IV, el párrafo segundo de la fracción VII y se adiciona la fracción X al artículo 9; se adicionan la fracción VIII al artículo 14, la fracción XXXVIII al artículo 16, las fracciones XVII y XVIII, recorriéndose la XVII vigente para quedar como XIX al artículo 28, las fracciones XI, XII, XIII y XIV al artículo 29; se reforma la fracción I del artículo 32; se adicionan un párrafo tercero a la fracción XXIX y las fracciones XXXV Bis y L al artículo 33; se reforman el segundo párrafo del artículo 77, el artículo 85, la fracción II del artículo 87; se adiciona la fracción VIII al artículo 109; se reforman la fracción II del artículo 130, la fracción V del artículo 131 y se adiciona un último párrafo al artículo 135, todos de la Ley de Educación del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor
 

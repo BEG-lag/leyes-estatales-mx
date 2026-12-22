@@ -8,7 +8,7 @@ articles: 33
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20ACCESIBILIDAD.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2021-05-20'
 ---
@@ -138,8 +138,6 @@ Las edificaciones públicas o privadas, principalmente aquellas abiertas al púb
 Se considera ruta accesible horizontal, aquella que comunica espacios permitiendo la llegada, desplazamiento y uso en el mismo nivel. Sus dimensiones, elementos y características deberán ajustarse a las especificaciones técnicas que establezca el reglamento de esta Ley
 
 El trazado que no cumpla con la condición mencionada, deberá ser considerado como ruta accesible vertical, y por lo tanto deberá cumplir con las especificaciones de la misma.
-
-.
 
 El trazado que no cumpla con la condición mencionada, deberá ser considerado como ruta accesible vertical, y por lo tanto deberá cumplir con las especificaciones de la misma.
 
@@ -406,8 +404,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE; DIP. ROSA MARÍA TRIANA MARTÍNEZ, SECRETARIA; DIP. ELIA ESTRADA MACÍAS, SECRETARIA. RÚBRICAS.
 
 DECRETO 287, LXVII LEGISLATURA, PERIÓDICO OFICIAL No. 98 DE FECHA 7 DE DICIEMBRE DE 2017.
-
-\------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 530, LXVIII LEGISLATURA, PERIÓDICO OFICIAL No. 40 DE FECHA 20 DE MAYO DE 2021.
 

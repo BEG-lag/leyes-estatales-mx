@@ -1,5 +1,5 @@
 ---
-title: Ley de los Derechos de las Niñas, Niños y Adolecentes del Estado de Querétaro
+title: Ley de los Derechos de las Niñas, Niños y Adolescentes del Estado de Querétaro
 slug: queretaro_ley_de_los_derechos_de_las_ninas_ninos_y_adolecentes_del_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
@@ -12,7 +12,7 @@ audit: publicado
 audit_date: '2026-12-19'
 ---
 
-# Ley de los Derechos de las Niñas, Niños y Adolecentes del Estado de Querétaro
+# Ley de los Derechos de las Niñas, Niños y Adolescentes del Estado de Querétaro
 
 ### Título Primero · Disposiciones generales
 
@@ -1958,7 +1958,7 @@ Artículo Quinto. Los Sistemas DIF estatal y municipales contarán con un plazo 
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO DEL ESTADO DE QUERÉTARO, A LOS VEINTINUEVE DÍAS DEL MES DE JUNIO DEL AÑO DOS MIL QUINCE.
 
-A T E N T A M E N T E QUINCUAGÉSIMA SÉPTIMA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
+ATENTAMENTE QUINCUAGÉSIMA SÉPTIMA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
 DIP. MARCO ANTONIO LEÓN HERNÁNDEZ PRESIDENTE Rúbrica
 

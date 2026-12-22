@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2018-11-07'
+audit_note: La Ley Nacional para Eliminar Trámites Burocráticos (DOF 16-07-2025), en su transitorio Décimo Tercero, abroga las leyes locales derivadas de la Ley General de Mejora Regulatoria dentro de los 180 días naturales siguientes a su entrada en vigor; el plazo venció alrededor del 13-01-2026. Esta ley es posterior a la general (se publicó el 07-11-2018) y la menciona, pero falta confirmar si deriva de ella y si el congreso local ya la sustituyó.
 ---
 
 # Ley de Mejora Regulatoria y Gestión Empresarial
@@ -128,7 +130,9 @@ II. Agenda Regulatoria: La propuesta de las Regulaciones que los Sujetos Obligad
 
 III. Autoridad de Mejora Regulatoria Municipal: Las Unidades de Mejora Regulatoria Municipales;
 
-IV. Catálogo: El Catálogo Estatal de Regulaciones, Trámites y Servicios;11
+IV. Catálogo: El Catálogo Estatal de Regulaciones, Trámites y Servicios;
+
+1
 
 V. Comisión: La Comisión Estatal de Mejora Regulatoria y Gestión Empresarial de Sinaloa;
 
@@ -1703,5 +1707,3 @@ SECRETARIO DE ECONOMÍA
 MARIA GUADALUPE YAN RUBIO
 
 SECRETARIA DE TRANSPARENCIA Y RENDICIÓN DE CUENTAS
-
-\-------------------

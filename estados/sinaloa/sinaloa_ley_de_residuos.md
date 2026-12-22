@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-08-26'
 ---
 
 # Ley de Residuos
@@ -1578,9 +1579,7 @@ JOSÉ ENRIQUE VILLA RIVERA
 
 EL SECRETARIO DE EDUCACIÓN PÚBLICA
 
-\-------------------------------------------------------
-
-ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS
+**ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS**
 
 (Decreto No. 445, publicado en el P.O. No. 023 de 21 de febrero de 2020) NOTA: Las reformas, adiciones y derogaciones relativas a la presente Ley se encuentran contenidas en el artículo primero de dicho Decreto.
 

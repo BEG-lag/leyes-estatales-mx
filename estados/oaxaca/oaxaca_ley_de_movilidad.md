@@ -10,8 +10,9 @@ articles: 277
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=136284&tPub=1
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+audit_note: 'El congreso aprobó el 27-10-2026 el decreto 1734, que expide otra Ley de Movilidad y abroga ésta. No se pudo confirmar si ya se publicó: revisa el periódico oficial.'
 ---
 
 # Ley de Movilidad para el Estado de Oaxaca

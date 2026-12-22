@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-07-03'
 ---
 
 # Ley para Prevenir y Erradicar el Acoso Escolar para el Estado de Baja California
@@ -1022,7 +1023,7 @@ DEL ESTADO DE BAJA CALIFORNIA
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 296, POR EL QUE SE APRUEBA LA REFORMA AL ARTÍCULO 14; PUBLICADO EN EL PERIÓDICO OFICIAL No. 38, ÍNDICE, DE FECHA 03 DE JULIO DE 2026, TOMO CXXXIII; EXPEDIDO POR LA H. XXV LEGISLATURA, SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO. La presente reforma entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado de Baja California.
 

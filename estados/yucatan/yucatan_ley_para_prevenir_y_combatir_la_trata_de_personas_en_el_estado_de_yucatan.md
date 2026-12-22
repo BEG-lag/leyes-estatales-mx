@@ -3,13 +3,14 @@ title: Ley para Prevenir y Combatir la Trata de Personas en el Estado de Yucatá
 slug: yucatan_ley_para_prevenir_y_combatir_la_trata_de_personas_en_el_estado_de_yucatan
 kind: ley
 jurisdiction: Yucatán
-last_reform: '2024-06-30'
+last_reform: '2023-06-28'
 articles: 34
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/3207d6_LEY%20PARA%20PREVENIR%20Y%20COMBATIR%20LA%20TRATA%20DE%20PERSONAS%20EN%20EL%20ESTADO%20DE%20%20YUCAT%C3%81N%20(%C3%9Altima%20ref.%2028-06-2023).docx
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-06-28'
 ---
 
 # Ley para Prevenir y Combatir la Trata de Personas en el Estado de Yucatán
@@ -462,7 +463,7 @@ Artículo cuadragésimo tercero. Se reforma el inciso d) y se adiciona el inciso
 
 Artículo cuadragésimo cuarto. Se deroga el inciso c) de la fracción IV del artículo 25 de la Ley de Salud Mental del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s:**
+**Transitorio s:**
 
 Artículo primero. Entrada en vigor
 

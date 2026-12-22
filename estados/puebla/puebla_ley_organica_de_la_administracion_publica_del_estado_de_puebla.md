@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-07-28'
 ---
 
 # Ley Orgánica de la Administración Pública del Estado de Puebla
@@ -2204,7 +2205,7 @@ El Tribunal de Arbitraje del Estado de Puebla es un Tribunal con plena autonomí
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el jueves 28 de noviembre de 2024, Número 19, Tercera Edición Vespertina, Tomo DXCV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el jueves 28 de noviembre de 2024, Número 19, Tercera Edición Vespertina, Tomo DXCV).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor el día primero de enero del año dos mil veinticinco.
 
@@ -2310,7 +2311,7 @@ C. JOSEFINA MORALES GUERRERO. Rúbrica. El Secretario Anticorrupción y Buen Gob
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforman la fracción XII del artículo 31, la fracción XLVIII del 35, la fracción XXVI del 36, la fracción XX del 37, la fracción XV del 42, el acápite del 43, las fracciones XI, XIV y XLVII del 44 y la denominación del Capítulo XIII del Título II “De la Administración Pública Centralizada”; todos de la Ley Orgánica de la Administración Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 19 de junio de 2025, Número 14, Segunda Sección, Tomo DCII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforman la fracción XII del artículo 31, la fracción XLVIII del 35, la fracción XXVI del 36, la fracción XX del 37, la fracción XV del 42, el acápite del 43, las fracciones XI, XIV y XLVII del 44 y la denominación del Capítulo XIII del Título II “De la Administración Pública Centralizada”; todos de la Ley Orgánica de la Administración Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 19 de junio de 2025, Número 14, Segunda Sección, Tomo DCII).**
 
 PRIMERO. El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -2332,7 +2333,7 @@ Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la Ley de Transparencia y Acceso a la Información Pública del Estado de Puebla; la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Puebla, así mismo se reforman las fracciones XLIV y XLV, y se adiciona la fracción XLVI, del artículo 34 de la Ley Orgánica de la Administración Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 31 de julio de 2025, Número 23, Segunda Sección, Tomo DCIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la Ley de Transparencia y Acceso a la Información Pública del Estado de Puebla; la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Puebla, así mismo se reforman las fracciones XLIV y XLV, y se adiciona la fracción XLVI, del artículo 34 de la Ley Orgánica de la Administración Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 31 de julio de 2025, Número 23, Segunda Sección, Tomo DCIII).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación. SEGUNDO. Se abroga la Ley de Transparencia y Acceso a la Información Pública del Estado de Puebla, publicada en el Periódico Oficial del Estado de Puebla, el cuatro de mayo de dos mil dieciséis y la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Puebla, publicada en el Periódico Oficial del Estado el veintiséis de julio de dos mil diecisiete.
 
@@ -2384,7 +2385,7 @@ Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción II del artículo 34, y las fracciones XXVIII, XXX, XXXII y XXXIV del 44; se deroga la fracción XXXI del artículo 44; y adiciona la fracción XXVIII BIS al artículo 44, todos de la Ley Orgánica de la Administración Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 15 de diciembre de 2025, Número 11, Edición Vespertina, Tomo DCVIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción II del artículo 34, y las fracciones XXVIII, XXX, XXXII y XXXIV del 44; se deroga la fracción XXXI del artículo 44; y adiciona la fracción XXVIII BIS al artículo 44, todos de la Ley Orgánica de la Administración Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el lunes 15 de diciembre de 2025, Número 11, Edición Vespertina, Tomo DCVIII).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y entrará en vigor al día siguiente de su publicación.
 
@@ -2408,7 +2409,7 @@ Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que se reforman la fracción XV del artículo 32, y la fracción XL del 47; ambas de la Ley Orgánica de la Administración Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el domingo 15 de marzo de 2026, Número 11, Décima Cuarta Sección, Tomo DCXI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que se reforman la fracción XV del artículo 32, y la fracción XL del 47; ambas de la Ley Orgánica de la Administración Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el domingo 15 de marzo de 2026, Número 11, Décima Cuarta Sección, Tomo DCXI).**
 
 ARTÍCULO PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado entrará en vigor al día siguiente de su publicación. Por lo que hace a la reforma a la fracción XV del artículo 32, está entrará en vigor una vez que se cumpla con lo dispuesto por los artículos TRANSITORIOS DÉCIMO SEXTO y DÉCIMO SÉPTIMO de la Declaratoria del Decreto por el cual se reforma, adiciona y deroga diversas disposiciones de la Constitución Política del Estado Libre y Soberano de Puebla, publicado en el Periódico Oficial del Estado el quince de marzo de dos mil veinticinco.
 
@@ -2420,7 +2421,7 @@ Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que se derogan las fracciones XXXI y XXXII del artículo 32 de la Ley Orgánica de la Administración Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el domingo 28 de julio de 2026, Número 20, Tercera Sección, Tomo DCXV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que se derogan las fracciones XXXI y XXXII del artículo 32 de la Ley Orgánica de la Administración Pública del Estado de Puebla; publicado en el Periódico Oficial del Estado, el domingo 28 de julio de 2026, Número 20, Tercera Sección, Tomo DCXV).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado entrará en vigor al día siguiente de su publicación. SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 

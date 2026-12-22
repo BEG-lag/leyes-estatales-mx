@@ -8,7 +8,7 @@ articles: 14
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/BENEDEUDOST.O..pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2011-08-29'
 ---
@@ -111,7 +111,7 @@ Loth Melchisedec Segura Juárez.- diputado secretario.- Rúbrica.
 
 Por lo tanto en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/001733 de los diputados Presidente y Secretario de la Sexagésima Segunda Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento Residencia del Poder Ejecutivo Estatal, a los veinticuatro días del mes de agosto del año dos mil once.
 
-A t e n t a m e n t e Sufragio efectivo. No reelección
+Atentamente Sufragio efectivo. No reelección
 
 Dr. Javier Duarte de Ochoa Gobernador del Estado Rúbrica.
 

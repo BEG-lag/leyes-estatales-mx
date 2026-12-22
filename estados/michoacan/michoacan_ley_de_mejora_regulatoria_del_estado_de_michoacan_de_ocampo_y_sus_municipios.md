@@ -3,7 +3,7 @@ title: Ley de Mejora Regulatoria del Estado de Michoacán de Ocampo y sus Munici
 slug: michoacan_ley_de_mejora_regulatoria_del_estado_de_michoacan_de_ocampo_y_sus_municipios
 kind: ley
 jurisdiction: Michoacán
-last_reform: '2023-09-06'
+last_reform: '2018-02-19'
 articles: 86
 source: http://congresomich.gob.mx/file/LEY-DE-MEJORA-REGULATORIA-DEL-ESTADO-DE-MICHOAC%C3%81N-DE-OCAMPO-Y-SUS-MUNICIPIOS-19-FEB-2018-1.pdf
 publisher: H. Congreso del Estado de Michoacán
@@ -11,6 +11,7 @@ captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '2023-09-06'
+audit_note: 'La Ley Nacional para Eliminar Trámites Burocráticos (DOF 16-07-2025), en su transitorio Décimo Tercero, abroga las leyes locales derivadas de la Ley General de Mejora Regulatoria dentro de los 180 días naturales siguientes a su entrada en vigor; el plazo venció alrededor del 13-01-2026. Esta ley se publicó el 19-02-2018, antes que la general (18-05-2018), y no la menciona: falta confirmar si se considera derivada de ella y si rige.'
 ---
 
 # Ley de Mejora Regulatoria del Estado de Michoacán de Ocampo y sus Municipios

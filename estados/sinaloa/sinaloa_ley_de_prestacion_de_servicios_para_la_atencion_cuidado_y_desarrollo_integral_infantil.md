@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-08-11'
 ---
 
 # Ley de prestación de servicios para la atención, cuidado y desarrollo integral infantil
@@ -736,7 +737,7 @@ El Secretario General de Gobierno
 
 C. Gerardo O. Vargas Landeros
 
-ARTICULOS TRANSITORIOS DE LAS REFORMAS:
+**ARTICULOS TRANSITORIOS DE LAS REFORMAS:**
 
 (Decreto 563, publicado en el Periódico Oficial “El Estado de Sinaloa”, No. 097, de fecha 11 de agosto de 2023).
 

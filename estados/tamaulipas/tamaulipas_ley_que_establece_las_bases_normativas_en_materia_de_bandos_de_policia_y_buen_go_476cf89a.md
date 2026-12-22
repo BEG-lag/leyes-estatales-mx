@@ -3,13 +3,14 @@ title: Ley que Establece las bases Normativas en materia de Bandos de Policía y
 slug: tamaulipas_ley_que_establece_las_bases_normativas_en_materia_de_bandos_de_policia_y_buen_go_476cf89a
 kind: ley
 jurisdiction: Tamaulipas
-last_reform: '2023-06-20'
+last_reform: '2023-06-06'
 articles: 27
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20Bases%20Normativas%20en%20materia%20de%20Bandos%20de%20Policia%20y%20Buen%20Gobierno%206%20DE%20JUNIO%202023.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-06-06'
 ---
 
 # Ley que Establece las bases Normativas en materia de Bandos de Policía y Buen Gobierno para el Estado de Tamaulipas

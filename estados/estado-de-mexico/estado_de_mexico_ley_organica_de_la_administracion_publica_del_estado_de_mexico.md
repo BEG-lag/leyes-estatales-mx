@@ -6,10 +6,20 @@ jurisdiction: Estado de México
 last_reform: '2026-10-01'
 articles: 69
 source: https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/doc/leyvig017.docx
-publisher: Legislatura del Estado de México
+publisher: LEGISTEL, Periódico Oficial Gaceta del Gobierno (Consejería Jurídica del Gobierno del Estado de México)
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2026-10-01'
+pending_reforms:
+- published: '2026-12-17'
+  gazette: Gaceta del Gobierno del Estado de México
+  decree: '410'
+  in_force: '2027-01-01'
+  articles:
+  - 22 Bis
+  - '29'
+  - '68'
 ---
 
 # Ley Orgánica de la Administración Pública del Estado de México

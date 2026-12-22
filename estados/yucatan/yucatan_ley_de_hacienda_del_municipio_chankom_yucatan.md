@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-31'
 ---
 
 # Ley de Hacienda del Municipio Chankom, Yucatán
@@ -1362,7 +1363,7 @@ En el procedimiento de constitución de estas garantías se observarán en cuant
 
 Artículo primero.- El cobro de los derechos, así como las tasas, cuotas y tarifas aplicables a los servicios que a la fecha de la publicación de la presente Ley, no hayan sido transferidos formalmente al Ayuntamiento por el Gobierno del Estado, entrarán en vigor hasta la celebración del convenio respectivo.
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 

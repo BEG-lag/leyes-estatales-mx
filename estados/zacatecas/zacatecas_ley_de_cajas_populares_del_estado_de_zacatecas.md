@@ -3,7 +3,7 @@ title: Ley de Cajas Populares del Estado de Zacatecas
 slug: zacatecas_ley_de_cajas_populares_del_estado_de_zacatecas
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '1987-09-10'
+last_reform: '1987-09-09'
 articles: 93
 source: https://www.congresozac.gob.mx/65/ley&cual=28&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

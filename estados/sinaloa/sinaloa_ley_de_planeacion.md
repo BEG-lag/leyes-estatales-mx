@@ -3,13 +3,15 @@ title: Ley de Planeación
 slug: sinaloa_ley_de_planeacion
 kind: ley
 jurisdiction: Sinaloa
-last_reform: '2018-04-01'
+last_reform: '2017-12-22'
 articles: 44
 source: https://gaceta.congresosinaloa.gob.mx:3001/pdfs/leyes/Leyword_67.docx
 publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-12-22'
+audit_note: 'El congreso aprobó el 30-07-2026 el decreto 530, que la reforma. No se pudo confirmar si ya se publicó: revisa el periódico oficial.'
 ---
 
 # Ley de Planeación
@@ -288,7 +290,7 @@ EL SECRETARIO GENERAL DE GOBIERNO
 
 Lic. Diego Valadés
 
-TRANSITORIOS DE LAS REFORMAS:
+**TRANSITORIOS DE LAS REFORMAS:**
 
 (Del Decreto No. 919, publicado en el P.O. No. 096 del 09 de agosto del 2013).
 

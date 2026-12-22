@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-04'
 ---
 
 # Ley de Salud Mental y Adicciones del Estado de Jalisco
@@ -902,7 +903,7 @@ Artículo Décimo Segundo. Las facultades, derechos y obligaciones establecidos 
 
 Artículo Décimo Tercero. Se autoriza al Titular del Ejecutivo para efectuar las modificaciones reglamentarias necesarias, así como realizar las acciones administrativas necesarias para la creación de la Unidad de Investigación, Capacitación y Servicio denominada Instituto Jalisciense de Alivio del Dolor y Cuidados Paliativos en el Organismo Público Descentralizado Servicios de Salud Jalisco.
 
-ARTÍCULO TRANSITORIO AL DECRETO 30128/LXIV/26
+**ARTÍCULO TRANSITORIO AL DECRETO 30128/LXIV/26**
 
 ÚNICO. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
 
@@ -948,7 +949,7 @@ Subsecretario General de Gobierno
 
 Encargado de despacho de la Secretaría General de Gobierno, de conformidad con el artículo 13 fracción X del Reglamento Interno de la Secretaría General de Gobierno.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 30233/LXIV/26
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 30233/LXIV/26**
 
 PRIMERO. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
 

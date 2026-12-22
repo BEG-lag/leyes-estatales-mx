@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2018-09-29'
 ---
 
 # Ley que Regula la Actividad y Ejercicio de Yonkes, Recicladoras y Centros de Acopio de Material Metálico del Estado de Colima

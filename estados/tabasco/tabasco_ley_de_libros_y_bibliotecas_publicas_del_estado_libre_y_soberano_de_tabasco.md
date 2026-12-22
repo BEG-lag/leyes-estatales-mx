@@ -8,8 +8,9 @@ articles: 69
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-del-Libro-y-Bibliotecas-P%C3%BAblicas-del-Estado-Libre-y-Soberano-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2017-05-11'
 ---
 
 # Ley de Libros y Bibliotecas Públicas del Estado Libre y Soberano de Tabasco
@@ -841,8 +842,6 @@ Para ser depositarias las instituciones deberán contar con las posibilidades de
 ###### Artículo 55.
 
 Son depositarias la Biblioteca y el Archivo a quienes se les hará entrega del número requerido de ejemplares de las publicaciones inherentes al estado de Tabasco, para integrarlos a sus colecciones en los términos señalados en el artículo 53 de esta Ley.
-
-.
 
 #### CAPÍTULO III · De los depositantes
 

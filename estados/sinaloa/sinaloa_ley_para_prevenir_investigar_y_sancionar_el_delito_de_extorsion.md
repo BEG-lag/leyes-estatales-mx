@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-03-20'
+audit_note: 'El congreso aprobó el 01-12-2026 el decreto 591, que la reforma. No se pudo confirmar si ya se publicó: revisa el periódico oficial.'
 ---
 
 # Ley para Prevenir, Investigar y Sancionar el Delito de Extorsión

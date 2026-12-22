@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-04-26'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Hacienda del Municipio de Hocabá, Yucatán
@@ -2198,7 +2200,7 @@ Mauricio Vila Dosal, gobernador del estado de Yucatán, con fundamento en los ar
 
 EL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE YUCATÁN, CONFORME CON LO DISPUESTO EN LOS ARTÍCULOS 29 Y 30, FRACCIÓN V DE LA CONSTITUCIÓN POLÍTICA, 18 Y 28, FRACCIÓN XII DE LA LEY DE GOBIERNO DEL PODER LEGISLATIVO, 117, 118 Y 123 DEL REGLAMENTO DE LA LEY DE GOBIERNO DEL PODER LEGISLATIVO, TODOS DEL ESTADO DE YUCATÁN, EMITE EL SIGUIENTE:
 
-D E C R E T O
+DECRETO
 
 Por el que se reforman las leyes de Hacienda de los Municipios de Chichimilá, Hocabá, Motul, Oxkutzcab, Sacalum, Temax y Valladolid, todas del Estado de Yucatán
 
@@ -2216,7 +2218,7 @@ Artículo Sexto.- Se reforman las fracciones XV y XVIII del artículo 91, y se a
 
 Artículo Séptimo.- Se reforma el numeral 37 del artículo 73; se reforma el artículo 91; se reforma el artículo 112; se adiciona el inciso a) a la fracción I, y se adiciona un último párrafo al artículo 123, y se adiciona el artículo 178 Bis, todos de la Ley de Hacienda para el Municipio de Valladolid, Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero. Este decreto entrará en vigor el día siguiente de su publicación, previa su publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 
@@ -2248,7 +2250,7 @@ María Dolores Fritz Sierra, secretaria general de Gobierno, encargada del Despa
 
 EL CONGRESO DEL ESTADO LIBRE Y SOBERANO DE YUCATÁN, CONFORME CON LO DISPUESTO EN LOS ARTÍCULOS 29 Y 30 FRACCIÓN V DE LA CONSTITUCIÓN POLÍTICA, 18 Y 34 FRACCIÓN XIII DE LA LEY DE GOBIERNO DEL PODER LEGISLATIVO, 117 Y 118 DEL REGLAMENTO DE LA LEY DE GOBIERNO DEL PODER LEGISLATIVO, TODOS DEL ESTADO DE YUCATÁN, EMITE EL SIGUIENTE,
 
-D E C R E T O
+DECRETO
 
 Por el que se modifica la Ley de Hacienda del Municipio de Hocabá, Yucatán, en materia de actualización de contribuciones
 

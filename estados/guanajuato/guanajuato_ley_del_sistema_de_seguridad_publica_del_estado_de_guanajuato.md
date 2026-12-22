@@ -8,8 +8,12 @@ articles: 249
 source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3728/58af5c0e-5c0d-43fa-bc3e-7aeb3b2e9e56.doc
 publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2026-07-08'
+pending_reforms:
+- published: '2026-12-09'
+  gazette: Periódico Oficial del Estado de Guanajuato
 ---
 
 # Ley del Sistema de Seguridad Pública del Estado de Guanajuato
@@ -1188,7 +1192,7 @@ IV. Inscribir las detenciones en el Registro Administrativo de Detenciones confo
 
 V. Abstenerse de sustraer, ocultar, alterar o dañar información o bienes en perjuicio de las Instituciones;
 
-VI. Atender con diligencia la solicitud de informe, queja o auxilio de la ciudadanía, o de sus propios subordinados, excepto cuando la petición rebase su competencia, en cuyo caso deberá́ turnarlo al área que corresponda;
+VI. Atender con diligencia la solicitud de informe, queja o auxilio de la ciudadanía, o de sus propios subordinados, excepto cuando la petición rebase su competencia, en cuyo caso deberá turnarlo al área que corresponda;
 
 VII. Abstenerse de introducir a las instalaciones de sus instituciones bebidas embriagantes, sustancias psicotrópicas, estupefacientes u otras sustancias adictivas de carácter ilegal, prohibido o controlado, salvo cuando sean producto de detenciones, cateos, aseguramientos u otros similares, y que previamente exista la autorización correspondiente;
 

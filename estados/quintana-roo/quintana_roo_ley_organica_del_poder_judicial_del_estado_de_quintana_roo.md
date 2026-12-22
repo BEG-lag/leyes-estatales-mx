@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-08-12'
 ---
 
 # Ley Orgánica del Poder Judicial del Estado de Quintana Roo
@@ -3242,7 +3243,9 @@ Así también, las personas integrantes del Órgano de Administración Judicial 
 
 Las designaciones de las personas integrantes del Órgano de Administración Judicial deberán notificarse por única ocasión al Consejo de la Judicatura, para el trámite a que hace referencia el párrafo que antecede.
 
-TERCERO. El encargo de la presidencia del Tribunal Superior de Justicia vigente a la entrada en vigor del presente decreto concluirá a partir del 1 de septiembre de Por única ocasión, en esta misma fecha, en la sesión a que hace referencia el artículo segundo transitorio, el Pleno del Tribunal Superior de Justicia procederá a designar a la persona titular de su presidencia, atendiendo a lo dispuesto en el artículo 99 de la Constitución Política del Estado Libre y Soberano de Quintana Roo.
+TERCERO. El encargo de la presidencia del Tribunal Superior de Justicia vigente a la entrada en vigor del presente decreto concluirá a partir del 1 de septiembre de 2025.
+
+Por única ocasión, en esta misma fecha, en la sesión a que hace referencia el artículo segundo transitorio, el Pleno del Tribunal Superior de Justicia procederá a designar a la persona titular de su presidencia, atendiendo a lo dispuesto en el artículo 99 de la Constitución Política del Estado Libre y Soberano de Quintana Roo.
 
 CUARTO. Hasta en tanto el Órgano de Administración Judicial determine la división territorial del Estado en distritos judiciales, los juzgados y tribunales continuarán con la misma competencia territorial establecida en la ley abrogada mediante el presente decreto. Igualmente, hasta en tanto el Pleno del Tribunal Superior de Justicia determine la configuración de los circuitos judiciales, atendiendo a la división de los distritos judiciales, las Salas del Tribunal Superior de Justicia continuarán con la misma competencia territorial que actualmente ostentan.
 

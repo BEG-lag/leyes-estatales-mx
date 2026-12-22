@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-11-03'
 ---
 
 # Ley de Fomento a la Lectura y el Libro del Estado de Quintana Roo
@@ -392,7 +393,7 @@ Diputado Presidente: Diputada Secretaria:
 
 Prof. Manuel Jesús Tzab Castro Lic. Alondra Maribell Herrera Pavón
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 105 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUINTANA ROO EL 03 DE NOVIEMBRE DE 2017.
 

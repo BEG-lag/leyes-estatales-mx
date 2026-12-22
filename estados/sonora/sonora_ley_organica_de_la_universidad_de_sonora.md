@@ -3,13 +3,15 @@ title: Ley Orgánica de la Universidad de Sonora
 slug: sonora_ley_organica_de_la_universidad_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2023-03-10'
+last_reform: '2023-03-05'
 articles: 76
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/5gnMnNdBMmoxtIni4rfGdiY9REZZYZQ.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2023-03-10'
 ---
 
 # Ley Orgánica de la Universidad de Sonora
@@ -388,7 +390,7 @@ II.- Tener no menos de treinta y cinco años y no más de setenta al momento de 
 
 III.- Poseer título profesional legalmente expedido y contar con posgrado;
 
-IV.- Tener una antigüedad de cinco o más años al servicio de la Universidad en investigación y docencia;
+IV.- Tener una antigüedad de cinco o más años al servicio de la Universidad en investigación y docencia;
 
 V.- Al momento de registrarse como aspirante a candidato a la titularidad de Rectoría deberá estar laborando activamente en la Universidad;
 
@@ -1080,7 +1082,7 @@ A P E N D I C E
 
 Ley No. 169; B. O. Edición Especial; de fecha 05 de marzo de 2023.
 
-Í N D I C E
+ÍNDICE
 
 LEY ORGÁNICA DE LA UNIVERSIDAD DE SONORA 7
 

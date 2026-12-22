@@ -3,13 +3,15 @@ title: Ley de Ingresos del Estado de Oaxaca para el Ejercicio Fiscal 2026
 slug: oaxaca_ley_de_ingresos_del_estado_de_oaxaca_para_el_ejercicio_fiscal_2026_texto_origina_68a6f099
 kind: ley
 jurisdiction: Oaxaca
-last_reform: '2026-12-19'
+last_reform: '2025-12-10'
 articles: 39
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_de_Ingresos_del_Estado_de_Oaxaca_para_el_ejercicio_fiscal_2025_(Txt_orig_dto_880_aprob_LXVI_Legis_8_dic_2025_PO_Extra_10_dic_2025).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-10'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Estado de Oaxaca para el Ejercicio Fiscal 2026

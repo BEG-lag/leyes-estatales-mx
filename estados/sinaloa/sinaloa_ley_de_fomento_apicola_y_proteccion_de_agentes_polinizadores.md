@@ -3,13 +3,14 @@ title: Ley de Fomento Apícola y Protección de Agentes Polinizadores
 slug: sinaloa_ley_de_fomento_apicola_y_proteccion_de_agentes_polinizadores
 kind: ley
 jurisdiction: Sinaloa
-last_reform: '2022-04-30'
+last_reform: '2021-05-07'
 articles: 96
 source: https://gaceta.congresosinaloa.gob.mx:3001/pdfs/leyes/Leyword_162.docx
 publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-05-07'
 ---
 
 # Ley de Fomento Apícola y Protección de Agentes Polinizadores

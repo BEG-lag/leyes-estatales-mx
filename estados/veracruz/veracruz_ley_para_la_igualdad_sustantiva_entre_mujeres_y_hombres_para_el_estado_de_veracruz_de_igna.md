@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-09-30'
 ---
 
 # Ley para la Igualdad Sustantiva entre Mujeres y Hombres para el Estado de Veracruz de Ignacio de la Llave
@@ -370,6 +371,8 @@ VI. Establecer medidas para erradicar toda forma y modalidad de violencia de gé
 
 VII. Garantizar la integración del principio de igualdad de trato y de oportunidades en las políticas económicas, laborales y sociales, con el fin de erradicar la discriminación laboral, eliminar las desigualdades salariales, así como potenciar el crecimiento del empresariado femenino y el valor del trabajo de las mujeres, incluido el doméstico;
 
+*REFORMADA, G.O. 10 DE SEPTIEMBRE DE 2020*
+
 VIII. Implementar campañas de promoción para fomentar el cumplimiento del principio de igualdad entre mujeres y hombres en las relaciones entre particulares; y
 
 IX. Promover la eliminación de estereotipos establecidos en función del sexo.
@@ -526,6 +529,8 @@ VIII. Elaborar los lineamientos para las políticas estatales y municipales en m
 
 IX. Determinar la periodicidad y características de la información que deberán proporcionar las dependencias y entidades de la administración pública, con sujeción a las disposiciones generales aplicables;
 
+*REFORMADA, G.O. 30 DE SEPTIEMBRE DE 2026*
+
 X. Formular propuestas a las dependencias competentes, sobre la asignación de los recursos que requieran los programas de igualdad sustantiva entre mujeres y hombres;
 
 *REFORMADA, G.O. 30 DE SEPTIEMBRE DE 2026*
@@ -672,6 +677,8 @@ II. Fomentar el acceso al trabajo de las personas que por desigualdad están rel
 
 III. Establecer, en el ámbito de su competencia, sistemas estadísticos para un mejor conocimiento de las cuestiones relativas a la igualdad sustantiva entre mujeres y hombres en la estrategia laboral;
 
+*REFORMADA, G.O. 30 DE SEPTIEMBRE DE 2026*
+
 IV. Financiar las acciones de información y concientización destinadas a garantizar la igualdad sustantiva entre mujeres y hombres;
 
 *REFORMADA, G.O. 30 DE SEPTIEMBRE DE 2026*
@@ -765,6 +772,8 @@ IV. Impulsar acciones que aseguren la igualdad sustantiva en el ejercicio de los
 *REFORMADA, G.O. 27 DE NOVIEMBRE DE 2019*
 
 V. Promover la responsabilidad compartida entre hombres y mujeres en el cuidado de niñas, niños, personas enfermas, personas de la tercera edad y en el trabajo doméstico;
+
+*REFORMADA, G.O. 10 DE SEPTIEMBRE DE 2020*
 
 VI. Mejorar los sistemas estatales de inspección del trabajo, en lo que se refiere a las normas de igualdad de retribución;
 
@@ -868,6 +877,8 @@ La observancia de las políticas en materia de igualdad sustantiva entre mujeres
 
 La observancia consistirá en:
 
+*REFORMADA, G.O. 30 DE SEPTIEMBRE DE 2026*
+
 I. Recabar, recibir y sistematizar información sobre políticas públicas, programas y acciones implementados por la administración pública, en materia de igualdad sustantiva entre mujeres y hombres;
 
 II. Evaluar los beneficios y resultados que la aplicación de esta Ley produzca en la sociedad;
@@ -910,7 +921,7 @@ Fernando González Arroyo.-diputado presidente.-Rúbrica. Hugo Alberto Vásquez 
 
 Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/001080 de los diputados presidente y secretario de la Sexagésima Primera Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los ocho días del mes de junio del año dos mil nueve.
 
-A t e n t a m e n t e Sufragio efectivo, No reelección.
+Atentamente Sufragio efectivo, No reelección.
 
 Licenciado Fidel Herrera Beltrán.
 

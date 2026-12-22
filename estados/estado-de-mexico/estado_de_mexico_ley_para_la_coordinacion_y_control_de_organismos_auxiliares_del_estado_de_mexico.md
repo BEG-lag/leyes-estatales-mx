@@ -6,10 +6,21 @@ jurisdiction: Estado de México
 last_reform: '2024-04-05'
 articles: 41
 source: https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/vig/leyvig024.pdf
-publisher: Legislatura del Estado de México
+publisher: LEGISTEL, Periódico Oficial Gaceta del Gobierno (Consejería Jurídica del Gobierno del Estado de México)
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2024-04-05'
+pending_reforms:
+- published: '2026-12-17'
+  gazette: Gaceta del Gobierno del Estado de México
+  decree: '410'
+  in_force: '2027-01-01'
+  articles:
+  - '7'
+  - '15'
+  - 16-A
+  - '20'
 ---
 
 # Ley para la Coordinación y Control de Organismos Auxiliares del Estado de México
@@ -418,6 +429,6 @@ DECRETO NÚMERO 18 EN SU ARTÍCULO CUARTO. Por el que se reforman los artículos
 
 DECRETO NÚMERO 118 EN SU ARTÍCULO CUARTO- Por el que se reforman los artículos 7; 14 en su fracción IV y 24 en su párrafo segundo, todos de la Ley para la Coordinación y Control de Organismos Auxiliares del Estado de México. Publicado en el Periódico Oficial “Gaceta del Gobierno” el 23 de diciembre de 2019, entrará en vigor el 1 de enero de 2020.
 
-DECRETO NÚMERO 225 ARTÍCULO TERCERO. Se adiciona al artículo 7 un párrafo tercero de la Ley para la Coordinación y Control de Organismos Auxiliares del Estado de México. Publicado en el Periódico Oficial “Gaceta del Gobierno” el 28 de diciembre de 2023, entrando en vigor el 1 de enero de
+DECRETO NÚMERO 225 ARTÍCULO TERCERO. Se adiciona al artículo 7 un párrafo tercero de la Ley para la Coordinación y Control de Organismos Auxiliares del Estado de México. Publicado en el Periódico Oficial “Gaceta del Gobierno” el 28 de diciembre de 2023, entrando en vigor el 1 de enero de 2024.
 
 DECRETO NÚMERO 252 ARTÍCULO CUADRAGÉSIMO SÉPTIMO. Se reforman el artículo 2, el párrafo primero del artículo 3, el párrafo primero del artículo 5, los párrafos primero y segundo del artículo 6, el artículo 13, las fracciones II y XVI del artículo 14, la denominación del Capítulo IV, las fracciones I, II, III, IV y los párrafos segundo y tercero del artículo 23; se adicionan el artículo 14 A y un párrafo segundo al artículo 23, recorriendo el subsecuente, y se derogan las fracciones XVII, XVIII, XIX y XX del artículo 14 de la Ley para la Coordinación y Control de Organismos Auxiliares del Estado de México. Publicado en el Periódico Oficial “Gaceta del Gobierno” el 5 de abril de 2024; entrando en vigor al día siguiente de su publicación en el Periódico Oficial "Gaceta del Gobierno".

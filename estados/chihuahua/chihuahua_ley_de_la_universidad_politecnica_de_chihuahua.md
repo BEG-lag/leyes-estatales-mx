@@ -3,7 +3,7 @@ title: Ley de la Universidad Politécnica de Chihuahua
 slug: chihuahua_ley_de_la_universidad_politecnica_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2016-10-03'
+last_reform: '2025-10-29'
 articles: 49
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/88.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -504,7 +504,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO DÉCIMO SEXTO.- Se reforman los artículos 8, fracción I; 47 y 48 de la Ley de la Universidad Politécnica de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -582,4 +582,4 @@ TÍTULO QUINTO DEL ÓRGANO DE VIGILANCIA CAPÍTULO ÚNICO Del Comisario Público
 
 TRANSITORIOS | DEL PRIMERO AL SÉPTIMO
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO**

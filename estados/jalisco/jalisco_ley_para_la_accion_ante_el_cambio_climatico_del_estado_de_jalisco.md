@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-08-15'
 ---
 
 # Ley para la Acción ante el Cambio Climático del Estado de Jalisco
@@ -2072,7 +2073,7 @@ ROBERTO LÓPEZ LARA
 
 (RÚBRICA)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 30189/LXIV/26
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 30189/LXIV/26**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

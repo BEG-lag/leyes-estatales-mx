@@ -1,5 +1,5 @@
 ---
-title: Participación Ciudadana y Organización Política
+title: Ley Electoral del Estado de Zacatecas
 slug: zacatecas_participacion_ciudadana_y_organizacion_politica
 kind: ley
 jurisdiction: Zacatecas
@@ -12,7 +12,7 @@ audit: publicado
 audit_date: '2026-12-19'
 ---
 
-# Participación Ciudadana y Organización Política
+# Ley Electoral del Estado de Zacatecas
 
 ### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
@@ -7888,7 +7888,7 @@ SECRETARIA
 
 DIP. MARÍA HILDA RAMOS MARTÍNEZ
 
-ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO
+**ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO**
 
 PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (06 DE JUNIO DE 2015). PUBLICACIÓN ORIGINAL.
 

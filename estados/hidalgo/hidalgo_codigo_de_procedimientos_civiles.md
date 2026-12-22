@@ -13,6 +13,9 @@ captured: '2026-10-15'
 audit: coincide
 audit_date: '2026-12-19'
 superseded_by: CNPCF
+numbering_gaps:
+  missing: 0
+  duplicated: 48
 ---
 
 # Código de Procedimientos Civiles para el Estado Libre y Soberano de Hidalgo

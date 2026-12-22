@@ -8,15 +8,31 @@ articles: 33
 source: https://www.congresocdmx.gob.mx/archivo-91faad1cfcc274a34a1159d40a207029ff6345ba.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2025-10-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-10-25'
+  articles:
+  - '4'
+  - '17'
+  - '23'
+- published: '2025-10-28'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-10-29'
+  articles:
+  - '6'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 28-10-2025 que este texto no incluye.
 ---
 
 # Ley Orgánica del Consejo Económico, Social y Ambiental de la Ciudad de México
 
-###### Artículo 1°.
+### TÍTULO PRIMERO · DISPOSICIONES PRELIMINARES
 
-C A P Í T U L O Ú N I C O D i s p o s i c i o n e s G e n e r a l e s
+#### CAPÍTULO ÚNICO · Disposiciones Generales
+
+###### Artículo 1°.
 
 La presente Ley es de orden e interés público y tiene por objeto establecer las bases para la creación, organización y funcionamiento del Consejo Económico, Social y Ambiental de la Ciudad de México, establecido en el artículo 17, apartado C de la Constitución Política de la Ciudad de México.
 
@@ -60,11 +76,11 @@ XVII. Organizaciones Empresariales: A las confederaciones patronales, asociacion
 
 XVIII. Organizaciones de Profesionistas: A los colegios de profesionistas.
 
-T Í T U L O S E G U N D O D E L C O N S E J O E C O N Ó M I C O , S O C I A L Y A M B I E N T A L D E L A C I U D A D D E M É X I C O
+### TÍTULO SEGUNDO · DEL CONSEJO ECONÓMICO, SOCIAL Y AMBIENTAL DE LA CIUDAD DE MÉXICO
+
+#### CAPÍTULO I · Objeto, Funciones y Atribuciones
 
 ###### Artículo 3.
-
-C A P Í T U L O I O b j e t o , F u n c i o n e s y A t r i b u c i o n e s
 
 El Consejo Económico, Social y Ambiental es un Órgano de diálogo social y concertación pública, que colabora con el Gobierno Local, las Alcaldías y el Cabildo en la promoción del desarrollo social incluyente, el cumplimiento de los derechos, el fomento del crecimiento económico sustentable, en la viabilidad y equilibrio fiscales de la Ciudad y el empleo, y la justa distribución del ingreso. A través del Consejo, el Gobierno y las Alcaldías garantizan la participación y coordinación con las organizaciones de la sociedad civil, empresariales, instituciones académicas, de trabajadores y de profesionistas en la constitución de un Estado social y democrático de pleno ejercicio de los derechos con valores de libertad, igualdad, cohesión social y participación ciudadana como una instancia de carácter consultivo y propositivo.
 
@@ -122,9 +138,9 @@ XI. Las demás previstas en otras leyes o reglamentos; y
 
 XII. Las demás análogas al cumplimiento de su objeto.
 
-###### Artículo 6°.
+#### CAPÍTULO II · Integración
 
-C A P Í T U L O I I I n t e g r a c i ó n
+###### Artículo 6°.
 
 El Consejo se integra por personas Consejeras representantes de organizaciones: de la sociedad civil, empresariales, de trabajadores, de profesionistas, de instituciones académicas, de las Alcaldías así como diversas autoridades en la Ciudad de México, en calidad de invitados permanentes según se indica a continuación:
 
@@ -184,9 +200,9 @@ Las personas titulares de las Alcaldías, podrán nombrar a una persona servidor
 
 La participación de los Consejeros en el Consejo tiene el carácter de honorífico y son personas que han destacado por su contribución al desarrollo de la Ciudad.
 
-###### Artículo 8°.
+#### CAPÍTULO III · De los personas integrantes del Consejo
 
-C A P Í T U L O I I I D e l o s p e r s o n a s i n t e g r a n t e s d e l C o n s e j o
+###### Artículo 8°.
 
 Las personas integrantes del Consejo cuentan con las siguientes obligaciones:
 
@@ -232,11 +248,11 @@ VII. Las demás previstas en otras leyes o reglamentos, y
 
 VIII. Las demás análogas al cumplimiento de sus funciones.
 
-T Í T U L O T E R C E R O D E L O S Ó R G A N O S D E L C O N S E J O E C O N Ó M I C O , S O C I A L Y A M B I E N T A L D E L A C I U D A D D E M É X I C O
+### TÍTULO TERCERO · DE LOS ÓRGANOS DEL CONSEJO ECONÓMICO, SOCIAL Y AMBI EN TAL DE LA CIUDAD DE MÉXI CO
+
+#### CAPÍTULO I · De los Órganos Colegiados
 
 ###### Artículo 10.
-
-C A P Í T U L O I D e l o s Ó r g a n o s C o l e g i a d o s
 
 El Consejo cuenta con los siguientes órganos colegiados:
 
@@ -246,9 +262,9 @@ II. El Comité Directivo; y
 
 III. Las Comisiones.
 
-###### Artículo 11.
+#### CAPÍTULO II · De la Asamblea General del Consejo
 
-C A P Í T U L O I I D e l a A s a m b l e a G e n e r a l d e l C o n s e j o
+###### Artículo 11.
 
 La Asamblea General del Consejo es el órgano superior de decisión del Consejo y se integra por la totalidad las personas integrantes.
 
@@ -314,9 +330,9 @@ VII. Pueden ser invitadas a sus sesiones, personas o instituciones reconocidas p
 
 VIII. Ser espacio de interlocución fundada a nivel técnico con grupos o personas interesadas en temas de alto impacto en materias económico, social y ambiental.
 
-###### Artículo 14.
+#### CAPÍTULO III · Del Comité Directivo
 
-C A P Í T U L O I I I D e l C o m i t é D i r e c t i v o
+###### Artículo 14.
 
 El Comité Directivo es el órgano de gobierno del Consejo y se integra por los siguientes miembros:
 
@@ -380,9 +396,9 @@ V. En el caso de empate en la votación de sus Acuerdos la persona Presidente ti
 
 VI. Pueden ser invitadas a sus sesiones, personas o instituciones reconocidas por sus aportaciones en los asuntos a tratar en sus sesiones, las cuales tienen únicamente derecho a voz.
 
-###### Artículo 17.
+#### CAPÍTULO IV · De las Comisiones
 
-C A P Í T U L O I V D e l a s C o m i s i o n e s
+###### Artículo 17.
 
 Las Comisiones son la forma de organización interna, de carácter colegiado, constituidas para el cumplimiento de las funciones y atribuciones del Consejo.
 
@@ -436,9 +452,9 @@ V. En el caso de empate en la votación de sus Acuerdos, la persona Titular de l
 
 VI. Pueden ser invitadas a sus sesiones personas o instituciones reconocidas por sus aportaciones en los asuntos a tratar, las cuales tienen únicamente derecho a voz.
 
-###### Artículo 20.
+#### CAPÍTULO V · De los Órganos Unipersonales
 
-C A P Í T U L O V D e l o s Ó r g a n o s U n i p e r s o n a l e s
+###### Artículo 20.
 
 El Consejo cuenta con los siguientes órganos unipersonales:
 
@@ -448,7 +464,7 @@ II. La Secretaría Técnica de la Asamblea General del Consejo y la Secretaría 
 
 III. Las personas Titulares de las Comisiones, y las Secretarías Técnicas de las Comisiones.
 
-C A P Í T U L O V I D e l a p e r s o n a P r e s i d e n t e d e l a A s a m b l e a G e n e r a l y P r e s i d e n t e d e l C o m i t é D i r e c t i v o
+#### CAPÍTULO VI · De la persona Presidente de la Asamblea General y Presidente del Comité Directivo
 
 ###### Artículo 21.
 
@@ -494,7 +510,7 @@ o) Las demás previstas en otras leyes o reglamentos; y
 
 p) Las demás análogas al cumplimiento de sus funciones.
 
-C A P Í T U L O V I I D e l S e c r e t a r i o T é c n i c o d e l a A s a m b l e a G e n e r a l d e l C o n s e j o y S e c r e t a r i o T é c n i c o d e l C o m i t é D i r e c t i v o
+#### CAPÍTULO VII · Del Secretario Técnico de la Asamblea General del Consejo y Secretario Técnico del Comité Directivo
 
 ###### Artículo 23.
 
@@ -532,9 +548,9 @@ k) Las demás previstas en otras leyes o reglamentos; y
 
 l) Las demás análogas al cumplimiento del objeto de sus funciones.
 
-###### Artículo 25.
+#### CAPÍTULO VIII · De las personas titulares de las Comisiones
 
-C A P Í T U L O V I I I D e l a s p e r s o n a s t i t u l a r e s d e l a s C o m i s i o n e s
+###### Artículo 25.
 
 Las personas titulares de las Comisiones son las y los Consejeros encargados de coordinar los trabajos de investigación, consulta, análisis, debate y, en su caso, de propuesta de los asuntos que son consultados al Consejo o de aquellos que son de interés estratégico para la Ciudad, de acuerdo de la Comisión de que se trate.
 
@@ -576,9 +592,9 @@ m) Las demás previstas en otras leyes o reglamentos; y
 
 n) Las demás análogas al cumplimiento de sus funciones.
 
-###### Artículo 27.
+C A P Í T U L O I X De las personas Secretarias Técnicas de las Comisiones
 
-C A P Í T U L O I X D e l a s p e r s o n a s S e c r e t a r i a s T é c n i c a s d e l a s C o m i s i o n e s
+###### Artículo 27.
 
 Las personaa Secretarias Técnicas de cada Comisión coordinan el trabajo administrativo y operativo de las Comisiones.
 
@@ -614,11 +630,11 @@ k) Las demás previstas en otras leyes o reglamentos; y
 
 l) Las demás análogas al cumplimiento de sus funciones.
 
-T Í T U L O C U A R T O D E L F O N D O P A R A E L D E S A R R O L L O E C O N Ó M I C O , S O C I A L Y A M B I E N T A L D E L A C I U D A D D E M É X I C O
+### TÍTULO CUARTO · DEL FONDO PARA EL DESARROLLO ECONÓMICO, SOCIAL Y AMBI EN TAL DE LA CIUDAD DE MÉXI CO
+
+#### CAPÍTULO ÚNICO · De la administración y ejercicio de los recursos del Consejo
 
 ###### Artículo 29.
-
-C A P Í T U L O Ú N I C O D e l a a d m i n i s t r a c i ó n y e j e r c i c i o d e l o s r e c u r s o s d e l C o n s e j o
 
 El Consejo para el cumplimiento de su objeto y para el ejercicio de sus funciones y atribuciones, contará con un Fideicomiso Público denominado Fondo para el Desarrollo Económico, Social y Ambiental de la Ciudad de México, el cual administrará y ejercerá los recursos que le sean asignados por el Congreso de la Ciudad de México, así como cualquier otra fuente de financiamiento prevista en la legislación aplicable.
 
@@ -710,7 +726,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los treinta y un dí
 
 Con fundamento en lo dispuesto por los artículos 122, Apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2, 3, fracciones XVII y XVIII, 7, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los diecinueve días del mes de junio del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, JOSÉ LUIS BEATO GONZÁLEZ.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUÍZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, HAYDEÉ SOLEDAD ARAGÓN MARTÍNEZ.- FIRMA.- EL SECRETARIO DE TURISMO, CARLOS MACKINLAY GROHMANN.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 6 DE LA LEY ORGÁNICA DEL CONSEJO, ECONÓMICO, SOCIAL Y AMBIENTAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 08 DE ENERO DEL 2020.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 6 DE LA LEY ORGÁNICA DEL CONSEJO, ECONÓMICO, SOCIAL Y AMBIENTAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 08 DE ENERO DEL 2020.**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México. ´
 
@@ -724,7 +740,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los siete días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los cinco días del mes diciembre del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.
 
-TRANSITORIO DEL DECRETO SE REFORMA EL PÁRRAFO PRIMERO, ASÍ COMO LAS FRACCIONES I A LA V DEL APARTADO A; SE ADICIONA LA FRACCIÓN III, SE REFORMA LA FRACCIÓN I Y SE RECORREN LAS FRACCIONES SUBSECUENTES Y SE ADICIONAN LAS FRACCIONES XI Y XII DEL APARTADO B, TODO DEL ARTÍCULO 6º DE LA LEY ORGÁNICA DEL CONSEJO ECONÓMICO, SOCIAL Y AMBIENTAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 27 DE DICIEMBRE DE 2021.
+**TRANSITORIO DEL DECRETO SE REFORMA EL PÁRRAFO PRIMERO, ASÍ COMO LAS FRACCIONES I A LA V DEL APARTADO A; SE ADICIONA LA FRACCIÓN III, SE REFORMA LA FRACCIÓN I Y SE RECORREN LAS FRACCIONES SUBSECUENTES Y SE ADICIONAN LAS FRACCIONES XI Y XII DEL APARTADO B, TODO DEL ARTÍCULO 6º DE LA LEY ORGÁNICA DEL CONSEJO ECONÓMICO, SOCIAL Y AMBIENTAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 27 DE DICIEMBRE DE 2021.**
 
 PRIMERO. Remítase a la Jefatura de Gobierno para efectos de su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -734,7 +750,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los catorce días de
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintiseis días del mes diciembre del año dos mil veintiuno.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE ADICIONA UN PÁRRAFO AL APARTADO B, DEL ARTÍCULO 6º DE LA LEY ORGÁNICA DEL CONSEJO ECONÓMICO, SOCIAL Y AMBIENTAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 21 DE OCTUBRE DE 2022.
+**TRANSITORIO DEL DECRETO POR EL QUE SE ADICIONA UN PÁRRAFO AL APARTADO B, DEL ARTÍCULO 6º DE LA LEY ORGÁNICA DEL CONSEJO ECONÓMICO, SOCIAL Y AMBIENTAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 21 DE OCTUBRE DE 2022.**
 
 PRIMERO.- Remítase a la Persona Titular de la Jefatura de Gobierno de la Ciudad de México para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

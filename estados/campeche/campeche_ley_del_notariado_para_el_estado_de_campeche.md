@@ -3,13 +3,15 @@ title: Ley del Notariado para el Estado de Campeche
 slug: campeche_ley_del_notariado_para_el_estado_de_campeche
 kind: ley
 jurisdiction: Campeche
-last_reform: '2009-06-09'
+last_reform: '2009-06-16'
 articles: 150
 source: https://legislacion.congresocam.gob.mx/~documents/leyes/ley-del-notariado-para-el-estado-de-campeche/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2009-06-09'
+audit_note: La abrogó la Ley del Notariado para el Estado de Campeche (decreto 328, Periódico Oficial, 10-12-2026), que rige desde el 11-12-2026 y no está en este acervo. De la anterior sólo siguen los artículos 32, 33 y 34, para las sucesiones ante notario, mientras entra en vigor el Código Nacional de Procedimientos Civiles y Familiares.
 ---
 
 # Ley del Notariado para el Estado de Campeche

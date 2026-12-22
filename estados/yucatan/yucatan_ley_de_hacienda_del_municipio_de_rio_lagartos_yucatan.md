@@ -4,12 +4,14 @@ slug: yucatan_ley_de_hacienda_del_municipio_de_rio_lagartos_yucatan
 kind: ley
 jurisdiction: Yucatán
 last_reform: '2025-12-31'
-articles: 197
+articles: 202
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/75e1bc_LEY%20DE%20HACIENDA%20RIO%20LAGARTOS%20(Ult%20ref%2031%2012%2025).docx
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-31'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Hacienda del Municipio de Río Lagartos, Yucatán
@@ -1830,15 +1832,25 @@ Son sujetos obligados los propietarios, transportistas o concesionarios de vehí
 
 Objeto. Establecer el Derecho por uso de infraestructura Vehicular de Carga a las Comisarías del Municipio para financiar conservación vial, mantenimiento y reparación de accesos viales, mitigación de impactos por tránsito pesado y limpieza asociada a la actividad de carga y descarga.
 
-Artículo 143 Sexdecies.- Base y tarifa. La base será por entrada de vehículo de carga al perímetro de la Comisaría destinada a operaciones, considerándose cada acceso válido por un periodo de hasta 24 horas. Se establece como tarifa referencial: \$200.00 (ciento cincuenta pesos 00/100 M.N.) por vehículo por acceso; vehículos de carga ligera tendrán tarifa reducida del 50%. Las tarifas podrán ajustarse mediante estudio técnico y aprobación del Cabildo.
+###### Artículo 143 Sexdecies.
 
-Artículo 143 Septdecies.- Mecanismo de cobro. El cobro podrá realizarse en puntos de control y casetas habilitados por el Ayuntamiento, mediante taquillas físicas o terminales electrónicas, o por sistemas electrónicos de registro y facturación anticipada a cargo de la empresa transportista, con registro de placas y constancia de pago.
+Base y tarifa. La base será por entrada de vehículo de carga al perímetro de la Comisaría destinada a operaciones, considerándose cada acceso válido por un periodo de hasta 24 horas. Se establece como tarifa referencial: \$200.00 (ciento cincuenta pesos 00/100 M.N.) por vehículo por acceso; vehículos de carga ligera tendrán tarifa reducida del 50%. Las tarifas podrán ajustarse mediante estudio técnico y aprobación del Cabildo.
 
-Artículo 143 Octodecies.- Exenciones. Podrán establecerse exenciones o bonificaciones para vehículos de emergencia, autoridades o transportes de carácter esencial, previa acreditación ante la Tesorería.
+###### Artículo 143 Septdecies.
 
-Artículo 143 Novodecies.- Destino de recursos. Los ingresos se aplicarán a un “Programa de Conservación Vial y Manejo de Residuos del municipio destinado a reparación de vialidades, señalética, control de polvo, limpieza y mitigación de impactos por tráfico pesado.
+Mecanismo de cobro. El cobro podrá realizarse en puntos de control y casetas habilitados por el Ayuntamiento, mediante taquillas físicas o terminales electrónicas, o por sistemas electrónicos de registro y facturación anticipada a cargo de la empresa transportista, con registro de placas y constancia de pago.
 
-Artículo 143 Vicies.- Sanciones. La falta de pago o la presentación de información falsa dará lugar a sanciones administrativas de 10 a 30 UMAs, retención temporal del vehículo y demás medidas previstas en la Ley.
+###### Artículo 143 Octodecies.
+
+Exenciones. Podrán establecerse exenciones o bonificaciones para vehículos de emergencia, autoridades o transportes de carácter esencial, previa acreditación ante la Tesorería.
+
+###### Artículo 143 Novodecies.
+
+Destino de recursos. Los ingresos se aplicarán a un “Programa de Conservación Vial y Manejo de Residuos del municipio destinado a reparación de vialidades, señalética, control de polvo, limpieza y mitigación de impactos por tráfico pesado.
+
+###### Artículo 143 Vicies.
+
+Sanciones. La falta de pago o la presentación de información falsa dará lugar a sanciones administrativas de 10 a 30 UMAs, retención temporal del vehículo y demás medidas previstas en la Ley.
 
 #### CAPÍTULO III · Contribuciones Especiales
 
@@ -2208,7 +2220,7 @@ Artículo segundo.- En lo no previsto por la Ley de Hacienda del Municipio de R�
 
 Artículo Tercero.- Se abroga la Ley de Hacienda del Municipio de Río Lagartos, Yucatán, publicada en el Diario Oficial del Gobierno del Estado de Yucatán, el 30 de diciembre de 2014, mediante Decreto número 247.
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 
@@ -2266,7 +2278,7 @@ Artículo décimo segundo.- Se reforman los artículos 31, 32, 41, 67; se adicio
 
 Artículo décimo tercero. Se reforma la fracción V y se adicionan las fracciones VII y VIII al artículo 27; se reforma el cuarto párrafo del artículo 37; se adiciona el artículo 118 bis; se reforma el artículo 119, se adicionan los artículos 124-I, 124-J y 124-K, todos de la Ley de Hacienda del municipio de Ticul, Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero.- Este decreto entrará en vigor el día primero de enero del año dos mil veintiséis, previa publicación en el Diario Oficial del Gobierno del Estado de Yucatán.
 

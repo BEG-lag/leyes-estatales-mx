@@ -8,11 +8,15 @@ articles: 40
 source: https://www.congresocdmx.gob.mx/archivo-49839514e43c66a3f7fe395bdad5e1240ea0e43e.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
+congress_last_reform: '2017-07-05'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley de Prevención Social del Delito y la Violencia para el Distrito Federal
+
+#### CAPÍTULO PRIMERO · Disposiciones Generales
 
 ###### Artículo 1.
 
@@ -80,9 +84,7 @@ X. Programa Preventivo: El Programa para la Prevención Social del Delito y la V
 
 En lo no previsto por la presente Ley, se aplicarán, conforme a su naturaleza y de forma supletoria, las disposiciones contenidas en la Ley General para la Prevención Social del Delito y la Violencia.
 
-C A P Í T U L O S E G U N D O
-
-Á m b i t o s d e l a P r e v e n c i ó n S o c i a l d e l D e l i t o y l a V i o l e n c i a
+#### CAPÍTULO SEGUNDO · Ámbitos de la Prevención Social del Delito y la Violencia
 
 ###### Artículo 7.
 
@@ -162,11 +164,9 @@ La atención inmediata y efectiva a víctimas del delito y la violencia, en tér
 
 La impartición de justicia por la comisión de infracciones administrativas estará sujeta a lo previsto en la Ley de Cultura Cívica del Distrito Federal.
 
-C A P Í T U L O T E R C E R O D e l a s I n s t a n c i a s d e C o o r d i n a c i ó n
+#### CAPÍTULO TERCERO · De las Instancias de Coordinación
 
-S e c c i ó n P r i m e r a
-
-D e l C o n s e j o d e P r e v e n c i ó n S o c i a l d e l D e l i t o y l a V i o l e n c i a d e l D i s t r i t o F e d e r a l
+##### Sección Primera · Del Consejo de Prevención Social del Delito y la Violencia del Distrito Federal
 
 ###### Artículo 14.
 
@@ -284,7 +284,7 @@ X. Informar a la sociedad sobre sus actividades, e indicar los ámbitos de acci�
 
 XI. Las demás establecidas en la presente Ley.
 
-S e c c i ó n S e g u n d a A t r i b u c i o n e s d e l o s i n t e g r a n t e s d e l C o n s e j o
+##### Sección Segunda · Atribuciones de los integrantes del Consejo
 
 ###### Artículo 17.
 
@@ -344,9 +344,7 @@ V. Presentar al Consejo la información relativa al cumplimiento de las atribuci
 
 VI. Las demás que le encomiende el Consejo.
 
-S e c c i ó n T e r c e r a
-
-D e l o s C o n s e j o s D e l e g a c i o n a l e s p a r a l a P r e v e n c i ó n S o c i a l d e l D e l i t o y l a V i o l e n c i a
+##### Sección Tercera · De los Consejos Delegacionales para la Prevención Social del Delito y la Violencia
 
 ###### Artículo 21.
 
@@ -370,7 +368,7 @@ Los mecanismos de trabajo a nivel delegacional considerarán la participación c
 
 Asimismo, se establecerá un vínculo de participación directa con los órganos de representación vecinal electos conforme a la Ley de Participación Ciudadana, con el propósito de acordar estrategias de acción e implementación de programas en materia de prevención social del Delito y la Violencia.
 
-C A P Í T U L O C UA R T O D e l a C o o r d i n a c i ó n d e P r o g r a m a s
+#### CAPÍTULO CUARTO · De la Coordinación de Programas
 
 ###### Artículo 24.
 
@@ -416,11 +414,9 @@ VIII. Impulsar la participación ciudadana y comunitaria en la Prevención Socia
 
 El Gobierno de Ciudad de México, atenderá el desarme voluntario, a través de las acciones y/o Programas conforme a los lineamientos que la Secretaría de Desarrollo Social emita para su implementación.
 
-C A P Í T U L O Q U I N T O
+#### CAPÍTULO QUINTO · Del Programa Preventivo para la Prevención Social del Delito y la Violencia del Distrito Federal
 
-D e l P r o g r a m a P r e v e n t i v o p a r a l a P r e v e n c i ó n S o c i a l d e l D e l i t o y l a V i o l e n c i a d e l D i s t r i t o F e d e r a l
-
-S e c c i ó n P r i m e r a D e s u N a t u r a l e z a y O b j e t i v o s
+##### Sección Primera · De su Naturaleza y Objetivos
 
 ###### Artículo 27.
 
@@ -448,7 +444,7 @@ VIII. El desarrollo de estrategias de Prevención Social del Delito y la Violenc
 
 IX. El monitoreo y evaluación continuos.
 
-S e c c i ó n S e g u n d a D e l a E v a l u a c i ó n
+##### Sección Segunda · De la Evaluación
 
 ###### Artículo 29.
 
@@ -464,7 +460,7 @@ Para la evaluación de las acciones referidas en los programas, se convocará a 
 
 Los resultados de las evaluaciones determinarán la continuidad de los programas.
 
-S e c c i ó n T e r c e r a D e l a P a r t i c i p a c i ó n C i u d a d a n a y C o m u n i t a r i a
+##### Sección Tercera · De la Participación Ciudadana y Comunitaria
 
 ###### Artículo 31.
 
@@ -492,7 +488,7 @@ El Secretario Ejecutivo coordinará y fomentará las políticas que impulsen la 
 
 El Consejo dará respuesta debida a los planteamientos que le formule la ciudadanía, en términos de la Ley de Participación Ciudadana.
 
-C A P Í T U L O S E X T O D e l a s S a n c i o n e s
+#### CAPÍTULO SEXTO · De las Sanciones
 
 ###### Artículo 37.
 
@@ -506,7 +502,7 @@ La Dependencia o Entidad del Gobierno o las Delegaciones que haya impuesto algun
 
 El Secretario Ejecutivo dará cuenta al Consejo con las sanciones que se impongan, en la siguiente sesión que sea convocada.
 
-C A P Í T U L O S É P T I M O D i s p o s i c i o n e s C o m p l e m e n t a r i a s
+#### CAPÍTULO SÉPTIMO · Disposiciones Complementarias
 
 ###### Artículo 39.
 
@@ -528,7 +524,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los nueve días del m
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los seis días del mes de octubre del año dos mil catorce.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, DR. MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- EL SECRETARIO DE GOBIERNO, HÉCTOR SERRANO CORTÉS.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE PREVENCIÓN SOCIAL DEL DELITO Y LA VIOLENCIA PARA EL DISTRITO FEDERAL; DE LA LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL; DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL Y DE LA LEY ORGÁNICA DE LA SECRETARÍA DE SEGURIDAD PÚBLICA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 05 DE JULIO DE 2017.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE PREVENCIÓN SOCIAL DEL DELITO Y LA VIOLENCIA PARA EL DISTRITO FEDERAL; DE LA LEY DE DESARROLLO SOCIAL PARA EL DISTRITO FEDERAL; DE LA LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL Y DE LA LEY ORGÁNICA DE LA SECRETARÍA DE SEGURIDAD PÚBLICA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 05 DE JULIO DE 2017.**
 
 PRIMERO.- El presente Decreto entrara en vigor el día siguiente de su publicación en la gaceta oficial de Ciudad de México.
 

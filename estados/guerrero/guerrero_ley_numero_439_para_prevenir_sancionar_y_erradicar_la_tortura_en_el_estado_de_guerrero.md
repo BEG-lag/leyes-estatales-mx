@@ -3,7 +3,6 @@ title: Ley Número 439 para Prevenir, Sancionar y Erradicar la Tortura en el Est
 slug: guerrero_ley_numero_439_para_prevenir_sancionar_y_erradicar_la_tortura_en_el_estado_de_guerrero
 kind: ley
 jurisdiction: Guerrero
-last_reform: '2014-01-15'
 articles: 21
 source: https://congresogro.gob.mx/legislacion/ordinarias/ARCHI/LEY-PARA-PREVENIR-SANCIONAR-Y-ERRADICAR-LA-TORTURA-EN-EL-ESTADO-DE-GUERRERO-439-2021-03-10.pdf
 publisher: H. Congreso del Estado de Guerrero
@@ -14,145 +13,11 @@ audit_date: '2026-12-19'
 
 # Ley Número 439 para Prevenir, Sancionar y Erradicar la Tortura en el Estado de Guerrero
 
+#### CAPÍTULO I · Disposiciones generales
+
 ###### Artículo 1.
 
 Las disposiciones de la presente Ley son de orden público y de interés general, y tienen por objeto prevenir, sancionar y erradicar la tortura y otros tratos o penas crueles, inhumanos o degradantes en el Estado de Guerrero.
-
-Por lo que respecta al artículo 2 de la iniciativa, relativa al glosario, se elimina el concepto de tortura, en virtud de que al ser un tipo penal, sus elementos se consideran descritos en los artículos 5, 6 y 7 de la iniciativa que establecen como delitos la tortura y sus equiparados y derivado de ello, se recorre la numeración de las fracciones; asimismo se elimina del concepto de daño moral el señalamiento de cuando se presume que existe éste, al considerarse que tal disposición es sustancial y no materia de definición del concepto sino del cuerpo de la ley; asimismo se modifica la redacción de los conceptos de alteración en la salud psicoemocional y alteración psicosocial para dar claridad a su contenido, quedando de la siguiente manera:
-
-I. Víctima: La persona sobre la cual se inflijan penas o sufrimientos físicos, mentales, sexuales o métodos tendientes a anular su personalidad, disminuir su capacidad física o mental, o socavar su salud sexual, aunque no causen dolor físico o angustia psíquica;
-
-II. Victima(s) indirecta(s): los familiares de la víctima de tortura, que se ven obligados a padecer un rápido proceso de organización-reorganización, que con frecuencia provoca el traslado abrupto de responsabilidades, que se reflejan en la búsqueda de supervivencia física y material, las necesidades emocionales y los efectos psicosociales producidos por la situación de la víctima directa, el miedo y el temor; y dentro del ámbito social y comunitario, el redimensionamiento del tejido social y del entorno de violencia, por la situación de tortura de uno o varios de sus miembros;
-
-III. Daño moral: la afectación que una persona sufre en sus sentimientos, afectos, creencias, decoro, honor, reputación, vida privada, configuración y aspecto físicos, o bien en la consideración que de sí misma tienen los demás;
-
-IV. Violencia sexual: actos sexuales y lascivos forzados, usando la fuerza física, la amenaza o la coacción; esta última entendida como la causada por temor a la violencia, la intimidación, la detención, la opresión psicológica o el abuso de poder en contra de la víctima u otra persona o aprovechando el entorno coercitivo;
-
-V. Alteración en la salud psicoemocional: Todas las afectaciones que provoquen en quien las recibe angustia, alteración autocognitiva y autovalorativa en las áreas que integran su autoestima, o alteraciones en alguna esfera o área de la estructura psíquica del receptor de la violencia;
-
-VI. Alteración psicosocial: todas las afectaciones a una comunidad receptora de la situación de tortura de uno o varios de sus miembros, que comparten la desestabilización y el deterioro de su tejido social, generando diversas reacciones frente a la población que recibe la tortura y hacia la comunidad misma;
-
-VII. Secuelas: los daños que como consecuencia de la tortura, dejan rastros en la salud física, psicoemocional, sexual o psicológica de la víctima, las cuales pueden ser devastadoras y perdurar durante muchos años, o permanentemente, afectando no solo a las víctimas sino también a sus familiares;
-
-VIII. Adulto mayor: persona que ha rebasado los sesenta y cinco años de edad;
-
-IX. Menor: persona menor de dieciocho años de edad;
-
-X. Protocolo de Estambul: Manual para la investigación y documentación eficaces de la tortura y otros tratos o penas crueles, inhumanos o degradantes;
-
-XI. Ley Estatal: La Ley para Prevenir, Sancionar y Erradicar la Tortura en el Estado de Guerrero; y
-
-XII. Comité Técnico: El Comité Técnico de Análisis y Evaluación.
-
-Por lo que respecta al artículo 3 de la iniciativa, se elimina del texto del primer párrafo, la afirmación que con los programas o procedimientos que se proponen es suficiente garantizar a las víctimas el acceso a la justicia, para quedar como sigue:
-
-Artículo 3. Las dependencias, órganos e instituciones del estado relacionados con la procuración e impartición de justicia, llevarán a cabo programas y establecerán procedimientos para:
-
-Cabe hacer notar que en la iniciativa enviada por ejecutivo estatal se omitió el artículo que debería estar marcado con el numeral cuatro.
-
-Tratándose del artículo 9 de la iniciativa, atendiendo al sentido garantista de la ley, se incorporan las disposiciones de que la víctima del delito pueda ser reconocido o examinado por un médico de su elección; que la solicitud de reconocimiento además de la víctima puede ser hecha también por su defensor o por un tercero y que dicho examen debe realizarse a más tardar en un plazo de 24 horas a partir de realizada la solicitud. Asimismo, por técnica legislativa el artículo se divide a su vez en tres artículos al contener diferentes ideas y conceptualizaciones, recorriéndose en consecuencia la numeración de los artículos subsecuentes, quedando de la siguiente manera:
-
-Artículo 8. En el caso de que la víctima del delito de tortura lo solicite, será examinada en un plazo que no exceda de 24 horas a partir del momento de la solicitud, por perito médico legista y perito en psicología; o si lo requiere, además de los anteriores, por especialista en la materia que sea necesario o por un facultativo de su elección.
-
-Tanto los peritos, como el especialista en la materia, quedarán obligados a expedir de inmediato el certificado o dictamen correspondiente, y en caso de apreciar que se han infligido dolores o sufrimientos de los comprendidos en el delito de tortura, deberá hacerlo del conocimiento de la autoridad competente.
-
-Artículo 9. Los peritos o especialistas solicitados por la víctima, por su representante o un tercero interesado, deberán tener conocimientos en las ciencias de la psicología, de la medicina, y de preferencia, conocimientos, práctica y experiencia con personas que han sido víctimas de tortura.
-
-En el caso de que el detenido o reo perteneciese a grupo indígena, deberá contar con un traductor intérprete certificado.
-
-Artículo 10. Los especialistas que intervengan en los casos de tortura, deberán hacerlo con base en lo establecido en el Protocolo de Estambul.
-
-Por lo que respecta al artículo 11 de la iniciativa, se precisa que la confesión o información obtenida mediante tortura no se admita como prueba, ello atendiendo a la regla fundamental en materia de prevención de actos de tortura plasmada en el artículo 10 de la Convención Interamericana para Prevenir y Sancionar la Tortura que establece que ninguna declaración que se compruebe haber sido obtenida mediante tortura podrá ser admitida como medio de prueba en un proceso, salvo en el que se siga contra la persona o personas acusadas de haberla obtenido mediante actos de tortura y únicamente como prueba de que por ese medio el acusado obtuvo tal declaración, con tal disposición se persigue un doble propósito: primero, eliminar el principal incentivo para torturar como lo es la extracción de una confesión para fines de investigación; y segundo, eliminar fuentes de prueba que no son confiables, toda vez que las declaraciones hechas bajo tortura por lo general no corresponden a la realidad de los hechos que se investigan.
-
-En ese mismo sentido, se adiciona un artículo que sería el 13, en el que se incorpora por considerarlo sustancial, la disposición procesal y criterio de la Suprema Corte de Justicia de la Nación de que no tiene valor probatorio, la confesión rendida ante una autoridad policiaca, ni la rendida ante el Ministerio Público o autoridad judicial, sin la presencia del defensor o persona de confianza del inculpado y, en su caso, del traductor, quedando como sigue:
-
-Artículo 12. Ninguna confesión o información que haya sido obtenida mediante tortura o tratos crueles, degradantes e inhumanos podrá invocarse como prueba.
-
-Artículo 13. No tendrá valor probatorio alguno la confesión rendida ante una autoridad policiaca; ni la rendida ante el Ministerio Público o autoridad judicial, sin la presencia del defensor o persona de confianza del inculpado y, en su caso, del traductor.
-
-Por cuanto al artículo 12 de la iniciativa, se modifica la redacción de su párrafo primero para darle claridad a su contenido, precisando que el listado contenido son supuestos o casos en los que procede la reparación del daño e indemnización de los perjuicios causados a la víctima o a sus dependientes económicos, y no elementos de los mismos, adicionándose en éstos, el caso de la incapacidad laboral, para quedar como sigue:
-
-Artículo 14. El responsable de la comisión de alguno de los delitos previstos en la presente Ley, estará obligado a cubrir a la víctima de tortura los gastos de asesoría legal, médicos, funerarios, de rehabilitación o de cualquier otra índole, que se hayan erogado como consecuencia del delito. Asimismo, estará obligado a reparar el daño y a indemnizar por los perjuicios causados a la víctima o a sus dependientes económicos, en los siguientes casos:
-
-IX. Incapacidad laboral; y
-
-X. Daño moral.
-
-Tratándose del artículo 13, por técnica legislativa se divide en dos artículos por contener dos disposiciones diversas, eliminándose del ahora artículo 16, la disposición de considerar a los municipios como subsidiarios de la reparación del daño, toda vez que como la exposición de motivos lo argumenta, el ámbito donde se comete el delito de tortura es en los órganos de procuración de justicia, aunado a ello, se contempla ya la norma federal del mando único de la policía, quedando de la siguiente manera:
-
-Artículo 15. Respecto a la cuantificación de la reparación del daño, se debe tomar en cuenta lo siguiente:
-
-I. Las cuestiones económicas se calcularán según la pérdida económica real;
-
-II. La cobertura económica para la rehabilitación física y psicológica de la víctima y sus familiares;
-
-III. Los daños morales, lo cual equivale a calcular el sufrimiento causado a la persona o a su familia, o a ambas, y atribuirle un valor económico; y
-
-IV. La búsqueda de formas apropiadas y eficaces de compensar las consecuencias de las violaciones sufridas por comunidades en que sus miembros hayan sido sometidos a tortura, tratos crueles, inhumanos o degradantes.
-
-Artículo 16. El Estado responderá subsidiariamente de la reparación del daño, cuando el delito sea cometido por servidores públicos.
-
-Por lo que respecta al artículo 15 de la iniciativa, se elimina la disposición de considerar como norma supletoria la Ley que crea la Comisión de Defensa de los Derechos Humanos y Establece el Procedimiento en Materia de Desaparición Involuntaria de Personas porque la presente ley deroga los artículos que tiene relación con la figura jurídica de la tortura, para quedar como sigue:
-
-Artículo 18. En todo lo no previsto por esta ley, serán aplicables las disposiciones de los Códigos Penal y de Procedimientos Penales, ambos del Estado de Guerrero.
-
-Tratándose de los artículos 16, 17 y 18 de la iniciativa relativas al Comité Técnico de Análisis y Evaluación dadas las atribuciones conferidas a éste, se considera importante la inclusión en su integración del Poder Legislativo a través de los Presidentes de sus Comisiones de Derechos Humanos y de Justicia y que la Presidencia del mismo recaiga en el organismo protector de los derechos humanos. Asimismo que los académicos y los representantes de las organizaciones civiles que integrarán al Comité sean nombrados bajo el sistema de pesos y contrapesos, esto es, se encuentren involucrados en su designación dos de los poderes del Estado, el Ejecutivo que los propone y Legislativo que los nombra, en ese sentido para darle autonomía al Comité se suprime la disposición de que el reglamento de la ley, los protocolos y lineamientos tengan que ser sometidos al Ejecutivo del Estado para quedar como sigue:
-
-Artículo 19. Se crea el Comité Técnico de Análisis y Evaluación, como instancia técnica de examen y seguimiento de los casos de tortura, el cual estará integrado por:
-
-I. El Presidente de la Comisión de Defensa de los Derechos Humanos del Estado de Guerrero;
-
-II. Los Presidentes de las Comisiones de Derechos Humanos, de Justicia e Instructora del H. Congreso del Estado;
-
-III. El Presidente del Tribunal Superior de Justicia del Estado;
-
-IV. El Secretario General de Gobierno;
-
-V. El Secretario de Seguridad Pública y Protección Civil;
-
-VI. El Procurador General de Justicia del Estado;
-
-VII. El Ombudsman de la Universidad Autónoma de Guerrero.
-
-VIII. Un representante de la sociedad civil con experiencia en derechos humanos.
-
-El representante de la sociedad civil será designado por el Congreso del Estado de una terna propuesta por el Titular del Ejecutivo del Estado; por un período de dos años, pudiendo ser ratificado por otro período igual.
-
-La Presidencia del Comité Técnico recaerá en el titular de la Comisión de Defensa de los Derechos Humanos del Estado de Guerrero.
-
-Artículo 20. El Comité Técnico sesionará dos veces al año de manera ordinaria, y de manera extraordinaria las veces que resulten necesarias, previa convocatoria que se haga a sus integrantes, con un mínimo de cinco días hábiles de anticipación.
-
-Los integrantes del Comité podrán designar para su representación en las sesiones a un suplente, quien deberá tener un cargo mínimo de director de área o equivalente, quien tendrá derecho a voz y voto.
-
-Las determinaciones se tomarán por mayoría de votos, y en caso de empate, la Presidencia del Comité Técnico tendrá voto de calidad.
-
-Artículo 21. El Comité Técnico de Análisis y Evaluación, tendrá las atribuciones siguientes:
-
-VI. Elaborar y aprobar el reglamento de la Ley, los protocolos y demás lineamientos de la materia;
-
-Por último, relativo a los artículos transitorios se realizaron las adecuaciones acordes a las modificaciones efectuadas, resaltando los plazos para la instalación y cumplimiento de las obligaciones del Comité Técnico de Análisis y Evaluación, quedando de la siguiente manera:
-
-Primero. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Guerrero.
-
-Segundo. A la entrada en vigor de la presente Ley, quedan derogados los artículos 53 y 54 de la Ley que crea la Comisión de Defensa de los Derechos Humanos y Establece el Procedimiento en Materia de Desaparición Involuntaria de Personas.
-
-Tercero. El Comité Técnico de Análisis y Evaluación, deberá instalarse dentro de los sesenta días siguientes a la entrada en vigor de la presente Ley.
-
-Cuarto. El Comité Técnico de Análisis y Evaluación dentro de los sesenta días contados a partir de su instalación, analizará y aprobará el protocolo especializado para la investigación del delito de tortura propuesto por la Procuraduría General de Justicia del Estado.
-
-Quinto. El Comité Técnico de Análisis y Evaluación dentro de los ciento ochenta días a la entrada en vigencia de la presente Ley, elaborará y aprobará el Reglamento de la Ley, el cual será publicado en el Periódico Oficial del Gobierno del Estado para conocimiento general”.
-
-Que en sesiones de fecha 15 de enero del 2014, el Dictamen en desahogo recibió primera y dispensa de la segunda lectura, respectivamente, por lo que en términos de lo establecido en el artículo 138 de la Ley Orgánica del Poder Legislativo del Estado de Guerrero, la Presidencia de la Mesa Directiva, habiendo sido fundado y motivado el Dictamen con proyecto de Ley, al no existir votos particulares en el mismo y no haber registro en contra en la discusión, procedió a someterlo a votación, aprobándose por unanimidad de votos.
-
-Que aprobado en lo general el Dictamen, se sometió en lo particular y no habiéndose presentado reserva de artículos, la Presidencia de la Mesa Directiva del Honorable Congreso del Estado realizó la Declaratoria siguiente: “En virtud de que no existe reserva de artículos, esta Presidencia en términos del artículo 137, párrafo primero de nuestra Ley Orgánica, tiene por aprobado el Dictamen con proyecto de Ley para Prevenir, Sancionar y Erradicar la Tortura en el Estado de Guerrero. Emítase la Ley correspondiente y remítase a las Autoridades competentes para los efectos legales conducentes”.
-
-Por lo anteriormente expuesto y con fundamento en lo dispuesto en los artículos 47 fracción I de la Constitución Política Local y 8 fracción I de la Ley Orgánica del Poder Legislativo en vigor, el Honorable Congreso del Estado, decreta y expide la siguiente:
-
-LEY NÚMERO 439 PARA PREVENIR, SANCIONAR Y ERRADICAR LA TORTURA EN EL ESTADO DE GUERRERO.
-
-#### CAPÍTULO I · Disposiciones generales
-
-Artículo 1. Las disposiciones de la presente Ley son de orden público y de interés general, y tienen por objeto prevenir, sancionar y erradicar la tortura y otros tratos o penas crueles, inhumanos o degradantes en el Estado de Guerrero.
 
 ###### Artículo 2.
 

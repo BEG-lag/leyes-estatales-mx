@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-11-06'
 ---
 
 # Ley para la Protección y Preservación del Ambiente del Estado de Guanajuato
@@ -2432,7 +2433,7 @@ Inicio de vigencia del artículo segundo del decreto
 
 Artículo Único. El artículo segundo del decreto que contiene las modificaciones de diversas disposiciones de la Ley para la Protección y Preservación del Ambiente del Estado de Guanajuato, entrará en vigencia el 1 de enero de 2013, previa publicación en el Periódico Oficial del Gobierno del Estado de Guanajuato.
 
-TRANSITORIO DEL DECRETO
+**TRANSITORIO DEL DECRETO**
 
 Inicio de vigencia del decreto
 

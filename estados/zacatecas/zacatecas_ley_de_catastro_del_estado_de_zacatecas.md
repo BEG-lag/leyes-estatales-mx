@@ -290,8 +290,6 @@ Para la aplicación de los valores unitarios las construcciones se clasificarán
 
 Tipo A: La construcción con acabados de primera calidad y con las características siguientes: cimientos de mampostería con cadenas de concreto, muros de cuñón o block, techos de losa de concreto, aplanados de yeso, pisos de terrazo, mármol, vitropiso o similares
 
-.
-
 Tipo B: La construcción que tenga acabados de buena calidad y que esté edificada con cimientos de mampostería, muros de tabique o block, aplanados de yeso, pintura vinílica, techos de losa de concreto o bóveda catalana y pisos de mosaico.
 
 Tipo C: La construcción con acabados de regular calidad, cimientos de mampostería, muros de cuñón o adobe, aplanados de mezcla, pintura vinílica, techos de bóveda con vigas, pisos de mosaico o cemento pulido o pintado.

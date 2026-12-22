@@ -8,8 +8,9 @@ articles: 155
 source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3710/LBPDEG_REF_21Abril2026.doc
 publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-04-21'
 ---
 
 # Ley para la Búsqueda de Personas Desaparecidas en el Estado de Guanajuato

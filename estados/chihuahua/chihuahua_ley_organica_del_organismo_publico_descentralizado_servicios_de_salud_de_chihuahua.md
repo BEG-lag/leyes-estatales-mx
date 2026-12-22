@@ -3,7 +3,7 @@ title: Ley Orgánica del Organismo Público Descentralizado Servicios de Salud d
 slug: chihuahua_ley_organica_del_organismo_publico_descentralizado_servicios_de_salud_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '1997-10-01'
+last_reform: '2012-09-26'
 articles: 16
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/135.doc
 publisher: H. Congreso del Estado de Chihuahua

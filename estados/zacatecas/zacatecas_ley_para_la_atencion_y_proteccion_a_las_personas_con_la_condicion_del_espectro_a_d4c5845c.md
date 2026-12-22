@@ -3,7 +3,7 @@ title: Ley para la Atención y Protección a las Personas con la Condición del 
 slug: zacatecas_ley_para_la_atencion_y_proteccion_a_las_personas_con_la_condicion_del_espectro_a_d4c5845c
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2021-02-07'
+last_reform: '2021-02-06'
 articles: 28
 source: https://www.congresozac.gob.mx/65/ley&cual=219&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

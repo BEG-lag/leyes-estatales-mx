@@ -6,10 +6,11 @@ jurisdiction: Estado de México
 last_reform: '2026-05-20'
 articles: 254
 source: https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/doc/leyvig241.doc
-publisher: Legislatura del Estado de México
+publisher: LEGISTEL, Periódico Oficial Gaceta del Gobierno (Consejería Jurídica del Gobierno del Estado de México)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-05-20'
 ---
 
 # Ley de Responsabilidades Administrativas del Estado de México y Municipios
@@ -762,13 +763,11 @@ Para efectos de la fracción anterior, los servidores públicos que denuncien un
 
 La solicitud deberá ser evaluada y atendida de manera oportuna por el ente público donde presta sus servicios el denunciante.
 
-SECCIÓN DÉCIMA CUARTA
-
-DE LA INJERENCIA SINDICAL
+##### SECCIÓN DÉCIMA CUARTA · DE LA INJERENCIA SINDICAL
 
 ###### Artículo 67 Bis.
 
-Será responsable de injerencia sindical la persona servidora pública que, por sí o por terceros, incurra en las conductas previstas en la Ley del Trabajo de los Servidores Públicos del Estado y Municipios.
+Será responsable de injerencia sindical la persona servidora pública que, por sí o por terceros, incurra en las conductas previstas en la Ley del Trabajo de los Servidores Públicos del Estado y Municipios.
 
 ##### SECCIÓN DÉCIMA QUINTA · DEL NEPOTISMO
 

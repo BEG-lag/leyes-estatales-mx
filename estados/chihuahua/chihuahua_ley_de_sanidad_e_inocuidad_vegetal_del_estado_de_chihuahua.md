@@ -3,7 +3,7 @@ title: Ley de Sanidad e Inocuidad Vegetal del Estado de Chihuahua
 slug: chihuahua_ley_de_sanidad_e_inocuidad_vegetal_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2015-03-07'
+last_reform: '2021-06-02'
 articles: 82
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1424.doc
 publisher: H. Congreso del Estado de Chihuahua

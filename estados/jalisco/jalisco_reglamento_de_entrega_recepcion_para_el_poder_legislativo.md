@@ -8,7 +8,7 @@ articles: 20
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20de%20Entrega%20Recepci%C3%B3n%20del%20Poder%20Legislativo.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2018-06-07'
 ---

@@ -3,7 +3,6 @@ title: Ley de Fomento a la Lectura y el Libro del Estado de Tabasco
 slug: tabasco_ley_de_fomento_a_la_lectura_y_el_libro_del_estado_de_tabasco
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2015-04-30'
 articles: 28
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-de-Fomento-a-la-Lectura-y-el-Libro-del-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco
@@ -159,7 +158,7 @@ II. Promover el establecimiento de una Feria Estatal del Libro en Tabasco y opin
 
 III. Promover la participación del Estado en ferias o festivales nacionales e internacionales del libro;
 
-IV. Impulsar la permanente actualización y mantenimiento del Fondo Tabasco, a que se refiere la Ley del Libro y Bibliotecas del Estado de
+IV. Impulsar la permanente actualización y mantenimiento del Fondo Tabasco, a que se refiere la Ley del Libro y Bibliotecas del Estado de Tabasco;
 
 V. Promover la elaboración de un catálogo de publicaciones deseables de libros inéditos o agotados, en especial, los escritos por autores tabasqueños o dedicados a temas relacionados con la entidad;
 

@@ -4,15 +4,14 @@ slug: jalisco_ley_de_ingresos_del_municipio_de_tlajomulco_de_zuniga_jalisco_para
 kind: ley
 jurisdiction: Jalisco
 last_reform: '2026-05-07'
-articles: 196
+articles: 199
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Ingresos/Ley%20de%20Ingresos%20del%20Municipio%20de%20Tlajomulco%20de%20Z%C3%BA%C3%B1iga,%20Jalisco%20para%20el%20ejercicio%20fiscal%202026-160626.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 3
-  duplicated: 0
+congress_last_reform: '2026-05-07'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Tlajomulco de Zúñiga, Jalisco para el ejercicio fiscal 2026
@@ -4795,7 +4794,7 @@ XXXV.- Certificación DOT para los Proyectos Definitivos de Urbanización o Ejec
 
 XXXVI. Autorización de Carta de Introductor: | \$ 286.00
 
-XXXVII.- Las personas físicas o jurídicas que requieran dictamen de la Dirección de Gestión de Movilidad, causarán derechos de acuerdo a lo siguiente:
+XXXVII.- Las personas físicas o jurídicas que requieran dictamen de la Dirección de Gestión de Movilidad, causarán derechos de acuerdo a lo siguiente:
 
 a) Por la emisión de Estudio de Impacto al tránsito de: | \$ 1,200.00
 
@@ -4817,7 +4816,7 @@ f) Por Dictamen de cierre vial por obra en la vía pública de: |
 
 4.- Prórroga hasta por 60 días. | \$ 467.00
 
-g) Dictamen para anual de estacionamiento exclusivo en vía pública emitido por la Dirección de Gestión de Movilidad de acuerdo a la siguiente zonificación de: |
+g) Dictamen para anual de estacionamiento exclusivo en vía pública emitido por la Dirección de Gestión de Movilidad de acuerdo a la siguiente zonificación de: |
 
 1.- Zona A comprende vialidades principales y corredores centrales: | \$ 2,148.00
 
@@ -7935,7 +7934,13 @@ XIII.- Por realizar cualquier acción u omisión que durante un siniestro o acci
 
 XIV.- Por carecer de sistemas contra incendios de acuerdo al grado de riesgo determinado previamente por la Dirección de Protección Civil y Bomberos, así como las normas oficiales mexicanas aplicables, de: 652 a 1,957 unidades de medida y actualización;
 
-XV.- Por carecer de un desfibrilador externo automático en todo edificio privado que genere concentraciones de al menos 500 personas, de: 19 a 38 unidades de medida y actualización. Artículo 158.- Además de que en su caso, deba reparar el daño, por violaciones relativas al servicio público de estacionamientos:
+XV.- Por carecer de un desfibrilador externo automático en todo edificio privado que genere concentraciones de al menos 500 personas, de:
+
+19 a 38 unidades de medida y actualización.
+
+###### Artículo 158.
+
+Además de que en su caso, deba reparar el daño, por violaciones relativas al servicio público de estacionamientos:
 
 I. Por omitir el pago de la tarifa en estacionamiento exclusivo para estacionómetros: 1 a 7 unidades de medida y actualización;
 
@@ -8005,7 +8010,25 @@ XXIX. Por infringir otras disposiciones en materia de estacionamientos y estacio
 
 ###### Artículo 159.
 
-Además de reparar el daño ambiental, se aplicarán las sanciones por contravenir las disposiciones reglamentarias municipales vigentes referentes al control y protección al medio ambiente: I.- Por carecer del dictamen favorable de la Dirección de Gestión del Medio Ambiente previo al otorgamiento de la nueva licencia municipal, según la importancia y daño ecológico ocasionado al medio ambiente: a) En aquellos giros normados por la Dirección de Padrón y Licencias según la gravedad del daño al medio ambiente y entorno ecológico de: 32 a 78 unidades de medida y actualización; b) En bancos de material propiedades privadas o propiedades de objeto social, donde se realicen excavaciones, extracciones de material como cantera, piedra común y piedra para fabricación de cal, arena amarilla, arena de río y materiales similares de cualquier naturaleza que alteren la topografía del suelo, según la cantidad de metros cúbicos extraídos, de: 41 a 303 unidades de medida y actualización; c) A las ladrilleras que al momento de la visita de inspección no cuenten con Dictamen de Factibilidad Ambiental de autoridad competente, se aplicará sanción de: 32 a 237 unidades de medida y actualización; II.- Por no presentar dictamen favorable al momento de la inspección expedido por la Dirección de Gestión del Medio Ambiente: 8 a 32 unidades de medida y actualización;
+Además de reparar el daño ambiental, se aplicarán las sanciones por contravenir las disposiciones reglamentarias municipales vigentes referentes al control y protección al medio ambiente:
+
+I.- Por carecer del dictamen favorable de la Dirección de Gestión del Medio Ambiente previo al otorgamiento de la nueva licencia municipal, según la importancia y daño ecológico ocasionado al medio ambiente:
+
+a) En aquellos giros normados por la Dirección de Padrón y Licencias según la gravedad del daño al medio ambiente y entorno ecológico de:
+
+32 a 78 unidades de medida y actualización;
+
+b) En bancos de material propiedades privadas o propiedades de objeto social, donde se realicen excavaciones, extracciones de material como cantera, piedra común y piedra para fabricación de cal, arena amarilla, arena de río y materiales similares de cualquier naturaleza que alteren la topografía del suelo, según la cantidad de metros cúbicos extraídos, de:
+
+41 a 303 unidades de medida y actualización;
+
+c) A las ladrilleras que al momento de la visita de inspección no cuenten con Dictamen de Factibilidad Ambiental de autoridad competente, se aplicará sanción de:
+
+32 a 237 unidades de medida y actualización;
+
+II.- Por no presentar dictamen favorable al momento de la inspección expedido por la Dirección de Gestión del Medio Ambiente:
+
+8 a 32 unidades de medida y actualización;
 
 III.- Por incumplimiento de las condicionantes establecidas en la Autorización Condicionada en materia Ambiental emitido por autoridad competente de: 24 a 178 unidades de medida y actualización;
 
@@ -8383,7 +8406,71 @@ XX.- Por no contar con elementos de Seguridad Pública, Protección Civil y Bomb
 
 ###### Artículo 164.
 
-Por violaciones a la Ley para Regular la Venta y el Consumo de Bebidas Alcohólicas del Estado de Jalisco y en materia de giros comerciales industriales y de prestación de servicios: I. Por vender al público o permitir el consumo de bebidas alcohólicas sin tener expedido el permiso o la licencia respectiva, de: a) En giros de hasta 50 metros cuadrados: 1.- Bebidas de baja graduación cuyo contenido máximo de alcohol sea de 12°G.L., de: 30 a 70 unidades de medida y actualización; 2.- Bebidas de alta graduación cuyo contenido de alcohol sea superior a 12°G.L., de: 75 a 150 unidades de medida y actualización; b) En Giros de 51 hasta 150 metros cuadrados: 1.- Bebidas de baja graduación cuyo contenido máximo de alcohol sea de 12°G.L., de: 80 a 150 unidades de medida y actualización; 2.- Bebidas de alta graduación cuyo contenido de alcohol sea superior a 12°G.L., de: 160 a 350 unidades de medida y actualización; c) En Giros de más de 151 metros cuadrados: 1.- Bebidas de baja graduación cuyo contenido máximo de alcohol sea de 12°G.L., de: 160 a 320 unidades de medida y actualización; 2.- Bebidas de alta graduación cuyo contenido de alcohol sea superior a 12° G.L., de: 360 a 720 unidades de medida y actualización; II. Por falta de refrendo de la licencia o permiso municipal para la venta o consumo de bebidas alcohólicas, de: a) En giros de hasta 50 metros cuadrados: 1.- Bebidas de baja graduación cuyo contenido máximo de alcohol sea de 12°G.L., de: 15 a 30 unidades de medida y actualización; 2.- Bebidas de alta graduación cuyo contenido de alcohol sea superior a 12°G.L., de: 30 a 60 unidades de medida y actualización; b) En Giros de 51 hasta 150 metros cuadrados: 1.- Bebidas de baja graduación cuyo contenido máximo de alcohol sea de 12°G.L., de: 40 a 120 unidades de medida y actualización; 2.- Bebidas de alta graduación cuyo contenido de alcohol sea superior a 12°G.L., de: 75 a 150 unidades de medida y actualización; c) En Giros de más de 151 metros cuadrados: 1.- Bebidas de baja graduación cuyo contenido máximo de alcohol sea de 12°G.L., de: 80 a 150 unidades de medida y actualización y; 2.- Bebidas de alta graduación cuyo contenido de alcohol sea superior a 12°G.L., de: 160 a 300 unidades de medida y actualización;
+Por violaciones a la Ley para Regular la Venta y el Consumo de Bebidas Alcohólicas del Estado de Jalisco y en materia de giros comerciales industriales y de prestación de servicios:
+
+I. Por vender al público o permitir el consumo de bebidas alcohólicas sin tener expedido el permiso o la licencia respectiva, de:
+
+a) En giros de hasta 50 metros cuadrados:
+
+1.- Bebidas de baja graduación cuyo contenido máximo de alcohol sea de 12°G.L., de:
+
+30 a 70 unidades de medida y actualización;
+
+2.- Bebidas de alta graduación cuyo contenido de alcohol sea superior a 12°G.L., de:
+
+75 a 150 unidades de medida y actualización;
+
+b) En Giros de 51 hasta 150 metros cuadrados:
+
+1.- Bebidas de baja graduación cuyo contenido máximo de alcohol sea de 12°G.L., de:
+
+80 a 150 unidades de medida y actualización;
+
+2.- Bebidas de alta graduación cuyo contenido de alcohol sea superior a 12°G.L., de:
+
+160 a 350 unidades de medida y actualización;
+
+c) En Giros de más de 151 metros cuadrados:
+
+1.- Bebidas de baja graduación cuyo contenido máximo de alcohol sea de 12°G.L., de:
+
+160 a 320 unidades de medida y actualización;
+
+2.- Bebidas de alta graduación cuyo contenido de alcohol sea superior a 12° G.L., de:
+
+360 a 720 unidades de medida y actualización;
+
+II. Por falta de refrendo de la licencia o permiso municipal para la venta o consumo de bebidas alcohólicas, de:
+
+a) En giros de hasta 50 metros cuadrados:
+
+1.- Bebidas de baja graduación cuyo contenido máximo de alcohol sea de 12°G.L., de:
+
+15 a 30 unidades de medida y actualización;
+
+2.- Bebidas de alta graduación cuyo contenido de alcohol sea superior a 12°G.L., de:
+
+30 a 60 unidades de medida y actualización;
+
+b) En Giros de 51 hasta 150 metros cuadrados:
+
+1.- Bebidas de baja graduación cuyo contenido máximo de alcohol sea de 12°G.L., de:
+
+40 a 120 unidades de medida y actualización;
+
+2.- Bebidas de alta graduación cuyo contenido de alcohol sea superior a 12°G.L., de:
+
+75 a 150 unidades de medida y actualización;
+
+c) En Giros de más de 151 metros cuadrados:
+
+1.- Bebidas de baja graduación cuyo contenido máximo de alcohol sea de 12°G.L., de:
+
+80 a 150 unidades de medida y actualización y;
+
+2.- Bebidas de alta graduación cuyo contenido de alcohol sea superior a 12°G.L., de:
+
+160 a 300 unidades de medida y actualización;
 
 III.- Por no tener a la vista la licencia o copia certificada de la misma, de: 2 a 5 unidades de medida y actualización;
 
@@ -8431,7 +8518,11 @@ Los casos de reincidencia por violaciones al presente artículo se sancionarán 
 
 ###### Artículo 165.
 
-Cuando en un mismo giro, actividad o acto, se observen y se hagan constar como hechos o circunstancias más acciones de las autorizadas en la licencia o permiso municipal, o en su defecto no autorizadas las multas se determinarán por separado así como el monto total de cada una de ellas individualizando cada sanción. Artículo 166.- A quienes incurran en violaciones en materia del servicio público de parques y jardines, se sancionará de la manera siguiente:
+Cuando en un mismo giro, actividad o acto, se observen y se hagan constar como hechos o circunstancias más acciones de las autorizadas en la licencia o permiso municipal, o en su defecto no autorizadas las multas se determinarán por separado así como el monto total de cada una de ellas individualizando cada sanción.
+
+###### Artículo 166.
+
+A quienes incurran en violaciones en materia del servicio público de parques y jardines, se sancionará de la manera siguiente:
 
 I. Por instalar alambre de púas o cercas que obstruyan el paso peatonal en banquetas, parques, jardines, glorietas y en general áreas verdes de: 17 a 30 Unidades de Medida y Actualización;
 
@@ -8571,7 +8662,11 @@ t) Por contaminar o arrojar los desechos o las heces a la vía pública que con 
 
 u) Por causar alguna infestación de garrapatas, pulgas o parásitos derivados de las faltas de higiene o condiciones de salubridad de los animales concentrados;
 
-Son excluyentes de responsabilidad administrativa aquellos casos que el artículo 308 del Código Penal para el Estado Libre y Soberano de Jalisco establece como excluyentes de responsabilidad penal, así como el trabajo de animales en el campo o para actividades agropecuarias, siendo sancionable el maltrato en los términos previstos en la Ley de Protección y Cuidado de los Animales del Estado de Jalisco. Artículo 168.- Por violaciones en materia del servicio público de aseo público:
+Son excluyentes de responsabilidad administrativa aquellos casos que el artículo 308 del Código Penal para el Estado Libre y Soberano de Jalisco establece como excluyentes de responsabilidad penal, así como el trabajo de animales en el campo o para actividades agropecuarias, siendo sancionable el maltrato en los términos previstos en la Ley de Protección y Cuidado de los Animales del Estado de Jalisco.
+
+###### Artículo 168.
+
+Por violaciones en materia del servicio público de aseo público:
 
 I. Por no asear el frente de su casa habitación, local, comercial o industrial y el arroyo hasta el centro de la calle que ocupe, jardines y zonas de servidumbres, previa amonestación, de: 5 a 9 unidades de medida y actualización;
 
@@ -8589,7 +8684,263 @@ VII. Reducción de la capacidad de los canales pluviales, ya sean públicos o pr
 
 ###### Artículo 169.
 
-Las violaciones al Bando de Policía y Gobierno, serán sancionadas de conformidad a lo siguiente: I. Son faltas contra la seguridad y tranquilidad de las personas, por cuya comisión se aplicará una multa por el equivalente de 13 a 120 Unidades de Medida y Actualización, las siguientes: a) Tener animales fieros, bravíos o ganado en el medio urbano, de tal modo que signifique potenciales peligros para los vecinos o transeúntes; b) Ocupar con objetos, o celebrando fiestas o reuniones, sin la autorización correspondiente, los lugares de uso o tránsito común tales como calles, banquetas, explanadas, plazas o similares, afectando el libre tránsito de personas o vehículos, causando molestias; c) Ejercer en la vía o lugar público prohibido, el comercio ambulante, prestar servicios o realizar cualquier actividad lucrativa, sin contar con licencia, permiso o autorización para ello, o bien llevarlo a cabo obstruyendo el tránsito peatonal o vehicular; d) Obstaculizar las labores de los servicios de emergencia; e) Utilizar o apartar los espacios destinados para estacionamiento en la vía pública o de uso exclusivo sin la autorización o permiso correspondiente; f) Usar silbato, sirenas, códigos, torretas o cualquier otro medio de los acostumbrados por la policía, bomberos, ambulancias y vehículos de seguridad privada para identificarse, sin tener autorización para ellos; g) Permitir o realizar, el conductor de un vehículo de trasporte público de pasajeros, la realización de alguna conducta antisocial o molestias al usuario, al interior de la unidad; y h) Ingerir bebidas alcohólicas en el interior de un vehículo de servicios público de transporte en vía pública. II. Son faltas contra la seguridad y tranquilidad de las personas, por cuya comisión se aplicará una multa por el equivalente de 5 a 20 unidades de medida y actualización: Cuando, sin autorización para hacerlo, una persona invada la cancha de la Unidad Deportiva o Centro de Espectáculos Público durante el desarrollo de un espectáculo público o juego deportivo. Lo anterior no se aplicará cuando la irrupción sea motivada por búsqueda de refugio o razones de seguridad. III. Son faltas contra la seguridad y tranquilidad de las personas, por cuya comisión se aplicará una multa por el equivalente de 6 a 42 unidades de medida y actualización, las siguientes: a) Portar o utilizar en lugar público armas cortantes, punzantes, punzocortantes, manoplas, cadenas, macanas, hondas, pesas, puntas, chacos o cualquier artículo similar a estas, aparatos explosivos, de gases asfixiantes o tóxicos, u otros semejantes que puedan emplearse para agredir y puedan causar daño, lesiones o molestias a las personas o propiedades, sin tener autorización para llevarlas consigo, excepto tratándose de instrumentos propios para el desempeño del trabajo, deporte u oficio del portador, o de uso decorativo; b) Molestar en cualquier forma o causar daños a las personas o propine un golpe que no cause lesión en lugares públicos o privados; c) Penetrar o intentar hacerlo, sin autorización, a un espectáculo o diversión pública; d) Detonar cohetes o cualquier otro juego pirotécnico sin la autorización municipal correspondiente, hacer fogatas o utilizar combustibles o materiales inflamables en lugar público; e) Conducir en la vía pública con animales peligrosos o bravíos sin permiso de la autoridad municipal y sin tomar las precauciones de seguridad para evitar daños a terceros; f) Conducir ganado mayor o menor por la vía pública, sin el permiso respectivo, o llevarlo a cabo fuera de la ruta asignada para ello; g) Ejecutar en la vía pública o en las puertas de los talleres, fábricas o establecimientos similares, trabajos que por ser propios de los mismos, deban efectuarse en el interior de los locales que aquellos ocupen; h) Quitar o destruir las señales instaladas para prevenir accidentes o peligros; i) Invadir de cualquier forma el paso peatonal, en las zonas designadas para ello; y j) Producir en cualquier forma, ruido o sonido que por su intensidad provoque malestar. IV. Son faltas contra la seguridad y tranquilidad de las personas, por cuya comisión se aplicará una multa por el equivalente de 6 a 40 Unidades de Medida y Actualización, las siguientes: a) Generar escándalo que moleste a los vecinos por riñas o generen intranquilidad en lugar público o en la proximidad de los domicilios, zonas escolares, templos religiosos o centros de trabajo; b) Ocasionar falsas alarmas, lanzar voces altisonantes o adoptar actitudes que por su naturaleza puedan provocar molestias o pánico a los asistentes a los espectáculos y lugares públicos; c) Usar faros buscadores sobre personas o vehículos sin la autorización correspondiente; d) Estacionar vehículos de trasporte de carga, sea público o privado, con materiales que emitan olores fétidos, en lugares públicos o privados; e) Trepar bardas o cualquier construcción para observar el interior de un inmueble ajeno; f) Dejar chatarra, objetos o vehículos de desecho en lugar público; y g) Expresar o realizar actos que causen ofensa o injuria a una persona o más personas. V. Son faltas contra la seguridad y tranquilidad de las personas, por cuya comisión de aplicar una multa por el equivalente de 17 a 108 Unidades de Medida y Actualización, las siguientes: a) Vender, distribuir o almacenar gasolina, petróleo o productos inflamables sin la autorización correspondiente o en condiciones que pongan en peligro a la ciudadanía; b) Introducirse fuera de los horarios de trabajo o sin autorización a instalaciones escolares, panteones, espacios deportivos o edificios públicos; y c) Vender boletos de espectáculos públicos sin la autorización de la autoridad municipal competente. VI. Son faltas contra la moral pública y las buenas costumbres, por cuya comisión se aplicará una multa por el equivalente de 6 a 36 unidades de medida y actualización, las siguientes: a) Corregir con exceso, insultar o maltratar a cualquier persona independientemente de su edad, sexo o condición; b) Solicitar con falsa alarma los servicios de policía, bomberos o de establecimiento médicos o asistenciales de emergencia, públicos o privados; asimismo, obstruir o activar en falso las líneas telefónicas designadas a los mismos; c) Alterar, borrar, cubrir, deteriorar o destruir las señales de tránsito, así como los números o denominaciones que identifiquen las casas, calles, plazas u ocupar los lugares destinados para ello con propaganda de cualquier clase; d) Alterar, borrar, cubrir, deteriorar o destruir impresos o anuncios que contengan disposiciones dictadas por la autoridad; e) Proferir palabras o hacer ademanes obscenos o asumir actitudes que atenten contra la moral y las buenas costumbres en lugar público; y f) Satisfacer necesidades fisiológicas en forma pública o exhibicionista. VII. Son faltas contra la moral pública y las buenas costumbres, por cuya comisión se aplicará una multa por el equivalente de10 a 50 unidades de medida y actualización, las siguientes: a) Proferir insultos a los cuerpos policíacos o a cualquier otra autoridad cuando estén actuando en ejercicio de sus funciones; b) Entorpecer la labor de los órganos o agentes encargados de prestar el servicio de seguridad pública, cuando se aboquen al conocimiento de una falta o la detención de un presunto infractor; c) Bañarse desnudo en los ríos, presas, diques o lugares públicos; y d) Realizar actos obscenos o insultantes en la vía o lugares públicos, terrenos baldíos, vehículos o sitios similares en lugares privados con vista al público. VIII. Son faltas contra la moral pública y las buenas costumbres, por cuya comisión se aplicará una multa por el equivalente de10 a 80 unidades de medida y actualización, las siguientes: a) Ingerir bebidas alcohólicas en lugares públicos o bien los señalados en el artículo 19 del Bando de Policía y Buen Gobierno del Municipio de Tlajomulco de Zúñiga, Jalisco, salvo que estos se encuentren expresamente autorizados para tal fin o concurrir bajo sus notorios efectos en lugares públicos; y b) Actuar de forma exhibicionista y lasciva en lugares públicos o bien los señalados en el artículo 19 del Bando de Policía y Buen Gobierno del Municipio de Tlajomulco de Zúñiga, Jalisco; IX. En el caso del inciso a) del artículo anterior, cuando de manera pacífica se ingieran bebidas alcohólicas en las afueras del domicilio particular de alguno de los presentes, los elementos de la policía los invitarán, hasta en dos ocasiones, a ingresar al domicilio, procediendo, en caso de negativa, en los términos del presente reglamento. Lo anterior no se aplicará en los siguientes casos: 1. Cuando las personas estén incurriendo en desórdenes y medie queja de un perjudicado; 2. Cuando la conducta de las personas provoque un ambiente hostil; y 3. Cuando se porten armas de fuego, agentes punzocortantes, explosivos o cualquier objeto que pueda causar daño a la seguridad e integridad de las personas o sus bienes; X. Son faltas contra la moral pública y las buenas costumbres, por cuya comisión se aplicará una multa por el equivalente de16 a 90 Unidades de Medida y Actualización, las siguientes: a) Concurrir en compañía de un menor de edad a centros nocturnos, cantinas, bares o cualquier otro lugar público de similar naturaleza; b) Permitir los responsables o dueños de centros nocturnos, cantinas, bares o cualquier otro lugar público de similar naturaleza, el acceso a menores de edad a dichos establecimientos; y c) Consumir drogas o enervantes en lugares públicos. XI. Son faltas contra la protección de la naturaleza, medio ambiente y salud pública, por cuya comisión se aplicará una multa por el equivalente de 1 a 50 unidades de medida y actualización, las siguientes: a) A los propietarios que permitan fumar dentro de las salas de espectáculos, hospitales, salas de cine, centros educativos, oficinas públicas, restaurantes, salvo que se encuentre expresamente permitido; y b) En establos o criaderos de animales mantener sustancias putrefactas que expidan mal olor o que sean nocivos para la salud, dentro de los centros poblados. XII. Son faltas contra la protección de la naturaleza, medio ambiente y salud pública, por cuya comisión se aplicará una multa por el equivalente de 12 a 120 unidades de medida y actualización, las siguientes: a) Arrojar en lugar público o privado no destinado para ello, basura, desechos, objeto, sustancias fétidas, residuos de poda, animales muertos o desperdicios orgánicos, aceite, combustibles, químicos o infectocontagiosos u objetos contaminantes; b) Incinerar llantas, residuos orgánicos o de podas, plásticos, hule y similares, cuyo humo cause molestias, altere la salud o trastorne el ecosistema y el medio ambiente; c) Los propietarios o poseedores de predios urbanos, con o sin construcción, en condiciones que no garanticen la higiene y seguridad; o que no cuenten con los medios necesarios para evitar el acceso de personas que conviertan o utilicen estos para fines que generen molestias o peligro, así como aquellos que por sus condiciones sean susceptibles o sean utilizados para la realización o comisión de delitos; para los casos establecidos en este inciso se aplicara una multa equivalente de 138 a 1,421 Unidades de Medida y Actualización d) Tolerar o permitir los propietarios o vecinos en lotes baldíos que se utilicen con fines o como tiraderos de basura, residuos de cualquier tipo o animales muertos, que generen percepción de inseguridad para las personas; e) Efectuar o provocar incendios en predio público o privados en el territorio Municipal sin afectar masas forestales o ubicado fuera de un área natural protegida; f) Efectuar o provocar derrumbes en sitio público o privados en el territorio Municipal; g) Talar o podar cualquier clase de árbol que se encuentre en la vía pública sin la autorización correspondiente, con excepción de las podas necesarias de árboles en ramas menores al diámetro y condiciones que determine el reglamento municipal aplicable en la materia; h) Omitir la recolección, en las vías o lugares públicos, de las heces fecales de un animal de su propiedad o bajo su custodia; i) Por arrojar bachichas o colillas de cigarros o puros en la vía pública o espacios públicos; y j) Por no realizar la separación de basura en residuos orgánicos, inorgánicos y sanitarios. XIII. Son faltas contra la protección de la naturaleza, medio ambiente y salud pública, por cuya comisión se aplicará una multa por el equivalente de16 a 100 unidades de medida y actualización, las siguientes: a) Vender bebidas alcohólicas, thiner, cigarros, drogas o sustancias similares a los menores de edad, en caso de ser más de una ocasión al mismo menor de edad se procederá conforme a la legislación penal; b) Sacrificar animales sin inspección sanitaria o en lugares no autorizados; c) Expender comestibles o bebidas en estado de descomposición o que por su estado impliquen riesgos para la salud; d) Transportar carnes, frutas, legumbres u otros comestibles en condiciones antihigiénicas; e) Por incinerar sustancias y objetos que cuyo humo cause molestias, altere la salud o el medio ambiente; y f) Por exhibir en los sitios públicos ejemplares de vida silvestre sin la respectiva autorización. XIV. Son faltas contra la protección de la naturaleza, medio ambiente y salud pública, por cuya comisión se aplicará una multa de 50 a 500 unidades de medida y actualización, las siguientes: a) Por hacer correr o arrojar aguas sucias en la vía o lugares públicos; b) Desviar, retener o alterar las corrientes de agua, manantiales, acueductos, tuberías, drenajes, cuerpos de agua o arroyos; c) Arrojar residuos sólidos o líquidos contaminantes a las corrientes de agua, manantiales, acueductos, tuberías, drenajes, cuerpos de agua, arroyos, tanques o tinacos almacenadores; y d) Por obstruir los canales pluviales, que ayuden a impedir las inundaciones en las vialidades municipales. XV. Son faltas contra la propiedad pública, por cuya comisión se aplicará una multa por el equivalente de15 a 40 unidades de medida y actualización, las siguientes: a) Usar indebidamente o deteriorar bienes destinados al uso común, tales como casetas telefónicas, buzones, señalética u otros aparatos similares; b) Rayar, marcar, ensuciar o deteriorar las fachadas, puertas o ventanas de los inmuebles cualquiera que sea su naturaleza o destino, arboles, bardas, muros de contención, postes o construcciones similares, sin consentimiento de sus propietarios o cuando se afecte el paisaje y la fisonomía del Municipio; c) Fijar anuncios o propaganda de cualquier naturaleza en árboles, edificios públicos sin la autorización de la autoridad municipal; d) Usar el escudo del Municipio para fines publicitarios no oficiales y de explotación comercial; y e) Usar un servicio público sin el pago correspondiente, cuando éste tenga un costo previamente establecido y siempre que no constituya delito; XVI. Son faltas contra la propiedad pública, por cuya comisión se aplicará una multa por el equivalente de10 a 50 unidades de medida y actualización, las siguientes: a) Dañar, remover, disponer o cortar, sin la debida autorización, arboles, flores, tierra u otros materiales ubicados en lugares públicos; y b) Depositar, tierra, piedras u otro material en las calles, caminos u otros lugares públicos, sin permiso de la autoridad municipal; XVII. Son faltas contra la propiedad pública, por cuya comisión se aplicará una multa por el equivalente de 15 a 80 unidades de medida y actualización, las siguientes: a) Dañar o hacer uso indebido de los monumentos, fuentes, estatuas, anfiteatros, arbotantes o cualquier construcción de uso público o de muebles colocados en los parques, jardines, paseos o lugares públicos; b) Hacer excavaciones o construir topes sin la autorización correspondiente en las vías o lugares públicos de uso común; c) Encender o apagar el alumbrado, o abrir o cerrar llaves de agua, ya sean de servicios públicos o privados, sin contar con la autorización para ello; d) Dañar o hacer uso indebido de los faroles, focos o instalaciones de alumbrados público; y e) Colocar o permitir que coloquen señalamientos en las banquetas, frente a sus domicilios o negocios, que indiquen exclusividad en el uso del espacio del estacionamiento, sin contar con el permiso de la autoridad municipal; XVIII. Son faltas contra las medidas de seguridad o clausura por cuya comisión, se aplicará una multa por el equivalente de 50 a 1000 unidades de medida y actualización, a cualquier persona o a los propietarios del bien inmueble que sin romper o alterar el estado natural del sello de clausura se introduzca al bien inmueble o continúen con las actividades que se venían desarrollando al momento de la clausura, así como el que viole las medidas de seguridad determinadas por autoridad municipal. Para la aplicación de las multas se tomarán en cuenta la superficie del inmueble objeto de las medidas de seguridad o clausura, de la manera siguiente: a) Hasta 59.99 metros cuadrados se aplicará una multa de 50 a 100 Unidades de Medida y Actualización; b) De 60 metros cuadrados hasta 99.99 metros cuadrados se aplicará una multa de 100 a 200 Unidades de Medida y Actualización; c) De 100 metros cuadrados hasta 199.99 metros cuadrados se aplicará una multa de 201 a 300 Unidades de Medida y Actualización; d) De 200 metros cuadrados hasta 499.99 metros cuadrados se aplicará una multa de 301 a 600 Unidades de Medida y Actualización; y e) De 500 metros cuadrados en adelante se aplicará una multa de 601 a 1,000 Unidades de Medida y Actualización; XIX. Son faltas contra el cuidado animal, por cuya comisión se aplicará una multa por el equivalente de5 a 80 Unidades de Medida y Actualización, las siguientes: a) Tener cualquier tipo de animal bajo su propiedad, afuera de las fincas sin los cuidados necesarios para para su protección y de las personas que transiten por la vía pública; b) Trasladar a los animales en los vehículos sin las medidas de seguridad necesarias o bien en la caja de carga de las camionetas sin ser asegurados para evitar su caída; c) Mantenerlos sin las medidas de seguridad necesarias, ante las inclemencias del tiempo por periodos prolongados, atados a las defensas, llantas o cualquier parte de vehículos abandonados o estacionados en sus domicilios o en la vía pública; d) Vender rifar u obsequiar animales en espacios y vía pública; e) Transitar en la vía pública con una mascota sin ir sujeta con pechera, y correa o cadena, así mismo en caso de los perros considerados como agresivos o perros entrenados para ataque, que transiten en la vía pública, deberán ser acompañados por sus dueños, poseedores o entrenadores, siendo sujetados con correa o cadena corta, con un máximo de un metro con veinticinco centímetros de longitud y con un bozal de acuerdo para su raza; f) Trasladar a los animales arrastrándolos, suspendiendo de los miembros superiores o inferiores o en el interior de costales, cajas o bolsas sin ventilación; y g) Utilizar a los animales para actos de magia, ilusionismo u otros espectáculos que les causen sufrimiento y dolor; XX. Son faltas contra el cuidado animal, por cuya comisión se aplicará una multa por el equivalente de 10 a 50 Unidades de Medida y Actualización, las siguientes: a) Abandonar animales vivos en la vía pública; b) Atar animales a cualquier vehículo motorizado, obligándolo a correr a la velocidad de éste; c) Apoderarse de animales sin derecho de quien legalmente pueda disponer de ellos; d) No presentar de inmediato la Unidad de Salud Animal Municipal, el animal que su propiedad, que tenga posesión o custodia cuando haya generado algún daño o lesión para su control epidemiológico; y e) Propiciar el apareamiento de los animales en la vía o espacios públicos, especialmente de perros considerados potencialmente peligrosos; XXI. Son faltas contra el cuidado animal, por cuya comisión se aplicará una multa por el equivalente de 50 a 100 unidades de medida y actualización, la utilización de animales para prácticas sexuales. XXII. El denominado acoso sexual callejero, que consiste en molestar a otra persona a través de acciones, expresiones o conductas de naturaleza o connotación sexual, que generen una situación intimidatoria, de incomodidad, degradación, humillación, o un ambiente ofensivo en los lugares establecidos en el artículo 19 del Bando de Policía y Buen Gobierno del Municipio, o aquellas análogas contenidas en la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia de: 20 a 80 unidades de medida y actualización; XXIII. Son faltas contra la Dignidad de las Personas, por cuya comisión se aplicará una multa por el equivalente de 50 a 100 Unidades de Medida y Actualización, a quien al que por razones de origen étnico, edad, sexo, embarazo, estado civil, raza, nacionalidad, idioma, religión, ideología, preferencia sexual, condición social o económica, trabajo o profesión, discapacidad, características físicas, estado de salud o cualquier otra causa que atente contra la dignidad humana, limite, anule o genere un menoscabo a los derechos, libertades y seguridad de la persona. La multa aumentará al triple de la ya señalada en el párrafo anterior, cuando la falta fuere cometida en contra de personal del sistema de salud pública o privada, personal de atención de emergencias, personal de seguridad pública, personal de protección civil y bomberos con motivo del cumplimiento de sus funciones o por consecuencia del encargo. XXIV. Por infringir otras disposiciones en materia del bando de policía y buen gobierno o derivadas de convenios de colaboración no previstas en este artículo, de: 10 a 500 Unidades de Medida y Actualización.
+Las violaciones al Bando de Policía y Gobierno, serán sancionadas de conformidad a lo siguiente:
+
+I. Son faltas contra la seguridad y tranquilidad de las personas, por cuya comisión se aplicará una multa por el equivalente de 13 a 120 Unidades de Medida y Actualización, las siguientes:
+
+a) Tener animales fieros, bravíos o ganado en el medio urbano, de tal modo que signifique potenciales peligros para los vecinos o transeúntes;
+
+b) Ocupar con objetos, o celebrando fiestas o reuniones, sin la autorización correspondiente, los lugares de uso o tránsito común tales como calles, banquetas, explanadas, plazas o similares, afectando el libre tránsito de personas o vehículos, causando molestias;
+
+c) Ejercer en la vía o lugar público prohibido, el comercio ambulante, prestar servicios o realizar cualquier actividad lucrativa, sin contar con licencia, permiso o autorización para ello, o bien llevarlo a cabo obstruyendo el tránsito peatonal o vehicular;
+
+d) Obstaculizar las labores de los servicios de emergencia;
+
+e) Utilizar o apartar los espacios destinados para estacionamiento en la vía pública o de uso exclusivo sin la autorización o permiso correspondiente;
+
+f) Usar silbato, sirenas, códigos, torretas o cualquier otro medio de los acostumbrados por la policía, bomberos, ambulancias y vehículos de seguridad privada para identificarse, sin tener autorización para ellos;
+
+g) Permitir o realizar, el conductor de un vehículo de trasporte público de pasajeros, la realización de alguna conducta antisocial o molestias al usuario, al interior de la unidad; y
+
+h) Ingerir bebidas alcohólicas en el interior de un vehículo de servicios público de transporte en vía pública.
+
+II. Son faltas contra la seguridad y tranquilidad de las personas, por cuya comisión se aplicará una multa por el equivalente de 5 a 20 unidades de medida y actualización:
+
+Cuando, sin autorización para hacerlo, una persona invada la cancha de la Unidad Deportiva o Centro de Espectáculos Público durante el desarrollo de un espectáculo público o juego deportivo.
+
+Lo anterior no se aplicará cuando la irrupción sea motivada por búsqueda de refugio o razones de seguridad.
+
+III. Son faltas contra la seguridad y tranquilidad de las personas, por cuya comisión se aplicará una multa por el equivalente de 6 a 42 unidades de medida y actualización, las siguientes:
+
+a) Portar o utilizar en lugar público armas cortantes, punzantes, punzocortantes, manoplas, cadenas, macanas, hondas, pesas, puntas, chacos o cualquier artículo similar a estas, aparatos explosivos, de gases asfixiantes o tóxicos, u otros semejantes que puedan emplearse para agredir y puedan causar daño, lesiones o molestias a las personas o propiedades, sin tener autorización para llevarlas consigo, excepto tratándose de instrumentos propios para el desempeño del trabajo, deporte u oficio del portador, o de uso decorativo;
+
+b) Molestar en cualquier forma o causar daños a las personas o propine un golpe que no cause lesión en lugares públicos o privados;
+
+c) Penetrar o intentar hacerlo, sin autorización, a un espectáculo o diversión pública;
+
+d) Detonar cohetes o cualquier otro juego pirotécnico sin la autorización municipal correspondiente, hacer fogatas o utilizar combustibles o materiales inflamables en lugar público;
+
+e) Conducir en la vía pública con animales peligrosos o bravíos sin permiso de la autoridad municipal y sin tomar las precauciones de seguridad para evitar daños a terceros;
+
+f) Conducir ganado mayor o menor por la vía pública, sin el permiso respectivo, o llevarlo a cabo fuera de la ruta asignada para ello;
+
+g) Ejecutar en la vía pública o en las puertas de los talleres, fábricas o establecimientos similares, trabajos que por ser propios de los mismos, deban efectuarse en el interior de los locales que aquellos ocupen;
+
+h) Quitar o destruir las señales instaladas para prevenir accidentes o peligros;
+
+i) Invadir de cualquier forma el paso peatonal, en las zonas designadas para ello; y
+
+j) Producir en cualquier forma, ruido o sonido que por su intensidad provoque malestar.
+
+IV. Son faltas contra la seguridad y tranquilidad de las personas, por cuya comisión se aplicará una multa por el equivalente de 6 a 40 Unidades de Medida y Actualización, las siguientes:
+
+a) Generar escándalo que moleste a los vecinos por riñas o generen intranquilidad en lugar público o en la proximidad de los domicilios, zonas escolares, templos religiosos o centros de trabajo;
+
+b) Ocasionar falsas alarmas, lanzar voces altisonantes o adoptar actitudes que por su naturaleza puedan provocar molestias o pánico a los asistentes a los espectáculos y lugares públicos;
+
+c) Usar faros buscadores sobre personas o vehículos sin la autorización correspondiente;
+
+d) Estacionar vehículos de trasporte de carga, sea público o privado, con materiales que emitan olores fétidos, en lugares públicos o privados;
+
+e) Trepar bardas o cualquier construcción para observar el interior de un inmueble ajeno;
+
+f) Dejar chatarra, objetos o vehículos de desecho en lugar público; y
+
+g) Expresar o realizar actos que causen ofensa o injuria a una persona o más personas.
+
+V. Son faltas contra la seguridad y tranquilidad de las personas, por cuya comisión de aplicar una multa por el equivalente de 17 a 108 Unidades de Medida y Actualización, las siguientes:
+
+a) Vender, distribuir o almacenar gasolina, petróleo o productos inflamables sin la autorización correspondiente o en condiciones que pongan en peligro a la ciudadanía;
+
+b) Introducirse fuera de los horarios de trabajo o sin autorización a instalaciones escolares, panteones, espacios deportivos o edificios públicos; y
+
+c) Vender boletos de espectáculos públicos sin la autorización de la autoridad municipal competente.
+
+VI. Son faltas contra la moral pública y las buenas costumbres, por cuya comisión se aplicará una multa por el equivalente de 6 a 36 unidades de medida y actualización, las siguientes:
+
+a) Corregir con exceso, insultar o maltratar a cualquier persona independientemente de su edad, sexo o condición;
+
+b) Solicitar con falsa alarma los servicios de policía, bomberos o de establecimiento médicos o asistenciales de emergencia, públicos o privados; asimismo, obstruir o activar en falso las líneas telefónicas designadas a los mismos;
+
+c) Alterar, borrar, cubrir, deteriorar o destruir las señales de tránsito, así como los números o denominaciones que identifiquen las casas, calles, plazas u ocupar los lugares destinados para ello con propaganda de cualquier clase;
+
+d) Alterar, borrar, cubrir, deteriorar o destruir impresos o anuncios que contengan disposiciones dictadas por la autoridad;
+
+e) Proferir palabras o hacer ademanes obscenos o asumir actitudes que atenten contra la moral y las buenas costumbres en lugar público; y
+
+f) Satisfacer necesidades fisiológicas en forma pública o exhibicionista.
+
+VII. Son faltas contra la moral pública y las buenas costumbres, por cuya comisión se aplicará una multa por el equivalente de10 a 50 unidades de medida y actualización, las siguientes:
+
+a) Proferir insultos a los cuerpos policíacos o a cualquier otra autoridad cuando estén actuando en ejercicio de sus funciones;
+
+b) Entorpecer la labor de los órganos o agentes encargados de prestar el servicio de seguridad pública, cuando se aboquen al conocimiento de una falta o la detención de un presunto infractor;
+
+c) Bañarse desnudo en los ríos, presas, diques o lugares públicos; y
+
+d) Realizar actos obscenos o insultantes en la vía o lugares públicos, terrenos baldíos, vehículos o sitios similares en lugares privados con vista al público.
+
+VIII. Son faltas contra la moral pública y las buenas costumbres, por cuya comisión se aplicará una multa por el equivalente de10 a 80 unidades de medida y actualización, las siguientes:
+
+a) Ingerir bebidas alcohólicas en lugares públicos o bien los señalados en el artículo 19 del Bando de Policía y Buen Gobierno del Municipio de Tlajomulco de Zúñiga, Jalisco, salvo que estos se encuentren expresamente autorizados para tal fin o concurrir bajo sus notorios efectos en lugares públicos; y
+
+b) Actuar de forma exhibicionista y lasciva en lugares públicos o bien los señalados en el artículo 19 del Bando de Policía y Buen Gobierno del Municipio de Tlajomulco de Zúñiga, Jalisco;
+
+IX. En el caso del inciso a) del artículo anterior, cuando de manera pacífica se ingieran bebidas alcohólicas en las afueras del domicilio particular de alguno de los presentes, los elementos de la policía los invitarán, hasta en dos ocasiones, a ingresar al domicilio, procediendo, en caso de negativa, en los términos del presente reglamento.
+
+Lo anterior no se aplicará en los siguientes casos:
+
+1\. Cuando las personas estén incurriendo en desórdenes y medie queja de un perjudicado;
+
+2\. Cuando la conducta de las personas provoque un ambiente hostil; y
+
+3\. Cuando se porten armas de fuego, agentes punzocortantes, explosivos o cualquier objeto que pueda causar daño a la seguridad e integridad de las personas o sus bienes;
+
+X. Son faltas contra la moral pública y las buenas costumbres, por cuya comisión se aplicará una multa por el equivalente de16 a 90 Unidades de Medida y Actualización, las siguientes:
+
+a) Concurrir en compañía de un menor de edad a centros nocturnos, cantinas, bares o cualquier otro lugar público de similar naturaleza;
+
+b) Permitir los responsables o dueños de centros nocturnos, cantinas, bares o cualquier otro lugar público de similar naturaleza, el acceso a menores de edad a dichos establecimientos; y
+
+c) Consumir drogas o enervantes en lugares públicos.
+
+XI. Son faltas contra la protección de la naturaleza, medio ambiente y salud pública, por cuya comisión se aplicará una multa por el equivalente de 1 a 50 unidades de medida y actualización, las siguientes:
+
+a) A los propietarios que permitan fumar dentro de las salas de espectáculos, hospitales, salas de cine, centros educativos, oficinas públicas, restaurantes, salvo que se encuentre expresamente permitido; y
+
+b) En establos o criaderos de animales mantener sustancias putrefactas que expidan mal olor o que sean nocivos para la salud, dentro de los centros poblados.
+
+XII. Son faltas contra la protección de la naturaleza, medio ambiente y salud pública, por cuya comisión se aplicará una multa por el equivalente de 12 a 120 unidades de medida y actualización, las siguientes:
+
+a) Arrojar en lugar público o privado no destinado para ello, basura, desechos, objeto, sustancias fétidas, residuos de poda, animales muertos o desperdicios orgánicos, aceite, combustibles, químicos o infectocontagiosos u objetos contaminantes;
+
+b) Incinerar llantas, residuos orgánicos o de podas, plásticos, hule y similares, cuyo humo cause molestias, altere la salud o trastorne el ecosistema y el medio ambiente;
+
+c) Los propietarios o poseedores de predios urbanos, con o sin construcción, en condiciones que no garanticen la higiene y seguridad; o que no cuenten con los medios necesarios para evitar el acceso de personas que conviertan o utilicen estos para fines que generen molestias o peligro, así como aquellos que por sus condiciones sean susceptibles o sean utilizados para la realización o comisión de delitos; para los casos establecidos en este inciso se aplicara una multa equivalente de 138 a 1,421 Unidades de Medida y Actualización
+
+d) Tolerar o permitir los propietarios o vecinos en lotes baldíos que se utilicen con fines o como tiraderos de basura, residuos de cualquier tipo o animales muertos, que generen percepción de inseguridad para las personas;
+
+e) Efectuar o provocar incendios en predio público o privados en el territorio Municipal sin afectar masas forestales o ubicado fuera de un área natural protegida;
+
+f) Efectuar o provocar derrumbes en sitio público o privados en el territorio Municipal;
+
+g) Talar o podar cualquier clase de árbol que se encuentre en la vía pública sin la autorización correspondiente, con excepción de las podas necesarias de árboles en ramas menores al diámetro y condiciones que determine el reglamento municipal aplicable en la materia;
+
+h) Omitir la recolección, en las vías o lugares públicos, de las heces fecales de un animal de su propiedad o bajo su custodia;
+
+i) Por arrojar bachichas o colillas de cigarros o puros en la vía pública o espacios públicos; y
+
+j) Por no realizar la separación de basura en residuos orgánicos, inorgánicos y sanitarios.
+
+XIII. Son faltas contra la protección de la naturaleza, medio ambiente y salud pública, por cuya comisión se aplicará una multa por el equivalente de16 a 100 unidades de medida y actualización, las siguientes:
+
+a) Vender bebidas alcohólicas, thiner, cigarros, drogas o sustancias similares a los menores de edad, en caso de ser más de una ocasión al mismo menor de edad se procederá conforme a la legislación penal;
+
+b) Sacrificar animales sin inspección sanitaria o en lugares no autorizados;
+
+c) Expender comestibles o bebidas en estado de descomposición o que por su estado impliquen riesgos para la salud;
+
+d) Transportar carnes, frutas, legumbres u otros comestibles en condiciones antihigiénicas;
+
+e) Por incinerar sustancias y objetos que cuyo humo cause molestias, altere la salud o el medio ambiente; y
+
+f) Por exhibir en los sitios públicos ejemplares de vida silvestre sin la respectiva autorización.
+
+XIV. Son faltas contra la protección de la naturaleza, medio ambiente y salud pública, por cuya comisión se aplicará una multa de 50 a 500 unidades de medida y actualización, las siguientes:
+
+a) Por hacer correr o arrojar aguas sucias en la vía o lugares públicos;
+
+b) Desviar, retener o alterar las corrientes de agua, manantiales, acueductos, tuberías, drenajes, cuerpos de agua o arroyos;
+
+c) Arrojar residuos sólidos o líquidos contaminantes a las corrientes de agua, manantiales, acueductos, tuberías, drenajes, cuerpos de agua, arroyos, tanques o tinacos almacenadores; y
+
+d) Por obstruir los canales pluviales, que ayuden a impedir las inundaciones en las vialidades municipales.
+
+XV. Son faltas contra la propiedad pública, por cuya comisión se aplicará una multa por el equivalente de15 a 40 unidades de medida y actualización, las siguientes:
+
+a) Usar indebidamente o deteriorar bienes destinados al uso común, tales como casetas telefónicas, buzones, señalética u otros aparatos similares;
+
+b) Rayar, marcar, ensuciar o deteriorar las fachadas, puertas o ventanas de los inmuebles cualquiera que sea su naturaleza o destino, arboles, bardas, muros de contención, postes o construcciones similares, sin consentimiento de sus propietarios o cuando se afecte el paisaje y la fisonomía del Municipio;
+
+c) Fijar anuncios o propaganda de cualquier naturaleza en árboles, edificios públicos sin la autorización de la autoridad municipal;
+
+d) Usar el escudo del Municipio para fines publicitarios no oficiales y de explotación comercial; y
+
+e) Usar un servicio público sin el pago correspondiente, cuando éste tenga un costo previamente establecido y siempre que no constituya delito;
+
+XVI. Son faltas contra la propiedad pública, por cuya comisión se aplicará una multa por el equivalente de10 a 50 unidades de medida y actualización, las siguientes:
+
+a) Dañar, remover, disponer o cortar, sin la debida autorización, arboles, flores, tierra u otros materiales ubicados en lugares públicos; y
+
+b) Depositar, tierra, piedras u otro material en las calles, caminos u otros lugares públicos, sin permiso de la autoridad municipal;
+
+XVII. Son faltas contra la propiedad pública, por cuya comisión se aplicará una multa por el equivalente de 15 a 80 unidades de medida y actualización, las siguientes:
+
+a) Dañar o hacer uso indebido de los monumentos, fuentes, estatuas, anfiteatros, arbotantes o cualquier construcción de uso público o de muebles colocados en los parques, jardines, paseos o lugares públicos;
+
+b) Hacer excavaciones o construir topes sin la autorización correspondiente en las vías o lugares públicos de uso común;
+
+c) Encender o apagar el alumbrado, o abrir o cerrar llaves de agua, ya sean de servicios públicos o privados, sin contar con la autorización para ello;
+
+d) Dañar o hacer uso indebido de los faroles, focos o instalaciones de alumbrados público; y
+
+e) Colocar o permitir que coloquen señalamientos en las banquetas, frente a sus domicilios o negocios, que indiquen exclusividad en el uso del espacio del estacionamiento, sin contar con el permiso de la autoridad municipal;
+
+XVIII. Son faltas contra las medidas de seguridad o clausura por cuya comisión, se aplicará una multa por el equivalente de 50 a 1000 unidades de medida y actualización, a cualquier persona o a los propietarios del bien inmueble que sin romper o alterar el estado natural del sello de clausura se introduzca al bien inmueble o continúen con las actividades que se venían desarrollando al momento de la clausura, así como el que viole las medidas de seguridad determinadas por autoridad municipal.
+
+Para la aplicación de las multas se tomarán en cuenta la superficie del inmueble objeto de las medidas de seguridad o clausura, de la manera siguiente:
+
+a) Hasta 59.99 metros cuadrados se aplicará una multa de 50 a 100 Unidades de Medida y Actualización;
+
+b) De 60 metros cuadrados hasta 99.99 metros cuadrados se aplicará una multa de 100 a 200 Unidades de Medida y Actualización;
+
+c) De 100 metros cuadrados hasta 199.99 metros cuadrados se aplicará una multa de 201 a 300 Unidades de Medida y Actualización;
+
+d) De 200 metros cuadrados hasta 499.99 metros cuadrados se aplicará una multa de 301 a 600 Unidades de Medida y Actualización; y
+
+e) De 500 metros cuadrados en adelante se aplicará una multa de 601 a 1,000 Unidades de Medida y Actualización;
+
+XIX. Son faltas contra el cuidado animal, por cuya comisión se aplicará una multa por el equivalente de5 a 80 Unidades de Medida y Actualización, las siguientes:
+
+a) Tener cualquier tipo de animal bajo su propiedad, afuera de las fincas sin los cuidados necesarios para para su protección y de las personas que transiten por la vía pública;
+
+b) Trasladar a los animales en los vehículos sin las medidas de seguridad necesarias o bien en la caja de carga de las camionetas sin ser asegurados para evitar su caída;
+
+c) Mantenerlos sin las medidas de seguridad necesarias, ante las inclemencias del tiempo por periodos prolongados, atados a las defensas, llantas o cualquier parte de vehículos abandonados o estacionados en sus domicilios o en la vía pública;
+
+d) Vender rifar u obsequiar animales en espacios y vía pública;
+
+e) Transitar en la vía pública con una mascota sin ir sujeta con pechera, y correa o cadena, así mismo en caso de los perros considerados como agresivos o perros entrenados para ataque, que transiten en la vía pública, deberán ser acompañados por sus dueños, poseedores o entrenadores, siendo sujetados con correa o cadena corta, con un máximo de un metro con veinticinco centímetros de longitud y con un bozal de acuerdo para su raza;
+
+f) Trasladar a los animales arrastrándolos, suspendiendo de los miembros superiores o inferiores o en el interior de costales, cajas o bolsas sin ventilación; y
+
+g) Utilizar a los animales para actos de magia, ilusionismo u otros espectáculos que les causen sufrimiento y dolor;
+
+XX. Son faltas contra el cuidado animal, por cuya comisión se aplicará una multa por el equivalente de 10 a 50 Unidades de Medida y Actualización, las siguientes:
+
+a) Abandonar animales vivos en la vía pública;
+
+b) Atar animales a cualquier vehículo motorizado, obligándolo a correr a la velocidad de éste;
+
+c) Apoderarse de animales sin derecho de quien legalmente pueda disponer de ellos;
+
+d) No presentar de inmediato la Unidad de Salud Animal Municipal, el animal que su propiedad, que tenga posesión o custodia cuando haya generado algún daño o lesión para su control epidemiológico; y
+
+e) Propiciar el apareamiento de los animales en la vía o espacios públicos, especialmente de perros considerados potencialmente peligrosos;
+
+XXI. Son faltas contra el cuidado animal, por cuya comisión se aplicará una multa por el equivalente de 50 a 100 unidades de medida y actualización, la utilización de animales para prácticas sexuales.
+
+XXII. El denominado acoso sexual callejero, que consiste en molestar a otra persona a través de acciones, expresiones o conductas de naturaleza o connotación sexual, que generen una situación intimidatoria, de incomodidad, degradación, humillación, o un ambiente ofensivo en los lugares establecidos en el artículo 19 del Bando de Policía y Buen Gobierno del Municipio, o aquellas análogas contenidas en la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia de:
+
+20 a 80 unidades de medida y actualización;
+
+XXIII. Son faltas contra la Dignidad de las Personas, por cuya comisión se aplicará una multa por el equivalente de 50 a 100 Unidades de Medida y Actualización, a quien al que por razones de origen étnico, edad, sexo, embarazo, estado civil, raza, nacionalidad, idioma, religión, ideología, preferencia sexual, condición social o económica, trabajo o profesión, discapacidad, características físicas, estado de salud o cualquier otra causa que atente contra la dignidad humana, limite, anule o genere un menoscabo a los derechos, libertades y seguridad de la persona.
+
+La multa aumentará al triple de la ya señalada en el párrafo anterior, cuando la falta fuere cometida en contra de personal del sistema de salud pública o privada, personal de atención de emergencias, personal de seguridad pública, personal de protección civil y bomberos con motivo del cumplimiento de sus funciones o por consecuencia del encargo.
+
+XXIV. Por infringir otras disposiciones en materia del bando de policía y buen gobierno o derivadas de convenios de colaboración no previstas en este artículo, de:
+
+10 a 500 Unidades de Medida y Actualización.
 
 ###### Artículo 170.
 

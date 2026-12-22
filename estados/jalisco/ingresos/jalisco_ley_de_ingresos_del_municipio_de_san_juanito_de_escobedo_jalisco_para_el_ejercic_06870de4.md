@@ -4,15 +4,14 @@ slug: jalisco_ley_de_ingresos_del_municipio_de_san_juanito_de_escobedo_jalisco_p
 kind: ley
 jurisdiction: Jalisco
 last_reform: '2025-12-25'
-articles: 114
+articles: 115
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Ingresos/Ley%20de%20Ingresos%20del%20Municipio%20de%20San%20Juanito%20de%20Escobedo,%20Jalisco%20para%20el%20ejercicio%20fiscal%202026-300126.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2025-12-25'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de San Juanito de Escobedo, Jalisco para el ejercicio fiscal 2026
@@ -3153,7 +3152,9 @@ VI. Otros aprovechamientos de capital no especificados.
 
 Cuando se concedan plazos para cubrir créditos fiscales, la tasa de interés será el costo porcentual promedio (C.P.P.), del mes inmediato anterior, que determine el Banco de México.
 
-Artículos 107.- Son todos aquellos ingresos que determinen las autoridades municipales y sus reglamentos, jueces o autoridades a favor del municipio, por daños ocasionados a bienes, propiedades o personas que sean parte laboral del municipio.
+###### Artículo 107.
+
+Son todos aquellos ingresos que determinen las autoridades municipales y sus reglamentos, jueces o autoridades a favor del municipio, por daños ocasionados a bienes, propiedades o personas que sean parte laboral del municipio.
 
 ### TÍTULO SÉPTIMO · INGRESOS POR VENTAS DE BIENES Y SERVICIOS
 

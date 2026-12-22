@@ -19,6 +19,9 @@ updated_articles:
 - Artículo 162-B
 - Artículo 276
 audit_note: El tope al presupuesto del Poder Legislativo del artículo 276 rige a partir del 29-08-2027.
+numbering_gaps:
+  missing: 0
+  duplicated: 1
 ---
 
 # Código Financiero para el Estado de Tlaxcala y Sus Municipios

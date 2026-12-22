@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-31'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Hacienda del Municipio Tixpeual, Yucatán
@@ -2820,7 +2822,7 @@ Artículo Primero.- En lo no previsto por la Ley de Hacienda del Municipio de Ti
 
 Artículo Segundo. - Se abroga la Ley de Hacienda del Municipio de Tixpéual, Yucatán, publicada en el Diario Oficial del Gobierno del Estado de Yucatán, el 29 de diciembre de 2023, mediante Decreto número 711.
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 

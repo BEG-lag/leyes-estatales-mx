@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2015-10-09'
 ---
 
 # Ley de Voluntad anticipada para el Estado de Oaxaca

@@ -10,6 +10,7 @@ publisher: Legislatura del Estado de Querétaro
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley que fija el Arancel para el Cobro de Honorarios Profesionales de los Arquitectos en el Estado de Querétaro Arteaga
@@ -582,7 +583,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉ
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES DE 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO DEL ESTADO, A LOS SEIS DÍAS DEL MES DE MARZO DEL AÑO DOS MIL SEIS.
 
-A T E N T A M E N T E LIV LEGISLATURA DEL ESTADO DE QUERÉTARO COMISIÓN PERMANENTE
+ATENTAMENTE LIV LEGISLATURA DEL ESTADO DE QUERÉTARO COMISIÓN PERMANENTE
 
 DIP. MARÍA SANDRA UGALDE BASALDÚA PRESIDENTA Rúbrica
 

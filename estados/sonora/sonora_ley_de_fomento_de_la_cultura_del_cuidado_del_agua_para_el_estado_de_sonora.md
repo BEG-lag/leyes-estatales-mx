@@ -3,13 +3,15 @@ title: Ley de Fomento de la Cultura del Cuidado del Agua para el Estado de Sonor
 slug: sonora_ley_de_fomento_de_la_cultura_del_cuidado_del_agua_para_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2010-04-22'
+last_reform: '2010-04-12'
 articles: 17
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/zouGXjc7FdTNmNdcqNc55HvGm1speQrK.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2010-04-22'
 ---
 
 # Ley de Fomento de la Cultura del Cuidado del Agua para el Estado de Sonora
@@ -200,7 +202,7 @@ IV.- Promover planes y programas coordinados con las entidades públicas y priva
 
 V.- Coadyuvar en la creación de una educación y cultura ambiental en torno al cuidado y uso razonable del agua.
 
-ARTÍCULO TRANSITORIO
+## TRANSITORIOS
 
 UNICO.- Esta ley entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -208,31 +210,31 @@ A P E N D I C E
 
 Ley No. 78, B. O. 29 sección II, de fecha 12 de abril de 2010.
 
-I N D I C E
+INDICE
 
 LEY DE FOMENTO DE LA CULTURA DEL CUIDADO DEL AGUA PARA EL
 
 ESTADO DE SONORA…………………………………………………………………..5
 
-#### CAPÍTULO PRIMERO · ……………………………………………………………………5
+CAPÍTULO PRIMERO……………………………………………………………………5
 
 DISPOSICIONES GENERALES………………………………………………………..5
 
-#### CAPÍTULO SEGUNDO · …………………………………………………………………..5
+CAPÍTULO SEGUNDO…………………………………………………………………..5
 
 ATRIBUCIONES EN MATERIA DE USO RACIONALY CUIDADO DE AGUA…….5
 
-#### CAPÍTULO TERCERO · …………………………………………………………………..7
+CAPÍTULO TERCERO…………………………………………………………………..7
 
 EL CONSEJO CONSULTIVO PARA EL FOMENTO AL CUIDADO DEL
 
 AGUA EN EL ESTADO…………………………………………………………………..7
 
-#### CAPÍTULO CUARTO · …………………………………………………………………….8
+CAPÍTULO CUARTO…………………………………………………………………….8
 
 El PROGRAMA ESTATAL DE FOMENTO AL CUIDADO DEL AGUA……………..8
 
-#### CAPÍTULO QUINTO · ……………………………………………………………………..9
+CAPÍTULO QUINTO……………………………………………………………………..9
 
 DEL FOMENTO AL CUIDADO Y USO RACIONAL DEL AGUA…………………….9
 

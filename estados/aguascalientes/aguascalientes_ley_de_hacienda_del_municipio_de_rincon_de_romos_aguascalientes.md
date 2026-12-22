@@ -3,13 +3,14 @@ title: Ley de Hacienda del Municipio de Rincón de Romos, Aguascalientes
 slug: aguascalientes_ley_de_hacienda_del_municipio_de_rincon_de_romos_aguascalientes
 kind: ley
 jurisdiction: Aguascalientes
-last_reform: '2020-01-01'
+last_reform: '2019-12-16'
 articles: 93
 source: https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/205
 publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2019-12-16'
 ---
 
 # Ley de Hacienda del Municipio de Rincón de Romos, Aguascalientes

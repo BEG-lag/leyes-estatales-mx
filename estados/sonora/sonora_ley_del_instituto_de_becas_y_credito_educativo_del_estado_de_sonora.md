@@ -6,10 +6,12 @@ jurisdiction: Sonora
 last_reform: '2023-10-23'
 articles: 56
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2025/09/knYBRZeaVWGpjBAIg9EAjgWJZOHmUHZl.docx
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-10-23'
 ---
 
 # Ley del Instituto de Becas y Crédito Educativo del Estado de Sonora
@@ -852,7 +854,7 @@ OCTAVO.- En caso de ausencia de alguno de los actuales titulares del Instituto d
 
 NOVENO.- Se derogan todas aquellas disposiciones que se opongan a la presente Ley.
 
-TRANSITORIOS DEL DECRETO 114
+**TRANSITORIOS DEL DECRETO 114**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -862,11 +864,11 @@ ARTÍCULO TERCERO.- El Instituto de Becas y Crédito Educativo del Estado de Son
 
 ARTÍCULO CUARTO.- Cualquier dependencia estatal que tenga a su cargo programas de becas o estímulos educativos a la fecha de publicación del presente Decreto, deberá reportarlos de inmediato a la dirección del Instituto de Becas y Crédito Educativo del Estado de Sonora y tendrá un máximo de 30 días naturales para transferir al referido Instituto los recursos correspondientes, así como los padrones de beneficiarios, a fin de dar cumplimiento a lo dispuesto en el artículo 38 de la Ley del Instituto de Becas y Crédito Educativo del Estado de Sonora, modificado en el presente Decreto. Procurando la atención adecuada y pertinente a los grupos vulnerables e integrantes de los pueblos indígenas en cuanto a becas y estímulos educativos.
 
-TRANSITORIO DEL DECRETO 73
+**TRANSITORIO DEL DECRETO 73**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 135
+**TRANSITORIO DEL DECRETO 135**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 

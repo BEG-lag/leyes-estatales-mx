@@ -8,7 +8,7 @@ articles: 33
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20que%20Crea%20el%20Organismo%20P%C3%BAblico%20Descentralizado%20del%20Poder%20Ejecutivo%20denominado%20Sistema%20Intermunicipal%20de%20los%20Servicios%20de%20Agua%20Potable%20y%20Alcantarillado-220726.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2026-07-16'
 ---
@@ -155,13 +155,13 @@ f) Un representante del municipio de Juanacatlán;
 
 g) Un representante del municipio de Tlajomulco de Zúñiga;
 
-h) Un representante de la Secretaría General de Gobierno;
+h) Un representante de la Secretaría General de Gobierno;
 
-i) Un representante de la Secretaría de Infraestructura y Obra Pública;
+i) Un representante de la Secretaría de Infraestructura y Obra Pública;
 
-j) Dos representantes de la Secretaría de Medio Ambiente y Desarrollo Territorial;
+j) Dos representantes de la Secretaría de Medio Ambiente y Desarrollo Territorial;
 
-k) Dos representantes de la Secretaría de Administración así como un representante de la Secretaría de la Hacienda Pública;
+k) Dos representantes de la Secretaría de Administración así como un representante de la Secretaría de la Hacienda Pública;
 
 l) Dos representantes de la Comisión Estatal del Agua;
 
@@ -585,15 +585,15 @@ ARTURO ZAMORA JIMÉNEZ
 
 (RÚBRICA)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27369/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27369/LXII/19**
 
 ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”
 
-TRANSITORIO DEL DECRETO 29117/LXIII/22
+**TRANSITORIO DEL DECRETO 29117/LXIII/22**
 
 Único.- El presente decreto surtirá sus efectos a partir del 6 de diciembre de 2024.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29555/LXIII/24
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29555/LXIII/24**
 
 Artículo Primero. El presente decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -603,7 +603,7 @@ Artículo Tercero. En los términos de la fracción XI del artículo 35 de la Co
 
 Artículo Cuarto. En los términos de la fracción XI del artículo 35 de la Constitución Política del Estado de Jalisco, se autoriza al municipio de Juanancatlán, Jalisco, a suscribir el convenio de incorporación al organismo operador de los servicios de agua potable, drenaje, alcantarillado, tratamiento, reutilización, disposición de aguas residuales y manejo de aguas pluviales en el área metropolitana de Guadalajara.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29570/LXIII/24
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29570/LXIII/24**
 
 Artículo Primero. El presente decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -611,7 +611,7 @@ Artículo Segundo. La Junta de Gobierno del organismo operador de los servicios 
 
 Artículo Tercero. En los términos de la fracción XI del artículo 35 de la Constitución Política del Estado de Jalisco, se autoriza al municipio de Tlajomulco de Zuñiga, Jalisco, a suscribir el convenio de incorporación al organismo operador de los servicios de agua potable, drenaje, alcantarillado, tratamiento, reutilización, disposición de aguas residuales y manejo de aguas pluviales en el área metropolitana de Guadalajara.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 30173/LXIV/26
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 30173/LXIV/26**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
@@ -623,9 +623,9 @@ TABLA DE REFORMAS Y ADICIONES
 
 29117/LXIII/22.- Se reforma el artículo 13 de la Ley que crea el Organismo Público Descentralizado del Poder Ejecutivo denominado Sistema Intermunicipal de los Servicios de Agua Potable y alcantarillado del Estado de Jalisco.- Ene. 10 de 2023, sec. IV.
 
-29555/LXIII/24.- Se reforma la fracción III del artículo 6º, adicionando el inciso e) y f) recorriendo los demás incisos en su orden, de la Ley que crea el Organismo Público Descentralizado del Poder Ejecutivo denominado Sistema Intermunicipal de los Servicios de Agua Potable y Alcantarillado.- Jul. 16 de 2024, sec. VI.
+29555/LXIII/24.- Se reforma la fracción III del artículo 6º, adicionando el inciso e) y f) recorriendo los demás incisos en su orden, de la Ley que crea el Organismo Público Descentralizado del Poder Ejecutivo denominado Sistema Intermunicipal de los Servicios de Agua Potable y Alcantarillado.- Jul. 16 de 2024, sec. VI.
 
-29570/LXIII/24.- Se reforma la fracción III del artículo 6º, adicionando el inciso g) recorriendo los demás incisos en su orden, de la Ley que crea el Organismo Público Descentralizado del Poder Ejecutivo denominado Sistema Intermunicipal de los Servicios de Agua Potable y Alcantarillado.- Oct. 8 de 2024, sec. V.
+29570/LXIII/24.- Se reforma la fracción III del artículo 6º, adicionando el inciso g) recorriendo los demás incisos en su orden, de la Ley que crea el Organismo Público Descentralizado del Poder Ejecutivo denominado Sistema Intermunicipal de los Servicios de Agua Potable y Alcantarillado.- Oct. 8 de 2024, sec. V.
 
 30173/LXIV/26.- Se reforma el artículo 14 de la Ley que crea el Organismo Público Descentralizado del Poder Ejecutivo denominado Sistema Intermunicipal de los Servicios de Agua Potable y Alcantarillado del Estado de Jalisco.- Jul. 16 de 2026, sec. III.
 

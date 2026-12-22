@@ -8,7 +8,7 @@ articles: 22
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20del%20Sistema%20de%20Agua%20Potable%20y%20Alcantarillado%20de%20Chapala,%20Jalisco-010323.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2020-04-21'
 ---
@@ -274,5 +274,3 @@ APROBACIÓN: 20 de febrero de 2017
 PUBLICACIÓN: 2 de marzo de 2017. Sec. III.
 
 VIGENCIA: 3 de marzo de 2017
-
-PAGE \\\* MERGEFORMAT 1

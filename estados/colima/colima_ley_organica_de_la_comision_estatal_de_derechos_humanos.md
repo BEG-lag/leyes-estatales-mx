@@ -4,15 +4,13 @@ slug: colima_ley_organica_de_la_comision_estatal_de_derechos_humanos
 kind: ley
 jurisdiction: Colima
 last_reform: '2026-06-06'
-articles: 127
+articles: 128
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Derechos_Humanos_06junio2026.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2021-09-04'
 ---
 
 # Ley Orgánica de la Comisión Estatal de Derechos Humanos
@@ -89,7 +87,7 @@ Este presupuesto no podrá ser inferior al asignado en el ejercicio fiscal inmed
 
 ###### Artículo 6.
 
-La Comisión contará con patrimonio propio conforme a lo establecido en la Constitución Local, esta Ley, su Reglamento Interno y demás disposiciones legales aplicables y estará constituido por:
+La Comisión contará con patrimonio propio conforme a lo establecido en la Constitución Local, esta Ley, su Reglamento Interno y demás disposiciones legales aplicables y estará constituido por:
 
 I. Los recursos asignados de manera anual en el Presupuesto de Egresos del Estado de Colima;
 
@@ -1309,7 +1307,11 @@ Las pruebas que se presenten por las personas peticionarias o presuntas víctima
 
 #### CAPÍTULO III · DE LAS PRUEBAS
 
-I. Artículo 76. Son admisibles en el proceso todos los medios de prueba que no sean contrarios a la moral y al derecho, y en especial los siguientes:
+I.
+
+###### Artículo 76.
+
+Son admisibles en el proceso todos los medios de prueba que no sean contrarios a la moral y al derecho, y en especial los siguientes:
 
 I. Confesional;
 

@@ -8,11 +8,18 @@ articles: 48
 source: https://www.congresocdmx.gob.mx/archivo-0dc471b7d304b40a3ff38dbbfc04d5b4f6df7d6a.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2020-12-16'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 23-07-2026 que este texto no incluye.
+pending_reforms:
+- published: '2026-07-23'
+  gazette: Gaceta Oficial de la Ciudad de México
 ---
 
 # Ley que Regula el Uso de la Tecnología para la Seguridad Pública del Distrito Federal
+
+#### CAPÍTULO I · Disposiciones Generales
 
 ###### Artículo 1.
 
@@ -62,7 +69,7 @@ Se crea el Registro de Equipos y Sistemas Tecnológicos para la Seguridad Públi
 
 La organización del Registro estará prevista en el Reglamento.
 
-C A P Í T U L O I I D e l o s l i n e a m i e n t o s a q u e s e s u j e t a r á l a c o l o c a c i ó n d e t e c n o l o g í a
+#### CAPÍTULO II · De los lineamientos a que se sujetará la colocación de tecnología
 
 ###### Artículo 4.
 
@@ -138,9 +145,7 @@ Una vez cumplidos los requisitos previstos en esta Ley, la Secretaría dará pri
 
 La información generada por la utilización de los equipos y sistemas tecnológicos, en poder de la Secretaría, podrá ser preservada en la forma y plazos dispuestos en el Reglamento de esta Ley, especialmente la que sean utilizada en un procedimiento a los que se refiere el artículo 15 de esta Ley.
 
-C A P Í T U L O I I I
-
-D e l o s C e n t r o s d e C o n t r o l , C o m a n d o , C ó m p u t o y C o m u n i c a c i o n e s
+#### CAPÍTULO III · De los Centros de Control, Comando, Cómputo y Comunicaciones
 
 ###### Artículo 10.
 
@@ -162,7 +167,7 @@ Las Instituciones de Seguridad Pública deberán unificar sus equipos y sistemas
 
 El Reglamento normará la actuación y coordinación de las Dependencias del Distrito Federal y las Instituciones Públicas y Privadas en los Centros a que hace referencia el párrafo anterior, de conformidad con esta Ley y otras disposiciones aplicables.
 
-C A P Í T U L O I V D e l u s o d e t e c n o l o g í a e n l a s e g u r i d a d p ú b l i c a
+#### CAPÍTULO IV · Del uso de tecnología en la seguridad pública
 
 ###### Artículo 14.
 
@@ -254,9 +259,7 @@ En los procesos de clasificación, análisis, custodia y remisión a cualquier a
 
 Los particulares tienen las obligaciones y limitaciones en la utilización de equipos o sistemas tecnológicos así como en la obtención, análisis, custodia y difusión de información captada con ellos, establecidas en la Constitución Política de los Estados Unidos Mexicanos así como en las Leyes federales y locales aplicables.
 
-C A P Í T U L O V
-
-D e l a r e s e r v a , c o n t r o l , a n á l i s i s y u t i l i z a c i ó n d e l a i n f o r m a c i ó n o b t e n i d a c o n t e c n o l o g í a
+#### CAPÍTULO V · De la reserva, control, análisis y utilización de la información obtenida con tecnología
 
 ###### Artículo 22.
 
@@ -300,9 +303,7 @@ La inobservancia a lo dispuesto en los dos artículos precedentes, constituye re
 
 La información obtenida por la Secretaría y por particulares, con el uso de los equipos o sistemas tecnológicos a que hace referencia la presente Ley, podrá utilizarse en el análisis de inteligencia para la prevención a través del diseño de los medios y productos a que hace referencia el Capítulo III de esta Ley.
 
-C A P Í T U L O V I
-
-D e l o s m e d i o s d e p r u e b a o b t e n i d o s c o n e q u i p o s o s i s t e m a s t e c n o l ó g i c o s
+#### CAPÍTULO VI · De los medios de prueba obtenidos con equipos o sistemas tecnológicos
 
 ###### Artículo 29.
 
@@ -344,9 +345,9 @@ La información obtenida con equipos y sistemas tecnológicos a que hace referen
 
 El valor de la prueba tendrá alcance pleno sólo en cuanto a los hechos y circunstancias objetivos que se desprendan de la probanza obtenida por la Secretaría con el uso de equipos o sistemas tecnológicos; para todas las demás circunstancias, su alcance será indiciario.
 
-C A P Í T U L O V I I D e l a c o o r d i n a c i ó n p a r a l a o b t e n c i ó n e i n t e r c a m b i o d e
+#### CAPÍTULO VII · De la coordinación para la obtención e intercambio de
 
-i n f o r m a c i ó n r e c a b a d a c o n e q u i p o s y s i s t e m a s t e c n o l ó g i c o s
+información recabada con equipos y sistemas tecnológicos
 
 ###### Artículo 35.
 
@@ -400,9 +401,7 @@ El proceso de suscripción de estos convenios, además de lo establecido en la p
 
 La información obtenida a través del uso de sistemas tecnológicos o los productos de inteligencia derivados del análisis a los mismos, proporcionados por otros órdenes de gobierno, deberá ser procesada y resguardada en los términos establecidos en la presente Ley.
 
-C A P I T U L O V I I I
-
-D e l a f o r m a c i ó n d e u n a c u l t u r a d e l u s o y a p r o v e c h a m i e n t o d e t e c n o l o g í a
+#### CAPITULO VIII · De la formación de una cultura del uso y aprovechamiento de tecnología
 
 ###### Artículo 41.
 
@@ -446,13 +445,13 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los nueve días del m
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio, en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los dieciséis días del mes de octubre del año dos mil ocho.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES A LA LEY QUE REGULA EL USO DE TECNOLOGÍA PARA LA SEGURIDAD PÚBLICA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 6 DE JULIO DE 2012.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES A LA LEY QUE REGULA EL USO DE TECNOLOGÍA PARA LA SEGURIDAD PÚBLICA DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 6 DE JULIO DE 2012.**
 
 PRIMERO.-El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
 SEGUNDO.-Publíquese en la Gaceta Oficial del Distrito Federal y para su mayor difusión en el Diario Oficial de la Federación.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.**
 
 PRIMERO.-Publíquese en la Gaceta Oficial del Distrito Federal.
 
@@ -466,7 +465,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veinticinco días
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción 11, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 Y 67, fracción 11, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veintiocho días del mes de noviembre del año dos mil catorce.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, DR. MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- EL SECRETARIO DE GOBIERNO, HÉCTOR SERRANO CORTÉS.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, SALOMÓN CHERTORIVSKI WOLDENBERG.- FIRMA.- EL SECRETARIO DE FINANZAS, EDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA LA FRACCIÓN V AL ARTÍCULO 15, Y SE REFORMAN LOS ARTÍCULOS 17 Y 22 DE LA LEY DEL SISTEMA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO Y SE ADICIONA UNA FRACCIÓN AL ARTÍCULO 7 DE LA LEY QUE REGULA EL USO DE LA TECNOLOGÍA DEL DISTRITO FEDERAL PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 16 DE DICIEMBRE DE 2020.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA LA FRACCIÓN V AL ARTÍCULO 15, Y SE REFORMAN LOS ARTÍCULOS 17 Y 22 DE LA LEY DEL SISTEMA DE SEGURIDAD CIUDADANA DE LA CIUDAD DE MÉXICO Y SE ADICIONA UNA FRACCIÓN AL ARTÍCULO 7 DE LA LEY QUE REGULA EL USO DE LA TECNOLOGÍA DEL DISTRITO FEDERAL PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 16 DE DICIEMBRE DE 2020.**
 
 PRIMERO. Publíquese el presente decreto en la Gaceta Oficial de la Ciudad de México.
 

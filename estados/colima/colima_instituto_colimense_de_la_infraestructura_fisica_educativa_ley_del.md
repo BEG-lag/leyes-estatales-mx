@@ -8,8 +8,9 @@ articles: 23
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/instituto_colimense_infraestructura_fisica_13ago2016.doc
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2009-08-15'
 ---
 
 # Ley del Instituto Colimense de la Infraestructura Física Educativa

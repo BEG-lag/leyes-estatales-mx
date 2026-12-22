@@ -8,8 +8,18 @@ articles: 250
 source: https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_V/20260227_LEYSEGCIUDADANA.DOC
 publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2026-02-27'
+pending_reforms:
+- published: '2026-12-18'
+  gazette: Periódico Oficial del Estado de Baja California
+  decree: '356'
+  articles:
+  - '203'
+  - '205'
+  - 208 Ter
+  - 211 Bis
 ---
 
 # Ley del Sistema Estatal de Seguridad Ciudadana de Baja California
@@ -5214,7 +5224,7 @@ LICENCIADO RAFAEL COELLO CETINA
 
 ARTÍCULO QUINTO TRANSITORIO DEL DECRETO No. 119, POR EL QUE SE APRUEBA LA REFORMA A LOS ARTÍCULOS 41, 97, 134 Y 137; PUBLICADO EN PERIÓDICO OFICIAL No. 43, NÚMERO ESPECIAL, DE FECHA 21 DE JULIO DE 2025, TOMO CXXXII, EXPEDIDO POR LA H. XXV LEGISLATURA, SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -5564,7 +5574,7 @@ DEL ESTADO DE BAJA CALIFORNIA
 
 ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO No. 220, POR EL QUE SE APRUEBAN LAS REFORMAS A LOS ARTÍCULOS 3, 8, 10, 15, 18, 54, 87 Y 88, ASÍ COMO LA DENOMINACIÓN DEL TÍTULO OCTAVO Y DEL CAPÍTULO III DEL MISMO, Y SE ADICIONA EL ARTÍCULO 53 BIS; PUBLICADO EN EL PERIÓDICO OFICIAL No. 13, ÍNDICE, DE FECHA 27 DE FEBRERO DE 2026, TOMO CXXXIII; EXPEDIDO POR LA H. XXV LEGISLATURA, SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 

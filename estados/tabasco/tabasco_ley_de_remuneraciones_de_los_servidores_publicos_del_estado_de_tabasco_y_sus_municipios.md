@@ -8,8 +8,9 @@ articles: 21
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-de-Remuneraciones-de-los-Servidores-Publicos-del-Estado-de-Tabasco-y-sus-Municipios.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2017-05-11'
 ---
 
 # Ley de Remuneraciones de los Servidores Públicos del Estado de Tabasco y sus Municipios

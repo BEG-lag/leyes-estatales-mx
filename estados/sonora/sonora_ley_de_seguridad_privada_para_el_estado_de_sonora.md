@@ -3,13 +3,15 @@ title: Ley de Seguridad Privada para el Estado de Sonora
 slug: sonora_ley_de_seguridad_privada_para_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2017-12-13'
+last_reform: '2017-11-27'
 articles: 71
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/eInQmUueAlgmBaQibqGNErHqsyqftFM6.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2017-12-13'
 ---
 
 # Ley de Seguridad Privada para el Estado de Sonora
@@ -764,7 +766,7 @@ A P E N D I C E
 
 LEY No. 196.-B. O. 43 Sección VI, de fecha 27 de noviembre de 2017.
 
-I N D I C E
+INDICE
 
 LEY DE SEGURIDAD PRIVADA PARA EL ESTADO DE SONORA 12
 

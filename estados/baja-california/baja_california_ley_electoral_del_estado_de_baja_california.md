@@ -4,15 +4,13 @@ slug: baja_california_ley_electoral_del_estado_de_baja_california
 kind: ley
 jurisdiction: Baja California
 last_reform: '2026-08-31'
-articles: 418
+articles: 419
 source: https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_I/20260831_LEYELECTORAL.DOC
 publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2026-08-31'
 ---
 
 # Ley Electoral del Estado de Baja California
@@ -4421,7 +4419,9 @@ II. Permitir que en la creación del partido político intervengan organizacione
 
 III. Realizar o promover la afiliación colectiva de ciudadanos a la organización o al partido para el que se pretenda registró.
 
-Artículos 346.- Constituyen infracciones a esta Ley, de las organizaciones sindicales, laborales o patronales, o de cualquier otra agrupación con objeto social diferente a la creación de partidos políticos, así como de sus integrantes o dirigentes, cuando actúen o se ostenten con tal carácter, o cuando dispongan de los recursos patrimoniales de su organización, con el objeto de intervenir en la creación y registro de un partido político estatal o en actos de afiliación colectiva a los mismos, así como el incumplimiento, en lo conducente, de cualquiera de las disposiciones contenidas en esta Ley.
+###### Artículo 346.
+
+Constituyen infracciones a esta Ley, de las organizaciones sindicales, laborales o patronales, o de cualquier otra agrupación con objeto social diferente a la creación de partidos políticos, así como de sus integrantes o dirigentes, cuando actúen o se ostenten con tal carácter, o cuando dispongan de los recursos patrimoniales de su organización, con el objeto de intervenir en la creación y registro de un partido político estatal o en actos de afiliación colectiva a los mismos, así como el incumplimiento, en lo conducente, de cualquiera de las disposiciones contenidas en esta Ley.
 
 ###### Artículo 347.
 
@@ -5663,7 +5663,7 @@ Notifíquese, haciéndolo por medio de oficio a las partes y, en su oportunidad,
 
 ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO No. 244, POR EL QUE SE APRUEBA LA REFORMA A LOS ARTÍCULOS 8, 21, 30, 31, 32, ADICIÓN DEL 122 BIS, 136, 144, 149, 169, 263, 265, 270, 283, 285, 292, 329, 331, 374 Y 381; PUBLICADO EN EL PERIÓDICO OFICIAL No. 28, NÚMERO ESPECIAL, TOMO CXXV, DE FECHA 09 DE JUNIO DE 2018, EXPEDIDO POR LA H. XXII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

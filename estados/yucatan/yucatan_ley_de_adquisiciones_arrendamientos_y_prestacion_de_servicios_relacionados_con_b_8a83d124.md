@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-09-06'
 ---
 
 # Ley de Adquisiciones, Arrendamientos y Prestación de Servicios Relacionados con Bienes Muebles
@@ -480,7 +481,7 @@ Publicado en el Diario Oficial del Gobierno del Estado de Yucatán
 
 el 06 de septiembre de 2021
 
-D E C R E T O
+DECRETO
 
 Por el que se modifica la Ley de la Fiscalía General del Estado de Yucatán; el Código Penal del Estado de Yucatán y la Ley de Adquisiciones, Arrendamientos y Prestación de Servicios relacionado con bienes muebles, en materia de la creación del Registro de Deudores Alimentarios Morosos del Estado de Yucatán.
 

@@ -8,8 +8,9 @@ articles: 106
 source: https://legislacion.congresocam.gob.mx/~documents/leyes/ley-reglamentaria-del-capitulo-xvii-de-la-constitucion/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2017-06-27'
 ---
 
 # Ley Reglamentaria del Capítulo XVII de la Constitución Política del Estado de Campeche
@@ -750,7 +751,7 @@ EXPEDIDO MEDIANTE DECRETO NUM. 160, DE LA LVII LEGISLATURA, PUBLICADO EN EL P.O.
 
 DECRETO NUM. 4, QUE REFORMÓ EL ARTÍCULO TERCERO TRANSITORIO DEL DECRETO 160 DE LA LVII LEGISLATURA, EXPEDIDO POR LA LVIII LEGISLATURA, PUBLICADO EN EL P.O. 2958 DE FECHA 29 DE OCTUBRE DE 2003.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -762,7 +763,7 @@ C. Róger Pérez Hernández, Diputado Presidente.- C. Aurora de Dios Cobos Toled
 
 DECRETO NUM. 40 QUE REFORMÓ LA FRACCIÓN III DEL ARTÍCULO 3; LA FRACCIÓN III DEL ARTÍCULO 55; LA FRACCIÓN II DEL ARTÍCULO 85; Y LA FRACCIÓN I DEL ARTÍCULO 86, EXPEDIDO POR LA LX LEGISLATURA, PUBLICADO EN EL P. O. 4500 DE FECHA 06 DE MAYO DE 2010.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

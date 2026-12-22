@@ -3,13 +3,15 @@ title: Ley de Ingresos del Estado de Puebla, para el Ejercicio Fiscal 2026
 slug: puebla_ley_de_ingresos_del_estado_de_puebla_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Puebla
-last_reform: '2026-12-01'
+last_reform: '2025-11-27'
 articles: 136
 source: https://ojp.puebla.gob.mx/media/k2/attachments/Ley_de_Ingresos_del_Estado_de_Puebla,_para_el_Ejercicio_Fiscal_2026_EV_27112025.pdf
 publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-11-27'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Estado de Puebla, para el Ejercicio Fiscal 2026
@@ -876,8 +878,6 @@ límite inferior
 
 Valor total del vehículo
 
-\$ \$ \$ %
-
 0.01 1,036,553.70 0.00 3
 
 1,036,553.71 1,995,035.09 31,099.57 8.7
@@ -899,8 +899,6 @@ Límite inferior Límite superior Cuota fija sobre el excedente
 del límite inferior
 
 Valor total de la motocicleta
-
-\$ \$ \$ %
 
 0.01 434,350.45 0.00 3
 
@@ -960,7 +958,7 @@ El Impuesto Sobre Servicios de Hospedaje, se pagará aplicando a la base a que s
 
 ###### ARTÍCULO 21.
 
-El Impuesto Estatal Sobre Loterías, Rifas, Sorteos y Concursos, se pagará aplicando a la base a que se refiere la Ley de Hacienda para el Estado Libre y Soberano de Puebla, la tasa del…………………
+El Impuesto Estatal Sobre Loterías, Rifas, Sorteos y Concursos, se pagará aplicando a la base a que se refiere la Ley de Hacienda para el Estado Libre y Soberano de Puebla, la tasa del………………… ……….6%
 
 #### CAPÍTULO VI · DEL IMPUESTO ESTATAL SOBRE LA REALIZACIÓN DE JUEGOS CON APUESTAS Y SORTEOS
 
@@ -1172,9 +1170,7 @@ g) Por venta de ejemplares de 201 a 400 páginas .\$330.00
 
 h) Por venta de ejemplares de 401 páginas en adelante \$610.00
 
-i) Por venta de ejemplares en archivo electrónico, por cada uno
-
-Los ejemplares a que se refiere el inciso i) de la fracción II del presente artículo, se entregarán en el medio de almacenamiento magnético o a la dirección de correo electrónico que proporcione el solicitante.
+i) Por venta de ejemplares en archivo electrónico, por cada uno .\$140.00 Los ejemplares a que se refiere el inciso i) de la fracción II del presente artículo, se entregarán en el medio de almacenamiento magnético o a la dirección de correo electrónico que proporcione el solicitante.
 
 Los servicios a que se refiere esta fracción no incluyen las publicaciones de las leyes de ingresos y de egresos del Estado de Puebla, ni las leyes de ingresos de los municipios del Estado.
 
@@ -1312,15 +1308,15 @@ Los derechos por los servicios prestados por la Secretaría de Gobernación, a t
 
 I. Por el dictamen técnico de riesgo estructural para inmuebles o zonas de riesgo, en el Municipio de Puebla:
 
-Hasta 500 m de superficie del predio \$2,235.00
+Hasta 500 m² de superficie del predio \$2,235.00
 
-Por cada m o fracción adicional a los 500 m de superficie del predio \$7.00
+Por cada m² o fracción adicional a los 500 m² de superficie del predio \$7.00
 
 II. Por el dictamen técnico de riesgo estructural para inmuebles o zonas de riesgo, en los Municipios del interior del Estado:
 
-a) Hasta 500 m de superficie del predio .\$3,325.00
+a) Hasta 500 m² de superficie del predio .\$3,325.00
 
-b) Por cada m o fracción adicional a los 500 m de superficie del
+b) Por cada m² o fracción adicional a los 500 m² de superficie del
 
 predio .\$7.00
 
@@ -1360,21 +1356,21 @@ protección civil \$2,455.00
 
 VIII. Por el análisis y en su caso aprobación y registro de Programas Internos de Protección Civil a industria, comercio y servicios de la iniciativa privada:
 
-a) Hasta 500 m de superficie del predio .\$580.00
+a) Hasta 500 m² de superficie del predio .\$580.00
 
-b) Por cada m o fracción adicional a los 500 m y hasta los 8,658 m
+b) Por cada m² o fracción adicional a los 500 m² y hasta los 8,658 m²
 
 de superficie del predio \$4.00
 
-c) De 8,659 m y hasta 20,000 m de superficie del predio .\$27,430.00 d) De 20,001 m y hasta 40,000 mde superficie del predio .\$54,860.00
+c) De 8,659 m² y hasta 20,000 m² de superficie del predio .\$27,430.00 d) De 20,001 m² y hasta 40,000 m² de superficie del predio .\$54,860.00
 
-e) De 40,001 m en adelante .\$109,720.00
+e) De 40,001 m² en adelante .\$109,720.00
 
 IX. Por el análisis y en su caso aprobación y registro del Programa Interno de Protección Civil Especial para Obra en Proceso Constructivo o Demolición:
 
-a) Hasta 500 m de superficie del predio .\$12,065.00
+a) Hasta 500 m² de superficie del predio .\$12,065.00
 
-b) Por cada m o fracción adicional a los 500 m de superficie del
+b) Por cada m² o fracción adicional a los 500 m² de superficie del
 
 predio .\$7.00
 
@@ -1468,7 +1464,7 @@ I. Por el resguardo de vehículos o mercancía que se hayan almacenado con motiv
 
 a) Vehículos. .\$130.00
 
-b) Mercancías y otros bienes, por m .\$70.00
+b) Mercancías y otros bienes, por m³ .\$70.00
 
 II. Por la expedición de la constancia de no adeudo para proveedores y prestadores de servicios del Gobierno del Estado, incluye forma oficial valorada o la forma oficial de reproducción restringida digital, según
 
@@ -1698,7 +1694,7 @@ afectado \$2,125.00
 
 XI. Por la inscripción del contrato de promesa de compraventa .\$2,125.00
 
-XII. Por la inscripción de la constitución de servidumbre de paso
+XII. Por la inscripción de la constitución de servidumbre de paso \$615.00
 
 XIII. Por la inscripción del auto declarativo de herederos y nombramiento de albacea definitivo, así como otras resoluciones judiciales o extrajudiciales ante Notario Público derivadas de
 
@@ -1972,19 +1968,19 @@ Los derechos por los servicios prestados por la Secretaría de Planeación, Fina
 
 I. Por medición de predios sin construcción:
 
-a) Urbanos y suburbanos, por metro cuadrado (m):
+a) Urbanos y suburbanos, por metro cuadrado (m²):
 
-1\. Menos de 300 m \$6.18
+1\. Menos de 300 m² \$6.18
 
-2\. De 300 m a 499 m \$4.48
+2\. De 300 m² a 499 m² \$4.48
 
-3\. De 500 m a 999 m \$3.06
+3\. De 500 m² a 999 m² \$3.06
 
-4\. De 1,000 m a 1,999 m \$2.84
+4\. De 1,000 m² a 1,999 m² \$2.84
 
-5\. De 2,000 m a 4,999 m \$1.84
+5\. De 2,000 m² a 4,999 m² \$1.84
 
-6\. De 5,000 m en adelante \$1.76
+6\. De 5,000 m² en adelante \$1.76
 
 b) Rústicos, por hectárea (ha) o fracción:
 
@@ -2004,7 +2000,7 @@ b) Rústicos, por hectárea (ha) o fracción:
 
 Para el caso de predios rústicos menores a una hectárea, se aplicará como tarifa mínima la establecida en el numeral 1 de este inciso.
 
-c) Por medición de construcciones, por m \$1.90
+c) Por medición de construcciones, por m² \$1.90
 
 d) Por identificación de vértices de predios urbanos, suburbanos y rústicos, con base a un plano topográfico, se aplicarán las tarifas de los incisos a) y b) de la fracción I de este artículo, según la superficie.
 
@@ -2052,7 +2048,7 @@ IV. Por cartografía:
 
 a) Cartografía catastral vectorial:
 
-1\. Por cartografía catastral vectorial de localidades urbanas del Estado, en proyección UTM, formato digital nativo escala 1:1,000, con las siguientes capas de información: manzanas, predios, construcciones, vectores de calle, por kilómetro cuadrado (Km) o
+1\. Por cartografía catastral vectorial de localidades urbanas del Estado, en proyección UTM, formato digital nativo escala 1:1,000, con las siguientes capas de información: manzanas, predios, construcciones, vectores de calle, por kilómetro cuadrado (Km²) o
 
 fracción .\$970.00
 
@@ -2062,7 +2058,7 @@ nativo (shape file, shp), escala 1:1,000 \$140.00
 
 3\. Por cartografía vectorial de localidades urbanas del Estado, en Proyección UTM, en formato digital nativo (shape file, shp), escala 1:10,000, con las siguientes capas de información: manzanas y construcciones, vías de comunicación y curvas de nivel a cada 10
 
-metros por Km o fracción \$210.00
+metros por Km² o fracción \$210.00
 
 4\. Por cada capa adicional de cartografía vectorial del Estado, en Proyección UTM, formato digital nativo (shape file, shp), escala
 
@@ -2084,37 +2080,37 @@ b) Ortofoto e imagen satelital digital:
 
 1\. Por ortofoto digital a color con resolución de 10 cm por píxel, vuelo
 
-2013 y 2014, por Kmo fracción .\$2,580.00
+2013 y 2014, por Km² o fracción .\$2,580.00
 
 2\. Por ortofoto digital a color con resolución de 1 m por píxel, del año
 
-2010, por Kmo fracción \$210.00
+2010, por Km² o fracción \$210.00
 
 3\. Por imagen satelital digital, con resolución de 61 cm por píxel, del
 
-año 2010, por Kmo fracción. .\$220.00
+año 2010, por Km² o fracción. .\$220.00
 
 4\. Por imagen satelital digital, con resolución de 1 m por píxel, del año
 
-2007, por Kmo fracción. .\$165.00
+2007, por Km² o fracción. .\$165.00
 
 5\. Por ortofoto digital a color con resolución de 10 cm por píxel, de la
 
-Ciudad de Puebla, del año 2007, por Kmo fracción \$345.00
+Ciudad de Puebla, del año 2007, por Km² o fracción \$345.00
 
 6\. Por ortofoto digital pancromática de 1 m de resolución por píxel, del
 
-Estado de Puebla, año 2000, por Kmo fracción .\$85.00
+Estado de Puebla, año 2000, por Km² o fracción .\$85.00
 
 7\. Por ortofoto digital pancromática de 10 cm de resolución por píxel, de Huauchinango y San Andrés Cholula, del año 2003 y 2004,
 
-respectivamente, por Kmo fracción \$165.00
+respectivamente, por Km² o fracción \$165.00
 
 8\. Por ortofoto digital pancromática de 25 cm de resolución por píxel,
 
-de Atlixcáyotl, del año 2002, por Kmo fracción .\$135.00
+de Atlixcáyotl, del año 2002, por Km² o fracción .\$135.00
 
-9\. Por ortofoto digital a color con resolución de 10 cm por píxel, del año 2016 de cabeceras municipales de Chiautzingo, Domingo Arenas, Huejotzingo, San Felipe Teotlalcingo, San Martín Texmelucan, San Matías Tlalancaleca, San Salvador El Verde y Tlahuapan, por Kmo
+9\. Por ortofoto digital a color con resolución de 10 cm por píxel, del año 2016 de cabeceras municipales de Chiautzingo, Domingo Arenas, Huejotzingo, San Felipe Teotlalcingo, San Martín Texmelucan, San Matías Tlalancaleca, San Salvador El Verde y Tlahuapan, por Km² o
 
 fracción \$2,305.00
 
@@ -2150,7 +2146,7 @@ f) Análisis cartográfico:
 
 1\. Por análisis geoespacial y cartográfico con información vectorial o
 
-ráster, por Km o fracción .\$2,455.00
+ráster, por Km² o fracción .\$2,455.00
 
 2\. Por análisis interpretativo de documentos (escrituras, decretos, acuerdos, contratos privados, etc.), cuyo resultado no es posible georreferenciar dentro de la cartografía catastral, por documento .\$2,455.00 3. Por análisis interpretativo de documentos (escrituras, decretos, acuerdos, contratos privados, etc.), cuyo resultado es posible georreferenciar dentro de la cartografía catastral, por documento .\$2,845.00 g) Por la expedición de constancia de ubicación, que incluye mapa de localización en papel bond, tamaño tabloide o en forma oficial de reproducción restringida digital; adicionalmente al pago de los derechos por los servicios a que se refieren las fracciones III y V del presente
 
@@ -2350,7 +2346,7 @@ m) Barrera New Jersey pieza de 3 m. \$4,605.00
 
 n) Luminarias, incluye cableado, poste y base, tipo Churubusco \$12,500.00 o) Luminarias, incluye cableado, poste y base, tipo led sin panel solar \$14,880.00 p) Por verter sustancias corrosivas que afecten la superficie, incluye limpieza y retiro de sustancias de la superficie de rodamiento. .\$315.00 q) Por daños a obras complementarias (cunetas, contracuneta, guarniciones, bordillos, lavaderos, cabezotes de obra de drenaje y
 
-muro de contención) por m \$3,805.00
+muro de contención) por m³ \$3,805.00
 
 r) Barrera New Jersey pieza de 2 m .\$3,655.00
 
@@ -2384,13 +2380,13 @@ g1) Parapeto metálico anclado con pernos, placa y tubo de acero de 3”
 
 y 2” por metro. .\$2,555.00
 
-h1) Barandal de protección con placa y tubo de acero por metro. .\$625.00 i1) Alimentación y corrección vertical de escamas de concreto por m \$585.00 j1) Luminarias, poste y base, por pieza tipo led, solar AIO-100w. .\$32,405.00 k1) Suministro y colocación de árbol tipo pino de 3.00 metros de
+h1) Barandal de protección con placa y tubo de acero por metro. .\$625.00 i1) Alimentación y corrección vertical de escamas de concreto por m² \$585.00 j1) Luminarias, poste y base, por pieza tipo led, solar AIO-100w. .\$32,405.00 k1) Suministro y colocación de árbol tipo pino de 3.00 metros de
 
 altura. .\$3,680.00
 
 l1) Reparación de rayado en superficie de rodamiento de concreto
 
-asfáltico por m .\$5,375.00
+asfáltico por m³ .\$5,375.00
 
 m1) Reparación de rayadura en pavimento de concreto hidráulico por
 
@@ -2420,13 +2416,13 @@ b) Para obras mayores a \$1’000,000.00 .\$88,985.00
 
 III. Por los estudios técnicos y el seguimiento a los trabajos para el uso y/o aprovechamiento del derecho de vía para las instalaciones marginales y construcción de cruzamientos superficiales en caminos revestidos y carreteras pavimentadas estatales:
 
-a) Cuando se trate de corte transversal, por metro lineal .\$315.00 b) Cuando se trate de corte longitudinal, por metro lineal. .\$215.00 c) Cuando se trate de colocación de señalamiento horizontal, por m .\$12.00 d) Cuando se trate de instalación de cable aéreo para fibra óptica, por
+a) Cuando se trate de corte transversal, por metro lineal .\$315.00 b) Cuando se trate de corte longitudinal, por metro lineal. .\$215.00 c) Cuando se trate de colocación de señalamiento horizontal, por m² .\$12.00 d) Cuando se trate de instalación de cable aéreo para fibra óptica, por
 
 metro lineal. \$14.00
 
 e) Cuando se trate de lumbrera para perforación horizontal dirigida,
 
-por m \$14.00
+por m² \$14.00
 
 f) Cuando se trate de adosamiento de instalaciones eléctricas y de fibra óptica en puentes peatonales y/o estructuras, por metro lineal .\$14.00 g) Cuando se trate de instalación de cable aéreo para energía
 
@@ -2438,7 +2434,7 @@ públicos, por metro lineal. \$23.00
 
 i) Cuando se trate de construcción de obras de alivio, por metro lineal \$23.00 j) Cuando se trate de construcción de obras peatonales y de
 
-intersección, por m \$24.00
+intersección, por m² \$24.00
 
 k) Cuando se trate de perforación horizontal dirigida, por metro lineal. \$28.00 l) Cuando se trate de colocación e instalación de señalamiento
 
@@ -2536,7 +2532,7 @@ local, incluye forma oficial valorada \$700.00
 
 XVI. Por la expedición, reposición, y en su caso, canje de placas de los vehículos del servicio público de transporte y del servicio mercantil de transporte de personas en sus modalidades de alquiler o taxi o taxi local, que incluye calcomanía de identificación vehicular .\$1,275.00
 
-XVII. Por la reposición de calcomanía de identificación vehicular.
+XVII. Por la reposición de calcomanía de identificación vehicular. .\$430.00
 
 XVIII. Por cada curso de capacitación y adiestramiento impartido a las personas conductoras de los servicios de transporte público y mercantil, que incluye el derecho a presentar examen y en su caso,
 
@@ -2618,9 +2614,9 @@ c) 5 años .\$1,235.00
 
 XXXVIII. Por el análisis jurídico, técnico, operativo y financiero que sirve como base a la autoridad para determinar el otorgamiento de una concesión del servicio auxiliar de depósito de vehículos:
 
-a) De hasta 4,000 m .\$68,180.00
+a) De hasta 4,000 m² .\$68,180.00
 
-b) Por cada m adicional \$5.00
+b) Por cada m² adicional \$5.00
 
 XXXIX. Por el análisis jurídico, técnico, operativo y financiero que sirve como base a la autoridad para determinar el otorgamiento de un permiso del servicio auxiliar de arrastre y arrastre y
 
@@ -2728,7 +2724,7 @@ b) La expedición, renovación o reposición de licencias de automovilista, moto
 
 una . \$165.00
 
-c) La renovación o reposición de la licencia de chofer para el servicio de transporte mercantil, y licencia transitoria de chofer para el servicio de transporte público y mercantil de taxi, por cada una . El trámite de renovación o reposición de la licencia transitoria de chofer para el servicio de transporte público y mercantil de taxi a que se refiere esta fracción, únicamente aplica en caso de cambio de tipo de licencia, toda vez que esta licencia una vez obtenida no podrá renovarse.
+c) La renovación o reposición de la licencia de chofer para el servicio de transporte mercantil, y licencia transitoria de chofer para el servicio de transporte público y mercantil de taxi, por cada una . .\$165.00 El trámite de renovación o reposición de la licencia transitoria de chofer para el servicio de transporte público y mercantil de taxi a que se refiere esta fracción, únicamente aplica en caso de cambio de tipo de licencia, toda vez que esta licencia una vez obtenida no podrá renovarse.
 
 APARTADO C
 
@@ -2738,63 +2734,63 @@ I. Por la validación del Estudio de Impacto de movilidad:
 
 a) De ampliaciones viales, nuevas vías y pasos vehiculares a desnivel:
 
-1\. De 1 m a 500 m de superficie .\$7,800.00
+1\. De 1 m² a 500 m² de superficie .\$7,800.00
 
-2\. De 501 m a 1,000 m de superficie \$15,600.00
+2\. De 501 m² a 1,000 m² de superficie \$15,600.00
 
-3\. De 1,001 m a 2,500 m de superficie \$31,200.00
+3\. De 1,001 m² a 2,500 m² de superficie \$31,200.00
 
-4\. De 2,501 m a 5,000 m de superficie \$52,000.00
+4\. De 2,501 m² a 5,000 m² de superficie \$52,000.00
 
-5\. Por cada m adicional a los 5,000 m, hasta 10,000 mde
+5\. Por cada m² adicional a los 5,000 m², hasta 10,000 m² de
 
 superficie \$11.00
 
-6\. Por superficies mayores a 10,001 m \$104,000.00
+6\. Por superficies mayores a 10,001 m² \$104,000.00
 
 b) Fraccionamientos, unidades habitacionales y nuevos centros de población:
 
-1\. De 1,000 m a 1,500 m de construcción .\$7,800.00
+1\. De 1,000 m² a 1,500 m² de construcción .\$7,800.00
 
-2\. De 1,501 m a 3,000 m de construcción .\$15,600.00
+2\. De 1,501 m² a 3,000 m² de construcción .\$15,600.00
 
-3\. De 3,001 m a 5,000 m de construcción .\$26,000.00
+3\. De 3,001 m² a 5,000 m² de construcción .\$26,000.00
 
-4\. Por cada m adicional a los 5,000 m de construcción \$6.00
+4\. Por cada m² adicional a los 5,000 m² de construcción \$6.00
 
-Para aquellas construcciones que superen los 10,000 m, se aplicarán las cuotas establecidas en el inciso e) del presente artículo, relativo a las edificaciones para vivienda mayores a 10,000 m.
+Para aquellas construcciones que superen los 10,000 m², se aplicarán las cuotas establecidas en el inciso e) del presente artículo, relativo a las edificaciones para vivienda mayores a 10,000 m².
 
-c) Lugares destinados a la concurrencia masiva de personas, tales como centros comerciales, estadios, cines, escuelas, centros deportivos, hospitales, clínicas, centros de salud y laboratorios clínicos, privados de superficie mayor a 5,000 m:
+c) Lugares destinados a la concurrencia masiva de personas, tales como centros comerciales, estadios, cines, escuelas, centros deportivos, hospitales, clínicas, centros de salud y laboratorios clínicos, privados de superficie mayor a 5,000 m²:
 
-1\. De 5,000 m a 10,000 m de construcción .\$31,200.00
+1\. De 5,000 m² a 10,000 m² de construcción .\$31,200.00
 
-2\. De 10,001 m a 50,000 m de construcción \$57,200.00
+2\. De 10,001 m² a 50,000 m² de construcción \$57,200.00
 
-3\. De 50,001 m a 100,000 m de construcción \$78,000.00
+3\. De 50,001 m² a 100,000 m² de construcción \$78,000.00
 
-4\. De 100,001 m a 150,000 m de construcción \$88,400.00
+4\. De 100,001 m² a 150,000 m² de construcción \$88,400.00
 
-5\. Por cada madicional a los 150,000 mde construcción \$4.00
+5\. Por cada m² adicional a los 150,000 m² de construcción \$4.00
 
-d) Centrales de abasto, mercados, industria refresquera, alimentaria, maquiladora, textil, ensambladora, autopartes, metalmecánica, hoteles y moteles de superficie mayor a 5,000 m:
+d) Centrales de abasto, mercados, industria refresquera, alimentaria, maquiladora, textil, ensambladora, autopartes, metalmecánica, hoteles y moteles de superficie mayor a 5,000 m²:
 
-1\. De 5,000 m a 50,000 m de superficie \$62,400.00
+1\. De 5,000 m² a 50,000 m² de superficie \$62,400.00
 
-2\. De 50,001 m a 150,000 m de superficie .\$88,400.00
+2\. De 50,001 m² a 150,000 m² de superficie .\$88,400.00
 
-3\. De 150,001 m a 300,000 m de superficie .\$176,800.00
+3\. De 150,001 m² a 300,000 m² de superficie .\$176,800.00
 
-4\. Por cada m adicional a los 300,000 m de superficie \$6.00
+4\. Por cada m² adicional a los 300,000 m² de superficie \$6.00
 
-e) Edificaciones para vivienda mayores a 10,000 m:
+e) Edificaciones para vivienda mayores a 10,000 m²:
 
-1\. De 10,000 m a 50,000 m de construcción \$52,000.00
+1\. De 10,000 m² a 50,000 m² de construcción \$52,000.00
 
-2\. De 50,001 m a 100,000 m de construcción \$104,000.00
+2\. De 50,001 m² a 100,000 m² de construcción \$104,000.00
 
-3\. De 100,001 m a 150,000 mde construcción \$156,000.00
+3\. De 100,001 m² a 150,000 m² de construcción \$156,000.00
 
-4\. Por cada m adicional a los 150,000 mde construcción \$6.00
+4\. Por cada m² adicional a los 150,000 m² de construcción \$6.00
 
 #### CAPÍTULO IX · DE LOS DERECHOS POR LOS SERVICIOS PRESTADOS POR LA SECRETARÍA DE DEPORTE Y JUVENTUD
 
@@ -2816,7 +2812,7 @@ a) Plan Individual, para personas mayores de 15 años de edad, incluye una activ
 
 una .\$350.00
 
-2\. Por reactivación, por falta de pago de una o más mensualidades b) Plan Pareja, para personas mayores de 18 años de edad, no incluye clases en ninguna de las disciplinas deportivas, ni fitness:
+2\. Por reactivación, por falta de pago de una o más mensualidades \$350.00 b) Plan Pareja, para personas mayores de 18 años de edad, no incluye clases en ninguna de las disciplinas deportivas, ni fitness:
 
 1\. Por la inscripción, reinscripción anual o por mensualidad, por
 
@@ -3000,7 +2996,7 @@ a) Plan Individual, para personas mayores de 15 años de edad, incluye una activ
 
 una .\$455.00
 
-2\. Por reactivación, por falta de pago de una o más mensualidades b) Plan Pareja, para personas mayores de 18 años de edad, no incluye clases en ninguna de las disciplinas deportivas, ni fitness.
+2\. Por reactivación, por falta de pago de una o más mensualidades \$455.00 b) Plan Pareja, para personas mayores de 18 años de edad, no incluye clases en ninguna de las disciplinas deportivas, ni fitness.
 
 1\. Por la inscripción, reinscripción anual o por mensualidad, por cada
 
@@ -3170,9 +3166,7 @@ a) Por la inscripción, reinscripción anual o mensualidad \$270.00
 
 b) Por reactivación, por falta de pago de una o más mensualidades \$270.00 c) Actividades fitness, 2 clases por semana, por mes:
 
-1\. Por la inscripción, reinscripción anual o mensualidad \$310.00 2. Por reactivación, por falta de pago de una o más mensualidades
-
-d) Actividad aquafitness dos clases por semana, por mes:
+1\. Por la inscripción, reinscripción anual o mensualidad \$310.00 2. Por reactivación, por falta de pago de una o más mensualidades \$310.00 d) Actividad aquafitness dos clases por semana, por mes:
 
 1\. Por la inscripción, reinscripción anual o mensualidad \$310.00 2. Por reactivación, por falta de pago de una o más mensualidades \$310.00
 
@@ -4184,21 +4178,21 @@ INDUSTRIA PENITENCIARIA
 
 I. Centro Penitenciario de Puebla:
 
-a) De 1 a 99 m, por mes \$4,700.00
+a) De 1 a 99 m², por mes \$4,700.00
 
-b) De 100 m en adelante, por cada m, por mes .\$48.00
+b) De 100 m² en adelante, por cada m², por mes .\$48.00
 
 II. Centro Penitenciario de Tepexi de Rodríguez:
 
-a) De 1 a 99 m, por mes \$4,265.00
+a) De 1 a 99 m², por mes \$4,265.00
 
-b) De 100 men adelante, por cada m, por mes .\$44.00
+b) De 100 m² en adelante, por cada m², por mes .\$44.00
 
 III. Centro Penitenciario de Ciudad Serdán:
 
-a) De 1 a 99 m, por mes \$3,795.00
+a) De 1 a 99 m², por mes \$3,795.00
 
-b) De 100 m en adelante, por cada m, por mes .\$39.00
+b) De 100 m² en adelante, por cada m², por mes .\$39.00
 
 APARTADO B
 
@@ -4206,7 +4200,7 @@ PUESTOS FIJOS O SEMIFIJOS
 
 I. Centro Penitenciario de Puebla:
 
-a) De 1 a 99 m, por mes \$3,995.00
+a) De 1 a 99 m², por mes \$3,995.00
 
 El uso, goce y/o aprovechamiento de los espacios a que se refiere este artículo, estará sujeto a la autorización que otorgue la autoridad competente en los términos y condiciones que se establezcan en los lineamientos que para tal efecto emita la persona titular de la Secretaría de Seguridad Pública del Gobierno del Estado.
 
@@ -4304,13 +4298,13 @@ XVIII. Por la renovación anual de la evaluación del Plan de Manejo de Residuos
 
 XIX. Por la evaluación del Plan de Manejo de Residuos de Construcción, Mantenimiento y Demolición:
 
-a) Menores a 150 m \$215.00
+a) Menores a 150 m² \$215.00
 
-b) De 150 m a 500 m .\$430.00
+b) De 150 m² a 500 m² .\$430.00
 
-c) De 501 m a 1500 m .\$800.00
+c) De 501 m² a 1500 m² .\$800.00
 
-d) Mayores a 1500 m .\$1,570.00
+d) Mayores a 1500 m² .\$1,570.00
 
 XX. Por la evaluación de Transporte de Residuos de Manejo Especial,
 
@@ -4366,11 +4360,11 @@ XXXV. Por dictamen de uso del suelo, según clasificación:
 
 a) Vivienda:
 
-1\. Tipo residencial, mayor a 751 m, por cada una .\$3,035.00
+1\. Tipo residencial, mayor a 751 m², por cada una .\$3,035.00
 
-2\. De tipo medio, de 351 ma 751 m, por cada una \$895.00
+2\. De tipo medio, de 351 m² a 751 m², por cada una \$895.00
 
-3\. De tipo popular o de interés social, menor a 351 m, por cada una .\$405.00
+3\. De tipo popular o de interés social, menor a 351 m², por cada una .\$405.00
 
 b) Industrial \$2,190.00
 
@@ -4378,13 +4372,13 @@ c) Administración y servicios .\$2,190.00
 
 d) Comercio:
 
-1\. De 1 ma 100 m \$590.00
+1\. De 1 m² a 100 m² \$590.00
 
-2\. De 101 ma 500 m .\$1,550.00
+2\. De 101 m² a 500 m² .\$1,550.00
 
-3\. De 501 ma 1,000 m .\$3,200.00
+3\. De 501 m² a 1,000 m² .\$3,200.00
 
-4\. Más de 1,000 m .\$5,200.00
+4\. Más de 1,000 m² .\$5,200.00
 
 e) Uso mixto .\$1,750.00
 
@@ -4436,21 +4430,19 @@ hasta 1000 piezas .\$1,855.00
 
 b) Cartel plastificado adosado a inmueble para negocio, en
 
-material flexible, rígido o rotulado, por m o fracción \$530.00
+material flexible, rígido o rotulado, por m² o fracción \$530.00
 
 c) Manta o lona con material flexible, instalada, por cada 90 días o
 
-fracción, por m o fracción \$195.00
+fracción, por m² o fracción \$195.00
 
-d) Pendón en mobiliario, impresos por una o ambas caras, por pieza
-
-e) Toldos instalados en espacios públicos abiertos, de 1 a 30 días, por
+d) Pendón en mobiliario, impresos por una o ambas caras, por pieza \$285.00 e) Toldos instalados en espacios públicos abiertos, de 1 a 30 días, por
 
 cada uno \$1,230.00
 
-f) Tapial publicitario en obras, por 30 días, por m o fracción .\$250.00 g) Anuncio rotulado, hasta por 30 días, por m o fracción .\$135.00 h) Anuncio publicitario o denominativo tipo bandera en asta, por
+f) Tapial publicitario en obras, por 30 días, por m² o fracción .\$250.00 g) Anuncio rotulado, hasta por 30 días, por m² o fracción .\$135.00 h) Anuncio publicitario o denominativo tipo bandera en asta, por
 
-cada 30 días o fracción, por m y por cara \$190.00
+cada 30 días o fracción, por m² y por cara \$190.00
 
 i) Anuncio de proyección óptica en vía pública, fachada o muro
 
@@ -4460,131 +4452,131 @@ II. Por el otorgamiento de permisos cuya vigencia máxima sea de un año, para i
 
 a) Anuncio denominativo luminoso o de proyección óptica,
 
-adosado a la fachada, por cara y por m o fracción \$615.00
+adosado a la fachada, por cara y por m² o fracción \$615.00
 
 b) Anuncio denominativo luminoso o de proyección óptica,
 
-perpendicular a la fachada, por cara y por m o fracción \$685.00
+perpendicular a la fachada, por cara y por m² o fracción \$685.00
 
 c) Anuncio denominativo no luminoso adosado a la fachada, flexible o
 
-rígido, por m o fracción \$510.00
+rígido, por m² o fracción \$510.00
 
 d) Anuncio publicitario adosado a la fachada, flexible o rígido,
 
-luminoso o de proyección óptica, por m o fracción \$1,235.00
+luminoso o de proyección óptica, por m² o fracción \$1,235.00
 
 e) Toldo rígido o flexible, por metro lineal o fracción \$170.00
 
-f) Anuncio pintado, por m o fracción .\$155.00
+f) Anuncio pintado, por m² o fracción .\$155.00
 
 g) Anuncio autosoportado denominativo no luminoso, por cara y por
 
-m o fracción .\$295.00
+m² o fracción .\$295.00
 
-h) Anuncio autosoportado publicitario no luminoso, por cara y por m
+h) Anuncio autosoportado publicitario no luminoso, por cara y por m²
 
 o fracción .\$505.00
 
-i) Anuncio espectacular denominativo no luminoso, por cara y por m
+i) Anuncio espectacular denominativo no luminoso, por cara y por m²
 
 o fracción .\$530.00
 
-j) Anuncio espectacular publicitario no luminoso, por cara y por m o
+j) Anuncio espectacular publicitario no luminoso, por cara y por m² o
 
 fracción .\$580.00
 
 k) Anuncio tótem electrónico y/o con iluminación denominativo,
 
-unipolar o bipolar, por cara y por m o fracción \$685.00
+unipolar o bipolar, por cara y por m² o fracción \$685.00
 
 l) Anuncio tótem electrónico y/o con iluminación de publicidad,
 
-unipolar o bipolar, por cara y por m o fracción \$830.00
+unipolar o bipolar, por cara y por m² o fracción \$830.00
 
 m) Anuncio espectacular electrónico y/o con iluminación
 
-denominativo, por cara y por m o fracción \$820.00
+denominativo, por cara y por m² o fracción \$820.00
 
 n) Anuncio espectacular electrónico y/o con iluminación publicitario,
 
-por cara y por m o fracción .\$1,060.00
+por cara y por m² o fracción .\$1,060.00
 
-o) Valla denominativa estructural de piso, por cara y por m o fracción \$470.00 p) Valla publicitaria estructural de piso, por cara y por m o fracción \$530.00 q) Anuncio autosoportado electrónico y/o con iluminación
+o) Valla denominativa estructural de piso, por cara y por m² o fracción \$470.00 p) Valla publicitaria estructural de piso, por cara y por m² o fracción \$530.00 q) Anuncio autosoportado electrónico y/o con iluminación
 
-denominativo, por cara y por m o fracción \$815.00
+denominativo, por cara y por m² o fracción \$815.00
 
 r) Anuncio autosoportado electrónico y/o con iluminación
 
-publicitario, por cara y por m o fracción .\$1,060.00
+publicitario, por cara y por m² o fracción .\$1,060.00
 
 III. Por el refrendo anual de los permisos para la fijación, instalación, ubicación o transformación de otros anuncios en vialidades de jurisdicción estatal emitidos con una vigencia de un año:
 
 a) Anuncio denominativo luminoso o de proyección óptica,
 
-adosado a la fachada, por cara y por m o fracción \$315.00
+adosado a la fachada, por cara y por m² o fracción \$315.00
 
 b) Anuncio denominativo luminoso o de proyección óptica,
 
-perpendicular a la fachada, por cara y por m o fracción \$345.00
+perpendicular a la fachada, por cara y por m² o fracción \$345.00
 
 c) Anuncio denominativo no luminoso adosado a la fachada, flexible o
 
-rígido, por m o fracción \$255.00
+rígido, por m² o fracción \$255.00
 
 d) Anuncio publicitario adosado a la fachada, flexible o rígido,
 
-luminoso o de proyección óptica, por mo fracción \$1,235.00
+luminoso o de proyección óptica, por m² o fracción \$1,235.00
 
 e) Toldo rígido o flexible, por metro lineal o fracción \$70.00
 
-f) Anuncio pintado, por m o fracción .\$80.00
+f) Anuncio pintado, por m² o fracción .\$80.00
 
 g) Anuncio autosoportado denominativo no luminoso, por cara y por
 
-mo fracción .\$150.00
+m² o fracción .\$150.00
 
-h) Anuncio espectacular denominativo no luminoso, por cara y por m
+h) Anuncio espectacular denominativo no luminoso, por cara y por m²
 
 o fracción \$270.00
 
 i) Anuncio tótem electrónico y/o con iluminación denominativo,
 
-unipolar o bipolar, por cara y por mo fracción \$350.00
+unipolar o bipolar, por cara y por m² o fracción \$350.00
 
 j) Anuncio tótem electrónico y/o con iluminación de publicidad,
 
-unipolar o bipolar, por cara y por m o fracción \$415.00
+unipolar o bipolar, por cara y por m² o fracción \$415.00
 
 k) Anuncio autosoportado electrónico y/o con iluminación
 
-denominativo, por cara y por m o fracción. .\$410.00
+denominativo, por cara y por m² o fracción. .\$410.00
 
 l) Anuncio autosoportado electrónico y/o con iluminación publicitario,
 
-por cara y por m o fracción \$530.00
+por cara y por m² o fracción \$530.00
 
-m) Valla denominativa estructural de piso, por cara y por m o
+m) Valla denominativa estructural de piso, por cara y por m² o
 
 fracción .\$240.00
 
-n) Valla publicitaria estructural de piso, por cara y por m o fracción \$270.00 o) Anuncio autosoportado publicitario no luminoso, por cara y por m
+n) Valla publicitaria estructural de piso, por cara y por m² o fracción \$270.00 o) Anuncio autosoportado publicitario no luminoso, por cara y por m²
 
 o fracción .\$245.00
 
-p) Anuncio espectacular publicitario no luminoso, por cara y por m o
+p) Anuncio espectacular publicitario no luminoso, por cara y por m² o
 
 fracción \$295.00
 
 q) Anuncio espectacular electrónico y/o con iluminación
 
-denominativo, por cara y por m o fracción \$410.00
+denominativo, por cara y por m² o fracción \$410.00
 
 r) Anuncio espectacular electrónico y/o con iluminación publicitario,
 
-por cara y por m o fracción \$530.00
+por cara y por m² o fracción \$530.00
 
-s) Anuncio en puente vehicular, anuncio publicitario, por m o fracción de área de exhibición, por cada uno:
+s) Anuncio en puente vehicular, anuncio publicitario, por m² o fracción de área de exhibición, por cada uno:
 
 1\. Grupo A) \$305.00
 
@@ -4594,7 +4586,7 @@ s) Anuncio en puente vehicular, anuncio publicitario, por m o fracción de área
 
 4\. Grupo D) .\$105.00
 
-t) Anuncio publicitario instalado sobre puente peatonal, por m o fracción de área de exhibición, por cada uno:
+t) Anuncio publicitario instalado sobre puente peatonal, por m² o fracción de área de exhibición, por cada uno:
 
 1\. Grupo A) \$340.00
 
@@ -4610,7 +4602,7 @@ Las cuotas anuales a que se refieren los incisos s) y t) de la presente fracció
 
 IV. Por los permisos para la fijación, instalación, ubicación o transformación de anuncios en mobiliario urbano de competencia estatal:
 
-a) En mobiliario urbano, en paradero, infobus; colocación de anuncio publicitario y/o denominativo en estructura, por cara, y m o
+a) En mobiliario urbano, en paradero, infobus; colocación de anuncio publicitario y/o denominativo en estructura, por cara, y m² o
 
 fracción, pagarán mensualmente .\$700.00
 
@@ -4618,7 +4610,7 @@ b) En paneles para colgar pegotes, anuncios publicitarios y/o
 
 denominativos, por cada cara, pagarán mensualmente \$505.00
 
-c) Anuncio en puente vehicular, anuncio publicitario, por m o fracción de área de exhibición, por cada uno, anualmente:
+c) Anuncio en puente vehicular, anuncio publicitario, por m² o fracción de área de exhibición, por cada uno, anualmente:
 
 1\. Grupo A) .\$305.00
 
@@ -4628,7 +4620,7 @@ c) Anuncio en puente vehicular, anuncio publicitario, por m o fracción de área
 
 4\. Grupo D) \$105.00
 
-d) Anuncio publicitario instalado sobre puente peatonal, por m o fracción de área de exhibición, por cada uno, anualmente:
+d) Anuncio publicitario instalado sobre puente peatonal, por m² o fracción de área de exhibición, por cada uno, anualmente:
 
 1\. Grupo A) \$340.00
 
@@ -4670,7 +4662,7 @@ DEL CENTRO DE CONVENCIONES
 
 I. Por el uso y/o aprovechamiento de las instalaciones del Centro de Convenciones:
 
-Espacios Por hora Por m, por hora
+Espacios Por hora Por m², por hora
 
 a) Salón Planta Baja \$1,055.00 -
 
@@ -4856,7 +4848,7 @@ X. Por la validación de periodos escolares, por cada una .\$145.00
 
 Los derechos por los servicios prestados por el Colegio de Educación Profesional Técnica del Estado de Puebla, se causarán y pagarán de conformidad con las cuotas siguientes:
 
-I. Por cuota de recuperación por examen de diagnóstico, por alumno
+I. Por cuota de recuperación por examen de diagnóstico, por alumno .\$155.00
 
 II. Por cuota de recuperación por inicio de semestre, por alumno \$2,245.00
 
@@ -5226,7 +5218,7 @@ kg \$48.00
 
 I. Por el uso y/o aprovechamiento de los espacios en los parques:
 
-a) Por activación y/o promoción de marca, por m, por día \$640.00
+a) Por activación y/o promoción de marca, por m², por día \$640.00
 
 b) Lanchas, por 30 minutos .\$70.00
 
@@ -5452,7 +5444,7 @@ c) Maestría \$360.00
 
 d) Doctorado .\$900.00
 
-XVII. Por la expedición de credencial escolar con vigencia anual
+XVII. Por la expedición de credencial escolar con vigencia anual .\$115.00
 
 XVIII. Por examen, a nivel de:
 
@@ -5684,7 +5676,7 @@ XXVII. Por formación permanente de egresados, por persona \$560.00
 
 XXVIII. Por el uso y/o aprovechamiento de espacios en las instalaciones del Instituto, para servicio exclusivo de cafetería, por
 
-m, por mes \$195.00
+m², por mes \$195.00
 
 XXIX. Por certificaciones SWA:
 
@@ -5738,7 +5730,7 @@ XI. Por la expedición de Título Profesional Electrónico .\$690.00
 
 XII. Por protocolo de titulación \$540.00
 
-XIII. Por la expedición o reposición de credencial, por cada una
+XIII. Por la expedición o reposición de credencial, por cada una .\$59.00
 
 XIV. Por servicio de seguro contra accidentes .\$150.00
 
@@ -5746,7 +5738,7 @@ XV. Por el servicio anual de biblioteca virtual .\$130.00
 
 XVI. Por el pago extemporáneo de la reinscripción semestral .\$75.00
 
-XVII. Por el uso y/o aprovechamiento de espacios en las instalaciones del Instituto, para servicio exclusivo de cafetería, por m, por mes .\$54.00
+XVII. Por el uso y/o aprovechamiento de espacios en las instalaciones del Instituto, para servicio exclusivo de cafetería, por m², por mes .\$54.00
 
 ###### ARTÍCULO 67.
 
@@ -5832,7 +5824,7 @@ XVI. Por la reposición de constancias de liberación de servicio social \$155.0
 
 XVII. Por la regularización de reinscripción .\$105.00
 
-XVIII. Por la expedición de constancias de liberación de servicio social
+XVIII. Por la expedición de constancias de liberación de servicio social \$150.00
 
 ###### ARTÍCULO 69.
 
@@ -5946,9 +5938,9 @@ XVI. Por la expedición de carta de pasante .\$500.00
 
 XVII. Por la expedición de certificado parcial, por cada uno \$255.00
 
-XVIII. Por la expedición o reposición de credencial, por cada una
+XVIII. Por la expedición o reposición de credencial, por cada una \$59.00
 
-XIX. Por el uso y/o aprovechamiento de espacios en las instalaciones del Instituto, para servicio exclusivo de cafetería, por m, por mes .\$190.00
+XIX. Por el uso y/o aprovechamiento de espacios en las instalaciones del Instituto, para servicio exclusivo de cafetería, por m², por mes .\$190.00
 
 ###### ARTÍCULO 71.
 
@@ -6010,7 +6002,7 @@ XI. Por la expedición de kárdex \$125.00
 
 XII. Por la expedición o reposición de credencial, por cada una \$115.00
 
-XIII. Por el uso y/o aprovechamiento de espacios en las instalaciones del Instituto para los servicios de cafetería o papelería, por m, por
+XIII. Por el uso y/o aprovechamiento de espacios en las instalaciones del Instituto para los servicios de cafetería o papelería, por m², por
 
 mes .\$110.00
 
@@ -6074,7 +6066,7 @@ XII. Por la expedición de certificado total o parcial .\$610.00
 
 XIII. Por reposición de credencial, por cada una \$115.00
 
-XIV. Por el uso y/o aprovechamiento de espacios en las instalaciones del Instituto para servicio exclusivo de cafetería, por m, por mes \$230.00
+XIV. Por el uso y/o aprovechamiento de espacios en las instalaciones del Instituto para servicio exclusivo de cafetería, por m², por mes \$230.00
 
 ###### ARTÍCULO 74.
 
@@ -6138,7 +6130,7 @@ XX. Por participar en el Congreso Nacional de Ciencia y Tecnología,
 
 por persona \$550.00
 
-XXI. Por el uso y/o aprovechamiento de espacios en las instalaciones del Instituto, para servicio exclusivo de cafetería, por m, por mes .\$30.00
+XXI. Por el uso y/o aprovechamiento de espacios en las instalaciones del Instituto, para servicio exclusivo de cafetería, por m², por mes .\$30.00
 
 ###### ARTÍCULO 75.
 
@@ -6238,7 +6230,7 @@ XVI. Por curso de Inglés \$365.00
 
 XVII. Por el uso y/o aprovechamiento de espacios en las instalaciones del Instituto, para servicio exclusivo de cafetería o de papelería, por
 
-m, por mes .\$155.00
+m², por mes .\$155.00
 
 ###### ARTÍCULO 77.
 
@@ -6278,7 +6270,7 @@ XIV. Por la expedición de Título Profesional Electrónico \$690.00
 
 XV. Por protocolo de titulación o examen profesional \$1,110.00
 
-XVI. Por el uso y/o aprovechamiento de espacios en las instalaciones del Instituto, para servicio exclusivo de cafetería, por m, por mes .\$90.00
+XVI. Por el uso y/o aprovechamiento de espacios en las instalaciones del Instituto, para servicio exclusivo de cafetería, por m², por mes .\$90.00
 
 ###### ARTÍCULO 78.
 
@@ -6402,7 +6394,7 @@ II. Por la entrada individual a la Biblioteca Palafoxiana, sala temporal, sala p
 
 a) General \$50.00
 
-b) Personas con credencial del INAPAM o personas con discapacidad, menores de 12 años, estudiantes y docentes con credencial vigente El acceso a la Biblioteca Palafoxiana, sala temporal, sala permanente y sala lúdica será gratuito los días martes y domingos al público en general.
+b) Personas con credencial del INAPAM o personas con discapacidad, menores de 12 años, estudiantes y docentes con credencial vigente \$25.00 El acceso a la Biblioteca Palafoxiana, sala temporal, sala permanente y sala lúdica será gratuito los días martes y domingos al público en general.
 
 Las visitas a la Biblioteca Palafoxiana serán con un aforo en sala no mayor de 40 personas cada 30 minutos.
 
@@ -6434,7 +6426,7 @@ IV. No causará el pago de derechos, el acceso a los siguientes recintos cultura
 
 V. Por los servicios que presta la Biblioteca Palafoxiana, relativos a sus acervos artísticos e históricos, por cada uno:
 
-a) Fotografía digital de documentos o acervo, en los casos que proceda b) Para cualquier toma fotográfica o de video del espacio físico, piezas del acervo expuestas en vitrinas; para uso personal sin fines de publicación o lucro, con cualquier dispositivo, incluyendo el acceso
+a) Fotografía digital de documentos o acervo, en los casos que proceda \$25.00 b) Para cualquier toma fotográfica o de video del espacio físico, piezas del acervo expuestas en vitrinas; para uso personal sin fines de publicación o lucro, con cualquier dispositivo, incluyendo el acceso
 
 individual durante el tiempo de su visita \$195.00
 
@@ -6806,7 +6798,7 @@ Para los efectos de esta fracción se considerarán:
 
 Para el caso de los establecimientos que no se encuentren expresamente contenidos en esta fracción, los Servicios de Salud del Estado a través de la Dirección de Protección contra Riesgos Sanitarios podrá determinar el riesgo de los mismos con base en la legislación y las normas oficiales dictadas en la materia.
 
-II. Por el uso y/o aprovechamiento de espacios en los hospitales administrados por el Organismo, para servicio exclusivo de cafetería, considerando área de cocina, atención, terraza, comensales y zonas accesorias, por m, por mes:
+II. Por el uso y/o aprovechamiento de espacios en los hospitales administrados por el Organismo, para servicio exclusivo de cafetería, considerando área de cocina, atención, terraza, comensales y zonas accesorias, por m², por mes:
 
 Municipio de Puebla Resto del Estado de Puebla
 
@@ -6922,7 +6914,7 @@ VI. Clínica de Especialidades Estomatológicas en el Taller de Ortodoncia, incl
 
 a) Consulta por primera vez \$28.00
 
-b) Consulta subsecuente, hasta finalizar el tratamiento, por cada una
+b) Consulta subsecuente, hasta finalizar el tratamiento, por cada una \$300.00
 
 c) Pago inicial, para la colocación de brackets \$1,975.00
 
@@ -7434,7 +7426,7 @@ XV. Por los trámites administrativos para titulación \$2,050.00
 
 XVI. Por la expedición de Título Profesional Electrónico \$690.00
 
-XVII. Por el uso y/o aprovechamiento de espacios en las instalaciones de la Universidad para servicio de cafetería, por m, por mes \$56.00
+XVII. Por el uso y/o aprovechamiento de espacios en las instalaciones de la Universidad para servicio de cafetería, por m², por mes \$56.00
 
 ###### ARTÍCULO 86.
 
@@ -7542,7 +7534,7 @@ XI. Por la expedición de kárdex \$65.00
 
 XII. Por el uso y/o aprovechamiento de espacios en las instalaciones de la Universidad, para servicio exclusivo de cafetería o de papelería y
 
-fotocopiado, por m, por mes \$390.00
+fotocopiado, por m², por mes \$390.00
 
 ###### ARTÍCULO 89.
 
@@ -7594,7 +7586,7 @@ XIX. Por la expedición o duplicado de certificado de estudios .\$150.00
 
 XX. Por el uso y/o aprovechamiento de espacios en las instalaciones de la Universidad, para servicio exclusivo de cafetería o de papelería y
 
-fotocopiado, por m, por mes \$200.00
+fotocopiado, por m², por mes \$200.00
 
 XXI. Por cuota para ingresar a la incubadora de empresas, por 120 horas para el desarrollo y elaboración de planes de negocios:
 
@@ -7666,7 +7658,7 @@ asignatura o examen extraordinario, por alumno .\$285.00
 
 XVII. Por el uso y/o aprovechamiento de espacios en las instalaciones de la Universidad, para servicio exclusivo de cafetería o de papelería y
 
-fotocopiado, por m, por mes \$310.00
+fotocopiado, por m², por mes \$310.00
 
 XVIII. Por el uso y/o aprovechamiento de la cancha de fútbol rápido o
 
@@ -7882,7 +7874,7 @@ Control Escolar \$34.00
 
 XV. Por el uso y/o aprovechamiento de los espacios en las instalaciones de la Universidad, para servicio exclusivo de cafetería,
 
-por m, por mes \$435.00
+por m², por mes \$435.00
 
 XVI. Por el uso y/o aprovechamiento del gimnasio de la Universidad,
 
@@ -7974,7 +7966,7 @@ materia \$65.00
 
 XII. Por el uso y/o aprovechamiento de los espacios en las instalaciones de la Universidad, para servicio exclusivo de cafetería o
 
-de papelería, por m, por mes \$210.00
+de papelería, por m², por mes \$210.00
 
 XIII. Por el uso del auditorio “Roberto Ceballos”, por día .\$4,055.00
 
@@ -8146,7 +8138,7 @@ XVI. Por el uso, goce y/o aprovechamiento de los espacios para la colocación de
 
 XVII. Por el uso y/o aprovechamiento de espacios en los inmuebles del Poder Judicial para realizar actividades de venta, expendio y
 
-consumo de alimentos, por m, por mes \$445.00
+consumo de alimentos, por m², por mes \$445.00
 
 XVIII. Adicionalmente al pago de la cuota a que se refieren las fracciones XVI y XVII del presente artículo, se deberá pagar la cantidad que resulte de multiplicar 3.0 por el consumo promedio mensual en kilowatts hora, de conformidad con lo que establezca la ficha técnica emitida por el fabricante del equipo a instalar o de los aparatos eléctricos que se requieran para la actividad de venta, expendio y consumo de alimentos, ajustada al múltiplo de cinco pesos inmediato superior.
 
@@ -8494,7 +8486,7 @@ por cada uno \$1,100.00
 
 XLVIII. Por el uso y/o aprovechamiento de los espacios de las instalaciones del Palacio de Justicia del Estado:
 
-a) Por m, por mes \$445.00
+a) Por m², por mes \$445.00
 
 b) Para la celebración de eventos, por cada uno \$65,835.00
 
@@ -8510,7 +8502,7 @@ Las reducciones parciales a que se hace referencia en el presente artículo, no 
 
 XLIX. Por el uso y/o aprovechamiento de espacios en los inmuebles de la Escuela Estatal de Formación Judicial del Poder Judicial para realizar actividades de venta, expendio y consumo de alimentos, por
 
-m, por mes \$445.00
+m², por mes \$445.00
 
 L. Adicionalmente al pago de la cuota a que se refiere la fracción anterior, se deberá pagar la cantidad que resulte de multiplicar 1.8 por el consumo promedio mensual en kilowatts hora, de conformidad con lo que establezca la ficha técnica emitida por el fabricante de los aparatos eléctricos que se requieran para la actividad de venta, expendio y consumo de alimentos, ajustada al múltiplo de cinco pesos inmediato superior.
 
@@ -8772,9 +8764,9 @@ b) Por la elaboración y expedición de avalúo comercial de predios urbanos y s
 
 1\. Terreno urbano o suburbano, por superficie valuada:
 
-Por mexcedente del límite
+Por m² excedente del límite
 
-Superficie en m Cuota mínima
+Superficie en m² Cuota mínima
 
 inferior
 
@@ -8796,9 +8788,9 @@ inferior
 
 2\. Construcción, por superficie valuada:
 
-Por m excedente del límite
+Por m² excedente del límite
 
-Superficie en m Cuota mínima
+Superficie en m² Cuota mínima
 
 inferior
 
@@ -8818,9 +8810,9 @@ inferior
 
 3\. Terreno rústico, por superficie valuada:
 
-Por m excedente del límite
+Por m² excedente del límite
 
-Superficie en m Cuota mínima
+Superficie en m² Cuota mínima
 
 inferior
 
@@ -9062,7 +9054,7 @@ La Secretaría de Planeación, Finanzas y Administración en el ámbito de sus a
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE INGRESOS DEL ESTADO DE PUEBLA, para el Ejercicio Fiscal 2026; publicado en el Periódico Oficial del Estado, el jueves 27 de noviembre de 2025, Número 17, Edición Vespertina, Tomo DCVII). PRIMERO. La presente Ley deberá publicarse en el Periódico Oficial del Estado y regirá del primero de enero al treinta y uno de diciembre del año dos mil veintiséis, o hasta en tanto entre en vigor la que regirá para el siguiente ejercicio fiscal.
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE INGRESOS DEL ESTADO DE PUEBLA, para el Ejercicio Fiscal 2026; publicado en el Periódico Oficial del Estado, el jueves 27 de noviembre de 2025, Número 17, Edición Vespertina, Tomo DCVII). PRIMERO. La presente Ley deberá publicarse en el Periódico Oficial del Estado y regirá del primero de enero al treinta y uno de diciembre del año dos mil veintiséis, o hasta en tanto entre en vigor la que regirá para el siguiente ejercicio fiscal.**
 
 SEGUNDO. Quedan sin efecto todas aquellas disposiciones que a la entrada en vigor de la presente Ley se opongan a la misma.
 

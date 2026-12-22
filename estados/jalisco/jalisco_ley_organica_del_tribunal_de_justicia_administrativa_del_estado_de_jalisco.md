@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-10-02'
 ---
 
 # Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Jalisco
@@ -680,7 +681,7 @@ ROBERTO LÓPEZ LARA
 
 (Rúbrica)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27027/LXI/18
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27027/LXI/18**
 
 PRIMERO. Esta ley entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 

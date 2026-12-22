@@ -3,7 +3,7 @@ title: Ley de Entidades Paraestatales del Estado de Chihuahua
 slug: chihuahua_ley_de_entidades_paraestatales_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2016-10-03'
+last_reform: '2025-10-29'
 articles: 72
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/71.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -690,7 +690,7 @@ ARTÍCULO DECIMOCTAVO.- Cuando en alguna ley o decreto no comprendidos en el pre
 
 Tratándose de fideicomisos, las referencias mencionadas se entenderán hechas a la Secretaría de Finanzas y Administración, facultándose a esta Dependencia para convenir las modificaciones contractuales que, en su caso, se requieran al efecto.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -722,7 +722,7 @@ Publicado en el Periódico Oficial del Estado No. 73 del 12 de septiembre de 200
 
 ARTÍCULO SEGUNDO.- Se reforman los artículos 90 de la Ley de Presupuesto de Egresos, Contabilidad y Gasto Público; 23, fracción V y se adiciona una fracción VI al 34 de la Ley de Responsabilidades de los Servidores Públicos del Estado de Chihuahua; 37 de la Ley de Deuda Pública para el Estado de Chihuahua y sus Municipios; tercer párrafo del artículo 3o. y segundo párrafo del artículo 68 de la Ley de Entidades Paraestatales del Estado de Chihuahua; 16 de la Ley de la Junta de Asistencia Privada del Estado de Chihuahua; 20 de la Ley del Instituto Chihuahuense de la Juventud; 36 B, fracción V del Código Municipal para el Estado de Chihuahua; se recorre el contenido de la fracción XXXIII a la fracción XXXIV, y el de la fracción XXXIV a la fracción XXXV, reformándose la fracción XXXIII, todas del artículo 55; así mismo, se recorre el contenido de la fracción IV a la fracción V y se reforma la fracción IV, ambas del artículo 78-e de la Ley Orgánica del Poder Judicial.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- Los dictámenes que deban recaer a las Cuentas Públicas del Gobierno del Estado y de los Municipios, así como los estados financieros de los demás Entes Fiscalizables, correspondientes a los ejercicios fiscales de los años 2006 y anteriores, se realizarán por la Comisión de Fiscalización del Congreso del Estado, quien desahogará las funciones que en su momento atendió la Comisión de Vigilancia de la Contaduría General, contando para tal efecto, con las siguientes atribuciones:
 
@@ -832,7 +832,7 @@ Decreto publicado en el Periódico Oficial del Estado No. 55 del 10 de julio de 
 
 ARTÍCULO TERCERO.- Se reforma el artículo 58 de la Ley de Entidades Paraestatales del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -854,7 +854,7 @@ Decreto publicado en el Periódico Oficial del Estado No. 76 del 21 de septiembr
 
 ARTÍCULO SEGUNDO.- Se adiciona un párrafo segundo al artículo 5 Bis de la Ley de Entidades Paraestatales del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -888,7 +888,7 @@ Publicado en el Periódico Oficial del Estado No. 39 del 14 de mayo de 2014
 
 ARTÍCULO SEGUNDO.- Se adiciona un párrafo tercero al artículo 5 Bis de la Ley de Entidades Paraestatales del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -918,7 +918,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO DÉCIMO PRIMERO.- Se reforman los artículos 9, segundo párrafo; 15; 24, fracción VI; 30, primer párrafo; 37, segundo párrafo; 46, primer párrafo; 61, fracción XV; 63; 65, primer párrafo; 66, primer párrafo; 68, primer párrafo; 70 y 71 de la Ley de Entidades Paraestatales del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -976,7 +976,7 @@ Publicado en el Periódico Oficial del Estado No. 21 del 13 de marzo de 2019
 
 ARTÍCULO TERCERO.- Se REFORMAN los artículos 5 BIS, párrafo primero; 61, fracciones IV y XIII; 62, fracción XI; 63; 65, párrafo primero, y las fracciones I y II; 66, párrafo primero, y 70; se ADICIONA al artículo 5 BIS, un párrafo cuarto; y al artículo 65, la fracción IV; todos de la Ley de Entidades Paraestatales del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1062,22 +1062,22 @@ CAPITULO VII DEL CONTROL Y EVALUACIÓN | DEL 63 AL 71
 
 TRANSITORIOS | DEL PRIMERO AL DECIMO
 
-TRANSITORIOS DEL DECRETO 965-07 II P.O. | DEL PRIMERO AL SEXTO
+**TRANSITORIOS DEL DECRETO 965-07 II P.O. | DEL PRIMERO AL SEXTO**
 
-TRANSITORIOS DEL DECRETO 987-07 X P.E. | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO 987-07 X P.E. | DEL PRIMERO AL CUARTO**
 
-TRANSITORIOS DEL DECRETO 492-2011 I P.O | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO 492-2011 I P.O | DEL PRIMERO AL CUARTO**
 
-TRANSITORIOS DEL DECRETO 807-2012 II P.O. | DEL PRIMERO AL NOVENO
+**TRANSITORIOS DEL DECRETO 807-2012 II P.O. | DEL PRIMERO AL NOVENO**
 
-TRANSITORIOS DEL DECRETO 1305-2013 II P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO 1305-2013 II P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO 1273-2013 II P.O. | DEL PRIMERO AL SÉPTIMO
+**TRANSITORIOS DEL DECRETO 1273-2013 II P.O. | DEL PRIMERO AL SÉPTIMO**
 
-TRANSITORIOS DEL DECRETO 407-2014 II P.O. | DEL PRIMERO AL SEXTO
+**TRANSITORIOS DEL DECRETO 407-2014 II P.O. | DEL PRIMERO AL SEXTO**
 
-TRANSITORIOS DEL DECRETO LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO
+**TRANSITORIOS DEL DECRETO LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO**
 
-TRANSITORIOS DEL DECRETO LXVI/RFLEY/0032/2018 I P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO LXVI/RFLEY/0032/2018 I P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO LXVII/RFLEY/065082023 I P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO LXVII/RFLEY/065082023 I P.O. | DEL PRIMERO AL TERCERO**

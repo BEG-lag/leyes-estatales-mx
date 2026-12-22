@@ -3,7 +3,7 @@ title: Ley de Protección a la Salud de los No Fumadores para el Estado de Chihu
 slug: chihuahua_ley_de_proteccion_a_la_salud_de_los_no_fumadores_para_el_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2023-02-08'
+last_reform: '2024-02-21'
 articles: 43
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/459.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -582,7 +582,7 @@ Publicado en el Periódico Oficial del Estado No. 15 del 22 de febrero de 2017
 
 ARTÍCULO VIGÉSIMO OCTAVO.- Se reforma el artículo 38, fracciones I, II, III, IV, V y VI, de la Ley de Protección a la Salud de los No Fumadores para el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, de conformidad a lo dispuesto por el último párrafo del artículo 202 de la Constitución Política del Estado de Chihuahua.
 
@@ -626,4 +626,4 @@ Capítulo X De los Recursos | Del 41 al 43
 
 TRANSITORIOS | DEL PRIMERO AL SEXTO
 
-TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.E. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.E. | DEL PRIMERO AL TERCERO**

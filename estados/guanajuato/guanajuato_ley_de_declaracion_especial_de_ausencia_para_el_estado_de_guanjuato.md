@@ -1,5 +1,5 @@
 ---
-title: Ley de Declaración Especial de Ausencia para el Estado de Guanjuato
+title: Ley de Declaración Especial de Ausencia para el Estado de Guanajuato
 slug: guanajuato_ley_de_declaracion_especial_de_ausencia_para_el_estado_de_guanjuato
 kind: ley
 jurisdiction: Guanajuato
@@ -10,9 +10,10 @@ publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-12-22'
 ---
 
-# Ley de Declaración Especial de Ausencia para el Estado de Guanjuato
+# Ley de Declaración Especial de Ausencia para el Estado de Guanajuato
 
 #### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 

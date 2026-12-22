@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-04'
 ---
 
 # Ley para el funcionamiento y operación de Albergues, Centros Asistenciales y sus similares del Estado de Veracruz de Ignacio de la Llave
@@ -538,7 +539,7 @@ Juan Carlos Castro Pérez Diputado secretario Rúbrica
 
 Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la Constitución del Estado, y en cumplimiento del oficio SG/001507 de los diputados Presidente y Secretario de la Sexagésima Segunda Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los trece días del mes de septiembre del año dos mil doce.
 
-A t e n t a m e n t e
+Atentamente
 
 Sufragio efectivo. No reelección
 
@@ -562,11 +563,9 @@ POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA REFORMA LEY DE S
 
 1 ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE
 
-ARTÍCULO PRIMERO. Se adiciona un sexto párrafo al artículo 71 Bis de la Ley de Salud para el Estado de Veracruz de Ignacio de la Llave, para quedar como sigue:
+ARTÍCULO PRIMERO. Se adiciona un sexto párrafo al artículo 71 Bis de la Ley de Salud para el Estado de Veracruz de Ignacio de la Llave, para quedar como sigue: … ARTÍCULO SEGUNDO. Se reforman los incisos c), e) y f) del artículo 5; y se adicionan los incisos c) y d) al artículo 6 de la Ley para el Funcionamiento y Operación de Albergues, Centros Asistenciales y sus Similares del Estado de Veracruz de Ignacio de la Llave, para quedar como sigue: …
 
-ARTÍCULO SEGUNDO. Se reforman los incisos c), e) y f) del artículo 5; y se adicionan los incisos c) y d) al artículo 6 de la Ley para el Funcionamiento y Operación de Albergues, Centros Asistenciales y sus Similares del Estado de Veracruz de Ignacio de la Llave, para quedar como sigue: …
-
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, Órgano del Gobierno del Estado.
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-06-11'
 ---
 
 # Ley que Establece las Bases de Operación de la Secretaria de Seguridad del Pueblo del Estado de Chiapas
@@ -25,6 +26,8 @@ audit_date: '2026-12-19'
 ###### Artículo 1.
 
 La presente Ley es de orden público, interés social y de observancia general, tiene por objeto establecer las bases que rijan la actuación de la Secretaría de Seguridad del Pueblo, a efecto de regular las acciones en materia de seguridad pública, inteligencia, investigación y prevención del fenómeno delictivo, reinserción social y demás inherentes a las mismas, de conformidad a lo establecido en la Constitución Política de los Estados Unidos Mexicanos, la Constitución Política del Estado Libre y Soberano de Chiapas, la Ley General del Sistema Nacional de Seguridad Pública, el Código Nacional de Procedimientos Penales, la Ley del Sistema Estatal de Seguridad Pública y demás disposiciones legales aplicables.
+
+*REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
 
 *REFORMA PUBLICADA EN EL P.O. NO 382, DE FECHA 05 DE DICIEMBRE DEL 2024*
 
@@ -374,7 +377,7 @@ De conformidad con el inciso b) de la fracción III del artículo 7 de la presen
 
 ###### Artículo 14.
 
-De conformidad con el inciso c) de la fracción III del artículo 7 de la presente Ley, el titular de la Subsecretaría Vial Preventiva y de Turismo, tendrá́ las facultades y obligaciones conferidas en la presente Ley, su reglamento, y demás disposiciones legales aplicables.
+De conformidad con el inciso c) de la fracción III del artículo 7 de la presente Ley, el titular de la Subsecretaría Vial Preventiva y de Turismo, tendrá las facultades y obligaciones conferidas en la presente Ley, su reglamento, y demás disposiciones legales aplicables.
 
 *REFORMA PUBLICADA EN EL P.O. NO 214 TERCERA SECCIÓN DE FECHA 16 DE DICIEMBRE DEL 2015*
 
@@ -517,6 +520,8 @@ XXVII. Abstenerse de realizar conductas que desacrediten su persona o la imagen 
 XXVIII. No permitir que personas ajenas a sus instituciones realicen actos inherentes a las atribuciones que tenga encomendadas. Asimismo, no podrá hacerse acompañar de dichas personas al realizar actos del servicio.
 
 XXIX. Los demás que establezcan las disposiciones legales aplicables.
+
+*REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
 
 ###### Artículo 23.
 
@@ -742,6 +747,8 @@ Se entiende por correctivo disciplinario a la sanción que se impone a un integr
 
 El correctivo disciplinario deberá contener el motivo y fundamento de la falta, así como la fecha y hora, el grado y número de orden y nombre del infractor y del superior que le impone el correctivo, así como los demás requisitos señalados en el Reglamento de esta Ley.
 
+*REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
+
 ###### Artículo 36.
 
 El sistema disciplinario de la Secretaría contempla para faltas disciplinarias graves y muy graves, las sanciones siguientes:
@@ -924,6 +931,8 @@ III. Reacción: a efectos de garantizar, mantener y restablecer el orden y la pa
 
 #### Capítulo II · De la Carrera Policial
 
+*REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
+
 ###### Artículo 46.
 
 La Carrera Policial es el sistema de carácter obligatorio y permanente, conforme al cual se establecen los lineamientos que definen los procedimientos de reclutamiento, selección, ingreso, formación, certificación, permanencia, evaluación, promoción y reconocimiento; así como la separación o baja del servicio de los integrantes de la Secretaría.
@@ -961,6 +970,8 @@ II. Todo aspirante deberá tramitar, obtener y mantener actualizado el Certifica
 *REFORMA PUBLICADA MEDIANTE P.O. NO 044, DE FECHA 11 DE JUNIO DEL 2025*
 
 III. Ninguna persona podrá ingresar a las Guardias Preventivas del Estado si no ha sido debidamente certificado y registrado en el Sistema.
+
+*REFORMA PUBLICADA EN EL P.O. NO 337 DE FECHA 23 DE NOVIEMBRE DEL 2011*
 
 IV. Sólo ingresarán y permanecerán en la Secretaría, aquellos aspirantes e integrantes que cursen y aprueben los programas de formación, capacitación y profesionalización correspondientes.
 
@@ -1250,7 +1261,7 @@ Juan Sabines Guerrero, Gobernador del Estado.- Noé Castañon León, Secretario 
 
 *Reforma Publicada en el P.O. No 337 de fecha 23 de Noviembre del 2011*
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo Primero.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1264,7 +1275,7 @@ Juan Sabines Guerrero, Gobernador del Estado.- Noé Castañon León, Secretario 
 
 *REFORMA PUBLICADA MEDIANTE P.O. NUM. 077 DE FECHA 27 DE DICIEMBRE DE 2013*
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1302,7 +1313,7 @@ Manuel Velasco Coello, Gobernador del Estado.- Juan Carlos Gómez Aranda, Secret
 
 *REFORMA PUBLICADA EN EL P.O. NO 306 SEGUNDA SECCIÓN DE FECHA 12 DE JULIO DEL 2017*
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo Primero.- El presente Decreto entrara en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1318,7 +1329,7 @@ Manuel Velasco Coello, Gobernador del Estado.- Juan Carlos Gómez Aranda, Secret
 
 *REFORMA PUBLICADA EN EL P.O. NÚM. 343-2ª. SECC. TOMO III DE FECHA 24 DE ENERO DE 2018*
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2014-11-18'
 ---
 
 # Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores al Servicio de los Poderes del Estado de Puebla
@@ -500,7 +501,7 @@ II. Las Instituciones Públicas deberán enterar una aportación obligatoria del
 
 Estarán exentos de la cuota que establece la fracción I del presente artículo, los jubilados, pensionados y pensionistas, que reciban como pensión una cantidad igual o inferior a un Salario Mínimo General
 
-13 Fracción reformada el 31/dic/2011 14 Fracción reformada el 31/dic/2011 15 Fracción reformada el 31/dic/2011 16 Fracción reformada el 31/dic/2011 que fije la Comisión Nacional de Salarios Mínimos para el área geográfica en la que se encuentra ubicada la Ciudad de Puebla.
+11 Párrafo reformado el 31/dic/2011 12 Párrafo reformado el 31/dic/2011 13 Fracción reformada el 31/dic/2011 14 Fracción reformada el 31/dic/2011 15 Fracción reformada el 31/dic/2011 16 Fracción reformada el 31/dic/2011 que fije la Comisión Nacional de Salarios Mínimos para el área geográfica en la que se encuentra ubicada la Ciudad de Puebla.
 
 ###### Artículo 40.
 
@@ -528,7 +529,7 @@ Las Instituciones Públicas están obligadas a:
 
 I. Efectuar los descuentos y enterar al Instituto el importe de las cuotas retenidas, así como el de las aportaciones que les correspondan, quincenalmente, a más tardar los días diez y veinticinco de cada mes, en términos de lo establecido en los artículos 38, 39 y 41 de esta Ley y las que se determinen con motivo de su aplicación;
 
-17 Párrafo adicionado el 31/dic/2011 19 Fracción reformada el 31/dic/2011 20 Fracción reformada el 31/dic/2011 21 Fracción reformada el 16/agos/2013 22 Fracción reformada el 31/dic/2011 y 16/agos/2013
+17 Párrafo adicionado el 31/dic/2011 18 Párrafo reformado el 31/dic/2011 19 Fracción reformada el 31/dic/2011 20 Fracción reformada el 31/dic/2011 21 Fracción reformada el 16/agos/2013 22 Fracción reformada el 31/dic/2011 y 16/agos/2013
 
 II. Enviar al Instituto las nóminas y recibos en que figuren las retenciones, dentro de los diez días siguientes a la fecha en que se efectuaron; y
 
@@ -670,7 +671,7 @@ II. A la capacitación y fomento para la lactancia materna y amamantamiento, inc
 
 III. Se le entregará una canastilla de maternidad, y
 
-28 Fracción reformada el 18/nov/2014 29 Fracción reformada el 18/nov/2014
+27 Párrafo reformado el 31/dic/2011 28 Fracción reformada el 18/nov/2014 29 Fracción reformada el 18/nov/2014
 
 IV. Durante el periodo de lactancia tendrán derecho a decidir entre contar con dos reposos extraordinarios por día, de media hora cada uno, o bien, un descanso extraordinario por día, de una hora para amamantar a sus hijos o para realizar la extracción manual de leche, en lugar adecuado e higiénico que designe la institución o dependencia.
 
@@ -1096,7 +1097,7 @@ No se tendrá derecho a la pensión por viudez que establece el artículo anteri
 
 I. Cuando el fallecimiento del trabajador o pensionado acaeciera antes de cumplir seis meses de matrimonio, salvo muerte por accidente;
 
-39 Párrafo adicionado el 31/dic/2011 40 Artículo adicionado el 31/dic/2011
+38 Párrafo reformado el 31/dic/2011 39 Párrafo adicionado el 31/dic/2011 40 Artículo adicionado el 31/dic/2011
 
 II. Cuando hubiese contraído matrimonio con el trabajador o pensionado después de haber cumplido este los 60 años de edad, a menos de que a la fecha del fallecimiento haya transcurrido un año desde la celebración del matrimonio; y
 
@@ -1294,7 +1295,7 @@ Los créditos a mediano plazo deberán liquidarse en plazos de 30 y hasta 60 mes
 
 Los créditos a mediano plazo se concederán mediante el otorgamiento de las garantías determinadas en las disposiciones reglamentarias de esta Ley, independientemente de aplicarse lo dispuesto en el artículo 128 de la misma.
 
-55 Párrafo reformado el 16/ago/2013 56 Articulo reformado el 16/ago/2013
+54 Artículo reformado el 31/dic/2011 55 Párrafo reformado el 16/ago/2013 56 Articulo reformado el 16/ago/2013
 
 ###### Artículo 142 Bis.
 
@@ -1454,7 +1455,7 @@ El importe de las pensiones que no se cobren, las devoluciones de las aportacion
 
 La prescripción no surtirá efectos en perjuicio de los menores o incapacitados mentales hasta que se haya discernido su tutela en los términos de la Legislación Civil.
 
-71 Párrafo adicionado el 31/dic/2011 72 Fracción reformada el 31/dic/2011 73 Fracción adicionada el 31/dic/2011 74 Fracción adicionada el 31/dic/2011
+70 Párrafo reformado el 31/dic/2011 71 Párrafo adicionado el 31/dic/2011 72 Fracción reformada el 31/dic/2011 73 Fracción adicionada el 31/dic/2011 74 Fracción adicionada el 31/dic/2011
 
 ###### Artículo 159.
 
@@ -1518,7 +1519,7 @@ La Junta Directiva substanciará el recurso y resolverá dentro del término de 
 
 ## TRANSITORIOS
 
-(Del Decreto que expide la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores al Servicio de los Poderes del Estado de Puebla, publicado en el Periódico Oficial el día viernes 19 de diciembre de 2003, número 9 cuarta sección, Tomo CCCXLIV).
+**(Del Decreto que expide la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores al Servicio de los Poderes del Estado de Puebla, publicado en el Periódico Oficial el día viernes 19 de diciembre de 2003, número 9 cuarta sección, Tomo CCCXLIV).**
 
 ARTÍCULO PRIMERO. La presente Ley deberá publicarse en el Periódico Oficial del Estado y entrará en vigor el día primero de enero de dos mil cuatro.
 
@@ -1544,7 +1545,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el p
 
 **TRANSITORIO**
 
-(Del Decreto que reforma los párrafos segundo, tercero y cuarto del artículo 128 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores al Servicio de los Poderes del Estado de Puebla, publicado en el Periódico Oficial el 30 de diciembre de 2005).
+**(Del Decreto que reforma los párrafos segundo, tercero y cuarto del artículo 128 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores al Servicio de los Poderes del Estado de Puebla, publicado en el Periódico Oficial el 30 de diciembre de 2005).**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

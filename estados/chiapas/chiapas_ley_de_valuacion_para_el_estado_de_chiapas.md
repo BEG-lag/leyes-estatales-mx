@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2013-12-11'
 ---
 
 # Ley de Valuación para el Estado de Chiapas
@@ -496,7 +497,7 @@ Juan Sabines Guerrero, Gobernador Constitucional del Estado.- Noé Castañón Le
 
 *REFORMA PUBLICADA MEDIENTE P.O. NUM. 073-2DA. SECCIÓN DE FECHA 11 DE DICIEMBRE DE 2013*
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo Primero.- El presente Decreto entrará en vigor, al día siguiente de su publicación en el Periódico Oficial del Estado.
 

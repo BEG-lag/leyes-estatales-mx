@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-06-14'
 ---
 
 # Ley que Establece el Derecho de Via y su Aprovechamiento en las Vias Terrestres de Comunicacion Estatal
@@ -232,7 +233,7 @@ El otorgamiento de un permiso no libera o exime al particular al cumplimiento de
 
 Los permisos que se otorguen, la Junta Estatal de Caminos estará obligada a preferir, en igualdad de circunstancias, a los potosinos; tratándose de sociedades mercantiles extranjeras será indispensable que estén constituidas conforme a las leyes mexicanas; dichos permisos no serán transferibles.
 
-###### ARTCULO 28.
+###### ARTÍCULO 28.
 
 Son causas de terminación del permiso otorgado:
 

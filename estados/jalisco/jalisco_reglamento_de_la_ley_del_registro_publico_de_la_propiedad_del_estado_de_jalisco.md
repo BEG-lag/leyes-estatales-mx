@@ -3,13 +3,14 @@ title: Reglamento de la Ley del Registro Público de la Propiedad del Estado de 
 slug: jalisco_reglamento_de_la_ley_del_registro_publico_de_la_propiedad_del_estado_de_jalisco
 kind: reglamento
 jurisdiction: Jalisco
-last_reform: '2023-01-17'
+last_reform: '2009-12-02'
 articles: 91
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20de%20la%20Ley%20del%20Registro%20P%C3%BAblico%20de%20la%20Propiedad%20del%20Estado%20de%20Jalisco-300926.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2023-01-17'
 ---
 
 # Reglamento de la Ley del Registro Público de la Propiedad del Estado de Jalisco
@@ -848,7 +849,7 @@ El C. Secretario General de Gobierno
 
 Héctor Pérez Plazola
 
-ARTÍCULOS TRANSITORIOS DEL ACUERDO DIGELAG/ACU 057/2009
+**ARTÍCULOS TRANSITORIOS DEL ACUERDO DIGELAG/ACU 057/2009**
 
 PRIMERO. El presente acuerdo entrará en vigor el día de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -856,7 +857,7 @@ SEGUNDO. Se derogan todas las disposiciones reglamentarias que se opongan al pre
 
 TERCERO. La implementación de la Base de Datos y del Sistema de Información, así como los servicios prestados a través de éste, será gradual en las oficinas registrales del Registro Público de la Propiedad, dependiendo de las condiciones de personal, presupuestarias y técnicas que en cado caso se presenten, por lo que hasta en tanto no se lleve a cabo su consolidación, los servicios se prestarán sin la aplicación de dichas tecnologías.
 
-ARTÍCULOS TRANSITORIOS DEL ACUERDO S/N DE FECHA 17/01/2023
+**ARTÍCULOS TRANSITORIOS DEL ACUERDO S/N DE FECHA 17/01/2023**
 
 Primero. El presente Acuerdo entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”
 

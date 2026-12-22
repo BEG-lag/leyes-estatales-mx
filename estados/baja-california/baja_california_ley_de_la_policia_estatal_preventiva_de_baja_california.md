@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2013-06-28'
 ---
 
 # Ley de la Policía Estatal Preventiva de Baja California
@@ -652,7 +653,7 @@ Artículo 11.- Fue reformado por Decreto No. 481, publicado en el Periódico Ofi
 
 ARTÍCULO UNICO TRANSITORIO DEL DECRETO No. 481, POR EL QUE SE REFORMAN LAS XIV Y XV; ASÍ COMO LA ADICIÓN DE UNA FRACCIÓN XVI AL ARTÍCULO 11, PUBLICADO EN EL PERIÓDICO OFICIAL No. 29, TOMO CXX, DE FECHA 28 DE JUNIO DE 2013, EXPEDIDO POR LA H. XX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSÉ GUADALUPE OSUNA MILLÁN 2007-2013;
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 

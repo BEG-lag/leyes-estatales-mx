@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1963-12-21'
 ---
 
 # Ley de Campaña para la Erradicación de la Garrapata en la Ganadería del Estado
@@ -34,7 +35,7 @@ La campaña quedará encomendada a un Comité Estatal, el cual se compondrá de 
 
 El Comité Estatal deberá elaborar un Plan de Trabajo y un Reglamento a la presente Ley, que someterá a la aprobación del Ejecutivo del Estado.
 
-C A P I T U L O I I
+CAPITULOII
 
 DISPOSICIONES GENERALES
 
@@ -50,7 +51,7 @@ Se faculta al Comité de la Campaña para establecer estaciones cuarentenarias e
 
 Para los efectos de la campaña contra la garrapata, los Inspectores Fiscales y los de Ganadería, dependientes del Gobierno del Estado, quedan bajo las órdenes del Comité de la Campaña.
 
-C A P I T U L O I I I
+CAPITULOIII
 
 MOVILIZACION DE GANADO
 
@@ -70,7 +71,7 @@ Los Presidentes Municipales, los Inspectores del Comité o los Representantes de
 
 Queda prohibida la entrada por cualesquiera de los límites del Estado, de animales atacados de garrapata.
 
-C A P I T U L O I V
+CAPITULOIV
 
 SANCIONES
 
@@ -94,7 +95,9 @@ Las multas que establece esta Ley, serán impuestas por el Comité Estatal de la
 
 Las personas físicas o morales que en lo general no cumplan con lo dispuesto por esta Ley, se harán acreedoras a una multa de \$50.00 a \$10,000.00.
 
-TRANSITORIO UNICO:
+## TRANSITORIOS
+
+UNICO:
 
 Esta Ley entrará en vigor al tercer día de su publicación en la "Gaceta Oficial" del Estado y deroga todas las disposiciones que se opongan a ella.
 

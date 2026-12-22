@@ -6,10 +6,12 @@ jurisdiction: Sonora
 last_reform: '2020-09-14'
 articles: 68
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/uVNvEOpgG3ZF_xJ_mtSOmOikk5PpIbhK.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-09-14'
 ---
 
 # Ley de Ciencia, Tecnología e Innovación del Estado de Sonora
@@ -26,7 +28,7 @@ Toda persona tiene derecho a gozar de los beneficios del progreso científico y 
 
 Las disposiciones de esta Ley son de orden público e interés general y tienen por objeto promover, instaurar y fomentar las actividades tendientes al desarrollo científico, tecnológico e innovación de la ciencia, así como incrementar la competitividad del Estado de Sonora y la Megarregión Sonora-Arizona.
 
-El Gobierno del Estado de Sonora y los gobiernos municipales, en el ámbito de sus respectivas competencias, garantizarán el libre acceso, uso y desarrollo de la ciencia, la tecnología y la innovación, la plena libertad de investigación científica y tecnológica, así́ como a disfrutar de sus beneficios.
+El Gobierno del Estado de Sonora y los gobiernos municipales, en el ámbito de sus respectivas competencias, garantizarán el libre acceso, uso y desarrollo de la ciencia, la tecnología y la innovación, la plena libertad de investigación científica y tecnológica, así como a disfrutar de sus beneficios.
 
 El Gobierno del Estado, por conducto del Consejo Estatal de Ciencia y Tecnología, y los ayuntamientos, en el ámbito de sus respectivas competencias, están facultados para interpretar la presente Ley para efectos administrativos.
 
@@ -122,7 +124,7 @@ II.- Las políticas, instrumentos y criterios con los que el Gobierno del Estado
 
 III.- La generación, ejecución y difusión de proyectos de investigación se apoyará procurando la concurrencia de fondos públicos y privados;
 
-IV.- La selección de instituciones, programas, proyectos y personas destinatarios de los fondos públicos a que se refiere la presente Ley, se realizará mediante procedimientos transparentes, eficientes, equitativos y públicos, sustentados en la viabilidad y calidad, orientados con un claro sentido de responsabilidad social que favorezca el desarrollo del Estado;
+IV.- La selección de instituciones, programas, proyectos y personas destinatarios de los fondos públicos a que se refiere la presente Ley, se realizará mediante procedimientos transparentes, eficientes, equitativos y públicos, sustentados en la viabilidad y calidad, orientados con un claro sentido de responsabilidad social que favorezca el desarrollo del Estado;
 
 V.- Los procedimientos para la asignación de recursos para la realización de actividades de investigación científica serán públicos, eficientes y equitativos, sustentados en méritos y calidad y orientados a favorecer el desarrollo del Estado;
 
@@ -160,7 +162,7 @@ XIV.- Los estímulos e incentivos que se otorguen tendrán por objeto reconocer 
 
 XV.- El Gobierno del Estado y los gobiernos municipales, según el ámbito de sus respectivas competencias, promoverán la conservación, consolidación, actualización y desarrollo de la infraestructura de investigación existente en el Estado;
 
-XVI.- Se fomentará la creación y fortalecimiento de espacios destinados a la divulgación de la ciencia, la tecnología y la innovación para niños y jóvenes sonorenses;
+XVI.- Se fomentará la creación y fortalecimiento de espacios destinados a la divulgación de la ciencia, la tecnología y la innovación para niños y jóvenes sonorenses;
 
 XVII.- Las políticas y estrategias de apoyo a la investigación científica y el desarrollo tecnológico deberán ser revisadas periódicamente, y actualizadas conforme a un esfuerzo permanente de evaluación de resultados y tendencias del avance científico y tecnológico, así como su impacto en la solución de necesidades en el Estado de Sonora; y
 
@@ -690,7 +692,7 @@ El Consejo expedirá las bases de organización y funcionamiento del Sistema de 
 
 ###### ARTÍCULO 37.
 
-El Consejo, promoverá́ la participación ciudadana, estableciendo los mecanismos de consulta y los instrumentos que resulten aplicables para llevar a cabo la formulación de propuestas y políticas en materia de ciencia y tecnología en el Estado, así como para llevar a cabo lo siguiente:
+El Consejo, promoverá la participación ciudadana, estableciendo los mecanismos de consulta y los instrumentos que resulten aplicables para llevar a cabo la formulación de propuestas y políticas en materia de ciencia y tecnología en el Estado, así como para llevar a cabo lo siguiente:
 
 I.- Formular propuestas sobre políticas de apoyo y fomento a la investigación científica y el desarrollo tecnológico en el Estado;
 
@@ -700,7 +702,7 @@ III.- Proponer las áreas y acciones prioritarias que demanden atención y apoyo
 
 IV.- Proponer las medidas, esquemas de financiamiento y facilidades administrativas que se consideren necesarias para llevar a cabo el cumplimiento del Programa Estatal.
 
-El Consejo garantizará la participación permanente de la ciudadanía, a través de los mecanismos de consulta e instrumentos que resulten aplicables, garantizando la recepción, sistematización y análisis de las opiniones recibidas, para llevar a cabo la formulación, retroalimentación y aplicación de las propuestas, políticas y estrategias, a que se refiere el presente artículo.
+El Consejo garantizará la participación permanente de la ciudadanía, a través de los mecanismos de consulta e instrumentos que resulten aplicables, garantizando la recepción, sistematización y análisis de las opiniones recibidas, para llevar a cabo la formulación, retroalimentación y aplicación de las propuestas, políticas y estrategias, a que se refiere el presente artículo.
 
 #### CAPÍTULO II · DEL SISTEMA ESTATAL DE INVESTIGADORES, TECNÓLOGOS E INNOVADORES
 
@@ -1042,7 +1044,7 @@ A P E N D I C E
 
 LEY 168, B. O. No. 22, sección V, de fecha 14 de septiembre de 2020.
 
-Í N D I C E
+ÍNDICE
 
 L E Y 8
 
@@ -1168,6 +1170,6 @@ CAPÍTULO VI 35
 
 DE LA EDUCACIÓN EN CIENCIAS, TECNOLOGÍA, INGENIERÍA Y MATEMÁTICAS 35
 
-T R A N S I T O R I O S 36
+TRANSITORIOS 36
 
 A P E N D I C E 36

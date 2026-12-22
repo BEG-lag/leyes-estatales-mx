@@ -8,8 +8,9 @@ articles: 53
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20sobre%20el%20Sistema%20Estatal%20de%20Asistencia%20Soc%2012-feb-2026.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-02-12'
 ---
 
 # Ley Sobre el Sistema Estatal de Asistencia Social
@@ -666,7 +667,7 @@ Por tanto, mando se imprima, publique, circule y se le dé el debido cumplimient
 
 Dado en la residencia del Poder Ejecutivo, en Ciudad Victoria, capital del Estado de Tamaulipas, a los treinta días del mes de septiembre de mil novecientos ochenta y seis.- El Gobernador Constitucional del Estado, DR. EMILIO MARTÍNEZ MANAUTOU.- El Secretario General de Gobierno, LIC. ROBERTO PERALES MELÉNDEZ.- Rúbricas.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. 604, DEL 11 DE DICIEMBRE DE 2001 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 154, DEL 25 DE DICIEMBRE DE 2001.
 

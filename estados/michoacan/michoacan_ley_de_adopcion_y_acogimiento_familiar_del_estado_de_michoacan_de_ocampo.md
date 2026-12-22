@@ -11,7 +11,7 @@ captured: '2026-12-19'
 audit: atrasado
 audit_date: '2026-12-19'
 congress_last_reform: '2023-03-03'
-audit_note: El archivo que publica el congreso no incluye la última reforma que anuncia su propia lista.
+audit_note: El archivo que publica el congreso no incluye la última reforma que anuncia su propia lista. El archivo del congreso se titula «Ley de Adopción del Estado de Michoacán de Ocampo».
 ---
 
 # Ley de Adopción y Acogimiento Familiar del Estado de Michoacán de Ocampo

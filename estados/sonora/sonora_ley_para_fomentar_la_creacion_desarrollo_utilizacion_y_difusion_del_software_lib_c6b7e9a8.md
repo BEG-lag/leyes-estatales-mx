@@ -3,13 +3,15 @@ title: Ley Para Fomentar la Creación, Desarrollo, Utilización y Difusión del 
 slug: sonora_ley_para_fomentar_la_creacion_desarrollo_utilizacion_y_difusion_del_software_lib_c6b7e9a8
 kind: ley
 jurisdiction: Sonora
-last_reform: '2022-03-24'
+last_reform: '2022-03-08'
 articles: 18
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/uiBnECF4EbX2rJW6jKuatq27o1uOSsW.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2022-03-24'
 ---
 
 # Ley Para Fomentar la Creación, Desarrollo, Utilización y Difusión del Software Libre y de Código Abierto del Estado de Sonora
@@ -188,7 +190,7 @@ A P É N D I C E
 
 LEY 78.- B.O. No. Edición Especial, de 08 de marzo de 2022.
 
-I N D I C E
+INDICE
 
 LEY PARA FOMENTAR LA CREACIÓN, DESARROLLO, UTILIZACIÓN Y DIFUSIÓN DEL SOFTWARE LIBRE Y DE CÓDIGO ABIERTO DEL ESTADO DE SONORA 12
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-09-29'
 ---
 
 # Ley de las Juventudes del Estado de Sonora
@@ -974,7 +975,7 @@ A P E N D I C E
 
 LEY 251.- B.O. No. 26 Sección II, de fecha 29 de Septiembre de 2025.
 
-Í N D I C E
+ÍNDICE
 
 LEY 1
 

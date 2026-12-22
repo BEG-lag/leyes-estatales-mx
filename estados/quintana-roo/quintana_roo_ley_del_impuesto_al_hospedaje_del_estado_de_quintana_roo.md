@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-16'
 ---
 
 # Ley del Impuesto al Hospedaje del Estado de Quintana Roo
@@ -342,7 +343,7 @@ C.P. Gabriela Angulo Sauri. C. Eugenia Guadalupe Solís Salazar.
 
 DECRETO 293 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 31 DE DICIEMBRE DE 2018.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente decreto entrará en vigor a partir del 1° de enero de 2019, previa publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -360,7 +361,7 @@ Lic. Emiliano Vladimir Ramos Hernández Lic. Jesús Alberto Zetina Tejero.
 
 DECRETO 313 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 22 DE ABRIL DE 2019.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente decreto entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 

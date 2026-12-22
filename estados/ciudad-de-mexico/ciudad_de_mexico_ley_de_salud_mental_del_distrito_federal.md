@@ -8,11 +8,15 @@ articles: 73
 source: https://www.congresocdmx.gob.mx/archivo-9aa76ca60947d29c77b3db3c8190d5ac282481d3.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
+congress_last_reform: '2014-12-18'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley de Salud Mental del Distrito Federal
+
+#### CAPÍTULO I · Disposiciones Generales
 
 ###### Artículo 1°.
 
@@ -224,7 +228,7 @@ IV. Llevar a cabo cursos de capacitación para la población en general a efecto
 
 Todo prestador de servicios de salud mental de los sectores público, social y privado, en caso de que observe algún tipo de lesión, discriminación, maltrato o cualquier otro signo que presuma la comisión de un delito en la persona que tenga algún trastorno mental, deberá de dar aviso inmediato al Ministerio Público correspondiente.
 
-C A P Í T U L O I I D e l a A t e n c i ó n e n S a l u d M e n t a l p o r G r u p o d e E d a d y V u l n e r a b i l i d a d
+#### CAPÍTULO II · De la Atención en Salud Mental por Grupo de Edad y Vulnerabilidad
 
 ###### Artículo 12.
 
@@ -268,7 +272,7 @@ V. Implementar programas de información, sobre los efectos adversos de los tras
 
 La Secretaría de Educación, deberá coordinarse con las instituciones de educación privada, a efecto de que se apliquen las acciones señaladas en el presente Capítulo.
 
-C A P Í T U L O I I I D e l a s A c c i o n e s p a r a l a A t e n c i ó n d e l a S a l u d M e n t a l
+#### CAPÍTULO III · De las Acciones para la Atención de la Salud Mental
 
 ###### Artículo 18.
 
@@ -372,7 +376,7 @@ El psicólogo, debe proporcionar información clara y precisa, a la persona usua
 
 Con la finalidad de dar seguimiento a las personas usuarias de los servicios de salud mental, se deberá concertar citas subsecuentes de acuerdo a las necesidades del caso y posibilidades del paciente y, cuando el caso lo amerite, se realizará visita domiciliaria. Se pondrá especial atención a la recuperación de pacientes con baja adherencia terapéutica.
 
-C A P Í T U L O I V D e l C o n s e j o d e S a l u d M e n t a l p a r a e l D i s t r i t o F e d e r a l
+#### CAPÍTULO IV · Del Consejo de Salud Mental para el Distrito Federal
 
 ###### Artículo 34.
 
@@ -430,9 +434,7 @@ VIII. Desempeñarse como un organismo de vinculación entre los sectores públic
 
 IX. Las demás que le reconozca la presente Ley y demás disposiciones normativas aplicables.
 
-C A P Í T U L O V
-
-D e l S i s t e m a d e I n f o r m a c i ó n , V i g i l a n c i a y E v a l u a c i ó n e n S a l u d M e n t a l
+#### CAPÍTULO V · Del Sistema de Información, Vigilancia y Evaluación en Salud Mental
 
 ###### Artículo 38.
 
@@ -458,7 +460,7 @@ VI. Mantener la confidencialidad y protección de los datos e información de lo
 
 VII. Las demás que le confiera la presente Ley y el Reglamento.
 
-C A P Í T U L O V I R e c u r s o s H u m a n o s p a r a l a a t e n c i ó n e n s a l u d m e n t a l
+#### CAPÍTULO VI · Recursos Humanos para la atención en salud mental
 
 ###### Artículo 40.
 
@@ -490,7 +492,7 @@ La formación profesional en materia de prevención, requiere de la capacitació
 
 La capacitación en materia de prevención, comprende el acceso al conocimiento sobre los avances científicos de los padecimientos crónicos, deterioro de la calidad de vida y posibles riesgos ante situaciones críticas o de desastres naturales, así como actualización en los distintos tipos de seguimiento y sus consecuencias.
 
-C A P Í T U L O V I I D e l I n t e r n a m i e n t o
+#### CAPÍTULO VII · Del Internamiento
 
 ###### Artículo 47.
 
@@ -568,9 +570,7 @@ Toda institución de carácter social y privado, cada treinta días naturales, d
 
 Para el caso de que la persona usuaria sea candidata para continuar su tratamiento ambulatorio, el médico psiquiatra, deberá realizar tal manifestación por escrito, debiendo contar con el aval y certificación del director del establecimiento. Dicho procedimiento se deberá de notificar a la Secretaría.
 
-C A P Í T U L O V I I I
-
-D e l a s U n i d a d e s M é d i c a s e n R e c l u s o r i o s y e n C o m u n i d a d e s p a r a A d o l e s c e n t e s
+#### CAPÍTULO VIII · De las Unidades Médicas en Reclusorios y en Comunidades para Adolescentes
 
 ###### Artículo 59.
 
@@ -620,7 +620,7 @@ Se implementarán programas para aprovechar los recursos disponibles en los recl
 
 En caso de que la persona usuaria de los servicios de salud mental requiera de atención integral médico psiquiátrica, cuando los recursos de la Unidad Médica no permitan la atención adecuada, se deberá referir a las unidades que prestan servicios de atención integral hospitalaria médico-psiquiátrica que asegure su tratamiento.
 
-C A P Í T U L O I X D e l F i n a n c i a m i e n t o e n S a l u d M e n t a l
+C A P Í T U L O I X Del Financiamiento en Salud Mental
 
 ###### Artículo 65.
 
@@ -640,7 +640,7 @@ El Jefe de Gobierno, emitirá los lineamientos respectivos para la operación de
 
 El Jefe de Gobierno y la Secretaría fomentarán la participación de los sectores social y privado a través de la aportación de recursos al Fideicomiso, en cuyo Comité Técnico se contemplará la participación de representantes de los mismos.
 
-C A P Í T U L O X D e l a s S a n c i o n e s y d e l R e c u r s o d e I n c o n f o r m i d a d
+C A P Í T U L O X De las Sanciones y del Recurso de Inconformidad
 
 ###### Artículo 69.
 
@@ -664,7 +664,7 @@ La Agencia de Protección Sanitaria del Distrito Federal, conocerá de las contr
 
 Se podrán interponer recursos de inconformidad a los que hace referencia la Ley de Procedimiento Administrativo del Distrito Federal, contra los actos que cometa la Secretaría en el ejercicio de sus funciones, y que consideren que ha vulnerado las disposiciones de esta Ley o de sus derechos que consagran las disposiciones legales.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. El presente Decreto entrará en vigor a los 60 días siguientes de su publicación en la Gaceta Oficial del Distrito Federal. La Secretaría de Salud, conforme a la suficiencia presupuestal asignada por la Asamblea Legislativa, instrumentará las acciones establecidas en la presente Ley.
 
@@ -686,11 +686,11 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veinte días del 
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los dieciocho días del mes de febrero del año dos mil once.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.-EL SECRETARIO DE GOBIERNO, JOSÉ ÁNGEL ÁVILA PÉREZ.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, MANUEL MONDRAGÓN Y KALB.- FIRMA. EL SECRETARIO DE FINANZAS, ARMANDO LÓPEZ CÁRDENAS.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE EDUCACIÓN, MARIO M. DELGADO CARRILLO.- FIRMA.
 
-TRANSITORIO DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE SALUD MENTAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 16 DE MAYO DE 2012.
+**TRANSITORIO DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE SALUD MENTAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 16 DE MAYO DE 2012.**
 
 ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal. La Secretaría de Salud, conforme a la suficiencia presupuestal asignada por la Asamblea Legislativa, instrumentará las acciones establecidas en la presente Decreto.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UN ARTÍCULO 2 BIS A LA LEY DE SALUD MENTAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL, EL 11 DE SEPTIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA UN ARTÍCULO 2 BIS A LA LEY DE SALUD MENTAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL, EL 11 DE SEPTIEMBRE DE 2014.**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial.
 
@@ -700,13 +700,13 @@ TERCERO.- La Asamblea Legislativa del Distrito Federal autorizará para el ejerc
 
 CUARTO.- Remítase el presente Decreto al Jefe de Gobierno del Distrito Federal, para su promulgación y publicación en la Gaceta Oficial del Distrito Federal y para su mayor difusión en el Diario Oficial de la Federación.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 6 DE LA LEY DE SALUD MENTAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 23 DE SEPTIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 6 DE LA LEY DE SALUD MENTAL DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 23 DE SEPTIEMBRE DE 2014.**
 
 PRIMERO.- El presente decreto entrará en vigor a los noventa días de su publicación en la Gaceta Oficial del Distrito Federal.
 
 SEGUNDO.- Publíquese en la Gaceta Oficial del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE REFORMAN, ADICIONAN Y DEROGAN, DIVERSOS ARTÍCULOS DEL CÓDIGO CIVIL PARA EL DISTRITO FEDERAL; CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DEL DISTRITO FEDERAL; CÓDIGO FISCAL DEL DISTRITO FEDERAL; CÓDIGO PENAL PARA EL DISTRITO FEDERAL; LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL; LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL; LEY DE ASISTENCIA Y PREVENCIÓN DE LA VIOLENCIA FAMILIAR; LEY DE CENTROS DE RECLUSIÓN PARA EL DISTRITO FEDERAL; LEY DE CULTURA CÍVICA DEL DISTRITO FEDERAL; LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL; LEY DE EXTINCIÓN DE DOMINIO PARA EL DISTRITO FEDERAL; LEY DE FISCALIZACIÓN SUPERIOR DE LA CIUDAD DE MÉXICO; LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA DEL TRIBUNAL SUPERIOR DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA EN LA PROCURACIÓN DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA PARA ADOLESCENTES PARA EL DISTRITO FEDERAL; LEY DE PARTICIPACIÓN CIUDADANA DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LAS VÍCTIMAS DEL DELITO DE SECUESTRO PARA EL DISTRITO FEDERAL; LEY DE PRESTACIÓN DE SERVICIOS INMOBILIARIOS DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN DE DATOS PERSONALES PARA EL DISTRITO FEDERAL; LEY DE SALUD DEL DISTRITO FEDERAL; LEY DE SALUD MENTAL DEL DISTRITO FEDERAL; LEY DE SEGURIDAD PRIVADA PARA EL DISTRITO FEDERAL; LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL DISTRITO FEDERAL;
+**TRANSITORIOS DEL DECRETO POR EL QUE REFORMAN, ADICIONAN Y DEROGAN, DIVERSOS ARTÍCULOS DEL CÓDIGO CIVIL PARA EL DISTRITO FEDERAL; CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DEL DISTRITO FEDERAL; CÓDIGO FISCAL DEL DISTRITO FEDERAL; CÓDIGO PENAL PARA EL DISTRITO FEDERAL; LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL; LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL; LEY DE ASISTENCIA Y PREVENCIÓN DE LA VIOLENCIA FAMILIAR; LEY DE CENTROS DE RECLUSIÓN PARA EL DISTRITO FEDERAL; LEY DE CULTURA CÍVICA DEL DISTRITO FEDERAL; LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL; LEY DE EXTINCIÓN DE DOMINIO PARA EL DISTRITO FEDERAL; LEY DE FISCALIZACIÓN SUPERIOR DE LA CIUDAD DE MÉXICO; LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA DEL TRIBUNAL SUPERIOR DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA EN LA PROCURACIÓN DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA PARA ADOLESCENTES PARA EL DISTRITO FEDERAL; LEY DE PARTICIPACIÓN CIUDADANA DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LAS VÍCTIMAS DEL DELITO DE SECUESTRO PARA EL DISTRITO FEDERAL; LEY DE PRESTACIÓN DE SERVICIOS INMOBILIARIOS DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN DE DATOS PERSONALES PARA EL DISTRITO FEDERAL; LEY DE SALUD DEL DISTRITO FEDERAL; LEY DE SALUD MENTAL DEL DISTRITO FEDERAL; LEY DE SEGURIDAD PRIVADA PARA EL DISTRITO FEDERAL; LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL DISTRITO FEDERAL;**
 
 LEY DEL FONDO DE APOYO A LA ADMINISTRACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA PROCURACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL; LEY DEL INSTITUTO DE ESTUDIOS CIENTÍFICOS PARA LA PREVENCIÓN DEL DELITO EN EL DISTRITO FEDERAL; LEY DEL INSTITUTO DE VERIFICACIÓN ADMINISTRATIVA DEL DISTRITO FEDERAL; LEY DEL NOTARIADO PARA EL DISTRITO FEDERAL; LEY DE LA COMISIÓN DE DERECHOS HUMANOS DEL DISTRITO FEDERAL; LEY DE LA DEFENSORÍA PÚBLICA DEL DISTRITO FEDERAL; LEY DE LOS DERECHOS DE LAS PERSONAS ADULTAS MAYORES EN EL DISTRITO FEDERAL; LEY ORGÁNICA DEL TRIBUNAL SUPERIOR DE JUSTICIA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL; LEY PARA LA ATENCIÓN INTEGRAL DEL CONSUMO DE SUSTANCIAS PSICOACTIVAS DEL DISTRITO FEDERAL; LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DEL DISTRITO FEDERAL; LEY PARA LA PROMOCIÓN DE LA CONVIVENCIA LIBRE DE VIOLENCIA EN EL ENTORNO ESCOLAR DEL DISTRITO FEDERAL; LEY PARA LA PROTECCIÓN, ATENCIÓN Y ASISTENCIA A LAS VÍCTIMAS DE LOS DELITOS EN MATERIA DE TRATA DE PERSONAS DEL DISTRITO FEDERAL; LEY PARA PREVENIR LA VIOLENCIA EN LOS ESPECTÁCULOS DEPORTIVOS EN EL DISTRITO FEDERAL; LEY QUE ESTABLECE EL PROCEDIMIENTO DE REMOCIÓN DE LOS SERVIDORES PÚBLICOS QUE DESIGNA LA ASAMBLEA LEGISLATIVA DEL DISTRITO FEDERAL Y DE LOS TITULARES DE LOS ÓRGANOS POLÍTICO ADMINISTRATIVOS DEL DISTRITO FEDERAL; Y LEY REGISTRAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 18 DE DICIEMBRE DE 2014.
 

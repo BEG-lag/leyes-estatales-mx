@@ -3,9 +3,10 @@ title: Ley para la Prevención y Combate al Abuso de Bebidas Alcoholicas y de Re
 slug: morelos_ley_para_la_prevencion_y_combate_al_abuso_de_bebidas_alcoholicas_y_de_regulacion_47f2f058
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2018-06-06'
 articles: 111
 source: https://marcojuridico.morelos.gob.mx/documentos/2779/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
 audit: publicado
@@ -41,11 +42,11 @@ VIII.- Conceder acción ciudadana para denunciar las conductas comerciales o soc
 
 *REFORMA VIGENTE.- Reformadas las fracciones IV, V, VI y VII, por artículo primero del Decreto No. 2153, publicado en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia: 2015/04/23. Antes decía: IV.- Inhibir la comisión de infracciones y delitos relacionados con dicho abuso, a través de disposiciones que establezcan horarios, condiciones de ubicación y modalidades para la venta y el consumo de bebidas alcohólicas en los municipios de la entidad, así como las infracciones y sanciones que se ocasionen con motivo de la inobservancia de sus preceptos;*
 
-V.- Sancionar las conductas negligentes relacionadas con el consumo de bebidas alcohólicas, que causen lesiones en el patrimonio de las personas, de sus familias y en general de sus derechos fundamentales;
+*V.- Sancionar las conductas negligentes relacionadas con el consumo de bebidas alcohólicas, que causen lesiones en el patrimonio de las personas, de sus familias y en general de sus derechos fundamentales;*
 
-VI.- Proteger la salud frente a los riesgos derivados del alcohol y promover campañas permanentes que combatan el abuso del alcohol.
+*VI.- Proteger la salud frente a los riesgos derivados del alcohol y promover campañas permanentes que combatan el abuso del alcohol.*
 
-VII.- Establecer políticas públicas a cargo del gobierno del estado y de los municipios orientadas a la promoción permanente a favor de una cultura social por el no consumo de bebidas alcohólicas, y
+*VII.- Establecer políticas públicas a cargo del gobierno del estado y de los municipios orientadas a la promoción permanente a favor de una cultura social por el no consumo de bebidas alcohólicas, y*
 
 ###### Artículo 2.
 
@@ -165,89 +166,89 @@ XLVII.- Zona turística: El territorio en el que el turismo es la actividad econ
 
 *REFORMA VIGENTE.- Se adiciona una fracción VII, recorriéndose en su orden consecutivo las subsecuentes y una fracción XLVII, por el artículo único (sic) del Decreto No. 2293, publicado en el Periódico Oficial “Tierra y Libertad” No. 5573, de fecha 2018/01/31. Vigencia 2018/02/01. Antes decía: VII.- Clasificación: Denominación que se asigna a cada uno de los establecimientos a que alude esta Ley, de acuerdo a su modalidad o giro; VIII.- Cervecerías: Establecimientos en los que sólo se vende cerveza para consumo inmediato dentro de los mismos o para llevar; IX.- Control sanitario: Conjunto de acciones administrativas o normativas que tengan por objeto hacer efectivo el objeto de la presente ley, ya sea para orientar y educar a la población, como las que tienen que ver el, muestreo, verificación, y en su caso, la aplicación de medidas de seguridad y sanción que sean convenientes para asegurar la salud y combatir e inhibir el consumo de bebidas alcohólicas; X.- Depósitos: Establecimientos comerciales dedicados a la venta de cerveza en envase cerrado o por caja, para llevar;*
 
-XI.- Destilerías: Establecimientos donde se produzcan, elaboren, mezclen, envasen y almacenen bebidas alcohólicas;
+*XI.- Destilerías: Establecimientos donde se produzcan, elaboren, mezclen, envasen y almacenen bebidas alcohólicas;*
 
-XII.- Establecimiento: La construcción que define a la zona de servicio o local habilitado y acondicionado para realizar los actos de comercio con fines de especulación comercial por la venta principal o accesoria de bebidas alcohólicas, que reúne las características que lo hace susceptible para que las personas reciban la autorización para operarlos, siempre y cuando reúnan previamente los requisitos establecidos en la presente Ley y sus normas reglamentarias;
+*XII.- Establecimiento: La construcción que define a la zona de servicio o local habilitado y acondicionado para realizar los actos de comercio con fines de especulación comercial por la venta principal o accesoria de bebidas alcohólicas, que reúne las características que lo hace susceptible para que las personas reciban la autorización para operarlos, siempre y cuando reúnan previamente los requisitos establecidos en la presente Ley y sus normas reglamentarias;*
 
-XIII.- Establecimiento comercial específico: Aquellos que se dedican de forma única y exclusiva a la venta y consumo de bebidas alcohólicas;
+*XIII.- Establecimiento comercial específico: Aquellos que se dedican de forma única y exclusiva a la venta y consumo de bebidas alcohólicas;*
 
-XIV.- Establecimientos no específicos: Aquellos establecimientos en los cuales se realiza de forma accesoria la venta y consumo de bebidas alcohólicas;
+*XIV.- Establecimientos no específicos: Aquellos establecimientos en los cuales se realiza de forma accesoria la venta y consumo de bebidas alcohólicas;*
 
-XV.- Establecimientos para venta sin consumo: Aquellos donde puede realizarse la venta, más no el consumo de bebidas alcohólicas;
+*XV.- Establecimientos para venta sin consumo: Aquellos donde puede realizarse la venta, más no el consumo de bebidas alcohólicas;*
 
-XVI.- Establecimientos eventuales: Aquellos donde se puede autorizar en forma eventual y transitoria la venta y consumo de bebidas alcohólicas;
+*XVI.- Establecimientos eventuales: Aquellos donde se puede autorizar en forma eventual y transitoria la venta y consumo de bebidas alcohólicas;*
 
-XVII.- Establecimientos de giro rojo con espectáculo: Aquellos que además de venta de alcohol, específicos o no, ofrezcan espectáculos en vivo de exhibición erótico sexual;
+*XVII.- Establecimientos de giro rojo con espectáculo: Aquellos que además de venta de alcohol, específicos o no, ofrezcan espectáculos en vivo de exhibición erótico sexual;*
 
-XVIII.- Estado de ebriedad: Condición física y mental ocasionada por la ingesta inmoderada de alcohol, que se presenta en una persona cuando su organismo contiene un nivel igual o superior de 0.5 gramos de alcohol por litro de sangre o de 0.25 miligramos de alcohol por litro de aire espirado;
+*XVIII.- Estado de ebriedad: Condición física y mental ocasionada por la ingesta inmoderada de alcohol, que se presenta en una persona cuando su organismo contiene un nivel igual o superior de 0.5 gramos de alcohol por litro de sangre o de 0.25 miligramos de alcohol por litro de aire espirado;*
 
-XIX.- Evento privado: Reunión de personas en lugar privado o comercial, de carácter ocasional, organizado de forma particular para llevar a cabo fiestas, luz y sonido, espectáculos musicales o de cualquier tipo, en los que se comercialice la venta de alcohol, ya sea que esté incluida en el precio de acceso o no, y que tenga por objeto la reunión comercial de los asistentes.
+*XIX.- Evento privado: Reunión de personas en lugar privado o comercial, de carácter ocasional, organizado de forma particular para llevar a cabo fiestas, luz y sonido, espectáculos musicales o de cualquier tipo, en los que se comercialice la venta de alcohol, ya sea que esté incluida en el precio de acceso o no, y que tenga por objeto la reunión comercial de los asistentes.*
 
-XX.- Giro: Modalidad, condición, denominación y características de la autorización específica a un particular para realizar las actividades sociales, comerciales o de cualquier tipo relacionadas con la producción, distribución o venta de bebidas alcohólicas, sean temporales o permanentes;
+*XX.- Giro: Modalidad, condición, denominación y características de la autorización específica a un particular para realizar las actividades sociales, comerciales o de cualquier tipo relacionadas con la producción, distribución o venta de bebidas alcohólicas, sean temporales o permanentes;*
 
-XXI.- Instancia municipal: La autoridad administrativa por cada Ayuntamiento de la entidad, autorizada y facultada por el Cabildo para vigilar la observancia de la presente Ley y su reglamento;
+*XXI.- Instancia municipal: La autoridad administrativa por cada Ayuntamiento de la entidad, autorizada y facultada por el Cabildo para vigilar la observancia de la presente Ley y su reglamento;*
 
-XXII.- Ley: Ley de Prevención y Combate al abuso de bebidas alcohólicas y de regulación para su venta y consumo en el Estado de Morelos.
+*XXII.- Ley: Ley de Prevención y Combate al abuso de bebidas alcohólicas y de regulación para su venta y consumo en el Estado de Morelos.*
 
-XXIII.- Ley de Salud: Ley de Salud del Estado de Morelos.
+*XXIII.- Ley de Salud: Ley de Salud del Estado de Morelos.*
 
-XXIV.- Licencia: La autorización, expresa y por escrito expedida por la autoridad competente, para que una persona física o moral, pueda realizar actividades sociales, comerciales o de cualquier tipo, relacionadas con la producción, distribución o venta de bebidas alcohólicas, de carácter permanente, renovable cada año;
+*XXIV.- Licencia: La autorización, expresa y por escrito expedida por la autoridad competente, para que una persona física o moral, pueda realizar actividades sociales, comerciales o de cualquier tipo, relacionadas con la producción, distribución o venta de bebidas alcohólicas, de carácter permanente, renovable cada año;*
 
-XXV.- Licorerías o vinaterías: Establecimientos comerciales fijos dedicados preponderantemente a la venta de bebidas alcohólicas en envase cerrado o por caja, para llevar;
+*XXV.- Licorerías o vinaterías: Establecimientos comerciales fijos dedicados preponderantemente a la venta de bebidas alcohólicas en envase cerrado o por caja, para llevar;*
 
-XXVI.- Modalidad: Es la forma en que se venden o suministran las bebidas alcohólicas; las que pueden ser para consumo inmediato o en envase cerrado para llevar;
+*XXVI.- Modalidad: Es la forma en que se venden o suministran las bebidas alcohólicas; las que pueden ser para consumo inmediato o en envase cerrado para llevar;*
 
-XXVII.- Minisúper o tienda de conveniencia: Establecimientos comerciales que venden alimentos varios, latería y enseres menores, en los que el sistema de venta al público es de autoservicio, y de manera accesoria cuenten con la venta de bebidas alcohólicas en envase cerrado, para llevar;
+*XXVII.- Minisúper o tienda de conveniencia: Establecimientos comerciales que venden alimentos varios, latería y enseres menores, en los que el sistema de venta al público es de autoservicio, y de manera accesoria cuenten con la venta de bebidas alcohólicas en envase cerrado, para llevar;*
 
-XXVIII.- Órgano consultivo: El órgano colegiado de carácter estatal establecido conforme a las directrices de esta Ley;
+*XXVIII.- Órgano consultivo: El órgano colegiado de carácter estatal establecido conforme a las directrices de esta Ley;*
 
-XXIX.- Otros: Instalaciones de servicio al público en los que se sirvan bebidas alcohólicas para su consumo inmediato, tales como salones de fiesta; centros de convenciones que se rentan para eventos sociales; estadios; arenas de box y lucha libre; plazas de toros; lienzos charros; carriles para carreras de caballos; palenques móviles; y lugares donde se desarrollan espectáculos deportivos, artísticos y ferias estatales, regionales o municipales.
+*XXIX.- Otros: Instalaciones de servicio al público en los que se sirvan bebidas alcohólicas para su consumo inmediato, tales como salones de fiesta; centros de convenciones que se rentan para eventos sociales; estadios; arenas de box y lucha libre; plazas de toros; lienzos charros; carriles para carreras de caballos; palenques móviles; y lugares donde se desarrollan espectáculos deportivos, artísticos y ferias estatales, regionales o municipales.*
 
-XXX.- Permiso: El acto jurídico administrativo proveniente de la autoridad competente, por el que por escrito se faculta a una persona de derecho-individual o física o de derecho-colectivo o moral, a realizar actos de comercio con el propósito de especulación comercial para la venta, almacenaje para su distribución o venta para su consumo directo de bebidas con graduación alcohólica; de carácter temporal, específico, no renovable;
+*XXX.- Permiso: El acto jurídico administrativo proveniente de la autoridad competente, por el que por escrito se faculta a una persona de derecho-individual o física o de derecho-colectivo o moral, a realizar actos de comercio con el propósito de especulación comercial para la venta, almacenaje para su distribución o venta para su consumo directo de bebidas con graduación alcohólica; de carácter temporal, específico, no renovable;*
 
-XXXI.- Permisionario: Las personas jurídico-individuales o físicas y jurídico-colectivas o morales que ostenten la titularidad de una licencia o permiso para la venta, almacenaje para su distribución o venta para su consumo directo de bebidas con graduación alcohólica;
+*XXXI.- Permisionario: Las personas jurídico-individuales o físicas y jurídico-colectivas o morales que ostenten la titularidad de una licencia o permiso para la venta, almacenaje para su distribución o venta para su consumo directo de bebidas con graduación alcohólica;*
 
-XXXII.- Prevención: Conjunto de acciones y medidas dirigidas a evitar o reducir el abuso en el consumo de bebidas alcohólicas y destinadas a generar conciencia en los daños colaterales que su consumo implica en las relaciones sociales;
+*XXXII.- Prevención: Conjunto de acciones y medidas dirigidas a evitar o reducir el abuso en el consumo de bebidas alcohólicas y destinadas a generar conciencia en los daños colaterales que su consumo implica en las relaciones sociales;*
 
-XXXIII.- Programas: Instrumentos legales mediante los que el Ejecutivo del Estado y los Municipios, proveen en su esfera administrativa, la exacta observancia de esta y otras leyes, en los que se establece el conjunto de acciones a implementarse en el ámbito de sus respectivas competencias y, en su caso, con la colaboración y participación de las autoridades federales, con el objeto de controlar, combatir, tratar y prevenir el consumo y venta de bebidas alcohólicas;
+*XXXIII.- Programas: Instrumentos legales mediante los que el Ejecutivo del Estado y los Municipios, proveen en su esfera administrativa, la exacta observancia de esta y otras leyes, en los que se establece el conjunto de acciones a implementarse en el ámbito de sus respectivas competencias y, en su caso, con la colaboración y participación de las autoridades federales, con el objeto de controlar, combatir, tratar y prevenir el consumo y venta de bebidas alcohólicas;*
 
-XXXIV.- Prueba de Alcoholimetría: Toma de una muestra del aire espirado en dos etapas, resultante del proceso respiratorio de un individuo, en busca de la presencia y concentración de alcohol en el organismo, lo anterior con un equipo técnico de medición en aire espirado denominado alcoholímetro, pudiendo arrojarse un resultado cualitativo o cuantitativo, dependiendo el tipo de prueba practicado, siendo la primera etapa de la prueba la que determina la presencia o no de alcohol en el organismo y la segunda la concentración de alcohol en el sujeto al que se aplica;
+*XXXIV.- Prueba de Alcoholimetría: Toma de una muestra del aire espirado en dos etapas, resultante del proceso respiratorio de un individuo, en busca de la presencia y concentración de alcohol en el organismo, lo anterior con un equipo técnico de medición en aire espirado denominado alcoholímetro, pudiendo arrojarse un resultado cualitativo o cuantitativo, dependiendo el tipo de prueba practicado, siendo la primera etapa de la prueba la que determina la presencia o no de alcohol en el organismo y la segunda la concentración de alcohol en el sujeto al que se aplica;*
 
-XXXV. Pulquerías: Establecimientos comerciales fijos en los que se expende pulque al público para su consumo inmediato;
+*XXXV. Pulquerías: Establecimientos comerciales fijos en los que se expende pulque al público para su consumo inmediato;*
 
-XXXVI. Registro Público: El registro público de licencias y permisos a que se refiere esta Ley, el cual deberá ser público y accesible para cualquier persona que desee consultarlo;
+*XXXVI. Registro Público: El registro público de licencias y permisos a que se refiere esta Ley, el cual deberá ser público y accesible para cualquier persona que desee consultarlo;*
 
-XXXVII.- Reglamento: El orden normativo que cada ayuntamiento expida con objeto de complementar los preceptos de esta Ley, en sus respectivos ámbitos de aplicación territorial;
+*XXXVII.- Reglamento: El orden normativo que cada ayuntamiento expida con objeto de complementar los preceptos de esta Ley, en sus respectivos ámbitos de aplicación territorial;*
 
-XXXVIII.- Reincidencia: Cuando el infractor cometa la misma violación a las disposiciones de esta Ley dos o más veces dentro del período de dos años, contados a partir de la fecha en que se le hubiera notificado la sanción;
+*XXXVIII.- Reincidencia: Cuando el infractor cometa la misma violación a las disposiciones de esta Ley dos o más veces dentro del período de dos años, contados a partir de la fecha en que se le hubiera notificado la sanción;*
 
-XXXIX.- Salud pública: El conjunto de acciones interinstitucionales, que tienen por objeto promover, proteger, fomentar y restablecer la salud de las personas, elevar el nivel de bienestar, prolongar la vida humana, y en general establecer las condiciones necesarias para establecer relaciones sociales adecuadas y ajenas a los efectos nocivos del consumo de alcohol;
+*XXXIX.- Salud pública: El conjunto de acciones interinstitucionales, que tienen por objeto promover, proteger, fomentar y restablecer la salud de las personas, elevar el nivel de bienestar, prolongar la vida humana, y en general establecer las condiciones necesarias para establecer relaciones sociales adecuadas y ajenas a los efectos nocivos del consumo de alcohol;*
 
-XL.- Secretaría: Secretaría de Salud del Poder Ejecutivo del Estado de Morelos;
+*XL.- Secretaría: Secretaría de Salud del Poder Ejecutivo del Estado de Morelos;*
 
-XLI.- Servicios adyacentes: Las actividades de diversión, entretenimiento, espectáculos o servicios complementarios que se presenten o realicen en los establecimientos o giros autorizados para llevar a cabo las actividades reguladas por esta Ley, en las modalidades que se consignen en cada uno de los Reglamentos Municipales y que podrán explotar temporal o permanentemente los permisionarios;
+*XLI.- Servicios adyacentes: Las actividades de diversión, entretenimiento, espectáculos o servicios complementarios que se presenten o realicen en los establecimientos o giros autorizados para llevar a cabo las actividades reguladas por esta Ley, en las modalidades que se consignen en cada uno de los Reglamentos Municipales y que podrán explotar temporal o permanentemente los permisionarios;*
 
-XLII.- Tratamiento: Conjunto de acciones que tienen por objeto la reducción o la abstinencia en el consumo de las bebidas alcohólicas;
+*XLII.- Tratamiento: Conjunto de acciones que tienen por objeto la reducción o la abstinencia en el consumo de las bebidas alcohólicas;*
 
-XLIII.- Venta: La comercialización de bebidas alcohólicas en envase cerrado, que ofertan y promueven los establecimientos o giros autorizados con un propósito de especulación comercial, con sujeción a las medidas y restricciones establecidas en esta Ley y los Reglamentos de cada una de las municipalidades del estado de Morelos;
+*XLIII.- Venta: La comercialización de bebidas alcohólicas en envase cerrado, que ofertan y promueven los establecimientos o giros autorizados con un propósito de especulación comercial, con sujeción a las medidas y restricciones establecidas en esta Ley y los Reglamentos de cada una de las municipalidades del estado de Morelos;*
 
-XLIV.- Venta para el consumo directo: La comercialización de bebidas alcohólicas en envase abierto para consumo directo en los establecimientos o giros autorizados para tal efecto, con sujeción a las medidas y restricciones de esta Ley y cada Reglamento Municipal;
+*XLIV.- Venta para el consumo directo: La comercialización de bebidas alcohólicas en envase abierto para consumo directo en los establecimientos o giros autorizados para tal efecto, con sujeción a las medidas y restricciones de esta Ley y cada Reglamento Municipal;*
 
-XLV. Zona de servicio: El área o local consignado a la clientela para la compra de bebidas alcohólicas, ya sea sólo para su venta o para el consumo acompañado de los servicios adyacentes de cada establecimiento; y
+*XLV. Zona de servicio: El área o local consignado a la clientela para la compra de bebidas alcohólicas, ya sea sólo para su venta o para el consumo acompañado de los servicios adyacentes de cada establecimiento; y*
 
-XLVI.- Zona turística: El territorio en el que el turismo es la actividad económica preferente donde se ofertan diversos productos turísticos, aunque predomine un tipo de producto concreto; integra diferentes destinos turísticos y se manifiesta como un conglomerado de agrupaciones de empresas o entidades turísticas de carácter empresarial, territorial o institucional.
+*XLVI.- Zona turística: El territorio en el que el turismo es la actividad económica preferente donde se ofertan diversos productos turísticos, aunque predomine un tipo de producto concreto; integra diferentes destinos turísticos y se manifiesta como un conglomerado de agrupaciones de empresas o entidades turísticas de carácter empresarial, territorial o institucional.*
 
 *REFORMA VIGENTE.- Reformadas las fracciones XVII, XVIII, XXXVIII, XL, XLI y XLV, y se adicionan las fracciones XXXIII y XXXIV, recorriéndose en su orden consecutivo las subsecuentes hasta llegar a la fracción XLVI, por artículo primero del Decreto No. 2153, publicado en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia: 2015/04/23. Antes decía: XVII.- Establecimientos de giro rojo con espectáculo: Aquellos que además de venta de alcohol, específicos o no, ofrezcan además espectáculos en vivo de exhibición erótico sexual;*
 
-XVIII.- Estado de ebriedad: Condición física y mental ocasionada por la ingesta de alcohol etílico que se presenta en una persona cuando su organismo contiene un nivel superior de .5 o más gramos de alcohol por litro de sangre y de .3 o más gramos de alcohol por litro de sangre tratándose de conductores de servicio público de transporte; o en ambos casos, su equivalente en algún otro sistema de medición;
+*XVIII.- Estado de ebriedad: Condición física y mental ocasionada por la ingesta de alcohol etílico que se presenta en una persona cuando su organismo contiene un nivel superior de .5 o más gramos de alcohol por litro de sangre y de .3 o más gramos de alcohol por litro de sangre tratándose de conductores de servicio público de transporte; o en ambos casos, su equivalente en algún otro sistema de medición;*
 
-XXXVIII.- Reincidencia: Cuando el infractor cometa la misma violación a las disposiciones de esta Ley dos o más veces dentro del período de dos años, contados a partir de la fecha en que se le hubiera notificado.
+*XXXVIII.- Reincidencia: Cuando el infractor cometa la misma violación a las disposiciones de esta Ley dos o más veces dentro del período de dos años, contados a partir de la fecha en que se le hubiera notificado.*
 
-XL.- Secretaría: Secretaría de Salud del poder ejecutivo del Estado de Morelos;
+*XL.- Secretaría: Secretaría de Salud del poder ejecutivo del Estado de Morelos;*
 
-XLI.- Servicios adyacentes: Las actividades de diversión, entretenimiento, espectáculos o servicios complementarios que se presenten o realicen en los establecimientos o giros autorizados para llevar a cabo las actividades regulada por esta Ley, en las modalidades que se consignen en cada uno de los reglamentos municipales y que podrán explotar temporal o permanentemente los permisionarios;
+*XLI.- Servicios adyacentes: Las actividades de diversión, entretenimiento, espectáculos o servicios complementarios que se presenten o realicen en los establecimientos o giros autorizados para llevar a cabo las actividades regulada por esta Ley, en las modalidades que se consignen en cada uno de los reglamentos municipales y que podrán explotar temporal o permanentemente los permisionarios;*
 
-XLV. Zona de servicio: El área o local consignado a la clientela para la compra de bebidas alcohólicas, ya sea sólo para su venta o para el consumo acompañado de los servicios adyacentes de cada establecimiento;
+*XLV. Zona de servicio: El área o local consignado a la clientela para la compra de bebidas alcohólicas, ya sea sólo para su venta o para el consumo acompañado de los servicios adyacentes de cada establecimiento;*
 
 ###### Artículo 6.
 
@@ -343,7 +344,7 @@ III. Los Ayuntamientos del Estado.
 
 *REFORMA VIGENTE.- Reformado el primer párrafo y la fracción I, por artículo primero del Decreto No. 2153, publicado en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia: 2015/04/23. Antes decía: La aplicación de la presente Ley en el ámbito de su competencia está a cargo de las autoridades siguientes:*
 
-I. El titular del Poder Ejecutivo;
+*I. El titular del Poder Ejecutivo;*
 
 *REFORMA VIGENTE.- Se adiciona una fracción para ser la II, recorriéndose en su orden la que era fracción II para ser III, por artículo único del Decreto No. 2151, publicado en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia: 2015/04/23.*
 
@@ -371,21 +372,21 @@ VIII.- Las demás que señalen otras disposiciones de carácter general.
 
 *REFORMA VIGENTE.- Se adiciona la fracción VIII y se reforman las fracciones II, III, IV, V, VI y VII, por el artículo único (sic) del Decreto No. 2293, publicado en el Periódico Oficial “Tierra y Libertad” No. 5573, de fecha 2018/01/31. Vigencia 2018/02/01. Antes decía: II.- Instruir y promover, en coordinación con las autoridades competentes, la implementación en el Sistema Educativo de programas orientados a educar sobre los efectos del alcohol en la salud y en las relaciones sociales;*
 
-III.- Promover la participación de las instituciones en la planeación, programación y ejecución de acciones de naturaleza preventiva y correctiva del abuso del alcohol,
+*III.- Promover la participación de las instituciones en la planeación, programación y ejecución de acciones de naturaleza preventiva y correctiva del abuso del alcohol,*
 
-IV.- Promover la formalización de acuerdos con asociaciones empresariales o empresas fabricantes y distribuidoras de bebidas alcohólicas, así como anunciantes, agencias, medios de publicidad, medios de comunicación y asociaciones de consumidores y usuarios, con el fin de lograr el cumplimiento de esta Ley,
+*IV.- Promover la formalización de acuerdos con asociaciones empresariales o empresas fabricantes y distribuidoras de bebidas alcohólicas, así como anunciantes, agencias, medios de publicidad, medios de comunicación y asociaciones de consumidores y usuarios, con el fin de lograr el cumplimiento de esta Ley,*
 
-V.- Fortalecer las estrategias de apoyo y ayuda dirigidas a familias donde alguno de sus miembros presente problemas de consumo abusivo de bebidas alcohólicas;
+*V.- Fortalecer las estrategias de apoyo y ayuda dirigidas a familias donde alguno de sus miembros presente problemas de consumo abusivo de bebidas alcohólicas;*
 
-VI.- Apoyar a centros de prevención y organizaciones no gubernamentales que promuevan ante la sociedad campañas continuas para reducir el consumo de alcohol, o brinden tratamiento a las personas que así lo requieran;
+*VI.- Apoyar a centros de prevención y organizaciones no gubernamentales que promuevan ante la sociedad campañas continuas para reducir el consumo de alcohol, o brinden tratamiento a las personas que así lo requieran;*
 
-VII.- Las demás que señalen otras disposiciones de carácter general.
+*VII.- Las demás que señalen otras disposiciones de carácter general.*
 
 *REFORMA VIGENTE.- Reformado el primer párrafo y las fracciones I y II (sin vigencia), por artículo primero del Decreto No. 2153, publicado en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia: 2015/04/23. Antes decía: A las autoridades estatales y municipales en el ámbito de su competencia les corresponde:*
 
-I.- Desarrollar estrategias y programas preventivos en materia de combate al abuso en el consumo del alcohol en todo el estado, implementando el programa de alcolimetría de acuerdo a las necesidades del municipio;
+*I.- Desarrollar estrategias y programas preventivos en materia de combate al abuso en el consumo del alcohol en todo el estado, implementando el programa de alcolimetría de acuerdo a las necesidades del municipio;*
 
-II.- Instruir y promover la implementación en el sistema educativo de programas orientados a educar sobre los efectos del alcohol en la salud y en las relaciones sociales;
+*II.- Instruir y promover la implementación en el sistema educativo de programas orientados a educar sobre los efectos del alcohol en la salud y en las relaciones sociales;*
 
 ###### Artículo 11.
 
@@ -405,9 +406,9 @@ IV.- Implementar las medidas necesarias, para llevar a cabo los programas en mat
 
 *REFORMA VIGENTE.- Reformado el primer párrafo, las fracciones II y III, y se adiciona la fracción IV, por artículo primero del Decreto No. 2153, publicado en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia: 2015/04/23. Antes decía: Corresponde al Ejecutivo del Estado a través de sus dependencias.*
 
-II.- Realizar visitas de inspección a través de la Secretaría de Salud para verificar el cumplimiento de la presente Ley.
+*II.- Realizar visitas de inspección a través de la Secretaría de Salud para verificar el cumplimiento de la presente Ley.*
 
-III.- Recibir y atender las denuncias ciudadanas a través de la Secretaría de Salud, la cual podrá aplicar las sanciones previstas en el artículo 94 de esta Ley.
+*III.- Recibir y atender las denuncias ciudadanas a través de la Secretaría de Salud, la cual podrá aplicar las sanciones previstas en el artículo 94 de esta Ley.*
 
 ###### Artículo 12.
 
@@ -625,7 +626,7 @@ Quedarán exentos de esta obligación, los establecimientos domiciliados en el E
 
 *REFORMA VIGENTE.- Reformado por artículo Quinto del Decreto No. 1310, publicado en el Periódico Oficial “Tierra y Libertad” No. 5172 de fecha 2014/03/26. Vigencia 2014/03/27. Antes decía: Los permisionarios que en sus establecimientos cuenten con personal de seguridad interna que labore en sus instalaciones, deberán verificar que el mismo obtenga el certificado de confianza que al efecto expida la Secretaría de Seguridad Pública del Estado, debiendo portar la credencial que acredite que cuentan con dicho certificado.*
 
-Quedarán exentos de esta obligación, los establecimientos domiciliados en el Estado de Morelos, cuya seguridad interna se encuentre a cargo de alguna de las empresas de seguridad privada, que se encuentre registrada en la Secretaría de Seguridad Pública del Estado de Morelos.
+*Quedarán exentos de esta obligación, los establecimientos domiciliados en el Estado de Morelos, cuya seguridad interna se encuentre a cargo de alguna de las empresas de seguridad privada, que se encuentre registrada en la Secretaría de Seguridad Pública del Estado de Morelos.*
 
 #### CAPÍTULO VII · DE LA REVALIDACIÓN Y REVOCACIÓN
 
@@ -671,9 +672,9 @@ III.- La licencia original vigente.
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 2151, publicado en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia: 2015/04/23. Antes decía: Cuando se realice la enajenación de algún giro de los regulados por esta Ley, sin que implique cambio de domicilio, el adquiriente deberá solicitar ante el ayuntamiento, dentro de los 30 días hábiles siguientes a la fecha en que se haya efectuado dicha enajenación, la expedición de la licencia a su nombre, acompañando a la solicitud respectiva lo siguiente:*
 
-I.- El documento en el que conste el acto traslativo de dominio, así como las constancias que deban renovarse o actualizarse, de los requisitos a que se refieren los artículo 13 y 14 de la presente ley, según sea el caso;
+*I.- El documento en el que conste el acto traslativo de dominio, así como las constancias que deban renovarse o actualizarse, de los requisitos a que se refieren los artículo 13 y 14 de la presente ley, según sea el caso;*
 
-II.- La licencia original vigente; y
+*II.- La licencia original vigente; y*
 
 ###### Artículo 43.
 
@@ -701,7 +702,7 @@ VII.- Por las demás causas expresamente establecidas en los ordenamientos estat
 
 *REFORMA VIGENTE.- Reformadas las fracciones V y VI y se adiciona la fracción VII por artículo único (sic) del Decreto No. 2293, publicado en el Periódico Oficial “Tierra y Libertad” No. 5573, de fecha 2018/01/31. Vigencia 2018/02/01. Antes decía: V.- Por no ajustarse a las condiciones, restricciones o modalidades autorizadas, y*
 
-VI.- Por las demás causas expresamente establecidas en los ordenamientos estatales o municipales
+*VI.- Por las demás causas expresamente establecidas en los ordenamientos estatales o municipales*
 
 #### CAPÍTULO VIII · FUNCIONAMIENTO DE LOS ESTABLECIMIENTOS Y GIROS
 
@@ -1011,13 +1012,13 @@ VI.- En general, todas aquellas que se consideren relevantes para combatir el co
 
 *REFORMA VIGENTE.- Reformado el primer párrafo y las fracciones I, II, IV y VI, y se adiciona la fracción V, recorriéndose en su orden consecutivo la subsecuente para ser fracción VI, por artículo primero del Decreto No. 2153, publicado en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia: 2015/04/23. Antes decía: Tal y como lo establece la Ley General de Salud, el derecho a la protección de la salud, tiene como una de sus finalidades que la autoridad estatal se coordine con la autoridad federal y municipal, en el establecimiento y ejecución de programas, contra el alcoholismo y el abuso de bebidas alcohólicas, dicho programa deberá prever medidas administrativas y mecanismos de difusión adecuados para:*
 
-I.- Concientizar a la población de los riesgos que produce el consumo excesivo de alcohol;
+*I.- Concientizar a la población de los riesgos que produce el consumo excesivo de alcohol;*
 
-II.- Prevenir accidentes viales;
+*II.- Prevenir accidentes viales;*
 
-IV.- Explicar las consecuencias sociales, materiales, y físicas que produce el consumo de alcohol, y
+*IV.- Explicar las consecuencias sociales, materiales, y físicas que produce el consumo de alcohol, y*
 
-VI.- En general todas aquellas que se consideren relevantes para combatir el consumo de alcohol.
+*VI.- En general todas aquellas que se consideren relevantes para combatir el consumo de alcohol.*
 
 ###### Artículo 82.
 
@@ -1037,7 +1038,7 @@ Las autoridades Estatales y Municipales promoverán y ejecutarán en el ámbito 
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 2153, publicado en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia: 2015/04/23. Antes decía: El Poder Ejecutivo a través de la Secretaría de Educación, implementará programas y acciones tendientes a inhibir en los alumnos del nivel básico, medio, medio superior y superior, el consumo de bebidas alcohólicas, mediante el conocimiento de los efectos que el abuso del alcohol genera, promoverá la creación de brigadas juveniles que difundan los efectos nocivos del alcohol, y que promuevan el no consumo del mismo.*
 
-Asimismo, se promoverá la aplicación de medidas disciplinarias en los casos de infracciones cometidas por personas que conduzcan vehículos automotrices en estado de ebriedad, que consistan en el cumplimiento de un servicio comunitario, y en su caso, recibir el tratamiento correspondiente.
+*Asimismo, se promoverá la aplicación de medidas disciplinarias en los casos de infracciones cometidas por personas que conduzcan vehículos automotrices en estado de ebriedad, que consistan en el cumplimiento de un servicio comunitario, y en su caso, recibir el tratamiento correspondiente.*
 
 ###### Artículo 84.
 
@@ -1155,11 +1156,11 @@ XIV.- Cuando se verifiquen en el exterior del establecimiento o giro concursos, 
 
 *REFORMA VIGENTE.- Reformado el párrafo primero y se derogan las fracciones IV, XI y XIII, recorriéndose en su orden las subsecuentes, por artículo único del Decreto No. 1363, publicado en el Periódico Oficial “Tierra y Libertad” No. 5475 de fecha 2017/02/15. Vigencia 2017/02/16. Antes decía: La instancia municipal competente aplicará la multa o sanción a que se refiere la fracción I del artículo 110 de esta Ley, en cualquiera de los casos siguientes:*
 
-IV.- Por no adoptar o mantener el local del establecimiento o giro bajo las medidas de seguridad, de higiene o protección civil que le correspondan por disposición reglamentaria;
+*IV.- Por no adoptar o mantener el local del establecimiento o giro bajo las medidas de seguridad, de higiene o protección civil que le correspondan por disposición reglamentaria;*
 
-XI.- Por operar con bebidas alcohólicas que no conserven la identidad y contenido de las mismas;
+*XI.- Por operar con bebidas alcohólicas que no conserven la identidad y contenido de las mismas;*
 
-XIII.- Por operar sin autorización en los casos de clausura, cambio de domicilio o cesión o transferencia de derechos;
+*XIII.- Por operar sin autorización en los casos de clausura, cambio de domicilio o cesión o transferencia de derechos;*
 
 ###### Artículo 96.
 

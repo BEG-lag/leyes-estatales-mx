@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1966-05-17'
 ---
 
 # Ley que Crea un Impuesto Especial sobre Transmisión de la Propiedad de Ganado Bovino

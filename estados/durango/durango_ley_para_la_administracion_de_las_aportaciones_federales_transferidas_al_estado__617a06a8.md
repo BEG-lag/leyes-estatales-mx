@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-03-06'
 ---
 
 # Ley para la Administración de las Aportaciones Federales Transferidas al Estado de Durango y sus Municipios
@@ -620,19 +621,15 @@ El Gobernador Constitucional del Estado Licenciado Ángel Sergio Guerrero Mier. 
 
 DECRETO 76, 61 LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL NO. 18, DE FECHA 04/03/1999.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 13, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 50 DE FECHA 20/12/2007
 
 SE REFORMA EL ARTÍCULO 85.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
 
 SEGUNDO.- Se derogan las disposiciones que se opongan a la presente.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 477, LXVI LEGISLATURA, PERIÓDICO OFICIAL No. 19 DE FECHA 6 DE MARZO DE 2016.
 

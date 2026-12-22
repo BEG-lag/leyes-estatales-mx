@@ -4,15 +4,13 @@ slug: hidalgo_ley_organica_del_poder_judicial_del_estado_de_hidalgo
 kind: ley
 jurisdiction: Hidalgo
 last_reform: '2016-12-31'
-articles: 227
+articles: 228
 source: https://www.congreso-hidalgo.gob.mx/biblioteca_legislativa/leyes_cintillo/108Ley Organica del Poder Judicial del Estado de Hidalgo.doc
 publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2016-12-31'
 ---
 
 # Ley Orgánica del Poder Judicial del Estado de Hidalgo
@@ -2335,7 +2333,9 @@ II.- El Archivo Judicial de Gestión.
 
 La Dirección de Modernización y Sistemas es un órgano adscrito a la Coordinación General de Planeación y Programas, y tiene como objetivo proporcionar el soporte técnico necesario en materia de informática en todo lo referente a las actividades u operaciones correspondientes a la impartición y administración de justicia, susceptibles de ser sistematizadas y automatizadas mediante equipos electrónicos.
 
-ARTÌCULO 157.- El Archivo del Poder Judicial en su vertiente de Archivo de Concentración se integra con todos los expedientes del Tribunal Superior de Justicia y Juzgados del Fuero Común.
+###### ARTÍCULO 157.
+
+El Archivo del Poder Judicial en su vertiente de Archivo de Concentración se integra con todos los expedientes del Tribunal Superior de Justicia y Juzgados del Fuero Común.
 
 ### TITULO SEPTIMO · DE LA JUSTICIA ALTERNATIVA
 

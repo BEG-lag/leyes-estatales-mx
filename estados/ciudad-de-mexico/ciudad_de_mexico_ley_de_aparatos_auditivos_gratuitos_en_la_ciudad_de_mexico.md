@@ -8,11 +8,15 @@ articles: 14
 source: https://www.congresocdmx.gob.mx/archivo-212992562150ea6665bffa6794757a140251a75f.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
+congress_last_reform: '2017-03-17'
+audit_note: 'La Consejería Jurídica de la Ciudad de México la da por abrogada en la Gaceta Oficial del 09-08-2021. No se leyó la cláusula: confirma si rige. El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.'
 ---
 
 # Ley de Aparatos Auditivos Gratuitos en la Ciudad de México
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 ###### Artículo 1.
 
@@ -58,7 +62,7 @@ I. La persona titular de la Jefatura de Gobierno incluirá en el proyecto de pre
 
 II. La Asamblea Legislativa deberá aprobar en forma anual, en el decreto de presupuesto de egresos de la Ciudad de México, los recursos para hacer efectivo el derecho a recibir aparatos auditivos gratuitos para las personas que los necesiten en la Ciudad de México y vigilará, a través de la Auditoria Superior de la Ciudad de México, el ejercicio de los recursos de este presupuesto.
 
-T Í T U L O S E G U N D O F A C U L T A D E S Y A T R I B U C I O N E S
+### TÍTULO SEGUNDO · FACULTADES Y ATRIBUCIONES
 
 ###### Artículo 6.
 
@@ -120,7 +124,7 @@ III. Las demás que le atribuyan expresamente las Leyes y ordenamientos jurídic
 
 La información contenida en el padrón único será pública con las reservas y los criterios de confidencialidad que prevé la Ley de Transparencia, Acceso a la Información Pública y Rendición de Cuentas de la Ciudad de México, así como la Ley de Protección de Datos Personales de la Ciudad de México.
 
-T Í T U L O T E R C E R O D E L O S R E Q U I S I T O S P A R A L A E N T R E G A G R A T U I T A D E L O S A P A R A T O S A U D I T I V O S
+### TÍTULO TERCERO · DE LOS REQUISITOS PARA LA ENTREGA GRATUITA DE LOS APARATOS AUDITIVOS
 
 ###### Artículo 11.
 
@@ -144,13 +148,13 @@ La información contenida en el padrón único no podrá ser destinada a otro fi
 
 Quien haga uso indebido de los recursos asignados a garantizar el derecho de recibir aparatos auditivos gratuitos, será sancionado de acuerdo con las disposiciones legales aplicables.
 
-T Í T U L O C U A R T O D E L A S S A N C I O N E S A P L I C A B L E S A L O S S E R V I D O R E S P Ú B L I C O S R E S P O N S A B L E S D E A P L I C A R L A P R E S E N T E L E Y
+### TÍTULO CUARTO · DE LAS SANCIONES APLICABLES A LOS SERVIDORES PÚBLICOS RESPONSABLES DE APLICAR LA PRESENTE LEY
 
 ###### Artículo 14.
 
 Los servidores públicos de la Ciudad de México serán responsables por todo acto u omisión que viole, infrinja, incumpla o contraríe las disposiciones de esta Ley y la Ley Federal de Responsabilidades de los Servidores Públicos.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO.- El presente Decreto entrará en vigor el día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 

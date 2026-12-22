@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-05-22'
 ---
 
 # Ley de la Defensoria Publica del Estado de San Luis Potosi
@@ -1032,6 +1033,6 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 P. O DEL 22 DE MAYO DE 2025
 
-PRIMERO. El presente Decreto será́ vigente al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
+PRIMERO. El presente Decreto será vigente al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
 
 SEGUNDO. Se derogan las disposiciones que se opongan al presente Decreto.

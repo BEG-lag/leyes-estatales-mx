@@ -8,7 +8,7 @@ articles: 18
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20QUE%20CREA%20EL%20FEST%20CULT%20REVUELTAS.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2018-07-19'
 ---
@@ -207,8 +207,6 @@ DIP. SONIA CATALINA MERCADO GALLEGOS, PRESIDENTA.- DIP. JUAN MORENO ESPINOZA, SE
 
 DECRETO 277, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 46 BIS, DE FECHA 7 DE JUNIO DE 2009.
 
-\-----------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 362, LXV LEGISLATURA, PERIÓDICO OFICIAL No. 46 BIS, DE FECHA 6 DE DICIEMBRE DE 2012.
 
 ARTÍCULO ÚNICO: Se reforma al párrafo segundo del artículo 6 de la Ley que crea el Festival Cultural Revueltas.
@@ -227,8 +225,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. JUDITH IRENE MURGUÍA CORRAL.- PRESIDENTA, DIP. GINA GERARDINA CAMPUZANO GONZÁLEZ.- SECRETARIA, DIP. JOSÉ FRANCISCO ACOSTA LLANES.-SECRETARIO. RÚBRICAS.
 
-\------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 201, LXVI LEGISLATURA, PERIÓDICO OFICIAL 92 DE FECHA 16 DE NOVIEMBRE DE 2014.
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 1º y 12º, de la LEY QUE CREA EL FESTIVAL CULTURAL REVUELTAS, para quedar como sigue:
@@ -245,13 +241,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. JOSÉ ÁNGEL BELTRÁN FÉLIX, PRESIDENTE; DIP. BEATRIZ BARRAGÁN GONZÁLEZ, SECRETARIA; DIP. MARÍA LUISA GONZÁLEZ ACHEM, SECRETARIA. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 413, LXVII LEGISLATURA, PERIODICO OFICIAL No. 57 DE FECHA 19 DE JULIO DE 2018.
 
 ARTÍCULO ÚNICO.- Se reforma el ARTÍCULO 2° y se adiciona al mismo un segundo párrafo; se adicionan un segundo párrafo al ARTÍCULO 4°; un ARTÍCULO 4° BIS; las fracciones IV y VII al ARTÍCULO 9°, recorriéndose las fracciones subsecuentes para ocupar el orden correspondiente; y un ARTÍCULO 13° BIS; todos de la Ley que crea el Festival Cultural Revueltas.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 

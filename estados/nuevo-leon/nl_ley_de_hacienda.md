@@ -12,6 +12,9 @@ publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
 audit: coincide
 audit_date: '2026-12-19'
+numbering_gaps:
+  missing: 1
+  duplicated: 0
 ---
 
 # Ley de Hacienda del Estado, Nuevo Leon

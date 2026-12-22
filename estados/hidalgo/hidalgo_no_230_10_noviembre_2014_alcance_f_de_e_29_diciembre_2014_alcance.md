@@ -4,15 +4,19 @@ slug: hidalgo_no_230_10_noviembre_2014_alcance_f_de_e_29_diciembre_2014_alcance
 kind: ley
 jurisdiction: Hidalgo
 last_reform: '2026-07-08'
-articles: 208
+articles: 209
 source: https://www.congreso-hidalgo.gob.mx/biblioteca_legislativa/leyes_cintillo/Ley%20de%20Seguridad%20Publica%20para%20el%20Estado%20de%20Hidalgo.doc
 publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2026-07-08'
+pending_reforms:
+- published: '2026-12-11'
+  gazette: Periódico Oficial del Estado de Hidalgo
+  decree: '768'
+  articles:
+  - '71'
 ---
 
 # Ley de Seguridad Publica para el Estado de Hidalgo
@@ -1801,7 +1805,11 @@ La Secretaría a través de la Subsecretaría de Reinserción Social, supervisar
 
 ###### Artículo 99.
 
-La persona Titular de la Subsecretaría de Reinserción Social, será integrante de la Conferencia Nacional del Sistema Penitenciario, a su vez, será quien en el ámbito de su competencia participe en la elaboración de los acuerdos que en la materia deban suscribirse, además de promover la homologación de los mecanismos, sistemas y procedimientos de seguridad en los Centros Penitenciarios y en los Centros de Internamiento para Adolescentes. Artículo 100. El Sistema a que se refiere el presente título se estructurará considerando las necesidades diferenciadas de mujeres y hombres.
+La persona Titular de la Subsecretaría de Reinserción Social, será integrante de la Conferencia Nacional del Sistema Penitenciario, a su vez, será quien en el ámbito de su competencia participe en la elaboración de los acuerdos que en la materia deban suscribirse, además de promover la homologación de los mecanismos, sistemas y procedimientos de seguridad en los Centros Penitenciarios y en los Centros de Internamiento para Adolescentes.
+
+###### Artículo 100.
+
+El Sistema a que se refiere el presente título se estructurará considerando las necesidades diferenciadas de mujeres y hombres.
 
 ### TÍTULO SÉPTIMO · DEL SISTEMA DE SANCIONES
 

@@ -4,12 +4,15 @@ slug: nayarit_ley_estatal_del_equilibrio_ecologico_y_proteccion_al_ambiente_del_
 kind: ley
 jurisdiction: Nayarit
 last_reform: '2025-09-15'
-articles: 356
+articles: 360
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/equilibrio_ecologico_y_proteccion_al_ambiente_del_estado_de_nayarit_ley_estatal_del.doc
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
+numbering_gaps:
+  missing: 0
+  duplicated: 2
 ---
 
 # Ley Estatal del Equilibrio Ecológico y Protección al Ambiente del Estado de Nayarit
@@ -2698,11 +2701,15 @@ Las actualizaciones del sistema operativo de los equipos, deberán ser autorizad
 
 *ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
-Artículo 145 Ñ.- El personal que labore en la verificación de emisiones deberá estar destinado exclusivamente a esa tarea y será distinto al que labore en otras áreas de los centros; así mismo, deberá contar con una capacitación que lo acredite como técnico verificador.
+###### Artículo 145 Ñ.
+
+El personal que labore en la verificación de emisiones deberá estar destinado exclusivamente a esa tarea y será distinto al que labore en otras áreas de los centros; así mismo, deberá contar con una capacitación que lo acredite como técnico verificador.
 
 *ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
-Artículo 145 O.- En caso de dar de baja a técnicos verificadores, el concesionario informará por escrito a la Secretaría en un plazo máximo de tres días hábiles, asimismo deberá registrar al personal de nuevo ingreso y acreditar su capacitación como técnico verificador. De igual forma, se deberán actualizar los datos en caso de darse de baja algún otro personal.
+###### Artículo 145 O.
+
+En caso de dar de baja a técnicos verificadores, el concesionario informará por escrito a la Secretaría en un plazo máximo de tres días hábiles, asimismo deberá registrar al personal de nuevo ingreso y acreditar su capacitación como técnico verificador. De igual forma, se deberán actualizar los datos en caso de darse de baja algún otro personal.
 
 *REFORMADA SU NUMERACIÓN [ANTES SECCIÓN IV], P.O. 9 DE DICIEMBRE DE 2015*
 
@@ -2870,11 +2877,15 @@ La Secretaría realizará la supervisión de todos los centros de Verificación 
 
 *ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
-Artículo 146 Ñ.- El personal acreditado por la Secretaría deberá identificarse de manera respetuosa al inicio de la visita de inspección exhibiendo una credencial vigente con fotografía, y la orden de inspección que debe dejar en original a la persona del Centro que atienda la diligencia.
+###### Artículo 146 Ñ.
+
+El personal acreditado por la Secretaría deberá identificarse de manera respetuosa al inicio de la visita de inspección exhibiendo una credencial vigente con fotografía, y la orden de inspección que debe dejar en original a la persona del Centro que atienda la diligencia.
 
 *ADICIONADO, P.O. 4 DE JULIO DE 2007*
 
-Artículo 146 O.- Los propietarios, responsables o personal operante que se encuentren en el Centro durante la visita de inspección, tendrán la obligación de permitir el acceso en todo momento de los inspectores a la información y dar facilidades para que realicen adecuadamente su labor.
+###### Artículo 146 O.
+
+Los propietarios, responsables o personal operante que se encuentren en el Centro durante la visita de inspección, tendrán la obligación de permitir el acceso en todo momento de los inspectores a la información y dar facilidades para que realicen adecuadamente su labor.
 
 *ADICIONADO, P.O. 4 DE JULIO DE 2007*
 

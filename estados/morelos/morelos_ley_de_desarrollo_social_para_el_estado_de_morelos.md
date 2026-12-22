@@ -3,9 +3,10 @@ title: Ley de Desarrollo Social para el Estado de Morelos
 slug: morelos_ley_de_desarrollo_social_para_el_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2023-12-20'
 articles: 86
 source: https://marcojuridico.morelos.gob.mx/documentos/2796/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
 audit: publicado
@@ -127,13 +128,13 @@ III. Informar a las instancias correspondientes cuando sea beneficiaria o benefi
 
 *REFORMA VIGENTE.- Se reforma el Artículo 9 inciso B), fracción III, por ARTÍCULO ÚNICO del Decreto 1482, publicado en el Periódico Oficial “Tierra y Libertad” No. 6264, de fecha 2023/12/20. Vigencia 2023/12/21. Antes decía: Artículo 9. Serán derechos y obligaciones de los beneficiarios de los Programas Sociales, los siguientes:*
 
-A). …
+*A). …*
 
-B). …
+*B). …*
 
-I y II.- …
+*I y II.- …*
 
-III. Informar a las instancias correspondientes cuando sea beneficiario de uno o más Programas de Desarrollo Social, ya sean Federales, Estatales o Municipales.
+*III. Informar a las instancias correspondientes cuando sea beneficiario de uno o más Programas de Desarrollo Social, ya sean Federales, Estatales o Municipales.*
 
 ###### Artículo 10.
 
@@ -197,15 +198,15 @@ XXI.- Zonas de atención prioritaria, a las que defina el Titular del Poder Ejec
 
 *REFORMA VIGENTE.- Se reforma el Artículo 11 fracciones III y XI, por ARTÍCULO ÚNICO del Decreto 1482, publicado en el Periódico Oficial “Tierra y Libertad” No. 6264, de fecha 2023/12/20. Vigencia 2023/12/21. Antes decía: Artículo 11. …*
 
-I a II. …
+*I a II. …*
 
-III.- Beneficiarios, a aquellas personas que forman parte de la población atendida por los Programas de Desarrollo Social;
+*III.- Beneficiarios, a aquellas personas que forman parte de la población atendida por los Programas de Desarrollo Social;*
 
-IV. a la X. …
+*IV. a la X. …*
 
-XI.- Grupos o sectores en situación de vulnerabilidad, a los grupos de población que muestran mayor pobreza, marginación y exclusión, de acuerdo a los indicadores de desarrollo humano y social. Incluyen de manera enunciativa, más no limitativa, a la población indígena, mujeres, niños, adolescentes, adultos mayores, familias de los migrantes, personas con discapacidad, desempleados, población residente en una zona que sufre una contingencia ambiental o económica, o bien en una zona de atención prioritaria;
+*XI.- Grupos o sectores en situación de vulnerabilidad, a los grupos de población que muestran mayor pobreza, marginación y exclusión, de acuerdo a los indicadores de desarrollo humano y social. Incluyen de manera enunciativa, más no limitativa, a la población indígena, mujeres, niños, adolescentes, adultos mayores, familias de los migrantes, personas con discapacidad, desempleados, población residente en una zona que sufre una contingencia ambiental o económica, o bien en una zona de atención prioritaria;*
 
-XII. a la XXI. …
+*XII. a la XXI. …*
 
 ### TÍTULO SEGUNDO · ESTRATEGIA Y POLÍTICA PÚBLICA PARA EL DESARROLLO SOCIAL
 
@@ -411,17 +412,17 @@ IX. Las demás que señala la Ley, su reglamento y demás disposiciones aplicabl
 
 *REFORMA VIGENTE.- Se reforma el Artículo 31 inciso B) fracción V, por ARTÍCULO ÚNICO del Decreto 1482, publicado en el Periódico Oficial “Tierra y Libertad” No. 6264, de fecha 2023/12/20. Vigencia 2023/12/21. Antes decía: Artículo 31. …*
 
-A). …
+*A). …*
 
-I. a la XI.- …
+*I. a la XI.- …*
 
-B). ..
+*B). ..*
 
-I. a la IV. …
+*I. a la IV. …*
 
-V. Integrar los padrones de beneficiarios de sus programas de Desarrollo Social;
+*V. Integrar los padrones de beneficiarios de sus programas de Desarrollo Social;*
 
-VI. a la IX. …
+*VI. a la IX. …*
 
 ###### Artículo 32.
 
@@ -511,21 +512,21 @@ Podrán asistir a las reuniones de la Coordinadora Estatal, las y los invitados 
 
 *REFORMA VIGENTE.- Se reforman las fracciones I, III, IV y VI del Artículo 40, por ARTÍCULO ÚNICO del Decreto 1482, publicado en el Periódico Oficial “Tierra y Libertad” No. 6264, de fecha 2023/12/20. Vigencia 2023/12/21. Antes decía: Artículo 40. …*
 
-Los integrantes de la Coordinadora Estatal son:
+*Los integrantes de la Coordinadora Estatal son:*
 
-I. El Gobernador Constitucional del Estado o el representante que designe, quien lo presidirá;
+*I. El Gobernador Constitucional del Estado o el representante que designe, quien lo presidirá;*
 
-II. Los Titulares de las Secretarías de Gobierno, de Desarrollo Social, de Economía y de Hacienda;
+*II. Los Titulares de las Secretarías de Gobierno, de Desarrollo Social, de Economía y de Hacienda;*
 
-III. Tres Presidentes Municipales de la Entidad, designados por el órgano de gobierno del Instituto de Desarrollo y Fortalecimiento Municipal del Estado de Morelos, en función de la regionalización del Estado que se determine;
+*III. Tres Presidentes Municipales de la Entidad, designados por el órgano de gobierno del Instituto de Desarrollo y Fortalecimiento Municipal del Estado de Morelos, en función de la regionalización del Estado que se determine;*
 
-IV. Los diputados presidentes de las Comisiones de Planeación para Desarrollo Social, Metropolitano, Zonas Conurbadas y Asentamientos Humanos; Hacienda, Presupuesto y Cuenta Pública; y Participación Ciudadana y Reforma Política del Congreso del Estado;
+*IV. Los diputados presidentes de las Comisiones de Planeación para Desarrollo Social, Metropolitano, Zonas Conurbadas y Asentamientos Humanos; Hacienda, Presupuesto y Cuenta Pública; y Participación Ciudadana y Reforma Política del Congreso del Estado;*
 
-V. El Titular de la Comisión Estatal de Evaluación del Desarrollo Social; y
+*V. El Titular de la Comisión Estatal de Evaluación del Desarrollo Social; y*
 
-VI. El Secretario Ejecutivo del Consejo Ciudadano para el Desarrollo Social del Estado de Morelos.
+*VI. El Secretario Ejecutivo del Consejo Ciudadano para el Desarrollo Social del Estado de Morelos.*
 
-Podrán asistir a las reuniones de la Coordinadora Estatal, los invitados que de manera temporal o permanente se estimen convenientes en razón de los asuntos a tratar.
+*Podrán asistir a las reuniones de la Coordinadora Estatal, los invitados que de manera temporal o permanente se estimen convenientes en razón de los asuntos a tratar.*
 
 *REFORMA SIN VIGENCIA.- Reformada la fracción IV, por artículo único del Decreto No. 414, publicado en el Periódico Oficial “Tierra y Libertad” No. 6106, de fecha 2022/08/24. Vigencia 2022/08/25. Antes decía: Los Diputados Presidentes de las Comisiones de Desarrollo Social y Hacienda, Presupuesto y Cuenta Pública, y de Participación Ciudadana del Congreso del Estado.*
 
@@ -605,23 +606,23 @@ Serán invitados e invitadas permanentes a los trabajos del Comité Técnico los
 
 *REFORMA VIGENTE.- Se reforman las fracciones I, II, III, párrafos segundo, tercero, cuarto, quinto el Artículo 48, por ARTÍCULO ÚNICO del Decreto 1482, publicado en el Periódico Oficial “Tierra y Libertad” No. 6264, de fecha 2023/12/20. Vigencia 2023/12/21. Antes decía: Artículo 50. …*
 
-I. Siete COMISIÓNados(sic) ciudadanos, involucrados en los temas del Desarrollo Social, de los cuales, al menos tres, deberán contar con estudios, investigaciones o experiencia técnica y académica en el área del Desarrollo Social, preferentemente en materia de evaluación;
+*I. Siete COMISIÓNados(sic) ciudadanos, involucrados en los temas del Desarrollo Social, de los cuales, al menos tres, deberán contar con estudios, investigaciones o experiencia técnica y académica en el área del Desarrollo Social, preferentemente en materia de evaluación;*
 
-II. El Secretario Ejecutivo del Consejo Ciudadano; y
+*II. El Secretario Ejecutivo del Consejo Ciudadano; y*
 
-III. Un COMISIÓNado(sic) representante del Consejo Nacional de Evaluación de la Política de Desarrollo Social;
+*III. Un COMISIÓNado(sic) representante del Consejo Nacional de Evaluación de la Política de Desarrollo Social;*
 
-Los COMISIÓNados(sic) ciudadanos a que se refiere la fracción I, serán seleccionados por la Coordinadora Estatal para el Desarrollo Social, propuestos a través de un proceso de convocatoria pública que realizará el Titular de la Comisión Estatal.
+*Los COMISIÓNados(sic) ciudadanos a que se refiere la fracción I, serán seleccionados por la Coordinadora Estatal para el Desarrollo Social, propuestos a través de un proceso de convocatoria pública que realizará el Titular de la Comisión Estatal.*
 
-La presidencia recaerá en el COMISIÓNado(sic) ciudadano que se designe por mayoría de votos de los integrantes del Comité Técnico.
+*La presidencia recaerá en el COMISIÓNado(sic) ciudadano que se designe por mayoría de votos de los integrantes del Comité Técnico.*
 
-Las decisiones del Comité Técnico se tomarán por la mayoría de votos de los integrantes señalados en el párrafo precedente.
+*Las decisiones del Comité Técnico se tomarán por la mayoría de votos de los integrantes señalados en el párrafo precedente.*
 
-El Comité Técnico contará con un Secretario Técnico, función que queda a cargo de quien sea designado Titular de la Comisión Estatal.
+*El Comité Técnico contará con un Secretario Técnico, función que queda a cargo de quien sea designado Titular de la Comisión Estatal.*
 
-…
+*…*
 
-Serán invitados permanentes a los trabajos del Comité Técnico los Titulares de la Secretarías de Gobierno, Desarrollo Social, Economía y Hacienda.
+*Serán invitados permanentes a los trabajos del Comité Técnico los Titulares de la Secretarías de Gobierno, Desarrollo Social, Economía y Hacienda.*
 
 ###### Artículo 51.
 
@@ -633,7 +634,7 @@ Asimismo, la Comisión Estatal contará con un órgano de vigilancia, en los té
 
 *REFORMA VIGENTE.- Se reforma el primer párrafo del Artículo 51, por ARTÍCULO ÚNICO del Decreto 1482, publicado en el Periódico Oficial “Tierra y Libertad” No. 6264, de fecha 2023/12/20. Vigencia 2023/12/21. Antes decía: Artículo 51. El cargo de COMISIÓNado(sic) ciudadano será honorífico, sin que el cumplimiento de su función cause estipendio ni compensación alguna. Los COMISIÓNados(sic) ciudadanos durarán en su función cuatro años, pudiendo ser reelectos por un período de igual duración.*
 
-…
+*…*
 
 *NOTA ACLARATORIA: Se reforma el primer párrafo mediante Decreto No. 1482, sin que se establezca en el dispositivo UNICO de dicho Decreto, sin que a la fecha exista reforma.*
 
@@ -659,15 +660,15 @@ VII. Las demás que se establecen en esta Ley.
 
 *REFORMA VIGENTE.- Se reforman las fracciones II y IV del Artículo 52, por ARTÍCULO ÚNICO del Decreto 1482, publicado en el Periódico Oficial “Tierra y Libertad” No. 6264, de fecha 2023/12/20. Vigencia 2023/12/21. Antes decía: Artículo 52. …*
 
-I. …
+*I. …*
 
-II. Emitir recomendaciones para los ejecutores de Programas o Acciones de Desarrollo Social, con base en los resultados de las evaluaciones, en el sentido de continuarlos, corregirlos, modificarlos, adicionarlos, reorientarlos, suspenderlos o cancelarlos;
+*II. Emitir recomendaciones para los ejecutores de Programas o Acciones de Desarrollo Social, con base en los resultados de las evaluaciones, en el sentido de continuarlos, corregirlos, modificarlos, adicionarlos, reorientarlos, suspenderlos o cancelarlos;*
 
-III. a la V. …
+*III. a la V. …*
 
-VI. Proponer al Gobernador Constitucional del Estado a la persona que sea Titular de la Comisión Estatal, así como su permanencia o remoción; y
+*VI. Proponer al Gobernador Constitucional del Estado a la persona que sea Titular de la Comisión Estatal, así como su permanencia o remoción; y*
 
-VII. …
+*VII. …*
 
 ###### Artículo 53.
 
@@ -715,7 +716,7 @@ Las Secretarías, Dependencias, Entidades y Órganos del Poder Ejecutivo del Est
 
 *REFORMA VIGENTE.- Se reforma el primer párrafo del Artículo 58, por ARTÍCULO ÚNICO del Decreto 1482, publicado en el Periódico Oficial “Tierra y Libertad” No. 6264, de fecha 2023/12/20. Vigencia 2023/12/21. Antes decía: Artículo 58. La evaluación externa de la Política, los Programas y Acciones de Desarrollo Social, es aquella que realizará de manera exclusiva e independiente la Comisión Estatal. Para su realización, se podrá conformar un directorio de evaluadores externos, en el que podrán participar profesores e investigadores adscritos a Instituciones de Educación Superior y de Investigación Científica, Organizaciones Civiles sin fines de lucro con experiencia en la materia, o profesionales independientes que reúnan los requisitos de experiencia y conocimientos. Además, la Comisión Estatal aprobará un Programa Anual de Evaluaciones que será publicado en el Periódico Oficial.*
 
-…
+*…*
 
 ###### Artículo 59.
 
@@ -889,13 +890,13 @@ V. Cualquier otro dato que determine el Reglamento de esta Ley, el cual deberá 
 
 *REFORMA VIGENTE.- Se reforman las fracciones I, III, IV y V del Artículo 80, por ARTÍCULO ÚNICO del Decreto 1482, publicado en el Periódico Oficial “Tierra y Libertad” No. 6264, de fecha 2023/12/20. Vigencia 2023/12/21. Antes decía: Artículo 80. …*
 
-I. Nombre o denominación y domicilio del denunciante o en su caso del representante legal.
+*I. Nombre o denominación y domicilio del denunciante o en su caso del representante legal.*
 
-II. …
+*II. …*
 
-III. Los datos que permitan identificar a la presunta autoridad, funcionario infractor o responsable;
+*III. Los datos que permitan identificar a la presunta autoridad, funcionario infractor o responsable;*
 
-IV. y V. …
+*IV. y V. …*
 
 #### CAPÍTULO II · De la Contraloría Social
 

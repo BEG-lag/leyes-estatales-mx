@@ -6,10 +6,11 @@ jurisdiction: Estado de México
 last_reform: '2026-04-28'
 articles: 147
 source: https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/doc/leyvig270.doc
-publisher: Legislatura del Estado de México
+publisher: LEGISTEL, Periódico Oficial Gaceta del Gobierno (Consejería Jurídica del Gobierno del Estado de México)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-04-28'
 ---
 
 # Ley de Turismo Sostenible y Desarrollo Artesanal del Estado de México
@@ -216,7 +217,7 @@ Son atribuciones del Titular del Ejecutivo:
 
 I. Aprobar el Programa;
 
-II. Aprobar las Zonas de Interés Turístico Sustentable;
+II. Aprobar las Zonas de Interés Turístico Sustentable;
 
 III. Presidir el Consejo Estatal; y
 

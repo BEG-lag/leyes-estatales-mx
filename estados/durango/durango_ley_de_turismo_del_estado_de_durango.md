@@ -4,11 +4,11 @@ slug: durango_ley_de_turismo_del_estado_de_durango
 kind: ley
 jurisdiction: Durango
 last_reform: '2024-06-16'
-articles: 87
+articles: 90
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20TURISMO.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2024-06-16'
 ---
@@ -309,7 +309,9 @@ La Secretaría en coordinación con los Ayuntamientos, planearan y ejecutaran, p
 
 *ARTICULO ADICIONADO POR DEC. 282 P.O. 98 DE FECHA 7 DE DICIEMBRE DE 2017*
 
-ARTÍCULO 6 TER. En las localidades declaradas pueblos mágicos y en los sitios Patrimonio Mundial, la Secretaría conjuntamente con otras dependencias y entidades de la administración pública estatal y en coordinación con los Ayuntamientos, empresas del ramo, y el Consejo Local, implementarán programas y proyectos especiales para fortalecer el desarrollo turístico del lugar.
+###### ARTÍCULO 6 TER.
+
+En las localidades declaradas pueblos mágicos y en los sitios Patrimonio Mundial, la Secretaría conjuntamente con otras dependencias y entidades de la administración pública estatal y en coordinación con los Ayuntamientos, empresas del ramo, y el Consejo Local, implementarán programas y proyectos especiales para fortalecer el desarrollo turístico del lugar.
 
 *ARTICULO ADICIONADO POR DEC. 282 P.O. 98 DE FECHA 7 DE DICIEMBRE DE 2017*
 
@@ -357,7 +359,9 @@ XVIII. Las demás previstas en éste y otros ordenamientos.
 
 #### CAPÍTULO IV · DE LOS CONSEJOS CONSULTIVOS
 
-ARTÍCULO 8. El Consejo Consultivo Local de Turismo es un órgano de consulta de la Secretaría, que tendrá́ por objeto proponer la formulación de las estrategias y acciones de coordinación de las dependencias y entidades de la Administración Pública Estatal, con el fin de lograr un desarrollo integral de la actividad turística, utilizando entre otros mecanismos los foros de consulta, memorias publicadas e instrumentos de evaluación.
+###### ARTÍCULO 8.
+
+El Consejo Consultivo Local de Turismo es un órgano de consulta de la Secretaría, que tendrá por objeto proponer la formulación de las estrategias y acciones de coordinación de las dependencias y entidades de la Administración Pública Estatal, con el fin de lograr un desarrollo integral de la actividad turística, utilizando entre otros mecanismos los foros de consulta, memorias publicadas e instrumentos de evaluación.
 
 *PÁRRAFO REFORMADO POR DEC. 373, P.O. 43 DEL 28 DE MAYO DE 2023.*
 
@@ -503,7 +507,9 @@ Con el fin de desarrollar el Turismo Cinematográfico, la Secretaría podrá pro
 
 *PÁRRAFO ADICIONADO POR DEC. 373, P.O. 43 DEL 28 DE MAYO DE 2023.*
 
-ARTÍCULO 23 BIS. La Secretaría podrá emplear los inventarios, directorios y registros, así como otros instrumentos que opere en materia de industria cinematográfica, con el fin de promover el Turismo Cinematográfico.
+###### ARTÍCULO 23 BIS.
+
+La Secretaría podrá emplear los inventarios, directorios y registros, así como otros instrumentos que opere en materia de industria cinematográfica, con el fin de promover el Turismo Cinematográfico.
 
 *ARTÍCULO ADICIONADO POR DEC. 373, P.O. 43 DEL 28 DE MAYO DE 2023.*
 
@@ -1085,8 +1091,6 @@ DIP. ISRAEL SOTO PEÑA, PRESIDENTE; DIP. FELIPE MERAZ SILVA, SECRETARIO; DIP. MA
 
 DECRETO No. 538 DE LA LXVI LEGISLATURA, PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE DURANGO No. 18, DE FECHA 3 DE MARZO DE 2016.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 85, LXVII LEGISLATURA, PERIODICO OFICIAL No. 19 DE FECHA 5 DE MARZO DE 2017.
 
 ARTÍCULO ÚNICO: Se reforman los artículos 76 párrafo segundo, 78 párrafos primero y cuarto y 79 de la Ley de Turismo del Estado de Durango, para quedar como sigue:
@@ -1107,8 +1111,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. JORGE ALEJANDRO SALUM DEL PALACIO, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. SILVIA PATRICIA JIMÉNEZ DELGADO, SECRETARIA. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 151, LXVI LEGISLATURA, PERIODICO OFICIAL No. 47 DE FECHA 11 DE JUNIO DE 2017.
 
 ARTÍCULO ÚNICO. Se reforman y adicionan los artículos 14, 15 y 65 todos de la Ley de Turismo del Estado de Durango, para quedar como siguen:
@@ -1122,8 +1124,6 @@ SEGUNDO.- Se derogan todas las disposiciones que se opongan al presente Decreto.
 El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se publique, circule y observe.
 
 DIP. GINA GERARDINA CAMPUZANO GONZÁLEZ, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. MAR GRECIA OLIVA GUERRERO, SECRETARIA. RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 282, LXVII LEGISLATURA, PERIODICO OFICIAL No. 98 DE FECHA 7 DE DICIEMBRE DE 2017.
 
@@ -1141,8 +1141,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE; DIP. ROSA MARÍA TRIANA MARTÍNEZ, SECRETARIA; DIP. ELIA ESTRADA MACÍAS, SECRETARIA. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 283, LXVII LEGISLATURA, PERIODICO OFICIAL No. 98 DE FECHA 7 DE DICIEMBRE DE 2017.
 
 ARTÍCULO ÚNICO. Se reforma el artículo 8 párrafo segundo de la LEY DE TURISMO DEL ESTADO DE DURANGO, quedando en los siguientes términos:
@@ -1158,8 +1156,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (14) catorce días del mes de noviembre de (2017) dos mil diecisiete.
 
 DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE; DIP. ROSA MARÍA TRIANA MARTÍNEZ, SECRETARIA; DIP. ELIA ESTRADA MACÍAS, SECRETARIA. RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 284, LXVII LEGISLATURA, PERIODICO OFICIAL No. 98 DE FECHA 7 DE DICIEMBRE DE 2017.
 
@@ -1177,8 +1173,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE; DIP. ROSA MARÍA TRIANA MARTÍNEZ, SECRETARIA; DIP. ELIA ESTRADA MACÍAS, SECRETARIA. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 553, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 48 BIS DE FECHA 17 DE JUNIO DE 2021.
 
 ÚNICO: Se Reforma la Fracción VII del artículo 3, la fracción VI del artículo 5, el primer párrafo y las fracciones III y IV del artículo 14, el primer párrafo del articulo15, la fracción IX del artículo 65 y el segundo párrafo del artículo 73 de la Ley de Turismo del Estado de Durango.
@@ -1195,8 +1189,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MARIA ELENA GONZÁLEZ RIVERA, PRESIDENTE; DIP. NANCI CAROLINA VÁSQUEZ LUNA, SECRETARIA; DIP. RAMÓN ROMÁN VÁZQUEZ, SECRETARIO. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 06, LXIX LEGISLATURA, PERIODICO OFICIAL No. 93 DE FECHA 21 DE NOVIEMBRE DE 2021.
 
 ARTÍCULO ÚNICO. Se reforma la fracción II y XXVI del artículo 4 recorriéndose las subsecuentes, la fracción VII del artículo 5, fracción II del artículo 41 y los artículos 26 y 37 de la Ley de Turismo del Estado de Durango.
@@ -1211,8 +1203,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GERARDO GALAVIZ MARTÍNEZ PRESIDENTE. DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ SECRETARIA. DIP. ALEJANDRA DEL VALLE RAMÍREZ SECRETARIA. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 98, LXIX LEGISLATURA, PERIODICO OFICIAL No. 26 BIS DE FECHA 31 DE MARZO DE 2022.
 
 ARTÍCULO 1 - SE REFORMA LA FRACCION XIII DEL ARTÍCULO 4, RECORRIÉNDOSE LAS FRACCIONES SUBSECUENTES; SE REFORMA LA FRACCIÓN XXII DEL ARTÍCULO 6, RECORRIÉNDOSE A LA XXIV Y ADICIONA LAS FRACCIÓN XXIII; SE ADICIONA EL CAPITULO XV BIS DE LOS PUEBLOS MÁGICOS TODOS A LA LEY DE TURISMO DEL ESTADO DE DURANGO.
@@ -1226,8 +1216,6 @@ SEGUNDO. - Se derogan todas las disposiciones que contravengan lo establecido en
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (03) días del mes marzo del año (2022) dos mil veintidós.
 
 DIP. ALEJANDRO MOJICA NARVAEZ PRESIDENTE. DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ SECRETARIA. DIP. ALEJANDRA DEL VALLE RA
-
-\---------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 99, LXIX LEGISLATURA, PERIODICO OFICIAL No. 26 BIS DE FECHA 31 DE MARZO DE 2022.
 
@@ -1245,8 +1233,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. ALEJANDRO MOJICA NARVAEZ PRESIDENTE. DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ SECRETARIA. DIP. ALEJANDRA DEL VALLE RAMÍREZ SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 100, LXIX LEGISLATURA, PERIODICO OFICIAL No. 26 BIS DE FECHA 31 DE MARZO DE 2022.
 
 Artículo Único. - Se reforma la fracción XXII del artículo 6, recorriéndose las fracciones subsecuentes y el artículo 14 de la Ley de Turismo del Estado de Durango.
@@ -1261,13 +1247,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. ALEJANDRO MOJICA NARVAEZ PRESIDENTE. DIP. SUGHEY ADRIANA TORRES RODRIGUEZ SECRTARIA. DIP. ALEJANDRA DEL VALLE RAMÍREZ SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 231, LXIX LEGISLATURA, PERIODICO OFICIAL No. 21 EXT. DE FECHA 08 DE NOVIEMBRE DE 2022.
 
 ARTÍCULO ÚNICO. Se adiciona la fracción XXVII del artículo 4, recorriéndose las subsecuentes y se adiciona un artículo 19 BIS al Capítulo IX, de la Ley de Turismo para el Estado de Durango.
 
-A R T Í C U L O S T R A N S I T O R I O S
+**ARTÍCULOS TRANSITORIOS**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -1278,8 +1262,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (20) veinte días del mes de octubre del año (2022) dos mil veintidós.
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 246, LXIX LEGISLATURA, PERIODICO OFICIAL No. 93 DE FECHA 20 DE NOVIEMBRE DE 2022.
 
@@ -1297,11 +1279,9 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 373, LXIX LEGISLATURA, PERIODICO OFICIAL No. 43 DE FECHA 28 DE MAYO DE 2023.
 
-ARTÍCULO ÚNICO. – Se reforman la fracción XII del artículo 4, el artículo 6 TER, el primer párrafo del artículo 8, la fracción III del artículo 48; y se adicionan un segundo párrafo al artículo 22, un segundo párrafo al artículo 23 y el artículo 23 BIS, todos a la Ley de Turismo del Estado de Durango.
+ARTÍCULO ÚNICO. – Se reforman la fracción XII del artículo 4, el artículo 6 TER, el primer párrafo del artículo 8, la fracción III del artículo 48; y se adicionan un segundo párrafo al artículo 22, un segundo párrafo al artículo 23 y el artículo 23 BIS, todos a la Ley de Turismo del Estado de Durango.
 
 **ARTÍCULOS TRANSITORIOS**
 
@@ -1314,8 +1294,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (09.) nueve días del mes de mayo del año (2023) dos mil veintitrés.
 
 DIP. BERNABÉ AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 374, LXIX LEGISLATURA, PERIODICO OFICIAL No. 43 DE FECHA 28 DE MAYO DE 2023.
 
@@ -1333,11 +1311,9 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BERNABÉ AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 375, LXIX LEGISLATURA, PERIODICO OFICIAL No. 43 DE FECHA 28 DE MAYO DE 2023.
 
-ARTÍCULO ÚNICO. – Se reforma la fracción XXII del artículo 6; se reforman las fracciones III y IV, y se adiciona una fracción V, del artículo 14, todas a la Ley de Turismo del Estado de Durango.
+ARTÍCULO ÚNICO. – Se reforma la fracción XXII del artículo 6; se reforman las fracciones III y IV, y se adiciona una fracción V, del artículo 14, todas a la Ley de Turismo del Estado de Durango.
 
 **ARTÍCULOS TRANSITORIOS**
 
@@ -1351,37 +1327,33 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BERNABÉ AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 439, LXIX LEGISLATURA, PERIODICO OFICIAL No. 89 DE FECHA 5 DE NOVIEMBRE DE 2023.
 
 ARTÍCULO ÚNICO. Se adicionan las fracciones XXIV al artículo 4, recorriéndose las fracciones subsecuentes hasta la XXVI y III al artículo 41, recorriéndose las fracciones subsecuentes; se reforma la anterior fracción XXVI del artículo 4 pasando a ser ahora un segundo párrafo y las fracciones XIII y XIV del artículo 41, todos de la ley de Turismo del Estado de Durango.
 
 **ARTÍCULOS TRANSITORIOS**
 
-PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se publique, circule y observe.
+El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se publique, circule y observe.
 
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (17) diecisiete días del mes de octubre del año (2023) dos mil veintitrés.
 
 DIP. susy carolina torrecillas salazar PRESIDENTA. DIP. MARISOL CARRILLO QUIROGA SECRETARIA. dip. verónica pérez herrera secretaria.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 569, LXIX LEGISLATURA, PERIODICO OFICIAL No. 48 DE FECHA 16 DE JUNIO DE 2024.
 
 ARTÍCULO ÚNICO. Se adicionan una fracción IX al artículo 4, recorriéndose la fracción actual y las subsecuentes, un segundo párrafo al artículo 54, y la fracción XIII, recorriéndose para pasar a ser la XIV del artículo 65, se reforman las fracciones IX y XX que pasan a ser X y XXI del artículo 4, y la fracción XXII del artículo 65; todas de la Ley de Turismo del Estado de Durango.
 
-ARTÍCULOS TRANSITORIOS
+**ARTÍCULOS TRANSITORIOS**
 
-PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
+PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente decreto.
 
-El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá́ se publique, circule y observe.
+El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se publique, circule y observe.
 
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (21) veintiún días del mes de mayo del año (2024) dos mil veinticuatro.
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-08-18'
 ---
 
 # Ley de Protección a los Animales
@@ -1016,7 +1017,7 @@ El Secretario de Salud
 
 Dr. Ernesto Echeverría Aispuro
 
-TRANSITORIOS DE LAS REFORMAS
+**TRANSITORIOS DE LAS REFORMAS**
 
 (Decreto No. 58, publicado en el P.O. No. 158 del 28 de diciembre de 2016)
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-08'
 ---
 
 # Ley de Fiscalización y Rendición de Cuentas del Estado de Quintana Roo
@@ -105,6 +106,8 @@ VIII. Entes Públicos: Los Poderes Legislativo y Judicial, los órganos público
 *Fracción reformada POE 10-10-2025*
 
 IX. Municipios: Son una institución de carácter público, constituida por una comunidad de personas, establecida en el territorio que le señala a cada uno de ellos la Constitución Política del Estado Libre y Soberano de Quintana Roo, con personalidad jurídica y patrimonio propios, autónomo en su gobierno interior y libre en la administración de su hacienda;
+
+*Fracción reformada POE 10-10-2025*
 
 X. Entidades fiscalizadas: Los entes públicos; las entidades de interés público distintas a los partidos políticos; las personas mandantes, las personas con mandato, la persona que otorga el fideicomiso, las personas fiduciarias, las personas fideicomisarias o cualquier otra figura jurídica análoga, así como los mandatos, fondos o fideicomisos, públicos o privados, cuando hayan recibido por cualquier título, recursos públicos estatales y municipales, no obstante que sean o no considerados entidades paraestatales por la Ley de las Entidades de la Administración Pública Paraestatal del Estado y aun cuando pertenezcan al sector privado o social y, en general, cualquier entidad, persona física o moral, pública o privada, que haya captado, recaudado, administrado, manejado, ejercido, cobrado o recibido en pago directo o indirectamente recursos públicos estatales y municipales, incluidas aquellas personas morales de derecho privado que tengan autorización para expedir recibos deducibles de impuestos por donaciones destinadas para el cumplimiento de sus fines;
 
@@ -237,6 +240,8 @@ III. Se aplicarán las multas previstas en las fracciones anteriores, a los terc
 IV. La reincidencia se sancionará con una multa hasta del doble de la impuesta anteriormente, sin perjuicio de que persista la obligación de atender el requerimiento respectivo;
 
 V. Las multas establecidas en esta Ley tendrán el carácter de créditos fiscales y se fijarán en cantidad líquida. La autoridad competente se encargará de hacer efectivo su cobro en términos del Código Fiscal del Estado de Quintana Roo y de las demás disposiciones aplicables;
+
+*Fracción reformada POE 10-10-2025*
 
 VI. Para imponer la multa que corresponda, la Auditoría Superior del Estado debe oír previamente al presunto infractor y tener en cuenta sus condiciones económicas, así como la gravedad de la infracción cometida y en su caso, elementos atenuantes, su nivel jerárquico y la necesidad de evitar prácticas tendientes a contravenir las disposiciones contenidas en esta Ley, y
 
@@ -411,6 +416,8 @@ XXV. Comprobar la existencia, procedencia y registro de los activos y pasivos de
 XXVI. Fiscalizar el financiamiento público en los términos establecidos en esta Ley así como en las demás disposiciones aplicables;
 
 XXVII. Solicitar la información financiera, incluyendo los registros contables, presupuestarios, programáticos y económicos, así como los reportes institucionales y de los sistemas de contabilidad gubernamental que los entes públicos están obligados a operar con el propósito de consultar la información contenida en los mismos;
+
+*Fracción reformada POE 15-10-2024*
 
 XXVIII. Participar en el Sistema Nacional de Fiscalización y coordinarse con otras autoridades fiscalizadoras para la homologación de procesos, procedimientos, técnicas, criterios, estrategias, programas y normas profesionales en materia de auditoría y fiscalización; la identificación de áreas comunes de auditoría y fiscalización, y el establecimiento de programas permanentes de creación de capacidades para auditores e investigadores;
 
@@ -607,6 +614,8 @@ Los Informes Individuales de auditoría contendrán como mínimo lo siguiente:
 I. Los criterios de selección, el objetivo, el alcance, los procedimientos de auditoría aplicados y el dictamen de la revisión;
 
 II. Los nombres de las personas servidoras públicas de la Auditoría Superior del Estado a cargo de realizar la auditoría o, en su caso, de los despachos o profesionales independientes contratados para llevarla a cabo;
+
+*Fracción reformada POE 10-10-2025*
 
 III. El cumplimiento, en su caso, de la Ley de Ingresos, el Presupuesto de Egresos, de la Ley de Deuda Pública del Estado de Quintana Roo y sus Municipios, el Código Fiscal del Estado de Quintana Roo, de la Ley General de Contabilidad Gubernamental, y demás disposiciones jurídicas;
 
@@ -920,6 +929,8 @@ La tramitación del recurso de reconsideración, en contra de las multas impuest
 
 I. Se iniciará mediante escrito que deberá presentarse dentro del término de quince días contados a partir de que surta efectos la notificación de la multa, que contendrá: la mención de la autoridad administrativa que impuso la multa, el nombre y firma autógrafa de la persona recurrente, el domicilio que señala para oír y recibir notificaciones dentro de la residencia de la Auditoría Superior del Estado, la multa que se recurre y la fecha en que se le notificó, los agravios que a juicio de la entidad fiscalizada y, en su caso, de las personas servidoras públicas o de las personas particulares, persona física o moral, les cause la sanción impugnada, asimismo se acompañará copia de ésta y de la constancia de notificación respectiva, así como las pruebas documentales o de cualquier otro tipo supervenientes que ofrezca y que tengan relación inmediata y directa con la sanción recurrida;
 
+*Fracción reformada POE 10-10-2025*
+
 II. Cuando no se cumpla con alguno de los requisitos establecidos en este artículo para la presentación del recurso de reconsideración, la Auditoría Superior del Estado prevendrá por una sola vez al inconforme para que, en un plazo de cinco días naturales, subsane la irregularidad en que hubiere incurrido en su presentación;
 
 III. La Auditoría Superior del Estado al acordar sobre la admisión de las pruebas documentales y supervenientes ofrecidas, desechará de plano las que no fueren ofrecidas conforme a derecho y las que sean contrarias a la moral o al derecho, y
@@ -987,6 +998,8 @@ IV. Analizar y aprobar el programa anual de fiscalización de la Cuenta Pública
 Con respecto a los procedimientos, alcances, métodos, lineamientos y resoluciones de procedimientos de fiscalización podrá formular observaciones cuando dichos programas omitan áreas relevantes de la cuenta pública;
 
 V. Citar por conducto de su Presidente a la persona Titular de la Auditoría Superior del Estado para conocer en lo específico de los Informes Individuales y del Informe General;
+
+*Fracción reformada POE 10-10-2025*
 
 VI. Conocer y opinar sobre el proyecto de presupuesto anual de la Auditoría Superior del Estado e incluirlo en el Proyecto de Presupuesto de Egresos del Estado para el siguiente ejercicio fiscal, así como analizar el informe anual de su ejercicio;
 
@@ -1114,6 +1127,8 @@ V. No haber sido Secretario de Estado, Fiscal General del Estado, Diputado Local
 
 VI. Contar al momento de su designación con una experiencia efectiva de cinco años en actividades o funciones relacionadas en materia de control, auditoría financiera, determinación de responsabilidades, fiscalización superior, política presupuestaria; evaluación del gasto público, del desempeño y de políticas públicas, administración financiera o manejo de recursos;
 
+*Fracción reformada POE 15-10-2024*
+
 VII. Contar el día de su designación, con título y cédula profesional de licenciatura en contaduría pública, en derecho o abogacía, en economía, en administración o cualquier otro título profesional relacionado con las actividades de fiscalización superior expedidos por autoridad o institución legalmente facultada para ello, así como acreditar su competencia en normas y mejores prácticas en materia de fiscalización superior. Así como acreditar su competencia técnica en normas y mejores prácticas en materia de fiscalización superior, a través de una certificación expedida por una institución pública o privada especializada en la materia;
 
 *Fracción reformada POE 15-10-2024*
@@ -1171,6 +1186,8 @@ XI. Solicitar a las entidades fiscalizables, personas servidoras públicas, y a 
 XII. Solicitar a los Poderes del Estado, Municipios y entes públicos estatales y municipales, el auxilio que necesite para el ejercicio expedito de las funciones de revisión y fiscalización superior;
 
 XIII. Ejercer las atribuciones que corresponden a la Auditoría Superior del Estado en los términos de la Constitución Política del Estado Libre y Soberano de Quintana Roo, la presente Ley y del Reglamento Interior de la propia Auditoría Superior del Estado y demás disposiciones legales y administrativas de la materia;
+
+*Fracción reformada POE 10-10-2025*
 
 XIV. Resolver el Recurso de Reconsideración interpuesto en contra de las resoluciones y multas;
 
@@ -1321,6 +1338,8 @@ I. La Comisión analizará y evaluará las solicitudes de remoción que le prese
 II. De presumirse la existencia de alguna de las causales establecidas en el artículo 92 de esta ley, la Comisión podrá proceder sin necesidad de solicitud de remoción al escrutinio y análisis respecto de la acreditación de las causales referidas;
 
 III. La comisión en todo momento garantizará a la persona Titular de la Auditoría Superior del Estado, el derecho de audiencia;
+
+*Fracción reformada POE 10-10-2025*
 
 IV. La comisión determinará si existen o no las causales establecidas en el artículo 92 de esta ley, mediante dictamen;
 
@@ -1496,6 +1515,8 @@ V. Realizar la defensa jurídica de las resoluciones que se emitan ante las dive
 
 VI. Participar en los actos de entrega recepción de las personas servidoras públicas de mando superior de la Auditoría Superior del Estado;
 
+*Fracción reformada POE 10-10-2025*
+
 VII. A instancia de la Comisión, presentar denuncias o querellas ante la autoridad competente, en caso de detectar conductas presumiblemente constitutivas de delito, imputables a las personas servidoras públicas de la Auditoría Superior del Estado;
 
 *Fracción reformada POE 10-10-2025*
@@ -1530,6 +1551,8 @@ XV. Emitir opinión a la Comisión respecto del proyecto de lineamientos y direc
 
 XVI. Implementar los mecanismos, políticas y estrategias internas encaminadas a la prevención, disuasión y detección de actos u omisiones que pudieran constituir responsabilidades administrativas y hechos de corrupción en los términos establecidos por la Ley General de Responsabilidades Administrativas y la Ley de Responsabilidades Administrativas para el Estado.
 
+*Fracción reformada POE 10-10-2025*
+
 XVII. Emitir recomendaciones generales que promuevan la mejora de su control interno, evaluación y el adecuado desarrollo administrativo institucional de las funciones inherentes a todas las áreas de la Auditoría Superior del Estado, y
 
 *Fracción adicionada POE 10-10-2025*
@@ -1561,6 +1584,8 @@ III. Gozar de buena reputación, y no haber sido condenado por delito que amerit
 IV. Haber residido en el Estado durante los diez años anteriores al día de la designación;
 
 V. No haber sido persona titular de una Secretaría de Estado, de la Fiscalía General del Estado, Gobernador o Gobernadora del Estado, persona titular de la Oficialía Mayor de un ente público, persona titular de la Auditoría Superior del Estado o persona Auditora Especial en el Estado, dirigente de algún partido político, titular de las finanzas o de la administración de algún partido político, ni haber sido postulada para cargo de elección popular, ni haber participado para cargo elección popular, durante los dos años previos al día de su nombramiento;
+
+*Fracción reformada POE 10-10-2025*
 
 VI. Contar de manera preferente al momento de su designación con una experiencia efectiva de cinco años en actividades o funciones relacionadas en materia de control, auditoría financiera, determinación de responsabilidades, fiscalización superior, auditorías del gasto público, del desempeño, políticas públicas, administración financiera o manejo de recursos;
 
@@ -1694,11 +1719,11 @@ Diputado Presidente: Diputada Secretaria:
 
 Profr. Ramón Javier Padilla Balam. C.P. Gabriela Angulo Sauri.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
-DECRETO 113 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 29 DE DICIEMBRE DE
+DECRETO 113 DE LA XV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 29 DE DICIEMBRE DE 2017.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

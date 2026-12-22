@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-12-26'
 ---
 
 # Reglamento Interno de la unidad habitacional "Villas Amor, Adultos Mayores con Oportunidad de Residencia

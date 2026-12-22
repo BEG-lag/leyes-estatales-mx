@@ -4,12 +4,13 @@ slug: hidalgo_ley_de_los_derechos_de_ninas_ninos_y_adolescentes_para_el_estado_d
 kind: ley
 jurisdiction: Hidalgo
 last_reform: '2026-12-03'
-articles: 197
+articles: 199
 source: https://www.congreso-hidalgo.gob.mx/biblioteca_legislativa/leyes_cintillo/Ley%20de%20los%20Derechos%20de%20Ninas,%20Ninos%20y%20Adolescentes%20para%20el%20Estado%20de%20Hidalgo.doc
 publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-03'
 ---
 
 # Ley de los Derechos de Niñas, Niños y Adolescentes para el Estado de Hidalgo
@@ -812,9 +813,13 @@ A fin de acompañar la adaptación de niñas, niños y adolescentes a su nueva f
 
 En caso de que el adoptante sea extranjero con residencia permanente en el territorio del Estado, las autoridades competentes incluirán, como requisito del certificado de idoneidad, la comprobación de la situación migratoria regular en el territorio nacional.
 
-Artículo 30 Sexdecies. La adopción en todo caso será plena e irrevocable.
+###### Artículo 30 Sexdecies.
 
-Artículo 30 Septdecies. El Sistema DIF Hidalgo y la Procuraduría de Protección, celebrarán los convenios de colaboración que se consideren necesarios para garantizar el derecho a vivir en familia con sus pares locales o con las autoridades que se requiera.
+La adopción en todo caso será plena e irrevocable.
+
+###### Artículo 30 Septdecies.
+
+El Sistema DIF Hidalgo y la Procuraduría de Protección, celebrarán los convenios de colaboración que se consideren necesarios para garantizar el derecho a vivir en familia con sus pares locales o con las autoridades que se requiera.
 
 ###### Artículo 31.
 
@@ -1228,7 +1233,7 @@ XVII.- Administrar la disciplina escolar de modo compatible con la dignidad huma
 
 XVIII.- Erradicar las prácticas pedagógicas discriminatorias o excluyentes que atenten contra la dignidad humana o integridad, especialmente los tratos humillantes y degradantes;
 
-XIX.- Educar a niñas, niños y adolescentes en el respeto al medio ambiente, inculcando en ellos la adopción de hábitos dirigidos a la protección y conservación del mismo, así como a su concientización del uso racional del agua y de las causas y efectos del cambio climático;
+XIX.- Educar a niñas, niños y adolescentes en el respeto al medio ambiente, inculcando en ellos la adopción de hábitos dirigidos a la protección y conservación del mismo, así como a su concientización del uso racional del agua y de las causas y efectos del cambio climático;
 
 *Fracción reformada P.O. Alcance uno del 27 de junio de 2022, alcance uno del 9 de mayo de 2024.*
 
@@ -3020,7 +3025,7 @@ ALCANCE UNO.
 
 DECRETO 199
 
-ÚNICO. – El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Hidalgo.
+ÚNICO. – El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Hidalgo.
 
 *N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS 210,211 Y 214 DE REFORMAS A LA PRESENTE LEY, PUBLICADOS EN LA MISMA FECHA.*
 

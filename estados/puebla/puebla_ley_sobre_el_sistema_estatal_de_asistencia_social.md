@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-03-15'
 ---
 
 # Ley sobre el Sistema Estatal de Asistencia Social
@@ -61,6 +62,10 @@ Xlll.- Personas en estado de desamparo o marginación que sean integrantes de pu
 *Fracción reformada el 20/dic/2022.*
 
 *Fracción reformada el 31/dic/2012 y el 30/ago/2023.*
+
+*Fracción reformada el 31/dic/2012.*
+
+*Fracción reformada el 21/dic/2022.*
 
 *Fracción reformada 27/jul/2018.*
 
@@ -259,6 +264,10 @@ El Organismo en la prestación de servicios y en la realización de acciones de 
 ###### ARTÍCULO 19.
 
 En caso de desastre, como inundaciones, terremotos, derrumbes, explosiones, incendios y otros de naturaleza similar por los que se causen daño a la población, el organismo, sin perjuicio de las atribuciones que en auxilio de los damnificados lleven a cabo otras
+
+*Fracción reformada el 31/dic/2012.*
+
+*Fracción reformada el 31/dic/2012.*
 
 *Fracción reformada el 31/dic/2012 y el 10/sep/2024.*
 
@@ -636,7 +645,9 @@ IV. Formulación de sugerencias para mejorar los servicios de asistencia social 
 
 V. Otras actividades que coadyuven a la protección de la salud.
 
-(Del Decreto del Honorable Congreso del Estado, que expide la Ley sobre el Sistema Estatal de Asistencia Social; publicado en el Periódico Oficial del Estado, el martes 5 de agosto de 1986, Número 11, Segunda Sección, CCXXXV).
+## TRANSITORIOS
+
+**(Del Decreto del Honorable Congreso del Estado, que expide la Ley sobre el Sistema Estatal de Asistencia Social; publicado en el Periódico Oficial del Estado, el martes 5 de agosto de 1986, Número 11, Segunda Sección, CCXXXV).**
 
 Artículo primero. Esta Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -652,7 +663,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo a los veinticinco días del mes de julio de mil novecientos ochenta y seis. El Gobernador Constitucional del Estado. Lic. Guillermo Jiménez Morales. Rúbrica. El Secretario de Gobernación. Lic. Amado Camarillo Sánchez. Rúbrica.
 
-(Del Decreto de H. Congreso del Estado, que REFORMAN los artículos 26 en su fracción IV y 29 de la Ley sobre el Sistema Estatal de Asistencia Social; publicado en el Periódico Oficial del Estado, el viernes 29 de julio de 1994, Numero 9, Tomo CCLI).
+**(Del Decreto de H. Congreso del Estado, que REFORMAN los artículos 26 en su fracción IV y 29 de la Ley sobre el Sistema Estatal de Asistencia Social; publicado en el Periódico Oficial del Estado, el viernes 29 de julio de 1994, Numero 9, Tomo CCLI).**
 
 ARTICULO PRIMERO. El presente Decreto entrara en vigor al día siguiente de su publicación en el Periodo Oficial del Estado.
 
@@ -660,7 +671,7 @@ ARTICULO SEGUNDO. Se derogan todas las disposiciones que se opongan al presente 
 
 EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Heroica Ciudad de Puebla de Zaragoza, a los Veintiún días del mes de Julio de Mil Novecientos noventa y cuatro. Diputada Presidenta. Laura Alicia Sánchez Corro. Rúbrica. Diputado Secretario. Raúl Godos Langle. Rúbrica. Diputado Secretario. Antonio Medina Ramírez. Rúbrica. Por tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo en la Heroica Puebla de Zaragoza los veintiún días del mes de julio de mil novecientos noventa y cuatro. El Gobernador Constitucional del Estado. Lic. Manuel Bartlett Diaz. Rúbrica. El Secretario de Gobernación. Lic. Carlos Palafox Vázquez. Rúbrica.
 
-(Del Decreto de H. Congreso del Estado, se REFORMAN los artículos 22 inciso b), 23, 24 fracciones I, III IV y V, 25, 28, 30, 34 y 35 Segundo párrafo; se ADICIONAN los artículos 26 A, 26 B, 26 C, 26 D, 26 E, y 26 F; Se DEROGA el artículo 26 de la Ley sobre el Sistema Estatal de Asistencia Social; publicado en el Periódico Oficial del Estado, el viernes 15 de marzo de 1996, Número 26, Cuarta Sección, Tomo CCLI).
+**(Del Decreto de H. Congreso del Estado, se REFORMAN los artículos 22 inciso b), 23, 24 fracciones I, III IV y V, 25, 28, 30, 34 y 35 Segundo párrafo; se ADICIONAN los artículos 26 A, 26 B, 26 C, 26 D, 26 E, y 26 F; Se DEROGA el artículo 26 de la Ley sobre el Sistema Estatal de Asistencia Social; publicado en el Periódico Oficial del Estado, el viernes 15 de marzo de 1996, Número 26, Cuarta Sección, Tomo CCLI).**
 
 ARTICULO PRIMERO. El presente Decreto entrara en vigor al día siguiente de su publicación en el Periodo Oficial del Estado.
 
@@ -684,7 +695,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Heroica Puebla de Zaragoza, a los catorce días del mes de diciembre de dos mil doce.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. FERNANDO LUIS MANZANILLA PRIETO.- Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que se REFORMA la fracción XVIII del artículo 17; y se ADICIONA la fracción XIX al artículo 17, todos de la Ley sobre el Sistema Estatal de Asistencia Social; publicado en el Periódico Oficial del Estado, el lunes 13 de septiembre de 2013, Número 6, Novena Sección, Tomo CDLXI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que se REFORMA la fracción XVIII del artículo 17; y se ADICIONA la fracción XIX al artículo 17, todos de la Ley sobre el Sistema Estatal de Asistencia Social; publicado en el Periódico Oficial del Estado, el lunes 13 de septiembre de 2013, Número 6, Novena Sección, Tomo CDLXI).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -756,7 +767,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veinte días del mes de diciembre de dos mil veintidós. El Gobernador Substituto del Estado Libre y Soberano de Puebla. LICENCIADO SERGIO SALOMÓN CÉSPEDES PEREGRINA. Rúbrica. El Secretario de Gobernación. CIUDADANO JULIO MIGUEL HUERTA GÓMEZ. Rúbrica. El Secretario de Salud. CIUDADANO JOSÉ ANTONIO MARTÍNEZ GARCÍA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción V del artículo 4 y el primer párrafo del 20 de la Ley sobre el Sistema Estatal de Asistencia Social; publicado en el Periódico Oficial del Estado, el miércoles 30 de agosto de 2023, Número 22, Quinta Sección, Tomo DLXXX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción V del artículo 4 y el primer párrafo del 20 de la Ley sobre el Sistema Estatal de Asistencia Social; publicado en el Periódico Oficial del Estado, el miércoles 30 de agosto de 2023, Número 22, Quinta Sección, Tomo DLXXX).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

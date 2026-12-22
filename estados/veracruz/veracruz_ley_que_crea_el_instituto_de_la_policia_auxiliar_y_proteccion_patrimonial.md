@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2013-07-03'
 ---
 
 # Ley que Crea el Instituto de la Policía Auxiliar y Protección Patrimonial
@@ -482,7 +483,7 @@ Dado en la sala de sesiones de la LX Legislatura del Honorable Congreso del Esta
 
 Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado y en cumplimiento del oficio SG/002066, de los diputados presidente y secretario de la Sexagésima Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los nueve días del mes de agosto del año dos mil cinco.
 
-A t e n t a m e n t e
+Atentamente
 
 “Sufragio efectivo. No reelección”.
 

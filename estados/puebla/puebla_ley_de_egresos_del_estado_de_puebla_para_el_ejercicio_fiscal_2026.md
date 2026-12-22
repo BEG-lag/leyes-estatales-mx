@@ -3,13 +3,15 @@ title: Ley de Egresos del Estado de Puebla, para el Ejercicio Fiscal 2026
 slug: puebla_ley_de_egresos_del_estado_de_puebla_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Puebla
-last_reform: '2026-12-01'
+last_reform: '2025-12-04'
 articles: 127
 source: https://ojp.puebla.gob.mx/media/k2/attachments/Ley_de_Egresos_del_Estado_de_Puebla,_para_el_Ejercicio_Fiscal_2026_15EV_04122025.pdf
 publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-04'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Egresos del Estado de Puebla, para el Ejercicio Fiscal 2026
@@ -1020,7 +1022,7 @@ El Presupuesto de Egresos considera recursos para la Secretaría de Infraestruct
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE EGRESOS DEL ESTADO DE PUEBLA, para el Ejercicio Fiscal 2026; publicado en el Periódico Oficial del Estado, el jueves 4 de diciembre de 2025, Número 4, Décima Quinta Edición Vespertina, Tomo DCVIII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE EGRESOS DEL ESTADO DE PUEBLA, para el Ejercicio Fiscal 2026; publicado en el Periódico Oficial del Estado, el jueves 4 de diciembre de 2025, Número 4, Décima Quinta Edición Vespertina, Tomo DCVIII).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado y tendrá vigencia del primero de enero al treinta y uno de diciembre del año dos mil veintiséis, o hasta en tanto entre en vigor el ordenamiento jurídico que regirá para el siguiente ejercicio fiscal.
 
@@ -16527,8 +16529,6 @@ Además,
  Por otra parte, en términos generales la estimación, para los periodos , por cada rubro de ingresos, se encuentra definido por la siguiente ecuación:
 
  Donde:
-
- )
 
  Adicionalmente, de acuerdo con los pronósticos realizados de manera anual, se realizaron una serie de suavizaciones exponenciales, a través del Modelo Holt Winters, utilizando la información histórica disponible.
 

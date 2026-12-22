@@ -9,10 +9,14 @@ source: https://www.congresocdmx.gob.mx/archivo-c62a191a0686ca078326323415669415
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-22'
+congress_last_reform: '2016-06-22'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra la misma última reforma.
 ---
 
 # Ley para la Prevención y el Tratamiento de la Obesidad y los Trastornos Alimenticios del Distrito Federal
+
+#### CAPÍTULO I · Disposiciones Generales
 
 ###### Artículo 1º.
 
@@ -42,9 +46,7 @@ El Programa del Distrito Federal para la prevención y combate de la obesidad, s
 
 El Programa deberá ser incluido como un apartado específico en los Programas e Informes del Gobierno del Distrito Federal, entre ellos, el Programa General de Desarrollo del Distrito Federal, los Informes Anuales y de Gasto; así como en el Proyecto de Presupuesto de Egresos de cada año y en el Decreto respectivo.
 
-C A P Í T U L O I I
-
-D i s p o s i c i o n e s G e n e r a l e s p a r a l a P r e v e n c i ó n y C o m b a t e d e l a O b e s i d a d , S o b r e p e s o y T r a s t o r n o s d e l a C o n d u c t a A l i m e n t a r i a
+#### CAPÍTULO II · Disposiciones Generales para la Prevención y Combate de la Obesidad, Sobrepeso y Trastornos de la Conducta Alimentaria
 
 ###### Artículo 5.
 
@@ -68,9 +70,9 @@ VIII. Realizar durante la segunda semana del mes de octubre de cada año, la Sem
 
 IX. Las demás que le reconozcan esta Ley y otras normas aplicables.
 
-C A P Í T U L O I I I C o n s e j o p a r a l a P r e v e n c i ó n y l a A t e n c i ó n I n t e g r a l d e l a
+#### CAPÍTULO III · Consejo para la Prevención y la Atención Integral de la
 
-O b e s i d a d y l o s T r a s t o r n o s d e l a C o n d u c t a A l i m e n t a r i a e n e l D i s t r i t o F e d e r a l
+Obesidad y los Trastornos de la Conducta Alimentaria en el Distrito Federal
 
 ###### Artículo 6.
 
@@ -130,9 +132,7 @@ V. Expedir su reglamento interno, y
 
 VI. Las demás que le reconozca el Jefe de Gobierno del Distrito Federal, en los términos de la presente Ley.
 
-C A P Í T U L O I V
-
-D i s t r i b u c i ó n d e C o m p e t e n c i a s p a r a l a P r e v e n c i ó n y A t e n c i ó n d e l a O b e s i d a d y l o s T r a s t o r n o s d e l a C o n d u c t a A l i m e n t a r i a
+#### CAPÍTULO IV · Distribución de Competencias para la Prevención y Atención de la Obesidad y los Trastornos de la Conducta Alimentaria
 
 ###### Artículo 11.
 
@@ -228,9 +228,7 @@ El Instituto del Deporte en conjunto con las Delegaciones, en el ámbito de sus 
 
 La Asamblea Legislativa del Distrito Federal, durante el análisis, discusión y aprobación del Presupuesto de Egresos para cada ejercicio fiscal, tomará en cuenta las previsiones de gasto de las Dependencias, Órganos Desconcentrados, Delegaciones y Entidades que integran la Administración Pública del Distrito Federal para dar cumplimiento a lo establecido en la presente Ley, debiendo asignar los recursos respectivos para la prevención y atención del sobrepeso, la obesidad y los trastornos de la conducta alimentaria.
 
-C A P Í T U L O V
-
-E v a l u a c i ó n d e l a s A c c i o n e s p a r a l a P r e v e n c i ó n y A t e n c i ó n d e l a O b e s i d a d y l o s T r a s t o r n o s d e l a C o n d u c t a A l i m e n t a r i a
+#### CAPÍTULO V · Evaluación de las Acciones para la Prevención y Atención de la Obesidad y los Trastornos de la Conducta Alimentaria
 
 ###### Artículo 22.
 
@@ -252,7 +250,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veintiocho días 
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio, en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los dieciocho días del mes de septiembre del año dos mil ocho.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE EDUCACIÓN, AXEL DIDRIKSSON TAKAYANAGUI.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY PARA LA PREVENCIÓN Y EL TRATAMIENTO DE LA OBESIDAD Y LOS TRASTORNOS ALIMENTICIOS EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 3 DE MAYO DE 2010.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY PARA LA PREVENCIÓN Y EL TRATAMIENTO DE LA OBESIDAD Y LOS TRASTORNOS ALIMENTICIOS EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 3 DE MAYO DE 2010.**
 
 PRIMERO.- El presente Decreto entrará en vigor a los 60 días contados a partir de su publicación en la Gaceta Oficial del Distrito Federal, salvo lo establecido en el artículo 21, cuya entrada en vigor será a partir del 1° de enero de 2011.
 
@@ -260,7 +258,7 @@ SEGUNDO.- Los informes a los que se refiere el artículo 21 del presente Decreto
 
 TERCERO.- Para el diseño y aplicación de las acciones contenidas en el presente Decreto, las Dependencias, Órganos Desconcentrados, Delegaciones y Entidades que integran la Administración Pública del Distrito Federal, así como los órganos de gobierno y autónomos, en el ámbito de sus respectivas competencias, se auxiliarán de la Secretaría de Salud del Gobierno del Distrito Federal y del Consejo para la Prevención y Atención Integral de la Obesidad y los Trastornos Alimenticios del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES A LA LEY PARA LA PREVENCIÓN Y EL TRATAMIENTO DE LA OBESIDAD Y LOS TRASTORNOS ALIMENTICIOS EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 6 DE SEPTIEMBRE DE 2011.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES A LA LEY PARA LA PREVENCIÓN Y EL TRATAMIENTO DE LA OBESIDAD Y LOS TRASTORNOS ALIMENTICIOS EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 6 DE SEPTIEMBRE DE 2011.**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal. Las Dependencias que integran la Administración Pública del Distrito Federal a las que se refiere el presente Decreto, conforme a la suficiencia presupuestal asignada por la Asamblea Legislativa, instrumentará las acciones contenidas en el mismo, de conformidad con sus atribuciones.
 
@@ -274,7 +272,7 @@ SEGUNDO.- El Jefe de Gobierno del Distrito Federal deberá hacer las adecuacione
 
 TERCERO.- Las disposiciones contenidas en el presente Decreto que tengan un impacto presupuestal estarán sujetas a la suficiencia que al efecto se determine en el presupuesto de egresos correspondiente a cada uno de los ejercicios fiscales aprobados por la Asamblea Legislativa del Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY PARA LA PREVENCIÓN Y EL TRATAMIENTO DE LA OBESIDAD Y LOS TRASTORNOS ALIMENTICIOS EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 22 DE JUNIO DE 2016.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY PARA LA PREVENCIÓN Y EL TRATAMIENTO DE LA OBESIDAD Y LOS TRASTORNOS ALIMENTICIOS EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 22 DE JUNIO DE 2016.**
 
 PRIMERO. Publíquese en la Gaceta Oficial del Distrito Federal.
 

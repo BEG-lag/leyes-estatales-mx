@@ -3,7 +3,7 @@ title: Ley Estatal de Educación
 slug: chihuahua_ley_estatal_de_educacion
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2025-07-09'
+last_reform: '2026-11-21'
 articles: 251
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1150.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -3190,7 +3190,7 @@ Publicado en el Periódico Oficial del Estado No. 91 del 13 de noviembre del 201
 
 ARTÍCULO ÚNICO.- Se reforma la fracción XVll del artículo 13 de la Ley Estatal de Educación.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3256,7 +3256,7 @@ Decreto publicado en el Periódico Oficial del Estado No. 52 del 29 de junio de 
 
 ARTÍCULO CUARTO.- Se reforman los artículos 45 y 48 de la Ley Estatal de Educación.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, con las modalidades que enseguida se precisan.
 
@@ -3324,7 +3324,7 @@ Publicado en el Periódico Oficial del Estado No. 22 del 15 de marzo de 2014
 
 ARTÍCULO PRIMERO.- Se REFORMAN los artículos 1, párrafo final; 5, fracción II; 9, primer párrafo; 13, párrafo primero; 15, párrafo primero; 25, párrafo primero y fracción IX; 80 párrafo primero; 122, párrafos primero y segundo; 124, párrafo primero; 130, fracciones I, II, V y VIII; 135; 136, fracción VI; 137, párrafo primero; la denominación de la Sección II, del Capítulo VIII, del Título Primero; 151 al 155; 168, fracciones XXIII y XXIV; se ADICIONAN el Título Primero, intitulado “Del Sistema Educativo en el Estado de Chihuahua”, que comprende de los Capítulos I a X y de los artículos 1 al 178; dentro del mismo, se adicionan las fracciones IV y V al artículo 9; 12 BIS; 13, con las fracciones XLVI a LII; 15, con los párrafos tercero y cuarto; 24-A; 24-B, 24-C; el Capítulo III - BIS denominado “Del Financiamiento de la Educación”, con los artículos 24-D y 24-E; 25, con las fracciones X a XIV; 27, con un segundo párrafo a la fracción II; 51 BIS; 80, con un primer párrafo, recorriendo el contenido de los subsecuentes; 122 con los párrafos tercero y cuarto; 126, con un tercer párrafo; 130, con las fracciones X a XVI; 130 BIS; 136, con la fracción VII; 151 BIS; 153 BIS; una nueva Sección III denominada “Del Instituto Nacional para la Evaluación de la Educación”, en el Capítulo VIII, del Título Primero, que comprende de los artículos 157 al 158 TER; 168, con las fracciones XXV a XXVII; igualmente se adiciona un Título Segundo, denominado “Del Servicio Profesional Docente”, junto con sus Capítulos I al IX y sus artículos 179 al 234; se DEROGA el segundo párrafo del artículo 9, todos de la Ley Estatal de Educación. [Fe de erratas publicada en el P.O.E. No. 92 del 15 de noviembre de 2014]
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3392,7 +3392,7 @@ Publicado en el Periódico Oficial del Estado No. 38 del 10 de mayo de 2014
 
 ARTÍCULO CUARTO.- Se adiciona el artículo 8, con una nueva fracción XXI, de la Ley Estatal de Educación.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3462,7 +3462,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO CUADRAGÉSIMO TERCERO.- Se reforman los artículos 15-D; 51, fracción V; 105 y 136, fracción V de la Ley Estatal de Educación.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -3520,7 +3520,7 @@ Publicado en el Periódico Oficial del Estado No. 92 del 16 de noviembre de 2016
 
 ARTÍCULO ÚNICO.- Se ADICIONAN los párrafos segundo, tercero y cuarto al artículo 15-A de la Ley Estatal de Educación.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día primero de enero del año 2017.
 
@@ -3542,7 +3542,7 @@ Publicado en el Periódico Oficial del Estado No. 15 del 22 de febrero de 2017
 
 ARTÍCULO UNDÉCIMO.- Se reforma el artículo 169, fracción II de la Ley Estatal de Educación.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, de conformidad a lo dispuesto por el último párrafo del artículo 202 de la Constitución Política del Estado de Chihuahua.
 
@@ -3588,7 +3588,7 @@ Publicado en el Periódico Oficial del Estado No. 87 del 28 de octubre de 2020
 
 ARTÍCULO ÚNICO.- Se adiciona un artículo 62 BIS a la Ley Estatal de Educación.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3694,7 +3694,7 @@ ARTÍCULO SEGUNDO.- Se REFORMA el artículo 131, párrafo primero y fracción IV
 
 ARTÍCULO TERCERO.- Se ADICIONA al artículo 105, la fracción XIV, del Código Administrativo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3722,7 +3722,7 @@ Publicado en el Periódico Oficial del Estado No. 70 del 31 de agosto de 2024
 
 ARTÍCULO ÚNICO.- Se ADICIONA al artículo 93, la fracción VIII de la Ley Estatal de Educación.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3744,7 +3744,7 @@ Publicado en el Periódico Oficial del Estado No. 55 de 09 de julio de 2025
 
 ARTÍCULO ÚNICO.- Se adiciona al artículo 76, un segundo párrafo, de la Ley Estatal de Educación.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3766,7 +3766,7 @@ Publicado en el Periódico Oficial del Estado No. 55 del 09 de julio de 2025
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 8, fracción XXII, párrafo primero; y 170, y se adicionan a los artículos 8, fracción XXII, un párrafo segundo y 170, los párrafos cuarto y quinto; ambos de la Ley Estatal de Educación.
 
-A R T Í C U L O S T R A N S I T O R I O S
+**ARTÍCULOS TRANSITORIOS**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3790,7 +3790,7 @@ ARTÍCULO PRIMERO.- Se REFORMAN los artículos 4, fracción IX; y 10, fracción 
 
 ARTÍCULO SEGUNDO.- Se ADICIONAN a los artículos 8, la fracción XXVII, y 9, un segundo párrafo, ambos de la Ley Estatal de Educación.
 
-A R T Í C U L O S T R A N S I T O R I O S
+**ARTÍCULOS TRANSITORIOS**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3816,7 +3816,7 @@ ARTÍCULO PRIMERO.- Se REFORMAN los artículos 13, fracción XXXVIII; 14, segund
 
 ARTÍCULO SEGUNDO.- Se REFORMA el artículo 65, fracción IX de la Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Chihuahua.
 
-A R T Í C U L O S T R A N S I T O R I O S
+**ARTÍCULOS TRANSITORIOS**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3842,7 +3842,7 @@ ARTÍCULO PRIMERO.- Se ADICIONA el Capítulo V BIS, denominado Del Contenido Mí
 
 ARTÍCULO SEGUNDO.- Se ADICIONAN al artículo 14, los párrafos quinto y sexto; de la Ley Estatal de Educación.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3866,7 +3866,7 @@ Publicado en el Periódico oficial del Estado No. 52 del 01 de julio de 2026
 
 ARTÍCULO ÚNICO.- Se ADICIONA al artículo 13, la fracción LXI, de la Ley Estatal de Educación
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3970,37 +3970,37 @@ CAPÍTULO IX DERECHOS Y OBLIGACIONES | DEL 224 AL 234
 
 TRANSITORIOS | DEL PRIMERO AL CUARTO
 
-TRANSITORIOS DEL DECRETO No. 1158-04 | DEL PRIMERO AL SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 1158-04 | DEL PRIMERO AL SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. 879-07 VIII P.E. (REFORMA INTEGRAL) | DEL PRIMERO AL SÉPTIMO
+**TRANSITORIOS DEL DECRETO No. 879-07 VIII P.E. (REFORMA INTEGRAL) | DEL PRIMERO AL SÉPTIMO**
 
-TRANSITORIO DEL DECRETO No. 714-09 VI P.E. | ÚNICO
+**TRANSITORIO DEL DECRETO No. 714-09 VI P.E. | ÚNICO**
 
-TRANSITORIOS DEL DECRETO No. 1261-2010 XV P.E. | DEL PRIMERO AL SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 1261-2010 XV P.E. | DEL PRIMERO AL SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. 371-2011 II P.O. | DEL PRIMERO AL SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 371-2011 II P.O. | DEL PRIMERO AL SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. 1222-2013 II P.O. | DEL PRIMERO AL SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 1222-2013 II P.O. | DEL PRIMERO AL SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. 1206-2013 X P.E. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. 1206-2013 X P.E. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO No. 1360-2013 XIII P.E. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 1360-2013 XIII P.E. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. 1328-2013 XI P.E. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 1328-2013 XI P.E. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. 401-2014 II P.O. | DEL PRIMERO AL NOVENO
+**TRANSITORIOS DEL DECRETO No. 401-2014 II P.O. | DEL PRIMERO AL NOVENO**
 
-TRANSITORIOS DEL DECRETO No. 1201-2013 X P.E. | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO No. 1201-2013 X P.E. | DEL PRIMERO AL CUARTO**
 
-TRANSITORIOS DEL DECRETO No. 472-2014 II P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 472-2014 II P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. 996-2015 I P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 996-2015 I P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO**
 
-TRANSITORIOS DEL DECRETO No. 1557-2016 XXI P.E. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 1557-2016 XXI P.E. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.E. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.E. | DEL PRIMERO AL TERCERO**
 
 TRANSITORIOS DECRETO No. LXV/RFLE7/0755/2018 II P.O. | PRIMERO Y SEGUNDO
 
@@ -4010,11 +4010,11 @@ TRANSITORIOS DECRETO LXVI/RFLEY/1057/2021/XIV P.E. | DEL PRIMERO AL DÉCIMO
 
 TRANSITORIOS DECRETO LXVII/EXLEY/0811/2023 I P.O. | DEL PRIMERO AL QUINTO
 
-TRANSITORIOS DEL DECRETO LXVII/RFLEY/0885/2024 XIII P.E. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO LXVII/RFLEY/0885/2024 XIII P.E. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO LXVIII/RFLEY/0219/2025 II P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO LXVIII/RFLEY/0219/2025 II P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. LXVIII/RFLEY/0222/2025 II P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. LXVIII/RFLEY/0222/2025 II P.O. | PRIMERO Y SEGUNDO**
 
 TRANSITORIOS DEC. LXVIII/RFLEY/0278/2025 I P.O. | DEL PRIMERO AL TERCERO
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1969-09-20'
 ---
 
 # Ley que Crea la Escuela Secundaria Nocturna "Vicente Guerrero" del Pueblo de Becal Campeche

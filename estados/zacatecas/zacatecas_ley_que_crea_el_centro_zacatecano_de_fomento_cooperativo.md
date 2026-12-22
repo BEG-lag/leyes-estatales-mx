@@ -3,7 +3,7 @@ title: Ley que Crea el Centro Zacatecano de Fomento Cooperativo
 slug: zacatecas_ley_que_crea_el_centro_zacatecano_de_fomento_cooperativo
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '1987-01-15'
+last_reform: '1987-01-14'
 articles: 15
 source: https://www.congresozac.gob.mx/65/ley&cual=24&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas
@@ -174,6 +174,6 @@ EL SECRETARIO GENERAL DE GOBIERNO
 
 LIC. DANIEL DAVILA GARCIA.
 
-ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.
+**ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.**
 
 PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (14 DE ENERO DE 1987). PUBLICACION ORIGINAL.

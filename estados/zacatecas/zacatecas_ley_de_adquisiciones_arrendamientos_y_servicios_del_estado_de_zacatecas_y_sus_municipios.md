@@ -3,7 +3,7 @@ title: Ley de Adquisiciones, Arrendamientos y Servicios del Estado de Zacatecas 
 slug: zacatecas_ley_de_adquisiciones_arrendamientos_y_servicios_del_estado_de_zacatecas_y_sus_municipios
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2019-07-04'
+last_reform: '2019-07-03'
 articles: 159
 source: https://www.congresozac.gob.mx/65/ley&cual=233&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas
@@ -2263,6 +2263,8 @@ En los casos en que existan contratos derivados de los actos declarados nulos, d
 Desacato de la autoridad
 
 El desacato de las convocantes a las resoluciones y acuerdos que emita la Secretaría de la Función Pública o el órgano interno de control, en los procedimientos de inconformidad, será sancionado de acuerdo a lo previsto en la ley aplicable en materia de responsabilidades administrativas.
+
+## OTRAS DISPOSICIONES DEL DECRETO
 
 ARTÍCULO SEGUNDO. Se derogan los artículos 21 Bis y 21 Ter de la Ley de las Entidades Públicas Paraestatales, para quedar como sigue:
 

@@ -8,7 +8,7 @@ articles: 61
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20Estatal%20para%20Promover%20la%20Igualdad,%20Prevenir%20y%20Eliminar%20la%20Discriminaci%C3%B3n%20en%20el%20Estado%20de%20Jalisco-191126.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2023-10-26'
 ---
@@ -789,39 +789,39 @@ SEGUNDO. El Consejo para Prevenir y Eliminar la Discriminación en el Estado de 
 
 TERCERO. El Ejecutivo del Estado deberá emitir el reglamento de la presente ley dentro de los ciento veinte días naturales siguientes a la publicación del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25850
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25850**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25873
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25873**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27594
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27594**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27521
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27521**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27855
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27855**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27927
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27927**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27928
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27928**
 
 Único. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27760
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27760**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28388
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28388**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -829,15 +829,15 @@ SEGUNDO. Los ayuntamientos expedirán los ordenamientos municipales y reformas n
 
 TERCERO. A partir de la aprobación de la ley, se establece el periodo de un año para generar el Programa Estatal de la Cultura de Paz.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28409
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28409**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29210
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29210**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29249/LXIII/23
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29249/LXIII/23**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

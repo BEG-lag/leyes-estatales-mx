@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-09-12'
 ---
 
 # Ley que crea los Servicios de Salud
@@ -224,17 +225,17 @@ ARTICULO OCTAVO.- El organismo aplicará y respetará, en los términos previsto
 
 La Secretaría de la Contraloría General del Estado, en los términos del Acuerdo de Coordinación, se encargará de vigilar la recepción de los recursos federales que se aporten al organismo, su debida aplicación, así como la fiscalización y evaluación correspondiente.
 
-TRANSITORIO DEL DECRETO 169
+**TRANSITORIO DEL DECRETO 169**
 
 ARTÍCULO UNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIO DEL DECRETO 64
+**TRANSITORIO DEL DECRETO 64**
 
 ARTÍCULO PRIMERO.- El presente decreto entrara en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
 ARTÍCULO SEGUNDO.- El Titular del Poder Ejecutivo y los Ayuntamientos, deberán adecuar sus disposiciones reglamentarias a lo dispuesto en el presente Decreto, a más tardar, dentro de los ciento ochenta días naturales después de su entrada en vigor.
 
-TRANSITORIO DEL DECRETO 02
+**TRANSITORIO DEL DECRETO 02**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -252,7 +253,7 @@ DECRETO No. 64; B. O. No. 30, SECCIÓN III, de fecha 10 de octubre de 2019, que 
 
 DECRETO No. 02; B. O. No. 22, SECCIÓN II, de fecha 12 de septiembre de 2024, que reforma los artículos 1o y 8o, fracción IV.
 
-I N D I C E
+INDICE
 
 LEY QUE CREA LOS SERVICIOS DE SALUD DE SONORA 1
 

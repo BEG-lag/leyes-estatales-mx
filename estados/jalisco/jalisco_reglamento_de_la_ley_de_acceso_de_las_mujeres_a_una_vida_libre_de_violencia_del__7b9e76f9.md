@@ -8,7 +8,7 @@ articles: 76
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20de%20la%20Ley%20de%20Acceso%20de%20las%20Mujeres%20a%20una%20Vida%20Libre%20de%20Violencia.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2018-06-12'
 ---
@@ -673,7 +673,7 @@ Secretario General de Gobierno
 
 TABLA DE REFORMAS Y ADICIONES
 
-ARTÍCULOS TRANSITORIOS DEL ACU DIGELAG 02382018
+**ARTÍCULOS TRANSITORIOS DEL ACU DIGELAG 02382018**
 
 ARTÍCULO PRIMERO. El presente acuerdo entrará en vigor al día siguiente de su publicación
 
@@ -694,8 +694,6 @@ ARTÍCULO QUINTO. En virtud del cambio de administración pública estatal 2013 
 TABLA DE REFORMAS Y ADICIONES
 
 DIGELAG ACU 023/2018.- Se reforman, adicionan y derogan diversos artículos del Reglamento de la Ley de Acceso de las Mujeres a una Vida Libre de Violencia del Estado de Jalisco.- Jun. 12 de 2018 sec. IV.
-
-.
 
 REGLAMENTO DE LA LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL ESTADO DE JALISCO
 

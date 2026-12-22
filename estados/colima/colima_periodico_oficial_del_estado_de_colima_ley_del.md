@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2015-10-01'
 ---
 
 # Ley del Periódico Oficial del Estado de Colima
@@ -238,7 +239,7 @@ Todas las correcciones que sufra el periódico en su formato impreso, deberán r
 
 A quien sin la debida autorización, altere los textos y gráficos de la versión electrónica del Periódico Oficial, se le aplicarán las penas previstas en las leyes de la materia.
 
-###### Artículo 26.
+###### ARTÍCULO 26.
 
 El uso de los medios electrónicos en todas y cada una de las funciones del Periódico Oficial, será conforme a la Ley de Uso de Medios Electrónicos y Firma Electrónica para el Estado y el Reglamento de esa norma. Por lo tanto, la emisión del periódico oficial electrónico tendrá validez legal y carácter de documental pública.
 

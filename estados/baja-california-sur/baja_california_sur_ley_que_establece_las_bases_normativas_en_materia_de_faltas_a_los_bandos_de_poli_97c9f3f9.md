@@ -138,7 +138,7 @@ Compete a los Jueces Calificadores el Conocimiento de las Faltas de Policía y B
 
 Los Jueces Calificadores contarán con un Secretario y con el personal administrativo necesario para el despacho de sus funciones. El Secretario ejercerá las atribuciones asignadas legalmente al Juez en ausencia de éste.
 
-###### Artículo 18.
+###### ARTÍCULO 18.
 
 Para ser Juez Calificador se deberán reunir los siguientes requisitos:
 

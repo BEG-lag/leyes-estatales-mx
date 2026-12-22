@@ -8,7 +8,7 @@ articles: 111
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20VICTIMAS.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2023-03-23'
 ---
@@ -1871,8 +1871,6 @@ DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE; DIP. ROSA MARÍA TRIANA MARTÍNEZ, SEC
 
 DECRETO 338, LXVII LEGISLATURA, PERIODICO OFICIAL No. 104 DE FECHA 28 DE DICIEMBRE DE 2017.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 221, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 104 BIS DE FECHA 29 DE DICIEMBRE DE 2019.
 
 ÚNICO.- Se reforman los artículos 37 en sus fracciones XXXIII y XXXVIII y se reforma el segundo párrafo del artículo 80 de la Ley de Víctimas del Estado de Durango.
@@ -1888,8 +1886,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (27) veintisiete días del mes de noviembre del año (2019) dos mil diecinueve.
 
 DIP. CINTHYA LETICIA MARTELL NEVÁREZ, PRESIDENTA; DIP. ELIA DEL CARMEN TOVAR VALERO, SECRETARIA; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA. RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 333, LXIX LEGISLATURA, PERIODICO OFICIAL No. 24 DE FECHA 23 DE MARZO DE 2023.
 

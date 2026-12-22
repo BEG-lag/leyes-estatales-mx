@@ -3,7 +3,7 @@ title: Ley de Aparcería Agrícola del Estado de Nuevo Leon
 slug: nuevo_leon_ley_de_aparceria_agricola_del_estado_de_nuevo_leon
 kind: ley
 jurisdiction: Nuevo León
-last_reform: '1940-12-04'
+last_reform: '2021-02-01'
 articles: 42
 source: https://www.hcnl.gob.mx/trabajo_legislativo/leyes/pdf/LEY%20DE%20APARCERIA%20AGRICOLA%20DEL%20ESTADO%20DE%20NUEVO%20LEON.doc
 publisher: H. Congreso del Estado de Nuevo León

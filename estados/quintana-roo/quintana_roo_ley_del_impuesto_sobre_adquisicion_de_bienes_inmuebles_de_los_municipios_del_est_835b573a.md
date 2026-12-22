@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-12-27'
 ---
 
 # Ley del Impuesto sobre Adquisición de Bienes Inmuebles de los Municipios del Estado de Quintana Roo
@@ -176,7 +177,7 @@ Lic. José Antonio Meckler Aguilera. Lic. José de la Peña Ruíz de Chávez. AR
 
 DECRETO 148 DE LA XIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 30 DE OCTUBRE DE 2012.
 
-ARTÍCULO TRANSITORIO:
+**ARTÍCULO TRANSITORIO:**
 
 ÚNICO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 

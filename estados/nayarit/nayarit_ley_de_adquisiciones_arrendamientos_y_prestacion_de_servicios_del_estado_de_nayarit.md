@@ -2118,7 +2118,7 @@ Y en cumplimiento a lo dispuesto en la Fracción II del Artículo 69 de la Const
 
 P.O. 24 DE MAYO DE 2023
 
-PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial, Órgano del Gobierno del Estado de Nayarit.
 
 SEGUNDO. Las menciones contenidas en otras leyes, reglamentos y en general en cualquier disposición, respecto del Instituto de Adquisiciones, Arrendamientos y Prestación de Servicios (INAPS, de la cual se reforman sus siglas en virtud del presente Decreto, deberán entenderse referidas a INAAPS. Todos los documentos públicos o privados que se hayan expedido previamente a la entrada en vigor del presente Decreto y que hagan referencia al INAPS, deberán entenderse hechas a INAAPS, por lo tanto, seguirán teniendo plena validez. Aquellos que se deban emitir posteriormente a la entrada en vigor del presente Decreto, deberán referirse expresamente a INAAPS.
 

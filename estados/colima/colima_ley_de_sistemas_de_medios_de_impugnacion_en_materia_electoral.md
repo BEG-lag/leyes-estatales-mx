@@ -1,5 +1,5 @@
 ---
-title: Ley de Sistemas de Medios de Impugnación en Materia Electoral
+title: Ley Estatal del Sistema de Medios de Impugnación en Materia Electoral
 slug: colima_ley_de_sistemas_de_medios_de_impugnacion_en_materia_electoral
 kind: ley
 jurisdiction: Colima
@@ -8,11 +8,12 @@ articles: 79
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/sistema_medios_impugnacion_06jul2026_.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2005-08-31'
 ---
 
-# Ley de Sistemas de Medios de Impugnación en Materia Electoral
+# Ley Estatal del Sistema de Medios de Impugnación en Materia Electoral
 
 ## LIBRO PRIMERO · Del sistema de medios de impugnación
 

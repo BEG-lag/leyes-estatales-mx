@@ -4,18 +4,46 @@ slug: ciudad_de_mexico_ley_de_cultura_civica_de_la_ciudad_de_mexico
 kind: ley
 jurisdiction: Ciudad de México
 last_reform: '2023-03-01'
-articles: 136
+articles: 142
 source: https://www.congresocdmx.gob.mx/archivo-2d138a1bf3bd98b883c46c3572754fad44a97a75.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 3
-  duplicated: 0
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2023-03-01'
+pending_reforms:
+- published: '2025-08-27'
+  gazette: Gaceta Oficial de la Ciudad de México
+  articles:
+  - '3'
+  - 28 Bis
+  - '31'
+  - '32'
+  - '82'
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-12-25'
+  articles:
+  - '26'
+- published: '2026-07-23'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-24'
+  articles:
+  - '44'
+- published: '2026-08-21'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-08-22'
+  articles:
+  - '31'
+  - '32'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 21-08-2026 que este texto no incluye.
 ---
 
 # Ley de Cultura Cívica de la Ciudad de México
+
+### TÍTULO PRIMERO · DISPOSICIONES PRELIMINARES
+
+#### CAPÍTULO I · DISPOSICIONES GENERALES
 
 ###### Artículo 1.
 
@@ -189,7 +217,7 @@ VI. La Dirección, y
 
 VII. Los Juzgados.
 
-C A P Í T U L O I I A T R I B U C I O N E S D E L A S A U T O R I D A D E S
+#### CAPÍTULO II · ATRIBUCIONES DE LAS AUTORIDADES
 
 ###### Artículo 8.
 
@@ -315,7 +343,9 @@ VII. Recibir para su guarda y destino correspondiente, los documentos y objetos 
 
 VIII. Las demás funciones que le confiera la Ley y otras disposiciones legales.
 
-T Í T U L O S E G U N D O D E L A C U L T U R A C Í V I C A Y D E L A P A R T I C I P A C I Ó N V E C I N A L C A P Í T U L O I D E L A C U L T U R A C Í V I C A
+### TÍTULO SEGUNDO · DE LA CULTURA CÍVICA Y DE LA PARTICIPACIÓN VECINAL
+
+#### CAPÍTULO I · DE LA CULTURA CÍVICA
 
 ###### Artículo 14.
 
@@ -409,7 +439,7 @@ VII. Preservar y difundir el patrimonio cultural de la Ciudad de México.
 
 En el caso de las expresiones artísticas o culturales, éstas deberán estar debidamente registradas ante la autoridad competente y tener el permiso correspondiente para el uso del espacio público.
 
-C A P Í T U L O I I D E L A P A R T I C I P A C I Ó N V E C I N A L
+#### CAPÍTULO II · DE LA PARTICIPACIÓN VECINAL
 
 ###### Artículo 18.
 
@@ -461,7 +491,9 @@ Las Personas Juzgadoras y Secretarias, otorgarán las facilidades necesarias par
 
 Las Personas Juzgadoras y Secretarias, conforme a los ordenamientos jurídicos aplicables, garantizarán el derecho de expresión de los grupos artísticos o culturales que estén debidamente acreditados ante la autoridad competente.
 
-T Í T U L O T E R C E R O I N F R A C C I O N E S , S A N C I O N E S Y D E L T R A B A J O A F A V O R D E L A C O M U N I D A D C A P Í T U L O I D E L A S I N F R A C C I O N E S
+### TÍTULO TERCERO · INFRACCIONES, SANCIONES Y DEL TRABAJO A FAVOR DE LA COMUNIDAD
+
+#### CAPÍTULO I · DE LAS INFRACCIONES
 
 ###### Artículo 26.
 
@@ -493,7 +525,11 @@ X. Realizar la exhibición de órganos sexuales con la intención de molestar o 
 
 XI. Vejar, intimidar, maltratar físicamente o incitar a la violencia contra un integrante de las instituciones de Seguridad Ciudadana.
 
-*Reforma publicada en la GOCDMX el 15 de junio de 2022 Artículo 27.- Son infracciones contra la tranquilidad de las personas:*
+*Reforma publicada en la GOCDMX el 15 de junio de 2022*
+
+###### Artículo 27.
+
+Son infracciones contra la tranquilidad de las personas:
 
 I. Prestar algún servicio sin que le sea solicitado y coaccionar de cualquier manera a quien lo reciba para obtener un pago por el mismo. La presentación del infractor sólo procederá por queja previa;
 
@@ -553,7 +589,11 @@ Si con los elementos de prueba ofrecidos por las partes a la Persona Juzgadora n
 
 XVIII. Cometer las personas conductoras de vehículos motorizados, ya sea por acción u omisión, infracciones en materia de tránsito que atenten contra la seguridad vial de las personas, que sean captados por los sistemas tecnológicos de la Ciudad de México encargados de detectar dichas conductas; y
 
-XIX. Llevar los conductores del servicio de transporte público al interior del vehículo, a personas que los acompañen y que no sean usuarios, que los auxilien en el cobro del pasaje o a invitar a subirse a los usuarios o a distribuirse en la unidad, que obstaculicen el paso a los usuarios. Artículo. 29.- Son infracciones contra el entorno urbano de la Ciudad:
+XIX. Llevar los conductores del servicio de transporte público al interior del vehículo, a personas que los acompañen y que no sean usuarios, que los auxilien en el cobro del pasaje o a invitar a subirse a los usuarios o a distribuirse en la unidad, que obstaculicen el paso a los usuarios.
+
+###### Artículo 29.
+
+Son infracciones contra el entorno urbano de la Ciudad:
 
 I. Abstenerse de recoger del espacio público, las heces de un animal su propiedad o bajo su custodia, así como tirar o abandonar dichos desechos fuera de los contenedores;
 
@@ -591,9 +631,11 @@ XVI. Abandonar en la vía pública a un animal de compañía, esta conducta, ade
 
 *Reforma publicada en la GOCDMX el 01 de marzo de 2023*
 
-C A P Í T U L O I I D E L A S S A N C I O N E S
+#### CAPÍTULO II · DE LAS SANCIONES
 
-Articulo. 30.- Las sanciones aplicables a las infracciones cívicas son:
+###### Articulo 30.
+
+Las sanciones aplicables a las infracciones cívicas son:
 
 I. Amonestación;
 
@@ -681,7 +723,9 @@ g) Multa por el equivalente de 2116 veces la Unidad de Medida y hasta por el mon
 
 Sólo se conmutará el arresto, si además de los requisitos que señala la Ley, cuando la persona conductora responsable acredite su domicilio, señale domicilio en la Ciudad de México para oír y recibir notificaciones y mencione en su caso, el domicilio del la persona propietaria del vehículo.
 
-Artículo. 34.- Las sanciones por infracciones en materia de tránsito establecidas en la fracción XVIII del artículo 28 de esta Ley, serán a través de multa, amonestaciones, cursos en línea, sensibilización presencial, cursos, talleres, trabajos a favor de la comunidad, remisión de vehículos a depósito y puntos de penalización a la licencia, en términos de lo dispuesto por el Reglamento de Tránsito de la Ciudad de México.
+###### Artículo 34.
+
+Las sanciones por infracciones en materia de tránsito establecidas en la fracción XVIII del artículo 28 de esta Ley, serán a través de multa, amonestaciones, cursos en línea, sensibilización presencial, cursos, talleres, trabajos a favor de la comunidad, remisión de vehículos a depósito y puntos de penalización a la licencia, en términos de lo dispuesto por el Reglamento de Tránsito de la Ciudad de México.
 
 En lo que respecta a los instrumentos tecnológicos de medición que sean utilizados para el levantamiento de infracciones, estos deberán de ser calibrados conforme a las especificaciones del fabricante, y debidamente certificados en los términos de la Ley Federal sobre Metrología y Normalización por un ente certificador acreditado ante la entidad Mexicana de Acreditación, o bien por el Centro Nacional de Metrología.
 
@@ -717,7 +761,7 @@ En todos los casos y para efecto de la individualización de la sanción, la Per
 
 Se entiende por reincidencia, la comisión de infracciones contenidas en la presente Ley y por dos o más veces, en un período que no exceda de seis meses, en este caso, la persona infractora no podrá gozar del beneficio de conmutar el arresto por multa. Para la determinación de la reincidencia, la Persona Juzgadora deberá consultar el registro de personas infractoras.
 
-C A P Í T U L O I I I D E L T R A B A J O E N F A V O R D E L A C O M U N I D A D
+#### CAPÍTULO III · DEL TRABAJO EN FAVOR DE LA COMUNIDAD
 
 ###### Artículo 41.
 
@@ -767,7 +811,13 @@ El trabajo en favor de la comunidad se llevarán a cabo bajo la supervisión de 
 
 En el supuesto de que la persona infractora no realice el trabajo en favor de la comunidad, la Persona Juzgadora emitirá la orden de presentación a efecto de que la sanción impuesta sea ejecutada de inmediato.
 
-T Í T U L O C U A R T O P R O C E D I M I E N T O S C A P Í T U L O I D I S P O S I C I O N E S C O M U N E S Artículo.47.- Las personas probables infractores tienen derecho a:
+### TÍTULO CUARTO · PROCEDIMIENTOS
+
+#### CAPÍTULO I · DISPOSICIONES COMUNES
+
+###### Artículo 47.
+
+Las personas probables infractores tienen derecho a:
 
 I. Que se le informe en todo momento, los hechos que se le atribuyen y los derechos que le asisten; le sean leídos los derechos contemplados por el artículo 20 de la Constitución Política de los Estados Unidos Mexicanos y la Constitución Política de la Ciudad de México;
 
@@ -925,7 +975,7 @@ II. Arresto hasta por 12 horas; y
 
 III. Auxilio de la fuerza pública.
 
-C A P Í T U L O I I P R O C E D I M I E N T O P O R P R E S E N T A C I O N D E L A P E R S O N A P R O B A B L E I N F R A C T O R A
+#### CAPÍTULO II · PROCEDIMIENTO POR PRESENTACION DE LA PERSONA PROBABLE INFRACTORA
 
 ###### Artículo 64.
 
@@ -1017,7 +1067,7 @@ Cuando comparezca la Persona Probable Infractora ante la Persona Juzgadora, ést
 
 Si la Persona Probable Infractora solicita comunicarse con persona que le asista y defienda, la Persona Juzgadora suspenderá el procedimiento, dándole dentro del juzgado las facilidades necesarias y le concederá un plazo que no excederá de dos horas para que se presente a la Persona Defensora o persona que le asista. Si ésta no se presenta la Persona Juzgadora le nombrará una Persona Defensora de Oficio o, a solicitud de la Persona Probable Infractora, ésta podrá defenderse por sí misma, salvo que se trate de Personas Menores de Edad o Personas con Discapacidad.
 
-C A P Í T U L O I I I M E D I A C I Ó N C O M U N I T A R I A
+#### CAPÍTULO III · MEDIACIÓN COMUNITARIA
 
 ###### Artículo 75.
 
@@ -1097,7 +1147,7 @@ Asimismo, apoyará a las autoridades de la Alcaldía en las negociaciones que se
 
 El procedimiento de mediación comunitaria se desahogará en un máximo de tres días. En el caso de no arribar a una solución y deseen las partes acudir con la Persona Juzgadora, la Persona Mediadora las canalizará con la Persona Juzgadora a efecto de iniciar el procedimiento que corresponda. La Persona Juzgadora determinará lo conducente.
 
-C A P Í T U L O I V P R O C E D I M I E N T O P O R Q U E J A
+#### CAPÍTULO IV · PROCEDIMIENTO POR QUEJA
 
 ###### Artículo 82.
 
@@ -1217,7 +1267,7 @@ En el caso de que derivado de un conflicto familiar o conyugal la persona ofendi
 
 La Persona Juzgadora canalizará mediante oficio, a las personas involucradas a las instituciones públicas especializadas.
 
-C A P Í T U L O V P R O C E D I M I E N T O E N C A S O S D E D A Ñ O C U L P O S O C A U S A D O C O N M O T I V O D E L T R Á N S I T O D E V E H Í C U L O S
+#### CAPÍTULO V · PROCEDIMIENTO EN CASOS DE DAÑO CULPOSO CAUSADO CON MOTIVO DEL TRÁNSITO DE VEHÍCULOS
 
 ###### Artículo 97.
 
@@ -1279,7 +1329,11 @@ Si la persona agraviada manifestara su voluntad de no presentar su demanda en es
 
 En cualquier caso, la Persona Juzgadora, expedirá a la parte que lo solicite, copia certificada de las actuaciones realizadas ante ella.
 
-C A P Í T U L O V I D E L P R O C E D I M I E N T O P O R I N F R A C C I O N E S E N M A T E R I A D E T R Á N S I T O Artículo 105.- El procedimiento para las infracciones en materia de tránsito podrá hacerse:
+#### CAPÍTULO VI · DEL PROCEDIMIENTO POR INFRACCIONES EN MATERIA DE TRÁNSITO
+
+###### Artículo 105.
+
+El procedimiento para las infracciones en materia de tránsito podrá hacerse:
 
 I. Por vía electrónica, cuando la persona ciudadana otorgue la autorización para que le sean notificadas por esta vía las infracciones que hubiese cometido, así como el procedimiento administrativo correspondiente;
 
@@ -1325,7 +1379,9 @@ II. La Persona Juzgadora enviará vía correo ordinario a las Personas Probables
 
 III. En caso de que el Persona Probable Infractora opte por el procedimiento Ordinario tendrá diez días hábiles para hacer por escrito sus manifestaciones y presentar las pruebas que considere adecuadas, vencido ese término la Persona Juzgadora emitirá su resolución, notificando por correo ordinario la misma.
 
-T Í T U L O Q U I N T O D E L C O N S E J O D E J U S T I C I A C Í V I C A C A P Í T U L O Ú N I C O
+### TÍTULO QUINTO · DEL CONSEJO DE JUSTICIA CÍVICA
+
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 108.
 
@@ -1363,7 +1419,9 @@ Las personas Consejeras señalados en las fracciones V y VII del artículo anter
 
 En el caso de la fracción IX del artículo anterior las personas serán nombradas y removidas por las personas titulares de la Alcaldía.
 
-T Í T U L O S E X T O D E L A O R G A N I Z A C I Ó N A D M I N I S T R A T I V A C A P I T U L O I J U Z G A D O S C Í V I C O S
+### TÍTULO SEXTO · DE LA ORGANIZACIÓN ADMINISTRATIVA
+
+#### CAPITULO I · JUZGADOS CÍVICOS
 
 ###### Artículo 111.
 
@@ -1507,7 +1565,7 @@ La remuneración de las Personas Secretarias será equivalente al menos a la cat
 
 La Persona Médica emitirá los dictámenes de su competencia, prestará la atención médica de emergencia, llevará un Registro de Certificaciones Médicas y en general, realizará las tareas que, acordes con su profesión, requiera la Persona Juez en ejercicio de sus funciones.
 
-C A P Í T U L O I I P R O F E S I O N A L I Z A C I Ó N D E L A S P E R S O N A S J U E C E S Y S E C R E T A R I O S D E L O S J U Z G A D O S C Í V I C O S
+#### CAPÍTULO II · PROFESIONALIZACIÓN DE LAS PERSONAS JUECES Y SECRETARIOS DE LOS JUZGADOS CÍVICOS
 
 ###### Artículo 127.
 
@@ -1557,7 +1615,7 @@ IV. No haber sido suspendida o inhabilitada para el desempeño de un cargo públ
 
 V. Acreditar los exámenes correspondientes y el curso.
 
-C A P Í T U L O I I I D E L A S U P E R V I S I Ó N A L O S J U Z G A D O S
+#### CAPÍTULO III · DE LA SUPERVISIÓN A LOS JUZGADOS
 
 ###### Artículo 131.
 
@@ -1619,7 +1677,9 @@ La Dirección se allegará de las pruebas conducentes y ordenará la práctica d
 
 En caso de presumirse que el personal del Juzgado actuó con injusticia manifiesta o arbitraria, o violación a las disposiciones de esta Ley y demás disposiciones legales aplicables, la Dirección lo hará del conocimiento a la Secretaría de la Contraloría General de la Ciudad de México y dará vista en su caso, al Ministerio Público.
 
-T Í T U L O S É P T I M O R E G I S T R O D E P E R S O N A S I N F R A C T O R A S C A P Í T U L O Ú N I C O
+### TÍTULO SÉPTIMO · REGISTRO DE PERSONAS INFRACTORAS
+
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 138.
 
@@ -1655,7 +1715,9 @@ La información contenida en el Registro de Personas Infractoras tendrá por obj
 
 Con el fin de asegurar las condiciones de seguridad sobre manejo y acceso a la información del Registro de Personas Infractoras, los responsables de inscribir y los de proporcionar la información deberán tener claves confidenciales a fin de que quede debida constancia de cualquier movimiento de asientos, consultas y otorgamiento de información.
 
-T R A N S I T O R I O S PRIMERO. Publíquese en la Gaceta Oficial de la Ciudad de México.
+## TRANSITORIOS
+
+PRIMERO. Publíquese en la Gaceta Oficial de la Ciudad de México.
 
 SEGUNDO. La presente Ley entrará en vigor al día siguiente de su publicación.
 
@@ -1673,13 +1735,13 @@ Las Alcaldías deberán llevar a cabo las modificaciones necesarias conforme a l
 
 OCTAVO.- La Jefatura de Gobierno contará con 120 días para expedir el reglamento de esta Ley.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA LOS ARTÍCULOS 26, 27 Y 32 DEL DECRETO POR EL QUE SE EXPIDE LA LEY DE CULTURA CÍVICA DE LA CIUDAD DE MÉXICO Y SE ABROGA LA LEY DE CULTURA CÍVICA DE LA CIUDAD DE MÉXICO, DEL 29 DE DICIEMBRE DE 2017, PUBLICADO EN LA GACETA EL DÍA 07 DE JUNIO DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA LOS ARTÍCULOS 26, 27 Y 32 DEL DECRETO POR EL QUE SE EXPIDE LA LEY DE CULTURA CÍVICA DE LA CIUDAD DE MÉXICO Y SE ABROGA LA LEY DE CULTURA CÍVICA DE LA CIUDAD DE MÉXICO, DEL 29 DE DICIEMBRE DE 2017, PUBLICADO EN LA GACETA EL DÍA 07 DE JUNIO DE 2019.**
 
 ÚNICO. Remítase a la Jefa de Gobierno, para su conocimiento y efectos legales.
 
 Palacio Legislativo del Congreso de la Ciudad de México, a los catorce días del mes de marzo del año dos mil diecinueve.- POR LA MESA DIRECTIVA.- DIPUTADO JOSÉ DE JESÚS MARTÍN DEL CAMPO CASTAÑEDA, PRESIDENTE.- DIPUTADA ISABELA ROSALES HERRERA, SECRETARIA.- DIPUTADA ANA PATRICIA BAEZ GUERRERO, SECRETARIA.- (Firmas)
 
-TRANSITORIOS DEL DECRETO POR EL SE REFORMAN Y ADICIONAN, DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL DEL DISTRITO FEDERAL Y DE LA LEY DE CULTURA CÍVICA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFIFICAL DE LA CIUDAD DE MÉXICO EL 1° DE AGOSTO DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL SE REFORMAN Y ADICIONAN, DIVERSAS DISPOSICIONES DEL CÓDIGO PENAL DEL DISTRITO FEDERAL Y DE LA LEY DE CULTURA CÍVICA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFIFICAL DE LA CIUDAD DE MÉXICO EL 1° DE AGOSTO DE 2019.**
 
 PRIMERO: El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1687,7 +1749,7 @@ SEGUNDO: Publíquese en la Gaceta Oficial de la Ciudad de México.
 
 Palacio Legislativo del Congreso de la Ciudad de México, a los treinta días del mes de julio del año dos mil diecinueve.- POR LA MESA DIRECTIVA.-DIPUTADO JOSÉ DE JESÚS MARTÍN DEL CAMPO CASTAÑEDA,PRESIDENTE.- DIPUTADA ISABELA ROSALES HERRERA, SECRETARIA.- DIPUTADA ANA PATRICIA BAEZ GUERRERO, SECRETARIA.- (Firmas) Con fundamento en lo dispuesto por los artículos 122, Apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2, 3, fracciones XVII y XVIII, 7, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, el primer día del mes de agosto del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- LA SECRETARIA DE LAS MUJERES, GABRIELA RODRÍGUEZ RAMÍREZ.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, JESÚS ORTA MARTÍNEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA EL ARTÍCULO 206 DEL CÓDIGO PENAL PARA EL DISTRITO FEDERAL. SE REFORMA EL ARTICULO 12 DE LA LEY PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN DE LA CIUDAD DE MÉXICO. SE MODIFICA LA FRACCIÓN I DEL ARTÍCULO 26 DE LA LEY DE CULTURA CÍVICA DE LA CIUDAD DE MÉXICO. SE MODIFICA EL PRIMER PÁRRAFO DEL ARTÍCULO 10, 65 Y 66 PÁRRAFO PRIMERO Y SE ADICIONA LA FRACCIÓN VIII BIS, AL APARTADO A, DEL ARTÍCULO 10, TODOS DE LA LEY DE ESTABLECIMIENTOS MERCANTILES PARA LA CIUDAD DE MÉXICO. SE MODIFICA EL PÁRRAFO PRIMERO DEL ARTÍCULO 7 Y SE LE ADICIONA LA FRACCIÓN I BIS AL ARTÍCULO 49, TODOS DE LA LEY DE RESPONSABILIDADES ADMINISTRATIVAS DE LA CIUDAD DE MÉXICO. SE MODIFICA EL PRIMER PÁRRAFO Y SE ADICIONA LA FRACCIÓN III BIS, AMBAS AL ARTÍCULO 5 DE LA LEY DE PROTECCIÓN Y FOMENTO AL EMPLEO DEL DISTRITO FEDERAL. Y SE ADICIONA LA FRACCIÓN XXXVIII BIS AL ARTÍCULO 9, LA FRACCIÓN VII AL ARTÍCULO 77, LA FRACCIÓN XI AL ARTÍCULO 86, LA FRACCIÓN XIX AL ARTÍCULO 129, Y SE MODIFICAN LAS FRACCIONES V Y VI DEL ARTÍCULO 77, LAS FRACCIONES IX Y X DEL ARTÍCULO 86, EL ARTÍCULO 117, LAS FRACCIONES XVII Y XVIII DEL ARTÍCULO 129, TODOS DE LA LEY DE EDUCACIÓN DE LA CIUDAD DE MÉXICO; PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 15 DE JUNIO DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA EL ARTÍCULO 206 DEL CÓDIGO PENAL PARA EL DISTRITO FEDERAL. SE REFORMA EL ARTICULO 12 DE LA LEY PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN DE LA CIUDAD DE MÉXICO. SE MODIFICA LA FRACCIÓN I DEL ARTÍCULO 26 DE LA LEY DE CULTURA CÍVICA DE LA CIUDAD DE MÉXICO. SE MODIFICA EL PRIMER PÁRRAFO DEL ARTÍCULO 10, 65 Y 66 PÁRRAFO PRIMERO Y SE ADICIONA LA FRACCIÓN VIII BIS, AL APARTADO A, DEL ARTÍCULO 10, TODOS DE LA LEY DE ESTABLECIMIENTOS MERCANTILES PARA LA CIUDAD DE MÉXICO. SE MODIFICA EL PÁRRAFO PRIMERO DEL ARTÍCULO 7 Y SE LE ADICIONA LA FRACCIÓN I BIS AL ARTÍCULO 49, TODOS DE LA LEY DE RESPONSABILIDADES ADMINISTRATIVAS DE LA CIUDAD DE MÉXICO. SE MODIFICA EL PRIMER PÁRRAFO Y SE ADICIONA LA FRACCIÓN III BIS, AMBAS AL ARTÍCULO 5 DE LA LEY DE PROTECCIÓN Y FOMENTO AL EMPLEO DEL DISTRITO FEDERAL. Y SE ADICIONA LA FRACCIÓN XXXVIII BIS AL ARTÍCULO 9, LA FRACCIÓN VII AL ARTÍCULO 77, LA FRACCIÓN XI AL ARTÍCULO 86, LA FRACCIÓN XIX AL ARTÍCULO 129, Y SE MODIFICAN LAS FRACCIONES V Y VI DEL ARTÍCULO 77, LAS FRACCIONES IX Y X DEL ARTÍCULO 86, EL ARTÍCULO 117, LAS FRACCIONES XVII Y XVIII DEL ARTÍCULO 129, TODOS DE LA LEY DE EDUCACIÓN DE LA CIUDAD DE MÉXICO; PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 15 DE JUNIO DE 2022.**
 
 Primero. - Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1695,7 +1757,7 @@ Segundo. - El presente Decreto entrará en vigor al día siguiente al de su publ
 
 Palacio Legislativo del Congreso de la Ciudad de México, a los nueve días del mes de junio del año dos mil veintidós. POR LA MESA DIRECTIVA, DIPUTADO HÉCTOR DIAZ POLANCO, PRESIDENTE.- DIPUTADA MARCELA FUENTE CASTILLO, SECRETARIA.- DIPUTADA FRIDA JIMENA GUILLÉN ORTIZ, SECRETARIA.- (Firmas) Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los catorce días del mes de junio del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL SECRETARIO DE LA CONTRALORÍA GENERAL, JUAN JOSÉ SERRANO MENDOZA.- FIRMA.- LA SECRETARIA DE CULTURA, CLAUDIA STELLA CURIEL DE ICAZA.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, FADLALA AKABANI HNEIDE.- FIRMA.- LA SECRETARIA DE EDUCACIÓN, CIENCIA, TECNOLOGÍA E INNOVACIÓN, ROSAURA RUIZ GUTIÉRREZ.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, CARLOS ALBERTO ULLOA PÉREZ.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA.- LA SECRETARIA DE LAS MUJERES, INGRID GÓMEZ SARACÍBAR.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, JESÚS ANTONIO ESTEVA MEDINA.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LAURA ITA ANDEHUI RUIZ MONDRAGÓN.- FIRMA.- LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO, JOSÉ LUIS RODRÍGUEZ DÍAZ DE LEÓN.- FIRMA.- LA SECRETARIA DE TURISMO, REBECA OLIVIA SÁNCHEZ SANDÍN.- FIRMA.- EL CONSEJERO JURÍDICO, NÉSTOR VARGAS SOLANO.- FIRMA.-
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE DEROGA LA FRACCIÓN III DEL ARTÍCULO 28; SE MODIFICA EL PÁRRAFO SEGUNDO Y SE ADICIONAN LOS PÁRRAFOS TERCERO, CUARTO, QUINTO Y SEXTO, RECORRIÉNDOSE LOS DEMÁS EN SU ORDEN, DEL ARTÍCULO 53 DE LA LEY DE CULTURA CÍVICA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 12 DE DICIEMBRE DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE DEROGA LA FRACCIÓN III DEL ARTÍCULO 28; SE MODIFICA EL PÁRRAFO SEGUNDO Y SE ADICIONAN LOS PÁRRAFOS TERCERO, CUARTO, QUINTO Y SEXTO, RECORRIÉNDOSE LOS DEMÁS EN SU ORDEN, DEL ARTÍCULO 53 DE LA LEY DE CULTURA CÍVICA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 12 DE DICIEMBRE DE 2022.**
 
 Primero. - Remítase a la persona Titular de la Jefatura de Gobierno de la Ciudad de México, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1705,7 +1767,7 @@ Tercero. - Se derogan las disposiciones que se opongan al presente ordenamiento.
 
 Palacio Legislativo del Congreso de la Ciudad de México, a los quince días del mes de noviembre del año dos mil veintidós.- POR LA MESA DIRECTIVA.- DIPUTADO FAUSTO MANUEL ZAMORANO ESPARZA, PRESIDENTE.- DIPUTADA MARCELA FUENTE CASTILLO, SECRETARIA.- DIPUTADA MARIA GABRIELA SALIDO MAGOS, SECRETARIA.- (Firmas) Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los nueve días del mes de diciembre del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.- EL CONSEJERO JURÍDICO Y DE SERVICIOS LEGALES, NÉSTOR VARGAS SOLANO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE SE ADICIONAN LOS ARTÍCULOS 226 BIS, 226 TER, 350 QUÁTER Y 350 QUINQUIES, ASÍ COMO UN PÁRRAFO CUARTO Y QUINTO RECORRIÉNDOSE EL SUBSECUENTE DEL ARTÍCULO 350 TER; ASIMISMO, SE REFORMAN LOS ARTÍCULOS 350 BIS Y 350 TER; TODOS DEL CÓDIGO PENAL PARA EL DISTRITO FEDERAL. SE REFORMAN LAS FRACCIONES III Y IX DEL ARTÍCULO 24, EL PÁRRAFO SEGUNDO DEL ARTÍCULO 24 BIS, LAS FRACCIONES XXIV Y XXV DEL ARTÍCULO 25, LA FRACCIÓN III DEL ARTÍCULO 63, LA FRACCIÓN I Y LOS INCISOS B) Y C) DE LA FRACCIÓN III DEL ARTÍCULO 65; ASIMISMO; SE ADICIONAN LAS FRACCIONES X Y XI RECORRIÉNDOSE LAS SUBSECUENTES, AL ARTÍCULO 24, UN PÁRRAFO TERCERO AL ARTÍCULO 24 BIS, LAS FRACCIONES XXVI, XXVII Y XXVIII AL ARTÍCULO 25; UNA FRACCIÓN III BIS AL ARTÍCULO 63; Y EL INCISO D) A LA FRACCIÓN III DEL ARTÍCULO 65, TODOS DE LA LEY DE PROTECCIÓN A LOS ANIMALES DE LA CIUDAD DE MÉXICO. SE REFORMAN LAS FRACCIONES XIV Y XV, SE ADICIONA LA FRACCIÓN XVI, TODOS DEL ARTÍCULO 29, SE REFORMA EL NUMERAL 29 DEL ARTÍCULO 32 DE LA LEY DE CULTURA CÍVICA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 1 DE MARZO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE SE ADICIONAN LOS ARTÍCULOS 226 BIS, 226 TER, 350 QUÁTER Y 350 QUINQUIES, ASÍ COMO UN PÁRRAFO CUARTO Y QUINTO RECORRIÉNDOSE EL SUBSECUENTE DEL ARTÍCULO 350 TER; ASIMISMO, SE REFORMAN LOS ARTÍCULOS 350 BIS Y 350 TER; TODOS DEL CÓDIGO PENAL PARA EL DISTRITO FEDERAL. SE REFORMAN LAS FRACCIONES III Y IX DEL ARTÍCULO 24, EL PÁRRAFO SEGUNDO DEL ARTÍCULO 24 BIS, LAS FRACCIONES XXIV Y XXV DEL ARTÍCULO 25, LA FRACCIÓN III DEL ARTÍCULO 63, LA FRACCIÓN I Y LOS INCISOS B) Y C) DE LA FRACCIÓN III DEL ARTÍCULO 65; ASIMISMO; SE ADICIONAN LAS FRACCIONES X Y XI RECORRIÉNDOSE LAS SUBSECUENTES, AL ARTÍCULO 24, UN PÁRRAFO TERCERO AL ARTÍCULO 24 BIS, LAS FRACCIONES XXVI, XXVII Y XXVIII AL ARTÍCULO 25; UNA FRACCIÓN III BIS AL ARTÍCULO 63; Y EL INCISO D) A LA FRACCIÓN III DEL ARTÍCULO 65, TODOS DE LA LEY DE PROTECCIÓN A LOS ANIMALES DE LA CIUDAD DE MÉXICO. SE REFORMAN LAS FRACCIONES XIV Y XV, SE ADICIONA LA FRACCIÓN XVI, TODOS DEL ARTÍCULO 29, SE REFORMA EL NUMERAL 29 DEL ARTÍCULO 32 DE LA LEY DE CULTURA CÍVICA DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL 1 DE MARZO DE 2023.**
 
 PRIMERO. Remítase el presente Decreto a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

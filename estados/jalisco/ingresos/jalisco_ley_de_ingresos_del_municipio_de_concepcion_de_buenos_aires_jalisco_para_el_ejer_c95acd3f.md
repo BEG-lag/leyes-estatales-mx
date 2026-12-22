@@ -4,15 +4,14 @@ slug: jalisco_ley_de_ingresos_del_municipio_de_concepcion_de_buenos_aires_jalisc
 kind: ley
 jurisdiction: Jalisco
 last_reform: '2025-12-23'
-articles: 95
+articles: 96
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Ingresos/Ley%20de%20Ingresos%20del%20Municipio%20de%20Concepci%C3%B3n%20de%20Buenos%20Aires,%20Jalisco%20para%20el%20ejercicio%20fiscal%202026-300126.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2025-12-23'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Concepción de Buenos Aires, Jalisco para el ejercicio fiscal 2026
@@ -699,9 +698,39 @@ El Municipio percibirá ingresos por los impuestos, contribuciones de mejora, de
 
 #### CAPÍTULO PRIMERO · IMPUESTOS SOBRE EL PATRIMONIO
 
-##### SECCIÓN PRIMERA
+##### SECCIÓN PRIMERA · DEL IMPUESTO PREDIAL
 
-DEL IMPUESTO PREDIAL Artículo 17.- Este impuesto se causará y pagará, de conformidad con las disposiciones contenidas en el capítulo correspondiente a la Ley de Hacienda Municipal del Estado de Jalisco y de acuerdo a lo que resulte de aplicar bimestralmente a la base fiscal, las cuotas y tasas a que se refiere este capítulo y demás disposiciones establecidas en la presente Ley, de acuerdo a lo siguiente I. Para Predios Rústicos y Urbanos sobre el valor determinado, se aplicará la siguiente tabla: TARIFA BIMESTRAL BASE FISCAL Límite Inferior Limite Superior Cuota fija Tasa para Aplicarse sobre el Excedente del Límite Inferior \$ 0.01 \$ 207,000.00 \$ 27.30 0.000220 \$ 207,000.01 \$ 360,700.00 \$ 72.84 0.000242 \$ 360,700.01 \$ 552,000.00 \$ 110.04 0.000266 \$ 552,000.01 \$ 814,000.00 \$ 160.96 0.000290 \$ 814,000.01 \$ 1,237,000.00 \$ 236.90 0.000315 \$ 1,237,000.01 \$ 1,995,000.00 \$ 370.15 0.000339 \$ 1,995,000.01 \$ 3,674,000.00 \$ 627.11 0.000363 \$ 3,674,000.01 \$ 9,450,000.00 \$ 1,236.54 0.000387 \$ 9,450,000.01 \$ 52,000,000.00 \$ 3,471.90 0.000411 \$ 52,000,000.01 En adelante \$ 20,959.95 0.000436 Para el cálculo del Impuesto Predial bimestral, al Valor Fiscal se le disminuirá el Límite Inferior que corresponda y a la diferencia de excedente del Límite Inferior, se le aplicará la tasa sobre el excedente del Límite Inferior, al resultado se le sumara la Cuota Fija que corresponda, y el importe de dicha operación será el Impuesto Predial a pagar en el bimestre. Para el cálculo del Impuesto Predial bimestral se deberá de aplicar la siguiente fórmula: ((VF-LI)\*T)+CF = Impuesto Predial a pagar en el bimestre En donde: VF= Valor Fiscal LI= Límite Inferior correspondiente T= Tasa para aplicarse sobre el excedente del Límite Inferior correspondiente CF= Cuota Fija correspondiente II.- A los contribuyentes del Impuesto Predial, cuyos predios estén destinados a fines agropecuarios en producción y que se encuentren tributando con las tasas a que se refieren la fracción I de este artículo se les aplicará un descuento del 50% en el pago del impuesto a) Que estén registrados en el padrón de la Dependencia Municipal competente, como productores agropecuarios. b) Que la actividad agropecuaria sea realizada de manera permanente. c) Que no se haya tramitado cambio de uso de suelo en el predio del cual se está solicitando el beneficio. d) Que al menos el 90% de la superficie total del predio se encuentre destinada a fines agropecuarios.
+###### Artículo 17.
+
+Este impuesto se causará y pagará, de conformidad con las disposiciones contenidas en el capítulo correspondiente a la Ley de Hacienda Municipal del Estado de Jalisco y de acuerdo a lo que resulte de aplicar bimestralmente a la base fiscal, las cuotas y tasas a que se refiere este capítulo y demás disposiciones establecidas en la presente Ley, de acuerdo a lo siguiente
+
+I. Para Predios Rústicos y Urbanos sobre el valor determinado, se aplicará la siguiente tabla:
+
+Para el cálculo del Impuesto Predial bimestral, al Valor Fiscal se le disminuirá el Límite Inferior que corresponda y a la diferencia de excedente del Límite Inferior, se le aplicará la tasa sobre el excedente del Límite Inferior, al resultado se le sumara la Cuota Fija que corresponda, y el importe de dicha operación será el Impuesto Predial a pagar en el bimestre.
+
+Para el cálculo del Impuesto Predial bimestral se deberá de aplicar la siguiente fórmula:
+
+((VF-LI)\*T)+CF = Impuesto Predial a pagar en el bimestre
+
+En donde:
+
+VF= Valor Fiscal
+
+LI= Límite Inferior correspondiente
+
+T= Tasa para aplicarse sobre el excedente del Límite Inferior correspondiente
+
+CF= Cuota Fija correspondiente
+
+II.- A los contribuyentes del Impuesto Predial, cuyos predios estén destinados a fines agropecuarios en producción y que se encuentren tributando con las tasas a que se refieren la fracción I de este artículo se les aplicará un descuento del 50% en el pago del impuesto
+
+a) Que estén registrados en el padrón de la Dependencia Municipal competente, como productores agropecuarios.
+
+b) Que la actividad agropecuaria sea realizada de manera permanente.
+
+c) Que no se haya tramitado cambio de uso de suelo en el predio del cual se está solicitando el beneficio.
+
+d) Que al menos el 90% de la superficie total del predio se encuentre destinada a fines agropecuarios.
 
 TARIFA BIMESTRAL
 
@@ -797,7 +826,7 @@ Tratándose de actos de transmisión de propiedad realizados en el presente ejer
 
 Este impuesto se causará y pagará de conformidad con lo previsto en el capítulo correspondiente de La Ley de Hacienda Municipal del Estado de Jalisco, aplicando la siguiente:
 
-I. Límite Inferior Limite Superior Cuota fija Tasa para Aplicarse sobre el Excedente del Límite Inferior \$ 0.01 \$ 200,000.00 \$ 131.25 2.00% \$ 200,000.01 \$ 500,000.00 \$ 4,131.25 2.05% \$ 500,000.01 \$ 1,000,000.00 \$ 10,281.25 2.10% \$ 1,000,000.01 \$ 1,500,000.00 \$ 20,781.25 2.15% \$ 1,500,000.01 \$ 2,000,000.00 \$ 31,531.25 2.20% \$ 2,000,000.01 \$ 2,500,000.00 \$ 42,531.25 2.30% \$ 2,500,000.01 \$ 3,000,000.00 \$ 54,031.25 2.40% \$ 3,000,000.01 En adelante \$ 66,031.25 2.50% Para el cálculo del total a pagar por concepto de Transmisiones de Dominio se deberá aplicar la siguiente formula:
+I. Límite Inferior Para el cálculo del total a pagar por concepto de Transmisiones de Dominio se deberá aplicar la siguiente formula:
 
 Limite Superior | Cuota fija | Tasa para Aplicarse sobre el Excedente del Límite Inferior |
 
@@ -839,7 +868,7 @@ II. En la titulación de terrenos ubicados en zonas de alta densidad y sujetos a
 
 III. Tratándose de terrenos que sean materia de regularización por parte de la Comisión para la Regularización de la Tenencia de la Tierra (CORETT) ahora Instituto Nacional del Suelo Sustentable (INSUS), o por el Programa de Certificación de Derechos Ejidales (PROCEDE) y/o Fondo de Apoyo para Núcleos Agrarios sin Regularizar (FANAR), los contribuyentes pagarán únicamente por concepto de impuesto las cuotas fijas que se mencionan a continuación:
 
-TASA MARGINAL SOBRE EXCEDENTE LÍMITE INFERIOR LÍMITE INFERIOR LÍMITE SUPERIOR CUOTA FIJA \$0.01 \$96.58,000.00 \$13.68 0.20% \$96.58,000.01 \$134.14,000.00 \$206.83 1.63% \$134.14,000.01 \$268.27,000.00 \$819.03 3.00% En el caso de predios que sean materia de regularización y cuya superficie sea superior a 600 metros cuadrados, los contribuyentes pagarán el impuesto que les corresponda conforme a la aplicación de las dos primeras tablas del presente artículo.
+En el caso de predios que sean materia de regularización y cuya superficie sea superior a 600 metros cuadrados, los contribuyentes pagarán el impuesto que les corresponda conforme a la aplicación de las dos primeras tablas del presente artículo.
 
 \| | | TASA MARGINAL SOBRE EXCEDENTE LÍMITE INFERIOR
 
@@ -857,7 +886,7 @@ DEL IMPUESTO SOBRE NEGOCIOS JURÍDICOS |
 
 ###### Artículo 23.
 
-Este impuesto se causará y pagará respecto de los actos o contratos, cuando su objeto sea la construcción, reconstrucción o ampliación de inmuebles, y de conformidad con lo previsto en el capítulo correspondiente de la Ley de Hacienda Municipal, aplicando la tasa del 1% |
+Este impuesto se causará y pagará respecto de los actos o contratos, cuando su objeto sea la construcción, reconstrucción o ampliación de inmuebles, y de conformidad con lo previsto en el capítulo correspondiente de la Ley de Hacienda Municipal, aplicando la tasa del 1%
 
 Quedan exentos de este impuesto, los actos o contratos a que se refiere la fracción VI, de artículo 131 bis, de la Ley de Hacienda Municipal. |
 
@@ -869,7 +898,7 @@ IMPUESTOS SOBRE LOS INGRESOS |
 
 ###### Artículo 24.
 
-Este impuesto se causará y pagará de acuerdo con las siguientes tarifas: |
+Este impuesto se causará y pagará de acuerdo con las siguientes tarifas:
 
 I. Funciones de circo, sobre el monto de los ingresos que se obtengan por la venta de boletos de entrada, el: 4% |
 
@@ -893,7 +922,7 @@ DE LOS IMPUESTOS EXTRAORDINARIOS |
 
 ###### Artículo 25.
 
-El Municipio percibirá los impuestos extraordinarios establecidos o que se establezcan por las leyes fiscales durante el ejercicio fiscal del año 2026, en la cuantía y sobre las fuentes impositivas que se determinen, y conforme al procedimiento que se señale para su recaudación. |
+El Municipio percibirá los impuestos extraordinarios establecidos o que se establezcan por las leyes fiscales durante el ejercicio fiscal del año 2026, en la cuantía y sobre las fuentes impositivas que se determinen, y conforme al procedimiento que se señale para su recaudación.
 
 #### CAPÍTULO CUARTO · |
 
@@ -901,7 +930,7 @@ ACCESORIOS DE LOS IMPUESTOS |
 
 ###### Artículo 26.
 
-Los ingresos por concepto de accesorios derivados por la falta de pago de los impuestos señalados en este Título de Impuestos, son los que se perciben por: |
+Los ingresos por concepto de accesorios derivados por la falta de pago de los impuestos señalados en este Título de Impuestos, son los que se perciben por:
 
 I. Recargos; |
 
@@ -919,23 +948,23 @@ VI. Otros no especificados. |
 
 ###### Artículo 27.
 
-Dichos conceptos son accesorios de los impuestos y participan de la naturaleza de éstos. |
+Dichos conceptos son accesorios de los impuestos y participan de la naturaleza de éstos.
 
 ###### Artículo 28.
 
-Multas derivadas del incumplimiento en la forma, fecha y términos, que establezcan las disposiciones fiscales, del pago de los impuestos, siempre que no esté considerada otra sanción en las demás disposiciones establecidas en la presente ley, sobre el crédito omitido, del 10% a 30% |
+Multas derivadas del incumplimiento en la forma, fecha y términos, que establezcan las disposiciones fiscales, del pago de los impuestos, siempre que no esté considerada otra sanción en las demás disposiciones establecidas en la presente ley, sobre el crédito omitido, del 10% a 30%
 
 ###### Artículo 29.
 
-La tasa de recargos por falta de pago oportuno de los créditos fiscales derivados por la falta de pago de los impuestos señalados en el presente título, será del 1% mensual |
+La tasa de recargos por falta de pago oportuno de los créditos fiscales derivados por la falta de pago de los impuestos señalados en el presente título, será del 1% mensual
 
 ###### Artículo 30.
 
-Cuando se concedan plazos para cubrir créditos fiscales derivados por la falta de pago de los impuestos señalados en el presente título, la tasa de interés será el costo porcentual promedio (C.P.P.), del mes inmediato anterior, que determine el Banco de México. |
+Cuando se concedan plazos para cubrir créditos fiscales derivados por la falta de pago de los impuestos señalados en el presente título, la tasa de interés será el costo porcentual promedio (C.P.P.), del mes inmediato anterior, que determine el Banco de México.
 
 ###### Artículo 31.
 
-Los gastos de ejecución y de embargo derivados por la falta de pago de los impuestos señalados en el presente título, se cubrirán a la Hacienda Municipal, conjuntamente con el crédito fiscal, conforme a las siguientes bases: |
+Los gastos de ejecución y de embargo derivados por la falta de pago de los impuestos señalados en el presente título, se cubrirán a la Hacienda Municipal, conjuntamente con el crédito fiscal, conforme a las siguientes bases:
 
 I. Por gastos de ejecución: |
 
@@ -975,7 +1004,7 @@ CONTRIBUCIONES DE MEJORAS POR OBRAS PÚBLICAS |
 
 ###### Artículo 32.
 
-El Municipio percibirá los ingresos derivados del establecimiento de contribuciones de mejoras sobre el incremento de valor o mejoría específica de la propiedad raíz derivados de la ejecución de una obra pública, conforme al Código Urbano para el Estado de Jalisco, la Ley de Hacienda Municipal del Estado de Jalisco y a las bases, montos y circunstancias en que lo determine el decreto específico que, sobre el particular, emita el Congreso del Estado. |
+El Municipio percibirá los ingresos derivados del establecimiento de contribuciones de mejoras sobre el incremento de valor o mejoría específica de la propiedad raíz derivados de la ejecución de una obra pública, conforme al Código Urbano para el Estado de Jalisco, la Ley de Hacienda Municipal del Estado de Jalisco y a las bases, montos y circunstancias en que lo determine el decreto específico que, sobre el particular, emita el Congreso del Estado.
 
 ### TÍTULO CUARTO · |
 
@@ -991,7 +1020,7 @@ DEL USO DEL PISO |
 
 ###### Artículo 33.
 
-Quienes hagan uso del piso en la vía pública en forma permanente, pagarán mensualmente, los derechos correspondientes, conforme a la siguiente: |
+Quienes hagan uso del piso en la vía pública en forma permanente, pagarán mensualmente, los derechos correspondientes, conforme a la siguiente:
 
 TARIFA |
 
@@ -1015,7 +1044,7 @@ V. Para otros fines o actividades no previstos en este artículo, por metro cuad
 
 ###### Artículo 34.
 
-Quienes hagan uso del piso en la vía pública eventualmente, pagarán diariamente los derechos correspondientes conforme a la siguiente: |
+Quienes hagan uso del piso en la vía pública eventualmente, pagarán diariamente los derechos correspondientes conforme a la siguiente:
 
 TARIFAS |
 
@@ -1043,7 +1072,7 @@ DE LOS ESTACIONAMIENTOS |
 
 ###### Artículo 35.
 
-Las personas físicas o jurídicas, concesionarias del servicio público de estacionamientos o usuarios de tiempo medido en la vía pública, pagarán los derechos conforme a lo estipulado en el contrato–concesión y a la tarifa que acuerde el Ayuntamiento y apruebe el Congreso del Estado. |
+Las personas físicas o jurídicas, concesionarias del servicio público de estacionamientos o usuarios de tiempo medido en la vía pública, pagarán los derechos conforme a lo estipulado en el contrato–concesión y a la tarifa que acuerde el Ayuntamiento y apruebe el Congreso del Estado.
 
 ##### SECCIÓN TERCERA · |
 
@@ -1051,7 +1080,7 @@ DEL USO, GOCE, APROVECHAMIENTO O EXPLOTACIÓN DE OTROS BIENES DE DOMINIO PÚBLIC
 
 ###### Artículo 36.
 
-Las personas físicas o jurídicas que tomen en arrendamiento o concesión toda clase de bienes propiedad del Municipio de dominio público pagarán a éste los derechos respectivos, de conformidad con las siguientes: |
+Las personas físicas o jurídicas que tomen en arrendamiento o concesión toda clase de bienes propiedad del Municipio de dominio público pagarán a éste los derechos respectivos, de conformidad con las siguientes:
 
 TARIFAS | | | | |
 
@@ -1069,19 +1098,19 @@ VI. Arrendamiento de inmuebles de dominio público para anuncios permanentes, po
 
 ###### Artículo 37.
 
-El importe de los derechos o de los ingresos por las concesiones de otros bienes muebles o inmuebles, propiedad del Municipio de dominio público, no especificados en el artículo anterior, será fijado en los contratos respectivos, previo acuerdo del Ayuntamiento y en los términos de la Ley de Hacienda Municipal del Estado de Jalisco. |
+El importe de los derechos o de los ingresos por las concesiones de otros bienes muebles o inmuebles, propiedad del Municipio de dominio público, no especificados en el artículo anterior, será fijado en los contratos respectivos, previo acuerdo del Ayuntamiento y en los términos de la Ley de Hacienda Municipal del Estado de Jalisco.
 
 ###### Artículo 38.
 
-En los casos de traspaso de giros instalados en locales de propiedad municipal de dominio público, el Ayuntamiento se reserva la facultad de autorizar éstos, mediante acuerdo del Ayuntamiento, y fijar los derechos correspondientes de conformidad con lo dispuesto por el artículo 36 de esta ley, o rescindir los convenios que, en lo particular celebren los interesados. |
+En los casos de traspaso de giros instalados en locales de propiedad municipal de dominio público, el Ayuntamiento se reserva la facultad de autorizar éstos, mediante acuerdo del Ayuntamiento, y fijar los derechos correspondientes de conformidad con lo dispuesto por el artículo 36 de esta ley, o rescindir los convenios que, en lo particular celebren los interesados.
 
 ###### Artículo 39.
 
-El gasto de luz y fuerza motriz de los locales arrendados de dominio público, será calculado de acuerdo con el consumo visible de cada uno, y se acumulará al importe del arrendamiento. |
+El gasto de luz y fuerza motriz de los locales arrendados de dominio público, será calculado de acuerdo con el consumo visible de cada uno, y se acumulará al importe del arrendamiento.
 
 ###### Artículo 40.
 
-Las personas que hagan uso de bienes inmuebles propiedad del Municipio de dominio público, pagarán los derechos correspondientes conforme a la siguiente: |
+Las personas que hagan uso de bienes inmuebles propiedad del Municipio de dominio público, pagarán los derechos correspondientes conforme a la siguiente:
 
 I. Excusados y baños públicos en bienes de dominio público, cada vez que se usen, excepto por niños menores de 12 años, personas con discapacidad y adultos mayores los cuales quedan exentos: \$3.60 |
 
@@ -1091,7 +1120,7 @@ III. Los ingresos que se obtengan de los parques y unidades deportivas municipal
 
 ###### Artículo 41.
 
-El importe de los derechos de otros bienes muebles e inmuebles del Municipio de dominio público no especificado en el artículo anterior, será fijado en los contratos respectivos, previa aprobación por el Ayuntamiento en los términos de los reglamentos municipales respectivos. |
+El importe de los derechos de otros bienes muebles e inmuebles del Municipio de dominio público no especificado en el artículo anterior, será fijado en los contratos respectivos, previa aprobación por el Ayuntamiento en los términos de los reglamentos municipales respectivos.
 
 ##### SECCIÓN CUARTA · |
 
@@ -1099,7 +1128,7 @@ DE LOS CEMENTERIOS DE DOMINIO PÚBLICO |
 
 ###### Artículo 42.
 
-Las personas físicas o jurídicas que soliciten en uso a perpetuidad o uso temporal lotes en los cementerios municipales de dominio público para la construcción de fosas, pagarán los derechos correspondientes de acuerdo a las siguientes: |
+Las personas físicas o jurídicas que soliciten en uso a perpetuidad o uso temporal lotes en los cementerios municipales de dominio público para la construcción de fosas, pagarán los derechos correspondientes de acuerdo a las siguientes:
 
 TARIFAS |
 
@@ -1145,7 +1174,7 @@ LICENCIAS Y PERMISOS DE GIROS |
 
 ###### Artículo 43.
 
-Quienes pretendan obtener o refrendar licencias, permisos o autorizaciones para el funcionamiento de establecimientos o locales, cuyos giros sean la venta de bebidas alcohólicas o la prestación de servicios que incluyan el expendio de dichas bebidas, siempre que se efectúen total o parcialmente con el público en general, pagarán previamente los derechos, conforme a la siguiente: |
+Quienes pretendan obtener o refrendar licencias, permisos o autorizaciones para el funcionamiento de establecimientos o locales, cuyos giros sean la venta de bebidas alcohólicas o la prestación de servicios que incluyan el expendio de dichas bebidas, siempre que se efectúen total o parcialmente con el público en general, pagarán previamente los derechos, conforme a la siguiente:
 
 TARIFAS |
 
@@ -1219,7 +1248,7 @@ LICENCIAS Y PERMISOS PARA ANUNCIOS |
 
 ###### Artículo 44.
 
-Las personas físicas o jurídicas a quienes se anuncie o cuyos productos o actividades sean anunciados en forma permanente o eventual, deberán obtener previamente licencia o permiso respectivo y pagar los derechos por la autorización o refrendo correspondiente, conforme a la siguiente: |
+Las personas físicas o jurídicas a quienes se anuncie o cuyos productos o actividades sean anunciados en forma permanente o eventual, deberán obtener previamente licencia o permiso respectivo y pagar los derechos por la autorización o refrendo correspondiente, conforme a la siguiente:
 
 I. En forma permanente: |
 
@@ -1251,7 +1280,7 @@ LICENCIAS DE CONSTRUCCIÓN, RECONSTRUCCIÓN, REPARACIÓN O DEMOLICIÓN DE OBRAS 
 
 ###### Artículo 45.
 
-Las personas físicas o jurídicas que pretendan llevar a cabo la construcción, reconstrucción, reparación o demolición de obras, deberán obtener, previamente, la licencia y pagar los derechos conforme a la siguiente: |
+Las personas físicas o jurídicas que pretendan llevar a cabo la construcción, reconstrucción, reparación o demolición de obras, deberán obtener, previamente, la licencia y pagar los derechos conforme a la siguiente:
 
 I. Licencia de construcción, incluyendo inspección, por metro cuadrado de construcción de acuerdo con la clasificación siguiente: |
 
@@ -1381,7 +1410,7 @@ REGULARIZACIONES DE LOS REGISTROS DE OBRA |
 
 ###### Artículo 46.
 
-En apoyo del artículo 115, fracción V, de la Constitución General de la República, las regularizaciones de predios se llevarán a cabo mediante la aplicación de las disposiciones contenidas en el Código Urbano para el Estado de Jalisco; hecho lo anterior, se autorizarán las licencias de construcciones que al efecto se soliciten. |
+En apoyo del artículo 115, fracción V, de la Constitución General de la República, las regularizaciones de predios se llevarán a cabo mediante la aplicación de las disposiciones contenidas en el Código Urbano para el Estado de Jalisco; hecho lo anterior, se autorizarán las licencias de construcciones que al efecto se soliciten.
 
 La indebida autorización de licencias para inmuebles no urbanizados, de ninguna manera implicará la regularización de los mismos. |
 
@@ -1403,7 +1432,7 @@ ALINEAMIENTO, DESIGNACIÓN DE NÚMERO OFICIAL E INSPECCIÓN |
 
 ###### Artículo 47.
 
-Los contribuyentes a que se refiere el artículo 28 de esta Ley, pagarán, además, derechos por concepto de alineamiento, designación de número oficial e inspección. En el caso de alineamiento de propiedades en esquina o con varios frentes en vías públicas establecidas o por establecerse cubrirán derechos por toda su longitud y se pagará la siguiente: |
+Los contribuyentes a que se refiere el artículo 28 de esta Ley, pagarán, además, derechos por concepto de alineamiento, designación de número oficial e inspección. En el caso de alineamiento de propiedades en esquina o con varios frentes en vías públicas establecidas o por establecerse cubrirán derechos por toda su longitud y se pagará la siguiente:
 
 TARIFAS |
 
@@ -1525,7 +1554,7 @@ IV. Servicios similares no previstos en este artículo, por metro cuadrado, de: 
 
 ###### Artículo 48.
 
-Por las obras destinadas a casa habitación para uso del propietario que no excedan la cantidad de \$1,972.08, se pagará el 2% sobre los derechos de licencias y permisos correspondientes, incluyendo alineamiento y número oficial. |
+Por las obras destinadas a casa habitación para uso del propietario que no excedan la cantidad de \$1,972.08, se pagará el 2% sobre los derechos de licencias y permisos correspondientes, incluyendo alineamiento y número oficial.
 
 Para tener derecho al beneficio señalado en el párrafo anterior, será necesario la presentación del certificado catastral en donde conste que el interesado es propietario de un solo inmueble en este Municipio. |
 
@@ -1541,7 +1570,7 @@ LICENCIAS DE CAMBIO DE REGIMEN DE PROPIEDAD Y URBANIZACIÓN |
 
 ###### Artículo 49.
 
-Las personas físicas o jurídicas que pretendan cambiar el régimen de propiedad individual a condominio, o dividir o transformar terrenos en lotes mediante la realización de obras de urbanización deberán obtener la licencia correspondiente y pagar los derechos conforme a la siguiente: |
+Las personas físicas o jurídicas que pretendan cambiar el régimen de propiedad individual a condominio, o dividir o transformar terrenos en lotes mediante la realización de obras de urbanización deberán obtener la licencia correspondiente y pagar los derechos conforme a la siguiente:
 
 TARIFAS |
 
@@ -1939,7 +1968,7 @@ SERVICIOS POR OBRA |
 
 ###### Artículo 50.
 
-Las personas físicas o jurídicas que requieran de los servicios que a continuación se mencionan para la realización de obras, cubrirán previamente los derechos correspondientes conforme a la siguiente: |
+Las personas físicas o jurídicas que requieran de los servicios que a continuación se mencionan para la realización de obras, cubrirán previamente los derechos correspondientes conforme a la siguiente:
 
 TARIFAS |
 
@@ -2009,7 +2038,7 @@ SERVICIOS DE SANIDAD |
 
 ###### Artículo 51.
 
-Las personas físicas o jurídicas que requieran de servicios de sanidad en los casos que se mencionan en esta sección pagarán los derechos correspondientes, conforme a la siguiente: |
+Las personas físicas o jurídicas que requieran de servicios de sanidad en los casos que se mencionan en esta sección pagarán los derechos correspondientes, conforme a la siguiente:
 
 TARIFAS |
 
@@ -2035,7 +2064,7 @@ DEL ASEO PÚBLICO CONTRATADO |
 
 ###### Artículo 52.
 
-Las personas físicas o jurídicas, a quienes se presten los servicios que en esta sección se enumeran de conformidad con la ley y reglamento en la materia, pagarán los derechos correspondientes conforme a la siguiente: |
+Las personas físicas o jurídicas, a quienes se presten los servicios que en esta sección se enumeran de conformidad con la ley y reglamento en la materia, pagarán los derechos correspondientes conforme a la siguiente:
 
 TARIFAS |
 
@@ -2067,19 +2096,21 @@ AGUA POTABLE, DRENAJE, ALCANTARILLADO, TRATAMIENTO Y DISPOSICIÓN DE AGUAS RESID
 
 ###### Artículo 53.
 
-Las personas físicas o jurídicas, propietarias o poseedoras de inmuebles en el municipio de Concepción de Buenos Aires, Jalisco, que se beneficien directa o indirectamente con los servicios de agua y alcantarillado, que el ayuntamiento proporciona, bien por que reciban ambos o alguno de ellos o por el frente de los inmuebles que posean, pase alguna de estas redes, cubrirán los derechos correspondientes, conforme a la tarifa mensual establecida en esta ley. |
+Las personas físicas o jurídicas, propietarias o poseedoras de inmuebles en el municipio de Concepción de Buenos Aires, Jalisco, que se beneficien directa o indirectamente con los servicios de agua y alcantarillado, que el ayuntamiento proporciona, bien por que reciban ambos o alguno de ellos o por el frente de los inmuebles que posean, pase alguna de estas redes, cubrirán los derechos
+
+correspondientes, conforme a la tarifa mensual establecida en esta ley.
 
 ###### Artículo 54.
 
-Los servicios que el municipio proporciona deberán de sujetarse a alguno de los siguientes regímenes: servicio medido, y en tanto no se instale el medidor, al régimen de cuota fija. |
+Los servicios que el municipio proporciona deberán de sujetarse a alguno de los siguientes regímenes: servicio medido, y en tanto no se instale el medidor, al régimen de cuota fija.
 
 ###### Artículo 55.
 
-Las tarifas del servicio de agua potable, tanto en las de cuota fija como las de servicio medido, serán de dos clases: domesticas, aplicadas a las tomas que den servicio a casa habitación; y no doméstica, aplicadas a las que hagan del agua un uso distinto al doméstico, ya sea total o parcialmente. |
+Las tarifas del servicio de agua potable, tanto en las de cuota fija como las de servicio medido, serán de dos clases: domesticas, aplicadas a las tomas que den servicio a casa habitación; y no doméstica, aplicadas a las que hagan del agua un uso distinto al doméstico, ya sea total o parcialmente.
 
 ###### Artículo 56.
 
-Servicio a cuota fija.- Los usuarios que estén bajo este régimen, deberán de efectuar, en los primeros 15 días del bimestre, el pago correspondiente a las cuotas mensuales aplicables, conforme a las características del predio, registrado en el padrón de usuarios, o las que se determinen por la verificación del mismo, conforme al contenido de esta sección. |
+Servicio a cuota fija.- Los usuarios que estén bajo este régimen, deberán de efectuar, en los primeros 15 días del bimestre, el pago correspondiente a las cuotas mensuales aplicables, conforme a las características del predio, registrado en el padrón de usuarios, o las que se determinen por la verificación del mismo, conforme al contenido de esta sección.
 
 I.- Servicios Domésticos: |
 
@@ -2235,7 +2266,7 @@ La tarifa mínima en cada una de las localidades del municipio será la siguient
 
 ###### Artículo 57.
 
-Derecho por conexión al servicio: |
+Derecho por conexión al servicio:
 
 Cuando los usuarios soliciten la conexión de su predio ya urbanizado con los servicios de agua potable y/o alcantarillado, deberán pagar, aparte de la mano de obra y materiales necesarios para su instalación, las siguientes: |
 
@@ -2299,7 +2330,7 @@ f) 101 m3 en adelante: \$5.83 |
 
 ###### Artículo 59.
 
-Se aplicarán, exclusivamente, al renglón del agua drenaje y alcantarillado, las siguientes disposiciones generales: |
+Se aplicarán, exclusivamente, al renglón del agua drenaje y alcantarillado, las siguientes disposiciones generales:
 
 I.- Todo usuario deberá estar comprendido en alguno de los renglones tarifarios que este instrumento legal señala; |
 
@@ -2359,7 +2390,7 @@ RASTRO |
 
 ###### Artículo 60.
 
-Las personas físicas o jurídicas que pretendan realizar la matanza de cualquier clase de animales para consumo humano, ya sea dentro del rastro municipal o fuera de él, deberán obtener la autorización correspondiente y pagar los derechos, conforme a las siguientes: |
+Las personas físicas o jurídicas que pretendan realizar la matanza de cualquier clase de animales para consumo humano, ya sea dentro del rastro municipal o fuera de él, deberán obtener la autorización correspondiente y pagar los derechos, conforme a las siguientes:
 
 CUOTAS |
 
@@ -2503,7 +2534,7 @@ REGISTRO CIVIL |
 
 ###### Artículo 61.
 
-Las personas físicas que requieran los servicios del registro civil, en los términos de esta sección, pagarán previamente los derechos correspondientes, conforme a la siguiente: |
+Las personas físicas que requieran los servicios del registro civil, en los términos de esta sección, pagarán previamente los derechos correspondientes, conforme a la siguiente:
 
 TARIFAS |
 
@@ -2545,7 +2576,7 @@ CERTIFICACIONES |
 
 ###### Artículo 62.
 
-Los derechos por este concepto se causarán y pagarán, previamente, conforme a la siguiente: |
+Los derechos por este concepto se causarán y pagarán, previamente, conforme a la siguiente:
 
 TARIFAS |
 
@@ -3509,8 +3540,6 @@ K. Convenios | \$ - | \$ - | \$ - | \$ - |
 
 L. Otros Ingresos de Libre Disposición | \$ - | \$ - | \$ - | \$ - |
 
-\| | \$ - | \$ - | \$ - |
-
 2\. Transferencias Federales Etiquetadas | \$ 16.155.122,25 | \$ 16.801.327,14 | \$ 17.473.380,23 | \$ 18.172.315,43 |
 
 A. Aportaciones | \$ 10.309.494,80 | \$ 10.721.874,59 | \$ 11.150.749,58 | \$ 11.596.779,56 |
@@ -3574,8 +3603,6 @@ J. Transferencias y Asignaciones | \$ - | \$ - | \$ - | \$ -
 K. Convenios | \$ - | \$ - | \$ - | \$ -
 
 L. Otros Ingresos de Libre Disposición | \$ - | \$ - | \$ - | \$ -
-
-\| \$ - | \$ - | | \$ -
 
 2\. Transferencias Federales Etiquetadas | \$ 13.807.796,80 | \$ 14.360.108,67 | \$ 14.958.446,53 | \$ 15.556.784,39
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-07-17'
 ---
 
 # Ley de Salud Mental
@@ -734,7 +735,7 @@ El Secretario de Salud
 
 ALFREDO ROMÁN MESSINA
 
-ARTICULOS TRANSITORIOS DE LAS REFORMAS
+**ARTICULOS TRANSITORIOS DE LAS REFORMAS**
 
 (Decreto No. 546, publicado en el P. O. No. 120 de 04 de octubre de 2023). NOTA: Las reformas y adiciones referentes a la presente Ley se encuentran incluidas en el artículo tercero de contenido.
 

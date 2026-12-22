@@ -3,13 +3,14 @@ title: Ley para el Impulso de la Sociedad de la Información y el Conocimiento
 slug: colima_impulso_de_la_sociedad_de_la_informacion_y_el_conocimiento_ley_para_el
 kind: otro
 jurisdiction: Colima
-last_reform: '2012-09-24'
+last_reform: '2012-09-01'
 articles: 36
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/impulso_sociedad_informacion_2012.doc
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2012-09-24'
 ---
 
 # Ley para el Impulso de la Sociedad de la Información y el Conocimiento

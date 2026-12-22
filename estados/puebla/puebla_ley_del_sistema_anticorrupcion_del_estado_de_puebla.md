@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-02-27'
 ---
 
 # Ley del Sistema Anticorrupción del Estado de Puebla
@@ -259,6 +260,8 @@ El Sistema Estatal sesionará previa convocatoria del Comité Coordinador Estata
 Las determinaciones se tomarán por mayoría de votos, salvo en los casos que esta Ley establezca mayoría calificada.
 
 La persona Titular o encargada de la presidencia del Comité Coordinador Estatal tendrá voto de calidad en caso de empate. Los
+
+Acápite reformado el 27/feb/2024.
 
 *Párrafo reformado el 22/dic/2022 y el 27/feb/2024.*
 
@@ -760,6 +763,8 @@ Dicho sistema, además de lo señalado en el párrafo anterior deberá permitir 
 
 *Artículo reformado el 11/feb/2022.*
 
+*Párrafo reformado el 11/feb/2022.*
+
 *Párrafo reformado el 09/abr/2021.*
 
 *Párrafo reformado el 09/abr/2021.*
@@ -816,9 +821,7 @@ El Comité Estatal de Participación Ciudadana tendrá vinculación con las inst
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la
-
-publicado en el Periódico Oficial del Estado, el martes 27 de diciembre de 2016, Número 19, Trigésima Tercera Sección, Tomo D).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DEL SISTEMA ANTICORRUPCIÓN DEL ESTADO DE PUEBLA; publicado en el Periódico Oficial del Estado, el martes 27 de diciembre de 2016, Número 19, Trigésima Tercera Sección, Tomo D).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, sin perjuicio de lo previsto en los párrafos siguientes.
 
@@ -852,7 +855,7 @@ Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el P
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma los artículos 55 y 56, así como las fracciones V y VI del artículo 49, y adiciona los párrafos primero al artículo 48, segundo y tercero al 54 y la fracción VII al 49, todos de la Ley del Sistema Anticorrupción del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 9 de abril de 2021, Número 5, Cuarta Sección, Tomo DLII). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma los artículos 55 y 56, así como las fracciones V y VI del artículo 49, y adiciona los párrafos primero al artículo 48, segundo y tercero al 54 y la fracción VII al 49, todos de la Ley del Sistema Anticorrupción del Estado de Puebla; publicado en el Periódico Oficial del Estado, el viernes 9 de abril de 2021, Número 5, Cuarta Sección, Tomo DLII). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 SEGUNDO. Se derogan todas aquellas disposiciones que se opongan al presente Decreto.
 
@@ -898,7 +901,7 @@ Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III 
 
 **TRANSITORIOS**
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma los párrafos primero y tercero del artículo 6, la fracción IV del 10, el tercer y cuarto párrafo del 13, la fracción XII del 21, el último párrafo del 27, y adiciona un último párrafo al artículo 13, un segundo y tercer párrafo al 20, un segundo párrafo al 25 y el 61, todos de la Ley del Sistema Anticorrupción del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 22 de diciembre de 2022, Número 16, Trigésima Tercera Sección, Tomo DLXXII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma los párrafos primero y tercero del artículo 6, la fracción IV del 10, el tercer y cuarto párrafo del 13, la fracción XII del 21, el último párrafo del 27, y adiciona un último párrafo al artículo 13, un segundo y tercer párrafo al 20, un segundo párrafo al 25 y el 61, todos de la Ley del Sistema Anticorrupción del Estado de Puebla; publicado en el Periódico Oficial del Estado, el jueves 22 de diciembre de 2022, Número 16, Trigésima Tercera Sección, Tomo DLXXII).**
 
 PRIMERO. El presente Decreto entrara en vigor al siguiente día de su publicación en el Periódico Oficial del Estado.
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2001-07-31'
 ---
 
 # Ley para la Transferencia de Funciones y Servicios Públicos del Estado a los Municipios
@@ -86,7 +87,7 @@ Dada en el salón de sesiones de la H. LIX Legislatura del Congreso del Estado, 
 
 Por tanto, en atención a lo dispuesto por los artículos 35, párrafo segundo y 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio número 002300 de los diputados Presidente y Secretario de la Quincuagésima Novena Legislatura del Honorable Congreso del Estado, mando se publique, y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los treinta días del mes de julio del año dos mil uno.
 
-A t e n t a m e n t e
+Atentamente
 
 Xalapa, Enríquez, a 30 de julio de 2001.
 

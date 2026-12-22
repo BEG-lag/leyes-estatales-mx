@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-07-24'
 ---
 
 # Ley de Obras Públicas y Servicios Relacionados con ellas del Estado de Veracruz de Ignacio de la Llave
@@ -848,7 +849,7 @@ Los Entes Públicos, deberán establecer en los contratos los supuestos cuyo inc
 
 El procedimiento de rescisión se llevará a cabo conforme a lo siguiente:
 
-I. La rescisión operará sin necesidad de declaración judicial, en aquellos casos en los que el Ente Público sea el que determine rescindir un contrato;
+I. La rescisión operará sin necesidad de declaración judicial, en aquellos casos en los que el Ente Público sea el que determine rescindir un contrato;
 
 II. Se iniciará a partir de que al contratista le sea comunicado el incumplimiento en que haya incurrido, para que en un término de diez días hábiles exponga lo que a su derecho convenga y aporte, en su caso, las pruebas que estime pertinentes;
 

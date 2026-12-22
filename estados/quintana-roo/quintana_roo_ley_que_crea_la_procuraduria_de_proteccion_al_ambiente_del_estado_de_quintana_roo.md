@@ -3,13 +3,14 @@ title: Ley que crea la Procuraduría de Protección al Ambiente del Estado de Qu
 slug: quintana_roo_ley_que_crea_la_procuraduria_de_proteccion_al_ambiente_del_estado_de_quintana_roo
 kind: ley
 jurisdiction: Quintana Roo
-last_reform: '2024-03-05'
+last_reform: '2023-06-07'
 articles: 14
 source: https://documentos.congresoqroo.gob.mx/leyes/L46-XVIII-20230607-L1720230706078-PROCURADURIA-DE-PROTECCION-mod.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-06-07'
 ---
 
 # Ley que crea la Procuraduría de Protección al Ambiente del Estado de Quintana Roo
@@ -216,7 +217,7 @@ Diputado Presidente: Diputada Secretaria:
 
 Ing. Mario Alberto Castro Basto. C. Marisol Ávila Lagos.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 078 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUINTANA ROO EL 07 DE JUNIO DE 2023.
 

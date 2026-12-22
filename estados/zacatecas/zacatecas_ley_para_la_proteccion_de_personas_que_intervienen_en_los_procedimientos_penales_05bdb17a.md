@@ -3,7 +3,7 @@ title: Ley para la Protección de Personas que Intervienen en los Procedimientos
 slug: zacatecas_ley_para_la_proteccion_de_personas_que_intervienen_en_los_procedimientos_penales_05bdb17a
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2021-02-07'
+last_reform: '2021-02-06'
 articles: 41
 source: https://www.congresozac.gob.mx/65/ley&cual=206&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas

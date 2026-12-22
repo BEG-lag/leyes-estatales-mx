@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-12-31'
 ---
 
 # Ley de Deuda Pública del Estado de Yucatán
@@ -424,7 +425,7 @@ Por el que se modifica la Ley de Deuda Pública del Estado de Yucatán
 
 Artículo único. Se reforma el artículo 11 de la Ley de Deuda Pública del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 

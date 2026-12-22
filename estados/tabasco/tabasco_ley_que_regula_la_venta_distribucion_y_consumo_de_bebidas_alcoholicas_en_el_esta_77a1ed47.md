@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-12'
 ---
 
 # Ley que Regula la Venta, Distribución y Consumo de Bebidas Alcohólicas en el Estado de Tabasco
@@ -582,6 +583,8 @@ La secretaría revisará la documentación antes señalada, y en caso de existir
 
 Los interesados en obtener una licencia nueva, permiso temporal, cambio de giro o cambio de domicilio deberán presentar por escrito al Ayuntamiento, la solicitud de anuencia municipal con el fin de cumplir con el artículo 17 de esta Ley.
 
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
+
 El Ayuntamiento tendrá un plazo de 45 días naturales para resolver y otorgar por escrito, la anuencia municipal o la negación de la misma.
 
 *REFORMADO P.O. 8793 12 DE DICIEMBRE DE 2026*
@@ -1090,6 +1093,8 @@ V. Cuando mediante la correspondiente acta de verificación, se compruebe que el
 
 VI. La violación que de cualquier manera se haga al artículo 18, párrafo primero, de la presente Ley;
 
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
+
 VII. Cuando la licencia acumule dos infracciones en un período de noventa días naturales, o cuatro acumuladas en un año calendario;
 
 VIII. En los casos en que se compruebe que el establecimiento ha dejado de reunir los requisitos que exige esta Ley, o se incurra por parte de los licenciatarios en faltas u omisiones graves contemplados en la misma;
@@ -1169,6 +1174,8 @@ La Secretaría, para hacer efectivo el cobro de las sanciones económicas impues
 Son autoridades que auxiliarán el cumplimiento de la presente Ley: los Presidentes Municipales o Primeros Concejales en su caso, la Secretaría de Seguridad y Protección Ciudadana, la Secretaría de Salud, la Fiscalía General del Estado y demás autoridades competentes en la materia.
 
 #### CAPITULO XI · DEL RECURSO DE RECONSIDERACIÓN
+
+*REFORMADO P.O. SPTO. 7544 “D” 24 DE DICIEMBRE DE 2014*
 
 ###### Artículo 47.
 

@@ -3,12 +3,14 @@ title: Ley de Ingresos del Municipio de Mazatecochco de José María Morelos, pa
 slug: tlaxcala_ley_de_ingresos_del_municipio_de_mazatecochco_de_jose_maria_morelos_para_el_ejer_9f42699c
 kind: ley
 jurisdiction: Tlaxcala
+last_reform: '2025-11-07'
 articles: 63
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/m22.docx
 publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Mazatecochco de José María Morelos, para el ejercicio fiscal 2026
@@ -916,8 +918,6 @@ SECRETARIO DE GOBIERNO
 LUIS ANTONIO RAMÍREZ HERNÁNDEZ
 
 Rúbrica y sello
-
-
 
 ANEXO DE LA LEY DE INGRESOS DEL MUNICIPIO DE MAZATECOCHCO DE JOSÉ MARÍA MORELOS, PARA EL EJERCICIO FISCAL 2026
 

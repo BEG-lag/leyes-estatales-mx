@@ -3,7 +3,7 @@ title: Ley del Centro de Atención para las Víctimas del Delito
 slug: jalisco_ley_del_centro_de_atencion_para_las_victimas_del_delito
 kind: ley
 jurisdiction: Jalisco
-last_reform: '2020-10-03'
+last_reform: '2019-08-29'
 articles: 40
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20del%20Centro%20de%20Atenci%C3%B3n%20para%20las%20V%C3%ADctimas%20del%20Delito-210826.doc
 publisher: H. Congreso del Estado de Jalisco
@@ -431,11 +431,11 @@ SEXTO.- En tanto se expida el Reglamento Interno de esta Ley, el Consejo de Admi
 
 SÉPTIMO.- La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
 
-ARTÍCULO TRANSITORIO DEL DECRETO 19957
+**ARTÍCULO TRANSITORIO DEL DECRETO 19957**
 
 Único. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 22694
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 22694**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial El Estado de Jalisco.
 
@@ -443,21 +443,21 @@ SEGUNDO. Se derogan las disposiciones que se opongan al presente.
 
 TERCERO. Los delegados institucionales privados que estén debidamente acreditados, seguirán en funciones y se regularán observando las normas contenidas en la Ley vigente al momento de su acreditación.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 25792/LXI/16
+**ARTÍCULO TRANSITORIO DEL DECRETO 25792/LXI/16**
 
 Único. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 27325/LXI/16
+**ARTÍCULO TRANSITORIO DEL DECRETO 27325/LXI/16**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 25794/LXII/19
+**ARTÍCULO TRANSITORIO DEL DECRETO 25794/LXII/19**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 27740/LXII/20
+**ARTÍCULO TRANSITORIO DEL DECRETO 27740/LXII/20**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

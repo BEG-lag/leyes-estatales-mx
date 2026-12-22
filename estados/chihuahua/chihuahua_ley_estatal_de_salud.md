@@ -3,7 +3,7 @@ title: Ley Estatal de Salud
 slug: chihuahua_ley_estatal_de_salud
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2025-03-05'
+last_reform: '2026-08-08'
 articles: 429
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/786.docx
 publisher: H. Congreso del Estado de Chihuahua
@@ -3910,7 +3910,7 @@ Publicado en el Periódico Oficial del Estado No. 38 del 10 de mayo de 2014
 
 ARTÍCULO TERCERO.- Se reforma el artículo 34, fracción X, de la Ley Estatal de Salud.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3958,7 +3958,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 01 de octubre de 2016
 
 ARTÍCULO PRIMERO.- Se reforman los artículos 94; párrafos primero y segundo, y 96; se adicionan los artículos 48 bis, 48 ter, 48 cuáter, 48 quinquies, y un tercer párrafo al artículo 94; y se deroga la fracción IV del artículo 313; todos de la Ley Estatal de Salud.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3982,7 +3982,7 @@ Publicado en el Periódico Oficial del Estado No. 15 del 22 de febrero de 2017
 
 ARTÍCULO TRIGÉSIMO OCTAVO.- Se reforman los artículos 377, 378, 379 y 380 de la Ley Estatal de Salud.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado, de conformidad a lo dispuesto por el último párrafo del artículo 202 de la Constitución Política del Estado de Chihuahua.
 
@@ -4006,7 +4006,7 @@ Publicado en el Periódico Oficial del Estado No. 42 del 25 de mayo de 2019
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 3, inciso A), fracción XVIII, recorriendo su contenido actual y subsecuentes; 26, fracción IV; 34, fracción III, párrafo segundo; 40, fracción III, párrafos segundo y tercero; 75; 217, inciso A), fracción I; y se adicionan a los artículos 3, inciso A), la fracción XXVI; 74, párrafo tercero; al Título Noveno, un Capítulo III Bis, para denominarse “Registro Estatal de Cáncer” que contiene los artículos 148 Bis, 148 Ter y 148 Quáter; y 214, párrafo tercero, todos de la Ley Estatal de Salud.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -4058,7 +4058,7 @@ Publicado en el Periódico Oficial del Estado No. 8 del 26 de enero de 2022
 
 ARTÍCULO ÚNICO.- Se REFORMA el artículo 26, párrafo primero, fracciones I a la XVI, y su párrafo segundo; se ADICIONAN al artículo 26, primer párrafo, las fracciones XVII, XVIII, XIX, XX y XXI, y segundo párrafo, las fracciones I, II, III, IV, V y VI, de la Ley Estatal de Salud.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -4082,7 +4082,7 @@ Publicado en el Periódico Oficial del Estado No. 19 del 05 de marzo de 2025
 
 ARTÍCULO ÚNICO.- Se ADICIONAN al artículo 74, la fracción IV; y el artículo 75 Ter, de la Ley Estatal de Salud.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -4264,22 +4264,22 @@ CAPÍTULO V PRESCRIPCIÓN | DEL 407 AL 410
 
 TRANSITORIOS | DEL PRIMERO AL SÉPTIMO
 
-TRANSITORIOS DEL DECRETO No. 911-2012 I P.O. | DEL PRIMERO AL SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 911-2012 I P.O. | DEL PRIMERO AL SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. 1325-2013 XI P.E. | ARTÍCULO ÚNICO
+**TRANSITORIOS DEL DECRETO No. 1325-2013 XI P.E. | ARTÍCULO ÚNICO**
 
-TRANSITORIOS DEL DECRETO No. 1201-2013 X P.E. | DEL PRIMERO AL CUARTO
+**TRANSITORIOS DEL DECRETO No. 1201-2013 X P.E. | DEL PRIMERO AL CUARTO**
 
-TRANSITORIOS DEL DECRETO No. 876-2015 II P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 876-2015 II P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. 1240-2015 I P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. 1240-2015 I P.O. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXV/RFCLC/0266/2017 I P.O. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0328/2019 II P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLEY/0328/2019 II P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. LXVI/RFLYC/0758/2020 I P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXVI/RFLYC/0758/2020 I P.O. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO No. LXVII/RFLEY/0189/2022 I P.E. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO No. LXVII/RFLEY/0189/2022 I P.E. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO No. LXVIII/RFLEY/0093/2024 I P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. LXVIII/RFLEY/0093/2024 I P.O. | PRIMERO Y SEGUNDO**

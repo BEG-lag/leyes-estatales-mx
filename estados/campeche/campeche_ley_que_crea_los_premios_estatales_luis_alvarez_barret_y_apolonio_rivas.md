@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1984-05-09'
 ---
 
 # Ley que Crea los Premios Estatales "Luis Alvarez Barret" y "Apolonio Rivas

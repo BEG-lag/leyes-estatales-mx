@@ -3,7 +3,7 @@ title: Ley Orgánica del Organismo Público Descentralizado denominado Agencia I
 slug: jalisco_ley_organica_del_organismo_publico_descentralizado_denominado_agencia_integral_d_04c2f994
 kind: ley
 jurisdiction: Jalisco
-last_reform: '2022-02-17'
+last_reform: '2019-04-09'
 articles: 17
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20Org%C3%A1nica%20del%20Organismo%20P%C3%BAblico%20Descentralizado%20denominado%20Agencia%20Integral%20de%20Regulaci%C3%B3n%20de%20Emisiones-060326.doc
 publisher: H. Congreso del Estado de Jalisco
@@ -349,7 +349,7 @@ Secretario General de Gobierno
 
 (RÚBRICA)
 
-ARTÍCULO TRANSITORIO DEL DECRETO 28731/LXII/22
+**ARTÍCULO TRANSITORIO DEL DECRETO 28731/LXII/22**
 
 ÚNICO. El presente decreto entrarán en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -364,5 +364,3 @@ APROBACIÓN: 5 de abril de 2019
 PUBLICACIÓN: 9 de abril de 2019 sec. VII
 
 VIGENCIA: 10 DE ABRIL DE 2019
-
-PAGE \\\* MERGEFORMAT 9

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-07-21'
 ---
 
 # Ley para la Igualdad entre Mujeres y Hombres del Estado de Baja California
@@ -1552,7 +1553,7 @@ DEL ESTADO DE BAJA CALIFORNIA
 
 ARTÍCULO TERCERO TRANSITORIO DEL DECRETO No. 119, POR EL QUE SE APRUEBA LA REFORMA A LOS ARTÍCULOS 4, 5, 10, 14, 16, 20, 23, 39, 40 Y LA DENOMINACIÓN DEL CAPÍTULO TERCERO DEL TÍTULO II, PARA QUEDAR CAPÍTULO TERCERO “SECRETARÍA DE LAS MUJERES; PUBLICADO EN EL PERIÓDICO OFICIAL No. 43, NÚMERO ESPECIAL, DE FECHA 21 DE JULIO DE 2025; POR LA H. XXV LEGISLATURA, SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California, con salvedad de lo dispuesto en el siguiente párrafo.
 

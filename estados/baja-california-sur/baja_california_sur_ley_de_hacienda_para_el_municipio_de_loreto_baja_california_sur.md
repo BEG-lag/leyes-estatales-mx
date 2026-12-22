@@ -3,13 +3,14 @@ title: Ley de Hacienda para el Municipio de Loreto, Baja California Sur
 slug: baja_california_sur_ley_de_hacienda_para_el_municipio_de_loreto_baja_california_sur
 kind: ley
 jurisdiction: Baja California Sur
-last_reform: '2026-01-01'
+last_reform: '2025-12-24'
 articles: 127
 source: https://www.cbcs.gob.mx/LEYES-BCS/LHaciendaLoreto.doc
 publisher: H. Congreso del Estado de Baja California Sur
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Hacienda para el Municipio de Loreto, Baja California Sur
@@ -1618,7 +1619,7 @@ Con la recaudación del derecho de saneamiento ambiental se cubrirán los costos
 
 ###### Artículo 90-F.
 
-El pago del derecho de saneamiento ambiental por personas usuarias de cuartos y/o habitaciones de hoteles, posadas o casas de huéspedes, hostales y moteles, se causará a razón del 70% del valor diario de la Unidad de Medida y Actualización por cuarto y/o habitación ocupada por noche.
+El pago del derecho de saneamiento ambiental por personas usuarias de cuartos y/o habitaciones de hoteles, posadas o casas de huéspedes, hostales y moteles, se causará a razón del 70% del valor diario de la Unidad de Medida y Actualización por cuarto y/o habitación ocupada por noche.
 
 Asimismo, el pago del derecho de saneamiento ambiental que se cause por los servicios de hospedaje a través de plataformas digitales y similares será de 2 veces el valor diario de la Unidad de Medida y Actualización por cuarto, casa o departamento ocupado.
 
@@ -1896,7 +1897,7 @@ Artículo Cuarto.- Se derogan todas las disposiciones que contravengan a la pres
 
 DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS VEINTISÉIS DEL MES DE OCTUBRE DEL AÑO 2021. PRESIDENTE.- DIP. CHRISTIAN AGÚNDEZ GÓMEZ.- Rúbrica. SECRETARIA.- DIP. MARÍA GUADALUPE MORENO HIGUERA.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 3263
 

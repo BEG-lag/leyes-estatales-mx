@@ -3,7 +3,7 @@ title: Ley Estatal de Asociaciones Público Privadas
 slug: oaxaca_ley_estatal_de_asociaciones_publico_privadas
 kind: ley
 jurisdiction: Oaxaca
-last_reform: '2017-04-15'
+last_reform: '2013-03-11'
 articles: 104
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/145.pdf
 publisher: H. Congreso del Estado de Oaxaca

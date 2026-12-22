@@ -4,12 +4,13 @@ slug: aguascalientes_ley_de_bienes_para_el_estado_de_aguascalientes
 kind: ley
 jurisdiction: Aguascalientes
 last_reform: '2026-03-25'
-articles: 167
+articles: 168
 source: https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/2495
 publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-03-25'
 ---
 
 # Ley de Bienes para el Estado de Aguascalientes
@@ -1082,7 +1083,9 @@ Otorgado el fallo, la Secretaría de Obras Públicas procederá a remitir el exp
 
 Las concesiones para la explotación uso y aprovechamiento del derecho de vía o para la construcción y explotación de carreteras, se podrán otorgar mediante el procedimiento de adjudicación directa cuando concurran los supuestos a que se refiere el artículo 68 y conforme al procedimiento establecido en la fracción II del artículo 66 de esta Ley.
 
-Artículo 67 Sépties. Al término del plazo de concesión o por cualquiera de las causas de terminación previstas en el título de concesión, los bienes objeto del mismo, incluyendo los predios y derecho de vía, revertirán al Estado de Aguascalientes automáticamente y en forma libre de gravámenes, compromisos o cargas, quedando el concesionario obligado a devolverlos en condiciones aptas para su uso público conforme al objeto de la concesión.
+###### Artículo 67 Sépties.
+
+Al término del plazo de concesión o por cualquiera de las causas de terminación previstas en el título de concesión, los bienes objeto del mismo, incluyendo los predios y derecho de vía, revertirán al Estado de Aguascalientes automáticamente y en forma libre de gravámenes, compromisos o cargas, quedando el concesionario obligado a devolverlos en condiciones aptas para su uso público conforme al objeto de la concesión.
 
 ###### Artículo 68.
 

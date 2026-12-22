@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-12-04'
 ---
 
 # Ley de Pensiones
@@ -1306,7 +1307,7 @@ El Secretario de Administración y Finanzas
 
 Lic. Quirino Ordaz Coppel
 
-ARTÍCULOS TRANSITORIOS DE LAS REFORMAS
+**ARTÍCULOS TRANSITORIOS DE LAS REFORMAS**
 
 (Decreto No. 93, publicado en el P.O. No. 017 Edición Vespertina del 03 de febrero de 2017).
 

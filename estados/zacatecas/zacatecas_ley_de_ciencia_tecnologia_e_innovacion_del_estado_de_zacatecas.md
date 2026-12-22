@@ -1834,7 +1834,7 @@ Y para que llegue al conocimiento de todos y se le dé el debido cumplimiento, m
 
 DADO en el Despacho del Poder Ejecutivo del Estado, a los cuatro días del mes de mayo del año dos mil seis, atentamente: "SUFRAGIO EFECTIVO. NO REELECCIÓN". La Gobernadora del Estado de Zacatecas: Amalia D. García Medina; El Secretario General de Gobierno: Luis Gerardo Romo Fonseca. Rúbricas
 
-ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.
+**ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.**
 
 PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (13 DE MAYO DE 2006). PUBLICACIÓN ORIGINAL.
 

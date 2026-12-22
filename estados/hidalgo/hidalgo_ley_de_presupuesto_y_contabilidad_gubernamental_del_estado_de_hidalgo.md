@@ -3,13 +3,14 @@ title: Ley de Presupuesto y Contabilidad Gubernamental del Estado de Hidalgo
 slug: hidalgo_ley_de_presupuesto_y_contabilidad_gubernamental_del_estado_de_hidalgo
 kind: ley
 jurisdiction: Hidalgo
-last_reform: '2026-03-01'
+last_reform: '2025-12-31'
 articles: 107
 source: https://www.congreso-hidalgo.gob.mx/biblioteca_legislativa/leyes_cintillo/Ley%20de%20Presupuesto%20y%20Contabilidad%20Gubernamental%20del%20Estado%20de%20Hidalgo.docx
 publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-31'
 ---
 
 # Ley de Presupuesto y Contabilidad Gubernamental del Estado de Hidalgo

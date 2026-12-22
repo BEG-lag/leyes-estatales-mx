@@ -4,15 +4,27 @@ slug: ciudad_de_mexico_ley_de_fiscalizacion_superior_de_la_ciudad_de_mexico
 kind: ley
 jurisdiction: Ciudad de México
 last_reform: '2018-11-27'
-articles: 115
+articles: 116
 source: https://www.congresocdmx.gob.mx/archivo-16214da797de232a66948c8602285e2d0606d5c4.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2018-11-27'
+pending_reforms:
+- published: '2026-07-13'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-14'
+  articles:
+  - '59'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 13-07-2026 que este texto no incluye.
 ---
 
 # Ley de Fiscalización Superior de la Ciudad de México
+
+### TÍTULO PRIMERO · DE LA AUDITORÍA SUPERIOR DE LA CIUDAD DE MÉXICO
+
+#### CAPÍTULO PRIMERO · Disposiciones Generales
 
 ###### Artículo 1.
 
@@ -158,7 +170,7 @@ La fiscalización y evaluación que realice la Auditoría Superior y las auditor
 
 La vigilancia y fiscalización del ejercicio de los recursos económicos de origen federal se sujetará a las disposiciones de la Ley en la materia. En la misma forma se procederá respecto de los recursos aplicados en programas con las demás entidades federativas, informando puntualmente a la Comisión sobre los avances o resultados obtenidos.
 
-C A P Í T U L O S E G U N D O D e l a A u d i t o r í a S u p e r i o r d e l a C i u d a d d e M é x i c o
+#### CAPÍTULO SEGUNDO · De la Auditoría Superior de la Ciudad de México
 
 ###### Artículo 8.
 
@@ -452,9 +464,7 @@ Los mandatos y/o acuerdos por los cuales se deleguen facultades o creen y/o adsc
 
 El Auditor Superior a través del Reglamento Interior y/o Acuerdos respectivos fijará las unidades administrativas de la estructura orgánica de la Auditoría Superior, así como las funciones y facultades de cada uno de sus titulares.
 
-C A P Í T U L O T E R C E R O
-
-D e l a C o n t r a l o r í a G e n e r a l d e l C o n g r e s o d e l a C i u d a d d e M é x i c o
+#### CAPÍTULO TERCERO · De la Contraloría General del Congreso de la Ciudad de México
 
 ###### Artículo 18.
 
@@ -480,7 +490,9 @@ III. No ser Cónyuge o pariente consanguíneo hasta el cuarto grado, por afinida
 
 IV. No haber sido condenado por delito doloso, cualquiera que haya sido la pena.
 
-Artículo 18 Quarter.- El Contralor General de la Auditoría Superior tendrá las siguientes obligaciones y atribuciones:
+###### Artículo 18 Quarter.
+
+El Contralor General de la Auditoría Superior tendrá las siguientes obligaciones y atribuciones:
 
 I. Presentar al Pleno del Congreso, por conducto de la Comisión un informe semestral, dentro de los diez días naturales posteriores al periodo a informar, sobre el ejercicio del presupuesto de egresos de la Auditoría Superior.
 
@@ -528,9 +540,7 @@ XXII. Certificar los documentos y/o constancias que se encuentren en sus archivo
 
 XXIII. Las demás que le sean atribuidas por la Ley y demás disposiciones normativas aplicables.
 
-C A P Í T U L O C U A R T O
-
-D e l a C o m i s i ó n d e R e n d i c i ó n d e C u e n t a s y V i g i l a n c i a d e l a A u d i t o r í a S u p e r i o r d e l a C i u d a d d e M é x i c o
+#### CAPÍTULO CUARTO · De la Comisión de Rendición de Cuentas y Vigilancia de la Auditoría Superior de la Ciudad de México
 
 ###### Artículo 19.
 
@@ -566,7 +576,7 @@ XIV. Realizar todas las actividades relativas a la rendición de cuentas que la 
 
 XV. Las demás que le confiera la Ley Orgánica del Congreso, está Ley, y demás disposiciones Legales.
 
-C A P Í T U L O Q U I N T O D e l R é g i m e n L a b o r a l d e l P e r s o n a l
+#### CAPÍTULO QUINTO · Del Régimen Laboral del Personal
 
 ###### Artículo 20.
 
@@ -580,7 +590,7 @@ En los casos que se encuentre debidamente justificados, se podrá integrar perso
 
 El Servicio Profesional Fiscalizador de Carrera de la Auditoría Superior, el personal auditor y todo aquel trabajador que en el desempeño de sus funciones tenga relación y/o acceso a la información generada en la práctica de auditorías es de confianza y se regirá en los términos de los Artículos 123, Apartado B, fracción XIV, de la Constitución Política de los Estados Unidos Mexicanos, 13, del Estatuto de Gobierno del Distrito Federal y 5º, fracción III y 7º, de la Ley Federal de Trabajadores al Servicio del Estado Reglamentaría de dicho Artículo, el Estatuto de Gobierno del Distrito Federal, la presente Ley, el Reglamento Interior, el Estatuto que regule su operación y funcionamiento y los acuerdos que al respecto emita el Auditor Superior.
 
-C A P Í T U L O S E X T O D e l a C u e n t a P ú b l i c a d e l a C i u d a d d e M é x i c o
+#### CAPÍTULO SEXTO · De la Cuenta Pública de la Ciudad de México
 
 ###### Artículo 22.
 
@@ -622,9 +632,7 @@ La Auditoría Superior y la Secretaría de Finanzas, dentro del ámbito de sus r
 
 Los microfilms y los archivos guardados mediante procesamiento electrónico a que se refiere el párrafo anterior, tendrán el valor que, en su caso, establezcan las disposiciones legales aplicables a las operaciones en ellos consignadas.
 
-C A P Í T U L O S É P T I M O
-
-D e l a R e v i s i ó n d e l a C u e n t a P ú b l i c a d e l G o b i e r n o d e l a C i u d a d d e M é x i c o
+#### CAPÍTULO SÉPTIMO · De la Revisión de la Cuenta Pública del Gobierno de la Ciudad de México
 
 ###### Artículo 27.
 
@@ -638,7 +646,7 @@ Al día hábil siguiente de la recepción de la Cuenta Pública de que se trate,
 
 La revisión de la Cuenta Pública tiene por objeto determinar el resultado de la gestión financiera, así como verificar el cumplimiento de los objetivos contenidos en los programas, en el ejercicio al que corresponda la Cuenta Pública, y si fue congruente con el Código, la Ley de Ingresos y el Presupuesto de Egresos de la Ciudad de México, así como con los programas y demás disposiciones aplicables.
 
-La revisión no solo comprenderá́ la conformidad de las partidas de ingresos y egresos, sino que se extenderá́ a una revisión legal, de gestión, programática, económica y contable del ingreso y del gasto públicos, y verificará la exactitud y la justificación de los cobros y pagos hechos, de acuerdo con los precios y tarifas autorizados o de mercado y de las cantidades erogadas, siempre vigilando que se obtengan mejores condiciones de precio, calidad y oportunidad.
+La revisión no solo comprenderá la conformidad de las partidas de ingresos y egresos, sino que se extenderá a una revisión legal, de gestión, programática, económica y contable del ingreso y del gasto públicos, y verificará la exactitud y la justificación de los cobros y pagos hechos, de acuerdo con los precios y tarifas autorizados o de mercado y de las cantidades erogadas, siempre vigilando que se obtengan mejores condiciones de precio, calidad y oportunidad.
 
 Asimismo, con el resultado de las pruebas y procedimientos de auditoría aplicados, verificará cuando haya indicios para ello, si existe la probable comisión de hechos considerados por la ley como hechos de corrupción en perjuicio de la Hacienda Pública de la Ciudad de México o aquellos que atentan contra el debido desempeño del servicio público.
 
@@ -750,7 +758,7 @@ Las observaciones, acciones promovidas y recomendaciones que la Auditoría Super
 
 Lo anterior, sin perjuicio de que, de encontrar en la revisión que se practique presuntas responsabilidades a cargo de las personas servidoras públicas o particulares, correspondientes a otros ejercicios fiscales, se dará vista a la unidad administrativa a cargo de las investigaciones de la Auditoría Superior, para que proceda a formular las promociones de responsabilidades administrativas o las denuncias correspondientes.
 
-C A P Í T U L O O C T A V O D e l a s O b l i g a c i o n e s d e l o s S e r v i d o r e s P ú b l i c o s
+#### CAPÍTULO OCTAVO · De las Obligaciones de los Servidores Públicos
 
 ###### Artículo 37.
 
@@ -822,9 +830,7 @@ II. La Auditoría Superior, contra el o los servidores públicos que no sean de 
 
 III. La Auditoría Superior, en contra de cualquier persona física o moral distinta a los supuestos contemplados en las fracciones anteriores, cuando en el proceso de auditoría se determine su posible responsabilidad.
 
-C A P Í T U L O N O V E N O
-
-D e l a D e t e r m i n a c i ó n d e D a ñ o s , P e r j u i c i o s y F i n c a m i e n t o d e R e s p o n s a b i l i d a d e s
+#### CAPÍTULO NOVENO · De la Determinación de Daños, Perjuicios y Fincamiento de Responsabilidades
 
 ###### Artículo 42.
 
@@ -868,7 +874,7 @@ El Auditor Superior podrá ampliar el plazo antes señalado hasta por un periodo
 
 Las responsabilidades resarcitorias a que se refiere la presente Ley, tendrán el carácter de créditos fiscales y se harán efectivas conforme al procedimiento administrativo de ejecución que establece el Código y demás legislación aplicable.
 
-C A P Í T U L O D É C I M O D e l a P r e s c r i p c i ó n
+#### CAPÍTULO DÉCIMO · De la Prescripción
 
 ###### Artículo 49.
 
@@ -878,7 +884,7 @@ La Auditoría Superior para evitar que los actos u omisiones prescriban, deberá
 
 La Secretaría de Finanzas, la Secretaría, El Tribunal y la Procuraduría General de Justicia de la Ciudad de México están obligadas a proporcionar la información pormenorizada del estado que guardan las acciones promovidas por la Auditoría Superior, así como los demás datos, información y documentación que la Auditoría Superior requiera para el debido ejercicio y cumplimiento de sus atribuciones.
 
-C A P Í T U L O D É C I M O P R I M E R O G a r a n t í a P r e s u p u e s t a l
+#### CAPÍTULO DÉCIMO PRIMERO · Garantía Presupuestal
 
 ###### Artículo 50.
 
@@ -890,9 +896,9 @@ La Comisión de Vigilancia turnará el Proyecto de Presupuesto de la Auditoría 
 
 Para implementar, operar y desarrollar el Servicio Profesional Fiscalizador de Carrera, el Congreso aprobará anualmente un presupuesto adicional que garantice recursos suficientes para su incorporación en la estructura orgánica, mediante la definición de áreas de operación procedimientos de reclutamiento, contratación, capacitación, promoción y evaluación permanente.
 
-T Í T U L O S E G U N D O D E L O S P R O C E D I M I E N T O S D E A U D I T O R I A
+### TÍTULO SEGUNDO · DE LOS PROCEDIMIENTOS DE AUDITORIA
 
-C A P Í T U L O P R I M E R O D i s p o s i c i o n e s G e n e r a l e s
+#### CAPÍTULO PRIMERO · Disposiciones Generales
 
 ###### Artículo 52.
 
@@ -1024,7 +1030,7 @@ c) Uniformar el desarrollo profesional y proporcionar el adecuado entendimiento 
 
 La Auditoría Superior podrá emitir normas específicas para la ejecución de los diferentes tipos de auditoría, atendiendo a las definidas por el Sistema de Fiscalización de la Ciudad de México regulado por la Ley del Sistema Anticorrupción de la Ciudad de México, a efecto de garantizar la homologación e incorporación de técnicas profesionales especializadas, conforme a las diferentes disciplinas profesionales que intervienen en la fiscalización.
 
-C A P Í T U L O S E G U N D O D e l o s T é r m i n o s y N o t i f i c a c i o n e s
+#### CAPÍTULO SEGUNDO · De los Términos y Notificaciones
 
 ###### Artículo 72.
 
@@ -1042,7 +1048,7 @@ En los supuestos que esta Ley no prevea término expreso para la realización o 
 
 Las notificaciones que se realicen en los procedimientos que regula esta Ley surtirán efecto el mismo día de su realización.
 
-C A P Í T U L O T E R C E R O D e l o s P r o c e d i m i e n t o s d e A u d i t o r í a
+#### CAPÍTULO TERCERO · De los Procedimientos de Auditoría
 
 ###### Artículo 76.
 
@@ -1098,7 +1104,7 @@ XV. Elaborar los dictámenes para la formulación de pliegos de observaciones e 
 
 XVI. Las demás que otorguen las leyes, la normatividad aplicable y demás Normas Generales y específicas de auditoría gubernamental.
 
-C A P Í T U L O C U A R T O N o r m a s G e n e r a l e s d e A u d i t o r í a G u b e r n a m e n t a l
+#### CAPÍTULO CUARTO · Normas Generales de Auditoría Gubernamental
 
 ###### Artículo 79.
 
@@ -1308,7 +1314,7 @@ Las observaciones se deberán clasificar y precisar por su relevancia, claridad 
 
 Los hallazgos, observaciones, juicios y recomendaciones contenidas en el informe individual, serán responsabilidad del auditor encargado de la ejecución de la auditoria.
 
-C A P Í T U L O Q U I N T O T r a t a m i e n t o d e I r r e g u l a r i d a d e s
+#### CAPÍTULO QUINTO · Tratamiento de Irregularidades
 
 ###### Artículo 102.
 
@@ -1340,7 +1346,7 @@ La Auditoría Superior, podrá promover, en cualquier momento en que cuente con 
 
 El auditor en todo momento deberá proceder con el debido cuidado profesional al dar seguimiento a los indicios de actos ilícitos y preservar la evidencia; para contribuir a fortalecer las investigaciones y/o procedimientos legales que puedan emprenderse.
 
-C A P Í T U L O S E X T O N o r m a s s o b r e e l S e g u i m i e n t o d e l a R e c o m e n d a c i o n e s
+#### CAPÍTULO SEXTO · Normas sobre el Seguimiento de la Recomendaciones
 
 ###### Artículo 109.
 
@@ -1388,7 +1394,7 @@ ARTÍCULO NOVENO.- Los Derechos y prerrogativas laborales de los trabajadores de
 
 Recinto de la Asamblea Legislativa del Distrito Federal, a los nueve días del mes de junio del año dos mil catorce.- POR LA MESA DIRECTIVA.- DIP. SANTIAGO TABOADA CORTINA, PRESIDENTE.- FIRMA.- DIP. JORGE AGUSTÍN ZEPEDA CRUZ, SECRETARIO.- FIRMA.- DIP. ALBERTO EMILIANO CINTA MARTÍNEZ, SECRETARIO.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal.
 
@@ -1398,7 +1404,7 @@ TERCERO.- Las reformas contenidas en el presente decreto no se aplicarán de man
 
 CUARTO.- Las referencias que se hagan del salario mínimo en las normas locales vigentes, incluso en aquellas pendientes de publicar o de entrar en vigor, se entenderán hechas a la Unidad de Cuenta de la Ciudad de México, a partir de la entrada en vigor del presente Decreto.
 
-TRANSITORIOS DEL DECRETO POR EL QUE REFORMAN, ADICIONAN Y DEROGAN, DIVERSOS ARTÍCULOS DEL CÓDIGO CIVIL PARA EL DISTRITO FEDERAL; CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DEL DISTRITO FEDERAL; CÓDIGO FISCAL DEL DISTRITO FEDERAL; CÓDIGO PENAL PARA EL DISTRITO FEDERAL; LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL; LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL; LEY DE ASISTENCIA Y PREVENCIÓN DE LA VIOLENCIA FAMILIAR; LEY DE CENTROS DE RECLUSIÓN PARA EL DISTRITO FEDERAL; LEY DE CULTURA CÍVICA DEL DISTRITO FEDERAL; LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL; LEY DE EXTINCIÓN DE DOMINIO PARA EL DISTRITO FEDERAL; LEY DE FISCALIZACIÓN SUPERIOR DE LA CIUDAD DE MÉXICO; LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA DEL TRIBUNAL SUPERIOR DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA EN LA PROCURACIÓN DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA PARA ADOLESCENTES PARA EL DISTRITO FEDERAL; LEY DE PARTICIPACIÓN CIUDADANA DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LAS VÍCTIMAS DEL DELITO DE SECUESTRO PARA EL DISTRITO FEDERAL; LEY DE PRESTACIÓN DE SERVICIOS INMOBILIARIOS DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN DE DATOS PERSONALES PARA EL DISTRITO FEDERAL; LEY DE SALUD DEL DISTRITO FEDERAL; LEY DE SALUD MENTAL DEL DISTRITO FEDERAL; LEY DE SEGURIDAD PRIVADA PARA EL DISTRITO FEDERAL; LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA ADMINISTRACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL;
+**TRANSITORIOS DEL DECRETO POR EL QUE REFORMAN, ADICIONAN Y DEROGAN, DIVERSOS ARTÍCULOS DEL CÓDIGO CIVIL PARA EL DISTRITO FEDERAL; CÓDIGO DE INSTITUCIONES Y PROCEDIMIENTOS ELECTORALES DEL DISTRITO FEDERAL; CÓDIGO FISCAL DEL DISTRITO FEDERAL; CÓDIGO PENAL PARA EL DISTRITO FEDERAL; LEY AMBIENTAL DE PROTECCIÓN A LA TIERRA EN EL DISTRITO FEDERAL; LEY DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA DEL DISTRITO FEDERAL; LEY DE ASISTENCIA Y PREVENCIÓN DE LA VIOLENCIA FAMILIAR; LEY DE CENTROS DE RECLUSIÓN PARA EL DISTRITO FEDERAL; LEY DE CULTURA CÍVICA DEL DISTRITO FEDERAL; LEY DE ESTABLECIMIENTOS MERCANTILES DEL DISTRITO FEDERAL; LEY DE EXTINCIÓN DE DOMINIO PARA EL DISTRITO FEDERAL; LEY DE FISCALIZACIÓN SUPERIOR DE LA CIUDAD DE MÉXICO; LEY DE IGUALDAD SUSTANTIVA ENTRE MUJERES Y HOMBRES EN EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA DEL TRIBUNAL SUPERIOR DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA ALTERNATIVA EN LA PROCURACIÓN DE JUSTICIA PARA EL DISTRITO FEDERAL; LEY DE JUSTICIA PARA ADOLESCENTES PARA EL DISTRITO FEDERAL; LEY DE PARTICIPACIÓN CIUDADANA DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LAS VÍCTIMAS DEL DELITO DE SECUESTRO PARA EL DISTRITO FEDERAL; LEY DE PRESTACIÓN DE SERVICIOS INMOBILIARIOS DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN A LOS ANIMALES DEL DISTRITO FEDERAL; LEY DE PROTECCIÓN DE DATOS PERSONALES PARA EL DISTRITO FEDERAL; LEY DE SALUD DEL DISTRITO FEDERAL; LEY DE SALUD MENTAL DEL DISTRITO FEDERAL; LEY DE SEGURIDAD PRIVADA PARA EL DISTRITO FEDERAL; LEY DE TRANSPARENCIA Y ACCESO A LA INFORMACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY DEL FONDO DE APOYO A LA ADMINISTRACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL;**
 
 LEY DEL FONDO DE APOYO A LA PROCURACIÓN DE JUSTICIA EN EL DISTRITO FEDERAL; LEY DEL HEROICO CUERPO DE BOMBEROS DEL DISTRITO FEDERAL; LEY DEL INSTITUTO DE ESTUDIOS CIENTÍFICOS PARA LA PREVENCIÓN DEL DELITO EN EL DISTRITO FEDERAL; LEY DEL INSTITUTO DE VERIFICACIÓN ADMINISTRATIVA DEL DISTRITO FEDERAL; LEY DEL NOTARIADO PARA EL DISTRITO FEDERAL; LEY DE LA COMISIÓN DE DERECHOS HUMANOS DEL DISTRITO FEDERAL; LEY DE LA DEFENSORÍA PÚBLICA DEL DISTRITO FEDERAL; LEY DE LOS DERECHOS DE LAS PERSONAS ADULTAS MAYORES EN EL DISTRITO FEDERAL; LEY ORGÁNICA DEL TRIBUNAL SUPERIOR DE JUSTICIA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA ADMINISTRACIÓN PÚBLICA DEL DISTRITO FEDERAL; LEY ORGÁNICA DE LA PROCURADURÍA AMBIENTAL Y DEL ORDENAMIENTO TERRITORIAL DEL DISTRITO FEDERAL; LEY PARA LA ATENCIÓN INTEGRAL DEL CONSUMO DE SUSTANCIAS PSICOACTIVAS DEL DISTRITO FEDERAL; LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DEL DISTRITO FEDERAL; LEY PARA LA PROMOCIÓN DE LA CONVIVENCIA LIBRE DE VIOLENCIA EN EL ENTORNO ESCOLAR DEL DISTRITO FEDERAL; LEY PARA LA PROTECCIÓN, ATENCIÓN Y ASISTENCIA A LAS VÍCTIMAS DE LOS DELITOS EN MATERIA DE TRATA DE PERSONAS DEL DISTRITO FEDERAL; LEY PARA PREVENIR LA VIOLENCIA EN LOS ESPECTÁCULOS DEPORTIVOS EN EL DISTRITO FEDERAL; LEY QUE ESTABLECE EL PROCEDIMIENTO DE REMOCIÓN DE LOS SERVIDORES PÚBLICOS QUE DESIGNA LA ASAMBLEA LEGISLATIVA DEL DISTRITO FEDERAL Y DE LOS TITULARES DE LOS ÓRGANOS POLÍTICO ADMINISTRATIVOS DEL DISTRITO FEDERAL; Y LEY REGISTRAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 18 DE DICIEMBRE DE 2014.
 
@@ -1410,7 +1416,7 @@ TERCERO.- Los asuntos iniciados con anterioridad a la entrada en vigor del prese
 
 CUARTO.- La reforma al Código de Instituciones y Procedimientos Electorales del Distrito Federal prevista en el presente Decreto, entrará en vigor al día siguiente a aquél en que concluya el proceso electoral local de 2014-2015 en el Distrito Federal.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, DEROGAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA ASAMBLEA LEGISLATIVA DEL DISTRITO FEDERAL; DEL REGLAMENTO PARA EL GOBIERNO INTERIOR DE LA ASAMBLEA LEGISLATIVA DEL DISTRITO FEDERAL Y DE LA LEY DE FISCALIZACIÓN SUPERIOR DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 24 DE JUNIO DE 2015.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN, DEROGAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY ORGÁNICA DE LA ASAMBLEA LEGISLATIVA DEL DISTRITO FEDERAL; DEL REGLAMENTO PARA EL GOBIERNO INTERIOR DE LA ASAMBLEA LEGISLATIVA DEL DISTRITO FEDERAL Y DE LA LEY DE FISCALIZACIÓN SUPERIOR DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 24 DE JUNIO DE 2015.**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del Distrito Federal.
 
@@ -1424,7 +1430,7 @@ QUINTO.- Publíquese en la Gaceta Oficial del Distrito Federal y en el Diario Of
 
 Recinto de la Asamblea Legislativa del Distrito Federal, a los treinta días del mes de abril del año dos mil quince.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE FISCALIZACIÓN SUPERIOR DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 08 DE MARZO DE 2017.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE FISCALIZACIÓN SUPERIOR DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 08 DE MARZO DE 2017.**
 
 **ARTÍCULOS TRANSITORIOS**
 
@@ -1440,7 +1446,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los dos días del mes de marzo del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.-
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE FISCALIZACIÓN SUPERIOR DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 01 DE SEPTIEMBRE DE 2017.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY DE FISCALIZACIÓN SUPERIOR DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 01 DE SEPTIEMBRE DE 2017.**
 
 PRIMERO.- Publíquese el presente Decreto en la Gaceta Oficial de la Ciudad de México, y para su mayor difusión publíquese en el Diario Oficial de la Federación.
 
@@ -1468,7 +1474,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los treinta y un días del mes de agosto del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN, DIVERSAS DISPOSICIONES DE LA LEY DE FISCALIZACIÓN SUPERIOR DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE NOVIEMBRE DE 2018.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN, DIVERSAS DISPOSICIONES DE LA LEY DE FISCALIZACIÓN SUPERIOR DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 27 DE NOVIEMBRE DE 2018.**
 
 PRIMERO. - Publíquese el presente Decreto en la Gaceta Oficial de la Ciudad de México, y para su mayor difusión publíquese en el Diario Oficial de la Federación.
 

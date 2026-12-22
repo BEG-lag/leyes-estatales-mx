@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-11-12'
 ---
 
 # Ley de Salud para el Estado de Hidalgo
@@ -2504,8 +2505,6 @@ P.O. 25 DE SEPTIEMBRE DE 2017.
 
 P.O. 7 DE MAYO DE 2018.
 
-.
-
 Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Hidalgo.
 
 Segundo. El Ejecutivo Estatal contemplará una partida especial para el cumplimiento del presente Decreto, en los presupuestos para el ejercicio de cada año fiscal, a partir de su entrada en vigor.
@@ -2719,8 +2718,6 @@ P.O. 10 DE JUNIO DE 2025.
 ALCANCE.
 
 ÚNICO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Hidalgo.
-
-.
 
 *N. DE E. A CONTINUACIÓN, SE TRANSCRIBEN LOS ARTÍCULOS TRANSITORIOS DE LOS DECRETOS 263 Y 272 DE REFORMAS A LA PRESENTE LEY, PUBLICADOS EN LA MISMA FECHA.*
 

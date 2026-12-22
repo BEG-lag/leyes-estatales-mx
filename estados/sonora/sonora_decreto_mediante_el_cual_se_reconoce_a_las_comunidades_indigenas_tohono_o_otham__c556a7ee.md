@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-06-06'
 ---
 
 # Decreto mediante el cual se reconoce a las comunidades indígenas Tohono O Otham, Triquis, Mixtecos y Zapotecos, con asentamiento y residencia habitual permanente en los municipios de Hermosillo y Magdalena Sonora

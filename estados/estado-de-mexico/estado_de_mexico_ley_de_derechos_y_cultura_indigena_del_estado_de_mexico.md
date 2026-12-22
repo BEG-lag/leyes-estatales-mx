@@ -4,15 +4,13 @@ slug: estado_de_mexico_ley_de_derechos_y_cultura_indigena_del_estado_de_mexico
 kind: ley
 jurisdiction: Estado de México
 last_reform: '2024-04-05'
-articles: 83
+articles: 84
 source: https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/doc/leyvig090.doc
-publisher: Legislatura del Estado de México
+publisher: LEGISTEL, Periódico Oficial Gaceta del Gobierno (Consejería Jurídica del Gobierno del Estado de México)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2024-04-05'
 ---
 
 # Ley de Derechos y Cultura Indígena del Estado de México
@@ -41,7 +39,9 @@ Estos pueblos indígenas descienden de poblaciones que habitaban en una región 
 
 Los indígenas de origen nacional procedentes de otro estado de la república y avecindados en el Estado de México, podrán acogerse en lo conducente a los beneficios que esta Ley, el orden jurídico mexicano y los Tratados Internacionales les reconocen, respetando las tradiciones de las comunidades donde residan, pudiendo tener acceso a dichos beneficios en forma colectiva o individual.
 
-Artículos 3.- La conciencia de la identidad indígena es el criterio fundamental para determinar los pueblos y comunidades a los que se aplican las disposiciones del presente ordenamiento, así como para identificar las localidades y, en su caso, municipios con presencia indígena.
+###### Artículo 3.
+
+La conciencia de la identidad indígena es el criterio fundamental para determinar los pueblos y comunidades a los que se aplican las disposiciones del presente ordenamiento, así como para identificar las localidades y, en su caso, municipios con presencia indígena.
 
 ###### Artículo 4.
 

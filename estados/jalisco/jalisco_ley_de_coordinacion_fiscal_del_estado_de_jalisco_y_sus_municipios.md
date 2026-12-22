@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-10-07'
 ---
 
 # Ley de Coordinación Fiscal del Estado de Jalisco y sus Municipios
@@ -468,13 +469,13 @@ PRIMERO.- Esta Ley entrará en vigor el día 1º de enero del año de 1997, prev
 
 SEGUNDO.- Se derogan todas las disposiciones que se opongan a su implementación y cumplimiento.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 21693
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 21693**
 
 PRIMERO.- El presente decreto entrará en vigor el día 1º. de enero del año 2007, previa su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO.- Para el caso de que el inicio de vigencia del nuevo municipio no coincida con el año calendario, el cálculo correspondiente de los recursos se aplicará a partir de la entrada en vigor del nuevo municipio y tendrá vigencia durante los meses que restan del ejercicio.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 22286/LVIII/08
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 22286/LVIII/08**
 
 PRIMERO. Los municipios recibirán en 2008 por concepto del Fondo de Fiscalización una cantidad igual a la que les correspondió en el año inmediato anterior por Coordinación en Derechos. El excedente, sobre el monto recibido en el año inmediato anterior por Coordinación en Derechos, se distribuirá entre los municipios de Jalisco conforme lo establece el artículo 10 del presente Decreto.
 
@@ -492,29 +493,29 @@ SEXTO. Se validan las ministraciones de los recursos que hubiere realizado la Se
 
 SÉPTIMO. El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-ARTÍCULO TRANSITORIOS DEL DECRETO 25290/LX/14
+**ARTÍCULO TRANSITORIOS DEL DECRETO 25290/LX/14**
 
 ÚNICO. El presente decreto entrará en vigor a partir del 01 de enero de 2015, previa su publicación en el periódico oficial El Estado de Jalisco.
 
-ARTÍCULO TRANSITORIOS DEL DECRETO 26210/LXI/16
+**ARTÍCULO TRANSITORIOS DEL DECRETO 26210/LXI/16**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”, salvo lo previsto en el transitorio siguiente:
 
 SEGUNDO. Las reformas a los incisos a) y b) de la fracción II del artículo 9 de la Ley de Coordinación Fiscal del Estado de Jalisco con sus Municipios, entrarán en vigor a partir del 1 de enero de 2017.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 26311/LXI/17
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 26311/LXI/17**
 
 PRIMERO. Esta ley entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
 SEGUNDO. En tanto existan adeudos de particulares en materia de Impuesto de Tenencia o Uso de Vehículos, de ejercicios fiscales anteriores al 2010, se aplicarán las disposiciones previstas en los artículos 4 y 5 anteriores a la entrada en vigor del presente decreto.
 
-TRANSITORIOS DEL DECRETO 28413/LXII/21
+**TRANSITORIOS DEL DECRETO 28413/LXII/21**
 
 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 Segundo. Los ayuntamientos del Estado de Jalisco, antes del 31 de diciembre de 2021, deberán realizarlas adecuaciones reglamentarias, normativas y administrativas necesarias para la implementación del presente decreto.
 
-TRANSITORIOS DEL DECRETO 28483/LXII/21
+**TRANSITORIOS DEL DECRETO 28483/LXII/21**
 
 Primero. La modificación realizada al párrafo segundo del inciso b) de la fracción II correspondiente al artículo 9 de la Ley de Coordinación Fiscal del Estado de Jalisco con sus Municipios, respecto a los meses durante los cuales deberán celebrar los Municipios Convenio de Coordinación y Colaboración Administrativa en materia del Impuesto Predial, con el Gobierno del Estado de Jalisco entrará en vigor el día 1 de enero de 2022.
 
@@ -522,7 +523,7 @@ Segundo. Se autoriza al Poder Ejecutivo, a través de la Secretaría de la Hacie
 
 Tercero. Con excepción de lo dispuesto en el artículo primero transitorio, el resto de las disposiciones contenidas en el presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
-TRANSITORIOS DEL DECRETO 28723/LXIII/21
+**TRANSITORIOS DEL DECRETO 28723/LXIII/21**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
@@ -532,7 +533,7 @@ TERCERO.- La operación y funcionamiento del Fideicomiso Fondo para la Infraestr
 
 CUARTO.- El Comité Técnico del Fideicomiso deberá aprobar y expedir sus lineamientos de administración y operación, para el cumplimiento de los fines a que este decreto se refiere.
 
-TRANSITORIOS DEL DECRETO 29178/LXIII/23
+**TRANSITORIOS DEL DECRETO 29178/LXIII/23**
 
 ARTÍCULO PRIMERO. El presente decreto entrará en vigor el 1 de enero de 2024, previa su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -572,7 +573,7 @@ La asignación de personal que integre el Servicio Estatal Tributario de Jalisco
 
 ARTÍCULO DÉCIMO TERCERO. Las personas servidoras públicas de base que se encuentran prestando servicios en la Subsecretaría de Ingresos, cuyas atribuciones sean asumidas por el Servicio Estatal Tributario de Jalisco a la entrada en vigor del presente decreto, en ninguna forma resultarán afectados en los derechos adquiridos con motivo de su relación laboral, conservando ante su transición al nuevo órgano desconcentrado la misma calidad, sus derechos en los términos de la normatividad aplicable, subrogándose al Servicio Estatal Tributario de Jalisco, como nuevo empleador en todos los derechos y obligaciones derivados de esa relación laboral y aquellos consagrados en el Apartado B del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos y su Ley Reglamentaria, o en las Condiciones Generales de Trabajo establecidas en las condiciones generales de trabajo.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 29241/LXIII/23
+**ARTÍCULO TRANSITORIO DEL DECRETO 29241/LXIII/23**
 
 ÚNICO. Para la elaboración de coeficientes de distribución para el ejercicio fiscal 2024 el presente Decreto entrara en vigor al día siguiente de su publicación. El resto de las disposiciones aprobadas surtirán efectos a partir del 01 de enero de 2024.
 

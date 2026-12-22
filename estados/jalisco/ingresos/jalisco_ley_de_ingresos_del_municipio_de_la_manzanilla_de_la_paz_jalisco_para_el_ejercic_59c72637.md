@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-23'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de La Manzanilla de la Paz, Jalisco para el ejercicio fiscal 2026
@@ -1815,8 +1817,6 @@ a) Hoteles, sanatorios, internados, seminarios, conventos, casas de huéspedes y
 Cada múltiplo de tres salidas o muebles equivale a un baño.
 
 Los hoteles de paso y negocios similares pagarán las cuotas antes señaladas con un incremento del 65%
-
-.
 
 b) Calderas:
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-05-22'
 ---
 
 # Ley para la Proteccion de las Personas que Intervienen en el Proceso Penal en el Estado fde San Luis Potosi
@@ -74,7 +75,7 @@ VI. Proporcionalidad y Necesidad: Las Medidas de Protección deberán responder 
 
 *REFORMADO EN EL P.O. DEL EDO., EL 04 DE DICIEMBRE DE 2024*
 
-VII. Secrecía y confidencialidad: Los servidores públicos y las personas sujetas a protección, mantendrán el sigilo de todas las actuaciones relacionadas con las Medidas de Protección adoptadas, así como lo referente a los aspectos operativos del Programa. La información y documentación relacionada con las personas protegidas, será considerada como reservada y confidencial, en los términos que dispone la Ley de Transparencia y Acceso a la Información Pública del Estado de San Luis Potosí, con excepción de aquella de carácter estadístico, la cual podrá ser proporcionada en los términos de la ley referida, siempre y cuando no ponga en riesgo la seguridad de las personas sujetas a protección;
+VII. Secrecía y confidencialidad: Los servidores públicos y las personas sujetas a protección, mantendrán el sigilo de todas las actuaciones relacionadas con las Medidas de Protección adoptadas, así como lo referente a los aspectos operativos del Programa. La información y documentación relacionada con las personas protegidas, será considerada como reservada y confidencial, en los términos que dispone la Ley de Transparencia y Acceso a la Información Pública del Estado de San Luis Potosí, con excepción de aquella de carácter estadístico, la cual podrá ser proporcionada en los términos de la ley referida, siempre y cuando no ponga en riesgo la seguridad de las personas sujetas a protección;
 
 VIII. Temporalidad: La permanencia de la persona en el Programa estará sujeta a un periodo determinado o a la evaluación periódica que realice el Centro, el cual determinará si continúan los factores o circunstancias que motivaron el acceso de la persona al Programa, y
 
@@ -94,7 +95,7 @@ Víctimas especialmente vulnerables
 
 *REFORMADA EN EL P.O. DEL EDO., EL 04 DE DICIEMBRE DE 2024*
 
-Las personas obligadas a prestar la protección que señala la presente Ley, deben brindar especial atención a las personas adultas mayores, personas con discapacidad, niños, niñas y adolescentes y personas víctimas de delitos sexuales o de violencia familiar.
+Las personas obligadas a prestar la protección que señala la presente Ley, deben brindar especial atención a las personas adultas mayores, personas con discapacidad, niños, niñas y adolescentes y personas víctimas de delitos sexuales o de violencia familiar.
 
 Los pueblos y comunidades indígenas víctimas de delito, individual o colectivamente, deben estar protegidos siguiendo su propio sistema de administración de justicia, considerando sus diferencias socio-culturales y cosmovisión. El funcionario o funcionaria que conozca del caso deberá solicitar la opinión de las autoridades indígenas propias de estos pueblos y comunidades con base en sus sistemas normativos, así como el respectivo informe socio-antropológico sobre la visión intercultural que debe prevalecer. En todo tiempo, deberán garantizar que se cuente con el servicio de intérprete durante el proceso penal en el caso de que la persona o personas indígenas de que se trate no hablen suficientemente el español.
 
@@ -132,7 +133,7 @@ Línea de emergencia
 
 *REFORMADO EN EL P.O. DEL EDO. EL 04 DE DICIEMBRE DE 2024*
 
-La Fiscalía General en coordinación con la Secretaría de Seguridad y Protección Ciudadana del Estado, mantendrá en operación las veinticuatro horas del día una línea de emergencia, con personal especialmente capacitado para tales fines, al servicio de las víctimas, testigos y demás sujetos procesales.
+La Fiscalía General en coordinación con la Secretaría de Seguridad y Protección Ciudadana del Estado, mantendrá en operación las veinticuatro horas del día una línea de emergencia, con personal especialmente capacitado para tales fines, al servicio de las víctimas, testigos y demás sujetos procesales.
 
 #### Capítulo III · De la Colaboración interinstitucional
 
@@ -148,11 +149,11 @@ Convenios, acuerdos y contratos.
 
 *REFORMADO EN EL P.O. DEL EDO., EL 04 DE DICIEMBRE DE 2024*
 
-El Fiscal General de conformidad con sus atribuciones, podrá celebrar acuerdos, convenios o demás instrumentos jurídicos con personas físicas o morales, así como con autoridades federales, gobiernos de la Ciudad de México, de los Estados de la Federación y Municipios, organismos públicos autónomos y constitucionales, así como con organismos de los sectores social y privado e incluso internacionales, que resulten conducentes para otorgar la protección de las personas.
+El Fiscal General de conformidad con sus atribuciones, podrá celebrar acuerdos, convenios o demás instrumentos jurídicos con personas físicas o morales, así como con autoridades federales, gobiernos de la Ciudad de México, de los Estados de la Federación y Municipios, organismos públicos autónomos y constitucionales, así como con organismos de los sectores social y privado e incluso internacionales, que resulten conducentes para otorgar la protección de las personas.
 
 *REFORMADO EN EL P.O. DEL EDO., EL 04 DE DICIEMBRE DE 2024*
 
-La Fiscalía podrá celebrar convenios de colaboración con las procuradurías de justicia, Fiscalía o su equivalente, de los Estados y de la Ciudad de México, para establecer los mecanismos necesarios para incorporar al Programa a personas que deban ser sujetas de protección.
+La Fiscalía podrá celebrar convenios de colaboración con las procuradurías de justicia, Fiscalía o su equivalente, de los Estados y de la Ciudad de México, para establecer los mecanismos necesarios para incorporar al Programa a personas que deban ser sujetas de protección.
 
 A fin de lograr los objetivos de esta Ley, el Ministerio Público está facultado para celebrar los contratos que se requieran con personas físicas o morales, públicas o privadas, nacionales o internacionales, que resulten conducentes para favorecer la protección de las víctimas, testigos y demás sujetos procesales.
 
@@ -324,9 +325,9 @@ I. Cuando desaparezcan las circunstancias de riesgo que motivaron la protección
 
 *REFORMADO EN EL P.O. DEL EDO. DEL 04 DE DICIEMBRE DE 2024*
 
-II. Cuando a juicio de la persona titular de la Dirección existan datos o hechos que den cuenta
+II. Cuando a juicio de la persona titular de la Dirección existan datos o hechos que den cuenta
 
-de que la persona protegida incumple las obligaciones y restricciones específicas que hayan sido dictadas al otorgarse la medida de protección o las condiciones que señala el Artículo 24 de esta Ley;
+de que la persona protegida incumple las obligaciones y restricciones específicas que hayan sido dictadas al otorgarse la medida de protección o las condiciones que señala el Artículo 24 de esta Ley;
 
 III. La Persona Protegida se haya conducido con falta de veracidad;
 
@@ -434,7 +435,7 @@ Facultades de la persona titular de la Dirección
 
 *REFORMADO EN EL P. O. DEL EDO. EL 04 DE DICIEMBRE DE 2024*
 
-La persona titular de la Dirección del Centro, para el cumplimiento de la presente Ley contará con las siguientes facultades:
+La persona titular de la Dirección del Centro, para el cumplimiento de la presente Ley contará con las siguientes facultades:
 
 I. Suscribir y emitir los instrumentos jurídicos que faciliten el funcionamiento y operación del Programa, previa autorización del Fiscal General;
 
@@ -480,7 +481,7 @@ Unidad de ejecución de medidas
 
 *REFORMADO EN EL P.O. DEL EDO. EL 04 DE DICIEMBRE DE 2024*
 
-La ejecución de las Medidas de Protección estará a cargo de una Unidad que dependerá de la Persona Titular de la Dirección y se integrará con agentes de la Policía investigadora, entrenados y capacitados para tal fin.
+La ejecución de las Medidas de Protección estará a cargo de una Unidad que dependerá de la Persona Titular de la Dirección y se integrará con agentes de la Policía investigadora, entrenados y capacitados para tal fin.
 
 ###### ARTÍCULO 47.
 
@@ -524,7 +525,7 @@ Desacato de la medida de protección ordenada
 
 *REFORMADO EN EL P.O. DEL EDO. EL 22 DE MAYO DE 2025*
 
-Aquél o aquella a quien corresponda acatar la medida de protección acordada a favor de las víctimas, testigos y demás sujetos procesales, que no le diere cabal cumplimiento, en los términos y condiciones establecidas, será sancionado con prisión de tres meses a un año y multa de cien a quinientas Unidades de Media (sic) y Actualización.
+Aquél o aquella a quien corresponda acatar la medida de protección acordada a favor de las víctimas, testigos y demás sujetos procesales, que no le diere cabal cumplimiento, en los términos y condiciones establecidas, será sancionado con prisión de tres meses a un año y multa de cien a quinientas Unidades de Media (sic) y Actualización.
 
 ###### ARTÍCULO 51.
 
@@ -548,7 +549,7 @@ TERCERO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 Lo tendrá entendido el Ejecutivo del Estado, lo hará publicar, circular y obedecer.
 
-D A D O en el salón “Ponciano Arriaga Leija” del Honorable Congreso del Estado, el veintiocho de agosto de dos mil catorce.
+D A D O en el salón “Ponciano Arriaga Leija” del Honorable Congreso del Estado, el veintiocho de agosto de dos mil catorce.
 
 Diputado Presidente, Fernando Pérez Espinosa; Diputado Primer Secretario, José Eduardo Chávez Aguilar; Diputado Segundo Secretario, José Francisco Martínez Ibarra. (Rúbricas).
 
@@ -574,8 +575,8 @@ SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 P.O DEL EDO. DEL 04 DE DICIEMBRE DE 2024
 
-Único. El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
+Único. El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
 
 P.O DEL EDO. DEL 22 DE MAYO DE 2025
 
-ÚNICO. Este Decreto será vigente al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
+ÚNICO. Este Decreto será vigente al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.

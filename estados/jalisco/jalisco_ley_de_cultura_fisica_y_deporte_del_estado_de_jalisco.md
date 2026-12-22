@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-08-27'
 ---
 
 # Ley de Cultura Física y Deporte del Estado de Jalisco
@@ -986,13 +987,13 @@ VÍCTOR MANUEL GONZÁLEZ ROMERO
 
 (RÚBRICA)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25421/LX/15
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25421/LX/15**
 
 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 Segundo. Los gobiernos municipales y los organizadores deportivos disponen de un plazo de sesenta días para adecuar sus disposiciones reglamentarias para el cumplimiento del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28443/LXII/21
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28443/LXII/21**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

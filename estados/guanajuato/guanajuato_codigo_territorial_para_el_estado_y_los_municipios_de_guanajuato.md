@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-05-27'
 ---
 
 # Código Territorial para el Estado y los Municipios de Guanajuato
@@ -9102,7 +9103,7 @@ Tratándose de asentamientos humanos que no cumplan con las disposiciones del C�
 
 Los mecanismos de coordinación a que se refiere este artículo deberán concluirse dentro de los tres años siguientes a la entrada en vigor del presente Decreto.
 
-TRANSITORIO DEL DECRETO
+**TRANSITORIO DEL DECRETO**
 
 Inicio de vigencia del decreto
 
@@ -9194,7 +9195,7 @@ Plazo para reformar el Reglamento de la Ley de Planeación para el Estado de Gua
 
 Artículo Décimo Tercero. El Ejecutivo del Estado expedirá las reformas al Reglamento de la Ley de Planeación para el Estado de Guanajuato, en un plazo de nueve meses contado a partir de la entrada en vigencia del presente Decreto, a efecto de incorporar las disposiciones relativas al Subsistema Estatal de Información Geográfica, Medio Ambiente, Ordenamiento Territorial y Urbano.
 
-TRANSITORIO DEL DECRETO
+**TRANSITORIO DEL DECRETO**
 
 Inicio de vigencia del Decreto
 

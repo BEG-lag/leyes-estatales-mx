@@ -8,7 +8,7 @@ articles: 10
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20de%20Uso%20de%20Firma%20Electr%C3%B3nica%20Avanzada%20para%20Servidores%20P%C3%BAblicos%20del%20Estado%20de%20Jalisco.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2018-09-15'
 ---
@@ -97,7 +97,7 @@ Secretario General de Gobierno
 
 (Rúbrica)
 
-ARTÍCULOS TRANSITORIOS DEL ACU 034/2018
+**ARTÍCULOS TRANSITORIOS DEL ACU 034/2018**
 
 PRIMERO. El presente acuerdo entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

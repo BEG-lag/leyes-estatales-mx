@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-07-08'
 ---
 
 # Ley de Fomento y Desarrollo Económico para el Estado de Hidalgo
@@ -282,7 +283,7 @@ Se crea un Consejo Consultivo de Análisis e Incentivos a la Inversión para la 
 
 El Consejo Consultivo estará integrado por los Titulares de la Secretaría de Desarrollo Económico, la Secretaría de Hacienda, Secretaría de Infraestructura Pública y Desarrollo Urbano Sostenible y de la Unidad de Planeación y Prospectiva, quienes designarán a sus respectivos suplentes.
 
-Además, dicho órgano contará con un representante del Consejo Coordinador Empresarial de Hidalgo (CCE Hidalgo), y de la Confederación Patronal de la República Mexicana en Hidalgo (COPARMEX Hidalgo).
+Además, dicho órgano contará con un representante del Consejo Coordinador Empresarial de Hidalgo (CCE Hidalgo), y de la Confederación Patronal de la República Mexicana en Hidalgo (COPARMEX Hidalgo).
 
 En función de las características y necesidades de los proyectos, el Presidente del Consejo Consultivo podrá invitar a la diputada o diputado que presida la Primera Comisión Permanente de Desarrollo Económico del Congreso del Estado Libre y Soberano de Hidalgo, así como otras Dependencias y Entidades de la Administración Pública Estatal y de las Administraciones Públicas Municipales.
 

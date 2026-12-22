@@ -8,11 +8,23 @@ articles: 45
 source: https://www.congresocdmx.gob.mx/archivo-c51be79163848f79345c6f96a2fefd6e1dc39b71.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2024-04-29'
+pending_reforms:
+- published: '2025-03-31'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-04-01'
+  articles:
+  - '4'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 31-03-2025 que este texto no incluye.
 ---
 
 # Ley para el Reconocimiento y la Atención de las Personas Lgbttti+ de la Ciudad de México
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO I · DE LOS OBJETIVOS Y EJES RECTORES
 
 ###### Artículo 1.
 
@@ -274,7 +286,7 @@ VII. Código Penal para el Distrito Federal, y
 
 VIII. Demás leyes aplicables.
 
-C A P Í T U L O I I D E L O S P R I N C I P I O S
+#### CAPÍTULO II · DE LOS PRINCIPIOS
 
 ###### Artículo 10.
 
@@ -312,7 +324,7 @@ X. Sostenibilidad. Todos los planes, políticas, programas y medidas administrat
 
 XI. Transversalidad. Proceso por el cual se instrumentan las políticas, programas y acciones desarrolladas por las dependencias y entidades de la administración pública, que proveen bienes y servicios basados en un esquema de acción y coordinación de esfuerzos y recursos en tres dimensiones: vertical, horizontal y de fondo.
 
-C A P Í T U L O I I I D E L O S D E R E C H O S D E L A S P E R S O N A S L G B T T T I +
+#### CAPÍTULO III · DE LOS DERECHOS DE LAS PERSONAS LGBTTTI+
 
 *Capítulo modificado y publicado en la GOCDMX el 03 de mayo de 2024*
 
@@ -362,7 +374,7 @@ En la medida de sus atribuciones, es obligación del Gobierno de la Ciudad de M�
 
 *Artículo modificado y publicado en la GOCDMX el 03 de mayo de 2024*
 
-C A P Í T U L O I V D E L A C O R R E S P O N S A B I L I D A D D E L A S P E R S O N A S Y L A S O C I E D A D E N G E N E R A L E N M A T E R I A D E D E R E C H O S H U M A N O S D E L A S P E R S O N A S L G B T T T I +
+#### CAPÍTULO IV · DE LA CORRESPONSABILIDAD DE LAS PERSONAS Y LA SOCIEDAD EN GENERAL EN MATERIA DE DERECHOS HUMANOS DE LAS PERSONAS LGBTTTI+
 
 *Capítulo modificado y publicado en la GOCDMX el 03 de mayo de 2024*
 
@@ -378,9 +390,9 @@ Todas las estructuras, manifestaciones y formas de comunidad familiar de la pers
 
 Queda prohibido promover los contratos, tratamientos, terapias o servicios, tareas o actividades que pretendan corregir la orientación sexual, identidad o expresión de género, y todos los esfuerzos encaminados en esta materia que atentan contra el libre desarrollo de la personalidad e identidad sexual de las personas con base en lo estipulado en el Código Penal vigente en la Ciudad de México.
 
-T Í T U L O S E G U N D O D E L A S A T R I B U C I O N E S D E D I V E R S A S A U T O R I D A D E S D E L A C I U D A D D E M É X I C O
+### TÍTULO SEGUNDO · DE LAS ATRIBUCIONES DE DIVERSAS AUTORIDADES DE LA CIUDAD DE MÉXICO
 
-C A P Í T U L O Ú N I C O D E L A S A T R I B U C I O N E S D E D I V E R S A S A U T O R I D A D E S D E L A C I U D A D D E M É X I C O
+#### CAPÍTULO ÚNICO · DE LAS ATRIBUCIONES DE DIVERSAS AUTORIDADES DE LA CIUDAD DE MÉXICO
 
 ###### Artículo 17.
 
@@ -642,9 +654,9 @@ III. Observar y proponer que las políticas, programas y acciones de gobierno en
 
 IV. Las demás que le otorgue esta Ley, y demás ordenamientos aplicables.
 
-T Í T U L O T E R C E R O D E L A U N I D A D D E A T E N C I Ó N A L A D I V E R S I D A D S E X U A L
+### TÍTULO TERCERO · DE LA UNIDAD DE ATENCIÓN A LA DIVERSIDAD SEXUAL
 
-C A P Í T U L O I D E L A U N I D A D D E A T E N C I Ó N D E L A D I V E R S I D A D S E X U A L D E L A C I U D A D D E M É X I C O
+#### CAPÍTULO I · DE LA UNIDAD DE ATENCIÓN DE LA DIVERSIDAD SEXUAL DE LA CIUDAD DE MÉXICO
 
 ###### Artículo 30.
 
@@ -678,7 +690,7 @@ Las atribuciones de las áreas de la UNADIS estarán establecidas en el Reglamen
 
 *Párrafo adicionado y publicado en la GOCDMX el 03 e mayo de 2024*
 
-C A P Í T U L O I I D E L A C O M I S I Ó N D E C O O R D I N A C I Ó N I N T E R I N S T I T U C I O N A L
+#### CAPÍTULO II · DE LA COMISIÓN DE COORDINACIÓN INTERINSTITUCIONAL
 
 ###### Artículo 32.
 
@@ -858,7 +870,7 @@ Se Deroga.
 
 *Artículo derogado y publicado en la GOCDMX el 03 de mayo de 2024*
 
-C A P Í T U L O I V D E L O S E S P A C I O S D E P A R T I C I P A C I Ó N
+#### CAPÍTULO IV · DE LOS ESPACIOS DE PARTICIPACIÓN
 
 ###### Artículo 41.
 
@@ -910,7 +922,7 @@ V. Las demás que se establezcan en la presente ley y otras disposiciones legale
 
 *Artículo modificado y publicado en la GOCDMX el 03 de mayo de 2024*
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. Remítase el presente decreto a la Jefatura de Gobierno de la Ciudad de México para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -960,7 +972,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los treinta días de
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los seis días del mes de septiembre del año dos mil veintiuno.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- LA SECRETARIA DE CIENCIA Y TECNOLOGIA E INNOVACIÓN LA, ROSAURA RUIZ GUTIÉRREZ.- FIRMA.- SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA. LA SECRETARIA DE SALUD, OLIVA LÓPEZ ARELLANO.- FIRMA.- EL SECRETARIO DE SEGURIDAD CIUDADANA, OMAR HAMID GARCÍA HARFUCH.- FIRMA.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, HAYDEÉ SOLEDAD ARAGÓN MARTÍNEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA LA FRACCIÓN II DEL ARTÍCULO 25, EL SEGUNDO PÁRRAFO DEL ARTÍCULO 30, LOS TRANSITORIOS QUINTO, SÉPTIMO Y DÉCIMO PRIMERO, Y SE DEROGAN LOS PÁRRAFOS SEGUNDO Y TERCERO DEL ARTÍCULO 36, TODOS DE LA LEY PARA EL RECONOCIMIENTO Y LA ATENCIÓN DE LAS PERSONAS LGBTTTI DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL DÍA 11 DE NOVIEMBRE DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE MODIFICA LA FRACCIÓN II DEL ARTÍCULO 25, EL SEGUNDO PÁRRAFO DEL ARTÍCULO 30, LOS TRANSITORIOS QUINTO, SÉPTIMO Y DÉCIMO PRIMERO, Y SE DEROGAN LOS PÁRRAFOS SEGUNDO Y TERCERO DEL ARTÍCULO 36, TODOS DE LA LEY PARA EL RECONOCIMIENTO Y LA ATENCIÓN DE LAS PERSONAS LGBTTTI DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO, EL DÍA 11 DE NOVIEMBRE DE 2022.**
 
 PRIMERO.- Remítase a la persona titular de la Jefatura de Gobierno de la Ciudad de México para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -972,7 +984,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los tres días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, , a los diez días del mes de noviembre del año dos mil veintidós.-LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- EL ENCARGADO DE DESPACHO DE LA SECRETARÍA EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN IV Y SE ADICIONA UNA FRACCIÓN V, AMBOS DEL ARTÍCULO 17, DE LA LEY PARA EL RECONOCIMIENTO Y LA ATENCIÓN DE LAS PERSONAS LGBTTTI DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 26 DE DICIEMBRE DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN IV Y SE ADICIONA UNA FRACCIÓN V, AMBOS DEL ARTÍCULO 17, DE LA LEY PARA EL RECONOCIMIENTO Y LA ATENCIÓN DE LAS PERSONAS LGBTTTI DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 26 DE DICIEMBRE DE 2023.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -982,7 +994,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los cinco días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, base III, de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a), de la Constitución Política de la Ciudad de México; 2, párrafo segundo, 3, fracciones XVII y XVIII, 7, párrafo primero, 10, fracción II, 12 y 21, párrafo primero, de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintidós días del mes de diciembre del año dos mil veintitrés.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, DR. MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE GOBIERNO, RICARDO RUIZ SUÁREZ.- FIRMA.-EL SECRETARIO DE INCLUSIÓN Y BIENESTAR SOCIAL, RIGOBERTO SALGADO VÁZQUEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN XXXVIII Y SE ADICIONA UNA FRACCIÓN XXXVIII BIS AL ARTÍCULO 26; Y SE REFORMAN LAS FRACCIONES III Y VI DEL ARTÍCULO 34, AMBOS DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DE LA ADMINISTRACIÓN PÚBLICA DE LA CIUDAD DE MÉXICO. SE REFORMA LA DENOMINACIÓN DE LA LEY, SE REFORMAN LOS ARTÍCULOS 1 FRACCIONES I Y II; 2 PÁRRAFO PRIMERO Y SU FRACCIÓN I; 3 PÁRRAFO PRIMERO; 4 FRACCIONES I, II, III, IV,VII, VIII, IX, X, XI, XII, XIII, XIV, XV, XVI, XX, XXI, XXII, XXIII, XXIV, XXV, XXVI, XXVII, XXVIII, XXIX, XXX, XXXI, XXXIV, XXXVI, XXXVII, XXXVIII Y XXXIX, ADICIONÁNDOSE LAS FRACCIONES IV BIS Y IV TER, DEROGÁNDOSE LAS FRACCIONES XXXIII Y XXXV DEL MISMO; SE REFORMAN LOS ARTÍCULOS 5; 6 PÁRRAFO PRIMERO; 7, PÁRRAFO PRIMERO, FRACCIONES III Y IV; 8; 9 FRACCIÓN VII; 10, FRACCIONES I, II, IV, VI, VII Y VIII; LA DENOMINACIÓN DEL CAPÍTULO III, DEL TÍTULO PRIMERO; 11; 12, PÁRRAFO PRIMERO; 13, PÁRRAFO PRIMERO; 14, PÁRRAFO PRIMERO, FRACCIONES II Y III; 15; LA DENOMINACIÓN DEL CAPÍTULO IV, DEL TÍTULO PRIMERO; 16 PÁRRAFOS PRIMERO Y SEGUNDO; 17 PÁRRAFO PRIMERO, FRACCIONES I, II, III, IV Y V, ADICIONÁNDOSE LA FRACCIÓN VI AL MISMO; SE ADICIONAN LOS ARTÍCULOS 17 BIS Y 17 TER; SE REFORMAN LOS ARTÍCULOS 18 PÁRRAFO PRIMERO, FRACCIONES I Y II; 19, FRACCIONES I, II Y III; 20 FRACCIONES I Y II; 21, FRACCIONES II Y III; 22, FRACCIONES I Y III; 23 FRACCIONES III, V, VI Y VII; 24, FRACCIONES I, II, III, V Y VI; 25, FRACCION I; 26, FRACCIONES I, II, III Y IV; 27 FRACCIONES I Y II; 28, FRACCIONES I, II, III, IV, V, VI Y VII; 29, FRACCIONES I, II Y III; 30, PÁRRAFOS PRIMERO Y TERCERO; 31 PÁRRAFO PRIMERO, FRACCIONES I Y II, ADICIONANDOSE UN PÁRRAFO SEGUNDO AL MISMO; SE REFORMA LA DENOMINACIÓN DEL CAPÍTULO II DEL TÍTULO III; SE REFORMAN LOS ARTÍCULOS 32; 33, PÁRRAFO PRIMERO, IV, V, VI, VII, VIII, IX, X, XI Y XIII, DEROGÁNDOSE LAS FRACCIONES I, II, III Y XII DEL MISMO; SE REFORMA EL ARTÍCULO 34, PÁRRAFOS PRIMERO, SEGUNDO, TERCERO, CUARTO, QUINTO Y SEXTO, DEROGÁNDOSE LOS PÁRRAFOS SÉPTIMO, OCTAVO, NOVENO Y DÉCIMO DEL MISMO; SE REFORMA EL ARTÍCULO 35, PÁRRAFO PRIMERO, FRACCIONES I, II, IV, VI, VIII, IX Y X; SE DEROGAN LOS ARTÍCULOS 36, 37, 38, 39 Y 40; Y SE REFORMAN LOS ARTÍCULOS 41, FRACCIONES I Y III; 42, PÁRRAFO PRIMERO Y FRACCIÓN III; 43, PÁRRAFOS PRIMERO Y SEGUNDO, Y FRACCIÓN III; TODOS DE LA LEY PARA EL RECONOCIMIENTO Y LA ATENCIÓN DE LAS PERSONAS LGBTTTI DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 03 DE MAYO DE 2024.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN XXXVIII Y SE ADICIONA UNA FRACCIÓN XXXVIII BIS AL ARTÍCULO 26; Y SE REFORMAN LAS FRACCIONES III Y VI DEL ARTÍCULO 34, AMBOS DE LA LEY ORGÁNICA DEL PODER EJECUTIVO DE LA ADMINISTRACIÓN PÚBLICA DE LA CIUDAD DE MÉXICO. SE REFORMA LA DENOMINACIÓN DE LA LEY, SE REFORMAN LOS ARTÍCULOS 1 FRACCIONES I Y II; 2 PÁRRAFO PRIMERO Y SU FRACCIÓN I; 3 PÁRRAFO PRIMERO; 4 FRACCIONES I, II, III, IV,VII, VIII, IX, X, XI, XII, XIII, XIV, XV, XVI, XX, XXI, XXII, XXIII, XXIV, XXV, XXVI, XXVII, XXVIII, XXIX, XXX, XXXI, XXXIV, XXXVI, XXXVII, XXXVIII Y XXXIX, ADICIONÁNDOSE LAS FRACCIONES IV BIS Y IV TER, DEROGÁNDOSE LAS FRACCIONES XXXIII Y XXXV DEL MISMO; SE REFORMAN LOS ARTÍCULOS 5; 6 PÁRRAFO PRIMERO; 7, PÁRRAFO PRIMERO, FRACCIONES III Y IV; 8; 9 FRACCIÓN VII; 10, FRACCIONES I, II, IV, VI, VII Y VIII; LA DENOMINACIÓN DEL CAPÍTULO III, DEL TÍTULO PRIMERO; 11; 12, PÁRRAFO PRIMERO; 13, PÁRRAFO PRIMERO; 14, PÁRRAFO PRIMERO, FRACCIONES II Y III; 15; LA DENOMINACIÓN DEL CAPÍTULO IV, DEL TÍTULO PRIMERO; 16 PÁRRAFOS PRIMERO Y SEGUNDO; 17 PÁRRAFO PRIMERO, FRACCIONES I, II, III, IV Y V, ADICIONÁNDOSE LA FRACCIÓN VI AL MISMO; SE ADICIONAN LOS ARTÍCULOS 17 BIS Y 17 TER; SE REFORMAN LOS ARTÍCULOS 18 PÁRRAFO PRIMERO, FRACCIONES I Y II; 19, FRACCIONES I, II Y III; 20 FRACCIONES I Y II; 21, FRACCIONES II Y III; 22, FRACCIONES I Y III; 23 FRACCIONES III, V, VI Y VII; 24, FRACCIONES I, II, III, V Y VI; 25, FRACCION I; 26, FRACCIONES I, II, III Y IV; 27 FRACCIONES I Y II; 28, FRACCIONES I, II, III, IV, V, VI Y VII; 29, FRACCIONES I, II Y III; 30, PÁRRAFOS PRIMERO Y TERCERO; 31 PÁRRAFO PRIMERO, FRACCIONES I Y II, ADICIONANDOSE UN PÁRRAFO SEGUNDO AL MISMO; SE REFORMA LA DENOMINACIÓN DEL CAPÍTULO II DEL TÍTULO III; SE REFORMAN LOS ARTÍCULOS 32; 33, PÁRRAFO PRIMERO, IV, V, VI, VII, VIII, IX, X, XI Y XIII, DEROGÁNDOSE LAS FRACCIONES I, II, III Y XII DEL MISMO; SE REFORMA EL ARTÍCULO 34, PÁRRAFOS PRIMERO, SEGUNDO, TERCERO, CUARTO, QUINTO Y SEXTO, DEROGÁNDOSE LOS PÁRRAFOS SÉPTIMO, OCTAVO, NOVENO Y DÉCIMO DEL MISMO; SE REFORMA EL ARTÍCULO 35, PÁRRAFO PRIMERO, FRACCIONES I, II, IV, VI, VIII, IX Y X; SE DEROGAN LOS ARTÍCULOS 36, 37, 38, 39 Y 40; Y SE REFORMAN LOS ARTÍCULOS 41, FRACCIONES I Y III; 42, PÁRRAFO PRIMERO Y FRACCIÓN III; 43, PÁRRAFOS PRIMERO Y SEGUNDO, Y FRACCIÓN III; TODOS DE LA LEY PARA EL RECONOCIMIENTO Y LA ATENCIÓN DE LAS PERSONAS LGBTTTI DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 03 DE MAYO DE 2024.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno, para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

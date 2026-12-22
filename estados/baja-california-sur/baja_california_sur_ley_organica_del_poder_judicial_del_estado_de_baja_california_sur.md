@@ -3,7 +3,7 @@ title: LEY Orgánica del Poder Judicial del Estado de Baja California Sur
 slug: baja_california_sur_ley_organica_del_poder_judicial_del_estado_de_baja_california_sur
 kind: ley
 jurisdiction: Baja California Sur
-last_reform: '2026-01-01'
+last_reform: '2025-11-21'
 articles: 318
 source: https://www.cbcs.gob.mx/LEYES-BCS/LOrgPoderJudicialBCS-.doc
 publisher: H. Congreso del Estado de Baja California Sur
@@ -5052,7 +5052,7 @@ DÉCIMO.- Se derogan todas las disposiciones legales que se opongan al presente 
 
 DADO EN EL SALÓN DE SESIONES DEL PODER LEGISLATIVO, EN LA PAZ, BAJA CALIFORNIA SUR, A LOS QUINCE DÍAS DEL MES DE DICIEMBRE DEL AÑO 2016. PRESIDENTE.- DIP. ALFREDO ZAMORA GARCÍA.- Rúbrica. SECRETARIA.- DIP. NORMA ALICIA PEÑA RODRÍGUEZ.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 2426
 

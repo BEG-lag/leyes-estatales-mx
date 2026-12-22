@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-09-17'
+audit_note: 'La Ley Nacional para Eliminar Trámites Burocráticos (DOF 16-07-2025), en su transitorio Décimo Tercero, abroga las leyes locales derivadas de la Ley General de Mejora Regulatoria dentro de los 180 días naturales siguientes a su entrada en vigor; el plazo venció alrededor del 13-01-2026. Esta ley se publicó el 17-04-2017, antes que la general (18-05-2018), y no la menciona: falta confirmar si se considera derivada de ella y si rige.'
 ---
 
 # Ley de Mejora Regulatoria para el Estado de Hidalgo
@@ -741,8 +743,6 @@ Una vez finalizada la consulta pública, la Comisión publicará las acciones de
 Los titulares de los sujetos obligados podrán, mediante acuerdos generales o actos del Ayuntamiento, publicados en el Periódico Oficial del Estado, establecer plazos de respuesta menores dentro de los máximos previstos en Leyes o reglamentos y no exigir la presentación de datos y documentos previstos en las disposiciones mencionadas, cuando puedan obtener por otra vía la información correspondiente.
 
 En los procedimientos administrativos, los sujetos obligados recibirán las promociones o solicitudes que, en términos de esta Ley, los particulares presenten por escrito, sin perjuicio de que dichos documentos puedan presentarse a través de medios de comunicación electrónica en las etapas que los propios sujetos obligados así lo determinen mediante reglas de carácter general publicadas en el Periódico Oficial del Estado. En estos últimos casos se emplearán, en sustitución de la firma autógrafa, medios de identificación electrónica. El uso de dichos medios de comunicación electrónica será optativo para cualquier interesado
-
-.
 
 Los documentos presentados por medios de comunicación electrónica producirán los mismos efectos que las Leyes otorgan a los documentos firmados autógrafamente y, en consecuencia, tendrán el mismo valor probatorio que las disposiciones aplicables les otorgan a éstos.
 

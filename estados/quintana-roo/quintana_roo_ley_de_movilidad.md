@@ -16,6 +16,9 @@ congress_source: https://documentos.congresoqroo.gob.mx/leyes/L189-XVIII-2026120
 updated_articles:
 - Artículo 113
 audit_note: El congreso no publica en ese documento los transitorios de la última reforma.
+numbering_gaps:
+  missing: 1
+  duplicated: 0
 ---
 
 # Ley de Movilidad del Estado de Quintana Roo

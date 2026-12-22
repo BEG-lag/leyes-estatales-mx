@@ -3,16 +3,14 @@ title: Ley de Fomento a la Cultura para el Estado de Tamaulipas
 slug: tamaulipas_ley_de_fomento_a_la_cultura_para_el_estado_de_tamaulipas
 kind: ley
 jurisdiction: Tamaulipas
-last_reform: '2026-12-18'
-articles: 60
+last_reform: '2026-12-04'
+articles: 61
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20de%20Fomento%20a%20la%20Cultura%2004-12-2026.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2026-12-04'
 ---
 
 # Ley de Fomento a la Cultura para el Estado de Tamaulipas
@@ -531,7 +529,7 @@ El Instituto promoverá y concertará con la iniciativa privada, un esquema fina
 
 #### CAPÍTULO XI · DE LAS ARTESANÍAS
 
-ARTÍULO 47.
+###### ARTÍCULO 47.
 
 Las autoridades en materia de cultura fomentarán, protegerán y promoverán el desarrollo del potencial económico y sociocultural de las artesanías e industrias populares típicas del Estado, con el fin de preservar su autenticidad. Al efecto deberán diseñar y ejecutar un programa de atención integral al artesano, que comprenda la enseñanza, investigación, facilidades crediticias, promoción y difusión de las obras, mejoramiento de la calidad, apoyo tecnológico y seguridad social, de acuerdo con la ley especial de la materia.
 
@@ -659,7 +657,7 @@ Dado en la residencia del Poder Ejecutivo, en Victoria, Capital del Estado de Ta
 
 ATENTAMENTE.- SUFRAGIO EFECTIVO. NO REELECCIÓN.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- EGIDIO TORRE CANTÚ.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.- MORELOS CANSECO GÓMEZ.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. LXII-216, DEL 19 DE MARZO DE 2014 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 41, DEL 3 DE ABRIL DE 2014.
 

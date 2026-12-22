@@ -8,8 +8,9 @@ articles: 61
 source: https://legislacion.congresocam.gob.mx/~documents/leyes/ley-de-apicultura-del-estado-de-campeche/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2013-11-15'
 ---
 
 # Ley de Apicultura del Estado de Campeche

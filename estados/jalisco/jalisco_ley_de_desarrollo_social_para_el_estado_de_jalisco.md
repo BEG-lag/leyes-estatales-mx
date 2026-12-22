@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-09-19'
 ---
 
 # Ley de Desarrollo Social para el Estado de Jalisco
@@ -942,13 +943,13 @@ El Secretario General de Gobierno
 
 LIC. HÉCTOR PÉREZ PLAZOLA
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25872/LXI/16
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25872/LXI/16**
 
 PRIMERO. El presente decreto entrará vigor al siguiente día de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. Dentro de los 180 días siguientes a la entrada en vigor del presente decreto, el Ejecutivo Local, a través de la Secretaría de Desarrollo e Integración Social deberá presentar y publicar un diagnóstico sobre todos los programas en beneficio de la mujer en el medio rural, así como la propuesta de diseño del programa a que hace referencia el presente decreto.
 
-ARTÍCULOS TRANSITORIO DEL DECRETO 27261/LXII/19
+**ARTÍCULOS TRANSITORIO DEL DECRETO 27261/LXII/19**
 
 PRIMERO. La presente reforma entrará en vigor una vez entre en vigor la reforma al artículo 11 de la Constitución Política del Estado de Jalisco, en materia de participación ciudadana aprobada el día 25 de marzo de 2019 mediante minuta de decreto 27254, previa publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -968,7 +969,7 @@ Una vez entrando en vigor el mecanismo de revocación de mandato, su regulación
 
 SÉPTIMO. El Consejo deberá expedir su reglamento interno dentro de los 90 días hábiles siguientes a su instalación.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27843/LXII/20
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27843/LXII/20**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
@@ -976,7 +977,7 @@ SEGUNDO. Para la instalación del primer Consejo de Participación Ciudadana y P
 
 Una vez hecho lo anterior, la Secretaría de Planeación y Participación Ciudadana y el Congreso del Estado procederán, respectivamente, en los términos de las fracciones III y IV, numeral 1, del artículo 13 de la Ley del Sistema de Participación Ciudadana y Popular para la Gobernanza del Estado de Jalisco.
 
-ARTÍCULO TRANSITORIO DEL DECRETO 30231/LXIV/26
+**ARTÍCULO TRANSITORIO DEL DECRETO 30231/LXIV/26**
 
 ÚNICO. El presente Decreto entrará en vigor a los ciento ochenta días siguientes a su publicación en el Periódico Oficial “El Estado de Jalisco”.
 

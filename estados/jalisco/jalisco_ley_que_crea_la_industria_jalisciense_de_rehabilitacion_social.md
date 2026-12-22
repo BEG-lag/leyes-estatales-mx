@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-07-06'
 ---
 
 # Ley que crea la Industria Jalisciense de Rehabilitación Social
@@ -398,7 +399,7 @@ ARTICULO PRIMERO.- Esta Ley entrará en vigor tres días después de su publicac
 
 ARTICULO SEGUNDO.- Los talleres e industrias de los centros penitenciarios del Estado, continuarán con los mismos sistemas de administración y organización que hasta la fecha han utilizado, hasta en tanto la Industria Jalisciense de Rehabilitación Social inicie sus operaciones en los términos de esta ley.
 
-TRANSITORIO DEL DECRETO 28404/LXII/21
+**TRANSITORIO DEL DECRETO 28404/LXII/21**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-04-05'
 ---
 
 # Ley de Fomento a la Lectura y el Libro del Estado de Baja California
@@ -402,7 +403,7 @@ ARTÍCULO 20.- Fue reformado por Decreto No. 400, publicado en el Periódico Ofi
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 189, POR EL QUE SE REFORMA EL ARTÍCULO 8, PUBLICADO EN EL PERIÓDICO OFICIAL No. 10, SECCIÓN II, TOMO CXXV, DE FECHA 02 DE MARZO DE 2018, EXPEDIDO POR LA H. XXII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 

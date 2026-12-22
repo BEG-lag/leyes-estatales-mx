@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-16'
 ---
 
 # Ley de los Derechos de Niñas, Niños y Adolescentes
@@ -2124,7 +2125,7 @@ El Secretario General de Gobierno
 
 C. Gerardo O. Vargas Landeros.
 
-TRANSITORIOS DE LAS REFORMAS
+**TRANSITORIOS DE LAS REFORMAS**
 
 (Del Decreto No. 380, publicado en el P.O. No. 019 Primera Sección de fecha 09 de febrero de 2018).
 

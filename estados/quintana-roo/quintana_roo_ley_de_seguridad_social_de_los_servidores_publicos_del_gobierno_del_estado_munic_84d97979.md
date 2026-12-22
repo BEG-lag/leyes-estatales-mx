@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-06-07'
 ---
 
 # Ley de Seguridad Social de los Servidores Públicos del Gobierno del Estado, Municipios y Organismos Públicos Descentralizados del Estado de Quintana Roo
@@ -1302,7 +1303,7 @@ Diputado Presidente: Diputado Secretario:
 
 J. Jesús Pérez Blas Dr. Francisco Arana Tun.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 078 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO DE QUINTANA ROO EL 07 DE JUNIO DE 2023.
 

@@ -8,8 +8,21 @@ articles: 38
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/3e7e84_LEY%20DE%20LA%20FISCAL%C3%8DA%20GENERAL%20DEL%20EDO%20(%C3%BAltima%20reforma%2020-enero-2026).docx
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2026-01-20'
+pending_reforms:
+- published: '2026-12-04'
+  gazette: Diario Oficial del Estado de Yucatán
+  decree: 259/2026
+  in_force: '2026-12-05'
+  articles:
+  - '8'
+  - '26'
+  - '27'
+  - '28'
+  - '29'
+  - '30'
 ---
 
 # Ley de la Fiscalía General del Estado de Yucatán
@@ -1068,7 +1081,7 @@ Publicado en el Diario Oficial del Gobierno del Estado de Yucatán
 
 el 06 de septiembre de 2021
 
-D E C R E T O
+DECRETO
 
 Por el que se modifica la Ley de la Fiscalía General del Estado de Yucatán; el Código Penal del Estado de Yucatán y la Ley de Adquisiciones, Arrendamientos y Prestación de Servicios relacionado con bienes muebles, en materia de la creación del Registro de Deudores Alimentarios Morosos del Estado de Yucatán.
 
@@ -1376,7 +1389,7 @@ Artículo décimo. Se reforma la fracción XX del artículo 25 de la Ley Orgáni
 
 Artículo décimo primero. Se reforma el párrafo segundo del artículo 22 de la Ley de Bienestar Energético para el Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Entrada en vigor
 

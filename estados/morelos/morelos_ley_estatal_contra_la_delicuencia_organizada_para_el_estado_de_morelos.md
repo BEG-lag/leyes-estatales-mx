@@ -3,9 +3,10 @@ title: Ley Estatal Contra la Delicuencia Organizada para el Estado de Morelos
 slug: morelos_ley_estatal_contra_la_delicuencia_organizada_para_el_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-30'
+last_reform: '2017-03-01'
 articles: 35
 source: https://marcojuridico.morelos.gob.mx/documentos/2775/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
 audit: publicado
@@ -91,7 +92,7 @@ En todos los casos a que se refiere este artículo, deben decomisarse los objeto
 
 *REFORMA VIGENTE.- Reformadas las fracciones I y II párrafo primero, por artículo único del Decreto No. 1489 publicado en el Periódico Oficial “Tierra y Libertad” No. 5478 de fecha 2017/03/01. Vigencia 2017/03/02. Antes decía: I. A quien tenga funciones de administración, dirección o supervisión de la célula delictiva, de ocho a diez años de prisión y multa de mil a veinticinco mil días de salario mínimo vigente en el Estado de Morelos; y*
 
-II.- A quien no tenga las funciones anteriores, de seis a ocho años de prisión y multa de mil a doce mil días de salario mínimo vigente en el Estado de Morelos.
+*II.- A quien no tenga las funciones anteriores, de seis a ocho años de prisión y multa de mil a doce mil días de salario mínimo vigente en el Estado de Morelos.*
 
 ###### ARTÍCULO 4.
 
@@ -179,7 +180,7 @@ La información que se obtenga en los términos de este artículo, es de uso exc
 
 *REFORMA VIGENTE.- Reformados los párrafos tercero y cuarto por artículo Único del Decreto No. 1751, publicado en el Periódico Oficial “Tierra y Libertad” No. 5236 de fecha 2014/11/12. Vigencia 2014/11/13. Antes decían: Incurre en responsabilidad la autoridad o particular que omita acatar el mandato anterior, en términos de lo dispuesto por el artículo 90 de Código de Procedimientos Penales para el Estado de Morelos y 12 de la Ley Orgánica de la Procuraduría General de Justicia del Estado de Morelos.*
 
-Los requerimientos del Ministerio Público o de la Autoridad Judicial que se traten de información o documentos certificados relativos al sistema bancario, financiero o fiscal, se harán en el primer caso por conducto del Procurador General de Justicia en la entidad, y en el segundo caso por el Juez competente, mediante oficio dirigido a las autoridades federales correspondientes.
+*Los requerimientos del Ministerio Público o de la Autoridad Judicial que se traten de información o documentos certificados relativos al sistema bancario, financiero o fiscal, se harán en el primer caso por conducto del Procurador General de Justicia en la entidad, y en el segundo caso por el Juez competente, mediante oficio dirigido a las autoridades federales correspondientes.*
 
 ###### ARTÍCULO 14.
 

@@ -8,7 +8,7 @@ articles: 124
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20de%20la%20ley%20del%20Agua%20para%20el%20%20Estado%20de%20Jalisco%20y%20sus%20Municipios.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2012-10-11'
 ---
@@ -1583,7 +1583,7 @@ Secretaria de Medio Ambiente para
 
 el Desarrollo Sustentable
 
-ARTÍCULOS TRANSITORIOS DEL ACUERDO DIGELAG ACU 053/2012
+**ARTÍCULOS TRANSITORIOS DEL ACUERDO DIGELAG ACU 053/2012**
 
 PRIMERO. El presente Acuerdo entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 

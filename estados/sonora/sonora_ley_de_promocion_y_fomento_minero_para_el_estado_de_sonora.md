@@ -3,13 +3,15 @@ title: Ley de Promoción y Fomento Minero para el Estado de Sonora
 slug: sonora_ley_de_promocion_y_fomento_minero_para_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2020-11-18'
+last_reform: '2020-10-08'
 articles: 31
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/958GJUJ6_GCKZVeL4ZhyRIX7k9AK6Bv.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2020-11-18'
 ---
 
 # Ley de Promoción y Fomento Minero para el Estado de Sonora
@@ -374,7 +376,7 @@ ARTÍCULO SEGUNDO.- El Titular del Poder Ejecutivo deberá integrar el Consejo d
 
 ARTÍCULO TERCERO.- El Titular del Poder Ejecutivo deberá emitir el Reglamento de la presente Ley, dentro de los sesenta días siguientes a la entrada en vigor de la misma.
 
-TRANSITORIO DEL DECRETO 140
+**TRANSITORIO DEL DECRETO 140**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -384,7 +386,7 @@ LEY 83; B. O. No. 42, sección II, de fecha 22 de noviembre de 2007.
 
 Decreto No. 140; B. O. 29, sección V; de fecha 08 de octubre de 2020, que reforma el artículo 18.
 
-I N D I C E
+INDICE
 
 TITULO PRIMERO……………………………………………………………………………………………5
 

@@ -9,10 +9,14 @@ source: https://www.congresocdmx.gob.mx/archivo-b4307335f68cc547df231097e521fe4e
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-22'
+congress_last_reform: '2023-06-12'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra la misma última reforma.
 ---
 
 # Ley para la Integración al Desarrollo de las Personas con Discapacidad de la Ciudad de México
+
+#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 ###### Artículo 1.
 
@@ -166,7 +170,7 @@ III. Conformar el Consejo de Discapacidad en cada demarcación territorial, el c
 
 Todas las Autoridades de la Administración Pública y los Organismos Autónomos de la Ciudad de México, en el ámbito de sus respectivas competencias, están obligadas a programar y ejecutar acciones específicas a favor de las personas con discapacidad, en atención al Programa para la Integración al Desarrollo de las Personas con Discapacidad de la Ciudad de México e informando al Instituto sobre el avance del cumplimiento del programa, previendo en todo momento el costo de tales acciones, el cual deberá ser previsto e integrado en sus respectivos presupuestos de egresos de cada año.
 
-C A P Í T U L O S E G U N D O D E L O S D E R E C H O S D E L A S P E R S O N A S C O N D I S C A P A C I D A D
+#### CAPÍTULO SEGUNDO · DE LOS DERECHOS DE LAS PERSONAS CON DISCAPACIDAD
 
 ###### Artículo 9°.
 
@@ -230,7 +234,7 @@ La Consejería Jurídica y de Servicios Legales de la Ciudad de México, en coor
 
 La Comisión de Derechos Humanos de la Ciudad de México, deberá elaborar y ejecutar un programa especializado en el seguimiento y protección de los derechos y libertades fundamentales de las personas con discapacidad.
 
-C A P Í T U L O T E R C E R O D E L D E R E C H O A L A S A L U D
+#### CAPÍTULO TERCERO · DEL DERECHO A LA SALUD
 
 ###### Artículo 16.
 
@@ -312,7 +316,7 @@ XII. Las demás que estén consignadas en la presente Ley y demás normatividad 
 
 Corresponde a todas las dependencias que conforman el Sector Salud del Distrito Federal, garantizar el pleno ejercicio del derecho fundamental a la salud y la rehabilitación de las personas con discapacidad.
 
-C A P Í T U L O C U A R T O D E L D E R E C H O A L A E D U C A C I Ó N
+#### CAPÍTULO CUARTO · DEL DERECHO A LA EDUCACIÓN
 
 ###### Artículo 20.
 
@@ -360,7 +364,7 @@ Las personas que participen en la elaboración de los programas de educación in
 
 El sistema educativo en el ámbito local, procurará incluir docentes con discapacidad
 
-C A P Í T U L O Q U I N T O D E L D E R E C H O A L T R A B A J O Y A L A C A P A C I T A C I Ó N
+#### CAPÍTULO QUINTO · DEL DERECHO AL TRABAJO Y A LA CAPACITACIÓN
 
 ###### Artículo 21.
 
@@ -422,7 +426,7 @@ IV.- Ofrecer programas de sensibilización a las personas trabajadoras, respecto
 
 Por ningún motivo se podrá pagar menos sueldo a un trabajador con discapacidad que el destinado a una persona sin discapacidad, por la realización del mismo trabajo.
 
-C A P Í T U L O S E X T O D E L A A C C E S I B I L I D A D
+#### CAPÍTULO SEXTO · DE LA ACCESIBILIDAD
 
 ###### Artículo 26.
 
@@ -472,7 +476,7 @@ Las personas con discapacidad visual usuarias de perro guía, tendrán derecho a
 
 Los inmuebles deberán contar con las adecuaciones físicas de señalización, acceso y permanencia, que permitan el libre desplazamiento y el uso por parte de las personas con discapacidad visual, las usuarias de perro guía, o cualquier otro instrumento de auxilio para su discapacidad.
 
-C A P Í T U L O S É P T I M O D E L D E R E C H O A L A M O V I L I D A D
+#### CAPÍTULO SÉPTIMO · DEL DERECHO A LA MOVILIDAD
 
 ###### Artículo 33.
 
@@ -534,9 +538,7 @@ II.- Hacer accesibles las unidades de transporte fabricadas con anterioridad a l
 
 III.- Diseñar y ejecutar programas de sensibilización dirigidos a todos los operadores de sus unidades, respecto de los derechos y libertades fundamentales de las personas con discapacidad, así como el respeto debido a los mismos, auxiliados en todo momento por el Instituto.
 
-C A P Í T U L O O C T A V O
-
-D E L A P A R T I C I P A C I Ó N E N L A V I D A C U L T U R A L , A C T I V I D A D E S R E C R E A T I V A S Y E L D E P O R T E
+#### CAPÍTULO OCTAVO · DE LA PARTICIPACIÓN EN LA VIDA CULTURAL, ACTIVIDADES RECREATIVAS Y EL DEPORTE
 
 ###### Artículo 36.
 
@@ -584,7 +586,7 @@ I. Elaborar, junto con el Instituto y el DIF CDMX, el Programa de Deporte Adapta
 
 II. Formular y aplicar programas y acciones que fomenten el otorgamiento de apoyos para la práctica de actividades físicas y deportivas, a la población con discapacidad, equiparables a sus habilidades, en sus niveles de desarrollo popular, nuevos valores, prospectos, alto rendimiento, de primera fuerza y juveniles, máster y paralímpico.
 
-C A P Í T U L O N O V E N O D E L T U R I S M O I N C L U S I V O
+#### CAPÍTULO NOVENO · DEL TURISMO INCLUSIVO
 
 ###### Artículo 37 Ter.
 
@@ -612,7 +614,7 @@ El Instituto y el DIF-CDMX promoverán los derechos humanos de las personas con 
 
 Las y los prestadores de servicios turísticos en la Ciudad de México deberán contar con información suficiente sobre la oferta de destinos inclusivos y accesibles para las personas con discapacidad.
 
-C A P Í T U L O D É C I M O D E L A P A R T I C I P A C I Ó N E N L A V I D A P O L Í T I C A Y P Ú B L I C A
+#### CAPÍTULO DÉCIMO · DE LA PARTICIPACIÓN EN LA VIDA POLÍTICA Y PÚBLICA
 
 ###### Artículo 38.
 
@@ -628,7 +630,7 @@ Los Partidos Políticos con registro en la Ciudad de México deberán garantizar
 
 El Tribunal Electoral del ámbito local, garantizará el acceso efectivo a la justicia electoral para las personas con discapacidad, así como el respeto a sus derechos político-electorales, implementando para ello los ajustes razonables y de procedimiento que sean necesarios, así como las adecuaciones necesarias en la infraestructura para garantizar la accesibilidad en todas sus dimensiones
 
-C A P Í T U L O D É C I M O P R I M E R O D E L A C C E S O A L A J U S T I C I A Y E L D E R E C H O A L A C A P A C I D A D J U R Í D I C A
+#### CAPÍTULO DÉCIMO PRIMERO · DEL ACCESO A LA JUSTICIA Y EL DERECHO A LA CAPACIDAD JURÍDICA
 
 ###### Artículo 40 Bis.
 
@@ -640,7 +642,9 @@ El Instituto en coordinación con el DIF-CDMX, facilitará el ejercicio pleno de
 
 ###### Artículo 40 Quater.
 
-Las personas con discapacidad tendrán derecho a recibir un trato digno y apropiado en los procedimientos administrativos y judiciales en que sean parte, así como asesoría y representación jurídica gratuita en dichos procedimientos, bajo los términos que establezcan las leyes respectivas. C A P I T U L O D É C I M O S E G U N D O D E L A P O Y O E C O N Ó M I C O A P E R S O N A S C O N D I S C A P A C I D A D
+Las personas con discapacidad tendrán derecho a recibir un trato digno y apropiado en los procedimientos administrativos y judiciales en que sean parte, así como asesoría y representación jurídica gratuita en dichos procedimientos, bajo los términos que establezcan las leyes respectivas.
+
+#### CAPITULO DÉCIMO SEGUNDO · DEL APOYO ECONÓMICO A PERSONAS CON DISCAPACIDAD
 
 ###### Artículo 41.
 
@@ -682,9 +686,7 @@ Los servidores públicos responsables de la ejecución de esta Ley, que no cumpl
 
 Los servidores públicos no podrán en ningún caso condicionar o negar el otorgamiento del derecho, ni podrán emplearlo para hacer cualquier tipo de proselitismo.
 
-C A P I T U L O D É C I M O T E R C E R O
-
-D E L I N S T I T U T O D E L A S P E R S O N A S C O N D I S C A P A C I D A D D E L A C I U D A D D E M É X I C O
+#### CAPITULO DÉCIMO TERCERO · DEL INSTITUTO DE LAS PERSONAS CON DISCAPACIDAD DE LA CIUDAD DE MÉXICO
 
 ###### Artículo 47.
 
@@ -864,9 +866,7 @@ El Consejo será un órgano de consulta y asesoría para diseñar políticas pú
 
 Las normas relativas a la integración, organización y funcionamiento del Consejo Consultivo, estarán previstas en el Estatuto Orgánico del Instituto.
 
-C A P Í T U L O D É C I M O C U A R T O
-
-D E L R E G I S T R O D E L A S P E R S O N A S C O N D I S C A P A C I D A D D E L A C I U D A D D E M É X I C O
+#### CAPÍTULO DÉCIMO CUARTO · DEL REGISTRO DE LAS PERSONAS CON DISCAPACIDAD DE LA CIUDAD DE MÉXICO
 
 ###### Artículo 57 Bis.
 
@@ -882,7 +882,7 @@ Para la integración del Registro se atenderá lo dispuesto en la Ley de Transpa
 
 Todas las personas que integren el Registro, contarán con una fotocredencial única, la cual contendrá la información de identificación como persona con discapacidad, que les servirá para poder realizar todos los trámites y servicios que ofrece el Gobierno de la Ciudad de México.
 
-C A P Í T U L O D É C I M O Q U I N T O D E L A V I G I L A N C I A
+#### CAPÍTULO DÉCIMO QUINTO · DE LA VIGILANCIA
 
 ###### Artículo 58.
 
@@ -908,7 +908,7 @@ Sin perjuicio de lo establecido en las leyes administrativas, en caso de reincid
 
 Todo individuo que sea testigo o conozca de la comisión de acciones contrarias a esta Ley tiene el deber de denunciarlo a las autoridades competentes, quienes tendrán la obligación de investigar inmediatamente las denuncias y en su caso proceder a sancionar a los infractores.
 
-C A P Í T U L O D É C I M O S E X T O D E L A S I N F R A C C I O N E S , S A N C I O N E S Y R E C U R S O D E I N C O N F O R M I D A D
+#### CAPÍTULO DÉCIMO SEXTO · DE LAS INFRACCIONES, SANCIONES Y RECURSO DE INCONFORMIDAD
 
 ###### Artículo 61.
 
@@ -958,7 +958,7 @@ ARTÍCULO OCTAVO.- El Jefe de Gobierno del Distrito Federal publicará el Reglam
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los nueve días del mes de septiembre del año dos mil diez.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MARCELO LUIS EBRARD CASAUBON.- FIRMA.- EL SECRETARIO DE GOBIERNO, JOSÉ ÁNGEL ÁVILA PÉREZ.- FIRMA.- SECRETARIA DEL MEDIO AMBIENTE, MARTHA TERESA DELGADO PERALTA.- FIRMA.- SECRETARIO DE SALUD, DR. ARMANDO AHUED ORTEGA.- FIRMA.- EL SECRETARIO DE FINANZAS, ARMANDO LÓPEZ CÁRDENAS.- FIRMA.- SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, FELIPE LEAL FERNÁNDEZ.- FIRMA.- SECRETARIA DE DESARROLLO ECONÓMICO, LAURA VELÁSQUEZ ALZÚA.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, MANUEL MONDRAGÓN Y KALB.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, MARTÍ BATRES GUADARRAMA.- FIRMA.- EL SECRETARIO DE EDUCACIÓN, MARIO DELGADO CARRILLO.- FIRMA.- EL SECRETARIO DE TRANSPORTES Y VIALIDAD, RAÚL ARMANDO QUINTERO MARTÍNEZ.- FIRMA.- EL SECRETARIO DE TURISMO, ALEJANDRO ROJAS DÍAZ DURÁN.- FIRMA.- SECRETARIA DE CULTURA, ELENA CEPEDA DE LEÓN.- FIRMA.- SECRETARIA DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES, MARÍA ROSA MÁRQUEZ CABRERA.- FIRMA.-EL SECRETARIO DE PROTECCIÓN CIVIL, ELÍAS MIGUEL MORENO BRIZUELA.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS, FERNANDO JOSÉ ABOITIZ SARO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE EXPIDE LA LEY DE ATENCIÓN PRIORITARIA PARA LAS PERSONAS CON DISCAPACIDAD Y EN SITUACIÓN DE VULNERABILIDAD EN EL DISTRITO FEDERAL Y SE
+**TRANSITORIOS DEL DECRETO POR EL QUE SE EXPIDE LA LEY DE ATENCIÓN PRIORITARIA PARA LAS PERSONAS CON DISCAPACIDAD Y EN SITUACIÓN DE VULNERABILIDAD EN EL DISTRITO FEDERAL Y SE**
 
 *ADICIONAN DIVERSAS DISPOSICIONES A LA LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DEL DISTRITO FEDERAL Y A LA LEY DE LOS DERECHOS DE LAS PERSONAS ADULTAS MAYORES EN EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 17 DE SEPTIEMBRE DE 2013.*
 
@@ -972,7 +972,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los treinta días del
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los doce días del mes de septiembre del año dos mil trece.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- EL SECRETARIO DE GOBIERNO, HÉCTOR SERRANO CORTÉS.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA DEL DISTRITO FEDERAL, SIMÓN NEUMANN LADENZON.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO DEL DISTRITO FEDERAL, SALOMÓN CHERTORIVSKI WOLDENBERG.- FIRMA.- LA SECRETARIA DE MEDIO AMBIENTE DEL DISTRITO FEDERAL, TANYA MÜLLER GARCÍA.- FIRMA.- EL SECRETARIO DE OBRAS Y SERVICIOS DEL DISTRITO FEDERAL, LUIS ALBERTO RÁBAGO MARTÍNEZ.- FIRMA.- LA SECRETARIA DE DESARROLLO SOCIAL DEL DISTRITO FEDERAL, ROSA ÍCELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- EL SECRETARIO DE TRANSPORTES Y VIALIDAD DEL DISTRITO FEDERAL, RUFINO H. LEÓN TOVAR.- FIRMA.- EL SECRETARIO DE TURISMO DEL DISTRITO FEDERAL, MIGUEL TORRUCO MÁRQUES.- FIRMA.- LA SECRETARIA DE CULTURA DEL DISTRITO FEDERAL, LUCÍA GARCÍA NORIEGA Y NIETO.- FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA DEL DISTRITO FEDERAL, JESÚS RODRÍGUEZ ALMEIDA.- FIRMA.- EL SECRETARIO DE PROTECCIÓN CIVIL DEL DISTRITO FEDERAL, FAUSTO LUGO GARCÍA.- FIRMA.- EL SECRETARIO DE TRABAJO Y FOMENTO AL EMPLEO DEL DISTRITO FEDERAL, CARLOS NAVARRETE RUÍZ.- FIRMA.- LA SECRETARIA DE EDUCACIÓN DEL DISTRITO FEDERAL, MARA ROBLES VILLASEÑOR.- FIRMA.- EL SECRETARIO DE DESARROLLO RURAL Y EQUIDAD PARA LAS COMUNIDADES DEL DISTRITO FEDERAL, HEGEL CORTÉS MIRANDA.- FIRMA.- EL SECRETARIO DE FINANZAS DEL DISTRITO FEDERAL, EDGAR AMADOR ZAMORA.- FIRMA.-EL SECRETARIO DE SALUD DEL DISTRITO FEDERAL, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.-EL SECRETARIO DE CIENCIA, TECNOLOGÍA E INNOVACIÓN DEL DISTRITO FEDERAL, RENÉ RAÚL DRUCKER COLÍN.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE CÓDIGOS Y LEYES LOCALES, QUE DETERMINAN SANCIONES Y MULTAS ADMINISTRATIVAS, CONCEPTOS DE PAGO Y MONTOS DE REFERENCIA, PARA SUSTITUIR AL SALARIO MÍNIMO POR LA UNIDAD DE CUENTA DE LA CIUDAD DE MÉXICO, DE MANERA INDIVIDUAL O POR MÚLTIPLOS DE ÉSTA, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 28 DE NOVIEMBRE DE 2014.**
 
 PRIMERO. - Publíquese en la Gaceta Oficial del Distrito Federal.
 
@@ -998,7 +998,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veinticinco días
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b ), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los veintiocho días del mes de noviembre del año dos mil catorce.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, DR. MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- EL SECRETARIO DE GOBIERNO, HÉCTOR SERRANO CORTÉS.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.- LA SECRETARIA DE DESARROLLO SOCIAL, ROSA ÍCELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- EL SECRETARIO DE DESARROLLO ECONÓMICO, SALOMÓN CHERTORIVSKI WOLDENBERG.- LA SECRETARIA DE EDUCACIÓN, MARA NADIEZHDA ROBLES VILLASEÑOR.- FIRMA.- EL SECRETARIO DE DESARROLLO URBANO Y VIVIENDA, FELIPE DE JESÚS GUTIÉRREZ GUTIÉRREZ .-FIRMA.- EL SECRETARIO DE SEGURIDAD PÚBLICA, JESÚS RODRÍGUEZ ALMEIDA.- FIRMA.- EL SECRETARIO DE FINANZAS, EDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.- LA SECRETARIA DE MEDIO AMBIENTE, TANYA MÜLLER GARCÍA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 43 DE LA LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 3 DE MARZO DE 2016.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 43 DE LA LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DEL DISTRITO FEDERAL EL 3 DE MARZO DE 2016.**
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Distrito Federal para su difusión.
 
@@ -1012,7 +1012,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los treinta días del
 
 En cumplimiento de lo dispuesto por los artículos 122, apartado C, Base Segunda, fracción II, inciso b), de la Constitución Política de los Estados Unidos Mexicanos; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno del Distrito Federal, en la Ciudad de México, a los catorce días del mes de agosto del año dos mil quince.- EL JEFE DE GOBIERNO DEL DISTRITO FEDERAL, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.- EL SECRETARIO DE FINANZAS, ÉDGAR ABRAHAM AMADOR ZAMORA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE ABRIL DE 2017.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN DIVERSAS DISPOSICIONES DE LA LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 04 DE ABRIL DE 2017.**
 
 PRIMERO.- El presente Decreto entrará en vigor el día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1024,7 +1024,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los veintinueve días del mes de marzo del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 11 DE MAYO DE 2017.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 11 DE MAYO DE 2017.**
 
 PRIMERO.- El presente Decreto entrará en vigor el día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1040,7 +1040,7 @@ Con fundamento en lo dispuesto por los artículos 122, Apartado A, Base III, de 
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los cuatro días del mes de mayo del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE TURISMO, ARMANDO LÓPEZ CÁRDENAS.- FIRMA.- EL SECRETARIO DE CULTURA, EDUARDO VÁZQUEZ MARTÍN.- LA SECRETARIA DE TRABAJO Y FOMENTO AL EMPLEO, AMALIA DOLORES GARCÍA MEDINA.- FIRMA.- EL SECRETARIO DE EDUCACIÓN, MAURICIO RODRÍGUEZ ALONSO.- FIRMA.- EL SECRETARIO DE SALUD, JOSÉ ARMANDO AHUED ORTEGA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN Y REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE LOS DERECHOS DE LAS PERSONAS ADULTAS MAYORES EN EL DISTRITO FEDERAL; DE LA LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DEL DISTRITO FEDERAL Y DEL CÓDIGO PENAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 30 DE OCTUBRE DE 2017.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONAN Y REFORMAN DIVERSAS DISPOSICIONES DE LA LEY DE LOS DERECHOS DE LAS PERSONAS ADULTAS MAYORES EN EL DISTRITO FEDERAL; DE LA LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DEL DISTRITO FEDERAL Y DEL CÓDIGO PENAL PARA EL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 30 DE OCTUBRE DE 2017.**
 
 PRIMERO.- El presente Decreto entrará en vigor el día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1050,7 +1050,7 @@ Recinto de la Asamblea Legislativa del Distrito Federal, a los veinticinco días
 
 reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la Reforma Política de la Ciudad de México; 48, 49 y 67, fracción II, del Estatuto de Gobierno del Distrito Federal, para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial del Jefe de Gobierno de la Ciudad de México, a los veintiséis días del mes de octubre del año dos mil diecisiete.- EL JEFE DE GOBIERNO DE LA CIUDAD DE MÉXICO, MIGUEL ÁNGEL MANCERA ESPINOSA.- FIRMA.- LA SECRETARIA DE GOBIERNO, DORA PATRICIA MERCADO CASTRO.- FIRMA.- EL SECRETARIO DE DESARROLLO SOCIAL, JOSÉ RAMÓN AMIEVA GÁLVEZ.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LA DENOMINACIÓN DE LA LEY Y DIVERSAS DISPOSICIONES DE LA LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 25 DE MARZO DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMAN LA DENOMINACIÓN DE LA LEY Y DIVERSAS DISPOSICIONES DE LA LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 25 DE MARZO DE 2019.**
 
 PRIMERO. - Publíquese en la Gaceta Oficial de la Ciudad de México.
 
@@ -1060,7 +1060,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los siete días del 
 
 Con fundamento en lo dispuesto por los artículos 122, Apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2, 3, fracciones XVII y XVIII, 7, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los diecinueve días del mes de febrero del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ISELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- LA SECRETARIA DE BIENESTAR E INCLUSIÓN SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 9, FRACCIÓN II DE LA LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 25 DE MAYO DE 2019.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL ARTÍCULO 9, FRACCIÓN II DE LA LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DEL DISTRITO FEDERAL, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 25 DE MAYO DE 2019.**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial de la Ciudad de México.
 
@@ -1070,7 +1070,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los cuatro días del
 
 Con fundamento en lo dispuesto por los artículos 122, Apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3 fracciones XVII y XVIII, 7, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los treinta días del mes de abril del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA LA FRACCIÓN XXIV AL ARTÍCULO 48 RECORRIENDO LOS SUBSECUENTES Y SE ADICIONA LA FRACCIÓN VI AL ARTÍCULO 49 RECORRIENDO LOS SUBSECUENTES, DE LA LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 14 DE FEBRERO DE 2020.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA LA FRACCIÓN XXIV AL ARTÍCULO 48 RECORRIENDO LOS SUBSECUENTES Y SE ADICIONA LA FRACCIÓN VI AL ARTÍCULO 49 RECORRIENDO LOS SUBSECUENTES, DE LA LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 14 DE FEBRERO DE 2020.**
 
 Primero. Publíquese en la Gaceta Oficial de la Ciudad de México y para su mayor difusión en el Diario Oficial de la Federación.
 
@@ -1084,7 +1084,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los trece días del 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los trece días del mes febrero del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE DECRETO POR EL QUE SE REFORMA LA DENOMINACIÓN DEL
+**TRANSITORIOS DEL DECRETO POR EL QUE SE DECRETO POR EL QUE SE REFORMA LA DENOMINACIÓN DEL**
 
 CAPÍTULO SÉPTIMO; EL PRIMER PÁRRAFO Y LAS FRACCIONES I, VII Y VIII DEL ARTÍCULO 33 Y SE ADICIONA UNA FRACCIÓN IX AL ARTÍCULO 33 DE LA LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 28 DE JULIO DE 2020.
 
@@ -1098,7 +1098,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los dieciocho días 
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los seis días del mes marzo del año dos mil veinte.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE MOVILIDAD, ANDRÉS LAJOUS LOAEZA.- FIRMA
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA LA FRACCIÓN IX AL ARTÍCULO 36 DE LA LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 14 DE ENERO DE 2021.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE ADICIONA LA FRACCIÓN IX AL ARTÍCULO 36 DE LA LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 14 DE ENERO DE 2021.**
 
 PRIMERO. – Publíquese el presente decreto en la Gaceta Oficial de la Ciudad de México.
 
@@ -1106,7 +1106,7 @@ SEGUNDO. - El presente decreto entrará en vigor al día siguiente de su publica
 
 Con fundamento I en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los doce días del mes de enero del año dos mil veintiuno.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE CULTURA, VANNESA BOHÓRQUEZ LÓPEZ.- FIRMA.- LA SECRETARIA DE INCLUSIÓN Y BIENESTAR SOCIAL, ALMUDENA OCEJO ROJO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA DENOMINACIÓN DEL CAPÍTULO SÉPTIMO; EL PRIMER PÁRRAFO Y LAS FRACCIONES I, VII Y VIII DEL ARTÍCULO 33 Y SE ADICIONA UNA FRACCIÓN IX AL ARTÍCULO 33 DE LA LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 12 DE JUNIO DE 2023.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA DENOMINACIÓN DEL CAPÍTULO SÉPTIMO; EL PRIMER PÁRRAFO Y LAS FRACCIONES I, VII Y VIII DEL ARTÍCULO 33 Y SE ADICIONA UNA FRACCIÓN IX AL ARTÍCULO 33 DE LA LEY PARA LA INTEGRACIÓN AL DESARROLLO DE LAS PERSONAS CON DISCAPACIDAD DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 12 DE JUNIO DE 2023.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación.
 

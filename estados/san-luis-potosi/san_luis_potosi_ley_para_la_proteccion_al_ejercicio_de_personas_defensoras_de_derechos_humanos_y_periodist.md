@@ -3,13 +3,14 @@ title: Ley para la Proteccion al Ejercicio de Personas Defensoras de Derechos Hu
 slug: san_luis_potosi_ley_para_la_proteccion_al_ejercicio_de_personas_defensoras_de_derechos_humanos_y_periodist
 kind: ley
 jurisdiction: San Luis Potosí
-last_reform: '2026-11-20'
+last_reform: '2026-11-18'
 articles: 57
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/11/Ley%20de%20Protecc.%20de%20Personas%20defens.%20de%20Derechos%20Humanos%20y%20Periodistas%20%28al%2018%20de%20noviembre%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-11-18'
 ---
 
 # Ley para la Proteccion al Ejercicio de Personas Defensoras de Derechos Humanos y Periodistas del Estado de San Luis Potosi

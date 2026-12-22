@@ -4,14 +4,15 @@ slug: jalisco_ley_de_salud_del_estado_de_jalisco
 kind: ley
 jurisdiction: Jalisco
 last_reform: '2026-12-04'
-articles: 396
+articles: 398
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20de%20Salud%20del%20Estado%20de%20Jalisco-141226.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-04'
 numbering_gaps:
-  missing: 2
+  missing: 1
   duplicated: 0
 ---
 
@@ -179,9 +180,9 @@ Criterios y lineamientos técnicos
 
 Convenios con los Ayuntamientos
 
-1\. El Ejecutivo Estatal podrá́ convenir con los Ayuntamientos, la prestación, por parte de éstos, de los servicios de salubridad general concurrente y de salubridad local, cuando su desarrollo económico y social lo haga necesario. En dichos convenios se podrán estipular acciones sanitarias que deban ser realizadas por las Delegaciones y Agencias Municipales.
+1\. El Ejecutivo Estatal podrá convenir con los Ayuntamientos, la prestación, por parte de éstos, de los servicios de salubridad general concurrente y de salubridad local, cuando su desarrollo económico y social lo haga necesario. En dichos convenios se podrán estipular acciones sanitarias que deban ser realizadas por las Delegaciones y Agencias Municipales.
 
-2\. Los convenios a que se refiere el párrafo anterior fomentarán la descentralización al nivel municipal. La descentralización de los servicios de atención médica, salud pública y regulación sanitaria al nivel municipal se realizará con la mayor prontitud y conforme los programas y calendarios que se prevean en el Plan Estatal de Desarrollo correspondiente.
+2\. Los convenios a que se refiere el párrafo anterior fomentarán la descentralización al nivel municipal. La descentralización de los servicios de atención médica, salud pública y regulación sanitaria al nivel municipal se realizará con la mayor prontitud y conforme los programas y calendarios que se prevean en el Plan Estatal de Desarrollo correspondiente.
 
 ###### Artículo 10.
 
@@ -209,9 +210,9 @@ Convenios interestatales e intermunicipales.
 
 Aportación de los Recursos de Coordinación
 
-1\. El Estado, de conformidad con las disposiciones legales aplicables, aportará los recursos materiales, humanos, técnicos y financieros que sean necesarios para la operación de los servicios de salubridad general en los términos establecidos dentro de los acuerdos de coordinación que al efecto se celebren.
+1\. El Estado, de conformidad con las disposiciones legales aplicables, aportará los recursos materiales, humanos, técnicos y financieros que sean necesarios para la operación de los servicios de salubridad general en los términos establecidos dentro de los acuerdos de coordinación que al efecto se celebren.
 
-2\. Los recursos que se aporten quedarán expresamente afectos a los fines del acuerdo respectivo y sujetos al régimen legal que les corresponda. La gestión de los mismos quedará a cargo de la estructura administrativa que establezcan, coordinadamente, la Federación y el Estado.
+2\. Los recursos que se aporten quedarán expresamente afectos a los fines del acuerdo respectivo y sujetos al régimen legal que les corresponda. La gestión de los mismos quedará a cargo de la estructura administrativa que establezcan, coordinadamente, la Federación y el Estado.
 
 ###### Artículo 13.
 
@@ -2133,7 +2134,9 @@ Enfermedades Transmisibles. Consejo Consultivo.
 
 ##### SECCIÓN SEGUNDA · DEL REGISTRO ESTATAL DE ENFERMEDADES NO TRANSMISIBLES
 
-Artículo. 163 Bis. Registro Estatal de Enfermedades no transmisibles. Objeto.
+###### Artículo 163 Bis.
+
+Registro Estatal de Enfermedades no transmisibles. Objeto.
 
 1\. La Secretaría de Salud Jalisco constituirá un Registro de los casos de enfermedades no transmisibles conforme lo establece el numeral 2 del artículo 160.
 
@@ -3529,11 +3532,13 @@ Investigación de la Salud. Sanciones.
 
 1\. Quien realice la investigación en seres humanos, en contravención a lo dispuesto en esta Ley y demás disposiciones legales aplicables, se hará acreedor a las sanciones correspondientes.
 
-### TÍTULO DÉCIMO PRIMERO · DE LOS EXPENDIOS DE ALIMENTOS, BEBIDAS NO ALCOHÓLICAS Y ALCOHÓLICAS
+### TÍTULO DÉCIMO PRIMERO · DE LOS EXPENDIOS DE ALIMENTOS, BEBIDAS NO ALCOHÓLICAS Y ALCOHÓLICAS
 
-CAPÍTULO ÚNICO
+#### CAPÍTULO ÚNICO
 
-Artículo. 252. Expendios de Alimentos Bebidas no Alcohólicas y Alcohólicas. Autorización.
+###### Artículo 252.
+
+Expendios de Alimentos Bebidas no Alcohólicas y Alcohólicas. Autorización.
 
 1\. De conformidad con los criterios y lineamientos técnicos que expida la Secretaría de Salud, se autorizará el funcionamiento de los establecimientos que expendan o suministren al público alimentos, bebidas no alcohólicas, y alcohólicas en estado natural, mezcladas, preparadas, adicionadas o acondicionadas para su consumo dentro o fuera de los mismos.
 
@@ -3551,7 +3556,7 @@ Expendios de Alimentos Bebidas no Alcohólicas y Alcohólicas. Municipios.
 
 Expendios de Alimentos Bebidas no Alcohólicas y Alcohólicas. Distancias.
 
-1\. Para los efectos del artículo anterior, se tomará en cuenta la distancia de centros de recreo, culturales y otros similares, con objeto de coadyuvar eficazmente al cumplimiento de los programas nacionales para la prevención de alcoholismo.
+1\. Para los efectos del artículo anterior, se tomará en cuenta la distancia de centros de recreo, culturales y otros similares, con objeto de coadyuvar eficazmente al cumplimiento de los programas nacionales para la prevención de alcoholismo.
 
 ### TÍTULO DÉCIMO SEGUNDO · SALUBRIDAD LOCAL
 
@@ -4629,13 +4634,13 @@ ROBERTO LÓPEZ LARA
 
 (Rúbrica)
 
-TRANSITORIOS DEL DECRETO 27753/LXII/19
+**TRANSITORIOS DEL DECRETO 27753/LXII/19**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. El Ejecutivo del Estado, de conformidad a la capacidad y disposición financiera, deberá realizar las transferencias presupuestales para dar cumplimiento al presente decreto.
 
-TRANSITORIOS DEL DECRETO 27894/LXII/20
+**TRANSITORIOS DEL DECRETO 27894/LXII/20**
 
 Primero. El presente decreto entrará en vigor a partir del día siguiente al de su publicación en el periódico oficial "EL Estado de Jalisco".
 
@@ -4667,7 +4672,7 @@ Décimo. La Contraloría del Estado deberá realizar una auditoría al organismo
 
 Décimo Primero. El Poder Ejecutivo del Estado, por conducto de las dependencias involucradas en el proceso de liquidación, deberán de rendir informes trimestrales al Congreso del Estado sobre los avances del procedimiento de liquidación, así como, al terminar el proceso de liquidación deberán de rendir un informe final.
 
-TRANSITORIOS DEL DECRETO 28455/LXII/21
+**TRANSITORIOS DEL DECRETO 28455/LXII/21**
 
 Primero. El presente decreto entrará en vigor a partir del día siguiente al de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -4699,7 +4704,7 @@ Décimo. Se autoriza al Titular del Ejecutivo para efectuar las modificaciones r
 
 Décimo Primero. El Titular del Ejecutivo del estado deberá garantizar el respeto a los derechos adquiridos por parte de los trabajadores del consejo que se extingue y publicitar, paso a paso, el proceso de extinción y liquidación del mismo.
 
-TRANSITORIOS DEL DECRETO 28763/LXIII/22
+**TRANSITORIOS DEL DECRETO 28763/LXIII/22**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -4707,33 +4712,33 @@ SEGUNDO. El cumplimiento del presente decreto para el ejercicio fiscal 2022 se r
 
 TERCERO. El Poder Ejecutivo deberá considerar los recursos necesarios para el cumplimiento de este decreto en los ejercicios fiscales subsecuentes.
 
-TRANSITORIOS DEL DECRETO 28808/LXIII/22
+**TRANSITORIOS DEL DECRETO 28808/LXIII/22**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. El Ejecutivo del Estado tendrá un término de 120 días contados a partir de la publicación del presente decreto para emitir el Reglamento y protocolo de atención respectivo
 
-TRANSITORIOS DEL DECRETO 28850/LXIII/22
+**TRANSITORIOS DEL DECRETO 28850/LXIII/22**
 
-Artículo Primero. La presente Ley, entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
+Artículo Primero. La presente Ley, entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
 Artículo Segundo. Se derogan todas las disposiciones que se opongan a lo contenido en esta Ley.
 
 Artículo Tercero. Los programas y acciones derivadas de esta Ley, se ajustarán a las políticas presupuestales del Gobierno del Estado.
 
-Artículo Cuarto. El Ejecutivo del Estado concretará las acciones que determinen acuerdos o convenios con la Federación y promoverá la concertación de éstos, a fin de disponer de los recursos económicos que se requieren para la aplicación de las disposiciones contenidas en esta Ley.
+Artículo Cuarto. El Ejecutivo del Estado concretará las acciones que determinen acuerdos o convenios con la Federación y promoverá la concertación de éstos, a fin de disponer de los recursos económicos que se requieren para la aplicación de las disposiciones contenidas en esta Ley.
 
-Artículo Quinto. El Gobierno del Estado, presupuestará para el ejercicio fiscal correspondiente, las partidas necesarias para el logro de los fines que determina la presente Ley, de acuerdo a los recursos de que se disponga.
+Artículo Quinto. El Gobierno del Estado, presupuestará para el ejercicio fiscal correspondiente, las partidas necesarias para el logro de los fines que determina la presente Ley, de acuerdo a los recursos de que se disponga.
 
-Artículo Sexto. El reglamento de esta Ley, deberá́ ser expedido a más tardar ciento veinte 120 días naturales, contados a partir de la entrada en vigor del presente ordenamiento.
+Artículo Sexto. El reglamento de esta Ley, deberá ser expedido a más tardar ciento veinte 120 días naturales, contados a partir de la entrada en vigor del presente ordenamiento.
 
 Artículo Séptimo. Los Centros de Atención Integral que operan en el Estado, tendrán sesenta días a partir de la vigencia de la presente, para solicitar su registro al Consejo.
 
-Artículo Octavo. Será la Secretaría de Salud, quien determine la manera y la forma de hacer llegar los recursos y subsidios mencionados en la presente Ley, de manera transparente y equitativa entre todos los centros registrados.
+Artículo Octavo. Será la Secretaría de Salud, quien determine la manera y la forma de hacer llegar los recursos y subsidios mencionados en la presente Ley, de manera transparente y equitativa entre todos los centros registrados.
 
 Artículo Noveno. La Secretaría de Salud, emitirá el Programa para la Prevención, Atención Integral y Erradicación de las Adicciones en Jalisco, dentro del término de noventa días del inicio de la vigencia de la presente.
 
-TRANSITORIOS DEL DECRETO 28852/LXIII/22
+**TRANSITORIOS DEL DECRETO 28852/LXIII/22**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -4753,13 +4758,13 @@ SEXTO. El Titular del Poder Ejecutivo identificará dentro del Anexo Transversal
 
 SÉPTIMO. Los gobiernos municipales, con base en su autonomía y libertad de administración presupuestal, podrán incluir en sus respectivos presupuestos de egresos, los recursos suficientes para la implementación y ejecución de los Programas y acciones generadas por la Estrategia Estatal para la Atención Integral en Primera Infancia.
 
-TRANSITORIOS DEL DECRETO 28856/LXIII/22
+**TRANSITORIOS DEL DECRETO 28856/LXIII/22**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO. Con la finalidad de diagnosticar y tratar de manera oportuna e integral a las personas con debilidad visual, la Secretaría de Salud de Jalisco deberá crear un programa coordinado con la Secretaría de Educación Pública de Jalisco, de conformidad con su viabilidad presupuestal.
 
-TRANSITORIOS DEL DECRETO 28861/LXIII/22
+**TRANSITORIOS DEL DECRETO 28861/LXIII/22**
 
 Primero. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -4777,7 +4782,7 @@ Séptimo. Los prestadores de servicios de salud en atención directa con pacient
 
 Octavo. Dentro de los trescientos sesenta y cinco días posteriores a la entrada en vigor del presente decreto y sucesivamente de forma anual, las autoridades en materia de salud responsables en la aplicación de la norma, deberán remitir un informe a esta H. Soberanía, que incluya los avances de la aplicación del presente decreto.
 
-TRANSITORIOS DEL DECRETO 29146/LXIII/23
+**TRANSITORIOS DEL DECRETO 29146/LXIII/23**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -4785,13 +4790,13 @@ SEGUNDO. El Titular del Ejecutivo Estatal, contara con un plazo de 120 días a p
 
 TERCERO. La Secretaría de Salud Jalisco, deberá expedir los lineamientos para constituir, operar y actualizar el Registro Estatal de Enfermedades No Transmisibles, a más tardar de noventa días contados a partir de la entrada en vigencia del presente decreto.
 
-TRANSITORIOS DEL DECRETO 29163/LXIII/23
+**TRANSITORIOS DEL DECRETO 29163/LXIII/23**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. Las dependencias del Poder Ejecutivo y los municipios deberán de realizar los convenios y/o acuerdos de colaboración con las instancias correspondientes para dar cumplimiento al presente decreto.
 
-TRANSITORIOS DEL DECRETO 29382/LXIII/23
+**TRANSITORIOS DEL DECRETO 29382/LXIII/23**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
@@ -4799,7 +4804,7 @@ SEGUNDO. Será obligación de la Secretaría de Salud en coordinación con la Se
 
 TERCERO. El Ejecutivo del Estado llevará a cabo la adecuación o creación del reglamento que corresponda.
 
-TRANSITORIOS DEL DECRETO 29512/LXIII/24
+**TRANSITORIOS DEL DECRETO 29512/LXIII/24**
 
 ARTÍCULO PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
 
@@ -4811,13 +4816,13 @@ Con motivo de la transferencia de personal, se respetarán todos los derechos la
 
 ARTÍCULO CUARTO. La Secretaría de Salud deberá presentar al Ejecutivo del Estado, la propuesta de modificaciones o expedición de la normatividad reglamentaria necesaria para la implementación de este decreto dentro de los 90 días siguientes a su entrada en vigor.
 
-TRANSITORIOS DEL DECRETO 29530/LXIII/24
+**TRANSITORIOS DEL DECRETO 29530/LXIII/24**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
 SEGUNDO. El Poder Ejecutivo del Estado de Jalisco contará con un plazo de 120 días naturales contados a partir del día siguiente de la publicación para la adecuación de sus Reglamentos.
 
-TRANSITORIOS DEL DECRETO 29538/LXIII/24
+**TRANSITORIOS DEL DECRETO 29538/LXIII/24**
 
 Primero. El presente Decreto entrará en vigor a partir del día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
 
@@ -4825,7 +4830,7 @@ Segundo. El Poder Ejecutivo contará con un plazo de 120 ciento veinte días há
 
 Tercero. Las erogaciones que se generen con motivo de la entrada en vigor de la presente Ley, se cubrirán de manera gradual, paulatina y progresiva, de acuerdo a la disponibilidad presupuestal.
 
-TRANSITORIOS DE DECRETO 29547/LXIII/2024
+**TRANSITORIOS DE DECRETO 29547/LXIII/2024**
 
 Artículo Primero. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
 
@@ -4857,23 +4862,23 @@ Artículo Décimo Segundo. Las facultades, derechos y obligaciones establecidos 
 
 Artículo Décimo Tercero. Se autoriza al Titular del Ejecutivo para efectuar las modificaciones reglamentarias necesarias, así como realizar las acciones administrativas necesarias para la creación de la Unidad de Investigación, Capacitación y Servicio denominada Instituto Jalisciense de Alivio del Dolor y Cuidados Paliativos en el Organismo Público Descentralizado Servicios de Salud Jalisco.
 
-TRANSITORIOS DEL DECRETO 29573/LXIII
+**TRANSITORIOS DEL DECRETO 29573/LXIII**
 
 PRIMERO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. - Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se cubrirán de manera gradual, paulatina y progresiva, sujeto a los presupuestos autorizados para el presente ejercicio fiscal y los subsecuentes.
 
-TRANSITORIO DEL DECRETO 30198/LXIV/26
+**TRANSITORIO DEL DECRETO 30198/LXIV/26**
 
 ÚNICO. El presente Decreto entrará en vigor de conformidad con la declaratoria de incorporación del Código Nacional de Procedimientos Civiles y Familiares al orden jurídico del Estado de Jalisco que al efecto emita el Congreso del Estado de Jalisco, previa su publicación en el Periódico Oficial “El Estado de Jalisco”.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 30257/LXIV/26
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 30257/LXIV/26**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 SEGUNDO. Las autoridades estatales sanitarias, educativas y laborales contarán con el término de 180 días contados a partir de la entrada en vigor del presente Decreto, para hacer las adecuaciones a sus respectivos reglamentos a efecto de dar cumplimiento al mismo.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 30233/LXIV/26
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 30233/LXIV/26**
 
 PRIMERO. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco".
 

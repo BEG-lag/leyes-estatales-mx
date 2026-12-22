@@ -10,181 +10,18 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-24'
 ---
 
 # Ley del Registro Civil del Estado de Yucatán
-
-###### Artículo 1o.
-
-En los Estados Unidos Mexicanos todas las personas gozarán de los derechos humanos reconocidos en esta Constitución y en los tratados internacionales de los que el Estado Mexicano sea parte, así como de las garantías para su protección, cuyo ejercicio no podrá restringirse ni suspenderse, salvo en los casos y bajo las condiciones que esta Constitución establece.
-
-Las normas relativas a los derechos humanos se interpretarán de conformidad con esta Constitución y con los tratados internacionales de la materia favoreciendo en todo tiempo a las personas la protección más amplia”.
-
-Asimismo, el artículo 133 Constitucional, establece que los tratados internacionales, cuando estén de acuerdo con la Constitución y sean celebrados por el Presidente de la República con la aprobación del Senado, serán considerados como Ley Suprema de toda la Nación.
-
-De acuerdo con lo anterior, se desprende que los tratados internacionales firmados por el Estado Mexicano en materia de derechos humanos, tienen carácter complementario a las garantías individuales y forman parte de la Constitución; así también incorpora los principios de “interpretación conforme” y “pro homine”, al señalar que las normas relativas a los derechos humanos se interpretarán de conformidad con la Constitución y con los tratados internacionales de la materia, favoreciendo en todo tiempo a las personas la protección más amplia.
-
-En consecuencia, podemos aducir que todas las autoridades del país, dentro del ámbito de sus competencias, están obligadas a velar no sólo por los derechos humanos contenidos en la Constitución Federal, sino también por aquellos contenidos en los instrumentos internacionales celebrados por el Estado Mexicano, adoptando la interpretación más favorable al derecho humano de que se trate.
-
-En virtud de lo anterior, es importante señalar que México a partir de 1981 forma parte de la “Convención Sobre la Eliminación de todas las Formas de Discriminación de la Mujer”, que toralmente versa en eliminar toda "discriminación", cuya expresión denotará toda distinción, exclusión o restricción basada en el sexo que tenga por objeto o resultado menoscabar o anular el reconocimiento, goce o ejercicio de este género, independientemente de su estado civil, sobre la base de la igualdad, de los derechos humanos y las libertades fundamentales en las esferas política, económica, social, cultural y civil o en cualquier otra esfera.
-
-De igual manera, obliga a los estados miembros a que condenen la discriminación contra el género femenino en todas sus formas, mediante todos los medios apropiados y sin dilaciones, siguiendo una política encaminada a eliminar dicha discriminación y comprometiéndolos a consagrar, en sus constituciones nacionales y en cualquier otra legislación apropiada el principio de la igualdad y asegurar por ley u otros medios apropiados la realización práctica de ese principio en todas las esferas, y en particular en las esferas política, social, económica y cultural, que aseguren el pleno desarrollo y adelanto de la mujer, con objeto de garantizarle el ejercicio y el goce de los derechos humanos y las libertades fundamentales en igualdad de condiciones con el hombre.
-
-Para tal efecto, los Estados Parte deberán tomar todas las medidas apropiadas para modificar los patrones socioculturales de conducta de hombres y mujeres, con miras a alcanzar la eliminación de los prejuicios y las prácticas consuetudinarias y de cualquier otra índole que estén basados en la idea de la inferioridad o superioridad de cualquiera de los sexos o en funciones estereotipadas de hombres y mujeres.
-
-Por lo tanto, y de acuerdo a lo anteriormente vertido, el derecho de igualdad que poseen los progenitores al poder escoger de mutuo acuerdo el orden en que se colocarán los apellidos de su hijo, confirma el interés que las autoridades del Estado tenemos para acatar lo dispuesto tanto en nuestra Constitución Federal, así como en lo señalado en los tratados internacionales, como en el caso de la Convención antes citada, al pretender la eliminación de todo rasgo discriminatorio en nuestra normatividad local, por tanto consideramos plausible el fortalecimiento de este derecho que en materia familiar se ha incluido.
-
-A modo de conclusión, la propuesta en lo que respecta al tema de los apellidos de los hijos instaura las bases sobre las cuales se realizarán los actos del registro de los descendientes, garantizando los derechos de la mujer en cuanto a la igualdad y equidad de género, a partir de que la madre podrá elegir junto con su pareja los apellidos de sus hijos; sin embargo, con la finalidad de mantener la relación interfamiliar, el orden de los apellidos que se acuerde entre los mismos progenitores, es el que deberá regir para los demás hijos del mismo vínculo.
-
-De igual forma, es importante precisar que en los casos en los que se haya optado por colocar como primer apellido el materno y como segundo apellido el paterno, la iniciativa contempla que cuando en algún trámite de cualquier especie, se requiera específicamente el apellido paterno y el materno, se deberán considerar como primero y segundo apellido el orden en que los padres hayan optado colocarlos.
-
-Por otro lado, cabe señalar que la iniciativa en comento, aborda lo referente a las actas de nacimiento y reconocimiento de los hijos, como es el establecimiento del procedimiento que se deberá seguir para la inscripción de los nacimientos ante el oficial del lugar en que hubiere ocurrido. De la misma manera, es importante subrayar que la norma legal en estudio, con la finalidad de garantizar el derecho a la identidad de las niñas y niños que pertenezcan a familias en situación de vulnerabilidad realizarán su registro de forma gratuita, previo cumplimiento de los requisitos que determine el Poder Ejecutivo.
-
-Por último, la iniciativa de Ley, también dispone dentro de su contenido normativo, lo referente a los registros extemporáneos de nacimientos, los cuales serán asentados bajo esta modalidad cuando los nacimientos se registren después de los 45 días posteriores de haber ocurrido. También se disponen los requisitos que deberán cumplirse para poder registrara las niñas y niños de hasta 7 años, de los que son mayores de 8 y menores de 17 años, así como de las personas mayores de edad.
-
-QUINTA.- La institución familiar como sociedad natural, resulta fundamental para la sociedad misma y para el Estado, ello en virtud de que cualquier individuo, antes que ciudadano y miembro de la sociedad, es originariamente miembro de una familia; por tanto, esta institución viene a ser el centro de convergencia de las diversas experiencias y expresiones humanas, y a la vez es el foco de irradiación de diversas actitudes y conductas personales, así como la práctica de valores humanos que en conjunto caracterizan y diferencian a una sociedad en relación con otra, o a los diferentes grupos étnicos o nacionalidades.
-
-De esta forma, la familia como institución social y jurídica, y cada uno de sus miembros, individualmente o como grupo humano, constituyen una prioridad ineludible de los poderes del estado, en sus distintos órdenes, en su calidad de responsables directos del cumplimiento de la Ley.
-
-Por tanto, el estado y la sociedad en su conjunto, deben privilegiar a las familias con medidas de carácter jurídico, social, económico y político, que contribuyan a consolidar su unidad y estabilidad, para que puedan cumplir de la mejor forma su función específica. De la fortaleza institucional de las familias deriva, en lo posible, la calidad humana de los individuos y a partir de esta premisa indispensable, surge el fomento y desarrollo de los valores cívicos de los ciudadanos.
-
-Es por ello, que el Poder Ejecutivo ha implementado diversas estrategias que permiten modernizar el funcionamiento y los servicios que ofrecen las instituciones públicas del Estado para hacerlas acorde con los cambios y los requerimientos de la sociedad; una de esta ha sido la promulgación del Código de Familia y el Código de Procedimientos Familiares, ambos del Estado de Yucatán, y ahora con la presentación de la iniciativa de Ley del Registro Civil del Estado de Yucatán ante esta Soberanía, la cual tiene por objeto actualizar las disposiciones que regulan lo relativo al estado civil de las personas y organiza las funciones inherentes a la estructura orgánica de la Dirección del Registro Civil de la Consejería Jurídica con la finalidad de dinamizar el funcionamiento de las diversas áreas que integran la Institución.
-
-En otro orden de ideas, el Código de Familia establece que la Adopción es el acto jurídico mediante el cual los cónyuges, concubinos o una persona mayor de edad asumen, respecto de uno o varias niñas, niños o adolescentes o personas incapaces, los derechos y obligaciones inherentes del parentesco por consanguinidad, y sólo procederá la adopción de personas mayores de edad siempre que éstas tengan alguna incapacidad.
-
-Asimismo señala, que una vez que cause ejecutoria la resolución judicial que autorice una adopción, queda ésta consumada y no puede revocarse, y que el juez que apruebe la adopción, debe remitir oficiosamente copia de las diligencias respectivas al Oficial del Registro Civil correspondiente para que inscriba el acta de nacimiento nueva del adoptado, en la que aparezcan los datos de sus progenitores adoptivos, sin ninguna mención del carácter adoptivo de la filiación, así como ordenar cancelar el acta de nacimiento original.
-
-Es por lo anterior, que esta Ley establece las formalidades, requisitos y el procedimiento que tendrán que cumplir los oficiales del Registro Civil, para llevar a cabo la inscripción de una adopción, así como los datos y las medidas de cuidado, que tendrán que cumplirse, en razón de las particularidades de este caso.
-
-Por otro lado, el citado Código de Familia también establece que el Matrimonio es una institución por medio de la cual se establece la unión voluntaria y jurídica de un hombre y una mujer, con igualdad de derechos, deberes y obligaciones, con la posibilidad de generar la reproducción humana de manera libre, responsable e informada. Además, establece en su artículo 50 que el matrimonio es un acto solemne que debe celebrarse ante un Oficial del Registro Civil, con las formalidades que establezca este Código y demás disposiciones aplicables.
-
-Ahora bien, de acuerdo con lo establecido en dicho Código, esta iniciativa deLey contempla las formalidades y la información necesarias para llevar a cabo el levantamiento del acta de matrimonio y el procedimiento administrativo que deberá realizar el Oficial del Registro Civil, cuando tenga conocimiento de la existencia de algún impedimento por parte de los interesados para contraer matrimonio, mismo que tendrá que resolver el Director del Registro Civil, en un término de 10 días hábiles.
-
-De igual manera, destaca la propuesta de anular la posibilidad de que las personas contraigan matrimonio con la comparecencia de una de ellas a través de poder o mandato, en congruencia con lo dispuesto por lo citado en el artículo 50 del Código en comento.
-
-En este sentido, el Oficial del Registro Civil no podrá celebrar un matrimonio sin la comparecencia de ambos contrayentes. Con lo anterior se establecen las bases para que el Oficial del Registro Civil pueda corroborar de manera personal la voluntad de los interesados en contraer matrimonio, y prevenir con ello los casos de matrimonios forzados y la posible trata de personas.
-
-Otro de los temas trascendentales que establece el Código en cuestión es el referente al divorcio, por el cual sedisuelve el vínculo del matrimonio y permite a las personas divorciadas contraer nuevo matrimonio, y que este podrá ser voluntario o sin causales. Cualquiera que sea el caso, el divorcio debe solicitarse siempre que, haya transcurrido un año de la celebración del matrimonio.
-
-Asimismo, establece que una vez ejecutoriada una resolución que decrete el divorcio, el juez, bajo su más estricta responsabilidad, debe remitir copia de ella al Registro Civil de la localidad donde se haya celebrado el matrimonio, para que se levante el acta de divorcio correspondiente y se haga la anotación correspondiente en la del matrimonio disuelto. Así, el Juez puede ordenar que el Registro Civil, gratuitamente, levante el acta de divorcio cuando alguna de las partes lo solicite y acredite que carece de recursos económicos.
-
-Es por la anterior, que esta iniciativa, objeto de estudio, regula la forma en que se deberá proceder en los diversos casos de divorcio y enfatiza lo relativo al divorcio sin causales, establecido por el Código de Familia para el Estado de Yucatán, e incluye las formalidades y los requisitos que deben exhibir los interesados al comparecer ante el Oficial del lugar de su domicilio, para realizar la inscripción de divorcio, ya sea voluntario mediante la vía administrativa o judicial, o sin causales, según sea el caso, y dispone la información y los datos que deberán contener las actas de divorcio.
-
-Por último, el multicitado Código de Familia entre otras cosas más, también establece todo lo relacionado a la sucesión, es por ello que la iniciativa en estudio se avocó a establecer todo lo relacionado a las defunciones, inhumaciones, exhumaciones y cremaciones, estableciendo los requisitos y formalidades que se deben cubrir para la autorización de una inhumación, exhumación o cremación, tanto para los oficiales del Registro Civil, como para los interesados en realizar la inscripción de dicho acto y un plazo de 24 horas para dar a conocer al Registro Civil la noticia del fallecimiento de alguna persona, y las obligadas a dar este aviso.
-
-De igual manera, establece todo lo relacionado sobre los registros extemporáneos de defunción, el cual regula la posibilidad de realizar un registro extemporáneo de defunción. En este sentido se establece como plazo el comprendido después de las 24 horas de ocurrido el fallecimiento, y se regulan los requisitos y formalidades que deberán llevar a cabo los interesados.
-
-SEXTA.- Otro tema de gran relevancia es el referente al de los Libros del Registro Civil que impacta la iniciativa objeto de este análisis, por lo cual con la aprobación del presente proyecto de dictamen se regulará todo lo relativo a la clasificación de los libros en los cuales se insertarán las actas del estado civil de las personas, elaboradas de acuerdo con la naturaleza de los actos o hechos del estado civil para incluirlas en los libros de: nacimientos, reconocimientos de hijas o hijos, adopciones, matrimonios, divorcios, defunciones, según corresponda y, por último, el relativo a las inscripciones de sentencias. Además, se incluyen las formalidades, requisitos y obligaciones que tendrán que cumplir, tanto los oficiales, como la Dirección del Registro Civil, para llevar a cabo dicha clasificación.
-
-Asimismo se establecerá los procedimientos que tendrán que llevar a cabo los oficiales para anotar todo acto del estado civil relativo a otro que ya esté registrado, e insertarlo en el registro previamente realizado o al margen del acta respectiva, o en hoja adicional que se le anexará, según sea el caso.
-
-De igual manera en la Rectificación de Actas se previene los supuestos, requisitos y excepciones necesarios para llevar a cabo la modificación o rectificación de las actas expedidas por la Dirección del Registro Civil y delimita la competencia de las autoridades administrativas y judiciales que intervienen en dicho procedimiento.
-
-Por lo que se refiere a los Certificados, se regula la obligación por parte de los oficiales del Registro Civil, de expedir las copias certificadas de las actas del estado civil solicitadas por los interesados, al igual, que los requisitos que tendrán que cubrirse para tal efecto y dispone que las certificaciones podrán ser elaboradas y suscritas mediante Firma Electrónica Acreditada, de conformidad con lo previsto en la Ley sobre el Uso de Medios Electrónicos y Firma Electrónica del Estado de Yucatán.
-
-En cuanto a la Estadística que genere el Registro Civil se formará con la relación de los actos inscritos en todas las oficinas del ramo e incluirá lo siguiente: nacionalidad, sexo, estado civil y edad de los inscritos.
-
-De la misma forma en este Capítulo se establece las formalidades y obligaciones técnicas y procedimentales que debe cumplir la Dirección del Registro Civil, respecto a la estadística que se genere en relación con la totalidad de los actos inscritos en las diversas oficialías de todo el Estado de Yucatán. Asimismo, se establece un término a los oficiales para enviar a esa dirección, dentro de los primeros tres días de cada mes, las estadísticas del movimiento generado en la Oficialía a su cargo, en el mes inmediato anterior, en la forma que prevé esta Iniciativa de Ley.
-
-SÉPTIMA.- Respecto a la administración del Registro Civil, es preciso señalar que esta institución realiza un servicio público que es competencia exclusiva de la autoridad administrativa, con el fin de hacer constar de una manera autentica todas los hechos vinculadas con el estado civil de las personas físicas.
-
-Es decir, el Registro Civil constituye una función propia del Estado, y su finalidad es generar certeza jurídica de los hechos y actos que hacen posible la identidad de los individuos en el ejercicio de sus derechos, el acceso a una nacionalidad y la certeza de sus relaciones con los demás, por ser un elemento de cohesión social e integración familiar, al determinar la filiación del individuo; el vínculo matrimonial y el parentesco, entre otros caracteres jurídicos, sin soslayar la importancia política que reviste para reafirmar las acciones del Estado.
-
-Por lo tanto, el Estado al asumir esa responsabilidad, considera necesario que dicha institución se modernice y adecue a las necesidades y cambios sociales, por ser la encargada de garantizar la certeza jurídica de las personas, situación que da validez a la relación entre los propios individuos, la familia, la sociedad y el Estado.
-
-En atención de lo anterior, con la presente Ley se busca generar una mayor atención y cobertura a la población, a través de la reorganización de la administración del Registro Civil y de las oficialías, de la inspección de éstas, así como la recaudación de los impuestos, derechos, multas y aprovechamientos, todo ello con el propósito de garantizar la eficiencia en el servicio, la implementación de nuevas tecnologías, y el uso debido de la información asentada en las actas del Registro Civil por los oficiales, todo esto con la finalidad de mejorar el servicio de esta institución.
-
-Para tal efecto, consideramos viable la propuesta de la iniciativa en cuestión respecto del apartado relativo a las sanciones a los servidores públicos del Registro Civil, para que en caso de incumplir en el ejercicio de sus funciones éste sea sujeto a las responsabilidades administrativas correspondientes, las cuales dependiendo del grado de la infracción cometida, se impondrá desde una amonestación hasta la destitución del cargo.
-
-De tal manera que los Oficiales del Registro Civil como todo servidor público deberán ajustar todos los actos que realicen en ejercicio de sus funciones, al principio de la legalidad, esto es, apegándose a todo lo previsto en la Ley.
-
-OCTAVA.- En diversas sesiones de trabajo de esta Comisión, los diputados integrantes, realizamos apreciaciones a la iniciativa de Ley, las cuales fueron consensuadas para posteriormente ser impactadas en el contenido de este dictamen, de las propuestas de modificación realizadas se destacan las siguientes: respecto de las actas, acordamos agregar que en caso de que se extravíe o destruya alguno de los ejemplares de las actas del registro civil, los oficiales estarán obligados a dar aviso del hecho a la Dirección del Registro del Civil, quien en su caso será el indicado para actuar conforme a lo previsto en la Ley.
-
-De igual forma, en cuanto al plazo establecido en caso de que se detecte alguna equivocación o defecto en los datos asentados en el acta se consideró necesario ampliar dicho plazo de 24 horas a 3 días hábiles, para lo cual se deberá cancelar y elaborar enseguida una nueva acta con las referencias debidas y deberá ser firmada por los interesados.
-
-Por otra parte, convenimos necesario realizar una modificación integral al artículo 125, para ampliar y especificar de manera puntual los requisitos que deberán cubrir los aspirantes al cargo de Oficial del Registro Civil.
-
-Asimismo, de un estudio exhaustivo a la iniciativa de Ley, se observó que no se prevé la suplencia de los oficiales del Registro Civil, en caso de ausencia de éstos, por lo que se previno adicionar un segundo párrafo al artículo 124 para establecer que dichas suplencias se realizarán de conformidad con lo establecido en el Reglamento de la Ley.
-
-A su vez, también se remitió al reglamento de la Ley todo lo relativo a las visitas de supervisión y vigilancia que la Dirección del Registro Civil realiza a sus oficiales, debiendo especificar en referido reglamento más sobre el procedimiento para llevar a cabo esas inspecciones.
-
-Igualmente estimamos acertado, agregar que será objeto de destitución del cargo de oficial del Registro Civil cuando éste no entere a la Agencia de Administración Fiscal de Yucatán los ingresos recaudados por los conceptos de los servicios otorgados a la ciudadanía.
-
-En general, consideramos que todas las propuestas de modificación emitidas en el seno de esta Comisión Permanente, en su conjunto retroalimentaron y fortalecieron el contenido de la iniciativa presentada por el Titular del Poder Ejecutivo del Estado.
-
-NOVENA.- Una vez analizada la iniciativa que nos ocupa, es preciso señalar que el proyecto de Ley consta de 4 Títulos, que a su vez se integran en 17 capítulos que en su conjunto contienen 142 artículos y 5 artículos transitorios.
-
-El Título Primero denominado “Disposiciones Generales” consta de un Capítulo Único el cual establece el objeto de esta iniciativa de Ley, las definiciones y disposiciones generales relativas al Registro Civil en el Estado de Yucatán.
-
-El Título Segundo designado “Actas, Registros, Libros y Apéndices”, contiene 10 capítulos. El Capítulo I denominado “De las Actas del Registro Civil”, establece las formalidades y requisitos que se deben cubrir al momento de elaborar las actas, tanto por parte de los oficiales, como de los interesados en realizar la inscripción.
-
-El Capítulo II intitulado “De las Actas de Nacimiento y Reconocimiento de Hijos o Hijas”, se encuentra conformado por 3 secciones. La Sección Primera, nombrada “De las Inscripciones, Registros y Reconocimientos”, regula el término y los requisitos para llevar a cabo la inscripción de un nacimiento, así como las personas que tienen la obligación de presentarse ante el Oficial del Registro Civil. A su vez, establece la posibilidad de realizar el registro de nacimiento de manera gratuita, cuando se trate de familias en situación de vulnerabilidad.
-
-Por otra parte, en apego a lo establecido por el artículo 264 del Código de Familia para el Estado de Yucatán, esta Sección establece la posibilidad de que la mujer unida en matrimonio o en concubinato, solicite se asiente como padre de su hija o hijo a persona diversa al cónyuge o concubino, siempre que acredite con pruebas biológicas la paternidad del descendiente, o acuda a presentarlo al Registro Civil, acompañada del padre biológico. Con lo anterior se abre la posibilidad de garantizar el derecho de las niñas y niños a recibir el nombre y alimentos de sus padres.
-
-De igual forma, se describen las obligaciones que le corresponden a toda persona que encuentre en situación de abandono a un recién nacido, niña, niño o adolescente, así como las especificaciones necesarias que deberán observar los oficiales del Registro Civil, en razón de la naturaleza del hecho de que se trate, al momento de elaborar el acta que corresponda.
-
-La Sección Segunda, que se titula “Del Orden de los Apellidos” regula, en concordancia con lo establecido en el artículo 253 del Código de Familia para el Estado de Yucatán, la posibilidad de que los progenitores decidan, de común acuerdo, el orden de los apellidos de su primera hija o hijo al momento de acudir a realizar el registro de nacimiento ante el Oficial del Registro Civil. De igual forma, se le otorga esta posibilidad a los progenitores adoptivos, en virtud de que les rigen las mismas normas sobre parentesco consanguíneo.
-
-El acuerdo de los progenitores, respecto del orden de los apellidos, regirá para las demás hijas o hijos del mismo vínculo y, en caso de que no exista acuerdo, el Oficial del Registro Civil procederá a levantar el acta figurando en primer término el apellido paterno.
-
-La Sección Tercera denominada “De los Registros Extemporáneos de Nacimiento” dispone que se debe entender como registro extemporáneo de nacimiento, el que se realice después de los 45 días de haber ocurrido el nacimiento, así como la posibilidad de que los oficiales del Registro Civil, cuando se trate de niñas y niños hasta de siete años de edad, o en su caso, del Director del Registro Civil, cuando se trate del registro de niñas, niños o adolescentes de ocho a 17 años de edad o de personas que hayan cumplido 18 años de edad, autoricen el registro, previo cumplimiento de los requisitos previstos en la Ley para su autorización.
-
-El Capítulo III designado “De las Actas de Adopción”, contiene las formalidades, requisitos y el procedimiento que tendrán que cumplir los oficiales del Registro Civil, para llevar a cabo la inscripción de una adopción, así como los datos y las medidas de cuidado, que tendrán que cumplirse, en razón de las particularidades de este caso.
-
-El Capítulo IV nombrado “De las Actas de Matrimonio”, establece las formalidades y la información necesaria para llevar a cabo el levantamiento del acta de matrimonio y el procedimiento administrativo que deberá realizar el Oficial del Registro Civil, cuando tenga conocimiento de la existencia de algún impedimento por parte de los interesados para contraer matrimonio, mismo que tendrá que resolver el Director del Registro Civil, en un término de 10 días hábiles.
-
-De igual manera, en este Capítulo se destaca la propuesta de anular la posibilidad de que las personas contraigan matrimonio con la comparecencia de una de ellas a través de poder o mandato, en congruencia con lo dispuesto por el artículo 50 del Código de Familia para el Estado de Yucatán, que dispone que el matrimonio es un acto solemne que debe celebrarse ante un Oficial del Registro Civil, con las formalidades que establezca el Código Familia y las demás disposiciones aplicables.
-
-En este sentido, el Oficial del Registro Civil no podrá celebrar un matrimonio sin la comparecencia de ambos contrayentes. Con lo anterior se establecen las bases para que el Oficial del Registro Civil pueda corroborar de manera personal la voluntad de los interesados en contraer matrimonio, y prevenir con ello los casos de matrimonios forzados y la posible trata de personas.
-
-El Capítulo V que se titula “De las Actas de Divorcio”, regula la forma en que se deberá proceder en los diversos casos de divorcio y enfatiza lo relativo al divorcio sin causales, establecido por el Código de Familia para el Estado de Yucatán e incluye las formalidades y los requisitos que deben exhibir los interesados al comparecer ante el Oficial del lugar de su domicilio, para realizar la inscripción de divorcio, ya sea voluntario mediante la vía administrativa o judicial, o sin causales, según sea el caso, y dispone la información y los datos que deberán contener las actas de divorcio.
-
-El Capítulo VI denominado “De las Actas de Defunción”, se encuentra conformado por 2 secciones. La Sección Primera intitulada “De las Defunciones, Inhumaciones, Exhumaciones y Cremaciones”, se establecen los requisitos y formalidades que se deben cubrir para la autorización de una inhumación, exhumación o cremación, tanto para los oficiales del Registro Civil, como para los interesados en realizar la inscripción de dicho acto, así como un plazo de 24 horas para dar a conocer al Registro Civil la noticia del fallecimiento de alguna persona, y las obligadas a dar este aviso.
-
-La Sección Segunda nombrada “De los Registros Extemporáneos de Defunción”, regula la posibilidad de realizar un registro extemporáneo de defunción. En este sentido se establece como plazo el comprendido después de las 24 horas de ocurrido el fallecimiento, y se regulan los requisitos y formalidades que deberán llevar a cabo los interesados.
-
-El Capítulo VII que se designa “De los Libros del Registro Civil”, regula la clasificación de los libros en los cuales se insertarán las actas del estado civil de las personas, elaboradas de acuerdo con la naturaleza de los actos o hechos del estado civil para incluirlas en los libros de: nacimientos, reconocimientos de hijas o hijos, adopciones, matrimonios, divorcios, defunciones, según corresponda y, por último, el relativo a las inscripciones de sentencias. Además, se incluyen las formalidades, requisitos y obligaciones que tendrán que cumplir tanto los oficiales como la Dirección del Registro Civil, para llevar a cabo dicha clasificación.
-
-El Capítulo VIII que se denomina “De las Anotaciones en las Actas del Estado Civil”, establece los procedimientos que tendrán que llevar a cabo los oficiales para anotar todo acto del estado civil relativo a otro que ya esté registrado, e insertarlo en el registro previamente realizado o al margen del acta respectiva, o en hoja adicional que se le anexarán, según sea el caso.
-
-El Capítulo IX señalado como “De la Rectificación de Actas”, previene los supuestos, requisitos y excepciones necesarios para llevar a cabo la modificación o rectificación de las actas expedidas por la Dirección del Registro Civil y delimita la competencia de las autoridades administrativas y judiciales que intervienen en dicho procedimiento.
-
-El Capítulo X nombrado “De los Certificados”, regula la obligación por parte de los oficiales del Registro Civil, de expedir las copias certificadas de las actas del estado civil solicitadas por los interesados, al igual que los requisitos que tendrán que cubrirse para tal efecto y dispone que las certificaciones podrán ser elaboradas y suscritas mediante la Firma Electrónica Acreditada, de conformidad con lo previsto en la Ley sobre el Uso de Medios Electrónicos y Firma Electrónica del Estado de Yucatán y en la Ley de Acceso a la Información Pública para el Estado y los Municipios de Yucatán.
-
-El Capítulo XI titulado “De la Estadística”, establece las formalidades y obligaciones técnicas y procedimentales que debe cumplir la Dirección del Registro Civil, respecto a la estadística que se genere en relación con la totalidad de los actos inscritos en las diversas oficialías de todo el Estado de Yucatán.
-
-Derivado de lo anterior, se establece un término a los oficiales para enviar a la Dirección del Registro Civil, dentro de los primeros 3 días de cada mes, las estadísticas del movimiento generado en la Oficialía a su cargo, en el mes inmediato anterior, en la forma que prevé esta iniciativa de Ley.
-
-El Título Tercero designado como “Organización y Funcionamiento del Registro Civil”, esté se encuentra conformado por 3 capítulos. El Capítulo I que se nombra “De la Dirección y las Oficialías”, establece las disposiciones relativas a la parte orgánica y el funcionamiento de la Dirección y las oficialías, así como los requisitos para poder ser Director y Oficial de la Dirección del Registro Civil, según sea el caso. Además se faculta al Director para coordinar y supervisar el funcionamiento de las oficialías en todo el territorio estatal y para ejercer, en su caso, las facultades y obligaciones conferidas a los oficiales.
-
-El Capítulo II, “De la Inspección de las Oficialías del Registro Civil”, establece que el Registro Civil tendrá inspectores que realizarán visitas de supervisión y vigilancia a las oficialías de la Dirección del Registro Civil. Durante esas visitas, los inspectores deben examinar la integración de los apéndices, la habilitación de los libros, el llenado de las actas, la existencia de duplicados de las actas, los recibos hacendarios relativos al cobro de derechos y depósito de recaudación, el estado de conservación de los archivos, y la remisión del informe estadístico mensual.
-
-De igual forma, se propone que tratándose de auditorías internas, se realice una revisión para verificar si existen indicios de falsificación o alteración de documentos y recibos hacendarios.
-
-El Capítulo III señalado como “De la Administración del Registro Civil”, se establecen las disposiciones indispensables para la administración de los impuestos, derechos, multas y aprovechamientos determinados en la Ley General de Hacienda del Estado de Yucatán y los creados para el sostenimiento de los servicios que presta la Dirección del Registro Civil y dispone que la autoridad hacendaria estatal competente, cuando lo estime conveniente, podrá efectuar visitas de inspección a todas las oficialías, únicamente con relación a la comprobación de sus ingresos.
-
-En cuanto al Título Cuarto denominado “Sanciones”, se encuentra conformado por 2 capítulos. El Capítulo I designado “De las Sanciones de los Servidores Públicos del Registro Civil”, establece las responsabilidades administrativas, civiles o penales, en que pueden incurrir los servidores públicos de la Dirección del Registro Civil, en el ejercicio de su empleo, cargo, o comisión, derivadas del incumplimiento de sus obligaciones. Las sanciones que se prevén son: amonestación por escrito, multa, suspensión en el empleo hasta por un año y, en su caso, destitución del cargo.
-
-El Capítulo II intitulado “De las Infracciones y Sanciones de los Usuarios de los Servicios del Registro Civil”, establece que se consideran infracciones de los usuarios a esta Ley, la realización de trámites de inscripción de actos del estado civil fuera de los plazos previstos por esta Ley y su Reglamento.
-
-Por último, se propone que las infracciones sean sancionadas con multa por el equivalente de 2 a 5 veces el salario mínimo vigente en el Estado. La multa será impuesta, en todo caso, por el Oficial competente ante quién se haya hecho la declaración extemporánea, y la comunicará por escrito al infractor al momento de realizar el trámite de inscripción.
-
-Relativo a lo anterior y a manera de excepción, la multa no se aplicará a la persona que acredite ante el Oficial que la infracción cometida fue debido a una causa grave o independiente de su voluntad.
-
-DÉCIMA.- Por todo lo anterior, los diputados integrantes de esta Comisión Permanente consideramos que es importante contemplar, regular, fortalecer y crear una nueva Ley del Registro Civil del Estado, en virtud de que el proceso de registrar la vida civil de los yucatecos en orden, garantizará y posibilitará la efectividad de sus derechos y correlativamente la exigencia de sus deberes, asimismo constituye un sistema cuya organización, ejercicio y desarrollo es una responsabilidad primordial del Estado.
-
-Por lo expuesto y fundado, los diputados integrantes de ésta Comisión Permanente, en el estudio, análisis y dictamen de la iniciativa de Ley del Registro Civil del Estado de Yucatán, nos pronunciamos a favor con los razonamientos y adecuaciones planteadas.
-
-En tal virtud, con fundamento en los artículos 30 fracción V de la Constitución Política, 18 y 43 fracción I de la Ley de Gobierno del Poder Legislativo y 71 fracción II del Reglamento de la Ley de Gobierno del Poder Legislativo, todos los ordenamientos del Estado de Yucatán, sometemos a consideración del Pleno del Congreso del Estado de Yucatán, el siguiente proyecto de:
-
-LEY DEL REGISTRO CIVIL DEL ESTADO DE YUCATÁN
 
 ### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 
 #### CAPÍTULO ÚNICO · Objeto
 
-Artículo 1.- Esta Ley es de orden público e interés social y tiene por objeto regular la función del Registro Civil en el Estado de Yucatán.
+###### Artículo 1.
+
+Esta Ley es de orden público e interés social y tiene por objeto regular la función del Registro Civil en el Estado de Yucatán.
 
 ###### Artículo 2.
 
@@ -2114,7 +1951,7 @@ Artículo primero.- Se adiciona el párrafo tercero del artículo 113, recorrié
 
 Artículo segundo.- Se adiciona un cuarto párrafo al artículo 57 de la Ley General de Hacienda del Estado de Yucatán, para quedar como sigue:
 
-Artículo transitorio:
+**Artículo transitorio:**
 
 Único. Entrada en Vigor
 
@@ -2460,7 +2297,7 @@ Artículo tercero: se reforma el párrafo primero del artículo 40 de la Ley del
 
 Artículo cuarto: Se derogan las fracciones I y II y se reforma la fracción IV, todas del artículo 66 de la Ley General de Hacienda del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s**
+**Transitorios**
 
 Artículo primero. Entrada en vigor
 
@@ -2512,6 +2349,8 @@ Se reforman los artículos 22, 26 y 64 de la Ley del Registro Civil del Estado d
 
 Se reforma el artículo 3; se reforman las fracciones I y II, y se reforma la fracción III para quedar como párrafo segundo del artículo 13; se adiciona el artículo 17 Bis; se reforma el artículo 21; se reforman las fracciones III, IV, V y VI del artículo 22; se adiciona el artículo 22 Bis; se adiciona un párrafo segundo al artículo 23; se reforma el párrafo primero, se reforman las fracciones II y III, y se adiciona la fracción IV al artículo 26; se reforman los párrafos primero y segundo del artículo 40; se deroga el artículo 43; se adiciona un párrafo segundo al artículo 44; se reforma el párrafo primero, se reforman las fracciones I y VI, y se deroga la fracción IV del artículo 62; se deroga el artículo 63; se reforma la fracción I del artículo 72; se reforma la fracción I del artículo 74; se reforma la fracción I del artículo 89; se adiciona un párrafo tercero al artículo 99; se reforman las fracciones I y II, y se adiciona la fracción III al artículo 105; se reforman las fracciones III y IV, y se adiciona la fracción V del artículo 106; se adicionan los artículos 106 Bis, 106 Ter, 106 Quater, 106 Quinquies, 106 Sexies y 106 Septies; se adiciona un párrafo segundo al artículo 107; se adiciona un párrafo segundo al artículo 115; se reforman el párrafo primero del artículo 117; se reforman los artículos 119 y 120; se reforma la fracción IV al artículo 125; se reforman las fracciones III y IV, y se adiciona la fracción V al artículo 137; todos de la Ley del Registro Civil del Estado de Yucatán. | 747 | 26/04/2024
 
-Artículo 40.- Cuando ambas personas progenitoras acudan ante el Oficial a registrar a su primera hija o hijo, podrán escoger, de común acuerdo, el orden en que se colocarán los apellidos de su descendiente, los cuales corresponderán [única y exclusivamente] al primero o segundo de sus apellidos, [sin posibilidad de crear apellidos compuestos o que se inscriban más de dos apellidos simples de una sola persona]. | | Nota: Esta porción normativa fue invalidada en Sesión de fecha 20 de mayo de 2025, de la Suprema Corte de la Justicia de la Nación, mediante Acción de Inconstitucionalidad 115/2024.
+Artículo 40.- Cuando ambas personas progenitoras acudan ante el Oficial a registrar a su primera hija o hijo, podrán escoger, de común acuerdo, el orden en que se colocarán los apellidos de su descendiente, los cuales corresponderán [única y exclusivamente] al primero o segundo de sus apellidos, [sin posibilidad de crear apellidos compuestos o que se inscriban más de dos apellidos simples de una sola persona].
+
+*Nota: Esta porción normativa fue invalidada en Sesión de fecha 20 de mayo de 2025, de la Suprema Corte de la Justicia de la Nación, mediante Acción de Inconstitucionalidad 115/2024.*
 
 Se reforma el párrafo primero del artículo 40 de la Ley del Registro Civil del Estado de Yucatán. | 137 | 24/12/2025

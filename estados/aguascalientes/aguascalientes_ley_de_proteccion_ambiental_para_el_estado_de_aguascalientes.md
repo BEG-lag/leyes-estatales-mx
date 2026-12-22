@@ -8,8 +8,9 @@ articles: 244
 source: https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/2491
 publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-05-04'
 ---
 
 # Ley de Proteccion Ambiental para el Estado de Aguascalientes

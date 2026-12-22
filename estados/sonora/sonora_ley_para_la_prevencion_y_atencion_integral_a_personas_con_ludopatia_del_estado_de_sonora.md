@@ -3,9 +3,10 @@ title: Ley para la Prevención y Atención Integral a Personas con Ludopatía de
 slug: sonora_ley_para_la_prevencion_y_atencion_integral_a_personas_con_ludopatia_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2017-08-15'
+last_reform: '2017-06-22'
 articles: 40
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/_du6l9DneOh5WfkdNKe6nOXs8eJpEbGb.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: publicado
@@ -321,7 +322,7 @@ A P E N D I C E
 
 LEY No. 189; B. 0. No.106, Sección I, de fecha 22 de junio de 2017.
 
-Í N D I C E
+ÍNDICE
 
 LEY PARA LA PREVENCIÓN Y ATENCIÓN INTEGRAL A PERSONAS CON LUDOPATÍA DEL ESTADO DE SONORA 7
 

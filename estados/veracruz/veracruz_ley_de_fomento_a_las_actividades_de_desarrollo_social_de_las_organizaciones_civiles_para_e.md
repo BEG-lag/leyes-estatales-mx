@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-02-09'
 ---
 
 # Ley de Fomento a las Actividades de Desarrollo Social de las Organizaciones Civiles para el Estado de Veracruz de Ignacio Llave

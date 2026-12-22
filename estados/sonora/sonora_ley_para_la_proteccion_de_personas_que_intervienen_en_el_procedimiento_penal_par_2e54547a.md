@@ -3,9 +3,10 @@ title: Ley Para la Protección de Personas que Intervienen en el Procedimiento P
 slug: sonora_ley_para_la_proteccion_de_personas_que_intervienen_en_el_procedimiento_penal_par_2e54547a
 kind: ley
 jurisdiction: Sonora
-last_reform: '2017-09-26'
+last_reform: '2017-08-03'
 articles: 29
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/3XSjc1qpDcLrilv6vitSzu6HHFDa5vd.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: publicado
@@ -435,7 +436,7 @@ ARTÍCULO PRIMERO.- La presente Ley entrará en vigor, previa su publicación en
 
 SEGUNDO.- Se derogan todas las disposiciones que contravengan la presente Ley.
 
-TRANSITORIO DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -445,7 +446,7 @@ LEY 83.- B.O. Edición Especial, de fecha 11 de Diciembre de 2015.
 
 DECRETO No. 148; B. O. No. 10, sección III, de fecha 03 de agosto de 2017, que reforman los artículos 28, párrafo primero, y 29, párrafo primero.
 
-I N D I C E
+INDICE
 
 LEY PARA LA PROTECCIÓN DE PERSONAS
 

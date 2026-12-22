@@ -3,9 +3,10 @@ title: Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Morel
 slug: morelos_ley_organica_del_tribunal_de_justicia_administrativa_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2024-10-29'
+last_reform: '2024-06-14'
 articles: 90
 source: https://marcojuridico.morelos.gob.mx/documentos/2822/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
 audit: publicado
@@ -29,7 +30,7 @@ Las instalaciones del Tribunal son inviolables y por tanto queda prohibido el ac
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 3448, publicado en el Periódico Oficial “Tierra y Libertad” No. 5629 de fecha 2018/08/31. Vigencia 2018/09/01. Antes decía: El Tribunal de Justicia Administrativa cuenta con las facultades, competencia y organización que establece la Constitución Política de los Estados Unidos Mexicanos, la particular del Estado, la Ley de Justicia Administrativa del Estado de Morelos y esta Ley; forma parte del Sistema Estatal Anticorrupción y está dotado de plena jurisdicción, autonomía e imperio suficiente para hacer cumplir sus determinaciones.*
 
-Las resoluciones que emitan las Salas de Instrucción, las Salas Especializadas, el Pleno Especializado en Responsabilidades Administrativas o el Pleno del Tribunal deberán apegarse a los principios de legalidad, máxima publicidad, respeto a los derechos humanos, verdad material, razonabilidad, proporcionalidad, presunción de inocencia, tipicidad y debido proceso.
+*Las resoluciones que emitan las Salas de Instrucción, las Salas Especializadas, el Pleno Especializado en Responsabilidades Administrativas o el Pleno del Tribunal deberán apegarse a los principios de legalidad, máxima publicidad, respeto a los derechos humanos, verdad material, razonabilidad, proporcionalidad, presunción de inocencia, tipicidad y debido proceso.*
 
 ###### Artículo 2.
 
@@ -83,7 +84,7 @@ XIX. Visitaduría: a la Visitaduría del Tribunal de Justicia Administrativa del
 
 *REFORMA VIGENTE.- Reformadas las fracciones XV y XVI, por artículo primero del Decreto No. 2591, publicado en el Periódico Oficial “Tierra y Libertad” No. 5579 de fecha 2018/02/16. Vigencia 2018/02/16. Antes decía: XV. Salas de Instrucción, a las Salas Primera, Segunda y Tercera que integran el Tribunal de Justicia Administrativa;*
 
-XVI. Salas Especializadas, a las Salas Cuarta y Quinta también integrantes del Tribunal de Justicia Administrativa;
+*XVI. Salas Especializadas, a las Salas Cuarta y Quinta también integrantes del Tribunal de Justicia Administrativa;*
 
 ###### Artículo 3 Bis.
 
@@ -99,7 +100,7 @@ Además de las atribuciones y competencias señaladas en los artículos 18 y 25 
 
 El Tribunal estará integrado por siete Magistrados, actuará y estará organizado de la siguiente manera:
 
-I. En siete salas de las cuales cinco serán Salas de Instrucción y dos serán Salas Especializadas, teniendo éstas últimas competencias exclusivas en responsabilidades administrativas y así como en aquellos actos que deriven del órgano técnico de fiscalización, auditoría y control del Congreso del Estado, pudiendo auxiliar, previo acuerdo del Pleno y en caso de requerirse, en las demás materias; dicho acuerdo deberá ser publicado en el Periódico Oficial;
+I. En siete salas de las cuales cinco serán Salas de Instrucción y dos serán Salas Especializadas, teniendo éstas últimas competencias exclusivas en responsabilidades administrativas y así como en aquellos actos que deriven del órgano técnico de fiscalización, auditoría y control del Congreso del Estado, pudiendo auxiliar, previo acuerdo del Pleno y en caso de requerirse, en las demás materias; dicho acuerdo deberá ser publicado en el Periódico Oficial;
 
 II. Un Pleno Especializado, que estará integrado por cuatro Magistrados, y
 
@@ -111,23 +112,23 @@ III. El Pleno, integrado por el total de los Magistrados. En caso de excusa o re
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 3448, publicado en el Periódico Oficial “Tierra y Libertad” No. 5629 de fecha 2018/08/31. Vigencia 2018/09/01. Antes decía: El Tribunal estará integrado por siete Magistrados, actuará y estará organizado de la siguiente manera:*
 
-I. En siete salas de las cuales cinco serán Salas de Instrucción y dos serán Salas Especializadas, teniendo éstas últimas competencia exclusiva en responsabilidades administrativas, pudiendo auxiliar, previo acuerdo del Pleno y en caso de requerirse, en las demás materias; dicho acuerdo deberá ser publicado en el Periódico Oficial;
+*I. En siete salas de las cuales cinco serán Salas de Instrucción y dos serán Salas Especializadas, teniendo éstas últimas competencia exclusiva en responsabilidades administrativas, pudiendo auxiliar, previo acuerdo del Pleno y en caso de requerirse, en las demás materias; dicho acuerdo deberá ser publicado en el Periódico Oficial;*
 
-II. Un Pleno Especializado, que estará integrado por cinco Magistrados, y
+*II. Un Pleno Especializado, que estará integrado por cinco Magistrados, y*
 
-III. El Pleno, integrado por el total de los Magistrados.
+*III. El Pleno, integrado por el total de los Magistrados.*
 
-En caso de excusa o recusación de uno de los Magistrados, el Pleno y el Pleno Especializado se integrarán en términos del artículo 16 de esta Ley.
+*En caso de excusa o recusación de uno de los Magistrados, el Pleno y el Pleno Especializado se integrarán en términos del artículo 16 de esta Ley.*
 
 *REFORMA SIN VIGENCIA.- Reformado por el artículo cuarto del Decreto No. 2589, publicado en el Periódico Oficial “Tierra y Libertad” número 5578 de fecha 2018/02/15. Antes decía: El Tribunal estará integrado por cinco Magistrados, actuará y estará organizado de la siguiente manera:*
 
-I. En cinco salas de las cuales tres serán Salas de Instrucción y dos serán Salas Especializadas teniendo éstas últimas, competencia exclusiva en responsabilidades administrativas, pudiendo auxiliar, previo acuerdo del Pleno y en caso de requerirse, en las demás materias; dicho acuerdo deberá ser publicado en el Periódico Oficial;
+*I. En cinco salas de las cuales tres serán Salas de Instrucción y dos serán Salas Especializadas teniendo éstas últimas, competencia exclusiva en responsabilidades administrativas, pudiendo auxiliar, previo acuerdo del Pleno y en caso de requerirse, en las demás materias; dicho acuerdo deberá ser publicado en el Periódico Oficial;*
 
-II. Un Pleno Especializado, que estará integrado por tres Magistrados, y
+*II. Un Pleno Especializado, que estará integrado por tres Magistrados, y*
 
-III. El Pleno, integrado por el total de los Magistrados.
+*III. El Pleno, integrado por el total de los Magistrados.*
 
-En caso de excusa o recusación de uno de los Magistrados, el Pleno y el Pleno Especializado se integrarán en términos del artículo 16 de esta Ley.
+*En caso de excusa o recusación de uno de los Magistrados, el Pleno y el Pleno Especializado se integrarán en términos del artículo 16 de esta Ley.*
 
 \- OBSERVACIÓN GENERAL.- En el Decreto 2589 publicado en el POEM 5578 de fecha 2018/02/15, el artículo cuarto no menciona esta reforma, no obstante, en el contenido si está contemplada, considerando que existe un error sin que hasta la fecha exista Fe de Erratas al respecto.
 
@@ -151,13 +152,13 @@ Ninguna persona que haya sido nombrada Magistrado del Tribunal podrá volver a o
 
 Al término de su respectivo encargo, los Magistrados tendrán derecho a un haber por retiro, conforme lo establezca la Constitución y el Pleno del Tribunal de Justicia Administrativa.
 
-El retiro forzoso del cargo se producirá en los mismos términos que para los Magistrados del Tribunal Superior de Justicia.
+El retiro forzoso del cargo se producirá en los mismos términos que para los Magistrados del Tribunal Superior de Justicia.
 
 Los magistrados en retiro, no podrán actuar como abogados, representantes procesales, ejercer cargo público o litigar en cualquier proceso judicial en el que pudieran hacer uso indebido de información privilegiada que hayan obtenido con motivo del ejercicio de sus funciones los siguientes dos años, contados a partir de la terminación de su periodo constitucional. El pleno determinará lo conducente en relación a este impedimento. El Presidente del Tribunal hará del conocimiento de la Dirección de Profesiones este impedimento, para los efectos correspondientes.
 
 Los profesionistas que hayan ocupado el cargo de magistrado del Tribunal de Justicia Administrativa, conservarán dentro de las instalaciones del mismo la denominación de magistrado.
 
-La Secretaría General del Tribunal, llevará un libro de registro con fotografía de quienes hayan ocupado el cargo de magistrado, quienes tendrán derecho a que se les expida su acreditación como magistrados en retiro.
+La Secretaría General del Tribunal, llevará un libro de registro con fotografía de quienes hayan ocupado el cargo de magistrado, quienes tendrán derecho a que se les expida su acreditación como magistrados en retiro.
 
 *NOTAS:*
 
@@ -173,9 +174,9 @@ Quedan exceptuados de esta disposición, la docencia y los cargos honoríficos e
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 3448, publicado en el Periódico Oficial “Tierra y Libertad” No. 5629 de fecha 2018/08/31. Vigencia 2018/09/01. Antes decía: Durante el ejercicio de su encargo, los Magistrados, Secretario General, Secretarios de Acuerdos, Secretarios de Estudio y Cuenta, Actuarios y Oficiales Judiciales, no podrán desempeñar otro puesto o empleo público o privado, ni ejercer la abogacía sino en causa propia.*
 
-El incumplimiento de esta disposición será causa de separación de su encargo.
+*El incumplimiento de esta disposición será causa de separación de su encargo.*
 
-Quedan exceptuados de esta disposición, la docencia y los cargos honoríficos en asociaciones de carácter cultural o de beneficencia y cuyo desempeño no perjudique las funciones propias del Tribunal. En ningún momento, podrán recibir remuneración alguna por éstas actividades.
+*Quedan exceptuados de esta disposición, la docencia y los cargos honoríficos en asociaciones de carácter cultural o de beneficencia y cuyo desempeño no perjudique las funciones propias del Tribunal. En ningún momento, podrán recibir remuneración alguna por éstas actividades.*
 
 ###### Artículo 11.
 
@@ -197,7 +198,7 @@ El Presidente durará en el cargo dos años.
 
 *REFORMA SIN VIGENCIA.- Se reforma por el artículo cuarto del Decreto No. 2589, publicado en el Periódico Oficial “Tierra y Libertad” número 5578 de fecha 2018/02/15. Antes decía: La Presidencia del Tribunal será rotativa entre los Magistrados de las Salas, en los términos de esta Ley y su Reglamento.*
 
-El Presidente durará en el cargo dos años, al término del cual, pasará la Presidencia al Magistrado que por número consecutivo le corresponda.
+*El Presidente durará en el cargo dos años, al término del cual, pasará la Presidencia al Magistrado que por número consecutivo le corresponda.*
 
 ###### Artículo 13.
 
@@ -209,13 +210,13 @@ En esta misma sesión, llegado el caso, el Presidente saliente entregará la Pre
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 3448, publicado en el Periódico Oficial “Tierra y Libertad” No. 5629 de fecha 2018/08/31. Vigencia 2018/09/01. Antes decía: En el último día hábil del mes de diciembre de cada año, el Tribunal celebrará sesión solemne en la que el Presidente en funciones rendirá el informe anual correspondiente. El informe deberá de ser publicado en el Boletín Electrónico del Tribunal y se remitirá al Ejecutivo estatal para su publicación en el Periódico Oficial.*
 
-En esta misma sesión, llegado el caso, el Presidente saliente entregará la Presidencia al Magistrado que haya resultado electo Presidente del Tribunal, tomándole la protesta de ley.
+*En esta misma sesión, llegado el caso, el Presidente saliente entregará la Presidencia al Magistrado que haya resultado electo Presidente del Tribunal, tomándole la protesta de ley.*
 
 *OBSERVACIÓN GENERAL.- El artículo primero del Decreto No. 3448 arriba mencionado establece que se reforma el presente artículo, sin embargo, el texto a modificar quedó en los mismos términos señalados con la reforma del Decreto No. 2589, publicado en el Periódico Oficial “Tierra y Libertad” número 5578 de fecha 2018/02/15. No encontrándose fe de erratas a la fecha*
 
 *REFORMA SIN VIGENCIA.- Reformado por el artículo cuarto del Decreto No. 2589, publicado en el Periódico Oficial “Tierra y Libertad” número 5578 de fecha 2018/02/15. Antes decía: En el último día hábil del mes de diciembre de cada año, el Tribunal celebrará sesión solemne en la que el Presidente en funciones rendirá el informe anual correspondiente. El informe deberá de ser publicado en el Boletín Electrónico del Tribunal y se remitirá al Ejecutivo estatal para su publicación en el Periódico Oficial.*
 
-En esta misma sesión, llegado el caso, el Presidente saliente entregará la Presidencia al Magistrado que por orden consecutivo le corresponda, tomándole la protesta de ley.
+*En esta misma sesión, llegado el caso, el Presidente saliente entregará la Presidencia al Magistrado que por orden consecutivo le corresponda, tomándole la protesta de ley.*
 
 ###### Artículo 14.
 
@@ -343,7 +344,7 @@ Las sesiones del Pleno en las que se traten asuntos jurisdiccionales serán púb
 
 El Pleno sesionará una vez por semana o cuantas veces sea necesario a consideración de sus integrantes, de acuerdo con el calendario anual aprobado por el mismo Pleno; debiendo de ser publicado en el Periódico Oficial.
 
-Las sesiones del Pleno se desarrollarán conforme a las reglas establecidas en el Reglamento. Incluso podrán desarrollarse sin la presencia física de los magistrados integrantes, mediante el uso de medios remotos de comunicación o plataformas digitales que la tecnología permita, como videoconferencias, audioconferencias o cualquier otro medio conocido que permita una presencia virtual interactiva y en tiempo real, debiendo hacerse constar todo ello en el acta correspondiente.
+Las sesiones del Pleno se desarrollarán conforme a las reglas establecidas en el Reglamento. Incluso podrán desarrollarse sin la presencia física de los magistrados integrantes, mediante el uso de medios remotos de comunicación o plataformas digitales que la tecnología permita, como videoconferencias, audioconferencias o cualquier otro medio conocido que permita una presencia virtual interactiva y en tiempo real, debiendo hacerse constar todo ello en el acta correspondiente.
 
 *NOTAS:*
 
@@ -361,7 +362,7 @@ II. Expedir, modificar y dejar sin efectos el Reglamento;
 
 III. Llevar a cabo la elección del Presidente del Tribunal en los términos de la presente Ley;
 
-IV. Nombrar y remover a los funcionarios y demás servidores públicos del Tribunal, así́ como formular y aprobar o rechazar los nombramientos y remociones propuestas por los Magistrados;
+IV. Nombrar y remover a los funcionarios y demás servidores públicos del Tribunal, así como formular y aprobar o rechazar los nombramientos y remociones propuestas por los Magistrados;
 
 V. Conceder licencia a los Magistrados, Secretarios, Actuarios y demás servidores públicos del Tribunal, de las Salas de Instrucción, de las Salas Especializadas y del Pleno Especializado, en los términos previstos en esta Ley y el Reglamento;
 
@@ -433,17 +434,17 @@ IV. Los demás asuntos cuyo conocimiento corresponda al Tribunal, en los términ
 
 *REFORMA VIGENTE.- Se reforma el artículo 18 inciso A), fracción IV del presente ordenamiento, por Artículo Segundo dispositivo del Decreto No. 1963, publicado en el Periódico Oficial “Tierra y Libertad” número 6319, de fecha 2024/06/14. Vigencia: 2024/06/15. Antes decía: Artículo 18.- …*
 
-A) …
+*A) …*
 
-I. a la III. …
+*I. a la III. …*
 
-IV. Nombrar y remover a los funcionarios y demás servidores públicos del Tribunal, a excepción de los integrantes del órgano interno de control, así como formular y aprobar o rechazar los nombramientos y remociones propuestas por los Magistrados;
+*IV. Nombrar y remover a los funcionarios y demás servidores públicos del Tribunal, a excepción de los integrantes del órgano interno de control, así como formular y aprobar o rechazar los nombramientos y remociones propuestas por los Magistrados;*
 
-V. a la XVI. …
+*V. a la XVI. …*
 
-B) …
+*B) …*
 
-I. a la IV. …
+*I. a la IV. …*
 
 *REFORMA VIGENTE.- Adicionado un párrafo a la fracción I por artículo único del Decreto No. 3430, publicado en el Periódico Oficial “Tierra y Libertad” No. 5637 de fecha 2018/09/26. Vigencia 2018/09/27*
 
@@ -451,77 +452,77 @@ I. a la IV. …
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 3448, publicado en el Periódico Oficial “Tierra y Libertad” No. 5629 de fecha 2018/08/31. Vigencia 2018/09/01. Antes decía: Son atribuciones y competencias del Pleno:*
 
-A) Atribuciones:
+*A) Atribuciones:*
 
-I. Aprobar el proyecto de presupuesto de egresos, que será remitido al Ejecutivo;
+*I. Aprobar el proyecto de presupuesto de egresos, que será remitido al Ejecutivo;*
 
-II. Expdir, modificar y dejar sin efectos el Reglamento;
+*II. Expdir, modificar y dejar sin efectos el Reglamento;*
 
-III. Llevar a cabo la elección del Presidente del Tribunal en los términos de la presente Ley;
+*III. Llevar a cabo la elección del Presidente del Tribunal en los términos de la presente Ley;*
 
-IV. Nombrar y remover a los funcionarios y demás servidores públicos del Tribunal, formular y aprobar o rechazar los nombramientos y remociones propuestas por los Magistrados;
+*IV. Nombrar y remover a los funcionarios y demás servidores públicos del Tribunal, formular y aprobar o rechazar los nombramientos y remociones propuestas por los Magistrados;*
 
-V. Conceder licencia a los Magistrados, Secretarios, Actuarios y demás servidores públicos del Tribunal, de las Salas de Instrucción, de las Salas Especializadas y del Pleno Especializado, en los términos previstos en esta Ley y el Reglamento;
+*V. Conceder licencia a los Magistrados, Secretarios, Actuarios y demás servidores públicos del Tribunal, de las Salas de Instrucción, de las Salas Especializadas y del Pleno Especializado, en los términos previstos en esta Ley y el Reglamento;*
 
-VI. Dictar las medidas administrativas necesarias para el despacho pronto y expedito de los asuntos;
+*VI. Dictar las medidas administrativas necesarias para el despacho pronto y expedito de los asuntos;*
 
-VII. Tomar la protesta legal de los servidores públicos del Tribunal;
+*VII. Tomar la protesta legal de los servidores públicos del Tribunal;*
 
-VIII. Imponer al personal las sanciones señaladas en esta la Ley, previo procedimiento disciplinario que se siga conforme a las disposiciones del Reglamento;
+*VIII. Imponer al personal las sanciones señaladas en esta la Ley, previo procedimiento disciplinario que se siga conforme a las disposiciones del Reglamento;*
 
-IX. Acordar la suspensión de labores del Tribunal, en los casos en que esta Ley no lo determine expresamente;
+*IX. Acordar la suspensión de labores del Tribunal, en los casos en que esta Ley no lo determine expresamente;*
 
-X. Nombrar y remover al personal eventual que requieran las necesidades del Tribunal, procurando que aquellos servicios que no estén relacionados con la administración de justicia puedan contratarse con prestadores de servicios establecidos en el estado de Morelos;
+*X. Nombrar y remover al personal eventual que requieran las necesidades del Tribunal, procurando que aquellos servicios que no estén relacionados con la administración de justicia puedan contratarse con prestadores de servicios establecidos en el estado de Morelos;*
 
-XI. Dictar acuerdos generales para el mejor desempeño y despacho de los asuntos jurisdiccionales y administrativos;
+*XI. Dictar acuerdos generales para el mejor desempeño y despacho de los asuntos jurisdiccionales y administrativos;*
 
-XII. Acordar la celebración de toda clase de actos jurídicos necesarios para el buen funcionamiento del Tribunal;
+*XII. Acordar la celebración de toda clase de actos jurídicos necesarios para el buen funcionamiento del Tribunal;*
 
-XIII. Aprobar el presupuesto de egresos y la cuenta pública anual, de conformidad con lo aprobado por el Congreso del Estado para el ejercicio fiscal correspondiente; cumpliendo con el sistema de planeación democrática del desarrollo y las normas de contabilidad gubernamental y disciplina financiera, de conformidad con la normativa aplicable, debiendo de ser publicados en el Periódico Oficial;
+*XIII. Aprobar el presupuesto de egresos y la cuenta pública anual, de conformidad con lo aprobado por el Congreso del Estado para el ejercicio fiscal correspondiente; cumpliendo con el sistema de planeación democrática del desarrollo y las normas de contabilidad gubernamental y disciplina financiera, de conformidad con la normativa aplicable, debiendo de ser publicados en el Periódico Oficial;*
 
-XIV. Cada dos años presentar el diagnóstico cualitativo y cuantitativo sobre el trabajo de las Salas de Instrucción en materia de responsabilidades administrativas, el cual deberá ser remitido para su consideración al Comité Coordinador del Sistema Estatal Anticorrupción, y
+*XIV. Cada dos años presentar el diagnóstico cualitativo y cuantitativo sobre el trabajo de las Salas de Instrucción en materia de responsabilidades administrativas, el cual deberá ser remitido para su consideración al Comité Coordinador del Sistema Estatal Anticorrupción, y*
 
-XV. Realizar la adscripción de las Salas Especializadas y del Pleno Especializado por cuando menos el voto favorable de al menos cinco magistrados, y
+*XV. Realizar la adscripción de las Salas Especializadas y del Pleno Especializado por cuando menos el voto favorable de al menos cinco magistrados, y*
 
-XVI. Las demás que determinen las Leyes.
+*XVI. Las demás que determinen las Leyes.*
 
-B) Competencias:
+*B) Competencias:*
 
-I. Fijar la jurisprudencia del Tribunal;
+*I. Fijar la jurisprudencia del Tribunal;*
 
-II. Resolver los asuntos sometidos a su jurisdicción, por lo que conocerá de:
+*II. Resolver los asuntos sometidos a su jurisdicción, por lo que conocerá de:*
 
-a) Los juicios que se promuevan en contra de cualquier acto, omisión, resolución o actuación de carácter administrativo o fiscal que, en el ejercicio de sus funciones, dicten, ordenen, ejecuten o pretendan ejecutar las dependencias que integran la Administración Pública Estatal o Municipal, sus organismos auxiliares estatales o municipales, en perjuicio de los particulares;
+*a) Los juicios que se promuevan en contra de cualquier acto, omisión, resolución o actuación de carácter administrativo o fiscal que, en el ejercicio de sus funciones, dicten, ordenen, ejecuten o pretendan ejecutar las dependencias que integran la Administración Pública Estatal o Municipal, sus organismos auxiliares estatales o municipales, en perjuicio de los particulares;*
 
-b) Los juicios que se promuevan contra la resolución negativa ficta recaída a una instancia o petición de un particular. Se entenderá que se configura la resolución negativa ficta cuando las autoridades estatales o municipales o sus organismos descentralizados, no den respuesta a una petición o instancia de un particular en el término que la Ley señale o a falta de éste en el de treinta días hábiles, contados a partir del día siguiente a aquel en que se haya formulado la petición. La demanda podrá interponerse en cualquier tiempo, mientras no se produzca la resolución expresa;
+*b) Los juicios que se promuevan contra la resolución negativa ficta recaída a una instancia o petición de un particular. Se entenderá que se configura la resolución negativa ficta cuando las autoridades estatales o municipales o sus organismos descentralizados, no den respuesta a una petición o instancia de un particular en el término que la Ley señale o a falta de éste en el de treinta días hábiles, contados a partir del día siguiente a aquel en que se haya formulado la petición. La demanda podrá interponerse en cualquier tiempo, mientras no se produzca la resolución expresa;*
 
-c) Los juicios en que se pida la declaración de afirmativa ficta, en los casos en que así proceda conforme a la ley rectora del acto. En estos casos para que proceda la declaración, el actor deberá acompañar a su demanda, el escrito de solicitud de la pretensión deducida frente a la autoridad administrativa y el escrito en el que solicite la certificación de que se produjo la afirmativa ficta;
+*c) Los juicios en que se pida la declaración de afirmativa ficta, en los casos en que así proceda conforme a la ley rectora del acto. En estos casos para que proceda la declaración, el actor deberá acompañar a su demanda, el escrito de solicitud de la pretensión deducida frente a la autoridad administrativa y el escrito en el que solicite la certificación de que se produjo la afirmativa ficta;*
 
-d) Los juicios en los que se reclame responsabilidad patrimonial objetiva y directa al Estado, conforme a la Ley de la materia;
+*d) Los juicios en los que se reclame responsabilidad patrimonial objetiva y directa al Estado, conforme a la Ley de la materia;*
 
-e) Las controversias que se susciten por la interpretación, cumplimiento, rescisión o terminación de los contratos de naturaleza administrativa o los que deriven de la Ley de Obra Pública y Servicios relacionados con la misma del Estado de Morelos, o de la Ley Sobre Adquisiciones, Enajenaciones, Arrendamientos y Prestación de Servicios del Poder Ejecutivo del Estado Libre y Soberano de Morelos, o de los Reglamentos Municipales en dichas materias;
+*e) Las controversias que se susciten por la interpretación, cumplimiento, rescisión o terminación de los contratos de naturaleza administrativa o los que deriven de la Ley de Obra Pública y Servicios relacionados con la misma del Estado de Morelos, o de la Ley Sobre Adquisiciones, Enajenaciones, Arrendamientos y Prestación de Servicios del Poder Ejecutivo del Estado Libre y Soberano de Morelos, o de los Reglamentos Municipales en dichas materias;*
 
-f) Conforme a lo establecido en el artículo 123, apartado B, fracción XIII de la Constitución Política de los Estados Unidos Mexicanos, conocerá de los juicios promovidos por los miembros de las instituciones de seguridad pública, derivados de su relación administrativa con el Estado y los Ayuntamientos, en contra de las sentencias definitivas mediante las que se imponen correctivos disciplinarios y sanciones impuestas por los Consejos de Honor y Justicia, con excepción de las responsabilidades administrativas graves previstas en la Ley General de Responsabilidades Administrativas;
+*f) Conforme a lo establecido en el artículo 123, apartado B, fracción XIII de la Constitución Política de los Estados Unidos Mexicanos, conocerá de los juicios promovidos por los miembros de las instituciones de seguridad pública, derivados de su relación administrativa con el Estado y los Ayuntamientos, en contra de las sentencias definitivas mediante las que se imponen correctivos disciplinarios y sanciones impuestas por los Consejos de Honor y Justicia, con excepción de las responsabilidades administrativas graves previstas en la Ley General de Responsabilidades Administrativas;*
 
-g) Derogada;
+*g) Derogada;*
 
-h) Derogada;
+*h) Derogada;*
 
-i) De las controversias vinculadas con la probable violación al derecho de los servidores públicos de elección popular cuyo periodo ha concluido, de recibir las remuneraciones que en derecho les corresponda, por el desempeño de un encargo de elección popular cuando el periodo de su ejercicio ya ha concluido;
+*i) De las controversias vinculadas con la probable violación al derecho de los servidores públicos de elección popular cuyo periodo ha concluido, de recibir las remuneraciones que en derecho les corresponda, por el desempeño de un encargo de elección popular cuando el periodo de su ejercicio ya ha concluido;*
 
-j) Los asuntos cuya resolución esté reservada al Tribunal conforme a la normativa aplicable, y
+*j) Los asuntos cuya resolución esté reservada al Tribunal conforme a la normativa aplicable, y*
 
-k) En caso de asuntos que afecten a particulares y que sean sometidos a su jurisdicción, suplir la deficiencia de la queja;
+*k) En caso de asuntos que afecten a particulares y que sean sometidos a su jurisdicción, suplir la deficiencia de la queja;*
 
-III. Establecer las reglas para la distribución de los asuntos entre las Salas de instrucción, y
+*III. Establecer las reglas para la distribución de los asuntos entre las Salas de instrucción, y*
 
-IV. Los demás que determinen las Leyes.
+*IV. Los demás que determinen las Leyes.*
 
 *OBSERVACIÓN GENERAL.- El artículo primero del Decreto No. 3448, publicado en el Periódico Oficial “Tierra y Libertad” No. 5629 de fecha 2018/08/31. Vigencia 2018/09/0, establece una reforma al artículo 18, entre la cual se contempla una modificación al inciso A) con todas sus fracciones, de las cuales se duplica la fracción XV. No encontrándose fe de erratas a la fecha.*
 
 *REFORMA SIN VIGENCIA.- Derogados los incisos g) y h) de la fracción II del apartado B,, por artículo segundo del Decreto No. 2591, publicado en el Periódico Oficial “Tierra y Libertad” No. 5579 de fecha 2018/02/16. Vigencia 2018/02/16. Antes decía: g) La aprobación de los convenios debidamente ratificados que lleguen a celebrarse con motivo de un acuerdo conciliatorio entre las partes para elevarlos a categoría de cosa juzgada*
 
-h) Las jurisdicciones voluntarias relacionadas con los convenios de terminación de la resolución administrativa para elevarlos a categoría de cosa juzgada;
+*h) Las jurisdicciones voluntarias relacionadas con los convenios de terminación de la resolución administrativa para elevarlos a categoría de cosa juzgada;*
 
 *REFORMA SIN VIGENCIA.- Fe de erratas publicada en el Periódico Oficial “Tierra y Libertad” No. 5549 de fecha 2017/11/15.*
 
@@ -547,25 +548,25 @@ El Pleno Especializado desarrollará las sesiones en los términos previstos par
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 3448, publicado en el Periódico Oficial “Tierra y Libertad” No. 5629 de fecha 2018/08/31. Vigencia 2018/09/01. Antes decía: El Pleno Especializado se integrará por cuatro Magistrados de las Salas de Instrucción y un Magistrado de Sala Especializada, exceptuando al Magistrado de Sala Especializada que haya dictado la resolución en primera instancia de que se trate.*
 
-El Presidente del Pleno no integrará el Pleno Especializado. El Pleno designará por la mayoría de votos de sus integrantes al Presidente del Pleno Especializado y a los cuatro Magistrados de las Salas de Instrucción para que integren el Pleno Especializado junto con los Magistrados de las Salas Especializadas, quienes lo harán de manera rotativa, excluyendo en todo momento, al Magistrado que haya resuelto en primera instancia.
+*El Presidente del Pleno no integrará el Pleno Especializado. El Pleno designará por la mayoría de votos de sus integrantes al Presidente del Pleno Especializado y a los cuatro Magistrados de las Salas de Instrucción para que integren el Pleno Especializado junto con los Magistrados de las Salas Especializadas, quienes lo harán de manera rotativa, excluyendo en todo momento, al Magistrado que haya resuelto en primera instancia.*
 
-Los nombramientos que realice el Pleno del Tribunal sobre los Magistrados de las Salas de Instrucción para integrar el Pleno Especializado serán por tiempo indefinido, hasta que el Presidente del Tribunal proponga otra votación y se resuelva por la mayoría del Pleno del Tribunal.
+*Los nombramientos que realice el Pleno del Tribunal sobre los Magistrados de las Salas de Instrucción para integrar el Pleno Especializado serán por tiempo indefinido, hasta que el Presidente del Tribunal proponga otra votación y se resuelva por la mayoría del Pleno del Tribunal.*
 
-Las sesiones del Pleno Especializado serán válidas con la concurrencia de la mayoría de sus miembros.
+*Las sesiones del Pleno Especializado serán válidas con la concurrencia de la mayoría de sus miembros.*
 
-Las decisiones del Pleno Especializado se tomarán por unanimidad o mayoría de votos.
+*Las decisiones del Pleno Especializado se tomarán por unanimidad o mayoría de votos.*
 
-Cuando no se alcance la mayoría por la ausencia temporal de alguno de los Magistrados, el asunto que se discutiría en la sesión, se aplazará para la sesión del Pleno subsiguiente.
+*Cuando no se alcance la mayoría por la ausencia temporal de alguno de los Magistrados, el asunto que se discutiría en la sesión, se aplazará para la sesión del Pleno subsiguiente.*
 
-Solo en los casos que no se pueda lograr la mayoría en la discusión y aprobación de un proyecto de sentencia por la falta absoluta, temporal o por excusa de alguno de los Magistrados, el Pleno deberá habilitar a un Secretario de las Salas Especializadas que cumpla con los requisitos señalados en el artículo 6 de esta Ley, que permite efectuar las deliberaciones correspondientes y resolver la votación.
+*Solo en los casos que no se pueda lograr la mayoría en la discusión y aprobación de un proyecto de sentencia por la falta absoluta, temporal o por excusa de alguno de los Magistrados, el Pleno deberá habilitar a un Secretario de las Salas Especializadas que cumpla con los requisitos señalados en el artículo 6 de esta Ley, que permite efectuar las deliberaciones correspondientes y resolver la votación.*
 
-El Pleno Especializado desarrollará las sesiones en los términos previstos para el Pleno del Tribunal y en lo no establecido en el presente artículo se aplicará lo dispuesto en el artículo 16 de esta Ley.
+*El Pleno Especializado desarrollará las sesiones en los términos previstos para el Pleno del Tribunal y en lo no establecido en el presente artículo se aplicará lo dispuesto en el artículo 16 de esta Ley.*
 
-Las sesiones del Pleno Especializado en las que se traten asuntos jurisdiccionales serán públicas, excepto cuando por acuerdo fundado de sus integrantes, a propuesta del Presidente del Pleno Especializado, se determine realizarlas en privado y de ellas se guardará registro en audio y video, resguardando los datos personales de conformidad con la Ley Transparencia y Acceso a la Información Pública del Estado de Morelos. Las sesiones de este Pleno deberán ser transmitidas en vivo a través de los medios electrónicos con los que cuente el Tribunal.
+*Las sesiones del Pleno Especializado en las que se traten asuntos jurisdiccionales serán públicas, excepto cuando por acuerdo fundado de sus integrantes, a propuesta del Presidente del Pleno Especializado, se determine realizarlas en privado y de ellas se guardará registro en audio y video, resguardando los datos personales de conformidad con la Ley Transparencia y Acceso a la Información Pública del Estado de Morelos. Las sesiones de este Pleno deberán ser transmitidas en vivo a través de los medios electrónicos con los que cuente el Tribunal.*
 
 *REFORMA SIN VIGENCIA.- Reformado el primer y segundo párrafo por el artículo cuarto del Decreto No. 2589, publicado en el Periódico Oficial “Tierra y Libertad” número 5578 de fecha 2018/02/15. Antes decía: El Pleno Especializado se integrará por dos Magistrados de las Salas de Instrucción y un Magistrado de Sala Especializada quien lo presidirá, exceptuando al Magistrado de Sala Especializada que haya dictado la resolución en primera instancia de que se trate.*
 
-El Presidente del Pleno del Tribunal no integrará el Pleno Especializado, salvo cuando sea a la vez, titular de una Sala Especializada. En ese caso, el Pleno designará por la mayoría de votos de sus integrantes, a dos Magistrados de las Salas de Instrucción para que integren el Pleno Especializado junto con los Magistrados de las Salas Especializadas, quienes lo harán de manera rotativa, excluyendo en todo momento, al Magistrado que haya resuelto en primera instancia.
+*El Presidente del Pleno del Tribunal no integrará el Pleno Especializado, salvo cuando sea a la vez, titular de una Sala Especializada. En ese caso, el Pleno designará por la mayoría de votos de sus integrantes, a dos Magistrados de las Salas de Instrucción para que integren el Pleno Especializado junto con los Magistrados de las Salas Especializadas, quienes lo harán de manera rotativa, excluyendo en todo momento, al Magistrado que haya resuelto en primera instancia.*
 
 ###### Artículo 19 Bis.
 
@@ -589,7 +590,7 @@ El Presidente del Pleno Especializado será electo por voto de los Magistrados i
 
 *REFORMA SIN VIGENCIA.- Reformado por el artículo cuarto del Decreto No. 2589, publicado en el Periódico Oficial “Tierra y Libertad” número 5578 de fecha 2018/02/15. Antes decía: La Presidencia del Pleno Especializado será rotativa entre los Magistrados de las Salas Especializadas, en los términos de esta Ley y su Reglamento.*
 
-El Presidente del Pleno Especializado durará en el cargo dos años, al término del cual pasará la Presidencia al Magistrado de Sala Especializada que en número le corresponda y así sucesivamente hasta terminar su adscripción a las Salas Especializadas.
+*El Presidente del Pleno Especializado durará en el cargo dos años, al término del cual pasará la Presidencia al Magistrado de Sala Especializada que en número le corresponda y así sucesivamente hasta terminar su adscripción a las Salas Especializadas.*
 
 ###### Artículo 21.
 
@@ -599,7 +600,7 @@ En el último día hábil del mes de junio de cada año, el Pleno Especializado 
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 3448, publicado en el Periódico Oficial “Tierra y Libertad” No. 5629de fecha 2018/08/31. Vigencia 2018/09/01. Antes decía: En el último día hábil del mes de junio de cada año, el Pleno Especializado celebrará sesión solemne en la que su Presidente del Pleno Especializado rendirá el informe anual correspondiente, el cual deberá publicarse en el Boletín Electrónico del Tribunal, debiendo remitirlo al Poder Ejecutivo para su publicación en el Periódico Oficial.*
 
-En esta misma sesión, de ser el caso, el Presidente del Pleno Especializado saliente entregará la Presidencia al Magistrado que haya resultado electo Presidente por el Pleno, tomándole la protesta de ley.
+*En esta misma sesión, de ser el caso, el Presidente del Pleno Especializado saliente entregará la Presidencia al Magistrado que haya resultado electo Presidente por el Pleno, tomándole la protesta de ley.*
 
 *REFORMA SIN VIGENCIA.- Reformado el segundo párrafo, por artículo primero del Decreto No. 2591, publicado en el Periódico Oficial “Tierra y Libertad” No. 5579 de fecha 2018/02/16. Vigencia 2018/02/16. Antes decía: En esta misma sesión, de ser el caso, el Presidente del Pleno Especializado saliente entregará la Presidencia al Magistrado Especializado que por orden consecutivo le corresponda, tomándole la protesta de ley.*
 
@@ -641,7 +642,7 @@ X. Dictar acuerdos para el mejor desempeño y despacho de los asuntos jurisdicci
 
 XI.- Proponer los nombramientos de la persona titular de la Secretaría General de Acuerdos del Pleno Especializado y de la persona titular de la Actuaría del Pleno Especializado, y
 
-XII.- Las demás que le confieran el Pleno Especializado, la presente Ley, así́ como otros ordenamientos legales aplicables.
+XII.- Las demás que le confieran el Pleno Especializado, la presente Ley, así como otros ordenamientos legales aplicables.
 
 *NOTAS:*
 
@@ -707,31 +708,31 @@ XX. Designar a las personas titulares de la Secretaría General y Actuaría adsc
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 3448, publicado en el Periódico Oficial “Tierra y Libertad” No. 5629 de fecha 2018/08/31. Vigencia 2018/09/01. Antes decía: Al Pleno Especializado le corresponden las siguientes atribuciones:*
 
-I. Fijar la Jurisprudencia del Pleno Especializado;
+*I. Fijar la Jurisprudencia del Pleno Especializado;*
 
-II. Resolver las contradicciones que se susciten entre las sentencias de las Salas Especializadas del Tribunal;
+*II. Resolver las contradicciones que se susciten entre las sentencias de las Salas Especializadas del Tribunal;*
 
-III. Conocer y resolver de los recursos que se interpongan en contra de las resoluciones emitidas por las Salas Especializadas, relativas a:
+*III. Conocer y resolver de los recursos que se interpongan en contra de las resoluciones emitidas por las Salas Especializadas, relativas a:*
 
-a) Recurso de apelación, y
+*a) Recurso de apelación, y*
 
-b) Los demás recursos previstos en la Ley General de Responsabilidades Administrativas;
+*b) Los demás recursos previstos en la Ley General de Responsabilidades Administrativas;*
 
-IV. Conocer y resolver sobre el recurso de excitativa de justicia interpuesto en contra de las Salas Especializadas;
+*IV. Conocer y resolver sobre el recurso de excitativa de justicia interpuesto en contra de las Salas Especializadas;*
 
-V. Calificar las excusas y recusaciones de los Magistrados de las Salas Especializadas;
+*V. Calificar las excusas y recusaciones de los Magistrados de las Salas Especializadas;*
 
-VI. Cursar la correspondencia del Pleno Especializado, autorizándola con su firma;
+*VI. Cursar la correspondencia del Pleno Especializado, autorizándola con su firma;*
 
-VII. Rendir los informes previos y justificados en los juicios de amparo que se promuevan en contra de actos del Pleno Especializado;
+*VII. Rendir los informes previos y justificados en los juicios de amparo que se promuevan en contra de actos del Pleno Especializado;*
 
-VIII. Dictar las medidas que exijan el orden, el buen servicio y la disciplina del Pleno Especializado y exigir se guarde el respeto y consideración debidos;
+*VIII. Dictar las medidas que exijan el orden, el buen servicio y la disciplina del Pleno Especializado y exigir se guarde el respeto y consideración debidos;*
 
-IX. Decretar las medidas de apremio para hacer cumplir las determinaciones del Pleno Especializado;
+*IX. Decretar las medidas de apremio para hacer cumplir las determinaciones del Pleno Especializado;*
 
-X. Solicitar al Gobernador del Estado, Secretarios de Despacho, Presidentes Municipales y demás autoridades el apoyo necesario para hacer cumplir sus determinaciones, y
+*X. Solicitar al Gobernador del Estado, Secretarios de Despacho, Presidentes Municipales y demás autoridades el apoyo necesario para hacer cumplir sus determinaciones, y*
 
-XI. Informar mensualmente al Pleno del Tribunal de las labores del Pleno Especializado.
+*XI. Informar mensualmente al Pleno del Tribunal de las labores del Pleno Especializado.*
 
 #### Capítulo VII · De la Integración y Competencia de las Salas de Instrucción
 
@@ -801,71 +802,71 @@ XVII. Someter al Pleno que corresponda, los proyectos de resolución de los asun
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 3448, publicado en el Periódico Oficial “Tierra y Libertad” No. 5629 de fecha 2018/08/31. Vigencia 2018/09/01. Antes decía: Los Magistrados de las Salas de Instrucción y de las Salas Especializadas tendrán las atribuciones siguientes:*
 
-I. Substanciar el procedimiento en todas sus etapas, teniendo la más amplia facultad para subsanar cualquier omisión que notaren para el solo efecto de regularizar el procedimiento, conforme a la normativa aplicable;
+*I. Substanciar el procedimiento en todas sus etapas, teniendo la más amplia facultad para subsanar cualquier omisión que notaren para el solo efecto de regularizar el procedimiento, conforme a la normativa aplicable;*
 
-II. En el caso de asuntos que afecten a particulares y que sean sometidos a su jurisdicción, suplir la deficiencia de la queja;
+*II. En el caso de asuntos que afecten a particulares y que sean sometidos a su jurisdicción, suplir la deficiencia de la queja;*
 
-III. Proceder a la ejecución de la sentencia;
+*III. Proceder a la ejecución de la sentencia;*
 
-IV. Resolver el Recurso de Reconsideración previsto en la Ley de Justicia Administrativa;
+*IV. Resolver el Recurso de Reconsideración previsto en la Ley de Justicia Administrativa;*
 
-V. Cursar la correspondencia de la Sala, autorizándola con su firma;
+*V. Cursar la correspondencia de la Sala, autorizándola con su firma;*
 
-VI. Rendir los informes previos y justificados en los juicios de amparo que se promuevan en contra de actos de las Salas;
+*VI. Rendir los informes previos y justificados en los juicios de amparo que se promuevan en contra de actos de las Salas;*
 
-VII. Dictar las medidas que exijan el orden, el buen servicio y la disciplina de las Salas y exigir se guarde el respeto y consideración debidos;
+*VII. Dictar las medidas que exijan el orden, el buen servicio y la disciplina de las Salas y exigir se guarde el respeto y consideración debidos;*
 
-VIII. Dictar acuerdos para el mejor desempeño y despacho de los asuntos jurisdiccionales y administrativos de la Sala;
+*VIII. Dictar acuerdos para el mejor desempeño y despacho de los asuntos jurisdiccionales y administrativos de la Sala;*
 
-IX. Imponer las correcciones disciplinarias al personal administrativo en aquellos casos en que no esté reservada expresamente la imposición de las sanciones al Pleno;
+*IX. Imponer las correcciones disciplinarias al personal administrativo en aquellos casos en que no esté reservada expresamente la imposición de las sanciones al Pleno;*
 
-X. Decretar las medidas de apremio para hacer cumplir las determinaciones de las Salas;
+*X. Decretar las medidas de apremio para hacer cumplir las determinaciones de las Salas;*
 
-XI. Solicitar al Gobernador del Estado, Secretarios de Despacho, Presidentes Municipales y demás autoridades el apoyo necesario para hacer cumplir sus determinaciones;
+*XI. Solicitar al Gobernador del Estado, Secretarios de Despacho, Presidentes Municipales y demás autoridades el apoyo necesario para hacer cumplir sus determinaciones;*
 
-XII. Emitir opinión, con relación a las solicitudes de licencias que presente el personal de las Salas;
+*XII. Emitir opinión, con relación a las solicitudes de licencias que presente el personal de las Salas;*
 
-XIII. Informar mensualmente al Pleno de las labores de la Sala;
+*XIII. Informar mensualmente al Pleno de las labores de la Sala;*
 
-XIV. Proponer al Pleno, a través de su Presidente, los nombramientos y remociones de los funcionarios y del personal administrativo de la Sala a su cargo;
+*XIV. Proponer al Pleno, a través de su Presidente, los nombramientos y remociones de los funcionarios y del personal administrativo de la Sala a su cargo;*
 
-XV. La aprobación de los convenios debidamente ratificados que lleguen a celebrarse con motivo de un Acuerdo Conciliatorio entre las partes para elevarlos a categoría de cosa juzgada.
+*XV. La aprobación de los convenios debidamente ratificados que lleguen a celebrarse con motivo de un Acuerdo Conciliatorio entre las partes para elevarlos a categoría de cosa juzgada.*
 
-XVI. Las jurisdicciones voluntarias relacionadas con los convenios de terminación de la resolución administrativa para elevarlos a categoría de cosa juzgada, y
+*XVI. Las jurisdicciones voluntarias relacionadas con los convenios de terminación de la resolución administrativa para elevarlos a categoría de cosa juzgada, y*
 
-XVII. Someter al Pleno que corresponda, los proyectos de resolución de los asuntos de su competencia.
+*XVII. Someter al Pleno que corresponda, los proyectos de resolución de los asuntos de su competencia.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo primero del Decreto No. 2591, publicado en el Periódico Oficial “Tierra y Libertad” No. 5579 de fecha 2018/02/16. Vigencia 2018/02/16. Antes decía: Los Magistrados de las Salas de Instrucción y de las Salas Especializadas tendrán las atribuciones siguientes:*
 
-I. Substanciar el procedimiento en todas sus etapas, teniendo la más amplia facultad para subsanar cualquier omisión que notaren para el solo efecto de regularizar el procedimiento, conforme a la normativa aplicable;
+*I. Substanciar el procedimiento en todas sus etapas, teniendo la más amplia facultad para subsanar cualquier omisión que notaren para el solo efecto de regularizar el procedimiento, conforme a la normativa aplicable;*
 
-II. En el caso de asuntos que afecten a particulares y que sean sometidos a su jurisdicción, suplir la deficiencia de la queja;
+*II. En el caso de asuntos que afecten a particulares y que sean sometidos a su jurisdicción, suplir la deficiencia de la queja;*
 
-III. Proceder a la ejecución de la sentencia;
+*III. Proceder a la ejecución de la sentencia;*
 
-IV. Resolver el Recurso de Reconsideración previsto en la Ley de Justicia Administrativa;
+*IV. Resolver el Recurso de Reconsideración previsto en la Ley de Justicia Administrativa;*
 
-V. Cursar la correspondencia de la Sala, autorizándola con su firma;
+*V. Cursar la correspondencia de la Sala, autorizándola con su firma;*
 
-VI. Rendir los informes previos y justificados en los juicios de amparo que se promuevan en contra de actos de las Salas;
+*VI. Rendir los informes previos y justificados en los juicios de amparo que se promuevan en contra de actos de las Salas;*
 
-VII. Dictar las medidas que exijan el orden, el buen servicio y la disciplina de las Salas y exigir se guarde el respeto y consideración debidos;
+*VII. Dictar las medidas que exijan el orden, el buen servicio y la disciplina de las Salas y exigir se guarde el respeto y consideración debidos;*
 
-VIII. Dictar acuerdos para el mejor desempeño y despacho de los asuntos jurisdiccionales y administrativos de la Sala;
+*VIII. Dictar acuerdos para el mejor desempeño y despacho de los asuntos jurisdiccionales y administrativos de la Sala;*
 
-IX. Imponer las correcciones disciplinarias al personal administrativo en aquellos casos en que no esté reservada expresamente la imposición de las sanciones al Pleno;
+*IX. Imponer las correcciones disciplinarias al personal administrativo en aquellos casos en que no esté reservada expresamente la imposición de las sanciones al Pleno;*
 
-X. Decretar las medidas de apremio para hacer cumplir las determinaciones de las Salas;
+*X. Decretar las medidas de apremio para hacer cumplir las determinaciones de las Salas;*
 
-XI. Solicitar al Gobernador del Estado, Secretarios de Despacho, Presidentes Municipales y demás autoridades el apoyo necesario para hacer cumplir sus determinaciones;
+*XI. Solicitar al Gobernador del Estado, Secretarios de Despacho, Presidentes Municipales y demás autoridades el apoyo necesario para hacer cumplir sus determinaciones;*
 
-XII. Emitir opinión, con relación a las solicitudes de licencias que presente el personal de las Salas;
+*XII. Emitir opinión, con relación a las solicitudes de licencias que presente el personal de las Salas;*
 
-XIII. Informar mensualmente al Pleno de las labores de la Sala;
+*XIII. Informar mensualmente al Pleno de las labores de la Sala;*
 
-XIV. Proponer al Pleno, a través de su Presidente, los nombramientos y remociones de los funcionarios y del personal administrativo de la Sala a su cargo, y
+*XIV. Proponer al Pleno, a través de su Presidente, los nombramientos y remociones de los funcionarios y del personal administrativo de la Sala a su cargo, y*
 
-XV. Someter al Pleno que corresponda, los proyectos de resolución de los asuntos de su competencia.
+*XV. Someter al Pleno que corresponda, los proyectos de resolución de los asuntos de su competencia.*
 
 ##### Sección Tercera · De las Atribuciones Específicas de los Magistrados
 
@@ -927,7 +928,7 @@ Para el ejercicio de sus atribuciones, el Tribunal contará, al menos con los se
 
 I. Un Secretario General de Acuerdos;
 
-II. Un Actuario adscrito a la Secretaría General de Acuerdos;
+II. Un Actuario adscrito a la Secretaría General de Acuerdos;
 
 III. Un Secretario General de Acuerdos del Pleno Especializado;
 
@@ -941,15 +942,15 @@ VII. Un Visitador;
 
 VIII. Los Secretarios de Estudio y Cuenta necesarios para cada uno de los Magistrados;
 
-IX. Las Salas Especializadas contaran por lo menos con un secretario de estudio y cuenta, y un Secretario de Acuerdos adicional derivado de la elaboración de proyectos de sentencia y trámite relacionados con los recursos previstos en el artículo 25 de esta Ley;
+IX. Las Salas Especializadas contaran por lo menos con un secretario de estudio y cuenta, y un Secretario de Acuerdos adicional derivado de la elaboración de proyectos de sentencia y trámite relacionados con los recursos previstos en el artículo 25 de esta Ley;
 
-X. Un Jefe de Departamento de Administración;
+X. Un Jefe de Departamento de Administración;
 
 XI. El personal administrativo que conforme a las necesidades del servicio se requiera y que se encuentre previsto en el Reglamento del Tribunal y conforme al presupuesto de egresos del Tribunal;
 
-XII. Un Asesor Jurídico;
+XII. Un Asesor Jurídico;
 
-XIII. El personal de informática necesario, conforme al presupuesto de egresos autorizado del Tribunal, y
+XIII. El personal de informática necesario, conforme al presupuesto de egresos autorizado del Tribunal, y
 
 XIV. El personal eventual que requiera el buen despacho de los asuntos, conforme a la disponibilidad presupuestal correspondiente.
 
@@ -957,27 +958,27 @@ XIV. El personal eventual que requiera el buen despacho de los asuntos, conforme
 
 *REFORMA VIGENTE.- Se reforma el artículo 32 del presente ordenamiento, por Artículo Segundo dispositivo del Decreto No. 1963, publicado en el Periódico Oficial “Tierra y Libertad” número 6319, de fecha 2024/06/14. Vigencia: 2024/06/15. Antes decía: Artículo 32. …*
 
-I. Un Secretario General de Acuerdos;
+*I. Un Secretario General de Acuerdos;*
 
-II. Un Actuario adscrito a la Secretaría General de Acuerdos;
+*II. Un Actuario adscrito a la Secretaría General de Acuerdos;*
 
-III. Dos Secretarios de Acuerdos adscritos a cada una de las Salas;
+*III. Dos Secretarios de Acuerdos adscritos a cada una de las Salas;*
 
-Las Salas Especializadas contaran por lo menos con un Secretario de Acuerdos adicional, derivado del trámite de todos los procedimientos que se lleven a cabo respecto al Pleno Especializado
+*Las Salas Especializadas contaran por lo menos con un Secretario de Acuerdos adicional, derivado del trámite de todos los procedimientos que se lleven a cabo respecto al Pleno Especializado*
 
-IV. Un Actuario adscrito a cada una de las Salas;
+*IV. Un Actuario adscrito a cada una de las Salas;*
 
-V. Los Secretarios de Estudio y Cuenta necesarios para cada uno de los Magistrados; las Salas Especializadas contaran por lo menos con un secretario de estudio y cuenta adicional derivado de la elaboración de proyectos de sentencia relacionados con los recursos previstos en el artículo 25 de esta Ley;
+*V. Los Secretarios de Estudio y Cuenta necesarios para cada uno de los Magistrados; las Salas Especializadas contaran por lo menos con un secretario de estudio y cuenta adicional derivado de la elaboración de proyectos de sentencia relacionados con los recursos previstos en el artículo 25 de esta Ley;*
 
-VI. Un Jefe de Departamento de Administración;
+*VI. Un Jefe de Departamento de Administración;*
 
-VII. El personal administrativo que conforme a las necesidades del servicio se requiera y que se encuentre previsto en el Reglamento del Tribunal y conforme al presupuesto de egresos del Tribunal;
+*VII. El personal administrativo que conforme a las necesidades del servicio se requiera y que se encuentre previsto en el Reglamento del Tribunal y conforme al presupuesto de egresos del Tribunal;*
 
-VIII. Un Asesor Jurídico;
+*VIII. Un Asesor Jurídico;*
 
-IX. El personal de Informática necesario, conforme al presupuesto de egresos autorizado del Tribunal, y
+*IX. El personal de Informática necesario, conforme al presupuesto de egresos autorizado del Tribunal, y*
 
-X. El personal eventual que requiera el buen despacho de los asuntos, conforme a la disponibilidad presupuestal correspondiente.
+*X. El personal eventual que requiera el buen despacho de los asuntos, conforme a la disponibilidad presupuestal correspondiente.*
 
 *REFORMA SIN VIGENCIA.- Se reforma la fracción III, por artículo primero del Decreto No. 1646, publicado en el Periódico Oficial “Tierra y Libertad” No. 6264 Alcance, de fecha 2023/12/20. Vigencia 2023/12/21. Antes decía: III. Un Secretario de Acuerdos adscrito a cada una de las Salas.*
 
@@ -989,69 +990,15 @@ La persona titular de la Secretaría General de Acuerdos del Pleno del Tribunal,
 
 I. Acordar con el Presidente del Pleno lo relativo a las sesiones;
 
-II. Preparar las sesiones del Pleno oportunamente incluyendo los asuntos de la orden del día; tratándose de expedientes jurisdiccionales, listará los asuntos y enviará la relación mediante oficio a cada uno de los integrantes del Pleno, por lo menos con cuarenta y ocho horas de antelación a la celebración de la sesión;
+II. Preparar las sesiones del Pleno oportunamente incluyendo los asuntos de la orden del día; tratándose de expedientes jurisdiccionales, listará los asuntos y enviará la relación mediante oficio a cada uno de los integrantes del Pleno, por lo menos con cuarenta y ocho horas de antelación a la celebración de la sesión;
 
 III. Estar presente en todas las sesiones del Pleno, teniendo en ellas voz informativa;
 
-IV. Levantar las actas respectivas, recabando las firmas de los Magistrados, tomar la votación de los mismos y hacer el cómputo respectivo; presentar al Pleno el proyecto de las actas, dentro de los cinco días hábiles siguientes;
+IV. Levantar las actas respectivas, recabando las firmas de los Magistrados, tomar la votación de los mismos y hacer el cómputo respectivo; presentar al Pleno el proyecto de las actas, dentro de los cinco días hábiles siguientes;
 
 V. Autorizar con su firma las resoluciones del Pleno;
 
 VI. Supervisar las publicaciones en la página de internet de Tribunal;
-
-VII. Proporcionar a los Magistrados los datos e informes que le soliciten para el despacho de los asuntos del Tribunal;
-
-VIII. Llevar el registro de los peritos o traductores que funjan como auxiliares de la Administración de Justicia Administrativa;
-
-IX. Llevar el registro de los servidores públicos del Tribunal;
-
-X. Expedir los certificados de constancias que obren en los expedientes de la Secretaría General;
-
-XI. Dar fe de los actos del Tribunal;
-
-XII. Expedir las certificaciones que el propio Tribunal o la Ley le encomienden;
-
-XIII. Dar fe de los acuerdos del Presidente en los asuntos de trámite;
-
-XIV. Conservar en su poder el sello del Pleno y utilizarlo en el cumplimiento de sus atribuciones;
-
-XV. Tener a su cargo y bajo su responsabilidad el archivo del Pleno del Tribunal en general;
-
-XVI. Turnar las demandas a las Salas de Instrucción y Salas Especializadas, distribuyéndolas en orden aleatorio y equitativo conforme a lo establecido en el Reglamento;
-
-XVII. Supervisar el funcionamiento de la Oficialía de Partes;
-
-XVIII. Recabar la información y datos para el informe anual del Presidente del Tribunal;
-
-XIX. Llevar el registro de cédulas profesionales y de correo electrónico para la representación procesal y las notificaciones que en su caso se puedan realizar;
-
-XX. Auxiliar a las Salas y al Pleno en sus funciones;
-
-XXI. Supervisar que los expedientes se encuentren debidamente firmados, foliados y sellados, cuando sean entregados para su debido resguardo en el archivo judicial;
-
-XXII. Supervisar el funcionamiento del archivo judicial, así como su concentración y disponibilidad para su consulta;
-
-XXIII. Verificar que se efectúe el registro de firmas, rúbricas y sellos del Tribunal;
-
-XXIV. Llevar el control de los asuntos respecto de los cuales los Magistrados de las Salas se excusen de conocer, y
-
-XXV. Las demás que señalen las disposiciones jurídicas aplicables o le asignen el Pleno.
-
-*NOTAS:*
-
-*REFORMA VIGENTE.- Se reforma el artículo 33 del presente ordenamiento, por Artículo Segundo dispositivo del Decreto No. 1963, publicado en el Periódico Oficial “Tierra y Libertad” número 6319, de fecha 2024/06/14. Vigencia: 2024/06/15. Antes decía: Artículo 33. El Secretario General de Acuerdos cuenta con las atribuciones siguientes:*
-
-I. Acordar con el Presidente del Pleno y el Presidente del Pleno Especializado lo relativo a las sesiones;
-
-II. Preparar las sesiones tanto del Pleno, así como del Pleno Especializado oportunamente incluyendo los asuntos de la orden del día; tratándose de expedientes jurisdiccionales, listará los asuntos y enviará la relación mediante oficio a cada uno de los integrantes del Pleno y del Pleno Especializado, por lo menos con cuarenta y ocho horas de antelación a la celebración de la sesión;
-
-III. Estar presente en todas las sesiones del Pleno y del Pleno Especializado, teniendo en ellas voz informativa;
-
-IV. Levantar las actas respectivas, recabando las firmas de los Magistrados, tomar la votación de los mismos y hacer el cómputo respectivo; presentar al Pleno y al Pleno Especializado el proyecto de las actas, dentro de los cinco días hábiles siguientes;
-
-V. Autorizar con su firma las resoluciones del Pleno y del Pleno Especializado;
-
-VI. Supervisar las publicaciones en el Boletín Electrónico;
 
 VII. Proporcionar a los Magistrados los datos e informes que le soliciten para el despacho de los asuntos del Tribunal;
 
@@ -1067,9 +1014,9 @@ XII. Expedir las certificaciones que el propio Tribunal o la Ley le encomienden;
 
 XIII. Dar fe de los acuerdos del Presidente en los asuntos de trámite;
 
-XIV. Conservar en su poder el sello del Pleno y del Pleno Especializado y utilizarlo en el cumplimiento de sus atribuciones;
+XIV. Conservar en su poder el sello del Pleno y utilizarlo en el cumplimiento de sus atribuciones;
 
-XV. Tener a su cargo y bajo su responsabilidad el archivo del Pleno y del Pleno Especializado del Tribunal en general;
+XV. Tener a su cargo y bajo su responsabilidad el archivo del Pleno del Tribunal en general;
 
 XVI. Turnar las demandas a las Salas de Instrucción y Salas Especializadas, distribuyéndolas en orden aleatorio y equitativo conforme a lo establecido en el Reglamento;
 
@@ -1077,19 +1024,73 @@ XVII. Supervisar el funcionamiento de la Oficialía de Partes;
 
 XVIII. Recabar la información y datos para el informe anual del Presidente del Tribunal;
 
-XIX. Llevar el registro de cédulas profesionales y de correo electrónico para la representación procesal y las notificaciones que en su caso se puedan realizar
+XIX. Llevar el registro de cédulas profesionales y de correo electrónico para la representación procesal y las notificaciones que en su caso se puedan realizar;
 
-XX. Auxiliar a las Salas, al Pleno y Pleno Especializado en sus funciones;
+XX. Auxiliar a las Salas y al Pleno en sus funciones;
 
 XXI. Supervisar que los expedientes se encuentren debidamente firmados, foliados y sellados, cuando sean entregados para su debido resguardo en el archivo judicial;
 
 XXII. Supervisar el funcionamiento del archivo judicial, así como su concentración y disponibilidad para su consulta;
 
-XXIII. Verificar que se efectúe el registro firmas, rúbricas y sellos del Tribunal;
+XXIII. Verificar que se efectúe el registro de firmas, rúbricas y sellos del Tribunal;
 
 XXIV. Llevar el control de los asuntos respecto de los cuales los Magistrados de las Salas se excusen de conocer, y
 
-XXV. Las demás que señalen las disposiciones jurídicas aplicables o le asignen el Pleno y el Pleno Especializado.
+XXV. Las demás que señalen las disposiciones jurídicas aplicables o le asignen el Pleno.
+
+*NOTAS:*
+
+*REFORMA VIGENTE.- Se reforma el artículo 33 del presente ordenamiento, por Artículo Segundo dispositivo del Decreto No. 1963, publicado en el Periódico Oficial “Tierra y Libertad” número 6319, de fecha 2024/06/14. Vigencia: 2024/06/15. Antes decía: Artículo 33. El Secretario General de Acuerdos cuenta con las atribuciones siguientes:*
+
+*I. Acordar con el Presidente del Pleno y el Presidente del Pleno Especializado lo relativo a las sesiones;*
+
+*II. Preparar las sesiones tanto del Pleno, así como del Pleno Especializado oportunamente incluyendo los asuntos de la orden del día; tratándose de expedientes jurisdiccionales, listará los asuntos y enviará la relación mediante oficio a cada uno de los integrantes del Pleno y del Pleno Especializado, por lo menos con cuarenta y ocho horas de antelación a la celebración de la sesión;*
+
+*III. Estar presente en todas las sesiones del Pleno y del Pleno Especializado, teniendo en ellas voz informativa;*
+
+*IV. Levantar las actas respectivas, recabando las firmas de los Magistrados, tomar la votación de los mismos y hacer el cómputo respectivo; presentar al Pleno y al Pleno Especializado el proyecto de las actas, dentro de los cinco días hábiles siguientes;*
+
+*V. Autorizar con su firma las resoluciones del Pleno y del Pleno Especializado;*
+
+*VI. Supervisar las publicaciones en el Boletín Electrónico;*
+
+*VII. Proporcionar a los Magistrados los datos e informes que le soliciten para el despacho de los asuntos del Tribunal;*
+
+*VIII. Llevar el registro de los peritos o traductores que funjan como auxiliares de la Administración de Justicia Administrativa;*
+
+*IX. Llevar el registro de los servidores públicos del Tribunal;*
+
+*X. Expedir los certificados de constancias que obren en los expedientes de la Secretaría General;*
+
+*XI. Dar fe de los actos del Tribunal;*
+
+*XII. Expedir las certificaciones que el propio Tribunal o la Ley le encomienden;*
+
+*XIII. Dar fe de los acuerdos del Presidente en los asuntos de trámite;*
+
+*XIV. Conservar en su poder el sello del Pleno y del Pleno Especializado y utilizarlo en el cumplimiento de sus atribuciones;*
+
+*XV. Tener a su cargo y bajo su responsabilidad el archivo del Pleno y del Pleno Especializado del Tribunal en general;*
+
+*XVI. Turnar las demandas a las Salas de Instrucción y Salas Especializadas, distribuyéndolas en orden aleatorio y equitativo conforme a lo establecido en el Reglamento;*
+
+*XVII. Supervisar el funcionamiento de la Oficialía de Partes;*
+
+*XVIII. Recabar la información y datos para el informe anual del Presidente del Tribunal;*
+
+*XIX. Llevar el registro de cédulas profesionales y de correo electrónico para la representación procesal y las notificaciones que en su caso se puedan realizar*
+
+*XX. Auxiliar a las Salas, al Pleno y Pleno Especializado en sus funciones;*
+
+*XXI. Supervisar que los expedientes se encuentren debidamente firmados, foliados y sellados, cuando sean entregados para su debido resguardo en el archivo judicial;*
+
+*XXII. Supervisar el funcionamiento del archivo judicial, así como su concentración y disponibilidad para su consulta;*
+
+*XXIII. Verificar que se efectúe el registro firmas, rúbricas y sellos del Tribunal;*
+
+*XXIV. Llevar el control de los asuntos respecto de los cuales los Magistrados de las Salas se excusen de conocer, y*
+
+*XXV. Las demás que señalen las disposiciones jurídicas aplicables o le asignen el Pleno y el Pleno Especializado.*
 
 ###### Artículo 33 Bis.
 
@@ -1097,13 +1098,13 @@ La persona titular de la Secretaría General de Acuerdos del Pleno Especializado
 
 I. Acordar con el Presidente del Pleno Especializado lo relativo a las sesiones;
 
-II. Preparar las sesiones del Pleno Especializado oportunamente incluyendo los asuntos de la orden del día; tratándose de expedientes jurisdiccionales, listará los asuntos y enviará la relación mediante oficio a cada uno de los integrantes del Pleno Especializado, por lo menos con cuarenta y ocho horas de antelación a la celebración de la sesión;
+II. Preparar las sesiones del Pleno Especializado oportunamente incluyendo los asuntos de la orden del día; tratándose de expedientes jurisdiccionales, listará los asuntos y enviará la relación mediante oficio a cada uno de los integrantes del Pleno Especializado, por lo menos con cuarenta y ocho horas de antelación a la celebración de la sesión;
 
 III. Estar presente en todas las sesiones del Pleno Especializado, teniendo en ellas voz informativa;
 
-IV. Levantar las actas respectivas, recabando las firmas de los Magistrados, tomar la votación de los mismos y hacer el cómputo respectivo;
+IV. Levantar las actas respectivas, recabando las firmas de los Magistrados, tomar la votación de los mismos y hacer el cómputo respectivo;
 
-V. Presentar al Pleno Especializado el proyecto de las actas, dentro de los cinco días hábiles siguientes;
+V. Presentar al Pleno Especializado el proyecto de las actas, dentro de los cinco días hábiles siguientes;
 
 VI. Autorizar con su firma las resoluciones del Pleno Especializado;
 
@@ -1111,31 +1112,31 @@ VII. Supervisar las publicaciones en la página de internet del Tribunal en los 
 
 VIII. Proporcionar a los Magistrados los datos e informes que le soliciten para el despacho de los asuntos del Tribunal;
 
-IX. Expedir los certificados de constancias que obren en los expedientes de la Secretaría General del Pleno Especializado;
+IX. Expedir los certificados de constancias que obren en los expedientes de la Secretaría General del Pleno Especializado;
 
 X. Dar fe de los actos del Pleno Especializado;
 
 XI. Expedir las certificaciones que el propio Tribunal o la Ley le encomienden;
 
-XII. Dar fe de los acuerdos del Presidente del Pleno Especializado en los asuntos de trámite;
+XII. Dar fe de los acuerdos del Presidente del Pleno Especializado en los asuntos de trámite;
 
 XIII. Conservar en su poder el sello del Pleno Especializado y utilizarlo en el cumplimiento de sus atribuciones;
 
 XIV. Tener a su cargo y bajo su responsabilidad el archivo del Pleno Especializado;
 
-XV. Recabar la información y datos para el informe anual del Presidente del Pleno Especializado y del Presidente del Tribunal;
+XV. Recabar la información y datos para el informe anual del Presidente del Pleno Especializado y del Presidente del Tribunal;
 
 XVI. Auxiliar a las Salas y al Pleno en sus funciones, cuando así se le faculte;
 
 XVII. Supervisar que los expedientes se encuentren debidamente firmados, foliados y sellados, cuando sean entregados para su debido resguardo en el archivo judicial;
 
-XVIII. Supervisar el funcionamiento del archivo judicial del Pleno Especializado, así como su concentración y disponibilidad para su consulta;
+XVIII. Supervisar el funcionamiento del archivo judicial del Pleno Especializado, así como su concentración y disponibilidad para su consulta;
 
-XIX. Verificar que se efectúe el registro de firmas, rúbricas y sellos del Pleno Especializado;
+XIX. Verificar que se efectúe el registro de firmas, rúbricas y sellos del Pleno Especializado;
 
 XX. Llevar el control de los asuntos respecto de los cuales los Magistrados que integran el Pleno Especializado se excusen de conocer, y
 
-XXI. Las demás que señalen las disposiciones jurídicas aplicables o le asigne el Pleno Especializado.
+XXI. Las demás que señalen las disposiciones jurídicas aplicables o le asigne el Pleno Especializado.
 
 *NOTAS:*
 
@@ -1307,9 +1308,9 @@ Adicionalmente, los actuarios deberán contar con licencia de conducir vigente.
 
 *REFORMA VIGENTE.- Se reforma el artículo 41 en su primer párrafo por Artículo Segundo dispositivo del Decreto No. 1963, publicado en el Periódico Oficial “Tierra y Libertad” número 6319, de fecha 2024/06/14. Vigencia: 2024/06/15. Antes decía: Las personas que ocupen el cargo de Secretario General de Acuerdos, Secretarios de Acuerdos, Secretario de Estudio y Cuenta o Actuario, deberán cumplir con los requisitos siguientes:*
 
-I. a III. …
+*I. a III. …*
 
-…
+*…*
 
 ###### Artículo 42.
 
@@ -1473,19 +1474,19 @@ El Órgano Interno de Control, es una unidad administrativa dotada de autonomía
 
 Estará facultado para presentar las denuncias por hechos u omisiones que pudieran ser constitutivos de delito ante la Fiscalía Especializada en Combate a la Corrupción.
 
-El Órgano interno de control del Tribunal contará con un titular el cual será designado por el Pleno del Tribunal; tendrá el nivel de Secretario General de Acuerdos del Tribunal, durará seis años en el cargo y sólo podrá ser designado para un periodo más. Durante el ejercicio de su cargo no podrá formar parte de ningún partido político, ni desempeñar otro empleo, cargo o comisión, salvo los de docencia y los no remunerados en asociaciones científicas, artísticas o de beneficencia.
+El Órgano interno de control del Tribunal contará con un titular el cual será designado por el Pleno del Tribunal; tendrá el nivel de Secretario General de Acuerdos del Tribunal, durará seis años en el cargo y sólo podrá ser designado para un periodo más. Durante el ejercicio de su cargo no podrá formar parte de ningún partido político, ni desempeñar otro empleo, cargo o comisión, salvo los de docencia y los no remunerados en asociaciones científicas, artísticas o de beneficencia.
 
 *NOTAS:*
 
 *REFORMA VIGENTE.- Se reforma el artículo 51 tercer párrafo del presente ordenamiento, por Artículo Segundo dispositivo del Decreto No. 1963, publicado en el Periódico Oficial “Tierra y Libertad” número 6319, de fecha 2024/06/14. Vigencia: 2024/06/15. Antes decía: Artículo 51. …*
 
-…
+*…*
 
-El Órgano interno de control del Tribunal contará con un titular el cual será designado por el Congreso del Estado con el voto de las dos terceras partes de sus miembros, de entre una terna propuesta y evaluada por la Comisión de Hacienda, Presupuesto y Cuenta Pública del Congreso del Estado, previa convocatoria pública que emita; tendrá el nivel de Secretario General de Acuerdos del Tribunal, durará seis años en el cargo y sólo podrá ser designado para un periodo más. Durante el ejercicio de su cargo no podrá formar parte de ningún partido político, ni desempeñar otro empleo, cargo o comisión, salvo los de docencia y los no remunerados en asociaciones científicas, artísticas o de beneficencia.
+*El Órgano interno de control del Tribunal contará con un titular el cual será designado por el Congreso del Estado con el voto de las dos terceras partes de sus miembros, de entre una terna propuesta y evaluada por la Comisión de Hacienda, Presupuesto y Cuenta Pública del Congreso del Estado, previa convocatoria pública que emita; tendrá el nivel de Secretario General de Acuerdos del Tribunal, durará seis años en el cargo y sólo podrá ser designado para un periodo más. Durante el ejercicio de su cargo no podrá formar parte de ningún partido político, ni desempeñar otro empleo, cargo o comisión, salvo los de docencia y los no remunerados en asociaciones científicas, artísticas o de beneficencia.*
 
 *REFORMA VIGENTE.- Reformados el primero y segundo párrafo por artículo único del Decreto No. 3430, publicado en el Periódico Oficial “Tierra y Libertad” No. 5637 de fecha 2019/09/26. Vigencia 2018/09/27. Antes decía: El Órgano Interno de Control, es una unidad administrativa dotada de autonomía técnica, financiera y de gestión, en el desempeño de sus funciones. Estará adscrito administrativamente al Pleno y mantendrá una comunicación constante y coordinada con la ESAF. Se encargará de la fiscalización de todos los ingresos y egresos del Tribunal, lo anterior, sin relevar la función que en la materia ejerce la Entidad Superior de Auditoría y Fiscalización del Congreso del estado de Morelos. Habrá de prevenir, corregir e investigar actos u omisiones que pudieran constituir responsabilidades administrativas, por el manejo y ejecución de los recursos del Tribunal, además de sancionar aquellas conductas u omisiones de los servidores públicos y del personal del Tribunal, que no sean competencia del Pleno.*
 
-Estará facultado para presentar las denuncias por hechos u omisiones que pudieran ser constitutivos de delito ante la Fiscalía Especializada en Combate a la Corrupción.
+*Estará facultado para presentar las denuncias por hechos u omisiones que pudieran ser constitutivos de delito ante la Fiscalía Especializada en Combate a la Corrupción.*
 
 *REFORMA VIGENTE.- Reformado (SIN VIGENCIA EL PÁRRAFO PRIMERO Y SEGUNDO) por artículo único del Decreto No. 2501 publicado en el Periódico Oficial “Tierra y Libertad” No. 5564 de fecha 2017/12/27. Vigencia 2017/12/28. Antes decía: La persona titular del Órgano interno de control del Tribunal será designado por el Congreso del Estado con el voto de las dos terceras partes de sus miembros de una terna propuesta y evaluada por la Comisión de Hacienda, Presupuesto y Cuenta Pública del Congreso del Estado; tendrá el nivel de Secretario General de Acuerdos del Tribunal, durará tres años en el cargo y sólo podrá ser designado para un periodo más. Estará adscrito administrativamente al Pleno y mantendrá la coordinación técnica necesaria con la ESAF.*
 
@@ -1543,7 +1544,7 @@ XII. Emitir sus lineamientos, manuales, circulares, formatos y demás disposicio
 
 XIII.- Conocer de los procedimientos de responsabilidad administrativa en los términos de la Ley General de Responsabilidades Administrativas, debiendo para tal efecto, tener debidamente instauradas las áreas de investigación y sustanciación correspondientes. El Pleno Especializado del Tribunal, resolverá y ejecutará los procedimientos señalados en este párrafo, y
 
-XIV.- Las demás que le atribuyan las disposiciones legales Federales, Estatales y reglamentarias aplicables.
+XIV.- Las demás que le atribuyan las disposiciones legales Federales, Estatales y reglamentarias aplicables.
 
 *NOTAS:*
 
@@ -1553,21 +1554,21 @@ XIV.- Las demás que le atribuyan las disposiciones legales Federales, Estatale
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 2501 publicado en el Periódico Oficial “Tierra y Libertad” No. 5564 de fecha 2017/12/27. Vigencia 2017/12/28. Antes decía: El Órgano Interno de Control del Tribunal tendrá las siguientes obligaciones:*
 
-I. Planear, programar y efectuar auditorías, inspecciones o visitas a las diversas áreas administrativas que integran el Tribunal y coadyuvar con la Entidad en los casos que le indique respecto del Tribunal;
+*I. Planear, programar y efectuar auditorías, inspecciones o visitas a las diversas áreas administrativas que integran el Tribunal y coadyuvar con la Entidad en los casos que le indique respecto del Tribunal;*
 
-II. Presentar denuncias o querellas ante la autoridad competente por la presunción de actos constitutivos de delito imputables a los servidores públicos Tribunal;
+*II. Presentar denuncias o querellas ante la autoridad competente por la presunción de actos constitutivos de delito imputables a los servidores públicos Tribunal;*
 
-III. Recibir, instruir y canalizar ante el Pleno las quejas y denuncias relacionadas con servidores públicos del propio Tribunal y darles seguimiento hasta su conclusión;
+*III. Recibir, instruir y canalizar ante el Pleno las quejas y denuncias relacionadas con servidores públicos del propio Tribunal y darles seguimiento hasta su conclusión;*
 
-IV. Requerir a las unidades administrativas del Tribunal, la información necesaria para cumplir con sus atribuciones;
+*IV. Requerir a las unidades administrativas del Tribunal, la información necesaria para cumplir con sus atribuciones;*
 
-V. Vigilar que los servidores públicos del Tribunal se conduzcan en términos de lo dispuesto por esta Ley y demás disposiciones legales aplicables;
+*V. Vigilar que los servidores públicos del Tribunal se conduzcan en términos de lo dispuesto por esta Ley y demás disposiciones legales aplicables;*
 
-VI. Intervenir en la elaboración de las actas de entrega-recepción en términos de la normativa;
+*VI. Intervenir en la elaboración de las actas de entrega-recepción en términos de la normativa;*
 
-VII. Verificar que se cumpla con la insaculación y la asignación aleatoria de los turnos señalados en el artículo 34 de esta Ley, y
+*VII. Verificar que se cumpla con la insaculación y la asignación aleatoria de los turnos señalados en el artículo 34 de esta Ley, y*
 
-VIII. Las demás que le atribuyan las disposiciones legales y reglamentarias aplicables.
+*VIII. Las demás que le atribuyan las disposiciones legales y reglamentarias aplicables.*
 
 ###### Artículo 54.
 
@@ -1587,11 +1588,11 @@ El Congreso del Estado deberá, dentro del Presupuesto de Egresos del Gobierno d
 
 *REFORMA VIGENTE.- Se reforma el artículo 54 párrafo segundo del presente ordenamiento, por Artículo Segundo dispositivo del Decreto No. 1963, publicado en el Periódico Oficial “Tierra y Libertad” número 6319, de fecha 2024/06/14. Vigencia: 2024/06/15. Antes decía: Artículo 54. …*
 
-I. y II. …
+*I. y II. …*
 
-Al frente de cada dirección habrá un titular, que será nombrado por el Titular del Órgano Interno de Control del Tribunal.
+*Al frente de cada dirección habrá un titular, que será nombrado por el Titular del Órgano Interno de Control del Tribunal.*
 
-…
+*…*
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 3430, publicado en el Periódico Oficial “Tierra y Libertad” No. 5637 de fecha 2018/09/26. Vigencia 2018/09/27. Antes decía: Para el ejercicio de las atribuciones que tiene conferidas el Órgano interno de control del Tribunal, contará con los servidores públicos y los recursos económicos que le permita su presupuesto, que le sea asignado por el Congreso del Estado y que se incluirá por separado dentro de la partida destinada en el presupuesto del Estado al Tribunal. La partida que se apruebe para tal fin, nunca podrá ser inferior a la aprobada en el presupuesto del ejercicio fiscal inmediato anterior.*
 
@@ -1605,11 +1606,11 @@ Al frente de cada dirección habrá un titular, que será nombrado por el Titula
 
 ###### Artículo 54 Bis.
 
-La Visitaduría es un órgano auxiliar del Pleno del Tribunal, responsable de inspeccionar el funcionamiento jurisdiccional de las Salas y el desempeño de sus servidores públicos, así como de sustanciar los procedimientos de responsabilidad administrativa en el ámbito de su competencia.
+La Visitaduría es un órgano auxiliar del Pleno del Tribunal, responsable de inspeccionar el funcionamiento jurisdiccional de las Salas y el desempeño de sus servidores públicos, así como de sustanciar los procedimientos de responsabilidad administrativa en el ámbito de su competencia.
 
-El titular de la Visitaduría será designado por el Pleno del Tribunal; durará seis años en el cargo y solo podrá ser designado para un periodo más. Durante el ejercicio de su cargo no podrá formar parte de ningún partido político, ni desempeñar otro empleo, cargo o comisión, salvo los de docencia y los no remunerados en asociaciones científicas, artísticas o de beneficencia.
+El titular de la Visitaduría será designado por el Pleno del Tribunal; durará seis años en el cargo y solo podrá ser designado para un periodo más. Durante el ejercicio de su cargo no podrá formar parte de ningún partido político, ni desempeñar otro empleo, cargo o comisión, salvo los de docencia y los no remunerados en asociaciones científicas, artísticas o de beneficencia.
 
-Contará con la estructura necesaria para el desempeño de sus funciones, en términos de las disposiciones reglamentarias y el presupuesto respectivo.
+Contará con la estructura necesaria para el desempeño de sus funciones, en términos de las disposiciones reglamentarias y el presupuesto respectivo.
 
 Para ser titular de la visitaduría, deberán reunirse los requisitos establecidos en el artículo 52 del presente ordenamiento. La persona titular de la Visitaduría tendrá el mismo nivel de Secretario General de Acuerdos.
 
@@ -1621,33 +1622,33 @@ Para ser titular de la visitaduría, deberán reunirse los requisitos establecid
 
 La persona titular de la Visitaduría tendrá las siguientes atribuciones:
 
-I. Elaborar el Programa Anual de Visitas Ordinarias de Inspección y someterlo a la aprobación del Pleno del Tribunal por lo menos en la última sesión ordinaria del año anterior;
+I. Elaborar el Programa Anual de Visitas Ordinarias de Inspección y someterlo a la aprobación del Pleno del Tribunal por lo menos en la última sesión ordinaria del año anterior;
 
-II. Realizar visitas de inspección, ordinarias o extraordinarias, así como verificaciones a distancia, en su caso, dando cuenta de su resultado a través del dictamen respectivo al Pleno del Tribunal;
+II. Realizar visitas de inspección, ordinarias o extraordinarias, así como verificaciones a distancia, en su caso, dando cuenta de su resultado a través del dictamen respectivo al Pleno del Tribunal;
 
-III. Efectuar visitas extraordinarias cuando, a juicio del Pleno del Tribunal existan elementos que hagan presumir irregularidades en el funcionamiento de alguna Sala o bien, en casos urgentes. En la orden correspondiente deberán precisarse los puntos específicos que justifiquen la visita;
+III. Efectuar visitas extraordinarias cuando, a juicio del Pleno del Tribunal existan elementos que hagan presumir irregularidades en el funcionamiento de alguna Sala o bien, en casos urgentes. En la orden correspondiente deberán precisarse los puntos específicos que justifiquen la visita;
 
 IV. El Presidente del Tribunal, podrá instruir la práctica de visitas extraordinarias, debiendo dar cuenta de dicha situación al Pleno en la sesión ordinaria o extraordinaria mas próxima;
 
-V. Autorizar los dictámenes sobre las visitas ordinarias, extraordinarias, así como las verificaciones a distancia, basándose únicamente en los hechos asentados en las actas de visita;
+V. Autorizar los dictámenes sobre las visitas ordinarias, extraordinarias, así como las verificaciones a distancia, basándose únicamente en los hechos asentados en las actas de visita;
 
-VI. Informar al órgano interno de control, de los hechos o conductas de los servidores públicos y particulares que puedan constituir responsabilidades administrativas, de las que tenga conocimiento en el ejercicio de sus facultades;
+VI. Informar al órgano interno de control, de los hechos o conductas de los servidores públicos y particulares que puedan constituir responsabilidades administrativas, de las que tenga conocimiento en el ejercicio de sus facultades;
 
-VII. Notificar a las y los Magistrados integrantes de las Salas, los dictámenes sobre las visitas ordinarias, extraordinarias y las verificaciones a distancia, una vez que hayan sido autorizados por la propia Visitaduría;
+VII. Notificar a las y los Magistrados integrantes de las Salas, los dictámenes sobre las visitas ordinarias, extraordinarias y las verificaciones a distancia, una vez que hayan sido autorizados por la propia Visitaduría;
 
-VIII. Enviar al Pleno del Tribunal para su aprobación, los dictámenes sobre las visitas ordinarias, extraordinarias y las verificaciones a distancia;
+VIII. Enviar al Pleno del Tribunal para su aprobación, los dictámenes sobre las visitas ordinarias, extraordinarias y las verificaciones a distancia;
 
-IX. Elaborar los criterios derivados de los dictámenes aprobados, para someterlos a la consideración del Pleno del Tribunal;
+IX. Elaborar los criterios derivados de los dictámenes aprobados, para someterlos a la consideración del Pleno del Tribunal;
 
-X. Aprobar, por razón fundada, la reprogramación de visitas que se determinen, lo que deberá comunicarse a la Sala correspondiente y al Pleno del Tribunal;
+X. Aprobar, por razón fundada, la reprogramación de visitas que se determinen, lo que deberá comunicarse a la Sala correspondiente y al Pleno del Tribunal;
 
-XI. Vigilar que los procedimientos de inspección, de supervisión y las actas que se levanten, se ajusten a los lineamientos determinados por el Pleno del Tribunal, así como la demás normativa aplicable;
+XI. Vigilar que los procedimientos de inspección, de supervisión y las actas que se levanten, se ajusten a los lineamientos determinados por el Pleno del Tribunal, así como la demás normativa aplicable;
 
 XII. Rendir los informes que sean requeridos por el Pleno del Tribunal o su Presidente;
 
-XIII. Informar al Pleno del Tribunal de cualquier queja o denuncia que sea presentada ante la Visitaduría Judicial, el Pleno determinará el turno que corresponda, y
+XIII. Informar al Pleno del Tribunal de cualquier queja o denuncia que sea presentada ante la Visitaduría Judicial, el Pleno determinará el turno que corresponda, y
 
-Las demás que le confiera el Reglamento, así como los Acuerdos y disposiciones que en la materia emita el Pleno del Tribunal.
+Las demás que le confiera el Reglamento, así como los Acuerdos y disposiciones que en la materia emita el Pleno del Tribunal.
 
 *NOTAS:*
 
@@ -1975,51 +1976,51 @@ SEXTA. Derogada.
 
 *REFORMA VIGENTE.- Derogada por el artículo cuarto del Decreto No. 2589, publicado en el Periódico Oficial “Tierra y Libertad” número 5578 de fecha 2018/02/15. Antes decía: El Magistrado Titular de la Tercera Sala continuará fungiendo como Presidente hasta el 31 de diciembre de 2018; a partir del primero de enero de 2019 y hasta el 31 de diciembre de 2020, asumirá la Presidencia del Tribunal el Titular de la Cuarta Sala, y por último a partir del primero de enero de 2021 asumirá la Presidencia del Tribunal de Justicia Administrativa el Titular de la Quinta Sala hasta el 31 de diciembre de 2022; a partir del primero de enero de 2023 se procederá conforme a lo previsto en la Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Morelos.*
 
-SÉPTIMA. Derogada.
+*SÉPTIMA. Derogada.*
 
 *NOTAS:*
 
 *REFORMA VIGENTE.- Derogada por el artículo cuarto del Decreto No. 2589, publicado en el Periódico Oficial “Tierra y Libertad” número 5578 de fecha 2018/02/15. Antes decía: A la entrada en vigor de la presente Ley, quedarán designados como Magistrados de las Salas Especializadas en Responsabilidades Administrativas, los Titulares de las Salas Cuarta y Quinta, por un plazo de nueve años. Lo anterior sin perjuicio de que dichos Magistrados podrán mantener su adscripción durante todo su encargo, en razón de las consideraciones expuestas en el presente Decreto.*
 
-OCTAVA. El Tribunal de Justicia Administrativa dentro de los noventa días siguientes a la entrada en vigor de la Ley de Justicia Administrativa del Estado de Morelos, deberá expedir el reglamento interior de la presente Ley, mientras tanto continuará rigiendo el reglamento vigente en lo que no se oponga a lo previsto en este ordenamiento.
+*OCTAVA. El Tribunal de Justicia Administrativa dentro de los noventa días siguientes a la entrada en vigor de la Ley de Justicia Administrativa del Estado de Morelos, deberá expedir el reglamento interior de la presente Ley, mientras tanto continuará rigiendo el reglamento vigente en lo que no se oponga a lo previsto en este ordenamiento.*
 
-NOVENA. El Tribunal de Justicia Administrativa dentro de los ciento veinte días naturales siguientes a la entrada en vigor de la presente Ley, deberá expedir los Manuales de Organización y Procedimientos del Tribunal de Justicia Administrativa.
+*NOVENA. El Tribunal de Justicia Administrativa dentro de los ciento veinte días naturales siguientes a la entrada en vigor de la presente Ley, deberá expedir los Manuales de Organización y Procedimientos del Tribunal de Justicia Administrativa.*
 
-DÉCIMA. A partir de que entre en vigor la Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Morelos, las Salas Especializadas sólo conocerán de asuntos en materia de responsabilidades administrativas de los servidores públicos, debiendo continuar con la substanciación de los asuntos que a la fecha tengan asignados hasta su conclusión.
+*DÉCIMA. A partir de que entre en vigor la Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Morelos, las Salas Especializadas sólo conocerán de asuntos en materia de responsabilidades administrativas de los servidores públicos, debiendo continuar con la substanciación de los asuntos que a la fecha tengan asignados hasta su conclusión.*
 
-DÉCIMA PRIMERA. Los procedimientos iniciados con anterioridad a la entrada en vigor de la Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Morelos serán concluidos conforme a las disposiciones aplicables vigentes a su inicio.
+*DÉCIMA PRIMERA. Los procedimientos iniciados con anterioridad a la entrada en vigor de la Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Morelos serán concluidos conforme a las disposiciones aplicables vigentes a su inicio.*
 
-DÉCIMA SEGUNDA. El Tribunal de Justicia Administrativa dentro de los noventa días naturales siguientes a la entrada en vigor de la Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Morelos, deberá expedir el Reglamento interior; mientras tanto, continuará rigiendo el reglamento vigente en lo que no se oponga a lo previsto en este ordenamiento.
+*DÉCIMA SEGUNDA. El Tribunal de Justicia Administrativa dentro de los noventa días naturales siguientes a la entrada en vigor de la Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Morelos, deberá expedir el Reglamento interior; mientras tanto, continuará rigiendo el reglamento vigente en lo que no se oponga a lo previsto en este ordenamiento.*
 
-DÉCIMA TERCERA. El Tribunal de Justicia Administrativa, dentro de los ciento veinte días naturales siguientes a la entrada en vigor de la Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Morelos, deberá expedir los Manuales de Organización y Procedimientos del Tribunal de Justicia Administrativa.
+*DÉCIMA TERCERA. El Tribunal de Justicia Administrativa, dentro de los ciento veinte días naturales siguientes a la entrada en vigor de la Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Morelos, deberá expedir los Manuales de Organización y Procedimientos del Tribunal de Justicia Administrativa.*
 
-DÉCIMA \*CUARTA. Derogada.
+*DÉCIMA CUARTA. Derogada.*
 
 *NOTAS:*
 
 *REFORMA VIGENTE.- Derogada por el artículo transitorio tercero del Decreto No. 2501 publicado en el Periódico Oficial “Tierra y Libertad” No. 5564 de fecha 2017/12/27. Vigencia 2017/12/28. Antes decía: A la entrada en vigor de la Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Morelos, a propuesta que efectúe la Junta Política y de Gobierno, el Congreso nombrará por el voto aprobatorio de las dos terceras partes de sus miembros, al Titular del Órgano Interno de Control del Tribunal de Justicia Administrativa del Estado de Morelos.*
 
-DÉCIMA QUINTA. Se derogan todas las disposiciones de igual o menor rango que se opongan a la presente Reforma.
+*DÉCIMA QUINTA. Se derogan todas las disposiciones de igual o menor rango que se opongan a la presente Reforma.*
 
-Recinto Legislativo, en Sesión Ordinaria a los trece días del mes de julio del año dos mil diecisiete.
+*Recinto Legislativo, en Sesión Ordinaria a los trece días del mes de julio del año dos mil diecisiete.*
 
-Atentamente. Los CC. Diputados Integrantes de la Mesa Directiva del Congreso del Estado. Dip. Beatriz Vicera Alatriste. Presidenta. Dip. Silvia Irra Marín. Secretaria. Dip. Edith Beltrán Carrillo. Secretaria. Rúbricas.
+*Atentamente. Los CC. Diputados Integrantes de la Mesa Directiva del Congreso del Estado. Dip. Beatriz Vicera Alatriste. Presidenta. Dip. Silvia Irra Marín. Secretaria. Dip. Edith Beltrán Carrillo. Secretaria. Rúbricas.*
 
-Por tanto, mando se imprima, publique, circule y se le dé el debido cumplimiento.
+*Por tanto, mando se imprima, publique, circule y se le dé el debido cumplimiento.*
 
-Dado en la Residencia del Poder Ejecutivo, Casa Morelos, en la Ciudad de Cuernavaca, Capital del estado de Morelos a los dieciocho días del mes de julio de dos mil diecisiete.
+*Dado en la Residencia del Poder Ejecutivo, Casa Morelos, en la Ciudad de Cuernavaca, Capital del estado de Morelos a los dieciocho días del mes de julio de dos mil diecisiete.*
 
-“SUFRAGIO EFECTIVO. NO REELECCIÓN”
+*“SUFRAGIO EFECTIVO. NO REELECCIÓN”*
 
-GOBERNADOR CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE MORELOS
+*GOBERNADOR CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE MORELOS*
 
-GRACO LUIS RAMÍREZ GARRIDO ABREU
+*GRACO LUIS RAMÍREZ GARRIDO ABREU*
 
-SECRETARIO DE GOBIERNO
+*SECRETARIO DE GOBIERNO*
 
-M.C. MATÍAS QUIROZ MEDINA
+*M.C. MATÍAS QUIROZ MEDINA*
 
-RÚBRICAS.
+*RÚBRICAS.*
 
 DECRETO NÚMERO DOS MIL QUINIENTOS UNO POR EL QUE SE REFORMAN DIVERSOS ARTÍCULOS DE LA LEY ORGÁNICA DEL TRIBUNAL DE JUSTICIA ADMINISTRATIVA DEL ESTADO DE MORELOS, RESPECTO DE LAS ATRIBUCIONES Y TITULARIDAD DEL ÓRGANO INTERNO DE CONTROL DEL TRIBUNAL.
 

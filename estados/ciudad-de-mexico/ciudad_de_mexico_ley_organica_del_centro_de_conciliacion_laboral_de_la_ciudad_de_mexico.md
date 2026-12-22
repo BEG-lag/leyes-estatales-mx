@@ -8,11 +8,24 @@ articles: 27
 source: https://www.congresocdmx.gob.mx/archivo-d04454905a8cb27aa0fb818fe2c8e4cc06388658.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2022-11-11'
+pending_reforms:
+- published: '2026-07-13'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-14'
+  exceptions: true
+  articles:
+  - '11'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 13-07-2026 que este texto no incluye.
 ---
 
 # Ley Orgánica del Centro de Conciliación Laboral de la Ciudad de México
+
+### TÍTULO PRIMERO · FUNCIÓN DE CONCILIACIÓN PREJUDICIAL
+
+#### CAPÍTULO PRIMERO · Disposiciones Generales
 
 ###### Artículo 1.
 
@@ -78,7 +91,7 @@ La operación del Centro de Conciliación se regirá por los principios de digni
 
 El tratamiento de los datos proporcionados por las personas interesadas, estará sujeto a las disposiciones en materia de protección de datos personales en posesión de sujetos obligados, transparencia, acceso a la información pública y archivos.
 
-C A P Í T U L O S E G U N D O A t r i b u c i o n e s d e l C e n t r o d e C o n c i l i a c i ó n
+#### CAPÍTULO SEGUNDO · Atribuciones del Centro de Conciliación
 
 ###### Artículo 9.
 
@@ -126,9 +139,9 @@ XX. Implementar medidas que garanticen un ambiente laboral libre de todo tipo de
 
 XXI. Las que le confiera la Ley Federal del Trabajo, la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México y demás normativa aplicable.
 
-T Í T U L O S E G U N D O O R G A N I Z A C I Ó N , A D M I N I S T R A C I Ó N Y F U N C I O N A M I E N T O D E L C E N T R O D E C O N C I L I A C I Ó N L A B O R A L
+### TÍTULO SEGUNDO · ORGANIZACIÓN, ADMINISTRACIÓN Y FUNCIONAMIENTO DEL CENTRO DE CONCILIACIÓN LABORAL
 
-C A P Í T U L O P R I M E R O I n t e g r a c i ó n
+#### CAPÍTULO PRIMERO · Integración
 
 ###### Artículo 10.
 
@@ -138,7 +151,7 @@ I. La Junta de Gobierno, que será su máximo órgano de decisión; y
 
 II. La Dirección General, que se encargará de coordinar las actividades del Centro de Conciliación.
 
-C A P Í T U L O S E G U N D O J u n t a d e G o b i e r n o
+#### CAPÍTULO SEGUNDO · Junta de Gobierno
 
 ###### Artículo 11.
 
@@ -240,7 +253,7 @@ Las decisiones de la Junta de Gobierno se tomarán por mayoría de votos de sus 
 
 La Junta de Gobierno podrá acordar la realización de todas las operaciones inherentes al objeto del Centro de Conciliación con sujeción a las disposiciones legales correspondientes y, salvo aquellas facultades referidas en la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México, podrá delegar facultades extraordinarias a la persona titular de la Dirección General para actuar en casos urgentes, debidamente fundados y motivados en representación del Centro de Conciliación, debiendo dar cuenta de manera inmediata a sus integrantes a fin de que en la siguiente sesión ratifiquen el contenido de la decisión adoptada.
 
-C A P Í T U L O T E R C E R O D i r e c c i ó n G e n e r a l
+#### CAPÍTULO TERCERO · Dirección General
 
 ###### Artículo 18.
 
@@ -332,7 +345,7 @@ XVI. Todas aquellas que se deriven de la Ley Federal del Trabajo, la Ley Orgáni
 
 La persona titular de la Dirección General deberá proporcionar, en tiempo y forma, la información que soliciten los Comisarios Públicos y/o la persona titular del Órgano Interno de Control.
 
-C A P Í T U L O C U A R T O S e c r e t a r í a T é c n i c a
+#### CAPÍTULO CUARTO · Secretaría Técnica
 
 ###### Artículo 22.
 
@@ -376,7 +389,7 @@ XIV. Certificar las copias de las actas que se generen con motivo de las sesione
 
 XV. Las demás que le sean conferidas por la presente Ley o la Junta de Gobierno.
 
-T Í T U L O T E R C E R O V I G I L A N C I A , C O N T R O L Y E V A L U A C I Ó N D E L C E N T R O D E C O N C I L I A C I Ó N L A B O R A L
+### TÍTULO TERCERO · VIGILANCIA, CONTROL Y EVALUACIÓN DEL CENTRO DE CONCILIACIÓN LABORAL
 
 ###### Artículo 25.
 
@@ -402,7 +415,7 @@ VII. Las demás que le confiera la Ley Orgánica del Poder Ejecutivo y de la Adm
 
 El ejercicio de las facultades del Órgano Interno de Control, se realizarán sin perjuicio de las atribuciones de la Secretaría de la Contraloría General de la Ciudad de México.
 
-T Í T U L O C U A R T O P A T R I M O N I O D E L C E N T R O D E C O N C I L I A C I Ó N L A B O R A L
+### TÍTULO CUARTO · PATRIMONIO DEL CENTRO DE CONCILIACIÓN LABORAL
 
 ###### Artículo 27.
 
@@ -448,7 +461,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los veintiocho días
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III de la Constitución Política de los Estados Unidos Mexicanos; 32, apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 2 párrafo segundo, 3 fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los veintiocho días del mes de abril del año dos mil veintidós.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- EL SECRETARIO DE GOBIERNO, MARTÍ BATRES GUADARRAMA.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN VII DEL ARTÍCULO 19 DE LA LEY ORGÁNICA DEL CENTRO DE CONCILIACIÓN LABORAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 11 DE NOVIEMBRE DE 2022.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA LA FRACCIÓN VII DEL ARTÍCULO 19 DE LA LEY ORGÁNICA DEL CENTRO DE CONCILIACIÓN LABORAL DE LA CIUDAD DE MÉXICO, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 11 DE NOVIEMBRE DE 2022.**
 
 PRIMERO. Remítase a la persona titular de la Jefatura de Gobierno para su promulgación y publicación en la Gaceta Oficial de la Ciudad de México.
 

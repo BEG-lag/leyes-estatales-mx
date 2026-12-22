@@ -3,13 +3,15 @@ title: Ley de Arancel de Notarios
 slug: michoacan_ley_de_arancel_de_notarios
 kind: ley
 jurisdiction: Michoacán
-last_reform: '1974-09-19'
+last_reform: '1974-08-19'
 articles: 32
 source: http://congresomich.gob.mx/file/Ley-de-Arancel-de-Notarios.pdf
 publisher: H. Congreso del Estado de Michoacán
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '1974-09-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Arancel de Notarios

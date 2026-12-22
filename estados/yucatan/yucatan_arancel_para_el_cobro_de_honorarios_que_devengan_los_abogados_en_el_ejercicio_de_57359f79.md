@@ -8,7 +8,7 @@ articles: 36
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/385142_ARANCEL-COB-HONO-ABOG.DOC
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '1971-08-09'
 ---

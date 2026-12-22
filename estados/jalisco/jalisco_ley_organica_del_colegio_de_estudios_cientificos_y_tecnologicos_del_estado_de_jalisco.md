@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-05-23'
 ---
 
 # Ley Orgánica del Colegio de Estudios Científicos y Tecnológicos del Estado de Jalisco
@@ -532,11 +533,11 @@ NOVENO. La Junta Directiva cuenta con un periodo máximo de seis meses para adec
 
 DÉCIMO. Serán respetados los derechos laborales adquiridos con anterioridad a la entrada en vigor del presente decreto de los trabajadores del organismo.
 
-TRANSITORIOS DEL DECRETO 28251/LXII/20
+**TRANSITORIOS DEL DECRETO 28251/LXII/20**
 
 ÚNICO. El presente decreto entrara en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
-TRANSITORIOS DEL DECRETO 28399/LXII/21
+**TRANSITORIOS DEL DECRETO 28399/LXII/21**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 

@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-25'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de San Marcos, Jalisco para el ejercicio fiscal 2026
@@ -945,8 +947,6 @@ A los contribuyentes de este impuesto, que efectúen el pago correspondiente al 
 a) Si efectúan el pago durante los meses de enero y febrero del año 2026, se les concederá un beneficio del 15%
 
 b) Cuando el pago se efectúe durante los meses de marzo y abril del año 2026, se les concederá un beneficio del 5%
-
-.
 
 A los contribuyentes que efectúen su pago en los términos del inciso anterior no causarán los recargos que se hubieren generado en ese periodo.
 
@@ -4071,5 +4071,3 @@ APROBACIÓN: 28 de noviembre de 2025
 PUBLICACIÓN: 25 de diciembre de 2025 sec. LII
 
 VIGENCIA: 1 de enero de 2026
-
-PAGE \\\* MERGEFORMAT86

@@ -6,10 +6,12 @@ jurisdiction: Sonora
 last_reform: '2021-03-16'
 articles: 2
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/07/INxwXUSVaKKLvKplicsZpYCl_3akehCL.doc
+source_note: El archivo del congreso es la iniciativa con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-03-16'
 ---
 
 # Decreto Que Declara el día 25 de marzo de cada año, como “Día Estatal de los Profesionales de la Salud, que Dieron y Arriesgaron su Vida por los Sonorenses Combatiendo la Pandemia del COVID-19
@@ -64,7 +66,7 @@ ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de s
 
 ARTÍCULO SEGUNDO.- Para efectos de lo que se señala en el Artículo Segundo del presente Decreto, se instruye al Oficial Mayor del Congreso del Estado, para que realice las gestiones necesarias y se le dé cumplimento a más tardar el 24 de marzo del 2021.
 
-TRANSITORIO DEL DRECTO 185
+**TRANSITORIO DEL DRECTO 185**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado.
 

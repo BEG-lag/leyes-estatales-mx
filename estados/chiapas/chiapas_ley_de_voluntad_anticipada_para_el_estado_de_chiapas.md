@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-08-27'
 ---
 
 # Ley de Voluntad Anticipada para el Estado de Chiapas
@@ -152,7 +153,7 @@ El cargo de representante concluye:
 
 I. Por muerte del representado;
 
-HUMANOS, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA TACHADA EN LA PRESENTE FRACCIÓN, LA CUAL ENTRO EN VIGENCIA EL DÍA 24 DE AGOSTO DE 2026, FECHA QUE FUE NOTIFICADO ESTE PODER LEGISLATIVO).
+(EL 19 DE AGOSTO DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA EN RELACIÓN A LA ACCIÓN DE INCONSTITUCIONALIDAD 109/2025, PROMOVIDA POR LA COMISIÓN NACIONAL DE LOS DERECHOS HUMANOS, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA TACHADA EN LA PRESENTE FRACCIÓN, LA CUAL ENTRO EN VIGENCIA EL DÍA 24 DE AGOSTO DE 2026, FECHA QUE FUE NOTIFICADO ESTE PODER LEGISLATIVO).
 
 II. Por incapacidad legal del representante, declarada judicialmente;
 
@@ -250,7 +251,7 @@ El documento de voluntad anticipada ante la Institución de Salud, podrá suscri
 
 I. Cualquier persona mayor de edad con pleno uso de sus facultades mentales y con capacidad de ejercicio que se encuentre enferma en situación terminal, siempre que lo haga constar con el certificado emitido por el médico tratante y con el diagnóstico que le haya sido expedido por la Institución de Salud;
 
-HUMANOS, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA TACHADA EN LA PRESENTE FRACCIÓN, LA CUAL ENTRO EN VIGENCIA EL DÍA 24 DE AGOSTO DE 2026, FECHA QUE FUE NOTIFICADO ESTE PODER LEGISLATIVO).
+(EL 19 DE AGOSTO DE 2026, EL PLENO DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, EN EL RESOLUTIVO SEGUNDO DE LA SENTENCIA DICTADA EN RELACIÓN A LA ACCIÓN DE INCONSTITUCIONALIDAD 109/2025, PROMOVIDA POR LA COMISIÓN NACIONAL DE LOS DERECHOS HUMANOS, DECLARÓ LA INVALIDEZ DE LA PORCIÓN NORMATIVA TACHADA EN LA PRESENTE FRACCIÓN, LA CUAL ENTRO EN VIGENCIA EL DÍA 24 DE AGOSTO DE 2026, FECHA QUE FUE NOTIFICADO ESTE PODER LEGISLATIVO).
 
 II. Los padres o tutores de la persona menor de 18 años o del declarado legalmente incapaz, cuando se encuentre en situación terminal comprobable con el certificado emitido por el médico tratante y con el diagnóstico que le haya sido expedido por la Institución de Salud.
 

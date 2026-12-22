@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-04-07'
 ---
 
 # Ley que Regula las Casas de Empeño en el Estado de Durango
@@ -667,8 +668,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 DIP. MARCO AURELIO ROSALES SARACCO, PRESIDENTE., DIP. RENÉ CARREÓN GÓMEZ, SECRETARIO., DIP. CLAUDIA ERNESTINA HERNÁNDEZ ESPINO, SECRETARIA., RÚBRICAS
 
 DECRETO N° 440 DE LA LXIV LEGISLATURA. PUBLICADA EN EL PERIÓDICO OFICIAL DEL GOBIERNOS EL ESTADO DE DURANGO No. 53 BIS DE FECHA 31 DE DICIEMBRE DE 2009.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 118, LXIX LEGISLATURA, PERIODICO OFICIAL NO. 28 DE FECHA 7 DE ABRIL DE 2022.
 

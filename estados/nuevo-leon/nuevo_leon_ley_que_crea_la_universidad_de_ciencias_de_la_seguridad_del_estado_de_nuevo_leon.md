@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-01-17'
 ---
 
 # Ley que Crea la Universidad de Ciencias de la Seguridad del Estado de Nuevo León

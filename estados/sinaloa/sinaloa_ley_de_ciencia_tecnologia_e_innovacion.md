@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-09-23'
 ---
 
 # Ley de Ciencia, Tecnología e Innovación
@@ -1082,9 +1083,7 @@ El Secretario de Desarrollo Económico
 
 C. Eduardo Ortiz Hernández
 
-\------
-
-TRANSITORIOS DE LAS REFORMAS
+**TRANSITORIOS DE LAS REFORMAS**
 
 (Decreto No. 568, publicado en el P.O. No. 080 del 01 de julio de 2016).
 

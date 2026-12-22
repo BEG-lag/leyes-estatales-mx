@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '2023-03-23'
 audit_note: 'La sustituyó una ley posterior del mismo nombre: Ley de Mecanismos Alternativos de Solución de Controversias para el Estado de Puebla (2026-08-01)'
 ---
 
@@ -361,7 +362,7 @@ V. Cierre y/o acuerdo: En esta etapa la persona facilitadora deberá confirmar c
 
 ###### ARTÍCULO 27.
 
-La conciliación se desarrollará en los mismos términos previstos para la mediación; sin embargo, a diferencia de ésta, la persona facilitadora estará autorizada para proponer soluciones basadas en criterios objetivos y discernir los más idóneos para las partes, con respeto a los principios de esta Ley.
+La conciliación se desarrollará en los mismos términos previstos para la mediación; sin embargo, a diferencia de ésta, la persona facilitadora estará autorizada para proponer soluciones basadas en criterios objetivos y discernir los más idóneos para las partes, con respeto a los principios de esta Ley.
 
 Se entenderán por criterios objetivos los parámetros legales o de marcos teóricos o cualquier parámetro incontrovertible e indubitable y que permita a las personas intervinientes cambiar su postura ante el conflicto, siendo siempre decisión de las partes adoptarlas o no.
 
@@ -447,7 +448,7 @@ En materia penal y/o de justicia para adolescentes, tratándose de acuerdos repa
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE MECANISMOS ALTERNATIVOS DE SOLUCIÓN DE CONTROVERSIAS DEL ESTADO LIBRE Y SOBERANO DE PUEBLA; publicado en el Periódico Oficial del Estado, el jueves 23 de marzo de 2023, Número 16, Cuarta Sección, Tomo DLXXV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que expide la LEY DE MECANISMOS ALTERNATIVOS DE SOLUCIÓN DE CONTROVERSIAS DEL ESTADO LIBRE Y SOBERANO DE PUEBLA; publicado en el Periódico Oficial del Estado, el jueves 23 de marzo de 2023, Número 16, Cuarta Sección, Tomo DLXXV).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado, y entrará en vigor al día hábil siguiente de su publicación.
 

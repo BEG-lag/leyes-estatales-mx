@@ -3,7 +3,7 @@ title: Ley del Instituto de la Defensoria Penal Pública del Estado de Querétar
 slug: queretaro_ley_del_instituto_de_la_defensoria_penal_publica_del_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2014-11-29'
+last_reform: '2016-05-30'
 articles: 27
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-067.pdf
 publisher: Legislatura del Estado de Querétaro

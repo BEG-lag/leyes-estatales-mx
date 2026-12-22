@@ -64,7 +64,7 @@ XVII. Prevenir, reducir, sustituir, limitar o, en su caso, eliminar el uso de pr
 
 Para los efectos de esta Ley, son aplicables las definiciones contenidas en la Ley General para la Prevención y Gestión Integral de los Residuos, la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Ley de Protección Ambiental para el Desarrollo Sustentable del Estado de Querétaro y las normas oficiales mexicanas, que no contradigan las que establecen los ordenamientos anteriores, así como las siguientes:
 
-I. Aprovechamiento de los Residuos: Conjunto de acciones cuyo objetivo es manejar los residuos como recursos mediante su reutilización, reparación, renovación, remanufactura, rediseño, reciclado, recuperación de materiales secundarios o de energía, o de su compostaje, según corresponda;
+I. Aprovechamiento de los Residuos: Conjunto de acciones cuyo objetivo es manejar los residuos como recursos mediante su reutilización, reparación, renovación, remanufactura, rediseño, reciclado, recuperación de materiales secundarios o de energía, o de su compostaje, según corresponda;
 
 II. Biorresiduo: Sustratos orgánicos biodegradables de origen vegetal o animal, susceptibles de degradarse por procesos de tratamiento biológico, generados en el ámbito domiciliario, comercial o industrial;
 
@@ -84,7 +84,7 @@ IX. Logística inversa: Procedimiento mediante el cual los productos y envases p
 
 X. Materiales de un solo uso: Materiales que sin importar el origen no tengan una segunda vida, y que no están sujetos a un plan de manejo obligatorio y que no son reutilizables, reciclables, compostables, y que no sean susceptibles de valorización o aprovechamiento;
 
-XI. Prevención de la generación: Cualquier medida adoptada antes de que una sustancia, material, producto o subproducto se haya convertido en residuo que sirve para reducir la cantidad de los mismos, los impactos adversos de los residuos en la salud humana y en el medio ambiente o el contenido de sustancias nocivas en los materiales y productos. Esto incluirá, en particular, el ciclo interno de sustancias dentro de las plantas productivas, el diseño de productos de bajo desperdicio, la reutilización de productos o la extensión de la vida útil de los productos, así como un patrón de consumo responsable dirigido a la adquisición de productos de bajo potencial de contaminación y bajo desperdicio, y al uso de empaques reutilizables;
+XI. Prevención de la generación: Cualquier medida adoptada antes de que una sustancia, material, producto o subproducto se haya convertido en residuo que sirve para reducir la cantidad de los mismos, los impactos adversos de los residuos en la salud humana y en el medio ambiente o el contenido de sustancias nocivas en los materiales y productos. Esto incluirá, en particular, el ciclo interno de sustancias dentro de las plantas productivas, el diseño de productos de bajo desperdicio, la reutilización de productos o la extensión de la vida útil de los productos, así como un patrón de consumo responsable dirigido a la adquisición de productos de bajo potencial de contaminación y bajo desperdicio, y al uso de empaques reutilizables;
 
 XII. Procuraduría: La Procuraduría Estatal de Protección al Medio Ambiente y Desarrollo Urbano del Estado de Querétaro;
 
@@ -1418,7 +1418,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉ
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO DEL ESTADO DE QUERÉTARO, A LOS VEINTIDÓS DÍAS DEL MES DE SEPTIEMBRE DEL AÑO DOS MIL VEINTIUNO.
 
-A T E N T A M E N T E QUINCUAGÉSIMA NOVENA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
+ATENTAMENTE QUINCUAGÉSIMA NOVENA LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
 DIP. JORGE HERRERA MARTÍNEZ PRESIDENTE Rúbrica
 

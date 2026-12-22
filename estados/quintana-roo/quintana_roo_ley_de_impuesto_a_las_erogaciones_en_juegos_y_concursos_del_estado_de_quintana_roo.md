@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-16'
 ---
 
 # Ley de Impuesto a las Erogaciones en Juegos y Concursos del Estado de Quintana Roo
@@ -100,7 +101,7 @@ Diputado Presidente: Diputada Secretaria:
 
 Lic. Jesús Alberto Zetina Tejero. C. Eugenia Guadalupe Solís Salazar. ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
 
-DECRETO 193 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 16 DE DICIEMBRE DE
+DECRETO 193 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 16 DE DICIEMBRE DE 2025.
 
 **TRANSITORIOS**
 

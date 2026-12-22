@@ -10,6 +10,7 @@ publisher: Legislatura del Estado de Querétaro
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
+audit_note: 'La Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados (DOF 20-03-2025) sustituyó a la de 2017 y cambió las autoridades de la materia. No abroga por sí sola esta ley, pero no se encontró que el congreso local la haya armonizado: confirma qué autoridad y qué procedimiento aplican.'
 ---
 
 # Ley de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Querétaro
@@ -1454,7 +1455,7 @@ REFORMA
 
 • Ley que reforma, adiciona y deroga diversas disposiciones de la administración pública del Estado de Querétaro: publicada el 30 de septiembre de 2021 (P. O. No. 87)
 
-• Fe de erratas de la Ley que reforma, adiciona y deroga diversas disposiciones de la Administración Pública del Estado de Querétaro: publicada el 08 de octubre de 2021 (P.O. No.
+• Fe de erratas de la Ley que reforma, adiciona y deroga diversas disposiciones de la Administración Pública del Estado de Querétaro: publicada el 08 de octubre de 2021 (P.O. No. 91)
 
 TRANSITORIOS 30 de septiembre de 2021 (P. O. No. 87)
 

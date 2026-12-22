@@ -3,7 +3,7 @@ title: Ley de la Comisión Estatal de los Derechos Humanos
 slug: chihuahua_ley_de_la_comision_estatal_de_los_derechos_humanos
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2011-04-02'
+last_reform: '2024-08-31'
 articles: 70
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/82.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -764,7 +764,7 @@ Publicado en el Periódico Oficial del Estado No. 21 del 13 de marzo de 2019
 
 ARTÍCULO CUARTO.- Se REFORMAN los artículos 5, párrafo primero; y 19, fracción V. Se ADICIONA al artículo 19, la fracción VII; y al Título II, un Capítulo IV BIS, denominado: “DEL ÓRGANO INTERNO DE CONTROL”, que contiene los artículos del 22 A al 22 H; todos de la Ley de la Comisión Estatal de los Derechos Humanos.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -836,7 +836,7 @@ Publicado en el Periódico Oficial del Estado No. 70 del 31 de agosto de 2024
 
 ARTÍCULO ÚNICO.- Se REFORMAN los artículos 11 y 14, ambos de la Ley de la Comisión Estatal de los Derechos Humanos.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -882,12 +882,12 @@ TÍTULO V CAPÍTULO ÚNICO RÉGIMEN LABORAL | 60
 
 TÍTULO VI CAPÍTULO ÚNICO PATRIMONIO Y PRESUPUESTO DE LA COMISIÓN ESTATAL | DEL 61 AL 62
 
-T R A N S I T O R I O S | DEL PRIMERO AL SEPTIMO
+TRANSITORIOS | DEL PRIMERO AL SEPTIMO
 
-TRANSITORIOS DEL DECRETO 807-2012 | DEL PRIMERO AL NOVENO
+**TRANSITORIOS DEL DECRETO 807-2012 | DEL PRIMERO AL NOVENO**
 
-TRANSITORIOS DEL DECRETO LXVI/0032/2018 I P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO LXVI/0032/2018 I P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO LXVII/RFLYC/0650/2023 I P.O. | DEL PRIMERO AL TERCERO
+**TRANSITORIOS DEL DECRETO LXVII/RFLYC/0650/2023 I P.O. | DEL PRIMERO AL TERCERO**
 
-TRANSITORIOS DEL DECRETO LXVII/RFLEY/945/2024 XVI P.E. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO LXVII/RFLEY/945/2024 XVI P.E. | PRIMERO Y SEGUNDO**

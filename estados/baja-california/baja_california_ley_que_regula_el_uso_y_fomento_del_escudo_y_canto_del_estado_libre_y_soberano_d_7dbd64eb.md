@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2013-04-26'
 ---
 
 # Ley que Regula el Uso y Fomento del Escudo y Canto del Estado Libre y Soberano de Baja California
@@ -238,7 +239,7 @@ Artículo 7.- Fue reformado por Decreto No. 440, publicado en el Periódico Ofic
 
 ARTÍCULO UNICO TRANSITORIO DEL DECRETO No. 440, POR EL QUE SE REFORMA EL ARTÍCULO 7, PUBLICADO EN EL PERIÓDICO OFICIAL No. 20, TOMO CXX, DE FECHA 26 DE ABRIL DE 2013, EXPEDIDO POR LA H. XX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSÉ GUADALUPE OSUNA MILLÁN 2007-2013.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

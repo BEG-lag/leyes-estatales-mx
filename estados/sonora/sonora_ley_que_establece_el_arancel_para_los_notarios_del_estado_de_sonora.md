@@ -3,7 +3,7 @@ title: Ley que Establece el Arancel para los Notarios del Estado de Sonora
 slug: sonora_ley_que_establece_el_arancel_para_los_notarios_del_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2017-09-21'
+last_reform: '2017-08-03'
 articles: 30
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/4amy1t1aiLxg2C6J2i4WiULNzZViyxSG.doc
 publisher: H. Congreso del Estado de Sonora
@@ -11,6 +11,7 @@ captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '2017-09-21'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley que Establece el Arancel para los Notarios del Estado de Sonora
@@ -255,7 +256,7 @@ ARTICULO PRIMERO.- El presente ordenamiento entrará en vigor el día siguiente 
 
 ARTICULO SEGUNDO.- Se abroga el Acuerdo que contiene el Arancel para los Notarios del Estado de Sonora, publicado en el Boletín Oficial número 2 de fecha 5 de julio de 1984 y se derogan las disposiciones que se opongan a la presente Ley.
 
-TRANSITORIO DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -265,8 +266,8 @@ LEY No. 109.- B.O. No. 52, SECCIÓN I, de fecha 29 de diciembre de 1989.
 
 DECRETO No. 148; B. O. No. 10, sección III, de fecha 03 de agosto de 2017, que reforman los artículos 5o, 7o, 8o, 12, 16, 17 fracciones II y III, 18 fracciones III y IV, 19 fracciones I y II, 21 párrafo primero, 22, fracciones I y II, 23 y 26.
 
-I N D I C E
+INDICE
 
 LEY QUE ESTABLECE EL ARANCEL PARA LOS NOTARIOS DEL ESTADO DE SONORA 1
 
-T R A N S I T O R I O S 6
+TRANSITORIOS 6

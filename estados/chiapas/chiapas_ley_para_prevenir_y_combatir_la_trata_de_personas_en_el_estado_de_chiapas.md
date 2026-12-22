@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2020-08-05'
 ---
 
 # Ley para Prevenir y Combatir la Trata de Personas en el Estado de Chiapas

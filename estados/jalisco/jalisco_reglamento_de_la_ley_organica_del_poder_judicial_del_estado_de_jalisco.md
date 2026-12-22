@@ -3,13 +3,13 @@ title: Reglamento de la Ley Orgánica del Poder Judicial del Estado de Jalisco
 slug: jalisco_reglamento_de_la_ley_organica_del_poder_judicial_del_estado_de_jalisco
 kind: reglamento
 jurisdiction: Jalisco
-last_reform: '1995-02-08'
 articles: 255
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20de%20la%20Ley%20Org%C3%A1nica%20del%20Poder%20Judicial%20del%20Estado%20de%20Jalisco.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '1995-02-08'
 numbering_gaps:
   missing: 1
   duplicated: 0
@@ -1175,7 +1175,7 @@ III. El personal técnico y administrativo que determine el Pleno y autorice el 
 
 Son obligaciones y atribuciones del Director General las mencionadas en el artículo 118 de la Ley y las que con posterioridad acuerde el Pleno del Supremo Tribunal de Justicia.
 
-Artículo1 160. Son obligaciones y atribuciones del Jefe de la Unidad Departamental de Control y Situación patrimonial:
+Artículo 1 160. Son obligaciones y atribuciones del Jefe de la Unidad Departamental de Control y Situación patrimonial:
 
 I. Controlar los bienes que integran el patrimonio físico del Poder Judicial, a través de la identificación, codificación, registro y resguardo respectivos;
 

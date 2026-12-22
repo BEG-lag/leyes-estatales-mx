@@ -3,6 +3,7 @@ title: Ley de Ingresos del Municipio de Atltzayanca, para el ejercicio fiscal 20
 slug: tlaxcala_ley_de_ingresos_del_municipio_de_atltzayanca_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Tlaxcala
+last_reform: '2025-11-14'
 articles: 75
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/m02.docx
 publisher: H. Congreso del Estado de Tlaxcala
@@ -12,6 +13,7 @@ audit_date: '2026-12-19'
 numbering_gaps:
   missing: 1
   duplicated: 0
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Atltzayanca, para el ejercicio fiscal 2026
@@ -60,7 +62,87 @@ c) Código Financiero: El Código Financiero para el Estado de Tlaxcala y sus Mu
 
 d) Impuestos: Son las contribuciones establecidas en la ley que deben pagar las personas físicas y morales que se encuentran en la situación jurídica o de hecho, previsto por la misma y que sean distintas de las aportaciones de seguridad
 
-Municipio de AtltzayancaIngreso EstimadoIniciativa de Ley de Ingresos para el EjercicioFiscal 2026Total\$ 100,258,611.00Impuestos529,751.00Impuestos Sobre los Ingresos0.00Impuestos Sobre el Patrimonio529,751.00Impuestos Sobre la Producción, el Consumo ylas Transacciones0.00Impuestos al Comercio Exterior0.00Impuestos Sobre Nóminas y Asimilables0.00Impuestos Ecológicos0.00Accesorios de Impuestos0.00Otros Impuestos0.00Impuestos no Comprendidos en la Ley de Ingresos Vigente, Causados en EjerciciosFiscales Anteriores Pendientes de Liquidación o Pago0.00Cuotas y Aportaciones de Seguridad Social0.00Aportaciones para Fondos de Vivienda0.00Cuotas para la Seguridad Social0.00Cuotas de Ahorro para el Retiro0.00Otras Cuotas y Aportaciones para la Seguridad Social0.00Accesorios de Cuotas y Aportaciones deSeguridad Social0.00Contribuciones de Mejoras0.00Contribuciones de Mejoras por Obras Públicas0.00Contribuciones de Mejoras no Comprendidas en la Ley de Ingresos Vigente, Causadas en Ejercicios Fiscales Anteriores Pendientes deLiquidación o Pago0.00Derechos853,113.00Derechos por el Uso, Goce, Aprovechamiento o Explotación de Bienes de Dominio Público0.00Derechos por Prestación de Servicios853,113.00Otros Derechos0.00Accesorios de Derechos0.00Derechos no Comprendidos en la Ley de Ingresos Vigente, Causados en EjerciciosFiscales Anteriores Pendientes de Liquidación o Pago0.00Productos1,083,059.00Productos1,083,059.00Productos no Comprendidos en la Ley de IngresosVigente, Causados en Ejercicios Fiscales Anteriores la Pendientes de Liquidación o Pago0.00Aprovechamientos59,113.00Aprovechamientos59,113.00Aprovechamientos Patrimoniales0.00Accesorios de Aprovechamientos0.00Aprovechamientos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidacióno Pago0.00Ingresos por Venta de Bienes, Prestación deServicios y Otros Ingresos0.00Ingresos por Venta de Bienes y Prestación de Servicios de Instituciones Públicas deSeguridad Social0.00Ingresos por Venta de Bienes y Prestación de Servicios de Empresas Productivas del Estado0.00Ingresos por Venta de Bienes y Prestación deServicios de Entidades Paraestatales y Fideicomisos No Empresariales y NoFinancieros0.00Municipio de AtltzayancaIngreso EstimadoIniciativa de Ley de Ingresos para el EjercicioFiscal 2026Total\$ 100,258,611.00Impuestos529,751.00Impuestos Sobre los Ingresos0.00Impuestos Sobre el Patrimonio529,751.00Impuestos Sobre la Producción, el Consumo ylas Transacciones0.00Impuestos al Comercio Exterior0.00Impuestos Sobre Nóminas y Asimilables0.00Impuestos Ecológicos0.00Accesorios de Impuestos0.00Otros Impuestos0.00Impuestos no Comprendidos en la Ley de Ingresos Vigente, Causados en EjerciciosFiscales Anteriores Pendientes de Liquidación o Pago0.00Cuotas y Aportaciones de Seguridad Social0.00Aportaciones para Fondos de Vivienda0.00Cuotas para la Seguridad Social0.00Cuotas de Ahorro para el Retiro0.00Otras Cuotas y Aportaciones para la Seguridad Social0.00Accesorios de Cuotas y Aportaciones deSeguridad Social0.00Contribuciones de Mejoras0.00Contribuciones de Mejoras por Obras Públicas0.00Contribuciones de Mejoras no Comprendidas en la Ley de Ingresos Vigente, Causadas en Ejercicios Fiscales Anteriores Pendientes deLiquidación o Pago0.00Derechos853,113.00Derechos por el Uso, Goce, Aprovechamiento o Explotación de Bienes de Dominio Público0.00Derechos por Prestación de Servicios853,113.00Otros Derechos0.00Accesorios de Derechos0.00Derechos no Comprendidos en la Ley de Ingresos Vigente, Causados en EjerciciosFiscales Anteriores Pendientes de Liquidación o Pago0.00Productos1,083,059.00Productos1,083,059.00Productos no Comprendidos en la Ley de IngresosVigente, Causados en Ejercicios Fiscales Anteriores la Pendientes de Liquidación o Pago0.00Aprovechamientos59,113.00Aprovechamientos59,113.00Aprovechamientos Patrimoniales0.00Accesorios de Aprovechamientos0.00Aprovechamientos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidacióno Pago0.00Ingresos por Venta de Bienes, Prestación deServicios y Otros Ingresos0.00Ingresos por Venta de Bienes y Prestación de Servicios de Instituciones Públicas deSeguridad Social0.00Ingresos por Venta de Bienes y Prestación de Servicios de Empresas Productivas del Estado0.00Ingresos por Venta de Bienes y Prestación deServicios de Entidades Paraestatales y Fideicomisos No Empresariales y NoFinancieros0.00social, contribuciones de mejoras y derechos;
+social, contribuciones de mejoras y derechos;
+
+Municipio de Atltzayanca | Ingreso Estimado
+
+Iniciativa de Ley de Ingresos para el Ejercicio Fiscal 2026 |
+
+Total | \$ 100,258,611.00
+
+Impuestos | 529,751.00
+
+Impuestos Sobre los Ingresos | 0.00
+
+Impuestos Sobre el Patrimonio | 529,751.00
+
+Impuestos Sobre la Producción, el Consumo y las Transacciones | 0.00
+
+Impuestos al Comercio Exterior | 0.00
+
+Impuestos Sobre Nóminas y Asimilables | 0.00
+
+Impuestos Ecológicos | 0.00
+
+Accesorios de Impuestos | 0.00
+
+Otros Impuestos | 0.00
+
+Impuestos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago | 0.00
+
+Cuotas y Aportaciones de Seguridad Social | 0.00
+
+Aportaciones para Fondos de Vivienda | 0.00
+
+Cuotas para la Seguridad Social | 0.00
+
+Cuotas de Ahorro para el Retiro | 0.00
+
+Otras Cuotas y Aportaciones para la Seguridad Social | 0.00
+
+Accesorios de Cuotas y Aportaciones de Seguridad Social | 0.00
+
+Contribuciones de Mejoras | 0.00
+
+Contribuciones de Mejoras por Obras Públicas | 0.00
+
+Contribuciones de Mejoras no Comprendidas en la Ley de Ingresos Vigente, Causadas en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago | 0.00
+
+Derechos | 853,113.00
+
+Derechos por el Uso, Goce, Aprovechamiento o Explotación de Bienes de Dominio Público | 0.00
+
+Derechos por Prestación de Servicios | 853,113.00
+
+Otros Derechos | 0.00
+
+Accesorios de Derechos | 0.00
+
+Derechos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago | 0.00
+
+Productos | 1,083,059.00
+
+Productos | 1,083,059.00
+
+Productos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores la Pendientes de Liquidación o Pago | 0.00
+
+Aprovechamientos | 59,113.00
+
+Aprovechamientos | 59,113.00
+
+Aprovechamientos Patrimoniales | 0.00
+
+Accesorios de Aprovechamientos | 0.00
+
+Aprovechamientos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago | 0.00
+
+Ingresos por Venta de Bienes, Prestación de Servicios y Otros Ingresos | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Instituciones Públicas de Seguridad Social | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Empresas Productivas del Estado | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales y Fideicomisos No Empresariales y No Financieros | 0.00
 
 e) Ley: Ley de ingresos del Municipio de Atltzayanca, para el ejercicio fiscal 2026;
 
@@ -86,7 +168,49 @@ n) UMA: A la Unidad de Medida y Actualización que se utiliza como unidad de cue
 
 Los ingresos mencionados en el artículo anterior se describen en los siguientes conceptos y cantidades estimadas:
 
-Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Con Financieras conParticipación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras Monetarias conParticipación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras No Monetarias conParticipación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación deServicios de Fideicomisos Financieros Públicos con Participación Estatal Mayoritaria.0.00Ingresos por Venta de Bienes y Prestación deServicios de los Poderes Legislativo y Judicial, y de los Órganos Autónomos0.00Otros Ingresos0.00Participaciones, Aportaciones, Convenios, Incentivos Derivados de la Colaboración Fiscal yFondos Distintos de Aportaciones97,733,575.00Participaciones48,634,046.00Aportaciones49,099,529.00Convenios0.00Incentivos Derivados de la Colaboración Fiscal0.00Fondos Distintos de Aportaciones0.00Transferencias, Asignaciones, Subsidios ySubvenciones, y Pensiones y Jubilaciones0.00Transferencias y Asignaciones0.00Subsidios y Subvenciones0.00Pensiones y Jubilaciones0.00Transferencias del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo0.00Ingresos Derivados de Financiamientos0.00Endeudamiento Interno0.00Endeudamiento Externo0.00Financiamiento Interno0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Con Financieras conParticipación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras Monetarias conParticipación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras No Monetarias conParticipación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación deServicios de Fideicomisos Financieros Públicos con Participación Estatal Mayoritaria.0.00Ingresos por Venta de Bienes y Prestación deServicios de los Poderes Legislativo y Judicial, y de los Órganos Autónomos0.00Otros Ingresos0.00Participaciones, Aportaciones, Convenios, Incentivos Derivados de la Colaboración Fiscal yFondos Distintos de Aportaciones97,733,575.00Participaciones48,634,046.00Aportaciones49,099,529.00Convenios0.00Incentivos Derivados de la Colaboración Fiscal0.00Fondos Distintos de Aportaciones0.00Transferencias, Asignaciones, Subsidios ySubvenciones, y Pensiones y Jubilaciones0.00Transferencias y Asignaciones0.00Subsidios y Subvenciones0.00Pensiones y Jubilaciones0.00Transferencias del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo0.00Ingresos Derivados de Financiamientos0.00Endeudamiento Interno0.00Endeudamiento Externo0.00Financiamiento Interno0.00disposiciones legales lo permitan, o mediante Ley o Decreto que expida el Congreso del Estado de Tlaxcala.
+disposiciones legales lo permitan, o mediante Ley o Decreto que expida el Congreso del Estado de Tlaxcala.
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Con Financieras con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras Monetarias con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras No Monetarias con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Fideicomisos Financieros Públicos con Participación Estatal Mayoritaria. | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de los Poderes Legislativo y Judicial, y de los Órganos Autónomos | 0.00
+
+Otros Ingresos | 0.00
+
+Participaciones, Aportaciones, Convenios, Incentivos Derivados de la Colaboración Fiscal y Fondos Distintos de Aportaciones | 97,733,575.00
+
+Participaciones | 48,634,046.00
+
+Aportaciones | 49,099,529.00
+
+Convenios | 0.00
+
+Incentivos Derivados de la Colaboración Fiscal | 0.00
+
+Fondos Distintos de Aportaciones | 0.00
+
+Transferencias, Asignaciones, Subsidios y Subvenciones, y Pensiones y Jubilaciones | 0.00
+
+Transferencias y Asignaciones | 0.00
+
+Subsidios y Subvenciones | 0.00
+
+Pensiones y Jubilaciones | 0.00
+
+Transferencias del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo | 0.00
+
+Ingresos Derivados de Financiamientos | 0.00
+
+Endeudamiento Interno | 0.00
+
+Endeudamiento Externo | 0.00
+
+Financiamiento Interno | 0.00
 
 Artículo 5. Corresponde a la Tesorería Municipal la recaudación y administración de los ingresos municipales, y podrá ser auxiliada por las Presidencias de Comunidad y por las dependencias o entidades de la administración pública municipal, así como por los organismos públicos conforme a lo dispuesto en el Código Financiero.
 

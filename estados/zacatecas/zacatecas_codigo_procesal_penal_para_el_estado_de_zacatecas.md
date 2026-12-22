@@ -14,7 +14,7 @@ numbering_gaps:
   missing: 1
   duplicated: 0
 superseded_by: Código Nacional de Procedimientos Penales
-audit_note: Tiene cambios posteriores a la ley nacional de la materia (Código Nacional de Procedimientos Penales, DOF 2014-03-05), que abrogó las locales. Confirma si rige.
+audit_note: 'El Código Nacional de Procedimientos Penales (DOF 05-03-2014, transitorio Tercero) abrogó los códigos procesales penales de los estados para los procedimientos iniciados desde su entrada en vigor, a más tardar el 18-06-2016. Este texto sólo puede aplicar a asuntos anteriores. Una declaratoria local lo confirma: sigue rigiendo, en lo conducente, los procedimientos anteriores y queda abrogado conforme éstos se agotan.'
 ---
 
 # Código Procesal Penal para el Estado de Zacatecas
@@ -5539,7 +5539,7 @@ Y para que llegue al conocimiento de todos y se le dé el debido cumplimiento, m
 
 DADO en el Despacho del Poder Ejecutivo del Estado, el día veinticuatro del mes de Agosto del año dos mil siete. ATENTAMENTE. «EL TRABAJO TODO LO VENCE». LA GOBERNADORA DEL ESTADO DE ZACATECAS.- AMALIA D. GARCÍA MEDINA; EL SECRETARIO GENERAL DE GOBIERNO.- LUIS GERARDO ROMO FONSECA.- Rúbricas.
 
-ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMA AL PRESENTE ORDENAMIENTO.
+**ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMA AL PRESENTE ORDENAMIENTO.**
 
 PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (15 DE SEPTIEMBRE DE 2007). PUBLICACIÓN ORIGINAL.
 
@@ -5631,7 +5631,7 @@ I. A las cero horas del día cinco de enero de dos mil quince, para los Distrito
 
 II. A las cero horas del día cuatro de enero de dos mil dieciséis, para los Distritos Judiciales de Pinos, Loreto, Sombrerete y Fresnillo.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo primero.- Publíquese la presente Declaratoria en el Periódico Oficial, Órgano del Gobierno del Estado, sesenta días naturales anteriores a la entrada en vigor en esta entidad federativa, del Código Nacional de Procedimientos Penales.
 

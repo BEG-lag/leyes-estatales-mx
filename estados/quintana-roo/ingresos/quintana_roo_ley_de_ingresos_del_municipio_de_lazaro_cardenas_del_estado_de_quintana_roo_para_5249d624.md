@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-09'
 ---
 
 # Ley de Ingresos del Municipio de Lázaro Cárdenas, del Estado de Quintana Roo, para el Ejercicio Fiscal 2027
@@ -363,6 +364,8 @@ y limpieza de la zona federal marítimo terrestre
 5 ISR de enajenación de bienes inmuebles 2,633,963
 
 Incentivos por inspección y vigilancia (multas administrativas federales
+
+6 0
 
 no fiscales)
 

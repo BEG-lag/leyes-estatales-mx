@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-03-25'
 ---
 
 # Ley de Responsabilidades Administrativas para el Estado y Municipios de San Luis Potosi
@@ -2088,6 +2089,6 @@ PRIMERO. Este Decreto será vigente al día siguiente de su publicación en el P
 
 P.O. DEL EDO. EL 25 DE MARZO DE 2026
 
-PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado “Plan de San Luis”.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan a este Decreto.

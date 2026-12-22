@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2019-11-23'
 numbering_gaps:
   missing: 1
   duplicated: 0
@@ -26,8 +27,6 @@ La presente Ley tiene por objeto regular la apertura, instalación y funcionamie
 ###### Artículo 2.
 
 Para efectos de la presente Ley, se entenderá por:
-
-(
 
 I. Casa de empeño : Establecim iento cuyo objeto sea ofrecer la celebración de contratos de mutuo con interés y garantía prendaria;
 

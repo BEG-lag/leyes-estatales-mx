@@ -8,11 +8,15 @@ articles: 59
 source: https://www.congresocdmx.gob.mx/archivo-1d08b2cc3950f86b43af611400523aac12953d67.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
+congress_last_reform: '2015-03-10'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley de Cuidados Alternativos para Niñas, Niños y Adolescentes en el Distrito Federal
+
+#### CAPÍTULO PRIMERO · Disposiciones Generales
 
 ###### Artículo 1.
 
@@ -120,7 +124,7 @@ Todos los servidores públicos, operadores, actores y/o responsables de la aplic
 
 Los servicios de cuidado alternativo serán otorgados gratuitamente, sin discriminación, respetando los derechos humanos y las libertades, así como la dignidad e integridad personal de las niñas, niños y adolescentes.
 
-C A P Í T U L O S E G U N D O F a c u l t a d e s y O b l i g a c i o n e s d e l a s A u t o r i d a d e s
+#### CAPÍTULO SEGUNDO · Facultades y Obligaciones de las Autoridades
 
 ###### Artículo 7.
 
@@ -378,7 +382,7 @@ II. Designar a su representación en la Comisión de Cuidados Alternativos, y
 
 III. Las demás que le confieran esta Ley u otros ordenamientos aplicables.
 
-C A P Í T U L O T E R C E R O D e l a C o o r d i n a c i ó n I n t e r i n s t i t u c i o n a l
+#### CAPÍTULO TERCERO · De la Coordinación Interinstitucional
 
 ###### Artículo 19.
 
@@ -454,7 +458,7 @@ d) Reportar el incumplimiento de las medidas de acogimiento residencial al Comit
 
 e) Entregar a la Comisión de Cuidados Alternativos a más tardar el 30 de abril, un informe anual detallado en el que dé cuenta del grado de avance de la aplicación de esta Ley, en el marco de sus responsabilidades.
 
-C A P Í T U L O C U A R T O D e l a P r e v e n c i ó n d e l a S e p a r a c i ó n d e N i ñ a s , N i ñ o s y A d o l e s c e n t e s d e s u Á m b i t o F a m i l i a r
+#### CAPÍTULO CUARTO · De la Prevención de la Separación de Niñas, Niños y Adolescentes de su Ámbito Familiar
 
 ###### Artículo 23.
 
@@ -484,7 +488,7 @@ Los recursos podrán ser materiales como alimentación, medicamentos, vivienda d
 
 Una vez que se hayan desarrollado todas las acciones preventivas descritas en el presente capítulo y no se haya logrado garantizar la continuidad de la convivencia de niñas, niños y adolescentes junto a su familia de origen, el Comité Técnico estará facultado para determinar la medida de acogimiento de corto plazo para evaluación que considere más adecuada.
 
-C A P Í T U L O Q U I N T O D e l a s O r i e n t a c i o n e s G e n e r a l e s e n l a P r e s t a c i ó n d e C u i d a d o s A l t e r n a t i v o s d e N i ñ a s , N i ñ o s y A d o l e s c e n t e s
+#### CAPÍTULO QUINTO · De las Orientaciones Generales en la Prestación de Cuidados Alternativos de Niñas, Niños y Adolescentes
 
 ###### Artículo 30.
 
@@ -518,7 +522,7 @@ X. Vinculo Afectivo.- Se debe de priorizar la formación de una relación cálid
 
 XI. Vínculo familiar y comunitario. Es necesario que el ámbito de cuidado alternativo permita al niño, niña y adolescente permanecer lo más cerca posible de su lugar de residencia habitual. La proximidad física puede favorecer la continuidad y el fortalecimiento de sus vínculos familiares y comunitarios, minimizando así el trastorno a su vida educativa, cultural y social que la separación ya produce.
 
-C A P Í T U L O S E X T O D e l a s M o d a l i d a d e s d e l o s C u i d a d o s A l t e r n a t i v o s p a r a N i ñ a s , N i ñ o s y A d o l e s c e n t e s
+#### CAPÍTULO SEXTO · De las Modalidades de los Cuidados Alternativos para Niñas, Niños y Adolescentes
 
 ###### Artículo 31.
 
@@ -624,7 +628,7 @@ IX. Para garantizar el acogimiento residencial de toda niña, niño o adolescent
 
 X. El Jefe de Gobierno podrá emitir decretos mediante los cuales instruya a las instancias y dependencias concurrentes en la aplicación de esta Ley para otorgar todos los apoyos y programas necesarios para que las instituciones que brindan el acogimiento residencial puedan prestar adecuadamente este servicio.
 
-C A P Í T U L O S É P T I M O D e l a P é r d i d a d e l a C a l i d a d d e P r o v e e d o r e s d e C u i d a d o s A l t e r n a t i v o s
+#### CAPÍTULO SÉPTIMO · De la Pérdida de la Calidad de Proveedores de Cuidados Alternativos
 
 ###### Artículo 41.
 
@@ -644,7 +648,7 @@ V. Por la voluntad de los proveedores de cuidados alternativos
 
 El Comité Técnico, el Comité de Supervisión, Vigilancia y Seguimiento y todas las instancias que concurran en la evaluación de todas las modalidades de acogimiento, estarán obligados a denunciar ante las autoridades competentes los hechos que puedan configurar delitos a los que hace referencia el artículo 41.
 
-C A P Í T U L O O C T A V O D e l a s A c c i o n e s P e r m a n e n t e s y S i s t e m á t i c a s T e n d i e n t e s a l a D e s i n s t i t u c i o n a l i z a c i ó n d e N i ñ a s , N i ñ o s y A d o l e s c e n t e s .
+#### CAPÍTULO OCTAVO · De las Acciones Permanentes y Sistemáticas Tendientes a la Desinstitucionalización de Niñas, Niños y Adolescentes.
 
 ###### Artículo 43.
 
@@ -654,7 +658,7 @@ Las instituciones que brinden servicios de acogimiento residencial proporcionar�
 
 Las instituciones que brinden servicios de cuidados residenciales tomarán las medidas necesarias a fin de contar con un plan personalizado de integración familiar y comunitaria de cada niña, niño o adolescente bajo su cuidado, eligiéndose el más adecuado a su situación particular: sea la recuperación del cuidado por parte de su familia de origen, sea la integración con miembros de su familia extensa, sea la inclusión en una familia de cuidados alternativos, sea la adopción. Este plan contemplará plazos y tiempos expeditos.
 
-C A P Í T U L O N O V E N O D e l a C o n c l u s i ó n d e l C u i d a d o A l t e r n a t i v o .
+#### CAPÍTULO NOVENO · De la Conclusión del Cuidado Alternativo.
 
 ###### Artículo 45.
 
@@ -676,7 +680,7 @@ El Comité Técnico, se mantendrá en coordinación con las entidades y autorida
 
 En los casos de los niños, niñas y adolescentes que por diversas causas no hayan podido reintegrarse a su familia de origen, ni hayan sido adoptados, permanecerán en la modalidad de acogimiento más pertinente a su situación particular hasta alcanzar la mayoría de edad, siempre con el seguimiento social del Sistema para el Desarrollo Integral de la Familia.
 
-C A P Í T U L O D É C I M O D e l S i s t e m a d e I n f o r m a c i ó n e C u i d a d o s A l t e r n a t i v o s
+#### CAPÍTULO DÉCIMO · Del Sistema de Información e Cuidados Alternativos
 
 ###### Artículo 49.
 
@@ -714,7 +718,7 @@ Todas las instancias que concurren en la aplicación de esta Ley, están obligad
 
 El Sistema para al Desarrollo Integral de la Familia se coordinará con los Sistemas Nacional, Estatales y Municipales para el Desarrollo Integral de la Familia, y todas las instituciones públicas, sociales y privadas, para el flujo necesario de información relativo a las niñas, niños y adolescentes en cuidados alternativos.
 
-C A P Í T U L O D É C I M O P R I M E R O D e l P r e s u p u e s t o p a r a l a I m p l e m e n t a c i ó n d e l a L e y
+#### CAPÍTULO DÉCIMO PRIMERO · Del Presupuesto para la Implementación de la Ley
 
 ###### Artículo 58.
 

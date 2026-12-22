@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-08-28'
 ---
 
 # Ley para la Protección al Ambiente del Estado de Hidalgo
@@ -2774,8 +2775,6 @@ La Secretaría tendrá a su cargo el Fondo Ambiental del Estado de Hidalgo, mism
 
 Dicho Fondo operará a través de un fideicomiso público de captación y canalización de recursos económicos creado por la Secretaría, en términos de las disposiciones jurídicas que resulten aplicables y contará con un Comité Técnico presidido por la Secretaría, y los representantes de las dependencias federales consideradas en el Decreto de su integración.
 
-.
-
 ###### Artículo 208.
 
 El Fondo se integrará con los recursos obtenidos por:
@@ -3744,7 +3743,7 @@ P.O. 23 DE MAYO DE 2022.
 
 ALCANCE UNO.
 
-ÚNICO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Hidalgo.
+ÚNICO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Hidalgo.
 
 P.O. 15 DE DICIEMBRE DE 2022.
 

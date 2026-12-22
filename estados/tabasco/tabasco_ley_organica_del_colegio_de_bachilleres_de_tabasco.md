@@ -3,7 +3,6 @@ title: Ley Orgánica del Colegio de Bachilleres de Tabasco
 slug: tabasco_ley_organica_del_colegio_de_bachilleres_de_tabasco
 kind: ley
 jurisdiction: Tabasco
-last_reform: '1998-10-15'
 articles: 48
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-Org%C3%A1nica-del-Colegio-de-Bachilleres.pdf
 publisher: H. Congreso del Estado de Tabasco

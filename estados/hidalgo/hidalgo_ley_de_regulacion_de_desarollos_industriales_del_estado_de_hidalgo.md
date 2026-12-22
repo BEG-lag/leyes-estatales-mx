@@ -1,5 +1,5 @@
 ---
-title: Ley de Regulación de Desarollos Industriales del Estado de Hidalgo
+title: Ley de Regulación de Desarrollos Industriales del Estado de Hidalgo
 slug: hidalgo_ley_de_regulacion_de_desarollos_industriales_del_estado_de_hidalgo
 kind: ley
 jurisdiction: Hidalgo
@@ -10,9 +10,10 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2014-07-14'
 ---
 
-# Ley de Regulación de Desarollos Industriales del Estado de Hidalgo
+# Ley de Regulación de Desarrollos Industriales del Estado de Hidalgo
 
 ### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 

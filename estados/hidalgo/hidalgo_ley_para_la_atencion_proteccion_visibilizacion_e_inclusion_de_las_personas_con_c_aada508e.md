@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-07-02'
 ---
 
 # Ley para la Atención, Protección, Visibilización e Inclusión de las Personas con Condición del Espectro Autista para el Estado de Hidalgo
@@ -244,7 +245,7 @@ XI. Todas aquellas acciones que atenten o pretendan desvirtuar lo dispuesto en l
 
 Las responsabilidades administrativas y los hechos delictivos que deriven de la inadecuada observancia de la presente Ley, se sancionarán en los términos de las leyes administrativas y penales aplicables.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. La presente Ley entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado de Hidalgo.
 

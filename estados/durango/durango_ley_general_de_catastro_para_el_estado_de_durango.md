@@ -8,7 +8,7 @@ articles: 50
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20GENERAL%20DE%20CATASTRO.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2026-05-10'
 ---
@@ -611,13 +611,11 @@ DIP. ABRAHAM MORENO GARCÍA, PRESIDENTE; DIP. MA. GUADALUPE GEORGINA AMEZCUA SEV
 
 DECRETO NO. 296, 61 LEGISLATURA, PUBLICADA EN EL PERIÓDICO OFICIAL 49 DEL 18/06/2000.
 
-\-----------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 429, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 50 DE FECHA 20 DE DICIEMBRE DE 2009.
 
 ARTÍCULO CUARTO.- SE REFORMA EL ARTÍCULO 33, DE LA LEY GENERAL DE CATASTRO PARA EL ESTADO DE DURANGO.
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
 
@@ -628,8 +626,6 @@ El Ciudadano Gobernador Constitucional del Estado, dispondrá se publique, circu
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (09) nueve días del mes de diciembre del año (2009) dos mil nueve.
 
 DIP. MARCO AURELIO ROSALES SARACCO, PRESIDENTE.- DIP. RENÉ CARREÓN GÓMEZ, SECRETARIO.- DIP. JULIO ALBERTO CASTAÑEDA CASTAÑEDA, SECRETARIO.- RÚBRICAS.
-
-\--------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 90, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 39 DE FECHA 16 DE MAYO DE 2019.
 
@@ -648,8 +644,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (24) veinticuatro días del mes de abril del año (2019) dos mil diecinueve.
 
 DIP. LUIS IVÁN GURROLA VEGA, PRESIDENTE; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. SONIA CATALINA GONZÁLEZ RIVERA, SECRETARIA. RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 396, LXX LEGISLATURA, PERIODICO OFICIAL No. 38 DE FECHA 10 DE MAYO DE 2026.
 

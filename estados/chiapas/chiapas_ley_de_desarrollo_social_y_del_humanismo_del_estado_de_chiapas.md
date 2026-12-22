@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-05-21'
 ---
 
 # Ley de Desarrollo Social y del Humanismo del Estado de Chiapas
@@ -81,6 +82,8 @@ IX. Impulsar la participación ciudadana, estableciendo espacios para que la soc
 X. Fomentar el desarrollo económico de las zonas de atención prioritaria en el Estado, a efecto de promover el desarrollo social en el Estado.
 
 XI. Fomentar las actividades productivas con beneficio social.
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
 
 XII. Garantizar el derecho a la igualdad de género, estableciendo los lineamientos y mecanismos institucionales que orienten al Estado y los municipios hacia el cumplimiento de la igualdad sustantiva en el ámbito del desarrollo social y del humanismo.
 
@@ -292,7 +295,11 @@ IV. Expedir y modificar la declaratoria, así como los lineamientos necesarios d
 
 V. Las demás disposiciones que establezca la presente Ley y otros ordenamientos legales aplicables.
 
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
+
 #### Capítulo III · De la Secretaría del Humanismo
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
 
 ###### Artículo 22.
 
@@ -726,6 +733,8 @@ VI. Promover el intercambio de experiencias en materia de desarrollo social y de
 
 VII. Revisar el marco normativo del desarrollo social y en su caso, proponer y promover modificaciones ante las instancias competentes.
 
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
+
 VIII. Recomendar medidas para que la Política Estatal de Desarrollo Social y del Humanismo sea aplicada con eficiencia y efectividad.
 
 IX. Las demás disposiciones que le señale la presente Ley, y otros ordenamientos legales aplicables.
@@ -801,6 +810,8 @@ La Comisión Interinstitucional podrá invitar a expertos en las materias de que
 ### Título Sexto · Evaluación de la Política Estatal de Desarrollo Social y del Humanismo
 
 #### Capítulo Único · De la Evaluación
+
+*REFORMA PUBLICADA MEDIANTE P.O. NUM. 041 DE FECHA 21 DE MAYO DE 2025*
 
 ###### Artículo 53.
 

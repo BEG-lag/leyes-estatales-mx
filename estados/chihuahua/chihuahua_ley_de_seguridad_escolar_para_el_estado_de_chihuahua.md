@@ -3,7 +3,7 @@ title: Ley de Seguridad Escolar para el Estado de Chihuahua
 slug: chihuahua_ley_de_seguridad_escolar_para_el_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2016-10-03'
+last_reform: '2026-05-27'
 articles: 38
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/103.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -541,7 +541,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO QUINCUAGÉSIMO.- Se reforman los artículos 5, fracción II; 7, fracciones III y V; 12, fracciones II y III y 16, primer y segundo párrafo de la Ley de Seguridad Escolar para el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -601,7 +601,7 @@ ARTÍCULO PRIMERO.- Se REFORMAN los artículos 9, primer párrafo; y 10, fraccio
 
 ARTÍCULO SEGUNDO.- Se REFORMAN los artículos 29, fracción XIX; y 35 Quinquies, fracción XXXV; y se ADICIONAN a los artículos 29, la fracción XX; y 35 Quinquies, la fracción XXXVI, ambos de la Ley Orgánica del Poder Ejecutivo del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -627,7 +627,7 @@ ARTÍCULO PRIMERO.- Se REFORMAN los artículos 4, fracción IX; y 10, fracción 
 
 ARTÍCULO SEGUNDO.- Se ADICIONAN a los artículos 8, la fracción XXVII, y 9, un segundo párrafo, ambos de la Ley Estatal de Educación.
 
-A R T Í C U L O S T R A N S I T O R I O S
+**ARTÍCULOS TRANSITORIOS**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -653,7 +653,7 @@ ARTÍCULO PRIMERO.- Se ADICIONA el Capítulo V BIS, denominado Del Contenido Mí
 
 ARTÍCULO SEGUNDO.- Se ADICIONAN al artículo 14, los párrafos quinto y sexto; de la Ley Estatal de Educación.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -689,7 +689,7 @@ CAPÍTULO VI DE LA OBSERVANCIA DE ESTA LEY | DEL 33 AL 36
 
 TRANSITORIOS | DEL PRIMERO AL TERCERO
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO**
 
 TRANSITORIOS DEC. LXVII/RFLEY/0849/2024 II P.O. | DEL PRIMERO AL TERCERO
 

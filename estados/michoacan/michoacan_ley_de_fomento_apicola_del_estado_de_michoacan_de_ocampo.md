@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Michoacán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-11-18'
 ---
 
 # Ley de Fomento Apícola del Estado de Michoacán de Ocampo
@@ -466,7 +467,7 @@ SUFRAGIO EFECTIVO. NO REELECCIÓN.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- L�
 
 N. DE E. A CONTINUACION SE TRANSCRIBEN LOS ARTICULOS
 
-TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE LEY.
+**TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE LEY.**
 
 P.O. 23 DE AGOSTO DE 2007.
 

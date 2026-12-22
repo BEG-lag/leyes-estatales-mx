@@ -3,13 +3,15 @@ title: Ley de Fomento al Empleo para el Estado de Sonora
 slug: sonora_ley_de_fomento_al_empleo_para_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2017-09-14'
+last_reform: '2017-08-03'
 articles: 22
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/h2tkS9DhHDAhxmllBlDKj3w4nwXTjf.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2017-09-14'
 ---
 
 # Ley de Fomento al Empleo para el Estado de Sonora
@@ -226,7 +228,7 @@ El beneficio del seguro de desempleo será entregado por la Secretaría, a trav�
 
 ARTÍCULO ÚNICO.- La presente Ley entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-T R A N S I T O R I O DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -236,7 +238,7 @@ Ley No. 175, B. O. 44 sección II, de fecha 2 de junio de 2014.
 
 DECRETO No. 148; B. O. No. 10, sección III, de fecha 03 de agosto de 2017, que reforma el artículo 11.
 
-I N D I C E
+INDICE
 
 LEY DE FOMENTO AL EMPLEO PARA EL ESTADO DE SONORA………...…..5
 

@@ -98,7 +98,7 @@ Se consideran bienes regulados por Leyes específicas, entre otros, los predios 
 
 ###### Artículo 8.
 
-El Honorable Congreso del Estado está facultado para:
+El Honorable Congreso del Estado está facultado para:
 
 I. Autorizar, mediante decreto, la desincorporación de los bienes del dominio público, conforme a lo previsto en esta Ley;
 

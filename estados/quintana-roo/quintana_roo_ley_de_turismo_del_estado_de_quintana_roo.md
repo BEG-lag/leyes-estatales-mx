@@ -4,14 +4,15 @@ slug: quintana_roo_ley_de_turismo_del_estado_de_quintana_roo
 kind: ley
 jurisdiction: Quintana Roo
 last_reform: '2025-12-16'
-articles: 143
+articles: 145
 source: https://documentos.congresoqroo.gob.mx/leyes/L55-XVIII-20251216-L1720251216194-Ley-de-Turismo.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-16'
 numbering_gaps:
-  missing: 1
+  missing: 0
   duplicated: 1
 ---
 
@@ -54,6 +55,8 @@ IV. Establecer los lineamientos legales por los cuales se regirá la actividad t
 V. Determinar, las dependencias, entidades y órganos colegiados que serán autoridad en materia turística en el Estado de Quintana Roo;
 
 VI. Establecer la participación del Ejecutivo del Estado y de los Ayuntamientos en la operación de los mecanismos de gestión turística;
+
+*Fracción reformada POE 05-03-2023*
 
 VII. Optimizar la calidad y competitividad de los servicios turísticos en el Estado;
 
@@ -119,6 +122,8 @@ I. Actividades Turísticas: Las que realizan las personas durante sus viajes y e
 
 II. Atlas Turístico de Quintana Roo: El registro sistemático de carácter público de todos los bienes, recursos naturales y culturales que puedan constituirse en atractivos turísticos del estado, sitios de interés y en general todas aquellas zonas y áreas territoriales del desarrollo del turismo;
 
+*Fracción reformada POE 22-12-2014*
+
 III. Comisión: Comisión Ejecutiva de Turismo de Quintana Roo;
 
 *Fracción reformada POE 22-12-2014*
@@ -165,6 +170,8 @@ XII. Ley General: La Ley General de Turismo;
 
 XIII. Mecanismos de gestión turística: Instrumentos de política turística, como son las Zonas de Desarrollo Turístico Sustentable, las Zonas Prioritarias de Gestión Turística Sustentable y la Zona Rural Comunitaria con Potencial Turístico para la gestión coordinada y concurrente de todos los elementos que constituyen un destino;
 
+*Fracción reformada POE 22-12-2014, 05-03-2024*
+
 XIV. Mesa de Seguridad Turística: Es un órgano intersectorial permanente, de consulta, asesoría, análisis, colaboración y coordinación para las tareas de prevención en materia de seguridad, protección y atención a los turistas y visitantes, nacionales o extranjeros;
 
 *Fracción reformada POE 22-12-2014, 05-03-2024*
@@ -198,6 +205,8 @@ XX. Plataforma Tecnológica o Digital: Programas descargables en teléfonos móv
 *Fracción reformada POE 22-12-2014, 13-09-2019, 05-03-2024*
 
 XXI. Programa de Ordenamiento: El Programa de Ordenamiento Turístico del Territorio del Estado, considerado el Instrumento de la política turística bajo el enfoque social, ambiental y territorial, cuya finalidad es conocer e inducir el uso de suelo y las actividades productivas con el propósito de lograr el aprovechamiento ordenado y sustentable de los recursos turísticos, de conformidad con las disposiciones jurídicas aplicables en materia de medio ambiente y asentamientos humanos;
+
+*Fracción reformada POE 22-12-2014, 05-03-2024*
 
 XXII. Programa Regional: Programa de Ordenamiento Turístico Regional en el Estado;
 
@@ -567,6 +576,8 @@ XII. Crear, promover y desarrollar destinos turísticos rurales en el Estado, e
 
 XIII. Instrumentar conjuntamente acciones sobre planeación, programación, fomento, desarrollo, verificación y vigilancia de la actividad turística.
 
+*Artículo adicionado POE 19-10-2021*
+
 ###### Artículo 7 Ter.
 
 Los convenios o acuerdos de coordinación que celebre la Secretaría con dependencias y entidades del Estado y de los Ayuntamientos, y con los sectores sociales, académicos, ambientales y privados, así como con los prestadores de servicios turísticos, deberán sujetarse a las bases previstas en la presente Ley y su Reglamento.
@@ -632,6 +643,8 @@ XIV. Solicitar a la Secretaría Federal su intervención para que exhorte a las 
 XV. Brindar apoyo a la Secretaría Federal, para que ésta, ejerza sus facultades de verificación en las demarcaciones territoriales del Estado;
 
 XVI. Coadyuvar con el Consejo de Promoción Turística del Estado, en la elaboración de sus programas;
+
+*Fracción reformada POE 05-03-2024*
 
 XVII. Brindar atención a los prestadores de servicios turísticos a través de asesoramiento y capacitación para conducirse de manera ética, profesional, apegados a las disposiciones legales que tiendan a proteger a los sectores sociales en materia turística, ya sean estas de carácter municipal, estatal, nacional e internacional;
 
@@ -796,6 +809,8 @@ Además, podrán ser invitadas las instituciones y entidades públicas, federale
 ###### Artículo 13 Bis.
 
 El Consejo Consultivo de Turismo de Quintana Roo será presidido por la persona titular del Poder Ejecutivo del Estado, quién podrá delegar esta responsabilidad en la persona Titular de la Secretaría, quien tendrá voto de calidad. La participación de los integrantes del Consejo será honorifica y por tanto no recibirán retribución económica o contraprestación alguna por su participación.
+
+*Artículo adicionado POE 19-10-2021*
 
 ###### Artículo 13 Ter.
 
@@ -1019,6 +1034,8 @@ La Secretaría se coordinará con los representantes de dichas zonas para elabor
 
 El procedimiento para llevar a cabo dicha determinación se regulará en el Reglamento de la Ley.
 
+*Artículo adicionado POE 19-10-2021*
+
 ###### Artículo 16 Sexies.
 
 La Secretaría, en coordinación con otras dependencias y entidades de la administración pública estatal, conformarán el Comité de Evaluación para la Dictaminación de las Zonas Rurales Comunitarias con Potencial Turístico, que analizará el proyecto de Decreto y emitirá su respectivo dictamen, de conformidad con lo establecido por el Reglamento.
@@ -1237,6 +1254,8 @@ La Secretaría brindará acompañamiento para la formulación del programa de de
 
 Las Zonas Prioritarias de Gestión Turística Sustentable, serán declaradas por la persona titular de la Secretaría de conformidad con lo establecido en el Reglamento de la Ley, así como las demás disposiciones aplicables.
 
+*Artículo adicionado POE 05-03-2024*
+
 ###### Artículo 39 Septies.
 
 Las áreas naturales protegidas declaradas por cualquiera de los tres órdenes de gobierno, no podrán formar parte de las Zonas Prioritarias de Gestión Turística Sustentable.
@@ -1283,6 +1302,8 @@ La Secretaría, en coordinación con las autoridades municipales y el Organismo 
 
 Las Zonas Rurales Comunitarias con Potencial Turístico, serán declaradas por la persona titular de la Secretaría de conformidad con lo establecido por el Reglamento de la Ley y las demás disposiciones aplicables.
 
+*Artículo adicionado POE 05-03-2024*
+
 ###### Artículo 39 Duodecies.
 
 Cada una de las Zonas Rurales Comunitarias con Potencial Turístico deberán contar con un Organismo Gestor del Destino, que determinará los mecanismos para coadyuvar, con las autoridades en la materia, en la conservación, mejoramiento, protección, promoción y aprovechamiento sustentable de los recursos naturales y culturales a través de la actividad turística.
@@ -1315,7 +1336,7 @@ El Organismo Gestor del Destino deberá operar bajo los Lineamientos de operaci�
 
 ###### Artículo 40.
 
-Con la participación de la Comisión, del Consejo y de los Consejos Municipales, la Secretaría coordinará y conducirá la promoción y difusión de la oferta turística, así́ como de los lugares que tengan atractivo para los turistas, a través del Organismo Descentralizado denominado Consejo de Promoción Turística de Quintana Roo.
+Con la participación de la Comisión, del Consejo y de los Consejos Municipales, la Secretaría coordinará y conducirá la promoción y difusión de la oferta turística, así como de los lugares que tengan atractivo para los turistas, a través del Organismo Descentralizado denominado Consejo de Promoción Turística de Quintana Roo.
 
 *Artículo reformado POE 19-10-2021*
 
@@ -1335,7 +1356,11 @@ En los eventos que señala el artículo anterior, la Secretaría escuchando la o
 
 La Secretaría, también otorgará reconocimientos a aquellos prestadores turísticos que fomenten las acciones que dispone la fracción XIV del Artículo 54 de la presente ley.
 
-*Párrafo adicionado POE 08-10-2012 Artículo 44. La promoción y difusión de atractivos y servicios turísticos que ofrezca el Estado de Quintana Roo en el extranjero, se realizará por la Secretaría a través del Consejo de Promoción Turística de Quintana Roo, y con las oficinas que se encuentren vinculadas con el sector en otros países.*
+*Párrafo adicionado POE 08-10-2012*
+
+###### Artículo 44.
+
+La promoción y difusión de atractivos y servicios turísticos que ofrezca el Estado de Quintana Roo en el extranjero, se realizará por la Secretaría a través del Consejo de Promoción Turística de Quintana Roo, y con las oficinas que se encuentren vinculadas con el sector en otros países.
 
 La Secretaría emitirá en su caso, las opiniones y recomendaciones que considere pertinentes, previo a la autorización de los programas de promoción turística implementados por el Consejo de Promoción Turística de Quintana Roo.
 
@@ -1360,6 +1385,8 @@ La Secretaría llevará un registro de centros de enseñanza dedicados a la espe
 ###### Artículo 47 bis.
 
 La Secretaría promoverá en coordinación con los Centros de Enseñanza que se señalan en el Artículo 47 de la presente ley, el establecimiento de un Padrón de Egresados de Especialidad Turística, el cual deberá mantener actualizado y darlo a conocer en forma anual a los prestadores de servicios turísticos, con la finalidad de que sean éstos, opción para ser contratados de acuerdo a su perfil y aptitudes profesionales.
+
+*Artículo adicionado POE 08-10-2012*
 
 ###### Articulo 48.
 
@@ -1487,6 +1514,8 @@ VI. La demás información que la Secretaría estime necesaria para fines de dif
 
 *Fracción adicionada POE 05-03-2024*
 
+*Artículo adicionado POE 19-10-2021*
+
 ###### Artículo 52 Octies.
 
 Los prestadores de Servicios Turísticos deberán renovar su inscripción al Registro Estatal de Turismo cada año, debiendo cumplir con lo establecido en la presente Ley, su Reglamento y en la Convocatoria que se publique en el Periódico Oficial del Estado de Quintana Roo, para tales efectos.
@@ -1513,7 +1542,9 @@ El cumplimiento a las obligaciones establecidas en el presente capítulo, result
 
 *Capítulo adicionado POE 19-10-2021*
 
-Artículo. 52 Undecies. La Secretaría creará, organizará y operará el Sistema Estatal de Información Turística del Estado, que permita conocer los recursos, características y participantes de la actividad turística.
+###### Artículo 52 Undecies.
+
+La Secretaría creará, organizará y operará el Sistema Estatal de Información Turística del Estado, que permita conocer los recursos, características y participantes de la actividad turística.
 
 El Sistema Estatal se alimentará de la información contenida en el Atlas Turístico de Quintana Roo, en el Registro Estatal de Turismo y toda aquella información que se les solicite y compartan los prestadores de servicios turísticos, dependencias, entidades y actores vinculados al sector turístico, con el objeto de contar con los elementos informativos necesarios para la planeación y promoción del Turismo.
 
@@ -1596,6 +1627,8 @@ XI. Participar en los programas de capacitación turística que promueva o lleve
 XII. Participar en los programas que fomenten una cultura de protección de los niños, niñas y adolescentes frente a la explotación sexual y/o laboral en la Industria del Turismo, que promueva o lleve a cabo la Secretaría;
 
 XIII.- Recibir del turista la remuneración convenida por los servicios turísticos que proporcione;
+
+*Fracción reformada POE 08-10-2012*
 
 XIV.- Recibir de la Secretaría, reconocimiento cuando tenga dentro de su plantilla laboral, jóvenes quintanarroenses, estudiantes o egresados de las Instituciones Públicas o Privadas dedicadas a la especialidad de Turismo en el Estado; y
 
@@ -1765,6 +1798,8 @@ V. El diseño y ejecución de acciones de coordinación entre dependencias y ent
 
 VI.- La realización de acciones para favorecer las inversiones y proyectos turísticos de alto impacto en el sector, así como agilizar los mecanismos y procedimientos administrativos que faciliten su desarrollo y conclusión; y
 
+*Fracción reformada POE 08-10-2012*
+
 VII.- Fomentar la contratación de trabajadores turísticos provenientes de las instituciones educativas públicas y privadas del Estado en la especialidad de turismo, ante los prestadores de servicios turísticos.
 
 *Fracción adicionada POE 08-10-2012*
@@ -1872,6 +1907,8 @@ V. Gestionar servicios de asistencia y apoyo para los turistas, visitantes y pre
 ###### Artículo 73-Bis.
 
 La Secretaría, remitirá a la Comisión de Derechos Humanos del Estado de Quintana Roo, las denuncias relacionadas con presuntas violaciones que sufran los turistas a sus Derechos Humanos, cuando exista probable responsabilidad en lo que respecta a las autoridades y servidores de la administración pública federal, estatal o municipal.
+
+*Artículo adicionado POE 30-04-2013*
 
 #### CAPÍTULO II · DE LA VERIFICACIÓN
 
@@ -1989,7 +2026,7 @@ QUINTO.- Los Ayuntamientos, expedirán sus reglamentos dentro de los ciento oche
 
 SEXTO.- Los procedimientos administrativos iniciados ante la autoridad que corresponda, antes de la entrada en vigor de la presente ley, deberán atenderse y resolverse, de conformidad con la legislación que se abroga mediante esta ley.
 
-ARTÍCULO TRANSITORIO:
+**ARTÍCULO TRANSITORIO:**
 
 ÚNICO. - Publíquese el presente Decreto en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -2033,7 +2070,7 @@ Eduardo Elías Espinosa Abuxapqui. Alondra Maribell Herrera Pavón.
 
 DECRETO NÚMERO 244 EXPEDIDO POR LA XIII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO EL DÍA 21 DE FEBRERO DE 2013.
 
-ARTÍCULO TRANSITORIO:
+**ARTÍCULO TRANSITORIO:**
 
 Único.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -2045,7 +2082,7 @@ Ing. Luis Alfonso Torres Llanes Lic. Alondra Maribell Herrera Pavón
 
 DECRETO NÚMERO 266 EXPEDIDO POR LA XIII LEGISLATURA, PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO EL DÍA 30 DE ABRIL DE 2013.
 
-**T R A N S I T O R I O S:**
+**TRANSITORIO S:**
 
 Artículo Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -2123,7 +2160,7 @@ Diputado Presidente: Diputada Secretaria:
 
 Profr. Hernán Villatoro Barrios. Lic. Kira Iris San.
 
-DECRETO 141 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 19 DE OCTUBRE DE
+DECRETO 141 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 19 DE OCTUBRE DE 2021.
 
 **TRANSITORIOS**
 
@@ -2171,7 +2208,7 @@ Diputado Presidente: Diputada Secretaria:
 
 Lic. Renán Eduardo Sánchez Tajonar. Profa. Mildred Concepción Ávila Vera.
 
-DECRETO 194 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 16 DE DICIEMBRE DE
+DECRETO 194 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 16 DE DICIEMBRE DE 2025.
 
 **ARTÍCULOS TRANSITORIOS**
 
@@ -2209,7 +2246,7 @@ subsecuentes.
 
 XIII Legislatura 47 bis, la fracción XV del Artículo 54, la fracción VII del Artículo 58.
 
-ÚNICO.- Se reforma el Artículo 23, se adiciona una fracción XXII al Artículo 4, un párrafo cuarto al Artículo 15 y un Capítulo II BIS, denominado “Del Decreto No. 244
+ÚNICO.- Se reforma el Artículo 23, se adiciona una fracción XXII al Artículo 4, un párrafo cuarto al Artículo 15 y un Capítulo II BIS, denominado “Del Decreto No. 244
 
 21 de febrero de 2013 Turismo Cultural”, que comprende los Artículos 16-Bis, 16-Ter y 16-Quáter, al
 

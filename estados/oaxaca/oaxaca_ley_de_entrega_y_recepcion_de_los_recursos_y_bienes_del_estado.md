@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-07-29'
 ---
 
 # Ley de Entrega y Recepción de los Recursos y Bienes del Estado
@@ -89,8 +90,6 @@ I. Final: Se da al termino e inicio de un ejercicio constitucional de los Podere
 II. Intermedia: La cual se da en los casos de licencias, remociones, renuncias de uno o varios servidores públicos de los Poderes del Estado y los Órganos Públicos Autónomos.
 
 Asimismo, se da en los casos de desaparición o suspensión de un Poder del Estado o un Órgano Público Autónomo.
-
-.
 
 #### CAPÍTULO III · SUJETOS OBLIGADOS Y SU RESPONSABILIDAD
 

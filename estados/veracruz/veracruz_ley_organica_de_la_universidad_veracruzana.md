@@ -4,12 +4,13 @@ slug: veracruz_ley_organica_de_la_universidad_veracruzana
 kind: ley
 jurisdiction: Veracruz
 last_reform: '1997-03-15'
-articles: 119
+articles: 121
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/ORGUV130397.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1997-03-15'
 ---
 
 # Ley Orgánica de la Universidad Veracruzana
@@ -894,9 +895,11 @@ XI. Asistir, con derecho a voz, a las juntas académicas de las facultades e ins
 
 XII. Las demás que le otorgue la legislación universitaria.
 
-#### CAPITULO VII
+#### CAPITULO VII · DE LOS DIRECTORES GENERALES DE AREA ACADEMICA Y DE INVESTIGACIONES
 
-DE LOS DIRECTORES GENERALES DE AREA ACADEMICA Y DE INVESTIGACIONES ARTICULO 60. Los directores generales de área académica y de investigaciones serán los representantes del Secretario Académico en sus áreas y serán nombrados y removidos por el Rector.
+###### ARTICULO 60.
+
+Los directores generales de área académica y de investigaciones serán los representantes del Secretario Académico en sus áreas y serán nombrados y removidos por el Rector.
 
 ###### ARTICULO 61.
 
@@ -990,7 +993,11 @@ XV. Formar parte de todas las comisiones académicas de área, así como ejecuta
 
 XVI. Las demás que se señalen en la legislación universitaria.
 
-#### CAPITULO VIII · DE LAS JUNTAS ACADEMICAS, DE LAS FACULTADES, INSTITUTOS Y DE LOS DIRECTORES ARTICULO 65. Las juntas académicas serán la autoridad máxima de cada Facultad o Instituto y estarán integradas por:
+#### CAPITULO VIII · DE LAS JUNTAS ACADEMICAS, DE LAS FACULTADES, INSTITUTOS Y DE LOS DIRECTORES
+
+###### ARTICULO 65.
+
+Las juntas académicas serán la autoridad máxima de cada Facultad o Instituto y estarán integradas por:
 
 I. El Director de la Facultad o Instituto;
 

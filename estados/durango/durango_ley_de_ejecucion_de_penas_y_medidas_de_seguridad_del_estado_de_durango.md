@@ -10,8 +10,9 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-03-31'
 superseded_by: Ley Nacional de Ejecución Penal
-audit_note: Tiene cambios posteriores a la ley nacional de la materia (Ley Nacional de Ejecución Penal, DOF 2016-06-16), que abrogó las locales. Confirma si rige.
+audit_note: 'La Ley Nacional de Ejecución Penal (DOF 16-06-2016, transitorio Tercero) abrogó las leyes estatales que regulan la ejecución de sanciones penales; los asuntos que ya estaban en trámite siguieron con la ley anterior. El encabezado da como última reforma el 31-03-2022: confirma qué parte rige, si alguna.'
 ---
 
 # Ley de Ejecución de Penas y Medidas de Seguridad del Estado de Durango
@@ -2026,15 +2027,13 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. JORGE HERRERA DELGADO. PRESIDENTE., DIP. ADÁN SORIA RAMÍREZ, SECRETARIO., DIP. FERNANDO ULISES ADAME DE LEÓN, SECRETARIO., RUBRICAS.
 
-\------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 416, LXIV LEGISLATURA, PERIÓDICO OFICIAL No. 47, DE FECHA 10 DE DICIEMBRE DE 2009.
 
 ARTÍCULO PRIMERO. SE REFORMAN LOS ARTÍCULOS 3; 4; 11; 12; 13; 14; 15; 16; 17; 18; 19; 20; 21; 22; 23; 24; 25; 26; 27; 28; 30; PRIMER PÁRRAFO DEL 31; SEGUNDO PÁRRAFO DE 41; 49; 50; 52; 55; PRIMER PÁRRAFO DEL 70; 73; 74; FRACCIONES I, III Y IV DEL 76, 77; LA DENOMINACIÓN DEL CAPÍTULO III DEL TÍTULO SEGUNDO Y LA DENOMINACIÓN DEL CAPÍTULO II DEL TÍTULO TERCERO; ARTÍCULOS PRIMERO Y QUINTO TRANSITORIOS; ASIMISMO SE ADICIONA UN PÁRRAFO FINAL AL ARTÍCULO 75 Y LAS FRACCIONES V, VI Y VII DEL ARTÍCULO 76.
 
 ARTÍCULO SEGUNDO.- SE REFORMAN LOS ARTÍCULOS: PRIMERO, SEGUNDO, TERCERO, CUARTO, QUINTO Y SEXTO TRANSITORIOS, DEL DECRETO 338, DEL 14 DE AGOSTO DE 2009, PUBLICADO EN EL PERIÓDICO OFICIAL DEL GOBIERNO CONSTITUCIONAL DEL ESTADO DE DURANGO, N° 31 DE FECHA 15 DE OCTUBRE DE 2009.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo Primero.- El presente decreto se publicará en el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
 
@@ -2047,8 +2046,6 @@ El Ciudadano Gobernador Constitucional del Estado dispondrá se publique, circul
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los ocho (08) ocho días del mes de diciembre del año (2009) dos mil nueve.
 
 DIP. MARCO AURELIO ROSALES SARACCO, PRESIDENTE.- DIP. RENÉ CARREÓN GÓMEZ, SECRETARIO.- DIP. JULIO ALBERTO CASTAÑEDA CASTAÑEDA, SECRETARIO.- RÚBRICAS.
-
-\------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO No. 129, LXV LEGISLATURA, PERIÓDICO OFICIAL No. 2 BIS, DE FECHA 12 DE JULIO DE 2011.
 
@@ -2068,13 +2065,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado en Victoria de D
 
 DIP. ADRIAN VALLES MARTÍNEZ.-PRESIDENTE, DIP. JORGE ALEJANDRO SALUM DEL PALACIO.-SECRETARIO, DIP. MIGUEL ÁNGEL OLVERA ESCALERA.-SECRETARIO. RÚBRICAS.
 
-\--------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 154, LXVI LEGISLATURA, PERIODICO OFICIAL 7 EXTRAORDINARIO DE FECHA 6 DE MAYO DE 2014.
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 1 segundo párrafo, 3 segundo párrafo, 4 fracción III, 6, 11 primer párrafo, 12 fracciones de la II a la VI, 14 fracción II, 15 , 31 primer párrafo, 32, 43, 53 fracciones II, III, V, VIII, XIII, 57, la Sección Tercera del Capítulo IV, 94, 95, 96, 114 primer párrafo, 118 cuarto párrafo, 173 cuarto párrafo; y se adiciona una fracción XIV al artículo 53, todos de la Ley de Ejecución de Penas y Medidas de Seguridad del Estado de Durango, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. Publíquese el presente Decreto en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -2087,8 +2082,6 @@ El Ciudadano Gobernador Constitucional del Estado, sancionará, promulgará y di
 Dado en el salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (06) seis días del mes de mayo de (2014) dos mil Catorce.
 
 DIP. FERNANDO BARRAGÁN GUTIÉRREZ, PRESIDENTE; DIP. ISRAEL SOTO PEÑA, SECRETARIO; DIP. ALICIA GARCÍA VALENZUELA, SECRETARIA. RÚBRICAS.
-
-\-------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 97, LXVII LEGISLATURA, PERIODICO OFICIAL No. 23 DE FECHA 19 DE MARZO DE 2017.
 
@@ -2109,8 +2102,6 @@ El ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo. a los (31) treinta y un días del mes de enero de (2017) dos mil diecisiete.
 
 DIP. JORGE ALEJANDRO SALUM DEL PALACIO, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. SILVIA PATRICIA JIMÉNEZ DELGADO, SECRETARIA. RÚBRICAS.
-
-\--------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 106, LXIX LEGISLATURA, PERIODICO OFICIAL No. 26 BIS DE FECHA 31 DE MARZO DE 2022.
 

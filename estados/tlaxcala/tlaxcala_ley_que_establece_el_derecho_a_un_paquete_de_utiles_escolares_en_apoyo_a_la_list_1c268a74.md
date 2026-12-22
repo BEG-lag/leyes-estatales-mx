@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2010-09-01'
 ---
 
 # Ley que Establece el Derecho a un Paquete de Útiles Escolares en Apoyo a la Lista Oficial, a los Alumnos de Escuelas Públicas del Estado de Tlaxcala

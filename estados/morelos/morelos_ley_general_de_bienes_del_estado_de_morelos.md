@@ -6,9 +6,10 @@ jurisdiction: Morelos
 last_reform: '2026-03-02'
 articles: 103
 source: https://marcojuridico.morelos.gob.mx/documentos/2806/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2026-03-02'
 ---
@@ -41,7 +42,7 @@ En la observancia de la presente Ley, se tomarán en cuenta, para su aplicación
 
 *REFORMA VIGENTE.- Reformadas las fracciones III y IV del presente artículo por Decreto No. 793 publicado en el POEM 4232 de fecha 2003/01/01 Vigencia: 2003/01/02; Antes decía: III.-La Ley de Desarrollo Urbano del Estado de Morelos; y*
 
-IV.- La Ley que Contiene las Bases Normativas de los Municipios del Estado de Morelos.
+*IV.- La Ley que Contiene las Bases Normativas de los Municipios del Estado de Morelos.*
 
 *VINCULACION.- La Fracción I, remite al Código Civil para el Estado Libre y Soberano de Morelos. La Fracción II, remite al Plan de Desarrollo del Estado de Morelos, y a los Planes de Desarrollo Regionales y Municipales. La Fracción III, remite a la Ley de Ordenamiento Territorial y Asentamientos Humanos para el Estado de Morelos.*
 
@@ -149,17 +150,17 @@ Los Ayuntamientos adquirirán preferentemente los inmuebles que rodeen a los cen
 
 *REFORMA VIGENTE.- Reformado por artículo décimo del Decreto No. 825 publicado en el Periódico Oficial “Tierra y Libertad”, No. 4627, de fecha 2008/07/16. Antes decía: Los Municipios, con la autorización del Congreso del Estado y previa aprobación en Sesión de Cabildo, están facultados para adquirir, enajenar, constituir fideicomisos públicos, hipotecar y establecer cualquier otro gravamen sobre bienes inmuebles para garantizar empréstitos autorizados; además, podrán concederlos en uso, administración, arrendamiento o concesión, en los términos previstos por esta Ley.*
 
-Para los efectos del párrafo anterior, los Municipios deberán sujetarse estrictamente, a las normas siguientes:
+*Para los efectos del párrafo anterior, los Municipios deberán sujetarse estrictamente, a las normas siguientes:*
 
-I.- La autorización del Congreso del Estado y la aprobación previa en Sesión de Cabildo, son requisitos indispensables en los casos de adquisición; enajenación, constitución de fideicomisos públicos, hipoteca y de cualquier otro gravamen de inmuebles para garantizar empréstitos.
+*I.- La autorización del Congreso del Estado y la aprobación previa en Sesión de Cabildo, son requisitos indispensables en los casos de adquisición; enajenación, constitución de fideicomisos públicos, hipoteca y de cualquier otro gravamen de inmuebles para garantizar empréstitos.*
 
-Asimismo, dichos requisitos deberán cumplirse, cuando el uso, administración, arrendamiento o concesión de bienes inmuebles y demás compromisos que a ellos se refieran, excedan del período de gestión del Ayuntamiento contratante; siendo también imprescindibles las citadas autorización y aprobación, para que se cambien de destino los inmuebles afectados a un servicio público o sean de uso común.
+*Asimismo, dichos requisitos deberán cumplirse, cuando el uso, administración, arrendamiento o concesión de bienes inmuebles y demás compromisos que a ellos se refieran, excedan del período de gestión del Ayuntamiento contratante; siendo también imprescindibles las citadas autorización y aprobación, para que se cambien de destino los inmuebles afectados a un servicio público o sean de uso común.*
 
-En materia de concesiones de bienes municipales, son aplicables a los Ayuntamientos, en lo conducente, las disposiciones de los Artículos 19 a 25, de esta Ley.
+*En materia de concesiones de bienes municipales, son aplicables a los Ayuntamientos, en lo conducente, las disposiciones de los Artículos 19 a 25, de esta Ley.*
 
-II.- Los Ayuntamientos por ningún motivo podrán donar bienes inmuebles propiedad del Municipio; únicamente lo harán, cuando lo exija la realización de obras de beneficio colectivo, en cuyo caso el Congreso del Estado autorizará la donación, que deberá justificarse mediante el acuerdo tomado por el Ayuntamiento en sesión de cabildo; y
+*II.- Los Ayuntamientos por ningún motivo podrán donar bienes inmuebles propiedad del Municipio; únicamente lo harán, cuando lo exija la realización de obras de beneficio colectivo, en cuyo caso el Congreso del Estado autorizará la donación, que deberá justificarse mediante el acuerdo tomado por el Ayuntamiento en sesión de cabildo; y*
 
-III.- Los Ayuntamientos adquirirán preferentemente los inmuebles que rodeen a los centros de población del Municipio para formar una área de reserva urbana, que se destine a resolver las necesidades del desarrollo urbano de dichos centros de población; sin perjuicio de solicitar la expropiación de los inmuebles respectivos, para cuyo efecto, la necesidad de crear reservas para fines de desarrollo, será considerada como causa de utilidad pública.
+*III.- Los Ayuntamientos adquirirán preferentemente los inmuebles que rodeen a los centros de población del Municipio para formar una área de reserva urbana, que se destine a resolver las necesidades del desarrollo urbano de dichos centros de población; sin perjuicio de solicitar la expropiación de los inmuebles respectivos, para cuyo efecto, la necesidad de crear reservas para fines de desarrollo, será considerada como causa de utilidad pública.*
 
 ###### ARTÍCULO 10.
 
@@ -317,11 +318,11 @@ VII.- Cualquiera otra prevista en las Leyes, Reglamentos, disposiciones administ
 
 *REFORMA VIGENTE.- Se adiciona una fracción V y se recorren en su orden las subsecuentes fracciones para ser VI y VII por ARTÍCULO ÚNICO del Decreto No. 307, publicado en el Periódico Oficial “Tierra y Libertad”, número 6441 Segunda Sección, de fecha 2025/06/25. Vigencia 2025/06/26. Antes decía: ARTÍCULO 20.- …*
 
-I.- a la IV.- …
+*I.- a la IV.- …*
 
-V.- Declaratoria de rescate; y
+*V.- Declaratoria de rescate; y*
 
-VI.- Cualquiera otra prevista en las Leyes, Reglamentos, disposiciones administrativas, o en la concesión misma, que a juicio del Ejecutivo haga imposible su ejecución.
+*VI.- Cualquiera otra prevista en las Leyes, Reglamentos, disposiciones administrativas, o en la concesión misma, que a juicio del Ejecutivo haga imposible su ejecución.*
 
 ###### ARTÍCULO 21.
 
@@ -491,7 +492,7 @@ En todos los casos, la Secretaría de Obras Públicas, verificará que el uso pa
 
 *REFORMA VIGENTE.- Reformados los párrafos primero y segundo por Decreto No. 990 publicado en el Periódico Oficial “Tierra y Libertad”, No. 5142, de fecha 2013/11/20. Vigencia 2013/11/21. Antes decían: Las dependencias de la Administración Pública Estatal y los organismos descentralizados, deberán presentar a la Secretaría de Desarrollo Urbano y Obras Públicas un programa anual, calendarizado, que contenga sus necesidades inmobiliarias para tener información que funde las políticas y decisiones en la materia.*
 
-En todos los casos, la Secretaría de Desarrollo Urbano y Obras Públicas verificará que el uso para el que se requieran los inmuebles, sea compatible con las disposiciones vigentes en materia de desarrollo urbano.
+*En todos los casos, la Secretaría de Desarrollo Urbano y Obras Públicas verificará que el uso para el que se requieran los inmuebles, sea compatible con las disposiciones vigentes en materia de desarrollo urbano.*
 
 ###### ARTICULO 35.
 
@@ -563,7 +564,7 @@ El destino de los inmuebles estatales no trasmite la propiedad, ni otorga derech
 
 *REFORMA VIGENTE.- Reformados los párrafos primero y segundo por Decreto No. 990 publicado en el Periódico Oficial “Tierra y Libertad”, No. 5142, de fecha 2013/11/20. Vigencia 2013/11/21. Antes decían: El destino de los inmuebles estatales para el servicio de las distintas dependencias de la Administración Pública del Estado, se formalizará con el dictamen de la Secretaría de Desarrollo Urbano y Obras Públicas, que someterá al acuerdo del Ejecutivo.*
 
-La Secretaría de Desarrollo Urbano y Obras Públicas, para la formulación del dictamen de destino, deberá atender las características y posibilidad de aprovechamiento del inmueble, la compatibilidad entre el uso para el que se requiere el bien y las disposiciones vigentes en materia de desarrollo urbano.
+*La Secretaría de Desarrollo Urbano y Obras Públicas, para la formulación del dictamen de destino, deberá atender las características y posibilidad de aprovechamiento del inmueble, la compatibilidad entre el uso para el que se requiere el bien y las disposiciones vigentes en materia de desarrollo urbano.*
 
 ###### ARTICULO 41.
 
@@ -591,9 +592,9 @@ Cuando las propias destinatarias no necesiten usar la totalidad del inmueble, lo
 
 *REFORMA VIGENTE.- Reformados los párrafos primero, segundo y tercero por Decreto No. 990 publicado en el Periódico Oficial “Tierra y Libertad”, No. 5142, de fecha 2013/11/20. Vigencia 2013/11/21. Antes decía: Cuando no se cumpla con lo dispuesto en el Artículo anterior, o se deje de utilizar o de necesitar el inmueble, o se le dé un uso distinto al aprobado conforme a esta Ley y sus reglamentos, las destinatarias deberán entregarlos con todas sus mejoras y accesiones a la Secretaría de Desarrollo Urbano y Obras Públicas, sin que tengan derecho a compensación alguna. En caso de que las destinatarias incurran en omisión, la propia Secretaría podrá requerir la entrega del bien o, en su defecto, tomar posesión de él en forma administrativa para destinarlo a los usos que de acuerdo con la política inmobiliaria del Gobierno Estatal resulten más convenientes.*
 
-Los inmuebles entregados a las destinarías deberán utilizarse de una manera óptima, atendiendo para ello las directrices que para este efecto establezca la Secretaría de Desarrollo Urbano y Obras Públicas.
+*Los inmuebles entregados a las destinarías deberán utilizarse de una manera óptima, atendiendo para ello las directrices que para este efecto establezca la Secretaría de Desarrollo Urbano y Obras Públicas.*
 
-Cuando las propias destinatarias no necesiten usar la totalidad del inmueble, lo deberán hacer del conocimiento de la Secretaría de Desarrollo Urbano y Obras Públicas y poner a su disposición las áreas libre.
+*Cuando las propias destinatarias no necesiten usar la totalidad del inmueble, lo deberán hacer del conocimiento de la Secretaría de Desarrollo Urbano y Obras Públicas y poner a su disposición las áreas libre.*
 
 ###### ARTICULO 44.
 
@@ -617,9 +618,9 @@ III. Respecto a la conservación y mantenimiento de los inmuebles destinados, se
 
 *REFORMA VIGENTE.- Reformadas las fracciones I, II y III por Decreto No. 990 publicado en el Periódico Oficial “Tierra y Libertad”, No. 5142, de fecha 2013/11/20. Vigencia 2013/11/21. Antes decían: I.- La realización de las obras de construcción, reconstrucción o modificación de los inmuebles destinados estará a cargo de la Secretaría de Desarrollo Urbano y Obras Públicas, de conformidad con los proyectos que ésta elabore y con cargo al presupuesto de la institución destinataria;*
 
-II.- Para los casos de obras de adaptación y de aprovechamiento de espacios en los inmuebles destinados, las destinatarias deberán enviar a la Secretaría de Desarrollo Urbano y Obras Públicas los proyectos para su autorización y supervisión correspondiente; y
+*II.- Para los casos de obras de adaptación y de aprovechamiento de espacios en los inmuebles destinados, las destinatarias deberán enviar a la Secretaría de Desarrollo Urbano y Obras Públicas los proyectos para su autorización y supervisión correspondiente; y*
 
-III.- Respecto a la conservación y mantenimiento de los inmuebles destinados, se llevarán a cabo de acuerdo con los programas anuales que deberán formular las instituciones que los tengan a su servicio; programas que evaluados por la Secretaría de Desarrollo Urbano y Obras Públicas, se llevarán a cabo en la forma y términos que previene esta Ley.
+*III.- Respecto a la conservación y mantenimiento de los inmuebles destinados, se llevarán a cabo de acuerdo con los programas anuales que deberán formular las instituciones que los tengan a su servicio; programas que evaluados por la Secretaría de Desarrollo Urbano y Obras Públicas, se llevarán a cabo en la forma y términos que previene esta Ley.*
 
 ###### ARTÍCULO 46.
 
@@ -643,9 +644,9 @@ Por cuanto a la conservación y mantenimiento de los locales interiores del edif
 
 *REFORMA VIGENTE.- Reformadas las fracciones I, primer párrafo; II y III primer párrafo por Decreto No. 990 publicado en el Periódico Oficial “Tierra y Libertad”, No. 5142, de fecha 2013/11/20. Vigencia 2013/11/21. Antes decían: La Secretaría de Desarrollo Urbano y Obras Públicas realizará las obras de construcción, reconstrucción y modificación de dichos bienes, de acuerdo con los proyectos que para tal efecto elabore y con cargo a los presupuestos de las instituciones ocupantes;*
 
-II.- Siempre que las obras sean de adaptación y aprovechamiento de los espacios asignados a las instituciones ocupantes de un inmueble estatal, los proyectos deberán ser aprobados por la Secretaría de Desarrollo Urbano y Obras Públicas, la que tendrá a su cargo la supervisión de aquéllas; y
+*II.- Siempre que las obras sean de adaptación y aprovechamiento de los espacios asignados a las instituciones ocupantes de un inmueble estatal, los proyectos deberán ser aprobados por la Secretaría de Desarrollo Urbano y Obras Públicas, la que tendrá a su cargo la supervisión de aquéllas; y*
 
-Las obras de conservación y mantenimiento de los inmuebles a que se refiere este Artículo, se realizarán de acuerdo con un programa, que para cada caso concreto, elabore la Secretaría de Desarrollo Urbano y Obras Públicas, con la participación de las instituciones ocupantes. La realización del programa se efectuará en la forma y términos que determine el Ejecutivo Estatal.
+*Las obras de conservación y mantenimiento de los inmuebles a que se refiere este Artículo, se realizarán de acuerdo con un programa, que para cada caso concreto, elabore la Secretaría de Desarrollo Urbano y Obras Públicas, con la participación de las instituciones ocupantes. La realización del programa se efectuará en la forma y términos que determine el Ejecutivo Estatal.*
 
 ###### ARTICULO 48.
 
@@ -695,13 +696,13 @@ VII.- Enajenación o donación en los demás casos en los cuales se justifique, 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el párrafo inicial por ARTÍCULO QUINTO dispositivo del Decreto No. 997, publicado en el Periódico Oficial “Tierra y Libertad”, número 6506 Extraordinaria, de fecha 2025/12/22. Vigencia: 2026/01/01. Antes decía: ARTICULO \*51.- Cuando los inmuebles de dominio privado no sean adecuados para los fines a que se refiere el Artículo anterior, podrán ser objeto de los siguientes actos de administración y disposición:*
+*REFORMA VIGENTE.- Se reforma el párrafo inicial por ARTÍCULO QUINTO dispositivo del Decreto No. 997, publicado en el Periódico Oficial “Tierra y Libertad”, número 6506 Extraordinaria, de fecha 2025/12/22. Vigencia: 2026/01/01. Antes decía: ARTICULO 51.- Cuando los inmuebles de dominio privado no sean adecuados para los fines a que se refiere el Artículo anterior, podrán ser objeto de los siguientes actos de administración y disposición:*
 
-I. a la VII. …
+*I. a la VII. …*
 
 *REFORMA VIGENTE.- Reformada la fracción I por Decreto No. 990 publicado en el Periódico Oficial “Tierra y Libertad”, No. 5142, de fecha 2013/11/20. Vigencia 2013/11/21. Antes decía:*
 
-I.- Enajenación a título oneroso o gratuito, según el caso, de conformidad con los criterios que determine la Secretaría de Desarrollo Urbano y Obras Públicas, en favor de instituciones gubernamentales que tengan a su cargo resolver problemas de habitación popular y para atender necesidades de carácter colectivo;
+*I.- Enajenación a título oneroso o gratuito, según el caso, de conformidad con los criterios que determine la Secretaría de Desarrollo Urbano y Obras Públicas, en favor de instituciones gubernamentales que tengan a su cargo resolver problemas de habitación popular y para atender necesidades de carácter colectivo;*
 
 *REFORMA VIGENTE.- Adicionada la fracción V. Bis por artículo décimo del Decreto No. 825 publicado en el Periódico Oficial “Tierra y Libertad” No. 4627 de fecha 2008/07/16.*
 
@@ -737,13 +738,13 @@ El Ejecutivo del Estado deberá ejercer la reversión de los bienes inmuebles de
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 1661, publicado en el Periódico Oficial “Tierra y Libertad” No. 4963 de fecha 2012/04/04. Vigencia 2012/04/05. Antes decía: En las donaciones a que se refieren las Fracciones IV y V del Artículo 51 de esta Ley, el Ejecutivo fijará el plazo máximo dentro del cual deberá iniciarse la utilización del bien en la finalidad motivo de la donación, en su defecto, se entenderá que el plazo será de un año.*
 
-Cuando el donatario no iniciare la utilización del bien en el fin señalado dentro del plazo previsto, o si habiéndolo hecho diere al inmueble un uso distinto sin contar con la autorización expresa del Ejecutivo Local, tanto el bien como sus mejoras se revertirán en favor del Estado.
+*Cuando el donatario no iniciare la utilización del bien en el fin señalado dentro del plazo previsto, o si habiéndolo hecho diere al inmueble un uso distinto sin contar con la autorización expresa del Ejecutivo Local, tanto el bien como sus mejoras se revertirán en favor del Estado.*
 
-En los casos en que la donataria sea una Asociación o Institución Privada, también procederá la reversión del bien en favor del Estado, si la donataria desvirtúa la naturaleza o su carácter no lucrativo, si deja de cumplir con sus fines de interés social o si se extingue.
+*En los casos en que la donataria sea una Asociación o Institución Privada, también procederá la reversión del bien en favor del Estado, si la donataria desvirtúa la naturaleza o su carácter no lucrativo, si deja de cumplir con sus fines de interés social o si se extingue.*
 
-Las condiciones a que se refiere este Artículo se insertarán en la escritura traslativa de dominio respectiva.
+*Las condiciones a que se refiere este Artículo se insertarán en la escritura traslativa de dominio respectiva.*
 
-La transmisión de dominio a título gratuito de inmuebles a favor de agrupaciones sindicales que se hayan constituido y reconocido por la legislación laboral, solo procederá mediante la presentación de programas que señalen: uso principal del inmueble; tiempo previsto para la iniciación y conclusión de las obras y planes de financiamiento. En el caso de incumplimiento de los programas dentro de los plazos previstos tanto el bien donado, como sus mejoras, se revertirán en favor del Estado.
+*La transmisión de dominio a título gratuito de inmuebles a favor de agrupaciones sindicales que se hayan constituido y reconocido por la legislación laboral, solo procederá mediante la presentación de programas que señalen: uso principal del inmueble; tiempo previsto para la iniciación y conclusión de las obras y planes de financiamiento. En el caso de incumplimiento de los programas dentro de los plazos previstos tanto el bien donado, como sus mejoras, se revertirán en favor del Estado.*
 
 ###### ARTICULO 54 Bis.
 
@@ -785,9 +786,9 @@ En los casos de subasta pública, la convocatoria se publicará con quince días
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO QUINTO dispositivo del Decreto No. 997, publicado en el Periódico Oficial “Tierra y Libertad”, número 6506 Extraordinaria, de fecha 2025/12/22. Vigencia: 2026/01/01. Antes decía: ARTICULO \*55.- La enajenación de bienes a título oneroso, se realizará con el fin de aplicar su importe a la adquisición de otros inmuebles para ser utilizados en los servicios públicos, para la constitución de activo fijo o saneamiento de deuda, lo cual se llevará a cabo en subasta pública, exceptuándose las enajenaciones a título gratuito.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO QUINTO dispositivo del Decreto No. 997, publicado en el Periódico Oficial “Tierra y Libertad”, número 6506 Extraordinaria, de fecha 2025/12/22. Vigencia: 2026/01/01. Antes decía: ARTICULO 55.- La enajenación de bienes a título oneroso, se realizará con el fin de aplicar su importe a la adquisición de otros inmuebles para ser utilizados en los servicios públicos, para la constitución de activo fijo o saneamiento de deuda, lo cual se llevará a cabo en subasta pública, exceptuándose las enajenaciones a título gratuito.*
 
-La convocatoria se publicará con quince días de anticipación en el Periódico Oficial "Tierra y Libertad" y simultáneamente en un órgano de difusión local de mayor circulación en el Estado, así como la fijación de un ejemplar de la misma en los tableros de avisos de la Presidencia Municipal y de la Oficina de Rentas de la Cabecera del Municipio en el cual esté ubicado el inmueble.
+*La convocatoria se publicará con quince días de anticipación en el Periódico Oficial "Tierra y Libertad" y simultáneamente en un órgano de difusión local de mayor circulación en el Estado, así como la fijación de un ejemplar de la misma en los tableros de avisos de la Presidencia Municipal y de la Oficina de Rentas de la Cabecera del Municipio en el cual esté ubicado el inmueble.*
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 1661, publicado en el Periódico Oficial “Tierra y Libertad”, No. 4963, de fecha 2012/04/04. Vigencia 2012/04/05. Antes decía: Cuando la enajenación de bienes se realice con el fin de aplicar su importe a la adquisición de otros inmuebles, para ser utilizados en los servicios públicos de la Administración Estatal, se hará en subasta pública. La convocatoria se publicará con quince días de anticipación en el Periódico Oficial "Tierra y Libertad" y simultáneamente en un órgano Local de mayor circulación en el Estado y mediante la fijación de un ejemplar de la misma en los tableros de avisos de la Presidencia Municipal y de la Oficina de Rentas de la cabecera del Municipio en el cual esté ubicado el inmueble.*
 
@@ -987,7 +988,7 @@ La oficina que se crea se integrará a la unidad administrativa encargada del re
 
 *REFORMA VIGENTE.- Reformado el presente artículo por Decreto No. 793 publicado en el Periódico Oficial “Tierra y Libertad”, 4232, de fecha 2003/01/01 Vigencia: 2003/01/02; Antes decía: “La Secretaría de Administración llevará un registro de propiedad inmueble estatal, que estará a cargo de una oficina que se denominará Registro Público de la Propiedad Inmobiliaria del Estado de Morelos.*
 
-La oficina que se crea se integrará a la Dirección General de Patrimonio de la Secretaría de Administración.”
+*La oficina que se crea se integrará a la Dirección General de Patrimonio de la Secretaría de Administración.”*
 
 ###### ARTICULO 79.
 

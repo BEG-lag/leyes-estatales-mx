@@ -4,12 +4,13 @@ slug: quintana_roo_ley_estatal_de_cultura_fisica_y_deporte
 kind: ley
 jurisdiction: Quintana Roo
 last_reform: '2023-11-03'
-articles: 131
+articles: 138
 source: https://documentos.congresoqroo.gob.mx/leyes/L80-XVII-20231103-L1720231101121cultura-fisica.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-11-03'
 ---
 
 # Ley Estatal de Cultura Física y Deporte
@@ -534,7 +535,9 @@ Artículo 12 Décies. Los bienes muebles e inmuebles que formen parte del patrim
 
 *Artículo adicionado POE 03-11-2023*
 
-Artículo 12 Undécies. El régimen fiscal de la CODEQ se sujetará a lo dispuesto en las leyes de la materia considerando en todo momento su naturaleza eminentemente social. Los ingresos y los bienes de su propiedad, así como los actos, acuerdos, contratos y convenios en que intervenga, estarán exentos de impuestos y derechos estatales o municipales en términos de la legislación aplicable, por otra parte, gozará de todos los beneficios y prerrogativas que conceden las Leyes Federales o las Entidades Educativas para actividades afines a la educación.
+###### Artículo 12 Undécies.
+
+El régimen fiscal de la CODEQ se sujetará a lo dispuesto en las leyes de la materia considerando en todo momento su naturaleza eminentemente social. Los ingresos y los bienes de su propiedad, así como los actos, acuerdos, contratos y convenios en que intervenga, estarán exentos de impuestos y derechos estatales o municipales en términos de la legislación aplicable, por otra parte, gozará de todos los beneficios y prerrogativas que conceden las Leyes Federales o las Entidades Educativas para actividades afines a la educación.
 
 *Artículo adicionado POE 03-11-2023*
 
@@ -542,7 +545,9 @@ Artículo 12 Undécies. El régimen fiscal de la CODEQ se sujetará a lo dispues
 
 *Sección adicionada POE 03-11-2023*
 
-Artículo 12 Duodécies. La Junta Directiva, es el Órgano Máximo de Gobierno y decisión de la CODEQ, se regirá por lo señalado en esta Ley y el Reglamento Interior y estará integrada de la forma siguiente:
+###### Artículo 12 Duodécies.
+
+La Junta Directiva, es el Órgano Máximo de Gobierno y decisión de la CODEQ, se regirá por lo señalado en esta Ley y el Reglamento Interior y estará integrada de la forma siguiente:
 
 I. Presidencia. Que será ocupada por la persona Titular de la Secretaría de Educación.
 
@@ -628,7 +633,9 @@ Artículo 12 Novies décies. La persona Titular de la Presidencia de la CODEQ se
 
 *Artículo adicionado POE 03-11-2023*
 
-Artículo 12 Vicies. Quien ocupe la Presidencia de la CODEQ, tendrá las facultades siguientes:
+###### Artículo 12 Vicies.
+
+Quien ocupe la Presidencia de la CODEQ, tendrá las facultades siguientes:
 
 I. Representar técnica, administrativa y legalmente a la CODEQ ante cualquier autoridad, institución oficial, descentralizada o personas particulares con las más amplias facultades como persona apoderada legal para pleitos y cobranzas, así como actos de dominio y administración, con las facultades especiales y generales que de acuerdo con la Ley requieran autorización o cláusula especial, conforme a lo previsto a las leyes aplicables a la Entidad, en este ordenamiento y en su Reglamento Interior;
 
@@ -682,15 +689,21 @@ Artículo 12 Vicies semel. La CODEQ contará con un órgano de vigilancia, que s
 
 *Artículo adicionado POE 03-11-2023*
 
-Artículo 12 Vicies Bis. La Comisaría Pública Propietaria, evaluará el desempeño general de la CODEQ, realizará estudios sobre la eficiencia con la que se ejerzan los desembolsos en los rubros de gasto corriente y de inversión, así como en lo referente a los ingresos y, en general, solicitarán la información y efectuarán los actos que requiera el adecuado cumplimiento de sus funciones, sin perjuicio de las tareas que le asigne específicamente conforme a la ley. Para el cumplimiento de lo anterior, la H. Junta Directiva y la Presidencia de la CODEQ, deberán proporcionar toda información que al efecto solicite la Comisaría Pública Propietaria.
+###### Artículo 12 Vicies Bis.
+
+La Comisaría Pública Propietaria, evaluará el desempeño general de la CODEQ, realizará estudios sobre la eficiencia con la que se ejerzan los desembolsos en los rubros de gasto corriente y de inversión, así como en lo referente a los ingresos y, en general, solicitarán la información y efectuarán los actos que requiera el adecuado cumplimiento de sus funciones, sin perjuicio de las tareas que le asigne específicamente conforme a la ley. Para el cumplimiento de lo anterior, la H. Junta Directiva y la Presidencia de la CODEQ, deberán proporcionar toda información que al efecto solicite la Comisaría Pública Propietaria.
 
 *Artículo adicionado POE 03-11-2023*
 
-Artículo 12 Vicies Ter. Las facultades de la Comisaría Pública Propietaria serán las establecidas en la Ley de las Entidades de la Administración Pública Paraestatal del Estado de Quintana Roo y en el Reglamento Interior de la Secretaría de la Contraloría.
+###### Artículo 12 Vicies Ter.
+
+Las facultades de la Comisaría Pública Propietaria serán las establecidas en la Ley de las Entidades de la Administración Pública Paraestatal del Estado de Quintana Roo y en el Reglamento Interior de la Secretaría de la Contraloría.
 
 *Artículo adicionado POE 03-11-2023*
 
-Artículo 12 Vicies Quater. La CODEQ contará con un Órgano Interno de Control cuyo Titular será designado por la Secretaría de la Contraloría del Estado, quién dependerá jerárquica y funcionalmente de ésta y será responsable de verificar el adecuado cumplimiento del objeto, objetivos y atribuciones, así como de mantener el control interno de la CODEQ. Asimismo, tendrá como función apoyar la política de control interno y toma de decisiones relativas al cumplimiento de los objetivos y políticas institucionales y, fiscalizar el correcto manejo de los recursos públicos.
+###### Artículo 12 Vicies Quater.
+
+La CODEQ contará con un Órgano Interno de Control cuyo Titular será designado por la Secretaría de la Contraloría del Estado, quién dependerá jerárquica y funcionalmente de ésta y será responsable de verificar el adecuado cumplimiento del objeto, objetivos y atribuciones, así como de mantener el control interno de la CODEQ. Asimismo, tendrá como función apoyar la política de control interno y toma de decisiones relativas al cumplimiento de los objetivos y políticas institucionales y, fiscalizar el correcto manejo de los recursos públicos.
 
 El Órgano Interno de Control ejercerá sus facultades y atribuciones de conformidad con lo previsto en la Ley Orgánica de la Administración Pública del Estado de Quintana Roo, así como, el Reglamento Interior de la Secretaría de la Contraloría y demás disposiciones legales aplicables.
 
@@ -1644,7 +1657,9 @@ Se nombrarán, observando el principio de paridad de género, por la persona Tit
 
 *Artículo adicionado POE 03-11-2023*
 
-Artículo 100 Undécies. El cargo de las personas integrantes del Consejo Estatal de Personas Deportistas Destacadas será honorífico, por lo que no recibirán retribución económica alguna por el desempeño de sus funciones.
+###### Artículo 100 Undécies.
+
+El cargo de las personas integrantes del Consejo Estatal de Personas Deportistas Destacadas será honorífico, por lo que no recibirán retribución económica alguna por el desempeño de sus funciones.
 
 El Consejo Estatal de Personas Deportistas Destacadas nombrará, de entre sus personas integrantes, a cinco personas quienes fungirán como representantes de este Consejo, ante la Junta Directiva de la CODEQ.
 
@@ -1832,7 +1847,7 @@ Salón de Sesiones del Honorable Poder Legislativo, en la ciudad de Chetumal, ca
 
 Diputado Presidente: Diputada Secretaria:
 
-Profr. Ramón Javier Padilla Balam. Mtra. Adriana del Rosario Chan Canul. DECRETO 052 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 04 DE NOVIEMBRE DE
+Profr. Ramón Javier Padilla Balam. Mtra. Adriana del Rosario Chan Canul. DECRETO 052 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 04 DE NOVIEMBRE DE 2020.
 
 **TRANSITORIO**
 
@@ -1846,7 +1861,7 @@ Lic. Eduardo Lorenzo Martínez Arcila Lic. Iris Adriana Mora Vallejo
 
 DECRETO 105 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 15 DE ABRIL DE 2021.
 
-**T R A N S I T O R I O**
+**TRANSITORIO**
 
 ÚNICO. El presente Decreto entrará en vigor el día siguiente de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -1856,7 +1871,7 @@ Diputado Presidente: Diputada Secretaria:
 
 Lic. Eduardo Lorenzo Martínez Arcila. Lic. Iris Adriana Mora Vallejo.
 
-DECRETO 121 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 03 DE NOVIEMBRE DE
+DECRETO 121 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 03 DE NOVIEMBRE DE 2023.
 
 **ARTÍCULOS TRANSITORIOS**
 

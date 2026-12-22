@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Nuevo León
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-01-24'
 ---
 
 # Ley que Crea una Institución Pública Descentralizada con Personalidad Jurídica Propia y con Domicilio en la Ciudad de Monterrey que se Denominará "Servicios de Agua y Drenaje de Monterrey

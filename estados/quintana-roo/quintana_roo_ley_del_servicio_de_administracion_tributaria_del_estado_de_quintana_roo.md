@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-03-20'
 ---
 
 # Ley del Servicio de Administración Tributaria del Estado de Quintana Roo
@@ -914,7 +915,7 @@ Décimo. A partir de la entrada en vigor de esta Ley, las referencias que se hac
 
 Décimo Primero. Se faculta al Gobernador del Estado para resolver las cuestiones que puedan suscitarse con motivo de la aplicación de esta Ley, en tanto se expiden las disposiciones reglamentarias correspondientes.
 
-Décimo Segundo. Dentro de los 30 días siguientes a la entrada en vigor de esta ley, el Gobernador del Estado de Quintana Roo, deberá́ expedir el Reglamento Interior del SATQ de conformidad con lo previsto en el presente Decreto.
+Décimo Segundo. Dentro de los 30 días siguientes a la entrada en vigor de esta ley, el Gobernador del Estado de Quintana Roo, deberá expedir el Reglamento Interior del SATQ de conformidad con lo previsto en el presente Decreto.
 
 Décimo Tercero. Dentro de los 60 días siguientes a la entrada en vigor de esta ley, la Junta de Gobierno y el Director General del SATQ, en el ámbito de sus respectivas competencias, deberán aprobar y expedir los Manuales de Organización y de Procedimientos, y realizar las adecuaciones administrativas necesarias de conformidad con lo previsto en el presente Decreto, para el correcto funcionamiento de este Órgano Desconcentrado.
 

@@ -4,12 +4,13 @@ slug: baja_california_ley_de_desarrollo_agropecuario_del_estado_de_baja_californ
 kind: ley
 jurisdiction: Baja California
 last_reform: '2025-10-10'
-articles: 169
+articles: 170
 source: https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_VII/20251010_LEYDESAGROPECUARIO.DOC
 publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-10-10'
 ---
 
 # Ley de Desarrollo Agropecuario del Estado de Baja California
@@ -672,7 +673,9 @@ La Secretaría impulsará la agricultura regenerativa, como alternativa para la 
 
 *Artículo Adicionado*
 
-ARTÍCULO 35 QUARTER.- La utilización de biofertilizantes orgánicos, por medio de nutrientes vegetales y/o sustancias naturales, para la bioestimulación de cultivos, y en general todas las prácticas agronómicas que mejoren el suelo de manera orgánica y sustentable.
+###### ARTÍCULO 35 QUARTER.
+
+La utilización de biofertilizantes orgánicos, por medio de nutrientes vegetales y/o sustancias naturales, para la bioestimulación de cultivos, y en general todas las prácticas agronómicas que mejoren el suelo de manera orgánica y sustentable.
 
 *Artículo Adicionado*
 
@@ -1696,7 +1699,7 @@ Artículo 161.- Fue reformado mediante Decreto No. 289, publicado en el Periódi
 
 ARTÍCULO UNICO TRANSITORIO DEL DECRETO No. 513, POR EL QUE SE REFORMAN Y ADICIONAN FRACCIONES VII Y X DEL ARTÍCULO 2; FRACCIONES V Y X DEL ARTICULO 5; FRACCIONES IV Y V DEL APARTADO A), FRACCIÓN VII DEL APARTADO B) Y FRACCIÓN II DEL APARTADO C, TODAS DEL ARTÍCULO 8; FRACCIONES III Y IV DEL APARTADO B) DEL ARTÍCULO 10 Y SE REFORMA EL ARTÍCULO 118, PUBLICADO EN EL PERIÓDICO OFICIAL No. 40, SECCION I, TOMO CXX, DE FECHA 13 DE SEPTIEMBRE DE 2013, EXPEDIDO POR LA H. XX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSÉ GUADALUPE OSUNA MILLÁN 2007-2013.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- Las presentes reformas entrarán en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 
@@ -1772,7 +1775,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO TERCERO TRANSITORIO DEL DECRETO No. 66, POR EL QUE SE REFORMAN LOS ARTICULOS 2 y 21, PUBLICADO EN EL PERIÓDICO OFICIAL No. 39, SECCIÓN II, TOMO CXXI, DE FECHA 01 DE AGOSTO DE 2014, EXPEDIDO POR LA H. XXI LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LA MADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- Las presentes reformas entrarán en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
@@ -1808,7 +1811,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO No. 146, POR EL QUE SE APRUEBAN LA REFORMA A LOS ARTICULOS 5, 6, 7, 8 Y 133, PUBLICADO EN EL PERIÓDICO OFICIAL No. 50, SECCIÓN III, TOMO CXXIV, DE FECHA 10 DE NOVIEMBRE DE 2017, EXPEDIDO POR LA H. XXII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- Las presentes reformas entrarán en vigor el día siguiente al de su publicación en el Periódico Oficial del Estado.
 
@@ -1924,7 +1927,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO ÚNICO TRANSITORIO DEL DECRETO No. 289, POR EL QUE SE APRUEBA LA REFORMA A LOS ARTÍCULOS 4, 5, 6, 7, 8, 153, 154 Y 161, ASÍ COMO LA ADICIÓN DE LOS ARTÍCULOS 114 BIS Y 114 TER; PUBLICADO EN EL PERIÓDICO OFICIAL No. 55, ÍNDICE, DE FECHA 25 DE SEPTIEMBRE DE 2023, TOMO CXXX, EXPEDIDO POR LA H. XXIV LEGISLATURA, SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021–2027.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 

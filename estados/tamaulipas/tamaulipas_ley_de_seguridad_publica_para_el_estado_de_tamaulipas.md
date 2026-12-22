@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-02-12'
 ---
 
 # Ley de Seguridad Pública para el Estado de Tamaulipas
@@ -2472,7 +2473,7 @@ La acumulación tiene por objeto que dos o más procedimientos se decidan en una
 
 3.- Se deroga.
 
-4.- Para los efectos de las notificaciones del Consejo de la Secretaría serán hábiles todas las horas y días del año que se encuentren dentro del procedimiento. Se registrará el lugar, la hora y la fecha en que se cumplan. La omisión de estos datos no hará́ nulo el acto, salvo que no pueda determinarse, de acuerdo con los datos del registro u otros conexos, la fecha en que se realizó́.
+4.- Para los efectos de las notificaciones del Consejo de la Secretaría serán hábiles todas las horas y días del año que se encuentren dentro del procedimiento. Se registrará el lugar, la hora y la fecha en que se cumplan. La omisión de estos datos no hará nulo el acto, salvo que no pueda determinarse, de acuerdo con los datos del registro u otros conexos, la fecha en que se realizó.
 
 ###### ARTÍCULO 144.
 
@@ -2672,7 +2673,7 @@ Dado en la residencia del Poder Ejecutivo, en Victoria, Capital del Estado de Ta
 
 ATENTAMENTE.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- FRANCISCO JAVIER GARCÍA CABEZA DE VACA.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.- CÉSAR AUGUSTO VERÁSTEGUI OSTOS.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO No. LXIV-554, DEL 30 DE JUNIO DE 2021 Y PUBLICADO EN EL PERIÓDICO OFICIAL No. 83, DEL 14 DE JULIO DE 2021.
 

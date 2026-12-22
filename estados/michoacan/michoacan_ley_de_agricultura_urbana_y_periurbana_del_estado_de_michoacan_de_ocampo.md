@@ -3,7 +3,7 @@ title: Ley de Agricultura Urbana y Periurbana del Estado de Michoacán de Ocampo
 slug: michoacan_ley_de_agricultura_urbana_y_periurbana_del_estado_de_michoacan_de_ocampo
 kind: ley
 jurisdiction: Michoacán
-last_reform: '2023-12-07'
+last_reform: '2017-12-13'
 articles: 14
 source: http://congresomich.gob.mx/file/LEY-DE-AGRICULTURA-URBANA-Y-PERIURBANA-13-DE-DIC-2017-2.pdf
 publisher: H. Congreso del Estado de Michoacán

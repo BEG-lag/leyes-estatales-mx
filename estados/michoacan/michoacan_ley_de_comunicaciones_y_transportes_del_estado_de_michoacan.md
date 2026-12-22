@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Michoacán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2014-05-08'
 ---
 
 # Ley de Comunicaciones y Transportes del Estado de Michoacán
@@ -490,7 +491,7 @@ PALACIO DEL PODER EJECUTIVO.- Morelia, Michoacán, a 12 de julio de 1982.- SUFRA
 
 N. DE E. A CONTINUACIÓN SE TRANSCRIBEN LOS ARTÍCULOS
 
-TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE LEY.
+**TRANSITORIOS DE LOS DECRETOS DE REFORMAS A LA PRESENTE LEY.**
 
 P.O. 21 DE DICIEMBRE DE 1998.
 

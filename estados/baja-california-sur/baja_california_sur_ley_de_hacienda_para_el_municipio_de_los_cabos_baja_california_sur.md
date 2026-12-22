@@ -4,12 +4,13 @@ slug: baja_california_sur_ley_de_hacienda_para_el_municipio_de_los_cabos_baja_ca
 kind: ley
 jurisdiction: Baja California Sur
 last_reform: '2025-07-10'
-articles: 199
+articles: 203
 source: https://www.cbcs.gob.mx/LEYES-BCS/LHaciendaLosCabos.docx
 publisher: H. Congreso del Estado de Baja California Sur
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Hacienda para el Municipio de Los Cabos, Baja California Sur
@@ -1648,7 +1649,7 @@ III. Las personas clientes que celebren contratos de arrendamiento de embarcacio
 
 ###### ARTÍCULO 137° QUÁTER.
 
-El pago del derecho de saneamiento ambiental por personas usuarias de cuartos y/o habitaciones de hoteles, posadas o casas de huéspedes, hostales y moteles, se causará en razón del 70% del valor diario de la Unidad de Medida y Actualización por cuarto y/o habitación ocupada.
+El pago del derecho de saneamiento ambiental por personas usuarias de cuartos y/o habitaciones de hoteles, posadas o casas de huéspedes, hostales y moteles, se causará en razón del 70% del valor diario de la Unidad de Medida y Actualización por cuarto y/o habitación ocupada.
 
 Los propietarios o poseedores de los inmuebles en los cuales se realiza el hospedaje deberán retener el importe del derecho causado por cuarto y/o habitación ocupada al momento que se realice el pago de dicha ocupación y deberán de proporcionar, mensualmente, mediante las formas aprobadas por la Tesorería Municipal a través de los medios electrónicos dispuestos por ésta, la información relativa a la recaudación que lleven a cabo a más tardar el día diecisiete del mes inmediato posterior al que corresponda dicha información, acompañado del entero del derecho correspondiente.
 
@@ -1656,23 +1657,31 @@ Los propietarios o poseedores de los inmuebles en los cuales se realiza el hospe
 
 Asimismo, el pago del derecho de saneamiento ambiental que se cause para los servicios de hospedaje a través de plataformas digitales y similares será de 2 veces el valor diario de la Unidad de Medida y Actualización por cuarto, casa o departamento ocupado.
 
-ARTÍCULO 137° QUINQUIES. Los retenedores de este derecho deberán de proporcionar mensualmente, mediante las formas aprobadas por la Tesorería Municipal a través de los medios electrónicos dispuestos por ésta, la información que se refiere a los cuartos y/o habitaciones ocupados por la prestación de ese servicio, a más tardar el día diecisiete del mes inmediato posterior al que corresponda dicha información, acompañado del entero del derecho correspondiente.
+###### ARTÍCULO 137° QUINQUIES.
 
-ARTÍCULO 137° SEXIES. Están obligados a pagar el derecho de saneamiento ambiental todas las personas clientes de los establecimientos y locales a que se refiere la fracción I del artículo 137º TER 1 del presente ordenamiento, con un monto de 10% del valor diario de la Unidad de Medida y Actualización por consumos que en la factura simplificada o ticket de compra sean superiores al equivalente de 4 Unidades de Medida y Actualización.
+Los retenedores de este derecho deberán de proporcionar mensualmente, mediante las formas aprobadas por la Tesorería Municipal a través de los medios electrónicos dispuestos por ésta, la información que se refiere a los cuartos y/o habitaciones ocupados por la prestación de ese servicio, a más tardar el día diecisiete del mes inmediato posterior al que corresponda dicha información, acompañado del entero del derecho correspondiente.
+
+###### ARTÍCULO 137° SEXIES.
+
+Están obligados a pagar el derecho de saneamiento ambiental todas las personas clientes de los establecimientos y locales a que se refiere la fracción I del artículo 137º TER 1 del presente ordenamiento, con un monto de 10% del valor diario de la Unidad de Medida y Actualización por consumos que en la factura simplificada o ticket de compra sean superiores al equivalente de 4 Unidades de Medida y Actualización.
 
 El importe de este derecho deberá ser retenido por los propietarios o poseedores de restaurantes y bares en los cuales se comercialicen alimentos y bebidas alcohólicas, mismo que deberá desglosarse en el comprobante de compra, desglosado después del importe por el consumo y su respectivo Impuesto al Valor Agregado y quienes deberán de proporcionar mensualmente, mediante las formas aprobadas por la Tesorería Municipal a través de los medios electrónicos dispuestos por ésta, la información relativa a la recaudación que lleven a cabo a más tardar el día diecisiete del mes inmediato posterior al que corresponda dicha información, acompañado del entero del derecho correspondiente.
 
 Se excluyen de la obligación de pagar la contribución prevista en este artículo, a los huéspedes de hoteles, posadas, hostales, casas de huéspedes y moteles que consuman alimentos en los diversos establecimientos y centros de consumo que se encuentren ubicados al interior de estos y que a su vez pertenezcan a la misma razón social que ofrece el servicio de hospedaje.
 
-ARTÍCULO 137° SEPTIES. Están obligados a pagar el derecho de saneamiento ambiental todas las personas que, en carácter de arrendatarios, suscriban contratos de prestación de servicios para la renta de todo tipo de vehículos automotores dentro de la demarcación del Municipio.
+###### ARTÍCULO 137° SEPTIES.
 
-El pago por derecho de saneamiento ambiental bajo ésta modalidad se causará en razón del 50% del valor diario de la Unidad de Medida y Actualización por día de renta.
+Están obligados a pagar el derecho de saneamiento ambiental todas las personas que, en carácter de arrendatarios, suscriban contratos de prestación de servicios para la renta de todo tipo de vehículos automotores dentro de la demarcación del Municipio.
+
+El pago por derecho de saneamiento ambiental bajo ésta modalidad se causará en razón del 50% del valor diario de la Unidad de Medida y Actualización por día de renta.
 
 El importe de este derecho deberá ser retenido por los arrendadores, quienes deberán proporcionar, mensualmente, mediante las formas aprobadas por la Tesorería Municipal a través de los medios electrónicos dispuestos por ésta, la información relativa a la recaudación que lleven a cabo a más tardar el día diecisiete del mes inmediato posterior al que corresponda dicha información, acompañado del entero del derecho correspondiente.
 
-ARTÍCULO 137° OCTIES. Están obligados a pagar el derecho de saneamiento ambiental todas las personas que, en carácter de arrendatarios, contraten la prestación de servicios para la renta de todo tipo de embarcaciones marítimas recreativas y/o deportivas dentro de la demarcación del Municipio.
+###### ARTÍCULO 137° OCTIES.
 
-El pago por derecho de saneamiento ambiental bajo ésta modalidad se causará en razón del 50% del valor diario de la Unidad de Medida y Actualización por evento de renta dentro de un día de calendario.
+Están obligados a pagar el derecho de saneamiento ambiental todas las personas que, en carácter de arrendatarios, contraten la prestación de servicios para la renta de todo tipo de embarcaciones marítimas recreativas y/o deportivas dentro de la demarcación del Municipio.
+
+El pago por derecho de saneamiento ambiental bajo ésta modalidad se causará en razón del 50% del valor diario de la Unidad de Medida y Actualización por evento de renta dentro de un día de calendario.
 
 El importe de este derecho deberá ser retenido por los arrendadores, quienes deberán proporcionar mensualmente, mediante las formas aprobadas por la Tesorería Municipal a través de los medios electrónicos dispuestos por ésta, la información relativa a la recaudación que lleven a cabo a más tardar el día diecisiete del mes inmediato posterior al que corresponda dicha información, acompañado del entero del derecho correspondiente.
 

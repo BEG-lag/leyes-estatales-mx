@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-07-08'
 ---
 
 # LEY ORGÁNICA DEL PODER JUDICIAL DEL ESTADO DE HIDALGO. *Vigencia, leer artículos transitorios
@@ -2642,7 +2643,7 @@ Las licencias por causa justificada hasta por quince días, de las personas serv
 
 La ausencia sin causa justificada una vez concluido el plazo de una licencia, dará lugar a que se declare vacante el cargo.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO. La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

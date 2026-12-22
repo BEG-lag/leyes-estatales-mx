@@ -3,13 +3,14 @@ title: Ley del Instituto Catastral del Estado de Hidalgo
 slug: hidalgo_ley_del_instituto_catastral_del_estado_de_hidalgo
 kind: ley
 jurisdiction: Hidalgo
-last_reform: '2015-07-01'
+last_reform: '2015-04-06'
 articles: 27
 source: https://www.congreso-hidalgo.gob.mx/biblioteca_legislativa/leyes_cintillo/Ley%20del%20Instituto%20Catastral%20del%20Estado%20de%20Hidalgo.docx
 publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2015-04-06'
 ---
 
 # Ley del Instituto Catastral del Estado de Hidalgo

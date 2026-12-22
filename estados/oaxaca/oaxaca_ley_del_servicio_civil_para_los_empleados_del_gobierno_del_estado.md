@@ -4,12 +4,13 @@ slug: oaxaca_ley_del_servicio_civil_para_los_empleados_del_gobierno_del_estado
 kind: ley
 jurisdiction: Oaxaca
 last_reform: '2026-08-01'
-articles: 114
+articles: 115
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_del_Servicio_Civil_para_los_Empleados_de_Gobierno_del_Estado_(Ref_dto_1620_aprob_LXVI_Legis_14_julio_2026_PO_31_11a_secc_1_agosto_2026).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-08-01'
 ---
 
 # Ley del Servicio Civil para los Empleados del Gobierno del Estado
@@ -194,8 +195,6 @@ Se otorgará a las y los empleados un permiso con goce de sueldo de cinco días 
 
 Para efectos de la anterior, el empleado deberá hacerlo del conocimiento a su superior jerárquico, por la vía que considere más oportuna, el primer día de su ausencia y deberá exhibir copia simple del documento en que conste tal suceso, en un plazo no mayor de quince días naturales a partir del primer día hábil de su reingreso.
 
-.
-
 *Artículo reformado mediante decreto número 872, aprobado por la LXIV Legislatura el 4 de diciembre del 2019 y publicado en el Periódico Oficial Extra del 30 de diciembre del 2019*
 
 *Artículo reformado mediante decreto número 864, aprobado por la LXVI Legislatura el 25 de noviembre del 2025 y publicado en el Periódico Oficial número 1 Cuarta sección del 3 de enero del 2026*
@@ -228,7 +227,9 @@ Se otorgará a las y los empleados, permiso de un día al año con goce de sueld
 
 (Numeración del artículo reformado mediante decreto número 1933, aprobado por la LXV Legislatura del Estado el 6 de marzo del 2024 y publicado en el Periódico Oficial número 13 Trigésima Tercera sección, de fecha 30 marzo del 2024)
 
-ARTÍCUO 21 Septies.- Se otorgará a las y los empleados, permiso de un día al año con goce de sueldo íntegro, para que acudan a realizarse estudios médicos generales y de especialidad, con el fin de prevenir y evitar enfermedades crónico degenerativas. Para lo cual deberán presentar comprobante médico que acredite la realización de los mismos.
+###### ARTÍCULO 21 Septies.
+
+Se otorgará a las y los empleados, permiso de un día al año con goce de sueldo íntegro, para que acudan a realizarse estudios médicos generales y de especialidad, con el fin de prevenir y evitar enfermedades crónico degenerativas. Para lo cual deberán presentar comprobante médico que acredite la realización de los mismos.
 
 *Artículo adicionado mediante decreto número 2275, aprobado por la LXIV Legislatura del Estado el 27 de enero del 2021 y publicado en el Periódico Oficial número 11 Décimo Octava Sección de fecha 13 de marzo del 2021*
 
@@ -452,13 +453,13 @@ Para efectos del presente artículo se entiende como herramientas tecnológicas,
 
 El Estado reconoce que los trabajadores a distancia tienen los mismos derechos y obligaciones que los que prestan sus servicios de manera presencial.
 
-*Artículo adicionado mediante decreto número 1732, aprobado por la LXIV Legislatura del Estado el 30 de septiembre del 2020 y publicado en el Periódico Oficial número 43 Quinta Sección de fecha 24 de octubre del*
+*Artículo adicionado mediante decreto número 1732, aprobado por la LXIV Legislatura del Estado el 30 de septiembre del 2020 y publicado en el Periódico Oficial número 43 Quinta Sección de fecha 24 de octubre del 2020*
 
 ###### ARTÍCULO 37 Quáter.
 
 El empleado que desempeñe sus labores a distancia, dentro de su jornada laboral deberá cumplir puntualmente con las obligaciones respectivas a sus funciones asignadas, salvo de aquellas que impliquen un riesgo fundado o se encuentre notoriamente imposibilitado.
 
-*Artículo adicionado mediante decreto número 1732, aprobado por la LXIV Legislatura del Estado el 30 de septiembre del 2020 y publicado en el Periódico Oficial número 43 Quinta Sección de fecha 24 de octubre del*
+*Artículo adicionado mediante decreto número 1732, aprobado por la LXIV Legislatura del Estado el 30 de septiembre del 2020 y publicado en el Periódico Oficial número 43 Quinta Sección de fecha 24 de octubre del 2020*
 
 ###### ARTÍCULO 37 Quinquies.
 
@@ -764,7 +765,7 @@ IV.- Derogada.
 
 *Fracción IV derogada mediante decreto número 1654, aprobado por la LXIV Legislatura del Estado el 26 de agosto del 2020 y publicado en el Periódico Oficial número 40 Sexta Sección, de fecha 3 de octubre del 2020*
 
-*Artículo reformado mediante decreto número 2771, aprobado por la LXIV Legislatura del Estado el 22 de septiembre del 2021 y publicado en el Periódico Oficial número 43 Décima Sección de fecha 23 de octubre del*
+*Artículo reformado mediante decreto número 2771, aprobado por la LXIV Legislatura del Estado el 22 de septiembre del 2021 y publicado en el Periódico Oficial número 43 Décima Sección de fecha 23 de octubre del 2021*
 
 ###### ARTÍCULO 70 Bis.
 

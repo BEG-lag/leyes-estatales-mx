@@ -4,12 +4,13 @@ slug: oaxaca_ley_para_prevenir_sancionar_y_erradicar_los_delitos_en_materia_de_t
 kind: ley
 jurisdiction: Oaxaca
 last_reform: '2022-11-05'
-articles: 105
+articles: 102
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_Prevenir_sancionar_erradicar_delitos_en_mat_Trata_Pers_Protecc_Asist_Victimas_de_estos_delitos_(dto_ref_708_LXV_Legis_28_sep_2022_PO_45_7a_secc_5_nov_2022).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-11-05'
 ---
 
 # Ley para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos del Estado de Oaxaca
@@ -1188,19 +1189,15 @@ El Gobierno del Estado, de conformidad con las disposiciones aplicables, proveer
 
 Para dar cumplimiento a lo dispuesto en los artículos anteriores, el Gobierno del Estado, tomará en cuenta el carácter prioritario de la prevención, combate y sanción de los delitos previstos en esta Ley, y de la protección y asistencia a las víctimas de este delito.
 
+## OTRAS DISPOSICIONES DEL DECRETO
+
 ARTÍCULO SEGUNDO. Se deroga EL CAPÍTULO V DEL TÍTULO DÉCIMO OCTAVO; los artículos 348 BIS F, 348 BIS G Y 348 BIS H, del Código Penal para el Estado Libre y Soberano de Oaxaca, para quedar como sigue:
 
-###### ARTÍCULO 348 BIS F.
+ARTÍCULO 348 BIS F. Derogado.
 
-Derogado.
+ARTÍCULO 348 BIS G. Derogado.
 
-###### ARTÍCULO 348 BIS G.
-
-Derogado.
-
-###### ARTÍCULO 348 BIS H.
-
-Derogado.
+ARTÍCULO 348 BIS H. Derogado.
 
 ## TRANSITORIOS
 

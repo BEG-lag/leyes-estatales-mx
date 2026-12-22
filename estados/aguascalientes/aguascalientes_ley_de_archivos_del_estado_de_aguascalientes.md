@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-01-22'
 ---
 
 # Ley de Archivos del Estado de Aguascalientes
@@ -20,7 +21,7 @@ audit_date: '2026-12-19'
 
 ### TÍTULO OCTAVO · INFRACCIONES ADMINISTRATIVAS EN MATERIA DE ARCHIVOS
 
-#### CAPÍTULO ÚNICO · T R A N S I T O R I O S
+#### CAPÍTULO ÚNICO · TRANSITORIOS
 
 LEY DE ARCHIVOS DEL ESTADO DE AGUASCALIENTES
 

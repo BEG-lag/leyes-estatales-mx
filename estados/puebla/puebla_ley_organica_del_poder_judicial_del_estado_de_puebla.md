@@ -3,13 +3,14 @@ title: Ley Orgánica del Poder Judicial del Estado de Puebla
 slug: puebla_ley_organica_del_poder_judicial_del_estado_de_puebla
 kind: ley
 jurisdiction: Puebla
-last_reform: '2026-03-16'
+last_reform: '2026-03-15'
 articles: 175
 source: https://ojp.puebla.gob.mx/media/k2/attachments/Ley_Organica_del_Poder_Judicial_del_Estado_de_Puebla_T5_15032026.pdf
 publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2026-03-16'
 ---
 
 # Ley Orgánica del Poder Judicial del Estado de Puebla
@@ -1524,9 +1525,7 @@ En el ejercicio de la atribución conferida en el precepto anterior, el Pleno de
 
 El Tribunal de Disciplina Judicial tendrá a su cargo la investigación, substanciación y resolución de los procedimientos de responsabilidad administrativa del personal jurisdiccional en el Poder Judicial, así como la resolución de los recursos que establece la Ley General de Responsabilidades Administrativas.
 
-CAPÍTULO II
-
-DE LAS FALTAS ADMINISTRATIVAS
+#### CAPÍTULO II · DE LAS FALTAS ADMINISTRATIVAS
 
 ###### Artículo 140.
 
@@ -1964,7 +1963,7 @@ Cuando la falta de una Magistrada o Magistrado del Tribunal de Disciplina Judici
 
 ## TRANSITORIOS
 
-(Del DECRETO del Honorable Congreso del Estado, por el que se expide la Ley Orgánica del Poder Judicial del Estado de Puebla; publicado en el Periódico Oficial del Estado, el domingo 15 de marzo de 2026, Número 11, Quinta Sección, Tomo DCXI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que se expide la Ley Orgánica del Poder Judicial del Estado de Puebla; publicado en el Periódico Oficial del Estado, el domingo 15 de marzo de 2026, Número 11, Quinta Sección, Tomo DCXI).**
 
 PRIMERO La presente Ley deberá publicarse en el Periódico Oficial del Estado y entrará en vigor una vez que se cumpla con lo dispuesto por los artículos TRANSITORIOS DÉCIMO SEXTO y DÉCIMO SÉPTIMO de la Declaratoria del Decreto por el cual se reforma, adiciona y deroga diversas disposiciones de la Constitución Política del Estado Libre y Soberano de Puebla, publicado en el Periódico Oficial del Estado el quince de marzo de dos mil veinticinco.
 

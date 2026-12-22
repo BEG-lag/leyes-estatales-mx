@@ -3,7 +3,7 @@ title: Ley de Deuda Pública para el Estado de Tlaxcala y sus Municipios
 slug: tlaxcala_ley_de_deuda_publica_para_el_estado_de_tlaxcala_y_sus_municipios
 kind: ley
 jurisdiction: Tlaxcala
-last_reform: '2024-09-18'
+last_reform: '2016-11-16'
 articles: 58
 source: https://congresodetlaxcala.gob.mx/archivo/leyes2020/doc/30_Ley_de_deuda_pu.docx
 publisher: H. Congreso del Estado de Tlaxcala

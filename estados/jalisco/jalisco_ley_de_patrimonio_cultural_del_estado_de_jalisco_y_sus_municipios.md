@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-07-06'
 ---
 
 # Ley de Patrimonio Cultural del Estado de Jalisco y sus Municipios
@@ -878,25 +879,25 @@ QUINTO. La Secretaría de Cultura contará con un término de noventa días para
 
 SEXTO. Los bienes que se encuentren protegidos por la Ley (sic) Patrimonio Cultural y Natural del Estado de Jalisco y sus Municipios o, por cualquier otro instrumento legal o convencional, seguirán contando con la protección de la que gozan actualmente, hasta en tanto sean integrados al inventario del Patrimonio Cultural, en los términos de la presente ley.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27318/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27318/LXII/19**
 
 Artículo Único. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 27586/LXII/19
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 27586/LXII/19**
 
 Artículo Primero.- El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial “El Estado de Jalisco”.
 
 Artículo Segundo.- El titular del Poder Ejecutivo del Estado deberá llevar a cabo las adecuaciones reglamentarias y disposiciones internas necesarias para efectos de dar cumplimiento en lo establecido en el presente decreto, dentro de un plazo de noventa días contados a partir de la entrada en vigor del presente decreto.
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28304/LXII/21
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28304/LXII/21**
 
 ÚNICO. El presente decreto entrara en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 28320/LXII/21
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 28320/LXII/21**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 29203/LXII/23
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 29203/LXII/23**
 
 ÚNICO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial "El Estado de Jalisco”.
 

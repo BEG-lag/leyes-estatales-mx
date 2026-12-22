@@ -8,7 +8,7 @@ articles: 120
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20OBRA%20PUBLICA%20Y%20SERVICIOS%20RELACIONADOS%20%20CON%20LA%20MISMA%20PARA%20EL%20ESTADO.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2025-07-06'
 ---
@@ -1516,8 +1516,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 DIP. BERNABÉ AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA
 
 DECRETO 382, LXIX LEGISLATURA, PERIODICO OFICIAL No. 45 DE FECHA 04 DE JUNIO DE 2023.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 181, LXX LEGISLATURA, PERIODICO OFICIAL No. 54 DE FECHA 06 DE JULIO DE 2025.
 

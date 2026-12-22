@@ -3,13 +3,27 @@ title: Ley de Educación del Estado de Durango
 slug: durango_ley_de_educacion_del_estado_de_durango
 kind: ley
 jurisdiction: Durango
-last_reform: '2026-06-07'
-articles: 228
+last_reform: '2026-10-29'
+articles: 230
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20EDUCACION.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2026-06-07'
+pending_reforms:
+- published: '2026-12-17'
+  gazette: Periódico Oficial del Estado de Durango
+  decree: '537'
+- published: '2026-12-17'
+  gazette: Periódico Oficial del Estado de Durango
+  decree: '538'
+- published: '2026-12-17'
+  gazette: Periódico Oficial del Estado de Durango
+  decree: '539'
+- published: '2026-12-17'
+  gazette: Periódico Oficial del Estado de Durango
+  decree: '540'
 ---
 
 # Ley de Educación del Estado de Durango
@@ -1928,7 +1942,9 @@ Las personas que integren la Comisión deberán gozar de reconocimiento en el á
 
 *ADICIONADO POR DEC. 67, P.O. 103 BIS DEL 26 DE DICIEMBRE DE 2021.*
 
-ARTÍCULO 135 SÉXIES. La Comisión Estatal para la Planeación de la Educación Superior del Estado de Durango, tendrá las siguientes funciones:
+###### ARTÍCULO 135 SÉXIES.
+
+La Comisión Estatal para la Planeación de la Educación Superior del Estado de Durango, tendrá las siguientes funciones:
 
 I. Planear y propiciar el desarrollo de la educación superior de la entidad de manera concertada y participativa entre la autoridad educativa local y las instituciones de educación superior;
 
@@ -1966,7 +1982,9 @@ La Comisión contará con una secretaría técnica designada conforme a los line
 
 *ADICIONADO POR DEC. 67, P.O. 103 BIS DEL 26 DE DICIEMBRE DE 2021.*
 
-ARTÍCULO 135 SÉPTIES. En la formulación del Programa Estatal de Educación Superior, la Secretaría deberá observar lo establecido en el Programa Nacional de Educación Superior, las propuestas de la Comisión Estatal para la Planeación de la Educación Superior del Estado de Durango y de las instancias locales de vinculación, consulta y participación social en materia de educación superior de la entidad, de acuerdo con las disposiciones que al respecto prevé la Ley General de Educación Superior.
+###### ARTÍCULO 135 SÉPTIES.
+
+En la formulación del Programa Estatal de Educación Superior, la Secretaría deberá observar lo establecido en el Programa Nacional de Educación Superior, las propuestas de la Comisión Estatal para la Planeación de la Educación Superior del Estado de Durango y de las instancias locales de vinculación, consulta y participación social en materia de educación superior de la entidad, de acuerdo con las disposiciones que al respecto prevé la Ley General de Educación Superior.
 
 *ADICIONADO POR DEC. 67, P.O. 103 BIS DEL 26 DE DICIEMBRE DE 2021.*
 
@@ -2201,8 +2219,6 @@ Asimismo, le corresponde la elaboración y la evaluación de los planes y progra
 Para tales efectos la Secretaría considerará las opiniones de las autoridades educativas municipales, y de los diversos sectores sociales involucrados en la educación, los maestros y los padres de familia, expresadas a través del Consejo Estatal de Participación Social en la Educación a que se refiere el Artículo 71 de la Ley General de Educación, así como aquéllas que en su caso formule el Instituto Nacional para la Evaluación de la Educación.
 
 *PARRAFO REFORMADO POR DEC. 132 P. O. 19 BIS DE FECHA 6 DE MARZO DE 2014*
-
-.
 
 ###### ARTÍCULO 152.
 
@@ -2920,13 +2936,9 @@ Dip. José Luis Cisneros Pérez.-Presidente. Dip. Isidro Barraza Soto.- Secretar
 
 DECRETO 517, 59 LEGISLATURA, PERIODICO OFICIAL 52, FECHA 1995/06/29.
 
-\--------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 300, LXIII LEGISLATURA, PERIODICO OFICIAL 49 BIS DE FECHA 17 DE DICIEMBRE DE 2006.
 
 SE REFORMAN LOS ARTÍCULOS 2, 3, 4, 5, 7, 9,10, 11, 12,13,14,17, 18, 20, 21,24,25, 28, 29, 33,34, 35,37, 38, 41, 42, 43, 48, 49, 50, 51, 52, 54, 55, 56, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 71, 72, 74, 75, 76, 77, 78, 79, 80, 82, 83, 84, 86, 87, 90, 91, 92, 97, 101, 102, 103, 108, SE INCLUYE LA DENOMINACIÓN DE LA SECCIÓN 11 “DE LA EDUCACIÓN FÍSICA” EN EL CAPÍTULO OCTAVO, ASI MISMO SE REFORMAN LOS ARTÍCULOS 111, 112, 114, 117, 119, 120, 121, 123, 126, 127, 129, 130, 132, 133, 134, 136, 141, 142, 146, 148, 149, 150, 151, 152, 153, 155, 156, 157, 160, 161, 162, 166, 167, 168, 169, 172, 175; Y SE DEROGAN LOS ARTÍCULOS 81 Y LA SECCIÓN 2 “DEL RECURSO ADMINISTRATIVO”, QUE COMPRENDE DEL ARTÍCULO 181 AL 187.
-
-\-------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO No. 84, LXV LEGISLATURA, PERIODICO OFICIAN No. 25 DE FECHA 27 DE MARZO DE 2011.
 
@@ -2942,13 +2954,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GINA GERARDINA CAMPUZANO GONZÁLEZ.-PRESIDENTA, DIP. OTNIEL GARCÍA NAVARRO.-SECRETARIO, DIP. KARLA ALEJANDRA ZAMORA GARCÍA.-SECRETARIA. RUBRICAS
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 266, LXV LEGISLATURA, PERIODICO OFICIAL No. 30, DE FECHA 12 DE ABRIL DE 2012.
 
 ARTÍCULO ÚNICO: Se reforma el artículo 49 de la Ley de Educación del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
 
@@ -2958,13 +2968,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. LUIS ENRIQUE BENÍTEZ OJEDA.-PRESIDENTE, DIP. KARLA ALEJANDRA ZAMORA GARCÍA.-SECRETARIA, DIP. ALEONSO PALACIO JAQUEZ.-SECRETARIO. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 267, LXV LEGISLATURA, PERIODICO OFICIAL No. 30, DE FECHA 12 DE ABRIL DE 2012.
 
 ARTÍCULO ÚNICO: Se reforman la fracción IV y se adiciona una fracción VII al artículo 9; 77 y 86, todos de la Ley de Educación del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.-El presente Decreto entrará en vigor el día siguiente al de su publicación en el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
 
@@ -2977,8 +2985,6 @@ El Ciudadano Gobernador Constitucional del Estado, sancionará, promulgará y di
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (02) dos días del mes de abril del año (2012) dos mil doce.
 
 DIP. LUIS ENRÍQUE BENÍTEZ OJEDA.-PRESIDENTE, DIP. KARLA ALEJANDRA ZAMORA GARCÍA.-SECRETARIA, DIP. ALEONSO PALACIO JAQUEZ.-SECRETARIO. RÚBRICAS.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO No. 287, LXV LEGISLATURA, PERIODICO OFICIAL No. 5 DE FECHA 15 DE JULIO DE 2012.
 
@@ -2998,8 +3004,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. EMILIANO HERNÁNDEZ CAMARGO.-PRESIDENTE, DIP. JOSÉ ANTONIO OCHOA RODRÍGUEZ.-SECRETARIO, DIP. MARCIAL SAÚL GARCÍA ABRAHAM.- SECRETARIO. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO No. 326, LXV LEGISLATURA, PERIODICO OFICIAL No. 30 DE FECHA 11 DE OCTUBRE DE 2012.
 
 ARTÍCULO ÚNICO: Se reforma y adiciona una fracción al artículo 21 de la Ley de Educación del Estado de Durango.
@@ -3015,8 +3019,6 @@ El Ciudadano Gobernador Constitucional del Estado, sancionará, promulgará y di
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (07) siete días del mes de septiembre del año (2012) dos mil doce.
 
 DIP. DAGOBERTO LIMONES LOPEZ.-PRESIDENTE, DIP. ELIA MARÍA MORELOS FAVELA.-SECRETARIA, DIP. ALEONSO PALACIO JAQUEZ.-SECRETARIO. RÚBRICAS.
-
-\-------------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 105, LXVI LEGISLATURA, PERIODICO OFICIAL 101 BIS DE FECHA 19 DE DICIEMBRE DE 2013
 
@@ -3044,13 +3046,11 @@ SEGURIDAD SOCIAL Y, DE EDUCACIÓN PÚBLICA
 
 DIP. ALICIA GARCÍA VALENZUELA, PRESIDENTA; DIP. JULIAN SALVADOR REYES, SECRETARIO; DIP. EUSEBIO CEPEDA SOLÍS, VOCAL; DIP. JUAN QUIÑONEZ RUIZ, VOCAL; DIP. ANAVEL FERNÁNDEZ MARTÍNEZ, VOCAL; DIP. ARTURO KAMPFNER DÍAZ, VOCAL; DIP. MARCO AURELIO ROSALES SARACCO, VOCAL; DIP. MANUEL HERRERA RUÍZ, VOCAL; DIP. OCTAVIO CARRETE CARRETE, VOCAL; DIP. JOSÉ ALFREDO MARTÍNEZ NUÑEZ, VOCAL. RÚBRICAS
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 121, LXVI LEGISLATURA, PERIODICO OFICIAL 14 DE FECHA 16 DE FEBRERO DE 2014.
 
 ARTÍCULO PRIMERO.- Se adiciona al artículo 7 de la LEY DE EDUCACIÓN DEL ESTADO DE DURANGO, para quedar como sigue:
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTICULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno Constitucional del Estado de Durango.
 
@@ -3061,8 +3061,6 @@ El Ciudadano Gobernador Constitucional del Estado, sancionará, dispondrá se pu
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (12) doce días del mes de febrero del año (2014) dos mil catorce.
 
 DIP. CARLOS MATUK LÓPEZ DE NAVA, PRESIDENTE; DIP. JUAN QUIÑONEZ RUIZ, SECRETARIO; DIP. JULIO RAMÍREZ FERNÁNDEZ, SECRETARIO. RÚBRICAS
-
-\--------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 132, LXVI LEGISLATURA, PERIODICO OFICIAL No. 19 BIS DE FECHA 6 DE MARZO DE 2014.
 
@@ -3090,8 +3088,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. carlos emilio contreras Galindo, PRESIDENTE; DIP. RICARDO DEL RIVERO MARTÍNEZ, SECRETARIO; DIP. LUIS IVÁN GURROLA VEGA, SECRETARIO. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 143, LXVI LEGISLATURA, PERIODICO OFICIAL 6 EXTRAORDINARIO DE FECHA 22 DE ABRIL DE 2014.
 
 ARTÍCULO ÚNICO. Se reforma el artículo 53 Bis de la Ley de Educación del Estado de Durango y el Artículo Sexto Transitorio del Decreto número 132, de fecha 06 de marzo de 2014, publicado en el Periódico Oficial del Gobierno del Estado de Durango, número 19 Bis, para quedar como siguen:
@@ -3108,8 +3104,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. RICARDO DEL RIVERO MARTÍNEZ, PRESIDENTE; DIP. EDUARDO SOLÍS NOGUEIRA, SECRETARIO; DIP. RAÚL VARGAS MARTÍNEZ, SECRETARIO. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 392, LXVI LEGISLATURA, PERIODICO OFICIAL 72 DE FECHA 6 DE SEPTIEMBRE DE 2015.
 
 ARTÍCULO ÚNICO.- Se reforman los artículos 17, fracción 1; 100; y, 102; y, se adicionan la fracción XLV de artículo 21 y los artículos 100 Bis; 102 Bis; y 102 Ter, de la Ley de Educación del Estado de Durango, para quedar como sigue:
@@ -3123,8 +3117,6 @@ ARTÍCULO SEGUNDO. Se derogan todas las disposiciones que se opongan a la presen
 El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se publique, circule y observe. Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (18) dieciocho días del mes de Agosto del año (2015) dos mil quince
 
 DIP. LUIS IVÁN GURROLA VEGA, PRESIDENTE; DIP. AGUSTÍN BERNARDO BONILLA SAUCEDO, SECRETARIO; DIP. ARTURO KAMPFNER DÍAZ, SECRETARIO.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 89, LXVII LEGISLATURA, PERIODICO OFICIAL No. 19 DE FECHA 5 DE MARZO DE 2017.
 
@@ -3146,8 +3138,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. JORGE ALEJANDRO SALUM DEL PALACIO, PRESIDENTE; DIP. MARISOL PEÑA RODRÍGUEZ, SECRETARIA; DIP. SILVIA PATRICIA JIMÉNEZ DELGADO, SECRETARIA. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 246, LXVII LEGISLATURA, PERIODICO OFICIAL No. 98 DE FECHA 7 DE DICIEMBRE DE 2017.
 
 ARTÍCULO ÚNICO.- Se reforman y adicionan diversas disposiciones de la Ley de Educación del Estado de Durango, para quedar como sigue:
@@ -3168,13 +3158,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SERGIO URIBE RODRÍGUEZ, PRESIDENTE; DIP. ADRIANA DE JESÚS VILLA HUIZAR, SECRETARIA ; DIP. ELIA ESTRADA MACÍAS, SECRETARIA. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 410, LXVII LEGISLATURA, PERIODICO OFICIAL No. 51 DE FECHA 28 DE JUNIO DE 2018.
 
 ARTÍCULO UNICO.- Se reforman diversas disposiciones de la LEY DE EDUCACIÓN DEL ESTADO DE DURANGO.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
@@ -3186,13 +3174,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado en Victoria de D
 
 DIP. JESÚS EVER MEJORADO REYES, PRESIDENTE; DIP. OMAR MATA VALADEZ, SECRETARIO; DIP. marisol peña rodríguez, SECRETARIA. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 81, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 29 DE FECHA 11 DE ABRIL DE 2019.
 
 ARTÍCULO ÚNICO.- Se reforman y adicionan los artículos 21 y 177 de la Ley de Educación del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Primero.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Periódico Oficial del Estado.
 
@@ -3204,13 +3190,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. LUIS IVÁN GURROLA VEGA, PRESIDENTE; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. FRANCISCO JAVIER IBARRA JAQUEZ, SECRETARIO. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 82, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 29 DE FECHA 11 DE ABRIL DE 2019.
 
 ARTÍCULO ÚNICO.- Se reforma la fracción XVI del artículo 9 de la Ley de Educación del Estado de Durango.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo Primero. La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Durango.
 
@@ -3221,8 +3205,6 @@ El Ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado en Victoria de Durango, Dgo., a los (26) veintiséis días del mes de marzo del año (2019) dos mil diecinueve.
 
 DIP. LUIS IVÁN GURROLA VEGA, PRESIDENTE; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. FRANCISCO JAVIER IBARRA JAQUEZ, SECRETARIO. RÚBRICAS.
-
-\--------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 95, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 13 EXTRAORDINARIO DE FECHA 28 DE MAYO DE 2019.
 
@@ -3239,8 +3221,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá, se pu
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (02) dos días del mes de mayo del año (2019) dos mil diecinueve.
 
 DIP. CLAUDIA JULIETA DOMÍNGUEZ ESPINOZA, PRESIDENTE; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. FRANCISCO JAVIER IBARRA JAQUEZ, SECRETARIO. RÚBRICAS.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 96, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 13 EXTRAORDINARIO DE FECHA 28 DE MAYO DE 2019.
 
@@ -3260,13 +3240,11 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. CLAUDIA JULIETA DOMÍNGUEZ ESPINOZA, PRESIDENTE; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. FRANCISCO JAVIER IBARRA JAQUEZ, SECRETARIO. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 196, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 98 DE FECHA 8 DE DICIEMBRE DE 2019.
 
 ARTÍCULO ÚNICO.- Se adiciona al Capítulo Décimo Segundo de la Ley de Educación del Estado de Durango los artículos 171 bis, 171 ter, 171 quater, 171 quinquies, 171 sexies, 171 septies y 171 octies.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado.
 
@@ -3277,8 +3255,6 @@ ARTÍCULO TERCERO. El ciudadano Gobernador del Estado, sancionará promulgará y
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (12) doce días del mes de noviembre del año (2019) dos mil diecinueve.
 
 DIP. GABRIELA HERNÁNDEZ LÓPEZ, PRESIDENTA; DIP. ELIA DEL CARMEN TOVAR VALERO, SECRETARIA; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA. RÚBRICAS.
-
-\-------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 197, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 98 DE FECHA 8 DE DICEMBRE DE 2019.
 
@@ -3296,8 +3272,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GABRIELA HERNÁNDEZ LÓPEZ, PRESIDENTA; DIP. ELIA DEL CARMEN TOVAR VALERO, SECRETARIA; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA. RÚBRICAS.
 
-\-------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 198, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 98 DE FECHA 8 DE DICIEMBRE DE 2019.
 
 ÚNICO. - Se adiciona un segundo párrafo al artículo 77 de la Ley de Educación del Estado de Durango.
@@ -3313,8 +3287,6 @@ El ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (12) doce días del mes de noviembre del año (2019) dos mil diecinueve.
 
 DIP. GABRIELA HERNÁNDEZ LÓPEZ, PRESIDENTA; DIP. ELIA DEL CARMEN TOVAR VALERO, SECRETARIA; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA. RÚBRICAS.
-
-\--------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 280, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 26 DE FECHA 29 DE MARZO DE 2020.
 
@@ -3332,8 +3304,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MARIA ELENA GONZÁLEZ RIVERA, PRESIDENTA; DIP. NANCI CAROLINA VÁSQUEZ LUNA, SECRETARIA; DIP. MARIO ALFONSO DELGADO MENDOZA, SECRETARIO. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 281, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 26 DE FECHA 29 DE MARZO DE 2020.
 
 ARTÍCULO ÚNICO. - Se reforma el artículo 9 de la Ley de Educación del Estado de Durango.
@@ -3349,8 +3319,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (11) once días del mes de marzo del año (2020) dos mil veinte.
 
 DIP. MARIA ELENA GONZÁLEZ RIVERA, PRESIDENTA; DIP. NANCI CAROLINA VÁSQUEZ LUNA, SECRETARIA; DIP. MARIO ALFONSO DELGADO MENDOZA, SECRETARIO. RÚBRICAS.
-
-\-------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 282, LXVIII LEGISLATURA, PERIODICO OFICIAL 26 DE FECHA 29 DE MARZO DE 2020.
 
@@ -3368,8 +3336,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MARIA ELENA GONZÁLEZ RIVERA, PRESIDENTA; DIP. NANCI CAROLINA VÁSQUEZ LUNA, SECRETARIA; DIP. MARIO ALFONSO DELGADO MENDOZA, SECRETARIO. RÚBRICAS.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 498, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 11 EXTRAORDINARIO DE FECHA 23 DE MARZO DE 2021.
 
 ARTÍCULO SEGUNDO. Se reforman los artículos 9 en su fracción XVI, 93 y 96 de la Ley de Educación del Estado de Durango.
@@ -3385,8 +3351,6 @@ El Ciudadano Gobernador del Estado, sancionará, promulgará y dispondrá se pub
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (23) veintitrés días del mes de febrero del año (2021) dos mil veintiuno.
 
 DIP. OTNIEL GARCÍA NAVARRO, PRESIDENTE; DIP. MARIA ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. CINTHYA LETICIA MARTELL NEVÁREZ, SECRETARIA. RÚBRICAS.
-
-\---------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 67, LXIX LEGISLATURA, PERIODICO OFICIAL No. 103 BIS DE FECHA 26 DE DICIEMBRE DE 2021.
 
@@ -3408,8 +3372,6 @@ Dado en el Salón de Sesiones del Congreso del Estado, en Victoria de Durango, D
 
 DIP. GERARDO GALAVIZ MARTÍNEZ, PRESIDENTE; DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ, SECRETARIA; DIP. ALEJANDRA DEL VALLE RAMÍREZ, secretaria. RÚBRICAS.
 
-\---------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 68, LXIX LEGISLATURA, PERIODICO OFICIAL No. 103 BIS DE FECHA 26 DE DICIEMBRE DE 2021.
 
 Artículo Único. - Se reforma la fracción VII del artículo 9, así como las fracciones XX y XXXVI, inciso h) del artículo 21 de la Ley de Educación del Estado de Durango.
@@ -3425,8 +3387,6 @@ El ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Congreso del Estado, en Victoria de Durango, Dgo., a los 14 (catorce) días del mes de diciembre del año de 2021 (dos mil veintiuno).
 
 DIP. GERARDO GALAVIZ MARTÍNEZ, PRESIDENTE; DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ, SECRETARIA; DIP. ALEJANDRA DEL VALLE RAMÍREZ, secretaria. RÚBRICAS.
-
-\-------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 69, LXIX LEGISLATURA, PERIODICO OFICIAL No. 103 BIS DE FECHA 26 DE DICIEMBRE DE 2021.
 
@@ -3444,8 +3404,6 @@ Dado en el Salón de Sesiones del Congreso del Estado, en Victoria de Durango, D
 
 DIP. GERARDO GALAVIZ MARTÍNEZ, PRESIDENTE; DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ, SECRETARIA; DIP. ALEJANDRA DEL VALLE RAMÍREZ, secretaria. RÚBRICAS.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 149, LXIX LEGISLATURA, PERIODICO OFICIAL No. 48 DE FECHA 16 DE JUNIO DE 2022.
 
 Artículo Único. - Se reforma la fracción I del artículo 146 de la Ley de Educación del Estado de Durango.
@@ -3459,8 +3417,6 @@ SEGUNDO. - Se derogan todas las disposiciones que se contravengan al contenido d
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (31) treinta y un días del mes de mayo del año (2022) dos mil veintidós.
 
 DIP. ALEJANDRO MOJICA NARVAEZ PRESIDENTE. DIP. SANDRA LUZ REYES RODRÍGUEZ SECRETARIA. DIP. ALEJANDRA DEL VALLE RAMÍREZ SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 150, LXIX LEGISLATURA, PERIODICO OFICIAL No. 48 DE FECHA 16 DE JUNIO DE 2022.
 
@@ -3476,8 +3432,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. ALEJANDRO MOJICA NARVAEZ PRESIDENTE. DIP. SANDRA LUZ REYES RODRÍGUEZ SECRETARIA. DIP. ALEJANDRA DEL VALLE RAMÍREZ SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 151, LXIX LEGISLATURA, PERIODICO OFICIAL No. 48 DE FECHA 16 DE JUNIO DE 2022.
 
 UNICO. – Se reforman las fracciones LI y LII y se adicionan las fracciones LIII y LIV al artículo 21 de la Ley de Educación del Estado de Durango.
@@ -3491,8 +3445,6 @@ SEGUNDO. - Se derogan todas las disposiciones legales que se opongan al presente
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (31) treinta y un días del mes de mayo del año (2022) dos mil veintidós.
 
 DIP. ALEJANDRO MOJICA NARVAEZ PRESIDENTE. DIP. SANDRA LUZ REYES RODRÍGUEZ SECRETARIA. DIP. ALEJANDRA DEL VALLE RAMÍREZ SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 152, LXIX LEGISLATURA, PERIODICO OFICIAL No. 48 DE FECHA 16 DE JUNIO DE 2022.
 
@@ -3508,8 +3460,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. ALEJANDRO MOJICA NARVAEZ PRESIDENTE. DIP. SANDRA LUZ REYES RODRÍGUEZ SECRETARIA. DIP. ALEJANDRA DEL VALLE RAMÍREZ SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 153, LXIX LEGISLATURA, PERIODICO OFICIAL No. 48 DE FECHA 16 DE JUNIO DE 2022.
 
 UNICO. – Se reforma la fracción XLIX del artículo 21 de la Ley de Educación del Estado de Durango.
@@ -3523,8 +3473,6 @@ SEGUNDO. - Se derogan todas las disposiciones legales que se opongan al presente
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (31) treinta y un días del mes de mayo del año (2022) dos mil veintidós.
 
 DIP. ALEJANDRO MOJICA NARVAEZ PRESIDENTE. DIP. SANDRA LUZ REYES RODRÍGUEZ SECRETARIA. DIP. ALEJANDRA DEL VALLE RAMÍREZ SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 330, LXIX LEGISLATURA, PERIODICO OFICIAL No. 24 DE FECHA 23 DE MARZO DE 2023.
 
@@ -3542,8 +3490,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 331, LXIX LEGISLATURA, PERIODICO OFICIAL No. 24 DE FECHA 23 DE MARZO DE 2023.
 
 ÚNICO: Que adiciona el Artículo 102 Quater a la Ley de Educación del Estado de Durango.
@@ -3559,8 +3505,6 @@ El Ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., el 1ro. (primero) de marzo del año (2023) dos mil veintitres.
 
 DIP. BERNABE AGUILAR CARRILLO PRESIDENTE. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 356, LXIX LEGISLATURA, PERIODICO OFICIAL No. 37 DE FECHA 7 DE MAYO DE 2023.
 
@@ -3578,8 +3522,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MARISOL CARRILLO QUIROGA VICEPRESIDENTA. DIP. ROSA MARÍA TRIANA MARTÍNEZ SECRETARIA. DIP. SILVIA PATRICIA JIMENEZ DELGADO SECRETARIA.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 433, LXIX LEGISLATURA, PERIODICO OFICIAL No. 88 DE FECHA 2 DE NOVIEMBRE DE 2023.
 
 ARTÍCULO SEGUNDO: Se reforma el artículo 85 de la Ley de Educación del Estado de Durango.
@@ -3595,8 +3537,6 @@ El Ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (17) diecisiete días del mes de octubre del año (2023) dos mil veintitrés.
 
 DIP. susy carolina torrecillas salazar presidenta. dip. marisol carrillo quiriga secretaria. dip verónica pérez herrera secretaria.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 434, LXIX LEGISLATURA, PERIODICO OFICIAL No. 88 DE FECHA 2 DE NOVIEMBRE DE 2023.
 
@@ -3614,8 +3554,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. susy carolina torrecillas salazar presidenta. dip. marisol carrillo quiriga secretaria. dip verónica pérez herrera secretaria.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 436, LXIX LEGISLATURA, PERIODICO OFICIAL No. 89 DE FECHA 5 DE NOVIEMBRE DE 2023.
 
 UNICO. – Se adiciona un segundo, tercero y cuarto párrafo a la fracción VII del artículo 21, un segundo párrafo al artículo 117 y un segundo párrafo a la fracción VII del artículo 135 Séxies, de la Ley de Educación para el Estado de Durango.
@@ -3631,8 +3569,6 @@ El ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (17) diecisiete días del mes de octubre del año (2023) dos mil veintitrés.
 
 DIP. susy carolina torrecillas salazar presidenta. dip. marisol carrillo quiriga secretaria. dip verónica pérez herrera secretaria.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 437, LXIX LEGISLATURA, PERIODICO OFICIAL No. 89 DE FECHA 5 DE NOVIEMBRE DE 2023.
 
@@ -3650,8 +3586,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. susy carolina torrecillas salazar presidenta. dip. marisol carrillo quiriga secretaria. dip verónica pérez herrera secretaria.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 438, LXIX LEGISLATURA, PERIODICO OFICIAL No. 89 DE FECHA 5 DE NOVIEMBRE DE 2023.
 
 ARTÍCULO ÚNICO. - Se reforman las fracciones LIII y LIV y se adiciona la fracción LV al artículo 21 de la Ley de Educación del Estado de Durango.
@@ -3667,8 +3601,6 @@ El Ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (17) diecisiete días del mes de octubre del año (2023) dos mil veintitrés.
 
 DIP. susy carolina torrecillas salazar presidenta. dip. marisol carrillo quiriga secretaria. dip verónica pérez herrera secretaria.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 567, LXIX LEGISLATURA, PERIODICO OFICIAL No. 40 DE FECHA 19 DE MAYO DE 2024.
 
@@ -3686,8 +3618,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. ricardo fidel pacheco rodríguez PRESIDENTE. DIP. marisol carrillo quiroga SECRETARIA. DIP. FRANCISCO LONDRES BOTELLO CASTRO. SECRETARIO.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 581, LXIX LEGISLATURA, PERIODICO OFICIAL No. 50 DE FECHA 23 DE JUNIO DE 2024.
 
 ARTÍCULO ÚNICO. Se adiciona un artículo 21 Ter a la Ley de Educación del Estado de Durango.
@@ -3703,8 +3633,6 @@ El Ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (31) treinta y un días del mes de mayo del año (2024) dos mil veinticuatro.
 
 DIP. ricardo fidel pacheco rodríguez PRESIDENTE. DIP. marisol carrillo quiroga SECRETARIA. DIP. FRANCISCO LONDRES BOTELLO CASTRO. SECRETARIO.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 122, LXX LEGISLATURA, PERIÓDICO OFICIAL No. 103 BIS DE FECHA 26 DE DICIEMBRE DE 2024.
 
@@ -3722,8 +3650,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MARÍA DEL ROCÍO REBOLLO MENDOZA PRESIDENTA. DIP. DELIA LETICIA ENRIQUEZ ARRIAGA SECRETARIA. DIP. VERÓNICA GONZÁLEZ OLGUÍN SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 164, LXX LEGISLATURA, PERIÓDICO OFICIAL No. 40 DE FECHA 18 DE MAYO DE 2025.
 
 UNICO. – Se adiciona el artículo 106 bis y 106 ter, se reforma el articulo 138 y se adiciona el artículo 138 bis, a la Ley de Educación del Estado de Durango.
@@ -3739,8 +3665,6 @@ El Ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (29.) veintinueve días del mes de abril del año (2025) dos mil veinticinco.
 
 DIP. MARÍA DEL ROCÍO REBOLLO MENDOZA, PRESIDENTA. DIP. OCTAVIO ULISES ADAME DE LA FUENTE, SECRETARIO. DIP. VERÓNICA GONZÁLEZ OLGUÍN, SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 165, LXX LEGISLATURA, PERIÓDICO OFICIAL No. 40 DE FECHA 18 DE MAYO DE 2025.
 
@@ -3758,8 +3682,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MARÍA DEL ROCÍO REBOLLO MENDOZA, PRESIDENTA. DIP. OCTAVIO ULISES ADAME DE LA FUENTE, SECRETARIO. DIP. VERÓNICA GONZÁLEZ OLGUÍN, SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 166, LXX LEGISLATURA, PERIÓDICO OFICIAL No. 40 DE FECHA 18 DE MAYO DE 2025.
 
 UNICO. – Se reforma la fracción VI, del artículo 171 octies de la Ley de Educación del Estado de Durango.
@@ -3775,8 +3697,6 @@ El ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (29.) veintinueve días del mes de abril del año (2025) dos mil veinticinco.
 
 DIP. MARÍA DEL ROCÍO REBOLLO MENDOZA, PRESIDENTA. DIP. OCTAVIO ULISES ADAME DE LA FUENTE, SECRETARIO. DIP. VERÓNICA GONZÁLEZ OLGUÍN, SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 167, LXX LEGISLATURA, PERIÓDICO OFICIAL No. 40 DE FECHA 18 DE MAYO DE 2025.
 
@@ -3794,8 +3714,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. MARÍA DEL ROCÍO REBOLLO MENDOZA, PRESIDENTA. DIP. OCTAVIO ULISES ADAME DE LA FUENTE, SECRETARIO. DIP. VERÓNICA GONZÁLEZ OLGUÍN, SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 175, LXX LEGISLATURA, PERIÓDICO OFICIAL No. 74 DE FECHA 14 DE SEPTIEMBRE DE 2025.
 
 ARTÍCULO ÚNICO. - Se adiciona un inciso g) y el anterior se recorre de forma consecutiva y pasa a ser inciso h) de la fracción XLVII del artículo 21 de la Ley de Educación del Estado de Durango.
@@ -3811,8 +3729,6 @@ El ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (20) veinte días del mes de mayo del año (2025) dos mil veinticinco.
 
 DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ, PRESIDENTA. DIP. DELIA LETICIA ENRIQUEZ ARRIAGA, SECRETARIA, DIP. VERÓNICA GONZÁLEZ OLGUÍN SECRETARIA.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 176, LXX LEGISLATURA, PERIÓDICO OFICIAL No. 74 DE FECHA 14 DE SEPTIEMBRE DE 2025.
 
@@ -3830,8 +3746,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. SUGHEY ADRIANA TORRES RODRÍGUEZ, PRESIDENTA. DIP. DELIA LETICIA ENRIQUEZ ARRIAGA, SECRETARIA, DIP. VERÓNICA GONZÁLEZ OLGUÍN SECRETARIA.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 191, LXX LEGISLATURA, PERIÓDICO OFICIAL No. 79 DE FECHA 02 DE OCTUBRE DE 2025.
 
 ARTÍCULO UNICO.- Se reforman la fracción VI del artículo 9 y la fracción LIII del artículo 21 de la Ley de Educación del Estado de Durango.
@@ -3847,8 +3761,6 @@ El Ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (18) dieciocho días del mes de septiembre del año (2025) dos mil veinticinco.
 
 DIP. GABRIELA VAZQUEZ CHACÓN, PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 192, LXX LEGISLATURA, PERIÓDICO OFICIAL No. 79 DE FECHA 02 DE OCTUBRE DE 2025.
 
@@ -3866,8 +3778,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GABRIELA VAZQUEZ CHACÓN, PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 193, LXX LEGISLATURA, PERIÓDICO OFICIAL No. 80 DE FECHA 05 DE OCTUBRE DE 2025.
 
 ARTÍCULO UNICO.- Se reforma la fracción LV y se adiciona la fracción LVI, recorriéndose la anterior para pasar a ser la fracción LVII del artículo 21, se adicionan un segundo párrafo al artículo 108 y un artículo 109 BIS, todos de la Ley de Educación del Estado de Durango.
@@ -3883,8 +3793,6 @@ El Ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (18) dieciocho días del mes de septiembre del año (2025) dos mil veinticinco.
 
 DIP. GABRIELA VAZQUEZ CHACÓN, PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 289, LXX LEGISLATURA, PERIÓDICO OFICIAL No. 99 DE FECHA 11 DE DICIEMBRE DE 2025.
 
@@ -3902,8 +3810,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. FERNANDO ROCHA AMARO, PRESIDENTE. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
 
-\----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 290, LXX LEGISLATURA, PERIÓDICO OFICIAL No. 99 DE FECHA 11 DE DICIEMBRE DE 2025.
 
 ARTÍCULO ÚNICO.- Se adicionan las fracciones XXXII y XXXIII al artículo 9 de la Ley de Educación del Estado de Durango.
@@ -3919,8 +3825,6 @@ El Ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (27) veintisiete días del mes de noviembre del año (2025) dos mil veinticinco.
 
 DIP. FERNANDO ROCHA AMARO, PRESIDENTE. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
-
-\----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 291, LXX LEGISLATURA, PERIÓDICO OFICIAL No. 99 DE FECHA 11 DE DICIEMBRE DE 2025.
 
@@ -3938,8 +3842,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. FERNANDO ROCHA AMARO, PRESIDENTE. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 292, LXX LEGISLATURA, PERIÓDICO OFICIAL No. 99 DE FECHA 11 DE DICIEMBRE DE 2025.
 
 ARTÍCULO ÚNICO. - Se reforman la fracción IX y X y se adicionan las fracciones XI y XII al artículo 171 TER, así mismo se adiciona un artículo 171 NONIES a la Ley de Educación del Estado de Durango.
@@ -3955,8 +3857,6 @@ El ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (27) veintisiete días del mes de noviembre del año (2025) dos mil veinticinco.
 
 DIP. FERNANDO ROCHA AMARO, PRESIDENTE. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 377, LXX LEGISLATURA, PERIÓDICO OFICIAL No. 27 DE FECHA 02 DE ABRIL DE 2026.
 
@@ -3974,11 +3874,9 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GABRIELA VÁZQUEZ CHACÓN, PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 430 LXX LEGISLATURA, PERIÓDICO OFICIAL No. 46 BIS DE FECHA 07 DE JUNIO DE 2026.
 
-ARTÍCULO ÚNICO. Se reforman los artículos 172 y 174, se adiciona una Sección 4 intitulada “DE LAS ASOCIACIONES Y MESAS DIRECTIVAS DE PADRES DE FAMILIA” al CAPÍTULO DÉCIMO SEGUNDO, denominado “DE LA PARTICIPACION SOCIAL EN LA EDUCACIÓN”, con los artículos 176 TER al 176 DECIES, a la Ley de Educación del Estado de Durango.
+ARTÍCULO ÚNICO. Se reforman los artículos 172 y 174, se adiciona una Sección 4 intitulada “DE LAS ASOCIACIONES Y MESAS DIRECTIVAS DE PADRES DE FAMILIA” al CAPÍTULO DÉCIMO SEGUNDO, denominado “DE LA PARTICIPACION SOCIAL EN LA EDUCACIÓN”, con los artículos 176 TER al 176 DECIES, a la Ley de Educación del Estado de Durango.
 
 **TRANSITORIOS**
 
@@ -4006,8 +3904,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GABRIELA VÁZQUEZ CHACÓN, PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 431 LXX LEGISLATURA, PERIÓDICO OFICIAL No. 46 BIS DE FECHA 07 DE JUNIO DE 2026.
 
 ARTÍCULO ÚNICO. Se reforma la fracción XXXII del artículo 9 de la Ley de Educación del Estado de Durango.
@@ -4023,8 +3919,6 @@ El ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (29) veintinueve días del mes de mayo del año (2026) dos mil veintiséis.
 
 DIP. GABRIELA VÁZQUEZ CHACÓN, PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 432 LXX LEGISLATURA, PERIÓDICO OFICIAL No. 46 BIS DE FECHA 07 DE JUNIO DE 2026.
 
@@ -4042,8 +3936,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. GABRIELA VÁZQUEZ CHACÓN, PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 433 LXX LEGISLATURA, PERIÓDICO OFICIAL No. 46 BIS DE FECHA 07 DE JUNIO DE 2026.
 
 ARTÍCULO UNICO. - Se adiciona un artículo 137 bis a la Ley de Educación del Estado de Durango.
@@ -4059,8 +3951,6 @@ El ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (29) veintinueve días del mes de mayo del año (2026) dos mil veintiséis.
 
 DIP. GABRIELA VÁZQUEZ CHACÓN, PRESIDENTA. DIP. ANA MARÍA DURÓN PÉREZ, SECRETARIA. DIP. NOEL FERNÁNDEZ MATURINO, SECRETARIO.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 450 LXX LEGISLATURA, PERIÓDICO OFICIAL No. 87 BIS DE FECHA 29 DE OCTUBRE DE 2026.
 
@@ -4078,8 +3968,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. OTNIEL GARCÍA NAVARRO, PRESIDENTE. DIP. JULIÁN CÉSAR RIVAS B NEVÁREZ, SECRETARIO. DIP. IVÁN SOTO MENDÍA, SECRETARIO.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 451 LXX LEGISLATURA, PERIÓDICO OFICIAL No. 87 BIS DE FECHA 29 DE OCTUBRE DE 2026.
 
 ARTÍCULO ÚNICO. Se adiciona un último párrafo al artículo 152, de la Ley de Educación del Estado de Durango.
@@ -4095,8 +3983,6 @@ El ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (21) veintiún días del mes de octubre del año (2026) dos mil veintiséis.
 
 DIP. OTNIEL GARCÍA NAVARRO, PRESIDENTE. DIP. JULIÁN CÉSAR RIVAS B NEVÁREZ, SECRETARIO. DIP. IVÁN SOTO MENDÍA, SECRETARIO.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 452 LXX LEGISLATURA, PERIÓDICO OFICIAL No. 87 BIS DE FECHA 29 DE OCTUBRE DE 2026.
 
@@ -4114,8 +4000,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 
 DIP. OTNIEL GARCÍA NAVARRO, PRESIDENTE. DIP. JULIÁN CÉSAR RIVAS B NEVÁREZ, SECRETARIO. DIP. IVÁN SOTO MENDÍA, SECRETARIO.
 
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 453 LXX LEGISLATURA, PERIÓDICO OFICIAL No. 87 BIS DE FECHA 29 DE OCTUBRE DE 2026.
 
 ARTÍCULO ÚNICO. Se adiciona el artículo 21 QUINQUIES, a la Ley de Educación del Estado de Durango.
@@ -4131,8 +4015,6 @@ El ciudadano Gobernador del Estado, sancionará promulgará y dispondrá se publ
 Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de Durango, Dgo., a los (21) veintiún días del mes de octubre del año (2026) dos mil veintiséis.
 
 DIP. OTNIEL GARCÍA NAVARRO, PRESIDENTE. DIP. JULIÁN CÉSAR RIVAS B NEVÁREZ, SECRETARIO. DIP. IVÁN SOTO MENDÍA, SECRETARIO.
-
-\-----------------------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 454 LXX LEGISLATURA, PERIÓDICO OFICIAL No. 87 BIS DE FECHA 29 DE OCTUBRE DE 2026.
 

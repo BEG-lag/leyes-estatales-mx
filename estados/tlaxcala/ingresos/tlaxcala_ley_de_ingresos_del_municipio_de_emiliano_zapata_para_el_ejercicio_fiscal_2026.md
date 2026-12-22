@@ -3,15 +3,14 @@ title: Ley de Ingresos del Municipio de Emiliano Zapata, para el ejercicio fisca
 slug: tlaxcala_ley_de_ingresos_del_municipio_de_emiliano_zapata_para_el_ejercicio_fiscal_2026
 kind: ley
 jurisdiction: Tlaxcala
-articles: 96
+last_reform: '2025-11-14'
+articles: 97
 source: https://congresodetlaxcala.gob.mx/archivo/ingreso2026/doc/m14.docx
 publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Emiliano Zapata, para el ejercicio fiscal 2026
@@ -114,9 +113,93 @@ y) Vivienda de interés social: Aquella cuyo valor no exceda en el momento de su
 
 z) Vivienda popular: Aquella cuyo valor al término de su edificación no exceda de la suma que resulte de multiplicar por veinticinco, el UMA elevado al año.
 
-Municipio de Emiliano ZapataIngreso EstimadoLey de Ingresos para el Ejercicio Fiscal 2026Total42,243,822.28Impuestos198,254.40Impuestos Sobre los Ingresos0.00Impuestos Sobre el Patrimonio198,254.40Impuestos Sobre la Producción, el Consumoy las Transacciones0.00Municipio de Emiliano ZapataIngreso EstimadoLey de Ingresos para el Ejercicio Fiscal 2026Total42,243,822.28Impuestos198,254.40Impuestos Sobre los Ingresos0.00Impuestos Sobre el Patrimonio198,254.40Impuestos Sobre la Producción, el Consumoy las Transacciones0.00Artículo 5. Los ingresos mencionados en el artículo 3 de esta Ley, se describen y enumeran en las cantidades estimadas siguientes:
+###### Artículo 5.
 
-Impuestos al Comercio Exterior0.00Impuestos Sobre Nóminas y Asimilables0.00Impuestos Ecológicos0.00Accesorios de Impuestos0.00Otros Impuestos0.00Impuestos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes deLiquidación o Pago0.00Cuotas y Aportaciones de Seguridad Social0.00Aportaciones para Fondos de Vivienda0.00Cuotas para la Seguridad Social0.00Cuotas de Ahorro para el Retiro0.00Otras Cuotas y Aportaciones para laSeguridad Social0.00Accesorios de Cuotas y Aportaciones deSeguridad Social0.00Contribuciones de Mejoras0.00Contribuciones de Mejoras por Obras Públicas0.00Contribuciones de Mejoras no Comprendidasen la Ley de Ingresos Vigente, Causadas en Ejercicios Fiscales Anteriores Pendientes deLiquidación o Pago0.00Derechos585,355.00Derechos por el Uso, Goce,Aprovechamiento o Explotación de Bienes de Dominio Público0.00Derechos por Prestación de Servicios582,199.00Otros Derechos3,156.00Accesorios de Derechos0.00Derechos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes deLiquidación o Pago0.00Productos31,616.88Productos31,616.88Productos no Comprendidos en la Ley de Ingresos Vigente, Causados en EjerciciosFiscales Anteriores Pendientes de Liquidación o Pago0.00Aprovechamientos0.00Aprovechamientos0.00Aprovechamientos Patrimoniales0.00Accesorios de Aprovechamientos0.00Aprovechamientos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes deLiquidación o Pago0.00Ingresos por Venta de Bienes, Prestación deServicios y Otros Ingresos0.00Ingresos por Venta de Bienes y Prestación de Servicios de Instituciones Públicas deSeguridad Social0.00Ingresos por Venta de Bienes y Prestación deServicios de Empresas Productivas del Estado0.00Ingresos por Venta de Bienes y Prestación deServicios de Entidades Paraestatales y Fideicomisos No Empresariales y No Financieros0.00Ingresos por Venta de Bienes y Prestación deServicios de Entidades ParaestatalesEmpresariales No Financieras con Participación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación deServicios de Entidades Paraestatales Empresariales Financieras Monetarias con0.00Impuestos al Comercio Exterior0.00Impuestos Sobre Nóminas y Asimilables0.00Impuestos Ecológicos0.00Accesorios de Impuestos0.00Otros Impuestos0.00Impuestos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes deLiquidación o Pago0.00Cuotas y Aportaciones de Seguridad Social0.00Aportaciones para Fondos de Vivienda0.00Cuotas para la Seguridad Social0.00Cuotas de Ahorro para el Retiro0.00Otras Cuotas y Aportaciones para laSeguridad Social0.00Accesorios de Cuotas y Aportaciones deSeguridad Social0.00Contribuciones de Mejoras0.00Contribuciones de Mejoras por Obras Públicas0.00Contribuciones de Mejoras no Comprendidasen la Ley de Ingresos Vigente, Causadas en Ejercicios Fiscales Anteriores Pendientes deLiquidación o Pago0.00Derechos585,355.00Derechos por el Uso, Goce,Aprovechamiento o Explotación de Bienes de Dominio Público0.00Derechos por Prestación de Servicios582,199.00Otros Derechos3,156.00Accesorios de Derechos0.00Derechos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes deLiquidación o Pago0.00Productos31,616.88Productos31,616.88Productos no Comprendidos en la Ley de Ingresos Vigente, Causados en EjerciciosFiscales Anteriores Pendientes de Liquidación o Pago0.00Aprovechamientos0.00Aprovechamientos0.00Aprovechamientos Patrimoniales0.00Accesorios de Aprovechamientos0.00Aprovechamientos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes deLiquidación o Pago0.00Ingresos por Venta de Bienes, Prestación deServicios y Otros Ingresos0.00Ingresos por Venta de Bienes y Prestación de Servicios de Instituciones Públicas deSeguridad Social0.00Ingresos por Venta de Bienes y Prestación deServicios de Empresas Productivas del Estado0.00Ingresos por Venta de Bienes y Prestación deServicios de Entidades Paraestatales y Fideicomisos No Empresariales y No Financieros0.00Ingresos por Venta de Bienes y Prestación deServicios de Entidades ParaestatalesEmpresariales No Financieras con Participación Estatal Mayoritaria0.00Ingresos por Venta de Bienes y Prestación deServicios de Entidades Paraestatales Empresariales Financieras Monetarias con0.00
+Los ingresos mencionados en el artículo 3 de esta Ley, se describen y enumeran en las cantidades estimadas siguientes:
+
+Municipio de Emiliano Zapata | Ingreso Estimado
+
+Ley de Ingresos para el Ejercicio Fiscal 2026 |
+
+Total | 42,243,822.28
+
+Impuestos | 198,254.40
+
+Impuestos Sobre los Ingresos | 0.00
+
+Impuestos Sobre el Patrimonio | 198,254.40
+
+Impuestos Sobre la Producción, el Consumo y las Transacciones | 0.00
+
+Impuestos al Comercio Exterior | 0.00
+
+Impuestos Sobre Nóminas y Asimilables | 0.00
+
+Impuestos Ecológicos | 0.00
+
+Accesorios de Impuestos | 0.00
+
+Otros Impuestos | 0.00
+
+Impuestos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago | 0.00
+
+Cuotas y Aportaciones de Seguridad Social | 0.00
+
+Aportaciones para Fondos de Vivienda | 0.00
+
+Cuotas para la Seguridad Social | 0.00
+
+Cuotas de Ahorro para el Retiro | 0.00
+
+Otras Cuotas y Aportaciones para la Seguridad Social | 0.00
+
+Accesorios de Cuotas y Aportaciones de Seguridad Social | 0.00
+
+Contribuciones de Mejoras | 0.00
+
+Contribuciones de Mejoras por Obras Públicas | 0.00
+
+Contribuciones de Mejoras no Comprendidas en la Ley de Ingresos Vigente, Causadas en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago | 0.00
+
+Derechos | 585,355.00
+
+Derechos por el Uso, Goce, Aprovechamiento o Explotación de Bienes de Dominio Público | 0.00
+
+Derechos por Prestación de Servicios | 582,199.00
+
+Otros Derechos | 3,156.00
+
+Accesorios de Derechos | 0.00
+
+Derechos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago | 0.00
+
+Productos | 31,616.88
+
+Productos | 31,616.88
+
+Productos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago | 0.00
+
+Aprovechamientos | 0.00
+
+Aprovechamientos | 0.00
+
+Aprovechamientos Patrimoniales | 0.00
+
+Accesorios de Aprovechamientos | 0.00
+
+Aprovechamientos no Comprendidos en la Ley de Ingresos Vigente, Causados en Ejercicios Fiscales Anteriores Pendientes de Liquidación o Pago | 0.00
+
+Ingresos por Venta de Bienes, Prestación de Servicios y Otros Ingresos | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Instituciones Públicas de Seguridad Social | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Empresas Productivas del Estado | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales y Fideicomisos No Empresariales y No Financieros | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales No Financieras con Participación Estatal Mayoritaria | 0.00
+
+Ingresos por Venta de Bienes y Prestación de Servicios de Entidades Paraestatales Empresariales Financieras Monetarias con | 0.00
 
 Participación Estatal Mayoritaria |
 

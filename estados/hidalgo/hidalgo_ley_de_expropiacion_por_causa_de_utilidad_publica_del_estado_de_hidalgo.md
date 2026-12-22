@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2010-12-13'
 ---
 
 # Ley de Expropiación por Causa de Utilidad Pública del Estado de Hidalgo

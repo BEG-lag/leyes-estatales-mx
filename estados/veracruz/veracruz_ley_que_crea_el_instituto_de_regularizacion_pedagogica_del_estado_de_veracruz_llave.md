@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1975-12-27'
 ---
 
 # Ley que Crea el Instituto de Regularización Pedagógica del Estado de Veracruz - Llave

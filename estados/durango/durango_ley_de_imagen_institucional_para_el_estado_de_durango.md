@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-12-22'
 ---
 
 # Ley de Imagen Institucional para el Estado de Durango
@@ -225,8 +226,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 DIP. CLAUDIA JULIETA DOMINGUEZ ESPINOZA, PRESIDENTE; DIP. MA. ELENA GONZÁLEZ RIVERA, SECRETARIA; DIP. FRANCISCO JAVIER IBARRA JAQUEZ, SECRETARIO.
 
 DECRETO 101, LXVIII LEGISLATURA, PERIODICO OFICIAL No. 45 DE FECHA 6 DE JUNIO DE 2019.
-
-\--------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 301, LXIX LEGISLATURA, PERIODICO OFICIAL No. 102 DE FECHA 22 DE DICIEMBRE DE 2022.
 

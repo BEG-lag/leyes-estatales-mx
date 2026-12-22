@@ -8,8 +8,9 @@ articles: 379
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Asentamientos_Humanos_22julio2023.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2022-12-31'
 ---
 
 # Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado de Colima
@@ -778,7 +779,7 @@ I. Fomentar, impulsar, estimular, ordenar y regular el desarrollo de la movilida
 
 II. Opinar sobre los criterios y lineamientos que permitan dar unidad y congruencia a los programas y acciones en materia de movilidad e infraestructura vial relacionada con el Sistema de Movilidad, incluyendo el servicio público y especial de transporte;
 
-III. Participar y brindar asesoría técnica a las dependencias y entidades estatales y municipales, relacionadas con la planeación del desarrollo urbano y la obra pública para el mejoramiento de la movilidad, así́ como del servicio público y especial de transporte;
+III. Participar y brindar asesoría técnica a las dependencias y entidades estatales y municipales, relacionadas con la planeación del desarrollo urbano y la obra pública para el mejoramiento de la movilidad, así como del servicio público y especial de transporte;
 
 IV. Fungir como consultor técnico de la Administración Pública Estatal sobre los asuntos vinculados a la movilidad y al servicio público y especial de transporte, realizando los diagnósticos, análisis, estudios técnicos y propuestas correspondientes;
 

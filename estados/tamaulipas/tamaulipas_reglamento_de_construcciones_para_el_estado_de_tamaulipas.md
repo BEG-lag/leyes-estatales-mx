@@ -3,13 +3,14 @@ title: Reglamento de Construcciones para el Estado de Tamaulipas
 slug: tamaulipas_reglamento_de_construcciones_para_el_estado_de_tamaulipas
 kind: reglamento
 jurisdiction: Tamaulipas
-last_reform: '2012-07-12'
+last_reform: '2012-09-11'
 articles: 234
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Reglamentos/Reg%20de%20Construcciones%20del%20edo.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2012-07-12'
 ---
 
 # Reglamento de Construcciones para el Estado de Tamaulipas
@@ -1740,7 +1741,9 @@ Al inicio de la visita, el inspector deberá requerir al visitado, para que nomb
 
 2\. Al escrito de inconformidad acompañarán las pruebas documentales pertinentes y vinculadas con los hechos que pretendan desvirtuarse, siempre que no las hubiere presentado ya durante el desarrollo de la visita. Los hechos con los cuales los visitados no se inconformen dentro del plazo señalado o haciéndolo, no los hubiere desvirtuado con las pruebas a que se refiere el párrafo anterior, se tendrán por consentidos.
 
-3\. CAPÍTULO II SANCIONESLa Dirección, en un plazo de quince días hábiles contados a partir del siguiente al del vencimiento del plazo a que se refiere el párrafo primero de este artículo, emitirá la resolución debidamente fundada y motivada que conforme a derecho proceda, la cual notificará al visitado personalmente.
+3\. La Dirección, en un plazo de quince días hábiles contados a partir del siguiente al del vencimiento del plazo a que se refiere el párrafo primero de este artículo, emitirá la resolución debidamente fundada y motivada que conforme a derecho proceda, la cual notificará al visitado personalmente.
+
+#### CAPÍTULO II · SANCIONES
 
 ###### ARTÍCULO 215.
 
@@ -2400,25 +2403,247 @@ ANGULO DEL CAJÓN | AUTOS GRANDES (ancho en metros) | AUTOS CHICOS (ancho en met
 
 FIGURA 1.1-A. AUTOS GRANDES
 
-12.164.58 3.00 4.5830°4.80 4.805.003.604.801.202.407.937.93A 30º5.2313.763.305.2346°3.395.003.393.393.391.691.702.403.395.235.23A 45º
+12.16
+
+4.58 3.00 4.58
+
+30°
+
+4.80 4.80
+
+5.00
+
+3.60
+
+4.80
+
+1.20
+
+2.40
+
+7.93
+
+7.93
+
+A 30º
+
+5.23
+
+13.76
+
+3.30
+
+5.23
+
+46°
+
+3.39
+
+5.00
+
+3.39
+
+3.39
+
+3.39
+
+1.69
+
+1.70
+
+2.40
+
+3.39
+
+5.23
+
+5.23
+
+A 45º
 
 FIGURA 1.1-B. AUTOS GRANDES
 
-5.5316.065.005.5360º2.772.772.770.602.012.772.772.772.773.193.19A 60º
+5.53
 
-5.005.0016.006.005.00 90° 2.40A 90º4.5312.063.004.5345º3.114.203.113.113.111.551.563.114.534.53A 45ºFIGURA 1.2-A. AUTOS CHICOS
+16.06
 
-10.724.01 2.70 4.014.4030°4.404.203.304.401.102.206.946.94A 30º
+5.00
+
+5.53
+
+60º
+
+2.77
+
+2.77
+
+2.77
+
+0.60
+
+2.01
+
+2.77
+
+2.77
+
+2.77
+
+2.77
+
+3.19
+
+3.19
+
+A 60º
+
+FIGURA 1.2-A. AUTOS CHICOS
+
+5.00
+
+5.00
+
+16.00
+
+6.00
+
+5.00
+
+90°
+
+2.40
+
+A 90º
+
+4.53
+
+12.06
+
+3.00
+
+4.53
+
+45º
+
+3.11
+
+4.20
+
+3.11
+
+3.11
+
+3.11
+
+1.55
+
+1.56
+
+3.11
+
+4.53
+
+4.53
+
+A 45º
+
+10.72
+
+4.01 2.70 4.01
+
+4.40
+
+30°
+
+4.40
+
+4.20
+
+3.30
+
+4.40
+
+1.10
+
+2.20
+
+6.94
+
+6.94
+
+A 30º
 
 FIGURA 1.2-A.
 
 AUTOS CHICOS
 
-4.7413.484.004.7460°4.202.542.542.540.631.912.542.202.542.542.542.742.74A 60º
+4.74
 
-13.404.2090°2.20A 90º4.205.004.200%PISO 3.60 MÍNIMOFIGURA 1.3-A. TRANSICIÓN EN RAMPAS
+13.48
 
-0%PISO
+4.00
+
+4.74
+
+60°
+
+4.20
+
+2.54
+
+2.54
+
+2.54
+
+0.63
+
+1.91
+
+2.54
+
+2.20
+
+2.54
+
+2.54
+
+2.54
+
+2.74
+
+2.74
+
+A 60º
+
+FIGURA 1.3-A. TRANSICIÓN EN RAMPAS
+
+13.40
+
+4.20
+
+90°
+
+2.20
+
+A 90º
+
+4.20
+
+5.00
+
+4.20
+
+0%
+
+PISO
+
+3.60
+
+MÍNIMO
+
+PISO
+
+0%
 
 3.60
 
@@ -2750,35 +2975,103 @@ El mobiliario y señalización que sobresale de los paramentos debe contar con e
 
 FIGURAS ILUSTRATIVAS
 
-41.5-4761-66805 103-122122-1371
+1
+
+41.5-47
+
+61-66
+
+80
+
+5
+
+103-122
+
+122-137
 
 planta
 
-nivel de ojodescansa brazo109-129.5 asiento73-7648.5
+nivel de ojo
+
+descansa brazo
+
+109-129.5 asiento
+
+73-76
+
+48.5
 
 frontal
 
-agarraderadescansa brazo asiento 68.5-6548.5pie73-7691.520.5
+agarradera
+
+descansa brazo
+
+asiento
+
+68.5-65
+
+48.5
+
+pie
+
+73-76
+
+91.5
+
+20.5
 
 lateral
 
-planta11791.561
+planta
+
+117
+
+91.5
+
+61
 
 frontal
 
-132 máx183 max122112 mín
+132 máx
+
+183 max
+
+122
+
+112 mín
 
 lateral
 
 320
 
-1407080 120
+80 120
+
+140
+
+70
 
 120
 
 90
 
-32% pend13 2 45planta62requerimientos mínimos para un baño
+requerimientos mínimos para un baño
+
+3
+
+2% pend
+
+1
+
+3 2 4
+
+5
+
+planta
+
+6
+
+2
 
 Especificaciones:
 
@@ -4424,9 +4717,17 @@ P unto
 
 O bservado
 
-D 4D 2D 1 D 3
+D 1 D 3
 
-k kC urva Isóptica
+D 4
+
+D 2
+
+C urva Isóptica
+
+k
+
+k
 
 k k
 
@@ -5562,8 +5863,6 @@ Para cimentaciones desplantadas en suelos friccionantes:
 
 ΣQ F
 
- ( )
-
 γ BN γ 
 
 Los factores de carga, FC, que deberán aplicarse a las
@@ -5575,8 +5874,6 @@ A
 donde
 
 <  pv
-
-
 
 Nq − 1 +
 
@@ -5710,7 +6007,7 @@ será aceptable despreciar la influencia de las distintas rigideces de los estra
 
 Los asentamientos diferidos se calcularán por medio de la relación:
 
-∆ = ∑ ∆H  ∆e 
+H  ∆e 
 
 H   z
 
@@ -5894,11 +6191,7 @@ Nc\* es el coeficiente de capacidad de carga definido en la tabla 3.2.
 
 Fre = 
 
-
-
 donde
-
-
 
 2 B 
 
@@ -5960,7 +6253,13 @@ de la subpresión a la capacidad de carga de un sistema de cimentación con pilo
 
 Cuando exista un estrato blando debajo de la capa de apoyo de un pilote de punta o pila, deberá verificarse que
 
-φ20°25°30°35°40°45°comparación con el ancho o diámetro B del elemento deNmáx12.526551323501000cimentación. Se seguirá el criterio siguiente:Nmín711.5203978130 el espesor H de suelo resistente es suficiente en
+el espesor H de suelo resistente es suficiente en
+
+φ | 20° | 25° | 30° | 35° | 40° | 45° | comparación con el ancho o diámetro B del elemento de
+
+Nmáx | 12.5 | 26 | 55 | 132 | 350 | 1000 | cimentación. Se seguirá el criterio siguiente:
+
+Nmín | 7 | 11.5 | 20 | 39 | 78 | 130 |
 
 Le es la longitud del pilote o pila empotrada en el estrato resistente;
 
@@ -6088,13 +6387,13 @@ Los empujes a los que se encuentran sometidos los
 
 hi > 
 
-
-
 donde
 
  hw
 
-γm 
+m 
+
+γ
 
 (5.1)
 
@@ -6242,9 +6541,7 @@ Otros aspectos a los que deberá prestarse atención son el método y equipo par
 
 separación mínima del acero de refuerzo con relación al
 
-Pc = FR 
-
-
+Pc = FR 
 
 donde
 
@@ -6672,17 +6969,59 @@ Obser-
 
 1.0 + 4.2
 
-AA100 + 420
+100 + 420
 
-
+A
 
-
-
-
+A
 
 ; en kg/m² 
 
-nesa) Habitación (casa–0.70.91.71habitación, departa- mentos, viviendas, dormitorios, cuartos de hotel, internados de escuelas, cuarteles, cárceles, correccionales, hospitales y similares)(70)(90)(170)b) Oficinas, despachos y1.01.82.52laboratorios(100)(180)(250)c) Aulas1.01.82.5(100)(180)(250)d) Comunicación para0.41.53.53 y 4peatones (pasillos, escaleras, rampas, vestíbulos y pasajes de acceso libre al público)(40)(150)(350)e) Estadios y lugares de0.43.54.55reunión sin asientos individuales(40)(350)(450)f) Otros lugares de0.42.53.55reunión (bibliotecas, templos, cines, teatros, gimnasios, salones de baile, restaurantes, salasde juego y similares)(40)(250)(350)g) Comercios, fábricas y bodegas0.8W0.9WW6h) Azoteas con pendiente0.150.71.04 y 7no mayor de 5 %(15)(70)(100)i) Azoteas con pendiente0.050.20.44, 7, 8mayor de 5 %; otras cubiertas, cualquier pendiente.(5)(20)(40)y 9j) Volados en vía pública0.150.73(marquesinas, balcones y similares)(15)(70)(300)k) Garajes y0.41.02.510estacionamientos (exclusivamente para automóviles)(40)(100)(250)Destino de piso o cubierta W Wa Wm
+Destino de piso o cubierta W Wa Wm
+
+\| nes
+
+a) Habitación (casa– | 0.7 | 0.9 | 1.7 | 1
+
+habitación, departa- mentos, viviendas, dormitorios, cuartos de hotel, internados de escuelas, cuarteles, cárceles, correccionales, hospitales y similares) | (70) | (90) | (170) |
+
+b) Oficinas, despachos y | 1.0 | 1.8 | 2.5 | 2
+
+laboratorios | (100) | (180) | (250) |
+
+c) Aulas | 1.0 | 1.8 | 2.5 |
+
+\| (100) | (180) | (250) |
+
+d) Comunicación para | 0.4 | 1.5 | 3.5 | 3 y 4
+
+peatones (pasillos, escaleras, rampas, vestíbulos y pasajes de acceso libre al público) | (40) | (150) | (350) |
+
+e) Estadios y lugares de | 0.4 | 3.5 | 4.5 | 5
+
+reunión sin asientos individuales | (40) | (350) | (450) |
+
+f) Otros lugares de | 0.4 | 2.5 | 3.5 | 5
+
+reunión (bibliotecas, templos, cines, teatros, gimnasios, salones de baile, restaurantes, salas de juego y similares) | (40) | (250) | (350) |
+
+g) Comercios, fábricas y bodegas | 0.8W | 0.9W | W | 6
+
+h) Azoteas con pendiente | 0.15 | 0.7 | 1.0 | 4 y 7
+
+no mayor de 5 % | (15) | (70) | (100) |
+
+i) Azoteas con pendiente | 0.05 | 0.2 | 0.4 | 4, 7, 8
+
+mayor de 5 %; otras cubiertas, cualquier pendiente. | (5) | (20) | (40) | y 9
+
+j) Volados en vía pública | 0.15 | 0.7 | 3 |
+
+(marquesinas, balcones y similares) | (15) | (70) | (300) |
+
+k) Garajes y | 0.4 | 1.0 | 2.5 | 10
+
+estacionamientos (exclusivamente para automóviles) | (40) | (100) | (250) |
 
 vacio-
 
@@ -6696,15 +7035,13 @@ Se considerarán sistemas de piso ligero aquéllos formados por tres o más miem
 
 podrá reducirse, tomando su valor en kN/m² igual a
 
-A1.1 + 8.5
+1.1 + 8.5
 
-A110 + 850
+A
 
-
+110 + 850
 
-
-
-
+A
 
 ; en kg/m² 
 
@@ -6946,7 +7283,9 @@ FAE
 
 2
 
- L  H= 1.33  > 1.33
+\= 1.33  > 1.33
+
+ L  H
 
  H  ; si L
 
@@ -6996,7 +7335,9 @@ a = a0
 
 \+ (c − a0 )
 
-TTa
+Ta
+
+T
 
 ; si T < Ta
 
@@ -7230,7 +7571,9 @@ c ≥ a
 
 análisis o una sola hilera de columnas perpendicular a
 
-i ii Q ’
+i Q ’
+
+i i
 
 donde
 
@@ -7254,7 +7597,11 @@ Podrán adoptarse fuerzas cortantes menores que las calculadas según la secció
 
 a) El periodo fundamental de vibración, T, puede tomarse igual a
 
-ΣWi xi ²g ΣFi xi2π
+2π
+
+ΣWi xi ²
+
+g ΣFi xi
 
 (8.2)
 
@@ -7342,7 +7689,9 @@ En el diseño de estructuras cuyas relaciones fuerza– deformación difieran en
 
 donde d es la diferencia en los valores de a/Q’, expresados como fracción de la gravedad, que causarían la falla o fluencia plástica de la estructura en uno y otro sentido de la dirección de análisis.
 
-9\. ΣSi ²ANÁLISIS DINÁMICO S =
+9\. ANÁLISIS DINÁMICO S =
+
+ΣSi ²
 
 Se aceptarán como métodos de análisis dinámico el
 
@@ -7492,8 +7841,6 @@ Rx radio del círculo equivalente a la superficie de desplante para el modo de t
 
 Te periodo fundamental de la estructura supuesta con base rígida, en la dirección que se analiza
 
-~
-
 Te periodo efectivo del sistema suelo–estructura en la
 
 dirección de análisis
@@ -7510,7 +7857,7 @@ We peso efectivo de la estructura vibrando en su modo fundamental
 
 ζ amortiguamiento histerético del suelo
 
-~ζe fracción de amortiguamiento crítico de la estructura supuesta con base rígida, en la dirección que se analiza
+ζe fracción de amortiguamiento crítico de la estructura supuesta con base rígida, en la dirección que se analiza
 
 ζ e amortiguamiento efectivo del sistema suelo– estructura en la dirección de análisis
 
@@ -7532,21 +7879,21 @@ Vo,1 fuerza cortante basal de la estructura supuesta con
 
 si T < Ta
 
-~
-
 Vo,1
 
 base rígida, en la dirección que se analiza
 
 fuerza cortante basal de la estructura corregida por interacción con el suelo, en la dirección que se
 
-
-
 a = βc ;
 
- b  T 2
+  T 2
 
-Tβ c p  ;
+ b
+
+β c p  ;
+
+T
 
 a
 
@@ -7560,8 +7907,6 @@ analiza
 
 Xi desplazamiento lateral del i-ésimo nivel de la estructura supuesta con base rígida
 
-~
-
 Xi desplazamiento lateral del i-ésimo nivel de la
 
 estructura corregido por interacción con el suelo
@@ -7569,8 +7914,6 @@ estructura corregido por interacción con el suelo
 xi distancia en la dirección de análisis entre el centroide de la zapata o pilote i y el eje centroidal de la planta de cimentación; también, variable auxiliar en el cálculo de Ts
 
   b
-
- 
 
 donde
 
@@ -7584,7 +7927,9 @@ función del periodo dominante del sitio, usando las siguientes expresiones:
 
 siendo di, Gi y γi el espesor, módulo de rigidez al corte y peso volumétrico del i-ésimo estrato de la formación de suelo, respectivamente. Para la aplicación de este criterio
 
-s0.1+ 0.15 (T
+0.1+ 0.15 (T
+
+s
 
 – 0.5);
 
@@ -7610,11 +7955,15 @@ subsuelo,
 
 Hs = ∑di
 
-Ni =1 , se efectúe hasta los depósitos
+i =1 , se efectúe hasta los depósitos
+
+N
 
 0.28 + 0.92 (Ts − 0.5) ;
 
-c = 1.2 ;
+1.2 ;
+
+c = 
 
 1.2 − 0.5 (Ts − 2.5) ;
 
@@ -7628,9 +7977,11 @@ firmes profundos en el sitio de interés, de lo contrario se estará excluyendo 
 
 Para realizar los análisis sísmicos, las ordenadas espectrales de aceleración obtenidas con la ec. A.1 podrán ser reducidas por los factores de ductilidad, Q’, y de
 
-s0.2 + 0.65 (T
+0.2 + 0.65 (T
 
-1.5 ;
+s
+
+1.5 ;
 
 T =
 
@@ -7640,7 +7991,9 @@ si 0.5 < Ts ≤ 2.5 s si 2.5 < Ts ≤ 3.25 s
 
 sobrerresistencia, R, de acuerdo con las siguientes expresiones:
 
-β Tk Ta
+β T
+
+k Ta
 
 a 4.75 − T ;
 
@@ -7651,8 +8004,6 @@ si 3.25 < T
 1 + (Q −1)
 
 ; si T ≤ T
-
-
 
 0.85 ;
 
@@ -7670,15 +8021,15 @@ Ts > 3.9 s
 
 (A.4)
 
-
+β ;
 
-
+k
 
-β ;kβp ;k
+βp ;
+
+k
 
 Q ’ =  1 + (Q −1)
-
-
 
 si Ta
 
@@ -7686,7 +8037,7 @@ a
 
 < T ≤ Tb
 
-T =
+T =
 
 b 1.2 Ts ;
 
@@ -7696,19 +8047,17 @@ si 1.125 < Ts ≤ 3.5 s
 
 si T > Tb
 
-4.2 ;
+4.2 ;
 
 si Ts > 3.5 s
 
 (A.5)
 
-
-
 donde
 
 (A.9)
 
-k = 2 − Ts ;
+k = 2 − Ts ;
 
 si 0.5 < Ts ≤ 1.65 s
 
@@ -7726,9 +8075,7 @@ La reducción por sobrerresistencia está dada por el factor
 
 importancia de la estructura lo justifique, se determinará a partir de ensayes y análisis de dinámica de suelos que tengan en cuenta la estratigrafía y las propiedades del subsuelo en el sitio de interés. Para esto último puede recurrirse a la fórmula
 
-
-
-R =  4 +
+R =  4 +
 
 2 ;
 
@@ -7758,7 +8105,9 @@ Ts =
 
 o mín o
 
-g i =1 Gi   i =1
+ i =1 Gi   i =1
+
+g
 
  (A.7)
 
@@ -7774,7 +8123,9 @@ xi =
 
 ∑d j Gj j =1
 
-N∑d j Gj j =1
+∑d j Gj j =1
+
+N
 
 (A.8)
 
@@ -7886,8 +8237,6 @@ a’ ordenada espectral de diseño para el periodo fundamental de la estructura 
 
 a~’ ordenada espectral de diseño para el periodo efectivo
 
-~
-
 del sistema suelo–estructura, Te , reemplazando a Q
 
 (Q −1) T 2 ~2 + 1
@@ -7906,25 +8255,29 @@ Te
 
 y usando
 
-~
-
  ~e  ;
 
 si T ≤ T
 
-β =  ζLos efectos de interacción suelo– estructura se tomarán en cuenta aplicando las modificaciones que contiene la
+Los efectos de interacción suelo– estructura se tomarán en cuenta aplicando las modificaciones que contiene la
+
+β = 
+
+ ζ
 
   e b
 
 e 
 
-1 +  e  ~Te b  λ 
+  λ 
+
+1 +  e 
+
+Te b
 
 presente sección. Estos efectos pueden despreciarse cuando se cumpla la condición
 
   ζ
-
-  ~ 
 
 −1 Tb ;
 
@@ -7960,9 +8313,9 @@ respectivamente. Además, e es el amortiguamiento efectivo del sistema suelo– 
 
 con base indeformable.
 
-~ ~
+de Te y e
 
-ζde Te y e
+ζ
 
 se calculan como se indica en la sección
 
@@ -7973,8 +8326,6 @@ Cuando se utilice el método estático, He se tomará como
 A.6.3.
 
 Cualquier respuesta estructural (fuerza cortante, desplaza- miento lateral, momento de volteo, u otras) calculada para la condición de base rígida se multiplicará por el factor
-
-~
 
 ΣWi φi hi
 
@@ -7998,7 +8349,7 @@ La fuerza cortante basal de la estructura en la dirección de
 
 en ninguna situación se tomará menor que 0.75, ni mayor que 1.25.
 
-~Los desplazamientos laterales de la estructura en la dirección de análisis, corregidos por interacción con el suelo, se determinarán con la expresión
+Los desplazamientos laterales de la estructura en la dirección de análisis, corregidos por interacción con el suelo, se determinarán con la expresión
 
 análisis, corregida por interacción con el suelo, se calculará con la expresión
 
@@ -8006,7 +8357,7 @@ análisis, corregida por interacción con el suelo, se calculará con la expresi
 
 Mo 
 
-~X i =  X i + (hi + D) 
+X i =  X i + (hi + D) 
 
 Vo = a ’Wo
 
@@ -8044,7 +8395,17 @@ Tr =
 
 (A.22)
 
-2 πgW (H + D)2e eKrcálculo de los efectos de segundo orden y la revisión del estado límite por choques con estructuras adyacentes.
+cálculo de los efectos de segundo orden y la revisión del estado límite por choques con estructuras adyacentes.
+
+2 π
+
+g
+
+W (H + D)2
+
+e e
+
+Kr
 
 A.6.2 Análisis dinámico modal
 
@@ -8080,7 +8441,13 @@ El amortiguamiento efectivo del sistema acoplado suelo–
 
 estructura se determinará según la expresión
 
-322We = i i
+We = i i
+
+3
+
+2
+
+2
 
 ΣWi φi ²
 
@@ -8114,15 +8481,11 @@ Los efectos de interacción se tendrán en cuenta sólo en el
 
 modo fundamental de vibración; la contribución de los modos superiores se determinará como se establece para estructuras sin interacción. Cualquier respuesta estructural (fuerza cortante, desplazamiento lateral, momento de volteo, u otras) calculada para la condición de base rígida
 
-~
-
 donde
 
 ζ x =
 
 π Cx
-
-~
 
 Te Kx
 
@@ -8142,8 +8505,6 @@ respuesta modificada por interacción, siendo V1 = a’We la fuerza cortante bas
 
 π Cr
 
-~
-
 Te Kr
 
 (A.25)
@@ -8152,9 +8513,11 @@ Te Kr
 
 A.6.3 Periodo y amortiguamiento efectivos
 
-~El periodo efectivo del sistema acoplado suelo–estructura se determinará de acuerdo con la expresión
+El periodo efectivo del sistema acoplado suelo–estructura se determinará de acuerdo con la expresión
 
-Te ² + Tx ² + Tr ²Te = (A.20)
+Te = (A.20)
+
+Te ² + Tx ² + Tr ²
 
 donde
 
@@ -8164,7 +8527,11 @@ modos de traslación y rotación, respectivamente. Los parámetros Cx y Cr repre
 
 A.6.4 Rigideces y amortiguamientos de la cimentación Los resortes y amortiguadores que se usan en sustitución del suelo dependen de las propiedades del subsuelo, pero también de las características de la cimentación y de la frecuencia de excitación. Como una aproximación será
 
-2 π Weg KxTx =
+Tx =
+
+2 π We
+
+g Kx
 
 (A.21)
 
@@ -8174,13 +8541,23 @@ emplearse métodos alternos basados en principios
 
 establecidos y resultados conocidos de la dinámica de cimentaciones.
 
-A2πPara estructuras que se apoyan sobre zapatas corridas con dimensión mayor en la dirección que se analiza o sobre losa o cajón que abarque toda el área de cimentación, y que posean suficiente rigidez y resistencia para suponer que su base se desplaza como cuerpo rígido, las rigideces y amortiguamientos de la cimentación se obtendrán considerando círculos equivalentes a la superficie de desplante, cuyos radios para los modos de traslación y rotación están dados respectivamente por las siguientes expresiones:
+Para estructuras que se apoyan sobre zapatas corridas con dimensión mayor en la dirección que se analiza o sobre losa o cajón que abarque toda el área de cimentación, y que posean suficiente rigidez y resistencia para suponer que su base se desplaza como cuerpo rígido, las rigideces y amortiguamientos de la cimentación se obtendrán considerando círculos equivalentes a la superficie de desplante, cuyos radios para los modos de traslación y rotación están dados respectivamente por las siguientes expresiones:
+
+A
+
+2
+
+π
 
 Rx =
 
 (A.26)
 
-4 4IπRr =
+Rr =
+
+4 4I
+
+π
 
 (A.27)
 
@@ -8602,7 +8979,9 @@ Ciudad Victoria | 197 | 170 | 135
 
 26 26
 
-LATITUD25 25
+25 25
+
+LATITUD
 
 24 24
 
@@ -8624,7 +9003,17 @@ LATITUD25 25
 
 LONGITUD
 
-PERIODO MEDIO DE RETORNO 200 AÑOSISOTACAS km/hALTURA SOBRE EL TERRENO 10 m CATEGORÍA DEL TERRENO 2LAPSO DE PROMEDIACIÓN 3 seg.Figura 3.1.AVelocidades Regionales Estado de Tamaulipas CFE-II 1993
+PERIODO MEDIO DE RETORNO 200 AÑOS
+
+ISOTACAS km/h
+
+ALTURA SOBRE EL TERRENO 10 m CATEGORÍA DEL TERRENO 2
+
+LAPSO DE PROMEDIACIÓN 3 seg.
+
+Figura 3.1.A
+
+Velocidades Regionales Estado de Tamaulipas CFE-II 1993
 
 PARA USARSE EN ESTRUCTURAS DEL GRUPO “A” (IMPORTANCIA)
 
@@ -8644,7 +9033,9 @@ PARA USARSE EN ESTRUCTURAS DEL GRUPO “A” (IMPORTANCIA)
 
 26 26
 
-LATITUD25 25
+25 25
+
+LATITUD
 
 24 24
 
@@ -8666,7 +9057,17 @@ LATITUD25 25
 
 LONGITUD
 
-PERIODO MEDIO DE RETORNO 50 AÑOSISOTACAS km/hALTURA SOBRE EL TERRENO 10 m CATEGORÍA DEL TERRENO 2LAPSO DE PROMEDIACIÓN 3 seg.Figura 3.1.BVelocidades Regionales Estado de Tamaulipas CFE-II 1993
+PERIODO MEDIO DE RETORNO 50 AÑOS
+
+ISOTACAS km/h
+
+ALTURA SOBRE EL TERRENO 10 m CATEGORÍA DEL TERRENO 2
+
+LAPSO DE PROMEDIACIÓN 3 seg.
+
+Figura 3.1.B
+
+Velocidades Regionales Estado de Tamaulipas CFE-II 1993
 
 PARA USARSE EN ESTRUCTURAS DEL GRUPO “B” (IMPORTANCIA)
 
@@ -8686,7 +9087,9 @@ PARA USARSE EN ESTRUCTURAS DEL GRUPO “B” (IMPORTANCIA)
 
 26 26
 
-LATITUD25 25
+25 25
+
+LATITUD
 
 24 24
 
@@ -8708,7 +9111,17 @@ LATITUD25 25
 
 LONGITUD
 
-PERIODO MEDIO DE RETORNO 10 AÑOSISOTACAS km/hALTURA SOBRE EL TERRENO 10 m CATEGORÍA DEL TERRENO 2LAPSO DE PROMEDIACIÓN 3 seg.Figura 3.1.CVelocidades Regionales Estado de Tamaulipas CFE-II 1993
+PERIODO MEDIO DE RETORNO 10 AÑOS
+
+ISOTACAS km/h
+
+ALTURA SOBRE EL TERRENO 10 m CATEGORÍA DEL TERRENO 2
+
+LAPSO DE PROMEDIACIÓN 3 seg.
+
+Figura 3.1.C
+
+Velocidades Regionales Estado de Tamaulipas CFE-II 1993
 
 PARA USARSE EN ESTRUCTURAS TEMPORALES
 
@@ -8790,7 +9203,17 @@ T5
 
 V
 
-T3VT1T4T2V
+T3
+
+V
+
+T1
+
+T4
+
+T2
+
+V
 
 plano montículo valle cerrado
 
@@ -8904,7 +9327,15 @@ Tabla 3.6 Coeficientes de presión Cp para cubiertas en arco 1
 
 Zonas de arco
 
-Relación r = a/dABCr < 0.2– 0.9——0.2< r <0.33r – 1– 0.7 – r– 0.5r > 0.31.42r——1 Para cubiertas de arco apoyadas directamente sobre el suelo, el coeficiente de presión sobre la zona A deberá
+1 Para cubiertas de arco apoyadas directamente sobre el suelo, el coeficiente de presión sobre la zona A deberá
+
+Relación r = a/d | A | B | C
+
+r < 0.2 | – 0.9 | — | —
+
+0.2< r <0.3 | 3r – 1 | – 0.7 – r | – 0.5
+
+r > 0.3 | 1.42r | — | —
 
 Dirección del viento
 
@@ -8932,7 +9363,23 @@ tomarse igual a 1.4r, para todo valor de r.
 
 Nota: Si he /H > 0.7 el anuncio deberá tratarse como muro aislado
 
-ACβ/2 aVientoβdBarloventoSotaventoB
+B
+
+A
+
+C
+
+β/2 a
+
+Viento
+
+β
+
+d
+
+Barlovento
+
+Sotavento
 
 Figura 3.3 Cubiertas en arco
 
@@ -8994,7 +9441,11 @@ Anuncios Muros
 
 Los coeficientes de presión varían en función de la forma de la sección transversal y de la relación de esbeltez de la estructura. Sus valores se especifican en la tabla 3.10.
 
-0 a 2he2he a 4he> 4he0 a 2H 2H a 4H> 4H± 1.2± 0.6± 0.3± 1.0 ± 0.5± 0.25En este tipo de estructuras además de los efectos estáticos, deberán tomarse en cuenta los efectos dinámicos calculados a partir de las disposiciones del Capítulo 5 de estas normas.
+En este tipo de estructuras además de los efectos estáticos, deberán tomarse en cuenta los efectos dinámicos calculados a partir de las disposiciones del Capítulo 5 de estas normas.
+
+0 a 2he | 2he a 4he | > 4he | 0 a 2H 2H a 4H | > 4H
+
+± 1.2 | ± 0.6 | ± 0.3 | ± 1.0 ± 0.5 | ± 0.25
 
 Dirección del viento
 
@@ -9212,7 +9663,15 @@ Cuando se empleen antenas o torres con arriostramientos, el coeficiente de arras
 
 CDE = 1.2 sen²θ1 (3.8)
 
-solidez, φbVD < 3 m²/s Viento en cualbVD ≥ 6 m²/squier dirección ≤ 0.051.81.10.11.71.10.21.61.1Relación de
+Relación de
+
+solidez, φ | bVD < 3 m²/s Viento en cual | bVD ≥ 6 m²/s quier dirección
+
+≤ 0.05 | 1.8 | 1.1
+
+0.1 | 1.7 | 1.1
+
+0.2 | 1.6 | 1.1
 
 Flujo subcrítico
 
@@ -9254,7 +9713,9 @@ Aberturas uniformes distribuidas en las cuatro caras
 
 0.75
 
-Zona de afectación para bordes–0.6
+–0.6
+
+Zona de afectación para bordes
 
 –0.5
 
@@ -9286,7 +9747,17 @@ donde A es el área tributaria del elemento a diseñar, en metros cuadrados.
 
 Tabla 4.1 Coeficientes de presión para elementos de recubrimiento en edificios cuya altura es
 
-ZonaEfectoCoeficiente de presión, Cp1succiónempuje–1.1 < –1.2 + A/100 < – 0.750.8 < 1.1 – A/13023succiónempuje succión–2 < –2.2 + A/150 < –1.30.8 < 1.2 – A/130–2 + A/13 < – 0.854succión–2.5 + A/20 < –1.755succión– 4 + A/8 < –2mayor o igual a 20 m
+mayor o igual a 20 m
+
+Zona | Efecto | Coeficiente de presión, Cp
+
+1 | succión empuje | –1.1 < –1.2 + A/100 < – 0.75 0.8 < 1.1 – A/130
+
+2 3 | succión empuje succión | –2 < –2.2 + A/150 < –1.3 0.8 < 1.2 – A/130 –2 + A/13 < – 0.85
+
+4 | succión | –2.5 + A/20 < –1.75
+
+5 | succión | – 4 + A/8 < –2
 
 Tabla 4.2 Coeficientes de presión para elementos de recubrimiento en edificios cuya altura es menor a 20 m
 
@@ -9306,13 +9777,61 @@ empuje 1.3 – A/50 > 1.1
 
 empuje 1.3 – A/50 > 1.1
 
-32θ11 54θ11
+3
 
-b/102b/10 b 1b/55 b/5b/1044b/10
+2
+
+θ
+
+1
+
+1
+
+5
+
+4
+
+θ
+
+1
+
+1
+
+b/10
+
+b/10
+
+2
+
+b/10
+
+b
+
+1
+
+b/5
+
+5
+
+b/5
+
+b/10
+
+4
+
+4
 
 Para 0 ≤ θ ≤ 30°
 
-3b/10b2b/10
+b/10
+
+3
+
+b/10
+
+b
+
+2
 
 Para θ > 30°
 
@@ -9324,21 +9843,29 @@ Cubierta PLANTA
 
 PLANTA
 
-5b/10 b/10b44Figura 4.2 Elementos de recubrimiento en edificios con H < 20 m
+Figura 4.2 Elementos de recubrimiento en edificios con H < 20 m
+
+5
+
+b/10 b/10
+
+b
+
+4
+
+4
 
 Figura 4.1 Elementos de recubrimiento en edificios con H ≥ 20 m
 
-12 
+2 
+
+1
 
 4 914 / H 
-
-  
 
 1   1   x 
 
 B = 3 ∫0
-
-  
 
 x H
 
@@ -9350,21 +9877,13 @@ PLANTA
 
  1+
 
-
-
-;
-
   1+
 
 457  
 
-  
-
 122 
 
-   
-
-π  1   1 
+π  1   1 
 
 b/10
 
@@ -9372,15 +9891,13 @@ b/10
 
 S = 3 
 
- 
-
 8 n H  
-
- ;
 
 10 n b 
 
-b 1+ o   1+ o 
+ 1+ o   1+ o 
+
+b
 
 ELEVACIÓN
 
@@ -9408,19 +9925,39 @@ Exposición R a n
 
 R1 0.04 10 0.18
 
-R20.08100.2811.21.15R30.16200.5021.41.3R40.34330.725. EMPUJES DINÁMICOS PARALELOS ALVIENTO xo = (1220 no / VH);A ≤ 10 A > 10
+A ≤ 10 A > 10
+
+\| R2 | 0.08 | 10 | 0.28
+
+1 | 1.2 | 1.15 | R3 | 0.16 | 20 | 0.50
+
+2 | 1.4 | 1.3 | R4 | 0.34 | 33 | 0.72
+
+5\. EMPUJES DINÁMICOS PARALELOS AL VIENTO xo = (1220 no / VH);
 
 En estructuras pertenecientes al Tipo 2, los efectos estáticos y dinámicos debidos a la turbulencia se tomarán en cuenta multiplicando la presión de diseño calculada con las ecuaciones 3.3.a o 3.3.b por un factor de amplificación dinámica determinado con la expresión:
 
 VH = VR ;
 
-R CeG factor de amplificación dinámica;
+G factor de amplificación dinámica;
+
+R Ce
 
 g factor de respuesta máxima;
 
 R factor de rugosidad;
 
-R Ce  B + SF β G = 0.43 + g ≥ 1
+G = 0.43 + g ≥ 1
+
+R 
+
+Ce 
+
+ B + 
+
+SF 
+
+β 
 
 donde
 
@@ -9434,17 +9971,17 @@ S factor reductivo por tamaño;
 
 no frecuencia del modo fundamental de la estructura, Hz;
 
-g = 
-
-
+g = 
 
 ν = no
 
 2 Ln ( 3 600 ν ) +  ≥ 1.48 ;
 
-2 Ln ( 3 600 ν )  2.3
+2 Ln ( 3 600 ν )  2.3
 
-SFSF + βB;
+SF
+
+SF + βB
 
 H altura de la estructura, m;
 
@@ -9462,7 +9999,9 @@ En edificios altos, se verificará que la aceleración debida a empujes dinámic
 
 En las figuras 5.1 a 5.4 se presentan gráficas para determinar los valores de B, S, F y g.
 
-b/H=5.01.9
+1.9
+
+b/H=5.0
 
 1.8
 
@@ -9472,7 +10011,17 @@ b/H=5.01.9
 
 1.0
 
-\-4-3-2-1Relación de energía de ráfaga, F0.7
+0.7
+
+\-4
+
+\-3
+
+\-2
+
+\-1
+
+Relación de energía de ráfaga, F
 
 0.4
 
@@ -9492,7 +10041,9 @@ b/H=5.01.9
 
 1.5
 
-Factor de excitación de fondo, B1.4
+1.4
+
+Factor de excitación de fondo, B
 
 1.3
 
@@ -9532,13 +10083,17 @@ Inverso de la longitud de onda, n0 / VH', ondas/m
 
 Figura 5.2 Parámetro F para calcular el factor de respuesta dinámica
 
-b/H=5.01.0
+1.0
+
+b/H=5.0
 
 0.5
 
 0.3
 
-Factor de reducción por tamaño, S0.2
+0.2
+
+Factor de reducción por tamaño, S
 
 0.1
 
@@ -9582,7 +10137,9 @@ Figura 5.3 Parámetro S para calcular el factor de respuesta dinámica
 
 2.0
 
-Factor de respuesta máxima, g1.9
+1.9
+
+Factor de respuesta máxima, g
 
 1.8
 
@@ -9640,9 +10197,9 @@ b) Cuando el período fundamental de la estructura o miembro estructural en estu
 
 L 2 β cr
 
-CT 
+CT
 
- FL = 2 β 0.0048 Vcr ² d 
+ FL = 2 β 0.0048 Vcr ² d 
 
 (6.1)
 
@@ -9662,7 +10219,9 @@ Vcr velocidad crítica del viento, m/s; y
 
 4 (6.3)
 
-pz RCzpara z = H
+para z = H
+
+pz RCz
 
 7\. DESPLAZAMIENTOS PERMISIBLES
 
@@ -10306,7 +10865,9 @@ donde
 
 V
 
-W≤ 0.08
+≤ 0.08
+
+W
 
 u
 
@@ -10466,7 +11027,9 @@ k B = 0.8 + Ψ ;
 
 B
 
-1.35 (1.35 − k A − k B ) + ½ ( k A ² + k B ² )k = 1.35 −
+k = 1.35 −
+
+1.35 (1.35 − k A − k B ) + ½ ( k A ² + k B ² )
 
 Figura 1.1 Nomograma para determinar longitudes efectivas, H’, en miembros a flexocompresión con extremos restringidos lateralmente
 
@@ -10584,7 +11147,15 @@ f) Si un miembro sujeto a flexocompresión con extremos no restringidos tiene un
 
 H 35
 
-Pufc ’ Ag≥ (1.11)
+≥ (1.11)
+
+P
+
+u
+
+fc ’ A
+
+g
 
 r
 
@@ -10634,7 +11205,11 @@ El valor fc\* se determinó de manera que la probabilidad de que la resistencia 
 
 b) concreto clase 2
 
-fc\*fc\*alcance es de dos por ciento. Puesto que fc\* es una medida de la resistencia del concreto en la estructura, para que sea válida la ec. 1.12 deben cumplirse los requisitos de
+alcance es de dos por ciento. Puesto que fc\* es una medida de la resistencia del concreto en la estructura, para que sea válida la ec. 1.12 deben cumplirse los requisitos de
+
+fc\*
+
+fc\*
 
 0.31
 
@@ -10652,11 +11227,19 @@ y el módulo de rotura, ff \*, se puede tomar igual a
 
 a) concreto clase 1
 
-fc\*fc\*0.53 , en MPa (1.7 , en kg/cm²)
+0.53 , en MPa (1.7 , en kg/cm²)
+
+fc\*
+
+fc\*
 
 c
 
-fc\*fc\*resistencia media es función del grado de control que se
+resistencia media es función del grado de control que se
+
+fc\*
+
+fc\*
 
 b)
 
@@ -10688,9 +11271,15 @@ estas unidades.
 
 1.5.1.4 Módulo de elasticidad
 
-f c ’Para concretos clase 1, el módulo de elasticidad, Ec, se supondrá igual a
+Para concretos clase 1, el módulo de elasticidad, Ec, se supondrá igual a
 
-f c ’f c ’a) concreto clase 1
+f c ’
+
+a) concreto clase 1
+
+f c ’
+
+f c ’
 
 4 400
 
@@ -10698,7 +11287,11 @@ f c ’f c ’a) concreto clase 1
 
 , en kg/cm²)
 
-f c ’f c ’0.47
+0.47
+
+f c ’
+
+f c ’
 
 , en MPa (1.5
 
@@ -10706,7 +11299,9 @@ f c ’f c ’0.47
 
 para concretos con agregado grueso calizo, y
 
-f c ’3 500
+3 500
+
+f c ’
 
 , en MPa (11 000
 
@@ -10716,13 +11311,19 @@ b) concreto clase 2
 
 para concretos con agregado grueso basáltico.
 
-f c ’f c ’0.38
+0.38
+
+f c ’
+
+f c ’
 
 , en MPa (1.2
 
 fc ’ , en kg/cm²)
 
-fc ’Para concretos clase 2 se supondrán igual a
+Para concretos clase 2 se supondrán igual a
+
+fc ’
 
 La resistencia media a tensión por flexión o módulo de
 
@@ -10740,15 +11341,23 @@ Pueden usarse otros valores de Ec que estén suficientemente respaldados por res
 
 a) concreto clase 1
 
-f c ’fc ’0.63 , en MPa (2
+0.63 , en MPa (2
+
+f c ’
+
+fc ’
 
 b) concreto clase 2
 
-f c ’0.44 , en MPa (1.4
+0.44 , en MPa (1.4
+
+f c ’
 
 , en kg/cm²)
 
-f c ’, en kg/cm²)
+, en kg/cm²)
+
+f c ’
 
 En problemas de revisión estructural de construcciones existentes, puede aplicarse el módulo de elasticidad determinado en corazones de concreto extraídos de la estructura, que formen una muestra representativa de ella. En todos los casos a que se refiere este párrafo, Ec se determinará según la norma NMX-C-128. Los corazones se extraerán de acuerdo con la norma NMX-C-169.
 
@@ -10758,11 +11367,15 @@ Para diseñar se usará un valor nominal, ft\* , igual a
 
 0.75 ft . También puede tomarse:
 
-fc\*a) concreto clase 1
+a) concreto clase 1
+
+fc\*
 
 Para concretos clase 1, la contracción por secado final, εcf, se supondrá igual a 0.001 y para concreto clase 2 se tomará igual a 0.002.
 
-fc\*0.41
+0.41
+
+fc\*
 
 , en MPa (1.3
 
@@ -10876,7 +11489,9 @@ donde
 
 El área mínima de refuerzo de secciones rectangulares de concreto reforzado de peso normal, puede calcularse con la siguiente expresión aproximada
 
-0.22 fc ’(2.2)
+(2.2)
+
+0.22 fc ’
 
 β1 = 0.85 ; si fc\* ≤ 28 MPa (280 kg/cm²)
 
@@ -10884,13 +11499,13 @@ A =
 
 s,mín
 
-A
+A
 
 f b d
 
 y
 
-0.7 fc ’
+0.7 fc ’
 
 β = 1.05 −
 
@@ -10900,29 +11515,19 @@ f c\*
 
  s,mín =
 
-
-
 f b d 
 
 y
 
 1 140  
 
-
-
- β1 = 1.05 −
-
-
+ β1 = 1.05 −
 
 fc\*
 
 1400
 
-
-
-≥ 0.65; si fc\* > 280 kg/cm² 
-
-
+≥ 0.65; si fc\* > 280 kg/cm² 
 
 donde b y d son el ancho y el peralte efectivo, no
 
@@ -10976,11 +11581,13 @@ p = (2.7)
 
 b d
 
-c 1 f ” 6 000 β 
+ f ” 6 000 β 
+
+c 1
 
  b d 
 
- f y f y + 6 000 
+ f y f y + 6 000 
 
 donde fc” tiene el valor especificado en el inciso 2.1.e, b y d son el ancho y el peralte efectivo de la sección, reducidos de acuerdo con la sección 1.6.
 
@@ -10996,7 +11603,9 @@ As área del refuerzo de tensión.
 
 b) Secciones rectangulares con acero de compresión
 
-2M = F ( A − A ’) f  d − a  + A ’ f (d − d ’)
+M = F ( A − A ’) f  d − a  + A ’ f (d − d ’)
+
+2
 
 condiciones de equilibrio y las hipótesis de la sección 2.1.
 
@@ -11010,19 +11619,9 @@ donde
 
 R  s
 
-
-
 s y 
 
-
-
  s y
-
-
-
-
-
-
 
 (2.8)
 
@@ -11074,7 +11673,7 @@ a) Secciones rectangulares sin acero de compresión
 
  p − p ’ ≥ 6 000 β1
 
- 6 000 − f y
+ 6 000 − f y
 
 donde
 
@@ -11082,7 +11681,7 @@ As ’
 
 d ’ f c ” 
 
-d f y 
+d f y 
 
 p ’ = (2.11)
 
@@ -11130,11 +11729,7 @@ As − Asp
 
 f y  d − 2   
 
-  
-
 donde
-
- 
 
 (2.13)
 
@@ -11149,8 +11744,6 @@ Las vigas diafragma continuas se pueden diseñar por
 Asp =
 
 fc ” (b − b’) t
-
-;
 
 f y
 
@@ -11176,8 +11769,6 @@ z =  0.3 + 0.2 h  h ; si 1.0 < h
 
 ≤ 2.5
 
- 
-
 b’ ancho del alma. L
 
 La ecuación 2.13 es válida si el acero fluye cuando se alcanza la resistencia. Esto se cumple si
@@ -11194,11 +11785,7 @@ sección 6.1.4.1.
 
 As ≤
 
-
-
- As
-
-
+ As
 
 f y f
 
@@ -11211,14 +11798,6 @@ y + 600 b ’ d + Asp
 f y + 6 000 sp
 
 (2.14)
-
-
-
-
-
-
-
-
 
 Las vigas diafragma que unan muros de cortante de edificios (vigas de acoplamiento) se diseñarán según lo prescrito en la sección 6.1.4.5.
 
@@ -11250,13 +11829,17 @@ FR fc\*
 
 Cuando la superficie que recibe la carga tiene un área mayor que el área de contacto, el esfuerzo de diseño puede incrementarse en la relación
 
-A2 /A1≤ 2
+≤ 2
+
+A2 /A1
 
 donde A1 es el área de contacto y A2 es el área de la figura de mayor tamaño, semejante al área de contacto y concéntrica con ella, que puede inscribirse en la superficie que recibe la carga.
 
 Esta disposición no se aplica a los anclajes de tendones
 
-RxPR = 1/P
+PR = 1/P
+
+Rx
 
 \+ 1/PRy
 
@@ -11300,8 +11883,6 @@ donde
 
 M uy
 
-\+
-
 M Ry
 
 ≤ 1.0
@@ -11316,29 +11897,35 @@ MRx y MRy momentos resistentes de diseño alrededor de los mismos ejes.
 
 Si p < 0.015
 
-fc\*VcR = 0.3FR bd(0.2+20p)
+VcR = 0.3FR bd(0.2+20p)
 
- 
+fc\*
 
 (2.19)
 
-VcR = FR b d (0.2 + 20 p)
-
-
+VcR = FR b d (0.2 + 20 p)
 
 fc\* 
 
-
-
 Si p ≥ 0.015
 
-fc\*VcR = 0.16FR bd
+VcR = 0.16FR bd
+
+fc\*
 
  0.5 F b d 
 
-fc\*R (2.20)  
+(2.20)  
 
-fc\* cR R V = 0.5 F b d 
+fc\*
+
+R
+
+V = 0.5 F b d 
+
+fc\*
+
+ cR R 
 
 Si L/h es menor que 4 y las cargas y reacciones comprimen directamente las caras superior e inferior de la viga, VcR será el valor obtenido con la ec. 2.20 multiplicado por
 
@@ -11358,11 +11945,15 @@ excede de 2.0, la resistencia a fuerza cortante se valuará
 
 pero sin que se tome VcR mayor que
 
-f c\*0.47FR bd
+0.47FR bd
 
-fc\*R1.5 F b d 
+f c\*
 
- 
+1.5 F b d 
+
+fc\*
+
+R
 
 En el factor anterior M y V son el momento flexionante y
 
@@ -11376,7 +11967,9 @@ Para secciones T, I o L, en todas las expresiones anteriores se usará el ancho,
 
 En elementos anchos como losas, zapatas y muros, en los que el ancho, b, no sea menor que cuatro veces el peralte efectivo, d, el espesor no sea mayor de 600 mm y la relación M/Vd no exceda de 2.0, la fuerza resistente, VcR puede tomarse igual a
 
-f c\*0.16FR bd
+0.16FR bd
+
+f c\*
 
 con el criterio que se aplica a vigas (sección 2.5.1.1). El refuerzo para flexión debe estar anclado como se indica en el párrafo anterior.
 
@@ -11388,7 +11981,7 @@ En miembros a flexocompresión en los que el valor absoluto de la fuerza axial d
 
 FR (0.7fc\* Ag + 200 As)
 
- F (0.7fc \* .Ag + 2000As 
+ F (0.7fc \* .Ag + 2000As 
 
  R 
 
@@ -11397,8 +11990,6 @@ la fuerza cortante que toma el concreto, VcR, se obtendrá multiplicando los val
 1 + 0.07 Pu / Ag
 
  1 + 0.007 Pu / Ag 
-
- 
 
 usando As en mm², fc\* en MPa y Pu en N (o en cm², kg/cm² y kg, respectivamente en la ecuación en
 
@@ -11410,7 +12001,7 @@ Si Pu es mayor que
 
 FR (0.7fc\* Ag + 200 As)
 
- F (0.7fc \* .Ag + 2000As 
+ F (0.7fc \* .Ag + 2000As 
 
  R 
 
@@ -11433,8 +12024,6 @@ En secciones con presfuerzo parcial, y en secciones con presfuerzo total donde l
 2.19 ó 2.20, según el caso. El peralte efectivo, d, se calculará con la expresión
 
  1- 0.03 Pu/Ag 
-
- 
 
 Asp f sp d p
 
@@ -11470,37 +12059,25 @@ sección 2.5.1.1 para vigas sin presfuerzo.
 
 VcR = FR b d  0.05
 
-
-
-
-
 fc\* + 5 
 
-M
+M
 
 (2.21)
 
 2.5.2 Refuerzo por tensión diagonal en vigas y columnas sin presfuerzo
 
- 
-
 V d p  
 
- VcR
-
-
+ VcR
 
 \= FR b d
 
  0.15
 
-
-
-
-
 f c\* + 50  
 
-M  
+M
 
 2.5.2.1
 
@@ -11510,11 +12087,13 @@ Este refuerzo debe estar formado por estribos cerrados perpendiculares u oblicuo
 
 Sin embargo, no es necesario tomar VcR menor que
 
-f c\*fc\*0.16FR bd
+0.16FR bd
+
+f c\*
+
+fc\*
 
 dobladas o una combinación de estos elementos. También puede usarse malla de alambre soldado, uniéndola según la sección 5.6.2. Los estribos deben rematarse como se indica
-
-
 
 0.5 FR b d 
 
@@ -11524,9 +12103,13 @@ Para estribos de columnas, vigas principales y arcos, no se
 
 ni deberá tomarse mayor que
 
-f c\*0.4FR bd
+0.4FR bd
 
-fc\*1.3 FR b d 
+f c\*
+
+1.3 FR b d 
+
+fc\*
 
 En la expresión 2.21, M y V son el momento flexionante y la fuerza cortante que actúan en la sección transversal, y dp es la distancia de la fibra extrema en compresión al centroide de los tendones de presfuerzo. El peralte efectivo, d, es la distancia de la fibra extrema en compresión al centroide de los tendones de presfuerzo
 
@@ -11538,13 +12121,21 @@ No se tendrán en cuenta estribos que formen un ángulo con el eje de la pieza m
 
 En vigas debe suministrarse un refuerzo mínimo por tensión diagonal cuando la fuerza cortante de diseño, Vu, sea menor que VcR. El área de refuerzo mínimo para vigas será la calculada con la siguiente expresión:
 
-f c \* fb syAv,mín = 0.10
+Av,mín = 0.10
+
+f c \* f
+
+b s
+
+y
 
 (2.22)
 
 1.5 F b d 
 
-fc\*R 
+fc\*
+
+R
 
 la separación de estribos perpendiculares al eje del elemento no deberá ser mayor que 0.25d.
 
@@ -11554,13 +12145,13 @@ la separación de estribos perpendiculares al eje del elemento no deberá ser ma
 
  Av, mín
 
-
-
 \= 0.30
 
 f c \* 
 
-fy 
+y 
+
+f
 
 En ningún caso se permitirá que Vu sea superior a:
 
@@ -11568,19 +12159,23 @@ Este refuerzo estará formado por estribos verticales de diámetro no menor de 7
 
 a) En vigas
 
-f c\*0.8FR bd
+0.8FR bd
+
+f c\*
 
 2.5.2.3 Separación del refuerzo transversal
 
 a) Cuando Vu sea mayor que VcR, la separación, s, del
 
-
-
 2.5 F b d 
 
-fc\*R
+fc\*
 
-f c\*refuerzo por tensión diagonal requerido se determinará con:
+R
+
+refuerzo por tensión diagonal requerido se determinará con:
+
+f c\*
 
 b)
 
@@ -11592,7 +12187,9 @@ d (sen θ + cos θ )
 
 0.6FR bd
 
-fc\*s = R v y
+s = R v y
+
+fc\*
 
 (2.23)
 
@@ -11618,11 +12215,15 @@ c)
 
 En marcos dúctiles, donde VcR sea igual a cero
 
-f c\*0.6FR bd
+0.6FR bd
 
-fc\*R 2F b d 
+f c\*
 
- 
+ 2F b d 
+
+fc\*
+
+R
 
 2.5.2.5 Fuerza cortante que toma un solo estribo o grupo de barras paralelas dobladas
 
@@ -11640,25 +12241,35 @@ sen θ
 
 (2.24)
 
-f c\*0.47FR bd
+0.47FR bd
 
-fc\*1.5 F b d
+f c\*
+
+1.5 F b d
+
+fc\*
 
 En este caso no se admitirá que Vu sea mayor que
 
-f c\*0.47FR bd
+0.47FR bd
 
-fc\* R   
+f c\*
 
-Rla separación de estribos perpendiculares al eje del elemento no deberá ser mayor que 0.5d.
+ R   
+
+fc\*
+
+la separación de estribos perpendiculares al eje del elemento no deberá ser mayor que 0.5d.
+
+R
 
 c) Si Vu es mayor que
 
-f c\*0.47FR bd
+0.47FR bd
+
+f c\*
 
  0.47 F b d 
-
- 
 
 2.5.3 Refuerzo por tensión diagonal en vigas presforzadas
 
@@ -11682,7 +12293,9 @@ a) Vigas con presfuerzo total
 
 60 mm.
 
-2\) f c\*Si Vu es mayor que VcR pero menor o igual que
+2\) Si Vu es mayor que VcR pero menor o igual que
+
+f c\*
 
 En vigas con presfuerzo parcial se aplicará lo dispuesto en la sección 2.5.2 para elementos sin presfuerzo.
 
@@ -11696,7 +12309,9 @@ Para el efecto, se deberá colocar refuerzo transversal (estribos de suspensión
 
 hs
 
-hVu
+Vu
+
+h
 
 p
 
@@ -11704,7 +12319,9 @@ donde Vu es la suma de las fuerzas cortantes de diseño de las vigas secundarias
 
 0.47FR bd
 
-fc\*1.5FR bd
+1.5FR bd
+
+fc\*
 
 (si se usa MPa y mm, o si se usa kg/cm² y cm) la separa-
 
@@ -11718,7 +12335,11 @@ como sección crítica el paño de los estribos adicionales
 
 2.5.5 Vigas con tensiones perpendiculares a su eje
 
-3\) fc\*fc\*Si Vu es mayor que 0.47FR bd
+3\) Si Vu es mayor que 0.47FR bd
+
+fc\*
+
+fc\*
 
 (si se usa
 
@@ -11732,13 +12353,17 @@ tensiones perpendiculares a su eje, como sucede en vigas
 
 cm) la separación de los estribos no deberá ser mayor que 0.37h.
 
-4\) fc\*En ningún caso se admitirá que Vu sea mayor que
+4\) En ningún caso se admitirá que Vu sea mayor que
+
+fc\*
 
 que reciben cargas de losa en su parte inferior, se suministrarán estribos adicionales en la viga calculados para que transmitan la carga a la viga.
 
 2.5.6 Interrupción y traslape del refuerzo longitudinal
 
-f c\*0.8FR bd
+0.8FR bd
+
+f c\*
 
 kg/cm² y cm)
 
@@ -11752,11 +12377,25 @@ b) Vigas con presfuerzo parcial
 
 refuerzo longitudinal, la fuerza cortante máxima que puede tomar el concreto se considerará de 0.7VcR.
 
-Estribos para cortante A hsAVhp2.5.7.3 Fuerza cortante que toma el refuerzo transversal
+2.5.7.3 Fuerza cortante que toma el refuerzo transversal
+
+Estribos para cortante
+
+A
+
+hs
+
+A
+
+V
+
+hp
 
 Si la fuerza cortante de diseño, Vu, es mayor que VcR, la diferencia se tomará con refuerzo. El refuerzo que se determine en la sección crítica antes definida se usará en todo el claro.
 
-hs hpEstribos de suspensión Sección A-A
+Estribos de suspensión Sección A-A
+
+hs hp
 
 a)
 
@@ -11766,7 +12405,13 @@ En vigas donde las cargas y reacciones comprimen directamente caras opuestas dic
 
 La contribución del refuerzo vertical, Av, se supondrá igual a:
 
-b 2bb 20.5(hp-hs)
+0.5(hp-hs)
+
+b 2
+
+b
+
+b 2
 
 0.5(hp-hs)
 
@@ -11832,9 +12477,13 @@ Las zonas próximas a los apoyos se dimensionarán de acuerdo con la sección 6.
 
 La fuerza Vu no debe ser mayor que
 
-f c\*0.6FR bd
+0.6FR bd
 
-fc\* 2FR b d 
+f c\*
+
+ 2FR b d 
+
+fc\*
 
 2.5.8 Refuerzo longitudinal en trabes
 
@@ -11856,7 +12505,11 @@ menor de las correspondientes a las dos condiciones que siguen:
 
 vu =
 
-bdo
+o
+
+b
+
+d
 
 (2.27)
 
@@ -11878,7 +12531,9 @@ a) Si el área donde actúa la reacción o la carga concentrada no tiene entrant
 
 (2.28)
 
-1 + 0.67 (c1 + d ) / (c 2 + d )periferia del área cargada, a una distancia de ésta igual a d/2, donde d es el peralte efectivo de la losa.
+periferia del área cargada, a una distancia de ésta igual a d/2, donde d es el peralte efectivo de la losa.
+
+1 + 0.67 (c1 + d ) / (c 2 + d )
 
 b) Si el área cargada tiene entrantes, en ellas la sección crítica se hará pasar de modo que su perímetro sea mínimo y que en ningún punto su distancia a la periferia del área cargada sea menor que d/2. Por lo demás, se aplicará lo dicho en el inciso 2.5.9.1.a.
 
@@ -11892,7 +12547,9 @@ ancho igual a c2 + 3h, de acuerdo con la sección 8.4.
 
 2.5.9.3 Resistencia de diseño del concreto
 
-fc\*El esfuerzo cortante máximo de diseño obtenido con los criterios anteriores no debe exceder de
+El esfuerzo cortante máximo de diseño obtenido con los criterios anteriores no debe exceder de
+
+fc\*
 
 0.3FR
 
@@ -11900,7 +12557,9 @@ fc\*El esfuerzo cortante máximo de diseño obtenido con los criterios anteriore
 
 ; ni de 0.3FR
 
-fc\*(2.29)
+(2.29)
+
+fc\*
 
  F
 
@@ -11908,7 +12567,11 @@ fc\*(2.29)
 
 ; ni de F 
 
-fc\*fc\* R R 
+ R R 
+
+fc\*
+
+fc\*
 
 a menos que se suministre refuerzo como se indica en las
 
@@ -11917,8 +12580,6 @@ secciones 2.5.9.4 y 2.5.9.5.
 En la expresión anterior, γ es la relación del lado corto al lado largo del área donde actúa la carga o reacción.
 
 Al considerar la combinación de acciones permanentes, variables y sismo, en la ec. 2.29 y en las secciones 2.5.9.4 y 2.5.9.5, el factor de resistencia FR se tomará igual a 0.7 en lugar de 0.8.
-
-¡
 
 C1+d Vu
 
@@ -11950,7 +12611,11 @@ v uCD
 
 cCD
 
-C2+d C2 Acr =2 d (c1+c2 +2 d )
+Acr =2 d (c1+c2 +2 d )
+
+C2+d
+
+C2
 
 B
 
@@ -11974,13 +12639,29 @@ d (c1+d )3 6
 
 2
 
-Sección crítica C1 gABCABCCDC1+d/2
+C1+d/2
+
+Sección crítica
+
+C1
+
+g
+
+A
+
+B
+
+CAB
+
+CCD
 
 a)
 
 columna interior
 
-MuVu vuAB =
+Vu vuAB =
+
+Mu
 
 Vu +
 
@@ -12020,7 +12701,17 @@ V cr 1
 
 \+ 2 d )
 
-C +d2C 2 cruC (c1+d / 2)2 d
+uC (c1+d / 2)2 d
+
+C +d
+
+2
+
+C
+
+2
+
+cr
 
 cAB = A ;
 
@@ -12042,7 +12733,9 @@ D Jc
 
 \+ (c
 
-22
+2
+
+2
 
 \+d ) d c
 
@@ -12056,7 +12749,7 @@ b) columna de borde
 
  AB 
 
-2 
+2
 
 Cx+d/2
 
@@ -12078,15 +12771,15 @@ gx ) c AB
 
 α y (M uy
 
-–
-
 Sección crítica
 
 A
 
 Cx
 
-CAC gx C
+gx C
+
+CAC
 
 VuB
 
@@ -12104,7 +12797,19 @@ gx ) c AB
 
 \+ Jcy
 
-DC +d/2yCyCyCBDVuD
+VuD
+
+D
+
+C +d/2
+
+y
+
+Cy
+
+Cy
+
+CBD
 
 v uD
 
@@ -12124,17 +12829,23 @@ gx ) cCD
 
 Jc
 
-CAB CCDB Acr =d (cx +cy +d )
+B Acr =d (cx +cy +d )
+
+CAB CCD
 
 (c +d / 2)2 d (c +d / 2)2 d
 
-ABc = x ;
+c = x ;
+
+AB
 
 2 Acr
 
 c = y
 
-BD2 Acr
+2 Acr
+
+BD
 
 gx =(cx +d ) / 2−cAB ; gy =(cy +d ) / 2−cBD
 
@@ -12156,7 +12867,9 @@ J cx = 12
 
 – cAB 
 
-xd (cy +d / 2)3
+d (cy +d / 2)3
+
+x
 
 (cy +d / 2) d 3
 
@@ -12174,7 +12887,9 @@ J cy = 12
 
 – cBD 
 
-c) ycolumna de esquina
+c) columna de esquina
+
+y
 
 Figura 2.2 Transmisión de momento entre columna rectangular y losa o zapata
 
@@ -12186,9 +12901,13 @@ En losas planas debe suministrarse un refuerzo mínimo que
 
 FR
 
-f c \*fc\* 0.4F 
+ 0.4F 
 
-R 
+f c \*
+
+fc\*
+
+R
 
 sea como el descrito en la sección 2.5.9.5, usando estribos  
 
@@ -12228,7 +12947,9 @@ FR µ ( Avf fy + Nu ) (2.32)
 
 FR [ 1.4A + 0.8 (Avf fy + Nu ) ] (2.33)
 
-F [14A + 0.8(Avf fy + NU 
+ [14A + 0.8(Avf fy + NU 
+
+F
 
  R 
 
@@ -12250,11 +12971,15 @@ VcR = 0.4FR bd
 
 1.4 en concreto colado monolíticamente;
 
-f c\*fc\*V =0.13 F b d 
+V =0.13 F b d 
+
+f c\*
+
+fc\*
 
 1.0 para concreto colado contra concreto endurecido;
 
- cR R 
+ cR R 
 
 o
 
@@ -12292,7 +13017,9 @@ Las disposiciones que siguen son aplicables a tramos
 
 ELEVACIÓN
 
-b'b'+2(h-t)“ b'+8t
+b'+2(h-t)“ b'+8t
+
+b'
 
 t
 
@@ -12316,7 +13043,9 @@ En esta sección se entenderá por un elemento con sección transversal hueca a 
 
 ELEVACIÓN
 
-b'Figura 2.3 Ejemplos del tramo de losa que debe considerarse en el cálculo de Acp y pcp
+Figura 2.3 Ejemplos del tramo de losa que debe considerarse en el cálculo de Acp y pcp
+
+b'
 
 Si la sección se clasifica como maciza, Ag se hará igual a
 
@@ -12340,13 +13069,11 @@ pcp
 
 (2.35)
 
- Ag 2 
+ Ag 2 
 
-0.27 F
+0.27 F
 
  R
-
-
 
 fc\*
 
@@ -12354,15 +13081,27 @@ pcp 
 
 b) Para miembros con presfuerzo
 
-fc\*0.083 FR
+0.083 FR
+
+fc\*
 
 Ag 2 pcp
 
-fc\*1+ 3 fcp(2.36)
+(2.36)
 
-fc\*Ag 2 pcp1+fcp fc\* 0.27 FR 
+fc\*
 
- 
+1+ 3 fcp
+
+ 0.27 FR 
+
+fc\*
+
+Ag 2 pcp
+
+1+
+
+fcp fc\*
 
 donde fcp es el esfuerzo de compresión efectivo debido al presfuerzo (después de que han ocurrido todas las pérdidas de presfuerzo), en el centroide de la sección transversal que resiste las fuerzas aplicadas externamente, o en la unión del alma y el patín, cuando el centroide queda dentro del patín.
 
@@ -12374,19 +13113,37 @@ Carga
 
 a) La resistencia a torsión afecta directamente al equilibrio
 
-fc\*0.083
+0.083
+
+fc\*
 
 Ag 2 pcp
 
-Carga(2.37)
+(2.37)
 
-1+3 NuAgfc\* 0.27
+Carga
 
-
+ 0.27
+
+1+
+
+3 Nu
+
+Ag
+
+fc\*
 
 Ag2 
 
-fc\*NuAg fc\*1+pcp 
+pcp 
+
+fc\*
+
+Nu
+
+Ag fc\*
+
+1+
 
 donde Nu es positiva en compresión.
 
@@ -12408,61 +13165,75 @@ Figura 2.4 Ejemplos de vigas en las que existe torsión
 
 En estructuras en donde la resistencia a torsión no afecte directamente al equilibrio, es decir, en estructuras estáticamente indeterminadas donde puede ocurrir una reducción del momento torsionante en un miembro debido a la redistribución interna de fuerzas cuando el elemento se agrieta (fig. 2.4.b), el momento torsionante de diseño, Tu, puede reducirse a los valores de las ecs. 2.38 y 2.39, modificando las fuerzas cortantes y momentos flexionantes de manera que se conserve el equilibrio:
 
-a) Acp2fc\* pcpPara elementos sin presfuerzo
+a) Para elementos sin presfuerzo
 
-fc\*0.3FR
+Acp2
+
+fc\* pcp
+
+0.3FR
+
+fc\*
 
 (2.38)
 
-
-
  FR
-
-
 
 Acp2 
 
 pcp 
 
-b)  Vu 2  Tu ph 2 b d  + 1.7 Aoh2 Para elementos con presfuerzo 
+b) Para elementos con presfuerzo 
+
+ Vu 2  Tu ph 2
+
+ b d 
+
+ 1.7 Aoh2 
 
 V 
 
-1+3 fcp fc\* A 2  
+ A 2  
+
+1+
+
+3 fcp fc\*
 
 ≤FR  cR +2 fc\*  
 
-fc\* 0.3 FR
+ 0.3 FR
 
-fc\*
+fc\*
+
+fc\*
 
 cp pcp
 
  (2.39) 
 
- 
-
  b d  
-
-
-
-
 
  FR
 
-
-
  b) Para elementos de sección transversal hueca se
 
-Acp2 pcp1+fcp fc\* cumpla:
+ cumpla:
+
+Acp2 pcp
+
+1+
+
+fcp fc\*
 
 c) Para miembros no presforzados sujetos a tensión o compresión axial
 
-1+ 3Nu Ag A 2
+A 2
+
+1+ 3Nu Ag
 
  Vu +
 
-b d
+b d
 
 Tu ph
 
@@ -12470,11 +13241,11 @@ Tu ph
 
 ≤ F  VcR +0.67
 
-R b d
+b d
+
+R 
 
 fc\*  
-
- 
 
 (2.43)
 
@@ -12496,7 +13267,9 @@ cR + 2
 
 f \*  
 
-fc\* b d
+ b d
+
+fc\*
 
 1.7 A 2
 
@@ -12506,13 +13279,19 @@ R  b d
 
 c  
 
- 
+ F Acp2 
 
-fc\*NuAg fc\*1+ F Acp2 
+fc\*
+
+Nu
+
+Ag fc\*
+
+1+
 
 donde
 
- R pcp 
+ R pcp 
 
 2.6.2.3 Cuando pasa de una condición isostática a hiperestática
 
@@ -12552,13 +13331,23 @@ oh
 
 donde t es el espesor de la pared de la sección transversal hueca en el punto que se está revisando.
 
- Vu 2  Tu ph b d  + 1.7 A oh2 2R ≤F  VcR +0.67
+≤F  VcR +0.67
+
+ Vu 2  Tu ph
+
+ b d  + 1.7 A
+
+oh
+
+2 
+
+2
+
+R 
 
  b d
 
 fc\* 
-
-
 
 (2.42)
 
@@ -12570,7 +13359,21 @@ recomienda que ϕ = 45 grados para elementos sin presfuerzo o parcialmente presf
 
 Estribo cerrado
 
-Momento torsionanteEstribosGrietasϕBarra longituidinalEstribosDiagonales de compresiónEstribo cerrado
+Estribo cerrado
+
+Momento torsionante
+
+Estribos
+
+Grietas
+
+ϕ
+
+Barra longituidinal
+
+Estribos
+
+Diagonales de compresión
 
 Estribo cerrado
 
@@ -12600,7 +13403,9 @@ El área de estribos cerrados que formarán el refuerzo
 
 Ast = At p f yv cot ² ϕ
 
-s h fy
+y
+
+s h f
 
 donde
 
@@ -12656,17 +13461,17 @@ requerido para otras fuerzas interiores, a condición de que el área suministra
 
 El refuerzo por torsión se suministrará cuando menos en una distancia igual a la suma del peralte total más el ancho (h + b), más allá del punto teórico en que ya no se requiere.
 
-
-
-A=
+A
 
  st ,mín
 
-
-
 A A
 
-f ’ccp − t p
+cp − t p
+
+f ’
+
+c
 
 2.4 f s h y
 
@@ -12682,8 +13487,6 @@ y 
 
 En secciones huecas, la distancia entre el eje del refuerzo
 
-
-
  A =
 
 1.3
@@ -12692,7 +13495,9 @@ A A
 
 cp − t p
 
-f \*c
+f \*
+
+c
 
 f 
 
@@ -12730,13 +13535,9 @@ b) Refuerzo longitudinal
 
  1.75 b 
 
- 
-
-El refuerzo longitudinal deberá tener la longitud de desarrollo más allá de la sección donde deja de ser necesaria por torsión. El diámetro mínimo de las barras
+El refuerzo longitudinal deberá tener la longitud de desarrollo más allá de la sección donde deja de ser necesaria por torsión. El diámetro mínimo de las barras
 
  f yv
-
-
 
 , en cm 
 
@@ -12780,19 +13581,17 @@ yv
 
 elástica de vigas. Si el momento de agrietamiento es mayor que el momento exterior, se considerará la sección
 
-
-
  A + 2 A
 
  v t
-
-
 
 \= 0.30
 
 b s 
 
-ff \* 
+f \* 
+
+f
 
 c 
 
@@ -12854,7 +13653,7 @@ Para elementos de concreto normal clase 2, el numerador
 
 de la ec. 3.4 será igual a 4.
 
-I = 
+I = 
 
 ag  I
 
@@ -12865,8 +13664,6 @@ ag   I
 (3.1)
 
 e  M
-
-
 
 donde
 
@@ -12880,8 +13677,6 @@ I
 
   M
 
-
-
  ag
 
 máx  
@@ -12894,7 +13689,9 @@ trabajan en una dirección
 
 Cuando en el diseño se use un esfuerzo de fluencia mayor de 300 MPa (3 000 kg/cm²) para el refuerzo de tensión,
 
-f gM ag = h
+M ag = h
+
+f g
 
 2
 
@@ -12902,7 +13699,11 @@ f gM ag = h
 
 las secciones de máximo momento positivo y negativo se dimensionarán de modo que la cantidad
 
-32 h
+h
+
+3
+
+2
 
 Mmáx momento flexionante máximo correspondiente al nivel de carga para el cual se estima la deflexión; y
 
@@ -13130,7 +13931,17 @@ Máxima relación agua– materiales cementantes, por peso, concretos con
 
 fc’ mínima, concreto con agregado de peso normal y ligero,
 
-suelos, porcentaje por peso agregados de peso normal2MPa (kg/cm²)Despreciable0.00 ≤ SO4 < 0.100 ≤ SO4 < 150———Moderada30.10 ≤ SO4 < 0.20150 ≤ SO4 < 1500CPP, CPEG, CPC0.5029 (300)Severa0.20 ≤ SO4 ≤2.001500 ≤ SO4 < 10 000RS0.4534 (350)Muy severaSO4 > 2.00SO4 > 10000RS más puzolana40.4534 (350)1 CPP cemento portland puzolánico (clinker de cemento portland con C3A < 8 %);
+1 CPP cemento portland puzolánico (clinker de cemento portland con C3A < 8 %);
+
+\| suelos, porcentaje por peso | | | agregados de peso normal2 | MPa (kg/cm²)
+
+Despreciable | 0.00 ≤ SO4 < 0.10 | 0 ≤ SO4 < 150 | — | — | —
+
+Moderada3 | 0.10 ≤ SO4 < 0.20 | 150 ≤ SO4 < 1500 | CPP, CPEG, CPC | 0.50 | 29 (300)
+
+Severa | 0.20 ≤ SO4 ≤ 2.00 | 1500 ≤ SO4 < 10 000 | RS | 0.45 | 34 (350)
+
+Muy severa | SO4 > 2.00 | SO4 > 10000 | RS más puzolana4 | 0.45 | 34 (350)
 
 CPEG cemento portland con escoria granulada de alto horno (clinker de cemento portland con C3A < 8 %); CPC cemento portland compuesto (clinker de cemento portland con C3A < 8 %);
 
@@ -13292,15 +14103,19 @@ Ldb =
 
 d f
 
-(c + K ) f ’tr cfc ’≥ 0.36 b y
+≥ 0.36 b y
+
+(c + K ) f ’
+
+tr c
+
+fc ’
 
 (5.1)
 
 4db para dobleces a 180 grados. En estas barras se toma como longitud de desarrollo la longitud paralela a la barra, comprendida entre la sección crítica y el paño externo de la barra después del doblez (fig. 5.1). La longitud de
 
-
-
-L =
+L
 
  db
 
@@ -13308,15 +14123,23 @@ as f y
 
 d f 
 
-3(c + K ) f ’tr cfc ’≥ 0.11 b y 
+≥ 0.11 b y 
 
-
+3(c + K ) f ’
+
+tr c
+
+fc ’
 
 desarrollo se obtendrá multiplicando la longitud de desarrollo básica dada por la expresión
 
-f c ’by(5.2)
+(5.2)
 
-
+f c ’
+
+b
+
+y
 
 donde
 
@@ -13326,7 +14149,9 @@ db diámetro nominal de la barra;
 
  0.24 d f /
 
-fc ’ 0.076 d f / 
+ 0.076 d f / 
+
+fc ’
 
  b y 
 
@@ -13348,17 +14173,11 @@ Atr f yv
 
 10 s n
 
-
-
 , si
-
-
 
 se usan MPa y mm, 
 
 100 s n
-
-
 
 , kg/cm² y cm  ;
 
@@ -13386,7 +14205,9 @@ Otras condiciones
 
 Sección 5.5
 
-Longitud de desarrollo de barra con doblez≥4db
+≥4db
+
+Longitud de desarrollo de barra con doblez
 
 Sección crítica
 
@@ -13438,8 +14259,6 @@ mm, y para barras con doblez a 90 grados, con
 
 En concreto ligero 1.3
 
-
-
 4 200 
 
 recubrimiento libre del tramo de barra recto después del doblez no menor que 50 mm
@@ -13455,8 +14274,6 @@ Barras torcidas en frío de
 2− 412 ; 
 
 f y
-
-
 
 f y 
 
@@ -13536,7 +14353,9 @@ Se supondrá que un alambre puede desarrollar su esfuerzo de fluencia en una sec
 
 5.5 Dobleces del refuerzo
 
-f c ’El radio interior de un doblez no será menor que
+El radio interior de un doblez no será menor que
+
+f c ’
 
 en el concreto cuando menos dos alambres perpendiculares al primero, distando el más próximo no menos de 50 mm de la sección considerada. Si sólo se ahoga un alambre
 
@@ -13546,7 +14365,9 @@ fy/19 (fy/60
 
 veces el diámetro de la barra doblada
 
-f c ’si se usan kg/cm²), a menos que dicha barra
+si se usan kg/cm²), a menos que dicha barra
+
+f c ’
 
 considerada, se supondrá que se desarrolla la mitad del esfuerzo de fluencia. La longitud de un alambre desde la sección crítica hasta su extremo no será menor que 200 mm.
 
@@ -13648,19 +14469,15 @@ as1= f y ( x1+1000)
 
 Separación entre barras de refuerzo
 
-
-
  a =
 
  s1
 
-
-
 660 x 
 
-1
+1
 
-f y (x1 + 100) 
+f y (x1 + 100) 
 
 La separación libre entre barras paralelas (excepto en
 
@@ -13708,17 +14525,13 @@ constará de por lo menos dos barras corridas de 12.7 mm de diámetro (número 4
 
 tensión, p, no excederá de lo indicado en la sección 2.2.2,
 
-
-
- 0.2 − 0.05
-
-
+ 0.2 − 0.05
 
 L 
 
-h  h ≤ 0.2 L
+ h ≤ 0.2 L
 
-
+h 
 
 con excepción de vigas de marcos dúctiles para las cuales se respetará el inciso 7.2.2.a.
 
@@ -13754,9 +14567,9 @@ Disposición del refuerzo por fuerza cortante
 
 El refuerzo que se calcule con las ecs. 2.25 y 2.26 en la sección crítica, se usará en todo el claro. Las barras horizontales se colocarán, con la misma separación, en dos capas verticales próximas a las caras de la viga. Estas
 
-h 
+h
 
-   barras se anclarán de modo que en las secciones de los paños de los apoyos extremos sean capaces de desarrollar
+  barras se anclarán de modo que en las secciones de los paños de los apoyos extremos sean capaces de desarrollar
 
 Figura 6.1 Disposición del refuerzo de flexión en una viga diafragma de un claro
 
@@ -13766,11 +14579,11 @@ Una fracción del área total, igual a
 
  L 
 
-h0.5  − 1 A
+0.5  − 1 A
+
+h
 
   s
-
- 
 
 debe repartirse uniformemente en una franja de altura igual a 0.2h y comprendida entre las cotas 0.8h y h, medidas desde el borde inferior de la viga (fig. 6.2). El resto se repartirá uniformemente en una franja adyacente a la anterior, de altura igual a 0.6h. Si L/h es menor que 1.0,
 
@@ -13790,33 +14603,33 @@ Franja del refuerzo
 
 complementario vertical 0.3h ó 0.3L
 
-Apoyo0.2hh 0.6hL
+Apoyo
 
- h0.5 
+0.2h
 
-
+h 0.6h
 
-0.5 3−
+L
 
-
+0.5 
 
-
+ h
 
-
+0.5 3−
 
-
+−1 AS
 
-−1 AS
+L  AS
 
-
+h 
 
-
+Franja del refuerzo complementario
 
-h L  AS
+h
 
-
+0.5h
 
-h0.5hó 0.5LFranja del refuerzo complementario
+ó 0.5L
 
 horizontal
 
@@ -13824,7 +14637,9 @@ Franja del refuerzo inferior de flexión
 
 Figura 6.2 Franjas en que se distribuye el refuerzo negativo As, en una viga diafragma continua con L/h ≥ 1
 
-0.3h ó 0.3L≥Ld
+0.3h ó 0.3L
+
+≥Ld
 
 Figura 6.3 Refuerzo complementario en una zona de apoyo directo de una viga diafragma no atiesada
 
@@ -13834,7 +14649,9 @@ b) Las barras complementarias verticales se colocarán en una franja vertical li
 
 Si h es mayor que L, se sustituirá L en lugar de h en los incisos 6.1.4.4.a y 6.1.4.4.b.
 
-fc\*Cuando la viga esté atiesada sobre los apoyos en todo su peralte, o cuando la reacción no comprima directamente la
+Cuando la viga esté atiesada sobre los apoyos en todo su peralte, o cuando la reacción no comprima directamente la
+
+fc\*
 
 Si h es mayor que L, se sustituirá L en lugar de h en el párrafo anterior.
 
@@ -13858,7 +14675,7 @@ Cerca de cada apoyo se colocarán dos mallas de barras, horizontales y verticale
 
  V
 
-u
+u
 
 donde
 
@@ -13870,9 +14687,17 @@ f y sen θ
 
 b d 
 
-fc\*
+fc\*
 
-0.5hò 0.5L0.4h ò 0.4L≈Ldpaño del apoyo no menos de 0.4h (fig. 6.4). El área total de las barras horizontales se determinará con el criterio de cortante por fricción de la sección 2.5.10, suponiendo como plano de falla el que pasa por el paño del apoyo. El área total de las barras verticales será la misma que la de las horizontales. En estos refuerzos pueden incluirse las barras del refuerzo en el alma de la viga situadas en la zona antes definida, con tal que las horizontales sean capaces de alcanzar su esfuerzo de fluencia en la sección del paño del apoyo.
+paño del apoyo no menos de 0.4h (fig. 6.4). El área total de las barras horizontales se determinará con el criterio de cortante por fricción de la sección 2.5.10, suponiendo como plano de falla el que pasa por el paño del apoyo. El área total de las barras verticales será la misma que la de las horizontales. En estos refuerzos pueden incluirse las barras del refuerzo en el alma de la viga situadas en la zona antes definida, con tal que las horizontales sean capaces de alcanzar su esfuerzo de fluencia en la sección del paño del apoyo.
+
+0.5h
+
+ò 0.5L
+
+0.4h ò 0.4L
+
+≈Ld
 
 h
 
@@ -13914,7 +14739,13 @@ A sd =área total del refuerzo longitudinal de cada diagonal
 
 ≥b/5
 
-A≥b/2 h b θ
+θ
+
+A
+
+≥b/2 | h
+
+b |
 
 1.2 L d, si Muro 1 tiene elementos de refuerzo en los extremos, según
 
@@ -13968,7 +14799,9 @@ Las disposiciones que siguen se refieren únicamente a secciones con elementos p
 
 V
 
-uvh = FR bv d
+vh = FR bv d
+
+u
 
 donde
 
@@ -14012,7 +14845,9 @@ El refuerzo transversal de toda columna no será menor que el necesario por resi
 
 6.2.3.2 Separación
 
-f yTodas las barras o paquetes de barras longitudinales deben restringirse contra el pandeo con estribos o zunchos con separación no mayor que:
+Todas las barras o paquetes de barras longitudinales deben restringirse contra el pandeo con estribos o zunchos con separación no mayor que:
+
+f y
 
 acuerdo con los criterios de cortante por fricción de la
 
@@ -14022,7 +14857,9 @@ veces el diámetro de la barra o de la barra
 
 sección 2.5.10.
 
-d) f yPara que sean válidos los esfuerzos prescritos en los
+d) Para que sean válidos los esfuerzos prescritos en los
+
+f y
 
 más delgada del paquete (fy, en MPa, es el esfuerzo de fluencia de las barras longitudinales, o
 
@@ -14102,13 +14939,13 @@ Se admitirá revisar la resistencia del nudo a fuerza cortante en cada direcció
 
 peraltada que llega al nudo.
 
-g A
+ A
+
+g
 
 0.45 
 
 A
-
-
 
 −1
 
@@ -14150,51 +14987,55 @@ La distancia libre entre dos vueltas consecutivas o entre
 
 2FR
 
-
-
 be h ; si se usan mm y MPa (6.4)
 
-fc \*fc\*
+fc \*
+
+fc\*
 
 dos estribos no será menor que una vez y media el tamaño máximo del agregado, ni mayor que 70 mm.
 
  6.5FR
 
-
-
 be h
-
-
 
 ; si se usan cm y kg/cm² 
 
 b) Nudos confinados en tres caras verticales o en caras verticales opuestas
 
-fc \*1.7FR
+1.7FR
 
-fc\* 5.5F
+fc \*
+
+ 5.5F
+
+fc\*
 
  R
 
 c) Otros casos
 
-fc \*1.3FR
+1.3FR
 
-fc\* 1.3 F
+fc \*
+
+ 1.3 F
+
+fc\*
 
  R
 
 be h (6.5)
 
-eb h
+b h
 
-
+e
 
 be h (6.6)
 
-eb h
+b h
 
-
+e
 
 transversal adicional al necesario por otros conceptos, en cantidad suficiente para resistir una y media veces la componente horizontal de la fuerza axial que pueda desarrollarse en cada barra, considerando en ella el esfuerzo de fluencia.
 
@@ -14304,17 +15145,11 @@ La limitación que dispone el párrafo anterior es aplicable a losas en que
 
 fs ≤ 252 MPa y w ≤ 3.8 kN/m²
 
-
-
- 
-
  fs ≤ 2 520 kg/cm² y w ≤ 380 kg/m² 
 
- 
+0.5FR b d 
 
-fc\*0.5FR b d 
-
- 
+fc\*
 
 6.3.4 Cargas lineales
 
@@ -14324,17 +15159,21 @@ En particular, al dimensionar una losa perimetralmente apoyada, la carga uniform
 
 Tabla 6.2 Factor para considerar las cargas lineales como cargas uniformes equivalentes
 
-Relación de lados m = a1/a2 0.50.81.0Muro paralelo al lado corto 1.31.51.6Muro paralelo al lado largo 1.81.71.6para otras combinaciones de fs y w, el peralte efectivo mínimo se obtendrá multiplicando por
+para otras combinaciones de fs y w, el peralte efectivo mínimo se obtendrá multiplicando por
+
+Relación de lados m = a1/a2 0.5 | 0.8 | 1.0
+
+Muro paralelo al lado corto 1.3 | 1.5 | 1.6
+
+Muro paralelo al lado largo 1.8 | 1.7 | 1.6
 
 0.182 4 f s w
 
-4 f s w 
+4 f s w 
 
 (6.7)
 
  0.032
-
-
 
 el valor obtenido según el párrafo anterior. En esta expresión fs es el esfuerzo en el acero en condiciones de servicio, en MPa y w es la carga uniformemente distribuida en condiciones de servicio, en kN/m² (fs puede suponerse igual a 0.6fy ) (fs y w en kg/cm² y kg/m², respectivamente, en la expresión entre paréntesis).
 
@@ -14360,25 +15199,33 @@ en un ancho unitario se calculará con la expresión
 
  b 
 
-1 a
+ a
+
+1
 
 V = 
 
   a 
 
-1– d   0.95 − 0.5  w
+– d   0.95 − 0.5  w
+
+1
 
 (6.8)
 
 en todo punto del tablero, siendo r el radio del círculo de
 
-2a   
+2
+
+a
 
    2 
 
 a menos que se haga un análisis más preciso. Cuando haya bordes continuos y bordes discontinuos, V se incrementará en 15 por ciento. La resistencia de la losa a fuerza cortante, se supondrá igual a
 
-fc\*0.16FR bd
+0.16FR bd
+
+fc\*
 
 igual área a la de la aplicación de la carga y Rb la distancia del centro de la carga al borde más próximo a ella.
 
@@ -14492,21 +15339,21 @@ Opcionalmente, la resistencia de muros a flexión en su plano puede calcularse c
 
 z = 1.2Hm
 
-
-
 Hm 
 
 si H m ≤ 0.5
 
 L
 
-LH m
+H m
+
+L
 
 donde Hm es la altura total del muro, medida desde el empotramiento o desplante hasta su punta. El área de acero a tensión As no será menor que la obtenida por la
 
-Lz = 0.4 1 + 
+z = 0.4 1 + 
 
-
+L
 
 si 0.5 <
 
@@ -14522,9 +15369,27 @@ H m (6.10)
 
 L
 
-Líneas paralelasDiagrama de momento flexionante de diseñoDiagrama de momentos flexionantes (del análisis) Hm Líneas paralelasDiagrama de momento flexionante de diseñoHmDiagrama de momentos flexionantes (del análisis)
+Líneas paralelas
 
-H crH crSistema estructural solo a base de muros y marcos
+Diagrama de momento flexionante de diseño
+
+Diagrama de momentos flexionantes (del análisis)
+
+Hm
+
+Líneas paralelas
+
+Diagrama de momento flexionante de diseño
+
+Hm
+
+Diagrama de momentos flexionantes (del análisis)
+
+Sistema estructural solo a base de muros y marcos
+
+H cr
+
+H cr
 
 Sistema estructural
 
@@ -14610,19 +15475,13 @@ cumplan con lo especificado en las secciones 7.1.6 ó 7.1.7.
 
 d) Cuando no se requieran elementos de refuerzo como
 
-
+ cR
 
-V cR
-
-
+V
 
 \= 0.85 FR
 
-
-
 fc\* t L 
-
-
 
 los indicados en los incisos 6.5.2.4.a a 6.5.2.4.c, se deberá satisfacer que:
 
@@ -14642,23 +15501,17 @@ b) Fuerza cortante que toma el acero del alma
 
 El refuerzo necesario por fuerza cortante se determinará a partir de las ecs. 6.13 y 6.14, respetando
 
-fc\*0.083Acm
+0.083Acm
 
-
+fc\*
 
 ; si se usan mm² y MPa
 
-
-
 los requisitos de refuerzo mínimo que se establecen en 6.5.2.5.c.
-
-
 
  0.26Acm
 
 fc\*
-
-
 
 ; si se usan cm² y kg/cm² 
 
@@ -14668,7 +15521,9 @@ el refuerzo horizontal que termine en los bordes de un muro sin elementos de ref
 
 expresión
 
-mp = Vu − VcR
+p = Vu − VcR
+
+m
 
 extremo del muro (fig. 6.7). Acm es el área bruta de la
 
@@ -14708,8 +15563,6 @@ Avm
 
 0.5 2.5
 
-
-
 ; p =
 
  m
@@ -14738,7 +15591,9 @@ a) Fuerza cortante que toma el concreto
 
 La fuerza cortante, VcR, que toma el concreto en muros se determinará con el criterio siguiente:
 
-1\) fc\*Si la relación de altura total a longitud, Hm/ L del muro o H/ L del segmento no excede de 1.5, se aplicará la ecuación 6.12
+1\) Si la relación de altura total a longitud, Hm/ L del muro o H/ L del segmento no excede de 1.5, se aplicará la ecuación 6.12
+
+fc\*
 
 sm, sn separación de los refuerzos paralelo y perpendicular a la fuerza cortante de diseño, respectivamente;
 
@@ -14766,7 +15621,11 @@ sea mayor que 0.19
 
 en MPa (o 0.6 en
 
-c) fc\*fc\*Refuerzo mínimo, separación y anclaje del refuerzo.
+c) Refuerzo mínimo, separación y anclaje del refuerzo.
+
+fc\*
+
+fc\*
 
 Las cuantías de refuerzo pm y pn no serán menores de
 
@@ -14838,7 +15697,7 @@ Mayor de c - 0.1 L
 
 p 0.0025
 
-≥m
+m
 
 pn (6.5.2.4.c)
 
@@ -14854,11 +15713,25 @@ Elementos de refuerzo en los
 
 Elementos de refuerzo en los
 
-extremosAlma del muroextremos≈300 mm (6.5.2.4.c)t4≤L ≤70t (ó≤40t (6.5.2.1)
+extremos
+
+Alma del muro
+
+extremos
+
+≈300 mm (6.5.2.4.c)
+
+t
+
+4≤L ≤70t (ó≤40t (6.5.2.1)
 
 Estribos en forma de letra U 0 (6.5.2.4.d)
 
-≈1.33 Ld≈1.33 Ld(5.6.1.2)
+≈1.33 Ld
+
+≈1.33 Ld
+
+(5.6.1.2)
 
 Figura 6.7 Detallado de muros
 
@@ -14878,13 +15751,15 @@ con la sección 14.3.10 y con la rugosidad de la sección
 
 2.5.10. En todo caso se deberán colocar los elementos de
 
-fc\* 2F
+ 2F
+
+fc\*
 
  R
 
-
+Acm 
 
-fc\*Acm 
+fc\*
 
 refuerzo prescritos en la sección 6.6.6.
 
@@ -15008,15 +15883,31 @@ Af + An
 
 2/3 Avf + An
 
-PvuPhudhDetalle de anclajeA s
+A s
+
+Pvu
+
+Phu
+
+d
+
+h
+
+Detalle de anclaje
 
 Ah
 
 a) Corte
 
-4AAs Iw = 3 db
+As Iw = 3 db
 
-d bs
+4
+
+A
+
+s
+
+d b
 
 tw =
 
@@ -15038,7 +15929,11 @@ El área Af no debe exceder al área balanceada obtenida
 
 db
 
-w2t = d b db
+t = d b db
+
+w
+
+2
 
 2
 
@@ -15046,13 +15941,21 @@ Barra de anclaje
 
 2
 
-4Iw = 3 db
+Iw = 3 db
+
+4
 
 con la ec. 2.3, y puede calcularse con la expresión 2.15, suponiendo que el brazo z es igual a 0.9d.
 
 El refuerzo Avf se determinará de acuerdo con el criterio
 
-b) As SoldaduraÁngulo metálicoAnclaje con barra
+b) Anclaje con barra
+
+As
+
+Soldadura
+
+Ángulo metálico
 
 Ménsula
 
@@ -15228,7 +16131,33 @@ Los elementos que trabajan principalmente a flexión se dimensionarán de manera
 
 Bajo la combinación de cargas muerta, viva y accidental, las vigas de los marcos que cumplan con los incisos 7.1.1.a o 7.1.1.b pueden dimensionarse para fuerza cortante, como opción, con base en la fuerza cortante de diseño obtenida del
 
-(7.2.3.b)≤50 mms ≤d/2 (7.2.3.e)db ≈7.9 mmsZona de confinamiento en vigas= 2hviga Zona central ≈4dZona de confinamientoen vigas= 2h viga(7.2.3.a)h viga
+h viga
+
+(7.2.3.b)
+
+≤50 mm
+
+s ≤d/2 (7.2.3.e)
+
+db ≈7.9 mm
+
+s
+
+Zona de confinamiento en vigas
+
+\= 2hviga
+
+Zona central
+
+≈4d
+
+Zona de confinamiento
+
+en vigas
+
+\= 2h viga
+
+(7.2.3.a)
 
 s ≤
 
@@ -15252,7 +16181,7 @@ d viga /4
 
 6 db
 
-≈80 mm
+80 mm
 
 (6.2.3.3.b)
 
@@ -15300,7 +16229,7 @@ articulación plástica
 
 articulación plástica V
 
-\+M -
+M -
 
 M
 
@@ -15356,7 +16285,9 @@ s1 ≤ b) 6db, longitudinal
 
 b máx
 
-Zona de cobfibamiento en columnas≈ H/ 6
+≈ H/ 6
+
+Zona de cobfibamiento en columnas
 
 600 mm
 
@@ -15368,7 +16299,17 @@ db≈ 9.5 mm
 
 Traslape (7.3.3.c)
 
-Zona de traslapeZona centralbmáxH≤bmínS1
+S1
+
+Zona de traslape
+
+Zona central
+
+bmáx
+
+H≤
+
+bmín
 
 850db, longitudinal
 
@@ -15388,15 +16329,21 @@ b mín ≥ 0.4
 
 bmáx
 
-Zona de cobfibamiento en columnasbmín ≥300mm
+bmín ≥300mm
 
-0.3  Ag
+Zona de cobfibamiento en columnas
+
+ Ag
+
+0.3 
 
  Ac
 
  fc’
 
-– 1 f
+ f
+
+– 1
 
 sbc
 
@@ -15518,19 +16465,27 @@ Si la distancia entre barras longitudinales no soportadas lateralmente es menor 
 
 a1
 
-a2a2
+a2
+
+a2
 
 a1
 
-a3a3
+a3
 
-a3a3
+a3
+
+a3
+
+a3
 
 a1
 
 a2
 
-bCθ θ
+bC
+
+θ θ
 
 as1 as2 as2 as1
 
@@ -15540,9 +16495,17 @@ ai ≤ 450 mm
 
 a1
 
-has1 as2 as1
+as1 as2 as1
 
-a1a2a1Ash=2 as1+ as2 ai ≤ 250 mm
+h
+
+Ash=2 as1+ as2 ai ≤ 250 mm
+
+a1
+
+a2
+
+a1
 
 h
 
@@ -15552,7 +16515,9 @@ La distancia centro a centro, transversal al eje del miembro, entre ramas de est
 
 En el resto de la columna, el refuerzo transversal cumplirá con los requisitos de la sección 6.2.
 
-bc En los nudos se cumplirá con los requisitos de la sección 7.4.
+En los nudos se cumplirá con los requisitos de la sección 7.4.
+
+bc
 
 7.3.5 Requisitos para fuerza cortante
 
@@ -15620,7 +16585,11 @@ En los planos estructurales deben incluirse dibujos acotados y a escala del refu
 
 A PLANTA
 
-Cara libre del nudoEstribo cerradoSección A-A
+Sección A-A
+
+Cara libre del nudo
+
+Estribo cerrado
 
 Sección B-B
 
@@ -15658,33 +16627,33 @@ En nudos con tramos de viga o de columna sin cargar, se admite considerar a la c
 
 1.3FR
 
-f c\*fc\*R1.3 F
+1.3 F
 
-
+f c\*
+
+fc\*
+
+R
 
 c) Otros casos
 
-f c\*1.0FR
+1.0FR
 
-fc\*
+f c\*
+
+fc\*
 
 1.0 FR
 
-
-
 be h (7.6)
 
-eb h 
+b h 
 
-
+e
 
 be h (7.7)
 
-
-
 be h 
-
-
 
 fuerza cortante de nudos con columnas continuas se tomará igual a (ecs. 7.5 a 7.7):
 
@@ -15694,17 +16663,13 @@ En nudos con columnas discontinuas, la resistencia de diseño a fuerza cortante 
 
 1.7FR
 
-
-
 be h ; si se usan mm y MPa (7.5)
 
-f c\*
+f c\*
 
-fc\*
+fc\*
 
  5.5FR
-
-
 
 be h ; si se usan cm y kg/cm² 
 
@@ -15726,11 +16691,27 @@ be ≈bv +16 t
 
 A s,losa arriba
 
-A s,viga,2t A s,viga,1
+t A s,viga,1
+
+A s,viga,2
 
 Tlosa, abajo
 
-T viga,2C viga,12Sección 2 V columna, 2decolumna Elevación del nudo (Diagrama de cuerpo libre)2 1Vu Vu
+Vu Vu
+
+T viga,2
+
+C viga,1
+
+2
+
+Sección 2 V columna, 2
+
+de
+
+columna Elevación del nudo (Diagrama de cuerpo libre)
+
+2 1
 
 A s,losa abajo
 
@@ -15780,7 +16761,9 @@ Si bv1
 
 b ≠ , usar bv = ½(bv1 +bv2 )
 
-v2½(bv +b)
+½(bv +b)
+
+v2
 
 be ≤
 
@@ -16060,7 +17043,11 @@ por ciento del claro mayor del mayor tablero.
 
 8.4 Transmisión de momento entre losa y columnas
 
-11 + 0.67 (c1 + d ) / (c2 + d )Cuando por excentricidad de la carga vertical o por la acción de fuerzas laterales haya transmisión de momento entre losa y columna, se supondrá que una fracción del momento dada por:
+Cuando por excentricidad de la carga vertical o por la acción de fuerzas laterales haya transmisión de momento entre losa y columna, se supondrá que una fracción del momento dada por:
+
+1
+
+1 + 0.67 (c1 + d ) / (c2 + d )
 
 a) Al menos la cuarta parte del refuerzo negativo que se tenga sobre un apoyo en una franja de columna debe continuarse a todo lo largo de los claros adyacentes.
 
@@ -16138,17 +17125,15 @@ Losas con ábacos que cumplan con los requisitos de la sección 8.11.
 
 k = 0.0034
 
-4 f s w
+4 f s w
 
  k = 0.0006
 
-
-
 ≥ 0.020
 
-4 f s w≥ 0.020 
+≥ 0.020 
 
-
+4 f s w
 
 (8.4)
 
@@ -16156,13 +17141,15 @@ Se aplicarán las disposiciones de la sección 2.5.9 con
 
 Losas sin ábacos
 
-4especial atención a la transmisión correcta del momento
+especial atención a la transmisión correcta del momento
+
+4
 
 entre columnas y losa, y a la presencia de aberturas cercanas a las columnas. Se tendrá en cuenta el refuerzo
 
 k = 0.0043 f s w ≥ 0.025
 
-4 f s w 
+4 f s w
 
 (8.5)
 
@@ -16172,11 +17159,7 @@ Se deberá colocar refuerzo de integridad estructural que
 
  k = 0.00075
 
-
-
 ≥ 0.025 
-
-
 
 cruce el núcleo de la columna correspondiente.
 
@@ -16207,10 +17190,6 @@ Los valores obtenidos con la ec. 8.3 deben aumentarse 20
 por ciento en tableros exteriores y 20 por ciento en losas
 
  Asm =
-
-
-
-
 
 f y 
 
@@ -16282,7 +17261,9 @@ suministrados por el acero presforzado y por el acero ordinario, respectivamente
 
 Por sencillez, el índice de presfuerzo podrá valuarse con la expresión siguiente:
 
-pI = Asp fsp
+I = Asp fsp
+
+p
 
 concentraciones de esfuerzos debidos al presfuerzo.
 
@@ -16354,7 +17335,9 @@ tensión por flexión no reducida,
 
 f f , definida en la
 
-  c f sp = f sr 1 − 0.5 p p f ” − q’
+f sp = f sr 1 − 0.5 p p f ” − q’
+
+  c 
 
 Secciones con presfuerzo parcial:
 
@@ -16364,7 +17347,7 @@ sección 1.5.1.3.
 
 9.3.1.3 Refuerzo máximo en elementos a flexión
 
-Las cantidades de acero de presfuerzo y de acero ordinario
+Las cantidades de acero de presfuerzo y de acero ordinario
 
 f = f  −
 
@@ -16378,17 +17361,15 @@ que se utilicen en la zona de tensión y en la de compresión
 
 sp sr 1
 
-
-
 0.5
 
-f
+f
 
 p c ” 
 
 serán tales que se cumpla la siguiente condición:
 
-Las cantidades
+Las cantidades
 
 ε sp
 
@@ -16466,17 +17447,13 @@ En todo diseño debe considerarse la posibilidad de pandeo de un elemento entre 
 
 0.25
 
-fci’
-
-
+fci’
 
  0.8
 
 ; en MPa
 
-
-
-fci’
+fci’
 
 ; en kg/cm² 
 
@@ -16502,11 +17479,11 @@ factores de resistencia.
 
 Tensión en los extremos de miembros simplemente apoyados
 
-f ci’0.5
+0.5
 
-
+f ci’
 
-fci’ 
+fci’
 
  1.6 
 
@@ -16526,29 +17503,21 @@ Si se opta por limitar los esfuerzos, se considerarán los valores siguientes:
 
 0.5
 
-
-
-
-
-
-
 1.6
 
 ; en MPa
 
-fc’
+fc’
 
-fc’
+fc’
 
 ; en kg/cm² 
 
 Estos valores pueden excederse con tal que se justifique que el comportamiento estructural del elemento será adecuado, pero sin que el esfuerzo de tensión llegue a ser mayor que
 
-fc’; en MPa
+; en MPa
 
- 
-
-
+fc’
 
  3.2 fc’ ; en kg/cm² 
 
@@ -16556,9 +17525,7 @@ Si el esfuerzo calculado de tensión resulta mayor que
 
 f c’
 
-
-
-fc’ 
+fc’
 
  3.2 
 
@@ -16816,7 +17783,11 @@ En las zonas de transferencia de vigas pretensadas debe colocarse refuerzo trans
 
 El esfuerzo de aplastamiento permisible, fb , en el concreto bajo la acción de la placa de anclaje de los cables de postensado se puede calcular con las expresiones siguientes, si la zona de anclaje cumple con las secciones 9.6.1.1 y 9.6.1.2:
 
-a) A2 − 0.2A1Inmediatamente después del anclaje del cable
+a) Inmediatamente después del anclaje del cable
+
+A2 − 0.2
+
+A1
 
 Esta revisión puede limitarse a las secciones más próximas a las zonas de transferencia del miembro, y en las cuales sea necesario que se desarrolle la resistencia de diseño.
 
@@ -16834,7 +17805,11 @@ fb = 0.8 fci ’
 
 Los anclajes para tendones adheridos deben desarrollar, por lo menos, el 90 por ciento de la resistencia máxima de los tendones cuando se prueben bajo condición de no
 
-A2A1b) Después que han ocurrido las pérdidas de presfuerzo
+b) Después que han ocurrido las pérdidas de presfuerzo
+
+A2
+
+A1
 
 adherencia, sin que se excedan los corrimientos previstos. Sin embargo, dichos anclajes deben ser capaces de
 
@@ -16862,19 +17837,11 @@ a) Los torones de pretensado de tres o siete alambres deberán estar adheridos, 
 
 0.14 ( fsp – 0.67fse ) db
 
-
-
- 
-
  0.014 ( fsp – 0.67fse ) db 
 
 para alambres lisos de presfuerzo dicha longitud no será menor que
 
 0.27( fsp – 0.67fse ) db
-
-
-
- 
 
  0.028 ( fsp – 0.67fse ) db 
 
@@ -16900,7 +17867,9 @@ mm
 
 Columnas y trabes 20
 
-15Cascarones, losas y otro tipo de elementos
+Cascarones, losas y otro tipo de elementos
+
+15
 
 9.6.5.2 Elementos de concreto presforzado en contacto con el terreno
 
@@ -17088,11 +18057,11 @@ El radio de curvatura de los tendones no deberá ser menor de 2.4 m. La separaci
 
 f sp =
 
-
-
 f + 70 + f c ’ se 10 p p
 
-pf c ’ 
+f c ’ 
+
+p
 
 (9.9)
 
@@ -17101,8 +18070,6 @@ torones o bandas de torones en una dirección no deberá ser mayor de ocho veces
 de los tendones no deberán exceder de: ± 6.5 mm para
 
  f sp =
-
-
 
 f se + 700 + 100 p 
 
@@ -17124,15 +18091,15 @@ horizontales deberán tener un radio de curvatura mínimo de 7 m.
 
 f sp =
 
-
-
 f se
 
 \+ 70 +
 
 f c ’ 30 p p
 
-pf c ’ 
+f c ’ 
+
+p
 
 (9.10)
 
@@ -17141,8 +18108,6 @@ pf c ’ 
 a) Se revisará la losa a fuerza cortante para las
 
  f sp =
-
-
 
 f se + 700 + 300 p 
 
@@ -17160,9 +18125,19 @@ Se aplicará lo indicado en la sección 8.5. El refuerzo por sismo se determinar
 
 9.7.3. Cuando menos dos de las barras del lecho superior o tendones de presfuerzo en cada dirección y todo el refuerzo de integridad estructural, prescrito en la sección 8.9, deberán cruzar el núcleo de la columna correspondiente. Para conexiones exteriores en donde el vector de momento sea paralelo al borde de la losa, se deberá colocar refuerzo negativo perpendicular al borde en una franja igual a 2c1+c2 centrada en el centroide de la sección crítica para transmitir a la columna todo el momento que proviene de la losa (fig. 9.2), a menos que el borde se diseñe para resistir la torsión. Si el borde de la losa se diseña para transmitir por torsión a la columna el momento de la losa, el refuerzo negativo se distribuirá en el ancho de la losa tributario a la columna.
 
-Bordede la losa2 c1 + c 2c2El área de refuerzo de integridad estructural se determinará según la sección 8.9. Los tendones del lecho inferior que pasen por las columnas o apoyos se consideran efectivos para cumplir con lo anterior.
+El área de refuerzo de integridad estructural se determinará según la sección 8.9. Los tendones del lecho inferior que pasen por las columnas o apoyos se consideran efectivos para cumplir con lo anterior.
 
-columnac1
+Borde
+
+de la losa
+
+2 c1 + c 2
+
+c2
+
+c1
+
+columna
 
 sísmico de un modelo donde se desprecie la contribución de la losa plana, excepto por su efecto de diafragma. Se usará el valor de Q que corresponda a dicho sistema estructural primario resistente a sismo. Se revisará que la cuantía de refuerzo por flexión no exceda al indicado en la sección 2.2.2. Las diferencias de desplazamientos en niveles consecutivos debidos a las fuerzas cortantes de entrepiso no deberán exceder de 0.006 veces la diferencia entre las correspondientes alturas de los niveles.
 
@@ -17216,7 +18191,9 @@ refuerzo paralelo a los muros será 0.0015 veces el área de la losa, calculada 
 
 un área mínima de refuerzo corrugado adherido igual a
 
-sA = 2 Nc
+A = 2 Nc
+
+s
 
 f y (9.11)
 
@@ -17256,7 +18233,21 @@ Las zonas de anclaje deberán resistir la máxima fuerza aplicada durante el ten
 
 9.6.1.3 cuando han ocurrido las pérdidas de presfuerzo.
 
-fuerzas de tensión en el plano de la losaposible grietamonotorónAAanclajebordefuerzas de tensión en dirección del espesor de la losa
+fuerzas de tensión en dirección del espesor de la losa
+
+fuerzas de tensión en el plano de la losa
+
+posible grieta
+
+monotorón
+
+A
+
+A
+
+anclaje
+
+borde
 
 posible
 
@@ -17386,11 +18377,7 @@ En estructuras diseñadas con un factor de ductilidad, Q,
 
  ft = 1.50
 
-
-
-
-
-fc ’
+fc ’
 
 ; en kg/cm² 
 
@@ -17404,21 +18391,17 @@ valores de fc’ hasta de 55 MPa (550 kg/cm²).
 
 f f = 0.85
 
-f c ’
+f c ’
 
 ; en MPa (11.6)
 
-fc ’
+fc ’
 
 11.3 Propiedades mecánicas
 
  f f
 
-
-
 \= 2.70
-
-
 
 ; en kg/cm² 
 
@@ -17434,25 +18417,31 @@ supondrá igual a:
 
 f f = 0.80
 
-fc ’; en MPa (11.7)
+; en MPa (11.7)
 
-f c ’fc ’Ec = 2 700
+fc ’
+
+Ec = 2 700
+
+f c ’
+
+fc ’
 
 \+ 11 000 ; en MPa (11.2)
 
-fc ’
+fc ’
 
  f f
 
 \= 2.54 
 
-E c = 8 500
+ = 8 500
 
-
+E
+
+ c
 
 \+110 000
-
- 
 
 ; en kg/cm² 
 
@@ -17466,15 +18455,13 @@ Contracción por secado
 
 Para concretos de alta resistencia la contracción por secado final, εcf, se supondrá igual a 0.0006.
 
-fc ’Ec = 2 700
+Ec = 2 700
 
-
+fc ’
 
 \+ 5 000
 
 ; en MPa (11.3)
-
-
 
 11.3.4
 
@@ -17482,13 +18469,11 @@ Deformación diferida
 
 El coeficiente de deformación axial diferida, definido en la sección 1.5.1.6, se supondrá igual a 2.0.
 
-fc ’ Ec = 8 500
+ Ec = 8 500
 
-
+fc ’
 
 \+ 50 000
-
-
 
 ; en kg/cm² 
 
@@ -17508,17 +18493,17 @@ sustituyendo el numerador por 1.6.
 
 En estas Normas se entiende por concreto ligero aquel cuyo peso volumétrico en estado fresco es inferior a 19
 
-fc ’ft = 0.53
+ft = 0.53
 
- ft = 1.67
+fc ’
 
-
+ = 1.67
+
+ ft
 
 ; en MPa (11.4)
 
-fc ’
-
-
+fc ’
 
 ; en kg/cm² 
 
@@ -17526,7 +18511,9 @@ kN/m³ (1.9 t/m³).
 
 Sólo se permite el uso de concreto ligero en elementos secundarios. Su uso en elementos principales de estructuras requiere de la autorización especial de la
 
-fc ’para concretos con agregado grueso calizo. Para concretos con agregado grueso basáltico:
+para concretos con agregado grueso calizo. Para concretos con agregado grueso basáltico:
+
+fc ’
 
 Dirección.
 
@@ -17542,15 +18529,13 @@ Se supondrá que un elemento de concreto ligero reforzado alcanza su resistencia
 
  0.63
 
-
-
 f c ’ 
 
-deformación unitaria del concreto es 0.003Ec/EL, donde 
+deformación unitaria del concreto es 0.003Ec/EL, donde 
 
 f t 
 
-Ec y EL, son, respectivamente, los módulos de elasticidad
+Ec y EL, son, respectivamente, los módulos de elasticidad
 
 del concreto de peso normal clase 1 y ligero de igual resistencia.
 
@@ -17558,7 +18543,9 @@ fc’ y
 
 ft en MPa (kg/cm²).
 
-fc\*En las fórmulas relacionadas con el cálculo de resistencias, aplicables a concreto de peso normal, se usará 1.6ft\* en
+En las fórmulas relacionadas con el cálculo de resistencias, aplicables a concreto de peso normal, se usará 1.6ft\* en
+
+fc\*
 
 El esfuerzo
 
@@ -17568,7 +18555,9 @@ lugar de
 
 siendo ft\* en MPa (0.5ft\* en lugar de f y
 
-fc\*si se usan kg/cm²), la resistencia nominal a tensión
+si se usan kg/cm²), la resistencia nominal a tensión
+
+fc\*
 
 El refuerzo no se doblará con un radio menor que
 
@@ -17576,7 +18565,9 @@ El refuerzo no se doblará con un radio menor que
 
 indirecta obtenida de acuerdo con la sección 1.5.1.3 para concreto clase 2.
 
-fc\*El valor de ft\* que se use no debe ser mayor que
+El valor de ft\* que se use no debe ser mayor que
+
+fc\*
 
 por el diámetro de la barra doblada ni menor que el que señale la respectiva Norma Mexicana de las indicadas en la sección 1.5.2, para la prueba de doblado.
 
@@ -17586,7 +18577,11 @@ en MPa (1.5
 
 Si se desconoce
 
-fc\*fc’en kg/cm²). Si no se
+en kg/cm²). Si no se
+
+fc\*
+
+fc’
 
 ft se sustituirá por 0.38
 
@@ -17594,13 +18589,17 @@ en MPa
 
 conoce ft\* se supondrá igual a 0.31
 
-fc\*en MPa
+en MPa
+
+fc\*
 
 (1.2
 
 fc’ en kg/cm²) en las expresiones de esta sección.
 
-fc\*( en kg/cm²).
+( en kg/cm²).
+
+fc\*
 
 No son aplicables las fórmulas de peraltes mínimos que en elementos de peso normal permiten omitir el cálculo de deflexiones.
 
@@ -17612,13 +18611,13 @@ El refuerzo por cambios volumétricos que se estipula en la sección 5.7 será o
 
 2.35 ft
 
-fc ’(12.1)
+(12.1)
 
- 0.75 ft 
+fc ’
 
-fc ’ 
+ 0.75 ft 
 
- 
+fc ’
 
 y las cuantías requeridas en ese inciso se incrementará en la relación
 
@@ -17658,8 +18657,6 @@ fc\* 1 −   
 
 Los miembros de concreto simple se diseñarán para una resistencia adecuada de acuerdo con estas Normas, usando factores de carga y de resistencia.
 
-   
-
 (13.4)
 
 La resistencia de diseño de miembros estructurales de concreto simple en flexión y carga axial se basarán en una
@@ -17676,17 +18673,13 @@ No se transmitirá tensión a través de bordes externos, juntas de construcció
 
 0.06FR
 
-fc\*
-
-
+fc\*
 
  0.2FR
 
 ; si se usan MPa (13.5)
 
-
-
-fc\*
+fc\*
 
 ; en kg/cm² 
 
@@ -17704,13 +18697,17 @@ relación entre la dimensión menor de la zona cargada
 
 y la mayor)
 
-fc\*fc\*(0.5 + γ) 0.31FR ≤ 0.31FR ;
+(0.5 + γ) 0.31FR ≤ 0.31FR ;
+
+fc\*
+
+fc\*
 
 si se usan MPa (13.6)
 
-
+fc\*
 
-fc\*fc\* 
+fc\*
 
 (0.5 + γ) F ≤ F
 
@@ -17740,19 +18737,15 @@ CONSTRUCCIÓN
 
 Toda cimbra se construirá de manera que resista las acciones a que pueda estar sujeta durante la construcción, incluyendo las fuerzas causadas por la colocación, compactación y vibrado del concreto. Debe ser lo suficientemente rígida para evitar movimientos y deformaciones excesivos; y suficientemente estanca para
 
-fc\*0.53FR
+0.53FR
 
-
-
-
+fc\*
 
  1.7FR
 
 ; si se usan MPa (13.2)
 
-
-
-fc\*
+fc\*
 
 ; en kg/cm² 
 
@@ -17762,11 +18755,11 @@ Inmediatamente antes del colado deben limpiarse los moldes cuidadosamente. Si es
 
 2\) concreto clase 2
 
-fc\*0.38FR ; si se usan MPa (13.3)
+0.38FR ; si se usan MPa (13.3)
 
-
+fc\*
 
-fc\* 
+fc\*
 
 registros en la cimbra para facilitar su limpieza. La cimbra de madera o de algún otro material absorbente debe estar húmeda durante un período mínimo de dos horas antes del colado. Se recomienda cubrir los moldes con algún lubricante para protegerlos y facilitar el descimbrado.
 
@@ -18936,7 +19929,15 @@ Flexión 0.8 0.8
 
 Tensión paralela 0.7 0.7
 
-alela y en 0.70.7Flexión y tensión paralela a la fibra1.00pendicular 0.9o, a través0.9Compresión paralela a la fibraCompresión perpendicular a la fibra0.800.45el plano 0.70.7Cortante paralelo a la fibra0.85Módulo de elasticidad1.00Compresión par
+Compresión par
+
+alela y en 0.7 | 0.7 | Flexión y tensión paralela a la fibra | 1.00
+
+pendicular 0.9 o, a través | 0.9 | Compresión paralela a la fibra Compresión perpendicular a la fibra | 0.80 0.45
+
+el plano 0.7 | 0.7 | Cortante paralelo a la fibra | 0.85
+
+\| | Módulo de elasticidad | 1.00
 
 el plano de las chapas Compresión per
 
@@ -19076,7 +20077,21 @@ c) Q = 1.5 para marcos y armaduras de madera maciza.
 
 Tabla 2.10 Factor de modificación por contenido de humedad en uniones, Jh
 
-Regla general 20.80Reglas especiales 31.00Regla industrial 41.25b) Para valores de módulo de elasticidadRegla general 20.90Reglas especiales 31.00Regla industrial 41.15Condición de la madera cuando se fabrica la junta
+Condición de la madera cuando se fabrica la junta
+
+Regla general 2 | 0.80
+
+Reglas especiales 3 | 1.00
+
+Regla industrial 4 | 1.25
+
+b) Para valores de módulo de elasticidad
+
+Regla general 2 | 0.90
+
+Reglas especiales 3 | 1.00
+
+Regla industrial 4 | 1.15
 
 Seca
 
@@ -19086,7 +20101,15 @@ Húmeda
 
 CH > 18 %
 
-Condición de servicio SecaHúmedaSecaHúmeda pijas en extracciónPernos y pijasClavos 1.0 0.67 0.8 0.67Compresiónparalela a la fibra 1.00.671.00.67Compresión 1.00.670.40.27perpendicular y
+perpendicular y
+
+Condición de servicio Seca | Húmeda | Seca | Húmeda pijas en extracción
+
+Pernos y pijas | | | Clavos 1.0 0.67 0.8 0.67
+
+Compresión paralela a la fibra 1.0 | 0.67 | 1.0 | 0.67
+
+Compresión 1.0 | 0.67 | 0.4 | 0.27
 
 Tabla 2.11 Factor de modificación por grupo de conectores para pernos y pijas1, Jg
 
@@ -19338,7 +20361,11 @@ Cuando la cara de compresión de la viga esté soportada en toda su longitud de 
 
 b) Factor de esbeltez, Cs
 
-Lu db 2El factor de esbeltez, Cs, se determinará con la expresión
+El factor de esbeltez, Cs, se determinará con la expresión
+
+Lu d
+
+b 2
 
 Cs = (3.3)
 
@@ -19356,13 +20383,17 @@ suficiente restricción lateral deberá estar firmemente unida a la viga y a los
 
 φ = 1 − 0.3  
 
- Ck 
+ Ck 
 
 donde
 
 (3.4)
 
-E0.05f fuCk = (3.5)
+Ck = (3.5)
+
+E0.05
+
+f fu
 
 dr Kr = 1 − d
 
@@ -19386,7 +20417,7 @@ Kr = 1 − d (d − d )
 
 (3.10)
 
- Cs  r
+ Cs  r
 
 No se admitirán vigas cuyo factor de esbeltez, Cs, sea superior a 30.
 
@@ -19464,7 +20495,7 @@ Los efectos de esbeltez se tomarán en cuenta a través de la amplificación de 
 
 La longitud sin soporte lateral, Lu, de miembros bajo compresión se tomará como la distancia centro a centro
 
-d 2
+d 2
 
 K = 1 − r 
 
@@ -19472,9 +20503,9 @@ K = 1 − r 
 
 entre soportes laterales capaces de proporcionar una fuerza de restricción lateral por lo menos igual al cuatro por
 
-dr  
+r  
 
- 
+d
 
 b) Recorte en el apoyo en la cara de compresión y er ≥ d
 
@@ -19526,7 +20557,9 @@ k Lu r donde
 
 M1
 
-M≤ 60 − 20
+≤ 60 − 20
+
+M
 
 2
 
@@ -19564,7 +20597,9 @@ c) No se admiten valores de k Lu / r superiores a 120.
 
 C = 0.6 + 0.4 1 ≥
 
-mM
+M
+
+m
 
 2
 
@@ -19658,7 +20693,9 @@ MyR momento resistente de diseño respecto al eje Y.
 
 La resistencia de diseño, NR, de miembros sujetos a
 
-PPu + M xua R M xR
+Pu + M xua R M xR
+
+P
 
 \+ M yua ≤ 1
 
@@ -20086,7 +21123,21 @@ ser tal que el esfuerzo de aplastamiento no sea superior a la resistencia de dis
 
 mm mm pulg.
 
-9512392 (40)13, 16642 ½491 (50)19, 21763589 (60)b) Clavo de alambre estilo grueso (americano)9512441 (45)13, 16642 ½540 (55)19, 21763638 (65)a) Clavo de alambre estilo delgado (comunes)
+a) Clavo de alambre estilo delgado (comunes)
+
+9 | 51 | 2 | 392 (40)
+
+13, 16 | 64 | 2 ½ | 491 (50)
+
+19, 21 | 76 | 3 | 589 (60)
+
+b) Clavo de alambre estilo grueso (americano)
+
+9 | 51 | 2 | 441 (45)
+
+13, 16 | 64 | 2 ½ | 540 (55)
+
+19, 21 | 76 | 3 | 638 (65)
 
 Una hilera de elementos de unión está constituida por:
 
@@ -20136,7 +21187,45 @@ delgada de acero pija.
 
 de placa de acero soldadas
 
-b) D, mmDo, mm12.735315.9454Rondana circular No utilizable para aplicar cargas a tensión al perno o 19.150422.260425.465412.765515.9706Rondana cuadrada Utilizable para aplicar cargas de tensión o en uniones 19.175622.285825.49010Rondana circular de Para cualquier uso, salvo casos en que cargas de 12.7655placa de acero tensión produzca esfuerzos de aplastamiento excesivos 19.1706en la madera. 22.285812.76513Rondana de hierro 15.97516fundido con perfil de Para casos en que se requiera rigidez 19.19019cimacio 22.2100222.5410025Piezas laterales metálicas
+b) Piezas laterales metálicas
+
+D, mm | Do, mm |
+
+12.7 | 35 | 3
+
+15.9 | 45 | 4
+
+Rondana circular No utilizable para aplicar cargas a tensión al perno o 19.1 | 50 | 4
+
+22.2 | 60 | 4
+
+25.4 | 65 | 4
+
+12.7 | 65 | 5
+
+15.9 | 70 | 6
+
+Rondana cuadrada Utilizable para aplicar cargas de tensión o en uniones 19.1 | 75 | 6
+
+22.2 | 85 | 8
+
+25.4 | 90 | 10
+
+Rondana circular de Para cualquier uso, salvo casos en que cargas de 12.7 | 65 | 5
+
+placa de acero tensión produzca esfuerzos de aplastamiento excesivos 19.1 | 70 | 6
+
+en la madera. 22.2 | 85 | 8
+
+12.7 | 65 | 13
+
+Rondana de hierro 15.9 | 75 | 16
+
+fundido con perfil de Para casos en que se requiera rigidez 19.1 | 90 | 19
+
+cimacio 22.2 | 100 | 22
+
+2.54 | 100 | 25
 
 Las piezas laterales metálicas deberán tener un espesor mínimo de 3 mm. Se dimensionarán de manera que sean capaces de resistir las cargas que transmiten.
 
@@ -20220,7 +21309,87 @@ Las resistencias tabuladas corresponden a cargas que actúan perpendicularmente 
 
 Tabla 6.4 Valores de Ppu’ por plano de cortante para cargas paralelas a la fibra con piezas laterales de madera en uniones con pernos, N (kg)
 
-381 432(146)2 001(204)1 785(182)1 177(120)981(100)641 815(185)2 305(235)2 119(216)1 462(149)1 167(119)871 815(185)2 305(235)2 119(216)1 560(159)1 344(137)mayor que 1401 815(185)2 305(235)2 119(216)1 560(159)1 344(137)382 727(278)3 816(389)3 463(353)2 021(206)1 501(153)643 306(337)4 719(481)4 169(425)2 688(274)2 227(227)873 875(395)5 072(517)4 679(477)3 071(313)2 472(252)mayor que 1403 993(407)5 072(517)4 679(477)3 443(351)2 972(303)383 640(371)5 866(598)4 993(509)2 698(275)2 011(205)645 366(547)7 348(749)6 583(671)4 483(457)3 384(345)12.7 875 955(607)8 518(868)7 514(766)4 836(493)4 002(408)1407 142(728)9 064(924)8 358(852)6 092(621)4 827(492)mayor que 1907 142(728)9 064(924)8 358(852)6 151(627)5 307(541)384 562(465)7 348(749)6 249(637)3 384(345)2 521(257)647 681(783)10 713(1 092)9 702(989)5 690(580)4 238(432)878 603(877)11 909(1 214)10 624(1 083)7 142(728)5 768(588)14010 595(1 080)14 205(1 448)13 096(1 335)8 417(858)6 808(694)19011 193(1 141)14 205(1 448)13 096(1 335)9 633(982)7 917(807)mayor que 24011 193(1 141)14 205(1 448)13 096(1 335)9 633(982)8 319(848)385 474(558)8 819(899)7 505(765)4 061(414)3 021(308)649 221(940)14 852(1 514)12 645(1 289)6 838(697)5 101(520)8711 880(1 211)16 020(1 633)14 431(1 471)9 300(948)6 926(706)19.1 14013 881(1 415)20 061(2 045)17 638(1 798)11 213(1 143)9 212(939)19016 147(1 646)20 493(2 089)18 904(1 927)12 959(1 321)10 359(1 056)24016 147(1 646)20 493(2 089)18 904(1 927)13 901(1 417)11 782(1 201)mayor que 29016 147(1 646)20 493(2 089)18 904(1 927)13 901(1 417)12 007(1 224)386 367(649)10 251(1 045)8 721(889)4 719(481)3 522(359)6410 722(1 093)17 266(1 760)14 695(1 498)7 946(810)5 925(604)8714 568(1 485)20 748(2 115)18 816(1 918)10 811(1 102)8 054(821)22.2 14017 589(1 793)24 868(2 535)22 033(2 246)14 411(1 469)11 998(1 223)19020 326(2 072)27 684(2 822)25 535(2 603)16 187(1 650)13 116(1 337)24021 817(2 224)27 684(2 822)25 535(2 603)18 394(1 875)14 597(1 488)mayor que 29021 817(2 224)27 684(2 822)25 535(2 603)18 786(1 915)16 216(1 653)387 279(742)11 733(1 196)9 987(1 018)5 405(551)5 925(604)6412 263(1 250)19 757(2 014)16 814(1 714)9 094(927)6 779(691)8716 667(1 699)26 448(2 696)22 857(2 330)12 361(1 260)9 212(939)25.4 14021 994(2 242)30 499(3 109)27 193(2 772)18 237(1 859)14 823(1 511)19024 790(2 527)35 914(3 661)31 569(3 218)19 993(2 038)16 393(1 671)24028 214(2 876)36 248(3 695)33 432(3 408)22 288(2 272)17 893(1 824)mayor que 29028 557(2 911)36 248(3 695)33 432(3 408)24 594(2 507)19 689(2 007)Diámetro perno Grosor efectivo Coníferas Latifoliadas mm mm Grupo I Grupo II Grupo III Grupo IV
+Diámetro perno Grosor efectivo Coníferas Latifoliadas mm mm Grupo I Grupo II Grupo III Grupo IV
+
+38 | 1 432 | (146) | 2 001 | (204) | 1 785 | (182) | 1 177 | (120) | 981 | (100)
+
+64 | 1 815 | (185) | 2 305 | (235) | 2 119 | (216) | 1 462 | (149) | 1 167 | (119)
+
+87 | 1 815 | (185) | 2 305 | (235) | 2 119 | (216) | 1 560 | (159) | 1 344 | (137)
+
+mayor que 140 | 1 815 | (185) | 2 305 | (235) | 2 119 | (216) | 1 560 | (159) | 1 344 | (137)
+
+38 | 2 727 | (278) | 3 816 | (389) | 3 463 | (353) | 2 021 | (206) | 1 501 | (153)
+
+64 | 3 306 | (337) | 4 719 | (481) | 4 169 | (425) | 2 688 | (274) | 2 227 | (227)
+
+87 | 3 875 | (395) | 5 072 | (517) | 4 679 | (477) | 3 071 | (313) | 2 472 | (252)
+
+mayor que 140 | 3 993 | (407) | 5 072 | (517) | 4 679 | (477) | 3 443 | (351) | 2 972 | (303)
+
+38 | 3 640 | (371) | 5 866 | (598) | 4 993 | (509) | 2 698 | (275) | 2 011 | (205)
+
+64 | 5 366 | (547) | 7 348 | (749) | 6 583 | (671) | 4 483 | (457) | 3 384 | (345)
+
+12.7 87 | 5 955 | (607) | 8 518 | (868) | 7 514 | (766) | 4 836 | (493) | 4 002 | (408)
+
+140 | 7 142 | (728) | 9 064 | (924) | 8 358 | (852) | 6 092 | (621) | 4 827 | (492)
+
+mayor que 190 | 7 142 | (728) | 9 064 | (924) | 8 358 | (852) | 6 151 | (627) | 5 307 | (541)
+
+38 | 4 562 | (465) | 7 348 | (749) | 6 249 | (637) | 3 384 | (345) | 2 521 | (257)
+
+64 | 7 681 | (783) | 10 713 | (1 092) | 9 702 | (989) | 5 690 | (580) | 4 238 | (432)
+
+87 | 8 603 | (877) | 11 909 | (1 214) | 10 624 | (1 083) | 7 142 | (728) | 5 768 | (588)
+
+140 | 10 595 | (1 080) | 14 205 | (1 448) | 13 096 | (1 335) | 8 417 | (858) | 6 808 | (694)
+
+190 | 11 193 | (1 141) | 14 205 | (1 448) | 13 096 | (1 335) | 9 633 | (982) | 7 917 | (807)
+
+mayor que 240 | 11 193 | (1 141) | 14 205 | (1 448) | 13 096 | (1 335) | 9 633 | (982) | 8 319 | (848)
+
+38 | 5 474 | (558) | 8 819 | (899) | 7 505 | (765) | 4 061 | (414) | 3 021 | (308)
+
+64 | 9 221 | (940) | 14 852 | (1 514) | 12 645 | (1 289) | 6 838 | (697) | 5 101 | (520)
+
+87 | 11 880 | (1 211) | 16 020 | (1 633) | 14 431 | (1 471) | 9 300 | (948) | 6 926 | (706)
+
+19.1 140 | 13 881 | (1 415) | 20 061 | (2 045) | 17 638 | (1 798) | 11 213 | (1 143) | 9 212 | (939)
+
+190 | 16 147 | (1 646) | 20 493 | (2 089) | 18 904 | (1 927) | 12 959 | (1 321) | 10 359 | (1 056)
+
+240 | 16 147 | (1 646) | 20 493 | (2 089) | 18 904 | (1 927) | 13 901 | (1 417) | 11 782 | (1 201)
+
+mayor que 290 | 16 147 | (1 646) | 20 493 | (2 089) | 18 904 | (1 927) | 13 901 | (1 417) | 12 007 | (1 224)
+
+38 | 6 367 | (649) | 10 251 | (1 045) | 8 721 | (889) | 4 719 | (481) | 3 522 | (359)
+
+64 | 10 722 | (1 093) | 17 266 | (1 760) | 14 695 | (1 498) | 7 946 | (810) | 5 925 | (604)
+
+87 | 14 568 | (1 485) | 20 748 | (2 115) | 18 816 | (1 918) | 10 811 | (1 102) | 8 054 | (821)
+
+22.2 140 | 17 589 | (1 793) | 24 868 | (2 535) | 22 033 | (2 246) | 14 411 | (1 469) | 11 998 | (1 223)
+
+190 | 20 326 | (2 072) | 27 684 | (2 822) | 25 535 | (2 603) | 16 187 | (1 650) | 13 116 | (1 337)
+
+240 | 21 817 | (2 224) | 27 684 | (2 822) | 25 535 | (2 603) | 18 394 | (1 875) | 14 597 | (1 488)
+
+mayor que 290 | 21 817 | (2 224) | 27 684 | (2 822) | 25 535 | (2 603) | 18 786 | (1 915) | 16 216 | (1 653)
+
+38 | 7 279 | (742) | 11 733 | (1 196) | 9 987 | (1 018) | 5 405 | (551) | 5 925 | (604)
+
+64 | 12 263 | (1 250) | 19 757 | (2 014) | 16 814 | (1 714) | 9 094 | (927) | 6 779 | (691)
+
+87 | 16 667 | (1 699) | 26 448 | (2 696) | 22 857 | (2 330) | 12 361 | (1 260) | 9 212 | (939)
+
+25.4 140 | 21 994 | (2 242) | 30 499 | (3 109) | 27 193 | (2 772) | 18 237 | (1 859) | 14 823 | (1 511)
+
+190 | 24 790 | (2 527) | 35 914 | (3 661) | 31 569 | (3 218) | 19 993 | (2 038) | 16 393 | (1 671)
+
+240 | 28 214 | (2 876) | 36 248 | (3 695) | 33 432 | (3 408) | 22 288 | (2 272) | 17 893 | (1 824)
+
+mayor que 290 | 28 557 | (2 911) | 36 248 | (3 695) | 33 432 | (3 408) | 24 594 | (2 507) | 19 689 | (2 007)
 
 6.4
 
@@ -21072,7 +22241,9 @@ La resistencia de diseño se determinará con base en la información estadísti
 
 f p
 
-pf p \* = 1 + 2.5 c (2.1)
+f p \* = 1 + 2.5 c (2.1)
+
+p
 
 donde
 
@@ -21128,7 +22299,9 @@ La resistencia de diseño será
 
 f j
 
-jf j \* = 1 + 2.5 c
+f j \* = 1 + 2.5 c
+
+j
 
 donde
 
@@ -21208,7 +22381,9 @@ En la tabla 2.4 se muestran las relaciones volumétricas recomendadas entre los 
 
 Tabla 2.4 Proporcionamientos, en volumen,
 
-1 — 0 a ¼No menos
+No menos
+
+1 — 0 a ¼
 
 I de 2.25 ni
 
@@ -21258,7 +22433,9 @@ Concreto 1 0 a 0.1 2.25 a 3 1 a 2
 
 En la elaboración de concretos, concretos de relleno y morteros de relleno se podrán usar aditivos que mejoren la
 
-cargtrabajabilidad y que cumplan con los requisitos
+trabajabilidad y que cumplan con los requisitos
+
+\| carg
 
 especificados en la norma NMX-C-255. No deberán usarse a
 
@@ -21308,7 +22485,9 @@ Factor correctivo 0.75 0.90 1.00 1.05
 
 1 Para relaciones altura a espesor intermedias se interpolará linealmente.
 
-mLa resistencia de diseño a compresión se calculará como
+La resistencia de diseño a compresión se calculará como
+
+m
 
 f \* = fm
 
@@ -21396,7 +22575,15 @@ Tipo de pieza Mortero Mortero Mortero
 
 I II III
 
-1.5 (15)1.5 (15)1.5 (15)4 (40)4 (40)3 (30)2 (20)1.5 (15)1.5 (15)2 (20)1.5 (15)1.5 (15)Tabique de barro recocido (fp\* ≥ 6 MPa, 60 kg/cm²)
+Tabique de barro recocido (fp\* ≥ 6 MPa, 60 kg/cm²)
+
+1.5 (15) | 1.5 (15) | 1.5 (15)
+
+4 (40) | 4 (40) | 3 (30)
+
+2 (20) | 1.5 (15) | 1.5 (15)
+
+2 (20) | 1.5 (15) | 1.5 (15)
 
 Tabique de barro con huecos verticales (fp\* ≥ 12 MPa, 120 kg/cm²)
 
@@ -21492,7 +22679,11 @@ elaboración, curado, transporte, almacenamiento, cabeceado y procedimiento de e
 
 (fp\* ≥ 10 MPa, 100 kg/cm²) II y III 0.2 (2)
 
-fm \*fm \*1 Cuando el valor de la tabla sea mayor que
+1 Cuando el valor de la tabla sea mayor que
+
+fm \*
+
+fm \*
 
 La determinación se hará sobre un mínimo de nueve
 
@@ -21630,7 +22821,9 @@ FR = 0.3 para muros no confinados ni reforzados interiormente (Cap. 7).
 
 3.1.4.2 En muros sujetos a flexocompresión en su plano o a flexocompresión fuera de su plano
 
-PRPara muros confinados (Cap. 5) o reforzados interiormente (Cap. 6).
+Para muros confinados (Cap. 5) o reforzados interiormente (Cap. 6).
+
+PR
 
 3.1.4.3
 
@@ -21666,7 +22859,9 @@ Pu ≤ 3
 
 deformación de la mampostería, ésta se supondrá lineal hasta la falla.
 
-uP > PR
+P > PR
+
+u
 
 FR = 0.6 si 3
 
@@ -21748,7 +22943,13 @@ b) Los momentos flexionantes debidos a la excentricidad con que se transmite la 
 
 donde t es el espesor de la mampostería del muro y b es longitud de apoyo de una losa soportada por el muro (fig. 3.1).
 
-t b ecPlosa losa muro
+t
+
+b ec
+
+Plosa losa
+
+muro
 
 Figura 3.1 Excentricidad de la carga vertical
 
@@ -21791,8 +22992,6 @@ Análisis por cargas laterales
 Para determinar las fuerzas y momentos internos que
 
 FE = 1 −
-
-
 
 donde
 
@@ -21842,8 +23041,6 @@ castillos intermedios, se deberá evaluar el comportamiento
 
  30 t 
 
- 
-
 L’  L’
 
 (3.3)
@@ -21856,15 +23053,47 @@ transversalmente al muro (fig. 3.2).
 
 correspondiente.
 
-LPPP
+L
+
+P
+
+P
+
+P
 
 Figura 3.2 Restricción a la deformación lateral
 
-vigas con extremos rígidos dentro del ancho del murotlosa contrabe o dala4t losa4t losat losasólo losa3t losaancho equivalente
+ancho equivalente
+
+vigas con extremos rígidos dentro del ancho del muro
+
+t
+
+losa con
+
+trabe o dala
+
+4t losa
+
+4t losa
+
+t losa
+
+sólo losa
+
+3t losa
 
 incluir pretiles
 
-muromuromuromuro(sección transformada)
+(sección transformada)
+
+muro
+
+muro
+
+muro
+
+muro
 
 columnas ubicadas en el centro del muro y con las propiedadel del mismo
 
@@ -21890,7 +23119,17 @@ Si se usan muros de mampostería y de concreto se deberán considerar las difere
 
 dirección de análisis
 
-dirección de análisis t≤6ttPLANTA≤6t
+≤6t
+
+dirección de análisis
+
+t
+
+≤6t
+
+t
+
+PLANTA
 
 ≤6t
 
@@ -21924,13 +23163,9 @@ FAE
 
 \= 1.33
 
-
-
 L 2
 
-H
-
-
+H
 
 H
 
@@ -21974,7 +23209,27 @@ Los planos de construcción deberán tener figuras o notas con los detalles del 
 
 3.3.2 Tamaño del acero de refuerzo
 
-3.3.2.1 Dirección del análisisYFA Ei ATies iFA Ei+1 ATi+1XX i+1centro de cortanteX i del entrepiso jEntrepiso jDiámetro del acero de refuerzo longitudinal
+3.3.2.1 Diámetro del acero de refuerzo longitudinal
+
+Dirección del análisis
+
+Y
+
+FA Ei ATi
+
+es i
+
+FA Ei+1 ATi+1
+
+X
+
+X i+1
+
+centro de cortante
+
+X i del entrepiso j
+
+Entrepiso j
 
 El diámetro de la barra más gruesa no deberá exceder de la mitad de la menor dimensión libre de una celda. En castillos y dalas, el diámetro de la barra más gruesa no deberá exceder de un sexto de la menor dimensión (fig. 3.8).
 
@@ -21982,9 +23237,15 @@ El diámetro de la barra más gruesa no deberá exceder de la mitad de la menor 
 
 El diámetro del refuerzo horizontal no será menor que
 
-B j3.5 mm ni mayor que tres cuartas partes del espesor de la junta (ver sección 9.2.2.1) (fig. 3.8).
+3.5 mm ni mayor que tres cuartas partes del espesor de la junta (ver sección 9.2.2.1) (fig. 3.8).
 
-iX=1 Fi AE Ai Ti∑nes, j = n
+B j
+
+es, j = n
+
+iX=1 Fi AE Ai Ti
+
+n
 
 F
 
@@ -21998,25 +23259,33 @@ Colocación y separación del acero de refuerzo longitudinal
 
 3.3.3.1 Distancia libre entre barras
 
-∑
-
 i =1
 
 AEi ATi
 
 La distancia libre entre barras paralelas, empalmes de
 
-L1Figura 3.6 Requisito para considerar distribución simétrica de muros en una dirección
+Figura 3.6 Requisito para considerar distribución simétrica de muros en una dirección
+
+L1
 
 barras, o entre barras y empalmes, no será menor que el diámetro nominal de la barra más gruesa, ni que 25 mm (fig. 3.8).
 
-L 3 LDirección del análisisL 2L 1+L 2≈0.5L L 3≈0.5L
+L 1+L 2≈0.5L L 3≈0.5L
+
+L 3 L
+
+Dirección del análisis
+
+L 2
 
 Figura 3.7 Requisito sobre muros de carga perimetrales paralelos
 
 db “½ dimensión de la celda
 
-pieza(3.3.2.1)
+(3.3.2.1)
+
+pieza
 
 junta de mortero
 
@@ -22086,7 +23355,9 @@ refuerzo horizontal
 
 ≥ d b (3.3.4.3)
 
-decastillo ≥t
+castillo ≥t
+
+de
 
 (5.1.1.c)
 
@@ -22118,7 +23389,13 @@ hc ≥ t
 
 25 mm
 
-ancho de castillo t 25 mmdb
+db
+
+ancho de castillo
+
+t
+
+25 mm
 
 ≥ db
 
@@ -22142,11 +23419,21 @@ refuerzo horizontal
 
 PLANTA
 
-PLANTAref. longitudinal ≥20 mm ≥20 mm
+ref. longitudinal ≥20 mm ≥20 mm
 
-≥6 mmse (3.3(3.3.4.1)
+PLANTA
 
-≥ 6 mmp. ≥db
+(3.3.4.1)
+
+≥6 mm
+
+se (3.3
+
+db
+
+≥ 6 mm
+
+p. ≥
 
 25 mm
 
@@ -22242,7 +23529,11 @@ El refuerzo horizontal colocado en juntas de mortero (5.4.3 y 6.4.3) deberá ser
 
 db
 
-(3.3.5.1)180°db
+db
+
+(3.3.5.1)
+
+180°
 
 estribo
 
@@ -22254,7 +23545,11 @@ estribo
 
 long. = 6 db
 
-long. =grapa35 mm
+35 mm
+
+long. =
+
+grapa
 
 6 db
 
@@ -22268,11 +23563,19 @@ Si la carga axial de diseño, Pu, que obra sobre el muro es de tensión o nula, 
 
 Figura 3.9 Dobleces del refuerzo
 
-rodear bordesDetalle 1
+Detalle 1
 
-PLANTADetallecastillo exterior
+rodear bordes
 
-piezaCORTE
+castillo exterior
+
+PLANTA
+
+Detalle
+
+CORTE
+
+pieza
 
 PLANTA
 
@@ -22286,9 +23589,29 @@ Mortero tipo I
 
 f j \*≤ 12.6 MPa (126 kg/cm²
 
-≤mortero Shrefuerzo en forma deletra C2 veces laseparación≤de alambresverticales≤ 15 mm (5.4.4.1)
+≤ 15 mm (5.4.4.1)
 
-tpieza huecaSección crítica si Pu es de tensión o nula castillo interior
+mortero
+
+Sh
+
+refuerzo en forma de
+
+letra C
+
+2 veces la
+
+separación
+
+≤de alambres
+
+verticales
+
+Sección crítica si Pu es de tensión o nula castillo interior
+
+t
+
+pieza hueca
 
 CORTE
 
@@ -22312,7 +23635,9 @@ malla que no se puede doblar
 
 ≤50 mm
 
-concreto≤2 alambres
+≤2 alambres
+
+concreto
 
 Opción: anclar en
 
@@ -22384,7 +23709,11 @@ indicados en los Capítulos 5 y 6, según corresponda.
 
 Se deberá evitar la posibilidad de volteo del muro perpendicularmente a su plano. Para lograrlo, se diseñará y detallará la unión entre el marco y el muro diafragma o bien se reforzará el muro con castillos o refuerzo interior (fig. 4.1). La resistencia a flexión perpendicular al plano del muro se calculará de acuerdo con la sección 3.1.6.
 
-Solución 2mmSolución 1
+Solución 1
+
+Solución 2
+
+mm
 
 Los muros se construirán e inspeccionarán como se indica en los Capítulos 9 y 10, respectivamente.
 
@@ -22394,7 +23723,9 @@ Las fuerzas de diseño, en el plano y perpendiculares al muro, se obtendrán del
 
 f ≥ 100
 
-elementos para evitar el volteoCORTE
+CORTE
+
+elementos para evitar el volteo
 
 castillos o refuerzo interior
 
@@ -22410,7 +23741,9 @@ dala en todo extremo de muro
 
 dala en pretiles
 
-separación de dalas “ 3 m≥ 500 mm
+≥ 500 mm
+
+separación de dalas “ 3 m
 
 losa
 
@@ -22472,15 +23805,33 @@ Es la que está reforzada con castillos y dalas. Para ser considerados como conf
 
 ≥t
 
-dalatpiezahc≥t
+hc≥t
+
+dala
+
+t
+
+pieza
 
 200 mm
 
 ≥100 mm
 
-(5.1.1.b y6.1.2.2.a)tpieza
+(5.1.1.b y
 
-≥100 mmtpiezaELEVACIÓN
+6.1.2.2.a)
+
+t
+
+pieza
+
+ELEVACIÓN
+
+≥100 mm
+
+t
+
+pieza
 
 estribo
 
@@ -22496,13 +23847,25 @@ S ≥ 1.5 t
 
 dala
 
-castilloELEVACIÓN
+ELEVACIÓN
+
+castillo
 
 f y hc
 
-200 mmS “ 1.5 t(5.1.1.g)(5.1.1.g)
+(5.1.1.g)
 
-dalapieza≥t ≥100 mm
+200 mm
+
+S “ 1.5 t
+
+(5.1.1.g)
+
+≥t ≥100 mm
+
+dala
+
+pieza
 
 pieza
 
@@ -22514,23 +23877,31 @@ cargas laterales y verticales. En cualquier caso, estará formado por lo menos d
 
 f c ’
 
-hc≥t (5.1.1.b y
+(5.1.1.b y
+
+hc≥t
 
 6.1.2.2.a)
 
 As = 0.2 t 2
 
-fy
+y
+
+f
 
 (5.1)
 
 t
 
-S200 mm
+200 mm
+
+S
 
 ≥ 1.5 t
 
-t t
+t
+
+t
 
 ELEVACIÓN
 
@@ -22552,29 +23923,29 @@ g) Los castillos y dalas estarán reforzados transversal- mente por estribos cer
 
 menos igual a la calculada con la ec. 5.2
 
-dala A = 10 000 s
+A = 10 000 s
 
-fhsc
+dala
+
+sc
+
+f
+
+h
 
 y c
 
 ; si se usan MPa y mm (5.2)
 
-castillo200 mm
+200 mm
 
-
+castillo
 
- Asc =
-
-
+ Asc =
 
 1000 s
 
 f y hc
-
-
-
-
 
 ; si se usan kg/cm² y cm 
 
@@ -22626,7 +23997,15 @@ Cuando sean aplicables los requisitos del método simplificado de diseño sísmi
 
 5.3.1 Resistencia a compresión de muros confinados
 
-Refuerzo en aberturas si > dimensión¼ separación de castillos600 mmabertura que no requiere refuerzoLa carga vertical resistente, PR
+La carga vertical resistente, PR
+
+Refuerzo en aberturas si > dimensión
+
+¼ separación de castillos
+
+600 mm
+
+abertura que no requiere refuerzo
 
 , se calculará como:
 
@@ -22656,10 +24035,6 @@ Las fuerzas y momentos de diseño se obtendrán a partir de los análisis indica
 
 La resistencia ante cargas verticales y laterales de un muro de mampostería confinada deberá revisarse para el efecto de carga axial, la fuerza cortante, de momentos flexionantes en su plano y, cuando proceda, también para momentos flexionantes normales a su plano principal de flexión. En la revisión ante cargas laterales sólo se
 
-
-
- 
-
  PR =FR FE (fm\* + 4) AT , si se usan kg/cm² y cm² 
 
 5.3.2 Resistencia a flexocompresión en el plano del muro
@@ -22674,7 +24049,9 @@ Para muros con barras longitudinales colocadas simétricamente en sus castillos 
 
 El momento flexionante resistente de diseño de la sección, d
 
-d' MR, se calculará de acuerdo con las ecuaciones (fig. 5.4)
+MR, se calculará de acuerdo con las ecuaciones (fig. 5.4)
+
+d'
 
 PR
 
@@ -22682,7 +24059,9 @@ MR = FR Mo + 0.3 Pu d ; si 0 ≤ Pu ≤ 3
 
 (5.5)
 
- P 1 − u  PR
+1 − u  PR
+
+ P 
 
 castillo Tensión
 
@@ -22694,7 +24073,17 @@ donde
 
 (5.6) Pu
 
-(ec. 5.6)(ec. 5.5)FR MOMuinterpolaciónPR
+PR
+
+(ec. 5.6)
+
+(ec. 5.5)
+
+FR MO
+
+Mu
+
+interpolación
 
 Mo = As fy d’ resistencia a flexión pura del muro;
 
@@ -22724,7 +24113,15 @@ El factor de resistencia, FR, se tomará igual a 0.7 (sección 3.1.4.3).
 
 (5.3.1)
 
-13FR =0.8FR =0.6PR
+PR
+
+1
+
+3
+
+FR =0.8
+
+FR =0.6
 
 0
 
@@ -22750,7 +24147,7 @@ La resistencia a compresión diagonal de la mampostería para diseño, vm\*, no 
 
 η =  0.6 ;
 
- 0.2 ;
+ 0.2 ;
 
 si ph
 
@@ -22906,7 +24303,9 @@ a) La suma de la cuantía de acero de refuerzo horizontal, ph, y vertical, pv, n
 
 A = 0.2 fc ’ t 2
 
-sf y
+f y
+
+s
 
 (6.3)
 
@@ -22922,7 +24321,9 @@ A = 10 000 s
 
 sc f h
 
-hp = Ash ;
+p = Ash ;
+
+h
 
 p = Asv
 
@@ -22932,19 +24333,15 @@ sh t
 
 sv t ; (6.2)
 
-
+ Asc =
 
-v Asc =
+v
 
 1000 s 
-
-
 
 Ash área de acero de refuerzo horizontal que se colocará a una separación vertical sh (fig. 6.1); y
 
  f y hc
-
-
 
 ; si se usan kg/cm² y cm 
 
@@ -22964,7 +24361,9 @@ separación “3m Sv
 
 t
 
-Sv“6t
+6t
+
+Sv“
 
 800 mm
 
@@ -23014,7 +24413,25 @@ Las barras de refuerzo horizontal y vertical deberán cumplir con la sección 3.
 
 “3 m
 
-SvAsv(6.1.1)t(6.1.7)1.7)Ash(6.1.1)ShELEVACIÓN DETALLE 1
+ELEVACIÓN DETALLE 1
+
+Sv
+
+Asv
+
+(6.1.1)
+
+t
+
+(6.1.7)
+
+1.7)
+
+Ash
+
+(6.1.1)
+
+Sh
 
 H
 
@@ -23022,7 +24439,9 @@ t ≥
 
 6 hiladas
 
-Sh“600 mm
+600 mm
+
+Sh“
 
 (6.4.3.2)
 
@@ -23046,8 +24465,6 @@ t≥
 
 st
 
-
-
  Ast =
 
 FR
@@ -23056,11 +24473,11 @@ VmR +VsR
 
 L f y
 
-t s 
+t s 
 
 (6.5)
 
- 4FR L f y 
+ 4FR L f y 
 
 Figura 6.1 Requisitos para mampostería con refuerzo interior
 
@@ -23068,7 +24485,13 @@ b) Deberá colocarse por lo menos una barra No. 3 (9.5 mm de diámetro) con esfu
 
 donde Ast está en mm² (cm²), VmR y VsR, en N (kg), son las fuerzas cortantes resistidas por la mampostería y el refuerzo horizontal, si aplica, FR se tomará igual a 0.7, t y L son el espesor y longitud del muro transversal en mm (cm), y fy es el refuerzo especificado de fluencia de los dispositivos o conectores, en MPa (kg/cm²). La separación s no deberá exceder de 300 mm.
 
-S≥300 mmPLANTAAstRefuerzo vertical en pretiles y horizontal en pretiles mayores a 500 mm
+Refuerzo vertical en pretiles y horizontal en pretiles mayores a 500 mm
+
+S≥300 mm
+
+PLANTA
+
+Ast
 
 (6.1.8)
 
@@ -23124,9 +24547,9 @@ revisar por flexión en el plano los muros que posean una relación altura total
 
 6.3 Resistencia a compresión y flexocompresión en el plano del muro
 
- 
+1 −  R
 
-Pu P1 −  R
+Pu P
 
 MR = (1.5FR Mo + 0.15 PR d)  PR  ; si Pu > 3
 
@@ -23152,15 +24575,7 @@ PR = FRFE (fm\* +0.7) AT ≤ 1.25FR FE fm\* AT
 
 si se usan MPa y mm² (6.7)
 
-
-
-
-
  PR = FRFE (fm\* +7) AT ≤ 1.25FR FE fm\* AT
-
-
-
-
 
 si se usan kg/cm² y cm² 
 
@@ -23240,7 +24655,7 @@ VsR = FR η ph fyh AT (6.12)
 
 El factor de eficiencia del refuerzo horizontal, η, se determinará con el criterio siguiente:
 
-6.4.3 Fuerza cortante resistida por el acero de
+6.4.3 Fuerza cortante resistida por el acero de
 
 η =  0.6 ;
 
@@ -23314,7 +24729,9 @@ Cuando sean aplicables los requisitos del método simplificado de diseño sísmi
 
 Se deberán suministrar al menos dos barras o alambres de acero de refuerzo continuos en la longitud de los muros colocados en la unión de éstos con los sistemas de piso y techo. El área total se calculará con la ec. 7.1, multiplicando el resultado por la altura libre del muro, H, y dividiéndolo por la separación entre el refuerzo vertical, sv.
 
-sA = 2 VmR H
+A = 2 VmR H
+
+s
 
 exceda de tres niveles y la relación altura total a longitud
 
@@ -23370,7 +24787,9 @@ intersección de muros y a cada 4 m con al menos dos barras o alambres de acero 
 
 mampos-
 
-t tería
+tería
+
+t
 
 estribo
 
@@ -23392,9 +24811,13 @@ As =
 
 (7.1)
 
-t ≥50 mm
+≥50 mm
 
-tdonde VmR y FR se tomarán de la sección 7.5.
+t
+
+donde VmR y FR se tomarán de la sección 7.5.
+
+t
 
 Las barras deberán estar adecuadamente ancladas para alcanzar su esfuerzo especificado de fluencia, fy.
 
@@ -23536,8 +24959,6 @@ AT 1 −
 
 2 e 
 
-
-
 más de 25 (2500) hasta 30 (3000)
 
 más de 30 (3000) hasta 40 (4000)
@@ -23546,7 +24967,7 @@ más de 30 (3000) hasta 40 (4000)
 
 6.0
 
-m  t 
+m  t 
 
 (8.1)
 
@@ -23660,7 +25081,15 @@ En muros con piezas huecas y multiperforadas sólo se rellenarán las celdas de 
 
 No se permite doblar el refuerzo una vez iniciada la colocación del mortero o concreto.
 
-(9.2.2.3)refuerzo o ductopieza huecapieza multiperforadarellenar ambas celdas
+rellenar ambas celdas
+
+(9.2.2.3)
+
+refuerzo o ducto
+
+pieza hueca
+
+pieza multiperforada
 
 9.2.2.2 Aparejo
 
@@ -24190,7 +25619,19 @@ La fuerza lateral cíclica alternada se aplicará de modo que su distribución s
 
 Durante los ensayes se llevará, al menos, un registro gráfico que defina la curva carga lateral–distorsión, uno fotográfico del espécimen al término de cada pareja de ciclos a misma distorsión y uno escrito con la fecha de prueba, operador y la información de los sucesos relevantes ocurridos durante el ensaye, tales como agrietamientos, desconchamientos, fracturas, ruidos, fugas de aceite, y otros.
 
-controlado por controlado por distorsión carga 0.010.008 0.006 0.0040.002CiclosCarga lateral
+Carga lateral
+
+controlado por controlado por distorsión carga
+
+0.01
+
+0.008
+
+0.006 0.004
+
+0.002
+
+Ciclos
 
 Carga 3
 
@@ -24206,13 +25647,25 @@ A.8.5
 
 Tipo, localización y propósito de los sensores usados en la instrumentación. Se deberán incluir, si aplica, las características del sistema de captura de datos. Se presentarán fotos y figuras.
 
-A.8.6 incrementos de 0.002Gráfica de la historia de distorsiones aplicada al espécimen.
+A.8.6 Gráfica de la historia de distorsiones aplicada al espécimen.
+
+incrementos de 0.002
 
 A.8.7 Descripción del desempeño observado durante los experimentos, con fotos del espécimen inmediatamente después de algún suceso relevante. Al menos se incluirán fotos correspondientes al primer agrietamiento inclinado, a la formación de un patrón estable de agrietamiento, a la
 
 Carga 1 = 0.25 veces la carga calculada de agrietamiento o fluencia Carga 2 = 0.5 veces la carga calculada de agrietamiento o fluencia Carga 3 = carga de agrietamiento o primera fluencia (experimental)
 
-envolventeCarga envolvente de laslateral repeticiones de cicloEjemplo decurva de histéresisDistorsión, θ
+envolvente
+
+Carga envolvente de las
+
+lateral repeticiones de ciclo
+
+Ejemplo de
+
+curva de histéresis
+
+Distorsión, θ
 
 Figura A.1 Historia de carga y curva carga
 
@@ -24268,7 +25721,15 @@ Carga lateral
 
 Rigidez de ciclo
 
-Carga 1er ciclo lateralRigidez1 de cicloθRigidez 1er ciclo
+Rigidez 1er ciclo
+
+Carga 1er ciclo lateral
+
+Rigidez
+
+1 de ciclo
+
+θ
 
 Rmáx≤λR
 
@@ -24286,7 +25747,7 @@ repeticiones de ciclo
 
 0.006, para piezas macizas
 
-≥0.004. para piezas huecas
+0.004. para piezas huecas
 
 0.1 Rig. 1er ciclo, piezas macizas
 
@@ -24304,7 +25765,7 @@ repeticiones de ciclo
 
 0.004
 
-≤0.006 para piezas macizas
+0.006 para piezas macizas
 
 0.004 para piezas huecas
 
@@ -24358,11 +25819,11 @@ NORMAS TÉCNICAS COMPLEMENTARIAS PARA DISEÑO Y CONSTRUCCIÓN DE ESTRUCTURAS MET
 
 Muoy,
 
+uox y
 
+M
 
-Muox y
-
-
+M
 
 3.4.3
 
@@ -24376,11 +25837,11 @@ Dimensionamiento de columnas que forman parte
 
 Muox, Muoy,
 
+uox y
 
+M
 
-Muox y
-
-
+M
 
 2.3.6.1 Anchos efectivos de elementos planos
 
@@ -24708,13 +26169,13 @@ Qn resistencia nominal de un conector de cortante, N (kg)
 
 R resistencia de diseño de remaches, tornillos y barras
 
-M\*
+M
 
 uox ,
 
+uoy
 
-
-Muoy
+M
 
 momentos de diseño amplificados que
 
@@ -24882,7 +26343,7 @@ pc suma de momentos en las columnas que
 
 concurren en un nudo, N-mm (kg-cm)
 
-ΣM\*
+ΣM
 
 py suma de momentos en las vigas que concurren en un nudo, N-mm (kg-cm)
 
@@ -24914,7 +26375,19 @@ entidad de acreditación reconocida en los términos de la Ley Federal sobre Met
 
 En los Capítulos 5 (Conexiones) y 6 (Estructuras dúctiles) se incluyen recomendaciones adicionales.
 
-seño los valores reportados en.3453 5154854 920de los productos laminados.B-284 A5722902 9504144 220ral3453 5154504 5704144 2205155 270Acero estructural.4504 5705505 620Acero estructural con límite de fluencia mínimo de 290 MPaA9923453 515450 a6204 570 a6 330Los valores del esfuerzo de fluencia, Fy, y de ruptura en tensión, Fu, que se utilizarán en el diseño, serán los mínimos especificados en la norma correspondiente. No se emplearán en el di
+Los valores del esfuerzo de fluencia, Fy, y de ruptura en tensión, Fu, que se utilizarán en el diseño, serán los mínimos especificados en la norma correspondiente. No se emplearán en el di
+
+seño los valores reportados en | . | 345 | 3 515 | 485 | 4 920
+
+de los productos laminados. | B-284 A572 | 290 | 2 950 | 414 | 4 220
+
+ral | | 345 | 3 515 | 450 | 4 570
+
+\| | 414 | 4 220 | 515 | 5 270
+
+Acero estructural. | | 450 | 4 570 | 550 | 5 620
+
+Acero estructural con límite de fluencia mínimo de 290 MPa | A992 | 345 | 3 515 | 450 a 620 | 4 570 a 6 330
 
 certificados de ensayes
 
@@ -25188,13 +26661,15 @@ B2 =
 
 (1.4)
 
-M\*
+M
 
 uo = B1 (Mti + B2 Mtp) (1.2)
 
 1 −
 
-ΣPE2 / Q
+E2 / Q
+
+ΣP
 
 (1.5)
 
@@ -25558,21 +27033,37 @@ No Compactas
 
 compresión; elementos comprimidos soportados a lo largo de uno solo de los bordes longitudinales
 
-E/FyE/FyAtiesadores de trabes armadas, soportados a lo largo de un solo borde longitudinal
+Atiesadores de trabes armadas, soportados a lo largo de un solo borde longitudinal
+
+E/Fy
+
+E/Fy
 
 — — — — — — 0.45
 
-E/FyE/Fy— — — — — — 0.56
+— — — — — — 0.56
 
-E/FyAlmas de secciones T — — — 0.38
+E/Fy
 
-E/FyE/FyPatines de secciones I, H o T, en
+E/Fy
+
+Almas de secciones T — — — 0.38
+
+E/Fy
+
+Patines de secciones I, H o T, en
+
+E/Fy
+
+E/Fy
 
 0.77
 
 flexión 0.32
 
-E/FyPatines de secciones I o H, en
+Patines de secciones I o H, en
+
+E/Fy
 
 0.38
 
@@ -25586,11 +27077,19 @@ compresión pura; placas que sobresalen de miembros comprimidos
 
 0.58
 
-E/FyE/FyE/FyPatines de canales — — — — — — 0.58
+Patines de canales — — — — — — 0.58
+
+E/Fy
+
+E/Fy
+
+E/Fy
 
 Patines de secciones en cajón,
 
-E/Fylaminadas o soldadas, en flexión;
+laminadas o soldadas, en flexión;
+
+E/Fy
 
 cubreplacas entre líneas de remaches, tornillos o soldaduras, atiesadores soportados a lo largo de los dos bordes paralelos a la fuerza
 
@@ -25614,9 +27113,17 @@ E/Fy
 
 1.47
 
-E/FyE/FyE/Fy1.47
+1.47
 
-E/FyAlmas en flexión 2.45
+E/Fy
+
+E/Fy
+
+E/Fy
+
+Almas en flexión 2.45
+
+E/Fy
 
 3.71
 
@@ -25626,39 +27133,39 @@ Almas flexocomprimidas 2
 
 2.45
 
-
+1 − 0.4
 
-EFy1 − 0.4
+E
 
-
+Fy
 
 Pu 
 
-Py 
+Py 
 
 3.75
 
-
+1 − 0.6
 
-EFy1 − 0.6
+E
 
-
+Fy
 
 Pu 
 
-Py 
+Py 
 
 5.6
 
-
+1 − 0.74
 
-EFy1 − 0.74
+E
 
-
+Fy
 
 Pu 
 
-Py 
+Py 
 
 Secciones circulares huecas en compresión axial 3
 
@@ -25730,9 +27237,15 @@ donde | | | |
 
 ρ = (1 – 0.22 /λ) /λ | (2.9)
 
-fEλ =1.052  b 
+1.052  b 
 
-k 
+f
+
+E
+
+λ =
+
+k
 
 t
 
@@ -25846,7 +27359,11 @@ FR factor de resistencia, igual a 0.9;
 
 At área total de la sección transversal de la columna;
 
-K L Fyr π ² Eλ parámetro de esbeltez, que vale
+λ parámetro de esbeltez, que vale
+
+K L Fy
+
+r π ² E
 
 λ = (3.4)
 
@@ -25856,7 +27373,11 @@ n coeficiente adimensional, que tiene alguno de los valores siguientes:
 
 Los estados límite de pandeo por torsión o por flexotorsión deben revisarse en miembros comprimidos de sección transversal con uno o ningún eje de simetría, tales como ángulos y tés, o con dos ejes de simetría pero muy baja rigidez torsional, como las secciones en forma de cruz y las hechas con placas muy delgadas.
 
-FyFeCuando la sección transversal de la columna es tipo 1, 2 ó 3, la resistencia de diseño, Rc, se determina con la ec. 3.3, con n = 1.4 y FR = 0.85, sustituyendo λ por λe, dada por
+Cuando la sección transversal de la columna es tipo 1, 2 ó 3, la resistencia de diseño, Rc, se determina con la ec. 3.3, con n = 1.4 y FR = 0.85, sustituyendo λ por λe, dada por
+
+Fy
+
+Fe
 
 1\) Columnas de sección transversal H o I, laminadas y flexionadas alrededor de cualquiera de sus ejes de simetría, o hechas
 
@@ -25870,7 +27391,9 @@ donde Fe es el menor de los esfuerzos críticos de pandeo elástico por torsión
 
 a) Columnas de sección transversal con dos ejes de simetría:
 
-xhueca, laminadas en caliente o formadas en
+hueca, laminadas en caliente o formadas en
+
+x
 
  π 2 E Ca  1
 
@@ -25898,9 +27421,9 @@ la sección 2.3.1: n = 2.0.
 
 Fey + Fez 
 
-
+(3.7)
 
-1 − 4 Fey Fez H ( Fey + Fez )2(3.7)
+1 − 4 Fey Fez H ( Fey + Fez )2
 
 2\) Columnas de sección transversal H o I,
 
@@ -25909,8 +27432,6 @@ laminadas o hechas con tres placas soldadas
 Fe = 2H
 
 1 − 
-
- 
 
 obtenidas cortándolas con oxígeno de placas más anchas, y columnas de sección transversal rectangular hueca, laminadas o hechas con cuatro placas soldadas, que cumplen con los requisitos de las secciones tipo 1, 2 ó 3 de la sección 2.3.1: n = 1.4.
 
@@ -25940,7 +27461,9 @@ b) Miembros cuya sección transversal tiene una forma cualquiera, no incluida en
 
 donde
 
-o or 2 = x 2
+r 2 = x 2
+
+o o
 
 \+ y 2 + I x + I y o A
 
@@ -25952,9 +27475,13 @@ Estados límite de flexión, torsión o flexotorsión, y pandeo local, combinado
 
 Cuando la sección transversal de la columna es tipo 4, la
 
-H = 1 −  o o  x 2 + y 2 
+ x 2 + y 2 
 
-r 2 
+H = 1 −  o o 
+
+ 2 
+
+r
 
  o 
 
@@ -25978,7 +27505,9 @@ determina de acuerdo con las secciones 2.3.6.1. y 2.3.6.2.
 
 F
 
-2F = π E
+F = π E
+
+2
 
 Fn =
 
@@ -26084,7 +27613,9 @@ j) Flexión y fuerza cortante combinadas;
 
 k) Otras formas de pandeo del alma, producidas por fuerzas transversales; y
 
-Fy / 2FeR =
+R =
+
+Fy / 2Fe
 
  0.037 E 2 
 
@@ -26095,8 +27626,6 @@ l)
 Fatiga.
 
 Además, deben considerarse también estados límite de
-
- +
 
 F (D / t)
 
@@ -26182,9 +27711,13 @@ En secciones I o H cuyos patines tienen relaciones
 
 en vez del ancho total. El módulo de sección de perfiles simétricos respecto al eje de flexión puede calcularse, conservadoramente, utilizando el mismo ancho efectivo en el patín en tensión.
 
-E/FyComo una alternativa, Se puede determinarse usando un
+Como una alternativa, Se puede determinarse usando un
 
-E/Fyancho/grueso comprendidas entre las correspondientes a
+E/Fy
+
+ancho/grueso comprendidas entre las correspondientes a
+
+E/Fy
 
 ancho efectivo de 1.47 t
 
@@ -26204,9 +27737,11 @@ calculado por interpolación lineal, teniendo en cuenta que esos valores corresp
 
 uno de los bordes; en este último caso, b / t no debe exceder de 60.
 
-E/FyE/Fyancho/grueso de los patines de 0.38
+ancho/grueso de los patines de 0.38
 
-.
+E/Fy
+
+E/Fy
 
 y 0.58
 
@@ -26220,7 +27755,11 @@ Si la flexión es alrededor del eje de mayor momento de inercia se comprobará q
 
 La resistencia de diseño de miembros en flexión cuyas secciones transversales están provistas de soportes laterales con separaciones mayores que Lu, es igual a:
 
-E/FyE/Fyrelaciones 3.71 y 5.60 ,
+relaciones 3.71 y 5.60 ,
+
+E/Fy
+
+E/Fy
 
 correspondientes a FR Mp y FR My, respectivamente.
 
@@ -26246,8 +27785,6 @@ M R = 1.15FR M p 1−
 
  ≤ FR M p
 
-
-
 (3.22)
 
 c) Para secciones tipo 4
@@ -26264,7 +27801,21 @@ MR = FR Mu (3.23)
 
 En vigas de sección transversal I o H, laminadas o hechas con tres placas soldadas, Mu, momento resistente nominal de la sección, cuando el pandeo lateral se inicia en el intervalo elástico, es igual a:
 
-π E C LI y  J π 2 2.6+   Ca  L tipo 1, 2 ó 3 y las almas son tipo 4, el valor de MR se obtiene de acuerdo con la sección 4.5.8.
+tipo 1, 2 ó 3 y las almas son tipo 4, el valor de MR se obtiene de acuerdo con la sección 4.5.8.
+
+π E C L
+
+I y 
+
+ J
+
+ π 2
+
+ 2.6
+
+\+   Ca 
+
+ L 
 
 Cuando las almas cumplen los requisitos de las secciones tipo 1, 2 ó 3, y los patines son tipo 4:
 
@@ -26272,9 +27823,17 @@ MR = FR Se Fy (3.21)
 
 Mu =
 
-πC LE I y G J +  π E 2L I y Ca=
+π
 
-\=
+C L
+
+E I y G J + 
+
+ π E 2
+
+L 
+
+I y Ca
 
 (3.24)
 
@@ -26292,9 +27851,13 @@ Xu = 4.293C
 
 Z Fy G J
 
-Ca I y= 3.220X r
+\= 3.220X r
 
-Ca I y(3.27)
+Ca I y
+
+(3.27)
+
+Ca I y
 
 Ca constante de torsión por alabeo de la sección.
 
@@ -26312,7 +27875,9 @@ C = 0.60 + 0.40 M1/M2 para tramos que se flexionan en curvatura simple.
 
 2\) Miembros de sección transversal rectangular, maciza o hueca:
 
-yE
+E
+
+y
 
 C = 0.60 – 0.40 M1/M2 pero no menor que 0.4, para tramos que se flexionan en curvatura doble.
 
@@ -26320,7 +27885,17 @@ C = 1.0 cuando el momento flexionante en cualquier sección dentro del tramo no 
 
 Lu = 0.91C Z F
 
-EC Z FI JyyLr = 2.92
+Lr = 2.92
+
+E
+
+C Z F
+
+I J
+
+y
+
+y
 
 I y J
 
@@ -26366,7 +27941,21 @@ pero no mayor que FR My para secciones tipo 3 ni que el valor dado por la ecuaci
 
 Lu =
 
-2 πXuECaG J1 + 1 + X 2u(3.25)
+(3.25)
+
+2 π
+
+X
+
+u
+
+ECa
+
+G J
+
+1 + 1 + X 2
+
+u
 
 M ≤ 2 M
 
@@ -26374,7 +27963,21 @@ Si u 3 y
 
 Lr =
 
-2 πXrECaG J1 + 1 + X 2r(3.26)
+(3.26)
+
+2 π
+
+X
+
+r
+
+ECa
+
+G J
+
+1 + 1 + X 2
+
+r
 
 MR = FR Mu (3.32)
 
@@ -26420,15 +28023,13 @@ Si 0.071E /Fy < D / t ≤ 0.309E /Fy
 
 Se calcula como sigue:
 
-
-
-M R = FR 1 +
+M R = FR 1 +
 
 0.0207
 
-
+ S Fy
 
-E S Fy
+E
 
 Secciones I
 
@@ -26470,17 +28071,15 @@ D / t
 
 donde
 
- Lp = 0.17+0.10 1   ry
+Lp = 0.17+0.10 1   ry
 
  M 2  Fy
 
 0.1   ry
 
- Fy
+Fy
 
 S módulo de sección elástico de la sección transversal completa; y
-
-  ≥  
 
 (3.34)
 
@@ -26520,7 +28119,11 @@ d) Si
 
 < h
 
-E kFyt se consideran dos casos:
+t se consideran dos casos:
+
+E k
+
+Fy
 
 Al evaluar VN se tendrá en cuenta si la sección tiene una o más almas.
 
@@ -26544,11 +28147,19 @@ entre patines en secciones hechas con placas soldadas, y a la distancia entre lo
 
 2\) Estado límite de falla por tensión diagonal
 
-E kFy1+(a / h)20.905 E k  0.870 
+0.905 E k  0.870 
+
+E k
+
+Fy
+
+1+(a / h)2
 
 0.50Fy 
 
-1+ (a / h)2h ≤ 0.98
+h ≤ 0.98
+
+1+ (a / h)2
 
 VN =  1-  +
 
@@ -26558,19 +28169,21 @@ a) Si t
 
  (h / t)2 
 
-
-
- 
-
- 
-
 (3.44)
 
 VN = 0.66Fy Aa (3.39)
 
 El alma falla por cortante en el intervalo de endurecimiento por deformación.
 
-E kFyE kFyh
+h
+
+E k
+
+Fy
+
+E k
+
+Fy
 
 Para que pueda tomarse como estado límite la falla por tensión diagonal (ecuaciones 3.42 y 3.44) la sección debe tener una sola alma (secciones I laminadas o formadas por placas) y estar reforzada con atiesadores transversales, diseñados de acuerdo con la sección 4.5.7. Además, a/h
 
@@ -26602,7 +28215,15 @@ Aa área del alma, igual al producto de su grueso, t, por el peralte total de la
 
 La falla es por plastificación del alma por cortante.
 
-E kFyE kFyh
+h
+
+E k
+
+Fy
+
+E k
+
+Fy
 
 h peralte del alma;
 
@@ -26636,7 +28257,9 @@ VN =
 
 Aa
 
-0.65 E Fy kh / t
+h / t
+
+0.65 E Fy k
 
 (3.41)
 
@@ -26656,19 +28279,17 @@ E Fy k 
 
 En estructuras diseñadas plásticamente la resistencia de
 
-VN =  1-  +  Aa
+VN =  1-  +  Aa
 
 diseño al cortante de las vigas es
 
  h / t
 
-
-
  1+(a / h)2 
 
 1+(a / h)2 
 
-(3.42)
+(3.42)
 
 VR = 0.55 FR Aa Fy (3.46)
 
@@ -26695,8 +28316,6 @@ a
 Si D
 
 3.2 (E / Fy )2
-
-≤
 
 (D / t)2.5
 
@@ -26766,9 +28385,9 @@ En las secciones 3.4.3 y 3.4.4 se indica cómo dimensionar columnas que forman p
 
 que los momentos de diseño Muo y
 
+uo incluyen
 
-
-Muo incluyen
+M
 
 estructuras regulares y de estructuras irregulares.
 
@@ -26820,13 +28439,13 @@ F P F M F M
 
 Muoy ,
 
+uox y
 
+M
 
-Muox y
+uoy
 
-
-
-Muoy
+M
 
 R y R px
 
@@ -26880,19 +28499,13 @@ Mm momento resistente de diseño, para flexión alrededor del eje X; se calcula 
 
 para revisar columnas de sección transversal H, I o en cajón, cuadrada, ha de comprobarse que se cumpla, además, la condición.
 
-
-
-M m = FR 1.07 −
-
-
+M m = FR 1.07 −
 
 18.55
 
-
+M px ≤ FR M px
 
-(L/ry ) Fy / EM px ≤ FR M px
-
-
+(L/ry ) Fy / E
 
 M uox
 
@@ -26994,9 +28607,9 @@ M \*
 
 Mm
 
+uoy
 
-
-Muoy
+M
 
 FR M py
 
@@ -27016,13 +28629,13 @@ técnica, que son aplicables a columnas de sección transversal H o en cajón.
 
 Pu,
 
+uox y
 
+M
 
-Muox y
+uoy
 
-
-
-Muoy
+M
 
 fuerza axial de diseño que obra
 
@@ -27050,13 +28663,13 @@ Los miembros flexocomprimidos que forman parte de
 
 con los momentos
 
+uox y
 
+M
 
-Muox y
+uoy máximos, aunque no se
 
-
-
-Muoy máximos, aunque no se
+M
 
 estructuras irregulares se dimensionan de manera que se satisfagan los requisitos que se indican a continuación.
 
@@ -27082,13 +28695,13 @@ mencionadas en la sección 3.4.2.
 
 Muoy,
 
+uox y
 
+M
 
-Muox y
+uoy
 
-
-
-Muoy
+M
 
 Debe demostrarse que el índice de estabilidad I no es mayor que 0.30 en ningún entrepiso.
 
@@ -27112,7 +28725,7 @@ uo = B1 (Mti + Mtp) (3.62)
 
 Muo = Mti + Mtp (3.59)
 
-M\*
+M
 
 uo = B1 (Mti + Mtp) (3.60)
 
@@ -27216,7 +28829,9 @@ Fmy
 
 Fyr r
 
-AAt
+At
+
+A
 
 A
 
@@ -27224,7 +28839,9 @@ A
 
 fc\* c
 
-AAt
+At
+
+A
 
 (3.64)
 
@@ -27256,7 +28873,9 @@ menor de 20 MPa (200 kg/cm²) ni mayor de 54 MPa (550 kg/cm²); si es ligero ten
 
 clase 1 se supondrá igual a 4 400
 
-fc ’concretos con agregado grueso calizo y 3 500
+concretos con agregado grueso calizo y 3 500
+
+fc ’
 
 , para
 
@@ -27270,7 +28889,9 @@ refuerzo, es mayor de 412 MPa (4 200 kg/cm²), en el cálculo de resistencia se 
 
 igual a 2 500
 
-fc ’; en cualquiera de los casos,
+; en cualquiera de los casos,
+
+fc ’
 
 e) El grueso t de las paredes de las secciones tubulares de
 
@@ -27284,11 +28905,21 @@ unidades (14 000
 
 y 8 000
 
-Fy / 3Efc ’fc ’b para cada cara de ancho b en secciones
+b para cada cara de ancho b en secciones
+
+Fy / 3E
+
+fc ’
+
+fc ’
 
 , respectivamente, si se usan kg/cm²). Para
 
-Fy / 8Efc ’rectangulares o cuadradas, ni que D
+rectangulares o cuadradas, ni que D
+
+Fy / 8E
+
+fc ’
 
 concreto ligeros, se determinará de acuerdo con lo
 
@@ -27348,10 +28979,6 @@ conexiones.
 
 Vu ’= Vu 1−
 
-
-
-
-
 Rnc 
 
 (3.66)
@@ -27364,7 +28991,11 @@ a) Distribuciones de esfuerzos en zonas donde se alcanza
 
 b) Cuando la fuerza exterior se aplica directamente al concreto, se colocarán los conectores de cortante necesarios para transmitir la fuerza Vu’ dada por
 
-uA FV ’= V t y
+V ’= V t y
+
+u
+
+A F
 
 la resistencia última de la sección por plastificación completa de la misma
 
@@ -27570,7 +29201,9 @@ recubrimiento de zinc no mayor que el proporcionado por
 
 275 g/m²). En caso contrario se utilizarán los procedi-
 
-E/Fymomento resistente nominal de la sección compuesta, se determina utilizando la distribución de esfuerzos en secciones compuestas completamente plastificadas.
+momento resistente nominal de la sección compuesta, se determina utilizando la distribución de esfuerzos en secciones compuestas completamente plastificadas.
+
+E/Fy
 
 mientos y se tomarán las precauciones indicadas por el fabricante de los conectores, o las láminas se perforarán previamente.
 
@@ -27584,7 +29217,9 @@ se toma igual a 0.9, y Mn se
 
 El grueso de la losa de concreto, por encima de la lámina, será, como mínimo, de 50 mm.
 
-E/Fydetermina por superposición de esfuerzos elásticos,
+determina por superposición de esfuerzos elásticos,
+
+E/Fy
 
 teniendo en cuenta, en su caso, el efecto del apuntalamiento durante la construcción.
 
@@ -27604,7 +29239,9 @@ La separación de los conectores de cortante colocados a lo largo de la viga no 
 
 La resistencia nominal de un conector de cortante de barra con cabeza se obtiene multiplicando el valor estipulado en la sección 3.6.5 por el factor de reducción siguiente:
 
-3.6.2.4 NrLosa con lámina de acero acanalada
+3.6.2.4 Losa con lámina de acero acanalada
+
+Nr
 
 0.85 (w / h
 
@@ -27734,7 +29371,9 @@ Fyr esfuerzo de fluencia mínimo especificado de las barras de refuerzo longitud
 
 3.6.5.3 Resistencia de conectores de barra de acero con cabeza
 
-fc\*EcLa resistencia nominal1 de un conector de barra de acero con cabeza, ahogado en una losa maciza de concreto, es:
+La resistencia nominal1 de un conector de barra de acero con cabeza, ahogado en una losa maciza de concreto, es:
+
+fc\*Ec
 
 Cuando el concreto trabaja en compresión producida por flexión, la fuerza cortante horizontal que debe ser resistida
 
@@ -27786,15 +29425,19 @@ reducción se aplican sólo al término la ecuación 3.80.
 
 de cualquier carga concentrada aplicada en esa zona y el punto más cercano de momento nulo no será menor que el
 
-fc\* Eccalculado con la expresión
+calculado con la expresión
+
+fc\* Ec
 
 3.6.5.4 Resistencia de conectores de canal
 
-fc\*EcLa resistencia nominal de una canal embebida en una losa maciza de concreto, utilizada como conector de cortante, es:
+La resistencia nominal de una canal embebida en una losa maciza de concreto, utilizada como conector de cortante, es:
+
+fc\*Ec
 
 N  M − Mr 
 
-  M máx − Mr 
+ M máx − Mr 
 
 donde
 
@@ -27858,7 +29501,9 @@ Propiedades elásticas aproximadas de vigas en construcción compuesta parcial
 
 En el cálculo de esfuerzos y deformaciones en régimen elástico de vigas de alma llena en construcción compuesta parcial deben incluirse los efectos del deslizamiento entre la losa y el perfil de acero.
 
-(ΣQn /C f )El momento de inercia efectivo Ief de una viga parcialmente compuesta, con la losa de concreto apoyada y conectada directamente al perfil de acero, o colada sobre una lámina acanalada y conectada a la viga a través de ella, se calcula aproximadamente con la ecuación
+El momento de inercia efectivo Ief de una viga parcialmente compuesta, con la losa de concreto apoyada y conectada directamente al perfil de acero, o colada sobre una lámina acanalada y conectada a la viga a través de ella, se calcula aproximadamente con la ecuación
+
+(ΣQn /C f )
 
 Las losas deben reforzarse adecuadamente para soportar todas las cargas y para controlar tanto las grietas normales
 
@@ -27946,7 +29591,9 @@ Cuando se use construcción compuesta en sistemas formados por vigas que trabaja
 
 3.7 Almas y patines con cargas concentradas
 
-s∆ = ε f
+∆ = ε f
+
+s
 
 donde
 
@@ -28022,7 +29669,11 @@ La resistencia de diseño en la región crítica del alma de miembros de secció
 
 a) Cuando la fuerza que debe ser resistida es una carga concentrada que produce tensión o compresión en el
 
-E Fy t ptaalma del elemento que la recibe, aplicada en un punto o a lo largo de una recta normal al alma de ese
+alma del elemento que la recibe, aplicada en un punto o a lo largo de una recta normal al alma de ese
+
+E Fy t p
+
+ta
 
 donde
 
@@ -28060,13 +29711,11 @@ RN = (5k + N) Fy ta (3.89)
 
 RN = 0.80 ta ² 1 + 3
 
-
-
  a  
 
-pd  t  
+d  t  
 
-
+p
 
 (3.91)
 
@@ -28082,17 +29731,19 @@ Si se requiere una resistencia del alma mayor que FR RN, el patín inferior debe
 
 Los atiesadores estarán en contacto con el patín que
 
-RN = 0.40 ta ² 1 + 3
-
-
+RN = 0.40 ta ² 1 + 3
 
  a  
 
-pd  t  
+d  t  
 
-
+p
 
-E Fy t pta(3.92)
+(3.92)
+
+E Fy t p
+
+ta
 
 recibe la carga, para resistirla por aplastamiento, o soldados a él para desarrollar la fuerza exterior completa; la soldadura que los conecta con el alma se dimensionará para transmitir la fuerza en los
 
@@ -28100,17 +29751,15 @@ atiesadores.
 
 Si N/d > 0.2
 
-
-
  4N
 
   t
 
-1.5 
+1.5 
 
 Como una alternativa, pueden utilizarse placas adosadas al alma, dimensionadas para resistir la fuerza
 
-R = 0.40 t
+R = 0.40 t
 
 ² 1 + 
 
@@ -28120,21 +29769,27 @@ Como una alternativa, pueden utilizarse placas adosadas al alma, dimensionadas p
 
 aplicada total.
 
-N
+N
 
 donde
 
 a  d
 
-
-
   p  
 
-E Fy t ptat(3.93)
+(3.93)
+
+E Fy t p
+
+ta
+
+t
 
 b) Cuando la rotación del patín cargado, en compresión, no está restringida:
 
-3d peralte total del miembro,; y
+d peralte total del miembro,; y
+
+3
 
 Si (dc / ta )/(L / b) ≤ 1.7
 
@@ -28152,11 +29807,9 @@ RN =
 
 d ² 
 
-
-
 L / b 
 
-colocará un par de atiesadores o una placa adosada al alma. Los atiesadores estarán en contacto con el patín
+colocará un par de atiesadores o una placa adosada al alma. Los atiesadores estarán en contacto con el patín
 
 c    
 
@@ -28212,15 +29865,13 @@ a  
 
 (3.94)
 
-N dc ²
+N dc ²
 
  L / b
 
- 
-
 3.7.6 Pandeo en compresión del alma
 
-Si (dc / ta )/(L / b) > 2.3, no es necesario revisar este estado límite.
+Si (dc / ta )/(L / b) > 2.3, no es necesario revisar este estado límite.
 
 La resistencia de diseño en compresión de porciones no atiesadas del alma de miembros en los que actúan cargas
 
@@ -28236,7 +29887,13 @@ FR se toma igual a 0.9 y
 
  1.9 − u 
 
-24 ta ³ E FydPRN =
+RN =
+
+24 ta ³ E Fy
+
+d
+
+P
 
 c
 
@@ -28247,8 +29904,6 @@ RV = 0.60Fy dc tac 
 donde
 
 dv dc tac  
-
-
 
 y 
 
@@ -28288,13 +29943,13 @@ Si se requiere una resistencia del alma mayor que FR RV, se reforzará con placa
 
 Se colocarán atiesadores en pares, en los dos lados del alma, en todos los extremos libremente apoyados de vigas y trabes, y en los apoyos intermedios de vigas continuas; estos atiesadores ocuparán el peralte completo del alma, y se diseñarán como se indica en la sección 4.5.5. También se colocarán pares de atiesadores o placas adosadas al alma en puntos intermedios de vigas, trabes o columnas, en los que actúen cargas concentradas que produzcan acciones de diseño en el alma mayores que la resistencia de diseño FR RN dada en la que sea aplicable de las secciones 3.7.2 a 3.7.7.
 
-1.4 −
+1.4 −
 
 RV = 0.60Fy dc ta 
 
 u 
 
-Py 
+Py 
 
 (3.98)
 
@@ -28319,8 +29974,6 @@ RV = 0.60Fy dc tac  dv
 Si Pu > 0.75Py
 
 dc t
-
-
 
 ac 
 
@@ -28358,7 +30011,9 @@ a) 0.75 t
 
 , sin exceder de 300 mm, para placas
 
-E / Fyfuerza total que les corresponda.
+fuerza total que les corresponda.
+
+E / Fy
 
 Pueden colocarse dos placas, a uno y otro lado del alma, o una sola. Esta solución suele ser más económica.
 
@@ -28370,7 +30025,9 @@ b) 1.16 t
 
 , sin exceder de 450 mm, para placas
 
-E / FyEn este capítulo se incluyen requisitos que deben satisfacerse al diseñar diversos tipos de elementos estructurales.
+En este capítulo se incluyen requisitos que deben satisfacerse al diseñar diversos tipos de elementos estructurales.
+
+E / Fy
 
 4.1 Miembros en flexión formados por dos o más vigas
 
@@ -28398,7 +30055,15 @@ b) Una relación de esbeltez equivalente, respecto al eje normal al considerado 
 
 1\) Cuando los sujetadores intermedios son tornillos no pretensionados:
 
- KL  2  +   KL  2 r0  r i KL 
+ KL 
+
+ KL  2
+
+ KL  2
+
+ r
+
+0  r i
 
 a distancia entre sujetadores o distancia libre entre soldaduras;
 
@@ -28414,8 +30079,6 @@ d) Cuando el miembro armado está formado por dos perfiles laminados, unidos ent
 
 Si el miembro en compresión consiste en dos ángulos en estrella, unidos entre sí cuando menos en los tercios
 
-  =
-
  r e
 
 (4.1)
@@ -28426,11 +30089,21 @@ Los sujetadores y las placas de unión, si las hay, del
 
 2\) Cuando los conectores intermedios son soldaduras o tornillos pretensionados:
 
- KL   + 0.82 r0 1+ α²  ri α²  a 2 KL 
+ KL 
+
+ KL 
+
+  + 0.82
+
+ r
+
+0
+
+1+ α²  ri 
+
+α²  a 2
 
 inciso 4.2.2.c, se diseñan para que resistan una fuerza no menor que el uno por ciento de la compresión total en el miembro armado.
-
-  =
 
  r e
 
@@ -28572,9 +30245,15 @@ mayor que
 
 si se usan MPa (
 
-Fy (Fy + 114)Fy (Fy + 1 150)si se usan kg/cm²) pero
+si se usan kg/cm²) pero
 
-E/Fy11.7
+Fy (Fy + 114)
+
+Fy (Fy + 1 150)
+
+11.7
+
+E/Fy
 
 patín y atiesadores, la resistencia al aplastamiento se calcula con el esfuerzo de fluencia menor de los dos. Los atiesadores deben estar en contacto directo con el patín o patines de los que reciben la carga y ajustados a ellos, a menos que la transmisión se haga por medio de soldadura.
 
@@ -28594,7 +30273,9 @@ ligadas directamente a una columna u otro elemento de rigidez adecuada.
 
 4.5.6 Refuerzo del alma
 
-E / FySi h/t no es mayor que 2.45
+Si h/t no es mayor que 2.45
+
+E / Fy
 
 y la fuerza cortante
 
@@ -28602,7 +30283,9 @@ Los atiesadores intermedios pueden colocarse por pares, a uno y otro lado del al
 
 que obra sobre la trabe no es mayor que su resistencia dada por las ecuaciones 3.38, 3.39 ó 3.40, sección 3.3.3, no se necesita reforzar el alma, excepto en las secciones en que reciba fuerzas exteriores concentradas y se requieran atiesadores de acuerdo con la sección 4.5.5.
 
-E / Fy2.45
+2.45
+
+E / Fy
 
 que se cumplan las condiciones que se indican a continuación.
 
@@ -28636,9 +30319,9 @@ donde
 
 Y 0.15Da ht 1
 
-v VR
+ VR
 
-
+v
 
  (4.5)
 
@@ -28646,7 +30329,9 @@ v VR
 
 Y cociente del esfuerzo de fluencia del acero del alma entre el esfuerzo de fluencia del acero de los atiesadores;
 
-E / FyCuando h/t es mayor que 2.45
+Cuando h/t es mayor que 2.45
+
+E / Fy
 
 debe revisarse si
 
@@ -28676,7 +30361,7 @@ VD y VR fuerza cortante de diseño y resistencia de diseño al cortante en el pu
 
 2\) El momento de inercia de cada par de atiesadores, o de cada atiesador sencillo, con respecto a un eje en el plano del alma, debe ser igual o mayor que:
 
-a t ³  2.5 − 2 ≥ 0.5a t ³
+a t ³  2.5 − 2 ≥ 0.5a t ³
 
 extremos, o tableros contiguos a agujeros de grandes
 
@@ -28698,7 +30383,9 @@ límite de iniciación del pandeo, basta con que se satisfaga el inciso 4.5.7.a.
 
 (4.8)
 
-E S / M RNo es necesario que los atiesadores intermedios lleguen hasta el patín de tensión, excepto cuando se necesite un apoyo directo para transmisión de una carga concentrada o reacción. La soldadura que los liga con el alma debe terminarse a una distancia de la
+No es necesario que los atiesadores intermedios lleguen hasta el patín de tensión, excepto cuando se necesite un apoyo directo para transmisión de una carga concentrada o reacción. La soldadura que los liga con el alma debe terminarse a una distancia de la
+
+E S / M R
 
 y el patín comprimido cumple las relaciones ancho/grueso de las secciones tipo 1, 2 ó 3 de la sección 2.3.2, la resistencia de diseño en flexión, reducida por esbeltez del alma, M’R, se calcula con la ecuación:
 
@@ -28708,17 +30395,19 @@ Cuando se emplean atiesadores de un solo lado del alma, deben ligarse al patín 
 
  a 
 
-E SM RhM’R = MR 1 − r − 5.60
+M’R = MR 1 − r − 5.60
 
- 1 200 + 300 ar t
+E S
+
+M R
+
+h
+
+ 1 200 + 300 ar t
 
 donde
 
-
-
- ≤ M R
-
-
+ ≤ M R
 
 (4.9)
 
@@ -28734,7 +30423,9 @@ S módulo de sección de la sección completa, respecto al patín comprimido; y
 
 MR resistencia de diseño en flexión, calculada de acuerdo con la sección 3.3.2, pero sin exceder de FR My.
 
-Fy ³/E0.054 FC h
+0.054 FC h
+
+Fy ³/E
 
 donde
 
@@ -29148,7 +30839,9 @@ separado la resistencia de cada una de ellas, con respecto al eje del grupo.
 
 Tabla 5.5 Resistencias de diseño de soldaduras
 
-1Tipos de soldaduras y Material forma de trabajo
+Tipos de soldaduras y Material forma de trabajo
+
+1
 
 a) Soldaduras de penetración completa 4
 
@@ -29158,7 +30851,9 @@ Resistencia nominal FMB o FS
 
 Requisitos del metal de aportación 2, 3
 
-0.90 FyTensión normal al área efectiva Metal base Debe usarse metal de aportación compatible con el metal base.
+Tensión normal al área efectiva Metal base Debe usarse metal de aportación compatible con el metal base.
+
+0.90 Fy
 
 Compresión normal al área
 
@@ -29208,7 +30903,13 @@ Metal base
 
 Cortante en el área efectiva
 
-soldadura Soldadura0.750.60FEXXc) Soldaduras de filete 4Metal base 60.75FyPuedeusarsemetaldeSoldadura
+Soldadura
+
+soldadura Soldadura | 0.75 | 0.60FEXX |
+
+c) Soldaduras de filete 4 | | | | | |
+
+Metal base 6 | 0.75 | Fy | Puede | usarse | metal | de
 
 0.75
 
@@ -29266,7 +30967,27 @@ Tabla 5.6 Tensión mínima en tornillos de alta resistencia, kN (kg) 1
 
 Diámetro del
 
-mm (pulg.)12.7 (1/2)53 (5400)67 ( 6800)15.9 (5/8)84 (8600)107 (10900)19.1 (3/4)125 (12700)156 (15900)22.2 (7/8)174 (17700)218 (22200)25.4 (1)227 (23100)284 (29000)28.6 (1 1/8)249 (25400)356 (36300)31.8 (1 1/ )316 (32200)454 (46300)34.9 (1 3/8)378 (38600)538 (54900)38.1 (1 1/2)458 (46700)658 (67100)cada vez mayor, de la evaluación, rehabilitación y refuerzo de estructuras existentes, hace que sea indispensable el conocimiento de las uniones remachadas.
+cada vez mayor, de la evaluación, rehabilitación y refuerzo de estructuras existentes, hace que sea indispensable el conocimiento de las uniones remachadas.
+
+mm (pulg.) |
+
+12.7 (1/2) | 53 (5400) | 67 ( 6800)
+
+15.9 (5/8) | 84 (8600) | 107 (10900)
+
+19.1 (3/4) | 125 (12700) | 156 (15900)
+
+22.2 (7/8) | 174 (17700) | 218 (22200)
+
+25.4 (1) | 227 (23100) | 284 (29000)
+
+28.6 (1 1/8) | 249 (25400) | 356 (36300)
+
+31.8 (1 1/ ) | 316 (32200) | 454 (46300)
+
+34.9 (1 3/8) | 378 (38600) | 538 (54900)
+
+38.1 (1 1/2) | 458 (46700) | 658 (67100)
 
 La evaluación y diseño de juntas remachadas no se tratan en estas Normas. Para llevarlos a cabo, es necesario recurrir a especificaciones y libros de texto antiguos.
 
@@ -29324,7 +31045,15 @@ Elementos de unión
 
 Factor de
 
-Tornillos A307310 (3160) (1)165 (1690) (2, 3)Tornillos A325, cuando la rosca no está fuera de los planos de corte620 (6330)330 (3380) (3)Tornillos A325, cuando la rosca está fuera de los planos de corte620 (6330)414 (4220) (3)Tornillos A490, cuando la rosca no está fuera775 (7900)414 (4220) (3)resistencia, FR
+resistencia, FR
+
+Tornillos A307 | 310 (3160) (1) | | 165 (1690) (2, 3)
+
+Tornillos A325, cuando la rosca no está fuera de los planos de corte | 620 (6330) | | 330 (3380) (3)
+
+Tornillos A325, cuando la rosca está fuera de los planos de corte | 620 (6330) | | 414 (4220) (3)
+
+Tornillos A490, cuando la rosca no está fuera | 775 (7900) | | 414 (4220) (3)
 
 Resistencia
 
@@ -29342,7 +31071,13 @@ de los planos de corte
 
 Tornillos A490, cuando la rosca está fuera de
 
-los planos de corte 0.75Partes roscadas, cuando la rosca no está fuera 0.75Fu (1)0.750.4Fu (1)Partes roscadas, cuando la rosca está fuera de 0.75Fu (1)Remaches A502, grado 1, colocados en 310 (3160) (1)0.5Fu (1)172 (1760) (3)Remaches A502, grados 2 y 3, colocados en 412 (4200) (1)228 (2320) (3)775 (7900) 518 (5280) (3)
+775 (7900) 518 (5280) (3)
+
+los planos de corte 0.75 Partes roscadas, cuando la rosca no está fuera 0.75Fu (1) | 0.75 | 0.4Fu (1)
+
+Partes roscadas, cuando la rosca está fuera de 0.75Fu (1) Remaches A502, grado 1, colocados en 310 (3160) (1) | | 0.5Fu (1) 172 (1760) (3)
+
+Remaches A502, grados 2 y 3, colocados en 412 (4200) (1) | | 228 (2320) (3)
 
 de los planos de corte los planos de corte caliente
 
@@ -29472,15 +31207,33 @@ Diámetro nominal del remache o tornillo
 
 Bordes cortados con cizalla Bordes laminados de perfiles, placas o
 
-3soleras, o bordes cortados con soplete
+soleras, o bordes cortados con soplete
 
-15.9 5/8 28.61 1/822.219.1 3/4 31.81 1/425.422.2 7/8 38.11 1/2 (4)28.6mm pulg. mm pulg. mm pulg. 12.7 1/2 22.2 7/8 19.1 3/4
+3
+
+mm pulg. mm pulg. mm pulg. 12.7 1/2 22.2 7/8 19.1 3/4
+
+15.9 5/8 28.6 | 1 1/8 | 22.2
+
+19.1 3/4 31.8 | 1 1/4 | 25.4
+
+22.2 7/8 38.1 | 1 1/2 (4) | 28.6
 
 7/8
 
-1 1/831.81 1/438.11 1/21
+1
 
-25.4144.51 3/428.61 1/850.82(4)
+\| 1 1/8
+
+31.8 | 1 1/4
+
+38.1 | 1 1/2
+
+(4)
+
+25.4 | 1 | 44.5 | 1 3/4
+
+28.6 | 1 1/8 | 50.8 | 2
 
 31.8 | 1 1/4 | 57.2 | | 2 1/4 | 41.3 | | 1 5/8
 
@@ -29640,7 +31393,13 @@ Perpendiculares a la línea de acción de la
 
 Paralelos a la línea de acción de la fuerza
 
-fuerzaA325117 (1200)103 (1050)83 (840)69 (700)A490145 (1480)124 (1270)103 (1050)90 (915)1 Los valores de la tabla están basados en superficies clase A con coeficiente de deslizamiento µ = 0.33.
+1 Los valores de la tabla están basados en superficies clase A con coeficiente de deslizamiento µ = 0.33.
+
+\| fuerza |
+
+A325 | 117 (1200) | 103 (1050) | 83 (840) | 69 (700)
+
+A490 | 145 (1480) | 124 (1270) | 103 (1050) | 90 (915)
 
 2 Para cada plano de corte.
 
@@ -29796,8 +31555,6 @@ Fy;
 
  Rn = 1.2(Fy − 900) l d / 20 
 
- 
-
 b) Cuando el elemento se fractura en tensión, FR se toma igual a 0.75, Rn = An Fu , donde An es el área neta, que no debe tomarse mayor que 0.85At, y
 
 c) Para ruptura en bloque de cortante, ver la sección 5.4.3.
@@ -29808,21 +31565,19 @@ Se determinará la resistencia de diseño, FR Rn ,
 
 Si d > 600 mm
 
-dRn = 29.4( Fy – 88) l
+Rn = 29.4( Fy – 88) l
 
-
+d
 
  Rn = 9.3(Fy − 900) l
-
-
 
 En las ecuaciones 5.11 a 5.13:
 
 /20 (5.13)
 
-d/ 20 
+/ 20 
 
-
+d
 
 correspondiente al estado límite aplicable, que debe ser igual o mayor que la resistencia requerida. Rn es la resistencia nominal apropiada a la geometría y tipo de carga del elemento de conexión. Para flujo plástico por cortante,
 
@@ -30020,7 +31775,7 @@ Cuando la carga está aplicada sobre el área total del
 
 pc
 
-ΣM\*
+ΣM
 
 pv
 
@@ -30046,7 +31801,9 @@ concurren en la junta, determinada en la intersección de los ejes de vigas y co
 
 Pp = 0.85 fc ’ At
 
-A2 / A1donde
+donde
+
+A2 / A1
 
 fc’ esfuerzo de ruptura en compresión del concreto;
 
@@ -30058,9 +31815,9 @@ Puede tomarse
 
 ΣM \*
 
+pc = ΣZc (Fyc – Puc/Ac),
 
-
-ΣMpc = ΣZc (Fyc – Puc/Ac),
+ΣM
 
 A2 área de la figura de mayor tamaño, semejante al área de contacto y concéntrica con ella, que puede inscribirse en la superficie de concreto que recibe la
 
@@ -30068,7 +31825,7 @@ pv suma de los momentos en la viga, o vigas, que
 
 concurren en la junta, determinada en la intersección de los ejes de vigas y columnas; se obtiene sumando las proyecciones, en el eje de las columnas, de las resistencias nominales en flexión de las vigas en los puntos en los que se forman las articulaciones plásticas.
 
-ΣM\*
+ΣM
 
 pv = Σ(1.1Ry Mpv+ Mv), donde Mv es el momento adicional que se obtiene multiplicando la
 
@@ -30080,7 +31837,9 @@ Ac y Zc área total y módulo de sección plástico de la columna, respectivamen
 
 carga.
 
-A2 / A1≤ 2.
+≤ 2.
+
+A2 / A1
 
 5.9.2 Anclas e insertos
 
@@ -30284,7 +32043,9 @@ Se deberá considerar que un elemento que experimenta deformaciones plásticas i
 
 6.2.1.1 Trabes
 
-E/FyLas secciones transversales de las vigas deberán ser tipo 1. Sin embargo, se permite que la relación ancho/grueso del
+Las secciones transversales de las vigas deberán ser tipo 1. Sin embargo, se permite que la relación ancho/grueso del
+
+E/Fy
 
 No deberán existir cambios importantes o abruptos en la sección transversal de las vigas en las zonas de formación de articulaciones plásticas.
 
@@ -30360,7 +32121,9 @@ Diagonales en “K”, conectadas en un solo punto y en un solo lado de la colum
 
 6.2.3.2 Diagonales de contraventeo
 
-E/FyTodas las secciones utilizadas en las diagonales serán tipo 1 (sección 2.3). Su relación de esbeltez efectiva, KL/r, no
+Todas las secciones utilizadas en las diagonales serán tipo 1 (sección 2.3). Su relación de esbeltez efectiva, KL/r, no
+
+E/Fy
 
 será mayor que 5.88 .
 
@@ -30402,7 +32165,9 @@ Son aquellos en los que las diagonales de contraviento pueden resistir fuerzas d
 
 Todas las secciones utilizadas en las diagonales serán tipo 1 (sección 2.3).
 
-a) E/FySu relación de esbeltez efectiva, KL/r, no será mayor
+a) Su relación de esbeltez efectiva, KL/r, no será mayor
+
+E/Fy
 
 central de la diagonal, se diseñará para transmitir una fuerza igual al 50 por ciento de la resistencia nominal de uno de los componentes al adyacente. Por lo menos habrá dos puntos de sujeción, equidistantes del centro de la diagonal.
 
@@ -30568,7 +32333,11 @@ adyacentes ni afectar el correcto funcionamiento de la construcción. Para ello,
 
 2 H es la altura a la que se apoya la trabe carril; el desplazamiento se mide a esa altura.
 
-ServicioManteni- mientoLigeroMedianoPesadoCíclicoClaseABCDELas clases de grúas que aparecen en la tabla son las definidas por la Asociación de Fabricantes de Grúas de América (C.M.A.A.A.):
+Las clases de grúas que aparecen en la tabla son las definidas por la Asociación de Fabricantes de Grúas de América (C.M.A.A.A.):
+
+Servicio | Manteni- miento | Ligero | Mediano | Pesado | Cíclico
+
+Clase | A | B | C | D | E
 
 b) Vibraciones
 

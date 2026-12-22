@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-05-11'
 ---
 
 # Ley Orgánica del Poder Judicial del Estado de Sonora
@@ -2384,7 +2385,7 @@ VII. Distrito Judicial 7, que comprende las siguientes municipalidades: Guaymas 
 
 ARTÍCULO DÉCIMO SEGUNDO.- Se abrogan las leyes y se derogan las disposiciones normativas que se opongan a lo dispuesto en la presente Ley.
 
-TRANSITORIOS DEL DECRETO 101
+**TRANSITORIOS DEL DECRETO 101**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -2396,7 +2397,7 @@ LEY 80.- B.O. Edición Especial, de fecha 29 de agosto de 2025.
 
 DECRETO 101; B. O. No. 38, sección III, de fecha 11 de mayo de 2026, que se reforman las fracciones VI, VII y VIII del artículo 61 y las fracciones VI y VII del artículo 63; y se adicionan una fracción IX al artículo 61 y una fracción VIII al artículo 63.
 
-Í N D I C E
+ÍNDICE
 
 LEY 1
 

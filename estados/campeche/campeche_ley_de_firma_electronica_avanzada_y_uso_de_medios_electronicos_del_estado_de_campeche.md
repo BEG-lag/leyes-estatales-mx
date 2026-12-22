@@ -3,13 +3,14 @@ title: Ley de Firma Electrónica Avanzada y Uso de Medios Electrónicos del Esta
 slug: campeche_ley_de_firma_electronica_avanzada_y_uso_de_medios_electronicos_del_estado_de_campeche
 kind: ley
 jurisdiction: Campeche
-last_reform: '2017-04-01'
+last_reform: '2016-12-22'
 articles: 45
 source: https://legislacion.congresocam.gob.mx/~documents/leyes/ley-de-firma-electronica-avanzada-y-uso-de-medios-electronicos-del-estado-de-campeche/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-12-22'
 ---
 
 # Ley de Firma Electrónica Avanzada y Uso de Medios Electrónicos del Estado de campeche
@@ -480,7 +481,7 @@ APROBADO MEDIANTE DECRETO 170, PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO No. 
 
 DECRETO 100, QUE REFORMÓ EL SEGUNDO PÁRRAFO DEL ARTÍCULO 22, EXPEDIDO POR LA LXII LEGISLATURA, PUBLICADO EN EL P.O. No. 0344 SEGUNDA SECCIÓN DE FECHA 22 DE DICIEMBRE DE 2016.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 PRIMERO.- Las modificaciones a las disposiciones contenidas en la Ley Orgánica de la Administración Pública del Estado de Campeche entrarán en vigor al día siguiente de la publicación de este decreto en el Periódico Oficial del Estado de Campeche. El sistema de registros y control de las erogaciones personales deberá estar en operación a más tardar el 1 de enero de 2018.
 

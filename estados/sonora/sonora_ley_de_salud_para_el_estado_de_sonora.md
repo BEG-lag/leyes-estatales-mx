@@ -4,12 +4,13 @@ slug: sonora_ley_de_salud_para_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
 last_reform: '2026-11-26'
-articles: 402
+articles: 403
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2026/12/8lyyVJU9NlBRep0nE4ZqAyZ971F2S2.doc
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-11-26'
 ---
 
 # Ley de Salud para el Estado de Sonora
@@ -1126,7 +1127,9 @@ El transporte de enfermos de afecciones transmisibles deberá efectuarse en veh�
 
 Las autoridades sanitarias determinarán los casos en que se deba proceder a la descontaminación microbiana o parasitaria, desinfección, desinfección de alto nivel, desinsectación u otras medidas de saneamientos de lugares, edificios, vehículos y objetos.
 
-ARÍCULO 110 BIS.- En los casos de que una enfermedad transmisible motive a la autoridad federal o estatal facultada, la emisión de una declaración temporal de emergencia o contingencia sanitaria para la totalidad o una parcialidad del territorio del Estado, el Gobierno del Estado tomará, en el máximo nivel de transmisibilidad de la mencionada declaración y con cargo al presupuesto público, medidas para propiciar el fortalecimiento de las instituciones públicas integrantes del Sistema Estatal de Salud en beneficio de las personas que ejerzan la medicina, que realicen actividades afines o cualquiera que se desenvuelva como personal de salud del sector público que presten sus servicios en el Estado, de sus familiares y dependientes, debiendo asegurar adicionalmente a otras condiciones laborales y prestaciones prexistentes:
+###### ARTÍCULO 110 BIS.
+
+En los casos de que una enfermedad transmisible motive a la autoridad federal o estatal facultada, la emisión de una declaración temporal de emergencia o contingencia sanitaria para la totalidad o una parcialidad del territorio del Estado, el Gobierno del Estado tomará, en el máximo nivel de transmisibilidad de la mencionada declaración y con cargo al presupuesto público, medidas para propiciar el fortalecimiento de las instituciones públicas integrantes del Sistema Estatal de Salud en beneficio de las personas que ejerzan la medicina, que realicen actividades afines o cualquiera que se desenvuelva como personal de salud del sector público que presten sus servicios en el Estado, de sus familiares y dependientes, debiendo asegurar adicionalmente a otras condiciones laborales y prestaciones prexistentes:
 
 I.- El pago de bono extraordinario a los trabajadores de la salud que estén en contacto directo con los pacientes contagiados con la enfermedad trasmisible, de cuando menos el cinco por ciento del salario;
 
@@ -2290,8 +2293,6 @@ IV.- Apiarios: El conjunto de colmenas destinadas a la cría, explotación y mej
 
 Los establos, granjas avícolas y porcícolas, apiarios y otros establecimientos similares, no podrán estar ubicados en los centros de población o en lugares contiguos a ellos en un radio que delimitará la Secretaría de Salud Pública, conforme a las disposiciones legales en vigor. En todo caso, los establos y las granjas avícolas y porcícolas deberán contar con sistema de tratamiento para sus desechos y disposición final de cadáveres, de tal manera que eviten la contaminación.
 
-.
-
 ###### ARTICULO 204.
 
 Queda estrictamente prohibida la crianza, explotación o manejo de cualquier tipo de ganado, así como la instalación de apiarios dentro de las zonas urbanas de la Entidad.
@@ -2417,8 +2418,6 @@ Se deroga.
 ###### ARTÍCULO 229.
 
 Se deroga.
-
-.
 
 #### CAPITULO XVI · PROGRAMA CONTRA LA RABIA
 
@@ -3152,7 +3151,7 @@ ARTICULO TERCERO.- Todos los actos, procedimientos y recursos administrativos re
 
 ARTICULO CUARTO.- Las autorizaciones que se hubieren expedido con anterioridad a la fecha de entrada en vigor de la presente ley, seguirán válidas hasta su vencimiento. Las nuevas autorizaciones se otorgarán en los términos de la presente ley.
 
-TRANSITORIOS DEL DECRETO 49
+**TRANSITORIOS DEL DECRETO 49**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -3160,13 +3159,13 @@ ARTÍCULO SEGUNDO.- Dentro de un plazo de 90 días contados a partir de la entra
 
 En dicha normatividad, se implementarán las acciones correspondientes a efecto de garantizar a los concesionarios de los establecimientos expendedores de alimentos al interior de los planteles educativos, y que durante el año escolar hayan atendido a cabalidad las disposiciones contenidas en este decreto, las facilidades y consideraciones necesarias al momento de concursar por la renovación de la referida concesión, en reconocimiento a la promoción de una cultura a la buena alimentación.
 
-TRANSITORIOS DEL DECERTO 107
+**TRANSITORIOS DEL DECERTO 107**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrara en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
 ARTÍCULO SEGUNDO.- El Ejecutivo del Estado, deberá realizar las modificaciones que correspondan a los reglamentos respectivos y presentar el programa a que se hace referencia en el Artículo 148 Bis, en un plazo de sesenta días hábiles contados a partir de la entrada en vigor del presente Decreto.
 
-TRANSITORIOS DEL DECRETO 27
+**TRANSITORIOS DEL DECRETO 27**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -3178,91 +3177,91 @@ ARTÍCULO TERCERO.- Los ayuntamientos del Estado deberán adecuar su reglamentac
 
 ARTICULO CUARTO.- Hasta en tanto los ayuntamientos no cuenten con lo señalado en el artículo anterior, deberán ceñir su actuación de manera supletoria a las disposiciones emanadas del presente Decreto.
 
-TRANSITORIOS DEL DECRETO 186
+**TRANSITORIOS DEL DECRETO 186**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor a partir del día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 188
+**TRANSITORIOS DEL DECRETO 188**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor a partir del día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 191
+**TRANSITORIOS DEL DECRETO 191**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor a partir del día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 8
+**TRANSITORIOS DEL DECRETO 8**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor a partir del día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 55
+**TRANSITORIOS DEL DECRETO 55**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor a partir del día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 86
+**TRANSITORIOS DEL DECRETO 86**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIOS DEL DECRETO 91
+**TRANSITORIOS DEL DECRETO 91**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIOS DEL DECRETO 100
+**TRANSITORIOS DEL DECRETO 100**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 101
+**TRANSITORIOS DEL DECRETO 101**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 125
+**TRANSITORIOS DEL DECRETO 125**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIOS DEL DECRETO 128
+**TRANSITORIOS DEL DECRETO 128**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
 ARTÍCULO SEGUNDO.- El Ejecutivo del Estado deberá contemplar una partida especial dentro del proyecto del Presupuesto de Egresos del Gobierno del Estado para el Ejercicio Fiscal de 2018, para hacer efectiva la aplicación el presente Decreto.
 
-TRANSITORIO DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIOS DEL DECRETO 160
+**TRANSITORIOS DEL DECRETO 160**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIOS DEL DECRETO 165
+**TRANSITORIOS DEL DECRETO 165**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIOS DEL DECRETO 166
+**TRANSITORIOS DEL DECRETO 166**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado.
 
 ARTÍCULO SEGUNDO.- La titular del Ejecutivo del Estado, a través del Secretario del Ramo, deberá de difundir entre las y los sonorenses, el derecho que tienen las mujeres embarazadas de recibir la asistencia médica necesaria, cuando se encuentren ante una urgencia obstétrica independientemente de su derechohabiencia o afiliación a cualquier esquema de aseguramiento.
 
-TRANSITORIO DEL DECRETO 209
+**TRANSITORIO DEL DECRETO 209**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIOS DEL DECRETO 64
+**TRANSITORIOS DEL DECRETO 64**
 
 ARTÍCULO PRIMERO.- El presente decreto entrara en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
 ARTÍCULO SEGUNDO.- El Titular del Poder Ejecutivo y los Ayuntamientos, deberán adecuar sus disposiciones reglamentarias a lo dispuesto en el presente Decreto, a más tardar, dentro de los ciento ochenta días naturales después de su entrada en vigor.
 
-TRANSITORIOS DEL DECRETO 85
+**TRANSITORIOS DEL DECRETO 85**
 
 ARTÍCULO ÚNICO.- El Presente Decreto entrará en vigor al siguiente día de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIOS DEL DECRETO 103
+**TRANSITORIOS DEL DECRETO 103**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado.
 
 ARTÍCULO SEGUNDO.- El Ejecutivo del Estado contará con una plazo de 180 días naturales contados a partir de la entrada en vigor de la presente Ley para adecuar sus reglamentaciones al presente decreto.
 
-TRANSITORIOS DEL DECRETO 117
+**TRANSITORIOS DEL DECRETO 117**
 
 ARTICULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -3270,47 +3269,47 @@ ARTICULO SEGUNDO.- La Secretaría de Hacienda en coordinación con la Secretarí
 
 ARTÍCULO TERCERO.- Para estar en posibilidad de dar cumplimiento de las disposiciones contenidas en el Artículo 110 BIS de la Ley de Salud del Estado de Sonora, que se adiciona en términos del Artículo Segundo del presente Decreto, la Secretaría de Salud deberá convocar al Titular de la Secretaría de Hacienda, al Titular de la Secretaría de la Contraloría General del Estado, al Titular del Instituto Superior de Auditoría y Fiscalización y a por lo menos un representante de organizaciones ciudadanas, con el objeto de integrar un Comité de Supervisión que implementará el proceso de asignaciones presupuestales y dará puntual seguimiento.
 
-TRANSITORIO DEL DECRETO 133
+**TRANSITORIO DEL DECRETO 133**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 176
+**TRANSITORIO DEL DECRETO 176**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 178
+**TRANSITORIO DEL DECRETO 178**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 179
+**TRANSITORIO DEL DECRETO 179**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 184
+**TRANSITORIO DEL DECRETO 184**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 188
+**TRANSITORIO DEL DECRETO 188**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor el día de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 86
+**TRANSITORIOS DEL DECRETO 86**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
 ARTÍCULO SEGUNDO.- El Poder Judicial del Estado de Sonora, en plazo de sesenta días naturales a partir de la entrada en vigor del presente Decreto, deberá de firmar convenios de colaboración con las autoridades de Salud y la Comisión Estatal de los Derechos Humanos para dar cumplimiento a lo dispuesto en este ordenamiento jurídico.
 
-TRANSITORIOS DEL DECRETO 120
+**TRANSITORIOS DEL DECRETO 120**
 
 ARTÍCULO PRIMERO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
 ARTÍCULO SEGUNDO. - La Secretaría de Salud del Estado, tendrá un plazo de 90 días a partir de la entrada en vigor del presente Decreto para expedir la reglamentación correspondiente e implementar una base de datos, para el control de los registros de las donaciones y las pólizas del programa de seguro de sangre individual.
 
-TRANSITORIO DEL DECRETO 179
+**TRANSITORIO DEL DECRETO 179**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 56
+**TRANSITORIOS DEL DECRETO 56**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -3318,13 +3317,13 @@ ARTÍCULO SEGUNDO.- El Consejo Estatal de Salud a que se refiere la Ley de Salud
 
 ARTÍCULO TERCERO.- Los acuerdos y demás instrumentos jurídicos asumidos por el Consejo Estatal de Salud con anterioridad a la entrada en vigor del presente Decreto, continuarán siendo atendidos por este conforme a la normatividad aplicable.
 
-TRANSITORIOS DEL DECRETO 102
+**TRANSITORIOS DEL DECRETO 102**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
 ARTÍCULO SEGUNDO.- La Secretaría de Salud contará con un plazo de 180 días naturales para emitir los lineamientos, protocolos y convenios necesarios para dar cumplimiento al presente Decreto.
 
-TRANSITORIOS DEL DECRETO 147
+**TRANSITORIOS DEL DECRETO 147**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -3420,7 +3419,7 @@ DECRETO 102; B.O No. Edición Especial;, de fecha 24 de abril de 2026, que se ad
 
 DECRETO 147; B.O No. 43 sección I, de fecha 26 de noviembre de 2026, que se reforma la fracción II y se adiciona un último párrafo al artículo 50.
 
-Í N D I C E
+ÍNDICE
 
 LEY DE SALUD PARA EL ESTADO DE SONORA 1
 
@@ -3786,4 +3785,4 @@ CAPITULO V 74
 
 PRESCRIPCION 74
 
-T R A N S I T O R I O S 74
+TRANSITORIOS 74

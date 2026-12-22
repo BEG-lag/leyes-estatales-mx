@@ -3,7 +3,6 @@ title: Reglamento de las Condiciones Generales de Trabajo de los Servidores Púb
 slug: jalisco_reglamento_de_las_condiciones_generales_de_trabajo_de_los_servidores_publicos_qu_d20dab08
 kind: reglamento
 jurisdiction: Jalisco
-last_reform: '2020-02-27'
 articles: 88
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20de%20las%20Condiciones%20Generales%20de%20Trabajo%20de%20los%20Servidores%20P%C3%BAblicos%20que%20laboran%20en%20el%20Poder%20Legislativo%20del%20Estado%20de%20Jalisco.doc
 publisher: H. Congreso del Estado de Jalisco

@@ -3,13 +3,14 @@ title: Ley de Imagen Institucional para el Estado de Aguascalientes y sus Munici
 slug: aguascalientes_ley_de_imagen_institucional_para_el_estado_de_aguascalientes_y_sus_municipios
 kind: ley
 jurisdiction: Aguascalientes
-last_reform: '2019-10-15'
+last_reform: '2017-10-02'
 articles: 20
 source: https://congresoags.gob.mx/agenda_legislativa/leyes/descargarDoc/210
 publisher: H. Congreso del Estado de Aguascalientes
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2017-10-02'
 ---
 
 # Ley de Imagen Institucional para el Estado de Aguascalientes y sus Municipios

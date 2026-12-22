@@ -6,10 +6,12 @@ jurisdiction: Sonora
 last_reform: '2026-05-18'
 articles: 195
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2026/07/Wu_gdlkTQGqBdSnztSKnwhDbnREfy3I.docx
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-05-18'
 ---
 
 # Ley de Educación para el Estado de Sonora
@@ -1376,13 +1378,13 @@ V.- Solicitar a la Comisión Nacional para la Mejora Continua de la Educación e
 
 VI.- Celebrar convenios de cooperación, coordinación y concertación con los sectores públicos, privados y sociales, para promover los derechos de las niñas, niños, adolescentes y jóvenes, y el fomento de la cultura de la paz, resolución no violenta de conflictos, fortalecimiento de la cohesión comunitaria y convivencia armónica dentro de las escuelas;
 
-VII.- Hacer del conocimiento de las autoridades competentes las conductas que pueden resultar constitutivas de infracciones o delitos cometidos en contra de las niñas, los niños, adolescentes y jóvenes por el ejercicio de cualquier maltrato o tipo de violencia en el entorno escolar, familiar o comunitario, así́ como promover su defensa en las instancias administrativas o judiciales;
+VII.- Hacer del conocimiento de las autoridades competentes las conductas que pueden resultar constitutivas de infracciones o delitos cometidos en contra de las niñas, los niños, adolescentes y jóvenes por el ejercicio de cualquier maltrato o tipo de violencia en el entorno escolar, familiar o comunitario, así como promover su defensa en las instancias administrativas o judiciales;
 
 VIII.- Realizar campañas, mediante el uso de las tecnologías de la información, comunicación, conocimiento y aprendizaje digital, que concienticen sobre la importancia de una convivencia libre de violencia o maltrato, ya sea psicológico, físico o cibernético, en los ámbitos familiar, comunitario, escolar y social;
 
 IX.- Promover la cultura de la paz, a través de cursos o talleres o, en su caso, mediante el establecimiento de una cátedra para la paz, en los programas de estudio de las instituciones de educación básica y de nivel medio superior, con la finalidad de fomentar la cultura de la paz como un conjunto de valores, actitudes, tradiciones, comportamientos y estilos de vida basados en los principios de libertad, justicia, democracia, solidaridad, pluralismo, diversidad cultural, diálogo y entendimiento; y
 
-X.- Elaborar y difundir materiales educativos para la prevención y atención de los tipos y modalidades de maltrato escolar, así́ como coordinar campañas de información sobre las mismas.
+X.- Elaborar y difundir materiales educativos para la prevención y atención de los tipos y modalidades de maltrato escolar, así como coordinar campañas de información sobre las mismas.
 
 ###### Artículo 94.
 
@@ -1606,7 +1608,7 @@ La autoridad educativa estatal y autoridades municipales atenderán de manera pr
 
 En materia de inclusión se realizarán acciones, de manera gradual, orientadas a identificar, prevenir y reducir las barreras que limitan el acceso, permanencia, participación y aprendizaje de todos los educandos que mejoren las condiciones para la infraestructura educativa.
 
-A partir de los programas que emita la Federación, se garantizará la existencia de baños y de agua potable para consumo humano con suministro continuo en cada inmueble de uso escolar público conforme a los lineamientos que emita la Secretaría de Salud en coordinación con la autoridad educativa federal, así como de espacios para la activación física, la recreación, la práctica del deporte y la educación física.
+A partir de los programas que emita la Federación, se garantizará la existencia de baños y de agua potable para consumo humano con suministro continuo en cada inmueble de uso escolar público conforme a los lineamientos que emita la Secretaría de Salud en coordinación con la autoridad educativa federal, así como de espacios para la activación física, la recreación, la práctica del deporte y la educación física.
 
 Instancia estatal para ejercer las atribuciones
 
@@ -1622,7 +1624,7 @@ para la infraestructura física educativa
 
 ###### Artículo 111.
 
-La Secretaría, en el ámbito de su respectiva competencia, deberá́ desarrollar la planeación financiera y administrativa que contribuya a optimizar los recursos en materia de espacios educativos al servicio del Sistema Educativo Estatal, realizando las previsiones necesarias para que los recursos económicos destinados para ese efecto, sean prioritarios y oportunos, y las respectivas obligaciones se atiendan de manera gradual y progresiva, de acuerdo con la disponibilidad presupuestal, debiendo establecer las condiciones presupuestales, administrativas y jurídicas para facilitar y fomentar la inversión en la materia.
+La Secretaría, en el ámbito de su respectiva competencia, deberá desarrollar la planeación financiera y administrativa que contribuya a optimizar los recursos en materia de espacios educativos al servicio del Sistema Educativo Estatal, realizando las previsiones necesarias para que los recursos económicos destinados para ese efecto, sean prioritarios y oportunos, y las respectivas obligaciones se atiendan de manera gradual y progresiva, de acuerdo con la disponibilidad presupuestal, debiendo establecer las condiciones presupuestales, administrativas y jurídicas para facilitar y fomentar la inversión en la materia.
 
 Asimismo, promoverán mecanismos para acceder a fuentes alternas de financiamiento conforme lo establezcan las disposiciones aplicables.
 
@@ -2678,9 +2680,9 @@ Las acciones de vigilancia a las que se refiere el artículo 148 de esta Ley que
 
 Recurso administrativo
 
-En contra de las resoluciones emitidas por las autoridades educativas en materia de autorización y reconocimiento de validez oficial de estudios y los trámites y procedimientos relacionados con los mismos, con fundamento en las disposiciones de esta Ley y las normas que de ella deriven, el afectado podrá́ optar entre interponer el recurso de inconformidad o intentar el juicio correspondiente ante el Tribunal de Justicia Administrativa del Estado de Sonora.
+En contra de las resoluciones emitidas por las autoridades educativas en materia de autorización y reconocimiento de validez oficial de estudios y los trámites y procedimientos relacionados con los mismos, con fundamento en las disposiciones de esta Ley y las normas que de ella deriven, el afectado podrá optar entre interponer el recurso de inconformidad o intentar el juicio correspondiente ante el Tribunal de Justicia Administrativa del Estado de Sonora.
 
-También podrá́ interponerse el recurso cuando la autoridad no dé respuesta en un plazo de sesenta días hábiles siguientes a la presentación de las solicitudes de autorización o de reconocimiento de validez oficial de estudios.
+También podrá interponerse el recurso cuando la autoridad no dé respuesta en un plazo de sesenta días hábiles siguientes a la presentación de las solicitudes de autorización o de reconocimiento de validez oficial de estudios.
 
 ###### Artículo 175.
 
@@ -2808,7 +2810,7 @@ Artículo Tercero.- La Secretaría deberá emitir y adecuar los reglamentos, acu
 
 Los procedimientos y trámites que se iniciaron con anterioridad a la entrada en vigor de esta Ley, continuarán, hasta su conclusión, regidos con los reglamentos, acuerdos y demás disposiciones de carácter general en los cuales se fundamentaron.
 
-Artículo Cuarto.- Las erogaciones que se generen con motivo de la entrada en vigor de la presente Ley, se realizarán con cargo a la disponibilidad presupuestaria que se apruebe para tal fin al sector educativo en el ejercicio fiscal de que se trate, lo cual se llevará a cabo de manera progresiva con el objeto de cumplir con las obligaciones que tendrán a su cargo las autoridades competentes.
+Artículo Cuarto.- Las erogaciones que se generen con motivo de la entrada en vigor de la presente Ley, se realizarán con cargo a la disponibilidad presupuestaria que se apruebe para tal fin al sector educativo en el ejercicio fiscal de que se trate, lo cual se llevará a cabo de manera progresiva con el objeto de cumplir con las obligaciones que tendrán a su cargo las autoridades competentes.
 
 Artículo Quinto.- Las autoridades educativas, en coordinación con las autoridades correspondientes, realizarán consultas de buena fe y de manera previa, libre e informada, de acuerdo con las disposiciones legales nacionales e internacionales en la materia, en pueblos y comunidades indígenas o afromexicanas relativo a la aplicación de las disposiciones que, en materia de educación indígena, son contempladas en esta Ley; hasta en tanto, las autoridades educativas no realizarán ninguna acción derivada de la aplicación de dichas disposiciones.
 
@@ -2822,13 +2824,13 @@ Artículo Octavo.- Hasta que se encuentren publicados por la Autoridad Educativa
 
 Artículo Noveno.- El Programa Educativo Estatal previsto en el artículo 116 de esta Ley se presentará en un plazo no mayor a ciento ochenta días contados a la entrada en vigor del mismo. Dicho Programa se actualizará en el caso de los cambios de administración del Poder Ejecutivo Estatal y observará lo establecido en la presente Ley.
 
-TRANSITORIOS DEL DECRETO 152
+**TRANSITORIOS DEL DECRETO 152**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
 ARTÍCULO SEGUNDO.- La Secretaría deberá de emitir los criterios y lineamientos que regirán los acuerdos y convenios sobre movilidad académica o estudiantil dentro del plazo de 90 días naturales, contados a partir de la entrada en vigor del presente Decreto.
 
-TRANSITORIOS DEL DECRETO 158
+**TRANSITORIOS DEL DECRETO 158**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrara en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -2838,25 +2840,25 @@ La Convocatoria deberá expedirse en un término que no deberá exceder un térm
 
 ARTÍCULO TERCERO.- La Secretaría de Educación y Cultura, deberá emitir las disposiciones e instrumentos a que hace referencia el Artículo 47 BIS 4 del presente Decreto, dentro de los seis meses siguientes a la entrada en vigor de este ordenamiento jurídico.
 
-TRANSITORIO DEL DECRETO 159
+**TRANSITORIO DEL DECRETO 159**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 176
+**TRANSITORIO DEL DECRETO 176**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 71
+**TRANSITORIOS DEL DECRETO 71**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
 ARTÍCULO SEGUNDO.- Se establece un periodo de 30 días hábiles para que el Poder Ejecutivo realice las adecuaciones pertinentes al presente decreto, y se establece un plazo adicional de 30 días hábiles para que las instituciones educativas adecuen sus reglamentos escolares al presente Decreto, conforme a las disposiciones reglamentarias que para tal efecto emita el Poder Ejecutivo.
 
-TRANSITORIO DEL DECRETO 73
+**TRANSITORIO DEL DECRETO 73**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 83
+**TRANSITORIOS DEL DECRETO 83**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -2866,21 +2868,21 @@ ARTÍCULO TERCERO.- Los municipios, en coordinación con la Secretaría de Educa
 
 ARTÍCULO CUARTO.- Los alumnos que tengan iniciado el trámite para acreditar su servicio social con anterioridad a la entrada en vigor del presente decreto, no estarán obligados a cumplir con el requisito adicional para la acreditación del servicio social previsto en el artículo 135 Bis de la Ley de Educación del Estado de Sonora.
 
-TRANSITORIO DEL DECRETO 89
+**TRANSITORIO DEL DECRETO 89**
 
-ARTÍCULO ÚNICO. - El presente Decreto entrará en vigencia al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
+ARTÍCULO ÚNICO. - El presente Decreto entrará en vigencia al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 88
+**TRANSITORIOS DEL DECRETO 88**
 
-ARTÍCULO PRIMERO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Sonora.
+ARTÍCULO PRIMERO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Sonora.
 
-ARTÍCULO SEGUNDO. - El titular del Ejecutivo Estatal expedirá́ las disposiciones reglamentarias de la presente Ley en un plazo no mayor a sesenta días naturales a partir de la entrada en vigor de la misma.
+ARTÍCULO SEGUNDO. - El titular del Ejecutivo Estatal expedirá las disposiciones reglamentarias de la presente Ley en un plazo no mayor a sesenta días naturales a partir de la entrada en vigor de la misma.
 
-ARTÍCULO TERCERO. - La Secretaría de Salud, la Secretaría de Educación y el Sistema Estatal para el Desarrollo Integral de la Familia de manera coordinada, someterán a consideración del Titular del Ejecutivo Estatal las políticas y programas en materia de Trastorno del Espectro Autista en un plazo que no rebase los noventa días naturales a partir de la entrada en vigor del Reglamento a que se refiere el artículo segundo transitorio de la presente Ley.
+ARTÍCULO TERCERO. - La Secretaría de Salud, la Secretaría de Educación y el Sistema Estatal para el Desarrollo Integral de la Familia de manera coordinada, someterán a consideración del Titular del Ejecutivo Estatal las políticas y programas en materia de Trastorno del Espectro Autista en un plazo que no rebase los noventa días naturales a partir de la entrada en vigor del Reglamento a que se refiere el artículo segundo transitorio de la presente Ley.
 
-ARTÍCULO CUARTO. - En un plazo de noventa días naturales posteriores a la entrada en vigor del Reglamento a que se refiere el artículo segundo transitorio de la presente Ley, la Secretaría de Educación expedirá́ el “Manual de Apoyo a Docentes en Trastorno del Espectro Autista” y el “Protocolo de Actuación para la Atención de las Personas con Trastorno del Espectro Autista”.
+ARTÍCULO CUARTO. - En un plazo de noventa días naturales posteriores a la entrada en vigor del Reglamento a que se refiere el artículo segundo transitorio de la presente Ley, la Secretaría de Educación expedirá el “Manual de Apoyo a Docentes en Trastorno del Espectro Autista” y el “Protocolo de Actuación para la Atención de las Personas con Trastorno del Espectro Autista”.
 
-TRANSITORIOS DEL DECRETO 135
+**TRANSITORIOS DEL DECRETO 135**
 
 ARTÍCULO PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -2888,11 +2890,11 @@ ARTÍCULO SEGUNDO.- La Secretaría de Educación y Cultura, y el Instituto de Be
 
 ARTÍCULO TERCERO.- La Secretaría de Educación y Cultura, y el Instituto de Becas y Crédito Educativo del Estado de Sonora, en coordinación con la Secretaría de Hacienda, deberán implementar de manera gradual el sistema universal de becas a que se refiere el presente Decreto, sujetándose a metas de corto, mediano y largo plazo, a efecto de garantizar el equilibrio y balance sostenible de las finanzas públicas del Estado.
 
-TRANSITORIOS DEL DECRETO 170
+**TRANSITORIOS DEL DECRETO 170**
 
 ARTÍCULO ÚNICO.- El presente decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 37
+**TRANSITORIOS DEL DECRETO 37**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -2900,7 +2902,7 @@ ARTÍCULO SEGUNDO.- El Ejecutivo del Estado cuenta con un plazo de 90 días natu
 
 ARTÍCULO TERCERO.- A partir de la entrada en vigor del presente Decreto, los ayuntamientos del Estado cuentan con un plazo de 180 días naturales para emitir su Programa Municipal de Corresponsabilidad Social Educativa.
 
-TRANSITORIOS DEL DECRETO 38
+**TRANSITORIOS DEL DECRETO 38**
 
 ARTÍCULO PRIMERO. - El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Estado de Sonora.
 
@@ -2908,7 +2910,7 @@ ARTÍCULO SEGUNDO. - En un plazo de 60 días naturales a partir de la entrada en
 
 Con la opinión a que se refiere el párrafo anterior, la Secretaría de Educación y Cultura deberá presentar una propuesta que contenga el plan y programa de estudios con contenidos regionales en los que se inculque la cultura del cuidado del agua y se imparta educación sobre su uso responsable, para cuya elaboración deberá convocar a académicos y expertos en la materia.
 
-TRANSITORIOS DEL DECRETO 105
+**TRANSITORIOS DEL DECRETO 105**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente al de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -2946,7 +2948,7 @@ Decreto 38; B.O No. 29 sección II, de fecha 10 de abril de 2025, que REFORMAN l
 
 Decreto 105; B.O No. 40 sección II, de fecha 18 de mayo de 2026, que se reforman los artículos 65, fracción XII; y 68, párrafo segundo; y se adiciona un quinto párrafo al artículo 68.
 
-Í N D I C E
+ÍNDICE
 
 LEY DE EDUCACIÓN DEL ESTADO DE SONORA 8
 

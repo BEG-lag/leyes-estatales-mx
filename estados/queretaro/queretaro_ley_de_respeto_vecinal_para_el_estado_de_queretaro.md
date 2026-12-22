@@ -3,7 +3,7 @@ title: Ley de Respeto Vecinal para el Estado de Querétaro
 slug: queretaro_ley_de_respeto_vecinal_para_el_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2022-07-01'
+last_reform: '2022-06-10'
 articles: 124
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-052.pdf
 publisher: Legislatura del Estado de Querétaro
@@ -106,11 +106,11 @@ I. Prevalencia del diálogo para la solución de conflictos; (Adición P. O. No.
 
 II. Privilegiar la solución del conflicto sobre los formalismos procedimentales, a través de medios alternativos de solución de controversias; (Adición P. O. No. 42, 10-VI-22)
 
-III. Imparcialidad de las autoridades al resolver un conflicto; (Adición P. O. No. 42, 10-VI-
+III. Imparcialidad de las autoridades al resolver un conflicto; (Adición P. O. No. 42, 10-VI- 22)
 
 IV. Fomento de la participación comunitaria para el fortalecimiento de la democracia y la cohesión social; y (Adición P. O. No. 42, 10-VI-22)
 
-V. Capacitación a los cuerpos policiacos en materia de cultura cívica. (Adición P. O. No.
+V. Capacitación a los cuerpos policiacos en materia de cultura cívica. (Adición P. O. No. 42, 10-VI-22)
 
 ###### Artículo 6 Quater.
 
@@ -188,7 +188,7 @@ Los Juzgados Cívicos deben privilegiar la solución del conflicto sobre los for
 
 Los Juzgados Cívicos deben privilegiar la oralidad y el uso de medios electrónicos, ópticos o de cualquier otra tecnología. (Adición P. O. No. 42, 10-VI-22) Los Juzgados Cívicos brindarán asistencia jurídica gratuita a los probables infractores a través de abogados que actuarán durante la prestación del servicio de forma diligente, ética, profesional, técnica y eficaz. (Adición P. O. No. 42, 10-VI-22)
 
-Los abogados que brinden asistencia jurídica a los probables infractores deben acreditar formación, aptitudes y experiencia adecuadas a la naturaleza de sus funciones. (Adición P. O. No.
+Los abogados que brinden asistencia jurídica a los probables infractores deben acreditar formación, aptitudes y experiencia adecuadas a la naturaleza de sus funciones. (Adición P. O. No. 42, 10-VI-22)
 
 ### Título Segundo · De las infracciones administrativas
 
@@ -216,7 +216,7 @@ VII. Los demás que establezca la presente Ley, los reglamentos municipales que 
 
 Cuando las faltas administrativas se comentan en domicilios o espacios particulares, la persona que tenga la facultad legal sobre el inmueble, podrá autorizar el ingreso del elemento de policía para intervenir y ejercer sus funciones legales. (Adición P. O. No. 42, 10-VI-22)
 
-En todo caso la policía podrá emplear los medios alternativos de solución de conflictos, cuando estos procedan y en los términos de la legislación aplicable. (Adición P. O. No. 42, 10-VI-
+En todo caso la policía podrá emplear los medios alternativos de solución de conflictos, cuando estos procedan y en los términos de la legislación aplicable. (Adición P. O. No. 42, 10-VI- 22)
 
 ###### Artículo 9 Bis.
 
@@ -258,7 +258,7 @@ I. Vejar o intimidar física o verbalmente a cualquier persona; (Adición P. O. 
 
 VI-22)
 
-II. Coaccionar de cualquier manera a otra persona para realizar alguna conducta que atente contra su voluntad, su libre autodeterminación o represente un trato degradante, siempre que no constituya en sí mismo un delito; (Adición P. O. No. 42,
+II. Coaccionar de cualquier manera a otra persona para realizar alguna conducta que atente contra su voluntad, su libre autodeterminación o represente un trato degradante, siempre que no constituya en sí mismo un delito; (Adición P. O. No. 42, 10-VI-22)
 
 III. Permitir a personas menores de edad el acceso a lugares a los que expresamente les esté prohibido, así como promover o permitir que estos realicen cualquier actividad en el espacio público, por la que se pretenda obtener un ingreso económico, siempre que no constituya en sí mismo un delito; y (Adición P. O. No. 42, 10-VI-22)
 
@@ -300,7 +300,7 @@ La comisión de las faltas administrativas señaladas en este artículo, podrán
 
 En términos de lo dispuesto en los reglamentos gubernativos municipales, podrán considerarse infracciones contra la seguridad ciudadana: (Ref. P. O. No. 42, 10-VI-22)
 
-I. Permitir a la persona propietaria o poseedora de un animal que éste transite libremente o transitar con él sin adoptar las medidas de seguridad necesarias, de acuerdo con las características particulares del animal, para prevenir posibles ataques a otras personas o animales, así como azuzarlo o no contenerlo; (Ref. P. O. No. 42,
+I. Permitir a la persona propietaria o poseedora de un animal que éste transite libremente o transitar con él sin adoptar las medidas de seguridad necesarias, de acuerdo con las características particulares del animal, para prevenir posibles ataques a otras personas o animales, así como azuzarlo o no contenerlo; (Ref. P. O. No. 42, 10-VI-22)
 
 II. Bloquear injustificadamente con objetos el uso de la vía y el espacio público; (Ref. P.
 
@@ -896,7 +896,7 @@ III. Nombre, domicilio del ofendido o de la persona que hubiere informado de la 
 
 IV. En su caso, la lista de objetos recogidos, que tuvieren relación con la probable infracción; (Ref. P. O. No. 42, 10-VI-22)
 
-V. Nombre, número de placa o jerarquía, unidad de adscripción y firma del policía que hace la presentación, así como en su caso, número de vehículo; y (Ref. P. O. No. 42,
+V. Nombre, número de placa o jerarquía, unidad de adscripción y firma del policía que hace la presentación, así como en su caso, número de vehículo; y (Ref. P. O. No. 42, 10-VI-22)
 
 VI. Número del Juzgado, en su caso, al que se hará la presentación del probable infractor, domicilio y número telefónico. (Ref. P. O. No. 42, 10-VI-22)
 
@@ -1018,7 +1018,7 @@ II. Multa de 35 a 100 veces el valor de la Unidad de Medida y Actualización al 
 
 III. Arresto hasta por 36 horas.
 
-Cuando se acumulen sanciones, correcciones disciplinarias o medidas de apremio, cada una se cumplirá por separado, dejando registro detallado de cada procedimiento. (Ref. P. O. No. 42,
+Cuando se acumulen sanciones, correcciones disciplinarias o medidas de apremio, cada una se cumplirá por separado, dejando registro detallado de cada procedimiento. (Ref. P. O. No. 42, 10-VI-22)
 
 ###### Artículo 70.
 
@@ -1106,7 +1106,7 @@ II. El domicilio y teléfono de las oficinas del Juzgado Cívico, nombre, cargo 
 
 III. Nombre y domicilio del probable infractor; (Adición P. O. No. 42, 10-VI-22)
 
-IV. Una descripción sucinta de la presunta infracción que se imputa, así como aquellos datos que pudieren interesar para los fines del procedimiento; (Adición P. O. No. 42,
+IV. Una descripción sucinta de la presunta infracción que se imputa, así como aquellos datos que pudieren interesar para los fines del procedimiento; (Adición P. O. No. 42, 10-VI-22)
 
 V. Día, mes año y hora para la celebración de la audiencia; y (Adición P. O. No. 42, 10-
 
@@ -1192,7 +1192,7 @@ VI. Las demás que establezcan las disposiciones jurídicas aplicables. (Adició
 
 Los trabajos en favor de la comunidad podrán prestarse para tanto en instituciones públicas como privadas. (Adición P. O. No. 42, 10-VI-22)
 
-Los trabajos a favor de la comunidad en ningún caso se desarrollarán en forma denigrante y no podrán afectar la salud, integridad y dignidad humana del infractor. (Adición P. O. No. 42, 10-VI-
+Los trabajos a favor de la comunidad en ningún caso se desarrollarán en forma denigrante y no podrán afectar la salud, integridad y dignidad humana del infractor. (Adición P. O. No. 42, 10-VI- 22)
 
 ###### Artículo 86 Ter.
 
@@ -1384,7 +1384,7 @@ El policía explicará a las partes en qué consiste el alcance del convenio ado
 
 El convenio conciliatorio tiene por objeto: (Adición P. O. No. 42, 10-VI-22)
 
-I. La solución pacífica del conflicto, así como la reparación de daño; (Adición P. O. No.
+I. La solución pacífica del conflicto, así como la reparación de daño; (Adición P. O. No. 42, 10-VI-22)
 
 II. Obtener la manifestación de los participantes de no reincidir en conductas que den motivo a un nuevo conflicto; y (Adición P. O. No. 42, 10-VI-22)
 

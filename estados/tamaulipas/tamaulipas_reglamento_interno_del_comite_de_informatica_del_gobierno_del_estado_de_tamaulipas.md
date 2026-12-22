@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1998-02-25'
 ---
 
 # Reglamento Interno del Comité de Informática del Gobierno del Estado de Tamaulipas

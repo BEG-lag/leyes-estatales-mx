@@ -4,15 +4,18 @@ slug: nayarit_ley_de_derechos_y_cultura_indigena_del_estado_de_nayarit
 kind: ley
 jurisdiction: Nayarit
 last_reform: '2025-09-15'
-articles: 87
+articles: 88
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/derechos_y_cultura_indigena_del_estado_de_nayarit_ley_de.doc
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2026-12-07'
+  gazette: Periódico Oficial del Estado de Nayarit
+  in_force: '2026-12-08'
+  articles:
+  - '5'
 ---
 
 # Ley de Derechos y Cultura Indígena del Estado de Nayarit
@@ -187,7 +190,9 @@ En las apelaciones interpuestas en relación con las sentencias condenatorias qu
 
 En los recursos interpuestos por los indígenas o sus defensores, se suplirá la deficiencia de la queja.
 
-Artículos 31.- El Ejecutivo del Estado deberá considerar las condiciones económicas, sociales y culturales de los indígenas sentenciados, para hacer accesible la aplicación de los beneficios preliberatorios a que tenga derecho.
+###### Artículo 31.
+
+El Ejecutivo del Estado deberá considerar las condiciones económicas, sociales y culturales de los indígenas sentenciados, para hacer accesible la aplicación de los beneficios preliberatorios a que tenga derecho.
 
 ###### Artículo 32.
 

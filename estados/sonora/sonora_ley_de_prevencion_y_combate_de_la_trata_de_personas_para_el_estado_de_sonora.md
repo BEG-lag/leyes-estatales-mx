@@ -3,9 +3,10 @@ title: Ley de Prevención y Combate de la Trata de Personas para el Estado de So
 slug: sonora_ley_de_prevencion_y_combate_de_la_trata_de_personas_para_el_estado_de_sonora
 kind: ley
 jurisdiction: Sonora
-last_reform: '2017-08-28'
+last_reform: '2011-03-10'
 articles: 34
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/09HMNgcupJwbikafOQUoPIfjvIHXbaex.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: publicado
@@ -369,7 +370,7 @@ A P E N D I C E
 
 Ley 157, B. O. No. 20, sección II, de fecha 10 de marzo de 2011.
 
-I N D I C E
+INDICE
 
 LEY DE PREVENCIÓN Y COMBATE DE LA TRATA DE PERSONAS PARA EL ESTADO
 

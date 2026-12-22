@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-11-04'
 ---
 
 # Ley Estatal de Salud
@@ -3308,7 +3309,9 @@ Cuando el presunto infractor impugnare los actos de la Autoridad Sanitaria, se i
 
 Los interesados podrán hacer valer la prescripción, por vía de excepción. La autoridad deberá declararla de oficio.
 
-(Del Decreto del Honorable Congreso del Estado, por el que expide la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el martes 15 de noviembre de 1994, Número 40, Segunda Sección, Tomo CCLI).
+## TRANSITORIOS
+
+**(Del Decreto del Honorable Congreso del Estado, por el que expide la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el martes 15 de noviembre de 1994, Número 40, Segunda Sección, Tomo CCLI).**
 
 ARTÍCULO PRIMERO. El presente decreto entrará en vigor a los 30 días siguientes a partir de su publicación en el Periódico Oficial del Estado.
 
@@ -3378,7 +3381,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Legislativo, en la Heroica Ciudad de Puebla de Zaragoza, a los cuatro días del mes de diciembre de dos mil nueve.- El Gobernador Constitucional del Estado- LICENCIADO MARIO P. MARÍN TORRES.- Rúbrica .- El Secretario de Gobernación.- LICENCIADO MARIO ALBERTO MONTERO SERRANO.- Rúbrica.
 
-(Del Decreto del Honorable Congreso del Estado, por virtud del cual se adiciona un último párrafo a los artículos 90 y 97, ambos de la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el miércoles 27 de noviembre de 2013, Número 10, Quinta Sección, Tomo CDLXIII).
+**(Del Decreto del Honorable Congreso del Estado, por virtud del cual se adiciona un último párrafo a los artículos 90 y 97, ambos de la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el miércoles 27 de noviembre de 2013, Número 10, Quinta Sección, Tomo CDLXIII).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3388,7 +3391,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Heroica Puebla de Zaragoza, a los diecinueve días del mes de julio de dos mil trece.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. LUIS MALDONADO VENEGAS.- Rúbrica.
 
-(Del Decreto del Honorable Congreso del Estado, por virtud del cual se REFORMAN la fracción XII del artículo 29, la fracción I del 126, la fracción II del 162, y se ADICIONA un párrafo tercero al artículo 165 de la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el viernes 29 de noviembre de 2013, Número 11, Quinta Sección, Tomo CDLXIII).
+**(Del Decreto del Honorable Congreso del Estado, por virtud del cual se REFORMAN la fracción XII del artículo 29, la fracción I del 126, la fracción II del 162, y se ADICIONA un párrafo tercero al artículo 165 de la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el viernes 29 de noviembre de 2013, Número 11, Quinta Sección, Tomo CDLXIII).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3400,7 +3403,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Heroica Puebla de Zaragoza, a los diecinueve días del mes de julio de dos mil trece.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. LUIS MALDONADO VENEGAS.- Rúbrica.
 
-(Del Decreto del Honorable Congreso del Estado, por virtud del cual se Reforma el segundo párrafo del artículo 260 y se Adicionan los artículos 177 Bis y 263 Bis, todos de la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el lunes 9 de diciembre de 2013, Número 4, Segunda Sección, Tomo CDLXIV).
+**(Del Decreto del Honorable Congreso del Estado, por virtud del cual se Reforma el segundo párrafo del artículo 260 y se Adicionan los artículos 177 Bis y 263 Bis, todos de la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el lunes 9 de diciembre de 2013, Número 4, Segunda Sección, Tomo CDLXIV).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3416,7 +3419,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los catorce días del mes de noviembre de dos mil trece.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. LUIS MALDONADO VENEGAS.- Rúbrica.
 
-(Del Decreto del Honorable Congreso del Estado, por virtud del cual se reforman los párrafos primero y segundo y la fracción VIII del artículo 142 de la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el lunes 30 de diciembre de 2013, Número 12, Décima Sexta Sección, Tomo CDLXIV).
+**(Del Decreto del Honorable Congreso del Estado, por virtud del cual se reforman los párrafos primero y segundo y la fracción VIII del artículo 142 de la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el lunes 30 de diciembre de 2013, Número 12, Décima Sexta Sección, Tomo CDLXIV).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3426,7 +3429,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintinueve días del mes de noviembre de dos mil trece.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. LUIS MALDONADO VENEGAS.- Rúbrica.
 
-(Del Decreto del Honorable Congreso del Estado, por virtud del cual se reforma el primer párrafo del artículo 72 de la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el lunes 30 de diciembre de 2013, Número 12, Décima Octava Sección, Tomo CDLXIV).
+**(Del Decreto del Honorable Congreso del Estado, por virtud del cual se reforma el primer párrafo del artículo 72 de la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el lunes 30 de diciembre de 2013, Número 12, Décima Octava Sección, Tomo CDLXIV).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3436,7 +3439,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los catorce días del mes de noviembre de dos mil trece.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. LUIS MALDONADO VENEGAS.- Rúbrica.
 
-(Del Decreto del Honorable Congreso del Estado, por virtud del cual se REFORMAN las fracciones V y VI del apartado C del artículo 12 y se ADICIONAN la fracción VII al apartado C del artículo 12 y el 133 Bis, todos de la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el lunes 30 de diciembre de 2013, Número 12, Décima Novena Sección, Tomo CDLXIV).
+**(Del Decreto del Honorable Congreso del Estado, por virtud del cual se REFORMAN las fracciones V y VI del apartado C del artículo 12 y se ADICIONAN la fracción VII al apartado C del artículo 12 y el 133 Bis, todos de la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el lunes 30 de diciembre de 2013, Número 12, Décima Novena Sección, Tomo CDLXIV).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3446,7 +3449,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los catorce días del mes de noviembre de dos mil trece.- El Gobernador Constitucional del Estado.- C. RAFAEL MORENO VALLE ROSAS.- Rúbrica.- El Secretario General de Gobierno.- C. LUIS MALDONADO VENEGAS.- Rúbrica.
 
-(Del Decreto del Honorable Congreso del Estado, por virtud del cual se ADICIONAN la fracción II Bis del Apartado B del artículo 4 y el Capítulo II Bis denominado Comercio Ambulante y Comercio en Puesto Semifijo del Título Décimo Segundo con sus artículos del 191 Bis al 191 Quinquies a la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el lunes 30 de diciembre de 2013, Número 12, Trigésima Cuarta Sección, Tomo CDLXIV).
+**(Del Decreto del Honorable Congreso del Estado, por virtud del cual se ADICIONAN la fracción II Bis del Apartado B del artículo 4 y el Capítulo II Bis denominado Comercio Ambulante y Comercio en Puesto Semifijo del Título Décimo Segundo con sus artículos del 191 Bis al 191 Quinquies a la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el lunes 30 de diciembre de 2013, Número 12, Trigésima Cuarta Sección, Tomo CDLXIV).**
 
 PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3492,7 +3495,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los diez días del mes de diciembre de dos mil quince. El Gobernador Constitucional del Estado. C. RAFAEL MORENO VALLE ROSAS. Rúbrica. El Encargado de Despacho de la Secretaría General de Gobierno. C. JORGE BENITO CRUZ BERMÚDEZ. Rúbrica. El Secretario de Salud. C. NEFTALÍ SALVADOR ESCOBEDO ZOLETTO. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona un segundo párrafo al artículo 66, los artículos 66 Bis, 66 Ter y 66 Quater, y un segundo párrafo a la fracción II del artículo 67, todos de la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el martes 29 de marzo de 2016, Número 18, Segunda Sección, Tomo CDXCI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona un segundo párrafo al artículo 66, los artículos 66 Bis, 66 Ter y 66 Quater, y un segundo párrafo a la fracción II del artículo 67, todos de la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el martes 29 de marzo de 2016, Número 18, Segunda Sección, Tomo CDXCI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día hábil siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3602,7 +3605,7 @@ TERCERO. La Secretaría de Planeación y Finanzas del Gobierno del Estado de Pue
 
 EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Palacio del Poder Legislativo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los cuatro días del mes de marzo de dos mil veinte. Diputada Presidenta JOSEFINA GARCÍA HERNÁNDEZ. Rúbrica. Diputado Vicepresidente. JUAN PABLO KURI CARBALLO. Rúbrica. Diputado Vicepresidente. RAÚL ESPINOSA MARTÍNEZ. Rúbrica. Diputado Secretario. URUVIEL GONZÁLEZ VIEYRA. Rúbrica. Diputada Secretaria. BÁRBARA DIMPNA MORÁN AÑORVE. Rúbrica. Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en la Sede del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los diez días del mes de marzo de dos mil veinte. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. El Secretario de Gobernación. CIUDADANO DAVID MÉNDEZ MÁRQUEZ. Rúbrica. El Secretario de Salud. CIUDADANO JORGE HUMBERTO URIBE TÉLLEZ. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona un segundo párrafo al artículo 278 de la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el viernes 2 de octubre de 2020, Número 2, Décima Sección, Tomo DXLVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona un segundo párrafo al artículo 278 de la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el viernes 2 de octubre de 2020, Número 2, Décima Sección, Tomo DXLVI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3660,7 +3663,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintiséis días del mes de mayo de dos mil veintiuno. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. La Secretaria de Gobernación. CIUDADANA ANA LUCÍA HILL MAYORAL. Rúbrica. El Secretario de Salud. CIUDADANO JOSÉ ANTONIO MARTÍNEZ GARCÍA. Rúbrica. La Secretaria de Igualdad Sustantiva. CIUDADANA MÓNICA DÍAZ DE RIVERA ÁLVAREZ. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona la fracción IV al artículo 56 de la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el miércoles 3 de noviembre de 2021, Número 2, Octava Sección, Tomo DLIX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona la fracción IV al artículo 56 de la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el miércoles 3 de noviembre de 2021, Número 2, Octava Sección, Tomo DLIX).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3688,7 +3691,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los dieciséis días del mes de agosto de dos mil veintiuno. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. LICENCIADO LUIS MIGUEL GERÓNIMO BARBOSA HUERTA. Rúbrica. La Secretaria de Gobernación. CIUDADANA ANA LUCÍA HILL MAYORAL. Rúbrica. El Secretario de Salud. CIUDADANO JOSÉ ANTONIO MARTÍNEZ GARCÍA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones VII y VIII del apartado B, las fracciones VII y VIII del apartado C del artículo 12 y la fracción III del 130, y adiciona la fracción IX del apartado B y la fracción IX del apartado C al artículo 12, todos de la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el jueves 4 de noviembre de 2021, Número 3, Quinta Sección, Tomo DLIX).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma las fracciones VII y VIII del apartado B, las fracciones VII y VIII del apartado C del artículo 12 y la fracción III del 130, y adiciona la fracción IX del apartado B y la fracción IX del apartado C al artículo 12, todos de la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el jueves 4 de noviembre de 2021, Número 3, Quinta Sección, Tomo DLIX).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3718,7 +3721,7 @@ EL GOBERNADOR, hará publicar y cumplir la presente disposición. Dada en el Pal
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintidós días del mes de diciembre de dos mil veintidós. El Gobernador Substituto del Estado Libre y Soberano de Puebla. LICENCIADO SERGIO SALOMÓN CÉSPEDES PEREGRINA. Rúbrica. El Secretario de Gobernación. CIUDADANO JULIO MIGUEL HUERTA GÓMEZ. Rúbrica. El Secretario de Salud. CIUDADANO JOSÉ ANTONIO MARTÍNEZ GARCÍA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción IX del Apartado C del artículo 12 de la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el miércoles 8 de marzo de 2023, Número 6, Cuarta Sección, Tomo DLXXV).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción IX del Apartado C del artículo 12 de la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el miércoles 8 de marzo de 2023, Número 6, Cuarta Sección, Tomo DLXXV).**
 
 PRIMERO. El presente Decreto deberá publicarse en el Periódico Oficial del Estado, y entrará en vigor al día hábil siguiente de su publicación.
 
@@ -3738,7 +3741,7 @@ EL GOBERNADOR SUBSTITUTO, hará publicar y cumplir la presente disposición. Dad
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintidós días del mes de mayo de dos mil veintitrés. El Gobernador Substituto del Estado Libre y Soberano de Puebla. LICENCIADO SERGIO SALOMÓN CÉSPEDES PEREGRINA. Rúbrica. El Secretario de Gobernación. CIUDADANO JULIO MIGUEL HUERTA GÓMEZ. Rúbrica. El Secretario de Salud. CIUDADANO JOSÉ ANTONIO MARTÍNEZ GARCÍA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona un segundo párrafo al artículo 132 de la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el jueves 15 de agosto de 2024, Número 11, Quinta Sección, Tomo DXCII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona un segundo párrafo al artículo 132 de la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el jueves 15 de agosto de 2024, Número 11, Quinta Sección, Tomo DXCII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3760,7 +3763,7 @@ TERCERO. El Ejecutivo del Estado deberá realizar a más tardar en 90 días natu
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los quince días del mes de julio de dos mil veinticuatro. El Gobernador Substituto del Estado Libre y Soberano de Puebla. LICENCIADO SERGIO SALOMÓN CÉSPEDES PEREGRINA. Rúbrica. El Secretario de Gobernación. CIUDADANO JAVIER AQUINO LIMÓN. Rúbrica. La Secretaria de Salud. CIUDADANA ARACELI SORIA CÓRDOBA. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la denominación del Capítulo XIX del Título Décimo Segundo y el primer párrafo del artículo 309; y adiciona un tercer párrafo al artículo 259 Bis y el 259 Bis 1, todos de la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el jueves 5 de junio de 2025, Número 4, Décima Sección, Tomo DCII).
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la denominación del Capítulo XIX del Título Décimo Segundo y el primer párrafo del artículo 309; y adiciona un tercer párrafo al artículo 259 Bis y el 259 Bis 1, todos de la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el jueves 5 de junio de 2025, Número 4, Décima Sección, Tomo DCII).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3800,7 +3803,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los veintiséis días de junio de dos mil veinticinco. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. CIUDADANO ALEJANDRO ARMENTA MIER. Rúbrica. El Secretario de Gobernación. CIUDADANO JOSÉ SAMUEL AGUILAR PALA. Rúbrica. El Secretario de Salud. CIUDADANO CARLOS ALBERTO OLIVIER PACHECO. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que adiciona el artículo 157 Bis a la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el miércoles 15 de octubre de 2025, Número 11, Segunda Sección, Tomo DCVI).
+**(Del DECRETO del Honorable Congreso del Estado, por el que adiciona el artículo 157 Bis a la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el miércoles 15 de octubre de 2025, Número 11, Segunda Sección, Tomo DCVI).**
 
 PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -3810,7 +3813,7 @@ EL GOBERNADOR hará publicar y cumplir la presente disposición. Dada en el Pala
 
 Por lo tanto, con fundamento en lo establecido por el artículo 79 fracción III de la Constitución Política del Estado Libre y Soberano de Puebla, mando se imprima, publique y circule para sus efectos. Dado en el Palacio del Poder Ejecutivo, en la Cuatro Veces Heroica Puebla de Zaragoza, a los diecisiete días de septiembre de dos mil veinticinco. El Gobernador Constitucional del Estado Libre y Soberano de Puebla. CIUDADANO ALEJANDRO ARMENTA MIER. Rúbrica. El Secretario de Gobernación. CIUDADANO JOSÉ SAMUEL AGUILAR PALA. Rúbrica. El Secretario de Salud. CIUDADANO CARLOS ALBERTO OLIVIER PACHECO. Rúbrica.
 
-(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción I del artículo 2, la fracción I del apartado A del artículo 4 y el primer párrafo del artículo 8, todos de la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el miércoles 15 de octubre de 2025, Número 11, Tercera Sección, Tomo DCVI). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
+**(Del DECRETO del Honorable Congreso del Estado, por el que reforma la fracción I del artículo 2, la fracción I del apartado A del artículo 4 y el primer párrafo del artículo 8, todos de la Ley Estatal de Salud; publicado en el Periódico Oficial del Estado, el miércoles 15 de octubre de 2025, Número 11, Tercera Sección, Tomo DCVI). PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.**
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto.
 

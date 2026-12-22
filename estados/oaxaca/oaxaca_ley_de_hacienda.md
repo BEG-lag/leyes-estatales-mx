@@ -12,6 +12,7 @@ publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
 audit: coincide
 audit_date: '2026-12-19'
+audit_note: 'El congreso aprobó el 08-12-2026 el decreto 1784, que cambia los artículos 8, 15, 17, 18, 28, 33, 33 A, 51 y 63 desde el 01-01-2027. No se pudo confirmar si ya se publicó: revisa el periódico oficial.'
 ---
 
 # Ley Estatal de Hacienda del Estado de Oaxaca

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-10-17'
 ---
 
 # Ley de Protección Civil y Gestión Integral de Riesgos de Desastres para el Estado de Oaxaca
@@ -870,7 +871,7 @@ V. Los ingresos que genere su propio patrimonio.
 
 10\. Las relaciones laborales entre la Coordinación Estatal de Protección Civil y Gestión de Riesgos y su personal de confianza, así como el de contrato, mandos medios y superiores, se regirán conforme a lo establecido en el apartado A del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos.
 
-Art. 33 reformado mediante Decreto 1244, aprobado el 9 de abril del 2015 y publicado en el Periódico Extra del 22 de abril del 2015.
+Artículo 33 reformado mediante Decreto 1244, aprobado el 9 de abril del 2015 y publicado en el Periódico Extra del 22 de abril del 2015.
 
 *Artículo reformado mediante decreto número 727, aprobado por la LXIII Legislatura el 30 de septiembre del 2017 y publicado en el Periódico Oficial Extra del 31 de octubre del 2017*
 

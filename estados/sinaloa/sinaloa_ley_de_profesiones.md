@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Sinaloa
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2019-09-27'
 ---
 
 # Ley de Profesiones
@@ -1377,5 +1378,3 @@ CARLOS GERARDO ORTEGA CARRICARTE
 El Secretario de Educación Pública y Cultura
 
 JUAN ALFONSO MEJÍA LÓPEZ
-
-\---------------------------------------------------

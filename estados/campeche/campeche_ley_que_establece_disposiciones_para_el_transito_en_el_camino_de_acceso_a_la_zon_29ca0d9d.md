@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1995-12-26'
 ---
 
 # Ley que Establece Disposiciones para el Tránsito en el Camino de Acceso a la Zona Arqueológica de Calakmul
@@ -44,7 +45,7 @@ Las cantidades que se recauden por concepto de cuotas se enterarán, por el o lo
 
 Los habitantes de las poblaciones que se ubican en dicha zona, cuya única vía de acceso a y salida de las mismas es el camino de referencia, quedan relevados del pago de cuota alguna, siempre y cuando acrediten esa circunstancia debidamente ante la autoridad vial competente y ésta les extienda el correspondiente permiso de tránsito gratuito.
 
-*Nota: Se reformó mediante decreto 112 de la LV Legislatura, publicado en el P.O. del Estado No. 1069 de fecha 26 de diciembre de*
+*Nota: Se reformó mediante decreto 112 de la LV Legislatura, publicado en el P.O. del Estado No. 1069 de fecha 26 de diciembre de 1995*
 
 ###### Artículo 6º.
 

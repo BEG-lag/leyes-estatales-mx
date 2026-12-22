@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1953-08-29'
 ---
 
 # Ley que Declara de Interés Público y Obligatorio el cercado de Terrenos libres de Construcciones, ubicados en las zonas urbanas de las poblaciones del Estado

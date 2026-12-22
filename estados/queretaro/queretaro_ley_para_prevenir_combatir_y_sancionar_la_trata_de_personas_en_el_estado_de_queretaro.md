@@ -3,7 +3,7 @@ title: Ley para Prevenir, Combatir, y Sancionar la Trata de Personas en el Estad
 slug: queretaro_ley_para_prevenir_combatir_y_sancionar_la_trata_de_personas_en_el_estado_de_queretaro
 kind: ley
 jurisdiction: Querétaro
-last_reform: '2025-01-01'
+last_reform: '2024-09-27'
 articles: 84
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-089.pdf
 publisher: Legislatura del Estado de Querétaro

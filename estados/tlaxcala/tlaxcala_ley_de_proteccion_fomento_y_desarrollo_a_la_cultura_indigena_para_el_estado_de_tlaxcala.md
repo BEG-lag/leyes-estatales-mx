@@ -8,8 +8,9 @@ articles: 46
 source: https://congresodetlaxcala.gob.mx/archivo/leyes2020/doc/73_Ley_de_protecci.docx
 publisher: H. Congreso del Estado de Tlaxcala
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2013-12-20'
 ---
 
 # Ley de Protección, Fomento y Desarrollo a la Cultura Indígena para el Estado de Tlaxcala

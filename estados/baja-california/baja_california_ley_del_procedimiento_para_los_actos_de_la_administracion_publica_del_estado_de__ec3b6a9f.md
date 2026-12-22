@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2015-11-20'
 ---
 
 # Ley del Procedimiento para los Actos de la Administración Pública del Estado de Baja California
@@ -1068,7 +1069,7 @@ JOSE FRANCISCO BLAKE MORA
 
 ARTÍCULO DECIMO TRANSITORIO DEL DECRETO No. 359, POR EL QUE SE REFORMA EL ARTÍCULO 15, PUBLICADO EN EL PERIÓDICO OFICIAL No. 53, SECCIÓN I, TOMO CXXII, DE FECHA 20 DE NOVIEMBRE DE 2015, EXPEDIDO POR LA H. XXI LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LA MADRID 2013-2019.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ÚNICO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Baja California.
 

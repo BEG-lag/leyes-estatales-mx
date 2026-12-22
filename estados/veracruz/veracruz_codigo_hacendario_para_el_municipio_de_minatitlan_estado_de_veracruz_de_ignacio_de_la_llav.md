@@ -4,15 +4,13 @@ slug: veracruz_codigo_hacendario_para_el_municipio_de_minatitlan_estado_de_verac
 kind: codigo
 jurisdiction: Veracruz
 last_reform: '2021-03-10'
-articles: 262
+articles: 267
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/CMINATITLAN10032021.pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 5
-  duplicated: 0
+congress_last_reform: '2021-03-10'
 ---
 
 # Código Hacendario para el Municipio de Minatitlán, Estado de Veracruz de Ignacio de la Llave
@@ -405,7 +403,11 @@ El aviso de cambio de domicilio fiscal se presentará a la Tesorería dentro de 
 
 En caso de cambio de nomenclatura o numeración oficial, la autoridad fiscal actualizará los datos correspondientes, sin que el contribuyente deba presentar el aviso de cambio de domicilio fiscal.
 
-#### CAPÍTULO II · DEL NACIMIENTO Y EXTINCIÓN DE LAS OBLIGACIONES Y DE LOS CRÉDITOS FISCALES Artículo 34.- La obligación fiscal nace cuando se realizan las situaciones jurídicas o de hecho, previstas en las leyes fiscales vigentes durante el lapso en que ocurran.
+#### CAPÍTULO II · DEL NACIMIENTO Y EXTINCIÓN DE LAS OBLIGACIONES Y DE LOS CRÉDITOS FISCALES
+
+###### Artículo 34.
+
+La obligación fiscal nace cuando se realizan las situaciones jurídicas o de hecho, previstas en las leyes fiscales vigentes durante el lapso en que ocurran.
 
 Las contribuciones se determinarán y liquidarán conforme a las disposiciones vigentes en el momento de su causación, pero les serán aplicables las normas sobre procedimiento que se expidan con posterioridad.
 
@@ -2079,7 +2081,11 @@ En términos de la normatividad aludida en el párrafo anterior, la licencia, pe
 
 Se exceptúan de la no causación los giros comerciales que enajenen o expendan bebidas alcohólicas en forma total o parcial al público en general, en cuyo caso deberán cubrir la cuota o tarifa establecida en el presente Código por el otorgamiento o refrendo de cada licencia, pero la omisión a dicha obligación se sancionará con multa equivalente a la cuota o tarifa señalada para el refrendo, según el caso y, de persistir la omisión dentro del término de quince días, se procederá a la clausura.
 
-SECCIÓN I DE LOS ESTABLECIMIENTOS CUYO GIRO SEA LA ENAJENACIÓN DE BEBIDAS ALCOHÓLICAS REALIZADA TOTAL O PARCIALMENTE AL PÚBLICO EN GENERAL Artículo 200.- Las licencias, permisos o autorizaciones son intransferibles, otorgados para una persona física o moral y para un lugar determinado, por lo que no podrá cambiarse el domicilio señalado en los mismos sin la autorización previa del Cabildo, en términos de las disposiciones reglamentarias correspondientes.
+##### SECCIÓN I · DE LOS ESTABLECIMIENTOS CUYO GIRO SEA LA ENAJENACIÓN DE BEBIDAS ALCOHÓLICAS REALIZADA TOTAL O PARCIALMENTE AL PÚBLICO EN GENERAL
+
+###### Artículo 200.
+
+Las licencias, permisos o autorizaciones son intransferibles, otorgados para una persona física o moral y para un lugar determinado, por lo que no podrá cambiarse el domicilio señalado en los mismos sin la autorización previa del Cabildo, en términos de las disposiciones reglamentarias correspondientes.
 
 ###### Artículo 201.
 
@@ -2217,9 +2223,11 @@ Los servicios de deslinde de predios tendrán como base la superficie del predio
 
 Los derechos por obras materiales se describirán, causarán y pagarán, en salarios mínimos, conforme a las cuotas establecidas en la Ley de Ingresos correspondiente al periodo fiscal aplicable.
 
-#### CAPÍTULO IV
+#### CAPÍTULO IV · DE LOS DERECHOS POR LOS SERVICIOS DE AGUA POTABLE Y DRENAJE DEL MUNICIPIO
 
-DE LOS DERECHOS POR LOS SERVICIOS DE AGUA POTABLE Y DRENAJE DEL MUNICIPIO Artículo 213.- Es objeto de los derechos a que se refiere este Capítulo la prestación de los servicios de distribución de agua potable, así como de conexión a los sistemas de drenaje y de distribución, realizada directamente por el Ayuntamiento.
+###### Artículo 213.
+
+Es objeto de los derechos a que se refiere este Capítulo la prestación de los servicios de distribución de agua potable, así como de conexión a los sistemas de drenaje y de distribución, realizada directamente por el Ayuntamiento.
 
 ###### Artículo 214.
 
@@ -2227,7 +2235,7 @@ Es sujeto de estos derechos el propietario o poseedor del predio que solicite su
 
 ###### Artículo 215.
 
-Por los servicios que preste directamente el Ayuntamiento, en términos de este capítulo, se causarán los derechos correspondientes, determinados y actualizados por el Cabildo, en acatamiento a las metodologías que al efecto expida el Consejo del Sistema Veracruzano del Agua y en términos de lo dispuesto por el Capitulo VI del Título Cuarto de la Ley de Aguas del
+Por los servicios que preste directamente el Ayuntamiento, en términos de este capítulo, se causarán los derechos correspondientes, determinados y actualizados por el Cabildo, en acatamiento a las metodologías que al efecto expida el Consejo del Sistema Veracruzano del Agua y en términos de lo dispuesto por el Capitulo VI del Título Cuarto de la Ley de Aguas del Estado de Veracruz de Ignacio de la Llave.
 
 ###### Artículo 216.
 
@@ -2277,7 +2285,11 @@ Los funcionarios facultados para prestar los servicios a que se refiere este Cap
 
 Los derechos por expedición de certificaciones y otros servicios, se causarán y pagarán conforme a las cuotas establecidas en la Ley de Ingresos correspondiente al periodo fiscal aplicable.
 
-CAPÍTULO VI DE LOS DERECHOS POR SERVICIOS DE RASTRO O LUGARES AUTORIZADOS Artículo 225.- Son objeto de estos derechos los servicios que se presten en el Rastro Municipal o en los lugares autorizados, relativos al sacrificio de animales para el consumo humano, así como por el uso de los espacios e instalaciones del Rastro Municipal.
+#### CAPÍTULO VI · DE LOS DERECHOS POR SERVICIOS DE RASTRO O LUGARES AUTORIZADOS
+
+###### Artículo 225.
+
+Son objeto de estos derechos los servicios que se presten en el Rastro Municipal o en los lugares autorizados, relativos al sacrificio de animales para el consumo humano, así como por el uso de los espacios e instalaciones del Rastro Municipal.
 
 ###### Artículo 226.
 
@@ -2447,7 +2459,11 @@ Cuando se trate de trámites urgentes se incrementará el costo del mismo en un 
 
 Cuando los documentos se soliciten por algún medio de tipo electrónico, telefónico o cualquier otro que la tecnología permita y se requiera un envío físico del mismo, el costo de cada trámite se tomará como equivalente al servicio urgente y dependiendo del lugar, los servicios de paquetería que se contemplen y el costo de envío no será incluido.
 
-CAPÍTULO XIII DE LOS DERECHOS POR OCUPACIÓN DE INMUEBLES DEL DOMINIO PÚBLICO Artículo 247.- Es objeto de estos derechos la ocupación de inmuebles del dominio público del Municipio y sujetos de aquellos las personas físicas o morales que reciban los servicios correspondientes.
+#### CAPÍTULO XIII · DE LOS DERECHOS POR OCUPACIÓN DE INMUEBLES DEL DOMINIO PÚBLICO
+
+###### Artículo 247.
+
+Es objeto de estos derechos la ocupación de inmuebles del dominio público del Municipio y sujetos de aquellos las personas físicas o morales que reciban los servicios correspondientes.
 
 Las personas que utilicen espacios en mercados, así como en tianguis, deberán acreditar ante el Ayuntamiento el permiso correspondiente al área que ocupen, a efecto de conformarse un padrón por cada mercado, debiendo el Ayuntamiento expedir una Cédula de Registro, previo el pago de derechos correspondientes.
 

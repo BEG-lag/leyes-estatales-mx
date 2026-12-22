@@ -3,13 +3,14 @@ title: Ley de Ingresos del Municipio de Ensenada, Baja California, para el Ejerc
 slug: baja_california_ley_de_ingresos_del_municipio_de_ensenada_baja_california_para_el_ejercicio_fisc_923da707
 kind: ley
 jurisdiction: Baja California
-last_reform: '2025-12-30'
 articles: 102
 source: https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_II/20251230_LEYINGRESOENSENADA2026.PDF
 publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-30'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Ensenada, Baja California, para el Ejercicio Fiscal del 2026
@@ -1166,7 +1167,7 @@ II.- LA COORDINACIÓN MUNICIPAL DE PROTECCIÓN CIVIL
 
 Los servicios que presta la Coordinación Municipal de Protección Civil a giros comerciales, industriales, de servicios, los sectores públicos y sociales, se causarán conforme a la siguiente:
 
-T A R I F A
+TARIFA
 
 UNIDAD DE MEDIDA Y ACTUALIZACIÓN (UMA)VIGENTE
 
@@ -2896,7 +2897,7 @@ Los servicios que preste el Departamento de Educación, se regirán bajo la sigu
 
 ARRENDAMIENTOS DE ESPACIOS PROPIEDAD DEL AYUNTAMIENTO
 
-T A R I F A
+TARIFA
 
 UNIDAD DE MEDIDA Y ACTUALIZACIÓN (UMA)VIGENTE
 
@@ -3664,7 +3665,9 @@ a).- En lote habitacional interés social o popular.................... 6.75 UMA
 
 7).- Certificado de Alineamiento.............. 3.38 UMA
 
-h).- Cuando el dictamen de uso de suelo se solicite para regularización de construcción, ampliación, o instalación, el dictamen tendrá un costo adicional del i).- Cuando la asignación y expedición de número oficial corresponda a predio ubicado en fraccionamientos o asentamientos humanos que sean previamente clasifi- cados como TIPO POPULAR y que sean notificados por el Instituto Nacional del Suelo Sustentable (INSUS) en proceso de regularización del suelo con base en el convenio de colaboración con el Ayuntamiento de Ensenada, B.C. que se encuentre vigente, estarán exentos del pago de los conceptos de este apartado............. 0.00 UMA
+h).- Cuando el dictamen de uso de suelo se solicite para regularización de construcción, ampliación, o instalación, el dictamen tendrá un costo adicional del 50%.
+
+i).- Cuando la asignación y expedición de número oficial corresponda a predio ubicado en fraccionamientos o asentamientos humanos que sean previamente clasifi- cados como TIPO POPULAR y que sean notificados por el Instituto Nacional del Suelo Sustentable (INSUS) en proceso de regularización del suelo con base en el convenio de colaboración con el Ayuntamiento de Ensenada, B.C. que se encuentre vigente, estarán exentos del pago de los conceptos de este apartado............. 0.00 UMA
 
 VII.- POR EXPEDICIÓN DE DOCUMENTOS CONSTANCIAS Y DICTÁMENES DE LA DIRECCIÓN DE ADMINISTRACIÓN URBANA, ECOLOGÍA Y MEDIO AMBIENTE:
 
@@ -4776,7 +4779,7 @@ Están exentos los particulares que en forma esporádica y por sus propios medio
 
 #### CAPÍTULO IX · SERVICIOS QUE PRESTA LA DIRECCIÓN DE SEGURIDAD PÚBLICA:
 
-T A R I F A
+TARIFA
 
 UNIDAD DE MEDIDA Y ACTUALIZACIÓN (UMA)VIGENTE
 
@@ -5376,7 +5379,9 @@ REGISTRO REVALIDACIÓN
 
 a).- Hasta 10 niños.......... 20.00 UMA 10.00 UMA b).- Hasta 25 niños.......... 30.00 UMA 15.00 UMA c).- Hasta 50 niños.......... 40.00 UMA 20.00 UMA d).- Más de 50 niños......... 50.00 UMA 25.00 UMA
 
-Para los registros y revalidación a estancias infantiles, por pago oportuno en los primeros tres meses, se hará un descuento del En caso de exceder los 180 días sin haber revalidado, se aplicará una sanción del 50% adicional de la cuota de revalidación correspondiente.
+Para los registros y revalidación a estancias infantiles, por pago oportuno en los primeros tres meses, se hará un descuento del 10%.
+
+En caso de exceder los 180 días sin haber revalidado, se aplicará una sanción del 50% adicional de la cuota de revalidación correspondiente.
 
 5.- Cuotas Centro de Desarrollo Comunitario Mínima Máxima
 
@@ -6686,7 +6691,7 @@ a) Entrada general............................ 0.058 UMA
 
 Los servicios que preste el Ayuntamiento a través de los agentes policíacos e Inspectores de Seguridad Ciudadana que se prestan a domicilios particulares, giros comerciales e instituciones de servicio u otros que lo soliciten, así como los servicios de escolta, se deberán cubrir de acuerdo a lo siguiente:
 
-T A R I F A
+TARIFA
 
 UNIDAD DE MEDIDA Y ACTUALIZACIÓN (UMA)VIGENTE
 
@@ -6978,7 +6983,7 @@ Por infracciones cometidas a disposiciones reglamentarias en situaciones de flag
 
 Venta de subproductos del Departamento de Rastro que se regirá bajo la siguiente:
 
-T A R I F A
+TARIFA
 
 a).- Sangre................................ \$0.375 por litro b).- Cebos-Grasas........................... \$0.100 por kilo
 
@@ -7044,7 +7049,7 @@ Los pagos que se hagan, se aplicarán a los créditos más antiguos siempre y cu
 
 4.- Crédito fiscal, suerte principal.
 
-### TÍTULO SEXTO · E X T R A O R D I N A R I O S
+### TÍTULO SEXTO · EXTRAORDINARIOS
 
 1.- CRÉDITOS OTORGADOS AL MUNICIPIO
 
@@ -7052,7 +7057,7 @@ Los pagos que se hagan, se aplicarán a los créditos más antiguos siempre y cu
 
 3.- OTROS
 
-#### CAPÍTULO ÚNICO · G E N E R A L I D A D E S
+#### CAPÍTULO ÚNICO · GENERALIDADES
 
 ###### ARTÍCULO 55.
 

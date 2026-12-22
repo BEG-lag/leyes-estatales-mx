@@ -8,7 +8,7 @@ articles: 15
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/89067e_L-CREA-%20COMTE-ESTAL-SNIDAD-ANMAL-.DOC
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '1972-06-16'
 ---

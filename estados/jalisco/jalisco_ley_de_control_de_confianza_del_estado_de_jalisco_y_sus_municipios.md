@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2018-11-17'
 ---
 
 # Ley de Control de Confianza del Estado de Jalisco y sus Municipios
@@ -324,7 +325,7 @@ VÍCTOR MANUEL GONZÁLEZ ROMERO
 
 (rúbrica)
 
-ARTÍCULOS TRANSITORIOS DEL DECRETO 25423/LX/15
+**ARTÍCULOS TRANSITORIOS DEL DECRETO 25423/LX/15**
 
 PRIMERO. El presente Decreto entrará en vigor el día en que entre en vigor la reforma al artículo 53 de la Constitución Política del Estado de Jalisco, y previa su publicación en el periódico oficial "El Estado de Jalisco".
 

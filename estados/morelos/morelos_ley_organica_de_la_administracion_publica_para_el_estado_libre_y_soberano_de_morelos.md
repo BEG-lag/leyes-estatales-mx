@@ -3,12 +3,13 @@ title: Ley Orgánica de la Administración Pública para el Estado Libre y Sober
 slug: morelos_ley_organica_de_la_administracion_publica_para_el_estado_libre_y_soberano_de_morelos
 kind: ley
 jurisdiction: Morelos
-last_reform: '2026-03-26'
+last_reform: '2026-03-25'
 articles: 106
 source: https://marcojuridico.morelos.gob.mx/documentos/2821/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2026-03-26'
 ---
@@ -21,11 +22,11 @@ congress_last_reform: '2026-03-26'
 
 ###### Artículo 1.
 
-La presente Ley contiene disposiciones de orden e interés público y tiene por objeto establecer las bases institucionales de organización y funcionamiento de la Administración Pública para el Estado Libre y Soberano de Morelos, así como definir atribuciones y asignar facultades a cargo de la Persona Titular del Poder Ejecutivo Estatal, conforme a lo previsto en la Constitución Política de los Estados Unidos Mexicanos y la Constitución Política del Estado Libre y Soberano de Morelos.
+La presente Ley contiene disposiciones de orden e interés público y tiene por objeto establecer las bases institucionales de organización y funcionamiento de la Administración Pública para el Estado Libre y Soberano de Morelos, así como definir atribuciones y asignar facultades a cargo de la Persona Titular del Poder Ejecutivo Estatal, conforme a lo previsto en la Constitución Política de los Estados Unidos Mexicanos y la Constitución Política del Estado Libre y Soberano de Morelos.
 
 ###### Artículo 2.
 
-La Persona Titular del Poder Ejecutivo Estatal tendrá las funciones, atribuciones y obligaciones que le señalen la Constitución Política de los Estados Unidos Mexicanos y la Constitución Política del Estado Libre y Soberano de Morelos, esta Ley y las demás disposiciones normativas vigentes en el Estado y se auxiliará de la Administración Pública Estatal, para el despacho de los asuntos que le competen.
+La Persona Titular del Poder Ejecutivo Estatal tendrá las funciones, atribuciones y obligaciones que le señalen la Constitución Política de los Estados Unidos Mexicanos y la Constitución Política del Estado Libre y Soberano de Morelos, esta Ley y las demás disposiciones normativas vigentes en el Estado y se auxiliará de la Administración Pública Estatal, para el despacho de los asuntos que le competen.
 
 ###### Artículo 3.
 
@@ -83,23 +84,23 @@ XXI. UEJ, a las Unidades de Enlace Jurídico o equivalentes de la Administració
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma la fracción XVIII por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1105, publicado en el Periódico Oficial “Tierra y Libertad”, número 6517 Extraordinaria, de fecha 2026/01/27. Vigencia: 2026/01/28. Antes decía: Artículo \*4. …*
+*REFORMA VIGENTE.- Se reforma la fracción XVIII por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1105, publicado en el Periódico Oficial “Tierra y Libertad”, número 6517 Extraordinaria, de fecha 2026/01/27. Vigencia: 2026/01/28. Antes decía: Artículo 4. …*
 
-I. a la XVII. …
+*I. a la XVII. …*
 
-XVIII. Secretarías, a las Secretarías de Gobierno, de Administración y Finanzas, de Desarrollo Económico y del Trabajo, de Desarrollo Agropecuario, de Infraestructura, de Educación, de Salud, de la Contraloría, de Turismo, de Cultura, de Bienestar, de Desarrollo Sustentable, de las Mujeres y de Seguridad y Protección Ciudadana;
+*XVIII. Secretarías, a las Secretarías de Gobierno, de Administración y Finanzas, de Desarrollo Económico y del Trabajo, de Desarrollo Agropecuario, de Infraestructura, de Educación, de Salud, de la Contraloría, de Turismo, de Cultura, de Bienestar, de Desarrollo Sustentable, de las Mujeres y de Seguridad y Protección Ciudadana;*
 
-XIX. a la XXI. …
+*XIX. a la XXI. …*
 
 *REFORMA VIGENTE.- Se reforman las fracciones XVIII y XIX; y se adiciona una fracción XX, recorriéndose en su orden la vigente XX para ser XXI, por ARTÍCULOS PRIMERO y SEGUNDO dispositivos del Decreto No. 605, publicado en el Periódico Oficial “Tierra y Libertad”, número 6475 Extraordinaria, de fecha 2025/10/03. Vigencia: 2025/10/03. Antes decía: Artículo 4. …*
 
-I. a la XVII. …
+*I. a la XVII. …*
 
-XVIII. Secretarías, a las Secretarías de Gobierno, de Hacienda, de Desarrollo Económico y del Trabajo, de Desarrollo Agropecuario, de Infraestructura, de Educación, de Salud, de Administración, de la Contraloría, de Turismo, de Cultura, de Bienestar, de Desarrollo Sustentable, de las Mujeres y de Seguridad y Protección Ciudadana;
+*XVIII. Secretarías, a las Secretarías de Gobierno, de Hacienda, de Desarrollo Económico y del Trabajo, de Desarrollo Agropecuario, de Infraestructura, de Educación, de Salud, de Administración, de la Contraloría, de Turismo, de Cultura, de Bienestar, de Desarrollo Sustentable, de las Mujeres y de Seguridad y Protección Ciudadana;*
 
-XIX. TICs, a las Tecnologías de la Información y Comunicaciones, y
+*XIX. TICs, a las Tecnologías de la Información y Comunicaciones, y*
 
-XX. UEJ, a las Unidades de Enlace Jurídico o equivalentes de la Administración Pública Estatal.
+*XX. UEJ, a las Unidades de Enlace Jurídico o equivalentes de la Administración Pública Estatal.*
 
 ###### Artículo 5.
 
@@ -167,7 +168,7 @@ XVI. La Secretaría de Seguridad y Protección Ciudadana, y
 
 XVII. La Consejería Jurídica.
 
-Las Secretarías de Estado y las Dependencias tendrán igual rango, por lo que entre éstas no existirá distinción alguna.
+Las Secretarías de Estado y las Dependencias tendrán igual rango, por lo que entre éstas no existirá distinción alguna.
 
 La Jefatura de la Oficina de la Gubernatura del Estado es la Dependencia de apoyo directo de la Persona Titular del Poder Ejecutivo Estatal para la realización de sus tareas y para el seguimiento permanente de las políticas públicas y su evaluación periódica; así mismo coordinará las acciones de las Secretarías y Dependencias en apego a la normativa y según las instrucciones de la Persona Titular del Poder Ejecutivo Estatal, sin perjuicio de las atribuciones que ejerzan en el ámbito de sus respectivas competencias.
 
@@ -177,41 +178,41 @@ La persona Titular del Poder Ejecutivo Estatal, para el cumplimiento de sus atri
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformada la fracción X por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1105, publicado en el Periódico Oficial “Tierra y Libertad”, número 6517 Extraordinaria, de fecha 2026/01/27. Vigencia: 2026/01/28. Antes decía: Artículo \*9. …*
+*REFORMA VIGENTE.- Reformada la fracción X por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1105, publicado en el Periódico Oficial “Tierra y Libertad”, número 6517 Extraordinaria, de fecha 2026/01/27. Vigencia: 2026/01/28. Antes decía: Artículo 9. …*
 
-I. a la IX. …
+*I. a la IX. …*
 
-X. La Secretaría de la Contraloría;
+*X. La Secretaría de la Contraloría;*
 
-XI. a la XVII. …
+*XI. a la XVII. …*
 
-…
+*…*
 
-…
+*…*
 
-…
+*…*
 
-…
+*…*
 
 *REFORMA VIGENTE.- Se reforma la fracción III y se deroga la fracción IX, por ARTÍCULOS PRIMERO y TERCERO dispositivos del Decreto No. 605, publicado en el Periódico Oficial “Tierra y Libertad”, número 6475 Extraordinaria, de fecha 2025/10/03. Vigencia: 2025/10/03. Antes decía: Artículo 9. …*
 
-I. y II. …
+*I. y II. …*
 
-III. La Secretaría de Hacienda;
+*III. La Secretaría de Hacienda;*
 
-IV. a la VIII. …
+*IV. a la VIII. …*
 
-IX. La Secretaría de Administración;
+*IX. La Secretaría de Administración;*
 
-X. a la XVII. …
+*X. a la XVII. …*
 
-…
+*…*
 
-…
+*…*
 
-…
+*…*
 
-…
+*…*
 
 ###### Artículo 10.
 
@@ -237,7 +238,7 @@ Asimismo, la persona titular del OIC de la Secretaría Anticorrupción y Buen Go
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1105, publicado en el Periódico Oficial “Tierra y Libertad”, número 6517 Extraordinaria, de fecha 2026/01/27. Vigencia: 2026/01/28. Antes decía: Artículo 12. La Persona Titular del Poder Ejecutivo Estatal nombrará a la persona Titular del OIC que tendrá a su cargo la revisión de la Secretaría de la Contraloría, de conformidad con lo establecido en los artículos 6 y 115 de la Ley General de Responsabilidades Administrativas y demás ordenamientos aplicables.*
 
-Así mismo, la persona Titular del OIC de la Secretaría de la Contraloría dependerá directamente de la Persona Titular del Poder Ejecutivo Estatal, ante quien será responsable.
+*Así mismo, la persona Titular del OIC de la Secretaría de la Contraloría dependerá directamente de la Persona Titular del Poder Ejecutivo Estatal, ante quien será responsable.*
 
 ###### Artículo 13.
 
@@ -249,7 +250,7 @@ La persona titular de la Secretaría Anticorrupción y Buen Gobierno deberá cum
 
 *REFORMA VIGENTE.- Se reforma el párrafo segundo, por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1105, publicado en el Periódico Oficial “Tierra y Libertad”, número 6517 Extraordinaria, de fecha 2026/01/27. Vigencia: 2026/01/28. Antes decía: Artículo 13. …*
 
-La persona Titular de la Secretaría de la Contraloría deberá cumplir con los mismos requisitos que establezca la Constitución Estatal para ser titular de la Entidad Superior de Auditoría y Fiscalización del Congreso del Estado de Morelos.
+*La persona Titular de la Secretaría de la Contraloría deberá cumplir con los mismos requisitos que establezca la Constitución Estatal para ser titular de la Entidad Superior de Auditoría y Fiscalización del Congreso del Estado de Morelos.*
 
 ###### Artículo 14.
 
@@ -287,7 +288,7 @@ XV. Tramitar y resolver los recursos administrativos que en el ámbito de su com
 
 XVI. Coadyuvar con la Secretaría Anticorrupción y Buen Gobierno, vigilando que las unidades administrativas y organismos que les estén adscritos o sectorizados cumplan con las metas y objetivos de sus respectivos programas y se ajusten a los presupuestos autorizados;
 
-XVII. Representar a la Persona Titular del Poder Ejecutivo Estatal en los juicios de amparo que, según la distribución de competencias corresponda a su materia y, en los juicios contencioso-administrativos, contestar la demanda por sí y en representación de la Persona Titular del Poder Ejecutivo Estatal, sin perjuicio de las atribuciones inherentes a la Consejería Jurídica;
+XVII. Representar a la Persona Titular del Poder Ejecutivo Estatal en los juicios de amparo que, según la distribución de competencias corresponda a su materia y, en los juicios contencioso-administrativos, contestar la demanda por sí y en representación de la Persona Titular del Poder Ejecutivo Estatal, sin perjuicio de las atribuciones inherentes a la Consejería Jurídica;
 
 XVIII. Comparecer ante el Congreso del Estado en los casos previstos por la Constitución Estatal, así como en la legislación aplicable, acudiendo a las sesiones cuando se discuta una ley o se estudie un asunto concerniente a las materias de su competencia;
 
@@ -333,23 +334,23 @@ XXXVII. Las demás que le confieran las leyes, otros ordenamientos jurídicos ap
 
 *REFORMA VIGENTE.- Reformada la fracción XVI por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1105, publicado en el Periódico Oficial “Tierra y Libertad”, número 6517 Extraordinaria, de fecha 2026/01/27. Vigencia: 2026/01/28. Antes decía: Artículo 14. …*
 
-I. a la XV. …
+*I. a la XV. …*
 
-XVI. Coadyuvar con la Secretaría de la Contraloría, vigilando que las unidades administrativas y organismos que les estén adscritos o sectorizados cumplan con las metas y objetivos de sus respectivos programas y se ajusten a los presupuestos autorizados;
+*XVI. Coadyuvar con la Secretaría de la Contraloría, vigilando que las unidades administrativas y organismos que les estén adscritos o sectorizados cumplan con las metas y objetivos de sus respectivos programas y se ajusten a los presupuestos autorizados;*
 
-XVII. a la XXXVII. …
+*XVII. a la XXXVII. …*
 
 *REFORMA VIGENTE.- Se reforman las fracciones XXXIII y XXXVI, por ARTÍCULO PRIMERO dispositivo del Decreto No. 605, publicado en el Periódico Oficial “Tierra y Libertad”, número 6475 Extraordinaria, de fecha 2025/10/03. Vigencia: 2025/10/03. Antes decía: Artículo 14. …*
 
-I. a la XXXII. …
+*I. a la XXXII. …*
 
-XXXIII. Remitir a la Secretaría de Hacienda la información que se requiera para elaborar el informe anual establecido en el primer párrafo del artículo 33 de la Constitución Estatal, de acuerdo a los lineamientos que se emitan para tal efecto;
+*XXXIII. Remitir a la Secretaría de Hacienda la información que se requiera para elaborar el informe anual establecido en el primer párrafo del artículo 33 de la Constitución Estatal, de acuerdo a los lineamientos que se emitan para tal efecto;*
 
-XXXIV. y XXXV. …
+*XXXIV. y XXXV. …*
 
-XXXVI. Remitir, conforme a la normativa aplicable, a la Unidad de Inteligencia Patrimonial y Económica del Estado de Morelos adscrita a la Secretaría de Hacienda, la información patrimonial, económica, fiscal, administrativa, civil y cualquier otra que, dentro de los límites legales y bajo procedimientos establecidos sirva de apoyo para prevenir y combatir de manera convenida y coordinada las operaciones con recursos de procedencia ilícita, y
+*XXXVI. Remitir, conforme a la normativa aplicable, a la Unidad de Inteligencia Patrimonial y Económica del Estado de Morelos adscrita a la Secretaría de Hacienda, la información patrimonial, económica, fiscal, administrativa, civil y cualquier otra que, dentro de los límites legales y bajo procedimientos establecidos sirva de apoyo para prevenir y combatir de manera convenida y coordinada las operaciones con recursos de procedencia ilícita, y*
 
-XXXVII. …
+*XXXVII. …*
 
 ###### Artículo 15.
 
@@ -493,11 +494,11 @@ XLV. Promover, apoyar e impulsar los programas dirigidos a favor de las personas
 
 *REFORMA VIGENTE.- Se reforma la fracción XXXIX por ARTÍCULO PRIMERO dispositivo del Decreto No. 605, publicado en el Periódico Oficial “Tierra y Libertad”, número 6475 Extraordinaria, de fecha 2025/10/03. Vigencia: 2025/10/03. Antes decía: Artículo 22. …*
 
-I. a la XXXVIII. …
+*I. a la XXXVIII. …*
 
-XXXIX. Proporcionar capacitación, en coordinación con la Secretaría de Administración, a las personas servidoras públicas de la Administración Pública Estatal, en el uso y aprovechamiento de las TICs;
+*XXXIX. Proporcionar capacitación, en coordinación con la Secretaría de Administración, a las personas servidoras públicas de la Administración Pública Estatal, en el uso y aprovechamiento de las TICs;*
 
-XL. a la XLV. …
+*XL. a la XLV. …*
 
 ###### Artículo 23.
 
@@ -595,27 +596,27 @@ XXXVIII. Dirigir, coordinar y controlar la ejecución de los programas de transp
 
 *REFORMA VIGENTE.- Se adicionan las fracciones XXVII y XXVIII, recorriéndose en su orden las vigentes XXVII a la XXXVI, para ser las XXIX a la XXXVIII, por ARTÍCULO SEGUNDO dispositivo del Decreto No. 605, publicado en el Periódico Oficial “Tierra y Libertad”, número 6475 Extraordinaria, de fecha 2025/10/03. Vigencia: 2025/10/03. Antes decía: Artículo 23. …*
 
-I. a la XXVI. …
+*I. a la XXVI. …*
 
-XXVII. Supervisar la promoción y defensa de los derechos humanos que lleve a cabo la Administración Pública Estatal, así como promover el respeto irrestricto de los derechos humanos de toda persona que se encuentre en el territorio estatal, permanente o transitoriamente;
+*XXVII. Supervisar la promoción y defensa de los derechos humanos que lleve a cabo la Administración Pública Estatal, así como promover el respeto irrestricto de los derechos humanos de toda persona que se encuentre en el territorio estatal, permanente o transitoriamente;*
 
-XXVIII. Proponer y coordinar, en su caso, las acciones del Poder Ejecutivo Estatal, relacionadas con el Sistema de Atención a Víctimas del Estado de Morelos, así como participar en su representación ante los órganos de dicho Sistema, de acuerdo con lo que establezcan las leyes en la materia;
+*XXVIII. Proponer y coordinar, en su caso, las acciones del Poder Ejecutivo Estatal, relacionadas con el Sistema de Atención a Víctimas del Estado de Morelos, así como participar en su representación ante los órganos de dicho Sistema, de acuerdo con lo que establezcan las leyes en la materia;*
 
-XXIX. Coordinar, en el ámbito de sus atribuciones, las acciones del Gobierno del Estado, para la protección integral de personas defensoras de derechos humanos y periodistas, así como participar en los órganos del mecanismo de acuerdo a lo dispuesto en las normas respectivas;
+*XXIX. Coordinar, en el ámbito de sus atribuciones, las acciones del Gobierno del Estado, para la protección integral de personas defensoras de derechos humanos y periodistas, así como participar en los órganos del mecanismo de acuerdo a lo dispuesto en las normas respectivas;*
 
-XXX. Dirigir, administrar y publicar el Periódico Oficial "Tierra y Libertad";
+*XXX. Dirigir, administrar y publicar el Periódico Oficial "Tierra y Libertad";*
 
-XXXI. Establecer el Calendario Oficial del Gobierno del Estado;
+*XXXI. Establecer el Calendario Oficial del Gobierno del Estado;*
 
-XXXII. Organizar y vigilar el manejo de la documentación y archivos que emita y resguarde la Administración Pública Estatal;
+*XXXII. Organizar y vigilar el manejo de la documentación y archivos que emita y resguarde la Administración Pública Estatal;*
 
-XXXIII. Tramitar los recursos administrativos que competa conocer a la Persona Titular del Poder Ejecutivo Estatal, así como los del área de su competencia, sin perjuicio de las atribuciones que a la Consejería Jurídica competen;
+*XXXIII. Tramitar los recursos administrativos que competa conocer a la Persona Titular del Poder Ejecutivo Estatal, así como los del área de su competencia, sin perjuicio de las atribuciones que a la Consejería Jurídica competen;*
 
-XXXIV. Coordinar y controlar los sistemas de radio-comunicación y de comunicación destinados al uso de la Administración Pública Centralizada;
+*XXXIV. Coordinar y controlar los sistemas de radio-comunicación y de comunicación destinados al uso de la Administración Pública Centralizada;*
 
-XXXV. Planear, organizar, regular, regularizar, vigilar, inspeccionar y, en su caso, administrar el servicio de transporte público y privado y transporte particular, y
+*XXXV. Planear, organizar, regular, regularizar, vigilar, inspeccionar y, en su caso, administrar el servicio de transporte público y privado y transporte particular, y*
 
-XXXVI. Dirigir, coordinar y controlar la ejecución de los programas de transporte en el Estado, que realice directamente o en forma concertada con la Federación o los municipios.
+*XXXVI. Dirigir, coordinar y controlar la ejecución de los programas de transporte en el Estado, que realice directamente o en forma concertada con la Federación o los municipios.*
 
 ###### Artículo 24.
 
@@ -747,95 +748,95 @@ LXII. Organizar, coordinar, dirigir y, en su caso, controlar a las UEFA de la Ad
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformada la fracción XIX por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1105, publicado en el Periódico Oficial “Tierra y Libertad”, número 6517 Extraordinaria, de fecha 2026/01/27. Vigencia: 2026/01/28. Antes decía: Artículo \*24. …*
+*REFORMA VIGENTE.- Reformada la fracción XIX por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1105, publicado en el Periódico Oficial “Tierra y Libertad”, número 6517 Extraordinaria, de fecha 2026/01/27. Vigencia: 2026/01/28. Antes decía: Artículo 24. …*
 
-I. a la XVIII. …
+*I. a la XVIII. …*
 
-XIX. Emitir, conjuntamente con la Secretaría de la Contraloría y la Comisión Estatal de Evaluación del Desarrollo Social, a más tardar el último día hábil de abril de cada ejercicio, el Programa Anual de Evaluación Estatal para los programas presupuestarios y otros programas de la Administración Pública Estatal;
+*XIX. Emitir, conjuntamente con la Secretaría de la Contraloría y la Comisión Estatal de Evaluación del Desarrollo Social, a más tardar el último día hábil de abril de cada ejercicio, el Programa Anual de Evaluación Estatal para los programas presupuestarios y otros programas de la Administración Pública Estatal;*
 
-XX. a la LXII. …
+*XX. a la LXII. …*
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO PRIMERO dispositivo del Decreto No. 605, publicado en el Periódico Oficial “Tierra y Libertad”, número 6475 Extraordinaria, de fecha 2025/10/03. Vigencia: 2025/10/03. Antes decía: Artículo 24. A la Secretaría de Hacienda le corresponde ejercer las siguientes atribuciones:*
 
-I. Proponer e instrumentar la política hacendaria del Estado, tomando en cuenta las disposiciones legales y los convenios de coordinación fiscal celebrados por el Poder Ejecutivo Estatal con la Federación y los municipios del Estado;
+*I. Proponer e instrumentar la política hacendaria del Estado, tomando en cuenta las disposiciones legales y los convenios de coordinación fiscal celebrados por el Poder Ejecutivo Estatal con la Federación y los municipios del Estado;*
 
-II. Proyectar y calcular los ingresos y egresos de la Administración Pública Estatal, atendiendo a las necesidades y políticas para el desarrollo del Estado;
+*II. Proyectar y calcular los ingresos y egresos de la Administración Pública Estatal, atendiendo a las necesidades y políticas para el desarrollo del Estado;*
 
-III. Elaborar el proyecto de iniciativa de Ley de Ingresos del Estado y someterlo a consideración de la Persona Titular del Poder Ejecutivo Estatal;
+*III. Elaborar el proyecto de iniciativa de Ley de Ingresos del Estado y someterlo a consideración de la Persona Titular del Poder Ejecutivo Estatal;*
 
-IV. Recibir los recursos financieros que correspondan de conformidad con el Sistema Nacional de Coordinación Fiscal y los convenios de descentralización y reasignación, así como los demás conceptos que otorgue la Federación al Gobierno del Estado, conforme a las disposiciones jurídicas aplicables;
+*IV. Recibir los recursos financieros que correspondan de conformidad con el Sistema Nacional de Coordinación Fiscal y los convenios de descentralización y reasignación, así como los demás conceptos que otorgue la Federación al Gobierno del Estado, conforme a las disposiciones jurídicas aplicables;*
 
-V. Ejercer en el ámbito de su competencia las atribuciones derivadas de los convenios de coordinación fiscal y de colaboración administrativa, que se celebren;
+*V. Ejercer en el ámbito de su competencia las atribuciones derivadas de los convenios de coordinación fiscal y de colaboración administrativa, que se celebren;*
 
-VI. Planear, organizar, integrar y vigilar el Padrón de Contribuyentes del Estado, asegurando su actualización permanente;
+*VI. Planear, organizar, integrar y vigilar el Padrón de Contribuyentes del Estado, asegurando su actualización permanente;*
 
-VII. Recaudar los impuestos, derechos, productos, aprovechamientos y demás contribuciones que correspondan al Estado, así como aquellos que se establezcan en los convenios de coordinación fiscal con la Federación y los Ayuntamientos;
+*VII. Recaudar los impuestos, derechos, productos, aprovechamientos y demás contribuciones que correspondan al Estado, así como aquellos que se establezcan en los convenios de coordinación fiscal con la Federación y los Ayuntamientos;*
 
-VIII. Ubicar, coordinar y operar las oficinas recaudadoras, así como establecer las condiciones contractuales para utilizar los servicios externos para la recaudación de las contribuciones que correspondan al Estado;
+*VIII. Ubicar, coordinar y operar las oficinas recaudadoras, así como establecer las condiciones contractuales para utilizar los servicios externos para la recaudación de las contribuciones que correspondan al Estado;*
 
-IX. Programar, ordenar y practicar visitas domiciliarias, auditorias, revisiones, inspecciones, así como los demás actos que establezcan las disposiciones fiscales, para comprobar el cumplimiento de las obligaciones en materia fiscal y, en su caso, determinar créditos fiscales;
+*IX. Programar, ordenar y practicar visitas domiciliarias, auditorias, revisiones, inspecciones, así como los demás actos que establezcan las disposiciones fiscales, para comprobar el cumplimiento de las obligaciones en materia fiscal y, en su caso, determinar créditos fiscales;*
 
-X. Formular las denuncias, querellas o su equivalente, en materia de delitos fiscales y de cualquier otro que represente un daño a la hacienda del Estado;
+*X. Formular las denuncias, querellas o su equivalente, en materia de delitos fiscales y de cualquier otro que represente un daño a la hacienda del Estado;*
 
-XI. Proponer e instrumentar las medidas tendientes a evitar la evasión y elusión fiscal;
+*XI. Proponer e instrumentar las medidas tendientes a evitar la evasión y elusión fiscal;*
 
-XII. Substanciar el procedimiento administrativo de ejecución, conforme a la normativa aplicable;
+*XII. Substanciar el procedimiento administrativo de ejecución, conforme a la normativa aplicable;*
 
-XIII. Intervenir por sí, o a través de representante, en los juicios de carácter fiscal que se ventilen ante cualquier tribunal cuando tenga interés la Hacienda Pública del Estado, así como tramitar y resolver los recursos administrativos en la esfera de su competencia;
+*XIII. Intervenir por sí, o a través de representante, en los juicios de carácter fiscal que se ventilen ante cualquier tribunal cuando tenga interés la Hacienda Pública del Estado, así como tramitar y resolver los recursos administrativos en la esfera de su competencia;*
 
-XIV. Realizar una labor permanente de difusión y orientación fiscal sobre las leyes tributarias del Estado, así como proporcionar asesoría a los ayuntamientos y a los particulares sobre la interpretación y aplicación de tales leyes. Esto último se dará a solicitud expresa;
+*XIV. Realizar una labor permanente de difusión y orientación fiscal sobre las leyes tributarias del Estado, así como proporcionar asesoría a los ayuntamientos y a los particulares sobre la interpretación y aplicación de tales leyes. Esto último se dará a solicitud expresa;*
 
-XV. Elaborar el proyecto de iniciativa de Presupuesto de Egresos del Gobierno del Estado de Morelos, preferentemente con un enfoque a resultados y someterlo a consideración de la Persona Titular del Poder Ejecutivo Estatal;
+*XV. Elaborar el proyecto de iniciativa de Presupuesto de Egresos del Gobierno del Estado de Morelos, preferentemente con un enfoque a resultados y someterlo a consideración de la Persona Titular del Poder Ejecutivo Estatal;*
 
-XVI. Aprobar las asignaciones presupuestales de inversión pública que se deriven de los programas y proyectos que proponga la Administración Pública Estatal, verificando su congruencia con los programas operativos anuales o programas presupuestarios, sectoriales e institucionales, conforme a la disponibilidad presupuestaria existente;
+*XVI. Aprobar las asignaciones presupuestales de inversión pública que se deriven de los programas y proyectos que proponga la Administración Pública Estatal, verificando su congruencia con los programas operativos anuales o programas presupuestarios, sectoriales e institucionales, conforme a la disponibilidad presupuestaria existente;*
 
-XVII. Controlar la evaluación que permita conocer los resultados de la aplicación de los recursos públicos estatales, así como concertar con la Administración Pública Estatal la validación de los indicadores estratégicos, en los términos de las disposiciones aplicables;
+*XVII. Controlar la evaluación que permita conocer los resultados de la aplicación de los recursos públicos estatales, así como concertar con la Administración Pública Estatal la validación de los indicadores estratégicos, en los términos de las disposiciones aplicables;*
 
-XVIII. Emitir, conjuntamente con la Secretaría de la Contraloría y la Comisión Estatal de Evaluación del Desarrollo Social y a más tardar el último día hábil de abril, el Programa Anual de Evaluación Estatal para los programas presupuestarios y otros programas de la Administración Pública Estatal;
+*XVIII. Emitir, conjuntamente con la Secretaría de la Contraloría y la Comisión Estatal de Evaluación del Desarrollo Social y a más tardar el último día hábil de abril, el Programa Anual de Evaluación Estatal para los programas presupuestarios y otros programas de la Administración Pública Estatal;*
 
-XIX. Coordinar el desarrollo de metodologías e indicadores que permitan medir y gestionar el desempeño de los programas presupuestarios, a través del Sistema de Evaluación de Desempeño Estatal;
+*XIX. Coordinar el desarrollo de metodologías e indicadores que permitan medir y gestionar el desempeño de los programas presupuestarios, a través del Sistema de Evaluación de Desempeño Estatal;*
 
-XX. Controlar y evaluar el ejercicio del Presupuesto de Egresos del Gobierno del Estado, de conformidad con la normativa aplicable;
+*XX. Controlar y evaluar el ejercicio del Presupuesto de Egresos del Gobierno del Estado, de conformidad con la normativa aplicable;*
 
-XXI. Autorizar la ministración de recursos y pagos, de conformidad con las partidas y montos autorizados en el Presupuesto de Egresos;
+*XXI. Autorizar la ministración de recursos y pagos, de conformidad con las partidas y montos autorizados en el Presupuesto de Egresos;*
 
-XXII. Autorizar la ministración de recursos que corresponda a los ayuntamientos por concepto de participaciones o aportaciones federales o estatales;
+*XXII. Autorizar la ministración de recursos que corresponda a los ayuntamientos por concepto de participaciones o aportaciones federales o estatales;*
 
-XXIII. Verificar que las personas servidoras públicas que manejen fondos del Estado otorguen fianza suficiente para garantizar su manejo, en los términos que establezca la normativa aplicable;
+*XXIII. Verificar que las personas servidoras públicas que manejen fondos del Estado otorguen fianza suficiente para garantizar su manejo, en los términos que establezca la normativa aplicable;*
 
-XXIV. Normar y registrar, en el ámbito de su competencia, la celebración de actos y contratos de los que resulten pagos, derechos y obligaciones para el Gobierno del Estado, así como definir e instrumentar el Sistema de Registro correspondiente;
+*XXIV. Normar y registrar, en el ámbito de su competencia, la celebración de actos y contratos de los que resulten pagos, derechos y obligaciones para el Gobierno del Estado, así como definir e instrumentar el Sistema de Registro correspondiente;*
 
-XXV. Constituir y coordinar el funcionamiento del Sistema Estatal de Planeación Democrática, promoviendo la participación de los sectores social y privado;
+*XXV. Constituir y coordinar el funcionamiento del Sistema Estatal de Planeación Democrática, promoviendo la participación de los sectores social y privado;*
 
-XXVI. Integrar al Plan Estatal de Desarrollo los programas, proyectos y actividades que de él se deriven, sean sectoriales e intersectoriales, programas presupuestarios, institucionales, regionales y especiales y cualquier otro programa que determine la Persona Titular del Poder Ejecutivo Estatal verificando, con la participación de la Administración Pública Estatal, que exista congruencia entre los mismos y el Plan Nacional de Desarrollo;
+*XXVI. Integrar al Plan Estatal de Desarrollo los programas, proyectos y actividades que de él se deriven, sean sectoriales e intersectoriales, programas presupuestarios, institucionales, regionales y especiales y cualquier otro programa que determine la Persona Titular del Poder Ejecutivo Estatal verificando, con la participación de la Administración Pública Estatal, que exista congruencia entre los mismos y el Plan Nacional de Desarrollo;*
 
-XXVII. Realizar la evaluación general de la gestión gubernamental en los términos previstos por el Sistema Estatal de Planeación Democrática;
+*XXVII. Realizar la evaluación general de la gestión gubernamental en los términos previstos por el Sistema Estatal de Planeación Democrática;*
 
-XXVIII. Normar, coordinar e integrar la participación de la Administración Pública Estatal en la elaboración de los documentos necesarios para preparar el informe anual a que hace referencia el primer párrafo del artículo 33 de la Constitución Estatal;
+*XXVIII. Normar, coordinar e integrar la participación de la Administración Pública Estatal en la elaboración de los documentos necesarios para preparar el informe anual a que hace referencia el primer párrafo del artículo 33 de la Constitución Estatal;*
 
-XXIX. Planear, organizar y coordinar el Sistema Estatal de Información Estadística y Geográfica;
+*XXIX. Planear, organizar y coordinar el Sistema Estatal de Información Estadística y Geográfica;*
 
-XXX. Organizar y operar la contabilidad gubernamental, formular periódicamente los estados financieros, integrar la Cuenta Pública del Estado y mantener la relación con la Entidad Superior de Auditoría y Fiscalización;
+*XXX. Organizar y operar la contabilidad gubernamental, formular periódicamente los estados financieros, integrar la Cuenta Pública del Estado y mantener la relación con la Entidad Superior de Auditoría y Fiscalización;*
 
-XXXI. Planear, organizar, conducir y coordinar el Sistema de Contabilidad Gubernamental del Sector Público del Estado;
+*XXXI. Planear, organizar, conducir y coordinar el Sistema de Contabilidad Gubernamental del Sector Público del Estado;*
 
-XXXII. Proponer a la Persona Titular del Poder Ejecutivo Estatal la cancelación de cuentas incobrables e incosteables a favor del Estado;
+*XXXII. Proponer a la Persona Titular del Poder Ejecutivo Estatal la cancelación de cuentas incobrables e incosteables a favor del Estado;*
 
-XXXIII. Proponer la contratación de la deuda pública del Estado, así como administrar y controlar su servicio;
+*XXXIII. Proponer la contratación de la deuda pública del Estado, así como administrar y controlar su servicio;*
 
-XXXIV. Proporcionar la asesoría que en materia de interpretación fiscal le otorgan los ordenamientos tributarios del Estado;
+*XXXIV. Proporcionar la asesoría que en materia de interpretación fiscal le otorgan los ordenamientos tributarios del Estado;*
 
-XXXV. Representar al Gobierno del Estado y participar activamente dentro del Sistema Nacional de Coordinación Fiscal y en el Sistema Estatal de Coordinación Hacendaria;
+*XXXV. Representar al Gobierno del Estado y participar activamente dentro del Sistema Nacional de Coordinación Fiscal y en el Sistema Estatal de Coordinación Hacendaria;*
 
-XXXVI. Concentrar, custodiar y requerir, en su caso, las garantías que se otorguen en favor del Gobierno del Estado, por conducto de cualesquiera de sus Secretarías y Dependencias, o bien, en favor de la Federación, de acuerdo con los convenios celebrados para tal efecto; registrarlas, cancelarlas o hacerlas efectivas oportunamente, conforme a la normativa aplicable;
+*XXXVI. Concentrar, custodiar y requerir, en su caso, las garantías que se otorguen en favor del Gobierno del Estado, por conducto de cualesquiera de sus Secretarías y Dependencias, o bien, en favor de la Federación, de acuerdo con los convenios celebrados para tal efecto; registrarlas, cancelarlas o hacerlas efectivas oportunamente, conforme a la normativa aplicable;*
 
-XXXVII. Autorizar los precios y tarifas de los bienes, trámites y servicios que produce o presta la Administración Pública Paraestatal, distintos de contribuciones, previa opinión de la Secretaría, Dependencia o Entidad que corresponda;
+*XXXVII. Autorizar los precios y tarifas de los bienes, trámites y servicios que produce o presta la Administración Pública Paraestatal, distintos de contribuciones, previa opinión de la Secretaría, Dependencia o Entidad que corresponda;*
 
-XXXVIII. Representar legalmente al Gobierno del Estado ante el Servicio de Administración Tributaria y otras autoridades federales o estatales en materia fiscal y hacendaria;
+*XXXVIII. Representar legalmente al Gobierno del Estado ante el Servicio de Administración Tributaria y otras autoridades federales o estatales en materia fiscal y hacendaria;*
 
-XXXIX. Emitir información estratégica, patrimonial y económica derivada del análisis financiero, contable, fiscal, administrativa y del ejercicio presupuestal de la Administración Pública Estatal, y
+*XXXIX. Emitir información estratégica, patrimonial y económica derivada del análisis financiero, contable, fiscal, administrativa y del ejercicio presupuestal de la Administración Pública Estatal, y*
 
-XL. Planear, organizar, regular, administrar, vigilar y, en su caso, controlar la aplicación de las disposiciones fiscales.
+*XL. Planear, organizar, regular, administrar, vigilar y, en su caso, controlar la aplicación de las disposiciones fiscales.*
 
 ###### Artículo 25.
 
@@ -949,11 +950,11 @@ LII. Formular, promover, coordinar y ejecutar la política estatal en materia de
 
 *REFORMA VIGENTE.- Se reforman las fracciones L y LI y se adiciona la fracción LII, por ARTÍCULO ÚNICO del Decreto No. 1158, publicado en el Periódico Oficial “Tierra y Libertad”, número 6544 Alcance, de fecha 2026/03/25. Vigencia: 2026/03/26. Antes decía: Artículo 25. …*
 
-I. a la XLIX. …
+*I. a la XLIX. …*
 
-L. Establecer y dirigir el Servicio Estatal de Empleo y vigilar su funcionamiento, y
+*L. Establecer y dirigir el Servicio Estatal de Empleo y vigilar su funcionamiento, y*
 
-LI. Organizar, dirigir, ordenar y supervisar los servicios de visitas de verificación y de inspección que le correspondan, para comprobar el cumplimiento de la Ley Federal del Trabajo y sus reglamentos, en los ámbitos de su competencia.
+*LI. Organizar, dirigir, ordenar y supervisar los servicios de visitas de verificación y de inspección que le correspondan, para comprobar el cumplimiento de la Ley Federal del Trabajo y sus reglamentos, en los ámbitos de su competencia.*
 
 ###### Artículo 26.
 
@@ -1023,11 +1024,11 @@ XV. Consultar con las entidades públicas correspondientes la obra pública que 
 
 *REFORMA VIGENTE.- Reformada la fracción IX, por ARTÍCULO PRIMERO dispositivo del Decreto No. 605, publicado en el Periódico Oficial “Tierra y Libertad”, número 6475 Extraordinaria, de fecha 2025/10/03. Vigencia: 2025/10/03. Antes decía: Artículo 27. …*
 
-I. a la VIII. …
+*I. a la VIII. …*
 
-IX. Realizar, por instrucciones de la Persona Titular del Poder Ejecutivo Estatal o a solicitud de los municipios o de los particulares, en coordinación con la Secretaría de Hacienda, la evaluación, innovación y ejecución de los programas de financiamiento para las obras públicas, dictaminando los proyectos propuestos y su presupuesto;
+*IX. Realizar, por instrucciones de la Persona Titular del Poder Ejecutivo Estatal o a solicitud de los municipios o de los particulares, en coordinación con la Secretaría de Hacienda, la evaluación, innovación y ejecución de los programas de financiamiento para las obras públicas, dictaminando los proyectos propuestos y su presupuesto;*
 
-X. a la XV. …
+*X. a la XV. …*
 
 ###### Artículo 28.
 
@@ -1157,55 +1158,55 @@ Derogado
 
 *REFORMA VIGENTE.- Derogado por ARTÍCULO TERCERO dispositivo del Decreto No. 605, publicado en el Periódico Oficial “Tierra y Libertad”, número 6475 Extraordinaria, de fecha 2025/10/03. Vigencia: 2025/10/03. Antes decía: Artículo 30. A la Secretaría de Administración, le corresponde ejercer las siguientes atribuciones:*
 
-I. Proponer, instrumentar y normar la política de administración de recursos humanos, adquisiciones, enajenaciones, arrendamientos, prestación de servicios, organización y patrimonio de la Administración Pública Centralizada, conforme a las disposiciones jurídicas aplicables;
+*I. Proponer, instrumentar y normar la política de administración de recursos humanos, adquisiciones, enajenaciones, arrendamientos, prestación de servicios, organización y patrimonio de la Administración Pública Centralizada, conforme a las disposiciones jurídicas aplicables;*
 
-II. Integrar el Programa Anual de Adquisiciones de la Administración Pública Centralizada, así como coordinar y dirigir su instrumentación;
+*II. Integrar el Programa Anual de Adquisiciones de la Administración Pública Centralizada, así como coordinar y dirigir su instrumentación;*
 
-III. Planear, organizar, coordinar, dirigir y controlar la administración de los recursos humanos, instrumentar las acciones de capacitación y de cultura de seguridad e higiene de la Administración Pública Centralizada, así como conducir las relaciones con los representantes de las personas trabajadoras;
+*III. Planear, organizar, coordinar, dirigir y controlar la administración de los recursos humanos, instrumentar las acciones de capacitación y de cultura de seguridad e higiene de la Administración Pública Centralizada, así como conducir las relaciones con los representantes de las personas trabajadoras;*
 
-IV. Representar legalmente al Poder Ejecutivo Estatal ante el Instituto Mexicano del Seguro Social y otras autoridades en materia de seguridad social;
+*IV. Representar legalmente al Poder Ejecutivo Estatal ante el Instituto Mexicano del Seguro Social y otras autoridades en materia de seguridad social;*
 
-V. Planear, organizar, coordinar, dirigir y controlar la adquisición de bienes y servicios, así como las enajenaciones y arrendamientos de la Administración Pública Centralizada, proveyéndola de lo necesario para su adecuado funcionamiento, de conformidad con el marco normativo aplicable y las disposiciones administrativas que dicte la Persona Titular del Poder Ejecutivo Estatal, contando además con la representación legal del Poder Ejecutivo Estatal para actos de dominio análogos y derivados;
+*V. Planear, organizar, coordinar, dirigir y controlar la adquisición de bienes y servicios, así como las enajenaciones y arrendamientos de la Administración Pública Centralizada, proveyéndola de lo necesario para su adecuado funcionamiento, de conformidad con el marco normativo aplicable y las disposiciones administrativas que dicte la Persona Titular del Poder Ejecutivo Estatal, contando además con la representación legal del Poder Ejecutivo Estatal para actos de dominio análogos y derivados;*
 
-VI. Administrar los almacenes generales de la Administración Pública Centralizada, determinando, en su caso, los criterios y políticas a seguir para que las Secretarías y Dependencias, mantengan actualizados los inventarios correspondientes;
+*VI. Administrar los almacenes generales de la Administración Pública Centralizada, determinando, en su caso, los criterios y políticas a seguir para que las Secretarías y Dependencias, mantengan actualizados los inventarios correspondientes;*
 
-VII. Administrar, coordinar y controlar los talleres gráficos, así como la edición y publicación de la información oficial de la Administración Pública Centralizada, con excepción del Periódico Oficial “Tierra y Libertad”, la Coordinación de Comunicación Social y la Industria Penitenciaria;
+*VII. Administrar, coordinar y controlar los talleres gráficos, así como la edición y publicación de la información oficial de la Administración Pública Centralizada, con excepción del Periódico Oficial “Tierra y Libertad”, la Coordinación de Comunicación Social y la Industria Penitenciaria;*
 
-VIII. Establecer los criterios y las políticas de conservación de las unidades vehiculares de la Administración Pública Centralizada, a través de la implementación de los programas de mantenimiento preventivo y correctivo;
+*VIII. Establecer los criterios y las políticas de conservación de las unidades vehiculares de la Administración Pública Centralizada, a través de la implementación de los programas de mantenimiento preventivo y correctivo;*
 
-IX. Planear, organizar, coordinar, dirigir y controlar los sistemas generales de organización de la Administración Pública Centralizada, así como mantener actualizados los registros de su estructura y plantilla de personal;
+*IX. Planear, organizar, coordinar, dirigir y controlar los sistemas generales de organización de la Administración Pública Centralizada, así como mantener actualizados los registros de su estructura y plantilla de personal;*
 
-X. Proponer a la Persona Titular del Poder Ejecutivo Estatal, los proyectos de creación, modificación o supresión de la Administración Pública Centralizada, en coordinación con estas mismas áreas;
+*X. Proponer a la Persona Titular del Poder Ejecutivo Estatal, los proyectos de creación, modificación o supresión de la Administración Pública Centralizada, en coordinación con estas mismas áreas;*
 
-XI. Autorizar las propuestas de modificación de estructuras administrativas y plantillas de personal de la Administración Pública Centralizada, así como verificar, que en los casos que impliquen reformas a los Reglamentos Interiores, las Secretarías y Dependencias elaboren los proyectos correspondientes y los sometan a la revisión de la Consejería Jurídica;
+*XI. Autorizar las propuestas de modificación de estructuras administrativas y plantillas de personal de la Administración Pública Centralizada, así como verificar, que en los casos que impliquen reformas a los Reglamentos Interiores, las Secretarías y Dependencias elaboren los proyectos correspondientes y los sometan a la revisión de la Consejería Jurídica;*
 
-XII. Planear, organizar, dirigir y controlar, en coordinación con las autoridades correspondientes de la Administración Pública Centralizada, la elaboración y actualización de sus manuales administrativos de organización, políticas y procedimientos y los demás que correspondan al ejercicio de su función;
+*XII. Planear, organizar, dirigir y controlar, en coordinación con las autoridades correspondientes de la Administración Pública Centralizada, la elaboración y actualización de sus manuales administrativos de organización, políticas y procedimientos y los demás que correspondan al ejercicio de su función;*
 
-XIII. Coordinarse con la Administración Pública Estatal, en todo lo relativo a la construcción, reconstrucción y conservación de edificios públicos, monumentos y edificios del patrimonio del Estado y obras de ornato, conforme a las disposiciones jurídicas aplicables y los convenios que sobre el particular suscriba el Poder Ejecutivo Estatal con el Poder Ejecutivo Federal;
+*XIII. Coordinarse con la Administración Pública Estatal, en todo lo relativo a la construcción, reconstrucción y conservación de edificios públicos, monumentos y edificios del patrimonio del Estado y obras de ornato, conforme a las disposiciones jurídicas aplicables y los convenios que sobre el particular suscriba el Poder Ejecutivo Estatal con el Poder Ejecutivo Federal;*
 
-XIV. Planear, organizar, coordinar y dirigir el Sistema de Administración, Registro y Control de Bienes de la Administración Pública Centralizada;
+*XIV. Planear, organizar, coordinar y dirigir el Sistema de Administración, Registro y Control de Bienes de la Administración Pública Centralizada;*
 
-XV. Realizar todos los actos necesarios para la conservación, protección y recuperación de los bienes propiedad de la Administración Pública Centralizada, en coordinación con la Consejería Jurídica;
+*XV. Realizar todos los actos necesarios para la conservación, protección y recuperación de los bienes propiedad de la Administración Pública Centralizada, en coordinación con la Consejería Jurídica;*
 
-XVI. Reivindicar la propiedad del Estado, con la intervención de la Consejería Jurídica y de las autoridades competentes;
+*XVI. Reivindicar la propiedad del Estado, con la intervención de la Consejería Jurídica y de las autoridades competentes;*
 
-XVII. Regular y, en su caso, representar el interés de la Administración Pública Centralizada en la adquisición, enajenación, comodato, destino o afectación de los bienes inmuebles de su patrimonio; asimismo, en coordinación con las Secretarías y Dependencias involucradas, determinar normas y procedimientos para formular inventarios y avalúos de los mismos;
+*XVII. Regular y, en su caso, representar el interés de la Administración Pública Centralizada en la adquisición, enajenación, comodato, destino o afectación de los bienes inmuebles de su patrimonio; asimismo, en coordinación con las Secretarías y Dependencias involucradas, determinar normas y procedimientos para formular inventarios y avalúos de los mismos;*
 
-XVIII. Intervenir, dentro de su ámbito de competencia, en los procesos de entrega-recepción de la Administración Pública Centralizada, con la participación de la Secretaría de la Contraloría;
+*XVIII. Intervenir, dentro de su ámbito de competencia, en los procesos de entrega-recepción de la Administración Pública Centralizada, con la participación de la Secretaría de la Contraloría;*
 
-XIX. Proponer e instrumentar las políticas de control del gasto administrativo de la Administración Pública Centralizada, así como los sistemas para su asignación, ejecución, control y evaluación;
+*XIX. Proponer e instrumentar las políticas de control del gasto administrativo de la Administración Pública Centralizada, así como los sistemas para su asignación, ejecución, control y evaluación;*
 
-XX. Planear y establecer un modelo de calidad total, enfocado a la satisfacción de personas usuarias y ciudadanía en la Administración Pública Centralizada;
+*XX. Planear y establecer un modelo de calidad total, enfocado a la satisfacción de personas usuarias y ciudadanía en la Administración Pública Centralizada;*
 
-XXI. Planear y promover la implantación y operación del sistema de gestión de la calidad en la Administración Pública Centralizada;
+*XXI. Planear y promover la implantación y operación del sistema de gestión de la calidad en la Administración Pública Centralizada;*
 
-XXII. Nombrar y remover a las personas titulares de las Unidades de Enlace Financiero Administrativo o equivalentes, de conformidad con los Lineamientos que se expidan para tales efectos, las que estarán adscritas orgánica y funcionalmente a las unidades de la Administración Pública Estatal a la que sean asignadas;
+*XXII. Nombrar y remover a las personas titulares de las Unidades de Enlace Financiero Administrativo o equivalentes, de conformidad con los Lineamientos que se expidan para tales efectos, las que estarán adscritas orgánica y funcionalmente a las unidades de la Administración Pública Estatal a la que sean asignadas;*
 
-XXIII. Organizar, coordinar, dirigir y, en su caso, controlar a las Unidades de Enlace Financiero Administrativo de la Administración Pública Estatal para el adecuado desempeño de las atribuciones conferidas;
+*XXIII. Organizar, coordinar, dirigir y, en su caso, controlar a las Unidades de Enlace Financiero Administrativo de la Administración Pública Estatal para el adecuado desempeño de las atribuciones conferidas;*
 
-XXIV. Suscribir los nombramientos de las personas servidoras públicas de la Administración Pública Centralizada, con la excepción de aquellos casos cuya expedición y nombramiento corresponda a la Persona Titular del Poder Ejecutivo Estatal o alguna otra autoridad, y
+*XXIV. Suscribir los nombramientos de las personas servidoras públicas de la Administración Pública Centralizada, con la excepción de aquellos casos cuya expedición y nombramiento corresponda a la Persona Titular del Poder Ejecutivo Estatal o alguna otra autoridad, y*
 
-XXV. Atender, coordinar y registrar a los proveedores de bienes y servicios de la Administración Pública Estatal para su integración a los procesos digitales desarrollados por las unidades del Poder Ejecutivo Estatal.
+*XXV. Atender, coordinar y registrar a los proveedores de bienes y servicios de la Administración Pública Estatal para su integración a los procesos digitales desarrollados por las unidades del Poder Ejecutivo Estatal.*
 
 ###### Artículo 31.
 
@@ -1293,47 +1294,47 @@ XXXIX. Ejercer las atribuciones que le correspondan en materia de transparencia,
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1105, publicado en el Periódico Oficial “Tierra y Libertad”, número 6517 Extraordinaria, de fecha 2026/01/27. Vigencia: 2026/01/28. Antes decía: Artículo 31. A la Secretaría de la Contraloría le corresponde ejercer las siguientes atribuciones:*
 
-I. Proponer e instrumentar las políticas de contraloría, auditoría y evaluación en la Administración Pública Estatal, vigilando la ejecución y aplicación del gasto público, la evaluación por resultados y el desarrollo de la contraloría social, de conformidad con las disposiciones jurídicas aplicables;
+*I. Proponer e instrumentar las políticas de contraloría, auditoría y evaluación en la Administración Pública Estatal, vigilando la ejecución y aplicación del gasto público, la evaluación por resultados y el desarrollo de la contraloría social, de conformidad con las disposiciones jurídicas aplicables;*
 
-II. Ordenar y realizar auditorías, revisiones, verificaciones, inspecciones, visitas, acciones de vigilancia y de aplicación del sistema de control interno de la Administración Pública Estatal, de manera presencial o por medios digitales o electrónicos;
+*II. Ordenar y realizar auditorías, revisiones, verificaciones, inspecciones, visitas, acciones de vigilancia y de aplicación del sistema de control interno de la Administración Pública Estatal, de manera presencial o por medios digitales o electrónicos;*
 
-III. Conocer e investigar los actos, omisiones o conductas de las personas servidoras públicas de la Administración Pública Estatal que puedan constituir responsabilidades administrativas y substanciar los procedimientos correspondientes, por sí, o por conducto de los OIC de la Administración Pública Estatal. Además, impondrá las sanciones en los casos en que incurran en responsabilidad administrativa, de conformidad con las disposiciones jurídicas aplicables, registrando la información sobre dichas sanciones;
+*III. Conocer e investigar los actos, omisiones o conductas de las personas servidoras públicas de la Administración Pública Estatal que puedan constituir responsabilidades administrativas y substanciar los procedimientos correspondientes, por sí, o por conducto de los OIC de la Administración Pública Estatal. Además, impondrá las sanciones en los casos en que incurran en responsabilidad administrativa, de conformidad con las disposiciones jurídicas aplicables, registrando la información sobre dichas sanciones;*
 
-IV. Designar, remover y coordinar a las personas servidoras públicas de la Secretaría, para que funjan como sus representantes en las funciones y comisiones que se requieran;
+*IV. Designar, remover y coordinar a las personas servidoras públicas de la Secretaría, para que funjan como sus representantes en las funciones y comisiones que se requieran;*
 
-V. Designar, remover y coordinar a las personas titulares de los OIC de la Administración Pública Estatal, con excepción del OIC de la Secretaría de la Contraloría, quien dependerá de la Persona Titular del Poder Ejecutivo Estatal;
+*V. Designar, remover y coordinar a las personas titulares de los OIC de la Administración Pública Estatal, con excepción del OIC de la Secretaría de la Contraloría, quien dependerá de la Persona Titular del Poder Ejecutivo Estatal;*
 
-VI. Coordinarse con las autoridades federales, estatales, municipales y la Administración Pública Paraestatal, en el desempeño de las actividades en apoyo de los objetivos y finalidades de los programas de la Secretaría;
+*VI. Coordinarse con las autoridades federales, estatales, municipales y la Administración Pública Paraestatal, en el desempeño de las actividades en apoyo de los objetivos y finalidades de los programas de la Secretaría;*
 
-VII. Expedir los oficios de habilitación para desempeñar un cargo, empleo o comisión en la Administración Pública Estatal y municipal, previo pago de los derechos correspondientes;
+*VII. Expedir los oficios de habilitación para desempeñar un cargo, empleo o comisión en la Administración Pública Estatal y municipal, previo pago de los derechos correspondientes;*
 
-VIII. Auxiliarse con los servicios profesionales de consultores y auditores externos, para el cumplimiento de las funciones de la Secretaría; así como, expedir las bases y lineamientos para el registro, selección, designación, remoción y evaluación de los servicios profesionales de consultores y auditores externos que practiquen auditorías en materia financiera-presupuestaria a la Administración Pública Estatal;
+*VIII. Auxiliarse con los servicios profesionales de consultores y auditores externos, para el cumplimiento de las funciones de la Secretaría; así como, expedir las bases y lineamientos para el registro, selección, designación, remoción y evaluación de los servicios profesionales de consultores y auditores externos que practiquen auditorías en materia financiera-presupuestaria a la Administración Pública Estatal;*
 
-IX. Controlar, vigilar, fiscalizar y evaluar el cumplimiento de las normas de control y los resultados de las políticas, planes, programas, así como la presupuestación, licitación, adjudicación, contratación, ejecución de obra pública y acciones de gobierno, de la Administración Pública Estatal, informando a la Persona Titular del Poder Ejecutivo Estatal los resultados;
+*IX. Controlar, vigilar, fiscalizar y evaluar el cumplimiento de las normas de control y los resultados de las políticas, planes, programas, así como la presupuestación, licitación, adjudicación, contratación, ejecución de obra pública y acciones de gobierno, de la Administración Pública Estatal, informando a la Persona Titular del Poder Ejecutivo Estatal los resultados;*
 
-X. Recibir y registrar en los sistemas o medios disponibles las declaraciones de situación patrimonial y de intereses de las personas servidoras públicas del Poder Ejecutivo Estatal, de conformidad con la normativa aplicable;
+*X. Recibir y registrar en los sistemas o medios disponibles las declaraciones de situación patrimonial y de intereses de las personas servidoras públicas del Poder Ejecutivo Estatal, de conformidad con la normativa aplicable;*
 
-XI. Evaluar, en el ámbito de su competencia, los programas y proyectos de modernización y automatización administrativa de la Administración Pública Estatal, emitiendo recomendaciones y promoviendo el uso de las TICs, la mejora de la gestión pública y los procesos de calidad de los servicios públicos que se prestan; así como, implementar administrar y operar los sistemas de información que sean necesarios para el ejercicio de sus atribuciones;
+*XI. Evaluar, en el ámbito de su competencia, los programas y proyectos de modernización y automatización administrativa de la Administración Pública Estatal, emitiendo recomendaciones y promoviendo el uso de las TICs, la mejora de la gestión pública y los procesos de calidad de los servicios públicos que se prestan; así como, implementar administrar y operar los sistemas de información que sean necesarios para el ejercicio de sus atribuciones;*
 
-XII. Evaluar, conforme a sus atribuciones, las políticas, estrategias y prioridades en la implementación de programas y acciones respecto a los trámites y servicios públicos que proporcione la Administración Pública Estatal;
+*XII. Evaluar, conforme a sus atribuciones, las políticas, estrategias y prioridades en la implementación de programas y acciones respecto a los trámites y servicios públicos que proporcione la Administración Pública Estatal;*
 
-XIII. Implementar auditorías de desempeño que permitan la evaluación de todos los programas, proyectos, políticas y acciones gubernamentales, y servicios de la Administración Pública Estatal;
+*XIII. Implementar auditorías de desempeño que permitan la evaluación de todos los programas, proyectos, políticas y acciones gubernamentales, y servicios de la Administración Pública Estatal;*
 
-XIV. Promover, impulsar y coordinar las acciones de contraloría social y observatorios ciudadanos, para medir la eficacia y eficiencia de la Administración Pública Estatal a través de la participación social;
+*XIV. Promover, impulsar y coordinar las acciones de contraloría social y observatorios ciudadanos, para medir la eficacia y eficiencia de la Administración Pública Estatal a través de la participación social;*
 
-XV. Asesorar y auxiliar en la formulación y presentación de denuncias por faltas administrativas y hechos de corrupción;
+*XV. Asesorar y auxiliar en la formulación y presentación de denuncias por faltas administrativas y hechos de corrupción;*
 
-XVI. Promover y establecer mecanismos internos para la Administración Pública Estatal tendientes a prevenir actos u omisiones que pudieran constituir responsabilidades administrativas;
+*XVI. Promover y establecer mecanismos internos para la Administración Pública Estatal tendientes a prevenir actos u omisiones que pudieran constituir responsabilidades administrativas;*
 
-XVII. Participar en los procesos de entrega recepción de las personas servidoras públicas en términos de las disposiciones aplicables;
+*XVII. Participar en los procesos de entrega recepción de las personas servidoras públicas en términos de las disposiciones aplicables;*
 
-XVIII. Emitir el Código de Ética de las personas servidoras públicas de la Administración Pública Estatal y las Reglas de Integridad para el ejercicio del servicio público;
+*XVIII. Emitir el Código de Ética de las personas servidoras públicas de la Administración Pública Estatal y las Reglas de Integridad para el ejercicio del servicio público;*
 
-XIX. Coadyuvar con la Jefatura de la Oficina de la Gubernatura del Estado en el uso de la firma electrónica y en la digitalización de procesos, trámites y servicios de la Administración Pública Estatal, de conformidad con la normativa aplicable;
+*XIX. Coadyuvar con la Jefatura de la Oficina de la Gubernatura del Estado en el uso de la firma electrónica y en la digitalización de procesos, trámites y servicios de la Administración Pública Estatal, de conformidad con la normativa aplicable;*
 
-XX. Emitir las disposiciones que deberán observarse para ejercer y transparentar los recursos provenientes de los derechos establecidos en el artículo 108 de la Ley General de Hacienda del Estado de Morelos, y
+*XX. Emitir las disposiciones que deberán observarse para ejercer y transparentar los recursos provenientes de los derechos establecidos en el artículo 108 de la Ley General de Hacienda del Estado de Morelos, y*
 
-XXI. Promover e implementar la política estatal en materia de prevención y combate a la corrupción, así como las determinaciones aprobadas por el Comité Coordinador del Sistema Estatal Anticorrupción, y en su caso, adoptar las recomendaciones de medidas dirigidas al fortalecimiento institucional para la prevención de faltas administrativas y hechos de corrupción, así como para mejorar el desempeño del control interno.
+*XXI. Promover e implementar la política estatal en materia de prevención y combate a la corrupción, así como las determinaciones aprobadas por el Comité Coordinador del Sistema Estatal Anticorrupción, y en su caso, adoptar las recomendaciones de medidas dirigidas al fortalecimiento institucional para la prevención de faltas administrativas y hechos de corrupción, así como para mejorar el desempeño del control interno.*
 
 ###### Artículo 32.
 
@@ -1415,11 +1416,11 @@ XXXVI. Impulsar, promover y garantizar, en coordinación con las autoridades com
 
 *REFORMA VIGENTE.- Reformada la fracción XXXII, por ARTÍCULO PRIMERO dispositivo del Decreto No. 605, publicado en el Periódico Oficial “Tierra y Libertad”, número 6475 Extraordinaria, de fecha 2025/10/03. Vigencia: 2025/10/03. Antes decía: Artículo 32. …*
 
-I. a la XXXI. …
+*I. a la XXXI. …*
 
-XXXII. Emitir opinión a la Secretaría de Hacienda, en aquellos casos en que la inversión extranjera concurra en proyectos de desarrollo turísticos o en el establecimiento de servicios turísticos;
+*XXXII. Emitir opinión a la Secretaría de Hacienda, en aquellos casos en que la inversión extranjera concurra en proyectos de desarrollo turísticos o en el establecimiento de servicios turísticos;*
 
-XXXIII. a la XXXVI. …
+*XXXIII. a la XXXVI. …*
 
 ###### Artículo 33.
 
@@ -1723,11 +1724,11 @@ XXXII. Diseñar, elaborar e implementar, en el ámbito de su competencia, la Est
 
 *REFORMA VIGENTE.- Se reforman las fracciones XXX y XXXI y se adiciona la fracción XXXII, por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1066, publicado en el Periódico Oficial “Tierra y Libertad”, número 6518 Alcance, de fecha 2026/01/28. Vigencia: 2026/01/29. Antes decía: Artículo 37. …*
 
-I. a la XXIX. …
+*I. a la XXIX. …*
 
-XXX. Emitir los mecanismos, programas y protocolos necesarios para la atención, orientación, canalización, información y protección eficaz y oportuna a las personas en situación de víctimas del delito y a las pertenecientes a grupos en situación de vulnerabilidad, y
+*XXX. Emitir los mecanismos, programas y protocolos necesarios para la atención, orientación, canalización, información y protección eficaz y oportuna a las personas en situación de víctimas del delito y a las pertenecientes a grupos en situación de vulnerabilidad, y*
 
-XXXI. Supervisar la adecuada implementación de lineamientos específicos y estrategias para garantizar que la atención de las personas en situación de víctimas del delito y las pertenecientes a grupos en situación de vulnerabilidad sea brindada bajo los enfoques de derechos humanos, psicosocial, de género, diferencial y especializado.
+*XXXI. Supervisar la adecuada implementación de lineamientos específicos y estrategias para garantizar que la atención de las personas en situación de víctimas del delito y las pertenecientes a grupos en situación de vulnerabilidad sea brindada bajo los enfoques de derechos humanos, psicosocial, de género, diferencial y especializado.*
 
 ###### Artículo 38.
 
@@ -1795,25 +1796,25 @@ XXVIII. Revisar y, en su caso, validar con su rúbrica los proyectos de nombrami
 
 *REFORMA VIGENTE.- Se reforman las fracciones X, XI y XX; y se adicionan las fracciones XXV y XXVI, recorriéndose en su orden las vigentes XXV y XXVI para ser XXVII y XXVIII, por ARTÍCULOS PRIMERO y SEGUNDO dispositivos del Decreto No. 605, publicado en el Periódico Oficial “Tierra y Libertad”, número 6475 Extraordinaria, de fecha 2025/10/03. Vigencia: 2025/10/03. Antes decía: Artículo 38. …*
 
-I. a la IX. …
+*I. a la IX. …*
 
-X. Nombrar y, en su caso, remover a las personas titulares de las UEJ de la Administración Pública Centralizada, de conformidad con los lineamientos que se expidan para tales efectos, con excepción de la persona Titular de la Procuraduría Fiscal, en cuyo caso únicamente validará el nombramiento propuesto por la persona Titular de la Secretaría de Hacienda.
+*X. Nombrar y, en su caso, remover a las personas titulares de las UEJ de la Administración Pública Centralizada, de conformidad con los lineamientos que se expidan para tales efectos, con excepción de la persona Titular de la Procuraduría Fiscal, en cuyo caso únicamente validará el nombramiento propuesto por la persona Titular de la Secretaría de Hacienda.*
 
-Las personas titulares de las UEJ de la Administración Pública Paraestatal, serán propuestas por la persona titular de la Consejería Jurídica, a su órgano de gobierno o a la persona titular del organismo auxiliar, según corresponda.
+*Las personas titulares de las UEJ de la Administración Pública Paraestatal, serán propuestas por la persona titular de la Consejería Jurídica, a su órgano de gobierno o a la persona titular del organismo auxiliar, según corresponda.*
 
-Las UEJ estarán adscritas orgánica, jerárquica y funcionalmente a las unidades de la Administración Pública Estatal a las que sean asignadas, ejerciendo directamente la representación legal de las mismas;
+*Las UEJ estarán adscritas orgánica, jerárquica y funcionalmente a las unidades de la Administración Pública Estatal a las que sean asignadas, ejerciendo directamente la representación legal de las mismas;*
 
-XI. Coordinar la actuación de las UEJ en aquellos temas en los que intervengan, cuando lo considere necesario o por instrucción de la Persona Titular del Poder Ejecutivo Estatal;
+*XI. Coordinar la actuación de las UEJ en aquellos temas en los que intervengan, cuando lo considere necesario o por instrucción de la Persona Titular del Poder Ejecutivo Estatal;*
 
-XII. a la XIX. …
+*XII. a la XIX. …*
 
-XX. Analizar, dar opinión y, en su caso, validar y sancionar con su rúbrica los proyectos de iniciativas de leyes, reglamentos, decretos, acuerdos y demás disposiciones jurídicas de carácter normativo que las Secretarías, Dependencias y organismos auxiliares sometan a consideración de la Persona Titular del Poder Ejecutivo Estatal;
+*XX. Analizar, dar opinión y, en su caso, validar y sancionar con su rúbrica los proyectos de iniciativas de leyes, reglamentos, decretos, acuerdos y demás disposiciones jurídicas de carácter normativo que las Secretarías, Dependencias y organismos auxiliares sometan a consideración de la Persona Titular del Poder Ejecutivo Estatal;*
 
-XXI. a la XXIV. …
+*XXI. a la XXIV. …*
 
-XXV. Dar opinión a la Persona Titular del Poder Ejecutivo Estatal, sobre los proyectos de convenios, contratos o cualquier otro instrumento de carácter jurídico a celebrar con otros poderes, los órganos constitucionales autónomos, las entidades federativas o los municipios, y
+*XXV. Dar opinión a la Persona Titular del Poder Ejecutivo Estatal, sobre los proyectos de convenios, contratos o cualquier otro instrumento de carácter jurídico a celebrar con otros poderes, los órganos constitucionales autónomos, las entidades federativas o los municipios, y*
 
-XXVI. Revisar y, en su caso, validar con su rúbrica los proyectos de nombramientos, resoluciones administrativas, contratos y convenios y demás instrumentos de carácter jurídico, a efecto de someterlos a consideración y, en su caso, firma de la Persona Titular del Poder Ejecutivo Estatal.
+*XXVI. Revisar y, en su caso, validar con su rúbrica los proyectos de nombramientos, resoluciones administrativas, contratos y convenios y demás instrumentos de carácter jurídico, a efecto de someterlos a consideración y, en su caso, firma de la Persona Titular del Poder Ejecutivo Estatal.*
 
 ### TÍTULO TERCERO · DE LOS ORGANISMOS ADMINISTRATIVOS DE CONCILIACIÓN Y JUSTICIA BUROCRÁTICA
 
@@ -1867,17 +1868,17 @@ Deberán observar, cumplir y hacer cumplir los criterios y lineamientos jurídic
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el párrafo tercero por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1105, publicado en el Periódico Oficial “Tierra y Libertad”, número 6517 Extraordinaria, de fecha 2026/01/27. Vigencia: 2026/01/28. Antes decía: Artículo \*46.*
+*REFORMA VIGENTE.- Se reforma el párrafo tercero por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1105, publicado en el Periódico Oficial “Tierra y Libertad”, número 6517 Extraordinaria, de fecha 2026/01/27. Vigencia: 2026/01/28. Antes decía: Artículo 46.*
 
-…
+*…*
 
-Deberán observar, cumplir y hacer cumplir los criterios y lineamientos jurídicos que disponga la Consejería Jurídica; de igual manera, están obligados a cumplir con los lineamientos presupuestales y administrativos que establezcan la Jefatura de la Oficina de la Gubernatura, las Secretarías de Administración y Finanzas y de la Contraloría. Aplicarán, obligatoriamente, los lineamientos presupuestales, los catálogos y tabuladores de la Administración Pública Centralizada establecidos en el Presupuesto de Egresos del Estado y los instrumentos reglamentarios respectivos. La contravención a lo establecido en el presente párrafo será sancionada conforme a las disposiciones en materia de responsabilidades que resulten aplicables, sin perjuicio de las responsabilidades penales que procedan.
+*Deberán observar, cumplir y hacer cumplir los criterios y lineamientos jurídicos que disponga la Consejería Jurídica; de igual manera, están obligados a cumplir con los lineamientos presupuestales y administrativos que establezcan la Jefatura de la Oficina de la Gubernatura, las Secretarías de Administración y Finanzas y de la Contraloría. Aplicarán, obligatoriamente, los lineamientos presupuestales, los catálogos y tabuladores de la Administración Pública Centralizada establecidos en el Presupuesto de Egresos del Estado y los instrumentos reglamentarios respectivos. La contravención a lo establecido en el presente párrafo será sancionada conforme a las disposiciones en materia de responsabilidades que resulten aplicables, sin perjuicio de las responsabilidades penales que procedan.*
 
 *REFORMA VIGENTE.- Se reforma el párrafo tercero por ARTÍCULO PRIMERO dispositivo del Decreto No. 605, publicado en el Periódico Oficial “Tierra y Libertad”, número 6475 Extraordinaria, de fecha 2025/10/03. Vigencia: 2025/10/03. Antes decía: Artículo 46. …*
 
-…
+*…*
 
-Deberán observar, cumplir y hacer cumplir los criterios y lineamientos jurídicos que disponga la Consejería Jurídica; de igual manera, están obligados a cumplir con los lineamientos presupuestales y administrativos que establezcan la Jefatura de la Oficina de la Gubernatura, las Secretarías de Administración, de Hacienda y de la Contraloría. Aplicando obligatoriamente los lineamientos presupuestales, los catálogos y tabuladores de la Administración Pública Centralizada establecidos en el Presupuesto de Egresos del Estado y los instrumentos reglamentarios respectivos. La contravención a lo establecido en el presente párrafo será sancionada conforme a las disposiciones en materia de responsabilidades que resulten aplicables, sin perjuicio de las responsabilidades penales que procedan.
+*Deberán observar, cumplir y hacer cumplir los criterios y lineamientos jurídicos que disponga la Consejería Jurídica; de igual manera, están obligados a cumplir con los lineamientos presupuestales y administrativos que establezcan la Jefatura de la Oficina de la Gubernatura, las Secretarías de Administración, de Hacienda y de la Contraloría. Aplicando obligatoriamente los lineamientos presupuestales, los catálogos y tabuladores de la Administración Pública Centralizada establecidos en el Presupuesto de Egresos del Estado y los instrumentos reglamentarios respectivos. La contravención a lo establecido en el presente párrafo será sancionada conforme a las disposiciones en materia de responsabilidades que resulten aplicables, sin perjuicio de las responsabilidades penales que procedan.*
 
 ###### Artículo 47.
 
@@ -1907,7 +1908,7 @@ Los fideicomisarios públicos serán aquellos que con ese carácter se reconozca
 
 *REFORMA VIGENTE.- Se reforma el párrafo segundo por ARTÍCULO PRIMERO dispositivo del Decreto No. 605, publicado en el Periódico Oficial “Tierra y Libertad”, número 6475 Extraordinaria, de fecha 2025/10/03. Vigencia: 2025/10/03. Antes decía: Artículo 49. …*
 
-Los fideicomisarios públicos serán aquellos que con ese carácter se reconozcan en los instrumentos jurídicos de su constitución, la fiduciaria será cualquier institución o sociedad nacional de crédito legalmente constituida y el fideicomitente único de la Administración Pública Central, invariablemente será la Secretaría de Hacienda; contarán con un Comité Técnico y tendrán la estructura orgánica estrictamente necesaria para el desempeño de sus funciones.
+*Los fideicomisarios públicos serán aquellos que con ese carácter se reconozcan en los instrumentos jurídicos de su constitución, la fiduciaria será cualquier institución o sociedad nacional de crédito legalmente constituida y el fideicomitente único de la Administración Pública Central, invariablemente será la Secretaría de Hacienda; contarán con un Comité Técnico y tendrán la estructura orgánica estrictamente necesaria para el desempeño de sus funciones.*
 
 ###### Artículo 50.
 
@@ -1949,17 +1950,17 @@ Los organismos rendirán los informes que, en su caso, requieran las Secretaría
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado el párrafo tercero por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1105, publicado en el Periódico Oficial “Tierra y Libertad”, número 6517 Extraordinaria, de fecha 2026/01/27. Vigencia: 2026/01/28. Antes decía: Artículo \*54. …*
+*REFORMA VIGENTE.- Reformado el párrafo tercero por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1105, publicado en el Periódico Oficial “Tierra y Libertad”, número 6517 Extraordinaria, de fecha 2026/01/27. Vigencia: 2026/01/28. Antes decía: Artículo 54. …*
 
-…
+*…*
 
-Los organismos rendirán los informes que, en su caso, requieran las Secretarías o Dependencias a que estén adscritos; obligación que cumplirán también con las Secretarías de Administración y Finanzas y de la Contraloría.
+*Los organismos rendirán los informes que, en su caso, requieran las Secretarías o Dependencias a que estén adscritos; obligación que cumplirán también con las Secretarías de Administración y Finanzas y de la Contraloría.*
 
 *REFORMA VIGENTE.- Se reforman los párrafos segundo y tercero por ARTÍCULO PRIMERO dispositivo del Decreto No. 605, publicado en el Periódico Oficial “Tierra y Libertad”, número 6475 Extraordinaria, de fecha 2025/10/03. Vigencia: 2025/10/03. Antes decía: Artículo 54. …*
 
-Las personas titulares de las Secretarías de Hacienda y de Administración designarán un representante ante los órganos de gobierno y, en su caso, ante los comités técnicos de los organismos de la Administración Pública Paraestatal, con la participación de las Secretarías y Dependencias que, por el objeto del organismo o por ejercer funciones de vigilancia, tengan intervención.
+*Las personas titulares de las Secretarías de Hacienda y de Administración designarán un representante ante los órganos de gobierno y, en su caso, ante los comités técnicos de los organismos de la Administración Pública Paraestatal, con la participación de las Secretarías y Dependencias que, por el objeto del organismo o por ejercer funciones de vigilancia, tengan intervención.*
 
-Los organismos rendirán los informes que, en su caso, requieran las Secretarías o Dependencias a que estén adscritos; obligación que cumplirán también con las Secretarías de Hacienda, de Administración y de la Contraloría.
+*Los organismos rendirán los informes que, en su caso, requieran las Secretarías o Dependencias a que estén adscritos; obligación que cumplirán también con las Secretarías de Hacienda, de Administración y de la Contraloría.*
 
 ###### Artículo 55.
 
@@ -2017,9 +2018,9 @@ Para el ejercicio del gasto público, atenderán a las políticas, lineamientos 
 
 *REFORMA VIGENTE.- Se reforma el párrafo segundo por ARTÍCULO PRIMERO dispositivo del Decreto No. 605, publicado en el Periódico Oficial “Tierra y Libertad”, número 6475 Extraordinaria, de fecha 2025/10/03. Vigencia: 2025/10/03. Antes decía: Artículo 62. …*
 
-Dentro de la planeación general de actividades, elaborarán sus programas institucionales a corto, mediano y largo plazo; los criterios para establecer la duración de los plazos mencionados serán determinados por la Secretaría de Hacienda.
+*Dentro de la planeación general de actividades, elaborarán sus programas institucionales a corto, mediano y largo plazo; los criterios para establecer la duración de los plazos mencionados serán determinados por la Secretaría de Hacienda.*
 
-…
+*…*
 
 ###### Artículo 63.
 
@@ -2027,7 +2028,7 @@ La Administración Pública Paraestatal administrará y dispondrá de sus recurs
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformado por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1105, publicado en el Periódico Oficial “Tierra y Libertad”, número 6517 Extraordinaria, de fecha 2026/01/27. Vigencia: 2026/01/28. Antes decía: Artículo \*63. La Administración Pública Paraestatal administrará y dispondrá de sus recursos, por medio de sus unidades administrativas; podrá recibir subsidios y transferencias de la Secretaría de Administración y Finanzas, por conducto de la Tesorería del Estado, de acuerdo a los presupuestos anuales del Gobierno del Estado, y se sujetarán a los controles e informes que establezcan las disposiciones generales aplicables y las particulares de las Secretarías de Administración y Finanzas, y de Contraloría o de las áreas coordinadoras de sector.*
+*REFORMA VIGENTE.- Reformado por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1105, publicado en el Periódico Oficial “Tierra y Libertad”, número 6517 Extraordinaria, de fecha 2026/01/27. Vigencia: 2026/01/28. Antes decía: Artículo 63. La Administración Pública Paraestatal administrará y dispondrá de sus recursos, por medio de sus unidades administrativas; podrá recibir subsidios y transferencias de la Secretaría de Administración y Finanzas, por conducto de la Tesorería del Estado, de acuerdo a los presupuestos anuales del Gobierno del Estado, y se sujetarán a los controles e informes que establezcan las disposiciones generales aplicables y las particulares de las Secretarías de Administración y Finanzas, y de Contraloría o de las áreas coordinadoras de sector.*
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO PRIMERO dispositivo del Decreto No. 605, publicado en el Periódico Oficial “Tierra y Libertad”, número 6475 Extraordinaria, de fecha 2025/10/03. Vigencia: 2025/10/03. Antes decía: Artículo 63. La Administración Pública Paraestatal administrará y dispondrá de sus recursos, por medio de sus unidades administrativas; podrá recibir subsidios y transferencias de la Secretaría de Hacienda, por conducto de la Tesorería del Estado, de acuerdo a los presupuestos anuales del Gobierno del Estado, y se sujetarán a los controles e informes que establezcan las disposiciones generales aplicables y las particulares de las Secretarías de Hacienda y de la Contraloría o de las áreas coordinadoras de sector.*
 
@@ -2075,15 +2076,15 @@ XIV. Proponer los precios y tarifas de bienes, trámites y servicios que produzc
 
 *REFORMA VIGENTE.- Se reforman las fracciones VIII y XIII, por ARTÍCULO PRIMERO dispositivo del Decreto No. 605, publicado en el Periódico Oficial “Tierra y Libertad”, número 6475 Extraordinaria, de fecha 2025/10/03. Vigencia: 2025/10/03. Antes decía: Artículo 66. …*
 
-I. a la VII. …
+*I. a la VII. …*
 
-VIII. Nombrar y remover, a propuesta de las personas titulares del organismo, a las personas servidoras públicas que se determinen en sus respectivos Estatutos Orgánicos, de conformidad con las disposiciones aplicables en la materia, así como aprobar sus sueldos y prestaciones, en armonía con el catálogo de puestos y tabulador de salarios aprobado por las Secretarías de Hacienda y de Administración, y concederles las licencias que procedan;
+*VIII. Nombrar y remover, a propuesta de las personas titulares del organismo, a las personas servidoras públicas que se determinen en sus respectivos Estatutos Orgánicos, de conformidad con las disposiciones aplicables en la materia, así como aprobar sus sueldos y prestaciones, en armonía con el catálogo de puestos y tabulador de salarios aprobado por las Secretarías de Hacienda y de Administración, y concederles las licencias que procedan;*
 
-IX. a la XII. …
+*IX. a la XII. …*
 
-XIII. Establecer las normas y bases para la cancelación de adeudos a favor del organismo y a cargo de terceros, en los casos de notoria imposibilidad práctica de su cobro, de proceder la cancelación se someterá a la aprobación de la Secretaría de Hacienda y de la Secretaría coordinadora, y
+*XIII. Establecer las normas y bases para la cancelación de adeudos a favor del organismo y a cargo de terceros, en los casos de notoria imposibilidad práctica de su cobro, de proceder la cancelación se someterá a la aprobación de la Secretaría de Hacienda y de la Secretaría coordinadora, y*
 
-XIV. …
+*XIV. …*
 
 ###### Artículo 67.
 
@@ -2127,13 +2128,13 @@ XVII. Las demás que le asignen otras leyes, reglamentos, acuerdos y disposicion
 
 *REFORMA VIGENTE.- Se reforman las fracciones VII y VIII por ARTÍCULO PRIMERO dispositivo del Decreto No. 605, publicado en el Periódico Oficial “Tierra y Libertad”, número 6475 Extraordinaria, de fecha 2025/10/03. Vigencia: 2025/10/03. Antes decía: Artículo 67. …*
 
-I. a la VI. …
+*I. a la VI. …*
 
-VII. Proponer al órgano de gobierno a las personas servidoras públicas que conforme a dichos estatutos orgánicos deban ser designadas por el propio órgano y someter a este último sus sueldos y prestaciones, en armonía con el catálogo de puestos y tabulador de salarios aprobado por las Secretarías de Hacienda y de Administración;
+*VII. Proponer al órgano de gobierno a las personas servidoras públicas que conforme a dichos estatutos orgánicos deban ser designadas por el propio órgano y someter a este último sus sueldos y prestaciones, en armonía con el catálogo de puestos y tabulador de salarios aprobado por las Secretarías de Hacienda y de Administración;*
 
-VIII. Nombrar y remover a las personas servidoras públicas cuya atribución no esté reservada al órgano de gobierno y someter a este último sus sueldos y prestaciones, en armonía con el catálogo de puestos y tabulador de salarios aprobado por las Secretarías de Hacienda y de Administración;
+*VIII. Nombrar y remover a las personas servidoras públicas cuya atribución no esté reservada al órgano de gobierno y someter a este último sus sueldos y prestaciones, en armonía con el catálogo de puestos y tabulador de salarios aprobado por las Secretarías de Hacienda y de Administración;*
 
-IX. a la XVII. …
+*IX. a la XVII. …*
 
 #### CAPÍTULO TERCERO · DEL CONTROL, COORDINACIÓN Y EVALUACIÓN
 
@@ -2147,7 +2148,7 @@ Los OIC evaluarán la actividad general y por funciones de los organismos que co
 
 *REFORMA VIGENTE.- Reformado por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1105, publicado en el Periódico Oficial “Tierra y Libertad”, número 6517 Extraordinaria, de fecha 2026/01/27. Vigencia: 2026/01/28. Antes decía: Artículo 68. El OIC de la Administración Pública Paraestatal estará bajo la dirección de una persona titular de la comisaría pública dependiente de la Secretaría de la Contraloría, quien contará con el personal necesario para llevar a cabo sus funciones, de conformidad con las necesidades y en razón del presupuesto asignado a dicha Secretaría, mismas personas servidoras públicas que serán designadas por esta última y podrán fungir con tal carácter respecto de uno o varios organismos, atendiendo a las necesidades del servicio.*
 
-Los OIC evaluarán la actividad general y por funciones de los organismos que correspondan, sin que por ello se establezca relación de trabajo alguna con estos últimos. Asimismo, realizarán estudios sobre la eficiencia con la cual se ejerzan los desembolsos en los rubros de gasto corriente y de inversión, así como en lo referente a los ingresos y, en lo general, solicitarán la información y ejecutarán los actos que exija el cumplimiento adecuado de sus funciones, sin menoscabo de las tareas específicas que le ordene la Secretaría de la Contraloría. En tal virtud, deberán proporcionar la información que solicite el OIC, tanto el Órgano de Gobierno como la persona titular, a efecto de que aquél pueda cumplir con las funciones antes mencionadas, vigilando en todo momento el cumplimiento de indicadores de gestión.
+*Los OIC evaluarán la actividad general y por funciones de los organismos que correspondan, sin que por ello se establezca relación de trabajo alguna con estos últimos. Asimismo, realizarán estudios sobre la eficiencia con la cual se ejerzan los desembolsos en los rubros de gasto corriente y de inversión, así como en lo referente a los ingresos y, en lo general, solicitarán la información y ejecutarán los actos que exija el cumplimiento adecuado de sus funciones, sin menoscabo de las tareas específicas que le ordene la Secretaría de la Contraloría. En tal virtud, deberán proporcionar la información que solicite el OIC, tanto el Órgano de Gobierno como la persona titular, a efecto de que aquél pueda cumplir con las funciones antes mencionadas, vigilando en todo momento el cumplimiento de indicadores de gestión.*
 
 ###### Artículo 69.
 
@@ -2173,11 +2174,11 @@ III. Analizarán y evaluarán los sistemas, mecanismos y procedimientos de contr
 
 *REFORMA VIGENTE.- Se reforma el párrafo inicial y las fracciones I y II, por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1105, publicado en el Periódico Oficial “Tierra y Libertad”, número 6517 Extraordinaria, de fecha 2026/01/27. Vigencia: 2026/01/28. Antes decía: Artículo 70. El OIC formará parte de la estructura orgánica de la Secretaría de la Contraloría y sus actividades tendrán como finalidad apoyar la función directiva y promover el mejoramiento de gestión del organismo sobre el que ejerzan sus funciones, las cuales se realizarán de acuerdo con las instrucciones que dicte la Secretaría de la Contraloría, y se sujetarán a las bases siguientes:*
 
-I. Dependerán únicamente de la Secretaría de la Contraloría, a cuyo presupuesto se cargarán las remuneraciones correspondientes conforme al tabulador respectivo;
+*I. Dependerán únicamente de la Secretaría de la Contraloría, a cuyo presupuesto se cargarán las remuneraciones correspondientes conforme al tabulador respectivo;*
 
-II. Efectuarán sus actividades conforme a las reglas y bases que les permitan cumplir sus funciones con autonomía y autosuficiencia; y
+*II. Efectuarán sus actividades conforme a las reglas y bases que les permitan cumplir sus funciones con autonomía y autosuficiencia; y*
 
-III. …
+*III. …*
 
 ###### Artículo 71.
 
@@ -2189,7 +2190,7 @@ Los fideicomisos públicos regulados por esta Ley se sujetarán, en cuanto les s
 
 *REFORMA VIGENTE.- Reformado el párrafo inicial por ARTÍCULO SEGUNDO dispositivo del Decreto No. 1105, publicado en el Periódico Oficial “Tierra y Libertad”, número 6517 Extraordinaria, de fecha 2026/01/27. Vigencia: 2026/01/28. Antes decía: Artículo 71. Las empresas de participación estatal mayoritaria, sin dejar de aplicar lo previsto en sus estatutos y en la legislación aplicable en materia civil o mercantil, para su vigilancia, control y evaluación, deberán incorporar los OIC y contarán con el número de personas comisarias públicas que designe la Secretaría de la Contraloría, en los términos que se establecen en los artículos anteriores de la presente Ley.*
 
-…
+*…*
 
 ###### Artículo 72.
 
@@ -2263,15 +2264,15 @@ Para la extinción de estos organismos, se cumplirá con las mismas formalidades
 
 *REFORMA VIGENTE.- Se reforma la fracción VIII por ARTÍCULO PRIMERO dispositivo del Decreto No. 605, publicado en el Periódico Oficial “Tierra y Libertad”, número 6475 Extraordinaria, de fecha 2025/10/03. Vigencia: 2025/10/03. Antes decía: Artículo 79. …*
 
-I. a la VII. …
+*I. a la VII. …*
 
-VIII. OIC en términos de lo dispuesto por los artículos 67, 68 y 69 de esta Ley, y
+*VIII. OIC en términos de lo dispuesto por los artículos 67, 68 y 69 de esta Ley, y*
 
-IX. …
+*IX. …*
 
-…
+*…*
 
-…
+*…*
 
 ###### Artículo 80.
 
@@ -2283,7 +2284,7 @@ El Poder Ejecutivo Estatal, en estos casos, presentará al Congreso del Estado l
 
 *REFORMA VIGENTE.- Se reforma el párrafo primero por ARTÍCULO PRIMERO dispositivo del Decreto No. 605, publicado en el Periódico Oficial “Tierra y Libertad”, número 6475 Extraordinaria, de fecha 2025/10/03. Vigencia: 2025/10/03. Antes decía: Artículo 80. En el caso de que algún organismo descentralizado dejara de cumplir con su objeto o sus fines, o su funcionamiento ya no resultara conveniente para el interés público o la economía del Estado, la Secretaría de Hacienda, con la opinión de la Secretaría o Dependencia coordinadora del sector al que esté adscrito el organismo descentralizado, deberá proponer a la Persona Titular del Poder Ejecutivo Estatal en este caso específico, la extinción y liquidación del organismo, sin perjuicio de proponer como otra alternativa, la fusión del mismo a otro organismo descentralizado, si estima que su actividad combinada traerá como consecuencia una mayor eficiencia, productividad y eficacia.*
 
-…
+*…*
 
 ###### Artículo 81.
 
@@ -2295,7 +2296,7 @@ La persona Titular de la Secretaría o Dependencia coordinadora, o la persona se
 
 *REFORMA VIGENTE.- Se reforma el párrafo primero por ARTÍCULO PRIMERO dispositivo del Decreto No. 605, publicado en el Periódico Oficial “Tierra y Libertad”, número 6475 Extraordinaria, de fecha 2025/10/03. Vigencia: 2025/10/03. Antes decía: Artículo 81. El órgano de gobierno se integrará por un mínimo de cinco integrantes y un máximo de once, según lo requieran la naturaleza y las actividades del organismo; por cada persona propietaria habrá una suplente y formarán parte de dicho órgano las personas representantes de las Secretarías de Hacienda y de Administración.*
 
-…
+*…*
 
 ###### Artículo 82.
 
@@ -2395,9 +2396,9 @@ VI. Los demás documentos o actos que determine la Secretaría de Administració
 
 *REFORMA VIGENTE.- Reformada la fracción VI por ARTÍCULO PRIMERO dispositivo del Decreto No. 605, publicado en el Periódico Oficial “Tierra y Libertad”, número 6475 Extraordinaria, de fecha 2025/10/03. Vigencia: 2025/10/03. Antes decía: Artículo 87. …*
 
-I. a la V. …
+*I. a la V. …*
 
-VI. Los demás documentos o actos que determine la Secretaría de Hacienda.
+*VI. Los demás documentos o actos que determine la Secretaría de Hacienda.*
 
 ###### Artículo 88.
 
@@ -2531,7 +2532,7 @@ SEXTA. Para el cumplimiento de la presente Ley, la Persona Titular del Poder Eje
 
 SÉPTIMA. Las atribuciones conferidas en otros ordenamientos jurídicos o instrumentos que se refieran a la Secretaría de Obras Públicas, Secretaría de Turismo y Cultura, a la Secretaría de Desarrollo Social y a la Comisión Estatal de Seguridad Pública, se entenderán asignadas y referidas a la Secretaría de Infraestructura, a la Secretaría de Turismo, a la Secretaría de Cultura, a la Secretaría de Bienestar y a la Secretaría de Seguridad y Protección Ciudadana, respectivamente; lo que implica también la asignación correspondiente de todos los recursos humanos, materiales, organizacionales, financieros y presupuestarios, en términos de la normativa aplicable.
 
-OCTAVA. Las funciones, facultades, derechos y obligaciones establecidos a cargo de la Secretaría de Obras Públicas, de la Secretaría de Desarrollo Social, de la Secretaría de Movilidad y Transporte, y a la Comisión Estatal de Seguridad Pública en cualquier ordenamiento legal, así como en contratos, convenios o acuerdos celebrados con Secretarías, Dependencias o Entidades de la Administración Pública Estatal, Federal y de los Municipios, o con cualquier persona física o moral, continuarán a cargo de la Secretaría de Infraestructura, de la Secretaría de Bienestar, de la Secretaría de Gobierno y de la Secretaría de Seguridad y Protección Ciudadana, respectivamente, por virtud de las facultades y atribuciones conferidas a éstas mediante el presente Decreto.
+OCTAVA. Las funciones, facultades, derechos y obligaciones establecidos a cargo de la Secretaría de Obras Públicas, de la Secretaría de Desarrollo Social, de la Secretaría de Movilidad y Transporte, y a la Comisión Estatal de Seguridad Pública en cualquier ordenamiento legal, así como en contratos, convenios o acuerdos celebrados con Secretarías, Dependencias o Entidades de la Administración Pública Estatal, Federal y de los Municipios, o con cualquier persona física o moral, continuarán a cargo de la Secretaría de Infraestructura, de la Secretaría de Bienestar, de la Secretaría de Gobierno y de la Secretaría de Seguridad y Protección Ciudadana, respectivamente, por virtud de las facultades y atribuciones conferidas a éstas mediante el presente Decreto.
 
 NOVENA. Cuando alguna atribución de las Secretarías o Dependencias establecidas en la Ley Orgánica de la Administración Pública del Estado Libre y Soberano de Morelos que se abroga pase a otra dependencia, se transferirán también los recursos humanos, materiales, organizacionales, informáticos, financieros, presupuestales autorizados en el Presupuesto Anual de Egresos del Estado y demás que resulten necesarios por virtud del presente Decreto; lo cual será coordinado y supervisado por las Secretarías de Hacienda, de Administración y de la Contraloría, así como de la Jefatura de la Oficina de la Gubernatura del Estado, en el ámbito de sus atribuciones, contando para ello con un plazo no mayor a 60 días hábiles, contados a partir de la entrada en vigor del presente Decreto.
 

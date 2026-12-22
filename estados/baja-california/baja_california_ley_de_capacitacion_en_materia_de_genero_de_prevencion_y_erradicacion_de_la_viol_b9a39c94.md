@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-07-21'
 ---
 
 # Ley de Capacitación en Materia de Género, de Prevención y Erradicación de la Violencia Hacia las Mujeres para el Estado de Baja California
@@ -290,7 +291,7 @@ ARTICULO 14.- Fue reformado por Decreto No. 119, publicado en el Periódico Ofic
 
 ARTÍCULO SEXTO TRANSITORIO DEL DECRETO No. 119, POR EL QUE SE APRUEBA LA REFORMA A LOS ARTÍCULOS 3, 4, 5, 6, 8, 10, 11, 13 Y 14; PUBLICADO EN EL PERIÓDICO OFICIAL No. 43, NÚMERO ESPECIAL, DE FECHA 21 DE JULIO DE 2025, TOMO CXXXII; EXPEDIDO POR LA H. XXV LEGISLATURA, SIENDO GOBERNADORA CONSTITUCIONAL LA C. MARINA DEL PILAR ÁVILA OLMEDA 2021-2027.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- Las presentes reformas entrarán en vigor el primero de octubre de dos mil veinticinco.
 

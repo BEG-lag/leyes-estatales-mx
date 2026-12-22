@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-08-01'
 ---
 
 # Ley para el Bienestar y Desarrollo Social del Estado de Oaxaca
@@ -196,7 +197,7 @@ LVII. Accesibilidad inclusiva: garantía de que la información y difusión de l
 
 *Artículo reformado mediante decreto número 2377, aprobado por la LXIV Legislatura el 10 de febrero del 2021 y publicado en el Periódico Oficial número 13 Novena Sección del 27 de marzo del 2021*
 
-*Artículo reformado mediante decreto número 1566, aprobado por la LXV Legislatura del Estado el 27 de septiembre del 2023 y publicado en el Periódico Oficial número 41 Séptima Sección, de fecha 14 de octubre del*
+*Artículo reformado mediante decreto número 1566, aprobado por la LXV Legislatura del Estado el 27 de septiembre del 2023 y publicado en el Periódico Oficial número 41 Séptima Sección, de fecha 14 de octubre del 2023*
 
 *Artículo reformado mediante decreto número 1404, aprobado por la LXVI Legislatura del Estado el 3 de marzo del 2026 y publicado en el Periódico Oficial número 12 Décimo tercera Sección, de fecha 21 de marzo del 2026*
 
@@ -560,7 +561,7 @@ La planeación del desarrollo social incluirá los programas sectoriales de las 
 
 La misma obligación tendrán los Ayuntamientos en lo conducente, respecto de los Programas Municipales derivados de los planes de Gobierno Municipal y planes Municipales de desarrollo.
 
-*Artículo reformado mediante decreto número 1566, aprobado por la LXV Legislatura del Estado el 27 de septiembre del 2023 y publicado en el Periódico Oficial número 41 Séptima Sección, de fecha 14 de octubre del*
+*Artículo reformado mediante decreto número 1566, aprobado por la LXV Legislatura del Estado el 27 de septiembre del 2023 y publicado en el Periódico Oficial número 41 Séptima Sección, de fecha 14 de octubre del 2023*
 
 ###### Artículo 23.
 
@@ -644,7 +645,7 @@ III. Apoyo integral a personas asentadas en condiciones de pobreza y vulnerabili
 
 IV. Los demás que se estimen convenientes para el desarrollo pleno de los sujetos del desarrollo social en el Estado.
 
-*Artículo reformado mediante decreto número 1566, aprobado por la LXV Legislatura del Estado el 27 de septiembre del 2023 y publicado en el Periódico Oficial número 41 Séptima Sección, de fecha 14 de octubre del*
+*Artículo reformado mediante decreto número 1566, aprobado por la LXV Legislatura del Estado el 27 de septiembre del 2023 y publicado en el Periódico Oficial número 41 Séptima Sección, de fecha 14 de octubre del 2023*
 
 ###### Artículo 29.
 
@@ -1072,7 +1073,7 @@ XIII. Las que le señale esta Ley, su Reglamento y demás disposiciones aplicabl
 
 El Comité Estatal de Bienestar y Desarrollo Social será la instancia de coordinación de las acciones del Ejecutivo Estatal para garantizar la integralidad en el diseño y ejecución de la política de bienestar y desarrollo social, con la participación, en su caso, de los gobiernos municipales.
 
-*Artículo reformado mediante decreto número 1566, aprobado por la LXV Legislatura del Estado el 27 de septiembre del 2023 y publicado en el Periódico Oficial número 41 Séptima Sección, de fecha 14 de octubre del*
+*Artículo reformado mediante decreto número 1566, aprobado por la LXV Legislatura del Estado el 27 de septiembre del 2023 y publicado en el Periódico Oficial número 41 Séptima Sección, de fecha 14 de octubre del 2023*
 
 ###### Artículo 64.
 
@@ -1182,7 +1183,7 @@ II. Dar seguimiento a la ejecución de los programas y proyectos, así como, def
 
 El Consejo Consultivo de bienestar y desarrollo social es una instancia de consulta, opinión, asesoría, vinculación y coordinación para la concepción, planeación, elaboración y aplicación de todos los programas sociales y en general de la política de bienestar y desarrollo social en el Estado.
 
-*Artículo reformado mediante decreto número 1566, aprobado por la LXV Legislatura del Estado el 27 de septiembre del 2023 y publicado en el Periódico Oficial número 41 Séptima Sección, de fecha 14 de octubre del*
+*Artículo reformado mediante decreto número 1566, aprobado por la LXV Legislatura del Estado el 27 de septiembre del 2023 y publicado en el Periódico Oficial número 41 Séptima Sección, de fecha 14 de octubre del 2023*
 
 ###### Artículo 70.
 
@@ -1294,13 +1295,13 @@ Derogado.
 
 Derogado.
 
-*Artículo derogado mediante decreto número 1566, aprobado por la LXV Legislatura del Estado el 27 de septiembre del 2023 y publicado en el Periódico Oficial número 41 Séptima Sección, de fecha 14 de octubre del*
+*Artículo derogado mediante decreto número 1566, aprobado por la LXV Legislatura del Estado el 27 de septiembre del 2023 y publicado en el Periódico Oficial número 41 Séptima Sección, de fecha 14 de octubre del 2023*
 
 ###### Artículo 80.
 
 Derogado.
 
-*Artículo derogado mediante decreto número 1566, aprobado por la LXV Legislatura del Estado el 27 de septiembre del 2023 y publicado en el Periódico Oficial número 41 Séptima Sección, de fecha 14 de octubre del*
+*Artículo derogado mediante decreto número 1566, aprobado por la LXV Legislatura del Estado el 27 de septiembre del 2023 y publicado en el Periódico Oficial número 41 Séptima Sección, de fecha 14 de octubre del 2023*
 
 ###### Artículo 81.
 

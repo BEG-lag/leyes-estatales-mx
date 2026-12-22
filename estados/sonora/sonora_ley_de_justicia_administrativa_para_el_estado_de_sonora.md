@@ -6,10 +6,12 @@ jurisdiction: Sonora
 last_reform: '2022-10-24'
 articles: 133
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/G6MLEvfsFcBYHUZFy9o7iZjiE072r.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2022-10-24'
 ---
 
 # Ley de Justicia Administrativa para el Estado de Sonora
@@ -1398,7 +1400,7 @@ ARTÍCULO QUINTO.- Se derogan todas aquellas disposiciones que se opongan a las 
 
 ARTÍCULO SEXTO.- En atención al artículo sexto transitorio de la Ley del Servicio Civil, el Tribunal de lo Contencioso Administrativo a que se refiere esta Ley, continuará conociendo de los asuntos previstos en el artículo 112 de la citada Ley del Servicio Civil, hasta en tanto se instala y constituye el Tribunal de Conciliación y Arbitraje.
 
-TRANSITORIOS DEL DECRETO 130
+**TRANSITORIOS DEL DECRETO 130**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -1428,11 +1430,11 @@ ARTÍCULO DÉCIMO.- El Tribunal de Justicia Administrativa seguirá conociendo d
 
 Asimismo, todas aquellas disposiciones en las que se mencione el Tribunal Contencioso Administrativo se entenderán referidas al Tribunal de Justicia Administrativa.
 
-TRANSITORIO DEL DECRETO 148
+**TRANSITORIO DEL DECRETO 148**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado.
 
-TRANSITORIOS DEL DECRETO 91
+**TRANSITORIOS DEL DECRETO 91**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor en todo el Estado de Sonora a partir del 01 de enero de 2020, previa su publicación en el Boletín Oficial del Gobierno del Estado.
 
@@ -1440,11 +1442,11 @@ ARTÍCULO SEGUNDO.- Se derogan todas aquellas disposiciones que se opongan al pr
 
 ARTÍCULO TERCERO.- Para que la Secretaría de Hacienda del Estado de Sonora, esté en posibilidades de dar cabal cumplimiento a lo dispuesto en los artículos 17, párrafo segundo de la Ley de Tránsito del Estado de Sonora y 316, párrafos tercero, cuarto y quinto de la Ley de Hacienda del Estado, deberá realizar el proceso de contratación sujetándose a lo previsto en el artículo 25 de la Ley de Adquisiciones, Arrendamientos y Prestación de Servicios Relacionados con Bienes Muebles de la Administración Pública Estatal. Debiendo cubrir el pago de la póliza de seguro de responsabilidad civil en el mes de enero del 2020, para que los ciudadanos obtengan el beneficio planteado en los artículos señalados de las leyes de Tránsito del Estado de Sonora y de Hacienda del Estado, a partir del primer minuto del primer día de dicho año.
 
-TRANSITORIOS DEL DECRETO 182
+**TRANSITORIOS DEL DECRETO 182**
 
 ARTÍCULO ÚNICO.- El presente Decreto entrara en vigor a los 180 días siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
-TRANSITORIOS DEL DECRETO 53
+**TRANSITORIOS DEL DECRETO 53**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Boletín Oficial del Gobierno del Estado de Sonora.
 
@@ -1476,7 +1478,7 @@ DECRETO No. 182; B. O. No. 20, sección V, de fecha 11 de marzo de 2021, que ref
 
 DECRETO No. 53; B. O. No. 33, sección I, de fecha 24 de octubre de 2022, que REFORMAN los artículos 2, párrafo quinto; y se DEROGA la fracción VI del artículo 17.
 
-I N D I C E
+INDICE
 
 LEY DE JUSTICIA ADMINISTRATIVA PARA EL ESTADO DE SONORA 8
 

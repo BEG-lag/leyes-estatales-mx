@@ -6,10 +6,12 @@ jurisdiction: Sonora
 last_reform: '2024-01-05'
 articles: 122
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/AGHHP2nmKWob1lrCCYTIooNNz2OOU9WG.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-01-05'
 ---
 
 # Ley de Movilidad y Seguridad Vial para el Estado de Sonora
@@ -1792,7 +1794,7 @@ A P É N D I C E
 
 LEY 176; B. O. Edición Especial; de fecha 05 de enero de 2024.
 
-Í N D I C E
+ÍNDICE
 
 LEY DE MOVILIDAD Y SEGURIDAD VIAL PARA EL ESTADO DE SONORA……………………………36
 
@@ -1904,4 +1906,4 @@ CAPÌTULO UNICO ………………………………………………………�
 
 De las Infracciones y Recurso de Inconformidad………………………………………………………………..76
 
-T R A N S I T O R I O S…………………………………………………………………………………………….77
+TRANSITORIO S…………………………………………………………………………………………….77

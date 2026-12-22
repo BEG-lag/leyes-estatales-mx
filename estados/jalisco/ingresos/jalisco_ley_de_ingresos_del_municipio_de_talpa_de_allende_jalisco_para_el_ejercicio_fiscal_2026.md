@@ -10,9 +10,11 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: anual
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-25'
 numbering_gaps:
   missing: 1
   duplicated: 0
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Ingresos del Municipio de Talpa de Allende, Jalisco para el ejercicio fiscal 2026
@@ -3967,7 +3969,7 @@ a) Las sanciones que se causen por violaciones al Bando de Policía y Buen Gobie
 
 18.- Por prestar algún servicio sin que le sea solicitado y molestar de cualquier manera a quien lo reciba para obtener un pago por el mismo; de: \$115.00 a \$4,512.00
 
-19.- Por maltratar, ensuciar, pintar, pegar o promocionar signos, símbolos, palabras, figuras o imágenes o hacer uso indebido de las fachadas de los edificios públicos o privados, casa habitación monumentos, vehículos, bienes públicos o privados sin autorización del propietario, arrendatario o poseedor, siempre y cuando no exista querella de la parte afectada; se agravará la sanción si los contenidos tienen un claro sesgo sexista, violento y discriminatorio de cualquier tipo; de: \$14,690.00 a \$25,709.00
+19.- Por maltratar, ensuciar, pintar, pegar o promocionar signos, símbolos, palabras, figuras o imágenes o hacer uso indebido de las fachadas de los edificios públicos o privados, casa habitación monumentos, vehículos, bienes públicos o privados sin autorización del propietario, arrendatario o poseedor, siempre y cuando no exista querella de la parte afectada; se agravará la sanción si los contenidos tienen un claro sesgo sexista, violento y discriminatorio de cualquier tipo; de: \$14,690.00 a \$25,709.00
 
 20.- Por solicitar con falsedad los servicios de policía, ambulancia, bomberos o de establecimientos médicos o asistenciales públicos y/o provocar por falsas alarmas, la movilización de los diversos cuerpos de seguridad federales, estatales o municipales o de los grupos de socorro y asistencia, mediante llamadas telefónicas, sistemas de alarma o por cualquier otro medio; de: \$2,322.00 a \$14,427.00
 
@@ -5108,8 +5110,6 @@ J. Transferencias y Asignaciones | | - | - | -
 K. Convenios | | - | - | -
 
 L. Otros Ingresos de Libre Disposición | | - | - | -
-
-\| | | - | -
 
 2\. Transferencias Federales Etiquetadas | | 33,664,253 | 34,337,537 | 35,024,289
 

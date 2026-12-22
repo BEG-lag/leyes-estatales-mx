@@ -200,7 +200,7 @@ VIII. Dirigir, administrar, regular y actualizar el Registro Estatal del Deporte
 
 IX. Otorgar los estímulos a que se refiere esta Ley; (Adición P. O. No. 82, 29-XI-17)
 
-X. Administrar las instalaciones deportivas y recreativas que formen parte de su patrimonio, garantizando su utilización y mantenimiento; (Adición P. O. No. 82, 29-XI-
+X. Administrar las instalaciones deportivas y recreativas que formen parte de su patrimonio, garantizando su utilización y mantenimiento; (Adición P. O. No. 82, 29-XI- 17)
 
 XI. Imponer las sanciones en el ámbito de su competencia, a que se refiere esta Ley, por conducto de su Director General y/o de quien establezca su Reglamento Interior; (Adición P. O. No. 82, 29-XI-17)
 
@@ -360,7 +360,7 @@ VII. Ejercer el presupuesto y ejecutar los programas aprobados por la Junta Dire
 
 VIII. Delegar cualquiera de sus atribuciones en los servidores públicos de nivel jerárquico inmediato inferior con que cuente el INDEREQ, con excepción de aquellas que, por su propia naturaleza, por disposición legal o por acuerdo de la Junta Directiva, sean indelegables; (Adición P. O. No. 82, 29-XI-17)
 
-IX. Designar y remover a los servidores públicos del INDEREQ, cuyo nombramiento o remoción no corresponda efectuar a la Junta Directiva; (Adición P. O. No. 82, 29-XI-
+IX. Designar y remover a los servidores públicos del INDEREQ, cuyo nombramiento o remoción no corresponda efectuar a la Junta Directiva; (Adición P. O. No. 82, 29-XI- 17)
 
 X. Elaborar los proyectos de reglamentos del INDEREQ, que resulten necesarios para el cumplimiento de su objeto, y proponerlos a la Junta Directiva; (Adición P. O. No. 82, 29-XI-17)
 
@@ -740,7 +740,7 @@ LO TENDRÁ ENTENDIDO EL CIUDADANO GOBERNADOR CONSTITUCIONAL DEL ESTADO DE QUERÉ
 
 DADO EN EL SALÓN DE SESIONES “CONSTITUYENTES DE 1916-1917” RECINTO OFICIAL DEL PODER LEGISLATIVO DEL ESTADO DE QUERÉTARO, A LOS NUEVE DÍAS DEL MES DE DICIEMBRE DEL AÑO DOS MIL OCHO.
 
-A T E N T A M E N T E LV LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
+ATENTAMENTE LV LEGISLATURA DEL ESTADO DE QUERÉTARO MESA DIRECTIVA
 
 DIP. MIGUEL MARTÍNEZ PEÑALOZA PRESIDENTE Rúbrica
 

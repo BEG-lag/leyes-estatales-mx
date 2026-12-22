@@ -8,11 +8,25 @@ articles: 72
 source: https://www.congresocdmx.gob.mx/archivo-c8b5ac5de1295e48a45b7b6522a7097dc51c1ded.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2021-09-02'
+pending_reforms:
+- published: '2025-08-27'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-08-28'
+  articles:
+  - '16'
+  - 21 Bis
+  - '28'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 27-08-2025 que este texto no incluye.
 ---
 
 # Ley del Sistema de Planeación del Desarrollo de la Ciudad de México
+
+### TÍTULO PRIMERO · DISPOSICIONES GENERALES
+
+#### CAPÍTULO ÚNICO
 
 ###### Artículo 1.
 
@@ -150,7 +164,7 @@ Para cumplir con sus objetivos, enfoques y principios, la planeación se sustent
 
 El proceso integral de planeación estará basado en un sistema que articula los instrumentos de planeación, las autoridades competentes, las relaciones de interdependencia, y los mecanismos de concurrencia, coordinación y concertación, entre las distintas etapas y escalas del proceso, así como la vinculación entre la acción gubernamental y la participación ciudadana bajo un esquema de corresponsabilidad y solidaridad.
 
-T Í T U L O S E G U N D O D E L A S A U T O R I D A D E S D E L A P L A N E A C I Ó N
+### TÍTULO SEGUNDO · DE LAS AUTORIDADES DE LA PLANEACIÓN
 
 ###### Artículo 7.
 
@@ -256,7 +270,7 @@ IV. Rendir los informes del ejercicio del gasto previstos en la ley de la materi
 
 V. Las demás funciones que le confiera esta Ley y otros ordenamientos legales aplicables en la materia.
 
-C A P Í T U L O P R I M E R O D e l I n s t i t u t o
+#### CAPÍTULO PRIMERO · Del Instituto
 
 ###### Artículo 13.
 
@@ -316,7 +330,7 @@ XV. Coordinar y diseñar, y en su caso ejecutar, programas, estrategias y proyec
 
 XVI. Las demás que le confiera esta Ley y demás ordenamientos legales.
 
-S e c c i ó n P r i m e r a D e l a J u n t a d e G o b i e r n o
+##### Sección Primera · De la Junta de Gobierno
 
 ###### Artículo 16.
 
@@ -336,7 +350,7 @@ Las personas integrantes de la Junta tendrán voz y voto en las sesiones; su enc
 
 A las sesiones de la Junta de Gobierno podrán asistir personas invitadas en los términos que sean establecidos en la Ley Orgánica. La persona titular de la Dirección General será el Secretario Técnico de la misma.
 
-S e c c i ó n S e g u n d a D e l a D i r e c c i ó n G e n e r a l
+##### Sección Segunda · De la Dirección General
 
 ###### Artículo 18.
 
@@ -374,7 +388,7 @@ IX. No haber sido registrada a una candidatura, ni haber desempeñado cargo algu
 
 X. No desempeñar ni haber desempeñado cargo de dirección nacional o estatal en algún partido político en los últimos cuatro años anteriores al nombramiento.
 
-S e c c i ó n T e r c e r a D e l D i r e c t o r i o T é c n i c o
+##### Sección Tercera · Del Directorio Técnico
 
 ###### Artículo 22.
 
@@ -390,7 +404,7 @@ Las personas integrantes del Directorio serán designadas a través del Comité 
 
 Las personas integrantes del Directorio Técnico tendrán voz y voto en las sesiones del Directorio; su encargo será de carácter honorífico. A las sesiones de éste podrán asistir personas invitadas en los términos establecidos en la Ley Orgánica.
 
-D e l C o n s e j o C i u d a d a n o
+Del Consejo Ciudadano
 
 ###### Artículo 24.
 
@@ -402,7 +416,7 @@ La persona titular de la Jefatura de Gobierno someterá al Comité Técnico de S
 
 Las personas integrantes del Consejo Ciudadano tendrán voz y voto en sus sesiones; su encargo será de carácter honorífico. A las sesiones del Consejo podrán asistir personas invitadas en términos de la Ley Orgánica.
 
-S e c c i ó n Q u i n t a D e l a O f i c i n a E s p e c i a l i z a d a p a r a l a C o n s u l t a P ú b l i c a y l a P a r t i c i p a c i ó n S o c i a l
+##### Sección Quinta · De la Oficina Especializada para la Consulta Pública y la Participación Social
 
 ###### Artículo 26.
 
@@ -424,7 +438,7 @@ V. Recibir, canalizar y dar seguimiento a las quejas ciudadanas por el incumplim
 
 VI. Las demás que establezca la Ley Orgánica.
 
-C A P Í T U L O S E G U N D O D e l C o m i t é d e S e l e c c i ó n d e l a P e r s o n a T i t u l a r d e l a D i r e c c i ó n G e n e r a l
+#### CAPÍTULO SEGUNDO · Del Comité de Selección de la Persona Titular de la Dirección General
 
 ###### Artículo 28.
 
@@ -438,7 +452,7 @@ En caso de falta definitiva de alguna de las personas integrantes del Comité de
 
 El Comité de Selección funcionará de manera colegiada y establecerá por mayoría simple el mecanismo para la selección de las personas que integrarán la terna para ocupar el cargo de la Dirección General. Dicha terna será remitida al Congreso dentro de los quince días naturales posteriores a la instalación del Comité. Sólo sesionará cuando se requiera llevar a cabo un proceso de nombramiento.
 
-C A P Í T U L O T E R C E R O D e l C o m i t é T é c n i c o d e S e l e c c i ó n
+#### CAPÍTULO TERCERO · Del Comité Técnico de Selección
 
 ###### Artículo 29.
 
@@ -450,9 +464,9 @@ El Comité Técnico de Selección será el órgano responsable de designar a las
 
 En caso de falta definitiva de alguna de las personas integrantes, la persona titular de la Jefatura de Gobierno designará a aquella persona que la sustituya para que termine el periodo correspondiente.
 
-T Í T U L O T E R C E R O D E L P R O C E S O I N T E G R A L D E P L A N E A C I Ó N
+### TÍTULO TERCERO · DEL PROCESO INTEGRAL DE PLANEACIÓN
 
-C A P Í T U L O P R I M E R O D e l o s D e r e c h o s H u m a n o s e n l a P l a n e a c i ó n
+#### CAPÍTULO PRIMERO · De los Derechos Humanos en la Planeación
 
 ###### Artículo 30.
 
@@ -480,7 +494,7 @@ VIII. Los demás que le confiera esta Ley y otros ordenamientos legales aplicabl
 
 La articulación entre el Sistema de Planeación y el Sistema lntegral de Derechos Humanos se llevará a cabo a través del Plan General, y demás instrumentos de planeación a que se refiere esta Ley.
 
-C A P Í T U L O S E G U N D O D e l a P l a n e a c i ó n
+#### CAPÍTULO SEGUNDO · De la Planeación
 
 ###### Artículo 32.
 
@@ -504,7 +518,7 @@ VIII. Diseñar e implementar un nuevo modelo de gestión pública basado en rede
 
 IX. Articular los objetivos del Sistema de Planeación con la elaboración de los presupuestos públicos.
 
-C A P Í T U L O T E R C E R O D e l P r o c e s o I n t e g r a l d e P l a n e a c i ó n
+#### CAPÍTULO TERCERO · Del Proceso Integral de Planeación
 
 ###### Artículo 33.
 
@@ -596,7 +610,7 @@ Los instrumentos de planeación de la Administración Pública Local que no se d
 
 En las materias que se refieren en el artículo 122, Apartado C, de la Constitución Política de los Estados Unidos Mexicanos, se tendrá una visión metropolitana con base en la legislación aplicable.
 
-C A P Í T U L O C U A R T O D e l a I n f o r m a c i ó n p a r a l a P l a n e a c i ó n
+#### CAPÍTULO CUARTO · De la Información para la Planeación
 
 ###### Artículo 37.
 
@@ -638,7 +652,7 @@ La Administración Pública Local y las Alcaldías estarán obligadas a suminist
 
 La información que se genere a través del Sistema de lnformación será de carácter oficial y de uso obligatorio para la Administración Pública Local, así como para las Alcaldías. El lnstituto garantizará la protección de datos personales de acuerdo con lo que establezca la ley de la materia.
 
-C A P Í T U L O Q U I N T O D e l o s I n s t r u m e n t o s d e l S i s t e m a d e P l a n e a c i ó n
+#### CAPÍTULO QUINTO · De los Instrumentos del Sistema de Planeación
 
 ###### Artículo 42.
 
@@ -804,7 +818,7 @@ Los Programas sectoriales, institucionales, especiales y de Alcaldía se sujetar
 
 El Programa General, los programas de ordenamiento territorial de las demarcaciones territoriales y los programas parciales de las colonias, pueblos y barrios originarios y comunidades indígenas residentes tendrán una vigencia de quince años y deberán evaluarse y actualizarse cada cinco años o cuando ocurran cambios significativos en las condiciones que les dieron origen.
 
-C A P Í T U L O S E X T O D e l o s C o n t e n i d o s d e l o s I n s t r u m e n t o s d e P l a n e a c i ó n
+#### CAPÍTULO SEXTO · De los Contenidos de los Instrumentos de Planeación
 
 ###### Artículo 44.
 
@@ -836,7 +850,7 @@ XI. Anexo de Mecanismos de Participación.
 
 Los instrumentos de la planeación señalarán la forma en que se incorporarán, de manera transversal, la equidad de género, el respeto a los derechos humanos y la participación ciudadana, en especial la relativa a los pueblos y barrios originarios y comunidades indígenas residentes.
 
-C A P Í T U L O S É P T I M O D e l a s E t a p a s d e l P r o c e s o d e P l a n e a c i ó n
+#### CAPÍTULO SÉPTIMO · De las Etapas del Proceso de Planeación
 
 ###### Artículo 46.
 
@@ -952,7 +966,7 @@ El Consejo de Evaluación, en el ámbito de sus competencias, con base en el sis
 
 Para evaluar los avances en la progresividad de derechos, se establecerá una línea de base cuantitativa y/o cualitativa para cada uno de los indicadores, así como la metodología, mecanismos, procedimientos y herramientas para la evaluación de los resultados y de la participación ciudadana en el proceso de planeación.
 
-C A P Í T U L O O C T A V O D e l a C o n c u r r e n c i a , C o o r d i n a c i ó n y C o n c e r t a c i ó n
+#### CAPÍTULO OCTAVO · De la Concurrencia, Coordinación y Concertación
 
 ###### Artículo 61.
 
@@ -976,9 +990,9 @@ Los convenios y acuerdos de coordinación se publicarán en la Gaceta Oficial de
 
 El Gobierno de la Ciudad y las Alcaldías propiciarán la concertación con organizaciones de los sectores social y privado para coadyuvar en el cumplimiento de objetivos, metas y acciones previstos en los instrumentos de planeación que se establecen en esta Ley; para lo anterior podrán emplear instrumentos colaborativos que permitan el cumplimiento de los objetivos previstos.
 
-T Í T U L O C U A R T O D E L C O N T R O L D E M O C R Á T I C O D E L A P L A N E A C I Ó N D E L D E S A R R O L L O
+### TÍTULO CUARTO · DEL CONTROL DEMOCRÁTICO DE LA PLANEACIÓN DEL DESARROLLO
 
-C A P Í T U L O P R I M E R O D e l a P a r t i c i p a c i ó n , C o r r e s p o n s a b i l i d a d C i u d a d a n a y G o b i e r n o A b i e r t o e n l a P l a n e a c i ó n
+#### CAPÍTULO PRIMERO · De la Participación, Corresponsabilidad Ciudadana y Gobierno Abierto en la Planeación
 
 ###### Artículo 65.
 
@@ -1014,7 +1028,7 @@ I. Facilitar el uso de tecnología y garantizar datos abiertos, para fomentar la
 
 II. Establecer canales de participación, colaboración y comunicación, a través de los medios y plataformas digitales que permitan a la ciudadanía participar y colaborar en la toma de decisiones públicas relacionadas con la planeación y evaluación del desarrollo.
 
-C A P Í T U L O S E G U N D O D e l o s I n s t r u m e n t o s d e C o n t r o l
+#### CAPÍTULO SEGUNDO · De los Instrumentos de Control
 
 ###### Artículo 71.
 
@@ -1070,7 +1084,7 @@ Palacio Legislativo del Congreso de la Ciudad de México, a los once días del m
 
 Con fundamento en lo dispuesto por los artículos 122, apartado A, fracción III, de la Constitución Política de los Estados Unidos Mexicanos; 32 apartado C, numeral 1, inciso a) de la Constitución Política de la Ciudad de México; 3, fracciones XVII y XVIII, 7 párrafo primero, 10 fracción II, 12 y 21 párrafo primero de la Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México; para su debida publicación y observancia, expido el presente Decreto Promulgatorio en la Residencia Oficial de la Jefatura de Gobierno de la Ciudad de México, a los dieciocho días del mes de diciembre del año dos mil diecinueve.- LA JEFA DE GOBIERNO DE LA CIUDAD DE MÉXICO, DRA. CLAUDIA SHEINBAUM PARDO.- FIRMA.- LA SECRETARIA DE GOBIERNO, ROSA ICELA RODRÍGUEZ VELÁZQUEZ.- FIRMA.- LA SECRETARIA DE ADMINISTRACIÓN Y FINANZAS, LUZ ELENA GONZÁLEZ ESCOBAR.- FIRMA.- LA SECRETARIA DE DESARROLLO URBANO Y VIVIENDA, ILEANA AUGUSTA VILLALOBOS ESTRADA.- FIRMA.- LA SECRETARIA DE GESTIÓN INTEGRAL DE RIESGOS Y PROTECCIÓN CIVIL, MYRIAM VILMA URZÚA VENEGAS.- FIRMA.- LA SECRETARIA DEL MEDIO AMBIENTE, MARINA ROBLES GARCÍA.- FIRMA.- LA SECRETARIA DE PUEBLOS Y BARRIOS ORIGINARIOS Y COMUNIDADES INDÍGENAS RESIDENTES, LARISA ORTÍZ QUINTERO.- FIRMA.
 
-TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL SEGUNDO PÁRRAFO DEL ARTÍCULO TRANSITORIO DÉCIMO QUINTO, DEL DECRETO POR EL QUE SE EXPIDE LA CONSTITUCIÓN POLÍTICA DE LA CIUDAD DE MÉXICO EL 5 DE FEBRERO DE 2017. SE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO TRANSITORIO OCTAVO, DE LA LEY DEL SISTEMA DE PLANEACIÓN DEL DESARROLLO DE LA CIUDAD DE MÉXICO, PUBLICADA EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 20 DE DICIEMBRE DE 2019, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 02 DE SEPTIEMBRE DE 2021.
+**TRANSITORIOS DEL DECRETO POR EL QUE SE REFORMA EL SEGUNDO PÁRRAFO DEL ARTÍCULO TRANSITORIO DÉCIMO QUINTO, DEL DECRETO POR EL QUE SE EXPIDE LA CONSTITUCIÓN POLÍTICA DE LA CIUDAD DE MÉXICO EL 5 DE FEBRERO DE 2017. SE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO TRANSITORIO OCTAVO, DE LA LEY DEL SISTEMA DE PLANEACIÓN DEL DESARROLLO DE LA CIUDAD DE MÉXICO, PUBLICADA EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL 20 DE DICIEMBRE DE 2019, PUBLICADO EN LA GACETA OFICIAL DE LA CIUDAD DE MÉXICO EL DÍA 02 DE SEPTIEMBRE DE 2021.**
 
 PRIMERO. Remítase a la Jefatura de Gobierno para su Promulgación y Publicación en la Gaceta Oficial de la Ciudad de México.
 

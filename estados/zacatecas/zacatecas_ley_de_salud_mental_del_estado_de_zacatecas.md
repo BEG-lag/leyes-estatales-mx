@@ -3,7 +3,7 @@ title: Ley de Salud Mental del Estado de Zacatecas
 slug: zacatecas_ley_de_salud_mental_del_estado_de_zacatecas
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2025-10-09'
+last_reform: '2025-10-08'
 articles: 72
 source: https://www.congresozac.gob.mx/65/ley&cual=230&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas
@@ -179,8 +179,6 @@ XII. Recibir un trato digno y apropiado a su condición en procedimientos admini
 ###### Artículo 8.
 
 Además de los derechos otorgados por esta Ley, los usuarios de los servicios de salud mental, tendrán los siguientes:
-
-\|
 
 I. Acceso oportuno y adecuado a los servicios de salud mental, los cuales tendrán un enfoque comunitario, de reinserción psicosocial y estricto apego a los derechos humanos;
 

@@ -4,11 +4,12 @@ slug: morelos_ley_de_salud_del_estado_de_morelos
 kind: ley
 jurisdiction: Morelos
 last_reform: '2026-10-07'
-articles: 456
+articles: 459
 source: https://marcojuridico.morelos.gob.mx/documentos/2788/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2026-10-07'
 ---
@@ -233,17 +234,17 @@ XXII. Violencia obstétrica, es toda acción u omisión, ejercida por cualquier 
 
 *REFORMA VIGENTE.- Se adiciona la fracción XXI al artículo 3 Bis, por artículo UNICO del Decreto No. 1968, publicado en el Periódico Oficial “Tierra y Libertad” número 6334, de fecha 2024/07/24. Vigencia: 2024/07/25. Antes decía: Artículo 3 Bis.- …*
 
-I. a la XX. …
+*I. a la XX. …*
 
 *REFORMA VIGENTE.- Se Adiciona una fracción XX al Artículo 3 Bis, por ARTÍCULO PRIMERO del Decreto No.1020, publicado en el Periódico Oficial “Tierra y Libertad” No. 6206, de fecha: 2023/07/05. Vigencia: 2023/07/06. Antes decía: ARTÍCULO 3 Bis.- …*
 
-I. a la XIX. …
+*I. a la XIX. …*
 
 *REFORMA VIGENTE.- Se adiciona una fracción XIX al presente Artículo, por ARTÍCULO PRIMERO del Decreto No. 471, publicado en el Periódico Oficial “Tierra y Libertad” No. 6109 de fecha 2022/08/31. Vigencia 2022/09/01.*
 
 Antes decía: Artículo 3 bis.- …
 
-I. al XVIII. …
+*I. al XVIII. …*
 
 *REFORMA VIGENTE.- Se adiciona el presente artículo, por Artículo Único del Decreto No. 1155 publicado en el Periódico Oficial “Tierra y Libertad” No. 4665 de fecha 2008/12/11.*
 
@@ -339,13 +340,13 @@ El ejercicio de la objeción de conciencia no derivará en ningún tipo de discr
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se Reforma el Artículo 12 Bis; por ARTÍCULO SEGUNDO del Decreto No. 1020, publicado en el Periódico Oficial “Tierra y Libertad” No. 6206, de fecha: 2023/07/05. Vigencia: 2023/07/06. Antes decía: ARTÍCULO \*12 Bis.- El Personal médico y de enfermería que forme parte del Sistema Estatal de Salud, podrán ejercer la objeción de conciencia y excusarse de participar en la prestación de servicios que establece esta Ley.*
+*REFORMA VIGENTE.- Se Reforma el Artículo 12 Bis; por ARTÍCULO SEGUNDO del Decreto No. 1020, publicado en el Periódico Oficial “Tierra y Libertad” No. 6206, de fecha: 2023/07/05. Vigencia: 2023/07/06. Antes decía: ARTÍCULO 12 Bis.- El Personal médico y de enfermería que forme parte del Sistema Estatal de Salud, podrán ejercer la objeción de conciencia y excusarse de participar en la prestación de servicios que establece esta Ley.*
 
-Cuando se ponga en riesgo la vida del paciente o se trate de una urgencia médica, no podrá invocarse la objeción de conciencia, en caso contrario se incurrirá en la causal de responsabilidad profesional.
+*Cuando se ponga en riesgo la vida del paciente o se trate de una urgencia médica, no podrá invocarse la objeción de conciencia, en caso contrario se incurrirá en la causal de responsabilidad profesional.*
 
-El ejercicio de la objeción de conciencia no derivará en ningún tipo de discriminación laboral.
+*El ejercicio de la objeción de conciencia no derivará en ningún tipo de discriminación laboral.*
 
-DECLARACIÓN DE INVALIDEZ: Mediante resolución del Pleno de la Suprema Corte de Justicia de la Nación con fecha 07 de julio de 2022, dictada en la acción de inconstitucionalidad 107/2019, se declaró la invalidez del presente artículo. Sentencia en engrose y pendiente de publicación en el Periódico Oficial “Tierra y Libertad”. La declaratoria de invalidez surtirá sus efectos a partir de la notificación de los puntos resolutivos al Congreso del Estado de Morelos.
+*DECLARACIÓN DE INVALIDEZ: Mediante resolución del Pleno de la Suprema Corte de Justicia de la Nación con fecha 07 de julio de 2022, dictada en la acción de inconstitucionalidad 107/2019, se declaró la invalidez del presente artículo. Sentencia en engrose y pendiente de publicación en el Periódico Oficial “Tierra y Libertad”. La declaratoria de invalidez surtirá sus efectos a partir de la notificación de los puntos resolutivos al Congreso del Estado de Morelos.*
 
 *REFORMA VIGENTE.- Adicionado por artículo único del Decreto No. 461 publicado en el Periódico Oficial “Tierra y Libertad” No. 5738 Alcance de fecha 2019/08/28. Vigencia: 2019/08/29.*
 
@@ -451,7 +452,7 @@ III.- Expresión de las demás estipulaciones que de común acuerdo establezcan 
 
 *REFORMA VIGENTE.- Reformados el párrafo inicial y la fracción I por artículo PRIMERO del Decreto No. 1822, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 de fecha 2014/12/10. Vigencia 2014/12/11. Antes decían: La concertación de acciones entre la Secretaría de Salud del Estado de Morelos, y los integrantes de los sectores social y privado, se realizará mediante convenios y contratos, los cuales se ajustarán a las siguientes bases:*
 
-I.- Definición de las responsabilidades que asuman los integrantes de los sectores social y privado;
+*I.- Definición de las responsabilidades que asuman los integrantes de los sectores social y privado;*
 
 ###### Artículo 17.
 
@@ -509,49 +510,49 @@ Los integrantes del Consejo, deberán designar suplentes para que los represente
 
 *REFORMA VIGENTE.- Adicionada una fracción para ser la VI y se recorren en su orden las fracciones VI a VIII para ser VII a IX por artículo segundo del Decreto No. 2142, publicado en el Periódico Oficial “Tierra y Libertad” No. 5188 de fecha 2014/05/28. Vigencia 2014/05/29. Antes decía: VI.- La persona Titular de la Dirección General del Organismo Descentralizado Hospital del Niño Morelense;*
 
-VII.- La persona Titular del Organismo Descentralizado Comisión Estatal de Arbitraje Médico, y VIII.- La persona Titular de la Dirección General del Organismo Descentralizado Sistema para el Desarrollo Integral de la Familia del Estado de Morelos.
+*VII.- La persona Titular del Organismo Descentralizado Comisión Estatal de Arbitraje Médico, y VIII.- La persona Titular de la Dirección General del Organismo Descentralizado Sistema para el Desarrollo Integral de la Familia del Estado de Morelos.*
 
 *REFORMA VIGENTE.- Reformado por artículo Primero del Decreto No. 1362, publicado en el Periódico Oficial “Tierra y Libertad” No. 5188 de fecha 2014/05/28. Vigencia 2014/05/29. Antes decía: El Consejo Estatal de Salud se integrará por:*
 
-I.- Un Presidente que será El Secretario de Salud del Estado.
+*I.- Un Presidente que será El Secretario de Salud del Estado.*
 
-II.- Un Secretario que será el Director de los Servicios de Salud de Morelos.
+*II.- Un Secretario que será el Director de los Servicios de Salud de Morelos.*
 
-III.- Catorce Vocales que serán:
+*III.- Catorce Vocales que serán:*
 
-Los Directores de cada uno de las Organismos Públicos Descentralizados que pertenecen al sector salud:
+*Los Directores de cada uno de las Organismos Públicos Descentralizados que pertenecen al sector salud:*
 
-a.- El Director Médico del Hospital del Niño Morelense.
+*a.- El Director Médico del Hospital del Niño Morelense.*
 
-b.- El Director General de la Comisión Estatal de Arbitraje Médico de Morelos.
+*b.- El Director General de la Comisión Estatal de Arbitraje Médico de Morelos.*
 
-c.- El Director del Sistema para el Desarrollo Integral de la Familia.
+*c.- El Director del Sistema para el Desarrollo Integral de la Familia.*
 
-d.- El Presidente del Consejo Administrativo de la Beneficencia Pública del Estado.
+*d.- El Presidente del Consejo Administrativo de la Beneficencia Pública del Estado.*
 
-e.- El Presidente del Colegio de Médicos Cirujanos del Estado de Morelos.
+*e.- El Presidente del Colegio de Médicos Cirujanos del Estado de Morelos.*
 
-f.- El Presidente de la Asociación de Clínicas y Hospitales Privados de Morelos.
+*f.- El Presidente de la Asociación de Clínicas y Hospitales Privados de Morelos.*
 
-g.- El Delegado Estatal del Instituto Mexicano del Seguro Social.
+*g.- El Delegado Estatal del Instituto Mexicano del Seguro Social.*
 
-h.- El Delegado Estatal del Instituto de Seguridad Social al Servicio de los Trabajadores del Estado.
+*h.- El Delegado Estatal del Instituto de Seguridad Social al Servicio de los Trabajadores del Estado.*
 
-Los Presidentes de cada una de las Asociaciones de Morelos de las Especialidades básicas:
+*Los Presidentes de cada una de las Asociaciones de Morelos de las Especialidades básicas:*
 
-i.- Cirugía General.
+*i.- Cirugía General.*
 
-j.- Medicina Interna.
+*j.- Medicina Interna.*
 
-k.- Pediatría.
+*k.- Pediatría.*
 
-l.- Ginecología y Obstetricia.
+*l.- Ginecología y Obstetricia.*
 
-m.- El representante de la Academia Mexicana de Cirugía Capítulo Sur.
+*m.- El representante de la Academia Mexicana de Cirugía Capítulo Sur.*
 
-n.- El Director de la Facultad de Medicina de la Universidad Autónoma del Estado de Morelos.
+*n.- El Director de la Facultad de Medicina de la Universidad Autónoma del Estado de Morelos.*
 
-Contará con un Secretario Técnico que será elegido entre los vocales y que ostentará el cargo durante un año pudiendo reelegirse por una sola ocasión.
+*Contará con un Secretario Técnico que será elegido entre los vocales y que ostentará el cargo durante un año pudiendo reelegirse por una sola ocasión.*
 
 ###### Artículo 21.
 
@@ -565,7 +566,7 @@ Las Sesiones del Consejo se ajustarán a lo dispuesto por el artículo 80, de la
 
 *REFORMA VIGENTE.- Reformado (SIN VIGENCIA EL PÁRRAFO SEGUNDO) por artículo Primero del Decreto No. 1362, publicado en el Periódico Oficial “Tierra y Libertad” No. 5188 de fecha 2014/05/28. Vigencia 2014/05/29. Antes decía: El Consejo Estatal de Salud se reunirá en sesión ordinaria cuando menos una vez cada seis meses y en sesión extraordinaria cuantas veces sea necesario, con la asistencia de la mayoría de sus integrantes. Los acuerdos se tomarán por mayoría de votos; en caso de empate, el Presidente del Consejo, tendrá voto de calidad. El cargo de consejero será honorífico.*
 
-El Consejo Estatal de Salud podrá invitar a sus sesiones a los Diputados que conformen la Comisión Legislativa encargada de los asuntos del sector, así como a las personas que para el cumplimiento de sus objetivos se estime conveniente.
+*El Consejo Estatal de Salud podrá invitar a sus sesiones a los Diputados que conformen la Comisión Legislativa encargada de los asuntos del sector, así como a las personas que para el cumplimiento de sus objetivos se estime conveniente.*
 
 ###### Artículo 22.
 
@@ -773,15 +774,15 @@ XIV.- Las demás que establezcan esta Ley y otras disposiciones legales aplicabl
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se Reforma la fracción III del Artículo 37, por ARTÍCULO PRIMERO dispositivo del Decreto No. 656, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha: 2023/06/21. Vigencia: 2023/06/22. Antes decía: Artículo \*37.- …*
+*REFORMA VIGENTE.- Se Reforma la fracción III del Artículo 37, por ARTÍCULO PRIMERO dispositivo del Decreto No. 656, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha: 2023/06/21. Vigencia: 2023/06/22. Antes decía: Artículo 37.- …*
 
-I.- a la II.- …
+*I.- a la II.- …*
 
-III.- La atención médica integral, que comprende la atención médica integrada de carácter preventivo, acciones curativas y de rehabilitación, incluyendo la atención de urgencias, así como los cuidados paliativos indispensables para enfermos con padecimientos crónico-degenerativos o en etapa terminal.
+*III.- La atención médica integral, que comprende la atención médica integrada de carácter preventivo, acciones curativas y de rehabilitación, incluyendo la atención de urgencias, así como los cuidados paliativos indispensables para enfermos con padecimientos crónico-degenerativos o en etapa terminal.*
 
-Para efectos del párrafo anterior, la atención médica integrada de carácter preventivo consiste en realizar todas las acciones de prevención y promoción para la protección de la salud, de acuerdo con la edad, sexo y los determinantes físicos y psíquicos de las personas, realizadas preferentemente en una sola consulta;
+*Para efectos del párrafo anterior, la atención médica integrada de carácter preventivo consiste en realizar todas las acciones de prevención y promoción para la protección de la salud, de acuerdo con la edad, sexo y los determinantes físicos y psíquicos de las personas, realizadas preferentemente en una sola consulta;*
 
-IV.- a la XIV.- …
+*IV.- a la XIV.- …*
 
 *REFORMA VIGENTE.- Reformado por artículo único del Decreto No. 719, publicado en el Periódico Oficial “Tierra y Libertad” No. 5870 de fecha 2020/10/22. Vigencia: 2020/12/21. Antes decía: II.- La prevención y el control de las enfermedades transmisibles de atención prioritaria, de las no transmisibles más frecuentes y de los accidentes;*
 
@@ -795,7 +796,7 @@ IV.- a la XIV.- …
 
 *REFORMA VIGENTE.- Reformada la fracción IX por artículo Segundo del Decreto No. 1364, publicado en el Periódico Oficial No. 5190 de fecha 2014/06/04. Vigencia 2014/06/05. Antes decía:*
 
-IX.- La disponibilidad de un cuadro básico de los servicios de salud, conforme a los niveles de atención médica;
+*IX.- La disponibilidad de un cuadro básico de los servicios de salud, conforme a los niveles de atención médica;*
 
 *REFORMA VIGENTE.- Reformada la fracción IV por artículo Primero del Decreto No. 1362, publicado en el Periódico Oficial “Tierra y Libertad” No. 5188 de fecha 2014/05/28. Vigencia 2014/05/29. Antes decía: IV.- La atención a la salud del niño;*
 
@@ -827,7 +828,7 @@ Para efectos de la fracción I del presente artículo, en cada una de las farmac
 
 *REFORMA VIGENTE.- Reformada la fracción I por artículo Segundo del Decreto No. 1364, publicado en el Periódico Oficial No. 5190 de fecha 2014/06/04. Vigencia 2014/06/05. Antes decía:*
 
-I.- Que se garantice a la población del Estado la disponibilidad de medicamentos básicos; y
+*I.- Que se garantice a la población del Estado la disponibilidad de medicamentos básicos; y*
 
 ###### Artículo 39 Bis.
 
@@ -873,13 +874,13 @@ IV.- Paliativas, que incluyen el cuidado integral para preservar la calidad de v
 
 *REFORMA VIGENTE.- Se adiciona una fracción IV, por ARTÍCULO SEGUNDO dispositivo del Decreto No. 222, publicado en el Periódico Oficial “Tierra y Libertad”, número 6431, de fecha 2025/05/28. Vigencia: 2025/05/29. Antes decía: Artículo 41.- …*
 
-I. …
+*I. …*
 
-II.- Curativas, que tienen como fin efectuar un diagnóstico temprano y proporcionar tratamiento oportuno; y
+*II.- Curativas, que tienen como fin efectuar un diagnóstico temprano y proporcionar tratamiento oportuno; y*
 
-III.- De habilitación y rehabilitación, que incluyen acciones tendientes a corregir la discapacidad física y mental.
+*III.- De habilitación y rehabilitación, que incluyen acciones tendientes a corregir la discapacidad física y mental.*
 
-NOTA ACLARATORIA: En el ARTÍCULO SEGUNDO dispositivo del Decreto No. 222, se precisa únicamente la adición de la fracción IV al artículo 41; no obstante, del cuerpo normativo del artículo se aprecia la reforma de sus fracciones II y III, en su parte final; de manera específica de la conjunción “,” y la coma y el signo de puntuación, por el signo de puntuación “;” y la coma y la conjunción correspondiente (“, y”), respectivamente. Sin que a la fecha exista fe de erratas al respecto.
+*NOTA ACLARATORIA: En el ARTÍCULO SEGUNDO dispositivo del Decreto No. 222, se precisa únicamente la adición de la fracción IV al artículo 41; no obstante, del cuerpo normativo del artículo se aprecia la reforma de sus fracciones II y III, en su parte final; de manera específica de la conjunción “,” y la coma y el signo de puntuación, por el signo de puntuación “;” y la coma y la conjunción correspondiente (“, y”), respectivamente. Sin que a la fecha exista fe de erratas al respecto.*
 
 ###### Artículo 41 Bis.
 
@@ -1037,19 +1038,19 @@ Los prestadores de servicios de salud tomarán las medidas administrativas perti
 
 *REFORMA VIGENTE.- Se adiciona un segundo párrafo y se recorren en su orden, los subsecuentes del presente Artículo, por ARTÍCULO TERCERO del Decreto No. 471, publicado en el Periódico Oficial “Tierra y Libertad” No. 6109 de fecha 2022/08/31. Vigencia 2022/09/01. Antes decía: Artículo 56.- …*
 
-1 a 11.- …
+*1 a 11.- …*
 
-En todo momento el titular de los datos contenidos en el expediente clínico podrá oponerse y restringir en forma expresa el acceso a dicha información; siempre y cuando no contravenga una determinación judicial dictada por autoridad competente.
+*En todo momento el titular de los datos contenidos en el expediente clínico podrá oponerse y restringir en forma expresa el acceso a dicha información; siempre y cuando no contravenga una determinación judicial dictada por autoridad competente.*
 
-El derecho de acceso a la información del expediente clínico también podrá ejercerse por representante legal debidamente acreditado, por el tutor quien ejerza la patria potestad, quien acredite el parentesco en línea recta y el cónyuge o concubino del usuario de servicios de salud; en tratándose de menores de edad, se ponderará en todo momento el interés superior del menor.
+*El derecho de acceso a la información del expediente clínico también podrá ejercerse por representante legal debidamente acreditado, por el tutor quien ejerza la patria potestad, quien acredite el parentesco en línea recta y el cónyuge o concubino del usuario de servicios de salud; en tratándose de menores de edad, se ponderará en todo momento el interés superior del menor.*
 
-Los prestadores de servicios de salud públicos o privados solo permitirán el acceso al expediente clínico de los pacientes fallecidos a las personas señaladas en el párrafo que antecede y a quien acredite tener un interés superior debidamente otorgada por una autoridad competente.
+*Los prestadores de servicios de salud públicos o privados solo permitirán el acceso al expediente clínico de los pacientes fallecidos a las personas señaladas en el párrafo que antecede y a quien acredite tener un interés superior debidamente otorgada por una autoridad competente.*
 
-El acceso al expediente clínico no podrá negarse a los sujetos legitimados para ejercer ese derecho, salvo que exista una restricción o impedimento planteado por alguna autoridad competente.
+*El acceso al expediente clínico no podrá negarse a los sujetos legitimados para ejercer ese derecho, salvo que exista una restricción o impedimento planteado por alguna autoridad competente.*
 
-El personal médico que acceda a los datos del expediente clínico en el ejercicio de sus funciones deberá resguardar dicha información y datos conforme a lo establecido en la Norma Oficial Mexicana, del expediente clínico y demás disposiciones aplicables.
+*El personal médico que acceda a los datos del expediente clínico en el ejercicio de sus funciones deberá resguardar dicha información y datos conforme a lo establecido en la Norma Oficial Mexicana, del expediente clínico y demás disposiciones aplicables.*
 
-Los prestadores de servicios de salud tomarán las medidas administrativas pertinentes para proteger los datos personales contenidos en el expediente clínico a efecto de prevenir el acceso, alteración, comunicación, difusión o cualquier otro manejo indebido o no autorizado respecto de la referida información.
+*Los prestadores de servicios de salud tomarán las medidas administrativas pertinentes para proteger los datos personales contenidos en el expediente clínico a efecto de prevenir el acceso, alteración, comunicación, difusión o cualquier otro manejo indebido o no autorizado respecto de la referida información.*
 
 *REFORMA VIGENTE.- Se adiciona el numeral 11, por artículo único del Decreto No. 410, publicado en el Periódico Oficial “Tierra y Libertad” No. 6106, de fecha 2022/08/24. Vigencia 2022/08/25.*
 
@@ -1159,21 +1160,21 @@ VIII.- La orientación sexual a partir de la secundaria.
 
 *REFORMA VIGENTE.- Se reforma el artículo 68, por ARTÍCULO PRIMERO del Decreto No. 1347, publicado en el Périodico Oficial “Tierra y Libertad”, número 6603 de fecha 2026/09/16. Vigencia 2026/09/17. Antes Decía: Articulo 68.- Se reconoce el derecho de los menores al disfrute del más alto nivel posible de salud y servicios para el tratamiento de enfermedades y la rehabilitación de la salud.*
 
-La atención a la salud de los menores tiene carácter prioritario, teniendo como objetivo general mejorar sus actuales niveles de salud, mediante la integración y desarrollo de Programas de prevención y control de las enfermedades que más frecuentemente pueden afectarlos, comprendiendo las siguientes acciones:
+*La atención a la salud de los menores tiene carácter prioritario, teniendo como objetivo general mejorar sus actuales niveles de salud, mediante la integración y desarrollo de Programas de prevención y control de las enfermedades que más frecuentemente pueden afectarlos, comprendiendo las siguientes acciones:*
 
-I…
+*I…*
 
-II…
+*II…*
 
-III.- Asegurar la prestación de la asistencia médica y la atención sanitaria que sea necesaria a todos los menores, haciendo hincapié en el desarrollo de la atención primaria de salud;
+*III.- Asegurar la prestación de la asistencia médica y la atención sanitaria que sea necesaria a todos los menores, haciendo hincapié en el desarrollo de la atención primaria de salud;*
 
-IV…
+*IV…*
 
-V.- Adoptar las medidas eficaces y apropiadas posibles para abolir las prácticas tradicionales que sean perjudiciales para la salud de los menores;
+*V.- Adoptar las medidas eficaces y apropiadas posibles para abolir las prácticas tradicionales que sean perjudiciales para la salud de los menores;*
 
-V…
+*V…*
 
-VII…
+*VII…*
 
 *REFORMA VIGENTE.- Se adiciona la fracción VIII por artículo PRIMERO dispositivo del Decreto No. 1101, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19.*
 
@@ -1181,27 +1182,27 @@ VII…
 
 *REFORMA VIGENTE.- Reformado por artículo Primero del Decreto No. 1362, publicado en el Periódico Oficial “Tierra y Libertad” No. 5188 de fecha 2014/05/28. Vigencia 2014/05/29. Antes decía: Se reconoce el derecho de los menores al disfrute del más alto nivel posible de salud y servicios para el tratamiento de enfermedades y la rehabilitación de la salud.*
 
-La atención a la salud de los menores tiene carácter prioritario, teniendo como objetivo general, mejorar sus actuales niveles de salud mediante la integración y desarrollo de programas de prevención y control de las enfermedades que más frecuentemente pueden afectarlos, comprendiendo las siguientes acciones:
+*La atención a la salud de los menores tiene carácter prioritario, teniendo como objetivo general, mejorar sus actuales niveles de salud mediante la integración y desarrollo de programas de prevención y control de las enfermedades que más frecuentemente pueden afectarlos, comprendiendo las siguientes acciones:*
 
-I.- La atención al niño y la vigilancia de su crecimiento y desarrollo;
+*I.- La atención al niño y la vigilancia de su crecimiento y desarrollo;*
 
-II.- Promoción de un esquema básico de vacunación oportuno y gratuito, de cobertura Estatal;
+*II.- Promoción de un esquema básico de vacunación oportuno y gratuito, de cobertura Estatal;*
 
-III.- La promoción de la integración y bienestar familiar;
+*III.- La promoción de la integración y bienestar familiar;*
 
-IV.- La prevención y control de las enfermedades más frecuentes;
+*IV.- La prevención y control de las enfermedades más frecuentes;*
 
-V.- La educación para su salud;
+*V.- La educación para su salud;*
 
-VI.- Asegurar la prestación de la asistencia médica y la atención sanitaria que sea necesaria a todos los menores, haciendo hincapié en el desarrollo de la atención primaria de salud;
+*VI.- Asegurar la prestación de la asistencia médica y la atención sanitaria que sea necesaria a todos los menores, haciendo hincapié en el desarrollo de la atención primaria de salud;*
 
-VII.- Combatir las enfermedades y mal nutrición en el marco de la atención primaria de la salud, promoviendo la aplicación de tecnologías de fácil acceso y el suministro de alimentos nutritivos adecuados y agua potable salubre, teniendo en cuenta los peligros y riesgos de contaminación del medio ambiente;
+*VII.- Combatir las enfermedades y mal nutrición en el marco de la atención primaria de la salud, promoviendo la aplicación de tecnologías de fácil acceso y el suministro de alimentos nutritivos adecuados y agua potable salubre, teniendo en cuenta los peligros y riesgos de contaminación del medio ambiente;*
 
-VIII.- Adoptar las medidas eficaces y apropiadas posibles para abolir las prácticas tradicionales que sean perjudiciales para la salud de los menores; y
+*VIII.- Adoptar las medidas eficaces y apropiadas posibles para abolir las prácticas tradicionales que sean perjudiciales para la salud de los menores; y*
 
-IX.- La atención de los problemas en el área de la comunicación humana y de la Psicología en el niño, como grupo prioritario y de alto riesgo.
+*IX.- La atención de los problemas en el área de la comunicación humana y de la Psicología en el niño, como grupo prioritario y de alto riesgo.*
 
-X.- Derogada.
+*X.- Derogada.*
 
 *REFORMA SIN VIGENCIA.- Derogada la fracción X por artículo Segundo del Decreto No. 1235, publicado en el Periódico Oficial “Tierra y Libertad” No. 5167 de fecha 2014/03/05. Vigencia 2014/03/06. Antes decía: La atención materno-infantil que comprenderá: la atención de la mujer durante el embarazo, el parto y el puerperio; la atención del niño y la vigilancia de su crecimiento y desarrollo, incluyendo la promoción de la vacunación oportuna y su salud visual; la detección temprana de la sordera y su tratamiento, en todos sus grados, desde los primeros días del nacimiento, y acciones para diagnosticar y ayudar a resolver el problema de salud visual y auditiva de los niños en las escuelas públicas y privadas.*
 
@@ -1237,27 +1238,27 @@ V. Los programas de prevención contra las adicciones a las niñas, niños y ado
 
 *REFORMA VIGENTE. - Se reforma el artículo 71 por el ARTÍCULO PRIMERO, del Decreto No. 1347, publicado en el Périodico Oficial “Tierra y Libertad”, número 6603, de fecha 2026/09/16. Vigencia 2026/09/17. Antes Decía: Artículo 71.- En la organización y operación de los servicios de salud destinados a la atención de los menores, las autoridades sanitarias del Estado, establecerán:*
 
-I. Acciones de orientación y vigilancia institucional, fomento a la lactancia materna y, en su caso, la inscripción a programas federales de ayuda alimentaria directa, tendiente a mejorar el estado nutricional de los menores. Así también, las medidas y acciones necesarias para prohibir, dentro de las instalaciones de tales servicios, la publicidad con imágenes o texto que incentive el uso de fórmulas alimenticias en menores de hasta seis meses de edad, así como prohibir la entrega directa o indirecta de muestras gratis a las madres, tanto de sucedáneos de leche materna, como de biberones;
+*I. Acciones de orientación y vigilancia institucional, fomento a la lactancia materna y, en su caso, la inscripción a programas federales de ayuda alimentaria directa, tendiente a mejorar el estado nutricional de los menores. Así también, las medidas y acciones necesarias para prohibir, dentro de las instalaciones de tales servicios, la publicidad con imágenes o texto que incentive el uso de fórmulas alimenticias en menores de hasta seis meses de edad, así como prohibir la entrega directa o indirecta de muestras gratis a las madres, tanto de sucedáneos de leche materna, como de biberones;*
 
-II. Acciones para controlar las enfermedades prevenibles por vacunación, los procesos diarreicos y las infecciones respiratorias agudas en los menores de cinco años;
+*II. Acciones para controlar las enfermedades prevenibles por vacunación, los procesos diarreicos y las infecciones respiratorias agudas en los menores de cinco años;*
 
-III. Acciones de coordinación con las instituciones del sector para extender la cobertura de los servicios de atención a los menores, con el objeto de alcanzar el acceso universal, eliminando barreras económicas para los cinco componentes de la atención a la salud de los menores;
+*III. Acciones de coordinación con las instituciones del sector para extender la cobertura de los servicios de atención a los menores, con el objeto de alcanzar el acceso universal, eliminando barreras económicas para los cinco componentes de la atención a la salud de los menores;*
 
-IV. Acciones para garantizar el acceso gratuito a tratamientos, dispositivos e insumos para el control de enfermedades pediátricas crónicas, y
+*IV. Acciones para garantizar el acceso gratuito a tratamientos, dispositivos e insumos para el control de enfermedades pediátricas crónicas, y*
 
-V. Los programas de prevención contra las adicciones a los menores.
+*V. Los programas de prevención contra las adicciones a los menores.*
 
-*REFORMA VIGENTE.- Se Reforma el Artículo 71, por Decreto No. 697, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha: 2023/06/21. Vigencia: 2024/01/01. Antes decía: Artículo \*71.- En la organización y operación de los servicios de salud destinados a la atención de los menores, las autoridades sanitarias del Estado, establecerán:*
+*REFORMA VIGENTE.- Se Reforma el Artículo 71, por Decreto No. 697, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha: 2023/06/21. Vigencia: 2024/01/01. Antes decía: Artículo 71.- En la organización y operación de los servicios de salud destinados a la atención de los menores, las autoridades sanitarias del Estado, establecerán:*
 
-I.- Derogada
+*I.- Derogada*
 
-II.- Acciones de orientación y vigilancia institucional, fomento a la lactancia materna y, en su caso, la inscripción a programas federales de ayuda alimentaria directa, tendiente a mejorar el estado nutricional de los menores. Así también, las medidas y acciones necesarias para prohibir, dentro de las instalaciones de tales servicios, la publicidad con imágenes o texto que incentive el uso de fórmulas alimenticias en menores de hasta seis meses de edad, así como prohibirla entrega directa o indirecta de muestras gratis a las madres, tanto de sucedáneos de leche materna, como de biberones;
+*II.- Acciones de orientación y vigilancia institucional, fomento a la lactancia materna y, en su caso, la inscripción a programas federales de ayuda alimentaria directa, tendiente a mejorar el estado nutricional de los menores. Así también, las medidas y acciones necesarias para prohibir, dentro de las instalaciones de tales servicios, la publicidad con imágenes o texto que incentive el uso de fórmulas alimenticias en menores de hasta seis meses de edad, así como prohibirla entrega directa o indirecta de muestras gratis a las madres, tanto de sucedáneos de leche materna, como de biberones;*
 
-III.- Acciones para controlar las enfermedades prevenibles por vacunación, los procesos diarreicos y las infecciones respiratorias agudas en los menores de cinco años;
+*III.- Acciones para controlar las enfermedades prevenibles por vacunación, los procesos diarreicos y las infecciones respiratorias agudas en los menores de cinco años;*
 
-IV.- Acciones de coordinación con las instituciones del sector para extender la cobertura de los servicios de atención a los menores, con el objeto de alcanzar el acceso universal, eliminando barreras económicas para los cinco componentes de la atención a la salud de los menores; y
+*IV.- Acciones de coordinación con las instituciones del sector para extender la cobertura de los servicios de atención a los menores, con el objeto de alcanzar el acceso universal, eliminando barreras económicas para los cinco componentes de la atención a la salud de los menores; y*
 
-V.- Los programas de prevención contra las adicciones a los menores.
+*V.- Los programas de prevención contra las adicciones a los menores.*
 
 *REFORMA SIN VIGENCIA.- Reformada la fracción II, por artículo primero del Decreto No. 2143, publicado en el Periódico Oficial “Tierra y Libertad” No. 5282 de fecha 2015/04/29. Vigencia: 2015/04/30. Antes decía: II.- Acciones de orientación y vigilancia institucional, fomento a la lactancia materna y, en su caso, la inscripción a programas federales de ayuda alimentaria directa, tendiente a mejorar el estado nutricional de los menores;*
 
@@ -1285,9 +1286,9 @@ VI.- Las demás que coadyuven a la salud de los menores.
 
 *REFORMA VIGENTE.- Derogadas las fracciones I, II y III por artículo Tercero del Decreto No. 1362, publicado en el Periódico Oficial “Tierra y Libertad” No. 5188 de fecha 2014/05/28. Vigencia 2014/05/29. Antes decían: I.- Los programas para padres, destinados a promover la atención a la salud de los menores;*
 
-II.- Las actividades recreativas, de esparcimiento y culturales, destinadas a fortalecer el núcleo familiar y promover la salud física y mental de sus integrantes;
+*II.- Las actividades recreativas, de esparcimiento y culturales, destinadas a fortalecer el núcleo familiar y promover la salud física y mental de sus integrantes;*
 
-III.- La vigilancia de actividades ocupacionales que puedan poner en peligro la salud física y mental de los menores y de las mujeres embarazadas;
+*III.- La vigilancia de actividades ocupacionales que puedan poner en peligro la salud física y mental de los menores y de las mujeres embarazadas;*
 
 *REFORMA VIGENTE.- Reformada la fracción V, por artículo segundo del decreto 1426 publicado en el Periódico Oficial 4717 de fecha 17/06/09. Antes decía.- Los programas de prevención al maltrato infantil y de la violencia intrafamiliar; y*
 
@@ -1351,15 +1352,15 @@ En materia de planificación familiar, las acciones de información y orientaci�
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el primer y cuarto párrafo por artículo SEGUNDO dispositivo del Decreto No. 1101, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo \*74.- La salud reproductiva tiene carácter prioritario. Tiene como objetivo general, proporcionar información y servicios de salud reproductiva a la población, incluyendo acciones de planificación familiar. En sus actividades se debe incluir información, orientación educativa y servicios para los adolescentes y jóvenes. Asimismo, para disminuir la morbilidad y mortalidad materna y perinatal, se debe contribuir a que los individuos y las parejas disfruten de una vida sexual y reproductiva satisfactoria, saludable y sin riesgos, con la absoluta libertad para decidir de manera libre, responsable y bien informada el número y espaciamiento de los hijos y, de esta forma, regular en forma armónica el crecimiento de la población.*
+*REFORMA VIGENTE.- Se reforma el primer y cuarto párrafo por artículo SEGUNDO dispositivo del Decreto No. 1101, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo 74.- La salud reproductiva tiene carácter prioritario. Tiene como objetivo general, proporcionar información y servicios de salud reproductiva a la población, incluyendo acciones de planificación familiar. En sus actividades se debe incluir información, orientación educativa y servicios para los adolescentes y jóvenes. Asimismo, para disminuir la morbilidad y mortalidad materna y perinatal, se debe contribuir a que los individuos y las parejas disfruten de una vida sexual y reproductiva satisfactoria, saludable y sin riesgos, con la absoluta libertad para decidir de manera libre, responsable y bien informada el número y espaciamiento de los hijos y, de esta forma, regular en forma armónica el crecimiento de la población.*
 
-…
+*…*
 
-…
+*…*
 
-Para disminuir el riesgo reproductivo, la Secretaría de Salud deberá informar a la mujer y al hombre, mediante campañas periódicas, los riesgos que puede haber en los embarazos antes de los veinte años, o en edad avanzada.
+*Para disminuir el riesgo reproductivo, la Secretaría de Salud deberá informar a la mujer y al hombre, mediante campañas periódicas, los riesgos que puede haber en los embarazos antes de los veinte años, o en edad avanzada.*
 
-…
+*…*
 
 *OBSERVACIÓN GENERAL.- El artículo segundo dispositivo del Decreto No. 1101, prevé la adición del primer y cuarto párrafo del presente artículo; sin embargo, del análisis correspondiente al articulado permanente, se observa que se trata de la reforma a los vigentes párrafos primero y cuarto del citado artículo. Sin que a la fecha exista fe de erratas al respecto.*
 
@@ -1393,41 +1394,41 @@ X. Los Hospitales tanto del Sector Privado como público deberán garantizar la 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforman las fracciones I y IV por artículo TERCERO dispositivo del Decreto No. 1101, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo \*75.- …*
+*REFORMA VIGENTE.- Se reforman las fracciones I y IV por artículo TERCERO dispositivo del Decreto No. 1101, publicado en el Periódico Oficial “Tierra y Libertad”, número 6527 Tercera Sección, de fecha 2026/02/18. Vigencia: 2026/02/19. Antes decía: Artículo 75.- …*
 
-I.- Derogada.
+*I.- Derogada.*
 
-II. y III. …
+*II. y III. …*
 
-IV. Servicios de planificación familiar, considerando los componentes señalados a este efecto por la Ley General de Salud;
+*IV. Servicios de planificación familiar, considerando los componentes señalados a este efecto por la Ley General de Salud;*
 
-V. a la X. …
+*V. a la X. …*
 
-*REFORMA VIGENTE.- Se Deroga la fracción I del Artículo 75, por ARTÍCULO SEGUNDO dispositivo del Decreto No. 656, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha: 2023/06/21. Vigencia: 2023/06/22. Antes decía: Artículo \*75.- …*
+*REFORMA VIGENTE.- Se Deroga la fracción I del Artículo 75, por ARTÍCULO SEGUNDO dispositivo del Decreto No. 656, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha: 2023/06/21. Vigencia: 2023/06/22. Antes decía: Artículo 75.- …*
 
-I.- Atención a la salud de la mujer, con énfasis a los padecimientos que más frecuentemente las afectan y los de mayor riesgo. El Sector Salud asume como prioridad la prevención, diagnóstico, tratamiento, control y vigilancia del cáncer de mama y cervicouterino.
+*I.- Atención a la salud de la mujer, con énfasis a los padecimientos que más frecuentemente las afectan y los de mayor riesgo. El Sector Salud asume como prioridad la prevención, diagnóstico, tratamiento, control y vigilancia del cáncer de mama y cervicouterino.*
 
-II.- a la IX.- …
+*II.- a la IX.- …*
 
-*REFORMA VIGENTE.- Se Adiciona una nueva fracción II, recorriéndose en su orden las subsecuentes del Artículo 75, por Artículo ÚNICO del Decreto No. 472, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha: 2023/06/21. Vigencia: 2023/06/22. Antes decía: Artículo \*75.- …*
+*REFORMA VIGENTE.- Se Adiciona una nueva fracción II, recorriéndose en su orden las subsecuentes del Artículo 75, por Artículo ÚNICO del Decreto No. 472, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha: 2023/06/21. Vigencia: 2023/06/22. Antes decía: Artículo 75.- …*
 
-I.- …
+*I.- …*
 
-II.- Atención a la salud de la mujer durante el embarazo, el parto y el puerperio;
+*II.- Atención a la salud de la mujer durante el embarazo, el parto y el puerperio;*
 
-III.- Servicios de planificación familiar, considerando los componentes señalados a este efecto por la Ley General de Salud;
+*III.- Servicios de planificación familiar, considerando los componentes señalados a este efecto por la Ley General de Salud;*
 
-IV.- Promoción y desarrollo de programas de comunicación educativa en materia de salud reproductiva, con base en los contenidos y estrategias que establezcan los Consejos Nacional y Estatal de Población;
+*IV.- Promoción y desarrollo de programas de comunicación educativa en materia de salud reproductiva, con base en los contenidos y estrategias que establezcan los Consejos Nacional y Estatal de Población;*
 
-V.- La asesoría para la prestación de servicios de salud reproductiva, a cargo de los sectores público, privado y social, y la supervisión y evaluación de su ejecución, de acuerdo con las políticas establecidas por los Consejos Nacional y Estatal de Población;
+*V.- La asesoría para la prestación de servicios de salud reproductiva, a cargo de los sectores público, privado y social, y la supervisión y evaluación de su ejecución, de acuerdo con las políticas establecidas por los Consejos Nacional y Estatal de Población;*
 
-VI.- El apoyo y fomento de la investigación, desde la perspectiva de género en materia de salud reproductiva;
+*VI.- El apoyo y fomento de la investigación, desde la perspectiva de género en materia de salud reproductiva;*
 
-VII.- La recopilación, sistematización y actualización de la información necesaria para el adecuado seguimiento de las actividades desarrolladas;
+*VII.- La recopilación, sistematización y actualización de la información necesaria para el adecuado seguimiento de las actividades desarrolladas;*
 
-VIII.- La promoción de la participación del hombre en la toma de decisiones reproductivas responsables con su pareja, incorporando la perspectiva de género en el diseño y ejecución de programas y proyectos en esta materia;
+*VIII.- La promoción de la participación del hombre en la toma de decisiones reproductivas responsables con su pareja, incorporando la perspectiva de género en el diseño y ejecución de programas y proyectos en esta materia;*
 
-IX.- Los Hospitales tanto del Sector Privado como público deberán garantizar la confidencialidad y realización de los procedimientos necesarios acorde a lo establecido y autorizado en el artículo 119 del Código Penal del Estado de Morelos sin perjuicio de los profesionales que los realicen.
+*IX.- Los Hospitales tanto del Sector Privado como público deberán garantizar la confidencialidad y realización de los procedimientos necesarios acorde a lo establecido y autorizado en el artículo 119 del Código Penal del Estado de Morelos sin perjuicio de los profesionales que los realicen.*
 
 *REFORMA SIN VIGENCIA.- Reformada la fracción I por artículo Único del Decreto No. 160 publicado en el Periódico Oficial “Tierra y Libertad” No. 5061 de fecha 2013/01/23. Vigencia 2013/01/24. Antes decía: I.- Atención a la salud de la mujer, con énfasis a los padecimientos que más frecuentemente las afectan y los de mayor riesgo;*
 
@@ -1509,7 +1510,7 @@ IV.- Las demás acciones que directa o indirectamente contribuyan al fomento de 
 
 *REFORMA VIGENTE.- Se reforma el párrafo inicial, por ARTÍCULO PRIMERO dispositivo del Decreto No. 1578, publicado en el Periódico Oficial “Tierra y Libertad”, número 6611 Segunda Sección, de fecha 2026/10/07. Vigencia: 2026/10/08. Antes decía: Artículo 85.- Para la promoción de la salud mental, la Secretaría de Salud de Morelos y las instituciones de salud, en coordinación con las autoridades competentes en cada materia coadyuvarán para el adecuado funcionamiento del Consejo Estatal para la Prevención de las Adicciones cuyas actividades fundamentales serán fomentar y apoyar:*
 
-I.- a la IV.- …
+*I.- a la IV.- …*
 
 ###### Artículo 86.
 
@@ -1601,7 +1602,7 @@ La Secretaría de Salud del Estado podrá auxiliarse para la aplicación de los 
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformada la numeración del presente Capítulo por artículo Primero del Decreto No. 1362, publicado en el Periódico Oficial “Tierra y Libertad” No. 5188 de fecha 2014/05/28. Vigencia 2014/05/29. Antes decía: \*CAPÍTULO XI*
+*REFORMA VIGENTE.- Reformada la numeración del presente Capítulo por artículo Primero del Decreto No. 1362, publicado en el Periódico Oficial “Tierra y Libertad” No. 5188 de fecha 2014/05/28. Vigencia 2014/05/29. Antes decía: CAPÍTULO XI*
 
 *REFORMA VIGENTE.- Adicionado el presente Capítulo por artículo Primero del Decreto No. 1235, publicado en el Periódico Oficial “Tierra y Libertad” No. 5167 de fecha 2014/03/05. Vigencia 2014/03/06.*
 
@@ -1613,7 +1614,7 @@ El objeto del presente Capítulo, es la protección materno-infantil y la promoc
 
 *REFORMA VIGENTE.- Reformado por artículo Primero del Decreto No. 1362, publicado en el Periódico Oficial “Tierra y Libertad” No. 5188 de fecha 2014/05/28. Vigencia 2014/05/29. Antes decía: El objeto del presente Capítulo es la protección materno-infantil y la promoción de la salud maternal, que abarca el período que va del embarazo, parto y puerperio, en razón de la condición de vulnerabilidad en que se encuentran la mujer y el recién nacido.*
 
-La protección a la salud física y mental de los menores, es una responsabilidad que comparten los padres, tutores o quienes ejerzan la patria potestad sobre ellos, el Estado y la sociedad en general.
+*La protección a la salud física y mental de los menores, es una responsabilidad que comparten los padres, tutores o quienes ejerzan la patria potestad sobre ellos, el Estado y la sociedad en general.*
 
 *REFORMA SIN VIGENCIA.- Adicionado por artículo Primero del Decreto No. 1235, publicado en el Periódico Oficial “Tierra y Libertad” No. 5167 de fecha 2014/03/05. Vigencia 2014/03/06.*
 
@@ -1673,19 +1674,19 @@ VI. La prevención de la trasmisión materno-infantil del Virus de Inmunodeficie
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma la fracción I, por ARTÍCULO PRIMERO dispositivo del Decreto No. 223, publicado en el Periódico Oficial “Tierra y Libertad”, número 6431, de fecha 2025/05/28. Vigencia: 2025/05/29. Antes decía: Artículo \*88 Decies.- La atención materno-infantil, tiene carácter prioritario y comprende, entre otras, las siguientes acciones:*
+*REFORMA VIGENTE.- Se reforma la fracción I, por ARTÍCULO PRIMERO dispositivo del Decreto No. 223, publicado en el Periódico Oficial “Tierra y Libertad”, número 6431, de fecha 2025/05/28. Vigencia: 2025/05/29. Antes decía: Artículo 88 Decies.- La atención materno-infantil, tiene carácter prioritario y comprende, entre otras, las siguientes acciones:*
 
-I. La atención integral y libre de violencia obstétrica, de la mujer durante el embarazo, el parto y el puerperio, incluyendo la atención psicológica que requiera;
+*I. La atención integral y libre de violencia obstétrica, de la mujer durante el embarazo, el parto y el puerperio, incluyendo la atención psicológica que requiera;*
 
-II. a la VI. …
+*II. a la VI. …*
 
 *NOTA ACLARATORIA: En el ARTÍCULO PRIMERO dispositivo del Decreto No. 223, se precisa únicamente la reforma a la fracción I; no obstante, del cuerpo normativo del artículo se aprecia la reforma del primer párrafo. Sin que a la fecha exista fe de erratas al respecto.*
 
 *REFORMA VIGENTE: Se reforma la fracción I del artículo 88 Decies del presente ordenamiento, por ARTÍCULO SEGUNDO dispositivo del Decreto No. 2364, publicado en el Periódico Oficial “Tierra y Libertad” número 6343, de fecha 2024/09/04. Vigencia: 2024/09/05. Antes decía: Artículo 88 Decies.- …*
 
-I. La atención integral de la mujer durante el embarazo, el parto y el puerperio, incluyendo la atención psicológica que requiera;
+*I. La atención integral de la mujer durante el embarazo, el parto y el puerperio, incluyendo la atención psicológica que requiera;*
 
-II a la VI…
+*II a la VI…*
 
 *REFORMA VIGENTE.- Adicionado por artículo Primero del Decreto No. 1235, publicado en el Periódico Oficial “Tierra y Libertad” No. 5167 de fecha 2014/03/05. Vigencia 2014/03/06.*
 
@@ -1717,11 +1718,11 @@ VI.- Las acciones institucionales necesarias para identificar, prevenir, atender
 
 *REFORMA VIGENTE: Se adiciona la fracción VI, y se reforman las fracciones IV y V del artículo 88 Duodecies del presente ordenamiento, por ARTÍCULOS PRIMERO y SEGUNDO dispositivos del Decreto No. 2364, publicado en el Periódico Oficial “Tierra y Libertad” número 6343, de fecha 2024/09/04. Vigencia: 2024/09/05. Antes decía: Artículo 88 Duodecies.- …*
 
-I. a la III….
+*I. a la III….*
 
-IV. Acciones para controlar las enfermedades prevenibles por vacunación, los procesos diarréicos y las infecciones respiratorias agudas de los menores de cinco años; y,
+*IV. Acciones para controlar las enfermedades prevenibles por vacunación, los procesos diarréicos y las infecciones respiratorias agudas de los menores de cinco años; y,*
 
-V. Acciones de capacitación para fortalecer la competencia técnica de las parteras tradicionales, para la atención del embarazo, parto y puerperio.
+*V. Acciones de capacitación para fortalecer la competencia técnica de las parteras tradicionales, para la atención del embarazo, parto y puerperio.*
 
 *REFORMA VIGENTE.- Se reforma la fracción I, por artículo único del Decreto No. 410, publicado en el Periódico Oficial “Tierra y Libertad” No. 6106, de fecha 2022/08/24. Vigencia 2022/08/25. Antes decía: Procedimientos que permitan la participación activa de la familia en la prevención y atención oportuna de los padecimientos de los usuarios.*
 
@@ -1783,7 +1784,9 @@ Ambas dependencias, de conformidad con sus respectivas competencias, fomentarán
 
 *REFORMA VIGENTE.- Se Adiciona el Artículo 88 quindecies, por ARTÍCULO TERCERO dispositivo del Decreto No. 656, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha: 2023/06/21. Vigencia: 2023/06/22.*
 
-Artículo 88 sexdecies. - La Secretaría de Salud de Morelos establecerá y promoverá programas para la detección oportuna y atención del cáncer cervicouterino y cáncer de mama.
+###### Artículo 88 sexdecies.
+
+La Secretaría de Salud de Morelos establecerá y promoverá programas para la detección oportuna y atención del cáncer cervicouterino y cáncer de mama.
 
 La Secretaría de Salud vigilará, dentro de su competencia, que las muestras para la detección del cáncer cervicouterino sean tomadas preferentemente por personal femenino e interpretadas por médicos capacitados en la materia.
 
@@ -1791,7 +1794,9 @@ La Secretaría de Salud vigilará, dentro de su competencia, que las muestras pa
 
 *REFORMA VIGENTE.- Se Adiciona el Artículo 88 sexdecies, por ARTÍCULO TERCERO dispositivo del Decreto No. 656, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha: 2023/06/21. Vigencia: 2023/06/22.*
 
-Artículo 88 septendecies. - Para la prevención y detección temprana de cáncer de mama y cáncer cervicouterino, dentro el Sistema Estatal de Salud se deberán realizar las siguientes acciones con estricto apego a la normatividad aplicable:
+###### Artículo 88 septendecies.
+
+Para la prevención y detección temprana de cáncer de mama y cáncer cervicouterino, dentro el Sistema Estatal de Salud se deberán realizar las siguientes acciones con estricto apego a la normatividad aplicable:
 
 I. Tamizaje con mastografía a mujeres de cuarenta a sesenta y nueve años de edad;
 
@@ -1809,7 +1814,9 @@ VI. Tratamiento de reconstrucción mamaria o vulvoperineal, previa información 
 
 *REFORMA VIGENTE.- Se Adiciona el Artículo 88 septendecies, por ARTÍCULO TERCERO dispositivo del Decreto No. 656, publicado en el Periódico Oficial “Tierra y Libertad” No. 6203, de fecha: 2023/06/21. Vigencia: 2023/06/22.*
 
-Artículo 88 octodecies. - En los lugares donde no existan unidades médicas del sector público o social con capacidad resolutiva, las autoridades de salud estatales realizarán convenios de subrogación con establecimientos del sector privado acreditados o certificados, para que se realice el servicio gratuito de exámenes para la detección de cáncer cervicouterino y cáncer de mama a la población de escasos recursos económicos.
+###### Artículo 88 octodecies.
+
+En los lugares donde no existan unidades médicas del sector público o social con capacidad resolutiva, las autoridades de salud estatales realizarán convenios de subrogación con establecimientos del sector privado acreditados o certificados, para que se realice el servicio gratuito de exámenes para la detección de cáncer cervicouterino y cáncer de mama a la población de escasos recursos económicos.
 
 *NOTAS:*
 
@@ -1843,9 +1850,9 @@ Los profesionales técnicos y auxiliares que ejerzan las actividades mencionadas
 
 *REFORMA VIGENTE.- Se reforma el primer párrafo del artículo 90, por ARTÍCULO ÚNICO dispositivos del Decreto No.1149, publicado en el Périodico Oficial “Tierra y Libertad”, número 6598 de fecha 2026/09/02. Vigencia 2026/09/03. Antes Decía: Artículo 90. Para el ejercicio de actividades profesionales en el campo de la medicina, odontología, optometría, veterinaria, biología, bacteriología, enfermería, trabajo social, química, psicología, ingeniería sanitaria, nutrición, dietología, patología y sus ramas y las demás que establezcan otras disposiciones legales aplicables, se requiere que los Títulos profesionales o certificados de especialización hayan sido legalmente expedidos y registrados por las autoridades educativas competentes.*
 
-…
+*…*
 
-…
+*…*
 
 *REFORMA VIGENTE.- Reformado el primer párrafo por Artículo Único del Decreto No. 721 publicado en el Periódico Oficial “Tierra y Libertad” No. 5110 de fecha 2013/08/14. Vigencia: 2013/08/15. Antes decía: Para el ejercicio de actividades profesionales en el campo de la medicina, odontología, veterinaria, biología, bacteriología, enfermería, trabajo social, química, psicología, ingeniería sanitaria, nutrición, dietología, patología y sus ramas y las demás que establezcan otras disposiciones legales aplicables, se requiere que los Títulos profesionales o certificados de especialización hayan sido legalmente expedidos y registrados por las autoridades educativas competentes.*
 
@@ -2079,7 +2086,7 @@ VI.- Actividad física y Educación nutricional;
 
 *REFORMA VIGENTE.- Reformadas las fracciones IV, V y VI por artículo único del Decreto No. 720, publicado en el Periódico Oficial “Tierra y Libertad” No. 5870 de fecha 2020/10/22. Vigencia: 2020/12/21. Antes decía: IV.- Salud ocupacional; y*
 
-V.- Fomento Sanitario.
+*V.- Fomento Sanitario.*
 
 *OBSERVACIÓN GENERAL.- El artículo único dispositivo del Decreto No. 720 refiere una reforma a las fracciones IV, V y VI del artículo 109, sin embargo y de la lectura al referido artículo se desprende que no cuenta con una fracción VI, por lo que el objeto del legislador fue reformar las fracciones Iv y V y, en su caso, adicionar la fracción VI. No encontrándose fe de erratas a la fecha.*
 
@@ -2117,7 +2124,7 @@ Las autoridades de salud del Estado, en garantía del derecho a la protección d
 
 *NOTAS:*
 
-*REFORMA VIGENTE: Se reforma el artículo 111 BIS del presente ordenamiento, por dispositivo ÚNICO del Decreto No. 2362, publicado en el Periódico Oficial “Tierra y Libertad” número 6343, de fecha 2024/09/04. Vigencia: 2024/09/05. Antes decía: Artículo \*111 BIS.- Las autoridades de salud del Estado, en sus respectivos ámbitos de competencia, vigilarán el cumplimiento de las normas oficiales mexicanas tendientes a la protección de la salud, en materia de prevención, tratamiento y control de la diabetes mellitus.*
+*REFORMA VIGENTE: Se reforma el artículo 111 BIS del presente ordenamiento, por dispositivo ÚNICO del Decreto No. 2362, publicado en el Periódico Oficial “Tierra y Libertad” número 6343, de fecha 2024/09/04. Vigencia: 2024/09/05. Antes decía: Artículo 111 BIS.- Las autoridades de salud del Estado, en sus respectivos ámbitos de competencia, vigilarán el cumplimiento de las normas oficiales mexicanas tendientes a la protección de la salud, en materia de prevención, tratamiento y control de la diabetes mellitus.*
 
 *REFORMA VIGENTE.- Adicionado por Artículo Único del Decreto No. 719 publicado en el Periódico Oficial “Tierra y Libertad” No. 5110 de fecha 2013/08/14. Vigencia: 2013/08/15.*
 
@@ -2247,37 +2254,37 @@ A las reuniones de la Comisión podrán asistir como invitados representantes de
 
 *REFORMA VIGENTE.- Reformado por artículo quinto del Decreto No. 2146, publicado en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia: 2015/04/23. Antes decía: La Comisión Interinstitucional de Prevención contra la Diabetes se integrará por:*
 
-I. La persona titular de la Secretaría de Salud del Gobierno del Estado de Morelos, en carácter de Presidente;
+*I. La persona titular de la Secretaría de Salud del Gobierno del Estado de Morelos, en carácter de Presidente;*
 
-II. La persona titular del Organismo Descentralizado denominado Servicios de Salud de Morelos;
+*II. La persona titular del Organismo Descentralizado denominado Servicios de Salud de Morelos;*
 
-III. La persona titular del Instituto de la Educación Básica del Estado de Morelos;
+*III. La persona titular del Instituto de la Educación Básica del Estado de Morelos;*
 
-IV. La persona titular del Instituto del Deporte y Cultura Física del Estado de Morelos;
+*IV. La persona titular del Instituto del Deporte y Cultura Física del Estado de Morelos;*
 
-V. La persona titular de la Dirección General del Sistema para el Desarrollo Integral de la Familia del Estado de Morelos;
+*V. La persona titular de la Dirección General del Sistema para el Desarrollo Integral de la Familia del Estado de Morelos;*
 
-VI. La persona titular del Instituto Morelense de la Juventud;
+*VI. La persona titular del Instituto Morelense de la Juventud;*
 
-VII. La persona titular del Instituto de la Mujer para el Estado de Morelos;
+*VII. La persona titular del Instituto de la Mujer para el Estado de Morelos;*
 
-VIII. La persona titular del Hospital del Niño Morelense;
+*VIII. La persona titular del Hospital del Niño Morelense;*
 
-IX. Un representante de la Universidad Autónoma del Estado de Morelos;
+*IX. Un representante de la Universidad Autónoma del Estado de Morelos;*
 
-X. Un representante de la Delegación en Morelos del Instituto Mexicano del Seguro Social;
+*X. Un representante de la Delegación en Morelos del Instituto Mexicano del Seguro Social;*
 
-XI. Un representante de la Delegación en Morelos del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado;
+*XI. Un representante de la Delegación en Morelos del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado;*
 
-XII. Un representante de la Delegación en Morelos del Instituto Nacional de las Personas Adultas Mayores, y
+*XII. Un representante de la Delegación en Morelos del Instituto Nacional de las Personas Adultas Mayores, y*
 
-XIII. Un representante del Instituto Nacional de Salud Pública.
+*XIII. Un representante del Instituto Nacional de Salud Pública.*
 
-Los miembros de la Comisión contarán con derecho a voz y voto, con excepción de los referidos en las anteriores fracciones X a XIII, quienes tendrán la calidad de invitados, por lo que contarán únicamente con derecho a voz y no a voto.
+*Los miembros de la Comisión contarán con derecho a voz y voto, con excepción de los referidos en las anteriores fracciones X a XIII, quienes tendrán la calidad de invitados, por lo que contarán únicamente con derecho a voz y no a voto.*
 
-El cargo de integrante de la Comisión Interinstitucional de Prevención contra la Diabetes será de carácter honorífico.
+*El cargo de integrante de la Comisión Interinstitucional de Prevención contra la Diabetes será de carácter honorífico.*
 
-A las reuniones de la referida Comisión podrán asistir representantes de las asociaciones médicas relacionadas con el tema de la diabetes, quienes contarán con voz pero no tendrán voto.
+*A las reuniones de la referida Comisión podrán asistir representantes de las asociaciones médicas relacionadas con el tema de la diabetes, quienes contarán con voz pero no tendrán voto.*
 
 *REFORMA VIGENTE.- Adicionado por artículo Único del Decreto No. 919 publicado en el Periódico Oficial “Tierra y Libertad” No. 5124 de fecha 2013/10/09. Vigencia 2013/10/10.*
 
@@ -2303,11 +2310,11 @@ VII. Informar a la persona titular del Poder Ejecutivo Estatal, de manera trimes
 
 *REFORMA VIGENTE.- Reformados el párrafo inicial y las fracciones I, III y IV por artículo quinto del Decreto No. 2146, publicado en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia: 2015/04/23. Antes decía: La Comisión Interinstitucional de Prevención contra la Diabetes se reunirá, por lo menos, cada mes y tendrá las siguientes atribuciones:*
 
-I. Establecer mecanismos de comunicación e información a la comunidad, para la prevención de la diabetes, en establecimientos y espacios públicos;
+*I. Establecer mecanismos de comunicación e información a la comunidad, para la prevención de la diabetes, en establecimientos y espacios públicos;*
 
-III. Instrumentar caravanas itinerantes en los Municipios del Estado, en favor de la salud, con especial énfasis en la prevención de la diabetes;
+*III. Instrumentar caravanas itinerantes en los Municipios del Estado, en favor de la salud, con especial énfasis en la prevención de la diabetes;*
 
-IV. Implementar un sistema de difusión e información para dar a conocer las políticas públicas que coadyuven a contrarrestar la diabetes;
+*IV. Implementar un sistema de difusión e información para dar a conocer las políticas públicas que coadyuven a contrarrestar la diabetes;*
 
 *REFORMA VIGENTE.- Adicionado por artículo Único del Decreto No. 919 publicado en el Periódico Oficial “Tierra y Libertad” No. 5124 de fecha 2013/10/09. Vigencia 2013/10/10.*
 
@@ -2353,7 +2360,7 @@ IX.- Coadyuvar, en términos de la Norma Oficial Mexicana correspondiente, en la
 
 *REFORMA VIGENTE.- Reformadas las fracciones IV y V, y se adiciona la fracción VIII para ser IX, por artículo ÚNICO del Decreto No. 1821, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 de fecha 2014/12/10. Vigencia 2014/12/11. Antes decían: IV.- Disponer y verificar que se cuente con información de toxicología actualizada, en la que se establezcan las medidas de respuesta al impacto en la salud originado por el uso de sustancias tóxicas o peligrosas; y*
 
-V.- En general, ejercer actividades similares a las anteriores ante situaciones que causen riesgos o daños a la salud de las personas como brotes epidémicos y desastres.
+*V.- En general, ejercer actividades similares a las anteriores ante situaciones que causen riesgos o daños a la salud de las personas como brotes epidémicos y desastres.*
 
 *REFORMA SIN VIGENCIA.- Adicionada la fracción VIII por artículo Único del Decreto No. 568 publicado en el Periódico Oficial “Tierra y Libertad” No. 5121 de fecha 2013/10/02. Vigencia 2013/10/03.*
 
@@ -2467,13 +2474,13 @@ XV.- Las demás que determinen el Consejo de Salubridad General y los Tratados y
 
 *REFORMA VIGENTE.- Reformadas las fracciones VI y VIII, por artículo único de Decreto No. 2600 publicado en el Periódico Oficial “Tierra y Libertad” No. 5594 de fecha 2018/04/25. Vigencia 2018/04/26. Antes decía: VI.- Fiebre amarilla, dengue, y otras enfermedades vírales transmitidas por artrópodos.*
 
-VIII.- Sífilis, infecciones gonoccócicas y otras infecciones de transmisión sexual;
+*VIII.- Sífilis, infecciones gonoccócicas y otras infecciones de transmisión sexual;*
 
 *REFORMA VIGENTE.- Reformados los párrafos primero y segundo, así como la fracción VIII (REFORMA SIN VIGENCIA) por artículo ÚNICO del Decreto No. 1824, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 de fecha 2014/12/10. Vigencia 2014/12/11. Antes decían: Las Autoridades Sanitarias del Estado elaborarán programas o campañas temporales o permanentes para el control o erradicación de aquellas enfermedades transmisibles que constituyan un problema real o potencial para la protección de salud general a la población.*
 
-Asimismo realizarán actividades de vigilancia epidemiológica, de prevención y control de las siguientes enfermedades transmisibles:
+*Asimismo realizarán actividades de vigilancia epidemiológica, de prevención y control de las siguientes enfermedades transmisibles:*
 
-VIII.- Sífilis, infecciones gonocóccicas y otras enfermedades de transmisión sexual;
+*VIII.- Sífilis, infecciones gonocóccicas y otras enfermedades de transmisión sexual;*
 
 ###### Artículo 128.
 
@@ -2555,11 +2562,11 @@ IX.- Coordinar acciones con la Secretaría de Educación, a efecto de llevar a c
 
 *REFORMA VIGENTE.- Reformado el primer párrafo y las fracciones V, VIII y IX por artículo único de Decreto No. 2600 publicado en el Periódico Oficial “Tierra y Libertad” No. 5594 de fecha 2018/04/25. Vigencia 2018/04/26. Antes decía: Las autoridades sanitarias, en sus respectivos ámbitos de competencia, implementarán una estrategia integral de prevención y control del dengue que incluya:*
 
-V.- Analizar la información recabada, a través del monitoreo periódico, a fin de precisar el procedimiento ante el laboratorio, que permita el manejo adecuado, eficiente y seguro de las técnicas diagnósticas de dengue, incluyendo también aspectos técnico-administrativos y demás actividades relacionadas;
+*V.- Analizar la información recabada, a través del monitoreo periódico, a fin de precisar el procedimiento ante el laboratorio, que permita el manejo adecuado, eficiente y seguro de las técnicas diagnósticas de dengue, incluyendo también aspectos técnico-administrativos y demás actividades relacionadas;*
 
-VIII.- Evaluar los casos aislados para el reconocimiento temprano del dengue, manejo de casos graves de dengue complicado y capacidad de transmitir ese conocimiento a todo el personal del equipo de salud, y
+*VIII.- Evaluar los casos aislados para el reconocimiento temprano del dengue, manejo de casos graves de dengue complicado y capacidad de transmitir ese conocimiento a todo el personal del equipo de salud, y*
 
-IX.- Coordinar acciones con la Secretaría de Educación, a efecto de llevar a cabo actividades didácticas de participación para la comunidad educativa, relacionadas con la prevención y abordaje de la patología en establecimientos escolares y en los domicilios del alumnado, que impulsen campañas de hogares libres de dengue.
+*IX.- Coordinar acciones con la Secretaría de Educación, a efecto de llevar a cabo actividades didácticas de participación para la comunidad educativa, relacionadas con la prevención y abordaje de la patología en establecimientos escolares y en los domicilios del alumnado, que impulsen campañas de hogares libres de dengue.*
 
 *REFORMA VIGENTE.- Se adiciona, por artículo único del Decreto No. 2150, publicado en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia 2015/04/23*
 
@@ -2695,21 +2702,21 @@ Por otra parte, las acciones a que se refieren la fracción VII, se coordinarán
 
 *REFORMA VIGENTE.- Reformado por artículo tercero del Decreto No. 2153, publicado en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia 2015/04/23. Antes decía: Las acciones en materia de prevención y control de accidentes comprenden:*
 
-I.- El conocimiento de las causas más usuales que generan accidentes;
+*I.- El conocimiento de las causas más usuales que generan accidentes;*
 
-II.- La adopción de medidas para prevenir accidentes;
+*II.- La adopción de medidas para prevenir accidentes;*
 
-III.- El desarrollo de la investigación para la prevención de los mismos;
+*III.- El desarrollo de la investigación para la prevención de los mismos;*
 
-IV.- El fomento, dentro de los programas de educación para la salud, de la orientación a la población para la prevención de accidentes y en materia de primeros auxilios;
+*IV.- El fomento, dentro de los programas de educación para la salud, de la orientación a la población para la prevención de accidentes y en materia de primeros auxilios;*
 
-V.- La atención de los padecimientos que se produzcan como consecuencia de accidentes; y
+*V.- La atención de los padecimientos que se produzcan como consecuencia de accidentes; y*
 
-VI.- La promoción de la participación de la participación de la comunidad en la prevención de accidentes; y la capacitación sobre primeros auxilios orientada a los docentes de educación preescolar y primaria.
+*VI.- La promoción de la participación de la participación de la comunidad en la prevención de accidentes; y la capacitación sobre primeros auxilios orientada a los docentes de educación preescolar y primaria.*
 
-Estas acciones serán coordinadas por los Servicios de Salud de Morelos conjuntamente con el Consejo Estatal para la Prevención de Accidentes
+*Estas acciones serán coordinadas por los Servicios de Salud de Morelos conjuntamente con el Consejo Estatal para la Prevención de Accidentes*
 
-Dicho Consejo se coordinará con el Consejo Nacional para la Prevención de Accidentes y dentro de los marcos de los Sistemas Nacional y Estatal de Salud.
+*Dicho Consejo se coordinará con el Consejo Nacional para la Prevención de Accidentes y dentro de los marcos de los Sistemas Nacional y Estatal de Salud.*
 
 *REFORMA SIN VIGENCIA.- Reformadas las fracciones IV y VI por artículo primero del Decreto No. 2142, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5281, de fecha 2015/04/22. Vigencia 2015/04/23. Antes decía: IV.- El fomento, dentro de los programas de educación para la salud, de la orientación a la población para la prevención de accidentes; VI.- La promoción de la participación de la comunidad en la prevención de accidentes.*
 
@@ -2861,11 +2868,11 @@ IV.- El fomento de actividades cívicas, deportivas y culturales, que coadyuven 
 
 *REFORMA VIGENTE.- Reformado el párrafo primero y la fracción I, así como de adiciona la fracción II recorriéndose en su orden consecutivo las subsecuentes para llegar a la fracción IV, por artículo tercero del Decreto No. 2153, publicado en el Periódico Oficial “Tierra y Libertad” No. 5181 de fecha 2015/04/22. Vigencia 2015/04/23. Antes decía: Las autoridades sanitarias Estatales deberán coordinar la ejecución, del programa contra el alcoholismo y el abuso de bebidas alcohólicas, que comprenda entre otras, las siguientes acciones:*
 
-I.- La prevención y el tratamiento de alcoholismo, y en su caso, la rehabilitación del alcohólico;
+*I.- La prevención y el tratamiento de alcoholismo, y en su caso, la rehabilitación del alcohólico;*
 
-II.- La educación sobre los efectos del alcohol en la salud y en las relaciones sociales dirigida a toda la población, y especialmente a la niñez, los adolescentes y mujeres gestantes, a través de métodos individuales, sociales o de comunicación masiva; y
+*II.- La educación sobre los efectos del alcohol en la salud y en las relaciones sociales dirigida a toda la población, y especialmente a la niñez, los adolescentes y mujeres gestantes, a través de métodos individuales, sociales o de comunicación masiva; y*
 
-III.- El fomento de actividades cívicas, deportivas y culturales, que coadyuven en la lucha contra el alcoholismo, especialmente en zonas rurales y en el grupo etario de 10 a 19 años, así como los considerados de alto riesgo.
+*III.- El fomento de actividades cívicas, deportivas y culturales, que coadyuven en la lucha contra el alcoholismo, especialmente en zonas rurales y en el grupo etario de 10 a 19 años, así como los considerados de alto riesgo.*
 
 *REFORMA VIGENTE.- Reformada la fracción II por artículo Primero del Decreto No. 1362, publicado en el Periódico Oficial “Tierra y Libertad” No. 5188 de fecha 2014/05/28. Vigencia 2014/05/29. Antes decía: II.- La educación sobre los efectos del alcohol en la salud y en las relaciones sociales dirigida a toda la población, y especialmente a niños, adolescentes y mujeres gestantes, a través de métodos individuales, sociales o de comunicación masiva; y*
 
@@ -2907,17 +2914,17 @@ El Tabaquismo es una enfermedad adictiva, crónica y recurrente, dependencia que
 
 *REFORMA SIN VIGENCIA.- Derogado por Artículo Cuarto Transitorio de la Ley de Protección contra la exposición frente al Humo del Tabaco del Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 4939 de fecha 2011/12/14. Antes decía: Las autoridades sanitarias Federales se coordinarán con el Ejecutivo del Estado, para la aplicación del Reglamento Sobre el Consumo de Tabaco, que tiene por objeto proteger la salud de las personas de los efectos nocivos causados por la exposición al humo del tabaco, a través de la reducción del consumo de éste, principalmente en lugares públicos cerrados.*
 
-La protección de la salud de los efectos nocivos del humo de tabaco comprende los siguiente:
+*La protección de la salud de los efectos nocivos del humo de tabaco comprende los siguiente:*
 
-I. El derecho de las personas no fumadoras a no estar expuestas al humo del tabaco en los sitios cerrados que comparten con fumadores;
+*I. El derecho de las personas no fumadoras a no estar expuestas al humo del tabaco en los sitios cerrados que comparten con fumadores;*
 
-II. La orientación a la población para que se abstenga de fumar en el hogar, los centros de trabajo y en lugares públicos;
+*II. La orientación a la población para que se abstenga de fumar en el hogar, los centros de trabajo y en lugares públicos;*
 
-III. La prohibición de fumar en los edificios públicos que se señalan en el Reglamento;
+*III. La prohibición de fumar en los edificios públicos que se señalan en el Reglamento;*
 
-IV. El apoyo a los fumadores, cuando lo soliciten, para abandonar el tabaquismo con los tratamientos correspondientes, y
+*IV. El apoyo a los fumadores, cuando lo soliciten, para abandonar el tabaquismo con los tratamientos correspondientes, y*
 
-V. La información a la población sobre los efectos nocivos del consumo de tabaco y la promoción de su abandono.
+*V. La información a la población sobre los efectos nocivos del consumo de tabaco y la promoción de su abandono.*
 
 ###### ARTÍCULO 168.
 
@@ -2973,17 +2980,17 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por Artículo Cuarto Transitorio de la Ley de Protección contra la exposición frente al Humo del Tabaco del Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 4939 de fecha 2011/12/14. Antes decía: Se restringe el consumo de tabaco en:*
 
-I.- Los locales o establecimientos cerrados en los que se expendan al público alimentos para su consumo, los propietarios, poseedores o responsables de los mismos, deberán delimitar secciones reservadas para fumadores y para personas que no fumen durante su estancia en los mismos. Dichas secciones deberán estar identificadas con señalizaciones en lugares visibles al público asistente y cumplir con las condiciones estipuladas en la reglamentación correspondiente;
+*I.- Los locales o establecimientos cerrados en los que se expendan al público alimentos para su consumo, los propietarios, poseedores o responsables de los mismos, deberán delimitar secciones reservadas para fumadores y para personas que no fumen durante su estancia en los mismos. Dichas secciones deberán estar identificadas con señalizaciones en lugares visibles al público asistente y cumplir con las condiciones estipuladas en la reglamentación correspondiente;*
 
-II.- Los cines, auditorios y teatros cerrados a los que tenga acceso el público en general, con excepción de las secciones indicadas como áreas de fumadores;
+*II.- Los cines, auditorios y teatros cerrados a los que tenga acceso el público en general, con excepción de las secciones indicadas como áreas de fumadores;*
 
-III.- En los vehículos de servicio público de transporte colectivo y en los de transporte público foráneo que circulen en el Estado, a excepción de que tengan un área destinada para tal efecto, debiendo fijar en el interior de los mismos, letreros o emblemas que indiquen la prohibición de fumar. Los choferes no podrán fumar mientras lleven pasaje;
+*III.- En los vehículos de servicio público de transporte colectivo y en los de transporte público foráneo que circulen en el Estado, a excepción de que tengan un área destinada para tal efecto, debiendo fijar en el interior de los mismos, letreros o emblemas que indiquen la prohibición de fumar. Los choferes no podrán fumar mientras lleven pasaje;*
 
-IV.- En los edificios e instalaciones de atención al público en general, del Gobierno Federal y Estatal y de los Ayuntamientos, así como aeropuertos, terminales aéreas y centrales camioneras;
+*IV.- En los edificios e instalaciones de atención al público en general, del Gobierno Federal y Estatal y de los Ayuntamientos, así como aeropuertos, terminales aéreas y centrales camioneras;*
 
-V.- En las tiendas de autoservicio, sucursales bancarias y financieras, industrias y en las oficinas comerciales o de servicio; y
+*V.- En las tiendas de autoservicio, sucursales bancarias y financieras, industrias y en las oficinas comerciales o de servicio; y*
 
-VI.- En los salones, auditorios, bibliotecas y salas de usos múltiples de las escuelas oficiales y particulares de educación preescolar, primaria, secundaria, especial, media superior y superior.
+*VI.- En los salones, auditorios, bibliotecas y salas de usos múltiples de las escuelas oficiales y particulares de educación preescolar, primaria, secundaria, especial, media superior y superior.*
 
 ###### Artículo 171.
 
@@ -3009,13 +3016,13 @@ Derogado.
 
 *REFORMA VIGENTE.- Derogado por Artículo Cuarto Transitorio de la Ley de Protección contra la exposición frente al Humo del Tabaco del Estado de Morelos, publicada en el Periódico Oficial “Tierra y Libertad” No. 4939 de fecha 2011/12/14. Antes decía: En los edificios e instalaciones a que se refiere el Artículo 170 Fracción IV se destinará un área para que los trabajadores, visitantes o usuarios, que así lo deseen, puedan fumar, la cual deberá:*
 
-I.- Estar aislada de las áreas de trabajo;
+*I.- Estar aislada de las áreas de trabajo;*
 
-II. Tener ventilación hacia el exterior o un sistema de extracción o purificación de aire;
+*II. Tener ventilación hacia el exterior o un sistema de extracción o purificación de aire;*
 
-III.- Ubicarse, de acuerdo con la distribución de trabajadores, por piso, área o edificio, y
+*III.- Ubicarse, de acuerdo con la distribución de trabajadores, por piso, área o edificio, y*
 
-IV. Estar identificada como área de fumar, con señalización clara y visible.
+*IV. Estar identificada como área de fumar, con señalización clara y visible.*
 
 ###### Artículo 174.
 
@@ -3387,17 +3394,17 @@ La Muerte Encefálica se define como la pérdida irreversible, por causa conocid
 
 *REFORMA VIGENTE.- Reformado de manera integral por artículo único de Decreto No. 2600 publicado en el Periódico Oficial “Tierra y Libertad” No. 5594 de fecha 2018/04/25. Vigencia 2018/04/26. Antes decía: Artículo 212.- Para efectos de este Título, la pérdida de la vida ocurre cuando:*
 
-I.- Se presente la muerte cerebral, o
+*I.- Se presente la muerte cerebral, o*
 
-II. Se presenten los siguientes signos de muerte:
+*II. Se presenten los siguientes signos de muerte:*
 
-a. La ausencia completa y permanente de conciencia;
+*a. La ausencia completa y permanente de conciencia;*
 
-b. La ausencia permanente de respiración espontánea;
+*b. La ausencia permanente de respiración espontánea;*
 
-c. La ausencia de los reflejos del tallo cerebral, y
+*c. La ausencia de los reflejos del tallo cerebral, y*
 
-d. El paro cardiaco irreversible.
+*d. El paro cardiaco irreversible.*
 
 ###### Artículo 213.
 
@@ -3421,17 +3428,17 @@ b) Angiografía Cerebral o cualquier otro estudio de gabinete que demuestre en f
 
 *REFORMA VIGENTE.- Reformado de manera integral por artículo único de Decreto No. 2600 publicado en el Periódico Oficial “Tierra y Libertad” No. 5594 de fecha 2018/04/25. Vigencia 2018/04/26. Antes decía: Artículo 213.- La muerte cerebral se presenta cuando existen los siguientes signos:*
 
-I.- Pérdida permanente e irreversible de conciencia y de respuesta a estímulos sensoriales;
+*I.- Pérdida permanente e irreversible de conciencia y de respuesta a estímulos sensoriales;*
 
-II.- Ausencia de automatismo respiratorio, y
+*II.- Ausencia de automatismo respiratorio, y*
 
-III.- Evidencia de daño irreversible del tallo cerebral, manifestado por arreflexia pupilar, ausencia de movimientos oculares en pruebas vestibulares y ausencia de respuesta a estímulos nociceptivos. Se deberá descartar que dichos signos sean producto de intoxicación aguda por narcóticos, sedantes, barbitúricos o sustancias neurotrópicas.
+*III.- Evidencia de daño irreversible del tallo cerebral, manifestado por arreflexia pupilar, ausencia de movimientos oculares en pruebas vestibulares y ausencia de respuesta a estímulos nociceptivos. Se deberá descartar que dichos signos sean producto de intoxicación aguda por narcóticos, sedantes, barbitúricos o sustancias neurotrópicas.*
 
-Los signos señalados en las Fracciones anteriores deberán corroborarse por cualquiera de las siguientes pruebas:
+*Los signos señalados en las Fracciones anteriores deberán corroborarse por cualquiera de las siguientes pruebas:*
 
-a.- Angiografía cerebral bilateral que demuestre ausencia de circulación cerebral, o
+*a.- Angiografía cerebral bilateral que demuestre ausencia de circulación cerebral, o*
 
-b.- Electroencefalograma que demuestre ausencia total de actividad eléctrica cerebral en dos ocasiones diferentes con espacio de cinco horas.
+*b.- Electroencefalograma que demuestre ausencia total de actividad eléctrica cerebral en dos ocasiones diferentes con espacio de cinco horas.*
 
 ###### Artículo 214.
 
@@ -3497,7 +3504,7 @@ Los Servicios de Salud de Morelos o los H. Ayuntamientos, a petición de parte, 
 
 *REFORMA VIGENTE.- Reformado por artículo primero del Decreto No. 2138, publicado en el Periódico Oficial “Tierra y Libertad” No. 5281 de fecha 2015/04/22. Vigencia 2015/04/23. Antes decía: Los establecimientos a que se refiere el presente Título, para su funcionamiento, deberán presentar dentro de los 10 días posteriores al inicio de operaciones, el aviso de funcionamiento por escrito a los Servicios de Salud de Morelos o los H. Ayuntamientos, según sus respectivos ámbitos de competencia, de acuerdo a los lineamientos establecidos por la autoridad sanitaria Estatal.*
 
-Los Servicios de Salud en Morelos o los H. Ayuntamientos, a petición de parte, prestarán el servicio de visita previa para la orientación sanitaria que se requiera.
+*Los Servicios de Salud en Morelos o los H. Ayuntamientos, a petición de parte, prestarán el servicio de visita previa para la orientación sanitaria que se requiera.*
 
 ###### Artículo 224.
 
@@ -3529,7 +3536,7 @@ Los vendedores, locatarios y personas, cuya actividad esté vinculada con los me
 
 Se prohíbe la compra y venta de carne de animales destinada al consumo humano que no haya sido sacrificada conforme lo establecido en la ley y demás normatividad aplicable; en cuyo caso, se aplicarán las sanciones establecidas en los artículos 382, 385 y 391 de esta ley.
 
-Los comerciantes y locatarios, cuya actividad esté vinculada con la venta de carne de animales destinada al consumo humano, estarán obligados a verificar y observar que los animales hayan sido sacrificados de conformidad con los requisitos sanitarios establecidos en esta ley y demás normatividad aplicable.
+Los comerciantes y locatarios, cuya actividad esté vinculada con la venta de carne de animales destinada al consumo humano, estarán obligados a verificar y observar que los animales hayan sido sacrificados de conformidad con los requisitos sanitarios establecidos en esta ley y demás normatividad aplicable.
 
 *NOTAS:*
 
@@ -3987,7 +3994,7 @@ m) Otras enfermedades que pongan en peligro la salud de la población.
 
 *REFORMA VIGENTE.- Reformada la fracción II, e inciso b) por artículo ÚNICO del Decreto No. 1824, publicado en el Periódico Oficial “Tierra y Libertad” No. 5243 de fecha 2014/12/10. Vigencia 2014/12/11. Antes decían: II.- Si padece alguna de las siguientes enfermedades:*
 
-b) Blenorragia y enfermedades de transmisión sexual
+*b) Blenorragia y enfermedades de transmisión sexual*
 
 ###### Artículo 292.
 
@@ -4741,7 +4748,7 @@ Se sancionará con multa de hasta 1,000 veces el valor diario de la Unidad de Me
 
 ###### Artículo 385.
 
-Se sancionará con multa de 1,000 hasta 4,000 mil veces el valor diario de la unidad de medida y actualización, la violación de las disposiciones contenidas en los artículos 119, 134, 140, 189, 228 Bis, 233, 240, 241, 296, 340, 343, y 378 de esta ley.
+Se sancionará con multa de 1,000 hasta 4,000 mil veces el valor diario de la unidad de medida y actualización, la violación de las disposiciones contenidas en los artículos 119, 134, 140, 189, 228 Bis, 233, 240, 241, 296, 340, 343, y 378 de esta ley.
 
 *NOTAS:*
 

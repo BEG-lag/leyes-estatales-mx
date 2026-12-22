@@ -3,7 +3,7 @@ title: Ley de Adquisiciones, Arrendamientos y Contratación de Servicios del Est
 slug: chihuahua_ley_de_adquisiciones_arrendamientos_y_contratacion_de_servicios_del_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2023-01-04'
+last_reform: '2026-08-08'
 articles: 142
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1313.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -2594,7 +2594,7 @@ Publicado en el Periódico Oficial del Estado No. 65 del 14 de agosto de 2019
 
 ARTÍCULO ÚNICO.- Se REFORMAN los artículos 3, fracción X; 73, tercer párrafo; y 79, primer párrafo; y se ADICIONAN los artículos 5, primer párrafo, con una fracción VII; y 74, con un sexto párrafo, todos de la Ley de Adquisiciones, Arrendamientos y Contratación de Servicios del Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado de Chihuahua.
 
@@ -2704,6 +2704,6 @@ CAPÍTULO III DEL ARBITRAJE, OTROS MECANISMOS DE SOLUCIÓN DE CONTROVERSIAS Y CO
 
 TRANSITORIOS | DEL PRIMERO AL DÉCIMO
 
-TRANSITORIOS DEL DECRETO LXVI/RFLEY/0372/2019 II P.E. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO LXVI/RFLEY/0372/2019 II P.E. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO LXVII/RFLEY/0484/2022 I P.O. | DEL PRIMERO AL OCTAVO
+**TRANSITORIOS DEL DECRETO LXVII/RFLEY/0484/2022 I P.O. | DEL PRIMERO AL OCTAVO**

@@ -10,9 +10,11 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-09'
 numbering_gaps:
   missing: 1
   duplicated: 0
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Hacienda del Municipio de Lázaro Cárdenas, del Estado de Quintana Roo
@@ -153,6 +155,8 @@ PREDIO URBANO CON USO COMERCIAL O DE SERVICIOS
 
 PREDIO URBANO BALDÍO 0.0184
 
+0.0069
+
 PREDIO RÚSTICO Reformada POE 09-12-2026
 
 *Artículo reformado POE 10-12-2025*
@@ -257,7 +261,7 @@ TARIFA
 
 I. Dramas, zarzuelas, comedia y ópera: 8%
 
-II. Variedades y similares, aun cuando se realicen en lugares como restaurantes, bares, cabarets, salones de fiesta o baile y centros nocturnos:
+II. Variedades y similares, aun cuando se realicen en lugares como 30% restaurantes, bares, cabarets, salones de fiesta o baile y centros nocturnos:
 
 III. Cuando no se expidan boletos o comprobantes, la Tesorería Municipal 2.5 a 15 S.M.G. respectiva fijará cuotas diarias:
 
@@ -449,7 +453,7 @@ Este impuesto se calculará aplicando a la base la tasa correspondiente de acuer
 
 TARIFA
 
-I. Sobre los ingresos obtenidos por premios derivados de loterías, rifas, sorteos y concursos:
+I. Sobre los ingresos obtenidos por premios derivados de loterías, rifas, 6% sorteos y concursos:
 
 II. Sobre los ingresos obtenidos por la enajenación de billetes y
 
@@ -2109,7 +2113,7 @@ ALCOHÓLICAS
 
 3.04 REPARACIÓN DE ALHAJAS 1
 
-CENTROS RECREATIVOS
+CENTROS 4 RECREATIVOS
 
 4.01 BILLARES 1.2
 
@@ -2259,7 +2263,7 @@ SERVICIOS 20 MÉDICOS
 
 20.06 FARMACIAS 1.75
 
-COMBUSTIBLES Y LUBRICANTES
+COMBUSTIBLES Y 21 LUBRICANTES
 
 21.01 COMBUSTIBLES Y LUBRICANTES 1.2
 
@@ -2471,7 +2475,7 @@ CONTABLES
 
 47.05 NOTARÍA PÚBLICA 1.5
 
-ARTÍCULOS 48 DEPORTIVOS
+ARTÍCULO 48 DEPORTIVOS
 
 48.01 ARTÍCULOS DEPORTIVOS 1
 
@@ -2483,7 +2487,7 @@ PRODUCTOS 49 APÍCOLAS
 
 49.01 PRODUCTOS APÍCOLAS 0.5
 
-ARTÍCULOS 50 RELIGIOSOS
+ARTÍCULO 50 RELIGIOSOS
 
 50.01 ARTÍCULOS RELIGIOSOS 0.5
 
@@ -2513,7 +2517,7 @@ ACONDICIONADOS EQUIPO DE CÓMPUTO
 
 55.02 CENTROS NOCTURNOS 3
 
-EXPENDIOS DE PINTURA
+EXPENDIOS DE 56 PINTURA
 
 56.01 EXPENDIOS DE PINTURA 1.5
 
@@ -2801,13 +2805,13 @@ UNIDAD
 
 15.02 RENTADORA CANNAN POR UNIDAD 2.5
 
-RENTADORA DE CARRITOS DE 2
+RENTADORA DE CARRITOS DE 2 15.03
 
 GOLF POR UNIDAD
 
 16 DESPACHOS
 
-OFICINAS (BIENES RAÍCES Y 4.2
+OFICINAS (BIENES RAÍCES Y 4.2 16.01
 
 SERVICIOS TURÍSTICOS)
 
@@ -3897,7 +3901,7 @@ Salón de Sesiones del Honorable Poder Legislativo, en la ciudad de Chetumal, ca
 
 Diputado Presidente: Diputada Secretaria:
 
-C. Carlos Mario Villanueva Tenorio. C. Elda Candelaria Ayuso Achach. DECRETO 193 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 24 DE DICIEMBRE DE
+C. Carlos Mario Villanueva Tenorio. C. Elda Candelaria Ayuso Achach. DECRETO 193 DE LA XVI LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 24 DE DICIEMBRE DE 2021.
 
 **TRANSITORIOS**
 
@@ -3977,7 +3981,7 @@ Diputado Presidente: Diputada Secretaria:
 
 C. Issac Janix Alanís. Lic. Guillermina Verdejo Rosas
 
-DECRETO 060 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 13 DE DICIEMBRE DE
+DECRETO 060 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 13 DE DICIEMBRE DE 2024.
 
 **ARTÍCULOS TRANSITORIOS:**
 
@@ -4005,7 +4009,7 @@ Diputada Presidenta: Diputado Secretario:
 
 Lic. Silvia Dzul Sánchez. Dr. Hugo Alday Nieto.
 
-DECRETO 274 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 09 DE DICIEMBRE DE
+DECRETO 274 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 09 DE DICIEMBRE DE 2026.
 
 **TRANSITORIOS**
 
@@ -4021,9 +4025,7 @@ Profa. Lilia Inés Mis Martínez. Lic. Jorge Armando Cabrera Tinajero.
 
 HISTORIAL DE DECRETOS DE REFORMA:
 
-Ley de Hacienda del Municipio de Lázaro Cárdenas del
-
-(Ley publicada POE 15-12-2015 Decreto 362)
+Ley de Hacienda del Municipio de Lázaro Cárdenas del Estado de Quintana Roo (Ley publicada POE 15-12-2015 Decreto 362)
 
 Fecha de publicación en Decreto y Artículos Reformados:
 

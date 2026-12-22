@@ -8,8 +8,9 @@ articles: 165
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-de-Asociaciones-P%C3%BAblico-Privadas-del-Estado-de-Tabasco-y-sus-Municipios.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2017-05-11'
 ---
 
 # Ley de Asociaciones Público Privadas del Estado de Tabasco y sus Municipios

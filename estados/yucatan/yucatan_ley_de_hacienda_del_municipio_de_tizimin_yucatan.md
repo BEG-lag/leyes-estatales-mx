@@ -3,13 +3,15 @@ title: Ley de Hacienda del Municipio de Tizimín, Yucatán
 slug: yucatan_ley_de_hacienda_del_municipio_de_tizimin_yucatan
 kind: ley
 jurisdiction: Yucatán
-last_reform: '2022-01-01'
+last_reform: '2021-12-31'
 articles: 176
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/a9516a_LEY%20DE%20HACIENDA%20TIZIMIN%20(Ultima%20ref-31-dic-21).doc
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-12-31'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Hacienda del Municipio de Tizimín, Yucatán
@@ -1610,7 +1612,7 @@ ARTÍCULO ÚNICO.- Este decreto entrará en vigor al día siguiente de su public
 
 DADO EN LA SEDE DEL RECINTO DEL PODER LEGISLATIVO EN LA CIUDAD DE MÉRIDA, YUCATÁN, ESTADOS UNIDOS MEXICANOS A LOS QUINCE DIAS DEL MES DE ABRIL DEL AÑO DOS MIL QUINCE.- PRESIDENTA DIPUTADA FLOR ISABEL DÍAZ CASTILLO.- SECRETARIO DIPUTADO GONZALO JOSÉ ESCALANTE ALCOCER.- SECRETARIO DIPUTADO BAYARDO OJEDA MARRUFO. RÚBRICA.
 
-D E C R E T O 429
+DECRETO 429
 
 Publicado en el Diario Oficial del Estado el 28 de Diciembre de 2016
 
@@ -1640,7 +1642,7 @@ Roberto Antonio Rodríguez Asaf
 
 Secretario general de Gobierno
 
-D E C R E T O 152
+DECRETO 152
 
 Publicado en el Diario Oficial del Estado el 27 de Diciembre de 2019
 

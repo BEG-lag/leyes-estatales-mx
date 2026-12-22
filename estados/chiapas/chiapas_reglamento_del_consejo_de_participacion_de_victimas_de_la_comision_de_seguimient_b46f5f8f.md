@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-06-24'
 ---
 
 # Reglamento del Consejo de Participación de Víctimas de la Comisión de Seguimiento a las Acciones de Procuración de Justicia Vinculadas a los Feminicidios en Chiapas

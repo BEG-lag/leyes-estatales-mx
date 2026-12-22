@@ -1,9 +1,8 @@
 ---
-title: Ley de los Bienes Pertenecientes al Estado de Tabasco y sus Municipios
+title: Ley de Bienes del Estado de Tabasco y sus Municipios
 slug: tabasco_ley_de_los_bienes_pertenecientes_al_estado_de_tabasco_y_sus_municipios
 kind: ley
 jurisdiction: Tabasco
-last_reform: '2017-08-16'
 articles: 108
 source: https://congresotabasco.gob.mx/wp/wp-content/uploads/2019/02/Ley-de-Bienes-del-Estado-de-Tabasco-y-sus-Municipios.pdf
 publisher: H. Congreso del Estado de Tabasco
@@ -13,7 +12,7 @@ audit_date: '2026-12-19'
 congress_last_reform: '2017-08-16'
 ---
 
-# Ley de los Bienes Pertenecientes al Estado de Tabasco y sus Municipios
+# Ley de Bienes del Estado de Tabasco y sus Municipios
 
 ### TÍTULO PRIMERO · DISPOSICIONES GENERALES
 

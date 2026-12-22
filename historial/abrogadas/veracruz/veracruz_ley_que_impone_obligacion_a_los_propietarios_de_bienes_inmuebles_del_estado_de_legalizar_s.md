@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
+congress_last_reform: '1938-09-22'
 audit_note: 'Ley que Impone Obligación a los Propietarios de Bienes Inmuebles del Estado de Legalizar sus Derechos de Propiedad. (Ley Abrogada por el Decreto Número 307 por '
 ---
 

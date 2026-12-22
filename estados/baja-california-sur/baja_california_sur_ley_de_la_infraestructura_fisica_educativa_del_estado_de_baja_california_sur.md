@@ -370,7 +370,7 @@ DÉCIMO.- Se derogan todas las disposiciones que se opongan a la presente Ley.
 
 DADO EN LA Sala de Sesiones del Poder Legislativo del Estado, La Paz Baja California Sur, a los dieciséis días del mes de junio del año dos mil nueve. Presidente.- Dip. Francisco Javier Rubio Romero, Secretaria.- Dip. Sonia Murillo Macías.- Rúbricas.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO No. 2184
 

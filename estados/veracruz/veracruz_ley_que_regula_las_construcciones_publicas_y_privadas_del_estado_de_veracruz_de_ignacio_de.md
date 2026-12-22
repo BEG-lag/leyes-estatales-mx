@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2021-08-16'
 numbering_gaps:
   missing: 1
   duplicated: 0
@@ -941,7 +942,7 @@ Rúbrica.
 
 Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/000469 de los diputados presidente y secretario de la Sexagésima Primera Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los nueve días del mes de marzo del año dos mil diez.
 
-A t e n t a m e n t e Sufragio efectivo. No reelección Licenciado Fidel Herrera Beltrán Gobernador del Estado Rúbrica.
+Atentamente Sufragio efectivo. No reelección Licenciado Fidel Herrera Beltrán Gobernador del Estado Rúbrica.
 
 Folio 590 NOTA DEL EDITOR:
 
@@ -953,7 +954,9 @@ LEY 823 G.O. 31 DE MARZO DE 2010
 
 LEY NÚMERO 823 QUE REGULA LAS CONSTRUCCIONES PÚBLICAS Y PRIVADAS DEL ESTADO DE VERACRUZ DE IGNACIO DE LA LLAVE
 
-TRANSITORIOS Único. La presente ley entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
+**TRANSITORIOS**
+
+Único. La presente ley entrará en vigor al día siguiente de su publicación en la Gaceta Oficial del estado.
 
 Tomo CLXXXI. Núm. Ext. 103 http://www.editoraveracruz.gob.mx/gacetas/2010/03/Gac2010- 103%20Miercoles%2031%20Ext.pdf OBSERVACIONES: LA PRESENTE LEY TIENE UNA FE DE ERRATAS PUBLICADA EN LA GACETA OFICIAL EL DÍA 12 DE ABRIL DEL AÑO 2010.
 
@@ -967,7 +970,9 @@ Reforma numero ARTÍCULO PRIMERO. Se adiciona un último párrafo al artículo 4
 
 …
 
-TRANSITORIOS PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+**TRANSITORIOS**
+
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
 SEGUNDO. Se derogan todas las disposiciones que se opongan al presente Decreto. Tomo CXCII Núm. Ext. 514 http://www.editoraveracruz.gob.mx/gacetas/2015/12/Gac2015- 514%20Viernes%2025%20Ext.pdf
 
@@ -977,7 +982,9 @@ QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY DE DESARROLLO URBANO, OR
 
 2 Artículo segundo. Se reforma el artículo 7, y se adiciona un párrafo, que será el segundo, al artículo 6, de la Ley que Regula las Construcciones Públicas y Privadas del Estado de Veracruz de Ignacio de la Llave, para quedar como sigue:
 
-TRANSITORIOS Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
+**TRANSITORIOS**
+
+Primero. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado.
 
 Segundo. Se derogan todas las disposiciones que se opongan al presente Decreto. Tercero. El Ejecutivo del Estado deberá adecuar los reglamentos de la Ley de Desarrollo Urbano, Ordenamiento Territorial y Vivienda, y de la Ley que Regula las Construcciones Públicas y Privadas, ambos ordenamientos para el Estado de Veracruz de Ignacio de la Llave, conforme a lo dispuesto en este Decreto, dentro de los sesenta días naturales siguientes al inicio de su vigencia.
 
@@ -989,7 +996,9 @@ QUE REFORMA Y ADICIONA DIVERSAS DISPOSICIONES DE LA LEY DE OBRAS PÚBLICAS Y SER
 
 ARTÍCULO SEGUNDO. Se reforma el inciso d) de la fracción IV del artículo 102; se adiciona un inciso e) al artículo 102 de la Ley Orgánica del Municipio Libre, para quedar como sigue: … ARTICULO TERCERO. Se reforma la fracción X del artículo 26 de la Ley Orgánica del Poder Ejecutivo del Estado de Veracruz de Ignacio de la Llave, para quedar como sigue: … ARTÍCULO CUARTO. Se reforman las fracciones de I a XIV del artículo 3, los artículos 36, 40, 41 y las fracciones I a IV del artículo 44; se adicionan las fracciones XV y XVI al artículo 3, las fracciones V y VI al artículo 44 y un párrafo segundo al artículo 45 de la Ley que regula las Construcciones Públicas y Privadas del Estado de Veracruz de Ignacio de la Llave, para quedar como sigue: …
 
-TRANSITORIOS PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
+**TRANSITORIOS**
+
+PRIMERO. El presente Decreto entrará en vigor al día siguiente de su publicación en la Gaceta Oficial, órgano del Gobierno del Estado de Veracruz de Ignacio de la Llave.
 
 SEGUNDO. El Ejecutivo contará con un plazo de sesenta días a partir de la entrada en vigor del presente Decreto para hacer las adecuaciones necesarias al Reglamento de la Ley que Regula las Construcciones Públicas y privadas del Estado de Veracruz de Ignacio de la Llave y demás disposiciones.
 

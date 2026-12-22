@@ -8,7 +8,7 @@ articles: 10
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/PENFUERZASARMT.O..pdf
 publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2011-02-18'
 ---
@@ -81,7 +81,7 @@ Eduardo Andrade Sánchez, Diputado Presidente.- Rúbrica. Loth Melchisedec Segur
 
 Por lo tanto en atención a lo dispuesto por el artículo 49 fracción II de la constitución Política del Estado, y en cumplimiento del oficio SG/000455 de los diputados Presidente y Secretario de la Sexagésima Segunda Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento, residencia del Poder ejecutivo Estatal, a los diecisiete días del mes de febrero del año dos mi once.
 
-A t e n t a m e n t e Sufragio efectivo. No reelección
+Atentamente Sufragio efectivo. No reelección
 
 Dr. Javier Duarte de Ochoa Gobernador del Estado Rúbrica.
 

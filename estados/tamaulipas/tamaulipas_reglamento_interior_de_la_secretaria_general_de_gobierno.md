@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-07-20'
 ---
 
 # Reglamento Interior de la Secretaría General de Gobierno
@@ -32,7 +33,7 @@ La Secretaría General de Gobierno llevará a cabo sus actividades en forma prog
 
 ###### ARTÍCULO 4.
 
-Para efectos del presente Reglamento, se entenderá́ por:
+Para efectos del presente Reglamento, se entenderá por:
 
 I. Persona titular de la Secretaría: La persona titular de la Secretaría General de Gobierno del Estado de Tamaulipas;
 
@@ -934,7 +935,7 @@ X.- Tramitar la designación y remoción de las personas servidoras públicas de
 
 XI.- Dar vista a las autoridades competentes los hechos u omisiones presuntamente constitutivos de responsabilidades administrativas atribuibles a personas servidoras públicas, para la substanciación de los procedimientos correspondientes y, en su caso, la imposición de las sanciones previstas en la legislación de la materia;
 
-XII.- Proponer al Poder Ejecutivo, la creación de Unidades Administrativas de nivel dirección o superior, dentro de la Secretaría, así como las adecuaciones a la estructura orgánica dé la misma;
+XII.- Proponer al Poder Ejecutivo, la creación de Unidades Administrativas de nivel dirección o superior, dentro de la Secretaría, así como las adecuaciones a la estructura orgánica dé la misma;
 
 XIII.- Aprobar el anteproyecto de presupuesto de egresos de la Secretaría y presentarlo a la Secretaría de Finanzas;
 
@@ -1002,7 +1003,7 @@ V.- Elaborar los dictámenes, opiniones, informes, estudios y proyectos que le s
 
 VI.- Proponer a la persona titular de la Subsecretaría las medidas de modernización y simplificación administrativa, susceptibles de ser establecidas en el área a su cargo;
 
-VII.- Elaborar y presentar a la persona titular de la Subsecretaría los anteproyectos de leyes, reglamentos, decretos, acuerdos y demás disposiciones legales, así como las adiciones ó modificaciones que estimen necesarias, relacionadas con los asuntos de su competencia;
+VII.- Elaborar y presentar a la persona titular de la Subsecretaría los anteproyectos de leyes, reglamentos, decretos, acuerdos y demás disposiciones legales, así como las adiciones ó modificaciones que estimen necesarias, relacionadas con los asuntos de su competencia;
 
 VIII.- Vigilar que se cumplan los lineamientos en materia de administración, de recursos humanos, financieros y materiales asignados al cumplimiento de las funciones que tienen encomendadas
 
@@ -1654,7 +1655,7 @@ I.- Diseñar, proponer y sistematizar un mecanismo de vinculación regional, ten
 
 II.- Identificar y dar seguimiento a las demandas municipales y regionales de carácter político y social, a fin de contribuir a la gobernabilidad;
 
-III.- Mantener una comunicación constante con las dependencias gubernamentales en los municipios, para orientar sobre las alternativas de solución a problemas que planteen las autoridades municipales, así como ́ organizaciones políticas, económicas, sociales y ciudadanas de las diferentes regiones del Estado;
+III.- Mantener una comunicación constante con las dependencias gubernamentales en los municipios, para orientar sobre las alternativas de solución a problemas que planteen las autoridades municipales, así como organizaciones políticas, económicas, sociales y ciudadanas de las diferentes regiones del Estado;
 
 IV.- Integrar y mantener actualizado un banco de datos de carácter regional, que contenga información integral de la situación económica, política y social, útil para la toma de decisiones;
 
@@ -1784,7 +1785,7 @@ X.- Proporcionar información y dar asesoría a los establecimientos, sean empre
 
 XI.- Llevar el registro, validar, capacitar y coordinar la participación de los grupos voluntarios;
 
-XII.- Establecer el subsistema de información de cobertura estatal en la materia, el cual deberá ́ contar con mapas de riesgos y archivos históricos sobre emergencias y desastres ocurridos en el Estado;
+XII.- Establecer el subsistema de información de cobertura estatal en la materia, el cual deberá contar con mapas de riesgos y archivos históricos sobre emergencias y desastres ocurridos en el Estado;
 
 XIII.- Formular la evaluación inicial de la magnitud de la contingencia, en caso de alto riesgo, emergencia o desastre, presentando de inmediato esta información al Presidente del Consejo de Protección Civil del Estado de Tamaulipas y al Secretario Ejecutivo;
 

@@ -3,7 +3,7 @@ title: Ley de la Universidad Tecnológica de Chihuahua
 slug: chihuahua_ley_de_la_universidad_tecnologica_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2016-10-03'
+last_reform: '2025-10-29'
 articles: 27
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/90.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -378,7 +378,7 @@ Publicado en el Periódico Oficial del Estado No. 79 del 03 de octubre de 2016
 
 ARTÍCULO DÉCIMO NOVENO.- Se reforman los artículos 6, fracción I; 22; 23; 24, primer párrafo y 26 segundo párrafo de la Ley de la Universidad Tecnológica de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado.
 
@@ -450,6 +450,6 @@ CAPÍTULO SÉPTIMO DE LA EXTINCIÓN Y LIQUIDACIÓN DE LA UNIVERSIDAD | DEL 25 AL
 
 TRANSITORIOS | DEL PRIMERO AL CUARTO
 
-TRANSITORIOS DEL DECRETO No. 979-09 I P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. 979-09 I P.O. | PRIMERO Y SEGUNDO**
 
-TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO
+**TRANSITORIOS DEL DECRETO No. LXV/RFLEY/0003/2016 I P.O. | DEL PRIMERO AL DÉCIMO SEXTO**

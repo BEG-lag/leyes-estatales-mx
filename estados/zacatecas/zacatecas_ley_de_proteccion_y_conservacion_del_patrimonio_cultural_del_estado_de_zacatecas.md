@@ -3,7 +3,7 @@ title: Ley de Protección y Conservación del Patrimonio Cultural del Estado de 
 slug: zacatecas_ley_de_proteccion_y_conservacion_del_patrimonio_cultural_del_estado_de_zacatecas
 kind: ley
 jurisdiction: Zacatecas
-last_reform: '2021-09-07'
+last_reform: '2018-09-29'
 articles: 97
 source: https://www.congresozac.gob.mx/65/ley&cual=26&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas
@@ -902,7 +902,7 @@ EL PRESIDENTE DE LA JUNTA DE PROTECCIÓN Y CONSERVACIÓN DE MONUMENTOS Y ZONAS T
 
 ING. RAFAEL SÁNCHEZ PREZA
 
-ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.
+**ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.**
 
 PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (14 DE DICIEMBRE DE 2013). PUBLICACIÓN ORIGINAL.
 

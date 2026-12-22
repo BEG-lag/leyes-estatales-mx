@@ -4,8 +4,9 @@ slug: nayarit_ley_de_salud_para_el_estado_de_nayarit
 kind: ley
 jurisdiction: Nayarit
 last_reform: '2026-05-07'
-articles: 364
+articles: 366
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/salud_para_el_estado_de_nayarit_ley_de.doc
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
 audit: publicado
@@ -1376,7 +1377,9 @@ El Centro Estatal de Trasplantes implementará un Registro Estatal de Trasplante
 
 *ADICIONADO, P.O. 2 DE NOVIEMBRE DE 2013*
 
-ARTÍCULO 70-Ñ.- Para los efectos de esta Ley se designarán como instituciones educativas las que se dediquen a la investigación o docencia y para lo cual utilicen órganos, tejidos y sus derivados, productos y cadáveres de seres humanos incluyendo los de embriones y fetos.
+###### ARTÍCULO 70-Ñ.
+
+Para los efectos de esta Ley se designarán como instituciones educativas las que se dediquen a la investigación o docencia y para lo cual utilicen órganos, tejidos y sus derivados, productos y cadáveres de seres humanos incluyendo los de embriones y fetos.
 
 *ADICIONADO, P.O. 2 DE NOVIEMBRE DE 2013*
 
@@ -3114,9 +3117,11 @@ En el caso de los productos recogidos en procedimientos de muestreo o verificaci
 
 *ADICIONADO, P.O. 23 DE DICIEMBRE DE 2024*
 
-### TÍTULO DÉCIMO CUARTO BIS · DE LA PARTICIPACIÓN DEL ESTADO EN LA PERSECUCIÓN DE LOS DELITOS CONTRA LA SALUD, EN SU MODALIDAD DE NARCOMENUDEO
+### TÍTULO DÉCIMO CUARTO BIS · DE LA PARTICIPACIÓN DEL ESTADO EN LA PERSECUCIÓN DE LOS DELITOS CONTRA LA SALUD, EN SU MODALIDAD DE NARCOMENUDEO
 
-ARTÍCULO 268 BIS. Las autoridades de seguridad pública, procuración e impartición de justicia, así́ como de ejecución de penas y medidas de seguridad del Estado, conocerán y resolverán de los delitos y ejecutarán las sanciones y medidas de seguridad a que se refiere el Capítulo VII del Título Décimo Octavo, de la Ley General de Salud, en la forma y con la competencia prevista en el artículo 474 de la propia Ley, siempre que no existan elementos suficientes para presumir delincuencia organizada, en los términos previstos en la ley de la materia.
+###### ARTÍCULO 268 BIS.
+
+Las autoridades de seguridad pública, procuración e impartición de justicia, así como de ejecución de penas y medidas de seguridad del Estado, conocerán y resolverán de los delitos y ejecutarán las sanciones y medidas de seguridad a que se refiere el Capítulo VII del Título Décimo Octavo, de la Ley General de Salud, en la forma y con la competencia prevista en el artículo 474 de la propia Ley, siempre que no existan elementos suficientes para presumir delincuencia organizada, en los términos previstos en la ley de la materia.
 
 ###### ARTÍCULO 268 TER.
 
@@ -3124,7 +3129,7 @@ Los procedimientos penales y, en su caso, la ejecución de las penas y medidas d
 
 ###### ARTÍCULO 268 QUÁTER.
 
-El Ministerio Público o la autoridad judicial del conocimiento, en su caso, tan pronto identifiquen que una persona relacionada con un procedimiento es farmacodependiente, deberá́ informar de inmediato y, en su caso, dar intervención a la Secretaría, para los efectos del tratamiento que corresponda.
+El Ministerio Público o la autoridad judicial del conocimiento, en su caso, tan pronto identifiquen que una persona relacionada con un procedimiento es farmacodependiente, deberá informar de inmediato y, en su caso, dar intervención a la Secretaría, para los efectos del tratamiento que corresponda.
 
 *REFORMADA SU NUMERACION, P.O. 8 DE NOVIEMBRE DE 2000*
 
@@ -3958,7 +3963,7 @@ CAPÍTULO ÚNICO 90
 
 TÍTULO DÉCIMO CUARTO BIS 94
 
-DE LA PARTICIPACIÓN DEL ESTADO EN LA PERSECUCIÓN DE LOS DELITOS CONTRA LA SALUD, EN SU MODALIDAD DE NARCOMENUDEO 94
+DE LA PARTICIPACIÓN DEL ESTADO EN LA PERSECUCIÓN DE LOS DELITOS CONTRA LA SALUD, EN SU MODALIDAD DE NARCOMENUDEO 94
 
 TÍTULO DÉCIMO QUINTO 95
 

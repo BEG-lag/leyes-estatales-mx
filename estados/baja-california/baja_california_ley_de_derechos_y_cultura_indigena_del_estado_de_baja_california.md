@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2016-03-18'
 ---
 
 # Ley de Derechos y Cultura Indígena del Estado de Baja California
@@ -392,7 +393,7 @@ SECRETARIO GENERAL DE GOBIERNO
 
 ARTÍCULO UNICO TRANSITORIO DEL DECRETO No. 503, POR EL QUE SE REFORMA EL ARTÍCULO 2, PUBLICADO EN EL PERIÓDICO OFICIAL No. 37, TOMO CXX, DE FECHA 23 DE AGOSTO DE 2013, EXPEDIDO POR LA H. XX LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. JOSÉ GUADALUPE OSUNA MILLÁN 2007-2013.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 ÚNICO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Gobierno del Estado de Baja California.
 

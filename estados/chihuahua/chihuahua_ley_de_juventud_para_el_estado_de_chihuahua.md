@@ -3,7 +3,7 @@ title: Ley de Juventud para el Estado de Chihuahua
 slug: chihuahua_ley_de_juventud_para_el_estado_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
-last_reform: '2023-12-16'
+last_reform: '2026-07-01'
 articles: 102
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1327.doc
 publisher: H. Congreso del Estado de Chihuahua
@@ -990,7 +990,7 @@ Publicado en el Periódico Oficial del Estado No. 52 del 01 de julio de 2026
 
 ARTÍCULO ÚNICO.- Se ADICIONA el artículo 25 Bis a la Ley de Juventud para el Estado de Chihuahua.
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 ARTÍCULO PRIMERO.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 
@@ -1074,4 +1074,4 @@ TÍTULO X DE LAS SANCIONES Capítulo Único | DEL 97 AL 99
 
 TRANSITORIOS | DEL PRIMERO AL QUINTO
 
-TRANSITORIOS DEL DECRETO No. LXVIII/RFLEY/0514/2026 II P.O. | PRIMERO Y SEGUNDO
+**TRANSITORIOS DEL DECRETO No. LXVIII/RFLEY/0514/2026 II P.O. | PRIMERO Y SEGUNDO**

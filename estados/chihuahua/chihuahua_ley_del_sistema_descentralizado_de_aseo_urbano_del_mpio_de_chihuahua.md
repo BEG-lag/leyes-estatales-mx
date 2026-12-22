@@ -3,6 +3,7 @@ title: Ley del Sistema Descentralizado de Aseo Urbano del Mpio. de Chihuahua
 slug: chihuahua_ley_del_sistema_descentralizado_de_aseo_urbano_del_mpio_de_chihuahua
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '1993-09-15'
 articles: 21
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/124.doc
 publisher: H. Congreso del Estado de Chihuahua

@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-03-18'
 ---
 
 # Ley de Fomento a las Actividades Realizadas por las Organizaciones Civiles para el Estado de Quintana Roo
@@ -518,11 +519,13 @@ Diputado Presidente: Diputada Secretaria:
 
 Ing. Mario Alberto Castro Basto. C. Marisol Ávila Lagos.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
-
-DECRETO 309 DE LA XIV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO DE QUINTANA ROO, EL 30 DE OCTUBRE DE
-
 ## TRANSITORIOS
+
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
+
+DECRETO 309 DE LA XIV LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIODICO OFICIAL DEL ESTADO DE QUINTANA ROO, EL 30 DE OCTUBRE DE 2015.
+
+**T R A N S I T O R I O:**
 
 PRIMERO. El presente decreto entrará en vigor el día de su publicación en el Periódico Oficial del Estado de Quintana Roo.
 
@@ -564,7 +567,7 @@ Diputado Presidente: Diputada Secretaria:
 
 Profr. Hernán Villatoro Barrios. Lic. Kira Iris San.
 
-DECRETO 049 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 18 DE MARZO DE
+DECRETO 049 DE LA XVII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 18 DE MARZO DE 2023.
 
 **ARTÍCULOS TRANSITORIOS**
 

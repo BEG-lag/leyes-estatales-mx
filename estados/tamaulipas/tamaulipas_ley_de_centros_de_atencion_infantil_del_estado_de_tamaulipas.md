@@ -3,13 +3,22 @@ title: Ley de Centros de Atención Infantil del Estado de Tamaulipas
 slug: tamaulipas_ley_de_centros_de_atencion_infantil_del_estado_de_tamaulipas
 kind: ley
 jurisdiction: Tamaulipas
-last_reform: '2021-09-26'
+last_reform: '2021-09-08'
 articles: 87
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20de%20Centros%20de%20Atencion%20Infantil%2008092021.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+congress_last_reform: '2021-09-08'
+pending_reforms:
+- published: '2026-12-07'
+  gazette: Periódico Oficial del Estado de Tamaulipas
+  decree: 66-1565
+  in_force: '2026-12-08'
+  articles:
+  - 15 Bis
+  - '35'
 ---
 
 # Ley de Centros de Atención Infantil del Estado de Tamaulipas
@@ -962,7 +971,7 @@ Dado en la residencia del Poder Ejecutivo, en Victoria, Capital del Estado de Ta
 
 ATENTAMENTE.- SUFRAGIO EFECTIVO. NO REELECCIÓN.- EL GOBERNADOR CONSTITUCIONAL DEL ESTADO.- EGIDIO TORRE CANTÚ.- Rúbrica.- EL SECRETARIO GENERAL DE GOBIERNO.-HERMINIO GARZA PALACIOS.- Rúbrica.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMAS, A PARTIR DE LA EXPEDICIÓN DE LA PRESENTE LEY.**
 
 1\. ARTÍCULOS TRANSITORIOS DEL DECRETO NÚMERO LXIII-53, DEL 30 DE NOVIEMBRE DE 2016 Y PUBLICADO EN EL ANEXO AL PERIÓDICO OFICIAL NÚMERO 148, DEL 13 DE DICIEMBRE DE 2016.
 

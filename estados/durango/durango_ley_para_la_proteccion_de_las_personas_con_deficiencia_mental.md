@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2007-05-06'
 ---
 
 # Ley para la Protección de las Personas con Deficiencia Mental
@@ -252,13 +253,9 @@ El Gobernador Constitucional del Estado, Lic. Maximiliano Silerio Esparza.- El S
 
 DECRETO 229, 59 LEGISLATURA, PERIÓDICO OFICIAL 43, FECHA 1993/11/25.
 
-\--------------------------------------------------------------------------------------------------------------------------------------
-
 DECRETO 339, 60 LEGISLATURA, PERIÓDICO OFICIAL 29, FECHA 1997/10/09.
 
 REFORMA LOS ARTÍCULOS 4, 6, 7, 10, 12, 13, 14, 15, 19 Y 21.
-
-\-------------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 362, LXIII LEGISLATURA, PERIÓDICO OFICIAL No. 36, DE FECHA 6 DE MAYO DE 2007.
 

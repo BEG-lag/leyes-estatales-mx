@@ -4,16 +4,13 @@ slug: durango_ley_de_la_comision_estatal_de_los_derechos_humanos
 kind: ley
 jurisdiction: Durango
 last_reform: '2025-11-16'
-articles: 126
+articles: 127
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20LA%20COMISION%20ESTATAL%20DE%20DERECHOS%20HUMANOS.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
+audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2025-11-16'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Ley de la Comisión Estatal de los Derechos Humanos
@@ -300,7 +297,7 @@ La persona titular de la Presidencia, las personas titulares de las Visitaduría
 
 Asimismo, contarán con fe pública la persona titular del Órgano Interno de Control y las demás personas que sean responsables de las investigaciones iniciadas, sustanciación, resolución y ejecución por la presunta responsabilidad por faltas administrativas en términos de la normatividad aplicable en la materia.
 
-Las declaraciones y hechos a que se refiere el párrafo anterior, se harán constar en el acta circunstanciada que al efecto elaborará el personal que corresponda.
+Las declaraciones y hechos a que se refiere el párrafo anterior, se harán constar en el acta circunstanciada que al efecto elaborará el personal que corresponda.
 
 ### TÍTULO II · DESIGNACIÓN, INTEGRACIÓN Y ORGANIZACIÓN
 
@@ -476,7 +473,7 @@ IX. Dictar las medidas específicas que estime idóneas para el adecuado desempe
 
 X. Promover e implementar acciones de difusión, socialización, sensibilización, concientización, investigación, estudio, enseñanza, capacitación, certificación, respeto, protección y defensa de los derechos humanos;
 
-XI. Nombrar, remover, dirigir y coordinar a las personas servidoras públicas de la Comisión, de acuerdo a la disponibilidad presupuestal, incluidos quienes presten sus servicios en el Órgano Interno de Control con excepción de la persona titular de éste;
+XI. Nombrar, remover, dirigir y coordinar a las personas servidoras públicas de la Comisión, de acuerdo a la disponibilidad presupuestal, incluidos quienes presten sus servicios en el Órgano Interno de Control con excepción de la persona titular de éste;
 
 XII. Dictar las medidas que juzgue convenientes para el mejor desempeño de las funciones y cumplimiento de los fines de la Comisión; así como establecer la creación de las áreas para tal efecto;
 
@@ -1012,7 +1009,7 @@ En lo no previsto por las disposiciones contenidas en este Título, se aplicará
 
 ###### ARTÍCULO 64.
 
-Toda persona, grupo o comunidad podrá, por sí o mediante representante legal, solicitar la intervención de la Comisión por probables violaciones a los derechos humanos.
+Toda persona, grupo o comunidad podrá, por sí o mediante representante legal, solicitar la intervención de la Comisión por probables violaciones a los derechos humanos.
 
 Las solicitudes de intervención de la Comisión podrán ser presentadas por algún familiar, vecinos o cualquier persona que tenga conocimiento de los hechos, inclusive por NNA.
 
@@ -1040,7 +1037,7 @@ Las notificaciones en caso de NNA y personas con discapacidad mental y visual se
 
 ###### ARTÍCULO 67.
 
-La formulación de solicitudes o quejas ante la Comisión no afectará el ejercicio de otros derechos, ni los medios de defensa que conforme a las leyes puedan corresponder a las personas peticionarias o presuntas víctimas; tampoco suspenderán ni interrumpirán sus plazos preclusivos, de prescripción o de caducidad. Esta circunstancia deberá darse a conocer a las personas peticionarias o presuntas víctimas desde el primer contacto que se tenga con las mismas.
+La formulación de solicitudes o quejas ante la Comisión no afectará el ejercicio de otros derechos, ni los medios de defensa que conforme a las leyes puedan corresponder a las personas peticionarias o presuntas víctimas; tampoco suspenderán ni interrumpirán sus plazos preclusivos, de prescripción o de caducidad. Esta circunstancia deberá darse a conocer a las personas peticionarias o presuntas víctimas desde el primer contacto que se tenga con las mismas.
 
 ###### ARTÍCULO 68.
 
@@ -1080,7 +1077,7 @@ La Comisión requerirá a las personas peticionarias, quejosas o probables víct
 
 En el caso de solicitudes con carácter anónimo que no cuente con algún dato de contacto de la persona peticionaria o posible víctima se dictará el acuerdo de archivo correspondiente; con excepción de los casos en que exista temor fundado de que haya represalias contra quien o quienes formulan la solicitud o las probables víctimas, o cuando se trate de violaciones graves acreditadas y/o públicas y notorias, en cuyo caso se radicará queja de oficio.
 
-En el supuesto de recibir una solicitud anónima en la que sí se cuente con algún dato de contacto de la persona peticionaria o posible víctima, se les informará sobre los requisitos que debe contener la solicitud en términos de esta Ley. Si se subsana el anonimato se procederá a valorar el registro de la solicitud como petición. En caso de persistir el anonimato se archivará.
+En el supuesto de recibir una solicitud anónima en la que sí se cuente con algún dato de contacto de la persona peticionaria o posible víctima, se les informará sobre los requisitos que debe contener la solicitud en términos de esta Ley. Si se subsana el anonimato se procederá a valorar el registro de la solicitud como petición. En caso de persistir el anonimato se archivará.
 
 ###### ARTÍCULO 74.
 
@@ -1228,7 +1225,9 @@ Los medios probatorios que se admitan a las partes, así como las que recabe de 
 
 ##### SECCIÓN QUINTA · MEDIDAS PRECAUTORIAS, CAUTELARES Y DE PROTECCIÓN
 
-ARTÍULO 96.- La persona titular de la Presidencia y de las Visitadurías General y Numerarias podrán emitir, dictar y/o requerir a las personas servidoras públicas o autoridades para que adopten medidas precautorias, cautelares y/o de protección ante los probables conductas violatorias de derechos humanos, sin necesidad de que estén comprobadas, constituyendo razón suficiente el que, en caso de ser ciertos, resulte difícil o imposible la reparación del daño causado o la restitución del goce de los derechos humanos.
+###### ARTÍCULO 96.
+
+La persona titular de la Presidencia y de las Visitadurías General y Numerarias podrán emitir, dictar y/o requerir a las personas servidoras públicas o autoridades para que adopten medidas precautorias, cautelares y/o de protección ante los probables conductas violatorias de derechos humanos, sin necesidad de que estén comprobadas, constituyendo razón suficiente el que, en caso de ser ciertos, resulte difícil o imposible la reparación del daño causado o la restitución del goce de los derechos humanos.
 
 ###### ARTÍCULO 97.
 
@@ -1286,7 +1285,7 @@ Las recomendaciones serán públicas y no serán vinculatorias y, en consecuenci
 
 ###### ARTÍCULO 105.
 
-En todo caso, una vez recibida, la autoridad o persona servidora pública de que se trate, informará dentro de los quince días naturales siguientes a su notificación, si acepta o no en lo general dicha recomendación. En caso afirmativo, deberá acreditar el cumplimiento de los puntos recomendatorios dentro de los plazos establecidos para cada uno de ellos, debiendo remitir a la Comisión las pruebas de las acciones realizadas para su cumplimiento. Dicho plazo podrá ser ampliado cuando la naturaleza de los puntos recomendatorios y/o la recomendación en lo general así lo ameriten y la autoridad o persona servidora pública responsable lo justifique.
+En todo caso, una vez recibida, la autoridad o persona servidora pública de que se trate, informará dentro de los quince días naturales siguientes a su notificación, si acepta o no en lo general dicha recomendación. En caso afirmativo, deberá acreditar el cumplimiento de los puntos recomendatorios dentro de los plazos establecidos para cada uno de ellos, debiendo remitir a la Comisión las pruebas de las acciones realizadas para su cumplimiento. Dicho plazo podrá ser ampliado cuando la naturaleza de los puntos recomendatorios y/o la recomendación en lo general así lo ameriten y la autoridad o persona servidora pública responsable lo justifique.
 
 En caso de que la autoridad o persona servidora pública no contesten dentro del plazo para la aceptación en lo general, se tendrán por aceptados todos los puntos recomendatorios y la obligación de darles cumplimiento.
 
@@ -1302,7 +1301,7 @@ Cuando las recomendaciones emitidas no sean aceptadas o cuando a pesar de ser ac
 
 Así mismo, la Comisión dará vista al Congreso la no aceptación o el incumplimiento total de las recomendaciones, para que cite a las autoridades o personas servidoras públicas a comparecer a efecto de que expliquen el motivo de su negativa o falta de cumplimiento, destacándose en la comparecencia correspondiente, la obligatoriedad constitucional de todas las autoridades y personas servidoras públicas de difundir, promover, respetar y garantizar los derechos humanos.
 
-Transcurridos los plazos establecidos en los puntos recomendatorios que hubieran sido aceptadas por la autoridad o persona servidora pública, pero no hubieran sido cumplidas en el plazo previsto, éstas se equipararán a recomendaciones no aceptadas y se procederá darle el trámite ante el Congreso del Estado a que se refiere este artículo.
+Transcurridos los plazos establecidos en los puntos recomendatorios que hubieran sido aceptadas por la autoridad o persona servidora pública, pero no hubieran sido cumplidas en el plazo previsto, éstas se equipararán a recomendaciones no aceptadas y se procederá darle el trámite ante el Congreso del Estado a que se refiere este artículo.
 
 ###### ARTÍCULO 108.
 
@@ -1324,11 +1323,11 @@ III. Que las violaciones a los derechos humanos del quejoso y/o víctima no se h
 
 La Comisión podrá solicitar a las autoridades o personas servidoras públicas vinculadas a las recomendaciones, toda la información que considere necesaria para revisar el cumplimiento de las mismas, así como realizar otras acciones para cerciorarse de ello.
 
-La Comisión revisará la información con que cuente sobre el cumplimiento de las recomendaciones, pudiendo decretar su incumplimiento y solicitar el inicio de investigaciones administrativas individuales en contra de las autoridades o personas servidoras públicas responsables.
+La Comisión revisará la información con que cuente sobre el cumplimiento de las recomendaciones, pudiendo decretar su incumplimiento y solicitar el inicio de investigaciones administrativas individuales en contra de las autoridades o personas servidoras públicas responsables.
 
 ###### ARTÍCULO 111.
 
-Para la determinación sobre el cumplimiento o incumplimiento de las recomendaciones y resoluciones a través de los Mecanismos Alternativos de Solución de Controversias se consultará a las personas agraviadas y/o víctimas, siendo facultad exclusiva de la Comisión la determinación final.
+Para la determinación sobre el cumplimiento o incumplimiento de las recomendaciones y resoluciones a través de los Mecanismos Alternativos de Solución de Controversias se consultará a las personas agraviadas y/o víctimas, siendo facultad exclusiva de la Comisión la determinación final.
 
 ###### ARTÍCULO 112.
 
@@ -1443,8 +1442,6 @@ Dado en el Salón de Sesiones del Honorable Congreso del Estado, en Victoria de 
 DIP. ROSA MARÍA TRIANA MARTÍNEZ PRESIDENTA. DIP. MARISOL CARRILLO QUIROGA SECRETARIA. DIP. FRANCISCO LONDRES BOTELLO CASTRO SECRETARIO.
 
 DECRETO 576, LXIX LEGISLATURA, PERIÓDICO OFICIAL No. 47 DEL 13 DE JUNIO DE 2024.
-
-\--------------------------------------------------------------------------------------------------------------------------------
 
 DECRETO 242, LXX LEGISLATURA, PERIÓDICO OFICIAL No. 92 BIS DEL 16 DE NOVIEMBRE DE 2025.
 

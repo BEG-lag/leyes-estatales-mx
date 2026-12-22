@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-03-08'
 ---
 
 # Ley de Asistencia y Prevención de la Violencia Familiar
@@ -44,7 +45,7 @@ a) Violencia física: Toda agresión en la que se utilice cualquier objeto o arm
 
 b) Violencia psicoemocional: Acción u omisión, consistente en prohibiciones, coacciones, condicionamientos, intimidaciones, insultos, amenazas, humillaciones, indiferencia, chantaje, celotipia, abandono, actitudes devaluatorias, que provoquen en quien las recibe alteración autocognitiva y autovalorativa, que integran su autoestima o alteraciones en alguna esfera o área de la estructura psíquica, entre las que se pueden encontrar la depresión, el aislamiento, la devaluación e incluso el suicidio.
 
-El acto que se compruebe que ha sido realizado con la intención de causar daño a una o a un menor de edad, será́ considerado maltrato emocional en los términos de este inciso.
+El acto que se compruebe que ha sido realizado con la intención de causar daño a una o a un menor de edad, será considerado maltrato emocional en los términos de este inciso.
 
 c) Violencia sexual: A toda acción u omisión que amenaza, pone en riesgo, lesiona o daña la libertad, seguridad, integridad y desarrollo psicosexual de cualquier persona. Se expresa a través de la inducción a presenciar o realizar prácticas sexuales no deseadas o que generen dolor, así como la celotipia para el control, manipulación o dominio de la pareja, entre otros.
 

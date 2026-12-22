@@ -3,13 +3,14 @@ title: Ley Orgánica de la Fiscalía Especializada en Combate a la Corrupción d
 slug: quintana_roo_ley_organica_de_la_fiscalia_especializada_en_combate_a_la_corrupcion_del_estado__0c62505c
 kind: ley
 jurisdiction: Quintana Roo
-last_reform: '2025-12-31'
+last_reform: '2025-12-16'
 articles: 58
 source: https://documentos.congresoqroo.gob.mx/leyes/L330-XVIII-20251216-L1820251216186-Ley-Org-Fiscal%C3%ADa-Especializada.pdf
 publisher: H. Congreso del Estado de Quintana Roo
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2025-12-16'
 ---
 
 # Ley Orgánica de la Fiscalía Especializada en Combate a la Corrupción del Estado de Quintana Roo
@@ -1230,7 +1231,7 @@ Diputada Presidenta: Diputado Secretario:
 
 Lic. Luz Gabriela Mora Castillo. Lic. Saulo Aguilar Bernés.
 
-ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+**ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA**
 
 DECRETO 186 DE LA XVIII LEGISLATURA CONSTITUCIONAL PUBLICADO EN EL PERIÓDICO OFICIAL DEL ESTADO DE QUINTANA ROO EL 16 DE DICIEMBRE DE 2025.
 

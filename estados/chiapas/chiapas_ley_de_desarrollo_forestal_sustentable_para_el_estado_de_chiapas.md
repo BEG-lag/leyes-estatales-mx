@@ -162,7 +162,7 @@ VI. Promover, en la política forestal, acciones afirmativas tendientes a garant
 
 (SE ADICIONA MEDIANTE P. O. NÚM 089 DE FECHA 04 DE FEBRERO DEL 2026.)
 
-VII. Respetar, en el ámbito de la Ley, los derechos de las comunidades indígenas, afromexicanas y equiparables, así́ como el uso y disfrute de sus recursos forestales en los términos de normatividad nacional aplicable y los instrumentos internacionales vinculantes. Fomentando mecanismos de manejo y protección de los ecosistemas forestales de conformidad a sus prácticas y perspectivas; salvaguardando el conocimiento de las mismas; respetando sus derechos de consulta libre, previa e informada y su derecho de conocimiento fundamentado previo, según corresponda.
+VII. Respetar, en el ámbito de la Ley, los derechos de las comunidades indígenas, afromexicanas y equiparables, así como el uso y disfrute de sus recursos forestales en los términos de normatividad nacional aplicable y los instrumentos internacionales vinculantes. Fomentando mecanismos de manejo y protección de los ecosistemas forestales de conformidad a sus prácticas y perspectivas; salvaguardando el conocimiento de las mismas; respetando sus derechos de consulta libre, previa e informada y su derecho de conocimiento fundamentado previo, según corresponda.
 
 ###### Artículo 4.
 
@@ -228,11 +228,11 @@ XXVIII. Establecer y coordinar la estrategia de Protección de los Recursos Fore
 
 (SE REFORMA MEDIANTE P. O. NÚM 089 DE FECHA 04 DE FEBRERO DEL 2026)
 
-XXIX. Contribuir al desarrollo socioeconómico de los pueblos y comunidades indígenas y afromexicanas, así́ como de ejidatarios, comuneros, cooperativas, pequeños propietarios y demás poseedores de recursos forestales.
+XXIX. Contribuir al desarrollo socioeconómico de los pueblos y comunidades indígenas y afromexicanas, así como de ejidatarios, comuneros, cooperativas, pequeños propietarios y demás poseedores de recursos forestales.
 
 (SE ADICIONA MEDIANTE P. O. NÚM 089 DE FECHA 04 DE FEBRERO DEL 2026.)
 
-XXX. Proteger los derechos de los pueblos y comunidades indígenas y afromexicanas, equiparables a los propietarios forestales, así́ como los derechos humanos en lo concerniente a la aplicación de la Ley.
+XXX. Proteger los derechos de los pueblos y comunidades indígenas y afromexicanas, equiparables a los propietarios forestales, así como los derechos humanos en lo concerniente a la aplicación de la Ley.
 
 (SE ADICIONA MEDIANTE P. O. NÚM 089 DE FECHA 04 DE FEBRERO DEL 2026.)
 
@@ -240,7 +240,7 @@ XXXI. Garantizar la participación de la sociedad, incluyendo a los pueblos y co
 
 (SE ADICIONA MEDIANTE P. O. NÚM 089 DE FECHA 04 DE FEBRERO DEL 2026.)
 
-XXXII. Promover el diseño y la aplicación de instrumentos económicos para fomentar el desarrollo forestal, la provisión de servicios ambientales, los conocimientos, innovaciones y prácticas de los pueblos y comunidades indígenas y afromexicanas y locales, acciones de restauración de cuencas y conservación de la biodiversidad, así́ como medidas de prevención, adaptación y mitigación ante el cambio climático.
+XXXII. Promover el diseño y la aplicación de instrumentos económicos para fomentar el desarrollo forestal, la provisión de servicios ambientales, los conocimientos, innovaciones y prácticas de los pueblos y comunidades indígenas y afromexicanas y locales, acciones de restauración de cuencas y conservación de la biodiversidad, así como medidas de prevención, adaptación y mitigación ante el cambio climático.
 
 (SE ADICIONA MEDIANTE P. O. NÚM 089 DE FECHA 04 DE FEBRERO DEL 2026.)
 

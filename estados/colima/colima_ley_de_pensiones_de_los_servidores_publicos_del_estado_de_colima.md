@@ -4,12 +4,13 @@ slug: colima_ley_de_pensiones_de_los_servidores_publicos_del_estado_de_colima
 kind: ley
 jurisdiction: Colima
 last_reform: '2026-10-03'
-articles: 157
+articles: 158
 source: https://congresocol.gob.mx/web/Sistema/uploads/LegislacionEstatal/LeyesEstatales/Pensiones_Servidores_03oct2026.docx
 publisher: H. Congreso del Estado de Colima
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2018-09-28'
 ---
 
 # Ley de Pensiones de los Servidores Públicos del Estado de Colima
@@ -1294,7 +1295,9 @@ Conservación de derecho ante el Instituto derivado de la baja del afiliado
 
 [Derogado] DECRETO 484, P.O. 69, 04 SEPTIEMBRE 2021.
 
-Artículo 78 [Derogado] DECRETO 484, P.O. 69, 04 SEPTIEMBRE 2021.
+###### Artículo 78.
+
+[Derogado] DECRETO 484, P.O. 69, 04 SEPTIEMBRE 2021.
 
 ### TÍTULO QUINTO · DE LAS PRESTACIONES
 

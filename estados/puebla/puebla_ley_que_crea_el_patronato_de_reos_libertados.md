@@ -10,6 +10,7 @@ publisher: Orden Jurídico Poblano (Gobierno del Estado de Puebla)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '1967-09-26'
 ---
 
 # Ley que crea el Patronato de Reos Libertados
@@ -288,7 +289,7 @@ II.- Los demás ingresos que pueda allegarse de instituciones públicas o privad
 
 ## TRANSITORIOS
 
-(De la Ley que crea el Patronato de Reos Libertados, publicada en el Periódico Oficial del Estado de Puebla el día martes 26 de septiembre de 1967, Número 25, Tomo CXCIX).
+**(De la Ley que crea el Patronato de Reos Libertados, publicada en el Periódico Oficial del Estado de Puebla el día martes 26 de septiembre de 1967, Número 25, Tomo CXCIX).**
 
 PRIMERO.- La presente Ley entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

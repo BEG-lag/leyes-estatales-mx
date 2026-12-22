@@ -4,15 +4,13 @@ slug: baja_california_ley_del_registro_publico_de_la_propiedad_y_de_comercio_par
 kind: ley
 jurisdiction: Baja California
 last_reform: '2016-12-30'
-articles: 91
+articles: 92
 source: https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_IV/LEYREGPUB_30DIC2016.DOC
 publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
+congress_last_reform: '2016-12-30'
 ---
 
 # Ley del Registro Público de la Propiedad y de Comercio para el Estado de Baja California
@@ -465,7 +463,9 @@ Los documentos que se presenten y aprueben para su inscripción se incorporarán
 
 *Artículo Reformado*
 
-ARTÍCULO.- 22.- El procedimiento para la inscripción de títulos en el Registro Público será el siguiente:
+###### ARTÍCULO 22.
+
+El procedimiento para la inscripción de títulos en el Registro Público será el siguiente:
 
 I.- Recepción física o electrónica de la solicitud de registro, acompañada del instrumento en el que conste el acto a inscribir, pago de los derechos, generación de una boleta de ingreso y del número de control progresivo correspondiente e invariable de cada acto.
 

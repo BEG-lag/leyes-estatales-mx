@@ -3,13 +3,14 @@ title: Ley que Previene y Combate la Discriminación en el Estado de Chiapas
 slug: chiapas_ley_que_previene_y_combate_la_discriminacion_en_el_estado_de_chiapas
 kind: ley
 jurisdiction: Chiapas
-last_reform: '2018-01-24'
+last_reform: '2020-01-24'
 articles: 76
 source: https://www.congresochiapas.gob.mx/new/Info-Parlamentaria/LEY_0085.pdf?v=NA==
 publisher: H. Congreso del Estado de Chiapas
 captured: '2026-12-19'
-audit: coincide
+audit: publicado
 audit_date: '2026-12-19'
+congress_last_reform: '2018-01-24'
 ---
 
 # Ley que Previene y Combate la Discriminación en el Estado de Chiapas
@@ -1150,7 +1151,7 @@ Juan Sabines Guerrero, Gobernador del Estado.-Noé Castañón León, Secretario 
 
 *REFORMA PUBLICADA EN EL P.O. NÚM. 343-2ª. SECC. TOMO III DE FECHA 24 DE ENERO DE 2018*
 
-**T R A N S I T O R I O S**
+**TRANSITORIOS**
 
 Artículo Primero.- El presente Decreto entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

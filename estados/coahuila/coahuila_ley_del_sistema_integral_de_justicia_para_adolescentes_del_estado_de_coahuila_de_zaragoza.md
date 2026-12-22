@@ -11,7 +11,7 @@ captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 superseded_by: Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes
-audit_note: Tiene cambios posteriores a la ley nacional de la materia (Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes, DOF 2016-06-16), que abrogó las locales. Confirma si rige.
+audit_note: 'La Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes (DOF 16-06-2016, transitorio Segundo) abrogó las leyes estatales de la materia para los hechos ocurridos desde su entrada en vigor. Su congreso la reformó después (última nota del texto: 21-10-2022): confirma qué parte rige, si alguna.'
 ---
 
 # Ley del Sistema Integral de Justicia para Adolescentes del Estado de Coahuila de Zaragoza
@@ -324,7 +324,7 @@ DEFENSA TÉCNICA. Desde el momento de su detención y a lo largo de todo el proc
 
 *REFORMADO, P.O. 27 DE NOVIEMBRE DE 2020) (REFORMADO, P.O. 9 DE AGOSTO DE 2016*
 
-En caso de ser miembros de pueblos indígenas o comunidades afromexicanas, extranjeros, personas sordas, personas mudas, o no sepan leer ni escribir, deberán ser asistidos de oficio y en todos los actos procesales, por un defensor que comprenda plenamente su idioma, lengua, dialecto, así como su cultura o bien, de ser necesario, que su defensor sea auxiliado por un perito traductor o intérprete, asignado por la autoridad correspondiente o designado por el adolescente. Cuando el adolescente alegue ser indígena, se acreditará sólo con su manifestación.
+En caso de ser miembros de pueblos indígenas o comunidades afromexicanas, extranjeros, personas sordas, personas mudas, o no sepan leer ni escribir, deberán ser asistidos de oficio y en todos los actos procesales, por un defensor que comprenda plenamente su idioma, lengua, dialecto, así como su cultura o bien, de ser necesario, que su defensor sea auxiliado por un perito traductor o intérprete, asignado por la autoridad correspondiente o designado por el adolescente. Cuando el adolescente alegue ser indígena, se acreditará sólo con su manifestación.
 
 En todo caso el defensor deberá poseer conocimientos en materia penal, procesal penal y de justicia para adolescentes suficientes para brindarle al adolescente una defensa adecuada. A la persona que designe el adolescente o representantes legales será interrogado durante la instancia, bajo protesta de decir verdad, si cumple con las condiciones anteriores. Igualmente, protestará cumplir el cargo con fidelidad y que le brindará al adolescente una defensa adecuada. Se dejará constancia de todo lo anterior. En caso de que no elija su propio defensor, se le nombrará un defensor público.
 
@@ -358,7 +358,7 @@ DERECHO A SER ESCUCHADO. Todo adolescente tendrá derecho a ser escuchado en cua
 
 *REFORMADO, P.O. 27 DE NOVIEMBRE DE 2020*
 
-El adolescente que no comprenda ni pueda darse a entender en español deberá́ ser provisto gratuitamente de un traductor o interprete a fin de que pueda expresarse en su propia lengua. Incluso si habla o comprende el español, si se trata de un adolescente miembro de un pueblo indígena o comunidad afromexicana, se le nombrará un intérprete en caso de que así lo solicite.
+El adolescente que no comprenda ni pueda darse a entender en español deberá ser provisto gratuitamente de un traductor o interprete a fin de que pueda expresarse en su propia lengua. Incluso si habla o comprende el español, si se trata de un adolescente miembro de un pueblo indígena o comunidad afromexicana, se le nombrará un intérprete en caso de que así lo solicite.
 
 *REFORMADO, P.O. 9 DE AGOSTO DE 2016*
 

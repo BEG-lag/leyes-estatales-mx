@@ -3,7 +3,7 @@ title: Ley de Firma Electrónica para el Estado de Veracruz de Ignacio de la Lla
 slug: veracruz_ley_de_firma_electronica_para_el_estado_de_veracruz_de_ignacio_de_la_llave_y_sus_municipio
 kind: ley
 jurisdiction: Veracruz
-last_reform: '2015-05-25'
+last_reform: '2015-05-26'
 articles: 23
 source: https://www.legisver.gob.mx/leyes/LeyesPDF/FELECTRO250515.pdf
 publisher: H. Congreso del Estado de Veracruz
@@ -313,7 +313,7 @@ Ana Cristina Ledezma López Diputada secretaria Rúbrica.
 
 Por lo tanto, en atención a lo dispuesto por el artículo 49 fracción II de la Constitución Política del Estado, y en cumplimiento del oficio SG/00000689 de las diputadas presidente y secretaria de la Sexagésima Tercera Legislatura del Honorable Congreso del Estado, mando se publique y se le dé cumplimiento. Residencia del Poder Ejecutivo Estatal, a los siete días del mes de mayo del año dos mil quince.
 
-A t e n t a m e n t e Sufragio efectivo. No reelección
+Atentamente Sufragio efectivo. No reelección
 
 Dr. Javier Duarte de Ochoa Gobernador del Estado Rúbrica.
 

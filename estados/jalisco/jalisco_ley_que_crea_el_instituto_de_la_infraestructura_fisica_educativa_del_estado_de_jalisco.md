@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-11-04'
 ---
 
 # Ley que crea el Instituto de la Infraestructura Física Educativa del Estado de Jalisco
@@ -448,13 +449,13 @@ Arturo Zamora Jiménez
 
 (rúbrica)
 
-TRANSITORIOS DEL DECRETO 28403/LXII/2021
+**TRANSITORIOS DEL DECRETO 28403/LXII/2021**
 
 PRIMERO. El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 
 SEGUNDO. A partir de la entrada en vigor del presente decreto, el Poder Ejecutivo del Estado de Jalisco contará con un término de 90 días hábiles para realizar las adecuaciones a los reglamentos y disposiciones administrativas que resulten aplicables, para dar cumplimiento con este decreto.
 
-TRANSITORIOS DEL DECRETO 28723/LXIII/21
+**TRANSITORIOS DEL DECRETO 28723/LXIII/21**
 
 PRIMERO.- El presente decreto entrará en vigor al día siguiente de su publicación en el periódico oficial "El Estado de Jalisco".
 

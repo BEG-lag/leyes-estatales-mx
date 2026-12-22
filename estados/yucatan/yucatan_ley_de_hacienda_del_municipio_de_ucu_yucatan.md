@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2024-12-30'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Hacienda del Municipio de Ucú, Yucatán
@@ -1444,8 +1446,6 @@ VI.- La ocupación de la vía pública, con el objeto de realizar alguna activid
 
 VII.- No proporcionar la información a que se refiere el último párrafo del artículo 28 de esta Ley, en los plazos que establece;
 
-.
-
 ###### Artículo 145.
 
 I. Para las señaladas en las fracciones I y II:
@@ -1548,7 +1548,7 @@ Los subsidios otorgados a los privados se aplicarán, sin excepción alguna, com
 
 Artículo único.- Se abroga la Ley de Hacienda del Municipio de Ucú, Yucatán, publicada en el Diario Oficial del Gobierno del Estado el día 30 de diciembre de 2022 con el Decreto 587.
 
-**T r a n s i t o r i o**
+**Transitorio**
 
 Entrada en vigor
 

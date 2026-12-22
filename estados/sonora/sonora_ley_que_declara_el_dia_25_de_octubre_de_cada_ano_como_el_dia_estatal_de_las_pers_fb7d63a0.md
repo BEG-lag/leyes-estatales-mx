@@ -3,9 +3,10 @@ title: Ley que declara el día 25 de Octubre de cada año, como el "Día Estatal
 slug: sonora_ley_que_declara_el_dia_25_de_octubre_de_cada_ano_como_el_dia_estatal_de_las_pers_fb7d63a0
 kind: ley
 jurisdiction: Sonora
-last_reform: '2020-03-02'
+last_reform: '2015-07-16'
 articles: 1
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/yx_vo4R54zMuNhgIfkp0BG5DTlCNLYy.doc
+source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: publicado

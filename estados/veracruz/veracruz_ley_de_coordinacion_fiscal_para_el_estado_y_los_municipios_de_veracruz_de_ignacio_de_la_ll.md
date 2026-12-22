@@ -10,6 +10,8 @@ publisher: H. Congreso del Estado de Veracruz
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2026-12-17'
+audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Coordinación Fiscal para el Estado y los Municipios de Veracruz de Ignacio de la Llave
@@ -753,10 +755,6 @@ I. Se estimará el impacto relativo del daño en el entorno social de cada munic
 II. Se estimará el impacto relativo del daño ecológico de cada municipio en proporción directa a su longitud de litoral de acuerdo con el Marco Geoestadístico 2015 del INEGI; los municipios costeros de los que no es posible considerar este dato, únicamente se tomará en consideración la información referida a la población.
 
 En tal caso, los factores para tal fin serían:
-
-( ) ( )
-
-\+
 
 \= Factor de distribución al Municipio i-ésimo
 

@@ -3,6 +3,7 @@ title: Ley para la Atención Integral de las Personas con Síndrome de Down en e
 slug: chihuahua_ley_para_la_atencion_integral_de_las_personas_con_sindrome_de_down_en_el_estado__5960f61e
 kind: ley
 jurisdiction: Chihuahua
+last_reform: '2026-11-21'
 articles: 27
 source: https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyesWord/1448.doc
 publisher: H. Congreso del Estado de Chihuahua

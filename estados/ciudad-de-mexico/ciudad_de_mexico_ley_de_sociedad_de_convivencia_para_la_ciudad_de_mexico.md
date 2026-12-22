@@ -8,11 +8,15 @@ articles: 21
 source: https://www.congresocdmx.gob.mx/archivo-422bf09319e7a94c24c4edf72440c62f5c2cc139.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
+congress_last_reform: '2017-10-24'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley de Sociedad de Convivencia para la Ciudad de México
+
+#### CAPÍTULO I · Disposiciones Generales
 
 ###### Artículo 1.
 
@@ -42,7 +46,7 @@ III.- Los parientes consanguíneos en línea recta sin límite de grado o colate
 
 Para los efectos de los demás ordenamientos jurídicos, la Sociedad de Convivencia se regirá, en lo que fuere aplicable, en los términos del concubinato y las relaciones jurídicas que se derivan de este último, se producirán entre los convivientes.
 
-C A P Í T U L O I I D e l R e g i s t r o d e l a S o c i e d a d d e C o n v i v e n c i a
+#### CAPÍTULO II · Del Registro de la Sociedad de Convivencia
 
 ###### Artículo 6.
 
@@ -94,7 +98,7 @@ Con su registro, la Sociedad de Convivencia surtirá efectos contra terceros. Lo
 
 Cualquiera de las personas convivientes puede obtener de la autoridad registradora copia certificada del documento registrado, de sus modificaciones, así como del aviso de terminación previo pago correspondiente de derechos.
 
-C A P Í T U L O I I I D e l o s D e r e c h o s y O b l i g a c i o n e s d e l a S o c i e d a d d e l o s C o n v i v i e n t e s
+#### CAPÍTULO III · De los Derechos y Obligaciones de la Sociedad de los Convivientes
 
 ###### Artículo 12.
 
@@ -120,7 +124,7 @@ Todo conviviente que actúe de buena fe, deberá ser resarcido de los daños y p
 
 En caso de que alguno de las personas convivientes de la Sociedad de Convivencia haya actuado dolosamente al momento de suscribirla, terminará con la sociedad y perderá los derechos generados, y contraerá la obligación de cubrir los daños y perjuicios que ocasione.
 
-C A P Í T U L O I V D e l a T e r m i n a c i ó n d e l a S o c i e d a d d e C o n v i v e n c i a
+#### CAPÍTULO IV · De la Terminación de la Sociedad de Convivencia
 
 ###### Artículo 17.
 
@@ -154,7 +158,7 @@ En caso de terminación de una Sociedad de Convivencia, cualquiera de sus conviv
 
 El Juez competente para conocer y resolver cualquier controversia que se suscite con motivo de la aplicación de esta ley, es el de primera instancia, según la materia que corresponda y de acorde al Código Civil para la Ciudad de México y al Código de Procedimientos Civiles para la Ciudad de México.
 
-A R T Í C U L O S T R A N S I T O R I O S
+## TRANSITORIOS
 
 PRIMERO.- Publíquese en la Gaceta Oficial del Gobierno de la Ciudad de México y para su mayor difusión en el Diario Oficial de la Federación.
 

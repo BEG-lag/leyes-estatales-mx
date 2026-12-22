@@ -4,15 +4,12 @@ slug: zacatecas_ley_de_desarrollo_social_para_el_estado_y_municipios_de_zacateca
 kind: ley
 jurisdiction: Zacatecas
 last_reform: '2026-09-21'
-articles: 86
+articles: 87
 source: https://www.congresozac.gob.mx/65/ley&cual=143&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
-numbering_gaps:
-  missing: 1
-  duplicated: 0
 ---
 
 # Ley de Desarrollo Social para el Estado y Municipios de Zacatecas
@@ -1127,7 +1124,7 @@ La evaluación se llevará a cabo de conformidad a las disposiciones que emita l
 
 *Párrafo adicionado POG 23-03-2013*
 
-Artículos 75
+###### Artículo 75.
 
 El Consejo Estatal podrá emitir convocatorias para que organismos evaluadores independientes, que podrán ser instituciones de educación superior, de investigación científica u organizaciones de la sociedad civil, evalúen la política estatal de desarrollo social.
 
@@ -1279,7 +1276,7 @@ EL SECRETARIO GENERAL DE GOBIERNO
 
 LIC. CARLOS PINTO NÚÑEZ.
 
-ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.
+**ARTÍCULOS TRANSITORIOS DE LOS DECRETOS DE REFORMAS AL PRESENTE ORDENAMIENTO.**
 
 PERIÓDICO OFICIAL DEL GOBIERNO DEL ESTADO (17 DE ENERO DE 2009). PUBLICACIÓN ORIGINAL.
 

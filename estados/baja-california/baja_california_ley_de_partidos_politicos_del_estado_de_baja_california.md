@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+congress_last_reform: '2023-09-02'
 ---
 
 # Ley de Partidos Políticos del Estado de Baja California
@@ -1202,7 +1203,7 @@ Notifíquese, haciéndolo por medio de oficio a las partes y, en su oportunidad,
 
 ARTÍCULO SEGUNDO TRANSITORIO DEL DECRETO No. 244, POR EL QUE SE APRUEBA LA REFORMA DE LOS ARTÍCULOS 3, 4, 5, 8, 9, 12, 16, 19, 20, 23, 26, 37, 40, 42, 48, 49, 54, 55, 63 Y 65; PUBLICADO EN EL PERIÓDICO OFICIAL No. 28, NÚMERO ESPECIAL, TOMO CXXV, DE FECHA 09 DE JUNIO DE 2018, EXPEDIDO POR LA H. XXII LEGISLATURA, SIENDO GOBERNADOR CONSTITUCIONAL EL C. FRANCISCO ARTURO VEGA DE LAMADRID 2013-2019.
 
-ARTÍCULO TRANSITORIO
+**ARTÍCULO TRANSITORIO**
 
 PRIMERO.- La presente reforma entrará en vigor al día siguiente de su publicación en el Periódico Oficial del Estado.
 

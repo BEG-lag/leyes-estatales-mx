@@ -3,7 +3,7 @@ title: Reglamento de la Ley de Educación del Estado de Jalisco en Materia del C
 slug: jalisco_reglamento_de_la_ley_de_educacion_del_estado_de_jalisco_en_materia_del_consejo_e_fdd8d5aa
 kind: reglamento
 jurisdiction: Jalisco
-last_reform: '2013-06-04'
+last_reform: '2013-07-18'
 articles: 12
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Reglamentos/Reglamento%20de%20la%20Ley%20de%20Educaci%C3%B3n%20del%20Estado%20de%20Jalisco%20en%20Materia%20del%20Consejo%20Estatal%20T%C3%A9cnico%20de%20la%20Educaci%C3%B3n.doc
 publisher: H. Congreso del Estado de Jalisco
