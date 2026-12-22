@@ -8,9 +8,12 @@ articles: 40
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Reglamentos/Reglamento%20interior%20de%20Secretaria%20de%20Economia%202023.doc
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2023-12-04'
+pending_reforms:
+- published: '2025-06-26'
+  gazette: Periódico Oficial del Estado de Tamaulipas
 ---
 
 # Reglamento Interior de la Secretaría de Economía del Estado de Tamaulipas

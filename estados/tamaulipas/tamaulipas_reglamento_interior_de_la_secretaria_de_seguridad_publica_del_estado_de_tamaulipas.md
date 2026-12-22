@@ -8,9 +8,12 @@ articles: 57
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Reglamentos/Reglamento%20Interior%20de%20la%20Secretaria%20de%20Seguridad%20Publica%20del%20Estado%20de%20Tamaulipas.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2021-11-09'
+pending_reforms:
+- published: '2025-08-19'
+  gazette: Periódico Oficial del Estado de Tamaulipas
 ---
 
 # Reglamento Interior de la Secretaría de Seguridad Pública del Estado de Tamaulipas

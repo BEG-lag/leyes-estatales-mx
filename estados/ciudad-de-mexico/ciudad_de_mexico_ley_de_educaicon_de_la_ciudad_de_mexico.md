@@ -8,9 +8,12 @@ articles: 150
 source: https://www.congresocdmx.gob.mx/archivo-70417d0683db9612be5cb1823be9899bccbd70ef.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2023-08-04'
+pending_reforms:
+- published: '2026-08-21'
+  gazette: Gaceta Oficial de la Ciudad de México
 ---
 
 # Ley de Educación de la Ciudad de México

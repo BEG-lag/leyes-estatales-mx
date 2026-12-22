@@ -8,9 +8,31 @@ articles: 315
 source: https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_VI/20251010_LEYSALPU-2.DOC
 publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2025-10-10'
+pending_reforms:
+- published: '2026-03-27'
+  gazette: Periódico Oficial del Estado de Baja California
+  decree: '243'
+  in_force: '2026-03-28'
+  articles:
+  - '4'
+  - '7'
+  - '29'
+- published: '2026-03-27'
+  gazette: Periódico Oficial del Estado de Baja California
+  decree: '244'
+  in_force: '2026-03-28'
+  articles:
+  - '4'
+  - '116'
+- published: '2026-03-27'
+  gazette: Periódico Oficial del Estado de Baja California
+  decree: '245'
+  in_force: '2026-03-28'
+  articles:
+  - '116'
 ---
 
 # Ley de Salud Pública para el Estado de Baja California

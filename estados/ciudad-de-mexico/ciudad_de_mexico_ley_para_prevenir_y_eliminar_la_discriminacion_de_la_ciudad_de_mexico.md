@@ -8,9 +8,15 @@ articles: 98
 source: https://www.congresocdmx.gob.mx/archivo-d674f8eefb96d0eeb355688dfc86568f0e8d4c89.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2024-03-27'
+pending_reforms:
+- published: '2026-07-23'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-24'
+  articles:
+  - '13'
 ---
 
 # Ley para Prevenir y Eliminar la Discriminación de la Ciudad de México

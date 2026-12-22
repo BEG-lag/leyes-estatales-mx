@@ -8,9 +8,15 @@ articles: 103
 source: https://legislacion.congresocam.gob.mx/~documents/leyes/ley-de-desarrollo-social-del-estado-de-campeche/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2025-08-08'
+pending_reforms:
+- published: '2026-05-15'
+  gazette: Periódico Oficial del Estado de Campeche
+  decree: '226'
+  articles:
+  - '15'
 ---
 
 # Ley de Desarrollo Social del Estado de Campeche

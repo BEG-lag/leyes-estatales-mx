@@ -8,8 +8,21 @@ articles: 33
 source: https://www.congresocdmx.gob.mx/archivo-91faad1cfcc274a34a1159d40a207029ff6345ba.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2025-10-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-10-25'
+  articles:
+  - '4'
+  - '17'
+  - '23'
+- published: '2025-10-28'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-10-29'
+  articles:
+  - '6'
 ---
 
 # Ley Orgánica del Consejo Económico, Social y Ambiental de la Ciudad de México

@@ -8,9 +8,22 @@ articles: 145
 source: https://www.congresocdmx.gob.mx/archivo-bd57c84c2f87a26a657f851bcb4d83a09d2dfa75.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2024-06-07'
+pending_reforms:
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-12-25'
+  articles:
+  - '6'
+  - '13'
+  - '50'
+  - '51'
+  - '52'
+  - '54'
+  - '55'
+  - '59'
 ---
 
 # Ley de Reconocimiento de los Derechos de las Personas Mayores y del Sistema Integral para su Atención de la Ciudad de México

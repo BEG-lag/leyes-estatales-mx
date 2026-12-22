@@ -8,9 +8,16 @@ articles: 105
 source: https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/legislacion/Leyes/Ley%20de%20Protecci%C3%B3n%20Civil%20del%20Estado-091225.doc
 publisher: H. Congreso del Estado de Jalisco
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2024-10-31'
+pending_reforms:
+- published: '2026-08-15'
+  gazette: Periódico Oficial «El Estado de Jalisco»
+  decree: 30189/LXIV/26
+  articles:
+  - '12'
+  - '38'
 ---
 
 # Ley de Protección Civil del Estado

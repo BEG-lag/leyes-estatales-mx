@@ -8,9 +8,12 @@ articles: 56
 source: https://www.congresocdmx.gob.mx/archivo-5fec5994c4a2961cee65d839496bc2b566ef9f92.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2014-12-18'
+pending_reforms:
+- published: '2026-07-23'
+  gazette: Gaceta Oficial de la Ciudad de México
 ---
 
 # Ley de Prestación de Servicios Inmobiliarios del Distrito Federal

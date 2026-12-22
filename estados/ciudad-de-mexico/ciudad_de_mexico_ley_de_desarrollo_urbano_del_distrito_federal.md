@@ -8,9 +8,23 @@ articles: 138
 source: https://www.congresocdmx.gob.mx/archivo-0f196ec439d71c3ff5a57ffd1b85a720a8f71c8e.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2024-03-15'
+pending_reforms:
+- published: '2025-10-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-10-25'
+  articles:
+  - '3'
+  - '7'
+  - 33 Bis
+  - '37'
+- published: '2026-07-22'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-23'
+  articles:
+  - '59'
 ---
 
 # Ley de Desarrollo Urbano del Distrito Federal

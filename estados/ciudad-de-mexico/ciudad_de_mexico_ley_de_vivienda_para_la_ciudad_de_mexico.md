@@ -8,9 +8,49 @@ articles: 118
 source: https://www.congresocdmx.gob.mx/archivo-6f72067c0037acb3c27f1dc68b5fd3bd06f5f602.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2021-09-02'
+pending_reforms:
+- published: '2025-03-07'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-03-08'
+  articles:
+  - '1'
+  - '19'
+- published: '2025-05-02'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-05-03'
+  articles:
+  - '1'
+  - '3'
+  - '4'
+  - '11'
+  - '13'
+  - '19'
+  - '21'
+  - '24'
+  - '26'
+  - '27'
+  - '34'
+  - '35'
+  - '38'
+  - '50'
+  - '53'
+  - '72'
+- published: '2025-10-27'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-10-28'
+  articles:
+  - '4'
+- published: '2026-07-22'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-23'
+  articles:
+  - '2'
+  - '5'
+  - '67'
+  - '78'
 ---
 
 # Ley de Vivienda para la Ciudad de México

@@ -8,8 +8,11 @@ articles: 44
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-020.pdf
 publisher: Legislatura del Estado de Querétaro
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2025-12-23'
+  gazette: Periódico Oficial del Estado de Querétaro
 ---
 
 # Ley de Firma Electrónica Avanzada para el Estado de Querétaro

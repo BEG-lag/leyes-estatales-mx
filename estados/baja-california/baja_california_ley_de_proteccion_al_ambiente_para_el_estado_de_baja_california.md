@@ -8,9 +8,15 @@ articles: 240
 source: https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_VII/20261127_LEYPROAMBIENTE.DOC
 publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2026-11-27'
+pending_reforms:
+- published: '2026-12-18'
+  gazette: Periódico Oficial del Estado de Baja California
+  decree: '342'
+  articles:
+  - '40'
 ---
 
 # Ley de Protección al Ambiente para el Estado de Baja California

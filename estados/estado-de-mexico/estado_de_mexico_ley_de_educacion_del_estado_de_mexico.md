@@ -8,9 +8,24 @@ articles: 158
 source: https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/doc/leyvig180.docx
 publisher: LEGISTEL, Periódico Oficial Gaceta del Gobierno (Consejería Jurídica del Gobierno del Estado de México)
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2026-06-16'
+pending_reforms:
+- published: '2026-12-17'
+  gazette: Gaceta del Gobierno del Estado de México
+  decree: '399'
+  in_force: '2026-12-18'
+  articles:
+  - '5'
+  - '9'
+  - '10'
+- published: '2026-12-17'
+  gazette: Gaceta del Gobierno del Estado de México
+  decree: '403'
+  in_force: '2026-12-18'
+  articles:
+  - '121'
 ---
 
 # Ley de Educación del Estado de México

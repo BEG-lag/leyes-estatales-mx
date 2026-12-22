@@ -8,8 +8,14 @@ articles: 160
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/desarrollo_forestal_sustentable_para_el_estado_de_nayarit_ley_de-1.docx
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2026-10-26'
+  gazette: Periódico Oficial del Estado de Nayarit
+  in_force: '2026-10-27'
+  articles:
+  - '154'
 ---
 
 # Ley de Desarrollo Forestal Sustentable para el Estado de Nayarit

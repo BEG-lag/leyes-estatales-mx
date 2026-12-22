@@ -8,9 +8,12 @@ articles: 98
 source: https://www.congresocdmx.gob.mx/archivo-d9a88d2cc7a2b0f3d5cf61bd5db2e563584e6c14.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2024-03-27'
+pending_reforms:
+- published: '2026-07-23'
+  gazette: Gaceta Oficial de la Ciudad de México
 ---
 
 # Ley de Acceso de las Mujeres a una Vida Libre de Violencia de la Ciudad de México

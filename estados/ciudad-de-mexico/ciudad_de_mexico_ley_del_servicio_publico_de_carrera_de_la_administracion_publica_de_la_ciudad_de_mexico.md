@@ -8,9 +8,12 @@ articles: 75
 source: https://www.congresocdmx.gob.mx/archivo-5bfbb6efaec3da2b330007b06baa311bd12f6cdc.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2021-02-17'
+pending_reforms:
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
 ---
 
 # Ley del Servicio Público de Carrera de la Administración Pública de la Ciudad de México

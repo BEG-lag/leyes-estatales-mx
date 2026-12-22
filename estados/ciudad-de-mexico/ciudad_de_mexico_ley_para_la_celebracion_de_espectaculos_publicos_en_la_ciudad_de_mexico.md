@@ -8,9 +8,36 @@ articles: 108
 source: https://www.congresocdmx.gob.mx/archivo-0ea260404b62f238091c18bcf0b984d0377f1f21.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2021-03-02'
+pending_reforms:
+- published: '2025-03-25'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-03-26'
+  articles:
+  - '4'
+  - '13'
+  - '42'
+  - '43'
+  - '44'
+  - '45'
+  - '47'
+  - '48'
+  - 48 Bis
+  - 48 Ter
+  - 48 Quater
+  - '82'
+- published: '2026-08-20'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-08-21'
+  articles:
+  - '4'
+  - '12'
+  - '20'
+  - '25'
+  - 55 Ter
+  - 55 Quater
 ---
 
 # Ley para la Celebración de Espectáculos Públicos en la Ciudad de México

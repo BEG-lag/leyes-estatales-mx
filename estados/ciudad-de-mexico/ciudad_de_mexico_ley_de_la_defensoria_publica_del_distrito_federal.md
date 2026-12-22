@@ -8,9 +8,34 @@ articles: 59
 source: https://www.congresocdmx.gob.mx/archivo-3627b210ff94b918e506d0b78341a7faf3ed82c8.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2014-12-18'
+pending_reforms:
+- published: '2026-07-13'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-14'
+  articles:
+  - '1'
+  - '2'
+  - '3'
+  - '7'
+  - '13'
+  - '15'
+  - '21'
+  - '22'
+  - '23'
+  - '24'
+  - '31'
+  - 31 Bis
+  - '33'
+  - '35'
+  - '38'
+  - '39'
+  - '42'
+  - '43'
+  - '53'
+  - '58'
 ---
 
 # Ley de la Defensoría Pública del Distrito Federal

@@ -8,9 +8,21 @@ articles: 157
 source: https://legislacion.congresocam.gob.mx/~documents/leyes/ley-de-derechos-de-ninas-ninos-y-adolescentes/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2026-10-13'
+pending_reforms:
+- published: '2026-10-22'
+  gazette: Periódico Oficial del Estado de Campeche
+  decree: '302'
+  in_force: '2026-10-23'
+  articles:
+  - '4'
+  - 6 Bis
+  - '49'
+  - '81'
+  - '99'
+  - '106'
 ---
 
 # Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de Campeche

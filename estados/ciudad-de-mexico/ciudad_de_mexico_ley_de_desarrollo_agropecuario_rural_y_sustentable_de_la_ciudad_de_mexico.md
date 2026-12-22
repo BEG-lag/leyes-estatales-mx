@@ -8,9 +8,15 @@ articles: 68
 source: https://www.congresocdmx.gob.mx/archivo-40247b4297cba319673492c592468affc67759ed.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2023-06-15'
+pending_reforms:
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-12-25'
+  articles:
+  - '17'
 ---
 
 # Ley de Desarrollo Agropecuario, Rural y Sustentable de la Ciudad de México

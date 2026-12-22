@@ -8,9 +8,15 @@ articles: 167
 source: https://www.congresocdmx.gob.mx/archivo-9d44de8a682f58dce332fe18f5b4e5cfeb9313b7.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2023-06-12'
+pending_reforms:
+- published: '2026-08-21'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-08-22'
+  articles:
+  - '16'
 ---
 
 # Ley de los Derechos de las Personas Jóvenes de la Ciudad de México

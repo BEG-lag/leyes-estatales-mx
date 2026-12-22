@@ -8,9 +8,39 @@ articles: 88
 source: https://www.congresocdmx.gob.mx/archivo-172ca2c9c744523e09d59a87db35f66b5fde63f1.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2023-08-04'
+pending_reforms:
+- published: '2025-12-19'
+  gazette: Gaceta Oficial de la Ciudad de México
+  articles:
+  - '2'
+  - '23'
+  - '31'
+  - 31 Ter
+  - '64'
+  - 66 Ter
+  - '68'
+- published: '2026-07-22'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-23'
+  articles:
+  - '10'
+- published: '2026-07-23'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-24'
+  articles:
+  - '2'
+  - '10'
+  - '19'
+  - '24'
+  - 24 Bis
+- published: '2026-08-21'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-08-22'
+  articles:
+  - '48'
 ---
 
 # Ley de Establecimientos Mercantiles para la Ciudad de México

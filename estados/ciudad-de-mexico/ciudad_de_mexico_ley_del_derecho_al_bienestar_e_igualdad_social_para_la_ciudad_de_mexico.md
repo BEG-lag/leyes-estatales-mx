@@ -8,9 +8,15 @@ articles: 82
 source: https://www.congresocdmx.gob.mx/archivo-c46d2d4d564d9cb3a2f1c8dee9e7c8353860e6f8.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2024-07-15'
+pending_reforms:
+- published: '2026-08-21'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-08-22'
+  articles:
+  - '26'
 ---
 
 # Ley del Derecho al Bienestar e Igualdad Social para la Ciudad de México

@@ -8,9 +8,16 @@ articles: 45
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/128%20Ley%20Regular%20Apertura%20Instalacion%20y%20Funcionamiento%20Casas%20de%20Empeno%2020%20DIC%202024-1.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2024-12-20'
+pending_reforms:
+- published: '2026-12-18'
+  gazette: Periódico Oficial del Estado de Tamaulipas
+  decree: 66-1730
+  in_force: '2027-01-01'
+  articles:
+  - '9'
 ---
 
 # Ley para Regular la Apertura, Instalación y Funcionamiento de las Casas de Empeño en el Estado de Tamaulipas

@@ -8,9 +8,16 @@ articles: 34
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20para%20el%20Reconocimiento%20y%20Atencion%20de%20las%20personas%20LGBTTTI%20Tamaulipas%2020-11-2026.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2026-11-20'
+pending_reforms:
+- published: '2026-12-18'
+  gazette: Periódico Oficial del Estado de Tamaulipas
+  decree: 66-1573
+  in_force: '2026-12-19'
+  articles:
+  - '29'
 ---
 
 # Ley para el Reconocimiento y Atención de las personas LGBTTTI+ para el Estado de Tamaulipas

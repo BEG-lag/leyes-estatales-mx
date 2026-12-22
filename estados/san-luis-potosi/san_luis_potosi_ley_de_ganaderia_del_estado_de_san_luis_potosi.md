@@ -8,9 +8,16 @@ articles: 190
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/06/Ley%20de%20Ganaderia%20del%20Estado%20de%20San%20Luis%20Potosi%20%28al%2004%20de%20junio%20de%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2026-06-04'
+pending_reforms:
+- published: '2026-12-16'
+  gazette: Periódico Oficial del Estado de San Luis Potosí
+  decree: 0694
+  in_force: '2026-12-17'
+  articles:
+  - '13'
 ---
 
 # Ley de Ganaderia del Estado de San Luis Potosi

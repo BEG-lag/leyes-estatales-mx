@@ -8,8 +8,15 @@ articles: 66
 source: https://congresogro.gob.mx/legislacion/organicas/ARCHI/LEY-ORGANICA-DE-LA-FISCALIA-GENERAL-DEL-ESTADO-DE-GUERRERO-500-2024-03-12.pdf
 publisher: H. Congreso del Estado de Guerrero
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2025-12-23'
+  gazette: Periódico Oficial del Estado de Guerrero
+  decree: '287'
+  in_force: '2025-12-24'
+  articles:
+  - '11'
 ---
 
 # Ley Orgánica de la Fiscalía General del Estado de Guerrero. Número 500

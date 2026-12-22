@@ -8,9 +8,16 @@ articles: 29
 source: https://www.congresocdmx.gob.mx/archivo-3e30f80b8de43c3e27eb691eae4798c5e3a12888.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2021-03-27'
+pending_reforms:
+- published: '2026-08-21'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-08-22'
+  articles:
+  - '11'
+  - '12'
 ---
 
 # Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Mediana Empresa del Distrito Federal

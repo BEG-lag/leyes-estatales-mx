@@ -8,9 +8,43 @@ articles: 97
 source: https://www.congresocdmx.gob.mx/archivo-447b663e96d526f9f56288623407ca55f060dbf2.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2023-10-06'
+pending_reforms:
+- published: '2024-12-27'
+  gazette: Gaceta Oficial de la Ciudad de México
+- published: '2025-08-27'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-08-28'
+  articles:
+  - '20'
+- published: '2026-04-09'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-04-10'
+  articles:
+  - '16'
+  - '40'
+- published: '2026-07-06'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-07'
+  articles:
+  - '16'
+  - 29 Bis
+  - '32'
+  - '34'
+- published: '2026-07-13'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-14'
+  exceptions: true
+  articles:
+  - '28'
+- published: '2026-12-16'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-12-17'
+  articles:
+  - '10'
+  - '26'
 ---
 
 # Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México

@@ -8,9 +8,25 @@ articles: 26
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/8c4d40_LEY%20PARA%20LA%20PREVENCI%C3%93N%20Y%20CONTROL%20DEL%20VIRUS%20DE%20INMUNODEFICIENCIA%20HUMANA,%20SINDROME%20DE%20INMUNODEFICIENCIA%20ADQUIRIDA%20Y%20OTRAS%20INFECCIONES%20DE%20TRANSMISI%C3%93N%20SEXUAL%20DEL%20ESTADO%20DE%20YUCAT%C3%81N%20(%C3%9Altima%20ref%2031-07-19).docx
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2019-07-31'
+pending_reforms:
+- published: '2026-10-19'
+  gazette: Diario Oficial del Estado de Yucatán
+  decree: 245/2026
+  in_force: '2026-10-20'
+  articles:
+  - '4'
+  - '8'
+  - '9'
+  - '10'
+  - '11'
+  - 12 Bis
+  - '13'
+  - '19'
+  - '20'
+  - '21'
 ---
 
 # Ley para la Prevención y Control del Virus de Inmunodeficiencia Humana, Sindrome de Inmunodeficiencia Adquirida y Otras Infecciones de Transmisión Sexual del Estado de Yucatán

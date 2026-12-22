@@ -8,9 +8,21 @@ articles: 185
 source: https://www.congresocdmx.gob.mx/archivo-d95b264451de43886e7a13d85d49168d5e4ad4aa.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2022-10-27'
+pending_reforms:
+- published: '2024-12-27'
+  gazette: Gaceta Oficial de la Ciudad de México
+- published: '2025-08-27'
+  gazette: Gaceta Oficial de la Ciudad de México
+- published: '2026-07-13'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-14'
+  articles:
+  - '2'
+  - '100'
+  - '103'
 ---
 
 # Ley de Austeridad, Transparencia en Remuneraciones, Prestaciones y Ejercicio de Recursos de la Ciudad de México

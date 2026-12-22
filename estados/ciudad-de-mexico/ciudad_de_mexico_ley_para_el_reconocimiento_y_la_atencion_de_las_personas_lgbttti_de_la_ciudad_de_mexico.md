@@ -8,9 +8,15 @@ articles: 45
 source: https://www.congresocdmx.gob.mx/archivo-c51be79163848f79345c6f96a2fefd6e1dc39b71.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2024-04-29'
+pending_reforms:
+- published: '2025-03-31'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-04-01'
+  articles:
+  - '4'
 ---
 
 # Ley para el Reconocimiento y la Atención de las Personas Lgbttti+ de la Ciudad de México

@@ -8,9 +8,17 @@ articles: 38
 source: https://www.congresocdmx.gob.mx/archivo-580405570ffb8d71bb8624dd38efb21ee0ac0e49.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2021-04-23'
+pending_reforms:
+- published: '2026-04-09'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-04-10'
+  articles:
+  - '3'
+  - '8'
+  - '38'
 ---
 
 # Ley de Sociedades Mutualistas de la Ciudad de México

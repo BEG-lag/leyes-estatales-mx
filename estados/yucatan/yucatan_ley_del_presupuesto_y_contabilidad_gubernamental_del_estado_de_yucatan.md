@@ -8,9 +8,16 @@ articles: 231
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/4729c4_L-%20PRESU-%20CONT-GUBER%20(%C3%9Altima%20ref-%2026-junio-24).doc
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2024-06-26'
+pending_reforms:
+- published: '2026-12-08'
+  gazette: Diario Oficial del Estado de Yucatán
+  decree: 265/2026
+  in_force: '2027-01-01'
+  articles:
+  - 92 Bis
 ---
 
 # Ley del Presupuesto y Contabilidad Gubernamental del Estado de Yucatán

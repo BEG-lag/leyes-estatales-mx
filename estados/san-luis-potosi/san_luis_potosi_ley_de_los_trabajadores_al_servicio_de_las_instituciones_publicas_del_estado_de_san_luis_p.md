@@ -8,9 +8,16 @@ articles: 209
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/03/Ley%20de%20los%20Trabajadores%20al_Servicio%20de%20las%20Instituciones%20P%C3%BAblicas%20del%20Estado%20%28al%2025%20de%20marzo%20de%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2026-03-25'
+pending_reforms:
+- published: '2026-12-16'
+  gazette: Periódico Oficial del Estado de San Luis Potosí
+  decree: 0693
+  in_force: '2026-12-17'
+  articles:
+  - 36 Ter
 ---
 
 # Ley de los Trabajadores al Servicio de las Instituciones Publicas del Estado de San Luis Potosi

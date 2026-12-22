@@ -8,9 +8,21 @@ articles: 94
 source: https://legislacion.congresocam.gob.mx/~documents/leyes/ley-de-educacion-del-estado-de-campeche-1/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2026-02-27'
+pending_reforms:
+- published: '2026-05-29'
+  gazette: Periódico Oficial del Estado de Campeche
+  decree: '236'
+  in_force: '2026-05-30'
+  articles:
+  - '5'
+  - '11'
+  - 37-3
+  - 37-7
+  - 44-1
+  - 44-2
 ---
 
 # Ley de Educación del Estado de Campeche

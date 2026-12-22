@@ -8,9 +8,12 @@ articles: 43
 source: https://www.congresocdmx.gob.mx/archivo-6325cc9a4d50c48b3eb67b850a3e4e91b443f69f.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2014-11-28'
+pending_reforms:
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
 ---
 
 # Ley de Responsabilidad Patrimonial del Distrito Federal

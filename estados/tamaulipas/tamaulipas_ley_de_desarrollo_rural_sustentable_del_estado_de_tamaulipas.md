@@ -8,9 +8,16 @@ articles: 120
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20de%20Desarrollo%20Rural%20Sustentable%2012-11-2026.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2026-11-12'
+pending_reforms:
+- published: '2026-12-07'
+  gazette: Periódico Oficial del Estado de Tamaulipas
+  decree: 66-1566
+  in_force: '2026-12-08'
+  articles:
+  - 56 Bis
 ---
 
 # Ley de Desarrollo Rural Sustentable del Estado de Tamaulipas

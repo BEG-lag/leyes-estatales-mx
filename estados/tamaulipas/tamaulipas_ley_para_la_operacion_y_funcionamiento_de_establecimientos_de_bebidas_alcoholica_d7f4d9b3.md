@@ -8,9 +8,25 @@ articles: 85
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20para%20la%20Operacion%20y%20Funcionamiento%2016-dic-2025-.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2025-12-16'
+pending_reforms:
+- published: '2026-12-18'
+  gazette: Periódico Oficial del Estado de Tamaulipas
+  decree: 66-1730
+  in_force: '2027-01-01'
+  articles:
+  - '6'
+  - '11'
+  - '14'
+  - '15'
+  - '17'
+  - '21'
+  - '30'
+  - '36'
+  - '40'
+  - '52'
 ---
 
 # Ley para la Operación y Funcionamiento de Establecimientos de Bebidas Alcohólicas para el Estado de Tamaulipas

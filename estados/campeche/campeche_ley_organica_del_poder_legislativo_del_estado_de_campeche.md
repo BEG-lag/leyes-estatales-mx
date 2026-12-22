@@ -8,9 +8,19 @@ articles: 169
 source: https://legislacion.congresocam.gob.mx/~documents/anticorrupcion/ley-organica-poder-legislativo/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2025-05-15'
+pending_reforms:
+- published: '2026-07-27'
+  gazette: Periódico Oficial del Estado de Campeche
+  decree: '263'
+  in_force: '2026-07-28'
+  articles:
+  - '141'
+  - '142'
+  - 145 Bis
+  - 145 Quater
 ---
 
 # Ley Orgánica del Poder Legislativo del Estado de Campeche

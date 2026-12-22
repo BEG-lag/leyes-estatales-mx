@@ -8,9 +8,30 @@ articles: 76
 source: https://legislacion.congresocam.gob.mx/~documents/leyes/ley-de-turismo-del-estado-de-campeche-1/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2025-08-08'
+pending_reforms:
+- published: '2026-03-26'
+  gazette: Periódico Oficial del Estado de Campeche
+  decree: '206'
+  in_force: '2026-03-27'
+  articles:
+  - '5'
+  - 6 Bis
+  - '54'
+  - 54 Bis
+  - 54 Ter
+  - 54 Quater
+  - '64'
+- published: '2026-06-25'
+  gazette: Periódico Oficial del Estado de Campeche
+  decree: '251'
+  in_force: '2026-06-26'
+  articles:
+  - '3'
+  - '14'
+  - '26'
 ---
 
 # Ley de Turismo del Estado de Campeche

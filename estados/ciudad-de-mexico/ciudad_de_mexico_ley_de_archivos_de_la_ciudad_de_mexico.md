@@ -8,8 +8,20 @@ articles: 117
 source: https://www.congresocdmx.gob.mx/archivo-7401f2d984ee0536e874f444c81d1b2f20c05601.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2026-07-13'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-14'
+  articles:
+  - '43'
+  - '70'
+- published: '2026-08-20'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-08-21'
+  articles:
+  - '116'
 ---
 
 # Ley de Archivos de la Ciudad de México

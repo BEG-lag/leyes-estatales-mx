@@ -8,9 +8,29 @@ articles: 24
 source: https://www.congresocdmx.gob.mx/archivo-7af8a3cfc6e581bf7aea5a4774b84acb73824a7a.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2012-05-16'
+pending_reforms:
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-12-25'
+  articles:
+  - '1'
+  - '2'
+  - '3'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  - '9'
+  - '10'
+  - '13'
+  - '15'
+  - '19'
+  - '22'
+  - '23'
+  - '24'
 ---
 
 # Ley del Instituto para la Seguridad de las Construcciones del Distrito Federal

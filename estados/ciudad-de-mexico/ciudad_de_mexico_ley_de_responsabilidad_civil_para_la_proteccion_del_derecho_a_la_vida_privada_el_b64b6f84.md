@@ -8,9 +8,21 @@ articles: 44
 source: https://www.congresocdmx.gob.mx/archivo-020734b421dbff59f4d3fc5c7381375f853b091d.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2014-11-28'
+pending_reforms:
+- published: '2025-10-28'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-10-29'
+  articles:
+  - '1'
+  - '3'
+  - '7'
+  - '28'
+  - '30'
+  - '33'
+  - '34'
 ---
 
 # Ley de Responsabilidad Civil para la Protección del Derecho a la Vida Privada, el Honor y la Propia Imagen en el Distrito Federal

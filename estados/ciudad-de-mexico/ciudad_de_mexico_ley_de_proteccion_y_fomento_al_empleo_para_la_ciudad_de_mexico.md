@@ -8,9 +8,16 @@ articles: 34
 source: https://www.congresocdmx.gob.mx/archivo-8213619d91f2bbbadee1f95db7dd8b76647cc7c6.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2023-06-15'
+pending_reforms:
+- published: '2025-08-27'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-08-28'
+  articles:
+  - '5'
+  - '24'
 ---
 
 # Ley de Protección y Fomento al Empleo para la Ciudad de México

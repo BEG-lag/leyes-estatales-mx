@@ -8,9 +8,15 @@ articles: 26
 source: https://www.congresocdmx.gob.mx/archivo-0596001207d6b3d7225d28d4aacc4c13b5654117.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2022-09-30'
+pending_reforms:
+- published: '2026-07-23'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-24'
+  articles:
+  - '5'
 ---
 
 # Ley para la Donación Altruista de Alimentos de la Ciudad de México

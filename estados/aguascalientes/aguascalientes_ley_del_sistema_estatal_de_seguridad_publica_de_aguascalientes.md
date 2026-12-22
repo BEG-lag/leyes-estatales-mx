@@ -14,6 +14,7 @@ congress_last_reform: '2026-10-21'
 numbering_gaps:
   missing: 0
   duplicated: 1
+audit_note: 'El congreso aprobó el 10-12-2026 el decreto 731, que la reforma. No se pudo confirmar si ya se publicó: revisa el periódico oficial.'
 ---
 
 # Ley del Sistema Estatal de Seguridad Pública de Aguascalientes

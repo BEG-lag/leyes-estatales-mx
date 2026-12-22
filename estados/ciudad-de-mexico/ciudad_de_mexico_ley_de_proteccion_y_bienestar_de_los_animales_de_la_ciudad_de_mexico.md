@@ -8,9 +8,40 @@ articles: 103
 source: https://www.congresocdmx.gob.mx/archivo-d46a311809b989d4bb9b047d991aee2a56a606f2.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2024-09-27'
+pending_reforms:
+- published: '2025-05-02'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-05-03'
+  articles:
+  - '4'
+  - 4 Bis
+  - '35'
+  - '73'
+- published: '2025-06-27'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-06-28'
+  articles:
+  - 10 Bis
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-12-25'
+  articles:
+  - '1'
+  - 4 Bis 1
+  - 16 Bis
+  - '17'
+  - '25'
+  - 27 Bis
+  - 28 Bis
+  - '65'
+- published: '2025-12-30'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-12-31'
+  articles:
+  - '12'
 ---
 
 # Ley de Protección y Bienestar de los Animales de la Ciudad de México

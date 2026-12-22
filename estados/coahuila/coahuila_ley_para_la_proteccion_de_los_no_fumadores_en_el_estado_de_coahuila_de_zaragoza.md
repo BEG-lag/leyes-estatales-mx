@@ -8,8 +8,15 @@ articles: 59
 source: https://congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa147.docx
 publisher: H. Congreso del Estado de Coahuila de Zaragoza
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2026-04-10'
+  gazette: Periódico Oficial del Estado de Coahuila
+  decree: '461'
+  in_force: '2026-04-11'
+  articles:
+  - 33 Bis
 ---
 
 # Ley para la Protección de los No Fumadores en el Estado de Coahuila de Zaragoza

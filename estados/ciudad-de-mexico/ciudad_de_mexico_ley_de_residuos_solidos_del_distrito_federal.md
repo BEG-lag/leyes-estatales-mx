@@ -8,9 +8,50 @@ articles: 95
 source: https://www.congresocdmx.gob.mx/archivo-5e9cfdc1fa63fdf6120fd92f434a3e407d58af30.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2023-04-03'
+pending_reforms:
+- published: '2025-08-27'
+  gazette: Gaceta Oficial de la Ciudad de México
+  articles:
+  - '3'
+  - '6'
+  - '10'
+- published: '2025-10-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-10-25'
+  articles:
+  - '3'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  - 10 Bis
+  - 10 Bis 1
+  - 10 Bis 2
+  - '13'
+  - '15'
+  - 15 Bis
+  - '16'
+  - '20'
+  - '25'
+  - '29'
+  - '31'
+  - '36'
+  - 36 Bis
+  - 36 Quater
+  - '38'
+  - '42'
+  - 42 Ter
+  - '46'
+  - '48'
+  - '51'
+  - '64'
+  - '66'
+  - '70'
+  - '74'
 ---
 
 # Ley de Residuos Sólidos del Distrito Federal

@@ -8,9 +8,19 @@ articles: 46
 source: https://www.congresocdmx.gob.mx/archivo-7cf599f30bd879082e11a4b10416bf40c0ada299.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2022-10-27'
+pending_reforms:
+- published: '2026-07-13'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-14'
+  articles:
+  - '6'
+  - '17'
+  - '21'
+  - '37'
+  - '45'
 ---
 
 # Ley de Operación e Innovación Digital para la Ciudad de México

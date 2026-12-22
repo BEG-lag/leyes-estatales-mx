@@ -8,9 +8,16 @@ articles: 133
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20de%20Cultura%20Fisica%20y%20Deporte%20para%20el%20Estado%2007-12-2026.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2026-12-07'
+pending_reforms:
+- published: '2026-12-18'
+  gazette: Periódico Oficial del Estado de Tamaulipas
+  decree: 66-1571
+  in_force: '2026-12-19'
+  articles:
+  - '12'
 ---
 
 # Ley de Cultura Física y Deporte para el Estado de Tamaulipas

@@ -8,9 +8,23 @@ articles: 107
 source: https://www.congresocdmx.gob.mx/archivo-9f74acb7161683c662d59b2affce2de003e62615.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2024-08-23'
+pending_reforms:
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+- published: '2026-07-13'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-14'
+  exceptions: true
+  articles:
+  - '5'
+  - '10'
+  - '35'
+  - '93'
+  - '103'
+  - '104'
 ---
 
 # Ley Orgánica de la Fiscalía General de Justicia de la Ciudad de México

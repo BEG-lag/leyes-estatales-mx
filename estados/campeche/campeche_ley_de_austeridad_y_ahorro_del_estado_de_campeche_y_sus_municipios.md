@@ -8,9 +8,16 @@ articles: 55
 source: https://legislacion.congresocam.gob.mx/~documents/leyes/ley-de-austeridad-y-ahorro-del-estado-de-campeche-y-sus-municipios/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2025-08-12'
+pending_reforms:
+- published: '2026-03-20'
+  gazette: Periódico Oficial del Estado de Campeche
+  decree: '205'
+  in_force: '2026-03-23'
+  articles:
+  - '42'
 ---
 
 # Ley de Austeridad y Ahorro del Estado de Campeche y sus Municipios

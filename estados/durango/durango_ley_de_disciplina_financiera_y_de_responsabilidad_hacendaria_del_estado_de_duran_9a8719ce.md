@@ -8,9 +8,13 @@ articles: 87
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20DISCIPLINA%20FINANCIERA.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2026-06-07'
+pending_reforms:
+- published: '2026-12-17'
+  gazette: Periódico Oficial del Estado de Durango
+  decree: '543'
 ---
 
 # Ley de Disciplina Financiera y de Responsabilidad Hacendaria del Estado de Durango y sus Municipios

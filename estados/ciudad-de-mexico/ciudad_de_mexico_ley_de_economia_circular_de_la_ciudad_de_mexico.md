@@ -8,9 +8,19 @@ articles: 36
 source: https://www.congresocdmx.gob.mx/archivo-c71c26848cf53394b562a59079d500ce6603d774.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2023-02-28'
+pending_reforms:
+- published: '2026-08-21'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-08-22'
+  articles:
+  - '3'
+  - '4'
+  - '8'
+  - '9'
+  - '28'
 ---
 
 # Ley de Economía Circular de la Ciudad de México

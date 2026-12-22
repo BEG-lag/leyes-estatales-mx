@@ -8,12 +8,20 @@ articles: 772
 source: https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/doc/codvig009.doc
 publisher: LEGISTEL, Periódico Oficial Gaceta del Gobierno (Consejería Jurídica del Gobierno del Estado de México)
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2026-11-24'
 numbering_gaps:
   missing: 5
   duplicated: 0
+pending_reforms:
+- published: '2026-12-17'
+  gazette: Gaceta del Gobierno del Estado de México
+  decree: '400'
+  in_force: '2026-12-18'
+  articles:
+  - '2.202'
+  - 4.46 Bis
 ---
 
 # Código para la Biodiversidad del Estado de México

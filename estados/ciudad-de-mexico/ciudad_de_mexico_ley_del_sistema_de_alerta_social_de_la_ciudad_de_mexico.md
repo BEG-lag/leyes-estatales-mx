@@ -8,9 +8,15 @@ articles: 24
 source: https://www.congresocdmx.gob.mx/archivo-c486121fab5e6569491a98b1de847c7d3c03e161.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2022-10-06'
+pending_reforms:
+- published: '2026-07-13'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-14'
+  articles:
+  - '17'
 ---
 
 # Ley del Sistema de Alerta Social de la Ciudad de México

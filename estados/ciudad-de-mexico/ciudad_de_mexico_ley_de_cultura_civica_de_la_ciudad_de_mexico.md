@@ -8,9 +8,34 @@ articles: 142
 source: https://www.congresocdmx.gob.mx/archivo-2d138a1bf3bd98b883c46c3572754fad44a97a75.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2023-03-01'
+pending_reforms:
+- published: '2025-08-27'
+  gazette: Gaceta Oficial de la Ciudad de México
+  articles:
+  - '3'
+  - 28 Bis
+  - '31'
+  - '32'
+  - '82'
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-12-25'
+  articles:
+  - '26'
+- published: '2026-07-23'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-24'
+  articles:
+  - '44'
+- published: '2026-08-21'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-08-22'
+  articles:
+  - '31'
+  - '32'
 ---
 
 # Ley de Cultura Cívica de la Ciudad de México

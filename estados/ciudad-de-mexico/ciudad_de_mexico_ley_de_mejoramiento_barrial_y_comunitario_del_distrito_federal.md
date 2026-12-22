@@ -8,9 +8,13 @@ articles: 17
 source: https://www.congresocdmx.gob.mx/archivo-f5d50fbcde8ba8aeebb370d7bfb8aaf363c04747.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2022-10-27'
+pending_reforms:
+- published: '2025-04-11'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-04-12'
 ---
 
 # Ley de Mejoramiento Barrial y Comunitario del Distrito Federal

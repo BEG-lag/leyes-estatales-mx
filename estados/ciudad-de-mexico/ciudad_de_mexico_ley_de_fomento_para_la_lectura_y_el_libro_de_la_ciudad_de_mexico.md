@@ -8,9 +8,24 @@ articles: 32
 source: https://www.congresocdmx.gob.mx/archivo-ecfcf0c22d9f5f5147cc158ecda749431408ab95.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2022-05-27'
+pending_reforms:
+- published: '2025-04-11'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-04-12'
+  articles:
+  - 7 Ter
+  - '23'
+- published: '2026-07-23'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-24'
+  articles:
+  - '2'
+  - '4'
+  - '6'
+  - '11'
 ---
 
 # Ley de Fomento para la Lectura y el Libro de la Ciudad de México

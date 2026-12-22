@@ -8,8 +8,13 @@ articles: 97
 source: http://site.legislaturaqueretaro.gob.mx/CloudPLQ/InvEst/Leyes/LEY-ID-043.pdf
 publisher: Legislatura del Estado de Querétaro
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2026-07-03'
+  gazette: Periódico Oficial del Estado de Querétaro
+  articles:
+  - 29 Bis
 ---
 
 # Ley de Obra Pública del Estado de Querétaro

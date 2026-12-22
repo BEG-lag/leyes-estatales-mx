@@ -8,9 +8,15 @@ articles: 83
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20ENTIDADES%20PARAESTATALES.docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2024-12-26'
+pending_reforms:
+- published: '2026-12-17'
+  gazette: Periódico Oficial del Estado de Durango
+  decree: '535'
+  articles:
+  - '42'
 ---
 
 # Ley de Entidades Paraestatales del Estado de Durango

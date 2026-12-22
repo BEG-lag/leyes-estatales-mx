@@ -8,9 +8,23 @@ articles: 30
 source: https://www.congresocdmx.gob.mx/archivo-a31d964c17893a383c03f9708b66b3cac740fa56.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2014-11-28'
+pending_reforms:
+- published: '2026-07-13'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-14'
+  articles:
+  - '2'
+  - '4'
+  - '17'
+  - '22'
+  - '23'
+  - '24'
+  - '27'
+  - '31'
+  - '32'
 ---
 
 # Ley de la Universidad Autónoma de la Ciudad de México

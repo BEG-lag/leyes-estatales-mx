@@ -8,9 +8,26 @@ articles: 153
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/05/Ley%20de%20Proteccion%20a%20los%20Animales%20%28al%2028%20de%20mayo%20de%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2026-05-28'
+pending_reforms:
+- published: '2026-12-16'
+  gazette: Periódico Oficial del Estado de San Luis Potosí
+  decree: 0692
+  in_force: '2026-12-17'
+  articles:
+  - '4'
+  - 95 Bis
+  - 95 Ter
+  - 95 Quáter
+  - 95 Quinquies
+  - 95 Sexties
+  - 95 Septies
+  - 95 Octies
+  - 95 Nonies
+  - 95 Decies
+  - 95 Undecies
 ---
 
 # Ley de Proteccion a los Animales para el Estado de San Luis Potosi

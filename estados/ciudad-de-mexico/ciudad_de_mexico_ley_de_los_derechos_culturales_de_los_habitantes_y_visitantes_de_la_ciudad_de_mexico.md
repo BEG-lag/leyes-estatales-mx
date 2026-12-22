@@ -8,9 +8,12 @@ articles: 43
 source: https://www.congresocdmx.gob.mx/archivo-291885b2ea202aa22a81aba92f2bfebf8a09f96e.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2024-03-27'
+pending_reforms:
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
 ---
 
 # Ley de los Derechos Culturales de los Habitantes y Visitantes de la Ciudad de México

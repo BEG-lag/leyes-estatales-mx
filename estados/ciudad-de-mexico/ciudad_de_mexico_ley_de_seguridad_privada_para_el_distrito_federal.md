@@ -8,9 +8,38 @@ articles: 70
 source: https://www.congresocdmx.gob.mx/archivo-5fd271a8a8d62a47b21b414c89e8b6390a77423a.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2014-12-18'
+pending_reforms:
+- published: '2025-03-31'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-04-01'
+  articles:
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - '10'
+  - '11'
+  - '12'
+  - '13'
+  - '15'
+  - '16'
+  - '24'
+  - '26'
+  - '27'
+  - 37 Bis
+  - '39'
+  - '49'
+  - '52'
+  - '57'
+  - '59'
+  - '62'
+  - '63'
+  - '66'
+  - '68'
 ---
 
 # Ley de Seguridad Privada para el Distrito Federal

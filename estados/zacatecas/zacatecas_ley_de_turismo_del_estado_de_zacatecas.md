@@ -8,8 +8,12 @@ articles: 86
 source: https://www.congresozac.gob.mx/65/ley&cual=217&tipo=doc
 publisher: H. Congreso del Estado de Zacatecas
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2026-09-16'
+  gazette: Periódico Oficial del Estado de Zacatecas
+  decree: '349'
 ---
 
 # Ley de Turismo del Estado de Zacatecas

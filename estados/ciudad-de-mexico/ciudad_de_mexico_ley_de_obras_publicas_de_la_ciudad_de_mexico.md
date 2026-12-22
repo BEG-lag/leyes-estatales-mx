@@ -8,9 +8,21 @@ articles: 85
 source: https://www.congresocdmx.gob.mx/archivo-b3b227a044ef8bd3e6e78b0b38de0f3447a5913f.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2024-03-15'
+pending_reforms:
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-12-25'
+  articles:
+  - '2'
+  - '3'
+  - '8'
+  - '33'
+  - '40'
+  - '54'
+  - '56'
 ---
 
 # Ley de Obras Públicas de la Ciudad de México

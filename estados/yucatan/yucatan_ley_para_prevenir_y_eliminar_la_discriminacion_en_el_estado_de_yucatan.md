@@ -8,9 +8,20 @@ articles: 70
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/7cddaf_LEY%20%20PARA%20PREVENIR%20Y%20ELIMINAR%20LA%20DISCRIMINACI%C3%93N%20EN%20EL%20ESTADO%20DE%20YUCAT%C3%81N%20(%C3%BAltima%20Ref-9-diciembre-20).doc
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2020-12-09'
+pending_reforms:
+- published: '2026-10-19'
+  gazette: Diario Oficial del Estado de Yucatán
+  decree: 245/2026
+  in_force: '2026-10-20'
+  articles:
+  - '4'
+  - '9'
+  - '12'
+  - '17'
+  - '18'
 ---
 
 # Ley para Prevenir y Eliminar la Discriminación en el Estado de Yucatán

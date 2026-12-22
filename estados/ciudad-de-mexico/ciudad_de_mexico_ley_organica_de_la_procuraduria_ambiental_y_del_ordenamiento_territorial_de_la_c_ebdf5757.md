@@ -8,9 +8,16 @@ articles: 69
 source: https://www.congresocdmx.gob.mx/archivo-248a6646e730eaa2e3e4c8257093b6a06beee5d5.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2021-01-14'
+pending_reforms:
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-12-25'
+  articles:
+  - '3'
+  - 34 Bis 7
 ---
 
 # Ley Orgánica de la Procuraduría Ambiental y del Ordenamiento Territorial de la Ciudad de México

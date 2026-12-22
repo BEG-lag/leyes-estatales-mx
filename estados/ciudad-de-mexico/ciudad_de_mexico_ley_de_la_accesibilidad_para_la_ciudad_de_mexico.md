@@ -8,9 +8,24 @@ articles: 20
 source: https://www.congresocdmx.gob.mx/archivo-2349e4582b11e2ba5de8207a87aae5f590471a1f.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2017-01-12'
+pending_reforms:
+- published: '2026-07-23'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-24'
+  articles:
+  - 2 Bis
+  - '3'
+  - '4'
+  - '6'
+  - '8'
+  - '11'
+  - '15'
+  - '17'
+  - '19'
+  - '20'
 ---
 
 # Ley de la Accesibilidad para la Ciudad de México

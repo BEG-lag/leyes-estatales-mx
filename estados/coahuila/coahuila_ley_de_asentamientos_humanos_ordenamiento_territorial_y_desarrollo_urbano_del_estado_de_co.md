@@ -8,9 +8,17 @@ articles: 328
 source: https://congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa261.docx
 publisher: H. Congreso del Estado de Coahuila de Zaragoza
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 audit_note: 'El documento oficial no trae escrito el número del artículo 1: se dedujo por el orden.'
+pending_reforms:
+- published: '2026-12-04'
+  gazette: Periódico Oficial del Estado de Coahuila
+  decree: '560'
+  in_force: '2026-12-05'
+  articles:
+  - '119'
+  - '121'
 ---
 
 # Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado de Coahuila de Zaragoza

@@ -8,9 +8,17 @@ articles: 83
 source: https://www.congresocdmx.gob.mx/archivo-c266806025d4b6d13f399f59a2fc2c4355ec5a5d.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2020-10-12'
+pending_reforms:
+- published: '2025-08-27'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-08-28'
+  articles:
+  - '11'
+  - '20'
+  - '81'
 ---
 
 # Ley del Territorio de la Ciudad de México

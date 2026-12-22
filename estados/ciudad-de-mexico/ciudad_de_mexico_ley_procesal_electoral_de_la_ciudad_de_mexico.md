@@ -8,9 +8,15 @@ articles: 222
 source: https://www.congresocdmx.gob.mx/archivo-7fd3bbe71c1b3b7d2c5d0f84bad0c0e7c3a55ea2.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2023-06-02'
+pending_reforms:
+- published: '2026-07-13'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-14'
+  articles:
+  - '33'
 ---
 
 # Ley Procesal Electoral de la Ciudad de México

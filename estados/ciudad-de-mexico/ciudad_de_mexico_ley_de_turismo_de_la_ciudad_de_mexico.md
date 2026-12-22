@@ -8,9 +8,24 @@ articles: 93
 source: https://www.congresocdmx.gob.mx/archivo-673a5289d50891450c217550e9f561a590bcf88f.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2024-04-04'
+pending_reforms:
+- published: '2025-06-27'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-06-28'
+  articles:
+  - '7'
+  - 60 Bis
+  - 61 Ter
+- published: '2025-12-19'
+  gazette: Gaceta Oficial de la Ciudad de México
+  articles:
+  - 60 Bis
+  - 61 Ter
+  - '76'
+  - 77 Bis
 ---
 
 # Ley de Turismo de la Ciudad de México

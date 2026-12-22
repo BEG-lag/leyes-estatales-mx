@@ -8,9 +8,22 @@ articles: 28
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/373d77_Ley%20del%20Escudo,%20Bandera%20y%20el%20Himno%20Yucateco%20(Ult%20Ref%2004-Sept-2024).doc
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2024-09-04'
+pending_reforms:
+- published: '2026-12-08'
+  gazette: Diario Oficial del Estado de Yucatán
+  decree: 262/2026
+  in_force: '2027-09-01'
+  articles:
+  - '5'
+  - '10'
+  - 10 Bis
+  - '13'
+  - '15'
+  - '20'
+  - '23'
 ---
 
 # Ley del Escudo, la Bandera y el Himno del Estado de Yucatán

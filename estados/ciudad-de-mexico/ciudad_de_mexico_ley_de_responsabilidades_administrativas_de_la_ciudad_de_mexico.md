@@ -8,9 +8,31 @@ articles: 230
 source: https://www.congresocdmx.gob.mx/archivo-94e4e681f6ee477d1fcb67995f7e67fb31489e86.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2022-06-15'
+pending_reforms:
+- published: '2025-08-27'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-08-28'
+  articles:
+  - 63 Bis
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-12-25'
+  articles:
+  - '7'
+- published: '2026-07-13'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-14'
+  articles:
+  - '3'
+  - '34'
+- published: '2026-07-23'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-24'
+  articles:
+  - 64 Bis
 ---
 
 # Ley de Responsabilidades Administrativas de la Ciudad de México

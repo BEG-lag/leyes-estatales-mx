@@ -8,9 +8,18 @@ articles: 297
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20de%20Salud%2007-12-2026.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2026-12-07'
+pending_reforms:
+- published: '2026-12-18'
+  gazette: Periódico Oficial del Estado de Tamaulipas
+  decree: 66-1570
+  in_force: '2026-12-19'
+  articles:
+  - 35 Bis
+  - '205'
+  - '206'
 ---
 
 # Ley de Salud para el Estado de Tamaulipas

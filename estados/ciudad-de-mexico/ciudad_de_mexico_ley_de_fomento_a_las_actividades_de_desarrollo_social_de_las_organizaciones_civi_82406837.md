@@ -8,9 +8,15 @@ articles: 13
 source: https://www.congresocdmx.gob.mx/archivo-c3d68f00f1c32beaf8434dd4ed709cba45d4b256.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2022-11-11'
+pending_reforms:
+- published: '2025-04-11'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-04-12'
+  articles:
+  - '2'
 ---
 
 # Ley de Fomento a las Actividades de Desarrollo Social de las Organizaciones Civiles para el Distrito Federal

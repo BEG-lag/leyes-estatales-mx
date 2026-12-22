@@ -8,9 +8,18 @@ articles: 250
 source: https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_V/20260227_LEYSEGCIUDADANA.DOC
 publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2026-02-27'
+pending_reforms:
+- published: '2026-12-18'
+  gazette: Periódico Oficial del Estado de Baja California
+  decree: '356'
+  articles:
+  - '203'
+  - '205'
+  - 208 Ter
+  - 211 Bis
 ---
 
 # Ley del Sistema Estatal de Seguridad Ciudadana de Baja California

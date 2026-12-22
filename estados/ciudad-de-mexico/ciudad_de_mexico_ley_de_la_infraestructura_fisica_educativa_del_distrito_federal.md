@@ -8,9 +8,12 @@ articles: 33
 source: https://www.congresocdmx.gob.mx/archivo-9e83096e36f718f05155d9950a05923a4b5b2a9c.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2015-11-12'
+pending_reforms:
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
 ---
 
 # Ley de la Infraestructura Física Educativa del Distrito Federal

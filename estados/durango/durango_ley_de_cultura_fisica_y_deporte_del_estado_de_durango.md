@@ -8,9 +8,23 @@ articles: 99
 source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20DE%20CULTURA%20FISICA%20Y%20DEPORTE%20(NUEVA).docx
 publisher: H. Congreso del Estado de Durango
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2023-03-19'
+pending_reforms:
+- published: '2026-12-06'
+  gazette: Periódico Oficial del Estado de Durango
+  decree: '532'
+  articles:
+  - '4'
+- published: '2026-12-06'
+  gazette: Periódico Oficial del Estado de Durango
+  decree: '533'
+  articles:
+  - '24'
+- published: '2026-12-06'
+  gazette: Periódico Oficial del Estado de Durango
+  decree: '534'
 ---
 
 # Ley de Cultura física y Deporte del Estado de Durango

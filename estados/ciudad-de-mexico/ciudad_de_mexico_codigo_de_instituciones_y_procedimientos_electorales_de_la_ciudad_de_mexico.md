@@ -8,9 +8,28 @@ articles: 466
 source: https://www.congresocdmx.gob.mx/archivo-10e1731cd909366e2cf826df6d55a84828f9fc13.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2023-06-02'
+pending_reforms:
+- published: '2026-04-09'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-04-10'
+  articles:
+  - '19'
+  - '20'
+  - '86'
+  - '176'
+  - '213'
+- published: '2026-07-13'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-14'
+  exceptions: true
+  articles:
+  - '4'
+  - 106 Bis
+  - 202 Bis
+  - '215'
 ---
 
 # Código de Instituciones y Procedimientos Electorales de la Ciudad de México

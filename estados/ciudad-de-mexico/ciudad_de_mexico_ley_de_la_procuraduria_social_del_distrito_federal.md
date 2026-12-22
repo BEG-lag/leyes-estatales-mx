@@ -8,9 +8,45 @@ articles: 95
 source: https://www.congresocdmx.gob.mx/archivo-219198f41e1079ba7a024d3460bc25450b4261ff.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2014-11-28'
+pending_reforms:
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-12-25'
+  articles:
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - '7'
+  - '11'
+  - '13'
+  - '14'
+  - '17'
+  - '19'
+  - '22'
+  - '23'
+  - '25'
+  - '27'
+  - '28'
+  - '36'
+  - '41'
+  - '42'
+  - '59'
+  - '61'
+  - '63'
+  - '76'
+  - '82'
+  - '83'
+  - '86'
+  - '87'
+  - '89'
+  - '90'
+  - '92'
+  - '94'
+  - '95'
 ---
 
 # Ley de la Procuraduría Social del Distrito Federal

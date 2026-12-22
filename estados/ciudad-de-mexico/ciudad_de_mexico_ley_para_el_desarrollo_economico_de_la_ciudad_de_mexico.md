@@ -8,9 +8,21 @@ articles: 60
 source: https://www.congresocdmx.gob.mx/archivo-587e03779fe0c778e231271ba40c26c507a944ab.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2023-06-15'
+pending_reforms:
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-12-25'
+  articles:
+  - '3'
+  - '18'
+- published: '2026-08-21'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-08-22'
+  articles:
+  - '3'
 ---
 
 # Ley para el Desarrollo Económico de la Ciudad de México

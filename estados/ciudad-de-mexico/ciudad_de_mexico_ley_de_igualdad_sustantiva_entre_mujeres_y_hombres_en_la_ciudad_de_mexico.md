@@ -8,9 +8,18 @@ articles: 39
 source: https://www.congresocdmx.gob.mx/archivo-0334955cec69ae5815aa9ecf9f21c8e614a15bde.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2022-10-27'
+pending_reforms:
+- published: '2025-08-27'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-08-28'
+  articles:
+  - '5'
+  - '7'
+  - '10'
+  - '23'
 ---
 
 # Ley de Igualdad Sustantiva entre Mujeres y Hombres en la Ciudad de México

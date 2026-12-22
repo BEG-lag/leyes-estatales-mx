@@ -8,9 +8,18 @@ articles: 47
 source: https://www.congresocdmx.gob.mx/archivo-8b8f05f916fa391f9fc476a35e3038b4c693a12a.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2019-12-02'
+pending_reforms:
+- published: '2026-07-13'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-14'
+  articles:
+  - '3'
+  - '11'
+  - '20'
+  - '34'
 ---
 
 # Ley del Sistema Integral de Derechos Humanos de la Ciudad de México

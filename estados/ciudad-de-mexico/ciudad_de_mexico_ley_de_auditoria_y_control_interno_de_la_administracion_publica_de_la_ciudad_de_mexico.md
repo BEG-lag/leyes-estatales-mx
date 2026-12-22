@@ -8,9 +8,20 @@ articles: 54
 source: https://www.congresocdmx.gob.mx/archivo-be7b33b8e3f825e0b580abebffbc4cad80c65e5f.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2021-03-26'
+pending_reforms:
+- published: '2025-08-27'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-08-28'
+  articles:
+  - 13 Bis
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-12-25'
+  articles:
+  - '6'
 ---
 
 # Ley de Auditoría y Control Interno de la Administración Pública de la Ciudad de México

@@ -8,9 +8,22 @@ articles: 106
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/12/Ley%20de%20Turismo%20del%20Estado%20%28al%2015%20de%20diciembre%20de%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2026-12-15'
+pending_reforms:
+- published: '2026-12-16'
+  gazette: Periódico Oficial del Estado de San Luis Potosí
+  decree: 0695
+  in_force: '2026-12-17'
+  articles:
+  - '68'
+- published: '2026-12-16'
+  gazette: Periódico Oficial del Estado de San Luis Potosí
+  decree: 0696
+  in_force: '2026-12-17'
+  articles:
+  - '9'
 ---
 
 # Ley de Turismo del Estado de San Luis Potosi

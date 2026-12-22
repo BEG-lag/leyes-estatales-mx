@@ -11,6 +11,7 @@ captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2025-06-09'
+audit_note: 'El congreso aprobó el 21-05-2026 el decreto 513, que lo reforma. No se pudo confirmar si ya se publicó: revisa el periódico oficial.'
 ---
 
 # Reglamento Interior del Poder Legislativo del Estado de Aguascalientes

@@ -8,9 +8,12 @@ articles: 51
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Reglamentos/Reglamento%20de%20la%20Oficialia%20Electoral%20del%20IETAM%2011022021.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2021-02-11'
+pending_reforms:
+- published: '2025-03-25'
+  gazette: Periódico Oficial del Estado de Tamaulipas
 ---
 
 # Reglamento de la Oficialía Electoral del Instituto Electoral de Tamaulipas

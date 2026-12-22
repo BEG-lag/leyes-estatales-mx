@@ -8,8 +8,15 @@ articles: 180
 source: https://congresogro.gob.mx/legislacion/organicas/ARCHI/LEY-ORGANICA-DEL-PODER-JUDICIAL-DEL-ESTADO-LIBRE-Y-SOBERANO-DE-GUERRERO-NUMERO-129.pdf
 publisher: H. Congreso del Estado de Guerrero
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2024-08-02'
+  gazette: Periódico Oficial del Estado de Guerrero
+  decree: '836'
+  articles:
+  - '71'
+  - 71 Bis
 ---
 
 # Ley Organica del Poder Judicial del Estado Libre y Soberano de Guerrero Numero 129

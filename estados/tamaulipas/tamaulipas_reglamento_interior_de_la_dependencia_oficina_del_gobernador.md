@@ -8,12 +8,15 @@ articles: 120
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Reglamentos/Reglamento%20de%20la%20Oficina%20del%20Gobernador%2015%20de%20nov%202024-%20(2).doc
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2024-11-15'
 numbering_gaps:
   missing: 1
   duplicated: 0
+pending_reforms:
+- published: '2026-05-26'
+  gazette: Periódico Oficial del Estado de Tamaulipas
 ---
 
 # Reglamento Interior de la dependencia Oficina del Gobernador

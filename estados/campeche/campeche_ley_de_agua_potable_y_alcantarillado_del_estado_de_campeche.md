@@ -8,9 +8,17 @@ articles: 128
 source: https://legislacion.congresocam.gob.mx/~documents/leyes/ley-de-agua-potable-y-alcantarillado/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2017-06-05'
+pending_reforms:
+- published: '2026-10-28'
+  gazette: Periódico Oficial del Estado de Campeche
+  decree: '304'
+  in_force: '2026-10-29'
+  articles:
+  - '6'
+  - '114'
 ---
 
 # Ley de Agua Potable y Alcantarillado del Estado de Campeche

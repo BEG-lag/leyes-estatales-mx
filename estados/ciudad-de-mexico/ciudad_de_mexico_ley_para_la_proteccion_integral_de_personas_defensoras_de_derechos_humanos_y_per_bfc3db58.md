@@ -8,9 +8,29 @@ articles: 81
 source: https://www.congresocdmx.gob.mx/archivo-81a1701f21dbb6cd21ae5e6844db94726d0341c0.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2015-08-10'
+pending_reforms:
+- published: '2026-07-13'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-14'
+  articles:
+  - '74'
+  - '75'
+  - '76'
+  - '77'
+  - '78'
+  - '79'
+  - '80'
+- published: '2026-07-23'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-24'
+  articles:
+  - '1'
+  - '3'
+  - '5'
+  - '7'
 ---
 
 # Ley para la Protección Integral de Personas Defensoras de Derechos Humanos y Periodistas del Distrito Federal

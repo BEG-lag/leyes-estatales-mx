@@ -8,9 +8,15 @@ articles: 53
 source: https://www.congresocdmx.gob.mx/archivo-a714fd2ebb506a377ee6f2752638094c1a55d1d8.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2024-03-04'
+pending_reforms:
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-12-25'
+  articles:
+  - '2'
 ---
 
 # Ley de Albergues Privados para Personas Mayores de la Ciudad de México

@@ -8,9 +8,12 @@ articles: 47
 source: https://www.congresocdmx.gob.mx/archivo-f388d1eecb7022661d0cca9cdfd617f517981641.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2012-07-27'
+pending_reforms:
+- published: '2021-08-09'
+  gazette: Gaceta Oficial de la Ciudad de México
 ---
 
 # Ley de Voluntad Anticipada para el Distrito Federal

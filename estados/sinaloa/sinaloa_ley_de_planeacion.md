@@ -11,6 +11,7 @@ captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2017-12-22'
+audit_note: 'El congreso aprobó el 30-07-2026 el decreto 530, que la reforma. No se pudo confirmar si ya se publicó: revisa el periódico oficial.'
 ---
 
 # Ley de Planeación

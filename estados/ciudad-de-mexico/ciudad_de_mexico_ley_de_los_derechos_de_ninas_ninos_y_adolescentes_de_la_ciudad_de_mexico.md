@@ -8,9 +8,49 @@ articles: 164
 source: https://www.congresocdmx.gob.mx/archivo-0198c0e2ce8907ae6d7f12c9f2ec5f74385a6d2b.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2024-07-19'
+pending_reforms:
+- published: '2025-03-31'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-04-01'
+  articles:
+  - 49 Bis
+- published: '2025-04-02'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-04-03'
+  articles:
+  - '6'
+  - '13'
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-12-25'
+  articles:
+  - '13'
+  - '47'
+  - 47 Bis
+  - '58'
+  - '115'
+  - '116'
+- published: '2026-07-23'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-24'
+  articles:
+  - 20 Bis
+  - '34'
+  - '35'
+  - '44'
+- published: '2026-08-20'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-08-21'
+  articles:
+  - '59'
+- published: '2026-08-21'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-08-22'
+  articles:
+  - '47'
 ---
 
 # Ley de los Derechos de Niñas, Niños y Adolescentes de la Ciudad de México

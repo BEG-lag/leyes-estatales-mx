@@ -8,9 +8,12 @@ articles: 52
 source: https://www.congresocdmx.gob.mx/archivo-352196fcae46338556c7fa8fbb5ec822d3cef1db.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2023-12-06'
+pending_reforms:
+- published: '2026-07-23'
+  gazette: Gaceta Oficial de la Ciudad de México
 ---
 
 # Ley de Albergues Públicos y Privados para Niñas y Niños del Distrito Federal

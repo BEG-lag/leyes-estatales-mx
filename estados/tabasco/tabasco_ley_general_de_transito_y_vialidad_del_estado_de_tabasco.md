@@ -8,9 +8,13 @@ articles: 91
 source: https://congresotabasco.gob.mx/wp-content/uploads/2026/05/Ley-General-de-Transito-y-Vialidad-del-Estado-de-Tabasco.pdf
 publisher: H. Congreso del Estado de Tabasco
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2026-05-16'
+pending_reforms:
+- published: '2026-12-19'
+  gazette: Periódico Oficial del Estado de Tabasco
+  decree: '349'
 ---
 
 # Ley General de Tránsito y Vialidad del Estado de Tabasco

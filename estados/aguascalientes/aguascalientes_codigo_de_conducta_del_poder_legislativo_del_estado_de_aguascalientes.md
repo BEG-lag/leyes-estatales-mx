@@ -11,6 +11,7 @@ captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2019-11-11'
+audit_note: 'El congreso aprobó el 10-12-2026 el decreto 737, que lo reforma. No se pudo confirmar si ya se publicó: revisa el periódico oficial.'
 ---
 
 # Código de Conducta del Poder Legislativo del Estado de Aguascalientes

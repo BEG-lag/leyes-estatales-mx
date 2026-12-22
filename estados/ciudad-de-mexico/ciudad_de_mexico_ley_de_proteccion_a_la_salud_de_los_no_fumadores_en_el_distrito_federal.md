@@ -8,9 +8,40 @@ articles: 38
 source: https://www.congresocdmx.gob.mx/archivo-3c087efee58c5289989faf562b71f55f9872e07d.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2019-12-17'
+pending_reforms:
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-12-25'
+  articles:
+  - '1'
+  - 1 Bis
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  - '9'
+  - 9 Bis
+  - 9 Ter
+  - 9 Quater
+  - '10'
+  - '13'
+  - '14'
+  - '15'
+  - '16'
+  - '17'
+  - '18'
+  - '19'
+  - '22'
+  - '23'
+  - '24'
+  - '25'
+  - '31'
 ---
 
 # Ley de Protección a la Salud de los No Fumadores en el Distrito Federal

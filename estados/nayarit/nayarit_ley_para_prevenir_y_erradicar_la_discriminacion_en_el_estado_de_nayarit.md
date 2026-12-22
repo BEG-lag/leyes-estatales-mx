@@ -9,8 +9,14 @@ source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACIO
 source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2026-11-13'
+  gazette: Periódico Oficial del Estado de Nayarit
+  in_force: '2026-11-14'
+  articles:
+  - '18'
 ---
 
 # Ley para Prevenir y Erradicar la Discriminación en el Estado de Nayarit

@@ -11,6 +11,7 @@ captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2026-06-19'
+audit_note: 'El congreso aprobó el 30-07-2026 los decretos 527 y 528 y el 02-09-2026 el decreto 536, que la reforman. No se pudo confirmar si ya se publicaron: revisa el periódico oficial.'
 ---
 
 # Ley de Salud

@@ -8,9 +8,22 @@ articles: 28
 source: https://www.congresocdmx.gob.mx/archivo-7b98766a123a350e6e352eda3d771b3e34a40a0e.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2022-09-30'
+pending_reforms:
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-12-25'
+  articles:
+  - '15'
+- published: '2026-08-20'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-08-21'
+  articles:
+  - '3'
+  - '4'
+  - 12 Bis
 ---
 
 # Ley de Huertos Urbanos de la Ciudad de México

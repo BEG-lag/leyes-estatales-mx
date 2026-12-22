@@ -8,9 +8,19 @@ articles: 41
 source: https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/vig/leyvig024.pdf
 publisher: LEGISTEL, Periódico Oficial Gaceta del Gobierno (Consejería Jurídica del Gobierno del Estado de México)
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2024-04-05'
+pending_reforms:
+- published: '2026-12-17'
+  gazette: Gaceta del Gobierno del Estado de México
+  decree: '410'
+  in_force: '2027-01-01'
+  articles:
+  - '7'
+  - '15'
+  - 16-A
+  - '20'
 ---
 
 # Ley para la Coordinación y Control de Organismos Auxiliares del Estado de México

@@ -8,9 +8,56 @@ articles: 188
 source: https://www.congresocdmx.gob.mx/archivo-a4e6ec3a20c2a98d255a2cd4b621fcf7984e2904.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2023-10-10'
+pending_reforms:
+- published: '2025-05-02'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-05-03'
+  articles:
+  - '68'
+- published: '2025-08-27'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-08-28'
+  articles:
+  - '2'
+  - '19'
+  - '51'
+  - '116'
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-12-25'
+  articles:
+  - '3'
+  - '4'
+  - '5'
+  - '12'
+  - '16'
+  - '68'
+- published: '2026-05-12'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-05-13'
+  articles:
+  - 102 Bis
+  - '108'
+- published: '2026-07-23'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-24'
+  articles:
+  - '4'
+  - '6'
+  - '12'
+  - '19'
+  - '70'
+  - '71'
+  - 99 Bis
+  - '144'
+- published: '2026-08-20'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-08-21'
+  articles:
+  - '172'
 ---
 
 # Ley de Salud de la Ciudad de México

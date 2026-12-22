@@ -8,9 +8,21 @@ articles: 38
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/3e7e84_LEY%20DE%20LA%20FISCAL%C3%8DA%20GENERAL%20DEL%20EDO%20(%C3%BAltima%20reforma%2020-enero-2026).docx
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2026-01-20'
+pending_reforms:
+- published: '2026-12-04'
+  gazette: Diario Oficial del Estado de Yucatán
+  decree: 259/2026
+  in_force: '2026-12-05'
+  articles:
+  - '8'
+  - '26'
+  - '27'
+  - '28'
+  - '29'
+  - '30'
 ---
 
 # Ley de la Fiscalía General del Estado de Yucatán

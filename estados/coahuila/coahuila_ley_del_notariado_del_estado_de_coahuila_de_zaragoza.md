@@ -8,8 +8,16 @@ articles: 194
 source: https://congresocoahuila.gob.mx/transparencia/03/Leyes_Coahuila/coa44.docx
 publisher: H. Congreso del Estado de Coahuila de Zaragoza
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2026-12-04'
+  gazette: Periódico Oficial del Estado de Coahuila
+  decree: '547'
+  in_force: '2026-12-05'
+  articles:
+  - '9'
+  - '32'
 ---
 
 # Ley del Notariado del Estado de Coahuila de Zaragoza

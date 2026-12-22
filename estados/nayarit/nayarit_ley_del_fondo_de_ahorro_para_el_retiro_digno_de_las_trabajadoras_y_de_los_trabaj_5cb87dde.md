@@ -9,8 +9,11 @@ source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACIO
 source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2026-11-27'
+  gazette: Periódico Oficial del Estado de Nayarit
 ---
 
 # Ley del Fondo de Ahorro para el Retiro Digno de las Trabajadoras y de los Trabajadores del Estado Libre y Soberano de Nayarit

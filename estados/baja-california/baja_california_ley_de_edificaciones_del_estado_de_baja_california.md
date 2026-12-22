@@ -8,9 +8,15 @@ articles: 83
 source: https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_VII/20250411_LEYEDIFI.DOC
 publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2025-04-11'
+pending_reforms:
+- published: '2026-12-18'
+  gazette: Periódico Oficial del Estado de Baja California
+  decree: '341'
+  articles:
+  - '2'
 ---
 
 # Ley de Edificaciones del Estado de Baja California

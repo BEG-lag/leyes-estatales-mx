@@ -8,9 +8,16 @@ articles: 115
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20de%20Adquisiones%20para%20la%20administracion%20Publica%2025-06-26.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2026-06-25'
+pending_reforms:
+- published: '2026-12-18'
+  gazette: Periódico Oficial del Estado de Tamaulipas
+  decree: 66-1732
+  in_force: '2026-12-19'
+  articles:
+  - '1'
 ---
 
 # Ley de Adquisiciones para la Administración Pública del Estado de Tamaulipas y sus Municipios

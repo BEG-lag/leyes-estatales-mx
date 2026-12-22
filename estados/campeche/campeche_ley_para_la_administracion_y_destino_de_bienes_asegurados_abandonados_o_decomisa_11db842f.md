@@ -8,9 +8,65 @@ articles: 83
 source: https://legislacion.congresocam.gob.mx/~documents/leyes/ley-para-admon-de-bienes-asegurados-decomisados-abandonados/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2024-10-28'
+pending_reforms:
+- published: '2026-07-29'
+  gazette: Periódico Oficial del Estado de Campeche
+  decree: '261'
+  in_force: '2026-07-30'
+  articles:
+  - '1'
+  - '2'
+  - 3 Bis
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  - '9'
+  - '10'
+  - '12'
+  - '13'
+  - '14'
+  - '16'
+  - '17'
+  - '19'
+  - '20'
+  - '21'
+  - '24'
+  - '25'
+  - '26'
+  - '27'
+  - '28'
+  - '30'
+  - '31'
+  - '32'
+  - '33'
+  - '34'
+  - '35'
+  - '36'
+  - '37'
+  - '38'
+  - '39'
+  - '40'
+  - '41'
+  - '42'
+  - '43'
+  - '45'
+  - '46'
+  - 46 Bis
+  - '64'
+  - '65'
+  - '66'
+  - '68'
+  - '69'
+  - '73'
+  - '74'
+  - '79'
+  - '80'
+  - '83'
 ---
 
 # Ley para la Administración y Destino de Bienes Asegurados, Abandonados o Decomisados y Destino de Bienes Declarados Extintos y de Sanciones Económicas por Hechos de Corrupción para el Estado de Campeche

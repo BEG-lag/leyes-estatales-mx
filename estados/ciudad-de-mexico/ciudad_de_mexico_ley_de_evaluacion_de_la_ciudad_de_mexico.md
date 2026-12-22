@@ -8,9 +8,17 @@ articles: 48
 source: https://www.congresocdmx.gob.mx/archivo-6c86a0d62c49c2df4745ad4acfa7ef51c4cdfc1e.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2021-06-09'
+pending_reforms:
+- published: '2026-07-13'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-14'
+  articles:
+  - '2'
+  - 16 Bis
+  - 16 Ter
 ---
 
 # Ley de Evaluación de la Ciudad de México

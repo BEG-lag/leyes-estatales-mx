@@ -8,9 +8,17 @@ articles: 59
 source: https://www.congreso-hidalgo.gob.mx/biblioteca_legislativa/leyes_cintillo/Ley%20Organica%20del%20Ministerio%20Publico.docx
 publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2026-07-08'
+pending_reforms:
+- published: '2026-12-11'
+  gazette: Periódico Oficial del Estado de Hidalgo
+  decree: '768'
+  articles:
+  - '2'
+  - '22'
+  - '23'
 ---
 
 # Ley Organica del Ministerio Publico

@@ -8,12 +8,43 @@ articles: 109
 source: https://www.congresocdmx.gob.mx/archivo-f980a169b5b94beff221f5aa234d23175d41c037.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2019-09-13'
 numbering_gaps:
   missing: 1
   duplicated: 0
+pending_reforms:
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-12-25'
+  articles:
+  - '2'
+  - '6'
+  - '9'
+  - '15'
+  - '19'
+  - '23'
+  - '24'
+  - '26'
+  - '30'
+  - '31'
+  - '37'
+  - '39'
+  - '43'
+  - '70'
+  - '72'
+  - '74'
+  - '76'
+  - '80'
+  - '81'
+  - '82'
+  - '84'
+  - '85'
+  - '92'
+  - '99'
+  - '100'
+  - '109'
 ---
 
 # Ley de Instituciones de Asistencia Privada para el Distrito Federal

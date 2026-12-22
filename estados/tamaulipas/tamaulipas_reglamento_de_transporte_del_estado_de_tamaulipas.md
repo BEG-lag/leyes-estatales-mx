@@ -8,9 +8,20 @@ articles: 123
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Reglamentos/30_reg_de%20transporte.doc
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2012-02-23'
+pending_reforms:
+- published: '2026-12-14'
+  gazette: Periódico Oficial del Estado de Tamaulipas
+  articles:
+  - '26'
+  - '39'
+  - '95'
+  - '96'
+  - '97'
+  - '106'
+  - '117'
 ---
 
 # Reglamento de Transporte del Estado de Tamaulipas

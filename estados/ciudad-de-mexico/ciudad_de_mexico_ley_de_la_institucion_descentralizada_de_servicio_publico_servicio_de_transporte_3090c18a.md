@@ -8,9 +8,12 @@ articles: 14
 source: https://www.congresocdmx.gob.mx/archivo-c8bf2a6714ab808b26d282082311fc73c3326f5e.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '1956-01-04'
+pending_reforms:
+- published: '2025-10-27'
+  gazette: Gaceta Oficial de la Ciudad de México
 ---
 
 # Ley de la Institución Descentralizada de Servicio Público "Servicio de Transportes Eléctricos del Distrito Federal

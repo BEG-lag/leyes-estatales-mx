@@ -8,9 +8,24 @@ articles: 163
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20de%20Transporte%20del%20Estado%20de%20Tamaulipas%2012-11-2026.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2026-11-12'
+pending_reforms:
+- published: '2026-12-11'
+  gazette: Periódico Oficial del Estado de Tamaulipas
+  decree: 66-1574
+  in_force: '2026-12-12'
+  articles:
+  - '4'
+  - '37'
+  - 91 Bis
+  - '136'
+  - '137'
+  - '138'
+  - '139'
+  - '140'
+  - '141'
 ---
 
 # Ley de Transporte del Estado de Tamaulipas

@@ -8,9 +8,16 @@ articles: 54
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20para%20el%20Desarrollo%20Economico%20y%20la%20Competitividad%2029-09-2026.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2026-09-29'
+pending_reforms:
+- published: '2026-12-18'
+  gazette: Periódico Oficial del Estado de Tamaulipas
+  decree: 66-1572
+  in_force: '2026-12-19'
+  articles:
+  - '32'
 ---
 
 # Ley para el Desarrollo Económico y la Competitividad del Estado de Tamaulipas

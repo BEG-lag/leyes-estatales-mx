@@ -8,9 +8,12 @@ articles: 160
 source: https://www.congresocdmx.gob.mx/archivo-5c4eef20aa5da7f77cdc474be941efec73dc7d22.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2023-06-15'
+pending_reforms:
+- published: '2025-12-19'
+  gazette: Gaceta Oficial de la Ciudad de México
 ---
 
 # Ley del Sistema de Seguridad Ciudadana de la Ciudad de México

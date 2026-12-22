@@ -8,9 +8,12 @@ articles: 66
 source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3512/LSPCPEMG_DL230_REF_15Nov2023.doc
 publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2023-11-15'
+pending_reforms:
+- published: '2026-12-09'
+  gazette: Periódico Oficial del Estado de Guanajuato
 ---
 
 # Ley del Servicio Profesional de Carrera Policial del Estado y Municipios de Guanajuato

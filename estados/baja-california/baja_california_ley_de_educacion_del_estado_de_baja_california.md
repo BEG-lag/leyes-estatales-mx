@@ -8,9 +8,32 @@ articles: 144
 source: https://www.congresobc.gob.mx/Documentos/ProcesoParlamentario/Leyes/TOMO_VI/20260622_LEYEDUCACION.DOC
 publisher: H. Congreso del Estado de Baja California
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2026-06-22'
+pending_reforms:
+- published: '2026-12-18'
+  gazette: Periódico Oficial del Estado de Baja California
+  decree: '344'
+  articles:
+  - 73 Quater
+- published: '2026-12-18'
+  gazette: Periódico Oficial del Estado de Baja California
+  decree: '345'
+  articles:
+  - '28'
+  - '29'
+  - '30'
+- published: '2026-12-18'
+  gazette: Periódico Oficial del Estado de Baja California
+  decree: '347'
+  articles:
+  - '65'
+- published: '2026-12-18'
+  gazette: Periódico Oficial del Estado de Baja California
+  decree: '348'
+  articles:
+  - '50'
 ---
 
 # Ley de Educación del Estado de Baja California

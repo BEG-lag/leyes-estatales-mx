@@ -8,9 +8,49 @@ articles: 285
 source: https://legislacion.congresocam.gob.mx/~documents/leyes/ley-de-salud-para-el-estado-de-campeche-1/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2026-03-04'
+pending_reforms:
+- published: '2026-05-15'
+  gazette: Periódico Oficial del Estado de Campeche
+  decree: '228'
+  in_force: '2026-05-16'
+  articles:
+  - '12'
+  - '37'
+  - 37 Bis
+  - 37 Ter
+- published: '2026-05-28'
+  gazette: Periódico Oficial del Estado de Campeche
+  decree: '233'
+  in_force: '2026-05-29'
+  articles:
+  - '5'
+  - '94'
+  - '209'
+  - 210 Bis
+  - '212'
+- published: '2026-06-08'
+  gazette: Periódico Oficial del Estado de Campeche
+  decree: '239'
+  in_force: '2026-06-09'
+  articles:
+  - 72 Bis
+  - 72 Ter
+  - 72 Quater
+  - 72 Quinquies
+  - 72 Sexies
+  - 72 Septies
+  - 72 Octies
+  - 72 Nonies
+  - 72 Decies
+- published: '2026-06-09'
+  gazette: Periódico Oficial del Estado de Campeche
+  decree: '243'
+  in_force: '2026-06-10'
+  articles:
+  - '117'
 ---
 
 # Ley de Salud para el Estado de Campeche

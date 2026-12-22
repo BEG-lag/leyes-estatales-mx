@@ -8,12 +8,24 @@ articles: 307
 source: https://www.congresocdmx.gob.mx/archivo-ef679acbbf3f25f083e72a593437826b39d742c8.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2021-08-04'
 numbering_gaps:
   missing: 1
   duplicated: 0
+pending_reforms:
+- published: '2025-11-21'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-11-22'
+  articles:
+  - '34'
+  - '103'
+- published: '2025-12-24'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-12-25'
+  articles:
+  - '16'
 ---
 
 # Ley del Notariado para la Ciudad de México

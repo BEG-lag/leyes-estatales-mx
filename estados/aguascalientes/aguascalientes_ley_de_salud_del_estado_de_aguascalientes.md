@@ -11,6 +11,7 @@ captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2026-10-12'
+audit_note: 'El congreso aprobó el 10-12-2026 los decretos 727 y 732, que la reforman. No se pudo confirmar si ya se publicaron: revisa el periódico oficial.'
 ---
 
 # Ley de Salud del Estado de Aguascalientes

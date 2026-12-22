@@ -8,9 +8,16 @@ articles: 92
 source: http://congresosanluis.gob.mx/sites/default/files/unpload/legislacion/leyes/2026/12/Ley%20de%20la%20Persona%20Joven%20para%20el%20Estado%20y%20Municipios%20%28al%2001%20de%20diciembre%20de%202026%29.pdf
 publisher: H. Congreso del Estado de San Luis Potosí
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2026-12-01'
+pending_reforms:
+- published: '2026-12-17'
+  gazette: Periódico Oficial del Estado de San Luis Potosí
+  decree: '0701'
+  in_force: '2026-12-18'
+  articles:
+  - '30'
 ---
 
 # Ley de la Persona Joven para el Estado y Municipios de San Luis Potosi

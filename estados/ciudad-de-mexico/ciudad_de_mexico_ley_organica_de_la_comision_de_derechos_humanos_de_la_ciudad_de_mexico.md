@@ -8,9 +8,19 @@ articles: 135
 source: https://www.congresocdmx.gob.mx/archivo-611a64ec531424b1a2f871baf642ab21ae03262f.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2021-03-02'
+pending_reforms:
+- published: '2026-07-13'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-14'
+  exceptions: true
+  articles:
+  - '2'
+  - '33'
+  - 125 Bis
+  - 125 Ter
 ---
 
 # Ley Orgánica de la Comisión de Derechos Humanos de la Ciudad de México

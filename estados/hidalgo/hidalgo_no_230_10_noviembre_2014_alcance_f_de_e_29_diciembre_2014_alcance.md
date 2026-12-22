@@ -8,9 +8,15 @@ articles: 209
 source: https://www.congreso-hidalgo.gob.mx/biblioteca_legislativa/leyes_cintillo/Ley%20de%20Seguridad%20Publica%20para%20el%20Estado%20de%20Hidalgo.doc
 publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2026-07-08'
+pending_reforms:
+- published: '2026-12-11'
+  gazette: Periódico Oficial del Estado de Hidalgo
+  decree: '768'
+  articles:
+  - '71'
 ---
 
 # Ley de Seguridad Publica para el Estado de Hidalgo

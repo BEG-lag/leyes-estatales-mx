@@ -8,9 +8,12 @@ articles: 95
 source: https://www.congresocdmx.gob.mx/archivo-3fc3ce103074da800388fc41c9dbff8b80a119a0.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2023-05-15'
+pending_reforms:
+- published: '2026-07-23'
+  gazette: Gaceta Oficial de la Ciudad de México
 ---
 
 # Ley de Educación Física y Deporte de la Ciudad de México

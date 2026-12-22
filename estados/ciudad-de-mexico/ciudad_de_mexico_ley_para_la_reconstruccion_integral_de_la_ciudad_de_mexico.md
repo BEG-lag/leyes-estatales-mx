@@ -8,9 +8,12 @@ articles: 42
 source: https://www.congresocdmx.gob.mx/archivo-3ce3dbf8bd8f7f656061bdcc66e72914b6e4800c.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2022-10-27'
+pending_reforms:
+- published: '2024-10-03'
+  gazette: Gaceta Oficial de la Ciudad de México
 ---
 
 # Ley para la Reconstrucción Integral de la Ciudad de México

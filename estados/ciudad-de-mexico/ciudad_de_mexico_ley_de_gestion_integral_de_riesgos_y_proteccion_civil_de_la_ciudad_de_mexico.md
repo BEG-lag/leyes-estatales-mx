@@ -8,9 +8,30 @@ articles: 242
 source: https://www.congresocdmx.gob.mx/archivo-a062bdbea11155fbb5aad9cf49120bb7056af51c.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2023-04-28'
+pending_reforms:
+- published: '2026-07-22'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-23'
+  articles:
+  - '2'
+  - '15'
+  - '96'
+  - '98'
+  - '113'
+  - '210'
+  - '213'
+- published: '2026-08-21'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-08-22'
+  articles:
+  - '2'
+  - '14'
+  - '60'
+  - '66'
+  - '210'
 ---
 
 # Ley de Gestión Integral de Riesgos y Protección Civil de la Ciudad de México

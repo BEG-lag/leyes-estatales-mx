@@ -8,9 +8,12 @@ articles: 32
 source: https://www.congresocdmx.gob.mx/archivo-bb6cc89132e40353c834dafea993ef3647d80ddc.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2014-12-18'
+pending_reforms:
+- published: '2026-11-29'
+  gazette: Gaceta Oficial de la Ciudad de México
 ---
 
 # Ley para Prevenir la Violencia en los Espectáculos Deportivos en el Distrito Federal

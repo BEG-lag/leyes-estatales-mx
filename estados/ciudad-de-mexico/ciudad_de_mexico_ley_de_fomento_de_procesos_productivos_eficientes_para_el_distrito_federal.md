@@ -8,9 +8,12 @@ articles: 44
 source: https://www.congresocdmx.gob.mx/archivo-b685165112df421a78a2912fdac3d259340b896e.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2016-09-15'
+pending_reforms:
+- published: '2022-06-10'
+  gazette: Gaceta Oficial de la Ciudad de México
 ---
 
 # Ley de Fomento de Procesos Productivos Eficientes para el Distrito Federal

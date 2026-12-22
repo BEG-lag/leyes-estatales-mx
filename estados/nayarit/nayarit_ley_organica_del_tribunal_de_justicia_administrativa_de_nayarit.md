@@ -8,8 +8,27 @@ articles: 89
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes_organicas/tribunal_de_justicia_administrativa_de_nayarit_ley_organica_del.docx
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
+pending_reforms:
+- published: '2026-03-06'
+  gazette: Periódico Oficial del Estado de Nayarit
+  in_force: '2026-03-07'
+  articles:
+  - '5'
+  - '10'
+  - '20'
+  - '27'
+  - '61'
+  - '63'
+  - '64'
+  - '65'
+  - 66 Bis
+  - '71'
+  - '73'
+  - 73 Bis
+  - 73 Ter
+  - 73 Quáter
 ---
 
 # Ley Orgánica del Tribunal de Justicia Administrativa de Nayarit

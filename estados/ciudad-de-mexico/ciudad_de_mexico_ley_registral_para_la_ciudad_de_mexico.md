@@ -8,9 +8,15 @@ articles: 105
 source: https://www.congresocdmx.gob.mx/archivo-3d5c5d4fcdffe0ad41990bca5b0c6ed1bba57b5a.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2024-09-27'
+pending_reforms:
+- published: '2025-11-21'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-11-22'
+  articles:
+  - '41'
 ---
 
 # Ley Registral para la Ciudad de México

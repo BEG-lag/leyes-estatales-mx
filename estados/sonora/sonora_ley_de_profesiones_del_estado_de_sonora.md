@@ -9,9 +9,13 @@ source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/zvUkUzvRq
 source_note: El archivo del congreso es el dictamen de la comisión con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
-audit: publicado
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2021-03-05'
+pending_reforms:
+- published: '2025-04-10'
+  gazette: Boletín Oficial del Estado de Sonora
+  decree: '37'
 ---
 
 # Ley de Profesiones del Estado de Sonora

@@ -8,9 +8,21 @@ articles: 62
 source: https://www.congresocdmx.gob.mx/archivo-e2e1da768ca3b7589e42783a15879e827b9e3bf2.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2018-02-26'
+pending_reforms:
+- published: '2026-07-13'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2026-07-14'
+  articles:
+  - '5'
+  - '28'
+  - '30'
+  - '33'
+  - '36'
+  - '43'
+  - '44'
 ---
 
 # Ley para el Desarrollo del Distrito Federal Como Ciudad Digital y del Conocimiento

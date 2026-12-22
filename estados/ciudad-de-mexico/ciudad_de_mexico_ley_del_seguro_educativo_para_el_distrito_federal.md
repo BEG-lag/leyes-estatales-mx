@@ -8,9 +8,18 @@ articles: 6
 source: https://www.congresocdmx.gob.mx/archivo-f6e0c6a83fa83f9bf2b37b3858abefb516115b3b.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2014-11-28'
+pending_reforms:
+- published: '2025-10-30'
+  gazette: Gaceta Oficial de la Ciudad de México
+  in_force: '2025-10-31'
+  articles:
+  - '1'
+  - '2'
+  - '3'
+  - '4'
 ---
 
 # Ley del Seguro Educativo para el Distrito Federal

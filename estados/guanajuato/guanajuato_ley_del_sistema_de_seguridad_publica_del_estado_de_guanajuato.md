@@ -8,9 +8,12 @@ articles: 249
 source: https://congreso-gto.s3.amazonaws.com/uploads/reforma/word/3728/58af5c0e-5c0d-43fa-bc3e-7aeb3b2e9e56.doc
 publisher: H. Congreso del Estado de Guanajuato
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2026-07-08'
+pending_reforms:
+- published: '2026-12-09'
+  gazette: Periódico Oficial del Estado de Guanajuato
 ---
 
 # Ley del Sistema de Seguridad Pública del Estado de Guanajuato

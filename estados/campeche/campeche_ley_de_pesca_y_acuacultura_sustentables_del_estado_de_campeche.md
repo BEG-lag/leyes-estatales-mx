@@ -8,9 +8,17 @@ articles: 69
 source: https://legislacion.congresocam.gob.mx/~documents/leyes/ley-de-pesca-del-estado/?layout=file
 publisher: H. Congreso del Estado de Campeche
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2025-10-22'
+pending_reforms:
+- published: '2026-03-12'
+  gazette: Periódico Oficial del Estado de Campeche
+  decree: '202'
+  in_force: '2026-03-13'
+  articles:
+  - '4'
+  - '19'
 ---
 
 # Ley de Pesca y Acuacultura Sustentables del Estado de Campeche

@@ -8,9 +8,16 @@ articles: 116
 source: https://www.congresotamaulipas.gob.mx/Parlamentario/Archivos/Leyes/Ley%20de%20Turismo%20del%20Estado%20de%20Tam%2006-julio-2026.docx
 publisher: H. Congreso del Estado de Tamaulipas
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2026-07-06'
+pending_reforms:
+- published: '2026-11-20'
+  gazette: Periódico Oficial del Estado de Tamaulipas
+  decree: 66-1462
+  in_force: '2026-11-21'
+  articles:
+  - '3'
 ---
 
 # Ley de Turismo del Estado de Tamaulipas
