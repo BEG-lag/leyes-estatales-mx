@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California Sur
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
+audit_note: La Ley de Responsabilidades Administrativas del Estado y Municipios de Baja California Sur (Boletín Oficial, 27-06-2017) la abrogó, salvo el Título Segundo, sobre juicio político y declaración de procedencia, que sigue «en tanto se expide una nueva ley en la materia».
 ---
 
 # Ley de Responsabilidades de los Servidores Públicos del Estado y de los Municipios de Baja California Sur

@@ -11,6 +11,7 @@ captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2023-11-28'
+audit_note: 'La Consejería Jurídica de la Ciudad de México la da por abrogada en la Gaceta Oficial del 18-07-2024, por la Ley Ambiental de la Ciudad de México. No se leyó la cláusula: confirma cuál rige.'
 ---
 
 # Ley Ambiental de Protección a la Tierra en la Ciudad de México

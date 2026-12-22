@@ -11,6 +11,7 @@ captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2006-10-07'
+audit_note: La Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del estado (Periódico Oficial, 31-12-2022) la abrogó, pero esa ley fue invalidada para Colima, Cuauhtémoc, Villa de Álvarez y Comala. No se sabe si eso le devolvió vigencia a ésta en esos municipios.
 ---
 
 # Ley de Zonas Metropolitanas del Estado de Colima

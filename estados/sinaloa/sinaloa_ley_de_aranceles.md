@@ -11,7 +11,7 @@ captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '1977-10-31'
-audit_note: 'Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
+audit_note: 'La Ley de Aranceles para los Abogados del Estado de Sinaloa (decreto 685, Periódico Oficial, 06-10-2021) abrogó la publicada el 31-10-1977. Este texto tiene esa fecha, pero se llama Ley de Aranceles del Estado de Sinaloa y también regula a otros profesionistas: confirma qué parte rige. Las tablas de tarifas pueden tener importes desalineados: confírmalos en el documento oficial.'
 ---
 
 # Ley de Aranceles

@@ -11,6 +11,7 @@ captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2015-04-17'
+audit_note: La Ley para la Protección y Defensa de los Derechos de Niñas, Niños y Adolescentes del estado (Periódico Oficial, 17-04-2015) la abrogó, salvo lo que se refiere a la estructura y atribuciones de la Procuraduría, que siguen hasta que se expida su ley orgánica. Falta confirmar si ya se expidió.
 ---
 
 # Ley de Protección y Defensa de los Derechos de los Menores y la Familia en el Estado de Baja California
