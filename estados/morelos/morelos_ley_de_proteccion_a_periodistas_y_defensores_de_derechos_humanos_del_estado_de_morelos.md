@@ -15,91 +15,9 @@ congress_last_reform: '2024-10-30'
 
 # Ley de Protección a Periodistas y Defensores de Derechos Humanos del Estado de Morelos
 
-###### Artículo 1o.
+###### Artículo 1.
 
-En los Estados Unidos Mexicanos todas las personas gozarán de los derechos humanos reconocidos en esta Constitución y en los tratados internacionales de los que el Estado Mexicano sea parte, así como de las garantías para su protección, cuyo ejercicio no podrá restringirse ni suspenderse, salvo en los casos y bajo las condiciones que esta Constitución establece.
-
-Las normas relativas a los derechos humanos se interpretarán de conformidad con esta Constitución y con los tratados internacionales de la materia favoreciendo en todo tiempo a las personas la protección más amplia.
-
-Todas las autoridades, en el ámbito de sus competencias, tienen la obligación de promover, respetar, proteger y garantizar los derechos humanos de conformidad con los principios de universalidad, interdependencia, indivisibilidad y progresividad. En consecuencia, el Estado deberá prevenir, investigar, sancionar y reparar las violaciones a los derechos humanos, en los términos que establezca la ley.
-
-Queda prohibida toda discriminación motivada por origen étnico o nacional, el género, la edad, las discapacidades, la condición social, las condiciones de salud, la religión, las opiniones, las preferencias sexuales, el estado civil o cualquier otra que atente contra la dignidad humana y tenga por objeto anular o menoscabar los derechos y libertades de las personas”.
-
-Conforme a esta disposición, la presente Ley establece como principios rectores el principio pro persona, complementariedad, la debida diligencia, integralidad, indivisibilidad e interdependencia, progresividad, dignidad e igualdad y no discriminación, ello con el fin de fortalecer la labor de protección de periodistas y defensores de derechos humanos, obligando a las autoridades de los tres niveles de gobierno, a regirse y respetar estos principios.
-
-Destaca en la presente iniciativa que en la aplicación e interpretación de la Ley, prevalecerá el principio pro persona, es decir, favoreciendo en todo tiempo la protección más amplia y favorable a la persona, el cual nuestro máximo tribunal ha resuelto:
-
-“PRINCIPIO PRO PERSONA. CRITERIO DE SELECCIÓN DE LA NORMA DE DERECHO FUNDAMENTAL APLICABLE. De conformidad con el texto vigente del artículo 1o. constitucional, modificado por el decreto de reforma constitucional publicado en el Diario Oficial de la Federación el 10 de junio de 2011, en materia de derechos fundamentales, el ordenamiento jurídico mexicano tiene dos fuentes primigenias: a) los derechos fundamentales reconocidos en la Constitución Política de los Estados Unidos Mexicanos; y, b) todos aquellos derechos humanos establecidos en tratados internacionales de los que el Estado mexicano sea parte. Consecuentemente, las normas provenientes de ambas fuentes, son normas supremas del ordenamiento jurídico mexicano. Esto implica que los valores, principios y derechos que ellas materializan deben permear en todo el orden jurídico, obligando a todas las autoridades a su aplicación y, en aquellos casos en que sea procedente, a su interpretación. Ahora bien, en el supuesto de que un mismo derecho fundamental esté reconocido en las dos fuentes supremas del ordenamiento jurídico, a saber, la Constitución y los tratados internacionales, la elección de la norma que será aplicable -en materia de derechos humanos-, atenderá a criterios que favorezcan al individuo o lo que se ha denominado principio pro persona, de conformidad con lo dispuesto en el segundo párrafo del artículo 1o. constitucional. Según dicho criterio interpretativo, en caso de que exista una diferencia entre el alcance o la protección reconocida en las normas de estas distintas fuentes, deberá prevalecer aquella que represente una mayor protección para la persona o que implique una menor restricción. En esta lógica, el catálogo de derechos fundamentales no se encuentra limitado a lo prescrito en el texto constitucional, sino que también incluye a todos aquellos derechos que figuran en los tratados internacionales ratificados por el Estado mexicano”.
-
-Partiendo del respeto a la disposición establecida en el artículo 6º constitucional que a la letra dice:
-
-“Artículo 6o. La manifestación de las ideas no será objeto de ninguna inquisición judicial o administrativa, sino en el caso de que ataque a la moral, los derechos de tercero, provoque algún delito, o perturbe el orden público; el derecho de réplica será ejercido en los términos dispuestos por la ley. El derecho a la información será garantizado por el Estado”.
-
-Asimismo, los diputados que suscribimos la presente iniciativa reconocemos la participación fundamental de los integrantes del Mecanismo de Protección a los Periodistas del Estado de Morelos, en especial de la Comisión Independiente de Derechos Humanos, el Foro de Periodistas del Estado de Morelos y los representantes de los poderes y dependencias del Poder Ejecutivo en el desarrollo, análisis y actualización del Protocolo que hoy fructifica en esta iniciativa de Ley, por lo que agradecemos y reconocemos el trabajo e interés de representantes y activistas de estos sectores.
-
-De igual manera, reconocemos la participación fundamental de los integrantes del Mecanismo de Protección a los Periodistas del Estado de Morelos, en especial de la Comisión Independiente de Derechos Humanos, el Foro de Periodistas del Estado de Morelos y los representantes de los poderes y dependencias del Poder Ejecutivo en el desarrollo, análisis y actualización del Protocolo que hoy fructifica en esta iniciativa de Ley, la cual tiene como propósito principal impulsar el derecho humano a la libertad de expresión y la protección de los derechos de quienes se dedican a la labor de informar y de las personas defensoras de derechos humanos, por lo que agradecemos y reconocemos el trabajo e interés de representantes y activistas de estos sectores.
-
-La presente iniciativa se compone de cincuenta y cuatro artículos divididos en once capítulos de la siguiente manera:
-
-#### CAPÍTULO PRIMERO · DISPOSICIONES GENERALES
-
-#### CAPÍTULO SEGUNDO · DE LOS PRINCIPIOS RECTORES
-
-#### CAPÍTULO TERCERO · DEL MECANISMO
-
-#### CAPÍTULO CUARTO · DE LAS ATRIBUCIONES DE LOS INTEGRANTES DEL MECANISMO
-
-#### CAPÍTULO QUINTO · DEL PROCEDIMIENTO DE ACTIVACIÓN
-
-#### CAPÍTULO SEXTO · DE LAS MEDIDAS DE PROTECCIÓN
-
-#### CAPÍTULO SÉPTIMO · DEL PROCEDIMIENTO PARA LA TERMINACIÓN DE LAS ACTIVACIONES. CAPÍTULO OCTAVO
-
-DE LOS MEDIOS DE IMPUGNACIÓN
-
-#### CAPÍTULO NOVENO · DEL RECURSO DE INCONFORMIDAD
-
-#### CAPÍTULO DÉCIMO · DE LA CAPACITACIÓN
-
-#### CAPÍTULO DÉCIMO PRIMERO · DE LAS SOLICITUDES DE ACCESO A LA INFORMACIÓN
-
-Así, en el Capítulo Primero, Disposiciones Generales, se establece que las disposiciones de esta Ley son de interés público e interés social, así como el objeto de la misma, que es establecer el mecanismo de protección para periodistas y personas defensoras de derechos; el glosario de términos, con el fin de que se definan el significado de los conceptos que se utilizan en la misma y sea de mayor comprensión para su aplicación.
-
-En el Capítulo Segundo, De los Principios Rectores, se establece que en la aplicación e interpretación de la Ley prevalecerá el principio pro persona, entendiendo a éste como la protección más amplia y favorable a la persona o la de menor restricción.
-
-En el Capítulo Tercero, Del Mecanismo, se establece que el Mecanismo de Protección a Periodistas y Personas Defensoras de Derechos Humanos se integrará por el Comité Consultivo y el Subcomité Técnico de Evaluación, así como la forma en que se integrarán.
-
-En el Capítulo Cuarto, De las Atribuciones de los integrantes del Mecanismo, se establecen las atribuciones de cada una de las dependencias que integran el Mecanismo, así como de los representantes de los periodistas y Defensores de Derechos Humanos, ello con el fin de dar claridad a las atribuciones de cada uno.
-
-En el Capítulo Quinto, Del Procedimiento de Activación, se establece el procedimiento que deberá seguir la parte peticionaria para solicitar la activación del Mecanismo, así como las acciones que deberán llevar a cabo los integrantes del Mecanismo para atender y en su caso acordar las medidas necesarias para la protección del peticionario, realizando el análisis de riesgo del caso para implementar las medidas urgentes que se requieran.
-
-En el Capítulo Sexto, De las Medidas de Protección, se establecen los tiempos para que el Sub comité se reúna y acuerde las medidas de protección que se requieran ante la solicitud de activación.
-
-En el Capítulo Séptimo, Del Procedimiento para la Terminación de las Activaciones, se establecen las disposiciones que regulan la valoración que tendrá que realizar el Comité para dar por terminada la terminación de alguna activación del Mecanismo.
-
-En el Capítulo Octavo, De los Medios de Impugnación, se establece el objeto de los mismos, el cual fundamentalmente es garantizar los derechos humanos de los peticionarios o beneficiarios y evitar su revictimización a través de los Recursos de Revisión, Recurso de Reconsideración, Recurso de Inconformidad y la Solicitud de Ampliación de las Medidas de Protección.
-
-En el Capítulo Noveno, Del Recurso de Inconformidad, se establece el procedimiento para interponer dicho recurso, el cual procederá contra resoluciones del Comité y las instancias respectivas relacionadas con la imposición o negación de las Medidas Preventivas, Medidas de Protección o Medidas urgentes de Protección, el cual deberá interponerse ante la Coordinación General de Comunicación Política de la Secretaría de Gobierno.
-
-En el Capítulo Décimo, De la Capacitación, se establece que para el mejor desempeño de sus funciones, las personas integrantes del Mecanismo deberán someterse a capacitación en la materia de esta ley, por lo menos dos veces al año.
-
-En el Capítulo Décimo Primero, De las solicitudes de Acceso a la Información, se establece el procedimiento para que cualquier ciudadano solicite información pública al Mecanismo en los términos que establece la Ley de Transparencia y Acceso a la Información Pública del Estado.
-
-VI.- VALORACIÓN DE LA INICIATIVA
-
-La Comisión de Justicia y Derechos Humanos, ha estudiado con detenimiento la iniciativa coincidiendo con los iniciadores en la necesidad de legislar para implementar en el Estado medidas tanto preventivas y de protección que garanticen la vida, integridad, libertad y seguridad de las personas que se encuentren en situación de riesgo, como consecuencia de la defensa o promoción de los derechos humanos y del ejercicio de la libertad de expresión y el periodismo.
-
-Por lo que, la iniciativa que esta comisión valora se considera será un avance fundamental en la protección de los derechos de los periodistas y defensores de derechos humanos, pues una vez convertida en ley, se logrará con ello organizar el instrumento jurídico de protección de mayor nivel, a través del cual de manera obligatoria los servidores públicos de los tres niveles de gobierno deberán acatar y cumplir sus disposiciones, permitiendo así lograr una coordinación adecuada entre los tres órdenes de gobierno con el propósito fundamental de proteger los derechos de los periodistas y defensores de derechos humanos.
-
-Motivo por el cual se considera de relevancia dotar al Estado de Morelos de una ley que tiene como propósito primordial estimular el derecho humano a la libertad de expresión y la protección de los derechos de aquellos que se encargan de mantener informada a la sociedad y d aquellas personas defensoras de los derechos humanos.
-
-Por lo anteriormente expuesto, esta LIII Legislatura ha tenido a bien expedir la siguiente:
-
-LEY DE PROTECCIÓN A PERIODISTAS Y DEFENSORES DE DERECHOS HUMANOS DEL ESTADO DE MORELOS
-
-ÚNICO.- Se expide la Ley de Protección a Periodistas y Defensores de derechos Humanos del Estado de Morelos.
-
-Artículo 1. La presente Leyes de orden público, interés social y de observancia general en el territorio del Estado de Morelos en materia de protección a periodistas y defensores de derechos humanos.
+La presente Leyes de orden público, interés social y de observancia general en el territorio del Estado de Morelos en materia de protección a periodistas y defensores de derechos humanos.
 
 ###### Artículo 2.
 

@@ -504,6 +504,8 @@ Denuncia ciudadana Cualquier persona podrá denunciar ante la Secretaría de Med
 
 Prevención, vigilancia, infracciones y sanciones La secretaría, con base en los acuerdos y convenios de coordinación que se celebren entre la federación y el estado, podrá, conforme a lo establecido en la ley general, llevar a cabo los operativos de prevención, vigilancia forestal, imposición de medidas de seguridad, calificación de infracciones e imposición de sanciones en materia forestal.
 
+## OTRAS DISPOSICIONES DEL DECRETO
+
 Artículo Segundo.- Se reforma la fracción V del artículo 44 del Código de la Administración Pública de Yucatán, para quedar como sigue:
 
 Artículo 44. …

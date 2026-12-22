@@ -4,7 +4,7 @@ slug: oaxaca_ley_de_pensiones_para_los_integrantes_de_las_instituciones_policial
 kind: ley
 jurisdiction: Oaxaca
 last_reform: '2026-10-04'
-articles: 67
+articles: 66
 source: https://www.congresooaxaca.gob.mx/docs66.congresooaxaca.gob.mx/legislacion_estatal/Ley_de_Pensiones_para_los_Integrantes_de_las_Instituciones_Policiales_de_la_Secretaria_de_Seguridad_y_Proteccion_Ciudadana_del_Estado_de_Oaxaca_(Ref_dto_771_PO_40_7a_secc_4_oct_2025).pdf
 publisher: H. Congreso del Estado de Oaxaca
 captured: '2026-12-19'
@@ -950,13 +950,15 @@ Los procedimientos y las sanciones aplicables se desarrollarán en los términos
 
 *Artículo reformado mediante decreto número 771, aprobado por la LXVI Legislatura del Estado el 18 de septiembre del 2025 y publicado en el Periódico Oficial número 40 Séptima sección, de fecha 4 de octubre del 2025*
 
+## OTRAS DISPOSICIONES DEL DECRETO
+
 ARTÍCULO SEGUNDO: Se deroga el capítulo XV de pensiones y su artículo 98, de la LEY ORGÁNICA DE LA POLICÍA DEL ESTADO DE OAXACA, para quedar como sigue:
 
-#### CAPITULO XV · SE DEROGA
+CAPITULO XV
 
-###### ARTÍCULO 98.
+SE DEROGA
 
-Se deroga.
+ARTÍCULO 98.- Se deroga.
 
 ## TRANSITORIOS
 

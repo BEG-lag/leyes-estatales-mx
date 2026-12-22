@@ -14,31 +14,13 @@ audit_date: '2026-12-19'
 
 # Código de Procedimientos Contenciosos Administrativos del Estado de Guerrero, Numero 215
 
-###### ARTICULO 1.
-
-El presente Código es de orden público e interés social y tiene como finalidad substanciar y resolver las controversias en materia administrativa y fiscal que se planteen entre los particulares y las autoridades del Poder Ejecutivo del Estado, Municipales, de los Organismos Públicos Descentralizados con funciones de autoridad del Estado de Guerrero, así como las resoluciones que se dicten por autoridades competentes en aplicación de la Ley de Responsabilidades de los Servidores Públicos.
-
-NOVENO.- En el análisis del Capitulo III, denominado de las notificaciones y plazos, proponen en el artículo 29 al iniciar el contenido del mismo sustituir la palabra “las” por “los” ya que se refiere a la obligación que tienen los particulares de señalar domicilio procesal para oír y recibir notificaciones y con lo propuesto queda más preciso, para quedar como sigue:
-
-ARTICULO 29.- Los particulares deberán señalar en el primer escrito que presenten, domicilio procesal para oír y recibir notificaciones en el lugar donde se tramite el juicio, y en su caso, comunicar el cambio del mismo para que se le hagan las notificaciones personales. En caso de no hacerlo, dichas notificaciones se harán en las listas de la propia Sala.
-
-DECIMO.- La Comisión Dictaminadora sugiere suprimir de los artículos 86,137 y 176 las frases “y aquellas personas que actúen con ese carácter sin serlo”, “a las personas que actúen como tales sin serlo” y “a la persona que actúe como tal sin serlo” respectivamente por lo ya manifestado en el considerando octavo, para quedar como sigue:
-
-ARTICULO 86.- Los servidores públicos, los terceros, y las autoridades, están obligados en todo tiempo a prestar auxilio a las Salas del Tribunal en la búsqueda de la verdad y deben, sin demora, exhibir los documentos y objetos que tengan en su poder y que se relacionen con los hechos controvertidos, cuando para ello fueren requeridos.
-
-ARTICULO 137.- Cuando haya causado ejecutoria una sentencia favorable al actor, la Sala competente dictará el auto respectivo y la comunicará por oficio y sin demora alguna a las autoridades, y a los organismos demandados para su inmediato cumplimiento. En el oficio respectivo, se les prevendrá para que informen sobre el cumplimiento que se dé a la sentencia dentro del término de tres días siguientes al en que surta efectos esta notificación.
-
-ARTICULO 176.- Admitido el recurso, la Sala requerirá a la autoridad, o al organismo contra el que se hubiere interpuesto, para que rinda un informe con justificación sobre la materia de la queja dentro de los tres días hábiles siguientes y dictará la resolución que proceda dentro del mismo término.
-
-Por lo anteriormente expuesto, y con fundamento en los artículos 47 fracción I, de la Constitución Política del Estado Libre y Soberano de Guerrero; 8o. fracción I, y 127 párrafo primero de la Ley Orgánica del Poder Legislativo en vigor, este Honorable Congreso tiene a bien emitir el:
-
-CODIGO DE PROCEDIMIENTOS CONTENCIOSOS ADMINISTRATIVOS DEL ESTADO DE GUERRERO, NUMERO 215.
-
 ### TITULO PRIMERO · DISPOSICIONES COMUNES AL PROCEDIMIENTO CONTENCIOSO ADMINISTRATIVO
 
 #### CAPITULO I · De las disposiciones generales
 
-ARTICULO 1.- El presente Código es de orden público e interés social y tiene como finalidad substanciar y resolver las controversias en materia administrativa y fiscal que se planteen entre los particulares y las autoridades del Poder Ejecutivo del Estado, Municipales, de los Organismos Públicos Descentralizados con funciones de autoridad del Estado de Guerrero, así como las resoluciones que se dicten por autoridades competentes en aplicación de la Ley de Responsabilidades de los Servidores Públicos.
+###### ARTICULO 1.
+
+El presente Código es de orden público e interés social y tiene como finalidad substanciar y resolver las controversias en materia administrativa y fiscal que se planteen entre los particulares y las autoridades del Poder Ejecutivo del Estado, Municipales, de los Organismos Públicos Descentralizados con funciones de autoridad del Estado de Guerrero, así como las resoluciones que se dicten por autoridades competentes en aplicación de la Ley de Responsabilidades de los Servidores Públicos.
 
 ###### ARTICULO 2.
 

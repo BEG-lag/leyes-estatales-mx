@@ -15,87 +15,21 @@ congress_last_reform: '2026-11-04'
 
 # Ley de Desarrollo, Protección e Integración de las Personas Adultas Mayores para el Estado Libre y Soberano de Morelos
 
-###### Artículo 1.
-
-Segundo renglón se adicionan las palabras “Libre y Soberano” así como en el tercer renglón después de general se adiciona “en todo el territorio del estado”.
-
-###### Artículo 2.
-
-Se suprime “de los” en el último renglón.
-
-###### Artículo 3.
-
-En su fracción cuarta se cambia el nombre de Procuraduría de la Defensa del menor y la familia por el de Sistema para el Desarrollo Integral de la Familia, en razón de que la Procuraduría es una dependencia de esta última.
-
-En el título segundo dice: DE LOS PRINCIPIOS Y LOS DERECHOS se sugiere que diga: DE LOS PRINCIPIOS, DERECHOS Y OBLIGACIONES.
-
-En el Capítulo II DE LOS DERECHOS en su fracción I inciso d) en el último renglón se sustituye la palabra existencia por la de vida.
-
-En el Capítulo II DE LOS DERECHOS en su fracción IV inciso b) se sugiere sea cambiado para quedar de la siguiente manera: A recibir educación como lo establece el artículo 3 de la Constitución Política de los Estados Unidos Mexicanos.
-
-En el Capítulo II DE LOS DERECHOS en su fracción VI inciso f) dice: A ser considerados en los programas institucionales establecidos por el Gobierno Federal, Estatal y Municipal, siempre y cuando carezca de los recursos suficientes y no se encuentren pensionados.
-
-Debe decir: A ser considerados en los programas institucionales establecidos por el Gobierno Federal, Estatal y Municipal. Lo anterior con la finalidad de que no se haga discriminación alguna.
-
-En la Fracción VII del artículo 6 relacionado a la denuncia popular, inciso a) segundo renglón dice: podrá denunciar y consideramos debe decir: denuncien ante los órganos
-
-En la Fracción IX se cambia en el primer renglón del inciso a) las palabras “deberán implementar” por la de “implementarán”
-
-Se cambia lo establecido en el artículo 7 derivado a que se repite con lo dispuesto en la Fracción VII del artículo anterior y se cambia lo establecido en la fracción X para quedar como ARTÍCULO 7 de las obligaciones de las personas adultas mayores.
-
-Artículo 8.- En su ultima línea dice: Invariablemente “otorguen el reconocimiento” a su dignidad consideramos debe decir: invariablemente reconozcan su dignidad.
-
-En el capítulo II artículo 11 fracción V se sustituyen las palabras Obre por la de Exista la como las palabras de personal de salud por la prescripción médica.
-
-En el título cuarto se sustituye la palabra “de” por sobre en el título de la política pública sobre las personas adultas mayores.
-
-Artículo 21 Fracción VI se agrega lo siguiente: para que accedan a los mismos en el último renglón lo que sustituye las palabras “de éstos”.
-
-Artículo 22.- Se suprime “a través de la Dirección de Transporte. En su fracción I se sugiere se modifique para quedar de la siguiente manera: El derecho de las personas adultas mayores para acceder con facilidad y seguridad a los servicios y programas que en materia de transporte ejecute el gobierno estatal y municipal.
-
-En la fracción IV se suprimen las palabras “y en todo tiempo”.
-
-Artículo 26.- Se suprime “la Secretaría de Desarrollo Urbano Obras Públicas a través de” para quedar “Corresponde al Instituto de Vivienda del Estado de Morelos, garantizar:”
-
-Artículo 29.- Se cambia el número de las fracciones ya que existen dos fracciones que no se habían contemplado como lo son la fracción III y la fracción IX para quedar un total de diez fracciones.
-
-Artículo 34.- Se modifica la fracción XII para quedar como sigue: Que sean impuestas previo procedimiento administrativo y derecho de audiencia las sanciones que este ordenamiento establece.
-
-Artículo 36.- Establece que “El consejo estará integrado por el titular de: se sugiere sea modificado para quedar como sigue: “El consejo estará integrado por las personas titulares de:
-
-Artículo 37.-: dice “El consejo invitará a formar parte del mismo a cinco representantes de Organizaciones de la Sociedad civil y privadas o bien a los ciudadanos que se hayan destacado por su trabajo y estudio en la materia.
-
-Se deberá modificar para quedar como sigue: El consejo invitará a participar en las sesiones a por lo menos dos representantes de las Organizaciones de la Sociedad civil y privadas o bien a los ciudadanos que se hayan destacado por su trabajo y estudio a favor de las personas adultas mayores.
-
-Artículo 61.- Expresa “La Subdirección Jurídica de albergues”, se debe cambiar esta figura por la del Sistema para el Desarrollo Integral de la Familia, en virtud de que ésta es el organismo encargado de tutelar los derechos de las personas vulnerables.
-
-Asimismo las Comisiones dictaminadoras valorando lo propuesto por los iniciadores respecto a los deberes del Estado, la sociedad y la familia, y sin cambiar el sentido de los iniciadores, consideramos necesario que en el artículo 9, primer párrafo, agregar a lo plasmado en la iniciativa un trato humano a las personas adultas mayores; así como también se considera necesario precisar que respecto a los derechos que se prevean en diversos ordenamientos legales de nuestra entidad y en el caso concreto de la presente iniciativa, la misma establece que para regular diversos derechos de las personas adultas mayores, lo fundamentan en el Código Civil del Estado, cuando es del conocimiento de estas Comisiones dictaminadoras que quien regula a este sector precisamente en el Capítulo II artículo 11, fracción I y otros relativos a la familia, lo es el Código Familiar del Estado Libre y Soberano de Morelos, se adecúa la iniciativa sin cambiar el sentido que se propone fundamentándolo en el Código Familiar del Estado Libre y Soberano de Morelos.
-
-Por otra parte, las Comisiones dictaminadores sin cambiar el sentido de los iniciadores, consideramos necesario precisar que en la iniciativa en estudio, en el título sexto, capítulo primero, artículo 36 fracción V, debe de quedar debidamente establecido que los representantes del Poder Ejecutivo que formarán parte del Consejo Estatal para la Integración, Asistencia, Promoción y Defensa de los Derechos de las Personas Adultas Mayores, sean de la Comisión de Atención a Grupos Vulnerables y a Personas con Discapacidad y de la Comisión de Salud.
-
-Asimismo también se adicionó al artículo 6 fracción VI de asistencia social, la palabra “la” por considerar que debe decir de la asistencia social, y se adicionó los requisitos que deben contener los programas a favor de las personas adultas mayores, los cuales comprenden diez fracciones que se precisan en el proyecto de dictamen.
-
-Las Comisiones dictaminadoras consideramos necesario adicionar cuatro fracciones más, para fortalecer el título tercero denominado “Los Deberes del Estado” de la iniciativa referente y que se cita en el presente proyecto de dictamen.
-
-Derivado de las modificaciones anteriores, se adiciona un artículo quinto transitorio, para establecer que el Ejecutivo Estatal y los Ayuntamientos del Estado, en el ámbito de sus respectivas competencias, dentro de un plazo de 60 días, contados a partir de la entrada en vigor de la presente Ley, adecúen las disposiciones reglamentarias y aplicables y adopten las medidas necesarias, acciones e implementación de programas orientados a dar cumplimiento a lo establecido en la misma.
-
-Por lo anteriormente expuesto, esta Soberanía ha tenido a bien expedir la siguiente:
-
-LEY DE DESARROLLO, PROTECCIÓN E INTEGRACIÓN
-
-de lAS PERSONAS AdultAS MayorES para el Estado
-
-LIBRE Y SOBERANO de Morelos.
-
 ### TÍTULO PRIMERO
 
 #### CAPÍTULO ÚNICO · DISPOSICIONES GENERALES
 
-Artículo 1. La presente Ley es reglamentaria de la fracción III del artículo 19 de la Constitución Política del Estado Libre y Soberano de Morelos es de orden público, interés social y de observancia general en todo el territorio del Estado; tiene por objeto garantizar las condiciones necesarias para lograr la protección, atención, bienestar y desarrollo de los hombres y mujeres a partir de los sesenta años de edad, a través del reconocimiento pleno de sus derechos, para lograr su plena integración al desarrollo social, económico, político y cultural. Así como regular las responsabilidades y compromisos de las diversas instancias públicas y privadas.
+###### Artículo 1.
 
-Artículo 2. La presente Ley es complementaria a las disposiciones federales, locales, municipales, convenciones y tratados internacionales en que México sea parte, y deberá garantizar el respeto irrestricto a los derechos de las personas adultas mayores.
+La presente Ley es reglamentaria de la fracción III del artículo 19 de la Constitución Política del Estado Libre y Soberano de Morelos es de orden público, interés social y de observancia general en todo el territorio del Estado; tiene por objeto garantizar las condiciones necesarias para lograr la protección, atención, bienestar y desarrollo de los hombres y mujeres a partir de los sesenta años de edad, a través del reconocimiento pleno de sus derechos, para lograr su plena integración al desarrollo social, económico, político y cultural. Así como regular las responsabilidades y compromisos de las diversas instancias públicas y privadas.
 
-Artículo 3. La observancia y aplicación de esta Ley estará a cargo de:
+###### Artículo 2.
+
+La presente Ley es complementaria a las disposiciones federales, locales, municipales, convenciones y tratados internacionales en que México sea parte, y deberá garantizar el respeto irrestricto a los derechos de las personas adultas mayores.
+
+###### Artículo 3.
+
+La observancia y aplicación de esta Ley estará a cargo de:
 
 I. El Poder Ejecutivo, a través de las Secretarías y demás dependencias que integran la Administración Pública, los Municipios en el ámbito de sus respectivas competencias y jurisdicciones; así como por los órganos Descentralizados y Entidades Paraestatales;
 
@@ -139,7 +73,7 @@ XIII. Consejo. Al Consejo Estatal para la Integración, Asistencia, Promoción y
 
 *REFORMA VIGENTE.- Se adicionan y recorren dos fracciones, una para quedar como fracción X y la otra como fracción XI recorriéndose la actual fracción X a la fracción XII y la XI a la fracción XIII por artículo único del Decreto No. 2360, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5292, de fecha 2015/06/03. Vigencia 2015/06/04. Antes decía: X. Desarrollo Integral. El conjunto de acciones que realizan las dependencias y entidades de la Administración Pública del Gobierno del Estado y de los Municipios y la sociedad organizada, encaminadas al desarrollo de todos sus potenciales humanos en los campos tanto físico, como psíquico, emocional, espiritual, de relaciones humanas y aumento de la capacidad económica y productiva de las personas adultas mayores;*
 
-XI. Consejo. Al Consejo Estatal para la Integración, Asistencia, Promoción y Defensa de los Derechos de las Personas Adultas Mayores.
+*XI. Consejo. Al Consejo Estatal para la Integración, Asistencia, Promoción y Defensa de los Derechos de las Personas Adultas Mayores.*
 
 ### TÍTULO SEGUNDO · DE LOS PRINCIPIOS, DERECHOS Y OBLIGACIONES
 
@@ -167,17 +101,17 @@ VII. Igualdad Sustantiva. Es el acceso al mismo trato y oportunidades para el re
 
 *REFORMA VIGENTE.- Se reforman las fracciones V y VI, y se adiciona la fracción VII al artículo 5 del presente ordenamiento, por ARTICULO ÚNICO del Decreto No.1108, publicado en el Periódico Oficial “Tierra y Libertad” número 6611, de fecha 2026/10/07. Vigencia 2026/10/08. Antes Decía: Articulo 5. …*
 
-I. … a la IV. …
+*I. … a la IV. …*
 
-V. Atención diferenciada. Aquella que obliga a las autoridades del Gobierno del Estado y municipios a implementar programas acordes a las diferentes etapas, características y circunstancias de las personas adultas mayores; y
+*V. Atención diferenciada. Aquella que obliga a las autoridades del Gobierno del Estado y municipios a implementar programas acordes a las diferentes etapas, características y circunstancias de las personas adultas mayores; y*
 
-VI. Atención preferente. Es aquella que obliga a los distintos órdenes de gobierno, al sector social y privado, a implementar acciones preferentes acordes a las diferentes etapas, características y circunstancias de las personas adultas mayores, así como la implementación de prerrogativas que erradiquen las brechas de desigualdad.
+*VI. Atención preferente. Es aquella que obliga a los distintos órdenes de gobierno, al sector social y privado, a implementar acciones preferentes acordes a las diferentes etapas, características y circunstancias de las personas adultas mayores, así como la implementación de prerrogativas que erradiquen las brechas de desigualdad.*
 
 *REFORMA VIGENTE.- Reformada la fracción VI por ARTÍCULO ÚNICO del Decreto No. 1119, publicado en el Periódico Oficial “Tierra y Libertad”, número 6554, de fecha 2026/04/29. Vigencia: 2026/04/30. Antes decía: Artículo 5. …*
 
-I. a la V. …
+*I. a la V. …*
 
-VI. Atención preferente. Es aquella que obliga a la familia, así como a las organizaciones de la sociedad civil y sus sectores público y social a implementar acciones preferentes en beneficio de las personas adultas mayores en igualdad de circunstancias frente a otras personas y de acuerdo a las condiciones que se presenten.
+*VI. Atención preferente. Es aquella que obliga a la familia, así como a las organizaciones de la sociedad civil y sus sectores público y social a implementar acciones preferentes en beneficio de las personas adultas mayores en igualdad de circunstancias frente a otras personas y de acuerdo a las condiciones que se presenten.*
 
 #### CAPÍTULO II · DE LOS DERECHOS
 
@@ -331,81 +265,81 @@ d) Acceder a incentivos fiscales estatales y municipales sujetos a la disponibil
 
 *REFORMA VIGENTE: Se adiciona la fracción IV del artículo 6 recorriéndose en su orden las subsecuentes, del presente ordenamiento por ARTÍCULO UNICO del Acuerdo No. 1771, publicado en el Periódico Oficial “Tirra y Libertad” número 6622 de fecha 2026/11/04. Vigencia 2026/11/05. Antes Decía: Artículo 6. …*
 
-I. a l a III. …
+*I. a l a III. …*
 
-IV. De educación:
+*IV. De educación:*
 
-a. Recibir información sobre las instituciones que prestan servicios para su atención integral;
+*a. Recibir información sobre las instituciones que prestan servicios para su atención integral;*
 
-b. A recibir educación que señala el artículo 3 de la Constitución Política de los Estados Unidos Mexicanos;
+*b. A recibir educación que señala el artículo 3 de la Constitución Política de los Estados Unidos Mexicanos;*
 
-c. Las instituciones educativas, públicas y privadas, deberán incluir en sus planes y programas los conocimientos relacionados con las personas adultas mayores;
+*c. Las instituciones educativas, públicas y privadas, deberán incluir en sus planes y programas los conocimientos relacionados con las personas adultas mayores;*
 
-V.- De educación:
+*V.- De educación:*
 
-a. Recibir información sobre las instituciones que prestan servicios para su atención integral;
+*a. Recibir información sobre las instituciones que prestan servicios para su atención integral;*
 
-b. A recibir educación que señala el artículo 3 de la Constitución Política de los Estados Unidos Mexicanos;
+*b. A recibir educación que señala el artículo 3 de la Constitución Política de los Estados Unidos Mexicanos;*
 
-c. Las instituciones educativas, públicas y privadas, deberán incluir en sus planes y programas los conocimientos relacionados con las personas adultas mayores;
+*c. Las instituciones educativas, públicas y privadas, deberán incluir en sus planes y programas los conocimientos relacionados con las personas adultas mayores;*
 
-VI. …
+*VI. …*
 
-VII. …
+*VII. …*
 
-VIII. …
+*VIII. …*
 
-IX. …
+*IX. …*
 
-X. …
+*X. …*
 
 *REFORMA VIGENTE. - Se reforma el primer párrafo y el inciso i) de la fracción VI, y se adiciona el inciso j) a la fracción VI del artículo 6, por ARTÍCULOS PRIMERO y SEGUNDO del Decreto No. 1183, publicado en el Periódico Oficial “Tierra y Libertad” número 6611 de fecha 2026/10/07. Vigente 2026/10/08. Antes Decia: Artículo 6. La presente Ley reconoce como derechos de las personas adultas mayores, independientemente de los señalados en otros ordenamientos legales, los siguientes:*
 
-I. ... A la V. …
+*I. ... A la V. …*
 
-VI. De la asistencia social:
+*VI. De la asistencia social:*
 
-a) … A la h) …
+*a) … A la h) …*
 
-i) A ser considerados en los programas institucionales establecidos por el Gobierno Federal, Estatal y Municipal; siempre y cuando carezca de los recursos suficientes y no se encuentren pensionados.
+*i) A ser considerados en los programas institucionales establecidos por el Gobierno Federal, Estatal y Municipal; siempre y cuando carezca de los recursos suficientes y no se encuentren pensionados.*
 
-VII. … A la IX. …
+*VII. … A la IX. …*
 
 *REFORMA VIGENTE. - Se reforma el inciso e de la fracción V, el numeral II del inciso a) de la fracción VI, y se adiciona la fracción X al artículo 6 del presente ordenamiento, por ARTICULO ÚNICO del Decreto No.1508, publicado en el Periódico Oficial “Tierra y Libertad” número 6611, de fecha 2026/10/07. Vigencia 2026/10/08. Antes Decía:*
 
-Artículo 6. …
+*Artículo 6. …*
 
-I. … a la IV. …
+*I. … a la IV. …*
 
-V…
+*V…*
 
-a…. a la d
+*a…. a la d*
 
-e. A gozar de igualdad de oportunidades en el acceso al trabajo o de otras opciones que les permitan un ingreso propio y desempeñarse en forma productiva tanto tiempo como lo deseen, así como a recibir protección de las disposiciones de la Ley Federal del Trabajo y de otros ordenamientos de carácter laboral.
+*e. A gozar de igualdad de oportunidades en el acceso al trabajo o de otras opciones que les permitan un ingreso propio y desempeñarse en forma productiva tanto tiempo como lo deseen, así como a recibir protección de las disposiciones de la Ley Federal del Trabajo y de otros ordenamientos de carácter laboral.*
 
-VI. …
+*VI. …*
 
-a) …
+*a) …*
 
-I …
+*I …*
 
-II. Capacitación, bolsa de trabajo y productividad;
+*II. Capacitación, bolsa de trabajo y productividad;*
 
-III … A la X …
+*III … A la X …*
 
-b) … A la i) …
+*b) … A la i) …*
 
-VII. …
+*VII. …*
 
-a. … A la g. …
+*a. … A la g. …*
 
-VIII. …
+*VIII. …*
 
-a) …
+*a) …*
 
-IX. …
+*IX. …*
 
-a. … A la b. …
+*a. … A la b. …*
 
 *REFORMA VIGENTE.- Se adiciona un párrafo al inciso b) de la fracción VI por artículo único del Decreto No. 2360, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5292, de fecha 2015/06/03. Vigencia 2015/06/04.*
 
@@ -451,11 +385,11 @@ III. Registro: El Estado a través del Instituto Nacional de las Personas Adulta
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Reformada la fracción I por ARTÍCULO ÚNICO del Decreto No. 1119, publicado en el Periódico Oficial “Tierra y Libertad”, número 6554, de fecha 2026/04/29. Vigencia: 2026/04/30. Antes decía: Artículo \*9. …*
+*REFORMA VIGENTE.- Reformada la fracción I por ARTÍCULO ÚNICO del Decreto No. 1119, publicado en el Periódico Oficial “Tierra y Libertad”, número 6554, de fecha 2026/04/29. Vigencia: 2026/04/30. Antes decía: Artículo 9. …*
 
-I. Atención preferencial: Toda institución pública o privada que brinde servicios a las personas adultas mayores deberá contar con la infraestructura, mobiliario y equipo adecuado, así como con los recursos humanos necesarios para que se realicen procedimientos alternativos en los trámites administrativos, cuando tengan alguna discapacidad. El Estado promoverá la existencia de condiciones adecuadas para las personas adultas mayores tanto en el transporte público como en los espacios arquitectónicos. En los centros comerciales o de autoservicio, así como en toda institución pública que brinde el servicio de estacionamiento público, deberán asignarse cajones de estacionamiento preferente para el uso de los adultos mayores, mismos que deberán encontrarse en un sitio de fácil accesibilidad al establecimiento.
+*I. Atención preferencial: Toda institución pública o privada que brinde servicios a las personas adultas mayores deberá contar con la infraestructura, mobiliario y equipo adecuado, así como con los recursos humanos necesarios para que se realicen procedimientos alternativos en los trámites administrativos, cuando tengan alguna discapacidad. El Estado promoverá la existencia de condiciones adecuadas para las personas adultas mayores tanto en el transporte público como en los espacios arquitectónicos. En los centros comerciales o de autoservicio, así como en toda institución pública que brinde el servicio de estacionamiento público, deberán asignarse cajones de estacionamiento preferente para el uso de los adultos mayores, mismos que deberán encontrarse en un sitio de fácil accesibilidad al establecimiento.*
 
-II. y III. …
+*II. y III. …*
 
 *REFORMA VIGENTE.- Se reforma la fracción I, por artículo único del Decreto No. 2360, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5292, de fecha 2015/06/03. Vigencia 2015/06/04. Antes decía: I. Atención preferencial: Toda institución pública o privada que brinde servicios a las personas adultas mayores deberá contar con la infraestructura, mobiliario y equipo adecuado, así como con los recursos humanos necesarios para que se realicen procedimientos alternativos en los trámites administrativos, cuando tengan alguna discapacidad. El Estado promoverá la existencia de condiciones adecuadas para las personas adultas mayores tanto en el transporte público como en los espacios arquitectónicos;*
 
@@ -485,19 +419,19 @@ Asimismo, el ejecutivo del estado y los ayuntamientos, buscarán promover el oto
 
 *NOTAS:*
 
-*REFORMA VIGENTE.- Se reforma el penúltimo párrafo por ARTÍCULO ÚNICO del Decreto No. 1119, publicado en el Periódico Oficial “Tierra y Libertad”, número 6554, de fecha 2026/04/29. Vigencia: 2026/04/30. Antes decía: Artículo \*10.- …*
+*REFORMA VIGENTE.- Se reforma el penúltimo párrafo por ARTÍCULO ÚNICO del Decreto No. 1119, publicado en el Periódico Oficial “Tierra y Libertad”, número 6554, de fecha 2026/04/29. Vigencia: 2026/04/30. Antes decía: Artículo 10.- …*
 
-…
+*…*
 
-I. a la V. …
+*I. a la V. …*
 
-…
+*…*
 
-…
+*…*
 
-Las instituciones públicas y privadas dedicadas a la asistencia de las personas adultas mayores, en coordinación con el Estado de Morelos y las universidades, deberán implementar programas de servicio social a fin de que la comunidad estudiantil de las distintas áreas puedan compenetrarse en la atención de las personas adultas mayores.
+*Las instituciones públicas y privadas dedicadas a la asistencia de las personas adultas mayores, en coordinación con el Estado de Morelos y las universidades, deberán implementar programas de servicio social a fin de que la comunidad estudiantil de las distintas áreas puedan compenetrarse en la atención de las personas adultas mayores.*
 
-…
+*…*
 
 *REFORMA VIGENTE.- Se adiciona el último párrafo al artículo 10, por ARTÍCULO ÚNICO del Decreto No. 929, publicado en el Periódico Oficial “Tierra y Libertad”, No. 6200, de fecha 2023/06/07. Vigencia 2023/06/08.*
 
@@ -659,27 +593,27 @@ XII. Las demás que le confieran otros ordenamientos jurídicos en la materia.
 
 *REFORMA VIGENTE. Se reforman las fracciones IX y X, y se adiciona la fracción XI, recorriéndose en su orden la subsecuente, al artículo 21 del presente ordenamiento, por ARTICULO ÚNICO del Decreto No.1508, publicado en el Periódico Oficial “Tierra y Libertad”, número 6611, de fecha 2026/10/07. Vigencia 2026/10/08. Antes Decía: Articulo 21. …*
 
-I. …A la VIII. ...
+*I. …A la VIII. ...*
 
-IX. Implementar estrategias y programas a través de la Secretaría de Desarrollo Económico y del Trabajo para que promuevan dentro de la administración pública estatal y municipal, así como en las empresas privadas a través de incentivos; a contratar a personas adultas mayores de acuerdo a sus capacidades, profesiones, oficios, experiencia y conocimientos teóricos y prácticos; y
+*IX. Implementar estrategias y programas a través de la Secretaría de Desarrollo Económico y del Trabajo para que promuevan dentro de la administración pública estatal y municipal, así como en las empresas privadas a través de incentivos; a contratar a personas adultas mayores de acuerdo a sus capacidades, profesiones, oficios, experiencia y conocimientos teóricos y prácticos; y*
 
-X. Garantizar el principio de atención preferente a las personas adultas mayores que requieran de los servicios de atención al público que proporcionen, de manera que cuenten con todo tipo de facilidades para acceder a los servicios que estas presten e implementar medidas de acompañamiento especial en el trámite respectivo cuando sea indispensable; y
+*X. Garantizar el principio de atención preferente a las personas adultas mayores que requieran de los servicios de atención al público que proporcionen, de manera que cuenten con todo tipo de facilidades para acceder a los servicios que estas presten e implementar medidas de acompañamiento especial en el trámite respectivo cuando sea indispensable; y*
 
-XI. Las demás que le confieran otros ordenamientos jurídicos en la materia.
+*XI. Las demás que le confieran otros ordenamientos jurídicos en la materia.*
 
-*REFORMA VIGENTE.- Se adiciona la fracción X, recorriéndose en su orden la subsecuente, por ARTÍCULO ÚNICO del Decreto No. 1119, publicado en el Periódico Oficial “Tierra y Libertad”, número 6554, de fecha 2026/04/29. Vigencia: 2026/04/30. Antes decía: Artículo \*21. …*
+*REFORMA VIGENTE.- Se adiciona la fracción X, recorriéndose en su orden la subsecuente, por ARTÍCULO ÚNICO del Decreto No. 1119, publicado en el Periódico Oficial “Tierra y Libertad”, número 6554, de fecha 2026/04/29. Vigencia: 2026/04/30. Antes decía: Artículo 21. …*
 
-I. a la IX. …
+*I. a la IX. …*
 
-X. Las demás que le confieran otros ordenamientos jurídicos en la materia.
+*X. Las demás que le confieran otros ordenamientos jurídicos en la materia.*
 
 *REFORMA VIGENTE: Se adiciona una fracción al artículo 21, recorriendo su contenido a partir de la fracción IX del presente ordenamiento, por ARTÍCULO ÚNICO dispositivo del Decreto 2130, publicado en el Periódico Oficial “Tierra y Libertad” No. 6335, de fecha 2024/07/31. Vigencia 2024/08/01. Antes decía: Artículo 21. …*
 
-I … a la VIII …
+*I … a la VIII …*
 
-IX.- Implementar estrategias y programas a través de la Secretaría de Desarrollo Económico y del Trabajo para que promuevan dentro de la administración pública estatal y municipal, así como en las empresas privadas a través de incentivos; a contratar a personas adultas mayores de acuerdo a sus capacidades, profesiones, oficios, experiencia y conocimientos teóricos y prácticos; y
+*IX.- Implementar estrategias y programas a través de la Secretaría de Desarrollo Económico y del Trabajo para que promuevan dentro de la administración pública estatal y municipal, así como en las empresas privadas a través de incentivos; a contratar a personas adultas mayores de acuerdo a sus capacidades, profesiones, oficios, experiencia y conocimientos teóricos y prácticos; y*
 
-X.- Las demás que le confieran otros ordenamientos jurídicos en la materia.
+*X.- Las demás que le confieran otros ordenamientos jurídicos en la materia.*
 
 #### CAPÍTULO II · DE LAS SECRETARÍAS Y SUBSECRETARÍAS
 
@@ -713,7 +647,7 @@ Garantizar a las personas adultas mayores el derecho de defensa legal gratuita, 
 
 *REFORMA VIGENTE.- Se reforma la fracción VII, por artículo único del Decreto No. 2360, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5292, de fecha 2015/06/03. Vigencia 2015/06/04. Antes decía: Corresponde a la Subsecretaría de Asuntos Jurídicos, a través de la Dirección General de Defensoría Pública:*
 
-Garantizará a las personas adultas mayores el derecho de defensa legal gratuita, competente y eficiente, a fin de garantizar su integridad y evitar cualquier acto que ponga en riesgo su persona, bienes y derechos; designándosele para tal efecto Defensores de Oficio con experiencia en la materia y con título de Licenciado en Derecho legalmente expedido y registrado.
+*Garantizará a las personas adultas mayores el derecho de defensa legal gratuita, competente y eficiente, a fin de garantizar su integridad y evitar cualquier acto que ponga en riesgo su persona, bienes y derechos; designándosele para tal efecto Defensores de Oficio con experiencia en la materia y con título de Licenciado en Derecho legalmente expedido y registrado.*
 
 ###### Artículo 24.
 
@@ -737,25 +671,25 @@ VII. Establecer la comunicación y coordinación necesarias con las autoridades 
 
 *REFORMA VIGENTE.- Se refoma el primer parrafo y las fracciónes I, V y VI, y se adiciona la fracción VII al artículo 24, por ARTÍCULOS PRIMERO y SEGUNDO del Decreto No. 1183, publicado en el Periódico Oficial “Tierra y Libertad”, número 6611, de fecha 2026/10/07. Vigente 2026/10/08. Antes Decia: Artículo 24. Corresponde a la Secretaría de Desarrollo Social coordinar e implementar las acciones que se requieran, para promover el desarrollo integral de las personas adultas mayores, así como:*
 
-I. Coordinar y ejecutar las políticas de asistencia social y atención integral a los que refiere esta Ley;
+*I. Coordinar y ejecutar las políticas de asistencia social y atención integral a los que refiere esta Ley;*
 
-II. … A la IV. …
+*II. … A la IV. …*
 
-V. Garantizar el acceso a proyectos de vivienda de interés social que ofrezcan igual oportunidad a las parejas compuestas por personas adultas mayores, solas o jefes de familia; y
+*V. Garantizar el acceso a proyectos de vivienda de interés social que ofrezcan igual oportunidad a las parejas compuestas por personas adultas mayores, solas o jefes de familia; y*
 
-VI Analizar, planear, diseñar e implementar políticas públicas orientadas al uso de nuevas tecnologías.
+*VI Analizar, planear, diseñar e implementar políticas públicas orientadas al uso de nuevas tecnologías.*
 
 *REFORMA VIGENTE.- - Se adiciona la fracción VI al artículo 24, por Decreto No. 838, publicado en el Periódico Oficial “Tierra y Libertad” No. 5894, Segunda Sección, de fecha 2020/12/16. Vigencia: 2020/12/17. Antes decía: IV. Realizar las acciones necesarias a fin de concretar programas de vivienda que permitan a las personas adultas mayores la obtención de créditos accesibles para adquirir una vivienda propia o remodelarla en caso de ya contar con ella; y*
 
-V. Garantizar el acceso a proyectos de vivienda de interés social que ofrezcan igual oportunidad a las parejas compuestas por personas adultas mayores, solas o jefes de familia.
+*V. Garantizar el acceso a proyectos de vivienda de interés social que ofrezcan igual oportunidad a las parejas compuestas por personas adultas mayores, solas o jefes de familia.*
 
 *REFORMA VIGENTE.- Se reforma (SIN VIGENCIA FRACCIONES IV Y V), por artículo único del Decreto No. 2360, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5292, de fecha 2015/06/03. Vigencia 2015/06/04. Antes decía: Corresponde a la Secretaría de Desarrollo Humano y Social coordinar e implementar las acciones que se requieran, para promover el desarrollo integral de las personas adultas mayores, así como:*
 
-I. Coordinar y ejecutar las políticas de asistencia social y atención integral a los que refiere esta Ley;
+*I. Coordinar y ejecutar las políticas de asistencia social y atención integral a los que refiere esta Ley;*
 
-II. Coordinar la promoción y seguimiento de los programas de atención de las personas adultas mayores, fomentando la participación de organismos públicos y privados; y
+*II. Coordinar la promoción y seguimiento de los programas de atención de las personas adultas mayores, fomentando la participación de organismos públicos y privados; y*
 
-III. Propiciar convenios de colaboración con instituciones y organismos públicos, sociales y privados para acciones de atención dirigidas a las personas adultas mayores.
+*III. Propiciar convenios de colaboración con instituciones y organismos públicos, sociales y privados para acciones de atención dirigidas a las personas adultas mayores.*
 
 ###### Artículo 25.
 
@@ -793,9 +727,9 @@ Se deroga
 
 *REFORMA VIGENTE.- Se reforma la fracción III, por artículo único del Decreto No. 2360, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5292, de fecha 2015/06/03. Vigencia 2015/06/04. Antes decía: Corresponde al Instituto de Vivienda del Estado de Morelos, garantizar:*
 
-I. Las acciones necesarias a fin de concretar programas de vivienda que permitan a las personas adultas mayores la obtención de créditos accesibles para adquirir una vivienda propia o remodelarla en caso de ya contar con ella, y
+*I. Las acciones necesarias a fin de concretar programas de vivienda que permitan a las personas adultas mayores la obtención de créditos accesibles para adquirir una vivienda propia o remodelarla en caso de ya contar con ella, y*
 
-II. El acceso a proyectos de vivienda de interés social que ofrezcan igual oportunidad a las parejas compuestas por personas adultas mayores, solas o jefes de familia.
+*II. El acceso a proyectos de vivienda de interés social que ofrezcan igual oportunidad a las parejas compuestas por personas adultas mayores, solas o jefes de familia.*
 
 ###### Artículo 27.
 
@@ -833,111 +767,111 @@ XIV. Las demás que le confieran otros ordenamientos jurídicos. La finalidad de
 
 *REFORMA VIGENTE: Se reforman las fracciones IV y V del artículo 27 del presente ordenamiento por ARTÍCULO ÚNICO del Acuerdo No. 1771, publicado en el Periódico Oficial “Tirra y Libertad” número 6622 de fecha 2026/11/04. Vigencia 2026/11/05. Antes Decia: Artículo 27. …*
 
-I. a la III. …
+*I. a la III. …*
 
-IV. Brindar alojamiento a las personas adultas mayores que por eventualidad hayan sido afectados por una contingencia o siniestro y se encuentren desprotegidos. otorgándoles un trato digno con calidad y respeto;
+*IV. Brindar alojamiento a las personas adultas mayores que por eventualidad hayan sido afectados por una contingencia o siniestro y se encuentren desprotegidos. otorgándoles un trato digno con calidad y respeto;*
 
-V. Fomentar la Participación de las personas adultas mayores en Congresos y Encuentros convocados por los DIF Nacionales, Estatales y Municipales, motivándolos a mantener un estilo de vida saludable a través del deporte, la cultura y la educación; proyectar a la sociedad una imagen positiva del proceso de envejecimiento y de la vejez misma y capacitación sobre el auto cuidado, así como a cuidadores primarios;
+*V. Fomentar la Participación de las personas adultas mayores en Congresos y Encuentros convocados por los DIF Nacionales, Estatales y Municipales, motivándolos a mantener un estilo de vida saludable a través del deporte, la cultura y la educación; proyectar a la sociedad una imagen positiva del proceso de envejecimiento y de la vejez misma y capacitación sobre el auto cuidado, así como a cuidadores primarios;*
 
-VI. a la XIII. …
+*VI. a la XIII. …*
 
 *REFORMA VIGEN: Se adiciona una fracción I al artículo 27, recorriéndose en su orden las subsecuentes, del presente ordenamiento, por ARTICULO ÚNICO del Decreto No.1508, publicado en el Periódico Oficial “Tierra y Libertad”, número 6611, de fecha 2026/10/07. Vigencia 2026/10/08 Antes Decía: Articulo 27. …*
 
-I. Desarrollar los lineamientos, mecanismos e instrumentos para la organización y funcionamiento de las instituciones de atención a las personas adultas mayores, como lo son albergues, casas de día programas de esparcimiento y apoyos varios, para su desarrollo integral;
+*I. Desarrollar los lineamientos, mecanismos e instrumentos para la organización y funcionamiento de las instituciones de atención a las personas adultas mayores, como lo son albergues, casas de día programas de esparcimiento y apoyos varios, para su desarrollo integral;*
 
-II. Otorgar servicios de calidad y calidez a las personas adultas mayores, brindándoles una atención especializada en su salud física, mental, emocional y espiritual, ayudándoles a vivir con mayor dignidad, que les permita vivir con entusiasmo y alegría;
+*II. Otorgar servicios de calidad y calidez a las personas adultas mayores, brindándoles una atención especializada en su salud física, mental, emocional y espiritual, ayudándoles a vivir con mayor dignidad, que les permita vivir con entusiasmo y alegría;*
 
-III. Brindar alojamiento a las personas adultas mayores que por eventualidad hayan sido afectados por una contingencia o siniestro y se encuentren desprotegidos. otorgándoles un trato digno con calidad y respeto;
+*III. Brindar alojamiento a las personas adultas mayores que por eventualidad hayan sido afectados por una contingencia o siniestro y se encuentren desprotegidos. otorgándoles un trato digno con calidad y respeto;*
 
-IV. Fomentar la Participación de las personas adultas mayores en Congresos y Encuentros convocados por los DIF Nacionales, Estatales y Municipales, motivándolos a mantener un estilo de vida saludable a través del deporte, la cultura y la educación; proyectar a la sociedad una imagen positiva del proceso de envejecimiento y de la vejez misma y capacitación sobre el auto cuidado, así como a cuidadores primarios;
+*IV. Fomentar la Participación de las personas adultas mayores en Congresos y Encuentros convocados por los DIF Nacionales, Estatales y Municipales, motivándolos a mantener un estilo de vida saludable a través del deporte, la cultura y la educación; proyectar a la sociedad una imagen positiva del proceso de envejecimiento y de la vejez misma y capacitación sobre el auto cuidado, así como a cuidadores primarios;*
 
-V. Brindar espacios y servicios de asistencia social con atención integral a las personas adultas mayores que se valgan física y mentalmente por sí mismos; activos y funcionales. Promoviendo la cultura de una vejez digna, activa, productiva y ocupativa;
+*V. Brindar espacios y servicios de asistencia social con atención integral a las personas adultas mayores que se valgan física y mentalmente por sí mismos; activos y funcionales. Promoviendo la cultura de una vejez digna, activa, productiva y ocupativa;*
 
-VI. Impulsar acciones que promuevan la calidad de vida en las personas adultas mayores, en un marco de integración y participación social y familiar, fomentando la creación de espacios autogestivos en los municipios con la finalidad de satisfacer sus necesidades de una manera integral y participativa;
+*VI. Impulsar acciones que promuevan la calidad de vida en las personas adultas mayores, en un marco de integración y participación social y familiar, fomentando la creación de espacios autogestivos en los municipios con la finalidad de satisfacer sus necesidades de una manera integral y participativa;*
 
-VII. Promover la participación y el desarrollo humano a través de la recreación, el esparcimiento y la educación no formal, para contribuir al bienestar y elevar la calidad de vida de las personas adultas mayores del Estado;
+*VII. Promover la participación y el desarrollo humano a través de la recreación, el esparcimiento y la educación no formal, para contribuir al bienestar y elevar la calidad de vida de las personas adultas mayores del Estado;*
 
-VIII. Denunciar ante las autoridades competentes, cuando sea procedente, cualquier caso de maltrato, lesiones, abuso físico o psíquico, sexual, abandono, descuido o negligencia, explotación y, en general, cualquier acto que perjudique a las personas adultas mayores;
+*VIII. Denunciar ante las autoridades competentes, cuando sea procedente, cualquier caso de maltrato, lesiones, abuso físico o psíquico, sexual, abandono, descuido o negligencia, explotación y, en general, cualquier acto que perjudique a las personas adultas mayores;*
 
-IX. Implementar acciones para garantizar la cobertura en materia alimentaria para las personas adultas mayores, impulsando la participación comunitaria para la dotación de alimentos nutricionalmente balanceados;
+*IX. Implementar acciones para garantizar la cobertura en materia alimentaria para las personas adultas mayores, impulsando la participación comunitaria para la dotación de alimentos nutricionalmente balanceados;*
 
-X. Coadyuvar con Fiscalía General del Estado, en la atención y tratamiento de las personas adultas mayores víctimas de cualquier delito;
+*X. Coadyuvar con Fiscalía General del Estado, en la atención y tratamiento de las personas adultas mayores víctimas de cualquier delito;*
 
-XI. Impulsar y promover el reconocimiento y ejercicio de los derechos de las personas adultas mayores;
+*XI. Impulsar y promover el reconocimiento y ejercicio de los derechos de las personas adultas mayores;*
 
-XII. Promover, mediante la vía conciliatoria, la solución a la problemática familiar; y,
+*XII. Promover, mediante la vía conciliatoria, la solución a la problemática familiar; y,*
 
-XIII. Las demás que le confieran otros ordenamientos jurídicos. La finalidad de estos programas es mantener la integridad y autosuficiencia de las personas adultas mayores y retrasar su deterioro, garantizando su seguridad, autosuficiencia y subsistencia para una vida digna o bien, proporcionar los cuidados paliativos necesarios para un buen morir.
+*XIII. Las demás que le confieran otros ordenamientos jurídicos. La finalidad de estos programas es mantener la integridad y autosuficiencia de las personas adultas mayores y retrasar su deterioro, garantizando su seguridad, autosuficiencia y subsistencia para una vida digna o bien, proporcionar los cuidados paliativos necesarios para un buen morir.*
 
 *REFORMA VIGENTE.- Reformado por artículo quinto del Decreto No. 242, publicado en el Periódico Oficial “Tierra y Libertad” No. 5707, de fecha 2019/05/22. Vigencia: 2019/05/23. Antes decía: I. Desarrollar los lineamientos, mecanismos e instrumentos para la organización y funcionamiento de las instituciones de atención a las personas adultas mayores, como casas de día programas de esparcimiento y apoyos varios, para su desarrollo integral;*
 
-II. Otorgar servicios de calidad y calidez a las personas adultas mayores, brindándoles una atención especializada en su salud física, mental, emocional y espiritual, ayudándoles a vivir con mayor dignidad, que les permita vivir con entusiasmo y alegría;
+*II. Otorgar servicios de calidad y calidez a las personas adultas mayores, brindándoles una atención especializada en su salud física, mental, emocional y espiritual, ayudándoles a vivir con mayor dignidad, que les permita vivir con entusiasmo y alegría;*
 
-III. Brindar alojamiento a las personas adultas mayores que por eventualidad hayan sido afectados por una contingencia o siniestro y se encuentren desprotegidos, otorgándoles un trato digno con calidad y respeto
+*III. Brindar alojamiento a las personas adultas mayores que por eventualidad hayan sido afectados por una contingencia o siniestro y se encuentren desprotegidos, otorgándoles un trato digno con calidad y respeto*
 
-IV. Brindar espacios y servicios de asistencia social con atención integral a las personas adultas mayores que se valgan física y mentalmente por sí mismos; activos y funcionales. Promoviendo la cultura de una vejez digna, activa, productiva y ocupativa;
+*IV. Brindar espacios y servicios de asistencia social con atención integral a las personas adultas mayores que se valgan física y mentalmente por sí mismos; activos y funcionales. Promoviendo la cultura de una vejez digna, activa, productiva y ocupativa;*
 
-V. Impulsar acciones que promuevan la calidad de vida en las personas adultas mayores, en un marco de integración y participación social y familiar, fomentando la creación de espacios autogestivos en los municipios con la finalidad de satisfacer sus necesidades de una manera integral y participativa;
+*V. Impulsar acciones que promuevan la calidad de vida en las personas adultas mayores, en un marco de integración y participación social y familiar, fomentando la creación de espacios autogestivos en los municipios con la finalidad de satisfacer sus necesidades de una manera integral y participativa;*
 
-VI. Promover la participación y el desarrollo humano a través de la recreación, el esparcimiento y la educación no formal, para contribuir al bienestar y elevar la calidad de vida de las personas adultas mayores del Estado;
+*VI. Promover la participación y el desarrollo humano a través de la recreación, el esparcimiento y la educación no formal, para contribuir al bienestar y elevar la calidad de vida de las personas adultas mayores del Estado;*
 
-VII. Implementar acciones para garantizar la cobertura en materia alimentaria para las personas adultas mayores, impulsando la participación comunitaria para la dotación de alimentos nutricionalmente balanceados;
+*VII. Implementar acciones para garantizar la cobertura en materia alimentaria para las personas adultas mayores, impulsando la participación comunitaria para la dotación de alimentos nutricionalmente balanceados;*
 
-VIII. Canalizar ante las autoridades competentes, cuando sea procedente, cualquier caso de maltrato, lesiones, abuso físico o psíquico, sexual, abandono, descuido o negligencia, explotación y, en general, cualquier acto que perjudique a las personas adultas mayores;
+*VIII. Canalizar ante las autoridades competentes, cuando sea procedente, cualquier caso de maltrato, lesiones, abuso físico o psíquico, sexual, abandono, descuido o negligencia, explotación y, en general, cualquier acto que perjudique a las personas adultas mayores;*
 
-IX. Implementar acciones para garantizar la cobertura en materia alimentaria para las personas adultas mayores, impulsando la participación comunitaria para la dotación de alimentos nutricionalmente balanceados; y
+*IX. Implementar acciones para garantizar la cobertura en materia alimentaria para las personas adultas mayores, impulsando la participación comunitaria para la dotación de alimentos nutricionalmente balanceados; y*
 
-X. Derogada.
+*X. Derogada.*
 
-XI. Impulsar y promover el reconocimiento y ejercicio de los derechos de las personas adultas mayores;
+*XI. Impulsar y promover el reconocimiento y ejercicio de los derechos de las personas adultas mayores;*
 
-XII. Promover, mediante la vía conciliatoria, la solución a la problemática familiar; y
+*XII. Promover, mediante la vía conciliatoria, la solución a la problemática familiar; y*
 
-XIII. Las demás que le confieran otros ordenamientos jurídicos.
+*XIII. Las demás que le confieran otros ordenamientos jurídicos.*
 
-La finalidad de estos programas es mantener la integridad y autosuficiencia de las personas adultas mayores y retrasar su deterioro, garantizando su seguridad, autosuficiencia y subsistencia para una vida digna o bien, proporcionar los cuidados paliativos necesarios para un buen morir.
+*La finalidad de estos programas es mantener la integridad y autosuficiencia de las personas adultas mayores y retrasar su deterioro, garantizando su seguridad, autosuficiencia y subsistencia para una vida digna o bien, proporcionar los cuidados paliativos necesarios para un buen morir.*
 
-La finalidad de estos programas es mantener la integridad y autosuficiencia de las personas adultas mayores y retrasar su deterioro, garantizando su seguridad, autosuficiencia y subsistencia para una vida digna o bien, proporcionar los cuidados paliativos necesarios para un buen morir.
+*La finalidad de estos programas es mantener la integridad y autosuficiencia de las personas adultas mayores y retrasar su deterioro, garantizando su seguridad, autosuficiencia y subsistencia para una vida digna o bien, proporcionar los cuidados paliativos necesarios para un buen morir.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo cuarto del Decreto 3450, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5628 de fecha 2018/08/30. Vigencia 2018/08/31. Antes decía: III. Fomentar la Participación de las personas adultas mayores en Congresos y Encuentros convocados por los DIF Nacionales, Estatales y Municipales, motivándolos a mantener un estilo de vida saludable a través del deporte, la cultura y la educación; proyectar a la sociedad una imagen positiva del proceso de envejecimiento y de la vejez misma y capacitación sobre el auto cuidado, así como a cuidadores primarios;*
 
-VIII. Impulsar y promover el reconocimiento y ejercicio de los derechos de las personas adultas mayores;
+*VIII. Impulsar y promover el reconocimiento y ejercicio de los derechos de las personas adultas mayores;*
 
-IX. Promover, mediante la vía conciliatoria, la solución a la problemática familiar; y
+*IX. Promover, mediante la vía conciliatoria, la solución a la problemática familiar; y*
 
-X. Las demás que le confieran otros ordenamientos jurídicos.
+*X. Las demás que le confieran otros ordenamientos jurídicos.*
 
 *OBSERVACIÓN GENERAL.- Dentro del cuerpo del Decreto No. 3450, se modifican únicamente las fracciones III, VIII y IX; se deroga la fracción X y además, son adicionadas las fracciones XI, XII y XIII, siendo que el artículo cuarto del citado Decreto arriba mencionado establece que se reforma en su totalidad el presente artículo. No encontrándose fe de erratas a la fecha.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo quinto del Decreto No. 3248, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5611 Alcance, de fecha 2018/07/11. Vigencia: 2018/07/12. Antes decía: Corresponde al Sistema para el Desarrollo Integral de la Familia en Morelos, en materia de adultos mayores:*
 
-I. Desarrollar los lineamientos, mecanismos e instrumentos para la organización y funcionamiento de las instituciones de atención a las personas adultas mayores, como lo son albergues, casas de día programas de esparcimiento y apoyos varios, para su desarrollo integral;
+*I. Desarrollar los lineamientos, mecanismos e instrumentos para la organización y funcionamiento de las instituciones de atención a las personas adultas mayores, como lo son albergues, casas de día programas de esparcimiento y apoyos varios, para su desarrollo integral;*
 
-II. Otorgar servicios de calidad y calidez a las personas adultas mayores, brindándoles una atención especializada en su salud física, mental, emocional y espiritual, ayudándoles a vivir con mayor dignidad, que les permita vivir con entusiasmo y alegría;
+*II. Otorgar servicios de calidad y calidez a las personas adultas mayores, brindándoles una atención especializada en su salud física, mental, emocional y espiritual, ayudándoles a vivir con mayor dignidad, que les permita vivir con entusiasmo y alegría;*
 
-III. Brindar alojamiento a las personas adultas mayores que por eventualidad hayan sido afectados por una contingencia o siniestro y se encuentren desprotegidos. otorgándoles un trato digno con calidad y respeto;
+*III. Brindar alojamiento a las personas adultas mayores que por eventualidad hayan sido afectados por una contingencia o siniestro y se encuentren desprotegidos. otorgándoles un trato digno con calidad y respeto;*
 
-IV. Fomentar la Participación de las personas adultas mayores en Congresos y Encuentros convocados por los DIF Nacionales, Estatales y Municipales, motivándolos a mantener un estilo de vida saludable a través del deporte, la cultura y la educación; proyectar a la sociedad una imagen positiva del proceso de envejecimiento y de la vejez misma y capacitación sobre el auto cuidado, así como a cuidadores primarios;
+*IV. Fomentar la Participación de las personas adultas mayores en Congresos y Encuentros convocados por los DIF Nacionales, Estatales y Municipales, motivándolos a mantener un estilo de vida saludable a través del deporte, la cultura y la educación; proyectar a la sociedad una imagen positiva del proceso de envejecimiento y de la vejez misma y capacitación sobre el auto cuidado, así como a cuidadores primarios;*
 
-V. Brindar espacios y servicios de asistencia social con atención integral a las personas adultas mayores que se valgan física y mentalmente por sí mismos; activos y funcionales. Promoviendo la cultura de una vejez digna, activa, productiva y ocupativa;
+*V. Brindar espacios y servicios de asistencia social con atención integral a las personas adultas mayores que se valgan física y mentalmente por sí mismos; activos y funcionales. Promoviendo la cultura de una vejez digna, activa, productiva y ocupativa;*
 
-VI. Impulsar acciones que promuevan la calidad de vida en las personas adultas mayores, en un marco de integración y participación social y familiar, fomentando la creación de espacios autogestivos en los municipios con la finalidad de satisfacer sus necesidades de una manera integral y participativa;
+*VI. Impulsar acciones que promuevan la calidad de vida en las personas adultas mayores, en un marco de integración y participación social y familiar, fomentando la creación de espacios autogestivos en los municipios con la finalidad de satisfacer sus necesidades de una manera integral y participativa;*
 
-VII. Promover la participación y el desarrollo humano a través de la recreación, el esparcimiento y la educación no formal, para contribuir al bienestar y elevar la calidad de vida de las personas adultas mayores del Estado;
+*VII. Promover la participación y el desarrollo humano a través de la recreación, el esparcimiento y la educación no formal, para contribuir al bienestar y elevar la calidad de vida de las personas adultas mayores del Estado;*
 
-VIII. Denunciar ante las autoridades competentes, cuando sea procedente, cualquier caso de maltrato, lesiones, abuso físico o psíquico, sexual, abandono, descuido o negligencia, explotación y, en general, cualquier acto que perjudique a las personas adultas mayores;
+*VIII. Denunciar ante las autoridades competentes, cuando sea procedente, cualquier caso de maltrato, lesiones, abuso físico o psíquico, sexual, abandono, descuido o negligencia, explotación y, en general, cualquier acto que perjudique a las personas adultas mayores;*
 
-IX. Implementar acciones para garantizar la cobertura en materia alimentaria para las personas adultas mayores, impulsando la participación comunitaria para la dotación de alimentos nutricionalmente balanceados;
+*IX. Implementar acciones para garantizar la cobertura en materia alimentaria para las personas adultas mayores, impulsando la participación comunitaria para la dotación de alimentos nutricionalmente balanceados;*
 
-X. Coadyuvar con Fiscalía General del Estado, en la atención y tratamiento de las personas adultas mayores víctimas de cualquier delito;
+*X. Coadyuvar con Fiscalía General del Estado, en la atención y tratamiento de las personas adultas mayores víctimas de cualquier delito;*
 
-XI. Impulsar y promover el reconocimiento y ejercicio de los derechos de las personas adultas mayores;
+*XI. Impulsar y promover el reconocimiento y ejercicio de los derechos de las personas adultas mayores;*
 
-XII. Promover, mediante la vía conciliatoria, la solución a la problemática familiar; y
+*XII. Promover, mediante la vía conciliatoria, la solución a la problemática familiar; y*
 
-XIII. Las demás que le confieran otros ordenamientos jurídicos.
+*XIII. Las demás que le confieran otros ordenamientos jurídicos.*
 
-La finalidad de estos programas es mantener la integridad y autosuficiencia de las personas adultas mayores y retrasar su deterioro, garantizando su seguridad, autosuficiencia y subsistencia para una vida digna o bien, proporcionar los cuidados paliativos necesarios para un buen morir.
+*La finalidad de estos programas es mantener la integridad y autosuficiencia de las personas adultas mayores y retrasar su deterioro, garantizando su seguridad, autosuficiencia y subsistencia para una vida digna o bien, proporcionar los cuidados paliativos necesarios para un buen morir.*
 
 *REFORMA VIGENTE.- Reformada la fracción X por artículo ÚNICO del Decreto No. 1497, publicado en el Periódico Oficial “Tierra y Libertad” No. 5207 de fecha 2014/07/23. Vigencia 2014/07/24. Antes decía: X. Coadyuvar con la Procuraduría General de Justicia del Estado, en la atención y tratamiento de las personas adultas mayores víctimas de cualquier delito;*
 
@@ -1037,25 +971,25 @@ VII. Incentivar la celebración de convenios intergeneracionales de mentoría, a
 
 *REFORMA VIGENTE: Se reforman las fracciones II, III, V y VI y se adiciona la fracción VII al artículo 33 del presente ordenamiento, por ARTICULO ÚNICO del Decreto No.1508, publicado en el Periódico Oficial “Tierra y Libertad”, número 6611, de fecha 2026/10/07. Vigencia 2026/10/08 Antes Decía: Articulo 33. …*
 
-I. …
+*I. …*
 
-II. El fomento a la creación de organizaciones productivas de las personas adultas mayores;
+*II. El fomento a la creación de organizaciones productivas de las personas adultas mayores;*
 
-III. La capacitación a las personas adultas mayores, para que adquieran conocimientos y destrezas en actividades productivas;
+*III. La capacitación a las personas adultas mayores, para que adquieran conocimientos y destrezas en actividades productivas;*
 
-IV. …
+*IV. …*
 
-V. La Asesoría jurídica gratuita a las personas adultas mayores que decidan retirarse de sus actividades laborales; y
+*V. La Asesoría jurídica gratuita a las personas adultas mayores que decidan retirarse de sus actividades laborales; y*
 
-VI. La Creación de mecanismos de autoempleo mediante capacitación y financiamiento para que las personas adultas mayores adquieran conocimientos y destrezas en el campo de formulación y ejecución de proyectos productivos.
+*VI. La Creación de mecanismos de autoempleo mediante capacitación y financiamiento para que las personas adultas mayores adquieran conocimientos y destrezas en el campo de formulación y ejecución de proyectos productivos.*
 
 *REFORMA VIGENTE.- Se reforma el párrafo inicial, por artículo único del Decreto No. 2360, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5292, de fecha 2015/06/03. Vigencia 2015/06/04. Antes decía: La Secretaría del Trabajo y Productividad, vigilará el pleno ejercicio de los derechos laborales de las personas adultas mayores mediante:*
 
-CAPÍTULO \*III
+*CAPÍTULO III*
 
-DE LA PROCURADURÍA DE PROTECCIÓN DE
+*DE LA PROCURADURÍA DE PROTECCIÓN DE*
 
-NIÑAS, NIÑOS, ADOLESCENTES Y LA FAMILIA
+*NIÑAS, NIÑOS, ADOLESCENTES Y LA FAMILIA*
 
 *NOTAS:*
 
@@ -1099,73 +1033,73 @@ XII.- Que sean impuestas previo procedimiento y derecho de audiencia del sancion
 
 *REFORMA VIGENTE.- Reformado por artículo quinto del Decreto No. 242, publicado en el Periódico Oficial “Tierra y Libertad” No. 5707, de fecha 2019/05/22. Vigencia: 2019/05/23. Antes decía: La Procuraduría de Protección de Niñas, Niños, Adolescentes y la Familia, garantizará a las personas adultas mayores:*
 
-I. La vigilancia en el respeto a los derechos de las personas adultas mayores;
+*I. La vigilancia en el respeto a los derechos de las personas adultas mayores;*
 
-II. La recepción de quejas, denuncias e informes en relación a las personas adultas mayores; poner en conocimiento de las autoridades competentes y en caso de ser procedente, iniciar y llevar las acciones legales que procedan;
+*II. La recepción de quejas, denuncias e informes en relación a las personas adultas mayores; poner en conocimiento de las autoridades competentes y en caso de ser procedente, iniciar y llevar las acciones legales que procedan;*
 
-III. Que sean proporcionados en forma gratuita los servicios de asistencia jurídica y de orientación social a las personas adultas mayores en los trámites o procedimientos relacionados con ellas;
+*III. Que sean proporcionados en forma gratuita los servicios de asistencia jurídica y de orientación social a las personas adultas mayores en los trámites o procedimientos relacionados con ellas;*
 
-IV. La colaboración y auxilio a las autoridades laborales competentes, en la vigilancia y aplicación de la legislación laboral aplicable a las personas adultas mayores;
+*IV. La colaboración y auxilio a las autoridades laborales competentes, en la vigilancia y aplicación de la legislación laboral aplicable a las personas adultas mayores;*
 
-V. Que sean puestos a disposición del Ministerio Público o de cualquier órgano jurisdiccional, lo elementos a su alcance en la protección de sus derechos, derivados de los procedimientos o procesos que afecten o puedan afectar a las personas adultas mayores;
+*V. Que sean puestos a disposición del Ministerio Público o de cualquier órgano jurisdiccional, lo elementos a su alcance en la protección de sus derechos, derivados de los procedimientos o procesos que afecten o puedan afectar a las personas adultas mayores;*
 
-VI. La comparecencia ante las autoridades o instituciones competentes;
+*VI. La comparecencia ante las autoridades o instituciones competentes;*
 
-VII. Que sean denunciados ante las autoridades que corresponda, los casos de maltrato, lesiones, abuso físico o psíquico, abandono, descuido o negligencia y en general cualquier conducta de acción u omisión que perjudique a las personas adultas mayores, para lograr la protección jurídica, física y emocional de éste y la aplicación de las sanciones que procedan;
+*VII. Que sean denunciados ante las autoridades que corresponda, los casos de maltrato, lesiones, abuso físico o psíquico, abandono, descuido o negligencia y en general cualquier conducta de acción u omisión que perjudique a las personas adultas mayores, para lograr la protección jurídica, física y emocional de éste y la aplicación de las sanciones que procedan;*
 
-VIII. Para el cumplimiento de sus atribuciones, podrá solicitar de cualquier autoridad los informes, datos estadísticos, implementos y auxilio que requiera;
+*VIII. Para el cumplimiento de sus atribuciones, podrá solicitar de cualquier autoridad los informes, datos estadísticos, implementos y auxilio que requiera;*
 
-IX. La realización de visitas de inspección, vigilancia y evaluación en la prestación de los servicios de asistencia privada a las personas adultas mayores;
+*IX. La realización de visitas de inspección, vigilancia y evaluación en la prestación de los servicios de asistencia privada a las personas adultas mayores;*
 
-X. Que sean gestionadas ante las autoridades del Registro Civil, el registro extemporáneo de las personas adultas mayores;
+*X. Que sean gestionadas ante las autoridades del Registro Civil, el registro extemporáneo de las personas adultas mayores;*
 
-XI. Que sean llevados a cabo los censos estadísticos de los casos y asuntos que sobre las personas adultas mayores conozca; y ejecutará los programas de orientación y difusión de los derechos del mismo;
+*XI. Que sean llevados a cabo los censos estadísticos de los casos y asuntos que sobre las personas adultas mayores conozca; y ejecutará los programas de orientación y difusión de los derechos del mismo;*
 
-XII. Llevará un registro y vigilará el funcionamiento de las instituciones públicas y privadas que otorguen asistencia social a las personas adultas mayores, haciendo del conocimiento a la Secretaría de Salud sobre las irregularidades advertidas, a efecto de que ésta imponga las sanciones reglamentarias que para tal efecto se señalen, y
+*XII. Llevará un registro y vigilará el funcionamiento de las instituciones públicas y privadas que otorguen asistencia social a las personas adultas mayores, haciendo del conocimiento a la Secretaría de Salud sobre las irregularidades advertidas, a efecto de que ésta imponga las sanciones reglamentarias que para tal efecto se señalen, y*
 
-XIII. Las demás que le confieran otros ordenamientos.
+*XIII. Las demás que le confieran otros ordenamientos.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo cuarto del Decreto 3450, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5628 de fecha 2018/08/30. Vigencia 2018/08/31. Antes decía: XII. Que sean impuestas previo procedimiento y derecho de audiencia del sancionado las sanciones administrativas que este ordenamiento establece;*
 
-XIII. Llevar un registro y vigilar el funcionamiento de las instituciones públicas y privadas que otorguen asistencia social a las personas adultas mayores, haciendo del conocimiento a las autoridades competentes sobre las irregularidades advertidas, a efecto de que se imponga las sanciones reglamentarias que para tal efecto se señalen;
+*XIII. Llevar un registro y vigilar el funcionamiento de las instituciones públicas y privadas que otorguen asistencia social a las personas adultas mayores, haciendo del conocimiento a las autoridades competentes sobre las irregularidades advertidas, a efecto de que se imponga las sanciones reglamentarias que para tal efecto se señalen;*
 
-XIV. Brindar alojamiento a las personas adultas mayores, que por eventualidad hayan sido afectados por una contingencia o siniestro y se encuentren desprotegidos, otorgándoles un trato digno con calidad y respeto;
+*XIV. Brindar alojamiento a las personas adultas mayores, que por eventualidad hayan sido afectados por una contingencia o siniestro y se encuentren desprotegidos, otorgándoles un trato digno con calidad y respeto;*
 
-XV. Denunciar ante las autoridades competentes, cuando sea procedente, cualquier caso de maltrato, lesiones, abuso físico o psíquico, sexual, abandono, descuido o negligencia, explotación y, en general, cualquier acto que perjudique a las personas adultas mayores;
+*XV. Denunciar ante las autoridades competentes, cuando sea procedente, cualquier caso de maltrato, lesiones, abuso físico o psíquico, sexual, abandono, descuido o negligencia, explotación y, en general, cualquier acto que perjudique a las personas adultas mayores;*
 
-XVI. Coadyuvar con Fiscalía General del Estado, en la atención y tratamiento de las personas adultas mayores víctimas de cualquier delito; y
+*XVI. Coadyuvar con Fiscalía General del Estado, en la atención y tratamiento de las personas adultas mayores víctimas de cualquier delito; y*
 
-XVII. Las demás que le confieran otros ordenamientos jurídicos.
+*XVII. Las demás que le confieran otros ordenamientos jurídicos.*
 
 *OBSERVACIÓN GENERAL.- Dentro del cuerpo del Decreto No. 3450, se modifican únicamente las fracciones XII y XIII; sin embargo, en el Decreto señalado se omiten las fracciones XIV, XV XVI y XVII, adicionadas dada la reforma publicada en el Periódico Oficial “Tierra y Libertad”, No. 5611 Alcance, de fecha 2018/07/11. Vigencia: 2018/07/12. No encontrándose fe de erratas a la fecha.*
 
 *REFORMA SIN VIGENCIA.- Reformado por artículo quinto del Decreto No. 3248, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5611 Alcance, de fecha 2018/07/11. Vigencia: 2018/07/12. Antes decía: La Procuraduría de la Defensa del Menor y la Familia, garantizará a las personas adultas mayores:*
 
-I.- La vigilancia en el respeto a los derechos de las personas adultas mayores;
+*I.- La vigilancia en el respeto a los derechos de las personas adultas mayores;*
 
-II.- La recepción de quejas, denuncias e informes en relación a las personas adultas mayores; poner en conocimiento de las autoridades competentes y en caso de ser procedente, iniciar y llevar las acciones legales que procedan;
+*II.- La recepción de quejas, denuncias e informes en relación a las personas adultas mayores; poner en conocimiento de las autoridades competentes y en caso de ser procedente, iniciar y llevar las acciones legales que procedan;*
 
-III.- Que sean proporcionados en forma gratuita los servicios de asistencia jurídica y de orientación social a las personas adultas mayores en los trámites o procedimientos relacionados con ellas;
+*III.- Que sean proporcionados en forma gratuita los servicios de asistencia jurídica y de orientación social a las personas adultas mayores en los trámites o procedimientos relacionados con ellas;*
 
-IV.- La colaboración y auxilio a las autoridades laborales competentes, en la vigilancia y aplicación de la legislación laboral aplicable a las personas adultas mayores;
+*IV.- La colaboración y auxilio a las autoridades laborales competentes, en la vigilancia y aplicación de la legislación laboral aplicable a las personas adultas mayores;*
 
-V.- Que sean puestos a disposición del Ministerio Público o de cualquier órgano jurisdiccional, lo elementos a su alcance en la protección de sus derechos, derivados de los procedimientos o procesos que afecten o puedan afectar a las personas adultas mayores;
+*V.- Que sean puestos a disposición del Ministerio Público o de cualquier órgano jurisdiccional, lo elementos a su alcance en la protección de sus derechos, derivados de los procedimientos o procesos que afecten o puedan afectar a las personas adultas mayores;*
 
-VI.- La comparencia ante las autoridades o instituciones competentes;
+*VI.- La comparencia ante las autoridades o instituciones competentes;*
 
-VII.- Que sean denunciados ante las autoridades que corresponda, los casos de maltrato, lesiones, abuso físico o psíquico, abandono, descuido o negligencia y en general cualquier conducta de acción u omisión que perjudique a las personas adultas mayores, para lograr la protección jurídica, física y emocional de éste y la aplicación de las sanciones que procedan;
+*VII.- Que sean denunciados ante las autoridades que corresponda, los casos de maltrato, lesiones, abuso físico o psíquico, abandono, descuido o negligencia y en general cualquier conducta de acción u omisión que perjudique a las personas adultas mayores, para lograr la protección jurídica, física y emocional de éste y la aplicación de las sanciones que procedan;*
 
-VIII.- Para el cumplimiento de sus atribuciones, podrá solicitar de cualquier autoridad los informes, datos estadísticos, implementos y auxilio que requiera;
+*VIII.- Para el cumplimiento de sus atribuciones, podrá solicitar de cualquier autoridad los informes, datos estadísticos, implementos y auxilio que requiera;*
 
-IX.- La realización de visitas de inspección, vigilancia y evaluación en la prestación de los servicios de asistencia privada a las personas adultas mayores;
+*IX.- La realización de visitas de inspección, vigilancia y evaluación en la prestación de los servicios de asistencia privada a las personas adultas mayores;*
 
-X.- Que sean gestionadas ante las autoridades del Registro Civil, el registro extemporáneo de las personas adultas mayores;
+*X.- Que sean gestionadas ante las autoridades del Registro Civil, el registro extemporáneo de las personas adultas mayores;*
 
-XI.- Que sean llevados a cabo los censos estadísticos de los casos y asuntos que sobre las personas adultas mayores conozca; y ejecutará los programas de orientación y difusión de los derechos del mismo;
+*XI.- Que sean llevados a cabo los censos estadísticos de los casos y asuntos que sobre las personas adultas mayores conozca; y ejecutará los programas de orientación y difusión de los derechos del mismo;*
 
-XII.- Que sean impuestas previo procedimiento y derecho de audiencia del sancionado las sanciones administrativas que este ordenamiento establece; y
+*XII.- Que sean impuestas previo procedimiento y derecho de audiencia del sancionado las sanciones administrativas que este ordenamiento establece; y*
 
-XIII.- Las demás que le confiera la Junta de Gobierno del Sistema para el Desarrollo Integral de la Familia y otros ordenamientos.
+*XIII.- Las demás que le confiera la Junta de Gobierno del Sistema para el Desarrollo Integral de la Familia y otros ordenamientos.*
 
 ### TÍTULO SEXTO · DEL CONSEJO ESTATAL PARA LA INTEGRACIÓN, ASISTENCIA, PROMOCIÓN Y DEFENSA DE LOS DERECHOS DE LAS PERSONAS ADULTAS MAYORES
 
@@ -1193,13 +1127,13 @@ V. Dos Diputados del Congreso del Estado, el primero de la Comisión de Atenció
 
 *REFORMA VIGENTE.- Se refoman las fracciónes II y V del artículo 36, por ARTICULO PRIMERO del Decreto No. 1183, publicado en el Periódico Oficial “Tierra y Libertad”, número 6611, de fecha 2026/10/07. Vigente 2026/10/08. Antes Decia: Artículo 36. El Consejo estará integrado por las personas titulares de:*
 
-I. …
+*I. …*
 
-II. La Secretaría de Desarrollo Social quien fungirá como Secretario Técnico;
+*II. La Secretaría de Desarrollo Social quien fungirá como Secretario Técnico;*
 
-III. … a la IV. …
+*III. … a la IV. …*
 
-V. Dos Diputados del Congreso del Estado, el primero de la Comisión de Atención a Grupos Vulnerables y a Personas con Discapacidad, y el segundo de la Comisión de Salud;
+*V. Dos Diputados del Congreso del Estado, el primero de la Comisión de Atención a Grupos Vulnerables y a Personas con Discapacidad, y el segundo de la Comisión de Salud;*
 
 *REFORMA VIGENTE.- Se reforma la fracción II, por artículo único del Decreto No. 2360, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5292, de fecha 2015/06/03. Vigencia 2015/06/04. Antes decía: II. La Secretaría de Desarrollo Humano y Social quien fungirá como Secretario Técnico;*
 
@@ -1307,17 +1241,17 @@ VII. En general los hechos u omisiones que produzcan o puedan producir daño o a
 
 *REFORMA VIGENTE.- Se reforma la fracción II del artículo 45, por ARTICULO PRIMERO del Decreto No. 1183, publicado en el Periódico Oficial “Tierra y Libertad”, número 6611, de fecha 2026/10/07. Vigente 2026/10/08. Antes Decia: Artículo 45. …*
 
-I. …
+*I. …*
 
-II. Realizar cualquier actividad que implique abuso, explotación o maltrato hacia las personas mayores;
+*II. Realizar cualquier actividad que implique abuso, explotación o maltrato hacia las personas mayores;*
 
-III. … A la VII. …
+*III. … A la VII. …*
 
 *REFORMA VIGENTE.- Se reforma la fracción I y se adiciona y recorre una fracción para quedar como fracción V, recorriéndose la actual fracción V a la fracción VI y la VI a la fracción VII, por artículo único del Decreto No. 2360, publicado en el Periódico Oficial “Tierra y Libertad”, No. 5292, de fecha 2015/06/03. Vigencia 2015/06/04. Antes decían: I. Realizar cualquier acto que implique abandono, desamparo, discriminación, humillación, burla o mofa hacia las personas adultas mayores;*
 
-V. Negar o impedir injustificadamente a las personas adultas mayores el acceso a los diferentes servicios a que tienen derecho en virtud de lo establecido en esta Ley; y
+*V. Negar o impedir injustificadamente a las personas adultas mayores el acceso a los diferentes servicios a que tienen derecho en virtud de lo establecido en esta Ley; y*
 
-VI. En general los hechos u omisiones que produzcan o puedan producir daño o afectación a los derechos y garantías de las personas adultas mayores, así como cualquier violación o infracción a las disposiciones de esta Ley, o a las contempladas por otros ordenamientos jurídicos, o en otras disposiciones de la misma.
+*VI. En general los hechos u omisiones que produzcan o puedan producir daño o afectación a los derechos y garantías de las personas adultas mayores, así como cualquier violación o infracción a las disposiciones de esta Ley, o a las contempladas por otros ordenamientos jurídicos, o en otras disposiciones de la misma.*
 
 ###### Artículo 46.
 
@@ -1339,9 +1273,9 @@ En el caso de cometer alguna infracción de las establecidas en la fracción II 
 
 *REFORMA VIGENTE.- Se refoma el último párrafo y se adiciona un último párrafo al artículo 46, por ARTICULOS PRIMERO y SEGUNDO del Decreto No. 1183, publicado en el Periódico Oficial “Tierra y Libertad”, número 6611, de fecha 2026/10/07. Vigente 2026/10/08. Antes Decia: Articulo 46. …*
 
-I. … A la IV. …
+*I. … A la IV. …*
 
-Las anteriores sanciones se aplicarán, con independencia a las que resulten aplicables por faltas cometidas por servidores públicos en el ejercicio de su empleo, cargo, o comisión, conforme a la Ley Estatal de Responsabilidades de los Servidores Públicos.
+*Las anteriores sanciones se aplicarán, con independencia a las que resulten aplicables por faltas cometidas por servidores públicos en el ejercicio de su empleo, cargo, o comisión, conforme a la Ley Estatal de Responsabilidades de los Servidores Públicos.*
 
 *REFORMA VIGENTE.- Reformada la fracción II, por artículo único del Decreto No. 1473 publicado en el Periódico Oficial “Tierra y Libertad” No. 5478 de fecha 2017/03/01. Vigencia 2017/03/02. Antes decía: II. Multa de 30 a 180 días de salario mínimo general vigente en el Estado; si el infractor fuere jornalero, obrero o no asalariado, la multa será de un día de su jornal, salario o ingreso diario; la que podrá ser triplicada en caso de reincidencia;*
 

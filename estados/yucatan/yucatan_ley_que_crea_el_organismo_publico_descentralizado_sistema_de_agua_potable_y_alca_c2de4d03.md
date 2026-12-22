@@ -4,7 +4,7 @@ slug: yucatan_ley_que_crea_el_organismo_publico_descentralizado_sistema_de_agua_
 kind: ley
 jurisdiction: Yucatán
 last_reform: '1999-09-02'
-articles: 0
+articles: 17
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/ley_98.pdf
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
@@ -15,25 +15,25 @@ congress_last_reform: '1999-09-02'
 
 # Ley que Crea el Organismo Público Descentralizado Sistema de Agua Potable y Alcantarillado del Municipio de Motul, Yucatán
 
-GOBIERNO DEL ESTADO DECRETO NUMERO 223
+###### Artículo 1.
 
-C. VÍCTOR MANUEL CERVERA PACHECO, GOBERNADOR CONSTITUCIONAL DEL ESTADO LIBRE Y SOBERANO DE YUCATÁN, A SUS HABITANTES HAGO SABER:
+El Sistema Municipal de Agua Potable de la ciudad de Motul, Yucatán, es un organismo público descentralizado, dotado de capacidad y personalidad propia, que tiene por objeto la administración, operación, conservación y construcción de los Sistemas de Agua Potable de esta ciudad y sus disposiciones son de orden público y observancia general.
 
-“EL H. CONGRESO DEL ESTADO LIBRE Y SOBERANO DE YUCATÁN, D E C R E T A:
+###### Artículo 2.
 
-LEY QUE CREA EL ORGANISMO PÚBLICO DESCENTRALIZADO SISTEMA DE AGUA POTABLE Y ALCANTARILLADO DEL MUNICIPIO DE MOTUL, YUCATÁN.
+El Sistema de Agua Potable y Alcantarillado del Municipio de Motul, Yucatán, para la realización de sus actividades y el cumplimiento de sus obligaciones, tendrá su domicilio en la cabecera municipal de Motul, Yucatán.
 
-¬Artículo 1.-¬ El Sistema Municipal de Agua Potable de la ciudad de Motul, Yucatán, es un organismo público descentralizado, dotado de capacidad y personalidad propia, que tiene por objeto la administración, operación, conservación y construcción de los Sistemas de Agua Potable de esta ciudad y sus disposiciones son de orden público y observancia general.
+###### Artículo 3.
 
-¬Artículo 2.-¬ El Sistema de Agua Potable y Alcantarillado del Municipio de Motul, Yucatán, para la realización de sus actividades y el cumplimiento de sus obligaciones, tendrá su domicilio en la cabecera municipal de Motul, Yucatán.
-
-¬Artículo 3.-¬ El Órgano de Gobierno para la administración y dirección del Sistema será:
+El Órgano de Gobierno para la administración y dirección del Sistema será:
 
 I. El Consejo Directivo, y
 
 II. El Director del Sistema.
 
-¬Artículo 4.-¬ El Consejo Directivo, estará integrado de la siguiente manera:
+###### Artículo 4.
+
+El Consejo Directivo, estará integrado de la siguiente manera:
 
 I. Un Presidente que será el Presidente Municipal de esta ciudad de Motul.
 
@@ -47,7 +47,9 @@ IV. Tres representantes de los usuarios de este servicio, que serán nombrados p
 
 V. Tendrán el carácter de asesores técnicos del sistema, el Director de los Servicios Públicos de esta ciudad de Motul, el representante de la C.N.A., el representante de obras públicas del Gobierno del Estado y el representante de la J.A.P.A.Y.
 
-¬Artículo 5.-¬ Son facultades del Consejo Directivo del Sistema Municipal de Agua Potable y Alcantarillado del Municipio de Motul, Yucatán, las siguientes:
+###### Artículo 5.
+
+Son facultades del Consejo Directivo del Sistema Municipal de Agua Potable y Alcantarillado del Municipio de Motul, Yucatán, las siguientes:
 
 I. Vigilar la prestación de los servicios de agua potable en todo el territorio municipal;
 
@@ -67,9 +69,13 @@ VIII. Vigilar que todos los ingresos que se recauden se destine al patrimonio de
 
 IX. Las demás disposiciones que le faculte esta Ley.
 
-¬Artículo 6.-¬ Los miembros del Consejo Directivo del Sistema Municipal de Agua Potable y Alcantarillado, no percibirán salario ni emolumento alguno por sus servicios, teniendo éstas carácter de honorario, excepto el Director.
+###### Artículo 6.
 
-¬Artículo 7.-¬ Son facultades del Presidente del Consejo:
+Los miembros del Consejo Directivo del Sistema Municipal de Agua Potable y Alcantarillado, no percibirán salario ni emolumento alguno por sus servicios, teniendo éstas carácter de honorario, excepto el Director.
+
+###### Artículo 7.
+
+Son facultades del Presidente del Consejo:
 
 I. Convocar al Consejo Directivo cuando lo estime necesario;
 
@@ -81,9 +87,13 @@ IV. Presidir las sesiones del Consejo Directivo teniendo el voto de calidad en c
 
 V. Las demás que esta Ley u otras normas sean aplicables.
 
-¬Artículo 8.-¬ El Secretario de Actas y Acuerdos será designado por el Consejo Directivo a propuesta del Presidente del Consejo, en su primera sesión por la mayoría de sus integrantes.
+###### Artículo 8.
 
-¬Artículo 9.-¬ El Secretario de Actas y Acuerdos tendrá las facultades siguientes:
+El Secretario de Actas y Acuerdos será designado por el Consejo Directivo a propuesta del Presidente del Consejo, en su primera sesión por la mayoría de sus integrantes.
+
+###### Artículo 9.
+
+El Secretario de Actas y Acuerdos tendrá las facultades siguientes:
 
 I. Llevar el control de actas y acuerdos;
 
@@ -93,7 +103,9 @@ III. Comunicar a los integrantes del Consejo cuando menos con tres días de anti
 
 IV. Las demás que el Consejo Directivo y esta ley le faculten.
 
-¬Artículo 10.-¬ El Director General del Servicio Municipal de Agua Potable y Alcantarillado, tendrá las siguientes facultades:
+###### Artículo 10.
+
+El Director General del Servicio Municipal de Agua Potable y Alcantarillado, tendrá las siguientes facultades:
 
 I. Celebrar toda clase de actos y contratos inherentes al Sistema Municipal de Agua Potable;
 
@@ -123,7 +135,9 @@ XIII. Las facultades antes mencionadas las ejercerá con las limitaciones que se
 
 XIV. Las demás que esta Ley y el Consejo Directivo le faculten.
 
-¬Artículo 11.-¬ Los asesores técnicos tendrán las facultades siguientes:
+###### Artículo 11.
+
+Los asesores técnicos tendrán las facultades siguientes:
 
 I. Proponer las posibles soluciones a los problemas que el Consejo Directivo les plantee;
 
@@ -131,7 +145,9 @@ II. En las sesiones del Consejo tendrá voz pero no voto, y
 
 III. Las demás que le confiera el Consejo y esta Ley.
 
-¬Artículo 12.-¬ El patrimonio del Sistema Municipal de Agua Potable estará integrado por:
+###### Artículo 12.
+
+El patrimonio del Sistema Municipal de Agua Potable estará integrado por:
 
 I. Las cuotas de servicio y cualquier otro ingreso que recibió el Sistema Municipal de Agua Potable;
 
@@ -141,7 +157,9 @@ III. Las donaciones, subsidios y cualquier liberalidad que reciba el Sistema Mun
 
 IV. Los demás bienes, derechos y aprovechamientos que le fijen las leyes y reglamentos.
 
-¬Artículo 13.-¬ El Sistema de Agua Potable y Alcantarillado del Municipio de Motul, Yucatán, deberá llevar un libro de inventario debidamente autorizado y actualizado que contendrá:
+###### Artículo 13.
+
+El Sistema de Agua Potable y Alcantarillado del Municipio de Motul, Yucatán, deberá llevar un libro de inventario debidamente autorizado y actualizado que contendrá:
 
 I. La descripción de los bienes muebles e inmuebles que formen su patrimonio, forma y fecha de adquisición;
 
@@ -149,13 +167,21 @@ II. El destino de dichos bienes y movimientos que llegasen a ocurrir, en relaci�
 
 III. Otros aspectos que modifiquen substancialmente su patrimonio, tales como créditos que requieran, donaciones, aportaciones, cobros por servicios y cualesquiera otros actos que afecten su patrimonio de operaciones.
 
-¬Artículo 14.-¬ Los superávit del sistema se destinarán en la proporción que apruebe el Consejo Directivo a incrementar sus actividades de ampliación, operación, conservación y administración.
+###### Artículo 14.
 
-¬Artículo 15.-¬ El Consejo Directivo implementará los medios de auditoría y vigilancia que juzgue necesarios para el buen desempeño de los objetivos y actividades del Sistema de Agua Potable y Alcantarillado del Municipio de Motul, Yucatán. Las cuentas del organismo público descentralizado serán enviadas para su revisión y glosa a la Contaduría Mayor de Hacienda del H. Congreso del Estado, al presentarse la cuenta pública del H. Ayuntamiento de Motul, Yucatán.
+Los superávit del sistema se destinarán en la proporción que apruebe el Consejo Directivo a incrementar sus actividades de ampliación, operación, conservación y administración.
 
-¬Artículo 16.-¬ Las relaciones de trabajo entre el sistema y sus trabajadores se regirán por las disposiciones contenidas en la Ley de los Trabajadores al Servicio del Estado y Municipios de Yucatán.
+###### Artículo 15.
 
-¬Artículo 17.-¬ Cuando por razones de interés general o por disposición legal y previa autorización del H. Congreso del Estado, dejare de existir el Sistema de Agua Potable y Alcantarillado del Municipio de Motul, Yucatán, todos los bienes que formen su patrimonio pasarán a formar parte del patrimonio del Municipio de Motul, Yucatán.
+El Consejo Directivo implementará los medios de auditoría y vigilancia que juzgue necesarios para el buen desempeño de los objetivos y actividades del Sistema de Agua Potable y Alcantarillado del Municipio de Motul, Yucatán. Las cuentas del organismo público descentralizado serán enviadas para su revisión y glosa a la Contaduría Mayor de Hacienda del H. Congreso del Estado, al presentarse la cuenta pública del H. Ayuntamiento de Motul, Yucatán.
+
+###### Artículo 16.
+
+Las relaciones de trabajo entre el sistema y sus trabajadores se regirán por las disposiciones contenidas en la Ley de los Trabajadores al Servicio del Estado y Municipios de Yucatán.
+
+###### Artículo 17.
+
+Cuando por razones de interés general o por disposición legal y previa autorización del H. Congreso del Estado, dejare de existir el Sistema de Agua Potable y Alcantarillado del Municipio de Motul, Yucatán, todos los bienes que formen su patrimonio pasarán a formar parte del patrimonio del Municipio de Motul, Yucatán.
 
 ## TRANSITORIOS
 

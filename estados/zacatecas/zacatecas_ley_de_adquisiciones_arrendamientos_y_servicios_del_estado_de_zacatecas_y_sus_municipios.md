@@ -2264,6 +2264,8 @@ Desacato de la autoridad
 
 El desacato de las convocantes a las resoluciones y acuerdos que emita la Secretaría de la Función Pública o el órgano interno de control, en los procedimientos de inconformidad, será sancionado de acuerdo a lo previsto en la ley aplicable en materia de responsabilidades administrativas.
 
+## OTRAS DISPOSICIONES DEL DECRETO
+
 ARTÍCULO SEGUNDO. Se derogan los artículos 21 Bis y 21 Ter de la Ley de las Entidades Públicas Paraestatales, para quedar como sigue:
 
 Artículo 21 Bis. Se deroga.

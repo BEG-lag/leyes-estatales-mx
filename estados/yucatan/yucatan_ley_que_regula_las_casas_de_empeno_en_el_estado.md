@@ -4,7 +4,7 @@ slug: yucatan_ley_que_regula_las_casas_de_empeno_en_el_estado
 kind: ley
 jurisdiction: Yucatán
 last_reform: '2021-12-31'
-articles: 41
+articles: 36
 source: https://www.congresoyucatan.gob.mx/storage/legislacion/leyes/14883f_LEY%20CASAS%20DE%20EMPE%C3%91O%20(REF-%2031-12-21).doc
 publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
@@ -14,155 +14,11 @@ audit_date: '2026-12-19'
 
 # Ley que Regula las Casas de Empeño en el Estado
 
-#### CAPÍTULO I · DISPOSICIONES GENERALES
-
-###### ARTÍCULO 1.
-
-Objeto ARTÍCULO 2. Definiciones ARTÍCULO 3. Aplicación ARTÍCULO 4. Supletoriedad
-
-#### CAPÍTULO II · ATRIBUCIONES DE LAS AUTORIDADES
-
-ARTÍCULO 5. Atribuciones
-
-#### CAPÍTULO III · FUNCIONAMIENTO DE LAS CASAS DE EMPEÑO
-
-ARTÍCULO 6. Permisos ARTÍCULO 7. Publicidad de términos
-
-#### CAPÍTULO IV · PERMISOS
-
-##### SECCIÓN PRIMERA · DISPOSICIONES GENERALES
-
-ARTÍCULO 8. Duración de los permisos ARTÍCULO 9. Pago de derechos ARTÍCULO 10. Recurso de revisión
-
-##### SECCIÓN SEGUNDA · SOLICITUD DE EXPEDICIÓN DE LOS PERMISOS
-
-ARTÍCULO 11. Requisititos ARTÍCULO 12. Visitas de verificación ARTÍCULO 13. Plazo para resolver ARTÍULCO 14. Causas para negar la solicitud ARTÍCULO 15. Entrega del permiso ARTÍCULO 16. Información del permiso
-
-##### SECCIÓN TERCERA · MODIFICACIÓN DEL PERMISO
-
-ARTÍCULO 17. Causas ARTÍCULO 18. Plazo ARTÍCULO 19. Documentos a presentar ARTÍCULO 20. Resolución de la petición
-
-##### SECCIÓN CUARTA · REVALIDACIÓN DEL PERMISO
-
-ARTÍCULO 21. Documentación y plazo ARTÍCULO 22. Plazo para resolver
-
-##### SECCIÓN QUINTA · REPOSICIÓN DEL PERMISO
-
-ARTÍCULO 23. Causas ARTÍCULO 24. Requisitos ARTÍCULO 25. Plazo para resolver
-
-#### CAPÍTULO V · REGISTRO ESTATAL DE CASAS DE EMPEÑO
-
-ARTÍCULO 26. Contenido
-
-#### CAPÍTULO VI · OBLIGACIONES DE LOS PERMISIONARIOS
-
-ARTÍCULO 27. Obligaciones ARTÍCULO 28. Acreditación de la propiedad ARTÍCULO 29. Uso de los objetos pignorados ARTÍCULO 30. Responsabilidad por pérdidas
-
-#### CAPÍTULO VII · INFRACCIONES Y SANCIONES
-
-ARTÍCULO 31. Inspección ARTÍCULO 32. Autoridad sancionadora ARTÍCULO 33. Multas ARTÍCULO 34. Suspensión temporal del permiso ARTÍCULO 35. Cancelación de los permisos ARTÍCULO 36. Responsabilidades de los servidores públicos
-
-Decreto 383
-
-Publicado en el Diario Oficial del Gobierno del Estado
-
-el 2 de mayo de 2016
-
-Decreto 383/2016 por el que se emite la Ley que regula las Casas de Empeño en el Estado de Yucatán y se modifica la Ley General de Hacienda del Estado de Yucatán.
-
-Rolando Rodrigo Zapata Bello, gobernador del estado de Yucatán, con fundamento en los artículos 38, 55, fracción II, y 60 de la Constitución Política del Estado de Yucatán; y 14, fracciones VII y IX, del Código de la Administración Pública de Yucatán, a sus habitantes hago saber, que el H. Congreso del Estado de Yucatán se ha servido dirigirme el siguiente decreto:
-
-El Congreso del Estado Libre Y Soberano de Yucatán, conforme a lo dispuesto en los Artículos 29 y 30 Fracción V de la Constitución Política, 18 y 34 Fracción XIII de la Ley de Gobierno del Poder Legislativo, 117 y 118 del Reglamento de la Ley de Gobierno del Poder Legislativo, todos del Estado de Yucatán, emite la siguiente;
-
-E X P O S I C I Ó N DE M O T I V O S:
-
-PRIMERA.- La iniciativa en estudio, encuentran sustento normativo en lo dispuesto en los artículos 35 fracción I de la Constitución Política; 16 y 22 fracción VI de la Ley de Gobierno del Poder Legislativo, ambas del Estado de Yucatán, toda vez que dichas disposiciones facultan a los diputados para iniciar leyes y decretos.
-
-De igual forma, es preciso señalar que, esta Comisión Legislativa es competente para dictaminar el presente asunto, conforme al artículo 43 fracción I inciso b) de la Ley de Gobierno del Poder Legislativo del Estado de Yucatán, toda vez que se trata de cuestiones de naturaleza administrativa del Poder Ejecutivo del Estado como lo es la regulación de las casas de empeño.
-
-SEGUNDA.- La iniciativa que se dictamina propone la creación de la Ley que Regula las Casas de Empeño en el Estado de Yucatán con el objeto de regular la instalación, apertura y funcionamiento de las casas de empeño, cuya actividad principal es el otorgamiento de dinero al público por medio de contratos de mutuo con interés y garantía prendaria.
-
-En tal virtud, ante un contexto social y económico en el que las casas de empeño se constituyen como un referente para la obtención de créditos otorgados en garantía de bienes sobre todo para aquellas personas que carecen de recursos económicos, y toda vez que el Derecho se constituye como la fuerza coercitiva del Estado para guiar la actividad pública y limitar la actuación de los particulares, resulta fundamental fortalecer el marco jurídico a fin de que se supervise, vigile y norme la operación y funcionamiento de las casas de empeño, dentro del ámbito de la competencia estatal.
-
-Cabe mencionar que nos encontramos en un Estado de Derecho, en el que implica que se privilegien la primacía de la ley; un sistema jurídico de normas; legalidad en los actos de administración; la separación de poderes; la protección y garantía de los derechos humanos, y un examen de constitucionalidad de las leyes.”
-
-Es así que, la existencia de un Estado de Derecho implica que a través del marco jurídico se implementen mecanismos para garantizar a los ciudadanos el disfrute y protección por sus bienes y riquezas, siempre que se observe la legalidad en todas las conductas y operaciones que se efectúen.
-
-Por el contrario, cuando las ganancias proceden de orígenes turbios e ilegales, se hace menester que el Estado a través del orden normativo provea los instrumentos necesarios para lograr solucionar todos los efectos negativos que afecten a la sociedad.
-
-El Poder Legislativo como uno de los tres poderes del estado, posee la facultad de generar normatividad que permite proporcionar de certidumbre y legalidad jurídica al patrimonio de los individuos, así como la regulación de aquéllas actividades en las que se pretenda comprometer la riqueza o patrimonio de quien lo posee legítimamente.
-
-Cabe señalar que, las necesidades ante la que se enfrentan día a día los ciudadanos sobre ciertas eventualidades económicas, hace que aquéllos empleen diversos mecanismos a través de los cuales se pueda accesar de manera inmediata a la disponibilidad de dinero para que de esta manera puedan cubrir las necesidades que los apremia.
-
-Comúnmente, los ciudadanos tienden a realizar diversas actividades de carácter lícito que permiten concebir ganancias en beneficio a los mismos y a la economía global, contribuyendo de esta forma con la distribución de bienes y satisfactores. De manera paralela se realizan actividades ilícitas, que se valen de los mismos mecanismos para poder encubrirlas a través de complejos procesos.
-
-Entre estos mecanismos nos encontramos con las denominadas casas de empeño, instituciones comerciales cuya actividad consiste en la concesión de préstamos en dinero con garantía prendaria; sin embargo, son establecimientos cuya regulación es escasa en la entidad, lo que propicia, como consecuencia, la realización de actividades antijurídicas que dañan la seguridad y paz social.
-
-Las llamadas casas de empeño son un fenómeno confuso en el que participan instituciones o sociedades mercantiles, que aprovechan la falta de regulación o la poca claridad de disposiciones jurídicas, logrando el propósito de volver lícito lo que en su origen no lo fue.
-
-Como se puede observar, y ante la necesidad de las economías familiares, en los últimos años han incrementado este tipo de instituciones, motivo por el cual se hace necesaria la existencia de una normatividad que regulen su funcionamiento, toda vez que se trata de instituciones que tienen su origen desde la antigüedad prestando su servicio a la comunidad, concediendo préstamos sin mucha formalidad y de manera rápida.
-
-Es así que, se considera necesario que los legisladores nos ocupemos de proporcionar los lineamientos suficientes para que el Gobierno estatal se encuentre posibilitado de hacer cumplir las funciones encomendadas y coordinar la conducta de los ciudadanos para que obren dentro de los márgenes de lo legalmente permitido.
-
-TERCERA.- Al respecto, es de exponerse que con la multicitada iniciativa de ley, se pretende instaurar las bases para el establecimiento y funcionamiento de las casas de empeño, con la pretensión de que se ofrezca a la ciudadanía una celebración protegida y apegada a derecho, respecto de los contratos de mutuo con interés y contratos de prenda que se lleven a cabo dentro del Estado de Yucatán. Ello conlleva la finalidad de proteger a las personas que se ven en la necesidad de asistir a los establecimientos, solicitando a través de la celebración de dichos contratos, un préstamo de dinero.
-
-En tal virtud, y con el propósito de salvaguardar los intereses de las personas que acudan a solicitar los servicios de las casas de empeño, se requiere expedir una normatividad para que los establecimientos que se encuentren funcionando en la entidad y los de nuevo comienzo, operen dentro de un marco jurídico que proporcione establecer mecanismos de control y de registro pertinentes.
-
-Es necesario recalcar que las actividades que realizan las casas de empeño, y la proliferación de las mismas, sobrepasan a las autoridades que son competentes para llevar acabo la correcta vigilancia y supervisión de éstas por lo que con la reglamentación de las mismas se podrá contribuir positivamente con la seguridad en el estado al vigilar el correcto funcionamiento de aquéllas.
-
-Por otra parte, la Procuraduría Federal del Consumidor ha señalado que en todo el país tiene registrado 5 mil 345 casas de empeño en las que se ha detectado que existen muchas más que carecen de acreditación ante la Procuraduría Federal del Consumidor. Con estas acciones de supervisión, se previene y evita que se formalice el intercambio de artículos que pudieran ser de procedencia lícita.
-
-A su vez, ha informado que tan solo en esta entidad, en lo que va de 2016 ha suspendido la actividad comercial de 19 casas de empeño a causa de diversas irregularidades en los contratos de adhesión y por no exhibir con claridad términos y condiciones de los préstamos que se ofrecen a los consumidores.
-
-Por lo que se aduce la importancia de establecer medidas que ayuden a contribuir para tutelar los bienes de los usuarios de las casas de empeño, para así evitar que en esos establecimientos se acepten cosas robadas o que se teman de su procedencia, y poder garantizar la legalidad de las transacciones que se celebren en estos establecimientos.
-
-En este sentido, el Congreso estatal tiene la obligación de coadyuvar para fortalecer las medidas tendientes a mejorar las condiciones de seguridad pública, en tal virtud, y sumergidos en la dinámica del fortalecimiento del Estado de Derecho, es preciso coartar las acciones de quienes han hecho del delito su forma de vida, por lo que es factible establecer normas que además de prevenir y reprimir la comisión de delitos, inhiban la existencia y proliferación de establecimientos irregulares en los que se permita la comercialización de productos de procedencia ilícita.
-
-CUARTA.- Cabe destacar que nuestra facultad legislativa, en lo que se refiere a la regulación de las casas de empeño, se encuentra dentro del ámbito de competencia sin invadir la esfera de competencia federal, dicha premisa se encuentra robustecida con el criterio sostenido por la Suprema Corte de Justicia de la Nación en la tesis aislada, denominada CASAS DE EMPEÑO. LA FACULTAD DE LOS CONGRESOS LOCALES PARA REGULAR EL PERMISO QUE EL ESTABLECIMIENTO MERCANTIL DEBE OBTENER PARA OFRECER AL PÚBLICO LA CELEBRACIÓN DE CONTRATOS DE MUTUO CON INTERÉS Y GARANTÍA PRENDARIA, NO INVADE LAS ATRIBUCIONES DEL CONGRESO DE LA UNIÓN.
-
-En esta tesis se alude que si bien es cierto que las sociedades mercantiles que funcionan como casas de empeño realizan actos de comercio y, por tanto, les aplica la regulación federal en relación con el contrato de mutuo con interés y garantía prendaria que celebran con los usuarios de ese servicio, también lo es que ello no es obstáculo para que los Congresos locales estén facultados para regular, en sus Estados, el permiso que el establecimiento mercantil debe obtener para ofrecer al público la celebración de dichos contratos, pues esa facultad, conforme al artículo 124 constitucional, no se otorga expresamente al Congreso de la Unión y, por tanto, no se invaden atribuciones de éste.
-
-Aunado a lo anterior, resulta de gran trascendencia para la entidad, ya que existirá una norma legal que regule a las casas de empeño en cuanto a su funcionamiento, estableciendo como obligación el obtener un permiso previo por parte del Ejecutivo del Estado a fin de que se asegure la identidad de quienes acuden a realizar un empeño así como la procedencia del objeto del mismo.
-
-Ante tal circunstancia éste Cuerpo Colegiado, se ha dado a la tarea de analizar a fondo la propuesta planteada, por lo que coincidimos con la intención de los iniciadores en su manifestación de regular los establecimientos cuya actividad principal es ofertar al público préstamos de dinero mediante la celebración de contratos de mutuo con interés y garantía prendaria, así como frenar el flujo de artículos robados.
-
-Por lo que, la finalidad última de legislar en la materia en el ámbito local consiste en garantizar que las actividades que se desarrollan en las casas de empeño no se desvíen del objetivo de su creación, actuando con legalidad y brindando certeza jurídica a quienes acuden por sus servicios.
-
-QUINTA.- Ante todo lo anterior, los integrantes de esta comisión parlamentaria coincidimos con la necesidad de legislar en esta materia, toda vez que conlleva beneficios importantes para la sociedad, es así que consideramos loable destacar del contenido del proyecto de ley, lo siguiente:
-
-Se establece como objeto regular la instalación y el funcionamiento de todos aquellos establecimientos que, en forma habitual o profesional, realicen u oferten al público contrataciones u operaciones de mutuo con interés y garantía prendaria;
-
-Se señala como obligación inscribirse ante el Registro Estatal de Casas de Empeño;
-
-Se prevé la necesidad de contratar en forma inmediata de una póliza de seguro que le permita responder por los daños y perjuicios que pudiera causarse a las prendas dadas en garantía;
-
-Se instaura las causales que motivarán la aplicación de una multa, la suspensión temporal del permiso, la cancelación definitiva del mismo, clausura temporal o definitiva del establecimiento;
-
-Se crea la obligación del pignorante de identificarse y acreditar la propiedad del bien en prenda, sea con documentación o manifestación bajo protesta de decir verdad;
-
-También señala que se deberá informar a la Fiscalía General del Estado y a la Secretaría de Seguridad Pública sobre las transacciones que se realicen en las casas de empeño de conformidad con los lineamientos señalados en ley, y
-
-Se instituye la obligatoriedad de las casas de empeño de contar con el permiso expedido por la autoridad correspondiente para su instalación y debido funcionamiento.
-
-Como se observa, esta normatividad brindará certeza jurídica a los usuarios y permitirá transparentar esta actividad, en aras de proteger el patrimonio de los yucatecos, por lo que la consideramos viable.
-
-Cabe destacar que durante el estudio del proyecto de ley en las sesiones de trabajo de esta Comisión Permanente, se realizaron diversas aportaciones por parte de las distintas fracciones legislativas de este Congreso, que permitieron enriquecer y mejorar el contenido de la misma, así como las adecuaciones necesarias que corresponden a técnica legislativa. Quedando la Ley de nueva creación que Regula las Casas de Empeño en el Estado de Yucatán, conformada por 36 artículos divididos en 7 capítulos y 4 artículos transitorios; así como modificaciones a la Ley General de Hacienda del Estado de Yucatán, las cuales derogan algunas disposiciones sobre la regulación de las casas de empeños.
-
-Es así que, los diputados integrantes de ésta Comisión Permanente de Puntos Constitucionales y Gobernación, nos pronunciamos a favor de la misma, con los razonamientos y adecuaciones antes planteadas.
-
-En tal virtud, con fundamento en los artículos 30 fracción V de la Constitución Política, 18, 43 fracción I inciso b) y 44 fracción VIII de la Ley de Gobierno del Poder Legislativo y 71 fracción II del Reglamento de la Ley de Gobierno del Poder Legislativo, todos del Estado de Yucatán, sometemos a consideración del Pleno del H. Congreso del Estado de Yucatán, el siguiente proyecto de,
-
-D E C R E T O:
-
-Que expide la Ley que regula las Casas de Empeño en el Estado de Yucatán y que modifica la Ley General de Hacienda del Estado de Yucatán
-
-Artículo primero. Se expide la Ley que regula las Casas de Empeño en el Estado de Yucatán, para quedar de la siguiente manera:
-
-Ley que regula las Casas de Empeño en el Estado de Yucatán
-
 #### Capítulo I · Disposiciones generales
 
-Artículo 1. Objeto
+###### Artículo 1.
+
+Objeto
 
 Esta ley es de orden público y de observancia general y tiene por objeto regular la instalación y el funcionamiento de todos aquellos establecimientos que, en forma habitual o profesional, realicen u oferten al público contrataciones u operaciones de mutuo con interés y garantía prendaria.
 
@@ -584,33 +440,31 @@ Responsabilidades de los servidores públicos
 
 Cualquier persona podrá presentar quejas en contra de las conductas de los servidores públicos que ameriten responsabilidad administrativa derivada del incumplimiento de las obligaciones establecidas en esta ley, en los términos de lo establecido en la Ley de Responsabilidades de los Servidores Públicos del Estado de Yucatán, independientemente de las responsabilidades civiles o penales a que hubiera lugar.
 
+## OTRAS DISPOSICIONES DEL DECRETO
+
 Artículo segundo. Se derogan las secciones primera, segunda y cuarta del capítulo XXIV del título tercero, y los artículos 85-R, 85-S, 85-T, 85-U y 85-W, todos de la Ley General de Hacienda del Estado de Yucatán, para quedar como sigue:
 
-##### SECCIÓN PRIMERA · Se deroga
+SECCIÓN PRIMERA
 
-###### ARTÍCULO 85-R.
+Se deroga
 
-Se deroga.
+ARTÍCULO 85-R. Se deroga.
 
-##### SECCIÓN SEGUNDA · Se deroga
+SECCIÓN SEGUNDA
 
-###### ARTÍCULO 85-S.
+Se deroga
 
-Se deroga.
+ARTÍCULO 85-S. Se deroga.
 
-###### ARTÍCULO 85-T.
+ARTÍCULO 85-T. Se deroga.
 
-Se deroga.
+ARTÍCULO 85-U. Se deroga.
 
-###### ARTÍCULO 85-U.
+SECCIÓN CUARTA
 
-Se deroga.
+Se deroga
 
-##### SECCIÓN CUARTA · Se deroga
-
-###### ARTÍCULO 85-W.
-
-Se deroga.
+ARTÍCULO 85-W. Se deroga.
 
 ## TRANSITORIOS
 
@@ -658,7 +512,7 @@ Que modifica la Ley que regula las Casas de Empeño en el Estado de Yucatán
 
 Artículo único. Se reforma: el artículo 33 de la Ley que regula las Casas de Empeño en el Estado de Yucatán, para quedar como sigue:
 
-Artículo transitorio
+**Artículo transitorio**
 
 Único. Entrada en vigor
 

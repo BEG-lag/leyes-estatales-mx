@@ -14,131 +14,13 @@ audit_date: '2026-12-19'
 
 # Ley para la Prevención y Control de Enfermedades Transmitidas por Mosquitos en el Estado de Yucatán
 
-#### CAPÍTULO I · DISPOSICIONES GENERALES
-
-###### ARTÍCULO 1.
-
-Objeto ARTÍCULO 2. Objetivos ARTÍCULO 3. Aplicación ARTÍCULO 4. Interpretación de la ley
-
-#### CAPÍTULO II · AUTORIDADES EN MATERIA DE PREVENCIÓN Y CONTROL ARTÍCULO 5. Autoridades ARTÍCULO 6. Atribuciones
-
-CAPÍTULO III.- CONSEJO INTERINSTITUCIONAL PARA LA PREVENCIÓN Y CONTROL DE ENFERMEDADES TRANSMITIDAS POR MOSQUITOS EN EL ESTADO DE YUCATÁN ARTÍCULO 7. Objeto del Consejo Interinstitucional ARTÍCULO 8. Atribuciones ARTÍUCLO 9. Integración del consejo ARTÍCULO 10. Reglamento interior del consejo
-
-#### CAPÍTULO IV · ESTRATEGIA INTEGRAL ARTÍCULO 11. Estrategia ARTÍCULO 12. Eliminación de criaderos de mosquitos ARTÍCULO 13. Control Sanitario
-
-CAPÍTULO V.- PROGRAMA ESPECIAL DE PREVENCIÓN Y CONTROL DE LAS ENFERMEDADES TRANSMISIBLES POR EL MOSQUITO EN EL ESTADO DE YUCATÁN ARTÍCULO 14. Objeto del programa especial ARTÍCULO 15. Elaboración del programa especial ARTÍCULO 16. Contenido del programa especial ARTÍCULO 17. Acciones del programa especial ARTÍCULO 18. Aprobación del programa especial ARTÍCULO 19. Ejecución del programa especial
-
-#### CAPÍTULO VI · VISITAS O VERIFICACIONES DOMICILIARIAS ARTÍCULO 20. Censo ARTÍCULO 21. Procedimiento ARTÍCULO 22. Acceso ARTÍCULO 23. Destrucción
-
-CAPÍTULO VII.- OBLIGACIONES DE LOS PROPIETARIOS, INQUILINOS O POSEEDORES DE INMUEBLES ARTÍCULO 24. Medidas preventivas o correctivas ARTÍCULO 25. Mantenimiento de la limpieza ARTÍCULO 26. Sujetos Obligados ARTÍCULO 27. Corte de hierba o maleza
-
-CAPÍTULO VIII.- PARTICIPACIÓN CIUDADANA ARTÍCULO 28. Cultura de la corresponsabilidad social ARTÍCULO 27. Participación comunitaria ARTÍCULO 29. Participación comunitaria ARTÍCULO 30. Fomento a la organización social ARTÍCULO 31. Campañas de sensibilización
-
-#### CAPÍTULO IX · DENUNCIA CIUDADANA ARTÍCULO 32. Denuncia ARTÍCULO 33. Confidencialidad ARTÍCULO 34. Implementación de mecanismos
-
-CAPÍTULO X.- SANCIONES ARTÍCULO 35. Sanciones ARTÍCULO 36. Apercibimiento ARTÍCULO 37. Criterios ARTÍCULO 38. Reincidencia ARTÍCULO 39. Aplicación de las multas ARTÍCULO 40. Clausura ARTÍCULO 41. Arresto ARTÍCULO 42. Denuncia ante el Ministerio Público
-
-#### CAPÍTULO XI · RESPONSABILIDADES DE LOS SERVIDORES PÚBLICOS ARTÍCULO 43. Responsabilidades ARTÍCULO 44. Supletoriedad
-
-Decreto 424
-
-Publicado el 27 de diciembre del 2016
-
-en el Diario Oficial del Gobierno del Estado
-
-ROLANDO RODRIGO ZAPATA BELLO, gobernador del estado de Yucatán, con fundamento en los artículos 38, 55, fracción II, y 60 de la Constitución Política del Estado de Yucatán; y 14, fracciones VII y IX, del Código de la Administración Pública de Yucatán, a sus habitantes hago saber que el H. Congreso del Estado de Yucatán se ha servido dirigirme el siguiente decreto:
-
-El Congreso del Estado Libre y Soberano de Yucatán, conforme a lo dispuesto en los Artículos 29 y 30 Fracción V de la Constitución Política, 18 y 34 Fracción XIII de la Ley de Gobierno del Poder Legislativo, 117 y 118 del Reglamento de la Ley de Gobierno del Poder Legislativo, todos del Estado de Yucatán, emite el siguiente;
-
-E X P O S I C I Ó N D E M O T I V O S:
-
-PRIMERA.- Las iniciativas presentadas tienen sustento normativo en lo dispuesto en los artículos 35 fracción I de la Constitución Política; 16 y 22 fracción VI de la Ley de Gobierno del Poder Legislativo, ambas del Estado de Yucatán, toda vez que dichas disposiciones facultan a los diputados para iniciar leyes y decretos.
-
-De igual forma, con fundamento en lo dispuesto por el artículo 43 fracción IX de la Ley de Gobierno del Poder Legislativo del Estado de Yucatán, esta Comisión Permanente de Salud y Seguridad Social tiene competencia para estudiar, analizar y dictaminar sobre los asuntos relacionados con el derecho a la salud de los habitantes.
-
-SEGUNDA.- Hablar sobre la Salud, es abordar sobre un tema fundamental para el bienestar humano y el desarrollo económico y social sostenible, es por ello que este tema es significativo y de gran trascendencia estatal, nacional e internacional.
-
-La salud en una entidad resulta importante y prioritaria, pues una población física y mentalmente apta, permite cumplir con las exigencias económicas y sociales que la actualidad exige. De igual manera, un buen estado de salud físico permite facilitar el logro de un mayor bienestar individual, un elevado nivel de equidad social, y un desarrollo humano sostenido.
-
-En este tenor, la Organización Mundial de la Salud, señala que la salud es un derecho que obliga a los Estados a generar condiciones necesarias en las cuales todos puedan vivir lo más saludablemente posible. Esas condiciones comprenden la disponibilidad garantizada de servicios de salud, condiciones de trabajo y medio ambientes saludables y seguros; vivienda adecuada y alimentos nutritivos. El derecho a la salud no se limita al derecho de estar sano, sino de exigir a los gobernantes la realización de diversas políticas y acciones que permitan a la población asegurar el acceso a la misma, por lo que es este rubro, donde encuentra sustento la acción legislativa que hoy nos ocupa.
-
-Por otra parte, el Pacto Internacional de Derechos Económicos, Sociales y Culturales, en su artículo 12, establece que los Estados Partes deberán adoptar diversas medidas a fin de asegurar la plena efectividad de este derecho, las cuales, entre otras, deberán ser las necesarias para la creación de condiciones que aseguren el acceso de todos a la atención de salud.
-
-Como podemos observar, la salud posibilita a un estado su crecimiento económico y social, sin embargo, al considerarlo como un derecho también obliga a procurarlo, por lo que, de acuerdo a los tratados internacionales, éste debe de proveer a todos los gobernados de las condiciones necesarias que permitan garantizar un nivel satisfactorio de salud a lo largo del territorio nacional.
-
-Por otra parte, la Constitución Política de los Estados Unidos Mexicanos dispone en su artículo 4° que “Toda persona tiene derecho a la protección de la salud…” motivo por el cual los que gobernamos debemos de asegurar que ese derecho sea salvaguardado y respetado al realizar todas aquellas acciones necesarias que permitan a la población obtener servicios de salud suficientes.
-
-Una vez sentado lo anterior, los diputados que dictaminamos consideramos que uno de los problemas de salud que más ha afectado en los tiempos recientes a los que vivimos en Yucatán, y en general en cualquier zona tropical de nuestro país, ha sido el ocasionado por las enfermedades transmitidas a través del mosquito, tal es el caso del Dengue, Chinkungunya y recientemente el Zika.
-
-Por lo anterior, estimamos que para hacer frente a este fenómeno de salud, deben realizarse acciones en conjunto por parte del gobierno y de la sociedad, pues si bien es cierto corresponde al primero nombrado garantizar el acceso a la salud a todos sus habitantes, no menos cierto es que con la participación activa de la sociedad, los esfuerzos realizados obtienen mejores resultados y trascienden con el tiempo en mejores hábitos de higiene.
-
-TERCERA.- Los vectores, son organismos vivos que pueden transmitir enfermedades infecciosas entre personas, o de animales a personas. Muchos de esos vectores son insectos hematófagos que ingieren los microorganismos patógenos junto con la sangre de un portador infectado (persona o animal), y posteriormente los inoculan a un nuevo portador al ingerir su sangre.
-
-Los mosquitos son los vectores de enfermedades mejor conocidos. El mosquito Aedes aegypti es originario de Etiopía (región tropical de África). Se cree que este mosquito fue introducido en América desde el Viejo Mundo en barriles de agua transportados en barcos, cuando se llevaron a cabo las primeras exploraciones y colonizaciones europeas.
-
-Esta clase de insectos, buscan los lugares frescos y oscuros. No se alejan del lugar donde brotaron. Vuelan aproximadamente cien metros a la redonda y pueden vivir hasta varios meses. En ese periodo, la hembra puede poner de 300 a 750 huevos, depositándolos en agua acumulada, sin importar si está limpia o sucia.
-
-Por tal motivo, en la época de lluvias de nuestra entidad, se generan las condiciones propicias para la reproducción de esta clase de vectores, adicional a que existen predios y terrenos, en los cuales no se tienen los cuidados adecuados para el manejo de objetos que sirven como almacenadores de agua, facilitando la reproducción de los mosquitos que transmiten enfermedades como el Dengue y Chinkungunya.
-
-Es así que, resulta de vital importancia adicionar al marco normativo de la entidad, una nueva ley que permita hacer frente a este fenómeno que repercute en la salud de los que vivimos en Yucatán. De materializarse la misma, se estaría dotando a instancias de gobierno de facultades para poder desarrollar políticas públicas, que permitan disminuir y atacar de raíz la proliferación del mosquito y con ello las referidas enfermedades que los mismos transmiten de una persona a otra.
-
-CUARTA.- Así las cosas, son plausibles las iniciativas presentadas ante esta soberanía, y que hoy son dictaminadas, ya que a pesar de que materialmente ambas contemplan acciones legislativas distintas, formalmente tienen por objeto combatir y prevenir un problema de salud que ya es una realidad en nuestra entidad, tal es el caso de las enfermedades transmitidas por mosquitos.
-
-En este tenor, ya que ambas iniciativas resultan muy similares en cuanto a su alcance y objetivo, puesto que se encuentran encaminadas a proporcionar toda clase de herramientas y acciones tendientes a prevenir las enfermedades transmisibles por mosquitos en la entidad, estimamos viable que ambos esfuerzos legislativos sean fusionados, para dar lugar a una sola acción que cumpla a cabalidad con los objetivos de quienes las presentaron.
-
-Consecuentemente, derivado de su estudio y del trabajo en comisiones, se propone que éstas iniciativas sean fusionadas para que sea un solo producto legislativo, es decir, una sola Ley, que se denomine “Ley para la Prevención y Control de Enfermedades Transmitidas por Mosquitos en el Estado de Yucatán”, eliminando la palabra “vectores” del nombre de la misma, para una mejor comprensión.
-
-De igual manera, con el objeto de que exista armonía entre las disposiciones legales y que los objetivos que con esta nueva ley se persiguen, puedan tener un resultado eficaz, se propone también mediante el decreto que se expide reformar diversos artículos de la Ley de Salud del Estado de Yucatán.
-
-QUINTA.- En suma, la nueva Ley para la Prevención y Control de Enfermedades Transmitidas por Mosquitos en el Estado de Yucatán que se somete a la consideración de esta Comisión Permanente, se compone de 44 artículos, divididos en once capítulos, estructurados de la siguiente forma.
-
-En el Capítulo I denominado “Disposiciones generales”, se establece el objeto de la ley, sus objetivos, su aplicación interpretación de la Ley.
-
-El Capítulo II denominado “Autoridades en materia de Prevención y Control” se establece quienes son las autoridades en materia de prevención y control de enfermedades transmitidas por los mosquitos y sus atribuciones.
-
-El Capítulo III denominado “Consejo interinstitucional para la Prevención y Control de Enfermedades Transmitidas por Mosquitos en el Estado de Yucatán”, se establece el objeto del consejo interinstitucional, sus atribuciones, su integración, así como lo referente a su reglamento interno del consejo.
-
-El Capítulo IV denominado “Estrategia integral”, se establece la estrategia integral de prevención y control dela enfermedades transmisibles por mosquitos, las estrategias de las autoridades estatales para la eliminación de criaderos de mosquitos y el control sanitario de las enfermedades transmisibles por el mosquito.
-
-El Capítulo V denominado “Programa Especial de Prevención y Control de las Enfermedades Transmisibles por el Mosquito en el Estado de Yucatán”, se establece el objeto del programa especial, así como su elaboración, contenido, acciones, así como su aprobación y ejecución del mismo.
-
-El Capítulo VI denominado “Visitas o verificaciones domiciliarias”, se establece que los Servicios de Salud dele Estado realizaran vistas verificación con rigor metodológico censal estadístico, así como también se establece el procedimientos de estas visitas sanitarias.
-
-El Capítulo VII denominado “Obligaciones de los propietarios, inquilinos o poseedores de Inmuebles”, se establece las medidas preventivas o correctivas de los propietarios, inquilinos o poseedores a cualquier título de inmuebles que deben adoptar para evitar la propagación de mosquitos, se establece el mantenimiento de limpieza de los predios, quienes son los sujetos obligados, la obligación del corte de hierba o maleza de toda persona física o jurídica, poseedora o tenedora de predios baldíos
-
-El Capítulo VIII denominado “Participación ciudadana”, se establece la participación de las personas que habiten o se hallen en el estado en la prevención y combate a las enfermedades transmisibles por mosquitos, se establece las acciones de la comunidad, así como el fomento a la organización social, el cual establece que las autoridades de salud promoverán y apoyaran la constitución de grupos asociaciones y demás instituciones que tengan por objeto participar organizadamente en los programas de promoción y prevención de las enfermedades transmisibles por el mosquito.
-
-El Capítulo IX denominado “Denuncia ciudadana”, establece que toda persona podrá presentar denuncia ante los Servicios de Salud de Yucatán o el ayuntamiento respectivo cuando observe peligro o riesgo sanitario derivado del incumplimiento de cualquiera de las obligaciones establecidas en esta ley y demás disposiciones aplicables, asimismo se establece la confidencialidad y la implementación de mecanismos.
-
-El Capítulo X denominado “Sanciones”, establece las sanciones por el incumplimiento a los preceptos de esta ley, el cual será sancionado administrativamente por las autoridades sanitarias, sin perjuicio de las penas que correspondan a quienes incurran en conductas constitutivas de delitos.
-
-El Capítulo XI denominado “Responsabilidades de los servidores públicos”, establece las responsabilidades de las servidores públicos, inclusive de los verificadores sanitarios y el personal que intervengan en la prevención y combate de las enfermedades transmisibles por el mosquito, en el incumplimiento de las disposiciones establecidas en esta ley, asimos como la supletoriedad de esta.
-
-Asimismo, se reforman los artículos 115 y 122 de la Ley de Salud del Estado de Yucatán y se establecen cuatro disposiciones transitorias para el presente decreto, señalándose que el mismo entrará en vigor el día siguiente al de su publicación en el diario oficial del estado.
-
-SEXTA.- A manera de conclusión, se puede expresar que este dictamen es producto del consenso entre los diferentes grupos parlamentarios, y se concibió dadas las necesidades primordiales de tener un control sobre los mosquitos causantes de enfermedades que ponen en riesgo la salud de los habitantes de esta entidad.
-
-Asimismo, contamos con la participación de expertos en el Estado de Yucatán, como el Director del Centro de Investigaciones Regionales Doctor Hideyo Noguchi, de la Universidad Autónoma de Yucatán; del Jefe de enseñanzas, investigación y capacitación del Hospital Regional General “Agustín O’Horán”, y la Subdirectora de Salud Pública, el Director de Prevención y Protección de la Salud, el responsable de Vectores, estos últimos de los Servicios de Salud de Yucatán, en los temas relacionados con las enfermedades transmisibles por el mosquito quienes aportaron sus conocimientos, información, opiniones y sus puntos de vista profesionales que dieron la posibilidad de enriquecer el presente dictamen.
-
-De igual forma, no debemos soslayar, que esta nueva Ley también incluye las propuestas realizadas durante las sesiones de trabajo de esta Comisión Permanente, entre las que se encuentran las presentadas por los diputados Evelio Dzib Peraza y Marbellino Angel Burgos Narváez, que sin duda alguna enriquecieron el contenido de las iniciativas presentadas originalmente.
-
-Por todo lo anteriormente expuesto y fundado, los diputados integrantes de esta Comisión Permanente nos pronunciamos a favor de expedir la Ley para la Prevención y Control de Enfermedades Transmitidas por Mosquitos en el Estado de Yucatán.
-
-Finalmente, con fundamento en los artículos 30 fracción V y XVII de la Constitución Política, 18, 43 fracción I y 44 fracción VIII de la Ley de Gobierno del Poder Legislativo y 71 fracción II del Reglamento de la Ley de Gobierno del Poder Legislativo, todos del Estado de Yucatán, sometemos a consideración del Pleno del Congreso del Estado de Yucatán, el siguiente proyecto de:
-
-D E C R E T O:
-
-Por el que se expide la Ley para la Prevención y Control de Enfermedades Transmitidas por Mosquitos en el Estado de Yucatán y se modifica la Ley de Salud del Estado de Yucatán.
-
-ARTÍCULO PRIMERO.- Se expide la Ley para la Prevención y Control de Enfermedades Transmitidas por Mosquitos en el Estado de Yucatán, para quedar como sigue:
-
-Ley para la Prevención y Control de Enfermedades Transmitidas por Mosquitos en el Estado de Yucatán
-
 #### Capítulo I · Disposiciones Generales
+
+###### Artículo 1.
 
 Objeto
 
-Artículo 1.- Esta ley es de orden público, interés social y observancia general en todo el estado de Yucatán y tiene por objeto establecer los criterios, procedimientos y acciones para prevenir y controlar las enfermedades transmitidas por mosquitos.
+Esta ley es de orden público, interés social y observancia general en todo el estado de Yucatán y tiene por objeto establecer los criterios, procedimientos y acciones para prevenir y controlar las enfermedades transmitidas por mosquitos.
 
 Para efectos de esta ley, se entenderá por ley a la Ley para la Prevención y Control de Enfermedades Transmitidas por Mosquitos en el Estado de Yucatán, y por consejo al Consejo Interinstitucional para la Prevención y Control de Enfermedades Transmitidas por Mosquitos en el Estado de Yucatán.
 
@@ -760,7 +642,7 @@ Artículo cuadragésimo tercero. Se reforma el inciso d) y se adiciona el inciso
 
 Artículo cuadragésimo cuarto. Se deroga el inciso c) de la fracción IV del artículo 25 de la Ley de Salud Mental del Estado de Yucatán, para quedar como sigue:
 
-**T r a n s i t o r i o s:**
+**Transitorio s:**
 
 Artículo primero. Entrada en vigor
 

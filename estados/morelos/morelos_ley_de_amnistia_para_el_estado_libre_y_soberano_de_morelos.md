@@ -19,94 +19,6 @@ congress_last_reform: '2025-09-30'
 
 La presente Ley tiene por objeto establecer las bases para decretar amnistía en favor de las personas en contra de quienes se haya ejercitado acción penal, hayan sido procesadas o se les haya dictado sentencia firme ante los Tribunales del estado de Morelos por delitos cometidos antes de la fecha de entrada en vigor de la presente Ley, siempre que no sean reincidentes respecto al delito por el que están procesados o sentenciados y se adecuen a los supuestos previstos en esta Ley.
 
-Tocante al artículo 2, resulta innecesario mencionar a tales autoridades como encargadas de la aplicación de la Ley, en virtud que, de acuerdo con el procedimiento de recepción de solicitudes y la determinación de la procedencia o improcedencia de la amnistía que detalla este proyecto de iniciativa de Ley, la aplicación de ésta y sus efectos le corresponden de manera exclusiva al Poder Judicial del estado de Morelos.
-
-En lo que corresponde al artículo 3, se observó lo siguiente:
-
-La fracción V no es clara en su redacción considerando lo siguiente:
-
-“V. Juez Competente: Al juez que esta llamado a resolver o pronunciarse, dentro de su competencia, cualquier asunto que le haya atribuido expresamente el legislador, en cuyo caso y dependiendo del sistema penal tradicional o penal acusatorio, conozca del asunto.” (sic).
-
-En ese sentido, se desprende que el Juez Competente es quien está llamado a resolver o pronunciarse por cualquier asunto que le haya atribuido expresamente el legislador, sin embargo, en la Ley de Amnistía no se advierte que jueces conocerán del procedimiento de amnistía, en ese sentido, se sugiere la redacción siguiente:
-
-“Juez Competente: Al juez que conoce de la causa por la cual se solicita amnistía, dependiendo de la etapa procesal en la que se encuentre ésta, siendo en el Sistema Acusatorio el Juez de Control quien conocerá de solicitudes de personas que están vinculadas a proceso y aún no se haya dictado auto de apertura a juicio oral; Juez de Juicio o Tribunal de Enjuiciamiento, sobre procesos en etapa de juicio y Juez de Ejecución tratándose de personas con sentencia firme.
-
-En lo que corresponde a causas radicadas en un Juzgado del Sistema Mixto, resolverá el Juez que conozca de la causa; en caso de contar con una sentencia firme, quien resolverá será quien tenga competencia del procedimiento de ejecución.”
-
-En la fracción VIII es innecesario abordar a niños, niñas y adolescentes, que si bien, si son considerados como personas en estado de vulnerabilidad cuando se encuentran en ciertas condiciones de vida, lo cierto es que, para términos de la presente Ley Estatal, no les es aplicable a los a niños, niñas y adolescentes en conflicto con la Ley.
-
-La fracción IX refiere que la persona interesada es cualquier persona legitimada para presentar una solicitud a fin de acceder al beneficio de amnistía, y dicha persona solo es la que está privada de la libertad, por lo que se deberá incluir la figura de peticionario para quien tenga la capacidad de solicitar amnistía en favor de la primera.
-
-Referente al artículo 4, se aprecia la siguiente redacción: “se decretará amnistía en los siguientes supuestos” lo cual, se lee en futuro, siendo incorrecta así la redacción, pues la amnistía se está decretando al momento de expedir la Ley de su regulación, sugiriendo se plasme de la siguiente manera:
-
-Artículo 4.- Se decreta amnistía a las personas que se adecuen a los siguientes supuestos:
-
-[…]
-
-Con relación a las fracciones del artículo 4, se realizaron varias observaciones como se muestra a continuación:
-
-1\. Se sugiere agregar en la fracción II del artículo 4 a personas consumidoras que hayan poseído narcóticos en términos del artículo 477 de la Ley General de Salud.
-
-2\. Con relación a la fracción III del numeral en comento, se sugiere separar los supuestos otorgados a campesinos y a personas indígenas, pues, de la lectura se advierte que la fracción está dirigida a personas campesinas o pertenecientes a los pueblos originarios, así como a comunidades indígenas o afromexicanas, no obstante, el inciso b) versa sobre personas que no hayan accedido a la jurisdicción del Estado al no haber contado con un intérprete o defensor con conocimiento en su lengua y cultura durante su proceso penal, y un campesino no necesariamente se auto adscribe como indígena, por ende, dicha prerrogativa no le es aplicable.
-
-Asimismo, en el supuesto previsto en el supra citado inciso b), pretende otorgar amnistía a personas indígenas que durante su proceso no hayan accedido a un intérprete o defensor con conocimiento de su lengua y cultura, sin embargo, de la propuesta en análisis se desprende que la redacción planteada refiere lo siguiente: “…garantizado el derecho a contar con intérpretes o defensores que tuvieran conocimiento de su lengua o cultura” no obstante, la redacción sugerida sería la siguiente:
-
-“b) Durante su proceso no hayan accedido plenamente a la jurisdicción del Estado, por no haber sido garantizado el derecho a contar con intérpretes o defensores que tuvieran conocimiento de su lengua y cultura.
-
-Lo anterior, considerando que el artículo 2° apartado A, fracción VII de la Constitución Política de los Estados Unidos Mexicanos, tutela el derecho de las personas indígenas a acceder a la jurisdicción del Estado cuando son asistidos por intérpretes o defensores con conocimiento de su lengua y cultura, pues, de la redacción que se propone, se interpreta que el beneficio procede cuando se asistió de un defensor y/o interprete con conocimiento de su lengua y no de su cultura, o viceversa, no obstante, una es accesoria de la otra, considerando que el derecho consagrado en el numeral referido del Pacto Federal, además de eliminar las barreras lingüísticas existentes y generar certeza al contenido de la interpretación, también pretende acercar al juzgador con la especificidad cultural del indígena.
-
-Se sugiere eliminar el numeral I, inciso b), fracción IV del artículo 4, toda vez que en el artículo 1 de la Ley ya se hizo mención que la amnistía se concederá a personas que no sean reincidentes, respecto al mismo delito por el cual solicitan el beneficio.
-
-Se propone agregar una fracción o, en su caso, añadir a la V a mujeres sentenciadas o procesadas por el delito de homicidio, siempre y cuando la víctima sea su pareja sentimental y haya registro anterior de denuncias de violencia ante la autoridad Ministerial y/o la Policía y se apoye en algún dictamen psicológico que compruebe que sufrió violencia física, y por ende se provocó alguna alteración que orilló a la persona interesada a cometer el delito; así mismo, adicionar a las mujeres que de conformidad con los dispuesto con el artículo 10 fracción I de la Ley Nacional de Ejecución Penal, tengan a sus hijos dentro del Centro de Reinserción Social, siempre y cuando no hayan cometido ningún delito de los previstos en el artículo 19 Constitucional salvo las excepciones establecidas en la Ley.
-
-Se sugiere replantear la redacción del último párrafo del artículo 4, a manera de que se excluyan todos los delitos previstos en el artículo 19 Constitucional y 167 del Código Nacional de Procedimientos penales, pues, de la redacción propuesta, no se están considerando delitos del fuero local que atentan contra el normal desarrollo psicosexual, por ello, se sugiere la siguiente redacción:
-
-No se concederá la amnistía cuando se trate de delitos que atenten contra la vida, la libertad o la integridad personal, salvo las excepciones expresamente previstas en esta Ley, así como los delitos contemplados en el artículo 19 Constitucional y 167 del Código Nacional de Procedimientos Penales.
-
-En lo que corresponde al artículo 5, se sugiere eliminar lo siguiente: “…fijando plazos para sustanciar las solicitudes de amnistía ajustándose a los que se encuentran previstos en esta Ley, para su debido cumplimiento.” Lo anterior, considerando que los plazos previstos en la Ley no deben de incluirse en ésta, pues no se pueden prever cuestiones procedimentales en una Ley Substantiva, además que dicho procedimiento se asentará en el Acuerdo General que emitirá la Junta de Administración, Vigilancia y Disciplina del Poder Judicial del Estado de Morelos, como lo refiere el artículo en mención.
-
-Se sugiere cambiar la redacción de las fracciones I y II del artículo 6 de acuerdo con las siguientes consideraciones:
-
-En lo que corresponde a la fracción I, se considera que al referir acción penal se entiende por personas que están siendo procesadas, fueron vinculadas a proceso o en su caso indiciadas, resultando repetitivo se redacte de la manera que se planea.
-
-Por otra parte, de la redacción del proyecto se desprende que: “…se notificará a la Fiscalía General, el desistimiento de la acción penal”, cuando lo correcto es que la autoridad judicial ordene a la Fiscalía General el desistimiento, pues, ésta es quien tiene la facultad de ejercer o no la acción penal en contra de una persona probablemente responsable de la comisión de un delito, por lo que se propone la siguiente redacción:
-
-“Artículo 6 […]
-
-I. Tratándose de personas procesadas o prófugas se ordenará a la Fiscalía General de Justicia el desistimiento de la acción penal”
-
-Asimismo, de acuerdo con el artículo 27, fracción V, inciso J de la Ley Nacional de Ejecución Penal, se sugiere agregar el enunciado final a la fracción II, conforme lo siguiente:
-
-II. Tratándose de personas con sentencia firme, se realizarán las actuaciones conducentes para, en su caso, ordenar su inmediata liberación y la eliminación de los antecedentes penales.
-
-Se considera innecesario el artículo 7 o, en su caso, se sugiere agregar su contenido al 6, pues éste versa en un principio sobre las personas que cuentan con legitimidad para solicitar amnistía.
-
-Se sugiere eliminar los artículos 8, 9 y 10 atendiendo a lo siguiente:
-
-1\. En los artículos 8 y 9 se están tocando aspectos procedimentales, que se plasmarán en el Acuerdo General referido en el Transitorio Tercero del presente proyecto.
-
-2\. El artículo 10 es repetitivo, de acuerdo con las dos fracciones previstas en el cardinal 6, pues, ahí se mencionan los efectos de la resolución que emita el juez competente que conozca de la solicitud de amnistía.
-
-El segundo párrafo del artículo 13 no evidencia la excepción para las personas que hayan recibido una recomendación por parte de un organismo defensor de derechos humanos, por violaciones a derechos fundamentales o al debido proceso, para ejercer alguna acción legal en contra del Estado derivado de una mala impartición de justicia.
-
-Se eliminan los Transitorio Cuarto y Quinto.
-
-Se amplía de manera sustancial el capítulo de conceptos contenido en la propuesta de Ley, en virtud de resultar necesaria la inclusión y adecuación de la misma a las instituciones y órganos jurisdiccionales encargadas de la procuración y administración de la justicia, así como de la readaptación social.
-
-Se suprimen el robo con violencia por las razones manifestadas y el delito de abigeato, por ser un tema muy sensible en amplias zonas del Estado donde se conserva la actividad pecuaria.
-
-Por último, se establece que en caso de que la mujer procesada o sentenciada por el homicidio de su pareja sentimental, sí en la comisión de dicho delito concurrieron las calificativas de premeditación, alevosía, ventaja y traición, no será susceptible de obtener el beneficio de libertad plasmado en la propuesta materia del presente dictamen.
-
-Por lo anteriormente expuesto, los integrantes de la Comisión de Justicia, Derechos Humanos y Atención a Víctimas de la LV Legislatura dictaminan en SENTIDO POSITIVO, con las modificaciones mencionadas, la INICIATIVA CON PROYECTO DE DECRETO POR EL QUE SE EXPIDE LA LEY DE AMNISTÍA PARA EL ESTADO LIBRE Y SOBERANO DE MORELOS; presentada por la Diputada Paola Cruz Torres, Coordinadora del Grupo Parlamentario de Morena, lo anterior de conformidad en lo dispuesto en los artículos 53, 55, 59 numeral 1, 66 fracción X, todos de la Ley Orgánica para el Congreso del Estado de Morelos; 51, 53, 54 fracción I, 61, 104 y 106 del Reglamento para el Congreso del Estado de Morelos, toda vez que del estudio y análisis de la iniciativa citada se encontró procedente, por las razones expuestas en la parte valorativa del presente dictamen por lo que se emite LA LEY DE AMNISTÍA PARA EL ESTADO LIBRE Y SOBERANO DE MORELOS.
-
-ARTÍCULO UNÍCO.– Se expide Ley de Amnistía para el Estado Libre y Soberano de Morelos…”
-
-Por lo anteriormente expuesto y fundado, esta LV Legislatura del Congreso del Estado, ha tenido a bien expedir la siguiente:
-
-LEY DE AMNISTÍA PARA EL ESTADO LIBRE Y SOBERANO DE MORELOS.
-
-Artículo 1. La presente Ley tiene por objeto establecer las bases para decretar amnistía en favor de las personas en contra de quienes se haya ejercitado acción penal, hayan sido procesadas o se les haya dictado sentencia firme ante los Tribunales del estado de Morelos por delitos cometidos antes de la fecha de entrada en vigor de la presente Ley, siempre que no sean reincidentes respecto al delito por el que están procesados o sentenciados y se adecuen a los supuestos previstos en esta Ley.
-
 ###### Artículo 2.
 
 Para los efectos de esta Ley, se entenderá por:
@@ -149,21 +61,21 @@ XVII. Secretaría, a la Secretaría de Gobierno del Estado de Morelos.
 
 *REFORMA VIGENTE.- Se reforman las fracciones VII, VIII, XIII y XV, por Artículo Único del Decreto No. 458, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: Artículo 2. …*
 
-I. a la VI. …
+*I. a la VI. …*
 
-VII. Integrante de un pueblo o comunidad indígena o afro mexicana, a la Persona que pertenece a una comunidad, integrantes de un pueblo originario o afro mexicana en los términos reconocidos por el artículo 2o. de la Constitución Política de los Estados Unidos Mexicanos y los instrumentos internacionales en la materia;
+*VII. Integrante de un pueblo o comunidad indígena o afro mexicana, a la Persona que pertenece a una comunidad, integrantes de un pueblo originario o afro mexicana en los términos reconocidos por el artículo 2o. de la Constitución Política de los Estados Unidos Mexicanos y los instrumentos internacionales en la materia;*
 
-VIII. Juez Competente, al juez que conoce de la causa por la cual se solicita amnistía, dependiendo de la etapa procesal en la que se encuentre ésta, siendo en el Sistema Acusatorio el Juez de Control quien conocerá de solicitudes de personas que están vinculadas a proceso y aún no se haya dictado auto de apertura a juicio oral; Juez de Juicio o Tribunal de Enjuiciamiento, sobre procesos en etapa de juicio y Juez de Ejecución tratándose de personas con sentencia firme;
+*VIII. Juez Competente, al juez que conoce de la causa por la cual se solicita amnistía, dependiendo de la etapa procesal en la que se encuentre ésta, siendo en el Sistema Acusatorio el Juez de Control quien conocerá de solicitudes de personas que están vinculadas a proceso y aún no se haya dictado auto de apertura a juicio oral; Juez de Juicio o Tribunal de Enjuiciamiento, sobre procesos en etapa de juicio y Juez de Ejecución tratándose de personas con sentencia firme;*
 
-IX. a la XII. …
+*IX. a la XII. …*
 
-XIII. Órgano Jurisdiccional, al Juez de Primera instancia en Materia Penal o sala de segunda instancia del Tribunal Superior de Justicia, y al Juez Especializado o Magistrado del Tribunal de Justicia para Adolescentes, en la que se haya emitido una sentencia definitiva o se esté llevando a cabo el juicio respectivo;
+*XIII. Órgano Jurisdiccional, al Juez de Primera instancia en Materia Penal o sala de segunda instancia del Tribunal Superior de Justicia, y al Juez Especializado o Magistrado del Tribunal de Justicia para Adolescentes, en la que se haya emitido una sentencia definitiva o se esté llevando a cabo el juicio respectivo;*
 
-XIV. …
+*XIV. …*
 
-XV. Persona en situación de vulnerabilidad y discriminación, a la persona que debido a determinadas condiciones sociales, culturales o psicológicas tiene mayor riesgo de que sus derechos humanos sean violados, quien puede formar parte de los grupos siguientes: mujeres violentadas; personas con VIH/SIDA; personas discriminadas por su orientación sexual, identidad de género o expresión de género; personas con alguna enfermedad mental; personas con discapacidad permanente; personas de las comunidades indígenas, pueblos originarios, afro mexicanos o afrodescendientes; jornaleros agrícolas; personas migrantes; personas desplazadas internas; personas en situación de calle; personas adultas mayores; personas defensoras de derechos humanos, entre otros;
+*XV. Persona en situación de vulnerabilidad y discriminación, a la persona que debido a determinadas condiciones sociales, culturales o psicológicas tiene mayor riesgo de que sus derechos humanos sean violados, quien puede formar parte de los grupos siguientes: mujeres violentadas; personas con VIH/SIDA; personas discriminadas por su orientación sexual, identidad de género o expresión de género; personas con alguna enfermedad mental; personas con discapacidad permanente; personas de las comunidades indígenas, pueblos originarios, afro mexicanos o afrodescendientes; jornaleros agrícolas; personas migrantes; personas desplazadas internas; personas en situación de calle; personas adultas mayores; personas defensoras de derechos humanos, entre otros;*
 
-XVI. y XVII. …
+*XVI. y XVII. …*
 
 ###### Artículo 3.
 
@@ -225,15 +137,15 @@ No se concederá la amnistía cuando se trate de delitos que atenten contra la v
 
 *REFORMA VIGENTE.- Se reforma el inciso c) de la fracción I, por Artículo Único del Decreto No. 458, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: Artículo 3. …*
 
-I. …
+*I. …*
 
-a) y b) …
+*a) y b) …*
 
-c) Se impute a los parientes consanguíneos de la madre del producto que hayan auxiliado en la interrupción del embarazo, y exista consentimiento de la madre para dicha circunstancia.
+*c) Se impute a los parientes consanguíneos de la madre del producto que hayan auxiliado en la interrupción del embarazo, y exista consentimiento de la madre para dicha circunstancia.*
 
-II. a la XI. …
+*II. a la XI. …*
 
-…
+*…*
 
 ###### Artículo 4.
 
@@ -255,9 +167,9 @@ Las solicitudes también podrán ser presentadas por personas que tengan relaci�
 
 *REFORMA VIGENTE.- Se reforma el párrafo segundo, por Artículo Único del Decreto No. 458, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: Artículo 5. …*
 
-I. y II. …
+*I. y II. …*
 
-Las solicitudes también podrán ser presentadas por personas que tengan relación de parentesco por consanguinidad o afinidad hasta el cuarto grado con el interesado, o bien por organizaciones u organismos públicos defensores de derechos humanos debidamente registrados y sin fines de lucro.
+*Las solicitudes también podrán ser presentadas por personas que tengan relación de parentesco por consanguinidad o afinidad hasta el cuarto grado con el interesado, o bien por organizaciones u organismos públicos defensores de derechos humanos debidamente registrados y sin fines de lucro.*
 
 ###### Artículo 6.
 
@@ -279,9 +191,9 @@ La Secretaría coordinará las acciones para facilitar la reinserción social de
 
 *REFORMA VIGENTE.- Reformado por Artículo Único del Decreto No. 458, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: Artículo 8. La amnistía extingue las acciones penales y las sanciones impuestas respecto de los delitos que se establecen en esta Ley, dejando en su caso subsistente la responsabilidad civil y a salvo los derechos de quienes puedan exigirla, así como los derechos de las víctimas y ofendidos de conformidad con la legislación aplicable.*
 
-…
+*…*
 
-…
+*…*
 
 ###### Artículo 9.
 
@@ -301,7 +213,7 @@ Procede la conclusión del trámite de amnistía, en el caso de que se deseche l
 
 *REFORMA VIGENTE.- Reformado por Artículo Único del Decreto No. 458, publicado en el Periódico Oficial “Tierra y Libertad”, número 6470, de fecha 2025/09/24. Vigencia: 2025/09/25. Antes decía: Artículo 11. La Junta ordenará el archivo de la solicitud de amnistía, cuando se logre la liberación del solicitante o el desistimiento del ejercicio de la acción penal.*
 
-Procede la conclusión del trámite de amnistía, en el caso de que se deseche la solicitud por notoriamente improcedente, sin afectar la continuación de la investigación o cualquier etapa de proceso o de la ejecución penal que se esté instruyendo en contra del solicitante.
+*Procede la conclusión del trámite de amnistía, en el caso de que se deseche la solicitud por notoriamente improcedente, sin afectar la continuación de la investigación o cualquier etapa de proceso o de la ejecución penal que se esté instruyendo en contra del solicitante.*
 
 ###### Artículo 12.
 
