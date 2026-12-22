@@ -13,7 +13,7 @@ audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '2017-09-26'
 superseded_by: Ley Nacional de Ejecución Penal
-audit_note: Tiene cambios posteriores a la ley nacional de la materia (Ley Nacional de Ejecución Penal, DOF 2016-06-16), que abrogó las locales. Confirma si rige.
+audit_note: 'La Ley Nacional de Ejecución Penal (DOF 16-06-2016, transitorio Tercero) abrogó las leyes estatales que regulan la ejecución de sanciones penales; los asuntos que ya estaban en trámite siguieron con la ley anterior. Su congreso la reformó después (última nota del texto: 03-08-2017): confirma qué parte rige, si alguna.'
 ---
 
 # Ley de Ejecución de Sanciones Penales y Medidas de Seguridad del Estado de Sonora

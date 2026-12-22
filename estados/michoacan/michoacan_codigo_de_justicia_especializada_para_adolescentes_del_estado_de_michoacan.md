@@ -12,7 +12,7 @@ audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2019-08-28'
 superseded_by: Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes
-audit_note: Tiene cambios posteriores a la ley nacional de la materia (Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes, DOF 2016-06-16), que abrogó las locales. Confirma si rige.
+audit_note: 'La Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes (DOF 16-06-2016, transitorio Segundo) abrogó las leyes estatales de la materia para los hechos ocurridos desde su entrada en vigor. Su congreso lo reformó después (última nota del texto: 28-08-2019): confirma qué parte rige, si alguna.'
 ---
 
 # Código de Justicia Especializada para Adolescentes del Estado de Michoacán

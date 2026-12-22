@@ -11,8 +11,7 @@ captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2026-05-12'
-superseded_by: Ley Nacional de Ejecución Penal
-audit_note: Tiene cambios posteriores a la ley nacional de la materia (Ley Nacional de Ejecución Penal, DOF 2016-06-16), que abrogó las locales. Confirma si rige.
+audit_note: 'Es un reglamento interior de una dependencia, no una ley de la materia: las leyes nacionales de 2016 no lo abrogaron. Se reformó el 12-05-2026. En esta materia rige la Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes (DOF 16-06-2016).'
 ---
 
 # Reglamento Interior de la Dirección de Ejecución de Medidas para Adolescentes de la Secretaría de Seguridad Pública del Estado de Tamaulipas

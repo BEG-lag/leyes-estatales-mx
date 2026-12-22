@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Guerrero
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
+audit_note: 'La Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados (DOF 20-03-2025) sustituyó a la de 2017 y cambió las autoridades de la materia. No abroga por sí sola esta ley, pero no se encontró que el congreso local la haya armonizado: confirma qué autoridad y qué procedimiento aplican.'
 ---
 
 # Ley Número 466 de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Guerrero

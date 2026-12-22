@@ -11,8 +11,8 @@ captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2016-01-30'
-audit_note: Tiene cambios posteriores a la ley nacional de la materia (Código Nacional de Procedimientos Penales, DOF 2014-03-05), que abrogó las locales. Confirma si rige.
 superseded_by: Código Nacional de Procedimientos Penales
+audit_note: El Código Nacional de Procedimientos Penales (DOF 05-03-2014, transitorio Tercero) abrogó los códigos procesales penales de los estados para los procedimientos iniciados desde su entrada en vigor, a más tardar el 18-06-2016. Este texto sólo puede aplicar a asuntos anteriores.
 ---
 
 # Código de Procedimientos Penales para el Estado Libre y Soberano de Oaxaca

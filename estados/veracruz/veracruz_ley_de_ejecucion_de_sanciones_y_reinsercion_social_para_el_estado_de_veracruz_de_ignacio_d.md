@@ -12,7 +12,7 @@ audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2016-06-28'
 superseded_by: Ley Nacional de Ejecución Penal
-audit_note: Tiene cambios posteriores a la ley nacional de la materia (Ley Nacional de Ejecución Penal, DOF 2016-06-16), que abrogó las locales. Confirma si rige.
+audit_note: 'La Ley Nacional de Ejecución Penal (DOF 16-06-2016, transitorio Tercero) abrogó las leyes estatales que regulan la ejecución de sanciones penales; los asuntos que ya estaban en trámite siguieron con la ley anterior. Su congreso la reformó después (última nota del texto: 28-06-2016): confirma qué parte rige, si alguna.'
 ---
 
 # Ley de Ejecución de Sanciones y Reinserción Social para el Estado de Veracruz de Ignacio de la Llave

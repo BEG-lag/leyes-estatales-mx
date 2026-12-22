@@ -14,6 +14,7 @@ congress_last_reform: '2020-06-30'
 numbering_gaps:
   missing: 1
   duplicated: 0
+audit_note: 'La Ley General de Mecanismos Alternativos de Solución de Controversias (DOF 26-01-2024) dio un año a los congresos locales para actualizar sus leyes; si no lo hicieron, la ley general se aplica de manera directa (transitorios Tercero y Cuarto). No se encontró una actualización de este texto posterior a esa fecha: confirma qué rige.'
 ---
 
 # Ley de Justicia Alternativa y Restaurativa del Estado de Michoacán de Ocampo

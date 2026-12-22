@@ -14,6 +14,7 @@ congress_last_reform: '2022-06-10'
 numbering_gaps:
   missing: 1
   duplicated: 0
+audit_note: 'La Ley Nacional para Eliminar Trámites Burocráticos (DOF 16-07-2025), en su transitorio Décimo Tercero, abroga las leyes locales derivadas de la Ley General de Mejora Regulatoria dentro de los 180 días naturales siguientes a su entrada en vigor; el plazo venció alrededor del 13-01-2026. Esta ley se publicó el 18-01-2017, antes que la general (18-05-2018), y no la menciona: falta confirmar si se considera derivada de ella y si rige.'
 ---
 
 # Ley para la Mejora Regulatoria y la Simplificación Administrativa del Estado de Nuevo León

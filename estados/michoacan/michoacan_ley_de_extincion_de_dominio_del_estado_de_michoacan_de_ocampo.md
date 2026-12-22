@@ -12,7 +12,7 @@ audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2019-08-28'
 superseded_by: Ley Nacional de Extinción de Dominio
-audit_note: Tiene cambios posteriores a la ley nacional de la materia (Ley Nacional de Extinción de Dominio, DOF 2019-08-09), que abrogó las locales. Confirma si rige.
+audit_note: 'La Ley Nacional de Extinción de Dominio (DOF 09-08-2019, transitorio Segundo) abrogó las leyes estatales de extinción de dominio. Su congreso la reformó después (última nota del texto: 28-08-2019): confirma qué parte rige, si alguna.'
 ---
 
 # Ley de Extinción de Dominio del Estado de Michoacán de Ocampo

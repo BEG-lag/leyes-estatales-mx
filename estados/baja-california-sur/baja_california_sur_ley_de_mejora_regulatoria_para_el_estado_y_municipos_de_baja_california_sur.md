@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Baja California Sur
 captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
+audit_note: 'La Ley Nacional para Eliminar Trámites Burocráticos (DOF 16-07-2025), en su transitorio Décimo Tercero, abroga las leyes locales derivadas de la Ley General de Mejora Regulatoria dentro de los 180 días naturales siguientes a su entrada en vigor; el plazo venció alrededor del 13-01-2026. Esta ley se publicó el 31-07-2016, antes que la general (18-05-2018), y no la menciona: falta confirmar si se considera derivada de ella y si rige.'
 ---
 
 # Ley de Mejora Regulatoria para el Estado y Municipios de Baja California Sur

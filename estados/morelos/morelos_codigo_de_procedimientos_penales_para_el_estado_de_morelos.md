@@ -12,7 +12,7 @@ audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '2024-11-05'
 superseded_by: Código Nacional de Procedimientos Penales
-audit_note: Tiene cambios posteriores a la ley nacional de la materia (Código Nacional de Procedimientos Penales, DOF 2014-03-05), que abrogó las locales. Confirma si rige.
+audit_note: El Código Nacional de Procedimientos Penales (DOF 05-03-2014, transitorio Tercero) abrogó los códigos procesales penales de los estados para los procedimientos iniciados desde su entrada en vigor, a más tardar el 18-06-2016. Este texto sólo puede aplicar a asuntos anteriores. La Consejería Jurídica del estado anota que lo abrogó el Decreto 2052 (Periódico Oficial, 07-01-2015) y que sigue rigiendo, en lo conducente, los procedimientos anteriores. Su última reforma es del 19-11-2014.
 ---
 
 # Código de Procedimientos Penales para el Estado de Morelos

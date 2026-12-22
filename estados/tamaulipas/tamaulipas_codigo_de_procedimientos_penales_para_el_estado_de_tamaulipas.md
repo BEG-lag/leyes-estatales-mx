@@ -12,7 +12,7 @@ audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '2014-11-25'
 superseded_by: Código Nacional de Procedimientos Penales
-audit_note: Tiene cambios posteriores a la ley nacional de la materia (Código Nacional de Procedimientos Penales, DOF 2014-03-05), que abrogó las locales. Confirma si rige.
+audit_note: El Código Nacional de Procedimientos Penales (DOF 05-03-2014, transitorio Tercero) abrogó los códigos procesales penales de los estados para los procedimientos iniciados desde su entrada en vigor, a más tardar el 18-06-2016. Este texto sólo puede aplicar a asuntos anteriores. El propio congreso lo anota como abrogado por el código nacional.
 ---
 
 # Código de Procedimientos Penales para el Estado de Tamaulipas

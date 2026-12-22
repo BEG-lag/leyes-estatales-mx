@@ -12,6 +12,8 @@ captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '2024-10-30'
+superseded_by: Ley Nacional de Ejecución Penal
+audit_note: 'La Ley Nacional de Ejecución Penal (DOF 16-06-2016, transitorio Tercero) abrogó las leyes estatales que regulan la ejecución de sanciones penales; los asuntos que ya estaban en trámite siguieron con la ley anterior. La última nota de reforma del texto es del 01-06-2016: confirma qué parte rige, si alguna.'
 ---
 
 # Ley de Reinserción Social y Seguimiento de Medidas Cautelares

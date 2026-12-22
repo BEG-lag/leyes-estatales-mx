@@ -11,6 +11,8 @@ captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2016-07-01'
+superseded_by: Código Nacional de Procedimientos Penales
+audit_note: El Código Nacional de Procedimientos Penales (DOF 05-03-2014, transitorio Tercero) abrogó los códigos procesales penales de los estados para los procedimientos iniciados desde su entrada en vigor, a más tardar el 18-06-2016. Este texto sólo puede aplicar a asuntos anteriores. El propio archivo dice que el código nacional entró en vigor de manera integral en el estado el 01-06-2016 y que esta ley sigue rigiendo los actos y procedimientos anteriores.
 ---
 
 # Ley del Proceso Penal para el Estado de Guanajuato

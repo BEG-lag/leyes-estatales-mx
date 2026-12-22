@@ -11,8 +11,7 @@ captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 congress_last_reform: '2024-10-29'
-superseded_by: Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes
-audit_note: Tiene cambios posteriores a la ley nacional de la materia (Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes, DOF 2016-06-16), que abrogó las locales. Confirma si rige.
+audit_note: 'Organiza un tribunal; no es ley procesal. La Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes (DOF 16-06-2016, transitorio Segundo) abrogó las leyes estatales de la materia para los hechos ocurridos desde su entrada en vigor. Tiene reformas de 2021: no hay base para darla por abrogada; confirma si el tribunal sigue con esa organización.'
 ---
 
 # Ley Orgánica del Tribunal Unitario de Justicia Penal para Adolescentes del Estado de Morelos

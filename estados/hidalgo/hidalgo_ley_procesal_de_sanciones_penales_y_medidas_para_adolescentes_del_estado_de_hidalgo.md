@@ -11,6 +11,8 @@ captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2014-11-10'
+superseded_by: Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes
+audit_note: 'La Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes (DOF 16-06-2016, transitorio Segundo) abrogó las leyes estatales de la materia para los hechos ocurridos desde su entrada en vigor. También toca la ejecución penal: la Ley Nacional de Ejecución Penal (DOF 16-06-2016, transitorio Tercero) abrogó las leyes estatales que regulan la ejecución de sanciones penales; los asuntos que ya estaban en trámite siguieron con la ley anterior.'
 ---
 
 # Ley Procesal de Sanciones Penales y Medidas para Adolescentes del Estado de Hidalgo

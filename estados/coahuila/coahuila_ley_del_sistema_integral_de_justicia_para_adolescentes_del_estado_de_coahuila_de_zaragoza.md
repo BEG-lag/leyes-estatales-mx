@@ -11,7 +11,7 @@ captured: '2026-12-19'
 audit: publicado
 audit_date: '2026-12-19'
 superseded_by: Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes
-audit_note: Tiene cambios posteriores a la ley nacional de la materia (Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes, DOF 2016-06-16), que abrogó las locales. Confirma si rige.
+audit_note: 'La Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes (DOF 16-06-2016, transitorio Segundo) abrogó las leyes estatales de la materia para los hechos ocurridos desde su entrada en vigor. Su congreso la reformó después (última nota del texto: 21-10-2022): confirma qué parte rige, si alguna.'
 ---
 
 # Ley del Sistema Integral de Justicia para Adolescentes del Estado de Coahuila de Zaragoza

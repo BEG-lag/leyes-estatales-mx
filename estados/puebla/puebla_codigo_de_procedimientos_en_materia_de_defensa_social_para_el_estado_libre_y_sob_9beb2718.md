@@ -11,6 +11,8 @@ captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
 congress_last_reform: '2016-03-17'
+superseded_by: Código Nacional de Procedimientos Penales
+audit_note: El Código Nacional de Procedimientos Penales (DOF 05-03-2014, transitorio Tercero) abrogó los códigos procesales penales de los estados para los procedimientos iniciados desde su entrada en vigor, a más tardar el 18-06-2016. Este texto sólo puede aplicar a asuntos anteriores. Además, el código procesal penal del estado (Periódico Oficial, 21-02-2011, transitorio Tercero) lo abrogó de forma gradual, con término el 17-06-2016.
 ---
 
 # Código de Procedimientos en Materia de Defensa Social para el Estado Libre y Soberano de Puebla
