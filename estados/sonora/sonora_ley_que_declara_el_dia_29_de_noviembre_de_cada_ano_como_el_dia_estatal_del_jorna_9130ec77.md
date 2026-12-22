@@ -6,6 +6,7 @@ jurisdiction: Sonora
 last_reform: '2015-11-26'
 articles: 2
 source: https://gestion.api.congresoson.gob.mx/assets/archivos/2024/08/AQcQ452jTwpw_PyMpKpwURwmKwVGAZ6M.doc
+source_note: El archivo del congreso es la iniciativa con el proyecto de ley, no la publicación en el Boletín Oficial.
 publisher: H. Congreso del Estado de Sonora
 captured: '2026-12-19'
 audit: publicado

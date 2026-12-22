@@ -8,7 +8,7 @@ published: '1993-03-02'
 last_reform: '2026-12-11'
 articles: 246
 source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=6081&tPub=1
-publisher: Suprema Corte de Justicia de la Nación y actualizado con el que publica el congreso del estado
+publisher: Suprema Corte de Justicia de la Nación, actualizado con el texto de LEGISTEL, Periódico Oficial Gaceta del Gobierno (Consejería Jurídica del Gobierno del Estado de México)
 captured: '2026-12-19'
 audit: atrasado
 audit_date: '2026-12-22'

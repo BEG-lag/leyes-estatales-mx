@@ -6,7 +6,7 @@ jurisdiction: Estado de México
 last_reform: '2025-04-29'
 articles: 35
 source: https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/doc/leyvig183.doc
-publisher: Legislatura del Estado de México
+publisher: LEGISTEL, Periódico Oficial Gaceta del Gobierno (Consejería Jurídica del Gobierno del Estado de México)
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'

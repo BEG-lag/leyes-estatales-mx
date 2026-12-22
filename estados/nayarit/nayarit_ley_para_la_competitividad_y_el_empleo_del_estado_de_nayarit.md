@@ -6,6 +6,7 @@ jurisdiction: Nayarit
 last_reform: '2026-09-11'
 articles: 76
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/competitividad_y_el_empleo_del_estado_de_nayarit_ley_para_la-1.doc
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
 audit: publicado

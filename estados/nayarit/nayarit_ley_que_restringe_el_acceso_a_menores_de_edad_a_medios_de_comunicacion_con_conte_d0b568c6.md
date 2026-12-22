@@ -6,6 +6,7 @@ jurisdiction: Nayarit
 last_reform: '2016-11-08'
 articles: 21
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/restringe_el_acceso_a_menores_de_edad_a_medios_de_comunicacion_con_contenido_exclusivo_para_adultos_del_estado_de_nayarit_ley_que.doc
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
 audit: publicado

@@ -6,6 +6,7 @@ jurisdiction: Nayarit
 last_reform: '2025-09-15'
 articles: 53
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/regula_los_establecimientos_dedicados_a_la_produccion_almacenamiento_distribucion_y_enajenacion_de_bebidas_alcoholicas_en_el_estado_de_nayarit_ley_que.docx
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
 audit: publicado

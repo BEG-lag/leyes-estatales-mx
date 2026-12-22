@@ -6,6 +6,7 @@ jurisdiction: Morelos
 last_reform: '2026-05-27'
 articles: 71
 source: https://marcojuridico.morelos.gob.mx/documentos/2793/download-word
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: Marco Jurídico (Consejería Jurídica del Gobierno del Estado de Morelos)
 captured: '2026-12-19'
 audit: publicado

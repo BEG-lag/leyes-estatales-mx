@@ -6,6 +6,7 @@ jurisdiction: Nayarit
 last_reform: '2024-02-21'
 articles: 70
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/fondo_soberano_nuevo_nayarit_ley_del.docx
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
 audit: publicado

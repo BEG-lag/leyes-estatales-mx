@@ -6,6 +6,7 @@ jurisdiction: Nayarit
 last_reform: '2024-10-08'
 articles: 111
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/regula_la_prestacion_de_servicios_para_la_atencion_cuidado_y_desarrollo_integral_infantil_para_el_estado_de_nayarit_ley_que.docx
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
 audit: publicado

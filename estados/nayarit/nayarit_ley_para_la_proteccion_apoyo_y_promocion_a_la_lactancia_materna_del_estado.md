@@ -5,6 +5,7 @@ kind: ley
 jurisdiction: Nayarit
 articles: 23
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/Proteccion_Apoyo_y_Promocion_a_la_Lactancia_Materna_del_Estado_Ley_para_la.docx
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
 audit: publicado

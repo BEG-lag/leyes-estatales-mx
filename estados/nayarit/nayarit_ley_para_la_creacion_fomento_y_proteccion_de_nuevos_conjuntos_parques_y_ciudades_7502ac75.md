@@ -6,6 +6,7 @@ jurisdiction: Nayarit
 last_reform: '1975-10-18'
 articles: 18
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/creacion_fomento_y_proteccion_de_nuevos_conjuntos_parques_y_ciudades_industriales_en_el_estado_de_nayarit_ley_para_la.doc
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
 audit: publicado

@@ -6,6 +6,7 @@ jurisdiction: Nayarit
 last_reform: '2016-11-08'
 articles: 31
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/prevencion_asistencia_y_atencion_de_la_violencia_intrafamiliar_para_el_estado_de_nayarit_ley_de.doc
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
 audit: publicado

@@ -6,6 +6,7 @@ jurisdiction: Nayarit
 last_reform: '2026-07-27'
 articles: 154
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/desaparicion_forzada_de_personas_desaparicion_cometida_por_particulares_y_del_sistema_de_busqueda_de_personas_para_el_estado_de_nayarit_ley_en_materia_de.docx
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
 audit: publicado

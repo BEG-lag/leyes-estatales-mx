@@ -6,6 +6,7 @@ jurisdiction: Nayarit
 last_reform: '2022-10-03'
 articles: 50
 source: https://congresonayarit.gob.mx/wp-content/uploads/QUE_HACEMOS/LEGISLACION_ESTATAL/leyes/ejercicio_de_las_profesiones_y_actividades_tecnicas_en_el_estado_de_nayarit_ley_para_el.doc
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: H. Congreso del Estado de Nayarit
 captured: '2026-12-19'
 audit: publicado

@@ -6,6 +6,7 @@ jurisdiction: Hidalgo
 last_reform: '2025-07-24'
 articles: 11
 source: https://congreso-hidalgo.gob.mx/biblioteca_legislativa/leyes_cintillo/Ley%20de%20Inscripciones%20de%20Honor%20para%20Reconocimiento%20de%20Mujeres%20Hidalguenses%20Destacadas.docx
+source_note: 'El sitio del congreso no entregó el archivo: se tomó de la copia que guarda el Observatorio Datos México (16-12-2026).'
 publisher: H. Congreso del Estado de Hidalgo
 captured: '2026-12-19'
 audit: coincide
