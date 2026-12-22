@@ -1,12 +1,14 @@
 # Coahuila
 
-201 ordenamientos, revisados el 19-12-2026.
+199 ordenamientos. La lista del congreso se consultó el 19-12-2026 y los periódicos oficiales, hasta el 22-12-2026.
+
+«Coincide» quiere decir que el texto trae la misma fecha que da la lista del propio congreso: no prueba que esté al día. «Con aviso»: lee `audit_note` en el encabezado.
 
 | Ordenamiento | Última reforma | Artículos | Vigencia |
 |:--|:--|--:|:--|
 | [Constitución Política del Estado de Coahuila de Zaragoza](coahuila_constitucion.md) | 2026-09-01 | 262 | Coincide |
 | [Código Civil para el Estado de Coahuila de Zaragoza](coahuila_codigo_civil.md) | 2026-04-10 | 3,744 | **Atrasado** (2026-12-15) |
-| [Código de Procedimientos Familiares para el Estado de Coahuila de Zaragoza](coahuila_codigo_de_procedimientos_familiares_para_el_estado_de_coahuila_de_zaragoza.md) | 2019-11-12 | 272 | Publicada por el congreso |
+| [Código de Procedimientos Familiares para el Estado de Coahuila de Zaragoza](coahuila_codigo_de_procedimientos_familiares_para_el_estado_de_coahuila_de_zaragoza.md) | 2019-10-18 | 272 | Publicada por el congreso |
 | [Código Electoral para el Estado de Coahuila de Zaragoza](coahuila_codigo_electoral_para_el_estado_de_coahuila_de_zaragoza.md) | 2026-09-01 | 526 | Publicada por el congreso |
 | [Código Financiero para los Municipios del Estado de Coahuila de Zaragoza](coahuila_codigo_financiero_para_los_municipios_del_estado_de_coahuila_de_zaragoza.md) | 2021-01-08 | 520 | Publicada por el congreso |
 | [Código Fiscal para el Estado de Coahuila de Zaragoza](coahuila_codigo_fiscal.md) | 2023-12-26 | 204 | Coincide |
@@ -14,13 +16,12 @@
 | [Código Penal de Coahuila de Zaragoza](coahuila_codigo_penal.md) | 2026-11-06 | 490 | **Atrasado** (2026-12-15) |
 | [Código Procesal Civil para el Estado de Coahuila de Zaragoza](coahuila_codigo_de_procedimientos_civiles.md) | 2019-10-18 | 1,222 | Coincide |
 | [Ley Apícola y de Protección a las Abejas como Agentes Polinizadores para el Estado de Coahuila](coahuila_ley_apicola_y_de_proteccion_a_las_abejas_como_agentes_polinizadores_para_el_estado_de_coah.md) | 2023-12-08 | 80 | Publicada por el congreso |
-| [Ley de Acceso a la Información Pública para el Estado de Coahuila de Zaragoza](coahuila_ley_de_acceso_a_la_informacion_publica_para_el_estado_de_coahuila_de_zaragoza.md) | 2025-06-27 | 146 | Publicada por el congreso |
 | [Ley de Acceso de las Mujeres a una Vida Libre de Violencia para el Estado de Coahuila de Zaragoza](coahuila_ley_de_acceso_de_las_mujeres_a_una_vida_libre_de_violencia_para_el_estado_de_coahuila_de_z.md) | 2026-05-19 | 135 | Publicada por el congreso |
-| [Ley de Adopciones y Acogimiento Familiar para el Estado de Coahuila de Zaragoza](coahuila_ley_de_adopciones_y_acogimiento_familiar_para_el_estado_de_coahuila_de_zaragoza.md) | 2020-10-20 | 84 | Publicada por el congreso |
+| [Ley de Adopciones y Acogimiento Familiar para el Estado de Coahuila de Zaragoza](coahuila_ley_de_adopciones_y_acogimiento_familiar_para_el_estado_de_coahuila_de_zaragoza.md) | 2020-10-20 | 85 | Publicada por el congreso |
 | [Ley de Adquisiciones, Arrendamientos y Contratación de Servicios para el Estado de Coahuila de Zaragoza](coahuila_ley_de_adquisiciones_arrendamientos_y_contratacion_de_servicios_para_el_estado_de_coahuila.md) | 2021-02-12 | 117 | Publicada por el congreso |
 | [Ley de Aguas para los Municipios del Estado de Coahuila de Zaragoza](coahuila_ley_de_aguas_para_los_municipios_del_estado_de_coahuila_de_zaragoza.md) | 2026-05-19 | 108 | Publicada por el congreso |
-| [Ley de Archivos Públicos para el Estado de Coahuila de Zaragoza](coahuila_ley_de_archivos_publicos_para_el_estado_de_coahuila_de_zaragoza.md) | 2026-10-20 | 118 | Publicada por el congreso |
-| [Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado de Coahuila de Zaragoza](coahuila_ley_de_asentamientos_humanos_ordenamiento_territorial_y_desarrollo_urbano_del_estado_de_co.md) | 2026-05-19 | 327 | Publicada por el congreso |
+| [Ley de Archivos para el Estado de Coahuila de Zaragoza](coahuila_ley_de_archivos_publicos_para_el_estado_de_coahuila_de_zaragoza.md) | 2026-10-20 | 118 | Publicada por el congreso |
+| [Ley de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado de Coahuila de Zaragoza](coahuila_ley_de_asentamientos_humanos_ordenamiento_territorial_y_desarrollo_urbano_del_estado_de_co.md) | 2026-05-19 | 328 | **Atrasado** (2026-12-04) |
 | [Ley de Asistencia Social y Protección de Derechos del Estado de Coahuila de Zaragoza](coahuila_ley_de_asistencia_social_y_proteccion_de_derechos_del_estado_de_coahuila_de_zaragoza.md) | 2024-11-12 | 113 | Publicada por el congreso |
 | [Ley de Asociaciones Público Privadas para el Estado de Coahuila de Zaragoza](coahuila_ley_de_asociaciones_publico_privadas_para_el_estado_de_coahuila_de_zaragoza.md) | 2021-03-19 | 201 | Publicada por el congreso |
 | [Ley de Cambio Climático para el Estado de Coahuila de Zaragoza](coahuila_ley_de_cambio_climatico_para_el_estado_de_coahuila_de_zaragoza.md) | 2023-12-08 | 55 | Publicada por el congreso |
@@ -38,7 +39,7 @@
 | [Ley de Desarrollo Económico del Estado de Coahuila de Zaragoza](coahuila_ley_de_desarrollo_economico_del_estado_de_coahuila_de_zaragoza.md) | 2026-05-19 | 53 | Publicada por el congreso |
 | [Ley de Desarrollo Forestal Sustentable para el Estado de Coahuila de Zaragoza](coahuila_ley_de_desarrollo_forestal_sustentable_para_el_estado_de_coahuila_de_zaragoza.md) | 2026-02-06 | 61 | Publicada por el congreso |
 | [Ley de Deuda Pública para el Estado de Coahuila de Zaragoza](coahuila_ley_de_deuda_publica_para_el_estado_de_coahuila_de_zaragoza.md) | 2016-10-21 | 115 | Publicada por el congreso |
-| [Ley de Ejecución de Sanciones Penales y Reinserción Social para el Estado de Coahuila de Zaragoza](coahuila_ley_de_ejecucion_de_sanciones_penales_y_reinsercion_social_para_el_estado_de_coahuila_de_z.md) | 2022-10-21 | 156 | Publicada por el congreso |
+| [Ley de Ejecución de Sanciones Penales y Reinserción Social para el Estado de Coahuila de Zaragoza](coahuila_ley_de_ejecucion_de_sanciones_penales_y_reinsercion_social_para_el_estado_de_coahuila_de_z.md) | 2022-10-21 | 156 | Publicada por el congreso · con aviso |
 | [Ley de Entidades Paraestatales del Estado de Coahuila de Zaragoza](coahuila_ley_de_entidades_paraestatales_del_estado_de_coahuila_de_zaragoza.md) | 2012-10-19 | 55 | Publicada por el congreso |
 | [Ley de Entrega-Recepción del Estado y Municipios de Coahuila de Zaragoza](coahuila_ley_de_entrega_recepcion_del_estado_y_municipios_de_coahuila_de_zaragoza.md) | 2020-02-04 | 33 | Publicada por el congreso |
 | [Ley de Expropiación, Ocupación Temporal, Limitación de Dominio y Servidumbre Administrativa por causas de utilidad Pública para el Estado de Coahuila](coahuila_ley_de_expropiacion_ocupacion_temporal_limitacion_de_dominio_y_servidumbre_administrativa.md) | 2007-03-02 | 53 | Publicada por el congreso |
@@ -64,9 +65,9 @@
 | [Ley de la Unidad de Cuenta del Estado de Coahuila de Zaragoza](coahuila_ley_de_la_unidad_de_cuenta_del_estado_de_coahuila_de_zaragoza.md) | 2015-09-25 | 4 | Publicada por el congreso |
 | [Ley de los Derechos de las Personas Adultas Mayores para el Estado de Coahuila de Zaragoza](coahuila_ley_de_los_derechos_de_las_personas_adultas_mayores_para_el_estado_de_coahuila_de_zaragoza.md) | 2025-08-29 | 109 | Publicada por el congreso |
 | [Ley de los Derechos de los Seres Sintientes para el Estado de Coahuila de Zaragoza](coahuila_ley_de_los_derechos_de_los_seres_sintientes_para_el_estado_de_coahuila_de_zaragoza.md) | 2023-12-08 | 42 | Publicada por el congreso |
-| [Ley de Medios Alternos de Solución de Controversias para el Estado de Coahuila](coahuila_ley_de_medios_alternos_de_solucion_de_controversias_para_el_estado_de_coahuila.md) | 2018-11-27 | 133 | Publicada por el congreso |
+| [Ley de Medios Alternos de Solución de Controversias para el Estado de Coahuila](coahuila_ley_de_medios_alternos_de_solucion_de_controversias_para_el_estado_de_coahuila.md) | 2018-11-27 | 133 | Publicada por el congreso · con aviso |
 | [Ley de Medios de Impugnación en Materia Político-Electoral y de Participación Ciudadana para el Estado](coahuila_ley_de_medios_de_impugnacion_en_materia_politico_electoral_y_de_participacion_ciudadana_pa.md) | 2024-12-20 | 153 | Publicada por el congreso |
-| [Ley de Mejora Regulatoria para el Estado de Coahuila de Zaragoza y sus Municipios](coahuila_ley_de_mejora_regulatoria_para_el_estado_de_coahuila_de_zaragoza_y_sus_municipios.md) | 2020-07-07 | 89 | Publicada por el congreso |
+| [Ley de Mejora Regulatoria para el Estado de Coahuila de Zaragoza y sus Municipios](coahuila_ley_de_mejora_regulatoria_para_el_estado_de_coahuila_de_zaragoza_y_sus_municipios.md) | 2020-07-07 | 89 | Publicada por el congreso · con aviso |
 | [Ley de Nomenclatura de los Bienes del Estado de Coahuila de Zaragoza y de sus Municipios](coahuila_ley_de_nomenclatura_de_los_bienes_del_estado_de_coahuila_de_zaragoza_y_de_sus_municipios.md) | 2020-01-17 | 18 | Publicada por el congreso |
 | [Ley de Obras Públicas y Servicios Relacionados con las Mismas para el Estado de Coahuila de Zaragoza](coahuila_ley_de_obras_publicas_y_servicios_relacionados_con_las_mismas_para_el_estado_de_coahuila_d.md) | 2017-12-26 | 111 | Publicada por el congreso |
 | [Ley de Participación Ciudadana para el Estado de Coahuila de Zaragoza](coahuila_ley_de_participacion_ciudadana_para_el_estado_de_coahuila_de_zaragoza.md) | 2026-10-20 | 132 | Publicada por el congreso |
@@ -79,10 +80,10 @@
 | [Ley de Pensiones y Otros Beneficios Sociales para los Trabajadores al Servicio del Estado de Coahuila](coahuila_ley_de_pensiones_y_otros_beneficios_sociales_para_los_trabajadores_al_servicio_del_estado.md) | 2022-05-06 | 96 | Publicada por el congreso |
 | [Ley de Pensiones y Otros Beneficios Sociales para los Trabajadores de la Educación Pública del Estado de Coahuila de Zaragoza](coahuila_ley_de_pensiones_y_otros_beneficios_sociales_para_los_trabajadores_de_la_educacion_publica.md) | 2022-07-29 | 121 | Publicada por el congreso |
 | [Ley de Planeación para el Desarrollo del Estado de Coahuila de Zaragoza](coahuila_ley_de_planeacion_para_el_desarrollo_del_estado_de_coahuila_de_zaragoza.md) | 2021-11-26 | 52 | Publicada por el congreso |
-| [Ley de Población y Desarrollo Municipal para el Estado de Coahuila de Zaragoza](coahuila_ley_de_poblacion_y_desarrollo_municipal_para_el_estado_de_coahuila_de_zaragoza.md) | 2020-10-27 | 39 | Publicada por el congreso |
+| [Ley de Población y Desarrollo Municipal para el Estado de Coahuila de Zaragoza](coahuila_ley_de_poblacion_y_desarrollo_municipal_para_el_estado_de_coahuila_de_zaragoza.md) | 2020-10-27 | 40 | Publicada por el congreso |
 | [Ley de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil del Estado de Coahuila de Zaragoza](coahuila_ley_de_prestacion_de_servicios_para_la_atencion_cuidado_y_desarrollo_integral_infantil_del.md) | 2021-01-29 | 61 | Publicada por el congreso |
-| [Ley de Prevención del Suicidio para el Estado de Coahuila de Zaragoza](coahuila_ley_de_prevencion_del_suicidio_para_el_estado_de_coahuila_de_zaragoza.md) | 2024-01-30 | 19 | Publicada por el congreso |
-| [Ley de Prevención, Asistencia y Atención de la Violencia Familiar](coahuila_ley_de_prevencion_asistencia_y_atencion_de_la_violencia_familiar.md) | 2023-11-28 | 99 | Publicada por el congreso |
+| [Ley de Prevención del Suicidio para el Estado de Coahuila de Zaragoza](coahuila_ley_de_prevencion_del_suicidio_para_el_estado_de_coahuila_de_zaragoza.md) | 2024-01-30 | 19 | **Atrasado** (2026-12-04) |
+| [Ley de Prevención, Asistencia y Atención de la Violencia Familiar](coahuila_ley_de_prevencion_asistencia_y_atencion_de_la_violencia_familiar.md) | 2023-11-28 | 99 | **Atrasado** (2026-12-15) |
 | [Ley de Procedimiento Administrativo para el Estado de Coahuila de Zaragoza](coahuila_ley_de_procedimiento_administrativo_para_el_estado_de_coahuila_de_zaragoza.md) | 2026-10-20 | 239 | Publicada por el congreso |
 | [Ley de Procuración de Justicia del Estado de Coahuila de Zaragoza](coahuila_ley_de_procuracion_de_justicia_del_estado_de_coahuila_de_zaragoza.md) | 2016-08-09 | 611 | Publicada por el congreso |
 | [Ley de Profesiones para el Estado de Coahuila de Zaragoza](coahuila_ley_de_profesiones_para_el_estado_de_coahuila_de_zaragoza.md) | 2022-04-08 | 59 | Publicada por el congreso |
@@ -90,41 +91,40 @@
 | [Ley de Protección a Testigos y Terceros Involucrados en el Proceso Penal para el Estado de Coahuila de Zaragoza](coahuila_ley_de_proteccion_a_testigos_y_terceros_involucrados_en_el_proceso_penal_para_el_estado_de.md) | 2019-06-25 | 41 | Publicada por el congreso |
 | [Ley de Protección Civil para el Estado de Coahuila de Zaragoza](coahuila_ley_de_proteccion_civil_para_el_estado_de_coahuila_de_zaragoza.md) | 2025-12-19 | 117 | Publicada por el congreso |
 | [Ley de Protección y Trato Digno a los Seres Sintientes para el Estado de Coahuila de Zaragoza](coahuila_ley_de_proteccion_y_trato_digno_a_los_seres_sintientes_para_el_estado_de_coahuila_de_zarag.md) | 2023-12-08 | 99 | Publicada por el congreso |
-| [Ley de Proyectos para Prestación de Servicios del Estado de Coahuila de Zaragoza](coahuila_ley_de_proyectos_para_prestacion_de_servicios_del_estado_de_coahuila_de_zaragoza.md) | 2018-01-23 | 76 | Publicada por el congreso |
 | [Ley de Rendición de Cuentas y Fiscalización Superior del Estado de Coahuila de Zaragoza](coahuila_ley_de_rendicion_de_cuentas_y_fiscalizacion_superior_del_estado_de_coahuila_de_zaragoza.md) | 2021-04-09 | 120 | Publicada por el congreso |
 | [Ley de Responsabilidad Ambiental del Estado de Coahuila de Zaragoza](coahuila_ley_de_responsabilidad_ambiental_del_estado_de_coahuila_de_zaragoza.md) | 2020-11-27 | 55 | Publicada por el congreso |
 | [Ley de Responsabilidad Patrimonial del Estado y Municipios de Coahuila de Zaragoza](coahuila_ley_de_responsabilidad_patrimonial_del_estado_y_municipios_de_coahuila_de_zaragoza.md) | 2019-03-01 | 52 | Publicada por el congreso |
 | [Ley de Responsabilidades de los Servidores Públicos Estatales y Municipales del Estado de Coahuila](coahuila_ley_de_responsabilidades_de_los_servidores_publicos_estatales_y_municipales_del_estado_de.md) | 2017-08-11 | 87 | Publicada por el congreso |
 | [Ley de Salud Mental y Bienestar de las Personas con Trastornos Mentales para el Estado de Coahuila de Zaragoza](coahuila_ley_de_salud_mental_y_bienestar_de_las_personas_con_trastornos_mentales_para_el_estado_de.md) | 2020-12-18 | 82 | Publicada por el congreso |
 | [Ley de Sociedades Mutualistas del Estado de Coahuila de Zaragoza](coahuila_ley_de_sociedades_mutualistas_del_estado_de_coahuila_de_zaragoza.md) | 2017-12-26 | 29 | Publicada por el congreso |
-| [Ley de Transparencia y Acceso a la Información Pública del Estado de Coahuila de Zaragoza](coahuila_ley_de_transparencia.md) | 2025-06-27 | 146 | Sin confirmar |
+| [Ley de Transparencia y Acceso a la Información Pública del Estado de Coahuila de Zaragoza](coahuila_ley_de_transparencia.md) | 2025-06-27 | 146 | Coincide |
 | [Ley de Transporte y Movilidad Sustentable para el Estado de Coahuila de Zaragoza](coahuila_ley_de_transporte_y_movilidad.md) | 2025-05-20 | 382 | **Atrasado** (2026-12-04) |
 | [Ley de Turismo para el Estado de Coahuila de Zaragoza](coahuila_ley_de_turismo_para_el_estado_de_coahuila_de_zaragoza.md) | 2021-01-29 | 62 | Publicada por el congreso |
 | [Ley de Urgencias Médicas para el Estado de Coahuila de Zaragoza](coahuila_ley_de_urgencias_medicas_para_el_estado_de_coahuila_de_zaragoza.md) | 2021-02-12 | 23 | Publicada por el congreso |
 | [Ley de Vida Silvestre para el Estado de Coahuila de Zaragoza](coahuila_ley_de_vida_silvestre_para_el_estado_de_coahuila_de_zaragoza.md) | 2020-11-27 | 38 | Publicada por el congreso |
 | [Ley de Vigilancia y Revisión de Medidas Cautelares para el Estado de Coahuila de Zaragoza](coahuila_ley_de_vigilancia_y_revision_de_medidas_cautelares_para_el_estado_de_coahuila_de_zaragoza.md) | 2017-12-26 | 109 | Publicada por el congreso |
 | [Ley de Vivienda para el Estado de Coahuila de Zaragoza](coahuila_ley_de_vivienda_para_el_estado_de_coahuila_de_zaragoza.md) | 2026-11-06 | 75 | Publicada por el congreso |
-| [Ley de Víctimas para el Estado de Coahuila de Zaragoza](coahuila_ley_de_victimas_para_el_estado_de_coahuila_de_zaragoza.md) | 2024-11-12 | 167 | Publicada por el congreso |
+| [Ley de Víctimas para el Estado de Coahuila de Zaragoza](coahuila_ley_de_victimas_para_el_estado_de_coahuila_de_zaragoza.md) | 2024-11-12 | 168 | Publicada por el congreso |
 | [Ley del Centro de Conciliación Laboral del Estado de Coahuila de Zaragoza](coahuila_ley_del_centro_de_conciliacion_laboral_del_estado_de_coahuila_de_zaragoza.md) | 2021-07-09 | 27 | Publicada por el congreso |
 | [Ley del Colegio Coahuilense de Investigaciones Históricas](coahuila_ley_del_colegio_coahuilense_de_investigaciones_historicas.md) | 2017-12-26 | 11 | Publicada por el congreso |
-| [Ley del Equilibrio Ecológico y la Protección al Ambiente del Estado de Coahuila](coahuila_ley_del_equilibrio_ecologico_y_la_proteccion_al_ambiente_del_estado_de_coahuila.md) | 2026-02-06 | 242 | Publicada por el congreso |
+| [Ley del Equilibrio Ecológico y la Protección al Ambiente del Estado de Coahuila](coahuila_ley_del_equilibrio_ecologico_y_la_proteccion_al_ambiente_del_estado_de_coahuila.md) | 2026-02-06 | 243 | Publicada por el congreso |
 | [Ley del Fondo de la Vivienda para los Trabajadores de la Educación al Servicio del Estado de Coahuila de Zaragoza](coahuila_ley_del_fondo_de_la_vivienda_para_los_trabajadores_de_la_educacion_al_servicio_del_estado.md) | 2019-12-13 | 101 | Publicada por el congreso |
 | [Ley del Instituto Coahuilense de las Personas Adultas Mayores](coahuila_ley_del_instituto_coahuilense_de_las_personas_adultas_mayores.md) | 2025-08-29 | 28 | Publicada por el congreso |
 | [Ley del Instituto de Becas y Apoyos Financieros para la Educación del Estado de Coahuila](coahuila_ley_del_instituto_de_becas_y_apoyos_financieros_para_la_educacion_del_estado_de_coahuila.md) | 2024-11-12 | 31 | Publicada por el congreso |
 | [Ley del Instituto Estatal de Defensoría Pública de Coahuila de Zaragoza](coahuila_ley_del_instituto_estatal_de_defensoria_publica_de_coahuila_de_zaragoza.md) | 2019-06-25 | 59 | Publicada por el congreso |
 | [Ley del Instituto Registral y Catastral del Estado de Coahuila de Zaragoza](coahuila_ley_del_instituto_registral_y_catastral_del_estado_de_coahuila_de_zaragoza.md) | 2020-12-30 | 185 | Publicada por el congreso |
-| [Ley del Notariado del Estado de Coahuila de Zaragoza](coahuila_ley_del_notariado_del_estado_de_coahuila_de_zaragoza.md) | 2017-12-29 | 194 | Publicada por el congreso |
+| [Ley del Notariado del Estado de Coahuila de Zaragoza](coahuila_ley_del_notariado_del_estado_de_coahuila_de_zaragoza.md) | 2017-12-29 | 194 | **Atrasado** (2026-12-04) |
 | [Ley del Organismo Público Descentralizado de la Administración Municipal Denominado “Dirección de Pensiones y Beneficios Sociales para los Trabajadores al Servicio del Municipio de Torreón, Coahuila”](coahuila_ley_del_organismo_publico_descentralizado_de_la_administracion_municipal_denominado_direcc.md) | 2019-12-13 | 87 | Publicada por el congreso |
 | [Ley del Procedimiento Contencioso Administrativo para el Estado de Coahuila de Zaragoza](coahuila_ley_del_procedimiento_contencioso_administrativo_para_el_estado_de_coahuila_de_zaragoza.md) | 2020-01-10 | 128 | Publicada por el congreso |
-| [Ley del Registro Civil para el Estado de Coahuila de Zaragoza](coahuila_ley_del_registro_civil_para_el_estado_de_coahuila_de_zaragoza.md) | 2019-11-22 | 188 | Publicada por el congreso |
+| [Ley del Registro Civil para el Estado de Coahuila de Zaragoza](coahuila_ley_del_registro_civil_para_el_estado_de_coahuila_de_zaragoza.md) | 2019-11-22 | 188 | **Atrasado** (2026-12-04) |
 | [Ley del Seguro de los Trabajadores de la Educación del Estado de Coahuila](coahuila_ley_del_seguro_de_los_trabajadores_de_la_educacion_del_estado_de_coahuila.md) | 2019-12-13 | 48 | Publicada por el congreso |
 | [Ley del Servicio Médico para los Trabajadores de la Educación del Estado de Coahuila](coahuila_ley_del_servicio_medico_para_los_trabajadores_de_la_educacion_del_estado_de_coahuila.md) | 2019-12-13 | 56 | Publicada por el congreso |
 | [Ley del Sistema Anticorrupción del Estado de Coahuila de Zaragoza](coahuila_ley_del_sistema_anticorrupcion_del_estado_de_coahuila_de_zaragoza.md) | 2024-11-22 | 45 | Publicada por el congreso |
 | [Ley del Sistema de Información Estadística y Geográfica del Estado de Coahuila de Zaragoza](coahuila_ley_del_sistema_de_informacion_estadistica_y_geografica_del_estado_de_coahuila_de_zaragoza.md) | 2020-11-27 | 39 | Publicada por el congreso |
 | [Ley del Sistema de Seguridad Pública del Estado de Coahuila de Zaragoza](coahuila_ley_del_sistema_de_seguridad_publica_del_estado_de_coahuila_de_zaragoza.md) | 2025-06-27 | 264 | Publicada por el congreso |
-| [Ley del Sistema Estatal para la Garantía de los Derechos Humanos de Niños y Niñas del Estado de Coahuila de Zaragoza](coahuila_ley_del_sistema_estatal_para_la_garantia_de_los_derechos_humanos_de_ninos_y_ninas_del_esta.md) | 2024-11-12 | 122 | Publicada por el congreso |
-| [Ley del Sistema Integral de Justicia para Adolescentes del Estado de Coahuila de Zaragoza](coahuila_ley_del_sistema_integral_de_justicia_para_adolescentes_del_estado_de_coahuila_de_zaragoza.md) | 2022-10-21 | 328 | Publicada por el congreso |
-| [Ley en Materia de Desaparición de Personas para el Estado de Coahuila de Zaragoza](coahuila_ley_en_materia_de_desaparicion_de_personas_para_el_estado_de_coahuila_de_zaragoza.md) | 2020-03-27 | 95 | Publicada por el congreso |
+| [Ley del Sistema Estatal para la Garantía de los Derechos Humanos de Niños y Niñas del Estado de Coahuila de Zaragoza](coahuila_ley_del_sistema_estatal_para_la_garantia_de_los_derechos_humanos_de_ninos_y_ninas_del_esta.md) | 2024-11-12 | 122 | **Atrasado** (2026-12-04) |
+| [Ley del Sistema Integral de Justicia para Adolescentes del Estado de Coahuila de Zaragoza](coahuila_ley_del_sistema_integral_de_justicia_para_adolescentes_del_estado_de_coahuila_de_zaragoza.md) | 2022-10-21 | 328 | Publicada por el congreso · con aviso |
+| [Ley en Materia de Desaparición de Personas para el Estado de Coahuila de Zaragoza](coahuila_ley_en_materia_de_desaparicion_de_personas_para_el_estado_de_coahuila_de_zaragoza.md) | 2020-03-27 | 95 | Publicada por el congreso · con aviso |
 | [Ley Estatal de Educación](coahuila_ley_estatal_de_educacion.md) | 2026-05-08 | 121 | Publicada por el congreso |
 | [Ley Estatal de Salud](coahuila_ley_estatal_de_salud.md) | 2026-05-19 | 395 | Publicada por el congreso |
 | [Ley General de Bienes del Estado de Coahuila](coahuila_ley_general_de_bienes_del_estado_de_coahuila.md) | 2014-06-13 | 76 | Publicada por el congreso |
@@ -133,7 +133,7 @@
 | [Ley Orgánica de la Secretaría de Seguridad Pública del Estado de Coahuila de Zaragoza](coahuila_ley_organica_de_la_secretaria_de_seguridad_publica_del_estado_de_coahuila_de_zaragoza.md) | 2025-12-26 | 132 | Publicada por el congreso |
 | [Ley Orgánica de la Universidad Autónoma de Coahuila](coahuila_ley_organica_de_la_universidad_autonoma_de_coahuila.md) | 1991-01-04 | 29 | Publicada por el congreso |
 | [Ley Orgánica del Organismo Público Descentralizado de la Administración Municipal Denominado «Dirección de Pensiones y Otros Beneficios Sociales para los Trabajadores al Servicio del Municipio de Saltillo”](coahuila_ley_organica_del_organismo_publico_descentralizado_de_la_administracion_municipal_denomina.md) | 2019-12-13 | 106 | Publicada por el congreso |
-| [Ley Orgánica del Poder Judicial del Estado de Coahuila de Zaragoza](coahuila_ley_organica_del_poder_judicial_del_estado_de_coahuila_de_zaragoza.md) | 2026-04-28 | 143 | Publicada por el congreso |
+| [Ley Orgánica del Poder Judicial del Estado de Coahuila de Zaragoza](coahuila_ley_organica_del_poder_judicial_del_estado_de_coahuila_de_zaragoza.md) | 2025-07-18 | 143 | Publicada por el congreso |
 | [Ley Orgánica del Tribunal de Justicia Administrativa de Coahuila de Zaragoza](coahuila_ley_organica_del_tribunal_de_justicia_administrativa_de_coahuila_de_zaragoza.md) | 2022-09-06 | 45 | Publicada por el congreso |
 | [Ley para Combatir el Ruido en el Estado de Coahuila de Zaragoza](coahuila_ley_para_combatir_el_ruido_en_el_estado_de_coahuila_de_zaragoza.md) | 2024-01-30 | 25 | Publicada por el congreso |
 | [Ley para el Aprovechamiento Integral de Alimentos y su Donación Altruista del Estado de Coahuila de Zaragoza](coahuila_ley_para_el_aprovechamiento_integral_de_alimentos_y_su_donacion_altruista_del_estado_de_co.md) | 2018-01-23 | 38 | Publicada por el congreso |
@@ -148,7 +148,7 @@
 | [Ley para la Administración de Bienes Asegurados, Abandonados o Decomisados para el Estado de Coahuila de Zaragoza](coahuila_ley_para_la_administracion_de_bienes_asegurados_abandonados_o_decomisados_para_el_estado_d.md) | 2019-06-25 | 70 | Publicada por el congreso |
 | [Ley para la Emisión y Seguimiento de las Medidas de Protección para Mujeres en Situación de Violencia del Estado de Coahuila de Zaragoza](coahuila_ley_para_la_emision_y_seguimiento_de_las_medidas_de_proteccion_para_mujeres_en_situacion_d.md) | 2026-05-19 | 32 | Publicada por el congreso |
 | [Ley para la Familia de Coahuila de Zaragoza](coahuila_ley_para_la_familia.md) | 2024-01-30 | 655 | **Atrasado** (2026-12-04) |
-| [Ley para la Implementación de los Sistemas de Pensiones de los Municipios del Estado de Coahuila de Coahuila de Zaragoza](coahuila_ley_para_la_implementacion_de_los_sistemas_de_pensiones_de_los_municipios_del_estado_de_co.md) | 2017-12-31 | 40 | Publicada por el congreso |
+| [Ley para la Implementación de los Sistemas de Pensiones de los Municipios del Estado de Coahuila de Coahuila de Zaragoza](coahuila_ley_para_la_implementacion_de_los_sistemas_de_pensiones_de_los_municipios_del_estado_de_co.md) | 2015-10-02 | 40 | Publicada por el congreso |
 | [Ley para la Implementación, Seguimiento y Evaluación del Sistema de Justicia Penal Acusatorio y Oral en el Estado de Coahuila de Zaragoza](coahuila_ley_para_la_implementacion_seguimiento_y_evaluacion_del_sistema_de_justicia_penal_acusator.md) | 2019-06-25 | 36 | Publicada por el congreso |
 | [Ley para la Inclusión y Garantía de los Derechos de las Personas con la Condición del Espectro Autista del Estado de Coahuila de Zaragoza](coahuila_ley_para_la_inclusion_y_garantia_de_los_derechos_de_las_personas_con_la_condicion_del_espe.md) | 2017-01-24 | 16 | Publicada por el congreso |
 | [Ley para la Integración y Funcionamiento de las Juntas Municipales de Mejoramiento Moral Cívico y Material del Estado de Coahuila](coahuila_ley_para_la_integracion_y_funcionamiento_de_las_juntas_municipales_de_mejoramiento_moral_c.md) | 1957-12-14 | 33 | Publicada por el congreso |
@@ -161,11 +161,11 @@
 | [Ley para la Prevención, Protección, Atención y Asistencia a las Víctimas y Ofendidos de los Delitos en Materia de Trata de Personas del Estado de Coahuila de Zaragoza](coahuila_ley_para_la_prevencion_proteccion_atencion_y_asistencia_a_las_victimas_y_ofendidos_de_los.md) | 2019-06-25 | 29 | Publicada por el congreso |
 | [Ley para la Protección de las Personas Defensoras de Derechos Humanos para el Estado de Coahuila de Zaragoza](coahuila_ley_para_la_proteccion_de_las_personas_defensoras_de_derechos_humanos_para_el_estado_de_co.md) | 2019-06-25 | 30 | Publicada por el congreso |
 | [Ley para la Protección de las y los Periodistas para el Estado de Coahuila de Zaragoza](coahuila_ley_para_la_proteccion_de_las_y_los_periodistas_para_el_estado_de_coahuila_de_zaragoza.md) | 2020-12-04 | 24 | Publicada por el congreso |
-| [Ley para la Protección de los No Fumadores en el Estado de Coahuila de Zaragoza](coahuila_ley_para_la_proteccion_de_los_no_fumadores_en_el_estado_de_coahuila_de_zaragoza.md) | 2023-01-03 | 59 | Publicada por el congreso |
+| [Ley para la Protección de los No Fumadores en el Estado de Coahuila de Zaragoza](coahuila_ley_para_la_proteccion_de_los_no_fumadores_en_el_estado_de_coahuila_de_zaragoza.md) | 2023-01-03 | 59 | **Atrasado** (2026-04-10) |
 | [Ley para la Protección y Promoción de los Derechos del Contribuyente del Estado de Coahuila de Zaragoza](coahuila_ley_para_la_proteccion_y_promocion_de_los_derechos_del_contribuyente_del_estado_de_coahuil.md) | 2024-10-18 | 40 | Publicada por el congreso |
 | [Ley para la Regulación de Albergues Públicos y Privados Dedicados al Cuidado y Atención de Personas Adultas Mayores en el Estado de Coahuila de Zaragoza](coahuila_ley_para_la_regulacion_de_albergues_publicos_y_privados_dedicados_al_cuidado_y_atencion_de.md) | 2020-11-17 | 53 | Publicada por el congreso |
 | [Ley para la Regulación de Establecimientos Privados para la Atención a las Adicciones del Estado de Coahuila de Zaragoza](coahuila_ley_para_la_regulacion_de_establecimientos_privados_para_la_atencion_a_las_adicciones_del.md) | 2026-02-06 | 83 | Publicada por el congreso |
-| [Ley para la Regulación de la Venta y Consumo de Alcohol en el Estado de Coahuila de Zaragoza](coahuila_ley_para_la_regulacion_de_la_venta_y_consumo_de_alcohol_en_el_estado_de_coahuila_de_zarago.md) | 2025-10-03 | 79 | Publicada por el congreso |
+| [Ley para la Regulación de la Venta y Consumo de Alcohol en el Estado de Coahuila de Zaragoza](coahuila_ley_para_la_regulacion_de_la_venta_y_consumo_de_alcohol_en_el_estado_de_coahuila_de_zarago.md) | 2025-10-03 | 81 | Publicada por el congreso |
 | [Ley para la Transferencia de Funciones y Servicios Públicos del Estado a los Municipios](coahuila_ley_para_la_transferencia_de_funciones_y_servicios_publicos_del_estado_a_los_municipios.md) | 2005-03-15 | 11 | Publicada por el congreso |
 | [Ley para Prevenir y Sancionar la Tortura en el Estado de Coahuila de Zaragoza](coahuila_ley_para_prevenir_y_sancionar_la_tortura_en_el_estado_de_coahuila_de_zaragoza.md) | 2020-11-27 | 21 | Publicada por el congreso |
 | [Ley para Prevenir y Sancionar las Prácticas de Corrupción en los Procedimientos de Contratación Pública del Estado de Coahuila de Zaragoza y sus Municipios](coahuila_ley_para_prevenir_y_sancionar_las_practicas_de_corrupcion_en_los_procedimientos_de_contrat.md) | 2017-12-26 | 60 | Publicada por el congreso |
@@ -176,7 +176,7 @@
 | [Ley que crea el Consejo para la Planeación Estratégica de largo plazo de la Región Laguna del Estado de Coahuila](coahuila_ley_que_crea_el_consejo_para_la_planeacion_estrategica_de_largo_plazo_de_la_region_laguna.md) | 2005-11-25 | 17 | Publicada por el congreso |
 | [Ley que crea el Consejo para la Planeación Estratégica de Largo Plazo de la Región Sureste del Estado de Coahuila](coahuila_ley_que_crea_el_consejo_para_la_planeacion_estrategica_de_largo_plazo_de_la_region_sureste.md) | 2005-05-27 | 17 | Publicada por el congreso |
 | [Ley que crea el Instituto Municipal de Planeación de Matamoros](coahuila_ley_que_crea_el_instituto_municipal_de_planeacion_de_matamoros.md) | 2023-11-24 | 45 | Publicada por el congreso |
-| [Ley que crea el Instituto Municipal de Planeación y Competitividad de Torreón (IMPLAN)](coahuila_ley_que_crea_el_instituto_municipal_de_planeacion_y_competitividad_de_torreon_implan.md) | 2015-04-17 | 69 | Publicada por el congreso |
+| [Ley que crea el Instituto Municipal de Planeación y Competitividad de Torreón (IMPLAN)](coahuila_ley_que_crea_el_instituto_municipal_de_planeacion_y_competitividad_de_torreon_implan.md) | 2015-04-17 | 70 | Publicada por el congreso |
 | [Ley que crea el Instituto Municipal del Deporte de Torreón](coahuila_ley_que_crea_el_instituto_municipal_del_deporte_de_torreon.md) | 2015-04-17 | 21 | Publicada por el congreso |
 | [Ley que crea el Instituto Municipal del Emprendimiento de Torreón](coahuila_ley_que_crea_el_instituto_municipal_del_emprendimiento_de_torreon.md) | 2022-06-21 | 17 | Publicada por el congreso |
 | [Ley que crea el Organismo Publico Descentralizado de la Administración Pública Municipal, Denominado “Sistema Municipal de Aguas y Saneamiento de Matamoros, Coahuila”](coahuila_ley_que_crea_el_organismo_publico_descentralizado_de_la_administracion_publica_municipal_d.md) | 1998-01-09 | 18 | Publicada por el congreso |
@@ -184,7 +184,7 @@
 | [Ley que crea el Organismo Público Descentralizado de la Administración Pública Municipal, Denominado «Sistema Integral de Mantenimiento Vial del Municipio de Torreón»](coahuila_ley_que_crea_el_organismo_publico_descentralizado_de_la_administracion_publica_municipal_d_3.md) | 2016-05-24 | 36 | Publicada por el congreso |
 | [Ley que crea el Organismo Público Descentralizado de la Administración Pública Municipal, Denominado «Sistema Municipal de Aguas y Saneamiento de Castaños, Coahuila”](coahuila_ley_que_crea_el_organismo_publico_descentralizado_de_la_administracion_publica_municipal_d_2.md) | 2007-04-06 | 18 | Publicada por el congreso |
 | [Ley que crea el Organismo Público Descentralizado Denominado “Comité de Planeación para el Desarrollo del Estado de Coahuila de Zaragoza”](coahuila_ley_que_crea_el_organismo_publico_descentralizado_denominado_comite_de_planeacion_para_el.md) | 2012-09-25 | 11 | Publicada por el congreso |
-| [Ley que crea el Organismo Público Descentralizado Denominado “Instituto Municipal de Planeación de Piedras Negras (IMPLAN Piedras Negras)”](coahuila_ley_que_crea_el_organismo_publico_descentralizado_denominado_instituto_municipal_de_planea.md) | 2017-12-19 | 70 | Publicada por el congreso |
+| [Ley que crea el Organismo Público Descentralizado Denominado “Instituto Municipal de Planeación de Piedras Negras (IMPLAN Piedras Negras)”](coahuila_ley_que_crea_el_organismo_publico_descentralizado_denominado_instituto_municipal_de_planea.md) | 2017-12-19 | 71 | Publicada por el congreso |
 | [Ley que crea el Sistema de Agua Potable y Alcantarillado de Ramos Arizpe, Coahuila](coahuila_ley_que_crea_el_sistema_de_agua_potable_y_alcantarillado_de_ramos_arizpe_coahuila.md) | 1999-06-15 | 17 | Publicada por el congreso |
 | [Ley que crea el “Instituto Municipal del Deporte de Piedras Negras»](coahuila_ley_que_crea_el_instituto_municipal_del_deporte_de_piedras_negras.md) | 2023-03-10 | 21 | Publicada por el congreso |
 | [Ley que crea la Procuraduría de Protección al Ambiente del Estado de Coahuila](coahuila_ley_que_crea_la_procuraduria_de_proteccion_al_ambiente_del_estado_de_coahuila.md) | 2024-01-30 | 23 | Publicada por el congreso |
@@ -205,6 +205,11 @@
 | [Carta de Derechos Políticos de Coahuila de Zaragoza](coahuila_carta_de_derechos_politicos_de_coahuila_de_zaragoza.md) | 2022-08-19 | 81 | Publicada por el congreso |
 | [Estatuto Jurídico para los Trabajadores al Servicio del Estado de Coahuila](coahuila_estatuto_juridico_para_los_trabajadores_al_servicio_del_estado_de_coahuila.md) | 2025-12-05 | 260 | Publicada por el congreso |
 | [Estatuto Jurídico para los Trabajadores de la Educación al Servicio del Estado y de los Municipios de Coahuila de Zaragoza](coahuila_estatuto_juridico_para_los_trabajadores_de_la_educacion_al_servicio_del_estado_y_de_los_mu.md) | 2025-04-18 | 119 | Publicada por el congreso |
+
+## Ya no rigen
+
+- [Ley de Extinción de Dominio del Estado de Coahuila de Zaragoza](../../historial/abrogadas/coahuila/coahuila_ley_de_extincion_de_dominio_del_estado_de_coahuila_de_zaragoza.md)
+- [Ley de Proyectos para Prestación de Servicios del Estado de Coahuila de Zaragoza](../../historial/abrogadas/coahuila/coahuila_ley_de_proyectos_para_prestacion_de_servicios_del_estado_de_coahuila_de_zaragoza.md)
 
 ## Faltan
 

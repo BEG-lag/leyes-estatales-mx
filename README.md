@@ -1,71 +1,83 @@
 # leyes-estatales-mx
 
-**5,780 ordenamientos de las 32 entidades de México, en Markdown:** constituciones, códigos, leyes, algunos reglamentos y las leyes de ingresos vigentes. Son 658,963 artículos, uno por encabezado.
+**5,716 ordenamientos de las 32 entidades de México, en Markdown:** constituciones, códigos, leyes, algunos reglamentos y las leyes de ingresos de 2026 y 2027. Son 655,093 artículos, uno por encabezado.
 
 > [!IMPORTANT]
 > No oficial. No constituye opinión legal. Sólo el periódico oficial de cada entidad es fuente auténtica: antes de citar un artículo, confirma ahí que no haya reformas posteriores.
 
-| Entidad | Ordenamientos | Leyes de ingresos | Fecha confirmada | Publicadas, sin fecha comprobable | Atrasadas | Faltan |
+| Entidad | Ordenamientos | Leyes de ingresos | Misma fecha que el congreso | Publicadas, sin fecha comprobable | Atrasadas | Faltan |
 |:--|--:|--:|--:|--:|--:|--:|
-| [Aguascalientes](estados/aguascalientes/README.md) | 167 | 10 | 166 | 0 | 1 | 1 |
-| [Baja California](estados/baja-california/README.md) | 156 | 8 | 156 | 0 | 0 | 6 |
+| [Aguascalientes](estados/aguascalientes/README.md) | 166 | 10 | 158 | 7 | 1 | 1 |
+| [Baja California](estados/baja-california/README.md) | 156 | 8 | 143 | 4 | 9 | 6 |
 | [Baja California Sur](estados/baja-california-sur/README.md) | 151 | 6 | 11 | 140 | 0 | 8 |
-| [Campeche](estados/campeche/README.md) | 168 | 0 | 165 | 2 | 1 | 7 |
-| [Chiapas](estados/chiapas/README.md) | 140 | 1 | 139 | 1 | 0 | 1 |
-| [Chihuahua](estados/chihuahua/README.md) | 179 | 0 | 9 | 170 | 0 | 5 |
-| [Ciudad de México](estados/ciudad-de-mexico/README.md) | 167 | 0 | 161 | 5 | 1 | 9 |
-| [Coahuila](estados/coahuila/README.md) | 201 | 0 | 5 | 190 | 5 | 8 |
-| [Colima](estados/colima/README.md) | 157 | 1 | 148 | 8 | 1 | 10 |
-| [Durango](estados/durango/README.md) | 153 | 0 | 100 | 49 | 4 | 1 |
-| [Estado de México](estados/estado-de-mexico/README.md) | 211 | 2 | 208 | 1 | 2 | 4 |
-| [Guanajuato](estados/guanajuato/README.md) | 113 | 1 | 112 | 1 | 0 | 0 |
-| [Guerrero](estados/guerrero/README.md) | 150 | 0 | 10 | 138 | 2 | 5 |
-| [Hidalgo](estados/hidalgo/README.md) | 162 | 1 | 158 | 0 | 4 | 3 |
-| [Jalisco](estados/jalisco/README.md) | 289 | 113 | 152 | 136 | 1 | 27 |
-| [Michoacán](estados/michoacan/README.md) | 147 | 0 | 103 | 9 | 35 | 4 |
-| [Morelos](estados/morelos/README.md) | 143 | 0 | 17 | 120 | 4 | 4 |
-| [Nayarit](estados/nayarit/README.md) | 138 | 0 | 10 | 127 | 1 | 1 |
-| [Nuevo León](estados/nuevo-leon/README.md) | 180 | 0 | 142 | 38 | 0 | 2 |
-| [Oaxaca](estados/oaxaca/README.md) | 191 | 1 | 187 | 3 | 1 | 5 |
-| [Puebla](estados/puebla/README.md) | 147 | 1 | 143 | 4 | 0 | 1 |
-| [Querétaro](estados/queretaro/README.md) | 117 | 0 | 8 | 108 | 0 | 2 |
-| [Quintana Roo](estados/quintana-roo/README.md) | 163 | 23 | 160 | 2 | 0 | 7 |
-| [San Luis Potosí](estados/san-luis-potosi/README.md) | 133 | 0 | 130 | 0 | 3 | 9 |
-| [Sinaloa](estados/sinaloa/README.md) | 147 | 6 | 143 | 4 | 0 | 17 |
-| [Sonora](estados/sonora/README.md) | 219 | 1 | 159 | 57 | 3 | 20 |
-| [Tabasco](estados/tabasco/README.md) | 126 | 0 | 96 | 29 | 1 | 6 |
-| [Tamaulipas](estados/tamaulipas/README.md) | 288 | 0 | 283 | 1 | 4 | 10 |
-| [Tlaxcala](estados/tlaxcala/README.md) | 137 | 57 | 133 | 4 | 0 | 4 |
-| [Veracruz](estados/veracruz/README.md) | 195 | 0 | 171 | 24 | 0 | 8 |
-| [Yucatán](estados/yucatan/README.md) | 263 | 105 | 243 | 17 | 3 | 11 |
-| [Zacatecas](estados/zacatecas/README.md) | 144 | 1 | 10 | 133 | 1 | 1 |
-| **Total** | **5,442** | **338** | **3,838** | **1,521** | **78** | **207** |
+| [Campeche](estados/campeche/README.md) | 166 | 0 | 142 | 10 | 14 | 7 |
+| [Chiapas](estados/chiapas/README.md) | 139 | 1 | 125 | 14 | 0 | 1 |
+| [Chihuahua](estados/chihuahua/README.md) | 178 | 0 | 7 | 171 | 0 | 6 |
+| [Ciudad de México](estados/ciudad-de-mexico/README.md) | 163 | 0 | 34 | 40 | 89 | 9 |
+| [Coahuila](estados/coahuila/README.md) | 199 | 0 | 6 | 181 | 12 | 8 |
+| [Colima](estados/colima/README.md) | 152 | 1 | 54 | 97 | 1 | 10 |
+| [Durango](estados/durango/README.md) | 151 | 0 | 119 | 22 | 10 | 1 |
+| [Estado de México](estados/estado-de-mexico/README.md) | 211 | 2 | 201 | 1 | 9 | 4 |
+| [Guanajuato](estados/guanajuato/README.md) | 113 | 1 | 106 | 5 | 2 | 0 |
+| [Guerrero](estados/guerrero/README.md) | 149 | 0 | 10 | 134 | 5 | 5 |
+| [Hidalgo](estados/hidalgo/README.md) | 153 | 1 | 146 | 1 | 6 | 3 |
+| [Jalisco](estados/jalisco/README.md) | 289 | 113 | 254 | 33 | 2 | 27 |
+| [Michoacán](estados/michoacan/README.md) | 144 | 0 | 96 | 14 | 34 | 4 |
+| [Morelos](estados/morelos/README.md) | 142 | 0 | 23 | 113 | 4 | 4 |
+| [Nayarit](estados/nayarit/README.md) | 136 | 0 | 9 | 119 | 8 | 1 |
+| [Nuevo León](estados/nuevo-leon/README.md) | 180 | 0 | 145 | 35 | 0 | 2 |
+| [Oaxaca](estados/oaxaca/README.md) | 179 | 1 | 158 | 21 | 0 | 5 |
+| [Puebla](estados/puebla/README.md) | 140 | 1 | 134 | 6 | 0 | 1 |
+| [Querétaro](estados/queretaro/README.md) | 116 | 0 | 8 | 105 | 2 | 2 |
+| [Quintana Roo](estados/quintana-roo/README.md) | 163 | 23 | 156 | 6 | 0 | 7 |
+| [San Luis Potosí](estados/san-luis-potosi/README.md) | 133 | 0 | 118 | 7 | 8 | 9 |
+| [Sinaloa](estados/sinaloa/README.md) | 147 | 6 | 144 | 3 | 0 | 17 |
+| [Sonora](estados/sonora/README.md) | 218 | 1 | 106 | 108 | 4 | 20 |
+| [Tabasco](estados/tabasco/README.md) | 125 | 0 | 56 | 66 | 3 | 6 |
+| [Tamaulipas](estados/tamaulipas/README.md) | 288 | 0 | 249 | 10 | 29 | 10 |
+| [Tlaxcala](estados/tlaxcala/README.md) | 135 | 57 | 129 | 6 | 0 | 4 |
+| [Veracruz](estados/veracruz/README.md) | 191 | 0 | 177 | 14 | 0 | 8 |
+| [Yucatán](estados/yucatan/README.md) | 261 | 105 | 237 | 15 | 9 | 11 |
+| [Zacatecas](estados/zacatecas/README.md) | 144 | 1 | 10 | 132 | 2 | 1 |
+| **Total** | **5,378** | **338** | **3,471** | **1,640** | **263** | **208** |
+
+La cuarta columna suma `coincide` y `mas_reciente`.
 
 ## De dónde salen
 
 - **349 textos base** (constituciones, códigos principales y leyes de uso diario): los consolida la **Suprema Corte de Justicia de la Nación**, reunidos a partir de datos abiertos con licencia CC0. Los que estaban atrasados se sustituyeron con el texto de su congreso.
-- **Los demás** son el archivo que cada congreso tenía publicado el 19-12-2026, convertido a Markdown. El encabezado de cada uno enlaza al original (`source`).
-- La lista de leyes de 27 entidades se tomó de la API abierta del [Observatorio Datos México](https://datosmexico.org), que también sirvió de respaldo para 168 archivos que el sitio del congreso no entregó. Las otras cinco (Coahuila, Colima, Estado de México, San Luis Potosí y Veracruz) y parte de Hidalgo se leyeron directamente de sus congresos.
+- **Los demás** son el archivo que cada congreso tenía publicado el 19-12-2026, convertido a Markdown. En el Estado de México el emisor es la Consejería Jurídica (LEGISTEL); en Morelos, la suya, y en Puebla, el Orden Jurídico Poblano. El encabezado de cada uno enlaza al original (`source`).
+- **155 archivos no los entregó el sitio del congreso:** se tomaron de la copia que guarda el [Observatorio Datos México](https://datosmexico.org), y `source_note` lo dice. De su API abierta salió también la lista de leyes de 27 entidades. Las de Coahuila, Colima, Estado de México, San Luis Potosí y Veracruz, y parte de Hidalgo, se leyeron de la fuente oficial.
+- **159 archivos de Sonora son el dictamen o la iniciativa** con el proyecto de ley, no la publicación en el Boletín Oficial. Así los publica su congreso, y `source_note` lo dice.
 
 Las leyes federales están en [leyes-mx](https://github.com/BEG-lag/leyes-mx).
 
 ## ¿Están vigentes?
 
-Todos los textos se revisaron el 19-12-2026. El resultado va en `audit`, en el encabezado de cada archivo, y en [`catalogo.json`](catalogo.json).
+El resultado va en `audit`, en el encabezado de cada archivo, y en [`catalogo.json`](catalogo.json); `audit_date` dice cuándo se revisó.
 
 | `audit` | Textos | Qué significa |
 |:--|--:|:--|
-| `coincide` | 3,809 | La fecha de última reforma del texto corresponde con la que publica el congreso |
-| `mas_reciente` | 29 | El texto ya incluye una reforma posterior a la que muestra el congreso |
-| `publicado` | 1,521 | Está en la lista del congreso, pero no hay dos fechas que comparar |
-| `anual` | 338 | Ley de ingresos del ejercicio 2026 o 2027 |
-| `atrasado` | 78 | Falta una reforma ya publicada. Si sólo la ha publicado el periódico oficial, `pending_reforms` dice cuál es, desde cuándo rige y qué artículos toca |
-| `sin_confirmar` | 4 | No se encontró en la lista del congreso |
-| `abrogado` | 63 | Ya no rige. Se conserva en [`historial/abrogadas`](historial/abrogadas) porque puede aplicar a asuntos anteriores |
+| `coincide` | 3,440 | La fecha de la última reforma que trae el texto es la misma que da la lista del congreso |
+| `mas_reciente` | 31 | El texto ya incluye una reforma posterior a la que muestra el congreso |
+| `publicado` | 1,640 | Está en la lista del congreso, pero no hay dos fechas que comparar o no son la misma |
+| `anual` | 350 | Ley de un solo ejercicio fiscal: 338 de 2026 o 2027, y 12 de años anteriores en [`historial/anuales`](historial/anuales) |
+| `atrasado` | 263 | Falta una reforma ya publicada. Cuando se conoce por el periódico oficial, `pending_reforms` dice cuál es, desde cuándo rige y qué artículos toca |
+| `sin_confirmar` | 3 | No se encontró en la lista del congreso |
+| `abrogado` | 110 | Ya no rige. Se conserva porque puede aplicar a asuntos anteriores: 109 en [`historial/abrogadas`](historial/abrogadas) y 1 en su estado |
+| `invalidado` | 1 | La Suprema Corte la invalidó completa: no rige. También está en [`historial/abrogadas`](historial/abrogadas) |
 
-**De los 349 textos base, 241 se buscaron además en los periódicos oficiales,** con cortes entre el 8 y el 19-12-2026. De los demás sólo hubo lista del congreso, otra fuente oficial o ninguna. A 35 les falta una reforma que su congreso aún no incorpora, y 12 tienen una aprobada cuya publicación no se pudo confirmar. El texto se deja como lo publica la fuente, y el encabezado lo advierte. Que un texto no lleve aviso no prueba que esté al día.
+**`coincide` compara al congreso consigo mismo.** El texto y la lista salen del mismo sitio: que las fechas sean iguales no prueba que el texto esté al día. Si el congreso tarda en incorporar una reforma, falta en los dos. La excepción es la Ciudad de México, cuyos textos se comparan con el registro de la Consejería Jurídica.
 
-Que esté en la lista de un congreso no prueba que siga vigente: 62 leyes listadas ya estaban abrogadas. Se detectaron porque lo dice su título, porque otra ley del mismo estado las abrogó o porque una ley nacional sustituyó a las locales (procedimientos penales, ejecución penal, justicia para adolescentes y extinción de dominio).
+**La última reforma (`last_reform`) sale del propio documento:** es la más reciente de sus notas de reforma o, si no tiene, la fecha en que se publicó. La que da la lista del congreso va aparte, en `congress_last_reform`. 96 textos no dicen ninguna de las dos.
+
+**También se buscó en los periódicos oficiales, sin cubrirlos todos.** A 35 textos base y a 189 de los demás les falta una reforma que su congreso aún no incorpora, y 31 tienen una aprobada cuya publicación no se pudo confirmar. El texto se deja como lo publica la fuente, y el encabezado lo advierte. Que un texto no lleve aviso no prueba que esté al día.
+
+**Ciudad de México:** su congreso no actualiza sus archivos desde septiembre de 2024. Los 158 textos que vienen de ahí se compararon con el registro de la Consejería Jurídica, y a 88 les falta al menos una reforma.
+
+Que esté en la lista de un congreso no prueba que siga vigente: 110 leyes listadas ya no regían. Se detectaron porque lo dice su título, porque otra ley o decreto las abrogó, porque una ley nacional sustituyó a las locales o porque las invalidó la Suprema Corte. Cuando la abrogación tiene salvedades o dudas, la ley sigue en su lugar y `audit_note` lo explica.
+
+**Leyes nacionales.** Algunos códigos procesales penales y leyes locales de ejecución penal, justicia para adolescentes y extinción de dominio siguen en su estado porque su texto tiene cambios posteriores a la ley nacional. `superseded_by` dice cuál la sustituye y `audit_note`, para qué asuntos puede aplicar todavía.
 
 **Los códigos de procedimientos civiles están por salir.** El Código Nacional de Procedimientos Civiles y Familiares los sustituye en cada entidad cuando su congreso lo declara y, a más tardar, el 1 de abril de 2027 (DOF 07-06-2023, artículo Segundo transitorio). En los de Baja California, Ciudad de México y Querétaro, `superseded_note` dice dónde se aplica ya. Antes de citar uno, confirma cuál rige.
 
@@ -73,13 +85,14 @@ Que esté en la lista de un congreso no prueba que siga vigente: 62 leyes listad
 
 ## Qué no es
 
-- **No está todo.** Faltan 207 ordenamientos cuya conversión no dio un texto confiable, cuyo archivo no está disponible o cuyo archivo oficial contiene otra ley: están en [`pendientes.json`](pendientes.json). Tampoco están los presupuestos de egresos, las tablas de valores catastrales ni las leyes de ingresos de años anteriores.
-- **Los textos de los congresos se convirtieron de forma automática.** Se revisó que la numeración de artículos estuviera completa; cuando falta o se repite algún número, el encabezado lo dice (`numbering_gaps`). Las tablas pueden perder su forma.
+- **No está todo.** Faltan 208 ordenamientos cuya conversión no dio un texto confiable, cuyo archivo no está disponible o cuyo archivo oficial contiene otra ley: están en [`pendientes.json`](pendientes.json). Tampoco están, salvo excepciones, los presupuestos de egresos, las tablas de valores catastrales ni las leyes de ingresos de años anteriores.
+- **Los textos de los congresos se convirtieron de forma automática.** Puede haber errores que nadie ha visto. Se revisó la numeración de los artículos: cuando falta o se repite algún número, 199 textos lo dicen en `numbering_gaps`.
+- **Los importes de las tablas pueden salir desalineados.** 453 leyes de ingresos, hacienda, catastro y aranceles lo advierten: confírmalos en el documento oficial.
 - **Nadie cotejó los textos uno por uno** contra el periódico oficial.
 
 ## Formato
 
-Un archivo por ordenamiento en `estados/<entidad>/`, con sus datos en el encabezado YAML y un encabezado `######` por artículo. Las notas de reforma van en cursivas. Las leyes de ingresos están en `estados/<entidad>/ingresos/`.
+Un archivo por ordenamiento en `estados/<entidad>/`, con sus datos en el encabezado YAML y un encabezado `######` por artículo. Las notas de reforma van en cursivas. También va en cursivas el texto anterior que algunos archivos reproducen después de cada reforma («Antes decía»), sobre todo en Morelos: no es el vigente. Si el decreto que expidió la ley reformó además otras, eso queda al final, en «Otras disposiciones del decreto». Las leyes de ingresos están en `estados/<entidad>/ingresos/`.
 
 ## Autor
 

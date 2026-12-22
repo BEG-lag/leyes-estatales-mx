@@ -1,33 +1,34 @@
 # Guerrero
 
-150 ordenamientos, revisados el 19-12-2026.
+149 ordenamientos. La lista del congreso se consultó el 19-12-2026 y los periódicos oficiales, hasta el 22-12-2026.
+
+«Coincide» quiere decir que el texto trae la misma fecha que da la lista del propio congreso: no prueba que esté al día. «Con aviso»: lee `audit_note` en el encabezado.
 
 | Ordenamiento | Última reforma | Artículos | Vigencia |
 |:--|:--|--:|:--|
 | [Constitución Política del Estado Libre y Soberano de Guerrero](guerrero_constitucion.md) | 2026-04-21 | 213 | **Atrasado** (2026-11-03) |
 | [Codigo Fiscal Municipal Numero 152](guerrero_codigo_fiscal_municipal_numero_152.md) | 2009-12-29 | 189 | Publicada por el congreso |
 | [Código Civil del Estado Libre y Soberano de Guerrero, Número 358](guerrero_codigo_civil.md) | 2026-04-07 | 2,964 | Coincide |
-| [Código de Procedimientos Contenciosos Administrativos del Estado de Guerrero, Numero 215](guerrero_codigo_de_procedimientos_contenciosos_administrativos_del_estado_de_guerrero_numero_215.md) | 2009-06-16 | 188 | Publicada por el congreso |
 | [Código de Procedimientos de Justicia Administrativa del Estado de Guerrero, Número 763. Guerrero](guerrero_codigo_de_procedimientos_de_justicia_administrativa_del_estado_de_guerrero_numer_0f11a489.md) | 2018-08-14 | 228 | Publicada por el congreso |
 | [Código Fiscal del Estado de Guerrero Número 420](guerrero_codigo_fiscal.md) | 2025-12-23 | 237 | Coincide |
 | [Código Penal para el Estado Libre y Soberano de Guerrero, Número 499](guerrero_codigo_penal.md) | 2026-10-23 | 420 | Coincide |
 | [Código Procesal Civil del Estado Libre y Soberano de Guerrero Número 364](guerrero_codigo_de_procedimientos_civiles.md) | 2022-12-30 | 799 | Coincide |
-| [Ley Arancelaria para el Cobro de Honorarios de los Abogados, Depositarios, Interpretes, Traductores, Peritos Valuadores y Arbitros, Numero 47](guerrero_ley_arancelaria_para_el_cobro_de_honorarios_de_los_abogados_depositarios_interpr_ad0ec0b9.md) | 1956-06-20 | 53 | Publicada por el congreso |
+| [Ley Arancelaria para el Cobro de Honorarios de los Abogados, Depositarios, Interpretes, Traductores, Peritos Valuadores y Arbitros, Numero 47](guerrero_ley_arancelaria_para_el_cobro_de_honorarios_de_los_abogados_depositarios_interpr_ad0ec0b9.md) | 1956-06-20 | 53 | Publicada por el congreso · con aviso |
 | [Ley de Aguas para el Estado Libre y Soberano de Guerrero Número 574](guerrero_ley_de_aguas_para_el_estado_libre_y_soberano_de_guerrero_numero_574.md) | 2021-10-05 | 195 | Publicada por el congreso |
 | [Ley de Divorcio del Estado de Guerrero](guerrero_ley_de_divorcio_del_estado_de_guerrero.md) | 2017-04-11 | 56 | Publicada por el congreso |
-| [Ley de Fomento Economico, Inversion y Desarrollo del Estado de Guerrero Número 487](guerrero_ley_de_fomento_economico_inversion_y_desarrollo_del_estado_de_guerrero_numero_487.md) | 2017-04-25 | 112 | Publicada por el congreso |
+| [Ley de Fomento Economico, Inversion y Desarrollo del Estado de Guerrero Número 487](guerrero_ley_de_fomento_economico_inversion_y_desarrollo_del_estado_de_guerrero_numero_487.md) | 2017-04-25 | 112 | **Atrasado** (2026-05-26) |
 | [Ley de Justicia en Materia de Faltas de Policia y Buen Gobierno del Estado](guerrero_ley_de_justicia_en_materia_de_faltas_de_policia_y_buen_gobierno_del_estado.md) | 2010-12-03 | 33 | Publicada por el congreso |
 | [Ley de la Caja de Prevision de los Agentes del Ministerio Publico, Peritos, Agentes de la Policia Judicial, Agentes de la Policia Preventiva, Custodios y Defensores de Oficio del Estado de Guerrero](guerrero_ley_de_la_caja_de_prevision_de_los_agentes_del_ministerio_publico_peritos_agente_31e9c0b7.md) | 1989-11-28 | 92 | Publicada por el congreso |
 | [Ley de Obras Públicas y sus Servicios del Estado de Guerrero Numero 266](guerrero_ley_de_obras_publicas_y_sus_servicios_del_estado_de_guerrero_numero_266.md) | 2016-11-04 | 103 | Publicada por el congreso |
 | [Ley de Premios Civiles del Estado de Guerrero Número 434](guerrero_ley_de_premios_civiles_del_estado_de_guerrero_numero_434.md) | 2025-10-04 | 55 | Publicada por el congreso |
 | [Ley de Premios Nacionales Guerrero](guerrero_ley_de_premios_nacionales_guerrero.md) | 1992-04-21 | 16 | Publicada por el congreso |
-| [Ley de Prevención y Atención de la Violencia Familiar del Estado de Guerrero Número 280](guerrero_ley_de_prevencion_y_atencion_de_la_violencia_familiar_del_estado_de_guerrero_numero_280.md) | 2024-02-07 | 33 | Publicada por el congreso |
-| [Ley de Proteccion y Fomento a las Artesanias](guerrero_ley_de_proteccion_y_fomento_a_las_artesanias.md) | 2024-05-14 | 38 | Publicada por el congreso |
+| [Ley de Prevención y Atención de la Violencia Familiar del Estado de Guerrero Número 280](guerrero_ley_de_prevencion_y_atencion_de_la_violencia_familiar_del_estado_de_guerrero_numero_280.md) | 2023-12-15 | 34 | Publicada por el congreso |
+| [Ley de Proteccion y Fomento a las Artesanias](guerrero_ley_de_proteccion_y_fomento_a_las_artesanias.md) | 2024-05-14 | 39 | Publicada por el congreso |
 | [Ley de Reestructuracion del Sector Educativo del Estado de Guerrero Num. 243](guerrero_ley_de_reestructuracion_del_sector_educativo_del_estado_de_guerrero_num_243.md) | 2014-03-14 | 9 | Publicada por el congreso |
 | [Ley de Regulacion y Fomento de Mercados y Tianguis Populares](guerrero_ley_de_regulacion_y_fomento_de_mercados_y_tianguis_populares.md) | 1989-06-30 | 47 | Publicada por el congreso |
 | [Ley de Regulacion y Fomento del Sistema de Tiempo Compartido del Estado de Guerrero](guerrero_ley_de_regulacion_y_fomento_del_sistema_de_tiempo_compartido_del_estado_de_guerrero.md) | 2008-12-30 | 70 | Publicada por el congreso |
 | [Ley de Trabajo de los Servidores Publicos del Estado de Guerrero Numero 248](guerrero_ley_de_trabajo_de_los_servidores_publicos_del_estado_de_guerrero_numero_248.md) | 2026-04-07 | 141 | Publicada por el congreso |
-| [Ley de Transporte y Vialidad del Estado de Guerrero](guerrero_ley_de_transporte.md) | 2025-12-23 | 179 | Más reciente que el congreso |
+| [Ley de Transporte y Vialidad del Estado de Guerrero](guerrero_ley_de_transporte.md) | 2025-12-23 | 179 | Más reciente que el congreso · con aviso |
 | [Ley de Vivienda Social del Estado de Guerrero Numero 573](guerrero_ley_de_vivienda_social_del_estado_de_guerrero_numero_573.md) | 2023-02-07 | 114 | Publicada por el congreso |
 | [Ley Estatal de Bibliotecas Numero 565](guerrero_ley_estatal_de_bibliotecas_numero_565.md) | 2005-01-21 | 29 | Publicada por el congreso |
 | [Ley Num. 101, para la Proteccion de los No Fumadores del Estado de Guerrero](guerrero_ley_num_101_para_la_proteccion_de_los_no_fumadores_del_estado_de_guerrero.md) | 2004-01-02 | 36 | Publicada por el congreso |
@@ -39,49 +40,49 @@
 | [Ley Numero 47, de Fomento Industrial del Estado de Guerrero](guerrero_ley_numero_47_de_fomento_industrial_del_estado_de_guerrero.md) | 1967-06-07 | 16 | Publicada por el congreso |
 | [Ley Numero 59, Organica de Division Territorial del Estado](guerrero_ley_numero_59_organica_de_division_territorial_del_estado.md) | 2022-11-18 | 26 | Publicada por el congreso |
 | [Ley Numero 61, del Fondo Auxiliar del Tribunal de Lo Contencioso Administrativo del Estado de Guerrero](guerrero_ley_numero_61_del_fondo_auxiliar_del_tribunal_de_lo_contencioso_administrativo_d_9a383582.md) | 2003-07-18 | 27 | Publicada por el congreso |
-| [Ley Numero 696 de la Comisión de los Derechos Humanos del Estado de Guerrero](guerrero_ley_numero_696_de_la_comision_de_los_derechos_humanos_del_estado_de_guerrero.md) | 2026-07-10 | 134 | Publicada por el congreso |
+| [Ley Numero 696 de la Comisión de los Derechos Humanos del Estado de Guerrero](guerrero_ley_numero_696_de_la_comision_de_los_derechos_humanos_del_estado_de_guerrero.md) | 2026-07-10 | 135 | Publicada por el congreso |
 | [Ley Numero 814 de Desarrollo Rural Sustentable del Estado de Guerrero](guerrero_ley_numero_814_de_desarrollo_rural_sustentable_del_estado_de_guerrero.md) | 2023-06-09 | 132 | Publicada por el congreso |
 | [Ley Numero 851 de Amnistía del Estado de Guerrero](guerrero_ley_numero_851_de_amnistia_del_estado_de_guerrero.md) | 2024-08-02 | 20 | Publicada por el congreso |
 | [Ley Número 026 para el Bienestar del Estado de Guerrero](guerrero_ley_numero_026_para_el_bienestar_del_estado_de_guerrero.md) | 2025-01-14 | 95 | Publicada por el congreso |
-| [Ley Número 076 de Ciencia, Tecnología e Innovación del Estado de Guerrero](guerrero_ley_numero_076_de_ciencia_tecnologia_e_innovacion_del_estado_de_guerrero.md) | 2026-05-12 | 74 | Publicada por el congreso |
+| [Ley Número 076 de Ciencia, Tecnología e Innovación del Estado de Guerrero](guerrero_ley_numero_076_de_ciencia_tecnologia_e_innovacion_del_estado_de_guerrero.md) | 2026-05-12 | 75 | Publicada por el congreso |
 | [Ley Número 1173 de Voluntad Anticipada para el Estado de Guerrero](guerrero_ley_numero_1173_de_voluntad_anticipada_para_el_estado_de_guerrero.md) | 2012-07-20 | 31 | Publicada por el congreso |
-| [Ley Número 1212 de Salud del Estado de Guerrero](guerrero_ley_numero_1212_de_salud_del_estado_de_guerrero.md) | 2026-08-14 | 383 | Publicada por el congreso |
+| [Ley Número 1212 de Salud del Estado de Guerrero](guerrero_ley_numero_1212_de_salud_del_estado_de_guerrero.md) | 2026-08-14 | 385 | Publicada por el congreso |
 | [Ley Número 1256 para la Promoción de la Convivencia Libre de Violencia en el Entorno Escolar del Estado de Guerrero](guerrero_ley_numero_1256_para_la_promocion_de_la_convivencia_libre_de_violencia_en_el_ent_fdc5ab12.md) | 2024-03-12 | 45 | Publicada por el congreso |
 | [Ley Número 175 del Centro de Conciliación Laboral del Estado de Guerrero](guerrero_ley_numero_175_del_centro_de_conciliacion_laboral_del_estado_de_guerrero.md) | 2022-04-19 | 59 | Publicada por el congreso |
 | [Ley Número 18 de Remuneraciones de los Servidores Públicos del Estado de Guerrero](guerrero_ley_numero_18_de_remuneraciones_de_los_servidores_publicos_del_estado_de_guerrero.md) | 2026-04-07 | 24 | Publicada por el congreso |
-| [Ley Número 207 de Transparencia y Acceso a la Información Pública del Estado de Guerrero](guerrero_ley_de_transparencia.md) | 2024-03-12 | 228 | Coincide |
+| [Ley Número 207 de Transparencia y Acceso a la Información Pública del Estado de Guerrero](guerrero_ley_de_transparencia.md) | 2024-03-12 | 228 | Coincide · con aviso |
 | [Ley Número 214 para Prevenir, Combatir y Eliminar la Discriminación en el Estado de Guerrero](guerrero_ley_numero_214_para_prevenir_combatir_y_eliminar_la_discriminacion_en_el_estado__372e310d.md) | 2026-07-07 | 89 | Publicada por el congreso |
 | [Ley Número 230 de Adquisiciones, Enajenaciones, Arrendamientos, Prestación de Servicios y Administración de Bienes Muebles e Inmuebles del Estado de Guerrero](guerrero_ley_numero_230_de_adquisiciones_enajenaciones_arrendamientos_prestacion_de_servi_03fb9107.md) | 2022-07-29 | 144 | Publicada por el congreso |
 | [Ley Número 239 de Reconocimiento y Derechos de las Personas de la Comunidad Lgbtttiq+ del Estado de Guerrero](guerrero_ley_numero_239_de_reconocimiento_y_derechos_de_las_personas_de_la_comunidad_lgbt_b3473c83.md) | 2025-06-03 | 38 | Publicada por el congreso |
-| [Ley Número 239 para el Fomento y Desarrollo de la Cultura y las Artes del Estado de Guerrero](guerrero_ley_numero_239_para_el_fomento_y_desarrollo_de_la_cultura_y_las_artes_del_estado_98d3b562.md) | 2016-11-08 | 104 | Publicada por el congreso |
+| [Ley Número 239 para el Fomento y Desarrollo de la Cultura y las Artes del Estado de Guerrero](guerrero_ley_numero_239_para_el_fomento_y_desarrollo_de_la_cultura_y_las_artes_del_estado_98d3b562.md) | 2016-11-08 | 106 | Publicada por el congreso |
 | [Ley Número 240 de Propiedad en Condominio para el Estado de Guerrero](guerrero_ley_de_condominio.md) | 2025-05-27 | 102 | Coincide |
-| [Ley Número 260 para la Prevención y Atención del Cáncer de Mama del Estado de Guerrero](guerrero_ley_numero_260_para_la_prevencion_y_atencion_del_cancer_de_mama_del_estado_de_guerrero.md) | 2024-02-13 | 77 | Publicada por el congreso |
+| [Ley Número 260 para la Prevención y Atención del Cáncer de Mama del Estado de Guerrero](guerrero_ley_numero_260_para_la_prevencion_y_atencion_del_cancer_de_mama_del_estado_de_guerrero.md) | 2023-12-08 | 77 | Publicada por el congreso |
 | [Ley Número 266 de Catastro para los Municipios del Estado de Guerrero](guerrero_ley_numero_266_de_catastro_para_los_municipios_del_estado_de_guerrero.md) | 2019-11-26 | 89 | Publicada por el congreso |
-| [Ley Número 278 para la Prevención Social de la Violencia y la Delincuencia con Participación Ciudadana del Estado de Guerrero](guerrero_ley_numero_278_para_la_prevencion_social_de_la_violencia_y_la_delincuencia_con_p_5c06b653.md) | 2019-12-05 | 49 | Publicada por el congreso |
+| [Ley Número 278 para la Prevención Social de la Violencia y la Delincuencia con Participación Ciudadana del Estado de Guerrero](guerrero_ley_numero_278_para_la_prevencion_social_de_la_violencia_y_la_delincuencia_con_p_5c06b653.md) | No la dice | 49 | Publicada por el congreso |
 | [Ley Número 375 de los Derechos de las Personas Adultas Mayores del Estado de Guerrero](guerrero_ley_numero_375_de_los_derechos_de_las_personas_adultas_mayores_del_estado_de_guerrero.md) | 2026-10-23 | 108 | Publicada por el congreso |
 | [Ley Número 391 de Protección de los Defensores de los Derechos Humanos en el Estado de Guerrero](guerrero_ley_numero_391_de_proteccion_de_los_defensores_de_los_derechos_humanos_en_el_est_5ab35d7d.md) | 2010-08-03 | 17 | Publicada por el congreso |
 | [Ley Número 393 de Fomento Apícola del Estado de Guerrero](guerrero_ley_numero_393_de_fomento_apicola_del_estado_de_guerrero.md) | 2007-11-16 | 80 | Publicada por el congreso |
 | [Ley Número 419 de Hacienda del Estado de Guerrero](guerrero_ley_de_hacienda.md) | 2025-12-23 | 317 | Coincide |
 | [Ley Número 427 de Zonas Económicas Especiales del Estado de Guerrero](guerrero_ley_numero_427_de_zonas_economicas_especiales_del_estado_de_guerrero.md) | 2016-12-23 | 24 | Publicada por el congreso |
-| [Ley Número 427 del Sistema de Coordinación Hacendaria del Estado de Guerrero](guerrero_ley_numero_427_del_sistema_de_coordinacion_hacendaria_del_estado_de_guerrero.md) | 2026-01-01 | 77 | Publicada por el congreso |
-| [Ley Número 439 para Prevenir, Sancionar y Erradicar la Tortura en el Estado de Guerrero](guerrero_ley_numero_439_para_prevenir_sancionar_y_erradicar_la_tortura_en_el_estado_de_guerrero.md) | 2014-01-15 | 21 | Publicada por el congreso |
+| [Ley Número 427 del Sistema de Coordinación Hacendaria del Estado de Guerrero](guerrero_ley_numero_427_del_sistema_de_coordinacion_hacendaria_del_estado_de_guerrero.md) | 2025-12-23 | 77 | Publicada por el congreso |
+| [Ley Número 439 para Prevenir, Sancionar y Erradicar la Tortura en el Estado de Guerrero](guerrero_ley_numero_439_para_prevenir_sancionar_y_erradicar_la_tortura_en_el_estado_de_guerrero.md) | No la dice | 21 | Publicada por el congreso |
 | [Ley Número 444 para la Protección del Patrimonio Cultural y Natural del Estado y los Municipios de Guerrero](guerrero_ley_numero_444_para_la_proteccion_del_patrimonio_cultural_y_natural_del_estado_y_8b6f9a24.md) | 2017-04-25 | 141 | Publicada por el congreso |
 | [Ley Número 449 que Regula la Venta y el Consumo de Bebidas Alcohólicas del Estado de Guerrero](guerrero_ley_numero_449_que_regula_la_venta_y_el_consumo_de_bebidas_alcoholicas_del_estad_2222a0c6.md) | 2017-07-07 | 131 | Publicada por el congreso |
 | [Ley Número 450 de Víctimas del Estado Libre y Soberano de Guerrero](guerrero_ley_numero_450_de_victimas_del_estado_libre_y_soberano_de_guerrero.md) | 2024-03-12 | 79 | Publicada por el congreso |
 | [Ley Número 454 de Presupuesto y Disciplina Fiscal del Estado de Guerrero](guerrero_ley_numero_454_de_presupuesto_y_disciplina_fiscal_del_estado_de_guerrero.md) | 2026-11-20 | 109 | Publicada por el congreso |
-| [Ley Número 455 de Mejora Regulatoria para el Estado de Guerrero y sus Municipios](guerrero_ley_numero_455_de_mejora_regulatoria_para_el_estado_de_guerrero_y_sus_municipios.md) | 2025-02-14 | 115 | Publicada por el congreso |
+| [Ley Número 455 de Mejora Regulatoria para el Estado de Guerrero y sus Municipios](guerrero_ley_numero_455_de_mejora_regulatoria_para_el_estado_de_guerrero_y_sus_municipios.md) | 2025-02-14 | 115 | Publicada por el congreso · con aviso |
 | [Ley Número 456 del Sistema de Medios de Impugnación en Materia Electoral del Estado de Guerrero](guerrero_ley_numero_456_del_sistema_de_medios_de_impugnacion_en_materia_electoral_del_est_ff74c323.md) | 2022-04-05 | 100 | Publicada por el congreso |
 | [Ley Número 458 para Impulsar a las Organizaciones de la Sociedad Civil en el Estado de Guerrero](guerrero_ley_numero_458_para_impulsar_a_las_organizaciones_de_la_sociedad_civil_en_el_est_b7e68333.md) | 2014-06-27 | 31 | Publicada por el congreso |
 | [Ley Número 464 de Educación del Estado Libre y Soberano de Guerrero](guerrero_ley_numero_464_de_educacion_del_estado_libre_y_soberano_de_guerrero.md) | 2026-08-14 | 151 | Publicada por el congreso |
 | [Ley Número 464 del Sistema Estatal Anticorrupción de Guerrero](guerrero_ley_numero_464_del_sistema_estatal_anticorrupcion_de_guerrero.md) | 2017-07-18 | 61 | Publicada por el congreso |
 | [Ley Número 465 de Responsabilidades Administrativas para el Estado de Guerrero](guerrero_ley_numero_465_de_responsabilidades_administrativas_para_el_estado_de_guerrero.md) | 2026-09-29 | 231 | Publicada por el congreso |
-| [Ley Número 466 de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Guerrero](guerrero_ley_numero_466_de_proteccion_de_datos_personales_en_posesion_de_sujetos_obligado_a140b7bc.md) | 2019-05-06 | 187 | Publicada por el congreso |
+| [Ley Número 466 de Protección de Datos Personales en Posesión de Sujetos Obligados del Estado de Guerrero](guerrero_ley_numero_466_de_proteccion_de_datos_personales_en_posesion_de_sujetos_obligado_a140b7bc.md) | 2017-07-18 | 187 | Publicada por el congreso · con aviso |
 | [Ley Número 466 de Responsabilidad Patrimonial del Estado de Guerrero y Municipios](guerrero_ley_numero_466_de_responsabilidad_patrimonial_del_estado_de_guerrero_y_municipios.md) | 2026-10-23 | 53 | Publicada por el congreso |
 | [Ley Número 468 de Fiscalización Superior y Rendición de Cuentas del Estado de Guerrero](guerrero_ley_numero_468_de_fiscalizacion_superior_y_rendicion_de_cuentas_del_estado_de_guerrero.md) | 2026-11-20 | 119 | Publicada por el congreso |
 | [Ley Número 469 de Ganadería del Estado de Guerrero](guerrero_ley_numero_469_de_ganaderia_del_estado_de_guerrero.md) | 2014-06-03 | 257 | Publicada por el congreso |
 | [Ley Número 474 de Ascensos, Estímulos y Reconocimientos de la Policía del Estado de Guerrero](guerrero_ley_numero_474_de_ascensos_estimulos_y_reconocimientos_de_la_policia_del_estado__1a9fce65.md) | 2017-08-29 | 139 | Publicada por el congreso |
 | [Ley Número 480 de Sujetos Protegidos del Estado de Guerrero](guerrero_ley_numero_480_de_sujetos_protegidos_del_estado_de_guerrero.md) | 2014-07-04 | 48 | Publicada por el congreso |
-| [Ley Número 483 de Instituciones y Procedimientos Electorales del Estado de Guerrero](guerrero_ley_numero_483_de_instituciones_y_procedimientos_electorales_del_estado_de_guerrero.md) | 2026-06-02 | 481 | Publicada por el congreso |
+| [Ley Número 483 de Instituciones y Procedimientos Electorales del Estado de Guerrero](guerrero_ley_numero_483_de_instituciones_y_procedimientos_electorales_del_estado_de_guerrero.md) | 2026-06-02 | 489 | Publicada por el congreso |
 | [Ley Número 487 para Prevenir y Atender el Desplazamiento Interno en el Estado de Guerrero](guerrero_ley_numero_487_para_prevenir_y_atender_el_desplazamiento_interno_en_el_estado_de_guerrero.md) | 2014-07-22 | 58 | Publicada por el congreso |
 | [Ley Número 488 de Desarrollo Forestal Sustentable del Estado de Guerrero](guerrero_ley_numero_488_de_desarrollo_forestal_sustentable_del_estado_de_guerrero.md) | 2008-02-05 | 202 | Publicada por el congreso |
 | [Ley Número 489 para la Protección de Personas en Situación de Riesgo del Estado de Guerrero](guerrero_ley_numero_489_para_la_proteccion_de_personas_en_situacion_de_riesgo_del_estado__03669fc1.md) | 2014-08-26 | 68 | Publicada por el congreso |
@@ -89,12 +90,12 @@
 | [Ley Número 492 de Hacienda Municipal del Estado de Guerrero](guerrero_ley_de_hacienda_municipal.md) | 2019-12-13 | 101 | Coincide |
 | [Ley Número 494 de Fomento y Desarrollo Turístico para el Estado y los Municipios de Guerrero](guerrero_ley_numero_494_de_fomento_y_desarrollo_turistico_para_el_estado_y_los_municipios_231389a4.md) | 2026-06-02 | 138 | Publicada por el congreso |
 | [Ley Número 494 para la Igualdad entre Mujeres y Hombres del Estado de Guerrero](guerrero_ley_numero_494_para_la_igualdad_entre_mujeres_y_hombres_del_estado_de_guerrero.md) | 2026-05-12 | 85 | Publicada por el congreso |
-| [Ley Número 495 del Registro Civil del Estado de Guerrero](guerrero_ley_numero_495_del_registro_civil_del_estado_de_guerrero.md) | 2026-06-12 | 140 | Publicada por el congreso |
+| [Ley Número 495 del Registro Civil del Estado de Guerrero](guerrero_ley_numero_495_del_registro_civil_del_estado_de_guerrero.md) | 2026-06-12 | 143 | Publicada por el congreso |
 | [Ley Número 51 Estatuto de los Trabajadores al Servicio del Estado, de los Municipios y de los Organismos Públicos Coordinados y Descentralizados del Estado de Guerrero](guerrero_ley_numero_51_estatuto_de_los_trabajadores_al_servicio_del_estado_de_los_municip_ee13e8a4.md) | 2026-04-07 | 107 | Publicada por el congreso |
 | [Ley Número 535 de Acuicultura y Pesca Sustentables del Estado de Guerrero](guerrero_ley_numero_535_de_acuicultura_y_pesca_sustentables_del_estado_de_guerrero.md) | 2025-10-24 | 217 | Publicada por el congreso |
 | [Ley Número 548 de Firma Electrónica Avanzada para Actuaciones Fiscales del Poder Ejecutivo del Estado de Guerrero](guerrero_ley_numero_548_de_firma_electronica_avanzada_para_actuaciones_fiscales_del_poder_d8145b72.md) | 2026-06-19 | 48 | Publicada por el congreso |
 | [Ley Número 553 de Acceso de las Mujeres a una Vida Libre de Violencia del Estado Libre y Soberano de Guerrero](guerrero_ley_numero_553_de_acceso_de_las_mujeres_a_una_vida_libre_de_violencia_del_estado_a6a25444.md) | 2026-05-26 | 70 | Publicada por el congreso |
-| [Ley Número 562 para Prevenir, Investigar y Sancionar la Desaparición de Personas del Estado Libre y Soberano de Guerrero](guerrero_ley_numero_562_para_prevenir_investigar_y_sancionar_la_desaparicion_de_personas__9b5749ea.md) | 2026-08-14 | 161 | Publicada por el congreso |
+| [Ley Número 562 para Prevenir, Investigar y Sancionar la Desaparición de Personas del Estado Libre y Soberano de Guerrero](guerrero_ley_numero_562_para_prevenir_investigar_y_sancionar_la_desaparicion_de_personas__9b5749ea.md) | 2026-08-14 | 163 | Publicada por el congreso |
 | [Ley Número 587 para el Fomento, Producción, Comercialización y Conservación del Maguey y del Mezcal del Estado Libre y Soberano de Guerrero](guerrero_ley_numero_587_para_el_fomento_produccion_comercializacion_y_conservacion_del_ma_970476ac.md) | 2026-11-06 | 28 | Publicada por el congreso |
 | [Ley Número 593 de Aprovechamiento y Gestión Integral de los Residuos del Estado de Guerrero](guerrero_ley_numero_593_de_aprovechamiento_y_gestion_integral_de_los_residuos_del_estado__dda2c6b8.md) | 2026-10-23 | 167 | Publicada por el congreso |
 | [Ley Número 616 de Deuda Pública para el Estado de Guerrero](guerrero_ley_numero_616_de_deuda_publica_para_el_estado_de_guerrero.md) | 2017-11-10 | 71 | Publicada por el congreso |
@@ -107,6 +108,7 @@
 | [Ley Número 690 de Entidades Paraestatales del Estado de Guerrero](guerrero_ley_numero_690_de_entidades_paraestatales_del_estado_de_guerrero.md) | 2008-07-22 | 57 | Publicada por el congreso |
 | [Ley Número 697 de Cultura Física y Deporte para el Estado y los Municipios de Guerrero](guerrero_ley_numero_697_de_cultura_fisica_y_deporte_para_el_estado_y_los_municipios_de_guerrero.md) | 2026-06-12 | 193 | Publicada por el congreso |
 | [Ley Número 698 de Escuela para Padres del Estado de Guerrero](guerrero_ley_numero_698_de_escuela_para_padres_del_estado_de_guerrero.md) | 2015-03-06 | 24 | Publicada por el congreso |
+| [Ley Número 699 que Establece el Derecho al Acceso de Útiles Escolares, Zapatos y Uniformes Gratuitos, para las Niñas y los Niños de los Niveles de Preescolar, Primaria y Secundaria del Estado de Guerrero](guerrero_lley_numero_699_que_establece_el_derecho_al_acceso_de_utiles_escolares_zapatos_y_aed4dc57.md) | 2015-03-06 | 26 | Publicada por el congreso |
 | [Ley Número 701 de Reconocimiento, Derechos y Cultura de los Pueblos y Comunidades Indígenas y Afromexicanas, del Estado de Guerrero](guerrero_ley_numero_701_de_reconocimiento_derechos_y_cultura_de_los_pueblos_y_comunidades_2f2a6590.md) | 2022-07-05 | 82 | Publicada por el congreso |
 | [Ley Número 727 que Regula la Infraestructura Física Educativa para el Estado de Guerrero](guerrero_ley_numero_727_que_regula_la_infraestructura_fisica_educativa_para_el_estado_de_guerrero.md) | 2008-09-23 | 33 | Publicada por el congreso |
 | [Ley Número 760 de Responsabilidades Política, Penal y Civil de los Servidores Públicos del Estado de Guerrero](guerrero_ley_numero_760_de_responsabilidades_politica_penal_y_civil_de_los_servidores_pub_fa37e173.md) | 2018-07-31 | 49 | Publicada por el congreso |
@@ -116,8 +118,8 @@
 | [Ley Número 790 de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano del Estado de Guerrero](guerrero_ley_numero_790_de_asentamientos_humanos_ordenamiento_territorial_y_desarrollo_ur_693b39f2.md) | 2026-11-27 | 208 | Publicada por el congreso |
 | [Ley Número 794 de Archivos del Estado de Guerrero y sus Municipios](guerrero_ley_numero_794_de_archivos_del_estado_de_guerrero_y_sus_municipios.md) | 2023-12-29 | 118 | Publicada por el congreso |
 | [Ley Número 801 de Asociaciones Público-privadas para el Estado de Guerrero](guerrero_ley_numero_801_de_asociaciones_publico_privadas_para_el_estado_de_guerrero.md) | 2011-09-13 | 99 | Publicada por el congreso |
-| [Ley Número 810 para la Prestación del Servicio de Atención, Cuidado y Desarrollo Integral Infantil para el Estado de Guerrero](guerrero_ley_numero_810_para_la_prestacion_del_servicio_de_atencion_cuidado_y_desarrollo__38628eba.md) | 2024-03-12 | 88 | Publicada por el congreso |
-| [Ley Número 812 para la Protección de los Derechos de Niñas, Niños y Adolescentes del Estado de Guerrero](guerrero_ley_numero_812_para_la_proteccion_de_los_derechos_de_ninas_ninos_y_adolescentes__895c9023.md) | 2024-03-12 | 155 | Publicada por el congreso |
+| [Ley Número 810 para la Prestación del Servicio de Atención, Cuidado y Desarrollo Integral Infantil para el Estado de Guerrero](guerrero_ley_numero_810_para_la_prestacion_del_servicio_de_atencion_cuidado_y_desarrollo__38628eba.md) | 2024-03-12 | 89 | Publicada por el congreso |
+| [Ley Número 812 para la Protección de los Derechos de Niñas, Niños y Adolescentes del Estado de Guerrero](guerrero_ley_numero_812_para_la_proteccion_de_los_derechos_de_ninas_ninos_y_adolescentes__895c9023.md) | 2024-03-12 | 156 | Publicada por el congreso |
 | [Ley Número 817 para las Personas con Discapacidad del Estado de Guerrero](guerrero_ley_numero_817_para_las_personas_con_discapacidad_del_estado_de_guerrero.md) | 2026-07-07 | 109 | Publicada por el congreso |
 | [Ley Número 830 de Atención a Desastres, Reconstrucción y Recuperación del Estado de Guerrero](guerrero_ley_numero_830_de_atencion_a_desastres_reconstruccion_y_recuperacion_del_estado__a0c45b3d.md) | 2024-08-20 | 69 | Publicada por el congreso |
 | [Ley Número 832 para la Atención, Inclusión y Protección a Personas con la Condición del Espectro Autista del Estado de Guerrero](guerrero_ley_numero_832_para_la_atencion_inclusion_y_proteccion_a_personas_con_la_condici_c79f1188.md) | 2024-08-09 | 16 | Publicada por el congreso |
@@ -139,21 +141,26 @@
 | [Ley Número 971 del Notariado del Estado de Guerrero](guerrero_ley_numero_971_del_notariado_del_estado_de_guerrero.md) | 2011-08-19 | 192 | Publicada por el congreso |
 | [Ley Número 994 de Planeación del Estado Libre y Soberano de Guerrero](guerrero_ley_numero_994_de_planeacion_del_estado_libre_y_soberano_de_guerrero.md) | 2022-11-04 | 51 | Publicada por el congreso |
 | [Ley Organica del Fondo Auxiliar para la Administracion de Justicia del Estado de Guerrero Numero 55](guerrero_ley_organica_del_fondo_auxiliar_para_la_administracion_de_justicia_del_estado_de_24e1a922.md) | 2017-07-18 | 33 | Publicada por el congreso |
-| [Ley Organica del Poder Judicial del Estado Libre y Soberano de Guerrero Numero 129](guerrero_ley_organica_del_poder_judicial_del_estado_libre_y_soberano_de_guerrero_numero_129.md) | 2022-04-29 | 180 | Publicada por el congreso |
+| [Ley Organica del Poder Judicial del Estado Libre y Soberano de Guerrero Numero 129](guerrero_ley_organica_del_poder_judicial_del_estado_libre_y_soberano_de_guerrero_numero_129.md) | 2022-04-29 | 180 | **Atrasado** (2024-08-02) |
 | [Ley Orgánica de la Administración Pública del Estado de Guerrero Número 242](guerrero_ley_organica_de_la_administracion_publica_del_estado_de_guerrero_numero_242.md) | 2025-12-30 | 58 | Publicada por el congreso |
-| [Ley Orgánica de la Fiscalía General del Estado de Guerrero. Número 500](guerrero_ley_organica_de_la_fiscalia_general_del_estado_de_guerrero_numero_500.md) | 2024-03-12 | 64 | Publicada por el congreso |
+| [Ley Orgánica de la Fiscalía General del Estado de Guerrero. Número 500](guerrero_ley_organica_de_la_fiscalia_general_del_estado_de_guerrero_numero_500.md) | 2024-03-12 | 66 | **Atrasado** (2025-12-23) |
 | [Ley Orgánica de la Universidad Autónoma de Guerrero Número 178](guerrero_ley_organica_de_la_universidad_autonoma_de_guerrero_numero_178.md) | 2025-11-14 | 71 | Publicada por el congreso |
 | [Ley Orgánica del Municipio Libre del Estado de Guerrero](guerrero_ley_organica_municipal.md) | 2026-02-13 | 333 | **Atrasado** (2026-11-06) |
-| [Ley Orgánica del Poder Legislativo del Estado de Guerrero Número 231](guerrero_ley_organica_del_poder_legislativo_del_estado_de_guerrero_numero_231.md) | 2026-05-12 | 380 | Publicada por el congreso |
+| [Ley Orgánica del Poder Legislativo del Estado de Guerrero Número 231](guerrero_ley_organica_del_poder_legislativo_del_estado_de_guerrero_numero_231.md) | 2026-05-12 | 382 | Publicada por el congreso |
 | [Ley Orgánica del Tribunal de Justicia Administrativa del Estado de Guerrero Número 467](guerrero_ley_organica_del_tribunal_de_justicia_administrativa_del_estado_de_guerrero_numero_467.md) | 2017-07-18 | 61 | Publicada por el congreso |
 | [Ley Orgánica del Tribunal Electoral del Estado de Guerrero Número 457](guerrero_ley_organica_del_tribunal_electoral_del_estado_de_guerrero_numero_457.md) | 2017-08-29 | 74 | Publicada por el congreso |
 | [Ley que Crea el Organismo Publico Descentralizado del Ayuntamiento de Acapulco de Juarez "Servicios Municipales de Limpia de Acapulco](guerrero_ley_que_crea_el_organismo_publico_descentralizado_del_ayuntamiento_de_acapulco_d_503c447a.md) | 1991-03-08 | 17 | Publicada por el congreso |
 | [Ley que Crea el Organismo Publico Descentralizado del Ayuntamiento de Taxco de Alarcon "Servicios Municipales de Limpia de Taxco](guerrero_ley_que_crea_el_organismo_publico_descentralizado_del_ayuntamiento_de_taxco_de_a_73152985.md) | 1991-03-08 | 16 | Publicada por el congreso |
 | [Ley que Crea la Administracion del Patrimonio de la Beneficencia Publica del Estado de Guerrero Numero 435](guerrero_ley_que_crea_la_administracion_del_patrimonio_de_la_beneficencia_publica_del_est_e1504aef.md) | 1999-10-12 | 14 | Publicada por el congreso |
-| [Ley que Establece las Bases para el Procedimiento al que Debera Ajustarse la Inscripcion de los Predios Sub-urbanos y Rusticos en el Registro Publico de la Propiedad](guerrero_ley_que_establece_las_bases_para_el_procedimiento_al_que_debera_ajustarse_la_ins_cf291586.md) |  | 12 | Publicada por el congreso |
+| [Ley que Establece las Bases para el Procedimiento al que Debera Ajustarse la Inscripcion de los Predios Sub-urbanos y Rusticos en el Registro Publico de la Propiedad](guerrero_ley_que_establece_las_bases_para_el_procedimiento_al_que_debera_ajustarse_la_ins_cf291586.md) | 2019-12-20 | 12 | Publicada por el congreso |
 | [Ley que Instituye los Organismos Publicos de Participacion Social y Fija las Bases para su Regulacion](guerrero_ley_que_instituye_los_organismos_publicos_de_participacion_social_y_fija_las_bas_357b00f0.md) | 1987-10-19 | 20 | Publicada por el congreso |
-| [Ley sobre el Sistema Estatal de Asistencia Social Numero 332](guerrero_ley_sobre_el_sistema_estatal_de_asistencia_social_numero_332.md) | 2015-02-20 | 46 | Publicada por el congreso |
-| [Lley Número 699 que Establece el Derecho al Acceso de Útiles Escolares, Zapatos y Uniformes Gratuitos, para las Niñas y los Niños de los Niveles de Preescolar, Primaria y Secundaria del Estado de Guerrero](guerrero_lley_numero_699_que_establece_el_derecho_al_acceso_de_utiles_escolares_zapatos_y_aed4dc57.md) | 2015-03-06 | 26 | Publicada por el congreso |
+| [Ley sobre el Sistema Estatal de Asistencia Social Numero 332](guerrero_ley_sobre_el_sistema_estatal_de_asistencia_social_numero_332.md) | 2024-03-12 | 47 | Publicada por el congreso |
+
+## Ya no rigen
+
+- [Código de Procedimientos Contenciosos Administrativos del Estado de Guerrero, Numero 215](../../historial/abrogadas/guerrero/guerrero_codigo_de_procedimientos_contenciosos_administrativos_del_estado_de_guerrero_numero_215.md)
+- [Ley Número 478 de Justicia para Adolescentes del Estado de Guerrero](../../historial/abrogadas/guerrero/guerrero_ley_numero_478_de_justicia_para_adolescentes_del_estado_de_guerrero.md)
+- [Ley Número 481 de Extinción de Dominio para el Estado de Guerrero](../../historial/abrogadas/guerrero/guerrero_ley_numero_481_de_extincion_de_dominio_para_el_estado_de_guerrero.md)
 
 ## Faltan
 

@@ -1,23 +1,25 @@
 # Estado de México
 
-211 ordenamientos y 2 leyes de ingresos, revisados el 19-12-2026.
+211 ordenamientos y 2 leyes de ingresos. La lista del congreso se consultó el 19-12-2026 y los periódicos oficiales, hasta el 22-12-2026.
+
+«Coincide» quiere decir que el texto trae la misma fecha que da la lista del propio congreso: no prueba que esté al día. «Con aviso»: lee `audit_note` en el encabezado.
 
 | Ordenamiento | Última reforma | Artículos | Vigencia |
 |:--|:--|--:|:--|
 | [Constitución Política del Estado Libre y Soberano de México](edomex_constitucion.md) | 2026-09-25 | 159 | Coincide |
-| [Código Administrativo del Estado de México](estado_de_mexico_codigo_administrativo_del_estado_de_mexico.md) | 2026-10-01 | 1,167 | Coincide |
+| [Código Administrativo del Estado de México](estado_de_mexico_codigo_administrativo_del_estado_de_mexico.md) | 2026-10-01 | 1,168 | **Atrasado** (2026-12-17) |
 | [Código Civil del Estado de México](edomex_codigo_civil.md) | 2026-11-09 | 2,377 | Coincide |
 | [Código de Procedimientos Administrativos del Estado de México](estado_de_mexico_codigo_de_procedimientos_administrativos_del_estado_de_mexico.md) | 2026-04-28 | 317 | Coincide |
 | [Código de Procedimientos Civiles del Estado de México](edomex_codigo_de_procedimientos_civiles.md) | 2021-05-14 | 1,066 | Coincide |
 | [Código Electoral del Estado de México](estado_de_mexico_codigo_electoral_del_estado_de_mexico.md) | 2026-06-03 | 635 | Coincide |
 | [Código Financiero del Estado de México y Municipios](edomex_codigo_financiero.md) | 2026-10-01 | 654 | **Atrasado** (2026-12-17) |
-| [Código para la Biodiversidad del Estado de México](estado_de_mexico_codigo_para_la_biodiversidad_del_estado_de_mexico.md) | 2026-11-24 | 771 | Coincide |
+| [Código para la Biodiversidad del Estado de México](estado_de_mexico_codigo_para_la_biodiversidad_del_estado_de_mexico.md) | 2026-11-24 | 772 | **Atrasado** (2026-12-17) |
 | [Código Penal del Estado de México](edomex_codigo_penal.md) | 2026-11-24 | 442 | Coincide |
-| [Ley de Acceso de las Mujeres a una Vida Libre de Violencia del Estado de México](estado_de_mexico_ley_de_acceso_de_las_mujeres_a_una_vida_libre_de_violencia_del_estado_de_mexico.md) | 2026-11-09 | 113 | Coincide |
+| [Ley de Acceso de las Mujeres a una Vida Libre de Violencia del Estado de México](estado_de_mexico_ley_de_acceso_de_las_mujeres_a_una_vida_libre_de_violencia_del_estado_de_mexico.md) | 2026-11-09 | 114 | Coincide |
 | [Ley de Amnistía del Estado de México](estado_de_mexico_ley_de_amnistia_del_estado_de_mexico.md) | 2026-04-28 | 21 | Coincide |
 | [Ley de Apicultura del Estado de México](estado_de_mexico_ley_de_apicultura_del_estado_de_mexico.md) | 2024-04-05 | 65 | Coincide |
 | [Ley de Apoyo a Migrantes del Estado de México](estado_de_mexico_ley_de_apoyo_a_migrantes_del_estado_de_mexico.md) | 2025-11-21 | 13 | Coincide |
-| [Ley de Arancel para el Pago de Honorarios de Abogados y Costas Judiciales en el Estado de México](estado_de_mexico_ley_de_arancel_para_el_pago_de_honorarios_de_abogados_y_costas_judiciales_en_el_estado_de.md) | 2015-08-25 | 36 | Coincide |
+| [Ley de Arancel para el Pago de Honorarios de Abogados y Costas Judiciales en el Estado de México](estado_de_mexico_ley_de_arancel_para_el_pago_de_honorarios_de_abogados_y_costas_judiciales_en_el_estado_de.md) | 2015-08-25 | 36 | Coincide · con aviso |
 | [Ley de Archivos y Administración de Documentos del Estado de México y Municipios](estado_de_mexico_ley_de_archivos_y_administracion_de_documentos_del_estado_de_mexico_y_municipios.md) | 2026-10-01 | 111 | Coincide |
 | [Ley de Asistencia Social del Estado de México y Municipios](estado_de_mexico_ley_de_asistencia_social_del_estado_de_mexico_y_municipios.md) | 2025-10-31 | 43 | Coincide |
 | [Ley de Asociaciones Público Privadas del Estado de México y Municipios](estado_de_mexico_ley_de_asociaciones_publico_privadas_del_estado_de_mexico_y_municipios.md) | 2023-06-22 | 137 | Coincide |
@@ -30,11 +32,11 @@
 | [Ley de Cultura Física y Deporte del Estado de México](estado_de_mexico_ley_de_cultura_fisica_y_deporte_del_estado_de_mexico.md) | 2026-02-04 | 136 | Coincide |
 | [Ley de Defensoría Pública del Estado de México](estado_de_mexico_ley_de_defensoria_publica_del_estado_de_mexico.md) | 2024-04-05 | 29 | Coincide |
 | [Ley de Depósito Legal para el Estado de México](estado_de_mexico_ley_de_deposito_legal_para_el_estado_de_mexico.md) | 2016-12-20 | 11 | Coincide |
-| [Ley de Derechos y Cultura Indígena del Estado de México](estado_de_mexico_ley_de_derechos_y_cultura_indigena_del_estado_de_mexico.md) | 2024-04-05 | 83 | Coincide |
-| [Ley de Educación del Estado de México](estado_de_mexico_ley_de_educacion_del_estado_de_mexico.md) | 2026-06-16 | 158 | Coincide |
+| [Ley de Derechos y Cultura Indígena del Estado de México](estado_de_mexico_ley_de_derechos_y_cultura_indigena_del_estado_de_mexico.md) | 2024-04-05 | 84 | Coincide |
+| [Ley de Educación del Estado de México](estado_de_mexico_ley_de_educacion_del_estado_de_mexico.md) | 2026-06-16 | 158 | **Atrasado** (2026-12-17) |
 | [Ley de Eventos Públicos del Estado de México](estado_de_mexico_ley_de_eventos_publicos_del_estado_de_mexico.md) | 2026-04-28 | 37 | Coincide |
 | [Ley de Expropiación para el Estado de México](estado_de_mexico_ley_de_expropiacion_para_el_estado_de_mexico.md) | 2024-04-05 | 49 | Coincide |
-| [Ley de Fiscalización Superior del Estado de México](estado_de_mexico_ley_de_fiscalizacion_superior_del_estado_de_mexico.md) | 2022-05-25 | 84 | Coincide |
+| [Ley de Fiscalización Superior del Estado de México](estado_de_mexico_ley_de_fiscalizacion_superior_del_estado_de_mexico.md) | 2022-05-25 | 84 | **Atrasado** (2026-12-17) |
 | [Ley de Fomento a las Actividades de las Organizaciones de la Sociedad Civil del Estado de México](estado_de_mexico_ley_de_fomento_a_las_actividades_de_las_organizaciones_de_la_sociedad_civil_del_estado_de.md) | 2024-05-24 | 35 | Coincide |
 | [Ley de Fomento de la Cultura de la Legalidad del Estado de México](estado_de_mexico_ley_de_fomento_de_la_cultura_de_la_legalidad_del_estado_de_mexico.md) | 2024-04-05 | 17 | Coincide |
 | [Ley de Fomento Económico para el Estado de México](estado_de_mexico_ley_de_fomento_economico_para_el_estado_de_mexico.md) | 2026-04-28 | 77 | Coincide |
@@ -52,7 +54,7 @@
 | [Ley de la Fiscalía General de Justicia del Estado de México](estado_de_mexico_ley_de_la_fiscalia_general_de_justicia_del_estado_de_mexico.md) | 2026-02-04 | 78 | Coincide |
 | [Ley de la Juventud del Estado de México](estado_de_mexico_ley_de_la_juventud_del_estado_de_mexico.md) | 2026-11-24 | 37 | Coincide |
 | [Ley de la Universidad Autónoma del Estado de México](estado_de_mexico_ley_de_la_universidad_autonoma_del_estado_de_mexico.md) | 2026-11-24 | 146 | Coincide |
-| [Ley de las Personas Adultas Mayores del Estado de México](estado_de_mexico_ley_de_las_personas_adultas_mayores_del_estado_de_mexico.md) | 2026-04-10 | 70 | Coincide |
+| [Ley de las Personas Adultas Mayores del Estado de México](estado_de_mexico_ley_de_las_personas_adultas_mayores_del_estado_de_mexico.md) | 2026-04-10 | 70 | **Atrasado** (2026-12-17) |
 | [Ley de los Cuerpos de Bomberos del Estado de México](estado_de_mexico_ley_de_los_cuerpos_de_bomberos_del_estado_de_mexico.md) | 2021-09-03 | 49 | Coincide |
 | [Ley de los Derechos de Niñas, Niños y Adolescentes del Estado de México](estado_de_mexico_ley_de_los_derechos_de_ninas_ninos_y_adolescentes_del_estado_de_mexico.md) | 2026-05-20 | 117 | Coincide |
 | [Ley de Mediación, Conciliación y Promoción de la Paz Social para el Estado de México](estado_de_mexico_ley_de_mediacion_conciliacion_y_promocion_de_la_paz_social_para_el_estado_de_mexico.md) | 2024-04-05 | 50 | Coincide |
@@ -67,7 +69,7 @@
 | [Ley de Salud del Estado de México](estado_de_mexico_ley_de_salud_del_estado_de_mexico.md) | 2026-04-28 | 307 | Coincide |
 | [Ley de Seguridad del Estado de México](estado_de_mexico_ley_de_seguridad_del_estado_de_mexico.md) | 2026-02-04 | 297 | Coincide |
 | [Ley de Seguridad Privada del Estado de México](estado_de_mexico_ley_de_seguridad_privada_del_estado_de_mexico.md) | 2024-04-05 | 80 | Coincide |
-| [Ley de Seguridad Social para los Servidores Públicos del Estado de México y Municipios](estado_de_mexico_ley_de_seguridad_social_para_los_servidores_publicos_del_estado_de_mexico_y_municipios.md) | 2026-01-01 | 165 | Coincide |
+| [Ley de Seguridad Social para los Servidores Públicos del Estado de México y Municipios](estado_de_mexico_ley_de_seguridad_social_para_los_servidores_publicos_del_estado_de_mexico_y_municipios.md) | 2025-12-17 | 165 | Coincide |
 | [Ley de Transparencia y Acceso a la Información Pública del Estado de México y Municipios](edomex_ley_de_transparencia.md) | 2026-10-01 | 181 | Coincide |
 | [Ley de Turismo Sostenible y Desarrollo Artesanal del Estado de México](estado_de_mexico_ley_de_turismo_sostenible_y_desarrollo_artesanal_del_estado_de_mexico.md) | 2026-04-28 | 147 | Coincide |
 | [Ley de Vivienda del Estado de México](estado_de_mexico_ley_de_vivienda_del_estado_de_mexico.md) | 2026-09-25 | 45 | Coincide |
@@ -81,16 +83,16 @@
 | [Ley del Programa de Derechos Humanos del Estado de México](estado_de_mexico_ley_del_programa_de_derechos_humanos_del_estado_de_mexico.md) | 2024-04-05 | 19 | Coincide |
 | [Ley del Seguro de Desempleo para el Estado de México](estado_de_mexico_ley_del_seguro_de_desempleo_para_el_estado_de_mexico.md) | 2025-04-29 | 35 | Coincide |
 | [Ley del Sistema Anticorrupción del Estado de México y Municipios](estado_de_mexico_ley_del_sistema_anticorrupcion_del_estado_de_mexico_y_municipios.md) | 2026-10-01 | 78 | Coincide |
-| [Ley del Trabajo de los Servidores Públicos del Estado y Municipios](estado_de_mexico_ley_del_trabajo_de_los_servidores_publicos_del_estado_y_municipios.md) | 2026-04-28 | 296 | Coincide |
+| [Ley del Trabajo de los Servidores Públicos del Estado y Municipios](estado_de_mexico_ley_del_trabajo_de_los_servidores_publicos_del_estado_y_municipios.md) | 2026-04-28 | 298 | Coincide |
 | [Ley en materia de Desaparición Forzada de Personas y Desaparición Cometida por Particulares para el Estado Libre y Soberano de México](estado_de_mexico_ley_en_materia_de_desaparicion_forzada_de_personas_y_desaparicion_cometida_por_particulare.md) | 2026-02-04 | 125 | Coincide |
-| [Ley Orgánica de la Administración Pública del Estado de México](estado_de_mexico_ley_organica_de_la_administracion_publica_del_estado_de_mexico.md) | 2026-10-01 | 69 | Coincide |
+| [Ley Orgánica de la Administración Pública del Estado de México](estado_de_mexico_ley_organica_de_la_administracion_publica_del_estado_de_mexico.md) | 2026-10-01 | 69 | **Atrasado** (2026-12-17) |
 | [Ley Orgánica del Poder Judicial del Estado de México](estado_de_mexico_ley_organica_del_poder_judicial_del_estado_de_mexico.md) | 2026-04-10 | 372 | Coincide |
 | [Ley Orgánica del Poder Legislativo del Estado Libre y Soberano de México](estado_de_mexico_ley_organica_del_poder_legislativo_del_estado_libre_y_soberano_de_mexico.md) | 2026-12-03 | 139 | Coincide |
 | [Ley Orgánica del Tribunal de Justicia Administrativa del Estado de México](estado_de_mexico_ley_organica_del_tribunal_de_justicia_administrativa_del_estado_de_mexico.md) | 2023-06-22 | 82 | Coincide |
 | [Ley Orgánica Municipal del Estado de México](edomex_ley_organica_municipal.md) | 2026-12-11 | 246 | **Atrasado** (2026-12-17) |
 | [Ley para la Administración de Bienes Vinculados al Procedimiento Penal y a la Extinción de Dominio para el Estado de México](estado_de_mexico_ley_para_la_administracion_de_bienes_vinculados_al_procedimiento_penal_y_a_la_extincion_de.md) | 2024-04-05 | 41 | Coincide |
 | [Ley para la Atención y Protección a Personas con la Condición del Espectro Autista en el Estado de México](estado_de_mexico_ley_para_la_atencion_y_proteccion_a_personas_con_la_condicion_del_espectro_autista_en_el_e.md) | 2024-04-05 | 17 | Coincide |
-| [Ley para la Coordinación y Control de Organismos Auxiliares del Estado de México](estado_de_mexico_ley_para_la_coordinacion_y_control_de_organismos_auxiliares_del_estado_de_mexico.md) | 2024-04-05 | 41 | Coincide |
+| [Ley para la Coordinación y Control de Organismos Auxiliares del Estado de México](estado_de_mexico_ley_para_la_coordinacion_y_control_de_organismos_auxiliares_del_estado_de_mexico.md) | 2024-04-05 | 41 | **Atrasado** (2026-12-17) |
 | [Ley para la Declaración Especial de Ausencia por Desaparición de Personas del Estado de México](estado_de_mexico_ley_para_la_declaracion_especial_de_ausencia_por_desaparicion_de_personas_del_estado_de_me.md) | 2020-11-26 | 35 | Coincide |
 | [Ley para la Implementación de Energías Limpias y Renovables en los Edificios Públicos del Estado de México y Municipios](estado_de_mexico_ley_para_la_implementacion_de_energias_limpias_y_renovables_en_los_edificios_publicos_del.md) | 2024-04-05 | 21 | Coincide |
 | [Ley para la Inclusión de las Personas con Discapacidad del Estado de México](estado_de_mexico_ley_para_la_inclusion_de_las_personas_con_discapacidad_del_estado_de_mexico.md) | 2024-04-17 | 52 | Coincide |
@@ -207,7 +209,7 @@
 | [Ley que crea el Organismo Público Descentralizado denominado Instituto Municipal de Cultura Física y Deporte de Zinacantepec](estado_de_mexico_ley_que_crea_el_organismo_publico_descentralizado_denominado_instituto_municipal_de_cultur_83.md) | 2004-11-25 | 26 | Coincide |
 | [Ley que crea el Organismo Público Descentralizado denominado Instituto Municipal de Cultura Física y Deporte de Zumpahuacán](estado_de_mexico_ley_que_crea_el_organismo_publico_descentralizado_denominado_instituto_municipal_de_cultur_84.md) | 2008-04-02 | 25 | Coincide |
 | [Ley que crea el Organismo Público Descentralizado denominado Instituto Municipal de Cultura Física y Deporte de Zumpango, México](estado_de_mexico_ley_que_crea_el_organismo_publico_descentralizado_denominado_instituto_municipal_de_cultur_85.md) | 2010-11-08 | 26 | Coincide |
-| [Ley que crea el Organismo Público Descentralizado denominado Servicios Educativos Integrados al Estado de México](estado_de_mexico_ley_que_crea_el_organismo_publico_descentralizado_denominado_servicios_educativos_integrad.md) | 2024-04-05 | 27 | Publicada por el congreso |
+| [Ley que crea el Organismo Público Descentralizado denominado Servicios Educativos Integrados al Estado de México](estado_de_mexico_ley_que_crea_el_organismo_publico_descentralizado_denominado_servicios_educativos_integrad.md) | 2010-08-25 | 27 | Publicada por el congreso |
 | [Ley que crea los Organismos Públicos Descentralizados de Asistencia Social de Carácter Municipal denominados "Sistemas Municipales para el Desarrollo Integral de la Familia](estado_de_mexico_ley_que_crea_los_organismos_publicos_descentralizados_de_asistencia_social_de_caracter_mun.md) | 2022-10-07 | 33 | Coincide |
 | [Ley que Regula el Régimen de Propiedad en Condominio en el Estado de México](edomex_ley_de_condominio.md) | 2024-04-29 | 64 | Coincide |
 | [Ley que Regula el Uso de Tecnologías de la Información y Comunicación para la Seguridad Pública del Estado de México](estado_de_mexico_ley_que_regula_el_uso_de_tecnologias_de_la_informacion_y_comunicacion_para_la_seguridad_pu.md) | 2024-04-05 | 42 | Coincide |
@@ -215,8 +217,8 @@
 | [Ley que transforma al Organo Desconcentrado denominado Instituto de Capacitación y Adiestramiento para el Trabajo Industrial (ICATI), en Organismo Descentralizado](estado_de_mexico_ley_que_transforma_al_organo_desconcentrado_denominado_instituto_de_capacitacion_y_adiestr.md) | 2024-04-05 | 15 | Coincide |
 | [Ley Registral para el Estado de México](estado_de_mexico_ley_registral_para_el_estado_de_mexico.md) | 2025-04-03 | 123 | Coincide |
 | [Ley Reglamentaria del Artículo 88 Bis de la Constitución Política del Estado Libre y Soberano de México](estado_de_mexico_ley_reglamentaria_del_articulo_88_bis_de_la_constitucion_politica_del_estado_libre_y_sober.md) | 2024-04-05 | 64 | Coincide |
-| [Ley de Ingresos de los Municipios del Estado de México para el ejercicio fiscal 2026](ingresos/estado_de_mexico_ley_de_ingresos_de_los_municipios_del_estado_de_mexico_para_el_ejercicio_fiscal_2026.md) | 2025-12-17 | 27 | Ejercicio 2026 o 2027 |
-| [Ley de Ingresos del Estado de México para el ejercicio fiscal 2026](ingresos/estado_de_mexico_ley_de_ingresos_del_estado_de_mexico_para_el_ejercicio_fiscal_2026.md) | 2025-12-17 | 22 | Ejercicio 2026 o 2027 |
+| [Ley de Ingresos de los Municipios del Estado de México para el ejercicio fiscal 2026](ingresos/estado_de_mexico_ley_de_ingresos_de_los_municipios_del_estado_de_mexico_para_el_ejercicio_fiscal_2026.md) | 2025-12-17 | 27 | Ley anual · con aviso |
+| [Ley de Ingresos del Estado de México para el ejercicio fiscal 2026](ingresos/estado_de_mexico_ley_de_ingresos_del_estado_de_mexico_para_el_ejercicio_fiscal_2026.md) | 2025-12-17 | 22 | Ley anual · con aviso |
 
 ## Faltan
 
