@@ -10,6 +10,7 @@ publisher: H. Congreso del Estado de Yucatán
 captured: '2026-12-19'
 audit: coincide
 audit_date: '2026-12-19'
+audit_note: 'El congreso publica otra Ley de Hacienda del Municipio de Hunucmá, del 31-12-2025: confirma cuál rige.'
 ---
 
 # Ley de Hacienda del Municipio de Hunucmá, Yucatán
