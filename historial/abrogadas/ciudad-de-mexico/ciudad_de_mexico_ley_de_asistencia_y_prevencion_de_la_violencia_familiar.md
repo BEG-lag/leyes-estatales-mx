@@ -11,7 +11,7 @@ captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
 congress_last_reform: '2017-04-05'
-audit_note: 'Abrogada por: Decreto que reforma la Ley de Acceso de las Mujeres a una Vida Libre de Violencia de la Ciudad de México (Gaceta Oficial de la Ciudad de México, 19-10-2020): «UE SE DEROGA LA LEY DE ASISTENCIA Y PREVENCIÓN DE LA VIOLENCIA FAMILIAR PARA EL DISTRITO FEDE».'
+audit_note: 'Abrogada por: Decreto que reforma la Ley de Acceso de las Mujeres a una Vida Libre de Violencia de la Ciudad de México (Gaceta Oficial de la Ciudad de México, 19-10-2020): «UE SE DEROGA LA LEY DE ASISTENCIA Y PREVENCIÓN DE LA VIOLENCIA FAMILIAR PARA EL DISTRITO FEDE». El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.'
 ---
 
 # Ley de Asistencia y Prevención de la Violencia Familiar

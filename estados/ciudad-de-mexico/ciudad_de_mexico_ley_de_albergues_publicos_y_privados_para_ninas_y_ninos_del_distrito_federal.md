@@ -14,6 +14,7 @@ congress_last_reform: '2023-12-06'
 pending_reforms:
 - published: '2026-07-23'
   gazette: Gaceta Oficial de la Ciudad de México
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 23-07-2026 que este texto no incluye.
 ---
 
 # Ley de Albergues Públicos y Privados para Niñas y Niños del Distrito Federal

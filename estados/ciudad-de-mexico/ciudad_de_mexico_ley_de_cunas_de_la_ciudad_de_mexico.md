@@ -8,9 +8,10 @@ articles: 15
 source: https://www.congresocdmx.gob.mx/archivo-522f49799e6aba2f8dc3d9dc36f053d4afd12aea.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
 congress_last_reform: '2017-02-28'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley de Cunas de la Ciudad de México

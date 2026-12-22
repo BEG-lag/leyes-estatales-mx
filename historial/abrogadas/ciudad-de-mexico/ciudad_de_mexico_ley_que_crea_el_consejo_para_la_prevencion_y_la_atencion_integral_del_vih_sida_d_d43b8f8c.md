@@ -11,7 +11,7 @@ captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
 congress_last_reform: '2008-10-24'
-audit_note: 'Abrogada por: Ley para la Prevención y Atención Integral del VIH/SIDA del Distrito Federal (Gaceta Oficial de la Ciudad de México, 20-06-2012): «Una vez que entre en vigor el presente Decreto, se abroga la Ley que crea el Consejo para la Prevención y la Atención Integral del VIH-SIDA del Distrito Federal».'
+audit_note: 'Abrogada por: Ley para la Prevención y Atención Integral del VIH/SIDA del Distrito Federal (Gaceta Oficial de la Ciudad de México, 20-06-2012): «Una vez que entre en vigor el presente Decreto, se abroga la Ley que crea el Consejo para la Prevención y la Atención Integral del VIH-SIDA del Distrito Federal». El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.'
 ---
 
 # Ley que Crea el Consejo para la Prevención y la Atención Integral del VIH-sida del Distrito Federal

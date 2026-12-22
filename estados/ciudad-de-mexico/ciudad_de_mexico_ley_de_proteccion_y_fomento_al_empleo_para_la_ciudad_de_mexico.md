@@ -18,6 +18,7 @@ pending_reforms:
   articles:
   - '5'
   - '24'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 27-08-2025 que este texto no incluye.
 ---
 
 # Ley de Protección y Fomento al Empleo para la Ciudad de México

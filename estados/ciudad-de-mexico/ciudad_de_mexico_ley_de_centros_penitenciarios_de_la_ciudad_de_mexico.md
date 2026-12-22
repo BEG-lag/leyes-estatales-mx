@@ -9,8 +9,9 @@ source: https://www.congresocdmx.gob.mx/archivo-411d7cdcf83e1827b31e0b3d4e28fe84
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-22'
 congress_last_reform: '2024-09-27'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra la misma última reforma.
 ---
 
 # Ley de Centros Penitenciarios de la Ciudad de México

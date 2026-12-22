@@ -8,9 +8,10 @@ articles: 11
 source: https://www.congresocdmx.gob.mx/archivo-6e769f9e067317d6ccc8d432e3c3a05d1d1f0f80.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
 congress_last_reform: '2020-06-08'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley del Secreto Profesional y Cláusula de Conciencia para el Ejercicio Periodístico en la Ciudad de México

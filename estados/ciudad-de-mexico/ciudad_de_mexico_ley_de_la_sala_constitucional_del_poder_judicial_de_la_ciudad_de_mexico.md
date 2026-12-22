@@ -9,8 +9,9 @@ source: https://www.congresocdmx.gob.mx/archivo-120fa509a0f7811856d87a4ea00ab1ff
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-22'
 congress_last_reform: '2019-11-15'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra la misma última reforma.
 ---
 
 # Ley de la Sala Constitucional del Poder Judicial de la Ciudad de México

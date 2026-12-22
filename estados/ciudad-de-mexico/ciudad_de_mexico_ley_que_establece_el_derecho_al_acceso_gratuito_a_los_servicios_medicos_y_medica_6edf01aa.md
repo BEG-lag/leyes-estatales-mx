@@ -8,9 +8,10 @@ articles: 6
 source: https://www.congresocdmx.gob.mx/archivo-f5d5624e77280b9e8ef6f985e9355b29b581f271.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
 congress_last_reform: '2006-05-22'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley que Establece el Derecho al Acceso Gratuito a los Servicios Médicos y Medicamentos a las Personas Residentes en el Distrito Federal que Carecen de Seguridad Social Laboral

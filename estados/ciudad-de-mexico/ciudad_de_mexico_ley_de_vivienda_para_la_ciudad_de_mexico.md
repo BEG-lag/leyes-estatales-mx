@@ -51,6 +51,7 @@ pending_reforms:
   - '5'
   - '67'
   - '78'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 22-07-2026 que este texto no incluye.
 ---
 
 # Ley de Vivienda para la Ciudad de México

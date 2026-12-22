@@ -8,9 +8,10 @@ articles: 36
 source: https://www.congresocdmx.gob.mx/archivo-aed03ec7e2f932d08160411852d00a01e752cb3e.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
 congress_last_reform: '2018-03-15'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley del Instituto de Estudios Científicos para la Prevención del Delito en la Ciudad de México

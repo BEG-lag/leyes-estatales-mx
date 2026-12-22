@@ -14,6 +14,7 @@ congress_last_reform: '2016-09-15'
 pending_reforms:
 - published: '2022-06-10'
   gazette: Gaceta Oficial de la Ciudad de México
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 10-06-2022 que este texto no incluye.
 ---
 
 # Ley de Fomento de Procesos Productivos Eficientes para el Distrito Federal

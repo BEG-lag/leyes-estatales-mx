@@ -25,6 +25,7 @@ pending_reforms:
   in_force: '2026-07-23'
   articles:
   - '59'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 22-07-2026 que este texto no incluye.
 ---
 
 # Ley de Desarrollo Urbano del Distrito Federal

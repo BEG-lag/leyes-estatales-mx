@@ -9,8 +9,9 @@ source: https://www.congresocdmx.gob.mx/archivo-44c32a03ea40c470d1a0aad92d58a5ce
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-22'
 congress_last_reform: '2016-09-16'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra la misma última reforma.
 ---
 
 # Ley para la Atención Integral del Cáncer de Mama del Distrito Federal

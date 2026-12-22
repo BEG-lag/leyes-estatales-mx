@@ -8,9 +8,10 @@ articles: 15
 source: https://www.congresocdmx.gob.mx/archivo-24dafbbc2a4ba492e7314e7ca84233de9131878c.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
 congress_last_reform: '2013-04-30'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley de Atención Integral para el Desarrollo de las Niñas y Niños en Primera Infancia en el Distrito Federal

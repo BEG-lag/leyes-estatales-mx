@@ -9,11 +9,12 @@ source: https://www.congresocdmx.gob.mx/archivo-4c000292c4af44c8a3d34184ce42afed
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-22'
 congress_last_reform: '2024-03-07'
 numbering_gaps:
   missing: 1
   duplicated: 0
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra la misma última reforma.
 ---
 
 # Ley Orgánica de la Secretaría de Seguridad Ciudadana de la Ciudad de México

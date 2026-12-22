@@ -14,6 +14,7 @@ congress_last_reform: '2014-12-18'
 pending_reforms:
 - published: '2026-11-29'
   gazette: Gaceta Oficial de la Ciudad de México
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 29-11-2026 que este texto no incluye.
 ---
 
 # Ley para Prevenir la Violencia en los Espectáculos Deportivos en el Distrito Federal

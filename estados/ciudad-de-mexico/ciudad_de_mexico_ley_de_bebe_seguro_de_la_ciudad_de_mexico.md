@@ -9,8 +9,9 @@ source: https://www.congresocdmx.gob.mx/archivo-77d5a211ff1c498a4de785530979c687
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-22'
 congress_last_reform: '2023-04-27'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra la misma última reforma.
 ---
 
 # Ley de Bebé Seguro de la Ciudad de México

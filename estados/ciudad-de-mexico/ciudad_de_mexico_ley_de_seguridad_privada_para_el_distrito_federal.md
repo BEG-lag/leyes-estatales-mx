@@ -40,6 +40,7 @@ pending_reforms:
   - '63'
   - '66'
   - '68'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 31-03-2025 que este texto no incluye.
 ---
 
 # Ley de Seguridad Privada para el Distrito Federal

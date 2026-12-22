@@ -9,7 +9,8 @@ source: https://www.congresocdmx.gob.mx/archivo-5652a4a547f3d9ea6ffdc71aa72bf17f
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: publicado
-audit_date: '2026-12-19'
+audit_date: '2026-12-22'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley que Regula el Uso de la Fuerza de los Cuerpos de Seguridad Pública del Distrito Federal- Publicada en la Gocdmx el 22 de Abril de 2008

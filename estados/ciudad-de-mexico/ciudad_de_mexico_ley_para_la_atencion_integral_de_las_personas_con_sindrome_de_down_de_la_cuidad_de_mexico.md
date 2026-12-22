@@ -8,9 +8,10 @@ articles: 39
 source: https://www.congresocdmx.gob.mx/archivo-a29ed83740d09fbc4fbd2552cabb4306bdd64359.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
 congress_last_reform: '2019-03-05'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley para la Atención Integral de las Personas con Síndrome de Down de la Ciudad de México

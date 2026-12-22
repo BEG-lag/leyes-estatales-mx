@@ -14,6 +14,7 @@ congress_last_reform: '1956-01-04'
 pending_reforms:
 - published: '2025-10-27'
   gazette: Gaceta Oficial de la Ciudad de México
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 27-10-2025 que este texto no incluye.
 ---
 
 # Ley de la Institución Descentralizada de Servicio Público "Servicio de Transportes Eléctricos del Distrito Federal

@@ -11,7 +11,7 @@ captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
 congress_last_reform: '2021-02-11'
-audit_note: 'Abrogada por: Ley de Protección de Datos Personales en Posesión de Sujetos Obligados de la Ciudad de México (nueva) (Gaceta Oficial de la Ciudad de México, 13-07-2026): «A la entrada en vigor del presente Decreto, queda abrogada la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados de la Ciudad de México publicada el veintidós de febrero del año dos mil dieciocho, así como sus posteriores reformas».'
+audit_note: 'Abrogada por: Ley de Protección de Datos Personales en Posesión de Sujetos Obligados de la Ciudad de México (nueva) (Gaceta Oficial de la Ciudad de México, 13-07-2026): «A la entrada en vigor del presente Decreto, queda abrogada la Ley de Protección de Datos Personales en Posesión de Sujetos Obligados de la Ciudad de México publicada el veintidós de febrero del año dos mil dieciocho, así como sus posteriores reformas». El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.'
 ---
 
 # Ley de Protección de Datos Personales en Posesión de Sujetos Obligados de la Ciudad de México

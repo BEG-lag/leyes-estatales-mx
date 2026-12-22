@@ -8,9 +8,10 @@ articles: 40
 source: https://www.congresocdmx.gob.mx/archivo-49839514e43c66a3f7fe395bdad5e1240ea0e43e.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
 congress_last_reform: '2017-07-05'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley de Prevención Social del Delito y la Violencia para el Distrito Federal

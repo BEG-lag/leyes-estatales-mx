@@ -8,9 +8,10 @@ articles: 29
 source: https://www.congresocdmx.gob.mx/archivo-61a30ca52159cd153068d1cd2bc97198dcdfb4c3.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
 congress_last_reform: '2010-11-23'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley de Seguridad Alimentaria y Nutricional para el Distrito Federal

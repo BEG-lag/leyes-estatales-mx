@@ -30,6 +30,7 @@ pending_reforms:
   - 106 Bis
   - 202 Bis
   - '215'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 13-07-2026 que este texto no incluye.
 ---
 
 # Código de Instituciones y Procedimientos Electorales de la Ciudad de México

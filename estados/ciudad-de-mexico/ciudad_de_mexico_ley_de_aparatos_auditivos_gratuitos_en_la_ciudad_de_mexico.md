@@ -8,10 +8,10 @@ articles: 14
 source: https://www.congresocdmx.gob.mx/archivo-212992562150ea6665bffa6794757a140251a75f.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
 congress_last_reform: '2017-03-17'
-audit_note: 'La Consejería Jurídica de la Ciudad de México la da por abrogada en la Gaceta Oficial del 09-08-2021. No se leyó la cláusula: confirma si rige.'
+audit_note: 'La Consejería Jurídica de la Ciudad de México la da por abrogada en la Gaceta Oficial del 09-08-2021. No se leyó la cláusula: confirma si rige. El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.'
 ---
 
 # Ley de Aparatos Auditivos Gratuitos en la Ciudad de México

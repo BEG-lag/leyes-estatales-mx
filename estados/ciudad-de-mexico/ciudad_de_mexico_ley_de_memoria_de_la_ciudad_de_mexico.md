@@ -8,9 +8,10 @@ articles: 14
 source: https://www.congresocdmx.gob.mx/archivo-4f4b17966c7d1a4efb946f0d5ecda269ae745423.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
 congress_last_reform: '2023-06-02'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley de Memoria de la Ciudad de México

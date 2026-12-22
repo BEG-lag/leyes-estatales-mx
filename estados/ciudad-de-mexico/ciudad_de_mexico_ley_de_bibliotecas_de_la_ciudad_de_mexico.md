@@ -9,8 +9,9 @@ source: https://www.congresocdmx.gob.mx/archivo-f8209d5b6a1e7b8eaa8e08d9a5679548
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-22'
 congress_last_reform: '2022-04-13'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra la misma última reforma.
 ---
 
 # Ley de Bibliotecas de la Ciudad de México

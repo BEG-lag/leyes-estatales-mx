@@ -8,9 +8,10 @@ articles: 9
 source: https://www.congresocdmx.gob.mx/archivo-3705bb5c11dba0a15f5f0736d90003a7aeabbf9a.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
 congress_last_reform: '2018-06-08'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley que Extingue la Pretensión Punitiva y la Potestad de Ejecutar Penas y Medidas de Seguridad Contra Todas Aquellas Ciudadanas y Ciudadanos a Quienes se Le Imputaron Delitos Durante la Celebración de Manifestaciones en la Ciudad de México

@@ -24,6 +24,7 @@ pending_reforms:
   - '54'
   - '55'
   - '59'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 24-12-2025 que este texto no incluye.
 ---
 
 # Ley de Reconocimiento de los Derechos de las Personas Mayores y del Sistema Integral para su Atención de la Ciudad de México

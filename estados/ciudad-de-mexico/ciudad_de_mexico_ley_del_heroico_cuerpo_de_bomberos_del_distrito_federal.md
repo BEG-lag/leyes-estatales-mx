@@ -9,8 +9,9 @@ source: https://www.congresocdmx.gob.mx/archivo-5e9976d306cb123befc0883c8fed0195
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-22'
 congress_last_reform: '2014-12-18'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra la misma última reforma.
 ---
 
 # Ley del Heroico Cuerpo de Bomberos del Distrito Federal

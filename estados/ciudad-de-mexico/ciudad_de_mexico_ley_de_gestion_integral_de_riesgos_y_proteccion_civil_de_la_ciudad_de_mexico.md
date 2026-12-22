@@ -32,6 +32,7 @@ pending_reforms:
   - '60'
   - '66'
   - '210'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 21-08-2026 que este texto no incluye.
 ---
 
 # Ley de Gestión Integral de Riesgos y Protección Civil de la Ciudad de México

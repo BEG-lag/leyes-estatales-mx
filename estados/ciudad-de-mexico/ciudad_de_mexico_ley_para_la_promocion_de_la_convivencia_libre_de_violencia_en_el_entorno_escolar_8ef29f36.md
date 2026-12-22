@@ -9,8 +9,9 @@ source: https://www.congresocdmx.gob.mx/archivo-0cc1c5b7963061d18b6b69f1c6678ab3
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-22'
 congress_last_reform: '2021-05-27'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra la misma última reforma.
 ---
 
 # Ley para la Promoción de la Convivencia Libre de Violencia en el Entorno Escolar de la Ciudad de México

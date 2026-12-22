@@ -8,9 +8,10 @@ articles: 61
 source: https://www.congresocdmx.gob.mx/archivo-bb1e0c580067f81921cf4ec69e590832991ddc70.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
 congress_last_reform: '2016-04-19'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley de Planeación Demográfica y Estadística para la Población del Distrito Federal

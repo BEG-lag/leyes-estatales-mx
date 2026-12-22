@@ -8,10 +8,10 @@ articles: 83
 source: https://www.congresocdmx.gob.mx/archivo-2d7b855efa97f397a5ad80d00f8a3809385a4666.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
 congress_last_reform: '2022-06-10'
-audit_note: La Ley Nacional para Eliminar Trámites Burocráticos (DOF 16-07-2025), en su transitorio Décimo Tercero, abroga las leyes locales derivadas de la Ley General de Mejora Regulatoria dentro de los 180 días naturales siguientes a su entrada en vigor; el plazo venció alrededor del 13-01-2026. Esta ley es posterior a la general (se publicó el 30-12-2019) y la menciona, pero falta confirmar si deriva de ella y si el congreso local ya la sustituyó.
+audit_note: La Ley Nacional para Eliminar Trámites Burocráticos (DOF 16-07-2025), en su transitorio Décimo Tercero, abroga las leyes locales derivadas de la Ley General de Mejora Regulatoria dentro de los 180 días naturales siguientes a su entrada en vigor; el plazo venció alrededor del 13-01-2026. Esta ley es posterior a la general (se publicó el 30-12-2019) y la menciona, pero falta confirmar si deriva de ella y si el congreso local ya la sustituyó. El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley de Mejora Regulatoria para la Ciudad de México

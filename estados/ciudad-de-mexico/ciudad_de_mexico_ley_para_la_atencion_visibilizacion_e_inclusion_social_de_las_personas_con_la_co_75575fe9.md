@@ -8,9 +8,10 @@ articles: 17
 source: https://www.congresocdmx.gob.mx/archivo-283d23f4673dd0e5d19cbd6707bb6e1e56c4042e.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
 congress_last_reform: '2021-01-14'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley para la Atención, Visibilización e Inclusión Social de las Personas con la Condición del Espectro Autista de la Ciudad de México

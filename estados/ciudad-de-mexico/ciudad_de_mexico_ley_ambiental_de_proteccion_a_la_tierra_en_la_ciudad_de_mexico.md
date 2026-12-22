@@ -8,10 +8,10 @@ articles: 324
 source: https://www.congresocdmx.gob.mx/archivo-7b5d6d072257bd2e9f67310ccd2ae280324fed10.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
 congress_last_reform: '2023-11-28'
-audit_note: 'La Consejería Jurídica de la Ciudad de México la da por abrogada en la Gaceta Oficial del 18-07-2024, por la Ley Ambiental de la Ciudad de México. No se leyó la cláusula: confirma cuál rige.'
+audit_note: 'La Consejería Jurídica de la Ciudad de México la da por abrogada en la Gaceta Oficial del 18-07-2024, por la Ley Ambiental de la Ciudad de México. No se leyó la cláusula: confirma cuál rige. El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.'
 ---
 
 # Ley Ambiental de Protección a la Tierra en la Ciudad de México

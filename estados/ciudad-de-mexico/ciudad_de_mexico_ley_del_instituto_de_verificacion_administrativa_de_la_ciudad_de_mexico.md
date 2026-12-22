@@ -9,8 +9,9 @@ source: https://www.congresocdmx.gob.mx/archivo-3329236f33047f3cdd25842b856b3fa6
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-22'
 congress_last_reform: '2023-04-21'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra la misma última reforma.
 ---
 
 # Ley del Instituto de Verificación Administrativa de la Ciudad de México

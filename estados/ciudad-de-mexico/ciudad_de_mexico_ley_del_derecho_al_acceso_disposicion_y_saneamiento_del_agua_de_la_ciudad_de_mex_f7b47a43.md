@@ -9,7 +9,8 @@ source: https://www.congresocdmx.gob.mx/archivo-aee4b30ee338635d5c0f3312c553c789
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: publicado
-audit_date: '2026-12-19'
+audit_date: '2026-12-22'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley del Derecho al Acceso, Disposición y Saneamiento del Agua de la Ciudad de México . Última Reforma Publicada en la Gocdmx el 14 de Abril de 2023

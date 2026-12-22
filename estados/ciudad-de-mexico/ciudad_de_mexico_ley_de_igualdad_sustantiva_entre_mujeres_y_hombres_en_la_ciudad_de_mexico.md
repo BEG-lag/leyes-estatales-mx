@@ -20,6 +20,7 @@ pending_reforms:
   - '7'
   - '10'
   - '23'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 27-08-2025 que este texto no incluye.
 ---
 
 # Ley de Igualdad Sustantiva entre Mujeres y Hombres en la Ciudad de México

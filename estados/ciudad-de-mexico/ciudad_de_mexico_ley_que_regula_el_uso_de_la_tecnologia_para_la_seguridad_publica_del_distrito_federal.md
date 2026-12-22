@@ -8,9 +8,13 @@ articles: 48
 source: https://www.congresocdmx.gob.mx/archivo-0dc471b7d304b40a3ff38dbbfc04d5b4f6df7d6a.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: atrasado
+audit_date: '2026-12-22'
 congress_last_reform: '2020-12-16'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 23-07-2026 que este texto no incluye.
+pending_reforms:
+- published: '2026-07-23'
+  gazette: Gaceta Oficial de la Ciudad de México
 ---
 
 # Ley que Regula el Uso de la Tecnología para la Seguridad Pública del Distrito Federal

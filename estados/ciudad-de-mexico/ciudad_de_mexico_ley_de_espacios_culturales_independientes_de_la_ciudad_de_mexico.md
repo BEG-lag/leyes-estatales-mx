@@ -8,9 +8,10 @@ articles: 30
 source: https://www.congresocdmx.gob.mx/archivo-3b18a5a1bcc2488208050506ef11ab9d94d59d0f.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
 congress_last_reform: '2023-06-15'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley de Espacios Culturales Independientes de la Ciudad de México

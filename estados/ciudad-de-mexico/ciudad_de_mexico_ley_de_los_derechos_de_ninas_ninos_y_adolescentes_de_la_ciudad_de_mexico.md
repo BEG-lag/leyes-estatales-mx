@@ -51,6 +51,7 @@ pending_reforms:
   in_force: '2026-08-22'
   articles:
   - '47'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 21-08-2026 que este texto no incluye.
 ---
 
 # Ley de los Derechos de Niñas, Niños y Adolescentes de la Ciudad de México

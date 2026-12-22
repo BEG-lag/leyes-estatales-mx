@@ -20,6 +20,7 @@ pending_reforms:
   - '2'
   - '3'
   - '4'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 30-10-2025 que este texto no incluye.
 ---
 
 # Ley del Seguro Educativo para el Distrito Federal

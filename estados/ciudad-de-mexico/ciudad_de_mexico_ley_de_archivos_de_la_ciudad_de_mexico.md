@@ -22,6 +22,7 @@ pending_reforms:
   in_force: '2026-08-21'
   articles:
   - '116'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 20-08-2026 que este texto no incluye.
 ---
 
 # Ley de Archivos de la Ciudad de México

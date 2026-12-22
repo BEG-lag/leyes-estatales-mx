@@ -9,11 +9,12 @@ source: https://www.congresocdmx.gob.mx/archivo-dfcd791a26324fcf6e22bed528edcfcf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-22'
 congress_last_reform: '2018-10-12'
 numbering_gaps:
   missing: 1
   duplicated: 0
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra la misma última reforma.
 ---
 
 # Ley para la Atención Integral del Consumo de Sustancias Psicoactivas de la Ciudad de México

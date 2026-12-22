@@ -9,8 +9,9 @@ source: https://www.congresocdmx.gob.mx/archivo-43db5328df193436d4ab95bd113d0535
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-22'
 congress_last_reform: '2020-12-16'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra la misma última reforma.
 ---
 
 # Ley de Coordinación Metropolitana de la Ciudad de México

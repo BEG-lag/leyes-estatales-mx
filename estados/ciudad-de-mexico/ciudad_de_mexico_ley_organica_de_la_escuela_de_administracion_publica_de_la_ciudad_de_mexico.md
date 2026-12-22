@@ -8,9 +8,10 @@ articles: 43
 source: https://www.congresocdmx.gob.mx/archivo-6d84040e207df23f798155f8bfe8635bcf704343.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
 congress_last_reform: '2017-11-02'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley Orgánica de la Escuela de Administración Pública de la Ciudad de México

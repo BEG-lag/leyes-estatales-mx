@@ -31,6 +31,7 @@ pending_reforms:
   - '3'
   - '5'
   - '7'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 23-07-2026 que este texto no incluye.
 ---
 
 # Ley para la Protección Integral de Personas Defensoras de Derechos Humanos y Periodistas del Distrito Federal

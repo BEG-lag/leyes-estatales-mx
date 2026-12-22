@@ -25,6 +25,7 @@ pending_reforms:
   - '93'
   - '103'
   - '104'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 13-07-2026 que este texto no incluye.
 ---
 
 # Ley Orgánica de la Fiscalía General de Justicia de la Ciudad de México

@@ -9,8 +9,9 @@ source: https://www.congresocdmx.gob.mx/archivo-88e9be57002b9cd50bc710c11cfb1fe4
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-22'
 congress_last_reform: '2022-12-12'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra la misma última reforma.
 ---
 
 # Ley que Regula el Funcionamiento de los Centros de Atención y Cuidado Infantil de la Ciudad de México

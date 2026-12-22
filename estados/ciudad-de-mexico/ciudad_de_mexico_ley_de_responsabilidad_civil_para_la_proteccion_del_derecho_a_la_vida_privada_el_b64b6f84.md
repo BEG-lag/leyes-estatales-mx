@@ -23,6 +23,7 @@ pending_reforms:
   - '30'
   - '33'
   - '34'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 28-10-2025 que este texto no incluye.
 ---
 
 # Ley de Responsabilidad Civil para la Protección del Derecho a la Vida Privada, el Honor y la Propia Imagen en el Distrito Federal

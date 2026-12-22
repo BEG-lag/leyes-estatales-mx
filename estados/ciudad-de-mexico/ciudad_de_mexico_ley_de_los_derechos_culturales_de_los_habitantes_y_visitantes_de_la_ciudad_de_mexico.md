@@ -14,6 +14,7 @@ congress_last_reform: '2024-03-27'
 pending_reforms:
 - published: '2025-12-24'
   gazette: Gaceta Oficial de la Ciudad de México
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 24-12-2025 que este texto no incluye.
 ---
 
 # Ley de los Derechos Culturales de los Habitantes y Visitantes de la Ciudad de México

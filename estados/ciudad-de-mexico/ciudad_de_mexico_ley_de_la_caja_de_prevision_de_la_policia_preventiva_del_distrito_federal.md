@@ -8,10 +8,10 @@ articles: 63
 source: https://www.congresocdmx.gob.mx/archivo-9daa829e5881a553fee168e0eacd83e582e1cdc3.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
 congress_last_reform: '1986-01-14'
-audit_note: 'El documento oficial no trae escrito el número del artículo 18: se dedujo por el orden.'
+audit_note: 'El documento oficial no trae escrito el número del artículo 18: se dedujo por el orden. El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.'
 ---
 
 # Ley de la Caja de Previsión de la Policía Preventiva del Distrito Federal

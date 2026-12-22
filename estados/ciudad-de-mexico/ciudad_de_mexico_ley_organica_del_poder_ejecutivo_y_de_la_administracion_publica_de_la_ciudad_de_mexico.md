@@ -45,6 +45,7 @@ pending_reforms:
   articles:
   - '10'
   - '26'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 16-12-2026 que este texto no incluye.
 ---
 
 # Ley Orgánica del Poder Ejecutivo y de la Administración Pública de la Ciudad de México

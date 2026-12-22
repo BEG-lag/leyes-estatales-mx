@@ -8,9 +8,10 @@ articles: 36
 source: https://www.congresocdmx.gob.mx/archivo-04ccd602d1951bd74d18fdee528092202efd4f4b.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
 congress_last_reform: '2019-11-15'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley Orgánica de la Sala Constitucional del Poder Judicial de la Ciudad de México

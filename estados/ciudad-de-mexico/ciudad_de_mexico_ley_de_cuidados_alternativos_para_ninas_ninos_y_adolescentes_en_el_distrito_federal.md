@@ -8,9 +8,10 @@ articles: 59
 source: https://www.congresocdmx.gob.mx/archivo-1d08b2cc3950f86b43af611400523aac12953d67.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
 congress_last_reform: '2015-03-10'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley de Cuidados Alternativos para Niñas, Niños y Adolescentes en el Distrito Federal

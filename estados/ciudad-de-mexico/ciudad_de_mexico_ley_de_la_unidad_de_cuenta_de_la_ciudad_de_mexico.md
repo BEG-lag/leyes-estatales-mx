@@ -9,7 +9,8 @@ source: https://www.congresocdmx.gob.mx/archivo-c688d5c836613359c2e0baa67c42d182
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: publicado
-audit_date: '2026-12-19'
+audit_date: '2026-12-22'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley de la Unidad de Cuenta de la Ciudad de México

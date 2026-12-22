@@ -17,6 +17,7 @@ pending_reforms:
   in_force: '2025-04-01'
   articles:
   - '4'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 31-03-2025 que este texto no incluye.
 ---
 
 # Ley para el Reconocimiento y la Atención de las Personas Lgbttti+ de la Ciudad de México

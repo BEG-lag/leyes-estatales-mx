@@ -17,7 +17,7 @@ pending_reforms:
   in_force: '2026-07-14'
   articles:
   - '7'
-audit_note: 'La Ley General de Mecanismos Alternativos de Solución de Controversias (DOF 26-01-2024) dio un año a los congresos locales para actualizar sus leyes; si no lo hicieron, la ley general se aplica de manera directa (transitorios Tercero y Cuarto). Este texto llega a 2015. La Gaceta Oficial publicó una reforma el 13-07-2026 que no incluye: confirma qué rige.'
+audit_note: 'La Ley General de Mecanismos Alternativos de Solución de Controversias (DOF 26-01-2024) dio un año a los congresos locales para actualizar sus leyes; si no lo hicieron, la ley general se aplica de manera directa (transitorios Tercero y Cuarto). Este texto llega a 2015. La Gaceta Oficial publicó una reforma el 13-07-2026 que no incluye: confirma qué rige. El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 13-07-2026 que este texto no incluye.'
 ---
 
 # Ley de Justicia Alternativa del Tribunal Superior de Justicia para el Distrito Federal

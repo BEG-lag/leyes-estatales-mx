@@ -14,6 +14,7 @@ congress_last_reform: '2012-07-27'
 pending_reforms:
 - published: '2021-08-09'
   gazette: Gaceta Oficial de la Ciudad de México
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 09-08-2021 que este texto no incluye.
 ---
 
 # Ley de Voluntad Anticipada para el Distrito Federal

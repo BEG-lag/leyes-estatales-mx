@@ -8,9 +8,10 @@ articles: 39
 source: https://www.congresocdmx.gob.mx/archivo-e802953454d1d082a5a45361c150dbf73d1e6c8d.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
 congress_last_reform: '2019-12-24'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley por la que se Crea el Banco de ADN para Uso Forense de la Ciudad de México

@@ -15,6 +15,7 @@ pending_reforms:
 - published: '2025-04-11'
   gazette: Gaceta Oficial de la Ciudad de México
   in_force: '2025-04-12'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 11-04-2025 que este texto no incluye.
 ---
 
 # Ley de Mejoramiento Barrial y Comunitario del Distrito Federal

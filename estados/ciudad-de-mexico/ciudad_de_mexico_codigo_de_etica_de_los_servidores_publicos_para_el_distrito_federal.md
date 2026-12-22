@@ -8,9 +8,10 @@ articles: 16
 source: https://www.congresocdmx.gob.mx/archivo-ffc9d0b0b044f46d2bb67d384a19aaafc58f5a16.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
 congress_last_reform: '2014-07-09'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Código de Ética de los Servidores Públicos para el Distrito Federal

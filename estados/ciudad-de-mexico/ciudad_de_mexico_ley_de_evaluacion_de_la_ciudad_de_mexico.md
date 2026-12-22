@@ -19,6 +19,7 @@ pending_reforms:
   - '2'
   - 16 Bis
   - 16 Ter
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 13-07-2026 que este texto no incluye.
 ---
 
 # Ley de Evaluación de la Ciudad de México

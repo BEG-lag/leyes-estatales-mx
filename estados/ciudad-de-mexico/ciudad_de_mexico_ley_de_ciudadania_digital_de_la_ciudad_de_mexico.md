@@ -19,6 +19,7 @@ pending_reforms:
   - '3'
   - '12'
   - '30'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 13-07-2026 que este texto no incluye.
 ---
 
 # Ley de Ciudadanía Digital de la Ciudad de México

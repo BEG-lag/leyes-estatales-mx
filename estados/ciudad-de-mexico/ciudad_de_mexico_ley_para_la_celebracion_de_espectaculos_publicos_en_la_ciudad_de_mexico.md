@@ -38,6 +38,7 @@ pending_reforms:
   - '25'
   - 55 Ter
   - 55 Quater
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 20-08-2026 que este texto no incluye.
 ---
 
 # Ley para la Celebración de Espectáculos Públicos en la Ciudad de México

@@ -9,8 +9,9 @@ source: https://www.congresocdmx.gob.mx/archivo-6f0375b106c8fe6ebc5838d74fdf96d5
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-22'
 congress_last_reform: '2023-03-28'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra la misma última reforma.
 ---
 
 # Ley de Publicidad Exterior de la Ciudad de México

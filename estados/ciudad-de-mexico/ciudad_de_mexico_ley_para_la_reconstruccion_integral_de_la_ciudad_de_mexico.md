@@ -14,6 +14,7 @@ congress_last_reform: '2022-10-27'
 pending_reforms:
 - published: '2024-10-03'
   gazette: Gaceta Oficial de la Ciudad de México
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 03-10-2024 que este texto no incluye.
 ---
 
 # Ley para la Reconstrucción Integral de la Ciudad de México

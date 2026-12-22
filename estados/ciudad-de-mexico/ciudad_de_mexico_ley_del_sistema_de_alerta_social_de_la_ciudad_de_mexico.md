@@ -17,6 +17,7 @@ pending_reforms:
   in_force: '2026-07-14'
   articles:
   - '17'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra una reforma del 13-07-2026 que este texto no incluye.
 ---
 
 # Ley del Sistema de Alerta Social de la Ciudad de México

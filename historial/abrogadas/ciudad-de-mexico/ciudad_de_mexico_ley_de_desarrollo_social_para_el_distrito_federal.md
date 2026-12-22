@@ -11,7 +11,7 @@ captured: '2026-12-19'
 audit: abrogado
 audit_date: '2026-12-19'
 congress_last_reform: '2023-12-06'
-audit_note: 'Abrogada por: Ley del Derecho al Bienestar e Igualdad Social para la Ciudad de México (Gaceta Oficial de la Ciudad de México, 15-07-2024): «la Ley de Desarrollo Social para el Distrito Federal, publicada en la Gaceta Oficia».'
+audit_note: 'Abrogada por: Ley del Derecho al Bienestar e Igualdad Social para la Ciudad de México (Gaceta Oficial de la Ciudad de México, 15-07-2024): «la Ley de Desarrollo Social para el Distrito Federal, publicada en la Gaceta Oficia». El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.'
 ---
 
 # Ley de Desarrollo Social para el Distrito Federal

@@ -8,9 +8,10 @@ articles: 27
 source: https://www.congresocdmx.gob.mx/archivo-932fa68f622e3e6d0ddb2e62c491876522325f30.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
 congress_last_reform: '2020-03-09'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley de Responsabilidad Social Mercantil de la Ciudad de México

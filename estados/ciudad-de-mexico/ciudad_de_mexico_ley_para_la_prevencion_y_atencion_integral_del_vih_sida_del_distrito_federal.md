@@ -9,8 +9,9 @@ source: https://www.congresocdmx.gob.mx/archivo-7cb7cad88e3f63a47a9a974f166b342e
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
 audit: coincide
-audit_date: '2026-12-19'
+audit_date: '2026-12-22'
 congress_last_reform: '2014-09-23'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024. La Consejería Jurídica registra la misma última reforma.
 ---
 
 # Ley para la Prevención y Atención Integral del VIH-sida del Distrito Federal

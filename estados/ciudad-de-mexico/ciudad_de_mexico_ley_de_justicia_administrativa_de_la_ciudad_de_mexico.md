@@ -8,9 +8,10 @@ articles: 171
 source: https://www.congresocdmx.gob.mx/archivo-7eb28720df47c7f8c37ca3ec6a7024ac6807e1d9.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
 congress_last_reform: '2019-12-23'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley de Justicia Administrativa de la Ciudad de México

@@ -8,9 +8,10 @@ articles: 21
 source: https://www.congresocdmx.gob.mx/archivo-422bf09319e7a94c24c4edf72440c62f5c2cc139.pdf
 publisher: Congreso de la Ciudad de México
 captured: '2026-12-19'
-audit: coincide
-audit_date: '2026-12-19'
+audit: publicado
+audit_date: '2026-12-22'
 congress_last_reform: '2017-10-24'
+audit_note: El congreso de la Ciudad de México no actualiza este archivo desde septiembre de 2024.
 ---
 
 # Ley de Sociedad de Convivencia para la Ciudad de México
