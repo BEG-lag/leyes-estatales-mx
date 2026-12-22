@@ -11,7 +11,7 @@ source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=102041&t
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-10'
 audit: atrasado
-audit_date: '2026-12-20'
+audit_date: '2026-12-22'
 congress_source: https://congresodurango.gob.mx/Archivos/legislacion/LEY%20ORGANICA%20DEL%20MUNICIPIO%20LIBRE.docx
 corrected_articles:
 - 36bis

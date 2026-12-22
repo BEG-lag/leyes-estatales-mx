@@ -12,6 +12,7 @@ publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
 audit: coincide
 audit_date: '2026-12-19'
+audit_note: 'El congreso aprobó el 15-12-2026 los decretos 645 y 646, que la reforman. No se pudo confirmar si ya se publicó: revisa el periódico oficial.'
 ---
 
 # Constitución Política del Estado de Sinaloa

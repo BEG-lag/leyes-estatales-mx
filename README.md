@@ -32,14 +32,14 @@
 | [Quintana Roo](estados/quintana-roo/README.md) | 163 | 23 | 160 | 2 | 0 | 7 |
 | [San Luis Potosí](estados/san-luis-potosi/README.md) | 133 | 0 | 130 | 0 | 3 | 9 |
 | [Sinaloa](estados/sinaloa/README.md) | 147 | 6 | 143 | 4 | 0 | 17 |
-| [Sonora](estados/sonora/README.md) | 219 | 1 | 160 | 57 | 2 | 20 |
+| [Sonora](estados/sonora/README.md) | 219 | 1 | 159 | 57 | 3 | 20 |
 | [Tabasco](estados/tabasco/README.md) | 126 | 0 | 96 | 29 | 1 | 6 |
 | [Tamaulipas](estados/tamaulipas/README.md) | 288 | 0 | 283 | 1 | 4 | 10 |
 | [Tlaxcala](estados/tlaxcala/README.md) | 137 | 57 | 133 | 4 | 0 | 4 |
 | [Veracruz](estados/veracruz/README.md) | 195 | 0 | 171 | 24 | 0 | 8 |
 | [Yucatán](estados/yucatan/README.md) | 263 | 105 | 243 | 17 | 3 | 11 |
 | [Zacatecas](estados/zacatecas/README.md) | 144 | 1 | 10 | 133 | 1 | 1 |
-| **Total** | **5,442** | **338** | **3,839** | **1,521** | **77** | **207** |
+| **Total** | **5,442** | **338** | **3,838** | **1,521** | **78** | **207** |
 
 ## De dónde salen
 
@@ -55,21 +55,21 @@ Todos los textos se revisaron el 19-12-2026. El resultado va en `audit`, en el e
 
 | `audit` | Textos | Qué significa |
 |:--|--:|:--|
-| `coincide` | 3,810 | La fecha de última reforma del texto corresponde con la que publica el congreso |
+| `coincide` | 3,809 | La fecha de última reforma del texto corresponde con la que publica el congreso |
 | `mas_reciente` | 29 | El texto ya incluye una reforma posterior a la que muestra el congreso |
 | `publicado` | 1,521 | Está en la lista del congreso, pero no hay dos fechas que comparar |
 | `anual` | 338 | Ley de ingresos del ejercicio 2026 o 2027 |
-| `atrasado` | 77 | Falta una reforma ya publicada. Si sólo la ha publicado el periódico oficial, `pending_reforms` dice cuál es, desde cuándo rige y qué artículos toca |
+| `atrasado` | 78 | Falta una reforma ya publicada. Si sólo la ha publicado el periódico oficial, `pending_reforms` dice cuál es, desde cuándo rige y qué artículos toca |
 | `sin_confirmar` | 4 | No se encontró en la lista del congreso |
 | `abrogado` | 63 | Ya no rige. Se conserva en [`historial/abrogadas`](historial/abrogadas) porque puede aplicar a asuntos anteriores |
 
-**Los 349 textos base se buscaron además en los periódicos oficiales, hasta el 19-12-2026.** A 34 les falta una reforma que su congreso aún no incorpora. El texto se deja como lo publica la fuente, y el encabezado lo advierte. La búsqueda no cubrió por completo todas las entidades: que un texto no lleve este aviso no prueba que esté al día.
+**De los 349 textos base, 241 se buscaron además en los periódicos oficiales,** con cortes entre el 8 y el 19-12-2026. De los demás sólo hubo lista del congreso, otra fuente oficial o ninguna. A 35 les falta una reforma que su congreso aún no incorpora, y 12 tienen una aprobada cuya publicación no se pudo confirmar. El texto se deja como lo publica la fuente, y el encabezado lo advierte. Que un texto no lleve aviso no prueba que esté al día.
 
 Que esté en la lista de un congreso no prueba que siga vigente: 62 leyes listadas ya estaban abrogadas. Se detectaron porque lo dice su título, porque otra ley del mismo estado las abrogó o porque una ley nacional sustituyó a las locales (procedimientos penales, ejecución penal, justicia para adolescentes y extinción de dominio).
 
 **Los códigos de procedimientos civiles están por salir.** El Código Nacional de Procedimientos Civiles y Familiares los sustituye en cada entidad cuando su congreso lo declara y, a más tardar, el 1 de abril de 2027 (DOF 07-06-2023, artículo Segundo transitorio). En los de Baja California, Ciudad de México y Querétaro, `superseded_note` dice dónde se aplica ya. Antes de citar uno, confirma cuál rige.
 
-**Tres reformas fiscales rigen a partir del 1 de enero de 2027:** las de los códigos fiscales de Quintana Roo y Tabasco, y la de la Ley de Hacienda de Tabasco. De las tres ya está el texto nuevo, y el que rige hasta el 31 de diciembre de 2026 se conserva en [`historial/`](historial).
+**De tres reformas fiscales que rigen a partir del 1 de enero de 2027 ya está el texto nuevo:** las de los códigos fiscales de Quintana Roo y Tabasco, y la de la Ley de Hacienda de Tabasco. Las demás que rigen ese día sólo llevan aviso. En esas tres, el texto nuevo es el principal, y el que rige hasta el 31 de diciembre de 2026 se conserva en [`historial/`](historial).
 
 ## Qué no es
 

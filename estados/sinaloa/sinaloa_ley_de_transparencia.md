@@ -12,6 +12,7 @@ publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
 audit: coincide
 audit_date: '2026-12-19'
+audit_note: 'El congreso aprobó el 17-12-2026 el decreto 652, que expide otra Ley de Transparencia. No se pudo confirmar si ya se publicó: revisa el periódico oficial.'
 ---
 
 # Ley de Transparencia y Acceso a la Información Pública del Estado de Sinaloa

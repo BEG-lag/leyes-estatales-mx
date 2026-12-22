@@ -11,7 +11,7 @@ source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=160670&t
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-10'
 audit: atrasado
-audit_date: '2026-12-20'
+audit_date: '2026-12-22'
 pending_reforms:
 - published: '2026-12-04'
   gazette: Periódico Oficial «El Estado de Jalisco»

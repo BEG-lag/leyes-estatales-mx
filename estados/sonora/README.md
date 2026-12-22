@@ -127,7 +127,7 @@
 | [Ley de Sociedades Mutualistas para el Estado de Sonora](sonora_ley_de_sociedades_mutualistas_para_el_estado_de_sonora.md) | 2007-03-02 | 42 | Publicada por el congreso |
 | [Ley de Transparencia y Acceso a la Información Pública del Estado de Sonora](sonora_ley_de_transparencia_y_acceso_a_la_informacion_publica_del_estado_de_sonora.md) | 2025-08-29 | 170 | Coincide |
 | [Ley de Transporte del Estado de Sonora](sonora_ley_de_transporte_del_estado_de_sonora.md) | 2025-12-26 | 382 | Coincide |
-| [Ley de Tránsito del Estado de Sonora](sonora_ley_de_transito.md) | 2025-12-12 | 256 | Coincide |
+| [Ley de Tránsito del Estado de Sonora](sonora_ley_de_transito.md) | 2025-12-12 | 256 | **Atrasado** (2026-12-07) |
 | [Ley de Vivienda para el Estado](sonora_ley_de_vivienda_para_el_estado.md) | 2018-05-02 | 106 | Coincide |
 | [Ley del Ahorro Escolar](sonora_ley_del_ahorro_escolar.md) | 2007-03-02 | 20 | Publicada por el congreso |
 | [Ley del Boletín Oficial](sonora_ley_del_boletin_oficial.md) | 2014-01-27 | 11 | Coincide |

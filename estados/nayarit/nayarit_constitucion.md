@@ -11,7 +11,7 @@ source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=6823&tPu
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-10'
 audit: atrasado
-audit_date: '2026-12-20'
+audit_date: '2026-12-22'
 pending_reforms:
 - published: '2026-11-27'
   gazette: Periódico Oficial del Estado de Nayarit

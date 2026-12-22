@@ -11,12 +11,13 @@ source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=47970&tP
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
 audit: atrasado
-audit_date: '2026-12-20'
+audit_date: '2026-12-22'
 pending_reforms:
 - published: '2026-12-08'
   gazette: Diario Oficial del Estado de Yucatán
   decree: 263/2026
   in_force: '2027-01-01'
+  exceptions: true
   articles:
   - 20-Bis
   - 20-E

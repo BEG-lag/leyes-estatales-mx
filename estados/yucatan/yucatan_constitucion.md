@@ -11,7 +11,7 @@ source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=8141&tPu
 publisher: Suprema Corte de Justicia de la Nación
 captured: '2026-12-09'
 audit: atrasado
-audit_date: '2026-12-20'
+audit_date: '2026-12-22'
 congress_last_reform: '2026-09-04'
 pending_reforms:
 - published: '2026-12-08'

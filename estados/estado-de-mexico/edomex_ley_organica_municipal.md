@@ -11,7 +11,7 @@ source: https://legislacion.scjn.gob.mx/consulta/detalle-buscador?idOrd=6081&tPu
 publisher: Suprema Corte de Justicia de la Nación y actualizado con el que publica el congreso del estado
 captured: '2026-12-19'
 audit: atrasado
-audit_date: '2026-12-20'
+audit_date: '2026-12-22'
 congress_source: https://legislacion.edomex.gob.mx/sites/legislacion.edomex.gob.mx/files/files/pdf/ley/vig/leyvig022.pdf
 updated_articles:
 - Artículo 114

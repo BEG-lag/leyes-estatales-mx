@@ -13,7 +13,7 @@ captured: '2026-10-15'
 audit: coincide
 audit_date: '2026-12-19'
 superseded_by: CNPCF
-superseded_note: 'En Baja California, el Código Nacional se aplica a lo que se promueva en Playas de Rosarito desde el 20-03-2026, en Tecate desde el 17-08-2026 y en el Tribunal Oral Civil de Ciudad Guadalupe Victoria desde el 22-09-2026. Siguen San Quintín (12-02-2027), Ciudad Morelos (23-03-2027) y, el 31-03-2027, Ensenada, Mexicali, San Felipe y Tijuana. Declaratoria: Periódico Oficial del 30-01-2026, modificada el 20-03-2026 y el 30-11-2026.'
+superseded_note: 'En Baja California, el Código Nacional se aplica a lo que se promueva en Playas de Rosarito desde el 20-03-2026, en Tecate desde el 17-08-2026 y en el Tribunal Oral Civil de Ciudad Guadalupe Victoria desde el 22-09-2026. Siguen, si hay presupuesto, San Quintín (12-02-2027), Ciudad Morelos (23-03-2027) y, el 31-03-2027, Ensenada, Mexicali, San Felipe y Tijuana. Declaratoria: Periódico Oficial del 30-01-2026, modificada el 20-03-2026 y el 30-11-2026.'
 ---
 
 # Código de Procedimientos Civiles para el Estado de Baja California
